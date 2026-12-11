@@ -623,23 +623,28 @@
    "why_open": "Neutrinos and sound waves put tight limits on it. But they do not agree on the share of heavy atoms, which changes how the inside should look."
   }
  ],
- "sources": [
-  "Hale, G. E., 'On the probable existence of a magnetic field in sun-spots', The Astrophysical Journal 28, 1908, and Hale, Ellerman, Nicholson and Joy on the polarity law, The Astrophysical Journal 49, 1919.",
-  "Schwabe, S. H., 'Sonnen-Beobachtungen im Jahre 1843', Astronomische Nachrichten 21, 1844, and Wolf, R., on the sunspot number, 1850s.",
-  "Leighton, R. B., Noyes, R. W. and Simon, G. W., 'Velocity fields in the solar atmosphere', The Astrophysical Journal 135, 1962.",
-  "Babcock, H. W., 'The topology of the Sun's magnetic field and the 22-year cycle', The Astrophysical Journal 133, 1961, and Leighton, R. B., The Astrophysical Journal 156, 1969.",
-  "Davis, R., Harmer, D. S. and Hoffman, K. C., 'Search for neutrinos from the Sun', Physical Review Letters 20, 1968. SNO Collaboration, Physical Review Letters 87, 2001 and 89, 2002.",
-  "Borexino Collaboration, 'Experimental evidence of neutrinos produced in the CNO fusion cycle in the Sun', Nature 587, 2020.",
-  "Asplund, M., Grevesse, N., Sauval, A. J. and Scott, P., 'The chemical composition of the Sun', Annual Review of Astronomy and Astrophysics 47, 2009. Basu, S. and Antia, H. M., 'Helioseismology and solar abundances', Physics Reports 457, 2008.",
-  "Miyake, F., Nagaya, K., Masuda, K. and Nakamura, T., 'A signature of cosmic-ray increase in AD 774 to 775 from tree rings in Japan', Nature 486, 2012.",
-  "Eddy, J. A., 'The Maunder Minimum', Science 192, 1976.",
-  "Carrington, R. C., 'Description of a singular appearance seen in the Sun on September 1, 1859', Monthly Notices of the Royal Astronomical Society 20, 1859. Baker, D. N. and others, 'A major solar eruptive event in July 2012', Space Weather 11, 2013.",
-  "Choudhuri, A. R., Chatterjee, P. and Jiang, J., 'Predicting solar cycle 24 with a solar dynamo model', Physical Review Letters 98, 2007.",
-  "Kopp, G. and Lean, J. L., 'A new, lower value of total solar irradiance', Geophysical Research Letters 38, 2011. Gray, L. J. and others, 'Solar influences on climate', Reviews of Geophysics 48, 2010.",
-  "Founder material: the Class 3 and Class 4 units on the Sun were built on and not repeated. This unit has no magnifying glass, ice test, mirror Sun, sun print or sun cooker, and no way of looking at the Sun, even by projection."
- ],
+ "sources": {
+  "founder": [
+   "the Class 3 and Class 4 units on the Sun were built on and not repeated. This unit has no magnifying glass, ice test, mirror Sun, sun print or sun cooker, and no way of looking at the Sun, even by projection.",
+   "DeepKids principles: many views, India first, underdogs credited, say where science runs out."
+  ],
+  "science": [
+   "Hale, G. E., 'On the probable existence of a magnetic field in sun-spots', The Astrophysical Journal 28, 1908, and Hale, Ellerman, Nicholson and Joy on the polarity law, The Astrophysical Journal 49, 1919.",
+   "Schwabe, S. H., 'Sonnen-Beobachtungen im Jahre 1843', Astronomische Nachrichten 21, 1844, and Wolf, R., on the sunspot number, 1850s.",
+   "Leighton, R. B., Noyes, R. W. and Simon, G. W., 'Velocity fields in the solar atmosphere', The Astrophysical Journal 135, 1962.",
+   "Babcock, H. W., 'The topology of the Sun's magnetic field and the 22-year cycle', The Astrophysical Journal 133, 1961, and Leighton, R. B., The Astrophysical Journal 156, 1969.",
+   "Davis, R., Harmer, D. S. and Hoffman, K. C., 'Search for neutrinos from the Sun', Physical Review Letters 20, 1968. SNO Collaboration, Physical Review Letters 87, 2001 and 89, 2002.",
+   "Borexino Collaboration, 'Experimental evidence of neutrinos produced in the CNO fusion cycle in the Sun', Nature 587, 2020.",
+   "Asplund, M., Grevesse, N., Sauval, A. J. and Scott, P., 'The chemical composition of the Sun', Annual Review of Astronomy and Astrophysics 47, 2009. Basu, S. and Antia, H. M., 'Helioseismology and solar abundances', Physics Reports 457, 2008.",
+   "Miyake, F., Nagaya, K., Masuda, K. and Nakamura, T., 'A signature of cosmic-ray increase in AD 774 to 775 from tree rings in Japan', Nature 486, 2012.",
+   "Eddy, J. A., 'The Maunder Minimum', Science 192, 1976.",
+   "Carrington, R. C., 'Description of a singular appearance seen in the Sun on September 1, 1859', Monthly Notices of the Royal Astronomical Society 20, 1859. Baker, D. N. and others, 'A major solar eruptive event in July 2012', Space Weather 11, 2013.",
+   "Choudhuri, A. R., Chatterjee, P. and Jiang, J., 'Predicting solar cycle 24 with a solar dynamo model', Physical Review Letters 98, 2007.",
+   "Kopp, G. and Lean, J. L., 'A new, lower value of total solar irradiance', Geophysical Research Letters 38, 2011. Gray, L. J. and others, 'Solar influences on climate', Reviews of Geophysics 48, 2010."
+  ]
+ },
  "playtest": {
-  "note": "Not tried at home. The main investigation uses only coins, paper and a pencil. There is no flame, no mains electricity and no looking at the Sun, even by projection. The shadow activities, which a helper may add, use only a pencil or stick and the shadow it casts. A box of 3 squares takes about 10 steps to leave and a box of 6 squares about 42, which was found by running 20,000 trials by program, but single tries of the coin walk vary a lot, so each box needs about 5 tries averaged. If a family wants sunspot numbers, they should use a checked source such as the SILSO website and not look at the Sun. Videos are still to be found.",
+  "note": "Not tried at home. The main investigation uses only coins, paper and a pencil. There is no flame, no mains electricity and no looking at the Sun, even by projection. The shadow activity uses only a pencil and the shadow it casts, with a torch backup for a cloudy day. By program, the exact mean number of steps to leave the red box (3 squares from the middle) is about 10.4 and for the blue box (6 squares) about 42.2. A single try varies a lot, from about 3 to 24 steps for the red box and 12 to 100 for the blue box, so each box needs 5 tries averaged. The 5-try average of the blue box is usually 3 to 5.5 times the red box's, and below 2 only about once in 20. The tumbler test gives a chance of 1 in 216 for three right rankings. Videos are still to be found.",
   "main_investigation": "The Coin Walk: on a grid of squares on paper, a counter starts in the middle. Two coin flips choose each step (two heads north, head then tail east, tail then head south, two tails west). Count the steps until the counter reaches the edge of a box 3 squares from the middle, five tries, then the same for a box 6 squares from the middle. First predict whether doubling the width doubles the steps or does more. The average should be about 4 times larger. Backup: roll a die, with 1 north, 2 east, 3 south, 4 west, and roll again on 5 or 6.",
   "verify": [
    "Core values: about 15 million degrees Celsius, about 150 times the density of water and about 250 billion times the air pressure at sea level.",
@@ -668,7 +673,31 @@
    "The claim that the Sun is almost a perfect sphere, with a difference of about 10 kilometres.",
    "The Parker Solar Probe distance of about 6 million kilometres and speed of about 690,000 km an hour in December 2024.",
    "Verse wording and numbers: Rig Veda 3.62.10, Bhagavad Gita 15.12 and the Great Hymn to the Aten, and its date.",
-   "The history of sunspot and monsoon studies, including the work of H. N. Bhalme and the famines of the 1870s."
+   "The history of sunspot and monsoon studies, including the work of H. N. Bhalme and the famines of the 1870s.",
+   "The journey-time card values in Journey Times: all were computed from 150 million kilometres and the stated speeds. Check the Parker Solar Probe speed (690,000 kilometres an hour) and the 17-hour and 3.5-day storm times.",
+   "The quarter-Sun poster: the core about a quarter of the way out (17 centimetres) and the boiling layer starting 70 percent of the way out (49 centimetres), at 1 centimetre for 10,000 kilometres.",
+   "Steel tumblers usually ring lower with more water. Check with the tumblers at home.",
+   "Detectors for the Sun's neutrinos are deep underground to block other particles.",
+   "The tube light holds a thin plasma (mercury vapour), and the idea that a rubber band twisted between two fingers snaps back in a flick.",
+   "A 30-step random walk ends about 5 or 6 squares from the start on average.",
+   "The journey-time card values in Journey Times: all were computed from 150 million kilometres and the stated speeds. Check the Parker Solar Probe speed (690,000 kilometres an hour) and the 17-hour and 3.5-day storm times.",
+   "The quarter-Sun poster: the core about a quarter of the way out (17 centimetres) and the boiling layer starting 70 percent of the way out (49 centimetres), at 1 centimetre for 10,000 kilometres.",
+   "Steel tumblers usually ring lower with more water. Check with the tumblers at home.",
+   "Detectors for the Sun's neutrinos are deep underground to block other particles.",
+   "The tube light holds a thin plasma (mercury vapour), and the idea that a rubber band twisted between two fingers snaps back in a flick.",
+   "A 30-step random walk ends about 5 or 6 squares from the start on average.",
+   "The journey-time card values in Journey Times: all were computed from 150 million kilometres and the stated speeds. Check the Parker Solar Probe speed (690,000 kilometres an hour) and the 17-hour and 3.5-day storm times.",
+   "The quarter-Sun poster: the core about a quarter of the way out (17 centimetres) and the boiling layer starting 70 percent of the way out (49 centimetres), at 1 centimetre for 10,000 kilometres.",
+   "Steel tumblers usually ring lower with more water. Check with the tumblers at home.",
+   "Detectors for the Sun's neutrinos are deep underground to block other particles.",
+   "The tube light holds a thin plasma (mercury vapour), and the idea that a rubber band twisted between two fingers snaps back in a flick.",
+   "A 30-step random walk ends about 5 or 6 squares from the start on average.",
+   "The journey-time card values in Journey Times: all were computed from 150 million kilometres and the stated speeds. Check the Parker Solar Probe speed (690,000 kilometres an hour) and the 17-hour and 3.5-day storm times.",
+   "The quarter-Sun poster: the core about a quarter of the way out (17 centimetres) and the boiling layer starting 70 percent of the way out (49 centimetres), at 1 centimetre for 10,000 kilometres.",
+   "Steel tumblers usually ring lower with more water. Check with the tumblers at home.",
+   "Detectors for the Sun's neutrinos are deep underground to block other particles.",
+   "The tube light holds a thin plasma (mercury vapour), and the idea that a rubber band twisted between two fingers snaps back in a flick.",
+   "A 30-step random walk ends about 5 or 6 squares from the start on average."
   ],
   "flashcard_words": [
    "core",
@@ -702,5 +731,2314 @@
    "monsoon",
    "helioseismology"
   ]
- }
+ },
+ "terms": [
+  {
+   "term": "Core",
+   "meaning": "The middle of the Sun, about a quarter of the way out, where fusion makes the Sun's light and heat.",
+   "example": "The core is about 15 million degrees Celsius.",
+   "art": "A cut-open Sun with a bright white middle marked core."
+  },
+  {
+   "term": "Plasma",
+   "meaning": "A gas so hot that its atoms are split into bare nuclei and loose electrons.",
+   "example": "Lightning, a tube light and the Sun are all plasma.",
+   "art": "A glowing tube with a few charged dots."
+  },
+  {
+   "term": "Nucleus",
+   "meaning": "The tiny, heavy centre of an atom. A hydrogen nucleus is one proton.",
+   "example": "Fusion joins nuclei to make bigger ones.",
+   "art": "An atom with a tiny dark dot in the middle."
+  },
+  {
+   "term": "Proton",
+   "meaning": "A tiny particle in the nucleus of every atom. A hydrogen nucleus is a single proton.",
+   "example": "In the Sun's core, protons join to make helium.",
+   "art": "A small ball marked with a plus sign."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny particle with negative charge that circles an atom's nucleus. In plasma the electrons are loose.",
+   "example": "Current in a wire is a flow of electrons.",
+   "art": "A tiny ball marked with a minus sign circling a nucleus."
+  },
+  {
+   "term": "Atom",
+   "meaning": "The tiny building block of all matter. The Sun is made of atoms that fusion changes.",
+   "example": "Hydrogen and helium are different atoms.",
+   "art": "A small ball with a dark centre and a hazy cloud."
+  },
+  {
+   "term": "Hydrogen",
+   "meaning": "The lightest atom, and the Sun's main fuel. About 73 percent of the Sun is hydrogen.",
+   "example": "Water holds hydrogen.",
+   "art": "A single small ball with one smaller ball circling it."
+  },
+  {
+   "term": "Helium",
+   "meaning": "The second lightest atom. The Sun makes it from hydrogen, and it is about 25 percent of the Sun.",
+   "example": "A helium balloon floats because helium is lighter than air.",
+   "art": "A floating balloon labelled He."
+  },
+  {
+   "term": "Fusion",
+   "meaning": "Joining small atomic nuclei into a bigger one, which gives out heat and light.",
+   "example": "In the core, four hydrogen nuclei fuse into one helium nucleus.",
+   "art": "Four small balls joining into one larger ball with a flash."
+  },
+  {
+   "term": "Density",
+   "meaning": "How much mass is packed into a space. Water is 1 gram in each cubic centimetre.",
+   "example": "The Sun's core is about 150 times as dense as water.",
+   "art": "Two boxes of the same size, one with many dots and one with few."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard something pushes on each bit of a surface. The weight of the layers above makes pressure in the Sun.",
+   "example": "A diver feels more pressure the deeper she goes.",
+   "art": "A stack of layers pressing down on a thin bottom layer."
+  },
+  {
+   "term": "Mass",
+   "meaning": "How much matter an object holds. The Sun holds 333,000 Earth masses.",
+   "example": "A tonne is 1,000 kilograms of mass.",
+   "art": "A balance with a small ball and a much larger ball."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull that every object with mass has on every other. It holds the Sun together.",
+   "example": "Gravity pulls the Sun's outer layers inward.",
+   "art": "Arrows pointing from the Sun's outside towards its middle."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A word for a number that stays the same when things change, which we use to count what makes things happen. Nobody has a final definition of what it is.",
+   "example": "The Sun gives out energy as light and heat.",
+   "art": "A Sun with arrows of light and heat spreading out."
+  },
+  {
+   "term": "Neutrino",
+   "meaning": "A tiny particle that almost never bumps into anything. Fusion in the core makes huge numbers of them.",
+   "example": "About 65 billion neutrinos from the Sun pass through your thumbnail each second.",
+   "art": "A stream of tiny dots passing straight through a person."
+  },
+  {
+   "term": "Random walk",
+   "meaning": "A path made of many short steps, each in a random direction. It goes far less far from the start than a straight path.",
+   "example": "A note passed hand to hand through a crowd makes a random walk.",
+   "art": "A tangled path wandering from a start dot."
+  },
+  {
+   "term": "Tunnelling",
+   "meaning": "A chance that a tiny particle gets through a barrier it does not have the energy to cross. It lets protons fuse in the Sun.",
+   "example": "Almost every try fails, but the core holds so many protons that many succeed.",
+   "art": "A ball slipping through a thin wall."
+  },
+  {
+   "term": "Convection",
+   "meaning": "The rising of hot, light material and the sinking of cooler material. The Sun's outer layer boils this way.",
+   "example": "Hot gas rising and cool gas sinking in the Sun is like water boiling in a pan.",
+   "art": "Rising and sinking arrows in a layer."
+  },
+  {
+   "term": "Sound waves",
+   "meaning": "Waves of squeezing and stretching that travel through a material. They ring inside the Sun.",
+   "example": "The Sun's surface rises and falls about once every five minutes because of sound waves.",
+   "art": "A ripple pattern on a ball with curved rays inside."
+  },
+  {
+   "term": "Helioseismology",
+   "meaning": "The study of the Sun's insides by watching how sound waves make its surface rise and fall.",
+   "example": "Helioseismology showed that the Sun's boiling layer starts about 70 percent of the way out.",
+   "art": "A Sun with ripples and curved rays bouncing inside."
+  },
+  {
+   "term": "Magnetic field",
+   "meaning": "The region around a magnet where it pushes and pulls. The Sun has a magnetic field that its moving plasma carries.",
+   "example": "A fridge magnet has a small magnetic field.",
+   "art": "A bar magnet with curved lines from one end to the other."
+  },
+  {
+   "term": "Magnetic pole",
+   "meaning": "One of the two ends of a magnet, called north and south. A sunspot pair has one of each.",
+   "example": "The north end of a compass needle points to the Earth's north magnetic pole.",
+   "art": "A bar magnet with north and south ends marked."
+  },
+  {
+   "term": "Sunspot",
+   "meaning": "A cooler, darker patch on the Sun's surface where a strong magnetic field slows the boiling.",
+   "example": "A sunspot can be as wide as the Earth.",
+   "art": "A dark patch on a bright disc, with the Earth drawn beside it."
+  },
+  {
+   "term": "Faculae",
+   "meaning": "Bright patches near sunspots, made by the same magnetic fields. They add more light than the spots take away.",
+   "example": "Faculae are why a spotty Sun shines slightly brighter.",
+   "art": "Bright streaks around a dark spot."
+  },
+  {
+   "term": "Sunspot cycle",
+   "meaning": "The rise and fall in the number of sunspots, about every 11 years.",
+   "example": "The number of spots was low in 2019 and high around 2024.",
+   "art": "A wavy graph with peaks about 11 years apart."
+  },
+  {
+   "term": "Wolf number",
+   "meaning": "A daily number for how busy the Sun is. It is 10 times the number of spot groups plus the number of single spots.",
+   "example": "3 groups and 8 spots give a Wolf number of 38.",
+   "art": "A small table with groups, spots and the sum."
+  },
+  {
+   "term": "Flare",
+   "meaning": "A sudden burst of light from the Sun that lasts minutes to an hour, made when twisted magnetic loops snap and join again.",
+   "example": "A flare gives out its stored energy in minutes.",
+   "art": "A bright flash above a pair of sunspots."
+  },
+  {
+   "term": "Reconnection",
+   "meaning": "The snapping and rejoining of magnetic field lines in a new shape, which lets go stored energy as a flare.",
+   "example": "Two loops with opposite directions pushed together reconnect.",
+   "art": "Two opposite loops meeting, cutting and joining in a new shape."
+  },
+  {
+   "term": "Dynamo",
+   "meaning": "A machine, or a moving fluid, that turns motion into a magnetic field. The Sun's spinning, boiling plasma acts as one.",
+   "example": "The Earth's moving liquid core is also a dynamo.",
+   "art": "Spinning arrows making curved field lines."
+  },
+  {
+   "term": "Tachocline",
+   "meaning": "A thin layer inside the Sun where the spin changes sharply. It may do much of the winding of the field.",
+   "example": "The tachocline lies at the base of the boiling layer.",
+   "art": "A thin ring below the Sun's boiling layer with arrows of different speeds."
+  },
+  {
+   "term": "Corona",
+   "meaning": "The Sun's outer atmosphere, much hotter than its surface and seen as a glow round the Sun in a total eclipse.",
+   "example": "Spacecraft such as Parker Solar Probe fly through the corona.",
+   "art": "A faint white glow round a dark disc."
+  },
+  {
+   "term": "Solar wind",
+   "meaning": "A stream of charged particles that flows out of the Sun's corona in all directions.",
+   "example": "The solar wind carries the Sun's magnetic field past the Earth.",
+   "art": "Arrows streaming out from a Sun."
+  },
+  {
+   "term": "Coronal mass ejection",
+   "meaning": "A huge cloud of plasma and magnetic field thrown off the Sun, often with a flare. Also called a CME.",
+   "example": "A fast CME reaches the Earth in about 15 to 20 hours.",
+   "art": "A bubble of plasma leaving the Sun towards the Earth."
+  },
+  {
+   "term": "Aurora",
+   "meaning": "Glowing light in the sky near the poles, made when charged particles from the Sun hit the Earth's upper air.",
+   "example": "Red aurora were seen over Ladakh in May 2024 CE.",
+   "art": "Green and red curtains of light in a night sky."
+  },
+  {
+   "term": "Irradiance",
+   "meaning": "How much of the Sun's light and heat reaches each square metre at the top of the Earth's air.",
+   "example": "The Sun's total irradiance is about 1,361 watts on each square metre.",
+   "art": "A square metre of space with arrows of sunlight falling on it."
+  },
+  {
+   "term": "Carbon-14",
+   "meaning": "A rare kind of carbon made when fast particles from space hit the air. Trees lock it into their rings.",
+   "example": "A jump of carbon-14 in a tree ring records a burst of particles that year.",
+   "art": "A tree ring with a spike marked beside the ring."
+  },
+  {
+   "term": "Monsoon",
+   "meaning": "The seasonal wind and rain that many Indian farms depend on.",
+   "example": "The summer monsoon brings rain to Kerala in early June.",
+   "art": "Rain clouds over a green field with arrows from the sea."
+  },
+  {
+   "term": "Quantum",
+   "meaning": "The rules of nature for very small things, where a particle acts by chance. Tunnelling is one quantum effect.",
+   "example": "Quantum rules let a proton slip through a barrier it could not cross by force.",
+   "art": "A tiny ball with a blurry cloud showing where it might be."
+  },
+  {
+   "term": "Radiation",
+   "meaning": "Energy that travels as waves or fast particles, such as light, X-rays and the particles of a solar storm.",
+   "example": "Sunlight is radiation that warms your hands.",
+   "art": "A Sun with wavy arrows spreading out in every direction."
+  },
+  {
+   "term": "Orbit",
+   "meaning": "The path an object takes as it goes round another, held by gravity.",
+   "example": "The Earth takes a year to go round the Sun in its orbit.",
+   "art": "A small ball going round a larger one along a curved path."
+  },
+  {
+   "term": "X-rays",
+   "meaning": "Waves like light but with far more punch, that our eyes cannot see. Flares give out X-rays.",
+   "example": "Satellites rank flares by the X-rays they measure.",
+   "art": "A bright flash with straight lines streaming out."
+  },
+  {
+   "term": "Satellite",
+   "meaning": "An object that goes round the Earth, made by people or natural like the Moon.",
+   "example": "Satellites that watch the Sun see flares and storms.",
+   "art": "A small box with panels going round the Earth."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Coin Walk: why does light need so long to leave the Sun?",
+   "mins": 40,
+   "days": 1,
+   "question": "A counter takes a random step each time two coins are tossed. Does a box that is twice as wide take twice as many steps to leave, or more? What does that tell you about light inside the Sun?",
+   "predict": "Walking straight, a box 6 squares out takes twice as many steps as a box 3 squares out. For the coin walk, guess how many steps each box will take, and whether the big box takes twice as many or more. Say why you think so.",
+   "fair_test": "The same grid, the same two coins, the same start and the same rule are used each time. One step is one move to a neighbouring square. Only the size of the box changes. Each box is tried 5 times and the steps are averaged, because one try of a random walk can be very short or very long. Do not stop a long try early. If two people play, share the tries and put all the results in one table.",
+   "results_table": [
+    "Try number (1 to 5)",
+    "Steps to reach the red ring (small box)",
+    "Steps to reach the blue ring (big box)"
+   ],
+   "materials": [
+    {
+     "item": "squared paper, or plain paper and a ruler",
+     "qty": 1,
+     "buy": "b-grid"
+    },
+    {
+     "item": "two coins of different sizes, held by a grown-up if there are children under 5, or one die for the backup",
+     "qty": 2,
+     "buy": "b-dice"
+    },
+    {
+     "item": "a small paper counter or a bean for the walker",
+     "qty": 1
+    },
+    {
+     "item": "red and blue pencils",
+     "qty": 2
+    },
+    {
+     "item": "a pencil and paper to keep tallies",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    }
+   ],
+   "safety": "Coins are not for children under 5. In that case use the die backup, with a die too big to swallow.",
+   "record": "Fill in the table with 5 tries for each box. Work out the average for each box. Write how many times larger the big box's average is. Then write what you think, what you saw and why. Last, write what this test cannot tell you. A coin walk on a flat grid is a picture of the idea. It cannot tell you how long the Sun's light takes. That needs the real length of each step, and scientists get between about 10,000 and 170,000 years from models.",
+   "context": "In this investigation you walk a counter at random across a grid and count the steps to leave a small box and a big box. You find out why light made in the Sun's core needs about 100,000 years to get out, and you never look at the Sun.",
+   "setup": [
+    {
+     "art": "A squared sheet with a 13 by 13 grid, a cross in the middle, a red ring 3 squares out and a blue ring 6 squares out.",
+     "caption": "1. Draw a 13 by 13 grid. Put a cross in the middle. Colour the ring 3 squares out red and the ring 6 squares out blue."
+    },
+    {
+     "art": "Two coins of different sizes beside a table that shows head and head for north, head and tail for east, tail and head for south and tail and tail for west.",
+     "caption": "2. Toss the big coin and the small coin together. Their faces choose the direction."
+    },
+    {
+     "art": "A counter on the grid with a tangled line of dots showing its path to the red ring.",
+     "caption": "3. Move the counter one square for each toss. Count steps until it reaches the red ring."
+    },
+    {
+     "art": "A table of 5 tries for the red ring and 5 tries for the blue ring with an average row at the bottom.",
+     "caption": "4. Do 5 tries for each ring. Work out the averages."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 6,
+     "do": "Draw a grid of 13 by 13 squares, each about 1.5 centimetres wide. Put a cross in the middle square. Colour the ring of squares 3 steps from the middle red. Colour the outer ring, 6 steps from the middle, blue.",
+     "say": "The cross is where the Sun's light starts. The red ring is a small box and the blue ring is a box twice as wide.",
+     "kid": "Draw a 13 by 13 grid. Mark the middle. Colour a red ring and a blue ring.",
+     "adult": false,
+     "parent": "The red ring is the border of the middle 7 by 7 squares. The blue ring is the border of the whole grid. A walk ends the moment the counter steps on the ring."
+    },
+    {
+     "id": "e1s2",
+     "mins": 3,
+     "do": "Learn the rule. Toss the big coin and the small coin together. Two heads means north. Big head and small tail means east. Big tail and small head means south. Two tails means west. Practise four tosses.",
+     "say": "Each toss decides one step, and each direction is equally likely. Nobody can choose where the counter goes.",
+     "kid": "Toss both coins. Two heads is north. Practise four tosses.",
+     "adult": false,
+     "parent": "Backup with one die: roll it, and 1 is north, 2 is east, 3 is south and 4 is west. Roll again if it shows 5 or 6. This gives the same chances as the coins."
+    },
+    {
+     "id": "e1s3",
+     "mins": 3,
+     "do": "Before any real try, guess. A straight walk to the red ring is 3 steps, and to the blue ring is 6 steps. Write your guess of the coin-walk steps for each ring, and say why.",
+     "say": "A straight walk takes twice as many steps for the big box. Will the coin walk take twice as many, or more?",
+     "kid": "Guess the steps for each ring. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Will the big box take twice as many steps as the small box, or more?",
+       "good": [
+        "Any guess with a reason is fine. A good reason is that the counter often steps back or sideways."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1s4",
+     "mins": 10,
+     "do": "Do 5 tries for the small box. Put the counter on the cross. Toss, move one square, and add a tally mark. Stop when it steps onto the red ring. Write the steps in the table. Start again from the cross.",
+     "say": "Count each step. The coins choose the direction, not you. How many steps did that try take?",
+     "kid": "Do 5 tries to the red ring. Write each count.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did every try take the same number of steps?",
+       "good": [
+        "No. Some are short and some are long, because each step is random."
+       ]
+      }
+     ],
+     "parent": "A single try to the red ring can take as few as 3 steps or more than 25. The average of all tries is usually 6 to 16, and the exact average is about 10."
+    },
+    {
+     "id": "e1s5",
+     "mins": 14,
+     "do": "Do 5 tries for the big box. Put the counter on the cross. Toss and move as before. Stop only when it steps onto the blue ring, even if it crosses the red ring on the way. Write the steps in the table.",
+     "say": "This takes longer. Keep going. Share the tries with another person if you can.",
+     "kid": "Do 5 tries to the blue ring. Write each count.",
+     "adult": false,
+     "parent": "A single try to the blue ring can take as few as 6 steps or more than 100. The exact average is about 42, and a 5-try average is usually 24 to 67. If 25 minutes have passed, stop and use the tries you have finished, as long as you have at least 3 for each box.",
+     "wait": "Keep going until all 5 tries are done"
+    },
+    {
+     "id": "e1s6",
+     "mins": 4,
+     "do": "Work out the average steps for each box. Divide the big box's average by the small box's average. Compare this with the 2 that a straight walk gives.",
+     "say": "Is the big box's average twice the small box's, or more? What does that say about a path that wanders?",
+     "kid": "Work out both averages. Divide big by small.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many times bigger was the big box's average?",
+       "good": [
+        "Usually between 3 and 5, and about 4 is expected. This is more than the 2 of a straight walk.",
+        "A random walk takes about the square of the size in steps."
+       ]
+      },
+      {
+       "q": "Why does light inside the Sun take so long to get out?",
+       "good": [
+        "Each step goes in a random direction, so its path wanders, as the counter did."
+       ]
+      }
+     ],
+     "parent": "Usually the 5-try average of the big box is between 3 and 5.5 times the small box's, and about 4 times is expected. It is below 2 only about once in 20. If your ratio looks odd, add more tries or pool tries with another family.",
+     "think": "If the box were 12 squares wide, about how many steps would you expect?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Tap and listen: can sound show what is inside a tumbler?",
+   "mins": 25,
+   "days": 1,
+   "question": "Can you tell how full a closed-off tumbler is from the sound alone? The Sun's insides are read the same way, from waves that ring through it.",
+   "predict": "Guess whether a tumbler with more water rings with a higher note, a lower note or the same note as an empty one. Say why you think so.",
+   "fair_test": "The same three steel tumblers, the same spoon, the same tap on the middle of the side and the same strength are used each time. Only the amount of water changes: empty, about one third, and about two thirds. A helper shuffles the tumblers while you shut your eyes, so you cannot see the levels. You rank them three times, because one lucky guess is possible. Luck alone would rank all three right three times running only about once in 216 tries.",
+   "results_table": [
+    "Round (1 to 3)",
+    "Your order from the lowest note to the highest",
+    "The true order (written by the helper)",
+    "All three right? (yes or no)"
+   ],
+   "materials": [
+    {
+     "item": "three steel tumblers of the same size and shape",
+     "qty": 3
+    },
+    {
+     "item": "a steel spoon",
+     "qty": 1
+    },
+    {
+     "item": "a jug of water",
+     "qty": 1
+    },
+    {
+     "item": "a folded cloth to rest each tumbler on",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the table",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table. Write how many rounds you got fully right. Then write what you think, what you saw and why. Last, write what this test cannot tell you. A tumbler shows that sound can reveal what is inside. The Sun's waves are not tapped with a spoon. They are found from tiny movements of its surface, and computers turn the pattern into a picture of the inside.",
+   "context": "In this experiment you tap three steel tumblers filled to different levels and rank them by sound with your eyes shut. You find out how scientists read the inside of the Sun from waves that ring through it, without looking at the Sun.",
+   "setup": [
+    {
+     "art": "Three steel tumblers on a folded cloth: one empty, one a third full and one two thirds full.",
+     "caption": "1. Fill the tumblers: empty, about one third and about two thirds. Put them on a folded cloth."
+    },
+    {
+     "art": "A child tapping one tumbler's side with a spoon, eyes open, with a note in the air.",
+     "caption": "2. Tap each tumbler with your eyes open and listen to the notes."
+    },
+    {
+     "art": "A child with eyes shut, tapping tumblers a helper has shuffled behind a cloth.",
+     "caption": "3. The helper shuffles the tumblers. Shut your eyes, tap each one and rank the notes."
+    },
+    {
+     "art": "A table with three rounds, and a tick or a cross in the last column.",
+     "caption": "4. Check each round and fill in the table."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 4,
+     "do": "Put the three steel tumblers on a folded cloth. Leave one empty. Fill one about a third full and the other about two thirds full. Mark the levels with a finger.",
+     "say": "Three tumblers, three levels. The rest of the test depends on keeping the taps the same.",
+     "kid": "Fill the tumblers: empty, a third, two thirds.",
+     "adult": false,
+     "parent": "Plastic or steel only, never glass. If the notes sound too alike, make the levels more different: empty, half and nearly full."
+    },
+    {
+     "id": "e2s2",
+     "mins": 3,
+     "do": "Before you tap, guess. Will more water make the note higher, lower or the same? Say why.",
+     "say": "Which tumbler do you think rings with the lowest note?",
+     "kid": "Guess which note is lowest. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Will the full tumbler ring with a higher or lower note?",
+       "good": [
+        "Any guess with a reason is fine. Most people expect a lower note, since the water is heavier."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s3",
+     "mins": 4,
+     "do": "Tap each tumbler once, on the middle of its side, with the spoon. Use the same light tap each time. Listen to each note. Say which is lowest and which is highest.",
+     "say": "Tap lightly and listen for the ring, not the knock. Try each tumbler twice.",
+     "kid": "Tap each tumbler. Listen to the notes.",
+     "adult": false,
+     "parent": "Hold the spoon loosely and let it bounce back, so the tumbler can ring. The more water, the lower the note usually is."
+    },
+    {
+     "id": "e2s4",
+     "mins": 10,
+     "do": "Round 1 to 3. The helper shuffles the tumblers behind a cloth while you shut your eyes. You tap each one, then say the order from the lowest note to the highest. The helper writes the true order. Do three rounds with a new shuffle each time.",
+     "say": "Shut your eyes. Tap each tumbler once. Say the order from the lowest to the highest.",
+     "kid": "Shut your eyes. Tap and rank the notes. Do three rounds.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How did you decide which was lowest?",
+       "good": [
+        "I listened for the deepest note. The tumbler with more water rang lower."
+       ]
+      }
+     ],
+     "parent": "The helper writes the true order in the table and does not say it until the child has ranked. Chance alone gets all three right in a round only 1 time in 6."
+    },
+    {
+     "id": "e2s5",
+     "mins": 4,
+     "do": "Count the rounds you got fully right. Say what the sound told you about the inside, and what it could not tell you.",
+     "say": "What did the note tell you about the inside? What could it not tell you?",
+     "kid": "Count your right rounds. Say what the sound told you.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did the sound tell you about the inside of the tumbler?",
+       "good": [
+        "How much water it held, without looking.",
+        "It gave clues, not a full picture of the inside."
+       ]
+      }
+     ],
+     "think": "The Sun is much too bright to look at. What else could ring through it and tell us about its inside?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Count the spots: make a Wolf number from a drawing of the Sun",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you draw imagined pictures of the Sun with groups of spots and work out the Wolf number for each. You find out how astronomers measure how busy the Sun is, without ever looking at the Sun.",
+   "materials": [
+    {
+     "item": "five sheets of paper or five paper circles about 8 centimetres wide",
+     "qty": 5
+    },
+    {
+     "item": "a pencil and coloured pencils",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    }
+   ],
+   "record": "Keep the five drawings with their Wolf numbers. Write which day was busiest and which was quietest. Write one sentence on why we count spots instead of looking at the Sun.",
+   "setup": [
+    {
+     "art": "Five paper circles drawn as imagined Suns with different numbers of spots.",
+     "caption": "1. Draw five Suns on five circles."
+    },
+    {
+     "art": "A circle with two groups of spots drawn close together and a group number written beside it.",
+     "caption": "2. Draw the spots in groups. Write the groups and the spots."
+    },
+    {
+     "art": "A small table with groups, spots and Wolf number for each of the five days.",
+     "caption": "3. Work out the Wolf number for each day."
+    },
+    {
+     "art": "The five circles laid in a row from the busiest to the quietest.",
+     "caption": "4. Put the Suns in order from busiest to quietest."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Draw five imagined Suns on five circles. Day 1 has 1 group with 3 spots. Day 2 has 3 groups with 11 spots in all. Day 3 has no spots. Day 4 has 6 groups with 24 spots in all. Day 5 has 4 groups with 15 spots in all. Put the spots in groups.",
+     "say": "The Wolf number is 10 times the number of groups, plus the number of spots. We are drawing imagined days, so nobody needs to look at the Sun.",
+     "kid": "Draw five Suns with spot groups from the list.",
+     "adult": false,
+     "parent": "Real spot counts come from pictures of the Sun taken by telescopes and spacecraft with the right filters. A family should never look at the Sun. Use a checked website such as SILSO if you want real numbers."
+    },
+    {
+     "id": "a1s2",
+     "mins": 5,
+     "do": "Work out the Wolf number for each day. Write 10 times the groups plus the spots under each drawing.",
+     "say": "Day 1: 10 times 1 group is 10, plus 3 spots is 13. Now do the other four days.",
+     "kid": "Work out the Wolf number for each Sun.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is the Wolf number for the day with 3 groups and 11 spots?",
+       "good": [
+        "41, because 10 times 3 is 30, and 30 plus 11 is 41."
+       ]
+      }
+     ],
+     "parent": "The five numbers are 13, 41, 0, 84 and 55."
+    },
+    {
+     "id": "a1s3",
+     "mins": 4,
+     "do": "Put the Suns in a row from the busiest to the quietest. Say which looks like the peak of the cycle and which looks like the low.",
+     "say": "Which day looks like the peak of the cycle? Which looks like a quiet low?",
+     "kid": "Order the Suns. Pick the peak and the low.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do astronomers count spots and not just look?",
+       "good": [
+        "Looking at the Sun harms the eyes. Pictures from telescopes and spacecraft are safe."
+       ]
+      }
+     ],
+     "think": "A day with no spots has a Wolf number of 0. What would a graph of 11 years of these numbers look like?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "The shadow clock: follow the Sun without ever looking at it",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you mark the tip of a pencil's shadow as the minutes pass. You find out how shadows show where the Sun is, and why we can learn about the Sun without looking at it.",
+   "materials": [
+    {
+     "item": "a pencil or stick about 15 centimetres long",
+     "qty": 1
+    },
+    {
+     "item": "a lump of clay or dough to hold it upright",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of paper and masking tape",
+     "qty": 1
+    },
+    {
+     "item": "a pen and a watch or phone clock",
+     "qty": 1
+    },
+    {
+     "item": "a patch of sunlight on a floor, a table or a balcony, or a torch for the backup",
+     "qty": 1,
+     "buy": "b-torch"
+    }
+   ],
+   "safety": "Never look at the Sun. Keep your back to the Sun, or face the paper, and look only at the shadow.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Stand the pencil in a patch of sunlight, mark its shadow tip three times, ten minutes apart, and write the times."
+    }
+   ],
+   "record": "Write the three times. Draw the line of three dots. Write which way the shadow moved and what that says about where the Sun went. Never write that you looked at the Sun.",
+   "setup": [
+    {
+     "art": "A pencil standing upright in clay on a sheet of paper in a patch of sunlight on a floor.",
+     "caption": "1. Tape the paper down in a sunny patch. Stand the pencil in the clay."
+    },
+    {
+     "art": "A hand marking the tip of the shadow on the paper with a dot and the time.",
+     "caption": "2. Mark the tip of the shadow with a dot. Write the time."
+    },
+    {
+     "art": "A line of three dots drawn on the paper with the times beside them.",
+     "caption": "3. Wait ten minutes and mark the tip again. Do this three times."
+    },
+    {
+     "art": "A torch on a stack of books with a pencil casting a shadow on paper.",
+     "caption": "4. Backup for a cloudy day: use a torch as the Sun."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 6,
+     "do": "Find a patch of sunlight on a floor, a table or a balcony. Tape the paper down in it. Stand the pencil upright in the clay near the middle of the paper. Mark the tip of its shadow with a dot, and write the time. Keep your eyes on the paper and never look at the Sun.",
+     "say": "The shadow is the Sun's message. We read it from the paper. Never look up at the Sun to check.",
+     "kid": "Tape the paper in the sunlight. Stand the pencil up. Mark the shadow tip.",
+     "adult": false,
+     "parent": "Do not move the paper or the pencil during the 20 minutes. If the day is cloudy, put a torch on a pile of books about 60 centimetres from the pencil. Move it a few centimetres along an arc every ten minutes, as the Sun moves."
+    },
+    {
+     "id": "a2s2",
+     "mins": 10,
+     "do": "Wait ten minutes. Mark the shadow tip again and write the time. Wait ten more minutes and mark it a third time. Do not move the paper.",
+     "say": "Look only at the paper. Where has the shadow tip moved since the last dot?",
+     "kid": "Wait. Mark the shadow tip again. Do it three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which way did the shadow move, and which way did the Sun move?",
+       "good": [
+        "The shadow moved one way across the paper, and the Sun moved the other way.",
+        "The Earth turns, so the Sun seems to move across the sky."
+       ]
+      }
+     ],
+     "wait": "Wait ten minutes between each mark"
+    },
+    {
+     "id": "a2s3",
+     "mins": 4,
+     "do": "Draw a line through the three dots. Measure how far the tip moved in 20 minutes. Work out how far it would move in an hour, if it kept going at the same pace.",
+     "say": "The shadow moves slowly but steadily. How far would it go in one hour?",
+     "kid": "Join the dots. Work out the move in one hour.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "If the tip moved 2 centimetres in 20 minutes, how far in an hour?",
+       "good": [
+        "6 centimetres, since an hour is three lots of 20 minutes."
+       ]
+      }
+     ],
+     "think": "Which other things can we learn about the Sun by looking at where something else goes, and not at the Sun itself?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The Sun on a string: a quarter Sun at 1 centimetre for 10,000 kilometres",
+   "days": 3,
+   "mins": 75,
+   "context": "In this project you draw a quarter of the Sun on a big sheet, with its core, a middle layer and its surface. One centimetre stands for 10,000 kilometres. You find out how big the core is and how small the Earth is.",
+   "materials": [
+    {
+     "item": "a big sheet of chart paper about 70 centimetres square, or newspaper taped together",
+     "qty": 1,
+     "buy": "b-paper"
+    },
+    {
+     "item": "a long piece of string about 80 centimetres and a pencil",
+     "qty": 1,
+     "buy": "b-string"
+    },
+    {
+     "item": "coloured pencils or crayons",
+     "qty": 6
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a small piece of paper for a 1.3 centimetre Earth",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Pin the string at a corner and draw the quarter circles for the surface, the boiling layer and the core."
+    },
+    {
+     "day": 2,
+     "mins": 25,
+     "what": "Label each layer with its heat and density, and add a sunspot pair the width of the Earth."
+    },
+    {
+     "day": 3,
+     "mins": 25,
+     "what": "Add the Earth, a path of 30 coin-walk steps starting in the core, and the label for the Earth's distance."
+    }
+   ],
+   "record": "Keep the poster. Write the scale on it. Write how wide the Sun is on the poster and how far away the Earth would be. Then write what the coin-walk path shows.",
+   "setup": [
+    {
+     "art": "A corner of a big sheet with a string pinned at the corner and a pencil drawing a quarter circle of radius 70 centimetres.",
+     "caption": "1. Day 1: pin the string at the corner. Draw the Sun's surface as a quarter circle 70 centimetres out."
+    },
+    {
+     "art": "Three quarter circles at 17, 49 and 70 centimetres, with the layers coloured white, orange and yellow.",
+     "caption": "2. Day 1: draw the gas layer at 49 centimetres and the core at 17 centimetres."
+    },
+    {
+     "art": "Labels beside each layer with numbers and a small pair of sunspots.",
+     "caption": "3. Day 2: label each layer and draw a sunspot pair."
+    },
+    {
+     "art": "A tiny Earth disc beside the Sun and a note saying it is 150 metres away.",
+     "caption": "4. Day 3: add the Earth and the coin-walk path."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 25,
+     "do": "Tape the sheet down. Pin one end of the string at a corner of the sheet. Tie a pencil at 70 centimetres and draw a quarter circle. That is the Sun's surface, because 1 centimetre stands for 10,000 kilometres. Draw a second quarter circle at 49 centimetres for the start of the layer where hot plasma rises and cool plasma sinks. Draw a third at 17 centimetres for the core.",
+     "say": "The Sun is about 1.39 million kilometres wide. At this scale a whole Sun would be 139 centimetres across, so we draw a quarter of it.",
+     "kid": "Draw three quarter circles with the string: 70, 49 and 17 centimetres.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How wide is the whole Sun on this scale?",
+       "good": [
+        "About 139 centimetres, which is more than a metre.",
+        "The Sun is twice the radius, so the diameter is 2 times 70 centimetres."
+       ]
+      }
+     ],
+     "parent": "The Sun's radius is about 696,000 kilometres, which is 69.6 centimetres at this scale. The layer where gas rises and sinks starts about 70 percent of the way out, which is about 49 centimetres. The core is about a quarter of the way out, which is about 17 centimetres.",
+     "wait": "Do this on day 1"
+    },
+    {
+     "id": "p1s2",
+     "mins": 25,
+     "do": "Write beside the core: about 15 million degrees Celsius and 150 times as dense as water. Write beside the middle layer: hot plasma rises and cool plasma sinks. Write beside the surface: about 5,500 degrees Celsius. Draw a pair of sunspots joined by a loop. Make each spot 1.3 centimetres wide, the width of the Earth at this scale.",
+     "say": "The core is small but holds about a third of the Sun's mass. The hottest, densest part is the smallest.",
+     "kid": "Label the layers. Draw a sunspot pair 1.3 centimetres wide.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How wide is the core on your poster?",
+       "good": [
+        "About 35 centimetres, which is twice 17 centimetres.",
+        "The core is small but dense and hot."
+       ]
+      }
+     ],
+     "parent": "A spot pair as wide as the Earth is a fair size. Never look at the Sun to see spots. Use photographs from spacecraft.",
+     "wait": "Do this on day 2"
+    },
+    {
+     "id": "p1s3",
+     "mins": 25,
+     "do": "Cut a paper circle 1.3 centimetres wide for the Earth. Stick it beside the Sun with a note that says: 150 metres away at this scale. Then, starting in the core, draw a coin-walk path of 30 steps with 1 centimetre between dots. Draw a straight line with the same number of steps beside it.",
+     "say": "The Earth is tiny beside the Sun. And light does not go straight. The wandering path shows how little distance it gains in 30 steps.",
+     "kid": "Add the Earth and a 30-step coin-walk path from the core.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How far did the wandering path get in 30 steps, and the straight path?",
+       "good": [
+        "The straight path gets 30 centimetres. The wandering path usually gets only about 5 or 6 centimetres from the start.",
+        "A random walk gets far less far than a straight one."
+       ]
+      }
+     ],
+     "parent": "At this scale the Earth is 1.3 centimetres wide. It is about 150 million kilometres from the Sun, which is 15,000 centimetres, or 150 metres.",
+     "think": "The real light takes about 100,000 years to climb out. What would your poster need to show how many steps that is?",
+     "wait": "Do this on day 3"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "The twist launcher: store twist, then let it go in one flick",
+   "mins": 35,
+   "context": "This is a design problem. You build a launcher that stores twist in a rubber band and lets it go to throw a soft paper ball. You find out how the Sun stores energy in twisted magnetic loops and lets it go in a flare.",
+   "problem": "Build a launcher that stores twist in a rubber band and flings a soft paper ball as far as it can. Count the twists and measure how far the ball goes. There is more than one good way.",
+   "constraints": [
+    "Use only things you can find at home. Use no flame and nothing that plugs into the wall.",
+    "Use a paper ball bigger than a small plum, made of loose newspaper, and nothing hard.",
+    "Aim away from people and other animals. Never stretch a band to more than twice its length.",
+    "Try at least three numbers of twists and write the distance each time."
+   ],
+   "materials": [
+    {
+     "item": "thick rubber bands",
+     "qty": 4,
+     "buy": "b-bands"
+    },
+    {
+     "item": "two pencils or ice-cream sticks",
+     "qty": 2
+    },
+    {
+     "item": "a plastic spoon or a ruler for the arm",
+     "qty": 1
+    },
+    {
+     "item": "a small cardboard box or a stack of books for the base",
+     "qty": 1
+    },
+    {
+     "item": "masking tape",
+     "qty": 1
+    },
+    {
+     "item": "newspaper for paper balls",
+     "qty": 1
+    },
+    {
+     "item": "a measuring tape",
+     "qty": 1,
+     "buy": "b-tape"
+    }
+   ],
+   "safety": "A rubber band can snap. Hold it away from your face. Aim only at an open space, and never at a person or another animal.",
+   "setup": [
+    {
+     "art": "Two pencils taped upright to a box with a rubber band stretched across them and a plastic spoon through the middle of the band.",
+     "caption": "1. Tape two pencils upright to the box. Stretch a rubber band between them. Slide the spoon handle through the band."
+    },
+    {
+     "art": "A spoon turned back two full turns so the band is twisted, held against a block.",
+     "caption": "2. Turn the spoon back to twist the band. Hold it against a block."
+    },
+    {
+     "art": "A paper ball in the spoon and the spoon flicking forward, with a dotted line to where the ball lands.",
+     "caption": "3. Put a paper ball in the spoon. Let go and measure how far it flies."
+    },
+    {
+     "art": "A table of twists and distances in a column.",
+     "caption": "4. Try more or fewer twists and write the distances."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 9,
+     "do": "Tape two pencils upright to the box, about 10 centimetres apart. Stretch a rubber band between them, near the top. Push the spoon handle through the middle of the band. The spoon now sits like a lever across the box.",
+     "say": "The band is the store. Twisting it will store energy, as the Sun's loops do when the gas winds them up.",
+     "kid": "Tape two pencils up. Stretch a band. Slide the spoon through.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think twisting the band will do?",
+       "good": [
+        "It will store a push that comes out when you let go."
+       ]
+      }
+     ],
+     "parent": "Keep the band low enough that you do not stretch it past twice its length. A grown-up helps children under 8. If the arm will not hold, wrap the band twice."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Turn the spoon back one full turn so the band twists. Hold it against a block, put a paper ball in the bowl of the spoon, and let go. Measure how far the ball goes. Do this with two, three and four turns.",
+     "say": "Count the turns each time. Let the spoon go suddenly. What happens to the distance as you add turns?",
+     "kid": "Twist the spoon back. Put a ball in. Let go.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How does the distance change with more turns?",
+       "good": [
+        "It gets longer, up to a point. A very tight band may slip or snap."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try surprising fixes. Use two bands side by side. Make the arm longer with a ruler. Add a stop block so the spoon lets go at a better angle. Test each change with the same ball and three tries, and write the distances.",
+     "say": "Change one thing at a time. Which change gave the biggest gain?",
+     "kid": "Change one thing. Test with three tries.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which change made the ball go farthest?",
+       "good": [
+        "Any change that stores more twist or lets go at a better angle can help.",
+        "Changing two things at once makes it hard to know which helped."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s4",
+     "mins": 6,
+     "do": "Choose your best launcher. Draw it. Write how many twists it used and how far it threw. Say how the Sun's loops are like and unlike your launcher.",
+     "say": "What does a flare have in common with your launcher? What is different?",
+     "kid": "Draw your best launcher. Compare it with a flare.",
+     "adult": false,
+     "think": "A flare gives out its stored energy in minutes. What would happen to your launcher if the band stored twist for a year before letting go?"
+    }
+   ],
+   "general": [
+    "Twist a rubber band by turning a lever, and let it go suddenly.",
+    "Add a stop block so that the arm swings through a set angle.",
+    "Count the twists and test each number three times."
+   ],
+   "creative": [
+    "Use two bands side by side to store twice as much twist.",
+    "Make the arm longer so the ball leaves faster.",
+    "Make the arm and base from a folded card, and pad the stop with cloth to make the launcher quieter."
+   ],
+   "your_turn": "Design a launcher that sends a paper ball into a bucket 1.5 metres away every time. Draw it, test it ten times and count the hits."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Journey Times: a card game with 13 journeys to and from the Sun",
+   "mins": 25,
+   "players": "1 to 4 players. A parent and a child are enough. One child can also play alone against the backs of the cards.",
+   "context": "In this card game you place journeys in order from the shortest time to the longest. You find out how different the times are, from 2 seconds to 100,000 years, and why sunlight has two ages.",
+   "setup": [
+    {
+     "art": "A table with one journey card face up in the middle and a pile of other cards in hands.",
+     "caption": "1. Cut out the 13 cards. Lay the jet plane card in the middle of the table, time side up."
+    },
+    {
+     "art": "Each player holding the same number of journey cards, backs towards the others.",
+     "caption": "2. Deal the other 12 cards. With 2 players each has 6, with 3 players 4 and with 4 players 3."
+    },
+    {
+     "art": "A player reading a card aloud and placing it left or right of the plane card.",
+     "caption": "3. Take turns. Read your card aloud and place it in the line where you think it belongs, shortest time on the left."
+    },
+    {
+     "art": "The placed card turned over to show the real time and the line growing.",
+     "caption": "4. Others check the back. A right card stays in the line, face up. A wrong card goes to a tricky pile."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "12 journey cards to deal, with the time on the back",
+     "items": [
+      {
+       "f": "Journey card. A neutrino travelling from the Sun's core out to the Sun's surface, about 700,000 kilometres.",
+       "b": "It would take about 2 seconds."
+      },
+      {
+       "f": "Journey card. Light travelling from the Sun's surface to the Earth.",
+       "b": "It would take about 8 minutes."
+      },
+      {
+       "f": "Journey card. A fast storm cloud from the Sun, travelling to the Earth.",
+       "b": "It would take about 17 hours."
+      },
+      {
+       "f": "Journey card. A slow storm cloud from the Sun, travelling to the Earth.",
+       "b": "It would take about 3 and a half days."
+      },
+      {
+       "f": "Journey card. The Parker Solar Probe at its top speed of 690,000 kilometres each hour, flying from the Earth to the Sun.",
+       "b": "It would take about 9 days."
+      },
+      {
+       "f": "Journey card. A rocket leaving at 11 kilometres each second, flying from the Earth to the Sun.",
+       "b": "It would take about 155 days."
+      },
+      {
+       "f": "Journey card. Sound, if it could cross empty space at about 1,235 kilometres each hour, going from the Sun to the Earth.",
+       "b": "It would take about 14 years."
+      },
+      {
+       "f": "Journey card. A fast train at 300 kilometres each hour, going from the Earth to the Sun.",
+       "b": "It would take about 57 years."
+      },
+      {
+       "f": "Journey card. A car at 100 kilometres each hour, driving from the Earth to the Sun.",
+       "b": "It would take about 171 years."
+      },
+      {
+       "f": "Journey card. A cyclist at 20 kilometres each hour, riding from the Earth to the Sun.",
+       "b": "It would take about 853 years."
+      },
+      {
+       "f": "Journey card. A person walking at 5 kilometres each hour, going from the Earth to the Sun.",
+       "b": "It would take about 3,400 years."
+      },
+      {
+       "f": "Journey card. Light from the Sun's core, wandering at random out to the Sun's surface.",
+       "b": "It would take about 100,000 years."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "1 starting card, the jet plane, with the time on the back",
+     "items": [
+      {
+       "f": "Journey card. A jet plane at 900 kilometres each hour, flying from the Earth to the Sun.",
+       "b": "It would take about 19 years."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a row for each player and a mark for each right card",
+     "items": [
+      "Player 1. Right cards and total.",
+      "Player 2. Right cards and total.",
+      "Player 3. Right cards and total.",
+      "Player 4. Right cards and total."
+     ]
+    }
+   ],
+   "rules": [
+    "These journeys are imagined, except the neutrino, the light, the storm clouds and the Parker Solar Probe, which are real. The Earth is about 150 million kilometres from the Sun.",
+    "Lay the jet plane card in the middle of the table, with its time side up. It starts the line. The line runs from the shortest time on the left to the longest time on the right.",
+    "Shuffle the other 12 cards and deal them all out. With 2 players each has 6 cards, with 3 players 4 cards, and with 4 players 3 cards. Look at your cards but keep the backs hidden from the others.",
+    "Take turns. On your turn, read one of your cards aloud and put it in the line where you think it belongs. Put it between two cards already in the line, or at either end. Do not turn it over yet.",
+    "Everyone else now looks at the time on the back of your card and on its two neighbours. If your card fits between them, turn it time side up and keep it in the line. You score 1 point.",
+    "If your card is wrong, take it out and put it in the tricky pile. It scores nothing and is not used again. Then the next player takes a turn.",
+    "The game ends when everyone has played all their cards. Everyone has the same number of cards, so everyone has the same number of turns. The player with the most points wins. If players tie, they all win.",
+    "Playing alone, deal yourself all 12 cards. Place them one at a time, checking each against its neighbours. Score 1 point for each right card out of 12, and try to beat your score next time."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 13 cards. Lay the jet plane card in the middle, time side up. Shuffle the other 12 cards and deal them out equally.",
+     "say": "These are journeys from the Sun to the Earth, or out of the Sun. The shortest is on the left.",
+     "kid": "Cut out the cards. Lay down the jet plane card. Deal the rest.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. The car, jet, train and walker are imagined, as nobody can travel to the Sun that way. Their times come from distance divided by speed."
+    },
+    {
+     "id": "g1s2",
+     "mins": 14,
+     "do": "Play the first rounds. Read your card aloud and place it in the line. Everyone checks the back. A right card stays in the line, and a wrong card goes to the tricky pile.",
+     "say": "Think about speed and distance. Is the journey faster or slower than a plane? Place your card.",
+     "kid": "Read a card. Place it in the line. Check the back.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A car goes at 100 kilometres each hour and a jet at 900. Which takes longer to reach the Sun?",
+       "good": [
+        "The car, because it is slower over the same distance.",
+        "The car takes about 9 times as long, about 171 years against 19."
+       ]
+      }
+     ],
+     "think": "Which cards were hardest to place, and why?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 6,
+     "do": "Finish the cards. Add up the points. Look at the whole line, from 2 seconds to 100,000 years. Find the two journeys that are both part of sunlight.",
+     "say": "Which two cards are both part of sunlight? Why is one so short and one so long?",
+     "kid": "Finish. Add up points. Find the two sunlight cards.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which two cards are both part of sunlight, and what is the gap between them?",
+       "good": [
+        "Light's trip from the Sun to the Earth takes 8 minutes. Its wandering climb out of the core takes about 100,000 years.",
+        "The climb is billions of times longer than the trip across space."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "The Sun's average density is only 1.4 times water's, yet its core is about 150 times as dense. What explains this?",
+   "opts": [
+    "The core is lighter than the surface",
+    "The outer layers are far thinner than the core",
+    "The Sun is hollow in the middle",
+    "Density never changes inside a star"
+   ],
+   "a": 1,
+   "why": "Most of the Sun's volume is its thin outer layers, which pull the average down. The core is small but squeezed hard. If you chose hollow, the pressure in the middle says the opposite.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "What squeezes the gas at the middle of the Sun so hard?",
+   "opts": [
+    "A hard shell around the Sun",
+    "The Sun's spin",
+    "The pull of the Earth",
+    "The weight of all the layers above it"
+   ],
+   "a": 3,
+   "why": "Gravity pulls every layer down, and the layers above press on those below, so the pressure grows towards the centre. The Sun has no shell, and the Earth's pull is tiny.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Four hydrogen nuclei make one helium nucleus that is a little lighter. Where does the missing mass go?",
+   "opts": [
+    "It leaves as light and heat",
+    "It stays hidden inside the helium",
+    "It turns into more hydrogen",
+    "It sinks into the Earth"
+   ],
+   "a": 0,
+   "why": "Einstein's rule says mass can leave as heat and light. About 0.7 percent of the hydrogen's mass goes this way, and that is why the Sun shines.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "The Sun loses about 4 million tonnes every second. Why can it still shine for billions of years?",
+   "opts": [
+    "The lost mass is replaced from space",
+    "It does not lose any mass",
+    "Its mass is so huge that this is a tiny share",
+    "Fusion makes new mass"
+   ],
+   "a": 2,
+   "why": "The Sun is so heavy that even billions of years of loss is a tiny share of its mass. If you chose replaced, nothing falls in to refill it.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why do neutrinos give news of the core now, but sunlight does not?",
+   "opts": [
+    "Light is not made in the core",
+    "Light is too slow to cross space",
+    "Neutrinos are made at the surface",
+    "Light needs thousands of years to climb out"
+   ],
+   "a": 3,
+   "why": "Light from the core zigzags for many thousands of years before it leaves, so it tells what the core did long ago. Neutrinos leave in about 2 seconds.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Detectors for the Sun's neutrinos sit deep underground. Why?",
+   "opts": [
+    "Neutrinos only exist underground",
+    "Rock above blocks other particles that would swamp the signal",
+    "Rock makes the neutrinos",
+    "The Sun is closer from underground"
+   ],
+   "a": 1,
+   "why": "Particles from space are stopped by the rock, but neutrinos pass through almost anything. So deep in a mine the few neutrinos from the Sun stand out.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A counter takes about 10 steps to leave a box 3 squares wide. About how many steps for a box 6 squares wide?",
+   "opts": [
+    "About 20",
+    "About 25",
+    "About 40",
+    "About 80"
+   ],
+   "a": 2,
+   "why": "A random walk takes about the square of the size. Doubling the width multiplies the steps by about 4, so 10 becomes about 40. A straight walk would double it to 20.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why does light inside the Sun take far longer than 2 seconds to leave?",
+   "opts": [
+    "Each step goes in a new random direction",
+    "Light moves slowly inside the Sun",
+    "The Sun's gas stops light for good",
+    "Light waits for the Sun to turn"
+   ],
+   "a": 0,
+   "why": "Light always moves at its top speed between steps. But it is soaked up and sent out again in a random direction, so the path zigzags and is very long.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "How do scientists learn what is inside the Sun?",
+   "opts": [
+    "By sending a spacecraft into the core",
+    "From sound waves that shake its surface and from neutrinos",
+    "By looking at it through a very dark filter",
+    "By cutting off a sample of the Sun"
+   ],
+   "a": 1,
+   "why": "Nobody can go inside the Sun, and nobody should look at it, even through a filter. Waves, particles and sums give the clues.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why do sunspots come in pairs?",
+   "opts": [
+    "Each spot needs a partner to stay cool",
+    "Spots are planets crossing in pairs",
+    "The Sun spins in pairs",
+    "A magnetic loop leaves the surface at one end and returns at the other"
+   ],
+   "a": 3,
+   "why": "A rising loop of field slows the boiling where it passes through the surface, at both ends. The two spots have opposite poles, like the ends of a horseshoe magnet.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "What twists the Sun's magnetic field into a tangle?",
+   "opts": [
+    "The equator spins faster than the poles",
+    "The Earth's magnetic field",
+    "The Moon's pull",
+    "The Sun spins as one solid ball"
+   ],
+   "a": 0,
+   "why": "The middle of the Sun turns once in about 25 days and the poles in about 35, so the gas winds the field round it. If the Sun spun like a solid ball, there would be no winding.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "At the peak of the cycle the Sun shines slightly brighter, though spots are dark. Why?",
+   "opts": [
+    "Spots are not really dark",
+    "The spots give out extra light",
+    "Bright patches round the spots add more than the spots take away",
+    "The Sun comes closer to the Earth"
+   ],
+   "a": 2,
+   "why": "Faculae, the bright patches that go with spots, add more light than the dark spots remove. The net change is small but real.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A friend says sunspots caused today's warming. Which fact goes against this?",
+   "opts": [
+    "Spots only appear in winter",
+    "The Sun's light has not risen since the 1980s, yet Earth warmed",
+    "The Sun has no effect on the Earth",
+    "The warming is only in cities"
+   ],
+   "a": 1,
+   "why": "The Sun's light is the engine of the climate, but satellites show no rise in its output since the 1980s. Extra carbon dioxide explains the warming.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these is a question that nobody can answer yet?",
+   "opts": [
+    "How much of the Sun is made of heavy atoms",
+    "How wide the Sun is",
+    "Whether the core is plasma",
+    "Where the Sun's neutrinos are made"
+   ],
+   "a": 0,
+   "why": "Two careful methods give different shares of heavy atoms, and the argument is open. The width, the plasma and the neutrinos' birthplace are all measured.",
+   "outcome": 7
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "The core, the long walk of light and the Sun's spots (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks what the core is like, how light and neutrinos leave it, and how sunspots and the cycle arise.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which is true of the Sun's core compared with its surface?",
+     "opts": [
+      "It is cooler but denser",
+      "It is hotter but thinner",
+      "It is far hotter and denser",
+      "It is about the same"
+     ],
+     "a": 2,
+     "why": "The core is about 15 million degrees Celsius and 150 times as dense as water. The surface is about 5,500 degrees and very thin.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "The weight of the layers above makes the ____ at the Sun's middle very high.",
+     "a": [
+      "pressure"
+     ],
+     "why": "Gravity pulls the layers inward, and their weight presses on the layers below, so the pressure grows towards the middle.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Fusion happens all through the Sun, and not only in the core.",
+     "a": false,
+     "why": "False. Only the core is hot and squeezed enough. Outside the core it is too cool for fusion.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "600 million tonnes of hydrogen fuse each second. 0.7 percent of that leaves as light. How many million tonnes?",
+     "a": 4.2,
+     "why": "600 million times 0.007 is 4.2 million tonnes each second.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each message from the Sun to how long it takes.",
+     "pairs": [
+      [
+       "A neutrino made in the core",
+       "About 2 seconds to leave the Sun"
+      ],
+      [
+       "Light made in the core",
+       "About 100,000 years to leave the Sun"
+      ],
+      [
+       "Light from the Sun's surface",
+       "About 8 minutes to reach the Earth"
+      ]
+     ],
+     "a": "as given",
+     "why": "Neutrinos barely touch anything. Light zigzags. Once light reaches the surface, the trip across space is quick.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A note passed hand to hand through a crowd takes far longer than a straight run. Why?",
+     "opts": [
+      "Each person passes it in a random direction",
+      "The note is heavy",
+      "Nobody wants to pass it",
+      "The crowd moves the note slowly"
+     ],
+     "a": 0,
+     "why": "The note keeps wandering, as light does inside the Sun. The speed of each hand is fine, but the path is long and tangled.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from the shortest time to the longest.",
+     "a": [
+      "A neutrino leaving the core",
+      "Light crossing from the Sun to the Earth",
+      "Light climbing out of the core"
+     ],
+     "why": "Neutrinos leave in about 2 seconds. Light needs 8 minutes for the trip to the Earth. Light needs about 100,000 years to climb out of the core.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each thing by whether the Sun's magnetic field makes it.",
+     "cats": [
+      "Made by the magnetic field",
+      "Not made by it"
+     ],
+     "items": [
+      [
+       "A sunspot",
+       "Made by the magnetic field"
+      ],
+      [
+       "A flare",
+       "Made by the magnetic field"
+      ],
+      [
+       "A storm cloud, or CME",
+       "Made by the magnetic field"
+      ],
+      [
+       "Fusion in the core",
+       "Not made by it"
+      ],
+      [
+       "Neutrinos",
+       "Not made by it"
+      ]
+     ],
+     "a": "as given",
+     "why": "Spots, flares and storm clouds come from twisted loops of field. Fusion and neutrinos come from the nuclei in the core.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A doctor's scan uses sound to see inside a body. How is studying the Sun's sound waves like it?",
+     "lines": 3,
+     "a": "Answers vary. Both use waves that pass through a thing and come back changed. The change shows what lies inside without opening it.",
+     "why": "Sound travels differently through different materials, so the signal carries a picture of the inside.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a magnetic loop leaving the Sun and the two sunspots where its ends cross the surface. Mark north and south.",
+     "a": "A loop rising from the Sun's surface with a spot at each end. One spot is marked north and the other is marked south.",
+     "why": "The two ends of a loop have opposite poles, as the ends of a horseshoe magnet do.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "About how long is the sunspot cycle?",
+     "opts": [
+      "About 1 year",
+      "About 100 years",
+      "About 1 month",
+      "About 11 years"
+     ],
+     "a": 3,
+     "why": "The number of spots rises and falls about every 11 years, though single cycles run from about 9 to 14 years.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Scientists have fully solved how the Sun's cycle works.",
+     "a": false,
+     "why": "False. The Babcock-Leighton idea, a layer at the base of the boiling zone and turbulence are all argued, and forecasts of cycle strength often miss.",
+     "outcome": 7
+    },
+    {
+     "t": "label",
+     "p": "Draw the Sun cut open. Label the core, the boiling layer and the surface.",
+     "a": "A circle with a small bright core at the centre and a large boiling layer starting about 70 percent of the way out. The surface is at the edge, and each part has its label.",
+     "why": "The core is small and hot. The boiling layer carries heat the last part of the way. The surface is where light leaves.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "Does the sunspot cycle change India's monsoon?",
+     "views": [
+      {
+       "who": "H. N. Bhalme and colleagues, in the 1980s",
+       "says": "They found that droughts in India seemed more likely at some phases of the cycle. They said the pattern was worth testing further."
+      },
+      {
+       "who": "Most monsoon researchers today",
+       "says": "The monsoon follows ocean heat and winds, especially El Nino. The link to sunspots is weak, shifts from decade to decade and is not used in forecasts."
+      }
+     ],
+     "ask": "What evidence would you need to decide?",
+     "a": "Answers vary. A good answer asks for long records, many places, and a test that works in new years.",
+     "why": "A pattern that fits some years and not others is a question, not an answer.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Lightning, a tube light, the Sun, a steel spoon.",
+     "a": "A steel spoon",
+     "why": "Lightning, a tube light and the Sun all hold plasma. A steel spoon is a solid.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Numbers, storms and what changes the Earth's sunlight (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet uses numbers to work with neutrinos, the speed of light and flare classes, and asks what the Sun's changes do.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A counter leaves a box 3 squares wide in about 10 steps. About how many for a box 12 squares wide?",
+     "opts": [
+      "About 40",
+      "About 160",
+      "About 80",
+      "About 400"
+     ],
+     "a": 1,
+     "why": "The box is 4 times as wide, so the steps grow about 4 times 4, which is 16 times. 16 times 10 is about 160.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "Each second 65 billion neutrinos pass through 1 square centimetre. How many billion pass through it in 2 seconds?",
+     "a": [
+      "130"
+     ],
+     "why": "65 billion times 2 is 130 billion. You feel nothing, because they almost never bump into anything.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "The Sun loses 4 million tonnes each second, so it will run out of fuel within a few thousand years.",
+     "a": false,
+     "why": "False. The Sun is so heavy that it has lost only about 3 parts in 10,000 of its mass in 4.6 billion years.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Why are the six GONG stations spread round the world?",
+     "opts": [
+      "Sound waves only travel round the Earth",
+      "Each station watches a different Sun",
+      "The Sun moves between the stations",
+      "So one of them always sees the Sun in daylight"
+     ],
+     "a": 3,
+     "why": "The Sun's surface rises and falls all the time. With stations round the world, one station is always in daylight, so the waves can be watched without a break.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each thing to what it is.",
+     "pairs": [
+      [
+       "Sunspot",
+       "A cooler dark patch where a strong field slows the boiling"
+      ],
+      [
+       "Flare",
+       "A burst of light when magnetic loops snap and join"
+      ],
+      [
+       "CME",
+       "A huge cloud of plasma thrown off the Sun"
+      ],
+      [
+       "Aurora",
+       "Glowing light where Sun's particles hit the Earth's upper air"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each is a different result of the Sun's magnetic field and charged particles, at different places and times.",
+     "outcome": 5
+    },
+    {
+     "t": "sort",
+     "p": "Sort each claim by whether measurements support it.",
+     "cats": [
+      "Supported by measurements",
+      "Not supported"
+     ],
+     "items": [
+      [
+       "A spotty Sun shines slightly brighter",
+       "Supported by measurements"
+      ],
+      [
+       "The Sun's ultraviolet light changes more than its total light",
+       "Supported by measurements"
+      ],
+      [
+       "The Sun's light has risen steadily since the 1980s",
+       "Not supported"
+      ],
+      [
+       "The Sun's changes explain most of the warming since the 1800s",
+       "Not supported"
+      ]
+     ],
+     "a": "as given",
+     "why": "Satellites show that the Sun is about 0.1 percent brighter at the peak, and its output has not risen since the 1980s. So its changes cannot explain recent warming.",
+     "outcome": 6
+    },
+    {
+     "t": "order",
+     "p": "Put the parts of a storm in the order they reach the Earth.",
+     "a": [
+      "Light and X-rays of the flare",
+      "Fast charged particles",
+      "A fast cloud of plasma",
+      "A slow cloud of plasma"
+     ],
+     "why": "Light takes 8 minutes. Fast particles follow in minutes to hours. A fast cloud takes 15 to 20 hours and a slow cloud takes three to four days.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "One flare is class M5 and another is class M1. How many times stronger is the M5?",
+     "opts": [
+      "5 times",
+      "10 times",
+      "50 times",
+      "2 times"
+     ],
+     "a": 0,
+     "why": "Within a class, the number multiplies. M5 is 5 times M1. A change of class, such as M to X, is 10 times.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "Light crosses 700,000 kilometres, the Sun's radius, at 300,000 kilometres each second. About how many seconds?",
+     "a": 2,
+     "why": "700,000 divided by 300,000 is about 2.3, which is about 2 seconds.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A friend says, 'Sunspots are dark, so a spotty Sun must be dimmer.' How could you test this?",
+     "lines": 3,
+     "a": "Answers vary. A good answer measures the Sun's total light from a satellite over many years and compares it with the sunspot number.",
+     "why": "Satellites show the Sun is about 0.1 percent brighter near the peak, so the idea fails the test.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a coin-walk path and a straight path of the same number of steps. Show which one gets farther from the start.",
+     "a": "Two paths from the same dot. The straight path ends far away. The wandering path ends close to the start.",
+     "why": "A random walk gets far less far than a straight one with the same number of steps.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Two careful methods give different shares of heavy atoms in the Sun. What does that tell us?",
+     "opts": [
+      "Both measurements must be wrong",
+      "The Sun's make-up changes every day",
+      "Something is still missing in a model or a method",
+      "Scientists do not measure it"
+     ],
+     "a": 2,
+     "why": "An honest mismatch is a sign that something is not yet understood. Nobody yet knows which method, or which model, is missing a piece.",
+     "outcome": 7
+    },
+    {
+     "t": "truefalse",
+     "p": "Tree rings prove that the Sun made a giant flare in 774 or 775 CE.",
+     "a": false,
+     "why": "False. The jump is real, but a giant flare is one idea and a burst from far away is another.",
+     "outcome": 7
+    },
+    {
+     "t": "perspective",
+     "p": "What caused the cold years of the Maunder Minimum?",
+     "views": [
+      {
+       "who": "John Eddy, in 1976",
+       "says": "The quiet Sun and Europe's cold years went together, so a weaker Sun may have chilled the Earth a little."
+      },
+      {
+       "who": "Climate historians who study volcanoes and oceans",
+       "says": "Big eruptions put dust into the air and cool the world for a few years, and they fit the cold decades better than the Sun does."
+      }
+     ],
+     "ask": "What would help to decide between them?",
+     "a": "Answers vary. A good answer asks for better records of volcanoes, ocean changes and the Sun's activity.",
+     "why": "Several causes may have added up. The Sun may have added a small part.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Flare, CME, sunspot, neutrino.",
+     "a": "Neutrino",
+     "why": "A flare, a CME and a sunspot all come from twisted magnetic field. A neutrino comes from fusion in the core.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty arguments, minima and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks you to find flaws, work with huge numbers and weigh open questions about the Sun.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A friend says light takes 100,000 years to leave the Sun because it moves slowly inside. What is wrong?",
+     "opts": [
+      "Light does not move inside the Sun",
+      "Light stops until the Sun spins",
+      "Light moves faster inside the Sun",
+      "Its speed is the same, but the path is long and zigzag"
+     ],
+     "a": 3,
+     "why": "Between steps, light moves at full speed. The delay comes from the huge number of random steps, as with the coin walk.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "How many billion millimetres are in 696,000 kilometres? (1 kilometre is 1 million millimetres.)",
+     "a": 696,
+     "why": "696,000 kilometres is 696 billion millimetres. So the walk is about 696 billion times longer, which turns 2 seconds into tens of thousands of years.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Helioseismology works by looking at the Sun through a very dark filter.",
+     "a": false,
+     "why": "False. It measures the tiny up-and-down movements of the surface that sound waves make. Instruments do this, and nobody needs to look at the Sun.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Why do the two spots of a sunspot pair have opposite poles?",
+     "opts": [
+      "They are the two ends of one magnetic loop",
+      "Each spot is a separate magnet",
+      "The Sun has two poles only",
+      "One spot is hot and one is cold"
+     ],
+     "a": 0,
+     "why": "A loop of field comes out of the surface at one spot and goes back in at the other, as the ends of a horseshoe magnet.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A flare lets go in minutes what the Sun built up over days. Use a twisted rubber band to explain.",
+     "lines": 4,
+     "a": "Answers vary. Each twist stores a little tension in the band. After many twists the band holds a lot. Letting go gives it all out at once. The Sun's field is wound up the same way and snaps in a flare.",
+     "why": "Stored energy can be released much faster than it was stored.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put the steps that make a flare in order.",
+     "a": [
+      "Gas drags the field and winds it",
+      "Loops of field rise through the surface as spots",
+      "Two opposite loops are pushed together",
+      "The loops snap and join in a new shape",
+      "Stored energy is let go as a flare"
+     ],
+     "why": "A flare needs the field to be wound, to rise, to be pushed together, and then to reconnect.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each change to its size.",
+     "pairs": [
+      [
+       "The Sun's total light over a cycle",
+       "About 0.1 percent"
+      ],
+      [
+       "The Sun's ultraviolet light over a cycle",
+       "A few percent"
+      ],
+      [
+       "The Earth's change between January and July",
+       "About 7 percent in the sunlight received"
+      ]
+     ],
+     "a": "as given",
+     "why": "The Earth's changing distance changes the sunlight by far more than the Sun's cycle does.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Earth's distance changes sunlight by 7 percent, and the Sun's cycle by 0.1 percent. How many times bigger is the first?",
+     "opts": [
+      "About 7 times",
+      "About 70 times",
+      "About 700 times",
+      "About 2 times"
+     ],
+     "a": 1,
+     "why": "7 divided by 0.1 is 70. The Earth's distance matters far more than the Sun's cycle for seasonal sunlight.",
+     "outcome": 6
+    },
+    {
+     "t": "sort",
+     "p": "Sort each claim by how well science supports it.",
+     "cats": [
+      "Well supported",
+      "Minority or debated"
+     ],
+     "items": [
+      [
+       "The Sun's core fuses hydrogen into helium",
+       "Well supported"
+      ],
+      [
+       "The Sun's field flips about every 11 years",
+       "Well supported"
+      ],
+      [
+       "The planets drive the 11-year cycle",
+       "Minority or debated"
+      ],
+      [
+       "Cosmic rays change clouds enough to explain warming",
+       "Minority or debated"
+      ]
+     ],
+     "a": "as given",
+     "why": "Fusion and the field flip are measured. Planet tides on the Sun are tiny, and CERN experiments found the cloud effect too small.",
+     "outcome": 7
+    },
+    {
+     "t": "perspective",
+     "p": "Did the Sun make the jump in carbon-14 in 774 to 775 CE?",
+     "views": [
+      {
+       "who": "Researchers such as Fusa Miyake and Ilya Usoskin",
+       "says": "Only solar storms are known to make enough fast particles, and tree rings, ice and the Moon's rocks agree on the date."
+      },
+      {
+       "who": "Researchers who think a far-away burst made it",
+       "says": "The Sun's field may be too weak to make a flare that big, and a gamma-ray burst could explain it without any record of aurora."
+      }
+     ],
+     "ask": "What would you want to find to settle it?",
+     "a": "Answers vary. A good answer asks for more records of the date, or for signs of a flare in other places.",
+     "why": "This is an open question. Both sides have real evidence.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Write one question about the Sun that nobody can answer yet. Say how someone might start to answer it.",
+     "lines": 4,
+     "a": "Answers vary. Examples: Why does the cycle change in size? How big is a superflare on the Sun? A good answer says what to measure.",
+     "why": "Open questions point to what is not yet known and how to look.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw the Sun with sound waves bouncing inside. Show what the waves can tell us.",
+     "a": "A Sun with curved lines bouncing through it from the surface. A note says that how fast the waves travel shows how hot and dense the gas is where they pass.",
+     "why": "Waves change as they cross different layers, so they carry a picture of the inside.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Neutrinos pass through the Earth at night almost as easily as through air. Why can a thin metal sheet not stop them?",
+     "opts": [
+      "They are too big to stop",
+      "Metal attracts them",
+      "They almost never bump into anything",
+      "They only move at night"
+     ],
+     "a": 2,
+     "why": "A neutrino is tiny and does not feel the forces that make atoms bump. So detectors must be huge and deep underground to catch a few.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "600 million tonnes of hydrogen fuse each second. About how many trillion tonnes fuse in a day of 86,400 seconds?",
+     "a": 52,
+     "why": "600 million times 86,400 is about 52 trillion tonnes.",
+     "outcome": 1
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Maunder Minimum, Dalton Minimum, Spörer Minimum, Carrington storm.",
+     "a": "Carrington storm",
+     "why": "The first three were quiet stretches with few sunspots. The Carrington storm of 1859 CE was a burst of activity.",
+     "outcome": 6
+    }
+   ]
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-grid",
+   "item": "Squared paper or a squared notebook",
+   "kind": "tool",
+   "why": "For the Coin Walk grid. A notebook costs about Rs 30 to 60.",
+   "url": "https://www.amazon.in/s?k=graph+paper+notebook",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Rule a 13 by 13 grid on plain paper with a ruler."
+  },
+  {
+   "id": "b-dice",
+   "item": "A die, for the backup walk",
+   "kind": "tool",
+   "why": "For the Coin Walk if coins are not suitable. A die costs about Rs 5 to 20. Use one bigger than a small child can swallow.",
+   "url": "https://www.amazon.in/s?k=dice+large",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use two different coins instead, or numbered slips of paper drawn from a bowl."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler",
+   "kind": "tool",
+   "why": "For drawing grids, spot counts and the quarter Sun. A ruler costs about Rs 10 to 30.",
+   "url": "https://www.amazon.in/s?k=30+cm+ruler",
+   "used_in": [
+    "e1",
+    "a1",
+    "p1"
+   ],
+   "plan": "Mark centimetres on the edge of a strip of paper."
+  },
+  {
+   "id": "b-paper",
+   "item": "Chart paper",
+   "kind": "material",
+   "why": "For the quarter Sun poster. A sheet about 70 centimetres square costs about Rs 10 to 20.",
+   "url": "https://www.amazon.in/s?k=chart+paper",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Tape four sheets of newspaper together."
+  },
+  {
+   "id": "b-string",
+   "item": "A thin string of about 80 centimetres",
+   "kind": "material",
+   "why": "For drawing circles on the poster. String costs about Rs 10 to 30.",
+   "url": "https://www.amazon.in/s?k=cotton+thread+ball",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Use a shoelace or a strip of cloth."
+  },
+  {
+   "id": "b-bands",
+   "item": "A packet of thick rubber bands",
+   "kind": "material",
+   "why": "For the twist launcher. A packet costs about Rs 10 to 30.",
+   "url": "https://www.amazon.in/s?k=rubber+bands",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Use bands from a vegetable bundle, or cut a strip from an old bicycle tube with a grown-up."
+  },
+  {
+   "id": "b-tape",
+   "item": "A measuring tape of 3 metres",
+   "kind": "tool",
+   "why": "For measuring the launcher's throws. A tape costs about Rs 30 to 100.",
+   "url": "https://www.amazon.in/s?k=measuring+tape+3+metre",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Use a ruler and count lengths, or pace out the distance."
+  },
+  {
+   "id": "b-torch",
+   "item": "A small torch",
+   "kind": "tool",
+   "why": "For the shadow clock on a cloudy day. A small torch costs about Rs 30 to 100.",
+   "url": "https://www.amazon.in/s?k=small+led+torch",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "A phone torch works, with a grown-up holding the phone."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the Journey Times cards",
+   "kind": "printing",
+   "why": "For the card game. Two pages cost about Rs 5 to 20 at a print shop.",
+   "url": "https://www.amazon.in/s?k=index+cards",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the 13 cards by hand onto small pieces of paper."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "a2",
+   "g1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "spotted": [
+  {
+   "text": "Look at a tube light or a neon sign in a shop. Its glow is a thin plasma, the same state of matter as the Sun, though far cooler. Notice that the glow fills the whole tube evenly.",
+   "art": "A shop front with a glowing tube light and a neon sign."
+  },
+  {
+   "text": "Watch the shadow of a window grille, a pole or a tree on the floor in the morning and again in the afternoon. It has moved and changed length. Never look at the Sun to check. The shadow tells you where the Sun is.",
+   "art": "A window grille with a long shadow on the floor in the morning and a different shadow in the afternoon."
+  },
+  {
+   "text": "At a festival lane, a bus stand or a railway platform in the rush, try to walk straight to a spot 30 metres away. You are pushed sideways and you zigzag. That is how light moves inside the Sun.",
+   "art": "A crowded lane with a person's path drawn as a zigzag line."
+  },
+  {
+   "text": "Put your hands in a patch of sunlight on the floor and keep your eyes on your hands. The light left the Sun about 8 minutes ago. The heat in it began its climb out of the core much earlier.",
+   "art": "A pair of hands in a patch of sunlight on a floor."
+  },
+  {
+   "text": "Bring a compass close to a fridge magnet and watch the needle turn. A small field moves a needle. In 1859 a storm from the Sun swung compass needles and disturbed telegraph lines.",
+   "art": "A compass beside a fridge magnet with the needle turned."
+  },
+  {
+   "text": "Twist a rubber band tightly between your fingers and then let one end go. It untwists in a flick. This is a small picture of how a twisted magnetic loop on the Sun lets go in a flare.",
+   "art": "A twisted rubber band held between two fingers."
+  }
+ ],
+ "applications": [
+  "India's spacecraft Aditya-L1 watches the Sun from space. It can spot a cloud thrown off the Sun, so satellite makers and power companies get hours to days of warning.",
+  "Rooftop solar panels in cities such as Chennai and Pune turn sunlight into electricity. Their output rises and falls with clouds and seasons, but hardly at all with the Sun's 11-year cycle, which changes its light by only about 0.1 percent.",
+  "Kodaikanal Observatory in Tamil Nadu has kept sunspot records for more than a hundred years. Researchers use such long records to study the 11-year cycle.",
+  "Doctors use sound waves to scan the inside of a body. Astronomers use the Sun's own sound waves to scan its inside. Both read the inside from how waves change.",
+  "A flare blocks some radio signals on the sunlit side of the Earth. Airlines can send planes on lower routes when a particle storm is coming, to keep radio contact on polar flights.",
+  "Random walks help scientists work out how a smell spreads in a room. They also explain a drop of ink spreading in water. All of these are crowds of tiny things taking random steps.",
+  "Tree rings hold carbon-14, a record of bursts of particles from space. Scientists read rings to learn about the Sun's past, much farther back than telescopes."
+ ],
+ "ask_kids": [
+  "Each step in a crowd is quick, yet it takes a very long time to get across. Why does wandering make a trip so much longer?",
+  "If you could ask the Sun's core for news, would you ask for news of now or news of long ago? Why?",
+  "A friend says sunspots change the monsoon. How would you test whether this is true?",
+  "Is there something at home you could learn about only from the sound it makes, without opening it?",
+  "When a big space storm is on its way, who should be told first, and why?"
+ ],
+ "jokes": [
+  {
+   "j": "How is the Sun's core like the exit of a temple festival crowd?",
+   "a": "Getting out takes forever, because everybody goes in a different direction."
+  },
+  {
+   "j": "Why does the Sun never need a crown?",
+   "a": "It already has a corona."
+  },
+  {
+   "j": "Why is a coin bad at giving directions?",
+   "a": "It can only say heads or tails."
+  },
+  {
+   "j": "How many neutrinos does it take to change a light bulb?",
+   "a": "None. They go straight through."
+  },
+  {
+   "j": "What did the doctor say about the Sun's spots?",
+   "a": "'Do not worry. They come and go every 11 years.'"
+  },
+  {
+   "j": "What is the Sun's weight-loss plan?",
+   "a": "Shine, and lose 4 million tonnes every second."
+  },
+  {
+   "j": "What is a tree ring?",
+   "a": "The Sun's diary, with one page for each year."
+  },
+  {
+   "j": "Why does a good astronomer never look at the Sun?",
+   "a": "Because the best views come from a spacecraft."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A day shows 5 spot groups and 19 spots in all. What is the Wolf number? Another day has 3 groups and a Wolf number of 52. How many spots did it have?",
+   "answer": "69 for the first day, and 22 spots on the second.",
+   "explain": "The Wolf number is 10 times the groups plus the spots. 10 times 5 is 50, and 50 plus 19 is 69. For the second day, 10 times 3 is 30, and 52 minus 30 is 22.",
+   "math_unit": "math.number-sense.big-numbers.L5",
+   "how": "a1",
+   "context": "This problem uses the Wolf number from Count the spots.",
+   "why_maths": "One rule turns drawings of spots into a single number, so busy and quiet days can be compared."
+  },
+  {
+   "problem": "A box 3 squares wide takes the counter about 10 steps to leave. A walk takes about the square of the size in steps. About how many steps will a box 9 squares wide take? How many would a straight walk take?",
+   "answer": "About 90 steps for the coin walk, and 9 steps for a straight walk.",
+   "explain": "9 is 3 times 3, so the steps grow about 3 times 3, which is 9 times. 9 times 10 is 90. A straight walk to 9 squares takes 9 steps.",
+   "math_unit": "math.multiplication.scaling.L4",
+   "how": "e1",
+   "context": "This problem uses the pattern found in the Coin Walk.",
+   "why_maths": "A square rule lets you predict a long walk from a short one, which is how scientists estimate light's trip through the Sun."
+  },
+  {
+   "problem": "The Sun loses about 4 million tonnes of mass each second. How many tonnes is that in one day of 86,400 seconds? Write the answer in billions.",
+   "answer": "About 346 billion tonnes.",
+   "explain": "4 million times 86,400 is 345,600 million, which is about 346 billion tonnes.",
+   "math_unit": "math.number-sense.big-numbers.L5",
+   "context": "This problem puts the Sun's loss of mass into a day.",
+   "why_maths": "Multiplying a small rate by a long time shows how much the Sun gives out, and how small that is compared with its mass."
+  },
+  {
+   "problem": "A straight run out of the Sun takes light about 2.3 seconds. The walk is about 696 billion times longer, if each step is 1 millimetre. How many years is that? A year has about 31.6 million seconds.",
+   "answer": "About 51,000 years. With steps of half a millimetre it would be about 100,000 years.",
+   "explain": "2.3 seconds times 696 billion is about 1,600 billion seconds. 1,600 billion divided by 31.6 million is about 51,000 years. Half the step means twice the number of steps, so twice the time.",
+   "math_unit": "math.number-sense.big-numbers.L5",
+   "how": "e1",
+   "context": "This problem uses the Coin Walk's lesson to estimate how long light needs to leave the Sun.",
+   "why_maths": "Multiplying the straight time by the ratio of the radius to the step length is how scientists reach tens of thousands of years."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.sky.L5",
+  "title": "Star, Planet, Moon",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "A short NASA film on the Sun's layers, sunspots and flares",
+   "channel": "NASA",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the Sun's loops, spots and flares in spacecraft pictures taken without any need to look at the Sun.",
+   "check": "Find a short NASA video, preview it, and check the title and description."
+  },
+  {
+   "title": "A short film on Aditya-L1 and how India watches the Sun",
+   "channel": "ISRO",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how an Indian spacecraft watches the Sun and warns about storms.",
+   "check": "Find the video on the official channel, preview it, and check that it fits the lesson."
+  },
+  {
+   "title": "A short film on how sunlight can be thousands of years old",
+   "channel": "A science channel such as Veritasium or TED-Ed",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To hear the idea of a random walk of light in the Sun explained in pictures.",
+   "check": "Find a short video, preview it, and avoid talks above age 10."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What is the Sun?",
+   "a": "A star, a huge ball of very hot gas that makes its own light."
+  },
+  {
+   "q": "How long does sunlight take to reach the Earth?",
+   "a": "About 8 minutes."
+  },
+  {
+   "q": "What is the Sun mostly made of?",
+   "a": "Hydrogen and helium."
+  },
+  {
+   "q": "Which way does the Sun seem to move across the sky, and why?",
+   "a": "It seems to move from east to west because the Earth turns the other way."
+  },
+  {
+   "q": "What is a sunspot?",
+   "a": "A cooler, darker patch on the Sun's surface."
+  },
+  {
+   "q": "What does gravity do to a star?",
+   "a": "It pulls all its layers inward."
+  },
+  {
+   "q": "Why must you never look at the Sun?",
+   "a": "Its light can damage the eye in seconds without any pain, even through sunglasses, a phone or binoculars."
+  }
+ ],
+ "warm": {
+  "words": [
+   "SPOTS",
+   "FLARE",
+   "SOLAR",
+   "LIGHT",
+   "CYCLE"
+  ],
+  "quiz": [
+   [
+    "Sunspots are cooler than the rest of the Sun's surface.",
+    true,
+    "A strong magnetic field slows the boiling gas there."
+   ],
+   [
+    "The Sun's core is cooler than its surface.",
+    false,
+    "The core is about 15 million degrees Celsius. The surface is about 5,500."
+   ],
+   [
+    "Light takes about 8 minutes to reach the Earth from the Sun.",
+    true,
+    "The Earth is about 150 million kilometres away."
+   ],
+   [
+    "Looking at the Sun through sunglasses is safe.",
+    false,
+    "Never look at the Sun, with or without glasses or a phone."
+   ],
+   [
+    "Neutrinos leave the Sun's core in a few seconds.",
+    true,
+    "They almost never bump into anything."
+   ],
+   [
+    "The sunspot cycle lasts about 11 years.",
+    true,
+    "Single cycles run from about 9 to 14 years."
+   ],
+   [
+    "The Sun is a solid ball.",
+    false,
+    "It is a ball of hot plasma."
+   ],
+   [
+    "A flare and a CME are the same thing.",
+    false,
+    "A flare is a burst of light. A CME is a cloud of plasma. They often come together."
+   ],
+   [
+    "The Sun's magnetic field flips about every 11 years.",
+    true,
+    "The full magnetic cycle takes about 22 years."
+   ],
+   [
+    "A random walk gets farther than a straight walk with the same steps.",
+    false,
+    "A random walk gets far less far, because many steps cancel."
+   ]
+  ]
+ },
+ "cards_mins": 20
 }

@@ -39,7 +39,7 @@
    "concept": "Any one of the three numbers follows from the other two",
    "status": "defined",
    "definition": "Frequency equals speed divided by wavelength. Wavelength equals speed divided by frequency. Speed equals frequency times wavelength.",
-   "description": "A low note from a drum has a frequency of 100 hertz. In air, sound goes 343 metres each second, so each wave is 343 divided by 100, or 3.4 metres long. An FM radio station sends 100 million waves each second. Radio waves go at about 300 million metres each second, so each is 3 metres long. A swell at sea has crests 60 metres apart, and one crest passes every 6 seconds. So the swell's speed is 60 divided by 6, which is 10 metres each second, or 36 kilometres an hour. Orange light has waves 600 nanometres long. A nanometre is a millionth of a millimetre. Its frequency is 300 million divided by 0.0000006, about 500 million million hertz.",
+   "description": "A low note from a drum has a frequency of 100 hertz. In air, sound goes 343 metres each second, so each wave is 343 ÷ 100, or 3.4 metres long. An FM radio station sends 100 million waves each second. Radio waves go at about 300 million metres each second, so each is 3 metres long. A swell at sea has crests 60 metres apart, and one crest passes every 6 seconds. So the swell's speed is 60 divided by 6, which is 10 metres each second, or 36 kilometres an hour. Orange light has waves 600 nanometres long. A nanometre is a millionth of a millimetre. Its frequency is 300 million divided by 0.0000006, about 500 million million hertz.",
    "examples": [
     "A bass note of 100 hertz has a wave 3.4 metres long, longer than a door and taller than a room.",
     "A swell with crests 60 metres apart and one crest every 6 seconds moves at 10 metres each second.",
@@ -54,9 +54,9 @@
    "concept": "A tube open at both ends rings with a wave about twice as long as the tube",
    "status": "defined",
    "definition": "A tube with both ends open rings at the note whose wavelength is about twice the tube's length, plus a little for the open ends.",
-   "description": "How do you measure the wavelength of a sound? One way is to let a tube do it. Hold a kitchen-roll tube and slap one end gently against your palm. The air inside rings with a note. The air rings with one wave that is twice as long as the tube, plus a little extra at the ends. The extra at the ends is about 0.6 times the tube's width. A tube 30 centimetres long and 4.5 centimetres wide gives a wave about 2 times 0.327, or 0.65 metres long. Divide 343 by 0.65. The note should be about 520 hertz, near the note C on a keyboard.",
+   "description": "How do you measure the wavelength of a sound? One way is to let a tube do it. Hold a kitchen-roll tube and slap one end gently against your palm. The air inside rings with a note. The air rings with one wave that is twice as long as the tube, plus a little extra at the ends. The extra at the ends is about 0.6 times the tube's width. A tube 30 centimetres long and 4.5 centimetres wide gives a wave about 2 times 0.327, or 0.65 metres long. Divide 343 by 0.65. The note should be roughly 520 hertz, near the note C on a keyboard.",
    "examples": [
-    "A tube 20 centimetres long should ring at about 750 hertz. A tube 40 centimetres long should ring at about 400.",
+    "A tube 20 centimetres long should ring at roughly 750 hertz. A tube 40 centimetres long should ring at roughly 400.",
     "Pan pipes and a bansuri use this same fact. A longer tube gives a longer wave and a lower note.",
     "A steel pipe hit on the ground in a street rings with a long, low note. A short pipe gives a high ring."
    ],
@@ -83,8 +83,8 @@
   {
    "concept": "The ear hears about ten doublings of pitch, and the eye sees less than one doubling of light",
    "status": "defined",
-   "definition": "People hear sound from about 20 to 20,000 hertz, a factor of 1,000. They see light from about 400 to 700 nanometres of wavelength, a factor of less than 2.",
-   "description": "From 20 to 20,000 hertz is a factor of 1,000, which is about ten doublings of pitch. Musicians call each doubling an octave, so people hear about ten octaves. Visible light runs from wavelengths of about 700 nanometres, which is red, to about 400, which is violet. The ratio of 700 to 400 is only 1.75, so the eye sees less than a single octave of light. Other living beings sense different slices. Bees see ultraviolet light, with waves shorter than violet. Elephants make calls below 20 hertz that people cannot hear. So what a body can sense is only a window in the full range of waves.",
+   "definition": "People hear sound from about 20 to 20,000 hertz, a factor of 1,000. They see light from roughly 400 to 700 nanometres of wavelength, a factor of less than 2.",
+   "description": "From 20 to 20,000 hertz is a factor of 1,000, which is about ten doublings of pitch. Musicians call each doubling an octave, so people hear about ten octaves. Visible light runs from wavelengths of roughly 700 nanometres, which is red, to roughly 400, which is violet. The ratio of 700 to 400 is only 1.75, so the eye sees less than a single octave of light. Other living beings sense different slices. Bees see ultraviolet light, with waves shorter than violet. Elephants make calls below 20 hertz that people cannot hear. So what a body can sense is only a window in the full range of waves.",
    "examples": [
     "A bee sees ultraviolet patterns on flowers that look plain to a person.",
     "An elephant calls at a frequency below 20 hertz, which people hear only as a faint thump if at all.",
@@ -99,7 +99,7 @@
    "concept": "When a wave enters a new material, its frequency stays and its wavelength changes",
    "status": "defined",
    "definition": "A wave's frequency is set by its source and does not change at a border. Its speed and wavelength are set by the new material.",
-   "description": "A 440-hertz note leaves a speaker in air and meets the surface of a pool. In air its wave is 0.78 metres long. In water, sound goes about 1,480 metres each second. The same 440 crests every second must be spaced 1,480 divided by 440, or 3.4 metres apart. Why does the frequency keep its value? Because crests cannot pile up or vanish at the border. If 440 crests arrive each second, 440 must leave each second. So the beat is kept, and the speed and wavelength are reset by the new material. Whatever the source sets stays, and whatever the place sets changes. Most of the sound bounces back from the water, as the Class 4 lesson showed.",
+   "description": "A 440-hertz note leaves a speaker in air and meets the surface of a pool. In air its wave is 0.78 metres long. In water, sound goes about 1,480 metres each second. The same 440 crests every second must be spaced 1,480 ÷ 440, or 3.4 metres apart. Why does the frequency keep its value? Because crests cannot pile up or vanish at the border. If 440 crests arrive each second, 440 must leave each second. So the beat is kept, and the speed and wavelength are reset by the new material. Whatever the source sets stays, and whatever the place sets changes. Most of the sound bounces back from the water, as the Class 4 lesson showed.",
    "examples": [
     "A 440-hertz note has a wave of 0.78 metres in air, and 3.4 metres in water.",
     "A note played by a speaker under water has the same pitch as in air. Its wave is more than four times longer.",
@@ -114,7 +114,7 @@
    "concept": "Light does the same: in glass it slows, its wavelength shrinks and its colour stays",
    "status": "defined",
    "definition": "Light slows down in glass to about two-thirds of its speed in air. Its frequency stays the same, so its colour stays the same, and its wavelength gets shorter.",
-   "description": "Red light of wavelength 700 nanometres has a frequency of about 430 million million hertz. When it enters glass, it slows to about two-thirds of its speed. Its wavelength shortens to about 470 nanometres, which is 700 divided by 1.5. The frequency stays the same, so the colour does not change. This is why a red torch shone through a glass of water gives a red beam, not a blue one. The slowing is also the reason light bends at a border, and so why a lens works. The Class 4 lesson on how we see showed what lenses do.",
+   "description": "Red light of wavelength 700 nanometres has a frequency of about 430 million million hertz. When it enters glass, it slows to about two-thirds of its speed. Its wavelength shortens to roughly 470 nanometres, which is 700 divided by 1.5. The frequency stays the same, so the colour does not change. This is why a red torch shone through a glass of water gives a red beam, not a blue one. The slowing is also the reason light bends at a border, and so why a lens works. The Class 4 lesson on how we see showed what lenses do.",
    "examples": [
     "A red laser pen or torch seen through a glass block is still red, though its waves are shorter inside.",
     "A spoon in a glass of water looks bent at the water's surface, because light slows and bends there.",
@@ -171,7 +171,7 @@
    "examples": [
     "A bat's call of 50,000 hertz has a wave of 6.9 millimetres.",
     "An ultrasound scan of 3 million hertz has a wave of about 0.5 millimetres in the body.",
-    "A light microscope can show detail down to about 200 nanometres, and no further."
+    "A light microscope can show detail down to roughly 200 nanometres, and no further."
    ],
    "perspectives": [],
    "one_view": "That detail is limited by wavelength is measured and agreed. How best to get around it, for example with electron microscopes, is a matter of design.",
@@ -274,7 +274,7 @@
    "concept": "Even an electron has a wavelength, and a cricket ball has one too small to ever notice",
    "status": "defined",
    "definition": "In 1924 Louis de Broglie suggested that anything that moves has a wavelength, equal to a fixed number divided by its mass times its speed. Electrons were shown to behave this way in 1927.",
-   "description": "An electron speeded up by 100,000 volts has a wavelength of about 0.004 nanometres, thousands of times shorter than light's. That is why electron microscopes show details far smaller than light microscopes can. A cricket ball of 160 grams moving at 40 metres each second has a wavelength of about 0.0000000000000000000000000000000001 metres. That is a decimal point, then 33 zeros, then a 1. No instrument could ever notice it. So the bigger and heavier a thing, the shorter its wave, and the less the wave matters to what it does. Here, as before, 'observer' means a measuring device and not a mind.",
+   "description": "An electron sped up through 100,000 volts has a wavelength of about 0.004 nanometres, thousands of times shorter than light's. That is why electron microscopes show details far smaller than light microscopes can. A cricket ball of 160 grams moving at 40 metres each second has a wavelength of about 0.0000000000000000000000000000000001 metres. That is a decimal point, then 33 zeros, then a 1. No instrument could ever notice it. So the bigger and heavier a thing, the shorter its wave, and the less the wave matters to what it does. Here, as before, 'observer' means a measuring device and not a mind.",
    "examples": [
     "Electron microscopes at research centres such as the Indian Institute of Science in Bengaluru show details of a few nanometres.",
     "A single electron fired at two slits builds up bands of dots, one dot at a time, in a pattern that needs a wave.",
@@ -430,9 +430,9 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For a hundred years after Isaac Newton's Opticks of 1704, many scientists thought light was a stream of tiny particles. It fitted what everyone saw. Light goes straight and makes sharp shadows. Christiaan Huygens had argued for waves in 1690, but few listened. Then in 1801 Thomas Young let light from one small hole fall on two narrow slits close together. A wave from each slit should add up and cancel in places, and the screen showed bands of light and dark. Tiny particles would not do that. Augustin Fresnel's mathematics backed Young in 1818. The argument ended in 1850, when Leon Foucault timed light in air and in water. The particle idea said that light goes faster in water. Foucault found it goes slower, as waves do. Waves had won, until Einstein's packets of 1905 brought the particle back in a new form.",
-  "who": "Isaac Newton, Christiaan Huygens, Thomas Young, Augustin Fresnel, Leon Foucault, Albert Einstein",
-  "when": "1690 to 1905",
+  "story": "For about a hundred years after Isaac Newton's Opticks of 1704, many scientists thought light was a stream of tiny particles. Light goes straight and makes sharp shadows, which fitted. In 1801 Thomas Young let light from one small hole fall on two narrow slits close together. A wave from each slit should add and cancel in places, and the screen showed bands of light and dark. Tiny particles would not do that. The argument ended in 1850, when Leon Foucault timed light in air and in water. The particle idea said that light goes faster in water. Foucault found it goes slower, as a wave does. The wave idea had won, though not for good, as the card on waves and packets shows.",
+  "who": "Isaac Newton, Thomas Young, Leon Foucault",
+  "when": "1704 to 1850",
   "wrong_idea": "That light is a stream of tiny particles that speeds up when it enters glass or water."
  },
  "roots": {
@@ -440,7 +440,7 @@
   "deep_truth": {
    "truth": "In the Tube Slap test, a long tube gave a low note and a short tube a high note, so each tube set its own beat. For every tube, the note times the wavelength came to about 340 metres each second, which is the air's number. The wavelength was whatever was left when the air's speed was shared among the beats. So no wave number belongs to the wave alone. The source gives one, the place gives another, and the third follows from the two.",
    "habit": "We speak of 'the wavelength of a note' as if it hung on the note like a label. The test shows the same note has a different wavelength in air, in water and on a warm day.",
-   "evidence": "Tubes of about 20, 30 and 40 centimetres rang at about 750, 520 and 400 hertz. In each, the note times the wavelength came to nearly the same speed."
+   "evidence": "Tubes of about 20, 30 and 40 centimetres rang at roughly 750, 520 and 400 hertz. In each, the note times the wavelength came to nearly the same speed."
   },
   "three": {
    "who_am_i": "Your voice has a beat set by your throat and a length set by the air around you. In water or on a hot day the same hum would stretch to a different length. You are a source, and the world you stand in decides how far each of your notes stretches.",
@@ -531,7 +531,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation is the Tube Slap. It needs three kitchen-roll style tubes of different lengths, for example about 20, 30 and 40 centimetres (a foil roll and paper-towel rolls, cut to length by a grown-up if needed), a ruler or tape, and a phone with a free tuner app to read the frequency in hertz. Backup if there is no app: match the note to a keyboard app or a harmonium and use the table of note frequencies (A 440, C above A 523). For each tube, measure the length L and the inside width d in metres. Hold the tube loosely and slap one open end against an open palm. Do it 5 times and take the middle reading. Work out the wavelength as 2 times (L plus 0.6 times d). Then speed = frequency times wavelength. Expected for a tube of 30 centimetres and 4.5 centimetres wide: about 520 hertz and a wavelength of about 0.65 metres. The speed should come out between about 320 and 365 metres each second, depending on the room's temperature and on how well the tuner reads a short pop. Tubes of 20, 30 and 40 centimetres should give notes near 750, 520 and 400 hertz. The tubes must be stiff, straight and open at both ends. Warm the air in a tube by breathing gently through it for a minute, and the note should rise a little. No loud sounds near anyone's ears. The slap is gentle. A damaged microwave oven door should never be tested or picked at by a child. The deep truth depends on the speed coming out nearly the same for all tubes.",
+  "note": "Deep fields only. The main investigation is the Tube Slap. It needs three kitchen-roll style tubes of different lengths, for example about 20, 30 and 40 centimetres (a foil roll and paper-towel rolls, cut to length by a grown-up if needed), a ruler or tape, and a phone with a free tuner app to read the frequency in hertz. Backup if there is no app: match the note to a keyboard app or a harmonium and use the table of note frequencies (A 440, C above A 523). For each tube, measure the length L and the inside width d in metres. Hold the tube loosely and slap one open end against an open palm. Do it 5 times and take the middle reading. Work out the wavelength as 2 times (L plus 0.6 times d). Then speed = frequency times wavelength. Expected for a tube of 30 centimetres and 4.5 centimetres wide: roughly 520 hertz and a wavelength of about 0.65 metres. The speed should come out between roughly 320 and 365 metres each second, depending on the room's temperature and on how well the tuner reads a short pop. Tubes of 20, 30 and 40 centimetres should give notes near 750, 520 and 400 hertz. The tubes must be stiff, straight and open at both ends. Warm the air in a tube by breathing gently through it for a minute, and the note should rise a little. No loud sounds near anyone's ears. The slap is gentle. A damaged microwave oven door should never be tested or picked at by a child. The deep truth depends on the speed coming out nearly the same for all tubes. The routine parts were written on paper only and not tried. Tube notes were worked out from 343 metres each second and an end correction of 0.6 times the width, so a real run may differ by a few percent. The phone-in-a-tin test depends on the phone's signal, and the ripple test depends on the tray and the tapping.",
   "main_investigation": "The Tube Slap: catch the wavelength of a note from the length of a kitchen-roll tube, read the pitch on a phone, and work out the speed of sound.",
   "verify": [
    "The end correction of about 0.6 times the width for a tube open at both ends, and the 0.3 times the width at each end.",
@@ -551,7 +551,7 @@
    "Electron wavelength of about 0.004 nanometres at 100,000 volts. A cricket ball of 160 grams at 40 metres each second has a wavelength of about 1 in 10 to the 34 metres.",
    "Tonomura 1989 at Hitachi. Lighthill and Whitham 1955. The Japanese ring-road experiment of 2008, with 22 cars.",
    "Chandogya Upanishad 6.10, Rig Veda 10.190 and Tao Te Ching chapter 78: check wording and numbering.",
-   "Visible light from about 400 to 700 nanometres and hearing from 20 to 20,000 hertz."
+   "Visible light from roughly 400 to 700 nanometres and hearing from 20 to 20,000 hertz."
   ],
   "flashcard_words": [
    "wavelength",
@@ -568,6 +568,2316 @@
    "electron",
    "octave",
    "tsunami"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Wave",
+   "meaning": "A pattern of pushes or wobbles that moves from place to place while the stuff it passes through stays near where it was.",
+   "example": "A cloth shaken along a washing line sends a bump from one end to the other, and the cloth stays where it was.",
+   "art": "A rope with a bump moving along it."
+  },
+  {
+   "term": "Crest",
+   "meaning": "The highest point of a wave. A wave has one crest after another.",
+   "example": "On a pond, each ring of ripples is a crest.",
+   "art": "A wave drawn with the crests marked by dots."
+  },
+  {
+   "term": "Wavelength",
+   "meaning": "The distance from one crest to the next.",
+   "example": "Ripples in a bucket have crests 10 centimetres apart, so their wavelength is 10 centimetres.",
+   "art": "A wave with an arrow between two crests."
+  },
+  {
+   "term": "Frequency",
+   "meaning": "How many waves pass a point each second. It is counted in hertz.",
+   "example": "A harmonium reed that shakes 440 times each second has a frequency of 440 hertz.",
+   "art": "Crests passing a post with a clock showing one second."
+  },
+  {
+   "term": "Hertz",
+   "meaning": "A unit that counts how many times something happens each second.",
+   "example": "A note of 200 hertz has 200 crests passing each second.",
+   "art": "A tuning fork next to the number 200."
+  },
+  {
+   "term": "Speed of a wave",
+   "meaning": "How far a crest travels each second. For a steady wave, it equals the frequency times the wavelength.",
+   "example": "Crests 1.5 metres apart passing 2 times each second give a speed of 3 metres each second.",
+   "art": "A crest and a post with a clock."
+  },
+  {
+   "term": "Pitch",
+   "meaning": "How high or low a note sounds. It is set by the frequency.",
+   "example": "A thin string gives a higher pitch than a thick string.",
+   "art": "A high note and a low note drawn as fast and slow waves."
+  },
+  {
+   "term": "Tuner",
+   "meaning": "A phone app or a small device that listens to a note and shows its frequency in hertz.",
+   "example": "A guitar player uses a tuner to check each string.",
+   "art": "A phone with a needle pointing to a note."
+  },
+  {
+   "term": "Swell",
+   "meaning": "A long, smooth wave on the sea made by a storm far away.",
+   "example": "A slow swell can reach a beach on a calm day with no wind.",
+   "art": "A long low wave rolling towards a beach."
+  },
+  {
+   "term": "Tsunami",
+   "meaning": "A set of very long sea waves, usually made by an earthquake under the sea.",
+   "example": "The waves of December 2004 crossed the Bay of Bengal after an earthquake.",
+   "art": "Long sea waves crossing an ocean towards a coast."
+  },
+  {
+   "term": "Nanometre",
+   "meaning": "A unit of length that is a millionth of a millimetre.",
+   "example": "Red light has waves roughly 700 nanometres long.",
+   "art": "A millimetre cut into a million parts."
+  },
+  {
+   "term": "Micrometre",
+   "meaning": "A unit of length that is a thousandth of a millimetre.",
+   "example": "A light wave is about half a micrometre long.",
+   "art": "A millimetre cut into a thousand parts."
+  },
+  {
+   "term": "Octave",
+   "meaning": "A doubling of pitch. In singing, it is the jump from sa to the upper sa.",
+   "example": "People hear about ten octaves, from 20 to about 20,000 hertz.",
+   "art": "Two notes on a staircase, the higher one twice the pitch."
+  },
+  {
+   "term": "Ultrasound",
+   "meaning": "Sound too high for people to hear, with more than about 20,000 vibrations each second.",
+   "example": "A hospital scan uses ultrasound to see a baby.",
+   "art": "A probe on a belly with sound lines."
+  },
+  {
+   "term": "Diffraction",
+   "meaning": "The spreading of a wave after it passes an edge or a gap.",
+   "example": "You hear a friend talk in the next room because sound spreads round the doorway.",
+   "art": "A wave passing a gap and spreading out in a half circle."
+  },
+  {
+   "term": "Polarisation",
+   "meaning": "Choosing which direction a wave shakes. It can be done to light and not to sound in air.",
+   "example": "Polaroid sunglasses let through only light that shakes one way, which cuts glare.",
+   "art": "A rope passing through a picket fence."
+  },
+  {
+   "term": "Radio wave",
+   "meaning": "A wave of electric and magnetic pushes that can cross empty space. It is in the same family as light and is not sound.",
+   "example": "An FM radio station sends out radio waves about 3 metres long.",
+   "art": "A tall aerial with waves leaving it."
+  },
+  {
+   "term": "Microwave",
+   "meaning": "A radio wave of short length, used in ovens and in phone and Wi-Fi signals.",
+   "example": "A microwave oven cooks with microwaves that are about as long as your hand.",
+   "art": "A microwave oven with waves inside."
+  },
+  {
+   "term": "Photon",
+   "meaning": "A single packet of light. Light sometimes acts like a stream of these packets.",
+   "example": "A solar cell works because each photon hands its energy to one electron.",
+   "art": "A small glowing packet hitting a metal plate."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny piece of matter with electric charge, far smaller than an atom. It moves round the middle of every atom.",
+   "example": "Electric current in a wire is a flow of electrons.",
+   "art": "A tiny dot circling a bigger dot."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A word scientists use for what lets things move, heat up or change. There is no final definition. We use it as a number that stays the same when things change.",
+   "example": "A swell crossing the sea carries energy from a storm to a beach.",
+   "art": "A wave carrying a glow from a storm to a beach."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard something pushes on a surface. A sound wave is a pattern of small changes in the pressure of the air.",
+   "example": "When you press a balloon, the air inside pushes back on the rubber.",
+   "art": "A balloon pressed between two hands."
+  },
+  {
+   "term": "Gravitational wave",
+   "meaning": "A ripple in space itself, made when very heavy things such as neutron stars crash together.",
+   "example": "Detectors recorded gravitational waves from two neutron stars merging.",
+   "art": "Two stars spinning together with rings spreading out."
+  },
+  {
+   "term": "Neutron star",
+   "meaning": "A tiny, very heavy star left behind when a big star dies. A teaspoon of it would weigh millions of tonnes.",
+   "example": "Two neutron stars merged far away, and detectors on Earth felt the ripples.",
+   "art": "A small glowing ball with a city drawn beside it for size."
+  },
+  {
+   "term": "Reflection",
+   "meaning": "Waves bouncing off a surface and coming back.",
+   "example": "A mirror reflects light, and a wall reflects sound as an echo.",
+   "art": "A light ray bouncing off a mirror."
+  },
+  {
+   "term": "Mass",
+   "meaning": "A measure of how much matter a thing has. A heavier thing has more mass and is harder to push.",
+   "example": "A cricket ball has more mass than a table-tennis ball.",
+   "art": "Two balls of different size on a scale."
+  },
+  {
+   "term": "Gamma ray",
+   "meaning": "A very short wave of light, much shorter than any light we can see.",
+   "example": "A flash of gamma rays reached telescopes after the stars merged.",
+   "art": "A bright flash from a distant star."
+  },
+  {
+   "term": "Observer",
+   "meaning": "In physics, anything that measures, such as a camera or a detector. It does not need to be a mind.",
+   "example": "A detector is the observer in a test with light and two slits.",
+   "art": "A camera facing a screen."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Tube Slap: catch the wavelength of a note and find the speed of sound",
+   "mins": 40,
+   "days": 1,
+   "context": "In this investigation you slap the end of a tube and catch the note it rings with. You measure the tube and work out the length of the sound wave inside it. You read the pitch on a phone and find the speed of sound by sum.",
+   "materials": [
+    {
+     "item": "three stiff tubes, about 20, 30 and 40 centimetres long, cut from a kitchen roll or a wrapping-paper roll",
+     "qty": 3,
+     "buy": "b-roll"
+    },
+    {
+     "item": "a ruler with millimetres or a measuring tape",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a phone with a free tuner app",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "Three kitchen-roll style tubes of different lengths standing on a table beside a ruler, a pencil and a phone showing a tuner app.",
+     "caption": "1. Measure the length and the inside width of each tube."
+    },
+    {
+     "art": "A child holding a tube flat against her open palm and slapping the other end gently with the other hand.",
+     "caption": "2. Hold a tube loosely and slap one open end against your open palm."
+    },
+    {
+     "art": "A phone with a tuner app showing 524 hertz next to the tube.",
+     "caption": "3. The phone reads the pitch of the pop."
+    },
+    {
+     "art": "A page with the sum 2 times (0.30 plus 0.6 times 0.045), then 524 times 0.654.",
+     "caption": "4. Work out the wavelength, then the speed."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "do": "A grown-up cuts three open tubes from a stiff kitchen roll or wrapping-paper roll. They are about 20, 30 and 40 centimetres long. Measure each tube's length in centimetres. Measure the width of the hole inside, too. Write both down for each tube.",
+     "say": "A tube holds a column of air. We will make that air ring. First we measure the tube.",
+     "kid": "Measure the length of each tube. Measure the width of the hole.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Which tube do you think will ring with the lowest note?",
+       "good": [
+        "The longest one, because it holds the most air.",
+        "The one with the longest wave inside it."
+       ]
+      }
+     ],
+     "parent": "The tubes must be stiff, straight and open at both ends. If the roll bends when pressed, use a stiffer one. Cut only with scissors or a knife held by the grown-up. Work in a quiet room, with the fan and the TV off."
+    },
+    {
+     "id": "s2",
+     "mins": 4,
+     "do": "Ask your child to guess the order of the three notes, lowest to highest, and to say why. Write the guess down.",
+     "say": "Which tube will give the lowest note, and which the highest? Why do you think so?",
+     "kid": "Guess the order of the notes. Write your reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think the wave inside a long tube is like?",
+       "good": [
+        "It is longer, so the note is lower."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "mins": 5,
+     "do": "Open the tuner app. Hold a tube loosely at one end and slap its other open end gently against your open palm. You should hear a soft pop with a note in it. Try each tube a few times to find how to make a clear note.",
+     "say": "Slap the end of the tube gently. Can you hear a note inside the pop?",
+     "kid": "Slap the end of a tube on your palm. Listen for the note.",
+     "adult": false,
+     "parent": "The slap is gentle. Never slap near anyone's ear. If the tuner will not read a short pop, use the backup in step 4."
+    },
+    {
+     "id": "s4",
+     "mins": 10,
+     "do": "For each tube, slap it five times with the tuner on. Write the reading in hertz each time, then circle the middle reading. Expect roughly 750 hertz for the 20-centimetre tube, 520 for the 30 and 400 for the 40.",
+     "say": "Five slaps, five readings. We take the middle one, because one reading can be a fluke.",
+     "kid": "Slap each tube five times. Write each pitch. Circle the middle one.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which tube gave the highest note?",
+       "good": [
+        "The shortest one."
+       ]
+      }
+     ],
+     "parent": "Backup if the tuner cannot read a pop: hum a note that slowly slides up and down at one open end of the tube. The tube booms loudest at its own note, and the tuner reads a steady hum easily. Or play notes on a keyboard app and match the pop by ear, where A is 440 hertz and the C above is 523. If the app shows a note one octave low or high, check it against the table above."
+    },
+    {
+     "id": "s5",
+     "mins": 8,
+     "do": "Work out each tube's wavelength. It is twice the length plus 0.6 times the width. Put length and width in metres. For a 30-centimetre tube, 4.5 centimetres wide, it is 2 times (0.30 plus 0.027), which is 0.654 metres. Then speed equals frequency times wavelength. At 524 hertz this gives about 343 metres each second.",
+     "say": "The wave inside the tube is about twice as long as the tube. Why do we add a little extra?",
+     "kid": "Work out the wavelength for each tube. Then multiply by the note.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do we add a little to the tube's length?",
+       "good": [
+        "The air just beyond the open ends moves too, so the wave is a bit longer."
+       ]
+      }
+     ],
+     "parent": "The extra, about 0.6 times the width, is because the air just outside each open end also moves with the wave. Expect each answer between 320 and 365 metres each second."
+    },
+    {
+     "id": "s6",
+     "mins": 4,
+     "do": "Put the three speeds side by side. Check whether the note times the wavelength comes out nearly the same for all three tubes.",
+     "say": "Three tubes, three notes, three wavelengths. Is the speed the same each time?",
+     "kid": "Compare the three speeds. Are they nearly the same?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why would the speed be the same for all three tubes?",
+       "good": [
+        "It is the same air, and the air sets the speed of sound."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "mins": 3,
+     "do": "Write what you think, what you saw, and why. Say what this test cannot tell us.",
+     "say": "What did you think? What did you see? Why do you think it happened?",
+     "kid": "Write what you thought, what you saw, and why.",
+     "adult": false,
+     "parent": "The test cannot tell us the speed of sound in other air, such as on a hot day, or in water. It also depends on the tuner reading a short pop well. A warm room should give a slightly higher speed.",
+     "think": "If you breathed warm air through the tube for a minute, would the note rise or fall?"
+    }
+   ],
+   "question": "Does the speed of sound come out the same from tubes of different lengths, when you catch the wave inside each one?",
+   "predict": "Guess which tube gives the lowest note and which the highest. Say why you think so.",
+   "fair_test": "The same room, the same slap, the same phone and the same air. Only the length of the tube changes. Each tube is slapped five times, because a short pop is hard to read, and the middle reading is used.",
+   "results_table": [
+    "Tube",
+    "Length (metres)",
+    "Width (metres)",
+    "Note, middle of five (hertz)",
+    "Wavelength (metres)",
+    "Speed (metres each second)"
+   ],
+   "record": "Fill in the table for all three tubes. Then write what you think, what you saw and why, and one thing the test cannot tell us.",
+   "safety": "Slap gently and never near anyone's ear. A grown-up cuts the tubes."
+  },
+  {
+   "id": "e2",
+   "title": "Ripples at a gap: when does a wave spread?",
+   "mins": 30,
+   "days": 1,
+   "context": "In this investigation you send ripples across a tray of water toward a narrow gap and a wide gap. You find out when a wave spreads out behind a gap and when it goes straight on.",
+   "materials": [
+    {
+     "item": "a baking tray or a large steel thali with a flat bottom",
+     "qty": 1
+    },
+    {
+     "item": "two pencil boxes or two rulers",
+     "qty": 2,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a little water, about 2 cups",
+     "qty": 1
+    },
+    {
+     "item": "a phone torch",
+     "qty": 1
+    },
+    {
+     "item": "a flat spoon, optional",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A steel baking tray with about 1 centimetre of water and two pencil boxes forming a barrier with a 1 centimetre gap in the middle.",
+     "caption": "1. Make a barrier across the tray with a narrow gap."
+    },
+    {
+     "art": "A child tapping the water with a fingertip at one end, with ripples running to the gap.",
+     "caption": "2. Tap the water gently, about twice each second, at one end."
+    },
+    {
+     "art": "A top view of ripples spreading in a half circle behind the narrow gap.",
+     "caption": "3. Watch the ripples behind the gap."
+    },
+    {
+     "art": "The same tray with an 8 centimetre gap and ripples going straight on.",
+     "caption": "4. Repeat with a wide gap."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 6,
+     "do": "Put a baking tray or a large steel thali on a table, near a window or under a lamp. Pour in water about 1 centimetre deep. Wait until it is still. Build a barrier across the middle with two pencil boxes or two rulers on their edges. Leave a gap of about 1 centimetre in the middle.",
+     "say": "We will send ripples at a narrow gap. What do you think the ripples will do behind it?",
+     "kid": "Fill the tray with 1 centimetre of water. Build a barrier with a narrow gap.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think the ripples will do after the gap?",
+       "good": [
+        "Spread out in a half circle.",
+        "Carry on straight, as a narrow beam."
+       ]
+      }
+     ],
+     "parent": "Use a flat tray that does not rock. A dark tray, or a white paper under a clear dish, helps the ripples show up. A phone torch held low from one side makes the crests show as lines of light."
+    },
+    {
+     "id": "e2s2",
+     "mins": 3,
+     "do": "Ask for the prediction. Write the guess for the narrow gap and for a wide gap of about 8 centimetres.",
+     "say": "Will the ripples spread out more behind a narrow gap or a wide one? Why do you think so?",
+     "kid": "Guess which gap spreads the ripples more. Write your reason.",
+     "adult": false
+    },
+    {
+     "id": "e2s3",
+     "mins": 8,
+     "do": "Tap the water gently with one fingertip at one end of the tray, about twice each second. A line of ripples runs towards the gap. Watch the water behind the gap, and sketch what the ripples do. Try for about one minute, and repeat three times.",
+     "say": "Tap gently, twice every second. Watch the ripples go through the gap.",
+     "kid": "Tap the water gently. Watch behind the gap. Draw what you see.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What shape are the ripples behind the narrow gap?",
+       "good": [
+        "They spread out in a half circle, as if the gap were a new small source."
+       ]
+      }
+     ],
+     "parent": "If the ripples are too small to see, tap with a flat spoon laid on the water. If they bounce back and mix, wait for the water to be still between tries. Expect crests about 1 centimetre apart."
+    },
+    {
+     "id": "e2s4",
+     "mins": 8,
+     "do": "Move the pencil boxes to make a gap of about 8 centimetres. Tap again in the same way, and sketch. Do three tries.",
+     "say": "Same ripples, same tapping. This time the gap is wide. What do you see?",
+     "kid": "Make the gap wide. Tap in the same way. Draw what you see.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where do the ripples spread, and where do they go straight?",
+       "good": [
+        "They go straight in the middle of the wide gap and bend a little at the edges."
+       ]
+      }
+     ],
+     "parent": "Keep the tapping rate and the place the same. The gap is the only thing that changes."
+    },
+    {
+     "id": "e2s5",
+     "mins": 5,
+     "do": "Write what you think, what you saw, and why. Say what the test cannot tell us.",
+     "say": "Which gap spread the ripples more? Was your guess right? Why do you think so?",
+     "kid": "Write what you thought, saw, and why.",
+     "adult": false,
+     "parent": "The test cannot tell us what happens with sound or light. It shows only ripples. The idea carries over to those waves because the ripples spread most when the gap is about as small as the wave is long.",
+     "think": "A doorway is about 1 metre wide. Would a deep note or a high note spread more through it?"
+    }
+   ],
+   "question": "Do ripples spread out more behind a narrow gap than behind a wide gap?",
+   "predict": "Guess which gap, narrow or wide, makes the ripples spread out more. Say why you think so.",
+   "fair_test": "The tray, the water depth, the place where you tap and the tapping rate stay the same. Only the width of the gap changes, from about 1 centimetre to about 8 centimetres. Each gap is tried three times, because one try can be a fluke.",
+   "results_table": [
+    "Gap width (centimetres)",
+    "Try 1: sketch of the ripples",
+    "Try 2: sketch",
+    "Try 3: sketch",
+    "How much did they spread? (a lot, a little)"
+   ],
+   "record": "Draw the ripples behind each gap three times. Then write one sentence each for what you think, what you saw and why."
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Walk the wave: beat times length gives speed",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you step along marks on the floor, one mark with each clap. You find how the beat and the length between marks decide how fast the wave you make travels.",
+   "materials": [
+    {
+     "item": "paper tape or masking tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a tape measure or a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a phone with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "a corridor or room about 6 metres long",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A strip of paper tape marks 50 centimetres apart along a corridor floor.",
+     "caption": "1. Mark the floor every 50 centimetres."
+    },
+    {
+     "art": "A child stepping from mark to mark while a parent claps at two claps each second.",
+     "caption": "2. Step to the next mark on each clap."
+    },
+    {
+     "art": "A chart with the beat, the gap between marks and the speed written beside each trial.",
+     "caption": "3. Write the speed for each try."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Stick strips of tape across a corridor or room floor every 50 centimetres, for ten marks. Mark each with a number. Practise clapping a steady beat of one clap each second.",
+     "say": "Each mark is a crest of a wave. Each clap is a beat. Let us walk it.",
+     "kid": "Stick tape marks 50 centimetres apart. Practise a steady clap.",
+     "adult": false,
+     "parent": "Use a tape measure for the first gap, and copy it with the length of a ruler or a string. A steady one clap each second is slow, like a walking pace."
+    },
+    {
+     "id": "a1s2",
+     "mins": 10,
+     "do": "Step from one mark to the next on every clap. Do four tries. Try 1: one clap each second, marks 50 centimetres apart. Try 2: two claps each second, same marks. Try 3: one clap each second, marks 100 centimetres apart. Try 4: two claps each second, marks 100 centimetres apart. Time each walk with a phone stopwatch over five marks and write the speed.",
+     "say": "Beat and length together decide how fast you cross the floor. Which try is the fastest, and why?",
+     "kid": "Step on every clap. Do all four tries. Write how fast you went.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which try was fastest?",
+       "good": [
+        "Try 4, with fast claps and long gaps."
+       ]
+      },
+      {
+       "q": "What happens to your speed if the beat doubles?",
+       "good": [
+        "It doubles, if the gap stays the same."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Look at the results. Write the rule that joins the beat, the gap and the speed. Write the speeds for the four tries as numbers: 0.5, 1, 1 and 2 metres each second.",
+     "say": "Speed equals the beat times the gap. Does that match your four tries?",
+     "kid": "Write the rule that fits all four tries.",
+     "adult": false,
+     "think": "If you wanted to go at 3 metres each second, what beat and what gap could you use?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Mark the floor, walk four tries, and write the rule."
+    }
+   ],
+   "record": "Write the four tries with beat, gap and speed. Then write the rule in your own words."
+  },
+  {
+   "id": "a2",
+   "title": "A phone in a tin: what keeps a call out?",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity a helper rings a phone that is shut inside different containers. You find which ones keep radio waves out and link it to the size of holes.",
+   "materials": [
+    {
+     "item": "a phone that rings",
+     "qty": 1
+    },
+    {
+     "item": "a helper with another phone",
+     "qty": 1
+    },
+    {
+     "item": "a steel tin with a tight lid, such as a biscuit tin",
+     "qty": 1,
+     "buy": "b-tin"
+    },
+    {
+     "item": "aluminium foil",
+     "qty": 1,
+     "buy": "b-foil"
+    },
+    {
+     "item": "a plastic tub with a lid",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A phone resting on a table next to a closed steel biscuit tin, a plastic tub with a lid, and a roll of aluminium foil.",
+     "caption": "1. Gather four containers: a steel tin, a foil wrap, a plastic tub and an open tin."
+    },
+    {
+     "art": "A helper phoning the phone that sits inside the closed steel tin.",
+     "caption": "2. Ring the phone with it shut in each container."
+    },
+    {
+     "art": "A table of four containers with a tick for rang and a cross for did not ring.",
+     "caption": "3. Write if it rang."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "Put your phone where it gets a good signal. Check that a helper's call rings it. Then set out four containers. The first is a steel tin with a tight lid. The second is the phone wrapped fully in three layers of aluminium foil. The third is a plastic tub with a lid. The fourth is the steel tin with its lid off.",
+     "say": "A phone call is a radio wave. Which container do you think will keep it out?",
+     "kid": "Check the phone rings. Set out the four containers.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which container do you think will stop the call?",
+       "good": [
+        "The closed steel tin, because the radio waves cannot get through metal."
+       ]
+      }
+     ],
+     "parent": "The phone must be switched on, with the ringer on and the sound up. Use the helper's phone to call. A weak signal makes the test unclear, so put the phone near a window first."
+    },
+    {
+     "id": "a2s2",
+     "mins": 15,
+     "do": "Put the phone in each container in turn, and close it. The helper rings the number and you listen for the ring. Write if it rang. Do each container twice. Then take the phone out and check that it still rings.",
+     "say": "Put the phone in. Close the lid. Is the call getting in?",
+     "kid": "Put the phone in each container. Ask the helper to ring. Write if it rang.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "In which container did the call get through?",
+       "good": [
+        "The plastic tub and the open tin."
+       ]
+      }
+     ],
+     "parent": "A closed steel tin and a full foil wrap often stop the call, but results vary, so a ring does not mean the idea is wrong. If the phone still rings in the tin, seal the lid edge with a double layer of foil. If it still rings, the signal is strong, and the result is not a fault in the idea. The phone must be taken out afterwards."
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Write which containers kept the call out and which did not. Then think about why. A radio wave for a phone call is about as long as a hand. The holes in an open tin are huge compared with it, and a closed tin has none.",
+     "say": "A closed metal box has no holes. What does that tell you about the wave?",
+     "kid": "Write which containers stopped the call. Say why.",
+     "adult": false,
+     "think": "A kitchen strainer has many small holes. Would it keep a call out? How would you test it?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Ring the phone while it is shut inside each container, and write the results."
+    }
+   ],
+   "record": "Make a table of the four containers with a tick for 'rang' and a cross for 'did not ring'. Then write one sentence about why."
+  },
+  {
+   "id": "a3",
+   "title": "The domino wave: a pattern that travels",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you set up a line of standing dominoes or books and tip the first one. You time how fast the pattern runs along the line and ask whether it is a wave.",
+   "materials": [
+    {
+     "item": "20 dominoes, playing cards or thin books",
+     "qty": 20,
+     "buy": "b-dominoes"
+    },
+    {
+     "item": "a ruler or measuring tape",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a phone with a camera",
+     "qty": 1
+    },
+    {
+     "item": "a phone stand or books to hold the phone",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A line of 20 dominoes standing in a row on a table, each one a finger-width apart.",
+     "caption": "1. Stand 20 dominoes in a line."
+    },
+    {
+     "art": "A finger tipping the first domino with the line starting to fall.",
+     "caption": "2. Tip the first domino and film the line fall."
+    },
+    {
+     "art": "A phone paused on a frame with a stopwatch overlay.",
+     "caption": "3. Count frames to find the time."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 7,
+     "do": "Stand 20 dominoes on a table in a straight line, each about 2 centimetres from the next. Measure the length of the line from the first to the last. If you have no dominoes, use 20 playing cards or 20 thin books.",
+     "say": "A line of dominoes will carry a click. What do you think moves along the line?",
+     "kid": "Stand 20 dominoes in a line. Measure its length.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What moves along the line when the first one falls?",
+       "good": [
+        "The fall, which is a pattern, and no domino moves far."
+       ]
+      }
+     ],
+     "parent": "Dominoes can be replaced by playing cards standing on edge, or thin books. Keep the line straight, and the space the same."
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "Film the line from the side with a phone as you tip the first domino with a finger. Do three tries. Play back the video and count the frames from the first fall to the last fall. A phone records 30 frames each second, so divide the frames by 30 for seconds.",
+     "say": "Film the fall. We will count frames to get the time.",
+     "kid": "Film the line as it falls. Do three tries.",
+     "adult": false,
+     "parent": "Set the phone on a stand or books so that it keeps still. If the phone offers slow motion, use it, and use its frame rate. A frame counter is shown in many free video apps. The time for 20 dominoes is often about 0.5 to 1 second."
+    },
+    {
+     "id": "a3s3",
+     "mins": 5,
+     "do": "Work out the speed of the pattern. Divide the length of the line by the time. Then change the spacing, from 2 centimetres to 3 centimetres, and see whether the speed changes.",
+     "say": "Speed is the length of the line divided by the time. Did a wider gap make it faster or slower?",
+     "kid": "Work out the speed. Try a wider gap between dominoes.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is a domino line a wave?",
+       "good": [
+        "It is a pattern that moves, while each domino only falls once. Scientists use the word wave for patterns that move, and the edges of the word are argued."
+       ]
+      }
+     ],
+     "think": "Is a stadium wave the same as a wave of water? What is the same and what is different?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Stand the line, film three tries, and work out the speed."
+    }
+   ],
+   "record": "Write the length of the line, the frames and the time, and the speed for each try. Write whether you think a domino line is a wave."
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The note ladder: six tubes, one graph",
+   "mins": 70,
+   "days": 3,
+   "context": "In this project you make six tubes of different lengths and measure the pitch of each. You plot the notes against the wavelengths and find that the points make one straight line.",
+   "materials": [
+    {
+     "item": "a stiff wrapping-paper roll or a roll of card, enough for six tubes",
+     "qty": 1,
+     "buy": "b-roll"
+    },
+    {
+     "item": "a ruler with millimetres or a measuring tape",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "masking tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a phone with a free tuner app",
+     "qty": 1
+    },
+    {
+     "item": "graph paper or squared paper",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "Six paper-and-card tubes of lengths from 15 to 50 centimetres laid on a table in order.",
+     "caption": "1. Make six tubes of different lengths."
+    },
+    {
+     "art": "A phone tuner app beside a tube being slapped on a palm.",
+     "caption": "2. Slap each tube and read its pitch."
+    },
+    {
+     "art": "A graph with six points on a straight line from the corner.",
+     "caption": "3. Plot the pitch against one over the wavelength."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 25,
+     "do": "Day 1. A grown-up cuts six open tubes from a stiff wrapping-paper roll or rolled card. Their lengths are about 15, 20, 25, 30, 40 and 50 centimetres. Number them, and measure each length and inside width in metres.",
+     "say": "We have six tubes. Each should ring with its own note.",
+     "kid": "Cut six tubes. Number them. Measure each one.",
+     "adult": true,
+     "parent": "Rolled card needs a good tape seam so that it keeps its shape. All six tubes should be about the same width. The grown-up does the cutting."
+    },
+    {
+     "id": "p1s2",
+     "mins": 25,
+     "do": "Day 2. Slap each tube five times with the tuner on, and write the readings. Circle the middle reading for each. Then work out each wavelength as 2 times (length plus 0.6 times width), and the speed.",
+     "say": "Which tube gave the highest note, and which gave the lowest?",
+     "kid": "Slap each tube five times. Write the middle reading.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Does each tube give a different note?",
+       "good": [
+        "Yes, the shorter the tube, the higher the note."
+       ]
+      }
+     ],
+     "parent": "If the tuner will not read a pop, hum a sliding note into the tube and listen for the loud boom. If a reading looks far off, check that the tube is open at both ends and the app is not reading the room's noise."
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "Day 3. Draw a graph with the pitch up the side and the tube length across. Then draw a second graph with the pitch up the side and 1 divided by the wavelength across. Look at the shape of each graph.",
+     "say": "One graph bends and the other is straight. Which is which?",
+     "kid": "Plot both graphs. Which one is a straight line?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is one graph straight?",
+       "good": [
+        "Pitch equals speed divided by wavelength, so pitch against one over wavelength is a straight line."
+       ]
+      }
+     ],
+     "think": "If you made a seventh tube of 35 centimetres, what note would you expect?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Cut and measure six tubes."
+    },
+    {
+     "day": 2,
+     "mins": 25,
+     "what": "Slap each tube five times and work out the wavelengths."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Draw both graphs and compare them."
+    }
+   ],
+   "record": "Keep a table with tube number, length, width, note, wavelength and speed. Draw both graphs."
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A calm harbour in a tray: shelter water from ripples",
+   "mins": 35,
+   "days": 1,
+   "context": "In this design problem you shelter a patch of water from ripples with a wall that you build. Some designs work better than others. More than one is good.",
+   "materials": [
+    {
+     "item": "a baking tray or a large steel thali",
+     "qty": 1
+    },
+    {
+     "item": "modelling clay or plasticine",
+     "qty": 1,
+     "buy": "b-clay"
+    },
+    {
+     "item": "two pencil boxes or small blocks",
+     "qty": 2
+    },
+    {
+     "item": "a phone torch",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A tray of water with ripples coming from one end and a small clay wall across part of the tray.",
+     "caption": "1. Make ripples at one end of the tray."
+    },
+    {
+     "art": "A top view of a harbour with a curved wall and a calm patch behind it.",
+     "caption": "2. Build a breakwater from clay or books."
+    },
+    {
+     "art": "A table of tries with sketches of calm and rough patches.",
+     "caption": "3. Compare designs and keep the best."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Fill a baking tray with about 1 centimetre of water. Tap the water at one end about twice each second to make ripples. Place a ball of clay or a small block in the water at the other end as the 'harbour'. Sketch which parts of the water move most and which move least.",
+     "say": "The ripples will cross the whole tray. Where is the water calmest without any wall?",
+     "kid": "Make ripples with no wall. Draw where the water is calm and where it is rough.",
+     "adult": false,
+     "parent": "Use modelling clay or plasticine for walls, or small blocks, a pencil box or a rolled kitchen cloth. Clay makes the best walls, as it sticks to the tray bottom."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Try the usual solution. Build one straight wall across the tray with a gap, and see how far the ripples spread behind the gap. Then close the gap and see what happens at the ends of the wall.",
+     "say": "A wall blocks ripples, but they wrap round its ends. How well does your wall work?",
+     "kid": "Build a wall with a gap. Make ripples. Draw the calm patch.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where are the ripples behind your wall?",
+       "good": [
+        "At the ends of the wall, where ripples bend round, and through any gap."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try creative changes. You might curve the wall, or make it longer than the tray is wide. You might slope a clay beach at the far end, where ripples run up and lose strength. Try at least two different designs, and sketch the calm patch for each.",
+     "say": "A beach and a curved wall are two different ideas. Try both.",
+     "kid": "Try two new designs. Draw the calm patch for each.",
+     "adult": false,
+     "parent": "Waves are usually weakened by a sloping beach, where they run up and lose their strength. The calm patch is behind the longest wall."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 7,
+     "do": "Compare your designs. Which made the calmest patch of water, and how did you tell? Write what you would change next time.",
+     "say": "Which design was best, and what did you notice about the ripples?",
+     "kid": "Compare the designs. Choose the best one.",
+     "adult": false,
+     "think": "Real harbours must also let boats in. How could a harbour wall do both jobs?"
+    }
+   ],
+   "problem": "Build a breakwater in a tray of water so that the water behind it stays as still as possible while ripples come from one end. Compare at least three designs. There is more than one good answer.",
+   "constraints": [
+    "The tray, the depth of water and the tapping rate stay the same for every design.",
+    "The wall must leave a gap wide enough for a toy boat, or an opening that you can show on your sketch.",
+    "Try at least three different designs and sketch each one.",
+    "Use only things from the list or from your home."
+   ],
+   "general": [
+    "A straight wall across the tray, with a gap in the middle for boats.",
+    "A wall that is longer than the ripples are wide, so fewer ripples bend round the ends.",
+    "A sloping clay beach at the far end where ripples run up and lose strength."
+   ],
+   "creative": [
+    "A curved wall that makes the gap narrow, so that the ripples spread out less strongly.",
+    "Two short walls placed one behind the other, with their gaps in different places.",
+    "A wall with a floating ring of foam behind it to soak up the last ripples."
+   ],
+   "your_turn": "Design your own harbour in the tray. What did you change that made the water behind the wall calmer? Is any harbour ever perfectly calm?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Wave Triples: a memory game of speed, frequency and wavelength",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "In this memory game every wave has three cards: a speed, a frequency and a wavelength. You must work out the third card from two and then find it.",
+   "setup": [
+    {
+     "art": "Twenty-four cards laid face down in six rows of four on a table.",
+     "caption": "1. Cut out the 24 cards and lay them face down in six rows of four."
+    },
+    {
+     "art": "A player turning over a speed card and a frequency card and writing the sum on a sheet.",
+     "caption": "2. Turn over two cards of different kinds and work out the third number."
+    },
+    {
+     "art": "The player turning over a third card and keeping all three as a triple.",
+     "caption": "3. Turn over a third card that fits. If it does, keep the three."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "8 speed cards",
+     "items": [
+      "Speed of sound in air: 340 metres each second",
+      "Speed of sound in air: 340 metres each second",
+      "Speed of sound in water: 1,500 metres each second",
+      "Speed of a radio wave: 300 million metres each second",
+      "Speed of light in air: 300 million metres each second",
+      "Speed of a wave on a rope: 3 metres each second",
+      "Speed of a ripple in a tray: 0.3 metres each second",
+      "Speed of a sea swell: 10 metres each second"
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "8 frequency cards",
+     "items": [
+      "Frequency: 200 hertz",
+      "Frequency: 1,000 hertz",
+      "Frequency: 300 hertz",
+      "Frequency: 100 million hertz",
+      "Frequency: 500 million million hertz",
+      "Frequency: 2.5 hertz",
+      "Frequency: 3 hertz",
+      "Frequency: 0.05 hertz"
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "8 wavelength cards",
+     "items": [
+      "Wavelength: 1.7 metres",
+      "Wavelength: 34 centimetres",
+      "Wavelength: 5 metres",
+      "Wavelength: 3 metres",
+      "Wavelength: 0.0000006 metres",
+      "Wavelength: 1.2 metres",
+      "Wavelength: 10 centimetres",
+      "Wavelength: 200 metres"
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each player, with columns for triples and for sums said aloud",
+     "items": [
+      "Player name, triples kept, sums said, total."
+     ]
+    }
+   ],
+   "rules": [
+    "Mix all 24 cards and lay them face down in six rows of four. There are 8 speed cards, 8 frequency cards and 8 wavelength cards. They make 8 triples, and in every triple frequency times wavelength equals the speed.",
+    "On your turn, turn over two cards of different kinds, such as a speed card and a frequency card. If they are the same kind, turn them back and your turn ends.",
+    "Say aloud the third number that would make a triple, and the kind of card it is. For example, from a speed of 340 and a frequency of 200, you say 'a wavelength of 340 ÷ 200, which is 1.7 metres'.",
+    "Now turn over one more card. If it shows the number you said, keep all three cards and take another turn. If not, turn all three back and the next player takes a turn.",
+    "Take only triples where the sum is exact. Two speed cards may show the same number, such as 340 for sound in air twice. Either one counts.",
+    "A triple is worth 1 point. A sum said aloud correctly earns 1 bonus mark. You earn it before you turn the third card, even if that card turns out wrong.",
+    "If 20 minutes pass and some triples are still hidden, turn the remaining cards face up and take turns keeping any triple you can see.",
+    "The game ends when all 8 triples have been kept. The player with the most points wins, and tied players share the win."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 24 cards. Read one speed card and one frequency card together, and work out the third number by hand. Then mix all the cards and lay them face down.",
+     "say": "Speed equals frequency times wavelength. If you know two of them, you can work out the third.",
+     "kid": "Cut out the cards. Mix them. Lay them in rows.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. A calculator is allowed for the large numbers."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the game. Turn over two cards of different kinds, say the third number, and then turn over a third card. Keep the triple if your number agrees.",
+     "say": "Say the sum aloud before you turn the third card. Does the card agree?",
+     "kid": "Turn over two cards. Work out the third. Turn over a third.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A frequency of 300 hertz and a speed of 1,500 metres each second. What wavelength completes the triple?",
+       "good": [
+        "5 metres, because 1,500 ÷ 300 is 5."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Add up the points. Look at the wavelength cards you kept and say which wave is the longest and which is the shortest. Say what sets each wave's speed.",
+     "say": "Which wave had the shortest wavelength, and what kind of wave was it?",
+     "kid": "Add up the points. Find the longest and shortest wavelength.",
+     "adult": false,
+     "think": "Light and radio have the same speed, but very different wavelengths. How can that be?"
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Speed, frequency and wavelength (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can use speed equals frequency times wavelength and say what changes when a wave enters a new material.",
+   "items": [
+    {
+     "t": "count",
+     "p": "Crests 0.5 metres apart pass a post, and 6 crests pass each second. How many metres each second does the wave travel?",
+     "a": "3",
+     "why": "Speed equals frequency times wavelength, so 6 × 0.5 = 3 metres each second.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Speed of a wave = ____ × wavelength.",
+     "a": [
+      "frequency"
+     ],
+     "why": "The speed is how many crests pass each second times the length of each one.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A wave has a frequency of 50 hertz and a speed of 340 metres each second. How long is each wave?",
+     "opts": [
+      "0.15 metres",
+      "6.8 metres",
+      "17,000 metres",
+      "290 metres"
+     ],
+     "a": 1,
+     "why": "Wavelength is speed divided by frequency, so 340 ÷ 50 = 6.8. If you chose 0.15, you turned the sum upside down.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Two waves travel at the same speed. The one with the higher frequency has the shorter wavelength.",
+     "a": true,
+     "why": "With the speed fixed, more crests each second means each crest must be closer to the next.",
+     "outcome": 0
+    },
+    {
+     "t": "order",
+     "p": "Put these steps of the tube slap in order.",
+     "a": [
+      "Measure the length and the width of the tube",
+      "Slap the tube and read the pitch five times",
+      "Take the middle reading",
+      "Work out the wavelength",
+      "Multiply the pitch by the wavelength"
+     ],
+     "why": "You need the tube's size first. Then you collect readings and use the middle one, and then you do the sums.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A tube is 30 centimetres long and 4.5 centimetres wide. About how long is the wave inside it?",
+     "opts": [
+      "About 0.3 metres",
+      "About 0.6 metres",
+      "About 0.33 metres",
+      "About 0.65 metres"
+     ],
+     "a": 3,
+     "why": "The wave is 2 × (0.30 + 0.6 × 0.045), which is about 0.65 metres. 0.3 is only the length, and 0.6 forgets the end extras.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Why do we use the middle of five readings, and not just one slap?",
+     "lines": 3,
+     "a": "A good answer says that a short pop is hard for a phone to read, so any one reading can be wrong. The middle of five is less likely to be a fluke. A rough reading in the middle is more trustworthy than the extremes.",
+     "why": "A single reading can be off. The middle of several is steadier.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one by what mainly decides it.",
+     "cats": [
+      "Decided by the material",
+      "Decided by the source"
+     ],
+     "items": [
+      [
+       "the speed of sound in air",
+       "Decided by the material"
+      ],
+      [
+       "the frequency of a drum note",
+       "Decided by the source"
+      ],
+      [
+       "the speed of light in glass",
+       "Decided by the material"
+      ],
+      [
+       "how many times a harmonium reed shakes each second",
+       "Decided by the source"
+      ],
+      [
+       "the speed of a ripple in water",
+       "Decided by the material"
+      ]
+     ],
+     "a": "as given",
+     "why": "The source sets how often the wave begins, which is the frequency. The material it crosses sets how fast the wave goes.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "In air, a high whistle and a low drum travel at what speeds?",
+     "opts": [
+      "The same speed",
+      "The whistle is faster",
+      "The drum is faster",
+      "It depends on how loud they are"
+     ],
+     "a": 0,
+     "why": "In the same air, every pitch travels at the same speed. If they did not, music from far away would arrive as a smear.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "When a sound goes from air into water, its frequency changes.",
+     "a": false,
+     "why": "The frequency stays the same. The speed and the wavelength are reset by the water.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw a wave going from air into water. Show equal crests arriving and leaving each second, but wider apart in water.",
+     "a": "A line of crests in the left half, close together, and a line of crests in the right half, farther apart. A border between them, and the same number of crests marked per second on each side.",
+     "why": "The wavelength is longer in water, but the frequency is the same.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each thing to what it shows.",
+     "pairs": [
+      [
+       "Hearing a friend in the next room",
+       "Long waves spread round a doorway"
+      ],
+      [
+       "A sharp shadow of a door",
+       "Light waves are very short and hardly spread"
+      ],
+      [
+       "The mesh in an oven door",
+       "Holes smaller than the wave stop it"
+      ],
+      [
+       "A phone losing signal in a lift",
+       "Metal walls close every gap"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each effect comes from the size of the wave compared with the size of the gap or the hole.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Why can you hear a friend round a corner but not see them?",
+     "lines": 3,
+     "a": "A good answer says that sound waves are metres long and spread a lot round a doorway or corner. Light waves are very much shorter than a doorway, so they hardly spread and make sharp shadows.",
+     "why": "The size of the wave compared with the gap decides how much it spreads.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Is light a wave or a stream of packets?",
+     "views": [
+      {
+       "who": "A physicist who says it is both (an imagined view)",
+       "says": "Light acts like a wave in some tests and like packets in others. The sums say which to expect."
+      },
+      {
+       "who": "A physicist who says it is neither (an imagined view)",
+       "says": "Light is something new that our words do not fit. Wave and packet are only two ways of describing tests."
+      }
+     ],
+     "ask": "Which would you choose? What more would you want to test?",
+     "a": "Answers vary. A strong answer sees that both views fit all the tests and sums, and that nobody agrees on one picture of what light is between tests.",
+     "why": "Physicists agree on the sums that predict each result. They disagree about the picture of what light is between tests.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why can a light microscope not show a single atom?",
+     "opts": [
+      "Atoms are too bright",
+      "Light moves too slowly",
+      "Light waves are far longer than an atom",
+      "Atoms make no shadow"
+     ],
+     "a": 2,
+     "why": "A wave cannot show detail much smaller than its own length. Light waves are thousands of times longer than an atom.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Tubes, borders and detail (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to work with tubes and borders, and to say how the size of a wave limits what it can show.",
+   "items": [
+    {
+     "t": "count",
+     "p": "Sound goes 340 metres each second. A whistle makes 1,700 waves each second. How many centimetres long is each wave?",
+     "a": "20",
+     "why": "340 ÷ 1,700 = 0.2 metres, which is 20 centimetres.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A radio wave of 300 million metres each second has a wavelength of 3 metres. Its frequency is ____ million hertz.",
+     "a": [
+      "100"
+     ],
+     "why": "300 million ÷ 3 = 100 million hertz.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A tube 20 centimetres long and 4.5 centimetres wide should ring at about what pitch?",
+     "opts": [
+      "About 1,700 hertz",
+      "Roughly 340 hertz",
+      "Roughly 750 hertz",
+      "Roughly 400 hertz"
+     ],
+     "a": 2,
+     "why": "The wave is 2 × (0.20 + 0.027), which is about 0.45 metres. 343 ÷ 0.45 is roughly 750. 1,700 comes from using the length alone.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A tuner reads a tube's note as 260 hertz when the true note is 520. What speed would you work out?",
+     "opts": [
+      "About half the true speed",
+      "About the true speed",
+      "About twice the true speed",
+      "About four times the true speed"
+     ],
+     "a": 0,
+     "why": "The speed is frequency times wavelength. A reading that is half the true note gives a speed that is half as large. A tuner can read an octave low, so check against the expected notes.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of wavelength in air, longest first.",
+     "a": [
+      "A bass drum note of 100 hertz",
+      "A child's voice of 400 hertz",
+      "A whistle of 3,400 hertz",
+      "A dog whistle of 20,000 hertz"
+     ],
+     "why": "In the same air, a higher frequency means a shorter wavelength.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "If you breathe warm air through a tube for a minute, the note rises a little. Explain why.",
+     "lines": 3,
+     "a": "A good answer says that sound goes faster in warmer air. The tube's wavelength stays about the same, so the frequency, which is speed divided by wavelength, goes up.",
+     "why": "Warmer air gives a higher speed, and the wave inside the tube is set by the tube, so the frequency rises.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Red light in glass is still red, though its waves are shorter.",
+     "a": true,
+     "why": "The frequency stays the same at the border, and the colour depends on the frequency.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "The same note has waves about four times longer in water than in air. Why?",
+     "opts": [
+      "Water makes the note lower",
+      "The note gets four times louder",
+      "The frequency is four times higher",
+      "Sound goes about four times faster in water"
+     ],
+     "a": 3,
+     "why": "The frequency stays the same, so a faster wave must be longer. Wavelength is speed divided by frequency.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one by whether it stays or changes when a wave goes from air into water.",
+     "cats": [
+      "Stays the same",
+      "Changes"
+     ],
+     "items": [
+      [
+       "the frequency",
+       "Stays the same"
+      ],
+      [
+       "the speed",
+       "Changes"
+      ],
+      [
+       "the wavelength",
+       "Changes"
+      ],
+      [
+       "the number of crests arriving each second",
+       "Stays the same"
+      ]
+     ],
+     "a": "as given",
+     "why": "Crests cannot pile up or vanish at the border, so the beat stays. The new material changes the speed, and so the wavelength.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Why does a microwave oven door keep radio waves in but let light out?",
+     "lines": 3,
+     "a": "A good answer says that the mesh holes are much smaller than the radio wave, so it cannot get through. Light has a far shorter wavelength than the holes are wide, so it passes. The size of the wave compared with the hole decides.",
+     "why": "A hole much smaller than a wave stops it, and a hole much bigger lets it through.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a wave meeting a narrow gap and a wave meeting a wide gap. Show how the wave spreads after each.",
+     "a": "A narrow gap with a half-circle of waves spreading behind it. A wide gap with straight waves in the middle and a little bending at the edges.",
+     "why": "A wave spreads most when the gap is about as small as the wave is long.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Is a traffic jam a wave?",
+     "views": [
+      {
+       "who": "A traffic engineer (an imagined view)",
+       "says": "A jam moves backwards along the road while the cars go forward. Wave sums describe it well, so it is a wave."
+      },
+      {
+       "who": "A physicist who keeps the word for true waves (an imagined view)",
+       "says": "A sound wave pushes back like a spring and a jam does not. It is a flow pattern, not a wave."
+      }
+     ],
+     "ask": "Which view would you choose? What would you test?",
+     "a": "Answers vary. A strong answer says that science has no one agreed definition of what counts as a wave. Both views use the word in a useful way.",
+     "why": "Both are reasonable. The word wave has no agreed edge, so the question is partly about how we use words.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each tool to the detail its wave can show.",
+     "pairs": [
+      [
+       "A hospital ultrasound scan",
+       "A baby's fingers"
+      ],
+      [
+       "A light microscope",
+       "A single bacterium"
+      ],
+      [
+       "An electron microscope",
+       "Details far smaller than light shows"
+      ],
+      [
+       "A bat's call",
+       "An insect a few millimetres wide"
+      ]
+     ],
+     "a": "as given",
+     "why": "The shorter the wave, the finer the detail it can show.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out: speed, frequency, wavelength, loudness?",
+     "a": "Loudness",
+     "why": "Speed, frequency and wavelength are the three numbers that describe a steady wave. Loudness is about the size of the push.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a low voice reach you round a pillar better than a high squeak?",
+     "opts": [
+      "A low voice is louder",
+      "A low voice has longer waves that spread more",
+      "A low voice goes faster",
+      "A high squeak is stopped by the air"
+     ],
+     "a": 1,
+     "why": "A wave spreads round an obstacle more when its wavelength is bigger. A low voice has a longer wave than a high one.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty sums and open questions about waves (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks you to find faults in wave sums and to think about what a wave is. It ends with a question nobody can answer yet.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A person shakes a rope twice as often as before. The rope is the same. What happens to the waves?",
+     "opts": [
+      "The speed doubles and the wavelength stays",
+      "Both double",
+      "The speed stays and the wavelength halves",
+      "Both halve"
+     ],
+     "a": 2,
+     "why": "The rope sets the speed. If the speed stays and the frequency doubles, the wavelength must halve.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "In air at 340 metres each second, a note has waves 2 centimetres long. What is its frequency, in hertz?",
+     "a": "17000",
+     "why": "2 centimetres is 0.02 metres. 340 ÷ 0.02 = 17,000 hertz.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "A friend slaps a 30-centimetre tube, reads 520 hertz, and claims the wave is 0.30 metres. Show her mistake.",
+     "lines": 3,
+     "a": "A good answer works out 340 ÷ 520 = 0.65 metres, which is about twice the tube's length. A wave inside an open tube is about twice as long as the tube. If the wavelength were 0.30, the speed would be 520 × 0.30 = 156 metres each second, which is far too slow for sound.",
+     "why": "The wavelength is about twice the length, not equal to it. A speed of 156 shows the mistake.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Red light turns violet inside glass, because its waves get shorter.",
+     "a": false,
+     "why": "Colour depends on the frequency, and the frequency stays the same. The waves get shorter, but the colour does not change.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a wave keep its frequency at a border?",
+     "opts": [
+      "Crests cannot pile up or vanish there",
+      "The border is made of the same stuff",
+      "Waves are not allowed to change",
+      "The new material does not affect waves"
+     ],
+     "a": 0,
+     "why": "As many crests leave each second as arrive. If not, crests would build up or vanish at the border.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of the finest detail they can show, finest first.",
+     "a": [
+      "An electron microscope",
+      "A light microscope",
+      "An ultrasound scan",
+      "A bat's call in air"
+     ],
+     "why": "The shorter the wave, the finer the detail. Electron waves are far shorter than light waves, and light waves are shorter than ultrasound waves.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "A 100 million hertz wave is 3 metres long. At the same speed, a 200 million hertz wave is ____ metres long.",
+     "a": [
+      "1.5"
+     ],
+     "why": "At the same speed, doubling the frequency halves the wavelength: 3 ÷ 2 = 1.5.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "A rope joins a thicker rope. A wave crosses the join. What changes, and what stays the same?",
+     "lines": 3,
+     "a": "A good answer says the frequency stays the same, because crests cannot pile up at the join. The speed and the wavelength change, because the new rope has a different speed.",
+     "why": "The beat is kept by the join, and the new material sets the speed and wavelength.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Is the wave of an electron a real wave in space?",
+     "views": [
+      {
+       "who": "Erwin Schrodinger's hope",
+       "says": "The electron's wave is a real smooth wave in space, like a ripple in a tank."
+      },
+      {
+       "who": "Max Born's reading",
+       "says": "The wave tells you the chance of finding the electron in each place. It is a wave of chance, not a wave of stuff."
+      }
+     ],
+     "ask": "Which would you choose? What would settle it?",
+     "a": "Answers vary. A strong answer sees that physicists agree on the sums and still argue about what the wave is. Several readings fit every result so far.",
+     "why": "Both fit every result so far. Physicists have argued about it since 1926.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "An electron's wavelength is much shorter than light's. What does that let an electron microscope do?",
+     "opts": [
+      "Show things in colour",
+      "Show finer detail than a light microscope",
+      "Show only larger things",
+      "Show things without a shadow"
+     ],
+     "a": 1,
+     "why": "A wave cannot show detail much smaller than its length. A shorter wave can show finer detail.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a graph with frequency across and wavelength up, for sound in air. Mark 100, 200 and 400 hertz.",
+     "a": "A curve that falls from left to right. At 100 hertz the wavelength is about 3.4 metres. At 200 hertz it is about 1.7 metres, and at 400 hertz about 0.85 metres.",
+     "why": "Wavelength is speed divided by frequency, so doubling the frequency halves the wavelength.",
+     "outcome": 0
+    },
+    {
+     "t": "odd",
+     "p": "Odd one out: the pitch of a drum, the colour of a lamp, a heartbeat, or a sound wave's length?",
+     "a": "The length of a sound wave",
+     "why": "The pitch, the colour and the heartbeat are set by the source. The wavelength also depends on the air or water the wave is in.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A far storm sends long and short sea waves into the ocean together. After several days, which reach the beach first?",
+     "opts": [
+      "The short ones",
+      "They arrive together",
+      "The tall ones, whatever their length",
+      "The long ones"
+     ],
+     "a": 3,
+     "why": "In deep water, long waves travel faster than short ones. So a far storm sends its long swells first.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A traffic jam on a long road moves forward with the cars.",
+     "a": false,
+     "why": "A jam can move backwards along the road while every car moves forward, which is why it is compared with a wave.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Write one question about waves that nobody can answer yet. Say how someone might begin to find out.",
+     "lines": 3,
+     "a": "Answers vary. A good answer asks about something truly open, such as what a wave of an electron is. It names a test or a measurement that could begin to answer it.",
+     "why": "Open questions have no single answer yet. A strong question names a test.",
+     "outcome": 5
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A rope wave has crests 1.5 metres apart, and 4 crests pass each second. How fast does it travel?",
+   "opts": [
+    "2.7 metres each second",
+    "0.4 metres each second",
+    "6 metres each second",
+    "5.5 metres each second"
+   ],
+   "a": 2,
+   "why": "Speed equals frequency times wavelength, so 4 × 1.5 = 6. If you chose 2.7, you divided 4 by 1.5, which does not give a speed.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A wave goes 300 metres each second and each wave is 3 metres long. What is its frequency?",
+   "opts": [
+    "100 hertz",
+    "900 hertz",
+    "0.01 hertz",
+    "297 hertz"
+   ],
+   "a": 0,
+   "why": "Frequency is speed divided by wavelength, so 300 ÷ 3 = 100. If you chose 900, you multiplied instead of dividing.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A wave keeps its speed. Its frequency doubles. What happens to its wavelength?",
+   "opts": [
+    "It doubles",
+    "It stays the same",
+    "It becomes four times as long",
+    "It halves"
+   ],
+   "a": 3,
+   "why": "The speed is frequency times wavelength. If the speed stays and one number doubles, the other must halve.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A tube open at both ends rings with a wave. Which tube gives the lowest note?",
+   "opts": [
+    "The shortest tube",
+    "The longest tube",
+    "They all give the same note",
+    "The thinnest tube only"
+   ],
+   "a": 1,
+   "why": "A longer tube holds a longer wave. A longer wave at the same speed has a lower frequency, so the note is lower.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A tube's note is 500 hertz and its wave is 0.68 metres long. What speed of sound does this give?",
+   "opts": [
+    "340 metres each second",
+    "735 metres each second",
+    "34 metres each second",
+    "3,400 metres each second"
+   ],
+   "a": 0,
+   "why": "Speed is frequency times wavelength, so 500 × 0.68 = 340. If you chose 735, you divided 500 by 0.68, which does not give a speed.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why do we add a little extra to a tube's length when working out the wave inside?",
+   "opts": [
+    "The tube stretches when slapped",
+    "Sound goes slower at the ends",
+    "Air just outside the open ends also moves",
+    "The palm adds to the length"
+   ],
+   "a": 2,
+   "why": "At an open end the wave does not stop sharply. The air just beyond moves too, so the wave is a bit longer than the tube.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "What sets the speed of sound in air?",
+   "opts": [
+    "The pitch of the note",
+    "The size of the source",
+    "How hard the source is struck",
+    "The air itself, mostly its temperature"
+   ],
+   "a": 3,
+   "why": "In the same air, every note goes at the same speed. The source sets the note, and the air sets the speed.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A girl hums at 200 hertz and a boy whistles at 1,000 hertz in the same room. Whose sound wave is longer?",
+   "opts": [
+    "The boy's wave",
+    "The girl's wave",
+    "They are the same length",
+    "The girl's, and it also travels slower"
+   ],
+   "a": 1,
+   "why": "Both waves travel at the same speed in the same air. The lower note has fewer crests each second, so each wave is longer. If you chose the boy, you took a higher note to mean a longer wave.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A 440-hertz note goes from air into water. What stays the same?",
+   "opts": [
+    "The wavelength",
+    "The speed",
+    "The frequency",
+    "The wavelength and the speed"
+   ],
+   "a": 2,
+   "why": "Crests cannot pile up or vanish at the border. As many leave each second as arrive, so the frequency stays. The new material resets the speed and the wavelength.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Red light goes from air into glass. What happens to its colour?",
+   "opts": [
+    "It stays red",
+    "It turns blue as its waves shorten",
+    "It turns orange as it slows",
+    "It fades to white"
+   ],
+   "a": 0,
+   "why": "Colour depends on the frequency, and the frequency stays the same. The waves get shorter and the light slows, but the colour does not change.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "You hear a friend round a corner but cannot see them. What is the main reason?",
+   "opts": [
+    "Light cannot travel through air",
+    "Sound is faster than light",
+    "Light is quieter than sound",
+    "Sound waves are much longer than light waves"
+   ],
+   "a": 3,
+   "why": "A wave spreads a lot when it passes an edge or gap about as small as the wave is long. Sound waves are metres long and light waves are far shorter.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A hole is much smaller than the wave that meets it. What happens to the wave?",
+   "opts": [
+    "It passes through unchanged",
+    "Most of it is stopped",
+    "It speeds up",
+    "It turns into light"
+   ],
+   "a": 1,
+   "why": "A wave cannot get through a hole much smaller than its wavelength. A bigger hole lets it through.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A bat wants to find an insect 3 millimetres wide. Which call suits better?",
+   "opts": [
+    "A deep call with long waves",
+    "A loud call of any pitch",
+    "A very high call with short waves",
+    "A slow call with long gaps"
+   ],
+   "a": 2,
+   "why": "A wave cannot show detail much smaller than its length. A high call has a short wave, so it bounces clearly off a small insect.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which statement about light is true today?",
+   "opts": [
+    "Light is only a wave",
+    "Light is only a stream of packets",
+    "It was proved that light is made of ether",
+    "Physicists agree on the sums, not on what light is between tests"
+   ],
+   "a": 3,
+   "why": "Light acts like a wave in some tests and like packets in others. The sums that predict each test are agreed, and the picture of what light is between tests is still argued.",
+   "outcome": 5
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Watch the ripples on a puddle or a bucket of water when a drop falls in. Notice that the rings spread out at one steady speed, and that the crests stay about the same distance apart.",
+   "art": "A drop falling into a bucket with ripple rings spreading out."
+  },
+  {
+   "text": "Stand in a doorway between two rooms while a grown-up talks in the next room. Notice that you can hear every word but see nothing. A voice spreads round the doorway, and light does not.",
+   "art": "A child standing at a doorway listening, with sound lines curving round the door frame."
+  },
+  {
+   "text": "Look at the mesh in the window of a microwave oven door, with the oven switched off and empty. Notice that you can see through the holes, though they are far smaller than the radio waves the oven uses.",
+   "art": "A microwave door window with a fine metal mesh in it."
+  },
+  {
+   "text": "Look at the glare on a wet road or a puddle, with and then without polarised sunglasses. Notice that the glare nearly vanishes. Glare shakes mostly one way, and the lenses block that way.",
+   "art": "A wet road seen with and without sunglasses, glare and no glare."
+  },
+  {
+   "text": "At a beach on the Kerala, Tamil Nadu or Odisha coast, count the seconds between big waves. Notice that the gap stays steady for minutes, and that a long gap means the waves began far away.",
+   "art": "A child with a wristwatch counting big waves on a beach."
+  },
+  {
+   "text": "Blow across the top of a steel bottle, then pour in some water and blow again. Notice that the note rises as the air column gets shorter, because a shorter column holds a shorter wave.",
+   "art": "A child blowing across a steel bottle with water at two different levels."
+  }
+ ],
+ "applications": [
+  "FM radio stations use waves about 3 metres long, and their long waves bend round hills and buildings. The shorter waves used for phone data are stopped more easily by walls.",
+  "A hospital ultrasound scan uses sound of very short wavelength so that it can show a baby's fingers. A longer wave would blur the picture.",
+  "Electron microscopes at research institutes in Bengaluru and other cities use electrons. Their waves are much shorter than light waves, so they show finer detail.",
+  "Polaroid sunglasses cut glare off water and roads by letting through only one direction of shake. Fishing families use them to see into shallow water.",
+  "Coastal alerts about swell and rough seas use the fact that long waves travel fast and arrive first, so far-off storms can be spotted days ahead.",
+  "A microwave oven, a metal lift and a foil wrapper all use the same fact. A hole much smaller than a wave stops the wave.",
+  "The bansuri and the nadaswaram use the length of an air column to set each note. Players cover and open holes to change that length."
+ ],
+ "ask_kids": [
+  "If you shake a rope twice as fast, what do you think happens to the waves on it? What would you measure to find out?",
+  "Why can a deep voice from the next room be heard more clearly than a high one? What would you test?",
+  "Why does a phone sometimes lose its signal in a lift? What does that tell you about the signal?",
+  "A friend says a wave in water and a wave of sound are nothing alike. What would you tell them they share?",
+  "What do you think a wave carries from one place to another, if the water or air stays where it was?",
+  "A bat uses a very high call to find tiny insects. Why would a lower call not work as well?",
+  "When you walk down a long road, the traffic jam seems to move backwards. Is it a wave? What would you say?",
+  "How would you find the speed of a ripple in a tray of water at home?"
+ ],
+ "jokes": [
+  {
+   "j": "Why was the stadium wave so good at keeping a secret?",
+   "a": "Because nobody left their seat to pass it on."
+  },
+  {
+   "j": "Why did the teacher end the rope lesson with a wave?",
+   "a": "She wanted to say goodbye, and the rope had waited all day to be shaken."
+  },
+  {
+   "j": "Why are sea swells like very patient postal workers?",
+   "a": "They deliver news of a storm from thousands of kilometres away, and they never lose a crest."
+  },
+  {
+   "j": "How do bats read the smallest print?",
+   "a": "With the shortest waves."
+  },
+  {
+   "j": "Why did the low voice get into the next room before the high one?",
+   "a": "It had longer waves, so it could get round the door."
+  },
+  {
+   "j": "Why does a microwave oven door have a metal screen?",
+   "a": "So you can watch the show while the radio waves stay home."
+  },
+  {
+   "j": "Why was the traffic jam like a wave?",
+   "a": "It moved backwards, and nobody in it went anywhere."
+  },
+  {
+   "j": "Why does a tube always feel short?",
+   "a": "The wave inside it is twice as long as it is."
+  },
+  {
+   "j": "Why did the note climb to the top shelf?",
+   "a": "It wanted a higher frequency."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A tube is 40 centimetres long and 4.5 centimetres wide. Work out its wavelength using 2 times (length plus 0.6 times width). Then work out the note it should give if sound goes 343 metres each second.",
+   "answer": "About 0.85 metres, and roughly 400 hertz.",
+   "explain": "The wave is 2 × (0.40 + 0.027) = 0.854 metres. The note is 343 ÷ 0.854 = 401.6, roughly 400 hertz.",
+   "math_unit": "math.multiplication.multiplication-facts.L5",
+   "how": "e1",
+   "context": "This problem uses the Tube Slap sum to predict the note of a 40-centimetre tube.",
+   "why_maths": "The note and the wavelength are linked by speed equals frequency times wavelength, so one can be found from the other."
+  },
+  {
+   "problem": "Ripples in a tray have crests 2 centimetres apart, and 8 crests reach the edge each second. What is their frequency and their speed?",
+   "answer": "8 hertz, and 16 centimetres each second.",
+   "explain": "8 crests each second is a frequency of 8 hertz. Speed is 8 × 2 = 16 centimetres each second.",
+   "math_unit": "math.multiplication.multiplication-facts.L5",
+   "how": "e1",
+   "context": "This problem applies the wave rule to ripples in a tray.",
+   "why_maths": "Frequency is the number of crests each second, and speed follows from it by multiplying by the wavelength."
+  },
+  {
+   "problem": "An orange wave of light is 600 nanometres long and travels 300 million metres each second. What is its frequency? Write the answer as a number of waves each second.",
+   "answer": "About 500 million million hertz.",
+   "explain": "600 nanometres is 0.0000006 metres. 300,000,000 ÷ 0.0000006 = 500,000,000,000,000, which is 500 million million.",
+   "math_unit": "math.multiplication.multiplication-facts.L5",
+   "how": "g1",
+   "context": "This problem uses the wave rule for light, as in the Wave Triples game.",
+   "why_maths": "The same rule works for very small and very large numbers. The frequency of light is so large that it needs a new way to say it."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.sound.L5",
+  "title": "Back and Forth, Again and Again",
+  "note": "Topic-level song"
+ },
+ "links": [
+  {
+   "title": "PhET Wave on a String",
+   "url": "https://phet.colorado.edu/en/simulations/wave-on-a-string",
+   "kind": "simulation",
+   "why": "A free online simulation. Shake a string at different speeds and see how the beat and the wavelength change."
+  },
+  {
+   "title": "PhET Waves Intro",
+   "url": "https://phet.colorado.edu/en/simulations/waves-intro",
+   "kind": "simulation",
+   "why": "A free online simulation with water, sound and light waves side by side."
+  },
+  {
+   "title": "Indian National Centre for Ocean Information Services, Hyderabad",
+   "url": "https://incois.gov.in/",
+   "kind": "website",
+   "where": "Hyderabad",
+   "why": "For the parent: the Indian agency that sends swell and wave alerts to coasts."
+  },
+  {
+   "title": "Exploratorium Science Snacks",
+   "url": "https://www.exploratorium.edu/snacks",
+   "kind": "interactive",
+   "why": "For the parent: tested home experiments on waves from a science museum."
+  }
+ ],
+ "videos": [
+  {
+   "title": "Waves: speed, frequency and wavelength explained",
+   "channel": "Search Khan Academy India or Crash Course Kids",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see crests, wavelength and frequency drawn, and the rule that joins them.",
+   "check": "No id found yet. Verify the id before use. A parent should preview it."
+  },
+  {
+   "title": "Why a microwave oven door has holes",
+   "channel": "Search TED-Ed or a science museum channel",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see why a hole much smaller than a wave stops the wave and lets light through.",
+   "check": "No id found yet. Verify the id before use. A parent should preview it."
+  },
+  {
+   "title": "Double slit: is light a wave or a particle?",
+   "channel": "Search Veritasium or TED-Ed",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the double-slit test and why physicists still argue about what light is between tests.",
+   "check": "No id found yet. Verify the id before use. A parent should preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-roll",
+   "item": "A stiff wrapping-paper roll or two kitchen-towel rolls",
+   "kind": "material",
+   "why": "For the tubes. About ₹30 to ₹100.",
+   "url": "https://www.amazon.in/s?k=wrapping+paper+roll",
+   "used_in": [
+    "e1",
+    "p1"
+   ],
+   "plan": "Roll stiff card into a tube and tape the seam."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler with millimetres",
+   "kind": "tool",
+   "why": "For the width and length of tubes and for the gap marks. About ₹10 to ₹40.",
+   "url": "https://www.amazon.in/s?k=30cm+ruler",
+   "used_in": [
+    "e1",
+    "e2",
+    "a1",
+    "a3",
+    "p1"
+   ],
+   "plan": "Use a paper strip marked against a school ruler."
+  },
+  {
+   "id": "b-tape",
+   "item": "A roll of masking tape or paper tape",
+   "kind": "material",
+   "why": "For the floor marks and tube seams. About ₹20 to ₹60.",
+   "url": "https://www.amazon.in/s?k=masking+tape",
+   "used_in": [
+    "a1",
+    "p1"
+   ],
+   "plan": "Use strips of newspaper and a little flour paste."
+  },
+  {
+   "id": "b-tin",
+   "item": "A steel tin with a tight lid",
+   "kind": "material",
+   "why": "For the phone-in-a-tin test. A biscuit tin or a steel lunch box often works. About ₹100 to ₹300.",
+   "url": "https://www.amazon.in/s?k=steel+tin+with+lid",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Use a steel pressure cooker with its lid on, or a steel pot with a tight lid."
+  },
+  {
+   "id": "b-foil",
+   "item": "A roll of aluminium foil",
+   "kind": "material",
+   "why": "For wrapping the phone. About ₹50 to ₹150.",
+   "url": "https://www.amazon.in/s?k=aluminium+foil+roll",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Use a metal biscuit-tin lid or a steel plate pressed over a steel bowl."
+  },
+  {
+   "id": "b-dominoes",
+   "item": "A set of dominoes",
+   "kind": "toy",
+   "why": "For the domino wave. About ₹80 to ₹250.",
+   "url": "https://www.amazon.in/s?k=dominoes+set",
+   "used_in": [
+    "a3"
+   ],
+   "plan": "Use 20 playing cards on edge, or thin books."
+  },
+  {
+   "id": "b-clay",
+   "item": "Modelling clay or plasticine",
+   "kind": "material",
+   "why": "For breakwaters in the tray. About ₹30 to ₹80.",
+   "url": "https://www.amazon.in/s?k=modelling+clay",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Use small pencil boxes, bars of soap or folded kitchen cloth."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing for the game cards and worksheets",
+   "kind": "print",
+   "why": "For the 24 Wave Triples cards and the three worksheets. About ₹10 to ₹30 at a print shop.",
+   "url": "https://www.amazon.in/s?k=printing+paper+A4",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the cards by hand onto paper squares."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What is the wavelength of a wave?",
+   "a": "The distance from one crest to the next."
+  },
+  {
+   "q": "Crests 2 metres apart pass 3 times each second. What is the speed?",
+   "a": "6 metres each second, because 3 × 2 = 6."
+  },
+  {
+   "q": "What does one hertz mean?",
+   "a": "One crest passes each second."
+  },
+  {
+   "q": "Do high and low notes travel at the same speed in air?",
+   "a": "Yes. Every note in the same air goes at the same speed."
+  },
+  {
+   "q": "A wave goes from air into water. Does its frequency change?",
+   "a": "No. The speed and the wavelength change, and the frequency stays."
+  },
+  {
+   "q": "Why can you hear round a doorway but not see round it?",
+   "a": "Sound waves are much longer than light waves, so they spread more."
+  },
+  {
+   "q": "What stops a radio wave from leaving a microwave oven?",
+   "a": "A metal mesh with holes far smaller than the wave."
+  },
+  {
+   "q": "Does a wave carry the water along with it?",
+   "a": "No. The pattern moves and the water stays near where it was."
+  }
+ ],
+ "warm": {
+  "words": [
+   "WAVES",
+   "CREST",
+   "RADIO",
+   "TUBES",
+   "LIGHT"
+  ],
+  "quiz": [
+   [
+    "A wave's speed equals its frequency times its wavelength.",
+    true,
+    "Crests passing each second times the length of each crest gives how far a crest goes each second."
+   ],
+   [
+    "A louder wave has a longer wavelength.",
+    false,
+    "Loudness is the size of the push. Wavelength is the distance between crests."
+   ],
+   [
+    "All notes in the same air travel at the same speed.",
+    true,
+    "Pitch changes the wavelength and not the speed."
+   ],
+   [
+    "A wave crossing into a new material keeps its frequency.",
+    true,
+    "Crests cannot pile up or vanish at the border."
+   ],
+   [
+    "Light turns blue inside glass, because the waves get shorter.",
+    false,
+    "Colour depends on the frequency, and the frequency stays the same."
+   ],
+   [
+    "A wave spreads a lot behind a gap about as small as the wave is long.",
+    true,
+    "This is how sound spreads round a doorway."
+   ],
+   [
+    "A bat's high call finds tiny insects because the call's wave is short.",
+    true,
+    "Small detail needs a short wave."
+   ],
+   [
+    "Sound can be polarised, like light.",
+    false,
+    "Sound in air pushes forward and back, so there is no sideways direction to filter."
+   ],
+   [
+    "A traffic jam is a wave that carries cars along.",
+    false,
+    "A jam can move backwards while every car moves forward."
+   ],
+   [
+    "A longer tube gives a lower note.",
+    true,
+    "A longer tube holds a longer wave, and a longer wave has a lower frequency."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Wavelength",
+     "Frequency",
+     "Speed",
+     "Loudness"
+    ],
+    "Loudness",
+    "The others are the three numbers of a steady wave."
+   ],
+   [
+    [
+     "Sound",
+     "Light",
+     "Radio",
+     "Ripple"
+    ],
+    "Sound",
+    "The others can all cross empty space or water without a push-and-pull of air. Sound in air needs matter."
+   ],
+   [
+    [
+     "Tube",
+     "Crest",
+     "Trough",
+     "Wave"
+    ],
+    "Tube",
+    "The others are parts of a wave."
+   ],
+   [
+    [
+     "Diffraction",
+     "Polarisation",
+     "Wavelength",
+     "Cricket"
+    ],
+    "Cricket",
+    "The others are words about waves."
+   ],
+   [
+    [
+     "Hertz",
+     "Metre",
+     "Nanometre",
+     "Micrometre"
+    ],
+    "Hertz",
+    "The others measure length."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "a1",
+   "story",
+   "big_questions",
+   "g1",
+   "cards"
+  ],
+  "default_order": [
+   "intro",
+   "a1",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "a2",
+   "g1",
+   "videos",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a3",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

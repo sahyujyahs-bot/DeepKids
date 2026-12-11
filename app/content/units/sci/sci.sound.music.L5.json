@@ -39,7 +39,7 @@
    "concept": "A ruler or bar is different: halving its free length multiplies its pitch by four",
    "status": "defined",
    "definition": "For a bar fixed at one end, the frequency goes up by four times when the free length is halved. That is two octaves.",
-   "description": "Hold a thin steel ruler firmly over a table edge with 20 centimetres sticking out. Flick the tip. It flaps about 10 times each second, slowly enough to count. Halve the free length to 10 centimetres, and it flaps about 40 times each second, a low buzz. Halve it again to 5 centimetres, and it flaps about 160 times each second, a clear note. Each halving makes the pitch four times higher, which is two octaves. So 'half the length, double the pitch' is true for strings and tubes and false for bars. Marimbas, xylophones and kalimbas use bars. In them, the bar that sounds one octave higher is about 0.7 times as long, not half.",
+   "description": "Hold a thin steel ruler firmly over a table edge with 20 centimetres sticking out. Flick the tip. It flaps about 10 times each second, slowly enough to count. Halve the free length to 10 centimetres, and it flaps about 40 times each second, a low buzz. Halve it again to 5 centimetres, and it flaps roughly 160 times each second, a clear note. Each halving makes the pitch four times higher, which is two octaves. So 'half the length, double the pitch' is true for strings and tubes and false for bars. Marimbas, xylophones and kalimbas use bars. In them, the bar that sounds one octave higher is about 0.7 times as long, not half.",
    "examples": [
     "In a xylophone each bar that is an octave higher is about 0.71 times the length of the one below.",
     "On a kalimba, the shortest metal tongues give the highest notes, and a very small shortening makes a big change.",
@@ -69,7 +69,7 @@
    "concept": "Our ears count in ratios, so every octave sounds like the same size of step",
    "status": "defined",
    "definition": "We hear the same musical step whenever the frequency is multiplied by the same number. We do not hear steps by the difference in hertz.",
-   "description": "The jump from 110 to 220 hertz is one octave, and so is the jump from 880 to 1,760. The first jump adds 110 hertz and the second adds 880, which is eight times more, yet both sound like the same size of step. The ear counts how many times the pitch has been multiplied, and not how many hertz have been added. That is why a piano's keys are equally spaced but their frequencies are not. A piano's lowest note is about 27.5 hertz and its highest about 4,186. That is a factor of about 150, or roughly seven doublings, spread over 88 keys. In the 1800s Ernst Weber and Gustav Fechner found that many senses, including sight, respond to ratios.",
+   "description": "The jump between 110 and 220 hertz is one octave, and so is the jump between 880 and 1,760. The first jump adds 110 hertz and the second adds 880, which is eight times more, yet both sound like the same size of step. The ear counts how many times the pitch has been multiplied, and not how many hertz have been added. That is why a piano's keys are equally spaced but their frequencies are not. A piano's lowest note is about 27.5 hertz and its highest about 4,186. That is a factor of roughly 150, or roughly seven doublings, spread over 88 keys. In the 1800s Ernst Weber and Gustav Fechner found that many senses, including sight, respond to ratios.",
    "examples": [
     "Sa in the three octaves of a singer might be 110, 220 and 440 hertz. Each is a doubling, and each sounds like the same step.",
     "A tune sung higher or lower still sounds like the same tune, because every ratio between the notes is kept.",
@@ -235,7 +235,7 @@
    "concept": "Songs repeat a returning part, and that pattern of returns is a shape we remember",
    "status": "defined",
    "definition": "Many songs have a part that returns after each other part. Examples are the pallavi of a Carnatic kriti and the chorus of a popular song.",
-   "description": "A Carnatic kriti usually has three parts: the pallavi, the anupallavi and the charanam. After each part the singer returns to the pallavi. This gives the song a shape you can find your way around, as a courtyard gives a house a centre. Many songs elsewhere do the same with verses and a chorus. A shape that returns is easy to remember and easy to join in. It is also easy to vary, because the returning part can be sung with a new ornament each time. Annamacharya of Tallapaka lived from 1408 to 1503 CE. He set thousands of songs in Telugu in a form with a returning pallavi and several charanams.",
+   "description": "A Carnatic kriti usually has three parts: the pallavi, the anupallavi and the charanam. After each part the singer returns to the pallavi. This gives the song a shape you can find your way around, as a courtyard gives a house a centre. Many songs elsewhere do the same with verses and a chorus. A shape that returns is easy to remember and easy to join in. It is also easy to vary, because the returning part can be sung with a new ornament each time. Annamacharya of Tallapaka lived from 1408 CE to 1503 CE. He set thousands of songs in Telugu in a form with a returning pallavi and several charanams.",
    "examples": [
     "A folk song with a chorus that everyone joins is built the same way.",
     "A call-and-response song, where a leader sings one line and the group answers, is a shape too.",
@@ -408,7 +408,7 @@
    "claim": "Chords sound sweet because their notes have simple frequency ratios.",
    "who": "Followers of Pythagoras, and Leonhard Euler in 1739",
    "for": "The most settled pairs of notes, such as the octave and the fifth, have the simplest ratios, 2 to 1 and 3 to 2.",
-   "against": "In 1965 Reinier Plomp and Willem Levelt found that for pure tones, roughness depends on how close the two pitches are. It does not depend on their ratio. Listeners in some communities do not prefer simple-ratio chords.",
+   "against": "Tests with pure tones found that roughness depends on how close two pitches are, and not on their ratio. Listeners in some communities do not prefer simple-ratio chords.",
    "status": "debated",
    "context": "Ratios may matter for the notes of real instruments, which carry overtones. Roughness explains a good part, and learning probably explains the rest."
   },
@@ -609,7 +609,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation is Halve the Ruler. It needs a stiff plastic or thin steel ruler of about 30 centimetres, a firm table edge, a heavy book or block to pin the ruler flat, a ruler or tape, and a phone with a free tuner app (or slow-motion video to count flaps). Pin the ruler under the block so that the free length hangs over the table edge. Flick the tip gently. Use free lengths of 8, 4 and 2 centimetres. Expected for a plastic ruler about 2 millimetres thick: about 90, 360 and 1,400 hertz, each four times the one before, so two octaves apart. For a thin steel ruler of 0.5 millimetres: about 64, 255 and 1,020 hertz. The 8-centimetre note is a low hum that a tuner may not read, so feel it and use the 4 and 2 centimetre readings for the ratio. Accept a ratio between about 3.3 and 4.7. If the ruler slips or the block is loose, the pitch falls, so press firmly. If a guitar, ukulele, veena or tambura is on hand, check that a string stopped at its halfway point gives a ratio near 2. A rubber band with a pencil bridge is a poor test, because pressing changes its tension. Backup if no tuner app is available: use a keyboard app or a harmonium and match each note by ear, and count how many octaves apart they sound. Keep the face away from the ruler when it is flicked, and do not bend a plastic ruler far, because it can snap. No loud sounds near anyone's ears. The roots deep truth depends on the ratio coming out near 4 for the ruler and near 2 for a string. A second short investigation is a sound-sorting survey: each family member rates 8 recorded or remembered sounds from 1 to 5 for pleasantness, and the family compares and talks about where they disagree.",
+  "note": "Deep fields only. The main investigation is Halve the Ruler. It needs a stiff plastic or thin steel ruler of about 30 centimetres, a firm table edge, a heavy book or block to pin the ruler flat, a ruler or tape, and a phone with a free tuner app (or slow-motion video to count flaps). Pin the ruler under the block so that the free length hangs over the table edge. Flick the tip gently. Use free lengths of 8, 4 and 2 centimetres. Expected for a plastic ruler about 2 millimetres thick: about 90, 360 and 1,400 hertz, each four times the one before, so two octaves apart. For a thin steel ruler of 0.5 millimetres: about 64, 255 and 1,020 hertz. The 8-centimetre note is a low hum that a tuner may not read, so feel it and use the 4 and 2 centimetre readings for the ratio. Accept a ratio between about 3.3 and 4.7. If the ruler slips or the block is loose, the pitch falls, so press firmly. If a guitar, ukulele, veena or tambura is on hand, check that a string stopped at its halfway point gives a ratio near 2. A rubber band with a pencil bridge is a poor test, because pressing changes its tension. Backup if no tuner app is available: use a keyboard app or a harmonium and match each note by ear, and count how many octaves apart they sound. Keep the face away from the ruler when it is flicked, and do not bend a plastic ruler far, because it can snap. No loud sounds near anyone's ears. The roots deep truth depends on the ratio coming out near 4 for the ruler and near 2 for a string. A second short investigation is a sound-sorting survey: each family member rates 8 recorded or remembered sounds from 1 to 5 for pleasantness, and the family compares and talks about where they disagree. The routine parts were written on paper only and not tried. The straw-pipe lengths were worked out for a closed pipe with an end extra of 0.3 times the width, so the notes may be a little out and need trimming. The ruler pitches depend on the ruler's material and thickness.",
   "main_investigation": "Halve the Ruler: flick a ruler pinned over a table edge at free lengths of 8, 4 and 2 centimetres, read the pitches on a tuner, and compare the ratio of 4 with the ratio of 2 for a string.",
   "verify": [
    "Steel ruler of 0.5 millimetres thickness: about 10, 41 and 163 hertz at 20, 10 and 5 centimetres free. Plastic ruler of about 2 millimetres: about 90, 360 and 1,430 hertz at 8, 4 and 2 centimetres.",
@@ -649,6 +649,2323 @@
    "melakarta",
    "pentatonic",
    "ratio"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Pitch",
+   "meaning": "How high or low a note sounds. It is set by the frequency.",
+   "example": "A thin string gives a higher pitch than a thick one.",
+   "art": "A high note and a low note drawn as fast and slow waves."
+  },
+  {
+   "term": "Frequency",
+   "meaning": "The number of vibrations each second. It is counted in hertz.",
+   "example": "A string that shakes 220 times each second has a frequency of 220 hertz.",
+   "art": "A string vibrating with a clock showing one second."
+  },
+  {
+   "term": "Hertz",
+   "meaning": "A unit that counts how many times something happens each second.",
+   "example": "A note of 440 hertz shakes 440 times each second.",
+   "art": "A tuning fork with 440 beside it."
+  },
+  {
+   "term": "Octave",
+   "meaning": "A doubling of pitch. In Indian music, it is the jump from sa to the upper sa.",
+   "example": "A child and a grown-up can sing the same song an octave apart.",
+   "art": "A string and a half-length string, with the higher note marked."
+  },
+  {
+   "term": "Tension",
+   "meaning": "How tightly a string is pulled.",
+   "example": "A veena string pulled tighter gives a higher note.",
+   "art": "A string pulled tight between two pegs."
+  },
+  {
+   "term": "Bar",
+   "meaning": "A stiff straight piece of something, held at one end or both, that rings when struck or flicked.",
+   "example": "A ruler held over a table edge is a bar.",
+   "art": "A ruler pinned at one end, free at the other."
+  },
+  {
+   "term": "Stiffness",
+   "meaning": "How hard something is to bend.",
+   "example": "A short ruler is harder to bend than a long one.",
+   "art": "Two rulers of different length, one bending more."
+  },
+  {
+   "term": "Square root",
+   "meaning": "A number that gives the first number when multiplied by itself. The square root of 16 is 4, because 4 times 4 is 16.",
+   "example": "The square root of 9 is 3.",
+   "art": "A 4 by 4 grid of squares."
+  },
+  {
+   "term": "Ratio",
+   "meaning": "How many times bigger one number is than another. The ratio of 440 to 220 is 2.",
+   "example": "A ratio of 2 for pitch is one octave.",
+   "art": "Two bars, one twice as long as the other."
+  },
+  {
+   "term": "Scale",
+   "meaning": "A set of notes picked from the twelve steps of an octave, with a pattern of gaps between them.",
+   "example": "Sa re ga ma pa dha ni is a scale of seven notes.",
+   "art": "A ladder with seven rungs."
+  },
+  {
+   "term": "Komal",
+   "meaning": "A lowered form of a note in Indian music. It is one step lower than the usual form.",
+   "example": "Komal re is a little lower than re.",
+   "art": "A note on a ladder moved one rung down."
+  },
+  {
+   "term": "Tivra",
+   "meaning": "The raised form of ma in Indian music. It is one step higher than the usual form.",
+   "example": "Tivra ma is a little higher than ma.",
+   "art": "A note on a ladder moved one rung up."
+  },
+  {
+   "term": "Raga",
+   "meaning": "A set of notes and a way of using them, which gives a piece of Indian music its own feel.",
+   "example": "Each raga has its own notes and its own mood.",
+   "art": "A singer with notes floating above her."
+  },
+  {
+   "term": "Pentatonic",
+   "meaning": "A scale of five notes in an octave.",
+   "example": "The five black keys of a piano make a pentatonic scale.",
+   "art": "A piano with five black keys marked."
+  },
+  {
+   "term": "Melakarta",
+   "meaning": "One of the 72 parent scales of Carnatic music, from which ragas are traced.",
+   "example": "Dheerasankarabharanam is one of the 72 melakartas.",
+   "art": "A tree with a parent scale at the root."
+  },
+  {
+   "term": "Tala",
+   "meaning": "A repeating cycle of beats in Indian music, with claps and waves that mark where you are.",
+   "example": "Adi tala has 8 beats.",
+   "art": "A circle of dots with the first one marked."
+  },
+  {
+   "term": "Sam",
+   "meaning": "The first beat of a tala cycle. A phrase usually ends by landing on it.",
+   "example": "The tabla player's third phrase lands on sam.",
+   "art": "A circle of beat dots with the first one starred."
+  },
+  {
+   "term": "Tihai",
+   "meaning": "A pattern in which a phrase is played three times, with rests between, to land exactly on the first beat of the cycle.",
+   "example": "A phrase of 2 beats and rests of 1 beat land on sam in a cycle of 8.",
+   "art": "Three small blocks with gaps between, ending at the circle's start."
+  },
+  {
+   "term": "Gati",
+   "meaning": "In Carnatic music, the number of parts into which each beat is split.",
+   "example": "Tisra gati splits each beat into three parts.",
+   "art": "A beat drawn as a box divided into three."
+  },
+  {
+   "term": "Konnakol",
+   "meaning": "Speaking drum syllables aloud, such as ta ka di mi, to count and play rhythms.",
+   "example": "A drummer says 'ta ka di mi' to practise four strokes in a beat.",
+   "art": "A drummer with speech marks above her head."
+  },
+  {
+   "term": "Pallavi",
+   "meaning": "The returning first part of a Carnatic song, which the singer comes back to after each other part.",
+   "example": "After each verse, the singer comes back to the pallavi.",
+   "art": "A song drawn as a path that keeps returning to its start."
+  },
+  {
+   "term": "Chord",
+   "meaning": "Two or more notes played together.",
+   "example": "A guitar plays a chord when several strings are strummed.",
+   "art": "Three notes stacked on a line."
+  },
+  {
+   "term": "Overtone",
+   "meaning": "A faint higher note that rings along with the main note in most instruments and voices.",
+   "example": "A string sounds its main note and several overtones.",
+   "art": "A string with a big wave and small waves inside it."
+  },
+  {
+   "term": "Roughness",
+   "meaning": "A rapid flutter in a sound's loudness, which the ear hears as a rough quality.",
+   "example": "Two notes very close in pitch make a flutter that sounds rough.",
+   "art": "A wobbling line of loudness."
+  },
+  {
+   "term": "Tambura",
+   "meaning": "A drone instrument with four strings, played to give a steady background note for singing.",
+   "example": "A singer starts a song with the hum of a tambura beside her.",
+   "art": "A long-necked string instrument with a round body."
+  },
+  {
+   "term": "Veena",
+   "meaning": "A long-necked Indian string instrument with frets, played by plucking.",
+   "example": "The Thanjavur veena is made in Thanjavur in Tamil Nadu.",
+   "art": "A veena resting on a player's lap."
+  },
+  {
+   "term": "Rasa",
+   "meaning": "A lasting mood that art can bring to a listener, such as love, wonder or calm. The idea is from old Indian writing on art.",
+   "example": "A song of calm gives a listener the rasa of peace.",
+   "art": "A face showing a calm smile."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard something pushes on a surface. A pressure cooker keeps steam pushing on its walls.",
+   "example": "When you press a balloon, the air inside pushes back on the rubber.",
+   "art": "A balloon pressed between two hands."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A word scientists use for what lets things move, heat up or change. There is no final definition. We use it as a number that stays the same when things change.",
+   "example": "A struck string has energy of movement that it hands on to the air as sound.",
+   "art": "A swinging string passing its movement to the air."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Halve the Ruler: does half the length double the note?",
+   "mins": 40,
+   "days": 1,
+   "context": "In this investigation you pin a ruler over a table edge and flick it at three free lengths, each half the one before. You read the pitch each time and see how much it rises, and then compare with a string.",
+   "materials": [
+    {
+     "item": "a stiff plastic ruler of about 30 centimetres, or a thin steel ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a heavy book or block to pin the ruler",
+     "qty": 1
+    },
+    {
+     "item": "a second ruler or a measuring tape",
+     "qty": 1
+    },
+    {
+     "item": "a phone with a free tuner app",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A plastic ruler pinned flat under a heavy book at a table edge with 8 centimetres of ruler hanging over the edge.",
+     "caption": "1. Pin the ruler so that 8 centimetres hangs over the table edge."
+    },
+    {
+     "art": "A finger pressing down on the tip of the ruler to flick it, with a phone tuner on the table beside it.",
+     "caption": "2. Press the tip down a little and let go. Listen and read the pitch."
+    },
+    {
+     "art": "A second ruler laid along the first, showing 4 centimetres and then 2 centimetres hanging free.",
+     "caption": "3. Halve the free length, then halve it again."
+    },
+    {
+     "art": "A table with three lengths, three pitches and the ratio between them, with 4 circled.",
+     "caption": "4. Compare how many times higher each note is."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "do": "Choose a firm table with a straight edge. Lay a stiff plastic or thin steel ruler flat on the table, with its end over the edge. Put a heavy book or block firmly on top of the ruler, so that exactly 8 centimetres hangs over the edge. Check the length with a second ruler.",
+     "say": "The pinned end will not move. Only the part that hangs out will shake. Why does it matter that the book is heavy?",
+     "kid": "Pin the ruler under a heavy book. Let 8 centimetres hang over the edge.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why must the pinned end be held firmly?",
+       "good": [
+        "A loose end shakes too, and the free length is no longer what you measured."
+       ]
+      }
+     ],
+     "parent": "If the ruler slips or the block is loose, the pitch falls, so press firmly. A thin steel ruler of about 0.5 millimetres is best. A plastic ruler of about 2 millimetres also works. Keep your face away from the ruler when it is flicked, and do not bend a plastic ruler far, because it can snap."
+    },
+    {
+     "id": "s2",
+     "mins": 4,
+     "do": "Ask for the prediction. Write down the guess for 8, 4 and 2 centimetres, and the reason. Say what you think the pitch will do each time the length is halved.",
+     "say": "A string rises one octave when you halve it. What do you think a ruler will do? Why?",
+     "kid": "Guess what happens to the pitch when the length is halved. Write your reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think a ruler will do when halved?",
+       "good": [
+        "Rise by one octave, like a string.",
+        "Rise by more or less than that, because a ruler is not a string."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "mins": 6,
+     "do": "With 8 centimetres free, press the tip down about 3 millimetres and let go. Listen. The note is a low hum that a phone tuner may not read, so feel it with a fingertip on the table. Do it five times.",
+     "say": "Press the tip down and let go. Do you hear a note, or feel a buzz?",
+     "kid": "Press the tip and let go. Listen and feel the buzz.",
+     "adult": false,
+     "parent": "Expect a low buzz of about 60 to 90 hertz. The tuner may not read it, and that is fine. Use the 4 and 2 centimetre notes for the ratio."
+    },
+    {
+     "id": "s4",
+     "mins": 10,
+     "do": "Slide the ruler back until 4 centimetres hangs over the edge, and check the length. Flick it five times with the tuner on, and write the reading in hertz each time. Then do the same with 2 centimetres. Circle the middle reading for each length.",
+     "say": "Four centimetres, then two. Write the pitch each time. Which note is higher, and by how much?",
+     "kid": "Set 4 centimetres. Flick five times. Write the pitch. Then do 2 centimetres.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many times higher is the note at 2 centimetres than at 4?",
+       "good": [
+        "About 4 times, which is two octaves."
+       ]
+      }
+     ],
+     "parent": "For a plastic ruler of about 2 millimetres, expect roughly 300 to 360 hertz at 4 centimetres and about 1,200 to 1,430 at 2 centimetres. For a thin steel ruler, expect roughly 255 and 1,020. Backup if there is no tuner app: use a keyboard app or a harmonium. Match each note by ear, then count how many octaves apart the two notes sound. If the tuner reads an octave off, trust the ratio from two readings that you believe."
+    },
+    {
+     "id": "s5",
+     "mins": 5,
+     "do": "Work out the ratio. Divide the 2-centimetre pitch by the 4-centimetre pitch. Accept any answer between about 3.3 and 4.7. Then say how many octaves apart the notes are. A ratio of 2 is one octave and a ratio of 4 is two octaves.",
+     "say": "Halving the ruler gave a ratio near 4. Halving a string gives 2. How do they differ?",
+     "kid": "Divide the higher pitch by the lower. Is it near 2 or near 4?",
+     "adult": false,
+     "parent": "A ratio near 4 for a bar fixed at one end is the expected result. If you have a guitar, ukulele, veena or tambura, stop one string at its halfway point and check that the ratio is near 2. A rubber band with a pencil bridge is a poor test, because pressing changes its tension."
+    },
+    {
+     "id": "s6",
+     "mins": 9,
+     "do": "Write what you think, what you saw, and why. Say what this test cannot tell us.",
+     "say": "What did you think? What did you see? Why do you think the ruler is different?",
+     "kid": "Write what you thought, what you saw, and why.",
+     "adult": false,
+     "parent": "The test cannot tell us why a ruler differs from a string. It also cannot tell us what happens with other materials or thicknesses. The pitch depends on the ruler's thickness, so a plastic ruler and a steel ruler give different notes, but both should give a ratio near 4.",
+     "think": "Does the rule 'half the length, double the pitch' belong to music, or to strings?"
+    }
+   ],
+   "question": "When the free length of a ruler is halved, does its pitch double, as it does for a string?",
+   "predict": "Guess what happens to the pitch when the free length goes from 4 to 2 centimetres. Say why you think so.",
+   "fair_test": "The same ruler, the same pin, the same flick and the same tuner. Only the free length changes, from 4 to 2 centimetres. Each length is flicked five times, because a short note is hard to read, and the middle reading is used.",
+   "results_table": [
+    "Free length (centimetres)",
+    "Reading 1 to 5 (hertz)",
+    "Middle reading (hertz)",
+    "How many times higher than the one before?"
+   ],
+   "record": "Fill in the table for 4 and 2 centimetres, and for 8 if the tuner can read it. Then write what you think, what you saw and why.",
+   "safety": "Keep your face away from the ruler when it is flicked. Do not bend a plastic ruler far, because it can snap."
+  },
+  {
+   "id": "e2",
+   "title": "The sound sort: do we agree what is pleasant?",
+   "mins": 35,
+   "days": 1,
+   "context": "In this investigation each person in the family rates eight sounds from 1 to 5 for how pleasant they are. You compare the ratings and find which sounds people agree on and which they do not.",
+   "materials": [
+    {
+     "item": "eight cards or slips of paper",
+     "qty": 8
+    },
+    {
+     "item": "a steel glass, a spoon, a bowl of rice, a balloon and paper",
+     "qty": 1
+    },
+    {
+     "item": "a phone to play two recorded sounds",
+     "qty": 1
+    },
+    {
+     "item": "a pencil for each person",
+     "qty": 1
+    },
+    {
+     "item": "a rating sheet drawn on paper",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "Eight cards numbered 1 to 8 in a row, each with the name of a sound, beside a rating sheet with five faces.",
+     "caption": "1. Write the eight sounds on cards."
+    },
+    {
+     "art": "A person with eyes closed listening to a steel glass being tapped, with a pencil and a rating sheet.",
+     "caption": "2. Listen to each sound and rate it from 1 to 5, in secret."
+    },
+    {
+     "art": "A table of ratings with the most agreed sound circled and the least agreed sound underlined.",
+     "caption": "3. Compare the ratings and talk about the biggest disagreements."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 6,
+     "do": "Choose eight quiet sounds that the family can make or play. Tap a steel glass with a spoon. Hum one note. Rub a balloon slowly. Tear paper. Drop rice into a bowl. Scrape a spoon gently along a steel plate. Play a recorded temple bell. Play a recording of rain. Write each on a card and number the cards 1 to 8.",
+     "say": "Which sounds do you think the whole family will like, and which will divide us?",
+     "kid": "Choose eight quiet sounds. Write each on a card and number the cards.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which sound do you think most people will rate lowest, and why?",
+       "good": [
+        "A jagged or rough one, such as a scrape or a squeaking balloon."
+       ]
+      }
+     ],
+     "parent": "Keep every sound quiet and short, and never make a loud sound close to anyone's ear. A balloon should only be rubbed gently. Include at least two that you expect to be unpleasant to some people. No sound should be one that frightens a family member or reminds them of something sad."
+    },
+    {
+     "id": "e2s2",
+     "mins": 5,
+     "do": "Ask each person to guess which sound will be rated highest and which lowest. Write the guesses on paper and fold them.",
+     "say": "Which sound will win, and which will lose? Why do you think so?",
+     "kid": "Guess the winning sound and the losing sound. Write your reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does a sound have to be like to win?",
+       "good": [
+        "Steady, smooth and clear, though people may still disagree."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s3",
+     "mins": 12,
+     "do": "Make or play the sounds one at a time, about 5 seconds each, in the order 1 to 8. After each sound, everyone writes a rating on their own paper without talking: 1 for very unpleasant, 3 for neither and 5 for very pleasant. Then play the sounds again in a different order and rate again, to see if ratings change.",
+     "say": "Listen and rate in secret. We will not talk until all eight are done.",
+     "kid": "Listen to each sound. Write your rating from 1 to 5. Do not tell anyone.",
+     "adult": false,
+     "parent": "The second round shows whether a rating changes with order and mood. Do not tell a child that a sound is 'right' to like. Everyone's rating counts."
+    },
+    {
+     "id": "e2s4",
+     "mins": 8,
+     "do": "Put the ratings in one table. Work out the average for each sound. Find the sound with the highest average, the lowest average and the biggest gap between two people.",
+     "say": "Which sound did we agree on most, and which divided us?",
+     "kid": "Make one table. Find the sound with the biggest gap between two people.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which sound had the biggest disagreement?",
+       "good": [
+        "The one whose ratings range from 1 to 5."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s5",
+     "mins": 4,
+     "do": "For each sound, answer four questions: is it steady or jagged, smooth or rough, soft or piercing, clear or muddled? Write what you notice about the sounds that got the lowest ratings. Say what the test cannot tell us.",
+     "say": "Do the sounds with low ratings have anything in common?",
+     "kid": "Answer the four questions for each sound. Look at the lowest-rated sounds.",
+     "adult": false,
+     "parent": "The test cannot tell us why people differ. Memory, mood, and whether someone chose the sound all play a part. It also tells nothing about other families.",
+     "think": "If you could change one thing about a sound that you disliked to make it pleasant, what would you change?"
+    }
+   ],
+   "question": "Do people in the same family agree on which sounds are pleasant?",
+   "predict": "Guess which sound will be rated highest and which lowest. Say why you think so.",
+   "fair_test": "Every sound is made or played at the same short length and at a quiet level. Ratings are written in secret, so nobody copies anybody. Each sound is rated twice, in a different order, because a rating can change with mood.",
+   "results_table": [
+    "Sound",
+    "Person 1",
+    "Person 2",
+    "Person 3",
+    "Person 4",
+    "Average",
+    "Steady or jagged? Smooth or rough?"
+   ],
+   "record": "Fill in the table of ratings and the averages. Then write what you think, what you saw and why."
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Land on sam: find a phrase that fits the cycle",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you clap a rhythm cycle and fit a phrase three times so that it ends exactly on the first beat. You use a sum to check it.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A child clapping in a circle of 8 dots drawn on paper, with a finger on the first dot.",
+     "caption": "1. Draw a cycle as a circle of dots."
+    },
+    {
+     "art": "A child clapping a phrase of two beats three times with one-beat rests between.",
+     "caption": "2. Clap the phrase three times with a rest between."
+    },
+    {
+     "art": "A sum on paper: 3 times 2 plus 2 times 1 equals 8.",
+     "caption": "3. Check the sum."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 8,
+     "do": "Draw a circle of 8 dots on paper. Mark the first dot sam. Clap Adi tala: clap on beat 1 and count 2, 3, 4 on three fingers. Then clap and wave on beats 5 and 6, and clap and wave on beats 7 and 8. Go round three times.",
+     "say": "The first beat is called sam. After the eighth beat, we start again at sam.",
+     "kid": "Clap the eight beats. Go round three times.",
+     "adult": false,
+     "parent": "Adi tala and the claps and waves are written as taught in Carnatic music. Different families and teachers may count it a little differently. Clap slowly at first."
+    },
+    {
+     "id": "a1s2",
+     "mins": 10,
+     "do": "Make a phrase of two beats, such as clap-clap. Play it, rest for one beat, play it again, rest for one beat, and play it a third time. Count how many beats that takes in all. If it does not land on sam, change the rest and try again.",
+     "say": "A phrase, a rest, a phrase, a rest, a phrase. Where does the last beat land?",
+     "kid": "Clap a two-beat phrase three times with a one-beat rest between. Count the beats.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many beats is that in all?",
+       "good": [
+        "8, because 3 times 2 plus 2 times 1 is 8."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 7,
+     "do": "Now try a cycle of 10 beats. Keep a phrase of 2 beats. Work out how long each rest must be to land on sam. Write the sum 3 times the phrase plus 2 times the rest, and see if it equals 10.",
+     "say": "If the phrase stays the same and the cycle is longer, what must change?",
+     "kid": "Find the rest that fits a 10-beat cycle. Check with a sum.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How long is each rest for 10 beats and a phrase of 2?",
+       "good": [
+        "2 beats, because 3 times 2 plus 2 times 2 is 10."
+       ]
+      }
+     ],
+     "think": "Why does the last stroke feel like arriving home, when the sum comes out exactly?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Clap an eight-beat cycle, fit a tihai to 8 and then to 10 beats, and write each sum."
+    }
+   ],
+   "record": "Write each cycle length, the phrase, the rest and the sum. Tick the ones that landed on sam."
+  },
+  {
+   "id": "a2",
+   "title": "The fret ladder: twelve steps on a strip of paper",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you mark twelve steps on a paper string and see where the halfway point falls. You find that each step multiplies the pitch by the same amount.",
+   "materials": [
+    {
+     "item": "paper strips or two sheets of A4 paper",
+     "qty": 2
+    },
+    {
+     "item": "a ruler with millimetres",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "masking tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A paper strip 60 centimetres long with marks at 56.6, 53.5 and 50.5 centimetres.",
+     "caption": "1. Mark the first three steps."
+    },
+    {
+     "art": "A finished strip with twelve marks and the twelfth at 30 centimetres.",
+     "caption": "2. Mark all twelve steps."
+    },
+    {
+     "art": "A child pointing at the mark at 30 centimetres, the middle of the strip.",
+     "caption": "3. Check that the twelfth step is exactly half."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 10,
+     "do": "Cut a paper strip 60 centimetres long, or tape two sheets of paper end to end. Draw a line at 0 and at 60 centimetres. This is a pretend string. Mark the first step at 56.6 centimetres. Mark the next at 53.5 and the next at 50.5, measuring each from the left end.",
+     "say": "Each step makes the string a little shorter. How do you think the steps compare in size?",
+     "kid": "Make a 60 centimetre paper string. Mark the first three steps.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Are the steps all the same size on the paper?",
+       "good": [
+        "No, they get smaller, because each step shortens the string by the same fraction, not the same length."
+       ]
+      }
+     ],
+     "parent": "The numbers come from 60 divided by 1.0595 once, twice, and three times. The steps get a little smaller as you go. A table is below: 60, 56.6, 53.5, 50.5, 47.6, 44.9, 42.4, 40.0, 37.8, 35.7, 33.7, 31.8, 30.0."
+    },
+    {
+     "id": "a2s2",
+     "mins": 10,
+     "do": "Mark the next steps at 47.6, 44.9, 42.4 and 40.0 centimetres. Then mark 37.8, 35.7, 33.7, 31.8 and 30.0. Number the marks 1 to 12. Check that the twelfth mark is exactly in the middle of the strip.",
+     "say": "Twelve steps lead to exactly half. What does that mean for the note?",
+     "kid": "Mark the other nine steps. Check that step 12 is the middle.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does half the length do to the pitch?",
+       "good": [
+        "It doubles the pitch, which is one octave."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "If you have a veena, guitar or ukulele, measure the distance from the nut to each fret and compare with your strip. Then say what the steps would be if a string was 120 centimetres.",
+     "say": "Each step multiplies the pitch by the same number. Which number?",
+     "kid": "Compare your strip with a real instrument if you have one.",
+     "adult": false,
+     "parent": "Frets on a real instrument are close to these positions. The frets of a Thanjavur veena are set in wax and can be moved a little. Without an instrument, just work with the strip.",
+     "think": "If a singer moves a song up three steps, does the tune stay the same? How do you know?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Make the paper string and mark all twelve steps."
+    }
+   ],
+   "record": "Keep the strip. Write the position of steps 1, 6 and 12, and one sentence about why step 12 is the middle."
+  },
+  {
+   "id": "a3",
+   "title": "Five notes that never clash: play on the black keys",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you play only the five black keys of a phone piano, in any order. Then you sing the same five notes with Indian note names. You find that a five-note scale sounds smooth.",
+   "materials": [
+    {
+     "item": "a phone with a free piano app, or a keyboard",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A phone screen with a piano keyboard and a finger tapping only the five black keys.",
+     "caption": "1. Open a free piano app and tap only black keys."
+    },
+    {
+     "art": "A child singing sa ri ga pa dha while a grown-up taps the black keys.",
+     "caption": "2. Sing five notes with Indian note names."
+    },
+    {
+     "art": "A row of five dots drawn with the gaps 2, 2, 3, 2, 3.",
+     "caption": "3. Draw the step pattern of the five notes."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 10,
+     "do": "Open a free piano app on a phone, or use a real piano or keyboard. Tap only the five black keys, in any order you like, for two minutes. Try to make a tune. Notice if any two notes clash.",
+     "say": "Make a tune from only the black keys. Does it ever sound wrong?",
+     "kid": "Tap only the black keys. Make a short tune.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Does any pair of black keys sound wrong?",
+       "good": [
+        "Most pairs sound smooth, because the scale has no tight gaps of 1."
+       ]
+      }
+     ],
+     "parent": "Keep the volume low. The five black keys form a five-note scale, so most pairs of notes sound smooth together. Different ears may hear it differently."
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "Start on the first of the three black keys that sit together. Sing sa, ri, ga, pa, dha, then sa again. Tap the five keys for the notes. This is the Carnatic scale Mohanam, and in Hindustani music the same pattern is called Bhoopali. Sing it up and down.",
+     "say": "Five notes, five names. Sing them as you tap each key.",
+     "kid": "Tap five black keys. Sing sa, ri, ga, pa, dha, sa.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do the five notes sound smooth together?",
+       "good": [
+        "There are no small steps of 1, so no two notes sit very close."
+       ]
+      }
+     ],
+     "parent": "The names are the usual ones for this pattern. Some teachers and families begin on a different key, so do not worry if you start on another black key. The pattern of gaps is what counts."
+    },
+    {
+     "id": "a3s3",
+     "mins": 7,
+     "do": "Draw the five notes as dots on a line, with the gaps between them as numbers: 2, 2, 3, 2, 3. Add them up and see that they make 12. Then say which scale on a piano has 7 notes instead.",
+     "say": "The gaps add up to 12, a full octave. Why does the total matter?",
+     "kid": "Draw five dots with gaps of 2, 2, 3, 2 and 3. Add the gaps.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do the gaps add up to?",
+       "good": [
+        "12, which is a full octave."
+       ]
+      }
+     ],
+     "think": "Do you think five notes are enough for any tune, or do you need more? How would you test?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Play the black keys, sing the five note names, and draw the step pattern."
+    }
+   ],
+   "record": "Write the five note names and the gaps between them. Write one sentence about whether any pair sounded wrong."
+  },
+  {
+   "id": "a4",
+   "title": "The missing beat: who notices it?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you play a steady beat and leave one beat out. You find out who notices, and how, and think about why bodies keep a beat.",
+   "materials": [
+    {
+     "item": "a phone with a free metronome app, or a clock with a tick",
+     "qty": 1
+    },
+    {
+     "item": "a helper",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A phone with a metronome app showing 90 beats a minute and a child tapping her knee.",
+     "caption": "1. Tap a steady beat on your knee."
+    },
+    {
+     "art": "A grown-up leaving out one beat while the child listens with eyes closed.",
+     "caption": "2. Leave out one beat now and then."
+    },
+    {
+     "art": "A table with ticks for the people who noticed.",
+     "caption": "3. Count who noticed the missing beat."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 5,
+     "do": "Tap a steady beat on your knee, about one tap each second. A phone metronome set to 60 beats a minute can help. Keep tapping for 30 seconds.",
+     "say": "Tap on your knee. Keep it steady. Feel how the beat carries on.",
+     "kid": "Tap a steady beat on your knee for 30 seconds.",
+     "adult": false,
+     "parent": "A steady beat of one each second is slow and easy. A metronome app is free."
+    },
+    {
+     "id": "a4s2",
+     "mins": 10,
+     "do": "Ask a helper to tap the beat while you listen with your eyes closed. After 8 beats, the helper leaves out one tap and then carries on. Raise a hand when you notice. Do it four times, with the gap in different places. Then swap roles.",
+     "say": "Close your eyes and listen. Raise a hand when a beat is missing.",
+     "kid": "Listen with eyes closed. Raise a hand when a beat goes missing.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did you feel when the beat was missing?",
+       "good": [
+        "A little jolt, as if a step was missed.",
+        "A feeling that something was expected and did not come."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a4s3",
+     "mins": 5,
+     "do": "Talk about it. Did you notice before you could say why? Do you think a baby could? What could a pet do? Write one idea.",
+     "say": "Why do you think the beat felt missing even though there was no sound?",
+     "kid": "Talk about why a missing beat is noticeable.",
+     "adult": false,
+     "parent": "Researchers have found that newborn babies' brains react to a missing beat. How people learn to keep a beat is still an open question.",
+     "think": "If your body can feel a beat that is not there, where is the beat: in the sound or in you?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Tap a beat, leave one out, and see who notices."
+    }
+   ],
+   "record": "Write how many times you noticed the missing beat out of four, and one sentence about how it felt."
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "My sound diary: a week of pleasant and unpleasant sounds",
+   "mins": 60,
+   "days": 5,
+   "context": "In this project you notice three sounds a day for five days and note what each does and how you felt. You look for patterns in what you like and what you do not.",
+   "materials": [
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a window or a place to sit and listen",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A notebook page with five columns and a pencil beside a window.",
+     "caption": "1. Rule five columns: day, sound, four questions, rating, did I choose it?"
+    },
+    {
+     "art": "A child listening with eyes closed at a window.",
+     "caption": "2. Listen each day and write three sounds."
+    },
+    {
+     "art": "A page of patterns with circles round matching words.",
+     "caption": "3. On day 5, look for patterns."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 10,
+     "do": "Day 1. Rule a table in a notebook. Give it columns for the sound, the four questions, a rating from 1 to 5, and did I choose it? Pick three sounds you hear today and fill in the table.",
+     "say": "Pick three sounds. Ask four questions about each one. Rate each from 1 to 5.",
+     "kid": "Make the table. Fill in three sounds from today.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is a loud sound always unpleasant?",
+       "good": [
+        "No. A loud sound can be pleasant when it is steady and clear, as a festival drum can be."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s2",
+     "mins": 10,
+     "do": "Day 2. Pick three more sounds. Include one that you chose to play, such as a song. Fill in the table.",
+     "say": "Does it feel different when you chose the sound yourself?",
+     "kid": "Fill in three new sounds. Include one you chose.",
+     "adult": false,
+     "parent": "Do not pick sounds that frighten or upset the child."
+    },
+    {
+     "id": "p1s3",
+     "mins": 10,
+     "do": "Day 3. Pick three more sounds. Include one that you heard at a different time of day from another day, such as morning and night. Fill in the table.",
+     "say": "Is the same kind of sound pleasant at one time and not at another?",
+     "kid": "Fill in three new sounds. Include one at a different time of day.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Does the time of day change how a sound feels?",
+       "good": [
+        "Yes, a bell can feel welcome at one hour and a nuisance at another."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s4",
+     "mins": 10,
+     "do": "Day 4. Pick three more sounds. Include a sound you thought was unpleasant before and listen to it again with your eyes closed for ten seconds. Fill in the table and note if your rating changed.",
+     "say": "Did listening carefully change how you feel about the sound?",
+     "kid": "Fill in three sounds. Listen to one disliked sound again.",
+     "adult": false,
+     "parent": "Stop if any sound makes the child uncomfortable. The point is to notice, and not to endure."
+    },
+    {
+     "id": "p1s5",
+     "mins": 20,
+     "do": "Day 5. Look at all 15 sounds. Find three patterns. Which kinds of sound got the highest ratings? Which got the lowest? Which sounds changed with the time, with the mood, or with whether you chose them? Write three sentences and draw one picture.",
+     "say": "What do your highest-rated sounds have in common? What changed with the moment?",
+     "kid": "Look for three patterns in your 15 sounds. Write them down.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where is pleasantness: in the sound or in you?",
+       "good": [
+        "In both. The sound has features, and the listener and moment add the rest."
+       ]
+      }
+     ],
+     "think": "Which of your sounds would you most like to keep, and which would you most like to change?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "Rule the table and fill in three sounds."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Fill in three sounds, one of them chosen."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Fill in three sounds, including one at a different time of day."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Fill in three sounds and listen again to one you disliked."
+    },
+    {
+     "day": 5,
+     "mins": 20,
+     "what": "Look for three patterns across all fifteen sounds."
+    }
+   ],
+   "record": "Keep the table. On day 5, write three patterns and draw one picture."
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Build a five-note straw pipe",
+   "mins": 40,
+   "days": 1,
+   "context": "This is a design problem. You cut straws to the right lengths to play a five-note scale, and test the notes. There is more than one good way to do it.",
+   "materials": [
+    {
+     "item": "six wide drinking straws, all the same width",
+     "qty": 6,
+     "buy": "b-straws"
+    },
+    {
+     "item": "scissors, used by a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "masking tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a ruler with millimetres",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a phone with a free tuner app",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "Six drinking straws of different lengths laid out in a row, longest on the left.",
+     "caption": "1. Work out the six lengths from the table."
+    },
+    {
+     "art": "A child blowing across the top of a straw while holding the bottom end shut with a finger.",
+     "caption": "2. Block one end and blow across the other."
+    },
+    {
+     "art": "A phone tuner showing the pitch and a child comparing it with the table.",
+     "caption": "3. Check each note and adjust."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 10,
+     "do": "Take six wide drinking straws, such as bubble-tea straws, all with the same width. A grown-up cuts them a little long, about 3 millimetres over these lengths: 20.0, 17.8, 15.8, 13.3, 11.8 and 9.9 centimetres. These make the five notes of sa, ri, ga, pa, dha and the upper sa. Cover one end of each with a thumb or a piece of tape.",
+     "say": "A shorter straw makes a higher note. By how much? The table comes from the twelve equal steps.",
+     "kid": "Cut six straws to the lengths in the table. Close one end of each.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Why does the shortest straw give the highest note?",
+       "good": [
+        "A shorter air column holds a shorter wave, so its note is higher."
+       ]
+      }
+     ],
+     "parent": "A pipe with one closed end has a note set by its length, in the same way as a string. The extra of about 0.3 times the width at the open end is already in the table, for a straw 0.6 centimetres wide. The grown-up does the cutting. A narrow cocktail straw works, but is harder to blow."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 12,
+     "do": "Hold a straw against your lower lip, with the closed end pointing down. Blow gently across the top edge until it whistles. Try each of the six. Write which you can make sound.",
+     "say": "Blow across the open end, as you would across a bottle. Find the angle that makes it sing.",
+     "kid": "Blow across each straw until it whistles. Write which ones work.",
+     "adult": false,
+     "parent": "This takes a minute of practice. A little tilt of the straw helps. Keep the breath gentle, so that you stay steady. If a straw will not sound, try a wider one."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Check the notes with a free tuner app, or by comparing to a keyboard app. The notes should be roughly 425, 477, 535, 637, 715 and 850 hertz. Trim a little off any straw whose note is too low. A note that is too high cannot be put back, so remake that straw.",
+     "say": "Does each straw match its note? Which is most out of tune?",
+     "kid": "Check each note with the tuner. Adjust any that are out.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you change to raise a note?",
+       "good": [
+        "Make the air column shorter, by cutting or by adding a plug at the closed end."
+       ]
+      }
+     ],
+     "parent": "A cut cannot be put back, so trim a millimetre at a time. A little tape or clay in the closed end shortens the air column and raises the note. Do not worry about being exact."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 8,
+     "do": "Tape the six straws side by side, with the closed ends level and the open ends in order. Play a tune such as sa ri ga pa dha sa. Think about what you would change.",
+     "say": "Does it sound like a scale? Which note is the weakest?",
+     "kid": "Tape the straws in a row. Play up and down the scale.",
+     "adult": false,
+     "think": "How would you make a pipe with a different scale, such as a seven-note scale?"
+    }
+   ],
+   "problem": "Make a set of straw pipes that play five notes of a scale, in tune with each other, and play a short tune on it. There is more than one good way to do it.",
+   "constraints": [
+    "Use only straws, tape, scissors and a ruler. A phone for checking is allowed.",
+    "All the straws must be the same width.",
+    "Check each note and write down how far out it was.",
+    "Play a tune of at least eight notes."
+   ],
+   "general": [
+    "Cut straws to the lengths in the table and close one end of each.",
+    "Use a tuner app to check each note, and trim a little at a time.",
+    "Tape the pipes in order, from longest to shortest."
+   ],
+   "creative": [
+    "Use identical bottles with different amounts of water, and blow across the top of each. The shorter the air above the water, the higher the note.",
+    "Use a single long straw with a sliding plug, like a slide whistle, and mark where the notes are.",
+    "Make the pipes from bamboo or steel tubes, and check that the same lengths work."
+   ],
+   "your_turn": "Design your own pipe set for a scale of your choice. What did you change to make it more in tune? Is any scale more natural than another?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Land on Sam: a race to fit a phrase to a cycle",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "In this game a rhythm cycle is turned up. Players race to find a phrase length and a rest length that make the third phrase land on the first beat.",
+   "setup": [
+    {
+     "art": "Thirteen cycle cards face down in a pile, four phrase cards and four rest cards laid face up in two rows.",
+     "caption": "1. Lay the 4 phrase cards and the 4 rest cards face up. Shuffle the cycle cards into a pile."
+    },
+    {
+     "art": "A player turning over a cycle card of 16 beats and all players looking at the face-up cards.",
+     "caption": "2. Turn over the top cycle card."
+    },
+    {
+     "art": "A player placing a phrase card of 4 and a rest card of 2 side by side and saying the sum.",
+     "caption": "3. Be the first to lay a phrase card and a rest card that fit, and say the sum."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "13 cycle cards",
+     "items": [
+      "Cycle of 8 beats. Land on sam.",
+      "Cycle of 9 beats. Land on sam.",
+      "Cycle of 10 beats. Land on sam.",
+      "Cycle of 11 beats. Land on sam.",
+      "Cycle of 12 beats. Land on sam.",
+      "Cycle of 13 beats. Land on sam.",
+      "Cycle of 14 beats. Land on sam.",
+      "Cycle of 15 beats. Land on sam.",
+      "Cycle of 16 beats. Land on sam.",
+      "Cycle of 17 beats. Land on sam.",
+      "Cycle of 18 beats. Land on sam.",
+      "Cycle of 19 beats. Land on sam.",
+      "Cycle of 21 beats. Land on sam."
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "4 phrase cards",
+     "items": [
+      "Phrase of 2 beats.",
+      "Phrase of 3 beats.",
+      "Phrase of 4 beats.",
+      "Phrase of 5 beats."
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "4 rest cards",
+     "items": [
+      "Rest of 0 beats.",
+      "Rest of 1 beats.",
+      "Rest of 2 beats.",
+      "Rest of 3 beats."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each player, with a column for each of the 8 rounds and a total",
+     "items": [
+      "Player name, round 1 to round 8, total."
+     ]
+    }
+   ],
+   "rules": [
+    "Lay the 4 phrase cards and the 4 rest cards face up in the middle. Shuffle the 13 cycle cards and put them face down in a pile.",
+    "A round begins when the top cycle card is turned over. Everyone looks at the length of the cycle.",
+    "A phrase is played three times, with a rest after the first and after the second. So the total is 3 times the phrase, plus 2 times the rest. This must equal the cycle length.",
+    "Race to lay one phrase card and one rest card side by side that make the sum equal the cycle. Say the sum aloud, for example '3 times 4, plus 2 times 2, is 16'.",
+    "The first player with a correct pair scores 2 points. Any other player who finds a different correct pair before the round ends scores 1 point.",
+    "If you lay a pair and the sum is wrong, you sit out the rest of that round. If nobody finds a pair after one minute, the round has no winner.",
+    "A rest of 0 beats is allowed, and means the phrases follow each other with no gap.",
+    "Play 8 rounds. The player with the most points wins. If points are tied, the tied players share the win."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 21 cards. Read one cycle card together, and use a phrase and a rest to land on sam. Then lay out the phrase and rest cards face up and shuffle the cycle cards.",
+     "say": "A phrase three times, with a rest between. Does it land on the first beat?",
+     "kid": "Cut out the cards. Lay the phrase and rest cards face up. Shuffle the cycle cards.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Players can use a pencil and paper for the sums."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play 8 rounds. Turn over a cycle card, and race to lay a phrase card and a rest card that fit. Say the sum aloud. Score as in the rules.",
+     "say": "Three phrases and two rests must come to the whole cycle. Which pair works?",
+     "kid": "Turn over a cycle card. Race to find a pair that fits.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A cycle has 14 beats. Which phrase and rest fit?",
+       "good": [
+        "A phrase of 4 and a rest of 1, because 3 times 4 plus 2 times 1 is 14."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Add up the points. Find a cycle with two different pairs that fit and say why that happens.",
+     "say": "Which cycle had more than one answer? Why can that happen?",
+     "kid": "Add up the points. Find a cycle with two answers.",
+     "adult": false,
+     "think": "Why does a tihai that lands exactly feel finished, and one that misses feel unfinished?"
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Halving, octaves and pleasant sounds (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can say what halving does to a string and a ruler. It also asks you to hear steps as ratios and sort sounds as pleasant or unpleasant.",
+   "items": [
+    {
+     "t": "count",
+     "p": "A string of 40 centimetres gives 300 hertz. Stopped at 20 centimetres, it gives ____ hertz.",
+     "a": "600",
+     "why": "Halving the length doubles the pitch, so 300 × 2 = 600 hertz.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A flute is cut to half its length, with the same width. How does its note change?",
+     "opts": [
+      "It rises by two octaves",
+      "It rises by one octave",
+      "It falls by one octave",
+      "It stays the same"
+     ],
+     "a": 1,
+     "why": "Air columns follow a rule like a string. Half the length gives double the pitch, which is one octave.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Halving the free length of a ruler multiplies its pitch by ____.",
+     "a": [
+      "4",
+      "four"
+     ],
+     "why": "A ruler fixed at one end rings four times as fast when its free length is halved. That is two octaves.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Halving a ruler's free length has the same effect on its pitch as halving a string.",
+     "a": false,
+     "why": "A string's pitch doubles. A ruler's pitch rises four times. The rule belongs to the thing that rings.",
+     "outcome": 0
+    },
+    {
+     "t": "order",
+     "p": "Put these notes in order of pitch, lowest first.",
+     "a": [
+      "110 hertz",
+      "220 hertz",
+      "440 hertz",
+      "880 hertz"
+     ],
+     "why": "Each is double the one before, so they are one octave apart.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A piano's keys are equally spaced. Why are the frequencies not equally spaced?",
+     "opts": [
+      "Pianos are built wrongly",
+      "Higher strings are thicker",
+      "Low keys are quieter",
+      "Ears hear equal steps when pitch is multiplied"
+     ],
+     "a": 3,
+     "why": "Each octave doubles the pitch, so the hertz added grows with each step. The key spacing matches what ears hear.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "A singer moves a song from a low start note to a higher one. Why is it still the same tune?",
+     "lines": 3,
+     "a": "A good answer says that every note is multiplied by the same number. So every step keeps its size to the ear, because the ear counts ratios.",
+     "why": "Ears hear steps by how many times the pitch is multiplied, so the tune is kept.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each word to its meaning.",
+     "pairs": [
+      [
+       "Octave",
+       "A doubling of pitch"
+      ],
+      [
+       "Komal",
+       "A lowered form of a note"
+      ],
+      [
+       "Tivra",
+       "The raised form of ma"
+      ],
+      [
+       "Scale",
+       "A pattern of steps picking notes from twelve"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each word names part of how an octave is divided and used.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each sound by what it usually does to a listener.",
+     "cats": [
+      "Usually pleasant",
+      "Usually unpleasant"
+     ],
+     "items": [
+      [
+       "a tambura hum",
+       "Usually pleasant"
+      ],
+      [
+       "a chalk squeak",
+       "Usually unpleasant"
+      ],
+      [
+       "a cat's purr",
+       "Usually pleasant"
+      ],
+      [
+       "a brake squeal",
+       "Usually unpleasant"
+      ],
+      [
+       "rain on leaves",
+       "Usually pleasant"
+      ]
+     ],
+     "a": "as given",
+     "why": "Steady, smooth sounds are usually pleasant. Jagged, rough, piercing ones usually are not. There are many exceptions.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Which question helps you sort a sound as pleasant or unpleasant?",
+     "opts": [
+      "Is it steady or jagged?",
+      "Is it loud or quiet only?",
+      "Is it old or new?",
+      "Is it high or low only?"
+     ],
+     "a": 0,
+     "why": "Steadiness, smoothness, sharpness and clarity are what the sound itself does. Loudness alone does not settle it.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A loud sound is always unpleasant.",
+     "a": false,
+     "why": "A loud temple drum can be pleasant if it is steady and clear. A soft scratch can be unpleasant if it is jagged.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Name one sound that you like and one that you do not. Say what each sound does, and what you feel.",
+     "lines": 3,
+     "a": "Answers vary. A good answer names two sounds. It describes each as steady, jagged, smooth, rough, soft or piercing, and mentions the moment or a memory.",
+     "why": "Pleasantness comes from the sound and from the listener.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Where is the pleasantness of a sound?",
+     "views": [
+      {
+       "who": "A sound-first view (an imagined view)",
+       "says": "Some sounds are pleasant in themselves. A steady, smooth, clear sound is pleasant to almost everyone."
+      },
+      {
+       "who": "A listener-first view (an imagined view)",
+       "says": "A sound is pleasant when it means something good to you, at the right moment. The same bell can be a joy or a nuisance."
+      }
+     ],
+     "ask": "Which would you choose? What example would help you decide?",
+     "a": "Answers vary. A strong answer sees that some features of sound affect most listeners and that memory, mood and choice change how a sound feels. Neither view is complete.",
+     "why": "Both have a point. Features of the sound matter, and so do the listener and the moment.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A cycle of 8 beats is counted 4, then 2, then 2. How many groups is that?",
+     "opts": [
+      "Two groups",
+      "Four groups",
+      "Three groups",
+      "Eight groups"
+     ],
+     "a": 2,
+     "why": "4 plus 2 plus 2 makes 8 beats in three groups.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw 8 beats as dots in a circle. Mark sam and show the cycle starting again.",
+     "a": "A circle of 8 dots, one marked as the first beat, with an arrow going round the circle and back to the first dot.",
+     "why": "A cycle is a count that goes round and starts again at sam.",
+     "outcome": 3
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Scales, cycles and why patterns please (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to work with octaves, scales and rhythm cycles. It also asks why a sound can be pleasant to one person and not to another.",
+   "items": [
+    {
+     "t": "count",
+     "p": "A string sounds 110 hertz. Stopped at one quarter of its length, it sounds ____ hertz.",
+     "a": "440",
+     "why": "A quarter of the length is two halvings. Each doubles the pitch, so 110 × 4 = 440.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A plastic ruler flaps 90 times each second with 8 centimetres free. About how fast does it flap with 4 centimetres free?",
+     "opts": [
+      "Roughly 360 times each second",
+      "Roughly 180 times each second",
+      "About 45 times each second",
+      "Roughly 720 times each second"
+     ],
+     "a": 0,
+     "why": "Halving a bar's free length multiplies its pitch by 4, so 90 × 4 = 360. If you chose 180, you used the string rule.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "A friend says half the length always doubles the pitch. Name one thing it is wrong for, and say what is right.",
+     "lines": 3,
+     "a": "A good answer names a ruler, a bar, or a xylophone bar. It says that a bar fixed at one end rises four times when halved, so the rule belongs to strings and air columns.",
+     "why": "A rule belongs to the kind of thing it was found for.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Two octaves above 200 hertz is ____ hertz.",
+     "a": [
+      "800"
+     ],
+     "why": "One octave doubles to 400. A second octave doubles to 800.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Which rises by more hertz: 110 to 220, or 440 to 880?",
+     "opts": [
+      "110 to 220, because it is lower",
+      "They rise by the same hertz",
+      "440 to 880, though both are one octave",
+      "Neither is an octave"
+     ],
+     "a": 2,
+     "why": "Both double the pitch, so both are one octave. But 440 to 880 adds 440 hertz and 110 to 220 adds only 110.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "To move a song up, add the same number of hertz to every note.",
+     "a": false,
+     "why": "That would squash the steps. The tune is kept by multiplying every note by the same number.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each pattern to what it is.",
+     "pairs": [
+      [
+       "Gaps 2, 2, 1, 2, 2, 2, 1",
+       "A seven-note scale, the major scale"
+      ],
+      [
+       "Gaps 2, 2, 3, 2, 3",
+       "A five-note scale"
+      ],
+      [
+       "Gaps that add to 12",
+       "One full octave"
+      ],
+      [
+       "A scale started on a new note",
+       "The same pattern, with every note moved"
+      ]
+     ],
+     "a": "as given",
+     "why": "A scale is a pattern of gaps. The pattern decides the feel, and the start note decides where it sits.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A 3-beat phrase plays 3 times with 1-beat rests between. When does the third phrase end?",
+     "opts": [
+      "After 9 beats",
+      "After 10 beats",
+      "After 12 beats",
+      "After 11 beats"
+     ],
+     "a": 3,
+     "why": "Three phrases take 9 beats, and two rests take 2 more, so it is 11 in all. If you chose 9, you forgot the rests.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A 14-beat cycle, a phrase of 4 beats, and two equal rests that land on sam. Each rest is ____ beats.",
+     "a": "1",
+     "why": "Three phrases take 12 beats. The two rests share the other 2, so each is 1.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Why can 6 beats feel like a swing in one grouping and a march in another?",
+     "lines": 3,
+     "a": "A good answer says that 3 plus 3 has two long groups, which rock. 2 plus 2 plus 2 has three short groups, which march. The total and the speed are the same, and the grouping gives the feel.",
+     "why": "The pattern of groups, and not only the total, gives a rhythm its feel.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out: a tambura hum, a cat's purr, a flute note, a brake squeal?",
+     "a": "A brake squeal",
+     "why": "The first three are steady and smooth. A brake squeal is rough and piercing.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A soft, rough sound and a loud, smooth sound. Which statement is true?",
+     "opts": [
+      "The loud one is always worse",
+      "Loudness alone does not settle what is pleasant",
+      "The soft one is always better",
+      "Rough sounds are always loud"
+     ],
+     "a": 1,
+     "why": "A soft rough sound can be unpleasant and a loud smooth one pleasant. Several features of the sound matter.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Why do patterns in music feel good?",
+     "views": [
+      {
+       "who": "A researcher who studies expectation (an imagined view)",
+       "says": "The brain guesses what comes next. Music pleases when the guess is met, or cleverly broken."
+      },
+      {
+       "who": "A researcher who thinks music is a by-product (an imagined view)",
+       "says": "Music tickles abilities that grew for other jobs, such as speech. It may have no purpose of its own."
+      }
+     ],
+     "ask": "Which would you choose? What test would help?",
+     "a": "Answers vary. A strong answer says that nobody has a final explanation for why music exists. Each view has some evidence, and none is proven.",
+     "why": "Several ideas are argued. None has been proven, and each has some evidence.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Alarms are made unpleasant on purpose. Is that good? Give a reason on each side.",
+     "lines": 3,
+     "a": "A good answer says that an alarm must be hard to ignore, so an unpleasant sound does its job. On the other side, a sound that is always bothering people can be tuned out, or can harm hearing if too loud.",
+     "why": "A sound can be good for its job and unpleasant to hear.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a ladder of four equal rungs for 110, 220, 440 and 880 hertz. Write the hertz added at each step.",
+     "a": "A ladder with equal-looking rungs, labelled 110, 220, 440 and 880. The steps add 110, 220 and 440 hertz.",
+     "why": "The ladder of steps looks equal to the ear, though the hertz added grows each time.",
+     "outcome": 1
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Rules that belong to one thing, and music with no definition (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks you to test rules on bars, strings and cycles, and to think about alarms and what counts as music. It ends with a question nobody can answer yet.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A steel ruler flaps 12 times each second with 24 centimetres free. About how fast does it flap with 6 centimetres free?",
+     "opts": [
+      "About 48 times each second",
+      "About 96 times each second",
+      "Roughly 192 times each second",
+      "Roughly 384 times each second"
+     ],
+     "a": 2,
+     "why": "24 to 6 centimetres is two halvings. Each multiplies the pitch by 4, so 12 × 16 = 192.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "Halving a ruler multiplies its pitch by 4. At 16 centimetres it is 20 hertz. What is it at 4 centimetres?",
+     "a": "320",
+     "why": "16 to 4 is two halvings, so the pitch is 20 × 16 = 320 hertz.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "If halving a bar multiplies its pitch by 4, how much must its length shrink to multiply pitch by 2? Explain.",
+     "lines": 3,
+     "a": "A good answer says that pitch goes with one over the length squared. To double the pitch, the length must shrink by a factor whose square is one half, which is about 0.7. So a bar for the next octave up is about 0.7 times as long, not half.",
+     "why": "The pitch of a bar depends on the square of its length.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Our ears hear 100 to 200 hertz as the same size of step as 1,000 to 2,000 hertz.",
+     "a": true,
+     "why": "Both double the pitch. The ear counts ratios, so both are one octave.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these jumps in order of how big they sound, smallest first.",
+     "a": [
+      "440 to 466 hertz",
+      "440 to 494 hertz",
+      "440 to 660 hertz",
+      "440 to 880 hertz"
+     ],
+     "why": "Compare the ratios: about 1.06, 1.12, 1.5 and 2. A bigger ratio sounds like a bigger step.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A scale begins on a different note but keeps its gaps. What changes?",
+     "opts": [
+      "The pattern of the gaps",
+      "The number of notes",
+      "The total of the gaps",
+      "The pitch of every note, not the pattern"
+     ],
+     "a": 3,
+     "why": "A scale is a pattern of gaps, so moving the start moves each note by the same ratio and keeps the pattern.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "A scale has gaps 2, 2, 3, 2, and one more gap. For a full octave the last gap is ____.",
+     "a": [
+      "3"
+     ],
+     "why": "The gaps must add to 12. 2 + 2 + 3 + 2 = 9, so the last gap is 3.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A 12-beat cycle holds a 2-beat phrase played 3 times with equal rests. How long is each rest?",
+     "opts": [
+      "3 beats",
+      "1 beat",
+      "2 beats",
+      "4 beats"
+     ],
+     "a": 0,
+     "why": "Three phrases take 6 beats. The two rests share the other 6, so each is 3.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Explain why a tihai's landing feels like arriving, and what would happen if a rest was a beat too long.",
+     "lines": 3,
+     "a": "A good answer says that the listener feels the cycle, so the third phrase is expected to end on sam. A rest a beat too long would make the phrase end one beat after sam, so the landing is missed and the pattern feels unfinished.",
+     "why": "The sum must come out exactly, or the ear feels the miss.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "An alarm is made unpleasant on purpose. Is that a fault?",
+     "views": [
+      {
+       "who": "A designer of alarms (an imagined view)",
+       "says": "An alarm must wake people. A rough sound is hard to ignore, so it is the right choice."
+      },
+      {
+       "who": "A neighbour who is woken by it (an imagined view)",
+       "says": "A sound that bothers many people who do not need it is a fault. A better alarm would reach only the people it is for."
+      }
+     ],
+     "ask": "Which would you choose? Could both be right?",
+     "a": "Answers vary. A strong answer says that each view has a good point. A designer might use a sound that only reaches the right people, or a softer pattern.",
+     "why": "Both have a point. An alarm has a job, and a good design also thinks of those it should not bother.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A soft sound cannot be unpleasant.",
+     "a": false,
+     "why": "A soft scratch of a fork on a plate can be unpleasant because it is jagged. Loudness is only one thing.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A friend says, 'Music is a language everyone understands the same way.' Which fact argues against it?",
+     "opts": [
+      "Many cultures use beats",
+      "One tune can mean joy in one place, sadness in another",
+      "Some features are shared",
+      "Babies notice beats"
+     ],
+     "a": 1,
+     "why": "Meaning is learned as well as felt. Shared features do not mean shared meanings.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Is a bird's song music? Say what you would need to decide.",
+     "lines": 3,
+     "a": "Answers vary. A good answer says that there is no agreed definition of music. It asks if music needs a maker with a plan, or if any sound listened to as music counts. The answer depends on the definition.",
+     "why": "Without an agreed definition, the answer depends on what we mean by music.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a cycle of 8 beats grouped 3 plus 3 plus 2. Show the groups as boxes and mark the claps.",
+     "a": "Eight beat marks in a row, split into boxes of 3, 3 and 2. A clap is marked at the start of each box, and the first is marked sam.",
+     "why": "The grouping gives a pattern of 3, 3 and 2 within the 8 beats.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Odd one out when halved: a string, an air column, a drum skin, a bar fixed at one end?",
+     "a": "A bar fixed at one end",
+     "why": "The first three follow the rule that half the length doubles the pitch. The bar raises its pitch four times.",
+     "outcome": 0
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A string plays 150 hertz. It is stopped at its middle, so half of it shakes. What note does it play?",
+   "opts": [
+    "75 hertz",
+    "225 hertz",
+    "300 hertz",
+    "600 hertz"
+   ],
+   "a": 2,
+   "why": "Halving a string's length doubles its pitch. If you chose 75, you halved the pitch instead of doubling it.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A steel ruler flaps 10 times each second with 12 centimetres free. About how fast does it flap with 6 centimetres free?",
+   "opts": [
+    "About 40 times each second",
+    "About 20 times each second",
+    "About 5 times each second",
+    "About 80 times each second"
+   ],
+   "a": 0,
+   "why": "A bar fixed at one end rings four times as fast when its free length is halved. A string would give 20, but a ruler is not a string.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A ruler's free length is halved twice. How many times higher is the pitch now?",
+   "opts": [
+    "4 times",
+    "8 times",
+    "2 times",
+    "16 times"
+   ],
+   "a": 3,
+   "why": "Each halving multiplies a ruler's pitch by 4, so two halvings give 4 times 4, which is 16. If you chose 4, you counted only one halving.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which pair of jumps sounds like the same size of step?",
+   "opts": [
+    "220 to 440, and 440 to 660",
+    "220 to 440, and 330 to 660",
+    "100 to 200, and 900 to 1,000",
+    "220 to 440, and 220 to 330"
+   ],
+   "a": 1,
+   "why": "Ears hear the same step when the pitch is multiplied by the same number. Both of the first pair double the pitch. Adding the same hertz does not give the same step.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A song is sung once low and once high, and it is the same tune. Why?",
+   "opts": [
+    "Every note has the same hertz added",
+    "Every note is equally loud",
+    "Every note lasts the same time",
+    "Every note is multiplied by the same number"
+   ],
+   "a": 3,
+   "why": "Hearing counts ratios. Each note is multiplied by the same number, so each step keeps its size. Adding the same hertz would change the tune.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A scale has the steps 2, 2, 3, 2, 3. What do they add up to, and what does it mean?",
+   "opts": [
+    "12, so it fills exactly one octave",
+    "5, one for each note only",
+    "10, one note short of an octave",
+    "24, which is two octaves"
+   ],
+   "a": 0,
+   "why": "Twelve steps lead from one sa to the next sa. A scale whose gaps add to 12 spans exactly one octave. If you chose 5, you counted notes and not steps.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Two scales have the same step pattern but start on different notes. What is true?",
+   "opts": [
+    "They are completely different scales",
+    "They have the same notes",
+    "They have the same feel, with every note moved",
+    "They cannot be sung by the same person"
+   ],
+   "a": 2,
+   "why": "A scale is a pattern of gaps, not a set of fixed notes. Moving the start moves every note and keeps the pattern.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A 12-beat cycle has a 4-beat phrase played 3 times with no rest. Where does the last phrase end?",
+   "opts": [
+    "Two beats after the first beat",
+    "Exactly on the first beat",
+    "In the middle of the cycle",
+    "It does not end"
+   ],
+   "a": 1,
+   "why": "Three phrases of 4 beats make 12 beats, which is the whole cycle. So the third ends exactly where the cycle began.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A cycle has 10 beats. A phrase of 2 beats is played 3 times with equal rests. How long is each rest?",
+   "opts": [
+    "1 beat",
+    "3 beats",
+    "4 beats",
+    "2 beats"
+   ],
+   "a": 3,
+   "why": "Three phrases take 6 beats. The two rests must share the other 4 beats, so each is 2.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Six beats are counted 3 plus 3, and then 2 plus 2 plus 2, at the same speed. What is true?",
+   "opts": [
+    "They fill the same time but feel different",
+    "The second is faster",
+    "The first has more beats",
+    "One of them is out of time"
+   ],
+   "a": 0,
+   "why": "Both have 6 beats at the same speed. The grouping gives the feel, so 3 plus 3 rocks and 2 plus 2 plus 2 marches.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A flute note and a chalk squeak are equally loud. The squeak is usually less pleasant. What best explains it?",
+   "opts": [
+    "The squeak is louder",
+    "The squeak is lower",
+    "The squeak is jagged and piercing, not smooth and steady",
+    "The squeak lasts longer"
+   ],
+   "a": 2,
+   "why": "Loudness is only one thing. A sound's steadiness, smoothness and sharpness also count.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A smoke alarm is made rough and piercing on purpose. Why?",
+   "opts": [
+    "So that it is pleasant to hear",
+    "So that it is hard to ignore",
+    "So that it is quiet",
+    "So that it is cheap to make"
+   ],
+   "a": 1,
+   "why": "An alarm has a job to do. A sound that is hard to ignore wakes people. An unpleasant sound can be a sound doing its job.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A song is lovely on your own speaker, but a trouble from a neighbour at 3 am. What does this show?",
+   "opts": [
+    "Pleasantness also depends on the listener, the moment and choice",
+    "The song became louder at night",
+    "Sound alone decides what is pleasant",
+    "The song changed its pitch"
+   ],
+   "a": 0,
+   "why": "The same sound can feel different when you chose it, when you are tired, or when it is the wrong time. So pleasantness is partly in the sound and partly in the listener.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Scientists have no agreed definition of music. What is a fair thing to say about a koel's call?",
+   "opts": [
+    "It is music because it has a pattern",
+    "A bird's call cannot be music",
+    "Scientists have proved it is music",
+    "Whether it is music depends on who is asked and what is meant"
+   ],
+   "a": 3,
+   "why": "Some people say music needs a maker with a plan, and others say any organised sound is music. Nobody has an agreed line.",
+   "outcome": 5
+  }
+ ],
+ "spotted": [
+  {
+   "text": "At a school, listen to the bell at the end of the day and then again at the start. Notice how your feeling about the same bell is different. Say which of the four questions, steady, smooth, soft and clear, would change.",
+   "art": "A school bell on a wall, with a child leaving at the end of the day and another arriving in the morning."
+  },
+  {
+   "text": "Hold a steel ruler over a desk edge, flick it, then slide it back to half the free length and flick it again. Notice that the note leaps up by much more than a string would.",
+   "art": "A hand flicking a ruler pinned under a book at a desk edge."
+  },
+  {
+   "text": "Watch a harmonium player use the scale changer. Notice that the whole song moves up or down and keeps its tune, so that the singer can sing from a comfortable sa.",
+   "art": "A harmonium with a scale-changer knob and a singer beside it."
+  },
+  {
+   "text": "At a festival, clap along with a drum procession or a temple drummer. Notice when the beat comes round to the start, and how a pattern at the end lands exactly on it.",
+   "art": "A crowd clapping beside a drummer at a temple festival."
+  },
+  {
+   "text": "When a cooker whistles or a smoke alarm beeps, listen for how jagged or piercing it is. Notice that it is built to be hard to ignore, and decide whether it bothers you more than a loud song would.",
+   "art": "A pressure cooker on a stove, seen from the kitchen door, with sound lines."
+  },
+  {
+   "text": "Listen to a lullaby or a school song and tap the notes on the black keys of a phone piano. Notice whether it fits the five-note scale and whether the tune ever sounds wrong.",
+   "art": "A child tapping five black keys on a phone while singing."
+  }
+ ],
+ "applications": [
+  "A harmonium's scale changer lets a singer move a whole song up or down, and the song keeps its tune. This works because every note is multiplied by the same number.",
+  "Instrument makers set the frets of a veena or guitar by shortening the string by the same fraction at each step. Twelve steps end exactly at half the string.",
+  "Alarm designers make smoke alarms, ambulance sirens and cooker whistles rough and piercing on purpose, so that they are hard to ignore.",
+  "Film sound designers choose sounds by what they do. A steady, low hum can feel calm, and a jagged scrape can warn that danger is near.",
+  "Drummers and dancers in Indian music use counted cycles and tihais. Every performer knows where the cycle ends, and the audience feels the landing.",
+  "Many lullabies and school songs around the world use a five-note scale, because it has no tight steps and is easy to sing.",
+  "Teachers of konnakol speak drum syllables aloud to teach rhythm, so that a child can learn a count with the voice before the hands."
+ ],
+ "ask_kids": [
+  "If a rule worked for a string, why might it fail for a ruler? How would you check any rule you are told?",
+  "Which sound at home is pleasant to you at one time and annoying at another? What changes?",
+  "A song is sung low by a grown-up and high by a child, and it is the same tune. What stays the same between them?",
+  "How would you count a drum pattern of 12 beats so that it feels like a swing? How would you count it so that it marches?",
+  "Why might an alarm that is nice to hear be a bad alarm?",
+  "If you could make up a new scale with only four notes, which steps would you choose, and how would you test it?",
+  "Do you think a baby knows what a beat is before she can speak? How could anyone find out?",
+  "If music has no agreed definition, what would you call the sound of rain on a tin roof, and why?"
+ ],
+ "jokes": [
+  {
+   "j": "How did the ruler win the high jump?",
+   "a": "It went up two octaves when it was cut in half."
+  },
+  {
+   "j": "Why did the drummer carry a calculator to the concert?",
+   "a": "To check that her last phrase would land on sam."
+  },
+  {
+   "j": "What do you get if you multiply a note by two?",
+   "a": "An octave, and a happy singer."
+  },
+  {
+   "j": "Why was the xylophone bar nervous?",
+   "a": "Everyone kept hitting on it."
+  },
+  {
+   "j": "Why did the school bell get a five at half past three and a one at eight?",
+   "a": "It was the same bell. The listener had changed."
+  },
+  {
+   "j": "Why did the music teacher say that halved rulers do not follow the rules?",
+   "a": "A halved string doubles its pitch, but a halved ruler quadruples it."
+  },
+  {
+   "j": "What is a tabla player's favourite sum?",
+   "a": "Three phrases plus two rests equals sam."
+  },
+  {
+   "j": "How do you make a five-note scale sound smooth?",
+   "a": "Leave out the one-step notes, and nobody will tread on anybody's toes."
+  },
+  {
+   "j": "Why did the girl count to sixteen before the last drum stroke?",
+   "a": "She wanted to land on sam and not on anyone's toes."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A string sounds 220 hertz. Each of the twelve equal steps multiplies the pitch by about 1.0595. What is the pitch after 7 steps? Round to the nearest hertz.",
+   "answer": "Roughly 330 hertz.",
+   "explain": "1.0595 multiplied by itself 7 times is about 1.498. 220 × 1.498 = 329.6, which is roughly 330 hertz. After 12 steps it would be 440.",
+   "math_unit": "math.fractions.fractions-of-a-whole.L5",
+   "how": "a2",
+   "context": "This problem uses the equal steps of the octave to find a note between sa and the upper sa.",
+   "why_maths": "Each step multiplies the pitch by the same number, so repeating it gives a power. This is how ears count steps."
+  },
+  {
+   "problem": "A ruler has pitches of 10, 40 and 160 hertz at free lengths of 20, 10 and 5 centimetres. A string would give 10, 20 and 40 for the same halvings. What would each give at 2.5 centimetres?",
+   "answer": "The ruler gives 640 hertz and the string gives 80 hertz.",
+   "explain": "The ruler multiplies by 4 for each halving, so 160 × 4 = 640. The string multiplies by 2, so 40 × 2 = 80.",
+   "math_unit": "math.fractions.fractions-of-a-whole.L5",
+   "how": "e1",
+   "context": "This problem compares the ruler's rule of four with a string's rule of two.",
+   "why_maths": "Repeated halving is repeated multiplying, and a pattern that doubles each time grows far faster than a pattern that adds."
+  },
+  {
+   "problem": "In a cycle of 16 beats, a phrase of P beats plays three times with a rest of g beats between. Find every whole number pair that lands on sam, with P from 1 to 6 and g from 0 to 6.",
+   "answer": "P = 2 with g = 5, and P = 4 with g = 2.",
+   "explain": "3P + 2g must equal 16. P = 2 gives 6 + 2g = 16, so g = 5. P = 4 gives 12 + 2g = 16, so g = 2. P = 3 would need g = 3.5, which is not a whole number.",
+   "math_unit": "math.fractions.fractions-of-a-whole.L5",
+   "how": "g1",
+   "context": "This problem searches for tihai fits, as in the Land on Sam game.",
+   "why_maths": "A rule with two unknowns has several answers. Trying each value of one unknown shows which pairs work."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.sound.L5",
+  "title": "Back and Forth, Again and Again",
+  "note": "Topic-level song"
+ },
+ "links": [
+  {
+   "title": "Chrome Music Lab",
+   "url": "https://musiclab.chromeexperiments.com/",
+   "kind": "interactive",
+   "why": "For the child: the Song Maker and the Rhythm pages let you make scales and beats and see them as patterns."
+  },
+  {
+   "title": "Indian Music Experience Museum",
+   "url": "https://indianmusicexperience.org/",
+   "kind": "place",
+   "where": "Bengaluru",
+   "why": "A museum of Indian music with instruments to see and a sound garden to play in. Check the opening times before you go."
+  },
+  {
+   "title": "Kalakshetra Foundation",
+   "url": "https://www.kalakshetra.in/",
+   "kind": "place",
+   "where": "Chennai",
+   "why": "A school of Indian music and dance. Its website has programmes and recordings."
+  },
+  {
+   "title": "Sangeet Natak Akademi",
+   "url": "https://sangeetnatak.gov.in/",
+   "kind": "website",
+   "why": "For the parent: India's national academy of music, dance and drama, with pages on traditions and instruments."
+  }
+ ],
+ "videos": [
+  {
+   "title": "Why a ruler's pitch rises faster than a string's",
+   "channel": "Search a science museum or physics teaching channel",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a ruler flicked at different free lengths and the pitch compared.",
+   "check": "No id found yet. Verify the id before use. A parent should preview it."
+  },
+  {
+   "title": "Konnakol and counting a tala",
+   "channel": "Search a Carnatic music teaching channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To hear drum syllables spoken and a cycle counted with claps and waves.",
+   "check": "No id found yet. Verify the id before use. A parent should preview it."
+  },
+  {
+   "title": "Why do we like some sounds more than others?",
+   "channel": "Search TED-Ed or SciShow",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To hear why sounds feel pleasant or unpleasant and why the answer is partly in the listener.",
+   "check": "No id found yet. Verify the id before use. A parent should preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-ruler",
+   "item": "A thin steel ruler or a stiff plastic ruler of 30 centimetres with millimetres",
+   "kind": "tool",
+   "why": "For the Halve the Ruler test, the paper string and the straw lengths. About ₹20 to ₹80.",
+   "url": "https://www.amazon.in/s?k=steel+ruler+30+cm",
+   "used_in": [
+    "e1",
+    "a2",
+    "ch1"
+   ],
+   "plan": "Use a school ruler. A thin steel one gives clearer notes."
+  },
+  {
+   "id": "b-tape",
+   "item": "A roll of masking tape",
+   "kind": "material",
+   "why": "For the paper string and for taping the straws. About ₹20 to ₹60.",
+   "url": "https://www.amazon.in/s?k=masking+tape",
+   "used_in": [
+    "a2",
+    "ch1"
+   ],
+   "plan": "Use thin strips of paper and a little flour paste."
+  },
+  {
+   "id": "b-straws",
+   "item": "Wide drinking straws, such as bubble-tea straws",
+   "kind": "material",
+   "why": "For the five-note straw pipe. A pack costs about ₹30 to ₹100.",
+   "url": "https://www.amazon.in/s?k=bubble+tea+straws",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Roll stiff paper into thin tubes and tape one end shut."
+  },
+  {
+   "id": "b-balloons",
+   "item": "A small pack of balloons",
+   "kind": "material",
+   "why": "For one sound in the sound sort. About ₹20 to ₹50.",
+   "url": "https://www.amazon.in/s?k=balloons+pack",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Leave the balloon out and pick another quiet sound."
+  },
+  {
+   "id": "b-keyboard",
+   "item": "A small toy keyboard or a phone piano app",
+   "kind": "toy",
+   "why": "An optional way to play the black-key scale. A toy keyboard costs about ₹500 to ₹1,500, and a phone app is free.",
+   "url": "https://www.amazon.in/s?k=toy+piano+keyboard",
+   "used_in": [
+    "a3"
+   ],
+   "plan": "Use a free piano app on a phone."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing for the game cards and worksheets",
+   "kind": "print",
+   "why": "For the 21 cards of Land on Sam and the three worksheets. About ₹10 to ₹30 at a print shop.",
+   "url": "https://www.amazon.in/s?k=printing+paper+A4",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the cards by hand onto paper squares."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "A string sounds 200 hertz. What does it sound when stopped at its middle?",
+   "a": "400 hertz, one octave higher."
+  },
+  {
+   "q": "What is an octave?",
+   "a": "A doubling of pitch, such as sa to the upper sa."
+  },
+  {
+   "q": "What does halving a ruler's free length do to its pitch?",
+   "a": "It multiplies it by 4, which is two octaves."
+  },
+  {
+   "q": "Why can a song be sung low or high and stay the same tune?",
+   "a": "Every note is multiplied by the same number, so every step keeps its size."
+  },
+  {
+   "q": "What do the gaps of a scale add up to for one octave?",
+   "a": "12."
+  },
+  {
+   "q": "What is a tala?",
+   "a": "A repeating cycle of beats with claps and waves to mark where you are."
+  },
+  {
+   "q": "Name one thing that makes a sound unpleasant, apart from loudness.",
+   "a": "Being jagged, rough or piercing."
+  },
+  {
+   "q": "Why might a sound be pleasant at one time and annoying at another?",
+   "a": "The listener, the moment and whether you chose it all change how it feels."
+  }
+ ],
+ "warm": {
+  "words": [
+   "PITCH",
+   "SCALE",
+   "RULER",
+   "BEATS",
+   "VEENA"
+  ],
+  "quiz": [
+   [
+    "Halving a string doubles its pitch.",
+    true,
+    "A string half as long vibrates twice as fast, one octave higher."
+   ],
+   [
+    "Halving a ruler's free length doubles its pitch.",
+    false,
+    "A ruler's pitch rises four times, which is two octaves."
+   ],
+   [
+    "Our ears hear steps by how many hertz are added.",
+    false,
+    "Ears count how many times the pitch is multiplied."
+   ],
+   [
+    "Twelve equal steps lead from one sa to the next.",
+    true,
+    "Each step multiplies the pitch by the same number, and twelve steps make a double."
+   ],
+   [
+    "A scale is a pattern of gaps.",
+    true,
+    "Moving the start note moves every note and keeps the pattern."
+   ],
+   [
+    "A tihai lands on sam only by luck.",
+    false,
+    "It lands when three phrases and two rests add up to the cycle."
+   ],
+   [
+    "A loud sound is always unpleasant.",
+    false,
+    "A steady, clear loud sound can be pleasant."
+   ],
+   [
+    "Alarms are made rough on purpose.",
+    true,
+    "A rough sound is hard to ignore, which is the alarm's job."
+   ],
+   [
+    "The same sound is always pleasant or always unpleasant.",
+    false,
+    "The listener and the moment change how a sound feels."
+   ],
+   [
+    "Scientists agree on what music is.",
+    false,
+    "Nobody has an agreed definition of music."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "String",
+     "Air column",
+     "Drum skin",
+     "Ruler fixed at one end"
+    ],
+    "Ruler fixed at one end",
+    "The others double their pitch when halved. The ruler quadruples."
+   ],
+   [
+    [
+     "Sa",
+     "Re",
+     "Ga",
+     "Komal"
+    ],
+    "Komal",
+    "The others are note names. Komal describes a lowered form."
+   ],
+   [
+    [
+     "Cycle",
+     "Phrase",
+     "Rest",
+     "Scale"
+    ],
+    "Scale",
+    "The others are about rhythm. A scale is about pitch."
+   ],
+   [
+    [
+     "Steady",
+     "Smooth",
+     "Clear",
+     "Jagged"
+    ],
+    "Jagged",
+    "The others usually make a sound pleasant. Jagged usually does not."
+   ],
+   [
+    [
+     "Octave",
+     "Ratio",
+     "Hertz",
+     "Rasa"
+    ],
+    "Rasa",
+    "The others are about counting pitch. Rasa is a mood."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "a4",
+   "story",
+   "big_questions",
+   "g1",
+   "cards"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "a2",
+   "a1",
+   "g1",
+   "videos",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a3",
+   "a4",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

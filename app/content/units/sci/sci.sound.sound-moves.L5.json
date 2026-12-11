@@ -69,7 +69,7 @@
    "concept": "An echo is a sound that comes back, and its delay is twice the distance divided by the speed",
    "status": "defined",
    "definition": "An echo is sound that bounces off something large and hard and returns. Its delay is 2 times the distance, divided by the speed of sound.",
-   "description": "Clap, facing a large wall. The sound goes to the wall and comes back, so it travels twice the distance. For a wall 34 metres away, the trip is 68 metres, and 68 divided by 343 is about 0.2 seconds. For a wall 170 metres away the delay is about 1 second. A hillside across a valley 1 kilometre wide sends your call back after about 5.8 seconds. The wall makes no new sound. It turns the sound around, and what you hear is your own clap, arriving late. The Class 4 lesson on how sound travels showed that most sound bounces back at a hard border.",
+   "description": "Clap, facing a large wall. The sound goes to the wall and comes back, so it travels twice the distance. For a wall 34 metres away, the trip is 68 metres, and 68 divided by 343 metres each second is about 0.2 seconds. For a wall 170 metres away the delay is about 1 second. A hillside across a valley 1 kilometre wide sends your call back after about 5.8 seconds. The wall makes no new sound. It turns the sound around, and what you hear is your own clap, arriving late. The Class 4 lesson on how sound travels showed that most sound bounces back at a hard border.",
    "examples": [
     "A wall 17 metres away gives a delay of 0.1 seconds. At 34 metres it is 0.2 seconds. At 60 metres it is 0.35 seconds. At 170 metres it is 1 second.",
     "A tall school building along one side of an empty playground often gives a clear echo.",
@@ -102,7 +102,7 @@
    "definition": "Sound goes about 331 metres each second in air at 0 degrees Celsius. It goes about 0.6 metres each second faster for every degree of heat added.",
    "description": "So sound goes about 343 metres each second at 20 degrees and 355 at 40 degrees. It does not depend on how loud the sound is, or how high the note is. A shout and a whisper keep pace, and a high whistle keeps pace with a low drum. If they did not, a band heard from far away would arrive as a smear. Sound also goes the same speed on a mountain as at the sea, if the air is at the same temperature. Higher up, the air is colder, so sound is slower. The Class 4 lesson showed how this bends sound across a cool lake at night.",
    "examples": [
-    "A hot afternoon in Chennai at 38 degrees gives about 354 metres each second. A cold morning in Shimla at 2 degrees gives about 332.",
+    "A hot afternoon in Chennai at 38 degrees gives about 354 metres each second. A cold morning in Shimla at 2 degrees gives about 332 metres each second.",
     "At the height where jets fly, the air is about 55 degrees below zero, and sound goes at about 295 metres each second.",
     "A flute goes a little sharp as it warms in the player's hands and breath, because sound travels faster in the warmer air inside."
    ],
@@ -115,7 +115,7 @@
    "concept": "Sound is a little slower than the air's own particles, and warm air hands it on sooner",
    "status": "defined",
    "definition": "Sound is a push passed from one air particle to the next. The push goes a little slower than the particles themselves move.",
-   "description": "Air is made of particles far too small to see, always moving. At room temperature they zip about at around 450 to 500 metres each second, in every direction. Sound is slower, at 343. A sound is a push handed on when one particle bumps the next. Each bump sends the push off in a random direction, so only part of every move carries it forward. In warmer air the particles move faster, bump sooner, and hand the push on sooner. From 0 to 40 degrees Celsius the particles speed up by about 7 percent. The speed of sound goes from 331 to 355, also about 7 percent.",
+   "description": "Air is made of particles far too small to see, always moving. At room temperature they zip about at 450 to 500 metres each second, in every direction. Sound is slower, at 343. A sound is a push handed on when one particle bumps the next. Each bump sends the push off in a random direction, so only part of every move carries it forward. In warmer air the particles move faster, bump sooner, and hand the push on sooner. From 0 to 40 degrees Celsius the particles speed up by about 7 percent. The speed of sound goes up from 331 metres each second to 355 metres each second, also about 7 percent.",
    "examples": [
     "Picture a long line of people on a crowded platform. A shove at one end passes along as each person stumbles into the next. No person moves far, but the shove travels the whole line.",
     "In helium, the particles are lighter and quicker at the same temperature, so sound goes much faster than in air."
@@ -144,7 +144,7 @@
    "concept": "A row of equal steps turns a clap into a chirp",
    "status": "defined",
    "definition": "Echoes from the steps of a staircase arrive one after another at equal gaps, and a regular series of pushes is heard as a note.",
-   "description": "Stand in front of a wide staircase of stone steps and clap once. The clap comes back as a short chirp. The sound bounces off each step in turn. Each step is farther than the last by the depth of one step, and the echo travels that extra distance twice, there and back. If each step is 25 centimetres deep, each echo trails the one before by 0.5 metres of travel, which is about 0.0015 seconds. So about 690 echoes arrive each second, and the ear hears a note near 700 hertz. Hertz means pushes each second. A regular series of pushes is heard as a pitch, as with the teeth of a comb drawn across a card.",
+   "description": "Stand in front of a wide staircase of stone steps and clap once. The clap comes back as a short chirp. The sound bounces off each step in turn. Each step is farther than the last by the depth of one step, and the echo travels that extra distance twice, there and back. If each step is 25 centimetres deep, each echo trails the one before by 0.5 metres of travel, which is about 0.0015 seconds. So roughly 690 echoes arrive each second, and the ear hears a note near 700 hertz. Hertz means pushes each second. A regular series of pushes is heard as a pitch, as with the teeth of a comb drawn across a card.",
    "examples": [
     "Two flat walls 5 metres apart make a clap flutter. Echoes pass between the walls every 0.03 seconds, so about 34 echoes arrive each second, as a fast buzz.",
     "At the Mayan pyramid of Chichen Itza in Mexico, a clap at the foot of the stairway is reported to return as a bird-like chirp.",
@@ -167,7 +167,7 @@
    "concept": "A car's reversing sensor works by timing an echo of ultrasound",
    "status": "defined",
    "definition": "Ultrasound is sound too high for people to hear. A sensor sends out a short burst, times the echo, multiplies by the speed of sound and halves the answer.",
-   "description": "A car's reversing sensor sends out a very short burst of ultrasound, at around 40,000 vibrations each second. It listens for the echo from the wall or pole behind. The computer times the gap, multiplies by the speed of sound, and halves it, since the sound went out and back. At 1 metre the gap is 2 divided by 343, about 0.0058 seconds. At 30 centimetres it is about 0.0017 seconds. The beeps come faster as the gap shrinks. A careful design also corrects for the air's temperature, because 10 degrees of change shifts the speed by about 6 metres each second. The same sum measures the sea's depth, as the Class 4 lesson showed.",
+   "description": "A car's reversing sensor sends out a very short burst of ultrasound, at around 40,000 vibrations each second. It listens for the echo from the wall or pole behind. The computer times the gap, multiplies by the speed of sound, and halves it, since the sound went out and back. At 1 metre the gap is 2 divided by 343 metres each second, about 0.0058 seconds. At 30 centimetres it is about 0.0017 seconds. The beeps come faster as the gap shrinks. A careful design also corrects for the air's temperature, because 10 degrees of change shifts the speed by about 6 metres each second. The same sum measures the sea's depth, as the Class 4 lesson showed.",
    "examples": [
     "At 1 metre the echo takes about 0.0058 seconds. At 30 centimetres it takes about 0.0017 seconds.",
     "Left uncorrected, a 10-degree change in the air would make the distance wrong by about 2 percent, which is 2 centimetres at 1 metre.",
@@ -418,12 +418,12 @@
   "read_aloud": true,
   "note": "A made-up story set at the Kodaikanal Solar Observatory in Tamil Nadu, which is real and was founded in 1899 CE. Ilakkiya, Aziz and Dr. Revathi are imagined. The science is real: sound crosses air at about 343 metres each second, a valley wall returns an echo, and the surface of the Sun rises and falls about every five minutes because sound waves ring inside it. What the Sun's ringing could be like to any listener is not known.",
   "text": [
-   "By five o'clock the mist had climbed the hill from the valley, and the old white dome of the Kodaikanal Solar Observatory looked as if it were floating. Ilakkiya, who was nine, sat on the low wall with her friend Aziz, who was also nine. The rest of the school science club were inside, waiting their turn at the telescope.",
+   "By five o'clock the mist had climbed the hill from the valley, and the old white dome of the Kodaikanal Solar Observatory looked as if it were floating. Ilakkiya and her friend Aziz, both nine, sat on the low wall. The rest of the school science club were inside, waiting their turn at the telescope.",
    "Far below, over the plains, the clouds lit up from the inside. Ilakkiya began to count under her breath. She had learned the trick from a book. At nineteen, a low mutter climbed the hill and reached them.",
    "'Nineteen what?' asked Aziz.",
    "'Seconds. Sound goes 343 metres each second, so nineteen seconds is nineteen times 343.' She wrote the sum on the wall with her finger. 'About 6,500 metres. The storm is six and a half kilometres away.'",
    "'But I can see it,' said Aziz. 'It looks so close.'",
-   "'You see it as it is,' said a voice behind them. Dr. Revathi had come out with a tripod over her shoulder, wiping her glasses on her sleeve. She worked with the observatory's old photographs of the Sun. 'Light from six and a half kilometres takes about twenty-two millionths of a second. You see the storm almost exactly as it is. But you hear it as it was nineteen seconds ago. Your eyes and your ears are living in two different times.'",
+   "'You see it as it is,' said a voice behind them. Dr. Revathi had come out with a tripod over her shoulder, wiping her glasses on her sleeve. 'Light from six and a half kilometres takes about twenty-two millionths of a second. You see the storm almost exactly as it is. But you hear it as it was nineteen seconds ago. Your eyes and your ears are living in two different times.'",
    "Aziz thought about that. Then he cupped his hands and called across the valley to the far ridge, which was a dark shape in the mist. 'Hello!' Nothing. Ilakkiya counted. Three. Four. Five. At almost six seconds a thin little 'hello' came back from the ridge.",
    "'Your own voice,' said Dr. Revathi. 'The ridge made no sound. It only turned yours around. Six seconds there and back is about two kilometres of travel, so that ridge is a kilometre away.' She smiled. 'People say a mountain talks back. It does not. It sends your own sound home, a little old.'",
    "Ilakkiya was frowning. 'Dr. Revathi, the poster inside says the Sun rings like a bell. But the poster next to it says space is silent. Which one is wrong?'",
@@ -431,10 +431,9 @@
    "'Five minutes between notes,' said Aziz. 'That is a very slow bell.'",
    "'A very slow, very low note, far below anything an ear can hear,' she said. 'We cannot hear it, but we can see it. Our instruments measure a tiny shift in the colour of the Sun's surface as it moves up and down. Astronomers read those shifts the way a doctor listens to a heartbeat. They have learned how the Sun is built inside, without going anywhere near it.'",
    "Ilakkiya was quiet for a while. 'So it is not that there is no sound in space. It is that sound needs something to be inside of.'",
-   "'Yes,' said Dr. Revathi. 'And wherever there is gas thick enough, even between galaxies, there is sound, and someone has found a way to see it.'",
    "Far below, the clouds lit up again. This time Ilakkiya counted only fourteen. 'It is coming closer,' she said.",
    "Aziz nodded. 'But it was coming closer nineteen seconds ago, when we heard the first one. We are always late.'",
-   "'Always,' said Dr. Revathi. 'The thunder, your own voice from the ridge, the light of the Sun, which is a little over eight minutes old when it reaches this wall. Each one is news. The farther the news has come, the older it is.' She picked up her tripod. 'Come inside before the rain. The telescope will not wait.'",
+   "'Always,' said Dr. Revathi. 'The thunder, your voice from the ridge, the light of the Sun, which is a little over eight minutes old when it reaches this wall. Each one is news, and the farther it has come, the older it is.' She lifted her tripod. 'Come inside before the rain.'",
    "At the door Ilakkiya looked back once more at the ridge. Somewhere out there her own 'hello' was still travelling, thinner and thinner, into the mist. She said it again, very softly, and counted. One. Two. Three. Four. Five. Six."
   ],
   "epiphany": "Hearing is always late. The farther a sound has come, the older it is, and what we call 'now' is only the moment when all the news arrives.",
@@ -522,7 +521,7 @@
   },
   {
    "q": "What was the universe like before the sound waves began?",
-   "why_open": "The pattern of sound waves tells us about the time since about 380,000 years after the start. What happened before is guessed from theory and has not been measured. Scientists such as those who study cosmic inflation suggest answers, and none is confirmed."
+   "why_open": "The pattern of sound waves tells us about the time since roughly 380,000 years after the start. What happened before is guessed from theory and has not been measured. Scientists such as those who study cosmic inflation suggest answers, and none is confirmed."
   },
   {
    "q": "What is it like to be a swiftlet, a bat or a person who clicks, listening to echoes?",
@@ -549,7 +548,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation is the Clap-Echo Beat. It needs a big, hard, flat wall at least 40 metres away (60 to 100 metres is best), such as the long side of a building across a compound, a school or temple boundary wall, or a stadium stand. The wall must face the clapper with open ground between. Two wooden spoons or two flat wooden blocks, held at arm's length and clapped together, give a sharp click that carries without being loud near the ears. A phone stopwatch with a helper, a tape or a phone map to measure the distance (or count steps after finding the length of one step against a tape), and a pencil. Clap once and listen for the echo. Then clap again exactly as the echo returns, and keep a steady beat. The helper counts 20 claps and times them. Work out the time for one clap and its echo, then speed = 2 times the distance divided by that time. Do three tries and average. Expected: for a wall at 60 metres, 20 claps take about 7.0 seconds, and the speed comes out between about 320 and 365 metres each second. Then predict the time for 20 claps at another distance, such as 90 metres, and test the prediction. Backup if no wall is far enough: stand as far as you can, count every second clap-echo as one beat (clap on every second echo), or use a school ground at the weekend. A steady wind along the line changes the result very little. Traffic noise can hide the echo, so choose a quiet hour. A grown-up should stay near if the ground is by a road. Never clap or bang pots close to anyone's ears. The roots deep truth depends on the delay growing with distance.",
+  "note": "Deep fields only. The main investigation is the Clap-Echo Beat. It needs a big, hard, flat wall at least 40 metres away (60 to 100 metres is best), such as the long side of a building across a compound, a school or temple boundary wall, or a stadium stand. The wall must face the clapper with open ground between. Two wooden spoons or two flat wooden blocks, held at arm's length and clapped together, give a sharp click that carries without being loud near the ears. A phone stopwatch with a helper, a tape or a phone map to measure the distance (or count steps after finding the length of one step against a tape), and a pencil. Clap once and listen for the echo. Then clap again exactly as the echo returns, and keep a steady beat. The helper counts 20 claps and times them. Work out the time for one clap and its echo, then speed = 2 times the distance divided by that time. Do three tries and average. Expected: for a wall at 60 metres, 20 claps take about 7.0 seconds, and the speed comes out between about 320 and 365 metres each second. Then predict the time for 20 claps at another distance, such as 90 metres, and test the prediction. Backup if no wall is far enough: stand as far as you can, count every second clap-echo as one beat (clap on every second echo), or use a school ground at the weekend. A steady wind along the line changes the result very little. Traffic noise can hide the echo, so choose a quiet hour. A grown-up should stay near if the ground is by a road. Never clap or bang pots close to anyone's ears. The roots deep truth depends on the delay growing with distance. The routine parts were written on paper only and not tried, so every time and result is a prediction. Times in the Clap-Echo Beat were worked out from 343 metres each second, and a real run should come within about 5 to 7 percent.",
   "main_investigation": "The Clap-Echo Beat: measure the speed of sound from the time of 20 claps, each made as the last echo returns, with a wall 60 metres away.",
   "verify": [
    "Speed of sound in air: about 331 metres each second at 0 degrees Celsius, rising about 0.6 for each degree, so about 343 at 20 degrees.",
@@ -592,6 +591,2366 @@
    "light-year",
    "cluster of galaxies",
    "akasha"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Speed of sound",
+   "meaning": "How far sound travels in each second. In air at 20 degrees Celsius it is about 343 metres each second.",
+   "example": "A worker hammers a roof 343 metres away. You hear the knock one second after you see the hammer land.",
+   "art": "A roof far across a field with a hammer and sound lines reaching a listener."
+  },
+  {
+   "term": "Wave",
+   "meaning": "A push or a wobble that moves from place to place without the stuff itself travelling along.",
+   "example": "A cloth shaken along a washing line sends a bump from one end to the other, and the cloth stays where it was.",
+   "art": "A rope with a bump travelling along it."
+  },
+  {
+   "term": "Vacuum",
+   "meaning": "A space with almost no matter in it, not even air.",
+   "example": "The space between the stars is close to a vacuum.",
+   "art": "A box with no dots inside, beside a box full of dots."
+  },
+  {
+   "term": "Particle",
+   "meaning": "A piece of matter far too small to see. Air is made of particles that are always moving.",
+   "example": "A sugar-cube of room air holds about 25 million million million particles.",
+   "art": "A sugar cube with tiny dots inside it."
+  },
+  {
+   "term": "Medium",
+   "meaning": "The stuff that a wave travels through, such as air, water or a steel rail.",
+   "example": "Sound crosses the air in your room, and the air is its medium.",
+   "art": "Sound lines passing through air, water and a steel rod."
+  },
+  {
+   "term": "Echo",
+   "meaning": "Sound that bounces off something large and hard and comes back, a little later than the sound that made it.",
+   "example": "You shout at a hill and hear your own shout again a few seconds later.",
+   "art": "A child shouting at a hillside with a line out and back."
+  },
+  {
+   "term": "Round trip",
+   "meaning": "A journey to a place and back again. The sound of an echo makes a round trip, so it covers twice the distance to the wall.",
+   "example": "A wall 34 metres away gives a round trip of 68 metres.",
+   "art": "A line to a wall and an arrow back."
+  },
+  {
+   "term": "Reverberation",
+   "meaning": "The lingering blur of many echoes that come back so soon after one another that the ear cannot tell them apart.",
+   "example": "A clap in a tiled bathroom seems to ring on for a moment.",
+   "art": "A clap in a small tiled room with curved lines bouncing off all the walls."
+  },
+  {
+   "term": "Pitch",
+   "meaning": "How high or low a note sounds.",
+   "example": "A sitar's thin string gives a higher pitch than a thick string.",
+   "art": "Two notes on a staircase, a high one and a low one."
+  },
+  {
+   "term": "Hertz",
+   "meaning": "A unit for counting how many times something happens each second. A note of 500 hertz has 500 pushes each second.",
+   "example": "A low hum is near 100 hertz and a whistle is about 3,000 hertz.",
+   "art": "A tuning fork with the number 440 beside it."
+  },
+  {
+   "term": "Frequency",
+   "meaning": "The number of waves or pushes that pass each second. It is measured in hertz.",
+   "example": "A drum beaten twice each second has a frequency of 2 hertz.",
+   "art": "A line of equal waves with a clock showing one second."
+  },
+  {
+   "term": "Ultrasound",
+   "meaning": "Sound too high for people to hear, with more than about 20,000 vibrations each second.",
+   "example": "A car's reversing sensor sends out ultrasound and listens for its echo.",
+   "art": "A car's rear bumper with a fan of sound lines hitting a wall."
+  },
+  {
+   "term": "Echolocation",
+   "meaning": "Finding where things are by sending out sound and listening for the echo.",
+   "example": "A cave swiftlet clicks as she flies, and the echoes tell her where the cave wall is.",
+   "art": "A small bird in a dark cave with click lines bouncing back."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard something pushes on a surface. A sound wave is a pattern of small changes in the pressure of the air.",
+   "example": "When you press a balloon between your hands, the air inside pushes back on the rubber.",
+   "art": "A balloon pressed between two hands."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A word scientists use for what lets things move, heat up or change. There is no final definition. We use it as a bookkeeping number that stays the same when things change.",
+   "example": "A swinging bell has energy of movement that it hands on to the air as sound.",
+   "art": "A swinging bell passing its movement to the air around it."
+  },
+  {
+   "term": "Octave",
+   "meaning": "A doubling of pitch. In singing, it is the jump from sa to the upper sa.",
+   "example": "A string half as long gives a note one octave higher.",
+   "art": "A string and a half-length string, with the higher note marked."
+  },
+  {
+   "term": "Nanometre",
+   "meaning": "A unit of length that is a millionth of a millimetre.",
+   "example": "An air particle at sea level travels about 70 nanometres between bumps.",
+   "art": "A ruler magnified so that a millimetre is cut into a million parts."
+  },
+  {
+   "term": "Interstellar space",
+   "meaning": "The space between the stars, where there is almost no matter.",
+   "example": "Voyager 1 has travelled out into the space between the stars.",
+   "art": "A small spacecraft passing between two bright stars."
+  },
+  {
+   "term": "Radio wave",
+   "meaning": "A wave of electric and magnetic pushes that can cross empty space. It is in the same family as light and it is not sound.",
+   "example": "A message from a control room reaches a spacecraft by radio wave.",
+   "art": "A dish aerial sending a wave to a spacecraft."
+  },
+  {
+   "term": "Plasma",
+   "meaning": "A very hot gas whose particles carry electric charge. The Sun is made of plasma.",
+   "example": "The glowing gas inside the Sun is plasma.",
+   "art": "A glowing ball with charged particles inside."
+  },
+  {
+   "term": "Sonification",
+   "meaning": "Changing numbers from measurements into pitch or loudness, so that they can be heard.",
+   "example": "A graph of the Sun's brightness can be played as a tune, with higher brightness as a higher note.",
+   "art": "A graph line turned into a row of notes."
+  },
+  {
+   "term": "Galaxy cluster",
+   "meaning": "A group of hundreds or thousands of galaxies held together by gravity, with hot gas between them.",
+   "example": "The Perseus cluster is a huge group of galaxies, bound together by gravity.",
+   "art": "Many small spiral galaxies in a cloud of faint gas."
+  },
+  {
+   "term": "Light-year",
+   "meaning": "The distance light travels in one year, about 9.5 million million kilometres.",
+   "example": "A galaxy 500 million light-years away is so far that its light left it before there were people.",
+   "art": "A beam of light crossing a long line of stars."
+  },
+  {
+   "term": "Observatory",
+   "meaning": "A building or station with telescopes for watching the sky.",
+   "example": "The Kodaikanal Solar Observatory in Tamil Nadu has watched the Sun for over a hundred years.",
+   "art": "A white domed building on a hill in mist."
+  },
+  {
+   "term": "Akasha",
+   "meaning": "A word from old Indian thought for the all-pervading space that holds everything. It does not mean the same as the sky.",
+   "example": "Old Indian schools asked whether sound belongs to akasha.",
+   "art": "A wide still space with sound lines inside it."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Clap-Echo Beat: how fast does sound go?",
+   "mins": 40,
+   "days": 1,
+   "context": "In this investigation you clap at a big wall, clap again each time the echo returns, and time 20 claps. From that you work out the speed of sound yourself and see how the echo delay grows with distance.",
+   "materials": [
+    {
+     "item": "two wooden spoons or two flat wooden blocks, or dandiya sticks",
+     "qty": 2,
+     "buy": "b-sticks"
+    },
+    {
+     "item": "a phone with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "a helper to time the claps",
+     "qty": 1
+    },
+    {
+     "item": "a measuring tape of 3 metres, or a phone map",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "paper and a pencil for the results table",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A child with two wooden spoons facing a long blank wall across open ground, with a helper holding a phone stopwatch beside her and a tape measure laid on the ground.",
+     "caption": "1. Stand 60 metres from a big flat wall with a helper beside you."
+    },
+    {
+     "art": "A child holding two spoons apart at arm's length with sound lines going to the wall and back.",
+     "caption": "2. Clap once. Listen for the echo. Clap again exactly when it comes back."
+    },
+    {
+     "art": "A stopwatch showing 7.0 seconds and a tally of 20 marks beside it.",
+     "caption": "3. Call the first clap zero. The helper stops the watch at clap number 20."
+    },
+    {
+     "art": "A results table with three tries, the middle one circled, and the sum 40 times 60 divided by 7.0 beside it.",
+     "caption": "4. Work out the speed from the time."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "do": "Choose a big, flat, hard wall at least 40 metres away. A school block, a temple wall or a stadium stand will do. About 60 metres is best. Open ground must lie between you and the wall. Measure the distance with a tape or a phone map. Or count your steps after measuring one step with a tape. Choose a quiet hour.",
+     "say": "We need a wall far enough that the echo comes back after a clear gap. Why do you think a wall 5 metres away would not work?",
+     "kid": "Find a wall at least 40 metres away. Measure the distance and write it down.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why would a wall 5 metres away give a poor answer?",
+       "good": [
+        "The echo comes back so fast it joins the clap.",
+        "A stopwatch cannot time such a short gap."
+       ]
+      }
+     ],
+     "parent": "Stay near if the ground is by a road. If the only wall is nearer than 40 metres, use the backup in step 5. Hot-weather midday traffic can hide the echo, so early morning or evening is best."
+    },
+    {
+     "id": "s2",
+     "mins": 4,
+     "do": "Hold two wooden spoons at arm's length and clap them together once. Listen for the echo. Then clap again exactly when the echo arrives. Keep that beat going for about ten claps to find the rhythm.",
+     "say": "Clap, listen, clap as it comes back. Try to make a steady beat with the echo.",
+     "kid": "Clap the spoons. Wait for the echo. Clap again as it comes.",
+     "adult": false,
+     "parent": "The spoons make a click without being loud near the ears. At 60 metres the beat is about one clap every third of a second, so it is quick. A slower beat means a farther wall."
+    },
+    {
+     "id": "s3",
+     "mins": 3,
+     "do": "Ask for the prediction. Write the guess and the reason at the top of the page.",
+     "say": "Guess how many seconds 20 claps will take at this wall. Say why you think so.",
+     "kid": "Guess how many seconds 20 claps will take. Write your reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What will make 20 claps take longer?",
+       "good": [
+        "A wall farther away, because the sound goes farther each time.",
+        "A slower beat, if the clapper waits."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "mins": 8,
+     "do": "Call the first clap zero. The helper starts the stopwatch on clap zero and stops it on clap number 20. That makes 20 echo trips. Write the time in the table. Do three tries and write all three.",
+     "say": "Clap zero starts the watch. Clap twenty stops it. We do it three times, because one try can be a fluke.",
+     "kid": "Clap zero starts the watch. Clap twenty stops it. Do three tries.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Do the three times come out exactly the same?",
+       "good": [
+        "No, they differ a little, because a finger on a stopwatch is never exactly on time."
+       ]
+      }
+     ],
+     "parent": "If the beat breaks, stop and start that try again. Do not change the wall or the spot between tries. Backup if 20 claps are too hard to keep: clap 10 times, three tries. Then use 20 times the distance divided by the time, instead of 40 times."
+    },
+    {
+     "id": "s5",
+     "mins": 5,
+     "do": "Take the middle of the three times. Divide it by 20 for the time of one clap and echo. Speed of sound is 2 times the distance divided by that time. At 60 metres, a time of 7.0 seconds gives 2 times 60 divided by 0.35. That is about 343 metres each second.",
+     "say": "The sound goes to the wall and back, so it covers twice the distance. Twice the distance divided by one trip time is the speed.",
+     "kid": "Divide the middle time by 20. Then work out 2 times the distance divided by that time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do we multiply the distance by 2?",
+       "good": [
+        "The sound goes to the wall and then back again."
+       ]
+      }
+     ],
+     "parent": "Expect an answer between 320 and 365 metres each second. A shortcut is 40 times the distance divided by the time for 20 claps. If the wall is only 40 metres away, 20 claps take about 4.7 seconds, and the stopwatch mistake counts for more, so use more tries."
+    },
+    {
+     "id": "s6",
+     "mins": 10,
+     "do": "Walk to a spot 90 metres from the same wall, or 30 metres closer if the ground ends. First predict the time for 20 claps. At 90 metres it should be about 10.5 seconds. Then test it three times and write the results.",
+     "say": "If the wall is 1.5 times as far, will 20 claps take 1.5 times as long? Guess, then test it.",
+     "kid": "Move to a new spot. Guess the time for 20 claps. Then test it.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did the time do when the wall was farther?",
+       "good": [
+        "It grew in the same ratio as the distance.",
+        "The echo was older when it came back."
+       ]
+      }
+     ],
+     "parent": "A time that grows in step with the distance is the main finding. If the new spot is nearer, the time should shrink in the same way."
+    },
+    {
+     "id": "s7",
+     "mins": 4,
+     "do": "Write what you think, what you saw, and why. Then say what this test cannot tell us.",
+     "say": "What did you think would happen? What did you see? Why do you think it happened?",
+     "kid": "Write what you thought, what you saw, and why.",
+     "adult": false,
+     "parent": "The test cannot tell us whether a high note and a low note go at the same speed, because we clapped only one kind of click. It also gives the average over the trip there and back. Wind helps one way and hinders the other, so the total hardly changes.",
+     "think": "Would the answer change on a much hotter day, and how could you find out?"
+    }
+   ],
+   "question": "How fast does sound travel in air, and does the echo come back later when the wall is farther away?",
+   "predict": "Guess how long 20 claps will take at 60 metres from the wall, and say why. Then guess what happens at 90 metres.",
+   "fair_test": "The wall, the spoons, the spot and the beat stay the same for the three tries. Only the distance changes in the second part. Each try is done three times, because a finger on a stopwatch is never exactly on time, and the middle value is used.",
+   "results_table": [
+    "Try",
+    "Distance to wall (metres)",
+    "Time for 20 claps (seconds)",
+    "Time for one clap and echo (seconds)",
+    "Speed of sound (metres each second)"
+   ],
+   "record": "Fill in the table for both distances. Circle the middle time at each. Work out the speed of sound and the time for one clap and echo. Then write what you think, what you saw and why.",
+   "safety": "Never clap or bang pots close to anyone's ears. Stay away from the road, and keep a grown-up near if the ground is by one."
+  },
+  {
+   "id": "e2",
+   "title": "The Ringing Room: why do bare rooms ring and soft rooms do not?",
+   "mins": 30,
+   "days": 1,
+   "context": "In this investigation you compare how long a clap rings in a tiled bathroom, a room with furniture, and the same room with soft things added. You find out which surfaces keep an echo alive.",
+   "materials": [
+    {
+     "item": "two wooden spoons, the same pair at every place",
+     "qty": 1
+    },
+    {
+     "item": "a phone with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "a helper",
+     "qty": 1
+    },
+    {
+     "item": "a quilt, cushions and curtains",
+     "qty": 1
+    },
+    {
+     "item": "a tall empty steel pot and a folded towel, for the backup",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A tiled bathroom with a child holding two spoons and a helper holding a phone stopwatch.",
+     "caption": "1. Strike the spoons once in the bathroom and time how long the ring lasts."
+    },
+    {
+     "art": "A living room with sofa, curtains and a rug and a child holding two spoons.",
+     "caption": "2. Do the same in a room with furniture."
+    },
+    {
+     "art": "The same room with a quilt over a chair and cushions piled on the floor.",
+     "caption": "3. Add soft things and strike again."
+    },
+    {
+     "art": "A table of three rows with ring times and a ranking from longest to shortest.",
+     "caption": "4. Rank the three places."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 5,
+     "do": "Pick three places in your home. The first is the bathroom or the tiled kitchen. The second is a room with a sofa and curtains. The third is that same room with quilts and cushions piled in. Use the same spoons at every place.",
+     "say": "A clap makes a ring that fades. Which place do you think will ring longest, and why?",
+     "kid": "Pick three places. Use the same two spoons at each one.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which place do you think rings longest?",
+       "good": [
+        "The bare tiled room, because hard walls bounce sound back again and again."
+       ]
+      }
+     ],
+     "parent": "Keep the strike the same each time, with the same two taps of the spoons at the same height. Stand in the middle of the room."
+    },
+    {
+     "id": "e2s2",
+     "mins": 3,
+     "do": "Write the ranking guess at the top of the page, longest ring to shortest ring.",
+     "say": "Write your guess for the order, from longest ring to shortest.",
+     "kid": "Write your guess for the order. Add a reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why might soft things end the ring sooner?",
+       "good": [
+        "They soak up the sound and bounce back very little."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s3",
+     "mins": 12,
+     "do": "Strike the spoons once in the first place. Close your eyes and raise a finger while you can still hear the ring. Lower it when the ring is gone. The helper times from the strike to the lowered finger. Do three strikes and write all three. Then do the same at the second place.",
+     "say": "Raise a finger while you still hear the ring. Lower it when the room goes quiet.",
+     "kid": "Strike once. Lift a finger while you hear the ring. Time it. Do three strikes.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Do your three times match each other?",
+       "good": [
+        "Close, but not exactly, because our ears and fingers are not exact timers."
+       ]
+      }
+     ],
+     "parent": "This is a hearing test, so times differ from one person to the next. The ranking matters more than the seconds. A phone voice recorder can also record each strike so that you can play it back. If a place is noisy, wait until it is quiet."
+    },
+    {
+     "id": "e2s4",
+     "mins": 5,
+     "do": "Now add the soft things to the first room and strike again three times. Pile cushions on the floor, hang a quilt over a chair and close the curtains.",
+     "say": "We kept the room the same and only added soft things. What changed?",
+     "kid": "Add cushions, a quilt and curtains. Strike three times again.",
+     "adult": false,
+     "parent": "Backup if the home has one room: use a tall empty steel pot. Strike near it, then put a folded towel inside and strike again."
+    },
+    {
+     "id": "e2s5",
+     "mins": 5,
+     "do": "Rank the places from longest to shortest. Write what you think, what you saw, and why. Say what the test cannot tell us.",
+     "say": "Which place rang longest? Was your guess right? Why do you think so?",
+     "kid": "Rank the places. Write what you thought, saw, and why.",
+     "adult": false,
+     "parent": "The test cannot tell us how many separate echoes there were. It only shows how long the sound lasts. In a small bare room the echoes come back so fast that they blur into one long ring.",
+     "think": "If you wanted a hall where a singer's words stay clear, what would you put on the walls?"
+    }
+   ],
+   "question": "Which places keep a clap ringing longest: a bare tiled room, a furnished room, or a room full of soft things?",
+   "predict": "Rank the three places from longest ring to shortest ring. Say why you think so.",
+   "fair_test": "The same spoons, the same strike, the same spot and the same listener at every place. The room's surfaces are the one thing that changes. Each place is tried three times, because one try can be a fluke.",
+   "results_table": [
+    "Place",
+    "Try 1 (seconds)",
+    "Try 2 (seconds)",
+    "Try 3 (seconds)",
+    "Middle time (seconds)",
+    "Rank"
+   ],
+   "record": "Write all three times for each place and circle the middle one. Then write the ranking and one sentence each for what you thought, what you saw and why."
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "The pretend storm: count the gap and find the distance",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity a helper makes a flash and a bang a few seconds apart. The gap between them gives the distance of a pretend storm. You also learn to count a steady second.",
+   "materials": [
+    {
+     "item": "a small battery torch",
+     "qty": 1,
+     "buy": "b-torch"
+    },
+    {
+     "item": "a steel plate and a spoon",
+     "qty": 1,
+     "buy": "b-plate"
+    },
+    {
+     "item": "a phone with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "a helper",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A child counting on her fingers while a helper at the far end of a hall holds up a torch.",
+     "caption": "1. Count a steady second against a stopwatch."
+    },
+    {
+     "art": "A helper turning a torch on, then a few seconds later tapping a steel plate with a spoon.",
+     "caption": "2. The helper switches the torch on, waits, then taps the plate."
+    },
+    {
+     "art": "A child writing the count and multiplying by 343 metres each second on paper.",
+     "caption": "3. Count the gap. Every 3 seconds stands for 1 kilometre."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Count aloud at the pace of a slow walk, 20 counts in a row, while a helper times you. A steady count of one number each second takes 20 seconds. Change your pace until 20 counts take about 20 seconds.",
+     "say": "Everyone has their own pace for a second. Let us find yours.",
+     "kid": "Count to 20 while a helper times you. Change your pace until it takes 20 seconds.",
+     "adult": false,
+     "parent": "Many children count too fast at first. Practise until the count is steady. This is the clock for the storm count."
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "The helper switches a torch on in a dim hall or hallway. After a secret 3 to 12 seconds, the helper taps a steel plate once with a spoon. The tap is kept away from your ears. You count the gap. Do three rounds.",
+     "say": "The torch is the flash. The tap is the thunder. Count the seconds between them.",
+     "kid": "Watch the torch. Count until you hear the tap. Say your count.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A gap of 9 seconds. About how far is the storm?",
+       "good": [
+        "About 3 kilometres, because 3 seconds is about 1 kilometre."
+       ]
+      }
+     ],
+     "parent": "The helper keeps the secret count, and says it after the child answers. A real storm gap is much longer than any gap in a flat, so the gaps here are pretend. Never bang near anyone's ears."
+    },
+    {
+     "id": "a1s3",
+     "mins": 6,
+     "do": "For each round, work out the distance. Divide your count by 3 to get kilometres. Check the sum another way. A count of 9 means 9 times 343, which is about 3,100 metres.",
+     "say": "Divide by 3 to get kilometres. Does your sum match the helper's number?",
+     "kid": "Divide the count by 3 to get kilometres. Check with the helper.",
+     "adult": false,
+     "think": "If the count gets shorter flash after flash, what is the storm doing?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Practise counting a steady second, then work out three pretend storms."
+    }
+   ],
+   "record": "Write the three counts and the three distances. Circle the round where you were closest to the helper's number."
+  },
+  {
+   "id": "a2",
+   "title": "Click and tell: hear a wall with your eyes shut",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you click your tongue with your eyes closed, and a helper moves a big board near you. You find out whether you can tell near from far by the echo.",
+   "materials": [
+    {
+     "item": "a large flat board or a big steel tray",
+     "qty": 1,
+     "buy": "b-board"
+    },
+    {
+     "item": "a folded blanket",
+     "qty": 1
+    },
+    {
+     "item": "a chair",
+     "qty": 1
+    },
+    {
+     "item": "a helper",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A child sitting on a chair with eyes closed, clicking, and a helper holding a large board 30 centimetres in front of her face.",
+     "caption": "1. Sit with your eyes closed. The helper holds the board near, far or away."
+    },
+    {
+     "art": "A child saying 'near' with a thumb up while the helper's board is far away.",
+     "caption": "2. Click and say 'near', 'far' or 'nothing'."
+    },
+    {
+     "art": "A table with ten guesses and ticks.",
+     "caption": "3. Count how many you got right."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "Sit on a chair in a quiet room with your eyes closed. The helper holds a large flat board about 30 centimetres from your face. A plywood sheet or a big tray will do. Make a short, clear click with your tongue, or say 'tsk', and listen.",
+     "say": "Listen to the click. Does it sound different when something big is close?",
+     "kid": "Sit with your eyes closed. Click your tongue. Listen for how it sounds.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Does the click sound different with the board there?",
+       "good": [
+        "Yes, it often sounds a little fuller or higher when the board is close."
+       ]
+      }
+     ],
+     "parent": "Keep the board still and about 30 centimetres away, and never let it touch the child's face. The child stays seated for the whole activity. No walking blind."
+    },
+    {
+     "id": "a2s2",
+     "mins": 10,
+     "do": "The helper chooses at random among three: board near, board 1 metre away, or no board. The helper moves the board silently. You click and say 'near', 'far' or 'nothing'. Do 10 rounds and write each answer. Then swap, and try again with a folded blanket instead of the board.",
+     "say": "Click, listen, then guess. Is the big thing near, far or gone?",
+     "kid": "Click and guess near, far or nothing. Do ten rounds.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is the blanket harder?",
+       "good": [
+        "A soft blanket soaks up the sound and sends back little."
+       ]
+      }
+     ],
+     "parent": "The helper must move silently. Use a coin toss or numbered papers for the random choice. Most children get a few right and then more with practice. A soft blanket gives a weaker echo, so it is harder."
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Count your right answers. Compare the board with the blanket. Ask yourself what a swiftlet in a dark cave must be doing.",
+     "say": "Which was easier, the board or the blanket? Why?",
+     "kid": "Count your right answers. Which was easier, the board or the blanket?",
+     "adult": false,
+     "think": "Which of your senses did you use to find the wall, and which one would you use next time?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Sit with eyes closed and guess where the board is, ten times with the board and ten with the blanket."
+    }
+   ],
+   "record": "Write 10 guesses and tick the right ones for the board and for the blanket. Then write one sentence about which was easier and why."
+  },
+  {
+   "id": "a3",
+   "title": "Sing a picture: turn a shape into sound",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you turn a drawn line into a tune, and a friend guesses the shape. You find out why recordings called sounds of space depend on choices people make.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a friend or a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "a toy xylophone or steel glasses of water, for the backup",
+     "qty": 1,
+     "buy": "b-xylo"
+    }
+   ],
+   "setup": [
+    {
+     "art": "A paper with a line that goes up and down like hills, and a child's finger moving along it.",
+     "caption": "1. Draw a hilly line across a page."
+    },
+    {
+     "art": "A child humming while following the line with her finger, higher where the line is higher.",
+     "caption": "2. Hum the line from left to right, higher voice for higher line."
+    },
+    {
+     "art": "A second child with eyes closed drawing the shape she heard.",
+     "caption": "3. A friend listens with eyes closed and draws the shape."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Draw a line across a page that goes up and down five or six times, with different heights. Do not show it to the friend. Mark five or six points along the line, evenly spaced.",
+     "say": "We will turn this line into a tune. Where should the highest note be?",
+     "kid": "Draw a hilly line. Mark six points along it.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What will the highest point on the line sound like?",
+       "good": [
+        "The highest note of the tune, if higher means higher."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "Hum or sing one note for each point, left to right. A higher point is a higher note. A friend listens with eyes closed and draws the shape she hears. Then compare the drawing with the original.",
+     "say": "Higher on the page means a higher note. Can your friend draw your line from the tune?",
+     "kid": "Hum the line. Let your friend draw it. Compare the two drawings.",
+     "adult": false,
+     "parent": "A toy xylophone or a bowl of water glasses can play the notes if humming is hard. The friend is guessing the shape, not the exact heights."
+    },
+    {
+     "id": "a3s3",
+     "mins": 7,
+     "do": "Now change the rule. Make a higher point a lower note. Hum the same line again and ask a friend to draw it. Then talk about it.",
+     "say": "We changed one rule, and the tune turned upside down. What does that tell you?",
+     "kid": "Hum the same line, but a higher point is now a lower note. Compare.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which rule is the right one?",
+       "good": [
+        "Neither. Both are choices by the person who makes the sound from the data."
+       ]
+      }
+     ],
+     "think": "If a person picked how numbers from a telescope became a tune, whose choice is the tune?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Draw a line, hum it two ways, and compare the drawings."
+    }
+   ],
+   "record": "Keep the line and the two drawings. Write one sentence about which rule was easier to follow."
+  },
+  {
+   "id": "a4",
+   "title": "The staircase chirp: if you have wide stone steps nearby",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you clap at the foot of a wide staircase and listen for a chirp. You work out the pitch from the depth of one step. This is outside the main path, and needs wide stone or concrete steps.",
+   "materials": [
+    {
+     "item": "a wide flight of equal stone steps",
+     "qty": 1
+    },
+    {
+     "item": "a measuring tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "two wooden spoons",
+     "qty": 2,
+     "buy": "b-sticks"
+    },
+    {
+     "item": "a phone with a free tuner app, optional",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A child at the foot of a wide flight of stone steps at a temple tank, clapping.",
+     "caption": "1. Stand at the foot of the steps and clap once."
+    },
+    {
+     "art": "A tape measure along the flat part of one step with 25 centimetres marked.",
+     "caption": "2. Measure the depth of one step."
+    },
+    {
+     "art": "A sum on paper: 343 divided by twice 0.25.",
+     "caption": "3. Work out the pitch."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 8,
+     "do": "Find a wide flight of at least ten stone or concrete steps. A temple tank, a river ghat or a school may have one. Stand at the bottom facing the steps and clap once with two spoons. Listen for a short chirp. Try from a few places.",
+     "say": "A clap makes one sound. Do you hear one sound come back or many?",
+     "kid": "Stand at the foot of the steps and clap. Listen for a chirp.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did you hear one clap come back, or a chirp?",
+       "good": [
+        "A short chirp, because the echoes from each step arrive one after another."
+       ]
+      }
+     ],
+     "parent": "This works best on a quiet day on a wide flight of equal steps. If the steps are crowded or wet, skip it. Stay clear of the edge of any water. If there is no chirp, try another staircase or clap from a different spot."
+    },
+    {
+     "id": "a4s2",
+     "mins": 6,
+     "do": "Measure the depth of one step with a tape. Work out the pitch. Pitch in hertz is 343 divided by twice the depth in metres. A 25-centimetre step gives 343 divided by 0.5, which is roughly 690 hertz.",
+     "say": "Each echo comes a tiny moment later than the one before. How often do they arrive?",
+     "kid": "Measure one step. Work out 343 divided by twice the depth.",
+     "adult": false,
+     "parent": "A free tuner app on a phone can check the pitch of the chirp, though a short chirp is hard to read. Without an app, compare two staircases: the shallower steps should give a higher chirp."
+    },
+    {
+     "id": "a4s3",
+     "mins": 6,
+     "do": "If you can, try a second staircase with deeper or shallower steps and compare the two chirps. Which is higher and which was predicted to be?",
+     "say": "Do shallower steps make a higher or a lower chirp?",
+     "kid": "Compare two staircases. Which chirp is higher?",
+     "adult": false,
+     "think": "Could the people who built a staircase have meant to make a chirp, or did it happen by accident?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Clap at the steps, measure one step, and work out the pitch."
+    }
+   ],
+   "record": "Write the depth of one step, the pitch you worked out, and what you heard."
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "An echo map of your street: how far are the walls?",
+   "mins": 70,
+   "days": 4,
+   "context": "In this project you use the clap-echo beat in reverse. You know the speed of sound, so the time of 10 claps tells you how far a wall is. You check your answers against a phone map.",
+   "materials": [
+    {
+     "item": "two wooden spoons or dandiya sticks",
+     "qty": 2,
+     "buy": "b-sticks"
+    },
+    {
+     "item": "a phone with a stopwatch and a phone map",
+     "qty": 1
+    },
+    {
+     "item": "a measuring tape, or steps measured against a tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "paper, pencil and coloured pens",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A child with spoons facing a long wall at the end of a lane, with a helper timing.",
+     "caption": "1. Time 10 claps at a wall and work out how far it is."
+    },
+    {
+     "art": "A phone map with distances measured between two points.",
+     "caption": "2. Check each distance on a phone map."
+    },
+    {
+     "art": "A hand-drawn map of a street with five walls marked and distances written beside them.",
+     "caption": "3. Draw your echo map."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Day 1. Learn the quick rule. For a wall d metres away, 10 claps take about d divided by 17 seconds. So distance in metres is about 17 times the time of 10 claps. At 60 metres, 10 claps take about 3.5 seconds. Try it at the wall you used before, or at a wall you can measure.",
+     "say": "If you know the speed of sound, you can find a distance from a time.",
+     "kid": "Use the rule: distance is about 17 times the time of 10 claps.",
+     "adult": false,
+     "parent": "Check the rule on a wall you can measure with a tape or a phone map. Walls must be between 40 and 120 metres away so that 10 claps take between 2.3 and 7 seconds."
+    },
+    {
+     "id": "p1s2",
+     "mins": 20,
+     "do": "Day 2. Visit three walls on your street, school or compound. At each, time 10 claps three times, take the middle, and work out the distance. Write your guess before you measure.",
+     "say": "Guess the distance first. Then let the claps tell you.",
+     "kid": "At each wall, guess, time 10 claps, and work out the distance.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which wall was the hardest to judge by eye?",
+       "good": [
+        "One with little to compare it with, such as a plain wall across an open field."
+       ]
+      }
+     ],
+     "parent": "Go together and keep away from traffic. A grown-up stays near at any road."
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "Day 3. Visit two more walls, and measure each distance on a phone map or with steps. Write both the echo distance and the map distance.",
+     "say": "Do the claps and the map agree? How far apart are they?",
+     "kid": "Visit two more walls. Compare the echo distance and the map distance.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Are the two distances the same?",
+       "good": [
+        "Close but not exact, because the echo gives about 10 percent either way."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s4",
+     "mins": 15,
+     "do": "Day 4. Draw a simple map of your street with the five walls marked. Write the echo distance and the map distance beside each. Look for the wall where the two differ most.",
+     "say": "Where did the echo and the map disagree most? Why do you think so?",
+     "kid": "Draw your map. Mark the walls. Find the biggest difference.",
+     "adult": false,
+     "think": "Could a bat or a swiftlet do this sum in their head?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Learn the quick rule on a wall that you can measure."
+    },
+    {
+     "day": 2,
+     "mins": 20,
+     "what": "Visit three walls and work out their distances."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Visit two more walls and check each distance on a phone map."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Draw the echo map and look for the biggest difference."
+    }
+   ],
+   "record": "Keep a table: wall, guess, time for 10 claps, echo distance, map distance. Then draw the street map."
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "How wide is the compound? Find a distance without walking it",
+   "mins": 35,
+   "days": 1,
+   "context": "This is a design problem. You must find the distance across a field or compound without walking it, using sound. There is more than one good way.",
+   "materials": [
+    {
+     "item": "two wooden spoons or a steel plate and a spoon",
+     "qty": 1,
+     "buy": "b-plate"
+    },
+    {
+     "item": "a phone stand or a stack of books to hold the phone",
+     "qty": 1,
+     "buy": "b-stand"
+    },
+    {
+     "item": "a phone with a stopwatch, a camera and a map",
+     "qty": 1
+    },
+    {
+     "item": "a helper",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A long open ground with a child at one end and a wall at the other, and a phone map lying on the ground.",
+     "caption": "1. Pick a distance you cannot or do not want to walk."
+    },
+    {
+     "art": "A child timing claps with a stopwatch while the sound lines go to the wall and back.",
+     "caption": "2. Try the clap-echo method."
+    },
+    {
+     "art": "Two phones, one filming a helper far away hitting a steel plate.",
+     "caption": "3. Try another method and compare."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Choose a distance you can check later on a phone map, between 60 and 150 metres. Write it down in a sealed note, without looking at the map. First, guess the distance by eye.",
+     "say": "Your guess by eye is the first estimate. Write it down and fold it.",
+     "kid": "Pick a distance. Guess it by eye. Write the guess down.",
+     "adult": false,
+     "parent": "The distance should be one with a wall at one end or a helper at the far end."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Try the usual solution. Clap at the wall, time 10 claps, and work out the distance with 17 times the time. Do three tries and use the middle.",
+     "say": "Do the claps agree with your guess by eye?",
+     "kid": "Use the clap-echo beat. Work out the distance. Do three tries.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which was closer to the map, your eye or your ears?",
+       "good": [
+        "Often the claps, but it depends on the person and the ground."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try a second method. For example, a helper stands at the far end and hits a steel plate with a spoon, once every 5 seconds. A phone on a stand films the helper. Later you step through the video and count the frames between the hit you see and the sound you hear. At 30 frames each second, count the gap and divide by 30 to get seconds. Multiply by 343 metres each second to get metres.",
+     "say": "Light shows you the hit at once, and sound arrives late. The gap in the video is the delay.",
+     "kid": "Film a helper far away hitting a plate. Count the frames between the hit and the sound.",
+     "adult": false,
+     "parent": "Most phone video is 30 frames each second, and a delay for 100 metres is about 9 frames. The audio and picture are usually kept in step by the phone, so the gap you see is the real delay. Check the frame rate in the phone's video settings."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 7,
+     "do": "Open the phone map. Compare each answer with the map. Which method was closest, and by how much? Write the percent difference for each method.",
+     "say": "Which method was closest to the map? How can you tell?",
+     "kid": "Compare your answers with the phone map. Which was closest?",
+     "adult": false,
+     "think": "Is there any method you would trust more than the others, and why?"
+    }
+   ],
+   "problem": "Find the distance across a field, a compound or a long lane without walking it. Your answer must be within one-tenth of the distance on a phone map. There is more than one good answer.",
+   "constraints": [
+    "You may not walk or pace the distance until you have written your answer.",
+    "Use sound as the main tool, with no tape across the ground.",
+    "Do each method at least three times and write all the results.",
+    "Check your answers on a phone map only at the end."
+   ],
+   "general": [
+    "Clap at a wall and time 10 claps. Distance is about 17 times the time in seconds.",
+    "Time the gap between a far helper's visible hit and its sound over a long distance, using a count or a stopwatch.",
+    "Repeat each test three times and use the middle value."
+   ],
+   "creative": [
+    "Film a far helper hitting a plate and count the frames between the hit and the sound. At 30 frames each second, 9 frames is 0.3 seconds, which is about 100 metres.",
+    "Use two phones, one at each end, and a recording of a single clap. Slide the two recordings until the claps line up, and measure the shift.",
+    "Turn it around. Mark the distance on a phone map first, then find a place where the echo test gives that distance."
+   ],
+   "your_turn": "Design your own way to measure the distance, using only sound and a clock. What would you change to make your answer closer to the map? Is there any method that can never be wrong?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Late News: a memory game of walls and echo delays",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a pairs game. Each wall card pairs with the echo delay it should give, and you work out the sum to prove a match.",
+   "setup": [
+    {
+     "art": "Twenty cards laid face down in five rows of four on a table, with a pencil and a score sheet beside them.",
+     "caption": "1. Cut out the 20 cards and lay them face down in rows."
+    },
+    {
+     "art": "A player turning over a wall card and a delay card.",
+     "caption": "2. On your turn, turn over two cards. Look for a wall and its delay."
+    },
+    {
+     "art": "A player saying the sum aloud, with a tally mark on the score sheet.",
+     "caption": "3. If they match, say the sum aloud and keep the pair."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "10 wall cards",
+     "items": [
+      "You clap facing the wall of a school block 17 metres away.",
+      "You call towards a compound wall 34 metres away.",
+      "You clap facing a long temple wall 51 metres away.",
+      "You shout towards a hostel block 68 metres away.",
+      "You clap facing a stadium stand 85 metres away.",
+      "You call across a playground to a wall 119 metres away.",
+      "You shout at a hillside 170 metres away.",
+      "You call across a small lake to a far bank 255 metres away.",
+      "You shout across a river to a rock face 340 metres away.",
+      "You call across a valley to a ridge 510 metres away."
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "10 delay cards",
+     "items": [
+      "The echo comes back after about 0.1 seconds.",
+      "The echo comes back after about 0.2 seconds.",
+      "The echo comes back after about 0.3 seconds.",
+      "The echo comes back after about 0.4 seconds.",
+      "The echo comes back after about 0.5 seconds.",
+      "The echo comes back after about 0.7 seconds.",
+      "The echo comes back after about 1.0 seconds.",
+      "The echo comes back after about 1.5 seconds.",
+      "The echo comes back after about 2.0 seconds.",
+      "The echo comes back after about 3.0 seconds."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each player, with columns for pairs and for bonus marks",
+     "items": [
+      "Player name, pairs kept, bonus marks, total."
+     ]
+    }
+   ],
+   "rules": [
+    "Mix all 20 cards and lay them face down in five rows of four. There are 10 wall cards and 10 delay cards. Every wall card has exactly one delay card that matches it.",
+    "On your turn, turn over two cards so that everyone can see them.",
+    "A match is one wall card and one delay card that agree. The delay is 2 times the distance divided by 343 metres each second, to the nearest tenth of a second. If you match, say the sum aloud, keep the pair and take another turn.",
+    "If the two cards do not match, turn them face down again, and the next player takes a turn. Two wall cards or two delay cards never match.",
+    "Bonus: after a match, say what the delay would be if that wall were twice as far. A right answer earns one bonus mark. The pair is kept either way.",
+    "The game ends when all 10 pairs are taken. Each pair is one point and each bonus mark is one point. The most points wins, and tied players share the win.",
+    "Check a doubtful match with a sum, not with a quarrel. The delay for twice the distance is always twice as long."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 20 cards. Read one wall card and one delay card together. Then mix all 20 and lay them face down in five rows of four.",
+     "say": "A wall far away sends an echo back late. A near wall sends it back soon. Which delay would fit the nearest wall?",
+     "kid": "Cut out the cards. Mix them. Lay them face down in rows.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope for next time. Hand-written cards are fine."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the game. Turn over two cards on your turn. Keep a pair if the delay fits the wall. Say the sum aloud. Then try the bonus.",
+     "say": "Turn over a wall and a delay. Does 2 times the distance divided by 343 metres each second give that delay?",
+     "kid": "Turn over two cards. Keep the pair if they match.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A wall is 34 metres away. What is the delay?",
+       "good": [
+        "About 0.2 seconds, since 2 times 34 is 68, and 68 divided by 343 metres each second is about 0.2."
+       ]
+      }
+     ],
+     "parent": "Players can use the quick rule: 17 metres gives 0.1 seconds, and every 17 metres adds 0.1 seconds."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Add up the points. Look at the pairs you kept and say which wall was farthest and which delay was longest. Say what the pattern is.",
+     "say": "What happens to the delay when the wall is twice as far?",
+     "kid": "Add up the points. Find the farthest wall. Say what the pattern is.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happens to the delay when the wall is twice as far?",
+       "good": [
+        "It is twice as long."
+       ]
+      }
+     ],
+     "think": "If a mountain's echo took 6 seconds to come back, about how far away is the mountain?"
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Echoes, flashes and the speed of sound (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can use the gap between a flash and a bang and work out an echo delay. It also asks what sound needs to travel.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "At a cricket ground you see the bat meet the ball, then hear the crack. What explains the gap?",
+     "opts": [
+      "The ball makes the sound late",
+      "Sound travels much slower than light",
+      "Your ears are slower than your eyes",
+      "The crack takes time to build"
+     ],
+     "a": 1,
+     "why": "Both leave at the same moment. Light covers the ground almost at once and sound takes a fraction of a second. If you chose slow ears, move the watcher farther and the gap grows.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "A flash, and the bang comes 15 seconds later. About how many kilometres away is the storm?",
+     "a": "5",
+     "why": "Every 3 seconds is about 1 kilometre, and 15 ÷ 3 = 5.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "In air at about 20 degrees Celsius, sound covers about ____ metres in one second.",
+     "a": [
+      "343",
+      "340"
+     ],
+     "why": "Sound crosses about 343 metres each second at 20 degrees.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "An echo is a new sound that the wall makes.",
+     "a": false,
+     "why": "A wall makes no sound. It turns your own sound around, so you hear it again a little later.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A wall is 17 metres away. About when does the echo of a clap come back?",
+     "opts": [
+      "About a hundredth of a second later",
+      "About one second later",
+      "About two tenths of a second later",
+      "About a tenth of a second later"
+     ],
+     "a": 3,
+     "why": "The trip is 34 metres and 34 ÷ 343 is about 0.1 seconds. Two tenths would be a wall 34 metres away.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of the echo delay, shortest first.",
+     "a": [
+      "A bathroom wall 2 metres away",
+      "A classroom wall 8 metres away",
+      "A school block 60 metres away",
+      "A hillside 500 metres away"
+     ],
+     "why": "A nearer wall returns the sound sooner, because the trip there and back is shorter.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Why do we clap at a far wall many times and not just once when we measure the speed of sound?",
+     "lines": 3,
+     "a": "A good answer says that the sound crosses a short distance in a fraction of a second. A finger on a stopwatch is late by about a fifth of a second. Twenty claps make a long time, so the same finger error is small compared with it.",
+     "why": "The error of the finger stays the same size, while the total time grows. So the error becomes a small part of the time.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each idea by whether it makes the speed of sound test more accurate.",
+     "cats": [
+      "Helps",
+      "Does not help"
+     ],
+     "items": [
+      [
+       "a farther wall",
+       "Helps"
+      ],
+      [
+       "three tries and the middle one",
+       "Helps"
+      ],
+      [
+       "a louder clap",
+       "Does not help"
+      ],
+      [
+       "20 claps instead of one",
+       "Helps"
+      ],
+      [
+       "a new pair of shoes",
+       "Does not help"
+      ]
+     ],
+     "a": "as given",
+     "why": "A longer time and repeated tries shrink the error. Loudness does not change the speed, and shoes have nothing to do with it.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these changes the speed of sound in air?",
+     "opts": [
+      "The temperature of the air",
+      "How high the note is",
+      "How hard you clap",
+      "How loud the drum is"
+     ],
+     "a": 0,
+     "why": "Only the temperature changes the speed in air. Pitch and loudness do not.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A high whistle crosses a field faster than a low drum.",
+     "a": false,
+     "why": "In the same air, all notes go at the same speed. If they did not, music from far away would arrive as a smear.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "At the level of the air, what is a sound passing?",
+     "opts": [
+      "Air flying from the source to your ear",
+      "A tiny packet of noise",
+      "A push handed from particle to particle",
+      "A beam of light you hear"
+     ],
+     "a": 2,
+     "why": "Each particle moves a tiny way and bumps the next. The push travels, and the particles stay near their places.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw eight dots for air particles. Show a push going from the left end to the right, though no dot travels far.",
+     "a": "A row of dots with an arrow of the push passing from dot to dot. Each dot shows only a short back-and-forth movement, such as a small double arrow. The push arrow runs the length of the row.",
+     "why": "A sound is a push passed on. Each dot only moves a little and the push goes the whole way.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Is there sound in space?",
+     "views": [
+      {
+       "who": "A film poster that says 'In space, no one can hear you scream' (an imagined view)",
+       "says": "Space is empty, so there is no sound."
+      },
+      {
+       "who": "An astronomer who studies the Sun (an imagined view)",
+       "says": "The gas inside the Sun is thick and carries sound waves, so there is sound in space."
+      }
+     ],
+     "ask": "Which view would you choose? Is there a way both could be right?",
+     "a": "Answers vary. A strong answer says that the gaps between stars are almost empty, so sound cannot cross them. Inside thick gas, such as the Sun, sound does exist. The two views are about different places.",
+     "why": "Both views are right about different places. The first is about the empty gaps and the second is about thick gas in space.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each one to what it is.",
+     "pairs": [
+      [
+       "A radio signal from a spacecraft",
+       "A wave that crosses empty space"
+      ],
+      [
+       "A recording called the sounds of Saturn",
+       "Measurements turned into sound by people"
+      ],
+      [
+       "The ringing of the Sun",
+       "Sound waves in thick hot gas"
+      ],
+      [
+       "An echo",
+       "Your own sound turned back by a wall"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each one has a different source. Only the Sun's ringing and an echo are sound waves in matter, and a sonified recording is a human choice.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A film shows a spaceship exploding in empty space with a loud bang. What would you tell the film makers?",
+     "lines": 3,
+     "a": "A good answer says that sound needs particles to pass the push on. In empty space there are almost none, so the bang could not cross to a listener. It could be heard by someone inside a spacecraft with air. The film makers may add sound because the audience is not in space.",
+     "why": "The answer uses the idea that sound is a push handed on by particles.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Echo sums, temperature and space (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to work backwards from an echo and say what changes the speed of sound. It also asks where in space sound can go.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "You count 6 seconds from a flash to the bang, and 4 seconds on the next flash. What is the storm doing?",
+     "opts": [
+      "Moving away",
+      "Staying where it is",
+      "Getting weaker",
+      "Coming closer"
+     ],
+     "a": 3,
+     "why": "A smaller gap means a shorter distance. Each 3 seconds less is about 1 kilometre closer.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "A storm is 2.4 kilometres away. About how many seconds pass between the flash and the bang?",
+     "a": "7",
+     "why": "2,400 ÷ 343 is about 7 seconds. You can also use 3 seconds for each kilometre, which gives 7.2.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A hillside is 514 metres away. The echo of a shout comes back after about ____ seconds.",
+     "a": [
+      "3",
+      "3.0"
+     ],
+     "why": "The trip there and back is 1,028 metres. 1,028 ÷ 343 = 3.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A girl hears the echo of her clap 0.4 seconds later. How far is the wall?",
+     "opts": [
+      "About 70 metres",
+      "About 140 metres",
+      "About 35 metres",
+      "About 140 centimetres"
+     ],
+     "a": 0,
+     "why": "In 0.4 seconds the sound travels 0.4 × 343, which is about 137 metres, and that is the trip there and back. The wall is about 70 metres away.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of the clap-echo speed test in order.",
+     "a": [
+      "Measure the distance to the wall",
+      "Clap each time the echo returns",
+      "Time 20 claps",
+      "Divide the time by 20",
+      "Work out twice the distance divided by that time"
+     ],
+     "why": "You must know the distance first. Then you make the claps and time them, and then you do the sums.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Three tries of the clap-echo test give 330, 351 and 340 metres each second. Which would you report and why?",
+     "lines": 3,
+     "a": "A good answer reports the middle value, 340. The tries differ because a finger is not exactly on time. The middle value is less likely to be a fluke. Some answers also report the range of 330 to 351.",
+     "why": "The middle of several tries is steadier than any one. The spread tells how big the finger error is.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "If a steady wind blows from you to the wall, it greatly changes the time of a clap and its echo.",
+     "a": false,
+     "why": "The wind speeds the clap up on the way out and slows it on the way back. The two nearly cancel in the total time.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "At 35 degrees Celsius, about how fast does sound go in air?",
+     "opts": [
+      "About 343 metres each second",
+      "About 331 metres each second",
+      "About 352 metres each second",
+      "About 370 metres each second"
+     ],
+     "a": 2,
+     "why": "It is 331 at 0 degrees and rises about 0.6 for each degree. 331 + 0.6 × 35 is about 352 metres each second.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "When you hear a drum across a field, is the drum being struck now?",
+     "views": [
+      {
+       "who": "A listener (an imagined view)",
+       "says": "I hear it now, so it is happening now."
+      },
+      {
+       "who": "A physicist (an imagined view)",
+       "says": "The sound left the drum a moment ago, so you hear the past."
+      }
+     ],
+     "ask": "Which would you choose? What does 'now' mean for each?",
+     "a": "Answers vary. A strong answer says that the listener uses 'now' for the moment of hearing, and the physicist uses it for the moment of striking. Both are consistent. The gap grows with distance.",
+     "why": "Each view uses 'now' for a different moment. The sound's delay is what separates them.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Which does NOT change how fast sound goes through air: warmer air, colder air, a louder shout, a hotter day?",
+     "a": "A louder shout",
+     "why": "Temperature changes the speed. A louder shout is a bigger push, which goes at the same speed.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why does sound need particles close together?",
+     "opts": [
+      "Particles carry the sound to your ear",
+      "Each one must bump the next to pass the push on",
+      "Sound is made of the particles' colour",
+      "Close particles make the sound louder"
+     ],
+     "a": 1,
+     "why": "A push moves only when particles bump again and again. Where they are too far apart, the push is not handed on.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "A sugar-cube of space between stars holds 1 particle. A room holds far more. Why does a shout carry only in rooms?",
+     "lines": 3,
+     "a": "A good answer says that sound is a push handed on by bumping. In a room, the particles bump into each other billions of times each second. Between the stars a particle travels very far before it meets another, so no push can be handed on.",
+     "why": "The gap between particles decides whether a push can be passed on.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a wall, a person who claps, and the path of the sound. Mark the distance there and the distance back.",
+     "a": "A person at one side, a wall at the other, a line going to the wall and another back, each marked with the same distance. The whole trip is marked as twice that distance.",
+     "why": "The echo trip is the distance there plus the distance back.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each place to what is true of sound there.",
+     "pairs": [
+      [
+       "Inside the Sun",
+       "Thick gas carries sound waves"
+      ],
+      [
+       "Between two stars",
+       "Too few particles for sound to cross"
+      ],
+      [
+       "Inside a spacecraft",
+       "Sound works as it does in a room"
+      ],
+      [
+       "Between a ground station and a spacecraft",
+       "Radio waves cross, but sound does not"
+      ]
+     ],
+     "a": "as given",
+     "why": "Sound needs matter close enough to pass on a push. Radio waves do not need matter.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A 'sound of space' recording is a sound that crossed space and was recorded as it arrived.",
+     "a": false,
+     "why": "These recordings are measured data that people turned into sound. A different choice of pitch would give a different sound.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty sums and open questions about sound (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks you to find errors in sound sums and think about sonified recordings. It ends with a question that nobody can answer yet.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A sensor assumes sound goes 343 metres each second, but cold air makes it 337. What will the sensor show?",
+     "opts": [
+      "A distance about 2 percent too near",
+      "The right distance",
+      "A distance about 2 percent too far",
+      "A distance twice as far"
+     ],
+     "a": 2,
+     "why": "The sensor works out distance as 343 times the half-time. The sound is really slower, so the same time means a shorter distance. The sensor reads too far by 343 metres each second ÷ 337, about 2 percent.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "20 claps take 10.6 seconds at a wall 90 metres away. What speed of sound, in metres each second, is that?",
+     "a": "340",
+     "why": "2 × 90 ÷ (10.6 ÷ 20) = 180 ÷ 0.53, which is about 340 metres each second.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A hill is three times as far as another. How does the echo delay compare?",
+     "opts": [
+      "Three times as long",
+      "The same",
+      "Nine times as long",
+      "One third as long"
+     ],
+     "a": 0,
+     "why": "The delay is 2 × distance ÷ speed, so it grows in step with the distance. Three times the distance gives three times the delay.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "3 claps at a 60 metre wall take 1.2 seconds. What speed is that? Why is it less reliable than 20 claps?",
+     "lines": 3,
+     "a": "1.2 ÷ 3 = 0.4 seconds each, so 2 × 60 ÷ 0.4 = 300 metres each second. It is lower than 343 because the finger error of about 0.2 seconds is a big part of 1.2 seconds. With 20 claps, the same error is a small part of 7 seconds.",
+     "why": "The finger error stays about the same, so it matters more when the total time is short.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "At the same temperature, thinner air on a mountain top carries sound at the same speed.",
+     "a": true,
+     "why": "In air, the speed depends on the temperature, not on how thin the air is. It is usually slower up high only because the air is colder.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Sound is much faster in helium than in air at the same temperature. Why?",
+     "opts": [
+      "Helium is hotter than air",
+      "Helium is thicker than air",
+      "Helium pushes sound with a gas pump",
+      "Helium particles are lighter and move quicker"
+     ],
+     "a": 3,
+     "why": "Lighter particles at the same temperature move faster and hand the push on sooner.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of the time an echo takes to return, shortest first.",
+     "a": [
+      "A bathroom wall 2 metres away",
+      "A hall wall 20 metres away",
+      "A hillside 340 metres away",
+      "A valley wall 1.7 kilometres away"
+     ],
+     "why": "The delay grows with the distance: about 0.01 seconds, 0.12 seconds, 2 seconds and 10 seconds.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "A bottle holding air is taken into space and sealed. A bell rings inside it. Who hears it, and who does not?",
+     "lines": 3,
+     "a": "A person inside the bottle with the bell would hear it, because the air in the bottle carries the push to the ear. A person outside, with empty space between, would not hear it. The bottle's wall might carry a small vibration to a hand that touches it.",
+     "why": "Sound needs matter all the way from the bell to the ear. Touching the bottle gives matter all the way.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Do the 'sounds of space' recordings tell the truth?",
+     "views": [
+      {
+       "who": "A scientist who makes them (an imagined view)",
+       "says": "They are the measured data, so they are true to what was found, and they let us notice patterns by ear."
+      },
+      {
+       "who": "A teacher who dislikes the name (an imagined view)",
+       "says": "No ear in space could hear them. Calling them sounds of space makes children think sound crossed space."
+      }
+     ],
+     "ask": "Which would you choose? What would you call them?",
+     "a": "Answers vary. A strong answer sees that the data are real and the mapping to pitch is a choice. A different choice would sound different. The name can mislead if people forget the choice.",
+     "why": "Both have a point. The data are real, and the sound is made by a person's choice.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "One scientist turns brightness into pitch and another turns it into loudness. What is true?",
+     "opts": [
+      "Only one is real sound",
+      "Both are true to the data in different ways",
+      "The higher pitch is the right one",
+      "Both are wrong because nobody heard space"
+     ],
+     "a": 1,
+     "why": "Sonification is a choice by the maker. Each map keeps the pattern in the numbers, but in a different way.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "A storm is 4.5 kilometres away. The bang arrives about ____ seconds after the flash.",
+     "a": [
+      "13"
+     ],
+     "why": "4,500 ÷ 343 is about 13 seconds. You can also use 3 seconds for each kilometre, which gives 13.5.",
+     "outcome": 0
+    },
+    {
+     "t": "draw",
+     "p": "Draw a graph with distance to the wall across and echo delay up. Mark 17, 34, 68 and 170 metres.",
+     "a": "A straight line rising from the corner of the graph. It passes 0.1 seconds at 17 metres, 0.2 at 34 metres, 0.4 at 68 metres and 1.0 at 170 metres.",
+     "why": "Delay grows in step with distance, so the points lie on a straight line from the corner.",
+     "outcome": 1
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out: light, radio, X-rays, thunder?",
+     "a": "Thunder",
+     "why": "Light, radio and X-rays are waves that cross empty space. Thunder is a sound and needs matter.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Why does wind hardly change the clap-echo time?",
+     "opts": [
+      "Sound cannot be blown",
+      "Wind only moves the clapper",
+      "It helps the sound one way and slows it the other",
+      "Wind makes sound louder only"
+     ],
+     "a": 2,
+     "why": "A tailwind adds speed on the way out and a headwind removes the same on the way back, so the total is about the same.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Write one question about sound that nobody can answer yet. Say how someone might start to find out.",
+     "lines": 3,
+     "a": "Answers vary. A good answer asks about something truly open. One example is how thin a gas must be before sound stops. It names a measurement or experiment that could begin to answer it.",
+     "why": "Open questions have no single answer yet. A strong question says what would be measured.",
+     "outcome": 5
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "You see lightning, and the thunder comes 12 seconds later. About how far away is the storm?",
+   "opts": [
+    "About 12 kilometres",
+    "About 1 kilometre",
+    "About 4 kilometres",
+    "About 400 metres"
+   ],
+   "a": 2,
+   "why": "Every 3 seconds is about 1 kilometre, so 12 seconds is about 4 kilometres. If you chose 12 kilometres, you counted a kilometre for each second.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Why do you see lightning at once but hear the thunder later?",
+   "opts": [
+    "Light travels far faster than sound",
+    "The bang is made after the flash",
+    "Sound has farther to go than light",
+    "Thunder starts when lightning ends"
+   ],
+   "a": 0,
+   "why": "Both start together and cover the same distance. Light crosses it almost at once and sound takes seconds. If you chose a later bang, try timing both over a long distance.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A girl claps facing a wall 85 metres away. About when does she hear the echo?",
+   "opts": [
+    "About a quarter of a second later",
+    "About one second later",
+    "About two seconds later",
+    "About half a second later"
+   ],
+   "a": 3,
+   "why": "The sound goes there and back, 170 metres, and 170 divided by 343 metres each second is about 0.5 seconds. If you chose a quarter, you used the distance one way only.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A teacher claps in a classroom and hears no clear echo. What is the best reason?",
+   "opts": [
+    "Walls inside a room make no echo",
+    "Echoes come back so soon they blur with the clap",
+    "Sound cannot bounce off a wall indoors",
+    "The clap is too quiet to bounce"
+   ],
+   "a": 1,
+   "why": "A wall 4 metres away returns the clap in about 0.02 seconds. The ear cannot separate a sound from an echo that close. Walls do bounce sound inside rooms.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A friend times one clap and its echo over 10 metres with a phone stopwatch. Why is her speed poor?",
+   "opts": [
+    "Sound slows down in small rooms",
+    "Stopwatches cannot time sound",
+    "Ten metres is too far for an echo",
+    "Her finger's delay is far bigger than 0.06 seconds"
+   ],
+   "a": 3,
+   "why": "The trip takes about 0.06 seconds and a finger is late by about 0.2 seconds. A long track and many claps make the error small beside the time.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "In a test, 20 claps take 7 seconds at a wall 60 metres away. Which working gives the speed of sound?",
+   "opts": [
+    "2 × 60 ÷ (7 ÷ 20)",
+    "60 ÷ 7",
+    "60 × 20 ÷ 7",
+    "2 × 60 × 7 ÷ 20"
+   ],
+   "a": 0,
+   "why": "One clap and echo takes 7 ÷ 20 seconds and covers 2 × 60 metres. If you chose 60 ÷ 7, you forgot the trip back and the 20 claps.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "The same road is crossed by sound on a hot afternoon and on a cool morning. When is the speed greater?",
+   "opts": [
+    "On the cool morning",
+    "The same in both",
+    "On the hot afternoon",
+    "Only when the sound is louder"
+   ],
+   "a": 2,
+   "why": "In warmer air the particles move faster and hand on the push sooner. Speed rises by about 0.6 metres each second for each degree. The cool morning is slower.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A shout and a whisper start together and cross 100 metres. Which arrives first?",
+   "opts": [
+    "They arrive together",
+    "The shout, because it is stronger",
+    "The whisper, because it is lighter",
+    "The shout, by about a second"
+   ],
+   "a": 0,
+   "why": "In the same air, loudness does not change the speed. A stronger shout is only a bigger push, and a bigger push goes no faster.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why does warmer air carry sound faster?",
+   "opts": [
+    "Warm air has fewer particles to cross",
+    "Faster particles pass the push on sooner",
+    "Heat makes the sound louder",
+    "The Sun pushes the sound along"
+   ],
+   "a": 1,
+   "why": "Sound is a push handed from particle to particle. Warmer particles move faster and bump sooner, so the push moves on sooner.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A bell rings outside a spacecraft, in empty space. Why can nobody hear it?",
+   "opts": [
+    "Space is too cold for bells to ring",
+    "The dark soaks the sound up",
+    "Too few particles to pass the push on",
+    "The bell cannot shake without air"
+   ],
+   "a": 2,
+   "why": "The bell can shake, but there are too few particles to hand the push on. Inside the spacecraft, where there is air, a bell is heard.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Two astronauts on a spacewalk talk to each other. What carries their voices across the gap?",
+   "opts": [
+    "Radio waves, which need no air",
+    "Sound waves in the vacuum",
+    "Louder voices inside the helmets",
+    "Faint air between them"
+   ],
+   "a": 0,
+   "why": "A microphone turns the voice into a radio wave, which crosses space. A speaker turns it back to sound in the other helmet. Sound itself does not cross the gap.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A recording called the 'sound of a black hole' is played on a radio programme. What is it?",
+   "opts": [
+    "Sound that crossed space to a microphone",
+    "Measured data that people turned into sound",
+    "A recording made inside a black hole",
+    "A tune a computer made up"
+   ],
+   "a": 1,
+   "why": "People change numbers from telescopes into pitch or loudness. Another choice would give another sound. No sound crossed the gap between the stars.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these places in space can carry real sound waves?",
+   "opts": [
+    "The gap between the Earth and the Moon",
+    "The empty space between two stars",
+    "The space around a comet's tail",
+    "The thick hot gas inside the Sun"
+   ],
+   "a": 3,
+   "why": "Sound travels wherever gas is thick enough for particles to bump. The gaps listed are almost empty.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A call across a valley comes back after 4 seconds. About how wide is the valley?",
+   "opts": [
+    "About 1,400 metres",
+    "About 350 metres",
+    "About 700 metres",
+    "About 4 kilometres"
+   ],
+   "a": 2,
+   "why": "The sound goes across and back, so the trip is 4 × 343 = 1,372 metres, and the valley is half of that. If you chose 1,400, you forgot the trip back.",
+   "outcome": 1
+  }
+ ],
+ "spotted": [
+  {
+   "text": "When there is a storm in the monsoon, count the seconds between a flash and the thunder. Notice that the count gets shorter as the storm comes nearer. Every 3 seconds is about 1 kilometre.",
+   "art": "A child at a window counting on her fingers while lightning lights up rooftops and coconut palms."
+  },
+  {
+   "text": "Stand at one side of a big school ground, near a long wall, and clap once. Notice if a clap comes back, and how long you wait. A far wall gives a clear echo, and a near one only a ring.",
+   "art": "A girl clapping at one end of a school ground facing a long wall."
+  },
+  {
+   "text": "Watch a procession with drums moving down a street, from a long way off. Notice that the beat you hear is behind the hands you see. Notice that the gap grows if you stand farther back.",
+   "art": "A drum procession seen from far down the street with sound lines trailing behind."
+  },
+  {
+   "text": "Sing in a tiled bathroom and then in a bedroom with a bed and curtains. Notice which room makes your voice ring and which makes it flat. Notice what the soft things do.",
+   "art": "A child singing in a tiled bathroom and in a bedroom, with sound lines bouncing in one and fading in the other."
+  },
+  {
+   "text": "Listen to a car's reversing beeps as it nears a wall. Notice that the beeps come faster and faster as the gap shrinks. The car is timing an echo.",
+   "art": "A car backing up to a wall with beep marks getting closer together."
+  },
+  {
+   "text": "At a temple tank or a river ghat with wide stone steps, clap once at the bottom. Notice if you hear a short chirp or a flutter. Try it from different steps.",
+   "art": "A child clapping at the foot of a wide flight of stone steps."
+  },
+  {
+   "text": "On a hot afternoon and on a cool morning, tune a flute or a bansuri. Notice that the pitch changes as the instrument warms, because sound goes faster in warmer air.",
+   "art": "A girl holding a flute in warm hands next to a thermometer."
+  }
+ ],
+ "applications": [
+  "Weather offices and farmers use the count between a flash and the thunder to judge how near a storm is. Every 3 seconds is about 1 kilometre, and a shrinking count means the storm is coming.",
+  "A car's reversing sensor times an echo of ultrasound and halves the answer to find the distance behind. The beeps come faster as the gap shrinks.",
+  "Fishing boats along the Tamil Nadu and Kerala coasts use echo sounders. These send sound down and time the echo from the sea bed or a shoal of fish. The sound goes down and back, so the depth is half the distance.",
+  "Doctors use ultrasound to see a baby or an organ. A probe sends out short pulses and times the echoes from the different layers of the body.",
+  "Concert halls are built to control reverberation. Hard surfaces make a ring, and soft surfaces such as seats and curtains soak sound up, so designers mix them.",
+  "Astronomers watch the surface of the Sun rise and fall because of sound waves inside it. The ringing tells them how the Sun is built inside, as a doctor's ultrasound tells about a body.",
+  "Space missions talk by radio, which crosses empty space, and use sound only inside the spacecraft. The control room in Bengaluru, for example, sends signals to spacecraft by radio waves."
+ ],
+ "ask_kids": [
+  "You hear a distant train horn. How could you tell if it is coming nearer? What would you listen for and count?",
+  "Why does singing in the bathroom sound so rich? What would happen if you hung a quilt on the wall?",
+  "If you clap at a hill and the echo comes back after 4 seconds, how far is the hill, and how did you work it out?",
+  "A friend says sound is slower in the cold, because everything slows down in the cold. Is that right? How would you test it?",
+  "Why do astronauts talk by radio when they are outside their spacecraft? What would happen if they used only their voices?",
+  "A recording called 'the sound of a planet' is played. What questions would you ask about it before you trusted the name?",
+  "When you hear a sound from far away, are you hearing the present or the past? How would you explain it to a younger child?",
+  "What would be easier to hear in a big hall, a slow drum or a fast drum? Why?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the cricket fan at the far boundary always cheer late?",
+   "a": "She was waiting for the crack of the bat to arrive."
+  },
+  {
+   "j": "Why does everyone sing in a tiled bathroom?",
+   "a": "Every singer gets a free backing choir, made of echoes."
+  },
+  {
+   "j": "What did the astronaut say about the space band?",
+   "a": "'Great show, but I could not hear a note.'"
+  },
+  {
+   "j": "Why did Ilakkiya stop counting at nineteen and run indoors?",
+   "a": "Thunder was nearly there, and the flash was already old news."
+  },
+  {
+   "j": "What is the quietest way to travel from star to star?",
+   "a": "By light, and by radio. Sound would not even get out of the house."
+  },
+  {
+   "j": "Why did the drummer at the back of the hall play a little early?",
+   "a": "She wanted her beat to arrive on time, since sound was running late."
+  },
+  {
+   "j": "Why did the teacher ask the class to clap in the playground?",
+   "a": "She said they would get a better response from the far wall."
+  },
+  {
+   "j": "Why was the swiftlet never lost in the dark cave?",
+   "a": "She only had to listen for the walls to answer her clicks."
+  },
+  {
+   "j": "What does a hill never get tired of doing?",
+   "a": "Sending your shout back to you, a little late."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "In a clap-echo test, 20 claps take 8.8 seconds at a wall 75 metres away. Find the speed of sound.",
+   "answer": "About 341 metres each second.",
+   "explain": "One clap and echo takes 8.8 ÷ 20 = 0.44 seconds. The sound goes 2 × 75 = 150 metres in that time. 150 ÷ 0.44 = 340.9, about 341 metres each second.",
+   "math_unit": "math.time.duration.L5",
+   "how": "e1",
+   "context": "This problem uses the numbers from a clap-echo test to find the speed of sound.",
+   "why_maths": "The speed of sound comes from dividing a measured distance by a measured time, and you must remember the sound goes there and back."
+  },
+  {
+   "problem": "A finger on a stopwatch is late by about 0.2 seconds. What percent of the time is that error for one clap and echo of 0.35 seconds? What percent is it for 20 of them, which take 7.0 seconds?",
+   "answer": "About 57 percent for one clap and echo, and about 3 percent for 20.",
+   "explain": "0.2 ÷ 0.35 = 0.57. 0.2 ÷ 7.0 = 0.029, which is about 3 percent. The same error is much smaller beside the longer time.",
+   "math_unit": "math.time.duration.L5",
+   "how": "e1",
+   "context": "This problem shows why we time many claps and not one.",
+   "why_maths": "A fixed error matters less when the thing measured is bigger, and this is why scientists repeat and lengthen measurements."
+  },
+  {
+   "problem": "The steps of one staircase are 20 centimetres deep, and the steps of another are 30 centimetres deep. A chirp has a pitch of 343 ÷ (2 × depth in metres). Find the two pitches and say how they compare.",
+   "answer": "Near 858 hertz for 20 centimetres and near 572 hertz for 30 centimetres. The shallower steps give a pitch 1.5 times as high.",
+   "explain": "343 ÷ 0.4 = 857.5 and 343 ÷ 0.6 = 571.7. The ratio is 30 ÷ 20 = 1.5, so as the depth goes up 1.5 times, the pitch goes down by the same ratio.",
+   "math_unit": "math.time.duration.L5",
+   "how": "a4",
+   "context": "This problem uses the staircase chirp to show how two quantities change in opposite ways.",
+   "why_maths": "When one quantity is divided into another, doubling one halves the result, which is how pitch and step depth are linked."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.sound.L5",
+  "title": "Back and Forth, Again and Again",
+  "note": "Topic-level song"
+ },
+ "links": [
+  {
+   "title": "PhET Sound Waves simulation",
+   "url": "https://phet.colorado.edu/en/simulations/sound-waves",
+   "kind": "simulation",
+   "why": "A free online simulation. Make sound waves with a speaker and watch the air particles bunch up and spread out."
+  },
+  {
+   "title": "NASA Space Place",
+   "url": "https://spaceplace.nasa.gov/",
+   "kind": "website",
+   "why": "Free pages and games for children about space, with explainers on why space is silent."
+  },
+  {
+   "title": "Indian Institute of Astrophysics",
+   "url": "https://www.iiap.res.in/",
+   "kind": "website",
+   "why": "The institute that runs the Kodaikanal Solar Observatory. Its pages have pictures and news about the Sun."
+  },
+  {
+   "title": "Exploratorium Science Snacks",
+   "url": "https://www.exploratorium.edu/snacks",
+   "kind": "interactive",
+   "why": "For the parent: tested home experiments on sound from a science museum."
+  }
+ ],
+ "videos": [
+  {
+   "title": "Why there is no sound in space",
+   "channel": "Search NASA, TED-Ed or SciShow",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To hear the reason sound cannot cross the gaps between stars, and see where sound does exist in space.",
+   "check": "No id found yet. Verify the id before use. A parent should preview it."
+  },
+  {
+   "title": "The speed of sound measured with an echo",
+   "channel": "Search a school or museum channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To watch a clap-echo timing done by others and compare it with your own.",
+   "check": "No id found yet. Verify the id before use. A parent should preview it."
+  },
+  {
+   "title": "Sounds of the Sun and sonification",
+   "channel": "Search NASA or an Indian space agency",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how data from the Sun are turned into sound by people.",
+   "check": "No id found yet. Verify the id before use. A parent should preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-tape",
+   "item": "A measuring tape of 3 metres or more",
+   "kind": "tool",
+   "why": "For measuring the distance to a wall, the width of a compound and the depth of a step. A tailor's tape or a shop tape costs about ₹30 to ₹100.",
+   "url": "https://www.amazon.in/s?k=measuring+tape+3+metre",
+   "used_in": [
+    "e1",
+    "a4",
+    "p1"
+   ],
+   "plan": "Mark a string at every 10 centimetres against a school ruler, or use a phone map for long distances."
+  },
+  {
+   "id": "b-sticks",
+   "item": "A pair of dandiya sticks or two small wooden blocks",
+   "kind": "material",
+   "why": "For a sharp click that carries across the ground without being loud near the ears. About ₹50 to ₹150.",
+   "url": "https://www.amazon.in/s?k=dandiya+sticks",
+   "used_in": [
+    "e1",
+    "a4",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Use two wooden spoons held at arm's length."
+  },
+  {
+   "id": "b-torch",
+   "item": "A small battery torch",
+   "kind": "tool",
+   "why": "For the flash in the pretend storm. About ₹50 to ₹150.",
+   "url": "https://www.amazon.in/s?k=small+led+torch",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "A phone torch or a lamp that you switch on and off."
+  },
+  {
+   "id": "b-plate",
+   "item": "A steel plate or thali and a metal spoon",
+   "kind": "material",
+   "why": "For the bang in the pretend storm and the far helper in the distance challenge. Most homes have one.",
+   "url": "https://www.amazon.in/s?k=steel+plate",
+   "used_in": [
+    "a1",
+    "ch1"
+   ],
+   "plan": "Use a pot lid and a wooden spoon, struck softly and away from ears."
+  },
+  {
+   "id": "b-board",
+   "item": "A large flat board, such as a plywood sheet or a big tray",
+   "kind": "material",
+   "why": "For the click-and-tell activity. About ₹100 to ₹300.",
+   "url": "https://www.amazon.in/s?k=plywood+sheet+small",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "A big steel tray, a flat cardboard carton or a large book."
+  },
+  {
+   "id": "b-xylo",
+   "item": "A toy xylophone",
+   "kind": "toy",
+   "why": "An optional way to play the notes of a drawn line. About ₹150 to ₹400.",
+   "url": "https://www.amazon.in/s?k=toy+xylophone",
+   "used_in": [
+    "a3"
+   ],
+   "plan": "Sing the notes, or tap steel glasses filled to different heights with water."
+  },
+  {
+   "id": "b-stand",
+   "item": "A small phone stand or tripod",
+   "kind": "tool",
+   "why": "To hold a phone still when filming the far helper. About ₹150 to ₹400.",
+   "url": "https://www.amazon.in/s?k=phone+stand",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Lean the phone against a pile of books."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing for the game cards and worksheets",
+   "kind": "print",
+   "why": "For the 20 cards of Late News and the three worksheets. About ₹10 to ₹30 at a print shop.",
+   "url": "https://www.amazon.in/s?k=printing+paper+A4",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the cards by hand onto paper squares."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Which comes first at a firework, the flash or the bang? Why?",
+   "a": "The flash, because light travels far faster than sound."
+  },
+  {
+   "q": "About how many metres does sound cover in one second in air?",
+   "a": "About 343 metres."
+  },
+  {
+   "q": "Sound goes to a wall and back. So how far does it travel for a wall 50 metres away?",
+   "a": "100 metres, because it goes there and back."
+  },
+  {
+   "q": "What do we mean by the word 'echo'?",
+   "a": "Sound that bounces off something large and hard and comes back."
+  },
+  {
+   "q": "What do the particles of air do when a sound passes?",
+   "a": "Each one moves a tiny way and bumps the next, so a push passes on."
+  },
+  {
+   "q": "Does a high note go faster than a low note in the same air?",
+   "a": "No. All notes go at the same speed in the same air."
+  },
+  {
+   "q": "Why can astronauts not shout to each other across empty space?",
+   "a": "There are too few particles to pass the push on, so sound cannot cross."
+  },
+  {
+   "q": "What is a recording called 'the sound of a planet' made from?",
+   "a": "Measured data that people have turned into sound."
+  }
+ ],
+ "warm": {
+  "words": [
+   "SOUND",
+   "FLASH",
+   "CLAPS",
+   "SPACE",
+   "WALLS"
+  ],
+  "quiz": [
+   [
+    "Sound travels faster than light.",
+    false,
+    "Light is far faster. That is why you see a flash before you hear the bang."
+   ],
+   [
+    "An echo is your own sound turned back by something large and hard.",
+    true,
+    "The wall makes no sound of its own. It only sends yours back."
+   ],
+   [
+    "A wall 17 metres away gives an echo after about a tenth of a second.",
+    true,
+    "The trip there and back is 34 metres, and 34 ÷ 343 is about 0.1 seconds."
+   ],
+   [
+    "A louder shout travels faster than a whisper.",
+    false,
+    "Loudness does not change the speed in the same air."
+   ],
+   [
+    "Sound goes a little faster in warmer air.",
+    true,
+    "Hotter air moves the particles quicker, so the push goes on sooner."
+   ],
+   [
+    "Sound travels across empty space.",
+    false,
+    "There are too few particles to pass on the push."
+   ],
+   [
+    "Astronauts outside a spacecraft talk by radio.",
+    true,
+    "Radio waves cross empty space and sound does not."
+   ],
+   [
+    "Sound waves exist inside the Sun.",
+    true,
+    "The Sun is gas thick enough to pass on a push."
+   ],
+   [
+    "A 'sound of space' recording is a sound that crossed space.",
+    false,
+    "It is measured data that people turned into sound."
+   ],
+   [
+    "Three seconds between a flash and a bang means about one kilometre.",
+    true,
+    "343 × 3 is about 1,000 metres."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Flash",
+     "Bang",
+     "Echo",
+     "Wall"
+    ],
+    "Flash",
+    "The others are about sound. A flash is light."
+   ],
+   [
+    [
+     "Radio",
+     "Light",
+     "X-rays",
+     "Thunder"
+    ],
+    "Thunder",
+    "The others cross empty space. Thunder is sound and needs matter."
+   ],
+   [
+    [
+     "Bathroom",
+     "Quilt",
+     "Curtain",
+     "Cushion"
+    ],
+    "Bathroom",
+    "The others soak sound up. Tiles bounce it back."
+   ],
+   [
+    [
+     "Echo",
+     "Reverberation",
+     "Sonar",
+     "Rainbow"
+    ],
+    "Rainbow",
+    "The others are about sound turned back. A rainbow is light."
+   ],
+   [
+    [
+     "Particle",
+     "Push",
+     "Bump",
+     "Colour"
+    ],
+    "Colour",
+    "The others are about how sound is passed on."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "a1",
+   "story",
+   "big_questions",
+   "g1",
+   "cards"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "e2",
+   "g1",
+   "videos",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "a3",
+   "a4",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

@@ -94,7 +94,7 @@ In the 1970s CE and 1980s CE, the American biologist Stevan Arnold tested newbor
 In 1995 CE, Martin Giurfa and colleagues tested honeybees who had never visited a flower. These bees went more readily to violet and blue than to other colours. Soon the bees learned which colour paid in nectar, and followed that instead. Giorgio Vallortigara and colleagues in Italy tested chicks one or two days old, who had never seen a hen. They showed the chicks dots of light that moved like a walking hen, and the same dots in a jumble. The chicks went towards the walking-hen pattern. A body can be born with a lean towards useful things, and still be free to change.
 - e.g. A flower-naive honeybee goes more readily to violet and blue, then follows whichever colour pays.
 - e.g. A chick one or two days old, who never saw a hen, goes towards moving dots that look like a walking hen.
-- e.g. A newborn calf in a dairy shed goes towards a warm, low shape with a teat, though she has never fed.
+- e.g. An imagined example: a newborn calf in a dairy shed goes towards a warm, low shape with a teat, though she has never fed.
 ### Are monkeys born afraid of snakes, or ready to learn it fast? · *debated*
 **Definition:** Researchers agree that young monkeys learn fear of snakes fast, by watching others. They argue about whether this is because snakes are special, or because snakes are easy to notice.
 

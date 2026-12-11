@@ -3,7 +3,7 @@
  "title": "Finding food and staying alive: choosing where to feed, and the tricks of hunters, prey and mimics",
  "level": 5,
  "summary": {
-  "text": "A bee leaves a flower that still has nectar in it. Is she wasting food? In this lesson you play the Patch Test with bowls of rice and beans, and find out what happens when you empty every bowl, or leave early. Then you meet a harmless butterfly dressed in the colours of a bad-tasting one, a firefly who copies a signal to catch her meal, and a bird who leads hunters away from her nest. You will see that every trick works only because of who is watching, and that scientists still argue about how much of it animals choose.",
+  "text": "A bee leaves a flower that still has nectar in it, so is she wasting food? You play the Patch Test with bowls of rice and beans, and find out what happens when you empty every bowl or leave early. Then you meet a butterfly that copies a bad-tasting one, a firefly who copies a signal to hunt, and a bird who leads hunters away. You will see that every trick works only because of who is watching, and that scientists still argue about how much of it animals choose.",
   "art": "A bee leaving a flower with a few drops of nectar still showing, and a Common Mormon butterfly beside a Crimson Rose butterfly with almost the same wings."
  },
  "intro": {
@@ -18,14 +18,14 @@
   "I can explain how a hungry animal and a safe animal feed differently, and why.",
   "I can tell warning colours, a harmless copy and a shared warning apart, and explain why a copy fails if it becomes too common.",
   "I can describe three prey tricks and say which parts scientists still argue about.",
-  "I can explain why people who share a patch make rules to leave some behind."
+  "I can explain why communities that share a forest, a pond or a pasture make rules about taking."
  ],
  "explanations": [
   {
    "concept": "Foraging is a string of choices, and scientists ask what the best choice would be",
    "status": "defined",
    "definition": "Optimal foraging theory asks what feeding choice would bring the most food for the time and risk. 'Optimal' means best under a stated rule, such as 'most energy each minute'. It is a tool for making predictions, and not a claim that animals calculate.",
-   "description": "A forager has to choose where to feed, what to take and when to move on. Each choice costs time and energy, and sometimes safety. In 1966 CE, the American biologists Robert MacArthur and Eric Pianka, and Merritt Emlen, each wrote that natural selection should favour animals whose choices bring the most energy for the time spent. Animals whose choices were poor would have left fewer young. This was turned into models that make exact predictions, which can be tested with real animals. The next cards follow three of the main questions: what to eat, when to leave, and how to stay safe.",
+   "description": "A forager has to choose where to feed, what to take and when to move on. Each choice costs time and energy, and sometimes safety. In 1966 CE, the American biologists Robert MacArthur, Eric Pianka and Merritt Emlen each wrote about this. They said natural selection should favour animals whose choices bring the most energy for the time spent. Animals whose choices were poor would have left fewer young. This was turned into models that make exact predictions, which can be tested with real animals. The next cards follow three of the main questions: what to eat, when to leave, and how to stay safe.",
    "examples": [
     "A purple sunbird visits some flowers and skips others, and each visit costs her time and energy.",
     "A goat nibbles one bush for a while and then moves to the next.",
@@ -40,7 +40,7 @@
    "concept": "What to eat: a big meal that takes long to handle can pay less than a small one that is quick",
    "status": "defined",
    "definition": "The profit of a food item is the energy it gives divided by the time it takes to find, catch and eat it. A forager should take items with higher profit first, and take lower-profit items only when the best ones are scarce.",
-   "description": "Imagine a bird that can take a big grub that gives 10 units of energy but takes 2 seconds to handle, which is 5 units a second. Or a small grub that gives 2 units in half a second, which is 4 units a second. The big one is better, and she should skip the small one when big ones are common. In 1978 CE, Robert Elner and Roger Hughes watched shore crabs choose mussels. The crabs mostly took medium-sized mussels. Small ones gave too little, and the biggest took too long to crack. In 1977 CE, John Krebs and colleagues found that great tits took small items less often when big ones were plentiful.",
+   "description": "Imagine a bird that can take a big grub that gives 10 units of energy and takes 2 seconds to handle. That is 5 units a second. Or a small grub that gives 2 units in half a second, which is 4 units a second. The big one is better, and she should skip the small one when big ones are common. In 1978 CE, Robert Elner and Roger Hughes watched shore crabs choose mussels. The crabs mostly took medium-sized mussels. Small ones gave too little, and the biggest took too long to crack. In 1977 CE, John Krebs and colleagues found that great tits took small items less often when big ones were plentiful.",
    "examples": [
     "A shore crab picks medium-sized mussels, and leaves the smallest and the biggest.",
     "A great tit takes only big mealworm pieces when they are common, and small ones too when big ones are rare.",
@@ -62,8 +62,8 @@
   {
    "concept": "When to leave a patch: go when the last bit of food comes slower than the average",
    "status": "defined",
-   "definition": "A patch is a place where food is clumped, such as a flower head, a bush or a pool. The marginal value rule says to leave a patch when the rate of food coming in drops to the average rate for the whole area, including the time spent travelling.",
-   "description": "Suppose a bee takes 10 units of nectar from a flower head in the first minute, 6 more in the second, 3 more in the third and 1 more in the fourth. Travelling to the next flower head takes 2 minutes. Staying 1 minute gives 10 units in 3 minutes, which is 3.3 a minute. Staying 2 minutes gives 16 units in 4 minutes, which is 4 a minute. Staying 3 gives 19 in 5, which is 3.8. Staying 4 gives 20 in 6, which is 3.3. The best is 2 minutes. She leaves 4 units behind, and does better than if she stayed to the end. In 1976 CE, the American biologist Eric Charnov wrote this rule down. In 1977 CE, Richard Cowie found great tits stayed longer in a patch when the travel time was made longer.",
+   "definition": "A patch is a place where food is clumped, such as a flower head, a bush or a pool. The marginal value rule says when to leave a patch. Leave when the rate of food coming in drops to the average rate for the whole area, including the time spent travelling.",
+   "description": "Suppose, with made-up numbers, a bee takes 10 units of nectar from a flower head in the first minute. She takes 6 more in the second, 3 more in the third and 1 more in the fourth. Travelling to the next flower head takes 2 minutes. Staying 1 minute gives 10 units in 3 minutes, which is 3.3 a minute. Staying 2 minutes gives 16 units in 4 minutes, which is 4 a minute. Staying 3 gives 19 in 5, which is 3.8. Staying 4 gives 20 in 6, which is 3.3. The best is 2 minutes. She leaves 4 units behind, and does better than if she stayed to the end. In 1976 CE, Eric Charnov wrote this rule down. In 1977 CE, Richard Cowie found great tits stayed longer when the travel time was made longer.",
    "examples": [
     "A bee leaves a flower head after about two minutes in the example, with 4 units still there.",
     "Great tits in an aviary stayed longer at a patch when the walk to the next one was longer.",
@@ -86,7 +86,7 @@
    "concept": "Bees learn short routes between flowers: the travelling salesman problem",
    "status": "defined",
    "definition": "A bee who visits many flowers has to choose the order. The shortest route that visits every flower once is hard to find, and bumblebees learn good ones by trying.",
-   "description": "Imagine five flowers spread across a field. There are 120 ways to visit all five in order, and more than three million ways for ten. Mathematicians call finding the shortest route the travelling salesman problem. In 2010 CE, Mathieu Lihoreau, Lars Chittka and Nigel Raine let bumblebees visit five artificial flowers that gave sugar water. At first the bees visited the flowers in the order they found them. After more trips, they settled on routes that were shorter, though they never tried them all. A bee has a tiny brain, and she learns a good route by trying and remembering which trip was shorter.",
+   "description": "Imagine five flowers spread across a field. There are 120 ways to visit all five in order, and over three million ways for ten. Mathematicians call finding the shortest route the travelling salesman problem. In 2010 CE, Mathieu Lihoreau, Lars Chittka and Nigel Raine let bumblebees visit five artificial flowers that gave sugar water. At first the bees visited the flowers in the order they found them. After more trips, they settled on routes that were shorter, though they never tried them all. A bee has a tiny brain, and she learns a good route by trying and remembering which trip was shorter.",
    "examples": [
     "A bumblebee visiting five artificial flowers settled on a short route after many trips.",
     "There are 120 orders for five flowers, and over three million for ten.",
@@ -124,7 +124,7 @@
    "concept": "Do animals really calculate the best choice? Scientists argue",
    "status": "debated",
    "definition": "Optimal foraging models predict what choice would be best. Scientists argue about how often real animals match the prediction, and what it would mean if they do.",
-   "description": "A bee does not do sums. She follows rules in her body that have been shaped over many generations. Models are tools for guessing what those rules may be. Sometimes the predictions fit well, as with the great tits and the crabs. Sometimes they fail, because the animal needs a balanced diet, has to avoid poison, or has other needs. In 1987 CE, Graham Pierce and John Ollason wrote a famous paper called 'Eight reasons why optimal foraging theory is a complete waste of time'. Other scientists answered that a model that is sometimes wrong is still useful, because the failures show what else matters.",
+   "description": "A bee does not do sums. She follows rules in her body that have been shaped over many generations. Models are tools for guessing what those rules may be. Sometimes the predictions fit well, as with the great tits and the crabs. Sometimes they fail, because the animal needs a balanced diet, has to avoid poison, or has other needs. In 1987 CE, Graham Pierce and John Ollason wrote a famous paper called 'Eight reasons why optimal foraging theory is a complete waste of time'. Other scientists answered that a model that is sometimes wrong is still useful, because the failures show what else matters. Science has no final definition of life or of choosing, and nobody can say what a choice feels like to a bee.",
    "examples": [
     "A model predicts that a crab takes medium mussels, and real crabs mostly do.",
     "A model of the best diet may fail for a grazing animal that needs salt, which is not in the plan.",
@@ -144,10 +144,10 @@
    "context": "This card says honestly that models of the best choice are tools, and that scientists argue about how far to trust them."
   },
   {
-   "concept": "A slime mould with no brain finds short paths between food",
+   "concept": "A slime mould, a single huge cell, finds short paths between food",
    "status": "debated",
    "definition": "A slime mould such as Physarum is one huge cell that spreads as a network of tubes. In tests, the network ends up joining food by short routes.",
-   "description": "In 2000 CE, Toshiyuki Nakagaki and colleagues in Japan put a slime mould in a maze, with two oat flakes at the two ends. The slime mould first filled the whole maze with tubes. Then the tubes in dead ends shrank and the tubes along the shortest path to the food grew thicker. In 2010 CE, Atsushi Tero and colleagues placed oat flakes in the pattern of cities around Tokyo. The network that grew looked much like the real railway network. A slime mould has no brain and no nerves, and she senses food and changes shape in response. Scientists argue about whether to call this choosing, or only chemistry.",
+   "description": "In 2000 CE, Toshiyuki Nakagaki and colleagues in Japan put a slime mould in a maze, with two oat flakes at the two ends. The slime mould first filled the whole maze with tubes. Then the tubes in dead ends shrank and the tubes along the shortest path to the food grew thicker. In 2010 CE, Atsushi Tero and colleagues placed oat flakes in the pattern of cities around Tokyo. The network that grew looked much like the real railway network. A slime mould is a single cell. She has neither brain nor nerves, but she senses food and changes shape in response. Scientists argue about whether to call this choosing, or only chemistry.",
    "examples": [
     "A slime mould filled a maze with tubes, then kept only the short path between two food sources.",
     "Slime moulds spread around oat flakes placed like the cities around Tokyo and made a network like the railway.",
@@ -156,7 +156,7 @@
    "perspectives": [
     {
      "who": "Toshiyuki Nakagaki and Atsushi Tero and their colleagues",
-     "explanation": "The slime mould solves a problem about the best routes with no brain, so problem-solving does not need a nervous system."
+     "explanation": "The slime mould solves a problem about the best routes, though she has neither brain nor nerves, so problem-solving does not need a nervous system."
     },
     {
      "who": "Scientists who prefer to avoid words like 'solve' and 'choose'",
@@ -170,7 +170,7 @@
    "concept": "People forage too, and women's foraging has been underrated",
    "status": "debated",
    "definition": "The ideas about choosing food have been used to study people who live by hunting and gathering. Kristen Hawkes found that Hadza women's gathering in Tanzania mattered more than was thought.",
-   "description": "The Hadza are people in Tanzania who still live partly by gathering and hunting. Kristen Hawkes and colleagues spent years watching how they choose food. The women dig tubers and gather berries, and they bring home steady amounts every day. Men hunt big animals, and bring home meat on some days and nothing on most. The study found that the women's gathering fed children and older relatives more reliably. In 1998 CE, Hawkes and colleagues put forward the grandmother idea: older women's foraging helped their grandchildren survive, which may be part of why women live long after their own children are grown. Other scientists argue about how much it explains.",
+   "description": "The Hadza are people in Tanzania who still live partly by gathering and hunting. Kristen Hawkes and colleagues spent years watching how they choose food. The women dig tubers and gather berries, and they bring home steady amounts every day. Men hunt big animals, and bring home meat on some days and nothing on most. The study found that the women's gathering fed children and older relatives more reliably. In 1998 CE, Hawkes and colleagues put forward the grandmother idea. Older women's foraging helped their grandchildren survive. This may be part of why women live long after their own children are grown. Other scientists argue about how much it explains.",
    "examples": [
     "Hadza women dig tubers and gather berries, giving a steady supply.",
     "Hadza men's hunts bring large amounts of meat now and then.",
@@ -209,14 +209,14 @@
      "explanation": "A warning colour must be easy for the hunter's eyes to see, and eyes differ. A bird may see ultraviolet patterns that we cannot, so what looks bright to us is not always what the bird reads."
     }
    ],
-   "art": "A blue jay looking away from a black-and-red butterfly on a branch, with a small bitter plant beside it.",
+   "art": "A blue jay looking away from a black-and-red butterfly on a branch, with a small bitter plant beside the butterfly.",
    "context": "This card shows why some animals are bright on purpose, and how a hunter learns what colour to avoid."
   },
   {
    "concept": "A harmless copy: the Common Mormon dresses as a bad-tasting Rose",
    "status": "defined",
    "definition": "Batesian mimicry is when a harmless species looks like a bad-tasting one, and so gets left alone by hunters who have learned the warning.",
-   "description": "In 1862 CE, the English naturalist Henry Walter Bates, after eleven years in the Amazon, wrote that some harmless butterflies looked like bad-tasting ones from other families. He said natural selection explained it, because copies that looked more like the real ones were eaten less. In India, the Common Mormon butterfly is a case. A female Mormon comes in three forms. One looks like the male. Two others look like the toxic Rose butterflies. Wallace noticed in 1865 CE that in some such butterflies only the females mimic. In 2014 CE, Krushnamegh Kunte and colleagues at the National Centre for Biological Sciences in Bengaluru showed that one gene, called doublesex, switches the female's wing pattern.",
+   "description": "In 1862 CE, the English naturalist Henry Walter Bates wrote about eleven years in the Amazon. He said some harmless butterflies looked like bad-tasting ones from other families. He said natural selection explained it, because copies that looked more like the real ones were eaten less. In India, the Common Mormon butterfly is a case. A female Mormon comes in three forms. One looks like the male. Two others look like the toxic Rose butterflies. Wallace noticed in 1865 CE that in some such butterflies only the females mimic. In 2014 CE, Krushnamegh Kunte and colleagues at the National Centre for Biological Sciences in Bengaluru showed that one gene switches the female's wing pattern. The gene is called doublesex.",
    "examples": [
     "A female Common Mormon in one form looks like the male, and in two other forms looks like toxic Rose butterflies.",
     "Hoverflies are harmless flies marked like wasps.",
@@ -225,7 +225,7 @@
    "perspectives": [
     {
      "who": "Henry Walter Bates, in 1862 CE",
-     "explanation": "Mimicry is natural selection in action. A copy that looks more like the toxic one is less often eaten, so over generations it looks more and more like it."
+     "explanation": "Mimicry is natural selection in action. A copy that looks more like the toxic one is less often eaten, so over generations it comes to look very like the toxic one."
     },
     {
      "who": "Krushnamegh Kunte and colleagues, in 2014 CE",
@@ -239,7 +239,7 @@
    "concept": "A false signal works only while true signals are common",
    "status": "defined",
    "definition": "A copy is safe only because hunters have learned the real warning. If copies become more common than the real thing, the hunters learn that the look often means a tasty meal, and the copy stops being safe.",
-   "description": "Imagine a hunting bird who tries 10 butterflies with the warning pattern. Suppose 9 are toxic and 1 is a harmless copy. The bird gets sick 9 times in 10, and learns to avoid the pattern. The copy lives. Now suppose 1 is toxic and 9 are harmless copies. The bird gets a good meal 9 times in 10, and learns that the pattern means food. The copy is eaten. So a copy needs the real thing to be common. In 1862 CE, Bates argued this, and later tests have supported it. In the lesson on how animals send messages, a drongo's false alarm calls work in the same way: they work only because most alarm calls are true.",
+   "description": "Imagine a hunting bird who tries 10 butterflies with the warning pattern. Suppose 9 are toxic and 1 is a harmless copy. The bird gets sick 9 times in 10, and learns to avoid the pattern. The copy lives. Now suppose 1 is toxic and 9 are harmless copies. The bird gets a good meal 9 times in 10, and learns that the pattern means food. The copy is eaten. So a copy needs the real thing to be common. In 1862 CE, Bates argued this, and later tests have supported it. A drongo's false alarm calls work in the same way. They work only because most alarm calls are true.",
    "examples": [
     "With 9 toxic and 1 copy, a bird learns to avoid the pattern.",
     "With 1 toxic and 9 copies, a bird learns that the pattern means food.",
@@ -253,7 +253,7 @@
   {
    "concept": "Two bad-tasting species can share one warning, and share the cost of teaching it",
    "status": "defined",
-   "definition": "Müllerian mimicry is when two or more bad-tasting species look alike, so a hunter needs to learn only one pattern, and each species loses fewer individuals while she learns.",
+   "definition": "Müllerian mimicry is when two or more bad-tasting species look alike. A hunter needs to learn only one pattern, and each species loses fewer individuals while she learns.",
    "description": "In 1879 CE, the German-born naturalist Fritz Müller, who lived in Brazil, saw that several toxic butterflies looked alike. He did a sum. Suppose a young bird must eat 10 butterflies before she learns to avoid a pattern. If two toxic species look different, each loses 10. If they look the same, the bird learns after 10 in all, and each species loses about 5. So looking alike saves both. Several tiger and crow butterflies of India are thought to share a warning in this way, though the evidence for each pair varies. Some biologists argue that Batesian and Müllerian mimicry are not two boxes, but ends of a line, depending on how bad each species tastes.",
    "examples": [
     "Two toxic species with different patterns each lose 10 butterflies to teach one bird.",
@@ -300,7 +300,7 @@
    "concept": "Prey tricks: sudden eyespots, tails that drop and high leaps",
    "status": "debated",
    "definition": "Prey have many ways to fool or warn a hunter in the moment of danger. Scientists agree that these work, and argue about exactly why.",
-   "description": "A peacock butterfly opens her wings and shows large eyespots. In 2005 CE, Adrian Vallin and colleagues in Sweden found that blue tits were scared off by the eyespots more often than by wings with no spots. A house gecko, common in Indian homes, can drop her tail when grabbed. The tail twitches for some time and holds the hunter's attention while she escapes. A Thomson's gazelle in Africa leaps high with all four feet when she sees a cheetah, a movement called stotting. In 1986 CE, Tim Caro reviewed ideas about why. One is that it tells the hunter she is fit and not worth chasing. Blackbuck in India, in grasslands like Velavadar and Ranebennur, also leap high when alarmed.",
+   "description": "A peacock butterfly opens her wings and shows large eyespots. In 2005 CE, Adrian Vallin and colleagues in Sweden tested blue tits. The birds were scared off by the eyespots more often than by wings with no spots. A house gecko, common in Indian homes, can drop her tail when grabbed. The tail twitches for some time and holds the hunter's attention while she escapes. A Thomson's gazelle in Africa leaps high with all four feet when she sees a cheetah, a movement called stotting. In 1986 CE, Tim Caro reviewed ideas about why. One is that it tells the hunter she is fit and not worth chasing. Blackbuck in India, in grasslands like Velavadar and Ranebennur, also leap high when alarmed.",
    "examples": [
     "A peacock butterfly flashes eyespots, and blue tits fly away more often.",
     "A house gecko drops her tail, and the tail twitches while she runs.",
@@ -320,7 +320,7 @@
    "context": "This card gives three tricks that prey use at the moment of danger, and says that the reasons are still argued."
   },
   {
-   "concept": "A parent bird leads hunters away from her nest, and scientists argue about how much she plans it",
+   "concept": "A parent bird leads hunters away from her nest, and scientists argue about how much she plans this",
    "status": "debated",
    "definition": "A distraction display is when a parent bird acts as if she is hurt, to draw a hunter away from her eggs or chicks.",
    "description": "Some ground-nesting birds, such as plovers and lapwings, run from the nest with a drooping wing, calling as if hurt. A hunter follows her, and she leads it away, then flies off. Red-wattled lapwings of India nest on the ground, and have been reported to do something like this when a hunter comes near. In the 1980s CE and 1990s CE, Carolyn Ristau watched piping plovers do this. She found that the bird seemed to watch where the intruder was looking, and showed the display more strongly when the intruder looked towards the nest. This suggested that the birds respond to what the hunter does. How much the bird understands is argued. If you find a nest, stay away and do not follow the parent.",
@@ -401,7 +401,7 @@
    "perspectives": [
     {
      "who": "Garrett Hardin, in 1968 CE",
-     "explanation": "Each user gains by taking more, and the cost is shared by all, so a shared patch is used up unless it is owned or controlled from outside."
+     "explanation": "Each user gains by taking more, and the cost is shared by all. So a shared patch is used up unless it is owned or controlled from outside."
     },
     {
      "who": "Elinor Ostrom, from 1990 CE",
@@ -423,7 +423,7 @@
   },
   {
    "text": "Hummingbirds can remember which flowers they have emptied, and avoid them until the nectar has refilled.",
-   "evidence": "In the 1990s CE, Susan Healy and Andy Hurly tested rufous hummingbirds at artificial flowers that refilled after a set time. The birds visited flowers that had refilled and avoided those that had not."
+   "evidence": "In the 1990s CE, Susan Healy and Andy Hurly studied rufous hummingbirds. They used artificial flowers that refilled after a set time. The birds visited flowers that had refilled and avoided those that had not."
   },
   {
    "text": "Some butterflies store poisons from the plants their caterpillars eat, and pass them on to their eggs.",
@@ -458,7 +458,7 @@
  ],
  "big_questions": [
   {
-   "q": "A bee leaves a flower that still has nectar in it. Is she wasting food, or is leaving a part of eating?",
+   "q": "Is a bee who leaves a flower with nectar still in it wasting food, or is leaving a part of eating?",
    "kind": "deep",
    "hint": "Think about what else she could be doing with the minute she would spend on the last drop."
   },
@@ -483,7 +483,7 @@
    "hint": "Compare asking what the lapwing feels with asking what the lapwing does."
   },
   {
-   "q": "A slime mould has no brain, and still joins food by short paths. Is she choosing?",
+   "q": "A slime mould is a single cell, and still joins food by short paths. Is she choosing?",
    "kind": "deep",
    "hint": "Decide what you would need to see before you would call something a choice."
   },
@@ -526,10 +526,10 @@
    "'She is a body with a pattern,' said Dr. Fathima. 'And here is the strange part. If there were more Mormons than Roses, the birds would learn that the pattern means a good meal, and the trick would stop. A false sign only works while the true ones are common.'",
    "'So she needs the real Roses,' said Pavithra.",
    "Anwar frowned. 'If the Rose tastes bad, is the Rose a liar too?' 'No,' said Dr. Fathima. 'The Rose is only what she is. Her colours are true. A true warning and a false one can look the same, and that is the whole trouble. A bird has to learn which to trust, and she learns by meeting many of each.'",
-   "'She does.'",
+   "'She does,' said Dr. Fathima.",
    "A bulbul landed on a branch near the lantana. The club held its breath. The butterfly opened and closed her wings. The bulbul looked, hopped once, and flew away. Nobody knew why. Dr. Fathima wrote it down anyway.",
    "'And the bee?' asked Pavithra. 'Does she know she leaves nectar behind?' Dr. Fathima shrugged. 'Flowers fill again over the next hours, so a bee who leaves some behind finds more when she comes back. Whether she knows it, no one can say.'",
-   "Later, Pavithra drew a picture in her notebook. On one side was a bee leaving a flower with a drop of nectar left. On the other was a Mormon beside a Rose. Underneath she wrote: Nothing feeds alone. The flower needs the bee, the Mormon needs the Rose and the bird needs both to teach it what is safe."
+   "Later, Pavithra drew a picture in her notebook. On one side was a bee leaving a flower with a drop of nectar left. On the other was a Mormon beside a Rose. Underneath she wrote: Nothing feeds alone. The flower needs the bee, the Mormon needs the Rose and the bird needs both to learn what is safe."
   ],
   "epiphany": "The bee leaves part of the flower, and the flower can fill again. The copy is safe only because the real thing is common. Each one's way of living depends on what the others are doing, so a trick is never only a trick. It is a part of a larger pattern that fits together.",
   "ask": [
@@ -561,7 +561,7 @@
    "what_is_life": "A bee leaves nectar and the flower fills again. A butterfly wears another's colours and the bird remembers both. Life is a net of leaving and taking, in which no being feeds alone.",
    "what_is_this_world": "The world is one patch used by many. Every tool an animal has, from a warning colour to a false signal, depends on what the others around her are doing."
   },
-  "thread": "A forager leaves a patch with something in it. A mimic lives because the real thing is common. A bird learns a warning and teaches it to her young. Each being's way of living is held up by what others do. Taking all is rarely the best way to eat, and leaving some is part of the pattern that keeps a patch alive. The things of the world are joined in such a way that no one can be fully described without the others. Consciousness is the ground from which the eater and the eaten both arise, and a food web is that ground feeding itself. Many scientists would say this last step goes beyond the evidence, and their view is below.",
+  "thread": "A forager leaves a patch with something in it. A mimic lives because the real thing is common. A bird learns a warning and passes the warning on to her young. Each being's way of living is held up by what others do. Taking all is rarely the best way to eat, and leaving some is part of the pattern that keeps a patch alive. The things of the world are joined in such a way that no one can be fully described without the others. Consciousness is the ground from which the eater and the eaten both arise, and a food web is that ground feeding itself. Many scientists would say this last step goes beyond the evidence, and their view is below.",
   "teachings": [
    {
     "source": "Isha Upanishad, verse 1",
@@ -585,13 +585,13 @@
     "status": "settled"
    },
    {
-    "text": "Whether animals follow the best rule because of selection alone, or by learning and rules of thumb as well, is still argued, and what any animal feels while she chooses is not known.",
+    "text": "Scientists still argue whether animals follow the best rule because of selection alone, or by learning and rules of thumb as well. What any animal feels while she chooses is not known.",
     "status": "open"
    }
   ],
   "other_view": {
    "who": "Garrett Hardin, who wrote 'The Tragedy of the Commons' in 1968 CE",
-   "view": "In a shared patch, each user does best by taking as much as she can, because the cost of overuse is spread over everyone. Leaving some behind helps others and can cost the one who leaves, unless a rule or an owner makes everyone do it."
+   "view": "In a shared patch, each user does best by taking as much as she can, because the cost of overuse is spread over everyone. If one leaves some behind, others gain and she loses, unless a rule or an owner makes everyone do it."
   },
   "practice": {
    "title": "A Fresh Patch for Your Eyes",
@@ -686,7 +686,13 @@
    "Norman, Finn and Tregenza 2001 on the mimic octopus and the doubts.",
    "Hardin 1968; Ostrom 1990 and her Nobel Prize in 2009; sacred groves in Kodagu (devarakadu) and Kerala (kavu); Madhav Gadgil's work.",
    "Kacelnik 1984 on starling loads; Healy and Hurly on rufous hummingbirds; Miriam Rothschild's work on butterfly chemical defences.",
-   "Isha Upanishad 1; the exact verse about food in the Bhrigu section of the Taittiriya Upanishad; Tattvartha Sutra chapter 5 and its wording."
+   "Isha Upanishad 1; the exact verse about food in the Bhrigu section of the Taittiriya Upanishad; Tattvartha Sutra chapter 5 and its wording.",
+   "Added with the routine parts, computed by a simple model written for the lesson (not from a study): the Patch Test with ten beans in each of six bowls and a 10 second walk should give about 27 beans for Rule A, 36 for Rule B and 34 for Rule C in 3 minutes, with a spread of 4 to 5 beans. Rule B beats Rule A in about 9 of 10 paired runs, and Rule C beats A in about 8 of 10. These are guesses to check with real families.",
+   "Added: in the same model, the best time to stay in a bowl lengthens only a little as the walk grows, from about 18 seconds with a 10 second walk to about 28 seconds with a 30 second walk. In one run this shift is smaller than the luck of the picker, so the longer-walk test may show nothing clear. The lesson says this plainly.",
+   "Added: the slice counts in the first bowl of Rule A should usually fall bean by bean, from about 4 in the first 10 seconds to about 2 in the next, then fewer. Check with real bowls of rice.",
+   "Added: the Shared Bowl numbers (20 beans, doubling up to 20, rule of 5, 3 or 2 each) were checked by program. With everyone taking 6, two players run the bowl dry in round 3 and four players in round 1. With the rule the bowl returns to 20 every round.",
+   "Added: the Be the Bird chances were checked by program: about 0.1 copies are eaten from a bag of nine bad and one copy, and about 4.5 from a bag of one bad and nine copies, if the bird stops at the first bad bean.",
+   "Added: the sixteen Leave or Stay cards use made-up numbers, with the best stay and rates checked by program. Raw rajma beans can make people ill, so the safety line says do not eat them. Check that your family's dry beans are labelled for cooking."
   ],
   "flashcard_words": [
    "forage",
@@ -706,6 +712,2144 @@
    "nectar",
    "predator",
    "prey"
+  ]
+ },
+ "cards_mins": 15,
+ "terms": [
+  {
+   "term": "Forage",
+   "meaning": "To look for food and gather or catch it.",
+   "example": "A bee forages for nectar and a crow forages in a market.",
+   "art": "A bee flying from flower to flower."
+  },
+  {
+   "term": "Forager",
+   "meaning": "A being who is looking for food.",
+   "example": "A goat nibbling bushes is a forager.",
+   "art": "A goat nibbling a bush."
+  },
+  {
+   "term": "Patch",
+   "meaning": "A place where food is clumped together, such as a flower head, a bush or a pool.",
+   "example": "A flower head is a patch for a bee.",
+   "art": "A flower head with a bee on the flower."
+  },
+  {
+   "term": "Optimal",
+   "meaning": "Best under a stated rule, such as 'most food each minute'. It does not mean best in every way.",
+   "example": "The best time to leave a flower is optimal for getting the most nectar each minute.",
+   "art": "A clock beside a flower with a tick mark."
+  },
+  {
+   "term": "Natural selection",
+   "meaning": "The way that beings whose ways of living work well leave more young, so those ways become common over many generations.",
+   "example": "Birds who happened to leave a patch at a good moment raised more young.",
+   "art": "A line of birds over several generations with some more common."
+  },
+  {
+   "term": "Energy",
+   "meaning": "What a body needs to move, grow and stay warm. Food gives a body energy. Science has no single final definition of energy beyond what it does.",
+   "example": "A sunbird gets energy from nectar.",
+   "art": "A sunbird drinking from a flower."
+  },
+  {
+   "term": "Profit",
+   "meaning": "How much food a choice brings, divided by the time it takes.",
+   "example": "A big grub that takes a long time to eat may give less profit than a small, quick one.",
+   "art": "Two grubs on a leaf, a big one with a clock and a small one with a short clock."
+  },
+  {
+   "term": "Rate",
+   "meaning": "How much of something comes in each minute or hour, such as food a minute.",
+   "example": "A bee who gets 12 units in 3 minutes has a rate of 4 units a minute.",
+   "art": "A bucket filling with a timer."
+  },
+  {
+   "term": "Marginal value rule",
+   "meaning": "A rule for leaving a patch. Leave when the food coming in falls to the average for the whole area, including the time spent travelling.",
+   "example": "A bee leaves a flower when the nectar slows to the average rate.",
+   "art": "A bee leaving a flower with a graph of falling food."
+  },
+  {
+   "term": "Trade-off",
+   "meaning": "A choice where getting more of one good thing means getting less of another.",
+   "example": "A bird that looks up often is safer but eats less.",
+   "art": "A set of scales with food on one side and safety on the other."
+  },
+  {
+   "term": "Giving-up density",
+   "meaning": "The amount of food an animal leaves in a patch before she moves on. If a place feels risky, she leaves more.",
+   "example": "Gerbils left more seeds in open trays than in trays under bushes.",
+   "art": "Two trays, one in the open and one under a bush, with seeds left."
+  },
+  {
+   "term": "Predator",
+   "meaning": "An animal who hunts and eats other animals. Another word is hunter.",
+   "example": "A kingfisher is a predator of small fish.",
+   "art": "A kingfisher diving for a fish."
+  },
+  {
+   "term": "Prey",
+   "meaning": "An animal who is hunted and eaten by others.",
+   "example": "A small fish is prey for a kingfisher.",
+   "art": "A small fish near the surface with a bird above."
+  },
+  {
+   "term": "Aposematism",
+   "meaning": "The use of bright colours or patterns to warn hunters that an animal is bad to eat. Another name is warning colours.",
+   "example": "The bright orange of a Plain Tiger butterfly is a warning.",
+   "art": "A bright orange butterfly with a bird turning away."
+  },
+  {
+   "term": "Mimicry",
+   "meaning": "When one kind of being looks like, or sounds like, another kind, and gains from it.",
+   "example": "A harmless hoverfly is marked like a wasp.",
+   "art": "A hoverfly beside a wasp with the same stripes."
+  },
+  {
+   "term": "Batesian mimicry",
+   "meaning": "When a harmless species looks like a bad-tasting one, and is left alone by hunters who have learned the warning.",
+   "example": "The Common Mormon copies the Crimson Rose.",
+   "art": "A harmless butterfly beside a toxic one with matching wings."
+  },
+  {
+   "term": "Müllerian mimicry",
+   "meaning": "When two or more bad-tasting species look alike, so a hunter needs to learn only one pattern.",
+   "example": "Two bitter butterflies with the same orange and black look.",
+   "art": "Two butterflies of different families with matching wings."
+  },
+  {
+   "term": "Aggressive mimicry",
+   "meaning": "When a hunter copies a signal that her prey trusts, in order to come close.",
+   "example": "A Photuris firefly copies the flash of another kind of firefly and eats the male who comes.",
+   "art": "A firefly flashing above a second firefly waiting."
+  },
+  {
+   "term": "Stotting",
+   "meaning": "A high leap with all four feet, made by some deer, gazelles and antelope when they see a hunter.",
+   "example": "A gazelle stots when she sees a cheetah.",
+   "art": "A gazelle leaping high with four legs straight."
+  },
+  {
+   "term": "Eyespot",
+   "meaning": "A round mark on a wing that looks like an eye.",
+   "example": "A peacock butterfly flashes eyespots at a bird.",
+   "art": "A butterfly with large round marks on the wings."
+  },
+  {
+   "term": "Distraction display",
+   "meaning": "When a parent bird acts as if she is hurt, to draw a hunter away from her eggs or chicks.",
+   "example": "A plover runs from her nest with a drooping wing.",
+   "art": "A bird dragging a wing away from a nest."
+  },
+  {
+   "term": "Arms race",
+   "meaning": "A long chain of changes in which each improvement on one side makes the other side change.",
+   "example": "Faster rabbits and faster foxes keep each other going.",
+   "art": "A rabbit and a fox running with arrows going round."
+  },
+  {
+   "term": "Gene",
+   "meaning": "A short stretch of DNA, the instructions inside cells, that helps build a body.",
+   "example": "One gene, doublesex, switches the wing pattern of a female Mormon.",
+   "art": "A strand of DNA with one stretch highlighted."
+  },
+  {
+   "term": "Commons",
+   "meaning": "A shared patch, such as a forest, fishery or pasture, that many people use.",
+   "example": "A village pasture that every family may graze is a commons.",
+   "art": "A village pasture with several cows."
+  },
+  {
+   "term": "Sacred grove",
+   "meaning": "A patch of forest set apart by tradition, where cutting trees and hunting are limited.",
+   "example": "The devarakadu of Kodagu and the kavu of Kerala are sacred groves.",
+   "art": "A small forest with a shrine at its edge."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "A push or force that makes something change. In nature, anything that makes some ways of living leave more young is called a pressure.",
+   "example": "The pressure to run faster is strong on a rabbit, who runs for her life.",
+   "art": "A rabbit running with a fox behind and arrows."
+  },
+  {
+   "term": "Nectar",
+   "meaning": "The sweet liquid inside many flowers that bees and other animals drink.",
+   "example": "A bee drinks nectar from a flower.",
+   "art": "A drop of nectar in a flower."
+  },
+  {
+   "term": "Slime mould",
+   "meaning": "A single huge cell that spreads as a network of tubes and finds food. It has no brain and no nerves.",
+   "example": "A slime mould can find the short path through a maze.",
+   "art": "A yellow network of tubes spreading over oat flakes."
+  },
+  {
+   "term": "Natural enemy",
+   "meaning": "A kind of animal that hunts or eats another kind in the wild.",
+   "example": "A bird is a natural enemy of butterflies.",
+   "art": "A bird watching a butterfly."
+  },
+  {
+   "term": "Nobel Prize",
+   "meaning": "A famous prize given each year for great work in science and other fields.",
+   "example": "Elinor Ostrom won a Nobel Prize for her study of shared patches.",
+   "art": "A gold medal on a ribbon."
+  },
+  {
+   "term": "Toxic",
+   "meaning": "Poisonous or harmful to eat.",
+   "example": "A toxic butterfly makes a bird ill if the bird eats her.",
+   "art": "A butterfly with a warning sign."
+  },
+  {
+   "term": "Species",
+   "meaning": "A kind of living being whose members can have young together.",
+   "example": "Common Mormon and Crimson Rose are two species.",
+   "art": "A Common Mormon beside a Crimson Rose."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Leave or Stay? 16 patch cards with made-up numbers",
+   "mins": 25,
+   "players": [
+    "with a parent",
+    "with friends",
+    "with the family"
+   ],
+   "context": "This is a card game about when to leave a patch. Each card gives made-up amounts of food that a forager gets in each minute, and how long the walk to the next patch takes. Players choose how long she should stay, to get the most food each minute.",
+   "setup": [
+    {
+     "caption": "1. Print the 16 cards. Each has the food in each minute on the front, and the rates on the back.",
+     "art": "Sixteen cards in a pile."
+    },
+    {
+     "caption": "2. The reader reads a card. Everyone else shows 1, 2, 3 or 4 fingers for the minutes the forager should stay, all at once.",
+     "art": "Hands showing different numbers of fingers over a table."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "16 two-sided patch cards: made-up numbers on the front, the rates on the back",
+     "items": [
+      {
+       "f": "Made-up numbers. A sunbird feeds at a hibiscus flower. She gets 8, 4, 2 and 1 units of nectar in minutes 1 to 4. The walk to the next patch takes 2 minutes. How many minutes should she stay?",
+       "b": "Rates: stay 1 minute: 2.67 a minute, stay 2 minutes: 3 a minute, stay 3 minutes: 2.8 a minute, stay 4 minutes: 2.5 a minute. Best: 2 minutes, at 3 a minute."
+      },
+      {
+       "f": "Made-up numbers. A bee feeds at a flower head. She gets 10, 6, 3 and 1 units of nectar in minutes 1 to 4. The walk to the next patch takes 2 minutes. How many minutes should she stay?",
+       "b": "Rates: stay 1 minute: 3.33 a minute, stay 2 minutes: 4 a minute, stay 3 minutes: 3.8 a minute, stay 4 minutes: 3.33 a minute. Best: 2 minutes, at 4 a minute."
+      },
+      {
+       "f": "Made-up numbers. A goat nibbles a bush. She gets 6, 3, 2 and 1 units of leaf in minutes 1 to 4. The walk to the next patch takes 1 minute. How many minutes should she stay?",
+       "b": "Rates: stay 1 minute: 3 a minute, stay 2 minutes: 3 a minute, stay 3 minutes: 2.75 a minute, stay 4 minutes: 2.4 a minute. Best: 1 or 2 minutes, at 3 a minute."
+      },
+      {
+       "f": "Made-up numbers. A crow picks at a spilt bin. She gets 5, 2, 1 and 0 units of scraps in minutes 1 to 4. The walk to the next patch takes 3 minutes. How many minutes should she stay?",
+       "b": "Rates: stay 1 minute: 1.25 a minute, stay 2 minutes: 1.4 a minute, stay 3 minutes: 1.33 a minute, stay 4 minutes: 1.14 a minute. Best: 2 minutes, at 1.4 a minute."
+      },
+      {
+       "f": "Made-up numbers. A bumblebee works a clover patch that starts slowly. She gets 3, 5, 3 and 1 units of nectar in minutes 1 to 4. The walk to the next patch takes 1 minute. How many minutes should she stay?",
+       "b": "Rates: stay 1 minute: 1.5 a minute, stay 2 minutes: 2.67 a minute, stay 3 minutes: 2.75 a minute, stay 4 minutes: 2.4 a minute. Best: 3 minutes, at 2.75 a minute."
+      },
+      {
+       "f": "Made-up numbers. A sparrow picks grain on a threshing floor. She gets 7, 3, 1 and 1 units of grain in minutes 1 to 4. The walk to the next patch takes 4 minutes. How many minutes should she stay?",
+       "b": "Rates: stay 1 minute: 1.4 a minute, stay 2 minutes: 1.67 a minute, stay 3 minutes: 1.57 a minute, stay 4 minutes: 1.5 a minute. Best: 2 minutes, at 1.67 a minute."
+      },
+      {
+       "f": "Made-up numbers. A heron fishes a small pool. She gets 4, 4, 2 and 1 units of fish in minutes 1 to 4. The walk to the next patch takes 2 minutes. How many minutes should she stay?",
+       "b": "Rates: stay 1 minute: 1.33 a minute, stay 2 minutes: 2 a minute, stay 3 minutes: 2 a minute, stay 4 minutes: 1.83 a minute. Best: 2 or 3 minutes, at 2 a minute."
+      },
+      {
+       "f": "Made-up numbers. A langur strips a tree of fruit. She gets 9, 5, 2 and 1 units of fruit in minutes 1 to 4. The walk to the next patch takes 3 minutes. How many minutes should she stay?",
+       "b": "Rates: stay 1 minute: 2.25 a minute, stay 2 minutes: 2.8 a minute, stay 3 minutes: 2.67 a minute, stay 4 minutes: 2.43 a minute. Best: 2 minutes, at 2.8 a minute."
+      },
+      {
+       "f": "Made-up numbers. A butterfly visits a lantana head. She gets 2, 1, 1 and 0 units of nectar in minutes 1 to 4. The walk to the next patch takes 1 minute. How many minutes should she stay?",
+       "b": "Rates: stay 1 minute: 1 a minute, stay 2 minutes: 1 a minute, stay 3 minutes: 1 a minute, stay 4 minutes: 0.8 a minute. Best: 1 or 2 or 3 minutes, at 1 a minute."
+      },
+      {
+       "f": "Made-up numbers. A cow grazes a patch of grass. She gets 6, 4, 3 and 2 units of grass in minutes 1 to 4. The walk to the next patch takes 5 minutes. How many minutes should she stay?",
+       "b": "Rates: stay 1 minute: 1 a minute, stay 2 minutes: 1.43 a minute, stay 3 minutes: 1.62 a minute, stay 4 minutes: 1.67 a minute. Best: 4 minutes, at 1.67 a minute."
+      },
+      {
+       "f": "Made-up numbers. A kingfisher watches a stream pool. She gets 5, 3, 1 and 0 units of fish in minutes 1 to 4. The walk to the next patch takes 2 minutes. How many minutes should she stay?",
+       "b": "Rates: stay 1 minute: 1.67 a minute, stay 2 minutes: 2 a minute, stay 3 minutes: 1.8 a minute, stay 4 minutes: 1.5 a minute. Best: 2 minutes, at 2 a minute."
+      },
+      {
+       "f": "Made-up numbers. A bat feeds in a fig tree. She gets 8, 6, 3 and 1 units of fruit in minutes 1 to 4. The walk to the next patch takes 4 minutes. How many minutes should she stay?",
+       "b": "Rates: stay 1 minute: 1.6 a minute, stay 2 minutes: 2.33 a minute, stay 3 minutes: 2.43 a minute, stay 4 minutes: 2.25 a minute. Best: 3 minutes, at 2.43 a minute."
+      },
+      {
+       "f": "Made-up numbers. A squirrel cracks nuts under a tree. She gets 6, 2, 1 and 1 units of nuts in minutes 1 to 4. The walk to the next patch takes 1 minute. How many minutes should she stay?",
+       "b": "Rates: stay 1 minute: 3 a minute, stay 2 minutes: 2.67 a minute, stay 3 minutes: 2.25 a minute, stay 4 minutes: 2 a minute. Best: 1 minute, at 3 a minute."
+      },
+      {
+       "f": "Made-up numbers. A honeyeater works a big flower spike. She gets 4, 5, 4 and 2 units of nectar in minutes 1 to 4. The walk to the next patch takes 2 minutes. How many minutes should she stay?",
+       "b": "Rates: stay 1 minute: 1.33 a minute, stay 2 minutes: 2.25 a minute, stay 3 minutes: 2.6 a minute, stay 4 minutes: 2.5 a minute. Best: 3 minutes, at 2.6 a minute."
+      },
+      {
+       "f": "Made-up numbers. An ant works a spill of sugar. She gets 3, 3, 2 and 1 units of sugar in minutes 1 to 4. The walk to the next patch takes 3 minutes. How many minutes should she stay?",
+       "b": "Rates: stay 1 minute: 0.75 a minute, stay 2 minutes: 1.2 a minute, stay 3 minutes: 1.33 a minute, stay 4 minutes: 1.29 a minute. Best: 3 minutes, at 1.33 a minute."
+      },
+      {
+       "f": "Made-up numbers. A parrot eats from a guava branch. She gets 7, 4, 2 and 1 units of fruit in minutes 1 to 4. The walk to the next patch takes 2 minutes. How many minutes should she stay?",
+       "b": "Rates: stay 1 minute: 2.33 a minute, stay 2 minutes: 2.75 a minute, stay 3 minutes: 2.6 a minute, stay 4 minutes: 2.33 a minute. Best: 2 minutes, at 2.75 a minute."
+      }
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the cards and stack them with the front up. With 3 players, set one card aside so 15 cards go round evenly. With 2 or 4 players, use all 16.",
+    "The reader reads the front aloud, with the numbers. The other players decide how many minutes the forager should stay, from 1 to 4, and show that many fingers all at once. With 2 players, the reader keeps the back hidden and the other player answers.",
+    "The reader turns the card over and reads the rates and the best stay. Rate means food a minute for the whole trip, including the walk.",
+    "A player whose stay gives a rate within 0.1 of the best rate scores 2 points. A player whose stay gives a rate within 0.5 of the best scores 1 point. Any other stay scores 0.",
+    "The reader changes after every card, in turn round the table. With 2 players the two swap each card. Play all the cards, so every player reads the same number of times.",
+    "At the end, the player with the most points wins. If players tie, they share the win."
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "context": "This is the first step of the game. You work one card together.",
+     "do": "Read the first card aloud. Work out the rate for staying 1, 2, 3 and 4 minutes. The rate is the food gathered so far, divided by the stay plus the walk. Then turn the card over and check.",
+     "say": "For a stay of 2 minutes and a walk of 2 minutes, divide the food in the first two minutes by 4.",
+     "kid": "Work the first card with a grown-up."
+    },
+    {
+     "id": "s2",
+     "mins": 17,
+     "context": "Now you play through the cards.",
+     "do": "Take turns reading a card. Show your fingers together, then read the back. Count points on paper.",
+     "say": "A close call is fine. Stays within 0.1 of the best both score 2.",
+     "kid": "Read, show, reveal and score.",
+     "check": {
+      "t": "mcq",
+      "q": "A forager gets 6, 4, 2 and 1 units in minutes 1 to 4, and the walk takes 1 minute. What is her rate if she stays 2 minutes?",
+      "options": [
+       "3.33 a minute, since 10 units take 3 minutes",
+       "5 a minute, since 10 units take 2 minutes",
+       "2 a minute, since 2 minutes pass"
+      ],
+      "a": 0,
+      "why": "She gets 6 + 4 = 10 units over 2 minutes of staying plus 1 minute of walking, which is 3 minutes. 10 ÷ 3 is about 3.33."
+     }
+    },
+    {
+     "id": "s3",
+     "mins": 3,
+     "context": "This is the end of the game. You think back.",
+     "do": "Add up the points. Talk about which card was the hardest, and what happened to the best stay as the walk got longer.",
+     "say": "Notice that a longer walk usually made a longer stay better.",
+     "kid": "Say which card made you think most.",
+     "ask": [
+      {
+       "q": "What happened to the best stay when the walk got longer?",
+       "good": [
+        "It usually got longer, because a long walk makes each move costlier."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Patch Test: is it better to empty every bowl, or to leave while some beans are left?",
+   "mins": 55,
+   "days": 1,
+   "context": "In this experiment you pick hidden beans out of six bowls of rice, with three different rules for when to leave a bowl. You count how many beans each rule collects, and then change how long the walk between bowls takes. You find out whether emptying every bowl is the best way to get the most beans.",
+   "question": "Is it better to empty every bowl, or to leave while some beans are left, and does a longer walk change the best time to leave?",
+   "predict": "Before you start, guess which rule will collect the most beans. The rules are to empty each bowl, to leave after 20 seconds, or to leave when 8 seconds pass with no bean. Say why you think so. Then guess what a longer walk between bowls will do.",
+   "fair_test": "Use the same six bowls, the same rice and ten beans in each bowl for every run, with the beans hidden and the rice stirred. The picker uses her fingers, with her eyes open, and no spoon. After leaving a bowl, she walks once round a chair, which takes about 10 seconds. Each run lasts 3 minutes or until she has visited all six bowls once. Run each rule twice, in a different order the second time. Swap the picker and timekeeper after the first three rules, because a picker gets better with practice.",
+   "results_table": [
+    "Run",
+    "Picker",
+    "Rule",
+    "Beans collected in 3 minutes",
+    "Bowls visited"
+   ],
+   "materials": [
+    {
+     "item": "six small bowls, such as steel katoris",
+     "qty": 6
+    },
+    {
+     "item": "about one cup of dry rice for each bowl",
+     "qty": 6
+    },
+    {
+     "item": "dry rajma or chana beans, ten for each bowl",
+     "qty": 60,
+     "buy": "b-beans"
+    },
+    {
+     "item": "a timer or phone clock",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 2,
+     "buy": "b-notebook"
+    },
+    {
+     "item": "a chair to walk round",
+     "qty": 1
+    },
+    {
+     "item": "two people: a picker and a timekeeper",
+     "qty": 2
+    }
+   ],
+   "safety": "Do not put the dry beans in your mouth, because raw rajma beans can make you ill. Dry beans and rice are small parts, so keep them away from children under 5. Wash your hands afterwards. Keep the rice and beans in a jar for next time, or ask a grown-up to cook them.",
+   "record": "Fill the table, one row for each run. In the first run of Rule A, write the beans found in each 10-second slice of the first bowl. Then add the beans from the two runs of each rule, and write which rule collected the most. Add what happened with the longer walk.",
+   "setup": [
+    {
+     "caption": "1. The timekeeper hides ten beans in each of six bowls of rice and stirs well, so that no bean is on top. Set the bowls in a ring on a table.",
+     "art": "Six small bowls in a ring with a chair in the middle."
+    },
+    {
+     "caption": "2. The picker picks beans with her fingers, one at a time. After leaving a bowl, she walks once round the chair, then starts the next bowl.",
+     "art": "A child picking beans from a bowl of rice, with a second child holding a timer."
+    },
+    {
+     "caption": "3. Run three rules for 3 minutes each: empty each bowl, leave after 20 seconds, or leave when 8 seconds pass with no bean. Write the beans.",
+     "art": "A results table with three rules and numbers beside them."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 8,
+     "context": "This is the first step of the Patch Test. You set up the bowls and make your guesses.",
+     "do": "Choose a picker and a timekeeper. The timekeeper hides ten beans in each of six bowls of rice and stirs each bowl well. No bean may be on top. Set the six bowls in a ring on a table, with the chair in the middle. Draw the results table. Write your guess for which rule will collect the most, and why.",
+     "say": "A bowl is a patch of food. The walk round the chair stands for travelling to the next patch.",
+     "kid": "Write your guess and your reason.",
+     "ask": [
+      {
+       "q": "Which rule do you think will win?",
+       "good": [
+        "Answers vary. A common guess is to empty every bowl, because it takes everything. The test will show whether that is best."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "mins": 12,
+     "context": "This is Rule A, emptying every bowl.",
+     "do": "Start with Rule A. The picker empties each bowl before moving on, walking once round the chair between bowls. The timekeeper starts the clock and stops it at 3 minutes, or when all six bowls have been visited. In the first bowl, the timekeeper says 'ten' every 10 seconds. The picker tells her how many beans she found since the last 'ten'. Write each slice and the total.",
+     "say": "The slices show how fast the beans come in a bowl, at the start and near the end.",
+     "kid": "Empty each bowl before you leave it.",
+     "ask": [
+      {
+       "q": "What did the slices show?",
+       "good": [
+        "The first 10 seconds gave the most beans, and later slices gave fewer. The easy beans come first."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "mins": 10,
+     "context": "These are Rule B and Rule C, leaving a bowl early.",
+     "do": "Refill the bowls, so each has ten hidden beans, and stir. Run Rule B: the picker leaves each bowl after 20 seconds, and the timekeeper calls 'leave'. Then refill and run Rule C: the picker leaves when 8 seconds pass with no bean found, and the timekeeper counts the gap. Write the beans for each.",
+     "say": "Leaving early means walking more, but each bowl gives its easy beans first.",
+     "kid": "Leave when the rule says.",
+     "check": {
+      "t": "mcq",
+      "q": "Why do we refill and stir the bowls before each run?",
+      "options": [
+       "So every run starts from the same fresh bowls",
+       "So the rice runs out",
+       "So the picker gets tired"
+      ],
+      "a": 0,
+      "why": "A fair test starts each run in the same way. Fresh bowls with ten hidden beans mean that only the rule differs."
+     }
+    },
+    {
+     "id": "s4",
+     "mins": 14,
+     "context": "Now the other picker runs the rules in a different order.",
+     "do": "Swap roles. The new picker runs Rule C, then Rule B, then Rule A, with fresh bowls each time. Write the beans for each run.",
+     "say": "A different order and a different picker help to show that the result is not a fluke or practice.",
+     "kid": "Run the rules in the new order.",
+     "ask": [
+      {
+       "q": "Why do we use a different order and a different picker?",
+       "good": [
+        "Practice makes a picker better, and luck changes from run to run, so we mix the order and the people."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "mins": 8,
+     "context": "This is the longer-walk test.",
+     "do": "Predict: if the walk between bowls were longer, would it pay to stay longer in each bowl? Then run two more runs with a longer walk, three times round the chair, about 30 seconds. Run Rule B (leave after 20 seconds), and then Rule D (leave after 45 seconds), each with fresh bowls. Write the beans.",
+     "say": "A long walk makes each move more costly, so a bowl is worth staying in a little longer.",
+     "kid": "Run both rules with the long walk."
+    },
+    {
+     "id": "s6",
+     "mins": 3,
+     "context": "This is the end of the experiment. You compare and think.",
+     "do": "Add up the beans for each rule. Say which collected the most, and whether the longer walk changed the answer. Write what you saw, and what you think it means.",
+     "say": "If your results differ from the guess, that is a real result. One test is only a small look.",
+     "kid": "Say what you think and why.",
+     "ask": [
+      {
+       "q": "What does this test not tell us?",
+       "good": [
+        "That animals follow these rules. It shows what leaving early can do, and the best rule for these bowls."
+       ]
+      },
+      {
+       "q": "What if your results were messy?",
+       "good": [
+        "They may be, because luck and practice matter. Repeating and swapping is how we find out."
+       ]
+      }
+     ],
+     "think": "Is 'empty everything' ever the best choice? When would it be?"
+    }
+   ],
+   "backup": "If beans are found too fast, use two cups of rice in each bowl, or use smaller green moong. If beans are too hard to find, use less rice or paler rice and darker beans. If 55 minutes is too long, do the first three runs in one sitting and the rest later. If you have only two people, the timekeeper also hides the beans, and the picker looks away while she does."
+  },
+  {
+   "id": "e2",
+   "title": "The Giving-Up Test: do you leave more food behind when a place feels risky?",
+   "mins": 25,
+   "days": 1,
+   "context": "In this experiment you pick beans from a bowl in a quiet corner. Then you pick from a bowl in the open, where a helper keeps calling 'check', as if a hunter might be near. You count the beans left behind in each bowl. You find out how a feeling of risk changes how much food is left.",
+   "question": "Is more food left behind in a bowl when the place feels risky?",
+   "predict": "Before you start, guess in which place more beans will be left behind: the quiet corner or the open place with the helper. Say why you think so.",
+   "fair_test": "Use the same kind of bowl, the same rice and ten hidden beans in each. The picker has the same 90 seconds in each place, and may stop sooner if she wishes. Only the place changes. Swap pickers for a second pair of runs, and swap the order, so that practice does not decide the result.",
+   "results_table": [
+    "Run",
+    "Picker",
+    "Place",
+    "Beans left behind after 90 seconds or when she stopped",
+    "Seconds she stayed"
+   ],
+   "materials": [
+    {
+     "item": "two small bowls, such as steel katoris",
+     "qty": 2
+    },
+    {
+     "item": "about one cup of dry rice for each bowl",
+     "qty": 2
+    },
+    {
+     "item": "dry rajma or chana beans, ten for each bowl",
+     "qty": 20,
+     "buy": "b-beans"
+    },
+    {
+     "item": "a timer or phone clock",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 2,
+     "buy": "b-notebook"
+    },
+    {
+     "item": "two people: a picker and a helper",
+     "qty": 2
+    }
+   ],
+   "safety": "Raw rajma beans can make you ill, so none go in the mouth. Keep beans and rice away from children under 5, and wash hands afterwards. The helper calls 'check' in a normal voice, and never touches or frightens the picker.",
+   "record": "Fill the table. Write the beans left behind in each place for each picker. Then say which place had more beans left, and what the picker said about it.",
+   "setup": [
+    {
+     "caption": "1. In the quiet corner, set one bowl on a table with ten hidden beans. The picker sits with her back to a wall.",
+     "art": "A child picking beans at a table in a quiet corner."
+    },
+    {
+     "caption": "2. In the open, set a second bowl in the middle of the room. The helper walks slowly round and calls 'check' every 6 to 10 seconds. The picker looks up and says 'clear'.",
+     "art": "A bowl on a table in the middle of a room with a helper walking round."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "context": "This is the first step. You set up and guess.",
+     "do": "Choose a picker and a helper. Hide ten beans in a bowl of rice and stir. Prepare a second bowl in the same way. Write your guess for where more beans will be left behind, and why.",
+     "say": "A forager who feels watched needs time for looking up. Time spent looking up is time not spent eating.",
+     "kid": "Write what you think and why."
+    },
+    {
+     "id": "s2",
+     "mins": 6,
+     "context": "This is the quiet corner.",
+     "do": "The picker sits at the bowl in the quiet corner and picks for 90 seconds, or stops sooner if she wishes. The helper times her and does not speak. Count the beans left in the bowl.",
+     "say": "She may stop when she feels it is no longer worth staying.",
+     "kid": "Pick quietly for up to 90 seconds."
+    },
+    {
+     "id": "s3",
+     "mins": 8,
+     "context": "This is the open place.",
+     "do": "Put a fresh bowl in the middle of the room. The picker picks for up to 90 seconds. The helper walks slowly round her and calls 'check' every 6 to 10 seconds, whenever she likes. At each 'check', the picker looks up and says 'clear' before she picks again. Count the beans left in the bowl.",
+     "say": "The 'check' stands for a hunter who might be near. It must never frighten the picker.",
+     "kid": "Look up at each 'check', then carry on.",
+     "check": {
+      "t": "mcq",
+      "q": "Why does the picker look up at each 'check'?",
+      "options": [
+       "Looking up is the cost of staying safe, and it takes time from picking",
+       "It helps the beans come out faster",
+       "It is a rule for the quiet corner only"
+      ],
+      "a": 0,
+      "why": "A forager in a risky place has to watch for hunters. Time spent looking is time not spent feeding."
+     }
+    },
+    {
+     "id": "s4",
+     "mins": 6,
+     "context": "This is the end of the experiment. You compare and think.",
+     "do": "Swap picker and helper and run both places again, in the opposite order. Add up the beans left in each place. Write what you saw, and what you think it means.",
+     "say": "If the place makes little difference, say so. It is a real result.",
+     "kid": "Say what you think and why.",
+     "ask": [
+      {
+       "q": "In which place was more food left behind?",
+       "good": [
+        "Usually the open place with the 'check' calls, because the picker spent time looking up."
+       ]
+      },
+      {
+       "q": "What does this say about real animals?",
+       "good": [
+        "A forager in an open or risky place may eat less and leave more food behind."
+       ]
+      }
+     ],
+     "think": "Which places do you avoid eating in, and why?"
+    }
+   ],
+   "backup": "If the picker finds all ten beans in both places, use two cups of rice, or hide the beans deeper. If the picker finds very few in both, use less rice. If the 'check' calls make the picker nervous, call them less often and in a friendly voice."
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Be the Bird: does a harmless copy stay safe when copies are common?",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you play a bird who is learning which butterflies to eat. Beans stand for butterflies: marked ones are bad-tasting, and unmarked ones are harmless copies that look just the same. You play with two bags and find when a copy is safe and when it is eaten.",
+   "materials": [
+    {
+     "item": "20 dry beans of the same kind, such as rajma",
+     "qty": 20,
+     "buy": "b-beans"
+    },
+    {
+     "item": "a marker pen",
+     "qty": 1
+    },
+    {
+     "item": "two paper bags or steel katoris with a cloth over each",
+     "qty": 2
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 2,
+     "buy": "b-notebook"
+    }
+   ],
+   "record": "A table with two rows, one for each bag, and a column for each of three rounds. Write the number of copies eaten in each round. Add them up at the end.",
+   "setup": [
+    {
+     "caption": "1. Mark a dot on one side of nine beans. These are the bad-tasting butterflies. Bag 1 has these nine plus one unmarked bean, the copy.",
+     "art": "Nine marked beans and one plain bean going into a bag."
+    },
+    {
+     "caption": "2. Bag 2 has one marked bean and nine unmarked beans. Draw beans one at a time and 'eat' each by turning it over. If it has a dot, you are sick and stop eating.",
+     "art": "A hand drawing a bean from a bag and turning the bean over to show a dot."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 8,
+     "context": "This is the first step. You set up the two bags.",
+     "do": "Mark one side of nine beans with a dot. Put these nine and one unmarked bean in Bag 1. Mark one bean and put that bean with nine unmarked beans in Bag 2. The helper keeps the bags hidden.",
+     "say": "The dot is the bad taste. The bird cannot see the dot until she eats.",
+     "kid": "Mark the beans and fill the bags.",
+     "ask": [
+      {
+       "q": "In which bag do you think the copy is safer?",
+       "good": [
+        "Bag 1, where bad-tasting beans are common, so a bird gets sick quickly and learns."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "mins": 10,
+     "context": "Now you play the bird with each bag.",
+     "do": "Play Bag 1 first. Draw one bean at a time without looking for the dot. Then turn the bean over to 'eat' the butterfly. If the bean has a dot, you are sick, and you stop eating for this round. Every bean you still hold or draw after that is 'skipped' and not eaten. Count the unmarked beans you ate. Put all the beans back, shake, and play three rounds. Then play Bag 2 for three rounds.",
+     "say": "A skipped copy has survived. An eaten copy has not.",
+     "kid": "Draw and turn each bean over until one has a dot.",
+     "check": {
+      "t": "mcq",
+      "q": "A bird has just eaten a bean with a dot. What does she do next in this game?",
+      "options": [
+       "She stops eating and skips the rest",
+       "She eats the rest",
+       "She puts the dot back"
+      ],
+      "a": 0,
+      "why": "She has learned that this pattern may be bad, so she avoids it from now on."
+     }
+    },
+    {
+     "id": "s3",
+     "mins": 7,
+     "context": "This is the end of the activity. You compare and think.",
+     "do": "Add up the copies eaten from each bag across the three rounds. Write what you saw.",
+     "say": "A copy needs the real thing to be common, or the bird learns that the look means a good meal.",
+     "kid": "Say what you found.",
+     "ask": [
+      {
+       "q": "In which bag were more copies eaten?",
+       "good": [
+        "Bag 2, with nine copies, where the bird ate many before she met a dot."
+       ]
+      },
+      {
+       "q": "What does this say about copies in nature?",
+       "good": [
+        "A copy is safe only while the real bad-tasting kind is common."
+       ]
+      }
+     ],
+     "think": "What might happen if copies became more common than the real thing?"
+    }
+   ],
+   "safety": "Beans stay out of mouths, because raw rajma can make you ill. Keep them away from children under 5.",
+   "backup": "If you have no marker, put a small piece of masking tape on the marked beans. If you play alone, a grown-up can fill and shuffle the bags while you are out of the room."
+  },
+  {
+   "id": "a2",
+   "title": "The Shared Bowl: what happens when everyone takes all they can?",
+   "mins": 30,
+   "days": 1,
+   "context": "In this activity two to four players share a bowl of beans that fills up again each round, like a pond or a patch of grass. You play once with no rules, and once with a rule you agree. You find out why people who share a patch make rules to leave some behind.",
+   "materials": [
+    {
+     "item": "a steel bowl",
+     "qty": 1
+    },
+    {
+     "item": "20 dry beans or paper balls",
+     "qty": 20,
+     "buy": "b-beans"
+    },
+    {
+     "item": "paper and a pencil for each player",
+     "qty": 4,
+     "buy": "b-notebook"
+    },
+    {
+     "item": "two to four players",
+     "qty": 4
+    }
+   ],
+   "record": "A table with a row for each round and a column for each player. Write what each player took, and how many beans were left at the end of the round. Do this for both games.",
+   "setup": [
+    {
+     "caption": "1. Put 20 beans in the shared bowl. Each round, every player secretly writes a number from 0 to 6 for how many beans she will take.",
+     "art": "Players writing numbers on slips with a bowl in the middle."
+    },
+    {
+     "caption": "2. Reveal the numbers and take beans in turn. Then double what is left, up to 20, and play the next round.",
+     "art": "A bowl with beans being doubled."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "context": "This is the first step. You learn the rules.",
+     "do": "Put 20 beans in the shared bowl. Each round, every player secretly writes how many beans she will take, from 0 to 6. Then all reveal together, and take beans in turn. If the bowl has too few, the players in turn order take what is left. After the taking, the beans left in the bowl are doubled, but never more than 20. Play 5 rounds.",
+     "say": "The doubling stands for a fish pond or grass that grows back. The more you leave, the more grows.",
+     "kid": "Learn the rules and the numbers."
+    },
+    {
+     "id": "s2",
+     "mins": 10,
+     "context": "This is Game 1, with no rule.",
+     "do": "Play 5 rounds. Each player tries to collect as many beans for herself as she can. Write what each player took and what was left at the end of each round. Add up each player's total.",
+     "say": "Do not talk about what you will take.",
+     "kid": "Take as many as you can.",
+     "ask": [
+      {
+       "q": "What happened to the bowl?",
+       "good": [
+        "With everyone taking a lot, the bowl usually runs out within a few rounds, and then nobody gets anything."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "mins": 10,
+     "context": "This is Game 2, with a rule.",
+     "do": "Agree a rule together before you start. A good rule is that the group takes at most 10 beans a round, shared evenly. That is 5 each for two players, 3 each for three players, and 2 each for four players. Play 5 rounds with the rule. Write the same table.",
+     "say": "A rule is not a punishment. It is a way to keep the patch alive.",
+     "kid": "Take only what the rule allows.",
+     "check": {
+      "t": "mcq",
+      "q": "Three players share the bowl. Each takes 3 beans in a round. How many beans does the bowl have after the doubling?",
+      "options": [
+       "20, because 9 are taken, leaving 11, which doubles to 22 and stops at 20",
+       "11, because the bowl does not double",
+       "22, because the bowl has no limit"
+      ],
+      "a": 0,
+      "why": "20 − 9 = 11. Doubled that is 22, but the bowl stops at 20."
+     }
+    },
+    {
+     "id": "s4",
+     "mins": 4,
+     "context": "This is the end of the activity. You compare and think.",
+     "do": "Compare the two games. Which gave more beans in total, and what was left at the end? Write what you think this says about forests, ponds and fields that many people share.",
+     "say": "Many communities have made rules like this one for hundreds of years.",
+     "kid": "Say what you found.",
+     "ask": [
+      {
+       "q": "Which game gave more beans in total?",
+       "good": [
+        "Usually the game with the rule, because the bowl stayed full."
+       ]
+      },
+      {
+       "q": "Why might a rule be hard to follow?",
+       "good": [
+        "Each player could gain by taking more than her share, if the others do not."
+       ]
+      }
+     ],
+     "think": "Who would have to agree to the rule, and who would keep it?"
+    }
+   ],
+   "backup": "If Game 1 does not run out because players are gentle, make the biggest allowed take 8. You can also tell players that the one with the most beans wins. If you have only two players, a grown-up plays the second and takes the maximum each round."
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The Patch Watch: five days at one place where creatures feed",
+   "days": 5,
+   "mins": 75,
+   "context": "In this project you pick one place where creatures already feed, such as a flowering plant, a fruiting tree, a puddle or a crumb-strewn corner. You watch it for ten minutes a day for five days, and count how long each visitor stays and what makes her leave. You find out whether visitors leave before the food is gone. You only watch: you put out no food.",
+   "materials": [
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1,
+     "buy": "b-notebook"
+    },
+    {
+     "item": "a timer or phone clock",
+     "qty": 1
+    },
+    {
+     "item": "a place near you where birds, bees, butterflies or squirrels already feed",
+     "qty": 1
+    },
+    {
+     "item": "small binoculars, optional",
+     "qty": 1,
+     "buy": "b-binoculars"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Choose the place. Watch for 10 minutes and write each visitor, her kind, and how many seconds she stayed."
+    },
+    {
+     "day": 2,
+     "mins": 15,
+     "what": "Watch the same place at the same time for 10 minutes and write the same things."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Same again. Also write what made each visitor leave, such as a person passing, another visitor or nothing."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Same again. Also write whether food was still there when she left."
+    },
+    {
+     "day": 5,
+     "mins": 10,
+     "what": "Work out the average stay for each kind of visitor and how often a person or another visitor made one leave. Write your conclusion."
+    }
+   ],
+   "record": "A table with a row for each visit: day, kind of visitor, seconds she stayed, what made her leave and whether food seemed to be left. On day 5 add an average stay for each kind of visitor.",
+   "setup": [
+    {
+     "caption": "1. Choose a place where creatures already feed, such as a flowering shrub. Put out no food.",
+     "art": "A child at a window watching a flowering shrub with a bee."
+    },
+    {
+     "caption": "2. Each day, watch for 10 minutes and write each visit and how long it lasted.",
+     "art": "A table with columns for kind of visitor and seconds."
+    },
+    {
+     "caption": "3. On day 5, find the average stay for each kind and say what made visitors leave.",
+     "art": "A child writing averages on a table."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "context": "Day 1. You choose the place and watch.",
+     "do": "Choose one place near you where birds, bees, butterflies or squirrels already feed, such as a flowering plant or a fruiting tree. Sit at least 5 metres away, or at a window. Watch for 10 minutes. Write each visitor, her kind, and how many seconds she stayed.",
+     "say": "Put out no food and do not go near the visitors.",
+     "kid": "Watch and write.",
+     "ask": [
+      {
+       "q": "What made the first visitor leave?",
+       "good": [
+        "Answers vary. It may be a person passing, another visitor, or nothing you can see."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s2",
+     "mins": 15,
+     "context": "Day 2. You watch at the same time.",
+     "do": "Watch the same place at the same time of day for 10 minutes. Write the same things.",
+     "say": "Same time, same place makes a fair comparison.",
+     "kid": "Watch and write."
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "context": "Day 3. You also note what makes visitors leave.",
+     "do": "Watch again. For each visit, also write what made the visitor leave, such as a person passing, another visitor or nothing.",
+     "say": "A visitor who leaves for no reason may have left because the food slowed down.",
+     "kid": "Watch and write."
+    },
+    {
+     "id": "p1s4",
+     "mins": 15,
+     "context": "Day 4. You note whether food was left.",
+     "do": "Watch again. For each visit, also write whether food seemed to be left when she left.",
+     "say": "For a flower, nectar is hard to see. Write 'could not tell' if you cannot see it.",
+     "kid": "Watch and write."
+    },
+    {
+     "id": "p1s5",
+     "mins": 10,
+     "context": "Day 5. You work out the averages and write your conclusion.",
+     "do": "Add up the seconds for each kind of visitor and divide by the number of visits. Count how often a person or another visitor made someone leave. Write your conclusion.",
+     "say": "Averages smooth out one odd visit.",
+     "kid": "Work out the averages.",
+     "ask": [
+      {
+       "q": "Did visitors leave before the food was gone?",
+       "good": [
+        "Answers vary. Often visitors leave while food seems to remain, as the lesson's patch idea predicts."
+       ]
+      },
+      {
+       "q": "What made most visitors leave?",
+       "good": [
+        "Answers vary. People, other visitors and slowing food are common reasons."
+       ]
+      }
+     ],
+     "think": "What would you want to ask a bee about leaving a flower?"
+    }
+   ],
+   "safety": "Watch from at least 5 metres or from a window. Put out no food. Never touch, chase or follow wild or stray animals, and keep away from nests.",
+   "backup": "If few visitors come, watch for 15 minutes instead, or choose a bigger flowering plant. If no creatures come at all, watch a nature film from a trusted channel and write down how long each creature stays at a patch. If you miss a day, carry on the next day."
+  }
+ ],
+ "challenges": [
+  {
+   "id": "c1",
+   "title": "One Warning or Five? Design a sign that children learn fastest",
+   "mins": 40,
+   "problem": "A school has five places where children must take care. They are the hot water tap, the stove, the steep steps, the pond edge and the gate to the road. The school wants a warning sign that children learn quickly. Should it use one pattern at all five places, or a different pattern at each? Design and test both.",
+   "constraints": [
+    "Use no words, so that young children and new children can understand.",
+    "Use at most three colours in a pattern.",
+    "Make set A with one pattern repeated at all five places, and set B with five different patterns.",
+    "Test each set on at least two volunteers, who see each sign for 30 seconds.",
+    "Use only paper, markers and things you have at home."
+   ],
+   "materials": [
+    {
+     "item": "10 paper cards or cut-up sheets, about hand size",
+     "qty": 10,
+     "buy": "b-cards"
+    },
+    {
+     "item": "markers or coloured pencils in at least three colours",
+     "qty": 3,
+     "buy": "b-pencils"
+    },
+    {
+     "item": "a timer or phone clock",
+     "qty": 1
+    },
+    {
+     "item": "two or more volunteers",
+     "qty": 2
+    },
+    {
+     "item": "a notebook",
+     "qty": 1,
+     "buy": "b-notebook"
+    }
+   ],
+   "general": [
+    "Choose bright, high-contrast colours, such as red and black or yellow and black.",
+    "Keep the pattern simple, so it can be drawn and recognised quickly.",
+    "Use the same pattern in every place, so a child learns it once.",
+    "Put the sign at eye level, near each hazard."
+   ],
+   "creative": [
+    "Add a simple shape, such as a triangle, that can be felt as well as seen.",
+    "Add a sound or a tap to go with the pattern.",
+    "Use a pattern that is easy to draw by hand, so children can copy it.",
+    "Try a pattern with a colour that is rarely used for anything else at the school."
+   ],
+   "your_turn": "Design your own set of five signs. Test it with volunteers, and write how many signs they recognised the next day. Say which set, A or B, worked best, and why.",
+   "context": "This is an engineering challenge about warning colours. Bad-tasting butterflies that look alike share one warning, so a hunter has to learn only one pattern. You test whether the same idea helps people learn which places to avoid.",
+   "setup": [
+    {
+     "caption": "1. The problem: five places to avoid, and signs to teach it.",
+     "art": "A school plan with five marked places."
+    },
+    {
+     "caption": "2. Make Set A with one pattern on all five cards, and Set B with five different patterns. Test each set on volunteers.",
+     "art": "Two sets of five cards, one all the same and one all different."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 12,
+     "context": "This is the first step. You design the two sets.",
+     "do": "Draw one pattern on five cards for Set A. Draw five different patterns, each in at most three colours, on five cards for Set B. Label the back of each card with the place it stands for. Do not use words on the front.",
+     "say": "The test is whether people learn the places faster with one pattern or with five.",
+     "kid": "Draw the two sets."
+    },
+    {
+     "id": "s2",
+     "mins": 18,
+     "context": "Now you test them.",
+     "do": "Show each volunteer the five cards of one set, one at a time, for 30 seconds each. Say the place each card stands for. Then mix the cards and show them one at a time. Ask for the place each card stands for. Count how many she gets right. Try Set A on one volunteer and Set B on another, and then swap sets for two other volunteers if you can.",
+     "say": "Use volunteers who have not seen the cards before. Do not hint.",
+     "kid": "Show the cards and count the right answers.",
+     "check": {
+      "t": "mcq",
+      "q": "Why must the volunteers not see the cards before the test?",
+      "options": [
+       "Seeing them before would give some volunteers an unfair head start",
+       "It would make the cards wear out",
+       "They would not like the colours"
+      ],
+      "a": 0,
+      "why": "A fair test starts everyone in the same way. Earlier practice would give one volunteer an unfair head start."
+     }
+    },
+    {
+     "id": "s3",
+     "mins": 10,
+     "context": "Now you say what you learned and what you would change.",
+     "do": "Compare the scores for Set A and Set B. Write which was easier to learn, and why. Write one change you would make to the best set.",
+     "say": "More volunteers give more trustworthy results. A small test is only a hint.",
+     "kid": "Compare the sets.",
+     "ask": [
+      {
+       "q": "Which set was easier to learn?",
+       "good": [
+        "Usually Set A, with one pattern, because the volunteer learns only one thing. Results can differ."
+       ]
+      },
+      {
+       "q": "What does this have to do with butterflies?",
+       "good": [
+        "Two bitter butterflies that look alike share one warning, and a bird learns the pattern with fewer losses."
+       ]
+      }
+     ],
+     "think": "What else does a school do to teach children which places to avoid?"
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Patches, leaving and look-alikes (core)",
+   "tier": "core",
+   "mins": 25,
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which is a choice every forager must make?",
+     "opts": [
+      "Which colour to be",
+      "Where to feed, what to take, when to go",
+      "How many days to rest",
+      "Who to be friends with"
+     ],
+     "a": 1,
+     "why": "These three choices shape how much food she gets for the time and risk.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A patch gives 6 units, then 2 (made up). Staying 2 minutes gives ____ units in all.",
+     "a": [
+      "8"
+     ],
+     "why": "6 + 2 = 8.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A forager should always empty a patch before she leaves.",
+     "a": false,
+     "why": "False. The last bits come slowly, so leaving earlier can bring more food over the whole trip.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each word to its meaning.",
+     "pairs": [
+      [
+       "Warning colours",
+       "bright colours that say 'I taste bad'"
+      ],
+      [
+       "Batesian mimicry",
+       "a harmless animal looks like a bad-tasting one"
+      ],
+      [
+       "Müllerian mimicry",
+       "two bad-tasting species look alike"
+      ],
+      [
+       "Aggressive mimicry",
+       "a hunter copies a signal her prey trusts"
+      ]
+     ],
+     "a": "pairs as given",
+     "why": "These four words describe different ways that looks work as signals.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each butterfly story.",
+     "cats": [
+      "Warning",
+      "Copy",
+      "Shared warning"
+     ],
+     "items": [
+      [
+       "A bright orange butterfly who tastes bitter",
+       "Warning"
+      ],
+      [
+       "A harmless butterfly with wings like a bitter one",
+       "Copy"
+      ],
+      [
+       "Two bitter butterflies of different kinds with the same orange and black wings",
+       "Shared warning"
+      ],
+      [
+       "A harmless fly marked like a wasp",
+       "Copy"
+      ]
+     ],
+     "a": "as given",
+     "why": "A warning is the real signal, a copy is a harmless look-alike, and a shared warning is two real ones.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of the Patch Test in order.",
+     "a": [
+      "Hide ten beans in each bowl of rice and stir",
+      "Set the bowls in a ring",
+      "Pick beans, and walk once round a chair after each bowl",
+      "Write the beans collected"
+     ],
+     "why": "The bowls must be ready before picking, and the count is written at the end of the run.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Why do we swap picker and timekeeper, and run each rule twice?",
+     "lines": 2,
+     "a": "Practice makes a picker better and luck changes, so swapping and repeating show what the rule does.",
+     "why": "Mixing order and people spreads the effect of practice and luck.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a graph with time in a bowl across and total beans up. Show a line that rises fast, then flattens.",
+     "a": "A curved line that is steep at the start and nearly flat at the end.",
+     "why": "The first beans are easy and the last ones are slow, so the line flattens.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A bird feeds in the open and keeps looking up. Where does she probably leave more food behind?",
+     "opts": [
+      "In the open place",
+      "Under a bush",
+      "In a place with no hunters",
+      "Nowhere"
+     ],
+     "a": 0,
+     "why": "Time spent looking up is time not spent eating, so more food is left in a risky place.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Should a village let anyone cut firewood from its grove?",
+     "views": [
+      {
+       "who": "Some villagers",
+       "says": "Anyone who needs wood should take it, because the grove belongs to everyone."
+      },
+      {
+       "who": "Elders who keep the grove",
+       "says": "Cutting is limited, because a grove used by everyone without limits can be used up."
+      }
+     ],
+     "ask": "What rule might both sides accept?",
+     "a": "Answers vary. A good answer suggests a limit, such as fallen wood only, or a share for each family.",
+     "why": "Both views care about the village. A limit protects the grove for later.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A bird gets 9 units, then 3 (made up). The walk takes 1 minute. What is her rate if she stays 2 minutes?",
+     "a": "4",
+     "why": "9 + 3 = 12 units over 2 + 1 = 3 minutes. 12 ÷ 3 = 4 a minute.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A copy is safer when copies are more common than the real thing.",
+     "a": false,
+     "why": "False. Hunters learn that the look means a good meal, and the copy is eaten.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A prey animal has an eyespot pattern that makes a bird pause for a moment. What does the pause give her?",
+     "opts": [
+      "A new pair of wings",
+      "A bright colour",
+      "A moment to escape",
+      "A safer nest"
+     ],
+     "a": 2,
+     "why": "A startled hunter may hesitate, which gives the prey time to get away.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A hungry animal and a well-fed animal reach an open place. Who takes more risk, and why?",
+     "lines": 2,
+     "a": "The hungry animal, because she has more to lose by not eating.",
+     "why": "Hunger raises the cost of not feeding, so the risk is more worth taking.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Odd one out: bitter butterfly, harmless copy, wasp with yellow bands, firefly copying a signal to catch a meal.",
+     "a": "The firefly, because she is a hunter using a false signal. The others are prey using looks to be left alone.",
+     "why": "Aggressive mimicry is for catching food. The others are for staying safe.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Rates, risk and copies (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A big grub takes 4 seconds for 8 units. A small one takes 1 second for 3 (made up). Which gives more a second?",
+     "opts": [
+      "The big grub, 2 a second against 1",
+      "The small grub, 3 a second against 2",
+      "They give the same",
+      "The big grub, because it is bigger"
+     ],
+     "a": 1,
+     "why": "8 ÷ 4 = 2 a second. 3 ÷ 1 = 3 a second. A small quick meal can beat a big slow one.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "According to the leaving rule, a forager should leave a patch when the food coming in falls to what?",
+     "opts": [
+      "Zero",
+      "Half of what she began with",
+      "The average rate for the whole area, including travel",
+      "The rate of the first minute"
+     ],
+     "a": 2,
+     "why": "The rule says to leave when staying no longer beats the average of the whole trip, including the walk.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "Gains are 12, 6, 3 and 1 units in minutes 1 to 4 (made up). The walk takes 2 minutes. What is her best rate?",
+     "a": "4.5",
+     "why": "Stay 1: 12 ÷ 3 = 4. Stay 2: 18 ÷ 4 = 4.5. Stay 3: 21 ÷ 5 = 4.2. Stay 4: 22 ÷ 6 = 3.7. The best is 4.5.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "In the Patch Test, you can be sure that Rule B will beat Rule A every time.",
+     "a": false,
+     "why": "False. Luck and practice matter, so Rule B usually wins but not always.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Why does the picker walk round the chair? How does a longer walk change the best time to leave?",
+     "lines": 2,
+     "a": "The walk stands for travel time between patches. With a longer walk, the best time to stay in each bowl gets longer.",
+     "why": "A costlier move makes it worth staying longer in each patch.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each by how much food is left behind.",
+     "cats": [
+      "More left behind",
+      "Less left behind"
+     ],
+     "items": [
+      [
+       "A moonlit open spot",
+       "More left behind"
+      ],
+      [
+       "A spot under a bush",
+       "Less left behind"
+      ],
+      [
+       "A well-fed animal in the open",
+       "More left behind"
+      ],
+      [
+       "A hungry animal in the open",
+       "Less left behind"
+      ]
+     ],
+     "a": "as given",
+     "why": "A risky place or a full stomach makes a forager leave more. Hunger or cover makes her stay longer.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each animal to what she does.",
+     "pairs": [
+      [
+       "Plain Tiger butterfly",
+       "bitter, with warning colours"
+      ],
+      [
+       "Common Mormon female",
+       "harmless, copies the Rose"
+      ],
+      [
+       "Photuris firefly",
+       "copies a signal to catch a meal"
+      ],
+      [
+       "Peacock butterfly",
+       "flashes eyespots at a bird"
+      ]
+     ],
+     "a": "pairs as given",
+     "why": "Each uses looks or signals in a different way.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put Müller's sum in order.",
+     "a": [
+      "A young bird must eat 10 butterflies to learn a pattern",
+      "Two bitter species look different, so each loses 10",
+      "Two bitter species look alike, so the bird needs 10 in all",
+      "Each species loses about 5"
+     ],
+     "why": "The bird needs 10 in all when the look is shared, so each species loses about half.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Bag A: 9 toxic and 1 copy. Bag B: 1 toxic and 9 copies. In which does a bird learn the pattern means food?",
+     "opts": [
+      "Bag B",
+      "Bag A",
+      "Both",
+      "Neither"
+     ],
+     "a": 0,
+     "why": "In Bag B, most butterflies with the pattern are tasty, so the bird learns they are food.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Do animals 'calculate' the best choice?",
+     "views": [
+      {
+       "who": "Some researchers",
+       "says": "Models predict well for crabs and great tits, so the rules in the animals fit the sums."
+      },
+      {
+       "who": "Other researchers",
+       "says": "Models fail when animals have other needs, so the sums leave out too much."
+      }
+     ],
+     "ask": "How might both be partly right?",
+     "a": "Answers vary. A good answer says models are useful tools that sometimes fail, and the failures show what else matters.",
+     "why": "A model that is sometimes wrong is still useful, since the failures show what else matters.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A bird who acts hurt to lead a hunter from her nest is making a ____ display.",
+     "a": [
+      "distraction"
+     ],
+     "why": "A distraction display draws the hunter away from the eggs or chicks.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Give one example of a rule people make to leave some behind in a shared patch.",
+     "lines": 2,
+     "a": "A sacred grove where cutting is limited, a pasture where cows graze one part at a time, or a fishing season.",
+     "why": "Rules help a shared patch last.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "How many orders are there for visiting 6 flowers once each?",
+     "a": "720",
+     "why": "6 × 5 × 4 × 3 × 2 × 1 = 720.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Scientists agree exactly how much a plover understands when she leads a hunter from her nest.",
+     "a": false,
+     "why": "False. Scientists still argue about how much she understands.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a table for the Patch Test: rules down the side, runs across the top, and where the beans go.",
+     "a": "A table with Rules A, B, C and D as rows, and runs 1 and 2 as columns, with room for beans.",
+     "why": "A clear table makes the comparison easy.",
+     "outcome": 2
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty claims and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A model of the best diet fails for a grazing animal who needs salt. What does this show?",
+     "opts": [
+      "The model is useless",
+      "Grazers do not choose",
+      "The model left out a need",
+      "Salt is not food"
+     ],
+     "a": 2,
+     "why": "Failures of a model show what the model left out.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Patches X and Y both give 6, 4, 2, 1. The walk is 1 minute at X, 4 at Y. Where should she stay longer?",
+     "opts": [
+      "Patch Y, because the walk is longer",
+      "Patch X",
+      "Neither",
+      "Both the same"
+     ],
+     "a": 0,
+     "why": "Best stay for X is 2 minutes and for Y is 3 minutes. A longer walk makes staying longer pay.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "In Patch X above, what is the best rate in units a minute, to one decimal place?",
+     "a": "3.3",
+     "why": "Stay 1: 6 ÷ 2 = 3.0. Stay 2: 10 ÷ 3 = 3.3. Stay 3: 12 ÷ 4 = 3.0. Stay 4: 13 ÷ 5 = 2.6. The best is 3.3.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A false signal can work only while the true signals are common.",
+     "a": true,
+     "why": "True. A copy is safe only because hunters have learned the real warning.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Explain why two bitter species that look alike each lose fewer butterflies than if they look different.",
+     "lines": 3,
+     "a": "A bird must eat about 10 to learn a pattern. With one shared pattern, she learns after 10 in all, so each species loses about 5.",
+     "why": "A shared look splits the cost of teaching the bird.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "How could scientists test whether a mimic octopus fools hunters?",
+     "opts": [
+      "Ask the octopus",
+      "Show real hunters the octopus and see whether they avoid her",
+      "Watch her from far away",
+      "Count her arms"
+     ],
+     "a": 1,
+     "why": "To count as mimicry, a copy must fool an audience. That needs a test with real hunters.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Is a mimic a liar?",
+     "views": [
+      {
+       "who": "One view",
+       "says": "Yes, because she sends a false signal to fool someone."
+      },
+      {
+       "who": "Another view",
+       "says": "No, because a butterfly is a body with a pattern. 'Lie' is a human word for something people choose."
+      }
+     ],
+     "ask": "Which is closer to what you think, and why?",
+     "a": "Answers vary. A good answer separates what the animal does from the human idea of lying.",
+     "why": "Both views describe the same facts. The question is which word fits.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "The amount of food left in a patch before an animal moves on is called the giving-up ____.",
+     "a": [
+      "density"
+     ],
+     "why": "More is left in a place that feels risky.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A school canteen has one tray of sweets and ten children. Write one fair rule that leaves some for everyone.",
+     "lines": 2,
+     "a": "Each child takes one, and the tray is passed round once before anyone takes a second.",
+     "why": "A rule can keep a shared patch from running out.",
+     "outcome": 6
+    },
+    {
+     "t": "order",
+     "p": "Order the stays from best rate to worst: gains 9, 5, 2, 1 and a 3 minute walk.",
+     "a": [
+      "Stay 2 minutes",
+      "Stay 3 minutes",
+      "Stay 4 minutes",
+      "Stay 1 minute"
+     ],
+     "why": "Rates: stay 2 is 2.8, stay 3 is 2.67, stay 4 is 2.43, stay 1 is 2.25 a minute.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each prey trick to an example.",
+     "pairs": [
+      [
+       "Eyespots",
+       "a peacock butterfly"
+      ],
+      [
+       "Dropping the tail",
+       "a house gecko"
+      ],
+      [
+       "High leaps with four feet",
+       "a gazelle or blackbuck"
+      ],
+      [
+       "A drooping wing display",
+       "a plover or lapwing"
+      ]
+     ],
+     "a": "pairs as given",
+     "why": "These are four different prey tricks.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "If Rule B beats Rule A in one run, you can be sure leaving early is always better.",
+     "a": false,
+     "why": "False. One run can be luck. You need many runs.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A forager has a safe spot with little food and a risky spot with much. When might she choose the risky one?",
+     "opts": [
+      "When she is well fed",
+      "Never",
+      "When the safe spot has more food",
+      "When she is very hungry"
+     ],
+     "a": 3,
+     "why": "Hunger makes the risk more worth taking.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw two bags: 9 bad-tasting and 1 copy, and 1 bad-tasting and 9 copies. Show what a bird learns from each.",
+     "a": "Two bags with dots and plain beads, and a bird avoiding the first and eating from the second.",
+     "why": "Copies are safe only when the real thing is common.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "A friend says, 'Bees are good at maths because they choose short routes.' How would you answer?",
+     "lines": 2,
+     "a": "Bees learn short routes by trying and remembering which trip was shorter. They do not do sums.",
+     "why": "A good route can come from learning and memory, with no counting.",
+     "outcome": 0
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "In optimal foraging, what does 'best' mean?",
+   "opts": [
+    "Best in every way, always",
+    "Best under a stated rule",
+    "The biggest meal at any cost",
+    "The choice that is safest for everyone"
+   ],
+   "a": 1,
+   "why": "'Optimal' always depends on a rule we state, such as most food each minute. It is a tool for prediction.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A student says, 'Optimal foraging means a bee does sums.' What is a better view?",
+   "opts": [
+    "The bee counts nectar in her head",
+    "Bees cannot choose anything",
+    "Models describe plants, not animals",
+    "A model guesses the rule her body follows"
+   ],
+   "a": 3,
+   "why": "Models are tools for guessing the rules shaped over generations. The bee does not need to calculate.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A flower gives 7, 5, 1 and 0 units (made up). The walk takes 2 minutes. How long should she stay?",
+   "opts": [
+    "2 minutes",
+    "1 minute",
+    "3 minutes",
+    "4 minutes"
+   ],
+   "a": 0,
+   "why": "Stay 1: 7 ÷ 3 = 2.3. Stay 2: 12 ÷ 4 = 3.0. Stay 3: 13 ÷ 5 = 2.6. Stay 4: 13 ÷ 6 = 2.2. The best is 2 minutes.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "The walk to the next flower gets longer. What happens to the best time to stay?",
+   "opts": [
+    "It gets shorter",
+    "It stays the same",
+    "It gets longer",
+    "She should never leave"
+   ],
+   "a": 2,
+   "why": "A long walk makes each move more costly, so a patch is worth more time before she leaves.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "In the Patch Test, Rule B beat Rule A once and lost once. What is the best next step?",
+   "opts": [
+    "Say Rule A is better",
+    "Repeat it and swap pickers",
+    "Stop, since the test failed",
+    "Change the beans"
+   ],
+   "a": 1,
+   "why": "A single run can be luck. Repeating and swapping show what the rule really does.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "In the Patch Test, why does the picker walk once round a chair after each bowl?",
+   "opts": [
+    "It helps her find beans",
+    "It gives her a rest",
+    "It is a way to count",
+    "It stands for travel time to the next patch"
+   ],
+   "a": 3,
+   "why": "Travel takes time, and that cost is part of the choice of when to leave.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A forager leaves more food behind in an open place than under cover. What does this suggest?",
+   "opts": [
+    "The open place feels riskier, so she feeds less there",
+    "She likes open places more",
+    "There was no food in the open place",
+    "Cover makes food taste bad"
+   ],
+   "a": 0,
+   "why": "Time spent watching for hunters is time not spent feeding, so more food is left in a risky place.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why might a very hungry animal take more risks than a well-fed one?",
+   "opts": [
+    "She is braver by nature",
+    "She cannot see danger",
+    "She has more to lose by not eating",
+    "She does not need to eat"
+   ],
+   "a": 2,
+   "why": "Hunger makes the cost of not eating bigger, so the risk is more worth taking.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A butterfly has bright orange and black wings and tastes bitter. What do the colours do?",
+   "opts": [
+    "They hide her from everyone",
+    "They warn hunters who have tried her before",
+    "They make her taste bitter",
+    "They help her find a mate only"
+   ],
+   "a": 1,
+   "why": "Bright colours warn hunters who have learned that the pattern means a bad meal.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A harmless butterfly looks like a bad-tasting one. When is she safest?",
+   "opts": [
+    "When copies are more common than the real kind",
+    "When there are no hunters",
+    "When she is the brightest",
+    "When the bad-tasting kind is common"
+   ],
+   "a": 3,
+   "why": "A hunter who often meets the real bad-tasting kind learns to avoid the pattern, and the copy gets the benefit.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Two bad-tasting species look alike. Why does this help both?",
+   "opts": [
+    "A hunter learns one pattern, so each loses fewer",
+    "They taste better together",
+    "They hide from each other",
+    "They breed together"
+   ],
+   "a": 0,
+   "why": "A hunter must eat some before she learns. When two species share a pattern, they share that cost.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Which statement about prey tricks, such as eyespots, is fair?",
+   "opts": [
+    "Scientists know exactly why",
+    "Scientists think they do not work",
+    "Scientists agree they work and argue about exactly why",
+    "Prey choose them by calculation"
+   ],
+   "a": 2,
+   "why": "Several tricks have been tested and seem to work. How and why exactly is still argued.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A parent bird acts hurt and leads a hunter away from her nest. What do scientists argue about?",
+   "opts": [
+    "Whether the nest exists",
+    "How much she understands about what the hunter will do",
+    "Whether hunters eat eggs",
+    "Whether the display works every time"
+   ],
+   "a": 1,
+   "why": "The display seems to work. How much the bird plans is not known.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "In the Shared Bowl game, every player takes as much as she can each round. What happens?",
+   "opts": [
+    "The bowl stays full",
+    "The bowl doubles each round",
+    "Nobody takes anything",
+    "The bowl runs out in a few rounds"
+   ],
+   "a": 3,
+   "why": "When everyone takes all she can, there is too little left to double, and the bowl is used up.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Why have some communities made rules about taking from a forest?",
+   "opts": [
+    "A patch can be used up if each takes all",
+    "Forests grow faster with fewer people",
+    "Rules make trees taller",
+    "Nobody wants to take anything"
+   ],
+   "a": 0,
+   "why": "A shared patch can be used up when each user takes all she can. Rules help it last.",
+   "outcome": 6
+  }
+ ],
+ "applications": [
+  "Fishers, graziers and foresters in many places use seasons and shares so that a pond, a pasture or a forest is not used up. Sacred groves in Kodagu and Kerala work in this way.",
+  "Gardeners who plant flowering shrubs in clumps with gaps between know that bees visit a clump for a while and then move on.",
+  "Road designers who put reflective stripes on poles are using the idea of warning colours, with bright, simple patterns that drivers learn once.",
+  "Medicine bottles and hot-water signs use red and black or yellow and black, which people learn as warnings across places.",
+  "Wildlife watchers keep away from nests, because a parent bird who leaves to lead them off cannot feed or warm her chicks."
+ ],
+ "spotted": [
+  {
+   "text": "Watch a bee or a butterfly at a flowering shrub. Notice how long she stays on one flower head before she leaves for the next. Keep your distance and do not touch her.",
+   "art": "A bee on a flower head with a second flower nearby."
+  },
+  {
+   "text": "Watch pigeons or crows at a busy road corner. Notice how often they look up while eating, and whether they feed longer on a quiet roof. Keep your distance and put out no food.",
+   "art": "A pigeon on a road corner looking up and another on a quiet roof."
+  },
+  {
+   "text": "At a garden or park, look for a butterfly with bold orange and black wings. Notice whether she flies slowly and does not hurry away, as a bitter-tasting kind may.",
+   "art": "An orange and black butterfly flying slowly over a garden path."
+  },
+  {
+   "text": "Look for a hoverfly on a flower. Notice its yellow and black stripes. Notice that it is not a wasp.",
+   "art": "A hoverfly on a flower with wasp-like stripes."
+  },
+  {
+   "text": "Look at a sign with red and black or yellow and black stripes, such as on a road or a hot-water tap. Notice that you know it is a warning without reading it.",
+   "art": "A hot-water tap with a yellow and black warning sticker."
+  }
+ ],
+ "ask_kids": [
+  "When have you left food on your plate on purpose? Why did you decide to stop?",
+  "If you had to pick fruit from a tree and the best fruit was far away, how long would you stay at each tree?",
+  "Which signs do you know without reading them? How did you learn them?",
+  "What rule does your class or building have for sharing something so that it does not run out?"
+ ],
+ "jokes": [
+  {
+   "j": "Why is the last bean in the bowl the most expensive?",
+   "a": "It costs the most time."
+  },
+  {
+   "j": "What is a forager's favourite rule?",
+   "a": "Leave while the going is good."
+  },
+  {
+   "j": "Why are Common Mormons good at hide and seek?",
+   "a": "They look like somebody else."
+  },
+  {
+   "j": "What is good about two bitter butterflies sharing one pattern?",
+   "a": "A bird needs only one lesson."
+  },
+  {
+   "j": "What is the chair for in the Patch Test?",
+   "a": "It makes the walk between patches."
+  },
+  {
+   "j": "What do you get if you empty every bowl?",
+   "a": "A tired picker and a lot of rice."
+  },
+  {
+   "j": "How does a slime mould make a map?",
+   "a": "She spreads out and keeps what works."
+  },
+  {
+   "j": "How many orders can a bee visit five flowers in?",
+   "a": "120, which is why she learns a short way."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A forager gets 5, 4, 3 and 1 units in minutes 1 to 4 (made up). The walk to the next patch takes 2 minutes. Work out the rate for staying 1, 2, 3 and 4 minutes. Which is best?",
+   "answer": "1.67, 2.25, 2.4 and 2.17 a minute. Staying 3 minutes is best",
+   "explain": "Stay 1: 5 ÷ 3 = 1.67. Stay 2: 9 ÷ 4 = 2.25. Stay 3: 12 ÷ 5 = 2.4. Stay 4: 13 ÷ 6 = 2.17.",
+   "math_unit": "math.ratio.rate.L5",
+   "how": "g1",
+   "context": "In Leave or Stay you worked out the best time to leave a patch.",
+   "why_maths": "A rate for the whole trip, including the walk, shows why the best stay is not the longest."
+  },
+  {
+   "problem": "A bee visits 5 flowers in some order. How many different orders are there? How many for 6 flowers? How many for 10?",
+   "answer": "120, 720 and 3,628,800",
+   "explain": "5 × 4 × 3 × 2 × 1 = 120. 6 × 120 = 720. 10 × 9 × 8 × 7 × 6 × 5 × 4 × 3 × 2 × 1 = 3,628,800.",
+   "math_unit": "math.number-sense.factorials.L5",
+   "how": "e1",
+   "context": "A bee choosing a route among many flowers faces a very large number of choices.",
+   "why_maths": "The number of orders grows very fast, which is why trying them all is not possible and a bee learns a good route by trial."
+  },
+  {
+   "problem": "In a bag of 10 butterflies, a bird eats beans until she meets a bad one. In Bag A there are 9 bad and 1 copy. In Bag B there are 1 bad and 9 copies. On average, how many copies does she eat in each bag?",
+   "answer": "About 0.1 in Bag A and about 4.5 in Bag B",
+   "explain": "In Bag A the copy is eaten only if it comes first, which has a chance of 1 in 10, so about 0.1. In Bag B the bad one is equally likely in any of 10 places, and she eats the copies before it, which averages 4.5.",
+   "math_unit": "math.data.probability.L5",
+   "how": "a1",
+   "context": "In Be the Bird you drew beans from two bags.",
+   "why_maths": "Chance and averages show why a copy is safe only when the bad-tasting kind is common."
+  },
+  {
+   "problem": "A shared bowl holds 20 beans and doubles after each round, up to 20. Three players take 6 beans each in round 1. How many beans are left to double? What is in the bowl for round 2? If they each take 3 every round instead, what is in the bowl at the end of each round?",
+   "answer": "2 beans left, so 4 in round 2. With 3 each, the bowl returns to 20 every round",
+   "explain": "3 × 6 = 18 taken, leaving 2. Doubled, that is 4. With 3 each, 9 are taken, leaving 11, which doubles to 22 and stops at 20.",
+   "math_unit": "math.arithmetic.multiplication.L5",
+   "how": "a2",
+   "context": "In The Shared Bowl you saw what happens when everyone takes all she can.",
+   "why_maths": "A doubling bowl shows that a small change in how much is taken makes the difference between a bowl that lasts and one that runs out."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.animal-behaviour.L5",
+  "title": "Every Creature Has a Way",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "How bees choose where to feed",
+   "channel": "to be chosen: BBC, TED-Ed or SciShow Kids",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a bee moves from flower to flower and when she leaves.",
+   "check": "Find a short clip for children. Check the title and description."
+  },
+  {
+   "title": "Butterflies that copy other butterflies",
+   "channel": "to be chosen: an Indian nature channel or BBC",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the Common Mormon and the Crimson Rose, and how a copy looks.",
+   "check": "Check that the film names Indian butterflies, and shows no harm to animals."
+  },
+  {
+   "title": "Sacred groves of India",
+   "channel": "to be chosen: an Indian conservation channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how communities keep a patch of forest with rules.",
+   "check": "Check that the film names the place and the community."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-beans",
+   "item": "A packet of dry rajma or chana, about ₹30 to ₹60, or a handful of any large dry beans.",
+   "kind": "household",
+   "why": "For the Patch Test, the Giving-Up Test, Be the Bird and the Shared Bowl. Do not eat the raw beans.",
+   "url": "https://www.amazon.in/s?k=rajma+500g",
+   "used_in": [
+    "e1",
+    "e2",
+    "a1",
+    "a2"
+   ]
+  },
+  {
+   "id": "b-notebook",
+   "item": "A small notebook and a pencil, about ₹40.",
+   "kind": "stationery",
+   "why": "For tables and the Patch Watch.",
+   "url": "https://www.amazon.in/s?k=pocket+notebook",
+   "used_in": [
+    "e1",
+    "e2",
+    "a1",
+    "a2",
+    "p1",
+    "c1"
+   ]
+  },
+  {
+   "id": "b-cards",
+   "item": "Card sheets or thick paper for printing, about ₹50 for 10 sheets.",
+   "kind": "stationery",
+   "why": "For the 16 Leave or Stay cards, and the warning signs in the challenge.",
+   "url": "https://www.amazon.in/s?k=a4+card+sheets",
+   "used_in": [
+    "g1",
+    "c1"
+   ]
+  },
+  {
+   "id": "b-pencils",
+   "item": "Coloured pencils or markers, about ₹60 for a pack.",
+   "kind": "stationery",
+   "why": "For the warning signs in the challenge.",
+   "url": "https://www.amazon.in/s?k=colour+pencils",
+   "used_in": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b-katori",
+   "item": "Six small steel katoris, about ₹30 each, or six small bowls from the kitchen.",
+   "kind": "household",
+   "why": "For the Patch Test, one bowl for each patch.",
+   "url": "https://www.amazon.in/s?k=small+steel+katori",
+   "used_in": [
+    "e1",
+    "e2"
+   ]
+  },
+  {
+   "id": "b-binoculars",
+   "item": "Small binoculars, about ₹600 to ₹1,200, optional.",
+   "kind": "tool",
+   "why": "For the Patch Watch, to watch from far enough away.",
+   "url": "https://www.amazon.in/s?k=kids+binoculars",
+   "used_in": [
+    "p1"
+   ]
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Why do we not always eat the very last grain on the plate?",
+   "a": "The last grains take a long time to pick up, and we may want to do something else."
+  },
+  {
+   "q": "Name a bright animal who tastes bad to hunters.",
+   "a": "Examples are a Plain Tiger butterfly or a monarch."
+  },
+  {
+   "q": "What is a copy in nature?",
+   "a": "A harmless animal who looks like a harmful one, such as a hoverfly that looks like a wasp."
+  },
+  {
+   "q": "If 12 units come in 3 minutes, what is the rate in a minute?",
+   "a": "4 units a minute."
+  },
+  {
+   "q": "Why should we not feed wild animals?",
+   "a": "They learn to expect it, and it changes how they behave and can put them in danger."
+  },
+  {
+   "q": "What does 'share' mean when many people use one patch?",
+   "a": "Each takes a part, so there is something left for others and for later."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "g1",
+   "e2",
+   "story",
+   "big_questions",
+   "cards"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz",
+   "story",
+   "summary",
+   "terms",
+   "how_we_found_out",
+   "e2",
+   "ws-core",
+   "g1",
+   "a1",
+   "a2",
+   "agreed",
+   "challenging",
+   "videos",
+   "ws-stretch",
+   "c1",
+   "p1",
+   "big_questions",
+   "ws-challenge",
+   "open_questions"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1",
+   "ws-core"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }
