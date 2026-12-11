@@ -472,7 +472,7 @@
    "Menaka looked from one to the other. 'The sea sent its message by waves. The satellite sent its message by light, and the weather office by radio. Which came first?'",
    "'The light came first,' said Ayesha. 'It crossed from space in a flash. The radio came second. The wave came last, and it still came before the storm.'",
    "'And each one told us only a part,' said Menaka slowly.",
-   "That night the boats were hauled up the beach and tied to the palmyra posts. The swell grew until the surf could be heard from the village. On the second day the wind rose, the rain came sideways and the lake turned grey. On the third morning the sky was washed and the storm had passed to the north. No boat was lost.",
+   "That night the boats were hauled up the beach and tied to the palmyra posts. The swell grew until the surf could be heard from the village. On the second day the wind rose, the rain came sideways and the lake turned grey. On the third morning the sky was washed and the storm had passed to the north. No boat was lost. Old Hasan said nothing, but he brought Kuppamma a cup of tea.",
    "On the far side of the lake, across the water, a rocket stood on its pad at Sriharikota, waiting for another day. Menaka stood at the shore once more, with her notebook. She counted the waves for a long time. 'Seventeen,' she wrote. And under it she wrote: today the news came by three roads, light and radio and sea, and not one road told it all."
   ],
   "epiphany": "A storm sends its news by different messengers that travel at different speeds, and each messenger tells only part. The fisherwoman's swell and the satellite's picture together say more than either alone.",
@@ -574,21 +574,26 @@
    "why_open": "The far side has thicker crust and far fewer dark plains. Ideas include a huge early crash and the heat of the young Earth. No idea has been proved."
   }
  ],
- "sources": [
-  "Rodell, M., Velicogna, I. and Famiglietti, J. S., 'Satellite-based estimates of groundwater depletion in India', Nature 460, 2009.",
-  "Lehmann, I., 'P prime', Publications du Bureau Central Séismologique International, 1936. Oldham, R. D., 'The constitution of the interior of the Earth, as revealed by earthquakes', Quarterly Journal of the Geological Society 62, 1906.",
-  "Stähler, S. C. and others, 'Seismic detection of the Martian core', Science 373, 2021.",
-  "Morabito, L. A., Synnott, S. P., Kupferman, P. N. and Collins, S. A., 'Discovery of currently active extraterrestrial volcanism', Science 204, 1979.",
-  "Iess, L. and others, 'The tides of Titan', Science 337, 2012.",
-  "Cavendish, H., 'Experiments to determine the density of the Earth', Philosophical Transactions of the Royal Society 88, 1798.",
-  "Bogard, D. D. and Johnson, P., 'Martian gases in an Antarctic meteorite?', Science 221, 1983.",
-  "Ashby, N., 'Relativity in the Global Positioning System', Living Reviews in Relativity 6, 2003.",
-  "Christy, J. W. and Harrington, R. S., 'The satellite of Pluto', The Astronomical Journal 83, 1978.",
-  "ISRO and NASA mission pages for Chandrayaan-3, Mangalyaan, NISAR and the GRACE missions; the National Aeronautics and Space Administration page on Cassini and Voyager.",
-  "Founder material: the Class 3 and Class 4 units on exploring space were built on and not repeated. The ideas of falling sideways, climbing to the Moon in small steps, telescopes, light delay, space junk and who owns the Moon are pointed to and not told again."
- ],
+ "sources": {
+  "founder": [
+   "the Class 3 and Class 4 units on exploring space were built on and not repeated. The ideas of falling sideways, climbing to the Moon in small steps, telescopes, light delay, space junk and who owns the Moon are pointed to and not told again.",
+   "DeepKids principles: many views, India first, underdogs credited, say where science runs out."
+  ],
+  "science": [
+   "Rodell, M., Velicogna, I. and Famiglietti, J. S., 'Satellite-based estimates of groundwater depletion in India', Nature 460, 2009.",
+   "Lehmann, I., 'P prime', Publications du Bureau Central Séismologique International, 1936. Oldham, R. D., 'The constitution of the interior of the Earth, as revealed by earthquakes', Quarterly Journal of the Geological Society 62, 1906.",
+   "Stähler, S. C. and others, 'Seismic detection of the Martian core', Science 373, 2021.",
+   "Morabito, L. A., Synnott, S. P., Kupferman, P. N. and Collins, S. A., 'Discovery of currently active extraterrestrial volcanism', Science 204, 1979.",
+   "Iess, L. and others, 'The tides of Titan', Science 337, 2012.",
+   "Cavendish, H., 'Experiments to determine the density of the Earth', Philosophical Transactions of the Royal Society 88, 1798.",
+   "Bogard, D. D. and Johnson, P., 'Martian gases in an Antarctic meteorite?', Science 221, 1983.",
+   "Ashby, N., 'Relativity in the Global Positioning System', Living Reviews in Relativity 6, 2003.",
+   "Christy, J. W. and Harrington, R. S., 'The satellite of Pluto', The Astronomical Journal 83, 1978.",
+   "ISRO and NASA mission pages for Chandrayaan-3, Mangalyaan, NISAR and the GRACE missions; the National Aeronautics and Space Administration page on Cassini and Voyager."
+  ]
+ },
  "playtest": {
-  "note": "Not tried at home. The main investigation is done on a table, with sealed containers, and needs no flame, no mains electricity and no looking at the Sun. A grown-up prepares the jars out of the child's sight. Use plastic or steel containers, never glass. Marbles, nuts and other small parts are a choking risk for under-5s, so use larger items such as a steel spoon or a wooden spoon for any family with a younger child. The orbit and weighing sums have been computed by program: the Earth's mass from the Moon comes out at 6.03 followed by 24 zeros kilograms, and Jupiter's from Io at 1.90 followed by 27 zeros. Videos are still to be found.",
+  "note": "Not tried at home. The Sealed Jar Survey is done at a table with sealed tubs, uses no flame, no mains electricity and no looking at the Sun, and a grown-up prepares the jars out of sight. Use plastic or steel containers, never glass, and items too big to swallow for homes with a child under 5. The whirled moon test depends on a steady string and a soft bag, and a parent should say 'usually': by program, 100, 200 and 400 gram pulls on a 50 gram bag at 40 centimetres give about 9, 6.3 and 4.5 seconds for 10 laps. The three-circles map was checked by program: the satellites at (8,18), (0,0) and (20,6) with distances 12, 10 and 12 fix the spot (8,6). The rover map was solved by program: the shortest message has 9 commands. Videos are still to be found.",
   "main_investigation": "The Sealed Jar Survey: a grown-up seals three opaque containers, each holding a different mystery (for example, water and a spoon, dry rice and a steel nut, and a ball of foil in air). The child acts as a space agency and may use only four missions. Flyby: look and lift once. Orbiter: roll it on the floor and tilt it. Lander: shake it and listen with an ear against a cup. Weigh: compare weights on a kitchen scale or a hand balance. After each mission the child writes one clue and a guess. Then they open the jar to check. They see that no single mission gave the answer, and that the clues together did. Backup: if the grown-up has few containers, use two, and repeat with different contents on another day.",
   "verify": [
    "Counts of moons for Jupiter and Saturn change often. Check the latest count and keep the words 'more than'.",
@@ -618,7 +623,31 @@
    "The claims about the number of working satellites, the share held by one company and IN-SPACe's start in 2020.",
    "The geoid low south of India of about 100 metres, the ISS loss of about 2 km a month, the Voyager crossings of 2012 and 2018, and the lengthening of the day by about 2 thousandths of a second a century.",
    "The details of SRM University's 2011 satellite and of KalamSAT in 2017, and that it flew on a small rocket.",
-   "The wording of Rig Veda 1.164.46, Thirukkural 423 and Udana 6.4."
+   "The wording of Rig Veda 1.164.46, Thirukkural 423 and Udana 6.4.",
+   "The orbit heights, laps and weights in Which Orbit? and the orbit ladder: space station about 400 km and about 92 minutes, navigation about 20,200 km and about 12 hours, high ring about 35,786 km and 1 day. NavIC's mix of geostationary and geosynchronous satellites.",
+   "That GRACE flew low and over the poles, and that NISAR flies in a low polar orbit and scans the land about every 12 days.",
+   "Mars radio delay of about 3 to 22 minutes, Moon laser round trip of about 2.6 seconds and Voyager 1 delay of more than 20 hours.",
+   "Swell periods of more than 10 seconds usually come from distant storms.",
+   "QR codes and CDs use error-correcting codes of the kind used in deep space.",
+   "Jupiter's mass of about 318 Earth masses.",
+   "The Mars Climate Orbiter loss in 1999 from a units mix-up.",
+   "The whirled moon times and a pen barrel as the tube.",
+   "The orbit heights, laps and weights in Which Orbit? and the orbit ladder: space station about 400 km and about 92 minutes, navigation about 20,200 km and about 12 hours, high ring about 35,786 km and 1 day. NavIC's mix of geostationary and geosynchronous satellites.",
+   "That GRACE flew low and over the poles, and that NISAR flies in a low polar orbit and scans the land about every 12 days.",
+   "Mars radio delay of about 3 to 22 minutes, Moon laser round trip of about 2.6 seconds and Voyager 1 delay of more than 20 hours.",
+   "Swell periods of more than 10 seconds usually come from distant storms.",
+   "QR codes and CDs use error-correcting codes of the kind used in deep space.",
+   "Jupiter's mass of about 318 Earth masses.",
+   "The Mars Climate Orbiter loss in 1999 from a units mix-up.",
+   "The whirled moon times and a pen barrel as the tube.",
+   "The orbit heights, laps and weights in Which Orbit? and the orbit ladder: space station about 400 km and about 92 minutes, navigation about 20,200 km and about 12 hours, high ring about 35,786 km and 1 day. NavIC's mix of geostationary and geosynchronous satellites.",
+   "That GRACE flew low and over the poles, and that NISAR flies in a low polar orbit and scans the land about every 12 days.",
+   "Mars radio delay of about 3 to 22 minutes, Moon laser round trip of about 2.6 seconds and Voyager 1 delay of more than 20 hours.",
+   "Swell periods of more than 10 seconds usually come from distant storms.",
+   "QR codes and CDs use error-correcting codes of the kind used in deep space.",
+   "Jupiter's mass of about 318 Earth masses.",
+   "The Mars Climate Orbiter loss in 1999 from a units mix-up.",
+   "The whirled moon times and a pen barrel as the tube."
   ],
   "flashcard_words": [
    "satellite",
@@ -652,5 +681,2331 @@
    "radio waves",
    "swell"
   ]
- }
+ },
+ "terms": [
+  {
+   "term": "Satellite",
+   "meaning": "A body that goes round a bigger body because of the bigger body's pull. It can be natural or made by people.",
+   "example": "The Moon is a natural satellite of the Earth, and the space station is a satellite made by people.",
+   "art": "The Earth with the Moon and a small spacecraft on orbits round it."
+  },
+  {
+   "term": "Natural satellite",
+   "meaning": "A moon: a satellite that nature made and not people.",
+   "example": "Jupiter has more than 90 known natural satellites.",
+   "art": "A planet with several moons of different sizes round it."
+  },
+  {
+   "term": "Artificial satellite",
+   "meaning": "A satellite built by people and carried up by a rocket.",
+   "example": "Aryabhata was India's first artificial satellite.",
+   "art": "A small box with panels going round the Earth."
+  },
+  {
+   "term": "Orbit",
+   "meaning": "The curved path a satellite follows round a bigger body, held by its pull.",
+   "example": "The Moon's orbit round the Earth takes about 27 days.",
+   "art": "A ring round a planet with a small ball on it."
+  },
+  {
+   "term": "Tidal heating",
+   "meaning": "The warming of a moon by the changing pull of its planet, which squeezes and stretches the moon.",
+   "example": "Io is heated from inside by Jupiter's pull and has many volcanoes.",
+   "art": "A moon being stretched by arrows from a nearby planet."
+  },
+  {
+   "term": "Equator",
+   "meaning": "The imaginary line round the middle of the Earth, halfway between the poles.",
+   "example": "Kanyakumari is much nearer the equator than Srinagar.",
+   "art": "The Earth with a line round its middle."
+  },
+  {
+   "term": "Low Earth orbit",
+   "meaning": "An orbit a few hundred kilometres above the ground, with a lap of about 90 minutes.",
+   "example": "The space station flies in low Earth orbit.",
+   "art": "A small ring close to the Earth with a station on it."
+  },
+  {
+   "term": "Polar orbit",
+   "meaning": "An orbit that passes over both poles, so that the Earth turns beneath it and the satellite sees every place.",
+   "example": "Many satellites that photograph the land use a polar orbit.",
+   "art": "A ring running over the poles with the Earth turning inside."
+  },
+  {
+   "term": "Sun-synchronous orbit",
+   "meaning": "A polar orbit tilted so that the satellite passes over each place at the same time of day.",
+   "example": "Pictures taken in the same morning light are easy to compare.",
+   "art": "A tilted polar ring with the Sun on one side."
+  },
+  {
+   "term": "Geostationary orbit",
+   "meaning": "An orbit about 35,786 kilometres above the equator, with a lap of one day, so the satellite stays over one place.",
+   "example": "A roof dish in Chennai points at a geostationary satellite.",
+   "art": "A satellite above the equator joined by a line to a roof dish."
+  },
+  {
+   "term": "Weather satellite",
+   "meaning": "A satellite that takes pictures of clouds and measures heat and moisture from above.",
+   "example": "INSAT-3D watches the Bay of Bengal and the Arabian Sea.",
+   "art": "A satellite above a spiral of cloud over the sea."
+  },
+  {
+   "term": "Cyclone",
+   "meaning": "A huge spinning storm over warm sea with strong wind and heavy rain.",
+   "example": "Cyclone Phailin struck the Odisha coast in 2013 CE.",
+   "art": "A great white spiral of cloud with a clear eye in the middle."
+  },
+  {
+   "term": "GPS",
+   "meaning": "A system of satellites with exact clocks that lets a phone find where it is.",
+   "example": "A phone map uses GPS signals.",
+   "art": "Three satellites with circles meeting at a phone on a map."
+  },
+  {
+   "term": "NavIC",
+   "meaning": "India's own navigation system, with satellites over the Indian region.",
+   "example": "NavIC can send storm warnings to fishing boats.",
+   "art": "A map of India with satellites above it."
+  },
+  {
+   "term": "Radar",
+   "meaning": "A way of mapping a surface by sending radio waves and listening for the echoes.",
+   "example": "Radar sees the ground through monsoon cloud.",
+   "art": "A satellite sending waves down through cloud and getting echoes."
+  },
+  {
+   "term": "Flyby",
+   "meaning": "A visit in which a spacecraft passes a world once and does not stop.",
+   "example": "Voyager 2 made a flyby of Neptune in 1989 CE.",
+   "art": "A spacecraft passing a planet along a straight line."
+  },
+  {
+   "term": "Orbiter",
+   "meaning": "A spacecraft that circles a world for months or years and keeps watching it.",
+   "example": "Mangalyaan is an orbiter of Mars.",
+   "art": "A spacecraft circling a planet."
+  },
+  {
+   "term": "Lander",
+   "meaning": "A spacecraft that sets down on the surface of a world.",
+   "example": "Vikram was the lander of Chandrayaan-3.",
+   "art": "A spacecraft with legs standing on a grey plain."
+  },
+  {
+   "term": "Rover",
+   "meaning": "A robot vehicle that drives across the surface of a world.",
+   "example": "Pragyan was the rover of Chandrayaan-3.",
+   "art": "A small six-wheeled robot on a rocky plain."
+  },
+  {
+   "term": "Sample return",
+   "meaning": "A visit in which a spacecraft brings a piece of a world back to the Earth.",
+   "example": "The Apollo missions brought back about 382 kilograms of Moon rock.",
+   "art": "A small capsule falling to the Earth with a parachute."
+  },
+  {
+   "term": "Seismometer",
+   "meaning": "An instrument that measures the shaking of the ground from quakes.",
+   "example": "Apollo astronauts left seismometers on the Moon.",
+   "art": "A small box on the ground with a wavy line drawn from it."
+  },
+  {
+   "term": "Core",
+   "meaning": "The middle of a planet or moon. The Earth's core is metal, liquid outside and solid inside.",
+   "example": "Waves from quakes showed that the Earth has a liquid outer core.",
+   "art": "A cut-open Earth with a bright ball in the middle."
+  },
+  {
+   "term": "Meteorite",
+   "meaning": "A rock from space that has fallen to the ground.",
+   "example": "A meteorite called Shergotty fell in Bihar in 1865 CE and came from Mars.",
+   "art": "A rock with a burnt skin lying on a field."
+  },
+  {
+   "term": "Deep Space Network",
+   "meaning": "Huge radio dishes round the world that talk to spacecraft far from the Earth.",
+   "example": "India has its own deep space dishes near Bengaluru.",
+   "art": "A large dish pointed at a tiny spacecraft."
+  },
+  {
+   "term": "Antenna",
+   "meaning": "A part, such as a dish or a rod, that sends and catches radio waves.",
+   "example": "A roof dish is an antenna that catches signals from a satellite.",
+   "art": "A dish on a roof pointed at the sky."
+  },
+  {
+   "term": "Radio waves",
+   "meaning": "Waves like light that our eyes cannot see. They carry signals and pass through cloud.",
+   "example": "Radio waves carry messages to and from spacecraft.",
+   "art": "A dish with curved waves spreading out."
+  },
+  {
+   "term": "RTG",
+   "meaning": "A radioisotope thermoelectric generator, which turns the heat of slowly decaying plutonium into electricity.",
+   "example": "The two Voyagers run on RTGs, far from the Sun.",
+   "art": "A canister on a long arm of a spacecraft."
+  },
+  {
+   "term": "Constellation of satellites",
+   "meaning": "A large group of satellites that work together.",
+   "example": "In the 2020s companies began launching thousands of small satellites.",
+   "art": "A string of small dots crossing a night sky."
+  },
+  {
+   "term": "Swell",
+   "meaning": "Long, slow waves that run out from a distant storm and arrive before it.",
+   "example": "Fishing families read swell to know a storm is coming.",
+   "art": "Long waves rolling in towards a beach."
+  },
+  {
+   "term": "Mass",
+   "meaning": "How much matter an object holds. We use it to say how heavy a planet is.",
+   "example": "Jupiter weighs 318 times as much as the Earth.",
+   "art": "A balance with a small ball and a very large ball."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull that every object with mass has on every other. It keeps moons and satellites in orbit.",
+   "example": "The Earth's gravity keeps the Moon on its orbit.",
+   "art": "Arrows pointing from a moon towards a planet."
+  },
+  {
+   "term": "Signal",
+   "meaning": "A message carried by waves, such as radio waves or light.",
+   "example": "A signal from a satellite carries the time it was sent.",
+   "art": "A wavy line leaving a satellite."
+  },
+  {
+   "term": "Asteroid",
+   "meaning": "A small rocky body that goes round the Sun, much smaller than a planet.",
+   "example": "Spacecraft have brought grains of the asteroids Ryugu and Bennu to the Earth.",
+   "art": "A lumpy grey rock in space."
+  },
+  {
+   "term": "Laser",
+   "meaning": "A narrow beam of light of one colour that does not spread out much.",
+   "example": "Observatories fire laser pulses at mirrors left on the Moon.",
+   "art": "A straight thin line of light from a telescope to a small mirror."
+  },
+  {
+   "term": "Echo",
+   "meaning": "A sound or wave that bounces back from a surface to the one who sent it.",
+   "example": "Radar works by timing echoes.",
+   "art": "A wave going to a wall and returning."
+  },
+  {
+   "term": "Groundwater",
+   "meaning": "Water held in the ground and in rock under our feet, which wells pump up.",
+   "example": "Satellites showed that groundwater under north-west India was falling.",
+   "art": "Layers of ground with water filling the lower layers."
+  },
+  {
+   "term": "Galaxy",
+   "meaning": "A huge family of stars, gas and dust held together by gravity. The Milky Way is our galaxy.",
+   "example": "The Sun goes round the middle of the Milky Way galaxy.",
+   "art": "A spiral of stars with a bright middle."
+  },
+  {
+   "term": "Eclipse",
+   "meaning": "The hiding of the Sun or the Moon when one body passes in front of another in line with it.",
+   "example": "In a solar eclipse the Moon passes in front of the Sun.",
+   "art": "The Moon passing in front of the Sun with a ring of light round it."
+  },
+  {
+   "term": "Habitat",
+   "meaning": "The place where a living being or a group of living beings usually lives.",
+   "example": "The sea is the habitat of a fish.",
+   "art": "A fish in a pond with plants."
+  },
+  {
+   "term": "Mineral",
+   "meaning": "A solid, non-living material that makes up rocks, such as quartz or salt.",
+   "example": "A rock from Mars holds minerals.",
+   "art": "A grey rock cut open to show small crystals."
+  },
+  {
+   "term": "Density",
+   "meaning": "How much mass is packed into a space. A dense thing is heavy for its size.",
+   "example": "A steel spoon is denser than a plastic spoon of the same size.",
+   "art": "Two boxes of the same size with many and few dots."
+  },
+  {
+   "term": "Particle",
+   "meaning": "A tiny piece of matter, such as an atom or a smaller piece of one.",
+   "example": "Dust grains and the bits in the solar wind are particles.",
+   "art": "A few tiny dots drifting in a beam of light."
+  },
+  {
+   "term": "Planetary protection",
+   "meaning": "Rules to stop microbes from the Earth reaching other worlds, and the other way round.",
+   "example": "Spacecraft for Mars are cleaned very carefully.",
+   "art": "A spacecraft being wiped clean by gloved hands."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Sealed Jar Survey: find out what is inside a jar you may not open",
+   "mins": 40,
+   "days": 1,
+   "question": "Can you find out what is inside a sealed jar using only four space-style missions: a flyby, an orbiter, a lander and a weighing? Which mission tells you the most?",
+   "predict": "Before you start, guess which mission will tell you the most about a jar, and say why you think so. Also guess how many of the three jars you will name correctly at the end.",
+   "fair_test": "The three jars look the same, are sealed and are filled out of your sight. Each mission is done the same way on all three jars, in the same order, and nobody tells you what is inside. After each mission you write a clue and a guess for each jar. At the end you count how many guesses were right after each mission, to see how much each one added. The grown-up writes the true contents on a folded note before you start, so the answer cannot change.",
+   "results_table": [
+    "Mission",
+    "Clue about jar A",
+    "Clue about jar B",
+    "Clue about jar C",
+    "My guess for A, B and C after this mission"
+   ],
+   "materials": [
+    {
+     "item": "three opaque containers with tight lids, the same size, of plastic or steel, such as a curd tub or a steel dabba",
+     "qty": 3,
+     "buy": "b-jars"
+    },
+    {
+     "item": "masking tape to seal the lids and to label A, B and C",
+     "qty": 1
+    },
+    {
+     "item": "water, and dry rice or dal",
+     "qty": 1
+    },
+    {
+     "item": "a big steel spoon",
+     "qty": 1
+    },
+    {
+     "item": "a kitchen scale, or a hand balance made from a ruler resting on a pencil with a cup at each end",
+     "qty": 1,
+     "buy": "b-scale"
+    },
+    {
+     "item": "a steel or plastic cup to listen through",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the results table",
+     "qty": 1
+    }
+   ],
+   "safety": "Use plastic or steel containers, never glass. Where a child under 5 is near, use only items too big to swallow, such as a big steel spoon and rice sealed in a tub. Wipe up any spill.",
+   "record": "Fill in the table. Then count how many of your three guesses were right after each mission, and write the four counts in a row. Write what you think, what you saw and why. Last, write what this test cannot tell you. A jar is simple, and a world is not. Space agencies also work from clues, but a world can hold things nobody has thought to guess. A clue that fits does not prove that the guess is right.",
+   "context": "In this investigation you act as a space agency and find out what three sealed jars hold using four missions. You find out that each mission gives one clue, and that only the clues together give a good guess.",
+   "setup": [
+    {
+     "art": "Three plain tubs on a table, taped shut and labelled A, B and C, with a folded note beside them.",
+     "caption": "1. A grown-up fills and seals three jars out of sight and labels them A, B and C."
+    },
+    {
+     "art": "A child looking at a jar and lifting it with one hand, with a note-pad beside her.",
+     "caption": "2. Mission 1, the flyby: look at each jar and lift it once."
+    },
+    {
+     "art": "A child rolling a jar along the floor and tilting another with both hands.",
+     "caption": "3. Mission 2, the orbiter: roll each jar, and tilt it."
+    },
+    {
+     "art": "A child shaking a jar twice and listening with a cup held to her ear.",
+     "caption": "4. Mission 3, the lander: shake each jar twice and listen."
+    },
+    {
+     "art": "A kitchen scale with a jar on it and numbers written on a table.",
+     "caption": "5. Mission 4: weigh each jar and compare."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 5,
+     "do": "Prepare the jars out of the child's sight. Fill jar A about one third full of water. Fill jar B about one third full of dry rice or dal. Put one big steel spoon in jar C. Seal the lids with tape and label A, B and C. Write the true contents on a note and fold it.",
+     "say": "This step is for the grown-up. The child waits in another room until the jars are ready.",
+     "kid": "A grown-up fills and seals the jars. Wait in another room.",
+     "adult": true,
+     "parent": "Any three different contents work. To make the weight clue less helpful, add or remove rice until jars A and B weigh nearly the same on a kitchen scale. If your tubs are see-through, wrap them in paper and tape. Do not let the child see the note."
+    },
+    {
+     "id": "e1s2",
+     "mins": 3,
+     "do": "Guess which mission will tell you the most, and how many jars you will name correctly. Write your guess and say why.",
+     "say": "Which of the four missions do you think will tell you the most about a jar? Why?",
+     "kid": "Guess which mission tells the most. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which mission will tell you the most?",
+       "good": [
+        "Any guess with a reason is fine. Many children guess the shake, since a sound tells a lot.",
+        "Some guess the weighing, because a number feels sure."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1s3",
+     "mins": 4,
+     "do": "Mission 1, the flyby. Look at each jar and lift it once with one hand. Do not shake it or tilt it. Write one clue about each jar and a first guess.",
+     "say": "A flyby passes a world only once. Look at it, lift it once, and do not touch it again.",
+     "kid": "Look at each jar. Lift it once. Write one clue each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What can you tell from only looking and lifting once?",
+       "good": [
+        "The size and a rough weight. Not what is inside."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1s4",
+     "mins": 5,
+     "do": "Mission 2, the orbiter. Roll each jar slowly along the floor or table for about one metre. Tilt each one slowly until it is about halfway over, and back. Watch and feel. Write a clue for each jar and update your guess.",
+     "say": "An orbiter goes round and round and watches. Notice how each jar rolls and what moves inside when it tilts.",
+     "kid": "Roll each jar. Tilt it slowly. Write one clue each.",
+     "adult": false,
+     "parent": "Water usually sloshes as a wave when the jar is tilted. Rice slides and settles. A spoon slides and clunks. Roll slowly, so the sound is not just a loud bang."
+    },
+    {
+     "id": "e1s5",
+     "mins": 5,
+     "do": "Mission 3, the lander. Shake each jar twice, gently and the same way each time. Hold a cup against the jar and put your ear to the cup. Listen for 10 seconds. Write a clue for each jar and update your guess.",
+     "say": "A lander touches the ground and listens. Shake each jar the same way. What does each one say?",
+     "kid": "Shake each jar twice. Listen. Write one clue each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What sound does each jar make?",
+       "good": [
+        "Water splashes. Rice hisses. A spoon clunks.",
+        "Different contents make different sounds."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1s6",
+     "mins": 5,
+     "do": "Mission 4, the weighing. Weigh each jar on the kitchen scale, or compare two at a time on the hand balance. Write the weight, or which is heavier. Update your guess.",
+     "say": "Weight is another message. Compare the three jars. Do two of them weigh nearly the same?",
+     "kid": "Weigh each jar. Write the weights. Update your guess.",
+     "adult": false,
+     "parent": "If two jars weigh the same, tell the child that this is useful, because it shows that weight alone cannot separate them."
+    },
+    {
+     "id": "e1s7",
+     "mins": 4,
+     "do": "Read all your clues. Make your final guess for jars A, B and C, and give each guess a sureness from 1 to 3 stars. Do not open anything yet.",
+     "say": "Look at all four missions together. What is most likely in each jar? How sure are you?",
+     "kid": "Make your final guess for each jar. Give stars for sureness.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which mission changed your guess the most?",
+       "good": [
+        "The shake, for most children, though the weighing or the roll may matter more with some jars.",
+        "A clue that fits one guess can also fit another."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1s8",
+     "mins": 5,
+     "do": "Open the note and then each jar. Compare. Write the true contents beside your guesses. Count how many guesses were right after each mission, using your table.",
+     "say": "Now we check. How many jars did you get right after the flyby, the orbiter, the lander and the weighing?",
+     "kid": "Open the jars. Count your right guesses after each mission.",
+     "adult": true,
+     "parent": "Usually the flyby alone gets 0 or 1 right, and the shake or the roll gets it to 2 or 3. If everything was right at the flyby, repeat with harder jars another day: a wet sponge, a ball of foil, a small bag of salt."
+    },
+    {
+     "id": "e1s9",
+     "mins": 4,
+     "do": "Talk. Which one mission would have been enough? Which two jars were hardest to tell apart with a single mission? How is this like a space agency studying a world it cannot visit?",
+     "say": "Which mission gave the most? Which clues were not enough alone?",
+     "kid": "Talk about which clues helped and which did not.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why did you need more than one mission?",
+       "good": [
+        "Each mission gave a different clue. One clue alone could fit more than one jar.",
+        "Joining clues gave a better guess than any one clue."
+       ]
+      }
+     ],
+     "think": "Titan's tides gave one clue, and its radar map gave another. Why might two clues be better than one?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The whirled moon: does a stronger pull make a moon go round faster?",
+   "mins": 30,
+   "days": 1,
+   "question": "If a planet pulls harder, does its moon go round faster? Can a moon's lap tell us how heavy its planet is?",
+   "predict": "A small bag, the moon, is whirled on a string that is pulled by a hanging packet, the planet. Guess whether a heavier packet makes the laps take more time, less time or the same time. Say why you think so.",
+   "fair_test": "The same moon bag, the same string length with the marker at 40 centimetres, and the same number of laps, 10, are used each time. Only the pulling packet changes. It is 100 grams, then 200 grams, then 400 grams. You time 10 laps twice for each packet, and use the middle value. A friend times and counts, and you whirl.",
+   "results_table": [
+    "Pull (hanging packet in grams)",
+    "Time for 10 laps, try 1 (seconds)",
+    "Time for 10 laps, try 2 (seconds)",
+    "Middle time (seconds)",
+    "Time for 1 lap (seconds)"
+   ],
+   "materials": [
+    {
+     "item": "an empty ballpoint pen barrel, or a smooth plastic tube about 10 centimetres long",
+     "qty": 1
+    },
+    {
+     "item": "a strong thin string about 1.5 metres long",
+     "qty": 1,
+     "buy": "b-string"
+    },
+    {
+     "item": "a soft cloth bag or a sock with about 50 grams of rice, tied shut, for the moon",
+     "qty": 1
+    },
+    {
+     "item": "packets of rice, dal or sugar of 100, 200 and 400 grams, labelled from the shop",
+     "qty": 3
+    },
+    {
+     "item": "masking tape for the 40 centimetre marker",
+     "qty": 1
+    },
+    {
+     "item": "a phone timer",
+     "qty": 1
+    }
+   ],
+   "safety": "Whirl only in an open space, such as a terrace with a grown-up, away from people, windows and lights. Use only a soft bag. Keep your feet clear of the hanging packet. If the string slips, let go and step back.",
+   "record": "Fill in the table. Work out the time for one lap. Write whether a stronger pull gave a shorter or longer lap. Write what you think, what you saw and why. Last, write what this test cannot tell you. The test shows that a stronger pull means a faster moon. It cannot weigh a planet by itself. For that you need the sum, which uses the distance and the lap time of a real moon.",
+   "context": "In this experiment you whirl a small bag on a string, pulled by a hanging packet, and time its laps. You find out how a moon's lap shows how hard its planet pulls, and so how heavy the planet is.",
+   "setup": [
+    {
+     "art": "A pen barrel with a string through it, a bag at the top end and a packet hanging from the bottom end.",
+     "caption": "1. Thread the string through the pen barrel. Tie the moon bag to one end and the hanging packet to the other."
+    },
+    {
+     "art": "A tape marker on the string 40 centimetres from the bag and the barrel held just above it.",
+     "caption": "2. Put a tape marker 40 centimetres from the bag."
+    },
+    {
+     "art": "A child whirling the bag in a circle while the marker stays just under the barrel, and a friend with a phone timer.",
+     "caption": "3. Whirl the bag so that the marker stays just under the barrel. A friend times 10 laps."
+    },
+    {
+     "art": "Three packets of different sizes with the lap times written beside them.",
+     "caption": "4. Repeat with 200 and 400 grams."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 6,
+     "do": "Thread the string through the pen barrel. Tie the moon bag to one end. Tie a big knot at the other end, and hang the 100 gram packet from it. Put a tape marker on the string 40 centimetres from the bag.",
+     "say": "The bag is the moon and the packet is the planet's pull. The marker tells us the orbit has the same size every time.",
+     "kid": "Thread the string. Tie on the bag and the packet. Mark 40 centimetres.",
+     "adult": true,
+     "parent": "Tie a second big knot above the barrel so the string cannot pull through. Check the knots are tight. A grown-up stays near for the whole test."
+    },
+    {
+     "id": "e2s2",
+     "mins": 3,
+     "do": "Guess whether a heavier packet makes the laps take more time, less time or the same. Say why.",
+     "say": "Will a stronger pull make the bag go round faster or slower? Why?",
+     "kid": "Guess if a heavier packet makes the laps faster. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Will a heavier packet make the laps faster or slower?",
+       "good": [
+        "Any guess with a reason is fine. A good reason is that a stronger pull needs a faster moon to stay out at the same size."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s3",
+     "mins": 7,
+     "do": "Hold the barrel up high. Whirl the bag in a flat circle over your head so that the marker stays just under the barrel. A friend counts 10 laps and times them. Do it twice with the 100 gram packet. Write the times.",
+     "say": "Keep the marker steady under the barrel. Your friend counts the laps aloud.",
+     "kid": "Whirl the bag. Keep the marker steady. Time 10 laps.",
+     "adult": false,
+     "parent": "Expect about 9 seconds for 10 laps with the 100 gram packet, give or take a second or two. If the marker keeps rising or falling, whirl faster or slower until it stays still.",
+     "wait": "Practise one slow try first"
+    },
+    {
+     "id": "e2s4",
+     "mins": 6,
+     "do": "Change to the 200 gram packet. Whirl and time 10 laps twice. Write the times.",
+     "say": "Same bag, same marker. Only the pull is stronger now.",
+     "kid": "Use the 200 gram packet. Time 10 laps twice.",
+     "adult": false,
+     "parent": "Expect about 6 to 7 seconds for 10 laps."
+    },
+    {
+     "id": "e2s5",
+     "mins": 6,
+     "do": "Change to the 400 gram packet. Whirl and time 10 laps twice. Write the times. Work out the time for one lap each time.",
+     "say": "The pull is four times as strong as at the start. What do you expect the laps to do?",
+     "kid": "Use the 400 gram packet. Time 10 laps twice.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "When the pull is 4 times as strong, how does the lap time change?",
+       "good": [
+        "It is about half. A pull 4 times as strong gives a lap about half as long.",
+        "A heavier planet needs a faster moon."
+       ]
+      }
+     ],
+     "parent": "Expect about 4 to 5 seconds. With 4 times the pull, the lap time is usually about half. If your results look odd, repeat that packet a third time."
+    },
+    {
+     "id": "e2s6",
+     "mins": 2,
+     "do": "Look at your table. Say what happened to the lap time as the pull got stronger, and what that means for a planet and its moon.",
+     "say": "What did a stronger pull do to the lap? What does that tell us about a heavy planet?",
+     "kid": "Say how the lap changed. Link it to a heavy planet.",
+     "adult": false,
+     "think": "If you saw a moon go round very fast at a small distance, what would you guess about its planet?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Three circles find you: how a phone fixes its place",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you find a hidden spot on a paper map from its distance to three satellites. You find out how a phone uses the times of signals to fix where it is.",
+   "materials": [
+    {
+     "item": "a sheet of squared paper, at least 20 centimetres by 20 centimetres",
+     "qty": 1,
+     "buy": "b-grid"
+    },
+    {
+     "item": "a string about 20 centimetres long, tied to a pencil at one end",
+     "qty": 1,
+     "buy": "b-string"
+    },
+    {
+     "item": "a second pencil, and a ruler",
+     "qty": 2
+    },
+    {
+     "item": "a friend, to hold the string end on a satellite",
+     "qty": 1
+    }
+   ],
+   "record": "Keep the map with its three circles. Write the spot where the circles meet, as centimetres across and centimetres up. Write one sentence on why two circles are not enough.",
+   "setup": [
+    {
+     "art": "A squared sheet with three dots marked A, B and C and a corner marked 0.",
+     "caption": "1. Mark three satellites on the map: A, B and C."
+    },
+    {
+     "art": "A string tied to a pencil with the other end held at dot A and a circle drawn round A.",
+     "caption": "2. Hold the string end on satellite A and draw the circle of its distance."
+    },
+    {
+     "art": "Three circles crossing at one point marked with a cross.",
+     "caption": "3. Draw the circles for B and C. Mark where all three meet."
+    },
+    {
+     "art": "A ruler measuring from the cross to each satellite.",
+     "caption": "4. Check the distances with a ruler."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Mark the bottom left corner of the paper as 0. Mark satellite A at 8 centimetres across and 18 centimetres up. Mark satellite B at 0 across and 0 up, in the corner. Mark satellite C at 20 centimetres across and 6 centimetres up.",
+     "say": "Three satellites sent three signals. The time each took gives the distance. We will use the distances to find you.",
+     "kid": "Mark A, B and C on the map from the list.",
+     "adult": false,
+     "parent": "The hidden spot is 8 centimetres across and 6 centimetres up. Do not tell the child. Real GPS works in three dimensions, with spheres, and uses a fourth satellite to fix the phone's clock."
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "Satellite A says you are 12 centimetres from it. Tie the string to a pencil so it is 12 centimetres from the pencil tip to the point held down. Your friend holds the string end on A. Draw the circle round A. Draw only the part that fits on the paper.",
+     "say": "Each signal says how far away you are, but not which way. So you are somewhere on a circle.",
+     "kid": "Draw a circle of 12 centimetres round A.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where could you be, after only one circle?",
+       "good": [
+        "Anywhere on the circle. One distance is not enough.",
+        "You could be at many places the same distance away."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 8,
+     "do": "Satellite C also says you are 12 centimetres away. Draw its circle. Mark the two places where the circles from A and C cross. Then satellite B says 10 centimetres. Draw its circle. Mark the point where all three meet.",
+     "say": "Two circles meet in two places. A third circle picks one of them.",
+     "kid": "Draw circles for C and B. Mark the one place all three meet.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do you need the third circle?",
+       "good": [
+        "The first two circles cross in two places. The third circle picks the right one.",
+        "Three distances fix one spot on a flat map."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s4",
+     "mins": 4,
+     "do": "Measure with a ruler from your meeting point to each satellite. It should be 12, 10 and 12 centimetres. Say your spot as centimetres across and centimetres up.",
+     "say": "Check your answer with the ruler. Does your spot fit all three clues?",
+     "kid": "Measure from your spot to A, B and C.",
+     "adult": false,
+     "parent": "The spot is 8 across and 6 up. A small error in a distance moves the spot, so real satellites need very exact clocks. An error of one billionth of a second is a mistake of 30 centimetres."
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "The pause: what a call across space feels like",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you hold a conversation with a delay built into every reply. You find out why a call by satellite has a small pause and why a rover on Mars cannot be steered live.",
+   "materials": [
+    {
+     "item": "a friend or family member to talk with",
+     "qty": 1
+    },
+    {
+     "item": "a phone or watch for timing",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the Mars messages",
+     "qty": 1
+    }
+   ],
+   "record": "Write which conversation worked better, the satellite call or the Mars call. Write the way you changed what you said to make the Mars call work.",
+   "setup": [
+    {
+     "art": "Two people sitting back to back with a small gap and a clock between them.",
+     "caption": "1. Sit with a friend and agree on a pause rule."
+    },
+    {
+     "art": "Two people speaking, with a count of half a second marked between each answer.",
+     "caption": "2. Hold a short talk with a half-second pause before each reply."
+    },
+    {
+     "art": "A paper note written with three questions at once and a timer showing 8 seconds.",
+     "caption": "3. Write a Mars message with several questions in one go."
+    },
+    {
+     "art": "Two notes passed after an 8-second wait.",
+     "caption": "4. Pass the notes with an 8-second wait before each answer."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "Sit with a friend. Hold a short talk. Each time your friend stops, wait half a second before you answer, by counting 'one-and' in your head. Talk for one minute about your day.",
+     "say": "A satellite call has a quarter of a second each way, so the pause is about half a second. Does it feel odd?",
+     "kid": "Talk with a half-second pause before each reply.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How did the half-second pause feel?",
+       "good": [
+        "A little awkward. People start to talk at the same time.",
+        "People learn to wait or to talk in longer pieces."
+       ]
+      }
+     ],
+     "parent": "The signal goes up and down about 36,000 kilometres each way, which takes about a quarter of a second. So a reply comes back about half a second after you stop speaking."
+    },
+    {
+     "id": "a2s2",
+     "mins": 6,
+     "do": "Now make a Mars call. Let one second stand for one minute. Mars can be 3 to 22 minutes away, so use 8 seconds for a typical wait. Write three questions on one note. Pass it. Your friend waits 8 seconds and writes three answers. No other message may be sent until the reply arrives.",
+     "say": "On a Mars call you cannot ask a follow-up. You must put everything in one message.",
+     "kid": "Write three questions on one note. Wait 8 seconds for answers.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you have to do differently on a Mars call?",
+       "good": [
+        "Ask everything in one message, since you cannot reply before the answer comes.",
+        "Say what you will do in each case, since you cannot steer live."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s3",
+     "mins": 4,
+     "do": "Talk about it. Which call was easier? Why can a rover on Mars not be steered with a joystick in real time? What must a rover do between messages?",
+     "say": "If a message takes 8 minutes each way, how long between asking and seeing the result?",
+     "kid": "Say why a Mars rover must drive itself between messages.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a Mars rover drive itself between messages?",
+       "good": [
+        "A message takes minutes to arrive, so live steering would be too slow.",
+        "The rover needs rules to follow on its own and a way to stop if it is blocked."
+       ]
+      }
+     ],
+     "think": "What rules would you give a rover so it never gets stuck?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The orbit ladder to scale: 1 centimetre for 1,000 kilometres",
+   "days": 3,
+   "mins": 75,
+   "context": "In this project you draw the Earth and its satellite orbits on a big sheet at 1 centimetre for 1,000 kilometres. You find out how high each kind of orbit is and how far the Moon is.",
+   "materials": [
+    {
+     "item": "a big sheet of chart paper about 50 centimetres square",
+     "qty": 1,
+     "buy": "b-paper"
+    },
+    {
+     "item": "a string about 50 centimetres long and a pencil",
+     "qty": 1,
+     "buy": "b-string"
+    },
+    {
+     "item": "a ruler or a measuring tape of 4 metres",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "coloured pencils",
+     "qty": 6
+    },
+    {
+     "item": "a small paper disc for the Moon",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Draw the Earth and the ring for the space station."
+    },
+    {
+     "day": 2,
+     "mins": 25,
+     "what": "Draw the rings for navigation and for the high ring, and write each lap time."
+    },
+    {
+     "day": 3,
+     "mins": 25,
+     "what": "Mark the Moon on the floor at 3.8 metres from the Earth's centre, and check the laps in a day."
+    }
+   ],
+   "record": "Keep the sheet. Write the scale on it. Write how thin the space station's ring is. Write how far the high ring is and how far away the Moon is.",
+   "setup": [
+    {
+     "art": "A big sheet with a pin at the corner and a quarter circle for the Earth, 6.4 centimetres in radius.",
+     "caption": "1. Day 1: draw a quarter of the Earth from a corner, 6.4 centimetres in radius."
+    },
+    {
+     "art": "A thin ring just outside the Earth's edge labelled space station.",
+     "caption": "2. Day 1: draw the space station's ring 6.8 centimetres from the corner."
+    },
+    {
+     "art": "Two more rings, at 26.6 and 42.2 centimetres, with labels and lap times.",
+     "caption": "3. Day 2: draw the navigation ring and the high ring."
+    },
+    {
+     "art": "A string on the floor from the sheet's corner to a paper disc 3.8 metres away.",
+     "caption": "4. Day 3: lay a string 3.8 metres from the corner and put the Moon at its end."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 25,
+     "do": "Tape the sheet down. Pin the string at one corner. Tie a pencil at 6.4 centimetres and draw a quarter circle for the Earth. The Earth's radius is 6,371 kilometres, which is 6.4 centimetres. Then draw a ring at 6.8 centimetres for the space station, which flies 400 kilometres above the ground.",
+     "say": "At 1 centimetre for 1,000 kilometres, the space station is only 4 millimetres above the Earth's skin.",
+     "kid": "Draw the Earth's quarter circle. Draw the station's ring.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How far above the Earth's edge is the space station on your sheet?",
+       "good": [
+        "About 4 millimetres, because 400 kilometres is 0.4 centimetres.",
+        "The station is very close to the ground compared with the Earth's size."
+       ]
+      }
+     ],
+     "wait": "Do this on day 1"
+    },
+    {
+     "id": "p1s2",
+     "mins": 25,
+     "do": "Draw a ring at 26.6 centimetres for the navigation satellites, which fly 20,200 kilometres up. Draw a ring at 42.2 centimetres for the high ring, which is 35,786 kilometres up. Write the lap time beside each ring: 92 minutes, 12 hours and 24 hours.",
+     "say": "The farther out, the slower the lap. A high ring goes round once a day, so it stays over one place.",
+     "kid": "Draw rings at 26.6 and 42.2 centimetres. Write the lap times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How far is the high ring from the Earth's centre on your sheet?",
+       "good": [
+        "About 42 centimetres, almost the width of the sheet.",
+        "It is far out, but still only about a tenth of the way to the Moon."
+       ]
+      }
+     ],
+     "parent": "The radius of each ring is the Earth's radius plus the height. For navigation, 6,371 plus 20,200 is 26,571 kilometres, or 26.6 centimetres. For the high ring, 6,371 plus 35,786 is 42,157 kilometres, or 42.2 centimetres.",
+     "wait": "Do this on day 2"
+    },
+    {
+     "id": "p1s3",
+     "mins": 25,
+     "do": "Lay a string 3.8 metres long on the floor from the corner of your sheet. At its end put a small paper disc for the Moon. Then work out how many laps the space station makes in a day, if one lap takes about 92 minutes.",
+     "say": "The Moon is 384,400 kilometres away, which is 3.8 metres. Your sheet is tiny beside that. How many laps does the station make in a day?",
+     "kid": "Lay a string 3.8 metres long. Put the Moon at its end.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many laps does the space station make in a day?",
+       "good": [
+        "About 16, since 1,440 minutes divided by 92 is about 16.",
+        "An astronaut sees about 16 sunrises a day."
+       ]
+      }
+     ],
+     "parent": "A day has 1,440 minutes. 1,440 divided by 92 is about 16 laps a day.",
+     "think": "At this scale the Earth is 12.7 centimetres wide and the Moon is 3.8 metres away. What does that tell you about the space between them?",
+     "wait": "Do this on day 3"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "The drive that cannot be steered: write one message for a rover",
+   "mins": 35,
+   "context": "This is a design problem. You write a single message of commands for a paper rover that cannot be steered while it moves. You find out why engineers give rovers rules to follow on their own.",
+   "problem": "A rover on Mars is 8 minutes from Earth by radio. You cannot steer it live. Write one message of at most 12 commands that takes a paper rover from the start to the goal across a rocky map. The rover obeys exactly, and it stops at once if the next square is a rock. There is more than one good way.",
+   "constraints": [
+    "Draw a map of 9 columns and 9 rows. The rover starts in column 1, row 1, facing up. The goal is column 9, row 9.",
+    "Put rocks on these squares. Column 1 row 6. Column 1 row 9. Column 2 row 6. Column 2 row 9. Column 3 row 3. Column 3 row 5. Column 4 row 1. Column 5 row 8. Column 6 row 4. Column 6 row 9. Column 7 row 3. Column 8 row 2. Column 9 row 2. Column 9 row 4.",
+    "The commands are: forward 1 to 9 squares, turn left, turn right, and stop if the next square is a rock. A message may hold at most 12 commands.",
+    "Once the message is sent, nothing can be changed. A friend moves the counter and does exactly what is written, and nothing else."
+   ],
+   "materials": [
+    {
+     "item": "squared paper for the map, with 9 columns and 9 rows of about 2 centimetres",
+     "qty": 1,
+     "buy": "b-grid"
+    },
+    {
+     "item": "a paper counter or a bean for the rover",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper for the message",
+     "qty": 1
+    },
+    {
+     "item": "a friend to act as the rover",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A 9 by 9 map with 14 rocks drawn as crosses, a start marked S and a goal marked G.",
+     "caption": "1. Draw the map. Mark the rocks, the start and the goal."
+    },
+    {
+     "art": "A written message of nine short commands beside the map.",
+     "caption": "2. Write one message of at most 12 commands."
+    },
+    {
+     "art": "A friend moving a counter exactly as written, with a pencil tracing its path.",
+     "caption": "3. A friend acts as the rover and does exactly what is written."
+    },
+    {
+     "art": "A second message using a repeat and a safe stop rule.",
+     "caption": "4. Improve your message, then try a new map."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 7,
+     "do": "Draw the map: a grid of 9 columns and 9 rows. Mark each rock square with a cross, using the list. Mark the start S in column 1, row 1. Mark the goal G in column 9, row 9. The rover starts facing up.",
+     "say": "This is the map the orbiter sent. We have one message to send, and the rover cannot be asked a question.",
+     "kid": "Draw the 9 by 9 map. Mark the rocks, S and G.",
+     "adult": false,
+     "parent": "The rock squares are: Column 1 row 6. Column 1 row 9. Column 2 row 6. Column 2 row 9. Column 3 row 3. Column 3 row 5. Column 4 row 1. Column 5 row 8. Column 6 row 4. Column 6 row 9. Column 7 row 3. Column 8 row 2. Column 9 row 2. Column 9 row 4. The shortest message has 9 commands. One answer is: forward 1, turn right, forward 3, turn left, forward 3, turn right, forward 5, turn left, forward 4."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Write your message on paper, with at most 12 commands. Use only forward, turn left and turn right. Trace your path on the map with a pencil to check it before you send it.",
+     "say": "Plan the whole drive before you send. Check each rock on the way.",
+     "kid": "Write a message of at most 12 commands. Trace it first.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why must you check every square before you send?",
+       "good": [
+        "The rover cannot be steered, so one mistake ends the drive.",
+        "A rock on the way means the rover stops."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Give the message to your friend. The friend plays the rover and does exactly what is written, one command at a time, with the counter on the map. If the next square is a rock, the rover stops. Mark where it ended.",
+     "say": "The rover cannot think of anything but what is written. Does it reach the goal?",
+     "kid": "Your friend moves the counter. Watch what happens.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did the rover reach the goal? If not, where did it stop and why?",
+       "good": [
+        "Yes, or it stopped at a rock because the message missed it.",
+        "If it stopped, the message needs to change, and a safe stop kept it from being damaged."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s4",
+     "mins": 8,
+     "do": "Improve your message. Try to use fewer commands. Then draw a new map with different rocks, and write a message for it. Say which rules would help a real rover that cannot be steered.",
+     "say": "Engineers give rovers rules such as stop if blocked. What other rules would help?",
+     "kid": "Improve your message. Try a new map.",
+     "adult": false,
+     "think": "What if a message could say: if there is a rock ahead, turn right? How would this help a rover on a map you have never seen?"
+    }
+   ],
+   "general": [
+    "Plan the whole route on the map before writing, and check every square.",
+    "Use the safe stop rule, so the rover stops at a rock.",
+    "Keep the message short, so a small mistake is easier to find."
+   ],
+   "creative": [
+    "Write a rule such as: if a rock is ahead, turn right and go one square, so the rover can handle small surprises.",
+    "Send two plans in one message, and let the rover pick the one that is clear.",
+    "Make the rover repeat a pair of commands, such as forward 2 and turn left, until it reaches an edge."
+   ],
+   "your_turn": "Draw a map of your own with rocks, and write a message that a friend's rover can follow in at most 10 commands. Say what rule you added to keep the rover safe."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Which Orbit?: a card game with 12 jobs and 4 orbits",
+   "mins": 25,
+   "players": "1 to 4 players. A parent and a child are enough. One child can also play alone against the backs of the cards.",
+   "context": "In this card game you match 12 satellite jobs to the 4 kinds of orbit and bet on how sure you are. You find out why one job needs a high ring and another needs a low one.",
+   "setup": [
+    {
+     "art": "A table with four orbit cards in a row and a pile of twelve job cards.",
+     "caption": "1. Cut out the 12 job cards and the 4 orbit cards. Lay the orbit cards in a row."
+    },
+    {
+     "art": "A player reading a job card aloud while others write low, polar, medium or high on a slip.",
+     "caption": "2. Read a job card aloud. Everyone picks an orbit and a bet on a slip."
+    },
+    {
+     "art": "Slips turned over together and the back of the job card read aloud.",
+     "caption": "3. Reveal the slips together. Read the back of the job card."
+    },
+    {
+     "art": "A score sheet with plus and minus marks.",
+     "caption": "4. Score each round, then play the next job card."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "12 job cards, with the best orbit and the reason on the back",
+     "items": [
+      {
+       "f": "Job 1. Show the whole spiral of a cyclone over the Bay of Bengal every half hour.",
+       "b": "Best orbit: High. A satellite 35,786 kilometres up sees nearly half the Earth at once and can watch one region all day."
+      },
+      {
+       "f": "Job 2. Beam TV to a village roof dish that is pointed once and never moved.",
+       "b": "Best orbit: High. Only the high ring lets a satellite stay over one spot, so a fixed dish always points at it."
+      },
+      {
+       "f": "Job 3. Tell a phone where it is, anywhere on the Earth.",
+       "b": "Best orbit: Medium. Navigation satellites fly about 20,200 kilometres up, in groups, so several are always in view. India's NavIC also uses some satellites on the high ring, so High is also fair."
+      },
+      {
+       "f": "Job 4. Take sharp pictures of the fields of Punjab from close up.",
+       "b": "Best orbit: Polar. A low polar orbit passes over every place and gives close, sharp pictures."
+      },
+      {
+       "f": "Job 5. Photograph each place on Earth at the same morning light every time.",
+       "b": "Best orbit: Polar. A Sun-synchronous orbit is a polar orbit tilted to cross each place at the same time of day."
+      },
+      {
+       "f": "Job 6. Carry people and be visited by cargo ships for months.",
+       "b": "Best orbit: Low. The space station flies at about 400 kilometres, where ships can reach it and a lap takes about 92 minutes."
+      },
+      {
+       "f": "Job 7. Map the Earth's pull month by month with two satellites chasing each other.",
+       "b": "Best orbit: Low. GRACE flew low and over the poles, so its two satellites sensed small changes in the pull. Polar is also fair."
+      },
+      {
+       "f": "Job 8. Give a live video link to a ship in the middle of the Indian Ocean.",
+       "b": "Best orbit: High. A high satellite covers a huge patch of sea all the time, so the ship does not lose the link."
+      },
+      {
+       "f": "Job 9. See through monsoon cloud to map rice fields and slipping hillsides with radar.",
+       "b": "Best orbit: Polar. A satellite such as NISAR flies a low polar orbit and scans nearly all the land and ice every 12 days or so."
+      },
+      {
+       "f": "Job 10. Give a time signal so a farmer's phone can find the field's corners.",
+       "b": "Best orbit: Medium. Several navigation satellites at once are needed, so the medium orbit, with many satellites, is best."
+      },
+      {
+       "f": "Job 11. Launch a cheap student satellite the size of a shoebox.",
+       "b": "Best orbit: Low. A low orbit is cheapest to reach, and small satellites often ride on a rocket going there."
+      },
+      {
+       "f": "Job 12. Spot forest fires and smoke anywhere in the world every day or two.",
+       "b": "Best orbit: Polar. A few polar satellites pass over every place within a day or two and see detail. A high satellite also sees large fires, so High is also fair."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "4 orbit cards, to lay in a row",
+     "items": [
+      "Low orbit: about 400 kilometres up, one lap in about 90 minutes. Close, sharp views.",
+      "Polar orbit: low, over both poles, one lap in about 100 minutes. Sees every place as the Earth turns.",
+      "Medium orbit: about 20,200 kilometres up, one lap in about 12 hours. Many satellites in groups.",
+      "High ring: about 35,786 kilometres up above the equator, one lap in one day. Stays over one place."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a row for each player and a column for each of the 12 jobs",
+     "items": [
+      "Player 1. Jobs 1 to 12 and total.",
+      "Player 2. Jobs 1 to 12 and total.",
+      "Player 3. Jobs 1 to 12 and total.",
+      "Player 4. Jobs 1 to 12 and total."
+     ]
+    }
+   ],
+   "rules": [
+    "Lay the 4 orbit cards in a row where everyone can read them. Shuffle the 12 job cards and put them in a pile, face down.",
+    "Each round, one player turns over the top job card and reads the job aloud. Keep the back of the card hidden. The reader changes each round, so everyone reads.",
+    "Everyone writes on a slip of paper one orbit, which is Low, Polar, Medium or High, and one bet, which is Sure or Maybe. Do not show anybody.",
+    "Everyone shows their slip together. Then the reader reads the back of the card aloud. The orbit on the back is the best one. Where the back says another is also fair, that one is right too.",
+    "Score it this way. A right orbit with Sure scores 2 points. A right orbit with Maybe scores 1 point. A wrong orbit with Maybe scores 0. A wrong orbit with Sure loses 1 point.",
+    "After each round, say aloud in one sentence why the best orbit suits the job. Then play the next card.",
+    "The game ends after all 12 job cards have been read, so it has exactly 12 rounds for 1, 2, 3 or 4 players. The player with the most points wins. If players tie, they all win.",
+    "Playing alone, read each card to yourself and write a slip, then check. Add up your points, and try to beat your own score the next time."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 12 job cards and the 4 orbit cards. Copy the score sheet. Lay the orbit cards in a row and read them aloud. Shuffle the job cards into a pile, face down.",
+     "say": "Each orbit suits some jobs. A low orbit sees close up. A high ring stays over one spot.",
+     "kid": "Cut out the cards. Lay out the 4 orbits. Read them.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. The orbits and heights are real. Some jobs have two fair answers, and the back of the card says so."
+    },
+    {
+     "id": "g1s2",
+     "mins": 14,
+     "do": "Play the first six rounds. Read a job card. Everyone writes an orbit and a bet. Show the slips together. Read the back, say why, and score.",
+     "say": "Think about what the job needs. Does it need to see close up, or to stay over one spot?",
+     "kid": "Read a job. Write an orbit and a bet. Show.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A farmer's phone needs several satellites in view at once. Which orbit?",
+       "good": [
+        "Medium, because navigation groups fly about 20,200 kilometres up.",
+        "Several satellites at once need a group, and the medium orbit has many."
+       ]
+      }
+     ],
+     "think": "Which job was hardest to place, and why?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 6,
+     "do": "Play the last six rounds. Add up the scores. Talk about the job where people picked different orbits. Which view could be defended?",
+     "say": "Which job did people disagree on? Can two orbits both be fair?",
+     "kid": "Play the last rounds. Add up the points.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why can two orbits be fair for one job?",
+       "good": [
+        "Each orbit has strengths. Some jobs can be done from two of them.",
+        "The best choice depends on cost, view and speed."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A bus-sized rock goes round the Earth for a while because of the Earth's pull. Is it a satellite?",
+   "opts": [
+    "No, only things made by people are satellites",
+    "No, only things that stay for years count",
+    "Yes, anything that goes round a bigger body by its pull is one",
+    "Yes, but only if it has lights"
+   ],
+   "a": 2,
+   "why": "A satellite is any body that goes round a bigger body because of its pull. The rock 2024 PT5 was a small natural satellite for about two months.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "How is the Moon's path like the space station's?",
+   "opts": [
+    "Each keeps missing the Earth as it falls towards it",
+    "Both are held up by rockets",
+    "Both are pushed forward by the Sun",
+    "Both float because there is no gravity"
+   ],
+   "a": 0,
+   "why": "Both are falling towards the Earth, but their sideways speed carries them past it again and again. Gravity is strong at the station's height, so it is not zero.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A TV dish on a roof in Madurai never moves. What must the satellite be doing?",
+   "opts": [
+    "Standing still in space",
+    "Going round every 90 minutes",
+    "Going round the Sun",
+    "Going round once a day above the equator"
+   ],
+   "a": 3,
+   "why": "At about 35,786 kilometres above the equator, a lap takes one day, so the satellite stays over one spot as the Earth turns. A satellite that did not move would simply fall.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A satellite must photograph each place in the same morning light every time. Which orbit?",
+   "opts": [
+    "A high ring above the equator",
+    "A polar orbit tilted to cross each place at the same time of day",
+    "A low orbit over the equator only",
+    "A path round the Moon"
+   ],
+   "a": 1,
+   "why": "A Sun-synchronous orbit is a polar orbit tilted so that the satellite crosses each place at the same local time. A high ring above the equator never passes over the poles.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why can a weather satellite warn a coast village days before a cyclone arrives?",
+   "opts": [
+    "It makes the cyclone weaker",
+    "It can hear the wind from space",
+    "It steers where the storm goes",
+    "It sees the whole spiral of cloud over the sea at once"
+   ],
+   "a": 3,
+   "why": "From high up, a satellite sees the whole storm and its path far from land. It cannot change the storm. Fishing families add what they feel from the swell.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Same distance. Planet A's moon laps in 2 days, planet B's in 4. Which planet is heavier?",
+   "opts": [
+    "A, because its moon goes round faster",
+    "B, because its moon takes longer",
+    "They weigh the same",
+    "We cannot tell"
+   ],
+   "a": 0,
+   "why": "A stronger pull needs a faster moon to stay at the same distance. So A is heavier. If you chose B, you matched a slow lap with a strong pull.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why can we weigh Jupiter without going there?",
+   "opts": [
+    "We weigh its moons on a scale",
+    "We drop a stone on Jupiter",
+    "A moon's distance and lap time show how hard Jupiter pulls",
+    "Radio waves carry its weight home"
+   ],
+   "a": 2,
+   "why": "Newton's law links the distance and the lap time of a moon to the planet's mass. Nobody needs to stand on the planet.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A scientist wants to test an asteroid rock in a laboratory. Which kind of visit is needed?",
+   "opts": [
+    "A flyby that takes pictures",
+    "A sample return",
+    "An orbiter that maps it",
+    "A rover that only drives"
+   ],
+   "a": 1,
+   "why": "Only a sample return brings a piece home to the Earth. The others can study it from a distance or on the spot, but not in a laboratory.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why does an orbiter tell us more than a flyby?",
+   "opts": [
+    "It is closer to the surface",
+    "It lands on the world",
+    "It costs less",
+    "It stays for years and can watch changes"
+   ],
+   "a": 3,
+   "why": "A flyby sees a world for a few hours. An orbiter keeps going round, so it can map everything and see weather and seasons change.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Quake waves that cannot cross liquid stop arriving on the far side of a planet. What does that suggest?",
+   "opts": [
+    "Part of the middle is liquid",
+    "The planet is hollow",
+    "Quake waves only travel on the near side",
+    "The planet is too cold"
+   ],
+   "a": 0,
+   "why": "One kind of wave, the S wave, cannot travel through liquid. In 1906 Richard Oldham used this to show the Earth has a liquid part in the middle.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A rock that fell in Bihar was said to come from Mars. What shows this?",
+   "opts": [
+    "It is round and red",
+    "It fell on a hot day",
+    "Gas trapped inside it matches the air of Mars",
+    "It is heavier than other rocks"
+   ],
+   "a": 2,
+   "why": "Tiny bubbles of gas in some meteorites match the air that landers measured on Mars. Colour and weight do not show where a rock came from.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a rover on Mars drive itself between messages?",
+   "opts": [
+    "Rovers cannot receive messages",
+    "A message takes minutes, so live steering is too slow",
+    "Radio waves are slow on Mars",
+    "The rover is too heavy to steer"
+   ],
+   "a": 1,
+   "why": "A radio message takes between about 3 and 22 minutes to reach Mars. By then the rover would have driven far, so it follows its own rules between messages.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Voyager's radio is very faint. What lets people hear it?",
+   "opts": [
+    "A louder radio on Voyager",
+    "Moving Voyager closer to the Earth",
+    "Turning off the Sun",
+    "Huge dishes, and slow signals with extra bits added"
+   ],
+   "a": 3,
+   "why": "Dishes as wide as 70 metres catch the faint signal. Sending each bit slowly and adding extra bits lets the message be pulled out of the noise.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Satellite streaks annoy astronomers, and a village school gains the internet. What does this show?",
+   "opts": [
+    "A good thing can have a cost, and people must weigh both",
+    "Satellites do nothing useful",
+    "Astronomers are wrong",
+    "The sky has room for any number"
+   ],
+   "a": 0,
+   "why": "Both are real. The school gains and the astronomers lose a clear sky. People disagree about how many satellites are too many.",
+   "outcome": 7
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Satellites, orbits and the ways of visiting a world (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks what a satellite is, what different orbits are for and how the kinds of visit differ.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A satellite goes round the Earth. What pulls it round?",
+     "opts": [
+      "The Moon's gravity",
+      "A push from its rocket every minute",
+      "The Earth's gravity",
+      "The Sun's light"
+     ],
+     "a": 2,
+     "why": "A satellite is held on its orbit by the Earth's pull, with no push needed. The rocket only lifts it and sets its sideways speed.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A natural satellite is also called a ____.",
+     "a": [
+      "moon"
+     ],
+     "why": "Nature made a moon. People make artificial satellites.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "The space station flies in a low orbit and goes round the Earth about 16 times each day.",
+     "a": true,
+     "why": "True. A lap takes about 92 minutes, and 1,440 minutes in a day divided by 92 is about 16.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A satellite goes round once in 90 minutes. How many laps does it make in a day of 1,440 minutes?",
+     "a": 16,
+     "why": "1,440 divided by 90 is 16.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each job to the best orbit.",
+     "pairs": [
+      [
+       "Stays over one spot for a roof dish",
+       "The high ring"
+      ],
+      [
+       "Close, sharp pictures of farms",
+       "A low polar orbit"
+      ],
+      [
+       "A phone finding where it is",
+       "A medium orbit with many satellites"
+      ]
+     ],
+     "a": "as given",
+     "why": "The height decides the lap time and the view. A high ring matches the Earth's turn. A low orbit sees close up. A medium orbit holds many satellites.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Which gives a coast village the earliest warning of a cyclone?",
+     "opts": [
+      "A weather satellite and the swell, used together",
+      "The wind, the day before",
+      "The size of the fishing nets",
+      "The colour of the sky only"
+     ],
+     "a": 0,
+     "why": "A satellite sees the storm days away and swell arrives before the wind. Together they give the earliest and surest warning.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put these kinds of visit in order from least to most costly.",
+     "a": [
+      "A flyby",
+      "An orbiter",
+      "A lander",
+      "A sample return"
+     ],
+     "why": "Each step costs more and tells more. A flyby passes once. An orbiter stays. A lander touches down. A sample return brings a piece home.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each clue by the kind of message it is.",
+     "cats": [
+      "Sound or shaking",
+      "Light or radio",
+      "Weight or pull"
+     ],
+     "items": [
+      [
+       "Waves from a quake",
+       "Sound or shaking"
+      ],
+      [
+       "A radar echo",
+       "Light or radio"
+      ],
+      [
+       "A moon's lap round a planet",
+       "Weight or pull"
+      ],
+      [
+       "A picture from a camera",
+       "Light or radio"
+      ],
+      [
+       "The changing gap between two chasing satellites",
+       "Weight or pull"
+      ]
+     ],
+     "a": "as given",
+     "why": "A quake gives waves that shake the ground. Radar and cameras use radio and light. A moon's lap and the gap between chasing satellites show the pull of a mass.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A laser pulse flies to the Moon, 384,400 kilometres away, and back. Light goes 300,000 kilometres a second. How long?",
+     "opts": [
+      "About 1.3 seconds",
+      "About 2.6 seconds",
+      "About 26 seconds",
+      "About 2.6 minutes"
+     ],
+     "a": 1,
+     "why": "One way takes about 1.3 seconds. There and back takes twice as long, about 2.6 seconds.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Why can an astronaut who stands on the Moon still be said to know it through messages?",
+     "lines": 3,
+     "a": "Answers vary. The astronaut sees light, hears sound through the suit's radio and feels touch. Each is a message to the senses, as the data from a rover is to a scientist.",
+     "why": "Every experience comes to us through the senses. Being there is also receiving messages.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a satellite on the high ring above the equator, a roof dish pointing at it and the Earth turning below.",
+     "a": "The Earth with a ring above the equator. A satellite on the ring and a dotted line to a roof dish. An arrow shows the Earth turning at the same rate as the lap.",
+     "why": "The satellite goes round once a day, as the Earth turns once a day, so it stays over one place.",
+     "outcome": 1
+    },
+    {
+     "t": "label",
+     "p": "Draw a jar being rolled, shaken and weighed. Label the three clues each test gives.",
+     "a": "Three small pictures of a jar. Rolling shows how things slide or splash. Shaking gives a sound. Weighing gives a number.",
+     "why": "Each test gives a different clue. Only together do they make a good guess.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Should the number of satellites be limited?",
+     "views": [
+      {
+       "who": "Communities that use the internet from satellites",
+       "says": "A hill village or fishing village can reach a teacher or a doctor far away. A limit would cut them off."
+      },
+      {
+       "who": "Astronomers",
+       "says": "Streaks spoil long photographs and radio noise hides faint signals. They want fewer, darker satellites and a say in the rules."
+      }
+     ],
+     "ask": "Can both sides be fair? How would you decide?",
+     "a": "Answers vary. A good answer names a gain and a cost for each side and suggests a fair rule, such as darker satellites and shared limits.",
+     "why": "There is a real trade-off, and countries and companies are still deciding.",
+     "outcome": 7
+    },
+    {
+     "t": "truefalse",
+     "p": "A satellite that never moves would stay over one spot in the sky.",
+     "a": false,
+     "why": "False. A satellite that did not move would fall. It stays over one spot by going round once a day, as the Earth turns.",
+     "outcome": 1
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Flyby, orbiter, lander, laser.",
+     "a": "Laser",
+     "why": "A flyby, an orbiter and a lander are kinds of visit. A laser is a beam of light.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Weighing planets, fixing places and messages across space (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet uses numbers to weigh a planet by its moon, to fix a place from signal times and to work out delays.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "At the same distance, a moon of X laps in half the time a moon of Y takes. How many times heavier is X?",
+     "opts": [
+      "2 times",
+      "4 times",
+      "Half as heavy",
+      "8 times"
+     ],
+     "a": 1,
+     "why": "The planet's mass goes as 1 divided by the lap time squared. Half the time gives 2 times 2, which is 4 times the mass.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A satellite's signal takes 0.08 seconds to arrive. Light goes 300,000 kilometres a second. How far is it?",
+     "a": 24000,
+     "why": "0.08 times 300,000 is 24,000 kilometres.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "A signal covers 72,000 kilometres up and down at 300,000 kilometres a second. The delay is about ____ second.",
+     "a": [
+      "0.24",
+      "0.25"
+     ],
+     "why": "The delay is 72,000 kilometres divided by the speed of 300,000 kilometres a second, which is 0.24. That is about a quarter of a second.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "Two circles on a map fix a spot exactly, and a third circle is not needed.",
+     "a": false,
+     "why": "False. Two circles cross in two places. A third circle picks which one is true.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why must the clocks on navigation satellites be so exact?",
+     "opts": [
+      "A billionth of a second is an error of about 30 centimetres",
+      "Clocks are the satellites' only job",
+      "Light travels at different speeds",
+      "Phones have no clock"
+     ],
+     "a": 0,
+     "why": "Light goes about 30 centimetres in a billionth of a second. So a small clock error becomes a position error.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each tool to what it measures.",
+     "pairs": [
+      [
+       "A seismometer",
+       "Shaking of the ground from quakes"
+      ],
+      [
+       "Radar",
+       "Echoes of radio waves from a surface"
+      ],
+      [
+       "A moon's lap",
+       "The planet's mass"
+      ],
+      [
+       "Laser ranging",
+       "The distance to a mirror"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each tool gives a different message about a place we cannot stand on.",
+     "outcome": 5
+    },
+    {
+     "t": "sort",
+     "p": "Sort each fact by whether it is settled or still open.",
+     "cats": [
+      "Settled",
+      "Still open"
+     ],
+     "items": [
+      [
+       "Moons can weigh planets by their laps",
+       "Settled"
+      ],
+      [
+       "The Earth has a liquid outer core",
+       "Settled"
+      ],
+      [
+       "Whether there is life under Europa's ice",
+       "Still open"
+      ],
+      [
+       "How many satellites the sky can safely hold",
+       "Still open"
+      ]
+     ],
+     "a": "as given",
+     "why": "Weighing by laps and the Earth's core are checked in many ways. The other two are unanswered.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from nearest to farthest from the Earth's centre.",
+     "a": [
+      "The space station",
+      "Navigation satellites",
+      "The high ring",
+      "The Moon"
+     ],
+     "why": "The station is 400 kilometres up and the Moon is 384,400 kilometres away. Navigation satellites and the high ring lie in between.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Solar panels work worse far from the Sun. Why does Jupiter get only about one twenty-seventh of the Earth's sunlight?",
+     "opts": [
+      "The Sun gets dimmer there",
+      "Jupiter's clouds block it",
+      "Space is cold",
+      "Sunlight spreads out as the square of the distance"
+     ],
+     "a": 3,
+     "why": "Jupiter is about 5 times as far from the Sun as the Earth. 5 times 5 is about 25, near the one twenty-seventh. So a spacecraft far out needs another power source.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A radio message takes 8 minutes each way to Mars. How many minutes before you hear that a rover obeyed a stop command?",
+     "a": 16,
+     "why": "Each way takes 8 minutes, so a question and a reply take 8 plus 8, which is 16 minutes.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Why was Inge Lehmann's work on faint waves important?",
+     "lines": 3,
+     "a": "Answers vary. She studied faint waves that others thought were errors and showed that the Earth has a solid inner core inside the liquid one. She showed that what looks like noise can carry a message.",
+     "why": "Small, odd signals can reveal something new when someone takes them seriously.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw two chasing satellites over a heavy patch. Show how the first speeds up and the gap changes.",
+     "a": "Two satellites in a line above a patch of ground. The first one is nearer to the heavy patch and speeds up so the gap grows.",
+     "why": "A heavy patch pulls a satellite a little more, so the gap between the two changes. The change maps the pull.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Water is heavy. How could two chasing satellites show that groundwater is falling?",
+     "opts": [
+      "The satellites weigh water",
+      "They photograph wells",
+      "The pull over the place gets a little weaker year by year",
+      "The satellites make rain"
+     ],
+     "a": 2,
+     "why": "Less water means less mass under the satellites, so the pull weakens a little. The gap between the satellites shows this.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Should a spacecraft be cleaned so well that no microbe from the Earth reaches Mars?",
+     "views": [
+      {
+       "who": "COSPAR, the committee that sets planetary protection rules",
+       "says": "If life exists on Mars, an Earth microbe might harm it or confuse the search. Once spoiled, a world cannot be made new."
+      },
+      {
+       "who": "Critics of the cost",
+       "says": "Perfect cleaning is impossible and costs a great deal. It would slow missions, and some scientists think Earth microbes could not survive on Mars anyway."
+      }
+     ],
+     "ask": "Which side would you take, and what would you do to be fair to both?",
+     "a": "Answers vary. A good answer admits that both sides care about science and other worlds, and suggests a middle way such as cleaning to a set level.",
+     "why": "There is no easy answer. A world that may hold life is worth care, and care has costs.",
+     "outcome": 7
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Titan, Io, Europa, Mercury.",
+     "a": "Mercury",
+     "why": "Titan, Io and Europa are moons. Mercury is a planet.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty sums, rovers and the arguments about space (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks you to find flaws, plan around delays and weigh two sides of a real argument about space.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A student says a moon's lap does not depend on its planet's mass. What is wrong?",
+     "opts": [
+      "Moons never feel any pull",
+      "The lap depends only on the moon's mass",
+      "All planets have the same mass",
+      "A heavier planet needs a faster moon at the same distance"
+     ],
+     "a": 3,
+     "why": "The pull sets the speed needed to stay in orbit, so the lap shows the planet's mass. This is how Jupiter was weighed from Io.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "At the same distance, P's moon laps in 6 days and Q's in 3. How many times heavier is Q?",
+     "a": 4,
+     "why": "Half the lap time means 4 times the mass, because mass goes as 1 divided by the lap time squared.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A satellite on a polar orbit can see every place on the Earth as the Earth turns below it.",
+     "a": true,
+     "why": "True. The orbit stays fixed in space and the Earth turns beneath it, so each lap passes over a new strip.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A navigation phone needs how many satellite distances to fix a place on a flat map?",
+     "opts": [
+      "One",
+      "Three",
+      "Two",
+      "Ten"
+     ],
+     "a": 1,
+     "why": "One distance gives a circle. Two give two places. Three give one. A fourth fixes the phone's clock.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "A rock may have formed in water. Which clues would you join to be surer, and why is one not enough?",
+     "lines": 4,
+     "a": "Answers vary. A good answer joins a picture of the rock, a chemical test on the spot, and a sample returned to the Earth. One message could fit more than one story.",
+     "why": "Two independent clues that agree make a stronger case than one.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these radio delays in order from the shortest to the longest.",
+     "a": [
+      "Radio to the Moon",
+      "Radio to Mars at its nearest",
+      "Radio to Mars at its farthest",
+      "Radio to Voyager 1"
+     ],
+     "why": "The Moon is about 1.3 seconds away. Mars is between about 3 and 22 minutes away. Voyager 1 is more than 20 hours away.",
+     "outcome": 6
+    },
+    {
+     "t": "match",
+     "p": "Match each puzzle to the clue that answers it.",
+     "pairs": [
+      [
+       "How heavy is Jupiter?",
+       "The lap of its moon Io"
+      ],
+      [
+       "Is part of the Earth's middle liquid?",
+       "Quake waves that stop at the far side"
+      ],
+      [
+       "Is groundwater falling?",
+       "The change in the gap between two satellites"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each clue is a message that comes back from a place we cannot reach easily.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "The Mars Climate Orbiter was lost because one team used pounds-force and another newtons. What does it teach?",
+     "opts": [
+      "Independent teams must check that their units agree",
+      "Computers should never be used",
+      "Mars has no gravity",
+      "Orbits cannot be planned"
+     ],
+     "a": 0,
+     "why": "Two sets of numbers did not mean the same thing. A mismatch between messages is a clue to look for an error.",
+     "outcome": 5
+    },
+    {
+     "t": "sort",
+     "p": "Sort each claim by whether most scientists agree.",
+     "cats": [
+      "Agreed",
+      "Debated"
+     ],
+     "items": [
+      [
+       "Tides heat Io from inside",
+       "Agreed"
+      ],
+      [
+       "A satellite sees a cyclone from above",
+       "Agreed"
+      ],
+      [
+       "The ALH 84001 shapes are fossils",
+       "Debated"
+      ],
+      [
+       "Life could travel between planets in rocks",
+       "Debated"
+      ]
+     ],
+     "a": "as given",
+     "why": "Tides on Io and satellite views are measured. The fossil claim is mostly doubted, and the travel of life between planets is still open.",
+     "outcome": 7
+    },
+    {
+     "t": "perspective",
+     "p": "Is it right to power far spacecraft with plutonium?",
+     "views": [
+      {
+       "who": "Space agencies that build RTGs",
+       "says": "The plutonium is sealed in strong cases designed to survive a rocket explosion. Without it, the Voyagers and others could not have flown."
+      },
+      {
+       "who": "Campaigners against nuclear power in space",
+       "says": "They worry about accidents at launch or on return and ask for more use of solar power where possible."
+      }
+     ],
+     "ask": "What would you want to know before deciding?",
+     "a": "Answers vary. A good answer asks how likely an accident is, how big the harm could be, and which missions truly cannot use solar power.",
+     "why": "Both sides care about safety. They weigh a rare risk against a missed discovery.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Why might a fisherwoman's swell and a satellite picture seem to disagree, and what would you do?",
+     "lines": 4,
+     "a": "Answers vary. They show different parts of one storm. If they differ, check each one again, ask what each can and cannot see, and look for a third clue.",
+     "why": "A mismatch is a clue. Neither is perfect, so the two together are stronger.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw the Moon's orbit round a point inside the Earth, and show that both circle the same point.",
+     "a": "The Earth and Moon as two balls circling a point that lies inside the larger ball but not at its centre.",
+     "why": "The Moon is heavy enough that the pair circles a point about 4,700 kilometres from the Earth's centre, which is still inside the Earth.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A probe is 12 radio minutes away. How many minutes pass between sending a command and seeing its result?",
+     "a": 24,
+     "why": "12 minutes to get there and 12 minutes for the reply is 24 minutes.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "The Sun goes round the middle of the Milky Way, so the Sun is also a satellite.",
+     "a": true,
+     "why": "True. A satellite is any body that goes round a bigger one because of its pull. The Sun goes round the middle of the galaxy in about 230 million years.",
+     "outcome": 0
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Cassini, Huygens, Voyager 2, Pragyan.",
+     "a": "Pragyan",
+     "why": "Cassini, Huygens and Voyager 2 visited planets or moons beyond the Moon. Pragyan is a small rover that drove on the Moon.",
+     "outcome": 4
+    }
+   ]
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-jars",
+   "item": "Three opaque tubs or steel dabbas with tight lids, all the same size",
+   "kind": "material",
+   "why": "For the Sealed Jar Survey. Plastic tubs cost about Rs 30 to 100 each, and most kitchens have some.",
+   "url": "https://www.amazon.in/s?k=plastic+containers+with+lid",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use any three tubs or dabbas you have. If they are clear, wrap them in paper and tape."
+  },
+  {
+   "id": "b-scale",
+   "item": "A kitchen scale, or a hand balance",
+   "kind": "tool",
+   "why": "For the weighing mission. A small kitchen scale costs about Rs 300 to 600.",
+   "url": "https://www.amazon.in/s?k=kitchen+weighing+scale",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Rest a ruler on a pencil with a cup tied at each end, and compare two jars by which side dips."
+  },
+  {
+   "id": "b-string",
+   "item": "A strong thin string of about 1.5 metres",
+   "kind": "material",
+   "why": "For the whirled moon, the circles on the map and the orbit ladder. String costs about Rs 10 to 30.",
+   "url": "https://www.amazon.in/s?k=cotton+thread+ball",
+   "used_in": [
+    "e2",
+    "a1",
+    "p1"
+   ],
+   "plan": "Use a shoelace, a strip of cloth or the cord from a pyjama."
+  },
+  {
+   "id": "b-grid",
+   "item": "Squared paper or a squared notebook",
+   "kind": "tool",
+   "why": "For the map of three circles and the rover map. A notebook costs about Rs 30 to 60.",
+   "url": "https://www.amazon.in/s?k=graph+paper+notebook",
+   "used_in": [
+    "a1",
+    "ch1"
+   ],
+   "plan": "Rule a grid on plain paper with a ruler."
+  },
+  {
+   "id": "b-paper",
+   "item": "Chart paper, about 50 centimetres square",
+   "kind": "material",
+   "why": "For the orbit ladder. A sheet costs about Rs 10 to 20.",
+   "url": "https://www.amazon.in/s?k=chart+paper",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Tape four sheets of newspaper together."
+  },
+  {
+   "id": "b-tape",
+   "item": "A measuring tape of 4 metres",
+   "kind": "tool",
+   "why": "For the Moon's place on the orbit ladder. A tape costs about Rs 30 to 100.",
+   "url": "https://www.amazon.in/s?k=measuring+tape+5+metre",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Use a ruler and mark 4 metres on a ball of string."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the Which Orbit? cards",
+   "kind": "printing",
+   "why": "For the card game. Two pages cost about Rs 5 to 20 at a print shop.",
+   "url": "https://www.amazon.in/s?k=index+cards",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the 16 cards by hand onto small pieces of paper."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "a2",
+   "g1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a2",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a1",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "spotted": [
+  {
+   "text": "Look at the dishes on the roofs along your street. Notice that the dishes on nearby roofs lean the same way. They are all aimed at satellites on the high ring, which stay over one spot.",
+   "art": "A row of roofs with dishes leaning the same way towards the sky."
+  },
+  {
+   "text": "Open the map on a phone and walk a few steps outdoors. The dot follows you. Walk inside a building or a tunnel and watch the dot drift, because the satellite signals are weak there.",
+   "art": "A phone map with a blue dot beside a street, and a second picture with the dot drifting inside a building."
+  },
+  {
+   "text": "On a calm day at a beach, count the seconds between one wave and the next. Usually, gaps of more than 10 seconds mean the waves come from a far storm, as fishing families know. Short gaps mean local wind.",
+   "art": "A calm beach with long slow waves and a fisher watching them."
+  },
+  {
+   "text": "Shake a wrapped gift box or a closed steel dabba and listen. You are acting as a lander, guessing the inside from one clue. Then weigh it in your hand. Do the two clues agree?",
+   "art": "A child holding a closed dabba to her ear."
+  },
+  {
+   "text": "Watch the weather forecast on TV or a phone when a storm is coming. The spiral of cloud is a picture from a satellite on the high ring, taken from about 36,000 kilometres above the equator.",
+   "art": "A TV screen with a spiral of cloud over the Bay of Bengal."
+  },
+  {
+   "text": "Look at a QR code on a shop counter. If one corner is torn, a phone can still read it, because extra bits are added to the message. Spacecraft use the same idea to send faint messages across space.",
+   "art": "A QR code with one corner torn off and a phone scanning it."
+  }
+ ],
+ "applications": [
+  "Forecasters in India use INSAT pictures with buoys and radars. Then fishing villages are warned by phone, radio and siren before a cyclone comes.",
+  "Water planners use maps of the Earth's pull from the GRACE satellites. The maps show where groundwater is falling, so they can plan wells and rain-water saving in dry parts of north-west India.",
+  "Radar satellites such as NISAR can see through monsoon cloud. They help to watch slopes that are slipping in the hills of Kerala, glaciers that are moving and rice fields that are growing.",
+  "Engineers read quake waves to map the layers under a city before they build a metro or a big bridge. It is the same method that shows the Earth's core.",
+  "Voyager's faint signal can be read because extra bits are added to the message. The same idea lets a QR code, a CD and a phone message survive scratches and noise.",
+  "Engineers test a rover on a model Moon or on rock from Tamil Nadu before it flies. Builders of bridges and aeroplanes also test models first, because a failure cannot be mended once it is in place.",
+  "Students in India build small satellites and payloads at colleges and some schools. The skills they learn, from radio to clocks to power, are used by many firms that make phones and drones."
+ ],
+ "ask_kids": [
+  "If you had only one of the four missions, which would you choose for a sealed jar, and why?",
+  "A fisherwoman reads the swell and a satellite reads the cloud. Which would you trust, and what would you do if they disagreed?",
+  "What would a call with a friend on Mars be like if each reply took 8 minutes?",
+  "What place in your own home could you learn about only by listening to it?",
+  "Should the sky be shared equally among countries and companies? What rule would you suggest?"
+ ],
+ "jokes": [
+  {
+   "j": "How do you weigh a planet without a scale?",
+   "a": "Time its moon."
+  },
+  {
+   "j": "What kind of music do geologists on Mars like?",
+   "a": "Rock."
+  },
+  {
+   "j": "Why is a satellite poor at keeping secrets?",
+   "a": "It broadcasts everything."
+  },
+  {
+   "j": "Why does a satellite dish make a good friend?",
+   "a": "It is always catching the news."
+  },
+  {
+   "j": "Why did the Mars rover take so long to answer the phone?",
+   "a": "The call was still on its 22-minute way."
+  },
+  {
+   "j": "Why do astronauts on the space station never miss a sunrise?",
+   "a": "They see 16 of them every day."
+  },
+  {
+   "j": "What meal does the Moon like best?",
+   "a": "Launch."
+  },
+  {
+   "j": "Why does the high ring never need an alarm clock?",
+   "a": "It goes round on the dot, once a day."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A moon goes round planet X in 3 days. A second moon at the same distance goes round planet Z in 6 days. How many times heavier is X than Z?",
+   "answer": "4 times heavier.",
+   "explain": "Mass goes as 1 divided by the lap time squared. A lap half as long means 2 times 2, which is 4, times the mass.",
+   "math_unit": "math.multiplication.scaling.L4",
+   "how": "e2",
+   "context": "This problem uses the idea from the whirled moon that a stronger pull means a shorter lap.",
+   "why_maths": "Squaring links how fast a moon goes to the planet's mass, which is how we weigh planets that nobody can visit."
+  },
+  {
+   "problem": "A radio message takes 12.5 minutes to reach Mars. Radio goes 300,000 kilometres each second. How many kilometres away is Mars at that time?",
+   "answer": "225 million kilometres.",
+   "explain": "12.5 minutes is 12.5 times 60, which is 750 seconds. 750 times 300,000 is 225 million kilometres.",
+   "math_unit": "math.number-sense.big-numbers.L5",
+   "context": "This problem works out a distance in space from the time a message takes.",
+   "why_maths": "Distance equals speed times time, and it is how GPS, laser ranging and deep space radio all find distances."
+  },
+  {
+   "problem": "At 1 centimetre for 1,000 kilometres, the Moon is 384,400 kilometres away and the Earth is 12,742 kilometres wide. How many Earths would fit in the gap between the Earth and the Moon?",
+   "answer": "About 30 Earths.",
+   "explain": "384,400 divided by 12,742 is about 30.",
+   "math_unit": "math.multiplication.scaling.L4",
+   "how": "p1",
+   "context": "This problem uses the orbit ladder you drew to compare the distance to the Moon with the width of the Earth.",
+   "why_maths": "Dividing one length by another turns huge distances into a number that is easy to picture."
+  },
+  {
+   "problem": "The Moon goes round the Earth on a circle of radius 384,400 kilometres, once in 27.3 days. About how far does it travel in one lap, and about how many kilometres each second?",
+   "answer": "About 2.4 million kilometres in a lap, and about 1 kilometre each second.",
+   "explain": "The circle is 2 times 3.14 times 384,400, which is about 2.4 million kilometres. 27.3 days is about 2.36 million seconds. 2.4 million divided by 2.36 million is about 1 kilometre each second.",
+   "math_unit": "math.number-sense.big-numbers.L5",
+   "context": "This problem finds how fast the Moon moves along its orbit.",
+   "why_maths": "The circle and the lap time give the Moon's speed, which is what the weighing sum uses."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.sky.L5",
+  "title": "Star, Planet, Moon",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "A short film on how GPS finds your place",
+   "channel": "TED-Ed or NASA",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how satellite signals and exact clocks give a phone its position.",
+   "check": "Find a short video, preview it and check that the title and description fit the lesson."
+  },
+  {
+   "title": "A short film on Chandrayaan-3 and Mangalyaan",
+   "channel": "ISRO",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how India visited the Moon and Mars with a lander, a rover and an orbiter.",
+   "check": "Find the video on the official channel and preview it."
+  },
+  {
+   "title": "A short film on how quake waves show the inside of the Earth",
+   "channel": "TED-Ed or a science channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how waves from a quake bend and stop, and what they showed about the core.",
+   "check": "Find a short video, preview it and avoid talks above age 10."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What keeps the Moon going round the Earth?",
+   "a": "The Earth's gravity, a pull that every object with mass has."
+  },
+  {
+   "q": "About how long does the Moon take to go round the Earth?",
+   "a": "About 27 days, close to a month."
+  },
+  {
+   "q": "What is a satellite?",
+   "a": "A body that goes round a bigger one because of its pull."
+  },
+  {
+   "q": "What does a rocket do?",
+   "a": "It lifts something off the ground and gives it speed."
+  },
+  {
+   "q": "How fast does light travel, about?",
+   "a": "About 3 lakh kilometres each second."
+  },
+  {
+   "q": "What is a cyclone?",
+   "a": "A huge spinning storm over warm sea, with strong wind and heavy rain."
+  },
+  {
+   "q": "Why must you never look at the Sun?",
+   "a": "Its light can damage the eye in seconds without any pain, even through a telescope, glasses or a phone."
+  }
+ ],
+ "warm": {
+  "words": [
+   "MOONS",
+   "ORBIT",
+   "RADIO",
+   "ROVER",
+   "CLUES"
+  ],
+  "quiz": [
+   [
+    "The Moon is a natural satellite of the Earth.",
+    true,
+    "Nature made it, and it goes round the Earth."
+   ],
+   [
+    "A satellite on the high ring stays over one place because it does not move.",
+    false,
+    "It goes round once a day, as the Earth turns once a day."
+   ],
+   [
+    "A moon's lap shows how hard its planet pulls.",
+    true,
+    "A stronger pull needs a faster moon."
+   ],
+   [
+    "A flyby stays at a world for years.",
+    false,
+    "A flyby passes once. An orbiter stays."
+   ],
+   [
+    "Radar can see the ground through cloud.",
+    true,
+    "Radio waves pass through cloud."
+   ],
+   [
+    "A radio message to Mars takes less than a second.",
+    false,
+    "It takes between about 3 and 22 minutes."
+   ],
+   [
+    "One clue is usually enough to be sure about a faraway place.",
+    false,
+    "Clues are partial, and agreeing clues are stronger."
+   ],
+   [
+    "Quake waves show that the Earth has a liquid outer core.",
+    true,
+    "S waves cannot cross liquid, and they stop at the far side."
+   ],
+   [
+    "Rocks from Mars have fallen on the Earth.",
+    true,
+    "Shergotty fell in Bihar in 1865."
+   ],
+   [
+    "Satellites in space are always free of any cost to people.",
+    false,
+    "They have costs, such as streaks, junk and crowding."
+   ]
+  ]
+ },
+ "cards_mins": 20
 }

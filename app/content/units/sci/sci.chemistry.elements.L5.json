@@ -480,12 +480,14 @@
    "'Then she added a caesium salt,' said Preethi miss. 'The strange rays came out with the caesium. Not with barium. Not with lanthanum. Only with caesium. What does that tell you?'",
    "'That it is in the same column,' said Nithya slowly. 'That it behaves like caesium.'",
    "'Exactly. She was using the table. Chemistry says that things in a column behave alike, so a thing that follows caesium must be a cousin of caesium.'",
+   "'How can a salt of caesium catch something that is not caesium?' asked Nithya. 'Chemists have a trick,' said Preethi miss. 'Make a little caesium come out of the liquid as tiny crystals. Anything that behaves like caesium is carried out with them. If the strange rays go along, the stranger is a cousin.'",
    "She checked again, and again. Then she wrote that she had found element 87. Half of it, she measured, was gone in 22 minutes. That was why nobody had caught it. Only about one actinium atom in a hundred makes it, and each atom falls apart in minutes. All of it in the Earth at any moment may weigh no more than about thirty grams. She named it francium, after her country.",
    "A boy named Ibrahim, new that term, spoke up. 'My book says there are five elements. Earth, water, fire, air and space.'",
    "'It does,' said Preethi miss, 'and it is an old and wise book. It sorts the world by how things feel and behave. Solid, flowing, hot, moving, and the room all things are in. The table sorts atoms by their protons. Two maps, drawn for two jobs.'",
    "Nithya frowned at the board. 'Did anyone else say they found it first?'",
    "'Some did,' said Preethi miss. 'Their claims did not hold up when others repeated the work. Hers did. And nobody has ever seen a lump of francium. A lump would be too hot with its own rays and would vanish in minutes. In the 1990s, scientists made a few hundred thousand atoms and trapped them with laser light, and saw them as a tiny glowing dot.'",
    "The rain went on. 'She was a woman with no degree,' said Preethi miss, 'who found something nobody could see, because she trusted a pattern that said it had to be there. And because she checked, and checked again.'",
+   "Ibrahim wrote 'Earth, water, fire, air, space' on one side of his page, and 'H, He, Li, Be' on the other. He drew an arrow between the two lists, and a question mark above it.",
    "Nithya looked at the empty box she had drawn in her notebook. 'Miss, how do you know there are no more empty boxes?'",
    "'Good question,' said Preethi miss. 'Write it down. People are still asking it.'"
   ],
@@ -605,7 +607,7 @@
   ]
  },
  "playtest": {
-  "note": "Only the deep fields are written here. The main investigation uses about 30 paper cards, each with the name, symbol, atomic weight, colour, state at room temperature, density and a one-line habit of an element from hydrogen to calcium and a few more, including silicon, gallium, germanium, arsenic and tin. The child lays them out in order of weight, spots the repeat after eight, folds them into rows, then takes away the germanium card and predicts its weight and density from the four neighbours. The data for the neighbours are silicon 28.1 and 2.33, gallium 69.7 and 5.91, arsenic 74.9 and 5.73, and tin 118.7 and 7.29, for weight and density in grams for each cubic centimetre. The average of the four is 72.9 for weight and 5.3 for density, and germanium's real values are 72.6 and 5.32. It needs only paper and scissors, no chemicals and no electricity, and works in any flat in any season. The child does not know beforehand how close the prediction will be. A parent should know that the experiments with sodium, potassium and halogens are described but are never done at home or by children.",
+  "note": "The main investigation uses about 30 paper cards, each with the name, symbol, atomic weight, colour, state at room temperature, density and a one-line habit of an element from hydrogen to calcium and a few more, including silicon, gallium, germanium, arsenic and tin. The child lays them out in order of weight, spots the repeat after eight, folds them into rows, then takes away the germanium card and predicts its weight and density from the four neighbours. The data for the neighbours are silicon 28.1 and 2.33, gallium 69.7 and 5.91, arsenic 74.9 and 5.73, and tin 118.7 and 7.29, for weight and density in grams for each cubic centimetre. The average of the four is 72.9 for weight and 5.3 for density, and germanium's real values are 72.6 and 5.32. It needs only paper and scissors, no chemicals and no electricity, and works in any flat in any season. The child does not know beforehand how close the prediction will be. A parent should know that the experiments with sodium, potassium and halogens are described but are never done at home or by children. Written on paper and worked out by program, not yet tried at home. The card investigation needs about 24 hand-written cards, so allow 10 minutes for copying.",
   "main_investigation": "Be Mendeleev: the element cards",
   "verify": [
    "Atom counts and the eight-step repeats in the first 20 elements, and that the order by weight swaps argon and potassium.",
@@ -630,7 +632,15 @@
    "Boyle 1661, Lavoisier's list of 33 in 1789, Paneth in the 1930s, Empedocles, the five phases, the Samkhya and Vaisheshika elements, and Taittiriya Upanishad 2.1.1 and Chandogya Upanishad 6.2.1 to 6.2.2.",
    "Oddo-Harkins evidence, the ionisation energies along row 2, and Franck and Hertz in 1914.",
    "Bartlett's xenon compound in 1962, Dirac 1929 and Scerri's view, and the calculations that suggest a limit of about 137 or about 170 protons.",
-   "Perey's life, her 1929 start, the 22 minute half-life, the 1 in 100 actinium branch, about 30 grams in the crust, and the trapping of francium atoms in the 1990s."
+   "Perey's life, her 1929 start, the 22 minute half-life, the 1 in 100 actinium branch, about 30 grams in the crust, and the trapping of francium atoms in the 1990s.",
+   "The weights and densities used on the cards for silicon (28.1, 2.33), gallium (69.7, 5.91), arsenic (74.9, 5.73), tin (118.7, 7.29), and the weights of the first twenty elements (checked against a current table).",
+   "The average of the pair gallium and arsenic (72.3 and 5.82) and of the pair silicon and tin (73.4 and 4.81), and that using all four is closest to germanium.",
+   "The Döbereiner triads used in the activity: lithium, sodium, potassium; calcium, strontium, barium; chlorine, bromine, iodine; sulphur, selenium, tellurium.",
+   "Atom widths in picometres for row 2 and group 1, and the bar heights at 1 centimetre for 25 picometres.",
+   "The tube wrap: that a tube about 2.5 centimetres across gives a circle of about 8 centimetres.",
+   "The family cards: the habits written for rubidium (melts at 39 degrees), krypton, strontium (red in fireworks), tin (coating on cans), selenium (needed in tiny amounts), antimony (used in alloys) and phosphorus.",
+   "The story additions: caesium salt carrying francium out of a liquid (co-precipitation), and the Samkhya list of five great elements.",
+   "Iodised salt as a spotted item, tender coconut water holding potassium, and neon signs glowing red-orange."
   ],
   "flashcard_words": [
    "element",
@@ -657,6 +667,2350 @@
    "picometre",
    "wootz",
    "alloy"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Element",
+   "meaning": "A kind of atom, picked out by its number of protons. The word has also meant other things in the past.",
+   "example": "Every atom with 8 protons is oxygen.",
+   "art": "A simple labelled picture for the word 'Element': Every atom with 8 protons is oxygen."
+  },
+  {
+   "term": "Periodic table",
+   "meaning": "A map of all the kinds of atom, in rows and columns, so that atoms that behave alike sit together.",
+   "example": "Sodium and potassium sit in the same column and both react hard with water.",
+   "art": "A simple labelled picture for the word 'Periodic table': Sodium and potassium sit in the same column and both react hard with water."
+  },
+  {
+   "term": "Periodicity",
+   "meaning": "The way properties of the elements repeat again and again when they are listed in order.",
+   "example": "Every eighth element in the first twenty is a gas that does almost nothing, or a soft metal, or a pale gas.",
+   "art": "A simple labelled picture for the word 'Periodicity': Every eighth element in the first twenty is a gas that does almost nothing, or a soft metal, or a pale gas."
+  },
+  {
+   "term": "Period",
+   "meaning": "One row of the periodic table.",
+   "example": "Sodium and chlorine are both in period 3.",
+   "art": "A simple labelled picture for the word 'Period': Sodium and chlorine are both in period 3."
+  },
+  {
+   "term": "Group",
+   "meaning": "One column of the periodic table. Elements in a group behave alike.",
+   "example": "Fluorine and chlorine are in group 17.",
+   "art": "A simple labelled picture for the word 'Group': Fluorine and chlorine are in group 17."
+  },
+  {
+   "term": "Family",
+   "meaning": "Another word for a group of elements that behave alike.",
+   "example": "Lithium, sodium and potassium are the alkali metals family.",
+   "art": "A simple labelled picture for the word 'Family': Lithium, sodium and potassium are the alkali metals family."
+  },
+  {
+   "term": "Atom",
+   "meaning": "A tiny piece of matter. Each kind of atom is an element.",
+   "example": "A gold ring is made of gold atoms.",
+   "art": "A simple labelled picture for the word 'Atom': A gold ring is made of gold atoms."
+  },
+  {
+   "term": "Proton",
+   "meaning": "A piece of an atom with positive charge. The number of protons names the element.",
+   "example": "Every carbon atom has 6 protons.",
+   "art": "A simple labelled picture for the word 'Proton': Every carbon atom has 6 protons."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A very light piece of an atom with negative charge. Electrons decide how atoms react.",
+   "example": "A sodium atom lets go of one electron very easily.",
+   "art": "A simple labelled picture for the word 'Electron': A sodium atom lets go of one electron very easily."
+  },
+  {
+   "term": "Neutron",
+   "meaning": "A piece of an atom with no charge, in the nucleus beside the protons.",
+   "example": "Carbon-12 has 6 neutrons and carbon-14 has 8.",
+   "art": "A simple labelled picture for the word 'Neutron': Carbon-12 has 6 neutrons and carbon-14 has 8."
+  },
+  {
+   "term": "Atomic number",
+   "meaning": "The number of protons in an atom. The table is ordered by it.",
+   "example": "Oxygen has atomic number 8.",
+   "art": "A simple labelled picture for the word 'Atomic number': Oxygen has atomic number 8."
+  },
+  {
+   "term": "Atomic weight",
+   "meaning": "The average weight of the atoms of an element, found by weighing atoms of all their kinds.",
+   "example": "Chlorine's atomic weight is 35.45.",
+   "art": "A simple labelled picture for the word 'Atomic weight': Chlorine's atomic weight is 35.45."
+  },
+  {
+   "term": "Isotope",
+   "meaning": "One of the atoms of an element that has a different number of neutrons.",
+   "example": "Chlorine has two main isotopes, with 18 and 20 neutrons.",
+   "art": "A simple labelled picture for the word 'Isotope': Chlorine has two main isotopes, with 18 and 20 neutrons."
+  },
+  {
+   "term": "Metal",
+   "meaning": "A shiny material that carries heat and electricity well and can be hammered.",
+   "example": "Copper, iron and sodium are metals.",
+   "art": "A simple labelled picture for the word 'Metal': Copper, iron and sodium are metals."
+  },
+  {
+   "term": "Non-metal",
+   "meaning": "An element that is not a metal. Many are gases or brittle solids.",
+   "example": "Oxygen, sulphur and chlorine are non-metals.",
+   "art": "A simple labelled picture for the word 'Non-metal': Oxygen, sulphur and chlorine are non-metals."
+  },
+  {
+   "term": "Alkali metal",
+   "meaning": "One of the soft metals of group 1. Each has one outer electron that it lets go very easily.",
+   "example": "Sodium and potassium are alkali metals and are kept under oil.",
+   "art": "A simple labelled picture for the word 'Alkali metal': Sodium and potassium are alkali metals and are kept under oil."
+  },
+  {
+   "term": "Halogen",
+   "meaning": "One of the elements of group 17. The name means salt-maker.",
+   "example": "Chlorine kills germs in drinking water.",
+   "art": "A simple labelled picture for the word 'Halogen': Chlorine kills germs in drinking water."
+  },
+  {
+   "term": "Noble gas",
+   "meaning": "One of the gases of group 18 that hardly ever react.",
+   "example": "Neon makes red-orange signs and helium fills party balloons.",
+   "art": "A simple labelled picture for the word 'Noble gas': Neon makes red-orange signs and helium fills party balloons."
+  },
+  {
+   "term": "Outer electron",
+   "meaning": "An electron in the outermost shell of an atom. It meets other atoms first and decides how the atom reacts.",
+   "example": "Atoms in one column have the same number of outer electrons.",
+   "art": "A simple labelled picture for the word 'Outer electron': Atoms in one column have the same number of outer electrons."
+  },
+  {
+   "term": "Shell",
+   "meaning": "A layer of electrons at one distance from the nucleus.",
+   "example": "A potassium atom has one more shell than a sodium atom.",
+   "art": "A simple labelled picture for the word 'Shell': A potassium atom has one more shell than a sodium atom."
+  },
+  {
+   "term": "Reactive",
+   "meaning": "Quick to join with other things or to change.",
+   "example": "Potassium is more reactive than lithium.",
+   "art": "A simple labelled picture for the word 'Reactive': Potassium is more reactive than lithium."
+  },
+  {
+   "term": "Compound",
+   "meaning": "A substance in which atoms of two or more elements are joined.",
+   "example": "Salt is a compound of sodium and chlorine.",
+   "art": "A simple labelled picture for the word 'Compound': Salt is a compound of sodium and chlorine."
+  },
+  {
+   "term": "Salt",
+   "meaning": "A compound made when a metal joins with a non-metal such as chlorine.",
+   "example": "The salt in your food is sodium chloride.",
+   "art": "A simple labelled picture for the word 'Salt': The salt in your food is sodium chloride."
+  },
+  {
+   "term": "Formula",
+   "meaning": "A short way to write which atoms are in a compound and how many of each.",
+   "example": "The formula of water is H2O.",
+   "art": "A simple labelled picture for the word 'Formula': The formula of water is H2O."
+  },
+  {
+   "term": "Prediction",
+   "meaning": "A careful statement of what you expect to find before you look.",
+   "example": "Mendeleev's note on a missing element was a prediction.",
+   "art": "A simple labelled picture for the word 'Prediction': Mendeleev's note on a missing element was a prediction."
+  },
+  {
+   "term": "Density",
+   "meaning": "How heavy a material is for its size. It is the mass in each cubic centimetre.",
+   "example": "Germanium has a density of 5.32 grams for each cubic centimetre.",
+   "art": "A simple labelled picture for the word 'Density': Germanium has a density of 5.32 grams for each cubic centimetre."
+  },
+  {
+   "term": "Melting point",
+   "meaning": "The heat at which a solid turns to liquid.",
+   "example": "Gallium melts at 29.8 degrees, so it can melt in your hand.",
+   "art": "A simple labelled picture for the word 'Melting point': Gallium melts at 29.8 degrees, so it can melt in your hand."
+  },
+  {
+   "term": "Picometre",
+   "meaning": "A length of one millionth of a millionth of a metre. Used for the width of atoms.",
+   "example": "A lithium atom is about 145 picometres wide.",
+   "art": "A simple labelled picture for the word 'Picometre': A lithium atom is about 145 picometres wide."
+  },
+  {
+   "term": "Relativity",
+   "meaning": "Einstein's theory that links space, time, mass and energy. It matters for very fast things.",
+   "example": "Relativity changes the colour of gold, because its inner electrons move very fast.",
+   "art": "A simple labelled picture for the word 'Relativity': Relativity changes the colour of gold, because its inner electrons move very fast."
+  },
+  {
+   "term": "Wootz",
+   "meaning": "A high-carbon steel made in South India in small clay pots.",
+   "example": "Wootz may take its name from the Kannada and Telugu word ukku.",
+   "art": "A simple labelled picture for the word 'Wootz': Wootz may take its name from the Kannada and Telugu word ukku."
+  },
+  {
+   "term": "Alloy",
+   "meaning": "A mix of two or more metals, or a metal and another element, made for useful properties.",
+   "example": "Bronze is an alloy of copper and tin.",
+   "art": "A simple labelled picture for the word 'Alloy': Bronze is an alloy of copper and tin."
+  },
+  {
+   "term": "Ore",
+   "meaning": "A rock from which a metal can be taken out.",
+   "example": "Iron is taken from an ore with charcoal and heat.",
+   "art": "A simple labelled picture for the word 'Ore': Iron is taken from an ore with charcoal and heat."
+  },
+  {
+   "term": "Radioactive",
+   "meaning": "Describes an atom whose nucleus changes by itself and gives out rays.",
+   "example": "Francium and technetium are radioactive.",
+   "art": "A simple labelled picture for the word 'Radioactive': Francium and technetium are radioactive."
+  },
+  {
+   "term": "Half-life",
+   "meaning": "The time in which half of a crowd of unstable atoms has changed.",
+   "example": "Half of the francium atoms Perey found were gone in about 22 minutes.",
+   "art": "A simple labelled picture for the word 'Half-life': Half of the francium atoms Perey found were gone in about 22 minutes."
+  },
+  {
+   "term": "Triad",
+   "meaning": "A set of three similar elements in which the middle weight is near the average of the other two.",
+   "example": "Lithium, sodium and potassium make a triad.",
+   "art": "A simple labelled picture for the word 'Triad': Lithium, sodium and potassium make a triad."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom that has gained or lost electrons, so it has a charge.",
+   "example": "Nerves signal with sodium and potassium ions.",
+   "art": "A simple labelled picture for the word 'Ion': Nerves signal with sodium and potassium ions."
+  },
+  {
+   "term": "Goitre",
+   "meaning": "A swelling of the neck caused by too little iodine in the food.",
+   "example": "Iodised salt helped to stop goitre in India.",
+   "art": "A simple labelled picture for the word 'Goitre': Iodised salt helped to stop goitre in India."
+  },
+  {
+   "term": "Mass spectrometer",
+   "meaning": "An instrument that weighs atoms one kind at a time, and tells which isotopes an element has.",
+   "example": "It shows that chlorine has two main kinds of atom.",
+   "art": "A simple labelled picture for the word 'Mass spectrometer': It shows that chlorine has two main kinds of atom."
+  },
+  {
+   "term": "Quantum",
+   "meaning": "A word for the rules of the very small, in which energy comes in small packets and not in smooth amounts.",
+   "example": "The rules of quantum physics decide which places electrons can fill.",
+   "art": "A simple labelled picture for the word 'Quantum': The rules of quantum physics decide which places electrons can fill."
+  },
+  {
+   "term": "Eclipse",
+   "meaning": "A time when the Moon covers the Sun, or the Earth's shadow falls on the Moon.",
+   "example": "Pierre Janssen saw a new yellow line in the Sun's edge during an eclipse in Guntur in 1868.",
+   "art": "A simple labelled picture for the word 'Eclipse': Pierre Janssen saw a new yellow line in the Sun's edge during an eclipse in Guntur in 1868."
+  },
+  {
+   "term": "Mineral",
+   "meaning": "A solid material found in the ground, usually a compound.",
+   "example": "Winkler found germanium in a mineral in 1886.",
+   "art": "A simple labelled picture for the word 'Mineral': Winkler found germanium in a mineral in 1886."
+  },
+  {
+   "term": "Frequency",
+   "meaning": "How many times a wave or a swing repeats each second.",
+   "example": "A caesium atom vibrates 9,192,631,770 times a second, and this sets the length of a second.",
+   "art": "A simple labelled picture for the word 'Frequency': A caesium atom vibrates 9,192,631,770 times a second, and this sets the length of a second."
+  },
+  {
+   "term": "Particle",
+   "meaning": "A very small piece of matter, such as an atom, a proton or an electron.",
+   "example": "A neutron is a particle with no charge.",
+   "art": "A simple labelled picture for the word 'Particle': A neutron is a particle with no charge."
+  },
+  {
+   "term": "Vacuum",
+   "meaning": "A space with no pieces of matter in it. Fields can still be there.",
+   "example": "Space between the stars is close to a vacuum.",
+   "art": "A simple labelled picture for the word 'Vacuum': Space between the stars is close to a vacuum."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A word we use for what it takes to make something change or move. Science has no single final definition of energy, but scientists can count how much there is before and after a change.",
+   "example": "It takes energy to pull an electron off an atom.",
+   "art": "A simple labelled picture for the word 'Energy': It takes energy to pull an electron off an atom."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Be Mendeleev: the element cards",
+   "mins": 45,
+   "context": "In this investigation you make paper cards for 23 elements, lay them out by weight, and find the pattern that repeats. Then you hide one card and predict its weight and density from its four neighbours, as Mendeleev did.",
+   "days": 1,
+   "question": "Can a table of the elements tell you what an element nobody has seen must be like? How close can you get from the four neighbours of a gap?",
+   "predict": "Before you predict, guess. How close will your prediction be to the real card? Say why you think so.",
+   "fair_test": "The same four neighbours and the same method of add and divide are used for the weight and the density. You write your prediction before you turn the card over. The test is run again with two neighbours only, and the guesses are compared with the same real card.",
+   "results_table": [
+    "Neighbours used",
+    "Predicted weight",
+    "Predicted density",
+    "Real weight",
+    "Real density",
+    "Difference in weight"
+   ],
+   "record": "Fill in the table for all four neighbours, for the left and right pair, and for the up and down pair. Write one sentence each for what you think, what you saw and why.",
+   "materials": [
+    {
+     "item": "thick paper or an old notebook cover, 24 pieces about 6 centimetres by 4",
+     "qty": 24
+    },
+    {
+     "item": "a pen",
+     "qty": 1
+    },
+    {
+     "item": "coloured pencils or dot stickers in red, green and blue",
+     "qty": 1,
+     "buy": "b-pencils"
+    },
+    {
+     "item": "a calculator or a phone",
+     "qty": 1
+    },
+    {
+     "item": "scissors",
+     "qty": 1
+    },
+    {
+     "item": "a table or floor space about 60 by 40 centimetres",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "Twenty-four paper cards on a table, each with an element's name, symbol, weight and habit, with coloured dots in one corner.",
+     "caption": "1. Make the element cards and colour-dot three habits."
+    },
+    {
+     "art": "A row of 20 cards laid by weight from hydrogen to calcium, with red, green and blue dots repeating.",
+     "caption": "2. Lay out the 20 cards by weight and look for the repeat."
+    },
+    {
+     "art": "The cards folded into four rows with alike elements in columns, and a blank card face down under silicon.",
+     "caption": "3. Fold into rows and put the blank card in the gap."
+    },
+    {
+     "art": "A slip of paper with two predicted numbers beside the turned-over germanium card.",
+     "caption": "4. Predict the hidden card from its four neighbours and then turn it over."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 10,
+     "do": "Cut 24 cards from thick paper, each about 6 centimetres by 4. Write on 23 of them an element's name, symbol, atomic weight and its habit, from the list in the parent note. Write density on the four that have it. Leave the 24th card blank. Do not look at the list for germanium.",
+     "say": "Each card holds one element. Copy the name, symbol, weight and habit onto each card. Leave one card blank for later. Do not ask about the blank card.",
+     "kid": "Make 23 element cards. Copy name, symbol, weight and habit. Keep one card blank.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which facts on a card tell you most about how an element acts?",
+       "good": [
+        "The habit, such as 'soft metal that reacts hard with water', and the state, such as gas or solid."
+       ]
+      }
+     ],
+     "parent": "Copy the facts from here for the child, or let the child read them. H hydrogen 1.0, gas that burns. He helium 4.0, gas that does nothing. Li lithium 6.9, soft metal that reacts hard with water. Be beryllium 9.0, light hard metal. B boron 10.8, hard brown solid. C carbon 12.0, black or clear solid. N nitrogen 14.0, gas that does little. O oxygen 16.0, gas we breathe. F fluorine 19.0, pale gas that attacks metals. Ne neon 20.2, gas that does nothing. Na sodium 23.0, soft metal that reacts hard with water. Mg magnesium 24.3, light metal that burns bright. Al aluminium 27.0, light shiny metal. Si silicon 28.1, density 2.33, hard grey solid. P phosphorus 31.0, solid that catches fire easily. S sulphur 32.1, yellow solid. Cl chlorine 35.5, pale gas that attacks metals. K potassium 39.1, soft metal that reacts hard with water. Ar argon 39.9, gas that does nothing. Ca calcium 40.1, metal that reacts gently with water. Ga gallium 69.7, density 5.91, soft metal that melts in the hand. As arsenic 74.9, density 5.73, brittle grey solid. Sn tin 118.7, density 7.29, soft silvery metal. Write the germanium card yourself in secret, while the child is out of the room: Ge germanium 72.6, density 5.32, brittle grey solid. Elements are only read about, never tested, at home."
+    },
+    {
+     "id": "s2",
+     "mins": 6,
+     "do": "Lay the 20 cards from hydrogen to calcium in one row, lightest first. Put a red dot on every card whose habit says it reacts hard with water. Put a green dot on every card whose habit says it attacks metals. Put a blue dot on every card whose habit says it does nothing.",
+     "say": "Lay the first 20 cards in a row by weight. Colour-dot three kinds of habit. Look at where each colour returns. What pattern do you see?",
+     "kid": "Lay out 20 cards by weight. Put red, green and blue dots on three habits. What repeats?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many steps apart are the red dots?",
+       "good": [
+        "Eight, from lithium to sodium and from sodium to potassium, until the swap near argon and potassium."
+       ]
+      }
+     ],
+     "parent": "Expect red dots on lithium, sodium and potassium, green dots on fluorine and chlorine, and blue dots on helium, neon and argon. By weight, potassium (39.1) comes before argon (39.9), so the pattern breaks near the end of the row. This is deliberate.",
+     "think": "What do you think the repeat of eight means?"
+    },
+    {
+     "id": "s3",
+     "mins": 6,
+     "do": "Cut the row each time the pattern starts again. Stack the pieces under each other so alike cards sit in a column. Swap argon and potassium so that each family sits straight. Make 4 rows: hydrogen and helium, lithium to neon, sodium to argon, and potassium and calcium.",
+     "say": "Fold the row into rows, so that alike cards line up in columns. When one card breaks the pattern, trust the habit more than the weight. Which card did you swap?",
+     "kid": "Fold the row into rows. Swap argon and potassium so the columns line up.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why swap argon and potassium?",
+       "good": [
+        "Argon does nothing, like neon, and potassium reacts hard with water, like sodium, so each belongs in its own column."
+       ]
+      }
+     ],
+     "parent": "This is the swap Mendeleev made for tellurium and iodine. He trusted the behaviour of an element more than its weight. The cause was found later, in the number of protons."
+    },
+    {
+     "id": "s4",
+     "mins": 5,
+     "do": "Add the cards for gallium, arsenic and tin. Put gallium under aluminium, arsenic under phosphorus and tin two rows under silicon. This leaves one empty place under silicon, between gallium and arsenic. Put the blank card face down in it.",
+     "say": "Three new cards fill places in row 4 and row 5. One place stays empty under silicon. What kind of element do you think belongs there?",
+     "kid": "Add gallium, arsenic and tin. Put the blank card face down in the empty place.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think the missing element is like?",
+       "good": [
+        "It is probably a grey solid like silicon and tin, with a weight and density between its neighbours."
+       ]
+      }
+     ],
+     "parent": "Ten columns of metals between calcium and gallium are left out of this short table, because we have no cards for them. Mendeleev's own table was in this short form."
+    },
+    {
+     "id": "s5",
+     "mins": 8,
+     "do": "Write the weights of the four neighbours of the empty place: silicon above, tin below, gallium left and arsenic right. Add them and divide by 4. Do the same for the densities. Write your two predictions on a slip of paper. Then turn over the blank card.",
+     "say": "Predict the hidden element. Take the four neighbours, add and divide by 4. Write your guess before you turn the card over. How close did you get?",
+     "kid": "Add the four weights. Divide by 4. Do the same for density. Then turn the card.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How close was your guess?",
+       "good": [
+        "Very close. The weight is within 0.3 and the density within 0.01 of the real values."
+       ]
+      }
+     ],
+     "parent": "The weights add to 291.4 and the densities to 21.26. Divided by 4, they give 72.9 and 5.3. The real germanium card says 72.6 and 5.32. Its chloride boils at 86 degrees."
+    },
+    {
+     "id": "s6",
+     "mins": 5,
+     "do": "Try two other guesses. Use only gallium and arsenic, the left and right neighbours, and then use only silicon and tin, the neighbours above and below. Compare each guess with the real card. Which is closest? Why does using all four work best?",
+     "say": "Use two neighbours instead of four. Which pair is closer? What happens when you use all four?",
+     "kid": "Guess again with two neighbours. Compare with the real card.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do all four neighbours give a better guess?",
+       "good": [
+        "One pair is too high and the other is too low, so their errors cancel."
+       ]
+      }
+     ],
+     "parent": "Left and right give 72.3 and 5.82. Up and down give 73.4 and 4.81. Each pair misses the density by about a tenth, one too high and one too low. Using all four balances the errors."
+    },
+    {
+     "id": "s7",
+     "mins": 5,
+     "do": "Write three lines. 'What I think' is your first guess about the repeat. 'What I saw' is what the cards showed. 'Why' is your reason. Then write one thing this test cannot tell you.",
+     "say": "Say what you thought, what the cards showed and why. This test used one element. What else would you need to test, to trust a table that predicts?",
+     "kid": "Write what you thought, what you saw, and why.",
+     "adult": false,
+     "parent": "The test cannot tell how Mendeleev found the other predictions, or what a bad prediction would look like. A pattern is trusted when its predictions are found true, and Mendeleev's were found true.",
+     "think": "What would Mendeleev have thought if his prediction had been far off?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Odd numbers make squares: why the rows are 2, 8, 8, 18, 18, 32, 32",
+   "mins": 25,
+   "context": "In this activity you add up the places for electrons and see that the lengths of the rows are twice the square numbers. You draw the squares from dots to see why odd numbers add into squares.",
+   "days": 1,
+   "record": "Draw your dot squares and write the table of row lengths with their halves.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "coloured pencils",
+     "qty": 1,
+     "buy": "b-pencils"
+    }
+   ],
+   "setup": [
+    {
+     "art": "Four squares of dots on paper, from one dot to four by four, with the L-shaped layers drawn in different colours.",
+     "caption": "1. Draw dot squares from L-shaped layers."
+    },
+    {
+     "art": "A table with the places 2, 6, 10 and 14 and the numbers 1, 3, 5 and 7 beside them.",
+     "caption": "2. Write the place sizes as twice odd numbers."
+    },
+    {
+     "art": "A table with seven rows and their lengths added at the bottom to 118.",
+     "caption": "3. Add the place sizes into row lengths."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Draw one dot. Draw 3 dots in an L-shape round it to make a square of 2 by 2. Draw 5 dots in an L-shape round that to make 3 by 3. Draw 7 more for 4 by 4. Write the total of dots in each square.",
+     "say": "Start with 1 dot. Add an L of 3 dots. Then an L of 5, then an L of 7. What are the totals?",
+     "kid": "Draw dot squares. 1 dot, then 4, then 9, then 16. Write the totals.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do 1, 1 + 3, 1 + 3 + 5 and 1 + 3 + 5 + 7 come to?",
+       "good": [
+        "1, 4, 9 and 16, the square numbers."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s2",
+     "mins": 6,
+     "do": "Write the four kinds of electron places: 2, 6, 10 and 14. Write them as twice the odd numbers 1, 3, 5 and 7. Check each.",
+     "say": "The kinds of places hold 2, 6, 10 and 14 electrons. Each is twice an odd number. Check them.",
+     "kid": "Write 2, 6, 10, 14. Show each is twice an odd number.",
+     "adult": false,
+     "parent": "2 is 2 × 1. 6 is 2 × 3. 10 is 2 × 5. 14 is 2 × 7. These are the sizes of the groups of places that atoms fill in order."
+    },
+    {
+     "id": "a1s3",
+     "mins": 8,
+     "do": "Add the places to find each row length. Row 1 is 2. Rows 2 and 3 are 2 + 6. Rows 4 and 5 are 2 + 10 + 6. Rows 6 and 7 are 2 + 14 + 10 + 6. Write the totals. Add the seven rows.",
+     "say": "Make each row by adding the kinds of places. Check that the seven rows add to 118.",
+     "kid": "Add the places for each row. Then add all seven rows.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do the seven rows add to?",
+       "good": [
+        "2 + 8 + 8 + 18 + 18 + 32 + 32 = 118, which is every element known."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s4",
+     "mins": 5,
+     "do": "Divide each row length by 2. Write the answers. Say what they are.",
+     "say": "Halve each row length. What numbers do you get?",
+     "kid": "Halve each row length. Write the numbers.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you get when you halve 2, 8, 8, 18, 18, 32 and 32?",
+       "good": [
+        "1, 4, 4, 9, 9, 16 and 16, which are the square numbers."
+       ]
+      }
+     ],
+     "think": "Nobody chose the numbers 2, 8, 18 and 32. Where do you think they come from?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Atom widths on a graph: what the table predicts about size",
+   "mins": 22,
+   "context": "In this activity you draw two bar graphs of the widths of atoms, one across a row and one down a column of the table. You find the trend for each.",
+   "days": 1,
+   "record": "Keep both graphs and write one sentence for each saying what the trend is and why.",
+   "materials": [
+    {
+     "item": "squared paper",
+     "qty": 1
+    },
+    {
+     "item": "a ruler with centimetres",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "coloured pencils",
+     "qty": 1,
+     "buy": "b-pencils"
+    }
+   ],
+   "setup": [
+    {
+     "art": "A bar graph on squared paper with seven bars falling from lithium to fluorine, each labelled.",
+     "caption": "1. Draw the bars for row 2."
+    },
+    {
+     "art": "A second bar graph with five bars rising from lithium to caesium.",
+     "caption": "2. Draw the bars for group 1 on the same scale."
+    },
+    {
+     "art": "The two graphs side by side with a note that says 145 divided by 50 is about 2.9.",
+     "caption": "3. Compare the two graphs."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "Draw a graph on squared paper. Label the bars lithium, beryllium, boron, carbon, nitrogen, oxygen and fluorine. Make each bar as tall as the width of that atom in picometres divided by 25, in centimetres. The widths are lithium 145, beryllium 105, boron 85, carbon 70, nitrogen 65, oxygen 60 and fluorine 50.",
+     "say": "Draw a bar for each atom in row 2. Divide each width by 25 to find the height in centimetres. What shape does the bar graph make?",
+     "kid": "Draw seven bars for row 2. Height is the width divided by 25.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happens to the width of the atoms from left to right?",
+       "good": [
+        "They get smaller. The bars fall."
+       ]
+      }
+     ],
+     "parent": "Heights: lithium 5.8, beryllium 4.2, boron 3.4, carbon 2.8, nitrogen 2.6, oxygen 2.4 and fluorine 2.0 centimetres. An atom has no sharp edge, so these widths are rough."
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "Draw a second graph for group 1. The widths are lithium 145, sodium 180, potassium 220, rubidium 235 and caesium 260. Use the same scale. Compare the two graphs.",
+     "say": "Now draw group 1, with the same scale. What shape does this graph make? How is it different from the first?",
+     "kid": "Draw five bars for group 1. Use the same scale as before.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happens to the width of the atoms down a column?",
+       "good": [
+        "They get wider. The bars rise."
+       ]
+      }
+     ],
+     "parent": "Heights: lithium 5.8, sodium 7.2, potassium 8.8, rubidium 9.4 and caesium 10.4 centimetres."
+    },
+    {
+     "id": "a2s3",
+     "mins": 6,
+     "do": "Work out how many times wider lithium is than fluorine. Divide 145 by 50. Write one sentence for each graph that says what happens and why. Use the words proton and shell.",
+     "say": "Lithium is nearly three times as wide as fluorine. Which graph shows this? Why do atoms shrink along a row and grow down a column?",
+     "kid": "Divide 145 by 50. Write why the atoms shrink along a row and grow down a column.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do the atoms grow down a column?",
+       "good": [
+        "Each atom has a whole extra shell of electrons, farther from the nucleus."
+       ]
+      }
+     ],
+     "parent": "Along a row each atom has one more proton, which pulls the electrons in. Down a column each atom has one more shell of electrons.",
+     "think": "What would you predict for the atom just below caesium on the map?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Döbereiner's triads: is the middle the average?",
+   "mins": 21,
+   "context": "In this activity you test an old guess from 1829. In some sets of three similar elements, the middle one weighs about the average of the other two. You check four sets and decide how good the rule is.",
+   "days": 1,
+   "record": "Fill in a table for the four sets with the outer weights, the average, the middle weight and the difference.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a calculator or a phone",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A page with three lithium, sodium and potassium weights written in a column and an average sum beside them.",
+     "caption": "1. Test the first triad by averaging the outer two."
+    },
+    {
+     "art": "A table with four rows of three weights, an average and a difference.",
+     "caption": "2. Do the other three triads and write the differences."
+    },
+    {
+     "art": "A sentence that says whether the rule is a law or a lucky guess.",
+     "caption": "3. Decide how good the rule is."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 8,
+     "do": "Write the weights: lithium 6.9, sodium 23.0, potassium 39.1. Add lithium and potassium and divide by 2. Compare with sodium. Do the same for calcium 40.1, strontium 87.6 and barium 137.3.",
+     "say": "The middle weight might be the average of the two outer ones. Add the outer two and halve. How close is it to the middle?",
+     "kid": "Add the outer weights and halve. Compare with the middle one.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How close is the average to the middle weight?",
+       "good": [
+        "Very close. For sodium it is exact, and for strontium it is about 1 away."
+       ]
+      }
+     ],
+     "parent": "Lithium and potassium give 23.0, and sodium weighs 23.0. Calcium and barium give 88.7, and strontium weighs 87.6."
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "Do two more sets. Chlorine 35.5, bromine 79.9, iodine 126.9. Sulphur 32.1, selenium 79.0, tellurium 127.6. Find the average of the outer two and the difference from the middle. Write all four results in a table.",
+     "say": "Two more sets of three. Do they follow the rule? Write the difference each time.",
+     "kid": "Do chlorine, bromine, iodine and then sulphur, selenium, tellurium. Write the differences.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is the rule exact?",
+       "good": [
+        "No. It is close, within about 1 or 2 in 80, but not exact."
+       ]
+      }
+     ],
+     "parent": "Chlorine and iodine give 81.2 and bromine is 79.9. Sulphur and tellurium give 79.9 and selenium is 79.0."
+    },
+    {
+     "id": "a3s3",
+     "mins": 5,
+     "do": "Write one sentence about whether the rule is a law or a lucky guess. Say how you would test it on a set of three that you pick yourself. Say what the rule cannot tell you.",
+     "say": "Is it a law, or a lucky guess? How would you test it? What does it not tell us about why elements repeat?",
+     "kid": "Write whether the rule is a law or a lucky guess. Say how you would test it.",
+     "adult": false,
+     "think": "Döbereiner saw only some triads. What does a rule that works for a few sets leave out?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Elements in my home: a map of what the table holds",
+   "mins": 105,
+   "context": "In this project you find elements in your home over three days. You put each on a map of the first four rows. Then you see which parts of the table you use most. You only read labels and look. Nothing is tested.",
+   "days": 3,
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Draw the four-row map and write the first twenty symbols."
+    },
+    {
+     "day": 2,
+     "mins": 35,
+     "what": "Hunt for elements at home and write each on a slip."
+    },
+    {
+     "day": 3,
+     "mins": 45,
+     "what": "Stick the slips on the map, colour the boxes and write what you found."
+    }
+   ],
+   "record": "Keep the map and a list of each element, the object it was found in and the family it belongs to.",
+   "materials": [
+    {
+     "item": "a big sheet of paper, such as chart paper",
+     "qty": 1
+    },
+    {
+     "item": "a ruler and a pencil",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "coloured pencils",
+     "qty": 1,
+     "buy": "b-pencils"
+    },
+    {
+     "item": "small slips of paper or sticky notes",
+     "qty": 10
+    },
+    {
+     "item": "glue or tape",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A sheet with four rows of boxes drawn in the shape of the top of the periodic table, with symbols written in.",
+     "caption": "1. Draw the first four rows of the map."
+    },
+    {
+     "art": "A child holding a packet of iodised salt and a toothpaste tube beside a steel pan and a roll of foil on a kitchen counter.",
+     "caption": "2. Hunt for elements at home."
+    },
+    {
+     "art": "The map with coloured boxes and small slips stuck in them.",
+     "caption": "3. Stick each slip on the map and colour the box."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 25,
+     "do": "Draw the map. Make a grid of 18 columns and 4 rows on a big sheet. In row 1, draw a box in column 1 and a box in column 18. In rows 2 and 3, draw boxes in columns 1 and 2 and in columns 13 to 18. In row 4, draw all 18 boxes. Write the symbols of the first 20 elements in their right boxes, from hydrogen to calcium.",
+     "say": "Draw the first four rows of the periodic table. Row 1 has 2 boxes, rows 2 and 3 have 8, and row 4 has 18. Write the symbols from hydrogen to calcium.",
+     "kid": "Draw the map of four rows. Write the symbols for the first twenty elements.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which rows are the same length?",
+       "good": [
+        "Rows 2 and 3, with 8 each."
+       ]
+      }
+     ],
+     "parent": "Row 1: H and He. Row 2: Li, Be, then B, C, N, O, F, Ne. Row 3: Na, Mg, then Al, Si, P, S, Cl, Ar. Row 4: K, Ca, then ten metal boxes from Sc to Zn, then Ga to Kr. You may print a blank table instead."
+    },
+    {
+     "id": "p1s2",
+     "mins": 35,
+     "do": "Hunt for elements. Look at labels and objects in the kitchen and bathroom. Find at least 8 elements. Iodine is on a salt packet. Sodium or potassium may be on a food label. Fluoride is on a toothpaste tube. Iron is in a steel pan, and aluminium in foil. Carbon is in a pencil. Write each on a slip with the name of the object.",
+     "say": "Hunt for elements at home and write them on slips. Read labels, and look at pans, wires and foil. Find at least eight. Which object holds which element?",
+     "kid": "Find at least 8 elements at home. Write each on a slip with its object.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How can you tell what element something holds?",
+       "good": [
+        "By its label, or by what it is made of, such as steel, aluminium foil or copper wire."
+       ]
+      }
+     ],
+     "parent": "Labels often write 'fluoride', 'iodide' or 'sodium' for the ions. These count. Never open or test chemicals, and never taste. Ask a grown-up before touching cleaners."
+    },
+    {
+     "id": "p1s3",
+     "mins": 25,
+     "do": "Stick each slip on your map in the right box, using the symbol. Where an element sits in rows 5 to 7, write its symbol outside the map with an arrow pointing down. Colour the boxes you used. Which part of the map has the most colour?",
+     "say": "Stick each slip in its box. Colour the boxes you used. Which part of the table do you use most? Which has none?",
+     "kid": "Stick each slip in its box. Colour the boxes. Which part has the most?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which part of the map has the most colour?",
+       "good": [
+        "Usually the top rows, with hydrogen, carbon, oxygen, sodium and iron."
+       ]
+      }
+     ],
+     "parent": "Most home elements are in the first four rows. Expect many at the top left and top right, and few in the middle or at the bottom, which hold metals and rare elements."
+    },
+    {
+     "id": "p1s4",
+     "mins": 20,
+     "do": "Write what you found. Which families did you find? Is there an element you could not find at home? Write why you think it was missing, and where you might find it.",
+     "say": "Which families did you find? Which families are missing from your home? Why?",
+     "kid": "Write which families you found and which are missing.",
+     "adult": false,
+     "think": "Almost all of you is made of a few elements in the top rows. What does that say about the rest of the table?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Wrap the list: line up alike elements on a tube",
+   "mins": 32,
+   "context": "This is a design problem. When elements are listed in order, similar ones turn up every 8 places. You must find a way to draw the list so that the alike ones sit in a line, without cutting the list into rows.",
+   "problem": "Show the list of the first 20 elements so that elements that behave alike sit in a line, without cutting the list into separate rows. There is more than one good answer.",
+   "constraints": [
+    "Use only things you can find at home.",
+    "All 20 elements must appear, in order.",
+    "The families of lithium, fluorine and helium must each line up.",
+    "The picture must be easy for someone else to read."
+   ],
+   "general": [
+    "Cut the list into rows of 8 and stack them, as in the usual table.",
+    "Wrap the list round a tube so each turn holds 8 elements.",
+    "Draw the list as a spiral with 8 places in each turn."
+   ],
+   "creative": [
+    "Draw the list round a clock face, with a new circle every 8 elements.",
+    "Make a paper spring, like a spiral staircase, with a family on each post.",
+    "Draw it as a kolam, with 8 dots in each ring and the families on spokes."
+   ],
+   "your_turn": "Make your own picture of the repeat. How does it show that rows 4 and 5 are longer than 8? What would you add to show the real pattern of 2, 8, 8, 18, 18, 32, 32?",
+   "materials": [
+    {
+     "item": "paper, for a strip and a tube",
+     "qty": 3
+    },
+    {
+     "item": "tape",
+     "qty": 1
+    },
+    {
+     "item": "a ruler with centimetres",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "coloured pencils",
+     "qty": 1,
+     "buy": "b-pencils"
+    },
+    {
+     "item": "scissors",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A paper strip marked in centimetres with element names in each space and coloured dots on three families.",
+     "caption": "1. Make a strip with the first 20 elements."
+    },
+    {
+     "art": "A paper tube wound with the strip in a spiral, with lithium, sodium and potassium in a line down one side.",
+     "caption": "2. Wind the strip round a tube."
+    },
+    {
+     "art": "A flat spiral and a clock face drawn on paper with elements written round them.",
+     "caption": "3. Draw the list as a spiral and as a clock."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Cut a paper strip 21 centimetres long and 3 centimetres wide. Mark it every 1 centimetre. Write the first 20 elements in order, one in each space. Colour lithium, sodium and potassium red, and fluorine and chlorine green, and helium, neon and argon blue. Write the strip's length and the count.",
+     "say": "Make a strip with the first 20 elements. Colour three families. Look at how far apart the red ones are along the strip.",
+     "kid": "Make a strip with the first 20 elements in order. Colour three families.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How far apart are the red marks?",
+       "good": [
+        "8 centimetres, from lithium to sodium and from sodium to potassium."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Roll a sheet of paper into a tube about 2.5 centimetres across. One turn of the strip round the tube should be 8 centimetres. Tape the tube. Wind the strip round it in a spiral, so that one turn is 8 spaces. Look at the tube from the side. Which elements sit one above another?",
+     "say": "Wind the strip round a tube so that each turn holds 8 elements. Do the alike elements line up above each other?",
+     "kid": "Make a tube. Wind the strip round it in a spiral. Look for alike elements in a line.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which elements line up on the tube?",
+       "good": [
+        "Lithium, sodium and potassium, the halogens fluorine and chlorine, and the noble gases helium, neon and argon."
+       ]
+      }
+     ],
+     "parent": "A tube 2.5 centimetres across has a circle of 7.9 centimetres, about 8. If the strip does not meet itself after one turn, roll the tube a little tighter or looser. Lithium, sodium and potassium sit one above another, and so do the noble gases."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 8,
+     "do": "Try other ways to draw the list. Draw it as a spiral on flat paper, with 8 places in each turn. Or draw it on a clock face. Check that alike elements line up. Write which way is easiest to read.",
+     "say": "Draw the list in other shapes, such as a flat spiral or a clock. Which way shows the pattern best? Which is hardest to read?",
+     "kid": "Draw the list as a spiral and a clock. Which shows the pattern best?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does each shape show well, and what does it hide?",
+       "good": [
+        "The tube and spiral show the repeat in one picture. A grid is easiest to read, and a tube needs rolling."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s4",
+     "mins": 6,
+     "do": "Make your own way to show the repeat. Say what you use for the list and for the repeat of 8. Write one reason it is better than a grid, and one reason it is worse.",
+     "say": "Now invent your own picture of the repeat. Why is it better than a grid? Why is it worse?",
+     "kid": "Invent your own way. Say why it is better and why it is worse.",
+     "adult": false,
+     "think": "The real repeats are 2, 8, 8, 18, 18, 32 and 32, and not 8 for ever. How would your picture show that?"
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Cousins: a card game about families in the table",
+   "mins": 25,
+   "context": "This is a card game for 2 to 4 players. Each card describes one element. You collect three or four cousins, which are elements of the same family, and say why they behave alike.",
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "28 element cards",
+     "items": [
+      {
+       "f": "Li, weight 6.9: soft shiny metal that reacts hard with water.",
+       "b": "Alkali metals, group 1. One outer electron."
+      },
+      {
+       "f": "Na, weight 23.0: soft shiny metal kept under oil, reacts hard with water.",
+       "b": "Alkali metals, group 1. One outer electron."
+      },
+      {
+       "f": "K, weight 39.1: soft metal that reacts harder than sodium.",
+       "b": "Alkali metals, group 1. One outer electron."
+      },
+      {
+       "f": "Rb, weight 85.5: soft metal that reacts even harder and melts at 39 degrees.",
+       "b": "Alkali metals, group 1. One outer electron."
+      },
+      {
+       "f": "F, weight 19.0: pale poisonous gas that attacks metals.",
+       "b": "Halogens, group 17. Seven outer electrons."
+      },
+      {
+       "f": "Cl, weight 35.5: pale green gas that kills germs in water.",
+       "b": "Halogens, group 17. Seven outer electrons."
+      },
+      {
+       "f": "Br, weight 79.9: dark red-brown liquid, poisonous.",
+       "b": "Halogens, group 17. Seven outer electrons."
+      },
+      {
+       "f": "I, weight 126.9: dark grey solid that gives off purple vapour.",
+       "b": "Halogens, group 17. Seven outer electrons."
+      },
+      {
+       "f": "He, weight 4.0: gas that does almost nothing, fills party balloons.",
+       "b": "Noble gases, group 18. A full outer shell."
+      },
+      {
+       "f": "Ne, weight 20.2: gas that does almost nothing, glows red-orange in signs.",
+       "b": "Noble gases, group 18. A full outer shell."
+      },
+      {
+       "f": "Ar, weight 39.9: gas that does almost nothing, fills many bulbs.",
+       "b": "Noble gases, group 18. A full outer shell."
+      },
+      {
+       "f": "Kr, weight 83.8: gas that does almost nothing, very rare in air.",
+       "b": "Noble gases, group 18. A full outer shell."
+      },
+      {
+       "f": "Be, weight 9.0: light hard metal.",
+       "b": "Alkaline earth metals, group 2. Two outer electrons."
+      },
+      {
+       "f": "Mg, weight 24.3: light metal that burns with a bright white light.",
+       "b": "Alkaline earth metals, group 2. Two outer electrons."
+      },
+      {
+       "f": "Ca, weight 40.1: metal whose compounds make bones and chalk.",
+       "b": "Alkaline earth metals, group 2. Two outer electrons."
+      },
+      {
+       "f": "Sr, weight 87.6: metal whose salts make a red colour in fireworks.",
+       "b": "Alkaline earth metals, group 2. Two outer electrons."
+      },
+      {
+       "f": "C, weight 12.0: solid that makes chains and rings.",
+       "b": "Carbon family, group 14. Four outer electrons."
+      },
+      {
+       "f": "Si, weight 28.1: hard grey solid found in sand and in computer chips.",
+       "b": "Carbon family, group 14. Four outer electrons."
+      },
+      {
+       "f": "Ge, weight 72.6: brittle grey solid used in electronics.",
+       "b": "Carbon family, group 14. Four outer electrons."
+      },
+      {
+       "f": "Sn, weight 118.7: soft silvery metal used to coat steel cans.",
+       "b": "Carbon family, group 14. Four outer electrons."
+      },
+      {
+       "f": "O, weight 16.0: gas we breathe, which helps things burn.",
+       "b": "Oxygen family, group 16. Six outer electrons."
+      },
+      {
+       "f": "S, weight 32.1: yellow solid found near volcanoes and in matches.",
+       "b": "Oxygen family, group 16. Six outer electrons."
+      },
+      {
+       "f": "Se, weight 79.0: grey solid the body needs in tiny amounts.",
+       "b": "Oxygen family, group 16. Six outer electrons."
+      },
+      {
+       "f": "Te, weight 127.6: silvery brittle solid, rare.",
+       "b": "Oxygen family, group 16. Six outer electrons."
+      },
+      {
+       "f": "N, weight 14.0: gas that makes up most of the air and does little.",
+       "b": "Nitrogen family, group 15. Five outer electrons."
+      },
+      {
+       "f": "P, weight 31.0: solid whose compounds are in bones and matches.",
+       "b": "Nitrogen family, group 15. Five outer electrons."
+      },
+      {
+       "f": "As, weight 74.9: grey brittle solid, a poison.",
+       "b": "Nitrogen family, group 15. Five outer electrons."
+      },
+      {
+       "f": "Sb, weight 121.8: silvery brittle solid used in alloys.",
+       "b": "Nitrogen family, group 15. Five outer electrons."
+      }
+     ]
+    },
+    {
+     "kind": "key",
+     "title": "Family key",
+     "items": [
+      "Alkali metals: Li, Na, K, Rb",
+      "Halogens: F, Cl, Br, I",
+      "Noble gases: He, Ne, Ar, Kr",
+      "Alkaline earth metals: Be, Mg, Ca, Sr",
+      "Carbon family: C, Si, Ge, Sn",
+      "Oxygen family: O, S, Se, Te",
+      "Nitrogen family: N, P, As, Sb"
+     ]
+    },
+    {
+     "kind": "score",
+     "title": "Score sheet",
+     "items": [
+      "Player name, then a row for each of 6 turns with the family laid down and the points",
+      "Total points"
+     ]
+    }
+   ],
+   "rules": [
+    "Each card describes one element on the front and names its family on the back. There are 7 families of 4 cards each.",
+    "Deal 4 cards to each player. Put the rest face down as the draw pile. Turn the top card over as the discard pile. Players look only at the fronts of their own cards.",
+    "On your turn, take the top card of the draw pile or the top card of the discard pile.",
+    "If you now hold 3 or 4 cards of one family, you may lay them down. Turn them over and read the backs. If the backs agree, you score 1 point for each card, and 2 extra points for a set of 4.",
+    "If the backs do not all agree, take the cards back into your hand and lose your next turn.",
+    "You may say why your set behave alike. If you say they have the same number of outer electrons, you score 1 extra point.",
+    "If you hold more than 4 cards at the end of your turn, discard one face up. The discard pile is never reshuffled.",
+    "The game ends when the draw pile is empty or when every player has had 6 turns.",
+    "The player with the most points wins. If nobody laid down a set, the player with the most cousins in hand wins. Ties are shared."
+   ],
+   "materials": [
+    {
+     "item": "scissors",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the score",
+     "qty": 1
+    },
+    {
+     "item": "a printed copy of the cards and key",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "Twenty-eight small cards cut from a sheet, with a description on the front, shuffled on a table.",
+     "caption": "1. Cut out and shuffle the 28 element cards."
+    },
+    {
+     "art": "A player holding four cards with fronts showing descriptions of gases and metals.",
+     "caption": "2. Deal four cards and look at the fronts."
+    },
+    {
+     "art": "Three cards laid down and turned over, with the backs all saying Halogens, group 17.",
+     "caption": "3. Lay down three cousins and read the family on the backs."
+    }
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 28 element cards. Each has a description on the front and its family on the back. Shuffle them with the backs up. Read the family key together.",
+     "say": "Each card describes an element by its habit. The back names its family. Read the key so you know the seven families.",
+     "kid": "Cut out the cards. Shuffle them. Read the family key.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope after the game."
+    },
+    {
+     "id": "g1s2",
+     "mins": 5,
+     "do": "Deal 4 cards to each player, backs hidden. Put the rest face down as the draw pile. Players look only at the fronts of their own cards. Think about which of your cards are cousins.",
+     "say": "Look at the fronts of your four cards. Which ones behave alike? They may be cousins from one family.",
+     "kid": "Look at your four cards. Which behave alike?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Fluorine is a pale gas that attacks metals. Chlorine is a pale green gas that kills germs. Are they cousins?",
+       "good": [
+        "Yes. Both are halogens, with seven outer electrons."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 12,
+     "do": "On your turn, take the top card of the draw pile or the top card of the discard pile. If you hold three or four cousins, lay them down and turn them to read the backs. If the backs show one family, you score. If you hold more than 4 cards, discard one face up.",
+     "say": "Take a card. Do you have three cousins? Lay them down, turn them over, and read the family. Say why they behave alike.",
+     "kid": "Take a card. Lay down three or four cousins and read the backs.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A card says a soft metal that reacts hard with water. Which family is it likely in?",
+       "good": [
+        "The alkali metals, group 1."
+       ]
+      }
+     ],
+     "parent": "The game ends when the draw pile is empty or when every player has had 6 turns. Do not reshuffle the discard pile. Score 1 point for each card in a set, and 2 bonus points for a set of four. If a player lays down cards that are not all cousins, they take the cards back and lose their next turn. Say why in one sentence, 'they have the same number of outer electrons', for 1 extra point."
+    },
+    {
+     "id": "g1s4",
+     "mins": 3,
+     "do": "Add up the points. The player with the most points wins. If no one laid down a set, the player with the most cousins in hand wins. Ties are shared.",
+     "say": "Count your points. Which family was easiest to spot? Which was hardest?",
+     "kid": "Add up the points. Say who won.",
+     "adult": false,
+     "think": "Why were some families easier to spot than others?"
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Reading the table: rows, columns and families (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can read the table by row and column, tell the three families apart and use the average to test a guess.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "An element is in the same column as potassium but one row higher. Which is it?",
+     "opts": [
+      "Calcium",
+      "Sodium",
+      "Lithium",
+      "Argon"
+     ],
+     "a": 1,
+     "why": "A column holds one family. Sodium is directly above potassium. Lithium is two rows above, calcium is in the next column and argon is in group 18.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "The periodic table has ____ rows, and each is called a period.",
+     "a": [
+      "7"
+     ],
+     "why": "The row lengths are 2, 8, 8, 18, 18, 32 and 32, so there are 7 rows.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "Elements in one column of the table behave alike.",
+     "a": true,
+     "why": "True. A column is a family and its atoms have the same number of outer electrons.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each element by its family.",
+     "cats": [
+      "Alkali metals",
+      "Halogens",
+      "Noble gases"
+     ],
+     "items": [
+      [
+       "sodium",
+       "Alkali metals"
+      ],
+      [
+       "potassium",
+       "Alkali metals"
+      ],
+      [
+       "chlorine",
+       "Halogens"
+      ],
+      [
+       "fluorine",
+       "Halogens"
+      ],
+      [
+       "neon",
+       "Noble gases"
+      ],
+      [
+       "argon",
+       "Noble gases"
+      ]
+     ],
+     "a": "as given",
+     "why": "Alkali metals are soft metals that react hard with water. Halogens are pale poisonous non-metals. Noble gases hardly react.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each element to its habit.",
+     "pairs": [
+      [
+       "lithium",
+       "soft metal that reacts hard with water"
+      ],
+      [
+       "chlorine",
+       "pale poisonous gas that attacks metals"
+      ],
+      [
+       "neon",
+       "gas that almost never reacts"
+      ],
+      [
+       "bromine",
+       "dark red-brown liquid"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each family has its own habit, and bromine is one of only two elements that are liquid at room temperature.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of the width of their atoms, from narrowest to widest.",
+     "a": [
+      "Lithium",
+      "Sodium",
+      "Potassium"
+     ],
+     "why": "Down a column, each atom has an extra shell, so atoms get wider.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Mendeleev left empty boxes in his table. Why was this better than forcing a card in?",
+     "lines": 2,
+     "a": "A gap showed that an element had not been found, and he could say what it must be like. Forcing a card in would have hidden the pattern and made no prediction that could be tested.",
+     "why": "A strong answer says that a gap allows a prediction that can be checked.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw the first three rows of the periodic table as boxes. Say how many boxes are in each row.",
+     "a": "Row 1 has 2 boxes, at the far left and the far right. Rows 2 and 3 have 8 boxes each, two at the left and six at the right.",
+     "why": "The rows grow 2, 8, 8 because of how the electron places fill.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Which order should the table use?",
+     "views": [
+      {
+       "who": "A chemist in 1869, with only weights to go on (an imagined view)",
+       "says": "Weight is what we can measure, and it puts nearly every element in the right place. I will swap the few that break the pattern."
+      },
+      {
+       "who": "A chemist today, who can count protons (an imagined view)",
+       "says": "The number of protons fixes every place with no swaps, and it explains why the families repeat."
+      }
+     ],
+     "ask": "Which order would you choose in 1869, and which today? Why?",
+     "a": "Answers vary. A strong answer picks weight for 1869, since protons could not be counted, and protons today, and says why.",
+     "why": "Both are sensible for their time. The change came when scientists learned what protons are.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "Lithium weighs 6.9 and potassium 39.1. In a triad the middle weight is their average. What does sodium weigh?",
+     "a": "23",
+     "why": "(6.9 + 39.1) ÷ 2 = 23.0.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why does potassium react harder than lithium?",
+     "opts": [
+      "It has fewer electrons",
+      "Its atom is smaller",
+      "Its outer electron is closer in",
+      "Its outer electron is farther out and more loosely held"
+     ],
+     "a": 3,
+     "why": "Each step down a column adds a shell. The outer electron is farther from the nucleus and is let go more easily.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "The table is ordered by the number of protons in each atom.",
+     "a": true,
+     "why": "True. The number of protons is the atomic number, and ordering by it removes every mix-up that weight caused.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Which row lengths does the table have, in order?",
+     "opts": [
+      "2, 8, 8, 18, 18, 32, 32",
+      "2, 8, 18, 32, 50, 72, 98",
+      "8, 8, 18, 18, 32, 32, 50",
+      "2, 4, 6, 8, 10, 12, 14"
+     ],
+     "a": 0,
+     "why": "The rows are 2, 8, 8, 18, 18, 32 and 32, which add to 118 elements.",
+     "outcome": 4
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Fluorine, chlorine, bromine, sodium.",
+     "a": "Sodium, because it is a soft metal of group 1. The other three are halogens of group 17.",
+     "why": "Sodium sits in a different column and has a different habit.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Scientists agree on exactly where every element belongs.",
+     "a": false,
+     "why": "False. Hydrogen, helium and the third column can be placed in more than one way, and chemists still discuss it.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Outer electrons, averages and the order of the table (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to use outer electrons, to predict from neighbours and averages, and to reason about why the table is ordered as it is.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Calcium sits in group 2. How many outer electrons does it have?",
+     "opts": [
+      "1",
+      "8",
+      "2",
+      "20"
+     ],
+     "a": 2,
+     "why": "Elements in group 2 have 2 outer electrons, which they give away easily. 20 is its number of protons.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "Rows 2 and 3 each have 2 + 6 = ____ elements.",
+     "a": [
+      "8"
+     ],
+     "why": "The first kind of place holds 2 and the next kind holds 6.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each person with the idea that they added.",
+     "pairs": [
+      [
+       "Döbereiner",
+       "the middle weight is near the average of the other two"
+      ],
+      [
+       "Newlands",
+       "every eighth element repeats"
+      ],
+      [
+       "Mendeleev",
+       "left gaps and predicted what was missing"
+      ],
+      [
+       "Moseley",
+       "the order is the number of protons"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each person saw a part of the pattern. Mendeleev is remembered because his gaps made predictions that were tested.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put these atoms in order of width, from the widest to the narrowest.",
+     "a": [
+      "Lithium",
+      "Boron",
+      "Carbon",
+      "Fluorine"
+     ],
+     "why": "Along a row, each atom has one more proton, which pulls in the electrons. So the atoms get narrower from lithium to fluorine.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Neighbours across weigh 40 and 60, up and down 20 and 80. Guess the box's weight and say why four beat two.",
+     "lines": 2,
+     "a": "The average of all four is (40 + 60 + 20 + 80) ÷ 4 = 50. Using all four lets high and low errors cancel, as when one pair misses high and the other pair low.",
+     "why": "A strong answer finds 50 and explains that the pairs make opposite errors.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A new card is heavier than the next, but behaves like the family before it. What should a chemist do?",
+     "opts": [
+      "Trust the behaviour and swap the cards",
+      "Trust the weight and keep the order",
+      "Throw the card away",
+      "Start a new column"
+     ],
+     "a": 0,
+     "why": "This is what Mendeleev did for tellurium and iodine. The behaviour pointed to the true order, which is the number of protons.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "Of every 4 chlorine atoms, 3 weigh 35 and 1 weighs 37. What is the average weight?",
+     "a": "35.5",
+     "why": "(3 × 35 + 37) ÷ 4 = 142 ÷ 4 = 35.5.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw dots to show that 1 + 3 + 5 + 7 = 16, as a square.",
+     "a": "A square of 4 by 4 dots, built from layers of 1, 3, 5 and 7 dots, each layer an L-shape round the one before.",
+     "why": "Odd numbers add into squares, and the row lengths are twice square numbers.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Where should group 3 of the table be drawn?",
+     "views": [
+      {
+       "who": "Chemists who put scandium, yttrium, lanthanum and actinium there (an imagined view)",
+       "says": "These are the elements in the box under scandium in most tables."
+      },
+      {
+       "who": "Chemists who put scandium, yttrium, lutetium and lawrencium there (an imagined view)",
+       "says": "This keeps the long block of the table in a regular shape and matches the way electron places fill."
+      }
+     ],
+     "ask": "What would you want to know before choosing?",
+     "a": "Answers vary. A good answer asks what the groups share, such as outer electrons, or which choice keeps the table's shape regular.",
+     "why": "Neither view is marked right, since chemists still discuss it.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A noble gas can never be made to form any compound.",
+     "a": false,
+     "why": "False. In 1962 a compound of xenon was made, and some compounds of krypton and radon are also known.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "An atom has 17 protons and is one electron short of a full outer shell. Which family is it?",
+     "opts": [
+      "The noble gases",
+      "The halogens",
+      "The alkali metals",
+      "The alkaline earth metals"
+     ],
+     "a": 1,
+     "why": "Seventeen protons make chlorine, a halogen. Halogens take an electron from other atoms to fill their shell.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A student says that the number of protons is a better order than weight. Which fact supports this?",
+     "opts": [
+      "Protons are lighter than neutrons",
+      "Neutrons decide the family",
+      "Weights cannot be measured",
+      "Weight depends on neutrons, but the family depends on protons"
+     ],
+     "a": 3,
+     "why": "The number of protons sets the outer electrons, and so the family. The weight is an average over atoms with different neutron counts.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Lithium, sodium, potassium, calcium.",
+     "a": "Calcium, because it is in group 2 while the others are in group 1.",
+     "why": "The first three are alkali metals with one outer electron. Calcium has two.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Rows 4 and 5 of the table hold the same number of elements.",
+     "a": true,
+     "why": "True. Both rows are 18 long, which is 2 + 10 + 6.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Why do the row lengths follow twice a square number? Use the place sizes 2, 6, 10 and 14.",
+     "lines": 2,
+     "a": "The place sizes are twice the odd numbers 1, 3, 5 and 7. Adding odd numbers makes squares, so the rows come to twice the square numbers 1, 4, 9 and 16.",
+     "why": "A strong answer links odd numbers to squares and says each place size is twice an odd number.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Predictions, isotopes and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet gives you harder predictions and averages, and questions about what an element is and where the table ends.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A missing box has neighbours of weight 30 above, 90 below, 55 left and 65 right. What is the best prediction?",
+     "opts": [
+      "45",
+      "60",
+      "75",
+      "240"
+     ],
+     "a": 1,
+     "why": "(30 + 90 + 55 + 65) ÷ 4 = 240 ÷ 4 = 60. The other answers use one pair or add without dividing.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Why did chemists take Mendeleev's table seriously only after a missing element was found?",
+     "lines": 2,
+     "a": "A table that only arranges known facts can be a convenient list. A prediction that comes true shows the pattern is real. Winkler's germanium matched what Mendeleev had written.",
+     "why": "A strong answer says that a true prediction is a test the pattern could have failed.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "Rows 4 and 5 of the table each have 18 elements. How many elements are in the two rows together?",
+     "a": "36",
+     "why": "18 + 18 = 36.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "69 in every 100 copper atoms weigh 63 and 31 weigh 65. What is the average weight, to one decimal place?",
+     "a": "63.6",
+     "why": "0.69 × 63 + 0.31 × 65 = 43.47 + 20.15 = 63.62, about 63.6.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "What is an element?",
+     "views": [
+      {
+       "who": "The thinkers of Samkhya and Vaisheshika in India",
+       "says": "The five great elements are ways in which matter is experienced, as solid, flowing, hot, moving and as room."
+      },
+      {
+       "who": "Robert Boyle",
+       "says": "An element is whatever cannot be broken down into simpler substances by experiment."
+      },
+      {
+       "who": "Friedrich Paneth",
+       "says": "The word has two uses: a basic substance, and a kind of atom with a fixed number of protons."
+      }
+     ],
+     "ask": "Which map would you use to cook rice, and which to design a bridge? Why?",
+     "a": "Answers vary. A good answer says each map suits a job, and the table of atoms suits the study of chemistry.",
+     "why": "The question is still discussed by chemists and philosophers.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "The periodic table ends at element 118 for ever.",
+     "a": false,
+     "why": "False. Scientists are trying to make elements 119 and 120, and some calculations suggest the table might go on to about 170.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A new element 120 might be made. What would you predict it to be like, and from what?",
+     "lines": 2,
+     "a": "It would sit in group 2, below radium, so it would probably be a soft reactive metal like calcium and barium, with two outer electrons. The prediction would use the elements above it in the column.",
+     "why": "A strong answer uses the column to predict the family and says the prediction would need testing.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a strip of 20 elements wound on a tube, 8 places a turn. Show which elements line up.",
+     "a": "A strip wound in a spiral with 8 spaces in each turn. Lithium, sodium and potassium sit in a line down the side, and so do the noble gases.",
+     "why": "Elements that are 8 apart end up one above another, so families line up.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a noble gas hardly react?",
+     "opts": [
+      "It has no electrons at all",
+      "It is too heavy to move",
+      "It has only one outer electron",
+      "Its outer shell is full, so it needs nothing"
+     ],
+     "a": 3,
+     "why": "A full outer shell is a settled arrangement. The atom has no reason to take or give electrons.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "Odd numbers add up to squares: 1 + 3 + 5 + 7 + 9 = ____.",
+     "a": [
+      "25"
+     ],
+     "why": "1 + 3 = 4, plus 5 = 9, plus 7 = 16, plus 9 = 25, which is 5 × 5.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "Five great elements and 118 kinds of atom cannot both be useful.",
+     "a": false,
+     "why": "False. Each map suits a job. The five great elements sort matter by how it behaves to the senses, and the table sorts atoms by protons.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "If Mendeleev's prediction had failed, it would have counted against his table.",
+     "a": true,
+     "why": "True. A prediction is a test. A failed test is evidence against the pattern.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Which gives the order of the elements with no mix-ups?",
+     "opts": [
+      "The number of protons in each atom",
+      "The atomic weight",
+      "The year of discovery",
+      "The colour of the element"
+     ],
+     "a": 0,
+     "why": "Weight mixes up some pairs. The number of protons fixes every place.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Gallium, scandium, germanium, tellurium.",
+     "a": "Tellurium, because it was already known when the table was made. The other three filled gaps that Mendeleev had left.",
+     "why": "Gallium, scandium and germanium were found after the predictions.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Rows are 2, 8, 8, 18, 18, 32 and 32. Show why dividing each by 2 gives square numbers.",
+     "lines": 2,
+     "a": "Halving gives 1, 4, 4, 9, 9, 16 and 16. These are 1 × 1, 2 × 2, 2 × 2, 3 × 3, 3 × 3, 4 × 4 and 4 × 4.",
+     "why": "A strong answer shows each halved number as a number times itself.",
+     "outcome": 4
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Sodium is in period 3 and group 1. Which statement is true?",
+   "opts": [
+    "It has 3 protons and 1 neutron",
+    "It is in the first row, third column",
+    "It is in the third row and behaves like lithium",
+    "It behaves like chlorine in the same row"
+   ],
+   "a": 2,
+   "why": "A period is a row and a group is a column. Elements in one group behave alike, so sodium is like lithium. Sodium and chlorine sit in the same row but behave very differently.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Moving right along a row, from lithium to fluorine, what happens to the atoms?",
+   "opts": [
+    "They get smaller, as each has one more proton to pull in",
+    "They get bigger, as each has more electrons",
+    "They stay the same size",
+    "They get bigger and then smaller"
+   ],
+   "a": 0,
+   "why": "Each step adds a proton, which pulls the electrons in tighter. The new electron joins the same shell, so the atom does not grow.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A soft metal is kept under oil and reacts hard with water. Which family is it likely to be in?",
+   "opts": [
+    "The noble gases",
+    "The halogens",
+    "The metals that do not react",
+    "The alkali metals"
+   ],
+   "a": 3,
+   "why": "Soft metals that react hard with water are the alkali metals of group 1. Noble gases hardly react and halogens are not soft metals.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Argon almost never reacts. Which element is it most like?",
+   "opts": [
+    "Chlorine, next to it in its row",
+    "Neon",
+    "Potassium, next after it",
+    "Sodium, above potassium"
+   ],
+   "a": 1,
+   "why": "Elements in one column behave alike, so argon is like neon. Neighbours in a row act very differently.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Elements in one column behave alike because their atoms have the same number of what?",
+   "opts": [
+    "Neutrons",
+    "Protons",
+    "Outer electrons",
+    "Shells in all"
+   ],
+   "a": 2,
+   "why": "Outer electrons meet other atoms first and decide how an atom reacts. Protons differ from row to row and neutrons do not set the behaviour.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Mendeleev left an empty box in his table. What was the box for?",
+   "opts": [
+    "An element not yet found, whose properties he could predict",
+    "A mistake in the weights",
+    "A place for a gas",
+    "A longer name"
+   ],
+   "a": 0,
+   "why": "The gap marked a pattern with a missing piece. He wrote what it should be like, and the prediction could be tested.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A box has neighbours with densities 4 and 6 across, and 3 and 7 up and down. What is a sensible guess?",
+   "opts": [
+    "About 10",
+    "About 3",
+    "About 20",
+    "About 5"
+   ],
+   "a": 3,
+   "why": "Add the four and divide by 4: (4 + 6 + 3 + 7) ÷ 4 = 5. The pairs miss in different directions, so the errors cancel.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A scientist finds a new element that matches a table's prediction. What does it show?",
+   "opts": [
+    "The table is the only possible table",
+    "The scientist made the element up",
+    "The pattern in the table is a real one",
+    "All gaps fill in the same way"
+   ],
+   "a": 2,
+   "why": "A prediction that comes true is evidence that the pattern is real. It does not show that no other map is possible.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Atom A weighs more than atom B but has fewer protons. Which comes first in the table?",
+   "opts": [
+    "A, since the order follows protons",
+    "B, since it is lighter",
+    "They share a box",
+    "Whichever was found first"
+   ],
+   "a": 0,
+   "why": "The table is ordered by the number of protons. Weight can be misleading, since the average depends on how many neutrons the atoms have.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Chlorine's atomic weight is 35.45. Every atom holds whole pieces. How can this be?",
+   "opts": [
+    "Some atoms hold half a neutron",
+    "It is an average over atoms with different numbers of neutrons",
+    "The weight includes light given off",
+    "Chlorine loses weight in air"
+   ],
+   "a": 1,
+   "why": "Chlorine has atoms of two main weights. The table shows their average, which is not a whole number.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "The rows are 2, 8, 8, 18, 18, 32 and 32 long. Which pattern fits them?",
+   "opts": [
+    "Doubling each time",
+    "Adding 6 each time",
+    "Multiples of 10",
+    "Twice the square numbers 1, 4, 4, 9, 9, 16, 16"
+   ],
+   "a": 3,
+   "why": "Halve each row length and you get square numbers. This follows from the way electron places fill.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Places for electrons come in kinds that hold 2, 10 and 6. What does a row built from all three hold?",
+   "opts": [
+    "16",
+    "22",
+    "18",
+    "36"
+   ],
+   "a": 2,
+   "why": "2 + 10 + 6 = 18. This is the length of rows 4 and 5.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Hydrogen can sit above lithium or above fluorine. What does this tell us?",
+   "opts": [
+    "One of the maps is simply wrong",
+    "A table is a human map, and some places are a choice",
+    "Hydrogen is not an element",
+    "Hydrogen changes group each day"
+   ],
+   "a": 1,
+   "why": "Hydrogen has one outer electron like group 1 but acts like a non-metal gas. Chemists weigh the two and may place it differently.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which question has no agreed answer yet?",
+   "opts": [
+    "Where the table ends, and whether the heaviest atoms follow the pattern",
+    "How many protons carbon has",
+    "Whether argon is a gas",
+    "Which family chlorine is in"
+   ],
+   "a": 0,
+   "why": "No one has made elements far beyond 118, and calculations disagree on the limit. The other three are settled.",
+   "outcome": 5
+  }
+ ],
+ "maths": [
+  {
+   "problem": "The neighbours of the empty box are silicon (weight 28.1, density 2.33), tin (118.7, 7.29), gallium (69.7, 5.91) and arsenic (74.9, 5.73). Find the average weight and density, and the difference of the weight guess from germanium's 72.6.",
+   "answer": "Weight about 72.9 and density about 5.3. The weight guess is 0.3 above the real 72.6.",
+   "explain": "Weights: 28.1 + 118.7 + 69.7 + 74.9 = 291.4, and 291.4 ÷ 4 = 72.85, about 72.9. Densities: 2.33 + 7.29 + 5.91 + 5.73 = 21.26, and 21.26 ÷ 4 = 5.315, about 5.3. The difference is 72.9 − 72.6 = 0.3, which is about 0.4 percent.",
+   "math_unit": "math.data.averages.L5",
+   "how": "e1",
+   "context": "This problem uses the numbers from the element cards.",
+   "why_maths": "An average of neighbours lets you guess something unseen. This is the sum that Mendeleev's table made possible."
+  },
+  {
+   "problem": "Row lengths are 2, 8, 8, 18, 18, 32 and 32. Halve each, write the halves as squares, and add the seven row lengths.",
+   "answer": "The halves are 1, 4, 4, 9, 9, 16 and 16, which are 1, 2, 2, 3, 3, 4 and 4 squared. The total is 118.",
+   "explain": "2 ÷ 2 = 1, 8 ÷ 2 = 4, 18 ÷ 2 = 9 and 32 ÷ 2 = 16. 2 + 8 + 8 + 18 + 18 + 32 + 32 = 118.",
+   "math_unit": "math.algebra.formulas.L5",
+   "how": "a1",
+   "context": "This problem uses the row lengths from the dot squares.",
+   "why_maths": "Odd numbers adding to squares is a pattern in numbers, and it matches how atoms fill their places. A pattern in numbers can be a pattern in nature."
+  },
+  {
+   "problem": "Chlorine has atoms of weight 35 and 37, and its table weight is 35.45. What share of the atoms must weigh 35? Give your answer as a percentage.",
+   "answer": "About 77.5 percent.",
+   "explain": "Let x be the share of 35s. Then 35x + 37(1 − x) = 35.45. So 37 − 2x = 35.45, and x = 1.55 ÷ 2 = 0.775. That is 77.5 percent. The real share is about 76 percent, since the true masses are a little below 35 and 37.",
+   "math_unit": "math.data.averages.L5",
+   "context": "This problem works backwards from an average to the mix of isotopes.",
+   "why_maths": "An atomic weight is an average, so you can work backwards from it to the mix of atoms that made it."
+  },
+  {
+   "problem": "The melting points of the alkali metals are lithium 181 degrees, sodium 98, potassium 63, rubidium 39 and caesium 28.5. Find the fall at each step. Does the melting point fall by the same amount each step?",
+   "answer": "The falls are 83, 35, 24 and 10.5 degrees. No, they get smaller each step.",
+   "explain": "181 − 98 = 83. 98 − 63 = 35. 63 − 39 = 24. 39 − 28.5 = 10.5. The steps shrink, so the melting points level off.",
+   "math_unit": "math.data.line-graphs.L5",
+   "context": "This problem looks for the pattern in a column of the table.",
+   "why_maths": "Looking at the size of each step shows whether a change is steady or slowing. Patterns in the table are often not straight lines."
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Read the label on a packet of iodised salt. Notice the word iodine or iodate, and sodium chloride. Find three elements: sodium, chlorine and iodine. Chlorine and iodine are both halogens, in the same column of the table.",
+   "art": "A packet of iodised salt held up by a child to show the label."
+  },
+  {
+   "text": "Look at the zari border of a silk sari, a gold chain and a silver anklet. Notice that gold and silver are shiny and do not rust. They hardly react, which is why they were found as metal, and used for thousands of years.",
+   "art": "A silk sari border with zari work beside a gold chain and a silver anklet."
+  },
+  {
+   "text": "Look at a sheet of aluminium foil and a steel vessel. Notice that foil is light and the steel pan is heavy. Aluminium is a metal that could be made only after 1886, and iron has been made for thousands of years.",
+   "art": "A roll of aluminium foil beside a steel pan on a kitchen counter."
+  },
+  {
+   "text": "Look at a tube of toothpaste. Notice the word fluoride, which comes from fluorine, an element that is a pale poisonous gas by itself. In toothpaste it helps to make the surface of teeth hard.",
+   "art": "A tube of toothpaste with fluoride written on the label."
+  },
+  {
+   "text": "Drink tender coconut water, if your family has it. Think that it holds potassium. Pure potassium is a soft metal that reacts hard with water. In the coconut it is a charged atom, which is safe.",
+   "art": "A child drinking from a tender coconut with a straw."
+  },
+  {
+   "text": "Look at a neon sign or a lit shop sign at night. Notice the red-orange glow. Neon is a gas that hardly reacts, and glows red-orange when electricity passes through it.",
+   "art": "A shop sign glowing red-orange in a city street at night."
+  }
+ ],
+ "applications": [
+  "India's iodised salt programme began in the 1960s and helped to cut goitre. Check the packet of salt in your kitchen for iodine.",
+  "Phone batteries use lithium. Lithium sits at the top of group 1, one of the alkali metals. Find the word Li-ion on a phone battery.",
+  "Toothpaste holds fluoride. This comes from fluorine, a halogen, and helps tooth enamel to harden.",
+  "Aluminium is made in Odisha and other places from bauxite, using a lot of electricity. Look for the foil and the cooker in your kitchen, which are made of it.",
+  "Computer chips are made from silicon, which sits in the same column as carbon. Look for the word silicon on a laptop or a phone.",
+  "The Aranmula mirror of Kerala is a polished alloy of copper and tin. Bidriware of Karnataka is a blackened zinc alloy inlaid with silver. Both are made by Indian craftspeople who work with metals from the table."
+ ],
+ "jokes": [
+  {
+   "j": "Why are noble gases bad at group projects?",
+   "a": "They never react to anything."
+  },
+  {
+   "j": "Why was the periodic table such a good teacher?",
+   "a": "It always put the right group in the right period."
+  },
+  {
+   "j": "What did the teacher say to the student who left a gap in her table?",
+   "a": "'Do not worry. A gap is just a prediction in disguise.'"
+  },
+  {
+   "j": "Why did the girl line up the elements in rows of eight?",
+   "a": "She wanted every eighth one to behave the same, like a bus timetable."
+  },
+  {
+   "j": "Why did the student draw hydrogen twice on her table?",
+   "a": "She could not decide where it belonged, and neither can the chemists."
+  },
+  {
+   "j": "Why did the gallium spoon vanish at tea time?",
+   "a": "It could not take the heat. It melts at 29.8 degrees."
+  },
+  {
+   "j": "What is a chemist's favourite kind of map?",
+   "a": "One with 118 places and a few gaps."
+  },
+  {
+   "j": "What did the girl write when asked for the fifth element?",
+   "a": "'Earth, water, fire, air, and a bit of time to think.'"
+  }
+ ],
+ "ask_kids": [
+  "If you had to invent a table for the things in your school bag, what would be your rows and your columns?",
+  "A friend says the empty box is a mistake. What would you say?",
+  "Think of a family you know in which people look alike or act alike. How is that like a column of the table?",
+  "What would you want to know about an element that nobody has ever seen?"
+ ],
+ "warmup": [
+  {
+   "q": "What is a row of the periodic table called?",
+   "a": "A period."
+  },
+  {
+   "q": "What is a column called?",
+   "a": "A group, or a family."
+  },
+  {
+   "q": "Which family hardly reacts?",
+   "a": "The noble gases."
+  },
+  {
+   "q": "What makes atoms in a column alike?",
+   "a": "The same number of outer electrons."
+  },
+  {
+   "q": "What did Mendeleev leave in his table?",
+   "a": "Gaps for elements not yet found."
+  },
+  {
+   "q": "What is the table ordered by?",
+   "a": "The number of protons in each atom."
+  }
+ ],
+ "warm": {
+  "words": [
+   "TABLE",
+   "GROUP",
+   "ATOMS",
+   "METAL",
+   "SALTS"
+  ],
+  "quiz": [
+   [
+    "Elements in the same column behave alike.",
+    true,
+    "They have the same number of outer electrons."
+   ],
+   [
+    "The table is ordered by atomic weight alone.",
+    false,
+    "It is ordered by the number of protons."
+   ],
+   [
+    "Mendeleev left gaps and predicted what was missing.",
+    true,
+    "Germanium and gallium matched his notes."
+   ],
+   [
+    "Sodium is a gas that does nothing.",
+    false,
+    "Sodium is a soft metal that reacts hard with water."
+   ],
+   [
+    "The first row of the table has 8 elements.",
+    false,
+    "It has 2, hydrogen and helium."
+   ],
+   [
+    "Halogens are in group 17.",
+    true,
+    "Fluorine, chlorine, bromine and iodine are halogens."
+   ],
+   [
+    "An atomic weight is an average over atoms with different neutrons.",
+    true,
+    "Chlorine's 35.45 is an average of two kinds."
+   ],
+   [
+    "Everyone agrees where hydrogen belongs.",
+    false,
+    "Some put it above lithium and some above fluorine."
+   ],
+   [
+    "About the 12th century CE, workers at Zawar in Rajasthan made zinc by distilling.",
+    true,
+    "They heated ore in sealed clay vessels, and zinc vapour dripped into a cooler one."
+   ],
+   [
+    "Noble gases can never form any compound.",
+    false,
+    "Xenon compounds were made in 1962."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Lithium",
+     "Sodium",
+     "Potassium",
+     "Chlorine"
+    ],
+    "Chlorine",
+    "The first three are alkali metals. Chlorine is a halogen gas."
+   ],
+   [
+    [
+     "Helium",
+     "Neon",
+     "Argon",
+     "Oxygen"
+    ],
+    "Oxygen",
+    "The first three are noble gases. Oxygen reacts."
+   ],
+   [
+    [
+     "Period",
+     "Group",
+     "Family",
+     "Shell"
+    ],
+    "Shell",
+    "The first three are ways of naming rows or columns. A shell is a layer of electrons."
+   ],
+   [
+    [
+     "Copper",
+     "Iron",
+     "Aluminium",
+     "Neon"
+    ],
+    "Neon",
+    "The first three are metals. Neon is a gas."
+   ],
+   [
+    [
+     "Proton",
+     "Electron",
+     "Neutron",
+     "Alloy"
+    ],
+    "Alloy",
+    "The first three are pieces of an atom. An alloy is a mix of metals."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "song": {
+  "topic_level": "sci.chemistry.L5",
+  "title": "Atoms Change Partners",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "A video on the periodic table and how it was made",
+   "channel": "To find: TED-Ed or Crash Course Kids",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how Mendeleev laid out the elements and left gaps.",
+   "check": "Find a short video on Mendeleev and his table. Check that it names the gaps and the later elements found, and that a parent previews it."
+  },
+  {
+   "title": "A video on iodised salt in India",
+   "channel": "To find: an Indian health or science channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see why iodine is added to salt in India and what goitre is.",
+   "check": "Find a short video on iodised salt. Check it is accurate on goitre and iodine, and that a parent previews it."
+  },
+  {
+   "title": "A video on how francium was found",
+   "channel": "To find: a science channel such as SciShow",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To meet Marguerite Perey and the element she found.",
+   "check": "Find a short video on Marguerite Perey and francium. Check that it credits her work, and that a parent previews it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-pencils",
+   "item": "A set of coloured pencils, or dot stickers in red, green and blue",
+   "kind": "tool",
+   "why": "Used for marking the element cards, graphs and maps. About Rs 30 to 100 for a set. Any school pencils work.",
+   "url": "https://www.amazon.in/s?k=coloured+pencils+12+shades",
+   "used_in": [
+    "e1",
+    "a1",
+    "a2",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Use crayons, felt pens, or small dots of ink."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler",
+   "kind": "tool",
+   "why": "Used for the graphs, the strip and the map. About Rs 10 to 30.",
+   "url": "https://www.amazon.in/s?k=30+cm+ruler",
+   "used_in": [
+    "a2",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Use the ruler from a school bag."
+  },
+  {
+   "id": "b-card",
+   "item": "A packet of plain white card or index cards",
+   "kind": "material",
+   "why": "Used to make the 24 element cards. About Rs 20 to 50. An old notebook cover or a cereal box works too.",
+   "url": "https://www.amazon.in/s?k=index+cards+white+4+x+6",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Cut thick paper or a cereal box into 24 pieces."
+  },
+  {
+   "id": "b-squared",
+   "item": "Squared paper or a graph notebook",
+   "kind": "material",
+   "why": "Used for the bar graphs and the dot squares. About Rs 20 to 60. Plain paper with ruled lines also works.",
+   "url": "https://www.amazon.in/s?k=graph+paper+notebook",
+   "used_in": [
+    "a1",
+    "a2"
+   ],
+   "plan": "Draw a grid on plain paper with a ruler."
+  },
+  {
+   "id": "b-chart",
+   "item": "Chart paper and sticky notes",
+   "kind": "material",
+   "why": "Used for the home map and the slips in the three-day project. About Rs 10 for a sheet of chart paper and Rs 30 to 60 for sticky notes. Slips of paper and glue also work.",
+   "url": "https://www.amazon.in/s?k=chart+paper+white+sticky+notes",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Join two sheets of plain paper with tape and use torn slips of paper."
+  },
+  {
+   "id": "b-tape",
+   "item": "Tape and a glue stick",
+   "kind": "material",
+   "why": "Used to make the tube, close the cards and stick the slips. About Rs 30 to 60.",
+   "url": "https://www.amazon.in/s?k=cello+tape+glue+stick",
+   "used_in": [
+    "p1",
+    "ch1"
+   ],
+   "plan": "Use a little paste from atta and water."
+  },
+  {
+   "id": "b-printing",
+   "item": "Printing of the game cards and worksheets",
+   "kind": "printing",
+   "why": "The element cards need two pages, and the worksheets three more. About Rs 2 to 5 a page at a print shop.",
+   "url": "https://www.amazon.in/s?k=A4+paper+70+gsm+ream",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the cards by hand onto 28 pieces of card."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "a1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "a1",
+   "story",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "a3",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

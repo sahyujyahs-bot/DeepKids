@@ -28,7 +28,7 @@
    "examples": [
     "South of the Tropic of Cancer, such as in Chennai, the Sun can be straight overhead at noon on some days of the year. North of it, such as in Delhi, it never is.",
     "Kanyakumari at the south and Kashmir at the north differ by about 29 degrees of latitude.",
-    "The larger the latitude, the longer the winter days, and the cooler the climate, other things being equal."
+    "The larger the latitude, the shorter the winter days, and the cooler the climate, other things being equal."
    ],
    "perspectives": [],
    "one_view": "Latitude, longitude and area are measured and agreed. The numbers depend on how borders are drawn, as a later card says.",
@@ -39,7 +39,7 @@
    "concept": "India has neighbours on land and across the sea, and maps disagree on a few lines",
    "status": "defined",
    "definition": "A border is a line drawn on a map that marks where one country's land ends and another's begins.",
-   "description": "India has land borders with Pakistan, China, Nepal, Bhutan, Bangladesh and Myanmar. Sri Lanka and the Maldives are its neighbours across the sea. The official count of India's land border is about 15,000 kilometres, and its coastline is about 7,500 kilometres, counting the islands. But the length of a coast depends on the ruler used, as an earlier lesson on landforms showed, so such numbers are agreements. A few borders are disputed. In the far north and the north-east, India and its neighbours do not agree on where the lines run, so maps printed in different countries show them differently. A map is a statement made by the people who drew it.",
+   "description": "India has land borders with Pakistan, China, Nepal, Bhutan, Bangladesh and Myanmar. Sri Lanka and the Maldives are its neighbours across the sea. The official count of India's land border is about 15,000 kilometres, and its coastline is about 7,500 kilometres, counting the islands. But the length of a coast depends on the ruler used, so such numbers are agreements. A few borders are disputed. In the far north and the north-east, India and its neighbours do not agree on where the lines run, so maps printed in different countries show them differently. A map is a statement made by the people who drew it.",
    "examples": [
     "A map printed in India and one printed in China show a few border lines in different places.",
     "The sea border between India and Sri Lanka passes through the Palk Strait, where fishing boats of both countries sail.",
@@ -146,7 +146,7 @@
    "examples": [
     "The Ganga carries a large part of its water from monsoon rain too, so it swells every July.",
     "Glaciers are thinning in many parts of the Himalaya, which could change how the rivers flow.",
-    "The Hindi word 'Himalaya' means 'home of snow'."
+    "The Sanskrit word 'Himalaya' means 'home of snow'."
    ],
    "perspectives": [],
    "one_view": "The sources and the snow-fed nature of the northern rivers are mapped and agreed. How much the glaciers will shrink is studied in climate science.",
@@ -229,7 +229,7 @@
    "examples": [
     "The big cracks in a black-soil field in summer can be a hand wide and a metre deep.",
     "A house built on black soil can crack when the soil swells and shrinks.",
-    "The lesson on soil and crops shows how India's other soils, such as red and alluvial, differ."
+    "India's other soils, such as red and alluvial, differ from black soil."
    ],
    "perspectives": [],
    "one_view": "The way basalt becomes black soil is agreed from soil science.",
@@ -339,7 +339,7 @@
    "examples": [
     "Pour a cup of water on dry sand and on wet clay, and see which one keeps the water on top.",
     "After heavy rain in 2017 CE, the Luni was reported to flow far across the desert, and to flood places where it is usually dry.",
-    "People of the Thar catch rain in tanks called kunds and in stepwells, as the lesson on rainwater harvesting shows."
+    "People of the Thar catch rain in tanks called kunds and in stepwells."
    ],
    "perspectives": [],
    "one_view": "Why a river can vanish in sand is explained by soil and heat, and is agreed.",
@@ -354,7 +354,7 @@
    "examples": [
     "Ooty, at about 2,200 metres, is much cooler than Chennai, which is near the sea.",
     "Pune, east of the Ghats, gets much less rain than Mumbai, which is near the sea.",
-    "The earlier lesson on landforms showed how the Ghats decide where the rain falls."
+    "The Khasi hills do the same on the north-east side, forcing the wind to rise and drop its rain."
    ],
    "perspectives": [],
    "one_view": "The effect of mountains and plains on rain and temperature is measured and agreed.",
@@ -384,7 +384,7 @@
    "examples": [
     "The Jain text, the Acharanga Sutra, speaks of living beings in the earth itself and shows another way to look at what we call a resource.",
     "Salt pans on the coast of Thoothukudi in Tamil Nadu and Kutch in Gujarat make salt from sea water.",
-    "The lesson on soil and crops tells more on the soils of India."
+    "Soils differ from region to region, and so do the crops they suit."
    ],
    "perspectives": [
     {
@@ -517,7 +517,7 @@
   "title": "Two Days by Window",
   "mins": 9,
   "read_aloud": true,
-  "note": "A made-up story. Meenakshi, Gurpreet, Bidisha and Aunty Janaki are imagined. The train route is real in outline: trains from Tamil Nadu cross the Deccan, the Narmada and the plains on the way to Delhi. What is real: the black soil of the Deccan, the Narmada valley, the alluvial plains, and the Himalaya seen on clear days from places in the plains. What the land feels is not known to anyone.",
+  "note": "A made-up story. Meenakshi, Gurpreet, Bidisha and Aunty Janaki are imagined. The train route is real in outline: trains from Tamil Nadu cross the Deccan, the Narmada and the plains on the way to Delhi. What is real: the black soil of the Deccan, the Narmada valley, the alluvial plains, and the Himalaya seen on clear days from places in the plains. The distance of two hundred kilometres to the Himalaya is an imagined figure. It depends on where the train is and on how clear the day is. What the land feels is not known to anyone.",
   "text": [
    "Meenakshi was nine, and she was going to Delhi by train for the first time, with her neighbour Aunty Janaki, who had agreed to take her to a cousin's wedding. The journey took two days. Meenakshi had a notebook, and a plan: to write down every kind of ground she saw from the window.",
    "The first morning was Tamil Nadu, with red earth and coconut palms and the Eastern Ghats lying low and blue in the distance. By afternoon the red had given way to black. It was soil as dark as burned toast, with deep cracks in it like a broken plate. 'Cotton country,' said Aunty Janaki. 'Black soil. It is made from lava.'",
@@ -528,9 +528,9 @@
    "In the morning, the land was flat as a table, and green. A man in a bright turban across the aisle, Gurpreet, who had a farm in Punjab, put his hand flat on the window. 'This is the best ground in the world,' he said. 'It was carried down from the mountains by the rivers, little by little. Every year, a new layer.'",
    "'Is it the same soil as the black soil?' asked Meenakshi.",
    "'No,' said Gurpreet. 'It is pale and soft. It grows wheat. Your black soil grows cotton. The ground decides.'",
-   "The land flattened further. Villages grew closer together. Aunty Janaki said that thousands of years ago, cities with straight lanes and brick drains had stood somewhere on these plains, along rivers, because the soil was rich and the water was near.",
+   "The land flattened further. Villages grew closer together. Aunty Janaki said that thousands of years ago, cities with straight lanes and brick drains had stood somewhere on these plains, along rivers, because the soil was rich and the water was near. Meenakshi wrote 'flat as a table' in her notebook, and then crossed it out. The fields only looked flat. If she poured a cup of water here, Gurpreet said, it would run slowly towards the sea, as every river does.",
    "On the second evening, the sky cleared after a day of haze, and far to the north there was something white on the horizon, above the clouds. It was not a cloud. Meenakshi pressed her face to the window. 'The Himalaya,' said Gurpreet. 'You do not see it often from here. The dust and the haze hide it.'",
-   "'How far is it?' she asked. 'Two hundred kilometres,' said Bidisha. 'And it is more than six kilometres high.'",
+   "'How far is it?' she asked. 'Let us say two hundred kilometres,' said Bidisha, 'though from a moving train I am only guessing.' She looked at the white wall. 'And it is more than six kilometres high.'",
    "Meenakshi looked at her notebook. In two days she had written down red earth, black cracked earth, a river that flowed west, flat green plains, and a wall of snow, and each place had told her what grew there. Beside each, she had written a question. The last question, below the snow, was the biggest. Where did the plains stop and the mountains start?",
    "'Nobody can say,' said Bidisha. 'We draw the line on the map. But the slope rises a little at a time. If you walked it, you could not find the step.'",
    "In Delhi, her cousin's family met them on the platform. Meenakshi hugged them, and then told them, without being asked, about the black soil, and the river that goes west, and the white wall that you can see only on a clear day. Her cousin asked if she had seen any monuments. Meenakshi said she had seen the land, and it was the best thing she had seen, and it had taken two days to cross."
@@ -628,17 +628,22 @@
    "why_open": "The facts about damage are clearer than the right balance, which is a question of values as well as science."
   }
  ],
- "sources": [
-  "Survey of India, public maps and descriptions of India's physical features.",
-  "Geological Survey of India, publications on the Deccan Traps, Gondwana rocks and the Himalaya.",
-  "NCERT, Class 6 to 9 Social Science, chapters on India's physical features.",
-  "Alvarez, L. W. and others (1980). Extraterrestrial cause for the Cretaceous-Tertiary extinction. Science 208, 1095 to 1108.",
-  "Gadgil, M. and others (2011). Report of the Western Ghats Ecology Expert Panel. Ministry of Environment and Forests.",
-  "Kasturirangan, K. and others (2013). Report of the High Level Working Group on Western Ghats. Ministry of Environment and Forests.",
-  "Keay, J. (2000). The Great Arc. HarperCollins.",
-  "India Meteorological Department, climatological tables.",
-  "Founder's notes and the Combined lessons on landforms and soil."
- ],
+ "sources": {
+  "founder": [
+   "DeepKids founder's rules on depth, many views, living beings and oneness (restated 9 December 2026).",
+   "Founder's notes and the Combined lessons on this topic."
+  ],
+  "science": [
+   "Survey of India, public maps and descriptions of India's physical features.",
+   "Geological Survey of India, publications on the Deccan Traps, Gondwana rocks and the Himalaya.",
+   "NCERT, Class 6 to 9 Social Science, chapters on India's physical features.",
+   "Alvarez, L. W. and others (1980). Extraterrestrial cause for the Cretaceous-Tertiary extinction. Science 208, 1095 to 1108.",
+   "Gadgil, M. and others (2011). Report of the Western Ghats Ecology Expert Panel. Ministry of Environment and Forests.",
+   "Kasturirangan, K. and others (2013). Report of the High Level Working Group on Western Ghats. Ministry of Environment and Forests.",
+   "Keay, J. (2000). The Great Arc. HarperCollins.",
+   "India Meteorological Department, climatological tables."
+  ]
+ },
  "playtest": {
   "note": "Deep fields only, written on paper and not tried at home, so the deep truth says 'should'. The helper who writes the experiment must give amounts as a range (about half a cup, 100 millilitres, poured over 10 seconds), a backup (dry rava or rice for sand, red or garden soil from a flowerpot for packed soil), and a note that the trays are only models. Group rules were followed: no outdoor activity in storms or lightning, no going near water edges or dry river beds in the rains, no digging near roads or walls, safe household and garden materials only. Soil and sand go back to a pot, and are never washed down the sink.",
   "main_investigation": "The Vanishing River Test: two deep trays or plastic boxes, one with about 5 centimetres of dry sand and one with packed damp soil, each tilted on a book and with a finger-wide groove down the middle about 40 centimetres long. About half a cup of water is poured at the top over 10 seconds, and the child marks how far the water runs before it vanishes. Then the sand is soaked and the test is repeated. Each test is done three times. Fair test: same amount of water, same slope, same pouring height, only the ground changes.",
@@ -657,7 +662,9 @@
    "The Sundarbans as the only mangrove forest home to tigers.",
    "Gadgil panel 2011 CE and Kasturirangan committee 2013 CE, and the 37 per cent figure.",
    "The survey story: Lambton 1802, Sikdar 1852, naming 1865.",
-   "Rig Veda 10.75, Japji Sahib closing salok and Acharanga Sutra 1.1 as sources."
+   "Rig Veda 10.75, Japji Sahib closing salok and Acharanga Sutra 1.1 as sources.",
+   "One degree of latitude is about 111 kilometres, used in the north to south sum.",
+   "Sand and soil quantities and the ranges of distance in the Vanishing River Test depend on the real sand and soil, and must be checked by a parent trying it once."
   ],
   "flashcard_words": [
    "latitude",
@@ -680,6 +687,2099 @@
    "resource",
    "time zone",
    "lava plateau"
+  ],
+  "checked": "Every sum was recomputed by program (latitude to kilometres, longitude to minutes, height and temperature, ratio of distances). Answer positions were spread by hand. The two hundred kilometre distance to the Himalaya in the story is labelled imagined. The Vanishing River Test depends on the sand and soil used, so a parent should try it once and note the real distances. Soil and sand go back to a pot, and never down the sink."
+ },
+ "terms": [
+  {
+   "term": "Latitude",
+   "meaning": "How far north or south of the Equator a place is, measured in degrees.",
+   "example": "Kanyakumari is at about 8 degrees north, and Kashmir is at about 37 degrees north.",
+   "art": "A simple labelled drawing of this scene: kanyakumari is at about 8 degrees north, and Kashmir is at about 37 degrees north."
+  },
+  {
+   "term": "Longitude",
+   "meaning": "How far east or west of a line through Greenwich in London a place is, measured in degrees.",
+   "example": "Gujarat is at about 68 degrees east and Arunachal Pradesh is at about 97 degrees east.",
+   "art": "A simple labelled drawing of this scene: gujarat is at about 68 degrees east and Arunachal Pradesh is at about 97 degrees east."
+  },
+  {
+   "term": "Hemisphere",
+   "meaning": "Half of the Earth, such as the northern half or the eastern half.",
+   "example": "India lies in the northern and eastern hemispheres.",
+   "art": "A simple labelled drawing of this scene: india lies in the northern and eastern hemispheres."
+  },
+  {
+   "term": "Equator",
+   "meaning": "The imaginary line round the middle of the Earth, halfway between the poles.",
+   "example": "Latitude is counted from the Equator.",
+   "art": "A simple labelled drawing of this scene: latitude is counted from the Equator."
+  },
+  {
+   "term": "Tropic of Cancer",
+   "meaning": "The line of latitude at about 23.5 degrees north, which cuts across India.",
+   "example": "It passes through states from Gujarat to Mizoram.",
+   "art": "A simple labelled drawing of this scene: it passes through states from Gujarat to Mizoram."
+  },
+  {
+   "term": "Standard time",
+   "meaning": "One agreed clock time used across a whole country or region.",
+   "example": "All of India keeps Indian Standard Time, set by a line of longitude near Prayagraj.",
+   "art": "A simple labelled drawing of this scene: all of India keeps Indian Standard Time, set by a line of longitude near Prayagraj."
+  },
+  {
+   "term": "Border",
+   "meaning": "A line on a map that marks where one country's land ends and another's begins.",
+   "example": "Maps printed in different countries show a few border lines in different places.",
+   "art": "A simple labelled drawing of this scene: maps printed in different countries show a few border lines in different places."
+  },
+  {
+   "term": "Union Territory",
+   "meaning": "A part of India governed more directly by the central government, though some have their own assemblies.",
+   "example": "Delhi and Puducherry are Union Territories with their own assemblies.",
+   "art": "A simple labelled drawing of this scene: delhi and Puducherry are Union Territories with their own assemblies."
+  },
+  {
+   "term": "Himalaya",
+   "meaning": "A mountain system about 2,400 kilometres long along India's north, made of three parallel ranges.",
+   "example": "Its three ranges are the Himadri, the Himachal and the Shiwalik.",
+   "art": "A simple labelled drawing of this scene: its three ranges are the Himadri, the Himachal and the Shiwalik."
+  },
+  {
+   "term": "Pass",
+   "meaning": "A gap or low point between higher ground, used by people to cross a mountain range.",
+   "example": "Zoji La joins the Kashmir valley to Ladakh.",
+   "art": "A simple labelled drawing of this scene: zoji La joins the Kashmir valley to Ladakh."
+  },
+  {
+   "term": "Glacier",
+   "meaning": "A huge slow river of ice on a mountain.",
+   "example": "The Ganga begins as a stream from the Gangotri glacier.",
+   "art": "A simple labelled drawing of this scene: the Ganga begins as a stream from the Gangotri glacier."
+  },
+  {
+   "term": "Snow-fed river",
+   "meaning": "A river that gets water from melting snow and ice as well as from rain, so it flows all year.",
+   "example": "The Indus, the Ganga and the Brahmaputra are snow-fed.",
+   "art": "A simple labelled drawing of this scene: the Indus, the Ganga and the Brahmaputra are snow-fed."
+  },
+  {
+   "term": "Rain-fed river",
+   "meaning": "A river that flows mainly in the wet season and shrinks in the dry season.",
+   "example": "The Godavari swells in the monsoon and shrinks in summer.",
+   "art": "A simple labelled drawing of this scene: the Godavari swells in the monsoon and shrinks in summer."
+  },
+  {
+   "term": "Alluvium",
+   "meaning": "Fine soil, sand and silt that a river carries and drops.",
+   "example": "The northern plains are a huge sheet of alluvium.",
+   "art": "A simple labelled drawing of this scene: the northern plains are a huge sheet of alluvium."
+  },
+  {
+   "term": "Delta",
+   "meaning": "The fan of land that a river builds where it meets the sea.",
+   "example": "The Kaveri delta is the rice bowl of Tamil Nadu.",
+   "art": "A simple labelled drawing of this scene: the Kaveri delta is the rice bowl of Tamil Nadu."
+  },
+  {
+   "term": "Plain",
+   "meaning": "A wide stretch of flat or gently sloping land.",
+   "example": "The Great Plain of northern India was built by rivers.",
+   "art": "A simple labelled drawing of this scene: the Great Plain of northern India was built by rivers."
+  },
+  {
+   "term": "Plateau",
+   "meaning": "A high, fairly flat stretch of land.",
+   "example": "The Deccan Plateau covers much of southern and central India.",
+   "art": "A simple labelled drawing of this scene: the Deccan Plateau covers much of southern and central India."
+  },
+  {
+   "term": "Lava",
+   "meaning": "Melted rock that comes out of a volcano or a crack in the ground.",
+   "example": "Lava poured out over western India about 66 million years ago.",
+   "art": "A simple labelled drawing of this scene: lava poured out over western India about 66 million years ago."
+  },
+  {
+   "term": "Basalt",
+   "meaning": "A dark, hard rock that forms when lava cools.",
+   "example": "Ellora and Ajanta caves are cut into basalt.",
+   "art": "A simple labelled drawing of this scene: ellora and Ajanta caves are cut into basalt."
+  },
+  {
+   "term": "Regur",
+   "meaning": "Black soil that forms when basalt breaks down. It is dark, clay-rich and holds water well.",
+   "example": "Black soil is good for cotton.",
+   "art": "A simple labelled drawing of this scene: black soil is good for cotton."
+  },
+  {
+   "term": "Ghats",
+   "meaning": "The two mountain ranges along the west and east edges of the peninsular plateau.",
+   "example": "The Western Ghats run close to the Arabian Sea.",
+   "art": "A simple labelled drawing of this scene: the Western Ghats run close to the Arabian Sea."
+  },
+  {
+   "term": "Rain shadow",
+   "meaning": "A dry area on the far side of a mountain, where the wind has already dropped its rain.",
+   "example": "Pune lies east of the Ghats and gets less rain than Mumbai.",
+   "art": "A simple labelled drawing of this scene: pune lies east of the Ghats and gets less rain than Mumbai."
+  },
+  {
+   "term": "Desert",
+   "meaning": "A place that gets very little rain.",
+   "example": "The Thar is a desert of sand, rock and gravel in western Rajasthan.",
+   "art": "A simple labelled drawing of this scene: the Thar is a desert of sand, rock and gravel in western Rajasthan."
+  },
+  {
+   "term": "Dune",
+   "meaning": "A hill of sand shaped and moved by the wind.",
+   "example": "Dunes in the Thar move by a few metres a year.",
+   "art": "A simple labelled drawing of this scene: dunes in the Thar move by a few metres a year."
+  },
+  {
+   "term": "Evaporation",
+   "meaning": "When water turns into vapour and goes into the air.",
+   "example": "In the Thar's heat, much of the rain that falls is lost by evaporation.",
+   "art": "A simple labelled drawing of this scene: in the Thar's heat, much of the rain that falls is lost by evaporation."
+  },
+  {
+   "term": "Seasonal river",
+   "meaning": "A river that flows only for part of the year.",
+   "example": "The Luni flows after rain and is a dry bed for most of the year.",
+   "art": "A simple labelled drawing of this scene: the Luni flows after rain and is a dry bed for most of the year."
+  },
+  {
+   "term": "Mangrove",
+   "meaning": "A forest of trees that grow in salty mud on coasts and deltas.",
+   "example": "The Sundarbans, Bhitarkanika and Pichavaram have mangroves.",
+   "art": "A simple labelled drawing of this scene: the Sundarbans, Bhitarkanika and Pichavaram have mangroves."
+  },
+  {
+   "term": "Natural vegetation",
+   "meaning": "The plants that grow in a place without being sown or planted.",
+   "example": "Thorny scrub grows in the Thar and tall forest in the Western Ghats.",
+   "art": "A simple labelled drawing of this scene: thorny scrub grows in the Thar and tall forest in the Western Ghats."
+  },
+  {
+   "term": "Climate",
+   "meaning": "The usual weather of a place over many years.",
+   "example": "The Thar has a dry climate and Cherrapunji a very wet one.",
+   "art": "A simple labelled drawing of this scene: the Thar has a dry climate and Cherrapunji a very wet one."
+  },
+  {
+   "term": "Natural resource",
+   "meaning": "Something from nature that people use, such as soil, water, minerals, forests and wind.",
+   "example": "Coal and iron ore are resources of the Chota Nagpur plateau.",
+   "art": "A simple labelled drawing of this scene: coal and iron ore are resources of the Chota Nagpur plateau."
+  },
+  {
+   "term": "Mineral",
+   "meaning": "A natural solid with a fixed makeup, found in rocks, such as the mica and iron in the ground.",
+   "example": "The Chota Nagpur plateau holds minerals such as mica.",
+   "art": "A simple labelled drawing of this scene: the Chota Nagpur plateau holds minerals such as mica."
+  },
+  {
+   "term": "Mass extinction",
+   "meaning": "A time when a large share of all living kinds died out within a short span of the Earth's history.",
+   "example": "Many scientists link one to the end of the big dinosaurs, about 66 million years ago.",
+   "art": "A simple labelled drawing of this scene: many scientists link one to the end of the big dinosaurs, about 66 million years ago."
+  },
+  {
+   "term": "Ecologically sensitive area",
+   "meaning": "A region where building, mining and clearing are limited, to protect its living beings and water.",
+   "example": "Parts of the Western Ghats have been proposed for this.",
+   "art": "A simple labelled drawing of this scene: parts of the Western Ghats have been proposed for this."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Which Landform? A clue card game with 12 cards",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a clue card game. One player reads a clue about the land of India, and another player names the landform and gives a reason. The back of the card holds the answer.",
+   "setup": [
+    {
+     "art": "Twelve cards cut from a printed sheet and laid in a pile with the clue side up.",
+     "caption": "1. Cut out the 12 cards and shuffle them. Put them in one pile with the clue side up."
+    },
+    {
+     "art": "Two players facing each other, one reading a card aloud and keeping the back hidden.",
+     "caption": "2. The reader holds the card so only they can see the back. The guesser answers aloud."
+    },
+    {
+     "art": "A score sheet with a column for each player and a tick for each point.",
+     "caption": "3. Score 1 point for a good answer and 1 point for a good reason. Add up at the end."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "12 landform cards (front is the clue, back is the answer and the reason)",
+     "items": [
+      {
+       "f": "Snow peaks in three parallel ranges, and the source of rivers that flow all year. Which landform?",
+       "b": "The Himalaya, with the Shiwalik, Himachal and Himadri ranges."
+      },
+      {
+       "f": "Low gaps in a mountain wall that traders and travellers use. What are they called?",
+       "b": "Passes, such as Zoji La and Nathu La."
+      },
+      {
+       "f": "A great sheet of fine, fertile soil left by the Indus, the Ganga and the Brahmaputra. Which landform?",
+       "b": "The northern plains, built from alluvium."
+      },
+      {
+       "f": "Dark soil formed from old lava rock, good for cotton. What is it called, and where is it found?",
+       "b": "Black soil, or regur, on the Deccan Plateau."
+      },
+      {
+       "f": "Uplands north of the Narmada, including the Malwa plateau. What are they called?",
+       "b": "The Central Highlands, on the northern edge of the peninsular plateau."
+      },
+      {
+       "f": "A steep range close to the west coast, with a wide gap near Palakkad. Which one?",
+       "b": "The Western Ghats."
+      },
+      {
+       "f": "Lower, broken hills on the east, cut by the Mahanadi and the Godavari. Which one?",
+       "b": "The Eastern Ghats."
+      },
+      {
+       "f": "The Godavari, Krishna and Kaveri begin near the west coast. Which sea do they flow to, and why?",
+       "b": "The Bay of Bengal, because the plateau tilts down towards the east."
+      },
+      {
+       "f": "A dry land west of the Aravalli with thorny bushes. Which desert?",
+       "b": "The Thar Desert."
+      },
+      {
+       "f": "Why does the Luni river vanish into the sand?",
+       "b": "Sand is full of gaps and the air is hot, so the water sinks and dries. It reaches the sea only in strong rain."
+      },
+      {
+       "f": "Which line of latitude, at about 23.5 degrees north, cuts across India?",
+       "b": "The Tropic of Cancer."
+      },
+      {
+       "f": "Which is governed more directly by the central government, a state or a Union Territory?",
+       "b": "A Union Territory, though some, such as Delhi and Puducherry, have their own assemblies."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one column for each player and 12 rows, one for each card",
+     "items": [
+      "For each card, write a tick for a good answer and a tick for a good reason.",
+      "At the end, add up each column. The player with the most points wins. A tie is a shared win."
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the 12 cards. Put them in one pile with the clue side up.",
+    "Players take turns to be the guesser. The player on the guesser's left is the reader. In a game for two, the other player is the reader.",
+    "The reader turns the top card, reads the clue aloud and keeps the back hidden.",
+    "The guesser gives an answer and a reason. They may talk it over for 10 seconds.",
+    "The reader reads the back. A good answer earns 1 point. A good reason that matches the idea on the back earns 1 point.",
+    "If the answer is wrong, the guesser can still earn the point for a reason that matches. Then the card goes to the discard pile.",
+    "The game ends when all 12 cards are used. With 2, 3 or 4 players, each player is the guesser 6, 4 or 3 times.",
+    "The player with the most points wins. A tie is a shared win. Then talk about which clue was hardest."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 12 cards from the printed sheet and shuffle them. Make sure each card has the clue on the front and the answer on the back.",
+     "say": "Each card is a clue about the land of India. We name the landform and say why. Which landform do you know best?",
+     "kid": "Cut out the cards. Shuffle them. Read the rules.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope for next time."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the game. After each card, spend 10 seconds on the reason: what rock, water or slope makes this landform what it is?",
+     "say": "Listen to the clue. Which landform is it? What is it made of, and what grows there?",
+     "kid": "Listen to the clue. Name the landform. Give a reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which two cards were about the same idea?",
+       "good": [
+        "The Western Ghats and the east-flowing rivers both come from the tilt of the plateau.",
+        "The Luni and the Thar both come from sand letting water sink."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Count the points. Pick the hardest card and explain it to someone who has not played.",
+     "say": "Which clue was hardest? Can you explain it now?",
+     "kid": "Count the points. Explain one hard card.",
+     "adult": false,
+     "think": "Which clue would you add about a place that you know?"
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "safety": "Do this on a tray or newspaper indoors, or outdoors on flat open ground away from roads, walls and water edges. Do not dig near roads or walls, and never test near a dry river bed in the rains. Soil and sand go back to a pot and never down the sink.",
+   "id": "e1",
+   "title": "The Vanishing River Test: why does the same water run far on soil and vanish in sand?",
+   "mins": 45,
+   "days": 1,
+   "question": "About half a cup of water (100 millilitres) is poured over 10 seconds into a groove 40 centimetres long. How far does it run on dry sand, on packed damp soil and on soaked sand before it vanishes?",
+   "predict": "Guess first. On which ground will the water travel farthest, and on which will it vanish soonest? What will soaking the sand do? Say why you think so.",
+   "fair_test": "Use the same amount of water, the same slope, the same pouring height and the same 10 seconds every time. Only the ground changes: dry sand, packed damp soil, then soaked sand. Do each test 3 times, because one try can be a fluke.",
+   "results_table": [
+    "Ground",
+    "Run",
+    "Distance the water ran (cm)",
+    "Where it vanished",
+    "Water left standing at the end"
+   ],
+   "materials": [
+    {
+     "item": "a long narrow trough, about 45 centimetres long, 12 wide and 6 deep, such as a plastic box. A cardboard box lined with a plastic bag also works",
+     "qty": 1,
+     "buy": "b-trough"
+    },
+    {
+     "item": "about 5 kilograms of dry sand, which fills the trough about 4 centimetres deep. Dry rava or rice also works",
+     "qty": 1,
+     "buy": "b-sand"
+    },
+    {
+     "item": "about 3 kilograms of packed damp garden or flowerpot soil, which should hold together when squeezed",
+     "qty": 1
+    },
+    {
+     "item": "a measuring cup or a tumbler marked at 100 millilitres, a spoon, a ruler and a pencil",
+     "qty": 1,
+     "buy": "b-cup"
+    },
+    {
+     "item": "2 or 3 books to prop one end of the trough up by about 3 centimetres",
+     "qty": 3
+    },
+    {
+     "item": "newspaper or a big tray to catch spills, and a bowl of spare dry sand",
+     "qty": 1
+    }
+   ],
+   "record": "Draw the trough from above with the groove and mark where the water vanished for each run. Fill in the table. Draw the trough from the side for dry sand and for soaked sand and show where the water went.",
+   "context": "In this experiment you pour the same water on three kinds of ground. You find that whether a river runs or vanishes depends on the ground under it as much as on the water.",
+   "setup": [
+    {
+     "art": "A long trough propped on books with dry sand filling it and a finger-wide groove down the middle.",
+     "caption": "1. Fill the trough about 4 centimetres deep with dry sand. Draw a finger-wide groove 40 centimetres long down the middle. Prop the top end up by about 3 centimetres."
+    },
+    {
+     "art": "A hand pouring a measured cup of water over 10 seconds at the top of the groove.",
+     "caption": "2. Pour 100 millilitres of water at the top of the groove over 10 seconds. Mark where the wet shine stops."
+    },
+    {
+     "art": "The same trough filled with packed damp soil, with the same groove and a ruler beside it.",
+     "caption": "3. Do the same with packed damp soil. Press the soil down with the back of a spoon."
+    },
+    {
+     "art": "The sand soaked with water and shining wet, with the same groove.",
+     "caption": "4. Soak the sand, let it drain for 2 minutes, draw the groove again and pour the same water."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 10,
+     "do": "Fill the trough about 4 centimetres deep with dry sand. Smooth it flat. Draw a groove down the middle with your finger, 40 centimetres long. Prop the top end up on books by about 3 centimetres. Lay a ruler along the groove. Measure 100 millilitres of water in the cup.",
+     "say": "We will pour the same water on three kinds of ground. Which ground do you think will let the water run farthest?",
+     "kid": "Fill the trough with sand. Draw the groove. Prop up the top end.",
+     "adult": false,
+     "parent": "100 millilitres is about half a cup. Mark the tumbler once with tape. Work on a tray or newspaper. If the sand is damp, spread it on a tray to dry for a day. The groove should be about one finger wide and 1 centimetre deep. Keep spare dry sand in a bowl."
+    },
+    {
+     "id": "s2",
+     "mins": 4,
+     "do": "Ask for a guess and a reason before pouring. Ask your child to draw the trough from above and mark where the water will stop on each ground. Do not say who is right.",
+     "say": "On sand, soil and soaked sand, where do you think the water will stop? Why do you think so?",
+     "kid": "Draw the trough from above. Mark where you think the water will stop on each ground.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think the sand will do to the water?",
+       "good": [
+        "It will soak the water up.",
+        "Sand is full of tiny gaps that let water sink."
+       ]
+      }
+     ],
+     "parent": "Many children guess that the water will run to the end on every ground. Do not correct it. The trough will answer."
+    },
+    {
+     "id": "s3",
+     "mins": 10,
+     "do": "Dry sand test. Pour 100 millilitres over 10 seconds at the top of the groove, from 2 centimetres above. Mark where the wet shine ends and measure it. Scoop out the wet sand with a spoon, add fresh dry sand and draw a new groove. Do this 3 times.",
+     "say": "Watch the water as it runs. Where does it vanish? Does any water reach the end?",
+     "kid": "Pour the water on dry sand. Measure how far it ran. Do this 3 times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where did the water go?",
+       "good": [
+        "Into the sand. It sank down through the gaps.",
+        "It did not reach the end of the groove."
+       ]
+      }
+     ],
+     "parent": "On dry sand the water usually vanishes within about 5 to 15 centimetres. If it runs much farther, your sand may be damp or packed. Dry it on a tray for a day."
+    },
+    {
+     "id": "s4",
+     "mins": 9,
+     "do": "Packed soil test. Empty the sand into a bowl. Fill the trough with packed damp soil, and press it down with the back of a spoon. Draw the same groove. Pour 100 millilitres over 10 seconds. Mark and measure how far the water runs. Smooth the groove and do this 3 times.",
+     "say": "Is the water running farther on soil? Why do you think it does not sink as fast?",
+     "kid": "Pack the soil. Pour the water. Measure how far it ran. Do this 3 times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How far did the water run on soil?",
+       "good": [
+        "Much farther than on sand, almost to the end of the groove.",
+        "Soil has very small gaps and holds the water on top."
+       ]
+      }
+     ],
+     "parent": "On packed damp soil the water should usually run 25 to 40 centimetres, most of the groove, and may pool at the end. If the soil swallows the water, press it down harder or use soil with more clay. If it is dry, dampen it with a few spoons of water."
+    },
+    {
+     "id": "s5",
+     "mins": 8,
+     "do": "Soaked sand test. Put the sand back in the trough. Pour about 600 millilitres of water slowly over the whole trough, until the sand looks dark and shiny. Wait 2 minutes. Spoon out any pool at the low end. Draw the groove again and pour 100 millilitres over 10 seconds. Mark and measure how far it runs. Do this 3 times.",
+     "say": "The sand is already full of water. Do you think the new water will run farther or vanish sooner?",
+     "kid": "Soak the sand. Pour the water. Measure how far it ran. Do this 3 times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did the water run farther on soaked sand than on dry sand?",
+       "good": [
+        "Yes, much farther.",
+        "The gaps in the sand were already full, so the water stayed on top."
+       ]
+      }
+     ],
+     "parent": "Soaked sand usually carries the water 20 to 40 centimetres, much farther than dry sand. If the groove collapses, draw it gently and a little wider."
+    },
+    {
+     "id": "s6",
+     "mins": 4,
+     "do": "Fill in the table. Compare the three grounds. Ask your child to write what they thought, what they saw and why. Then put the sand and soil back in a pot or a bag, and wipe the tray.",
+     "say": "The water was the same each time. So what made it vanish on one ground and run on another?",
+     "kid": "Compare the three grounds. Write what you thought, what you saw and why.",
+     "adult": false,
+     "parent": "The finding is that the ground, and how full it already is, decides whether water runs on or vanishes. This is a model with small amounts, and real rivers have far more water, many slopes and hot sun. Soil and sand go back in a pot and never down the sink.",
+     "think": "The Luni river of Rajasthan flows after rain and then vanishes in the desert sand. What is the same, and what is different?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "How big is India? Latitude, longitude and the clock",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you find three places on a map by latitude and longitude. You then work out how far apart they are, and how far apart the Sun rises over them.",
+   "materials": [
+    {
+     "item": "an atlas, a wall map or a phone map that shows latitude and longitude",
+     "qty": 1,
+     "buy": "b-atlas"
+    },
+    {
+     "item": "paper, a pencil and a calculator",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Find the coordinates of three places, work out the north to south distance and the east to west time difference."
+    }
+   ],
+   "record": "A table with each place, its latitude, its longitude and its hemisphere. Then the distances in kilometres and the time difference in minutes.",
+   "setup": [
+    {
+     "art": "A map with Kanyakumari, your home town and Srinagar marked with dots.",
+     "caption": "1. Mark Kanyakumari in the south, your own town and Srinagar in the north on the map."
+    },
+    {
+     "art": "A table with columns for place, latitude and longitude.",
+     "caption": "2. Read the latitude and longitude of each place and write them in a table."
+    },
+    {
+     "art": "A sum written on paper turning degrees into kilometres and into minutes.",
+     "caption": "3. Turn the difference of latitude into kilometres, and the difference of longitude into minutes."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 8,
+     "do": "Find Kanyakumari, your own town and Srinagar on the map. Read the latitude and the longitude of each. Write them in a table. Write whether each is in the northern or southern hemisphere, and the eastern or western.",
+     "say": "Latitude tells how far north of the Equator. Longitude tells how far east of Greenwich. Which hemispheres is India in?",
+     "kid": "Find three places. Write their latitude and longitude.",
+     "adult": false,
+     "parent": "Kanyakumari is at about 8 degrees north and 77 degrees east. Srinagar is at about 34 degrees north and 75 degrees east. Your own town will differ. Phone maps show the coordinates when you hold a finger on a place."
+    },
+    {
+     "id": "a1s2",
+     "mins": 9,
+     "do": "Work out how far north your town is from Kanyakumari. Take the difference of latitude in degrees. Multiply it by 111 kilometres, since one degree of latitude is about 111 kilometres. Do the same from Kanyakumari to Srinagar.",
+     "say": "How many degrees of latitude from Kanyakumari to Srinagar? How many kilometres is that?",
+     "kid": "Find the difference in latitude. Multiply by 111 to get kilometres.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "About how far is Kanyakumari from Srinagar, going north?",
+       "good": [
+        "About 2,900 kilometres, from 8 to 34 degrees.",
+        "The whole mainland, from 8 to 37 degrees, is about 3,200 kilometres."
+       ]
+      }
+     ],
+     "parent": "From 8 to 37 degrees is 29 degrees, and 29 times 111 is about 3,200 kilometres. The real length of a coast or border depends on how you measure, as the lesson says."
+    },
+    {
+     "id": "a1s3",
+     "mins": 8,
+     "do": "Now the clock. The Sun moves 15 degrees of longitude each hour, so 1 degree takes 4 minutes. India stretches about 29 degrees from Gujarat to Arunachal Pradesh. Work out the difference in minutes. Ask whether one clock for the whole country is fair.",
+     "say": "If the Sun rises about two hours earlier in the east, is one clock fair to everyone? Who would gain and who would lose from a second time zone?",
+     "kid": "Work out the minutes for 29 degrees. Say if one clock is fair.",
+     "adult": false,
+     "parent": "29 times 4 is 116 minutes, close to 2 hours. People disagree. Some want a second time zone for the north-east. Others prefer one clock for trains, planes and offices.",
+     "think": "Would you want a separate clock for the north-east? What would you gain and what would you lose?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Trace a drop of water: from the Himalaya and the Ghats to the sea",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you trace six rivers on a map and colour the land they cross. You find which rivers flow all year, which ones depend on rain, and why the plateau's big rivers flow east.",
+   "materials": [
+    {
+     "item": "an atlas or a printed map of India showing rivers and mountains",
+     "qty": 1,
+     "buy": "b-atlas"
+    },
+    {
+     "item": "blue and green pencils, and some paper to trace the outline",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Mark the Himalaya, the plains, the plateau, the Ghats and the Thar, then trace six rivers and note their sources."
+    }
+   ],
+   "record": "A traced map with the five landforms labelled, three snow-fed rivers in blue and three rain-fed rivers in green, with an arrow for the way each flows.",
+   "setup": [
+    {
+     "art": "A traced outline of India with the Himalaya, the plains and the plateau shaded in three colours.",
+     "caption": "1. Trace the outline of India. Shade the Himalaya, the northern plains and the plateau in three colours."
+    },
+    {
+     "art": "The Western and Eastern Ghats drawn as lines on each side of the plateau, and the Thar marked in the west.",
+     "caption": "2. Draw the Western Ghats and the Eastern Ghats on each side of the plateau. Mark the Thar Desert in the west."
+    },
+    {
+     "art": "Blue arrows for the Indus, the Ganga and the Brahmaputra and green arrows for the Godavari, the Krishna and the Kaveri.",
+     "caption": "3. Trace the Indus, the Ganga and the Brahmaputra in blue, and the Godavari, the Krishna and the Kaveri in green, with arrows for the direction."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "Trace the outline of India. Find the Himalaya in the north, the northern plains below it, and the plateau in the south. Shade each a different colour. Write the names of the three Himalayan ranges: Himadri, Himachal and Shiwalik.",
+     "say": "Which landform lies in the far north? Which is the great flat sheet beneath it? What is the high land in the south called?",
+     "kid": "Trace India. Shade the Himalaya, the plains and the plateau.",
+     "adult": false,
+     "parent": "The three ranges run side by side. The Himadri is highest and north, the Himachal is in the middle and the Shiwalik is the lowest hills on the south edge."
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "Draw the Western Ghats along the west coast and the Eastern Ghats along the east. Mark the Thar Desert in the west of Rajasthan. Mark the Aravalli hills between the desert and the plains. Mark the Palakkad Gap near Kerala.",
+     "say": "Which range is close to the sea, and steep? Which one is lower and broken? Where is the desert in relation to the Aravalli?",
+     "kid": "Draw the two Ghats. Mark the Thar, the Aravalli and a gap.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which Ghats lie close to the Arabian Sea?",
+       "good": [
+        "The Western Ghats.",
+        "They are steep on the sea side and have a few gaps for roads and trains."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s3",
+     "mins": 9,
+     "do": "Trace the Indus, the Ganga and the Brahmaputra in blue. Trace the Godavari, the Krishna and the Kaveri in green. Draw arrows for the way each flows. Mark where each begins. Say which have snow behind them.",
+     "say": "Where does each river begin, and where does it end? Which three have snow and ice at the top? Why do the green ones begin so near the west coast and still flow east?",
+     "kid": "Trace six rivers. Draw arrows. Say which have snow behind them.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do the Godavari, Krishna and Kaveri flow east?",
+       "good": [
+        "The plateau tilts, high in the west and low in the east.",
+        "Their water goes the way the land slopes down."
+       ]
+      }
+     ],
+     "parent": "The three blue rivers are fed by snow and ice as well as rain, so they flow all year. The green rivers depend on rain, and shrink in the dry season. The Narmada and the Tapi are exceptions and flow west.",
+     "think": "Which rivers would still have water in May, before the monsoon? Why?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "safety": "Do all of this indoors or from a window, from maps and books. Do not go to the edge of a river, a tank or a dry river bed to look, and never dig near a road or wall.",
+   "id": "p1",
+   "title": "The landform passport: six days, five landforms",
+   "days": 6,
+   "mins": 65,
+   "context": "In this project you meet one landform of India each day for five days, and compare them on the sixth. For each you draw its shape and write what it lets grow and what it keeps from growing.",
+   "materials": [
+    {
+     "item": "a notebook to be the landform passport, with a page for each landform",
+     "qty": 1
+    },
+    {
+     "item": "an atlas or a phone map, coloured pencils and a ruler",
+     "qty": 1,
+     "buy": "b-atlas"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "The Himalaya: draw its three ranges, name a pass and a river it feeds."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "The northern plains: draw the three river systems and say why the soil is fertile."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "The peninsular plateau: draw the Central Highlands and the Deccan, and note black soil."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "The Ghats and the plateau rivers: draw both Ghats and the rivers that flow east and west."
+    },
+    {
+     "day": 5,
+     "mins": 10,
+     "what": "The Thar Desert: draw its position, a thorny plant and the Luni river."
+    },
+    {
+     "day": 6,
+     "mins": 15,
+     "what": "Compare all five pages and write what each lets grow and keeps from growing."
+    }
+   ],
+   "record": "A passport page for each landform with a drawing, three facts, one crop or plant that grows there, and one question. On day 6, a table of what each landform lets grow and keeps from growing.",
+   "setup": [
+    {
+     "art": "A notebook page headed with a landform name and a simple drawing of its shape.",
+     "caption": "1. Give each landform a page in the notebook, with its name and a drawing of its shape."
+    },
+    {
+     "art": "A page with three facts and a plant or crop drawn beside them.",
+     "caption": "2. Write three facts and draw one plant or crop that grows there."
+    },
+    {
+     "art": "A table with five rows for five landforms and two columns, lets grow and keeps from growing.",
+     "caption": "3. On the last day, make a table that compares the five landforms."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 10,
+     "do": "Day 1, the Himalaya. Draw its three ranges in a row, the Shiwalik in the south, the Himachal in the middle and the Himadri in the north. Name one pass, one hill station and one river that begins there. Write one question.",
+     "say": "The Himalaya runs from Kashmir to Arunachal Pradesh. What do you think it lets grow, and what does it keep from growing?",
+     "kid": "Draw the three ranges. Name a pass, a hill station and a river.",
+     "adult": false,
+     "parent": "Passes include Zoji La, Nathu La and Khardung La. Hill stations include Shimla and Darjeeling. The snow-fed rivers include the Ganga, the Indus and the Brahmaputra."
+    },
+    {
+     "id": "p1s2",
+     "mins": 10,
+     "do": "Day 2, the northern plains. Draw the three river systems that built them: the Indus, the Ganga and the Brahmaputra. Write why the soil is fertile and what crops grow. Name an ancient city that grew on the plains, such as Harappa.",
+     "say": "Why did early cities grow here? What does flat land and deep soil give a farmer?",
+     "kid": "Draw the three rivers. Write why the soil is fertile.",
+     "adult": false,
+     "parent": "The soil is alluvium, left by rivers. Crops include wheat, rice, sugarcane, mustard and jute."
+    },
+    {
+     "id": "p1s3",
+     "mins": 10,
+     "do": "Day 3, the plateau. Mark the Central Highlands north of the Narmada, and the Deccan Plateau south of it. Write how the Deccan was made, and what black soil is. Name one crop that likes black soil.",
+     "say": "The Deccan was made by lava. What does black soil hold for months after the rain?",
+     "kid": "Mark the Central Highlands and the Deccan. Write what black soil is.",
+     "adult": false,
+     "parent": "The Deccan Plateau was formed by huge floods of lava, and its black soil, regur, comes from the broken basalt. It holds water and suits cotton."
+    },
+    {
+     "id": "p1s4",
+     "mins": 10,
+     "do": "Day 4, the Ghats. Draw the Western Ghats and the Eastern Ghats on each side of the plateau. Draw the Godavari, Krishna and Kaveri flowing east and the Narmada and Tapi flowing west. Write what the Ghats do to the rain.",
+     "say": "Which Ghats are higher? Which rivers flow east? Why does the land behind the Western Ghats get less rain?",
+     "kid": "Draw both Ghats. Draw the rivers that flow east and west.",
+     "adult": false,
+     "parent": "The Western Ghats lift the monsoon wind and drop heavy rain on the coast, leaving a rain shadow behind. The plateau tilts east, so the big rivers flow to the Bay of Bengal."
+    },
+    {
+     "id": "p1s5",
+     "mins": 10,
+     "do": "Day 5, the Thar. Mark the Thar Desert west of the Aravalli. Draw a thorny bush and the Luni river. Write why the Luni vanishes in the sand, and name two ways that desert plants save water.",
+     "say": "What do thorns and small leaves do for a plant in the desert? Why does the Luni vanish?",
+     "kid": "Mark the Thar. Draw a thorny bush and the Luni. Say why it vanishes.",
+     "adult": false,
+     "parent": "Sand is full of tiny gaps, and the air is hot, so the water sinks and evaporates. Desert plants have deep roots, small leaves and thorns. Use the Vanishing River Test to remember."
+    },
+    {
+     "id": "p1s6",
+     "mins": 15,
+     "do": "Day 6. Lay out the five pages. Make a table with five rows. For each landform, write one thing it lets grow and one thing it keeps from growing. Then ask which landform would be best for a farmer, and for a builder, and why.",
+     "say": "Which landform lets the most grow? Which keeps the most from growing? Is the answer different for a farmer and a builder?",
+     "kid": "Make the table. Write what each landform lets grow and keeps from growing.",
+     "adult": false,
+     "parent": "Answers vary, and there is no single right table. The aim is to link each landform to its rock, water and climate. People change land with canals, terraces and roads.",
+     "think": "If the ground decides what grows, do people decide anything? What do people change?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "safety": "Do this on a tray or newspaper. Soil, sand and clay go back to a pot, and never down the sink. A grown-up cuts the foil and card.",
+   "id": "ch1",
+   "title": "A river that does not vanish: carry water across the sand",
+   "mins": 40,
+   "days": 1,
+   "context": "This is a design problem. A canal that crosses sandy land loses much of its water, as the Luni does. Your job is to make the groove carry 100 millilitres of water the whole 40 centimetres across dry sand.",
+   "problem": "Make 100 millilitres of water, poured over 10 seconds at the top of a 40 centimetre groove in dry sand, run all the way to the end. There is more than one good way.",
+   "constraints": [
+    "Use only things you can find at home. No electricity.",
+    "Pour 100 millilitres over 10 seconds from 2 centimetres up, the same way each time.",
+    "Keep the same slope of about 3 centimetres rise over the 45 centimetre trough.",
+    "Measure how far the water gets, and do each design 3 times."
+   ],
+   "materials": [
+    "the trough with 4 centimetres of dry sand from the Vanishing River Test, with a spare bowl of dry sand",
+    "a plastic bag, a sheet of kitchen foil and a strip of thin card",
+    "some clay or wet red soil, and a spoon",
+    "a measuring cup, a ruler and a tray or newspaper"
+   ],
+   "setup": [
+    {
+     "art": "The plain sand groove with water vanishing after a short distance.",
+     "caption": "1. Pour 100 millilitres on the plain sand groove. Measure how far the water runs. This is your comparison."
+    },
+    {
+     "art": "A groove lined with a plastic strip pressed into the sand.",
+     "caption": "2. Line the groove with a strip of plastic or foil. Pour again and measure."
+    },
+    {
+     "art": "A groove with a packed clay lining and a card cover over part of it.",
+     "caption": "3. Try a clay lining, or a card cover. Pour again and measure."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Smooth dry sand in the trough, 4 centimetres deep. Draw a finger-wide groove 40 centimetres long. Prop the top end up by about 3 centimetres. Pour 100 millilitres over 10 seconds, and measure how far the water runs. Do this 3 times, with fresh sand each time.",
+     "say": "How far does the water get on plain dry sand? Why does it not reach the end?",
+     "kid": "Make a plain sand groove. Pour 100 millilitres. Measure how far it runs.",
+     "adult": false,
+     "parent": "On dry sand the water usually stops within 5 to 15 centimetres. This is the problem to solve. Real canals across sandy land lose water in the same way."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 14,
+     "do": "Try the usual fixes one at a time. Line the groove with a plastic strip. Line it with kitchen foil. Press a layer of clay about 1 centimetre thick into the groove. Pour 100 millilitres each time and measure how far the water runs. Do each 3 times.",
+     "say": "Which lining carries the water farthest? Why does a lining help?",
+     "kid": "Try a plastic, a foil and a clay lining. Measure each time.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Which lining worked best?",
+       "good": [
+        "The plastic or foil, which the water cannot sink through.",
+        "The clay, which has tiny gaps and holds the water on top."
+       ]
+      }
+     ],
+     "parent": "A grown-up cuts the foil, plastic and card with scissors. A lining stops the water from sinking, so it must stay in the groove. If the water spills out the sides, make the edges of the lining higher."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 13,
+     "do": "Now try a creative idea. Make a half-pipe from folded foil that rests in the groove. Or cover part of the groove with a card tunnel, so the water cannot dry in the air. Or make a design of your own. Pour 100 millilitres and measure.",
+     "say": "What if the water was in a covered channel? What would it stop, besides sinking?",
+     "kid": "Try a foil half-pipe, or a covered tunnel. Pour and measure.",
+     "adult": false,
+     "parent": "The cover stops evaporation, and a hot sun dries water in the open. This is a model with a small pour. Real canals are lined and sometimes covered, and they are built with much more care."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Pick your best design. Write why it worked, and what it cost in time, money or materials. Then invent one more idea.",
+     "say": "Which design would you build in a real desert? What would it cost?",
+     "kid": "Choose your best design. Say why it worked.",
+     "adult": false,
+     "think": "If a river is lined so it cannot sink into the ground, what else does that change for the land beside it?"
+    }
+   ],
+   "general": [
+    "Line the groove with plastic, so the water cannot sink into the sand.",
+    "Line the groove with foil, which also stays in place and is smooth.",
+    "Press a layer of clay into the groove, so the water meets tiny gaps and not big ones."
+   ],
+   "creative": [
+    "Make a half-pipe from folded foil that rests in the groove, so the water has its own channel.",
+    "Cover part of the groove with a card tunnel, so the air cannot dry the water.",
+    "Make the groove steeper in the first part, so the water goes faster than it can sink.",
+    "Pour the water through a narrow tube from the start, so none touches the sand until the end."
+   ],
+   "your_turn": "Invent your own way of carrying the water across the sand, and test it with the same 100 millilitres. Say what you changed, what you measured and what could still go wrong."
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Mountains, plains and plateau (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks the Himalaya, the northern plains, the plateau and the Deccan, and how rivers and rock make them.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "India's mainland runs from about 8 to 37 degrees north. One degree is about 111 kilometres. About how long is that?",
+     "opts": [
+      "About 320 kilometres",
+      "About 32,000 kilometres",
+      "About 3,200 kilometres",
+      "About 900 kilometres"
+     ],
+     "a": 2,
+     "why": "The span is 29 degrees. 29 times 111 is 3,219, which is about 3,200 kilometres.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "India lies in the northern and ____ hemispheres.",
+     "a": [
+      "eastern",
+      "east"
+     ],
+     "why": "It is north of the Equator and east of the Greenwich line.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each range of the Himalaya with what it is like.",
+     "pairs": [
+      [
+       "Himadri",
+       "the highest, with snow all year"
+      ],
+      [
+       "Himachal",
+       "middle hills where hill stations lie"
+      ],
+      [
+       "Shiwalik",
+       "the lowest hills of sand and gravel"
+      ]
+     ],
+     "a": "as given",
+     "why": "The three ranges run side by side, like three steps.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A snow-fed river flows only in the rainy season.",
+     "a": false,
+     "why": "False. A snow-fed river gets melting snow and ice as well as rain, so it flows all year.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each river as snow-fed or rain-fed.",
+     "cats": [
+      "Snow-fed",
+      "Rain-fed"
+     ],
+     "items": [
+      [
+       "Ganga",
+       "Snow-fed"
+      ],
+      [
+       "Godavari",
+       "Rain-fed"
+      ],
+      [
+       "Brahmaputra",
+       "Snow-fed"
+      ],
+      [
+       "Kaveri",
+       "Rain-fed"
+      ],
+      [
+       "Indus",
+       "Snow-fed"
+      ],
+      [
+       "Krishna",
+       "Rain-fed"
+      ]
+     ],
+     "a": "as given",
+     "why": "The northern rivers begin in snow and ice. The plateau rivers depend on the monsoon.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Muddy river water stands in a bucket for an hour. What do you see?",
+     "opts": [
+      "Silt settles at the bottom, like soil on a plain",
+      "The water turns to stone",
+      "The mud floats to the top",
+      "Nothing changes at all"
+     ],
+     "a": 0,
+     "why": "Slow water cannot carry its load. The silt sinks, as the soil of a river settles when it reaches flat land.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put these steps of building the northern plains in order.",
+     "a": [
+      "Rivers carry soil down from the mountains",
+      "The rivers slow down on flat land",
+      "The rivers drop their load of soil",
+      "Every flood adds a new thin layer"
+     ],
+     "why": "Soil is carried first and dropped when the river slows. Floods repeat the process, so the plain grows slowly.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Which rock makes up much of the Deccan Plateau?",
+     "opts": [
+      "Sandstone from desert dunes",
+      "Ice from glaciers",
+      "Silt from the Ganga",
+      "Basalt, from old lava"
+     ],
+     "a": 3,
+     "why": "Floods of lava cooled into layers of basalt about 66 million years ago.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A hillside shows 6 lava flows, each about 15 metres thick. How thick is the stack, in metres?",
+     "a": "90",
+     "why": "6 times 15 is 90 metres.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw a side view from the plains up into the Himalaya. Label the Shiwalik, the Himachal and the Himadri.",
+     "a": "A flat plain on the left rising to low hills (Shiwalik), then higher hills (Himachal), then snow peaks (Himadri) on the right, labelled in order.",
+     "why": "The three ranges form steps that rise from south to north.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Explain why early cities, such as Harappa, grew on the plains.",
+     "lines": 3,
+     "a": "A good answer says that the plains have flat land, deep fertile soil and river water, so farming was rich and trade was easy.",
+     "why": "Rivers gave water, soil and roads for boats.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Which river flows west to the Arabian Sea in a long straight valley?",
+     "opts": [
+      "The Godavari",
+      "The Narmada",
+      "The Krishna",
+      "The Kaveri"
+     ],
+     "a": 1,
+     "why": "Most plateau rivers flow east, but the Narmada flows west between two long ranges.",
+     "outcome": 4
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Malwa plateau, Bundelkhand upland, Aravalli hills, Sundarbans.",
+     "a": "The Sundarbans. The first three are uplands of the Central Highlands. The Sundarbans is a delta of mangrove forest.",
+     "why": "The odd one is a river delta by the sea. The others are higher land on the plateau.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Everest lies on the border of Nepal and Tibet. Who owns a mountain?",
+     "views": [
+      {
+       "who": "A border official (an imagined view)",
+       "says": "A mountain belongs to the country whose land it stands on, as shown on the map."
+      },
+      {
+       "who": "A mountaineer (an imagined view)",
+       "says": "A mountain belongs to everyone who climbs and cares for it, and to the people who live beside it."
+      }
+     ],
+     "ask": "What would change if you thought of the mountain as a neighbour?",
+     "a": "Answers vary. No view is marked right. A strong answer says each view is about a different question, such as law, use or care.",
+     "why": "Both views are real, and they answer different questions. A line on a map is agreed by people.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Pick one landform. Say one thing it lets grow and one thing it keeps from growing.",
+     "lines": 3,
+     "a": "For example, the plains let wheat and rice grow, and keep tall rainforest from growing. Any landform with a reason from its soil, water or climate is a good answer.",
+     "why": "Each landform is linked to its rock, its water and its climate.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Ghats, rivers, desert and climate (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks why the rivers flow where they do, why the Luni vanishes and how land shapes rain and plants.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which gap in the Western Ghats lets wind and travellers pass between Kerala and Tamil Nadu?",
+     "opts": [
+      "The Zoji La",
+      "The Rohtang",
+      "The Nathu La",
+      "The Palakkad Gap"
+     ],
+     "a": 3,
+     "why": "The Western Ghats form an almost unbroken wall, but the Palakkad Gap is a wide break in it.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each river with where it goes.",
+     "pairs": [
+      [
+       "Godavari",
+       "east to the Bay of Bengal"
+      ],
+      [
+       "Narmada",
+       "west to the Arabian Sea"
+      ],
+      [
+       "Kaveri",
+       "east, building a delta that is the rice bowl of Tamil Nadu"
+      ],
+      [
+       "Tapi",
+       "west to the Arabian Sea"
+      ]
+     ],
+     "a": "as given",
+     "why": "Most plateau rivers follow the tilt of the land to the east. The Narmada and Tapi run west in two long valleys.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "The Western Ghats are lower and more broken than the Eastern Ghats.",
+     "a": false,
+     "why": "False. The Western Ghats are higher and run almost without a break. The Eastern Ghats are lower and cut by big rivers.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "The plateau's rivers cross the whole peninsula because the land tilts from west to ____.",
+     "a": [
+      "east"
+     ],
+     "why": "The land is high near the west coast and low in the east.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Pune gets less rain than Mumbai, which is near the sea. Why?",
+     "opts": [
+      "Pune has no clouds",
+      "Pune lies behind the Ghats, in the rain shadow",
+      "The sea is far from Mumbai",
+      "Mumbai is higher than Pune"
+     ],
+     "a": 1,
+     "why": "The Western Ghats lift the wind and drop its rain on the coast, and the air that crosses the top is dry.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "Air cools by about 6 degrees for each 1,000 metres of height. A coastal city is 32 degrees. About how warm is a town 2,200 metres up on the same day?",
+     "a": "19",
+     "why": "2,200 metres is 2.2 thousands. 6 times 2.2 is 13.2 degrees cooler. 32 minus 13.2 is 18.8, which is about 19 degrees.",
+     "outcome": 5
+    },
+    {
+     "t": "sort",
+     "p": "Sort each place by its natural vegetation.",
+     "cats": [
+      "Rainforest",
+      "Thorny scrub",
+      "Mangrove"
+     ],
+     "items": [
+      [
+       "Wet hills of the Western Ghats in Kerala",
+       "Rainforest"
+      ],
+      [
+       "The Thar Desert",
+       "Thorny scrub"
+      ],
+      [
+       "Pichavaram in Tamil Nadu",
+       "Mangrove"
+      ],
+      [
+       "The Andaman Islands",
+       "Rainforest"
+      ],
+      [
+       "Bhitarkanika in Odisha",
+       "Mangrove"
+      ],
+      [
+       "The dry Deccan",
+       "Thorny scrub"
+      ]
+     ],
+     "a": "as given",
+     "why": "Rain, heat, height and salty mud decide which plants grow.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "In the Vanishing River Test, the same water ran far on soil and not on dry sand. What was changed?",
+     "opts": [
+      "Only the ground",
+      "The amount of water",
+      "The slope of the trough",
+      "The height of pouring"
+     ],
+     "a": 0,
+     "why": "A fair test changes one thing. Here the water, the slope and the pouring were kept the same.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "After the sand was soaked, the water ran farther. Why?",
+     "opts": [
+      "The sand got heavier and sank",
+      "Wet sand makes the water cold",
+      "The gaps were already full, so the water stayed on top",
+      "The sand was now clay"
+     ],
+     "a": 2,
+     "why": "Water sinks into empty gaps. When they are full, new water runs along the surface.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Explain why the Luni can be a river in July and a dry bed in March, and keep one name.",
+     "lines": 3,
+     "a": "A good answer says that the Luni flows when rain falls on the Aravalli and floods across the plain. In dry months the water sinks into the sand and evaporates, so only the bed remains. A river is a meeting of water, slope and ground.",
+     "why": "The same name covers a river that comes and goes.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw two side views of a river meeting sand: one where the sand is dry, and one where it is soaked. Show where the water goes.",
+     "a": "Two sketches. In the first, a river arrow goes into the sand and vanishes, with small arrows going down. In the second, the sand is shaded full and the river arrow runs on across it.",
+     "why": "The ground decides whether a river runs on or vanishes.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "India has one clock for the whole country. Should it have two time zones?",
+     "views": [
+      {
+       "who": "A person in the north-east (an imagined view)",
+       "says": "The Sun rises two hours earlier in the east, so a separate clock would fit the daylight."
+      },
+      {
+       "who": "A railway planner (an imagined view)",
+       "says": "One clock is simple for trains, planes and offices, and the lost daylight is a small price."
+      }
+     ],
+     "ask": "Which facts would you want before deciding?",
+     "a": "Answers vary. No view is marked right. A strong answer asks about daylight hours lost, costs of two clocks and who is affected.",
+     "why": "People disagree because each view protects something different.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Two places are 30 degrees of longitude apart. How far apart is the Sun's position in time?",
+     "opts": [
+      "30 hours",
+      "2 hours",
+      "30 minutes",
+      "4 hours"
+     ],
+     "a": 1,
+     "why": "The Sun covers 15 degrees of longitude each hour, so 30 degrees takes 2 hours.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Black soil swells when wet and cracks deeply when dry.",
+     "a": true,
+     "why": "True. Its clay swells with water and shrinks as it dries, which is why houses on it can crack.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these steps of the Deccan's story in order.",
+     "a": [
+      "Cracks open in the ground of western India",
+      "Runny lava pours out again and again",
+      "Each flow cools into a sheet of basalt, layer on layer",
+      "Rain and heat break the basalt into black soil"
+     ],
+     "why": "The eruptions came first. The rock then wore down into soil over a very long time.",
+     "outcome": 3
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Rivers, resources and who decides (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet asks you to test claims, to work with sums, and to think about land and the choices people make about it.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Water was poured on three grounds. It ran 6 centimetres on one and 38 on another. Which was kept the same?",
+     "opts": [
+      "The amount of water",
+      "The kind of ground",
+      "Where the water vanished",
+      "The distance the water ran"
+     ],
+     "a": 0,
+     "why": "In a fair test only one thing changes, here the ground. The amount of water stays the same.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "The Sun moves 4 minutes for each degree of longitude. India spans about 29 degrees. How many minutes is that?",
+     "a": "116",
+     "why": "29 times 4 is 116 minutes, nearly 2 hours.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A plain is built by one huge flood.",
+     "a": false,
+     "why": "False. A plain is built slowly, as every flood adds a thin layer over millions of years.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "One lava layer is dated at 66 million years. Another layer lies on top of it. What do we know?",
+     "opts": [
+      "The top layer is older",
+      "Both are the same age",
+      "The top layer is younger",
+      "Nothing can be known"
+     ],
+     "a": 2,
+     "why": "Layers are laid down one on another, so the one on top came later.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A mine would bring jobs but harm a forest. Name two people who would care and what each would ask.",
+     "lines": 3,
+     "a": "A good answer names two groups, such as a villager who farms nearby, a worker who needs a job, or a forest community. Each asks for something different, such as jobs, water, or protection of a home.",
+     "why": "Real choices about land weigh many needs.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each region with a resource it holds.",
+     "pairs": [
+      [
+       "Chota Nagpur plateau",
+       "coal, iron ore and mica"
+      ],
+      [
+       "Deccan black soil",
+       "cotton land"
+      ],
+      [
+       "Himalaya",
+       "timber, herbs and apples"
+      ],
+      [
+       "Thar",
+       "pearl millet land"
+      ]
+     ],
+     "a": "as given",
+     "why": "Rock, soil and climate decide what a place offers.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "Most of a place's natural resources depend on the ____ under it.",
+     "a": [
+      "rock",
+      "rocks"
+     ],
+     "why": "Rock decides the soil, the minerals and how water moves.",
+     "outcome": 5
+    },
+    {
+     "t": "sort",
+     "p": "Sort each statement as known or still debated.",
+     "cats": [
+      "Known",
+      "Still debated"
+     ],
+     "items": [
+      [
+       "Rivers build plains from mountain soil",
+       "Known"
+      ],
+      [
+       "The Ghaggar-Hakra was the Saraswati of the Vedas",
+       "Still debated"
+      ],
+      [
+       "Sand lets water through in minutes",
+       "Known"
+      ],
+      [
+       "How best to protect the Western Ghats",
+       "Still debated"
+      ],
+      [
+       "India should have two time zones",
+       "Still debated"
+      ]
+     ],
+     "a": "as given",
+     "why": "The first kinds come from measurement. The others are argued by people with different aims.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Gurpreet and Meenakshi say that the ground decides what grows. Is that fully true?",
+     "opts": [
+      "Yes. Nothing else matters",
+      "Partly. Water, heat and people's choices also decide",
+      "No. The ground decides nothing",
+      "It is only true in deserts"
+     ],
+     "a": 1,
+     "why": "Ground matters a great deal, but canals, wells, seeds and markets also change what grows.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a map of India with arrows for three snow-fed rivers and three plateau rivers. Show the way each flows.",
+     "a": "An outline of India with arrows for the Indus, the Ganga and the Brahmaputra coming from the Himalaya, and arrows for the Godavari, the Krishna and the Kaveri flowing east.",
+     "why": "The arrows follow the slope of the land.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "How should the Western Ghats be protected?",
+     "views": [
+      {
+       "who": "The Gadgil panel of 2011 CE",
+       "says": "The whole range is fragile and should be treated with care, with village councils having a big say."
+      },
+      {
+       "who": "The Kasturirangan committee of 2013 CE",
+       "says": "A smaller area needs strict care that can be enforced, and the rest can grow under rules."
+      },
+      {
+       "who": "Farmers and state governments (an imagined view)",
+       "says": "Livelihoods and growth need protecting, and the limits are too wide."
+      }
+     ],
+     "ask": "What facts would help you choose?",
+     "a": "Answers vary. No view is marked right. A strong answer asks about the damage, who lives there, who gains and loses, and how rules can be enforced.",
+     "why": "This is a live disagreement about sharing a mountain between people, rivers and other living beings.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "In a test the water ran 5 centimetres on dry sand and 38 on packed soil. How many times farther on soil?",
+     "opts": [
+      "About 3 times",
+      "About 33 times",
+      "About 190 times",
+      "About 8 times"
+     ],
+     "a": 3,
+     "why": "38 divided by 5 is 7.6, which is about 8.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Why do northern rivers have water in May, when the plateau rivers are low?",
+     "lines": 3,
+     "a": "A good answer says that the northern rivers are fed by melting snow and ice, which is greatest in summer, while the plateau rivers depend on the monsoon and shrink in the dry season.",
+     "why": "Where the water comes from decides when a river runs.",
+     "outcome": 1
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Zoji La, Nathu La, Khardung La, Palakkad Gap.",
+     "a": "The Palakkad Gap. The first three are passes in the Himalaya. The Palakkad Gap is in the Western Ghats.",
+     "why": "The others are Himalayan passes. The Palakkad Gap is a gap in a different mountain range.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Ooty is cooler than Chennai because it is higher up.",
+     "a": true,
+     "why": "True. Air cools by about 6 degrees for each 1,000 metres, so a town 2,200 metres up is much cooler.",
+     "outcome": 5
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "India lies north of the Equator and east of the Greenwich line. In which hemispheres is it?",
+   "opts": [
+    "The southern and eastern",
+    "The northern and eastern",
+    "The northern and western",
+    "The southern and western"
+   ],
+   "a": 1,
+   "why": "Latitude north of the Equator puts India in the northern half, and longitude east of Greenwich puts it in the eastern half.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which line of latitude cuts across the middle of India?",
+   "opts": [
+    "The Equator",
+    "The Tropic of Capricorn",
+    "The Arctic Circle",
+    "The Tropic of Cancer"
+   ],
+   "a": 3,
+   "why": "The Tropic of Cancer is at about 23.5 degrees north. India stretches from about 8 to 37 degrees north, so the line runs through it.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "How is a Union Territory different from a state?",
+   "opts": [
+    "It is governed more directly by the central government",
+    "It has no people",
+    "It is always in the mountains",
+    "It has no rivers"
+   ],
+   "a": 0,
+   "why": "A state has its own elected government. A Union Territory is governed more directly by the centre, though some have their own assemblies.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Two cities are 15 degrees of longitude apart. How far apart is their sunrise?",
+   "opts": [
+    "About 15 minutes",
+    "About 15 hours",
+    "About 1 hour",
+    "About 4 hours"
+   ],
+   "a": 2,
+   "why": "The Sun moves 15 degrees of longitude each hour, so 15 degrees means about 1 hour.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which order lists the Himalayan ranges from south to north?",
+   "opts": [
+    "Himadri, Himachal, Shiwalik",
+    "Shiwalik, Himachal, Himadri",
+    "Himachal, Shiwalik, Himadri",
+    "Shiwalik, Himadri, Himachal"
+   ],
+   "a": 1,
+   "why": "The low Shiwalik hills lie at the south edge, the Himachal is in the middle, and the high Himadri is in the north.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why do the Indus, Ganga and Brahmaputra flow all year?",
+   "opts": [
+    "They have no sources",
+    "Rain falls every day in the mountains",
+    "The sea pushes water up them",
+    "Melting snow and ice add water in the dry season"
+   ],
+   "a": 3,
+   "why": "These rivers begin in snow and ice in or near the Himalaya, so they have water when rain-fed rivers are low.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why are mountain passes important?",
+   "opts": [
+    "They are low gaps where people can cross a range",
+    "They are the tops of the highest peaks",
+    "They are deep lakes",
+    "They are rivers of snow"
+   ],
+   "a": 0,
+   "why": "A mountain is hard to cross, but a pass gives a way through. Traders, travellers and roads use them.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why are the northern plains so fertile?",
+   "opts": [
+    "Volcanoes burst out there",
+    "The sea left salt on them",
+    "Rivers laid down fine soil carried from the mountains",
+    "No one ever ploughs them"
+   ],
+   "a": 2,
+   "why": "Alluvium is fine, deep and rich in plant food. Each flood adds a new thin layer.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A river slows down on flat land. What does it do with the soil it carries?",
+   "opts": [
+    "It drops it, and slowly builds up a plain",
+    "It carries it back up the mountain",
+    "It turns it into rock at once",
+    "It keeps it forever"
+   ],
+   "a": 0,
+   "why": "A slow river cannot carry as much, so the load settles. Over millions of years the dropped soil builds a plain.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "What is the Deccan's black soil made from?",
+   "opts": [
+    "Wind-blown desert sand",
+    "Soil carried by the Ganga",
+    "Burnt forest",
+    "Lava rock that has broken down"
+   ],
+   "a": 3,
+   "why": "The Deccan was made by floods of lava. Rain, heat and roots break the basalt into dark, clay-rich soil.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why does black soil suit cotton?",
+   "opts": [
+    "It never gets wet",
+    "It holds water for months after the rain",
+    "It is made of sand",
+    "It has no clay"
+   ],
+   "a": 1,
+   "why": "Black soil is clay-rich and holds water, so a crop can grow after the rain has stopped.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why do the Godavari, Krishna and Kaveri flow east?",
+   "opts": [
+    "The sea pushes them east",
+    "They begin in the Eastern Ghats",
+    "The plateau tilts down from west to east",
+    "The wind blows them east"
+   ],
+   "a": 2,
+   "why": "A river follows the slope. The plateau is high near the west coast and low in the east, so the water crosses the whole peninsula.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "The Luni flows after rain and then vanishes in the Thar. What is the best reason?",
+   "opts": [
+    "Sand is full of gaps, and the hot air dries the water",
+    "Rain never reaches the Thar",
+    "The river turns into a lake",
+    "It is blocked by a dam"
+   ],
+   "a": 0,
+   "why": "Water sinks through the gaps of sand and also evaporates in the heat, so the river runs out of water.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why is the land behind the Western Ghats drier than the coast?",
+   "opts": [
+    "The Ghats make rain at every point",
+    "The Ghats make the wind rise and drop its rain on the coast",
+    "Wind never blows east",
+    "The sea is salty"
+   ],
+   "a": 1,
+   "why": "Wind that is forced up the hills cools and drops its rain on the coast side. The air that crosses the top is dry.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which pairing of land and crop is right?",
+   "opts": [
+    "Pearl millet on the Himalaya and cotton in the Thar",
+    "Rice in the Thar and cotton on snow",
+    "Wheat on lava and pearl millet on the plains",
+    "Cotton on black soil and pearl millet in the Thar"
+   ],
+   "a": 3,
+   "why": "Each place offers a ground, water and climate. Cotton likes water-holding black soil, and pearl millet suits dry sandy land.",
+   "outcome": 5
+  }
+ ],
+ "applications": [
+  "Farmers choose crops by their ground. Cotton and sorghum are grown on the Deccan's black soil, wheat and rice on the northern plains, and pearl millet in the Thar. A farmer who knows the soil knows what to sow.",
+  "Roads and tunnels through the Himalaya follow passes and valleys. A tunnel beneath a pass keeps a road open in winter, when snow would close the pass for months.",
+  "A stone dam on the Kaveri has spread the river's water into the delta for about 2,000 years. Canals and dams still move water from rivers to fields across the plains and the delta.",
+  "Hydropower stations on snow-fed Himalayan rivers use water that flows all year. Rain-fed rivers of the plateau give less power in the dry season.",
+  "In the Thar, families catch rain in tanks called kunds and in stepwells, so that water that would sink or dry is saved for the dry months.",
+  "Wind farms stand where hills make a gap or a high place, such as gaps in the Western Ghats. The wind there is stronger and steadier."
+ ],
+ "spotted": [
+  {
+   "text": "On a journey, look out of the window and notice the colour of the soil: red, black or pale. Say where you saw each and ask a grown-up what grows in it.",
+   "art": "A train window with fields of red, black and pale soil passing by."
+  },
+  {
+   "text": "At a railway station, look at a signboard with the station's height above sea level. Compare a coastal station with a hill station.",
+   "art": "A station signboard showing the station name and its height in metres."
+  },
+  {
+   "text": "After rain, look at a puddle or a drain where muddy water stands. Notice the layer of silt that settles at the bottom, like the soil of a plain.",
+   "art": "A clear glass of muddy water with a layer of silt settled at the bottom."
+  },
+  {
+   "text": "In a news report on floods or drought, listen for the name of a river. Look it up on a map and say whether it is snow-fed or rain-fed.",
+   "art": "A news screen with a river map and a blue line marked."
+  },
+  {
+   "text": "On a phone, compare the sunrise time in two cities, one in the east and one in the west of India. Notice how many minutes apart they are.",
+   "art": "A phone showing two sunrise times for two Indian cities."
+  },
+  {
+   "text": "Look at an atlas page of India's states. Find a state and a Union Territory. Notice where a state's border follows a river or a hill.",
+   "art": "An atlas page of India with state borders and a finger on one border."
+  }
+ ],
+ "ask_kids": [
+  "If you poured water on the ground outside your home, where would it go? What would carry it and what would swallow it?",
+  "Which landform of India would you most like to see, and what do you think it lets grow and keeps from growing?",
+  "If a river can disappear and come back, what is it that stays?",
+  "Who should decide how to share a mountain, a river or a forest: the people who live there, the government, or someone else?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the geography teacher bring a ladder to class?",
+   "a": "To reach the high plateau."
+  },
+  {
+   "j": "Why does Everest never get tired?",
+   "a": "It is always at rest."
+  },
+  {
+   "j": "What is the one clock in the Thar that never needs a battery?",
+   "a": "A sand clock, because the sand keeps running."
+  },
+  {
+   "j": "Why are mountain passes so popular?",
+   "a": "Everyone wants to go through them."
+  },
+  {
+   "j": "Why is a delta like a maths lesson?",
+   "a": "It is triangular and it is all about change."
+  },
+  {
+   "j": "Why do the plains always win the quiz?",
+   "a": "They are very well grounded."
+  },
+  {
+   "j": "Why was the surveyor never lonely?",
+   "a": "She always had a good triangle of friends."
+  },
+  {
+   "j": "What do you call a river that flows only in July?",
+   "a": "A seasonal worker."
+  },
+  {
+   "j": "Why did the farmer choose cotton for the black soil?",
+   "a": "It was good ground for the job."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "One degree of latitude is about 111 kilometres. India's mainland runs from 8 degrees north to 37 degrees north. How many kilometres is that?",
+   "answer": "About 3,200 kilometres.",
+   "explain": "37 minus 8 is 29 degrees. 29 times 111 is 3,219, which is about 3,200 kilometres.",
+   "math_unit": "math.position.maps.L5",
+   "how": "a1",
+   "context": "This problem turns degrees of latitude into a distance.",
+   "why_maths": "Latitude is measured in degrees, so multiplying by the length of one degree gives a distance you can compare with a road."
+  },
+  {
+   "problem": "The Sun moves 15 degrees of longitude each hour. India stretches 29 degrees from east to west. How many minutes earlier does the Sun rise in the east than in the west?",
+   "answer": "116 minutes, nearly 2 hours.",
+   "explain": "15 degrees an hour means 60 divided by 15, which is 4 minutes for each degree. 29 times 4 is 116 minutes.",
+   "math_unit": "math.multiplication.scaling.L4",
+   "how": "a1",
+   "context": "This problem turns a width of longitude into a time.",
+   "why_maths": "The clock and the Sun are linked by a rate, 4 minutes for each degree, and multiplying by the rate gives the difference."
+  },
+  {
+   "problem": "Air cools by about 6 degrees for each 1,000 metres. A coastal city is 32 degrees. How warm is a town 2,200 metres up on the same day?",
+   "answer": "About 19 degrees.",
+   "explain": "2,200 metres is 2.2 thousands. 6 times 2.2 is 13.2. 32 minus 13.2 is 18.8, which is about 19 degrees.",
+   "math_unit": "math.fractions.decimals-and-percentages.L5",
+   "context": "This problem works out how height changes temperature.",
+   "why_maths": "A steady rate of change, 6 degrees for each 1,000 metres, shows why hill stations are cool."
+  },
+  {
+   "problem": "In a Vanishing River Test, the water ran 6 centimetres on dry sand and 38 centimetres on packed soil. The groove was 40 centimetres long. How many times farther did it run on soil, and what per cent of the groove did it cover?",
+   "answer": "About 6 times farther, and 95 per cent of the groove.",
+   "explain": "38 divided by 6 is about 6.3, so about 6 times. 38 divided by 40 is 0.95, which is 95 per cent.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "how": "e1",
+   "context": "This problem compares the results of two grounds.",
+   "why_maths": "A ratio and a per cent let you compare results from grounds and tests without needing the same units or lengths."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.planet-earth.L5",
+  "title": "The Ground Under My Feet",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Physical features of India: the Himalaya, the plains, the plateau and the desert",
+   "channel": "An Indian education channel or a school-board lesson",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the main landforms of India on a map with their rivers and soils.",
+   "check": "Open the video and check its title and description before using it. Choose one with clear maps."
+  },
+  {
+   "title": "How rivers build plains and deltas",
+   "channel": "A science channel for children",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a river drops its soil on flat land and builds up a plain and a delta.",
+   "check": "Open the video and check its title and description before using it."
+  },
+  {
+   "title": "The Thar Desert and the Luni river: why a river can vanish in sand",
+   "channel": "A documentary or Indian science channel",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the Thar's dunes, thorny plants and a seasonal river.",
+   "check": "Open the video and check its title and description before using it. Choose one made for general viewers."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-sand",
+   "item": "Clean dry sand, about 5 kilograms",
+   "kind": "material",
+   "why": "For the Vanishing River Test and the challenge. Fine builder's sand or play sand costs about ₹100 to ₹250.",
+   "url": "https://www.amazon.in/s?k=play+sand+5+kg",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Instead, use dry rava or rice, or sand from a toy shop. Dry any damp sand on a tray for a day."
+  },
+  {
+   "id": "b-trough",
+   "item": "A long narrow plastic box or trough, about 45 centimetres long",
+   "kind": "material",
+   "why": "To hold the sand and soil in the Vanishing River Test. Costs about ₹100 to ₹300.",
+   "url": "https://www.amazon.in/s?k=long+narrow+plastic+storage+box+45+cm",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Instead, line a long cardboard box with a plastic bag, or use a baking tray with a rim."
+  },
+  {
+   "id": "b-cup",
+   "item": "A measuring cup or dosing cup marked in millilitres",
+   "kind": "material",
+   "why": "To pour 100 millilitres each time. Costs about ₹50 to ₹150.",
+   "url": "https://www.amazon.in/s?k=measuring+cup+ml+small",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Instead, mark a tumbler at 100 millilitres once with tape after measuring with a syringe or a cup of known size."
+  },
+  {
+   "id": "b-atlas",
+   "item": "A children's atlas of India or a wall map of India's physical features",
+   "kind": "book",
+   "why": "For the map tracing and the passport project. A school atlas costs about ₹100 to ₹400.",
+   "url": "https://www.amazon.in/s?k=school+atlas+india+physical+map",
+   "used_in": [
+    "a1",
+    "a2",
+    "p1"
+   ],
+   "plan": "Instead, use a phone map in terrain view, or a map page from an old school book."
+  },
+  {
+   "id": "b-foil",
+   "item": "Kitchen foil, one small roll",
+   "kind": "material",
+   "why": "To line the groove in the challenge. About ₹50 to ₹120.",
+   "url": "https://www.amazon.in/s?k=aluminium+foil+roll+kitchen",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Instead, use a plastic bag, a polythene sheet or a strip of laminated card."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game cards (about 2 pages, ₹3 to ₹10 a page at any print shop)",
+   "kind": "print",
+   "why": "Game g1 needs 12 cards and a score sheet. The backs hold the answers, so print them two-sided or write them by hand.",
+   "url": "",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Instead, copy the clues by hand on 12 slips of paper and write the answer on the back of each."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "In which two hemispheres does India lie?",
+   "a": "The northern and the eastern."
+  },
+  {
+   "q": "Name the three ranges of the Himalaya, from south to north.",
+   "a": "Shiwalik, Himachal and Himadri."
+  },
+  {
+   "q": "What is alluvium?",
+   "a": "Fine soil, sand and silt that a river carries and drops."
+  },
+  {
+   "q": "What is black soil also called, and what rock does it come from?",
+   "a": "Regur. It comes from basalt, a rock made of old lava."
+  },
+  {
+   "q": "Which way do the Godavari, Krishna and Kaveri flow, and why?",
+   "a": "East, because the plateau tilts down towards the east."
+  },
+  {
+   "q": "Where is the Thar Desert?",
+   "a": "West of the Aravalli hills, in western Rajasthan and beyond."
+  },
+  {
+   "q": "What is a seasonal river?",
+   "a": "A river that flows only for part of the year, such as the Luni."
+  }
+ ],
+ "warm": {
+  "words": [
+   "PLAIN",
+   "DELTA",
+   "RANGE",
+   "DUNES",
+   "GHATS"
+  ],
+  "quiz": [
+   [
+    "Snow-fed rivers flow all year.",
+    true,
+    "Melting snow and ice add water in the dry season."
+   ],
+   [
+    "The Kaveri flows west to the Arabian Sea.",
+    false,
+    "It flows east to the Bay of Bengal."
+   ],
+   [
+    "Black soil comes from lava rock.",
+    true,
+    "Basalt breaks into dark, clay-rich soil."
+   ],
+   [
+    "Sand holds water on top, like soil.",
+    false,
+    "Sand lets water sink through its gaps."
+   ],
+   [
+    "The Tropic of Cancer cuts across India.",
+    true,
+    "It is at about 23.5 degrees north."
+   ],
+   [
+    "The Himalaya is one single ridge.",
+    false,
+    "It is three ranges side by side."
+   ],
+   [
+    "The Thar lies west of the Aravalli.",
+    true,
+    "The monsoon wind runs along the hills and passes it by."
+   ],
+   [
+    "Delhi is a state with no assembly.",
+    false,
+    "Delhi is a Union Territory with its own assembly."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Plain",
+     "Plateau",
+     "Delta",
+     "Lantern"
+    ],
+    "Lantern",
+    "The first three are landforms. A lantern is a lamp."
+   ],
+   [
+    [
+     "Himadri",
+     "Himachal",
+     "Shiwalik",
+     "Aravalli"
+    ],
+    "Aravalli",
+    "The first three are Himalayan ranges. The Aravalli is in Rajasthan."
+   ],
+   [
+    [
+     "Ganga",
+     "Indus",
+     "Brahmaputra",
+     "Luni"
+    ],
+    "Luni",
+    "The first three are snow-fed. The Luni is a seasonal river of the Thar."
+   ],
+   [
+    [
+     "Teak",
+     "Sal",
+     "Khejri",
+     "Mangrove"
+    ],
+    "Mangrove",
+    "The first three grow on dry land. A mangrove grows in salty mud."
+   ]
+  ]
+ },
+ "cards_mins": 25,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "a2"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "a2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }
