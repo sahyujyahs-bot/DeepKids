@@ -626,9 +626,9 @@ The red lamps burned low as the tide came in. The volunteers stood quietly for a
    **Answer:** Turtles in a tank swam in different directions when the field changed. *Why:* A finding is something measured or observed. What it feels like or what turtles know is a guess.
 
 ## Videos
-- **How bats see with sound** (A science channel for children, 5 min) id `to find`: To see echolocation at work and how a bat finds an insect with an echo. *Check:* Search by title. Not watched. A parent should preview it and choose another if it shows anything unsuitable.
-- **Sharks and the electric sense** (A nature film channel, 5 min) id `to find`: To see how sharks find prey through the weak electric fields of living bodies. *Check:* Search by title. Not watched. A parent should preview it.
-- **The kiki and bouba test** (A science education channel, 4 min) id `to find`: To see the same test you do in the experiment and how scientists explain the results. *Check:* Search by title. Not watched. A parent should preview it.
+- **How Sharks Find Food With Electricity!** (SciShow Kids, 5 min) id `my4_gpefD7w`: To see how a shark finds a hidden fish by sensing the faint electric signals of its muscles. *Check:* 
+- **How Do Turtles Use The Earth's Magnetic Field For Navigation?** (BBC Earth Science, 3 min) id `STp7MTKUcY8`: To see how sea turtles may use the Earth's magnetic field to find their way across the ocean. *Check:* 
+- **How Your Eyes Make Sense of the World** (Decoder | National Geographic, 4 min) id `hsh2kPdgazo`: To see how the eyes and brain turn incoming signals into a picture of the world. *Check:* 
 
 ## Quiz
 1. (mcq) Signals from the eye and the ear are both quick pulses. Why does one seem like light and one like sound?  

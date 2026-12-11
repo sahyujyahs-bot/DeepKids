@@ -585,9 +585,9 @@ Ishita wrote a note in her book on the bus home. The energy was in the place, sh
    **Answer:** For example, does gravity have a force carrier, or how do enzymes lower hills so well? A good answer says what to measure or to try.. *Why:* Science grows from open questions. A strong answer names a test.
 
 ## Videos
-- **Galileo's pendulum with a nail** (to be chosen, 4 min) id `to find`: To watch a pendulum climb to the same height whatever the nail's place. *Check:* Check that the video shows the thread catching on a nail or peg and the bob reaching nearly the same height.
-- **Potential energy and the energy landscape** (to be chosen, 6 min) id `to find`: To see how a graph of stored energy is read as hills and valleys. *Check:* Check that it uses hills and valleys, and says the zero of energy is a choice.
-- **How a lift counterweight works** (to be chosen, 5 min) id `to find`: To see a counterweight balancing a lift car so the motor lifts only the difference. *Check:* Check that the explanation matches the lesson's description of a counterweight.
+- **Potential and Kinetic Energy** (It's AumSum Time, 4 min) id `IqV5L66EP2E`: To see how energy stored by height turns into energy of movement as a thing falls. *Check:* 
+- **Elastic Energy Explained** (MooMooMath and Science, 2 min) id `nSRD34Hx3C0`: To see how a stretched spring stores energy that it can give back. *Check:* 
+- **How batteries work** (Adam Jacobson | TED-Ed, 4 min) id `9OVtk6G2TnQ`: To see how energy is stored in the joins of atoms inside a battery. *Check:* 
 
 ## Quiz
 1. (mcq) Which store has the right force behind it?  

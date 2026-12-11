@@ -1,0 +1,38 @@
+{
+ "unit": "sci.light.living-light.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Glowing Ocean Animals!",
+    "channel": "SciShow Kids",
+    "mins": 4,
+    "youtube": "fYsAK24le6U",
+    "why": "To see that some sea animals make their own light, with no lamp at all."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How glow-in-the-dark jellyfish inspired a scientific revolution",
+    "channel": "Fig. 1 by University of California",
+    "mins": 4,
+    "youtube": "Z4vJ8rQCNgg",
+    "why": "To see how the glowing jellyfish protein became a tool that scientists use in labs."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Four Creatures That Glow",
+    "channel": "SciShow",
+    "mins": 4,
+    "youtube": "SwYpWjKjrcI",
+    "why": "To see several animals that glow, and the different ways they make light."
+   }
+  }
+ ]
+}

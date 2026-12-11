@@ -653,9 +653,9 @@ A boat horn sounded out on the backwater. Nirmala wiped her hands on her cloth a
    **Answer:** Does this leaf water slow sprouting moong seeds?. *Why:* The test uses seeds and shows what happens to seeds. It cannot show what a leaf does to a person.
 
 ## Videos
-- **How antibiotic resistance works** (TED-Ed, 5 min) id `to find`: To see how bacteria become resistant by variety, survival and copying. *Check:* Search by title and channel. Not watched. A parent should preview it.
-- **How do scientists find new medicines?** (A science channel for children, 5 min) id `to find`: To see how many substances are tested and how few pass. *Check:* Search by title. Not watched. A parent should preview it.
-- **What is in snake venom?** (A natural history channel, 5 min) id `to find`: To see how a venom is a mixture of protein tools. *Check:* Search by title. Not watched. A parent should preview it, and skip any part that shows people being bitten.
+- **The accident that changed the world** (Allison Ramsey and Mary Staicu | TED-Ed, 5 min) id `CNbnLgetqHs`: To see how a mould that stopped germs growing became a medicine that saved millions. *Check:* 
+- **What causes antibiotic resistance?** (Kevin Wu | TED-Ed, 5 min) id `znnp-Ivj2ek`: To see how germs can survive a medicine, and why antibiotics must be used with care. *Check:* 
+- **Poison vs. venom: What's the difference?** (Rose Eveleth | TED-Ed, 4 min) id `KnJ4_xRfxpA`: To see the difference between a poison and a venom, and how living beings use each. *Check:* 
 
 ## Quiz
 1. (mcq) Most substances tested for a medicine drop out along the way. Why is this useful?  

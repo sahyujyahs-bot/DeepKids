@@ -2825,22 +2825,18 @@
  ],
  "videos": [
   {
-   "title": "A syringe and Boyle's rule, a clear short demonstration",
-   "channel": "to be chosen",
+   "title": "Boyle's Law of Ideal Gases",
+   "channel": "The Sci Guys",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a syringe squeezed to half its room and the push roughly double.",
-   "check": "Search for a short clear demonstration and confirm it shows the push doubling when the volume halves, before using it."
+   "youtube": "eR49g3ubTBg",
+   "why": "To see that squeezing a gas makes it push harder, in a clear experiment."
   },
   {
-   "title": "Why mountain air is hard to breathe",
-   "channel": "to be chosen",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To hear why the share of oxygen is the same on a mountain but its push is lower.",
-   "check": "Confirm that the video says 21 per cent oxygen at every height, and that it explains partial pressure."
+   "title": "Charles's Law of Ideal Gases",
+   "channel": "The Sci Guys",
+   "mins": 5,
+   "youtube": "NplVuTrr59U",
+   "why": "To see that a gas free to grow expands as it warms."
   },
   {
    "title": "Weather balloons and the push of the air",

@@ -2678,31 +2678,25 @@
  ],
  "videos": [
   {
-   "title": "Newton's third law with balloons",
-   "channel": "to be found",
+   "title": "STEMonstrations: Newton's Third Law of Motion",
+   "channel": "NASA Johnson",
+   "mins": 3,
+   "youtube": "dCF--YOjiOw",
+   "why": "To see a push and a push back shown with real objects, in a clear NASA demonstration."
+  },
+  {
+   "title": "Make a Balloon Rocket",
+   "channel": "SciShow Kids",
    "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a balloon on a track and the air going backward.",
-   "check": "Find a video that shows an open and a closed balloon."
+   "youtube": "KMX7zgaLC0w",
+   "why": "To see a balloon shoot forward as the air rushes out of its neck."
   },
   {
-   "title": "How rockets work in space",
-   "channel": "to be found",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see that a rocket pushes on its own gas and needs no air.",
-   "check": "Find a video that states a rocket works in a vacuum."
-  },
-  {
-   "title": "India's first rocket launch at Thumba",
-   "channel": "to be found",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the story of the first launch from the fishing village.",
-   "check": "Find an accurate video, and check that it credits the fishing families."
+   "title": "Newton's 3 Laws of Motion! Science For Kids",
+   "channel": "National Science Foundation News",
+   "mins": 3,
+   "youtube": "WSDcYUrGODE",
+   "why": "To see all three of Newton's laws in one short video, with the third law as a push and a push back."
   }
  ],
  "buy": [

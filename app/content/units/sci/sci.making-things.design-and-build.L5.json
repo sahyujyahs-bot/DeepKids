@@ -2469,22 +2469,18 @@
  ],
  "videos": [
   {
-   "title": "Living root bridges of Meghalaya",
-   "channel": "to find",
+   "title": "Think Like an Engineer: Let's Design a Solution!",
+   "channel": "SciShow Kids",
    "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how people guide the roots of a rubber fig across a stream over many years.",
-   "check": "Search for a short documentary on the living root bridges near Nongriat. A parent should preview it before use."
+   "youtube": "M6t26J-Bbkg",
+   "why": "To see the steps an engineer takes, from a need to a tested design."
   },
   {
-   "title": "How engineers use prototypes and tests",
-   "channel": "to find",
+   "title": "The Engineering Process: Crash Course Kids #12.2",
+   "channel": "Crash Course Kids",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a prototype tested, failing and being improved.",
-   "check": "Search for a short video on the engineering design process with a model tested to failure. A parent should preview it."
+   "youtube": "fxJWin195kU",
+   "why": "To see how a design is planned, tested and improved again."
   },
   {
    "title": "Why tubes are strong",

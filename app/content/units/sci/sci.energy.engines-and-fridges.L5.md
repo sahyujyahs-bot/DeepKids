@@ -592,8 +592,8 @@ They stayed at the rail until the ferry bumped the pier. Anagha counted her seed
    **Answer:** For example, do very small engines obey the same limits as big ones, or can a fridge be made far more efficient? A good answer says what to measure or to try.. *Why:* Science grows from open questions. A strong answer names a test.
 
 ## Videos
-- **How a steam engine works** (to be chosen, 5 min) id `to find`: To watch a piston pushed out by steam and brought back by the cold side. *Check:* Check that the video shows the piston, the boiler and the cold side, and does not claim an engine can use all of its heat.
-- **How a fridge works** (to be chosen, 6 min) id `to find`: To see how a fridge carries heat from its box into the kitchen. *Check:* Check that it names the compressor, the coils and the heat given to the room.
+- **How a Steam Engine works (Fully Animated)** (abong.com, 3 min) id `Imw8L5p7mOk`: To see how heat turns water into steam, and how the steam pushes a piston. *Check:* 
+- **How does a fridge work? | The Secret Genius of Modern Life** (BBC, 4 min) id `a8iQnfA6TOA`: To see how a fridge moves heat out of its cold box and into the room. *Check:* 
 - **The Carnot limit explained** (to be chosen, 6 min) id `to find`: To see why no engine can use all of its heat, with the best share worked out in kelvin. *Check:* Check that the formula is one minus the cold kelvin over the hot kelvin.
 
 ## Quiz

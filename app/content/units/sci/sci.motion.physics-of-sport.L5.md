@@ -590,9 +590,9 @@ Jaya laid the three paper balls side by side along the marks in the sand, from t
    **Answer:** False. *Why:* With plain thread, away from roads, power lines and roof edges, a kite is safe. The risk comes from thread that cuts, or from flying in the wrong place.
 
 ## Videos
-- **Projectile motion and the best angle** (to find, 6 min) id `to find`: To see a ball's path split into a forward move and an up-and-down move. *Check:* Search for a short physics-teaching video on projectile motion. A parent should preview it before use.
-- **How a cricket ball swings and spins** (to find, 6 min) id `to find`: To see swing, drift and turn explained with slow-motion footage. *Check:* Search for a short explainer on swing and spin bowling. A parent should preview it before use.
-- **Kho-kho and kabaddi: how players use grip and balance** (to find, 5 min) id `to find`: To see Indian sports where grip, turns and stance matter. *Check:* Search for a short clip of a kho-kho or kabaddi match. A parent should preview it before use.
+- **Projectile Motion & Parabolas [Science of NFL Football]** (National Science Foundation News, 4 min) id `HB4ws7RoA3M`: To see the curve a thrown ball follows, and how the path depends on the angle of the throw. *Check:* 
+- **The Science of Ball Swing Explained!** (Brain Station Advanced, 5 min) id `Ny8tfF64Fto`: To see why a cricket ball can curve in the air, from the seam and the air flow. *Check:* 
+- **Cherry-Picking | How the New Ball Swings** (BYJU'S, 3 min) id `ylu7kdmakTA`: To see why a new cricket ball swings in the air, from the seam and the shine. *Check:* 
 
 ## Quiz
 1. (mcq) A ball flies with no air slowing it. Which part of its motion stays steady?  

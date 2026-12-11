@@ -652,8 +652,8 @@ Gowri thought about this all the way up to the top. The same push that had made 
    **Answer:** For example: how few particles make a pressure? Or: do the gas rules hold inside a star? A good answer says what to measure or what to try.. *Why:* Science grows from questions that are still open. A strong answer names a test.
 
 ## Videos
-- **A syringe and Boyle's rule, a clear short demonstration** (to be chosen, 5 min) id `to find`: To see a syringe squeezed to half its room and the push roughly double. *Check:* Search for a short clear demonstration and confirm it shows the push doubling when the volume halves, before using it.
-- **Why mountain air is hard to breathe** (to be chosen, 6 min) id `to find`: To hear why the share of oxygen is the same on a mountain but its push is lower. *Check:* Confirm that the video says 21 per cent oxygen at every height, and that it explains partial pressure.
+- **Boyle's Law of Ideal Gases** (The Sci Guys, 5 min) id `eR49g3ubTBg`: To see that squeezing a gas makes it push harder, in a clear experiment. *Check:* 
+- **Charles's Law of Ideal Gases** (The Sci Guys, 5 min) id `NplVuTrr59U`: To see that a gas free to grow expands as it warms. *Check:* 
 - **Weather balloons and the push of the air** (to be chosen, 5 min) id `to find`: To watch a weather balloon expand as it rises and burst at height. *Check:* Pick a video from a weather service and check that its figures for height and size match the lesson.
 
 ## Quiz

@@ -584,9 +584,9 @@ Kaveri looked at the white water falling. 'I think I will find out which,' she s
    **Answer:** Easier, because there is no push-back. *Why:* With no current there is no push-back, so the crank turns more easily.
 
 ## Videos
-- **How a generator makes electricity** (to be found, 5 min) id `to find`: To see a magnet spin inside coils and the current appear. *Check:* No id chosen yet. Choose a video from a trusted science channel and preview it for accuracy.
-- **Faraday and the discovery of induction** (to be found, 6 min) id `to find`: To see the ring and the copper disc that started it. *Check:* No id chosen yet. A parent should preview it, and check that it credits Joseph Henry and Jane Marcet fairly.
-- **How power reaches your home: the grid** (to be found, 6 min) id `to find`: To see step-up and step-down transformers and the grid. *Check:* No id chosen yet. Choose one that shows India's grid if possible, and preview it.
+- **World's First Electric Generator** (Veritasium, 4 min) id `NqdOyxJZj0U`: To see how a moving magnet makes an electric push in a coil of wire. *Check:* 
+- **Levitating Barbecue! Electromagnetic Induction** (Veritasium, 4 min) id `txmKr69jGBk`: To see currents swirl in a moving metal and push back against a magnet. *Check:* 
+- **Power Stations & The National Grid** (FuseSchool, 4 min) id `A4E35Akk7kM`: To see how big generators in power stations make the electricity that reaches our homes. *Check:* 
 
 ## Quiz
 1. (mcq) A strong magnet is held still inside a coil. What push does the coil make?  

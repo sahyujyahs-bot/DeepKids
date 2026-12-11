@@ -1,0 +1,38 @@
+{
+ "unit": "sci.magnets.electricity-from-magnets.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "World's First Electric Generator",
+    "channel": "Veritasium",
+    "mins": 4,
+    "youtube": "NqdOyxJZj0U",
+    "why": "To see how a moving magnet makes an electric push in a coil of wire."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Levitating Barbecue! Electromagnetic Induction",
+    "channel": "Veritasium",
+    "mins": 4,
+    "youtube": "txmKr69jGBk",
+    "why": "To see currents swirl in a moving metal and push back against a magnet."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Power Stations & The National Grid",
+    "channel": "FuseSchool",
+    "mins": 4,
+    "youtube": "A4E35Akk7kM",
+    "why": "To see how big generators in power stations make the electricity that reaches our homes."
+   }
+  }
+ ]
+}

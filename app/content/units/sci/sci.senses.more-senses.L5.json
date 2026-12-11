@@ -2004,31 +2004,25 @@
  ],
  "videos": [
   {
-   "title": "How bats see with sound",
-   "channel": "A science channel for children",
+   "title": "How Sharks Find Food With Electricity!",
+   "channel": "SciShow Kids",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see echolocation at work and how a bat finds an insect with an echo.",
-   "check": "Search by title. Not watched. A parent should preview it and choose another if it shows anything unsuitable."
+   "youtube": "my4_gpefD7w",
+   "why": "To see how a shark finds a hidden fish by sensing the faint electric signals of its muscles."
   },
   {
-   "title": "Sharks and the electric sense",
-   "channel": "A nature film channel",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how sharks find prey through the weak electric fields of living bodies.",
-   "check": "Search by title. Not watched. A parent should preview it."
+   "title": "How Do Turtles Use The Earth's Magnetic Field For Navigation?",
+   "channel": "BBC Earth Science",
+   "mins": 3,
+   "youtube": "STp7MTKUcY8",
+   "why": "To see how sea turtles may use the Earth's magnetic field to find their way across the ocean."
   },
   {
-   "title": "The kiki and bouba test",
-   "channel": "A science education channel",
+   "title": "How Your Eyes Make Sense of the World",
+   "channel": "Decoder | National Geographic",
    "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the same test you do in the experiment and how scientists explain the results.",
-   "check": "Search by title. Not watched. A parent should preview it."
+   "youtube": "hsh2kPdgazo",
+   "why": "To see how the eyes and brain turn incoming signals into a picture of the world."
   }
  ],
  "links": [],

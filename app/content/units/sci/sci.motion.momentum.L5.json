@@ -2535,31 +2535,25 @@
  ],
  "videos": [
   {
-   "title": "Conservation of momentum",
-   "channel": "to find",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see collisions with carts and watch the momentum totals before and after.",
-   "check": "Search for a short physics-teaching video on conservation of momentum with carts. A parent should preview it before use."
+   "title": "Forces and Motion – Collisions",
+   "channel": "Next Generation Science",
+   "mins": 2,
+   "youtube": "EtvZ-e0eOXs",
+   "why": "To see two things collide and push on each other with the same force."
   },
   {
-   "title": "Newton's cradle and conservation",
-   "channel": "to find",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see one ball in and one ball out, which shows a perfect bounce keeping both ledgers.",
-   "check": "Search for a close-up video of Newton's cradle. A parent should preview it before use."
+   "title": "Collisions Demo: Two Carts",
+   "channel": "Physics Demos",
+   "mins": 3,
+   "youtube": "jRliH0jVilM",
+   "why": "To see two carts collide and how the total movement stays the same."
   },
   {
-   "title": "Emmy Noether and her theorem",
-   "channel": "to find",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To meet the mathematician who showed why conserved quantities exist.",
-   "check": "Search for a short biography of Emmy Noether for general viewers. A parent should preview it before use."
+   "title": "Elastic and Inelastic Collisions",
+   "channel": "Professor Dave Explains",
+   "mins": 5,
+   "youtube": "M2xnGcaaAi4",
+   "why": "To see how a bouncy collision keeps more movement energy than a sticky one."
   }
  ],
  "buy": [

@@ -1,0 +1,27 @@
+{
+ "unit": "sci.states.gas-laws.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Boyle's Law of Ideal Gases",
+    "channel": "The Sci Guys",
+    "mins": 5,
+    "youtube": "eR49g3ubTBg",
+    "why": "To see that squeezing a gas makes it push harder, in a clear experiment."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Charles's Law of Ideal Gases",
+    "channel": "The Sci Guys",
+    "mins": 5,
+    "youtube": "NplVuTrr59U",
+    "why": "To see that a gas free to grow expands as it warms."
+   }
+  }
+ ]
+}

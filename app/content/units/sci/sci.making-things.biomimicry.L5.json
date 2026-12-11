@@ -2462,31 +2462,25 @@
  ],
  "videos": [
   {
-   "title": "Cockroach-inspired robots",
-   "channel": "to find",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To watch a robot with springy legs run over rough ground.",
-   "check": "Search for a short clip of the RHex robot or a similar six-legged robot. A parent should preview it before use."
-  },
-  {
-   "title": "How spider silk is made",
-   "channel": "to find",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a spider spins silk from a liquid and why it is hard to copy.",
-   "check": "Search for a short explainer on spider silk. A parent should preview it before use."
-  },
-  {
-   "title": "Robot fish swimming",
-   "channel": "to find",
+   "title": "Insect-Inspired Robots on a Mission",
+   "channel": "Case Western Reserve University",
    "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To watch a soft robot fish swim by bending her tail.",
-   "check": "Search for a short clip of the SoFi soft robot fish. A parent should preview it before use."
+   "youtube": "lizfM1ZqiAI",
+   "why": "To see a six-legged robot copy how an insect walks over rough ground."
+  },
+  {
+   "title": "Is Spider Silk Stronger Than Steel?",
+   "channel": "MythBusters Jr. | Science Channel",
+   "mins": 6,
+   "youtube": "dMN_wQ6Zyy0",
+   "why": "To see how spider silk compares with steel, and why engineers want to copy it."
+  },
+  {
+   "title": "Biomimicry 101 - Examples Of How We Copied Nature",
+   "channel": "Tinyverse",
+   "mins": 7,
+   "youtube": "V2GvQXvjhLA",
+   "why": "To see several ways engineers have copied living things, from shapes to materials."
   }
  ],
  "buy": [

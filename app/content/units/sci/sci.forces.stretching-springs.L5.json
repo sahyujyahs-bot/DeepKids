@@ -2672,22 +2672,18 @@
  ],
  "videos": [
   {
-   "title": "Hooke's law explained with springs",
-   "channel": "to be found",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a spring stretch in equal steps under equal weights.",
-   "check": "Find a short, accurate video that shows a spring graph, and check that it shows a straight line through zero."
+   "title": "Hooke's Law and the Newton Spring Balance",
+   "channel": "learnwithmac",
+   "mins": 8,
+   "youtube": "zJs27xNdKOM",
+   "why": "To see how a spring balance works and how to mark one with known weights."
   },
   {
-   "title": "How a spring balance works",
-   "channel": "to be found",
+   "title": "GCSE Physics Revision: Required Practical 6: Stretching a Spring",
+   "channel": "Freesciencelessons",
    "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see inside a spring scale and how its pointer and marks work.",
-   "check": "Find a video that opens a spring scale and states that the scale measures weight, not mass."
+   "youtube": "jQAt3e6Bz7U",
+   "why": "To see a spring stretch by equal steps for equal weights, and why the graph is a straight line."
   },
   {
    "title": "Elastic limit and permanent stretch",

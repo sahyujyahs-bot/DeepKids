@@ -579,8 +579,8 @@ Arun looked across the stream at the roots that were not yet there. The bridge w
    **Answer:** False. *Why:* A copy that keeps only the look misses the idea. A design stands because of its base and its balance point.
 
 ## Videos
-- **Living root bridges of Meghalaya** (to find, 6 min) id `to find`: To see how people guide the roots of a rubber fig across a stream over many years. *Check:* Search for a short documentary on the living root bridges near Nongriat. A parent should preview it before use.
-- **How engineers use prototypes and tests** (to find, 5 min) id `to find`: To see a prototype tested, failing and being improved. *Check:* Search for a short video on the engineering design process with a model tested to failure. A parent should preview it.
+- **Think Like an Engineer: Let's Design a Solution!** (SciShow Kids, 6 min) id `M6t26J-Bbkg`: To see the steps an engineer takes, from a need to a tested design. *Check:* 
+- **The Engineering Process: Crash Course Kids #12.2** (Crash Course Kids, 5 min) id `fxJWin195kU`: To see how a design is planned, tested and improved again. *Check:* 
 - **Why tubes are strong** (to find, 5 min) id `to find`: To see why a hollow tube is stiff for its weight, with bamboo or bones as examples. *Check:* Search for a short video on why hollow tubes are strong. A parent should preview it.
 
 ## Quiz

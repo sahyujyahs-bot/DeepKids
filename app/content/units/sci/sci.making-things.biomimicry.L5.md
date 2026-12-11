@@ -577,9 +577,9 @@ The robot had reached the shed and stood quietly, as three of its legs rested on
    **Answer:** She made it for her own life, to catch food. *Why:* Living beings live for their own sake. People can learn from what they do, and they should not think the being made it for them.
 
 ## Videos
-- **Cockroach-inspired robots** (to find, 5 min) id `to find`: To watch a robot with springy legs run over rough ground. *Check:* Search for a short clip of the RHex robot or a similar six-legged robot. A parent should preview it before use.
-- **How spider silk is made** (to find, 6 min) id `to find`: To see how a spider spins silk from a liquid and why it is hard to copy. *Check:* Search for a short explainer on spider silk. A parent should preview it before use.
-- **Robot fish swimming** (to find, 4 min) id `to find`: To watch a soft robot fish swim by bending her tail. *Check:* Search for a short clip of the SoFi soft robot fish. A parent should preview it before use.
+- **Insect-Inspired Robots on a Mission** (Case Western Reserve University, 4 min) id `lizfM1ZqiAI`: To see a six-legged robot copy how an insect walks over rough ground. *Check:* 
+- **Is Spider Silk Stronger Than Steel?** (MythBusters Jr. | Science Channel, 6 min) id `dMN_wQ6Zyy0`: To see how spider silk compares with steel, and why engineers want to copy it. *Check:* 
+- **Biomimicry 101 - Examples Of How We Copied Nature** (Tinyverse, 7 min) id `V2GvQXvjhLA`: To see several ways engineers have copied living things, from shapes to materials. *Check:* 
 
 ## Quiz
 1. (mcq) A four-legged stool rocks on a bumpy floor, but a three-legged stool does not. Why?  

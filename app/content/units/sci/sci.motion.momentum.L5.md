@@ -605,9 +605,9 @@ That evening Sowmya watched Padma akka close the shop. The book was balanced, an
    **Answer:** Speed, because speed is not kept as a total in collisions. The other three each have a conservation law.. *Why:* A conserved quantity is one whose total stays the same in a closed account.
 
 ## Videos
-- **Conservation of momentum** (to find, 6 min) id `to find`: To see collisions with carts and watch the momentum totals before and after. *Check:* Search for a short physics-teaching video on conservation of momentum with carts. A parent should preview it before use.
-- **Newton's cradle and conservation** (to find, 4 min) id `to find`: To see one ball in and one ball out, which shows a perfect bounce keeping both ledgers. *Check:* Search for a close-up video of Newton's cradle. A parent should preview it before use.
-- **Emmy Noether and her theorem** (to find, 8 min) id `to find`: To meet the mathematician who showed why conserved quantities exist. *Check:* Search for a short biography of Emmy Noether for general viewers. A parent should preview it before use.
+- **Forces and Motion – Collisions** (Next Generation Science, 2 min) id `EtvZ-e0eOXs`: To see two things collide and push on each other with the same force. *Check:* 
+- **Collisions Demo: Two Carts** (Physics Demos, 3 min) id `jRliH0jVilM`: To see two carts collide and how the total movement stays the same. *Check:* 
+- **Elastic and Inelastic Collisions** (Professor Dave Explains, 5 min) id `M2xnGcaaAi4`: To see how a bouncy collision keeps more movement energy than a sticky one. *Check:* 
 
 ## Quiz
 1. (mcq) A 2 kg trolley at 4 metres per second sticks to a 2 kg trolley at rest. How fast is the pair?  

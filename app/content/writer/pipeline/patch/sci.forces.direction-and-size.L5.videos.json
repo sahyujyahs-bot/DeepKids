@@ -1,0 +1,38 @@
+{
+ "unit": "sci.forces.direction-and-size.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Adding Forces the Right Way | Force Diagram",
+    "channel": "Free Animated Education",
+    "mins": 5,
+    "youtube": "VBBbNopP3uo",
+    "why": "To see how two forces at an angle are added as arrows, tip to tail."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Calculating Net Force",
+    "channel": "Tracy Eschrich",
+    "mins": 5,
+    "youtube": "aeqh3bFvmXU",
+    "why": "To see how several forces pulling in different directions combine into one net force."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How Do You Draw a Force Diagram?",
+    "channel": "Free Animated Education",
+    "mins": 3,
+    "youtube": "Pps1EGf5VeE",
+    "why": "To see how to draw each force as an arrow before adding them."
+   }
+  }
+ ]
+}

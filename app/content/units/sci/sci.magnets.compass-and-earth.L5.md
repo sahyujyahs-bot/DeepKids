@@ -612,9 +612,9 @@ Ritu held the compass flat on her palm and waited until it settled. 'It says nor
    **Answer:** The pull of the gate falls quickly with distance. *Why:* The gate's pull gets weaker as you move away, so the sum is closer to the Earth's field alone.
 
 ## Videos
-- **Earth's magnetic field and how it protects us** (to be found, 5 min) id `to find`: To see the field reach into space and bend the solar wind. *Check:* No id chosen yet. Choose a video from a trusted science channel that shows the magnetosphere and the aurora, and preview it.
-- **How birds find their way by the field** (to be found, 5 min) id `to find`: To see the tests with robins in cages and turned fields. *Check:* No id chosen yet. A parent should preview it for accuracy and for care of the birds.
-- **The geodynamo explained** (to be found, 6 min) id `to find`: To see liquid iron churning in the core and making the field. *Check:* No id chosen yet. Choose one that says the models are not proofs, and preview it.
+- **Earth and Compasses | Magnetism | Physics** (FuseSchool, 4 min) id `OsQNHFlF8w4`: To see that the Earth is a big magnet, and why a compass needle lines up with it. *Check:* 
+- **How does a compass work?** (General KnOWLedge | Owlkids, 2 min) id `LroX6ThIDpw`: To see how a compass needle turns to point along the Earth's field. *Check:* 
+- **How Earth Creates Its Magnetic Field** (2veritasium, 9 min) id `lWHxmJf6U3M`: To see how liquid iron moving deep in the Earth makes the magnetic field. *Check:* 
 
 ## Quiz
 1. (mcq) Meena puts a steel lid 3 cm east of a compass and the needle leans east. What is it reading?  

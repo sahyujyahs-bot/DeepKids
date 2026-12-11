@@ -1,0 +1,38 @@
+{
+ "unit": "sci.health.medicines-and-poisons.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "The accident that changed the world",
+    "channel": "Allison Ramsey and Mary Staicu | TED-Ed",
+    "mins": 5,
+    "youtube": "CNbnLgetqHs",
+    "why": "To see how a mould that stopped germs growing became a medicine that saved millions."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "What causes antibiotic resistance?",
+    "channel": "Kevin Wu | TED-Ed",
+    "mins": 5,
+    "youtube": "znnp-Ivj2ek",
+    "why": "To see how germs can survive a medicine, and why antibiotics must be used with care."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Poison vs. venom: What's the difference?",
+    "channel": "Rose Eveleth | TED-Ed",
+    "mins": 4,
+    "youtube": "KnJ4_xRfxpA",
+    "why": "To see the difference between a poison and a venom, and how living beings use each."
+   }
+  }
+ ]
+}

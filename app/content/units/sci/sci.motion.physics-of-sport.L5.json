@@ -2478,31 +2478,25 @@
  ],
  "videos": [
   {
-   "title": "Projectile motion and the best angle",
-   "channel": "to find",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a ball's path split into a forward move and an up-and-down move.",
-   "check": "Search for a short physics-teaching video on projectile motion. A parent should preview it before use."
+   "title": "Projectile Motion & Parabolas [Science of NFL Football]",
+   "channel": "National Science Foundation News",
+   "mins": 4,
+   "youtube": "HB4ws7RoA3M",
+   "why": "To see the curve a thrown ball follows, and how the path depends on the angle of the throw."
   },
   {
-   "title": "How a cricket ball swings and spins",
-   "channel": "to find",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see swing, drift and turn explained with slow-motion footage.",
-   "check": "Search for a short explainer on swing and spin bowling. A parent should preview it before use."
-  },
-  {
-   "title": "Kho-kho and kabaddi: how players use grip and balance",
-   "channel": "to find",
+   "title": "The Science of Ball Swing Explained!",
+   "channel": "Brain Station Advanced",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see Indian sports where grip, turns and stance matter.",
-   "check": "Search for a short clip of a kho-kho or kabaddi match. A parent should preview it before use."
+   "youtube": "Ny8tfF64Fto",
+   "why": "To see why a cricket ball can curve in the air, from the seam and the air flow."
+  },
+  {
+   "title": "Cherry-Picking | How the New Ball Swings",
+   "channel": "BYJU'S",
+   "mins": 3,
+   "youtube": "ylu7kdmakTA",
+   "why": "To see why a new cricket ball swings in the air, from the seam and the shine."
   }
  ],
  "buy": [

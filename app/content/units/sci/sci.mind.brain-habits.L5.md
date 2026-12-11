@@ -625,8 +625,8 @@ Saraswathi smiled and reached for the rope. 'That,' she said, 'is a question for
    **Answer:** A task adds only a little to what the brain already uses. *Why:* The brain is busy at rest, and a task adds only a small amount.
 
 ## Videos
-- **The brain's default mode network** (A science education channel, 5 min) id `to find`: To see where the default network sits and what scientists think it does. *Check:* Search by title. Not watched. A parent should preview it.
-- **How habits form** (A science channel for children, 5 min) id `to find`: To see how a cue, an action and a reward make a habit. *Check:* Search by title. Not watched. A parent should preview it.
+- **The benefits of daydreaming** (Elizabeth Cox | TED-Ed, 4 min) id `oiAQlDBJ88U`: To see why the mind wanders, and how daydreams can help with planning and ideas. *Check:* 
+- **Why is it so hard to break a bad habit?** (TED-Ed, 5 min) id `wr6fQ4KpbRM`: To see how a habit starts by itself, and why noticing it comes before changing it. *Check:* 
 - **Why does the mind wander?** (A science magazine channel, 5 min) id `to find`: To see studies on mind-wandering and what they do and do not show. *Check:* Search by title. Not watched. A parent should preview it.
 
 ## Quiz

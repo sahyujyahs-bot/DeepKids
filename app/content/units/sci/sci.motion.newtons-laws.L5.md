@@ -628,9 +628,9 @@ Mercy looked at the sand, and at her own bare feet, which were pressing on it, a
    **Answer:** Answers vary. For example: what does at the same instant mean for two far apart things? One could start by learning about how time and distance are measured.. *Why:* A good question names something not known and a first step.
 
 ## Videos
-- **Newton's third law with balloons** (to be found, 4 min) id `to find`: To see a balloon on a track and the air going backward. *Check:* Find a video that shows an open and a closed balloon.
-- **How rockets work in space** (to be found, 5 min) id `to find`: To see that a rocket pushes on its own gas and needs no air. *Check:* Find a video that states a rocket works in a vacuum.
-- **India's first rocket launch at Thumba** (to be found, 6 min) id `to find`: To see the story of the first launch from the fishing village. *Check:* Find an accurate video, and check that it credits the fishing families.
+- **STEMonstrations: Newton's Third Law of Motion** (NASA Johnson, 3 min) id `dCF--YOjiOw`: To see a push and a push back shown with real objects, in a clear NASA demonstration. *Check:* 
+- **Make a Balloon Rocket** (SciShow Kids, 4 min) id `KMX7zgaLC0w`: To see a balloon shoot forward as the air rushes out of its neck. *Check:* 
+- **Newton's 3 Laws of Motion! Science For Kids** (National Science Foundation News, 3 min) id `WSDcYUrGODE`: To see all three of Newton's laws in one short video, with the third law as a push and a push back. *Check:* 
 
 ## Quiz
 1. (mcq) A puck slides over smooth ice with nobody touching it. Which fits the first law?  

@@ -632,8 +632,8 @@ The iron weights settled. Fourteen and a half kilos. She wrote it on Mohan's sli
    **Answer:** Answers vary. For example: why does rubber not follow the rule? One could stretch rubber bands of different kinds and graph them.. *Why:* A good question names something not yet known and a first step to test it.
 
 ## Videos
-- **Hooke's law explained with springs** (to be found, 5 min) id `to find`: To see a spring stretch in equal steps under equal weights. *Check:* Find a short, accurate video that shows a spring graph, and check that it shows a straight line through zero.
-- **How a spring balance works** (to be found, 4 min) id `to find`: To see inside a spring scale and how its pointer and marks work. *Check:* Find a video that opens a spring scale and states that the scale measures weight, not mass.
+- **Hooke's Law and the Newton Spring Balance** (learnwithmac, 8 min) id `zJs27xNdKOM`: To see how a spring balance works and how to mark one with known weights. *Check:* 
+- **GCSE Physics Revision: Required Practical 6: Stretching a Spring** (Freesciencelessons, 4 min) id `jQAt3e6Bz7U`: To see a spring stretch by equal steps for equal weights, and why the graph is a straight line. *Check:* 
 - **Elastic limit and permanent stretch** (to be found, 5 min) id `to find`: To see a spring stretched past its limit that does not return. *Check:* Find a video that shows a spring staying longer after an overload.
 
 ## Quiz

@@ -1,0 +1,38 @@
+{
+ "unit": "sci.magnets.compass-and-earth.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Earth and Compasses | Magnetism | Physics",
+    "channel": "FuseSchool",
+    "mins": 4,
+    "youtube": "OsQNHFlF8w4",
+    "why": "To see that the Earth is a big magnet, and why a compass needle lines up with it."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How does a compass work?",
+    "channel": "General KnOWLedge | Owlkids",
+    "mins": 2,
+    "youtube": "LroX6ThIDpw",
+    "why": "To see how a compass needle turns to point along the Earth's field."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How Earth Creates Its Magnetic Field",
+    "channel": "2veritasium",
+    "mins": 9,
+    "youtube": "lWHxmJf6U3M",
+    "why": "To see how liquid iron moving deep in the Earth makes the magnetic field."
+   }
+  }
+ ]
+}

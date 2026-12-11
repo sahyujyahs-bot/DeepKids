@@ -2501,31 +2501,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How a generator makes electricity",
-   "channel": "to be found",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a magnet spin inside coils and the current appear.",
-   "check": "No id chosen yet. Choose a video from a trusted science channel and preview it for accuracy."
+   "title": "World's First Electric Generator",
+   "channel": "Veritasium",
+   "mins": 4,
+   "youtube": "NqdOyxJZj0U",
+   "why": "To see how a moving magnet makes an electric push in a coil of wire."
   },
   {
-   "title": "Faraday and the discovery of induction",
-   "channel": "to be found",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the ring and the copper disc that started it.",
-   "check": "No id chosen yet. A parent should preview it, and check that it credits Joseph Henry and Jane Marcet fairly."
+   "title": "Levitating Barbecue! Electromagnetic Induction",
+   "channel": "Veritasium",
+   "mins": 4,
+   "youtube": "txmKr69jGBk",
+   "why": "To see currents swirl in a moving metal and push back against a magnet."
   },
   {
-   "title": "How power reaches your home: the grid",
-   "channel": "to be found",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see step-up and step-down transformers and the grid.",
-   "check": "No id chosen yet. Choose one that shows India's grid if possible, and preview it."
+   "title": "Power Stations & The National Grid",
+   "channel": "FuseSchool",
+   "mins": 4,
+   "youtube": "A4E35Akk7kM",
+   "why": "To see how big generators in power stations make the electricity that reaches our homes."
   }
  ],
  "buy": [

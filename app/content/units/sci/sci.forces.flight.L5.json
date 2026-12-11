@@ -2583,31 +2583,25 @@
  ],
  "videos": [
   {
-   "title": "How does a wing make lift?",
-   "channel": "to be found",
+   "title": "How Airplanes Fly!",
+   "channel": "Airplane Science | SciShow Kids",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see air turned down by a wing and the pressure around it.",
-   "check": "Find a video that shows both the turned air and the pressure, and says the two are the same push."
+   "youtube": "VLpSxHwfU04",
+   "why": "To see how a plane's wings push air down and lift the plane up."
   },
   {
-   "title": "Why planes stall",
-   "channel": "to be found",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a wing tilted too far, with smoke or threads showing the air breaking away.",
-   "check": "Find a video with a wind tunnel or a smoke test."
+   "title": "How Does A Wing Actually Work?",
+   "channel": "Veritasium",
+   "mins": 3,
+   "youtube": "aFO4PBolwFg",
+   "why": "To see how a curved wing turns air downward, and how that pushes the wing up."
   },
   {
-   "title": "Soaring birds and thermals",
-   "channel": "to be found",
+   "title": "How Do Animal Wings Work?",
+   "channel": "The Science of Flight | SciShow Kids",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see kites and other birds circling on rising warm air.",
-   "check": "Find a short video of soaring birds, ideally from India."
+   "youtube": "4Bp4MgmT0Co",
+   "why": "To see how a bird or insect wing lifts a living thing, which works like a plane's wing."
   }
  ],
  "buy": [

@@ -1,0 +1,27 @@
+{
+ "unit": "sci.mind.brain-habits.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "The benefits of daydreaming",
+    "channel": "Elizabeth Cox | TED-Ed",
+    "mins": 4,
+    "youtube": "oiAQlDBJ88U",
+    "why": "To see why the mind wanders, and how daydreams can help with planning and ideas."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Why is it so hard to break a bad habit?",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "wr6fQ4KpbRM",
+    "why": "To see how a habit starts by itself, and why noticing it comes before changing it."
+   }
+  }
+ ]
+}

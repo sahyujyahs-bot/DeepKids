@@ -642,9 +642,9 @@ The old woman thought for a moment. 'I think both,' she said. 'The edge keeps gr
    **Answer:** What was it like when you were a child?. *Why:* An open question invites a story and shows respect. The others judge or limit her.
 
 ## Videos
-- **How does ageing work? A short film about cells** (TED-Ed, 5 min) id `to find`: To see damage, repair and cell renewal explained in pictures. *Check:* Search by title and channel. Not watched. A parent should preview it and choose another if it shows anything frightening.
-- **How do scientists know the age of a tree?** (Search a science channel, 4 min) id `to find`: To see how growth rings show a tree's age and the rain of each year. *Check:* Search for a short film on tree rings. Not watched. Check it before showing.
-- **The oldest tree in the world: bristlecone pines** (A nature channel, 5 min) id `to find`: To see how a tree can be thousands of years old while only a thin edge is alive. *Check:* Search for a film on bristlecone pines. Not watched. Check it before showing.
+- **Why do our bodies age?** (Monica Menesini | TED-Ed, 5 min) id `GASaqPv0t0g`: To see why cells slowly lose their power to repair themselves as the years pass. *Check:* 
+- **Why do animals have such different lifespans?** (Joao Pedro de Magalhaes | TED-Ed, 5 min) id `7m8QlSPP7t0`: To see why some animals live for hours and others for centuries. *Check:* 
+- **What happens when your DNA is damaged?** (Monica Menesini | TED-Ed, 5 min) id `vP8-5Bhd2ag`: To see how a cell repairs damage to its DNA, and why that repair matters. *Check:* 
 
 ## Quiz
 1. (mcq) A mouse is old at two years and a tortoise is young at fifty. What does this show about 'old'?  

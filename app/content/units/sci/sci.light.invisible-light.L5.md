@@ -576,9 +576,9 @@ They went out into the damp. The cloud had thinned, and the green hill steamed. 
    **Answer:** True. *Why:* True. Invisible light has no colour, so astronomers assign colours, often red for the longest wave and blue for the shortest.
 
 ## Videos
-- **How radio telescopes work** (to be found, 5 min) id `to find`: To see a dish gather waves and why it must be wide. *Check:* No id chosen yet. Choose a video from a trusted science channel and preview it.
-- **The Giant Metrewave Radio Telescope** (to be found, 6 min) id `to find`: To see India's thirty dishes near Pune. *Check:* No id chosen yet. Look for a video from the observatory or a science channel and preview it.
-- **The electromagnetic spectrum and telescopes** (to be found, 6 min) id `to find`: To see each kind of light and the telescope that reads it. *Check:* No id chosen yet. Choose a video that matches the order in this lesson and preview it.
+- **Non-Visible Light - Infrared, Ultraviolet, and Beyond** (Miacademy & MiaPrep Learning Channel, 9 min) id `Y7tK4lG76cU`: To see that the light we cannot see is the same kind of light as a rainbow, with other wavelengths. *Check:* 
+- **Radio Astronomy in Five Minutes** (MITbloggers, 5 min) id `3EcrrLNlWdE`: To see how radio dishes catch waves from space that our eyes cannot see. *Check:* 
+- **India's Upgraded Giant Metrewave Radio Telescope system is helping astronomers around the world** (Johnny's Desk, 5 min) id `K8yVmNo9uG4`: To see India's giant radio telescope near Pune and what astronomers learn with it. *Check:* 
 
 ## Quiz
 1. (mcq) A baby star is hidden inside a thick dust cloud. Which kind of light is best for seeing it?  

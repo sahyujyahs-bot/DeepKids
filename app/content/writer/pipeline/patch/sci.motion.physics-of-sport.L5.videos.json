@@ -1,0 +1,38 @@
+{
+ "unit": "sci.motion.physics-of-sport.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Projectile Motion & Parabolas [Science of NFL Football]",
+    "channel": "National Science Foundation News",
+    "mins": 4,
+    "youtube": "HB4ws7RoA3M",
+    "why": "To see the curve a thrown ball follows, and how the path depends on the angle of the throw."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "The Science of Ball Swing Explained!",
+    "channel": "Brain Station Advanced",
+    "mins": 5,
+    "youtube": "Ny8tfF64Fto",
+    "why": "To see why a cricket ball can curve in the air, from the seam and the air flow."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Cherry-Picking | How the New Ball Swings",
+    "channel": "BYJU'S",
+    "mins": 3,
+    "youtube": "ylu7kdmakTA",
+    "why": "To see why a new cricket ball swings in the air, from the seam and the shine."
+   }
+  }
+ ]
+}

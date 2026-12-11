@@ -606,9 +606,9 @@ Dhanya looked back at the runway. The big silver plane was now a small dot in th
    **Answer:** Answers vary. For example: how exactly do birds sense rising warm air? One could watch birds in different weather.. *Why:* A good question names something not yet known and a first step.
 
 ## Videos
-- **How does a wing make lift?** (to be found, 5 min) id `to find`: To see air turned down by a wing and the pressure around it. *Check:* Find a video that shows both the turned air and the pressure, and says the two are the same push.
-- **Why planes stall** (to be found, 4 min) id `to find`: To see a wing tilted too far, with smoke or threads showing the air breaking away. *Check:* Find a video with a wind tunnel or a smoke test.
-- **Soaring birds and thermals** (to be found, 5 min) id `to find`: To see kites and other birds circling on rising warm air. *Check:* Find a short video of soaring birds, ideally from India.
+- **How Airplanes Fly!** (Airplane Science | SciShow Kids, 5 min) id `VLpSxHwfU04`: To see how a plane's wings push air down and lift the plane up. *Check:* 
+- **How Does A Wing Actually Work?** (Veritasium, 3 min) id `aFO4PBolwFg`: To see how a curved wing turns air downward, and how that pushes the wing up. *Check:* 
+- **How Do Animal Wings Work?** (The Science of Flight | SciShow Kids, 5 min) id `4Bp4MgmT0Co`: To see how a bird or insect wing lifts a living thing, which works like a plane's wing. *Check:* 
 
 ## Quiz
 1. (mcq) Which gives a wing more extra lift: flying twice as fast, or having wings twice as big?  

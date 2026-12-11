@@ -597,9 +597,9 @@ Mathi drew again. When the river's arrow was as long as the paddling arrow, the 
    **Answer:** Answers vary. For example: what is a direction when there is nothing else in the world? One could think of ways to compare two places with no map.. *Why:* A good question names something not yet known and a first step to explore it.
 
 ## Videos
-- **Adding vectors tip to tail** (to be found, 5 min) id `to find`: To see two arrows added tip to tail and the sum drawn. *Check:* Find a short, accurate video that adds two vectors at a right angle with the square rule.
-- **Crossing a river: where should the boat point?** (to be found, 5 min) id `to find`: To see a boat pointed upstream landing straight across a river. *Check:* Find a video that draws the boat and river arrows to scale.
-- **Why triangles make strong bridges** (to be found, 4 min) id `to find`: To see bars in tension and compression in a truss bridge. *Check:* Find a video on trusses that shows tension and compression, and check it names no false claims.
+- **Adding Forces the Right Way | Force Diagram** (Free Animated Education, 5 min) id `VBBbNopP3uo`: To see how two forces at an angle are added as arrows, tip to tail. *Check:* 
+- **Calculating Net Force** (Tracy Eschrich, 5 min) id `aeqh3bFvmXU`: To see how several forces pulling in different directions combine into one net force. *Check:* 
+- **How Do You Draw a Force Diagram?** (Free Animated Education, 3 min) id `Pps1EGf5VeE`: To see how to draw each force as an arrow before adding them. *Check:* 
 
 ## Quiz
 1. (mcq) A girl walks 6 metres east and then 8 metres north. What is her displacement?  

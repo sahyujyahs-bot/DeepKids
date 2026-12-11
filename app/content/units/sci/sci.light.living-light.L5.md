@@ -585,9 +585,9 @@ Sunita looked at the glow star, which was still shining. She looked at the line 
    **Answer:** It cannot be forecast, so a ship needs luck. *Why:* A milky sea comes and goes without warning, and it covers an area, so ships and satellites catch it by chance.
 
 ## Videos
-- **How the glowing jellyfish protein changed biology** (to be found, 5 min) id `to find`: To see Shimomura's jellyfish and the green protein in cells. *Check:* No id chosen yet. Choose a video that credits Prasher as well as the three prize winners, and preview it.
-- **Bioluminescence in the deep sea** (to be found, 6 min) id `to find`: To see living light in the deep sea. *Check:* No id chosen yet. Choose one that does not give the beings human feelings, and preview it.
-- **Fluorescence and phosphorescence compared** (to be found, 5 min) id `to find`: To see the lamp-off test. *Check:* No id chosen yet. A parent should preview it for accuracy.
+- **Glowing Ocean Animals!** (SciShow Kids, 4 min) id `fYsAK24le6U`: To see that some sea animals make their own light, with no lamp at all. *Check:* 
+- **How glow-in-the-dark jellyfish inspired a scientific revolution** (Fig. 1 by University of California, 4 min) id `Z4vJ8rQCNgg`: To see how the glowing jellyfish protein became a tool that scientists use in labs. *Check:* 
+- **Four Creatures That Glow** (SciShow, 4 min) id `SwYpWjKjrcI`: To see several animals that glow, and the different ways they make light. *Check:* 
 
 ## Quiz
 1. (mcq) Blue light shines on a yellow highlighter and a green glow appears. Which is NOT possible with this ink?  

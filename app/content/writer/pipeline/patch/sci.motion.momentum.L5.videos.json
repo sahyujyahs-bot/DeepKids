@@ -1,0 +1,38 @@
+{
+ "unit": "sci.motion.momentum.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Forces and Motion – Collisions",
+    "channel": "Next Generation Science",
+    "mins": 2,
+    "youtube": "EtvZ-e0eOXs",
+    "why": "To see two things collide and push on each other with the same force."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Collisions Demo: Two Carts",
+    "channel": "Physics Demos",
+    "mins": 3,
+    "youtube": "jRliH0jVilM",
+    "why": "To see two carts collide and how the total movement stays the same."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Elastic and Inelastic Collisions",
+    "channel": "Professor Dave Explains",
+    "mins": 5,
+    "youtube": "M2xnGcaaAi4",
+    "why": "To see how a bouncy collision keeps more movement energy than a sticky one."
+   }
+  }
+ ]
+}

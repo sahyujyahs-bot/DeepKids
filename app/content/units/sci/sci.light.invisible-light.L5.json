@@ -2419,31 +2419,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How radio telescopes work",
-   "channel": "to be found",
+   "title": "Non-Visible Light - Infrared, Ultraviolet, and Beyond",
+   "channel": "Miacademy & MiaPrep Learning Channel",
+   "mins": 9,
+   "youtube": "Y7tK4lG76cU",
+   "why": "To see that the light we cannot see is the same kind of light as a rainbow, with other wavelengths."
+  },
+  {
+   "title": "Radio Astronomy in Five Minutes",
+   "channel": "MITbloggers",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a dish gather waves and why it must be wide.",
-   "check": "No id chosen yet. Choose a video from a trusted science channel and preview it."
+   "youtube": "3EcrrLNlWdE",
+   "why": "To see how radio dishes catch waves from space that our eyes cannot see."
   },
   {
-   "title": "The Giant Metrewave Radio Telescope",
-   "channel": "to be found",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see India's thirty dishes near Pune.",
-   "check": "No id chosen yet. Look for a video from the observatory or a science channel and preview it."
-  },
-  {
-   "title": "The electromagnetic spectrum and telescopes",
-   "channel": "to be found",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see each kind of light and the telescope that reads it.",
-   "check": "No id chosen yet. Choose a video that matches the order in this lesson and preview it."
+   "title": "India's Upgraded Giant Metrewave Radio Telescope system is helping astronomers around the world",
+   "channel": "Johnny's Desk",
+   "mins": 5,
+   "youtube": "K8yVmNo9uG4",
+   "why": "To see India's giant radio telescope near Pune and what astronomers learn with it."
   }
  ],
  "buy": [

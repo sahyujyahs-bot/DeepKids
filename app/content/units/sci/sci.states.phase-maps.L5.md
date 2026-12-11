@@ -604,8 +604,8 @@ On the bus home Hamsa drew the map again on the back of her ticket. She marked t
    **Answer:** For example, does liquid water flow on Mars today, or is there a real line past the critical point? A good answer names something to measure.. *Why:* Science grows from open questions. A strong answer says what to try.
 
 ## Videos
-- **Water boiling at room temperature in a vacuum** (to be chosen, 4 min) id `to find`: To see cold water boil when the pressure around it is lowered by a pump. *Check:* Check that the video shows a pump lowering the pressure, and does not use heat. Pick one with a gauge.
-- **The triple point of water explained** (to be chosen, 6 min) id `to find`: To see ice, water and vapour together in a sealed cell, and learn the numbers. *Check:* Confirm that it gives 0.01 degrees Celsius and about 0.6 kilopascals.
+- **Boiling Water On Mount Everest!** (BBC Earth Science, 3 min) id `8lyqFkFsH28`: To see why water boils at a lower temperature on a high mountain. *Check:* 
+- **The phase diagram of water** (Taylor Sparks, 4 min) id `u_NEebhEre0`: To see a map of water's states with temperature and pressure, as in this unit. *Check:* 
 - **Why water boils at a lower temperature on a mountain** (to be chosen, 5 min) id `to find`: To hear why the boiling point falls with height, with numbers for a real mountain. *Check:* Check that the numbers for the boiling points match those in the lesson.
 
 ## Quiz

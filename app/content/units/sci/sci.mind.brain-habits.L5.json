@@ -1906,22 +1906,18 @@
  ],
  "videos": [
   {
-   "title": "The brain's default mode network",
-   "channel": "A science education channel",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see where the default network sits and what scientists think it does.",
-   "check": "Search by title. Not watched. A parent should preview it."
+   "title": "The benefits of daydreaming",
+   "channel": "Elizabeth Cox | TED-Ed",
+   "mins": 4,
+   "youtube": "oiAQlDBJ88U",
+   "why": "To see why the mind wanders, and how daydreams can help with planning and ideas."
   },
   {
-   "title": "How habits form",
-   "channel": "A science channel for children",
+   "title": "Why is it so hard to break a bad habit?",
+   "channel": "TED-Ed",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a cue, an action and a reward make a habit.",
-   "check": "Search by title. Not watched. A parent should preview it."
+   "youtube": "wr6fQ4KpbRM",
+   "why": "To see how a habit starts by itself, and why noticing it comes before changing it."
   },
   {
    "title": "Why does the mind wander?",
