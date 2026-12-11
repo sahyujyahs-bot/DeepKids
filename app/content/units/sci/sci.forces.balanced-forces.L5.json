@@ -172,7 +172,7 @@
    "description": "Hold a necklace by its two ends and let it hang. It takes a smooth curve by itself. A chain cannot push and cannot resist bending, so it settles into the one shape in which every link is only pulled. Now picture that curve frozen and turned upside down. Every pull becomes a push. The result is an arch in which every stone is only squeezed. Stone and brick are very strong when squeezed and weak when pulled, so this shape lets them span wide gaps. Robert Hooke stated this rule in 1675. The architect Antoni Gaudí planned a church near Barcelona by hanging strings loaded with small bags, and then reading the model upside down.",
    "examples": [
     "The dome of the Gol Gumbaz in Vijayapura, Karnataka, finished in 1656, is about 38 metres across inside and has no pillars under it.",
-    "The cables of the Howrah Bridge in Kolkata and of the Bandra-Worli Sea Link in Mumbai work in tension, and the towers they hang from work in compression.",
+    "The cables of the Bandra-Worli Sea Link in Mumbai work in tension, and the towers they hang from work in compression.",
     "A clothesline sags into a curve. It cannot be pulled perfectly straight, however tight you tie it, because a straight line could not hold up its own weight."
    ],
    "perspectives": [],
@@ -503,7 +503,7 @@
    "evidence": "With the bag in the middle, the two bands should be the same length. With the bag near one end, that band should be clearly longer and the other shorter, while the ruler is just as still. The sheet of paper on the table is the same finding with bigger numbers: about 6,200 newtons down, about 6,200 up, and no sign of either."
   },
   "three": {
-   "who_am_i": "When you stand still you are swaying and correcting, and the cells in every leaf of you, so to speak, are doing the same: your muscles pull against each other, and the air pushes on your skin while your body pushes back. Your calm is made of many forces that meet. Knowing this, you can ask what else in you looks like 'nothing' and is really a balance.",
+   "who_am_i": "When you stand still, you are swaying and correcting. Your muscles pull against each other, and the air pushes on your skin while your body pushes back. Your calm is made of many forces that meet. Knowing this, you can ask what else in you looks like 'nothing' and is really a balance.",
    "what_is_life": "A crisp leaf is water pushing out and a wall pulling in. A standing heron is muscles answering each small tilt. Living beings do not find balance once and keep it. They keep making it, and when they stop, they wilt or fall.",
    "what_is_this_world": "Mountains float on deep roots, the air is held up by the air below, and a spacecraft can sit where two pulls and its own motion balance. Much of what looks fixed in the world is a balance. Some physicists guess that the whole universe adds up to zero, and nobody has yet been able to test this."
   },
@@ -608,7 +608,6 @@
    "Plumb-line result near the Himalaya: observed deflection about a third of the expected value (5.2 against 15.9 seconds of arc at Kaliana). Pratt and Airy both published in 1855. Crust under the Himalaya about 70 kilometres thick.",
    "Gol Gumbaz, Vijayapura: finished in 1656, inner diameter of the dome about 38 metres.",
    "Hooke's rule of the hanging chain and the arch, 1675. Gaudí's hanging model for the church of the Colònia Güell.",
-   "Howrah Bridge: check that describing its hangers and suspended span as working in tension is fair, since it is a cantilever bridge with a suspended span and not a cable suspension bridge. If in doubt, keep only the Bandra-Worli Sea Link.",
    "Kenneth Snelson's sculpture of 1948 and Buckminster Fuller's naming of tensegrity. Kurilpa Bridge, Brisbane, 2009.",
    "Navier's method for structures with more supports than the balance rules can solve, 1826.",
    "Johann Bernoulli, 1717. Jean d'Alembert, 1743. Varignon, 1687.",
