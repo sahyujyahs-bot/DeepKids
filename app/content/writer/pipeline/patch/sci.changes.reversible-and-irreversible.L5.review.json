@@ -1,0 +1,288 @@
+{
+ "unit": "sci.changes.reversible-and-irreversible.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "A rusty nail looks eaten away, so most people guess that rusting makes iron lighter. Weigh it and you find the opposite. Rust is iron joined with oxygen from the air, with some water held in as well. The iron atoms are all still there, and oxygen atoms have been added. So 100 grams of iron becomes about 143 grams of dry rust, and more when the rust holds water. Rust also takes up more room than the iron it came from, about two to six times as much, depending on the kind of rust. Rust is weak and flaky, and it lets air and water through to the iron beneath. So rusting goes on until the iron is used up. Nothing you can do in a kitchen turns the brown crumbs back into grey metal."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Indian builders have used one chain of chemical changes for many centuries, and it ends where it starts. Seashells and limestone are made of a substance called calcium carbonate. Heated in a kiln to about 900 degrees Celsius, it gives off carbon dioxide gas and becomes quicklime. Quicklime mixed with water becomes slaked lime, called chuna or sunnambu. This step gives out strong heat, and wet lime burns skin, so only trained workers do it. The lime is spread on a wall as plaster. Over months and years the plaster takes carbon dioxide back from the air. It turns into calcium carbonate again. The wall has become shell-stone. Each step is a chemical change, and together they make a circle."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "The turmeric stain should change colour and return several times on the same spot. Rust is undone every day in furnaces, and burning is undone by every growing leaf."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "Expected: several trips, perhaps three to five, with the colour growing paler as the paper gets wet and the turmeric washes out. Use a fresh bud for each liquid so the liquids do not mix."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.parent",
+   "value": "Expected: chalk and eggshell should fizz, and the pebble probably not, though a limestone pebble might. The gas is carbon dioxide. Some school chalk is gypsum and does not fizz. If your chalk is silent, the eggshell is the proof."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.do",
+   "value": "Now draw the lime cycle. Start with a seashell, which is calcium carbonate. A kiln heats it, and it gives off carbon dioxide and becomes quicklime. Builders mix quicklime with water to make slaked lime, which burns skin and is never handled by a child or at home. Spread on a wall, it slowly takes carbon dioxide back from the air and hardens into calcium carbonate again. Draw four boxes in a circle with arrows."
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.j",
+   "value": "Why was the turmeric spot squeezed with lemon after it turned red?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.a",
+   "value": "To get it back in the yellow, with a hydrogen ion to spare."
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.j",
+   "value": "Why does a rusty nail weigh more than the nail you started with?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.a",
+   "value": "Oxygen from the air has joined the iron."
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.j",
+   "value": "Why does dosa batter rise overnight with nobody pushing it?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "Billions of tiny yeasts and bacteria in it make gas bubbles."
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.j",
+   "value": "Why is an ink drop in water so hard to gather again?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.a",
+   "value": "Its particles have spread out among far more places than the one they started in."
+  },
+  {
+   "op": "set",
+   "path": "quiz.15.p",
+   "value": "Adult mouse skin cells were turned back into young cells in 2006. What does this teach about the word irreversible?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14.p",
+   "value": "In 2006, scientists turned adult mouse skin cells into young cells. What does this suggest about calling something irreversible?"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.1.f",
+   "value": "Candle wax that melts on a very hot day and sets again when it cools."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "An egg holds long, folded molecules called proteins, floating in water. From about 62 to 65 degrees Celsius the proteins of the white begin to unfold. Their loose lengths catch on one another and join into a net that traps the water. The clear liquid becomes a white solid. In a dosa on a hot tawa, grains of starch swell and burst, proteins set, and sugars join with pieces of protein to make brown, tasty new substances. Hundreds of different changes run side by side. To uncook a dosa you would have to untie every new join in every molecule, in the right order. The lessons on kitchen science follow each of these changes in turn. Here the point is that cooked food is made of new materials."
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.opts",
+   "value": [
+    "Most of them were destroyed by the fire",
+    "They are rearranged, with most now in invisible gases",
+    "The fire turned them all into ash"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.opts",
+   "value": [
+    "Exactly 10 grams",
+    "Less than 10 grams, since rust flakes off",
+    "More than 10 grams, since oxygen has joined the iron"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "The lemon washes the red away",
+    "The lemon gives back the hydrogen ion that the soap took",
+    "The soap burns the turmeric"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts",
+   "value": [
+    "Ink is heavier than water",
+    "The ink has become a new material",
+    "Its particles are spread among far more arrangements than the starting one"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "All ten heads",
+    "About five heads and five tails",
+    "All ten tails"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts",
+   "value": [
+    "Pull the oxygen away, using great heat and coke",
+    "Cool the ore down",
+    "Add more oxygen"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts",
+   "value": [
+    "Rust is a different element",
+    "Rust cannot be heated",
+    "Taking oxygen off iron needs very high heat and a furnace"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts",
+   "value": [
+    "Milk and curd are always the same colour",
+    "The curd was already there, so nothing new was made",
+    "Curd comes from water"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.opts",
+   "value": [
+    "Whether milk is white",
+    "Whether fire is hot",
+    "Whether a changed thing is new or was already there"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.14.opts",
+   "value": [
+    "Why time runs one way when particle rules run both ways",
+    "Why a rusty nail weighs more",
+    "Whether lemon turns turmeric yellow"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.14.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.15.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.opts",
+   "value": [
+    "Nothing is happening in the bottle",
+    "The two movements are equal, so there is a balance",
+    "The gas is gone"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.opts",
+   "value": [
+    "The ash is packed tighter",
+    "The fire destroys atoms",
+    "Most of the log's atoms left as invisible gases"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.a",
+   "value": 1
+  }
+ ]
+}

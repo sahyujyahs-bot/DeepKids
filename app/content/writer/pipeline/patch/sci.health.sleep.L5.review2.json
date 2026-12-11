@@ -1,0 +1,15 @@
+{
+ "unit": "sci.health.sleep.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "big_questions.8.q",
+   "value": "If sleep is dangerous for an animal who could be caught while still, why has almost no animal given up sleep?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.0.explanation",
+   "value": "De Mairan did not claim that the plant has a clock. He suggested that the plant might sense the Sun in some way other than sight. He asked other scientists to test heat and other causes."
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "unit": "sci.forces.normal-force.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "A playground slide is steep and smooth, so friction cannot balance the pull along the slide, and you go down."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.0.who",
+   "value": "Kanada, in the Vaisheshika Sutra, chapter 5, a text of India that scholars date to somewhere between about the 6th century BCE and the 2nd century CE"
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.2.explanation",
+   "value": "Newton treated gravity as a pull that every mass gives to every other mass. He could say how strong the pull is. In a later edition of the Principia he wrote that he made no guess about its cause."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For about two thousand years, most scholars in Europe and West Asia followed Aristotle. He taught that a stone on the ground has reached its natural place, so nothing needs to hold it. The idea was believable. A table does not look as if it is doing anything. In India, Kanada's Vaisheshika Sutra had said something different: a thing falls from its heaviness only when no contact holds it. In 1586 Simon Stevin worked out how a slope shares the holding of a weight. In 1678 Robert Hooke showed that springs and other elastic things push back when they are bent or squeezed. So a table could push, by bending a little. In 1687 Isaac Newton stated that every force on one body comes with an equal force back on the other. After that, the still table had to be counted as pushing. In 1907 Albert Einstein turned the picture round again: the floor's push is what we feel, and gravity may not be a force."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For about two thousand years, many scholars in Europe and West Asia followed Aristotle. He taught that a stone on the ground has reached its natural place, so nothing needs to hold it. The idea was believable. A table does not look as if it is doing anything. In India, Kanada's Vaisheshika Sutra had said something different: a thing falls from its heaviness only when no contact holds it. In 1586 Simon Stevin worked out how a slope shares the holding of a weight. In 1678 Robert Hooke showed that springs, and all solid things, push back when they are bent or squeezed. So a table could push, by bending a little. In 1687 Isaac Newton stated that every force on one body comes with an equal force back on the other. After that, the still table had to be counted as pushing. In 1907 Albert Einstein turned the picture round again: the floor's push is what we feel, and gravity may not be a force."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.2",
+   "value": "Terraced rice fields in Nagaland turn one steep slope into many level steps, so soil and water are not pulled downhill."
+  },
+  {
+   "op": "set",
+   "path": "applications.5",
+   "value": "Hill farmers terrace steep slopes into flat steps, as in the rice fields of Nagaland. Soil and water are then held by the ground and not pulled downhill."
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.j",
+   "value": "A shopkeeper's scale shows 970 grams on a slope and 1,000 on the flat. Is the scale broken?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "No. It shows exactly how hard its own top is pushed. We only asked the wrong question."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.7",
+   "value": "If you play alone, play all 12 cards. Add up your points. The most possible is 58. Try to beat your own score next time."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "You know where the floor is with your eyes shut. Sensors in the skin of your soles respond to pressure and report to the brain many times a second. Deeper down, single cells sense being squeezed. In 2010 Bertrand Coste, working in the laboratory of Ardem Patapoutian, found two proteins that open like tiny gates when a cell is pressed. They are named Piezo1 and Piezo2. Bodies also change slowly in response to the normal force. In 1892 the surgeon Julius Wolff described how bone grows denser along the lines where it is loaded. Astronauts float with no floor pushing on them, and they lose about 1 to 1.5 parts in 100 of the bone in their hips each month. A tree who sways in wind grows a thicker trunk than a tree tied to a stake."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "Put the packet of rice on a table. The Earth still pulls it down with 10 newtons, yet it does not fall. The table is pushing it up. This push of a surface is called the normal force. Level 4 explained why 'normal' here means 'at a right angle' and not 'ordinary'. So the normal force of a level floor points straight up. The normal force of a wall points sideways, out of the wall. The normal force of a ceiling on a helium balloon points down. A surface can only push. It cannot pull a thing towards itself."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Level 4 described the lift in words. Here it is read from a force diagram, which is not only for still things. Stand in a lift. Before it moves, the floor pushes up on a 30 kilogram child with 300 newtons, the same as the child's weight. The lift starts upward. To make the child go faster upward, the floor must push harder than gravity pulls. For a gentle start it might push with 330 newtons. The upward arrow is now longer than the downward arrow, and the child feels heavier. When the lift rises at a steady speed, the arrows are equal again. When it slows near the top, the floor pushes with less than 300, and the child feels lighter. The Earth's pull stayed at 300 newtons the whole time."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.context",
+   "value": "This is practice in drawing force diagrams with the giver test of this lesson (Everyday Forces, Level 4, started with two questions). You pick four everyday things, draw each alone, and name the giver of every arrow."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.p",
+   "value": "A packet touches a vertical wall and nothing presses it against the wall. The normal force of the wall is what holds it up."
+  },
+  {
+   "op": "set",
+   "path": "activities.1",
+   "value": {
+    "id": "a2",
+    "title": "Where does the floor push? Tip a box on a slope",
+    "mins": 20,
+    "days": 1,
+    "context": "This is a test of the place of the normal force. You raise a tray slowly until a tall box starts to tip, and you find out how much a load on top changes the tilt at which it tips.",
+    "materials": [
+     {
+      "item": "a tall light box about 6 centimetres wide and 12 centimetres tall, such as an empty closed tea-bag or toothpaste carton",
+      "qty": 1
+     },
+     {
+      "item": "five coins",
+      "qty": 5
+     },
+     {
+      "item": "masking tape, a little",
+      "qty": 1,
+      "buy": "b-masking-tape"
+     },
+     {
+      "item": "the tray and the non-slip mat from the main investigation",
+      "qty": 1,
+      "buy": "b-nonslip"
+     },
+     {
+      "item": "a strip of thin card about 1 centimetre wide, to make a low stop",
+      "qty": 1
+     },
+     {
+      "item": "a 30 centimetre ruler",
+      "qty": 1,
+      "buy": "b-ruler"
+     },
+     {
+      "item": "books to raise one end, and a folded towel on the table",
+      "qty": 4
+     }
+    ],
+    "schedule": [
+     {
+      "day": 1,
+      "mins": 20,
+      "what": "Raise the tray under the standing box until it starts to tip, with and without coins on top. Measure the height of the raised end each time."
+     }
+    ],
+    "record": "Write the raised height and the tray length for each trial, three trials each, with and without coins. Draw the box alone at the moment it starts to tip, with the normal force at its low corner.",
+    "setup": [
+     {
+      "art": "A tall carton standing on its narrow face on a non-slip mat on a tray, with a thin card stop at the low end.",
+      "caption": "1. Stand the box on its narrow face on the mat, with the low edge against the card stop."
+     },
+     {
+      "art": "The tray raised a little at one end over a folded towel, a ruler beside the books.",
+      "caption": "2. Raise one end slowly. Stop when the box first starts to rock. Measure the height."
+     },
+     {
+      "art": "The same carton with five coins taped on top, on the tilted tray.",
+      "caption": "3. Tape the coins to the top and try again."
+     }
+    ],
+    "flow": [
+     {
+      "id": "a2s1",
+      "mins": 4,
+      "do": "Put the mat on the tray, the tray on a folded towel on a table, and the card stop across the low end. Stand the box on its narrow face with its low edge against the stop. Ask for a guess before you tilt: will the box tip at a gentle tilt or a steep one? Will five coins on top make it tip sooner or later?",
+      "say": "A tall box can tip over. Where is the floor pushing on it when it is about to tip?",
+      "kid": "Set up the tray. Guess: will coins on top make the box tip sooner or later?",
+      "adult": false,
+      "ask": [
+       {
+        "q": "What do you think is different about a box with coins on top?",
+        "good": [
+         "Its weight is higher up, so it should tip at a smaller tilt.",
+         "Any honest guess with a reason."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "a2s2",
+      "mins": 7,
+      "do": "A grown-up steadies the tray. Raise the end very slowly, a little at a time. Stop the moment the box starts to rock back on its low edge, and hold the tray still. Measure how high the raised end is, straight up from the table. Catch the box before it falls. Do this three times and write the heights.",
+      "say": "Raise it slowly. Stop when the box first starts to rock. How high is the end now?",
+      "kid": "Raise the end slowly. Stop when the box starts to rock. Measure the height. Do it three times.",
+      "adult": true,
+      "parent": "On paper the box should start to tip at about 27 degrees, which is a raised end of about 18 centimetres on a 40 centimetre tray. A different box will tip at a different height, so compare your own trials with each other. If the box slides instead of tipping, put a second layer of mat under it. Keep the tray over the towel so that a falling box lands softly."
+     },
+     {
+      "id": "a2s3",
+      "mins": 5,
+      "do": "Tape the five coins to the top of the box, in the middle. Repeat the three trials and write the heights.",
+      "say": "Now the weight sits higher. Does the box tip sooner or later?",
+      "kid": "Tape coins on top. Raise the end slowly. Measure the height when the box rocks. Three times.",
+      "adult": true,
+      "parent": "With the extra weight high up the centre of gravity moves up, so the box should usually tip at a smaller raised height. The size of the change depends on how heavy the box and the coins are."
+     },
+     {
+      "id": "a2s4",
+      "mins": 4,
+      "do": "Draw the box alone at the moment it starts to tip. Draw gravity from its centre of gravity straight down, and the normal force of the tray at the low corner of the base. Draw the line down from the centre of gravity and see where it meets the tray.",
+      "say": "At the moment of tipping, where is the floor pushing? Where does the line down from the centre of gravity land?",
+      "kid": "Draw the box at the moment of tipping. Show the normal force at the low corner. Draw the line down from the centre of gravity.",
+      "adult": false,
+      "ask": [
+       {
+        "q": "Why does the box tip sooner with coins on top?",
+        "good": [
+         "The centre of gravity is higher, so the line down from it leaves the base at a smaller tilt.",
+         "The floor's push can only reach the edge of the base, and the line down gets there sooner."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "buy.0.used_in",
+   "value": [
+    "e1",
+    "e2"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "buy.2.used_in",
+   "value": [
+    "e1",
+    "a2"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "buy.3.used_in",
+   "value": [
+    "e1",
+    "e2",
+    "p1",
+    "a2"
+   ]
+  }
+ ]
+}

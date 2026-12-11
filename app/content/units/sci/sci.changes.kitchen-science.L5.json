@@ -256,7 +256,7 @@
    "description": "Chemical changes slow down in the cold. As a rough rule, they go about half as fast for every 10 degrees the temperature drops. Microbes live by chemical changes, so cold slows their growth. A fridge at about 4 degrees Celsius does not kill them. It makes a day's spoiling take a week. A freezer at about minus 18 degrees stops growth, and most microbes begin again when the food thaws. Heat is the other road. Boiling kills most microbes at once. In 1810 a French cook and sweet-maker, Nicolas Appert, published a method of sealing food in glass bottles and heating them in boiling water. The food kept for months. He did not know why. In the 1860s Louis Pasteur showed that heat kills the microbes and the seal keeps new ones out.",
    "examples": [
     "Packet milk is pasteurised: held at about 72 degrees Celsius for 15 seconds and cooled fast. It still needs the fridge, because a few hardy microbes survive.",
-    "In 1955 the dairy engineer H. M. Dalaya, working with Verghese Kurien at Anand in Gujarat, made milk powder from buffalo milk. Experts abroad had said it could not be done.",
+    "In 1955 the dairy engineer H. M. Dalaya, working with Verghese Kurien at Anand in Gujarat, made milk powder from buffalo milk, which many dairy experts had thought could not be dried this way.",
     "Leftover rice cooled quickly and put in the fridge within an hour or two is far safer than rice left on the stove till night."
    ],
    "perspectives": [],
@@ -303,7 +303,7 @@
    "perspectives": [
     {
      "who": "Jennifer Billing and Paul Sherman, in 1998",
-     "explanation": "The match between hot climates, fast spoilage and heavy spicing is too strong to be chance. Families who liked spiced food fell ill less often, and the taste was passed on."
+     "explanation": "The match between hot climates, fast spoilage and heavy spicing is too strong to be chance. Their idea was that families who liked spiced food fell ill less often, and the taste was passed on."
     },
     {
      "who": "Lindell Bromham and colleagues, in 2021",
@@ -317,7 +317,7 @@
    "concept": "A microwave oven heats the water in food directly, and a grain of puffed rice is a small steam explosion",
    "status": "defined",
    "definition": "Microwaves are a kind of light with a wavelength of about 12 centimetres. They make water molecules in food turn rapidly back and forth, and that movement is heat.",
-   "description": "Two more pieces of kitchen physics. A microwave oven sends out microwaves, a kind of light our eyes cannot see. The waves push the water molecules in food to turn one way and then the other, more than two thousand million times a second. The turning molecules jostle their neighbours, and jostling is heat. The waves reach about a centimetre or two into the food, and the heat spreads inwards from there. Microwaved food does not brown, because its surface stays wet and close to 100 degrees. The American engineer Percy Spencer built the first such oven in 1945. Puffing is the second piece. A grain of rice or maize holds a little water. Heated suddenly in hot sand or a hot pan, the water becomes steam inside the hard grain. The pressure builds until the grain bursts and its soft starch swells and sets.",
+   "description": "Two more pieces of kitchen physics. A microwave oven sends out microwaves, a kind of light our eyes cannot see. The waves push the water molecules in food to turn one way and then the other, more than two thousand million times a second. The turning molecules jostle their neighbours, and jostling is heat. The waves reach about a centimetre or two into the food, and the heat spreads inwards from there. Microwaved food does not brown, because its surface stays wet and close to 100 degrees. The American engineer Percy Spencer noticed in 1945 that microwaves heat food, and that led to the first microwave ovens. Puffing is the second piece. A grain of rice or maize holds a little water. Heated suddenly in hot sand or a hot pan, the water becomes steam inside the hard grain. The pressure builds until the grain bursts and its soft starch swells and sets.",
    "examples": [
     "A dry steel plate does not heat up in a microwave oven, and metal must never be put in one. A wet idli heats in seconds.",
     "Pori, also called murmura, is rice puffed by street vendors in a pan of very hot sand.",
@@ -332,7 +332,7 @@
    "concept": "Cooks worked out real chemistry long before chemists, and maize shows what happens when a step is lost",
    "status": "defined",
    "definition": "Nixtamalisation is the cooking of maize in water with lime or wood ash. It frees a vitamin in the maize that the body otherwise cannot use.",
-   "description": "Much kitchen science was found by cooks, most of them women, whose names nobody wrote down. One case proves how much they knew. For at least 3,000 years the peoples of Mexico and Central America have cooked maize with lime or wood ash before grinding it. This step frees a vitamin called niacin that is locked up in the grain. When maize was carried to Europe, Africa and the southern United States, the lime step was left behind. People who lived mostly on maize there fell ill in huge numbers with a disease called pellagra. Doctors took until the 1930s to find the cause. The cooks who kept the lime step had never had the disease. In India the food scientist Kamala Sohonie studied the food value of pulses, rice and palm sap in the same spirit.",
+   "description": "Much kitchen science was found by cooks, many of them women, whose names nobody wrote down. One case proves how much they knew. For at least 3,000 years the peoples of Mexico and Central America have cooked maize with lime or wood ash before grinding it. This step frees a vitamin called niacin that is locked up in the grain. When maize was carried to Europe, Africa and the southern United States, the lime step was left behind. People who lived mostly on maize there fell ill in huge numbers with a disease called pellagra. Doctors took until the 1930s to find the cause. The cooks who kept the lime step had never had the disease. In India the food scientist Kamala Sohonie studied the food value of pulses, rice and palm sap in the same spirit.",
    "examples": [
     "Kamala Sohonie was at first refused a place at the Indian Institute of Science in 1933 because she was a woman. In 1939 she became the first Indian woman to earn a doctorate in science.",
     "Soaking and sprouting pulses, a habit in many Indian homes, makes some of their minerals easier for the body to take in.",
@@ -350,7 +350,7 @@
    "description": "A chemist can draw the exact shape of a molecule and still cannot say for sure what it will smell like. Two molecules that look almost the same can smell quite different. Two that look different can smell alike. The main idea is that a smell molecule fits into sensors by shape, and each smell is a pattern across many sensors. That idea explains a lot and not everything. In 2023 a computer program trained on thousands of known smells began to predict new ones about as well as a trained person. It cannot explain why its predictions work. People differ too. To some people fresh coriander leaves taste of soap. A 2012 study linked this to a difference in one smell sensor. So when two people eat the same chutney, science cannot say that they taste the same thing.",
    "examples": [
     "About one person in four finds certain bitter substances extremely strong, and one in four can hardly taste them at all.",
-    "A dog's nose has several times as many kinds of smell sensor as yours. Nobody knows what a kitchen is like for a dog."
+    "A dog's nose has about two to three times as many kinds of smell sensor as yours. Nobody knows what a kitchen is like for a dog."
    ],
    "perspectives": [
     {
@@ -475,7 +475,7 @@
    "Imran dried his hands again.",
    "Sarojini cut the mangoes herself, stone and all, with a blade fixed to a wooden board. The children did the cold work. They rolled each piece in salt, mustard powder and red chilli powder, and dropped them into the jars. Then Sarojini poured in oil until it stood a finger's width above the top piece.",
    "'Why so many rules for one mango?' asked Imran.",
-   "Sarojini wiped her hands. 'Because we are not the only ones who want to eat it. The air is full of small living beings. Moulds, yeasts, bacteria. Their spores are on this table now. On you. They are waiting for food and water, as a seed waits for rain.'",
+   "Sarojini wiped her hands. 'Because we are not the only ones who want to eat it. The air is full of small living beings. Moulds, yeasts, bacteria. Their spores are on this table now. On you. Wherever they find food and water they grow, as a seed grows when the rain comes.'",
    "Imran looked at his hands with new respect.",
    "'So I make the jar a hard place to live,' said Sarojini. 'Salt pulls the water out of anyone who lands. The raw mango is sour, and most of them cannot bear sour. The oil on top shuts out the air. Dry jar, dry spoon, dry hands, so there is no puddle to start in. Any one of these, some could get past. All together, hardly any can.'",
    "'It is a desert,' said Harini. 'A sour, salty desert with an oil roof.'",
@@ -521,7 +521,7 @@
   },
   "three": {
    "who_am_i": "Your body carries about as many bacterial cells as cells of your own, most of them in your gut, where they help to digest your food. When you eat, you are feeding them too. So the eater at your plate is a whole community, and you are part of that community.",
-   "what_is_life": "A mould spore waits on a dry chapati for water, as a seed waits for rain. Given water, the spore grows, feeds and makes more spores. Life is the same activity in a mould, a mango tree and a child: taking in food, building a body, passing it on.",
+   "what_is_life": "A mould spore rests on a dry chapati until water comes, as a seed rests until the rain comes. Given water, the spore grows, feeds and makes more spores. Life is the same activity in a mould, a mango tree and a child: taking in food, building a body, passing it on.",
    "what_is_this_world": "The food on your plate was a plant or an animal, and before that it was air, water and soil. After you, it will feed bacteria and fungi and return to air, water and soil. Nothing in a kitchen is only food or only eater. Everything takes both turns."
   },
   "thread": "This lesson started with heat and flavour and ended with who gets to eat. The two are joined. Browning, souring and salting are all ways in which one living being changes food before another does. A dosa, a curd and a pickle are records of that sharing. The cook, the bacteria in the curd and the mould on the chapati are all doing the same thing with the same sugars. Consciousness is the ground from which all these eaters arise, and food is that ground passing from one form to another. Many scientists do not take that last step, and their view is given below.",
@@ -554,7 +554,7 @@
   ],
   "other_view": {
    "who": "Many observant Jains, following teachings on non-harm",
-   "view": "They take the lives of tiny beings more seriously than this lesson's cooks do. Because fermented foods, old pickles and food kept overnight hold countless small lives, many Jains avoid eating them. On this view the sharing of food with microbes is a reason for restraint, and no cause for delight."
+   "view": "Their tradition holds that all life, including life too small to see, deserves care. Fermented foods, old pickles and food kept overnight are understood to hold countless small lives, so many Jains choose not to eat them. On this view the sharing of food with microbes is a reason for restraint."
   },
   "practice": {
    "title": "One slow bite",
@@ -610,38 +610,17 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. Written on paper and not yet tried by a family. Main investigation, 7 days with about 20 minutes on day 1 and 3 minutes a day after: one chapati (or one slice of bakery bread) torn into five equal pieces. Each piece goes in its own small clear zip bag or clear lidded box, labelled. Piece 1: one teaspoon of plain water sprinkled on (the comparison piece). Piece 2: one teaspoon of strong salt water (one teaspoon of salt stirred into two teaspoons of water). Piece 3: one teaspoon of vinegar or lemon juice. Piece 4: dried first for a day under a fan or in the Sun until hard, and sealed dry. Piece 5: one teaspoon of plain water, sealed and kept in the fridge. Pieces 1 to 4 sit together in one shaded, warm place. The bags are sealed on day 1 and are never opened again. The child looks through the plastic once a day and records the first day any fuzz or coloured spot is seen. Expected: piece 1 moulds first, in about 2 to 5 days in hot, damp weather and up to 7 to 10 days in a cool, dry winter. Pieces 2, 3, 4 and 5 should stay clear much longer. Packet bread with a preservative can take longer than a week, so chapati or bakery bread is the first choice. The backup is to keep the bags in the warmest room and run to day 10. If piece 1 never moulds, that is a result to discuss, and the label of the bread is read for preservatives. Safety: mould spores can set off asthma and allergies, so no bag is opened, sniffed or tasted, and on the last day all five go unopened into the dustbin and hands are washed. A grown-up handles the bags if the child has asthma. All heating, frying, cutting, caramelising, hot oil and hot sand in the cards are done or described by a grown-up only. The nose-pinch test uses foods the family already eats. The Class 4 lesson has the apple dip, the tawa toast test and the dough washing, and the chemical reactions lesson has the browning slices, so those are not repeated. No family shape is assumed.",
+  "note": "Deep fields only. Written on paper and not yet tried by a family. Main investigation, 7 days with about 20 minutes on day 1 and 3 minutes a day after: one chapati (or one slice of bakery bread) torn into five equal pieces. Each piece goes in its own small clear zip bag or clear lidded box, labelled. Piece 1: one teaspoon of plain water sprinkled on (the comparison piece). Piece 2: one teaspoon of strong salt water (half a teaspoon of salt stirred into two teaspoons of water). Piece 3: one teaspoon of vinegar or lemon juice. Piece 4: dried first for a day under a fan or in the Sun until hard, and sealed dry. Piece 5: one teaspoon of plain water, sealed and kept in the fridge. Pieces 1 to 4 sit together in one shaded, warm place. The bags are sealed on day 1 and are never opened again. The child looks through the plastic once a day and records the first day any fuzz or coloured spot is seen. Expected: piece 1 moulds first, in about 2 to 5 days in hot, damp weather and up to 7 to 10 days in a cool, dry winter. Pieces 2, 3, 4 and 5 should stay clear much longer. Packet bread with a preservative can take longer than a week, so chapati or bakery bread is the first choice. The backup is to keep the bags in the warmest room and run to day 10. If piece 1 never moulds, that is a result to discuss, and the label of the bread is read for preservatives. Safety: mould spores can set off asthma and allergies, so no bag is opened, sniffed or tasted, and on the last day all five go unopened into the dustbin and hands are washed. A grown-up handles the bags if the child has asthma. All heating, frying, cutting, caramelising, hot oil and hot sand in the cards are done or described by a grown-up only. The nose-pinch test uses foods the family already eats. The Class 4 lesson has the apple dip, the tawa toast test and the dough washing, and the chemical reactions lesson has the browning slices, so those are not repeated. No family shape is assumed. Fact check and review 11 Dec 2026: 9 of the 16 quiz answer keys and 3 worksheet keys pointed at the wrong option and were corrected, with options reordered so correct answers are spread; Billing and Sherman 1998 (4,578 recipes, 36 countries) and Bromham 2021 (33,750 recipes, 70 cuisines) confirmed from the papers; pasteurising is 72 degrees for 15 seconds (card now says a pouch, not a carton); Dalaya and Kurien 1955 softened; salt water for piece 2 now half a teaspoon in two so it dissolves; meat test replaced by a sealed chapati test; cooked-rice order no longer says smell comes before danger; Jain wording made respectful; 7 jokes no longer personify.",
   "main_investigation": "The Keeping Test: which of five pieces of the same chapati grows mould first: plain and damp, salted, soured, dried, or kept in the fridge?",
   "verify": [
-   "Try the Keeping Test in a hot damp place and a cool dry place: on which day does the plain damp chapati piece show mould, and do the salted, soured, dried and fridge pieces stay clear to day 7?",
+   "Try the Keeping Test in a hot damp place and a cool dry place: on which day does the plain damp chapati piece show mould, and do the salted, soured, dried and fridge pieces stay clear to day 7? Does half a teaspoon of salt in two teaspoons of water dissolve fully?",
    "Try the nose-pinch test with jeera powder and with grated apple and potato.",
-   "Frying oil at about 160 to 190 degrees Celsius. Pressure cooker about 120 degrees.",
-   "Maillard reaction going quickly above about 140 degrees Celsius. Maillard 1912. John Edward Hodge 1953, his laboratory in Peoria, Illinois. Baking soda speeding browning.",
-   "Table sugar caramelising from about 160 degrees Celsius.",
-   "Acrylamide: 2002 report by Törnqvist's team at Stockholm University with the Swedish food agency, forming above about 120 degrees Celsius, the EFSA 2015 opinion, studies of large groups of people not finding a clear link, more forming in potatoes stored in the fridge.",
-   "About 400 kinds of smell sensor in people. Buck and Axel 1991, Nobel 2004.",
-   "Ikeda 1908. The 1901 German study (Hänig), its misreading in the 1940s, Virginia Collings 1974. Mattes 2015 on the taste of fat. Breast milk rich in the umami substance.",
-   "Charaka Samhita Sutrasthana chapter 26 and its six tastes. Tamil arusuvai.",
-   "Heat sensor firing above about 43 degrees Celsius. Julius 1997. Nobel Prize 2021 with Patapoutian. Birds' sensor not switched on by capsaicin. Tewksbury and Nabhan 2001, and the later fungus finding. Chillies reaching India in the 1500s.",
-   "Curcumin and chilli colour dissolving in fat. Mustard seeds popping from steam.",
-   "Milk fat droplets a few thousandths of a millimetre across.",
-   "Bacteria dividing about every 20 minutes at best, over 16 million from one in 8 hours. Fast growth between about 5 and 60 degrees Celsius.",
-   "Honey about 17 per cent water. Jam about two-thirds sugar.",
-   "The pH 4.6 line for botulism. Lothar Leistner and the hurdle idea.",
-   "Tamang's work at Sikkim University. Rajalakshmi's 1960s findings on B vitamins in fermented batter, in Vadodara.",
-   "Chemical changes roughly halving in speed for each 10 degree drop. Fridge about 4 degrees and freezer about minus 18. Appert 1810. Pasteur in the 1860s. Milk at 72 degrees for 15 seconds. Dalaya and Kurien, buffalo milk powder, 1955.",
-   "Benzoic acid in cranberries and cinnamon. The WHO cancer agency's 2015 classing of processed meat. The Southampton study of 2007 and the European warning on six colours. The mould poison on damp groundnuts (aflatoxin).",
-   "Billing and Sherman 1998: 4,578 recipes, 36 countries. Bromham and others 2021: 33,750 recipes, 70 kinds of cooking.",
-   "Microwaves of about 12 centimetres, more than two thousand million turns a second, reaching a centimetre or two into food. Percy Spencer 1945. Popcorn bursting at about 180 degrees Celsius (2015 study).",
-   "Maize cooked with lime for at least 3,000 years, niacin and pellagra, cause found in the 1930s. Kamala Sohonie refused in 1933 and first Indian woman with a science doctorate in 1939. Manasollasa about 1129 CE.",
-   "The 2023 smell-prediction program. Coriander tasting of soap and the 2012 study. One in four people as strong tasters of bitter and one in four as weak. Dogs having several times as many kinds of smell sensor.",
-   "HbA1c as the first step of the browning reaction. One teaspoon of salt in a litre raising the boiling point by about a tenth of a degree.",
-   "Robert Ho Man Kwok's 1968 letter and the blind tests of MSG. Sonnenburg trial 2021. Block and others 2015. Kevin Hall 2019, about 500 calories.",
-   "Redi 1668, Spallanzani 1765, Pasteur about 1860, Fanny Hesse 1881.",
-   "Taittiriya Upanishad 3.2 and 3.10.6. Tirukkural 322. Dogen's Tenzo Kyokun, 1237 CE.",
-   "About 38 million million bacterial cells and 30 million million human cells (2016 estimate).",
-   "The Jain practice of avoiding fermented foods, old pickles and food kept overnight.",
-   "Soibum made without salt over months. Avakaya ingredients and its season in Guntur."
+   "Acrylamide: Tornqvist 2002, EFSA 2015; John Edward Hodge 1953 at Peoria (a source calls him African American; his father taught at an African-American high school in Kansas City); Maillard 1912.",
+   "Ikeda 1908, Hanig 1901, Collings 1974, Mattes 2015; Charaka Samhita Sutrasthana chapter 26; Julius 1997 and Nobel 2021; Tewksbury and Nabhan 2001.",
+   "Tamang's work at Sikkim University; Rajalakshmi's 1960s findings in Vadodara; Leistner and the pH 4.6 line; Appert 1810; Pasteur 1860s; Hesse 1881.",
+   "Kamala Sohonie (refused in 1933, doctorate 1939); Manasollasa about 1129 CE; maize with lime for at least 3,000 years and the 1930s pellagra finding.",
+   "Taittiriya Upanishad 3.2 and 3.10.6; Tirukkural 322; Dogen's Tenzo Kyokun 1237 CE; the 2016 estimate of bacterial and human cells.",
+   "The Jain 'other view' wording (written respectfully, but a Jain reader should be asked to confirm it); soibum made without salt."
   ],
   "flashcard_words": [
    "boiling point",
@@ -1001,7 +980,7 @@
      "buy": "b-bags"
     },
     {
-     "item": "one teaspoon of salt stirred into two teaspoons of water",
+     "item": "half a teaspoon of salt stirred into two teaspoons of water until it dissolves",
      "qty": 1
     },
     {
@@ -1286,7 +1265,7 @@
      "say": "Say it in three parts: what I thought, what I saw, and why I think it happened.",
      "kid": "Wash your hands. Write three sentences: what I think, what I saw, and why.",
      "adult": false,
-     "parent": "Why: when we chew, small molecules float up behind the roof of the mouth into the nose. Smell sensors high in the nose send most of the flavour. The tongue senses sweet, sour, salty, bitter and umami only.",
+     "parent": "Why: when we chew, small molecules float up behind the roof of the mouth into the nose. Smell sensors high in the nose send most of the flavour. The tongue senses mainly sweet, sour, salty, bitter and umami.",
      "think": "Why does food taste dull when you have a cold?"
     }
    ]
@@ -1395,7 +1374,7 @@
        "b": "D: The freezing cold stops growth."
       },
       {
-       "f": "A carton of milk heated at the dairy for 15 seconds.",
+       "f": "A pouch of milk that the dairy heated to 72 degrees Celsius for 15 seconds.",
        "b": "D: Heat kills most microbes. This is pasteurising."
       },
       {
@@ -1577,7 +1556,7 @@
     {
      "id": "a1s3",
      "mins": 5,
-     "do": "Draw both glasses. Talk about why a cook fries turmeric and mustard seeds in oil before adding them to a dish. Put the oil and water down the sink with plenty of water and wipe the glasses.",
+     "do": "Draw both glasses. Talk about why a cook fries turmeric and mustard seeds in oil before adding them to a dish. Pour the oil into a container for the bin, put the water down the sink and wipe the glasses with kitchen paper.",
      "say": "Why do you think cooks fry spices in oil first? What does the oil carry?",
      "kid": "Draw both glasses. Say why cooks fry spices in oil.",
      "adult": false,
@@ -1645,7 +1624,7 @@
      "id": "a2s1",
      "mins": 5,
      "do": "Put 2 tablespoons of water and 2 of oil in each jar. Add 1 tablespoon of curd to jar B only. Close both lids tightly. Guess: which jar will stay mixed longer?",
-     "say": "Oil and water do not like to mix. What might curd do?",
+     "say": "Oil and water do not mix. What might curd do?",
      "kid": "Put oil and water in two jars. Add curd to one. Close the lids. Guess which stays mixed longer.",
      "adult": false,
      "parent": "Make sure the lids are tight."
@@ -2027,8 +2006,8 @@
    "t": "mcq",
    "p": "Sugar heated alone in a dry pan turns brown. Which kind of browning is this?",
    "opts": [
-    "Caramelising, which needs only sugar",
     "The Maillard reaction",
+    "Caramelising, which needs only sugar",
     "Rusting"
    ],
    "a": 1,
@@ -2043,7 +2022,7 @@
     "Oil and salt",
     "Sugars and amino acids from protein"
    ],
-   "a": 0,
+   "a": 2,
    "why": "The Maillard reaction joins sugars and amino acids in strong heat. A food with only sugar would caramelise instead.",
    "outcome": 1
   },
@@ -2051,11 +2030,11 @@
    "t": "mcq",
    "p": "Why does food taste dull when you have a blocked nose?",
    "opts": [
+    "Smell is much of flavour, and a blocked nose cannot sense it",
     "The tongue stops working in a cold",
-    "Food has less flavour in a cold",
-    "Smell is much of flavour, and a blocked nose cannot sense it"
+    "Food has less flavour in a cold"
    ],
-   "a": 2,
+   "a": 0,
    "why": "Smell molecules reach the nose from the back of the mouth. When the nose is blocked, most of the flavour is lost, while the tongue still senses sweet, sour, salty, bitter and umami.",
    "outcome": 2
   },
@@ -2063,8 +2042,8 @@
    "t": "mcq",
    "p": "Which of these is a taste that the tongue senses?",
    "opts": [
-    "Umami, the savoury taste",
     "The coolness of mint",
+    "Umami, the savoury taste",
     "The smell of ginger"
    ],
    "a": 1,
@@ -2075,11 +2054,11 @@
    "t": "mcq",
    "p": "Biting a green chilli burns the mouth, yet a thermometer shows no change. Why?",
    "opts": [
-    "The chilli is secretly hot inside",
-    "Capsaicin switches on the mouth's heat sensor",
-    "The mouth is warmer after chewing"
+    "The chilli is much hotter inside than outside",
+    "The mouth is warmer after chewing",
+    "Capsaicin switches on the mouth's heat sensor"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Capsaicin fits the same sensor that fires above about 43 degrees Celsius, so the brain gets a heat signal with no heat.",
    "outcome": 3
   },
@@ -2087,11 +2066,11 @@
    "t": "mcq",
    "p": "Why does mint feel cold in the mouth?",
    "opts": [
-    "Mint dries the mouth",
     "Menthol switches on a cold sensor",
+    "Mint dries the mouth",
     "The leaf is always cold"
    ],
-   "a": 2,
+   "a": 0,
    "why": "Menthol fits a cold sensor and fires it, so the brain gets a cold signal though the mint is at room temperature.",
    "outcome": 3
   },
@@ -2111,9 +2090,9 @@
    "t": "mcq",
    "p": "A cut apple goes brown even in a spotless kitchen. What causes it?",
    "opts": [
-    "Its own enzymes and oxygen from the air",
     "A mould growing in a minute",
-    "Dirt on the knife"
+    "Dirt on the knife",
+    "Its own enzymes and oxygen from the air"
    ],
    "a": 2,
    "why": "Enzymes inside the apple's cells work with oxygen, and no microbes are needed. Food can spoil in more than one way.",
@@ -2123,9 +2102,9 @@
    "t": "mcq",
    "p": "Why does salting keep fish for months?",
    "opts": [
+    "Salt draws water out, leaving little for microbes",
     "Salt kills every microbe at once",
-    "Salt makes the fish sweet",
-    "Salt draws water out, leaving little for microbes"
+    "Salt makes the fish sweet"
    ],
    "a": 0,
    "why": "Microbes need water. Salt takes the water out of both the fish and the microbes, so growth stops.",
@@ -2147,9 +2126,9 @@
    "t": "mcq",
    "p": "Which is a fair argument for added preservatives?",
    "opts": [
-    "They keep food safe longer and cut waste",
     "Food never needs any",
-    "They are always natural"
+    "They are always natural",
+    "They keep food safe longer and cut waste"
    ],
    "a": 2,
    "why": "A preservative slows microbes in tiny amounts, which means less food is thrown away. People still argue about the details, and 'natural' does not mean safe.",
@@ -2187,7 +2166,7 @@
     "The coriander changed",
     "People may sense the same food in different ways"
    ],
-   "a": 0,
+   "a": 2,
    "why": "People differ in their smell sensors, and nobody can test whether two people share the same experience of a taste. Both friends may be right about what they sense.",
    "outcome": 7
   }
@@ -2208,7 +2187,7 @@
       "Frying oil",
       "A hot dry tawa"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Extra heat turns more water into steam, so boiling water stays near its boiling point. Oil and a dry tawa can get much hotter.",
      "outcome": 0
     },
@@ -2381,7 +2360,7 @@
       "Spores can set off asthma and allergies",
       "The bags would lose their label"
      ],
-     "a": 0,
+     "a": 1,
      "why": "Mould spores float in the air and can be breathed in. The bags go unopened into the dustbin.",
      "outcome": 4
     }
@@ -2432,7 +2411,7 @@
       "About 40 days",
       "About 2 days"
      ],
-     "a": 2,
+     "a": 0,
      "why": "Ten degrees colder halves the speed, so the food keeps about twice as long, which is about 8 days. This is a rough rule only.",
      "outcome": 5
     },
@@ -2442,10 +2421,10 @@
      "a": [
       "Spores land on the rice",
       "Microbes feed and multiply",
-      "The smell changes",
-      "The rice becomes unsafe to eat"
+      "They make new substances in the rice",
+      "The rice may smell wrong or be unsafe to eat"
      ],
-     "why": "Microbes must arrive first, then grow, then change the food, and only then does the food become unsafe.",
+     "why": "Microbes arrive first, then grow, then change the food. The smell is only a late warning, and food can be unsafe before it smells wrong.",
      "outcome": 4
     },
     {
@@ -2510,7 +2489,7 @@
       }
      ],
      "ask": "Which view would you take? What would you test?",
-     "a": "Answers vary. A strong answer gives a reason and a test, such as keeping spiced and unspiced meat in the same way and comparing.",
+     "a": "Answers vary. A strong answer gives a reason and a test, such as keeping spiced and plain chapati pieces in sealed bags in the same way and comparing.",
      "why": "Many spices slow bacteria in a dish, but whether that is why cooks use them is still argued.",
      "outcome": 7
     },
@@ -2518,11 +2497,11 @@
      "t": "mcq",
      "p": "Why do some people find coriander soapy?",
      "opts": [
-      "People differ in their smell sensors",
       "The coriander is not fresh",
+      "People differ in their smell sensors",
       "They have no tongue taste"
      ],
-     "a": 0,
+     "a": 1,
      "why": "People have different sets of working smell sensors, so they can sense the same molecule differently.",
      "outcome": 2
     },
@@ -2552,10 +2531,10 @@
      "p": "Why does honey keep for years in a jar?",
      "opts": [
       "It is full of preservatives",
-      "It has so little free water that microbes cannot grow",
-      "It is always kept cold"
+      "It is always kept cold",
+      "It has so little free water that microbes cannot grow"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Honey is mostly sugar, which holds on to the water so tightly that microbes cannot use it.",
      "outcome": 5
     }
@@ -2635,7 +2614,7 @@
       "Helpful ones come first, leaving no room for harmful ones"
      ],
      "a": 2,
-     "why": "In fermented food, helpful microbes fill the food and make acid. Mould on a chapati arrived uninvited and grows on food that has nothing to stop it.",
+     "why": "In fermented food, helpful microbes fill the food and make acid. Mould on a chapati came from the air and grows on food that has nothing to stop it.",
      "outcome": 4
     },
     {
@@ -2720,20 +2699,20 @@
      "t": "write",
      "p": "Many Jain families avoid fermented foods and food kept overnight. Other families value them. Write one respectful sentence about each view.",
      "lines": 3,
-     "a": "Many Jain families avoid such foods because they hold countless tiny living beings, and they follow non-harm. Other families value fermented foods for their flavour and nourishment. Both views are about how people live with microbes.",
+     "a": "Many Jain families avoid such foods because, in their tradition, they are home to countless tiny living beings, and the principle of non-harm asks them to protect even those. Other families value fermented foods for their flavour and nourishment. Both views are about how people live with microbes.",
      "why": "A strong answer states each view fairly, without saying that one is right.",
      "outcome": 6
     },
     {
      "t": "mcq",
-     "p": "How could you fairly test whether spices protect meat?",
+     "p": "How could you fairly test whether spices protect food?",
      "opts": [
       "Taste both and choose",
       "Ask a friend",
-      "Keep spiced and plain meat the same way and compare"
+      "Keep spiced and plain chapati pieces the same way, sealed and never opened, and compare"
      ],
      "a": 2,
-     "why": "A fair test changes only the spices and keeps everything else the same. Never taste meat that may have gone off, and ask a grown-up to run such a test.",
+     "why": "A fair test changes only the spices and keeps everything else the same. Never open or taste a bag that holds mould, and ask a grown-up to help with such a test.",
      "outcome": 7
     }
    ]
@@ -2781,12 +2760,12 @@
    "a": "It was in a pickle."
   },
   {
-   "j": "Why do bacteria make terrible dinner guests?",
-   "a": "They double in number every twenty minutes."
+   "j": "What grows faster than a pile of homework?",
+   "a": "Bacteria in warm cooked rice, which double in number every twenty minutes."
   },
   {
-   "j": "Why is dosa batter such a good scientist?",
-   "a": "It rises to every occasion overnight."
+   "j": "What does dosa batter do when it is left alone overnight?",
+   "a": "It rises to the occasion, thanks to its yeasts and bacteria."
   },
   {
    "j": "Why does a boiling pot never get hotter than 100 degrees?",
@@ -2801,12 +2780,12 @@
    "a": "It was hot to the tongue but not to the thermometer."
   },
   {
-   "j": "What is a pickle's favourite subject?",
+   "j": "What subject do pickle makers love most?",
    "a": "Salt-ematics."
   },
   {
    "j": "Why does food taste dull when you have a cold?",
-   "a": "The flavour is knocking on a door that is blocked."
+   "a": "The smell cannot reach the sensors through a blocked nose."
   },
   {
    "j": "How do you make mint feel cold without a fridge?",

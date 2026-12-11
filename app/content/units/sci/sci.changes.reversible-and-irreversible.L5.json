@@ -79,7 +79,7 @@
    "concept": "In rusting, iron joins oxygen and water, and the rust is heavier and bulkier than the iron was",
    "status": "defined",
    "definition": "Rusting is a slow chemical change in which iron joins with oxygen in the presence of water to form hydrated iron oxide, a new brown, crumbly substance.",
-   "description": "A rusty nail looks eaten away, so most people guess that rusting makes iron lighter. Weigh it and you find the opposite. Rust is iron joined with oxygen from the air, with some water held in as well. The iron atoms are all still there, and oxygen atoms have been added. So 100 grams of iron becomes about 143 grams of dry rust, and more when the rust holds water. Rust also takes up more room than the iron it came from, up to about six times as much. Rust is weak and flaky, and it lets air and water through to the iron beneath. So rusting goes on until the iron is used up. Nothing you can do in a kitchen turns the brown crumbs back into grey metal.",
+   "description": "A rusty nail looks eaten away, so most people guess that rusting makes iron lighter. Weigh it and you find the opposite. Rust is iron joined with oxygen from the air, with some water held in as well. The iron atoms are all still there, and oxygen atoms have been added. So 100 grams of iron becomes about 143 grams of dry rust, and more when the rust holds water. Rust also takes up more room than the iron it came from, about two to six times as much, depending on the kind of rust. Rust is weak and flaky, and it lets air and water through to the iron beneath. So rusting goes on until the iron is used up. Nothing you can do in a kitchen turns the brown crumbs back into grey metal.",
    "examples": [
     "In flats near the sea in Chennai, Kochi and Mumbai, steel rods inside concrete rust and swell. The swelling cracks the concrete from inside.",
     "A steel wool scrubber left wet turns brown in a day or two, because its thin threads offer a large surface to the air.",
@@ -132,7 +132,7 @@
    "concept": "Cooking with heat runs many chemical changes at once and tangles long molecules together",
    "status": "defined",
    "definition": "Cooking with heat changes the proteins, starches and sugars of food into new forms and new substances through many chemical changes that happen together.",
-   "description": "An egg holds long, folded molecules called proteins, floating in water. At about 62 to 65 degrees Celsius the proteins of the white unfold. Their loose lengths catch on one another and join into a net that traps the water. The clear liquid becomes a white solid. In a dosa on a hot tawa, grains of starch swell and burst, proteins set, and sugars join with pieces of protein to make brown, tasty new substances. Hundreds of different changes run side by side. To uncook a dosa you would have to untie every new join in every molecule, in the right order. The lessons on kitchen science follow each of these changes in turn. Here the point is that cooked food is made of new materials.",
+   "description": "An egg holds long, folded molecules called proteins, floating in water. From about 62 to 65 degrees Celsius the proteins of the white begin to unfold. Their loose lengths catch on one another and join into a net that traps the water. The clear liquid becomes a white solid. In a dosa on a hot tawa, grains of starch swell and burst, proteins set, and sugars join with pieces of protein to make brown, tasty new substances. Hundreds of different changes run side by side. To uncook a dosa you would have to untie every new join in every molecule, in the right order. The lessons on kitchen science follow each of these changes in turn. Here the point is that cooked food is made of new materials.",
    "examples": [
     "A boiled egg cooled in the fridge stays solid, because the net of joined proteins does not come apart when the heat is taken away.",
     "Milk heated with a little lemon juice by a grown-up separates into paneer and a thin greenish liquid, and stirring never joins them again.",
@@ -271,7 +271,7 @@
    "concept": "Lime goes in a full circle: from shell to powder to wall and back to shell",
    "status": "defined",
    "definition": "The lime cycle is a chain of three chemical changes that begins and ends with calcium carbonate, the substance of limestone and seashells.",
-   "description": "Indian builders have used one chain of chemical changes for thousands of years, and it ends where it starts. Seashells and limestone are made of a substance called calcium carbonate. Heated in a kiln to about 900 degrees Celsius, it gives off carbon dioxide gas and becomes quicklime. Quicklime mixed with water becomes slaked lime, called chuna or sunnambu. This step gives out strong heat, and wet lime burns skin, so only trained workers do it. The lime is spread on a wall as plaster. Over months and years the plaster takes carbon dioxide back from the air. It turns into calcium carbonate again. The wall has become shell-stone. Each step is a chemical change, and together they make a circle.",
+   "description": "Indian builders have used one chain of chemical changes for many centuries, and it ends where it starts. Seashells and limestone are made of a substance called calcium carbonate. Heated in a kiln to about 900 degrees Celsius, it gives off carbon dioxide gas and becomes quicklime. Quicklime mixed with water becomes slaked lime, called chuna or sunnambu. This step gives out strong heat, and wet lime burns skin, so only trained workers do it. The lime is spread on a wall as plaster. Over months and years the plaster takes carbon dioxide back from the air. It turns into calcium carbonate again. The wall has become shell-stone. Each step is a chemical change, and together they make a circle.",
    "examples": [
     "The shining white walls of old houses in Chettinad in Tamil Nadu are lime plaster, polished smooth. Their builders mixed in egg white and other kitchen materials.",
     "Along the coasts of Kerala and Tamil Nadu, lime was long made by burning shells gathered from backwaters.",
@@ -542,7 +542,7 @@
   "deep_truth": {
    "truth": "In Turmeric There and Back, soap turned the yellow stain red and lemon turned it yellow again, many times. That was a chemical change, and it went back, because everything stayed on the paper. When wood burns, the new gases spread through the air and the heat spreads through the room. So a change is hard to undo when what it made has scattered. 'Cannot be undone' tells us how far things have spread.",
    "habit": "We say a change 'is irreversible' as if that were built into the change, the way red is built into a brick. That makes loss sound final and complete. The lesson shows that going back depends on where the pieces went and on who can pay the energy to gather them.",
-   "evidence": "The turmeric stain should change colour and return at least five times on the same spot. Rust is undone every day in furnaces, and burning is undone by every growing leaf."
+   "evidence": "The turmeric stain should change colour and return several times on the same spot. Rust is undone every day in furnaces, and burning is undone by every growing leaf."
   },
   "three": {
    "who_am_i": "The haemoglobin in your blood goes there and back all day, and your growing goes one way. You are made of both kinds of change, working together. The one-way changes are why you have a past and can remember it. So your memories and your story come from the same law that burns toast.",
@@ -633,34 +633,16 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. Written on paper and not yet tried by a family. Main investigation: strips of white paper or white cotton cloth rubbed or painted with a paste of half a teaspoon of turmeric powder in a little water and left to dry for about 20 minutes, a small bowl of soapy water made from bar soap or washing powder, lemon juice or vinegar, and cotton buds. The child dabs soapy water to turn a spot red, then lemon to turn it yellow, and counts how many times the same spot will go there and back, with a second strip kept untouched to compare. Expected: a clear red or red-brown with soap and a return to yellow with lemon at least five times, growing paler as the paper gets wet and the colour washes out. Bath soap that is very mild may give only orange, so the backup is washing powder or a pinch of washing soda dissolved by a grown-up. Baking soda is too weak to give a strong red. Nothing is tasted: the turmeric has soap on it. Turmeric stains clothes and tables, so work on old newspaper. Soapy water is kept away from eyes. An optional extra over several days: one dried strip taped inside a sunny window and one kept in a drawer, to see the sunlit one fade for good. No flame, no heat and no cutting are done by the child. Lime, kilns, furnaces and the burning of camphor and wood are described only. Wet lime (chuna) burns skin and is never handled. The Class 4 lesson has the toast ladder and the flour test, and the chemical reactions lessons have rusting and burning tests, so these are not repeated. No family shape is assumed.",
+  "note": "Deep fields only. Written on paper and not yet tried by a family. Main investigation: strips of white paper or white cotton cloth rubbed or painted with a paste of half a teaspoon of turmeric powder in a little water and left to dry for about 20 minutes, a small bowl of soapy water made from bar soap or washing powder, lemon juice or vinegar, and cotton buds. The child dabs soapy water to turn a spot red, then lemon to turn it yellow, and counts how many times the same spot will go there and back, with a second strip kept untouched to compare. Expected: a clear red or red-brown with soap and a return to yellow with lemon several times (perhaps three to five), growing paler as the paper gets wet and the colour washes out. Bath soap that is very mild may give only orange, so the backup is washing powder or a pinch of washing soda dissolved by a grown-up. Baking soda is too weak to give a strong red. Nothing is tasted: the turmeric has soap on it. Turmeric stains clothes and tables, so work on old newspaper. Soapy water is kept away from eyes. An optional extra over several days: one dried strip taped inside a sunny window and one kept in a drawer, to see the sunlit one fade for good. No flame, no heat and no cutting are done by the child. Lime, kilns, furnaces and the burning of camphor and wood are described only. Wet lime (chuna) burns skin and is never handled. The Class 4 lesson has the toast ladder and the flour test, and the chemical reactions lessons have rusting and burning tests, so these are not repeated. No family shape is assumed. Fact check and review 11 Dec 2026: 14 multiple-choice answer keys (9 quiz, 5 worksheet) pointed at the wrong option and were corrected, and the options were reordered by hand so the right answer is spread across positions; rust volume changed to 'two to six times'; lime 'thousands of years' changed to 'many centuries'; 'at least five trips' softened; school chalk may be gypsum (eggshell backup); quicklime is described only; 5 jokes no longer personify batter or nails; cell reprogramming says mouse skin cells.",
   "main_investigation": "Turmeric There and Back: how many times can soap and lemon turn one turmeric spot red and yellow again?",
   "verify": [
-   "Try Turmeric There and Back with bath soap, washing powder and baking soda: which gives a clear red, and how many there-and-back turns does one spot allow?",
+   "Try Turmeric There and Back with bath soap, washing powder and baking soda: which gives a clear red, and how many there-and-back turns does one spot allow (the unit now says several, perhaps three to five)?",
    "Does a turmeric strip in a sunny window fade for good within a week, in summer and in winter?",
-   "Ash from 1 kilogram of dry firewood: about 5 to 20 grams. About 1.8 kilograms of carbon dioxide and half a kilogram of water vapour.",
-   "100 grams of iron gives about 143 grams of dry rust. Rust taking up to about six times the room of the iron.",
-   "Delhi iron pillar: about 7 metres, about 1,600 years old. Balasubramaniam's 2000 finding on phosphorus and the protective layer.",
-   "Pamban rail bridge opened 1914.",
-   "Blast furnace above 1,500 degrees Celsius. Haematite as the main ore. The Agaria smelters. Iron working at Kodumanal more than 2,000 years ago.",
-   "Egg white setting at about 62 to 65 degrees Celsius.",
-   "Soibum in Manipur. Rice fermented overnight in water in Kerala.",
-   "Curcumin losing a hydrogen ion in a base and turning red, and fading in sunlight by breaking apart.",
-   "About 270 million haemoglobin molecules in a red blood cell, a life of about 120 days, one trip in about a minute at rest, more than a lakh loadings. Carbon monoxide binding over 200 times more strongly.",
-   "Bergman's tables of 1775. Berthollet at the Natron Lakes in 1799, published 1803. Guldberg and Waage 1864. Van 't Hoff's double arrows and Le Chatelier, both 1884.",
-   "Ten coins: 1 way for ten heads, 252 ways for five and five. Boltzmann 1877. Loschmidt 1876.",
-   "David Albert, Prigogine (Nobel 1977) and Barbour's 2014 work, each described fairly.",
-   "Lime kiln at about 900 degrees Celsius. Chettinad plaster with egg white. Shell lime on the Kerala and Tamil Nadu coasts.",
-   "Clay's irreversible change above about 500 to 600 degrees Celsius. Keezhadi pottery about 2,600 years old with scratched letters, and Keezhadi's nearness to Manamadurai. Vaigai river clay at Manamadurai.",
-   "The Vaisheshika view (pilupaka) and the Nyaya view (pitharapaka) of the firing of a pot, and the text they are reported in.",
-   "Samkhya Karika verse 9, and the examples of oil in sesame and curd from milk.",
-   "Gurdon 1962 (cell from a tadpole's gut). Takahashi and Yamanaka 2006, four genes, adult mouse skin cells. Nobel Prize 2012. Turritopsis dohrnii returning to the young form (1996).",
-   "Banded iron rocks older than two thousand million years holding most iron ore, in Odisha, Jharkhand and Karnataka. The two views of how they formed.",
-   "Cement hardening under water by chemical change. Aluminium recycling using about one twentieth of the energy. Cement making as a large source of carbon dioxide.",
-   "Wald and Hubbard in the 1950s on the light-bent molecule of the eye. Early tooth decay hardening again.",
-   "Sinclair laboratory's 2020 result on sight in old mice. Yoshida 2016, Sakai, and the enzyme factory in France.",
-   "Chandogya Upanishad 6.1.4. The Buddha's last words in Digha Nikaya 16. Rumi's lines in Masnavi book 3. The Charvaka comparison with fermented grain in Sarva-darshana-sangraha chapter 1.",
-   "Potters grinding fired pieces into grit for new clay, as practised in Tamil Nadu."
+   "Rust taking about two to six times the room of the iron; ash 5 to 20 grams from 1 kilogram of dry wood; egg white setting at about 62 to 65 degrees Celsius.",
+   "Delhi iron pillar (about 7 metres, about 1,600 years) and Balasubramaniam 2000; Pamban bridge 1914; Kodumanal iron more than 2,000 years old; Keezhadi pottery about 2,600 years old.",
+   "The Vaisheshika (pilupaka) and Nyaya (pitharapaka) views of firing a pot, and the later texts that report them; Samkhya Karika verse 9; Chandogya 6.1.4; Digha Nikaya 16; Rumi's lines; Charvaka in Sarva-darshana-sangraha chapter 1.",
+   "Haemoglobin figures (270 million per cell, 120 days, over 200 times for carbon monoxide); Bergman 1775, Berthollet 1799 and 1803, Guldberg and Waage 1864, van 't Hoff and Le Chatelier 1884; Boltzmann 1877 and Loschmidt 1876.",
+   "Gurdon 1962, Takahashi and Yamanaka 2006, Nobel 2012, Turritopsis 1996; Sinclair laboratory 2020; Yoshida 2016 and the French enzyme plant."
   ],
   "flashcard_words": [
    "physical change",
@@ -1121,7 +1103,7 @@
      "say": "Count each time it goes red and back to yellow. How many times has it gone there and back? Is the colour paler each time?",
      "kid": "Dab soap, then lemon, on the same spot. Count the trips. Do it on three spots.",
      "adult": false,
-     "parent": "Expected: at least about five trips, with the colour growing paler as the paper gets wet and the turmeric washes out. Use a fresh bud for each liquid so the liquids do not mix.",
+     "parent": "Expected: several trips, perhaps three to five, with the colour growing paler as the paper gets wet and the turmeric washes out. Use a fresh bud for each liquid so the liquids do not mix.",
      "ask": [
       {
        "q": "Why does the lemon bring the yellow back?",
@@ -1316,7 +1298,7 @@
        "b": "Box A: same material, goes back. Freeze the water and you have ice again."
       },
       {
-       "f": "Wax from a candle stub melting in the Sun and then setting again.",
+       "f": "Candle wax that melts on a very hot day and sets again when it cools.",
        "b": "Box A: same material, goes back. Cooling sets the wax again."
       },
       {
@@ -1637,7 +1619,7 @@
      "say": "Tell me exactly what you see. Which cups have bubbles? Where do the bubbles come from?",
      "kid": "Watch each cup. Write bubbles or no bubbles.",
      "adult": false,
-     "parent": "Expected: chalk and eggshell should fizz, and the pebble probably not, though a limestone pebble might. The gas is carbon dioxide.",
+     "parent": "Expected: chalk and eggshell should fizz, and the pebble probably not, though a limestone pebble might. The gas is carbon dioxide. Some school chalk is gypsum and does not fizz. If your chalk is silent, the eggshell is the proof.",
      "ask": [
       {
        "q": "Which solids fizzed?",
@@ -1651,7 +1633,7 @@
     {
      "id": "a2s3",
      "mins": 12,
-     "do": "Now draw the lime cycle. Start with a seashell, which is calcium carbonate. A kiln heats it, and it gives off carbon dioxide and becomes quicklime. A grown-up mixes quicklime with water to make slaked lime, which burns skin and is never handled by a child. Spread on a wall, it slowly takes carbon dioxide back from the air and hardens into calcium carbonate again. Draw four boxes in a circle with arrows.",
+     "do": "Now draw the lime cycle. Start with a seashell, which is calcium carbonate. A kiln heats it, and it gives off carbon dioxide and becomes quicklime. Builders mix quicklime with water to make slaked lime, which burns skin and is never handled by a child or at home. Spread on a wall, it slowly takes carbon dioxide back from the air and hardens into calcium carbonate again. Draw four boxes in a circle with arrows.",
      "say": "What goes out of the shell in the kiln? What comes back from the air? Why is it called a cycle?",
      "kid": "Draw the lime cycle as a circle of four boxes.",
      "adult": false,
@@ -1958,8 +1940,8 @@
    "t": "mcq",
    "p": "A log burns and only a little ash is left. What is true of the atoms?",
    "opts": [
-    "They are rearranged, with most now in invisible gases",
     "Most of them were destroyed by the fire",
+    "They are rearranged, with most now in invisible gases",
     "The fire turned them all into ash"
    ],
    "a": 1,
@@ -1983,8 +1965,8 @@
    "p": "A nail weighs 10 grams. After it has fully rusted, what will it weigh?",
    "opts": [
     "Exactly 10 grams",
-    "More than 10 grams, since oxygen has joined the iron",
-    "Less than 10 grams, since rust flakes off"
+    "Less than 10 grams, since rust flakes off",
+    "More than 10 grams, since oxygen has joined the iron"
    ],
    "a": 2,
    "why": "Rust is iron joined with oxygen, so it weighs more than the iron did. The nail looks eaten away because the rust is bulky and flaky.",
@@ -1994,11 +1976,11 @@
    "t": "mcq",
    "p": "Why can the turmeric spot return to yellow?",
    "opts": [
-    "The lemon gives back the hydrogen ion that the soap took",
     "The lemon washes the red away",
+    "The lemon gives back the hydrogen ion that the soap took",
     "The soap burns the turmeric"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Soap takes a hydrogen ion from the curcumin molecules, and they turn red. Lemon gives it back, and they turn yellow. The change runs both ways.",
    "outcome": 3
   },
@@ -2010,7 +1992,7 @@
     "Turmeric never changes",
     "Soap is not needed"
    ],
-   "a": 1,
+   "a": 0,
    "why": "A check spot with water only shows that the change is caused by the soap and not by wetting.",
    "outcome": 3
   },
@@ -2019,8 +2001,8 @@
    "p": "Why is a drop of ink that has spread in a glass of water so hard to un-mix?",
    "opts": [
     "Ink is heavier than water",
-    "Its particles are spread among far more arrangements than the starting one",
-    "The ink has become a new material"
+    "The ink has become a new material",
+    "Its particles are spread among far more arrangements than the starting one"
    ],
    "a": 2,
    "why": "No new material formed. There are so many more scattered arrangements than neat ones that the particles almost never return by chance.",
@@ -2030,11 +2012,11 @@
    "t": "mcq",
    "p": "Ten coins are tossed. Which result is likely?",
    "opts": [
-    "About five heads and five tails",
     "All ten heads",
+    "About five heads and five tails",
     "All ten tails"
    ],
-   "a": 0,
+   "a": 1,
    "why": "There are many more ways to make a mixed result than to make all heads. In the same way, scattered arrangements are far more common than neat ones.",
    "outcome": 4
   },
@@ -2042,11 +2024,11 @@
    "t": "mcq",
    "p": "Rust is iron joined with oxygen. What must a furnace do to get the iron back?",
    "opts": [
-    "Cool the ore down",
     "Pull the oxygen away, using great heat and coke",
+    "Cool the ore down",
     "Add more oxygen"
    ],
-   "a": 2,
+   "a": 0,
    "why": "A furnace removes the oxygen from the ore. The change can be undone, but only at great cost in heat and fuel.",
    "outcome": 5
   },
@@ -2054,11 +2036,11 @@
    "t": "mcq",
    "p": "Why is rust not turned back into iron at home?",
    "opts": [
-    "Taking oxygen off iron needs very high heat and a furnace",
     "Rust is a different element",
-    "Rust cannot be heated"
+    "Rust cannot be heated",
+    "Taking oxygen off iron needs very high heat and a furnace"
    ],
-   "a": 1,
+   "a": 2,
    "why": "The oxygen is held strongly. Only a furnace above 1,500 degrees Celsius with coke can pull it away.",
    "outcome": 5
   },
@@ -2066,11 +2048,11 @@
    "t": "mcq",
    "p": "One school said curd was in the milk all along, unshown. What is that view about?",
    "opts": [
-    "The curd was already there, so nothing new was made",
     "Milk and curd are always the same colour",
+    "The curd was already there, so nothing new was made",
     "Curd comes from water"
    ],
-   "a": 0,
+   "a": 1,
    "why": "The Samkhya school held that a changed thing was already present in its cause, as oil is in a sesame seed. Other schools said that something new comes to be.",
    "outcome": 6
   },
@@ -2078,11 +2060,11 @@
    "t": "mcq",
    "p": "Two Indian schools argued about curd and milk. What did they disagree about?",
    "opts": [
-    "Whether a changed thing is new or was already there",
     "Whether milk is white",
-    "Whether fire is hot"
+    "Whether fire is hot",
+    "Whether a changed thing is new or was already there"
    ],
-   "a": 1,
+   "a": 2,
    "why": "They disagreed about whether a change makes something new. Chemistry says new materials form, but the philosophical question did not end there.",
    "outcome": 6
   },
@@ -2090,8 +2072,8 @@
    "t": "mcq",
    "p": "Which question about one-way changes has no agreed answer yet?",
    "opts": [
-    "Why a rusty nail weighs more",
     "Why time runs one way when particle rules run both ways",
+    "Why a rusty nail weighs more",
     "Whether lemon turns turmeric yellow"
    ],
    "a": 0,
@@ -2100,13 +2082,13 @@
   },
   {
    "t": "mcq",
-   "p": "Adult skin cells were turned back into young cells in 2006. What does this teach about the word irreversible?",
+   "p": "Adult mouse skin cells were turned back into young cells in 2006. What does this teach about the word irreversible?",
    "opts": [
     "That all changes are easy to undo",
     "It may mean that nobody has found a way back yet",
     "That nothing in life changes"
    ],
-   "a": 2,
+   "a": 1,
    "why": "Growing up looked one-way until scientists found a way to undo it in cells. Irreversible often means that we do not yet know how.",
    "outcome": 7
   }
@@ -2265,7 +2247,7 @@
       "Pulls the oxygen away from the iron",
       "Adds more oxygen to the ore"
      ],
-     "a": 2,
+     "a": 1,
      "why": "Iron ore is iron joined with oxygen. A furnace uses great heat and coke to take the oxygen away.",
      "outcome": 5
     },
@@ -2298,7 +2280,7 @@
       "Tumblers are heavy",
       "Ash is a gas"
      ],
-     "a": 1,
+     "a": 0,
      "why": "The rules for single particles work backwards too, and yet a tumbler never un-smashes. This is an open puzzle.",
      "outcome": 7
     }
@@ -2343,8 +2325,8 @@
      "t": "mcq",
      "p": "A sealed soda bottle looks still, though gas moves in and out of the drink. What does this show?",
      "opts": [
-      "The two movements are equal, so there is a balance",
       "Nothing is happening in the bottle",
+      "The two movements are equal, so there is a balance",
       "The gas is gone"
      ],
      "a": 1,
@@ -2433,11 +2415,11 @@
      "t": "mcq",
      "p": "Why is the ash of a log so much lighter than the log?",
      "opts": [
-      "Most of the log's atoms left as invisible gases",
       "The ash is packed tighter",
-      "The fire destroys atoms"
+      "The fire destroys atoms",
+      "Most of the log's atoms left as invisible gases"
      ],
-     "a": 0,
+     "a": 2,
      "why": "The wood's carbon and hydrogen joined oxygen and left as gases, so only a little solid ash remained.",
      "outcome": 2
     },
@@ -2470,7 +2452,7 @@
       "By drying out in the air",
       "By melting and cooling"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Cement powder reacts with water and grows a mass of interlocking crystals. It hardens even under water.",
      "outcome": 0
     }
@@ -2491,7 +2473,7 @@
       "The movements in and out are equal",
       "The gas is stuck"
      ],
-     "a": 2,
+     "a": 1,
      "why": "Both movements are equal, so the amounts stay the same.",
      "outcome": 3
     },
@@ -2637,7 +2619,7 @@
     },
     {
      "t": "mcq",
-     "p": "In 2006, scientists turned adult skin cells into young cells. What does this suggest about calling something irreversible?",
+     "p": "In 2006, scientists turned adult mouse skin cells into young cells. What does this suggest about calling something irreversible?",
      "opts": [
       "It may only mean that nobody has found a way back yet",
       "It means that all changes are easy to undo",
@@ -2692,8 +2674,8 @@
    "a": "There are far too many ways to be scrambled."
   },
   {
-   "j": "Why did the scientist squeeze lemon on the red turmeric spot?",
-   "a": "To get it back in the yellow."
+   "j": "Why was the turmeric spot squeezed with lemon after it turned red?",
+   "a": "To get it back in the yellow, with a hydrogen ion to spare."
   },
   {
    "j": "Why is a log lighter after a fire?",
@@ -2712,16 +2694,16 @@
    "a": "The lime cycle, which takes a seashell to a wall and back."
   },
   {
-   "j": "How can you tell a rusty nail has an honest weight?",
-   "a": "It puts on weight when it rusts, and it never hides the oxygen."
+   "j": "Why does a rusty nail weigh more than the nail you started with?",
+   "a": "Oxygen from the air has joined the iron."
   },
   {
-   "j": "Why does dosa batter never get tired of rising?",
-   "a": "It has billions of bubble-makers working through the night."
+   "j": "Why does dosa batter rise overnight with nobody pushing it?",
+   "a": "Billions of tiny yeasts and bacteria in it make gas bubbles."
   },
   {
-   "j": "Why was the ink drop in the water so hard to find again?",
-   "a": "It spread out and joined the crowd."
+   "j": "Why is an ink drop in water so hard to gather again?",
+   "a": "Its particles have spread out among far more places than the one they started in."
   }
  ],
  "maths": [

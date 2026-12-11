@@ -1,0 +1,190 @@
+{
+ "unit": "sci.health.sleep.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.examples.0",
+   "value": "Many athletes do their best in the late afternoon or early evening, when body temperature and muscle strength are near their daily high."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.2",
+   "value": "Skin cells divide more at night than by day, which may be one reason a small scrape mends well while you sleep."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.1.explanation",
+   "value": "The body is more like a network of clocks that signal each other than a band with one leader. Food, exercise and body temperature also set clocks. The SCN is the clock that is set most strongly by light."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "In 2021 Chad Jensen's team at Brigham Young University compared 167 young adults who used a phone with the night-time colour setting on, with it off, and with no phone at all before bed. Across the whole group they found no clear difference in sleep among the three."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.0.explanation",
+   "value": "Street lighting helps people see the road and feel safer after dark. Women's groups in several cities, in India and elsewhere, have asked for more and better street lights."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "People once thought only animals with large brains sleep. By the working description above, fruit flies sleep, as two teams showed in 2000. Honeybees sleep, and bees kept from sleep give less exact dances to guide their sisters to flowers. In 2017 a team at the California Institute of Technology, led by graduate students, showed that the upside-down jellyfish Cassiopea rests at night, responds slowly, and rests more after a disturbed night. This jellyfish has nerves in a net and no brain in a head. Plants fold their leaves at night. Whether that should be called sleep, nobody has settled. Science has no final definition of sleep and no agreed answer to why sleep began."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.2.who",
+   "value": "Some plant scientists, who study how plants behave"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.who",
+   "value": "Advaita Vedanta, following the Mandukya Upanishad and its commentator Gaudapada, whom scholars place somewhere between the 6th and 8th centuries CE"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.1.explanation",
+   "value": "In deep sleep there is no awareness at all. On waking, a person infers that they slept well, as one does from how rested the body feels."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.2",
+   "value": "Farmers use the clocks of plants. Lamps lit for a few hours at night in chrysanthemum fields, as flower growers in several parts of India do, delay flowering until the market wants the flowers."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "Chrysanthemum growers in several parts of India light their fields for a few hours at night, so the plants flower when the market wants flowers. Look at a flower seller's stall in the season and think about what clock the flowers kept."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "So far the lesson has asked when we sleep. Now it asks what sleep does. One answer is about memory. In 1924 John Jenkins and Karl Dallenbach at Cornell University asked two students to learn lists of made-up syllables such as 'zof' and 'kib'. The students were tested 1, 2, 4 or 8 hours later. Sometimes they slept in those hours. Sometimes they stayed awake. After 8 hours awake they remembered only a small share, roughly one syllable in ten. After 8 hours asleep they remembered roughly half. The same people learned the same kind of list. The only change was sleep. Many later studies with many more people have found the same direction."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Day Curve Test, the same hand usually makes a somewhat different number of dots at different hours, and your sleepiness usually rises and falls. Nobody told your body the time. Clocks in your cells kept it, and daylight set them. Those clocks run close to 24 hours because the Earth takes 24 hours to turn. So the turning of the planet is copied inside your body."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "Your own chart may show it: dot counts and sleepiness scores often change with the hour in a pattern that repeats over three days, though the change can be small. If your counts stayed level, your sleepiness scores may still have risen and fallen. That is the same clock that kept a touch-me-not plant opening in a dark cupboard and Michel Siffre's days going in a cave."
+  },
+  {
+   "op": "set",
+   "path": "jokes.0",
+   "value": {
+    "j": "What do you call a rhythm that lasts about a day?",
+    "a": "Circadian. 'Circa' means about, because no cell clock is ever exactly on time."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.1",
+   "value": {
+    "j": "Why did the traveller from Chennai eat a second dinner in London?",
+    "a": "Her body clock was still on Chennai time, so it was dinner time again for her."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.2",
+   "value": {
+    "j": "Why do turtle beaches need dim lamps that point down?",
+    "a": "So the brightest thing the hatchlings can see is still the sea."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.3",
+   "value": {
+    "j": "Why did the bat watcher leave her watch at home?",
+    "a": "The roost empties at about the same time every evening, so the bats are a better clock."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.5",
+   "value": {
+    "j": "Why is a conductor a good picture of the SCN?",
+    "a": "A conductor makes none of the music, yet keeps all the players in step. (Only a picture: the SCN is a small cluster of cells.)"
+   }
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.6",
+   "value": "At the end of your turn, whether you played a card or passed, draw back up to 4 cards if the draw pile has any left. If you have no card to play, or do not want to play one, you pass."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.9",
+   "value": "Playing alone: deal yourself 4 cards, and play one card in each round if you can. Try to score 10 or more. Try again to beat your best score."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials",
+   "value": [
+    {
+     "item": "a small battery torch, or a phone torch",
+     "qty": 1
+    },
+    {
+     "item": "cardboard, a paper cone or a paper cup to make hoods",
+     "qty": 1,
+     "buy": "b-card"
+    },
+    {
+     "item": "two sheets of white paper",
+     "qty": 2
+    },
+    {
+     "item": "paper tape or masking tape",
+     "qty": 1
+    },
+    {
+     "item": "scissors, used by a grown-up or with a grown-up beside",
+     "qty": 1
+    },
+    {
+     "item": "a dim room, such as a room with the curtains drawn in the evening",
+     "qty": 1
+    },
+    {
+     "item": "paper and pencil for a score table",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.do",
+   "value": "Make the usual fixes first. Try a downward-pointing hood made of a cone of paper or a paper cup with the bottom cut away by a grown-up. Test it three times and score."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.parent",
+   "value": "Cutting a paper cup or thick card needs a grown-up. Use scissors with care."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.3.think",
+   "value": "Women's groups in several cities have asked for better street lamps so that they can walk home safely. How could a lamp be good for them and also for the turtles?"
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.ask.0.good.0",
+   "value": "Divide the walk time by the replay time. The replay is often several times faster, though it varies from child to child."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.4.ask.1.good.0",
+   "value": "Usually only from a few seconds to a couple of minutes, depending on the place and the season, which is why the clock can keep up by resetting each day."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.4.parent",
+   "value": "Day length changes very slowly from one day to the next, usually by a few seconds to a couple of minutes. Because most sources give times to the minute, some days may show no change at all. Over weeks the change adds up."
+  }
+ ]
+}

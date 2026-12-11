@@ -74,7 +74,7 @@ A germ is a tiny living being or a virus who can make a body ill. An infectious 
 ### If each sick person infects two others, the numbers double at every step · *defined*
 **Definition:** Doubling means multiplying by two at each step. Growth by repeated multiplying is called exponential growth.
 
-Suppose one person passes a germ to two people. Each of them passes the germ to two more. Count the new cases at each step: 1, 2, 4, 8, 16, 32. The start looks slow. But after 10 steps there are 1,024 new cases in that step alone. After 20 steps there are more than 10 lakh. This is why health workers hurry when the numbers are still small. Waiting one more step always costs as many new cases as all the steps before it added together.
+Suppose one person passes a germ to two people. Each of them passes the germ to two more. Count the new cases at each step: 1, 2, 4, 8, 16, 32. The start looks slow. But after 10 steps there are 1,024 new cases in that step alone. After 20 steps there are more than 10 lakh. This is why health workers hurry when the numbers are still small. Waiting one more step costs about as many new cases as all the steps before it added together.
 - e.g. An old Indian story tells of a king who agreed to pay the inventor of chess in rice: 1 grain on the first square, 2 on the second, 4 on the third, doubling to the 64th. The last square alone would need more rice than India grows in many years.
 - e.g. If a step takes 5 days, 10 steps take only 50 days.
 - e.g. Bacteria who divide in two every 20 minutes in warm milk can go from one to more than 10 lakh in under 7 hours, which is how milk turns to curd overnight.
@@ -105,7 +105,7 @@ A vaccine is a safe preparation that teaches the body's defences to know a germ 
 - e.g. India's last case of smallpox was in 1975. The last natural case in the world was in Somalia in 1977.
 - e.g. India's last case of polio caused by the wild virus was found in Howrah, West Bengal, in January 2011.
 - **Public health scientists such as Gagandeep Kang, of Vellore:** Vaccination is something a person does for themselves and for others at once. The strongest protection for a baby too young for a vaccine is a ring of protected people.
-- **Epidemiologists who studied COVID-19, such as Marc Lipsitch:** The simple formula assumes that immunity is complete and lasts. For germs who change quickly, or where protection fades, a community may never reach lasting herd immunity and needs other tools too.
+- **Some epidemiologists who studied COVID-19, such as Marc Lipsitch:** The simple formula assumes that immunity is complete and lasts. For germs who change quickly, or where protection fades, a community may never reach lasting herd immunity and needs other tools too.
 ### A model is a simplified picture, and real people do not mix evenly · *defined*
 **Definition:** A model is a simplified description of something real, written in numbers or rules, that is used to work out what may happen.
 
@@ -120,26 +120,26 @@ The sums so far treat every person as the same. Real life is lumpier. Most sick 
 
 If people passed on a germ only when they felt ill, staying in bed would stop most spread. Many germs do not work that way. With measles, flu and COVID-19, a person can pass the germ on a day or more before feeling ill. So health workers find the contacts of each sick person. A contact is someone who was close to the sick person in the days when the germ could pass. Contacts are asked to stay apart until the incubation period is over. This is contact tracing. It is detective work, and it cuts chains that nobody can see yet. Being asked to stay apart is never a punishment, and being a contact is nobody's fault.
 - e.g. The word quarantine comes from 'quaranta giorni', which is Italian for forty days. From 1377 CE the port of Ragusa, now Dubrovnik, made ships from plague areas wait for thirty days before landing. Venice later made it forty.
-- e.g. Incubation periods differ widely: about 2 days for flu, about 10 to 14 days for measles, and usually some weeks for rabies.
+- e.g. Incubation periods differ widely: about 2 days for flu, about 10 to 14 days for measles, and usually one to three months for rabies, though it can be shorter or much longer.
 - e.g. In the Nipah outbreak in Kozhikode, Kerala, in 2018, health workers listed more than two thousand contacts and checked on them daily.
 ### Many human diseases began in other animals, and people pass diseases to other animals too · *defined*
 **Definition:** A zoonosis is a disease whose germs pass between non-human animals and people. When a germ crosses from one kind of animal to another for the first time, it is called a spillover.
 
-People are animals, and germs do not check which animal they are in. About 6 in every 10 known infectious diseases of people are shared with other animals. Of the diseases that have newly appeared in people, about 7 in 10 came from other animals. Rabies comes mostly through dog bites. Nipah virus lives in fruit bats. Bird flu lives in wild water birds. The crossing goes both ways. People have given COVID-19 to pet cats, to farmed mink and to lions in the zoo at Vandalur near Chennai in 2021. People have given tuberculosis to elephants who live near them. So 'animal disease' and 'human disease' are labels we add. To the germ there is one large world of bodies.
+People are animals, and germs do not check which animal they are in. About 6 in every 10 known infectious diseases of people are shared with other animals. Of the diseases that have newly appeared in people, about 6 in 10 came from other animals. Rabies comes mostly through dog bites. Nipah virus lives in fruit bats. Bird flu lives in wild water birds. The crossing goes both ways. People have given COVID-19 to pet cats, to farmed mink and to lions in the zoo at Vandalur near Chennai in 2021. People have given tuberculosis to elephants who live near them. So 'animal disease' and 'human disease' are labels we add. To the germ there is one large world of bodies.
 - e.g. Measles is thought to have arisen long ago from a virus of cattle, after people began to live closely with herds.
 - e.g. Rabies can be prevented after a bite. Health workers everywhere ask the same two things: wash the wound with soap and running water for 15 minutes, and go to a doctor the same day.
 - e.g. The word zoonosis was coined in the 1800s by the German doctor Rudolf Virchow.
-- **Louise Taylor and colleagues in Edinburgh, in 2001, and Kate Jones and colleagues in London, in 2008:** They counted every known human germ and every newly appeared disease. Their counts gave the 6 in 10 and about 7 in 10 figures.
-- **Wildlife veterinarians such as William Karesh:** The usual telling makes other animals the danger and people the victims. Yet it is mostly human actions, such as clearing forests, crowding farm animals and trading wild animals, that bring species close enough for germs to cross.
+- **Louise Taylor and colleagues in Edinburgh, in 2001, and Kate Jones and colleagues in London, in 2008:** They counted every known human germ and every newly appeared disease. Their counts gave these figures.
+- **Wildlife veterinarians and disease ecologists:** The usual telling makes other animals the danger and people the victims. Yet it is mostly human actions, such as clearing forests, crowding farm animals and trading wild animals, that bring species close enough for germs to cross.
 ### A spillover happens when lives overlap: the story of Nipah and the fruit bats · *defined*
 **Definition:** A reservoir host is a kind of animal in whom a germ lives over the long term, often without making that animal ill.
 
-Large fruit bats, called flying foxes, carry Nipah virus and usually stay well. They are the reservoir host. The virus leaves the bat in saliva and urine. A person may catch the virus from fruit or palm sap that a bat has fed on. Nipah was first identified in 1998 and 1999 in Malaysia, where it passed from bats to farmed pigs and then to pig farmers. In May 2018 it appeared in Kozhikode in Kerala. Doctors recognised the virus within days. Fewer than 25 people fell ill, and the outbreak was over in about a month. The bats are not at fault. They pollinate trees and spread seeds across whole forests.
+Large fruit bats, called flying foxes, carry Nipah virus and usually stay well. They are the reservoir host. The virus leaves the bat in saliva and urine. A person may catch the virus from fruit or palm sap that a bat has fed on. Nipah was first identified in 1998 and 1999 in Malaysia, where it passed from bats to farmed pigs and then to pig farmers. In May 2018 it appeared in Kozhikode in Kerala. Doctors recognised the virus within days. Fewer than 25 people fell ill, and the outbreak was over in about a month. Nipah is a serious illness, and most of the people who fell ill in 2018 did not survive. The bats are not at fault. They pollinate trees and spread seeds across whole forests.
 - e.g. Lini Puthussery, a nurse at Perambra, cared for the first patients in 2018, caught the virus and died. Kerala remembers her as one of those who stopped the outbreak.
 - e.g. In Australia, Raina Plowright and Peggy Eby studied a related bat virus for 25 years. They reported in 2022 that spillovers came after the bats' winter food trees were cleared. Hungry bats moved to farms and shed more virus.
 - e.g. Their work suggests that planting back the trees that flower in winter could prevent spillovers.
 - **Frightened neighbours during an outbreak, in many countries:** When a disease is traced to bats, people often want to drive the bats away or cut down their roost trees.
-- **Bat ecologists such as Raina Plowright and Rohit Chakravarty:** Disturbing a roost stresses the bats and scatters them over a wider area. Stressed bats shed more virus. Leaving the roost alone, covering palm sap pots and not eating bitten fruit protect people better.
+- **Bat ecologists such as Raina Plowright:** Disturbing a roost stresses the bats and scatters them over a wider area. Stressed bats shed more virus. Leaving the roost alone, covering palm sap pots and not eating bitten fruit protect people better.
 ### One Health: the health of people, other animals and the land rise and fall together · *defined*
 **Definition:** One Health is the approach that treats the health of people, of other animals and of the places they live in as one connected system.
 
@@ -157,7 +157,7 @@ A germ moves only as fast as their hosts. The plague called the Black Death cros
 - e.g. The Hindi poet Suryakant Tripathi 'Nirala' wrote that he lost much of his family in 1918 and saw the Ganga filled with the dead.
 - e.g. In 2015 the World Health Organization asked that new diseases no longer be named after places, peoples or animals, because such names bring blame and harm.
 - **Historians of India such as David Arnold:** India's huge toll in 1918 was not only the virus. That year the monsoon failed, food prices were high, grain was still being exported for the war, and there were few doctors for the poor. Hunger and rule from far away made the disease deadlier.
-- **Virologists such as Jeffery Taubenberger, who rebuilt the 1918 virus's genes from preserved samples:** The 1918 virus was itself unusually deadly, and most deaths came from bacterial infections of the lungs that followed, at a time before antibiotics.
+- **Virologists such as Jeffery Taubenberger, who read the 1918 virus's genes from preserved samples:** The 1918 virus was itself unusually deadly, and most deaths came from bacterial infections of the lungs that followed, at a time before antibiotics.
 ### Public health means protecting a whole community at once · *defined*
 **Definition:** Public health is the work of keeping a whole population well, by preventing disease before it starts and stopping its spread.
 
@@ -187,9 +187,9 @@ Every strong tool against an epidemic costs something. Closing markets slows a v
 ### Safe laboratories keep dangerous germs inside while scientists learn how to stop them · *defined*
 **Definition:** Biosafety levels are four grades of laboratory safety, from level 1 for harmless microbes to level 4 for the most dangerous germs with no cure.
 
-To make a test or a vaccine, scientists must grow the germ. A laboratory is graded by how dangerous the germs are. At level 1, washing hands and a lab coat are enough. At level 4, the laboratory is a sealed box inside a building. The air pressure inside is kept lower than outside, so air only ever flows inwards. Air going out passes through filters fine enough to catch viruses. Scientists wear a full suit with its own air supply and take a chemical shower on the way out. All waste is heated under pressure until nothing in it is alive. India's level 4 laboratory is at the National Institute of Virology in Pune.
-- e.g. In March 2020 scientists at the National Institute of Virology, led by Priya Abraham, grew the COVID-19 virus from patients' samples. India was among the first few countries to do so.
-- e.g. Pragya Yadav led the institute's level 4 team. The virus they grew was used to make one of India's vaccines.
+To make a test or a vaccine, scientists often need to grow the germ. A laboratory is graded by how dangerous the germs are. At level 1, washing hands and a lab coat are enough. At level 4, the laboratory is a sealed box inside a building. The air pressure inside is kept lower than outside, so air only ever flows inwards. Air going out passes through filters fine enough to catch viruses. Scientists wear a full suit with its own air supply and take a chemical shower on the way out. All waste is heated under pressure until nothing in it is alive. India's level 4 laboratory is at the National Institute of Virology in Pune.
+- e.g. In early 2020 scientists at the National Institute of Virology in Pune, whose director is Priya Abraham, grew the COVID-19 virus from the samples of the first patients in Kerala. India was among the first few countries to do so.
+- e.g. Virus grown in India was later used to develop one of India's vaccines.
 - e.g. Accidents have happened. In 1978, a year after the last natural case, the photographer Janet Parker in Birmingham, England, caught smallpox from a laboratory in her building and died. Rules were tightened afterwards.
 ### Germs change as they spread, and they do not always become milder · *defined*
 **Definition:** A variant is a form of a germ whose genetic code has changed a little from the earlier form.
@@ -232,15 +232,15 @@ In almost every epidemic, people have looked for someone to blame. In the Black 
 - Healthy carriers exist: a person can carry and pass on a germ without ever feeling ill. *How we know:* Typhoid bacteria were grown again and again from samples given by Mary Mallon in New York between 1907 and her death in 1938, though she had no symptoms. The same has since been shown for polio, cholera and many other infections.
 
 ## How we found out
-**John Snow, Louis Pasteur, Robert Koch, Ronald Ross, Kishori Mohan Bandyopadhyay, Hilda Hudson, William Kermack, Anderson McKendrick, 1854 to 1927.** For centuries most doctors in Europe and India held that epidemics came from bad air rising off filth. It fitted what they saw, because illness was worst in the dirtiest, most crowded lanes. In 1854 John Snow mapped the cholera deaths of one London neighbourhood and found them gathered round a single water pump. Few doctors accepted his reasoning in his lifetime. In the 1860s to 1880s Louis Pasteur and Robert Koch showed that particular microbes cause particular diseases. Then came the question of how a disease moves through a whole population. In 1897, in Secunderabad, Ronald Ross found the malaria parasite in a mosquito. Indian assistants, among them Kishori Mohan Bandyopadhyay, helped his later work in Kolkata. Ross went on to write equations for epidemics, and from 1916 the mathematician Hilda Hudson worked them out with him. In 1927 William Kermack and Anderson McKendrick showed why an outbreak ends before everyone has been ill, and tested their sums on the Bombay plague of 1905 and 1906. Epidemic models used today grow from theirs.  
+**John Snow, Louis Pasteur, Robert Koch, Ronald Ross, Hilda Hudson, William Kermack, Anderson McKendrick, 1854 to 1927.** For centuries most doctors in Europe and India held that epidemics came from bad air rising off filth. It fitted what they saw, because illness was worst in the dirtiest, most crowded lanes. In 1854 John Snow mapped the cholera deaths of one London neighbourhood and found them gathered round a single water pump. Few doctors accepted his reasoning in his lifetime. In the 1860s to 1880s Louis Pasteur and Robert Koch showed that particular microbes cause particular diseases. Then came the question of how a disease moves through a whole population. In 1897, in Secunderabad, Ronald Ross found the malaria parasite in a mosquito. Ross went on to write equations for epidemics, and from 1916 the mathematician Hilda Hudson worked them out with him. In 1927 William Kermack and Anderson McKendrick showed why an outbreak ends before everyone has been ill, and tested their sums on the Bombay plague of 1905 and 1906. Epidemic models used today grow from theirs.  
 *What people believed before:* Epidemics come from bad air given off by filth. It was believable because disease and bad smells were found in the same places, and cleaning up did reduce illness.
 
 ## Challenging perspectives
-- **The COVID-19 virus first reached people through a laboratory accident, and not from an animal at a market.** (Some scientists and several government agencies, with most virologists who have published on the question holding the other view; *debated*)  
+- **The COVID-19 virus first reached people through a laboratory accident, and not from an animal at a market.** (Some scientists and some government agencies, with most virologists who have published on the question holding the other view; *debated*)  
   For: The first known outbreak was in Wuhan, a city with a large laboratory that studies bat coronaviruses. The animal that passed the virus to people has not been found, and early records were not fully shared.  
-  Against: The earliest known cases cluster around one market where live wild mammals were sold, and virus traces were found on stalls that held them. Related viruses live in wild bats, and earlier coronavirus outbreaks came through animals sold for food.
+  Against: The earliest known cases cluster around one market where live wild mammals were sold, and virus traces were found on stalls that held them. Related viruses live in wild bats, and earlier coronavirus outbreaks came through animals sold for food. In 2025 a World Health Organization advisory group said that the evidence pointed more towards an animal origin. The group could not settle the question, because some information had never been shared.
 - **India's deaths from COVID-19 in 2020 and 2021 were about ten times the official count.** (The World Health Organization in 2022, and a team led by Prabhat Jha in the same year; *debated*)  
-  For: The World Health Organization estimated about 47 lakh excess deaths in India over the two years, against about 4.8 lakh officially reported. Household surveys by Jha's team gave a similar range.  
+  For: The World Health Organization estimated about 47 lakh excess deaths in India over the two years, against about 4.8 lakh officially reported. Household surveys by Jha's team found about 32 lakh deaths from June 2020 to July 2021 alone, also far above the official count.  
   Against: The Government of India disputed the method. It argued that models built for countries with poor records should not be used for India, which registers most deaths, and that not every excess death was caused by the virus.
 - **Epidemics are caused by bad air rising from filth.** (Most doctors in Europe and India until the 1870s, including Florence Nightingale for much of her life; *rejected*)  
   For: Disease was worst where the smell was worst, and cleaning up drains and rubbish reduced it.  
@@ -353,7 +353,7 @@ Kamala ajji put the tin box on her lap. 'I never found the edge of it,' she said
   *Parent says:* Which village should we protect? Which sick village will spread the most?  
   *Child mode:* Play a card. Roll for each sick village. Count the sick villages.
   - Ask: Which tool did the most good in your game? (good: Answers vary. Ring vaccination around sick villages usually helps the most.)
-  - Note: This game was run many times on a computer with sensible play. With 2 villages sick to start and one card a round, careful teams win about 8 times in 10. A team that plays cards at random wins about 1 time in 4. A team that plays nothing almost always loses.
+  - Note: This game was run many times on a computer with sensible play. With 2 villages sick to start and one card a round, careful teams win about 8 times in 10. A team that plays cards at random wins about 4 or 5 times in 10. A team that plays nothing almost always loses.
 - **g1s4 (3 min)**  
   *Parent does:* Count the villages that were ever sick. Write it on the score sheet. Talk about which cards were most useful and why.  
   *Parent says:* How many were sick? What would you do differently?  
@@ -395,7 +395,7 @@ Kamala ajji put the tin box on her lap. 'I never found the edge of it,' she said
   *Parent does:* Do runs 2 and 3 of version 2. Mark 15 different slips protected each time. Write the results in the table.  
   *Parent says:* Protect 15 other slips this time. Try it twice more.  
   *Child mode:* Run version 2 two more times. Fill in the table.
-  - Note: Usually only 1 to 10 slips fall sick, and a typical run has 3. The outbreak ends in about 2 to 8 rounds. About 11 of the 15 unprotected slips usually stay well.
+  - Note: Usually only 1 to 10 slips fall sick, and a typical run has 3. The outbreak ends in about 1 to 8 rounds, counting the last round with no new case. About 11 of the 15 unprotected slips usually stay well.
 - **s6 (7 min)**  
   *Parent does:* Draw a graph of new cases in each round for one run of each version. Compare the shapes. Compare the totals and the rounds. Say what the slips leave out about real people.  
   *Parent says:* What shape is the first graph? What changed when half were protected? What does the game leave out?  
@@ -434,7 +434,7 @@ Kamala ajji put the tin box on her lap. 'I never found the edge of it,' she said
   *Child mode:* Rule the grid. Mark the pump, tap and well.
   - Note: The map is invented but follows the real 1854 story. Doctors then believed that bad air caused disease. This puzzle asks what a map can show.
 - **a2s2 (8 min)**  
-  *Parent does:* Mark a dot for each case. The cases are at C2, C3, C4, D2, D3, D4, D5, E2, E3, E4, B3, F3, A5, H2 and F6. Then mark no cases at G5, where the brewery workers drank their own beer.  
+  *Parent does:* Mark a dot for each case. The cases are at C2, C3, C4, D2, D3, D4, D5, E2, E3, E4, B3, F3, A5, H2 and F6. Leave G5 empty: the brewery workers there drank their own beer and stayed well.  
   *Parent says:* Put a dot on each house with a sick person. Do you see where the dots crowd?  
   *Child mode:* Mark the 15 cases with dots. Look for a crowd.
   - Ask: Which water point has the most cases around it? (good: The pump at D3.)
@@ -560,8 +560,8 @@ Kamala ajji put the tin box on her lap. 'I never found the edge of it,' she said
 14. (mcq) Which makes an outbreak harder to stop?  
    Options: Blaming people, so they hide illness / Counting cases each week / Telling people honestly what to do  
    **Answer:** Blaming people, so they hide illness. *Why:* If people fear shame, they hide illness and avoid testing, so chains are unseen and keep growing.
-15. (write) A level 4 laboratory keeps air pressure lower inside than outside. Why does that keep people outside safe?  
-   **Answer:** Air flows in and never out through leaks, and air that leaves is filtered. The germs stay inside the sealed space.. *Why:* A strong answer says air only flows inwards and that outgoing air is filtered.
+15. (write) Mary Mallon never felt ill yet passed typhoid germs to others. Why is counting only sick people not enough?  
+   **Answer:** Some people carry a germ without any signs and still pass it on, so chains can run through people nobody has counted. This is why health workers also test and trace contacts, and it is nobody's fault.. *Why:* A strong answer says that a germ can pass on before or without signs of illness, and does not blame the carrier.
 ### Spread, protection and evidence (stretch) (stretch, 15 questions)
 1. (count) R0 of a disease is 5. What share, out of 100 people, must be immune for R to fall to 1?  
    **Answer:** 80. *Why:* The share is 1 minus 1 divided by R0. 1 − 1/5 = 4/5, which is 80 out of 100.
@@ -702,12 +702,12 @@ Kamala ajji put the tin box on her lap. 'I never found the edge of it,' she said
 - At a market stall or a station, notice where people crowd closest together and where there is fresh air. Notice how the air moves.
 - Look at where your household stores drinking water. Notice if it is covered and how water is taken out of it.
 - Listen to a news report about a disease. Notice whether it counts cases, gives a place, and says what to do, and whether it blames anyone.
-- If you see a dog on the street, notice that people give each other a lot of space. Notice that the best thing about a bite is to know the standard steps: wash for 15 minutes and see a doctor the same day.
+- Look at a poster about dog bites at a clinic or on a wall. Notice the steps it gives: wash the wound with soap and running water for 15 minutes, and see a doctor the same day. Never go near a dog you do not know.
 
 ## Open questions
 - **Where and when will the next new disease cross into people?** Scientists know the conditions that raise the chance, such as cleared forests and crowded animal farms. They cannot predict which germ will cross, or where. Lakhs of viruses in wild mammals and birds have never been studied.
 - **Is a virus alive?** Science has no final definition of life. Viruses carry genes and evolve, but they cannot copy themselves outside a living cell. Biologists place them on either side of the line depending on the definition they use.
-- **How did the COVID-19 virus first reach people?** The evidence found so far has not convinced everyone of one account, and the earliest records are incomplete. It may never be fully settled.
+- **How did the COVID-19 virus first reach people?** The evidence found so far has not convinced everyone of one account, and the earliest records are incomplete. It may never be fully settled. Whatever the answer turns out to be, ordinary people anywhere are not to blame for it.
 - **Why do a few infected people pass a germ to very many, while most pass the germ to nobody?** Part of the answer is where they happened to be: a crowded, closed room. Part may lie in their bodies, such as how much virus they breathe out. Scientists cannot yet tell beforehand who or where the next large spread will be.
 - **What does an ant, a bee or a lobster sense when they keep away from a sick member of their group?** Experiments show the behaviour and, in some cases, the chemical smell that triggers it. What the experience is like for the animal, if it is like anything, cannot yet be measured.
 
@@ -722,10 +722,10 @@ Kamala ajji put the tin box on her lap. 'I never found the edge of it,' she said
 - If you were a village head, what would you choose first: clean water, a clinic or information? Why?
 
 ## Jokes
-- Why was the germ such a poor mathematician? *It kept doubling everything and never carried the one.*
-- What did the paper slip say when it was protected? *Nothing. It just stayed in the bowl and was glad nobody drew it twice.*
+- Why did the health worker love doubling? *Because after ten steps one becomes 1,024, and that is a good reason to start early.*
+- How many paper slips must be protected to slow an outbreak? *Not all of them. Protect half, and the others are safer too.*
 - Why did the health worker get her notebook out at the party? *She wanted to count the cases of laughter. It was endemic.*
-- What is a germ's least favourite number? *R below 1. It is just not a growing crowd.*
+- Which number do health workers want R to fall below? *One. Below one, an outbreak runs out of road.*
 - Why did the ring vaccinator draw a circle on the map? *She wanted to keep the germ in a very small ring.*
 - What do you call a tap that nobody touches? *A clean break.*
 - Why did the epidemiologist take her map to the market? *She wanted to see where the dots crowd, and to buy some pumps.*

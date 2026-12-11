@@ -66,7 +66,7 @@ A liquid is made of tiny particles that attract each other. A particle deep insi
 ### A ball has the smallest surface for its amount, so a free drop is round · *defined*
 **Definition:** Of all shapes that hold a given volume, the sphere has the smallest surface area. A liquid on which no other force acts therefore forms a sphere.
 
-Take one cubic centimetre of water, about a fifth of a teaspoon. Shaped as a cube, it would have 6 square centimetres of surface. Shaped as a ball, it has about 4.8. No other shape does better than the ball. This was known to Greek mathematicians more than two thousand years ago. So when a liquid shrinks its surface as far as it can, it ends as a ball. The round shape of a drop is the result of every surface particle being pulled inwards at once. Nothing outside the drop shapes it. A liquid does have a shape of its own. We rarely see it, because the Earth's gravity flattens any large amount.
+Take one cubic centimetre of water, about a fifth of a teaspoon. Shaped as a cube, it would have 6 square centimetres of surface. Shaped as a ball, it has about 4.8. No other shape does better than the ball. Greek mathematicians suspected this more than two thousand years ago, and it was proved only in the 1800s. So when a liquid shrinks its surface as far as it can, it ends as a ball. The round shape of a drop is the result of every surface particle being pulled inwards at once. Nothing outside the drop shapes it. A liquid does have a shape of its own. We rarely see it, because the Earth's gravity flattens any large amount.
 - e.g. Astronauts on the International Space Station have filmed water floating free as wobbling balls the size of an orange.
 - e.g. Drops of molten lead, dropped down tall shot towers in the 1800s, cooled into round balls as they fell.
 - e.g. Tiny drops of oil in a well-stirred salad dressing are round, each one a small ball inside the vinegar.
@@ -83,7 +83,7 @@ Sprinkle water on a waxy leaf. The tiny drops are balls. The larger ones are fla
 Drawings show a raindrop with a round bottom and a pointed top. Real raindrops never look like that. A drop under about 1 millimetre across falls as a ball, because surface tension easily beats the push of the air. A drop of 2 to 3 millimetres falls faster, and the air pushing up from below flattens its underside. It looks like the top half of a burger bun. Above about 5 millimetres the air pushes the middle up so far that the drop becomes a thin bag and bursts into small drops. That is why rain never falls in drops the size of grapes. The German physicist Philipp Lenard measured this in 1904 by holding drops steady in a stream of air blown upwards.
 - e.g. A dripping tap does make a pointed drop for an instant while the drop is still joined to the tap. Once free, the drop is round within a fraction of a second.
 - e.g. Weather radar can tell heavy rain from drizzle partly by how flattened the drops are.
-- e.g. In the first heavy monsoon shower in Kochi the big drops that sting your arm are close to the largest size a drop can reach.
+- e.g. In a heavy monsoon shower, the big drops that sting your arm can be 4 or 5 millimetres across, close to the largest size a raindrop can reach.
 ### Surface tension can be measured, and counting drops is one way · *defined*
 **Definition:** Surface tension is measured as a force along each metre of surface edge, in newtons per metre. A hanging drop falls when its weight becomes greater than the surface tension holding it to the tip.
 
@@ -111,7 +111,7 @@ About 1773 Benjamin Franklin poured a teaspoon of oil onto a pond at Clapham in 
 ### Plain water cannot make a lasting bubble, and soapy water can · *defined*
 **Definition:** A soap film is a thin layer of water held between two layers of soap molecules. The soap lowers the surface tension and lets the film repair thin spots.
 
-Blow through a straw into plain water. Bubbles rise and burst the moment they reach the top. Plain water's surface tension is so strong that any thin sheet of water pulls itself back into drops at once. Soap changes two things. It lowers the surface tension to about a third, so the sheet pulls on itself less. And it makes the sheet able to mend itself. A soap film is a sandwich: a layer of soap molecules, a thin layer of water, and another layer of soap molecules. If one spot is stretched thin, the soap molecules there are spread farther apart. With less soap, that spot's surface tension rises. The spot pulls harder than the film around it and draws liquid back in. A bubble bursts in the end because its water drains down or dries up.
+Blow through a straw into plain water. Bubbles rise and burst the moment they reach the top. Plain water has nothing in it to steady a thin sheet. The sheet drains and thins within a moment, and a thin spot cannot be mended, so the bubble breaks. Soap changes two things. It lowers the surface tension to well under half, so the sheet pulls on itself less. And it makes the sheet able to mend itself. A soap film is a sandwich: a layer of soap molecules, a thin layer of water, and another layer of soap molecules. If one spot is stretched thin, the soap molecules there are spread farther apart. With less soap, that spot's surface tension rises. The spot pulls harder than the film around it and draws liquid back in. A bubble bursts in the end because its water drains down or dries up.
 - e.g. A little sugar or glycerine in bubble mix slows the drying, so the bubbles last longer.
 - e.g. Bubbles last longer on a damp monsoon evening than on a dry winter afternoon, because the film dries more slowly.
 - e.g. The froth on freshly poured filter coffee lasts because milk proteins do for it what soap does for a bubble.
@@ -119,7 +119,7 @@ Blow through a straw into plain water. Bubbles rise and burst the moment they re
 **Definition:** The pressure inside a bubble is higher than outside by an amount that grows as the bubble gets smaller. This is the Young and Laplace rule.
 
 A bubble is round for the same reason a drop is round. The film shrinks to the smallest surface that can hold the air inside. The shrinking film presses on the air. So the air in a bubble is squeezed a little more than the air outside. Here is the surprise. A small bubble is curved more tightly, and its film presses harder. Join a small bubble and a big bubble with a straw. Most people expect the two to even out. The opposite happens. The small bubble pushes its air into the big one and shrinks to nothing. Thomas Young in England and Pierre-Simon Laplace in France worked out the rule in 1805 and 1806.
-- e.g. The first puff into a balloon is the hardest for the same kind of reason: the small, tightly curved skin presses hardest.
+- e.g. Blow a bubble on a straw and then leave the end of the straw open. The bubble slowly shrinks as its film squeezes the air back out.
 - e.g. In the froth on a glass of buttermilk, small bubbles slowly vanish and large ones grow as air seeps through the films.
 - e.g. Your lungs end in about 480 million tiny air bags. A soapy substance made by lung cells lowers the surface tension inside them, or the smallest bags would collapse into the larger ones.
 ### Where bubbles touch, the films always meet three at a time, at 120 degrees · *defined*
@@ -147,8 +147,8 @@ A surface with the same tension everywhere stays still. A surface with strong te
 ### Viscosity is friction inside a liquid, and it is a different thing from surface tension · *defined*
 **Definition:** Viscosity is the resistance of a fluid to flowing. It arises because layers of the fluid moving at different speeds drag on each other.
 
-So far this lesson has been about the surface of a liquid. Now look at the whole liquid as it flows. Tilt a jar of honey and a jar of water. The water runs at once. The honey creeps. When a liquid flows, its layers slide past one another, and each layer drags on the next. This inner friction is called viscosity. Honey has about ten thousand times the viscosity of water. People often think that a thick liquid must also have a strong surface. The two are separate. Mercury flows almost as easily as water and has nearly seven times water's surface tension. Honey is very viscous and has about the same surface tension as water. The lesson on thick and runny liquids shows how to race liquids against each other.
-- e.g. Water at 20 degrees Celsius has a viscosity of about 1 in the unit scientists use, the millipascal-second. Coconut oil is about 30 to 50 and honey is about 10,000.
+So far this lesson has been about the surface of a liquid. Now look at the whole liquid as it flows. Tilt a jar of honey and a jar of water. The water runs at once. The honey creeps. When a liquid flows, its layers slide past one another, and each layer drags on the next. This inner friction is called viscosity. Honey has thousands of times the viscosity of water. People often think that a thick liquid must also have a strong surface. The two are separate. Mercury flows almost as easily as water and has nearly seven times water's surface tension. Honey is very viscous and has about the same surface tension as water. The lesson on thick and runny liquids shows how to race liquids against each other.
+- e.g. Water at 20 degrees Celsius has a viscosity of about 1 in the unit scientists use, the millipascal-second. Coconut oil is about 30 to 50 and honey is several thousand to about 10,000, depending on the honey and the heat.
 - e.g. Stir a tumbler of water and take the spoon out. The water goes on turning for a while and then stops. Its own viscosity has stopped it.
 - e.g. Isaac Newton wrote about this inner friction in 1687 and called it a lack of slipperiness.
 ### Heat makes a liquid flow more easily, and the change is large · *defined*
@@ -161,7 +161,7 @@ The particles of a liquid sit close together, and each is held by its neighbours
 ### A gas does the opposite: heat makes it more viscous · *defined*
 **Definition:** The viscosity of a gas rises with temperature, because faster particles carry movement from one layer of the gas to another more quickly.
 
-Air has viscosity too, about one fifty-fifth of water's. You might expect hot air to be thinner still. It is thicker. In a gas the particles are far apart and hardly hold each other. Layers of gas drag on each other in a different way. Particles fly from a fast layer into a slow one and speed it up. Others fly from the slow layer into the fast one and slow it down. Hotter particles fly faster and cross more often, so the layers drag harder. The Scottish physicist James Clerk Maxwell predicted in 1860 that a gas's viscosity would hardly change when the gas is squeezed. He doubted his own sums. He and Katherine Clerk Maxwell tested them in the attic of their London home in 1865. She kept the fire going to hold the room at the temperatures they needed. The sums were right.
+Air has viscosity too, about one fifty-fifth of water's. You might expect hot air to be thinner still. It is thicker. In a gas the particles are far apart and hardly hold each other. Layers of gas drag on each other in a different way. Particles fly from a fast layer into a slow one and speed it up. Others fly from the slow layer into the fast one and slow it down. Hotter particles fly faster and cross more often, so the layers drag harder. The Scottish physicist James Clerk Maxwell predicted in 1860 that a gas's viscosity would hardly change when the gas is squeezed. The result surprised him, so he wanted to test it. He and Katherine Clerk Maxwell tested them in the attic of their London home in 1865. She kept the fire going to hold the room at the temperatures they needed. The sums were right.
 - e.g. Air at 100 degrees Celsius is about one fifth more viscous than air at 20 degrees.
 - e.g. So the same change, heating, thins a liquid and thickens a gas, because the cause of the friction is different in each.
 ### In a narrow tube, a small change in width makes a very large change in flow · *defined*
@@ -175,7 +175,7 @@ Viscosity matters most in narrow places. Jean Poiseuille was a French doctor who
 **Definition:** For very small swimmers, viscosity outweighs every other effect of the water. A small swimmer stops the instant the pushing stops.
 
 When you push off the wall of a swimming pool, you glide for a few metres. Your body keeps going, and the water's viscosity slows you gently. A bacterium is about a thousandth of a millimetre long. For someone that small and that slow, the drag of the water is enormous compared with the tendency to keep going. In 1977 the American physicist Edward Purcell worked out that a bacterium who stops swimming would coast for less than the width of one atom. So bacteria cannot swim by waving back and forth as a fish does. A back-and-forth stroke would simply undo itself. Many bacteria turn a corkscrew-shaped tail instead, and screw their way through the water.
-- e.g. Purcell said that to feel what a bacterium meets, a person would have to swim in a pool of thick tar, moving no faster than the hand of a clock.
+- e.g. Purcell said that to feel what a bacterium meets, a person would have to swim in a pool of molasses, moving no faster than the hand of a clock.
 - e.g. A tiny water flea paddles in jerks and stops dead between strokes, while a fish of the same pond glides.
 ### A liquid with no viscosity at all exists: helium colder than 2 degrees above the lowest possible temperature · *defined*
 **Definition:** A superfluid is a liquid that flows with zero viscosity. Liquid helium becomes one below about minus 271 degrees Celsius.
@@ -228,7 +228,7 @@ You have counted drops and watched bubbles. Now we ask what a round drop tells u
 
 **Deep truth.** In the Drop Count, every drop that left the dropper was round, and no container shaped it. The water pulled itself into a ball. A whole glass of the same water lies flat and takes the shape of the glass. So water has a shape of its own when there is little of it, and loses that shape when there is a lot. What a thing does depends on how much of it there is.  
 *Habit it breaks:* Schoolbooks say 'a liquid has no shape of its own', and we repeat it as a fact about liquids. It is a fact about large amounts of liquid on the Earth. The label hides the liquid's own pull, which is there all the time and shows only at small sizes.  
-*Evidence:* Drops from the same dropper were round for water, for soapy water and for oil, and differed only in size. The count of drops in one millilitre should be about twice as high for soapy water as for plain water.
+*Evidence:* Drops from the same dropper were round for water, for soapy water and for oil, and differed only in size. The count of drops in one millilitre should usually be clearly higher for soapy water than for plain water, because the soap lowers the surface tension.
 
 - *who am i:* You are mostly water, and you are large, so gravity rules your shape and you never feel surface tension. For an ant it is the other way round. Knowing this, you can see that the way the world feels to you comes partly from your size. It is one view among many.
 - *what is life:* Every one of your cells is wrapped in a film two molecules thick, built on the same rule as a soap bubble. Your lungs stay open because of a soapy substance. Life did not invent a new kind of matter. Living beings are built from the same pulls that make a drop round.
@@ -328,7 +328,7 @@ Kathir took the cube.
 ## Games
 ### g1 · Pull and Flow Pairs: a memory game with 12 pairs (25 min)
 - **rules:** Cut out all 24 cards. Twelve begin with 'What you see' and twelve begin with 'Why'. Each 'What you see' card has exactly one 'Why' card that explains it.; Shuffle the cards and lay them face down in four rows of six.; On your turn, turn over any two cards so that everyone can read them. If one says 'What you see' and the other says 'Why' and the reason really explains what you see, say aloud why, and keep both cards. Then take another turn.; If the cards do not fit, turn them back face down in the same places. The next player goes.; If you think a pair fits that the back would not match, say why. If everyone agrees, you may keep it. If the table cannot agree, turn them back.; The game ends when all the cards are taken. The player with the most pairs wins. If players tie, they share the win.; Playing alone: try to take all 12 pairs in as few turns as you can, and write down your turns. Try to beat your score.
-- **Printable cards: 24 cards: 12 What you see and 12 Why:** What you see: A tiny drop of water on a waxy colocasia leaf is a ball.; Why: Water clings to itself more than to wax, and surface tension pulls the drop into a ball.; What you see: A spoonful of water lies flat on a steel plate.; Why: Water clings to steel strongly, and gravity is strong enough to flatten the larger amount.; What you see: Bubbles in plain water burst the moment they reach the top.; Why: Plain water's surface pull is so strong that a thin sheet pulls itself back into drops.; What you see: Bubbles in soapy water last for a while.; Why: Soap lowers the surface pull and lets a thin spot draw liquid back in.; What you see: Three soap films meet along every line in a froth.; Why: Three equal pulls balance only when the films are 120 degrees apart.; What you see: One millilitre of cooking oil gives more drops than one millilitre of water.; Why: Oil's surface tension is weaker, so each drop lets go while it is still small.; What you see: A camphor crumb darts about on clean water.; Why: Camphor weakens the surface on one side, so the stronger side pulls the crumb.; What you see: One touch of soap stops the camphor dance.; Why: Soap weakens the whole surface, so no part pulls harder than another.; What you see: Honey creeps out of a tilted jar and water runs.; Why: Honey has high viscosity, which means strong friction between its layers.; What you see: Honey in a bowl of tap-warm water pours faster.; Why: Heat makes the particles jostle, so the layers slide more easily.; What you see: Warm air is a little harder to push through a narrow tube than cold air.; Why: In a gas, fast particles carry speed between layers and drag on them harder.; What you see: A raindrop under one millimetre across falls as a ball.; Why: Surface tension easily beats the push of the air.
+- **Printable cards: 24 cards: 12 What you see and 12 Why:** What you see: A tiny drop of water on a waxy colocasia leaf is a ball.; Why: Water clings to itself more than to wax, and surface tension pulls the drop into a ball.; What you see: A spoonful of water lies flat on a steel plate.; Why: Water clings to steel strongly, and gravity is strong enough to flatten the larger amount.; What you see: Bubbles in plain water burst the moment they reach the top.; Why: Nothing in plain water steadies a thin sheet, so it drains and breaks within a moment.; What you see: Bubbles in soapy water last for a while.; Why: Soap lowers the surface pull and lets a thin spot draw liquid back in.; What you see: Three soap films meet along every line in a froth.; Why: Three equal pulls balance only when the films are 120 degrees apart.; What you see: One millilitre of cooking oil gives more drops than one millilitre of water.; Why: Oil's surface tension is weaker, so each drop lets go while it is still small.; What you see: A camphor crumb darts about on clean water.; Why: Camphor weakens the surface on one side, so the stronger side pulls the crumb.; What you see: One touch of soap stops the camphor dance.; Why: Soap weakens the whole surface, so no part pulls harder than another.; What you see: Honey creeps out of a tilted jar and water runs.; Why: Honey has high viscosity, which means strong friction between its layers.; What you see: Honey in a bowl of tap-warm water pours faster.; Why: Heat makes the particles jostle, so the layers slide more easily.; What you see: Warm air is a little harder to push through a narrow tube than cold air.; Why: In a gas, fast particles carry speed between layers and drag on them harder.; What you see: A raindrop under one millimetre across falls as a ball.; Why: Surface tension easily beats the push of the air.
 - **Printable score sheet: Score sheet, to copy by hand: one row for each player, with a tally mark for each pair won:** Name of each player.; A tally mark for each pair won.; Total pairs.
 - **g1s1 (5 min)**  
   *Parent does:* Cut out the 24 cards. Sort them into 'What you see' and 'Why' piles. Read two or three of each together. Shuffle all the cards and lay them face down in four rows of six.  
@@ -376,12 +376,12 @@ Kathir took the cube.
   *Parent says:* Count out loud. How many drops did you get? Is it close to the last time?  
   *Child mode:* Count the drops for water, then for oil. Do each three times. Write the numbers.
   - Ask: Which liquid gave more drops, water or oil? (good: Oil gave more drops.; Oil made smaller drops, so there were more.)
-  - Note: Expected: water about 20 drops for each millilitre and oil about 35 to 50. The exact numbers depend on the tip. Only the comparison counts. If the three counts differ by more than 3, do them again more slowly.
+  - Note: Expected: water about 20 drops for each millilitre, and oil clearly more, often about 35 to 45. On paper, oil's weaker surface tension and lower weight for its size should give about twice as many drops. The exact numbers depend on the tip, and oil that wets the outside of the tip can hang in bigger drops and give a lower count. Write down what you really see. Only the comparison counts. If the three counts differ by more than 3, do them again more slowly.
 - **s5 (7 min)**  
   *Parent does:* Draw up soapy water and squirt it out into the catching bowl twice, to rinse the dropper. Count 1 millilitre of soapy water three times. Write the numbers.  
   *Parent says:* Is the number of drops for soapy water more or fewer than for plain water?  
   *Child mode:* Rinse the dropper with the soapy water. Count 1 millilitre of soapy water three times.
-  - Note: Count the soapy water last. Soap left in the dropper would change the water count. Expected: roughly 35 to 50, like the oil.
+  - Note: Count the soapy water last. Soap left in the dropper would change the water count. Expected: clearly more drops than plain water, roughly 30 to 50, like the oil. If soapy water gives about the same as plain water, write that down as a real result and try a little more soap.
 - **s6 (5 min)**  
   *Parent does:* Circle the middle value for each liquid. Put the liquids in order from the most drops to the fewest. Then write what I think, what I saw and why. Wipe oil with kitchen paper and bin it. Rinse the dropper and bowls with soapy water.  
   *Parent says:* Which liquid makes the biggest drops? What might that say about how strongly the liquid pulls on itself?  
@@ -437,7 +437,7 @@ Kathir took the cube.
   *Child mode:* Look at three places where films meet. Count the films.
   - Ask: How many films meet along each line? (good: Three.; Always three, never four.)
 - **a1s3 (8 min)**  
-  *Parent does:* Make a paper Y. Fold a round paper in half. Then fold the half into three parts, so that the folds make a Y with three arms of about equal angle. Hold it over a place where films meet. Do the arms line up with the films?  
+  *Parent does:* Make a paper Y. Fold a round paper in half. Then fold the half into three equal parts, like a paper fan, and open it out flat. Three creases cross at the centre, making six arms. Draw over every second arm in pencil. That is your Y, with three arms about 120 degrees apart. Hold it over a place where films meet. Do the arms line up with the films?  
   *Parent says:* If three equal pulls meet, what angle would balance them? Does your Y fit?  
   *Child mode:* Make a paper Y. Hold it over a place where three films meet.
   - Note: Each angle of the Y is about 120 degrees, a third of a full turn. Rough folding is fine. Real froth films are curved, so look at where the films meet and not at the bubbles' far sides.
@@ -480,7 +480,7 @@ Kathir took the cube.
   - Note: Soap lowers the surface tension, so the drop spreads. This links to why soapy water cleans: it wets surfaces.
 - **a3s3 (5 min)**  
   *Parent does:* Wipe each surface and put the leaf back where you found it. Talk about which surfaces water clings to and which it does not.  
-  *Parent says:* Which surface does water like best? Which does it like least? How can you tell?  
+  *Parent says:* Which surface does water cling to most? Which does it cling to least? How can you tell?  
   *Child mode:* Wipe the surfaces. Tell someone which surface made the roundest drop.
   - Think: How might a plant use a waxy surface in the monsoon?
 
@@ -547,7 +547,7 @@ Kathir took the cube.
 5. (sort) Sort each thing by whether it is mainly about surface tension or viscosity.  
    **Answer:** why a drop on a leaf is a ball → Surface tension; why syrup is slower than water in a pipe → Viscosity; why a soap bubble holds its shape → Surface tension; why engine oil is thin for a cold place → Viscosity; why a camphor crumb darts about → Surface tension. *Why:* Surface tension is about the pull of a liquid's surface. Viscosity is about friction as the liquid flows.
 6. (match) Match what you see to what is happening.  
-   **Answer:** bubbles in plain water → burst at once; bubbles in soapy water → last and mend thin spots; camphor on clean water → darts about; camphor, then a soapy touch → stops moving. *Why:* Plain water pulls back into drops, soap lowers the pull, camphor weakens the surface on one side, and soap weakens it all round.
+   **Answer:** bubbles in plain water → burst at once; bubbles in soapy water → last and mend thin spots; camphor on clean water → darts about; camphor, then a soapy touch → stops moving. *Why:* Plain water cannot steady a thin sheet, soap lowers the pull and mends thin spots, camphor weakens the surface on one side, and soap weakens it all round.
 7. (order) Put these in order from runniest to thickest.  
    **Answer:** ['Water', 'Cooking oil', 'Warm honey', 'Cold honey']. *Why:* Water runs most easily. Cooking oil is thicker. Honey is thicker again, and cold honey is thicker than warm honey.
 8. (write) Why do we use the same dropper for each liquid in a drop count?  
@@ -667,14 +667,14 @@ Kathir took the cube.
    Options: Soap seals holes like glue / Soap makes the water thick and still / A thin spot has less soap, so it pulls harder and draws liquid back  
    **Answer:** A thin spot has less soap, so it pulls harder and draws liquid back. *Why:* Where the film is stretched, the soap is spread out and the surface tension goes up. That spot pulls the liquid in from around it. Plain water has no such mending.
 8. (mcq) A bubble is blown with a straw in plain water. What happens?  
-   Options: It bursts at once, because a thin sheet pulls back into drops / It lasts for an hour / It rises and floats on the surface  
-   **Answer:** It bursts at once, because a thin sheet pulls back into drops. *Why:* Plain water has strong surface tension and no mending. Any thin sheet pulls itself back into drops.
+   Options: It pops within a moment, because nothing steadies the thin sheet / It lasts for an hour / It rises and floats on the surface  
+   **Answer:** It pops within a moment, because nothing steadies the thin sheet. *Why:* Plain water has nothing to steady a thin sheet and no way to mend a thin spot, so the sheet drains and breaks within a moment.
 9. (mcq) Three equal soap films meet along a line. What is the angle between each pair?  
    Options: 90 degrees / 120 degrees / 60 degrees  
    **Answer:** 120 degrees. *Why:* Three equal pulls balance only when each pair is 120 degrees apart. That is a third of a full turn.
 10. (mcq) Why do films in froth meet three at a time and not four?  
-   Options: Four films would be too heavy / Soap can only make three films at once / Three equal pulls can balance and four arrangements rearrange themselves  
-   **Answer:** Three equal pulls can balance and four arrangements rearrange themselves. *Why:* Plateau found that froth films meet three at a time at 120 degrees. A line with four films would shift until it became threes.
+   Options: Four films would be too heavy / Soap can only make three films at once / Three equal pulls can balance, and a line of four films shifts until it becomes threes  
+   **Answer:** Three equal pulls can balance, and a line of four films shifts until it becomes threes. *Why:* Plateau found that froth films meet three at a time at 120 degrees. A line with four films would shift until it became threes.
 11. (mcq) Honey is described as having high viscosity. What does that tell you?  
    Options: Its surface tension is high / Its layers drag strongly on each other / It is heavier than water  
    **Answer:** Its layers drag strongly on each other. *Why:* Viscosity is friction between the layers of a liquid as it flows. A high viscosity means that the layers drag on each other strongly.
@@ -817,15 +817,15 @@ Kathir took the cube.
 - ?
 
 ## Jokes
-- Why did the water drop get top marks in geometry? *It always came out a perfect sphere.*
+- Which shape needs no ruler or compass to make? *A free drop of water. Surface tension draws the ball for you.*
 - How do you speed up a slow jar of honey? *Give it a warm bath.*
-- What do you call a drop that is good at sport? *A well-rounded drop.*
+- Why does the bubble blower always say that three is the magic number? *Because in froth the films always meet in threes.*
 - Why do soap films meet in threes and never in fours? *Four's a crowd, and it soon rearranges itself.*
 - Why was the honey joke so slow? *The punchline had very high viscosity.*
-- Why did the plain-water bubble go to the counsellor? *It kept bursting into drops.*
-- What is a bubble's favourite kind of exam? *One with plenty of film questions.*
-- Why did the camphor crumb never finish its dance? *Somebody kept changing the tension.*
-- Why do bubbles never win an argument? *They are full of hot air and they always burst.*
+- What is the trouble with a bubble made of plain water? *It has no staying power: a moment later it is gone.*
+- What kind of exam do bubble blowers love? *One with plenty of film questions.*
+- Why does a camphor crumb on water look as if it is dancing? *The surface keeps tugging it first one way and then another.*
+- What is the fastest way to lose a soap bubble? *Hold it tight in a dry hand.*
 
 ## Connected maths
 - A dropper gives 20 drops in 1 millilitre of plain water and 40 drops in 1 millilitre of soapy water. Find the volume of one drop of each. Then say how the soapy drop compares with the water drop. If the size of a drop is in proportion to surface tension, what does that say about the soapy water's surface tension compared with water's? **One water drop is 0.05 millilitres and one soapy drop is 0.025 millilitres. The soapy drop is half the size, so soapy water has about half of water's surface tension.**. 1 ÷ 20 = 0.05 millilitres. 1 ÷ 40 = 0.025 millilitres. 0.025 ÷ 0.05 = 0.5, so the soapy drop is half the size. If drop size follows surface tension, soapy water has about half the tension. This is a rough rule, because the weight of the liquid and the tip also matter. (queues `math.fractions.ratio-and-proportion.L5`)

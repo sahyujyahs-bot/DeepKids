@@ -104,10 +104,10 @@ The rule has three faces. If you know the push and the resistance, you find the 
 ### Ohm's law is not obeyed by everything: a glowing filament, an LED and salty water each break it · *defined*
 **Definition:** A conductor is called ohmic if its current stays in step with the voltage. Many things are not ohmic: their resistance changes as the voltage or the current changes.
 
-Ohm's law says double the push, double the flow. That is true only if the resistance stays the same. In a torch bulb it does not. More current heats the filament, and a hotter filament resists more. So twice the voltage gives less than twice the current. An LED breaks the rule in another way. Below about 2 volts almost nothing flows. Just above that, a little more voltage gives a great deal more current. That is why an LED needs a resistor to protect it. So Ohm's law is a description of how many materials behave at a steady temperature. It is very useful. It is not a rule that nature must always follow.
+Ohm's law says double the push, double the flow. That is true only if the resistance stays the same. In a torch bulb it does not. More current heats the filament, and a hotter filament resists more. So twice the voltage gives less than twice the current. An LED breaks the rule in another way. For a red LED, below about 2 volts almost nothing flows. Just above that, a little more voltage gives a great deal more current. That is why an LED needs a resistor to protect it. So Ohm's law is a description of how many materials behave at a steady temperature. It is very useful. It is not a rule that nature must always follow.
 - e.g. A copper wire kept cool obeys Ohm's law very closely over a huge range of currents.
 - e.g. An LED lets current through in one direction only. Turn it round, and almost nothing flows, whatever the law would predict.
-- e.g. Salty water conducts by moving charged atoms, and its current does not rise evenly with the voltage.
+- e.g. Salty water conducts by moving charged atoms. With metal ends dipped in it, chemical changes build up at the ends, and the current does not rise evenly with the voltage.
 - **Georg Ohm and the physicists of the 1800s:** They called it a law because every metal wire they tested followed it, and they expected all conductors to do the same.
 - **Electronics engineers today:** The most useful parts are the ones that break the law. Diodes, LEDs and transistors change their resistance by huge amounts, and every phone and computer is built from them. Ohm's law is kept as the simplest case.
 ### Round any loop, the pushes of the cells are exactly used up across the parts: Kirchhoff's loop rule · *defined*
@@ -148,7 +148,7 @@ Divide by a small number, and the answer is large. If only a short copper wire j
 ### Long power lines run at lakhs of volts so that the current, and the heat lost in the wire, can be small · *defined*
 **Definition:** The same power can be sent as a high voltage with a small current, or a low voltage with a large current. The heat lost in a wire depends on the current, so a high voltage loses less.
 
-A power line hundreds of kilometres long has resistance, however thick it is. Current through that resistance makes heat, and heat in the wire is energy that never reaches a home. The heat grows fast with current. Double the current, and the heat is four times as much. So engineers send the same power with as little current as they can, by raising the voltage very high. Ten times the voltage needs only a tenth of the current, and the heat lost falls to a hundredth. India's main lines run at 400,000 and 765,000 volts. A line from Raigarh in Chhattisgarh to Pugalur in Tamil Nadu runs at 800,000 volts for about 1,765 kilometres. Near homes, the voltage is lowered in steps to 230 volts.
+A power line hundreds of kilometres long has resistance, however thick it is. Current through that resistance makes heat, and heat in the wire is energy that never reaches a home. The heat grows fast with current. Double the current, and the heat is four times as much. So engineers send the same power with as little current as they can, by raising the voltage very high. Ten times the voltage needs only a tenth of the current, and the heat lost falls to a hundredth. India's main lines run at 400,000 and 765,000 volts. A line from Raigarh in Chhattisgarh to Pugalur in Tamil Nadu runs at 800,000 volts for about 1,800 kilometres. Near homes, the voltage is lowered in steps to 230 volts.
 - e.g. The tall pylons that cross fields carry the highest voltages. The low poles in a street carry the last, lower step.
 - e.g. High-voltage lines hang on long stacks of ceramic or glass discs, which resist current so strongly that almost none leaks to the pylon.
 - e.g. A kite, a pole or a wet branch must never come near any power line. At these voltages, current can jump through the air.
@@ -174,7 +174,7 @@ A nerve cell keeps a difference of about 0.07 volts between their inside and the
 - e.g. A touch-me-not plant folds their leaves after a voltage signal travels along the stem.
 - e.g. The heart's beat is set by a wave of current that spreads through the heart muscle about once a second.
 - **Luigi Galvani of Bologna, who worked with his wife Lucia Galeazzi Galvani, in the 1780s:** A dead frog's leg twitched when two metals touched the nerve. The Galvanis concluded that non-human animals and people carry an electricity of their own inside their nerves and muscles.
-- **Alessandro Volta of Pavia, in the 1790s:** The electricity came from the two different metals, and the frog's leg only detected it. To prove it, Volta stacked discs of two metals with wet card between and made the first battery, in 1800, with no frog at all.
+- **Alessandro Volta of Pavia, in the 1790s:** The electricity came from the two different metals, and the frog's leg only showed that it was there. To prove it, Volta stacked discs of two metals with wet card between and made the first battery, in 1800, with no frog at all.
 - **Scientists who study nerves today:** Both were right. Two metals do make a voltage, as Volta said. And living cells do make their own voltages and currents, as the Galvanis said.
 ### Superconductors have no resistance at all when very cold, and nobody knows if one can work at room temperature · *debated*
 **Definition:** A superconductor is a material whose electrical resistance drops to exactly zero below a certain temperature. A current started in a ring of it keeps flowing with no cell.
@@ -209,7 +209,7 @@ We use the word voltage for the energy that a cell gives to each bit of charge. 
 - The resistance of pure water is very high, and it is the dissolved salts that make tap water and the human body conduct. *How we know:* Laboratories measure very pure water at many millions of ohms for a centimetre cube. A pinch of salt lowers this thousands of times, because salt splits into charged atoms that carry the current.
 
 ## How we found out
-**Alessandro Volta, Georg Ohm, Gustav Kirchhoff, and earlier Henry Cavendish, who found the rule in 1781 and did not publish it, 1781 to 1845.** Before 1800 there was no steady current to study, only sparks. In 1800 Alessandro Volta in Italy built the first battery. Scientists then thought that the current depended mainly on the battery, and that the wire was only a channel. Georg Ohm, a school teacher in Cologne and the son of a locksmith, doubted this. Early batteries faded as they were used, so in 1826 he switched to a steadier source made by heating one joint of two metals. He joined wires of eight different lengths and read the current from how far a magnetic needle turned. The current fell in an exact pattern as the wire grew longer. His book of 1827 gave the rule. German scientists of the time preferred reasoning to measuring, and the book was coldly received. Ohm resigned his post. In 1841 the Royal Society in London gave him its Copley Medal. In 1845 the student Gustav Kirchhoff extended the rule to circuits that fork.  
+**Alessandro Volta, Georg Ohm, Gustav Kirchhoff, and earlier Henry Cavendish, who found the rule in 1781 and did not publish it, 1781 to 1845.** Before 1800 there was no steady current to study, only sparks. In 1800 Alessandro Volta in Italy built the first battery. Scientists then thought that the current depended mainly on the battery, and that the wire was only a channel. Georg Ohm, a school teacher in Cologne and the son of a locksmith, doubted this. Early batteries faded as they were used, so in 1826 he switched to a steadier source made by heating one joint of two metals. He joined wires of different lengths and read the current from how far a magnetic needle turned. The current fell in an exact pattern as the wire grew longer. His book of 1827 gave the rule. German scientists of the time preferred reasoning to measuring, and the book was coldly received. Ohm resigned his post. In 1841 the Royal Society in London gave him its Copley Medal. In 1845 the student Gustav Kirchhoff extended the rule to circuits that fork.  
 *What people believed before:* Scientists thought the size of a current was set by the battery, and that a wire simply carried whatever the battery gave. It fitted what they saw, because early batteries were unsteady and nobody could measure current well. Ohm's steady source and his wires of different lengths showed that the path matters as much as the push.
 
 ## Challenging perspectives
@@ -236,9 +236,9 @@ You have built a circuit that forks and found the rules for current, voltage and
 
 A circuit shows three things plainly. Nothing flows without a difference. Nothing is lost at a fork. And the useful things happen where the flow is resisted. These are facts about cells and bulbs, and they are also true of rivers, of nerves and of breath. Consciousness is the ground from which all these flows arise, and seen that way a form is a place where the one flow is held and shaped for a while. Many scientists would stop before that last sentence, and their view is given below.
 
-- **Bhagavad Gita 2.16:** Krishna tells Arjuna that what is unreal never comes to be, and what is real never ceases to be. Those who see clearly have understood both. (The verse speaks of the self and the body, and not of circuits. Kirchhoff's junction rule is a small, testable case with the same shape: at a fork, charge neither appears from nowhere nor disappears.)
-- **Marcus Aurelius, Meditations, book 5, section 20, written about 170 CE:** The Roman emperor wrote in his private notebook that the mind turns whatever blocks its action into a help for its action. What stands in the way becomes the way. (He was writing about how to live with difficult people. The bulb gives the same thought a physical form. The filament stands in the way of the current, and that is exactly where the light is made.)
-- **Zhuangzi, chapter 3, the story of Cook Ding, from China, about the 4th century BCE:** Cook Ding carves an ox for a lord. He does not hack at bone. He slides the blade through the natural gaps, so his knife has stayed sharp for nineteen years. He says that he follows the way things are. (At a junction the current divides by how open each path is, with no plan and no waste, and every path gets its share. The cook's blade is a picture of a flow that fits itself to the paths it meets.)
+- **Bhagavad Gita 2.16 (a paraphrase, not a quotation):** Krishna tells Arjuna that what is unreal never comes to be, and what is real never ceases to be. Those who see clearly have understood both. (The verse speaks of the self and the body, and not of circuits. Kirchhoff's junction rule is a small, testable case with the same shape: at a fork, charge neither appears from nowhere nor disappears.)
+- **Marcus Aurelius, Meditations, book 5, section 20, written about 170 CE (a paraphrase, not a quotation):** The Roman emperor wrote in his private notebook that the mind turns whatever blocks its action into a help for its action. What stands in the way becomes the way. (He was writing about how to live with difficult people. The bulb gives the same thought a physical form. The filament stands in the way of the current, and that is exactly where the light is made.)
+- **Zhuangzi, chapter 3, the story of Cook Ding, from China, about the 4th century BCE (a retelling in short, not a quotation):** Cook Ding carves an ox for a lord. He does not hack at bone. He slides the blade through the natural gaps, so his knife has stayed sharp for nineteen years. He says that he follows the way things are. (At a junction the current divides by how open each path is, with no plan and no waste, and every path gets its share. The cook's blade is a picture of a flow that fits itself to the paths it meets.)
 - Science (settled): Charge is conserved at every junction, and energy is conserved round every loop. No experiment has found an exception.
 - Science (open): Why some materials lose all resistance, and whether that can happen at room temperature, is not understood.
 - Other view, Many engineers and physicalist scientists: Resistance is simply energy turned to heat, and whether that is useful depends only on what people want from the circuit. A power engineer rightly calls it loss. Finding a meaning for life in it is a human habit of telling stories, and the circuit has nothing to say about selves or about consciousness.
@@ -293,7 +293,7 @@ Thenmozhi thought she knew what was needed. 'Dig her channel wider,' she said.
 
 'That is one way, and it takes ten people ten days,' said Pechiamma. 'Here is another.' She took a plank from beside the fork and stood it across half the mouth of the wide channel. The water there backed up and slowed. At once the narrow channel and the long one ran faster.
 
-They counted again. Twenty leaves down the wide one, twenty down the narrow, twenty down the long.
+They counted again, at the stick and at each branch. A few fewer leaves passed the stick now, fifty-four, because the plank held some water back. Eighteen went down the wide one, eighteen down the narrow and eighteen down the long.
 
 Thenmozhi stared at the plank. 'You did not add any water,' she said. 'You got in its way. And Raziya aunty got more.'
 
@@ -317,7 +317,7 @@ Thenmozhi opened her mouth and shut it again. Nothing ran out of a cut wire. The
 
 ## Games
 ### g1 · Ohm Trios: a card game of volts, amperes and ohms (25 min)
-- **rules:** Every card shows a number of volts, amperes or ohms. A trio is one card of each kind where the volts equal the amperes times the ohms.; A trio may be made from any three cards that fit, and not only the three that were printed side by side. For example, 6 volts, 3 amperes and 2 ohms fit, and so do 12 volts, 3 amperes and 4 ohms.; Deal 5 cards to each player. Put the rest face down as the draw pile. Turn the top card face up beside it as the discard pile.; On your turn, draw one card from the draw pile or take the top card of the discard pile. Then lay down any trios you can, face up, and say each sum aloud, such as 'six volts equals two amperes times three ohms'.; End your turn by putting one card on the discard pile. You may lay down more than one trio in a turn.; Any player may check a trio that was just laid by multiplying the amperes by the ohms. If the trio is wrong, its cards go back to the player's hand, and that player takes no more turns until the next round.; If the draw pile runs out, shuffle the discard pile except its top card, and use it as a new draw pile.; Each player takes 8 turns. The player with the most trios laid wins. If there is a tie, the tied players each draw a card and the one with the most volts wins, or a new round decides.
+- **rules:** Every card shows a number of volts, amperes or ohms. A trio is one card of each kind where the volts equal the amperes times the ohms.; A trio may be made from any three cards that fit, and not only the three that were printed side by side. For example, 6 volts, 3 amperes and 2 ohms fit, and so do 12 volts, 3 amperes and 4 ohms.; Deal 5 cards to each player. Put the rest face down as the draw pile. Turn the top card face up beside it as the discard pile.; On your turn, draw one card from the draw pile or take the top card of the discard pile. Then lay down any trios you can, face up, and say each sum aloud, such as 'six volts equals two amperes times three ohms'.; End your turn by putting one card on the discard pile. You may lay down more than one trio in a turn.; Any player may check a trio that was just laid by multiplying the amperes by the ohms. If the trio is wrong, its cards go back to the player's hand, and that turn ends with no trio laid.; If the draw pile runs out, shuffle the discard pile except its top card, and use it as a new draw pile.; Each player takes 8 turns. The player with the most trios laid wins. If there is a tie, the tied players each take two more turns, and the one who lays most trios wins.
 - **Printable cards: 30 trio cards:** 2 volts; 1 ampere; 2 ohms; 3 volts; 1 ampere; 3 ohms; 4 volts; 2 amperes; 2 ohms; 6 volts; 2 amperes; 3 ohms; 6 volts; 3 amperes; 2 ohms; 8 volts; 2 amperes; 4 ohms; 9 volts; 3 amperes; 3 ohms; 10 volts; 2 amperes; 5 ohms; 12 volts; 4 amperes; 3 ohms; 12 volts; 3 amperes; 4 ohms
 - **Printable score sheet: Score sheet, to copy by hand: a row for each player with a tick for each trio laid:** Player 1. A tick for each trio laid.; Player 2. A tick for each trio laid.; Player 3. A tick for each trio laid.; Player 4. A tick for each trio laid.
 - **g1s1 (5 min)**  
@@ -378,7 +378,7 @@ Thenmozhi opened her mouth and shut it again. Nothing ran out of a cut wire. The
   *Parent says:* Bulb C is out. What do A and B do now? Is it what you guessed?  
   *Child mode:* Unscrew C. Look at A and B. Screw C back. Do it three times.
   - Ask: What happened to B when C was taken away? (good: B got brighter.; B glowed more, because it now had more of the flow.)
-  - Note: Expect B to look brighter and A a little dimmer. A is brighter than B whether or not C is in, because A always carries all the current. If A hardly changes, try again in a darker corner.
+  - Note: Expect B to look brighter and A a little dimmer. With C in, A is brighter than B because A carries all the current and each branch carries half. With C out, A and B are in a row and carry the same current, so they should glow about equally. If A hardly changes, try again in a darker corner.
 - **s6 (6 min)**  
   *Parent does:* Write the three sentences: what I think, what I saw, why. Ask your child to explain, with the help of the drawing, why A is brightest and why B changes when C goes.  
   *Parent says:* Current is a flow of charge. All of it passes through A, and then it splits. If C is not there, what does the flow have to do?  
@@ -430,11 +430,11 @@ Thenmozhi opened her mouth and shut it again. Nothing ran out of a cut wire. The
   *Child mode:* A grown-up makes the holes. Draw a line near the top of each cup.
   - Note: Holes of the same size at the same height are the whole test. If one hole is bigger, tape over some of it, or start that cup again.
 - **a1s2 (10 min)**  
-  *Parent does:* Hold the first cup over the sink with a thumb over its hole, and fill the cup to the line. Take your thumb away and start the clock. Stop it when the last of the water has run out. Write the time. Do the same for the second and third cups. Then do all three cups a second time.  
+  *Parent does:* Hold the first cup over the sink with a thumb over its hole, and fill the cup to the line. Take your thumb away and start the clock. Stop it when the water stops running out of the holes. Write the time. Do the same for the second and third cups. Then do all three cups a second time.  
   *Parent says:* Start the clock when the water begins to run. Stop it when the cup is empty. Which cup was fastest?  
   *Child mode:* Fill to the line. Thumb off. Time until empty. Do each cup twice.
   - Ask: What happened to the time when there were two holes instead of one? (good: It was about half as long.; The water ran out about twice as fast.)
-  - Note: Expect about 30 to 60 seconds for the cup with one hole, about half that for two holes, and about a third for three holes. Your numbers will be different, and the ratios will not be exact, because the water level drops differently.
+  - Note: Expect anything from about 20 seconds to 2 minutes for the cup with one hole, about half that for two holes, and about a third for three holes. A little water stays below the holes. Your numbers will be different, and the ratios will not be exact, because the water level drops differently.
 - **a1s3 (5 min)**  
   *Parent does:* Look at your times. Work out how many times faster the two-hole cup was. Ask your child how a fork of two bulbs is like a cup with two holes.  
   *Parent says:* Each hole is one more way out for the water. What is each branch in a circuit one more way for?  
@@ -505,7 +505,7 @@ Thenmozhi opened her mouth and shut it again. Nothing ran out of a cut wire. The
   *Parent does:* Day 4. Take the bulbs out of the branches and wire all three in a row, with one switch in the loop. Test. Then unscrew one bulb and see what the other two do. Write what you notice, and decide which wiring a real house should use.  
   *Parent says:* Three bulbs in a row share the push. What happens when one is taken out? Why do real houses not wire rooms this way?  
   *Child mode:* Wire the bulbs in a row. Unscrew one. Compare with the branch wiring.
-  - Note: In a row, each of three bulbs gets a third of the push, so they are dim, and taking one away stops them all. This is how old festival lights behaved. The comparison answers why houses use branches, though a real house has other reasons too, such as the same voltage at every socket.
+  - Note: In a row, each of three bulbs gets a third of the push, so they are dim or dark, and taking one away stops them all. This is how old festival lights behaved. The comparison answers why houses use branches, though a real house has other reasons too, such as the same voltage at every socket.
   - Think: Where in your home do you see lights that go out together, and where do you see ones that work alone?
 
 ## Challenges
@@ -615,7 +615,7 @@ Thenmozhi opened her mouth and shut it again. Nothing ran out of a cut wire. The
    **Answer:** 100 times less. *Why:* Heat grows with the square of the current. A tenth of the current gives a hundredth of the heat.
 3. (truefalse) Doubling the voltage across a glowing filament exactly doubles the current.  
    **Answer:** False. *Why:* False. The filament gets hotter and resists more, so the current rises by less than double.
-4. (fill) An LED lets almost no current through below about ____ volts.  
+4. (fill) A red LED lets almost no current through below about ____ volts.  
    **Answer:** ['2']. *Why:* An LED needs a push of about 2 volts before it passes much current, which is why it does not follow Ohm's law.
 5. (sort) Sort each by whether it obeys Ohm's law closely at a steady temperature.  
    **Answer:** a cool copper wire → Obeys closely; a glowing bulb filament → Does not obey; a light-emitting diode → Does not obey; a cool nichrome wire → Obeys closely. *Why:* A cool metal wire has a steady resistance. A hot filament and an LED change their resistance as the current changes.
@@ -685,7 +685,7 @@ Thenmozhi opened her mouth and shut it again. Nothing ran out of a cut wire. The
    **Answer:** It adds resistance and limits the current. *Why:* A bulb's filament resists the current by a good amount, so the flow is far smaller than a short circuit would allow.
 13. (mcq) Which of these does not obey Ohm's law at a steady temperature?  
    Options: An LED / A cool copper wire / A cool nichrome wire  
-   **Answer:** An LED. *Why:* An LED passes almost no current below about 2 volts and then a great deal more, so its resistance is not steady.
+   **Answer:** An LED. *Why:* A red LED passes almost no current below about 2 volts and then a great deal more, so its resistance is not steady.
 14. (mcq) Which question can no meter answer?  
    Options: How many volts a cell gives / What energy finally is / How much current a bulb takes  
    **Answer:** What energy finally is. *Why:* A meter gives numbers for volts, amperes and ohms. It cannot say what energy is, which science has no final answer to.
@@ -702,7 +702,7 @@ Thenmozhi opened her mouth and shut it again. Nothing ran out of a cut wire. The
 - Look at the printing on a torch bulb or at the back of a torch. Notice the numbers, such as 3.8 V and 0.3 A. These tell you the push the bulb likes and the current it takes.
 - Look at a string of festival lights, if your family has one. Notice that a good string keeps glowing when one bulb is out. Ask a grown-up whether it is wired in branches or in a row.
 - On a long road trip in Tamil Nadu, Karnataka or any state, look at the tall steel pylons that carry power lines across fields. Notice that the insulators are long stacks of discs. The more discs, the higher the voltage.
-- Look at the plug of a ceiling fan's regulator or at the thick cable that goes to a big appliance. Notice that the cable for a big appliance is thicker than the cable for a lamp. A thicker wire has less resistance.
+- Look at the thick cable of a big appliance, such as an iron or a water heater, and the thin cable of a table lamp. Look only. Never touch a plug or open an appliance. Notice that the cable for a big appliance is thicker. A thicker wire has less resistance.
 - Watch an electrician or a street-light worker. Notice that they never touch two different wires at once, and that a bird sits safely on one wire. Voltage is a difference between two points.
 - Feel the thin pencil line drawn on paper. Notice that a long line of graphite is a path for current, and a short thick line is a better path than a long thin one.
 

@@ -1,0 +1,20 @@
+{
+ "unit": "sci.electricity.static-and-charge.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.1.explanation",
+   "value": "Every effect of one kind can be got from the others if the push and the amount are matched. So there is one electricity. Later work showed that a frog's nerves do make electricity, and that this electricity is the ordinary kind."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.p",
+   "value": "A story says lamps were lit from far away without wires. A book told it over 40 years later. What next?"
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Only the deep fields are written here. The Two Tapes Test was checked on paper against the well-known sticky tape experiments used in physics teaching. A family has not yet tried it for this lesson. It needs only sticky tape, a plastic comb, a balloon and a plastic ruler. Tape keeps its charge for a few minutes in dry air and for under a minute on a very damp day, so on monsoon days make fresh tapes for each test, keep hands dry and switch the fan off. Which tape is positive depends on the brand of tape, so the lesson never states it as a fact. Safety for the later parts: static tests use only combs, balloons, paper and tape. Nothing in this lesson is done with a television screen, a wall socket, a tester lamp, a Tesla coil or a home-made charge-storing jar. The spoon example for induction uses a dry plastic plate and a finger only. The routine parts add the tape-lean ladder, a tap-water stream test, a steel tumbler test, a three-questions sorting activity, a five-day weather project, a detector challenge and a card game. All are written on paper and need a family trial. Review 11 Dec 2026: safety audit passed (no mains, no phone, no screen, no Tesla coil, no charge-storing jar; balloons and small parts away from under-5s); every answer key and game recomputed by hand and by program; claims on the 26-mile lamps, the 1943 court case, Faraday's room, Wilcke and the Bose and Marconi detector were softened or corrected; the three scripture lines are marked as paraphrases."
+  }
+ ]
+}

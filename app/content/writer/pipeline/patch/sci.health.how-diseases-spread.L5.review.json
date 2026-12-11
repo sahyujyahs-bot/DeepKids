@@ -1,0 +1,193 @@
+{
+ "unit": "sci.health.how-diseases-spread.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.parent",
+   "value": "Usually only 1 to 10 slips fall sick, and a typical run has 3. The outbreak ends in about 1 to 8 rounds, counting the last round with no new case. About 11 of the 15 unprotected slips usually stay well."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.2.parent",
+   "value": "This game was run many times on a computer with sensible play. With 2 villages sick to start and one card a round, careful teams win about 8 times in 10. A team that plays cards at random wins about 4 or 5 times in 10. A team that plays nothing almost always loses."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.do",
+   "value": "Mark a dot for each case. The cases are at C2, C3, C4, D2, D3, D4, D5, E2, E3, E4, B3, F3, A5, H2 and F6. Leave G5 empty: the brewery workers there drank their own beer and stayed well."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "People are animals, and germs do not check which animal they are in. About 6 in every 10 known infectious diseases of people are shared with other animals. Of the diseases that have newly appeared in people, about 6 in 10 came from other animals. Rabies comes mostly through dog bites. Nipah virus lives in fruit bats. Bird flu lives in wild water birds. The crossing goes both ways. People have given COVID-19 to pet cats, to farmed mink and to lions in the zoo at Vandalur near Chennai in 2021. People have given tuberculosis to elephants who live near them. So 'animal disease' and 'human disease' are labels we add. To the germ there is one large world of bodies."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.0.explanation",
+   "value": "They counted every known human germ and every newly appeared disease. Their counts gave these figures."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.1.who",
+   "value": "Wildlife veterinarians and disease ecologists"
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.2.2",
+   "value": "Studies of newly appearing diseases find that about 6 in 10 of them came from other animals."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Large fruit bats, called flying foxes, carry Nipah virus and usually stay well. They are the reservoir host. The virus leaves the bat in saliva and urine. A person may catch the virus from fruit or palm sap that a bat has fed on. Nipah was first identified in 1998 and 1999 in Malaysia, where it passed from bats to farmed pigs and then to pig farmers. In May 2018 it appeared in Kozhikode in Kerala. Doctors recognised the virus within days. Fewer than 25 people fell ill, and the outbreak was over in about a month. Nipah is a serious illness, and most of the people who fell ill in 2018 did not survive. The bats are not at fault. They pollinate trees and spread seeds across whole forests."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.1.who",
+   "value": "Bat ecologists such as Raina Plowright"
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Suppose one person passes a germ to two people. Each of them passes the germ to two more. Count the new cases at each step: 1, 2, 4, 8, 16, 32. The start looks slow. But after 10 steps there are 1,024 new cases in that step alone. After 20 steps there are more than 10 lakh. This is why health workers hurry when the numbers are still small. Waiting one more step costs about as many new cases as all the steps before it added together."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.1",
+   "value": "Incubation periods differ widely: about 2 days for flu, about 10 to 14 days for measles, and usually one to three months for rabies, though it can be shorter or much longer."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.1.who",
+   "value": "Virologists such as Jeffery Taubenberger, who read the 1918 virus's genes from preserved samples"
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.1.who",
+   "value": "Some epidemiologists who studied COVID-19, such as Marc Lipsitch"
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "To make a test or a vaccine, scientists often need to grow the germ. A laboratory is graded by how dangerous the germs are. At level 1, washing hands and a lab coat are enough. At level 4, the laboratory is a sealed box inside a building. The air pressure inside is kept lower than outside, so air only ever flows inwards. Air going out passes through filters fine enough to catch viruses. Scientists wear a full suit with its own air supply and take a chemical shower on the way out. All waste is heated under pressure until nothing in it is alive. India's level 4 laboratory is at the National Institute of Virology in Pune."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.0",
+   "value": "In early 2020 scientists at the National Institute of Virology in Pune, whose director is Priya Abraham, grew the COVID-19 virus from the samples of the first patients in Kerala. India was among the first few countries to do so."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "Virus grown in India was later used to develop one of India's vaccines."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.who",
+   "value": "Some scientists and some government agencies, with most virologists who have published on the question holding the other view"
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "The earliest known cases cluster around one market where live wild mammals were sold, and virus traces were found on stalls that held them. Related viruses live in wild bats, and earlier coronavirus outbreaks came through animals sold for food. In 2025 a World Health Organization advisory group said the evidence it had pointed more towards an animal origin, but that it could not settle the question because some information had never been shared."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "The evidence found so far has not convinced everyone of one account, and the earliest records are incomplete. It may never be fully settled. Whatever the answer turns out to be, ordinary people anywhere are not to blame for it."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "The World Health Organization estimated about 47 lakh excess deaths in India over the two years, against about 4.8 lakh officially reported. Household surveys by Jha's team found about 32 lakh deaths from June 2020 to July 2021 alone, also far above the official count."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For centuries most doctors in Europe and India held that epidemics came from bad air rising off filth. It fitted what they saw, because illness was worst in the dirtiest, most crowded lanes. In 1854 John Snow mapped the cholera deaths of one London neighbourhood and found them gathered round a single water pump. Few doctors accepted his reasoning in his lifetime. In the 1860s to 1880s Louis Pasteur and Robert Koch showed that particular microbes cause particular diseases. Then came the question of how a disease moves through a whole population. In 1897, in Secunderabad, Ronald Ross found the malaria parasite in a mosquito. Ross went on to write equations for epidemics, and from 1916 the mathematician Hilda Hudson worked them out with him. In 1927 William Kermack and Anderson McKendrick showed why an outbreak ends before everyone has been ill, and tested their sums on the Bombay plague of 1905 and 1906. Epidemic models used today grow from theirs."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.who",
+   "value": "John Snow, Louis Pasteur, Robert Koch, Ronald Ross, Hilda Hudson, William Kermack, Anderson McKendrick"
+  },
+  {
+   "op": "set",
+   "path": "spotted.5.text",
+   "value": "Look at a poster about dog bites at a clinic or on a wall. Notice the steps it gives: wash the wound with soap and running water for 15 minutes, and see a doctor the same day. Never go near a dog you do not know."
+  },
+  {
+   "op": "set",
+   "path": "jokes.0",
+   "value": {
+    "j": "Why did the health worker love doubling?",
+    "a": "Because after ten steps one becomes 1,024, and that is a good reason to start early."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.1",
+   "value": {
+    "j": "How many paper slips must be protected to slow an outbreak?",
+    "a": "Not all of them. Protect half, and the others are safer too."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.3",
+   "value": {
+    "j": "Which number do health workers want R to fall below?",
+    "a": "One. Below one, an outbreak runs out of road."
+   }
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials",
+   "value": [
+    {
+     "item": "a plastic bottle of 1 or 2 litres",
+     "qty": 1,
+     "buy": "b-bottle"
+    },
+    {
+     "item": "a small packet of turmeric powder",
+     "qty": 1,
+     "buy": "b-turmeric"
+    },
+    {
+     "item": "a bar of soap",
+     "qty": 1,
+     "buy": "b-soap"
+    },
+    {
+     "item": "string, about 1 metre",
+     "qty": 1
+    },
+    {
+     "item": "a bucket or a sink",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of paper and a pencil for the score table",
+     "qty": 1
+    },
+    {
+     "item": "a grown-up to cut the bottle if it needs cutting",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14",
+   "value": {
+    "t": "write",
+    "p": "Mary Mallon never felt ill, yet she passed typhoid bacteria to other people. Why does this make counting only sick people not enough?",
+    "lines": 3,
+    "a": "Some people carry a germ without any signs and still pass it on, so chains can run through people nobody has counted. This is why health workers also test and trace contacts, and it is nobody's fault.",
+    "why": "A strong answer says that a germ can pass on before or without signs of illness, and does not blame the carrier.",
+    "outcome": 5
+   }
+  }
+ ]
+}

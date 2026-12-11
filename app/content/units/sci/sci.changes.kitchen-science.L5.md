@@ -169,7 +169,7 @@ Drying, salt and acid keep microbes out. Fermenting does the opposite. The cook 
 
 Chemical changes slow down in the cold. As a rough rule, they go about half as fast for every 10 degrees the temperature drops. Microbes live by chemical changes, so cold slows their growth. A fridge at about 4 degrees Celsius does not kill them. It makes a day's spoiling take a week. A freezer at about minus 18 degrees stops growth, and most microbes begin again when the food thaws. Heat is the other road. Boiling kills most microbes at once. In 1810 a French cook and sweet-maker, Nicolas Appert, published a method of sealing food in glass bottles and heating them in boiling water. The food kept for months. He did not know why. In the 1860s Louis Pasteur showed that heat kills the microbes and the seal keeps new ones out.
 - e.g. Packet milk is pasteurised: held at about 72 degrees Celsius for 15 seconds and cooled fast. It still needs the fridge, because a few hardy microbes survive.
-- e.g. In 1955 the dairy engineer H. M. Dalaya, working with Verghese Kurien at Anand in Gujarat, made milk powder from buffalo milk. Experts abroad had said it could not be done.
+- e.g. In 1955 the dairy engineer H. M. Dalaya, working with Verghese Kurien at Anand in Gujarat, made milk powder from buffalo milk, which many dairy experts had thought could not be dried this way.
 - e.g. Leftover rice cooled quickly and put in the fridge within an hour or two is far safer than rice left on the stove till night.
 ### Added preservatives do one small job, and people argue about them · *debated*
 **Definition:** A preservative is a substance added to food in small, regulated amounts to slow spoilage by microbes or by oxygen.
@@ -187,19 +187,19 @@ Read the label on a bottle of squash, a jar of jam or a packet of bread. You may
 Many spices slow bacteria in a laboratory dish. Garlic, onion, cloves, cinnamon, turmeric and mustard all do. In 1998 the American scientists Jennifer Billing and Paul Sherman studied 4,578 meat recipes from 36 countries. Countries with hotter climates used more spices in each recipe, and used more of the spices that are strongest against bacteria. They proposed that spicy cooking spread because it kept people safer where food spoils fastest. The idea became famous. In 2021 a team led by Lindell Bromham in Australia tested it again with 33,750 recipes from 70 kinds of cooking. They found that spice use did not follow temperature or the risk of food illness in any clear way. It followed wealth and health in general, and nearby regions simply cooked alike.
 - e.g. A pinch of turmeric and salt rubbed on fish before cooking is an old habit along the Indian coast.
 - e.g. The amount of spice in a curry is far lower than the amount that stops bacteria in a laboratory dish.
-- **Jennifer Billing and Paul Sherman, in 1998:** The match between hot climates, fast spoilage and heavy spicing is too strong to be chance. Families who liked spiced food fell ill less often, and the taste was passed on.
+- **Jennifer Billing and Paul Sherman, in 1998:** The match between hot climates, fast spoilage and heavy spicing is too strong to be chance. Their idea was that families who liked spiced food fell ill less often, and the taste was passed on.
 - **Lindell Bromham and colleagues, in 2021:** With more recipes and better methods the match fades. Spices may help a little. People more likely use them because they grow nearby, because of trade and custom, and because they taste good.
 ### A microwave oven heats the water in food directly, and a grain of puffed rice is a small steam explosion · *defined*
 **Definition:** Microwaves are a kind of light with a wavelength of about 12 centimetres. They make water molecules in food turn rapidly back and forth, and that movement is heat.
 
-Two more pieces of kitchen physics. A microwave oven sends out microwaves, a kind of light our eyes cannot see. The waves push the water molecules in food to turn one way and then the other, more than two thousand million times a second. The turning molecules jostle their neighbours, and jostling is heat. The waves reach about a centimetre or two into the food, and the heat spreads inwards from there. Microwaved food does not brown, because its surface stays wet and close to 100 degrees. The American engineer Percy Spencer built the first such oven in 1945. Puffing is the second piece. A grain of rice or maize holds a little water. Heated suddenly in hot sand or a hot pan, the water becomes steam inside the hard grain. The pressure builds until the grain bursts and its soft starch swells and sets.
+Two more pieces of kitchen physics. A microwave oven sends out microwaves, a kind of light our eyes cannot see. The waves push the water molecules in food to turn one way and then the other, more than two thousand million times a second. The turning molecules jostle their neighbours, and jostling is heat. The waves reach about a centimetre or two into the food, and the heat spreads inwards from there. Microwaved food does not brown, because its surface stays wet and close to 100 degrees. The American engineer Percy Spencer noticed in 1945 that microwaves heat food, and that led to the first microwave ovens. Puffing is the second piece. A grain of rice or maize holds a little water. Heated suddenly in hot sand or a hot pan, the water becomes steam inside the hard grain. The pressure builds until the grain bursts and its soft starch swells and sets.
 - e.g. A dry steel plate does not heat up in a microwave oven, and metal must never be put in one. A wet idli heats in seconds.
 - e.g. Pori, also called murmura, is rice puffed by street vendors in a pan of very hot sand.
 - e.g. French scientists who filmed popcorn in 2015 found that a kernel bursts when its inside reaches about 180 degrees Celsius.
 ### Cooks worked out real chemistry long before chemists, and maize shows what happens when a step is lost · *defined*
 **Definition:** Nixtamalisation is the cooking of maize in water with lime or wood ash. It frees a vitamin in the maize that the body otherwise cannot use.
 
-Much kitchen science was found by cooks, most of them women, whose names nobody wrote down. One case proves how much they knew. For at least 3,000 years the peoples of Mexico and Central America have cooked maize with lime or wood ash before grinding it. This step frees a vitamin called niacin that is locked up in the grain. When maize was carried to Europe, Africa and the southern United States, the lime step was left behind. People who lived mostly on maize there fell ill in huge numbers with a disease called pellagra. Doctors took until the 1930s to find the cause. The cooks who kept the lime step had never had the disease. In India the food scientist Kamala Sohonie studied the food value of pulses, rice and palm sap in the same spirit.
+Much kitchen science was found by cooks, many of them women, whose names nobody wrote down. One case proves how much they knew. For at least 3,000 years the peoples of Mexico and Central America have cooked maize with lime or wood ash before grinding it. This step frees a vitamin called niacin that is locked up in the grain. When maize was carried to Europe, Africa and the southern United States, the lime step was left behind. People who lived mostly on maize there fell ill in huge numbers with a disease called pellagra. Doctors took until the 1930s to find the cause. The cooks who kept the lime step had never had the disease. In India the food scientist Kamala Sohonie studied the food value of pulses, rice and palm sap in the same spirit.
 - e.g. Kamala Sohonie was at first refused a place at the Indian Institute of Science in 1933 because she was a woman. In 1939 she became the first Indian woman to earn a doctorate in science.
 - e.g. Soaking and sprouting pulses, a habit in many Indian homes, makes some of their minerals easier for the body to take in.
 - e.g. The Manasollasa, a Sanskrit book written about 1129 CE for King Someshvara III in what is now Karnataka, gives a whole section to recipes.
@@ -208,7 +208,7 @@ Much kitchen science was found by cooks, most of them women, whose names nobody 
 
 A chemist can draw the exact shape of a molecule and still cannot say for sure what it will smell like. Two molecules that look almost the same can smell quite different. Two that look different can smell alike. The main idea is that a smell molecule fits into sensors by shape, and each smell is a pattern across many sensors. That idea explains a lot and not everything. In 2023 a computer program trained on thousands of known smells began to predict new ones about as well as a trained person. It cannot explain why its predictions work. People differ too. To some people fresh coriander leaves taste of soap. A 2012 study linked this to a difference in one smell sensor. So when two people eat the same chutney, science cannot say that they taste the same thing.
 - e.g. About one person in four finds certain bitter substances extremely strong, and one in four can hardly taste them at all.
-- e.g. A dog's nose has several times as many kinds of smell sensor as yours. Nobody knows what a kitchen is like for a dog.
+- e.g. A dog's nose has about two to three times as many kinds of smell sensor as yours. Nobody knows what a kitchen is like for a dog.
 - **Most smell scientists:** A molecule's shape and how it fits the sensors decide its smell. The patterns are very complicated, and better measurements and computer models will work them out.
 - **Luca Turin, a biophysicist, from 1996:** He proposed that the sensors detect how a molecule's atoms vibrate, as well as its shape. A few experiments seemed to support him. A careful test in 2015 did not, and most scientists now doubt the idea.
 
@@ -243,7 +243,7 @@ You have watched what grows on food and learned how cooks stop it. Now we ask wh
 *Evidence:* Five pieces of the same chapati, sealed on the same day, should spoil at very different speeds. The only difference between them is how easy each one is for a mould to live on.
 
 - *who am i:* Your body carries about as many bacterial cells as cells of your own, most of them in your gut, where they help to digest your food. When you eat, you are feeding them too. So the eater at your plate is a whole community, and you are part of that community.
-- *what is life:* A mould spore waits on a dry chapati for water, as a seed waits for rain. Given water, the spore grows, feeds and makes more spores. Life is the same activity in a mould, a mango tree and a child: taking in food, building a body, passing it on.
+- *what is life:* A mould spore rests on a dry chapati until water comes, as a seed rests until the rain comes. Given water, the spore grows, feeds and makes more spores. Life is the same activity in a mould, a mango tree and a child: taking in food, building a body, passing it on.
 - *what is this world:* The food on your plate was a plant or an animal, and before that it was air, water and soil. After you, it will feed bacteria and fungi and return to air, water and soil. Nothing in a kitchen is only food or only eater. Everything takes both turns.
 
 This lesson started with heat and flavour and ended with who gets to eat. The two are joined. Browning, souring and salting are all ways in which one living being changes food before another does. A dosa, a curd and a pickle are records of that sharing. The cook, the bacteria in the curd and the mould on the chapati are all doing the same thing with the same sugars. Consciousness is the ground from which all these eaters arise, and food is that ground passing from one form to another. Many scientists do not take that last step, and their view is given below.
@@ -253,7 +253,7 @@ This lesson started with heat and flavour and ended with who gets to eat. The tw
 - **Dogen, Instructions for the Cook (Tenzo Kyokun), written in Japan in 1237 CE:** The Zen teacher tells the monastery cook to handle each grain of rice and each leaf of greens with the same care as his own eyes, and to waste nothing. (A cook who knows that browning, souring and spoiling are chemical changes and living beings at work has more to pay attention to, and more reason for care. Dogen asks for the attention. The science says what there is to attend to.)
 - Science (settled): A human body carries roughly as many bacterial cells as human cells, about 38 million million and 30 million million in one 2016 estimate.
 - Science (open): Whether two people, or a person and another animal, have the same experience when they taste the same food cannot at present be tested.
-- Other view, Many observant Jains, following teachings on non-harm: They take the lives of tiny beings more seriously than this lesson's cooks do. Because fermented foods, old pickles and food kept overnight hold countless small lives, many Jains avoid eating them. On this view the sharing of food with microbes is a reason for restraint, and no cause for delight.
+- Other view, Many observant Jains, following teachings on non-harm: Their tradition holds that all life, including life too small to see, deserves care. Fermented foods, old pickles and food kept overnight are understood to hold countless small lives, so many Jains choose not to eat them. On this view the sharing of food with microbes is a reason for restraint.
 - Practice, One slow bite (3 min): Give your child one small piece of any food on the table. Say: 'Pinch your nose and chew three times. What do you notice?' Wait. 'Now let go and breathe out through your nose. What arrived?' Then say: 'Before you swallow, think of one being who touched this food before you: a plant, a cook, a bacterium in the curd. Then swallow.'
 - Ask: If mould is someone eating, is there any such thing as food simply going bad?
 - Ask: Your gut bacteria eat what you eat. When you feel hungry, who is hungry?
@@ -289,7 +289,7 @@ Sarojini cut the mangoes herself, stone and all, with a blade fixed to a wooden 
 
 'Why so many rules for one mango?' asked Imran.
 
-Sarojini wiped her hands. 'Because we are not the only ones who want to eat it. The air is full of small living beings. Moulds, yeasts, bacteria. Their spores are on this table now. On you. They are waiting for food and water, as a seed waits for rain.'
+Sarojini wiped her hands. 'Because we are not the only ones who want to eat it. The air is full of small living beings. Moulds, yeasts, bacteria. Their spores are on this table now. On you. Wherever they find food and water they grow, as a seed grows when the rain comes.'
 
 Imran looked at his hands with new respect.
 
@@ -332,7 +332,7 @@ Harini tied the cloth over the last jar. She was quiet, which was unusual. Last 
 ## Games
 ### g1 · Hurdle Hop: a card game about keeping food (25 min)
 - **rules:** Cut out the 24 cards, the answer slips and a paper marker for each player. Draw a path of five squares on paper, with Start at the left and Pantry at the right.; Shuffle the cards and put them face down. A starred card (★) has two fair answers, as the back says.; Each player takes a turn as reader. The reader draws a card, reads the front aloud and does not look at the back or guess.; All the other players choose a slip in secret, then hold them up together.; The reader turns the card over and reads the back aloud. Every guesser with a right slip moves their marker one square towards Pantry.; If you think the back is wrong, say why. The table may agree to move you.; The first player to reach Pantry wins. If nobody has reached Pantry after every player has read 6 cards, the player furthest along wins. Tied players share the win.
-- **Printable cards: 24 keeping cards, with the food on the front and the answer on the back:** Papad and vathal dried in the Sun. (back: A: The water is taken away. Dry food leaves no water for microbes.); Karuvadu, dried fish. (back: A: The water is taken away, with the help of salt.); A jar of fruit jam. (back: A: Sugar holds the water so tightly that microbes cannot use it.); A jar of honey on a shelf. (back: A: Very little free water is left for microbes to use.); Raisins, which are dried grapes. (back: A: The water is taken away by drying.); Dried red chillies on a rooftop. (back: A: The water is taken away by the Sun.); Dal kept dry in a closed tin. (back: A: Dry grains give microbes no water.); A block of jaggery. (back: A: Jaggery is mostly sugar with very little water.); Tamarind packed with salt. (back: A: Salt draws the water out, so microbes cannot grow.); Pickled onions in vinegar. (back: B: The food is made sour, and most harmful bacteria cannot grow in sour food.); Green chillies pickled in vinegar. (back: B: Sourness stops most harmful microbes.); ★ A mango pickle (avakaya) with salt, spices and oil. (back: A or B. Either answer counts. Salt draws the water out, and the mango's own sourness stops many microbes.); ★ A lime pickle in a jar. (back: A or B. Either answer counts. Salt takes water out, and the lime is very sour.); ★ Soibum, bamboo shoots fermented for months in Manipur. (back: B or C. Either answer counts. Helpful microbes ferment it first and make acid.); Curd made by stirring a spoon of curd into warm milk. (back: C: Helpful microbes move in first and turn the milk sugar into acid, so there is no room for harmful ones.); Kanji, a drink of fermented carrots. (back: C: Helpful microbes feed on the sugar and make acid and a sour taste.); Idli batter left to rise overnight. (back: C: Yeasts and bacteria move in and make acid and gas. Even so, the batter is best kept only a few days.); A packet of milk in the fridge. (back: D: The cold slows microbes.); Frozen peas in a freezer. (back: D: The freezing cold stops growth.); A carton of milk heated at the dairy for 15 seconds. (back: D: Heat kills most microbes. This is pasteurising.); A tin of sardines. (back: D: The tin is sealed and heated so that microbes are killed and no new ones can get in.); Fish packed in ice at the harbour. (back: D: The cold slows the microbes.); Leftover sambar in the fridge. (back: D: The cold slows microbes, so the sambar keeps for a few days.); A boiled egg kept in a fridge. (back: D: The cold slows microbes in the cooked egg.)
+- **Printable cards: 24 keeping cards, with the food on the front and the answer on the back:** Papad and vathal dried in the Sun. (back: A: The water is taken away. Dry food leaves no water for microbes.); Karuvadu, dried fish. (back: A: The water is taken away, with the help of salt.); A jar of fruit jam. (back: A: Sugar holds the water so tightly that microbes cannot use it.); A jar of honey on a shelf. (back: A: Very little free water is left for microbes to use.); Raisins, which are dried grapes. (back: A: The water is taken away by drying.); Dried red chillies on a rooftop. (back: A: The water is taken away by the Sun.); Dal kept dry in a closed tin. (back: A: Dry grains give microbes no water.); A block of jaggery. (back: A: Jaggery is mostly sugar with very little water.); Tamarind packed with salt. (back: A: Salt draws the water out, so microbes cannot grow.); Pickled onions in vinegar. (back: B: The food is made sour, and most harmful bacteria cannot grow in sour food.); Green chillies pickled in vinegar. (back: B: Sourness stops most harmful microbes.); ★ A mango pickle (avakaya) with salt, spices and oil. (back: A or B. Either answer counts. Salt draws the water out, and the mango's own sourness stops many microbes.); ★ A lime pickle in a jar. (back: A or B. Either answer counts. Salt takes water out, and the lime is very sour.); ★ Soibum, bamboo shoots fermented for months in Manipur. (back: B or C. Either answer counts. Helpful microbes ferment it first and make acid.); Curd made by stirring a spoon of curd into warm milk. (back: C: Helpful microbes move in first and turn the milk sugar into acid, so there is no room for harmful ones.); Kanji, a drink of fermented carrots. (back: C: Helpful microbes feed on the sugar and make acid and a sour taste.); Idli batter left to rise overnight. (back: C: Yeasts and bacteria move in and make acid and gas. Even so, the batter is best kept only a few days.); A packet of milk in the fridge. (back: D: The cold slows microbes.); Frozen peas in a freezer. (back: D: The freezing cold stops growth.); A pouch of milk that the dairy heated to 72 degrees Celsius for 15 seconds. (back: D: Heat kills most microbes. This is pasteurising.); A tin of sardines. (back: D: The tin is sealed and heated so that microbes are killed and no new ones can get in.); Fish packed in ice at the harbour. (back: D: The cold slows the microbes.); Leftover sambar in the fridge. (back: D: The cold slows microbes, so the sambar keeps for a few days.); A boiled egg kept in a fridge. (back: D: The cold slows microbes in the cooked egg.)
 - **Printable cards: 4 answer slips for each player, to cut out:** A. The water is taken away (drying, salt or sugar).; B. It is made sour.; C. Helpful microbes move in first.; D. Cold or heat.
 - **Printable board: The path, to draw by hand: five squares in a row, labelled Start, 1, 2, 3, 4 and Pantry:** Start; Square 1; Square 2; Square 3; Square 4; Pantry
 - **g1s1 (5 min)**  
@@ -422,7 +422,7 @@ Harini tied the cloth over the last jar. She was quiet, which was unusual. Last 
   *Parent does:* The taster and the partner swap roles if there is time. Everyone washes hands. The child writes: what I think, what I saw, and why.  
   *Parent says:* Say it in three parts: what I thought, what I saw, and why I think it happened.  
   *Child mode:* Wash your hands. Write three sentences: what I think, what I saw, and why.
-  - Note: Why: when we chew, small molecules float up behind the roof of the mouth into the nose. Smell sensors high in the nose send most of the flavour. The tongue senses sweet, sour, salty, bitter and umami only.
+  - Note: Why: when we chew, small molecules float up behind the roof of the mouth into the nose. Smell sensors high in the nose send most of the flavour. The tongue senses mainly sweet, sour, salty, bitter and umami.
   - Think: Why does food taste dull when you have a cold?
 
 ## Activities
@@ -439,7 +439,7 @@ Harini tied the cloth over the last jar. She was quiet, which was unusual. Last 
   *Child mode:* Add turmeric to both glasses. Stir. Wait 5 minutes. Look from the side.
   - Note: Expected: the oil should turn yellow, and the water should look cloudy with most of the powder settling at the bottom.
 - **a1s3 (5 min)**  
-  *Parent does:* Draw both glasses. Talk about why a cook fries turmeric and mustard seeds in oil before adding them to a dish. Put the oil and water down the sink with plenty of water and wipe the glasses.  
+  *Parent does:* Draw both glasses. Talk about why a cook fries turmeric and mustard seeds in oil before adding them to a dish. Pour the oil into a container for the bin, put the water down the sink and wipe the glasses with kitchen paper.  
   *Parent says:* Why do you think cooks fry spices in oil first? What does the oil carry?  
   *Child mode:* Draw both glasses. Say why cooks fry spices in oil.
   - Note: Many flavour and colour molecules dissolve in fat and hardly at all in water. Tempering puts them into the oil, which then carries them through the dish. Say what the activity cannot tell us. It does not show which molecules carry the smell.
@@ -448,7 +448,7 @@ Harini tied the cloth over the last jar. She was quiet, which was unusual. Last 
 - **record:** Write how long each jar took to separate, and draw both after 5 minutes.
 - **a2s1 (5 min)**  
   *Parent does:* Put 2 tablespoons of water and 2 of oil in each jar. Add 1 tablespoon of curd to jar B only. Close both lids tightly. Guess: which jar will stay mixed longer?  
-  *Parent says:* Oil and water do not like to mix. What might curd do?  
+  *Parent says:* Oil and water do not mix. What might curd do?  
   *Child mode:* Put oil and water in two jars. Add curd to one. Close the lids. Guess which stays mixed longer.
   - Note: Make sure the lids are tight.
 - **a2s2 (10 min)**  
@@ -540,7 +540,7 @@ Harini tied the cloth over the last jar. She was quiet, which was unusual. Last 
 ### Cooking, taste and keeping food (core) (core, 15 questions)
 1. (mcq) Which stays at about 100 degrees Celsius, however high the flame is turned?  
    Options: Boiling water / Frying oil / A hot dry tawa  
-   **Answer:** Frying oil. *Why:* Extra heat turns more water into steam, so boiling water stays near its boiling point. Oil and a dry tawa can get much hotter.
+   **Answer:** Boiling water. *Why:* Extra heat turns more water into steam, so boiling water stays near its boiling point. Oil and a dry tawa can get much hotter.
 2. (fill) Browning that needs only sugar, and no protein, is called ____.  
    **Answer:** ['caramelising', 'caramelisation']. *Why:* Sugar alone breaks apart and rejoins into brown molecules.
 3. (truefalse) Most of what we call taste comes from the nose.  
@@ -570,7 +570,7 @@ Harini tied the cloth over the last jar. She was quiet, which was unusual. Last 
    **Answer:** Mint's coolness, which is sensed by a cold sensor and not by taste buds.. *Why:* Sweet, sour and salty are tastes. Mint's coolness is a feeling.
 15. (mcq) Why must the bags in the Keeping Test never be opened?  
    Options: Opening makes the mould smaller / Spores can set off asthma and allergies / The bags would lose their label  
-   **Answer:** Opening makes the mould smaller. *Why:* Mould spores float in the air and can be breathed in. The bags go unopened into the dustbin.
+   **Answer:** Spores can set off asthma and allergies. *Why:* Mould spores float in the air and can be breathed in. The bags go unopened into the dustbin.
 ### Flavour, fats and the fridge (stretch) (stretch, 15 questions)
 1. (mcq) A dosa tawa gets far hotter than boiling water in a pot. Why?  
    Options: The tawa is made of better metal / Water cannot pass its boiling point: extra heat makes steam / The pot is thicker  
@@ -581,9 +581,9 @@ Harini tied the cloth over the last jar. She was quiet, which was unusual. Last 
    **Answer:** False. *Why:* Capsaicin switches on the heat sensor. A thermometer would show no change.
 4. (mcq) Food spoils in 4 days at 24 degrees. Each 10 degrees colder halves the speed. How long at 14 degrees?  
    Options: About 8 days / About 40 days / About 2 days  
-   **Answer:** About 2 days. *Why:* Ten degrees colder halves the speed, so the food keeps about twice as long, which is about 8 days. This is a rough rule only.
+   **Answer:** About 8 days. *Why:* Ten degrees colder halves the speed, so the food keeps about twice as long, which is about 8 days. This is a rough rule only.
 5. (order) Put these in the order they happen when cooked rice spoils.  
-   **Answer:** ['Spores land on the rice', 'Microbes feed and multiply', 'The smell changes', 'The rice becomes unsafe to eat']. *Why:* Microbes must arrive first, then grow, then change the food, and only then does the food become unsafe.
+   **Answer:** ['Spores land on the rice', 'Microbes feed and multiply', 'They make new substances in the rice', 'The rice may smell wrong or be unsafe to eat']. *Why:* Microbes arrive first, then grow, then change the food. The smell is only a late warning, and food can be unsafe before it smells wrong.
 6. (match) Match each molecule to what it fires.  
    **Answer:** capsaicin in chilli → the mouth's heat sensor; menthol in mint → the mouth's cold sensor; sugar → the sweet taste cells; a smell molecule → a smell sensor high in the nose. *Why:* Each molecule fits a particular sensor, and the sensor fires.
 7. (write) Why might two people taste the same food differently?  
@@ -593,9 +593,9 @@ Harini tied the cloth over the last jar. She was quiet, which was unusual. Last 
 9. (draw) Draw the three ways food spoils: microbes, enzymes and oxygen, with an arrow to the food for each.  
    **Answer:** A food in the middle with three arrows: tiny microbes, enzymes inside the food, and oxygen from the air.. *Why:* The drawing shows three separate causes of spoilage.
 10. (perspective) Do spices keep food from spoiling?  
-   **Answer:** Answers vary. A strong answer gives a reason and a test, such as keeping spiced and unspiced meat in the same way and comparing.. *Why:* Many spices slow bacteria in a dish, but whether that is why cooks use them is still argued.
+   **Answer:** Answers vary. A strong answer gives a reason and a test, such as keeping spiced and plain chapati pieces in sealed bags in the same way and comparing.. *Why:* Many spices slow bacteria in a dish, but whether that is why cooks use them is still argued.
 11. (mcq) Why do some people find coriander soapy?  
-   Options: People differ in their smell sensors / The coriander is not fresh / They have no tongue taste  
+   Options: The coriander is not fresh / People differ in their smell sensors / They have no tongue taste  
    **Answer:** People differ in their smell sensors. *Why:* People have different sets of working smell sensors, so they can sense the same molecule differently.
 12. (count) A bacterium divides every 20 minutes. Starting from 1, how many are there after 2 hours?  
    **Answer:** 64. *Why:* Two hours has 6 doublings: 1 × 2 × 2 × 2 × 2 × 2 × 2 = 64.
@@ -604,7 +604,7 @@ Harini tied the cloth over the last jar. She was quiet, which was unusual. Last 
 14. (odd) Which does not keep food by taking out water? Salting, sun-drying, sugaring, a fridge.  
    **Answer:** A fridge, because it slows microbes with cold and does not remove water.. *Why:* The other three take water out of food or tie it up.
 15. (mcq) Why does honey keep for years in a jar?  
-   Options: It is full of preservatives / It has so little free water that microbes cannot grow / It is always kept cold  
+   Options: It is full of preservatives / It is always kept cold / It has so little free water that microbes cannot grow  
    **Answer:** It has so little free water that microbes cannot grow. *Why:* Honey is mostly sugar, which holds on to the water so tightly that microbes cannot use it.
 ### Pickles, preservatives and open questions (challenge) (challenge, 15 questions)
 1. (mcq) A pickle uses salt, sourness and oil together. Why?  
@@ -620,7 +620,7 @@ Harini tied the cloth over the last jar. She was quiet, which was unusual. Last 
    **Answer:** Answers vary. A strong answer gives a reason and says what evidence would help.. *Why:* All three views have a good reason. The question is partly about science and partly about choices.
 6. (mcq) Idli batter has yeasts and bacteria. Why are they helpful but mould on a chapati is not?  
    Options: Mould is always poisonous and yeast never is / They are the same microbes / Helpful ones come first, leaving no room for harmful ones  
-   **Answer:** Helpful ones come first, leaving no room for harmful ones. *Why:* In fermented food, helpful microbes fill the food and make acid. Mould on a chapati arrived uninvited and grows on food that has nothing to stop it.
+   **Answer:** Helpful ones come first, leaving no room for harmful ones. *Why:* In fermented food, helpful microbes fill the food and make acid. Mould on a chapati came from the air and grows on food that has nothing to stop it.
 7. (count) Each 10 degrees colder halves the speed of chemical changes. How fast are they at 10 degrees, compared with 30 degrees?  
    **Answer:** 1/4 as fast. *Why:* Two drops of 10 degrees halve the speed twice, so they run at 1/2 × 1/2 = 1/4 of the speed.
 8. (write) Write one question about taste or flavour that nobody can answer yet. Say how a scientist might begin.  
@@ -638,10 +638,10 @@ Harini tied the cloth over the last jar. She was quiet, which was unusual. Last 
 13. (match) Match each kind of spoilage to its cause.  
    **Answer:** bacteria on rice → living microbes; a cut apple browning → its own enzymes and oxygen; old oil smelling sharp → oxygen attacking fats; bread with fuzz → a mould from spores in the air. *Why:* Each spoilage has its own cause.
 14. (write) Many Jain families avoid fermented foods and food kept overnight. Other families value them. Write one respectful sentence about each view.  
-   **Answer:** Many Jain families avoid such foods because they hold countless tiny living beings, and they follow non-harm. Other families value fermented foods for their flavour and nourishment. Both views are about how people live with microbes.. *Why:* A strong answer states each view fairly, without saying that one is right.
-15. (mcq) How could you fairly test whether spices protect meat?  
-   Options: Taste both and choose / Ask a friend / Keep spiced and plain meat the same way and compare  
-   **Answer:** Keep spiced and plain meat the same way and compare. *Why:* A fair test changes only the spices and keeps everything else the same. Never taste meat that may have gone off, and ask a grown-up to run such a test.
+   **Answer:** Many Jain families avoid such foods because, in their tradition, they are home to countless tiny living beings, and the principle of non-harm asks them to protect even those. Other families value fermented foods for their flavour and nourishment. Both views are about how people live with microbes.. *Why:* A strong answer states each view fairly, without saying that one is right.
+15. (mcq) How could you fairly test whether spices protect food?  
+   Options: Taste both and choose / Ask a friend / Keep spiced and plain chapati pieces the same way, sealed and never opened, and compare  
+   **Answer:** Keep spiced and plain chapati pieces the same way, sealed and never opened, and compare. *Why:* A fair test changes only the spices and keeps everything else the same. Never open or taste a bag that holds mould, and ask a grown-up to help with such a test.
 
 ## Videos
 - **Why does food go off, and how do we keep it?** (Search for a short explainer from a science museum or a university, 5 min) id `to find`: To see microbes at work on food and the old ways of keeping it. *Check:* Not yet chosen. A parent should preview any video for accuracy against this lesson before use.
@@ -656,38 +656,38 @@ Harini tied the cloth over the last jar. She was quiet, which was unusual. Last 
    Options: It stays near 100 degrees and more steam forms / It keeps rising as the flame grows / It drops, because of the steam  
    **Answer:** It stays near 100 degrees and more steam forms. *Why:* The extra heat turns more water into steam, so the water itself stays at about 100 degrees Celsius.
 3. (mcq) Sugar heated alone in a dry pan turns brown. Which kind of browning is this?  
-   Options: Caramelising, which needs only sugar / The Maillard reaction / Rusting  
-   **Answer:** The Maillard reaction. *Why:* With no protein present, the heat alone breaks the sugar molecules apart and they join into brown ones. This is caramelising.
+   Options: The Maillard reaction / Caramelising, which needs only sugar / Rusting  
+   **Answer:** Caramelising, which needs only sugar. *Why:* With no protein present, the heat alone breaks the sugar molecules apart and they join into brown ones. This is caramelising.
 4. (mcq) Which two things must be present for the Maillard reaction?  
    Options: Sugar and water only / Oil and salt / Sugars and amino acids from protein  
-   **Answer:** Sugar and water only. *Why:* The Maillard reaction joins sugars and amino acids in strong heat. A food with only sugar would caramelise instead.
+   **Answer:** Sugars and amino acids from protein. *Why:* The Maillard reaction joins sugars and amino acids in strong heat. A food with only sugar would caramelise instead.
 5. (mcq) Why does food taste dull when you have a blocked nose?  
-   Options: The tongue stops working in a cold / Food has less flavour in a cold / Smell is much of flavour, and a blocked nose cannot sense it  
+   Options: Smell is much of flavour, and a blocked nose cannot sense it / The tongue stops working in a cold / Food has less flavour in a cold  
    **Answer:** Smell is much of flavour, and a blocked nose cannot sense it. *Why:* Smell molecules reach the nose from the back of the mouth. When the nose is blocked, most of the flavour is lost, while the tongue still senses sweet, sour, salty, bitter and umami.
 6. (mcq) Which of these is a taste that the tongue senses?  
-   Options: Umami, the savoury taste / The coolness of mint / The smell of ginger  
-   **Answer:** The coolness of mint. *Why:* The tongue senses at least five tastes, including umami. Mint's coolness is a feeling from a cold sensor, and ginger's smell is sensed by the nose.
+   Options: The coolness of mint / Umami, the savoury taste / The smell of ginger  
+   **Answer:** Umami, the savoury taste. *Why:* The tongue senses at least five tastes, including umami. Mint's coolness is a feeling from a cold sensor, and ginger's smell is sensed by the nose.
 7. (mcq) Biting a green chilli burns the mouth, yet a thermometer shows no change. Why?  
-   Options: The chilli is secretly hot inside / Capsaicin switches on the mouth's heat sensor / The mouth is warmer after chewing  
-   **Answer:** The chilli is secretly hot inside. *Why:* Capsaicin fits the same sensor that fires above about 43 degrees Celsius, so the brain gets a heat signal with no heat.
+   Options: The chilli is much hotter inside than outside / The mouth is warmer after chewing / Capsaicin switches on the mouth's heat sensor  
+   **Answer:** Capsaicin switches on the mouth's heat sensor. *Why:* Capsaicin fits the same sensor that fires above about 43 degrees Celsius, so the brain gets a heat signal with no heat.
 8. (mcq) Why does mint feel cold in the mouth?  
-   Options: Mint dries the mouth / Menthol switches on a cold sensor / The leaf is always cold  
-   **Answer:** The leaf is always cold. *Why:* Menthol fits a cold sensor and fires it, so the brain gets a cold signal though the mint is at room temperature.
+   Options: Menthol switches on a cold sensor / Mint dries the mouth / The leaf is always cold  
+   **Answer:** Menthol switches on a cold sensor. *Why:* Menthol fits a cold sensor and fires it, so the brain gets a cold signal though the mint is at room temperature.
 9. (mcq) Cooked rice left out all day smells wrong by night. What is mostly responsible?  
    Options: The rice getting tired / Microbes that landed on it and multiplied / The air making it older  
    **Answer:** Microbes that landed on it and multiplied. *Why:* Bacteria, yeasts and moulds landed on the rice and fed on it. In good conditions a bacterium divides about every 20 minutes.
 10. (mcq) A cut apple goes brown even in a spotless kitchen. What causes it?  
-   Options: Its own enzymes and oxygen from the air / A mould growing in a minute / Dirt on the knife  
-   **Answer:** Dirt on the knife. *Why:* Enzymes inside the apple's cells work with oxygen, and no microbes are needed. Food can spoil in more than one way.
+   Options: A mould growing in a minute / Dirt on the knife / Its own enzymes and oxygen from the air  
+   **Answer:** Its own enzymes and oxygen from the air. *Why:* Enzymes inside the apple's cells work with oxygen, and no microbes are needed. Food can spoil in more than one way.
 11. (mcq) Why does salting keep fish for months?  
-   Options: Salt kills every microbe at once / Salt makes the fish sweet / Salt draws water out, leaving little for microbes  
-   **Answer:** Salt kills every microbe at once. *Why:* Microbes need water. Salt takes the water out of both the fish and the microbes, so growth stops.
+   Options: Salt draws water out, leaving little for microbes / Salt kills every microbe at once / Salt makes the fish sweet  
+   **Answer:** Salt draws water out, leaving little for microbes. *Why:* Microbes need water. Salt takes the water out of both the fish and the microbes, so growth stops.
 12. (mcq) A jar of cut raw mango has lemon juice added. What does the lemon add?  
    Options: Water for the mango / Sourness that stops many harmful bacteria / Warmth  
    **Answer:** Sourness that stops many harmful bacteria. *Why:* Most bacteria that make people ill cannot grow in sour food. Acid is one of several hurdles used to keep food.
 13. (mcq) Which is a fair argument for added preservatives?  
-   Options: They keep food safe longer and cut waste / Food never needs any / They are always natural  
-   **Answer:** They are always natural. *Why:* A preservative slows microbes in tiny amounts, which means less food is thrown away. People still argue about the details, and 'natural' does not mean safe.
+   Options: Food never needs any / They are always natural / They keep food safe longer and cut waste  
+   **Answer:** They keep food safe longer and cut waste. *Why:* A preservative slows microbes in tiny amounts, which means less food is thrown away. People still argue about the details, and 'natural' does not mean safe.
 14. (mcq) Which is a fair argument against added preservatives?  
    Options: Some people prefer none, and a few may react to some / They make food go off faster / They are made only of poison  
    **Answer:** Some people prefer none, and a few may react to some. *Why:* Some people choose to avoid them, and some may react to some kinds. Everything in food is a chemical, so the argument is about amounts, safety and choice.
@@ -696,7 +696,7 @@ Harini tied the cloth over the last jar. She was quiet, which was unusual. Last 
    **Answer:** Whether we can predict a smell from the shape of its molecule. *Why:* We know that salt keeps fish and that menthol fires a cold sensor. Predicting a smell from a molecule's shape is still an open problem.
 16. (mcq) Two friends taste the same coriander. One finds it soapy and the other fresh. What does this suggest?  
    Options: One friend is wrong / The coriander changed / People may sense the same food in different ways  
-   **Answer:** One friend is wrong. *Why:* People differ in their smell sensors, and nobody can test whether two people share the same experience of a taste. Both friends may be right about what they sense.
+   **Answer:** People may sense the same food in different ways. *Why:* People differ in their smell sensors, and nobody can test whether two people share the same experience of a taste. Both friends may be right about what they sense.
 
 ## Applications
 - Fishing families on the coasts dry and salt their catch in the Sun. Dried salted fish keeps for months without ice or power.
@@ -825,13 +825,13 @@ Harini tied the cloth over the last jar. She was quiet, which was unusual. Last 
 
 ## Jokes
 - Why was the fish put in salt? *It was in a pickle.*
-- Why do bacteria make terrible dinner guests? *They double in number every twenty minutes.*
-- Why is dosa batter such a good scientist? *It rises to every occasion overnight.*
+- What grows faster than a pile of homework? *Bacteria in warm cooked rice, which double in number every twenty minutes.*
+- What does dosa batter do when it is left alone overnight? *It rises to the occasion, thanks to its yeasts and bacteria.*
 - Why does a boiling pot never get hotter than 100 degrees? *Any extra heat just goes up in steam.*
 - What do you call a mango that you can keep all year? *A real keeper.*
 - Why did the chilli fail the thermometer test? *It was hot to the tongue but not to the thermometer.*
-- What is a pickle's favourite subject? *Salt-ematics.*
-- Why does food taste dull when you have a cold? *The flavour is knocking on a door that is blocked.*
+- What subject do pickle makers love most? *Salt-ematics.*
+- Why does food taste dull when you have a cold? *The smell cannot reach the sensors through a blocked nose.*
 - How do you make mint feel cold without a fridge? *Just add menthol.*
 
 ## Connected maths

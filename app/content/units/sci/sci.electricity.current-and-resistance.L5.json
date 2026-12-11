@@ -124,11 +124,11 @@
    "status": "defined",
    "context": "This card shows the limits of Ohm's law, so that the child does not take it for a rule that everything must follow.",
    "definition": "A conductor is called ohmic if its current stays in step with the voltage. Many things are not ohmic: their resistance changes as the voltage or the current changes.",
-   "description": "Ohm's law says double the push, double the flow. That is true only if the resistance stays the same. In a torch bulb it does not. More current heats the filament, and a hotter filament resists more. So twice the voltage gives less than twice the current. An LED breaks the rule in another way. Below about 2 volts almost nothing flows. Just above that, a little more voltage gives a great deal more current. That is why an LED needs a resistor to protect it. So Ohm's law is a description of how many materials behave at a steady temperature. It is very useful. It is not a rule that nature must always follow.",
+   "description": "Ohm's law says double the push, double the flow. That is true only if the resistance stays the same. In a torch bulb it does not. More current heats the filament, and a hotter filament resists more. So twice the voltage gives less than twice the current. An LED breaks the rule in another way. For a red LED, below about 2 volts almost nothing flows. Just above that, a little more voltage gives a great deal more current. That is why an LED needs a resistor to protect it. So Ohm's law is a description of how many materials behave at a steady temperature. It is very useful. It is not a rule that nature must always follow.",
    "examples": [
     "A copper wire kept cool obeys Ohm's law very closely over a huge range of currents.",
     "An LED lets current through in one direction only. Turn it round, and almost nothing flows, whatever the law would predict.",
-    "Salty water conducts by moving charged atoms, and its current does not rise evenly with the voltage."
+    "Salty water conducts by moving charged atoms. With metal ends dipped in it, chemical changes build up at the ends, and the current does not rise evenly with the voltage."
    ],
    "perspectives": [
     {
@@ -222,7 +222,7 @@
    "status": "defined",
    "context": "This card applies resistance to a real problem: carrying electricity across a country without wasting it.",
    "definition": "The same power can be sent as a high voltage with a small current, or a low voltage with a large current. The heat lost in a wire depends on the current, so a high voltage loses less.",
-   "description": "A power line hundreds of kilometres long has resistance, however thick it is. Current through that resistance makes heat, and heat in the wire is energy that never reaches a home. The heat grows fast with current. Double the current, and the heat is four times as much. So engineers send the same power with as little current as they can, by raising the voltage very high. Ten times the voltage needs only a tenth of the current, and the heat lost falls to a hundredth. India's main lines run at 400,000 and 765,000 volts. A line from Raigarh in Chhattisgarh to Pugalur in Tamil Nadu runs at 800,000 volts for about 1,765 kilometres. Near homes, the voltage is lowered in steps to 230 volts.",
+   "description": "A power line hundreds of kilometres long has resistance, however thick it is. Current through that resistance makes heat, and heat in the wire is energy that never reaches a home. The heat grows fast with current. Double the current, and the heat is four times as much. So engineers send the same power with as little current as they can, by raising the voltage very high. Ten times the voltage needs only a tenth of the current, and the heat lost falls to a hundredth. India's main lines run at 400,000 and 765,000 volts. A line from Raigarh in Chhattisgarh to Pugalur in Tamil Nadu runs at 800,000 volts for about 1,800 kilometres. Near homes, the voltage is lowered in steps to 230 volts.",
    "examples": [
     "The tall pylons that cross fields carry the highest voltages. The low poles in a street carry the last, lower step.",
     "High-voltage lines hang on long stacks of ceramic or glass discs, which resist current so strongly that almost none leaks to the pylon.",
@@ -280,7 +280,7 @@
     },
     {
      "who": "Alessandro Volta of Pavia, in the 1790s",
-     "explanation": "The electricity came from the two different metals, and the frog's leg only detected it. To prove it, Volta stacked discs of two metals with wet card between and made the first battery, in 1800, with no frog at all."
+     "explanation": "The electricity came from the two different metals, and the frog's leg only showed that it was there. To prove it, Volta stacked discs of two metals with wet card between and made the first battery, in 1800, with no frog at all."
     },
     {
      "who": "Scientists who study nerves today",
@@ -464,7 +464,7 @@
    "At that moment Raziya herself came up the path, with mud to her knees. 'Neerkatti,' she said, 'my field is the last. By the time your water reaches me, the sun is high and half my turn is gone.'",
    "Thenmozhi thought she knew what was needed. 'Dig her channel wider,' she said.",
    "'That is one way, and it takes ten people ten days,' said Pechiamma. 'Here is another.' She took a plank from beside the fork and stood it across half the mouth of the wide channel. The water there backed up and slowed. At once the narrow channel and the long one ran faster.",
-   "They counted again. Twenty leaves down the wide one, twenty down the narrow, twenty down the long.",
+   "They counted again, at the stick and at each branch. A few fewer leaves passed the stick now, fifty-four, because the plank held some water back. Eighteen went down the wide one, eighteen down the narrow and eighteen down the long.",
    "Thenmozhi stared at the plank. 'You did not add any water,' she said. 'You got in its way. And Raziya aunty got more.'",
    "'That is the whole of my work,' said Pechiamma. 'I cannot make rain. I can only decide where to stand in the water's way. A channel with nothing in its way waters nobody. It only runs to the sea.'",
    "That evening the lights came on in the house. Thenmozhi sat on the step and looked at the wire that ran along the wall to the bulb. In school she had drawn circuits with a battery and a lamp. Push, flow, a narrow place. Had she been drawing a kanmoi all along?",
@@ -487,7 +487,7 @@
  },
  "how_we_found_out": {
   "context": "How did people find the rule that joins the push, the flow and the resistance? This card tells the story of Georg Ohm and of the people before and after him.",
-  "story": "Before 1800 there was no steady current to study, only sparks. In 1800 Alessandro Volta in Italy built the first battery. Scientists then thought that the current depended mainly on the battery, and that the wire was only a channel. Georg Ohm, a school teacher in Cologne and the son of a locksmith, doubted this. Early batteries faded as they were used, so in 1826 he switched to a steadier source made by heating one joint of two metals. He joined wires of eight different lengths and read the current from how far a magnetic needle turned. The current fell in an exact pattern as the wire grew longer. His book of 1827 gave the rule. German scientists of the time preferred reasoning to measuring, and the book was coldly received. Ohm resigned his post. In 1841 the Royal Society in London gave him its Copley Medal. In 1845 the student Gustav Kirchhoff extended the rule to circuits that fork.",
+  "story": "Before 1800 there was no steady current to study, only sparks. In 1800 Alessandro Volta in Italy built the first battery. Scientists then thought that the current depended mainly on the battery, and that the wire was only a channel. Georg Ohm, a school teacher in Cologne and the son of a locksmith, doubted this. Early batteries faded as they were used, so in 1826 he switched to a steadier source made by heating one joint of two metals. He joined wires of different lengths and read the current from how far a magnetic needle turned. The current fell in an exact pattern as the wire grew longer. His book of 1827 gave the rule. German scientists of the time preferred reasoning to measuring, and the book was coldly received. Ohm resigned his post. In 1841 the Royal Society in London gave him its Copley Medal. In 1845 the student Gustav Kirchhoff extended the rule to circuits that fork.",
   "who": "Alessandro Volta, Georg Ohm, Gustav Kirchhoff, and earlier Henry Cavendish, who found the rule in 1781 and did not publish it",
   "when": "1781 to 1845",
   "wrong_idea": "Scientists thought the size of a current was set by the battery, and that a wire simply carried whatever the battery gave. It fitted what they saw, because early batteries were unsteady and nobody could measure current well. Ohm's steady source and his wires of different lengths showed that the path matters as much as the push.",
@@ -508,17 +508,17 @@
   "thread": "A circuit shows three things plainly. Nothing flows without a difference. Nothing is lost at a fork. And the useful things happen where the flow is resisted. These are facts about cells and bulbs, and they are also true of rivers, of nerves and of breath. Consciousness is the ground from which all these flows arise, and seen that way a form is a place where the one flow is held and shaped for a while. Many scientists would stop before that last sentence, and their view is given below.",
   "teachings": [
    {
-    "source": "Bhagavad Gita 2.16",
+    "source": "Bhagavad Gita 2.16 (a paraphrase, not a quotation)",
     "teaching": "Krishna tells Arjuna that what is unreal never comes to be, and what is real never ceases to be. Those who see clearly have understood both.",
     "link": "The verse speaks of the self and the body, and not of circuits. Kirchhoff's junction rule is a small, testable case with the same shape: at a fork, charge neither appears from nowhere nor disappears."
    },
    {
-    "source": "Marcus Aurelius, Meditations, book 5, section 20, written about 170 CE",
+    "source": "Marcus Aurelius, Meditations, book 5, section 20, written about 170 CE (a paraphrase, not a quotation)",
     "teaching": "The Roman emperor wrote in his private notebook that the mind turns whatever blocks its action into a help for its action. What stands in the way becomes the way.",
     "link": "He was writing about how to live with difficult people. The bulb gives the same thought a physical form. The filament stands in the way of the current, and that is exactly where the light is made."
    },
    {
-    "source": "Zhuangzi, chapter 3, the story of Cook Ding, from China, about the 4th century BCE",
+    "source": "Zhuangzi, chapter 3, the story of Cook Ding, from China, about the 4th century BCE (a retelling in short, not a quotation)",
     "teaching": "Cook Ding carves an ox for a lord. He does not hack at bone. He slides the blade through the natural gaps, so his knife has stayed sharp for nineteen years. He says that he follows the way things are.",
     "link": "At a junction the current divides by how open each path is, with no plan and no waste, and every path gets its share. The cook's blade is a picture of a flow that fits itself to the paths it meets."
    }
@@ -589,7 +589,7 @@
   ]
  },
  "playtest": {
-  "note": "Only the deep fields are written here. The Fork Test was checked on paper with Ohm's law and typical torch bulbs. A family has not yet tried it for this lesson. It needs two or three AA cells in a holder, three torch bulbs of the same marking (2.5 volts or 3.8 volts, about 0.3 amperes) in holders, and wires. With two cells the branch bulbs may glow only dull orange or not visibly at all. The backup is a third cell, and never more than three. If the branch bulbs still stay dark, shade the bulbs with a cupped hand or do the test in a dim room. Safety: only AA cells are used, a bulb is always in the loop so that no wire can overheat, and the two ends of a cell are never joined by wire or foil alone. LEDs are not used as current meters because they do not follow Ohm's law. No test in this lesson touches the wall supply, a phone, a charger or a power bank. Button cells are not needed at all. The routine parts add a push and path test, draining cups, a label-reading activity, a pencil-lead dimmer, a model house project, a festival-lights challenge and the Ohm Trios card game. All are written on paper and need a family trial.",
+  "note": "Only the deep fields are written here. The Fork Test was checked on paper with Ohm's law and typical torch bulbs. A family has not yet tried it for this lesson. It needs two or three AA cells in a holder, three torch bulbs of the same marking (2.5 volts or 3.8 volts, about 0.3 amperes) in holders, and wires. With two cells the branch bulbs may glow only dull orange or not visibly at all. The backup is a third cell, and never more than three. If the branch bulbs still stay dark, shade the bulbs with a cupped hand or do the test in a dim room. Safety: only AA cells are used, a bulb is always in the loop so that no wire can overheat, and the two ends of a cell are never joined by wire or foil alone. LEDs are not used as current meters because they do not follow Ohm's law. No test in this lesson touches the wall supply, a phone, a charger or a power bank. Button cells are not needed at all. The routine parts add a push and path test, draining cups, a label-reading activity, a pencil-lead dimmer, a model house project, a festival-lights challenge and the Ohm Trios card game. All are written on paper and need a family trial. Review 11 Dec 2026: safety audit passed (AA cells only, a bulb in every loop, no mains, phone, charger or button cells); the Fork Test, push-and-path test, model house and festival challenge were recomputed with Ohm's law for 2.5 volt and 3.8 volt bulbs on two and three cells; the step that said bulb A stays brighter than B after C is unscrewed was wrong (they are then in a row and glow equally) and is corrected; the story's leaf counts now show the total falling when the plank is added; the Ohm Trios game was simulated (about 2 to 4 trios a game, so ties are common; tie rule changed).",
   "main_investigation": "The Fork Test: join two AA cells to one bulb (A), then to a fork with one bulb in each branch (B and C), and back to the cells. Guess which bulb is brightest and say why, then compare. Then unscrew bulb C and watch what A and B do, and screw it back. Repeat each step three times and record bright, medium, dim or dark for each bulb. The unknown results: A carries all the current and B and C half each, and removing C should make B brighter and A dimmer.",
   "verify": [
    "The Fork Test with real 2.5 volt and 3.8 volt torch bulbs on two and on three AA cells: that the brightness differences are visible, and that bulb A is not overdriven with three cells.",
@@ -602,7 +602,7 @@
    "Cavendish 1781, unpublished until Maxwell's 1879 edition. Ohm's 1826 thermoelectric source, eight wire lengths, 1827 book, resignation at Cologne, Copley Medal 1841. Ohm's father was a locksmith.",
    "Kirchhoff's rules in 1845 at Königsberg, at age 21.",
    "Inside resistance of a fresh AA cell about 0.1 to 0.3 ohms, and short-circuit current of several amperes.",
-   "India's 400,000 and 765,000 volt lines. Raigarh to Pugalur at 800,000 volts and about 1,765 kilometres.",
+   "India's 400,000 and 765,000 volt lines. Raigarh to Pugalur at 800,000 volts and about 1,800 kilometres (published figures run from 1,765 to 1,830).",
    "Nerve cell voltage of about 0.07 volts. Hodgkin and Huxley 1952 and the squid's giant fibre.",
    "Lucia Galeazzi Galvani's part in the frog experiments.",
    "Kamerlingh Onnes 1911, mercury at about 269 below zero Celsius, and Gilles Holst's role. Bednorz and Müller 1986. Liquid nitrogen superconductors by 1987. Hydrogen-rich materials at about 20 below zero under very high pressure in 2019.",
@@ -924,7 +924,7 @@
    ],
    "materials": [
     {
-     "item": "fresh AA cells in one-cell holders, joined in a row",
+     "item": "fresh AA cells in one-cell holders, joined in a row (the third is only for the backup step)",
      "qty": 2,
      "buy": "b-aa-holder"
     },
@@ -1039,7 +1039,7 @@
        ]
       }
      ],
-     "parent": "Expect B to look brighter and A a little dimmer. A is brighter than B whether or not C is in, because A always carries all the current. If A hardly changes, try again in a darker corner."
+     "parent": "Expect B to look brighter and A a little dimmer. With C in, A is brighter than B because A carries all the current and each branch carries half. With C out, A and B are in a row and carry the same current, so they should glow about equally. If A hardly changes, try again in a darker corner."
     },
     {
      "id": "s6",
@@ -1245,7 +1245,7 @@
     {
      "id": "a1s2",
      "mins": 10,
-     "do": "Hold the first cup over the sink with a thumb over its hole, and fill the cup to the line. Take your thumb away and start the clock. Stop it when the last of the water has run out. Write the time. Do the same for the second and third cups. Then do all three cups a second time.",
+     "do": "Hold the first cup over the sink with a thumb over its hole, and fill the cup to the line. Take your thumb away and start the clock. Stop it when the water stops running out of the holes. Write the time. Do the same for the second and third cups. Then do all three cups a second time.",
      "say": "Start the clock when the water begins to run. Stop it when the cup is empty. Which cup was fastest?",
      "kid": "Fill to the line. Thumb off. Time until empty. Do each cup twice.",
      "adult": false,
@@ -1258,7 +1258,7 @@
        ]
       }
      ],
-     "parent": "Expect about 30 to 60 seconds for the cup with one hole, about half that for two holes, and about a third for three holes. Your numbers will be different, and the ratios will not be exact, because the water level drops differently."
+     "parent": "Expect anything from about 20 seconds to 2 minutes for the cup with one hole, about half that for two holes, and about a third for three holes. A little water stays below the holes. Your numbers will be different, and the ratios will not be exact, because the water level drops differently."
     },
     {
      "id": "a1s3",
@@ -1572,7 +1572,7 @@
      "say": "Three bulbs in a row share the push. What happens when one is taken out? Why do real houses not wire rooms this way?",
      "kid": "Wire the bulbs in a row. Unscrew one. Compare with the branch wiring.",
      "adult": true,
-     "parent": "In a row, each of three bulbs gets a third of the push, so they are dim, and taking one away stops them all. This is how old festival lights behaved. The comparison answers why houses use branches, though a real house has other reasons too, such as the same voltage at every socket.",
+     "parent": "In a row, each of three bulbs gets a third of the push, so they are dim or dark, and taking one away stops them all. This is how old festival lights behaved. The comparison answers why houses use branches, though a real house has other reasons too, such as the same voltage at every socket.",
      "think": "Where in your home do you see lights that go out together, and where do you see ones that work alone?"
     }
    ]
@@ -1746,9 +1746,9 @@
     "Deal 5 cards to each player. Put the rest face down as the draw pile. Turn the top card face up beside it as the discard pile.",
     "On your turn, draw one card from the draw pile or take the top card of the discard pile. Then lay down any trios you can, face up, and say each sum aloud, such as 'six volts equals two amperes times three ohms'.",
     "End your turn by putting one card on the discard pile. You may lay down more than one trio in a turn.",
-    "Any player may check a trio that was just laid by multiplying the amperes by the ohms. If the trio is wrong, its cards go back to the player's hand, and that player takes no more turns until the next round.",
+    "Any player may check a trio that was just laid by multiplying the amperes by the ohms. If the trio is wrong, its cards go back to the player's hand, and that turn ends with no trio laid.",
     "If the draw pile runs out, shuffle the discard pile except its top card, and use it as a new draw pile.",
-    "Each player takes 8 turns. The player with the most trios laid wins. If there is a tie, the tied players each draw a card and the one with the most volts wins, or a new round decides."
+    "Each player takes 8 turns. The player with the most trios laid wins. If there is a tie, the tied players each take two more turns, and the one who lays most trios wins."
    ],
    "flow": [
     {
@@ -2228,7 +2228,7 @@
     },
     {
      "t": "fill",
-     "p": "An LED lets almost no current through below about ____ volts.",
+     "p": "A red LED lets almost no current through below about ____ volts.",
      "a": [
       "2"
      ],
@@ -2515,7 +2515,7 @@
     "A cool nichrome wire"
    ],
    "a": 0,
-   "why": "An LED passes almost no current below about 2 volts and then a great deal more, so its resistance is not steady.",
+   "why": "A red LED passes almost no current below about 2 volts and then a great deal more, so its resistance is not steady.",
    "outcome": 6
   },
   {
@@ -2553,7 +2553,7 @@
    "art": "A steel pylon with long stacks of glass discs hanging from its arms."
   },
   {
-   "text": "Look at the plug of a ceiling fan's regulator or at the thick cable that goes to a big appliance. Notice that the cable for a big appliance is thicker than the cable for a lamp. A thicker wire has less resistance.",
+   "text": "Look at the thick cable of a big appliance, such as an iron or a water heater, and the thin cable of a table lamp. Look only. Never touch a plug or open an appliance. Notice that the cable for a big appliance is thicker. A thicker wire has less resistance.",
    "art": "Two cables side by side, a thin lamp cable and a thick appliance cable."
   },
   {

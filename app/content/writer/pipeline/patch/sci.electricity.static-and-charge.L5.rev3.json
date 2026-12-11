@@ -1,0 +1,10 @@
+{
+ "unit": "sci.electricity.static-and-charge.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "This is a short reminder of what earlier lessons on static electricity and circuits said about charge. Everything you can touch is made of atoms. An atom has a small centre called the nucleus, which holds particles called protons. Lighter particles called electrons move around the nucleus. A proton has positive charge. An electron has negative charge, of exactly the same size. A tape, a comb or your arm usually holds as many electrons as protons, so the two kinds balance. We call that neutral. When some electrons move from one thing to another, one thing has a few extra and is negatively charged. The other has a few missing and is positively charged."
+  }
+ ]
+}

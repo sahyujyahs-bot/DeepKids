@@ -89,7 +89,7 @@ Burn one kilogram of dry firewood and sweep up what is left. You will find only 
 ### In rusting, iron joins oxygen and water, and the rust is heavier and bulkier than the iron was · *defined*
 **Definition:** Rusting is a slow chemical change in which iron joins with oxygen in the presence of water to form hydrated iron oxide, a new brown, crumbly substance.
 
-A rusty nail looks eaten away, so most people guess that rusting makes iron lighter. Weigh it and you find the opposite. Rust is iron joined with oxygen from the air, with some water held in as well. The iron atoms are all still there, and oxygen atoms have been added. So 100 grams of iron becomes about 143 grams of dry rust, and more when the rust holds water. Rust also takes up more room than the iron it came from, up to about six times as much. Rust is weak and flaky, and it lets air and water through to the iron beneath. So rusting goes on until the iron is used up. Nothing you can do in a kitchen turns the brown crumbs back into grey metal.
+A rusty nail looks eaten away, so most people guess that rusting makes iron lighter. Weigh it and you find the opposite. Rust is iron joined with oxygen from the air, with some water held in as well. The iron atoms are all still there, and oxygen atoms have been added. So 100 grams of iron becomes about 143 grams of dry rust, and more when the rust holds water. Rust also takes up more room than the iron it came from, about two to six times as much, depending on the kind of rust. Rust is weak and flaky, and it lets air and water through to the iron beneath. So rusting goes on until the iron is used up. Nothing you can do in a kitchen turns the brown crumbs back into grey metal.
 - e.g. In flats near the sea in Chennai, Kochi and Mumbai, steel rods inside concrete rust and swell. The swelling cracks the concrete from inside.
 - e.g. A steel wool scrubber left wet turns brown in a day or two, because its thin threads offer a large surface to the air.
 - e.g. An iron tawa wiped with oil after washing does not rust, because the oil keeps water and air off the metal.
@@ -112,7 +112,7 @@ Is rusting truly a one-way change? At home, yes. In a steel plant, no. The main 
 ### Cooking with heat runs many chemical changes at once and tangles long molecules together · *defined*
 **Definition:** Cooking with heat changes the proteins, starches and sugars of food into new forms and new substances through many chemical changes that happen together.
 
-An egg holds long, folded molecules called proteins, floating in water. At about 62 to 65 degrees Celsius the proteins of the white unfold. Their loose lengths catch on one another and join into a net that traps the water. The clear liquid becomes a white solid. In a dosa on a hot tawa, grains of starch swell and burst, proteins set, and sugars join with pieces of protein to make brown, tasty new substances. Hundreds of different changes run side by side. To uncook a dosa you would have to untie every new join in every molecule, in the right order. The lessons on kitchen science follow each of these changes in turn. Here the point is that cooked food is made of new materials.
+An egg holds long, folded molecules called proteins, floating in water. From about 62 to 65 degrees Celsius the proteins of the white begin to unfold. Their loose lengths catch on one another and join into a net that traps the water. The clear liquid becomes a white solid. In a dosa on a hot tawa, grains of starch swell and burst, proteins set, and sugars join with pieces of protein to make brown, tasty new substances. Hundreds of different changes run side by side. To uncook a dosa you would have to untie every new join in every molecule, in the right order. The lessons on kitchen science follow each of these changes in turn. Here the point is that cooked food is made of new materials.
 - e.g. A boiled egg cooled in the fridge stays solid, because the net of joined proteins does not come apart when the heat is taken away.
 - e.g. Milk heated with a little lemon juice by a grown-up separates into paneer and a thin greenish liquid, and stirring never joins them again.
 - e.g. Raw rice stays hard for years. Cooked rice left out spoils in a day, because its changed starch is easy food for many small beings.
@@ -172,7 +172,7 @@ Film two marbles bumping into each other and play the film backwards. It looks p
 ### Lime goes in a full circle: from shell to powder to wall and back to shell · *defined*
 **Definition:** The lime cycle is a chain of three chemical changes that begins and ends with calcium carbonate, the substance of limestone and seashells.
 
-Indian builders have used one chain of chemical changes for thousands of years, and it ends where it starts. Seashells and limestone are made of a substance called calcium carbonate. Heated in a kiln to about 900 degrees Celsius, it gives off carbon dioxide gas and becomes quicklime. Quicklime mixed with water becomes slaked lime, called chuna or sunnambu. This step gives out strong heat, and wet lime burns skin, so only trained workers do it. The lime is spread on a wall as plaster. Over months and years the plaster takes carbon dioxide back from the air. It turns into calcium carbonate again. The wall has become shell-stone. Each step is a chemical change, and together they make a circle.
+Indian builders have used one chain of chemical changes for many centuries, and it ends where it starts. Seashells and limestone are made of a substance called calcium carbonate. Heated in a kiln to about 900 degrees Celsius, it gives off carbon dioxide gas and becomes quicklime. Quicklime mixed with water becomes slaked lime, called chuna or sunnambu. This step gives out strong heat, and wet lime burns skin, so only trained workers do it. The lime is spread on a wall as plaster. Over months and years the plaster takes carbon dioxide back from the air. It turns into calcium carbonate again. The wall has become shell-stone. Each step is a chemical change, and together they make a circle.
 - e.g. The shining white walls of old houses in Chettinad in Tamil Nadu are lime plaster, polished smooth. Their builders mixed in egg white and other kitchen materials.
 - e.g. Along the coasts of Kerala and Tamil Nadu, lime was long made by burning shells gathered from backwaters.
 - e.g. A lime-plastered wall goes on hardening for many years as it takes in carbon dioxide.
@@ -245,7 +245,7 @@ You have turned turmeric red and yellow again, and you have learned why burnt to
 
 **Deep truth.** In Turmeric There and Back, soap turned the yellow stain red and lemon turned it yellow again, many times. That was a chemical change, and it went back, because everything stayed on the paper. When wood burns, the new gases spread through the air and the heat spreads through the room. So a change is hard to undo when what it made has scattered. 'Cannot be undone' tells us how far things have spread.  
 *Habit it breaks:* We say a change 'is irreversible' as if that were built into the change, the way red is built into a brick. That makes loss sound final and complete. The lesson shows that going back depends on where the pieces went and on who can pay the energy to gather them.  
-*Evidence:* The turmeric stain should change colour and return at least five times on the same spot. Rust is undone every day in furnaces, and burning is undone by every growing leaf.
+*Evidence:* The turmeric stain should change colour and return several times on the same spot. Rust is undone every day in furnaces, and burning is undone by every growing leaf.
 
 - *who am i:* The haemoglobin in your blood goes there and back all day, and your growing goes one way. You are made of both kinds of change, working together. The one-way changes are why you have a past and can remember it. So your memories and your story come from the same law that burns toast.
 - *what is life:* A living being keeps their own body in order by taking in food and sunlight and letting heat spread out. Life does not break the rule of scattering. Life pays for it. A leaf gathers scattered gas into wood, and the Sun pays the cost.
@@ -343,7 +343,7 @@ Aadhavan watched the wheel turn. The red specks went round and round in the grey
 ## Games
 ### g1 · Same or New, Back or Gone: a card sorting game (25 min)
 - **rules:** Draw a big cross on paper to make four boxes and label them A, B, C and D as in the setup.; Shuffle the 20 cards and put them face down. A starred card (★) has two fair boxes, as its back says.; The youngest player goes first. Draw a card, read the front aloud, and say which box it belongs in and why. Place it on that box.; Turn the card over and read the back. If your box is right, take 1 point and keep the card. If it is wrong, put it on the tricky pile.; When the pile is gone, shuffle the tricky pile and play it again with the same rules. Play the tricky pile twice at most, then stop.; The player with the most points wins. If players tie, they share the win.; Playing alone: place every card, and then check the backs. Count how many you got right, and try again for a better score.
-- **Printable cards: 20 change cards, with the change on the front and the answer on the back:** Ice melting into water in a glass. (back: Box A: same material, goes back. Freeze the water and you have ice again.); Wax from a candle stub melting in the Sun and then setting again. (back: Box A: same material, goes back. Cooling sets the wax again.); A rubber band stretched and let go. (back: Box A: same material, goes back. The band returns to its shape.); Salt dissolved in water and the water left to dry in a plate. (back: Box A: same material, goes back. The salt reappears as the water leaves.); A sheet of paper folded in half and opened. (back: Box A: same material, goes back. The paper is still paper.); A drop of ink spreading in a glass of water. (back: Box B: same material, very hard to undo. The ink particles spread among far more places than they could return to.); A tumbler smashed on the floor. (back: Box B: same material, very hard to undo. The glass is still glass, but its pieces will not join by themselves.); Rangoli colours from different bowls mixed together in one heap. (back: Box B: same material, very hard to undo. Each colour is unchanged, but the mix is scattered.); Sugar spilt into a bag of rice and stirred. (back: Box B: same material, very hard to undo. Each grain is unchanged, but sorting them takes huge effort.); A turmeric spot turned red by soap and yellow again by lemon. (back: Box C: new material, goes back. Each dab undoes the one before.); Haemoglobin in blood taking up oxygen in the lungs and letting it go in the muscles. (back: Box C: new material, goes back. It happens with every breath and every trip of the blood.); Red cabbage juice turned pink by lemon and bluish again by a pinch of baking soda. (back: Box C: new material, goes back. An acid and a base push the colour in opposite directions.); A log burning in a chulha. (back: Box D: new material, hard to undo. The gases and ash have scattered.); An iron nail turning red-brown with rust. (back: Box D: new material, hard to undo at home. Only a furnace can pull the oxygen off the iron.); An egg white setting as it fries. (back: Box D: new material, hard to undo. The proteins have tangled into a net.); A dosa batter rising overnight. (back: Box D: new material, hard to undo. Yeasts and bacteria have made new materials and gases.); A clay diya fired in a kiln. (back: Box D: new material, hard to undo. Fired clay cannot go back to mud.); ★ Milk turning into curd. (back: Box D or B. Either answer counts. Modern chemists say new materials form, and the Samkhya school said the curd was in the milk all along.); A seashell heated in a kiln until it gives off gas and becomes quicklime. (back: Box D: new material, hard to undo. Making it go back is a slow cycle through water and air.); Cement powder mixed with water and left to set. (back: Box D: new material, hard to undo. It forms a mass of interlocking crystals.)
+- **Printable cards: 20 change cards, with the change on the front and the answer on the back:** Ice melting into water in a glass. (back: Box A: same material, goes back. Freeze the water and you have ice again.); Candle wax that melts on a very hot day and sets again when it cools. (back: Box A: same material, goes back. Cooling sets the wax again.); A rubber band stretched and let go. (back: Box A: same material, goes back. The band returns to its shape.); Salt dissolved in water and the water left to dry in a plate. (back: Box A: same material, goes back. The salt reappears as the water leaves.); A sheet of paper folded in half and opened. (back: Box A: same material, goes back. The paper is still paper.); A drop of ink spreading in a glass of water. (back: Box B: same material, very hard to undo. The ink particles spread among far more places than they could return to.); A tumbler smashed on the floor. (back: Box B: same material, very hard to undo. The glass is still glass, but its pieces will not join by themselves.); Rangoli colours from different bowls mixed together in one heap. (back: Box B: same material, very hard to undo. Each colour is unchanged, but the mix is scattered.); Sugar spilt into a bag of rice and stirred. (back: Box B: same material, very hard to undo. Each grain is unchanged, but sorting them takes huge effort.); A turmeric spot turned red by soap and yellow again by lemon. (back: Box C: new material, goes back. Each dab undoes the one before.); Haemoglobin in blood taking up oxygen in the lungs and letting it go in the muscles. (back: Box C: new material, goes back. It happens with every breath and every trip of the blood.); Red cabbage juice turned pink by lemon and bluish again by a pinch of baking soda. (back: Box C: new material, goes back. An acid and a base push the colour in opposite directions.); A log burning in a chulha. (back: Box D: new material, hard to undo. The gases and ash have scattered.); An iron nail turning red-brown with rust. (back: Box D: new material, hard to undo at home. Only a furnace can pull the oxygen off the iron.); An egg white setting as it fries. (back: Box D: new material, hard to undo. The proteins have tangled into a net.); A dosa batter rising overnight. (back: Box D: new material, hard to undo. Yeasts and bacteria have made new materials and gases.); A clay diya fired in a kiln. (back: Box D: new material, hard to undo. Fired clay cannot go back to mud.); ★ Milk turning into curd. (back: Box D or B. Either answer counts. Modern chemists say new materials form, and the Samkhya school said the curd was in the milk all along.); A seashell heated in a kiln until it gives off gas and becomes quicklime. (back: Box D: new material, hard to undo. Making it go back is a slow cycle through water and air.); Cement powder mixed with water and left to set. (back: Box D: new material, hard to undo. It forms a mass of interlocking crystals.)
 - **Printable board: The four boxes, to draw by hand on a sheet of paper:** Box A: the same material, and it goes back.; Box B: the same material, but it is very hard to undo.; Box C: a new material, and it goes back.; Box D: a new material, and it is hard to undo.
 - **Printable score sheet: Score sheet, to copy by hand: one row for each player and a tally for each card right:** Name of each player.; A tally mark for each card placed right.; Total points.
 - **g1s1 (5 min)**  
@@ -405,7 +405,7 @@ Aadhavan watched the wheel turn. The red specks went round and round in the grey
   *Parent says:* Count each time it goes red and back to yellow. How many times has it gone there and back? Is the colour paler each time?  
   *Child mode:* Dab soap, then lemon, on the same spot. Count the trips. Do it on three spots.
   - Ask: Why does the lemon bring the yellow back? (good: It gives back what the soap took away.; Soap and lemon do opposite jobs.)
-  - Note: Expected: at least about five trips, with the colour growing paler as the paper gets wet and the turmeric washes out. Use a fresh bud for each liquid so the liquids do not mix.
+  - Note: Expected: several trips, perhaps three to five, with the colour growing paler as the paper gets wet and the turmeric washes out. Use a fresh bud for each liquid so the liquids do not mix.
 - **s7 (5 min)**  
   *Parent does:* Compare with the untouched strip. Put everything in the bin, rinse the cups and wash hands. The child writes: what I think, what I saw, and why.  
   *Parent says:* Say it in three parts: what I thought, what I saw, and why I think it happened.  
@@ -480,9 +480,9 @@ Aadhavan watched the wheel turn. The red specks went round and round in the grey
   *Parent says:* Tell me exactly what you see. Which cups have bubbles? Where do the bubbles come from?  
   *Child mode:* Watch each cup. Write bubbles or no bubbles.
   - Ask: Which solids fizzed? (good: Chalk and the eggshell.; The ones made of calcium carbonate.)
-  - Note: Expected: chalk and eggshell should fizz, and the pebble probably not, though a limestone pebble might. The gas is carbon dioxide.
+  - Note: Expected: chalk and eggshell should fizz, and the pebble probably not, though a limestone pebble might. The gas is carbon dioxide. Some school chalk is gypsum and does not fizz. If your chalk is silent, the eggshell is the proof.
 - **a2s3 (12 min)**  
-  *Parent does:* Now draw the lime cycle. Start with a seashell, which is calcium carbonate. A kiln heats it, and it gives off carbon dioxide and becomes quicklime. A grown-up mixes quicklime with water to make slaked lime, which burns skin and is never handled by a child. Spread on a wall, it slowly takes carbon dioxide back from the air and hardens into calcium carbonate again. Draw four boxes in a circle with arrows.  
+  *Parent does:* Now draw the lime cycle. Start with a seashell, which is calcium carbonate. A kiln heats it, and it gives off carbon dioxide and becomes quicklime. Builders mix quicklime with water to make slaked lime, which burns skin and is never handled by a child or at home. Spread on a wall, it slowly takes carbon dioxide back from the air and hardens into calcium carbonate again. Draw four boxes in a circle with arrows.  
   *Parent says:* What goes out of the shell in the kiln? What comes back from the air? Why is it called a cycle?  
   *Child mode:* Draw the lime cycle as a circle of four boxes.
   - Note: Do not handle lime. Chuna burns skin. The fizzing in vinegar shows the same carbon dioxide leaving a different way. Chettinad plaster and old shell-lime walls on the Kerala and Tamil Nadu coasts are examples. Say what the activity cannot tell us. It does not show the kiln step itself.
@@ -576,7 +576,7 @@ Aadhavan watched the wheel turn. The red specks went round and round in the grey
    **Answer:** Answers vary. A strong answer gives a reason and notices that one view is about what the thing is, and the other about what chemistry can measure.. *Why:* Both views are serious. They ask different questions about what makes a thing new.
 11. (mcq) What does a blast furnace do to iron ore?  
    Options: Turns the ore into ash / Pulls the oxygen away from the iron / Adds more oxygen to the ore  
-   **Answer:** Adds more oxygen to the ore. *Why:* Iron ore is iron joined with oxygen. A furnace uses great heat and coke to take the oxygen away.
+   **Answer:** Pulls the oxygen away from the iron. *Why:* Iron ore is iron joined with oxygen. A furnace uses great heat and coke to take the oxygen away.
 12. (truefalse) The pieces of a smashed tumbler jump together by themselves if we wait long enough.  
    **Answer:** False. *Why:* They almost never do. There are so many more scattered arrangements than whole ones.
 13. (count) Five heads and five tails can happen 252 ways, and ten heads 1 way. How many times as many ways?  
@@ -585,7 +585,7 @@ Aadhavan watched the wheel turn. The red specks went round and round in the grey
    **Answer:** A melting ice cube, because no new material forms. The other three are chemical changes.. *Why:* In the other three, atoms join new partners to make new materials.
 15. (mcq) What puzzle appears when we play a film of a smashing tumbler backwards?  
    Options: Why the world runs one way when particle rules run both ways / Tumblers are heavy / Ash is a gas  
-   **Answer:** Tumblers are heavy. *Why:* The rules for single particles work backwards too, and yet a tumbler never un-smashes. This is an open puzzle.
+   **Answer:** Why the world runs one way when particle rules run both ways. *Why:* The rules for single particles work backwards too, and yet a tumbler never un-smashes. This is an open puzzle.
 ### Atoms, balance and the lime cycle (stretch) (stretch, 15 questions)
 1. (mcq) 100 grams of iron rusts fully. What can you say about the dry rust?  
    Options: It is heavier than 100 grams / It is exactly 100 grams / It is lighter than 100 grams  
@@ -595,8 +595,8 @@ Aadhavan watched the wheel turn. The red specks went round and round in the grey
 3. (truefalse) A turmeric spot turned red by soap goes back to yellow when you add lemon juice.  
    **Answer:** True. *Why:* Lemon is an acid and gives back what the soap took, so the colour returns.
 4. (mcq) A sealed soda bottle looks still, though gas moves in and out of the drink. What does this show?  
-   Options: The two movements are equal, so there is a balance / Nothing is happening in the bottle / The gas is gone  
-   **Answer:** Nothing is happening in the bottle. *Why:* Gas leaves and re-enters the drink at the same speed. Many changes that run both ways settle at such a balance.
+   Options: Nothing is happening in the bottle / The two movements are equal, so there is a balance / The gas is gone  
+   **Answer:** The two movements are equal, so there is a balance. *Why:* Gas leaves and re-enters the drink at the same speed. Many changes that run both ways settle at such a balance.
 5. (order) Put the steps of the lime cycle in order, starting from the seashell.  
    **Answer:** ['A seashell of calcium carbonate', 'Heated in a kiln to make quicklime', 'Quicklime mixed with water to make slaked lime', 'Slaked lime on a wall slowly hardens into calcium carbonate']. *Why:* The cycle starts and ends with calcium carbonate. Quicklime and wet lime burn skin and are handled only by trained workers.
 6. (match) Match each change to what it makes.  
@@ -610,7 +610,7 @@ Aadhavan watched the wheel turn. The red specks went round and round in the grey
 10. (perspective) Why does time seem to run only one way?  
    **Answer:** Answers vary. A strong answer notes that scientists still disagree, and gives a reason for one view.. *Why:* Both views are taken seriously by scientists, and no one has settled the question.
 11. (mcq) Why is the ash of a log so much lighter than the log?  
-   Options: Most of the log's atoms left as invisible gases / The ash is packed tighter / The fire destroys atoms  
+   Options: The ash is packed tighter / The fire destroys atoms / Most of the log's atoms left as invisible gases  
    **Answer:** Most of the log's atoms left as invisible gases. *Why:* The wood's carbon and hydrogen joined oxygen and left as gases, so only a little solid ash remained.
 12. (count) Toss 3 coins. There are 8 equally likely arrangements. How many of them have exactly two heads?  
    **Answer:** 3. *Why:* HHT, HTH and THH make 3 ways.
@@ -620,11 +620,11 @@ Aadhavan watched the wheel turn. The red specks went round and round in the grey
    **Answer:** Ash. Haematite, rust and iron ore are all iron joined with oxygen.. *Why:* Ash comes from burning wood and is not an iron oxide.
 15. (mcq) How does cement harden?  
    Options: By a chemical change with water / By drying out in the air / By melting and cooling  
-   **Answer:** By drying out in the air. *Why:* Cement powder reacts with water and grows a mass of interlocking crystals. It hardens even under water.
+   **Answer:** By a chemical change with water. *Why:* Cement powder reacts with water and grows a mass of interlocking crystals. It hardens even under water.
 ### Scatter, cycles and the open questions (challenge) (challenge, 15 questions)
 1. (mcq) A sealed soda bottle looks still, but gas moves in and out. Why does it look still?  
    Options: Nothing is moving / The movements in and out are equal / The gas is stuck  
-   **Answer:** The gas is stuck. *Why:* Both movements are equal, so the amounts stay the same.
+   **Answer:** The movements in and out are equal. *Why:* Both movements are equal, so the amounts stay the same.
 2. (truefalse) Scientists agree why time seems to run one way.  
    **Answer:** False. *Why:* Scientists do not agree. The rules for single particles run both ways, and the one-way run of time is still debated.
 3. (fill) A change is hard to undo when its new materials and its heat have ____.  
@@ -654,7 +654,7 @@ Aadhavan watched the wheel turn. The red specks went round and round in the grey
    **Answer:** They agree that curd and milk are connected. The chemist says new molecules form from milk's materials, and the Samkhya view says curd was already there in another form.. *Why:* A strong answer finds something shared, such as that curd comes from milk and not from water.
 14. (match) Match each change to the effort needed to undo it.  
    **Answer:** a turmeric spot → a squeeze of lemon; rusted iron → a blast furnace; a set egg white → nothing at home can undo it; an adult skin cell turned young → careful lab work with genes. *Why:* Different changes cost very different amounts of effort to reverse.
-15. (mcq) In 2006, scientists turned adult skin cells into young cells. What does this suggest about calling something irreversible?  
+15. (mcq) In 2006, scientists turned adult mouse skin cells into young cells. What does this suggest about calling something irreversible?  
    Options: It may only mean that nobody has found a way back yet / It means that all changes are easy to undo / It means science was wrong about everything  
    **Answer:** It may only mean that nobody has found a way back yet. *Why:* Growing up looked one-way until a way back was found in cells. Many one-way changes may be one-way because we have not yet found how.
 
@@ -674,44 +674,44 @@ Aadhavan watched the wheel turn. The red specks went round and round in the grey
    Options: They vanish into the air / They turn into oxygen atoms / They join with oxygen to make a new material  
    **Answer:** They join with oxygen to make a new material. *Why:* The iron atoms are all still there. They have joined with oxygen atoms, and the rust is a new material.
 4. (mcq) A log burns and only a little ash is left. What is true of the atoms?  
-   Options: They are rearranged, with most now in invisible gases / Most of them were destroyed by the fire / The fire turned them all into ash  
-   **Answer:** Most of them were destroyed by the fire. *Why:* Atoms are not destroyed in a chemical change. The carbon and hydrogen of the wood have joined with oxygen and left as gases.
+   Options: Most of them were destroyed by the fire / They are rearranged, with most now in invisible gases / The fire turned them all into ash  
+   **Answer:** They are rearranged, with most now in invisible gases. *Why:* Atoms are not destroyed in a chemical change. The carbon and hydrogen of the wood have joined with oxygen and left as gases.
 5. (mcq) One kilogram of wood burns and leaves only a few grams of ash. Where is the rest?  
    Options: Mostly in invisible gases such as carbon dioxide and water vapour / Turned into heat and nothing else / Sunk into the ground  
    **Answer:** Mostly in invisible gases such as carbon dioxide and water vapour. *Why:* The wood's atoms joined with oxygen and went into the air as gases you cannot see. Heat and light also come out, but they are not made of atoms.
 6. (mcq) A nail weighs 10 grams. After it has fully rusted, what will it weigh?  
-   Options: Exactly 10 grams / More than 10 grams, since oxygen has joined the iron / Less than 10 grams, since rust flakes off  
-   **Answer:** Less than 10 grams, since rust flakes off. *Why:* Rust is iron joined with oxygen, so it weighs more than the iron did. The nail looks eaten away because the rust is bulky and flaky.
+   Options: Exactly 10 grams / Less than 10 grams, since rust flakes off / More than 10 grams, since oxygen has joined the iron  
+   **Answer:** More than 10 grams, since oxygen has joined the iron. *Why:* Rust is iron joined with oxygen, so it weighs more than the iron did. The nail looks eaten away because the rust is bulky and flaky.
 7. (mcq) Why can the turmeric spot return to yellow?  
-   Options: The lemon gives back the hydrogen ion that the soap took / The lemon washes the red away / The soap burns the turmeric  
+   Options: The lemon washes the red away / The lemon gives back the hydrogen ion that the soap took / The soap burns the turmeric  
    **Answer:** The lemon gives back the hydrogen ion that the soap took. *Why:* Soap takes a hydrogen ion from the curcumin molecules, and they turn red. Lemon gives it back, and they turn yellow. The change runs both ways.
 8. (mcq) A turmeric spot touched with plain water stays yellow. What does this check show?  
    Options: Water alone is not what turns the spot red / Turmeric never changes / Soap is not needed  
-   **Answer:** Turmeric never changes. *Why:* A check spot with water only shows that the change is caused by the soap and not by wetting.
+   **Answer:** Water alone is not what turns the spot red. *Why:* A check spot with water only shows that the change is caused by the soap and not by wetting.
 9. (mcq) Why is a drop of ink that has spread in a glass of water so hard to un-mix?  
-   Options: Ink is heavier than water / Its particles are spread among far more arrangements than the starting one / The ink has become a new material  
-   **Answer:** The ink has become a new material. *Why:* No new material formed. There are so many more scattered arrangements than neat ones that the particles almost never return by chance.
+   Options: Ink is heavier than water / The ink has become a new material / Its particles are spread among far more arrangements than the starting one  
+   **Answer:** Its particles are spread among far more arrangements than the starting one. *Why:* No new material formed. There are so many more scattered arrangements than neat ones that the particles almost never return by chance.
 10. (mcq) Ten coins are tossed. Which result is likely?  
-   Options: About five heads and five tails / All ten heads / All ten tails  
+   Options: All ten heads / About five heads and five tails / All ten tails  
    **Answer:** About five heads and five tails. *Why:* There are many more ways to make a mixed result than to make all heads. In the same way, scattered arrangements are far more common than neat ones.
 11. (mcq) Rust is iron joined with oxygen. What must a furnace do to get the iron back?  
-   Options: Cool the ore down / Pull the oxygen away, using great heat and coke / Add more oxygen  
-   **Answer:** Add more oxygen. *Why:* A furnace removes the oxygen from the ore. The change can be undone, but only at great cost in heat and fuel.
+   Options: Pull the oxygen away, using great heat and coke / Cool the ore down / Add more oxygen  
+   **Answer:** Pull the oxygen away, using great heat and coke. *Why:* A furnace removes the oxygen from the ore. The change can be undone, but only at great cost in heat and fuel.
 12. (mcq) Why is rust not turned back into iron at home?  
-   Options: Taking oxygen off iron needs very high heat and a furnace / Rust is a different element / Rust cannot be heated  
-   **Answer:** Rust is a different element. *Why:* The oxygen is held strongly. Only a furnace above 1,500 degrees Celsius with coke can pull it away.
+   Options: Rust is a different element / Rust cannot be heated / Taking oxygen off iron needs very high heat and a furnace  
+   **Answer:** Taking oxygen off iron needs very high heat and a furnace. *Why:* The oxygen is held strongly. Only a furnace above 1,500 degrees Celsius with coke can pull it away.
 13. (mcq) One school said curd was in the milk all along, unshown. What is that view about?  
-   Options: The curd was already there, so nothing new was made / Milk and curd are always the same colour / Curd comes from water  
+   Options: Milk and curd are always the same colour / The curd was already there, so nothing new was made / Curd comes from water  
    **Answer:** The curd was already there, so nothing new was made. *Why:* The Samkhya school held that a changed thing was already present in its cause, as oil is in a sesame seed. Other schools said that something new comes to be.
 14. (mcq) Two Indian schools argued about curd and milk. What did they disagree about?  
-   Options: Whether a changed thing is new or was already there / Whether milk is white / Whether fire is hot  
-   **Answer:** Whether milk is white. *Why:* They disagreed about whether a change makes something new. Chemistry says new materials form, but the philosophical question did not end there.
+   Options: Whether milk is white / Whether fire is hot / Whether a changed thing is new or was already there  
+   **Answer:** Whether a changed thing is new or was already there. *Why:* They disagreed about whether a change makes something new. Chemistry says new materials form, but the philosophical question did not end there.
 15. (mcq) Which question about one-way changes has no agreed answer yet?  
-   Options: Why a rusty nail weighs more / Why time runs one way when particle rules run both ways / Whether lemon turns turmeric yellow  
-   **Answer:** Why a rusty nail weighs more. *Why:* We can test the first and the last. Why time seems to run one way is still debated, because the rules for single particles work backwards too.
-16. (mcq) Adult skin cells were turned back into young cells in 2006. What does this teach about the word irreversible?  
+   Options: Why time runs one way when particle rules run both ways / Why a rusty nail weighs more / Whether lemon turns turmeric yellow  
+   **Answer:** Why time runs one way when particle rules run both ways. *Why:* We can test the first and the last. Why time seems to run one way is still debated, because the rules for single particles work backwards too.
+16. (mcq) Adult mouse skin cells were turned back into young cells in 2006. What does this teach about the word irreversible?  
    Options: That all changes are easy to undo / It may mean that nobody has found a way back yet / That nothing in life changes  
-   **Answer:** That nothing in life changes. *Why:* Growing up looked one-way until scientists found a way to undo it in cells. Irreversible often means that we do not yet know how.
+   **Answer:** It may mean that nobody has found a way back yet. *Why:* Growing up looked one-way until scientists found a way to undo it in cells. Irreversible often means that we do not yet know how.
 
 ## Applications
 - Steelworkers in India, as elsewhere, turn iron ore back into iron in blast furnaces. They use heat above 1,500 degrees Celsius and coke, which pulls the oxygen off the iron.
@@ -840,14 +840,14 @@ Aadhavan watched the wheel turn. The red specks went round and round in the grey
 
 ## Jokes
 - Why can't you unscramble an egg? *There are far too many ways to be scrambled.*
-- Why did the scientist squeeze lemon on the red turmeric spot? *To get it back in the yellow.*
+- Why was the turmeric spot squeezed with lemon after it turned red? *To get it back in the yellow, with a hydrogen ion to spare.*
 - Why is a log lighter after a fire? *Most of it left in a puff of gas.*
 - Why can bridge builders pour cement under water? *It sets by a chemical change, not by drying.*
 - Why do ten coins hardly ever land all heads? *There are far more ways to be mixed than to be matched.*
 - What is the slowest roundabout in the world? *The lime cycle, which takes a seashell to a wall and back.*
-- How can you tell a rusty nail has an honest weight? *It puts on weight when it rusts, and it never hides the oxygen.*
-- Why does dosa batter never get tired of rising? *It has billions of bubble-makers working through the night.*
-- Why was the ink drop in the water so hard to find again? *It spread out and joined the crowd.*
+- Why does a rusty nail weigh more than the nail you started with? *Oxygen from the air has joined the iron.*
+- Why does dosa batter rise overnight with nobody pushing it? *Billions of tiny yeasts and bacteria in it make gas bubbles.*
+- Why is an ink drop in water so hard to gather again? *Its particles have spread out among far more places than the one they started in.*
 
 ## Connected maths
 - Toss 4 coins. List how many of the 16 equally likely arrangements have 0, 1, 2, 3 and 4 heads. What is the chance of exactly two heads? Then say how the chance of 'all heads' changes if you toss 10 coins and there are 1,024 arrangements. **The ways are 1, 4, 6, 4 and 1. The chance of two heads is 6 out of 16, which is 3 out of 8. For 10 coins, all heads is 1 out of 1,024.**. Arrangements with 0 heads: TTTT (1). With 1 head: 4. With 2 heads: HHTT, HTHT, HTTH, THHT, THTH, TTHH (6). With 3 heads: 4. With 4 heads: 1. The total is 1 + 4 + 6 + 4 + 1 = 16. Two heads: 6 ÷ 16 = 3/8. For 10 coins there are 2 × 2 × ... ten times = 1,024 arrangements, and only one is all heads, so its chance is 1 in 1,024. (queues `math.probability.experiments.L5`)

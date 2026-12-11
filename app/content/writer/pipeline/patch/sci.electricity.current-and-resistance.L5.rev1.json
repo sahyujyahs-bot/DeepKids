@@ -1,0 +1,95 @@
+{
+ "unit": "sci.electricity.current-and-resistance.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "story.text.16",
+   "value": "They counted again, at the stick and at each branch. A few fewer leaves passed the stick now, fifty-four, because the plank held some water back. Eighteen went down the wide one, eighteen down the narrow and eighteen down the long."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "A power line hundreds of kilometres long has resistance, however thick it is. Current through that resistance makes heat, and heat in the wire is energy that never reaches a home. The heat grows fast with current. Double the current, and the heat is four times as much. So engineers send the same power with as little current as they can, by raising the voltage very high. Ten times the voltage needs only a tenth of the current, and the heat lost falls to a hundredth. India's main lines run at 400,000 and 765,000 volts. A line from Raigarh in Chhattisgarh to Pugalur in Tamil Nadu runs at 800,000 volts for about 1,800 kilometres. Near homes, the voltage is lowered in steps to 230 volts."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Ohm's law says double the push, double the flow. That is true only if the resistance stays the same. In a torch bulb it does not. More current heats the filament, and a hotter filament resists more. So twice the voltage gives less than twice the current. An LED breaks the rule in another way. For a red LED, below about 2 volts almost nothing flows. Just above that, a little more voltage gives a great deal more current. That is why an LED needs a resistor to protect it. So Ohm's law is a description of how many materials behave at a steady temperature. It is very useful. It is not a rule that nature must always follow."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.2",
+   "value": "Salty water conducts by moving charged atoms. With metal ends dipped in it, chemical changes build up at the ends, and the current does not rise evenly with the voltage."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.parent",
+   "value": "Expect B to look brighter and A a little dimmer. With C in, A is brighter than B because A carries all the current and each branch carries half. With C out, A and B are in a row and carry the same current, so they should glow about equally. If A hardly changes, try again in a darker corner."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.0.item",
+   "value": "fresh AA cells in one-cell holders, joined in a row (the third is only for the backup step)"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.do",
+   "value": "Hold the first cup over the sink with a thumb over its hole, and fill the cup to the line. Take your thumb away and start the clock. Stop it when the water stops running out of the holes. Write the time. Do the same for the second and third cups. Then do all three cups a second time."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.parent",
+   "value": "Expect anything from about 20 seconds to 2 minutes for the cup with one hole, about half that for two holes, and about a third for three holes. A little water stays below the holes. Your numbers will be different, and the ratios will not be exact, because the water level drops differently."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.3.parent",
+   "value": "In a row, each of three bulbs gets a third of the push, so they are dim or dark, and taking one away stops them all. This is how old festival lights behaved. The comparison answers why houses use branches, though a real house has other reasons too, such as the same voltage at every socket."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.5",
+   "value": "Any player may check a trio that was just laid by multiplying the amperes by the ohms. If the trio is wrong, its cards go back to the player's hand, and that turn ends with no trio laid."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.7",
+   "value": "Each player takes 8 turns. The player with the most trios laid wins. If there is a tie, the tied players each take two more turns, and the one who lays most trios wins."
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.why",
+   "value": "A red LED passes almost no current below about 2 volts and then a great deal more, so its resistance is not steady."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.p",
+   "value": "A red LED lets almost no current through below about ____ volts."
+  },
+  {
+   "op": "set",
+   "path": "spotted.3.text",
+   "value": "Look at the thick cable of a big appliance, such as an iron or a water heater, and the thin cable of a table lamp. Look only. Never touch a plug or open an appliance. Notice that the cable for a big appliance is thicker. A thicker wire has less resistance."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Before 1800 there was no steady current to study, only sparks. In 1800 Alessandro Volta in Italy built the first battery. Scientists then thought that the current depended mainly on the battery, and that the wire was only a channel. Georg Ohm, a school teacher in Cologne and the son of a locksmith, doubted this. Early batteries faded as they were used, so in 1826 he switched to a steadier source made by heating one joint of two metals. He joined wires of different lengths and read the current from how far a magnetic needle turned. The current fell in an exact pattern as the wire grew longer. His book of 1827 gave the rule. German scientists of the time preferred reasoning to measuring, and the book was coldly received. Ohm resigned his post. In 1841 the Royal Society in London gave him its Copley Medal. In 1845 the student Gustav Kirchhoff extended the rule to circuits that fork."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.source",
+   "value": "Bhagavad Gita 2.16 (a paraphrase, not a quotation)"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.source",
+   "value": "Marcus Aurelius, Meditations, book 5, section 20, written about 170 CE (a paraphrase, not a quotation)"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.source",
+   "value": "Zhuangzi, chapter 3, the story of Cook Ding, from China, about the 4th century BCE (a retelling in short, not a quotation)"
+  }
+ ]
+}

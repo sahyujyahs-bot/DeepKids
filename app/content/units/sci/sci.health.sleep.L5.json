@@ -44,9 +44,9 @@
    "definition": "A circadian rhythm is a change inside a living being that repeats about once every 24 hours and keeps going without outside signals.",
    "description": "Your body is not the same at 5 in the morning and 5 in the evening. Your body temperature is lowest in the last hours of the night, at about 4 or 5 o'clock. It is highest in the early evening. The difference is about half a degree Celsius, and sometimes a little more. Your alertness, your grip, your blood pressure and the juices in your stomach rise and fall each day in the same way. Each of these daily changes is called a circadian rhythm. The word was made in 1959 by the scientist Franz Halberg. It joins two Latin words, 'circa', which means about, and 'dies', which means a day.",
    "examples": [
-    "Many athletics records are set in the late afternoon or evening, when body temperature and muscle strength are near their daily high.",
+    "Many athletes do their best in the late afternoon or early evening, when body temperature and muscle strength are near their daily high.",
     "Your kidneys make less urine at night, which is one reason most people can sleep for hours without getting up.",
-    "Skin cells divide most at night, so a small scrape does much of its mending while you sleep."
+    "Skin cells divide more at night than by day, which may be one reason a small scrape mends well while you sleep."
    ],
    "perspectives": [
     {
@@ -74,7 +74,7 @@
    "perspectives": [
     {
      "who": "Jean-Jacques de Mairan himself, in 1729",
-     "explanation": "De Mairan did not claim that the plant has a clock. He suggested that the plant might sense the Sun without seeing it. He asked other scientists to test heat and other causes."
+     "explanation": "De Mairan did not claim that the plant has a clock. He suggested that the plant might sense the Sun in some way other than sight. He asked other scientists to test heat and other causes."
     },
     {
      "who": "Frank Brown, an American biologist, from the 1950s to the 1970s",
@@ -119,7 +119,7 @@
     },
     {
      "who": "Scientists who study the clocks of the liver, gut and muscles, since about 2000",
-     "explanation": "The body is more like a group of players who listen to each other than a band with one leader. Food, exercise and body temperature also set clocks. The SCN is the member who listens to light."
+     "explanation": "The body is more like a network of clocks that signal each other than a band with one leader. Food, exercise and body temperature also set clocks. The SCN is the clock that is set most strongly by light."
     }
    ],
    "art": "A side view of a head with a rice-grain-sized dot above the crossing of the eye nerves, and thin lines running from the dot to the liver, heart, gut and skin, each with a tiny clock.",
@@ -223,7 +223,7 @@
    "description": "For nearly all of history, night meant firelight or dark. Today tube lights, LED bulbs, street lamps and screens shine for hours after sunset. Light in the evening lowers melatonin and moves the clock later. On that, scientists agree. They do not agree on how much a phone or tablet adds. In 2014 Anne-Marie Chang and Charles Czeisler asked 12 adults to read on a light-giving tablet for four hours before bed, for five evenings. Compared with evenings of reading a printed book, the readers took about 10 minutes longer to fall asleep. Their melatonin rose about an hour and a half later.",
    "examples": [
     "A phone held near the face gives the eye a few tens of lux. A bright ceiling light can give more.",
-    "In 2021 Chad Jensen's team at Brigham Young University compared phone users with the night-time colour setting on, with it off, and with no phone at all before bed. They found no clear difference in sleep among the three groups."
+    "In 2021 Chad Jensen's team at Brigham Young University compared 167 young adults who used a phone with the night-time colour setting on, with it off, and with no phone at all before bed. Across the whole group they found no clear difference in sleep among the three."
    ],
    "perspectives": [
     {
@@ -255,7 +255,7 @@
    "perspectives": [
     {
      "who": "City planners and people who walk home at night",
-     "explanation": "Street lighting helps people see the road and feel safer after dark. Many women's groups in Indian cities have asked for more and better street lights."
+     "explanation": "Street lighting helps people see the road and feel safer after dark. Women's groups in several cities, in India and elsewhere, have asked for more and better street lights."
     },
     {
      "who": "Ecologists who study light pollution, such as Travis Longcore and Catherine Rich",
@@ -269,7 +269,7 @@
    "concept": "A new memory lasts better if sleep follows the learning",
    "status": "defined",
    "definition": "Memory consolidation is the slow change that turns a fresh, easily lost memory into one that lasts.",
-   "description": "So far the lesson has asked when we sleep. Now it asks what sleep does. One answer is about memory. In 1924 John Jenkins and Karl Dallenbach at Cornell University asked two students to learn lists of made-up syllables such as 'zof' and 'kib'. The students were tested 1, 2, 4 or 8 hours later. Sometimes they slept in those hours. Sometimes they stayed awake. After 8 hours awake they remembered about one syllable in ten. After 8 hours asleep they remembered about five in ten. The same people learned the same kind of list. The only change was sleep. Many later studies with many more people have found the same direction.",
+   "description": "So far the lesson has asked when we sleep. Now it asks what sleep does. One answer is about memory. In 1924 John Jenkins and Karl Dallenbach at Cornell University asked two students to learn lists of made-up syllables such as 'zof' and 'kib'. The students were tested 1, 2, 4 or 8 hours later. Sometimes they slept in those hours. Sometimes they stayed awake. After 8 hours awake they remembered only a small share, roughly one syllable in ten. After 8 hours asleep they remembered roughly half. The same people learned the same kind of list. The only change was sleep. Many later studies with many more people have found the same direction.",
    "examples": [
     "Word pairs learned in the evening are usually remembered better the next morning than pairs learned in the morning and tested that evening.",
     "A short daytime nap after learning has also been found to help, in children and in grown-ups."
@@ -345,7 +345,7 @@
    "concept": "Who sleeps? Science has no single agreed definition of sleep",
    "status": "idea",
    "definition": "Scientists use a working description of sleep: a state of stillness that comes at a regular time, that is easily reversed, in which the being responds less, and that must be made up if it is lost.",
-   "description": "People once thought only animals with large brains sleep. By the working description above, fruit flies sleep, as two teams showed in 2000. Honeybees sleep, and bees kept from sleep give less exact dances to guide their sisters to flowers. In 2017 three students at the California Institute of Technology showed that the upside-down jellyfish Cassiopea rests at night, responds slowly, and rests more after a disturbed night. This jellyfish has nerves in a net and no brain in a head. Plants fold their leaves at night. Whether that should be called sleep, nobody has settled. Science has no final definition of sleep and no agreed answer to why sleep began.",
+   "description": "People once thought only animals with large brains sleep. By the working description above, fruit flies sleep, as two teams showed in 2000. Honeybees sleep, and bees kept from sleep give less exact dances to guide their sisters to flowers. In 2017 a team at the California Institute of Technology, led by graduate students, showed that the upside-down jellyfish Cassiopea rests at night, responds slowly, and rests more after a disturbed night. This jellyfish has nerves in a net and no brain in a head. Plants fold their leaves at night. Whether that should be called sleep, nobody has settled. Science has no final definition of sleep and no agreed answer to why sleep began.",
    "examples": [
     "Octopuses pass through a quiet sleep and an active sleep in which their skin flashes with changing colours. Sidarta Ribeiro's team in Brazil described this in 2021.",
     "Some migrating birds and some seals can sleep with one half of the brain at a time, which the lesson on sleep and dreams describes."
@@ -360,7 +360,7 @@
      "explanation": "Sleep is something a whole being does. If a cockroach or a jellyfish goes still at a set time, responds less and makes up for lost rest, that is sleep. By this measure sleep is hundreds of millions of years old, and older than brains."
     },
     {
-     "who": "Plant scientists such as Monica Gagliano and Stefano Mancuso",
+     "who": "Some plant scientists, who study how plants behave",
      "explanation": "Plants sense, signal and change their behaviour by day and night. They ask why the word sleep should stop at animals. Many other plant scientists reply that the same word hides real differences."
     }
    ],
@@ -378,12 +378,12 @@
    ],
    "perspectives": [
     {
-     "who": "Advaita Vedanta, following the Mandukya Upanishad and its commentator Gaudapada, about the 6th century CE",
+     "who": "Advaita Vedanta, following the Mandukya Upanishad and its commentator Gaudapada, whom scholars place somewhere between the 6th and 8th centuries CE",
      "explanation": "Awareness does not go out in deep sleep. Only the objects of awareness, such as sights, thoughts and the sense of 'me', are absent."
     },
     {
      "who": "The Nyaya school of Indian philosophy",
-     "explanation": "In deep sleep there is no awareness at all. On waking, a person works out that they slept well from how rested the body feels."
+     "explanation": "In deep sleep there is no awareness at all. On waking, a person infers that they slept well, as one does from how rested the body feels."
     },
     {
      "who": "Many brain scientists today, such as Giulio Tononi",
@@ -401,7 +401,7 @@
    "examples": [
     "Turtle-friendly lamps on nesting beaches give dim, long-wave amber light and point down.",
     "Doctors study if some medicines work better at a certain hour of the day. Deciding this for any person is a doctor's job.",
-    "Farmers use the clocks of plants. Lamps lit for a few hours at night in chrysanthemum fields, as growers in Tamil Nadu and Karnataka do, delay flowering until the market wants the flowers."
+    "Farmers use the clocks of plants. Lamps lit for a few hours at night in chrysanthemum fields, as flower growers in several parts of India do, delay flowering until the market wants the flowers."
    ],
    "perspectives": [],
    "one_view": "These are uses of agreed findings. Where a use is not yet proven, as with the evening colour setting on phones, the card says so.",
@@ -503,7 +503,7 @@
    "hint": "Think about what a night worker's clock goes through, and what a town could change."
   },
   {
-   "q": "If sleep is dangerous for an animal who could be caught while still, why has almost no animal given it up?",
+   "q": "If sleep is dangerous for an animal who could be caught while still, why has almost no animal given up sleep?",
    "kind": "deep",
    "hint": "Think about what must be worth that risk, and how you could test each idea."
   }
@@ -559,9 +559,9 @@
  "roots": {
   "context": "We have been learning how a clock in your cells follows the turning Earth, and what your brain does while you sleep. Now we ask what that tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "In the Day Curve Test, the same hand made a different number of dots at different hours, and your sleepiness rose and fell. Nobody told your body the time. Clocks in your cells kept it, and daylight set them. Those clocks run close to 24 hours because the Earth takes 24 hours to turn. So the turning of the planet is copied inside your body.",
+   "truth": "In the Day Curve Test, the same hand usually makes a somewhat different number of dots at different hours, and your sleepiness usually rises and falls. Nobody told your body the time. Clocks in your cells kept it, and daylight set them. Those clocks run close to 24 hours because the Earth takes 24 hours to turn. So the turning of the planet is copied inside your body.",
    "habit": "We speak of 'the time' as something out there on a wall clock, and of 'my body' as a separate thing that stays the same all day. The label 'my body' hides that its hours were shaped by the planet's spin.",
-   "evidence": "Your own chart: for most children the dot count and the sleepiness score change with the hour in a pattern that repeats over three days. If your counts stayed level, your sleepiness scores usually still rose and fell. That is the same clock that kept a touch-me-not plant opening in a dark cupboard and Michel Siffre's days going in a cave."
+   "evidence": "Your own chart may show it: dot counts and sleepiness scores often change with the hour in a pattern that repeats over three days, though the change can be small. If your counts stayed level, your sleepiness scores may still have risen and fallen. That is the same clock that kept a touch-me-not plant opening in a dark cupboard and Michel Siffre's days going in a cave."
   },
   "three": {
    "who_am_i": "You are a being with a day built in. Your temperature, your hunger and your sleepiness follow a rhythm you did not choose and cannot see. When you ask who you are, part of the answer is a pattern that began long before you were born.",
@@ -1406,7 +1406,7 @@
       {
        "q": "How many times faster was the replay?",
        "good": [
-        "Divide the walk time by the replay time. Many children find 5 or more times faster."
+        "Divide the walk time by the replay time. The replay is often several times faster, though it varies from child to child."
        ]
       }
      ]
@@ -1646,11 +1646,11 @@
       {
        "q": "How much did the day change from one day to the next?",
        "good": [
-        "Usually only a minute or two, which is why the clock can keep up by resetting each day."
+        "Usually only from a few seconds to a couple of minutes, depending on the place and the season, which is why the clock can keep up by resetting each day."
        ]
       }
      ],
-     "parent": "Day length changes very slowly from one day to the next, usually by a minute or two. Over weeks the change adds up.",
+     "parent": "Day length changes very slowly from one day to the next, usually by a few seconds to a couple of minutes. Because most sources give times to the minute, some days may show no change at all. Over weeks the change adds up.",
      "think": "If the clock needs light to reset each day, do people in a place with a very short or very long day have a harder or easier job keeping time? What would you want to know?"
     }
    ]
@@ -1670,16 +1670,35 @@
     "Test each hood three times in the same dim room, and score by eye with a second person who does not see which hood is used."
    ],
    "materials": [
-    "a small battery torch, or a phone torch",
     {
-     "item": "cardboard, a paper cone or a steel tumbler to make hoods",
+     "item": "a small battery torch, or a phone torch",
+     "qty": 1
+    },
+    {
+     "item": "cardboard, a paper cone or a paper cup to make hoods",
+     "qty": 1,
      "buy": "b-card"
     },
-    "two sheets of white paper",
-    "paper tape or masking tape",
-    "scissors, used by a grown-up or with a grown-up beside",
-    "a dim room, such as a room with the curtains drawn in the evening",
-    "paper and pencil for a score table"
+    {
+     "item": "two sheets of white paper",
+     "qty": 2
+    },
+    {
+     "item": "paper tape or masking tape",
+     "qty": 1
+    },
+    {
+     "item": "scissors, used by a grown-up or with a grown-up beside",
+     "qty": 1
+    },
+    {
+     "item": "a dim room, such as a room with the curtains drawn in the evening",
+     "qty": 1
+    },
+    {
+     "item": "paper and pencil for a score table",
+     "qty": 1
+    }
    ],
    "setup": [
     {
@@ -1716,7 +1735,7 @@
     {
      "id": "ch1s2",
      "mins": 12,
-     "do": "Make the usual fixes first. Try a downward-pointing hood made of a cone of paper or a tumbler with the bottom cut away by a grown-up. Test it three times and score.",
+     "do": "Make the usual fixes first. Try a downward-pointing hood made of a cone of paper or a paper cup with the bottom cut away by a grown-up. Test it three times and score.",
      "say": "What happens to the light on the sea-side card when the torch is pointed down?",
      "kid": "Make a hood. Point the light down. Test and score three times.",
      "adult": true,
@@ -1728,7 +1747,7 @@
        ]
       }
      ],
-     "parent": "Cutting a steel tumbler or thick card needs a grown-up. Use scissors with care."
+     "parent": "Cutting a paper cup or thick card needs a grown-up. Use scissors with care."
     },
     {
      "id": "ch1s3",
@@ -1754,7 +1773,7 @@
      "kid": "Pick a winner. Say what you would change next.",
      "adult": false,
      "parent": "Lamp makers for turtle beaches use the same two ideas: dim amber light, and a hood that aims it down.",
-     "think": "Women's groups in many cities have asked for better street lamps so that they can walk home safely. How could a lamp be good for them and also for the turtles?"
+     "think": "Women's groups in several cities have asked for better street lamps so that they can walk home safely. How could a lamp be good for them and also for the turtles?"
     }
    ],
    "general": [
@@ -1916,10 +1935,10 @@
     "Going round the table, each player may play one being card who is usually active in that band. Say why you think so.",
     "After a card is played, turn it over and read the back aloud. If the band is on the back, the player scores 1 point. If it is not, the card goes back into the player's hand and scores nothing.",
     "A card that lists two bands, one of which is the band on the hour card, scores 1 point. A player who names both bands before turning it over scores 2.",
-    "If you have no card to play, or do not want to play one, you pass. Then draw back up to 4 cards, if the draw pile has any left.",
+    "At the end of your turn, whether you played a card or passed, draw back up to 4 cards if the draw pile has any left. If you have no card to play, or do not want to play one, you pass.",
     "Another player may say 'Challenge!' before the back is read. If the challenger is right that the card does not fit, the challenger scores 1 point and the card returns to the hand.",
     "The game ends after the 12th hour card, or when every hand is empty. The player with the most points wins. If points are equal, the players share the win.",
-    "Playing alone: deal yourself 4 cards, and play one card in each round if you can. Try to score 8 or more. Try again to beat your best score."
+    "Playing alone: deal yourself 4 cards, and play one card in each round if you can. Try to score 10 or more. Try again to beat your best score."
    ],
    "flow": [
     {
@@ -2689,7 +2708,7 @@
  ],
  "applications": [
   "Hospitals and neonatal wards that dim lights at night follow the finding that light at night lowers melatonin. Notice in a hospital or clinic whether the ward lights are dim at night.",
-  "Chrysanthemum growers in Tamil Nadu and Karnataka light their fields for a few hours at night, so the plants flower when the market wants flowers. Look at a flower seller's stall in the season and think about what clock the flowers kept.",
+  "Chrysanthemum growers in several parts of India light their fields for a few hours at night, so the plants flower when the market wants flowers. Look at a flower seller's stall in the season and think about what clock the flowers kept.",
   "Astronauts on the International Space Station see about 16 sunrises a day. Since 2016 their LED lamps have been bright and bluish for work, and dim and reddish before sleep.",
   "Beach towns that want turtles to find the sea choose lamps that are dim, amber and aimed down. Ask a beach town's office or a turtle group what lamps they use.",
   "The village of Hanle in Ladakh became the centre of India's first dark sky reserve in 2022. Lights are kept low so that the night sky and the night animals are left alone.",
@@ -2734,28 +2753,28 @@
  ],
  "jokes": [
   {
-   "j": "Why did the clock gene go on a diet?",
-   "a": "Because its protein kept switching it off."
+   "j": "What do you call a rhythm that lasts about a day?",
+   "a": "Circadian. 'Circa' means about, because no cell clock is ever exactly on time."
   },
   {
-   "j": "What did the tired protein say to the gene at the end of the day?",
-   "a": "'I will switch you off now, and I will be gone by morning.' (Only in a joke. Proteins do not talk.)"
+   "j": "Why did the traveller from Chennai eat a second dinner in London?",
+   "a": "Her body clock was still on Chennai time, so it was dinner time again for her."
   },
   {
-   "j": "Why are turtle hatchlings poor at reading street maps?",
-   "a": "They only read the sea, and the streetlight keeps printing the wrong map."
+   "j": "Why do turtle beaches need dim lamps that point down?",
+   "a": "So the brightest thing the hatchlings can see is still the sea."
   },
   {
-   "j": "What is a bat's favourite time of day?",
-   "a": "The hour when everyone else says 'Good night' and the bat says 'Good evening'."
+   "j": "Why did the bat watcher leave her watch at home?",
+   "a": "The roost empties at about the same time every evening, so the bats are a better clock."
   },
   {
    "j": "Why did the owl and the lark never share a calendar?",
    "a": "One kept writing 'meet at dawn' and the other wrote 'meet at dusk'. They finally met for lunch."
   },
   {
-   "j": "What did the SCN say about the band of cell clocks?",
-   "a": "'I am just the conductor. Everyone else plays the music.'"
+   "j": "Why is a conductor a good picture of the SCN?",
+   "a": "A conductor makes none of the music, yet keeps all the players in step. (Only a picture: the SCN is a small cluster of cells.)"
   },
   {
    "j": "Why do night-shift bakers know the best time of day?",
