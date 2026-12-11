@@ -662,7 +662,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The routine parts (terms, quiz, worksheets, experiments, games and the rest) are to be written from these cards. No card gives treatment advice. Melatonin as a medicine and medicine timing are explicitly left to doctors. The cards on mismatch, chronotype and light at night say plainly that no child or family is to blame for how they sleep. The lesson 'Sleep and dreams' (Class 4) covers sleep stages, dreams and half-brain sleep, so this lesson points to it once and does not repeat it.",
+  "note": "Deep fields only. The routine parts (terms, quiz, worksheets, experiments, games and the rest) are to be written from these cards. No card gives treatment advice. Melatonin as a medicine and medicine timing are explicitly left to doctors. The cards on mismatch, chronotype and light at night say plainly that no child or family is to blame for how they sleep. The lesson 'Sleep and dreams' (Class 4) covers sleep stages, dreams and half-brain sleep, so this lesson points to it once and does not repeat it.\n\nFact check 11 Dec 2026: web sources confirmed the Brigham Young University 2021 phone study and the Cassiopea 2017 paper (a team led by graduate students at Caltech). Softened or corrected: Jenkins and Dallenbach figures, Gaudapada's date, the chrysanthemum growers' places, the skin-cell and athletics lines, the day-length change from day to day, the Monica Gagliano and Stefano Mancuso names (now 'some plant scientists'). The challenge no longer asks a grown-up to cut a steel tumbler. Jokes that made a protein, a bat or the SCN speak were replaced. The remaining items in verify still need a person with the sources.",
   "main_investigation": "The Day Curve Test. For three days, at four fixed times (soon after waking, about midday, late afternoon, just before bed), the child and a grown-up each do the same 20-second task: make as many pencil dots as possible in a row of drawn circles, one dot in each circle. They also mark a sleepiness score from 1 to 5. One practice day comes first, so that getting better with practice does not hide the pattern. The child predicts the best and worst hour beforehand and plots both curves. It is framed as measuring the clock, never the child. Backup: if the dot counts show no pattern, use the sleepiness scores, which usually show one. No pattern at all is also a result to discuss.",
   "verify": [
    "Day Curve Test: that dot-tapping counts in children show a visible time-of-day pattern after one practice day. The effect may be small, so the write-up must say 'usually' and use the sleepiness score as backup.",
@@ -672,15 +672,16 @@
    "Foster 1991, Provencio 1998, Berson 2002. Light levels in lux for sunlight, cloud, room and phone.",
    "Melatonin begins about two hours before usual bedtime. Lerner 1958 (Yale, cattle pineal glands). Lewy 1980.",
    "Roenneberg 2004 sample of about 25,000. Samson 2017 Hadza figures: 33 people, 20 nights, 18 minutes.",
-   "Chang and Czeisler 2014 figures: 12 adults, about 10 minutes, about 1.5 hours. The Brigham Young University 2021 phone study and its lead author. Gradisar and Figueiro views as summarised.",
+   "Chang and Czeisler 2014 figures: 12 adults, about 10 minutes, about 1.5 hours. Gradisar and Figueiro views as summarised. (The Brigham Young University 2021 phone study was checked: 167 young adults, no overall difference.)",
    "Students' Sea Turtle Conservation Network walking Chennai beaches since 1988. Hanle dark sky reserve 2022.",
-   "Jenkins and Dallenbach 1924: about one in ten against about five in ten after 8 hours.",
+   "Jenkins and Dallenbach 1924: the card now says roughly one in ten against roughly half after 8 hours; the exact figures could not be confirmed.",
    "Rasch 2007: about 97 against 86 in 100. Walker 2002: about 20 in 100 faster. 2017 mouse synapse studies: links nearly a fifth smaller after sleep.",
-   "Zwaka 2015 honeybee study. Medeiros and Ribeiro 2021 octopus sleep. Cassiopea 2017.",
+   "Zwaka 2015 honeybee study. Medeiros and Ribeiro 2021 octopus sleep.",
    "Wells 1963 coral count and the 22-hour day about 40 crore years ago. Reindeer study 2010 (Loudon). Kleitman and Richardson 1938.",
    "International Space Station LED lighting change in 2016. Chrysanthemum night lighting by growers in Tamil Nadu and Karnataka.",
    "Scripture places: Mandukya 3 to 7, Brihadaranyaka 4.3 (the fish between two banks), Chandogya 8.7 to 8.12, Charaka Sutrasthana 21 on sleep, Marcus Aurelius Meditations 6.42 quoting Heraclitus. Gaudapada's date. The Nyaya view of deep sleep as summarised.",
-   "Dengue and malaria mosquito biting hours. Parijat and rain tree behaviour."
+   "Dengue and malaria mosquito biting hours. Parijat and rain tree behaviour.",
+   "Game 'Who Is Up Now?' was simulated by program: playing alone, a careful player scores about 10 or 11 of 12; a person should still play it by hand once."
   ],
   "flashcard_words": [
    "rhythm",

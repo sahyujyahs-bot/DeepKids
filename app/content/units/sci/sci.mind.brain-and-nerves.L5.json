@@ -8,7 +8,7 @@
  },
  "intro": {
   "hook": "Put a finger on the top of your head. About one centimetre under your finger, behind hair, skin and bone, is the part of you that is reading these words. What do you think it looks like? What do you think it feels like to touch?",
-  "text": "A living brain is soft, about as soft as set curd. It is pinkish, and it weighs about as much as a small watermelon when fully grown. It holds about 86 billion cells called neurons. Today you will not look at a brain. You will do something better: change your own, on purpose, with a pencil and a mirror, and measure the change. Then you will learn what is inside the brain, what each part does, and what nobody yet understands about it.",
+  "text": "A living brain is soft, about as soft as set curd. It is pinkish, and it weighs about as much as a litre and a half of water when fully grown. It holds about 86 billion cells called neurons. Today you will not look at a brain. You will do something better: change your own, on purpose, with a pencil and a mirror, and measure the change. Then you will learn what is inside the brain, what each part does, and what nobody yet understands about it.",
   "art": "A child with one finger on the top of the head, and a cutaway showing hair, skin, skull bone and the pinkish folded brain beneath."
  },
  "outcomes": [
@@ -26,7 +26,7 @@
    "concept": "The brain is soft, and the skull, three coverings and a layer of fluid keep it safe",
    "status": "defined",
    "definition": "The brain is the organ inside the head that receives signals from the whole body and sends signals out. The skull is the case of bone around it.",
-   "description": "A grown person's brain weighs about 1.3 to 1.4 kilograms. It is very soft, because it is mostly water and fat. Something this soft needs protection. First comes the skull, a hard case of bone. Inside the skull are three thin coverings, one inside the other. Between the coverings is a clear liquid called cerebrospinal fluid, about 150 millilitres of it, which is a small tumblerful. The brain floats in this fluid. Floating makes the brain press down with the weight of only about 50 grams, so it does not flatten under its own weight. When the head is bumped, the fluid also works as a cushion.",
+   "description": "A grown person's brain weighs about 1.3 to 1.4 kilograms. It is very soft, because it is mostly water and fat. Something this soft needs protection. First comes the skull, a hard case of bone. Inside the skull are three thin coverings, one inside the other. Between the coverings is a clear liquid called cerebrospinal fluid, about 150 millilitres of it, which is a small tumblerful. The brain floats in this fluid. Floating makes the brain press down with the weight of only a few tens of grams, so it does not flatten under its own weight. When the head is bumped, the fluid also works as a cushion.",
    "examples": [
     "A helmet adds one more layer to the same design: a hard shell outside and a soft lining inside that takes up the blow.",
     "A woodpecker's skull has spongy bone and a tight fit round the brain. Scientists still argue about how woodpeckers avoid harm from hammering.",
@@ -109,7 +109,7 @@
    "concept": "Neurons pass signals across a tiny gap using chemical messengers",
    "status": "defined",
    "definition": "A synapse is the junction where one neuron passes a signal to another cell. A neurotransmitter is a chemical released at a synapse that carries the signal across.",
-   "description": "The end of an axon does not quite touch the next neuron. There is a gap about a thousand times thinner than a hair. A spike cannot jump it. When the spike reaches the end of the axon, tiny packets there burst and release a chemical, called a neurotransmitter. The chemical drifts across the gap in less than a thousandth of a second and fits into matching places on the next neuron. Some neurotransmitters push the next neuron towards firing. Others hold that neuron back. Each neuron adds up thousands of pushes and holds, and fires only if the pushes win. One neuron can have several thousand synapses. A brain has more than 100 trillion in all, which is 1 followed by 14 zeros.",
+   "description": "The end of an axon does not quite touch the next neuron. There is a gap more than a thousand times thinner than a hair. A spike cannot jump it. When the spike reaches the end of the axon, tiny packets there burst and release a chemical, called a neurotransmitter. The chemical drifts across the gap in less than a thousandth of a second and fits into matching places on the next neuron. Some neurotransmitters push the next neuron towards firing. Others hold that neuron back. Each neuron adds up thousands of pushes and holds, and fires only if the pushes win. One neuron can have several thousand synapses. A brain has more than 100 trillion in all, which is 1 followed by 14 zeros.",
    "examples": [
     "In 1921 the Austrian scientist Otto Loewi slowed a frog's heart by stimulating its nerve. He then moved the fluid around that heart to a second heart, which slowed too. Something in the fluid carried the signal. He said the plan for the experiment came to him in a dream.",
     "Glutamate is the brain's main 'go' messenger and GABA its main 'hold' messenger. Dopamine and serotonin are others.",
@@ -197,7 +197,7 @@
    "concept": "The brain stem, the lowest part, runs heartbeat, breathing and other automatic actions",
    "status": "defined",
    "definition": "The brain stem is the stalk at the base of the brain that joins it to the spinal cord. It runs the body's automatic actions.",
-   "description": "The lowest part of the brain is the brain stem. It is about as long as your thumb. It runs the actions you never have to think about. It sets how fast the heart beats and how strongly. It triggers each breath by measuring the waste gas, carbon dioxide, in your blood. It manages swallowing, coughing, sneezing and blood pressure. It also helps to switch the whole brain between sleeping and waking. All of this goes on while you sleep. Every signal between the brain and the body below the neck also passes through this narrow stalk. That is why it is the most carefully protected part, deep at the base of the skull.",
+   "description": "The lowest part of the brain is the brain stem. It is roughly as long as your thumb, or a little longer. It runs the actions you never have to think about. It sets how fast the heart beats and how strongly. It triggers each breath by measuring the waste gas, carbon dioxide, in your blood. It manages swallowing, coughing, sneezing and blood pressure. It also helps to switch the whole brain between sleeping and waking. All of this goes on while you sleep. Every signal between the brain and the body below the neck also passes through this narrow stalk. That is why it is the most carefully protected part, deep at the base of the skull.",
    "examples": [
     "You can hold your breath for a while by choice, using the cerebrum. Then the brain stem overrides you and you breathe.",
     "When you run, the brain stem raises your heartbeat and breathing before you have decided anything.",
@@ -281,11 +281,11 @@
    "concept": "Learning changes the brain: synapses that are used grow stronger",
    "status": "defined",
    "definition": "Plasticity is the brain's ability to change its own connections as a result of what the being does and meets.",
-   "description": "Now comes the fact that the mirror test is about. The brain's wiring is not fixed. When two neurons are active together again and again, the synapse between them grows stronger, and new synapses can sprout. The Canadian scientist Donald Hebb proposed this in 1949. In 1964 Marian Diamond at the University of California showed it under the microscope. Rats who lived in large cages with companions and things to climb had a thicker cortex than rats who lived alone in bare cages. In 2004 Bogdan Draganski's team in Germany taught young adults to juggle three balls. After three months, scans showed growth in areas that track moving objects. Three months after they stopped practising, much of the growth had gone.",
+   "description": "Now comes the fact that the mirror test is about. The brain's wiring is not fixed. When two neurons are active together again and again, the synapse between them grows stronger, and new synapses can sprout. The Canadian scientist Donald Hebb proposed this in 1949. In 1964 Marian Diamond at the University of California showed it under the microscope. Rats who lived in large cages with companions and things to climb had a thicker cortex than rats who lived alone in bare cages. In 2004 Bogdan Draganski's team in Germany taught young adults to juggle three balls. After three months, scans showed growth in areas that track moving objects. Three months after they stopped practising, part of the growth had gone.",
    "examples": [
     "The phrase 'cells that fire together, wire together' was made by the American scientist Carla Shatz in 1992 to sum up Hebb's idea.",
     "In 2000 Eleanor Maguire found that London taxi drivers, who learn thousands of streets, have a larger rear part of the hippocampus, a region used for finding one's way.",
-    "Violin and veena players have a larger area of touch cortex for the fingers of the left hand, which press the strings."
+    "Studies of violin players found a larger area of touch cortex for the fingers of the left hand, which press the strings."
    ],
    "perspectives": [
     {
@@ -308,7 +308,7 @@
    "examples": [
     "A baby can hear the differences between the sounds of every language. By about one year, the baby is keenest on the sounds of the languages spoken around them. Patricia Kuhl showed this in Seattle.",
     "The brain reaches about nine-tenths of its grown size by about six years of age. The later change is mostly in the wiring.",
-    "A child who grows up with Tamil, Urdu and English keeps the pathways for all three."
+    "A child who grows up with Tamil, Urdu and English can keep the pathways for all three."
    ],
    "perspectives": [],
    "one_view": "The rise and fall in synapse numbers has been confirmed by later counts and scans. What is argued is how firmly the early years close off later learning, and the next card takes that up.",
@@ -319,7 +319,7 @@
    "concept": "Are there windows for learning that close? Children in Delhi who gained sight late showed the windows are wider than thought",
    "status": "debated",
    "definition": "A critical period is a stretch of early life in which a certain kind of experience shapes the brain especially strongly.",
-   "description": "In the 1960s David Hubel and Torsten Wiesel studied kittens who had one eye kept shut in their first months. That eye never came to see properly afterwards, though the eye itself was sound. The brain's wiring for it had not formed. From this, doctors concluded that a child born blind who was not treated in the first years could never learn to see. In 2005 the scientist Pawan Sinha began Project Prakash in Delhi. The project gave free eye operations to children and teenagers, aged about 8 to 17 and older, who had been blind from birth with treatable conditions. Most went on to see far better than the old view predicted. They learned to recognise faces and objects over the following months.",
+   "description": "In the 1960s David Hubel and Torsten Wiesel studied kittens who had one eye kept shut in their first months. That eye never came to see properly afterwards, though the eye itself was sound. The brain's wiring for it had not formed. From this, doctors concluded that a child born blind who was not treated in the first years could never learn to see. In 2005 the scientist Pawan Sinha began Project Prakash in Delhi. The project gave free eye operations to children and young people, from small children to young adults, who had been blind from birth with treatable conditions. Most went on to see far better than the old view predicted. They learned to recognise faces and objects over the following months.",
    "examples": [
     "In 1688 the Irish thinker William Molyneux asked: if a person blind from birth, who knows a ball and a cube by touch, suddenly gained sight, could they tell which is which by looking? In 2011 the Project Prakash team tested this. Just after their operations, the children could not. Within days to weeks, they could.",
     "Some things stayed hard for the children, such as seeing very fine detail. So early experience does matter, and does not decide everything.",
@@ -332,7 +332,7 @@
     },
     {
      "who": "Pawan Sinha and the Project Prakash team",
-     "explanation": "The brain keeps much more ability to learn to see than was thought. Declaring a ten-year-old too old to treat was a mistake that cost many children their sight."
+     "explanation": "The brain keeps much more ability to learn to see than was thought. Sinha argues that declaring a ten-year-old too old to treat was a mistake that may have cost many children their sight."
     },
     {
      "who": "Takao Hensch, at Harvard",
@@ -392,7 +392,7 @@
    "concept": "How do signals between neurons go with inner experience? Science does not know",
    "status": "idea",
    "definition": "Consciousness, in the sense used here, is inner experience: what it is like to see red, taste jaggery or feel glad. Science has no agreed definition of it and no agreed explanation.",
-   "description": "Everything in this lesson so far can be measured from outside: cells, spikes, chemicals, blood flow. But when you taste jaggery there is also a sweetness that only you have. How does one go with the other? In 1995 the Australian philosopher David Chalmers named this the hard problem. Scientists can trace which neurons fire when you taste sweetness. No one can yet say why that firing comes with an experience. There are competing theories. In 2023 two leading ones were tested against each other in a planned set of experiments. Neither passed all its own predictions. In 2012 and again in 2024, groups of scientists signed public declarations. They said that the evidence points to conscious experience in mammals and birds, and quite possibly in octopuses, fish and insects.",
+   "description": "Everything in this lesson so far can be measured from outside: cells, spikes, chemicals, blood flow. But when you taste jaggery there is also a sweetness that only you have. How does one go with the other? In 1995 the Australian philosopher David Chalmers named this the hard problem. Scientists can trace which neurons fire when you taste sweetness. No one can yet say why that firing comes with an experience. There are competing theories. In 2023 two leading ones were tested against each other in a planned set of experiments. Neither passed all its own predictions. In 2012 and again in 2024, groups of scientists signed public declarations. They said that the evidence points to conscious experience in mammals and birds, and that it is a realistic possibility in octopuses, fish and insects.",
    "examples": [
     "A person under full anaesthesia has a brain with busy neurons and, as far as anyone can tell, no experience. Why the difference arises is not understood.",
     "Nobody can check from outside that your red looks like someone else's red."
@@ -453,7 +453,7 @@
   },
   {
    "text": "When a skill is no longer practised, the brain changes made by learning it partly fade.",
-   "evidence": "In the 2004 juggling study, the regions that had grown after three months of practice had shrunk back most of the way three months after the learners stopped."
+   "evidence": "In the 2004 juggling study, the regions that had grown after three months of practice had shrunk back part of the way three months after the learners stopped."
   }
  ],
  "challenging": [
@@ -467,7 +467,7 @@
   },
   {
    "claim": "Plants, slime moulds and single cells think.",
-   "who": "Scientists of basal cognition such as Pamela Lyon, Michael Levin and Monica Gagliano",
+   "who": "Researchers such as Pamela Lyon and Michael Levin",
    "for": "These beings sense many signals, weigh them, keep traces of the past and act differently because of it. They use ions and chemical messengers of the same kinds that neurons use.",
    "against": "Critics such as Lincoln Taiz answer that such responses can be explained step by step by chemistry, with no need for the word 'think'. They hold that a nervous system is needed for anything like a mind.",
    "status": "debated",
@@ -589,12 +589,12 @@
   "deep_truth": {
    "truth": "In the Mirror Star Test, your brain could not work out the mirror by thinking about it. It learned only when your hand moved and your eyes reported each slip. After several tries the line was quicker and cleaner, so connections in your brain had changed. Your hand and eyes changed your brain, while your brain steered your hand. Control in your body runs round a loop, and the loop has no single starting point.",
    "habit": "We say 'the brain controls the body', as if the brain were a boss and the body a servant. The label is useful, and it hides that the brain is built, fed and taught by the body it steers.",
-   "evidence": "Your own times and slip counts. Most children take far longer and slip far more on the first try than on the last, and keep much of the gain the next day. Nothing about the star, the mirror or the pencil changed. If your times did not fall, try five more rounds, because some people need more before the drop comes."
+   "evidence": "Your own times and slip counts. Many people take far longer and slip far more on the first try than on the last, and keep much of the gain the next day. Nothing about the star, the mirror or the pencil changed. If your times did not fall, try five more rounds, because some people need more before the drop comes."
   },
   "three": {
    "who_am_i": "You are not a brain riding in a body. The brain steers the hand, the hand teaches the brain, and blood from the heart keeps both alive. What you call 'I' is the whole loop at work. And where the experience of being you comes from, nobody yet knows.",
    "what_is_life": "A neuron is a living cell who senses, adds up and signals. So does a root tip, a slime mould and a bacterium. Brains are life's fast way of doing what all life does. Living beings shape themselves by what they do.",
-   "what_is_this_world": "Eighty-six billion cells, none of whom can read, together read this sentence. The world builds wholes that can do what no part can. A brain is one such whole, and it belongs to a larger one: a body, a family, a living planet."
+   "what_is_this_world": "Eighty-six billion cells, none of whom can read, together read this sentence. The world builds wholes that can do what no part can. A brain is one such whole, and it belongs to a larger one: a body, a community, a living planet."
   },
   "thread": "The lesson began with a board statement, that the brain controls the body, and found a circle where it expected a chain of command. Neurons signal each other, the body reports to the brain, and practice rebuilds the very organ that directs the practice. Look for the boss and you find a loop. Look for the place where signals turn into experience and science finds, so far, a gap. Consciousness is the ground in which the whole loop arises, and a brain is one form through which it knows itself as a particular being. Most neuroscientists hold a different view, given below.",
   "teachings": [
@@ -693,7 +693,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The routine parts are to be written from these cards. Both board points are taught: card 1 (soft, safe in the skull), card 2 (pink from blood vessels and oxygen), card 3 (controls nearly every function) and cards 8, 9 and 10 (three parts by function). The board says one part 'controls the muscles'. Card 9 gives that statement and then the fuller picture, that movement starts in the cerebrum and the cerebellum coordinates it, so that nothing false is taught. Stroke, blindness, dementia and brain operations are described factually and kindly, with no advice. Medicines are left to doctors. The Class 4 lesson on message speed and reflexes is pointed to and not repeated. The main investigation is framed as watching the brain learn, and slips are expected and welcome.",
+  "note": "Deep fields only. The routine parts are to be written from these cards. Both board points are taught: card 1 (soft, safe in the skull), card 2 (pink from blood vessels and oxygen), card 3 (controls nearly every function) and cards 8, 9 and 10 (three parts by function). The board says one part 'controls the muscles'. Card 9 gives that statement and then the fuller picture, that movement starts in the cerebrum and the cerebellum coordinates it, so that nothing false is taught. Stroke, blindness, dementia and brain operations are described factually and kindly, with no advice. Medicines are left to doctors. The Class 4 lesson on message speed and reflexes is pointed to and not repeated. The main investigation is framed as watching the brain learn, and slips are expected and welcome.\n\nFact check 11 Dec 2026: web sources confirmed the Project Prakash location and age range and the consciousness declarations' wording was brought in line with the 2024 declaration ('a realistic possibility'). Softened: effective floating weight, synapse gap, juggling study ('partly faded'), Sinha's claim, violin and veena players, Monica Gagliano's name, the expected times in the Mirror Star Test, the brain weight comparison. The bingo clue cards no longer speak in the first person. The jokes that made a dendrite, a neuron or the brain stem speak were replaced. The board line that one part controls the muscles is kept beside the fuller picture in the cerebellum card, the dough activity, the body hunt and the worksheet. The remaining items in verify still need a person with the sources.",
   "main_investigation": "The Mirror Star Test. Draw a five-pointed star about 12 centimetres wide with a double outline, the two lines about half a centimetre apart. Make ten copies. Stand a small mirror upright behind the paper, leaning on books. Hold a notebook or a piece of card above the drawing hand, so that the child can see the star and hand only in the mirror. The child traces once round the star between the two lines. A grown-up times each round and counts each time the pencil crosses a line. Do six rounds on day 1 and four on day 2. The child first predicts how the times will change, and if the gain will still be there the next day. An optional last round uses the other hand. Usually the first round is slow with many slips, the times fall steeply by round six, and most of the gain is kept overnight. Backup: if the task is too hard to start, widen the gap between the lines to one centimetre. If the times do not fall, add five rounds.",
   "verify": [
    "Mirror Star Test: try with two or three children of about nine. Confirm typical first and last times and that a 12-centimetre star with a half-centimetre track is workable.",
@@ -713,7 +713,7 @@
    "Aristotle's view and the work it is in. Alcmaeon. 'On the Sacred Disease'. Galen's pig demonstration. Charaka Samhita Sutrasthana 30 (heart as seat of consciousness) and 17 (head as seat of the senses). Bhela Samhita on mind in the head. Katha Upanishad 'cave of the heart'.",
    "Hebb 1949. Shatz 1992 phrase. Diamond 1964 and the story of the man who shouted at a meeting. Draganski 2004. Maguire 2000. Cajal's 1913 statement. String players' cortex finding.",
    "Huttenlocher 1979 and 'close to twice as many'. Nine-tenths of size by about six. Kuhl's work on babies and speech sounds.",
-   "Hubel and Wiesel. Project Prakash: start year 2005, ages treated, Delhi. Held and Sinha 2011. Molyneux 1688. Hensch.",
+   "Hubel and Wiesel. Project Prakash: start year (sources say 2004 or 2005), ages treated (about 6 to the mid-20s), Delhi. Held and Sinha 2011. Molyneux 1688. Hensch.",
    "Karthyayani Amma: 2018, age 96, 98 out of 100, Alappuzha district. Skeide 2017: women near Lucknow, thirties, six months. Dehaene 2010. Sadato 1996. Ramachandran: birthplace, 1992 finding.",
    "Altman 1962, Eriksson 1998, Boldrini 2018 (up to age 79), Sorrells 2018.",
    "Octopus neuron count and share in the arms. Bee neuron count and Giurfa 2001. Crow and parrot neuron packing. Nakagaki 2000.",
@@ -904,7 +904,7 @@
   {
    "term": "Carbon dioxide",
    "meaning": "A waste gas that the body makes and breathes out.",
-   "example": "The brain stem measures carbon dioxide in the blood to decide when to breathe.",
+   "example": "The brain stem measures carbon dioxide in the blood to set when to breathe.",
    "art": "Breath leaving a mouth with small bubbles."
   },
   {
@@ -1165,7 +1165,7 @@
        ]
       }
      ],
-     "parent": "Slips are expected and welcome. Round 1 often takes about 2 to 4 minutes with many slips. If the child is upset, say that this is how a brain learns, and take a short break. Do not press the child to hurry."
+     "parent": "Slips are expected and welcome. Round 1 may take a minute or more, with many slips. If the child is upset, say that this is how a brain learns, and take a short break. Do not press the child to hurry."
     },
     {
      "id": "s3",
@@ -1182,7 +1182,7 @@
        ]
       }
      ],
-     "parent": "Usually the times fall steeply by round 6, to about a third or a half of round 1. If the times do not fall, add five more rounds. Do not change anything else.",
+     "parent": "Usually the times fall steeply by round 6. If the times do not fall, add five more rounds. Do not change anything else.",
      "wait": "Rest. Do not practise tonight. Do rounds 7 to 10 tomorrow at about the same time."
     },
     {
@@ -1196,7 +1196,7 @@
       {
        "q": "Is round 7 faster or slower than round 1? Than round 6?",
        "good": [
-        "Usually much faster than round 1 and about the same as round 6, or a little slower. Most of the gain is kept overnight."
+        "Usually much faster than round 1, and about the same as round 6 or a little slower. Much of the gain is usually kept overnight."
        ]
       }
      ],
@@ -1611,7 +1611,7 @@
        ]
       }
      ],
-     "parent": "Scientists found that jugglers' brain growth after three months of practice had mostly faded three months after they stopped. Use is what keeps the change.",
+     "parent": "Scientists found that jugglers' brain growth after three months of practice had partly faded three months after they stopped. Use is what keeps the change.",
      "think": "If your other hand is now faster, what has changed? What if you stopped for three months?"
     }
    ]
@@ -1631,14 +1631,38 @@
     "The case must weigh less than a mobile phone."
    ],
    "materials": [
-    "a cooked egg for each test, cooked by a grown-up and cooled",
-    "a plastic tub with a lid or a small box",
-    "zip bags or plastic bags",
-    "cotton, crumpled paper, a sponge or cloth",
-    "water",
-    "paper tape and rubber bands",
-    "a folded towel for the landing",
-    "a ruler for the drop height"
+    {
+     "item": "a cooked egg for each test, cooked by a grown-up and cooled",
+     "qty": 3
+    },
+    {
+     "item": "a plastic tub with a lid or a small box",
+     "qty": 1
+    },
+    {
+     "item": "zip bags or plastic bags",
+     "qty": 2
+    },
+    {
+     "item": "cotton, crumpled paper, a sponge or cloth",
+     "qty": 1
+    },
+    {
+     "item": "water",
+     "qty": 1
+    },
+    {
+     "item": "paper tape and rubber bands",
+     "qty": 1
+    },
+    {
+     "item": "a folded towel for the landing",
+     "qty": 1
+    },
+    {
+     "item": "a ruler for the drop height",
+     "qty": 1
+    }
    ],
    "setup": [
     {
@@ -1670,7 +1694,7 @@
        ]
       }
      ],
-     "parent": "Use a cooked egg only. Cook extra eggs, because some will crack. Eat or compost the eggs afterwards if they are clean. Do the drops over a towel and not on a hard floor."
+     "parent": "Use a cooked egg only. Cook extra eggs, because some will crack. Put the eggs in the compost or the bin afterwards, and do not eat eggs that have been dropped. Do the drops over a towel and not on a hard floor."
     },
     {
      "id": "ch1s2",
@@ -1759,67 +1783,67 @@
      "title": "16 clue cards. Read the front aloud. The back is the answer.",
      "items": [
       {
-       "f": "I am the largest part. With me you speak, hear, smell, think and remember.",
+       "f": "The largest part of the brain. With it you speak, hear, smell, think and remember.",
        "b": "cerebrum"
       },
       {
-       "f": "I sit at the back, below the cerebrum. I time and smooth the work of your muscles.",
+       "f": "The part at the back, below the cerebrum. It times and smooths the work of your muscles.",
        "b": "cerebellum"
       },
       {
-       "f": "I am the stalk at the bottom of the brain. I run the heartbeat and each breath.",
+       "f": "The stalk at the bottom of the brain. It runs the heartbeat and each breath.",
        "b": "brain stem"
       },
       {
-       "f": "I am a cell who sends signals. A human brain has about 86 billion of me.",
+       "f": "The nerve cell who sends signals. A human brain has about 86 billion of them.",
        "b": "neuron"
       },
       {
-       "f": "I am the long, thin fibre that carries a neuron's signal on.",
+       "f": "The long, thin fibre that carries a neuron's signal on.",
        "b": "axon"
       },
       {
-       "f": "I am a short branch of a neuron. I receive signals.",
+       "f": "A short branch of a neuron. It receives signals.",
        "b": "dendrite"
       },
       {
-       "f": "I am the junction where one neuron passes a signal to the next.",
+       "f": "The junction where one neuron passes a signal to the next.",
        "b": "synapse"
       },
       {
-       "f": "I am a chemical that carries the signal across the gap.",
+       "f": "The chemical that carries the signal across the gap.",
        "b": "neurotransmitter"
       },
       {
-       "f": "I am a fatty coat that makes a signal travel many times faster.",
+       "f": "The fatty coat that makes a signal travel many times faster.",
        "b": "myelin"
       },
       {
-       "f": "I am one of the cells in the brain who is not a neuron. I feed, wrap and clean.",
+       "f": "The cells in the brain who are not neurons. They feed, wrap and clean.",
        "b": "glia"
       },
       {
-       "f": "I am the thin, folded outer layer of the cerebrum.",
+       "f": "The thin, folded outer layer of the cerebrum.",
        "b": "cortex"
       },
       {
-       "f": "I carry signals between the brain stem and the body. A hand can pull away on my signal.",
+       "f": "It carries signals between the brain stem and the body. A hand can pull away on its signal.",
        "b": "spinal cord"
       },
       {
-       "f": "I am the hard case of bone around the brain.",
+       "f": "The hard case of bone around the brain.",
        "b": "skull"
       },
       {
-       "f": "I am the clear liquid in which the brain floats.",
+       "f": "The clear liquid in which the brain floats.",
        "b": "cerebrospinal fluid"
       },
       {
-       "f": "I am a thin tube. I bring the oxygen that makes a living brain pink.",
+       "f": "The thin tubes that bring the oxygen that makes a living brain pink.",
        "b": "blood vessel"
       },
       {
-       "f": "I am a curved part deep in the brain. I am needed for making new memories.",
+       "f": "A curved part deep in the brain. It is needed for making new memories.",
        "b": "hippocampus"
       }
      ]
@@ -2521,7 +2545,7 @@
   },
   {
    "t": "mcq",
-   "p": "A neuron wants to say 'more'. What does it do?",
+   "p": "A neuron has to signal 'more'. What does it do?",
    "opts": [
     "It sends a bigger spike",
     "It sends a longer spike",
@@ -2723,12 +2747,12 @@
  ],
  "jokes": [
   {
-   "j": "Why did the neuron get a prize at the relay race?",
-   "a": "It passed the baton across the gap without ever dropping the chemical."
+   "j": "How does a neuron shout?",
+   "a": "It cannot. It says 'more' by sending the same small spike again and again."
   },
   {
-   "j": "What did the dendrite say to the axon?",
-   "a": "'I take the news in and you take it on. Let us split the work.'"
+   "j": "Which part of a neuron is like a post office?",
+   "a": "The axon, which carries the message on. The dendrites are the letterbox."
   },
   {
    "j": "Why is the cerebellum the best at the tea tray?",
@@ -2739,12 +2763,12 @@
    "a": "Because it takes a good flow of blood to keep colour in anyone's cheeks."
   },
   {
-   "j": "What did the brain stem say about sleep?",
-   "a": "'I am on night duty, so I keep the breathing going while the rest take a break.'"
+   "j": "Why is the brain stem called the night shift?",
+   "a": "It keeps the breathing and heartbeat going while the rest of the brain rests, and it works every day."
   },
   {
-   "j": "Why did the mirror star feel like drawing in a funhouse?",
-   "a": "Because every move your hand tried went the wrong way, and the star laughed."
+   "j": "Why does mirror drawing feel like a funfair?",
+   "a": "Every move your hand plans goes the wrong way, until the brain learns the new rule."
   },
   {
    "j": "How is a skull like a good friend?",

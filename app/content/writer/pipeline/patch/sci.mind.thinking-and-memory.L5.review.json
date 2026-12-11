@@ -1,0 +1,188 @@
+{
+ "unit": "sci.mind.thinking-and-memory.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.2.explanation",
+   "value": "A young chimpanzee named Ayumu saw several of the numbers 1 to 9 flashed on a screen for a fraction of a second and then touched where each had been, in order. He did better than university students. So a large working memory for a glimpse is not a human speciality."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.2",
+   "value": "Henry Molaison took part in studies for more than fifty years. Much of what is known about memory comes from his willingness to be studied."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.2",
+   "value": {
+    "who": "Researchers who review these studies, such as Chris Brewin and Bernice Andrews",
+    "explanation": "In a 2017 review they found that suggested events were accepted by about 47 in 100 people, but only about 15 in 100 formed what looked like a full memory. Other researchers counted again and found about 30 in 100, so the exact share is still argued. None of these studies shows that people's reports of real events cannot be trusted."
+   }
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "Endel Tulving, who named episodic memory, held for years that only people can travel back in mind to a past event. In 1998 Nicola Clayton and Anthony Dickinson tested western scrub jays. The birds hid wax worms, which they prefer but which spoil within days, and peanuts, which keep. Given a choice after four hours, the jays went to where they had hidden worms. After five days, they went to the peanuts. They remembered what they had hidden, where and how long ago. A Clark's nutcracker, a bird of North American mountains, buries tens of thousands of seeds in thousands of spots each autumn and finds most of them months later, under snow. Elephant families are led by the oldest female, and families with older leaders respond better to danger."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.1.who",
+   "value": "Researchers such as Nicola Clayton"
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "Scrub jays, rats, apes and cuttlefish pass the tests that were set. Demanding language rules out every non-human animal before the test begins."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.0",
+   "value": "For most of history this training was handed down mainly to boys and men of the Brahmin caste. Girls, women and people of other castes were shut out by rules of society, though some women and people of other communities learn it today. The rule had no basis in anyone's ability to remember."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.0.explanation",
+   "value": "Some scholars compare the weaving patterns to the checking codes used in computers today. Staal held that the tradition treated the text as pure sound to be preserved, apart from meaning."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "If ordinary memory keeps the gist and loses the words, how did people keep long texts exact before writing was common? In India, reciters of the Vedas solved this with method. The Rig Veda has more than ten thousand verses. A student first learns the running text. Then the student learns the same text as separate words. Then in pairs: first and second word, second and third. Then in more complicated weaves, forwards and backwards, called jata and ghana. A slip in one pattern shows up against the others, as a wrong sum shows up when checked another way. The words were carried by their sound and order, and not by their gist. UNESCO placed the tradition of Vedic chanting on its list of the Intangible Cultural Heritage of Humanity in 2008."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.1",
+   "value": "In 2006 James McGaugh's team described a woman who can recall almost every day of her life since her teens. A 2013 study found that people with this ability still form false memories like everyone else."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.parent",
+   "value": "Practise once alone first. Ten words take about 20 seconds. Read in the same voice, without stress on any word. Backup: the lists for 'sleep' are bed, rest, tired, dream, pillow, night, blanket, yawn, snore, nap. The lists for 'needle' are thread, pin, eye, sewing, sharp, point, thimble, prick, stitch, cloth. These two are adapted from lists used in published studies, and you may swap them for lists 1 and 2. Then change the sheet to match."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.ask.0.good.0",
+   "value": "Any guess with a reason. Many children guess none. Studies of similar lists find that people often tick many of them."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.ask.0.good.0",
+   "value": "Perhaps two or three, though these new lists are untested. A good answer states the number and the sureness."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.setup.0.caption",
+   "value": "1. Read the string 849302715684 aloud, one digit about every second."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.do",
+   "value": "Read 849302715684 to the grown-up, one digit about every second, with no breaks. Ask the grown-up to say it back at once. Write if it was right."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11.p",
+   "value": "A 12-digit number is written in groups of three. How many chunks is that?"
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.3.think",
+   "value": "If a story you love has been told a hundred times in a household or a village, how much of it do you think is exactly as it was at first? How could you find out?"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "Write List A: teapot, drum, basket, orange, pillow, river, button, lamp. Write List B: spoon, mirror, tiger, bucket, pencil, sandal, lantern, coconut. Toss a coin to decide which list gets which method. Method 1, reading again: the grown-up reads that list's card four times in all, and says nothing back. Method 2, calling it up: the grown-up reads that list's card once, then closes it and says as many words as they can. They do this three times in all, and after each time you tell them any words they missed. Do one list after the other, with a short break between."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.answer",
+   "value": "Readers 100. Recallers about 152, so about 52 more."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.explain",
+   "value": "Readers: 250 × 40 ÷ 100 = 100. Recallers: 250 × 61 ÷ 100 = 152.5, which is about 152 or 153. The difference is about 52."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "The ticks on your sheet. In studies with similar lists, many grown-ups tick at least one of the left-out words, and some rate that tick 'very sure'. Your lists are new, so your result may differ. If your grown-up ticked none, that is a result too, and it does happen. Try a second person, or a longer wait before the ticking."
+  },
+  {
+   "op": "set",
+   "path": "spotted.1.text",
+   "value": "At a gathering of relatives or neighbours, listen to a story told many times. Notice if two people tell it differently, and which details differ."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials",
+   "value": [
+    {
+     "item": "a bag and six household things such as keys, a bottle, a book, a hat, an umbrella and a notebook",
+     "qty": 1
+    },
+    {
+     "item": "paper, pencils and tape for cues",
+     "qty": 1
+    },
+    {
+     "item": "a string and some beads or knots",
+     "qty": 1
+    },
+    {
+     "item": "a grown-up to be tested",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "jokes.0",
+   "value": {
+    "j": "Why do people say a name is on the tip of the tongue?",
+    "a": "Because the name is kept, and the bringing back is the part that is stuck."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.1",
+   "value": {
+    "j": "How many chunks are in the number 98400 12345?",
+    "a": "Two, which leaves plenty of room in working memory for ordering lunch."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.2",
+   "value": {
+    "j": "What is the surest way to remember a shopping list?",
+    "a": "Write it down. Then remember where you put the list."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.3",
+   "value": {
+    "j": "Why does a hand go to the wrong wall in a new house?",
+    "a": "A habit works without asking, and it still has the old house's address."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.4",
+   "value": {
+    "j": "When is the best time to study for a test?",
+    "a": "A little each day, because a memory called up on three days lasts longer than one read three times tonight."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.6",
+   "value": {
+    "j": "What does a notebook do for a busy head?",
+    "a": "It keeps the part of the memory that the head has let go of, and asks only for a pencil."
+   }
+  }
+ ]
+}

@@ -63,14 +63,14 @@
 ### A thing that hangs or sits perfectly still can have many forces on it, and you can count them · *defined*
 **Definition:** Being still does not mean that no force acts. It means that all the forces on the thing, taken together, cancel.
 
-In many kitchens of South India a pot of curd hangs from a roof beam in a rope sling called an uri. The pot hangs still. How many forces act on it? The Earth pulls the pot down. That is one. The sling has three ropes, and each rope pulls the pot upward and a little inward. That makes four forces on a thing that does nothing at all. To count the forces on any still thing, count gravity once. Then count every rope, hand and surface that touches the thing. A surface can give two forces: its push, and its grip, which is called friction.
+In traditional South Indian kitchens a pot of curd hangs from a roof beam in a rope sling called an uri. The pot hangs still. How many forces act on it? The Earth pulls the pot down. That is one. The sling has three ropes, and each rope pulls the pot upward and a little inward. That makes four forces on a thing that does nothing at all. To count the forces on any still thing, count gravity once. Then count every rope, hand and surface that touches the thing. A surface can give two forces: its push, and its grip, which is called friction.
 - e.g. A framed picture hanging from one nail by a cord that runs to its two top corners: gravity and two pulls of the cord. Three forces.
 - e.g. A ladder leaning on a wall: gravity, the push and the grip of the floor, and the push of the wall. Four forces.
 - e.g. A person lying in a hammock: gravity, and the pull of the cloth all along the back. We usually draw the cloth's many pulls as two arrows, one towards each end.
 ### The resultant force is the one force that would do the same as all the forces together · *defined*
 **Definition:** The resultant force on a thing is the single force that has the same effect as all the forces on it acting together. It is also called the net force.
 
-Three children push a stalled scooter from behind. They push with 100 newtons, 80 newtons and 60 newtons. A newton is the unit of force, about the weight of a small lemon in your hand. The scooter moves exactly as if one strong person pushed it with 240 newtons. That one stand-in force is called the resultant force. 'Resultant' means 'what results'. Now suppose the brake is rubbing and drags backward with 40 newtons. The resultant is 240 forward less 40 backward, which is 200 newtons forward. The scooter cannot tell four forces from one force of 200 newtons. For its motion, only the resultant counts.
+Three children push a stalled scooter from behind. They push with 100 newtons, 80 newtons and 60 newtons. A newton is the unit of force, about the weight of a small lemon in your hand. The scooter moves exactly as if one strong person pushed it with 240 newtons. That one stand-in force is called the resultant force. 'Resultant' means 'what results'. Now suppose the brake is rubbing and drags backward with 40 newtons. The resultant is 240 forward less 40 backward, which is 200 newtons forward. The scooter moves just as it would if one force of 200 newtons pushed it. For its motion, only the resultant counts.
 - e.g. Two people carry a bucket between them, each lifting with 50 newtons straight up. The resultant of their two lifts is 100 newtons up.
 - e.g. A boat is rowed forward with 300 newtons while the water drags back with 300 newtons. The resultant is zero.
 - e.g. A bullock pulls a cart forward with 500 newtons and the road and axles drag back with 450. The resultant is 50 newtons forward.
@@ -128,7 +128,7 @@ Hang a chain of five links from a hook. The whole chain is still, so each link i
 ### The shape of a still thing can decide its inner forces: the hanging chain and the arch · *defined*
 **Definition:** A chain hanging freely takes a curve in which every part is in tension only. The same curve turned upside down gives an arch in which every part is in compression only.
 
-Hold a necklace by its two ends and let it hang. It takes a smooth curve by itself. A chain cannot push and cannot resist bending, so it settles into the one shape in which every link is only pulled. Now picture that curve frozen and turned upside down. Every pull becomes a push. The result is an arch in which every stone is only squeezed. Stone and brick are very strong when squeezed and weak when pulled, so this shape lets them span wide gaps. Robert Hooke stated this rule in 1675. The architect Antoni Gaudí planned a church near Barcelona by hanging strings loaded with small bags, and then reading the model upside down.
+Hold a necklace by its two ends and let it hang. It takes a smooth curve by itself. A chain cannot push and cannot resist bending, so it settles into the one shape in which every link is only pulled. Now picture that curve frozen and turned upside down. Every pull becomes a push. The result is an arch in which every stone is only squeezed. Stone and brick are very strong when squeezed and weak when pulled, so this shape lets them span wide gaps. Robert Hooke stated this rule in 1675, at first hidden in a puzzle of letters. The architect Antoni Gaudí planned a church near Barcelona by hanging strings loaded with small bags, and then reading the model upside down.
 - e.g. The dome of the Gol Gumbaz in Vijayapura, Karnataka, finished in 1656, is about 38 metres across inside and has no pillars under it.
 - e.g. The cables of the Bandra-Worli Sea Link in Mumbai work in tension, and the towers they hang from work in compression.
 - e.g. A clothesline sags into a curve. It cannot be pulled perfectly straight, however tight you tie it, because a straight line could not hold up its own weight.
@@ -144,7 +144,7 @@ Can a structure stand if its stiff parts never touch? In 1948 the art student Ke
 ### The wobbly table: sometimes the balance rules cannot say how a load is shared · *defined*
 **Definition:** With three supports, the balance rules fix the force in each support. With four or more, the sharing also depends on tiny differences in length and stiffness.
 
-A three-legged stool never wobbles, even on a rough floor. A four-legged table often does. Here is why. For a tabletop, the balance rules give three facts. The leg forces must add up to the weight. They must not tip the table left or right. They must not tip it forward or back. Three facts can fix three unknown forces, so three legs are fully decided. Four legs have four unknowns, and the three facts cannot fix them. What decides the fourth? Tiny things do: one leg a hair shorter, a floor tile a hair lower, wood that squashes a little. Engineers must then work out how much each part bends. Claude-Louis Navier gave a method for this in France in 1826.
+A three-legged stool never wobbles, even on a rough floor. A four-legged table often does. Here is why. For a tabletop, the balance rules give three facts. The leg forces must add up to the weight. They must not tip the table left or right. They must not tip it forward or back. Three facts can fix three unknown forces, so three legs are fully decided. Four legs have four unknowns, and the three facts cannot fix them. What decides the fourth? Tiny things do: one leg a hair shorter, a floor tile a hair lower, wood that squashes a little. Engineers must then work out how much each part bends. In 1826 Claude-Louis Navier in France published one of the first methods for this.
 - e.g. A camera tripod and a milking stool have three legs, so they sit firmly on uneven ground.
 - e.g. A wobbling four-legged table rests on three legs at a time and rocks between two sets of three.
 - e.g. A long bridge resting on many piers must be designed with care, because if one pier sinks a little, the others take more load.
@@ -165,9 +165,9 @@ People often say that balanced forces 'cancel out', as if they were not there. P
 ### Living beings hold still by balancing forces, in each cell and in the whole body · *defined*
 **Definition:** A plant cell is kept firm by water pressure pushing out against a cell wall that pulls in. A standing animal stays upright by many small muscle pulls that are corrected many times a second.
 
-A crisp leaf of spinach holds itself out flat. Each cell of the leaf is full of water, which pushes outward on the cell wall. This push is called turgor pressure, and it can be several times the pressure in a car tyre. The stretched wall pulls inward just as hard. The balance makes the cell firm, like a pumped football. When the plant loses water, the push drops, and the leaf wilts. Your own stillness is a balance too. Stand with your eyes shut. You sway about a centimetre, all the time. Sensors in your ankles, your soles and your inner ears detect each small tilt, and your muscles pull you back. You do not stay still like a brick. Your body keeps restoring its stillness, many times a second.
+A crisp leaf of spinach holds itself out flat. Each cell of the leaf is full of water, which pushes outward on the cell wall. This push is called turgor pressure, and it can be several times the pressure in a car tyre. The stretched wall pulls inward just as hard. The balance makes the cell firm, like a pumped football. When the plant loses water, the push drops, and the leaf wilts. Your own stillness is a balance too. Stand with your eyes shut. You sway a little, by a centimetre or two, all the time. Sensors in your ankles, your soles and your inner ears detect each small tilt, and your muscles pull you back. You do not stay still like a brick. Your body keeps restoring its stillness, many times a second.
 - e.g. A touch-me-not folds their leaflets by quickly moving water out of the cells at the base of each leaflet, which drops the pressure on one side.
-- e.g. A flamingo stands on one leg for hours, with the joints arranged so that very little muscle pull is needed.
+- e.g. A flamingo stands on one leg for long periods, with the joints arranged so that very little muscle pull is needed.
 - e.g. A hovering kingfisher over a Kerala backwater holds their head still in the air by beating wings whose lift balances the bird's weight.
 - **Plant scientists who study turgor pressure:** They measure the pressure in single cells with fine glass needles. They describe a plant as a being who controls stiffness by moving water, cell by cell.
 - **Engineers who build walking robots:** They have found that standing still on two legs is one of the hardest tasks to build. It needs constant sensing and correcting. They call this active balance, and they call the stillness of a brick passive balance.
@@ -235,7 +235,7 @@ You have been counting the forces on still things and finding that they add up t
 *Evidence:* With the bag in the middle, the two bands should be the same length. With the bag near one end, that band should be clearly longer and the other shorter, while the ruler is just as still. The sheet of paper on the table is the same finding with bigger numbers: about 6,200 newtons down, about 6,200 up, and no sign of either.
 
 - *who am i:* When you stand still, you are swaying and correcting. Your muscles pull against each other, and the air pushes on your skin while your body pushes back. Your calm is made of many forces that meet. Knowing this, you can ask what else in you looks like 'nothing' and is really a balance.
-- *what is life:* A crisp leaf is water pushing out and a wall pulling in. A standing heron is muscles answering each small tilt. Living beings do not find balance once and keep it. They keep making it, and when they stop, they wilt or fall.
+- *what is life:* A crisp leaf is water pushing out and a wall pulling in. A standing heron is muscles correcting each small tilt. Living beings do not find balance once and keep it. They keep making it, and when they stop, they wilt or fall.
 - *what is this world:* Mountains float on deep roots, the air is held up by the air below, and a spacecraft can sit where two pulls and its own motion balance. Much of what looks fixed in the world is a balance. Some physicists guess that the whole universe adds up to zero, and nobody has yet been able to test this.
 
 A zero that comes from adding does not mean absence. The ruler, the paper and the bridge each showed a zero with a great deal inside it. So when something looks like nothing, it is fair to ask what is balanced there. Before anything, there is infinite potential that adds up to zero, a perfect balance, and this is consciousness, the ground from which the many things come. The science of this lesson cannot prove that. It does show that 'adds up to zero' and 'full of forces' can both be true of one sheet of paper. Many scientists stop at that point, and their view is given below.
@@ -286,7 +286,7 @@ They walked out over the water. In the middle Mr Sundar stopped. Nothing moved. 
 
 'It is doing a great deal. It is doing exactly enough.' He frowned at the screen. 'But I cannot finish the sum. There are too many roots. If there were three, the balance rules would tell me the pull in each one. With three hundred, they cannot. The answer depends on how much each root stretches, and I do not know that.'
 
-Kong Rimai had come out behind them without a sound. 'The tree knows,' she said. 'My grandmother's mother threaded these roots across through hollow areca trunks when they were thinner than string. Where a root is pulled hard, year after year, the tree grows that root thicker. Where a root does little, it stays thin. Nobody decided which root should carry what. They shared it out among themselves, and they are still sharing.'
+Kong Rimai had come out behind them without a sound. 'The tree knows,' she said. 'My grandmother's mother threaded these roots across through hollow areca trunks when they were thinner than string. Where a root is pulled hard, year after year, the tree grows that root thicker. Where a root does little, it stays thin. Nobody decided which root should carry what. The load shares itself out as each root stretches and grows, and it is still sharing itself out.'
 
 'A steel bridge is strongest on the day it opens,' said Mr Sundar slowly. 'After that it only rusts.'
 
@@ -303,7 +303,7 @@ Daphi looked. The roots ran into the trunks. The trunks ran down into the banks,
 **For the parent:** The bridge that seemed to be doing nothing was pulling and pushing in every root at every moment. Its stillness was the sum of all that work, shared out afresh each time someone took a step.
 
 - Ask: Mr Sundar said the bridge was 'not doing anything', and then that it was 'doing a great deal'. What made him change his mind?
-- Ask: The engineer wanted a drawing with numbers. Kong Rimai said the tree knows. What does each kind of knowing give you that the other does not?
+- Ask: The engineer wanted a drawing with numbers. Kong Rimai said the tree senses the load. What does each kind of knowing give you that the other does not?
 - Ask: Daphi could not find where the bridge ends. Where would you put the mark, and why there?
 
 ## Games
@@ -450,24 +450,30 @@ Daphi looked. The roots ran into the trunks. The trunks ran down into the banks,
   *Child mode:* Draw the upside-down tumbler. Draw the two arrows.
   - Note: The push of the air can be bigger than the weight. The card holds because water cannot bend it, and because no air gets into the tumbler to push down on the water from above.
   - Think: Why does the card fall if there is a lot of air under the water?
-### a3 · Squeezed and still: dough between your palms (10 min)
-- **record:** Write the height of the dough ball before and after squeezing. Draw the two pushes on the dough as arrows.
-- **a3s1 (2 min)**  
-  *Parent does:* Roll the dough into a ball. Stand it on the table and measure its height with a ruler. Write it down.  
-  *Parent says:* How tall is the ball?  
-  *Child mode:* Make a ball and measure its height.
-  - Note: If the dough is dry or cracks, work in a few drops of water.
-- **a3s2 (4 min)**  
-  *Parent does:* Press the dough between two flat palms, with equal pushes, and hold it there for a count of five. The dough should stay where it is, and flatten. Open your hands and measure the height.  
-  *Parent says:* Your hands push with equal forces. Does the dough move to the left or right? Does anything change?  
-  *Child mode:* Squeeze the dough between your palms. Measure its height.
-  - Ask: The two pushes are equal and opposite. Did they do nothing? (good: No. The dough did not move, but it went flat.; They balanced for the motion of the whole ball, but they still squeezed it.)
-  - Note: The resultant on the dough is zero, so the dough as a whole does not move. Inside it, every part is squeezed.
+### a3 · Three legs or four? Make a table that rocks (15 min)
+- **record:** Write what happened with four legs and with three legs, flat and with the paper. Draw the board from above with a dot for each cap and mark which caps carried the load when it rocked.
+- **a3s1 (4 min)**  
+  *Parent does:* Stick a cap with a blob of clay or a loop of tape under each corner of the board, open side down. Stand the board on a flat table. Press each corner gently in turn. Write whether the board rocks. Ask for a guess first: if one leg is a little too short, will the board rock with four legs? With three?  
+  *Parent says:* A table has four legs, a stool has three. Which one do you think can rock on a bumpy floor?  
+  *Child mode:* Fix four caps under the corners. Press each corner. Does the board rock?
+  - Ask: What do you think will happen if one cap sits a tiny bit lower? (good: The board will rock, because the low cap does not touch.; Any honest guess with a reason.)
+- **a3s2 (5 min)**  
+  *Parent does:* Slip a folded sheet of paper under one cap, so that this leg is a hair too long. Press the two corners that are on a diagonal. Press the other two corners. Write what you feel. Take the paper away and try it under each of the other caps.  
+  *Parent says:* One leg is now a hair longer. Press opposite corners. What does the board do?  
+  *Child mode:* Put the paper under one cap. Press opposite corners. Does the board rock?
+  - Ask: Why does the board rock between two positions? (good: It rests on three caps at a time, and it switches from one set of three to the other.; The diagonal caps cannot both touch the table together.)
+  - Note: The board rests on the paper cap and on the two caps next to it, then tips over to the other three when you press the far corner. This is the rocking of a wobbly table. Two sets of three, and nothing in the balance rules says which set the board should use.
 - **a3s3 (4 min)**  
-  *Parent does:* Draw the dough with two arrows, one from each palm, and write: 'resultant zero, but squeezed'. Think of a nut in a nutcracker or a rope in a tug of war that holds still and yet can snap.  
-  *Parent says:* A zero resultant means the thing will not speed up. Does it mean nothing is happening inside?  
-  *Child mode:* Draw the two pushes. Write what happened to the dough.
-  - Think: A rope in a tug of war is still. Where could it break?
+  *Parent does:* Pull off one cap that is not under the paper, so that three caps remain. Slip the paper under each cap in turn and press each corner. Write whether the board rocks in any case.  
+  *Parent says:* Now there are three supports. Does the paper make it rock?  
+  *Child mode:* Take one cap off. Put the paper under each cap in turn. Press the corners.
+  - Ask: Why does a board on three caps never rock? (good: Three points always make a flat plane, so all three caps touch.; Three supports are enough to hold the board, so a small difference only tilts it a little.)
+  - Note: With three supports, a small shim only tilts the board a little, and all three caps keep touching. The balance rules then fix the push of each cap.
+- **a3s4 (2 min)**  
+  *Parent does:* Draw the board from above with a dot for each cap. For the rocking board, join the three caps that carried the load and say that the fourth was in the air.  
+  *Parent says:* Which caps carried the board when it rocked? Which one did not touch?  
+  *Child mode:* Draw the caps from above. Mark the cap that did not touch.
+  - Think: A real table has legs of nearly equal length. What decides how much each of its four legs carries?
 
 ## Projects
 ### p1 · A hanging mobile: every thread carries what hangs below it (80 min, 3 days)
@@ -493,33 +499,34 @@ Daphi looked. The roots ran into the trunks. The trunks ran down into the banks,
   - Note: Using the example, the lower stick's thread holds 53 grams. The top thread holds 66 grams, or about 0.66 newtons. To weigh the mobile, lay it carefully on a plate on the scale, with the scale set to zero when the plate is empty.
 
 ## Challenges
-### ch1 · A paper bridge that holds the most coins (30 min)
-- **problem:** Make a bridge from one sheet of A4 paper that spans a gap of 20 centimetres and holds as many coins as possible. There is more than one good answer.
-- **your turn:** Make your own bridge from one sheet of paper. Test it three times. What did you change that held more coins? Is there a limit to what paper can hold?
-- **constraints:** Use one sheet of A4 paper and up to 20 centimetres of masking tape.; The bridge must rest on two stacks of books 20 centimetres apart, and may not be stuck to them.; Load a small cup at the middle with coins, one at a time, until the bridge fails.; Test each design three times and write the number of coins.
-- **general:** Fold the sheet into pleats, like a fan, so that it is stiffer.; Roll the sheet into a tube and tape the edge, so that it carries the load without bending.; Fold up the two edges to make a shallow channel, which is stiffer than a flat sheet.
-- **creative:** Curve the sheet into an arch and tie a thread between its feet.; Fold a row of small triangles into a zigzag, like the girders of a truss bridge.; Tape two tubes side by side and lay a flat sheet on top, so that the load is shared.
+### ch1 · The long reach: stack card strips to stick out past a table edge (30 min)
+- **problem:** Stack identical card strips on a table edge so that the top strip sticks out as far as possible beyond the edge without anything falling. Can you reach more than one whole strip length, 15 centimetres? There is more than one good answer.
+- **your turn:** Make your own stack. Test it three times. What did you change that made it reach farther? Is there a limit to how far it can reach?
+- **constraints:** Use up to 10 identical strips of thin card, each 15 centimetres long and 3 centimetres wide. No glue and no tape.; The bottom strip must rest on the table. The strips lie flat, one on top of the next.; The stack must stay still for 10 seconds.; Measure the reach from the table edge to the far end of the top strip. Test each design three times and write the reach.
+- **general:** Slide one strip out until it just tips, to learn how far one strip can reach.; Build from the top, sliding the whole stack above out until it is just balanced on each new strip.; Add strips under the stack one at a time, and measure the reach after each strip.
+- **creative:** Put a few strips on the back end of the bottom strip as a counterweight.; Make the strips lie in two columns side by side so that the stack is wider.; Compare strips of thin card with strips of thick card of the same size. Does the weight of a strip change the reach?
 - **ch1s1 (6 min)**  
-  *Parent does:* Lay a flat sheet across the gap and put the cup at the middle. Add coins one at a time. Count the coins when it sags so far that the cup touches the table or the paper drops. Do this three times.  
-  *Parent says:* How many coins does a flat sheet hold? Why does it sag?  
-  *Child mode:* Test the flat sheet three times. Write the number of coins.
-  - Ask: The paper is made of the same stuff in all designs. What can change? (good: The shape.; How the paper is folded or curved.)
-  - Note: A flat sheet often holds only a few coins. The paper is bent, so the top is squeezed and the bottom is pulled, and it is thin.
+  *Parent does:* Slide one strip over the table edge a little at a time, until it just starts to tip. Measure how far it sticks out. Do this three times and write the reach.  
+  *Parent says:* How far can one strip stick out before it tips? Where is its centre of gravity then?  
+  *Child mode:* Slide one strip out until it starts to tip. Measure the reach three times.
+  - Ask: At the tipping point, where is the middle of the strip? (good: Just over the edge of the table.; At the edge, because the strip is balanced there.)
+  - Note: A strip should reach about half its length, 7 or 8 centimetres, before it tips. The strip is balanced when its centre of gravity is over the table edge.
 - **ch1s2 (10 min)**  
-  *Parent does:* Try the usual solutions one at a time. Fold the sheet into pleats like a fan. Roll it into a tube and tape the edge. Fold the edges up into a shallow upside-down U. Test each design three times and write the number of coins.  
-  *Parent says:* Which shape holds the most? What are the folds doing?  
-  *Child mode:* Try three usual designs. Test each three times.
-  - Ask: Why does a folded sheet hold more than a flat one? (good: The folds make it stiffer, so it bends less.; A fold keeps the sheet from bending, so its parts only push or pull.)
+  *Parent does:* Try the usual solution. Build from the top. Put the top strip on the second strip so that it sticks out by half its length. Slide both out together over a third strip until the pair is just balanced. Keep adding strips under the stack, each time sliding the whole stack above out until it is just balanced on the strip below. Measure the reach for stacks of 2, 3, 4 and 6 strips.  
+  *Parent says:* Each strip must carry all the strips above it. Where must the centre of gravity of the stack above sit?  
+  *Child mode:* Build from the top. Slide the stack out over each new strip until it is just balanced. Measure the reach.
+  - Ask: Why do the strips near the bottom stick out less than the strips near the top? (good: Each lower strip carries a heavier stack above it, so the balance point moves closer to its edge.; The more strips above, the less room the stack has to move out.)
+  - Note: On paper the best possible reach is about 7.5 centimetres times (1 + 1/2 + 1/3 + and so on up to 1 divided by the number of strips). That gives about 11 centimetres for 2 strips, 14 for 3, 16 for 4, 18 for 6 and 22 for 10. Real stacks reach somewhat less, because a small slip makes the stack fall, so the figures are a limit and not a target.
 - **ch1s3 (10 min)**  
-  *Parent does:* Try a surprising design. Curve the sheet into an arch, with its feet resting on the books and a thread tied between the feet so that they cannot spread. Or glue small triangles of folded paper under the sheet. Test each design three times.  
-  *Parent says:* Does an arch work better than a pleated sheet? What does the thread do?  
-  *Child mode:* Build an arch. Tie a thread between its feet. Test it three times.
-  - Note: In an arch, the paper is mainly squeezed. The thread is in tension, and stops the feet being pushed apart. It is like the chain and arch idea, turned upside down.
+  *Parent does:* Try a surprising design. Put several strips on the back end of the bottom strip, lying on the table, as a counterweight. Then build the reaching stack with the rest. Compare the reach with the best usual design. Test each design three times and write the reach.  
+  *Parent says:* Can strips that stick out nowhere help the others to reach farther? What are they doing?  
+  *Child mode:* Put a few strips on the back end as a counterweight. Build the reaching stack. Measure the reach.
+  - Note: A counterweight on the table end moves the centre of gravity of the whole stack back over the table, so the front can reach farther. A stack with a counterweight can pass the limit of the usual design.
 - **ch1s4 (4 min)**  
-  *Parent does:* Draw the force diagram of your best bridge. Add arrows for the weight of the coins, the pushes of the two stacks, and the pull of the Earth on the paper. Say which parts are pulled and which are squeezed.  
-  *Parent says:* In your best bridge, which parts are pulled and which are squeezed?  
-  *Child mode:* Draw your best bridge with its arrows. Name each part: pulled or squeezed.
-  - Think: Is the bridge that holds the most coins always the best bridge? What else might matter?
+  *Parent does:* Draw the top strip alone in your best stack. Draw the pull of the Earth at its centre of gravity and the normal force of the strip below at the edge of that strip. Say where the normal force sits.  
+  *Parent says:* Where does the push of the strip below act on the top strip? Why there?  
+  *Child mode:* Draw the top strip. Add the pull of the Earth at its middle and the push from below at the edge.
+  - Think: Is the stack that reaches farthest always the best stack? What else might matter?
 
 ## Worksheets
 ### Counting and adding the forces on still things (core) (core, 15 questions)
@@ -701,7 +708,7 @@ Daphi looked. The roots ran into the trunks. The trunks ran down into the banks,
 - Look at a ceiling fan switched off. How many forces can you find on it, and who gives each one?
 - A friend says that a still thing has no forces on it. What would you say?
 - Why do you think a spider's web, which is so thin, can hold still in the wind?
-- If you stand on one foot with your eyes shut, do you stay perfectly still? What is your body doing?
+- Stand on both feet near a wall with your eyes shut. Do you stay perfectly still? What is your body doing?
 
 ## Jokes
 - A student says, 'A still thing has no forces on it.' What does the teacher say? *'That is a bit of a stretch.'*
@@ -725,12 +732,12 @@ Name the Force, Draw the Arrow (sci.forces.L5): Topic-level song
 
 ## Things to buy
 - [A packet of rubber bands of one kind](https://www.amazon.in/s?k=rubber+bands+pack) (material): The main investigation needs two bands that match. About ₹10 to ₹30 for a packet. Used in e1. Use two hair ties of the same kind, or two strips cut from one old balloon.
-- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): To hang from the bands and to measure them. About ₹10 to ₹30. Used in e1, e2, a3, p1, ch1. Mark a paper strip in centimetres from another ruler.
+- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): To hang from the bands and to measure them. About ₹10 to ₹30. Used in e1, e2, p1, ch1. Mark a paper strip in centimetres from another ruler.
 - [A digital kitchen scale that shows grams](https://www.amazon.in/s?k=digital+kitchen+scale) (tool): To weigh the pouch and the pieces of the mobile. About ₹300 to ₹600. Used in e1, p1. Borrow one from a neighbour or a shop. Use about nine ten-rupee coins for the pouch.
-- [Masking tape, one roll](https://www.amazon.in/s?k=masking+tape) (tool): To hold the loops, the shape and the bridge. About ₹30 to ₹60. Used in e1, e2, p1, ch1. Use any sticky tape.
+- [Masking tape, one roll](https://www.amazon.in/s?k=masking+tape) (tool): To hold the loops, the shape and the bridge. About ₹30 to ₹60. Used in e1, e2, p1, a3. Use any sticky tape.
 - [Sewing thread](https://www.amazon.in/s?k=sewing+thread) (material): For the loops, the plumb line and the mobile. About ₹10 to ₹20. Used in e1, e2, p1. Use a long thread pulled from an old cloth.
 - [Ice-cream sticks, one packet](https://www.amazon.in/s?k=ice+cream+sticks) (material): For the mobile. About ₹30 to ₹50 for a packet. Used in p1. Use thin straws, a clean pencil or a thin bamboo skewer with its point cut off by a grown-up.
-- [One-rupee coins](https://www.amazon.in/s?k=coin+bank) (material): To load the paper bridge. Most homes have them. About ₹30 for 30 coins. Used in ch1, e1. Use paper clips, small stones or dried beans, in a cup.
+- [One-rupee coins](https://www.amazon.in/s?k=coin+bank) (material): To load the paper bridge. Most homes have them. About ₹30 for 30 coins. Used in e1. Use paper clips, small stones or dried beans, in a cup.
 - [Printing the game cards and the three worksheets](https://www.amazon.in/s?k=printer+paper+a4) (printing): The game needs 12 cards and a score sheet, and each worksheet is a page or two. About ₹10 to ₹40 at a print shop. Used in g1, ws-core, ws-stretch, ws-challenge. Copy the cards by hand onto cut paper and write answers in a notebook.
 
 ## Warm-up

@@ -68,7 +68,7 @@ A steel clip on the table jumps to a magnet held above it. Nothing joined them b
 Collect the magnets in a home and they are plainly not equal. One holds a single sheet of paper on the fridge. Another holds a heavy calendar. So magnets have different strengths. But what are we comparing? One magnet may grip a clip so hard at its surface that you must tug to free it. Yet the clip must be almost touching before it jumps. Another may grip less firmly and move a clip from three fingers away. The first is strong at holding. The second is strong at reaching. Before testing, a scientist says which meaning she is using. Otherwise two people can test the same two magnets and honestly disagree.
 - e.g. A flat, bendy fridge magnet holds firmly to a steel door and cannot move a clip from even one centimetre away.
 - e.g. A bar magnet from a school kit may move a clip from 3 centimetres away.
-- e.g. A button-sized silver magnet from a broken earphone can hold far more weight than a bar magnet many times its size.
+- e.g. A button-sized silver magnet from a broken earphone can hold far more weight than a bar magnet many times its size. Such strong little magnets are not used in this lesson.
 ### A fair test of strength changes only the magnet and keeps everything else the same · *defined*
 **Definition:** A fair test changes one thing, measures one thing and keeps every other thing the same. To compare magnets, only the magnet changes.
 
@@ -160,9 +160,9 @@ A small compass moved step by step around a magnet shows the field's direction a
 
 A push needs a hand. A pull needs a rope. Yet a lodestone draws iron with neither. People in many places tried to explain this. Their answers were different, and each fitted what could be seen at the time. Some said the stone has something like life. Some said an unseen cause is at work. Some gave the pull a name taken from love. Later, some said the stone spreads an invisible power round itself. None of them could measure the pull, so none could be tested against the others. Isaac Newton, who gave the rule for gravity acting across space, wrote to a friend in 1693 that action across empty space with nothing in between seemed to him absurd.
 - e.g. The Sanskrit name for the lodestone is ayaskanta, which means 'beloved of iron'. An old Chinese name is ci shi, 'the loving stone'.
-- e.g. An old Indian book of surgery, the Sushruta Samhita, lists the lodestone among the ways of drawing a loose iron point out of a wound.
+- e.g. Some translations of the Sushruta Samhita, an old Indian book of surgery, are said to mention using a magnet to draw a loose iron point out of a wound.
 - e.g. A Chinese book of about 239 BCE, the Lüshi Chunqiu, says that the lodestone calls iron to itself.
-- **Kanada, in the Vaisheshika Sutra 5.1.15, from India, in the centuries before the Common Era:** The movement of a needle towards the lodestone is caused by adrishta, which means 'the unseen'. Kanada used this word for causes that are real and cannot be observed directly. He did not pretend to know more than that.
+- **Kanada, in the Vaisheshika Sutra 5.1.15 (a paraphrase), from India, in the centuries before the Common Era:** The movement of a needle towards the lodestone is caused by adrishta, which means 'the unseen'. Kanada used this word for causes that are real and cannot be observed directly. He did not pretend to know more than that.
 - **Thales of Miletus, about 600 BCE, as reported by Aristotle in On the Soul, book 1, chapter 2:** The lodestone has a soul, because it moves iron. For Thales, to move something was the sign of being alive.
 - **William Gilbert, doctor to Queen Elizabeth of England, in his book On the Magnet, 1600:** The lodestone is surrounded by an 'orb of virtue', a region of invisible power that reaches a certain distance and acts on iron inside it. This was close to the later idea of a field.
 ### Today's answer is the field, and physicists still argue about how real a field is · *debated*
@@ -181,7 +181,7 @@ The magnet does not act on the clip directly. The magnet makes a field, and the 
 In the pages method the clip hung from the magnet with nothing between them. Then it hung through one page, then five, then ten. At which point did the magnet stop touching the clip? There was no sudden change. The pull only weakened step by step. Now look closer at 'touching' itself. Every atom has a cloud of electrons on its outside. When a finger presses a table, the electrons of the skin come very close to the electrons of the wood. Electrons repel each other, and a rule of quantum physics also keeps them from crowding into the same place. That repelling, across a gap far smaller than an atom, is the push you feel. So a contact force is a force at a very small distance. The division into contact and non-contact forces is a matter of the size of the gap.
 - e.g. A book resting on a table is held up by the electric repulsion between the bottom layer of the book's atoms and the top layer of the table's.
 - e.g. Two magnets with like poles facing can be pressed together until they feel like one springy solid. That is the same kind of holding apart, at a size you can see.
-- e.g. A dosa does not stick to a well-seasoned tawa because the oil layer keeps the atoms of batter and iron too far apart to grip each other.
+- e.g. A thin layer of oil between the dosa batter and the iron tawa helps stop the batter gripping the iron.
 - **School textbooks in India and many other countries:** Forces are sorted into contact forces, such as pushing and friction, and non-contact forces, such as magnetism and gravity. The sorting is useful, because at everyday sizes the two groups do behave differently.
 - **Physicists:** Pushing, friction and the hardness of solids are all the electromagnetic force between atoms at very short range. Magnetism between two bar magnets is the same force at long range. There is one force here, and the difference is distance.
 ### Strong magnets are kept away from phones, bank cards, pacemakers and small children, and here is why · *defined*
@@ -232,9 +232,9 @@ You have compared magnets fairly and seen a field with iron filings. Now we ask 
 
 The lesson began with a simple wish to know which magnet is strongest. It led to the finding that strength depends on distance, and then to the finding that touching is a matter of distance too. The edges we see on things are the places where their forces become strong enough for us to notice. Consciousness is the ground of all things, and a world without sharp edges between things is what that would look like from inside physics. This last step is an interpretation. Many careful thinkers hold that separate things are fully real, and their view is given below.
 
-- **Chandogya Upanishad 3.14.1:** The teacher Shandilya says that all this, everything there is, is Brahman, the one reality. A person should be at peace knowing that everything arises from it, lives in it and returns to it. (The verse is about the whole of reality, and not about magnets. The lesson offers one small, checkable fact that leans the same way: a magnet has no place where its influence stops, so it cannot be cleanly cut off from what surrounds it.)
-- **The image of Indra's net, taught by Huayan Buddhist teachers in China from about the 7th century CE, who drew on the Avatamsaka Sutra:** A vast net has a jewel at every knot. Each jewel reflects every other jewel, and the reflections of the reflections, without end. To look closely at one jewel is to see the whole net. (Each magnet's field extends through the space where every other magnet sits, and each is turned a little by all the others. In the Fair Strength Test the other magnets had to be moved a metre away for exactly this reason.)
-- **Michael Faraday, 'A speculation touching Electric Conduction and the Nature of Matter', Philosophical Magazine, 1844:** Faraday suggested that an atom is not a tiny hard ball with forces attached. The atom is its forces. Since those forces reach outwards without limit, each atom extends, in his words, throughout the whole of the solar system, while keeping its own centre. (This is a scientist's guess, written after years of watching filings and needles. It says in the language of physics what the pages method hints at: there is a centre to a thing, and there is no edge.)
+- **Chandogya Upanishad 3.14.1 (a paraphrase, not a quotation):** The teacher Shandilya says that all this, everything there is, is Brahman, the one reality. A person should be at peace knowing that everything arises from it, lives in it and returns to it. (The verse is about the whole of reality, and not about magnets. The lesson offers one small, checkable fact that leans the same way: a magnet has no place where its influence stops, so it cannot be cleanly cut off from what surrounds it.)
+- **The image of Indra's net, taught by Huayan Buddhist teachers in China from about the 7th century CE, who drew on the Avatamsaka Sutra (a retelling, not a quotation):** A vast net has a jewel at every knot. Each jewel reflects every other jewel, and the reflections of the reflections, without end. To look closely at one jewel is to see the whole net. (Each magnet's field extends through the space where every other magnet sits, and each is turned a little by all the others. In the Fair Strength Test the other magnets had to be moved a metre away for exactly this reason.)
+- **Michael Faraday, 'A speculation touching Electric Conduction and the Nature of Matter', Philosophical Magazine, 1844 (paraphrased):** Faraday suggested that an atom is not a tiny hard ball with forces attached. The atom is its forces. Since those forces reach outwards without limit, each atom extends, in his words, throughout the whole of the solar system, while keeping its own centre. (This is a scientist's guess, written after years of watching filings and needles. It says in the language of physics what the pages method hints at: there is a centre to a thing, and there is no edge.)
 - Science (settled): The forces of touch, friction and hardness are the same electromagnetic force as magnetism and electric attraction, acting at very short range.
 - Science (debated): Whether fields are real things or a way of calculating how charges and magnets act on each other is still argued.
 - Other view, The Vaisheshika thinkers of India, such as Prashastapada in about the 6th century CE, and common-sense realists everywhere: The world is made of many separate substances, and each is truly distinct from the rest. Contact is a real quality that two things have when they meet and lack when they part. That a force fades smoothly does not make two things one. A magnet and a clip are two things, however their fields overlap.
@@ -254,31 +254,31 @@ The lesson began with a simple wish to know which magnet is strongest. It led to
 - *deep:* If a magnet's field fades with distance and never quite reaches zero, where does the magnet end? (hint: Compare the edge of the metal with the edge of what the magnet can do.)
 
 ## Story: The Strongest Magnet in the Yard
-*A made-up story set in a scrap yard in Coimbatore, Tamil Nadu. The people and the yard are imagined. What is real: a small neodymium magnet grips harder at its surface than a much larger ferrite ring, the ring moves iron from farther away, the Sanskrit name ayaskanta and the old Chinese name ci shi both describe the lodestone as loving or beloved, and people with pacemakers are advised to keep magnets away from the chest.*
+*A made-up story set in a scrap yard in Coimbatore, Tamil Nadu. The people and the yard are imagined. What is real: a small horseshoe magnet can grip harder at its ends than a much larger ferrite ring, the ring moves iron from farther away, the Sanskrit name ayaskanta and the old Chinese name ci shi both describe the lodestone as loving or beloved, and people with pacemakers are advised to keep magnets away from the chest.*
 
 Rahmath akka's scrap yard in Coimbatore took in everything: fans, pump motors, bicycle frames, a whole broken lift. On Saturdays three children from the lane came to help sort, and she paid them in tea and in first pick of the box of old clocks.
 
 This Saturday each of them had brought a magnet, and each was sure of winning.
 
-Joseph, who was nine, had a dark ring as wide as his palm, from the back of a dead loudspeaker. Meenu, who was eleven, had the red and blue bar from her school kit. Ilakkiya, who was ten, had a silver disc no bigger than a shirt button. She had found it inside a broken earphone.
+Joseph, who was nine, had a dark ring as wide as his palm, from the back of a dead loudspeaker. Meenu, who was eleven, had the red and blue bar from her school kit. Ilakkiya, who was ten, had a small old horseshoe magnet from the yard's tool box, red paint worn off at the ends.
 
 'Mine is the biggest,' said Joseph. 'So it is the strongest.'
 
-'Test it,' said Rahmath akka, without looking up from her weighing scale. 'And keep that silver one away from my phone. And from Kamalam.'
+'Test it,' said Rahmath akka, without looking up from her weighing scale. 'And keep that horseshoe away from my phone. And from Kamalam.'
 
 Kamalam had sorted copper from brass in that yard for forty years. She tapped her chest. 'There is a small machine in here that keeps my heart in step. The doctor says magnets stay an arm away from it.' The children moved to the far bench.
 
-Joseph went first. He put an iron nail on the bench and slid his ring towards it. The nail leapt across a gap as wide as four fingers. Meenu's bar made the nail jump from two fingers. Ilakkiya's button had to come within one finger before the nail moved.
+Joseph went first. He put an iron nail on the bench and slid his ring towards it. The nail leapt across a gap as wide as four fingers. Meenu's bar made the nail jump from two fingers. Ilakkiya's horseshoe had to come within one finger before the nail moved.
 
 'I win,' said Joseph.
 
-'You win at that,' said Ilakkiya. She held up a heavy spanner and touched her button to it. The spanner hung. She shook her hand, and it still hung. 'Now you.'
+'You win at that,' said Ilakkiya. She held up a heavy spanner and touched her horseshoe to it. The spanner hung. She shook her hand, and it still hung. 'Now you.'
 
 Joseph pressed his ring to the spanner and lifted. The spanner slid off and rang on the floor. Meenu's bar could not lift it at all.
 
 'So I win,' said Ilakkiya.
 
-Meenu said nothing. She was hanging paper clips from her bar, one below another, and counting. Five. The ring held six. The button held eight, in a wobbling string.
+Meenu said nothing. She was hanging paper clips from her bar, one below another, and counting. Five. The ring held six. The horseshoe held eight, in a wobbling string.
 
 They went to Rahmath akka with three results and one argument.
 
@@ -294,13 +294,13 @@ Kamalam laughed from her arm's length away. 'When I was small, the old people ca
 
 Meenu started to answer and found she was not sure.
 
-Ilakkiya was looking at her button and the spanner. She tore a strip from an old newspaper and put it between them. The spanner hung. Two layers. It hung. At six layers it slipped a little. At nine it fell.
+Ilakkiya was looking at her horseshoe and the spanner. She tore a strip from an old newspaper and put it between them. The spanner hung. Two layers. It hung. At six layers it slipped a little. At nine it fell.
 
 'It let go slowly,' she said. 'A bit less at each layer. There was no layer where it went from touching to not touching.' She frowned. 'So was it ever touching? Or was it always holding across a gap, and the gap was just too small for me to see?'
 
 Rahmath akka put down her pencil. 'That is a better question than who is strongest.'
 
-'My button is all strength and no reach,' said Ilakkiya slowly. 'Joseph's ring is weaker close up, and it reaches across the bench. If I had to pick iron out of a heap from above, I would want his. If I had to hold a door shut, I would want mine.'
+'My horseshoe is all strength and no reach,' said Ilakkiya slowly. 'Joseph's ring is weaker close up, and it reaches across the bench. If I had to pick iron out of a heap from above, I would want his. If I had to hold a door shut, I would want mine.'
 
 'Then you have answered it,' said Rahmath akka. 'Strongest for what?'
 
@@ -316,7 +316,7 @@ Nobody in the yard could tell him.
 
 ## Games
 ### g1 · Magnet Market: choose the right magnet for the job (25 min)
-- **rules:** The 8 magnet cards stay face up in the middle. Everyone can see them.; Each round, turn up one job card. Do not read its back yet. Every player secretly writes the number of the magnet card they pick, and folds the slip.; Turn the slips over together. Each player gives one reason for their pick in one sentence, using one of the words grip, reach, size or heat.; The other players vote for the pick they think fits best. They may vote for more than one. A player scores 1 point for each vote. A player whose reason uses one of the four words correctly scores 1 point more. With two players, the other player decides.; Then read the back of the job card. A pick on the list of good picks scores 1 point more. More than one pick can be good.; After the job, turn up one careful card. Each player says what to do. The first player who gives the answer on the back scores 1 point. Read the back out loud.; Play 6 rounds, and use 6 of the 12 jobs. The player with the most points wins. If there is a tie, play one more job.; No real magnets are needed for the game. If you have real magnets nearby, keep them in a box and away from phones and cards.
+- **rules:** The 8 magnet cards stay face up in the middle. Everyone can see them.; Each round, turn up one job card. Do not read its back yet. Every player secretly writes the number of the magnet card they pick, and folds the slip.; Turn the slips over together. Each player gives one reason for their pick in one sentence, using one of the words grip, reach, size or heat.; The other players vote for the pick they think fits best. They may vote for more than one. A player scores 1 point for each vote. A player whose reason uses one of the four words correctly scores 1 point more. With two players, the other player decides.; Then read the back of the job card. A pick on the list of good picks scores 1 point more. More than one pick can be good.; After the job, turn up one careful card. Each player says what to do. The first player who gives the answer on the back scores 1 point. Read the back out loud.; Play 6 rounds, and use 6 of the 12 jobs. The player with the most points wins. If there is a tie, play one more job, with one careful card used again.; No real magnets are needed for the game. If you have real magnets nearby, keep them in a box and away from phones and cards.
 - **Printable cards: 8 magnet cards:** 1. Bendy fridge magnet. Grip: strong on flat steel. Reach: under 1 centimetre. Size: thin and flat. Heat: goes soft in a hot place.; 2. School bar magnet. Grip: medium. Reach: about 3 centimetres. Size: long, with the poles far apart. Heat: fine at room temperature.; 3. Ferrite ring from a loudspeaker. Grip: medium. Reach: medium. Size: a heavy ring. Heat: fine. It breaks like a tile if dropped.; 4. Horseshoe magnet with its keeper. Grip: strong, with both poles on one piece of iron. Reach: short. Size: medium.; 5. Compass needle. Grip: almost none. Reach: tiny, but it turns freely to show the direction. Size: very small.; 6. Cupboard catch magnet. Grip: medium, enough to hold a door shut. Reach: about 1 centimetre. Size: small and flat.; 7. Big lifting magnet on a crane. Grip: huge. Reach: far. Size: as wide as a table. Heat: made for a busy yard.; 8. Train-floating magnets with sensors. Grip: none. They hold a gap of about 1 centimetre. Size: long strips along the train and track.
 - **Printable cards: 12 job cards:** Job 1. Hold a child's drawing on a steel door. (back: Good picks: 1 or 6. A firm grip at the surface is all that is needed.); Job 2. Pull tiny iron bits out of atta flowing through a flour mill. (back: Good picks: 2 or 7. The bits must be reached as they flow past, so a long reach matters.); Job 3. Lift old steel from a scrap yard. (back: Good pick: 7. It needs a huge grip and a long reach.); Job 4. Keep a cupboard door shut with no latch. (back: Good picks: 6 or 1. The door touches the magnet, so a medium grip at the surface is enough.); Job 5. Show a class which way north is. (back: Good pick: 5. A magnet that turns freely shows the direction of the field.); Job 6. Draw a dropped steel pin out of a narrow gap. (back: Good picks: 2 or 3. The magnet must reach into a gap, so reach matters more than grip.); Job 7. Show a class the pattern of a magnet's field with iron filings. (back: Good picks: 2 or 3. Long poles far apart give a wide, clear pattern.); Job 8. Float a passenger train above its track. (back: Good pick: 8. No other magnet here holds a steady gap with sensors.); Job 9. Hold a steel tool on a board in a hot workshop. (back: Good picks: 3 or 4. The fridge magnet goes soft in heat, so choose one that keeps its strength.); Job 10. Pull dark mineral grains out of beach sand. (back: Good picks: 2, 3 or 7. Reach matters, and different strengths pull out different grains.); Job 11. Pick up a handful of steel keys from a repair-shop floor. (back: Good picks: 4 or 7. A strong grip with a short reach is enough.); Job 12. Keep a steel spoon on a strip fixed to a kitchen wall. (back: Good picks: 1, 4 or 6. A medium grip at the surface is enough, and the strip must be flat.)
 - **Printable cards: 6 careful cards:** Careful 1. A visitor with a pacemaker arrives. Where do the magnets go? (back: Into the box with the lid on, and well away from the visitor, until the visitor leaves. Ask the visitor first.); Careful 2. A child of three is in the room and small magnets are on the table. (back: Put them in the box on a high shelf, because a swallowed magnet is an emergency.); Careful 3. A phone lies on the table next to your tests. (back: Move the phone at least an arm's length away, because a strong magnet can upset it.); Careful 4. A bank card is in the bag next to the magnets. (back: Move the card away, because a magnet can wipe the dark stripe.); Careful 5. A ferrite magnet has broken in two and the pieces are sharp-edged. (back: Collect all the pieces, keep them away from small children and throw away any that are chipped.); Careful 6. A magnet is missing, and a small child was near it. (back: Look for it at once, and if the child may have swallowed it, go to a hospital at once.)
@@ -483,7 +483,7 @@ Nobody in the yard could tell him.
 
 ## Projects
 ### p1 · A magnet survey: which magnet is best for which job? (80 min, 4 days)
-- **safety:** Keep magnets an arm's length from phones, cards with a dark stripe, hard disks and hearing aids, and from anyone with a pacemaker. Use no neodymium magnets, and keep magnets and clips away from children under 5. Do not take magnets out of a loudspeaker or toy yourself. Ask a grown-up.
+- **safety:** Keep magnets an arm's length from phones, cards with a dark stripe, hard disks and hearing aids, and from anyone with a pacemaker. Use no neodymium magnets, and keep magnets and clips away from children under 5. Do not take magnets out of a loudspeaker or toy yourself. Ask a grown-up. If a magnet is small, silver and snaps to steel very hard, it may be neodymium: leave it out.
 - **record:** A table with the magnet, its job, its chain count and its reach. A paragraph that says why the job needs that kind of strength.
 - **schedule:** day 1: Hunt for magnets at home. List each one, where it is and what job it does. (25 min); day 2: Test each magnet with the clip chain and the reach, three times each. (25 min); day 3: Sort the magnets by grip and by reach, and decide why each has the strength it has. (15 min); day 4: Make a one-page guide: the best magnet for each job, and what to keep away from it. (15 min)
 - **p1s1 (25 min)**  
@@ -608,7 +608,7 @@ Nobody in the yard could tell him.
    **Answer:** A strong magnet can upset the phone's magnetic sensor and other small parts. A phone's compass reads the Earth's weak field, so a strong magnet would swamp it.. *Why:* A strong answer names the sensor and the danger of a strong magnet near it.
 ### Old ideas, far fields and strong claims (challenge) (challenge, 15 questions)
 1. (mcq) Which is the idea most physicists use today to explain how a magnet pulls a clip?  
-   Options: Air carries the pull between them / The magnet makes a field that acts on the clip / The magnet is alive and loves iron  
+   Options: Air carries the pull between them / The magnet makes a field that acts on the clip / The magnet pulls the clip by its own heat  
    **Answer:** The magnet makes a field that acts on the clip. *Why:* The magnet changes the space around it, and the field at the clip's spot acts on the clip. Air is not needed.
 2. (truefalse) Isaac Newton thought that action across empty space was easy to explain.  
    **Answer:** False. *Why:* False. Newton wrote that it seemed to him absurd that one thing could act on another across empty space with nothing between them.
@@ -702,7 +702,7 @@ Nobody in the yard could tell him.
 - On a fridge door, count the magnets and notice how many sheets of paper one of them holds. Notice that a bendy fridge magnet grips the door firmly but cannot pull a clip across even a finger's width.
 - Open a kitchen cupboard and look at its door catch. Notice the small flat magnet on one side and a steel plate on the other. The door only has to touch the magnet to be held.
 - Try a fridge magnet on the steel vessels in your kitchen. Notice that some steel tumblers hold the magnet and some do not. Not all steel is magnetic.
-- Ask a repair shop for an old loudspeaker or a radio they are throwing away. Notice the heavy dark ring inside. That ring is a ferrite magnet, so keep it away from cards and phones.
+- With a grown-up, ask a repair shop for an old loudspeaker or a radio they are throwing away. Notice the heavy dark ring inside. That ring is a ferrite magnet, so keep it away from cards and phones.
 - Look at the dark stripe on a bank card. A strong magnet can scramble this kind of stripe, so banks ask you to keep cards away from magnets.
 - Ask the owner of your local flour mill whether there is a magnet in the grain or atta chute. Notice if there are pins, nails or bits of iron on it at the end of the day.
 
@@ -724,15 +724,15 @@ Nobody in the yard could tell him.
 - Nobody knows whether the matter in a magnet and the field around it are two things or one. What do you think?
 
 ## Jokes
-- Why did the clip hang on to the magnet through ten sheets of paper? *Because it had a strong attachment.*
+- What did the teacher write about the clip that hung through ten sheets of paper? *'Pulled through, thanks to a strong magnet.'*
 - Why should a fair test be done three times? *One try might be a fluke, and a fluke is also a fish. We do not want to get hooked on one result.*
 - Why do iron filings make good choir members? *They always line up behind the poles.*
 - Why did the physics teacher keep her phone in another room from the magnets? *She wanted to keep the relationship at arm's length.*
 - A student tested only one magnet and called it the strongest. What did the teacher say? *'That is a very short list of competitors.'*
 - What is the difference between a bar magnet and a fridge magnet? *One is a long-distance runner and the other is a sprinter.*
 - Why do filings never sprinkle straight on a magnet? *It is the last thing you will ever pick off.*
-- How do you describe a magnet that cannot decide which job to do? *Attractive, but poles apart on the answer.*
-- Why was the compass good at geography lessons? *It always knew its way around the field.*
+- How do you describe a magnet design that suits one job well and another badly? *Attractive for one job, and poles apart from the other.*
+- Why was the compass lesson so popular? *Everyone wanted to know which way the field was going.*
 
 ## Connected maths
 - Suppose that, far from a small magnet, the field falls to one eighth each time the distance doubles. At 5 centimetres the field is 96 units. What is it at 10 centimetres and at 20 centimetres? **12 units at 10 centimetres, and 1.5 units at 20 centimetres.**. 10 centimetres is one doubling, so 96 ÷ 8 = 12. 20 centimetres is a second doubling, so 12 ÷ 8 = 1.5. (queues `math.fractions.ratio-and-proportion.L4`)

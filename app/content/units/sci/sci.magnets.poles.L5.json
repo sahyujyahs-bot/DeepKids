@@ -45,7 +45,7 @@
    "examples": [
     "A flat, bendy fridge magnet holds firmly to a steel door and cannot move a clip from even one centimetre away.",
     "A bar magnet from a school kit may move a clip from 3 centimetres away.",
-    "A button-sized silver magnet from a broken earphone can hold far more weight than a bar magnet many times its size."
+    "A button-sized silver magnet from a broken earphone can hold far more weight than a bar magnet many times its size. Such strong little magnets are not used in this lesson."
    ],
    "perspectives": [],
    "one_view": "That magnets differ in strength, and that holding force and reach are different measures, are plain measured facts.",
@@ -247,12 +247,12 @@
    "description": "A push needs a hand. A pull needs a rope. Yet a lodestone draws iron with neither. People in many places tried to explain this. Their answers were different, and each fitted what could be seen at the time. Some said the stone has something like life. Some said an unseen cause is at work. Some gave the pull a name taken from love. Later, some said the stone spreads an invisible power round itself. None of them could measure the pull, so none could be tested against the others. Isaac Newton, who gave the rule for gravity acting across space, wrote to a friend in 1693 that action across empty space with nothing in between seemed to him absurd.",
    "examples": [
     "The Sanskrit name for the lodestone is ayaskanta, which means 'beloved of iron'. An old Chinese name is ci shi, 'the loving stone'.",
-    "An old Indian book of surgery, the Sushruta Samhita, lists the lodestone among the ways of drawing a loose iron point out of a wound.",
+    "Some translations of the Sushruta Samhita, an old Indian book of surgery, are said to mention using a magnet to draw a loose iron point out of a wound.",
     "A Chinese book of about 239 BCE, the Lüshi Chunqiu, says that the lodestone calls iron to itself."
    ],
    "perspectives": [
     {
-     "who": "Kanada, in the Vaisheshika Sutra 5.1.15, from India, in the centuries before the Common Era",
+     "who": "Kanada, in the Vaisheshika Sutra 5.1.15 (a paraphrase), from India, in the centuries before the Common Era",
      "explanation": "The movement of a needle towards the lodestone is caused by adrishta, which means 'the unseen'. Kanada used this word for causes that are real and cannot be observed directly. He did not pretend to know more than that."
     },
     {
@@ -302,7 +302,7 @@
    "examples": [
     "A book resting on a table is held up by the electric repulsion between the bottom layer of the book's atoms and the top layer of the table's.",
     "Two magnets with like poles facing can be pressed together until they feel like one springy solid. That is the same kind of holding apart, at a size you can see.",
-    "A dosa does not stick to a well-seasoned tawa because the oil layer keeps the atoms of batter and iron too far apart to grip each other."
+    "A thin layer of oil between the dosa batter and the iron tawa helps stop the batter gripping the iron."
    ],
    "perspectives": [
     {
@@ -433,20 +433,20 @@
   "title": "The Strongest Magnet in the Yard",
   "mins": 9,
   "read_aloud": true,
-  "note": "A made-up story set in a scrap yard in Coimbatore, Tamil Nadu. The people and the yard are imagined. What is real: a small neodymium magnet grips harder at its surface than a much larger ferrite ring, the ring moves iron from farther away, the Sanskrit name ayaskanta and the old Chinese name ci shi both describe the lodestone as loving or beloved, and people with pacemakers are advised to keep magnets away from the chest.",
+  "note": "A made-up story set in a scrap yard in Coimbatore, Tamil Nadu. The people and the yard are imagined. What is real: a small horseshoe magnet can grip harder at its ends than a much larger ferrite ring, the ring moves iron from farther away, the Sanskrit name ayaskanta and the old Chinese name ci shi both describe the lodestone as loving or beloved, and people with pacemakers are advised to keep magnets away from the chest.",
   "text": [
    "Rahmath akka's scrap yard in Coimbatore took in everything: fans, pump motors, bicycle frames, a whole broken lift. On Saturdays three children from the lane came to help sort, and she paid them in tea and in first pick of the box of old clocks.",
    "This Saturday each of them had brought a magnet, and each was sure of winning.",
-   "Joseph, who was nine, had a dark ring as wide as his palm, from the back of a dead loudspeaker. Meenu, who was eleven, had the red and blue bar from her school kit. Ilakkiya, who was ten, had a silver disc no bigger than a shirt button. She had found it inside a broken earphone.",
+   "Joseph, who was nine, had a dark ring as wide as his palm, from the back of a dead loudspeaker. Meenu, who was eleven, had the red and blue bar from her school kit. Ilakkiya, who was ten, had a small old horseshoe magnet from the yard's tool box, red paint worn off at the ends.",
    "'Mine is the biggest,' said Joseph. 'So it is the strongest.'",
-   "'Test it,' said Rahmath akka, without looking up from her weighing scale. 'And keep that silver one away from my phone. And from Kamalam.'",
+   "'Test it,' said Rahmath akka, without looking up from her weighing scale. 'And keep that horseshoe away from my phone. And from Kamalam.'",
    "Kamalam had sorted copper from brass in that yard for forty years. She tapped her chest. 'There is a small machine in here that keeps my heart in step. The doctor says magnets stay an arm away from it.' The children moved to the far bench.",
-   "Joseph went first. He put an iron nail on the bench and slid his ring towards it. The nail leapt across a gap as wide as four fingers. Meenu's bar made the nail jump from two fingers. Ilakkiya's button had to come within one finger before the nail moved.",
+   "Joseph went first. He put an iron nail on the bench and slid his ring towards it. The nail leapt across a gap as wide as four fingers. Meenu's bar made the nail jump from two fingers. Ilakkiya's horseshoe had to come within one finger before the nail moved.",
    "'I win,' said Joseph.",
-   "'You win at that,' said Ilakkiya. She held up a heavy spanner and touched her button to it. The spanner hung. She shook her hand, and it still hung. 'Now you.'",
+   "'You win at that,' said Ilakkiya. She held up a heavy spanner and touched her horseshoe to it. The spanner hung. She shook her hand, and it still hung. 'Now you.'",
    "Joseph pressed his ring to the spanner and lifted. The spanner slid off and rang on the floor. Meenu's bar could not lift it at all.",
    "'So I win,' said Ilakkiya.",
-   "Meenu said nothing. She was hanging paper clips from her bar, one below another, and counting. Five. The ring held six. The button held eight, in a wobbling string.",
+   "Meenu said nothing. She was hanging paper clips from her bar, one below another, and counting. Five. The ring held six. The horseshoe held eight, in a wobbling string.",
    "They went to Rahmath akka with three results and one argument.",
    "'You asked three questions,' she said. 'How far can it call? How hard can it hold? How many can it pass its power through? You got three true answers. Nobody lied and nobody cheated. Which question did you mean when you said strongest?'",
    "Nobody had meant any of them. They had just meant strongest.",
@@ -454,10 +454,10 @@
    "'It is a field,' said Meenu. 'We learnt it. The magnet changes the space round it.'",
    "'A fine word,' said Kamalam. 'Does it tell you how the nail knows, across four fingers of air?'",
    "Meenu started to answer and found she was not sure.",
-   "Ilakkiya was looking at her button and the spanner. She tore a strip from an old newspaper and put it between them. The spanner hung. Two layers. It hung. At six layers it slipped a little. At nine it fell.",
+   "Ilakkiya was looking at her horseshoe and the spanner. She tore a strip from an old newspaper and put it between them. The spanner hung. Two layers. It hung. At six layers it slipped a little. At nine it fell.",
    "'It let go slowly,' she said. 'A bit less at each layer. There was no layer where it went from touching to not touching.' She frowned. 'So was it ever touching? Or was it always holding across a gap, and the gap was just too small for me to see?'",
    "Rahmath akka put down her pencil. 'That is a better question than who is strongest.'",
-   "'My button is all strength and no reach,' said Ilakkiya slowly. 'Joseph's ring is weaker close up, and it reaches across the bench. If I had to pick iron out of a heap from above, I would want his. If I had to hold a door shut, I would want mine.'",
+   "'My horseshoe is all strength and no reach,' said Ilakkiya slowly. 'Joseph's ring is weaker close up, and it reaches across the bench. If I had to pick iron out of a heap from above, I would want his. If I had to hold a door shut, I would want mine.'",
    "'Then you have answered it,' said Rahmath akka. 'Strongest for what?'",
    "Joseph was still thinking about the other thing. He held his ring a hand's width above the nail. The nail lay still. But he could feel, or thought he could feel, the ring leaning very slightly down. 'It is pulling even now,' he said. 'Just not enough to win. How far away would I have to go before it is not pulling at all?'",
    "Nobody in the yard could tell him."
@@ -497,17 +497,17 @@
   "thread": "The lesson began with a simple wish to know which magnet is strongest. It led to the finding that strength depends on distance, and then to the finding that touching is a matter of distance too. The edges we see on things are the places where their forces become strong enough for us to notice. Consciousness is the ground of all things, and a world without sharp edges between things is what that would look like from inside physics. This last step is an interpretation. Many careful thinkers hold that separate things are fully real, and their view is given below.",
   "teachings": [
    {
-    "source": "Chandogya Upanishad 3.14.1",
+    "source": "Chandogya Upanishad 3.14.1 (a paraphrase, not a quotation)",
     "teaching": "The teacher Shandilya says that all this, everything there is, is Brahman, the one reality. A person should be at peace knowing that everything arises from it, lives in it and returns to it.",
     "link": "The verse is about the whole of reality, and not about magnets. The lesson offers one small, checkable fact that leans the same way: a magnet has no place where its influence stops, so it cannot be cleanly cut off from what surrounds it."
    },
    {
-    "source": "The image of Indra's net, taught by Huayan Buddhist teachers in China from about the 7th century CE, who drew on the Avatamsaka Sutra",
+    "source": "The image of Indra's net, taught by Huayan Buddhist teachers in China from about the 7th century CE, who drew on the Avatamsaka Sutra (a retelling, not a quotation)",
     "teaching": "A vast net has a jewel at every knot. Each jewel reflects every other jewel, and the reflections of the reflections, without end. To look closely at one jewel is to see the whole net.",
     "link": "Each magnet's field extends through the space where every other magnet sits, and each is turned a little by all the others. In the Fair Strength Test the other magnets had to be moved a metre away for exactly this reason."
    },
    {
-    "source": "Michael Faraday, 'A speculation touching Electric Conduction and the Nature of Matter', Philosophical Magazine, 1844",
+    "source": "Michael Faraday, 'A speculation touching Electric Conduction and the Nature of Matter', Philosophical Magazine, 1844 (paraphrased)",
     "teaching": "Faraday suggested that an atom is not a tiny hard ball with forces attached. The atom is its forces. Since those forces reach outwards without limit, each atom extends, in his words, throughout the whole of the solar system, while keeping its own centre.",
     "link": "This is a scientist's guess, written after years of watching filings and needles. It says in the language of physics what the pages method hints at: there is a centre to a thing, and there is no edge."
    }
@@ -580,7 +580,7 @@
   ]
  },
  "playtest": {
-  "note": "Only the deep fields are written here. The Fair Strength Test was checked on paper. A family has not yet tried it for this lesson. It needs three different magnets (for example a bar magnet, a ferrite ring or disc and a bendy fridge magnet), a box of steel paper clips of one size, a ruler, smooth paper and a notebook. The three methods may or may not rank a family's magnets differently, and the lesson does not promise that they will. The result is unknown until tried, and both outcomes are worth discussing. Typical numbers given are estimates. Iron filings cost about 50 rupees. They stay on top of paper or sealed in a clear zip bag, never touch the magnet, and are kept from eyes and from children under five. Staples are the home backup. Safety: magnets stay an arm's length from phones, cards with a dark stripe, hard disks, hearing aids and anyone with a pacemaker. The lesson can be done fully without neodymium magnets. If a family uses one, a grown-up handles it, because of pinching and the danger if swallowed. The kitchen scale method keeps the magnet away from the scale's body. The routine parts add a filings test sealed in a bag, a compass map, a magnet storage box, a home magnet survey, a pick-up tool challenge and the Magnet Market card game. All are written on paper and need a family trial. No neodymium magnets are used.",
+  "note": "Only the deep fields are written here. The Fair Strength Test was checked on paper. A family has not yet tried it for this lesson. It needs three different magnets (for example a bar magnet, a ferrite ring or disc and a bendy fridge magnet), a box of steel paper clips of one size, a ruler, smooth paper and a notebook. The three methods may or may not rank a family's magnets differently, and the lesson does not promise that they will. The result is unknown until tried, and both outcomes are worth discussing. Typical numbers given are estimates. Iron filings cost about 50 rupees. They stay on top of paper or sealed in a clear zip bag, never touch the magnet, and are kept from eyes and from children under five. Staples are the home backup. Safety: magnets stay an arm's length from phones, cards with a dark stripe, hard disks, hearing aids and anyone with a pacemaker. The lesson can be done fully without neodymium magnets. If a family uses one, a grown-up handles it, because of pinching and the danger if swallowed. The kitchen scale method keeps the magnet away from the scale's body. The routine parts add a filings test sealed in a bag, a compass map, a magnet storage box, a home magnet survey, a pick-up tool challenge and the Magnet Market card game. All are written on paper and need a family trial. No neodymium magnets are used. Review 11 Dec 2026: safety audit passed (filings only on paper or sealed in a bag, magnets away from phones, cards, hearing aids and pacemakers, no neodymium magnets in any activity); the story's third child no longer carries a small strong silver disc, and now has an old horseshoe magnet; paper clip quantity for the Fair Strength Test raised to 80; all maths and answer keys recomputed; the Sushruta line is softened to 'said to mention'.",
   "main_investigation": "The Fair Strength Test: compare three different magnets by three methods, three tries each. Method one counts the clips in a hanging chain. Method two reads the distance at which a clip on smooth paper first jumps. Method three counts the notebook pages through which the magnet still holds one clip. Change only the magnet each time, and use a fresh clip for each magnet. The unknown result: do the three methods put the magnets in the same order?",
   "verify": [
    "The three methods with real Indian school bar magnets, ferrite rings and bendy fridge magnets: typical chain lengths, reaches and page counts, and whether rankings differ.",
@@ -902,8 +902,8 @@
      "buy": "b-magnets"
     },
     {
-     "item": "steel paper clips of one size, from one box (not plastic coated)",
-     "qty": 30,
+     "item": "steel paper clips of one size, from one box of 100 (not plastic coated)",
+     "qty": 80,
      "buy": "b-clips"
     },
     {
@@ -1429,7 +1429,7 @@
      "qty": 1
     }
    ],
-   "safety": "Keep magnets an arm's length from phones, cards with a dark stripe, hard disks and hearing aids, and from anyone with a pacemaker. Use no neodymium magnets, and keep magnets and clips away from children under 5. Do not take magnets out of a loudspeaker or toy yourself. Ask a grown-up.",
+   "safety": "Keep magnets an arm's length from phones, cards with a dark stripe, hard disks and hearing aids, and from anyone with a pacemaker. Use no neodymium magnets, and keep magnets and clips away from children under 5. Do not take magnets out of a loudspeaker or toy yourself. Ask a grown-up. If a magnet is small, silver and snaps to steel very hard, it may be neodymium: leave it out.",
    "schedule": [
     {
      "day": 1,
@@ -1738,7 +1738,7 @@
     "The other players vote for the pick they think fits best. They may vote for more than one. A player scores 1 point for each vote. A player whose reason uses one of the four words correctly scores 1 point more. With two players, the other player decides.",
     "Then read the back of the job card. A pick on the list of good picks scores 1 point more. More than one pick can be good.",
     "After the job, turn up one careful card. Each player says what to do. The first player who gives the answer on the back scores 1 point. Read the back out loud.",
-    "Play 6 rounds, and use 6 of the 12 jobs. The player with the most points wins. If there is a tie, play one more job.",
+    "Play 6 rounds, and use 6 of the 12 jobs. The player with the most points wins. If there is a tie, play one more job, with one careful card used again.",
     "No real magnets are needed for the game. If you have real magnets nearby, keep them in a box and away from phones and cards."
    ],
    "flow": [
@@ -2192,7 +2192,7 @@
      "opts": [
       "Air carries the pull between them",
       "The magnet makes a field that acts on the clip",
-      "The magnet is alive and loves iron"
+      "The magnet pulls the clip by its own heat"
      ],
      "a": 1,
      "why": "The magnet changes the space around it, and the field at the clip's spot acts on the clip. Air is not needed.",
@@ -2545,7 +2545,7 @@
    "art": "A fridge magnet held against two steel tumblers, one holding it and one not."
   },
   {
-   "text": "Ask a repair shop for an old loudspeaker or a radio they are throwing away. Notice the heavy dark ring inside. That ring is a ferrite magnet, so keep it away from cards and phones.",
+   "text": "With a grown-up, ask a repair shop for an old loudspeaker or a radio they are throwing away. Notice the heavy dark ring inside. That ring is a ferrite magnet, so keep it away from cards and phones.",
    "art": "An old loudspeaker with its cone off and a dark ring visible inside."
   },
   {
@@ -2570,8 +2570,8 @@
  ],
  "jokes": [
   {
-   "j": "Why did the clip hang on to the magnet through ten sheets of paper?",
-   "a": "Because it had a strong attachment."
+   "j": "What did the teacher write about the clip that hung through ten sheets of paper?",
+   "a": "'Pulled through, thanks to a strong magnet.'"
   },
   {
    "j": "Why should a fair test be done three times?",
@@ -2598,12 +2598,12 @@
    "a": "It is the last thing you will ever pick off."
   },
   {
-   "j": "How do you describe a magnet that cannot decide which job to do?",
-   "a": "Attractive, but poles apart on the answer."
+   "j": "How do you describe a magnet design that suits one job well and another badly?",
+   "a": "Attractive for one job, and poles apart from the other."
   },
   {
-   "j": "Why was the compass good at geography lessons?",
-   "a": "It always knew its way around the field."
+   "j": "Why was the compass lesson so popular?",
+   "a": "Everyone wanted to know which way the field was going."
   }
  ],
  "maths": [

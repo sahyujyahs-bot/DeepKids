@@ -90,7 +90,7 @@ Red light has a wavelength of about 700 nanometres. Violet light is about 400 na
 - e.g. Blue light of 450 nanometres is scattered about 4 times as strongly as red light of 650.
 - e.g. On the Moon there is no air to scatter sunlight. The sky is black in the daytime, with the Sun shining in it.
 - e.g. From an aeroplane window the sky above looks a darker blue, because less air lies above you to scatter light.
-- **Al-Kindi, a scholar in Baghdad, in the 9th century CE:** He wrote that the sky's blue is not the colour of the sky itself. He said it comes from light, sent back by dust and vapour in the air, mixing with the darkness beyond. He had no rule for why the result is blue.
+- **Al-Kindi, a scholar in Baghdad, in the 9th century CE:** He wrote that the sky's blue is not the colour of the sky itself. He said it comes from light, caught by fine earthy and watery specks in the air, mixing with the darkness beyond. He had no rule for why the result is blue.
 - **Lord Rayleigh, in 1871 and again in 1899:** The scattering rule gives blue without any special blue material. In 1899 he showed that dust is not needed, and that the molecules of the air are enough.
 ### The blue sky is evidence that air is made of separate molecules · *defined*
 **Definition:** A perfectly smooth, even material would scatter no light sideways. Air scatters light because it is made of separate molecules that are never spread perfectly evenly.
@@ -121,11 +121,11 @@ A cloud is made of clear water drops. Each drop is about a hundredth of a millim
 ### Why the sea is blue: C. V. Raman disagreed with Rayleigh · *defined*
 **Definition:** Deep clean water is blue mainly because water absorbs red light and its molecules scatter the remaining blue light back up. The sea is not blue only because it reflects the sky.
 
-Lord Rayleigh had written that the deep blue of the sea is simply the blue sky reflected in it. In 1921 the physicist Chandrasekhara Venkata Raman sailed from India to England. On deck he looked at the Mediterranean through a small prism that cuts out reflected glare. The sea was still blue, and deeper blue than before. Back in Kolkata he showed that water molecules scatter light as air molecules do. Scientists now add a second cause: water absorbs red light. A few metres down, most red is gone. Raman kept studying how molecules scatter light. In 1928, with K. S. Krishnan, he found the effect now named after him.
+Lord Rayleigh had written that the deep blue of the sea is simply the blue sky reflected in it. In 1921 the physicist Chandrasekhara Venkata Raman sailed home from England to India. On deck he looked at the Mediterranean through a small prism of the kind that cuts out reflected glare. The sea was still blue, and deeper blue than before. Back in Kolkata he showed that water molecules scatter light as air molecules do. Scientists now add a second cause: water absorbs red light. A few metres down, most red is gone. Raman kept studying how molecules scatter light. In 1928, with K. S. Krishnan, he found the effect now named after him.
 - e.g. Divers find that a red cloth looks dull brown about 10 metres down, because little red light reaches that depth.
 - e.g. A white bucket full of clean water looks faintly blue-green if the bucket is deep enough.
 - e.g. Coastal water that is rich in tiny green algae looks green, and muddy river water looks brown, because those materials absorb and scatter differently.
-- **Lord Rayleigh, in a lecture of 1910:** The sea's blue is the sky seen by reflection. It is true that a calm sea under a grey sky looks grey, so reflection does play a part in what you see from the shore.
+- **Lord Rayleigh, in a note of 1910:** The sea's blue is the sky seen by reflection. It is true that a calm sea under a grey sky looks grey, so reflection does play a part in what you see from the shore.
 - **C. V. Raman, in 1921 and 1922:** With the reflection removed, the sea is still blue, so the colour comes from within the water. Molecules of water scatter the light.
 - **Scientists who measure sea water today:** Both absorption and scattering matter. Water absorbs red and orange, and scattering sends the remaining blue back to the eye. Raman had the right place for the colour, and absorption plays a larger part than he gave it.
 ### Some blues have no blue pigment in them at all · *defined*
@@ -157,7 +157,7 @@ With three kinds of cone we see one colour that is not in the rainbow at all. Pu
 ### More kinds of sensor does not simply mean more colours: the mantis shrimp · *debated*
 **Definition:** Mantis shrimps have twelve or more kinds of colour sensor, yet in tests they tell similar colours apart less well than people do.
 
-Mantis shrimps are sea animals who live on coral reefs, including reefs around India. Their eyes carry twelve or more kinds of colour sensor. People guessed they must see a world of colour far richer than ours. In 2014 Hanne Thoen and her team in Australia tested this. They trained mantis shrimps to go to one colour for food, then offered a slightly different colour beside it. People can tell colours apart when their wavelengths differ by a few nanometres. The mantis shrimps needed a difference of about 15 to 25. So how are they using all those sensors? Scientists do not agree.
+Mantis shrimps are sea animals who live on coral reefs, including reefs around India. Their eyes carry twelve or more kinds of colour sensor. People guessed they must see a world of colour far richer than ours. In 2014 Hanne Thoen and her team in Australia tested this. They trained mantis shrimps to go to one colour for food, then offered a slightly different colour beside it. People can tell colours apart when their wavelengths differ by a few nanometres. The mantis shrimps needed a difference of about 12 to 25. So how are they using all those sensors? Scientists do not agree.
 - e.g. A bluebottle butterfly, common in South India, has been found to have about fifteen kinds of light sensor in the eye.
 - **Hanne Thoen, Justin Marshall and their team, in 2014:** The mantis shrimp may not compare sensors as we do. Each kind may simply report 'my colour is here', like a row of labelled buttons. This would be fast and need little brain work, which suits a quick hunter.
 - **Other vision scientists:** The tests used a few colours in a tank. In the reef, mantis shrimps may use their sensors in ways the tests did not catch, for example to read one another's body signals.
@@ -170,7 +170,7 @@ People lose colour at night because our dim-light sensors are all of one kind. S
 ### A few people may have four working kinds of cone · *debated*
 **Definition:** A person with four kinds of cone that the brain uses separately is called a tetrachromat. How common this is, and what it is like, is still being studied.
 
-People differ in their cones. About 1 in 12 men and about 1 in 200 women, in many groups that have been studied, have one kind of cone missing or shifted. This is called colour vision deficiency. They tell some colours apart less easily, and see well in every other way. The instructions for two of the cone kinds sit on the X chromosome. Women have two X chromosomes, so some women carry four slightly different cone kinds. Does the brain use the fourth? In 2010 Gabriele Jordan and her team in England tested 24 such women. One of them passed colour tests that people with three kinds of cone cannot pass.
+People differ in their cones. About 1 in 12 men and about 1 in 200 women, in many groups that have been studied, have one kind of cone missing or shifted. This is called colour vision deficiency. They tell some colours apart less easily, and see well in every other way. The instructions for two of the cone kinds sit on the X chromosome. Women have two X chromosomes, so some women carry four slightly different cone kinds. Does the brain use the fourth? In 2010 Gabriele Jordan and her team in England tested 24 women who carry a mild colour vision difference. One of them passed colour tests that people with three kinds of cone cannot pass.
 - e.g. John Dalton, the English chemist, described his own colour vision deficiency in 1794, one of the first careful accounts.
 - e.g. People with colour vision deficiency sometimes spot camouflaged things faster than others, because they rely more on shape and texture.
 - **Gabriele Jordan and John Mollon:** At least one woman they tested uses four kinds of cone. True tetrachromacy in people exists, and is rare.
@@ -201,11 +201,11 @@ Tiny algae called phytoplankton float in the sea and hold the green pigment chlo
 
 ## Mostly agreed
 - The blue light of the sky is polarised, which means its waves shake mostly in one direction. *How we know:* The French scientist Francois Arago found this in 1809. Turn a pair of polarising sunglasses while looking at the blue sky well away from the Sun, and one part of the sky darkens and brightens. Bees and ants use this pattern to find their way.
-- The sky's blue changes with height, dust and moisture, and it can be measured with a colour card. *How we know:* In 1789 the Swiss scientist Horace-Benedict de Saussure made a ring of 52 shades of blue paper and carried it up mountains. He recorded a deeper blue the higher he climbed. Modern instruments confirm it.
+- The sky's blue changes with height, dust and moisture, and it can be measured with a colour card. *How we know:* In the 1780s the Swiss scientist Horace-Benedict de Saussure made a ring of about 50 shades of blue paper and carried it up mountains. He recorded a deeper blue the higher he climbed. Modern instruments confirm it.
 - Human rods answer best to blue-green light and cones to yellow-green light, so the brightest-looking colours shift at dusk. *How we know:* The Czech scientist Jan Purkinje described the shift in the early 1800s after noticing that his red flowers looked dark at dawn. Measurements of the pigments in rods and cones explain it.
 
 ## How we found out
-**Al-Kindi, John Tyndall, Lord Rayleigh, Albert Einstein, C. V. Raman, K. S. Krishnan, 9th century CE to 1928.** For a long time, people held that the blue of the sky was a colour belonging to the sky itself, like the blue of a dyed cloth. Some thought of a blue dome. It fitted what everyone saw: the sky looks like a coloured surface. In the 9th century CE, al-Kindi in Baghdad argued that the blue comes from lit dust and vapour in the air seen against darkness. In 1869 John Tyndall made blue light in the laboratory by shining a beam through very fine mist. In 1871 Lord Rayleigh found the rule: the shorter the wave, the stronger the scattering. He showed in 1899 that air molecules alone would do, and Albert Einstein strengthened the case in 1910. Then Rayleigh carried the idea one step too far and said the sea was blue only by reflecting the sky. In 1921 C. V. Raman, on a ship, cut out the reflection with a prism and saw the sea stay blue. His work on scattering by molecules, done in Kolkata with K. S. Krishnan and other students, led in 1928 to the Raman effect.  
+**Al-Kindi, John Tyndall, Lord Rayleigh, Albert Einstein, C. V. Raman, K. S. Krishnan, 9th century CE to 1928.** For a long time, people held that the blue of the sky was a colour belonging to the sky itself, like the blue of a dyed cloth. Some thought of a blue dome. It fitted what everyone saw: the sky looks like a coloured surface. In the 9th century CE, al-Kindi in Baghdad argued that the blue comes from light caught by fine specks in the air, mixing with the darkness above. In 1869 John Tyndall made blue light in the laboratory by shining a beam through very fine mist. In 1871 Lord Rayleigh found the rule: the shorter the wave, the stronger the scattering. He showed in 1899 that air molecules alone would do, and Albert Einstein strengthened the case in 1910. Then Rayleigh carried the idea one step too far and said the sea was blue only by reflecting the sky. In 1921 C. V. Raman, on a ship, cut out the reflection with a prism and saw the sea stay blue. His work on scattering by molecules, done in Kolkata with K. S. Krishnan and other students, led in 1928 to the Raman effect.  
 *What people believed before:* The sky is a blue thing, and the sea is blue only because it mirrors the sky. Both were believable because that is how they look from the ground and the shore.
 
 ## Challenging perspectives
@@ -222,9 +222,9 @@ Tiny algae called phytoplankton float in the sea and hold the green pigment chlo
 ## Roots
 You have watched one torch beam turn blue from the side and orange from the end. Now we ask what that says about colour, about us and about the world.
 
-**Deep truth.** In the Long Path Test, the same milky water looked blue from the side and orange from the end. The side view received the light that the milk had sent out of the beam. The end view received the light that was left. Adding light and taking light away were happening in one bottle at one moment. So the rule for lamps and the rule for paints are one rule, seen from two places.  
+**Deep truth.** In the Long Path Test, the same milky water should look blue from the side and orange from the end. The side view received the light that the milk had sent out of the beam. The end view received the light that was left. Adding light and taking light away were happening in one bottle at one moment. So the rule for lamps and the rule for paints are one rule, seen from two places.  
 *Habit it breaks:* We learn 'mixing light' and 'mixing paint' as two opposite laws, and we call the sky blue and the sunset red as if they were two different things with two colours. The bottle shows one beam shared out, with each watcher's colour set by where they stand.  
-*Evidence:* With the torch at one end of the bottle, the child saw a pale blue glow from the side and an orange-yellow lamp when looking back along the beam, and the orange grew stronger when the path through the water was longer.
+*Evidence:* With the torch at one end of the bottle, the child should see a pale blue glow from the side and an orange-yellow lamp when looking back along the beam, and the orange should grow stronger when the path through the water was longer.
 
 - *who am i:* The colour you see depends on where you stand in the light and on the sensors in your eyes. You are part of how the colour comes about. Knowing this, you can ask of any colour what share of the light you are getting, and who is getting the rest.
 - *what is life:* A bee, a hummingbird, a gecko and you sort the same sunlight in different ways. Each kind of life has grown eyes that fit how they live. No one of them has the whole of colour, and each has something the others lack.
@@ -271,7 +271,7 @@ As the wet cloth hung in the air, the green drained away. Blue spread through it
 
 'The air does that,' said Ruksana aunty. 'The dye in the pot needs to meet the air before it will hold on to the cloth and show its blue.'
 
-Sharvani looked up. The sky was losing its blue. Low in the west it had gone the colour of the yellow cloths, and the white wall of the house glowed orange. She took out her aunt's old phone and called Joel, her friend from the summer camp, who lived in Kurnool, far to the west.
+Sharvani looked up. The sky was losing its blue. Low in the west it had gone the colour of the yellow cloths, and the white wall of the house glowed orange. She borrowed Ruksana aunty's old phone and called Joel, her friend from the summer camp, who lived in Kurnool, far to the west.
 
 'What colour is your sky?' she asked.
 
@@ -295,9 +295,9 @@ Sharvani looked at the orange wall, and then at the phone, and then at the wall 
 
 There was a pause on the phone. 'You are saying my sky is made of the blue that is missing from your sunset.'
 
-'I am saying the air is a dyer,' said Sharvani. 'It dyes my evening orange by keeping back the blue. Only it does not keep it. It gives it to you.'
+'I am saying the air works like a dyer,' said Sharvani. 'It dyes my evening orange by taking out the blue. Only it does not keep it. The blue goes on to you.'
 
-Ruksana aunty laughed. 'A dyer who gives away what she takes out. I would have no business.'
+Ruksana aunty laughed. 'A dyer who passed on everything she took out would have no business.'
 
 'And in ten minutes,' said Joel, 'my wall goes orange. Then who has my blue?'
 
@@ -354,7 +354,7 @@ Ruksana aunty lifted the indigo cloth down from the line. It was fully blue now.
   *Parent does:* Take a plain sheet of paper and draw five boxes in a row. Leave box 0 white. Colour box 1 very pale yellow, box 2 yellow, box 3 orange and box 4 red-orange. Write the numbers under the boxes. This is your colour strip. You will hold it up and pick the box that is nearest to the lamp's colour.  
   *Parent says:* How will you decide what colour a lamp is? A strip lets you pick a number, so that your answer can be written down.  
   *Child mode:* Draw five boxes and colour them from white to red-orange. Number them 0 to 4.
-  - Note: Do not worry about perfect crayon colours. The strip only has to go from white to a deep orange in even steps.
+  - Note: Do not worry about perfect crayon colours. The strip only has to go from white to a deep orange in even steps. If anyone finds the strip hard to match, use how light or dark the colour is, or let a second person do the rating. The test still works.
 - **s2 (4 min)**  
   *Parent does:* Fill the bottle with tap water up to the bottom of its neck. Close the curtains and switch off the lights so that the room is as dark as you can make it. Turn the phone torch on. Lay the phone face down on the table, and put two thin sheets of paper over the lamp to make it faint. Stand the bottle on the phone with its base over the lamp. If you use a small torch, stand it on its end under the bottle in the same way.  
   *Parent says:* What colour will the beam be from the side? What colour will the lamp be from above? Which path gives a more orange lamp, short or long? Why?  
@@ -459,7 +459,7 @@ Ruksana aunty lifted the indigo cloth down from the line. It was fully blue now.
   *Parent does:* Rule a strip of white card into eight boxes, each 5 centimetres wide. Colour box 8 with a deep blue, pressing hard. Colour box 1 with the palest blue you can, pressing very lightly. Fill the six boxes between them in even steps from pale to deep. Number the boxes 1 to 8 from palest to deepest.  
   *Parent says:* The sky is not one blue. How could we measure how deep its blue is?  
   *Child mode:* Rule eight boxes. Colour them from the palest blue to the deepest. Number them.
-  - Note: Saussure made a chart like this in 1789 and called it a cyanometer. Take care to make steps that look even. If it is hard to tell the shades apart, use the lightness only, from pale to dark, or ask someone to check the order.
+  - Note: Saussure made a chart like this in the 1780s and called it a cyanometer. Take care to make steps that look even. If it is hard to tell the shades apart, use the lightness only, from pale to dark, or ask someone to check the order.
 - **p1s2 (8 min)**  
   *Parent does:* At noon, go to a spot where you can see open sky. Stand with your back to the Sun. Never look toward the Sun. Pick a patch of sky about halfway between the horizon and straight up, on the side away from the Sun. Hold the strip at arm's length against that patch. Pick the box that is nearest in colour. Write the number, the weather and the haze.  
   *Parent says:* Which box is nearest to the colour of the patch of sky? Is the sky clear or hazy today?  
@@ -631,51 +631,51 @@ Ruksana aunty lifted the indigo cloth down from the line. It was fully blue now.
 
 ## Videos
 - **Why the sky is blue and sunsets are red, with a bottle and a torch** (to be found, 6 min) id `to find`: To see the blue from the side and the orange from the end shown with milky water, as in the Long Path Test. *Check:* Not yet found. Find one, watch it, and check that it says blue is scattered most and that nobody looks at the Sun.
-- **C. V. Raman and the colour of the sea** (to be found, 6 min) id `to find`: To hear how a voyage from India to England led Raman to question a famous scientist's explanation of the sea's colour. *Check:* Not yet found. Find one, watch it, and check that it says water absorbs red light and scatters blue, and not only that the sea reflects the sky.
+- **C. V. Raman and the colour of the sea** (to be found, 6 min) id `to find`: To hear how a voyage home from England to India led Raman to question a famous scientist's explanation of the sea's colour. *Check:* Not yet found. Find one, watch it, and check that it says water absorbs red light and scatters blue, and not only that the sea reflects the sky.
 - **How animals see colour: bees, birds and the mantis shrimp** (to be found, 6 min) id `to find`: To see how different animals have different numbers of colour sensors and how scientists test what they can tell apart. *Check:* Not yet found. Find one, watch it, and check that it does not say that the mantis shrimp sees the most colours as a settled fact.
 
 ## Quiz
 1. (mcq) A white shirt is lit only by a blue lamp. What colour does the shirt look?  
-   Options: White, because the cloth is white / Blue / Almost black  
+   Options: White, because the cloth is white / Almost black / Blue  
    **Answer:** Blue. *Why:* A white cloth sends back all the light that reaches it, and only blue light is arriving. If you chose white, you looked at the cloth and not at the light that arrives.
 2. (mcq) Why do mixed paints get darker while mixed lamps get brighter?  
-   Options: Paints are heavier than lamps / Lamps cannot really be mixed / Paints take light away and lamps add light  
+   Options: Paints take light away and lamps add light / Paints are heavier than lamps / Lamps cannot really be mixed  
    **Answer:** Paints take light away and lamps add light. *Why:* The eye only receives the light that is left. A paint absorbs some colours, so two paints absorb more. Two lamps send more light than one.
 3. (mcq) Which colour of light does yellow ink remove?  
-   Options: Blue / Red / Green  
+   Options: Red / Blue / Green  
    **Answer:** Blue. *Why:* Yellow ink is white light with the blue taken out. Red and green are left, and together they look yellow.
 4. (mcq) Cyan ink is printed over magenta ink on white paper. Which light is left?  
-   Options: Green / Blue / Red  
+   Options: Blue / Green / Red  
    **Answer:** Blue. *Why:* Cyan removes red and magenta removes green. Only blue is left.
 5. (mcq) Which of these does clean air scatter most strongly?  
    Options: Red light / Yellow light / Blue light  
    **Answer:** Blue light. *Why:* Air scatters short waves far more than long waves. Blue has shorter waves than yellow or red.
 6. (mcq) A torch beam in clean air cannot be seen from the side. A little smoke makes it show. Why?  
-   Options: Smoke specks send some light toward your eye / Smoke makes the torch brighter / Smoke makes light travel slower  
+   Options: Smoke makes the torch brighter / Smoke specks send some light toward your eye / Smoke makes light travel slower  
    **Answer:** Smoke specks send some light toward your eye. *Why:* Scattering sends light sideways. With nothing to scatter it, no light reaches your eye from the side. The smoke supplies the scatterers.
 7. (mcq) Why does the low evening Sun look orange?  
-   Options: The Sun cools down at sunset / Its light crosses far more air, which scatters the blue out / The Sun itself changes colour  
+   Options: The Sun cools down at sunset / The Sun itself changes colour / Its light crosses far more air, which scatters the blue out  
    **Answer:** Its light crosses far more air, which scatters the blue out. *Why:* The Sun does not change. Near sunset its light takes a long path through air, and the blue is scattered away on the way. Orange and red are left.
 8. (mcq) The daytime sky on the Moon is black. What does that show?  
-   Options: The Moon is too far from the Sun / Blue light cannot reach the Moon / A blue sky needs air to scatter sunlight  
+   Options: A blue sky needs air to scatter sunlight / The Moon is too far from the Sun / Blue light cannot reach the Moon  
    **Answer:** A blue sky needs air to scatter sunlight. *Why:* Sunlight reaches the Moon with all its colours. With no air to scatter it, no blue glow lights the sky.
 9. (mcq) A cloud is made of clear water drops. Why is it white?  
-   Options: The large drops scatter every colour about equally / Water turns white in cold air / White light cannot pass through water  
+   Options: Water turns white in cold air / The large drops scatter every colour about equally / White light cannot pass through water  
    **Answer:** The large drops scatter every colour about equally. *Why:* Drops much bigger than a wave of light scatter all colours alike, and the mix looks white. Tiny air molecules scatter blue most.
 10. (mcq) Sugar crystals are clear, but a heap of sugar looks white. Why?  
-   Options: Sugar has white pigment inside / Many clear pieces scatter every colour alike / The crystals absorb all the blue  
+   Options: Many clear pieces scatter every colour alike / Sugar has white pigment inside / The crystals absorb all the blue  
    **Answer:** Many clear pieces scatter every colour alike. *Why:* Each clear crystal sends light off in many directions, and all colours are scattered alike. Together the pieces send back white light.
 11. (mcq) A kingfisher feather is crushed to powder and its blue goes. What does that show?  
    Options: The blue was a dye that washed out / Powder cannot have any colour / The blue came from tiny structure, not pigment  
    **Answer:** The blue came from tiny structure, not pigment. *Why:* A pigment stays blue when ground up. A structural colour needs the feather's tiny structure, so crushing it destroys the blue.
 12. (mcq) Animal A has four kinds of colour sensor and animal B has two. What can we say?  
-   Options: A has more sensor kinds, which alone does not show more colours / A must see twice as many colours as B / B cannot see any colour at all  
+   Options: A must see twice as many colours as B / A has more sensor kinds, which alone does not show more colours / B cannot see any colour at all  
    **Answer:** A has more sensor kinds, which alone does not show more colours. *Why:* The number of kinds is a count of sensors. What the nerves and the brain do with the signals matters too, so a count alone does not settle how many colours are seen.
 13. (mcq) A being has only one kind of colour sensor. What can its eye tell?  
-   Options: Every colour, if the light is bright / How bright a light is, not its colour / Colour, but not brightness  
+   Options: How bright a light is, not its colour / Every colour, if the light is bright / Colour, but not brightness  
    **Answer:** How bright a light is, not its colour. *Why:* One sensor gives one signal, strong or weak. A dim blue light and a bright red light could give the same signal, so colour needs at least two kinds to compare.
 14. (mcq) Science can show that a bee tells ultraviolet from blue. What can it not yet say?  
-   Options: Whether the bee can tell them apart / Which flowers show ultraviolet marks / What ultraviolet is like for the bee  
+   Options: Whether the bee can tell them apart / What ultraviolet is like for the bee / Which flowers show ultraviolet marks  
    **Answer:** What ultraviolet is like for the bee. *Why:* Tests can show which lights a bee tells apart. Science has no agreed way to find out what that experience is like, or whether it is like anything.
 
 ## Applications
@@ -693,7 +693,7 @@ Ruksana aunty lifted the indigo cloth down from the line. It was fully blue now.
 - Look at a white cloud and a dark rain cloud on a monsoon day. Notice that the thick cloud is grey underneath, because less light gets through.
 - Look at the sky overhead and the sky near the horizon, with your back to the Sun. Notice that the sky near the horizon is paler.
 - Look at a CD, a soap bubble or a peacock feather and tilt it. Notice that the colours change as you tilt, which a dye does not do.
-- In the last light of the evening, look at red and blue flowers or cloths. Notice which one turns dark first.
+- In the last light of the evening, look at red and blue flowers or cloths. Notice which one turns dark first. If colours are hard to tell apart for you, notice which looks lighter or darker instead.
 
 ## Open questions
 - **What is a colour like for a bird, a bee or a mantis shrimp?** Tests show which lights an animal can tell apart. No method has been agreed for finding out what the experience is, and some thinkers doubt that any method could.
@@ -709,11 +709,11 @@ Ruksana aunty lifted the indigo cloth down from the line. It was fully blue now.
 
 ## Jokes
 - I am white, though I am made of clear drops of water. What am I? *A cloud.*
-- My uncle says the sea is blue because it is full of blue fish. *I said, 'Then the sky must be full of blue birds.'*
+- A man on the beach says the sea is blue because it is full of blue fish. *I said, 'Then the sky must be full of blue birds.'*
 - Why did the bottle experiment win at the science fair? *It had a long path to success and a glowing review.*
 - What do you get if you cross a blue sky with a red sunset? *A very long journey for the light.*
-- A teacher asked, 'Why is the sunset orange?' A student said, 'In the evening the light takes the scenic route.' *The teacher said, 'And the blue goes to see the view in the west.'*
-- Why did the printer ask for black ink? *Three inks together only made a muddy brown, and it needed a darker idea.*
+- A teacher asked, 'Why is the sunset orange?' A student said, 'In the evening the light takes the scenic route.' *The teacher said, 'And the blue goes on to light the sky in the west.'*
+- Why do printers carry black ink as well as three colours? *Because three inks together make only a muddy brown, and nobody wants a mud-coloured exam paper.*
 - Why did the kingfisher not need a box of paints? *Its blue was built in, not painted on.*
 - Why is the daytime sky on the Moon so good for photographers who love stars? *No air, no scattering, and stars all afternoon.*
 - A student said, 'I do not believe in scattering.' *The teacher said, 'Then explain why the beam looks different from the side, and I will believe you.'*

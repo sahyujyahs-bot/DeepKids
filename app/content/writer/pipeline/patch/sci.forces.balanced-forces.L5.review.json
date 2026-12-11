@@ -1,0 +1,335 @@
+{
+ "unit": "sci.forces.balanced-forces.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "In traditional South Indian kitchens a pot of curd hangs from a roof beam in a rope sling called an uri. The pot hangs still. How many forces act on it? The Earth pulls the pot down. That is one. The sling has three ropes, and each rope pulls the pot upward and a little inward. That makes four forces on a thing that does nothing at all. To count the forces on any still thing, count gravity once. Then count every rope, hand and surface that touches the thing. A surface can give two forces: its push, and its grip, which is called friction."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Three children push a stalled scooter from behind. They push with 100 newtons, 80 newtons and 60 newtons. A newton is the unit of force, about the weight of a small lemon in your hand. The scooter moves exactly as if one strong person pushed it with 240 newtons. That one stand-in force is called the resultant force. 'Resultant' means 'what results'. Now suppose the brake is rubbing and drags backward with 40 newtons. The resultant is 240 forward less 40 backward, which is 200 newtons forward. The scooter moves just as it would if one force of 200 newtons pushed it. For its motion, only the resultant counts."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Hold a necklace by its two ends and let it hang. It takes a smooth curve by itself. A chain cannot push and cannot resist bending, so it settles into the one shape in which every link is only pulled. Now picture that curve frozen and turned upside down. Every pull becomes a push. The result is an arch in which every stone is only squeezed. Stone and brick are very strong when squeezed and weak when pulled, so this shape lets them span wide gaps. Robert Hooke stated this rule in 1675, at first hidden in a puzzle of letters. The architect Antoni Gaudí planned a church near Barcelona by hanging strings loaded with small bags, and then reading the model upside down."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "A three-legged stool never wobbles, even on a rough floor. A four-legged table often does. Here is why. For a tabletop, the balance rules give three facts. The leg forces must add up to the weight. They must not tip the table left or right. They must not tip it forward or back. Three facts can fix three unknown forces, so three legs are fully decided. Four legs have four unknowns, and the three facts cannot fix them. What decides the fourth? Tiny things do: one leg a hair shorter, a floor tile a hair lower, wood that squashes a little. Engineers must then work out how much each part bends. In 1826 Claude-Louis Navier in France published one of the first methods for this."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "A crisp leaf of spinach holds itself out flat. Each cell of the leaf is full of water, which pushes outward on the cell wall. This push is called turgor pressure, and it can be higher than the pressure in a car tyre. The stretched wall pulls inward just as hard. The balance makes the cell firm, like a pumped football. When the plant loses water, the push drops, and the leaf wilts. Your own stillness is a balance too. Stand with your eyes shut. You sway about a centimetre, all the time. Sensors in your ankles, your soles and your inner ears detect each small tilt, and your muscles pull you back. You do not stay still like a brick. Your body keeps restoring its stillness, many times a second."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "A crisp leaf of spinach holds itself out flat. Each cell of the leaf is full of water, which pushes outward on the cell wall. This push is called turgor pressure, and it can be several times the pressure in a car tyre. The stretched wall pulls inward just as hard. The balance makes the cell firm, like a pumped football. When the plant loses water, the push drops, and the leaf wilts. Your own stillness is a balance too. Stand with your eyes shut. You sway a little, by a centimetre or two, all the time. Sensors in your ankles, your soles and your inner ears detect each small tilt, and your muscles pull you back. You do not stay still like a brick. Your body keeps restoring its stillness, many times a second."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "A flamingo stands on one leg for long periods, with the joints arranged so that very little muscle pull is needed."
+  },
+  {
+   "op": "set",
+   "path": "story.text.11",
+   "value": "Kong Rimai had come out behind them without a sound. 'The tree senses it,' she said. 'My grandmother's mother threaded these roots across through hollow areca trunks when they were thinner than string. Where a root is pulled hard, year after year, the tree grows that root thicker. Where a root does little, it stays thin. Nobody decided which root should carry what. They shared it out among themselves, and they are still sharing.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.11",
+   "value": "Kong Rimai had come out behind them without a sound. 'The tree knows,' she said. 'My grandmother's mother threaded these roots across through hollow areca trunks when they were thinner than string. Where a root is pulled hard, year after year, the tree grows that root thicker. Where a root does little, it stays thin. Nobody decided which root should carry what. The load shares itself out as each root stretches and grows, and it is still sharing itself out.'"
+  },
+  {
+   "op": "set",
+   "path": "story.ask.1",
+   "value": "The engineer wanted a drawing with numbers. Kong Rimai said the tree senses the load. What does each kind of knowing give you that the other does not?"
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "A crisp leaf is water pushing out and a wall pulling in. A standing heron is muscles correcting each small tilt. Living beings do not find balance once and keep it. They keep making it, and when they stop, they wilt or fall."
+  },
+  {
+   "op": "set",
+   "path": "ask_kids.4",
+   "value": "Stand on both feet near a wall with your eyes shut. Do you stay perfectly still? What is your body doing?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.context",
+   "value": "This card says what a resultant force is: one force that can stand in for many. (Level 4 met the net force in words. Here it gets a rule.)"
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.context",
+   "value": "This card corrects the idea that balanced forces do nothing: they do not move the whole thing, yet they strain it. (Level 4 began this with palms and a lemon.)"
+  },
+  {
+   "op": "set",
+   "path": "activities.2",
+   "value": {
+    "id": "a3",
+    "title": "Three legs or four? Make a table that rocks",
+    "mins": 15,
+    "days": 1,
+    "context": "This activity shows the limit of the balance rules. A board on four supports can rock, and a board on three supports never does.",
+    "materials": [
+     {
+      "item": "a stiff board about 20 by 30 centimetres, such as a chopping board or a thick cardboard",
+      "qty": 1
+     },
+     {
+      "item": "four identical bottle caps",
+      "qty": 4
+     },
+     {
+      "item": "clay or masking tape, to hold the caps at the corners",
+      "qty": 1,
+      "buy": "b-masking-tape"
+     },
+     {
+      "item": "two sheets of thin paper, folded small, to use as shims",
+      "qty": 2
+     },
+     {
+      "item": "a pencil and paper",
+      "qty": 1
+     }
+    ],
+    "schedule": [
+     {
+      "day": 1,
+      "mins": 15,
+      "what": "Fix four caps under the corners of a board. Slip a folded paper under one cap and press the corners. Then remove one cap, slip the paper under any cap and press again."
+     }
+    ],
+    "record": "Write what happened with four legs and with three legs, flat and with the paper. Draw the board from above with a dot for each cap and mark which caps carried the load when it rocked.",
+    "setup": [
+     {
+      "art": "A board turned over on a table with a bottle cap stuck under each of its four corners.",
+      "caption": "1. Fix a cap under each corner. Stand the board on the caps on a flat table."
+     },
+     {
+      "art": "A finger pressing one corner of the board while a folded paper lies under the cap at the opposite corner.",
+      "caption": "2. Slip a folded paper under one cap. Press each corner in turn."
+     },
+     {
+      "art": "The same board resting on only three caps with the paper under one of them.",
+      "caption": "3. Take one cap away. Slip the paper under any of the three. Press again."
+     }
+    ],
+    "flow": [
+     {
+      "id": "a3s1",
+      "mins": 4,
+      "do": "Stick a cap with a blob of clay or a loop of tape under each corner of the board, open side down. Stand the board on a flat table. Press each corner gently in turn. Write whether the board rocks. Ask for a guess first: if one leg is a little too short, will the board rock with four legs? With three?",
+      "say": "A table has four legs, a stool has three. Which one do you think can rock on a bumpy floor?",
+      "kid": "Fix four caps under the corners. Press each corner. Does the board rock?",
+      "adult": false,
+      "ask": [
+       {
+        "q": "What do you think will happen if one cap sits a tiny bit lower?",
+        "good": [
+         "The board will rock, because the low cap does not touch.",
+         "Any honest guess with a reason."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "a3s2",
+      "mins": 5,
+      "do": "Slip a folded sheet of paper under one cap, so that this leg is a hair too long. Press the two corners that are on a diagonal. Press the other two corners. Write what you feel. Take the paper away and try it under each of the other caps.",
+      "say": "One leg is now a hair longer. Press opposite corners. What does the board do?",
+      "kid": "Put the paper under one cap. Press opposite corners. Does the board rock?",
+      "adult": false,
+      "ask": [
+       {
+        "q": "Why does the board rock between two positions?",
+        "good": [
+         "It rests on three caps at a time, and it switches from one set of three to the other.",
+         "The diagonal caps cannot both touch the table together."
+        ]
+       }
+      ],
+      "parent": "The board rests on the paper cap and on the two caps next to it, then tips over to the other three when you press the far corner. This is the rocking of a wobbly table. Two sets of three, and nothing in the balance rules says which set the board should use."
+     },
+     {
+      "id": "a3s3",
+      "mins": 4,
+      "do": "Pull off one cap that is not under the paper, so that three caps remain. Slip the paper under each cap in turn and press each corner. Write whether the board rocks in any case.",
+      "say": "Now there are three supports. Does the paper make it rock?",
+      "kid": "Take one cap off. Put the paper under each cap in turn. Press the corners.",
+      "adult": false,
+      "ask": [
+       {
+        "q": "Why does a board on three caps never rock?",
+        "good": [
+         "Three points always make a flat plane, so all three caps touch.",
+         "Three supports are enough to hold the board, so a small difference only tilts it a little."
+        ]
+       }
+      ],
+      "parent": "With three supports, a small shim only tilts the board a little, and all three caps keep touching. The balance rules then fix the push of each cap."
+     },
+     {
+      "id": "a3s4",
+      "mins": 2,
+      "do": "Draw the board from above with a dot for each cap. For the rocking board, join the three caps that carried the load and say that the fourth was in the air.",
+      "say": "Which caps carried the board when it rocked? Which one did not touch?",
+      "kid": "Draw the caps from above. Mark the cap that did not touch.",
+      "adult": false,
+      "think": "A real table has legs of nearly equal length. What decides how much each of its four legs carries?"
+     }
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "challenges.0",
+   "value": {
+    "id": "ch1",
+    "title": "The long reach: stack card strips to stick out past a table edge",
+    "mins": 30,
+    "context": "This is a design problem about the centre of gravity. A stack stays still only while the pull of the Earth on everything above acts over the edge of what holds it. You design the stack that reaches farthest past a table edge.",
+    "problem": "Stack identical card strips on a table edge so that the top strip sticks out as far as possible beyond the edge without anything falling. Can you reach more than one whole strip length, 15 centimetres? There is more than one good answer.",
+    "constraints": [
+     "Use up to 10 identical strips of thin card, each 15 centimetres long and 3 centimetres wide. No glue and no tape.",
+     "The bottom strip must rest on the table. The strips lie flat, one on top of the next.",
+     "The stack must stay still for 10 seconds.",
+     "Measure the reach from the table edge to the far end of the top strip. Test each design three times and write the reach."
+    ],
+    "materials": [
+     {
+      "item": "10 identical strips of thin card, 15 centimetres by 3 centimetres, cut by a grown-up from a cereal box",
+      "qty": 10
+     },
+     {
+      "item": "a 30 centimetre ruler",
+      "qty": 1,
+      "buy": "b-ruler"
+     },
+     {
+      "item": "a pencil and paper",
+      "qty": 1
+     }
+    ],
+    "setup": [
+     {
+      "art": "One card strip sliding out over a table edge until it just starts to tip.",
+      "caption": "1. Slide one strip out until it just starts to tip. Measure the reach."
+     },
+     {
+      "art": "Four strips stacked like steps, each pushed out a little farther than the one below.",
+      "caption": "2. Stack strips so that each one sticks out beyond the one below."
+     },
+     {
+      "art": "A stack with a few extra strips lying on the back end of the bottom strip.",
+      "caption": "3. Try a surprising design: use some strips as a counterweight at the back."
+     }
+    ],
+    "flow": [
+     {
+      "id": "ch1s1",
+      "mins": 6,
+      "do": "Slide one strip over the table edge a little at a time, until it just starts to tip. Measure how far it sticks out. Do this three times and write the reach.",
+      "say": "How far can one strip stick out before it tips? Where is its centre of gravity then?",
+      "kid": "Slide one strip out until it starts to tip. Measure the reach three times.",
+      "adult": false,
+      "ask": [
+       {
+        "q": "At the tipping point, where is the middle of the strip?",
+        "good": [
+         "Just over the edge of the table.",
+         "At the edge, because the strip is balanced there."
+        ]
+       }
+      ],
+      "parent": "A strip should reach about half its length, 7 or 8 centimetres, before it tips. The strip is balanced when its centre of gravity is over the table edge."
+     },
+     {
+      "id": "ch1s2",
+      "mins": 10,
+      "do": "Try the usual solution. Build from the top. Put the top strip on the second strip so that it sticks out by half its length. Slide both out together over a third strip until the pair is just balanced. Keep adding strips under the stack, each time sliding the whole stack above out until it is just balanced on the strip below. Measure the reach for stacks of 2, 3, 4 and 6 strips.",
+      "say": "Each strip must carry all the strips above it. Where must the centre of gravity of the stack above sit?",
+      "kid": "Build from the top. Slide the stack out over each new strip until it is just balanced. Measure the reach.",
+      "adult": false,
+      "ask": [
+       {
+        "q": "Why do the strips near the bottom stick out less than the strips near the top?",
+        "good": [
+         "Each lower strip carries a heavier stack above it, so the balance point moves closer to its edge.",
+         "The more strips above, the less room the stack has to move out."
+        ]
+       }
+      ],
+      "parent": "On paper the best possible reach is about 7.5 centimetres times (1 + 1/2 + 1/3 + and so on up to 1 divided by the number of strips). That gives about 11 centimetres for 2 strips, 14 for 3, 16 for 4, 18 for 6 and 22 for 10. Real stacks reach somewhat less, because a small slip makes the stack fall, so the figures are a limit and not a target."
+     },
+     {
+      "id": "ch1s3",
+      "mins": 10,
+      "do": "Try a surprising design. Put several strips on the back end of the bottom strip, lying on the table, as a counterweight. Then build the reaching stack with the rest. Compare the reach with the best usual design. Test each design three times and write the reach.",
+      "say": "Can strips that stick out nowhere help the others to reach farther? What are they doing?",
+      "kid": "Put a few strips on the back end as a counterweight. Build the reaching stack. Measure the reach.",
+      "adult": false,
+      "parent": "A counterweight on the table end moves the centre of gravity of the whole stack back over the table, so the front can reach farther. A stack with a counterweight can pass the limit of the usual design."
+     },
+     {
+      "id": "ch1s4",
+      "mins": 4,
+      "do": "Draw the top strip alone in your best stack. Draw the pull of the Earth at its centre of gravity and the normal force of the strip below at the edge of that strip. Say where the normal force sits.",
+      "say": "Where does the push of the strip below act on the top strip? Why there?",
+      "kid": "Draw the top strip. Add the pull of the Earth at its middle and the push from below at the edge.",
+      "adult": false,
+      "think": "Is the stack that reaches farthest always the best stack? What else might matter?"
+     }
+    ],
+    "general": [
+     "Slide one strip out until it just tips, to learn how far one strip can reach.",
+     "Build from the top, sliding the whole stack above out until it is just balanced on each new strip.",
+     "Add strips under the stack one at a time, and measure the reach after each strip."
+    ],
+    "creative": [
+     "Put a few strips on the back end of the bottom strip as a counterweight.",
+     "Make the strips lie in two columns side by side so that the stack is wider.",
+     "Compare strips of thin card with strips of thick card of the same size. Does the weight of a strip change the reach?"
+    ],
+    "your_turn": "Make your own stack. Test it three times. What did you change that made it reach farther? Is there a limit to how far it can reach?"
+   }
+  },
+  {
+   "op": "set",
+   "path": "buy.6.used_in",
+   "value": [
+    "e1"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "buy.1.used_in",
+   "value": [
+    "e1",
+    "e2",
+    "p1",
+    "ch1"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "buy.3.used_in",
+   "value": [
+    "e1",
+    "e2",
+    "p1",
+    "a3"
+   ]
+  }
+ ]
+}

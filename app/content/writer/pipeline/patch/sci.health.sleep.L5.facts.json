@@ -1,0 +1,33 @@
+{
+ "unit": "sci.health.sleep.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Day Curve Test: that dot-tapping counts in children show a visible time-of-day pattern after one practice day. The effect may be small, so the write-up must say 'usually' and use the sleepiness score as backup.",
+    "Body temperature low at about 4 to 5 in the morning and high in the early evening, differing by about half a degree Celsius.",
+    "Human clock about 24 hours 10 minutes (Czeisler 1999). Siffre 1962, about two months in a cave.",
+    "SCN: about 20,000 neurons, smaller than a grain of rice. SCN lesion studies 1972. Ralph 1990 hamster transplant.",
+    "Foster 1991, Provencio 1998, Berson 2002. Light levels in lux for sunlight, cloud, room and phone.",
+    "Melatonin begins about two hours before usual bedtime. Lerner 1958 (Yale, cattle pineal glands). Lewy 1980.",
+    "Roenneberg 2004 sample of about 25,000. Samson 2017 Hadza figures: 33 people, 20 nights, 18 minutes.",
+    "Chang and Czeisler 2014 figures: 12 adults, about 10 minutes, about 1.5 hours. Gradisar and Figueiro views as summarised. (The Brigham Young University 2021 phone study was checked: 167 young adults, no overall difference.)",
+    "Students' Sea Turtle Conservation Network walking Chennai beaches since 1988. Hanle dark sky reserve 2022.",
+    "Jenkins and Dallenbach 1924: the card now says roughly one in ten against roughly half after 8 hours; the exact figures could not be confirmed.",
+    "Rasch 2007: about 97 against 86 in 100. Walker 2002: about 20 in 100 faster. 2017 mouse synapse studies: links nearly a fifth smaller after sleep.",
+    "Zwaka 2015 honeybee study. Medeiros and Ribeiro 2021 octopus sleep.",
+    "Wells 1963 coral count and the 22-hour day about 40 crore years ago. Reindeer study 2010 (Loudon). Kleitman and Richardson 1938.",
+    "International Space Station LED lighting change in 2016. Chrysanthemum night lighting by growers in Tamil Nadu and Karnataka.",
+    "Scripture places: Mandukya 3 to 7, Brihadaranyaka 4.3 (the fish between two banks), Chandogya 8.7 to 8.12, Charaka Sutrasthana 21 on sleep, Marcus Aurelius Meditations 6.42 quoting Heraclitus. Gaudapada's date. The Nyaya view of deep sleep as summarised.",
+    "Dengue and malaria mosquito biting hours. Parijat and rain tree behaviour.",
+    "Game 'Who Is Up Now?' was simulated by program: playing alone, a careful player scores about 10 or 11 of 12; a person should still play it by hand once."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. The routine parts (terms, quiz, worksheets, experiments, games and the rest) are to be written from these cards. No card gives treatment advice. Melatonin as a medicine and medicine timing are explicitly left to doctors. The cards on mismatch, chronotype and light at night say plainly that no child or family is to blame for how they sleep. The lesson 'Sleep and dreams' (Class 4) covers sleep stages, dreams and half-brain sleep, so this lesson points to it once and does not repeat it.\n\nFact check 11 Dec 2026: web sources confirmed the Brigham Young University 2021 phone study and the Cassiopea 2017 paper (a team led by graduate students at Caltech). Softened or corrected: Jenkins and Dallenbach figures, Gaudapada's date, the chrysanthemum growers' places, the skin-cell and athletics lines, the day-length change from day to day, the Monica Gagliano and Stefano Mancuso names (now 'some plant scientists'). The challenge no longer asks a grown-up to cut a steel tumbler. Jokes that made a protein, a bat or the SCN speak were replaced. The remaining items in verify still need a person with the sources."
+  }
+ ]
+}

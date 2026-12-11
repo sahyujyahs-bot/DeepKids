@@ -72,14 +72,14 @@ Someone tells you a phone number, and you repeat it under your breath until you 
 - e.g. If someone speaks to you while you are holding a number, the number is often lost. Working memory holds little and is easily pushed aside.
 - **George Miller, in 1956:** Miller found the number seven again and again in tests of how many digits, letters or tones people could repeat. He called it 'the magical number seven, plus or minus two'.
 - **Nelson Cowan, in 2001:** When people are stopped from silently repeating and from grouping, they hold only about four chunks. Miller's seven was helped along by rehearsing.
-- **Tetsuro Matsuzawa and Sana Inoue, at Kyoto University, in 2007:** A young chimpanzee named Ayumu saw the numbers 1 to 9 flashed on a screen for a fraction of a second and then touched where each had been, in order. He did better than university students. So a large working memory for a glimpse is not a human speciality.
+- **Tetsuro Matsuzawa and Sana Inoue, at Kyoto University, in 2007:** A young chimpanzee named Ayumu saw several of the numbers 1 to 9 flashed on a screen for a fraction of a second and then touched where each had been, in order. He did better than university students. So a large working memory for a glimpse is not a human speciality.
 ### Long-lasting memory comes in different kinds, kept by different parts of the brain · *defined*
 **Definition:** Episodic memory is memory for events you lived through. Semantic memory is memory for facts and meanings. Procedural memory is memory for how to do things.
 
 Remembering your first day at a new school is episodic memory. Knowing that Chennai is on the coast is semantic memory, and you probably cannot say when you learned it. Riding a bicycle is procedural memory, and you cannot put most of it into words. The Canadian psychologist Endel Tulving named the first two in 1972. We know the kinds are separate because of one man. In 1953 Henry Molaison had an operation for severe fits that removed the hippocampus on both sides of his brain. The hippocampus is a curved part deep in the brain. Afterwards he could not form new memories of events or facts. He met the scientist Brenda Milner again and again, and each time he greeted her as a stranger.
 - e.g. In 1962 Brenda Milner asked Henry Molaison to trace a star while watching his hand only in a mirror. He got better every day for three days. Each day he said that he had never done the task before.
 - e.g. Milner's finding showed that skill memory does not need the hippocampus, and memory for events does.
-- e.g. Henry Molaison agreed to be studied for more than fifty years. Much of what is known about memory comes from his patience.
+- e.g. Henry Molaison took part in studies for more than fifty years. Much of what is known about memory comes from his willingness to be studied.
 ### Forgetting is fast at first and then slow, and it is part of a working memory · *defined*
 **Definition:** The forgetting curve is the pattern in which most of what will be forgotten is lost soon after learning, and the rest fades much more slowly.
 
@@ -133,7 +133,7 @@ A changed word is small. In 1995 Elizabeth Loftus and Jacqueline Pickrell tried 
 - e.g. Events that fit a person's life are planted far more easily than events that do not.
 - **Elizabeth Loftus:** With suggestion from a trusted person and some imagining, an ordinary adult can come to remember a whole event that never occurred. Courts and interviewers must therefore take great care not to suggest answers.
 - **Kathy Pezdek, in studies from 1997:** A believable event such as being lost was planted in some people. An unlikely and upsetting one was planted in almost nobody. So the mall study cannot be stretched to every kind of memory.
-- **Researchers who work with survivors of harm, such as Chris Brewin and Bernice Andrews:** The share of people who form a full false memory in these studies has been overstated. Using such studies to doubt people who report real harm does its own serious damage.
+- **Researchers who review these studies, such as Chris Brewin and Bernice Andrews:** In a 2017 review they found that suggested events were accepted by about 47 in 100 people, but only about 15 in 100 formed what looked like a full memory. Other researchers counted again and found about 30 in 100, so the exact share is still argued. None of these studies shows that people's reports of real events cannot be trusted.
 ### Each time a memory is called up it becomes changeable for a while, and is then saved again · *defined*
 **Definition:** Reconsolidation is the saving-again of a memory after it has been brought back, during which the memory can be strengthened or altered.
 
@@ -177,11 +177,11 @@ If every recall rebuilds a memory, then recall should be good practice. It is. I
 ### People have built ways to keep a memory exact: the recitation methods of the Vedas · *defined*
 **Definition:** An oral tradition is knowledge kept and passed on by speaking and listening, without writing.
 
-If ordinary memory keeps the gist and loses the words, how did people keep long texts exact before writing was common? In India, reciters of the Vedas solved this with method. The Rig Veda has more than ten thousand verses. A student first learns the running text. Then the student learns the same text as separate words. Then in pairs: first and second word, second and third. Then in more complicated weaves, forwards and backwards, called jata and ghana. A slip in one pattern shows up against the others, as a wrong sum shows up when checked another way. The words were carried by their sound and order, and not by their gist. UNESCO placed the tradition of Vedic chanting on its list of the world's heritage in 2008.
-- e.g. For most of history this training was open only to boys of some castes. That was a rule of society and had no basis in anyone's ability to remember.
+If ordinary memory keeps the gist and loses the words, how did people keep long texts exact before writing was common? In India, reciters of the Vedas solved this with method. The Rig Veda has more than ten thousand verses. A student first learns the running text. Then the student learns the same text as separate words. Then in pairs: first and second word, second and third. Then in more complicated weaves, forwards and backwards, called jata and ghana. A slip in one pattern shows up against the others, as a wrong sum shows up when checked another way. The words were carried by their sound and order, and not by their gist. UNESCO placed the tradition of Vedic chanting on its list of the Intangible Cultural Heritage of Humanity in 2008.
+- e.g. For most of history this training was handed down mainly to boys and men of the Brahmin caste. Girls, women and people of other castes were shut out by rules of society, though some women and people of other communities learn it today. The rule had no basis in anyone's ability to remember.
 - e.g. Aboriginal peoples of Australia carry stories of a time when the sea was lower and the coast lay farther out. In 2016 Patrick Nunn and Nicholas Reid matched 21 such stories to sea levels of more than 7,000 years ago.
 - e.g. Tamil villuppattu singers and Manipuri storytellers hold hours of verse with the help of rhythm, tune and a fixed order of scenes.
-- **Scholars of the Vedas such as Frits Staal:** The weaving patterns work like the checking codes used in computers today. Staal held that the tradition treated the text as pure sound to be preserved, apart from meaning.
+- **Scholars of the Vedas such as Frits Staal:** Some scholars compare the weaving patterns to the checking codes used in computers today. Staal held that the tradition treated the text as pure sound to be preserved, apart from meaning.
 - **Scholars of oral epics such as Albert Lord, in 1960:** Most oral traditions do not keep words exact. Singers of long epics rebuild the song each time from stock phrases and scenes, as Bartlett's students rebuilt a story. Word-for-word keeping, as in Vedic chanting, is rare and takes special method.
 ### Memory is also kept outside the head: in writing, in phones and in other people · *debated*
 **Definition:** External memory is information kept outside a brain, in marks, objects, machines or other people, that a person can call on.
@@ -196,12 +196,12 @@ A shopping list remembers for you. So do a calendar, a knotted string, a phone a
 ### Other animals remember events, places and each other, and how like ours their remembering is remains open · *debated*
 **Definition:** Episodic-like memory is the name scientists use when a non-human animal shows that they remember what happened, where and when.
 
-Endel Tulving, who named episodic memory, held for years that only people can travel back in mind to a past event. In 1998 Nicola Clayton and Anthony Dickinson tested western scrub jays. The birds hid wax worms, which they love but which spoil within days, and peanuts, which keep. Given a choice after four hours, the jays went to where they had hidden worms. After five days, they went to the peanuts. They remembered what they had hidden, where and how long ago. A Clark's nutcracker, a bird of North American mountains, buries tens of thousands of seeds in thousands of spots each autumn and finds most of them months later, under snow. Elephant families are led by the oldest female, and families with older leaders respond better to danger.
+Endel Tulving, who named episodic memory, held for years that only people can travel back in mind to a past event. In 1998 Nicola Clayton and Anthony Dickinson tested western scrub jays. The birds hid wax worms, which they prefer but which spoil within days, and peanuts, which keep. Given a choice after four hours, the jays went to where they had hidden worms. After five days, they went to the peanuts. They remembered what they had hidden, where and how long ago. A Clark's nutcracker, a bird of North American mountains, buries tens of thousands of seeds in thousands of spots each autumn and finds most of them months later, under snow. Elephant families are led by the oldest female, and families with older leaders respond better to danger.
 - e.g. In 2001 Karen McComb's team in Kenya found that elephant families with older matriarchs were better at telling the calls of familiar elephants from those of strangers.
 - e.g. Honeybees remember the time of day at which a flower gives nectar, and return at that hour.
 - e.g. The lesson on thinking and memory for Class 3 describes memory in plants and in living beings without brains.
 - **Endel Tulving:** The jays show memory of what, where and when. That does not show that a jay re-lives the moment as a person does. Without language, he argued, we cannot know.
-- **Nicola Clayton:** The same standard should be applied to all animals. We accept that a small child remembers events before the child can say so. The behaviour of the jays is the same kind of evidence.
+- **Researchers such as Nicola Clayton:** The same standard should be applied to all animals. We accept that a small child remembers events before the child can say so. The behaviour of the jays is the same kind of evidence.
 ### Indian thinkers argued over whether memory is a source of knowledge · *idea*
 **Definition:** In Indian philosophy, smriti is the word for memory, and a pramana is a trusted way of coming to know something.
 
@@ -223,7 +223,7 @@ For a long time courts treated a confident eyewitness as the best evidence there
 
 If your memories are rebuilt each time, and your memories are what make you 'you', what are you? In 1694 the English philosopher John Locke wrote that a person is the same person as far back as their memory reaches. In 1785 the Scottish philosopher Thomas Reid found a hole in this. An old general remembers being a young officer. The young officer remembered being a boy. The general has forgotten the boy. So is the general the boy, or not? Real lives test the idea too. In 1985 an illness destroyed the hippocampus of the British musician Clive Wearing. He cannot keep a new memory for more than some seconds. He still knows and loves his wife Deborah, and he can still conduct a choir.
 - e.g. People living with dementia lose many memories. Those who care for them say that the person's ways of loving, joking and enjoying music often remain. They are still someone, and are owed the same respect.
-- e.g. In 2006 James McGaugh's team described a woman, Jill Price, who can recall almost every day of her life since her teens. A 2013 study found that people with this ability still form false memories like everyone else.
+- e.g. In 2006 James McGaugh's team described a woman who can recall almost every day of her life since her teens. A 2013 study found that people with this ability still form false memories like everyone else.
 - **John Locke, in his Essay Concerning Human Understanding, second edition, 1694:** Sameness of person lies in sameness of consciousness, reaching back through memory. What I cannot remember doing, in his view, was not done by this person.
 - **The Buddha's teaching of anatta, as given in the Milindapanha, a Pali text of about 2,000 years ago:** The monk Nagasena tells King Milinda that a person is like a flame burning through the night. The flame of the last watch is neither the same as the flame of the first watch nor another one. There is a continuing stream, with no fixed self inside it.
 - **Advaita Vedanta:** Memories come and go, so they cannot be what you are. What you are is the awareness to which every memory, true or false, appears.
@@ -247,7 +247,7 @@ If your memories are rebuilt each time, and your memories are what make you 'you
   Against: Some repeats of Sparrow's study found weaker effects. People have always shared memory with books and with each other, and the freed attention can go to other thinking. The same alarm was raised about writing.
 - **Only people have true memory of past events. Other animals only learn rules.** (Endel Tulving, for much of his career; *debated*)  
   For: Re-living a past moment as 'mine' cannot be shown without language. What-where-when behaviour could come from a sense of how stale a memory is, without any re-living.  
-  Against: Scrub jays, rats, apes and cuttlefish pass the tests that were set. Demanding language rules out every non-human animal before the test begins. Tulving himself softened his view late in life.
+  Against: Scrub jays, rats, apes and cuttlefish pass the tests that were set. Demanding language rules out every non-human animal before the test begins.
 - **Everything a person has ever experienced is permanently recorded in the brain, and could be recovered with the right method.** (Wilder Penfield in the 1950s, and a common belief since; *rejected*)  
   For: Penfield's patients reported vivid scenes when the brain was stimulated. Forgotten things do sometimes return with a strong cue.  
   Against: Penfield's reports were rare and dreamlike. Experiments since Bartlett show that people rebuild memories. No method has ever recovered a checkable complete record.
@@ -257,7 +257,7 @@ We have been learning that a memory is built again each time it is called up. No
 
 **Deep truth.** In the Word Nobody Said Test, a grown-up may have ticked a word you never read out, and felt sure. Their brain had kept the meaning of the list and built the words again from it. The true words and the built word felt the same to them. So remembering is something a mind does now, with what was kept and what is known today.  
 *Habit it breaks:* We speak of 'my memories' as things we have, stored safely like photographs in a box. That label makes the past look finished and separate from the person who is remembering it today.  
-*Evidence:* The ticks on your sheet. Most grown-ups tick at least one of the four words that were never read, and many rate that tick 'very sure'. If your grown-up ticked none, that is a result too, and it does happen. Try a second person, or a longer wait before the ticking.
+*Evidence:* The ticks on your sheet. In studies with similar lists, many grown-ups tick at least one of the left-out words, and some rate that tick 'very sure'. Your lists are new, so your result may differ. If your grown-up ticked none, that is a result too, and it does happen. Try a second person, or a longer wait before the ticking.
 
 - *who am i:* The story of your life is not kept in one piece somewhere. You build it each time you tell it, from traces and from who you are now. So the one who remembers is always present, here and awake. You can ask who that one is.
 - *what is life:* Every living being carries their past in their present form. A flatworm, a scrub jay and a reciter of verses are each changed by what happened and use the change later. Remembering is one of the things life does, in many kinds of bodies.
@@ -378,13 +378,13 @@ Outside, the new coconut palms planted after the cyclone were already taller tha
   *Parent does:* Copy the four lists onto four cards. List 1: umbrella, cloud, puddle, wet, thunder, drizzle, mud, storm, flood, drops. List 2: ripe, juicy, summer, pulp, pickle, stone, tree, yellow, slice, Alphonso. List 3: platform, ticket, whistle, track, coach, station, engine, seat, luggage, window. List 4: cup, steam, teapot, leaves, milk, ginger, biscuit, stall, saucer, sip. Then copy the 24-word sheet.  
   *Parent says:* You will be the scientist today. Read four lists to a grown-up. Then see which words they say they heard. What do you guess?  
   *Child mode:* Copy the four lists onto cards. Copy the 24-word test sheet. Write your guess.
-  - Ask: How many of the four left-out words will the grown-up tick? (good: Any guess with a reason. Many children guess none. Studies of similar lists find that people often tick most of them.)
+  - Ask: How many of the four left-out words will the grown-up tick? (good: Any guess with a reason. Many children guess none. Studies of similar lists find that people often tick many of them.)
   - Note: The left-out words are rain, mango, train and tea, and are on no list. The 24-word sheet, in this order: cloud, chair, mango, platform, button, cup, ripe, thunder, pencil, tea, ticket, river, wet, school, rain, pickle, plate, engine, train, ginger, basket, teapot, pulp, shoe. The child's own memory is never tested here. These Indian lists are new and untried. If they do not work, use the backup lists in the next steps. Do not tell the grown-up what the test is about.
 - **s2 (12 min)**  
   *Parent does:* Ask a grown-up to sit quietly and listen. Read list 1 aloud, one word about every 2 seconds. Then read list 2, list 3 and list 4. Say nothing else. Do not say the left-out words.  
   *Parent says:* Listen carefully. I will read four lists, one word at a time. Please do not say anything until I finish.  
   *Child mode:* Read list 1, then list 2, list 3 and list 4. One word every 2 seconds.
-  - Note: Practise once alone first. Ten words take about 20 seconds. Read in the same voice, without stress on any word. Backup: the lists for 'sleep' are bed, rest, tired, dream, pillow, night, blanket, yawn, snore, nap. The lists for 'needle' are thread, pin, eye, sewing, sharp, point, thimble, prick, stitch, cloth. These two are from published studies, and you may swap them for lists 1 and 2. Then change the sheet to match.
+  - Note: Practise once alone first. Ten words take about 20 seconds. Read in the same voice, without stress on any word. Backup: the lists for 'sleep' are bed, rest, tired, dream, pillow, night, blanket, yawn, snore, nap. The lists for 'needle' are thread, pin, eye, sewing, sharp, point, thimble, prick, stitch, cloth. These two are adapted from lists used in published studies, and you may swap them for lists 1 and 2. Then change the sheet to match.
 - **s3 (10 min)**  
   *Parent does:* Chat for two minutes about something else, such as a favourite food. Then give the sheet. Ask the grown-up to tick each word they heard. Beside each tick, write 1, 2 or 3 for how sure they are.  
   *Parent says:* Now a chat for two minutes. Then a sheet of words. Tick the ones you heard. Mark how sure you are.  
@@ -395,7 +395,7 @@ Outside, the new coconut palms planted after the cyclone were already taller tha
   *Parent does:* Score the sheet. Count the read words ticked, the unrelated words ticked and the left-out words ticked. Write the numbers in the results table. Then tell the grown-up what the test was about.  
   *Parent says:* Count each kind of tick. Which kind was ticked most? Which were ticked rarely?  
   *Child mode:* Score the sheet. Fill in the table. Explain the test.
-  - Ask: How many of the four left-out words were ticked, and how sure was the grown-up? (good: Often two to four, and often with a 2 or 3. A good answer states the number and the sureness.)
+  - Ask: How many of the four left-out words were ticked, and how sure was the grown-up? (good: Perhaps two or three, though these new lists are untested. A good answer states the number and the sureness.)
   - Note: Studies with similar lists often find that many people tick most left-out words with good confidence. Unrelated words are ticked rarely. If the grown-up ticked a left-out word, say clearly that it shows a brain that is good at meaning. It does not show a poor memory.
 - **s5 (5 min)**  
   *Parent does:* Test a second grown-up, by phone if you like, using the same lists and sheet. Compare the two results.  
@@ -416,7 +416,7 @@ Outside, the new coconut palms planted after the cyclone were already taller tha
 ### a1 · Chunk it: one string or two chunks? (20 min)
 - **record:** A table with the digit strings, whether the grown-up repeated each one correctly, and how many chunks they used.
 - **a1s1 (8 min)**  
-  *Parent does:* Read 984001234567 to the grown-up, one digit about every second, with no breaks. Ask the grown-up to say it back at once. Write if it was right.  
+  *Parent does:* Read 849302715684 to the grown-up, one digit about every second, with no breaks. Ask the grown-up to say it back at once. Write if it was right.  
   *Parent says:* I will read twelve digits. Say them back when I stop. Do not write them.  
   *Child mode:* Read the twelve digits in a steady voice. Ask the grown-up to repeat them.
   - Ask: Was the string repeated correctly? (good: Often not. Twelve digits in one string is more than working memory holds easily.)
@@ -455,7 +455,7 @@ Outside, the new coconut palms planted after the cyclone were already taller tha
   *Parent says:* Is the last person careless? What was their brain doing?  
   *Child mode:* Say why the gist stayed. Say what the brain did with the rest.
   - Note: The retellers are not careless. They rebuild the story from the gist and from what they know of how stories go.
-  - Think: If a story you love has been told a hundred times in a family, how much of it do you think is exactly as it was at first? How could you find out?
+  - Think: If a story you love has been told a hundred times in a household or a village, how much of it do you think is exactly as it was at first? How could you find out?
 ### a3 · Weave a line the Vedic way (25 min)
 - **record:** The line written in the three patterns, with the slip you found marked.
 - **a3s1 (5 min)**  
@@ -485,7 +485,7 @@ Outside, the new coconut palms planted after the cyclone were already taller tha
 - **record:** A table with the number of words recalled from each list on day 2, and which method was used.
 - **schedule:** day 1: Teach both lists by two methods, then do something else. (35 min); day 2: Test the grown-up on both lists and compare. (15 min)
 - **p1s1 (35 min)**  
-  *Parent does:* Write List A: teapot, drum, basket, orange, pillow, river, button, lamp. Write List B: spoon, mirror, tiger, bucket, pencil, sandal, lantern, coconut. Toss a coin to decide which list gets which method. Method 1: the grown-up reads the card four times. Method 2: the grown-up reads the card once. Then the grown-up closes it and says as many words as they can. Do this three times. After each time, tell them any words they missed.  
+  *Parent does:* Write List A: teapot, drum, basket, orange, pillow, river, button, lamp. Write List B: spoon, mirror, tiger, bucket, pencil, sandal, lantern, coconut. Toss a coin to decide which list gets which method. Method 1, reading again: the grown-up reads that list's card four times in all, and says nothing back. Method 2, calling it up: the grown-up reads that list's card once, then closes it and says as many words as they can. They do this three times in all, and after each time you tell them any words they missed. Do one list after the other, with a short break between.  
   *Parent says:* Today we will help you learn two lists in two ways. Tomorrow I will test you.  
   *Child mode:* Toss a coin to choose a method for each list. Teach both lists.
   - Ask: Which method do you think will make the words last, and why? (good: Any guess with a reason. Many people guess reading again.)
@@ -554,7 +554,7 @@ Outside, the new coconut palms planted after the cyclone were already taller tha
    **Answer:** A strip of three boxes: the main events stay, while some details (colour, number, a small object) change or drop out.. *Why:* A retelling keeps the gist and rebuilds the details from what the teller knows.
 11. (perspective) Does writing and having a phone weaken memory?  
    **Answer:** Answers vary. A strong answer notes that people may remember where to find facts, and that later studies found the effect weaker. Neither view is marked right.. *Why:* Scientists still argue about how large the effect is. Both views have evidence.
-12. (count) The digits 984001234567 are grouped in threes. How many chunks is that?  
+12. (count) A 12-digit number is written in groups of three. How many chunks is that?  
    **Answer:** 4. *Why:* 12 ÷ 3 = 4 chunks. Working memory holds about four chunks, so this is easier than twelve single digits.
 13. (mcq) A girl wants to learn 20 new words for a test in a week. Which plan is best?  
    Options: Read all 20 once for two hours tonight / Test herself on a few words each day / Read them 10 times just before the test  
@@ -699,7 +699,7 @@ Outside, the new coconut palms planted after the cyclone were already taller tha
 
 ## Spotted around us
 - At home, notice the habit of reaching for a light switch or a tap. Notice what happens in a place you do not know well.
-- At a family gathering, listen to a story told many times. Notice if two people tell it differently, and which details differ.
+- At a gathering of relatives or neighbours, listen to a story told many times. Notice if two people tell it differently, and which details differ.
 - On a bus or at a station, watch how people use cues, such as a seat number or a platform sign, to help them remember.
 - Look at how a shopkeeper keeps a list, a ledger or a register. Notice what is written down and what is kept in the head.
 - Listen to a song you have not heard for a long time. Notice what comes back and what does not, and what cued it.
@@ -723,18 +723,18 @@ Outside, the new coconut palms planted after the cyclone were already taller tha
 - If an animal remembers where she hid her food, do you think she remembers it like you remember a birthday? What would you want to find out?
 
 ## Jokes
-- Why did the memory go to the library? *It wanted to be checked out and then rebuilt by the librarian.*
-- What did the habit say to the old light switch? *Nothing. My hand reached for it anyway, in the dark, in the wrong house.*
-- Why is a chunk a good friend to working memory? *It carries ten digits as two and still has room for lunch.*
-- Why did the false memory sit in the front row? *It always turns up uninvited, but the list pointed at it.*
-- What does a hippocampus eat for breakfast? *An event for the first course and a fact for dessert.*
+- Why do people say a name is on the tip of the tongue? *Because the name is kept, and the bringing back is the part that is stuck.*
+- How many chunks are in the number 98400 12345? *Two, which leaves plenty of room in working memory for ordering lunch.*
+- What is the surest way to remember a shopping list? *Write it down. Then remember where you put the list.*
+- Why does a hand go to the wrong wall in a new house? *A habit works without asking, and it still has the old house's address.*
+- When is the best time to study for a test? *A little each day, because a memory called up on three days lasts longer than one read three times tonight.*
 - How do you stop a forgetting curve from falling? *You cue it and call it up three days in a row.*
-- Why did the notebook feel important? *It was keeping the part of the memory that the head had let go of.*
+- What does a notebook do for a busy head? *It keeps the part of the memory that the head has let go of, and asks only for a pencil.*
 - What is a reciter's favourite weave? *The jata, because the words go forwards and backwards and still arrive on time.*
 
 ## Connected maths
 - A list has 24 items. Ebbinghaus found that about 4 parts in 10 were lost after 20 minutes, and about 2 parts in 3 after a day. How many items out of 24 remain after 20 minutes, and after a day? **About 14 after 20 minutes and about 8 after a day.**. After 20 minutes, 4 parts in 10 are lost, so 6 parts in 10 remain: 24 × 6 ÷ 10 = 14.4, or about 14. After a day, 2 parts in 3 are lost, so 1 part in 3 remains: 24 ÷ 3 = 8. (queues `math.fractions.ratio-and-proportion.L4`)
-- Readers kept 40 parts out of 100 after a week and recallers kept 61 parts out of 100. For a text of 250 parts, how many does each group keep? How many more does the recall group keep? **Readers 100. Recallers roughly 152, so roughly 52 more.**. Readers: 250 × 40 ÷ 100 = 100. Recallers: 250 × 61 ÷ 100 = 152.5, which we round to 152. The difference is 52. (queues `math.fractions.ratio-and-proportion.L4`)
+- Readers kept 40 parts out of 100 after a week and recallers kept 61 parts out of 100. For a text of 250 parts, how many does each group keep? How many more does the recall group keep? **Readers 100. Recallers about 152, so about 52 more.**. Readers: 250 × 40 ÷ 100 = 100. Recallers: 250 × 61 ÷ 100 = 152.5, which is about 152 or 153. The difference is about 52. (queues `math.fractions.ratio-and-proportion.L4`)
 
 ## Song
 Rebuilt Every Time (sci.mind.L5): Topic-level song

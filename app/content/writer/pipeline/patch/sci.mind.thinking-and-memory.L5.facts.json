@@ -1,0 +1,39 @@
+{
+ "unit": "sci.mind.thinking-and-memory.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The four custom word lists must be tried on several adults to confirm that they produce the left-out word often. The published lists are in American English, and the Indian ones are new.",
+    "Miller 1956 and Cowan 2001. Ayumu study 2007 and the comparison with students.",
+    "Henry Molaison: operation 1953, both hippocampi, Milner's mirror-drawing study 1962, three days, studied for more than fifty years.",
+    "Ebbinghaus 1885 figures: about four in ten lost at 20 minutes, about two in three at one day. Shereshevsky and Luria, about thirty years.",
+    "Bartlett 1932: 'The War of the Ghosts' as a Chinook story, and the changes reported.",
+    "Loftus and Palmer 1974: about 34 and 41 miles per hour, about one in three against one in seven for glass.",
+    "Deese 1959, Roediger and McDermott 1995. Developmental reversal: children fooled less often than adults on these lists.",
+    "Neisser and Harsch: next morning, two and a half years, about a quarter wrong on every main point. Talarico and Rubin. Wixted and Wells 2017. Brown and Kulik 1977.",
+    "Loftus and Pickrell 1995: 6 of 24. Pezdek 1997. (The 2023 Irish repeat, 35 in 100, and the Brewin and Andrews 2017 figures, 15 in 100 full memories and 47 in 100 accepted, were checked. Other researchers dispute the 15.)",
+    "Nader, Schafe and LeDoux 2000. The 1968 study by Lewis's team.",
+    "Schacter and Addis 2007. Hassabis and Maguire 2007 beach task. Clayton 2007 breakfast planning in scrub jays.",
+    "Lashley, Hebb 1949, Bliss and Lømo 1973, Liu and Ramirez 2012 and 2013, Shomrat and Levin 2013, Glanzman 2018.",
+    "Graybiel's rat maze recordings. Wood 2002: about four in ten daily actions.",
+    "Roediger and Karpicke 2006: about 61 against 40 after a week, four readings against one reading and three recalls. Bee spaced-learning finding.",
+    "Vedic recitation: more than ten thousand verses in the Rig Veda, the pada, krama, jata and ghana patterns, UNESCO 2008. Staal's and Lord's views. The wording on who was taught (Brahmin boys and men; some women and others today) should be read by someone from the tradition.",
+    "Nunn and Reid 2016: 21 stories, more than 7,000 years.",
+    "Phaedrus passage and date. Sparrow 2011 and later repeats. Wegner 1985. Clark and Chalmers 1998. Khipu.",
+    "Clayton and Dickinson 1998: four hours and five days. Clark's nutcracker cache numbers. McComb 2001. Tulving's later softening of his view.",
+    "Yoga Sutra 1.6, 1.11 and 1.12 to 1.14. Nyaya on memory not being a pramana. Jain view and Akalanka's date. Samskara.",
+    "Innocence Project figure of about seven in ten. Fisher and Geiselman 1984.",
+    "Locke 1694 second edition. Reid 1785 officer example. Clive Wearing 1985. McGaugh 2006 and Patihis 2013 with 20 people. Milindapanha lamp passage.",
+    "Penfield and the 1980 review by Loftus and Loftus. Maguire 2000 with 16 drivers and the later trainee study. Rasch 2007.",
+    "Theaetetus wax passage and date. Augustine, Confessions book 10."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. The routine parts are to be written from these cards. The main investigation makes the child the experimenter and a grown-up the one tested, so the child's own memory is never put under pressure. Every card that mentions errors says that they are how a healthy memory works. The card on rich false memories says plainly that most memories of important events are right in their main points and that a child who is worried about something should tell a trusted grown-up. Later helpers must keep that line. Memory loss and dementia are described kindly, with no advice. The lessons on habits (Class 4), on sleep (Class 5) and on thinking and memory (Class 3) are each pointed to once and not repeated.\n\nFact check 11 Dec 2026: web sources confirmed the Irish repeat of the lost-in-the-mall study (35 in 100) and the Brewin and Andrews review figures, and that Cyclone Gaja felled tens of lakhs of coconut trees. Corrected or softened: the Ayumu description, the Brewin and Andrews view (their 15 in 100 is disputed), 'which they love', the line that Tulving softened his view, Jill Price's name, the caste wording on Vedic training, the 'checking codes' comparison, the maths rounding. The digits in the chunking activity no longer hold a 1234567 run. The project now says exactly what 'read again' and 'call it up' mean. The line that most memories of important events are right, and that a worried child tells a trusted grown-up, is kept in the false-memory card, the test, the warm-up quiz and the challenge worksheet. The remaining items in verify still need a person with the sources."
+  }
+ ]
+}
