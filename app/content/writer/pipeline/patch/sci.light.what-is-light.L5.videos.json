@@ -1,0 +1,38 @@
+{
+ "unit": "sci.light.what-is-light.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Single Photon Interference",
+    "channel": "Veritasium",
+    "mins": 6,
+    "youtube": "GzbKb59my3U",
+    "why": "Single particles of light build up the bands of a double-slit pattern, one dot at a time."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Sir Jagadish Chandra Bose: A pioneer in wireless communication",
+    "channel": "DD India",
+    "mins": 3,
+    "youtube": "Y0QQKjokKIU",
+    "why": "Doordarshan explains how J. C. Bose made and tested short radio waves in India."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Photoelectric Effect Explained in Simple Words for Beginners",
+    "channel": "Science ABC",
+    "mins": 4,
+    "youtube": "H-FyOpURPXI",
+    "why": "Bright red light does not free electrons from a metal, but dim violet light does, and this explains why."
+   }
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "unit": "sci.light.refraction.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "The Visual System: How Your Eyes Work",
+    "channel": "National Eye Institute, NIH",
+    "mins": 2,
+    "youtube": "TY1giZgddAs",
+    "why": "The eye bends light at its clear front and its lens, and the lens changes shape to focus."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How to assemble your Foldscope",
+    "channel": "Foldscope Instruments",
+    "mins": 11,
+    "youtube": "L-tFJRGQBIo",
+    "why": "A paper microscope gets its strong magnification from one tiny glass ball, set into the folds."
+   }
+  }
+ ]
+}

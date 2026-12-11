@@ -1,0 +1,38 @@
+{
+ "unit": "sci.states.crystals.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "What is X-Ray Crystallography?",
+    "channel": "Science Museum",
+    "mins": 3,
+    "youtube": "M4Wf_JT60rI",
+    "why": "A crystal scatters X-rays into a pattern of spots, and scientists read the pattern to find the shape."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "The exceptional life of Dorothy Crowfoot Hodgkin | BBC Ideas",
+    "channel": "BBC Ideas",
+    "mins": 5,
+    "youtube": "VtDU2eVvb6o",
+    "why": "Dorothy Crowfoot Hodgkin used X-ray pictures of crystals to work out the shapes of medicines."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Is Glass a Liquid?",
+    "channel": "Veritasium",
+    "mins": 7,
+    "youtube": "c6wuh0NRG1s",
+    "why": "Glass is not a true crystal, because its atoms are jumbled, and this video explains why."
+   }
+  }
+ ]
+}

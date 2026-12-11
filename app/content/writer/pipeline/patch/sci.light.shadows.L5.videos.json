@@ -1,0 +1,38 @@
+{
+ "unit": "sci.light.shadows.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "SAMRAT YANTRA (SUNDIAL)",
+    "channel": "Govt. Jiwaji Observatory Ujjain, M.P.",
+    "mins": 2,
+    "youtube": "17JYpCQiNIU",
+    "why": "A government observatory shows the Samrat Yantra, a large Indian sundial that reads the time from its shadow."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Calculating Noon Sun Angle",
+    "channel": "Marcos Luna",
+    "mins": 7,
+    "youtube": "5wa2R4z1fss",
+    "why": "A noon shadow is used to work out how high the Sun is, and from that a place's latitude."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Why India Needs More Than One Time Zone | Explained",
+    "channel": "Pulse",
+    "mins": 8,
+    "youtube": "etJHgPNUz1M",
+    "why": "The case for and against one clock time for the whole of India is set out."
+   }
+  }
+ ]
+}

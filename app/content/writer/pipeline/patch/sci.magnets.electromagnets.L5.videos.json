@@ -1,0 +1,38 @@
+{
+ "unit": "sci.magnets.electromagnets.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "What Oersted Discovered with his Compass",
+    "channel": "National MagLab",
+    "mins": 3,
+    "youtube": "RwilgsQ9xaM",
+    "why": "A compass needle turns near a wire carrying current, which shows a magnetic field round the wire."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How does an Electric Motor work? (DC Motor)",
+    "channel": "The Engineering Mindset",
+    "mins": 4,
+    "youtube": "1AaUK6pT_cE",
+    "why": "A coil of wire turns in a magnetic field, and the commutator swaps the current to keep it going."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "The Lorentz Force",
+    "channel": "National MagLab",
+    "mins": 2,
+    "youtube": "nRDVm5rn_2A",
+    "why": "A magnetic field bends a beam of charged particles into a curve."
+   }
+  }
+ ]
+}

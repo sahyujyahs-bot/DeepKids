@@ -1,0 +1,38 @@
+{
+ "unit": "sci.forces.normal-force.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Normal force || Visual Explanation || Types of forces || PART 3 ||  Physics ||",
+    "channel": "Visual Learning",
+    "mins": 2,
+    "youtube": "Ui0YZv58DPc",
+    "why": "Normal force is the push a surface gives at a right angle, and this short visual shows it in a force diagram."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How Space Exploration Affects Astronauts' Bones",
+    "channel": "NASA Video",
+    "mins": 2,
+    "youtube": "NMZDhJiKw3k",
+    "why": "NASA explains how astronauts lose bone strength when the floor stops pushing up on their bodies."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Einstein's Gravity",
+    "channel": "ScienceClic English",
+    "mins": 3,
+    "youtube": "Avhs78WjhVY",
+    "why": "Einstein's idea of gravity is shown in simple terms, including why a falling person feels weightless."
+   }
+  }
+ ]
+}
