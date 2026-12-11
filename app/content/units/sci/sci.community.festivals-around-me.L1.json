@@ -1,0 +1,622 @@
+{
+ "id": "sci.community.festivals-around-me.L1",
+ "title": "Festivals around me: lights, colours, food and sharing",
+ "level": 1,
+ "summary": {
+  "text": "Break one murukku in two, and each person gets half. Sing one song to two people, and each person hears the whole song. Why does one kind of sharing leave less, and the other does not? In this lesson you test both kinds at home, and you meet the festivals of India's many seasons, regions and faiths. You also find out how to care for people, other animals and the place when a festival comes.",
+  "art": "A terrace at dusk with a ring of marigold petals, a paper star lit by a torch, a plate of murukku halves and people of different ages sitting together."
+ },
+ "intro": {
+  "hook": "Think of a day when your street or your building looked, sounded and smelt different from other days. What was different? Who was there?",
+  "text": "On some days many people do the same things together. They put up lights. They draw patterns on the floor. They cook food that is made only on that day. They sing, they visit and they give. Such a day is called a festival. India has a great many festivals, and each family keeps different ones. Some families keep none. Today you will look at what festivals share, and you will test what happens to a thing when it is shared.",
+  "art": "A lane seen from above on an ordinary day and on a festival day, side by side: the second has a floor pattern, a string of small lights and neighbours carrying covered plates."
+ },
+ "outcomes": [
+  "I can say what a festival is: a day or days when many people gather, remember, eat, sing and share.",
+  "I can name festivals from different seasons, regions and faiths of India, and say one thing people do at each.",
+  "I can point to five things many festivals share: lights, colours, food, music and giving.",
+  "I can test which shared things leave less for each person and which do not, and say what I found.",
+  "I can say how to keep lights safe: a flame is lit only by a grown-up, and my own light is a torch.",
+  "I can say who needs quiet at a festival, including babies, people who are ill, dogs and birds.",
+  "I can leave a festival place as clean as it was before.",
+  "I can ask a friend which festivals they keep, and not guess."
+ ],
+ "explanations": [
+  {
+   "concept": "A festival is a day or days when many people gather, remember, eat, sing and share",
+   "status": "defined",
+   "definition": "A festival is a special day, or a few days, that many people keep together. They gather, remember something, eat special food, make music and share.",
+   "description": "On most days, each home does its own work. On a festival day, many homes do the same things on the same day. People gather, which means they come together in one place. They remember something that matters to them. They cook and eat food kept for that day. They sing, play drums or dance. They share with others. A birthday has some of these things too. A festival is different because a whole street, town or people keeps the day together.",
+   "examples": [
+    "At Pongal in Tamil Nadu, families cook new rice with milk and jaggery in a pot, often out in the open.",
+    "At Eid, people pray together in the morning and then visit each other's homes to eat.",
+    "At Onam in Kerala, neighbours sit in long rows and eat a feast from banana leaves.",
+    "At Christmas, people sing songs called carols, some of them from door to door.",
+    "At Bihu in Assam, young people dance in open fields to the beat of the dhol, a drum."
+   ],
+   "perspectives": [
+    {
+     "who": "Families who keep a festival as part of their faith",
+     "explanation": "For them the festival is first a day to thank and to pray. The food, the lights and the music come after that."
+    },
+    {
+     "who": "Émile Durkheim, a French thinker, in a book of 1912",
+     "explanation": "He wrote that the gathering itself is the centre of a festival. When people do the same things side by side, they feel part of something larger than one person."
+    },
+    {
+     "who": "Families who follow no religion, and families of one faith who join another faith's day",
+     "explanation": "Many of them still cook, visit and share on festival days. For them a festival is a day for neighbours and friends."
+    }
+   ],
+   "art": "Five small pictures in a row: people walking towards one place, an elder telling a story, a shared plate, a drum, and two hands passing a covered bowl.",
+   "context": "This card says what a festival is. Every later card looks at one part of it."
+  },
+  {
+   "concept": "A festival comes back, most of them once every year",
+   "status": "defined",
+   "definition": "A festival is kept again and again on its own day. A calendar is the count of days that tells people when that day has come.",
+   "description": "A festival is not kept once and then forgotten. It comes back. People know when, because they count days with a calendar. Many calendars count by the Sun and the seasons. By these, Pongal comes in the middle of January every year, and Christmas comes on 25 December. Some calendars count by the Moon. Eid follows the Moon. So Eid comes about 10 or 11 days earlier each year. Over many years, Eid moves through the hot months, the rainy months and the cold months.",
+   "examples": [
+    "A child who is seven years old has lived through seven Republic Days, one each year on 26 January.",
+    "Buddha Purnima is kept on a full Moon night in April or May. A full Moon is the night when the Moon looks like a whole round disc.",
+    "Deepavali falls on a new Moon night in October or November. A new Moon is the night when the Moon cannot be seen.",
+    "Onam comes in August or September, at the end of the heavy rains in Kerala."
+   ],
+   "perspectives": [],
+   "one_view": "That festivals return on days fixed by a calendar is a plain record. How the Sun and the Moon set these days is taught in the lesson on festivals of the sky and seasons.",
+   "art": "A ring of twelve month-boxes with small festival pictures placed around the year, and a Moon that slides a little earlier on each of three rings.",
+   "context": "This card shows that a festival returns each year, and that a calendar tells people when."
+  },
+  {
+   "concept": "Many festivals mark a season, most often a harvest",
+   "status": "defined",
+   "definition": "A harvest is the time when a ripe crop is cut and brought in. Many festivals are kept when a harvest is done or when a new season begins.",
+   "description": "Why do so many festivals come at fixed times of the year? Food plants grow by the seasons. A farmer sows seeds, waits for months and then cuts the ripe crop. This cutting is called the harvest. After a harvest there is new grain and a little rest. So people gather then to give thanks and to eat. The same harvest time has different festivals in different parts of India. Each region gives its own name and its own ways to the day.",
+   "examples": [
+    "In the middle of January the rice is in. Tamil Nadu keeps Pongal, Karnataka and Andhra Pradesh keep Sankranti, Punjab keeps Lohri, and Assam keeps Magh Bihu.",
+    "In the middle of April, Punjab keeps Baisakhi when the wheat is ripe. Kerala keeps Vishu, Tamil Nadu keeps Puthandu, and Assam keeps Bohag Bihu.",
+    "Navroz is a new year day kept at the start of spring, about 21 March, by Parsi families and by many people across Iran and Central Asia.",
+    "In Jharkhand, many Adivasi communities keep Sarhul in spring, when the sal trees come into flower.",
+    "In Telangana and Andhra Pradesh, Ugadi starts the new year in March or April, when the neem trees flower and the first raw mangoes come."
+   ],
+   "perspectives": [
+    {
+     "who": "Farming families",
+     "explanation": "For them a harvest festival is thanks for the crop. Many also thank the Sun, the rain, the soil and the cattle who pulled the plough."
+    },
+    {
+     "who": "Families in cities who have never farmed",
+     "explanation": "They keep the same days, though they buy their rice in a shop. The festival carries the memory of the fields into the city."
+    }
+   ],
+   "art": "A map of India with one small picture in each region for mid-January: a boiling pot, a kite, a bonfire seen from far away and a rice cake.",
+   "context": "This card explains why many festivals fall at harvest time, and why one time of year has many names."
+  },
+  {
+   "concept": "Some festivals remember a person, an event or a teaching",
+   "status": "defined",
+   "definition": "To remember is to bring something from the past back to mind. Many festivals are kept so that a people does not forget a person, an event or a teaching.",
+   "description": "Not every festival follows a crop. Some are kept to remember. One person can forget. When a whole people tells the same story on the same day every year, the story is kept for a very long time. Some of these days belong to a faith. A faith is a way of believing and living that many people share. Some of these days belong to the whole country. They are called national festivals.",
+   "examples": [
+    "Buddha Purnima remembers the birth, the awakening and the death of the Buddha, who taught in North India about 2,500 years ago.",
+    "Christmas remembers the birth of Jesus, about 2,000 years ago.",
+    "Eid al-Fitr marks the end of Ramzan, a month in which many Muslims fast from dawn to sunset.",
+    "Guru Nanak Jayanti remembers the birth of Guru Nanak in 1469. Mahavir Jayanti remembers the birth of Mahavira, a great Jain teacher.",
+    "Durga Puja, the biggest festival of West Bengal, remembers the goddess Durga's victory over Mahishasura.",
+    "Independence Day, on 15 August, remembers the day in 1947 when India became free. Republic Day, on 26 January, remembers the day in 1950 when India's Constitution began."
+   ],
+   "perspectives": [
+    {
+     "who": "Families in North India who keep Diwali",
+     "explanation": "Many of them light rows of lamps to remember the return of Rama to the city of Ayodhya."
+    },
+    {
+     "who": "Families in Tamil Nadu and Karnataka who keep Deepavali",
+     "explanation": "Many of them remember the defeat of Narakasura on the same festival, and begin the day before sunrise."
+    },
+    {
+     "who": "Jain families and Sikh families",
+     "explanation": "Jain families remember on this day that Mahavira reached freedom. Sikh families keep Bandi Chhor Divas, which remembers Guru Hargobind's release from prison in 1619. One day of lamps carries several memories."
+    }
+   ],
+   "art": "A tree with four big branches, each holding a small picture: a full Moon, a star, a crescent Moon and a flag.",
+   "context": "This card shows the second reason for festivals: so that a people remembers."
+  },
+  {
+   "concept": "Many festivals fill the dark with lights",
+   "status": "defined",
+   "definition": "Light travels out from a lamp in every direction. A person sees the lamp when some of its light enters their eyes.",
+   "description": "Festivals of harvest and festivals of memory look alike in one way. Many of them use lights. People gather after the day's work, when the Sun has set. A lamp lets everyone see each other. Light leaves a lamp in every direction at once. Each person who looks gets some of that light in their own eyes. A person on the left and a person on the right both see the same lamp. A festival light may be a small flame, a bulb or a paper star. A flame is very hot, so only a grown-up lights one.",
+   "examples": [
+    "At Deepavali, families set rows of small oil lamps along walls and steps.",
+    "At Karthigai Deepam in Tamil Nadu, in November or December, homes are ringed with clay lamps.",
+    "At Christmas, many homes in Kerala and Goa hang a large paper star with a bulb inside.",
+    "On Buddha Purnima, lamps are lit at Bodh Gaya in Bihar, the place of the Buddha's awakening, and at monasteries in Sikkim and Ladakh.",
+    "During Dasara, the palace at Mysuru is lit with nearly one lakh bulbs.",
+    "On the night before Eid, markets in many towns are strung with lights and stay open late."
+   ],
+   "perspectives": [
+    {
+     "who": "Many faiths that use lamps",
+     "explanation": "For many people a festival lamp stands for knowing, for good, or for hope. That meaning is given by people, and it differs from faith to faith."
+    },
+    {
+     "who": "Scientists who study light",
+     "explanation": "They describe what a lamp does. It sends light out all round, and anyone in its path can see by it. They do not say what the light stands for."
+    }
+   ],
+   "art": "One small lamp in the centre with straight rays going out all round, and six faces in a circle, each with a ray reaching the eyes.",
+   "context": "This card looks at the first thing many festivals share, which is light."
+  },
+  {
+   "concept": "Many festivals put colours and patterns on floors, walls and people",
+   "status": "defined",
+   "definition": "A pattern is a shape or a line that repeats in a regular way. Festival colours come from flowers, rice flour, turmeric and coloured powders.",
+   "description": "Lights are for the night. Colours are for the day. Before many festivals, people draw patterns at the door or lay out flowers. Anyone who walks past can see them. The colours come from real things. White comes from rice flour. Yellow comes from turmeric and from marigold flowers. In many homes these patterns are made by women and girls, who teach them to the younger children. A pattern is made, seen by many and gone in a day or two.",
+   "examples": [
+    "A kolam is a pattern of lines drawn round dots with rice flour. Many families in Tamil Nadu draw one each morning, and a large one at Pongal.",
+    "A pookalam is a round carpet of flower petals laid on the floor for Onam in Kerala.",
+    "At Bathukamma in Telangana, women stack flowers into a tall cone, sing round it and float it on water at the end.",
+    "At Holi, in spring, people put coloured powder on each other. Old Holi colours were made from flowers such as those of the palash tree.",
+    "Ants carry away grains of rice flour from a kolam. You can watch them do it."
+   ],
+   "perspectives": [
+    {
+     "who": "Gift Siromoney, Rani Siromoney and Kamala Krithivasan, at Madras Christian College in Chennai, in the 1970s",
+     "explanation": "These three scientists studied kolam patterns as mathematics. They wrote exact rules that make each family of kolams, in the way a computer follows rules."
+    },
+    {
+     "who": "Scientists who study the eyes of bees",
+     "explanation": "Bees see a kind of light called ultraviolet, which people cannot see. Many flowers carry ultraviolet marks. So a heap of flowers may look different to a bee from the way it looks to you."
+    }
+   ],
+   "art": "A doorway seen from above with a white kolam of loops round dots, and a line of ants carrying white grains away from one corner.",
+   "context": "This card looks at the second thing many festivals share, which is colour and pattern."
+  },
+  {
+   "concept": "Each festival has foods of its own, often made from what the season gives",
+   "status": "defined",
+   "definition": "A feast is a large special meal that many people eat together. Festival foods are often made from the crop that has just been harvested.",
+   "description": "After seeing comes eating. Almost every festival has a food that people wait for all year. Often the food is made from what the season has just given. New rice comes in January, so Pongal and Magh Bihu have rice dishes. Festival food is also cooked in large amounts. The reason is simple. It is meant for more people than those who live in one home. A large meal eaten together is called a feast.",
+   "examples": [
+    "Pongal is the name of the festival and of the dish. New rice, milk and jaggery are cooked until the pot boils over.",
+    "The Onam feast is called a sadya. It often has more than 20 dishes, served on a banana leaf.",
+    "At Eid, many families make sheer khurma, a sweet dish of thin vermicelli, milk and dates.",
+    "At Bihu, families in Assam make pitha, which are cakes of rice flour, often filled with sesame or coconut.",
+    "At Christmas, many families bake a dark cake full of dried fruit.",
+    "At Durga Puja, people line up for bhog, a meal of khichuri that is cooked for everyone who comes."
+   ],
+   "perspectives": [
+    {
+     "who": "Families who make Ugadi pachadi, and the old Ayurveda book Charaka Samhita",
+     "explanation": "Ugadi pachadi mixes neem flowers, jaggery, tamarind, raw mango, salt and chilli in one bowl. The Charaka Samhita names six tastes: sweet, sour, salty, pungent, bitter and astringent. Astringent is the dry, puckering taste of a raw banana."
+    },
+    {
+     "who": "Scientists who study taste today",
+     "explanation": "They count sweet, sour, salty, bitter and a savoury taste called umami, named by Kikunae Ikeda of Japan in 1908. They find that the burn of chilli is sensed by the mouth's heat and pain sensors. They say the list of tastes is still not closed."
+    }
+   ],
+   "art": "A banana leaf with small heaps of many dishes, and beside it a pot of rice boiling over its rim, with a grown-up's hands holding the ladle.",
+   "context": "This card looks at the third thing many festivals share, which is special food eaten together."
+  },
+  {
+   "concept": "Festival music reaches every ear nearby, and people move in time with it",
+   "status": "defined",
+   "definition": "A sound is made when something shakes quickly. The shaking passes through the air and reaches the ears of everyone nearby.",
+   "description": "A feast is seen and tasted. A festival is also heard. When a drummer strikes a drum, the skin of the drum shakes. The shaking passes into the air and spreads out. It reaches every ear nearby, all at once. A steady run of drum strokes is called a beat. People clap, step and sing in time with the beat. So a crowd of people who have never met can move together.",
+   "examples": [
+    "At Durga Puja, drummers play the dhak, a large drum hung from the shoulder.",
+    "In Kerala, rows of drummers play the chenda at Onam and at temple festivals.",
+    "In Tamil Nadu, the parai, a flat drum, is played at many village festivals.",
+    "At Baisakhi in Punjab, people dance bhangra and giddha to the dhol.",
+    "At Christmas, groups sing carols. At many dargahs, singers sing qawwali late into the night.",
+    "Tap a steel plate with a spoon in one room. A person in the next room hears it too."
+   ],
+   "perspectives": [],
+   "one_view": "How a drum makes sound and how sound spreads is measured and agreed. What moving in time does to people is still being studied, and that comes in the card on why people keep festivals.",
+   "art": "A drummer with a dhak, curved lines of sound spreading out, and a ring of people of different ages clapping at the same moment.",
+   "context": "This card looks at the fourth thing many festivals share, which is music and moving together."
+  },
+  {
+   "concept": "At a festival, people give",
+   "status": "defined",
+   "definition": "To give is to hand something of yours to another without asking for anything back.",
+   "description": "Lights, colours, food and music are all put out for others. So the fifth thing follows from the first four. At a festival, people give. Some give food. Some give money or new clothes. Some give their time and cook for strangers. In many faiths, giving is the part of the festival that must not be left out. The giving often reaches beyond people, to other animals.",
+   "examples": [
+    "Before the Eid prayer, Muslim families give a set amount of food or money, called fitra, so that every family can eat well on Eid.",
+    "At a gurdwara, a free meal called langar is served every day to anyone who comes, of any faith. Everyone sits in the same rows. At the Golden Temple in Amritsar, tens of thousands of people eat langar every day.",
+    "At Vishu in Kerala, elders put coins into the hands of younger people.",
+    "At Christmas, people give gifts and share cake with neighbours.",
+    "On Mattu Pongal in Tamil Nadu, cattle are bathed, their horns are painted and they are fed sweet pongal.",
+    "On the day called Kanu, many women in Tamil Nadu lay out small balls of coloured rice on leaves for crows and other birds."
+   ],
+   "perspectives": [
+    {
+     "who": "The Sikh holy book, the Guru Granth Sahib",
+     "explanation": "This book praises Mata Khivi, who ran the langar in the 1500s and served rich food to all who came. She is one of the few women named in the book."
+    },
+    {
+     "who": "People who give in secret",
+     "explanation": "Many teachers of different faiths have said that the best gift is one the receiver cannot trace. A gift given to be seen and praised, they say, is partly for the giver."
+    }
+   ],
+   "art": "Long rows of people of all ages sitting on the floor of a large hall while women and men walk between the rows serving from steel buckets.",
+   "context": "This card looks at the fifth thing many festivals share, which is giving."
+  },
+  {
+   "concept": "Some shared things get smaller for each person, and some do not",
+   "status": "defined",
+   "definition": "To share is to let others have or use a thing along with you. Food that is shared is divided. Light, sound and a pattern that are shared are not divided.",
+   "description": "Giving sounds as if it always leaves the giver with less. Test it. Put 16 pieces of puffed rice into one bowl. Now share them equally among 4 bowls. Each bowl gets only 4. Next, stand a torch on a table in a dim room, pointing up, and lay one sheet of white paper beside it. Add three more sheets around the torch. The first sheet stays as bright as before. The torch was already sending light in every direction. The new sheets caught light that was going past anyway. A song behaves like the light. Two listeners each hear all of it.",
+   "examples": [
+    "One laddu cut for 2 people gives 2 halves. Cut for 4 people, it gives 4 quarters.",
+    "One pookalam can be seen by 5 people or by 50, and no petal is used up by the looking.",
+    "A story told to a whole class is still a whole story for each child.",
+    "A kolam design that you teach to a friend is still in your own hands and head."
+   ],
+   "perspectives": [
+    {
+     "who": "Paul Samuelson, an economist in the United States, in a paper of 1954",
+     "explanation": "He sorted goods into two kinds. With one kind, such as bread, what one person uses is gone for the next person. With the other kind, such as a lighthouse beam, one person's use leaves no less for anyone else."
+    },
+    {
+     "who": "Elinor Ostrom, who studied shared things in many countries and won a Nobel Prize in 2009",
+     "explanation": "She showed that many shared things sit between the two kinds. A song is not used up, but the room to stand and hear it can run out. So a crowded festival ground still needs rules that people agree on."
+    }
+   ],
+   "art": "Two rows. Top: one bowl of 16 puffed rice pieces becoming four bowls of 4. Bottom: one torch with one bright sheet becoming one torch with four equally bright sheets.",
+   "context": "This card gives the main finding of the lesson: sharing divides food, and does not divide light, sound or a pattern."
+  },
+  {
+   "concept": "Why do people everywhere keep festivals? There are several ideas, and no final answer",
+   "status": "idea",
+   "definition": "Festivals are found among peoples all over the world. Scientists have several ideas about why, and none of them is proved.",
+   "description": "Most of a festival is made of things that stay whole when shared. That may be part of why festivals can be so large. But why do people gather in this way at all? Peoples who never met each other all have festivals. Scientists have tested some ideas. In 2009, Scott Wiltermuth and Chip Heath asked small groups to walk in step or to sing together. In a game played afterwards, these groups helped each other more than groups who had walked or sung out of time. That is one clue. It does not settle the question.",
+   "examples": [
+    "After a big match, strangers in a crowd sing the same song and feel like friends for an evening.",
+    "A class that says a poem together finds that the voices fall into one beat without anyone giving an order."
+   ],
+   "perspectives": [
+    {
+     "who": "Émile Durkheim, in 1912",
+     "explanation": "Doing the same things side by side lifts people out of their separate lives. A people keeps festivals to feel that it is one people."
+    },
+    {
+     "who": "Robin Dunbar and his team at the University of Oxford",
+     "explanation": "Singing, dancing and laughing together make the body release its own pain-easing chemicals, called endorphins. In the team's tests, people could bear more pain after moving in time together. Dunbar thinks this is how very large groups hold together."
+    },
+    {
+     "who": "People of many faiths",
+     "explanation": "A festival is kept because it is right to thank and to remember. Asking what use a festival has, they say, misses what a festival is."
+    },
+    {
+     "who": "Jane Goodall, who watched chimpanzees at Gombe in Tanzania from 1960",
+     "explanation": "She saw chimpanzees sway, stamp and drag branches beside a waterfall and in heavy rain, and then sit and watch the water. She asked if they sense something like wonder. Nobody knows what the chimpanzees sense at these times."
+    }
+   ],
+   "art": "A globe with small groups of people dancing in rings on every continent, and a large question mark drawn in chalk beside it.",
+   "context": "This card asks why people keep festivals at all, and gives four ideas that are still open."
+  },
+  {
+   "concept": "Caring for everyone at a festival: safe lights, and quiet for those who need it",
+   "status": "defined",
+   "definition": "To care at a festival is to make sure that your joy does not hurt another person or another animal.",
+   "description": "Whatever the reason for festivals, a festival is shared by everyone nearby, including those who did not choose it. Two things need care. The first is flame. A flame is very hot and can burn skin and cloth in a moment. Only grown-ups light lamps and firecrackers. A child's light is a torch, and a child watches from a few steps back. The second is sound. A drum that is joy for one person can hurt another. Sound cannot be kept to one home.",
+   "examples": [
+    "Babies, very old people and people who are ill need sleep, and a loud night can keep them awake.",
+    "Some people sense sound far more strongly than others, among them many autistic people. A sudden bang can be painful for them.",
+    "Dogs hear higher and fainter sounds than people do. At loud bangs many dogs hide, shake or run from home.",
+    "Birds asleep in trees fly up into the dark when firecrackers burst.",
+    "India's noise rules of 2000 say that loudspeakers must be off from 10 at night to 6 in the morning. A state may allow them until midnight on a few festival nights each year."
+   ],
+   "perspectives": [
+    {
+     "who": "Drummers and festival committees",
+     "explanation": "Loud drums are part of what the festival is, and they last only a few days in a year. Asking for silence, they say, takes the festival away."
+    },
+    {
+     "who": "Doctors who treat ears, and veterinarians, who are doctors for non-human animals",
+     "explanation": "Very loud sound can damage hearing for good, and one night of bangs can leave a dog afraid for weeks. They ask for softer sound and for set hours."
+    }
+   ],
+   "art": "A child holding a torch a few steps back from a row of lamps that a grown-up is lighting, with a dog lying under a bed in a quiet room beside a closed window.",
+   "context": "This card shows how to keep a festival safe and kind for every person and every other animal nearby."
+  },
+  {
+   "concept": "Caring for the place: a festival ends when the place is clean again",
+   "status": "defined",
+   "definition": "Litter is anything dropped and left where it does not belong. Some litter rots back into soil, and some does not.",
+   "description": "Sound fades by morning. What a festival drops on the ground does not. Flowers, leaf plates and leftover food rot. This means that tiny living beings in the soil, such as fungi and bacteria, break them down as they feed. Within some weeks they turn into dark, crumbly compost, which feeds plants. Plastic plates, foam cups and shiny glitter do not rot in this way. They stay in the soil and the water for many years. So a festival that uses leaves, steel and cloth leaves little behind.",
+   "examples": [
+    "A sadya eaten from a banana leaf leaves no plate to throw away. The leaf can go into a compost pit, or a cow may eat the leaf.",
+    "Flowers from a pookalam or a Bathukamma can be put into a pot of soil to rot.",
+    "A steel tumbler carried from home is used a thousand times. A paper cup is used once.",
+    "In Kerala, a state office called the Suchitwa Mission asks big festivals to follow a 'green protocol': steel plates and tumblers, and no throwaway plastic."
+   ],
+   "perspectives": [],
+   "one_view": "That leaves and flowers rot and that common plastics do not is seen and measured wherever waste is studied. What each festival should change is argued in the section on views scientists and courts have tested.",
+   "art": "Two bins after a feast: one holds banana leaves and flowers with tiny threads of fungus beginning to grow on them, the other holds plastic plates that look just as they did.",
+   "context": "This card shows how to care for the ground, water and soil after a festival."
+  },
+  {
+   "concept": "No festival is better than another, and you cannot tell by looking which ones a family keeps",
+   "status": "defined",
+   "definition": "No measurement ranks one festival above another. Which festivals a family keeps can be known only by asking them.",
+   "description": "Every festival in this lesson has the same five things: light, colour, food, music and giving. There is no test that makes one of them better. You also cannot tell from a name, from clothes or from food which festivals a family keeps. Some families keep one. Some keep many, their own and their neighbours'. Some keep none. A family may skip a festival in a year when someone they love has died. So the way to know is to ask kindly, and to listen.",
+   "examples": [
+    "In Kerala, people of many faiths lay a pookalam and eat a sadya at Onam.",
+    "At Velankanni in Tamil Nadu, people of many faiths walk to the church festival in September.",
+    "In many towns, neighbours of every faith are invited home for biryani at Eid and for cake at Christmas.",
+    "You can ask a friend: 'Which festivals does your family keep? What do you like best about them?'"
+   ],
+   "perspectives": [
+    {
+     "who": "The Constitution of India, Article 25",
+     "explanation": "Every person in India is free to follow any faith, or none, and to keep its festivals. The country itself has no religion of its own."
+    },
+    {
+     "who": "Some believers in every faith",
+     "explanation": "They hold that their own festival is the truest one. This is a belief about faith. No measurement can prove it or disprove it, and a person can hold it and still respect a neighbour's day."
+    }
+   ],
+   "art": "A staircase of a block of flats with five different doors, each with a different decoration, and one plain door with none, all drawn the same size.",
+   "context": "This card says that festivals cannot be ranked, and that we ask people what they keep and never guess."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Firecrackers at night send sleeping birds up into the sky in very large numbers.",
+   "evidence": "Judy Shamoun-Baranes and her team used weather radar in the Netherlands on New Year's Eve, and published the result in 2011. Just after midnight, when the fireworks began, the radar showed thousands of birds rising from lakes and wetlands and staying in the air for about 45 minutes."
+  },
+  {
+   "text": "When people sing together, their heartbeats speed up and slow down together.",
+   "evidence": "In 2013 Björn Vickhoff and his team in Sweden measured the heartbeats of choir singers. When the singers sang slow, long lines together, they breathed at the same moments, and their heartbeats rose and fell in step."
+  },
+  {
+   "text": "The air holds much more fine smoke dust on the night and morning after many firecrackers are burst.",
+   "evidence": "Pollution control boards in Indian cities measure fine dust in the air every hour. On nights when a great many firecrackers are burst, their machines record levels several times higher than on the nights before."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Doing things in time together at a festival makes people kinder to each other.",
+   "who": "Émile Durkheim in 1912, and Scott Wiltermuth and Chip Heath in 2009",
+   "for": "In the 2009 tests, groups who walked in step or sang together gave more to their group in a money game afterwards than groups who did not move in time.",
+   "against": "These were small tests with students. In 2012 Wiltermuth also found that people who had moved in step were more ready to follow an order to be unkind to outsiders. So moving together may join a group and also turn the group against others.",
+   "status": "debated",
+   "context": "This is here because the lesson says festivals join people. Scientists are still testing how true that is, and for whom."
+  },
+  {
+   "claim": "Firecrackers should be limited at every festival and celebration.",
+   "who": "The Supreme Court of India, in an order of October 2018",
+   "for": "The court heard evidence that smoke from firecrackers harms the lungs of children. It allowed only less smoky 'green' crackers, and only in fixed hours, for all festivals and weddings alike.",
+   "against": "Many families and cracker makers say that firecrackers are a loved part of their festivals, that lakhs of workers in Sivakasi in Tamil Nadu earn their living from them, and that traffic and factories put far more smoke into the air over a year.",
+   "status": "debated",
+   "context": "This is here because caring for neighbours and keeping a loved custom can pull in different directions. Courts, doctors and families still argue about the balance."
+  },
+  {
+   "claim": "A festival should be kept exactly as it was long ago.",
+   "who": "Elders in many communities, and against them the historians Eric Hobsbawm and Terence Ranger in a book of 1983",
+   "for": "Elders say that a festival carries memory only if its ways are handed on unchanged. If each family changes what it likes, the festival is lost in a few lifetimes.",
+   "against": "Hobsbawm and Ranger showed that many customs thought to be very old began quite recently. Festivals have always changed. Electric bulbs, paper stars and baked cakes were all new once.",
+   "status": "debated",
+   "context": "This is here because families often disagree about changing a festival, for example by using battery lights or fewer crackers."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A festival comes back every year. Is this year's festival the same one as last year's, or a new one with the same name?",
+   "kind": "deep",
+   "hint": "Think about what stayed the same since last year and what changed: the people, the food, you."
+  },
+  {
+   "q": "When you sing a song to a friend, both of you have all of it. So who owns a song?",
+   "kind": "big",
+   "hint": "Compare a song with a laddu. Ask what 'mine' means for each of them."
+  },
+  {
+   "q": "Could one person, quite alone, have a festival?",
+   "kind": "deep",
+   "hint": "Go through the five things festivals share. Ask which of them need a second person."
+  },
+  {
+   "q": "A loud drum is joy for one person and pain for another person, or for a dog. Who should decide how loud a festival may be?",
+   "kind": "big",
+   "hint": "Think about who chose to hear the drum and who did not. Then think about how many days it lasts."
+  },
+  {
+   "q": "Ants carry off the kolam's rice flour, and cattle are fed sweet pongal on Mattu Pongal. Are they part of the festival?",
+   "kind": "big",
+   "hint": "Ask what it takes to be part of a festival: knowing its name, or being there and being fed."
+  },
+  {
+   "q": "Peoples who never met each other all keep festivals. What might that tell us about people?",
+   "kind": "deep",
+   "hint": "Think about what every group of people has in common, wherever they live: nights, seasons, food, each other."
+  }
+ ],
+ "story": {
+  "title": "Twelve Murukkus and One Song",
+  "mins": 6,
+  "read_aloud": true,
+  "note": "A made-up story set in Coimbatore, Tamil Nadu. The people, the flats and the dog are imagined. What is real: in Kerala people of many faiths keep Onam, balls of puffed rice called pori urundai are made at Karthigai Deepam, Bihu songs come from Assam, and dogs hear higher and fainter sounds than people do. What a dog senses when crackers burst is not known to anyone.",
+  "text": [
+   "On Friday a notice went up beside the lift of Vaigai Flats in Coimbatore. Zarina teacher from the second floor had written it. 'Terrace evening on Saturday. Bring one thing from a festival you love.'",
+   "Thenmozhi, who was seven, made a list at once. Beside each flat she wrote a festival. 'Zarina teacher will bring Eid seviyan,' she said. 'Joel will bring Christmas cake.'",
+   "Zarina teacher read the list. 'These are guesses,' she said. 'Now go and ask.'",
+   "So Thenmozhi went from door to door. 'Onam,' said Zarina teacher. 'I grew up in Kozhikode. My whole street made one flower carpet.' Joel, who was six and new in the building, said, 'Karthigai. My appa makes pori balls.' Rimjhim, a college student from Assam, said, 'Bihu. I will bring a song.' Thenmozhi crossed out every guess on her list.",
+   "At the last door, Gurpreet uncle shook his head. 'No festival for me this year. My wife died in March.'",
+   "Thenmozhi did not know what to say. Then she said, 'You can still come and sit.'",
+   "He thought about it. 'I will come and sit,' he said.",
+   "On Saturday, Thenmozhi carried up twelve murukkus, one for each person on her list. But twenty people climbed the stairs. Cousins had come. The night watchman had come. She counted twice.",
+   "'Break them,' said Zarina teacher.",
+   "Thenmozhi snapped each murukku in two. That made twenty-four halves. Everyone got one, and four were left over. But each piece was small.",
+   "Then Zarina teacher showed the smaller children how to lay marigold petals in a ring on the floor. Joel switched on a torch inside a paper star. Rimjhim began her Bihu song, and Gurpreet uncle tapped the beat on his knee.",
+   "Thenmozhi looked round. Twenty people were looking at one flower ring, and nobody had broken the ring in two. Twenty people were hearing one song. Rimjhim had not sung twenty small songs.",
+   "'The murukku got smaller,' said Thenmozhi. 'The song did not.'",
+   "Just then, crackers burst in the next street. Bang! Bang! Karuppi, the brown dog who slept under the stairs, ran up onto the terrace. She pressed herself flat behind the water tank, and her legs shook.",
+   "'Her ears catch more than ours do,' said Zarina teacher.",
+   "Joel put down the steel plate he had been drumming on. Rimjhim sang more softly. Thenmozhi sat down a little way from Karuppi and kept still. After a while Karuppi's legs stopped shaking. Nobody could say what she had sensed.",
+   "Gurpreet uncle looked at the star, the flower ring and the dog. 'I kept no festival this year,' he said. 'But I think one came up the stairs anyway.'",
+   "Thenmozhi had the four spare halves on her plate. She held one out to him. Then she stopped and looked at the plate, and at the twenty people.",
+   "'Zarina teacher,' she said, 'if murukku were like songs, would we still call it giving?'"
+  ],
+  "epiphany": "Thenmozhi had to break the murukku to share it, and each piece got smaller. She did not have to break the flower ring, the star's light or the song. Twenty people had all of each. The festival on the terrace was made mostly of things that stay whole.",
+  "ask": [
+   "Thenmozhi's guesses were all wrong. How could she have known the right answers from the start?",
+   "Which things on the terrace got smaller when more people came? Which did not?",
+   "Gurpreet uncle kept no festival, and he came and sat. Was he part of the evening?",
+   "The children made less noise for Karuppi. What else could people do for a dog on a loud night?"
+  ],
+  "art": [
+   "A handwritten notice beside a lift, and a girl with a pencil writing a list against a wall.",
+   "A terrace at dusk: a ring of marigold petals, a paper star lit from inside by a torch, a young woman singing and an older man tapping his knee.",
+   "A brown dog pressed flat behind a water tank, with a girl sitting still a little way off."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time, many thinkers held that festivals were only for fun, or only a break from work. It was easy to believe, because a festival looks like play. In 1912 Émile Durkheim, in France, proposed something else. He had read reports of the great gatherings of Aboriginal peoples in Australia. He wrote that when people sing and move together, they feel joined into one body. He could not test this. Nearly a hundred years later, scientists could. In 2009 Scott Wiltermuth and Chip Heath, in the United States, had small groups walk in step or sing together. In a game played afterwards, those groups helped each other more. In 2011 Ivana Konvalinka and her team put heartbeat belts on people at a yearly festival in the village of San Pedro Manrique in Spain. There, trained grown-ups cross a bed of hot coals while the village watches. The heartbeats of the walkers and of their watching relatives rose and fell together. The heartbeats of visiting strangers did not. So some of what a festival does can be measured in the body. Why it happens is still open.",
+  "who": "Émile Durkheim, Scott Wiltermuth, Chip Heath, Ivana Konvalinka, Dimitris Xygalatas",
+  "when": "1912 to 2011",
+  "wrong_idea": "People once held that a festival was only fun or only rest from work, and did nothing to the people who took part. This fitted what anyone could see, since a festival looks like play. Measurements of helping and of heartbeats showed that gathering and moving together change how people act towards each other, and even how their hearts beat."
+ },
+ "roots": {
+  "context": "You have looked at what festivals share, and you have tested what happens to food, light and a song when they are shared. Now we ask what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "You shared 16 pieces of puffed rice among 4 bowls, and each bowl got only 4. You put 4 sheets of paper round one torch, and the first sheet stayed as bright as before. Two people listened to one song, and each of them heard all of it. So sharing does not always leave less for each one. Lights, songs and patterns stay whole when they are shared, and they make up most of a festival.",
+   "habit": "We use the word 'share' as if it always meant 'get less'. That comes from food and toys, where it is true. It makes giving look like losing, and it makes each person look like a separate bowl to be filled. The test shows that this holds for only one kind of thing.",
+   "evidence": "In the Sharing Test, the count of puffed rice in each bowl fell from 16 to 8 to 4 as bowls were added. The first sheet of paper beside the torch looked equally bright with 1, 2 and 4 sheets out. The song sounded the same with one listener and with two."
+  },
+  "three": {
+   "who_am_i": "You hold two kinds of things. Some, such as your food, get smaller when you share them. Others, such as your song, your kolam and your listening, stay whole in you after you give them. Much of what makes you yourself is of the second kind.",
+   "what_is_life": "At a festival the giving goes past people. Ants take the rice flour, cattle are fed, crows come to the coloured rice. Every living being is kept alive by what comes from other beings. A festival is a day when people do this on purpose and in the open.",
+   "what_is_this_world": "The Sun is the largest lamp you know. A leaf, an ant and a child can all stand in the same sunlight under the open sky. One being catching the light does not leave less for the one beside them. Much of what the world gives is given in this way."
+  },
+  "thread": "The puffed rice had to be divided, and the light did not. That is a plain fact about food and light. It points somewhere. The line we draw round 'mine' is firm for a laddu and fades for a song. The more a festival is made of light, sound and pattern, the less sense it makes to ask whose festival it is. Consciousness is the ground from which every being arises. So the people on the terrace, the ants at the kolam and the light they all see by are that one ground meeting itself. Many scientists do not accept this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Tirukkural, verse 322",
+    "teaching": "Tiruvalluvar, the Tamil poet, says that to share your food and to protect the many kinds of living beings is the first of all the good ways that the wise have listed.",
+    "link": "The verse puts sharing food and caring for other living beings into one line. The lesson found the same pair at festivals: people eat together, and at Pongal the cattle and the crows are fed too."
+   },
+   {
+    "source": "Purananuru, poem 192, by Kaniyan Pungundranar, written in Tamil about 2,000 years ago",
+    "teaching": "The poem opens: every town is our town, and everyone is our kin.",
+    "link": "The poet does not rank towns or peoples. The lesson found no measure that ranks festivals, and found that the lights and songs of one festival reach every neighbour without being divided."
+   },
+   {
+    "source": "The Quran, chapter 76, verses 8 and 9",
+    "teaching": "Good people give food, though they love it themselves, to the poor, the orphan and the prisoner. They say: we feed you for the sake of God alone, and we want no reward from you and no thanks.",
+    "link": "These verses speak of the kind of sharing that does leave the giver with less. In the test, the puffed rice was of this kind. The verses say that giving it anyway, and asking nothing back, is what makes it giving."
+   }
+  ],
+  "science": [
+   {
+    "text": "A lamp sends its light out in every direction. A new watcher catches light that would have gone past anyway, so one more watcher takes nothing from the others.",
+    "status": "settled"
+   },
+   {
+    "text": "People who sing or move in time together may feel closer afterwards and help each other more. How strong this is, and how the body brings it about, is still being tested.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Robin Dunbar and many other scientists who study the brain and behaviour",
+   "view": "They say that the feeling of being one with a crowd is made by chemicals in the brain, such as endorphins. It helped groups of early people stay together. In this view the feeling is real and useful, and it tells us about brains. It tells us nothing about whether the world itself is one."
+  },
+  "practice": {
+   "title": "One sound, every ear",
+   "mins": 3,
+   "say": "Sit with your child, and with anyone else at home who wants to join. Hold a steel tumbler lightly by its rim. Say: 'I will tap this once. Listen until you cannot hear it any more. Then put one hand up.' Tap the tumbler once with a spoon. Wait until every hand is up. Then ask: 'Did you hear all of the sound, or only a part of it? Did I hear less because you were listening too?' Tap once more, and this time breathe out slowly while the sound fades.",
+   "kid": "Hold a steel tumbler by its rim. Tap it once with a spoon. Listen until the sound is gone. If someone is with you, ask them if they heard all of it too. Tap again, and breathe out slowly until the sound ends."
+  },
+  "ask": [
+   "What do you have that stays whole when you give it away?",
+   "If light and songs are not divided when they are shared, why do people still say 'my festival' and 'your festival'?",
+   "The ants at the kolam do not know the festival's name. Does the festival reach them all the same?"
+  ],
+  "art": "One torch standing in the middle of a dim room with four sheets of paper round it, each as bright as the others, and a bowl of puffed rice divided into four small heaps beside them."
+ },
+ "open_questions": [
+  {
+   "q": "Why does moving and singing in time make people act more kindly to their group?",
+   "why_open": "Tests show the effect in small groups. Robin Dunbar's team thinks the body's own pain-easing chemicals do it. Others think people simply pay more attention to each other. Nobody has yet shown which is right, or how long the effect lasts."
+  },
+  {
+   "q": "Do any other animals have gatherings that are like festivals?",
+   "why_open": "Chimpanzees have been seen to sway and stamp beside waterfalls, and many animals gather in great numbers at set times of year. Scientists can record what the animals do. They have no way yet to find out what the animals sense while they do it."
+  },
+  {
+   "q": "When and where did people keep the first festival?",
+   "why_open": "At Göbekli Tepe in Turkey, archaeologists have found great stone rings about 11,000 years old, with signs that many people feasted there. Songs, dances and flower patterns leave nothing in the ground. So festivals may be far older than anything that has been dug up."
+  },
+  {
+   "q": "How loud is too loud for the birds, dogs and other animals who live beside people?",
+   "why_open": "Radar shows birds flying up when fireworks start, and veterinarians report frightened dogs. How much lasting harm one loud night does to each kind of animal has been measured for only a few kinds."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: no age-gating, truthful, many views, plain writing, living beings are never 'it', never assume a family shape or a faith at home, no festival placed above another, oneness-rooted roots."
+  ],
+  "science": [
+   "Émile Durkheim, The Elementary Forms of Religious Life, 1912.",
+   "Scott Wiltermuth and Chip Heath, 'Synchrony and cooperation', Psychological Science, 2009. Scott Wiltermuth, 'Synchrony and destructive obedience', Social Influence, 2012.",
+   "Ivana Konvalinka, Dimitris Xygalatas and others, 'Synchronized arousal between performers and related spectators in a fire-walking ritual', Proceedings of the National Academy of Sciences, 2011.",
+   "Björn Vickhoff and others, 'Music structure determines heart rate variability of singers', Frontiers in Psychology, 2013.",
+   "Judy Shamoun-Baranes and others, 'Birds flee en mass from New Year's Eve fireworks', Behavioral Ecology, 2011.",
+   "Paul Samuelson, 'The pure theory of public expenditure', Review of Economics and Statistics, 1954. Elinor Ostrom, Governing the Commons, 1990.",
+   "Gift Siromoney, Rani Siromoney and Kamala Krithivasan, 'Array grammars and kolam', Computer Graphics and Image Processing, 1974.",
+   "Robin Dunbar and colleagues, University of Oxford: studies of synchrony, singing, dance and pain threshold, 2010 to 2016.",
+   "Jane Goodall, Reason for Hope, 1999, on the waterfall displays of chimpanzees at Gombe.",
+   "Government of India, Noise Pollution (Regulation and Control) Rules, 2000. Supreme Court of India, Arjun Gopal and others versus Union of India, order of 23 October 2018.",
+   "Eric Hobsbawm and Terence Ranger (editors), The Invention of Tradition, 1983.",
+   "Tirukkural 322. Purananuru 192. The Quran 76:8-9. Constitution of India, Article 25. Guru Granth Sahib, Ramkali ki Var of Satta and Balwand, on Mata Khivi."
+  ]
+ },
+ "playtest": {
+  "note": "Only the deep fields are written here. The main investigation, the Sharing Test, needs 16 pieces of puffed rice (pori), 4 small bowls, a torch or a phone torch, 4 sheets of white paper and a song the grown-up can hum at a steady loudness. It works with two people, in any season, and needs about 20 minutes. Part 1: the child guesses, then counts 16 pieces into 1 bowl, shares them equally among 2 bowls (8 each) and among 4 bowls (4 each). Part 2: in a dim room, stand the torch on a table pointing at the ceiling and lay sheet 1 flat about one hand-span from the torch. The child guesses if sheet 1 will get dimmer when more sheets are added, then adds sheets 2, 3 and 4 round the torch at the same distance, watching sheet 1 each time. The sheets must not overlap or shade each other, and nobody leans over the torch. Part 3: the grown-up hums the same line twice at the same loudness, once with the child listening alone and once with a second listener (the grown-up counts as the second listener if only two people are at home, or a phone can play the same song at the same volume). The child says if they heard less. Backups: with no torch, use daylight from a window and sheets on the floor. With no puffed rice, use 16 small torn pieces of roti or 16 grains of cooked rice. Puffed rice is safe for small children, but whole groundnuts are not for under-5s. Say honestly what the test cannot tell: with a very large crowd, people at the back hear less because they are further away, and room to stand runs out. No step uses a flame, mains electricity or hot water. No card asks a child to light a lamp or handle a firecracker. No card asks which festivals the child's own family keeps as a test question. The fire-walk in 'how we found out' is reported as something trained grown-ups do in one village in Spain and is never an activity.",
+  "main_investigation": "The Sharing Test: share 16 pieces of puffed rice among 1, 2 and 4 bowls, then share one torch's light among 1, 2 and 4 sheets of paper and one song among 1 and 2 listeners, and find which shared things get smaller for each and which stay whole.",
+  "verify": [
+   "Eid comes about 10 or 11 days earlier each year by the Sun calendar.",
+   "Navroz about 21 March is kept by Parsi families in India (many Parsi families also keep a new year day in August) and across Iran and Central Asia.",
+   "Sarhul is kept by Adivasi communities of Jharkhand in spring when sal trees flower.",
+   "Bandi Chhor Divas remembers Guru Hargobind's release in 1619. Guru Nanak was born in 1469.",
+   "Mysuru Palace is lit with nearly one lakh bulbs at Dasara.",
+   "Lamps are lit at Bodh Gaya and at monasteries in Sikkim and Ladakh on Buddha Purnima.",
+   "Old Holi colours were made from palash flowers.",
+   "Bathukamma: flowers stacked in a cone, women sing round it, floated on water at the end.",
+   "Siromoney, Siromoney and Krithivasan studied kolam patterns as formal rules at Madras Christian College in the 1970s (paper of 1974).",
+   "Bees see ultraviolet light and many flowers carry ultraviolet marks.",
+   "Charaka Samhita names six tastes. Kikunae Ikeda named umami in 1908. Chilli burn is sensed by heat and pain sensors.",
+   "The Onam sadya often has more than 20 dishes.",
+   "Fitra (zakat al-fitr) is given before the Eid prayer.",
+   "The Golden Temple langar feeds tens of thousands of people every day. Mata Khivi is praised in the Guru Granth Sahib for running the langar in the 1500s.",
+   "Kanu: women in Tamil Nadu lay out coloured rice on leaves for crows and other birds. Mattu Pongal: cattle are bathed, horns painted, fed sweet pongal.",
+   "Paul Samuelson's 1954 paper and the lighthouse as the usual example (the lighthouse example is the textbook one and may not be in the 1954 paper itself). Elinor Ostrom's Nobel Prize in 2009.",
+   "Wiltermuth and Heath 2009 (walking in step and singing, then more cooperation in a money game). Wiltermuth 2012 (synchrony and following an order to harm outsiders).",
+   "Dunbar's team: higher pain tolerance after synchronised group activity, read as a sign of endorphins.",
+   "Jane Goodall's reports of chimpanzee waterfall and rain displays at Gombe, including sitting and watching the water.",
+   "Noise Pollution Rules 2000: loudspeakers off from 10 pm to 6 am, with state relaxation to midnight on up to 15 days a year.",
+   "Dogs hear higher and fainter sounds than people. Fear after fireworks can last weeks in some dogs.",
+   "Shamoun-Baranes 2011: radar in the Netherlands, thousands of birds in the air for about 45 minutes after midnight.",
+   "Vickhoff 2013: choir singers' heart rates rise and fall together.",
+   "Supreme Court order of October 2018: green crackers and fixed hours, applying to all festivals and weddings. Sivakasi as the centre of cracker making.",
+   "Hobsbawm and Ranger, The Invention of Tradition, 1983.",
+   "Suchitwa Mission's 'green protocol' for festivals in Kerala.",
+   "Velankanni's September festival draws people of many faiths.",
+   "Constitution of India, Article 25.",
+   "Konvalinka 2011: heart rates of fire-walkers and related spectators in San Pedro Manrique moved together, and those of unrelated visitors did not. Durkheim relied on reports of Aboriginal Australian gatherings.",
+   "Tirukkural 322, Purananuru 192 and Quran 76:8-9: check each paraphrase against a standard translation.",
+   "Göbekli Tepe: about 11,000 years old, with evidence of feasting.",
+   "Compost time for leaves and flowers: 'some weeks' holds in Indian heat and may be months in cold weather.",
+   "Pori urundai is made at Karthigai Deepam (story note)."
+  ],
+  "flashcard_words": [
+   "festival", "gather", "remember", "calendar", "full Moon", "new Moon", "season", "harvest", "faith", "national festival",
+   "lamp", "flame", "torch", "kolam", "pookalam", "pattern", "feast", "sadya", "jaggery", "taste",
+   "drum", "beat", "carol", "sound", "give", "langar", "share", "divide", "endorphins", "quiet",
+   "veterinarian", "litter", "rot", "compost", "fungi", "bacteria", "ultraviolet", "Constitution", "neighbour", "respect"
+  ]
+ }
+}
