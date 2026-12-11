@@ -1,0 +1,125 @@
+{
+ "unit": "sci.making-things.biomimicry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "A wheel is a very good invention on a smooth road. On broken ground, a wheel gets stuck, and legs do not. Engineers who build robots for rubble and for rough hills looked at insects. Biologists had already found a pattern in how six legs walk. Today you will test that pattern with a stand made of card and straws, and see why three feet are special. Then you will follow robots that swim like fish, and meet spider silk, a thread that is strong, light and made without heat. You will also ask who really did the designing."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "Roll a toy car at a pencil lying on the floor. The wheel stops, because the pencil is higher than the wheel's radius. Wheels are fast and cheap on smooth floors and roads. After an earthquake, such as the one in Bhuj in 2001 CE, or after a landslide, the ground is a heap of stone and broken concrete. Wheels are no use there. A leg can reach over a gap, step onto one stone and then another. Legs also work on soft sand, steep slopes and narrow ledges. The price is that legs are harder to build and to control than wheels. So for rough ground, engineers look for living beings that walk well, and the insects were among the first they studied."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.definition",
+   "value": "Springy legs store and return energy, and part of the steadying in a fast run is done by the legs themselves, within about a hundredth of a second, before the nerves can answer."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "In the early 2000s, teams of engineers built a robot called RHex, with six curved, springy legs and one motor for each leg. A clock turns the legs in two groups of three, as in the insect's tripod. The robot has no plan for each step. It simply turns its springy legs, and the legs flex over the ground and bounce. It crosses sand, mud and rubble where wheeled robots stop. Biologists who study cockroach running, led by Robert Full at the University of California, found that a running cockroach is steadied in part by the springiness of her legs, which respond to a bump faster than the nerves can. A robot can use a spring where an animal uses her body."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "A termite mound can be higher than a person and is built by workers who are each no bigger than a grain of rice. Researchers think that no termite holds a plan of the whole mound. Each termite responds to what she senses nearby, such as a pellet of earth or a smell left by another. The French biologist Pierre-Paul Grasse gave this kind of indirect teamwork a name, stigmergy, in 1959. Radhika Nagpal, an Indian-American computer scientist at Harvard, led teams that copied the idea. In 2014 CE her team reported TERMES, small robots that build a staircase or a tower out of bricks by following local rules. They also reported Kilobots, a group of 1,024 tiny robots, each about 3 centimetres wide, that arrange themselves into a shape."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Watch a sardine or a mackerel, fish of the Indian coasts, in a fish market or on a video. Her body bends from side to side in a wave that runs from head to tail. Each bend pushes water backwards and sideways. The water pushes back on her, and she moves forward. A propeller does the same job by spinning. In 2018 CE, a team led by Daniela Rus at the Massachusetts Institute of Technology made a soft robot fish called SoFi. A pump sends fluid between two chambers in the tail, and the tail swings from side to side. SoFi swam near coral reefs in the Pacific, at depths of around 18 metres, with a camera that filmed the fish around her. The fish nearby did not seem to be frightened."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Water behind a rock in a stream spins off in a row of whirls. In 2003 CE, James Liao and colleagues at Harvard and the Massachusetts Institute of Technology put trout in a tank with a post in the flow. The trout swam behind the post, swaying in step with the whirls, which helped push them forward. Their muscles worked less than when they swam in still flow. A fish senses the water with a line of tiny hair-like sensors along her sides. This is a sense that people do not have. Engineers have built robots with rows of pressure sensors along the body, which feel the flow around them. This is one more way that a robot fish can copy what a fish does."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "A tuna swings mostly her tail, and an eel bends her whole body in a long wave. Most fish lie between the two."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "A thread of dragline silk is about 3 to 5 thousandths of a millimetre thick, which is more than ten times thinner than a human hair. Measured across the same thickness, it is about as strong as a steel wire. Steel weighs about six times more than the same volume of silk. So, weight for weight, silk can hold much more. Silk can also stretch by a fifth to a third of its length before it breaks, while steel stretches by about one percent. This stretch matters. When a fly hits a web, the silk stretches and soaks up the energy, and the web does not snap. By the amount of energy absorbed before breaking, strong silk beats the plastic fibre in bulletproof vests, Kevlar, by a few times."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "Silkworms live together in trays, eat mulberry leaves and spin cocoons, and people have farmed them for thousands of years. Spiders do not do this. Most spiders kept close together fight and eat each other. In 2009 CE, the designers Simon Peers and Nicholas Godley showed a golden cloth of spider silk in New York, and a cape followed. It took over a million golden orb-weaving spiders in Madagascar and about four years of work by some eighty people. People collected the spiders each morning, drew the silk from them by hand and released them afterwards. The cape was a work of art and could not be made at scale. So engineers looked for ways to make the silk without keeping spiders at all."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "In the 1990s CE, scientists began to put spider silk genes into other living things. A company put them into goats, so that the silk protein came out in their milk. It was hard to make a good thread from it. Later, researchers put the genes into bacteria and yeast, and the cells made silk protein in a tank, much as yeast works in a bakery vat. In 2017 CE, a team that included Anna Rising, a scientist working in Sweden, spun a thread from a small, simplified silk protein made in bacteria. They did it in water at gentle conditions, as spiders do. Companies such as Spiber in Japan and Bolt Threads in the United States have made fabrics from such proteins. So far, none matches the best natural silk in every way, and cost is a problem."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.0",
+   "value": "Yeast cells in dough make gas from sugar. Yeast cells given a silk gene can instead make silk protein in a tank."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.1.why_open",
+   "value": "Non-human animals use far less energy for the same movement than most robots do. Engineers do not yet know if the gap comes from muscles, from materials, from control or from all three."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Wobble Test, the three-legged stand sat firm on a bent floor, and the four-legged stand rocked. A cockroach, a camera tripod and a robot all use three feet. None of them copied the rest. The rule that three points make a flat plane was already in the floor, there to be found."
+  },
+  {
+   "op": "set",
+   "path": "roots.ask.1",
+   "value": "What else do you think the world already holds, that we have not noticed yet?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.j",
+   "value": "What do you call a four-legged stool on a bumpy floor?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.a",
+   "value": "A rocking stool, until someone folds a paper under one leg."
+  },
+  {
+   "op": "set",
+   "path": "terms.18.meaning",
+   "value": "A piece of the instructions in a living cell, most often for making one protein. Every living cell carries many genes."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "A grown-up lays 2 straws side by side, with their ends level, and cuts both together into 4 pieces of about 5 centimetres each. Use 7 of the 8 pieces. The cut ends must match."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.1",
+   "value": "Make all four legs from soft rolled paper that squashes a little under the load, so that every foot settles to touch."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.1",
+   "value": "A sardine swimming in the sea"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items.1",
+   "value": "A sardine swimming in the sea goes with: A wave of bending runs along the body and pushes water back. A copy: a soft robot fish."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.items.4.0",
+   "value": "a mackerel"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7.pairs.1.0",
+   "value": "sardine"
+  }
+ ]
+}

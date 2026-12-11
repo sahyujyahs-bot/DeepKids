@@ -1510,7 +1510,7 @@
    ],
    "flow": [
     {
-     "id": "a1b",
+     "id": "a4s1",
      "mins": 6,
      "do": "Put a marble in the middle of a flat tray on a smooth table. Pull the tray forward suddenly. Watch the marble.",
      "say": "Guess first. What will the marble do when the tray moves forward?",
@@ -1519,7 +1519,7 @@
      "parent": "Catch the marble if it rolls off, and keep marbles from children under 5."
     },
     {
-     "id": "a1c",
+     "id": "a4s2",
      "mins": 7,
      "do": "Move the tray forward steadily and stop it suddenly. Watch the marble roll on. Say why it does.",
      "say": "What does the marble do when the tray stops?",
@@ -1535,7 +1535,7 @@
      ]
     },
     {
-     "id": "a1d",
+     "id": "a4s3",
      "mins": 7,
      "do": "Say what a tiny passenger on the tray would say. Then say what the table would say. Draw both.",
      "say": "What would a passenger on the tray say? What would a person at the table say?",
@@ -1771,6 +1771,736 @@
     "Tape the straw along the balloon's side, not under it."
    ],
    "your_turn": "Design your own balloon rocket to go farthest with two coins. Draw it, test it three times and write the middle distance."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Pair or Not? A card game about pushes and push backs",
+   "mins": 25,
+   "players": "2 to 4 players, or alone. A parent and a child are enough.",
+   "context": "This is a card game with 20 problems about force pairs, skaters, balloons and rockets. Everyone writes an answer before the card is turned over, and a right answer earns a point. One card has two answers worth defending.",
+   "setup": [
+    {
+     "art": "Twenty two-sided cards shuffled in a pile with the problems facing up.",
+     "caption": "1. Cut out the 20 cards and shuffle them with the problem side up."
+    },
+    {
+     "art": "Players with pencils, slips and a score sheet.",
+     "caption": "2. Give each player a pencil and a slip. Rule up a score sheet by hand."
+    },
+    {
+     "art": "A card turned over to show the answer, with slips beside it.",
+     "caption": "3. Write answers first. Then turn the card over and check."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "20 two-sided cards. The problem is on the front and the answer is on the back",
+     "items": [
+      {
+       "f": "You push a wall with 50 newtons. How hard does the wall push your hand, and in which direction?",
+       "b": "50 newtons, in the opposite direction. The pair is equal and opposite."
+      },
+      {
+       "f": "A swimmer pushes the water backward. What is the other force of the pair?",
+       "b": "The water pushes the swimmer forward, with the same size."
+      },
+      {
+       "f": "Your foot pushes the floor backward when you walk. What pair does it have?",
+       "b": "The floor pushes your foot forward, with the same size. That push moves you."
+      },
+      {
+       "f": "A book rests on a table. The Earth pulls the book down and the table pushes it up. Is this a third-law pair?",
+       "b": "No. Both forces act on the book. The table's push has a pair with the book's push on the table."
+      },
+      {
+       "f": "The Earth pulls a 60 kilogram person with about 600 newtons. How hard does the person pull the Earth?",
+       "b": "About 600 newtons, upward. The Earth hardly moves, because its mass is huge."
+      },
+      {
+       "f": "A 40 kilogram skater and a 60 kilogram skater push each other apart with 60 newtons for one second. How fast does each go?",
+       "b": "The 40 kilogram skater goes 1.5 metres per second and the 60 kilogram skater goes 1.0 metre per second. Acceleration is 60 ÷ 40 = 1.5 and 60 ÷ 60 = 1.0."
+      },
+      {
+       "f": "The two skaters above keep going at their speeds for 2 seconds more. How far does each go in those 2 seconds?",
+       "b": "The lighter one goes 3 metres and the heavier one goes 2 metres. Distance is speed times time."
+      },
+      {
+       "f": "A mosquito hits a bus. Which feels the bigger force?",
+       "b": "Both feel the same size of force. The mosquito changes her motion much more, because she has so little mass."
+      },
+      {
+       "f": "An astronaut of 80 kilograms throws a 1 kilogram wrench away at 5 metres per second. About how fast does she drift the other way?",
+       "b": "About 0.06 metres per second. 1 × 5 ÷ 80 = 0.0625."
+      },
+      {
+       "f": "A rocket burns 600 kilograms of fuel each second and throws the gas out at 3,000 metres per second. What is the thrust?",
+       "b": "1,800,000 newtons. 600 × 3,000 = 1,800,000."
+      },
+      {
+       "f": "The same rocket has a mass of 100 tonnes and a weight of about 981,000 newtons. What is the net force at lift-off?",
+       "b": "About 819,000 newtons upward. 1,800,000 − 981,000 = 819,000, and the rocket lifts off."
+      },
+      {
+       "f": "The same rocket burns only 300 kilograms of fuel each second. Does it lift off?",
+       "b": "No. The thrust is 900,000 newtons, which is less than the weight of 981,000 newtons."
+      },
+      {
+       "f": "A balloon is blown up and its nozzle is tied. It sits on a table and does not move. Why?",
+       "b": "The air pushes outward on every part of the rubber, and every push is cancelled by one opposite. There is no air leaving."
+      },
+      {
+       "f": "A balloon is let go with its nozzle open. Which way does the air go, and which way does the balloon go?",
+       "b": "The air goes backward and the balloon goes forward. Each pushes the other."
+      },
+      {
+       "f": "A rocket is in empty space with no air. Can it speed up?",
+       "b": "Yes. It pushes its gas backward, and the gas pushes it forward. It needs nothing else to push on."
+      },
+      {
+       "f": "A bus brakes suddenly and a ball on the floor rolls forward. True or false: something pushed the ball forward.",
+       "b": "False, from the road. The ball kept moving and the bus slowed under it. Only from inside the bus does it look like a push."
+      },
+      {
+       "f": "A rower faces the back of a boat and pulls an oar. What pushes the boat forward?",
+       "b": "The water pushes the oar forward, because the oar pushes the water backward."
+      },
+      {
+       "f": "A horse pulls a cart. The cart pulls the horse back just as hard. Why does the cart still move?",
+       "b": "The two forces act on different things. On the cart, the horse's pull is bigger than the ground's drag."
+      },
+      {
+       "f": "Which comes first, the push or the push back? Defend your answer.",
+       "b": "Neither comes first, because they are two forces from one meeting. Or you can say what \"at the same instant\" means is tricky. Score a point for either answer with a reason."
+      },
+      {
+       "f": "A squid squirts water out of their body. How does the squid move?",
+       "b": "The squid pushes water backward and the water pushes the squid forward. It is the same idea as a rocket."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each player and 20 boxes in a row for the cards",
+     "items": [
+      "Name of each player, then 20 boxes. Tick the box for every card you answered right."
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the 20 cards and put them in one pile with the problem side up. Nobody looks at the back.",
+    "Turn up the top card. Everyone writes an answer on a slip. Use paper for sums.",
+    "Turn the card over and read the back aloud. Each player who is right earns 1 point.",
+    "A card that asks you to defend an answer gives a point for any answer with a good reason. Say your reason aloud.",
+    "If two players disagree and each can give a reason, the group decides together.",
+    "After 20 cards the game ends. The most points wins. A tie is a shared win.",
+    "To play alone, or as a team, count how many cards you get right out of 20 and try to beat your last score."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 20 cards. Shuffle them with the problem side up. Rule up a score sheet with a row for each player.",
+     "say": "Each card is a small problem about pushes and push backs. Write your answer before we turn the card over.",
+     "kid": "Cut out the cards. Shuffle them. Make a score sheet.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope after the game."
+    },
+    {
+     "id": "g1s2",
+     "mins": 8,
+     "do": "Play the first 7 cards. Turn up a card, write answers, turn it over and mark the score sheet.",
+     "say": "Write your answer first. Then we turn it over together.",
+     "kid": "Turn up a card. Write an answer. Turn it over. Mark your points.",
+     "adult": false,
+     "parent": "Do not tell the answer before the child writes. Watch for the child who says the weight and the table push are a pair."
+    },
+    {
+     "id": "g1s3",
+     "mins": 8,
+     "do": "Play the next 7 cards. Say your reason aloud before you turn each card over.",
+     "say": "Say why you chose your answer, then we check.",
+     "kid": "Play 7 more cards. Say your reasons aloud.",
+     "adult": false,
+     "parent": "One card has two answers worth defending. Accept either with a reason."
+    },
+    {
+     "id": "g1s4",
+     "mins": 4,
+     "do": "Play the last 6 cards. Add up the points. Talk about which card was hardest.",
+     "say": "Which card made you think hardest?",
+     "kid": "Play the last cards. Add the points. Talk about the hardest card.",
+     "adult": false,
+     "think": "Which card could you test with a balloon?"
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Pairs, pushes and push backs (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can name a third-law pair, tell a pair from a trap and use the second law for unequal masses.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A hand pushes a table with 30 newtons. How hard does the table push the hand?",
+     "opts": [
+      "0 newtons",
+      "60 newtons",
+      "30 newtons, the other way"
+     ],
+     "a": 2,
+     "why": "A pair is equal in size and opposite in direction. The table pushes back exactly as hard.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "A girl pushes a door with 15 newtons. The door pushes her with ____ newtons.",
+     "a": [
+      "15"
+     ],
+     "why": "A pair has equal sizes, so the door pushes back with 15 newtons.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "When you walk, your foot pushes the floor backward and the floor pushes your foot forward.",
+     "a": true,
+     "why": "True. The floor's push forward is what moves you. On ice there is little to push on.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A box rests on the floor. Which force is the partner of the floor pushing up on the box?",
+     "opts": [
+      "The box pushing down on the floor",
+      "The Earth pulling the box down",
+      "The box's weight on the Earth"
+     ],
+     "a": 0,
+     "why": "The floor pushes the box, so the box pushes the floor. The Earth's pull on the box pairs with the box's pull on the Earth.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each by whether it is a third-law pair of \"a hand pushes a wall\".",
+     "cats": [
+      "A pair",
+      "Not a pair"
+     ],
+     "items": [
+      [
+       "the wall pushes the hand",
+       "A pair"
+      ],
+      [
+       "the Earth pulls the hand",
+       "Not a pair"
+      ],
+      [
+       "the hand pushes the Earth",
+       "Not a pair"
+      ],
+      [
+       "the wall pushes the hand with the same size",
+       "A pair"
+      ],
+      [
+       "the floor pushes the foot",
+       "Not a pair"
+      ]
+     ],
+     "a": "as given",
+     "why": "A pair names the same two things with the push swapped over. The other forces involve a third thing.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each situation with the other force of its pair.",
+     "pairs": [
+      [
+       "A swimmer pushes water back",
+       "Water pushes the swimmer forward"
+      ],
+      [
+       "A rocket pushes gas down",
+       "Gas pushes the rocket up"
+      ],
+      [
+       "A foot pushes the floor back",
+       "The floor pushes the foot forward"
+      ],
+      [
+       "A bat hits a ball",
+       "The ball pushes the bat"
+      ]
+     ],
+     "a": "as given",
+     "why": "In each, the two forces act on two different things, and they are equal.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of how much the toy moves, from the least to the most. Each is pushed with the same force:",
+     "a": [
+      "A 5 kilogram cart",
+      "A 1 kilogram cart",
+      "A 10 kilogram cart",
+      "A 2 kilogram cart"
+     ],
+     "why": "The same force on a smaller mass gives a bigger change of motion.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "A friend says that a horse and a cart cannot move because the two pulls cancel. What would you say?",
+     "lines": 3,
+     "a": "The two pulls act on different things, one on the cart and one on the horse. The cart moves because the forces on the cart are not balanced.",
+     "why": "A strong answer says that pairs act on different things.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "A book rests on a table. A girl says the book's weight and the table's push up are a third-law pair because they are equal and opposite. What would you say?",
+     "lines": 3,
+     "a": "Both forces act on the book, so they are not a pair. They cancel because the book is still. The table's push has the book's push on the table as its pair.",
+     "why": "A strong answer says both act on the book.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw a rower and a boat in water. Draw the oar's push on the water and the water's push on the oar. Label both.",
+     "a": "A boat with an oar in the water and two arrows, one backward on the water and one forward on the oar.",
+     "why": "The oar pushes the water backward and the water pushes the oar forward.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Is it true that one force comes first, and the other is a reaction?",
+     "views": [
+      {
+       "who": "A teacher who says action then reaction (an imagined view)",
+       "says": "I teach it that way to remember the words. One push comes, and the other answers."
+      },
+      {
+       "who": "A teacher who says both together (an imagined view)",
+       "says": "The two forces come from one meeting. Neither is first."
+      }
+     ],
+     "ask": "Which way helps you think about a ball hitting a wall?",
+     "a": "Answers vary. A strong answer says both forces exist at once, and the first way is only a way to talk.",
+     "why": "The pair is one meeting, and neither force comes first.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A heavy cart and a light cart are pushed apart by a spring between them. Which moves faster?",
+     "opts": [
+      "The heavy one",
+      "The light one",
+      "They move the same"
+     ],
+     "a": 1,
+     "why": "The spring pushes both with the same force, but the light cart has less mass, so it speeds up more.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "A 2 kilogram cart is pushed with a net force of 10 newtons. Its acceleration is ____ metres per second each second.",
+     "a": [
+      "5"
+     ],
+     "why": "10 ÷ 2 = 5. Acceleration is force divided by mass.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "A 3 kilogram cart and a 6 kilogram cart are pushed apart with the same force. How many times faster is the lighter one?",
+     "a": "2",
+     "why": "The lighter cart has half the mass, so it gets twice the acceleration.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A balloon with its nozzle tied shut and sitting on a table has air pushing outward on all of its rubber.",
+     "a": true,
+     "why": "True. The pushes cancel on the opposite sides, so the balloon does not move.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Rockets, balloons and unequal changes (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet goes further: rockets, skaters, squid and the places where the laws are a rule with limits.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A 30 kilogram child and a 60 kilogram adult push apart on a smooth floor. How do their speeds compare?",
+     "opts": [
+      "The child moves twice as fast",
+      "The adult moves twice as fast",
+      "They move at the same speed"
+     ],
+     "a": 0,
+     "why": "The forces are equal. The child has half the mass, so she gets twice the acceleration.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "A rocket throws out 200 kilograms of gas each second at 2,000 metres per second. Its thrust is ____ newtons.",
+     "a": [
+      "400000"
+     ],
+     "why": "200 × 2,000 = 400,000 newtons.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A rocket needs air to push on, so it cannot work in empty space.",
+     "a": false,
+     "why": "False. A rocket pushes on its own gas. It works best in a vacuum, with no air to slow it.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A ball sits on a bus floor. The bus speeds up and the ball rolls backward. What is the honest explanation?",
+     "opts": [
+      "The Earth pushes the ball backward",
+      "The brakes pull the ball backward",
+      "The ball stays as it was, and the bus moved forward under it"
+     ],
+     "a": 2,
+     "why": "The first law holds from the road. From inside, it seems that a force pushes the ball back, but none does.",
+     "outcome": 6
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of how much thrust each needs to lift off, from the least to the most:",
+     "a": [
+      "A 1 tonne rocket",
+      "A 10 tonne rocket",
+      "A 100 tonne rocket",
+      "A 5 tonne rocket"
+     ],
+     "why": "To lift off, thrust must be bigger than weight, and weight grows with mass.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each person or place with its story.",
+     "pairs": [
+      [
+       "Hyder Ali and Tipu Sultan",
+       "Rulers of Mysore whose rocket troops used iron-cased rockets in battle"
+      ],
+      [
+       "Thumba",
+       "The place where the first Indian rocket was launched in 1963 CE"
+      ],
+      [
+       "The fishing families of Thumba",
+       "Gave land and a church for the launch station"
+      ],
+      [
+       "Chandrayaan-3",
+       "An Indian mission that landed near the Moon's south pole in 2023 CE"
+      ]
+     ],
+     "a": "as given",
+     "why": "These are real parts of the story of rockets in India, from war weapons to space exploration.",
+     "outcome": 5
+    },
+    {
+     "t": "sort",
+     "p": "Sort each by whether it is a push of a pair with a weight.",
+     "cats": [
+      "Partner of the Earth pulling a person",
+      "Not that partner"
+     ],
+     "items": [
+      [
+       "the person pulling the Earth",
+       "Partner of the Earth pulling a person"
+      ],
+      [
+       "the floor pushing the person up",
+       "Not that partner"
+      ],
+      [
+       "the person pushing the floor",
+       "Not that partner"
+      ],
+      [
+       "the Earth pulling the person",
+       "Not that partner"
+      ],
+      [
+       "the person pulling on the Earth with the same force",
+       "Partner of the Earth pulling a person"
+      ]
+     ],
+     "a": "as given",
+     "why": "The partner of the Earth pulling you is you pulling the Earth, with the same size. The floor's push has its own partner.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Why does a squid shooting water out of their body move the opposite way?",
+     "lines": 3,
+     "a": "The squid pushes the water backward, and the water pushes the squid forward. It is a third-law pair, the same as a balloon or a rocket.",
+     "why": "A strong answer uses the pair.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Explain why a mosquito and a bus feel the same size of force when they hit, but only the mosquito changes her motion a lot.",
+     "lines": 3,
+     "a": "The two forces are a pair, so they are equal. The second law says acceleration is force divided by mass, and the mosquito has very little mass, so her motion changes far more.",
+     "why": "A strong answer uses both the third law and the second law.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a balloon rocket on a thread with the streamer behind it. Draw arrows for the air and for the balloon.",
+     "a": "A balloon with a nozzle at the back, an arrow backward for the air and an arrow forward for the balloon, and a tissue streamer blown backward.",
+     "why": "The air goes backward and the balloon goes forward.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Before Newton, some people said a thing keeps moving only while something pushes it. Others said it stops only because something stops it. What would you test to choose between them?",
+     "views": [
+      {
+       "who": "Aristotle, as reported",
+       "says": "A thing keeps moving only while it is pushed. Take away the push and it stops."
+      },
+      {
+       "who": "A reader of the Mohist texts",
+       "says": "A thing stops only because something stops it, such as friction."
+      }
+     ],
+     "ask": "What test would help?",
+     "a": "Answers vary. A strong answer suggests a smoother surface that lets the thing slide farther, as in the marble test.",
+     "why": "The test of smoother and smoother surfaces points to the second view. Scientists agree with it today, with the laws as a very good rule with limits.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Newton's laws are a poor guide for which of these?",
+     "opts": [
+      "A very fast particle near the speed of light",
+      "A bus braking",
+      "A stone dropped from a hand"
+     ],
+     "a": 0,
+     "why": "The laws are very accurate for everyday things. They fail for very high speeds, very small things and very strong gravity.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A 60 kilogram skater pushes a 40 kilogram skater with 80 newtons for one second. How many metres per second does the lighter skater reach?",
+     "a": "2",
+     "why": "80 ÷ 40 = 2 metres per second each second, and for one second the speed is 2 metres per second.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "A rocket has a thrust of 1,500,000 newtons and a weight of 981,000 newtons. The net force is about ____ newtons.",
+     "a": [
+      "519000"
+     ],
+     "why": "1,500,000 − 981,000 = 519,000.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "The Earth pulls you down, and you pull the Earth up with the same force.",
+     "a": true,
+     "why": "True. The Earth hardly moves because its mass is huge.",
+     "outcome": 3
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty reasoning and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks you to find faulty reasoning, to weigh views and to ask a question nobody can answer yet.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A rocket of 100 tonnes has a weight of about 981,000 newtons. Which thrust lets it lift off?",
+     "opts": [
+      "900,000 newtons",
+      "1,200,000 newtons",
+      "981,000 newtons"
+     ],
+     "a": 1,
+     "why": "The thrust must be bigger than the weight, so the net force is up. At exactly 981,000 the rocket would hover.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A big heavy truck and a small car crash head on. The truck pushes the car harder than the car pushes the truck.",
+     "a": false,
+     "why": "False. The two forces are a pair and are equal. The car changes motion more, because it has less mass.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "A spring pushes two carts apart with the same force. One cart has 4 times the mass. The lighter cart has ____ times the acceleration.",
+     "a": [
+      "4"
+     ],
+     "why": "Acceleration is force divided by mass, so one quarter of the mass gives 4 times the acceleration.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "An astronaut of 60 kilograms throws a 3 kilogram bag at 4 metres per second. How fast does she drift back?",
+     "opts": [
+      "4 metres per second",
+      "0.05 metres per second",
+      "0.2 metres per second"
+     ],
+     "a": 2,
+     "why": "3 × 4 = 12 and 12 ÷ 60 = 0.2. The bag and the astronaut have equal and opposite pushes.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A girl says: \"A rocket cannot push on air in space, so it cannot work.\" What would you say?",
+     "lines": 3,
+     "a": "A rocket does not push on air. It pushes its own gas backward, and the gas pushes the rocket forward. It works in a vacuum.",
+     "why": "A strong answer says the pair is the rocket and its gas.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of the speed each reaches from a standing start with the same force for one second. They have masses:",
+     "a": [
+      "10 kilograms",
+      "2 kilograms",
+      "5 kilograms",
+      "20 kilograms"
+     ],
+     "why": "The same force on a smaller mass gives a bigger speed.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each word with its meaning.",
+     "pairs": [
+      [
+       "Viewpoint",
+       "The place and motion you look from"
+      ],
+      [
+       "Thrust",
+       "The push from throwing something backward"
+      ],
+      [
+       "Net force",
+       "What is left when forces on one thing are added"
+      ],
+      [
+       "Pair",
+       "Two forces between two things"
+      ]
+     ],
+     "a": "as given",
+     "why": "These words are the tools for using the three laws.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Why can GPS satellites show a small failure of Newton's laws?",
+     "opts": [
+      "Their clocks run slightly differently, and the system must correct for it",
+      "They move too slowly",
+      "They carry no clocks"
+     ],
+     "a": 0,
+     "why": "Relativity makes satellite clocks differ from clocks on the ground. Newton's laws are a very good rule that is not exact at high speed and in strong gravity.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Rockets from Mysore were used as weapons in the 1780s CE. Rockets from Thumba carried instruments. What do these two stories tell us about how people use pushes and push backs?",
+     "lines": 3,
+     "a": "The same idea can be used to harm and to explore. People choose how to use knowledge, and we can remember the harm that weapons caused as well as the work of the families and scientists at Thumba.",
+     "why": "A strong answer is calm and names both uses.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Should the first law be called a law of nature, or a rule that is true only from some viewpoints?",
+     "views": [
+      {
+       "who": "A physics teacher (an imagined view)",
+       "says": "It is a law, because from a steady viewpoint every test agrees."
+      },
+      {
+       "who": "A philosopher (an imagined view)",
+       "says": "It is a rule that holds only from some viewpoints, so it is a very good guide with a limit."
+      }
+     ],
+     "ask": "Which seems more honest to you, and why?",
+     "a": "Answers vary. A strong answer says both agree on the facts and differ on the word law.",
+     "why": "Both views agree on what happens. They differ on what to call the rule.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw the forces on a book on a table. Show which two are equal and cancel, and which one is a pair with the book's push on the table.",
+     "a": "A book with a down arrow for weight, an up arrow for the table's push, and a separate arrow on the table for the book's push down.",
+     "why": "The two arrows on the book cancel. The table's push on the book pairs with the book's push on the table.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A rocket throws out 500 kilograms of gas each second at 4,000 metres per second. What is the thrust in million newtons?",
+     "a": "2",
+     "why": "500 × 4,000 = 2,000,000 newtons, or 2 million.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A balloon on a track would move farther with a bigger balloon, because more air pushes for longer.",
+     "a": true,
+     "why": "True. It is a test you can run, and it usually works.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Which is the best way to say the third law?",
+     "opts": [
+      "If A pushes B, then B pushes A, the same size, the opposite way",
+      "A force and its reaction cancel",
+      "The bigger thing pushes harder"
+     ],
+     "a": 0,
+     "why": "The two forces of a pair act on different things and are equal, so they do not cancel on one thing.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Write one question about forces or motion that nobody can answer yet. Say how you might begin to find out.",
+     "lines": 3,
+     "a": "Answers vary. For example: what does at the same instant mean for two far apart things? One could start by learning about how time and distance are measured.",
+     "why": "A good question names something not known and a first step.",
+     "outcome": 6
+    }
+   ]
   }
  ]
 }

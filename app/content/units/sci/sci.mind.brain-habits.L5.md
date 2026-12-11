@@ -540,7 +540,7 @@ Saraswathi smiled and reached for the rope. 'That,' she said, 'is a question for
 9. (perspective) Should a school try to stop mind-wandering in class?  
    **Answer:** Answers vary. A strong answer says that wandering can cost learning and can also help ideas, and that the skill is choosing when.. *Why:* Both views have evidence. No view is marked right here.
 10. (mcq) After a test, a classmate says, 'My mind wandered. I am useless.' What could you say?  
-   Options: You are right, you are useless / Just stop thinking / Wandering is normal, and 'useless' is only a story / Do not tell anyone  
+   Options: Wandering is normal, and 'useless' is only a story / Just stop thinking / You are right, you are useless / Do not tell anyone  
    **Answer:** Wandering is normal, and 'useless' is only a story. *Why:* Nearly everyone's mind wanders. A story such as 'I am useless' is not the same as what happened, and noticing the difference is a skill.
 11. (truefalse) Walking can help people think of new ideas.  
    **Answer:** True. *Why:* True. In a study, people who walked gave more new ideas than people who sat.
@@ -551,11 +551,11 @@ Saraswathi smiled and reached for the rope. 'That,' she said, 'is a question for
 14. (odd) Odd one out as a way to notice a habit: a diary, a one-breath pause, a kind helper, or scolding yourself.  
    **Answer:** Scolding yourself, because the others are gentle ways of noticing and scolding is not.. *Why:* Noticing a habit works best with kindness, since scolding only makes the mind go further.
 15. (mcq) A child riding a familiar cycle path thinks about lunch, but on a new path thinks only about the cycle. Why?  
-   Options: Practice makes steps automatic, and a new task needs attention / The familiar path is harder / New paths are always longer / She likes the familiar path less  
+   Options: New paths are always longer / The familiar path is harder / Practice makes steps automatic, and a new task needs attention / She likes the familiar path less  
    **Answer:** Practice makes steps automatic, and a new task needs attention. *Why:* A practised task leaves room for the mind to wander. A new one asks for attention.
 ### Networks, wandering and the story of 'me' (stretch) (stretch, 15 questions)
 1. (mcq) Some brain areas used more fuel at rest than during tasks. What did scientists conclude?  
-   Options: The brain has activity of its own at rest / The brain turns off at rest / Tasks stop the brain / Scans are always wrong  
+   Options: Tasks stop the brain / The brain turns off at rest / The brain has activity of its own at rest / Scans are always wrong  
    **Answer:** The brain has activity of its own at rest. *Why:* The surprise led them to name a default mode. It showed that the resting brain is busy.
 2. (mcq) When the focus network goes up, the default network usually goes down. When do they work together?  
    Options: In deep sleep / In creative thinking / In a loud noise / They never work together  
@@ -579,7 +579,7 @@ Saraswathi smiled and reached for the rope. 'That,' she said, 'is a question for
 11. (perspective) Is the 'me' a story?  
    **Answer:** Answers vary. A strong answer picks one and gives a reason, and notes that science cannot settle it yet.. *Why:* The views disagree and no view is marked right here.
 12. (mcq) Which needs a doctor or psychologist?  
-   Options: Deciding to take a break / Noticing the mind wandered / Deciding whether a lasting attention difficulty has a name / Counting breaths  
+   Options: Deciding whether a lasting attention difficulty has a name / Noticing the mind wandered / Deciding to take a break / Counting breaths  
    **Answer:** Deciding whether a lasting attention difficulty has a name. *Why:* Only a doctor or psychologist can decide, after talking with the person and their family. Nobody should diagnose themselves or a friend.
 13. (count) A study sends 200 beeps and finds 94 of them with the mind off task. What percent is that?  
    **Answer:** 47. *Why:* 94 ÷ 200 = 0.47, which is 47 percent.
@@ -589,10 +589,10 @@ Saraswathi smiled and reached for the rope. 'That,' she said, 'is a question for
    **Answer:** Tying shoelaces you have tied for years, because it is practised and the others are new tasks.. *Why:* New tasks need attention. A practised task leaves the mind free.
 ### Evidence, doubt and kindness (challenge) (challenge, 15 questions)
 1. (mcq) A study finds that wandering to unpleasant thoughts goes with feeling less happy. Why can we not say it causes unhappiness?  
-   Options: Unhappy people may wander to bad thoughts, so the cause may run the other way / Wandering always makes people happy / Happiness has no cause / The study was too long  
+   Options: The study was too long / Wandering always makes people happy / Happiness has no cause / Unhappy people may wander to bad thoughts, so the cause may run the other way  
    **Answer:** Unhappy people may wander to bad thoughts, so the cause may run the other way. *Why:* A link does not show the direction of cause. Unhappy feelings could lead to unpleasant wandering.
 2. (mcq) A rat replays a maze path in sleep. What can we not conclude?  
-   Options: That her nerve cells fire in order / That she dreams in pictures as a person does / That her brain is active in sleep / That researchers measured it  
+   Options: That she dreams in pictures as a person does / That her nerve cells fire in order / That her brain is active in sleep / That researchers measured it  
    **Answer:** That she dreams in pictures as a person does. *Why:* The finding is about nerve cells firing in order. What it is like for her, if anything, is not known.
 3. (truefalse) A resting brain scan alone can tell a doctor what is wrong with one child.  
    **Answer:** False. *Why:* False. A scan tells us far more about groups than about one person. A doctor uses it with much else.
@@ -634,13 +634,13 @@ Saraswathi smiled and reached for the rope. 'That,' she said, 'is a question for
    Options: The resting brain is busy, not switched off / The brain stops when we rest / Sums need no fuel / Scans cannot be trusted  
    **Answer:** The resting brain is busy, not switched off. *Why:* The resting brain keeps working. It remembers, imagines and tells stories.
 2. (mcq) Why was the default network said to be found by accident?  
-   Options: They were looking for it / A child told them / Researchers noticed some areas used more fuel at rest than during tasks / It was seen in a dream  
+   Options: They were looking for it / A child told them / It was seen in a dream / Researchers noticed some areas used more fuel at rest than during tasks  
    **Answer:** Researchers noticed some areas used more fuel at rest than during tasks. *Why:* They were studying which areas work during tasks and were surprised by the areas that were more active at rest.
 3. (mcq) Planning tomorrow's school bag and remembering last week's trip both use the default network. What do they share?  
-   Options: Each needs a pencil / Each takes the mind out of the present moment / Each uses only eyes / Each is a habit  
+   Options: Each takes the mind out of the present moment / Each needs a pencil / Each uses only eyes / Each is a habit  
    **Answer:** Each takes the mind out of the present moment. *Why:* Remembering and imagining move the mind to another time. That is what the default network seems to help with.
 4. (mcq) A headline says 'the brain's love centre found' because one area was active. What is the flaw?  
-   Options: The same area can be active in many different things / Love has no cause / Scans show only bones / The headline is too long  
+   Options: Love has no cause / The same area can be active in many different things / Scans show only bones / The headline is too long  
    **Answer:** The same area can be active in many different things. *Why:* Reasoning from an active area to one particular thought is reverse inference. The same area can be active in many things.
 5. (mcq) One cook chops onions she has chopped for years. Another follows a new recipe. Whose mind wanders more?  
    Options: The second, because it is hard / Both the same / The first, because a practised task leaves room / Neither, minds do not wander  
@@ -652,13 +652,13 @@ Saraswathi smiled and reached for the rope. 'That,' she said, 'is a question for
    Options: Nearly everyone's mind wanders, and it plans and helps ideas come / You are right / Only children wander / Wandering means a weak brain  
    **Answer:** Nearly everyone's mind wanders, and it plans and helps ideas come. *Why:* Wandering is common and useful, though it can cost if you miss what is said. It is no sign of laziness.
 8. (mcq) A child stuck on a puzzle goes for a walk and then solves it. What idea could explain this?  
-   Options: The puzzle changed / Walking is magic / Incubation: the mind keeps working while wandering / The child forgot the puzzle  
+   Options: The puzzle changed / Walking is magic / The child forgot the puzzle / Incubation: the mind keeps working while wandering  
    **Answer:** Incubation: the mind keeps working while wandering. *Why:* A problem set aside can come to a solution while the mind is on something else.
 9. (mcq) Two cousins tell different stories of the same wedding, and both are sure. What does this suggest about the story of 'me'?  
    Options: One cousin is lying / Each telling is built from memory and can differ / Memory is a video / The wedding did not happen  
    **Answer:** Each telling is built from memory and can differ. *Why:* The brain builds a picture from memory each time. So two tellings can differ and both be honest.
 10. (mcq) Which view says there is no fixed self behind the flow of body, feelings and habits?  
-   Options: The Buddha's teaching of anatta / Advaita Vedanta / A brain scan / A weather chart  
+   Options: A weather chart / Advaita Vedanta / A brain scan / The Buddha's teaching of anatta  
    **Answer:** The Buddha's teaching of anatta. *Why:* The Buddha taught no fixed self. Advaita Vedanta holds that the self is real. The views disagree.
 11. (mcq) After a mistake, a child thinks 'I am useless'. Which step helps most?  
    Options: Scold the thought / Hide the mistake / Notice that 'I am useless' is a story, and come back kindly / Say 'never again'  
@@ -667,10 +667,10 @@ Saraswathi smiled and reached for the rope. 'That,' she said, 'is a question for
    Options: It makes the habit stronger / You cannot change what you cannot see / It removes the habit / It is a test  
    **Answer:** You cannot change what you cannot see. *Why:* Noticing comes before changing. A diary makes the habit visible.
 13. (mcq) A friend finds it hard to focus and says, 'I must have something wrong with my brain.' What is the kindest reply?  
-   Options: Tell a trusted grown-up, since only a doctor or psychologist can decide / Yes, you must / Ignore it / Say she is lazy  
+   Options: Ignore it / Yes, you must / Tell a trusted grown-up, since only a doctor or psychologist can decide / Say she is lazy  
    **Answer:** Tell a trusted grown-up, since only a doctor or psychologist can decide. *Why:* Nobody should diagnose themselves or a friend. A trusted grown-up can arrange help.
 14. (mcq) Scientists disagree about whether 'default' is a good name for the network. What does this show?  
-   Options: Scientists know nothing / Today's map of the brain is a first draft with open questions / The network is not real / Brain research has stopped  
+   Options: Today's map of the brain is a first draft with open questions / Scientists know nothing / The network is not real / Brain research has stopped  
    **Answer:** Today's map of the brain is a first draft with open questions. *Why:* Science says what is solid and where it ends. The name and the work of the network are still argued.
 
 ## Applications
