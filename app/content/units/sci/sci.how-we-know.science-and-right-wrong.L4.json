@@ -301,7 +301,7 @@
    "concept": "The Bt brinjal hearings of 2010: a country talks before it decides",
    "status": "defined",
    "definition": "In 2010 India's government held public meetings in seven cities about a GM brinjal, and then paused the release.",
-   "description": "Cotton is worn, not eaten. In 2009 India's expert committee cleared the first GM food crop, a Bt brinjal. Before allowing it, the environment minister held open meetings in seven cities in January and February 2010. About 8,000 people came: farmers, scientists, doctors, students and others. Some scientists said the new brinjal would cut the heavy spraying that brinjal gets. Others said the safety tests were too short and were done by the seed company itself. Farmers asked what would happen to India's hundreds of local brinjals if pollen carried the gene to them. The minister then paused the release, and no release has followed. Bangladesh made the other choice and has grown Bt brinjal since 2014.",
+   "description": "Cotton is worn, not eaten. In 2009 India's expert committee cleared the first GM food crop, a Bt brinjal. Before allowing it, the environment minister held open meetings in seven cities in January and February 2010. Thousands of people came: farmers, scientists, doctors, students and others. Some scientists said the new brinjal would cut the heavy spraying that brinjal gets. Others said the safety tests were too short and were done by the seed company itself. Farmers asked what would happen to India's hundreds of local brinjals if pollen carried the gene to them. The minister then paused the release, and no release has followed. Bangladesh made the other choice and has grown Bt brinjal since 2014.",
    "examples": [
     "Two neighbouring countries weighed a similar question and chose differently.",
     "India is one of the places where brinjal was first grown, so wild and local brinjals that could receive pollen grow near the fields."
@@ -645,28 +645,18 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. Written on paper, not tried at home. The main investigation needs 2 or more people (others can be asked by phone), paper and pencils, and one made-up case card of about six facts with two options and a 'wait' option. It should be balanced so that disagreement is likely. If everyone chooses the same, each person argues the other side for two minutes and the family tries a second case. Nothing in this lesson asks a child to handle an animal, a medicine or a chemical. The story has a child who uses insulin: keep every mention factual and kind, and write no quiz item about a person's condition. Never present either debate as settled.",
+  "note": "Deep fields only. Written on paper, not tried at home. The main investigation needs 2 or more people (others can be asked by phone), paper and pencils, and one made-up case card of about six facts with two options and a 'wait' option. It should be balanced so that disagreement is likely. If everyone chooses the same, each person argues the other side for two minutes and the family tries a second case. Nothing in this lesson asks a child to handle an animal, a medicine or a chemical. The story has a child who uses insulin: keep every mention factual and kind, and write no quiz item about a person's condition. Never present either debate as settled. Fact check 11 Dec 2026: 24 items checked in the original verify list and in a read of the whole unit; 14 were fine, 6 corrected, 4 softened, 0 removed. 2022 exemption (March/April 2022) and the two gene-edited rice varieties announced in May 2025 were checked against ICAR and press reports; the March 2023 change to the drug rules was checked against press reports.",
   "main_investigation": "The Same Facts Test. Each person reads the same case card and secretly writes a choice and the one value that decided it. The family compares the slips and sorts each disagreement into 'a fact we could check' or 'what matters most'. Then they list everyone the choice touches and circle those at the table (the deep truth uses this list). Last, one new fact is read out and each person says if it changes their choice.",
   "verify": [
-   "Elixir Sulfanilamide, 1937: more than 100 deaths, and Frances Oldham Kelsey's part in the animal tests as a student in Eugene Geiling's laboratory.",
-   "Thalidomide: first sold in 1957, more than 10,000 babies affected, no harm seen in rats, harm later seen in rabbits and monkeys.",
-   "About nine in ten medicines that pass animal tests fail in human trials (the usual figure is for medicines entering human trials).",
-   "More than 10 crore laboratory animals a year worldwide (estimates vary widely).",
-   "Rukmini Devi Arundale's bill in the 1950s leading to the Prevention of Cruelty to Animals Act, 1960.",
-   "India's ban on testing cosmetics on animals, 2014, as the first in South Asia, and the 2023 change to the New Drugs and Clinical Trials Rules.",
-   "Donald Ingber's lung-on-a-chip, 2010.",
-   "Ashoka's Rock Edict 2 (medical care for people and other animals) and Pillar Edict 5 (protected animals).",
-   "Tirukkural chapter 33 is Kollamai, and couplet 322 is the one paraphrased. Acharanga Sutra 1.4.1 wording. Isha Upanishad verse 6 wording.",
-   "Bt cotton allowed in India in 2002 and grown on more than nine in ten cotton fields. Pink bollworm resistance within about ten to fifteen years.",
-   "Bt brinjal: cleared by the expert committee in 2009, seven city meetings with about 8,000 people in early 2010, pause from February 2010, grown in Bangladesh since 2014.",
-   "Mattu gulla's protected name (geographical indication).",
-   "United States academies' 2016 report reviewed about 900 studies.",
-   "India's 2022 exemption for some gene-edited plants and the two gene-edited rice varieties announced in 2025. The European court ruling of 2018. The gene-edited tomato sold in Japan since 2021.",
-   "Golden Rice made in 2000 and first approved for planting in the Philippines in 2021 (later challenged in court).",
-   "Prajateerpu, 2001: make-up of the jury (mostly women, small farmers, Dalit and Adivasi members).",
-   "Clinical Trials Registry of India: opened 2007, compulsory from 2009.",
-   "The sweet potato carries genes from bacteria (Kyndt and others, 2015). Nina Fedoroff's and Sheila Jasanoff's views as paraphrased. Sheila Jasanoff born in Kolkata.",
-   "Recombinant insulin made by bacteria since about 1978 and sold from 1982. Insulin first worked out on dogs in Toronto in 1921."
+   "Home trial of the Same Facts Test: do real families disagree on the Marsh Road card?",
+   "Thalidomide: first sold in 1957, more than 10,000 babies affected, no harm in rats and harm in rabbits and monkeys (check against a pharmacology history).",
+   "The figure that roughly nine in ten medicines that reach trials on people are never approved (it varies by source and period). More than 10 crore laboratory animals a year (estimates vary).",
+   "Rukmini Devi Arundale's bill: sources give 1952 or 1954; and when the national experiments committee (CPCSEA) was set up.",
+   "Wording of Acharanga Sutra 1.4.1, Isha Upanishad verse 6 and Tirukkural 322 against a standard translation.",
+   "Prajateerpu 2001: exact jury size and make-up (sources say over two thirds women, most Dalit or Adivasi) and the criticism of how it was run.",
+   "Bt brinjal: seven city meetings, 13 January to 6 February 2010, and the number of people who came (no figure is now given). Golden Rice: what the Philippine courts have decided since April 2024.",
+   "About 900 studies in the 2016 United States academies' report; Bt cotton on more than nine in ten fields; pink bollworm resistance in about ten to fifteen years; Mattu gulla protected name; gene-edited tomato sold in Japan since 2021; European court ruling of 2018.",
+   "Sweet potato carries bacterial genes (Kyndt and others, 2015); Fedoroff's and Jasanoff's views as paraphrased; recombinant insulin since about 1978 and sold from 1982."
   ],
   "flashcard_words": [
    "value",

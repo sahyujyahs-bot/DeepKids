@@ -639,25 +639,17 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. Written on paper, not tried at home. The main investigation needs two rubber bands of the same kind and size, a ruler, a door handle or a table leg, and a second person. Link the two bands by looping one through the other. Stretch gently, never to more than about twice the resting length, and keep faces away from the line of the bands, because a band can snap. The bands should usually stretch equally at every pull. If they do not, the bands differ: swap their places, and the longer stretch should follow the band, not the puller. The roots deep truth depends on this equal stretch. A balloon let go untied can be a second, quick test for the rocket card. Small rubber bands and balloons are a choking risk for children under 5. Karma is taught as an idea people hold: no quiz item should mark a view of karma right or wrong, and none should ask a child about their own family's beliefs.",
+  "note": "Deep fields only. Written on paper, not tried at home. The main investigation needs two rubber bands of the same kind and size, a ruler, a door handle or a table leg, and a second person. Link the two bands by looping one through the other. Stretch gently, never to more than about twice the resting length, and keep faces away from the line of the bands, because a band can snap. The bands should usually stretch equally at every pull. If they do not, the bands differ: swap their places, and the longer stretch should follow the band, not the puller. The roots deep truth depends on this equal stretch. A balloon let go untied can be a second, quick test for the rocket card. Small rubber bands and balloons are a choking risk for children under 5. Karma is taught as an idea people hold: no quiz item should mark a view of karma right or wrong, and none should ask a child about their own family's beliefs. Fact check 11 Dec 2026: 26 items checked in the original verify list and in a read of the whole unit; 12 were fine, 9 corrected, 5 softened, 0 removed. The Earth and Moon figures, vulture ban year, Goddard correction year and the number of Stevenson cases match standard references; the vulture to rabies chain is now marked as one study's estimate.",
   "main_investigation": "The Two Rubber Bands Test. Two linked rubber bands, one end on a door handle and the other in the child's hand. The child first predicts who pulls harder, the hand or the handle. Then the family measures the length of each band at a gentle pull, a medium pull and a firm pull, and again with two people pulling against each other, one trying to 'pull harder'. Both bands should measure the same each time.",
   "verify": [
-   "Home trial of the Two Rubber Bands Test: do two ordinary same-size bands stretch equally enough for a child's ruler to show it, and is the swap check clear?",
-   "Newton's scholium: collisions of balls of wool, steel, cork and glass, and the floating magnet and iron.",
-   "Wallis, Wren and Huygens sent collision rules to the Royal Society in 1668 and 1669. Du Châtelet's translation printed in 1759.",
-   "The 1920 newspaper editorial about Goddard and the 1969 correction (The New York Times).",
-   "LVM3 lift-off mass of about 640 tonnes, Chandrayaan-3 launch date, and Ritu Karidhal Srivastava as mission director of Chandrayaan-2.",
-   "Vultures: more than 95 in 100 lost within about fifteen years, Vibhu Prakash's counts, Oaks 2004, India's ban in 2006, the link to dogs and rabies, the Pinjore breeding centre, and the meloxicam tests of 2006.",
-   "Sakichi Toyoda as the source of the 'five whys'.",
-   "Libet 1983: the size of the gap (given as about a third of a second) and Schurger's 2012 reading.",
-   "Brembs and colleagues' 2007 fruit fly study, and Martin Heisenberg's view as paraphrased.",
-   "Brihadaranyaka Upanishad 4.4.5, Anguttara Nikaya 6.63, Tattvartha Sutra on karma as fine matter, Samkhya Karika verse 9, Vaisheshika Sutra 1.2.1, Chandogya Upanishad 6.1.4, Bhagavad Gita 2.47, and the 'when this is, that is' line in Samyutta Nikaya chapter 12: each wording needs a reader of the text.",
-   "Ambedkar's and Vivekananda's views of karma as paraphrased. Melvin Lerner's 1966 finding.",
-   "Mackie 1965, Mill 1843, Hume 1748, Russell 1912, Mach 1883, Pearl 2000, Nancy Cartwright's view.",
-   "Earth and Moon: mass ratio of about 81 and the shared point about 4,700 kilometres from the Earth's centre.",
-   "51 Pegasi: 4.2-day period, 1995, Nobel Prize 2019.",
-   "Ian Stevenson: more than 2,000 cases.",
-   "Manamadurai pottery and the use of grog from old fired pots."
+   "Home trial of the Two Rubber Bands Test: do two ordinary same-size bands stretch equally enough for a child's ruler to show it, and is the swap check clear? Also the balloon rocket on a 3 to 4 metre string.",
+   "Newton's scholium: collisions of balls of wool, steel, cork and glass, and the floating magnet and iron. Wallis, Wren and Huygens to the Royal Society in 1668 and 1669. Du Châtelet's translation printed in 1759.",
+   "The 1920 newspaper editorial about Goddard and the 1969 correction. LVM3 lift-off mass of about 640 tonnes. Ritu Karidhal Srivastava as mission director of Chandrayaan-2.",
+   "Vultures: more than 95 in 100 lost within about fifteen years, Vibhu Prakash's counts, Oaks 2004, India's ban in 2006, the Pinjore centre, the meloxicam tests of 2006. The 2024 study's chain through dogs and rabies is an estimate that some scientists doubt.",
+   "Sakichi Toyoda as the source of the five whys. Libet's gap of about a third of a second and Schurger's 2012 reading. Brembs and colleagues 2007 and Martin Heisenberg's view as paraphrased.",
+   "Wording against the texts: Brihadaranyaka Upanishad 4.4.5, Anguttara Nikaya 6.63, Tattvartha Sutra on karma, Samkhya Karika verse 9, Vaisheshika Sutra 1.2.1, Chandogya Upanishad 6.1.4, Bhagavad Gita 2.47, Samyutta Nikaya chapter 12.",
+   "Ambedkar's and Vivekananda's views of karma as paraphrased. Lerner 1966. Mackie 1965, Mill 1843, Hume 1748, Russell 1912, Mach 1883, Pearl 2000, Nancy Cartwright's view.",
+   "Earth and Moon mass ratio of about 81 and the shared point about 4,700 km from the Earth's centre. 51 Pegasi 4.2-day period, 1995, Nobel 2019. Ian Stevenson: more than 2,000 cases. Manamadurai potters grinding old pots into grit."
   ],
   "flashcard_words": [
    "cause",

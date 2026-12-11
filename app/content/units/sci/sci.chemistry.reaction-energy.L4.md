@@ -61,7 +61,7 @@
 Touch a steel tumbler and a cotton towel that have been in the same room all day. The steel feels colder. Yet both are at the same temperature, as a thermometer would show. Your skin does not measure temperature. Your skin senses how fast heat is leaving your finger or coming into it. Steel carries heat away from your finger quickly, so it feels cold. Cotton carries heat away slowly. That is why we need a thermometer when we want to know how hot a thing really is. Your fingers are still useful for one job. They are good at telling which of two things of the same material is hotter.
 - e.g. Put one hand in cool water and the other in comfortably hot tap water for a minute, then put both in room-temperature water. The same water feels hot to one hand and cold to the other.
 - e.g. A healthy human body stays close to 37 degrees Celsius. A room on a pleasant day is about 25 degrees.
-- **Ayurveda, in the Charaka Samhita, and the Unani and Chinese traditions of medicine:** These traditions sort foods and medicines as heating or cooling by their effect on the body. Mango and ginger are called heating, and cucumber and tender coconut water cooling, whatever temperature they are served at. This is a different meaning of hot and cold from the one a thermometer gives.
+- **Ayurveda, in the Charaka Samhita, and the Unani and Chinese traditions of medicine:** These traditions sort foods and medicines as heating or cooling by their effect on the body. In many families' lists, mango and ginger are called heating, and cucumber and tender coconut water cooling, whatever temperature they are served at. This is a different meaning of hot and cold from the one a thermometer gives.
 - **Scientists who study the senses:** Skin has separate sensors for heat and for cold. The cold sensors also answer to menthol in mint, and the heat sensors to the capsaicin in chilli. So a feeling of hot or cold can arise with no change of temperature at all.
 ### Temperature tells how fast the particles of a thing are jiggling · *defined*
 **Definition:** Everything is made of particles far too small to see, and they never stop moving. The higher the temperature, the faster they move.
@@ -98,7 +98,7 @@ Now look at a reaction you have seen all your life. An iron gate left in the rai
 ### A hand-warmer is rusting made fast · *defined*
 **Definition:** A disposable hand-warmer is a pouch of iron powder, water, salt and two materials that hold water and spread heat. When air reaches the iron, it rusts within hours and gives out its heat.
 
-A hand-warmer takes the gate's slow reaction and hurries it. Inside the cloth pouch is iron ground to a fine black powder. A powder has far more surface open to the air than a solid bar of the same weight. The pouch also holds a little water, salt to speed the rusting, and powdered charcoal to spread the heat. A crumbly mineral called vermiculite holds the water so that the powder stays damp but loose. The pouch is sold inside a sealed plastic wrapper that keeps air out. Tear the wrapper, and oxygen reaches the iron. Within minutes the pouch should be at about 50 to 60 degrees, and it stays hot for several hours.
+A hand-warmer takes the gate's slow reaction and hurries it. Inside the cloth pouch is iron ground to a fine black powder. A powder has far more surface open to the air than a solid bar of the same weight. The pouch also holds a little water, salt to speed the rusting, and powdered charcoal to spread the heat. A crumbly mineral called vermiculite holds the water so that the powder stays damp but loose. The pouch is sold inside a sealed plastic wrapper that keeps air out. Tear the wrapper, and oxygen reaches the iron. Within minutes the pouch should reach up to about 50 to 60 degrees, and it stays hot for several hours.
 - e.g. Trekkers and soldiers in the high passes of Ladakh carry these pouches inside gloves and boots.
 - e.g. In Kashmir, people have long carried a kangri under a long woollen cloak. It is a clay pot of glowing embers in a wicker basket. The kangri burns charcoal, which is also a reaction with oxygen that gives out heat.
 ### The pouch sets its own temperature by letting air in slowly · *defined*
@@ -106,7 +106,7 @@ A hand-warmer takes the gate's slow reaction and hurries it. Inside the cloth po
 
 If all the iron powder met plenty of air at once, the pouch would get dangerously hot and be spent in minutes. The makers prevent this with the pouch itself. Its cloth has very fine holes that let oxygen through only slowly. The iron can rust only as fast as oxygen arrives. So the heat comes out at a steady rate for hours. Put the pouch in a pocket, where less air reaches it, and it runs cooler and lasts longer. Seal it in an airtight bag, and it stops. Even at 50 degrees, a pouch held against bare skin for hours can burn, so it is always used over cloth.
 - e.g. A campfire is controlled in the same way: opening it up to the air makes it blaze, and covering it makes it die down.
-- e.g. Pouches made for boots, where there is little air, have cloth with more holes than pouches made for open hands.
+- e.g. Some pouches made for boots, where there is little air, have cloth with more holes than pouches made for open hands.
 ### The heat was stored before the wrapper was torn, and a spent pouch cannot be restarted · *defined*
 **Definition:** Chemical energy is energy stored in the way the particles of substances hold on to each other. A reaction can change stored chemical energy into heat.
 
@@ -119,7 +119,7 @@ Before the wrapper was torn, the pouch was at room temperature. So where was the
 The cold pouch works the other way round. Feel one before use, and you find loose grains and a soft inner bag of water. The grains are usually urea, which is also used as a fertiliser, or a salt called ammonium nitrate. Squeeze hard, and the inner bag bursts. The grains dissolve, which means they break up and spread through the water until they cannot be seen. This dissolving is endothermic. Within seconds the pack should fall to between 0 and 5 degrees, and it stays cold for 10 to 20 minutes. Nothing cold was put in. The pack began at room temperature and made itself cold.
 - e.g. First-aid kits at football and kabaddi matches carry these packs, because they need no freezer.
 - e.g. The grains and the water are sealed and must never be opened or tasted. A burst pack is thrown away and hands are washed.
-### Pulling the grain's particles apart takes energy, and the water pays · *defined*
+### Pulling the grain's particles apart takes energy, and the water gives up heat · *defined*
 **Definition:** In a solid grain, particles hold on to each other. Separating them needs energy. In an ice pack that energy comes from the motion of the water particles, which slow down.
 
 Why should dissolving make anything cold? In a dry grain, the particles are packed in neat rows and hold each other firmly. To pull one free takes energy. The water particles do the pulling as they knock against the grain. Each time one helps to pull a particle free, it loses some of its own speed. Slower water particles mean a lower temperature. So the water's heat has not been destroyed. It has gone into the work of separating the grain, and it is now stored in the way the dissolved particles sit apart in the water. Then heat flows from your ankle into the cold pack, and your ankle cools.
@@ -130,13 +130,13 @@ Why should dissolving make anything cold? In a dry grain, the particles are pack
 
 This lesson is called 'reactions that give heat and take heat', yet the ice pack only dissolves. Is that a reaction? School books usually say no. They call dissolving a physical change, because drying the water brings the same grains back. Many working chemists are less sure. When salt dissolves, the particles of the solid are pulled apart, and each is surrounded and held by water particles. Old attachments are broken and new ones are made, which is what happens in a reaction. Nature does not come sorted into 'physical' and 'chemical'. People drew that line, and dissolving sits on it.
 - e.g. Sugar dissolved in water can be got back by drying, and its particles stay whole in the water. Most chemists call that physical.
-- e.g. Washing soda that has been dried takes water into its solid grains and gives out heat. Most chemists call that a reaction.
+- e.g. Washing soda that has been dried takes water into its solid grains and gives out heat. Many chemists call that a reaction, because a new solid forms.
 - **Most school textbooks, including those used in India:** Dissolving is a physical change, because no new substance is formed and the change can be undone by drying.
 - **Many university chemists, and writers on the teaching of chemistry:** When a salt dissolves, the forces holding the solid together are broken and new attachments to water are made. By the usual test of a chemical change, that counts. They would rather teach that the two labels shade into each other.
 ### Kitchen powders do the same: some heat the water and some cool it · *defined*
 **Definition:** When a powder is stirred into water, the temperature of the water usually changes. For some powders it rises, and for others it falls.
 
-You do not need a shop pouch to see this. Take water that has stood in the room, so that it is at room temperature. Stir washing powder into a little of it in a steel tumbler. The tumbler should turn slightly hot. Much washing powder contains dried washing soda, which takes up water and gives out heat. Stir baking soda into a second tumbler, and it should turn cooler. Glucose powder should cool the water even more. Salt cools it a little, and sugar hardly at all. Always keep one tumbler of plain water beside the others. Your fingers judge best by comparing each tumbler with that one.
+You do not need a shop pouch to see this. Take water that has stood in the room, so that it is at room temperature. Stir washing powder into a little of it in a steel tumbler. In many brands the tumbler should turn slightly hot, though some brands give hardly any rise. Many washing powders contain dried washing soda, which takes up water and gives out heat. Stir baking soda into a second tumbler, and it should turn cooler. Glucose powder should cool the water even more. Salt cools it a little, and sugar hardly at all. Always keep one tumbler of plain water beside the others. Your fingers judge best by comparing each tumbler with that one.
 - e.g. A spoon of glucose powder on the tongue feels cool as it dissolves, for the same reason.
 - e.g. A grown-up measures the washing powder, because it stings eyes and dries skin. Nobody tastes anything in this test.
 ### More powder gives more heat, and more water shares it out · *defined*
@@ -166,7 +166,7 @@ Heat is the commonest way out for a reaction's energy, and it is not the only on
 ### A heap of living microbes heats itself, and some birds use that heat · *defined*
 **Definition:** Microbes are living beings too small to see singly, such as bacteria and fungi. When they break down dead leaves and food scraps, the reactions inside them give out heat.
 
-Reactions that give out heat also run inside living beings. A compost heap is a pile of dead leaves and kitchen peelings where countless microbes are feeding. The reactions by which they take energy from the scraps release heat. In a large heap the heat cannot escape quickly. The middle can reach 55 to 65 degrees, hot enough to feel with a hand held above it. On the Nicobar Islands of India lives a bird called the Nicobar megapode. Megapodes do not sit on their eggs. They build a large mound of sand and rotting leaves and bury the eggs inside, and the heat of the mound hatches them.
+Reactions that give out heat also run inside living beings. A compost heap is a pile of dead leaves and kitchen peelings where countless microbes are feeding. The reactions by which they take energy from the scraps release heat. In a large heap the heat cannot escape quickly. The middle can reach 55 to 65 degrees, hot enough to feel with a hand held above it. On the Nicobar Islands of India lives a bird called the Nicobar megapode. Megapodes do not sit on their eggs. They build a large mound of sand and rotting leaves and bury the eggs inside, and the heat of the mound, which comes largely from the rotting leaves, warms the eggs until they hatch.
 - e.g. Damp hay stacked too tightly can heat so much from the microbes inside that it begins to smoulder. Farmers leave gaps for air.
 - e.g. Your own body keeps close to 37 degrees with heat from the reactions in your cells.
 ### Heat from a reaction is sometimes unwanted, and engineers must carry it away · *defined*
@@ -181,7 +181,7 @@ The compost heap shows a problem that engineers know well. Wet cement sets hard 
 For decades, anyone who twisted an ankle was told: rest, ice, squeeze and raise the leg. The advice came from a book of 1978 by an American sports doctor, Gabe Mirkin. Cooling does ease pain, and it limits swelling for a while. But swelling is part of how the body repairs itself. Blood brings repair cells to the injury. In 2014 Mirkin himself wrote that ice may delay healing, and that he had changed his mind. Some sports doctors now advise ice only for pain, for a few minutes. Others still use it as before. The cold pack does exactly what its chemistry says. What the body should be given is the open part.
 - e.g. Many homes in India use a cloth bundle of heated salt or sand for old aches, and a cold wet cloth for a fresh bump. Whoever prepares the hot bundle is a grown-up.
 - e.g. A cold pack is always wrapped in cloth and used for about 10 minutes at a time, because very cold skin can be harmed too.
-- **Gabe Mirkin since 2014, and the sports doctors Blaise Dubois and Jean-François Esculier in 2019:** Swelling brings the cells that rebuild tissue. Cooling slows them. Use ice briefly if pain is strong, and otherwise let the body work and start gentle movement early.
+- **Gabe Mirkin since 2014, and the physiotherapists Blaise Dubois and Jean-François Esculier in 2019:** Swelling brings the cells that rebuild tissue. Cooling slows them. Use ice briefly if pain is strong, and otherwise let the body work and start gentle movement early.
 - **Many team doctors and first-aid bodies:** Too much swelling causes its own harm and pain, and a player in pain cannot move the joint at all. Short icing in the first hours is safe and helps people cope. The trials so far are too few and too small to justify dropping it.
 
 ## Mostly agreed
@@ -207,9 +207,9 @@ For decades, anyone who twisted an ankle was told: rest, ice, squeeze and raise 
 ## Roots
 You have seen powders heat and cool water, and learned what a hand-warmer and an ice pack hold. Now we ask what hidden heat tells us about ourselves and the world.
 
-**Deep truth.** In Three Powders, One Water, every tumbler began at the temperature of the room. Washing powder made one hotter and baking soda made one colder, though nothing hot or cold was added. So the powders and the water held energy that your fingers and a thermometer could not find. Temperature shows only the energy of jiggling. It says nothing about the energy stored in how particles hold each other.  
+**Deep truth.** In Three Powders, One Water, every tumbler began at the temperature of the room. Washing powder should make one hotter in many homes, and baking soda should make one colder, though nothing hot or cold was added. So the powders and the water held energy that your fingers and a thermometer could not find. Temperature shows only the energy of jiggling. It says nothing about the energy stored in how particles hold each other.  
 *Habit it breaks:* We take 'how hot' to mean 'how much energy'. So a cool, still thing such as a pouch, a biscuit or a lump of coal seems to hold little. We judge what a thing contains by what it shows on its surface now.  
-*Evidence:* The tumblers were at one temperature before the powders went in and at different temperatures after, with no heater or ice. A fresh hand-warmer and a spent one are both at room temperature, and only one of them can heat a hand.
+*Evidence:* The tumblers were at one temperature before the powders went in. They should be at different temperatures after, with no heater or ice. A fresh hand-warmer and a spent one are both at room temperature, and only one of them can heat a hand.
 
 - *who am i:* Your body is at 37 degrees on a cold day and on a hot one. That steadiness comes from reactions in your cells, which release energy stored in your food. You are not a thing that happens to be at 37 degrees. You are a slow, controlled reaction that keeps itself going.
 - *what is life:* A compost heap heats up because the microbes in the heap are alive and feeding. Every living being takes in stored energy and gives out heat. A body that has stopped giving out heat has stopped living. Life can be found with a thermometer.
@@ -218,12 +218,12 @@ You have seen powders heat and cool water, and learned what a hand-warmer and an
 A hand-warmer in its wrapper looks like nothing: grey, cool and still. All that it will do is already there, stored in how iron and oxygen stand apart. The ice pack shows the reverse, with heat going quietly into store. What a thing is cannot be read from its surface at one moment. Its past and its possible future are part of it. Consciousness is the ground from which energy and every one of its forms arise, and the stillness of a stored thing and the heat of a reacting one are the same ground in two states. Many scientists would not accept that last sentence, and their view is given below.
 
 - **Chandogya Upanishad 6.12:** A teacher asks his son to break open a banyan fruit and then one of its tiny seeds, and to say what he sees inside. The son sees nothing. The teacher says that from this fine essence, which he cannot see, the great banyan tree arises. (The teacher is pointing to the unseen ground of all things. The lesson gives a small, testable likeness: a cool pouch shows nothing of the heat it will give, and no thermometer can find it there.)
-- **Tao Te Ching, chapter 45:** Movement overcomes cold. Stillness overcomes heat. (Lao Tzu is speaking of how a person should live. Read beside this lesson, the line matches what was found much later: heat is the motion of particles, and cooling is their slowing.)
+- **Tao Te Ching, chapter 45:** Movement overcomes cold. Stillness overcomes heat. (Lao Tzu is speaking of how a person should live. Read beside this lesson, the line can be set next to what was found much later: heat is the motion of particles, and cooling is their slowing. The match is loose.)
 - **Isha Upanishad, the opening verse:** That is whole, and this is whole. From the whole, the whole comes forth. When the whole is taken from the whole, the whole remains. (The verse is about the fullness of the ground of everything and is not a statement of physics. Science has found one thing with a similar shape: in every reaction, hot or cold, the total energy before and after is the same.)
 - Science (settled): Energy is conserved. In every change measured so far, the total before equals the total after.
 - Science (open): What energy is, beyond a number that stays the same, has no agreed answer.
 - Other view, The Charvaka thinkers of ancient India, and physicalist scientists today: Stored energy is a matter of how particles are arranged, fully described by chemistry. There is no hidden essence in a pouch or a seed, only matter in a state that can change. On this view the banyan seed and the hand-warmer need no ground beneath them, and it adds nothing to speak of one.
-- Practice, Feel heat arrive and leave (3 min): Sit still and rest your hands on your knees. Rub your palms together slowly ten times and hold them a finger-width from your cheeks. Feel the heat reach your face without touching. Now wet one fingertip, hold it up and breathe out gently across it. Feel the heat leave. Close your eyes. For three slow breaths, notice the air coming in cool at your nose and going out hot. Your body is giving heat to the room the whole time, and has been all your life.
+- Practice, Feel heat arrive and leave (3 min): Sit still and rest your hands on your knees. Rub your palms together slowly ten times and hold them a finger-width from your cheeks. Feel the heat reach your face without touching. Now wet one fingertip, hold it up and breathe out gently across it. Feel the heat leave. Close your eyes. For three slow breaths, notice the air coming in cool at your nose and going out warmer. Your body is giving heat to the room the whole time, and has been all your life.
 - Ask: The pouch showed nothing of what it could do until air reached it. What might be stored in you that has not yet met its air?
 - Ask: Your body gives out heat every moment. Where is all the heat you gave out yesterday?
 - Ask: If the heat in your hands was once sunlight, when did it become yours?
@@ -271,7 +271,7 @@ Kong Theilin, who sold tea from a flask at every match, had come over with a cup
 
 Daphi turned the pouch over. 'But why should rusting give out heat at all?'
 
-'Because of what was done to the iron before. Iron comes out of the ground as a red rock, and that rock is iron already joined with oxygen. It is rust, near enough. To get iron, a steel plant has to pull the oxygen away. That takes a furnace so hot that the rock runs like water. The heat of the furnace goes into the iron and stays there, in a manner of speaking. Leave the iron in the air, and it joins with oxygen again and hands that heat back.'
+'Because of what was done to the iron before. Iron comes out of the ground as a red rock, and that rock is iron already joined with oxygen. It is rust, near enough. To get iron, a steel plant has to pull the oxygen away. That takes a furnace so hot that the iron comes out as a glowing liquid. The heat of the furnace goes into the iron and stays there, in a manner of speaking. Leave the iron in the air, and it joins with oxygen again and hands that heat back.'
 
 'So my hands are being heated by a furnace,' said Daphi slowly. 'One that was burning last year, somewhere far away.'
 
@@ -325,7 +325,7 @@ She wondered where his heat would be in a year. Then she wondered where the heat
 - **question:** Water and powder both start at room temperature. Does a tumbler get hotter, colder or stay the same when a powder is stirred in? Does it depend on the powder?
 - **predict:** For each powder, guess if its tumbler will feel hotter than the plain tumbler, colder or the same. Say why you think so. Write the guesses down before you stir anything.
 - **fair test:** All the tumblers are the same, hold the same amount of water that has stood in the room, and use one spoon each. One tumbler stays plain for comparison. Only the powder changes. The test is done three times with fresh water, because one try can be a fluke.
-- **safety:** A grown-up measures the washing powder, which can sting eyes and dry skin. Nobody tastes anything. Keep the powders away from eyes, mouths and children under 5. Keep faces back from the tumblers. Wash hands afterwards. If any powder gets in an eye, rinse the eye with clean water for several minutes and tell a grown-up. If anyone is hurt, call 112.
+- **safety:** A grown-up measures the washing powder, which can sting eyes and dry skin. Nobody tastes anything. Keep the powders away from eyes, mouths and children under 5. Keep faces back from the tumblers. Wash hands afterwards. If any powder gets in an eye, rinse the eye with clean water for several minutes and tell a grown-up. Never add caustic soda, bleach, drain cleaner, toilet cleaner or chuna to get a bigger result, and never mix products. If anyone is hurt, call 112.
 - **record:** Fill in the table for all three tries. Write one sentence each for what you think, what you saw and why. Draw one tumbler before and after, and draw where you think the heat went.
 - **results table:** Tumbler | My guess (hotter, colder or same) | What I felt compared with the plain tumbler | Rank (1 is hottest) | Thermometer reading, if you have one
 - **e1s1 (3 min)**  
@@ -363,7 +363,7 @@ She wondered where his heat would be in a year. Then she wondered where the heat
   *Parent does:* Look at the table. Which powders heated and which cooled? Did any show no change you could feel? Write what the test cannot tell us. It cannot say by how many degrees, or which part of the washing powder gave out the heat.  
   *Parent says:* The powders and the water were at room temperature before we mixed them. Where do you think the heat came from, or went to?  
   *Child mode:* Write what you found and what you cannot tell.
-  - Note: This test cannot show how many degrees the water changed unless you used a thermometer. Washing powder is a mix of many things, so the test cannot tell which one gives out the heat. If no tumbler felt hotter, that is a true result for your brand. Different brands hold different amounts of the part that heats the water.
+  - Note: This test cannot show how many degrees the water changed unless you used a thermometer. Washing powder is a mix of many things, so the test cannot tell which one gives out the heat. If no tumbler felt hotter, that is a true result for your brand. Do not add anything stronger to get a rise. Try another washing powder, or write down that your brand gave no rise. Different brands hold different amounts of the part that heats the water.
   - Think: A thermometer showed the water at room temperature before mixing. Was there any heat in the powder that the thermometer could not show?
 - **e1s8 (2 min)**  
   *Parent does:* Pour all the liquids down the sink with plenty of water. Wash the tumblers, spoons and hands. Put the powders away out of reach.  
@@ -477,7 +477,7 @@ She wondered where his heat would be in a year. Then she wondered where the heat
   *Parent says:* If a family calls ginger heating and cucumber cooling, what would the thermometer say?  
   *Child mode:* Measure each food at room temperature. Write the numbers.
   - Ask: What did the thermometer say about the foods the families called heating and cooling? (good: The foods were all about the same temperature, which was the room's.; The thermometer measures the jiggling of particles, and the families may mean something else.)
-  - Note: All four foods should read about the same, because they have been in the room. A chilli can make the mouth feel hot though its temperature is the same as the cucumber's. It acts on the skin's sensors for heat. Nobody tastes a food that they do not usually eat.
+  - Note: All four foods should read about the same, because they have been in the room. A chilli can make the mouth feel hot though its temperature is the same as the cucumber's. It acts on the skin's sensors for heat. Nobody tastes a food that they do not usually eat. Wash hands after touching the chilli, and keep fingers away from eyes.
 - **p1s3 (15 min)**  
   *Parent does:* Compare the three lists with the thermometer numbers. Write what 'heating' and 'cooling' could mean for the grown-ups, and what 'hot' and 'cold' mean on a thermometer. Are they one idea or two? Write your view.  
   *Parent says:* Is 'heating' about the temperature of the food, or about what the food does to the body?  
@@ -578,8 +578,8 @@ She wondered where his heat would be in a year. Then she wondered where the heat
 12. (mcq) A tiny spark at over 1,000 degrees hardly hurts, but a cup of water at 100 degrees burns badly. Why?  
    Options: The spark is colder than it looks. / Water always carries more heat than a spark. / The spark has very few particles, so it holds very little heat.  
    **Answer:** The spark has very few particles, so it holds very little heat.. *Why:* Heat depends on the amount of stuff as well as the temperature. The spark is tiny, so little heat goes into your hand.
-13. (count) One calorie raises 1 gram of water by 1 degree. How many calories raise 200 grams of water by 8 degrees?  
-   **Answer:** 1600. *Why:* 200 × 8 = 1,600 calories. This is about the heat from 1 gram of rusting iron.
+13. (count) One calorie raises 1 gram of water by 1 degree. How many calories raise 100 grams of water by 5 degrees?  
+   **Answer:** 500. *Why:* 100 × 5 = 500 calories. Heating a larger amount, or by more degrees, needs more.
 14. (odd) Which is the odd one out, and why? Iron powder, salt, charcoal, sugar.  
    **Answer:** Sugar, because a hand-warmer does not contain sugar. The other three are in a hand-warmer.. *Why:* A hand-warmer holds iron powder, salt, charcoal, water and vermiculite.
 15. (truefalse) A refrigerator moves heat from the warm kitchen into its cold inside.  
@@ -675,7 +675,7 @@ She wondered where his heat would be in a year. Then she wondered where the heat
 ## Spotted around us
 - After rain, look at an iron gate or railing. Notice where the paint has chipped and the brown flakes of rust have begun.
 - At a kulfi stall, watch the seller pack salt and ice around the pot. Notice that the pot is placed in the salty ice and not in a freezer.
-- At a clinic or a building site, look at a plaster cast or fresh cement. Notice that the wet plaster or cement feels warm as it sets.
+- At a clinic, ask a nurse why a new plaster cast gets warm as it sets. At a building site, ask the builders if setting concrete gets warm. Never touch wet cement, because it can burn skin.
 - Feel a steel tumbler and a cloth that have been in the same room. Notice that the steel feels colder though a thermometer would show the same number.
 - Look at the back of a biscuit packet. Notice the energy in kilocalories and think of the calorimeter that was used to count it.
 - At a compost pit or a heap of rotting leaves, hold a hand a few centimetres above the middle. Notice the heat rising, and keep your hand off the heap.
@@ -697,15 +697,15 @@ She wondered where his heat would be in a year. Then she wondered where the heat
 - If you could make one thing in your home give out heat, what would you choose, and what would you need?
 
 ## Jokes
-- What did the ice pack say to the twisted ankle? *'Don't worry. I will take your heat very coolly.'*
-- Why was the hand-warmer so calm in its wrapper? *It was waiting for some fresh air before it got fired up.*
+- What did the first-aider say as she laid the ice pack on the ankle? *'Don't worry, I will take this very coolly.'*
+- Why does a hand-warmer stay cool in its wrapper? *It needs some fresh air before it gets fired up.*
 - Why does the kulfi seller trust salt? *Because salt always gets the ice to give up.*
-- What did the iron gate say to the monsoon rain? *'Stop it. You are making me rusty.'*
-- Why did the compost heap get a promotion? *It was always on top of things, and it was very hot stuff.*
-- What did the steel tumbler say to the cotton towel? *'Why do you feel so cosy?' The towel said, 'We are the same temperature. You just give your heat away faster.'*
-- Why did the baking soda go to the party? *To make things fizz, and to cool everyone down a bit.*
-- Why did the thermometer win the quiz? *It was good at taking the temperature of the room.*
-- What did the plain tumbler say to the washing powder tumbler? *'I am just standing here to compare. You are the one with all the changes.'*
+- Why can you never hide that a nail was left out in the rain? *The rust shows.*
+- Why did the gardener give the compost heap a gold star? *It was always on top of things, and it was very hot stuff.*
+- Why does a steel tumbler feel colder than a towel in the same room? *It is not colder. It just takes your heat away faster.*
+- What do you add to a party to make things fizz and cool everyone down a bit? *Baking soda and vinegar.*
+- Why did the class pick the thermometer for the quiz team? *It was good at taking the temperature of the room.*
+- Why is the plain tumbler the most important one in the powder test? *Without it, you cannot tell what the others changed.*
 
 ## Connected maths
 - One calorie raises 1 gram of water by 1 degree Celsius. How many calories raise 200 grams of water by 8 degrees? Then say about how many joules that is, if 1 calorie is about 4.2 joules. **1,600 calories, which is about 6,700 joules.**. 200 × 8 = 1,600 calories. 1,600 × 4.2 = 6,720 joules, which is about 6,700 joules. (queues `math.multiplication.multi-digit.L4`)

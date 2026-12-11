@@ -34,7 +34,7 @@
    "perspectives": [
     {
      "who": "Ayurveda, in the Charaka Samhita, and the Unani and Chinese traditions of medicine",
-     "explanation": "These traditions sort foods and medicines as heating or cooling by their effect on the body. Mango and ginger are called heating, and cucumber and tender coconut water cooling, whatever temperature they are served at. This is a different meaning of hot and cold from the one a thermometer gives."
+     "explanation": "These traditions sort foods and medicines as heating or cooling by their effect on the body. In many families' lists, mango and ginger are called heating, and cucumber and tender coconut water cooling, whatever temperature they are served at. This is a different meaning of hot and cold from the one a thermometer gives."
     },
     {
      "who": "Scientists who study the senses",
@@ -126,7 +126,7 @@
    "concept": "A hand-warmer is rusting made fast",
    "status": "defined",
    "definition": "A disposable hand-warmer is a pouch of iron powder, water, salt and two materials that hold water and spread heat. When air reaches the iron, it rusts within hours and gives out its heat.",
-   "description": "A hand-warmer takes the gate's slow reaction and hurries it. Inside the cloth pouch is iron ground to a fine black powder. A powder has far more surface open to the air than a solid bar of the same weight. The pouch also holds a little water, salt to speed the rusting, and powdered charcoal to spread the heat. A crumbly mineral called vermiculite holds the water so that the powder stays damp but loose. The pouch is sold inside a sealed plastic wrapper that keeps air out. Tear the wrapper, and oxygen reaches the iron. Within minutes the pouch should be at about 50 to 60 degrees, and it stays hot for several hours.",
+   "description": "A hand-warmer takes the gate's slow reaction and hurries it. Inside the cloth pouch is iron ground to a fine black powder. A powder has far more surface open to the air than a solid bar of the same weight. The pouch also holds a little water, salt to speed the rusting, and powdered charcoal to spread the heat. A crumbly mineral called vermiculite holds the water so that the powder stays damp but loose. The pouch is sold inside a sealed plastic wrapper that keeps air out. Tear the wrapper, and oxygen reaches the iron. Within minutes the pouch should reach up to about 50 to 60 degrees, and it stays hot for several hours.",
    "examples": [
     "Trekkers and soldiers in the high passes of Ladakh carry these pouches inside gloves and boots.",
     "In Kashmir, people have long carried a kangri under a long woollen cloak. It is a clay pot of glowing embers in a wicker basket. The kangri burns charcoal, which is also a reaction with oxygen that gives out heat."
@@ -143,7 +143,7 @@
    "description": "If all the iron powder met plenty of air at once, the pouch would get dangerously hot and be spent in minutes. The makers prevent this with the pouch itself. Its cloth has very fine holes that let oxygen through only slowly. The iron can rust only as fast as oxygen arrives. So the heat comes out at a steady rate for hours. Put the pouch in a pocket, where less air reaches it, and it runs cooler and lasts longer. Seal it in an airtight bag, and it stops. Even at 50 degrees, a pouch held against bare skin for hours can burn, so it is always used over cloth.",
    "examples": [
     "A campfire is controlled in the same way: opening it up to the air makes it blaze, and covering it makes it die down.",
-    "Pouches made for boots, where there is little air, have cloth with more holes than pouches made for open hands."
+    "Some pouches made for boots, where there is little air, have cloth with more holes than pouches made for open hands."
    ],
    "perspectives": [],
    "one_view": "Control of a reaction by limiting the supply of one substance is ordinary engineering and is agreed.",
@@ -179,7 +179,7 @@
    "context": "This card opens an instant ice pack and shows that it cools by dissolving grains in water."
   },
   {
-   "concept": "Pulling the grain's particles apart takes energy, and the water pays",
+   "concept": "Pulling the grain's particles apart takes energy, and the water gives up heat",
    "status": "defined",
    "definition": "In a solid grain, particles hold on to each other. Separating them needs energy. In an ice pack that energy comes from the motion of the water particles, which slow down.",
    "description": "Why should dissolving make anything cold? In a dry grain, the particles are packed in neat rows and hold each other firmly. To pull one free takes energy. The water particles do the pulling as they knock against the grain. Each time one helps to pull a particle free, it loses some of its own speed. Slower water particles mean a lower temperature. So the water's heat has not been destroyed. It has gone into the work of separating the grain, and it is now stored in the way the dissolved particles sit apart in the water. Then heat flows from your ankle into the cold pack, and your ankle cools.",
@@ -199,7 +199,7 @@
    "description": "This lesson is called 'reactions that give heat and take heat', yet the ice pack only dissolves. Is that a reaction? School books usually say no. They call dissolving a physical change, because drying the water brings the same grains back. Many working chemists are less sure. When salt dissolves, the particles of the solid are pulled apart, and each is surrounded and held by water particles. Old attachments are broken and new ones are made, which is what happens in a reaction. Nature does not come sorted into 'physical' and 'chemical'. People drew that line, and dissolving sits on it.",
    "examples": [
     "Sugar dissolved in water can be got back by drying, and its particles stay whole in the water. Most chemists call that physical.",
-    "Washing soda that has been dried takes water into its solid grains and gives out heat. Most chemists call that a reaction."
+    "Washing soda that has been dried takes water into its solid grains and gives out heat. Many chemists call that a reaction, because a new solid forms."
    ],
    "perspectives": [
     {
@@ -218,7 +218,7 @@
    "concept": "Kitchen powders do the same: some heat the water and some cool it",
    "status": "defined",
    "definition": "When a powder is stirred into water, the temperature of the water usually changes. For some powders it rises, and for others it falls.",
-   "description": "You do not need a shop pouch to see this. Take water that has stood in the room, so that it is at room temperature. Stir washing powder into a little of it in a steel tumbler. The tumbler should turn slightly hot. Much washing powder contains dried washing soda, which takes up water and gives out heat. Stir baking soda into a second tumbler, and it should turn cooler. Glucose powder should cool the water even more. Salt cools it a little, and sugar hardly at all. Always keep one tumbler of plain water beside the others. Your fingers judge best by comparing each tumbler with that one.",
+   "description": "You do not need a shop pouch to see this. Take water that has stood in the room, so that it is at room temperature. Stir washing powder into a little of it in a steel tumbler. In many brands the tumbler should turn slightly hot, though some brands give hardly any rise. Many washing powders contain dried washing soda, which takes up water and gives out heat. Stir baking soda into a second tumbler, and it should turn cooler. Glucose powder should cool the water even more. Salt cools it a little, and sugar hardly at all. Always keep one tumbler of plain water beside the others. Your fingers judge best by comparing each tumbler with that one.",
    "examples": [
     "A spoon of glucose powder on the tongue feels cool as it dissolves, for the same reason.",
     "A grown-up measures the washing powder, because it stings eyes and dries skin. Nobody tastes anything in this test."
@@ -288,7 +288,7 @@
    "concept": "A heap of living microbes heats itself, and some birds use that heat",
    "status": "defined",
    "definition": "Microbes are living beings too small to see singly, such as bacteria and fungi. When they break down dead leaves and food scraps, the reactions inside them give out heat.",
-   "description": "Reactions that give out heat also run inside living beings. A compost heap is a pile of dead leaves and kitchen peelings where countless microbes are feeding. The reactions by which they take energy from the scraps release heat. In a large heap the heat cannot escape quickly. The middle can reach 55 to 65 degrees, hot enough to feel with a hand held above it. On the Nicobar Islands of India lives a bird called the Nicobar megapode. Megapodes do not sit on their eggs. They build a large mound of sand and rotting leaves and bury the eggs inside, and the heat of the mound hatches them.",
+   "description": "Reactions that give out heat also run inside living beings. A compost heap is a pile of dead leaves and kitchen peelings where countless microbes are feeding. The reactions by which they take energy from the scraps release heat. In a large heap the heat cannot escape quickly. The middle can reach 55 to 65 degrees, hot enough to feel with a hand held above it. On the Nicobar Islands of India lives a bird called the Nicobar megapode. Megapodes do not sit on their eggs. They build a large mound of sand and rotting leaves and bury the eggs inside, and the heat of the mound, which comes largely from the rotting leaves, warms the eggs until they hatch.",
    "examples": [
     "Damp hay stacked too tightly can heat so much from the microbes inside that it begins to smoulder. Farmers leave gaps for air.",
     "Your own body keeps close to 37 degrees with heat from the reactions in your cells."
@@ -323,7 +323,7 @@
    ],
    "perspectives": [
     {
-     "who": "Gabe Mirkin since 2014, and the sports doctors Blaise Dubois and Jean-François Esculier in 2019",
+     "who": "Gabe Mirkin since 2014, and the physiotherapists Blaise Dubois and Jean-François Esculier in 2019",
      "explanation": "Swelling brings the cells that rebuild tissue. Cooling slows them. Use ice briefly if pain is strong, and otherwise let the body work and start gentle movement early."
     },
     {
@@ -356,7 +356,7 @@
    "for": "It explained why heat flows from hot to cold, why things swell when heated, and why the heat lost by one thing equals the heat gained by another.",
    "against": "In 1798 Benjamin Thompson, known as Count Rumford, watched cannons being bored in Munich. The rubbing gave out heat for as long as the work went on, which no stored fluid could do. Joule's measurements in the 1840s showed that heat is made from motion in fixed amounts.",
    "status": "rejected",
-   "context": "This was the leading theory of heat for about sixty years, and the calorie is named after it. It is here because the reasons it failed are the reasons we now call heat a transfer of energy."
+   "context": "This was the leading theory of heat for about sixty years, and the word 'calorie' comes from the same age. It is here because the reasons it failed are the reasons we now call heat a transfer of energy."
   },
   {
    "claim": "Some foods heat the body and some cool it, whatever temperature they are eaten at.",
@@ -438,7 +438,7 @@
    "'Rust is not hot,' said Banshan through his teeth. 'Our gate is all rust.'",
    "'Your gate took twenty years over it. This powder does it in one evening.'",
    "Daphi turned the pouch over. 'But why should rusting give out heat at all?'",
-   "'Because of what was done to the iron before. Iron comes out of the ground as a red rock, and that rock is iron already joined with oxygen. It is rust, near enough. To get iron, a steel plant has to pull the oxygen away. That takes a furnace so hot that the rock runs like water. The heat of the furnace goes into the iron and stays there, in a manner of speaking. Leave the iron in the air, and it joins with oxygen again and hands that heat back.'",
+   "'Because of what was done to the iron before. Iron comes out of the ground as a red rock, and that rock is iron already joined with oxygen. It is rust, near enough. To get iron, a steel plant has to pull the oxygen away. That takes a furnace so hot that the iron comes out as a glowing liquid. The heat of the furnace goes into the iron and stays there, in a manner of speaking. Leave the iron in the air, and it joins with oxygen again and hands that heat back.'",
    "'So my hands are being heated by a furnace,' said Daphi slowly. 'One that was burning last year, somewhere far away.'",
    "'And the furnace burnt coke, which is made from coal,' said Kong Theilin. She had worked near the coal country as a young woman. 'And coal is old forest. Trees that stood in the sun before there were any people.'",
    "Nobody said anything for a moment. Daphi looked at the pouch. It was sunlight that had fallen on a leaf, then lain in the ground as coal, then gone through a furnace into iron. Tonight it was in her glove.",
@@ -470,9 +470,9 @@
  "roots": {
   "context": "You have seen powders heat and cool water, and learned what a hand-warmer and an ice pack hold. Now we ask what hidden heat tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "In Three Powders, One Water, every tumbler began at the temperature of the room. Washing powder made one hotter and baking soda made one colder, though nothing hot or cold was added. So the powders and the water held energy that your fingers and a thermometer could not find. Temperature shows only the energy of jiggling. It says nothing about the energy stored in how particles hold each other.",
+   "truth": "In Three Powders, One Water, every tumbler began at the temperature of the room. Washing powder should make one hotter in many homes, and baking soda should make one colder, though nothing hot or cold was added. So the powders and the water held energy that your fingers and a thermometer could not find. Temperature shows only the energy of jiggling. It says nothing about the energy stored in how particles hold each other.",
    "habit": "We take 'how hot' to mean 'how much energy'. So a cool, still thing such as a pouch, a biscuit or a lump of coal seems to hold little. We judge what a thing contains by what it shows on its surface now.",
-   "evidence": "The tumblers were at one temperature before the powders went in and at different temperatures after, with no heater or ice. A fresh hand-warmer and a spent one are both at room temperature, and only one of them can heat a hand."
+   "evidence": "The tumblers were at one temperature before the powders went in. They should be at different temperatures after, with no heater or ice. A fresh hand-warmer and a spent one are both at room temperature, and only one of them can heat a hand."
   },
   "three": {
    "who_am_i": "Your body is at 37 degrees on a cold day and on a hot one. That steadiness comes from reactions in your cells, which release energy stored in your food. You are not a thing that happens to be at 37 degrees. You are a slow, controlled reaction that keeps itself going.",
@@ -489,7 +489,7 @@
    {
     "source": "Tao Te Ching, chapter 45",
     "teaching": "Movement overcomes cold. Stillness overcomes heat.",
-    "link": "Lao Tzu is speaking of how a person should live. Read beside this lesson, the line matches what was found much later: heat is the motion of particles, and cooling is their slowing."
+    "link": "Lao Tzu is speaking of how a person should live. Read beside this lesson, the line can be set next to what was found much later: heat is the motion of particles, and cooling is their slowing. The match is loose."
    },
    {
     "source": "Isha Upanishad, the opening verse",
@@ -514,8 +514,8 @@
   "practice": {
    "title": "Feel heat arrive and leave",
    "mins": 3,
-   "say": "Sit still and rest your hands on your knees. Rub your palms together slowly ten times and hold them a finger-width from your cheeks. Feel the heat reach your face without touching. Now wet one fingertip, hold it up and breathe out gently across it. Feel the heat leave. Close your eyes. For three slow breaths, notice the air coming in cool at your nose and going out hot. Your body is giving heat to the room the whole time, and has been all your life.",
-   "kid": "Rub your palms together ten times and hold them near your cheeks. Feel the heat arrive. Wet one fingertip and blow on it. Feel the heat leave. Close your eyes and take three slow breaths, feeling the air go in cool and come out hot."
+   "say": "Sit still and rest your hands on your knees. Rub your palms together slowly ten times and hold them a finger-width from your cheeks. Feel the heat reach your face without touching. Now wet one fingertip, hold it up and breathe out gently across it. Feel the heat leave. Close your eyes. For three slow breaths, notice the air coming in cool at your nose and going out warmer. Your body is giving heat to the room the whole time, and has been all your life.",
+   "kid": "Rub your palms together ten times and hold them near your cheeks. Feel the heat arrive. Wet one fingertip and blow on it. Feel the heat leave. Close your eyes and take three slow breaths, feeling the air go in cool and come out warmer."
   },
   "ask": [
    "The pouch showed nothing of what it could do until air reached it. What might be stored in you that has not yet met its air?",
@@ -907,7 +907,7 @@
      "qty": 1
     }
    ],
-   "safety": "A grown-up measures the washing powder, which can sting eyes and dry skin. Nobody tastes anything. Keep the powders away from eyes, mouths and children under 5. Keep faces back from the tumblers. Wash hands afterwards. If any powder gets in an eye, rinse the eye with clean water for several minutes and tell a grown-up. If anyone is hurt, call 112.",
+   "safety": "A grown-up measures the washing powder, which can sting eyes and dry skin. Nobody tastes anything. Keep the powders away from eyes, mouths and children under 5. Keep faces back from the tumblers. Wash hands afterwards. If any powder gets in an eye, rinse the eye with clean water for several minutes and tell a grown-up. Never add caustic soda, bleach, drain cleaner, toilet cleaner or chuna to get a bigger result, and never mix products. If anyone is hurt, call 112.",
    "record": "Fill in the table for all three tries. Write one sentence each for what you think, what you saw and why. Draw one tumbler before and after, and draw where you think the heat went.",
    "setup": [
     {
@@ -998,7 +998,7 @@
      "say": "The powders and the water were at room temperature before we mixed them. Where do you think the heat came from, or went to?",
      "kid": "Write what you found and what you cannot tell.",
      "adult": false,
-     "parent": "This test cannot show how many degrees the water changed unless you used a thermometer. Washing powder is a mix of many things, so the test cannot tell which one gives out the heat. If no tumbler felt hotter, that is a true result for your brand. Different brands hold different amounts of the part that heats the water.",
+     "parent": "This test cannot show how many degrees the water changed unless you used a thermometer. Washing powder is a mix of many things, so the test cannot tell which one gives out the heat. If no tumbler felt hotter, that is a true result for your brand. Do not add anything stronger to get a rise. Try another washing powder, or write down that your brand gave no rise. Different brands hold different amounts of the part that heats the water.",
      "think": "A thermometer showed the water at room temperature before mixing. Was there any heat in the powder that the thermometer could not show?"
     },
     {
@@ -1243,7 +1243,7 @@
    "context": "In this activity you drop ink or food colour into cool and warm water and see which spreads faster, as a picture of faster particles in warmer water.",
    "materials": [
     {
-     "item": "2 clear plastic cups or tall steel tumblers, one with cold fridge water and one with comfortably warm tap water",
+     "item": "2 clear plastic cups, one with cold fridge water and one with comfortably warm tap water",
      "qty": 2
     },
     {
@@ -1462,7 +1462,7 @@
      "say": "If a family calls ginger heating and cucumber cooling, what would the thermometer say?",
      "kid": "Measure each food at room temperature. Write the numbers.",
      "adult": false,
-     "parent": "All four foods should read about the same, because they have been in the room. A chilli can make the mouth feel hot though its temperature is the same as the cucumber's. It acts on the skin's sensors for heat. Nobody tastes a food that they do not usually eat.",
+     "parent": "All four foods should read about the same, because they have been in the room. A chilli can make the mouth feel hot though its temperature is the same as the cucumber's. It acts on the skin's sensors for heat. Nobody tastes a food that they do not usually eat. Wash hands after touching the chilli, and keep fingers away from eyes.",
      "ask": [
       {
        "q": "What did the thermometer say about the foods the families called heating and cooling?",
@@ -2144,9 +2144,9 @@
     },
     {
      "t": "count",
-     "p": "One calorie raises 1 gram of water by 1 degree. How many calories raise 200 grams of water by 8 degrees?",
-     "a": "1600",
-     "why": "200 × 8 = 1,600 calories. This is about the heat from 1 gram of rusting iron.",
+     "p": "One calorie raises 1 gram of water by 1 degree. How many calories raise 100 grams of water by 5 degrees?",
+     "a": "500",
+     "why": "100 × 5 = 500 calories. Heating a larger amount, or by more degrees, needs more.",
      "outcome": 1
     },
     {
@@ -2520,40 +2520,40 @@
  ],
  "jokes": [
   {
-   "j": "What did the ice pack say to the twisted ankle?",
-   "a": "'Don't worry. I will take your heat very coolly.'"
+   "j": "What did the first-aider say as she laid the ice pack on the ankle?",
+   "a": "'Don't worry, I will take this very coolly.'"
   },
   {
-   "j": "Why was the hand-warmer so calm in its wrapper?",
-   "a": "It was waiting for some fresh air before it got fired up."
+   "j": "Why does a hand-warmer stay cool in its wrapper?",
+   "a": "It needs some fresh air before it gets fired up."
   },
   {
    "j": "Why does the kulfi seller trust salt?",
    "a": "Because salt always gets the ice to give up."
   },
   {
-   "j": "What did the iron gate say to the monsoon rain?",
-   "a": "'Stop it. You are making me rusty.'"
+   "j": "Why can you never hide that a nail was left out in the rain?",
+   "a": "The rust shows."
   },
   {
-   "j": "Why did the compost heap get a promotion?",
+   "j": "Why did the gardener give the compost heap a gold star?",
    "a": "It was always on top of things, and it was very hot stuff."
   },
   {
-   "j": "What did the steel tumbler say to the cotton towel?",
-   "a": "'Why do you feel so cosy?' The towel said, 'We are the same temperature. You just give your heat away faster.'"
+   "j": "Why does a steel tumbler feel colder than a towel in the same room?",
+   "a": "It is not colder. It just takes your heat away faster."
   },
   {
-   "j": "Why did the baking soda go to the party?",
-   "a": "To make things fizz, and to cool everyone down a bit."
+   "j": "What do you add to a party to make things fizz and cool everyone down a bit?",
+   "a": "Baking soda and vinegar."
   },
   {
-   "j": "Why did the thermometer win the quiz?",
+   "j": "Why did the class pick the thermometer for the quiz team?",
    "a": "It was good at taking the temperature of the room."
   },
   {
-   "j": "What did the plain tumbler say to the washing powder tumbler?",
-   "a": "'I am just standing here to compare. You are the one with all the changes.'"
+   "j": "Why is the plain tumbler the most important one in the powder test?",
+   "a": "Without it, you cannot tell what the others changed."
   }
  ],
  "warmup": [
@@ -2600,7 +2600,7 @@
    "art": "A kulfi seller's earthen pot packed in salted ice with a layer of salt."
   },
   {
-   "text": "At a clinic or a building site, look at a plaster cast or fresh cement. Notice that the wet plaster or cement feels warm as it sets.",
+   "text": "At a clinic, ask a nurse why a new plaster cast gets warm as it sets. At a building site, ask the builders if setting concrete gets warm. Never touch wet cement, because it can burn skin.",
    "art": "A plaster cast on an arm and a mason mixing cement."
   },
   {
