@@ -665,7 +665,2142 @@
    "Mango stones spread by bats, monkeys and elephants."
   ],
   "flashcard_words": [
-   "zero-sum", "gain", "loss", "total", "fixed pie", "win-win", "positive-sum", "lose-lose", "negative-sum", "swap", "trade", "cooperation", "game theory", "prisoner's dilemma", "repeated game", "Tit for Tat", "reputation", "reciprocity", "mutualism", "fungus", "rhizobia", "nitrogen", "lichen", "alga", "mitochondria", "bacterium", "predator", "prey", "balance of nature", "feedback", "energy", "conservation of energy", "zero-sum thinking", "cooperative", "parasite"
+   "zero-sum",
+   "gain",
+   "loss",
+   "total",
+   "fixed pie",
+   "win-win",
+   "positive-sum",
+   "lose-lose",
+   "negative-sum",
+   "swap",
+   "trade",
+   "cooperation",
+   "game theory",
+   "prisoner's dilemma",
+   "repeated game",
+   "Tit for Tat",
+   "reputation",
+   "reciprocity",
+   "mutualism",
+   "fungus",
+   "rhizobia",
+   "nitrogen",
+   "lichen",
+   "alga",
+   "mitochondria",
+   "bacterium",
+   "predator",
+   "prey",
+   "balance of nature",
+   "feedback",
+   "energy",
+   "conservation of energy",
+   "zero-sum thinking",
+   "cooperative",
+   "parasite"
   ]
- }
+ },
+ "terms": [
+  {
+   "term": "Zero-sum",
+   "meaning": "A zero-sum game is one in which what the players gain and lose adds up to zero, so one player's gain is exactly another's loss.",
+   "example": "Winner takes one marble from the loser each round. The marbles only move from one player to the other.",
+   "art": "Two children with marbles and an arrow showing a marble moving from one pile to the other."
+  },
+  {
+   "term": "Gain",
+   "meaning": "A gain is how much more you have after than before.",
+   "example": "If you had 10 chana and now have 12, your gain is 2.",
+   "art": "A child with a small pile that grows by two."
+  },
+  {
+   "term": "Loss",
+   "meaning": "A loss is how much less you have after than before.",
+   "example": "If you had 10 chana and now have 8, your loss is 2.",
+   "art": "A child with a pile that shrinks by two."
+  },
+  {
+   "term": "Total",
+   "meaning": "The total is the sum of what everyone holds. Adding the total before and after is how you test a game.",
+   "example": "One child has 7 chana and another has 13, so the total is 20.",
+   "art": "Two piles of chana with a plus sign and the number 20."
+  },
+  {
+   "term": "Fixed pie",
+   "meaning": "A fixed pie is a total that cannot grow, so a bigger piece for one means a smaller piece for another.",
+   "example": "One dosa cut into two pieces is a fixed pie.",
+   "art": "A dosa cut into two unequal pieces."
+  },
+  {
+   "term": "Win-win",
+   "meaning": "A win-win is an exchange or action after which every side is better off than before.",
+   "example": "A child with a spare eraser swaps it for a spare sharpener, and both can now do more.",
+   "art": "Two children each holding the thing they needed with a smile."
+  },
+  {
+   "term": "Positive-sum",
+   "meaning": "A positive-sum game is one in which the total can grow, so everyone can end better off.",
+   "example": "Two children carrying a bench together move something that neither could move alone.",
+   "art": "Two children lifting a bench with an upward arrow."
+  },
+  {
+   "term": "Lose-lose",
+   "meaning": "A lose-lose game is one where everyone ends with less than they began with.",
+   "example": "Two children pull at one toy until it snaps, and nobody has a working toy.",
+   "art": "Two children each holding half of a broken toy."
+  },
+  {
+   "term": "Negative-sum",
+   "meaning": "A negative-sum game is another name for lose-lose, where the total shrinks.",
+   "example": "A jammed crossing where every driver loses twenty minutes.",
+   "art": "A road crossing with cars blocking each other and a downward arrow."
+  },
+  {
+   "term": "Swap",
+   "meaning": "A swap is when two people each give the other something they value less and get something they value more.",
+   "example": "Anjali gives Ravi her spare eraser and Ravi gives her a sharpener.",
+   "art": "Two hands exchanging a sharpener and an eraser."
+  },
+  {
+   "term": "Trade",
+   "meaning": "Trade is the exchange of things between people, usually in a market or shop.",
+   "example": "A seller of mangoes and a buyer who wants mangoes trade rupees for fruit.",
+   "art": "A mango seller and a buyer at a stall."
+  },
+  {
+   "term": "Cooperation",
+   "meaning": "Cooperation is two or more beings acting together so that the result is greater than what they could do separately.",
+   "example": "Two children carry a heavy school bench that neither could lift alone.",
+   "art": "Two children carrying a bench together."
+  },
+  {
+   "term": "Game theory",
+   "meaning": "Game theory is the mathematics of choices where your result depends on what other people choose.",
+   "example": "If you share a snack only if your friend does, your result depends on your friend's choice. Mathematicians call that a game.",
+   "art": "Two players across a table, each with a hidden choice."
+  },
+  {
+   "term": "Prisoner's dilemma",
+   "meaning": "A prisoner's dilemma is a game in which each player gains by not cooperating whatever the other does, yet both do better if both cooperate than if neither does.",
+   "example": "In the chana game, each does best by keeping, but two keepers get less than two sharers.",
+   "art": "Two players with open hands and fists, and a table of numbers."
+  },
+  {
+   "term": "Repeated game",
+   "meaning": "A repeated game is one that the same players play again and again, so each choice affects how the other treats you next time.",
+   "example": "Two neighbours who see each other every day.",
+   "art": "Two neighbours greeting each other over a fence on several days."
+  },
+  {
+   "term": "Tit for Tat",
+   "meaning": "Tit for Tat is a plan for a repeated game: begin by sharing, and then do whatever the other player did last time.",
+   "example": "If your friend kept last round, you keep this round. If she shared, you share.",
+   "art": "A player with an arrow copying the other player's last move."
+  },
+  {
+   "term": "Reputation",
+   "meaning": "A reputation is what other people have come to expect from you because of what you did before.",
+   "example": "A shopkeeper who always gives the right change has a good reputation.",
+   "art": "A shopkeeper with a halo of coins."
+  },
+  {
+   "term": "Reciprocity",
+   "meaning": "Reciprocity is helping someone who has helped you, or who is likely to help you later.",
+   "example": "A child lends a pen to a classmate who lent a pen last week.",
+   "art": "A pen passed back and forth between two children."
+  },
+  {
+   "term": "Mutualism",
+   "meaning": "A mutualism is a lasting partnership between two different kinds of living beings, in which each gets something from the other.",
+   "example": "A fungus brings water to a tree's roots and the tree gives the fungus sugar.",
+   "art": "A tree root with a fungus wrapped around the root and arrows both ways."
+  },
+  {
+   "term": "Fungus",
+   "meaning": "A fungus is a living being such as a mushroom, a mould or a yeast. Fungi are neither plants nor animals.",
+   "example": "Mushrooms after the monsoon are the fruit of a fungus who lives in the soil.",
+   "art": "A mushroom with fine threads going into the soil."
+  },
+  {
+   "term": "Rhizobia",
+   "meaning": "Rhizobia are bacteria who live in lumps on the roots of beans and pulses. They take nitrogen from the air and give it to the plant.",
+   "example": "The lumps on the roots of a groundnut or chana plant are full of rhizobia.",
+   "art": "A root with lumps and tiny bacteria inside."
+  },
+  {
+   "term": "Nitrogen",
+   "meaning": "Nitrogen is a gas that makes up most of the air. Plants need nitrogen in a form they can use to build their bodies.",
+   "example": "Rhizobia change nitrogen from the air into a form a bean plant can use.",
+   "art": "A plant with arrows from air into the root lumps."
+  },
+  {
+   "term": "Lichen",
+   "meaning": "A lichen is a partnership of a fungus and a tiny alga, or sometimes a bacterium, living together as one body on a rock or tree bark.",
+   "example": "The grey-green patches on an old wall or tree trunk are lichens.",
+   "art": "A tree trunk with a patch of lichen and a magnified view."
+  },
+  {
+   "term": "Alga",
+   "meaning": "An alga is a tiny living being who uses sunlight to make food, like a plant. Algae live in water, on rocks and inside some other beings.",
+   "example": "The green slime in a pond is made of algae.",
+   "art": "A drop of pond water with tiny green algae."
+  },
+  {
+   "term": "Mitochondria",
+   "meaning": "Mitochondria are tiny bean-shaped parts inside most cells that release energy from food. They began as free-living bacteria.",
+   "example": "Each cell in your muscle holds hundreds of mitochondria.",
+   "art": "A cell with small bean shapes inside."
+  },
+  {
+   "term": "Bacterium",
+   "meaning": "A bacterium is a living being with one cell, too small to see without a microscope. Many bacteria are harmless or useful.",
+   "example": "Bacteria in curd turn milk into curd.",
+   "art": "A magnified bacterium drawn as a small capsule."
+  },
+  {
+   "term": "Predator",
+   "meaning": "A predator is a living being who hunts and eats another.",
+   "example": "A tigress is a predator of the chital deer.",
+   "art": "A tigress watching a deer."
+  },
+  {
+   "term": "Prey",
+   "meaning": "Prey is a living being who is hunted and eaten by a predator.",
+   "example": "A chital deer is the prey of a tigress.",
+   "art": "A deer lifting her head, alert."
+  },
+  {
+   "term": "Balance of nature",
+   "meaning": "The balance of nature is an old belief that living communities stay in a steady state unless disturbed. Most ecologists now see constant change.",
+   "example": "Some people believe the numbers of deer and tigers always return to the same level.",
+   "art": "A seesaw with deer and tigers, and a question mark."
+  },
+  {
+   "term": "Feedback",
+   "meaning": "Feedback is when the result of a change comes round to affect the thing that caused the change.",
+   "example": "More deer means more food for tigers, and more tigers means fewer deer.",
+   "art": "A circle of arrows between deer and tigers."
+  },
+  {
+   "term": "Energy",
+   "meaning": "Energy is a number that physicists calculate for moving things, hot things, food, sunlight and fuel. Science has no final definition of what energy is. We use the word for a quantity that stays the same in every change, and nobody yet knows why it does.",
+   "example": "A falling ball turns the energy of height into the energy of motion, and then into heat and sound.",
+   "art": "A ball falling from a shelf with labelled arrows."
+  },
+  {
+   "term": "Conservation of energy",
+   "meaning": "The conservation of energy is the finding that the total amount of energy stays the same in every change. Energy only passes from one thing to another or changes form.",
+   "example": "When a ball falls, the total energy before and after is the same.",
+   "art": "A ball at the top and at the bottom of a drop with the same total written beside each."
+  },
+  {
+   "term": "Zero-sum thinking",
+   "meaning": "Zero-sum thinking is assuming that one person's gain must be another's loss, even when the total could grow.",
+   "example": "A child thinks, if my friend makes a new friend, I get less friendship.",
+   "art": "A child with a thought cloud holding a small fixed pie."
+  },
+  {
+   "term": "Cooperative",
+   "meaning": "A cooperative is a business or group that people own and run together, sharing the gains.",
+   "example": "Anand's milk cooperative in Gujarat is owned by farmers.",
+   "art": "Farmers carrying milk cans to a collection centre."
+  },
+  {
+   "term": "Parasite",
+   "meaning": "A parasite is a living being who lives on or in another and takes food from them, harming them.",
+   "example": "A tapeworm in an animal's gut is a parasite.",
+   "art": "A host animal with a tiny parasite drawn inside."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Add-Up Test: two chana games, and what the total does",
+   "mins": 40,
+   "days": 1,
+   "context": "In this test two players play two short chana games, Odd or Even and Share or Keep. After every round you add both players' piles to see if the total changes.",
+   "question": "In each game, does the total of both players' piles stay the same, grow or shrink as the rounds go on?",
+   "predict": "Before you play, guess. In Odd or Even, will both piles added stay the same, grow or shrink? And in Share or Keep? Say why you think so.",
+   "fair_test": "The same two players, the same chana and the same ten rounds are used in both games. Only the rules change. Hands are shown on the count of three, so that nobody can copy. A banker who is not playing holds the bank and writes the sheet. The rounds are counted by the banker, and the players are not told which round is the last, so that players do not change what they choose near the end.",
+   "results_table": [
+    "Round",
+    "Player A pile",
+    "Player B pile",
+    "Both piles added"
+   ],
+   "materials": [
+    {
+     "item": "about 80 chana, dry beans or paper squares, as counters",
+     "qty": 80,
+     "buy": "b-counters"
+    },
+    {
+     "item": "2 steel katoris, one for each game's bank",
+     "qty": 2
+    },
+    {
+     "item": "paper for two score sheets, with four columns",
+     "qty": 2
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a banker who is not playing: a grown-up, an older child or a friend",
+     "qty": 1
+    }
+   ],
+   "safety": "Chana and beans are a choking risk for children under 5. Keep them off the floor and away from little ones, and never put them in your mouth. Count them back into the tin when you are done. Do not use groundnuts if anyone in the family has an allergy.",
+   "record": "Fill in the two tables. Keep the column headed Both piles added, because the lesson uses it again. Then write three sentences: what I think, what I saw, why.",
+   "setup": [
+    {
+     "art": "Two children on a floor mat with a small pile of chana each, a katori of chana between them and a score sheet held by a third person.",
+     "caption": "1. Set up the mat. Game A needs 20 chana, split 10 and 10."
+    },
+    {
+     "art": "Two hands showing one finger and two fingers over a mat on the count of three.",
+     "caption": "2. Both players show fingers at the same moment, on the count of three."
+    },
+    {
+     "art": "A score sheet with four columns and a circle round the last column.",
+     "caption": "3. After every round the banker writes both piles and adds them in the last column."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Choose a banker who is not playing. Count out 20 chana for Game A, 10 for each player. Put 60 chana in a katori as the bank for Game B. The banker draws two score sheets with four columns each: Round, Player A pile, Player B pile, and Both piles added.",
+     "say": "Set up the mat. Count 10 chana for each player. Put 60 in the bank.",
+     "kid": "Count 10 chana for each player. Put 60 in the bank. Set up the sheets.",
+     "adult": false,
+     "parent": "Chana are a choking risk under 5. If you have only two people, the child is the banker and the grown-up plays against another family member or friend, even by phone. If you cannot, the grown-up writes the sheet and stops after round 10 without saying so."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Ask the question. In each game, will both piles added stay the same, grow or shrink? Write the guesses and the reasons. Do not correct a guess.",
+     "say": "Will both piles added stay the same, grow or shrink? Why?",
+     "kid": "Guess what the total will do. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think the total will do in each game? Why?",
+       "good": [
+        "Any guess with a reason. Some will say it stays the same because chana only move."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "mins": 10,
+     "do": "Game A is Odd or Even. On the count of three, both players show one finger or two. If the fingers add to an even number, player A takes 1 chana from player B. If odd, player B takes 1 chana from player A. After each round the banker writes both piles and adds them. Play ten rounds. The banker counts the rounds and says, that is the game, after the tenth, and not before.",
+     "say": "Both show one or two fingers on three. Even, A wins one chana. Odd, B wins one.",
+     "kid": "Show fingers on three. The winner takes one chana. The banker writes both piles.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Look at the last column. What do you notice?",
+       "good": [
+        "The total is 20 every time, and only the split changes."
+       ]
+      }
+     ],
+     "parent": "No player can run out in ten rounds, because at most 10 chana can be lost. The total is always 20."
+    },
+    {
+     "id": "s4",
+     "mins": 4,
+     "do": "Look at the Both piles added column for Game A. Say what it did, and why. Say what kind of game this is.",
+     "say": "What did the last column do? Why?",
+     "kid": "Look at the last column. What did it do?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the total never change?",
+       "good": [
+        "Every chana one player wins, the other loses, so nothing is made or lost."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "mins": 3,
+     "do": "Explain Game B, Share or Keep. Both players start with no chana. On the count of three, each shows an open hand for share, or a fist for keep. Both share: each takes 3 from the bank. Both keep: each takes 1. One keeps and one shares: the keeper takes 5 and the sharer takes none. Ask each player to guess how the total will behave.",
+     "say": "Open hand is share. Fist is keep. Look at the table before you play.",
+     "kid": "Open hand shares. Fist keeps. Listen to the table.",
+     "adult": false,
+     "parent": "Read the table twice. Check it: 5 is more than 3, 3 is more than 1, and 1 is more than 0. Two sharers get 6 between them, two keepers get 2 and a keeper with a sharer get 5."
+    },
+    {
+     "id": "s6",
+     "mins": 10,
+     "do": "Play Game B for ten rounds. After each round the banker takes the chana from the bank for each player, and writes both piles and adds them. Do not talk about your plan. The banker says, that is the game, after the tenth round, and not before.",
+     "say": "Show a hand on three. The bank pays you. Do not talk about your plan.",
+     "kid": "Open hand or fist on three. The bank pays out. Banker writes the totals.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did your plan change as you played? Why?",
+       "good": [
+        "Many start by keeping, then notice both lose, and try sharing."
+       ]
+      }
+     ],
+     "parent": "Do not tell the players that there are ten rounds. The total after ten rounds will be somewhere from 20 to 60, because every round adds 2, 5 or 6 chana. If one player keeps every round, say that is also a result."
+    },
+    {
+     "id": "s7",
+     "mins": 5,
+     "do": "Look at the Both piles added columns for Game A and Game B. Say which game kept the same total and which did not. Write the three sentences: what I think, what I saw, why.",
+     "say": "Compare the last columns of both games. Which one changed?",
+     "kid": "Compare the two columns. Write what you think, saw and why.",
+     "adult": false,
+     "parent": "The test cannot tell us what real people do in real life, where the totals are not counted so clearly. It shows that some games have a fixed total and some do not, and that the total depends on how both players choose.",
+     "think": "What would you change in the rules of Share or Keep to get both players to share?"
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "The Swap Market: a card game with 12 cards where both players can win",
+   "mins": 20,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "In this card game two players swap fruit cards that mean different things to each of them. You find out that a total can grow even when no new fruit is made.",
+   "setup": [
+    {
+     "art": "Two players facing each other with five fruit cards in front of each of them.",
+     "caption": "1. Each player takes a role card and the five fruit cards that start in that hand."
+    },
+    {
+     "art": "Two hands swapping one fruit card each across the table.",
+     "caption": "2. Swap one fruit card for one fruit card, if neither player's own score goes down."
+    },
+    {
+     "art": "A score sheet with a before row and an after row and a column for both scores added.",
+     "caption": "3. Add the two scores before and after the swaps."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "12 cards: 10 fruit cards and 2 role cards (front and back)",
+     "items": [
+      {
+       "f": "Mango. Sweet-lover scores 4. Tangy-lover scores 1.",
+       "b": "Starts in the sweet-lover's hand."
+      },
+      {
+       "f": "Banana. Sweet-lover scores 3. Tangy-lover scores 1.",
+       "b": "Starts in the tangy-lover's hand."
+      },
+      {
+       "f": "Sapota. Sweet-lover scores 4. Tangy-lover scores 2.",
+       "b": "Starts in the tangy-lover's hand."
+      },
+      {
+       "f": "Jackfruit. Sweet-lover scores 3. Tangy-lover scores 1.",
+       "b": "Starts in the tangy-lover's hand."
+      },
+      {
+       "f": "Custard apple. Sweet-lover scores 4. Tangy-lover scores 1.",
+       "b": "Starts in the tangy-lover's hand."
+      },
+      {
+       "f": "Lemon. Sweet-lover scores 1. Tangy-lover scores 4.",
+       "b": "Starts in the sweet-lover's hand."
+      },
+      {
+       "f": "Tamarind. Sweet-lover scores 1. Tangy-lover scores 4.",
+       "b": "Starts in the sweet-lover's hand."
+      },
+      {
+       "f": "Raw mango. Sweet-lover scores 2. Tangy-lover scores 4.",
+       "b": "Starts in the sweet-lover's hand."
+      },
+      {
+       "f": "Amla. Sweet-lover scores 1. Tangy-lover scores 3.",
+       "b": "Starts in the sweet-lover's hand."
+      },
+      {
+       "f": "Pineapple. Sweet-lover scores 2. Tangy-lover scores 3.",
+       "b": "Starts in the tangy-lover's hand."
+      },
+      {
+       "f": "Role card: the sweet-lover. You score each fruit by the first number.",
+       "b": "Your start hand is the five cards marked sweet-lover on the back: mango, lemon, tamarind, raw mango and amla."
+      },
+      {
+       "f": "Role card: the tangy-lover. You score each fruit by the second number.",
+       "b": "Your start hand is the five cards marked tangy-lover on the back: banana, sapota, jackfruit, custard apple and pineapple."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a row for before the swaps, a row for after the swaps, and columns for the sweet-lover's score, the tangy-lover's score and both added",
+     "items": [
+      "Before the swaps. Sweet-lover score, tangy-lover score, both added.",
+      "After the swaps. Sweet-lover score, tangy-lover score, both added.",
+      "Round 2, with the roles swapped. Before and after."
+     ]
+    }
+   ],
+   "rules": [
+    "Cut out the 12 cards. Each player takes one role card. The sweet-lover takes the five cards marked sweet-lover on the back. The tangy-lover takes the other five.",
+    "Each fruit card shows two scores. You score each of your cards with the number for your role. The sweet-lover reads the first number, and the tangy-lover reads the second.",
+    "Add up each player's score and then both scores added. Write them in the before row.",
+    "Take turns to offer a swap: one of your cards for one of theirs. A swap happens only if both players agree and neither player's own score goes down.",
+    "Keep swapping until nobody can offer a swap that both agree to.",
+    "Add up each player's score again, and both scores added. Write them in the after row.",
+    "The shared goal is to make both scores added as big as possible. Compare the two totals. The number of fruit cards has not changed, but the total has.",
+    "Swap the roles and play again to see that the same cards give the same result for the other player."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 12 cards. Each player takes a role card and the five fruit cards marked for that role. Add up each player's score and then the two scores together. Write them in the before row.",
+     "say": "Each fruit has two scores. Add up your own score. Then add up both scores.",
+     "kid": "Cut out the cards. Add up each score. Write the before row.",
+     "adult": false,
+     "parent": "A grown-up cuts for a child under 8. The before total is 17, from 9 for the sweet-lover and 8 for the tangy-lover."
+    },
+    {
+     "id": "g1s2",
+     "mins": 10,
+     "do": "Take turns to offer a swap, one card for one card. A swap happens only if both agree and neither score goes down. Keep going until nobody can make a new offer.",
+     "say": "Offer a swap. It works only if neither of you loses points.",
+     "kid": "Offer a swap. Both must agree.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a swap help both of you?",
+       "good": [
+        "Each card is worth more to the player who receives it than to the player who gave it up."
+       ]
+      }
+     ],
+     "parent": "Four swaps are possible, such as lemon for banana. After them each player scores 18, which makes 36 between them."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Add up both scores again. Compare the before and after rows for both scores added. Say why the total grew, though no new fruit was made.",
+     "say": "What happened to both scores added? Why?",
+     "kid": "Add up again. Compare before and after.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What grew, if the number of fruit stayed the same?",
+       "good": [
+        "The usefulness of the fruit to the people holding it."
+       ]
+      }
+     ],
+     "think": "Could you find a swap that helps one person and harms the other? What would that be called?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Add it up: sorting ten situations",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you add up the totals in ten everyday situations and sort each one as zero-sum, win-win or lose-lose.",
+   "materials": [
+    {
+     "item": "10 paper strips",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a big sheet with three columns headed Zero-sum, Win-win and Lose-lose",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Write the ten situations on strips, add up each total, and sort the strips into three columns."
+    }
+   ],
+   "record": "Glue or write each strip in its column, and write the before total and the after total beside it.",
+   "setup": [
+    {
+     "art": "Ten strips of paper in two rows on a table.",
+     "caption": "1. Write each situation on its own strip."
+    },
+    {
+     "art": "A strip with two numbers and an arrow, showing a before total and an after total.",
+     "caption": "2. For each, work out the total before and after."
+    },
+    {
+     "art": "A big sheet with three columns and strips in each.",
+     "caption": "3. Sort the strips into the three columns."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Write each of these on its own strip. One: two children share one dosa, and one gets a bigger half. Two: two shopkeepers cut prices until neither makes a profit. Three: a child swaps a spare eraser for a spare sharpener. Four: two teams play kabaddi, and one gets more points. Five: two children carry a bench together. Six: two drivers both edge forward and block a crossing. Seven: a child teaches a friend a song. Eight: two friends pull at a toy until it tears. Nine: two classes share a hall, and one gets more minutes. Ten: two farmers share a tank, and each uses a little less so both crops live.",
+     "say": "Write the ten situations on ten strips.",
+     "kid": "Write the ten situations on ten strips.",
+     "adult": false,
+     "parent": "Answers: 1, 4 and 9 are zero-sum in that count. 3, 5, 7 and 10 are win-win. 2, 6 and 8 are lose-lose. Number 4 is also win-win if you count fitness and fun, which is the next step."
+    },
+    {
+     "id": "a1s2",
+     "mins": 5,
+     "do": "For each strip, ask what is the total before and the total after. Is the total the same, bigger or smaller? Put each strip in the matching column.",
+     "say": "Does the total stay the same, grow or shrink?",
+     "kid": "Add up before and after. Sort the strips.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which strip was hardest to place? Why?",
+       "good": [
+        "One that depends on what you count, such as the kabaddi match."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Pick one strip and change what you count, so that it moves to a different column. Say what you counted before and after.",
+     "say": "Change what you count. Does the strip move?",
+     "kid": "Change what you count for one strip.",
+     "adult": false,
+     "think": "Is any game zero-sum however widely you look?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Teach a song: what do you have left?",
+   "mins": 10,
+   "days": 1,
+   "context": "In this activity you teach a short song or rhyme to someone and count what each person has before and after. You find a situation that is not a fixed pie.",
+   "materials": [
+    {
+     "item": "a short song or rhyme you know",
+     "qty": 1
+    },
+    {
+     "item": "a person who does not know it",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "Teach the song, then count what each of you has before and after, and compare with sharing a banana."
+    }
+   ],
+   "record": "Draw a before and after table for the song and for the banana. Write the totals.",
+   "setup": [
+    {
+     "art": "A child singing to a friend who is listening.",
+     "caption": "1. Teach a short song to someone who does not know it."
+    },
+    {
+     "art": "A table with two rows, before and after, and a column for each person.",
+     "caption": "2. Write how many songs each person knows, before and after."
+    },
+    {
+     "art": "A banana cut in two beside the table.",
+     "caption": "3. Do the same for a banana shared between you."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 4,
+     "do": "Choose a short song or rhyme that you know well. Teach it to a person who does not know it, a line at a time. Stop when they can sing it.",
+     "say": "Teach a short song to someone. Sing it a line at a time.",
+     "kid": "Teach your song a line at a time.",
+     "adult": false
+    },
+    {
+     "id": "a2s2",
+     "mins": 3,
+     "do": "Write a table. How many copies of the song did each of you have before? How many after? Write both totals. Do the same for one banana that you share by cutting it in half.",
+     "say": "Count the songs before and after. Count the banana too.",
+     "kid": "Write a table for the song and the banana.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is the total for the song before and after? For the banana?",
+       "good": [
+        "The song total goes from 1 to 2. The banana total stays 1."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s3",
+     "mins": 3,
+     "do": "Say which one is a fixed pie, and which one is not. Name one more thing you can share that does not run out.",
+     "say": "Which is a fixed pie, the song or the banana?",
+     "kid": "Which is a fixed pie? Name another thing that does not run out.",
+     "adult": false,
+     "think": "When you teach a song, what do you lose?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Change a rule so more players win",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you take a game or a situation where one person wins and the others lose, and you change one rule so that more people can win.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a game or a situation from your day, such as one swing for four children",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Describe the game, add up who wins and who loses, change one rule, and add up again."
+    }
+   ],
+   "record": "Draw two small tables: before the rule change and after, with each person's result and the total.",
+   "setup": [
+    {
+     "art": "Four children round a single swing, one sitting on it.",
+     "caption": "1. Describe a situation where one wins and the others lose."
+    },
+    {
+     "art": "A table with each child's minutes on the swing and a total.",
+     "caption": "2. Add up each person's result and the total."
+    },
+    {
+     "art": "A new table after a rule change, with turn pairs on a longer swing.",
+     "caption": "3. Change one rule and add up again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Pick a game or a situation where one person wins and others wait. For example, one swing for four children, or one remote for a family. Write how long or how much each person gets. Write the total.",
+     "say": "Pick a situation where one wins and the others wait. Write each person's share and the total.",
+     "kid": "Pick a situation. Write each person's share.",
+     "adult": false
+    },
+    {
+     "id": "a3s2",
+     "mins": 6,
+     "do": "Change one rule so that more people win. Two children could swing together on a long seat, or each could get a fair time with a timer. Write each person's result under the new rule and the total.",
+     "say": "Change one rule. Add up again. Did the total grow?",
+     "kid": "Change one rule. Add up again.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did the total get bigger, or did the same total get shared in a different way?",
+       "good": [
+        "Some changes only share the same total more fairly. Others, such as swinging together, make the total bigger."
+       ]
+      }
+     ],
+     "parent": "Some rule changes only share the same total differently, and others make the total grow. Ask which kind the new rule is."
+    },
+    {
+     "id": "a3s3",
+     "mins": 4,
+     "do": "Share your new rule with someone else. Ask what they would change.",
+     "say": "Show your rule to someone. What would they change?",
+     "kid": "Show your rule. Listen to what they say.",
+     "adult": false,
+     "think": "Who gains from the new rule, and does anyone lose?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The swap week: looking for win-wins around you",
+   "days": 5,
+   "mins": 60,
+   "context": "In this project you look for fixed pies and growing pies in your own home and street for five days, and you do one real swap of your own.",
+   "materials": [
+    {
+     "item": "a notebook or five sheets",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "something you do not need, to swap",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "Look for one zero-sum thing and one win-win thing in your day, and write them down."
+    },
+    {
+     "day": 2,
+     "mins": 15,
+     "what": "Plan a swap with a friend or neighbour: your spare thing for theirs."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Do the swap and write what each of you valued before and after."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Look for one lose-lose thing in your street or school."
+    },
+    {
+     "day": 5,
+     "mins": 15,
+     "what": "Write which kind each thing was, and one rule that would turn the lose-lose into something better."
+    }
+   ],
+   "record": "Keep a page for each day. For each situation, write the total before, the total after, and what you counted.",
+   "setup": [
+    {
+     "art": "A notebook with three headings: fixed pie, win-win and lose-lose.",
+     "caption": "1. Day 1: look for each kind in your day."
+    },
+    {
+     "art": "Two children swapping a book for a toy.",
+     "caption": "2. Days 2 and 3: plan and do a swap."
+    },
+    {
+     "art": "A page with a rule drawn as a small diagram.",
+     "caption": "3. Day 5: write a rule that helps a lose-lose."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 10,
+     "do": "Look around your home, street or school. Find one thing that is a fixed pie and one that is a win-win. Write each with what you counted.",
+     "say": "Find one fixed pie and one win-win near you.",
+     "kid": "Find a fixed pie and a win-win.",
+     "adult": false,
+     "parent": "Examples could be one fan in the hall, or two neighbours sharing a tempo or a mobile hotspot."
+    },
+    {
+     "id": "p1s2",
+     "mins": 15,
+     "do": "Choose something you no longer need and a friend or neighbour who might want it. Ask them what they could swap. Agree on a swap that both of you want.",
+     "say": "Choose something to swap. Ask a friend what they could swap.",
+     "kid": "Plan a swap with a friend.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why would your friend want your thing more than you do?",
+       "good": [
+        "They may need it, and you may not."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s3",
+     "mins": 10,
+     "do": "Do the swap. Write what each of you gave, what each of you got, and how much each of you valued it before and after, from 1 to 5.",
+     "say": "Do the swap. Score what each of you got, from 1 to 5.",
+     "kid": "Swap. Write the scores.",
+     "adult": false,
+     "think": "Did the number of things change? What changed?"
+    },
+    {
+     "id": "p1s4",
+     "mins": 10,
+     "do": "Look for something in your street or school where everyone loses a little, such as a blocked doorway at going-home time. Write what each person loses.",
+     "say": "Look for a lose-lose near you. Write what each person loses.",
+     "kid": "Find a lose-lose. Write what each loses.",
+     "adult": false
+    },
+    {
+     "id": "p1s5",
+     "mins": 15,
+     "do": "Look at your list. Mark each as fixed pie, win-win or lose-lose, and write what you counted. Then write one rule that would change a lose-lose into something better.",
+     "say": "Mark each one. Write a rule to improve a lose-lose.",
+     "kid": "Mark each one. Write one new rule.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Does your new rule help everyone, or only some people?",
+       "good": [
+        "Some rules help most people and cost a few, and it is honest to say who."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "One computer, thirty children: design a way so that more of them gain",
+   "mins": 30,
+   "context": "This is a design problem. A school has one computer and thirty children, and each child wants a turn. You design rules so that the total benefit to the class grows.",
+   "problem": "Design a plan for a class of thirty to share one computer in a school day so that the total learning, not just the total minutes, is as big as you can make it. There is more than one good answer.",
+   "constraints": [
+    "The class has the computer for 120 minutes in a day.",
+    "Every child must get a turn.",
+    "You may use paper, a timer and things in the classroom, but no more computers.",
+    "You must say how you would check if your plan worked."
+   ],
+   "materials": [
+    "paper and a pencil",
+    "a ruler to draw a table",
+    "a phone or classroom clock as a timer"
+   ],
+   "setup": [
+    {
+     "art": "A sheet with thirty small boxes in rows and a clock face drawn beside it.",
+     "caption": "1. Draw thirty boxes for the children and note 120 minutes for the day."
+    },
+    {
+     "art": "Pairs of children sitting at one computer with another pair waiting beside them.",
+     "caption": "2. Try arrangements, such as pairs or helpers, and add up the minutes of turns."
+    },
+    {
+     "art": "A table comparing two plans with a total column.",
+     "caption": "3. Compare your plans and choose one."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 5,
+     "do": "Work out the fixed pie. If every child works alone, how many minutes does each child get from 120 minutes? Write the answer.",
+     "say": "120 minutes, 30 children. How long does each get alone?",
+     "kid": "Work out each child's minutes if each works alone.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many minutes does each child get if they work alone?",
+       "good": [
+        "120 ÷ 30 = 4 minutes each."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s2",
+     "mins": 12,
+     "do": "Try other plans and add up the result for each. Pairs could take turns reading and typing. Helpers could teach. Children could plan their work on paper first. For each plan, write who gains, and how long each child spends on the computer and on useful work.",
+     "say": "Try pairs, helpers and plans on paper. Add up the useful time.",
+     "kid": "Try three plans. Add up the useful time for each.",
+     "adult": false,
+     "parent": "Many plans do not make more minutes, but they make the minutes more useful. Ask what is counted: minutes, or learning."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 8,
+     "do": "Choose your best plan. Write how you would check if it worked, for example by asking each child what they learned. Then compare with the usual and the creative solutions.",
+     "say": "Pick your best plan. How will you know it worked?",
+     "kid": "Pick a plan. Say how you will check it.",
+     "adult": false,
+     "think": "Does any plan make every child gain, or does someone lose?"
+    }
+   ],
+   "general": [
+    "A rota in which each child gets four minutes.",
+    "Children work in pairs, one typing and one reading, and swap halfway.",
+    "Children plan their work on paper first, so that computer time is used for the tricky parts."
+   ],
+   "creative": [
+    "Children who finish teach another pair, so one lesson is learned many times.",
+    "The class uses the computer to find answers for the whole class's questions, one at a time, with a child as the guide.",
+    "The class makes a paper keyboard and screen, so everyone can practise before their turn."
+   ],
+   "your_turn": "Invent your own plan and test it for a day. What did you count to decide if it was better? Who gained, and did anyone lose?"
+  }
+ ],
+ "spotted": [
+  {
+   "text": "At a shop, look at a price board. Notice that a lower price for you means less money for the shopkeeper in that sale, but a sale that happens helps them both.",
+   "art": "A shop price board with a child pointing and a shopkeeper smiling."
+  },
+  {
+   "text": "Look at a crowded bus stop at school-closing time. Notice where pushing makes everyone slower, and where a queue helps everyone move.",
+   "art": "A crowd at a bus door with arrows blocked, and a queue with arrows moving."
+  },
+  {
+   "text": "Look at a bag of seeds or a tray of idli. Notice who made the seeds, who grew the rice and which small living beings help the batter to rise.",
+   "art": "A plate of idlis with small labels: farmer, rice, urad dal, bacteria and yeast."
+  },
+  {
+   "text": "Look at the white or green patches on a tree or an old wall in the monsoon. Notice that they are lichens, partnerships of fungi and algae.",
+   "art": "A tree trunk with a round patch of lichen and a magnified view."
+  },
+  {
+   "text": "Look at the roots of a pulse plant such as chana or groundnut, if a garden or a pot is nearby. Notice the small lumps on the roots, where rhizobia live.",
+   "art": "A pulse plant pulled from a pot with small lumps on the roots."
+  },
+  {
+   "text": "At a milk booth or a cooperative society board, notice who owns the business and who shares the gains.",
+   "art": "A village milk booth with a board and farmers in a queue."
+  }
+ ],
+ "applications": [
+  "India's Anand milk cooperative began in 1946. Farmers own it and share its gains, so each farmer gains more together than alone. Look for the Amul or a state milk brand near you and ask who owns it.",
+  "Kudumbashree, begun in Kerala in 1998, brings women together in neighbourhood groups to save, lend and start small businesses. Each member gains from the group's savings and knowledge.",
+  "A traffic signal turns a lose-lose crossing, where everyone edges forward, into a positive-sum one, where each direction takes a turn. Watch one at a busy junction.",
+  "Seed-swapping groups let farmers trade local seeds, so each gains seeds that they did not have. The seeds themselves are not used up.",
+  "Engineers design rules for sharing a limited thing, such as the water in a tank or seats in a class, so that no one loses more than needed.",
+  "Scientists studying coral reefs, such as those off Lakshadweep, look at a partnership between a coral and tiny algae. When the sea gets too warm, the partnership can break.",
+  "Game theory is used to plan how to share a river or a power grid between neighbouring states, so that each state sees a gain in joining the plan."
+ ],
+ "ask_kids": [
+  "Think of something you shared today. Did sharing make the total smaller, the same or bigger?",
+  "If you teach a friend something, what do you lose? What does your friend gain?",
+  "In a game where one person must lose, can everyone still have fun? What makes that possible?",
+  "Think of a time when you and a friend both wanted the same thing. What could you have done so that both of you gained?",
+  "Two friends each choose what is best for themselves. How could both end up worse off?",
+  "If you met a shopkeeper every day, would you treat them differently from someone you will never meet again? Why?",
+  "Name a partnership between two kinds of living beings. What does each one get?",
+  "If a friend says, you can only have more if I have less, what would you ask to check?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the baker stop fighting over the last slice?",
+   "a": "She baked a bigger pie."
+  },
+  {
+   "j": "What do you call two shopkeepers who both lower the price until nobody earns anything?",
+   "a": "Very good friends of the customer."
+  },
+  {
+   "j": "Why did the fungus buy the tree a gift?",
+   "a": "It was a root-ine partnership."
+  },
+  {
+   "j": "What did the lichen say to the alga on their anniversary?",
+   "a": "You complete my rock."
+  },
+  {
+   "j": "Why was the kabaddi coach calm when her team lost?",
+   "a": "She said, in points we lost, but in fun and fitness, both teams won."
+  },
+  {
+   "j": "Why did the chana pile never get bigger in Odd or Even?",
+   "a": "Because every chana gained was a chana lost."
+  },
+  {
+   "j": "What did the chana say to the other chana in Share or Keep?",
+   "a": "If you share, I will too. If not, I am keeping you."
+  },
+  {
+   "j": "What did the tiger say about the pie chart of the forest?",
+   "a": "It looks fixed from one meal, but look at the whole year."
+  },
+  {
+   "j": "Why did the bat share her dinner?",
+   "a": "She knew the bat next door would remember."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "Two players start with 10 chana each. In Odd or Even, player A wins 7 of the 10 rounds and B wins 3. Each win takes 1 chana. How many chana does each player have at the end, and what is the total?",
+   "answer": "A has 14 and B has 6. The total is 20.",
+   "explain": "A wins 7 and loses 3, so A gains 7 - 3 = 4, and 10 + 4 = 14. B loses 4, so 10 - 4 = 6. And 14 + 6 = 20.",
+   "math_unit": "math.logic.problem-solving.L4",
+   "context": "This problem follows the chana in the Odd or Even game to the end of ten rounds.",
+   "why_maths": "Adding both piles shows that the total never changes, which is how to test for a zero-sum game."
+  },
+  {
+   "problem": "In one round of Share or Keep the payouts are: both share, 3 and 3. Both keep, 1 and 1. One keeps and one shares, 5 and 0. Find the total for each kind of round. Over 10 rounds, what is the smallest and biggest total?",
+   "answer": "6, 2 and 5. The smallest is 20 and the biggest is 60.",
+   "explain": "3 + 3 = 6. 1 + 1 = 2. 5 + 0 = 5. Ten rounds of 2 give 20, and ten rounds of 6 give 60.",
+   "math_unit": "math.multiplication.multi-digit.L4",
+   "context": "This problem works out the totals that a Share or Keep game can reach in ten rounds.",
+   "why_maths": "The range of totals shows that this game is not zero-sum, and that the total depends on how both players choose."
+  },
+  {
+   "problem": "Anjali values her spare eraser at 1 and a sharpener at 4. Ravi values his spare sharpener at 1 and an eraser at 4. They swap. What is each child's gain, and how much does the total usefulness grow?",
+   "answer": "Each gains 3, and the total grows by 6.",
+   "explain": "Anjali gives up 1 and receives 4, so she gains 3. Ravi does the same. 3 + 3 = 6. The number of objects stays at two.",
+   "math_unit": "math.logic.problem-solving.L4",
+   "context": "This problem puts numbers on the gain from a swap in which both children value the objects differently.",
+   "why_maths": "A swap does not add objects. It adds usefulness, and the maths shows how much."
+  },
+  {
+   "problem": "A tank holds 1,000 litres. Two farmers each take 600 litres. How much is short? If each takes 500 litres, what is the total used? Then if each finds a way to grow the same crop with 450 litres, how much is left?",
+   "answer": "200 litres short. 1,000 litres used. 100 litres left.",
+   "explain": "600 + 600 = 1,200, and 1,200 - 1,000 = 200 short. 500 + 500 = 1,000. 450 + 450 = 900, and 1,000 - 900 = 100. A fixed supply can still give a win-win if both use less.",
+   "math_unit": "math.measurement-basics.standard-units.L4",
+   "context": "This problem splits a fixed tank of water between two farmers.",
+   "why_maths": "The tank is a fixed pie, but how much each needs can change, and the sums show how much saving is enough."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.order-chaos.L4",
+  "title": "Spread Out, Mix Up",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "The prisoner's dilemma, explained",
+   "channel": "to be found",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the dilemma with simple numbers and why meeting again and again changes it.",
+   "check": "Find a short clear video on the prisoner's dilemma, preview it, and check that it does not use a story about crime in a way that is unsuitable for children."
+  },
+  {
+   "title": "Fungi and trees sharing under the forest",
+   "channel": "to be found",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a partnership between fungi and tree roots, and to hear that scientists argue about how much is shared.",
+   "check": "Find a clear video about mycorrhiza from a university or nature channel, and preview it for overclaims."
+  },
+  {
+   "title": "How cooperatives such as Amul began",
+   "channel": "to be found",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a real win-win from India, where farmers who work together gain more than alone.",
+   "check": "Find a short video about the Anand milk cooperative from a reliable source, and preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-counters",
+   "item": "A packet of chana, dry beans or cheap counters",
+   "kind": "material",
+   "why": "About 80 counters for the two chana games. About Rs 20 to Rs 60. Paper squares also work.",
+   "url": "https://www.amazon.in/s?k=kala+chana+500g",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Cut 80 squares of paper. Keep counters away from children under 5."
+  },
+  {
+   "id": "b-katori",
+   "item": "Two small steel katoris or bowls",
+   "kind": "tool",
+   "why": "For the banks in the two chana games. Most homes have them. About Rs 40 if you need more.",
+   "url": "https://www.amazon.in/s?k=steel+katori+small",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use any two small bowls."
+  },
+  {
+   "id": "b-paper",
+   "item": "Index cards or thick paper for the Swap Market cards",
+   "kind": "material",
+   "why": "To print and cut out 12 game cards and 10 strips. About Rs 50 to Rs 120.",
+   "url": "https://www.amazon.in/s?k=index+cards+plain",
+   "used_in": [
+    "g1",
+    "a1",
+    "a3"
+   ],
+   "plan": "Use used paper cut to size."
+  },
+  {
+   "id": "b-timer",
+   "item": "A kitchen timer (optional)",
+   "kind": "tool",
+   "why": "For the school computer challenge and the swing activity. About Rs 80 to Rs 200. A phone clock does the same.",
+   "url": "https://www.amazon.in/s?k=kitchen+timer",
+   "used_in": [
+    "ch1",
+    "a3"
+   ],
+   "plan": "Use the phone clock."
+  },
+  {
+   "id": "b-notebook",
+   "item": "A notebook for the swap week",
+   "kind": "material",
+   "why": "One place for five days of notes. About Rs 30 to Rs 60.",
+   "url": "https://www.amazon.in/s?k=notebook+single+line",
+   "used_in": [
+    "p1",
+    "a2"
+   ],
+   "plan": "Staple five sheets."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What does it mean if a game is zero-sum?",
+   "a": "What the players gain and lose adds up to zero, so one's gain is exactly another's loss."
+  },
+  {
+   "q": "How do you test if a game is zero-sum?",
+   "a": "Add up what everyone holds before and after. If the total is always the same, it is zero-sum."
+  },
+  {
+   "q": "What is a win-win?",
+   "a": "An exchange or action after which every side is better off."
+  },
+  {
+   "q": "Two children pull a toy until it snaps. What kind of game is that?",
+   "a": "Lose-lose, because the total shrinks."
+  },
+  {
+   "q": "Why does meeting again and again help cooperation?",
+   "a": "What you do today changes how the other treats you tomorrow."
+  },
+  {
+   "q": "What does a fungus give a tree, and what does she give back?",
+   "a": "The fungus brings water and minerals, and the tree gives sugar."
+  },
+  {
+   "q": "What is exactly balanced in every change?",
+   "a": "The total energy."
+  },
+  {
+   "q": "Is the number of deer and tigers in a forest fixed?",
+   "a": "No. The numbers rise and fall, and they are not fixed."
+  }
+ ],
+ "warm": {
+  "words": [
+   "TOTAL",
+   "SWAPS",
+   "TRADE",
+   "FIXED",
+   "CHANA"
+  ],
+  "quiz": [
+   [
+    "In zero-sum games, adding both piles gives the same number every time.",
+    true,
+    "One player's gain is the other's loss."
+   ],
+   [
+    "A swap can leave both people better off.",
+    true,
+    "Each gets something worth more to them."
+   ],
+   [
+    "Lose-lose means the total grows.",
+    false,
+    "In lose-lose the total shrinks."
+   ],
+   [
+    "A fixed pie can only be cut differently.",
+    true,
+    "The total stays the same."
+   ],
+   [
+    "The number of deer stays fixed for ever.",
+    false,
+    "Animal numbers rise and fall."
+   ],
+   [
+    "Energy is made when a ball falls.",
+    false,
+    "Energy changes form but the total stays the same."
+   ],
+   [
+    "Players who meet again and again may find cooperation easier.",
+    true,
+    "Today's choice affects tomorrow's treatment."
+   ],
+   [
+    "In a partnership, both partners always gain equally.",
+    false,
+    "Scientists argue about who gains how much."
+   ],
+   [
+    "Teaching a song to a friend leaves you without the song.",
+    false,
+    "You still know the song, so the total grows."
+   ],
+   [
+    "Zero-sum thinking means checking if the total can grow.",
+    false,
+    "It means assuming it cannot, without checking."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Dosa",
+     "Bus seats",
+     "Minutes in a period",
+     "A song"
+    ],
+    "A song",
+    "The first three are fixed amounts. A song can be taught without losing it."
+   ],
+   [
+    [
+     "Marble game",
+     "Odd or Even",
+     "Tug of war",
+     "Swap"
+    ],
+    "Swap",
+    "The first three have a winner who gains what the loser loses."
+   ],
+   [
+    [
+     "Lichen",
+     "Mycorrhiza",
+     "Mutualism",
+     "Predator"
+    ],
+    "Predator",
+    "The first three are partnerships. A predator hunts."
+   ],
+   [
+    [
+     "Gain",
+     "Loss",
+     "Total",
+     "Fungus"
+    ],
+    "Fungus",
+    "The first three are words used for adding. A fungus is a living being."
+   ],
+   [
+    [
+     "Tit for Tat",
+     "Share or Keep",
+     "Prisoner's dilemma",
+     "Kabaddi"
+    ],
+    "Kabaddi",
+    "The first three belong to game theory. Kabaddi is a sport."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "g1",
+   "a1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a3",
+   "ch1",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Adding up gains and losses (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can use the adding test and tell zero-sum, win-win and lose-lose apart.",
+   "items": [
+    {
+     "t": "sort",
+     "p": "Sort each situation.",
+     "cats": [
+      "The total stays fixed",
+      "The total can grow"
+     ],
+     "items": [
+      [
+       "The winner takes one marble from the loser.",
+       "The total stays fixed"
+      ],
+      [
+       "Two children carry a bench together.",
+       "The total can grow"
+      ],
+      [
+       "One dosa is cut into two pieces.",
+       "The total stays fixed"
+      ],
+      [
+       "A child swaps a spare eraser for a spare sharpener.",
+       "The total can grow"
+      ],
+      [
+       "20 minutes of playtime are divided between two teams.",
+       "The total stays fixed"
+      ]
+     ],
+     "a": "as given",
+     "why": "In the fixed ones, more for one means less for the other. In the others, each side can end with more than they began with.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "Mina has 12 stickers and Dev has 8. In a zero-sum round, Mina gains 2 stickers. How many does Dev have now?",
+     "a": "6",
+     "why": "Dev loses 2. 8 - 2 = 6. The total stays 20.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Two vendors both cut prices until neither earns a profit. What kind of game is this?",
+     "opts": [
+      "Zero-sum",
+      "Lose-lose",
+      "Win-win"
+     ],
+     "a": 1,
+     "why": "Each vendor tries to win customers, and both end with less. The total shrinks.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "A win-win game is also called ____-sum.",
+     "a": [
+      "positive"
+     ],
+     "why": "In a positive-sum game the total can grow, so everyone can end better off.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each partnership to what the two partners trade.",
+     "pairs": [
+      [
+       "a tree and a root fungus",
+       "sugar for water and minerals"
+      ],
+      [
+       "a bean plant and rhizobia",
+       "a home for nitrogen from the air"
+      ],
+      [
+       "a bee and a flower",
+       "nectar for carrying pollen"
+      ],
+      [
+       "a mitochondrion and your cell",
+       "a safe home for energy from food"
+      ]
+     ],
+     "a": "as given",
+     "why": "In each pair, both partners gain something they could not easily get alone.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "In a prisoner's dilemma, each player does better by keeping whatever the other does.",
+     "a": true,
+     "why": "True. That is why the dilemma is hard: both keep, though both would do better if both shared.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Two shopkeepers on the same lane will meet every day for years. Why might one hesitate to cheat the other?",
+     "opts": [
+      "Cheating is impossible",
+      "The other will not notice",
+      "The other will treat her differently tomorrow"
+     ],
+     "a": 2,
+     "why": "When players meet again and again, today's choice changes tomorrow's treatment. That makes cooperation pay.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A friend says, If the new girl joins our group, I get less friendship. What would you ask to check?",
+     "lines": 3,
+     "a": "Is friendship a fixed amount? Could the group get bigger and kinder? Is there something that would be lost, and what would be gained? A good answer asks if the total could grow.",
+     "why": "Asking if the total is fixed is the way to spot zero-sum thinking.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a table with four columns: Round, A pile, B pile and Both piles added. Fill three rows with 20 chana.",
+     "a": "A table with three rows in which the last column reads 20 every time, such as 11 and 9, 10 and 10, 12 and 8.",
+     "why": "In a zero-sum game the last column never changes, because chana only move between the players.",
+     "outcome": 0
+    },
+    {
+     "t": "order",
+     "p": "Put these in order, as the energy of a falling ball changes.",
+     "a": [
+      "The ball sits on a high shelf",
+      "The ball is falling",
+      "The ball hits the floor",
+      "The ball is still and the floor and air have gained a little heat"
+     ],
+     "why": "The energy of height becomes energy of motion, and then heat and sound. The total stays the same.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Over many years, what happens to the numbers of deer and tigers in a forest?",
+     "opts": [
+      "They rise and fall, each affecting the other",
+      "They stay exactly the same",
+      "Deer always increase"
+     ],
+     "a": 0,
+     "why": "More deer can feed more tigers, and more tigers eat more deer. The numbers change.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Is nature mainly a fight or mainly a partnership?",
+     "views": [
+      {
+       "who": "Thomas Huxley, in 1888 (as paraphrased)",
+       "says": "Nature is like a gladiators' show, where the strongest and quickest live on."
+      },
+      {
+       "who": "Peter Kropotkin, in 1902 (as paraphrased)",
+       "says": "Many animals survive by helping one another, and mutual help is as real a part of nature as struggle."
+      }
+     ],
+     "ask": "What would you watch for in a forest to decide? Do you think either one is the whole story?",
+     "a": "Answers vary. A strong answer sees that both exist: a single hunt is zero-sum, and many partnerships are win-win.",
+     "why": "Ecologists still argue about which matters more. The evidence includes both fights and partnerships.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "If one person gets more, another must get less.",
+     "a": false,
+     "why": "False. That holds only if the total is fixed. A swap or a joint job can let both end with more.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Give an example from your day of a lose-lose, and say what each side lost.",
+     "lines": 3,
+     "a": "For example, two children pushing at a door so that neither goes through, or two people both talking so that neither is heard. Each loses time or understanding.",
+     "why": "In a lose-lose the total shrinks, so both end with less.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "In one round of Share or Keep both players share. Each takes 3 from the bank. How many are taken in all?",
+     "a": "6",
+     "why": "3 + 3 = 6. Both sharing makes the biggest round total.",
+     "outcome": 2
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Dilemmas, partnerships and balance (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet takes the adding test to the prisoner's dilemma, partnerships in nature and the balance of nature.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A kabaddi match has a winner and a loser. When can we call it a win-win?",
+     "opts": [
+      "Never, a match can only be zero-sum",
+      "When we also count what both teams learned and enjoyed",
+      "When the score is a tie"
+     ],
+     "a": 1,
+     "why": "In points it is zero-sum. In fitness, learning and fun, both teams can gain. It depends on what you count.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one.",
+     "cats": [
+      "Zero-sum",
+      "Win-win",
+      "Lose-lose"
+     ],
+     "items": [
+      [
+       "Two children share one dosa.",
+       "Zero-sum"
+      ],
+      [
+       "A child teaches a friend a song.",
+       "Win-win"
+      ],
+      [
+       "A jammed crossing where every driver edges forward.",
+       "Lose-lose"
+      ],
+      [
+       "A swap of a spare pencil for a spare eraser.",
+       "Win-win"
+      ],
+      [
+       "Two children pull at a toy until it snaps.",
+       "Lose-lose"
+      ]
+     ],
+     "a": "as given",
+     "why": "Adding the totals shows each one: fixed for the dosa, growing for the song and the swap, shrinking for the jam and the snapped toy.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "Two players start with 15 chana each. The winner takes 2 chana a round. A wins 2 rounds and B wins 1. How many chana does B have?",
+     "a": "13",
+     "why": "A gains 4 and loses 2, so A has 17. B has 15 - 4 + 2 = 13. The total is 30.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Share or Keep: keeping wins for one player, but both keeping is worse than both sharing. Explain with the numbers.",
+     "lines": 3,
+     "a": "If both share, each gets 3, which is 6 in all. If both keep, each gets 1, which is 2 in all. A keeper facing a sharer gets 5, which is more than 3, so keeping tempts both. But two keepers get 1 each, less than the 3 each from two sharers.",
+     "why": "The best choice for each alone is not the best choice for both.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A program shares first, then copies the other player's last move. Why does it do well in long games?",
+     "opts": [
+      "It always wins single rounds",
+      "It never changes what it does",
+      "It rewards sharing and answers keeping, so cooperation pays"
+     ],
+     "a": 2,
+     "why": "Over many rounds, being kind first and then copying keeps cooperation going and does not let a keeper gain for long.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "In a mutualism, both partners always gain equally.",
+     "a": false,
+     "why": "False. Many partners take as much as they can and give little, and scientists argue about who gains how much.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each idea to its meaning.",
+     "pairs": [
+      [
+       "conservation of energy",
+       "the total energy stays the same in every change"
+      ],
+      [
+       "balance of nature",
+       "an old belief that living numbers settle at a steady state"
+      ],
+      [
+       "zero-energy universe",
+       "a proposal that positive energy and gravity's negative energy cancel"
+      ],
+      [
+       "fixed pie",
+       "a total that cannot grow"
+      ]
+     ],
+     "a": "as given",
+     "why": "The first and last are well tested. The second is argued among ecologists, and the third is only an idea some physicists take seriously.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Does a balance of nature exist?",
+     "views": [
+      {
+       "who": "An ecologist who sees a balance (an imagined view)",
+       "says": "Over long times, predator and prey numbers keep each other in check, so there is a steady pattern."
+      },
+      {
+       "who": "An ecologist who sees constant change (an imagined view)",
+       "says": "Numbers rise and fall without a fixed level, and storms, disease and people keep changing them."
+      }
+     ],
+     "ask": "What would you measure to test each view? Which is easier to test?",
+     "a": "Answers vary. A strong answer says that both see feedback, and that the disagreement is whether there is a steady state to return to.",
+     "why": "This is a debated question among ecologists. Both views use real data.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A child lends a pen to a classmate who lent a pen last week. What is this called?",
+     "opts": [
+      "Reciprocity",
+      "A fixed pie",
+      "Zero-sum"
+     ],
+     "a": 0,
+     "why": "Reciprocity is helping someone who has helped you, or who is likely to help you later.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "In every change, energy is never made or ____.",
+     "a": [
+      "destroyed"
+     ],
+     "why": "Energy changes form or passes between things, and the total stays the same.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Write something a person with zero-sum thinking might say about a school place, and a question to test it.",
+     "lines": 3,
+     "a": "For example: If she gets the place, I lose mine. The test question: Is the number of places fixed, or could the school add more?",
+     "why": "Checking if the total is fixed turns a belief into a question.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a before and after chart for two children swapping a pencil and an eraser. Give each child a usefulness score from 1 to 5.",
+     "a": "Two rows, before and after, with scores such as 1 and 4 before, and 4 and 4 after for each child, and a total column that rises.",
+     "why": "The number of things stays the same, and the total usefulness grows.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Two players meet only once and cannot punish each other. What is a likely result in Share or Keep?",
+     "opts": [
+      "Both always share",
+      "One player wins for ever",
+      "Both keep, and both do worse than if both shared"
+     ],
+     "a": 2,
+     "why": "Without a tomorrow to protect, each player gains more by keeping. This is the prisoner's dilemma.",
+     "outcome": 2
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Dividing a dosa, splitting bus seats, sharing a song, dividing 20 minutes.",
+     "a": "Sharing a song, because the total can grow when you teach it. The other three are fixed pies.",
+     "why": "The adding test shows which total can grow.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Name a partnership in nature where scientists argue about who gains, and say why it is hard to tell.",
+     "lines": 3,
+     "a": "For example, a tree and a root fungus, or a lichen. It is hard to measure what goes between the partners and who benefits.",
+     "why": "Many partnerships look peaceful but are close to hard bargains.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Fixed pies and growing pies (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks you to use the adding test on real arguments and open questions.",
+   "items": [
+    {
+     "t": "write",
+     "p": "A town says, If the new mall gets customers, the old shops must lose. Write two questions that test if the total could grow.",
+     "lines": 3,
+     "a": "Examples: Will the mall bring more shoppers to the whole area? Could shops sell different things so both have customers? Is the number of shoppers fixed?",
+     "why": "Asking whether the total could grow is a test of zero-sum thinking.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why is a prisoner's dilemma hard to escape?",
+     "opts": [
+      "The rules forbid sharing",
+      "Each does better by keeping whatever the other does, so nobody wants to go first",
+      "The players are not clever enough"
+     ],
+     "a": 1,
+     "why": "Sharing alone is risky because the other might keep. That is why repeated meetings and reputations help.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "In Share or Keep, both players share in all ten rounds. How many chana does the bank give out in all?",
+     "a": "60",
+     "why": "Each round gives out 6, and 6 × 10 = 60. That empties the bank.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each pair of beings.",
+     "cats": [
+      "Mutualism",
+      "Zero-sum for the two of them"
+     ],
+     "items": [
+      [
+       "A root fungus and a tree",
+       "Mutualism"
+      ],
+      [
+       "A tigress and a chital on one evening",
+       "Zero-sum for the two of them"
+      ],
+      [
+       "A lichen's fungus and alga",
+       "Mutualism"
+      ],
+      [
+       "A kingfisher and the fish she catches",
+       "Zero-sum for the two of them"
+      ],
+      [
+       "Gut bacteria and the person they live in",
+       "Mutualism"
+      ]
+     ],
+     "a": "as given",
+     "why": "A single hunt is zero-sum for hunter and hunted. A lasting partnership between two kinds of beings is a mutualism, though scientists argue about who gains how much.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Who gains most in a lichen?",
+     "views": [
+      {
+       "who": "A view that the fungus gains most (an imagined view)",
+       "says": "The fungus gets food from the alga and keeps the alga inside, so the fungus holds the advantage."
+      },
+      {
+       "who": "A view that both gain (an imagined view)",
+       "says": "The alga gets shelter and water on bare rock, so both gain, though in different ways."
+      }
+     ],
+     "ask": "What would you measure to find out? Is it easy to measure?",
+     "a": "Answers vary. A strong answer says gains are hard to compare because they are different things, such as sugar and shelter.",
+     "why": "Biologists still discuss this, so no view is marked right.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A speaker says, water is a fixed pie, so one village's gain is another's loss. What is a fair reply?",
+     "opts": [
+      "Water is not fixed at all",
+      "Nothing can be done",
+      "Some of it is fixed, and some choices, such as saving water, can grow what everyone can use"
+     ],
+     "a": 2,
+     "why": "River water is close to fixed, and many choices can still leave everyone better off.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Design a rule for a class so that children lend pencils and are likely to be lent pencils later.",
+     "lines": 3,
+     "a": "For example, a pencil tin that everyone fills and uses, or a lend and return book. The rule should make helping today make help likely tomorrow, so repeated meeting supports cooperation.",
+     "why": "Repeated meetings and a good reputation make sharing safer.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Because energy is conserved, no win-win is possible.",
+     "a": false,
+     "why": "False. Partners gain by moving energy and materials where they are more useful, and sunlight flows into the Earth.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A new bridge saves everyone time, and the builders are paid. Which is a fair way to count?",
+     "opts": [
+      "Positive-sum in time saved, while naming who might lose, such as a ferry worker",
+      "Zero-sum, because the builders gained",
+      "Lose-lose, because it cost money"
+     ],
+     "a": 0,
+     "why": "Counting what is gained and lost for everyone shows the total, and a careful count names the losers.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of the adding test in order.",
+     "a": [
+      "Write what each player holds before",
+      "Play a round",
+      "Write what each player holds after",
+      "Add up the totals before and after",
+      "Say if the total is the same"
+     ],
+     "why": "You need the numbers before and after before you can compare them.",
+     "outcome": 0
+    },
+    {
+     "t": "draw",
+     "p": "Draw a table for three rounds of Odd or Even with made-up piles that add up to 20 each time.",
+     "a": "Three rows with piles such as 11 and 9, 12 and 8, 11 and 9, and a total column that reads 20 each time.",
+     "why": "Both piles added is the same in every row.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Why can living partnerships be win-win when the total energy is fixed?",
+     "opts": [
+      "Partners create new energy",
+      "Energy is not conserved in living things",
+      "Sunlight flows into the Earth, and partners put energy and materials where they are more useful"
+     ],
+     "a": 2,
+     "why": "Win-win does not need new energy. It needs the same energy and materials to do more good.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "One computer, thirty children.",
+     "views": [
+      {
+       "who": "A rota view (an imagined view)",
+       "says": "Each child gets 4 minutes, and the rule is fair and simple."
+      },
+      {
+       "who": "A pairs view (an imagined view)",
+       "says": "Children work in pairs and help each other, so each learns from the other too."
+      }
+     ],
+     "ask": "Which would you choose? What would you count to compare them?",
+     "a": "Answers vary. A strong answer sees that the rota shares a fixed total, and pairs may grow the total learning, but the answer depends on what you count.",
+     "why": "Neither plan is marked right. The choice depends on what the class values and what it counts.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Say one thing that is exactly balanced in nature and one thing that is not.",
+     "lines": 3,
+     "a": "Exactly balanced: the total energy in any change. Not balanced: the numbers of deer and tigers, which rise and fall.",
+     "why": "Energy is conserved. Animal numbers change.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Scientists still argue about who gains most in some partnerships.",
+     "a": true,
+     "why": "True. In some partnerships, such as lichens and root fungi, it is hard to measure what each partner gets, and researchers disagree.",
+     "outcome": 4
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Which one is a zero-sum game?",
+   "opts": [
+    "Two friends pool puzzle pieces and finish a puzzle together",
+    "A winner takes 2 stickers from the loser each round, and the total stays 14",
+    "A child swaps a spare pencil for a spare eraser"
+   ],
+   "a": 1,
+   "why": "In the first, the total never changes. In the others, both sides end better off.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "How do you test if a contest is zero-sum?",
+   "opts": [
+    "See if there is a winner",
+    "Ask if the players are friends",
+    "Add up everyone's totals before and after, and see if the total stays fixed"
+   ],
+   "a": 2,
+   "why": "A winner can exist in a game whose total grows. Only the adding test shows what the total does.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Two drivers each edge forward and block a crossing, and everyone waits twenty minutes. What kind of game is it?",
+   "opts": [
+    "Lose-lose",
+    "Zero-sum",
+    "Win-win"
+   ],
+   "a": 0,
+   "why": "Each driver tried to gain, and all of them lost. The total shrank.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A girl with spare seeds swaps with a boy who has spare pots, and both can now plant. What kind of game is it?",
+   "opts": [
+    "Zero-sum",
+    "Lose-lose",
+    "Win-win"
+   ],
+   "a": 2,
+   "why": "Both are better off, and nobody is worse off. The swap moved things to where they matter more.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "In Share or Keep, keeping gains the most whatever the other does. What happens if both players keep?",
+   "opts": [
+    "Both get more",
+    "Both get less than if both had shared",
+    "Nothing changes"
+   ],
+   "a": 1,
+   "why": "Two keepers get 1 each, but two sharers get 3 each. This is a prisoner's dilemma.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why do two careful players both end up worse off in a prisoner's dilemma?",
+   "opts": [
+    "Each reasons that keeping is better whatever the other does, so both keep",
+    "One of them cheats",
+    "They do not know the rules"
+   ],
+   "a": 0,
+   "why": "Both follow good reasoning for themselves, and the result is worse for both.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why is cooperation more likely when players meet again and again?",
+   "opts": [
+    "Players forget the rules",
+    "Everyone becomes kinder by nature",
+    "What you do today changes how the other treats you tomorrow"
+   ],
+   "a": 2,
+   "why": "In a repeated game, a keeper loses the other's trust, and a sharer builds it.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A player shares first, then copies the other player's last move. The other kept last time. What does she do next?",
+   "opts": [
+    "Keep",
+    "Share again",
+    "Stop playing"
+   ],
+   "a": 0,
+   "why": "This plan, called Tit for Tat, answers keeping with keeping and sharing with sharing.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Which is a mutualism?",
+   "opts": [
+    "A tigress hunts a deer",
+    "A fungus brings water to a tree's roots, and the tree gives the fungus sugar",
+    "A worm lives inside an animal and harms the animal"
+   ],
+   "a": 1,
+   "why": "In a mutualism two different kinds of beings both get something. The others are a hunt and a parasite.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "What do scientists argue about in many partnerships between living beings?",
+   "opts": [
+    "Whether partnerships exist at all",
+    "Whether living beings are made of cells",
+    "How much each partner gains, and whether partners can cheat"
+   ],
+   "a": 2,
+   "why": "Partnerships exist. The argument is about how fair they are.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Which is exactly balanced in every change?",
+   "opts": [
+    "The number of deer and tigers",
+    "The total energy",
+    "The number of trees in a forest"
+   ],
+   "a": 1,
+   "why": "The total of energy stays the same. Animal numbers and tree numbers change.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "What do many ecologists now find about the numbers of animals in a community?",
+   "opts": [
+    "They change a lot, and there is no fixed state they always return to",
+    "They stay fixed for ever",
+    "They always return to the same numbers after a change"
+   ],
+   "a": 0,
+   "why": "This is still debated, but long records show constant change.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A girl says, if my cousin gets a good mark, I get a worse mark. What is missing?",
+   "opts": [
+    "The cousin must have cheated",
+    "Nothing says the number of good marks is fixed, so check if the total could grow",
+    "Marks are always fixed"
+   ],
+   "a": 1,
+   "why": "Zero-sum thinking assumes a fixed pie without checking.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which question helps most to spot zero-sum thinking?",
+   "opts": [
+    "Who is winning?",
+    "Who started?",
+    "Is the total really fixed, or could it grow?"
+   ],
+   "a": 2,
+   "why": "The adding test is a way to check whether a total is fixed.",
+   "outcome": 6
+  }
+ ]
 }

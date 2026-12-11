@@ -685,7 +685,2273 @@
    "Story facts: the heart squeezes for about one third of a beat at rest, the heart muscle is supplied mostly while relaxed, the relaxed part shortens most at high heart rates"
   ],
   "flashcard_words": [
-   "heart", "artery", "pulse", "resting pulse", "beats per minute", "oxygen", "muscle", "heart rate recovery", "training", "bone", "load", "attention", "moderate activity", "vigorous activity", "physical activity", "play", "energy", "kilocalorie", "protein", "mineral", "hormone", "ghrelin", "hunger", "fullness", "mindful eating", "digest", "sweat", "evaporate", "humid", "wakeful rest", "default mode network", "sleep", "growth hormone", "air quality", "Air Quality Index", "pollution", "environment", "stethoscope", "sensor", "health", "well-being", "kalaripayattu", "gravity"
+   "heart",
+   "artery",
+   "pulse",
+   "resting pulse",
+   "beats per minute",
+   "oxygen",
+   "muscle",
+   "heart rate recovery",
+   "training",
+   "bone",
+   "load",
+   "attention",
+   "moderate activity",
+   "vigorous activity",
+   "physical activity",
+   "play",
+   "energy",
+   "kilocalorie",
+   "protein",
+   "mineral",
+   "hormone",
+   "ghrelin",
+   "hunger",
+   "fullness",
+   "mindful eating",
+   "digest",
+   "sweat",
+   "evaporate",
+   "humid",
+   "wakeful rest",
+   "default mode network",
+   "sleep",
+   "growth hormone",
+   "air quality",
+   "Air Quality Index",
+   "pollution",
+   "environment",
+   "stethoscope",
+   "sensor",
+   "health",
+   "well-being",
+   "kalaripayattu",
+   "gravity"
   ]
+ },
+ "terms": [
+  {
+   "term": "Heart",
+   "meaning": "A hollow muscle, about the size of your fist, that squeezes blood out into tubes called arteries.",
+   "example": "Put a hand on your chest after skipping. The thumping you feel is your heart squeezing harder and faster.",
+   "art": "A child's hand on her chest with a simple heart drawn inside the ribs."
+  },
+  {
+   "term": "Artery",
+   "meaning": "A stretchy tube that carries blood away from the heart.",
+   "example": "The tube under the skin of your wrist that you press to find your pulse is an artery.",
+   "art": "Two fingers on a wrist with a red tube drawn under the skin."
+  },
+  {
+   "term": "Pulse",
+   "meaning": "The wave of pressure that runs along an artery each time the heart squeezes, which you can feel with your fingers.",
+   "example": "Press two fingers on the inside of your wrist and you feel a tap, tap, tap. Each tap is one squeeze of the heart.",
+   "art": "Two fingers on a wrist beside a row of tap marks."
+  },
+  {
+   "term": "Resting pulse",
+   "meaning": "The pulse counted after the body has been still and calm for a few minutes.",
+   "example": "A child sits quietly for five minutes, counts 36 taps in 30 seconds, and so has a resting pulse of 72.",
+   "art": "A child sitting still on a mat with a timer beside her."
+  },
+  {
+   "term": "Beats per minute",
+   "meaning": "The number of heartbeats in one minute. It is how a pulse is written.",
+   "example": "If you count 40 taps in 30 seconds, the pulse is 80 beats per minute.",
+   "art": "A clock face with 60 seconds marked and a count of 80 beside it."
+  },
+  {
+   "term": "Oxygen",
+   "meaning": "A gas in the air that the body takes in with every breath and uses, together with fuel, to do its work.",
+   "example": "A child breathes harder after skipping because her muscles are using oxygen faster.",
+   "art": "A child breathing hard, with small arrows going from her mouth to her muscles."
+  },
+  {
+   "term": "Muscle",
+   "meaning": "A part of the body made of fibres that can shorten and pull, so that the body moves.",
+   "example": "The muscle at the front of your thigh pulls when you lift your knee to jump.",
+   "art": "A leg drawn in the middle of a jump with the thigh muscle coloured red."
+  },
+  {
+   "term": "Heart rate recovery",
+   "meaning": "How fast the pulse falls after exercise stops.",
+   "example": "After star jumps the pulse reads 150, then about 120 one minute later and 105 after two minutes.",
+   "art": "A line graph of a pulse falling from 150 towards 90 over five minutes."
+  },
+  {
+   "term": "Training",
+   "meaning": "The slow change in a body part that is used often and a little harder than usual. The part rebuilds itself to match.",
+   "example": "A girl who skips most days finds that the same skipping feels easier after some weeks.",
+   "art": "Two photographs of the same child skipping, a month apart, with the second looking easier."
+  },
+  {
+   "term": "Bone",
+   "meaning": "A hard living part of the body that holds it up. Bone is rebuilt all through life.",
+   "example": "The thigh bone carries your weight every time you stand.",
+   "art": "A leg bone drawn inside a standing child."
+  },
+  {
+   "term": "Load",
+   "meaning": "The weight or effort that a body part has to carry or push against.",
+   "example": "Walking up stairs gives the leg muscles and bones a bigger load than walking on flat ground.",
+   "art": "A child climbing stairs with a bag, with arrows pressing down on her leg."
+  },
+  {
+   "term": "Attention",
+   "meaning": "Where your mind is pointed at a moment, such as on a puzzle, a taste or a sound.",
+   "example": "When you listen to your own pulse and count, your attention is on your wrist.",
+   "art": "A child with a thought bubble holding a small drawing of a wrist."
+  },
+  {
+   "term": "Moderate activity",
+   "meaning": "Movement that makes you breathe a little harder but still lets you talk in full sentences.",
+   "example": "A brisk walk to the shop, talking with a friend all the way.",
+   "art": "Two children walking fast and chatting along a lane."
+  },
+  {
+   "term": "Vigorous activity",
+   "meaning": "Movement that makes you breathe very hard, so that you can say only a few words at a time.",
+   "example": "Skipping fast or chasing a ball across a ground.",
+   "art": "A child skipping hard with a puffing breath drawn as little clouds."
+  },
+  {
+   "term": "Physical activity",
+   "meaning": "Any movement made by muscles that uses more energy than resting. Sport is only one kind.",
+   "example": "Sweeping a floor, carrying water, dancing and climbing stairs are all physical activity.",
+   "art": "Four small pictures: sweeping, dancing, carrying water and climbing stairs."
+  },
+  {
+   "term": "Play",
+   "meaning": "Moving for the fun of it, with no reward from outside. Many non-human animals play too.",
+   "example": "A young goat leaping sideways across a courtyard for no reason except the leap.",
+   "art": "A kid goat in mid-leap in a village courtyard."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A word for what lets things happen. Scientists can calculate it in numbers, and nobody has a final answer for what energy is.",
+   "example": "The energy in a meal of rice, dal and curd is what your muscles use to jump.",
+   "art": "A plate of rice, dal and curd with an arrow to a jumping child."
+  },
+  {
+   "term": "Kilocalorie",
+   "meaning": "A unit for counting the energy in food, often written as Calorie on packets.",
+   "example": "A meal might hold a few hundred kilocalories. A child needs well over a thousand in a day.",
+   "art": "A food packet label with the energy line circled."
+  },
+  {
+   "term": "Protein",
+   "meaning": "A body-building material in food, found in dal, eggs, curd, milk, fish and nuts. The body uses it to repair and build muscle.",
+   "example": "The dal in a meal gives protein that muscles use to rebuild after hard play.",
+   "art": "A bowl of dal, a glass of curd and a few nuts with a muscle drawn above them."
+  },
+  {
+   "term": "Mineral",
+   "meaning": "A plain substance in food that the body needs in small amounts, such as calcium for bones and iron for blood.",
+   "example": "Ragi and milk give calcium, which bones use to grow hard.",
+   "art": "A bowl of ragi porridge beside a glass of milk, with a bone drawn above them."
+  },
+  {
+   "term": "Hormone",
+   "meaning": "A chemical messenger made in one part of the body and carried in the blood to tell another part what to do.",
+   "example": "Growth hormone tells bones and muscles to build.",
+   "art": "A blood tube with small dots carrying a message from one organ to another."
+  },
+  {
+   "term": "Ghrelin",
+   "meaning": "A hormone released by the stomach wall when the stomach has been empty for a while. It tells the brain that the body needs fuel.",
+   "example": "Near your usual mealtime the stomach wall releases more ghrelin, and you feel hungry.",
+   "art": "A stomach with small dots travelling up to a brain."
+  },
+  {
+   "term": "Hunger",
+   "meaning": "The feeling that the body needs food. It is made in the brain from signals.",
+   "example": "A rumbling stomach and a wish to eat before lunch are hunger.",
+   "art": "A child holding her stomach near a clock that shows lunchtime."
+  },
+  {
+   "term": "Fullness",
+   "meaning": "The feeling that the body has had enough food for now. It arrives some minutes after the food does.",
+   "example": "After a meal eaten slowly, you notice that you feel comfortable and want to stop.",
+   "art": "A child pushing her plate gently away with a smile."
+  },
+  {
+   "term": "Mindful eating",
+   "meaning": "Eating with your attention on the food and on your body's signals. It is a way of noticing, and not a rule about what or how much to eat.",
+   "example": "Tasting the first three bites of a meal in silence and saying what you notice.",
+   "art": "A child holding a spoon up and looking at it before eating."
+  },
+  {
+   "term": "Digest",
+   "meaning": "To break food down into small parts that the blood can carry to the cells.",
+   "example": "Rice is broken down in the mouth, stomach and gut, so its fuel can reach your muscles.",
+   "art": "A simple drawing of a mouth, stomach and gut with a rice grain in each."
+  },
+  {
+   "term": "Sweat",
+   "meaning": "Salty water that comes out of tiny holes in the skin when the body is hot.",
+   "example": "Your forehead is damp after a game of tag.",
+   "art": "A child's forehead with drops of sweat after running."
+  },
+  {
+   "term": "Evaporate",
+   "meaning": "To turn from a liquid into a vapour, which is a gas. Evaporating takes heat away from what the liquid is on.",
+   "example": "A wet patch on a tissue slowly disappears as the water evaporates into the air.",
+   "art": "A wet tissue square with small arrows rising from it."
+  },
+  {
+   "term": "Humid",
+   "meaning": "Full of water vapour. In humid air, sweat and wet cloth evaporate slowly.",
+   "example": "Clothes take a long time to dry in the humid monsoon air of Chennai or Mumbai.",
+   "art": "A window fogged by humid air with clothes hanging damp indoors."
+  },
+  {
+   "term": "Wakeful rest",
+   "meaning": "Being awake with no task, such as sitting by a window and looking out. The brain stays almost as busy as when it works.",
+   "example": "Looking at a tree for five minutes after a long page of sums.",
+   "art": "A child by a window looking at a tree."
+  },
+  {
+   "term": "Default mode network",
+   "meaning": "A set of brain areas that become more active when a person is awake with no task. Scientists do not yet know all that it does.",
+   "example": "Ideas that arrive while you are bathing or staring out of a bus window may come from this resting activity.",
+   "art": "A drawing of a head from the side with a few connected areas lit."
+  },
+  {
+   "term": "Sleep",
+   "meaning": "A daily state in which the body is still and answers the world less. A great deal of growth and repair work is done in sleep.",
+   "example": "A child who falls asleep at 9 at night and wakes at 6:30 has slept 9 and a half hours.",
+   "art": "A sleeping child under a sheet, with a moon in the window."
+  },
+  {
+   "term": "Growth hormone",
+   "meaning": "A hormone that tells bones and muscles to build. Most of it is released in deep sleep.",
+   "example": "Bones lengthen and muscles rebuild after hard play, mostly while a child sleeps.",
+   "art": "A sleeping child with arrows to her leg bones and muscles."
+  },
+  {
+   "term": "Air quality",
+   "meaning": "A measure of how much dust, smoke and harmful gas the air holds.",
+   "example": "On a day of heavy smoke over a city, the air quality is poor.",
+   "art": "A hazy city skyline beside a clear green hillside."
+  },
+  {
+   "term": "Air Quality Index",
+   "meaning": "India's number from 0 to 500 for air quality, shown in six colour bands.",
+   "example": "A news report says today's index is 80, in the satisfactory band.",
+   "art": "A strip of six colours from green to dark red with numbers above."
+  },
+  {
+   "term": "Pollution",
+   "meaning": "Dust, smoke, gases or waste in the air, water or ground that harm living beings.",
+   "example": "Smoke from burning rubbish at a roadside is air pollution.",
+   "art": "A pile of rubbish smoking beside a lane."
+  },
+  {
+   "term": "Environment",
+   "meaning": "Everything around a living being: the air, water, food, ground, sounds, light and the other beings.",
+   "example": "Your classroom, the road to school and the sky above them are all part of your environment.",
+   "art": "A child at the centre of a ring of pictures: air, water, trees, road, birds."
+  },
+  {
+   "term": "Stethoscope",
+   "meaning": "A tool with a tube and a small disc that lets a doctor hear the heart. A French doctor, René Laennec, first made one from rolled paper.",
+   "example": "A doctor places the disc on a patient's chest and listens for the beats.",
+   "art": "A rolled paper tube held to a chest."
+  },
+  {
+   "term": "Sensor",
+   "meaning": "A part of a machine that measures something, such as light, heat or pressure.",
+   "example": "A fitness band has a sensor that shines green light into the wrist.",
+   "art": "A wrist band with small green dots shining on the skin."
+  },
+  {
+   "term": "Health",
+   "meaning": "A word for a body and mind doing well. People have defined it in different ways, and no definition is final.",
+   "example": "A person who uses a wheelchair can be strong, active and healthy.",
+   "art": "A group of different people, one in a wheelchair, one old, one young, all smiling."
+  },
+  {
+   "term": "Well-being",
+   "meaning": "How well a person's life is going in body, mind and friendships, as that person sees it.",
+   "example": "Playing with friends in a safe place adds to well-being, whatever the numbers say.",
+   "art": "Children playing together in a courtyard."
+  },
+  {
+   "term": "Kalaripayattu",
+   "meaning": "An old martial art of Kerala that trains balance, speed and strength. It is practised on a sunken earth floor called a kalari.",
+   "example": "Children in Kerala learn leg swings and stances in the kalari before they learn weapons.",
+   "art": "A girl in a stance on a red earth floor under a tiled roof."
+  },
+  {
+   "term": "Conductor",
+   "meaning": "On a double-decker bus, the worker who sells tickets and climbs the stairs many times a day.",
+   "example": "In the bus study, the conductors climbed hundreds of stairs a day while the drivers sat.",
+   "art": "A bus conductor climbing the stairs of a double-decker bus with a ticket machine."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A tiny group of atoms joined together, far too small to see. Water and ghrelin are made of molecules.",
+   "example": "A drop of sweat holds a huge number of water molecules.",
+   "art": "A drop of water zoomed in to show small joined balls."
+  },
+  {
+   "term": "Mass",
+   "meaning": "How much matter a thing is made of, which is not the same as its size or its weight on a scale.",
+   "example": "A big balloon has more size than a small stone and much less mass.",
+   "art": "A balloon and a stone on a see-saw with the stone lower."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull between things, which keeps us on the ground. We can measure it very well, and scientists still argue about what lies beneath it.",
+   "example": "Gravity loads your leg bones every time you stand, which helps keep them strong.",
+   "art": "An astronaut floating beside a child standing on the ground."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Pulse Comeback Test: how fast does the heart slow down after two minutes of jumping?",
+   "mins": 35,
+   "days": 1,
+   "question": "Your pulse changes when you lie, sit, stand and jump. How much does it change, and how many minutes does it take to come back down?",
+   "predict": "Before you start, guess two things. Will your pulse be lowest lying, sitting or standing? How many minutes will it take to come back down after jumping? Say why you think so.",
+   "fair_test": "The same person is counted each time, with the same fingers on the same wrist. Each count lasts 30 seconds and is doubled. The body rests the same time before each count: 3 minutes lying, 1 minute sitting, 1 minute standing. The jumping lasts exactly 2 minutes. After the jumps the child sits down at once and the counts start at the same moments: straight away, then at the start of minutes 1, 2, 3 and 5. The test is repeated on a second day, because one day can be different from another.",
+   "results_table": [
+    "State",
+    "Taps in 30 seconds",
+    "Pulse in beats per minute (taps times 2)"
+   ],
+   "record": "Fill in the table for lying, sitting, standing and the five counts after jumping (straight away, minutes 1, 2, 3 and 5). Double each count. Draw a line graph of the five counts after jumping, with minutes along the bottom and beats per minute up the side. Then write three sentences: what I think, what I saw, why.",
+   "context": "In this investigation you count your own pulse lying, sitting and standing, then after two minutes of jumping, and watch it come back down. You find out how much the heart changes, and how long it takes to settle.",
+   "safety": "Stop at once if the child feels dizzy, sick, has pain in the chest or cannot catch a breath. Sit down. If a child seems seriously unwell, a grown-up calls 112 first. A child with a known heart or breathing condition follows what their own doctor has said and skips the jumping. Never jump to exhaustion: two minutes is the limit.",
+   "materials": [
+    {
+     "item": "a phone or clock with a timer that shows seconds",
+     "qty": 1
+    },
+    {
+     "item": "a mat, thick blanket or carpet to lie on",
+     "qty": 1,
+     "buy": "b-mat"
+    },
+    {
+     "item": "paper, graph paper if you have it, and a pencil",
+     "qty": 1,
+     "buy": "b-graph"
+    },
+    {
+     "item": "a clear floor space of about 2 metres across, away from furniture",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A child sitting with two fingers resting on the inside of her wrist below the thumb.",
+     "caption": "1. Find the pulse. Rest two fingers (never the thumb) on the inside of the other wrist, just below the thumb."
+    },
+    {
+     "art": "A child counting with a phone timer showing 30 seconds beside her.",
+     "caption": "2. Count the taps for 30 seconds by the timer. Double the number."
+    },
+    {
+     "art": "Four small pictures of a child lying, sitting, standing and jumping.",
+     "caption": "3. Do the same lying, sitting and standing. Then jump for 2 minutes, sit down and count again."
+    },
+    {
+     "art": "A line graph on squared paper falling from left to right.",
+     "caption": "4. Draw the five counts after jumping as a line graph."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "do": "Find the pulse before any test. Sit and rest two fingers on the inside of the other wrist, just below the thumb. Press gently until you feel tapping, and move the fingers a little if you feel none. If the wrist is hard, use the side of the neck, beside the windpipe. Touch one side only, and very gently. Or lay a flat hand on the chest. Practise counting taps for 30 seconds.",
+     "say": "Where can you feel the taps? Count them for 30 seconds by the timer. How many?",
+     "kid": "Find the taps on your wrist with two fingers. Count them for 30 seconds.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do we use fingers and not the thumb?",
+       "good": [
+        "The thumb has its own pulse, so you could count the wrong one.",
+        "The fingers are easy to place flat over the artery."
+       ]
+      }
+     ],
+     "parent": "Never use the thumb, because it has a pulse of its own. Never press hard on the neck and never on both sides. Counting for 30 seconds and doubling is easier than counting for a full minute. A child often needs two or three tries to find the pulse. This is normal."
+    },
+    {
+     "id": "s2",
+     "mins": 8,
+     "do": "Write the guesses first. Then lie flat on the mat and stay still for 3 minutes. Count the taps for 30 seconds and write the number. Sit up, stay sitting for 1 minute, count again and write. Stand for 1 minute, count and write.",
+     "say": "Which will be lowest: lying, sitting or standing? Write your guess. Now lie still for 3 minutes.",
+     "kid": "Lie still for 3 minutes. Count for 30 seconds. Then sit for 1 minute and count. Then stand for 1 minute and count.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did you see when you changed from lying to standing?",
+       "good": [
+        "The pulse was a little higher standing.",
+        "There was almost no change, and that is also an answer."
+       ]
+      }
+     ],
+     "parent": "The differences between lying, sitting and standing are usually small, often 5 to 15 beats a minute, and may not show in every child. A flat result is a real result. If the counts are the same, write that down. The lesson never judges whether a pulse is good or bad."
+    },
+    {
+     "id": "s3",
+     "mins": 3,
+     "do": "Now jump. Do star jumps or skipping on the spot for exactly 2 minutes. A child who cannot or should not jump marches briskly on the spot instead. Stop early if you feel dizzy, sick or have pain. When the 2 minutes are up, sit down at once.",
+     "say": "Ready? Jump for 2 minutes by the timer. Sit down the moment the time is up.",
+     "kid": "Do star jumps for 2 minutes. Sit down at once. Stop if you feel dizzy or sick.",
+     "adult": false,
+     "parent": "A grown-up holds the timer, watches the child and calls the stop. This is the one step where the child must not carry on for longer than the time. If the child seems unwell, stop and sit them down. Call 112 if a child seems seriously unwell."
+    },
+    {
+     "id": "s4",
+     "mins": 6,
+     "do": "Count straight away for 30 seconds, as soon as you are sitting. Then rest. Count again for 30 seconds at 1 minute after the jump, at 2 minutes, at 3 minutes and at 5 minutes. Write each count beside its time. A grown-up calls the times.",
+     "say": "Count straight away, then at the start of minute 1, minute 2, minute 3 and minute 5. What do you notice?",
+     "kid": "Count for 30 seconds straight away. Count again at 1, 2, 3 and 5 minutes. Write each number.",
+     "adult": false,
+     "parent": "Between the counts the child sits quietly. The times are counted from when the jumping stops. A pulse right after the jumps can be too fast to count. Then count for 15 seconds, multiply by 4 and say so on the sheet."
+    },
+    {
+     "id": "s5",
+     "mins": 4,
+     "do": "Double every count: 30 seconds becomes 1 minute. Fill the table with the pulse in beats per minute for each state.",
+     "say": "How many beats a minute for each? Which is the biggest number? Which is the smallest?",
+     "kid": "Double each number. Write the beats per minute in the table.",
+     "adult": false,
+     "parent": "Doubling a 30-second count gives an estimate. It is accurate enough to see the pattern."
+    },
+    {
+     "id": "s6",
+     "mins": 6,
+     "do": "Draw the line graph of the five counts after jumping. Put time along the bottom (0, 1, 2, 3, 5 minutes) and beats per minute up the side. Mark each point and join them. Then write the three sentences: what I think, what I saw, why.",
+     "say": "What shape is your line? Is it steep at the start or at the end? Why do you think it flattens?",
+     "kid": "Draw your five counts as a line graph. Write what you think, what you saw and why.",
+     "adult": false,
+     "parent": "Most comebacks fall steeply in the first minute and then slowly. If your line is bumpy, that is normal for counts by finger. The graph shows the shape, not exact values."
+    },
+    {
+     "id": "s7",
+     "mins": 2,
+     "do": "Say what this test cannot tell you. One child on one day cannot show whether a heart is strong or weak. A hot room, a cold, excitement or a short night all change the numbers. Repeat the test on a second day and compare the graphs.",
+     "say": "What else could change your numbers? What would you test tomorrow to find out?",
+     "kid": "Do the test again on another day. Do the two graphs look alike?",
+     "adult": false,
+     "parent": "Doctors in a 1999 study followed recovery speed in adults over years. A slow comeback was linked with later heart trouble in a group. One child's comeback on one day is not a medical test, and this lesson does not judge any number.",
+     "think": "If the graphs look alike on two days, what do you still not know? What else would you test?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Does a breeze dry a wet patch faster? Testing how sweat cools",
+   "mins": 25,
+   "days": 1,
+   "question": "When sweat dries, it takes heat away. Does moving air make a wet patch dry faster? Does the wet patch feel cooler?",
+   "predict": "Guess which wet tissue patch will look drier after 10 minutes: the one in still air or the one that you fan. Say why you think so.",
+   "fair_test": "Two tissue squares are the same size, are wet with the same number of drops from the same spoon, and lie on the same plate in the same room. Only one thing differs: one is fanned with a card and one is left still. The test is repeated three times, because one try can be a fluke.",
+   "results_table": [
+    "Check time",
+    "Fanned patch: how wet (wet, damp or dry)",
+    "Still patch: how wet (wet, damp or dry)"
+   ],
+   "record": "At 5, 10 and 15 minutes write wet, damp or dry for each patch. Then say which dried first. Write what you think, what you saw and why.",
+   "context": "In this investigation you wet two paper patches and fan only one. You find out how moving air changes the speed of drying, which is the same job that a breeze does for your sweat.",
+   "materials": [
+    {
+     "item": "2 squares of kitchen tissue or newspaper, each about 8 centimetres wide",
+     "qty": 2,
+     "buy": "b-tissue"
+    },
+    {
+     "item": "a steel plate or a tray",
+     "qty": 1
+    },
+    {
+     "item": "a teaspoon and a bowl of tap water at room temperature",
+     "qty": 1
+    },
+    {
+     "item": "a stiff card or a plastic folder for fanning",
+     "qty": 1
+    },
+    {
+     "item": "a phone timer",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A steel plate with two tissue squares side by side.",
+     "caption": "1. Lay two equal tissue squares on a plate, a hand's width apart."
+    },
+    {
+     "art": "A spoon dripping water onto a tissue square.",
+     "caption": "2. Drip 10 drops of water from a spoon on each square. Count the drops."
+    },
+    {
+     "art": "A child fanning one square with a card while the other lies still.",
+     "caption": "3. Fan one square with a card, holding it the same way, and keep the other still."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 4,
+     "do": "Lay the two tissue squares on the plate. Drip exactly 10 drops of room-temperature water on each, using the same spoon, in the middle. Start the timer.",
+     "say": "Why do we use the same number of drops on both?",
+     "kid": "Wet both squares with 10 drops each. Start the timer.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why use the same number of drops?",
+       "good": [
+        "So the amount of water is the same, and only the fanning differs.",
+        "It keeps the test fair."
+       ]
+      }
+     ],
+     "parent": "Use tap water at room temperature. A drop from a spoon is about the same size each time. Do not use hot water."
+    },
+    {
+     "id": "s2",
+     "mins": 6,
+     "do": "Fan the left square gently with the card for 1 minute, 20 centimetres above it, using slow strokes. Then stop and leave both squares. Do not touch either square.",
+     "say": "Which square do you think will dry first? Why?",
+     "kid": "Fan one square for 1 minute with a card. Leave the other still.",
+     "adult": false,
+     "parent": "Fan the same way each time. On a very humid day both squares may stay wet for a long time, so look at the colour and darkness and compare them, and do not wait for dry."
+    },
+    {
+     "id": "s3",
+     "mins": 6,
+     "do": "At 5, 10 and 15 minutes look at both squares. Write wet, damp or dry. Press nothing. Do the whole test again two more times with new squares.",
+     "say": "What do you see now? Which patch is lighter in colour?",
+     "kid": "Look at 5, 10 and 15 minutes. Write wet, damp or dry for each.",
+     "adult": false,
+     "parent": "If both squares are still wet at 15 minutes, compare how dark they look and write 'darker' and 'lighter'. A fanned square dries first in nearly every home."
+    },
+    {
+     "id": "s4",
+     "mins": 5,
+     "do": "Wet the back of one hand with a teaspoon of water. Wave the other hand's card over it. Notice the cool feeling. Then dry both hands.",
+     "say": "Why does the wet hand feel cooler when you wave the card?",
+     "kid": "Wet the back of your hand. Fan it. Does it feel cool?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the wet hand feel cooler?",
+       "good": [
+        "The water evaporates and takes heat from the skin.",
+        "Moving air carries the water vapour away, so it dries faster."
+       ]
+      }
+     ],
+     "parent": "The cool feeling comes from the water evaporating and taking heat from the skin. The test cannot show how much heat is taken. Scientists measure this with thermometers."
+    },
+    {
+     "id": "s5",
+     "mins": 4,
+     "do": "Write the three sentences: what I think, what I saw, why. Then say what this test cannot tell you, and what you would test next on a very humid day.",
+     "say": "Would sweat cool you better in dry air or in humid air? How could you test it?",
+     "kid": "Write what you think, what you saw and why.",
+     "adult": false,
+     "parent": "This is a small model of sweat. It does not include skin, blood or the brain's heat control. Real sweating is more complex.",
+     "think": "Why might a very humid day feel hotter, even if the heat is the same?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Three silent bites: noticing food and fullness",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you eat the first three bites of a meal in silence, with all your attention on the food. You find out what you notice when you eat with attention.",
+   "materials": [
+    {
+     "item": "a plate of your usual meal or snack, such as idli, rice or fruit",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Eat three bites of a meal with attention, say what you notice, and then eat the rest as usual."
+    }
+   ],
+   "record": "Draw a small face for each of the three bites and write one word for the taste, the smell or the feel. Write one sentence on what your stomach felt like at the start and at the end of the meal.",
+   "setup": [
+    {
+     "art": "A child at a table with one plate of idli and chutney.",
+     "caption": "1. Sit at a table with a plate. Put your phone and screen away."
+    },
+    {
+     "art": "A child smelling a spoonful of rice.",
+     "caption": "2. Look at the food and smell it. Then take the first bite and chew slowly."
+    },
+    {
+     "art": "A child telling a grown-up what she noticed, with a spoon in her hand.",
+     "caption": "3. After three bites, say what you noticed. Then eat as usual."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Put the screens away. Look at the first bite, smell it and say what you see. Chew the first three bites slowly and say nothing until all three are swallowed.",
+     "say": "What does the food look like? How does it smell? Does it smell different when you wait?",
+     "kid": "Look and smell. Then eat the first three bites in silence.",
+     "adult": false,
+     "parent": "Never use this to tell a child to eat less or more. The aim is only to notice."
+    },
+    {
+     "id": "a1s2",
+     "mins": 5,
+     "do": "Say what you noticed: taste, feel, sound, heat. Say how your stomach feels now compared with the start.",
+     "say": "What did you taste that you did not notice before? Is your stomach the same as before?",
+     "kid": "Say one new thing you noticed about the food.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did you notice with your attention that you usually miss?",
+       "good": [
+        "The taste changes as you chew.",
+        "The food is warmer or cooler than I thought."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Eat the rest of the meal as usual. Near the end, pause once. Ask your body whether it has had enough for now.",
+     "say": "Does your body say anything now? Is it the same as the start?",
+     "kid": "Pause once near the end and notice how your stomach feels.",
+     "adult": false,
+     "parent": "The signal takes time to arrive. Let the child decide how much to eat. A child who eats little or a lot is not wrong.",
+     "think": "Why might fullness feel different when you eat quickly?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Five minutes of wakeful rest by a window",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you rest while awake for five minutes, with no task, and then write down what your mind did. You find out that a resting mind is not blank.",
+   "materials": [
+    {
+     "item": "a window, a balcony or a quiet corner",
+     "qty": 1
+    },
+    {
+     "item": "a phone timer",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Do one page of sums or a puzzle, rest by the window for five minutes, then write what your mind did."
+    }
+   ],
+   "record": "Write three things your mind did in the five minutes. Did an idea turn up that you did not plan?",
+   "setup": [
+    {
+     "art": "A child bent over a page of sums at a desk.",
+     "caption": "1. Do a short puzzle or page of sums for 5 minutes."
+    },
+    {
+     "art": "A child sitting by a window looking at a tree and a sky.",
+     "caption": "2. Sit by a window and look out for 5 minutes. No phone, no talking."
+    },
+    {
+     "art": "A child writing in a notebook beside the window.",
+     "caption": "3. Write what your mind did."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "Do a short puzzle or sums for 5 minutes. Then set the timer for 5 minutes.",
+     "say": "How does your head feel after the sums?",
+     "kid": "Do some sums for 5 minutes.",
+     "adult": false,
+     "parent": "Any quiet puzzle works."
+    },
+    {
+     "id": "a2s2",
+     "mins": 5,
+     "do": "Sit by a window and look at what is outside. Let your mind do what it does. Do not talk and do not use a phone until the timer rings.",
+     "say": "What are you looking at? What is your mind doing?",
+     "kid": "Look out of the window for 5 minutes. Do not use a screen.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did your mind do while you rested?",
+       "good": [
+        "It jumped between thoughts.",
+        "It noticed small things outside."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Write what your mind did. Say whether an idea or a memory turned up that you did not plan.",
+     "say": "Was your mind blank or busy? What did it do?",
+     "kid": "Write three things your mind did.",
+     "adult": false,
+     "parent": "Scientists have found that the resting brain uses almost as much energy as a working one. They do not yet know all that it does.",
+     "think": "If a resting brain stays busy, what might it be doing?"
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "The Pulse Line: a card game of 24 activities in order of heart work",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a card game in which players put activities in a line from the lowest pulse to the highest. You find out which activities make the heart work most, and you give a reason for each guess.",
+   "setup": [
+    {
+     "art": "A table with 24 cards spread out, some face up and some face down.",
+     "caption": "1. Cut out the 24 cards. Each has an activity on the front and a level from 1 to 6 on the back."
+    },
+    {
+     "art": "One card face up in the middle with a pile beside it.",
+     "caption": "2. Shuffle the cards and place them face down in a pile. Turn the top card up in the middle as the start of the line."
+    },
+    {
+     "art": "A child placing a card to the right of another with a pencil in her hand.",
+     "caption": "3. Take turns to draw, read the front, place it in the line, give a reason, then turn it over."
+    }
+   ],
+   "rules": [
+    "Shuffle the 24 cards and put them face down as the draw pile. Turn the top card face up in the middle. This is the start of the line. Read its level on the back, then turn it face up again so only the front shows.",
+    "The line runs left to right. Cards on the left have a lower usual pulse and cards on the right have a higher usual pulse.",
+    "On your turn, draw the top card and read only the front. Say where it goes in the line, and say a reason out loud, such as 'It goes to the right because the leg muscles work harder.'",
+    "Turn the card over and read its level. If the card sits between neighbours with levels that are lower or equal on its left and higher or equal on its right, it fits. A card with the same level as a neighbour fits on either side.",
+    "If the card fits, keep it in the line and take 1 point. If it does not fit, put it in the tricky pile, where it stays for the rest of the game, and take no point.",
+    "If the group thinks a back is wrong for a person or day, they may talk about it. The levels are usual guides and a child's body is not wrong when it differs.",
+    "The game ends when the draw pile has fewer cards than players. Cards left over are set aside. Each player has had the same number of turns.",
+    "The player with the most points wins. If there is a tie, the tied players share the win and read out the tricky pile together, giving reasons for each card.",
+    "Play 2 players for about 11 cards each, 3 players for 7 cards each or 4 players for 5 cards each."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 24 cards from the printed sheet. Shuffle them and make the draw pile. Turn up the top card to start the line.",
+     "say": "Which activities do you think make the heart work hardest? Which make it work least?",
+     "kid": "Cut out the cards. Shuffle them. Start the line.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope for another day."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the game. On each turn, draw a card, put it in the line, give a reason and turn it over. Keep the score on the sheet.",
+     "say": "Why does this card go to the left or the right of that one? What would change the pulse?",
+     "kid": "Draw. Place. Say why. Turn over.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does star jumping for 2 minutes sit so far to the right?",
+       "good": [
+        "It makes many big muscles work hard, so the heart pumps more blood.",
+        "The muscles use oxygen and fuel faster."
+       ]
+      },
+      {
+       "q": "Why do two cards with the same level fit on either side?",
+       "good": [
+        "Their usual pulses are about the same.",
+        "Pulses differ between people, so ties are fine."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Read the tricky pile together. For each card, say where it should have gone and why. Then add up the score.",
+     "say": "What surprised you? Which card would you move now?",
+     "kid": "Read the tricky pile. Say why each card belongs where it does.",
+     "adult": false,
+     "parent": "Levels are guides. Two children may put the same card at different places and both can have good reasons.",
+     "think": "Which activity on the cards would you put higher or lower for yourself, and why?"
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 activity cards, front and back",
+     "items": [
+      {
+       "f": "Asleep in bed",
+       "b": "Level 1 out of 6. The body is still and the heart does little work. Pulse levels are usual guides and vary between people."
+      },
+      {
+       "f": "Lying awake on a mat, completely still",
+       "b": "Level 2 out of 6. No muscles are working, so the pulse is low. Pulse levels are usual guides and vary between people."
+      },
+      {
+       "f": "Lying on the floor and reading a book",
+       "b": "Level 2 out of 6. Lying still needs very little blood for the muscles. Pulse levels are usual guides and vary between people."
+      },
+      {
+       "f": "Sitting on a chair and drawing",
+       "b": "Level 3 out of 6. A little more work than lying, since muscles hold you upright. Pulse levels are usual guides and vary between people."
+      },
+      {
+       "f": "Standing in a queue at a shop",
+       "b": "Level 3 out of 6. Standing needs the heart to push blood up from the legs a little. Pulse levels are usual guides and vary between people."
+      },
+      {
+       "f": "Sitting in a bus",
+       "b": "Level 3 out of 6. Sitting quietly is near the resting level. Pulse levels are usual guides and vary between people."
+      },
+      {
+       "f": "Walking slowly to a friend's house",
+       "b": "Level 4 out of 6. Leg muscles work gently, so the pulse is a little higher. Pulse levels are usual guides and vary between people."
+      },
+      {
+       "f": "Sweeping the floor at an easy pace",
+       "b": "Level 4 out of 6. Arms and legs work a little, and the pulse rises a little. Pulse levels are usual guides and vary between people."
+      },
+      {
+       "f": "Sitting down 5 minutes after star jumps",
+       "b": "Level 4 out of 6. The pulse has fallen a long way but has not come all the way down. Pulse levels are usual guides and vary between people."
+      },
+      {
+       "f": "Dancing to a song at an easy pace",
+       "b": "Level 4 out of 6. Many muscles work gently, and the pulse is raised. Pulse levels are usual guides and vary between people."
+      },
+      {
+       "f": "Sitting down 2 minutes after star jumps",
+       "b": "Level 5 out of 6. The pulse is still well above resting while the body clears up. Pulse levels are usual guides and vary between people."
+      },
+      {
+       "f": "Sitting down 1 minute after star jumps",
+       "b": "Level 5 out of 6. The pulse falls most in the first minute, but is still high. Pulse levels are usual guides and vary between people."
+      },
+      {
+       "f": "Climbing a flight of stairs at a brisk pace",
+       "b": "Level 5 out of 6. Big leg muscles work against your weight. Pulse levels are usual guides and vary between people."
+      },
+      {
+       "f": "Skipping with a rope in a lane",
+       "b": "Level 5 out of 6. Skipping is vigorous activity for most children. Pulse levels are usual guides and vary between people."
+      },
+      {
+       "f": "Playing kho-kho with friends",
+       "b": "Level 5 out of 6. Running and turning make the heart work hard. Pulse levels are usual guides and vary between people."
+      },
+      {
+       "f": "Pedalling a cycle up a gentle slope",
+       "b": "Level 5 out of 6. Leg muscles work hard against the slope. Pulse levels are usual guides and vary between people."
+      },
+      {
+       "f": "Walking 10 minutes to school at a brisk pace",
+       "b": "Level 4 out of 6. Brisk walking is moderate activity. Pulse levels are usual guides and vary between people."
+      },
+      {
+       "f": "Standing still after a short walk, 1 minute later",
+       "b": "Level 3 out of 6. The pulse has come back to near standing level. Pulse levels are usual guides and vary between people."
+      },
+      {
+       "f": "Running to catch a bus",
+       "b": "Level 6 out of 6. Fast running is the hardest work on this list for the heart. Pulse levels are usual guides and vary between people."
+      },
+      {
+       "f": "The last second of a 2-minute star jump session",
+       "b": "Level 6 out of 6. The pulse is at its highest right as the jumping stops. Pulse levels are usual guides and vary between people."
+      },
+      {
+       "f": "Chasing a friend in a game of tag",
+       "b": "Level 6 out of 6. Sprinting and dodging makes the heart work very hard. Pulse levels are usual guides and vary between people."
+      },
+      {
+       "f": "Doing 20 fast star jumps",
+       "b": "Level 6 out of 6. A big, quick effort raises the pulse quickly. Pulse levels are usual guides and vary between people."
+      },
+      {
+       "f": "Carrying a bucket of water up two floors",
+       "b": "Level 5 out of 6. Carrying a load up stairs makes legs and heart work hard. Pulse levels are usual guides and vary between people."
+      },
+      {
+       "f": "Swinging a leg in a kalari stance with a pause each swing",
+       "b": "Level 4 out of 6. Steady, controlled work raises the pulse a little. Pulse levels are usual guides and vary between people."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a row for each player with a column of tally marks and a total",
+     "items": [
+      "Player name, tally marks for cards that fit, and the total.",
+      "Tricky pile: write one card each player placed wrongly and the reason it was wrong."
+     ]
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Seven days of the air outside: reading the Air Quality Index",
+   "days": 7,
+   "mins": 70,
+   "context": "In this project you record the day's air quality number for a week and see how it changes. You find out what the numbers mean and what changes them.",
+   "materials": [
+    {
+     "item": "a phone, newspaper or radio with the day's Air Quality Index for your city",
+     "qty": 1
+    },
+    {
+     "item": "graph paper or a sheet ruled in 7 columns",
+     "qty": 1,
+     "buy": "b-graph"
+    },
+    {
+     "item": "coloured pencils in green, yellow, orange, red",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Find a source for the index in your city and record today's number and band."
+    },
+    {
+     "day": 2,
+     "mins": 8,
+     "what": "Record the number and band. Write the weather: rain, wind or still."
+    },
+    {
+     "day": 3,
+     "mins": 8,
+     "what": "Record the number and band and the weather."
+    },
+    {
+     "day": 4,
+     "mins": 8,
+     "what": "Record the number and band and the weather."
+    },
+    {
+     "day": 5,
+     "mins": 8,
+     "what": "Record the number and band and the weather."
+    },
+    {
+     "day": 6,
+     "mins": 8,
+     "what": "Record the number and band and the weather."
+    },
+    {
+     "day": 7,
+     "mins": 15,
+     "what": "Draw a bar graph of all seven days and say what changed the number."
+    }
+   ],
+   "record": "A table with 7 rows: day, index number, band colour, the weather and one note. A bar graph of the seven numbers, coloured by band.",
+   "setup": [
+    {
+     "art": "A phone screen showing a city name and a number with a coloured band.",
+     "caption": "1. Find the day's Air Quality Index for your city in a phone weather page, the newspaper or a public air website."
+    },
+    {
+     "art": "A table with seven rows being filled in with a pencil.",
+     "caption": "2. Write the number and its band colour in your table each day at about the same time."
+    },
+    {
+     "art": "A bar chart of seven bars in green, yellow and orange.",
+     "caption": "3. On day 7 colour bars by band and look for what changed the numbers."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Find a place to read the day's Air Quality Index for your city: a phone weather app, the newspaper, the radio or a public air website. Draw the table and write today's number and band. Colour the band's box.",
+     "say": "Where did you find the number? Which colour band is it? What does that band mean?",
+     "kid": "Find today's air number. Write it and its colour in your table.",
+     "adult": false,
+     "parent": "If no phone or paper is available, write a plain look: clear, hazy or smoky, with a note on how far you can see. The bands are good, satisfactory, moderate, poor, very poor and severe."
+    },
+    {
+     "id": "p1s2",
+     "mins": 30,
+     "do": "On days 2 to 6, spend 8 minutes at about the same time to record the number, its band and the weather. Also write what you can see and smell from the window.",
+     "say": "Is the number the same as yesterday? What changed outside?",
+     "kid": "Write today's number, colour and weather.",
+     "adult": false,
+     "parent": "Compare rain days and still days. Rain and wind often clear the air, and still days or smoke can make it worse. Do not give the child health advice from the numbers. A grown-up follows the local health guidance."
+    },
+    {
+     "id": "p1s3",
+     "mins": 25,
+     "do": "On day 7 draw a bar graph of the seven numbers. Colour each bar by its band. Look for a pattern with the weather and say what you think made the numbers rise or fall.",
+     "say": "Which day was best and which was worst? What was the weather on each?",
+     "kid": "Draw the seven bars. Colour them. Write what you notice.",
+     "adult": false,
+     "parent": "The graph shows a week and is not a rule for every week. The numbers come from monitors at particular places, so the air at your door may differ.",
+     "think": "What do the numbers say about the air everyone shares in your city, and who has the power to change it?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A rest corner for a noisy flat: block sound and light with things at home",
+   "mins": 35,
+   "context": "This is a design problem. A body rests best in a quiet and dim place, and many homes are noisy and bright. You design a rest corner with things at home and test how well it works.",
+   "problem": "Make a rest corner in your home that blocks as much sound and light as you can with things you already have. Test how well it works. There is more than one good answer.",
+   "constraints": [
+    "Use only things found at home, such as cloth, pillows, cardboard boxes, bedsheets and books.",
+    "Nothing may use electricity or flame, and nothing may block a door, a window that opens or the way out.",
+    "Test your corner with the same steady sound and the same light at least three times.",
+    "The corner must be safe: nothing can fall on a person who lies or sits inside."
+   ],
+   "materials": [
+    "a bedsheet, a thick cloth, pillows and cardboard boxes",
+    "a phone playing a steady beeping sound, or a kitchen timer that ticks",
+    "a torch for the light test (a phone light also works)",
+    "paper and a pencil to record"
+   ],
+   "setup": [
+    {
+     "art": "A phone on a table playing a steady sound with a child standing beside it.",
+     "caption": "1. Place a ticking timer or a phone playing a steady beep in the middle of a room and stand beside it."
+    },
+    {
+     "art": "A child standing at the spot where the sound just fades, with a paper strip marking the distance.",
+     "caption": "2. Walk away until you can just hear it. Mark that distance. This is the starting distance with no corner."
+    },
+    {
+     "art": "A corner made of pillows and a bedsheet with the phone inside and a child farther away.",
+     "caption": "3. Build a corner, put the sound inside, and walk away until you can just hear it. Mark the new distance."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Put a phone playing a steady beep, or a ticking kitchen timer, on the floor. Walk away from it until you just cannot hear it. Mark that spot with a pencil on paper tape. Do this three times and use the middle distance.",
+     "say": "How far away can you hear it? Do you get the same distance three times?",
+     "kid": "Find the spot where you cannot hear the sound. Mark it.",
+     "adult": false,
+     "parent": "Keep the volume the same each time. Use a quiet moment with no one talking."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 8,
+     "do": "Try the usual fixes. Put a thick cloth over the sound. Put it inside a box. Put pillows around it. Mark the new distance for each fix.",
+     "say": "Which fix cut the distance most? Which material is thick and soft?",
+     "kid": "Try cloth, a box and pillows. Mark the distance for each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which material gave the shortest distance?",
+       "good": [
+        "The soft and thick ones, such as pillows and folded blankets.",
+        "A box lined with cloth did best."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 12,
+     "do": "Try surprising fixes. Make a tent from a bedsheet over two chairs. Lean cardboard boxes in a ring. Build a fort of books and pillows with a cloth roof. Test sound and light for each. Light test: put a torch inside the closed corner and see how much leaks.",
+     "say": "What happens if a wall is soft, thick or has gaps? What about the floor?",
+     "kid": "Build a corner in a new way. Test sound and light.",
+     "adult": false,
+     "parent": "Gaps matter a lot: a small gap lets light and sound out. Never cover a window that must stay open and never block a door."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 7,
+     "do": "Compare all the corners. Which was best for sound and which was best for light? Draw your best corner and label the materials.",
+     "say": "Which corner would you choose for a quiet rest? What would you change?",
+     "kid": "Draw your best corner and label what you used.",
+     "adult": false,
+     "think": "Who in your home or neighbourhood does not have a quiet and dark place to rest? What might change that?"
+    }
+   ],
+   "general": [
+    "Put a thick folded blanket or pillows around the sound, since soft and thick things absorb sound.",
+    "Use a cloth over a frame to make a dim tent, since cloth stops light.",
+    "Close gaps at the edges, since sound and light slip through small gaps."
+   ],
+   "creative": [
+    "Line a cardboard box with an old cloth and use it as a sound box with a hole for a wire.",
+    "Make a tent from a bedsheet, a clip and two chairs, with a soft floor of folded cloth.",
+    "Move to a better place in the flat, such as a corner away from the road, and test that instead."
+   ],
+   "your_turn": "Design your own rest corner from things at home. What made the sound fade at a shorter distance? Is a place ever perfectly quiet, and would you want it to be?"
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Pulse, heart and comeback (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can count a pulse, say why the heart speeds up, and read how the pulse comes back down.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Asha counts 36 taps in 30 seconds. What is her pulse in beats per minute?",
+     "opts": [
+      "18",
+      "36",
+      "72"
+     ],
+     "a": 2,
+     "why": "Double the count, because a minute is two lots of 30 seconds. 36 × 2 = 72. If you chose 36, you counted only half a minute.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Ravi counts 41 taps in 30 seconds. His pulse is ____ beats per minute.",
+     "a": [
+      "82"
+     ],
+     "why": "41 × 2 = 82. A 30-second count is doubled to give beats in one minute.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "The pulse is a wave of pressure that runs along an artery each time the heart squeezes.",
+     "a": true,
+     "why": "True. The heart pushes blood into stretchy arteries and the push travels as a wave you can feel near the skin.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Why do we count a pulse with fingers and not with the thumb?",
+     "opts": [
+      "The thumb has a pulse of its own",
+      "Fingers are warmer",
+      "The thumb is too short"
+     ],
+     "a": 0,
+     "why": "The thumb's own pulse can be mistaken for the one you are counting. Fingers are the better choice.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one by the pulse it usually gives.",
+     "cats": [
+      "Usually higher pulse",
+      "Usually lower pulse"
+     ],
+     "items": [
+      [
+       "skipping in a lane",
+       "Usually higher pulse"
+      ],
+      [
+       "lying on a mat reading",
+       "Usually lower pulse"
+      ],
+      [
+       "chasing a friend in tag",
+       "Usually higher pulse"
+      ],
+      [
+       "asleep in bed",
+       "Usually lower pulse"
+      ],
+      [
+       "climbing stairs quickly",
+       "Usually higher pulse"
+      ],
+      [
+       "sitting and drawing",
+       "Usually lower pulse"
+      ]
+     ],
+     "a": "as given",
+     "why": "Working muscles use oxygen and fuel faster, so the heart beats faster. Still and quiet bodies need less.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from the lowest usual pulse to the highest.",
+     "a": [
+      "Asleep in bed",
+      "Sitting and reading",
+      "Walking briskly",
+      "Right after 2 minutes of star jumps"
+     ],
+     "why": "The more the big muscles work, the more blood the heart must push to them, so the pulse climbs.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Why does your heart beat faster when you jump?",
+     "lines": 3,
+     "a": "Working muscles use oxygen and fuel much faster than resting ones. Blood brings both, so the heart beats more often and pushes more blood with each beat.",
+     "why": "A strong answer says the muscles need more oxygen and fuel, that blood carries them, and that the heart speeds up to bring more.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "After you stop jumping, the pulse falls to its resting number at once.",
+     "a": false,
+     "why": "False. The pulse stays high for a few minutes, because the muscles are still refilling fuel and the body is moving extra heat to the skin.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each word to what it means.",
+     "pairs": [
+      [
+       "heart",
+       "a muscle that squeezes blood out"
+      ],
+      [
+       "artery",
+       "a tube that carries blood away from the heart"
+      ],
+      [
+       "pulse",
+       "the wave felt at the wrist"
+      ],
+      [
+       "oxygen",
+       "a gas the muscles use with fuel"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each word is one part of the story: the heart squeezes, the artery carries, the pulse is felt and the oxygen is used.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A pulse reads 150, then 120, 105 and 98 at minutes 0, 1, 2 and 3. When does it fall most?",
+     "opts": [
+      "In the third minute",
+      "In the first minute",
+      "It falls the same each minute"
+     ],
+     "a": 1,
+     "why": "It drops by 30 in the first minute, 15 in the next and 7 in the next. Recovery is steep at first and flatter later.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw a line graph of a pulse coming back down after jumping. Label the bottom and the side.",
+     "a": "Minutes along the bottom (0 to 5), beats per minute up the side, a line that falls steeply at first and then flattens.",
+     "why": "The shape of the comeback is steep, then gentle, and a labelled graph shows what the numbers are.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Two ways to use a comeback number.",
+     "views": [
+      {
+       "who": "A fitness coach (an imagined view)",
+       "says": "I watch the same child's comeback on the same test over weeks. If it gets quicker, training is working."
+      },
+      {
+       "who": "A careful doctor (an imagined view)",
+       "says": "One day's number tells little. A hot room, a cold, excitement or a short night can change it."
+      }
+     ],
+     "ask": "When would you trust a comeback number more, and why?",
+     "a": "Answers vary. A strong answer says the same test on many days is more trustworthy than one day, and that the number cannot judge a child.",
+     "why": "Both views are fair. The coach uses many days and the doctor warns about one day. Together they say: repeat the test and do not judge from one number.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A child counts 18 taps in 10 seconds. How many beats a minute is that?",
+     "a": "108",
+     "why": "There are six lots of 10 seconds in a minute. 18 × 6 = 108.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A heart beats 70 times a minute. In 10 minutes it beats ____ times.",
+     "a": [
+      "700"
+     ],
+     "why": "70 × 10 = 700. A pulse is a rate, so a longer time means more beats.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A hot room can change a comeback number even if the heart is exactly the same.",
+     "a": true,
+     "why": "True. Heat, a cold, excitement and a short night can all move the number, so one reading cannot judge a heart.",
+     "outcome": 1
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Bones, brain, food, heat and rest (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet checks that you can explain how use changes the body, how hunger and sweat work, and how rest differs from sleep.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A girl carries water pots every day. Which is more likely for her leg bones?",
+     "opts": [
+      "They stay the same whatever she does",
+      "They rebuild to carry the load",
+      "They weaken from the carrying"
+     ],
+     "a": 1,
+     "why": "Bones are rebuilt to match the load they carry. A regular, safe load tends to strengthen them.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A bone that never carries any weight tends to grow weaker.",
+     "a": true,
+     "why": "True. Bones are rebuilt to match use, so bones that carry no load, such as in space or long bed rest, lose strength.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Scientists agree that moving sends more blood to the brain, and they still argue about how much it helps learning.",
+     "a": true,
+     "why": "True. The blood flow is measured and agreed. The effect on learning is argued.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "The hormone that the stomach wall releases when the stomach has been empty is ____.",
+     "a": [
+      "ghrelin"
+     ],
+     "why": "Ghrelin tells the brain that the body needs fuel. A hormone is a chemical messenger carried in the blood.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why is it easy to eat past comfortable when you eat very fast?",
+     "opts": [
+      "Fullness arrives some minutes late",
+      "The stomach cannot stretch",
+      "Hunger never switches off"
+     ],
+     "a": 0,
+     "why": "The signals of fullness take minutes to reach the brain, so fast eating can overtake them.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order for a meal.",
+     "a": [
+      "The stomach has been empty for a while",
+      "Ghrelin tells the brain",
+      "You feel hungry and eat",
+      "The stomach stretches and signals fullness"
+     ],
+     "why": "Hunger and fullness are signals sent between gut and brain, and fullness comes after eating.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each to what it does.",
+     "pairs": [
+      [
+       "sweat",
+       "salty water that comes out when the body is hot"
+      ],
+      [
+       "evaporate",
+       "turn from liquid into vapour"
+      ],
+      [
+       "humid",
+       "full of water vapour"
+      ],
+      [
+       "growth hormone",
+       "tells bones and muscles to build"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each word is one part of how the body loses heat and rebuilds.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each into whether it makes heat or takes heat away.",
+     "cats": [
+      "Makes heat",
+      "Takes heat away"
+     ],
+     "items": [
+      [
+       "muscles working hard",
+       "Makes heat"
+      ],
+      [
+       "sweat evaporating from skin",
+       "Takes heat away"
+      ],
+      [
+       "a dog panting",
+       "Takes heat away"
+      ],
+      [
+       "shivering muscles",
+       "Makes heat"
+      ],
+      [
+       "a damp cloth drying on the forehead",
+       "Takes heat away"
+      ]
+     ],
+     "a": "as given",
+     "why": "Muscles turn some energy into heat. Evaporating water, in sweat or in a pant, carries heat away.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "You blow on a wet hand and it feels cool. Explain why.",
+     "lines": 3,
+     "a": "The water evaporates and takes heat from the skin. Blowing carries the vapour away so it dries and cools faster.",
+     "why": "A strong answer says evaporation takes heat away from the skin, and that moving air speeds it up.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a loop of how a body is used, rebuilt and rested. Add a label for each step.",
+     "a": "A cycle with three or four labels such as 'use', 'rest and sleep', 'rebuild', 'stronger', with arrows between them.",
+     "why": "A body part is used, then rebuilt during rest and sleep, and so the use changes the part.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Why is sitting for many hours linked to heart trouble?",
+     "views": [
+      {
+       "who": "A doctor who studies sitting (an imagined view)",
+       "says": "Sitting itself may harm the body, so people should break it up often."
+      },
+      {
+       "who": "A doctor who studies movement (an imagined view)",
+       "says": "The harm comes from too little movement, so a person who moves a lot can sit safely too."
+      }
+     ],
+     "ask": "What test could help you choose between the two?",
+     "a": "Answers vary. A strong answer suggests comparing people who sit the same hours but move a different amount, and notes the question is still argued.",
+     "why": "Scientists have not settled whether sitting itself causes harm or only the missing movement. Both views fit the evidence so far.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Which statement about the resting brain is true?",
+     "opts": [
+      "It uses almost no energy",
+      "It switches off like a lamp",
+      "It stays nearly as busy as a working brain"
+     ],
+     "a": 2,
+     "why": "A resting brain is far from idle. Its default mode network is more active when you have no task.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "Tara falls asleep at 9 at night and wakes at 6:30 in the morning. How many hours is that?",
+     "a": "9.5",
+     "why": "From 9 at night to 6 in the morning is 9 hours, and 30 minutes more makes 9 and a half.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "Sleep and wakeful rest do the same jobs, so one can replace the other.",
+     "a": false,
+     "why": "False. Wakeful rest rests attention. Most growth hormone is released in deep sleep, which wakeful rest cannot replace.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "Sweat cools the body only when it ____.",
+     "a": [
+      "evaporates"
+     ],
+     "why": "Sweat that drips off does not carry the heat away. It takes heat away when it turns from liquid to vapour.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty reasoning, fair tests and what health means (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "context": "This sheet checks that you can spot weak reasoning about pulse, air and health, and say where the answer is still open.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "After the same jumps, Rani counts 140 and Maya counts 120. What can you say?",
+     "opts": [
+      "Nothing about their hearts from one number",
+      "Maya's heart is stronger",
+      "Rani's heart is weaker"
+     ],
+     "a": 0,
+     "why": "Different starting pulses, effort, heat and excitement change a number. One reading from one day cannot judge a heart.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Because fullness arrives late, a slow meal gives your body more time to send the signal.",
+     "a": true,
+     "why": "True. Slowing down lets the signal catch up, which is why attention at a meal changes how people eat.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Plan a fair test: does lying down bring the pulse down faster after jumping than sitting?",
+     "lines": 4,
+     "a": "Two days, same child, same 2-minute jump, same counting times and same room. One day sit after jumping and the other day lie down. Compare the counts at minutes 1, 2, 3 and 5. Repeat each three times.",
+     "why": "A strong answer changes only sitting versus lying and keeps the jumps, room, times and counting the same, and repeats.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Is 10,000 steps a day a good target for everyone?",
+     "views": [
+      {
+       "who": "A person who likes simple goals (an imagined view)",
+       "says": "A number is easy to remember and makes people move more."
+      },
+      {
+       "who": "A person who uses a wheelchair or moves in other ways (an imagined view)",
+       "says": "A step number leaves out people who cannot walk and ways of moving that have no steps."
+      }
+     ],
+     "ask": "What could a better target look like?",
+     "a": "Answers vary. A strong answer keeps the idea of moving often and adds ways that fit different bodies.",
+     "why": "A number can help some people and leave others out. Scientists find benefits at many step counts, and no single number fits every body.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Lying 80, sitting 82 and standing 85 beats a minute. What does this fit?",
+     "opts": [
+      "A broken pulse counter",
+      "A heart that is working badly",
+      "Small differences, which are usual"
+     ],
+     "a": 2,
+     "why": "The lesson says lying, sitting and standing often differ by only 5 to 15 beats and may not always show. A flat result is a real result.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A child counts 33 taps lying and 39 standing in 30 seconds. Standing is ____ beats a minute higher.",
+     "a": [
+      "12"
+     ],
+     "why": "33 × 2 = 66 and 39 × 2 = 78. 78 minus 66 is 12.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each statement by whether scientists agree or still argue.",
+     "cats": [
+      "Agreed",
+      "Still argued"
+     ],
+     "items": [
+      [
+       "bones are rebuilt to match how they are used",
+       "Agreed"
+      ],
+      [
+       "fullness arrives after a delay",
+       "Agreed"
+      ],
+      [
+       "long sitting by itself causes harm",
+       "Still argued"
+      ],
+      [
+       "moving improves learning by a set amount",
+       "Still argued"
+      ],
+      [
+       "working muscles send chemical messages to the body",
+       "Agreed"
+      ]
+     ],
+     "a": "as given",
+     "why": "Measured effects are agreed. Causes and sizes, where the evidence is mixed, are still argued.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of the Pulse Comeback Test in order.",
+     "a": [
+      "Lie still for 3 minutes and count",
+      "Sit 1 minute and count",
+      "Jump for 2 minutes",
+      "Count straight away and at minutes 1, 2, 3 and 5"
+     ],
+     "why": "A fair test counts the resting states first, then jumps, then follows the recovery.",
+     "outcome": 1
+    },
+    {
+     "t": "odd",
+     "p": "Which is not a hormone: ghrelin, growth hormone, pulse?",
+     "a": "Pulse",
+     "why": "Ghrelin and growth hormone are chemical messengers in the blood. A pulse is a pressure wave in an artery.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Sketch two comeback lines for one child, one on a cool day and one in a hot room. Which falls slower?",
+     "a": "Two falling lines on one graph. The hot-room line may fall more slowly, and the answer should say that heat can slow recovery.",
+     "why": "Heat is one thing that changes recovery, so the same child can give two different lines.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Pulse, steps and sleep hours are all numbers. Why do they not add up to 'health' by themselves?",
+     "lines": 4,
+     "a": "Health has more than one definition. A person can have good numbers and feel lonely or unsafe, and a person with a body that works differently can be strong and well. Numbers leave out safety, friends and meaning.",
+     "why": "A strong answer says health includes more than the numbers, and that there is no single agreed definition.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why does poor air matter more during hard play than while sitting?",
+     "opts": [
+      "Sitting stops breathing",
+      "The body breathes in several times more air",
+      "Hard play makes air dirtier"
+     ],
+     "a": 1,
+     "why": "A hard-playing child breathes in many times more air than a child at rest, so what is in the air matters more.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A person who uses a wheelchair cannot be healthy.",
+     "a": false,
+     "why": "False. Health has several definitions, and a person who uses a wheelchair can be strong, active and well.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "The 1948 definition of health from the World Health Organization went beyond 'no disease'. What did it add?",
+     "opts": [
+      "Only a longer life",
+      "Only a strong heart",
+      "Mental and social well-being"
+     ],
+     "a": 2,
+     "why": "It said health is physical, mental and social well-being and not only the absence of disease. Critics say 'complete' is too strict. There is no final definition.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A pulse is 90 beats a minute. How many beats are there in 20 seconds?",
+     "a": "30",
+     "why": "20 seconds is one third of a minute, and 90 ÷ 3 = 30.",
+     "outcome": 0
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Kavin counts 20 taps in 15 seconds. What is his pulse in beats per minute?",
+   "opts": [
+    "20",
+    "80",
+    "40"
+   ],
+   "a": 1,
+   "why": "A minute has four lots of 15 seconds, so 20 × 4 = 80. If you chose 40, you doubled as for a 30-second count.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A child has trouble finding the pulse at the wrist. What is a safe backup?",
+   "opts": [
+    "Press gently on one side of the neck",
+    "Press hard on both sides of the neck",
+    "Count breaths instead"
+   ],
+   "a": 0,
+   "why": "The side of the neck, beside the windpipe, on one side only and gently, also holds an artery near the skin. Breaths are not the pulse.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A girl sits down after hard running, and her pulse stays high for minutes. Why?",
+   "opts": [
+    "The heart cannot stop at once",
+    "She ran badly",
+    "The body is still refilling fuel and moving heat"
+   ],
+   "a": 2,
+   "why": "Muscles refill their fuel and the body moves extra heat to the skin, and both jobs need blood. So the heart stays fast and then slows.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Which line fits a pulse coming back after jumping?",
+   "opts": [
+    "Steep fall first, then a slow fall",
+    "A straight line down",
+    "A slow fall first, then a steep fall"
+   ],
+   "a": 0,
+   "why": "Recovery is usually steepest in the first minute and flatter after. A straight line would mean the same drop each minute.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A girl skips most days for a year. What is likely to change?",
+   "opts": [
+    "Her heart stops being a muscle",
+    "Her heart pushes more blood with each beat",
+    "Her pulse is always the same"
+   ],
+   "a": 1,
+   "why": "A heart that works hard on many days grows a little larger and stronger. Each beat moves more blood, so fewer beats are needed at rest.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Scientists agree that exercise sends more blood to the brain. What do they still argue about?",
+   "opts": [
+    "Whether blood goes to the brain at all",
+    "Whether the brain has blood vessels",
+    "How much it helps attention and learning"
+   ],
+   "a": 2,
+   "why": "The blood flow is measured. The size of the effect on learning is argued, and the studies point different ways.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why can eating very fast hide the feeling of fullness?",
+   "opts": [
+    "The stomach has no sensors",
+    "Fullness arrives some minutes after the food",
+    "Fast eating makes ghrelin rise"
+   ],
+   "a": 1,
+   "why": "Fullness is made from signals that take time to reach the brain. Slowing down lets them catch up.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Which hormone tells the brain that the stomach has been empty for a while?",
+   "opts": [
+    "Ghrelin",
+    "Growth hormone",
+    "Adrenaline"
+   ],
+   "a": 0,
+   "why": "Ghrelin is released by the stomach wall when it has been empty. Growth hormone has a different job: it tells bones and muscles to build.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A girl sits by a window for five minutes with no task. What is her brain doing?",
+   "opts": [
+    "Switching off",
+    "Sleeping lightly",
+    "Staying nearly as busy as when it works"
+   ],
+   "a": 2,
+   "why": "A resting brain uses nearly as much energy as a working one. The default mode network becomes more active.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why does sleep do a job that wakeful rest cannot?",
+   "opts": [
+    "Most growth hormone is released in deep sleep",
+    "It uses more energy",
+    "It is quieter than rest"
+   ],
+   "a": 0,
+   "why": "Growth hormone tells bones and muscles to build, and most is released in deep sleep. Wakeful rest rests attention but cannot replace this.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Which change would help a body rest in a noisy room?",
+   "opts": [
+    "More bright light",
+    "A darker and quieter corner with a curtain",
+    "A radio playing loudly"
+   ],
+   "a": 1,
+   "why": "Light, sound and safety decide how well a body rests. Dark and quiet help the body switch to rest.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Why is there no single agreed definition of health?",
+   "opts": [
+    "Doctors have not studied it",
+    "Health is only the heart rate",
+    "People value different things, such as safety, friends and ability"
+   ],
+   "a": 2,
+   "why": "The word covers body, mind and surroundings. A person can have good numbers and feel unwell, or be well with a body that works differently.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Why does the air you breathe matter more in hard play than in sitting?",
+   "opts": [
+    "The air is hotter",
+    "You breathe in several times more air",
+    "The lungs shrink in play"
+   ],
+   "a": 1,
+   "why": "The body of a hard-playing child pulls in many times the air a resting child does, so whatever is in the air matters more.",
+   "outcome": 5
+  }
+ ],
+ "maths": [
+  {
+   "problem": "Asha counts her pulse in 30 seconds: 36 lying, 38 sitting, 42 standing, and 76 straight after jumping. Write each in beats a minute. Is the number after jumping more than double the lying number?",
+   "answer": "72, 76, 84 and 152 beats a minute. Yes, 152 is more than double 72 (which is 144).",
+   "explain": "Double each count: 36 × 2 = 72, 38 × 2 = 76, 42 × 2 = 84, 76 × 2 = 152. Double 72 is 144, and 152 is more than 144, so the pulse after jumping is a little over twice the lying pulse.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "e1",
+   "context": "This problem uses the counts from a Pulse Comeback Test to turn 30-second counts into beats a minute and compare them.",
+   "why_maths": "A pulse is a rate, so we scale a short count up to a minute and then compare by asking how many times bigger one is than another."
+  },
+  {
+   "problem": "A pulse falls after jumping: 150 at 0 minutes, 120 at 1, 105 at 2, 98 at 3 and 92 at 5. How much does it fall in each of the first three minutes? Then how much a minute between minutes 3 and 5?",
+   "answer": "30, 15 and 7 in the first three minutes. Then 3 a minute between minutes 3 and 5.",
+   "explain": "150 − 120 = 30. 120 − 105 = 15. 105 − 98 = 7. From 98 to 92 is 6 over 2 minutes, so 3 a minute. The fall gets smaller each time, so the graph flattens.",
+   "math_unit": "math.patterns.number-patterns.L4",
+   "how": "e1",
+   "context": "This problem looks at the pattern in the falling pulse to see why the comeback graph is steep and then flat.",
+   "why_maths": "Looking at the size of each step shows a pattern of shrinking drops, which is what a curve that flattens means."
+  },
+  {
+   "problem": "A heart beats 80 times a minute at rest. How many beats is that in one hour, and in one day of 24 hours?",
+   "answer": "4,800 beats in an hour and 115,200 in a day.",
+   "explain": "80 × 60 = 4,800 beats in one hour. 4,800 × 24 = 115,200 beats in a day.",
+   "math_unit": "math.multiplication.multi-digit.L4",
+   "context": "This problem scales a pulse up to a longer time to show how much work a heart does.",
+   "why_maths": "A rate multiplied by a time gives a total, and the same step turns a pulse into the beats of a whole day."
+  }
+ ],
+ "jokes": [
+  {
+   "j": "Why did the heart go to school?",
+   "a": "To learn how to count the beat."
+  },
+  {
+   "j": "What did the pulse say after the star jumps?",
+   "a": "'Give me five minutes. I am still catching up with my legs.'"
+  },
+  {
+   "j": "Why did the pulse refuse to be graphed?",
+   "a": "It said it had too many ups and downs to fit on one line."
+  },
+  {
+   "j": "What does a muscle say before a race?",
+   "a": "'Please send oxygen and fuel. I will bring the squeeze.'"
+  },
+  {
+   "j": "Why did the drop of sweat miss the party?",
+   "a": "It kept evaporating before the games began."
+  },
+  {
+   "j": "Why is a kalari floor made of soft earth?",
+   "a": "So that when someone falls, only the floor gets a little dusty."
+  },
+  {
+   "j": "Why is fullness always the last to arrive at dinner?",
+   "a": "It takes the slow bus from the stomach to the brain."
+  },
+  {
+   "j": "What did the bone say to the muscle after the climb?",
+   "a": "'We make a good team. You pull and I hold the pose.'"
+  },
+  {
+   "j": "What does the brain do on a lazy Sunday?",
+   "a": "It tells everyone it is resting, and then quietly runs the whole show."
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Count your pulse on the wrist while you wait at a bus stop, then again after you hurry to the bus. Notice whether the number changes. Do not judge the number.",
+   "art": "A child at a bus stop with two fingers on her wrist and a bus arriving."
+  },
+  {
+   "text": "After you climb the stairs to a flat or a school floor, stop and feel your breathing. Notice how many seconds it takes to settle.",
+   "art": "A child at the top of a stair with a hand on her chest and a clock."
+  },
+  {
+   "text": "Watch a street dog on a hot afternoon. Notice the open mouth and the quick breathing. Dogs have few sweat glands and cool themselves by panting.",
+   "art": "A dog lying in the shade with an open mouth on a hot afternoon."
+  },
+  {
+   "text": "Hang one wet cloth near a window and one in a shut room. Notice which dries first, and think about why.",
+   "art": "Two wet cloths, one near an open window and one in a shut room."
+  },
+  {
+   "text": "Look for the Air Quality Index in a newspaper, on a phone or on a roadside board. Notice the colour and the number of the day.",
+   "art": "A roadside board with an Air Quality Index number and a coloured band."
+  },
+  {
+   "text": "At a school ground, watch children play kho-kho, kabaddi or hopscotch. Notice how long it takes for the breathing to settle after the game.",
+   "art": "Children resting on a ground after a game, some sitting and some standing."
+  }
+ ],
+ "applications": [
+  "Football and kabaddi coaches in India can time how long a player's pulse takes to settle after sprints, using the same test over weeks to see a change.",
+  "Fitness bands and phones count the pulse by shining green light into the wrist. Blood takes in the light, so each pulse changes how much comes back.",
+  "A stethoscope lets a doctor hear heart sounds. René Laennec rolled paper into a tube in 1816, and the idea became the doctor's tool.",
+  "The emergency number 112 brings help in India when someone has chest pain or cannot breathe. Knowing when to stop and call is part of safe exercise.",
+  "A school's morning assembly with stretching and a short run uses the idea that regular movement trains muscles and bones.",
+  "City air boards and phone pages show the Air Quality Index, which helps schools and families decide how to plan outdoor play."
+ ],
+ "ask_kids": [
+  "What was the hardest work your body did today? How did you feel afterwards?",
+  "If someone sits for five minutes and counts a pulse of 80, what could change it in the next five minutes? How could you test it?",
+  "What could you notice about a meal if you ate it very fast and then very slowly?",
+  "What would you do in five minutes with no task at all? What does a mind do when it has no job?",
+  "Where in your lane or building could someone rest safely? What would make that place quieter or darker?",
+  "If you asked three people what 'healthy' means, would they say the same? Why or why not?"
+ ],
+ "warmup": [
+  {
+   "q": "How many beats a minute is a count of 30 taps in 30 seconds?",
+   "a": "60. A minute is two lots of 30 seconds, so double the count."
+  },
+  {
+   "q": "Which two things do you use to feel a pulse at the wrist?",
+   "a": "Two fingers, pressed over an artery under the skin."
+  },
+  {
+   "q": "What does an artery do?",
+   "a": "It carries blood away from the heart."
+  },
+  {
+   "q": "Name one thing that makes the pulse higher.",
+   "a": "Exercise such as jumping or running. Heat or excitement can too."
+  },
+  {
+   "q": "Where does sweat take heat from?",
+   "a": "From the skin, when the sweat evaporates."
+  },
+  {
+   "q": "True or false: sleep and wakeful rest are the same.",
+   "a": "False. Sleep is the deep rest in which most growth hormone is released."
+  },
+  {
+   "q": "What is the name of India's air quality number?",
+   "a": "The Air Quality Index, from 0 to 500."
+  }
+ ],
+ "warm": {
+  "words": [
+   "PULSE",
+   "HEART",
+   "BONES",
+   "SWEAT",
+   "SLEEP"
+  ],
+  "quiz": [
+   [
+    "The pulse is felt where an artery lies close to the skin.",
+    true,
+    "Each squeeze of the heart sends a wave along the artery."
+   ],
+   [
+    "The heart beats at the same speed whatever you do.",
+    false,
+    "It speeds up when muscles work harder and slows in rest."
+   ],
+   [
+    "Bones are rebuilt to match how they are used.",
+    true,
+    "A bone that carries weight tends to grow stronger."
+   ],
+   [
+    "Fullness arrives before the food reaches your stomach.",
+    false,
+    "Fullness arrives some minutes after the food."
+   ],
+   [
+    "Sweat cools the body when it evaporates.",
+    true,
+    "Evaporating takes heat from the skin."
+   ],
+   [
+    "A resting brain uses almost no energy.",
+    false,
+    "A resting brain uses nearly as much energy as a working one."
+   ],
+   [
+    "Most growth hormone is released in deep sleep.",
+    true,
+    "Growth hormone tells bones and muscles to build."
+   ],
+   [
+    "Wakeful rest and sleep are the same.",
+    false,
+    "Sleep does jobs that wakeful rest cannot."
+   ],
+   [
+    "The Air Quality Index shows how clean the air is.",
+    true,
+    "India reports it as a number from 0 to 500."
+   ],
+   [
+    "Health has one agreed definition.",
+    false,
+    "People define health in different ways."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Artery",
+     "Pulse",
+     "Heart",
+     "Table"
+    ],
+    "Table",
+    "Artery, pulse and heart belong to the story of blood. A table does not."
+   ],
+   [
+    [
+     "Walk",
+     "Skip",
+     "Sprint",
+     "Lie"
+    ],
+    "Lie",
+    "Walk, skip and sprint raise the pulse. Lying is still."
+   ],
+   [
+    [
+     "Ghrelin",
+     "Growth hormone",
+     "Pulse",
+     "Hormone"
+    ],
+    "Pulse",
+    "Ghrelin and growth hormone are hormones. A pulse is a pressure wave."
+   ],
+   [
+    [
+     "Sweat",
+     "Evaporate",
+     "Humid",
+     "Frozen"
+    ],
+    "Frozen",
+    "The first three belong to heat and water vapour. Frozen does not."
+   ],
+   [
+    [
+     "Sleep",
+     "Wakeful rest",
+     "Sprint",
+     "Quiet"
+    ],
+    "Sprint",
+    "Sleep, wakeful rest and quiet are kinds of rest. A sprint is hard work."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "buy": [
+  {
+   "id": "b-mat",
+   "item": "A yoga mat or a thick folded blanket",
+   "kind": "material",
+   "why": "For lying still on the floor in the Pulse Comeback Test. A mat costs about ₹300 to ₹600.",
+   "url": "https://www.amazon.in/s?k=yoga+mat",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "A folded blanket or a bedsheet on the floor works as well."
+  },
+  {
+   "id": "b-graph",
+   "item": "Graph paper or a notebook with squared pages",
+   "kind": "material",
+   "why": "For drawing the comeback graph and the air number bars. A pad costs about ₹40 to ₹100.",
+   "url": "https://www.amazon.in/s?k=graph+paper+notebook",
+   "used_in": [
+    "e1",
+    "p1"
+   ],
+   "plan": "Any plain paper with a ruler works. Draw the lines by hand."
+  },
+  {
+   "id": "b-tissue",
+   "item": "Kitchen tissue roll",
+   "kind": "material",
+   "why": "For the wet patch test. About ₹60 to ₹120.",
+   "url": "https://www.amazon.in/s?k=kitchen+tissue+roll",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Newspaper or a clean cotton cloth cut into squares works."
+  },
+  {
+   "id": "b-rope",
+   "item": "A skipping rope (optional)",
+   "kind": "tool",
+   "why": "For the jump step if star jumps are not wanted. About ₹100 to ₹250.",
+   "url": "https://www.amazon.in/s?k=skipping+rope+kids",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Star jumps or marching on the spot need nothing."
+  },
+  {
+   "id": "b-timer",
+   "item": "A kitchen timer (optional)",
+   "kind": "tool",
+   "why": "If the phone is busy, a timer that shows seconds is useful. About ₹150 to ₹400.",
+   "url": "https://www.amazon.in/s?k=digital+kitchen+timer",
+   "used_in": [
+    "e1",
+    "e2",
+    "a2",
+    "ch1"
+   ],
+   "plan": "A phone timer or a clock with a second hand works."
+  },
+  {
+   "id": "b-book",
+   "item": "A picture book on the heart and body (optional)",
+   "kind": "book",
+   "why": "A parent can read aloud from a book about the heart and blood. About ₹150 to ₹400.",
+   "url": "https://www.amazon.in/s?k=children+book+heart+body",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "A library copy works too."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "a2"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a1",
+   "a2",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "videos": [
+  {
+   "title": "How the heart pumps blood",
+   "channel": "a science education channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the heart squeeze and the blood move through arteries, as in the Pulse Comeback Test.",
+   "check": "Video id still to find. A parent should search for this title and preview it before showing it."
+  },
+  {
+   "title": "What the Air Quality Index means",
+   "channel": "a science or news channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how the Air Quality Index is read and what its bands mean.",
+   "check": "Video id still to find. A parent should search for this title and preview it before showing it."
+  },
+  {
+   "title": "What happens in your body during exercise",
+   "channel": "a health education channel",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how the heart, muscles and breathing change in exercise.",
+   "check": "Video id still to find. A parent should search for this title and preview it before showing it."
+  }
+ ],
+ "links": [],
+ "song": {
+  "topic_level": "sci.health.L4",
+  "title": "Clean, Strong and Happy",
+  "note": "Topic-level song"
  }
 }

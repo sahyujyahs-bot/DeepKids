@@ -3,7 +3,7 @@
  "title": "Medicine of tomorrow: vaccines, new organs and repairing bodies",
  "level": 4,
  "summary": {
-  "text": "Cut an onion into three pieces and stand each piece in water. One piece grows new roots and leaves, and the other two do not. Why? In this lesson you run that test and learn what a body needs in order to rebuild a lost part. You find out how vaccines train the body's own defence, and how surgeons and engineers replace an eye lens, a foot or a kidney. Then you look at what scientists are trying now: growing skin and corneas from a few cells, organs from pigs, mended genes, and the hard question of who will get these treatments.",
+  "text": "Cut an onion into three pieces and stand each in water, and only one piece grows new roots and leaves. Why? In this lesson you run that test and learn what a body needs in order to rebuild a lost part. You find out how vaccines train the body's own defence, and how surgeons and engineers replace an eye lens, a foot or a kidney. Then you look at what scientists are trying now: growing skin and corneas from a few cells, organs from pigs, mended genes, and the hard question of who will get these treatments.",
   "art": "Three steel bowls on a windowsill, each holding a slice of onion in shallow water, with green shoots rising from only one."
  },
  "intro": {
@@ -648,7 +648,2470 @@
    "Story: the Jaipur Foot's materials and what it allows, free fitting camps, how a banana plant regrows from a sucker"
   ],
   "flashcard_words": [
-   "cell", "tissue", "repair", "bone marrow", "scar", "regeneration", "germ", "virus", "bacteria", "immune system", "memory cell", "vaccine", "smallpox", "protein", "messenger RNA", "DNA", "herd immunity", "parasite", "malaria", "trial", "reconstructive surgery", "flap", "skin graft", "prosthesis", "implant", "lens", "organ", "transplant", "donor", "cornea", "rejection", "marker molecule", "xenotransplantation", "gene", "stem cell", "tissue engineering", "organoid", "bioprinting", "blood vessel", "gene therapy", "CRISPR", "T cell", "antibiotic", "antibiotic resistance", "bacteriophage", "nerve", "neural implant", "cochlear implant", "patent", "access", "enhancement", "ageing", "consciousness", "life"
+   "cell",
+   "tissue",
+   "repair",
+   "bone marrow",
+   "scar",
+   "regeneration",
+   "germ",
+   "virus",
+   "bacteria",
+   "immune system",
+   "memory cell",
+   "vaccine",
+   "smallpox",
+   "protein",
+   "messenger RNA",
+   "DNA",
+   "herd immunity",
+   "parasite",
+   "malaria",
+   "trial",
+   "reconstructive surgery",
+   "flap",
+   "skin graft",
+   "prosthesis",
+   "implant",
+   "lens",
+   "organ",
+   "transplant",
+   "donor",
+   "cornea",
+   "rejection",
+   "marker molecule",
+   "xenotransplantation",
+   "gene",
+   "stem cell",
+   "tissue engineering",
+   "organoid",
+   "bioprinting",
+   "blood vessel",
+   "gene therapy",
+   "CRISPR",
+   "T cell",
+   "antibiotic",
+   "antibiotic resistance",
+   "bacteriophage",
+   "nerve",
+   "neural implant",
+   "cochlear implant",
+   "patent",
+   "access",
+   "enhancement",
+   "ageing",
+   "consciousness",
+   "life"
   ]
+ },
+ "terms": [
+  {
+   "term": "Cell",
+   "meaning": "The tiny living unit that every body is built from.",
+   "example": "Your skin is made of cells, and the cells at the surface are replaced again and again.",
+   "art": "A skin patch zoomed in to show small brick-like cells."
+  },
+  {
+   "term": "Tissue",
+   "meaning": "A group of similar cells that work together, such as skin, muscle or bone.",
+   "example": "The muscle in your arm is a tissue made of muscle cells.",
+   "art": "A piece of muscle drawn with long fibres."
+  },
+  {
+   "term": "Repair",
+   "meaning": "The body's own rebuilding of damaged or worn-out tissue.",
+   "example": "A small cut on a finger closes within days because the body repairs the skin.",
+   "art": "A finger with a small cut and a plaster, with arrows showing skin cells filling in."
+  },
+  {
+   "term": "Bone marrow",
+   "meaning": "The soft tissue inside some bones where new blood cells are made.",
+   "example": "A bone marrow transplant gives a person new blood-making cells.",
+   "art": "A bone cut open to show soft red tissue inside."
+  },
+  {
+   "term": "Scar",
+   "meaning": "A quick patch of tough tissue that closes a wound, without the full form and work of the original skin.",
+   "example": "A scar on a knee after a fall does not grow hair or sweat as the skin around it does.",
+   "art": "A knee with a pale scar beside normal skin."
+  },
+  {
+   "term": "Regeneration",
+   "meaning": "The regrowth of a lost body part so that the new part has the full form and working of the old.",
+   "example": "An axolotl regrows a lost leg with bones, muscles and nerves.",
+   "art": "An axolotl with a new leg growing from a stump."
+  },
+  {
+   "term": "Germ",
+   "meaning": "A tiny living being or virus that can make a person ill.",
+   "example": "The germ that causes a cold is a virus.",
+   "art": "A magnified virus and a magnified bacterium side by side."
+  },
+  {
+   "term": "Virus",
+   "meaning": "A tiny package of instructions that has to get inside a living cell to make more of themselves. Viruses are not seen without a strong microscope.",
+   "example": "The virus that causes measles spreads when people breathe in the tiny droplets of someone who is ill.",
+   "art": "A virus drawn as a small spiky ball next to a cell."
+  },
+  {
+   "term": "Bacteria",
+   "meaning": "Tiny living beings made of a single cell. Many are helpful and a few cause illness.",
+   "example": "The bacteria that make curd are helpful, and the bacteria that cause some stomach illnesses are not.",
+   "art": "A jar of curd and a drawing of a rod-shaped bacterium."
+  },
+  {
+   "term": "Immune system",
+   "meaning": "The set of cells and organs that find and destroy germs and keep the body safe.",
+   "example": "When you catch a cold, your immune system makes cells that fight the virus.",
+   "art": "A drawing of white cells surrounding a germ."
+  },
+  {
+   "term": "Memory cell",
+   "meaning": "A long-lived immune cell that recognises a germ the body has met before and responds faster the second time.",
+   "example": "This is why a person usually has chickenpox only once.",
+   "art": "A cell with a small label naming the germ that was met."
+  },
+  {
+   "term": "Vaccine",
+   "meaning": "A preparation that shows the immune system a harmless form or part of a germ, so the body builds memory without first having the disease.",
+   "example": "Polio drops given to babies are a vaccine.",
+   "art": "A dropper above a baby's open mouth, with a small shield drawn above."
+  },
+  {
+   "term": "Smallpox",
+   "meaning": "A dangerous disease caused by a virus. Vaccines ended it, and the last natural case was in the 1970s.",
+   "example": "Smallpox is the first disease that people ended on Earth.",
+   "art": "A world map with a tick on it."
+  },
+  {
+   "term": "Protein",
+   "meaning": "A building material made by cells, found in food such as dal, eggs and milk.",
+   "example": "Part of a germ's surface can be a protein that a vaccine shows to the body.",
+   "art": "A bowl of dal beside a small drawing of a folded chain."
+  },
+  {
+   "term": "Messenger RNA",
+   "meaning": "A short-lived copy of a gene's instructions, which tells a cell how to make one protein. It does not enter or change the DNA in the cell's centre.",
+   "example": "A vaccine can send messenger RNA into a cell so that the cell briefly makes one germ part.",
+   "art": "A small strip with letters sliding into a cell."
+  },
+  {
+   "term": "DNA",
+   "meaning": "A long molecule inside cells that carries the instructions a body is built from.",
+   "example": "The instructions for a protein are written in DNA.",
+   "art": "A twisted ladder shape inside a cell."
+  },
+  {
+   "term": "Herd immunity",
+   "meaning": "The protection of people who are not immune, which comes when enough of the people around them are immune, so that a germ cannot find a path from one to another.",
+   "example": "A baby too young for a vaccine is safer when the people around the baby are protected.",
+   "art": "A village of houses with some shaded as protected and a germ stopped at a wall of them."
+  },
+  {
+   "term": "Parasite",
+   "meaning": "A living being who lives on or in another living being and takes food from them.",
+   "example": "The parasite that causes malaria lives inside red blood cells.",
+   "art": "A tiny parasite inside a red blood cell."
+  },
+  {
+   "term": "Malaria",
+   "meaning": "An illness caused by a parasite carried by some mosquitoes.",
+   "example": "A mosquito carries the malaria parasite from one person to another.",
+   "art": "A mosquito on an arm with a parasite drawn as a small dot."
+  },
+  {
+   "term": "Trial",
+   "meaning": "A careful test of a new treatment on volunteers, to find out if it works and is safe.",
+   "example": "A new vaccine is tested in a trial before it is given to many people.",
+   "art": "A group of volunteers in a clinic with a doctor and a clipboard."
+  },
+  {
+   "term": "Reconstructive surgery",
+   "meaning": "An operation that rebuilds a damaged or missing body part.",
+   "example": "The Sushruta Samhita describes rebuilding a nose with a flap of skin.",
+   "art": "A surgeon's hands with a leaf and a skin flap drawn above them."
+  },
+  {
+   "term": "Flap",
+   "meaning": "A piece of a person's own skin moved to a new place while it stays attached at one end, so its blood supply continues.",
+   "example": "A flap from the forehead can be used to rebuild a nose.",
+   "art": "A skin flap drawn as a strip still joined at one end."
+  },
+  {
+   "term": "Skin graft",
+   "meaning": "A thin sheet of skin taken from one place on a person's body and placed on another place, such as a burn.",
+   "example": "A thin sheet from the thigh covers a burn on an arm.",
+   "art": "A thin sheet of skin lifted from a thigh and laid on an arm."
+  },
+  {
+   "term": "Prosthesis",
+   "meaning": "A made part that replaces a missing body part, such as an artificial foot.",
+   "example": "The Jaipur Foot is a prosthesis that lets a person walk, squat and run.",
+   "art": "An artificial foot beside a person walking."
+  },
+  {
+   "term": "Implant",
+   "meaning": "A made part placed inside the body, such as a plastic lens or a hearing implant.",
+   "example": "A cloudy eye lens can be replaced by a clear plastic implant.",
+   "art": "A small plastic lens being placed in an eye."
+  },
+  {
+   "term": "Lens",
+   "meaning": "The clear part of the eye that focuses light, or a made piece of glass or plastic that does the same.",
+   "example": "A cataract is a clouded lens, and a surgeon can replace it with a clear one.",
+   "art": "An eye drawn with a cloudy lens and a new clear one beside it."
+  },
+  {
+   "term": "Organ",
+   "meaning": "A body part with a particular job, such as the heart, a kidney or the liver.",
+   "example": "A kidney cleans the blood.",
+   "art": "A body outline with heart, kidneys and liver marked."
+  },
+  {
+   "term": "Transplant",
+   "meaning": "An operation that puts a living organ or tissue from a donor into a person whose own organ has failed.",
+   "example": "A kidney from a living donor can be placed in a person whose kidneys no longer work.",
+   "art": "A kidney being carried in a cool box in an ambulance."
+  },
+  {
+   "term": "Donor",
+   "meaning": "A person who gives an organ, blood or tissue to another person.",
+   "example": "A person who gives a kidney while alive is a donor.",
+   "art": "Two people in hospital beds with a small kidney drawn between."
+  },
+  {
+   "term": "Cornea",
+   "meaning": "The clear window at the front of the eye.",
+   "example": "A damaged cornea can make a person's sight cloudy.",
+   "art": "A side view of an eye with the cornea coloured."
+  },
+  {
+   "term": "Rejection",
+   "meaning": "The attack of a person's immune system on a transplanted organ that the immune cells see as coming from another body.",
+   "example": "A transplanted kidney from a stranger is attacked unless medicines hold the immune system back.",
+   "art": "Immune cells approaching a small kidney drawn with a different colour."
+  },
+  {
+   "term": "Marker molecule",
+   "meaning": "A molecule on the outside of nearly every cell that tells the immune system whose cell it is. Each person's set is almost unique.",
+   "example": "A donor's markers that differ from yours are why an organ may be rejected.",
+   "art": "Cells with small coloured flags on their surface."
+  },
+  {
+   "term": "Xenotransplantation",
+   "meaning": "The transplanting of an organ from one species into another.",
+   "example": "A pig's kidney placed in a person is xenotransplantation.",
+   "art": "A pig and a person with an arrow between."
+  },
+  {
+   "term": "Gene",
+   "meaning": "A section of DNA with an instruction for making one part of a living body.",
+   "example": "One gene holds the instructions for one kind of protein.",
+   "art": "A long thread with one short section coloured."
+  },
+  {
+   "term": "Stem cell",
+   "meaning": "A cell that can divide to make more stem cells and can turn into one or more kinds of specialised cell.",
+   "example": "A bone marrow stem cell can make red cells, white cells and platelets.",
+   "art": "A cell with branching arrows to blood, skin and nerve cells."
+  },
+  {
+   "term": "Tissue engineering",
+   "meaning": "Growing living tissue outside the body, usually from a small sample of a person's own cells, to repair or replace a damaged part.",
+   "example": "A sheet of skin grown from a piece the size of a postage stamp can cover a large burn.",
+   "art": "A dish of cells growing into a thin sheet of skin."
+  },
+  {
+   "term": "Organoid",
+   "meaning": "A tiny, simplified clump of tissue grown from stem cells that has some of the structure and working of an organ.",
+   "example": "A mini-gut a few millimetres across grown in a dish is an organoid.",
+   "art": "A small dish with a tiny round clump of tissue."
+  },
+  {
+   "term": "Bioprinting",
+   "meaning": "Laying down living cells in layers, as a printer lays down ink, to build tissue.",
+   "example": "A bioprinter can lay down layers of cells to make a small piece of skin.",
+   "art": "A printer arm laying down a thin layer of cells."
+  },
+  {
+   "term": "Blood vessel",
+   "meaning": "A tube that carries blood around the body, such as an artery or a vein.",
+   "example": "A thick organ needs fine blood vessels to bring food and oxygen to every cell.",
+   "art": "A branching red tube network inside a kidney."
+  },
+  {
+   "term": "Gene therapy",
+   "meaning": "A treatment that changes DNA inside a person's cells to treat a disease.",
+   "example": "In sickle cell disease, a treatment edits a gene in a person's own blood stem cells.",
+   "art": "A cell with a gene being mended."
+  },
+  {
+   "term": "CRISPR",
+   "meaning": "A tool that lets scientists cut DNA at a chosen place and change it.",
+   "example": "CRISPR was used to make a treatment for sickle cell disease.",
+   "art": "A pair of molecular scissors cutting along a strand of DNA."
+  },
+  {
+   "term": "T cell",
+   "meaning": "A kind of white blood cell that finds and destroys infected cells or cancer cells.",
+   "example": "In CAR-T therapy, a person's T cells are given a new gene that helps them find cancer cells.",
+   "art": "A T cell attaching to a cancer cell."
+  },
+  {
+   "term": "Antibiotic",
+   "meaning": "A medicine that kills bacteria. Antibiotics do not work against viruses.",
+   "example": "An antibiotic may be used for a throat infection caused by bacteria and not for a cold caused by a virus.",
+   "art": "A capsule beside a bacterium, with a cross drawn over the bacterium."
+  },
+  {
+   "term": "Antibiotic resistance",
+   "meaning": "The ability of bacteria to survive a medicine that used to kill them.",
+   "example": "Some bacteria in a hospital no longer die from common antibiotics.",
+   "art": "A bacterium with a shield deflecting a capsule."
+  },
+  {
+   "term": "Bacteriophage",
+   "meaning": "A virus that infects and destroys bacteria. The word is often shortened to phage.",
+   "example": "A phage attaches to one kind of bacterium and kills them.",
+   "art": "A phage like a small lunar lander on a bacterium."
+  },
+  {
+   "term": "Nerve",
+   "meaning": "A bundle of long cells that carry signals between the brain and the body.",
+   "example": "A nerve in your arm carries touch from your hand to your brain.",
+   "art": "A line from a fingertip to the brain with small pulses along it."
+  },
+  {
+   "term": "Neural implant",
+   "meaning": "A device that passes signals between a machine and the nervous system.",
+   "example": "A cochlear implant carries signals from a microphone to the hearing nerve.",
+   "art": "A device behind an ear with a wire into the inner ear."
+  },
+  {
+   "term": "Cochlear implant",
+   "meaning": "A hearing device that picks up sound with a microphone and gives pulses to the hearing nerve.",
+   "example": "A child who cannot hear well with a hearing aid may be given a cochlear implant.",
+   "art": "A small device behind an ear with a wire to the inner ear."
+  },
+  {
+   "term": "Patent",
+   "meaning": "A legal right that lets only the inventor make and sell an invention for a number of years.",
+   "example": "A company with a patent on a medicine is the only one allowed to sell that medicine for some years.",
+   "art": "A document with a seal and a medicine bottle."
+  },
+  {
+   "term": "Access",
+   "meaning": "Whether the people who need a treatment can actually get it.",
+   "example": "A treatment is of no use to a child in a village if the treatment costs too much or is too far.",
+   "art": "A path from a village to a hospital with a gate on it."
+  },
+  {
+   "term": "Enhancement",
+   "meaning": "Making a healthy body do more than a human body usually can, as opposed to restoring health that was lost.",
+   "example": "Spectacles restore sight. A lens that let a healthy person see in the dark would be enhancement.",
+   "art": "Two lenses side by side, one labelled treat and one labelled enhance."
+  },
+  {
+   "term": "Ageing",
+   "meaning": "The slow changes in a body over a lifetime. Scientists argue whether ageing should be treated as a condition.",
+   "example": "Hair turns grey and joints stiffen as people get older.",
+   "art": "A line of people from a child to an elder."
+  },
+  {
+   "term": "Consciousness",
+   "meaning": "The fact of having experiences, such as seeing red or feeling pain. Science has no agreed account of what it is or where it begins.",
+   "example": "When you feel the warmth of the Sun, there is something it is like to be you. Scientists cannot yet say how that comes about.",
+   "art": "A head outline with a sun inside."
+  },
+  {
+   "term": "Life",
+   "meaning": "A word for what living beings do and are, such as growing, repairing, sensing and making more of themselves. Science has no final definition of it.",
+   "example": "A gecko who regrows a tail and a seed that sprouts are both alive, though they look very different.",
+   "art": "A gecko, a seed and a person standing together."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Which Piece Regrows Test: base, middle or top of an onion?",
+   "mins": 68,
+   "days": 8,
+   "question": "If you cut an onion into three slices, base, middle and top, which slice grows new roots and green leaves, and which does not? What does this show about what a body needs to rebuild a lost part?",
+   "predict": "Before you cut, guess which slices will grow roots and which will grow leaves. Say why you think so.",
+   "fair_test": "Two onions are cut the same way into a base slice, a middle slice and a top slice, each about 2 centimetres thick. Each slice stands in the same shallow water, about half a centimetre deep, in the same place near a window and out of strong sun. The water is changed every day. The only thing that differs is which part of the onion the slice came from. Two onions give two of each, so that one failure does not end the test.",
+   "results_table": [
+    "Slice",
+    "Day 4: roots seen (yes or no)",
+    "Day 8: longest root (millimetres)",
+    "Day 8: new green leaf (yes or no, height in millimetres)",
+    "Smelly or slimy (yes or no)"
+   ],
+   "record": "Fill in the table for each of the six slices on day 4 and day 8. Take a photo of each slice on day 8. Then write three sentences: what I think, what I saw, why. Say what the carrot test showed too.",
+   "context": "In this investigation you cut onions into three kinds of slice and stand them in water for eight days. You find out which part can rebuild roots and leaves, and what that says about how bodies rebuild.",
+   "safety": "A grown-up does all the cutting, with a sharp knife on a board, and washes hands after handling onions. Do not eat any slice afterwards. Throw the slices into a compost bin or the rubbish when the test ends.",
+   "materials": [
+    {
+     "item": "2 onions, ideally ones that already show a small green tip",
+     "qty": 2,
+     "buy": "b-onion"
+    },
+    {
+     "item": "3 steel bowls or small plates with a rim",
+     "qty": 3
+    },
+    {
+     "item": "a carrot with its green top end, for the backup",
+     "qty": 1,
+     "buy": "b-carrot"
+    },
+    {
+     "item": "a ruler with millimetres",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "paper tags and a pen to label each slice",
+     "qty": 1,
+     "buy": "b-tags"
+    },
+    {
+     "item": "a sunny windowsill that does not get strong direct sun",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "An onion on a board with two cuts across it and three labelled slices.",
+     "caption": "1. A grown-up cuts each onion across into 3 slices: the base with the root plate, the middle and the top with the tip."
+    },
+    {
+     "art": "Three steel bowls each holding one slice in shallow water.",
+     "caption": "2. Stand each slice in half a centimetre of water, with the side nearest the roots downward."
+    },
+    {
+     "art": "A child pouring fresh water into a bowl beside a window.",
+     "caption": "3. Change the water every day and look for roots and leaves."
+    },
+    {
+     "art": "A child measuring a root with a ruler.",
+     "caption": "4. On day 8, measure roots and leaves and fill in the table."
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 18,
+     "what": "A grown-up cuts two onions into base, middle and top slices and a carrot into two pieces. Set up the bowls, label them and write your guess."
+    },
+    {
+     "day": 2,
+     "mins": 5,
+     "what": "Change the water. Look for any change and write it down."
+    },
+    {
+     "day": 3,
+     "mins": 5,
+     "what": "Change the water. Look for roots. Throw away any slice that smells or turns slimy."
+    },
+    {
+     "day": 4,
+     "mins": 5,
+     "what": "Change the water. Write whether roots are visible on each slice."
+    },
+    {
+     "day": 5,
+     "mins": 5,
+     "what": "Change the water. Write what you see."
+    },
+    {
+     "day": 6,
+     "mins": 5,
+     "what": "Change the water. Write what you see."
+    },
+    {
+     "day": 7,
+     "mins": 5,
+     "what": "Change the water. Measure the longest root if there is one."
+    },
+    {
+     "day": 8,
+     "mins": 20,
+     "what": "Measure every root and leaf, take photos, fill in the table and write the three sentences."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 8,
+     "do": "A grown-up cuts two onions across into 3 slices each, about 2 centimetres thick: a base slice with the flat root plate, a middle slice and a top slice with the tip. The grown-up also cuts the top 2 centimetres off a carrot, from the end where leaves grow. The grown-up cuts a second piece from lower down. Label every piece with a paper tag.",
+     "say": "Which slice do you think will grow roots? Which will grow leaves?",
+     "kid": "Ask a grown-up to cut the onions and the carrot. Label each piece.",
+     "adult": true,
+     "parent": "Onions that already show a green tip regrow most reliably. The carrot is the backup if the onions do nothing."
+    },
+    {
+     "id": "s2",
+     "mins": 6,
+     "do": "Put each slice in a steel bowl with about half a centimetre of water, so the water touches only the bottom. Stand the slice with the side that was nearest the roots downward. Do the same for the carrot top and the carrot piece. Put the bowls on a windowsill out of strong sun. Write your guess.",
+     "say": "Why do we put the same amount of water with each slice?",
+     "kid": "Stand each slice in a little water. Put the bowls near a window.",
+     "adult": false,
+     "parent": "Half a centimetre of water is enough. Too much water makes the slice rot. Keep the bowls out of hot, strong sun."
+    },
+    {
+     "id": "s3",
+     "mins": 4,
+     "do": "Write your guess. Say which slice you think will do best and why. Say what you think each slice has or lacks.",
+     "say": "Which slice has the part that grows roots? Which has something that is missing?",
+     "kid": "Write your guess and your reason.",
+     "adult": false,
+     "parent": "Do not correct the guess. It is a guess."
+    },
+    {
+     "id": "s4",
+     "mins": 30,
+     "do": "On days 2 to 7, spend 5 minutes each day. Pour out the old water and pour in fresh water. Look at each slice. Write what you see. On day 4, write whether roots are seen on each slice. On day 7, measure the longest root. Throw away any slice that smells or turns slimy, and write that down as a result.",
+     "say": "What is new today? Which slice is changing? Is anything going wrong?",
+     "kid": "Change the water each day. Look. Write what you see.",
+     "adult": false,
+     "parent": "In cool weather growth is slower, so allow up to 12 days. A slice that rots is a result and not a failure. Inner rings of the middle slice may push up a little in the first days. That is the growth of leaves already there and not new growth. Say so in the write-up.",
+     "wait": "Leave the slices to grow and check again tomorrow"
+    },
+    {
+     "id": "s5",
+     "mins": 12,
+     "do": "On day 8, measure the longest root and the tallest new green leaf on every slice in millimetres. Take a photo of each slice. Fill in the table. Do the same for the carrot top and the carrot piece.",
+     "say": "Which slice grew roots? Which grew new leaves? Which did nothing?",
+     "kid": "Measure each root and leaf. Fill in the table.",
+     "adult": false,
+     "parent": "The base slice usually grows roots and leaves, and the middle and top slices usually do not. The result can differ from onion to onion, and a different result is still a result. The carrot top usually grows new leaves within a week while the lower piece does not."
+    },
+    {
+     "id": "s6",
+     "mins": 8,
+     "do": "Write the three sentences: what I think, what I saw, why. Then say what this test cannot tell you. The onion is a loose model. A plant regrows from growing points, and an animal regrows from stem cells, so the two are alike only in outline. Say what you would test next.",
+     "say": "What do the onion's growing cells have that the other slices lack? What would you test next?",
+     "kid": "Write what you think, what you saw and why.",
+     "adult": false,
+     "parent": "This is a model of the idea that some cells keep their options open. People are not onions. The test does not show how any treatment works. Put the slices in compost afterwards, and do not eat them.",
+     "think": "If one piece of a living being can rebuild the whole, and another piece cannot, what is different about the two pieces?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The Pass-the-Germ Village: how many protected houses stop an outbreak?",
+   "mins": 25,
+   "days": 1,
+   "question": "A germ passes from house to house. How many protected houses does a village need before the germ stops reaching most of the others?",
+   "predict": "Guess how many of the 24 houses must be protected before most of the others are safe. Say why you think so.",
+   "fair_test": "The same grid of 24 houses is used each time. Protected houses are chosen by drawing numbered chits from a cup, so nobody chooses them. The germ starts at a house that was not protected, chosen by drawing one more chit. The germ passes only between houses that touch along a side. The only thing that changes is the number of protected houses: 0, 6, 12 and 18. Each number is tried 3 times, except 0, which is tried once.",
+   "results_table": [
+    "Protected houses",
+    "Try",
+    "Houses the germ reached",
+    "Unprotected houses the germ never reached"
+   ],
+   "record": "Fill in the table for 10 runs. Find the average number of houses the germ reached for 6, 12 and 18 protected houses. Then write three sentences: what I think, what I saw, why.",
+   "context": "In this investigation you play out a germ passing through a village of 24 houses on paper, with different numbers of protected houses. You find out how a protected group shields the people who are not protected.",
+   "materials": [
+    {
+     "item": "a sheet of paper with a grid of 4 rows and 6 columns, 24 boxes numbered 1 to 24",
+     "qty": 1
+    },
+    {
+     "item": "24 paper chits numbered 1 to 24 in a cup or bowl",
+     "qty": 24,
+     "buy": "b-chits"
+    },
+    {
+     "item": "two coloured pencils, one for protected houses and one for houses the germ reached",
+     "qty": 2,
+     "buy": "b-pencils"
+    },
+    {
+     "item": "a pencil and a copy of the results table",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A grid of 24 numbered boxes on paper.",
+     "caption": "1. Draw a grid of 4 rows and 6 columns and number the boxes 1 to 24. Each box is a house."
+    },
+    {
+     "art": "A hand drawing a chit from a cup beside a grid with a few blue boxes.",
+     "caption": "2. Draw chits from the cup. Colour that many houses blue. These are protected."
+    },
+    {
+     "art": "A grid with blue protected houses and a spreading red patch.",
+     "caption": "3. Draw one more chit for the start. Colour that house and its touching unprotected neighbours red, round by round."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Draw the grid and number the boxes 1 to 24. Make 24 chits numbered 1 to 24 and put them in a cup. Write your guess. Explain the rule: the germ passes only between houses that touch along a side, and never into a protected house.",
+     "say": "Why can a germ not pass into a protected house?",
+     "kid": "Draw the grid. Make the chits. Write your guess.",
+     "adult": false,
+     "parent": "This is a model. Real germs also pass through crowds, markets and buses, so real villages are more tangled than a grid."
+    },
+    {
+     "id": "s2",
+     "mins": 5,
+     "do": "Try 0 protected houses. Draw one chit for the start. Colour that house red. Then colour all touching houses red, round by round, until the grid is full. Count the houses reached.",
+     "say": "What happens when nobody is protected?",
+     "kid": "Try with no protected houses. Count the red boxes.",
+     "adult": false,
+     "parent": "With 0 protected houses the germ always reaches all 24, so one try is enough."
+    },
+    {
+     "id": "s3",
+     "mins": 9,
+     "do": "Try 6 protected houses three times. Each time, draw 6 chits and colour those houses blue. Draw one more chit for the start, and draw again if it is a blue house. Spread the germ round by round into touching unprotected houses. Count the red houses and the unprotected houses never reached. Then do the same with 12 and with 18 protected houses.",
+     "say": "What happens to the unprotected houses? Does the germ spread the same way each time?",
+     "kid": "Draw protected houses. Draw a start. Spread the germ. Count.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the germ reach fewer houses when more are protected?",
+       "good": [
+        "Protected houses block the path.",
+        "Fewer unprotected houses touch each other in a row, so there is less room to spread."
+       ]
+      }
+     ],
+     "parent": "Typical results: about 16 of the 18 unprotected houses with 6 protected, about 6 of 12 with 12 protected and about 2 of 6 with 18 protected. A single try can differ a lot, which is why each number is tried three times."
+    },
+    {
+     "id": "s4",
+     "mins": 6,
+     "do": "Work out the average number of houses reached for 6, 12 and 18 protected houses. Add the three counts and divide by three. Write three sentences: what I think, what I saw, why. Say what this model leaves out.",
+     "say": "Which number of protected houses gave the smallest average? What does a real village have that this grid does not?",
+     "kid": "Find the average for each number. Write what you think, what you saw and why.",
+     "adult": false,
+     "parent": "Averages smooth out the luck of the draw. The model leaves out crowds, travel and germs that live in soil or water, which community protection does not stop.",
+     "think": "Who is protected when a house is not vaccinated but its neighbours are?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Find a match: why a transplant needs a close match",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you give made-up people three coloured marker dots and look for people whose dots all match. You find out why a donor with markers close to yours is hard to find.",
+   "materials": [
+    {
+     "item": "12 small paper cards",
+     "qty": 12
+    },
+    {
+     "item": "4 coloured pencils (red, blue, green, yellow)",
+     "qty": 4,
+     "buy": "b-pencils"
+    },
+    {
+     "item": "a six-sided die, or 4 numbered chits in a cup",
+     "qty": 1,
+     "buy": "b-die"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Make 12 made-up people with three marker dots each, and look for matching people."
+    }
+   ],
+   "record": "A list of the 12 cards with their three dots. Mark the pairs that match in all 3 dots, in 2 dots and in 1 dot.",
+   "setup": [
+    {
+     "art": "Twelve small cards each with three coloured dots.",
+     "caption": "1. Make 12 cards. On each, draw 3 dots in a row, each in one of 4 colours chosen by a die roll."
+    },
+    {
+     "art": "Cards laid in rows with two matching cards circled.",
+     "caption": "2. Lay the cards out. Look for any two cards with all 3 dots the same."
+    },
+    {
+     "art": "A tally chart with three rows.",
+     "caption": "3. Count the pairs that match in 3, 2 and 1 dots."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 10,
+     "do": "Make 12 cards. For each dot, roll the die: 1 is red, 2 is blue, 3 is green, 4 is yellow. If you roll 5 or 6, roll again. Draw three dots on each card, one for each roll. Each card is a made-up person and each dot is one marker molecule.",
+     "say": "How many cards do you think will match in all three dots?",
+     "kid": "Make 12 cards with 3 dots each. Roll the die for each dot.",
+     "adult": false,
+     "parent": "Each person's real markers are far more varied than three dots, so real matches are even rarer. Never use real people's markers."
+    },
+    {
+     "id": "a1s2",
+     "mins": 6,
+     "do": "Lay out the cards. Look for pairs that match in all three dots, in two dots and in one dot. Write the numbers of pairs.",
+     "say": "How many pairs match in all 3? How many in 2? How many in 1?",
+     "kid": "Find the pairs that match. Count them.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why are pairs that match in all three dots rare?",
+       "good": [
+        "Each dot has 4 colours, and 4 × 4 × 4 = 64 different cards are possible.",
+        "A full match needs the same colour three times."
+       ]
+      }
+     ],
+     "parent": "With 12 cards there are 66 pairs, and a full match is expected in about 1 pair in 64. Most groups find none or one, and more partial matches."
+    },
+    {
+     "id": "a1s3",
+     "mins": 4,
+     "do": "Say what this means for a person who needs a new kidney. A donor with all markers the same is rare, except for an identical twin. So medicines are used to hold back the immune system.",
+     "say": "If full matches are rare, what can doctors do?",
+     "kid": "Say why a donor with all markers the same is hard to find.",
+     "adult": false,
+     "parent": "This is a simple model of why rejection is a problem. It does not describe how doctors choose donors.",
+     "think": "Is a nearly matching organ still a risk? Who decides how much risk to accept?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Memory makes the second time faster: two graphs of the defence",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you draw two graphs of how fast the immune system responds, the first time it meets a germ and the second time. You find out what memory changes.",
+   "materials": [
+    {
+     "item": "plain or graph paper",
+     "qty": 1,
+     "buy": "b-graph"
+    },
+    {
+     "item": "two coloured pencils",
+     "qty": 2,
+     "buy": "b-pencils"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Draw the first-meeting graph, then the second-meeting graph, and compare."
+    }
+   ],
+   "record": "Two graphs on one sheet, drawn in two colours, with a short label for each.",
+   "setup": [
+    {
+     "art": "A blank graph with days and defending cells labelled.",
+     "caption": "1. Draw an axis with days along the bottom and the number of defending cells up the side."
+    },
+    {
+     "art": "A graph with a late, slow rising line in blue.",
+     "caption": "2. Draw the first meeting: a late, slow rise over about 10 days."
+    },
+    {
+     "art": "The same graph with a fast, tall rising line in red.",
+     "caption": "3. Draw the second meeting: a fast, tall rise in about 3 days."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "Draw the axes. Say what is on each. Draw the first meeting with a germ: the line stays low for several days and then rises slowly to a modest height by about day 10, and falls again.",
+     "say": "Why might the first response be slow?",
+     "kid": "Draw the first-meeting line in one colour.",
+     "adult": false,
+     "parent": "The exact days vary. A first response takes days because the immune cells must work out which cells fit the new germ."
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "Draw the second meeting in another colour on the same axes. The line rises within about 2 or 3 days and rises higher. Say what the memory cells do.",
+     "say": "What is different about the second line? What did memory change?",
+     "kid": "Draw the second-meeting line in a different colour.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does the second line show?",
+       "good": [
+        "The response is faster and larger because memory cells recognise the germ.",
+        "The body is ready sooner, so a germ has less time to spread."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s3",
+     "mins": 4,
+     "do": "Say how a vaccine uses this. A vaccine gives the first meeting with a harmless form of the germ. Then the real germ meets a body that is ready.",
+     "say": "What does a vaccine do to the first line?",
+     "kid": "Say what a vaccine changes in the graphs.",
+     "adult": false,
+     "parent": "This is a simple sketch. Scientists still do not fully know why immune memory lasts for life after some vaccines and fades after others.",
+     "think": "If memory lasts a lifetime after some vaccines and fades after others, what would you want to find out?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "How old is each part? A strip of body turnover",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you make a strip that shows how quickly parts of your body are replaced. You find out that most of the body is much younger than you are.",
+   "materials": [
+    {
+     "item": "a long strip of paper, about 60 centimetres",
+     "qty": 1
+    },
+    {
+     "item": "a ruler and coloured pencils",
+     "qty": 1,
+     "buy": "b-pencils"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Make a strip with a mark for each body part and how fast it is replaced."
+    }
+   ],
+   "record": "A paper strip with five marks: gut lining, skin surface, blood, bone and heart muscle, ordered from fastest to slowest replaced.",
+   "setup": [
+    {
+     "art": "A paper strip with the word fast at the left and slow at the right.",
+     "caption": "1. Lay the strip and mark one end 'fast' and the other 'slow'."
+    },
+    {
+     "art": "Five pictures placed along the strip.",
+     "caption": "2. Put the gut lining, skin surface, blood, bone and heart muscle on the strip in the order you guess."
+    },
+    {
+     "art": "A child moving one picture on the strip.",
+     "caption": "3. Check with the lesson and move any that are wrong."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 6,
+     "do": "Write the five parts on small pieces of paper: gut lining, outer skin, blood cells, bone, heart muscle. Put them along the strip from the fastest replaced to the slowest, as you guess.",
+     "say": "Which part do you think is replaced fastest? Which slowest?",
+     "kid": "Put the five parts in order from fastest to slowest.",
+     "adult": false,
+     "parent": "Let the child guess before looking anything up."
+    },
+    {
+     "id": "a3s2",
+     "mins": 6,
+     "do": "Check your order. The gut lining is replaced every few days, the outer skin about once a month and blood cells all the time. Bone is rebuilt slowly over years. Heart muscle is replaced very slowly. Move any piece that was wrong.",
+     "say": "Which piece did you move? What surprised you?",
+     "kid": "Check your order and move any part that was wrong.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "If most of your cells are younger than you, in what sense are you the same person?",
+       "good": [
+        "The pattern carries on while the material is replaced.",
+        "A person is more than a set of cells."
+       ]
+      }
+     ],
+     "parent": "The ordering is a guide. Exact turnover times differ between people and the sources give ranges."
+    },
+    {
+     "id": "a3s3",
+     "mins": 3,
+     "do": "Say what this shows. Your body repairs and replaces itself every day, and the repair has limits.",
+     "say": "What can the body not regrow? Why might that be?",
+     "kid": "Say one part that the body cannot regrow.",
+     "adult": false,
+     "parent": "Some brain and heart cells are very long-lived, and scientists still study how much new growth there is.",
+     "think": "Which part of your body do you think is the oldest, and why?"
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Where does it belong? A card game of 24 treatments",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a card game in which players sort 24 treatments into three groups: in use today, being tested in people and only an idea so far. You find out how scientists tell the difference between a treatment, a trial and a hope.",
+   "setup": [
+    {
+     "art": "Twenty-four cards on a table, some face up and some face down.",
+     "caption": "1. Cut out the 24 cards. Each has a treatment on the front and its group on the back."
+    },
+    {
+     "art": "Three sheets of paper with the three group names.",
+     "caption": "2. Lay out three mats on the table: In use today, Being tested in people and Only an idea so far."
+    },
+    {
+     "art": "A child placing a card on a mat while another child watches.",
+     "caption": "3. Take turns to draw a card, say which mat it belongs on and why, then turn it over to check."
+    }
+   ],
+   "rules": [
+    "Write three labels on three sheets of paper and lay them on the table: In use today, Being tested in people, and Only an idea so far.",
+    "Shuffle the 24 cards and put them face down in a pile.",
+    "On your turn, draw a card and read only the front. Say which mat it belongs on, and say a reason out loud.",
+    "Turn the card over and read its group. If your mat matches the back, keep the card on that mat and take 1 point.",
+    "If your mat does not match, put the card on the tricky pile. Nobody takes a point for it.",
+    "Any other player may challenge your reason with a different one, before the card is turned over. If the challenger is right when the card is turned over, the challenger takes the point instead.",
+    "The back shows where a treatment stood when this lesson was written, and the groups can change as science moves on. Say so aloud when a card might move.",
+    "The game ends when the draw pile is empty. Each player has had the same number of turns: 12 with 2 players, 8 with 3 players or 6 with 4 players.",
+    "At the end, read the tricky pile together and say what makes each one hard to place.",
+    "The player with the most points wins. If there is a tie, the tied players share the win."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 24 cards. Write the three mat names on three sheets of paper. Shuffle the cards and make the draw pile.",
+     "say": "What do you think is the difference between being used and being tested?",
+     "kid": "Cut out the cards. Make the three mats.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. The groups describe where each treatment stood when the lesson was written. Medicine moves fast, so a treatment may have changed group. Never use this game to give health advice."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Take turns. Draw a card, say which mat it belongs on, give a reason, then turn it over. Another player may challenge with a different reason before the card is turned.",
+     "say": "Why do you think this one belongs there? What would make you move it?",
+     "kid": "Draw. Say where it goes and why. Turn it over.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is the difference between a treatment in use and a treatment being tested?",
+       "good": [
+        "A treatment in use has been tested in many people and approved. One being tested is still being checked for safety and benefit.",
+        "A trial asks if it works and is safe before it is given widely."
+       ]
+      }
+     ],
+     "parent": "Praise the reasoning and not only the answer."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Read the tricky pile together. For each card, say why it was hard to place. Add up the points.",
+     "say": "Which card was hardest? What would you want to find out about it?",
+     "kid": "Read the tricky pile. Say why each one was hard.",
+     "adult": false,
+     "think": "How would you know when a treatment moves from being tested to being in use?"
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 treatment cards, front and back",
+     "items": [
+      {
+       "f": "A vaccine for measles given to children",
+       "b": "In use today. This is widely used."
+      },
+      {
+       "f": "Drops of polio vaccine given by mouth",
+       "b": "In use today. These are widely used in India."
+      },
+      {
+       "f": "A skin graft from a person's own thigh onto a burn",
+       "b": "In use today. Surgeons use this often."
+      },
+      {
+       "f": "A plastic lens placed in an eye with a clouded lens",
+       "b": "In use today. Surgeons do this widely."
+      },
+      {
+       "f": "A kidney from a living donor placed in a person whose kidneys have failed",
+       "b": "In use today. This is done in many hospitals."
+      },
+      {
+       "f": "An artificial foot such as the Jaipur Foot",
+       "b": "In use today. It is made and fitted in India and elsewhere."
+      },
+      {
+       "f": "A bone marrow transplant",
+       "b": "In use today. This is a stem cell treatment used for some blood diseases."
+      },
+      {
+       "f": "A cochlear implant for hearing",
+       "b": "In use today. Many people use these."
+      },
+      {
+       "f": "Sheets of skin grown from a few of a person's own cells",
+       "b": "In use today. This has been used for burns since the 1980s."
+      },
+      {
+       "f": "A heart pacemaker",
+       "b": "In use today. It gives a small pulse to start each beat."
+      },
+      {
+       "f": "Rotavac drops for babies against a virus that causes diarrhoea",
+       "b": "In use today. It was made in India."
+      },
+      {
+       "f": "A vaccine for hepatitis B made with yeast",
+       "b": "In use today. It uses one surface protein of the virus."
+      },
+      {
+       "f": "A cancer treatment that retrains a person's own immune cells with a new gene",
+       "b": "In use today. It is used in some places, and costs a great deal."
+      },
+      {
+       "f": "A treatment that mends a gene in a person's blood stem cells in sickle cell disease",
+       "b": "In use today. It is approved in some countries and is very costly."
+      },
+      {
+       "f": "A kidney from a pig, with edited genes, placed in a person",
+       "b": "Being tested in people. This has been tried in only a few patients."
+      },
+      {
+       "f": "Viruses that kill bacteria, used against infections that antibiotics cannot treat",
+       "b": "Being tested in people. These are used in trials and special cases."
+      },
+      {
+       "f": "A device that carries signals past a spinal cord injury",
+       "b": "Being tested in people. It is in early trials."
+      },
+      {
+       "f": "Tiny organ-like clumps grown from a patient's cells, to test which medicine fits",
+       "b": "Being tested in people. This is in early clinical work."
+      },
+      {
+       "f": "Printing living tissue layer by layer for repair",
+       "b": "Being tested in people. Small pieces have been made, and use in people is early."
+      },
+      {
+       "f": "Growing a whole new kidney in a dish from a person's own cells",
+       "b": "Only an idea so far. Tiny clumps can be grown, but a whole kidney cannot yet."
+      },
+      {
+       "f": "Regrowing a lost finger",
+       "b": "Only an idea so far. A young child's fingertip can sometimes regrow, and no one regrows a whole finger."
+      },
+      {
+       "f": "A lens that lets a healthy person see in the dark",
+       "b": "Only an idea so far. This is enhancement, and does not exist."
+      },
+      {
+       "f": "One shot that protects against every cold",
+       "b": "Only an idea so far. More than a hundred different viruses cause colds."
+      },
+      {
+       "f": "Replacing every body part so that a person lives for ever",
+       "b": "Only an idea so far. This is an idea, and scientists and thinkers disagree about it."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a column for each player and a tally of cards placed correctly",
+     "items": [
+      "Player name and tally marks for each card placed correctly.",
+      "Tricky pile: write the cards that were wrongly placed and the reason."
+     ]
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Who can get it? Following one treatment from the laboratory to people",
+   "days": 5,
+   "mins": 75,
+   "context": "In this project you follow one treatment from the laboratory to people and find out who can get it. You find out how cost, distance and rules decide whether a treatment helps.",
+   "materials": [
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a phone or a library to look things up with a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "coloured pencils",
+     "qty": 1,
+     "buy": "b-pencils"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Choose one treatment from this lesson, such as a polio vaccine, a plastic eye lens or the Jaipur Foot. Write what it does."
+    },
+    {
+     "day": 2,
+     "mins": 15,
+     "what": "With a grown-up, look up who made it and where in India it is made or fitted."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Find out how it reaches people: who gives it, where, and whether it is free."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "List who might be left out, and what would help them."
+    },
+    {
+     "day": 5,
+     "mins": 15,
+     "what": "Make a one-page chart from the laboratory to the person, with the gaps marked."
+    }
+   ],
+   "record": "A one-page chart of the treatment's journey with a box for each step, and a note about who might be left out and what could help.",
+   "setup": [
+    {
+     "art": "A page with a drawing of an eye lens in the middle.",
+     "caption": "1. Choose one treatment from the lesson and draw it in the middle of a page."
+    },
+    {
+     "art": "A page with four boxes joined by arrows.",
+     "caption": "2. Add boxes for who invented it, who makes it, who gives it and who pays for it."
+    },
+    {
+     "art": "A page with a red mark on one box and a note beside it.",
+     "caption": "3. Mark where a person might be left out, and what would help."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Choose one treatment, such as an oral polio vaccine, a plastic eye lens, the Jaipur Foot or a hearing implant. Write what it does and who first made it.",
+     "say": "Why did you choose this treatment? Who needs it?",
+     "kid": "Choose one treatment. Write what it does.",
+     "adult": false,
+     "parent": "Never ask the child about their own health or family. Use only public information about treatments and organisations."
+    },
+    {
+     "id": "p1s2",
+     "mins": 30,
+     "do": "On days 2 and 3, look up with a grown-up where the treatment is made and fitted in India. Find how it reaches people and whether it is free. Write each answer in your notebook, with the source.",
+     "say": "Where is it made? Who gives it? Who pays?",
+     "kid": "Look up where it is made and who gives it. Write the answer.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What might stop a person from getting the treatment?",
+       "good": [
+        "Cost, distance, or not knowing it exists.",
+        "Not enough trained people or supplies."
+       ]
+      }
+     ],
+     "parent": "Use sources that you trust, such as a hospital or health ministry page. Prices change, so write the date."
+    },
+    {
+     "id": "p1s3",
+     "mins": 30,
+     "do": "On days 4 and 5, list who might be left out and what could help, such as free camps, lower prices or training more people. Draw the one-page chart.",
+     "say": "Who is left out? What would you change first?",
+     "kid": "List who is left out. Draw the chart.",
+     "adult": false,
+     "parent": "Examples: the Jaipur Foot is fitted free of charge, and Aravind Eye Hospital in Madurai set up lens-making and free surgery for many patients. These are ways to widen access.",
+     "think": "If a treatment works but few people can reach it, has the treatment succeeded?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A grip for a hand that cannot pinch: design a pencil holder from home things",
+   "mins": 35,
+   "context": "This is a design problem. Some people cannot pinch a pencil or spoon, and good designs fit the life the person leads. You design a grip from things at home and test it.",
+   "problem": "Design a grip that lets a person who cannot pinch hold a pencil and write a short line, using things you find at home. Design it with the person who will use it, and not only for them. There is more than one good answer.",
+   "constraints": [
+    "Use only things found at home, such as clay or dough, cardboard, foam, rubber bands, tape and cloth.",
+    "Test it with a thick sock or soft glove on the writing hand, so that fingers cannot pinch.",
+    "Write the same short line three times with each design and compare how readable it is.",
+    "The grip must be safe and comfortable and must not hurt the hand."
+   ],
+   "materials": [
+    "plasticine, clay or dough",
+    "cardboard, foam, a sponge and rubber bands",
+    "clear tape and cloth strips",
+    "a thick sock or soft glove",
+    "a pencil, paper and a ruler"
+   ],
+   "setup": [
+    {
+     "art": "A child holding a pencil with a thick sock on the writing hand.",
+     "caption": "1. Put on a thick sock or soft glove. Try to write your name with a pencil."
+    },
+    {
+     "art": "A pencil with a lump of clay shaped around it.",
+     "caption": "2. Make a grip from clay, foam or cardboard that the sock hand can hold."
+    },
+    {
+     "art": "Two handwriting samples side by side, one neat and one scribbled.",
+     "caption": "3. Write the same line with the grip and compare it with writing without the grip."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 7,
+     "do": "Put on a thick sock or soft glove. Try to write your name with a plain pencil. Notice what is hard. Do this kindly: it is a test of the design, and not a way to copy a person's life.",
+     "say": "What is hardest? What part of the hand does the work when you pinch?",
+     "kid": "Wear a sock on the writing hand. Try to write your name.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What part of writing is hard with the sock on?",
+       "good": [
+        "Holding the pencil still.",
+        "Pressing down with control."
+       ]
+      }
+     ],
+     "parent": "Say clearly that this is a design test. Many people write and make things in many ways, and a person who cannot pinch is not less able."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Try the usual fixes. Wrap clay or a foam ball round the pencil to make it fatter. Fix the pencil to a flat piece of cardboard with a rubber band. Test each fix by writing the same line three times.",
+     "say": "Which fix gave the clearest line?",
+     "kid": "Try a fat grip and a rubber-band grip. Write a line with each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a fatter pencil help a hand that cannot pinch?",
+       "good": [
+        "A fat shape can be held with the whole hand, so pinching is not needed.",
+        "It gives more surface to hold."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 12,
+     "do": "Try creative fixes. Make a loop of cloth that slides over the hand and holds the pencil. Make a clay shape that fits the palm and holds the pencil upright. Fix the pencil to a wide strap on the wrist. Test each one.",
+     "say": "What would make a design easier to use all day?",
+     "kid": "Try a cloth loop or a palm shape. Write a line with it.",
+     "adult": false,
+     "parent": "A design that fits a person's life is more useful than one that is only clever. The Jaipur Foot, designed to let a person walk on uneven ground and squat, is an example."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 6,
+     "do": "Choose your best design. Say who it works for, and what the person who uses it would change. Ask a real user, if you can, what they would like to try.",
+     "say": "What would the person who uses it want to change?",
+     "kid": "Choose your best design. Say what you would ask a user.",
+     "adult": false,
+     "think": "If you made the grip for someone, how would you know if it fits their life?"
+    }
+   ],
+   "general": [
+    "Make the pencil thicker with clay, foam or tape.",
+    "Fix the pencil to a cardboard strip held in the palm.",
+    "Use a rubber band to keep the pencil against the hand."
+   ],
+   "creative": [
+    "Make a cloth loop that slides over the hand and holds the pencil upright.",
+    "Cast a palm-shaped holder from clay that fits one person's hand.",
+    "Hold the pencil with a strap from the wrist, so that the arm does the work."
+   ],
+   "your_turn": "Design a grip for another tool, such as a spoon or a toothbrush. Whose life will it fit? What would you ask the person who will use it?"
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Repair, immune memory, vaccines and replacing parts (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can say how a body repairs itself, how a vaccine uses memory, and how a lost part can be replaced.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which is true of the cells in your body?",
+     "opts": [
+      "You keep every cell from birth",
+      "Many wear out and are replaced all the time",
+      "Cells never repair themselves"
+     ],
+     "a": 1,
+     "why": "Skin, gut and blood cells are replaced again and again. Your body is rebuilt as you live in it.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A scar is a quick patch and not a full rebuild of the lost skin.",
+     "a": true,
+     "why": "True. A scar closes a wound fast, but it does not have the full form and working of the original skin.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a person usually have chickenpox only once?",
+     "opts": [
+      "The germ is gone from the world",
+      "The body grows a new skin",
+      "Memory cells recognise the germ and respond fast"
+     ],
+     "a": 2,
+     "why": "The immune system keeps long-lived memory cells that respond faster to a germ the body has met.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "A vaccine shows the immune system a harmless form or part of a ____.",
+     "a": [
+      "germ"
+     ],
+     "why": "The body builds memory without having the disease, so the real germ meets a body that is ready.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each into the kind of vaccine it is.",
+     "cats": [
+      "Weakened germ",
+      "One part of a germ",
+      "Instructions for cells"
+     ],
+     "items": [
+      [
+       "a germ changed to be harmless",
+       "Weakened germ"
+      ],
+      [
+       "a protein from the outside of a virus",
+       "One part of a germ"
+      ],
+      [
+       "a message that tells cells to make one germ part",
+       "Instructions for cells"
+      ],
+      [
+       "polio drops given by mouth",
+       "Weakened germ"
+      ],
+      [
+       "a surface protein grown in yeast",
+       "One part of a germ"
+      ]
+     ],
+     "a": "as given",
+     "why": "Vaccines differ in what they show the body. They all train the immune system without the disease.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A baby is too young for a vaccine. When is the baby safer?",
+     "opts": [
+      "When most people around the baby are immune",
+      "When the baby stays warm",
+      "When nobody goes out"
+     ],
+     "a": 0,
+     "why": "A germ finds fewer paths to the baby if most of the people around are immune. This is community protection.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of how a vaccine protects in order.",
+     "a": [
+      "The body is shown a harmless part of a germ",
+      "Immune cells respond and make memory cells",
+      "Memory cells stay in the body",
+      "The real germ arrives and is stopped fast"
+     ],
+     "why": "A vaccine gives the first meeting safely, so the real meeting later is a second one.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each word to its meaning.",
+     "pairs": [
+      [
+       "prosthesis",
+       "a made part that replaces a missing part"
+      ],
+      [
+       "implant",
+       "a made part placed inside the body"
+      ],
+      [
+       "transplant",
+       "a living organ moved from a donor"
+      ],
+      [
+       "donor",
+       "a person who gives an organ or blood"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each word is one way that medicine replaces something the body cannot rebuild.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Why does a body attack an organ from another person?",
+     "lines": 3,
+     "a": "The cells of the organ carry marker molecules that differ from the person's own. The immune system sees them as coming from another body and attacks.",
+     "why": "A strong answer says that markers differ and the immune system treats the organ as foreign.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A kidney from an identical twin is not rejected.",
+     "a": true,
+     "why": "True. Identical twins have the same markers, so the immune system sees the organ as its own.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw two lines on one graph: the immune response the first time and the second time a germ arrives.",
+     "a": "One line low and slow rising, one line fast and taller. Days along the bottom and defending cells up the side.",
+     "why": "Memory makes the second response faster and bigger.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Is taking a vaccine something you do for yourself or for others?",
+     "views": [
+      {
+       "who": "A person who thinks of her own health (an imagined view)",
+       "says": "I take a vaccine to protect myself from an illness."
+      },
+      {
+       "who": "A person who thinks of the people around her (an imagined view)",
+       "says": "A vaccine also protects babies and others who cannot be vaccinated."
+      }
+     ],
+     "ask": "Can both views be true at once?",
+     "a": "Answers vary. A strong answer says that both are true, and that protection for others works only when many people are protected.",
+     "why": "A vaccine protects the person and, when many people are protected, the people who cannot be vaccinated too.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A village has 50 houses, and 40 are protected. What percentage are protected?",
+     "a": "80",
+     "why": "40 ÷ 50 = 0.8, which is 80 out of 100.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "In rebuilding a nose, why does a surgeon keep the skin flap joined at one end?",
+     "opts": [
+      "So that it stays warm",
+      "So that its blood supply continues",
+      "So that it can be removed easily"
+     ],
+     "a": 1,
+     "why": "A flap that stays joined keeps its blood flow, so the cells stay alive until they join the new place.",
+     "outcome": 2
+    },
+    {
+     "t": "odd",
+     "p": "Which is not a made part: a prosthesis, an implant, a scar, a pacemaker?",
+     "a": "A scar",
+     "why": "A scar is the body's own patch. A prosthesis, an implant and a pacemaker are made by people.",
+     "outcome": 2
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Stem cells, grown tissue, gene therapy and implants (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet checks that you can say what a stem cell is, how tissue and organs can be grown, and how implants and gene treatments work.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "What is a stem cell?",
+     "opts": [
+      "A cell that never divides",
+      "A cell found only in plants",
+      "A cell that can divide and turn into other kinds of cell"
+     ],
+     "a": 2,
+     "why": "A stem cell keeps its options open. It can make more stem cells or become one or more specialised cells.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A bone marrow transplant is a stem cell treatment.",
+     "a": true,
+     "why": "True. Bone marrow holds stem cells that make blood cells, and a transplant gives a person new ones.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each to what it is.",
+     "pairs": [
+      [
+       "stem cell",
+       "a cell that can become other cells"
+      ],
+      [
+       "organoid",
+       "a tiny organ-like clump grown in a dish"
+      ],
+      [
+       "bioprinting",
+       "laying down living cells in layers"
+      ],
+      [
+       "gene therapy",
+       "changing DNA inside a person's cells to treat a disease"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each is a different road to rebuilding or repairing what the body cannot easily repair.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each into in use today, being tested or only an idea.",
+     "cats": [
+      "In use today",
+      "Being tested",
+      "Only an idea"
+     ],
+     "items": [
+      [
+       "skin sheets grown from a person's own cells",
+       "In use today"
+      ],
+      [
+       "a pig kidney placed in a person",
+       "Being tested"
+      ],
+      [
+       "a whole kidney grown in a dish",
+       "Only an idea"
+      ],
+      [
+       "a cochlear implant for hearing",
+       "In use today"
+      ],
+      [
+       "viruses that kill bacteria, used for infections",
+       "Being tested"
+      ]
+     ],
+     "a": "as given",
+     "why": "A treatment moves from an idea to a trial in people, and then, if it works, into use.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Why is a whole kidney harder to grow than a sheet of skin?",
+     "lines": 3,
+     "a": "A kidney is thick, with many kinds of cell in exact patterns and fine blood vessels reaching every cell. Skin is a thin sheet that needs only a few kinds of cell.",
+     "why": "A strong answer mentions thickness, many cell types, exact arrangement and blood supply.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why might phages help when antibiotics no longer work?",
+     "opts": [
+      "They infect and destroy bacteria in a different way",
+      "They are a kind of antibiotic",
+      "They kill every virus"
+     ],
+     "a": 0,
+     "why": "A phage is a virus that infects bacteria. It works in a different way from an antibiotic, so resistance to one may not stop the other.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "In CAR-T therapy, a person's own immune cells are taken out, given a new gene and put back.",
+     "a": true,
+     "why": "True. The new gene helps the immune cells find cancer cells.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of CAR-T therapy in order.",
+     "a": [
+      "Immune cells are taken from the person",
+      "A new gene is added to the cells",
+      "The cells are put back into the person",
+      "The cells find and attack cancer cells"
+     ],
+     "why": "The treatment uses the person's own cells, so the body does not reject them.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Should private clinics be allowed to sell stem cell treatments directly to patients?",
+     "views": [
+      {
+       "who": "A patient with a long illness (an imagined view)",
+       "says": "I should be free to try a treatment that might help me."
+      },
+      {
+       "who": "A scientist who studies trials (an imagined view)",
+       "says": "Treatments need proof first, and untested ones can harm and take money from people."
+      }
+     ],
+     "ask": "What would you want to see before a clinic sells a treatment?",
+     "a": "Answers vary. A strong answer asks for evidence from careful trials, honest information about risks and who checks.",
+     "why": "Both views care about patients. Careful trials are how doctors learn if a treatment works and is safe.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "A treatment costs 2 crore rupees for one person. A fund of 10 crore can pay for how many people?",
+     "a": "5",
+     "why": "10 ÷ 2 = 5 people.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw how a cochlear implant carries sound to a nerve, from a microphone to the brain.",
+     "a": "A microphone, a wire into the inner ear, a nerve and the brain, with arrows showing the signal passing along.",
+     "why": "An implant turns sound into small pulses that the hearing nerve can carry.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why can a machine be joined to a nerve?",
+     "opts": [
+      "Nerves are made of metal",
+      "Nerves carry signals as tiny electrical pulses",
+      "Machines are alive"
+     ],
+     "a": 1,
+     "why": "A machine can detect or make tiny pulses, so it can pass signals to and from a nerve.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "A made part placed inside the body, such as a plastic lens, is an ____.",
+     "a": [
+      "implant"
+     ],
+     "why": "An implant is placed inside the body. A prosthesis, such as an artificial foot, replaces a missing part from outside.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "An organoid is a whole working organ ready for a transplant.",
+     "a": false,
+     "why": "False. Organoids are tiny clumps a few millimetres across with some of an organ's structure. A whole grown organ does not yet exist.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Why do doctors test a new treatment in a trial before giving it widely?",
+     "opts": [
+      "To make it more costly",
+      "To keep it secret",
+      "To find out if it works and is safe"
+     ],
+     "a": 2,
+     "why": "A trial compares people who receive a treatment and people who do not, to see whether it helps and what the risks are.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Weighing evidence, fair tests and who gets new medicine (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "context": "This sheet checks that you can weigh a small result, plan a fair test, and discuss who should get new medicine.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A paper reports a link in 12 children. Why should scientists wait for bigger studies?",
+     "opts": [
+      "A small group can show a pattern by chance",
+      "Twelve is always too few",
+      "Children cannot be studied"
+     ],
+     "a": 0,
+     "why": "Small numbers can give odd patterns. Larger studies check whether a link is real.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "What does the onion test not show about people?",
+     "opts": [
+      "That plants can grow",
+      "That water is needed",
+      "How human stem cells work"
+     ],
+     "a": 2,
+     "why": "The onion is a loose model. Plants regrow from growing points and animals regrow from stem cells, so the two are alike only in outline.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Plan a fair test: does an onion base need light to regrow? Say what stays the same.",
+     "lines": 4,
+     "a": "Two onion bases cut the same way, in the same amount of water and the same temperature. One is in a window and one is in a dark cupboard. Compare roots and leaves after 8 days, and repeat with a second onion each.",
+     "why": "A strong answer changes only the light and keeps the onion, water and place the same, and repeats.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Should public money pay for a treatment that costs crores of rupees for one person?",
+     "views": [
+      {
+       "who": "A company that makes treatments (an imagined view)",
+       "says": "High prices pay for the research that made the treatment possible."
+      },
+      {
+       "who": "A campaigner for fair access (an imagined view)",
+       "says": "A treatment that few can pay for has not reached the people who need it."
+      }
+     ],
+     "ask": "What rules could help both sides?",
+     "a": "Answers vary. A strong answer might include lower prices for poorer countries, shared patents or public funding of research.",
+     "why": "Both sides have a point. The world has not agreed, and different countries decide differently.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A treatment that has been approved helps every person who needs it.",
+     "a": false,
+     "why": "False. Cost, distance and rules decide who actually gets a treatment. This question is called access.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "If nobody is protected, each sick person infects 4 others. At least ____ percent must be immune to stop it.",
+     "a": [
+      "75"
+     ],
+     "why": "If 3 in 4 are immune, each sick person infects only 1 other on average, so the spread stops growing. 3 ÷ 4 = 75 percent.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "The line between treatment and ____ is argued.",
+     "a": [
+      "enhancement"
+     ],
+     "why": "Treatment restores health that was lost. Enhancement tries to make a healthy body do more than usual.",
+     "outcome": 5
+    },
+    {
+     "t": "sort",
+     "p": "Sort each into treatment or enhancement.",
+     "cats": [
+      "Treatment",
+      "Enhancement"
+     ],
+     "items": [
+      [
+       "a plastic lens for a clouded eye",
+       "Treatment"
+      ],
+      [
+       "a lens that lets a healthy person see in the dark",
+       "Enhancement"
+      ],
+      [
+       "spectacles for weak sight",
+       "Treatment"
+      ],
+      [
+       "a medicine to make a healthy person stronger than usual",
+       "Enhancement"
+      ]
+     ],
+     "a": "as given",
+     "why": "Treatment restores what was lost. Enhancement goes beyond what a human body usually does.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A medicine helps 3 of 4 volunteers and none of 4 given a dummy pill. Why is this not enough?",
+     "opts": [
+      "Dummy pills always work",
+      "Eight people is too few to rule out chance",
+      "Volunteers cannot be trusted"
+     ],
+     "a": 1,
+     "why": "Small numbers can give odd results by chance. Bigger trials show whether the result is real.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these in order for how a medicine is tested.",
+     "a": [
+      "An idea is tested in a laboratory",
+      "A small trial in people checks safety",
+      "A large trial checks whether it works",
+      "Approval and wide use follow"
+     ],
+     "why": "Each step is bigger and more careful, so problems are found before many people are given the treatment.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw the results table for an onion test with six slices and two checking days.",
+     "a": "A table with a row for each of six slices and columns for day 4 and day 8.",
+     "why": "A table makes it easy to compare what each slice did and to spot a pattern.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "What does antibiotic resistance mean?",
+     "opts": [
+      "The medicine is too strong",
+      "Viruses are all gone",
+      "Bacteria survive a medicine that used to kill them"
+     ],
+     "a": 2,
+     "why": "Bacteria can change so that an antibiotic no longer kills them. This is why new weapons such as phages are studied.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Pig kidneys for people: give one reason someone might support this and one reason someone might question it.",
+     "lines": 3,
+     "a": "A reason to support: there are far fewer human organs than people who need them. A reason to question: raising an animal for an organ raises questions about the animal's life, and there is a risk of rejection and of infections.",
+     "why": "A strong answer gives one fair reason on each side and respects both.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which is not a use of stem cells: bone marrow transplant, skin grown from cells, cochlear implant, or mini-gut?",
+     "a": "A cochlear implant",
+     "why": "A cochlear implant is a made device. The others use cells that can become other kinds of cell.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why can science alone not settle how far repair should go?",
+     "opts": [
+      "Science knows nothing about repair",
+      "It also depends on what people value",
+      "Everyone already agrees"
+     ],
+     "a": 1,
+     "why": "Science can say what is possible. What should be done depends on values such as fairness, safety and what people want.",
+     "outcome": 5
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A scraped knee closes in a few days with new skin. What kind of change is this?",
+   "opts": [
+    "Regeneration of a whole limb",
+    "Repair",
+    "Transplant"
+   ],
+   "a": 1,
+   "why": "The body rebuilt the damaged skin, which is repair. A whole limb growing back would be regeneration.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which statement about regrowth is fair?",
+   "opts": [
+    "People regrow whole limbs",
+    "No animal regrows anything",
+    "Some animals regrow whole parts, and people regrow little"
+   ],
+   "a": 2,
+   "why": "An axolotl can regrow a leg and a person cannot. Scientists are still working out why.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "What does a vaccine use to protect a person?",
+   "opts": [
+    "The immune system's memory",
+    "A medicine that kills germs",
+    "The body's own heat"
+   ],
+   "a": 0,
+   "why": "A vaccine shows the body a harmless form or part of a germ so that memory cells are made without the disease.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why can a vaccinated crowd protect a baby too young for a vaccine?",
+   "opts": [
+    "The baby is given a vaccine too",
+    "The germ dies in a crowd",
+    "A germ finds fewer paths to the baby"
+   ],
+   "a": 2,
+   "why": "When most people around are immune, the germ cannot pass from person to person, so people who are not immune are shielded.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Which kind of vaccine sends the body's cells only a message?",
+   "opts": [
+    "A killed germ",
+    "A messenger RNA vaccine",
+    "A weakened germ"
+   ],
+   "a": 1,
+   "why": "A messenger RNA vaccine tells cells to make one part of a germ. The part then trains the immune system.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why does the body attack an organ from a stranger?",
+   "opts": [
+    "Its marker molecules differ from the person's own",
+    "The organ is too cold",
+    "The organ is too big"
+   ],
+   "a": 0,
+   "why": "Markers on the cells tell the immune system whose cells they are. Different markers look like an invader.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A surgeon moves a flap of skin but keeps it joined at one end. Why?",
+   "opts": [
+    "It stays clean",
+    "It is easier to cut",
+    "The blood supply continues"
+   ],
+   "a": 2,
+   "why": "The joined end keeps blood flowing, so the cells survive until the flap joins its new place.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Which is a made part placed inside the body?",
+   "opts": [
+    "An implant",
+    "A scar",
+    "A donor"
+   ],
+   "a": 0,
+   "why": "A made part inside the body is an implant. A prosthesis replaces a missing part from outside.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "What can a stem cell do?",
+   "opts": [
+    "Only copy itself",
+    "Divide and turn into other kinds of cell",
+    "Only live in plants"
+   ],
+   "a": 1,
+   "why": "A stem cell keeps its options open, making more stem cells or becoming specialised cells.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why are sheets of skin grown from a person's own cells useful?",
+   "opts": [
+    "The person's immune system accepts their own cells",
+    "They are cheaper than all medicines",
+    "They never need a laboratory"
+   ],
+   "a": 0,
+   "why": "Cells from the same person carry the same markers, so there is no rejection.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A treatment has been tried in a few patients and results are still being collected. Where does it belong?",
+   "opts": [
+    "In use today",
+    "Only an idea so far",
+    "Being tested in people"
+   ],
+   "a": 2,
+   "why": "A treatment in early trials is not yet in wide use, and is not only an idea either.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A lens that gives a healthy person sight in the dark is an example of what?",
+   "opts": [
+    "Healing",
+    "Enhancement",
+    "Vaccination"
+   ],
+   "a": 1,
+   "why": "Enhancement tries to make a healthy body do more than usual. Healing restores what was lost.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A treatment costs more than most families could pay. Which question follows?",
+   "opts": [
+    "Who will be able to get it?",
+    "Is it a vaccine?",
+    "Is it new?"
+   ],
+   "a": 0,
+   "why": "A treatment helps only the people it reaches. Cost, distance and rules decide access.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Why do people argue about patents on medicines?",
+   "opts": [
+    "Patents are always unfair",
+    "Patents make medicines free",
+    "They reward inventors and can also keep prices high"
+   ],
+   "a": 2,
+   "why": "A patent gives an inventor the sole right to sell for some years. Some say this pays for research, and others say it limits access.",
+   "outcome": 5
+  }
+ ],
+ "maths": [
+  {
+   "problem": "In the Which Piece Regrows Test, a base slice has a longest root of 12 millimetres on day 4 and 35 millimetres on day 8. How much did the root grow, and how much a day on average between day 4 and day 8?",
+   "answer": "It grew 23 millimetres, which is about 5.75 millimetres a day.",
+   "explain": "35 − 12 = 23 millimetres. The time is 8 − 4 = 4 days. 23 ÷ 4 = 5.75 millimetres a day.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "e1",
+   "context": "This problem uses the numbers from an onion slice to find a growth rate.",
+   "why_maths": "A growth rate is a distance divided by a time, the same sum as a speed, and it lets you compare slices that were measured on different days."
+  },
+  {
+   "problem": "Each sick person infects 4 others if nobody is protected. If 3 out of every 4 people are immune, how many people does each sick person infect on average? What does that number tell you?",
+   "answer": "1 person. If each sick person infects only 1 other, the outbreak does not grow.",
+   "explain": "Each of the 4 people who might be infected is immune with chance 3 in 4, so only 1 in 4 is not immune. 4 × (1 ÷ 4) = 1. One new case for each case means no growth. More than 3 in 4 immune makes it shrink.",
+   "math_unit": "math.fractions.fractions-of-a-whole.L4",
+   "how": "e2",
+   "context": "This problem uses a simple spread number to show how many immune people stop an outbreak.",
+   "why_maths": "The share who must be immune comes from fractions: 1 minus 1 over the spread number. The same idea is behind real vaccine targets."
+  },
+  {
+   "problem": "A stem cell divides into 2 cells every day, and each of those divides again the next day. How many cells are there after 6 days? How many days for a lakh cells, which is 1,00,000?",
+   "answer": "64 cells after 6 days. 17 days gives 1,31,072 cells, which is more than a lakh.",
+   "explain": "Each day the number doubles: 2, 4, 8, 16, 32, 64 after 6 days. After 16 days it is 65,536 cells, which is less than a lakh, and after 17 days it is 1,31,072, which is more.",
+   "math_unit": "math.multiplication.multi-digit.L4",
+   "context": "This problem shows how fast doubling grows, which is how a few stem cells can make enough cells for a skin sheet.",
+   "why_maths": "Doubling is repeated multiplication, and it shows why a tiny sample can grow into enough cells for a repair in a few weeks."
+  }
+ ],
+ "jokes": [
+  {
+   "j": "Why did the onion slice stand in a bowl of water?",
+   "a": "It was told to take a day off and make some roots."
+  },
+  {
+   "j": "What did the immune system say to the germ on the second visit?",
+   "a": "'Sorry, I remember you. Take a number and leave.'"
+  },
+  {
+   "j": "Why did the gecko not worry about losing a tail?",
+   "a": "She knew she would be back in the swing of things soon."
+  },
+  {
+   "j": "Why did the vaccine get a good report card?",
+   "a": "It always taught the body a lesson without a test."
+  },
+  {
+   "j": "What do you call a village where most houses are protected?",
+   "a": "A place where the germ has nowhere to go."
+  },
+  {
+   "j": "Why did the stem cell have so many career options?",
+   "a": "It had not yet decided what to be."
+  },
+  {
+   "j": "Why did the skin graft cross the road?",
+   "a": "It was joined at one end and wanted the other end to follow."
+  },
+  {
+   "j": "What did the lens say to the eye?",
+   "a": "'I can see clearly now that you made some room.'"
+  },
+  {
+   "j": "Why did the phage go to the bacterium's house?",
+   "a": "To drop by for a very short visit."
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Look at a scab on a scraped knee or elbow over a week. Notice how the body closes the wound without anyone telling it to.",
+   "art": "A knee with a scab at three stages over a week."
+  },
+  {
+   "text": "Watch a house gecko on a wall. If one has a stump of a tail, notice a new, shorter tail growing there. Keep your distance and do not touch the gecko.",
+   "art": "A house gecko with a short new tail on a wall."
+  },
+  {
+   "text": "Look at a vaccination card, a poster at a clinic or a school notice about camps. Notice which diseases it names and how many doses it asks for.",
+   "art": "A clinic poster with a table of vaccines and ages."
+  },
+  {
+   "text": "Watch a banana plant. Notice the new shoot, called a sucker, that grows from the base of an older plant.",
+   "art": "A banana plant with a young sucker beside the main stem."
+  },
+  {
+   "text": "Look at spectacles, a hearing aid or a walking stick in your area. Notice how each one is made to fit a person's life.",
+   "art": "Spectacles, a hearing aid and a walking stick on a table."
+  },
+  {
+   "text": "Look at a cut spring onion or a lettuce stump in water. Notice the roots and new leaves that grow from the base.",
+   "art": "A spring onion base in water with roots and new leaves."
+  }
+ ],
+ "applications": [
+  "India's immunisation programme gives children vaccines at camps and clinics. A parent can ask a nurse about the schedule that applies in their state.",
+  "Aravind Eye Hospital in Madurai makes lenses and performs free surgery for many patients, so that more people can have clear sight.",
+  "The Jaipur Foot is made so that a person can walk on uneven ground, sit on the floor and squat. It is often fitted free of charge at camps.",
+  "Blood banks and eye banks in Indian cities collect blood and corneas from donors, so that surgeons can help patients who need them.",
+  "Skin banks and tissue labs grow sheets of skin for people with burns, using a small piece of the person's own skin.",
+  "Researchers in India make vaccines such as Rotavac, and scientists work on new vaccines for infections that are common here."
+ ],
+ "ask_kids": [
+  "What is one thing your body has repaired lately, such as a scratch or a bruise? How long did it take?",
+  "If a vaccine protects people other than the one who has it, how do you think that works?",
+  "If you had to design a part for someone, what would you ask the person who will use it first?",
+  "What would you want to know about a treatment before you called it safe?",
+  "Who should decide how a new medicine is shared? Why?",
+  "If a living body is rebuilt all the time, what stays the same?"
+ ],
+ "warmup": [
+  {
+   "q": "What is a cell?",
+   "a": "The tiny living unit that every body is built from."
+  },
+  {
+   "q": "True or false: a scar is a full rebuild of the skin.",
+   "a": "False. A scar is a quick patch."
+  },
+  {
+   "q": "What does a vaccine train?",
+   "a": "The immune system, by giving it a harmless form or part of a germ."
+  },
+  {
+   "q": "What is a stem cell?",
+   "a": "A cell that can divide and turn into other kinds of cell."
+  },
+  {
+   "q": "What is the word for a made part placed inside the body?",
+   "a": "An implant."
+  },
+  {
+   "q": "True or false: a living organ from a stranger is always accepted by the body.",
+   "a": "False. The immune system may attack it unless medicines hold it back."
+  },
+  {
+   "q": "What does 'access' mean for a treatment?",
+   "a": "Whether the people who need it can actually get it."
+  }
+ ],
+ "warm": {
+  "words": [
+   "CELLS",
+   "GERMS",
+   "SKIN",
+   "STEMS",
+   "FLAPS"
+  ],
+  "quiz": [
+   [
+    "The body repairs itself every day.",
+    true,
+    "Skin, gut and blood cells are replaced all the time."
+   ],
+   [
+    "People regrow lost legs as axolotls do.",
+    false,
+    "People regrow only a little."
+   ],
+   [
+    "A vaccine trains the body to remember a germ.",
+    true,
+    "The body gets ready early."
+   ],
+   [
+    "A scar has the full working of the original skin.",
+    false,
+    "A scar is a quick patch."
+   ],
+   [
+    "A kidney from an identical twin is usually rejected.",
+    false,
+    "Identical twins have the same markers."
+   ],
+   [
+    "A stem cell can turn into other kinds of cell.",
+    true,
+    "It keeps its options open."
+   ],
+   [
+    "Trials show if a new treatment works and is safe.",
+    true,
+    "They compare people who receive it with others."
+   ],
+   [
+    "Everyone who needs a treatment can always get it.",
+    false,
+    "Cost and distance can decide."
+   ],
+   [
+    "Giving a healthy person new powers is enhancement.",
+    true,
+    "It goes beyond restoring health."
+   ],
+   [
+    "Science alone can say how far repair should go.",
+    false,
+    "Values such as fairness also matter."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Skin graft",
+     "Prosthesis",
+     "Implant",
+     "Smallpox"
+    ],
+    "Smallpox",
+    "Smallpox is a disease. The others are ways of replacing or repairing parts."
+   ],
+   [
+    [
+     "Gut",
+     "Skin",
+     "Blood",
+     "Pebble"
+    ],
+    "Pebble",
+    "Gut, skin and blood are replaced by the body. A pebble is not alive."
+   ],
+   [
+    [
+     "Memory cell",
+     "Stem cell",
+     "Pacemaker",
+     "T cell"
+    ],
+    "Pacemaker",
+    "A pacemaker is a made device. The others are cells."
+   ],
+   [
+    [
+     "Measles",
+     "Polio",
+     "Hepatitis B",
+     "Antibiotic"
+    ],
+    "Antibiotic",
+    "Measles, polio and hepatitis B have vaccines. An antibiotic is a medicine that kills bacteria."
+   ],
+   [
+    [
+     "Patent",
+     "Access",
+     "Price",
+     "Gecko"
+    ],
+    "Gecko",
+    "Patent, access and price are about who gets medicine. A gecko is a lizard."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "buy": [
+  {
+   "id": "b-onion",
+   "item": "Two or three onions, ideally with a small green tip",
+   "kind": "material",
+   "why": "For the Which Piece Regrows Test. About ₹20 to ₹40.",
+   "url": "https://www.amazon.in/s?k=onions",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Any fresh onions will do, and the backup is a carrot top."
+  },
+  {
+   "id": "b-carrot",
+   "item": "A carrot with its green top end",
+   "kind": "material",
+   "why": "For the backup test. About ₹10 to ₹20.",
+   "url": "https://www.amazon.in/s?k=carrot+with+leaves",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "A beetroot or radish top also works."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler with millimetres",
+   "kind": "tool",
+   "why": "For measuring roots and leaves. About ₹20 to ₹40.",
+   "url": "https://www.amazon.in/s?k=ruler+30+cm+school",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "A paper strip marked from a school ruler works."
+  },
+  {
+   "id": "b-tags",
+   "item": "Paper tags or sticky notes and a pen",
+   "kind": "material",
+   "why": "To label the slices. About ₹30.",
+   "url": "https://www.amazon.in/s?k=sticky+notes+pad",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Scraps of paper and tape work."
+  },
+  {
+   "id": "b-chits",
+   "item": "Small paper slips or a sticky notes pad",
+   "kind": "material",
+   "why": "For the Pass-the-Germ Village and the matching cards. About ₹30.",
+   "url": "https://www.amazon.in/s?k=sticky+notes+pad",
+   "used_in": [
+    "e2",
+    "a1"
+   ],
+   "plan": "Cut an old notebook page into small squares."
+  },
+  {
+   "id": "b-die",
+   "item": "A six-sided die",
+   "kind": "tool",
+   "why": "For the matching cards. About ₹20 to ₹50.",
+   "url": "https://www.amazon.in/s?k=dice+six+sided+pack",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Four numbered paper chits drawn from a cup work too."
+  },
+  {
+   "id": "b-pencils",
+   "item": "Coloured pencils",
+   "kind": "material",
+   "why": "For colouring the grid, graphs and charts. About ₹60 to ₹150.",
+   "url": "https://www.amazon.in/s?k=coloured+pencils+kids",
+   "used_in": [
+    "e2",
+    "a1",
+    "a2",
+    "a3",
+    "p1"
+   ],
+   "plan": "Any pen or pencil works with shading."
+  },
+  {
+   "id": "b-graph",
+   "item": "Graph paper or a squared notebook",
+   "kind": "material",
+   "why": "For graphs and tables. About ₹40 to ₹100.",
+   "url": "https://www.amazon.in/s?k=graph+paper+notebook",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Plain paper with a ruler works."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "a3"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a1",
+   "a2",
+   "a3",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "videos": [
+  {
+   "title": "How vaccines work",
+   "channel": "a science education channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a vaccine trains the immune system to remember a germ.",
+   "check": "Video id still to find. A parent should search for this title and preview it before showing it."
+  },
+  {
+   "title": "Why axolotls can regrow limbs",
+   "channel": "a science channel",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how an axolotl regrows a leg, and what scientists are learning from it.",
+   "check": "Video id still to find. A parent should search for this title and preview it before showing it."
+  },
+  {
+   "title": "What are stem cells?",
+   "channel": "a science education channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see what stem cells are and what they can do.",
+   "check": "Video id still to find. A parent should search for this title and preview it before showing it."
+  }
+ ],
+ "links": [],
+ "song": {
+  "topic_level": "sci.frontiers.L4",
+  "title": "Tiny Instructions",
+  "note": "Topic-level song"
  }
 }

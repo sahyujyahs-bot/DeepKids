@@ -593,7 +593,2110 @@
    "Story: India ending paw-print tiger counts after 2005, saliva DNA from livestock bite wounds, sexing a tiger from droppings"
   ],
   "flashcard_words": [
-   "DNA", "cell", "base", "genome", "sequencing", "variant", "short tandem repeat", "repeat count", "egg cell", "sperm cell", "chromosome", "DNA profile", "DNA fingerprint", "chance", "independent", "identical twins", "PCR", "enzyme", "electrophoresis", "biological parent", "relative", "forensic science", "trace", "evidence", "match", "contamination", "mixture", "probe", "mitochondrial DNA", "Y chromosome", "ancestor", "wildlife forensics", "DNA barcode", "species", "Human Genome Project", "ancient DNA", "Neanderthal", "genetic determinism", "trait", "chimera", "embryo", "database", "privacy", "genealogist"
+   "DNA",
+   "cell",
+   "base",
+   "genome",
+   "sequencing",
+   "variant",
+   "short tandem repeat",
+   "repeat count",
+   "egg cell",
+   "sperm cell",
+   "chromosome",
+   "DNA profile",
+   "DNA fingerprint",
+   "chance",
+   "independent",
+   "identical twins",
+   "PCR",
+   "enzyme",
+   "electrophoresis",
+   "biological parent",
+   "relative",
+   "forensic science",
+   "trace",
+   "evidence",
+   "match",
+   "contamination",
+   "mixture",
+   "probe",
+   "mitochondrial DNA",
+   "Y chromosome",
+   "ancestor",
+   "wildlife forensics",
+   "DNA barcode",
+   "species",
+   "Human Genome Project",
+   "ancient DNA",
+   "Neanderthal",
+   "genetic determinism",
+   "trait",
+   "chimera",
+   "embryo",
+   "database",
+   "privacy",
+   "genealogist"
   ]
+ },
+ "terms": [
+  {
+   "term": "DNA",
+   "meaning": "A very long molecule inside living cells that carries the instructions a body is built from. Every living being has DNA.",
+   "example": "A few cells left on the rim of a steel tumbler hold DNA.",
+   "art": "A twisted ladder shape drawn inside a small cell."
+  },
+  {
+   "term": "Cell",
+   "meaning": "The tiny living unit that bodies are built from. Most cells are too small to see without a microscope.",
+   "example": "A few cells from the inside of your cheek can be rubbed off with a clean cotton swab.",
+   "art": "A cell drawn as a small round bag with a dark centre."
+  },
+  {
+   "term": "Base",
+   "meaning": "One of four small chemical parts, written A, T, G and C, that make the rungs of the DNA ladder. The order of the bases carries the instructions.",
+   "example": "The letters GATA are four bases in a row.",
+   "art": "A short stretch of DNA ladder with four letters coloured."
+  },
+  {
+   "term": "Genome",
+   "meaning": "One complete set of the DNA of a living being.",
+   "example": "A rice plant, a tiger and a child each have a genome of their own.",
+   "art": "Three small shelves of books, each shelf labelled as one genome."
+  },
+  {
+   "term": "Sequencing",
+   "meaning": "Finding the order of the letters along DNA.",
+   "example": "Sequencing a stretch of DNA gives a string of letters such as ATGGCA.",
+   "art": "A machine with a long strip of letters coming out."
+  },
+  {
+   "term": "Variant",
+   "meaning": "A place in the genome where the letters differ between individuals of the same species.",
+   "example": "At one place, one person has the letter A and another person has G.",
+   "art": "Two short strings of letters with one letter circled in red."
+  },
+  {
+   "term": "Short tandem repeat",
+   "meaning": "A stretch of DNA where a short group of letters, often four, is repeated many times in a row. The number of repeats varies from person to person.",
+   "example": "GATA GATA GATA GATA is one group repeated four times.",
+   "art": "Four small blocks labelled GATA joined in a row."
+  },
+  {
+   "term": "Repeat count",
+   "meaning": "The number of times a group of letters is repeated at one place. A person has two repeat counts at each place, one from each copy.",
+   "example": "One person's counts at one place might be 8 and 11.",
+   "art": "Two strips of blocks, one with 8 blocks and one with 11 blocks."
+  },
+  {
+   "term": "Egg cell",
+   "meaning": "The cell from the mother that carries one copy of her genome and starts a new life when it joins a sperm cell.",
+   "example": "A child's first cell began when an egg cell and a sperm cell joined.",
+   "art": "A large round cell with a smaller cell touching it."
+  },
+  {
+   "term": "Sperm cell",
+   "meaning": "The tiny cell from the father that carries one copy of his genome and joins an egg cell.",
+   "example": "A sperm cell has a tail and swims to the egg cell.",
+   "art": "A small cell with a long tail beside a large egg cell."
+  },
+  {
+   "term": "Chromosome",
+   "meaning": "A long package of DNA. People have 23 pairs of chromosomes in most cells.",
+   "example": "DNA is wound into chromosomes, like a very long thread wound onto spools.",
+   "art": "A thread wound tightly on a spool."
+  },
+  {
+   "term": "DNA profile",
+   "meaning": "A list of repeat counts at a fixed set of about 20 places in a person's DNA. It is not a reading of the whole genome.",
+   "example": "A profile might read: place 1: 8, 11. Place 2: 14, 15. Place 3: 9, 9.",
+   "art": "A row of boxes, each holding a pair of numbers."
+  },
+  {
+   "term": "DNA fingerprint",
+   "meaning": "Another name for a DNA profile, since it can tell people apart as a fingerprint does.",
+   "example": "A police laboratory compares a DNA fingerprint from a cup with one from a suspect.",
+   "art": "Two lists of number pairs side by side with a tick between them."
+  },
+  {
+   "term": "Chance",
+   "meaning": "How likely something is to happen, such as 1 in 6 for rolling a particular number on a die.",
+   "example": "The chance of rolling a 3 on one throw of a die is 1 in 6.",
+   "art": "A die with a 3 on top."
+  },
+  {
+   "term": "Independent",
+   "meaning": "Two things are independent if one does not change the chance of the other.",
+   "example": "The roll of one die does not change the roll of another die.",
+   "art": "Two dice rolling on a table, each showing its own number."
+  },
+  {
+   "term": "Identical twins",
+   "meaning": "Two people who began as one fertilised egg that split in two. They have the same profile.",
+   "example": "Identical twins have almost the same DNA, and a DNA profile cannot tell them apart.",
+   "art": "Two children standing side by side with the same shirt."
+  },
+  {
+   "term": "PCR",
+   "meaning": "A method that copies a chosen stretch of DNA again and again, doubling the number of copies in each round, until there is enough to measure.",
+   "example": "After 30 rounds of doubling, one copy becomes more than 100 crore copies.",
+   "art": "A strip of DNA doubling, with the count 1, 2, 4, 8 above it."
+  },
+  {
+   "term": "Enzyme",
+   "meaning": "A helper made by a living being that speeds up one job inside the body. Many enzymes are made of protein.",
+   "example": "An enzyme from a heat-loving bacterium lets PCR work at high heat.",
+   "art": "A small puzzle piece fitting onto a strip of DNA."
+  },
+  {
+   "term": "Electrophoresis",
+   "meaning": "A method that sorts pieces of DNA by length by pushing them through a jelly with a weak electric current. Shorter pieces move farther.",
+   "example": "In the laboratory, shorter DNA pieces move farther along the jelly than longer ones.",
+   "art": "A rectangle of jelly with bands at different heights."
+  },
+  {
+   "term": "Biological parent",
+   "meaning": "One of the two people whose egg cell or sperm cell began a child. A family is more than DNA, and a child may be cared for by many people.",
+   "example": "At every place in a profile, a child shares one number with each biological parent.",
+   "art": "A child with an egg cell and a sperm cell drawn behind her."
+  },
+  {
+   "term": "Relative",
+   "meaning": "A person who shares family ancestors with you. Relatives share some of their DNA.",
+   "example": "Cousins share more DNA with each other than with strangers.",
+   "art": "A small family tree with branches."
+  },
+  {
+   "term": "Forensic science",
+   "meaning": "Science used to help find out what happened in a crime or an accident.",
+   "example": "A forensic laboratory compares a trace with a person's profile.",
+   "art": "A laboratory table with a microscope and a swab."
+  },
+  {
+   "term": "Trace",
+   "meaning": "A very small amount of something left behind, such as a few cells, a hair, or a footprint.",
+   "example": "A hair left on a bush is a trace of the animal who passed.",
+   "art": "A single hair on a leaf."
+  },
+  {
+   "term": "Evidence",
+   "meaning": "Facts that help to show whether a claim is true.",
+   "example": "A footprint, a photo and a DNA match are all pieces of evidence.",
+   "art": "Three small pieces of evidence on a table."
+  },
+  {
+   "term": "Match",
+   "meaning": "Two profiles are a match if they have the same numbers at every place that was tested.",
+   "example": "A trace and a person who have the same pairs at all places are a match.",
+   "art": "Two lists of numbers with a green tick."
+  },
+  {
+   "term": "Contamination",
+   "meaning": "DNA that gets into a sample by accident, during collection or testing.",
+   "example": "A stray cell from a swab maker on a swab is contamination.",
+   "art": "A swab with a speck of dirt on its tip."
+  },
+  {
+   "term": "Mixture",
+   "meaning": "A sample that holds DNA from more than one person.",
+   "example": "A cup used by three people may give a mixture of three profiles.",
+   "art": "A cup with three coloured smudges on its rim."
+  },
+  {
+   "term": "Probe",
+   "meaning": "A short piece of DNA that sticks to matching stretches in a sample and shows where they are.",
+   "example": "India's first method of DNA fingerprinting used a probe developed in India.",
+   "art": "A short strip of DNA sticking to a longer strip."
+  },
+  {
+   "term": "Mitochondrial DNA",
+   "meaning": "A small ring of DNA found outside the main genome of a cell, passed on through the egg cell.",
+   "example": "A child receives mitochondrial DNA from the mother only.",
+   "art": "A small ring beside a cell's centre."
+  },
+  {
+   "term": "Y chromosome",
+   "meaning": "A chromosome passed on from a father to his biological sons.",
+   "example": "A boy's Y chromosome came from his father's line.",
+   "art": "A short chromosome shaped like a Y."
+  },
+  {
+   "term": "Ancestor",
+   "meaning": "A person in your family line from long ago, such as a parent, grandparent or someone further back.",
+   "example": "A great-grandparent is an ancestor.",
+   "art": "A tree trunk with names on branches growing up from it."
+  },
+  {
+   "term": "Wildlife forensics",
+   "meaning": "The use of DNA and other evidence to identify animals and plants and trace where they came from.",
+   "example": "Scientists read DNA from tiger droppings to find which tiger passed.",
+   "art": "A scientist beside a tiger track with a swab."
+  },
+  {
+   "term": "DNA barcode",
+   "meaning": "A short standard stretch of DNA used to tell species apart.",
+   "example": "A barcode from a fish steak can show what species of fish was sold.",
+   "art": "A stripe pattern like a shop barcode drawn along a DNA strand."
+  },
+  {
+   "term": "Species",
+   "meaning": "A kind of living being, such as a tiger or a banyan tree, whose members can have young together.",
+   "example": "A tiger and a lion are different species.",
+   "art": "A tiger and a lion side by side."
+  },
+  {
+   "term": "Human Genome Project",
+   "meaning": "An international effort, from 1990 to 2003, to read the order of the letters in a human genome.",
+   "example": "Laboratories in six countries took part in the Human Genome Project.",
+   "art": "Six small flags above a long strip of letters."
+  },
+  {
+   "term": "Ancient DNA",
+   "meaning": "DNA recovered from the remains of beings who died long ago. It is broken into short pieces and mixed with microbes' DNA.",
+   "example": "DNA read from a bone thousands of years old is ancient DNA.",
+   "art": "An old bone with a small DNA strand drawn beside it."
+  },
+  {
+   "term": "Neanderthal",
+   "meaning": "A kind of early human who lived in Europe and western Asia long ago and has died out. Many people today carry a little Neanderthal DNA.",
+   "example": "Scientists read a Neanderthal genome from bones.",
+   "art": "A skull next to a modern human skull."
+  },
+  {
+   "term": "Genetic determinism",
+   "meaning": "The mistaken idea that a person's DNA alone fixes their body, abilities and behaviour.",
+   "example": "Height depends on many places in the genome and also on food, illness and sleep in childhood.",
+   "art": "A scale with DNA on one side and life on the other."
+  },
+  {
+   "term": "Trait",
+   "meaning": "A feature of a body or behaviour, such as height, eye colour or how well someone sings.",
+   "example": "A girl's height is one of her traits.",
+   "art": "A child standing beside a height chart."
+  },
+  {
+   "term": "Chimera",
+   "meaning": "One individual whose body is built from cells with two different genomes, usually because two early embryos merged.",
+   "example": "After a bone marrow transplant, a person's blood may hold the donor's DNA.",
+   "art": "A body outline with two colours of cells inside."
+  },
+  {
+   "term": "Embryo",
+   "meaning": "A being in the first stage of growth from a fertilised egg.",
+   "example": "A chick embryo grows inside an egg for about three weeks.",
+   "art": "A tiny embryo inside an egg."
+  },
+  {
+   "term": "Database",
+   "meaning": "A stored collection of records that can be searched.",
+   "example": "A police DNA database stores profiles that can be compared with new traces.",
+   "art": "A cabinet of cards with profiles on them."
+  },
+  {
+   "term": "Privacy",
+   "meaning": "A person's right to keep some things about themselves to themselves.",
+   "example": "Your genome is private information, and many people want a say over who keeps a copy.",
+   "art": "A closed door with a small lock."
+  },
+  {
+   "term": "Genealogist",
+   "meaning": "A person who studies family histories and traces relatives.",
+   "example": "A genealogist matched old crime-scene DNA to distant cousins on a website.",
+   "art": "A person with a notebook at a table of family trees."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A tiny group of atoms joined together, far too small to see. DNA, water and sugar are all made of molecules.",
+   "example": "One drop of water holds an enormous number of water molecules.",
+   "art": "A drop of water zoomed in to show small joined balls."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Shrinking Crowd Test: how a crowd of 36 made-up people shrinks to one",
+   "mins": 40,
+   "days": 1,
+   "question": "Every number on a profile is common. So how can a short list of numbers point to just one person? Roll a die to find out how fast a crowd shrinks, place by place.",
+   "predict": "Before you start, guess how many of the 36 made-up people will match your first number, and how many will match all four. Say why you think so.",
+   "fair_test": "The made-up profile and every made-up person are made by rolling the same six-sided die, one roll for each place. Each made-up person is checked place by place, and a person who fails a place is out. Only the people who matched so far are rolled for next, which gives the same result as rolling for all of them. The test is repeated three times with a new profile each time, because chance can differ from one try to another.",
+   "results_table": [
+    "Try",
+    "Your profile (four numbers)",
+    "Left after place 1",
+    "Left after place 2",
+    "Left after place 3",
+    "Left after place 4"
+   ],
+   "record": "Fill in the table for three tries. Draw a bar chart of the crowd after 0, 1, 2, 3 and 4 places for your first try. Then write three sentences: what I think, what I saw, why.",
+   "context": "In this investigation you roll a die to make a made-up DNA profile and a crowd of 36 made-up people, and count how many match after each place. You find out how a list of common numbers can point to one person, with no real DNA used.",
+   "materials": [
+    {
+     "item": "a six-sided die, or 6 paper chits numbered 1 to 6 in a cup",
+     "qty": 1,
+     "buy": "b-die"
+    },
+    {
+     "item": "a sheet of paper with 36 small boxes numbered 1 to 36",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and an eraser",
+     "qty": 1
+    },
+    {
+     "item": "a second colour of pencil for ticks and crosses",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A sheet of paper with a grid of 36 numbered boxes.",
+     "caption": "1. Draw a grid of 36 boxes on paper and number them 1 to 36. Each box is one made-up person."
+    },
+    {
+     "art": "A die on a table beside a row of four numbers.",
+     "caption": "2. Roll the die four times and write the four numbers. This is the profile of the trace on the cup."
+    },
+    {
+     "art": "A grid with some boxes ticked and others crossed out.",
+     "caption": "3. For each box, roll once and tick it if the roll matches your first number. Cross out the others."
+    },
+    {
+     "art": "The grid with only a few ticked boxes left.",
+     "caption": "4. Roll again only for the ticked boxes, first for place 2, then for places 3 and 4."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 4,
+     "do": "Say that this is a model. No real DNA is used, and nobody's real profile or family is checked. Draw a grid of 36 boxes and number them. Each box is one made-up person. Write your guess first.",
+     "say": "How many made-up people do you think will match your first number? How many will match all four?",
+     "kid": "Draw 36 boxes and number them. Write your guess.",
+     "adult": false,
+     "parent": "This is a model with a die. It must never be used to compare real family members, and a child must never be asked about their own parents. A real profile has two numbers at each place and about ten possible counts, so the model is simpler."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Roll the die four times. Write the four numbers in a row. This is the profile of the trace left on a cup. For example, 3, 5, 2, 6.",
+     "say": "If a person has the same four numbers as the trace, are they a match?",
+     "kid": "Roll four times. Write the four numbers.",
+     "adult": false,
+     "parent": "If you have no die, draw six numbered chits from a cup and put each chit back after drawing."
+    },
+    {
+     "id": "s3",
+     "mins": 9,
+     "do": "Place 1. For each of the 36 boxes, roll once. If the roll equals the first number in your profile, tick the box. If not, cross it out. Count the ticks and write the count.",
+     "say": "How many ticks do you expect? How many did you get?",
+     "kid": "Roll once for each box. Tick if it is the same as your first number. Count the ticks.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do about 6 out of 36 match the first number?",
+       "good": [
+        "A die has six faces, so about 1 roll in 6 matches.",
+        "1 in 6 of 36 is 6."
+       ]
+      }
+     ],
+     "parent": "About 6 ticks is typical, but the number varies. A result from 3 to 9 is normal."
+    },
+    {
+     "id": "s4",
+     "mins": 8,
+     "do": "Places 2, 3 and 4. Roll only for the ticked boxes. For place 2, tick if the roll equals the second number. Cross out the others. Do the same for place 3 and place 4. Count the ticks after each place and write them.",
+     "say": "How many are left after place 2? After place 3? Do you still have a crowd?",
+     "kid": "Roll again only for the ticked boxes. Count what is left after each place.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the crowd shrink so fast?",
+       "good": [
+        "Each place keeps about 1 in 6 of the crowd, so the chances multiply.",
+        "6 times 6 times 6 times 6 is 1,296, much more than 36."
+       ]
+      }
+     ],
+     "parent": "Rolling only for the ticked boxes is the same as rolling for everyone. A person who fails place 1 can never be a match."
+    },
+    {
+     "id": "s5",
+     "mins": 10,
+     "do": "Repeat the whole test twice more with a new profile each time. Write each try in the table. If one made-up person has all four numbers the same, tick that try and think about it.",
+     "say": "Is the second try the same as the first? Why or why not?",
+     "kid": "Do two more tries with new profiles. Fill in the table.",
+     "adult": false,
+     "parent": "By chance, one made-up person in about 36 tries of the whole test matches all four places. If this happens, it is a result to explain and not a mistake. It shows that a short list can still match a made-up person who is not the one, which is why labs use about 20 places and not 4."
+    },
+    {
+     "id": "s6",
+     "mins": 6,
+     "do": "Draw a bar chart of the crowd after 0, 1, 2, 3 and 4 places. Write three sentences: what I think, what I saw, why. Say what this test cannot tell you.",
+     "say": "What would happen if you used 20 places? What does the model leave out?",
+     "kid": "Draw the bars. Write what you think, what you saw and why.",
+     "adult": false,
+     "parent": "The model leaves out relatives, who share many numbers and make matches much more likely, and identical twins, who share every number. Real profiles use about 20 places, each with many more possible counts, so the real chance of a stranger matching is far smaller.",
+     "think": "If every number is common, what makes the whole list special?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Stutter strips: sorting DNA pieces by length",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you make paper strips with a repeated word, and sort them by length like a laboratory sorts DNA pieces. You find out how the number of repeats shows up as length.",
+   "materials": [
+    {
+     "item": "a sheet of paper, cut into strips 2 centimetres wide",
+     "qty": 1
+    },
+    {
+     "item": "a ruler and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "scissors, with a grown-up for a child under 8",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Make strips with different numbers of repeats, sort them by length and draw them as bands."
+    }
+   ],
+   "record": "A drawing of the strips sorted from shortest to longest with the repeat count written beside each. A drawing of the bands.",
+   "setup": [
+    {
+     "art": "Four paper strips of different lengths with GATA written in boxes.",
+     "caption": "1. Cut paper strips. Write GATA in boxes of 2 centimetres, repeating it 6, 8, 11 and 13 times along four strips."
+    },
+    {
+     "art": "Four strips lined up shortest to longest.",
+     "caption": "2. Sort the strips from shortest to longest and write the repeat count beside each."
+    },
+    {
+     "art": "A rectangle drawn as jelly with four bands at different heights.",
+     "caption": "3. Draw them as bands on a pretend jelly, shorter pieces drawn farther along."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 8,
+     "do": "Cut four paper strips. On each strip, write the word GATA in boxes 2 centimetres long. Make one strip with 6 boxes, one with 8, one with 11 and one with 13.",
+     "say": "What do you think will happen to the length as the repeats increase?",
+     "kid": "Make four strips with 6, 8, 11 and 13 boxes of GATA.",
+     "adult": false,
+     "parent": "Scissors are for a grown-up if the child is under 8."
+    },
+    {
+     "id": "a1s2",
+     "mins": 6,
+     "do": "Mix the strips. Put them in order from shortest to longest. Write the number of repeats beside each. Now ask a person to look away, and then take away one strip and hand the others back. Can they tell which repeat count is missing?",
+     "say": "How can you tell the count from the length alone?",
+     "kid": "Put the strips in order. Write the repeat count beside each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How does a laboratory find the repeat count without counting letters?",
+       "good": [
+        "It measures the length of the piece. A longer piece has more repeats.",
+        "It sorts the pieces by length, and shorter ones move farther in the jelly."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 6,
+     "do": "Draw a rectangle for the jelly. Mark four bands, with the shortest strip's band farthest from the top, and label each. Say what a person with counts 8 and 11 would show.",
+     "say": "Where would a person with counts 8 and 11 show bands?",
+     "kid": "Draw four bands. Label each with its repeat count.",
+     "adult": false,
+     "parent": "Real laboratories sort the pieces in a jelly and read them by laser. The idea is the same: shorter pieces travel farther.",
+     "think": "Why would two people with the same pair of counts show the same bands?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Fingerprints with a pencil and tape: loops, whorls and arches",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you lift your own fingerprints with a pencil and clear tape and sort them by pattern. You find out how an older kind of fingerprint evidence works, before DNA.",
+   "materials": [
+    {
+     "item": "a soft pencil and a sheet of white paper",
+     "qty": 1
+    },
+    {
+     "item": "clear sticky tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a magnifying glass (optional)",
+     "qty": 1,
+     "buy": "b-lens"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Lift your fingerprints with a pencil and tape, sort the patterns and note which are the same."
+    }
+   ],
+   "record": "A sheet of lifted prints with the type written under each: loop, whorl or arch.",
+   "setup": [
+    {
+     "art": "A pencil scribbled in a dark patch and a fingertip pressed on it.",
+     "caption": "1. Rub a soft pencil on paper to make a dark patch. Rub a fingertip on it."
+    },
+    {
+     "art": "Clear tape being peeled gently from a fingertip.",
+     "caption": "2. Press a piece of clear tape on the fingertip and peel it off carefully."
+    },
+    {
+     "art": "A sheet of paper with a few lifted prints taped on.",
+     "caption": "3. Stick the tape on white paper and look at the pattern. Name it loop, whorl or arch."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "Rub a soft pencil on a piece of paper until there is a dark patch. Rub the tip of one finger on the patch. Press a short piece of clear tape on the finger and peel it off. Stick it on white paper.",
+     "say": "What do you see on the tape? How many ridges can you count?",
+     "kid": "Rub your finger on the pencil patch. Lift the print with tape.",
+     "adult": false,
+     "parent": "Use a soft pencil. Wash hands after, because graphite is messy but harmless."
+    },
+    {
+     "id": "a2s2",
+     "mins": 10,
+     "do": "Lift prints from two or three more fingers. Compare the patterns. Sort them into loops (lines that go in and out the same side), whorls (circles) and arches (hills).",
+     "say": "Are any two of your fingers the same? What pattern is each?",
+     "kid": "Lift more prints. Sort them as loop, whorl or arch.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Are the prints on two of your fingers exactly the same?",
+       "good": [
+        "No. Each finger has its own pattern, even when the type is the same.",
+        "The types may match but the fine lines differ."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s3",
+     "mins": 7,
+     "do": "Say what you know about fingerprints. The way that police sort fingerprints was worked out in Kolkata. Azizul Haque and Hem Chandra Bose were among those who did the work. Say why a print left on a glass could show who touched the glass.",
+     "say": "What can a print show? What can it not show?",
+     "kid": "Think about what a print can show and cannot show.",
+     "adult": false,
+     "parent": "Prints, like DNA, show who touched something, not when, why or how.",
+     "think": "If a print shows who touched a glass, does it show who broke it?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Doubling thirty times: how PCR makes billions of copies",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you work out how fast doubling grows with a calculator or on paper. You find out why a method that doubles DNA each round can make a lot of copies from one cell.",
+   "materials": [
+    {
+     "item": "a phone calculator or paper and pencil",
+     "qty": 1
+    },
+    {
+     "item": "graph paper or plain paper",
+     "qty": 1,
+     "buy": "b-graph"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Double a number again and again and see how large it gets after 10, 20 and 30 doublings."
+    }
+   ],
+   "record": "A table of doublings: round 1 to round 10, then 20 and 30, with the number of copies.",
+   "setup": [
+    {
+     "art": "A column of numbers doubling down a sheet.",
+     "caption": "1. Write 1 on a sheet. Under it write 2, then 4, then 8."
+    },
+    {
+     "art": "The number 1,024 circled at the bottom of a list.",
+     "caption": "2. Keep doubling to round 10 and mark 1,024."
+    },
+    {
+     "art": "A phone calculator showing a very large number.",
+     "caption": "3. Use a calculator for round 20 and round 30."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 8,
+     "do": "Write 1 at the top of a sheet. Double it and write 2. Double again and write 4. Keep going for 10 doublings, and write the number beside each round.",
+     "say": "What is the number after 10 doublings? Is it more than you guessed?",
+     "kid": "Double 1 ten times. Write each number.",
+     "adult": false,
+     "parent": "After 10 doublings the number is 1,024, about a thousand."
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "Use the calculator. Double again 10 more times, to 20 doublings. Then 10 more, to 30 doublings. Write the numbers. Say what they are in crore.",
+     "say": "How many copies after 20 doublings? After 30?",
+     "kid": "Double on the calculator to 20 and 30. Write the numbers.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why can a laboratory start from a few cells?",
+       "good": [
+        "Doubling 30 times makes more than 100 crore copies from one.",
+        "The number grows very fast, so a tiny amount can be copied up to a measurable amount."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s3",
+     "mins": 4,
+     "do": "Say what this does for a laboratory. A cell holds too little DNA to measure, and copying the chosen places 30 times makes enough to read.",
+     "say": "What would happen if each round tripled the copies?",
+     "kid": "Write one sentence on why doubling helps.",
+     "adult": false,
+     "parent": "Doubling also makes copies of stray DNA, which is why laboratories take great care against contamination.",
+     "think": "If a stray cell of someone else gets in, what could doubling do to it?"
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Rule Them Out: a card game with 4 made-up children and 12 made-up adults",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a card game in which players check made-up adult profiles against made-up child profiles, place by place. You find out how one different number rules a person out, and why 'not ruled out' is not the same as 'is the parent'.",
+   "setup": [
+    {
+     "art": "Four child cards face up in a row on a table.",
+     "caption": "1. Cut out the 4 child cards and the 12 adult cards. Lay the child cards face up in a row."
+    },
+    {
+     "art": "A pile of adult cards face down beside the row.",
+     "caption": "2. Shuffle the adult cards and put them face down in a pile."
+    },
+    {
+     "art": "A player holding an adult card above a child card and pointing at place 2.",
+     "caption": "3. Each turn, draw an adult card and test it against one child card, place by place."
+    }
+   ],
+   "rules": [
+    "All the cards are made-up profiles and none shows a real person. Each profile has three places, and at each place a pair of numbers.",
+    "Lay the 4 child cards (A to D) face up in a row. Shuffle the 12 adult cards and put them face down as the draw pile.",
+    "At each place, a child's two numbers came one from each biological parent. So an adult card is ruled out for a child if, at any one place, the adult has neither of the child's two numbers.",
+    "On your turn, draw an adult card and pick one child card. Check the three places one at a time, out loud.",
+    "Say 'ruled out at place 1', 'ruled out at place 2', 'ruled out at place 3', or 'not ruled out'. Name the first place where a number is missing.",
+    "The other players check your working with the cards. If you are right, take 1 point and put the adult card beside that child card.",
+    "If the adult is not ruled out for the child you picked, take 1 extra point. Say that 'not ruled out' means the adult could be a biological parent, and needs more places to be sure.",
+    "If you are wrong, the card goes to the tricky pile and nobody scores for it. The cards in the tricky pile are checked together at the end. They score no points.",
+    "The game ends when the draw pile is empty. Each player has the same number of turns: 6 each with 2 players, 4 each with 3 players or 3 each with 4 players.",
+    "The player with the most points wins. If there is a tie, the tied players share the win and check all the tricky cards together."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 4 child cards and 12 adult cards from the printed sheets. Lay the child cards in a row. Shuffle the adult cards. Read rule 3 about which adults are ruled out.",
+     "say": "If a child has the pair 8, 11 at a place, which adult pairs could the child have inherited from?",
+     "kid": "Cut out the cards. Lay the child cards in a row.",
+     "adult": false,
+     "parent": "All the profiles are made up. Never use this game with real family profiles, and never ask a child about their own parents. A family is more than DNA, and many children are cared for by people who are not their biological parents."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the rounds. Draw an adult card, pick a child card, check place by place and say your answer. The others check your working. Keep score on the sheet.",
+     "say": "Which place rules out this adult? Is there a number in common at every place?",
+     "kid": "Draw. Pick a child. Check each place out loud.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does one missing number rule out an adult for a child?",
+       "good": [
+        "A child must share one number with each parent at every place.",
+        "If neither number of the adult appears in the child's pair, the child cannot have got a number from that adult."
+       ]
+      },
+      {
+       "q": "If an adult is not ruled out, does it prove that the adult is the parent?",
+       "good": [
+        "No. Another adult might also match at three places by chance.",
+        "More places are needed to be sure."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Check the tricky pile together. Then count points. Say what 'not ruled out' means and why it is not proof.",
+     "say": "Which adult cards were not ruled out for any child? How many places would you want to be sure?",
+     "kid": "Check the tricky pile together. Count points.",
+     "adult": false,
+     "think": "If three places were not ruled out for two different adults, what would you want to test next?"
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "4 child cards (made-up profiles)",
+     "items": [
+      "Child A. Place 1: 7, 8. Place 2: 10, 13. Place 3: 7, 8.",
+      "Child B. Place 1: 10, 11. Place 2: 9, 10. Place 3: 6, 7.",
+      "Child C. Place 1: 7, 12. Place 2: 7, 10. Place 3: 7, 12.",
+      "Child D. Place 1: 9, 12. Place 2: 10, 12. Place 3: 10, 13."
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "12 adult cards (made-up profiles)",
+     "items": [
+      "Adult 1. Place 1: 11, 11. Place 2: 6, 9. Place 3: 6, 13.",
+      "Adult 2. Place 1: 7, 13. Place 2: 6, 9. Place 3: 7, 13.",
+      "Adult 3. Place 1: 8, 13. Place 2: 6, 10. Place 3: 7, 8.",
+      "Adult 4. Place 1: 13, 13. Place 2: 7, 13. Place 3: 6, 10.",
+      "Adult 5. Place 1: 8, 9. Place 2: 11, 13. Place 3: 9, 13.",
+      "Adult 6. Place 1: 8, 11. Place 2: 7, 10. Place 3: 8, 8.",
+      "Adult 7. Place 1: 7, 9. Place 2: 12, 12. Place 3: 12, 13.",
+      "Adult 8. Place 1: 10, 13. Place 2: 6, 11. Place 3: 8, 10.",
+      "Adult 9. Place 1: 10, 11. Place 2: 6, 9. Place 3: 6, 13.",
+      "Adult 10. Place 1: 11, 12. Place 2: 7, 8. Place 3: 11, 12.",
+      "Adult 11. Place 1: 9, 12. Place 2: 6, 12. Place 3: 7, 10.",
+      "Adult 12. Place 1: 7, 13. Place 2: 7, 12. Place 3: 7, 13."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one column for each player and one row for each turn",
+     "items": [
+      "Turn 1 to turn 12: points for each player.",
+      "Total points for each player at the end."
+     ]
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The tracker's week: finding traces of other beings near home",
+   "days": 5,
+   "mins": 75,
+   "context": "In this project you look for traces that other living beings leave near your home, and ask what each trace can and cannot tell you. You find out how a tracker reads traces, as scientists read DNA.",
+   "materials": [
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a phone camera to photograph traces from a distance",
+     "qty": 1
+    },
+    {
+     "item": "a magnifying glass (optional)",
+     "qty": 1,
+     "buy": "b-lens"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Walk round your building or lane with a grown-up and look for traces of other beings. Photograph or draw three."
+    },
+    {
+     "day": 2,
+     "mins": 15,
+     "what": "Look again at the same places and notice what has changed."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Look for traces in a new place, such as a park, a school ground or a stream bank."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Choose your three best traces and write what each shows and does not show."
+    },
+    {
+     "day": 5,
+     "mins": 15,
+     "what": "Make a tracker's page with photos or drawings and your notes."
+    }
+   ],
+   "record": "A tracker's page with three traces, each with a photograph or drawing, where it was found, what it shows and what it cannot show.",
+   "setup": [
+    {
+     "art": "A child pointing at a feather on a path while a grown-up looks on.",
+     "caption": "1. Walk with a grown-up and look for traces: a feather, a footprint in mud, a web, a nibbled leaf, a nest."
+    },
+    {
+     "art": "A child drawing a footprint in a notebook from a short distance.",
+     "caption": "2. Photograph or draw each trace from a short distance. Do not touch droppings or bite marks."
+    },
+    {
+     "art": "A notebook page with a drawing and two lists.",
+     "caption": "3. Write what each trace shows and what it cannot show."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Walk round the building, lane or a nearby park with a grown-up. Look for traces that other living beings leave: a feather, a footprint, a web, a nibbled leaf, a nest, a track in dust. Photograph or draw three. Do not touch droppings, dead animals or anything with fur, and wash your hands after.",
+     "say": "What was here before you? What trace did it leave?",
+     "kid": "Find three traces. Draw or photograph each. Do not touch animal droppings.",
+     "adult": false,
+     "parent": "Keep a distance from animals and their droppings, and wash hands with soap after being outdoors. Do not go close to wild or street animals."
+    },
+    {
+     "id": "p1s2",
+     "mins": 30,
+     "do": "On days 2 and 3, go back to the same place and to a new one. Look for what has changed. Write the date and what you see.",
+     "say": "What is new? What is gone? Who might have left it?",
+     "kid": "Look again on two days. Write what is new.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What can a footprint show you, and what can it not show?",
+       "good": [
+        "It shows that someone of about that size passed.",
+        "It does not show when, or why, or which one for sure."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s3",
+     "mins": 30,
+     "do": "On days 4 and 5, choose your three best traces. For each, write what it shows and what it cannot show. Make a tracker's page.",
+     "say": "Which trace taught you the most? Which one confused you?",
+     "kid": "Write what each trace shows and cannot show. Make your page.",
+     "adult": false,
+     "parent": "In the story of the unit, an expert tracker doubted the prints and a laboratory later read DNA from bite marks. Each way of reading a trace has limits.",
+     "think": "A trace shows who passed, but not what they did. How is this like a DNA match?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A tag code for 100 school bags: tell them apart with the fewest stickers",
+   "mins": 35,
+   "context": "This is a design problem. A class has 100 school bags that look the same. You design a tag code made of stickers, like places in a DNA profile, so that every bag has a different tag.",
+   "problem": "Design a tag code of coloured stickers so that 100 bags can each have a different tag, using as few stickers on each bag as you can. There is more than one good answer.",
+   "constraints": [
+    "Use only coloured stickers or dots drawn with coloured pencils, in 4 to 6 colours.",
+    "Every bag must have a different tag, and nobody should need to look up a list to read a tag.",
+    "Test your code by giving tags to 10 bags and asking a friend to find each bag.",
+    "Explain how many different tags your code can make."
+   ],
+   "materials": [
+    "coloured stickers or coloured pencils",
+    "paper strips as tags",
+    "a pencil and paper",
+    "a calculator or paper for the sums"
+   ],
+   "setup": [
+    {
+     "art": "A paper strip with three coloured boxes in a row.",
+     "caption": "1. Draw a row of three boxes on a paper strip. Colour each box with one of 5 colours."
+    },
+    {
+     "art": "A paper with the sum 5 × 5 × 5 = 125 written on it.",
+     "caption": "2. Work out how many different tags are possible: 5 × 5 × 5."
+    },
+    {
+     "art": "A child holding ten coloured tags in a fan.",
+     "caption": "3. Make 10 tags and test your code with a friend."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Write the problem on paper. Draw a strip with a row of boxes. Say how many colours you will use and how many boxes. Work out how many different tags you can make by multiplying the number of colours for each box.",
+     "say": "If you use 4 colours and 3 boxes, how many different tags can you make?",
+     "kid": "Choose the number of colours and boxes. Multiply to find the number of tags.",
+     "adult": false,
+     "parent": "With 5 colours and 3 boxes, 5 × 5 × 5 = 125 tags, which is enough for 100 bags. With 4 colours and 3 boxes, 64 are not enough."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Try the usual codes: colours in a row, a number code or a letter code. For each, count how many tags it can make and say how many are needed for 100 bags.",
+     "say": "Which code gives 100 or more tags with the fewest boxes?",
+     "kid": "Try three codes. Count how many tags each makes.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does adding one more box help so much?",
+       "good": [
+        "Each new box multiplies the number of tags by the number of colours.",
+        "5 × 5 × 5 is 125, while 5 × 5 is only 25."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 12,
+     "do": "Try surprising codes. Use shapes as well as colours. Try a stripe pattern. Try a code that also shows the class. Work out how many tags each code makes. Test one with a friend.",
+     "say": "Can two bags get the same tag by mistake? How would you stop that?",
+     "kid": "Try a code with colours and shapes. Test it with a friend.",
+     "adult": false,
+     "parent": "Real DNA profiles use about 20 places so that strangers almost never match, and relatives are the exception because they share many numbers."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Choose your best code. Write how it works in three lines. Say who could read the tags and whether privacy matters.",
+     "say": "What would happen if two bags had the same tag? Who should keep the list?",
+     "kid": "Write your code in three lines.",
+     "adult": false,
+     "think": "If a tag could tell a lot about a person, who should be allowed to read it?"
+    }
+   ],
+   "general": [
+    "Use 5 colours in 3 boxes, which makes 5 × 5 × 5 = 125 different tags.",
+    "Use numbers in 2 boxes, from 0 to 9, which makes 10 × 10 = 100 tags.",
+    "Use a letter and two numbers, which makes more than 100 tags."
+   ],
+   "creative": [
+    "Mix colours and shapes, with 4 colours and 3 shapes in 2 boxes, which makes 12 × 12 = 144 tags.",
+    "Use stripes of different widths, in a pattern of three stripes.",
+    "Use a tag on the bag's strap and another inside the flap, so that two simple codes together make more than either code alone."
+   ],
+   "your_turn": "Design your own code for a different job, such as 50 library books or 36 lockers. How many boxes do you need? Who should be able to read the code?"
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Genomes, profiles and shrinking crowds (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can say what a genome and a DNA profile are, and how a short list of common numbers can point to one person.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "What is a genome?",
+     "opts": [
+      "A list of about 20 numbers",
+      "The whole set of DNA of one living being",
+      "One short piece of DNA"
+     ],
+     "a": 1,
+     "why": "A genome is one complete set of DNA. A list of about 20 numbers is a profile, which is much smaller.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "The four letters A, T, G and C stand for four chemical parts of DNA called ____.",
+     "a": [
+      "bases",
+      "base"
+     ],
+     "why": "The order of the bases along the DNA carries the instructions that a cell uses.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Any two people have DNA that is almost exactly the same.",
+     "a": true,
+     "why": "True. Most of the genome is the same in everyone. Only the small differences are used to tell people apart.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each into a genome or a DNA profile.",
+     "cats": [
+      "Genome",
+      "DNA profile"
+     ],
+     "items": [
+      [
+       "the complete set of DNA of a being",
+       "Genome"
+      ],
+      [
+       "a short list of repeat counts at about 20 places",
+       "DNA profile"
+      ],
+      [
+       "found by reading every letter in order",
+       "Genome"
+      ],
+      [
+       "used in a police laboratory to compare a trace with a person",
+       "DNA profile"
+      ],
+      [
+       "holds all the instructions that build a body",
+       "Genome"
+      ]
+     ],
+     "a": "as given",
+     "why": "A genome is everything. A profile is a small list of numbers taken from chosen places.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A child has the number 8 at a place, from the egg cell. Where does the other number come from?",
+     "opts": [
+      "The egg cell again",
+      "The child's brain",
+      "The sperm cell"
+     ],
+     "a": 2,
+     "why": "A child receives one copy of the genome from each cell that began her. At each place, one number comes from the egg and one from the sperm.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "At each place, 1 person in 10 shares your pair. After three places, about 1 person in ____ shares all three.",
+     "a": [
+      "1,000",
+      "1000"
+     ],
+     "why": "10 × 10 × 10 = 1,000. Each place cuts the crowd by 10 again, so the chances multiply.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of making a DNA profile in order.",
+     "a": [
+      "Collect cells from a swab",
+      "Copy the chosen places with PCR",
+      "Sort the pieces by length",
+      "Read the pair of numbers at each place"
+     ],
+     "why": "The cells must be collected first. Then the chosen places are copied until there is enough, then sorted by length, and then read.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each word to its job.",
+     "pairs": [
+      [
+       "PCR",
+       "copies a chosen stretch of DNA"
+      ],
+      [
+       "electrophoresis",
+       "sorts pieces of DNA by length"
+      ],
+      [
+       "probe",
+       "a short piece of DNA that sticks to a match"
+      ],
+      [
+       "profile",
+       "a list of repeat counts"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each word is one step or one result in the making of a profile.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Why can a list of common numbers still point to one person?",
+     "lines": 3,
+     "a": "Each number is shared with many people, but the chances multiply. After a few places, hardly anyone shares the whole list.",
+     "why": "A strong answer says that each place cuts the crowd, so after many places the crowd shrinks to one or none.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Identical twins have the same DNA profile.",
+     "a": true,
+     "why": "True. Identical twins began as one fertilised egg, so a profile cannot tell them apart.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw a bar chart of a crowd of 36 after 0, 1, 2 and 3 places.",
+     "a": "Four bars that fall: about 36, then about 6, then about 1, then close to 0.",
+     "why": "Each place keeps only about 1 in 6 of the crowd, so the bars fall quickly.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Should police act on a DNA match alone?",
+     "views": [
+      {
+       "who": "A police investigator (an imagined view)",
+       "says": "A rare match is strong evidence, so police should look closely at that person at once."
+      },
+      {
+       "who": "A defence lawyer (an imagined view)",
+       "says": "A match shows only whose cells were there, so it must be backed by other evidence."
+      }
+     ],
+     "ask": "What other evidence would you want before a decision?",
+     "a": "Answers vary. A strong answer asks for evidence of how, when and why the cells arrived there, and says that both views have a fair point.",
+     "why": "A match is strong evidence about whose cells were there. It does not show how, when or why they arrived.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A child has the pair 8, 11 at a place. The mother has 11, 14. Which pair could the father have?",
+     "opts": [
+      "8 and 9",
+      "9 and 14",
+      "10 and 12"
+     ],
+     "a": 0,
+     "why": "The child's number 8 cannot come from the mother, so it must come from the father. Only the pair with 8 fits.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "A crowd of 1,000 people. At each place, 1 person in 10 matches. How many are left after two places?",
+     "a": "10",
+     "why": "After one place, 1 in 10 of 1,000 is 100. After two places, 1 in 10 of 100 is 10.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A DNA match shows when and how a person's cells got to a place.",
+     "a": false,
+     "why": "False. A match shows whose cells were there. Cells travel on cups, coins and hands, so the match cannot say when, how or why.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Copies, ancestors, tigers and genomes (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet checks that you can follow PCR doubling, how DNA traces ancestors, and how scientists read DNA from animals and from the past.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "PCR starts with 1 copy and doubles each round. How many copies after 5 rounds?",
+     "opts": [
+      "10",
+      "25",
+      "32"
+     ],
+     "a": 2,
+     "why": "1 doubles to 2, then 4, 8, 16, and 32 after five rounds. Each round doubles the last number, and does not add the same amount.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "A stretch of DNA is copied by doubling 10 times. About ____ copies result.",
+     "a": [
+      "1,024"
+     ],
+     "why": "Doubling 10 times gives 2 × 2 × ... ten times, which is 1,024.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "How does a child get mitochondrial DNA?",
+     "opts": [
+      "Through the egg cell from the mother",
+      "From the father's sperm cell",
+      "Half from each parent"
+     ],
+     "a": 0,
+     "why": "Mitochondrial DNA is a small ring passed on through the egg cell, so it follows the mother's line.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each to what it is.",
+     "pairs": [
+      [
+       "mitochondrial DNA",
+       "a small ring passed on through the egg cell"
+      ],
+      [
+       "Y chromosome",
+       "passed from a father to his biological sons"
+      ],
+      [
+       "ancient DNA",
+       "broken pieces from beings who died long ago"
+      ],
+      [
+       "wildlife forensics",
+       "using DNA to identify animals and plants"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each is a way that DNA can trace beings, from a single line of ancestors to a tiger on a path.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "How could scientists tell which tiger passed along a forest path without ever seeing her?",
+     "lines": 3,
+     "a": "They collect hair or droppings, read a DNA profile from it, and compare it with profiles of known tigers. A match shows which tiger left the trace.",
+     "why": "A strong answer mentions a trace, a profile and a comparison with known tigers.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "DNA stays unchanged for ever after a being dies.",
+     "a": false,
+     "why": "False. DNA breaks down after death, fastest in heat and damp. Only a little survives, in broken pieces.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why is ancient DNA hard to read?",
+     "opts": [
+      "Old bones have no DNA at all",
+      "The pieces are short and mixed with microbes' DNA",
+      "Ancient DNA is a different molecule"
+     ],
+     "a": 1,
+     "why": "The DNA is broken into short, damaged pieces and mixed with the DNA of microbes, so scientists need great care.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of reading a genome in order.",
+     "a": [
+      "Break the DNA into short pieces",
+      "Read each short piece",
+      "Let a computer fit the overlapping pieces together",
+      "A whole genome is ready"
+     ],
+     "why": "Machines read only short pieces. A computer then fits the overlaps together like a jigsaw.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "Should DNA be read from people who died long ago?",
+     "views": [
+      {
+       "who": "A scientist who studies the past (an imagined view)",
+       "says": "Reading old DNA tells us how people moved and lived, and our knowledge grows."
+      },
+      {
+       "who": "A descendant who cares for the old burial place (an imagined view)",
+       "says": "The remains belong to a family and a community, who should be asked first."
+      }
+     ],
+     "ask": "What would you want to happen before DNA is read?",
+     "a": "Answers vary. A strong answer asks for permission and respect, and also values what is learned.",
+     "why": "Both views care about people. Many scientists now ask communities first and share what they learn.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A stretch of 3,000 letters is read in pieces of 300 letters. How many pieces are needed at least?",
+     "a": "10",
+     "why": "3,000 ÷ 300 = 10 pieces. In real work, pieces overlap, so more are needed.",
+     "outcome": 0
+    },
+    {
+     "t": "draw",
+     "p": "Draw a made-up child with the pair 5, 9 and two made-up parents who could give those numbers.",
+     "a": "A child labelled 5, 9, one parent with a pair that has 5 and another with a pair that has 9, and arrows from each parent to the child.",
+     "why": "One number comes from each parent, so each parent's pair must hold one of the child's numbers.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "What is a DNA barcode used for?",
+     "opts": [
+      "Reading a whole genome",
+      "Copying DNA",
+      "Telling species apart"
+     ],
+     "a": 2,
+     "why": "A DNA barcode is a short standard stretch of DNA. It is used, for example, to check which fish species is sold as a steak.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Reading a whole genome tells a person exactly what they will be.",
+     "a": false,
+     "why": "False. Most traits depend on very many places in the genome together with the life a person lives. DNA does not fix a person's future.",
+     "outcome": 6
+    },
+    {
+     "t": "fill",
+     "p": "Most traits depend on very ____ places in the genome, together with life.",
+     "a": [
+      "many"
+     ],
+     "why": "Height, for example, is nudged by thousands of places in the genome. Food, illness and sleep matter too.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Which word means one body with cells from two different genomes?",
+     "opts": [
+      "Chimera",
+      "Profile",
+      "Barcode"
+     ],
+     "a": 0,
+     "why": "A chimera has cells of two genomes, for example from a blood transplant. A single profile may then not stand for the whole body.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "What a match cannot prove, and who keeps DNA (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "context": "This sheet checks that you can say what a DNA match shows and does not show, and weigh arguments about who should keep DNA.",
+   "items": [
+    {
+     "t": "count",
+     "p": "A trace matches 1 person in 1,000. A city has 10,000 people. How many might match by chance?",
+     "a": "10",
+     "why": "10,000 ÷ 1,000 = 10. A rare match can still point to several people in a large crowd.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Which could explain a match on a cup that the person never held?",
+     "opts": [
+      "The cup made the DNA",
+      "Cells carried there on a shaken hand",
+      "Profiles change each day"
+     ],
+     "a": 1,
+     "why": "Cells travel on hands, coins and clothes. A match shows whose cells were there, not how they came.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Give three reasons why a DNA match is not, taken alone, proof of what happened.",
+     "lines": 4,
+     "a": "It does not show when the cells arrived. It does not show how or why they arrived. The sample can be mixed up or contaminated. More than one person can match.",
+     "why": "A strong answer gives three of: when, how, why, contamination, a mixture, a match by chance, relatives.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Should the police keep everyone's DNA profile in one database?",
+     "views": [
+      {
+       "who": "A police officer (an imagined view)",
+       "says": "A big database helps catch people who commit serious crimes and clear the innocent."
+      },
+      {
+       "who": "A privacy campaigner (an imagined view)",
+       "says": "People who have done nothing wrong should not be on a list, and relatives share DNA too."
+      }
+     ],
+     "ask": "What rules would you want if there were a database?",
+     "a": "Answers vary. A strong answer asks for rules on who is added, who can search, how long profiles are kept and who checks.",
+     "why": "Both views have a point. The world has not agreed, and courts and parliaments in different countries have decided differently.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "When a person uploads a genome to a website, this tells things about the person's relatives too.",
+     "a": true,
+     "why": "True. Relatives share DNA, so a genome tells things about relatives who never agreed.",
+     "outcome": 6
+    },
+    {
+     "t": "sort",
+     "p": "Sort each into what a DNA match can show or cannot show.",
+     "cats": [
+      "Can show",
+      "Cannot show"
+     ],
+     "items": [
+      [
+       "whose cells were on a cup",
+       "Can show"
+      ],
+      [
+       "when the cells arrived",
+       "Cannot show"
+      ],
+      [
+       "why the person was there",
+       "Cannot show"
+      ],
+      [
+       "that two people may be biologically related",
+       "Can show"
+      ],
+      [
+       "how the cells got there",
+       "Cannot show"
+      ]
+     ],
+     "a": "as given",
+     "why": "A match tells who the cells came from. It tells nothing about when, why or how they got there.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "DNA that gets into a sample by accident, during collection or testing, is called ____.",
+     "a": [
+      "contamination"
+     ],
+     "why": "Contamination is stray DNA. It is why laboratories keep profiles of their own staff.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Which statement about DNA and a person's life is best supported?",
+     "opts": [
+      "DNA alone fixes a person's future",
+      "DNA has no part in traits",
+      "Most traits come from DNA and life together"
+     ],
+     "a": 2,
+     "why": "Most traits depend on very many places in the genome together with food, illness, sleep and learning. Genetic determinism is the mistaken idea that DNA alone fixes a person.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "At each of 3 places, 1 in 6 people match. In a crowd of 216, how many match at all 3?",
+     "a": "1",
+     "why": "6 × 6 × 6 = 216. 1 in 216 matches all three, so about 1 person in 216.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "If a trace differs from a person's profile at even one place, the trace is not from that person.",
+     "a": true,
+     "why": "True. One different number rules the person out, which is why DNA can clear the innocent.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a chain from a trace to a database, and mark two places where a mistake could enter.",
+     "a": "A chain of boxes: trace, swab, laboratory, profile, database, with marks at 'stray DNA on a swab' and 'wrong label'.",
+     "why": "A chain of steps can go wrong at any step, so each must be checked.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A company says it can draw a face from DNA. Which question is best?",
+     "opts": [
+      "How often is it wrong, and how was it tested?",
+      "Is it rude to ask?",
+      "Is it new?"
+     ],
+     "a": 0,
+     "why": "Eye and hair colour can be predicted from DNA quite well. A face is much harder, so the evidence and the error rate matter.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "A friend uploads her genome to a website. Why might her cousins care?",
+     "lines": 3,
+     "a": "Her genome shares DNA with her cousins, so it tells things about them too. They did not choose to share it.",
+     "why": "A strong answer says that relatives share DNA, so one person's choice affects others.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which holds no cells: a hair root, saliva on a cup, a paw print in mud, or tiger droppings?",
+     "a": "A paw print in mud",
+     "why": "A hair root, saliva and droppings contain cells. A paw print is a shape in mud, and holds no DNA by itself.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why do laboratories use about 20 places and not the whole genome?",
+     "opts": [
+      "The whole genome is the same in everyone",
+      "About 20 places are enough and far quicker and cheaper",
+      "Places change every year"
+     ],
+     "a": 1,
+     "why": "About 20 places are enough to tell strangers apart. Reading a whole genome is far more work.",
+     "outcome": 1
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Which of these has a genome?",
+   "opts": [
+    "Every living being",
+    "Only people",
+    "Only animals"
+   ],
+   "a": 0,
+   "why": "Every living being has DNA, so a rice plant, a tiger and a child each have a genome of their own.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "At one place, a laboratory measures how long a piece of DNA is. What does this tell it?",
+   "opts": [
+    "The person's name",
+    "The person's age",
+    "How many times a short word is repeated"
+   ],
+   "a": 2,
+   "why": "A longer piece has more repeats. The repeat count is a number that differs between people.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why is a DNA profile not a reading of the genome?",
+   "opts": [
+    "It lists every letter",
+    "It lists only about 20 places",
+    "It uses a different molecule"
+   ],
+   "a": 1,
+   "why": "A profile is about 40 numbers from chosen places. A genome has hundreds of crores of letters.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "1 person in 8 shares your pair at each of 2 places. In a crowd of 64, how many share both?",
+   "opts": [
+    "About 1",
+    "About 8",
+    "About 16"
+   ],
+   "a": 0,
+   "why": "8 × 8 = 64, so about 1 person in 64 shares both pairs.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why can common numbers still make a one-of-a-kind list?",
+   "opts": [
+    "Each number is rare",
+    "Each number is added",
+    "The chances multiply place by place"
+   ],
+   "a": 2,
+   "why": "Each place keeps only part of the crowd, so after many places almost nobody shares the whole list.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "What does PCR do?",
+   "opts": [
+    "Sorts DNA by length",
+    "Copies a chosen stretch of DNA again and again",
+    "Reads every letter"
+   ],
+   "a": 1,
+   "why": "PCR doubles the copies in each round until there is enough to measure. Sorting by length is done by electrophoresis.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A child has the pair 6, 9 at a place. An adult has 7, 10 at that place. What follows?",
+   "opts": [
+    "The adult is ruled out as a biological parent",
+    "The adult is the parent",
+    "The test must be repeated"
+   ],
+   "a": 0,
+   "why": "A child shares one number with each biological parent at every place. The adult has neither 6 nor 9, so the adult is ruled out.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A trace differs from a suspect's profile at one place. What does that show?",
+   "opts": [
+    "The test is useless",
+    "The two are related",
+    "The trace did not come from that person"
+   ],
+   "a": 2,
+   "why": "One different number rules the person out. This is how DNA has cleared people who were wrongly suspected.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A DNA match is found on a bus seat. What does the match show?",
+   "opts": [
+    "Whose cells were on the seat",
+    "Why the person was there",
+    "When the person was there"
+   ],
+   "a": 0,
+   "why": "A match shows whose cells were there. Cells travel on hands and bags, so it cannot show when, how or why.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Why can stray DNA on a swab cause a wrong result?",
+   "opts": [
+    "Swabs make new DNA",
+    "PCR copies the stray DNA too",
+    "Stray DNA is always the same"
+   ],
+   "a": 1,
+   "why": "PCR doubles whatever DNA is there, so a stray cell can add a false profile. Laboratories take great care against this.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Why do many people want a say over who keeps their DNA?",
+   "opts": [
+    "DNA changes every year",
+    "DNA is the same for everyone",
+    "Relatives share DNA, so one person's choice affects others"
+   ],
+   "a": 2,
+   "why": "A genome tells things about relatives who may not have agreed. Scientists and courts still argue about the rules.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A friend says a genome tells exactly what a person will be. What is the best reply?",
+   "opts": [
+    "Most traits depend on DNA and life together",
+    "That is true for every trait",
+    "DNA has no part in traits"
+   ],
+   "a": 0,
+   "why": "Most traits depend on very many places in the genome together with food, illness, sleep and learning.",
+   "outcome": 6
+  }
+ ],
+ "maths": [
+  {
+   "problem": "In the Shrinking Crowd Test, each place is one roll of a six-sided die, and a profile has 4 places. How many different profiles are possible? Out of 36 made-up people, how many would you expect to match all four of your numbers?",
+   "answer": "1,296 different profiles. About 36 ÷ 1,296, which is 1 in 36, so usually none.",
+   "explain": "6 × 6 × 6 × 6 = 1,296. Each made-up person has a 1 in 1,296 chance of matching all four. For 36 people the chance is 36 in 1,296, which is 1 in 36, so a full match happens only once in about 36 tries.",
+   "math_unit": "math.multiplication.multi-digit.L4",
+   "how": "e1",
+   "context": "This problem works out how many profiles four dice rolls can make and how often a made-up person matches all four.",
+   "why_maths": "The number of different lists comes from multiplying the number of choices at each place. This is the same sum that makes a real DNA profile nearly one of a kind."
+  },
+  {
+   "problem": "Suppose each place in a profile is shared by 1 person in 10, and a profile has 10 places. How many different profiles does this make? The world has about 800 crore people. What does this say about a stranger matching?",
+   "answer": "10 × 10 × ... ten times is 1,000 crore different profiles. That is more than 800 crore people, so it is likely that nobody else matches.",
+   "explain": "10 × 10 × 10 × 10 × 10 × 10 × 10 × 10 × 10 × 10 = 10,000,000,000, which is 1,000 crore. With 800 crore people, the chance that one more person matches is about 0.8, if the numbers are independent. Real profiles use about 20 places, so the chance is far smaller.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem multiplies the chances at 10 places to see how a profile can single out one person.",
+   "why_maths": "Multiplying the chances at each place is how a list of common numbers turns into a rare list. It is the core sum behind a DNA profile."
+  },
+  {
+   "problem": "PCR doubles the copies in each round. Starting from 1 copy, how many copies are there after 10 rounds? After 20 rounds, about how many lakh? After 30 rounds, about how many crore?",
+   "answer": "1,024 after 10 rounds. About 10 lakh after 20 rounds. About 107 crore after 30 rounds.",
+   "explain": "After 10 rounds, 2 × 2 × ... ten times is 1,024. After 20 rounds, 1,024 × 1,024 is about 10,48,576, which is about 10 lakh. After 30 rounds, 1,024 × 1,024 × 1,024 is about 107 crore.",
+   "math_unit": "math.multiplication.multi-digit.L4",
+   "context": "This problem follows how fast doubling grows, which is why PCR can make enough copies from a few cells.",
+   "why_maths": "Doubling again and again is growth by multiplying, and the sums show why 30 rounds can turn one copy into more than 100 crore."
+  }
+ ],
+ "jokes": [
+  {
+   "j": "What did the letter A say to the letter T?",
+   "a": "'We make a good pair. Everyone says we were made for each other.'"
+  },
+  {
+   "j": "Why is a repeat in DNA never embarrassed?",
+   "a": "It just keeps on going: GATA, GATA, GATA."
+  },
+  {
+   "j": "Why did the crowd of 36 shrink so fast?",
+   "a": "Every place was a very strict doorkeeper, and each one said, 'Only your number comes in.'"
+  },
+  {
+   "j": "Why did the fingerprint go to school?",
+   "a": "To make a good impression."
+  },
+  {
+   "j": "Why can a tiger never hide from a DNA laboratory?",
+   "a": "Her droppings always give her away."
+  },
+  {
+   "j": "How many rounds does PCR need to fill a stadium?",
+   "a": "About thirty. After that it is standing room only."
+  },
+  {
+   "j": "Why did the scientist take a swab to the party?",
+   "a": "She wanted to find out who left the cake crumbs. The answer was everyone."
+  },
+  {
+   "j": "Why is the human genome such a long book?",
+   "a": "The author never found the delete key."
+  },
+  {
+   "j": "What did the chromosome say to the spool?",
+   "a": "'Thanks for winding me up, but please do not tie me in knots.'"
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Look at a glass or a phone screen in good light. Notice the smudges of fingerprints. Each is a trace of someone's touch, and it does not say when or why.",
+   "art": "A phone screen with a few smudged fingerprints in a window's light."
+  },
+  {
+   "text": "Look at the barcode on a packet of biscuits or rice. Notice that a few stripes carry a code for the item, as a DNA barcode does for a species.",
+   "art": "A packet with a barcode on its back and a magnifying glass over it."
+  },
+  {
+   "text": "Look at a vehicle number plate on your street. Notice that a few letters and digits can make crores of different plates, because each place multiplies the choices.",
+   "art": "A scooter's number plate with letters and digits."
+  },
+  {
+   "text": "Look at your own house key and a neighbour's key. Notice that the teeth form a small code that tells one lock from another.",
+   "art": "Two keys side by side with different teeth."
+  },
+  {
+   "text": "On a walk, look for a feather, a footprint in mud or a nest. Notice how each trace shows who passed and not what they were doing.",
+   "art": "A feather on a path with a small footprint in mud."
+  },
+  {
+   "text": "Look at a phone number. Notice that ten digits can make 1,000 crore numbers, which is more than the number of people alive.",
+   "art": "A phone with a ten-digit number and a note '1,000 crore'."
+  }
+ ],
+ "applications": [
+  "Many Indian state laboratories make DNA profiles that courts can use. A trace is compared with a person, and one different number can rule the person out.",
+  "The Centre for DNA Fingerprinting and Diagnostics in Hyderabad, begun by Lalji Singh, has used DNA tests on animal and plant samples as well as on human ones.",
+  "Scientists such as Uma Ramakrishnan in Bengaluru read DNA from tiger droppings and hair to know which tigers live in a forest, without ever disturbing them.",
+  "After floods, earthquakes and accidents, families and officials use DNA profiles to match remains with relatives, which gives people certainty and a chance to grieve.",
+  "Researchers read DNA from ancient bones in India to learn how people moved and lived thousands of years ago, working with respect for the descendants.",
+  "GenomeIndia and similar projects read the genomes of thousands of people in India. They find which variants are common here, so that medicine fits people here."
+ ],
+ "ask_kids": [
+  "Where do you leave traces in a day, and what could a trace show or not show about you?",
+  "If a rare match can still point to several people in a big crowd, what else would you want to know?",
+  "Which is more private, your fingerprint or your DNA? Why?",
+  "If a trace has a number that does not match yours, why is that more certain than a match?",
+  "How many different tags could you make with 4 colours in 3 boxes?",
+  "If you could read the DNA of a tree outside your window, what would you like to find out?"
+ ],
+ "warmup": [
+  {
+   "q": "What does DNA stand for, and what does it carry?",
+   "a": "It is the molecule that carries the instructions a body is built from."
+  },
+  {
+   "q": "What are the four letters of DNA?",
+   "a": "A, T, G and C."
+  },
+  {
+   "q": "True or false: a DNA profile is a reading of the whole genome.",
+   "a": "False. A profile lists repeat counts at about 20 places."
+  },
+  {
+   "q": "If 1 person in 10 matches at each place, how many in 100 match at two places?",
+   "a": "1. 10 × 10 = 100."
+  },
+  {
+   "q": "What does a DNA match show about a trace?",
+   "a": "Whose cells were there. It does not show when, how or why."
+  },
+  {
+   "q": "What does PCR do?",
+   "a": "It copies a chosen stretch of DNA again and again."
+  },
+  {
+   "q": "Name one being besides a person who leaves traces of DNA.",
+   "a": "A tiger, a crow, a rice plant. Every living being does."
+  }
+ ],
+ "warm": {
+  "words": [
+   "TRACE",
+   "CELLS",
+   "MATCH",
+   "PAIRS",
+   "TIGER"
+  ],
+  "quiz": [
+   [
+    "Every living being has DNA.",
+    true,
+    "Even a tree, a bacterium and a tiger do."
+   ],
+   [
+    "A DNA profile is a reading of a whole genome.",
+    false,
+    "A profile lists only about 20 places."
+   ],
+   [
+    "Chances at different places multiply.",
+    true,
+    "1 in 10 and 1 in 10 make 1 in 100."
+   ],
+   [
+    "A DNA match shows when cells arrived.",
+    false,
+    "It shows whose cells they were, and not when."
+   ],
+   [
+    "Each biological parent gives a child one of the two numbers at a place.",
+    true,
+    "One comes with the egg cell and one with the sperm cell."
+   ],
+   [
+    "One different number can rule a person out.",
+    true,
+    "This is how DNA has cleared people."
+   ],
+   [
+    "PCR makes copies by adding the same amount each round.",
+    false,
+    "It doubles the copies each round."
+   ],
+   [
+    "Reading a genome tells what a person will be.",
+    false,
+    "Most traits come from DNA and life together."
+   ],
+   [
+    "Tigers can be told apart by DNA from droppings.",
+    true,
+    "Scientists read a profile from a dropping."
+   ],
+   [
+    "Everyone agrees on who should keep DNA.",
+    false,
+    "The world has not agreed."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Hair root",
+     "Saliva",
+     "Cheek swab",
+     "Footprint shape"
+    ],
+    "Footprint shape",
+    "The first three hold cells and DNA. A footprint is a shape."
+   ],
+   [
+    [
+     "A",
+     "T",
+     "G",
+     "Z"
+    ],
+    "Z",
+    "A, T, G and C are the four bases. Z is not a base."
+   ],
+   [
+    [
+     "Profile",
+     "Genome",
+     "Barcode",
+     "Cup"
+    ],
+    "Cup",
+    "The first three are about DNA. A cup is a thing."
+   ],
+   [
+    [
+     "Doubling",
+     "Copying",
+     "Multiplying",
+     "Subtracting"
+    ],
+    "Subtracting",
+    "PCR doubles and copies. Subtraction makes numbers smaller."
+   ],
+   [
+    [
+     "Tiger",
+     "Crow",
+     "Rice",
+     "Stone"
+    ],
+    "Stone",
+    "Tigers, crows and rice have DNA. A stone is not alive."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "buy": [
+  {
+   "id": "b-die",
+   "item": "A six-sided die",
+   "kind": "tool",
+   "why": "For making the made-up profiles and crowds in the Shrinking Crowd Test. About ₹20 to ₹50.",
+   "url": "https://www.amazon.in/s?k=dice+six+sided+pack",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Six numbered paper chits drawn from a cup work as well."
+  },
+  {
+   "id": "b-tape",
+   "item": "Clear sticky tape",
+   "kind": "material",
+   "why": "For lifting fingerprints. About ₹20 to ₹50.",
+   "url": "https://www.amazon.in/s?k=clear+tape+roll+small",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Any clear tape works."
+  },
+  {
+   "id": "b-lens",
+   "item": "A small magnifying glass (optional)",
+   "kind": "tool",
+   "why": "For looking at fingerprints and traces. About ₹50 to ₹150.",
+   "url": "https://www.amazon.in/s?k=magnifying+glass+kids",
+   "used_in": [
+    "a2",
+    "p1"
+   ],
+   "plan": "A phone camera zoomed in works too."
+  },
+  {
+   "id": "b-stickers",
+   "item": "Coloured dot stickers",
+   "kind": "material",
+   "why": "For the bag tag challenge. About ₹30 to ₹80.",
+   "url": "https://www.amazon.in/s?k=coloured+dot+stickers+sheet",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Coloured pencils work as well."
+  },
+  {
+   "id": "b-graph",
+   "item": "Graph paper or a squared notebook",
+   "kind": "material",
+   "why": "For bar charts and doubling tables. About ₹40 to ₹100.",
+   "url": "https://www.amazon.in/s?k=graph+paper+notebook",
+   "used_in": [
+    "e1",
+    "a3"
+   ],
+   "plan": "Plain paper with a ruler works."
+  },
+  {
+   "id": "b-book",
+   "item": "A picture book about DNA or tigers (optional)",
+   "kind": "book",
+   "why": "A parent can read aloud about DNA, genomes or tiger research. About ₹150 to ₹450.",
+   "url": "https://www.amazon.in/s?k=children+book+DNA+genes",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "A library copy or an online page works too."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "a1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a1",
+   "a2",
+   "a3",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "videos": [
+  {
+   "title": "How PCR copies DNA",
+   "channel": "a science education channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how PCR doubles a chosen stretch of DNA in each round.",
+   "check": "Video id still to find. A parent should search for this title and preview it before showing it."
+  },
+  {
+   "title": "How DNA fingerprinting works",
+   "channel": "a science education channel",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a DNA profile is made and compared.",
+   "check": "Video id still to find. A parent should search for this title and preview it before showing it."
+  },
+  {
+   "title": "How scientists read tiger DNA from droppings",
+   "channel": "a wildlife science channel",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how DNA from droppings and hair can tell which tiger passed.",
+   "check": "Video id still to find. A parent should search for this title and preview it before showing it."
+  }
+ ],
+ "links": [],
+ "song": {
+  "topic_level": "sci.genetics.L4",
+  "title": "Two Copies, One Colour",
+  "note": "Topic-level song"
  }
 }

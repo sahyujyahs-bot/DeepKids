@@ -727,7 +727,2256 @@
    "Story: the names of the seven stones game in different states (lagori, ezhu kallu, pitthu, sitoliya)"
   ],
   "flashcard_words": [
-   "social animal", "group", "cooperation", "relative", "gene", "reciprocity", "kindness", "reward", "fairness", "share", "society", "imitation", "over-imitation", "conformity", "ally", "culture", "custom", "DNA", "cumulative culture", "generation", "ferment", "language", "sign language", "signal", "alarm call", "compass direction", "ritual", "in-group", "conflict", "competition", "reconciliation", "empathy", "situation", "character", "commons", "institution", "rule", "sample", "experiment", "human nature", "instinct", "primatologist", "anthropologist", "bystander"
+   "social animal",
+   "group",
+   "cooperation",
+   "relative",
+   "gene",
+   "reciprocity",
+   "kindness",
+   "reward",
+   "fairness",
+   "share",
+   "society",
+   "imitation",
+   "over-imitation",
+   "conformity",
+   "ally",
+   "culture",
+   "custom",
+   "DNA",
+   "cumulative culture",
+   "generation",
+   "ferment",
+   "language",
+   "sign language",
+   "signal",
+   "alarm call",
+   "compass direction",
+   "ritual",
+   "in-group",
+   "conflict",
+   "competition",
+   "reconciliation",
+   "empathy",
+   "situation",
+   "character",
+   "commons",
+   "institution",
+   "rule",
+   "sample",
+   "experiment",
+   "human nature",
+   "instinct",
+   "primatologist",
+   "anthropologist",
+   "bystander"
   ]
+ },
+ "terms": [
+  {
+   "term": "Social animal",
+   "meaning": "An animal who lives with others of their kind and depends on them. People are social animals, and so are ants, honeybees, wolves and crows.",
+   "example": "A honeybee cannot live alone for long. A hive needs thousands of bees working together.",
+   "art": "A hive full of bees beside a group of children in a lane."
+  },
+  {
+   "term": "Group",
+   "meaning": "Three or more beings who are together and who think of themselves, or are thought of, as belonging together.",
+   "example": "A kabaddi team is a group. So is a class, a family or a flock of crows.",
+   "art": "A circle of children in different colours of shirt."
+  },
+  {
+   "term": "Cooperation",
+   "meaning": "Two or more beings acting together so that each gains something they could not get alone.",
+   "example": "Four neighbours lift a cot that one person could not lift.",
+   "art": "Four people lifting one cot through a doorway."
+  },
+  {
+   "term": "Relative",
+   "meaning": "A being who shares many of their genes with you because of a common parent or grandparent.",
+   "example": "A bird feeding the chicks of her sister is helping a relative.",
+   "art": "Two birds at a nest with a small chick."
+  },
+  {
+   "term": "Gene",
+   "meaning": "A section of DNA with an instruction for making one part of a living body.",
+   "example": "The instruction for one kind of protein in your body is written in a gene.",
+   "art": "A long thread with one short section coloured in."
+  },
+  {
+   "term": "Reciprocity",
+   "meaning": "Helping someone who has helped you before, or who is likely to help you back.",
+   "example": "You lend an eraser to a classmate who lent you a pencil last week.",
+   "art": "Two children passing a pencil and an eraser to each other."
+  },
+  {
+   "term": "Kindness",
+   "meaning": "Helping or caring for another being without being asked or paid.",
+   "example": "A child brings a blanket to someone who is crying.",
+   "art": "A child holding out a small blanket to another child."
+  },
+  {
+   "term": "Reward",
+   "meaning": "Something good that you get for doing something, such as a sweet, a star or praise.",
+   "example": "A teacher gives a star to a child who finishes her work.",
+   "art": "A child holding a gold star beside a notebook."
+  },
+  {
+   "term": "Fairness",
+   "meaning": "The sense that shares and treatment should follow a rule that all sides can accept.",
+   "example": "Splitting 10 chocolates, one child keeps 9 and gives 1. The other child feels it is not fair.",
+   "art": "A scale with ten counters unevenly divided between two children."
+  },
+  {
+   "term": "Share",
+   "meaning": "A part of something that one person has, or that is divided among several.",
+   "example": "Each of four children gets a share of 3 sweets out of 12.",
+   "art": "Twelve sweets in four small piles on a table."
+  },
+  {
+   "term": "Society",
+   "meaning": "A large group of people who live in the same place and share rules, customs and ways of making a living.",
+   "example": "A village, a city and a whole country can each be called a society.",
+   "art": "A lane of houses with people doing different jobs."
+  },
+  {
+   "term": "Imitation",
+   "meaning": "Doing what you have seen another do.",
+   "example": "A child learns to tie a knot by watching a grown-up and then copying.",
+   "art": "A small child copying a grown-up tying a knot."
+  },
+  {
+   "term": "Over-imitation",
+   "meaning": "Copying every step that someone shows you, including steps that plainly are not needed.",
+   "example": "A child sees a person tap a box three times before opening it, and taps three times as well.",
+   "art": "A child tapping a lid with a spoon while a grown-up watches."
+  },
+  {
+   "term": "Conformity",
+   "meaning": "Changing what you say or do to match the group around you.",
+   "example": "When everyone at a function claps, you clap too, often before you know why.",
+   "art": "A row of people clapping with one child joining in."
+  },
+  {
+   "term": "Ally",
+   "meaning": "A person who is on your side. One ally can make it easier to say what you think.",
+   "example": "In a group where everyone says the same thing, one friend who agrees with you makes it easier to speak.",
+   "art": "Two children standing next to each other in front of a group."
+  },
+  {
+   "term": "Culture",
+   "meaning": "Everything a group learns from one another and passes on, such as skills, customs, songs and beliefs. It is passed on by learning, not through DNA.",
+   "example": "How to make idli batter, how to greet an elder and which game is played on this lane are all culture.",
+   "art": "A group of people cooking, greeting and playing a game."
+  },
+  {
+   "term": "Custom",
+   "meaning": "A way of doing something that a group has done for a long time.",
+   "example": "Taking off your shoes before entering a home is a custom in many places.",
+   "art": "A row of chappals outside a door."
+  },
+  {
+   "term": "DNA",
+   "meaning": "A long molecule inside living cells that carries instructions for building and running a body. It is passed from parents to children.",
+   "example": "The colour of your eyes depends on instructions in DNA, while the greeting you use depends on culture.",
+   "art": "A twisted ladder shape drawn inside a cell."
+  },
+  {
+   "term": "Cumulative culture",
+   "meaning": "Culture in which each generation adds improvements to what the last one knew.",
+   "example": "No single person invented the dosa. Many cooks changed the batter and the pan over generations.",
+   "art": "A line of cooks over the years, each adding a step to a dosa."
+  },
+  {
+   "term": "Generation",
+   "meaning": "All the people of about the same age in a family or a society, such as the children, the parents or the grandparents.",
+   "example": "A girl, her parents and her grandparents belong to three generations.",
+   "art": "Three lines of figures of different heights standing together."
+  },
+  {
+   "term": "Ferment",
+   "meaning": "To change food slowly by the action of tiny living beings such as yeast and bacteria. The beings are alive and do the work.",
+   "example": "Idli batter is left overnight so that bacteria and yeast work in the batter and make the batter rise.",
+   "art": "A bowl of risen idli batter with bubbles."
+  },
+  {
+   "term": "Language",
+   "meaning": "A shared system of sounds or hand signs, with rules for putting them together, which a group uses to share meaning.",
+   "example": "Tamil, Marathi, Assamese and Indian Sign Language are all languages.",
+   "art": "Four speech bubbles in four scripts."
+  },
+  {
+   "term": "Sign language",
+   "meaning": "A full language made with hands, face and body. It has its own grammar and is not a copy of a spoken language.",
+   "example": "Indian Sign Language is used by many deaf people across India.",
+   "art": "Two people signing to each other."
+  },
+  {
+   "term": "Signal",
+   "meaning": "A sound, movement or sign that carries a message from one being to another.",
+   "example": "A honeybee's dance is a signal that tells other bees where flowers are.",
+   "art": "A bee dancing in a figure of eight on a honeycomb."
+  },
+  {
+   "term": "Alarm call",
+   "meaning": "A call that an animal makes to warn others of danger.",
+   "example": "Vervet monkeys use different alarm calls for a leopard, an eagle and a snake.",
+   "art": "A monkey on a branch calling with open mouth."
+  },
+  {
+   "term": "Compass direction",
+   "meaning": "North, south, east or west, which stay the same whichever way you face.",
+   "example": "The Sun rises in the east, whether you face the door or the window.",
+   "art": "A compass drawn on a floor with a child standing on it."
+  },
+  {
+   "term": "Ritual",
+   "meaning": "An action done in a fixed way at certain times, which carries a meaning for the people who share it.",
+   "example": "Drawing a kolam at the doorstep each morning is a ritual.",
+   "art": "A woman drawing a kolam at a doorstep."
+  },
+  {
+   "term": "In-group",
+   "meaning": "A group a person feels they belong to. People tend to favour their in-group over others.",
+   "example": "On sports day, children in the red house cheer for the red house.",
+   "art": "A red team and a blue team cheering on a field."
+  },
+  {
+   "term": "Conflict",
+   "meaning": "A clash between what two people or groups want.",
+   "example": "Two lanes want to use one water tap at the same hour.",
+   "art": "Two groups pulling a rope in opposite directions."
+  },
+  {
+   "term": "Competition",
+   "meaning": "A contest where only one side can win the prize.",
+   "example": "Two teams race for one cup.",
+   "art": "Two runners reaching for a single cup."
+  },
+  {
+   "term": "Reconciliation",
+   "meaning": "A friendly coming together of two opponents soon after a conflict, which repairs their relationship.",
+   "example": "After a fight, two chimpanzees may hold out a hand and sit together.",
+   "art": "Two chimpanzees embracing after a fight."
+  },
+  {
+   "term": "Empathy",
+   "meaning": "Sharing or understanding what another being is feeling.",
+   "example": "A child feels sad when she sees a friend crying.",
+   "art": "A child with a hand on a crying friend's shoulder."
+  },
+  {
+   "term": "Situation",
+   "meaning": "The things around a person at a moment: the place, the time, the hurry, the people, the rules.",
+   "example": "A student in a rush to reach a talk is in a different situation from a student with lots of time.",
+   "art": "A student rushing past a doorway with a clock in her hand."
+  },
+  {
+   "term": "Character",
+   "meaning": "The kind of person someone is, such as kind or careful. People often explain others' actions by character and forget the situation.",
+   "example": "'He is rude' names a character. 'He is late and hungry' names a situation.",
+   "art": "A face with a label and a situation bubble beside it."
+  },
+  {
+   "term": "Commons",
+   "meaning": "Something many people share that anyone could overuse, such as a pasture, a forest, a fishing ground or a village tank.",
+   "example": "The grazing land of a village is a commons.",
+   "art": "A shared pasture with cows and a few herders."
+  },
+  {
+   "term": "Institution",
+   "meaning": "The agreed rules a group makes and follows to manage something together.",
+   "example": "A village council that sets turns for a tank is an institution.",
+   "art": "A village council under a tree discussing a tank."
+  },
+  {
+   "term": "Rule",
+   "meaning": "A line that a group agrees to follow, such as who goes first or how many may play.",
+   "example": "In a game of seven stones, the rule says a hit below the knee puts you out.",
+   "art": "A hand holding a list of three game rules."
+  },
+  {
+   "term": "Sample",
+   "meaning": "The set of people actually tested in a study.",
+   "example": "A study done only on university students has a sample of students.",
+   "art": "A big crowd with a small group circled."
+  },
+  {
+   "term": "Experiment",
+   "meaning": "A test arranged to find out what happens when one thing is changed.",
+   "example": "The Extra Tap Test shows some people a demonstration and other people none, and compares them.",
+   "art": "A table with two groups and a tally sheet."
+  },
+  {
+   "term": "Human nature",
+   "meaning": "The idea of what people are like underneath what their culture teaches. Science has no agreed definition, and some scientists doubt the two can be separated.",
+   "example": "People argue whether human nature is kind, selfish or both.",
+   "art": "A question mark over a crowd of different faces."
+  },
+  {
+   "term": "Fossil",
+   "meaning": "The remains or marks of a living being from long ago, preserved in rock.",
+   "example": "A fossil shell in a stone shows that a sea once covered the place.",
+   "art": "A stone with the print of a shell in it."
+  },
+  {
+   "term": "Mineral",
+   "meaning": "A plain substance found in rocks and in food, such as salt or calcium.",
+   "example": "Salt is a mineral that we add to food.",
+   "art": "A pinch of salt beside a rock."
+  },
+  {
+   "term": "Conductor",
+   "meaning": "On a double-decker bus, the worker who sells tickets and walks the stairs many times a day.",
+   "example": "A bus conductor climbs hundreds of stairs in a day while the driver sits.",
+   "art": "A conductor with a ticket machine climbing the stairs of a bus."
+  },
+  {
+   "term": "Instinct",
+   "meaning": "Behaviour an animal is born with and does without learning.",
+   "example": "A newborn calf struggles to stand soon after birth.",
+   "art": "A newborn calf trying to stand."
+  },
+  {
+   "term": "Primatologist",
+   "meaning": "A scientist who studies monkeys, apes and their relatives.",
+   "example": "Jane Goodall, a primatologist, watched wild chimpanzees for many years.",
+   "art": "A scientist with a notebook watching chimpanzees from a distance."
+  },
+  {
+   "term": "Anthropologist",
+   "meaning": "A scientist who studies people and their cultures, often by living with them.",
+   "example": "An anthropologist might live in a village for a year to learn how people share and settle quarrels.",
+   "art": "A person with a notebook sitting in a village courtyard."
+  },
+  {
+   "term": "Bystander",
+   "meaning": "A person who is present when something happens but is not taking part.",
+   "example": "A shopper who sees someone drop a bag is a bystander.",
+   "art": "A person on a pavement watching someone drop a bag."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Extra Tap Test: do people copy steps that do nothing?",
+   "mins": 40,
+   "days": 2,
+   "question": "If you show people how to open a steel box and add two steps that do nothing, will they copy the useless steps? Do people who are shown nothing do the useless steps?",
+   "predict": "Before you start, guess how many of the people you show will copy the useless steps, and how many of the people you show nothing will do them. Say why you think so.",
+   "fair_test": "Every person is tested alone and out of sight of the others, because someone who watches another person do it will copy. The box, the paper slip, the words said and the order of the steps are the same each time. The shown group sees the same demonstration. The other group is shown nothing and only asked to get the paper out. Each person gets one try. At least 4 people are shown and at least 2 are not.",
+   "results_table": [
+    "Person",
+    "Shown or not shown",
+    "Tapped the lid (yes or no)",
+    "Turned the box round (yes or no)",
+    "Child or grown-up"
+   ],
+   "record": "Fill in the table for every person. Count how many in each group tapped and how many turned the box. Compare the shown group with the group who were shown nothing. Then write three sentences: what I think, what I saw, why.",
+   "context": "In this investigation you show some people how to open a box with two steps that do nothing, and ask others to open it with no show. You find out if people copy steps they can see are not needed.",
+   "materials": [
+    {
+     "item": "a small steel box or tiffin tin with a tight lid",
+     "qty": 1,
+     "buy": "b-tin"
+    },
+    {
+     "item": "a strip of paper folded small, with a star drawn on it",
+     "qty": 1
+    },
+    {
+     "item": "a steel spoon for tapping the lid",
+     "qty": 1
+    },
+    {
+     "item": "a tally sheet made from paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "at least 6 people, in person or on a video call",
+     "qty": 6
+    }
+   ],
+   "setup": [
+    {
+     "art": "A steel box with a folded slip of paper inside, lid closed.",
+     "caption": "1. Put the folded paper slip inside the steel box and close the lid tight."
+    },
+    {
+     "art": "A child tapping the lid of a box with a spoon, with a grown-up watching.",
+     "caption": "2. Show a person, alone: tap the lid three times with a spoon, turn the box round once, then open it."
+    },
+    {
+     "art": "A grown-up opening a box while a child ticks boxes on a sheet.",
+     "caption": "3. Close the box and say: Now you get the paper out. Watch and tick the tally sheet."
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Make the box and the tally sheet. Practise the demonstration. Test the first two people who are shown."
+    },
+    {
+     "day": 2,
+     "mins": 20,
+     "what": "Test the other people, including the two who are shown nothing. Fill in the table and write the three sentences."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 8,
+     "do": "Fold a paper slip and draw a star on it. Put it in the steel box and close the lid. Practise the demonstration three times: tap the lid three times with a spoon, turn the box round once, then open it. Make a tally sheet with a row for each person. Write your guess first.",
+     "say": "How many of the people you show do you think will copy the taps? How many of those shown nothing will tap?",
+     "kid": "Practise the show. Make the tally sheet. Write your guess.",
+     "adult": false,
+     "parent": "Use a folded slip of paper, never a coin or a sweet, so that nothing small is in reach of a younger child. The box needs a lid that opens easily with one hand."
+    },
+    {
+     "id": "s2",
+     "mins": 4,
+     "do": "Choose at least 6 people: at least 4 to be shown, and at least 2 to be shown nothing. Decide who is in which group before you start. Ask them to wait out of sight, in another room or on another call, so they cannot watch one another.",
+     "say": "Why must each person be tested alone?",
+     "kid": "Choose your people. Put each one in a group. Keep them apart.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why must each person be tested alone?",
+       "good": [
+        "Someone who sees another person do it will copy them, and that would spoil the test.",
+        "Each person needs to meet the box fresh."
+       ]
+      }
+     ],
+     "parent": "They can be neighbours, relatives, friends or people on a video call, of any age. On a video call, the other person needs their own box with a slip inside, set out by a grown-up at their end. Do not ask a child to name who is in their family."
+    },
+    {
+     "id": "s3",
+     "mins": 10,
+     "do": "Test the shown group one by one. Say: Watch how I get the paper out. Tap the lid three times with the spoon, turn the box round once, then open it. Close the box and say: Now you get the paper out. Tick on the sheet whether the person tapped and whether they turned the box. Do not laugh or correct anyone.",
+     "say": "What did the person do first? Did they copy the taps?",
+     "kid": "Show one person at a time. Tick what each person does.",
+     "adult": false,
+     "parent": "Be kind and say nothing about what the person did. Both copying and not copying are fine answers. A child may find that nobody copies. This is possible with only four people, and it is a result worth writing down.",
+     "wait": "Do the rest on day 2 if there is no time"
+    },
+    {
+     "id": "s4",
+     "mins": 4,
+     "do": "Now test the group who are shown nothing. Hand each person the closed box and say: Please get the paper out of this box. Tick whether they tapped or turned the box. Then tell every person, shown or not, what the test was about, and thank them.",
+     "say": "What do you think they will do with the box?",
+     "kid": "Give the box. Say: Please get the paper out. Tick what they do.",
+     "adult": false,
+     "parent": "Always tell every person afterwards what the test was about. Say that there was no right or wrong way."
+    },
+    {
+     "id": "s5",
+     "mins": 6,
+     "do": "Count how many in each group tapped and how many turned the box. Work out, for each group, how many out of how many did the useless steps. If you have children and grown-ups, compare them too.",
+     "say": "Which group copied more? Is it a big difference or a small one?",
+     "kid": "Count the ticks for each group. Write the numbers.",
+     "adult": false,
+     "parent": "With very few people, a difference of one person is small. Say so in the write-up."
+    },
+    {
+     "id": "s6",
+     "mins": 5,
+     "do": "Write the three sentences: what I think, what I saw, why. If nobody copied, say why that might be. For example, a person may have guessed the trick, or may have had a different idea of what you wanted.",
+     "say": "Why do you think people copied, or did not copy, the extra steps?",
+     "kid": "Write what you think, what you saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "If nobody copied, what could be the reason?",
+       "good": [
+        "With few people, the result can be zero by chance.",
+        "A person might have seen that the steps did nothing."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "mins": 3,
+     "do": "Say what this test cannot tell you. Four people cannot show what all people do, and your people are not a fair sample of all humanity. Think of one more test to try, such as testing more people or people of other ages.",
+     "say": "What would you change to test more? Who else would you ask?",
+     "kid": "Think of one more test.",
+     "adult": false,
+     "parent": "Scientists have found over-imitation in many children and adults. They still discuss why. One idea is that people assume a step is there for a reason.",
+     "think": "Why might a person copy a step they can see is useless? Is it a mistake or a clever way to learn?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The Sharing Game: which offers do people refuse?",
+   "mins": 25,
+   "days": 1,
+   "question": "One person has 10 points and offers a share to another. If the other says no, both get nothing. How small an offer will people refuse?",
+   "predict": "Guess the smallest offer out of 10 points that most people would accept. Say why you think so.",
+   "fair_test": "Each person hears the same offers in the same order and decides alone, with no talking to the others. The points are only points and carry no sweets or money. The offers are 5, 4, 3, 2 and 1 out of 10, one at a time, and each person answers once to each. At least 3 people play.",
+   "results_table": [
+    "Person",
+    "Offer of 5",
+    "Offer of 4",
+    "Offer of 3",
+    "Offer of 2",
+    "Offer of 1"
+   ],
+   "record": "For each person write accept or refuse for each offer. Find the smallest offer that most people accepted. Then write three sentences: what I think, what I saw, why.",
+   "context": "In this investigation you play a sharing game with at least 3 people to find which offers they refuse. You find out how much fairness matters to people.",
+   "materials": [
+    {
+     "item": "10 paper chits or dried beans to stand for 10 points",
+     "qty": 10
+    },
+    {
+     "item": "a tally sheet and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "at least 3 people, in person or on a video call",
+     "qty": 3
+    }
+   ],
+   "setup": [
+    {
+     "art": "Ten paper chits in a row on a table.",
+     "caption": "1. Put 10 chits in a pile. Say: You have 10 points and will offer some to a friend."
+    },
+    {
+     "art": "A child holding up five chits while another child shakes her head.",
+     "caption": "2. Tell each person the rule: if you say yes, you both get the points. If you say no, nobody gets any."
+    },
+    {
+     "art": "A child ticking a tally sheet with accept and refuse columns.",
+     "caption": "3. Offer 5, then 4, then 3, then 2, then 1, and tick accept or refuse each time."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Explain the game to each person: you have 10 points. I offer some of them to you. If you say yes, you get what I offer and I keep the rest. If you say no, we both get nothing. Make clear that the points are only for the game.",
+     "say": "Do you think anyone will say no to a small offer? Why would anyone say no to free points?",
+     "kid": "Learn the rule. Write your guess.",
+     "adult": false,
+     "parent": "No sweets, money or screen time are at stake, so the stakes are small. Real studies use real money, and the results may differ."
+    },
+    {
+     "id": "s2",
+     "mins": 12,
+     "do": "Play with each person alone. Offer 5 out of 10, then 4, then 3, then 2, then 1, one offer at a time. Ask for accept or refuse for each offer. Tick the sheet. Do not argue or give a reason for any offer.",
+     "say": "What do you think about this offer? Would you say yes?",
+     "kid": "Make each offer. Tick accept or refuse.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why did a person refuse a small offer even though they would get nothing?",
+       "good": [
+        "It did not feel fair, and fairness mattered more than the points.",
+        "They did not want the other person to get more."
+       ]
+      }
+     ],
+     "parent": "The person decides alone and without help. Do not tell anyone their answer was right or wrong."
+    },
+    {
+     "id": "s3",
+     "mins": 5,
+     "do": "Count how many people accepted each offer. Find the smallest offer that most people accepted. Is it the same for children and grown-ups?",
+     "say": "At which offer did people begin to say no? Is it the same for everyone?",
+     "kid": "Count accepts and refuses for each offer.",
+     "adult": false,
+     "parent": "With only a few people, the result can vary a lot. Several people are better than three."
+    },
+    {
+     "id": "s4",
+     "mins": 3,
+     "do": "Write the three sentences: what I think, what I saw, why. Say what this test cannot tell you. Points in a game are not the same as real money, and fairness changes from one society to another.",
+     "say": "What do you think would change if the points were real sweets?",
+     "kid": "Write what you think, what you saw and why.",
+     "adult": false,
+     "parent": "Researchers have found that people in different societies make different offers and refuse different offers, so fairness is partly learned from the people around us.",
+     "think": "Is the same share fair in every village and every lane? Who decides?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "The copy chain: how a clap pattern changes as it passes along",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity a pattern of claps and taps is passed along a line of people, and you watch how it changes. You find out how copying keeps some things and changes others.",
+   "materials": [
+    {
+     "item": "at least 4 people, in person or on a video call",
+     "qty": 4
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Teach a 6-step pattern to the first person, pass it along 4 or more people and write down each version."
+    }
+   ],
+   "record": "Write each person's version of the pattern as a list of six actions. Circle the changes. Say which parts stayed the same and which changed.",
+   "setup": [
+    {
+     "art": "A child showing six actions on a paper strip with small pictures.",
+     "caption": "1. Make up a pattern of six actions, such as clap, tap knees, clap, snap, tap head, clap."
+    },
+    {
+     "art": "Four people in a line, each facing the next.",
+     "caption": "2. Show it to the first person. They show it to the second, who shows the third, out of sight of the others."
+    },
+    {
+     "art": "A paper with five lines of actions, with changes circled.",
+     "caption": "3. Write down each person's version and compare with the first."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Make up a pattern of six actions. Write it down. Practise it until you can do it the same way every time. Do not say what the pattern means.",
+     "say": "Which parts of your pattern do you think will change as it passes along?",
+     "kid": "Make a pattern of six actions. Write it down.",
+     "adult": false,
+     "parent": "Anything works that is easy to see and copy."
+    },
+    {
+     "id": "a1s2",
+     "mins": 10,
+     "do": "Show the pattern once to person 1. Person 1 shows it once to person 2, and so the pattern goes down the line. Each person sees it just once and cannot ask a question. Write down each version as it is done.",
+     "say": "Is the pattern still the same? What changed?",
+     "kid": "Pass the pattern along. Write each version.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which parts of the pattern changed most?",
+       "good": [
+        "The parts that were hard to remember or looked alike.",
+        "The last actions."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Compare the versions. Circle what changed, and underline what stayed the same. Say whether the changes look like mistakes or like improvements.",
+     "say": "Is a changed pattern wrong, or is it the next version of a group's culture?",
+     "kid": "Compare the versions. Circle what changed.",
+     "adult": false,
+     "parent": "Languages, games and recipes change in much the same way as they are passed on, and nobody planned the changes.",
+     "think": "If a game or a song changes slowly like this over many years, how would you know which is the original?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "One game, three versions: asking about the rules",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you ask three people how they play the same game and compare the rules. You find out that one game can have many versions and that each group thinks theirs is real.",
+   "materials": [
+    {
+     "item": "3 people you can ask, in person or by phone",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Pick a game, ask three people how they play it, write their rules and compare."
+    }
+   ],
+   "record": "A table with three columns, one for each person, and a row for each rule. Circle the rules that differ. Write one sentence about why a game might differ.",
+   "setup": [
+    {
+     "art": "A child with a notebook and a drawing of a hopscotch grid.",
+     "caption": "1. Choose a game many children play, such as seven stones, hopscotch, kho-kho or gilli-danda."
+    },
+    {
+     "art": "A phone call with a child writing down rules.",
+     "caption": "2. Ask three people: how do you play it, and what are the rules? Write each answer."
+    },
+    {
+     "art": "A table with three columns and a few circled boxes.",
+     "caption": "3. Put the rules in a table and circle the ones that differ."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "Choose a game that many children play. Write the three questions: How do you play it? What is the name for it where you live? What happens if someone breaks a rule?",
+     "say": "Do you think everyone plays your game the same way?",
+     "kid": "Choose a game. Write three questions.",
+     "adult": false,
+     "parent": "Ask people from different places, ages or families if you can, and never ask the child about who is at home."
+    },
+    {
+     "id": "a2s2",
+     "mins": 12,
+     "do": "Ask three people the three questions. Write their answers in a table with one column for each person.",
+     "say": "What did the first person say? What did the next say?",
+     "kid": "Ask three people and write their answers.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which rule was different for each person?",
+       "good": [
+        "The way a player is out, or the name of the game.",
+        "The number of players."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s3",
+     "mins": 8,
+     "do": "Compare the table. Circle the rules that differ. Say whether one version is the real one and how you could decide. Say why a game might differ from place to place.",
+     "say": "Does each person think their version is the real one? How could you decide?",
+     "kid": "Circle the differences. Write one sentence on why a game differs.",
+     "adult": false,
+     "parent": "Games are culture: they are learned, passed on and changed. The names and rules for seven stones differ from state to state, and each group is sure its own rule is the real one.",
+     "think": "If every version is a copy of a copy, where did the first one start? Does it matter?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Invent a hand sign: how a new language begins",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity two people invent hand signs for five things with no speaking. You find out how a shared sign needs an agreement.",
+   "materials": [
+    {
+     "item": "2 or more people",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Invent signs for five things, test them on another person and see which signs work."
+    }
+   ],
+   "record": "A list of the five things and your sign for each. Mark which signs the other person understood.",
+   "setup": [
+    {
+     "art": "Five small drawings: a glass, a school, a bus, a bed and two friends.",
+     "caption": "1. Choose five things: water, school, bus, sleep, friend. Do not speak."
+    },
+    {
+     "art": "A child making a hand sign beside a drawing of a glass.",
+     "caption": "2. Make a sign for each, using only hands, face and body."
+    },
+    {
+     "art": "A person guessing a sign while a child holds a tally sheet.",
+     "caption": "3. Show them to someone who has not seen them. Mark the ones they guess."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 8,
+     "do": "Choose five things from the list. Think of a sign for each, using hands, face and body, and no sounds. Practise each sign.",
+     "say": "How could you show water without any words? What would make the sign easy to guess?",
+     "kid": "Make five signs. Practise them.",
+     "adult": false,
+     "parent": "This is a game to feel how a language starts. It is not about real sign languages, which have their own grammar."
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "Show your five signs to another person who has not seen them. Let them guess what each means. Write how many they got right.",
+     "say": "Which signs did they guess? Which did they miss?",
+     "kid": "Show your signs. Count the guesses.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why did some signs work better than others?",
+       "good": [
+        "They looked like the thing, such as drinking from a cup.",
+        "A sign works when both people have agreed what it means."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s3",
+     "mins": 4,
+     "do": "Agree on one shared sign for each of the five things. Say how an agreement turns a sign into a word.",
+     "say": "How did you and the other person agree? Could a group of 100 agree?",
+     "kid": "Agree on five shared signs.",
+     "adult": false,
+     "parent": "Indian Sign Language and other sign languages are full languages. In Nicaragua, deaf children created a new sign language together when they were brought into one school. Scientists still discuss how language began.",
+     "think": "Is a sign a word if only two people know it? What makes it a language?"
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Many Causes: a card game with 12 scenes and 30 cause cards",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a card game in which players explain why a person acted as they did, using cause cards. You find out that one action has many causes at once, and that the situation is often one of them.",
+   "setup": [
+    {
+     "art": "Two piles of cards on a table, one of scene cards and one of cause cards.",
+     "caption": "1. Cut out the 12 scene cards and the 30 cause cards. Shuffle each pile separately."
+    },
+    {
+     "art": "Four players each holding four cards.",
+     "caption": "2. Deal 4 cause cards to each player. Put the rest face down as the draw pile."
+    },
+    {
+     "art": "A scene card in the middle with cause cards laid in front of each player.",
+     "caption": "3. Turn up a scene card. Each player plays a cause card that could explain it, and gives a reason."
+    }
+   ],
+   "rules": [
+    "Shuffle the 12 scene cards into one pile and the 30 cause cards into another. Deal 4 cause cards to each player and keep them hidden. Put the rest face down as the draw pile.",
+    "Each round, turn up the top scene card for all to see.",
+    "Each player picks one cause card from their hand that could explain the scene and puts it face down. When everyone has played, turn the cards over.",
+    "In turn, each player says one or two sentences: how their cause could lead to the scene.",
+    "After each explanation, the other players decide if it is convincing. If more than half of the other players nod, the player takes 1 point.",
+    "Many Causes bonus: a player may play two cards of different kinds, such as Body and Place, if both could help to explain the scene. If the group agrees that both fit, the player takes 2 points.",
+    "Cards played go to a discard pile. Everyone then draws back up to 4 cards. If the draw pile runs out, shuffle the discards to make a new one.",
+    "There are 12 scenes, so the game lasts 12 rounds, whatever the number of players.",
+    "Nobody can be told that their cause is wrong. A cause can only be more or less convincing, and two different causes may both be good for one scene.",
+    "After round 12, the player with the most points wins. If players tie, they share the win."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the cards from the printed sheets. Shuffle the 12 scene cards and the 30 cause cards separately. Deal 4 cause cards to each player.",
+     "say": "Think of one thing you did today. How many different reasons could explain it?",
+     "kid": "Cut out the cards. Shuffle them. Deal 4 cards to each player.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope for another day."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the rounds. Turn up a scene card. Everyone plays a cause card and explains. The others nod or not. Add up points on the sheet. Play until the 12 scenes are used.",
+     "say": "How could that cause lead to this scene? Is there another cause that could also fit?",
+     "kid": "Turn a scene. Play a cause. Say how it could lead to the scene.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Can two different causes both explain one scene?",
+       "good": [
+        "Yes. Many causes can act together.",
+        "Hunger and a hurry can both make a person snap."
+       ]
+      }
+     ],
+     "parent": "Praise a convincing explanation and not the player. A reason may be good even if it is not what really happened."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Count the points. Then say which kind of cause was used most often, and which kind was used least. Ask why.",
+     "say": "Which kind of cause did we forget to use? Why might we forget the situation when we explain what people do?",
+     "kid": "Count points. Say which kind of cause was used least.",
+     "adult": false,
+     "think": "When you explain what someone did, do you think of their character first or the situation first?"
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "12 scene cards",
+     "items": [
+      "A classmate snaps at you at lunch.",
+      "A girl walks past a dropped pencil case without stopping.",
+      "A boy who is usually cheerful sits alone at break.",
+      "A shopkeeper gives a customer the wrong change and says nothing.",
+      "Everyone in a queue laughs at a joke that you did not find funny, and you laugh too.",
+      "A girl holds the door for a stranger who carries heavy bags.",
+      "Two neighbours argue over where to park a cycle.",
+      "A child eats a whole snack in a minute and is still hungry.",
+      "A boy will not say sorry after a game.",
+      "A new girl in class copies the way the others hold their pencils.",
+      "A bus conductor shouts at passengers to move inside.",
+      "A child shares her tiffin with a classmate who forgot lunch."
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "30 cause cards",
+     "items": [
+      "Body: hungry",
+      "Body: very tired",
+      "Body: too hot",
+      "Body: a headache",
+      "Body: thirsty",
+      "Time: in a big hurry",
+      "Time: late for something",
+      "Time: a long wait with nothing to do",
+      "Place: a crowded room",
+      "Place: a very loud place",
+      "Others: copying friends",
+      "Others: the group is watching",
+      "Others: a friend nearby who agrees",
+      "Others: someone gave a bad example",
+      "Learned: a habit from long ago",
+      "Learned: taught by a teacher",
+      "Learned: a custom of the place",
+      "Learned: a rule of the game",
+      "Feeling: worried about something else",
+      "Feeling: excited about something",
+      "Feeling: embarrassed",
+      "Feeling: upset after a quarrel",
+      "Choice: decided on purpose",
+      "Choice: chose to help",
+      "Choice: chose to be quiet",
+      "Choice: chose to try something new",
+      "Time: only a minute to spare",
+      "Place: a hot and crowded bus",
+      "Others: an older person asked",
+      "Learned: copied from someone they admire"
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one column for each player and 12 rows for the rounds",
+     "items": [
+      "Round 1 to round 12: points for each player.",
+      "Total points for each player at the end."
+     ]
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Trace a habit back: who did you learn it from?",
+   "days": 5,
+   "mins": 65,
+   "context": "In this project you trace one habit, game or word back through the people who taught it. You find out that almost everything you do has a long chain behind it.",
+   "materials": [
+    {
+     "item": "paper and a pencil, or a notebook",
+     "qty": 1
+    },
+    {
+     "item": "a phone for calls, if people are far away",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Choose one thing you do, such as a game, a recipe step, a greeting or a word. Write who showed it to you."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Ask that person who showed it to them."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Ask one more person, or ask someone who does the same thing in a different way."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Find the same thing in another place by asking a friend, a teacher or looking in a book."
+    },
+    {
+     "day": 5,
+     "mins": 20,
+     "what": "Draw the chain with arrows and mark what changed along the way."
+    }
+   ],
+   "record": "A chain drawing with a name or description at each step, arrows between them and a note on what changed.",
+   "setup": [
+    {
+     "art": "A child writing a list of habits with one circled.",
+     "caption": "1. Choose one thing you do that you did not make up, such as a game or a recipe step."
+    },
+    {
+     "art": "A child on a phone call with a notebook on her knee.",
+     "caption": "2. Ask who showed it to you, and who showed them."
+    },
+    {
+     "art": "A hand-drawn chain with five circles joined by arrows.",
+     "caption": "3. Draw the chain with arrows and note what changed."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Choose one thing that you do and did not make up on your own. Write its name. Write who showed it to you, and where.",
+     "say": "Which habit will you choose? Who showed you?",
+     "kid": "Choose one thing you do. Write who showed you.",
+     "adult": false,
+     "parent": "Any person will do: a neighbour, a teacher, a friend, a relative or the person who showed the child. Never assume who lives in the child's home.",
+     "wait": "Ask the person the next day"
+    },
+    {
+     "id": "p1s2",
+     "mins": 20,
+     "do": "On days 2 to 4, ask who showed the person, and then ask someone else who does the same thing differently. Write each answer in your notes.",
+     "say": "Who showed them? Did they do it the same way?",
+     "kid": "Ask each person. Write the answers.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did every person do it the same way?",
+       "good": [
+        "No. Small changes crept in.",
+        "Some added a step and some left one out."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s3",
+     "mins": 30,
+     "do": "On day 5, draw the chain. Put one circle for each person, with arrows between. Write what changed from one to the next. Say how long the chain might be.",
+     "say": "Where did it start? Could anyone know?",
+     "kid": "Draw the chain. Write what changed.",
+     "adult": false,
+     "parent": "Most chains end in 'I do not know'. That is a real answer. Culture is passed on by many people over a long time.",
+     "think": "If almost everything we do came from someone else, what is truly yours?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "One tap, five households: design a fair rule",
+   "mins": 35,
+   "context": "This is a design problem. Five households share one tap that runs for a short time each morning. You design a rule they can all accept, and test it by acting it out.",
+   "problem": "Five households share one tap for 30 minutes each morning. Each household fills one pot, which takes 5 minutes, and one household needs two pots. Design a rule so that everyone fills their pots, nobody feels the rule is unfair and no water is wasted. There is more than one good answer.",
+   "constraints": [
+    "Everyone must fill their pots within the 30 minutes.",
+    "No rule may let one household always go first.",
+    "Use a timer, five cups as pots and five people to act it out. No real water is needed.",
+    "Test your rule twice and note any quarrel that starts."
+   ],
+   "materials": [
+    "5 cups or bowls as pots",
+    "a phone timer",
+    "5 slips of paper and a pencil",
+    "at least 5 people, or one person who speaks for several households"
+   ],
+   "setup": [
+    {
+     "art": "Five cups and five slips of paper beside a pretend tap.",
+     "caption": "1. Set out five cups as pots and a line where the tap is. Mark each household with a slip of paper."
+    },
+    {
+     "art": "Five people queueing with cups and a phone timer.",
+     "caption": "2. Choose a rule. Act it out: each household fills a cup for 5 minutes by the timer."
+    },
+    {
+     "art": "A child crossing out a rule on paper and writing a new one.",
+     "caption": "3. Notice any quarrel, change the rule and test again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Write the problem on paper. List all the households and the 30 minutes. Note which household needs two pots. Think about what could cause a quarrel.",
+     "say": "What might make people quarrel at one tap?",
+     "kid": "Write the problem. List what could go wrong.",
+     "adult": false,
+     "parent": "The tap is pretend. Do not use real water."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Try the usual rules. First come, first served. Turns decided by a draw of slips. A fixed order that rotates each day. Act out each rule with the timer and see if all fill their pots.",
+     "say": "Which rule leaves no one out? Which rule feels fair?",
+     "kid": "Act out each rule. Note who was left out.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which rule gave all households a fair turn?",
+       "good": [
+        "The rotating order, since each household goes first sometimes.",
+        "The draw, since nobody can plan to go first."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 12,
+     "do": "Try creative rules. Try a token passed from household to household. Try a rule where the household that went last goes first next time. Try putting the household with two pots at the start or the end. Try a plan where all the households speak together and decide. Act each one out and note any quarrel.",
+     "say": "Could the households make the rule together? Would they follow a rule they made?",
+     "kid": "Try a new rule. Note any quarrel.",
+     "adult": false,
+     "parent": "Rules that people make together are more likely to be followed. Elinor Ostrom, who studied villages around the world, found that groups often managed shared things well with rules of their own."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Choose your best rule. Write it in three short lines. Say who it helps and who it might not help.",
+     "say": "Is there anyone the rule leaves out? What would you change?",
+     "kid": "Write your best rule in three lines.",
+     "adult": false,
+     "think": "Who should decide a rule for a shared tap? The people who use it, or someone else?"
+    }
+   ],
+   "general": [
+    "First come, first served, with a timer so no one takes more than 5 minutes.",
+    "Draw slips from a bowl each morning to set the order.",
+    "A fixed order that moves along one place each day, so that everyone goes first in turn."
+   ],
+   "creative": [
+    "Pass a token from one household to the next, and the token holder fills first.",
+    "The household that went last yesterday goes first today.",
+    "The households meet, agree on the rule and write it on a board by the tap."
+   ],
+   "your_turn": "Design your own rule for something shared at home or school, such as the swing, the last seat or the cricket bat. Test it. Who made the rule? Does that change whether people follow it?"
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Cooperation, fairness and copying (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can say what cooperation, fairness and copying are, and give reasons for each.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which of these is cooperation?",
+     "opts": [
+      "Four neighbours each carry their own bag",
+      "Four neighbours carry one water tank together",
+      "Four neighbours stand in one lane"
+     ],
+     "a": 1,
+     "why": "Cooperation is acting together so that each gains something they could not get alone. Carrying a tank needs all four.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Only people cooperate with each other.",
+     "a": false,
+     "why": "False. Honeybees build one hive, wolves hunt as a pack, and cleaner fish and their clients help each other. People are not the only ones.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each into the reason it shows for helping.",
+     "cats": [
+      "Helping a relative",
+      "Returning a favour",
+      "Earning a good name"
+     ],
+     "items": [
+      [
+       "a bird feeds her sister's chicks",
+       "Helping a relative"
+      ],
+      [
+       "you lend a pencil to someone who lent you one",
+       "Returning a favour"
+      ],
+      [
+       "a girl carries bags at a fair where many people can see her",
+       "Earning a good name"
+      ],
+      [
+       "a crow shares food with a crow who shared before",
+       "Returning a favour"
+      ],
+      [
+       "an aunt takes care of a young niece",
+       "Helping a relative"
+      ]
+     ],
+     "a": "as given",
+     "why": "Biologists give three main reasons for helping: relatives share genes, helpers get help back, and a good name makes others trust you.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Doing what you have seen another person do is called ____.",
+     "a": [
+      "imitation"
+     ],
+     "why": "Imitation is copying. It is the main way that people learn from one another.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a sense of fairness help people who help others?",
+     "opts": [
+      "It makes everyone give more",
+      "It stops all helping",
+      "It protects them from being used"
+     ],
+     "a": 2,
+     "why": "A person who helps with no fairness check could be used again and again. A sense of fairness helps people say no to a very unequal share.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each word to its meaning.",
+     "pairs": [
+      [
+       "culture",
+       "what a group learns from each other and passes on"
+      ],
+      [
+       "custom",
+       "a way of doing something that a group has kept for a long time"
+      ],
+      [
+       "language",
+       "shared sounds or signs with rules"
+      ],
+      [
+       "ritual",
+       "an action done a fixed way with a shared meaning"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each word is one part of how a group's knowledge is carried along from one person to the next.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Why might a person refuse a free but tiny share, and what does that show?",
+     "lines": 3,
+     "a": "A person may feel the share is unfair and prefer to get nothing than to accept it. This shows that people care about fairness, not only about getting more.",
+     "why": "A strong answer names fairness and says that people can care about it more than a small gain.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A child who copies a step that does nothing is being silly.",
+     "a": false,
+     "why": "False. A step shown by another person usually has a reason, and a child cannot always tell which steps matter. Copying everything is a safe way to learn.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put these in order for how a habit becomes part of a group's culture.",
+     "a": [
+      "One person tries something new",
+      "Others see it and copy it",
+      "Children learn it from those around them",
+      "It becomes a custom"
+     ],
+     "why": "Copying carries a habit from one person to the next, and many generations of copying turn it into culture.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "A child copies every step, including a useless one.",
+     "views": [
+      {
+       "who": "A teacher who values quick thinking (an imagined view)",
+       "says": "The child should skip steps that do nothing. Copying them wastes time."
+      },
+      {
+       "who": "A teacher who values learning from people (an imagined view)",
+       "says": "Copying every step is a good way to learn when you cannot tell which steps matter."
+      }
+     ],
+     "ask": "When might you copy every step, and when might you skip some?",
+     "a": "Answers vary. A strong answer says copying everything is safe when the maker knows more, and skipping is safe when you can see clearly that a step does nothing.",
+     "why": "Both views are fair. Over-imitation costs a little time and helps a learner avoid missing a step they could not understand.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a chain of four people passing a game along. Show one change between two people.",
+     "a": "Four figures joined by arrows, with a label such as 'a new rule added' between two of them.",
+     "why": "Copying carries a habit along, and small changes creep in as it passes from person to person.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "A child teaches 3 others. Each of those 3 teaches 3 new children. How many know the game in all?",
+     "a": "13",
+     "why": "The first child is 1. The first round gives 3, so 4 in all. The second round gives 3 × 3 = 9 more. 1 + 3 + 9 = 13.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these is learned from a group and not passed on through DNA?",
+     "opts": [
+      "How to make idli batter",
+      "The colour of your eyes",
+      "The shape of your nose"
+     ],
+     "a": 0,
+     "why": "Culture is learned from other people. Eye colour and nose shape depend on instructions in DNA.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out: a recipe, a greeting, a game rule, a sneeze?",
+     "a": "A sneeze",
+     "why": "A recipe, a greeting and a game rule are learned from other people, so they are culture. A sneeze is a reflex of the body.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "A group gets a result that no one in it could get alone. This is called ____.",
+     "a": [
+      "cooperation"
+     ],
+     "why": "Cooperation means acting together so that each gains something they could not get alone.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Language, ritual, groups and making up (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet checks that you can say what language and ritual are, how 'us and them' groups form, and what grows or shrinks a conflict.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "The word 'maram' means tree in Tamil. Why does the sound have this meaning?",
+     "opts": [
+      "The sound looks like a tree",
+      "The group of speakers agreed on it",
+      "Trees make that sound"
+     ],
+     "a": 1,
+     "why": "Nothing in the sound is like a tree. Words work because a group of speakers has agreed what they mean.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Sign languages are full languages with their own grammar.",
+     "a": true,
+     "why": "True. Sign languages use hands, face and body, have rules for building sentences, and are not copies of spoken languages.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each example to what it shows.",
+     "pairs": [
+      [
+       "a honeybee's dance",
+       "direction and distance of flowers"
+      ],
+      [
+       "vervet monkeys' alarm calls",
+       "different calls for different dangers"
+      ],
+      [
+       "deaf children in one school",
+       "a new sign language made together"
+      ],
+      [
+       "drawing a kolam at the doorstep",
+       "a ritual"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each example is a way that groups share meaning with signals, signs or actions.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Which fact supports calling the bee dance a language?",
+     "opts": [
+      "It tells bees who were not there where flowers are",
+      "Bees dance at night",
+      "The dance is very fast"
+     ],
+     "a": 0,
+     "why": "A language passes meaning to others about things that are not present. Scientists still debate whether other features of language are present.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Give one reason why some scientists hesitate to call the bee dance a language.",
+     "lines": 3,
+     "a": "The dance carries only a small set of messages, and bees do not seem to combine signals in new ways as people do.",
+     "why": "A strong answer names a feature that human language has and the dance may lack, and says that scientists disagree.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each into whether it makes a conflict grow or shrink.",
+     "cats": [
+      "Makes conflict grow",
+      "Makes conflict shrink"
+     ],
+     "items": [
+      [
+       "two teams compete for one prize",
+       "Makes conflict grow"
+      ],
+      [
+       "two lanes work together to fix a shared tap",
+       "Makes conflict shrink"
+      ],
+      [
+       "a contest where only one side can win",
+       "Makes conflict grow"
+      ],
+      [
+       "both groups need each other to finish a task",
+       "Makes conflict shrink"
+      ],
+      [
+       "keeping a running score between teams",
+       "Makes conflict grow"
+      ]
+     ],
+     "a": "as given",
+     "why": "Competition for something only one side can have tends to grow conflict. A shared goal that needs both sides tends to shrink it.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "People can feel part of an 'us' even when groups were made for no real reason.",
+     "a": true,
+     "why": "True. In tests, people favoured their own group even when groups were made by a coin toss.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Is a ritual a waste of time?",
+     "views": [
+      {
+       "who": "A person who values practical work (an imagined view)",
+       "says": "A ritual does nothing useful, so the time could be used for something better."
+      },
+      {
+       "who": "A person who values belonging (an imagined view)",
+       "says": "A shared ritual helps a group feel together, which helps its members cooperate."
+      }
+     ],
+     "ask": "What would you test to find which view is better supported?",
+     "a": "Answers vary. A strong answer suggests comparing groups that share a ritual with groups that do not, and checking how well they cooperate.",
+     "why": "Some studies find that walking or singing in step helps people trust one another. The causes are still argued.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order for how chimpanzees and people often make up after a fight.",
+     "a": [
+      "A fight ends",
+      "The opponents come close",
+      "They touch, hold hands or sit together",
+      "The relationship is repaired"
+     ],
+     "why": "Making up often follows a fight within minutes, and gestures of touch repair the bond.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "Children in a red house cheer for the red house. That house is their ____.",
+     "a": [
+      "in-group"
+     ],
+     "why": "The group a person feels they belong to is their in-group.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A language uses only compass directions, never left and right. What must its speakers keep track of?",
+     "opts": [
+      "How tall they are",
+      "What time it is",
+      "Which way they are facing"
+     ],
+     "a": 2,
+     "why": "Compass directions stay the same whichever way you face, so speakers must always know their own direction to describe anything.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw two groups with a rope between them, and show what could turn them from rivals into partners.",
+     "a": "Two groups with a rope between them and a shared goal drawn in the middle, marked as needing both.",
+     "why": "A shared goal that needs both sides tends to turn rivals into partners.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "12 families use one tap, 5 minutes each, in turn. How long does the last family wait?",
+     "a": "55",
+     "why": "11 families go first, and each takes 5 minutes. 11 × 5 = 55 minutes.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "Making up after a fight is found only in people.",
+     "a": false,
+     "why": "False. Chimpanzees and some other primates also come together and touch after a fight.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "What might help two lanes who quarrel over one tap?",
+     "opts": [
+      "A shared plan to get a second tap",
+      "A contest for the tap",
+      "Each lane blames the other"
+     ],
+     "a": 0,
+     "why": "A shared goal that needs both sides turns rivals into partners. Competition for one prize makes conflict grow.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Weak reasoning, fair samples and human nature (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "context": "This sheet checks that you can spot weak reasoning about people, ask who was tested, and say where scientists still disagree.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "In a group, everyone but one says the same wrong answer. What helps the one person speak up?",
+     "opts": [
+      "A louder voice",
+      "One other person who agrees with them",
+      "Knowing more facts"
+     ],
+     "a": 1,
+     "why": "In tests, one ally greatly reduces the pull of the group. Standing alone is hard, and standing with one friend is easier.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A study of 100 students from one big city finds a result. What should you ask?",
+     "opts": [
+      "Would people everywhere do the same?",
+      "Were the students clever?",
+      "Was the city large?"
+     ],
+     "a": 0,
+     "why": "A study can be trusted for all people only if its sample included many kinds of people. Students in a few countries are a narrow slice.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Explain why a finding from students in a few rich countries might not hold for everyone.",
+     "lines": 4,
+     "a": "The sample is a narrow slice of humanity. People in other places may have different customs, languages and ways of sharing, so a result may differ there.",
+     "why": "A strong answer says that the sample was narrow, that cultures differ, and that you need many kinds of people to be sure.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Are people kind or selfish by nature?",
+     "views": [
+      {
+       "who": "Mencius (an ancient Chinese thinker)",
+       "says": "People are born with a feeling of kindness, like a seed, and bad conditions can spoil the seed."
+      },
+      {
+       "who": "Xunzi (an ancient Chinese thinker)",
+       "says": "People are born wanting things for themselves, and rules and teaching make them good."
+      }
+     ],
+     "ask": "What evidence from this lesson fits each view?",
+     "a": "Answers vary. A strong answer names helping, fairness and kindness in young children for one view, and conflict and favouring one's own group for the other.",
+     "why": "The evidence points both ways, and some scientists doubt that 'nature' can be separated from what a person learns.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "If a person does one cruel thing, we can be sure that the person is cruel by character.",
+     "a": false,
+     "why": "False. One action has many causes together, such as the situation, the body, what others are doing and what was learned. People often overlook the situation.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A girl snaps at a friend at lunch. What is the best first step?",
+     "opts": [
+      "Decide she is rude",
+      "Ignore it completely",
+      "Ask what is happening for her"
+     ],
+     "a": 2,
+     "why": "Many causes can lie behind one action, such as hunger, worry, a hurry or a crowd. Asking finds the cause, and deciding from character alone often misses it.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of a fair test of copying in order.",
+     "a": [
+      "Make a guess and a tally sheet",
+      "Show some people the steps, alone",
+      "Ask others to do the task with no show",
+      "Count both groups and compare"
+     ],
+     "why": "A fair test plans first, treats the groups alike except for one thing, and counts at the end.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "If four people do not copy a useless step, this proves that people do not over-imitate.",
+     "a": false,
+     "why": "False. With four people, the result may be zero by chance. Scientists have found over-imitation in many tests, so more people are needed before concluding.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "Elinor Ostrom found that villages often manage shared forests and tanks with ____ that they make themselves.",
+     "a": [
+      "rules"
+     ],
+     "why": "Ostrom, who won a Nobel prize, showed that groups often make their own rules for things they share, and these can work well.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a village notice board showing three rules for sharing a tank.",
+     "a": "A board with three short rules, such as turns for each household, a limit on how much each takes, and who checks.",
+     "why": "Rules made by the people who share something are part of how many groups look after a commons.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Write a rule that five children could accept for sharing one swing.",
+     "lines": 3,
+     "a": "A rule such as 'each child gets 3 minutes, in a fixed order that moves along each day' with a reason that all could accept it.",
+     "why": "A strong answer is clear, treats all five alike, and gives a reason why the children would follow it.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A pasture holds the grass of 20 cows. Five herders each bring 5 cows. How many cows are over the limit?",
+     "a": "5",
+     "why": "5 herders × 5 cows = 25 cows. 25 − 20 = 5 cows over the limit.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why do some scientists doubt we can separate 'human nature' from culture?",
+     "opts": [
+      "People have no nature",
+      "Every person grows up inside a culture",
+      "Culture is the same everywhere"
+     ],
+     "a": 1,
+     "why": "We cannot raise a person outside any culture to see what is left, so what is 'natural' and what is learned are tangled together.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which is not a social animal: honeybees, ants, wolves, a lone crow asleep?",
+     "a": "A lone crow asleep",
+     "why": "Honeybees, ants and wolves live together and depend on one another. A single crow asleep is one being alone, though crows are social animals in other ways.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A fair rule in one village must be the same in every village.",
+     "a": false,
+     "why": "False. In tests, different societies make different offers and accept different shares, so ideas of fair shares can differ between places.",
+     "outcome": 1
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Which shows cooperation?",
+   "opts": [
+    "Three children sit near each other",
+    "Three children each carry a chair",
+    "Three children carry a table through a door together"
+   ],
+   "a": 2,
+   "why": "Cooperation is acting together to get something that nobody could get alone. Each child carrying a chair alone does not need the others.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A child lends her pencil because the other child lent one last week. Which reason is this?",
+   "opts": [
+    "Returning a favour",
+    "Helping a relative",
+    "Earning a good name"
+   ],
+   "a": 0,
+   "why": "Helping someone who helped you before is called reciprocity. It is one of three main reasons that biologists give.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "In the sharing game, someone refuses a tiny offer and gets nothing. What does this show?",
+   "opts": [
+    "The person cannot count",
+    "Fairness can matter more than a small gain",
+    "The person dislikes the game"
+   ],
+   "a": 1,
+   "why": "Refusing means choosing nothing over a very unequal share. It shows that a sense of fairness can outweigh a small gain.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Two societies play the same sharing game and make different offers. What does this suggest?",
+   "opts": [
+    "One society is wrong",
+    "Fairness is the same everywhere",
+    "What counts as fair is partly learned"
+   ],
+   "a": 2,
+   "why": "Different societies have different ideas about a fair share, and children learn those ideas from the people around them.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why might a child copy a step that she can see does nothing?",
+   "opts": [
+    "She assumes every step the other person shows has a reason",
+    "She cannot see what is happening",
+    "She does not want to learn"
+   ],
+   "a": 0,
+   "why": "Copying everything shown is a safe way to learn when you cannot tell which steps matter. This is called over-imitation.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "In your own copying test, nobody copies the useless steps. What is a fair conclusion?",
+   "opts": [
+    "People never copy useless steps",
+    "Try more people and ask why",
+    "The test was wasted"
+   ],
+   "a": 1,
+   "why": "With only a few people, any result can happen by chance. A fair conclusion asks for more people and thinks about why.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these is culture and not passed on through DNA?",
+   "opts": [
+    "The colour of a person's eyes",
+    "The number of fingers on a hand",
+    "The way a group greets an elder"
+   ],
+   "a": 2,
+   "why": "Culture is what groups learn from one another. Eye colour and fingers come from instructions in DNA.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why do scientists disagree on whether the bee dance is a language?",
+   "opts": [
+    "It may lack some features that languages have",
+    "Bees do not dance",
+    "The dance is too loud"
+   ],
+   "a": 0,
+   "why": "The dance gives direction and distance, which is like a language. Scientists differ on whether the other features of a language are there.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Children split into two teams by a coin toss soon prefer their own team. What does this show?",
+   "opts": [
+    "The coin was unfair",
+    "People form 'us' groups very easily",
+    "Teams are always unfair"
+   ],
+   "a": 1,
+   "why": "Even when groups are made for no real reason, people tend to favour their own group.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Two lanes quarrel over one tap. What is most likely to end the quarrel?",
+   "opts": [
+    "A contest with one prize",
+    "More people in each lane",
+    "A goal they can only reach together"
+   ],
+   "a": 2,
+   "why": "Competition for one prize grows conflict, and a shared goal that needs both sides tends to shrink it.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Students in a hurry walk past a person who needs help. Students with time stop. What does this suggest?",
+   "opts": [
+    "The situation shapes what people do",
+    "Hurried students are unkind",
+    "Helpers are born, not made"
+   ],
+   "a": 0,
+   "why": "The same kind of person can act differently in different situations. People often overlook the situation when they explain what others do.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Why do scientists not agree whether people are kind or selfish by nature?",
+   "opts": [
+    "No one has studied it",
+    "The evidence points both ways",
+    "Everyone is the same"
+   ],
+   "a": 1,
+   "why": "Studies show kindness and conflict. 'Human nature' is also hard to separate from culture, so scientists still argue.",
+   "outcome": 6
+  },
+  {
+   "t": "truefalse",
+   "p": "A study of university students from a few countries shows how all people behave.",
+   "a": false,
+   "why": "False. A finding can be trusted for all people only if the sample included many kinds of people. Students in a few countries are a narrow slice.",
+   "outcome": 6
+  }
+ ],
+ "maths": [
+  {
+   "problem": "In the Extra Tap Test, 3 of the 4 shown people tapped the lid and 0 of the 2 asked people tapped. Write each as a fraction and a percentage of its group. How many more out of 100 would tap in the shown group, if the pattern held?",
+   "answer": "3 out of 4 is 75 percent. 0 out of 2 is 0 percent. If the pattern held, 75 more out of every 100 in the shown group.",
+   "explain": "3 ÷ 4 = 0.75, which is 75 out of 100. 0 ÷ 2 = 0. The difference is 75 − 0 = 75 out of 100. With so few people this is only a hint.",
+   "math_unit": "math.fractions.decimals-and-percentages.L4",
+   "how": "e1",
+   "context": "This problem turns the counts from an Extra Tap Test into fractions and percentages so that two groups of different sizes can be compared.",
+   "why_maths": "Groups of different sizes are compared with fractions and percentages, because 3 of 4 and 0 of 2 cannot be compared by counting alone."
+  },
+  {
+   "problem": "In the sharing game, a person has 10 points and offers 2. Nine of 10 players are asked about this offer, and 6 say no. What fraction of the players refused? What is the point total that the proposer lost by being refused?",
+   "answer": "6 out of 9 refused, which is two thirds. The proposer lost the 8 points that the proposer would have kept.",
+   "explain": "6 ÷ 9 = 2/3. The proposer offered 2 and kept 8. If the offer is refused, both get nothing, so the proposer loses the 8 points.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "e2",
+   "context": "This problem uses the numbers of the sharing game to find a fraction of refusals and a loss from refusing.",
+   "why_maths": "A fraction says how many in a group did something, and a difference says what a choice cost. Both are needed to read a sharing game."
+  },
+  {
+   "problem": "A tap runs for 30 minutes. Each pot takes 5 minutes to fill. One household needs 2 pots and 4 others need 1 pot each. How many minutes of tap time are needed, and how many are left over?",
+   "answer": "30 minutes are needed and none are left over.",
+   "explain": "Pots needed: 2 + 4 = 6. Time: 6 × 5 = 30 minutes. 30 − 30 = 0 minutes left, so every minute is used and a quarrel could start with any delay.",
+   "math_unit": "math.multiplication.multi-digit.L4",
+   "how": "ch1",
+   "context": "This problem checks that a rule for one tap can fit all the pots into the time that the tap runs.",
+   "why_maths": "Sharing a limited time needs the sum of all the needs, so that a rule can be tested before people quarrel."
+  }
+ ],
+ "jokes": [
+  {
+   "j": "Why did Meena say no to an offer of one chit out of ten?",
+   "a": "She did the sums: one tenth of the chits and nine tenths of the unfairness."
+  },
+  {
+   "j": "Why did the honeybee win the map-reading prize?",
+   "a": "She needed no phone, only a dance floor and the Sun."
+  },
+  {
+   "j": "Why did the child tap the box three times before opening it?",
+   "a": "Because the grown-up did, and nobody wanted to be the first to find out what the taps were for."
+  },
+  {
+   "j": "Why are rules at the village tap so long?",
+   "a": "Because every pot has its own idea of who is first."
+  },
+  {
+   "j": "What did the red house say to the blue house?",
+   "a": "'We can agree on one thing: the cake is for both of us.'"
+  },
+  {
+   "j": "Why do two lanes play the same game with different rules?",
+   "a": "Each lane is sure its rule is the real one, and nobody has ever checked with the stones."
+  },
+  {
+   "j": "What is the quickest language to learn?",
+   "a": "A smile. It needs no grammar and has no exam."
+  },
+  {
+   "j": "Why did the vervet alarm call win a prize?",
+   "a": "It came in three flavours: leopard, eagle and snake."
+  },
+  {
+   "j": "Why did the kolam never get lost?",
+   "a": "Because everyone who saw it drew it again tomorrow."
+  }
+ ],
+ "spotted": [
+  {
+   "text": "At a queue in a shop or a bus stop, watch how people copy each other, such as stepping forward together. Notice how nobody was told to.",
+   "art": "A queue at a bus stop with arrows showing people stepping forward together."
+  },
+  {
+   "text": "At a festival or a wedding, look for actions done the same way by everyone, such as clapping, lighting a lamp or drawing a kolam. Notice what each one means to the people doing it.",
+   "art": "People at a festival clapping and lighting lamps together."
+  },
+  {
+   "text": "Listen to how a friend greets a person, and how a new person greets. Notice which parts you have copied from others.",
+   "art": "Two children greeting with a hand gesture, with a speech bubble over each."
+  },
+  {
+   "text": "Watch crows or bees near your home. Notice when they seem to follow each other to food or flowers.",
+   "art": "A group of crows landing near a heap of food while one calls."
+  },
+  {
+   "text": "On a road, look at the signs and shops in two or three languages or scripts. Notice that a group of speakers agreed on every one of those signs.",
+   "art": "A road sign in three scripts beside a shop board in another."
+  },
+  {
+   "text": "At school, watch how teams form for a game. Notice how quickly children cheer for their own side, even if the teams were made by counting off.",
+   "art": "Children in two teams cheering at a school ground."
+  }
+ ],
+ "applications": [
+  "Village water committees and forest councils across India, such as the Van Panchayats of Uttarakhand, use rules that the users make to share a forest or a tank.",
+  "Teachers and children use rules made together at the start of the year, and this helps classes where everyone follows the rules because they helped to write them.",
+  "Scientists who test a medicine or a teaching method must include many kinds of people in the sample, so that the result does not fit only a narrow group.",
+  "Peace builders and school counsellors help two groups in a quarrel by finding a shared goal, such as cleaning a shared well, so that both groups need each other.",
+  "Language teachers and deaf communities in India work to record and teach Indian Sign Language so that children who sign can learn in their own language.",
+  "Cooks, weavers and farmers pass on skills by showing, not by writing. Learning by copying is how a recipe, a weave or a way of sowing reaches the next generation."
+ ],
+ "ask_kids": [
+  "Think of one thing that you do each day. Who do you think you first saw doing it?",
+  "If three people saw different results in a sharing game, how could you decide who is right?",
+  "What is one rule of a game that you were told was the real rule? Does someone else play it differently?",
+  "When you hear a language you do not know, what do you listen for to guess what is happening?",
+  "If two groups need each other to finish a job, what happens to their quarrel?",
+  "If you were asked to design a rule for sharing one swing, who would you ask first?"
+ ],
+ "warmup": [
+  {
+   "q": "What do we call acting together to get what none of you could get alone?",
+   "a": "Cooperation."
+  },
+  {
+   "q": "Name one non-human animal who cooperates.",
+   "a": "A honeybee, a wolf, an ant or a cleaner fish. Many others do."
+  },
+  {
+   "q": "What is copying a step that does nothing called?",
+   "a": "Over-imitation."
+  },
+  {
+   "q": "True or false: a ritual is any action done the same way with a shared meaning.",
+   "a": "True. A kolam at the doorstep is an example."
+  },
+  {
+   "q": "Which is culture: a game rule or the colour of your eyes?",
+   "a": "A game rule. Culture is learned from others, not passed on through DNA."
+  },
+  {
+   "q": "What is a sample in a study?",
+   "a": "The set of people actually tested."
+  },
+  {
+   "q": "What does a sense of fairness protect a helper from?",
+   "a": "Being used again and again."
+  }
+ ],
+ "warm": {
+  "words": [
+   "SHARE",
+   "GROUP",
+   "TRUST",
+   "LEARN",
+   "HELPS"
+  ],
+  "quiz": [
+   [
+    "Honeybees cooperate to build one hive.",
+    true,
+    "They work together at a job that none could do alone."
+   ],
+   [
+    "Only humans have any kind of culture.",
+    false,
+    "Chimpanzees, whales and other animals pass on habits by learning."
+   ],
+   [
+    "Fairness is exactly the same in every society.",
+    false,
+    "What counts as fair shares changes between societies."
+   ],
+   [
+    "Children sometimes copy steps that do nothing.",
+    true,
+    "This is called over-imitation."
+   ],
+   [
+    "A language needs a group to agree what the sounds or signs mean.",
+    true,
+    "Nothing in the sound 'tree' looks like a tree."
+   ],
+   [
+    "Sign languages have no grammar.",
+    false,
+    "They have their own grammar and are full languages."
+   ],
+   [
+    "Conflict tends to grow when two groups compete for one prize.",
+    true,
+    "A shared goal shrinks conflict."
+   ],
+   [
+    "One action has only one cause.",
+    false,
+    "Many causes act together."
+   ],
+   [
+    "A rule made by the people who use a thing can work well.",
+    true,
+    "Many villages make rules for shared tanks and forests."
+   ],
+   [
+    "People can be sure what they are like underneath their culture.",
+    false,
+    "Scientists still argue about what human nature is."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Bee",
+     "Ant",
+     "Wolf",
+     "Stone"
+    ],
+    "Stone",
+    "Bees, ants and wolves are living social animals. A stone is not alive."
+   ],
+   [
+    [
+     "Recipe",
+     "Greeting",
+     "Game rule",
+     "Sneeze"
+    ],
+    "Sneeze",
+    "The first three are learned from people. A sneeze is a reflex."
+   ],
+   [
+    [
+     "Share",
+     "Group",
+     "Trust",
+     "Table"
+    ],
+    "Table",
+    "Share, group and trust are about people together. A table is a thing."
+   ],
+   [
+    [
+     "Kolam",
+     "Anthem",
+     "Handshake",
+     "Hiccup"
+    ],
+    "Hiccup",
+    "The first three are rituals. A hiccup is a reflex."
+   ],
+   [
+    [
+     "Ally",
+     "Rival",
+     "Friend",
+     "Helper"
+    ],
+    "Rival",
+    "An ally, a friend and a helper are on your side. A rival is on the other."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "buy": [
+  {
+   "id": "b-tin",
+   "item": "A small steel tiffin tin (optional)",
+   "kind": "tool",
+   "why": "For the Extra Tap Test. About ₹100 to ₹250.",
+   "url": "https://www.amazon.in/s?k=steel+tiffin+box+small+lid",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "A steel dabba from the kitchen, or a plastic box with a lid, works too."
+  },
+  {
+   "id": "b-chits",
+   "item": "Plain paper slips or sticky notes",
+   "kind": "material",
+   "why": "For the sharing game, the paper slip and the tally sheets. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=sticky+notes+pad",
+   "used_in": [
+    "e1",
+    "e2",
+    "ch1"
+   ],
+   "plan": "Cut an old notebook page into small squares."
+  },
+  {
+   "id": "b-stones",
+   "item": "A set of seven flat stones or a lagori set",
+   "kind": "tool",
+   "why": "To play seven stones or lagori, as in the story and the activity on rules. About ₹100 to ₹250.",
+   "url": "https://www.amazon.in/s?k=lagori+seven+stones+game",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Use seven flat stones, or seven stacked tins or books."
+  },
+  {
+   "id": "b-notebook",
+   "item": "A notebook for tally sheets",
+   "kind": "material",
+   "why": "For tally sheets, tables and the habit chain. About ₹40 to ₹80.",
+   "url": "https://www.amazon.in/s?k=notebook+ruled+small",
+   "used_in": [
+    "e1",
+    "e2",
+    "a1",
+    "a2",
+    "p1"
+   ],
+   "plan": "Use any scrap paper."
+  },
+  {
+   "id": "b-pencils",
+   "item": "Coloured pencils or pens",
+   "kind": "material",
+   "why": "For colouring chains, tables and drawings. About ₹60 to ₹150.",
+   "url": "https://www.amazon.in/s?k=coloured+pencils+kids",
+   "used_in": [
+    "a1",
+    "ch1",
+    "p1"
+   ],
+   "plan": "Use any pencil and shade lightly."
+  },
+  {
+   "id": "b-book",
+   "item": "A book of Indian folk games (optional)",
+   "kind": "book",
+   "why": "A parent can read aloud about games played across India. About ₹150 to ₹400.",
+   "url": "https://www.amazon.in/s?k=book+traditional+indian+games+children",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "A library copy or a grandparent's memory works."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "a1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a1",
+   "a2",
+   "a3",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "videos": [
+  {
+   "title": "How honeybees tell each other where flowers are",
+   "channel": "a nature or science channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the bee dance that gives other bees the direction and distance of flowers.",
+   "check": "Video id still to find. A parent should search for this title and preview it before showing it."
+  },
+  {
+   "title": "Why people copy: over-imitation in children",
+   "channel": "a science channel",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how children copy steps that do nothing, as in the Extra Tap Test.",
+   "check": "Video id still to find. A parent should search for this title and preview it before showing it."
+  },
+  {
+   "title": "How a new sign language began in Nicaragua",
+   "channel": "a science or language channel",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how deaf children made a new language together.",
+   "check": "Video id still to find. A parent should search for this title and preview it before showing it."
+  }
+ ],
+ "links": [],
+ "song": {
+  "topic_level": "sci.me-and-others.L4",
+  "title": "We Learned It From Each Other",
+  "note": "Topic-level song"
  }
 }

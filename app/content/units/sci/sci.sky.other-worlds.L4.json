@@ -33,7 +33,7 @@
    "perspectives": [],
    "one_view": "That stars are distant suns, and how far the near ones are, has been measured directly and is agreed.",
    "art": "The Sun with its planets on the left, a long dotted line marked 4.2 light-years, and a small red star with one planet on the right.",
-   "context": "This card says what an exoplanet is and introduces the light-year, the unit for distances to stars."
+   "context": "This card says what an exoplanet is and introduces the light-year, the measure for distances to stars."
   },
   {
    "concept": "People argued about other worlds for two thousand years before anyone found one",
@@ -153,7 +153,7 @@
    "definition": "PARAS is an instrument at Mount Abu in Rajasthan, built by the Physical Research Laboratory in Ahmedabad, that measures the wobble of stars.",
    "description": "The wobble method needs an instrument that splits starlight into its colours very finely and stays steady for years. The Physical Research Laboratory in Ahmedabad built one, called PARAS, and fixed it to a telescope at Mount Abu. In 2018 a team led by Abhijit Chakraborty used it to weigh a planet now called K2-236b, about 600 light-years away. The planet is about 27 times as heavy as the Earth and about 6 times as wide. It goes round its star in about 19 and a half days. This made India one of a small number of countries that have measured the mass of an exoplanet with their own instrument.",
    "examples": [
-    "In 2019 a star about 340 light-years away was named Bibha, after the physicist Bibha Chowdhuri, who studied particles from space in the 1930s and 1940s and was little credited in her lifetime. Its planet was named Santamasa, a Sanskrit word for clouded.",
+    "In 2019 a star about 340 light-years away was named Bibha, after the physicist Bibha Chowdhuri. She studied particles from space in the 1930s and 1940s and was little credited in her lifetime. Its planet was named Santamasa, a Sanskrit word for clouded.",
     "The names Bibha and Santamasa were chosen through a public contest in India."
    ],
    "perspectives": [],
@@ -387,7 +387,7 @@
    "concept": "Reading a far planet's air: the next step, and its first argument",
    "status": "debated",
    "definition": "When a planet crosses its star, a little starlight passes through the planet's air. Each gas removes its own colours from that light, so the missing colours show which gases are there.",
-   "description": "How could we ever know what a far planet's air holds? During a dip, a thin ring of starlight shines through the planet's air on its way to us. Each gas takes out its own set of colours. The James Webb Space Telescope, launched in 2021, is the first that can read this for small planets. In 2023 a team led by Nikku Madhusudhan, an astronomer who grew up in India and works at Cambridge, found methane and carbon dioxide in the air of a planet called K2-18b. They also reported a faint hint of a gas that on Earth is made mostly by living beings in the sea. Other teams studied the same data and did not find that hint convincing.",
+   "description": "How could we ever know what a far planet's air holds? During a dip, a thin ring of starlight shines through the planet's air on its way to us. Each gas takes out its own set of colours. The James Webb Space Telescope, launched in 2021, is the first that can read this for small planets. In 2023 a team led by Nikku Madhusudhan found methane and carbon dioxide in the air of a planet called K2-18b. Madhusudhan is an astronomer who grew up in India and works at Cambridge. Madhusudhan is an astronomer who grew up in India and works at Cambridge. They also reported a faint hint of a gas that on Earth is made mostly by living beings in the sea. Other teams studied the same data and did not find that hint convincing.",
    "examples": [
     "K2-18b is about 120 light-years away and about 2.6 times as wide as the Earth. It lies in its star's Goldilocks zone.",
     "In 2022 the same telescope made the first clear finding of carbon dioxide in the air of any exoplanet, a hot giant called WASP-39b."
@@ -395,7 +395,7 @@
    "perspectives": [
     {
      "who": "Nikku Madhusudhan and his team, in 2023 and 2025",
-     "explanation": "The data fit a world with a deep ocean under air rich in hydrogen. The extra gas, if real, would be hard to explain without life, and more observing time will settle it."
+     "explanation": "The data fit a world with a deep ocean under air rich in hydrogen. The extra gas, if real, would be hard to explain without life, and further observing time will settle it."
     },
     {
      "who": "Other astronomers who re-examined the same data",
@@ -431,7 +431,7 @@
   },
   {
    "text": "Seen from other stars, the Earth is itself a planet that crosses its sun.",
-   "evidence": "In 2021 Lisa Kaltenegger and Jackie Faherty used star positions from the Gaia spacecraft to list about 1,700 stars within about 300 light-years that have been lined up to see the Earth cross the Sun at some time in the last 5,000 years."
+   "evidence": "In 2021 Lisa Kaltenegger and Jackie Faherty used star positions from the Gaia spacecraft. They listed about 1,700 stars within about 300 light-years that are lined up to see the Earth cross the Sun. The lining up holds for some time in the last 5,000 years."
   }
  ],
  "challenging": [
@@ -523,7 +523,7 @@
    "'Water vapour. A little methane. And a great deal of oxygen, which should not be there. Oxygen joins itself to rocks and vanishes unless something keeps making it. She would write in her notebook: something on the third planet is making oxygen, all the time.'",
    "'The trees,' said Thenmozhi. 'And the green scum on the tank. They make it.'",
    "'So she would say we are in the Goldilocks zone,' said Imran. 'Just right.'",
-   "'Would she?' said Dr Revathi. 'Here is something most people do not know. For the first living beings on the Earth, oxygen was a poison. Many of their descendants still hide from it, deep in mud and inside the stomachs of cows. If our astronomer is that kind of being, she looks at our oxygen and shudders. She crosses the Earth off her list. Too dangerous. Not just right at all.'",
+   "'Would she?' said Dr Revathi. 'Here is something most people do not know. For the first living beings on the Earth, oxygen was a poison. Many of their descendants still live only where there is none, deep in mud and inside the stomachs of cows. If our astronomer is that kind of being, she looks at our oxygen and shudders. She crosses the Earth off her list. Too dangerous. Not just right at all.'",
    "Thenmozhi frowned. 'But it is just right. We are here.'",
    "'It is just right for whoever grew up in it,' said Dr Revathi. 'And the ones who grew up in it changed it. The green scum made the oxygen. The oxygen made room for beings who breathe. The beings who breathe then call the place perfect.'",
    "Imran turned back to the laptop. 'So this planet. With the dent. Is it just right?'",
@@ -567,7 +567,7 @@
   "teachings": [
    {
     "source": "Anguttara Nikaya, Book of the Threes, the discourse on world-systems",
-    "teaching": "The Buddha tells Ananda that as far as suns and moons revolve and shine, there is a thousandfold world, with a thousand suns and a thousand moons, and that there are world-systems thousands of times larger still.",
+    "teaching": "The Buddha tells Ananda that as far as suns and moons revolve and shine, there is a thousandfold world, with a thousand suns and a thousand moons. He adds that there are world-systems thousands of times larger still.",
     "link": "The text does not describe exoplanets and was not based on measurement. It does refuse to treat our own sun and moon as the only ones, which is what the wobble and the dip have now shown by measurement."
    },
    {
@@ -652,7 +652,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation uses a 30-centimetre ruler, a pencil with flat sides, sticky tape and seven coins of the same kind and design. It works in any flat in any season, with no flame, no Sun and no mains electricity. Coins are small parts, so they stay away from children under five. 'Heat' is used where heat is meant. Living beings are 'they' or 'who' throughout, including bacteria. The card on life says plainly that life has no final definition. No family shape is assumed. The cards do not point to other lessons. Every item in the verify list was written from memory and must be checked before a quiz item is built on it.",
+  "note": "Deep fields only. The main investigation uses a 30-centimetre ruler, a pencil with flat sides, sticky tape and seven coins of the same kind and design. It works in any flat in any season, with no flame, no Sun and no mains electricity. Coins are small parts, so they stay away from children under five. 'Heat' is used where heat is meant. Living beings are 'they' or 'who' throughout, including bacteria. The card on life says plainly that life has no final definition. No family shape is assumed. The cards do not point to other lessons. Every item in the verify list was written from memory and must be checked before a quiz item is built on it. Routine parts: the Dip Count uses squared paper and round objects and shows area, not real light. The game was simulated for 2, 3 and 4 players. Numbers in the balance test, the dip count, the strip and the challenge were checked by program. Routine parts: the Dip Count uses squared paper and round objects and shows area, not real light. The game was simulated for 2, 3 and 4 players. Numbers in the balance test, the dip count, the strip and the challenge were checked by program. Routine parts: the Dip Count uses squared paper and round objects and shows area, not real light. The game was simulated for 2, 3 and 4 players. Numbers in the balance test, the dip count, the strip and the challenge were checked by program.",
   "main_investigation": "The Balance Point Test. The child rests a 30-centimetre ruler across a flat-sided pencil at the 15-centimetre mark and checks that it balances empty. They tape one coin with its middle on the 3-centimetre mark, which is 12 centimetres from the pencil. Before each round the child guesses where a stack must sit on the other side to balance, and says why. They slide a stack of 1, 2, 3, 4 and then 6 coins until the ruler balances, read the stack's distance from the pencil, and try each three times, because one try can be a fluke. They should find about 12, 6, 4, 3 and 2 centimetres, and that the number of coins multiplied by the distance is about 12 each time. The child then predicts where a stack of 12 coins would sit, and whether any stack could balance exactly on the pencil. Last, they tape the six-stack and the single coin in place, hang the ruler by a thread tied at the balance point and turn it gently: the stack should make a small circle and the single coin a large one. About 30 minutes. The child does not know the pattern beforehand. Backup: if the coins differ in design they may differ in weight, so use identical steel washers or identical erasers. If the ruler will not settle, use a thicker marker pen as the rest and accept half a centimetre either way.",
   "verify": [
    "More than 6,000 confirmed exoplanets by late 2025 (NASA Exoplanet Archive).",
@@ -687,10 +687,2126 @@
    "Epicurus, Letter to Herodotus. Aristotle, On the Heavens, book 1. Fakhr al-Din al-Razi about 1200 CE. Bruno 1584. Nicholas of Cusa, On Learned Ignorance, book 2, chapters 11 and 12, 1440 CE.",
    "Monod, Chance and Necessity, 1970. Lovelock and Margulis in the 1970s.",
    "Mayor and Queloz's discovery was confirmed within weeks by Marcy and Butler. Fischer and the first multi-planet system in 1999. Charbonneau and Henry, 1999.",
-   "Vainu Bappu Observatory at Kavalur in the Javadi Hills and its visitor evenings."
+   "Vainu Bappu Observatory at Kavalur in the Javadi Hills and its visitor evenings.",
+   "Routine parts: the game's invented worlds and beings are made-up, modelled on the Earth, Venus, Mars, Europa, Titan and hot springs.",
+   "Routine parts: Voyager 1 at about 17 kilometres per second and the speed of light at about 300,000 kilometres per second give about 75,000 years.",
+   "Routine parts: the game's invented worlds and beings are made-up, modelled on the Earth, Venus, Mars, Europa, Titan and hot springs.",
+   "Routine parts: Voyager 1 at about 17 kilometres per second and the speed of light at about 300,000 kilometres per second give about 75,000 years.",
+   "Routine parts: the game's invented worlds and beings are made-up, modelled on the Earth, Venus, Mars, Europa, Titan and hot springs.",
+   "Routine parts: Voyager 1 at about 17 kilometres per second and the speed of light at about 300,000 kilometres per second give about 75,000 years."
   ],
   "flashcard_words": [
-   "star", "planet", "exoplanet", "solar system", "light-year", "orbit (path round a star)", "glare", "reflect", "gravity", "mass", "balance point", "wobble method", "transit (crossing)", "dip", "telescope", "density", "rocky planet", "gas giant", "hot Jupiter", "super-Earth", "mini-Neptune", "brown dwarf", "pulsar", "life", "liquid", "habitable", "Goldilocks zone (habitable zone)", "greenhouse effect", "carbon dioxide", "oxygen", "methane", "atmosphere (air of a planet)", "air pressure", "red dwarf", "flare", "magnetic field", "bacteria", "cyanobacteria", "galaxy", "Milky Way"
+   "star",
+   "planet",
+   "exoplanet",
+   "solar system",
+   "light-year",
+   "orbit (path round a star)",
+   "glare",
+   "reflect",
+   "gravity",
+   "mass",
+   "balance point",
+   "wobble method",
+   "transit (crossing)",
+   "dip",
+   "telescope",
+   "density",
+   "rocky planet",
+   "gas giant",
+   "hot Jupiter",
+   "super-Earth",
+   "mini-Neptune",
+   "brown dwarf",
+   "pulsar",
+   "life",
+   "liquid",
+   "habitable",
+   "Goldilocks zone (habitable zone)",
+   "greenhouse effect",
+   "carbon dioxide",
+   "oxygen",
+   "methane",
+   "atmosphere (air of a planet)",
+   "air pressure",
+   "red dwarf",
+   "flare",
+   "magnetic field",
+   "bacteria",
+   "cyanobacteria",
+   "galaxy",
+   "Milky Way"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Energy",
+   "meaning": "What makes things move, heat up or glow. Science has no final definition of energy: we can measure it and follow where it goes, and nobody yet knows what it is at its deepest level.",
+   "example": "A star gives out energy as light and heat. What do you think energy might be?",
+   "art": "A star with rays of light and heat"
+  },
+  {
+   "term": "Star",
+   "meaning": "A huge ball of hot glowing gas that gives out its own light and heat. The Sun is a star.",
+   "example": "Every point of light at night, apart from a few planets, is a star like the Sun, very far away.",
+   "art": "The Sun beside a faraway star, both glowing"
+  },
+  {
+   "term": "Planet",
+   "meaning": "A world that goes round a star and gives out no light of its own.",
+   "example": "The Earth is a planet that goes round the Sun.",
+   "art": "A small planet with a path round a star"
+  },
+  {
+   "term": "Exoplanet",
+   "meaning": "A planet that goes round a star other than the Sun.",
+   "example": "The planet of the star 51 Pegasi is an exoplanet.",
+   "art": "A star with a faint planet far from our Sun"
+  },
+  {
+   "term": "Solar system",
+   "meaning": "A star and all the planets, moons and smaller things that go round it. Ours has the Sun and eight planets.",
+   "example": "The Earth, Jupiter and Mars are in our solar system.",
+   "art": "The Sun with eight planets on rings"
+  },
+  {
+   "term": "Light-year",
+   "meaning": "The distance light travels in one year, about 9.5 lakh crore kilometres.",
+   "example": "Proxima Centauri is 4.2 light-years away, so its light takes 4.2 years to reach us.",
+   "art": "A beam of light crossing a long strip marked with years"
+  },
+  {
+   "term": "Orbit",
+   "meaning": "The path that one body takes round another, because of gravity.",
+   "example": "The Earth's orbit round the Sun takes one year.",
+   "art": "A planet on a ring-shaped path round a star"
+  },
+  {
+   "term": "Glare",
+   "meaning": "A very bright light that hides anything faint beside it.",
+   "example": "A firefly next to a torch cannot be seen from far away, because of the torch's glare.",
+   "art": "A bright lamp with a tiny firefly beside it"
+  },
+  {
+   "term": "Reflect",
+   "meaning": "To bounce light back from a surface.",
+   "example": "The Moon and the planets shine only because they reflect sunlight.",
+   "art": "A mirror bouncing a torch beam"
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull between things that have mass, such as a star and a planet. Science has no final definition of gravity: we can measure its pull very exactly, and nobody yet knows what gravity is at its deepest level.",
+   "example": "The Sun's gravity keeps the Earth going round it. What do you think gravity might be?",
+   "art": "A star and a planet with arrows pulling each other"
+  },
+  {
+   "term": "Mass",
+   "meaning": "How much stuff something is made of. A heavier thing has more mass.",
+   "example": "Six coins have six times the mass of one coin.",
+   "art": "A scale with one coin on one side and six on the other"
+  },
+  {
+   "term": "Balance point",
+   "meaning": "The point where two bodies that pull on each other balance. It is nearer the heavier body.",
+   "example": "A star and its planet both go round their balance point.",
+   "art": "A ruler on a pencil with a stack of coins and a single coin"
+  },
+  {
+   "term": "Wobble method",
+   "meaning": "Finding a planet by the small circle that a star makes, seen as a change in the star's colour.",
+   "example": "In 1995 the wobble of 51 Pegasi gave away the first planet found round a Sun-like star.",
+   "art": "A star making a small circle with colour waves"
+  },
+  {
+   "term": "Transit",
+   "meaning": "The time when a planet crosses in front of its star as seen from Earth.",
+   "example": "In a transit the star dims a little and then brightens again.",
+   "art": "A planet crossing in front of a star"
+  },
+  {
+   "term": "Dip",
+   "meaning": "A small, short drop in a star's light, as when a planet crosses it.",
+   "example": "A planet as wide as the Earth makes a dip of about 1 part in 12,000.",
+   "art": "A line graph with a shallow dip"
+  },
+  {
+   "term": "Telescope",
+   "meaning": "An instrument that collects light from far away so faint things can be seen or measured.",
+   "example": "The Kepler space telescope watched about 1.5 lakh stars for planet dips.",
+   "art": "A telescope pointing at the night sky"
+  },
+  {
+   "term": "Density",
+   "meaning": "How tightly something's material is packed, found by dividing its mass by its volume.",
+   "example": "A small heavy planet is dense and rocky, and a wide light planet is not dense and mostly gas.",
+   "art": "A small heavy ball and a big light ball on a scale"
+  },
+  {
+   "term": "Rocky planet",
+   "meaning": "A planet made mostly of rock and metal, with a hard surface.",
+   "example": "The Earth, Mars and Kepler-10b are rocky planets.",
+   "art": "A planet with mountains and craters"
+  },
+  {
+   "term": "Gas giant",
+   "meaning": "A very large planet made mostly of gas, with no hard surface to stand on.",
+   "example": "Jupiter is a gas giant.",
+   "art": "A huge banded planet beside a tiny Earth"
+  },
+  {
+   "term": "Hot Jupiter",
+   "meaning": "A gas giant planet that goes round very close to its star, in a few days.",
+   "example": "The planet of 51 Pegasi has a year of 4.2 days.",
+   "art": "A giant planet very near a star"
+  },
+  {
+   "term": "Super-Earth",
+   "meaning": "A rocky planet larger than the Earth but smaller than Neptune.",
+   "example": "Many stars have a super-Earth, and our Sun has none.",
+   "art": "A planet slightly bigger than the Earth"
+  },
+  {
+   "term": "Mini-Neptune",
+   "meaning": "A planet between the Earth and Neptune in size with a thick wrapping of gas.",
+   "example": "Mini-Neptunes are among the most common planets found round other stars.",
+   "art": "A small planet with a thick gas layer"
+  },
+  {
+   "term": "Brown dwarf",
+   "meaning": "A body heavier than about 13 Jupiters that is too small to shine as a star.",
+   "example": "A brown dwarf glows only faintly with its own heat.",
+   "art": "A dim reddish ball between a planet and a star"
+  },
+  {
+   "term": "Pulsar",
+   "meaning": "The spinning leftover core of a dead star that sends out regular pulses of radio waves.",
+   "example": "Two planets were found round a pulsar in 1992 by tiny changes in its pulse timing.",
+   "art": "A spinning ball with beams sweeping round"
+  },
+  {
+   "term": "Life",
+   "meaning": "Living beings and the things they do. Science has no agreed final definition of life, only working ones. What would you add to the list?",
+   "example": "A bacterium, a banyan tree and a crow are all alive.",
+   "art": "A bacterium, a tree and a crow side by side"
+  },
+  {
+   "term": "Liquid",
+   "meaning": "Something that flows and takes the shape of its container, such as water or oil.",
+   "example": "Water is a liquid between 0 and 100 degrees Celsius at the air pressure we live in.",
+   "art": "Water pouring from a jug into a katori"
+  },
+  {
+   "term": "Habitable",
+   "meaning": "Able to be lived in by some living beings.",
+   "example": "A place can be habitable for some beings and not for others.",
+   "art": "A world with two different beings looking at it"
+  },
+  {
+   "term": "Goldilocks zone",
+   "meaning": "The band of distances from a star where a planet with air could have liquid water on the surface. It is also called the habitable zone.",
+   "example": "Venus is on the hot side of the Sun's zone and Mars is near its cold edge.",
+   "art": "A star with a green ring round it"
+  },
+  {
+   "term": "Greenhouse effect",
+   "meaning": "Heat held in by some gases in a planet's air, so the planet is warmer than it would be with no air.",
+   "example": "Thick carbon dioxide air makes Venus hotter than an oven.",
+   "art": "A planet wrapped in a blanket of air"
+  },
+  {
+   "term": "Carbon dioxide",
+   "meaning": "A gas in the air that holds in heat. People and other animals breathe it out.",
+   "example": "Venus's air is mostly carbon dioxide.",
+   "art": "A balloon of grey gas around a planet"
+  },
+  {
+   "term": "Oxygen",
+   "meaning": "A gas in the air that most animals breathe. It was once a poison for many early living beings.",
+   "example": "The air of the Earth is about one-fifth oxygen.",
+   "art": "A child breathing in near a green plant"
+  },
+  {
+   "term": "Methane",
+   "meaning": "A gas that burns, found in marsh gas and in cooking gas. On Saturn's moon Titan it is a liquid in lakes.",
+   "example": "Cows and marshes give out methane.",
+   "art": "A lake of liquid methane under an orange sky"
+  },
+  {
+   "term": "Atmosphere",
+   "meaning": "The layer of air round a planet.",
+   "example": "Mars has a thin atmosphere and Venus has a very thick one.",
+   "art": "A planet with a thin glowing edge"
+  },
+  {
+   "term": "Air pressure",
+   "meaning": "The push of the air on a surface. Thick air pushes harder.",
+   "example": "The air pressure on Venus's surface is about 90 times that on the Earth.",
+   "art": "Arrows pushing on a surface from above"
+  },
+  {
+   "term": "Red dwarf",
+   "meaning": "A small, cool, dim star. About three out of four stars in our galaxy are red dwarfs.",
+   "example": "Proxima Centauri and TRAPPIST-1 are red dwarfs.",
+   "art": "A small red star beside the Sun"
+  },
+  {
+   "term": "Flare",
+   "meaning": "A sudden burst of light and particles from a star.",
+   "example": "Red dwarfs throw out flares that could blow away a planet's air.",
+   "art": "A star with a bright jet leaping from it"
+  },
+  {
+   "term": "Magnetic field",
+   "meaning": "The invisible push and pull around a magnet or a planet that can turn aside fast particles from space.",
+   "example": "The Earth's magnetic field turns aside harmful particles from the Sun.",
+   "art": "A planet with curved lines round it"
+  },
+  {
+   "term": "Bacteria",
+   "meaning": "Tiny living beings made of one cell. They live almost everywhere on Earth.",
+   "example": "Some bacteria live 3 kilometres underground in rock.",
+   "art": "Tiny rods and dots under a microscope"
+  },
+  {
+   "term": "Cyanobacteria",
+   "meaning": "Tiny living beings that make their food from sunlight and gave off the first oxygen in the air.",
+   "example": "The green scum on a pond is often made of cyanobacteria.",
+   "art": "Green threads in a pond"
+  },
+  {
+   "term": "Galaxy",
+   "meaning": "A huge family of stars held together by gravity. Ours holds hundreds of thousands of crores of stars.",
+   "example": "The Milky Way is a galaxy.",
+   "art": "A swirl of stars"
+  },
+  {
+   "term": "Milky Way",
+   "meaning": "Our own galaxy, which we see from inside as a pale band of stars across the night sky.",
+   "example": "On a dark night in a village you can see the Milky Way as a river of faint light.",
+   "art": "A pale band of stars over a village"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Whose Just Right? A game of worlds and beings",
+   "mins": 25,
+   "players": [
+    "with a parent",
+    "with friends"
+   ],
+   "context": "In this card game you place invented living beings on invented worlds where every need is met. The game shows that 'just right' depends on who is asking.",
+   "setup": [
+    {
+     "art": "Eight world cards in a row on a table, face up.",
+     "caption": "1. Cut out the cards and lay the 8 world cards in a row."
+    },
+    {
+     "art": "A player holding a few being cards and placing one under a world card.",
+     "caption": "2. Deal being cards. On your turn, place a being on a world that meets every need."
+    },
+    {
+     "art": "A score sheet with tally marks and a pile of cards with no home.",
+     "caption": "3. Count the beings you placed. Put beings with no home in the no-home pile."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "8 world cards",
+     "items": [
+      "Green Rim. Heat: mild, about 15 degrees Celsius. Water: oceans on the surface. Air: thick, with oxygen. Light: bright starlight reaches the ground.",
+      "Scorch. Heat: about 460 degrees Celsius. Water: none. Air: very thick carbon dioxide, with no oxygen. Light: a dim orange glow reaches the ground.",
+      "Rust Plain. Heat: about minus 60 degrees Celsius. Water: frost on the surface and liquid water in warm rock deep down. Air: thin, with no oxygen. Light: dim starlight.",
+      "Ice Moon. Heat: about minus 170 degrees Celsius on the surface, with heat from below. Water: a deep ocean under thick ice. Air: none. Light: none reaches the ocean.",
+      "Methane Moon. Heat: about minus 180 degrees Celsius. Water: frozen as hard as rock, with lakes of liquid methane. Air: thick, with no oxygen. Light: dim starlight.",
+      "Twilight Ring. Heat: mild, about 15 degrees Celsius, in a narrow ring between a scorched day side and a frozen night side. Water: lakes in the ring. Air: thin, with no oxygen. Light: dim red starlight low in the sky.",
+      "Mud World. Heat: warm, about 30 degrees Celsius. Water: shallow warm seas and mud. Air: thick, with no oxygen. Light: bright starlight.",
+      "Spring Land. Heat: cold land at about 10 degrees Celsius, with ice and frost around hot pools of liquid water at 80 degrees Celsius. Water: the hot pools. Air: thin, with no oxygen. Light: bright starlight."
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "10 being cards",
+     "items": [
+      "Sun-weeds. Tiny living beings that make food from starlight. They need liquid water on the surface, starlight and heat between 0 and 40 degrees Celsius.",
+      "Oxygen-breathers. Animals that breathe oxygen. They need oxygen in the air, liquid water on the surface and heat between 0 and 40 degrees Celsius.",
+      "Mud-dwellers. Tiny beings for whom oxygen is a poison. They need liquid water on the surface, no oxygen and heat between 0 and 50 degrees Celsius.",
+      "Rock-eaters. Tiny beings that live deep inside rock and live on chemicals. They need liquid water somewhere, in a sea, a lake or the rock. They need no light and no particular air.",
+      "Deep-ocean drifters. Living beings of dark waters. They need a deep ocean of liquid water and heat from below. They need no light.",
+      "Methane swimmers. Imagined beings built from other chemicals. They need lakes of liquid methane and a heat of about minus 180 degrees Celsius.",
+      "Hot-pool microbes. Tiny beings of hot springs. They need liquid water at 60 to 90 degrees Celsius.",
+      "Warm-sea mats. Flat living mats that grow in warm shallow water. They need shallow liquid water at 20 to 45 degrees Celsius and bright starlight.",
+      "Twilight weeds. Tiny beings that live on dim red starlight. They need liquid water on the surface, mild heat and only dim light, because bright light harms them.",
+      "Frost lichens. Tough beings that draw water from frost. They need frost or ice on the ground, starlight and heat between minus 70 and 10 degrees Celsius."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a row for each player, with a tally mark for each being placed",
+     "items": [
+      "A row for each player with the name at the start.",
+      "A tally mark for each being placed.",
+      "A total at the end."
+     ]
+    }
+   ],
+   "rules": [
+    "Lay the 8 world cards face up in a row. Shuffle the 10 being cards.",
+    "Deal being cards face down: with 2 players 4 each, with 3 players 3 each and with 4 players 2 each. Pick them up. Put the rest aside unseen.",
+    "Take turns clockwise. On your turn, choose a being card. Place it under a world card that meets every need on the being card. Say aloud why.",
+    "No world holds more than 2 beings. A world with 2 beings is full.",
+    "The player on your left checks both cards. If every need is met, you take 1 point. If a need is not met, the being goes to the no-home pile and you take no point.",
+    "If none of your beings can go anywhere, put one of them in the no-home pile and take no point.",
+    "The game ends when every hand is empty. The player with the most points wins. A tie is a shared win.",
+    "Talk it over: which world had nobody who could live there? Which beings had only one home? What does 'habitable' leave out?"
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 8 world cards and the 10 being cards. Lay the 8 worlds face up. Read each world card aloud together. Read the being cards, and set them in a pile.",
+     "say": "Look at the worlds. Which one would you call the best place to live? For whom?",
+     "kid": "Cut out the cards. Lay out the 8 world cards. Read them.",
+     "adult": false
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Deal and play by the rules. Each player takes 2, 3 or 4 turns. After each placement, the player on the left checks the cards aloud.",
+     "say": "Does every need on the being card match the world card? Which need does not?",
+     "kid": "Place a being on a world where every need is met. Say why. The player on your left checks.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why did a being not fit a world?",
+       "good": [
+        "One of its needs was not met, such as oxygen or liquid water.",
+        "A world can be the right distance from its star and still be wrong for the being."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Count the points. Then talk over the closing questions. Notice which world had nobody and which beings had a single home.",
+     "say": "Which world suited the most beings? Which suited none? Would you call it habitable?",
+     "kid": "Count your points. Which world had no one? Which being had only one home?",
+     "adult": false,
+     "think": "What would a being need to call Scorch just right?"
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Balance Point Test: where does a heavy thing balance a light thing?",
+   "mins": 30,
+   "days": 1,
+   "question": "Where must a stack of coins sit to balance one coin on a ruler, and can any stack balance exactly over the pencil?",
+   "predict": "Before each round, guess. Where must a stack of 2 coins sit to balance one coin that is 12 centimetres from the pencil? Say why you think so.",
+   "fair_test": "The same ruler, pencil and coins are used every time, and every coin and stack has the same strip of tape. Only the number of coins in the stack changes. Each stack is tried three times, because one try can be a fluke.",
+   "results_table": [
+    "Coins in the stack",
+    "My guess for the distance (cm)",
+    "Distance when balanced: try 1, 2, 3 (cm)",
+    "Middle value (cm)",
+    "Coins times distance"
+   ],
+   "materials": [
+    {
+     "item": "a 30 centimetre ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a pencil with flat sides, so it will not roll, or a thick marker pen",
+     "qty": 1
+    },
+    {
+     "item": "7 coins of the same kind and design, or 7 identical steel washers",
+     "qty": 7,
+     "buy": "b-washers"
+    },
+    {
+     "item": "small strips of sticky tape or masking tape",
+     "qty": 8,
+     "buy": "b-masking-tape"
+    },
+    {
+     "item": "a piece of thread about 30 centimetres long",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the table",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table for stacks of 1, 2, 3, 4 and 6 coins. Work out coins times distance for each. Then write what you thought, what you saw and why.",
+   "context": "In this experiment you balance coins on a ruler to find where a heavy thing and a light thing balance. You then see why a star moves a little when a planet goes round it.",
+   "setup": [
+    {
+     "art": "A ruler resting across a flat-sided pencil on a table, with one coin taped near the left end.",
+     "caption": "1. Balance the empty ruler on the pencil, then tape one coin 12 centimetres to the left."
+    },
+    {
+     "art": "A stack of two taped coins being slid along the right side of the ruler until the ruler is level.",
+     "caption": "2. Slide a taped stack of coins along the right side until the ruler is level."
+    },
+    {
+     "art": "The ruler hanging from a thread with a stack close to the middle and one coin far out, turning gently.",
+     "caption": "3. Hang the ruler from a thread at the balance mark and turn it gently."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 5,
+     "do": "Rest the ruler across the pencil, with the pencil near the 15 centimetre mark. Slide the ruler a little until it balances empty. Look at the number on the ruler above the pencil. This is the pencil mark, usually 15. Use that number as your starting point for every measurement. Tape one coin with its middle at 12 centimetres to the left of the pencil mark. If your pencil mark is 15, the coin goes on the 3 centimetre mark.",
+     "say": "The ruler balances on the pencil with nothing on it. If we add one coin on the left, what will happen?",
+     "kid": "Balance the empty ruler on the pencil. Write down the number above the pencil. Tape one coin 12 centimetres to the left of it.",
+     "adult": false,
+     "parent": "Coins are small parts. If the empty ruler will not settle, wedge the pencil with two small pieces of tape on the table, and accept half a centimetre either way. If the coins differ in design they may differ in weight: use identical steel washers or identical erasers instead. Tape each coin or stack with one small strip so that every load carries the same tape."
+    },
+    {
+     "id": "e1s2",
+     "mins": 5,
+     "do": "Make a stack of 2 coins and tape the stack together with one strip. Ask your child to guess where the stack must sit to balance. They write the guess and a reason. Do not correct it.",
+     "say": "A stack of two coins is twice as heavy as the one coin. Where would you put it, nearer the pencil or farther away? Why?",
+     "kid": "Guess where on the right the 2-coin stack must sit to balance. Write your guess and why.",
+     "adult": false,
+     "parent": "Many children guess the same distance, 12 centimetres, because the picture of a seesaw with two equal children is familiar. Leave the guess alone."
+    },
+    {
+     "id": "e1s3",
+     "mins": 8,
+     "do": "Slide the 2-coin stack along the right side until the ruler is level. Read the distance from the pencil mark to the middle of the stack. Do this three times, picking the stack up and starting again each time. Write the three distances and the middle one.",
+     "say": "Where did the stack balance? Was your guess right? Was the stack nearer or farther than the single coin?",
+     "kid": "Slide the stack until the ruler is level. Read how far it is from the pencil mark. Do it three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which one is nearer the pencil, the heavy side or the light side?",
+       "good": [
+        "The heavy side, the stack.",
+        "The light coin has to sit farther out."
+       ]
+      }
+     ],
+     "parent": "It should balance at about 6 centimetres. Allow half a centimetre either way. Let the ruler settle for two seconds before reading."
+    },
+    {
+     "id": "e1s4",
+     "mins": 8,
+     "do": "Repeat with stacks of 3, 4 and then 6 coins, each stack taped. Guess the distance before each round. Try each three times, and write the middle distance. Then work out the number of coins times the distance for each.",
+     "say": "What pattern do you see in the distances: 12, 6, 4, 3, 2? What do you get if you multiply the coins by the distance each time?",
+     "kid": "Try stacks of 3, 4 and 6 coins. Guess first. Write the middle distance each time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where do you think 12 coins would balance? Could any stack ever balance right on the pencil?",
+       "good": [
+        "About 1 centimetre, and no, because the single coin would then be unbalanced.",
+        "The distance gets smaller and smaller and never reaches nothing."
+       ]
+      }
+     ],
+     "parent": "About 4, 3 and 2 centimetres, so the coins times the distance is about 12 each time (1 times 12, 2 times 6, 3 times 4, 4 times 3, 6 times 2). Ask your child to predict where a stack of 12 coins would sit (about 1 centimetre) and whether any stack could sit exactly on the pencil. It could not: the distance gets smaller and never reaches zero, because the single coin is always there."
+    },
+    {
+     "id": "e1s5",
+     "mins": 4,
+     "do": "Tape the 6-coin stack at its balance place and the single coin in place. Tie the thread round the ruler at the pencil mark. Put a small strip of tape over the loop so that it cannot slip. Lift it by the thread and slide the loop a little until the ruler hangs level. Give it a gentle spin and watch the two loads.",
+     "say": "Which load makes the bigger circle, the stack or the single coin? How does this look like a star and its planet?",
+     "kid": "Hold the ruler by the thread and turn it gently. Which load makes the small circle and which makes the big one?",
+     "adult": false,
+     "parent": "Turn gently, because a coin can fly off if spun hard. The stack should make a small circle and the single coin a large one. This is the star's small circle and the planet's big circle round their shared balance point. If the ruler tips, move the thread loop a little towards the stack.",
+     "think": "If you used a bigger stack, would the small circle get bigger or smaller? Why?"
+    }
+   ],
+   "safety": "Coins are small parts. Keep them away from children under five."
+  },
+  {
+   "id": "e2",
+   "title": "The Dip Count: does a planet twice as wide block twice as much starlight?",
+   "mins": 25,
+   "days": 1,
+   "question": "If one planet is twice as wide as another, how many times as much of its star does it cover?",
+   "predict": "Guess before you count. A round object twice as wide as another covers how many times as many squares? Say why you think so.",
+   "fair_test": "The same squared paper and the same way of counting are used for every object. Only the width of the object changes. Count each object twice, because a count of part squares can slip.",
+   "results_table": [
+    "Object",
+    "Width in centimetres",
+    "Squares covered",
+    "Width times width",
+    "Squares divided by width times width"
+   ],
+   "materials": [
+    {
+     "item": "squared paper with 1 centimetre squares",
+     "qty": 1,
+     "buy": "b-squared-paper"
+    },
+    {
+     "item": "3 round things of different widths, such as a coin, a bottle cap and a small lid",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "paper for the table",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table for three objects. Find squares divided by width times width for each. Then write what you thought, what you saw and why.",
+   "context": "In this experiment you cover squared paper with round shapes of different widths. You find how the area a planet blocks depends on its width, which is how a transit dip gives a planet's size.",
+   "setup": [
+    {
+     "art": "A coin, a bottle cap and a lid on a table next to a ruler.",
+     "caption": "1. Choose three round things of different widths and measure each in centimetres."
+    },
+    {
+     "art": "A coin traced on squared paper with squares inside it marked with ticks.",
+     "caption": "2. Trace each object on squared paper and count the squares inside."
+    },
+    {
+     "art": "A table with three rows and a column of the answer to squares divided by width times width.",
+     "caption": "3. Fill in the table and look at the last column."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 5,
+     "do": "Choose three round things whose widths are quite different. A coin of about 2.5 centimetres, a bottle cap of about 3 and a lid of about 6 would be right. Measure each width across the middle in centimetres and write it in the table. Rest each on squared paper and trace round it with a pencil.",
+     "say": "Which of the three do you think covers the most squares? How many times as many as the smallest?",
+     "kid": "Measure each round thing across the middle. Trace each one on squared paper.",
+     "adult": false,
+     "parent": "Any three round things will do if their widths differ by at least a factor of 2 between the smallest and the largest. Use things with a flat bottom so the pencil can follow the edge."
+    },
+    {
+     "id": "e2s2",
+     "mins": 3,
+     "do": "Ask your child to guess how many times as many squares the biggest object covers than the smallest, and to say why. Remind them that the lid is not just a little wider: it is wider across and also wider down.",
+     "say": "If a lid is twice as wide as a coin, is it twice as big in squares? Why or why not?",
+     "kid": "Guess: twice as wide, twice as many squares? Say why.",
+     "adult": false,
+     "parent": "Many children say twice. The round shape grows in two directions, across and up and down, so it covers four times as many. Let them find that out."
+    },
+    {
+     "id": "e2s3",
+     "mins": 10,
+     "do": "Count the squares inside each trace. Count every whole square as one. Count squares cut by the pencil line in pairs: any two part squares make about one. Write each total. Count each object a second time to check.",
+     "say": "How many whole squares are inside? How many part squares are cut by the line? About how many squares in all?",
+     "kid": "Count the whole squares inside each trace. Pair up the part squares. Write the total for each.",
+     "adult": false,
+     "parent": "A 2.5 centimetre coin covers about 5 squares, a 6 centimetre lid about 28. Counts may differ by 2 or 3 for the small ones, and that is fine. If the counts are far apart, count again in rows."
+    },
+    {
+     "id": "e2s4",
+     "mins": 7,
+     "do": "Work out width times width for each object. Then divide the squares covered by width times width. Write the answers in the last column. Compare the three.",
+     "say": "What do you notice about the last column? What does it tell you about width and the area covered?",
+     "kid": "Work out width times width, then squares divided by it. What do you see in the last column?",
+     "adult": false,
+     "parent": "The last column should be about 0.8 for all three, which is 3.14 divided by 4, the number for circles. So the area grows with the width times the width, and twice the width gives four times the squares. A star's dip in light works the same way: a planet twice as wide makes a dip four times as deep, and the dip's size gives the planet's width. This test uses paper areas and not real light, so it does not show the star's brightness varying across its face.",
+     "think": "If a dip is 9 times deeper than another, how many times as wide is that planet?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Walk to the nearest star: a scale strip of light-years",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you make a paper strip where each millimetre is one light-year, and mark the stars that have planets.",
+   "materials": [
+    {
+     "item": "a long strip of paper, about 70 centimetres long, from joined sheets or newspaper",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a pencil or a pen",
+     "qty": 1
+    },
+    {
+     "item": "tape to join the sheets",
+     "qty": 1
+    }
+   ],
+   "record": "Keep the strip. Write one sentence on how far the planets we know are compared with the whole galaxy.",
+   "setup": [
+    {
+     "art": "A long paper strip on a floor with a ruler and tick marks every centimetre.",
+     "caption": "1. Join sheets into a strip and mark every 10 millimetres."
+    },
+    {
+     "art": "Small flags drawn on the strip at 4 millimetres, 40 millimetres and 120 millimetres, labelled with star names.",
+     "caption": "2. Mark each star at its distance, in millimetres."
+    },
+    {
+     "art": "A child holding the end of the strip, with the end of the strip far away off the page.",
+     "caption": "3. Work out how long a strip you would need for the whole galaxy."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Join the sheets into a strip about 70 centimetres long. Mark the Sun at the left end. Say that 1 millimetre stands for 1 light-year. Ask your child to mark Proxima Centauri at 4 millimetres (4.2 light-years) and write its name.",
+     "say": "One millimetre is one light-year. How far along the strip will the nearest star be?",
+     "kid": "Mark the Sun at the left end. Proxima Centauri is 4.2 light-years away. Mark it about 4 millimetres from the Sun.",
+     "adult": false,
+     "parent": "The scale is 1 millimetre to 1 light-year. The distances are rounded."
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "Mark TRAPPIST-1 at 40 millimetres and the star 51 Pegasi at 50 millimetres. Mark K2-18b's star at 120 millimetres and K2-236b's star at 600 millimetres. Each is as many millimetres as it has light-years.",
+     "say": "Which of these stars is the farthest? How many times as far as the nearest?",
+     "kid": "Mark TRAPPIST-1, 51 Pegasi, K2-18b and K2-236b at their distances in millimetres.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many times farther is K2-236b's star than Proxima Centauri?",
+       "good": [
+        "About 150 times.",
+        "600 millimetres divided by 4 millimetres."
+       ]
+      }
+     ],
+     "parent": "The far end of the strip should reach about 60 centimetres. The nearest star is about 150 times nearer than the farthest: 600 divided by 4 is 150."
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Ask: our galaxy is about 100,000 light-years across. How long would the strip be at this scale? Help your child work out 100,000 millimetres in metres.",
+     "say": "On this scale, how long would a strip for our whole galaxy be?",
+     "kid": "Our galaxy is about 100,000 light-years across. On this scale how many metres is that?",
+     "adult": false,
+     "parent": "100,000 millimetres is 100 metres, about the length of a cricket boundary or a long street.",
+     "think": "What does this tell you about how far away the planets we have found are, compared with the whole galaxy?"
+    },
+    {
+     "id": "a1s4",
+     "mins": 2,
+     "do": "Write one sentence about what you notice about the stars on the strip compared with the galaxy.",
+     "say": "What do you notice?",
+     "kid": "Write one sentence about how far these stars are compared with the galaxy.",
+     "adult": false
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Do the whole activity in one sitting."
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Goldilocks bands: where is the zone for a dim star and a bright star?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you draw the Goldilocks zone for three stars. You see why it is close to a dim star and far from a bright one.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "3 coloured pencils or crayons",
+     "qty": 1
+    }
+   ],
+   "record": "Keep the three bands. Write one sentence on why a bright star's zone is far away.",
+   "setup": [
+    {
+     "art": "Three stars drawn in a column on a page, a dim one at the top, the Sun in the middle and a bright one at the bottom.",
+     "caption": "1. Draw three stars, one dim, one like the Sun and one bright."
+    },
+    {
+     "art": "A green band drawn round each star at different distances.",
+     "caption": "2. Draw each star's zone as a green band."
+    },
+    {
+     "art": "A strip of squared paper with 1, 2 and 4 squares drawn side by side.",
+     "caption": "3. See how light spreads out over a bigger area when it is farther away."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 6,
+     "do": "Say how light spreads out from a star. Draw a small square 1 centimetre across. Then draw a square 2 centimetres across next to it. Count how many small squares the big one has. Say that twice as far from a star, its light covers a square twice as wide. So you get a quarter of the light.",
+     "say": "The big square is twice as wide. How many small squares fit in it? What does that mean for the light that reaches each one?",
+     "kid": "Draw a small square and a square twice as wide. Count how many small squares fit in the big one.",
+     "adult": false,
+     "parent": "The big square holds 4 small squares. The same light spread over 4 squares gives each a quarter. This is why the zone is at a different place for a brighter star."
+    },
+    {
+     "id": "a2s2",
+     "mins": 10,
+     "do": "Draw a ruler line where each centimetre is the Earth's distance from the Sun. For the Sun, draw the zone as a green band from 1 to 1.5. For a star 4 times as bright, the zone is twice as far: from 2 to 3. For a star one-quarter as bright, the zone is half as far: from 0.5 to 0.75. Draw the three bands.",
+     "say": "Which star's zone is closest in? Which is farthest? Why?",
+     "kid": "Draw three green bands. The Sun is 1 to 1.5, a bright star 2 to 3, a dim star 0.5 to 0.75.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is the zone of a brighter star farther out?",
+       "good": [
+        "It gives out more heat, so a planet must be farther away to stay cool enough.",
+        "A planet farther away gets a quarter of the light at twice the distance."
+       ]
+      }
+     ],
+     "parent": "These are rounded rules for practice. The edges of the real zones are estimates that depend on the air a planet has, so no band is a sharp line."
+    },
+    {
+     "id": "a2s3",
+     "mins": 4,
+     "do": "Ask your child to place the Earth at 1, Mars at 1.5 and Venus at 0.7 on the Sun's line. Which are inside the band? Mention that the edges are estimates.",
+     "say": "Where are Venus, the Earth and Mars on your Sun line? Which are inside the green band?",
+     "kid": "Mark Venus at 0.7, the Earth at 1 and Mars at 1.5 on the Sun's line. Which are in the band?",
+     "adult": false,
+     "parent": "Venus is just inside the hot edge. The Earth is inside. Mars sits at the cold edge, which is why estimates differ on whether it is inside."
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Do the whole activity in one sitting."
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Whose 'just right'? Match five beings to five invented worlds",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you match living beings with different needs to invented worlds, and see that 'just right' depends on who is asking.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "10 paper slips, to write the five beings and five worlds on",
+     "qty": 1
+    }
+   ],
+   "record": "Draw your lines. Write one sentence on what 'just right' means.",
+   "setup": [
+    {
+     "art": "Five paper slips of beings and five of worlds laid in two rows on a table.",
+     "caption": "1. Write the five beings and five worlds on slips."
+    },
+    {
+     "art": "Lines drawn between a being and a world that suits it.",
+     "caption": "2. Join each being to a world where it could live."
+    },
+    {
+     "art": "A child pointing at a being that has no world and a world that has no being.",
+     "caption": "3. Find a being with no home and a world with no one."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 6,
+     "do": "Write these on slips. Beings: A, who breathes oxygen and needs liquid water on the surface. B, who is poisoned by oxygen and needs liquid water on the surface. C, who lives deep in rock and needs liquid water in the rock. D, who needs lakes of liquid methane at minus 180 degrees Celsius. E, who needs to live in water at 80 degrees Celsius. Worlds: 1, with oceans and oxygen in its air. 2, with seas and mud and no oxygen. 3, with a frozen surface and liquid water deep in warm rock. 4, with lakes of liquid methane. 5, scorched at 460 degrees Celsius with no water at all.",
+     "say": "Read each being and each world. Which world suits being A?",
+     "kid": "Write the beings and worlds on slips.",
+     "adult": false,
+     "parent": "These beings and worlds are invented for the activity. They are made like real cases: the Earth, mud with no oxygen, Mars-like rock, Titan and Venus."
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "Ask your child to join each being to every world where it could live. Some beings fit more than one world, and one world may suit nobody.",
+     "say": "Which world could being A live in? Could being B live there too? Why not?",
+     "kid": "Join each being to every world that suits it. Some beings fit more than one world.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which world has nobody who could live there?",
+       "good": [
+        "World 5, the scorched one.",
+        "It is in a star's warm zone, but no being on the list could live in it."
+       ]
+      },
+      {
+       "q": "Would being B call world 1 just right?",
+       "good": [
+        "No. Oxygen is a poison for B.",
+        "Just right depends on who is asking."
+       ]
+      }
+     ],
+     "parent": "A fits world 1 only. B fits world 2. C fits world 1 (ocean), world 2 and world 3. D fits world 4 only. E fits none: only a hot pool would do, and none of the five has one. World 5 suits nobody here."
+    },
+    {
+     "id": "a3s3",
+     "mins": 6,
+     "do": "Ask your child to make up a sixth being who could live on world 5, or a world for being E. Ask what the being needs and what the world must be like.",
+     "say": "Can you invent a being for world 5, or a world for being E? What is each like?",
+     "kid": "Invent a being for world 5, or a world for being E. Draw it.",
+     "adult": false,
+     "think": "If you were a being who needed something different from the Earth, would you call the Earth just right?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Do the whole activity in one sitting."
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "A discovery notice for an invented planet",
+   "days": 4,
+   "mins": 70,
+   "context": "In this project you invent a planet and its star. You work out its width and zone from simple numbers, and write the notice that astronomers would write. You also name it.",
+   "materials": [
+    {
+     "item": "paper for a notice, about 4 sheets",
+     "qty": 1
+    },
+    {
+     "item": "squared paper",
+     "qty": 1,
+     "buy": "b-squared-paper"
+    },
+    {
+     "item": "coloured pencils",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Choose a star: dim red, like the Sun or bright white. Invent its name and find its zone from the table."
+    },
+    {
+     "day": 2,
+     "mins": 20,
+     "what": "Choose the planet's dip and wobble. Work out its width and mass, and say whether it is rock or a ball of gases."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Choose its distance. Decide if it is in the zone, and draw its air and what it might be like."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Name the star and planet, write the notice and draw the picture."
+    }
+   ],
+   "record": "A notice with both names, how the planet was found, its width, its distance and the zone, and one honest line on what is not known. A drawing of the star, the planet and the zone.",
+   "setup": [
+    {
+     "art": "A sheet with a star drawn at one end and a green band for the zone.",
+     "caption": "1. Draw your star and its zone."
+    },
+    {
+     "art": "A table with columns for dip, width of the star, and width of the planet.",
+     "caption": "2. Work out the planet's width from its dip."
+    },
+    {
+     "art": "A notice page with a drawing of the planet and its star at the top.",
+     "caption": "3. Write the notice and draw the picture."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Choose a star. A dim red star has its zone from 0.1 to 0.15 of the Earth's distance. A Sun-like star has its zone from 1 to 1.5. A bright white star that gives 4 times the Sun's light has its zone from 2 to 3. Invent a name for the star. Draw the star and its zone on a line, with distances marked.",
+     "say": "Which kind of star do you want? Where is its zone?",
+     "kid": "Choose a star and invent its name. Draw its zone as a green band.",
+     "adult": false,
+     "parent": "The zone distances are in Earth distances and are rounded for the activity. A real zone has soft edges."
+    },
+    {
+     "id": "p1s2",
+     "mins": 20,
+     "do": "Choose a dip: 1 part in 100, 1 part in 400 or 1 part in 2,500. Work out how wide the planet is compared with the star. A dip of 1 part in 100 means the planet is one-tenth as wide, because 10 times 10 is 100. 1 in 400 means one-twentieth, because 20 times 20 is 400. 1 in 2,500 means one-fiftieth. Then choose whether the planet is heavy for its size (rock) or light for its size (made of gases).",
+     "say": "How wide is your planet compared with its star? Is it rock or a ball of gases, and how do you know?",
+     "kid": "Pick a dip. Work out how wide the planet is compared with the star. Choose rock or a ball of gases.",
+     "adult": false,
+     "parent": "The planet's width compared with its star's is the number that gives the dip when it is multiplied by itself. This is the same idea as the Dip Count test. A planet that is heavy for its width is dense and rocky, and one that is light for its width is mostly gas."
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "Choose the planet's distance from its star. Decide if it is in the zone, too close or too far. Draw the planet's air: thick, thin or none. Say whether the planet could have liquid water on the surface, and what else would matter.",
+     "say": "Is your planet inside the zone? Even if it is, what else would decide if it has liquid water?",
+     "kid": "Choose the distance. Is the planet in the zone? Draw its air.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is being in the zone enough for liquid water?",
+       "good": [
+        "No. The air, the size and heat from inside also matter.",
+        "The Moon is in our Sun's zone and has no seas."
+       ]
+      }
+     ],
+     "parent": "Being in the zone is not enough: the air, the size and heat from inside also matter."
+    },
+    {
+     "id": "p1s4",
+     "mins": 15,
+     "do": "Name the star and planet. Write a notice of 5 sentences. Say what the star and planet are called, how the planet was found, and how wide it is. Say whether it is rock or a ball of gases and where it sits compared with the zone. Add one thing nobody knows. Draw a picture of the star, the planet and the zone.",
+     "say": "What will you name the star and planet? What is the one thing nobody knows about your planet?",
+     "kid": "Name the star and planet. Write a 5-sentence notice and draw the picture.",
+     "adult": false,
+     "think": "If a being lived on your planet, what would they say 'just right' means?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A town on the twilight ring: design a home on a planet with one face to its star",
+   "mins": 35,
+   "context": "This is a design problem. On some red dwarf planets one side may always face the star. You design a town on the narrow mild ring between the day side and the night side.",
+   "problem": "Design a town of about 100 people on a planet that keeps one face to its dim red star. The town must stay mild in heat and have food and water. There is more than one good answer.",
+   "constraints": [
+    "The town sits on a ring about 200 kilometres wide, between a day side of 80 degrees Celsius and a night side of minus 60.",
+    "The star stays low and red in the sky and never rises or sets.",
+    "The air is thin, so people need sealed homes with air.",
+    "Use only paper, card and the things at home to make your model or plan."
+   ],
+   "materials": [
+    "paper and card",
+    "a pencil and coloured pencils",
+    [
+     "a ruler",
+     1,
+     "b-ruler"
+    ],
+    "tape and scissors, for a grown-up or older child to cut"
+   ],
+   "setup": [
+    {
+     "art": "A circle drawn for the planet with a bright half and a dark half and a ring between them marked.",
+     "caption": "1. Draw the planet with its day side, night side and the ring."
+    },
+    {
+     "art": "A small town of paper houses in a row along the ring.",
+     "caption": "2. Place your town along the ring."
+    },
+    {
+     "art": "Arrows from the day side to the night side showing wind and heat moving.",
+     "caption": "3. Add arrows for how heat, light and water move."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 5,
+     "do": "Draw the planet as a circle with the star on the left, always shining on the left half. Draw the ring in the middle, a narrow band top to bottom. Mark the day side as scorched, the night side as frozen and the ring as mild.",
+     "say": "Where on this planet could people live? Why not on the day side or the night side?",
+     "kid": "Draw the planet, the star, and the three zones: day side, ring and night side.",
+     "adult": false,
+     "parent": "The ring idea comes from computer models of such planets and is not known to be real. This is a design practice."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "List what the town needs: sealed homes with air, water, food, a way to keep heat steady and a way to light the farms. Choose where each goes: where do farms go, where are the homes, where is the water kept?",
+     "say": "What does the town need? Where would you put the farms to get the most starlight without scorching?",
+     "kid": "List what the town needs. Place each thing on the ring.",
+     "adult": false,
+     "parent": "The farms might go on the day-side edge of the ring, where there is more light. The homes might go on the night-side edge, where it is cooler."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try one usual way and one surprising way. Usual: build the town in a line along the ring. Surprising: build underground, where heat stays steady, or on stilts that tilt towards the star. Draw both ideas, and say what each is good at and what it risks.",
+     "say": "Which of the two designs is safer in a flare? Which is easier to build?",
+     "kid": "Draw two designs. Say one good thing and one risk of each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What could go wrong with a town built in the open?",
+       "good": [
+        "A flare could blow away the thin air.",
+        "The heat may change as winds shift."
+       ]
+      }
+     ],
+     "parent": "There is more than one good answer. Flares from a red dwarf are a danger, and a design that shelters from them is not worse than one that gets more light."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 10,
+     "do": "Choose your best design. Draw it and label it. Write what would need to be true for your town to work. Write what you would measure first.",
+     "say": "What would you want to measure about the planet before building?",
+     "kid": "Draw your best town. Write what must be true for it to work.",
+     "adult": false,
+     "think": "Would you want to live there, and would the beings who live there call it just right?"
+    }
+   ],
+   "general": [
+    "Build the town in a line along the ring, with farms on the star side and homes on the night side.",
+    "Use sealed domes with air and water pumped from stores.",
+    "Put heavy walls round the town to keep heat steady."
+   ],
+   "creative": [
+    "Build underground, so the rock keeps the heat steady and shelters from flares.",
+    "Build a slow-moving town on wheels that follows the best part of the ring.",
+    "Use mirrors on the day side to bounce light to the farms on the ring."
+   ],
+   "your_turn": "Design your own town for a world that you invent. What did you decide first, and what would you check before moving there?"
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Balance points and how planets are found (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks the balance point, the wobble and dip methods, and what makes a place just right.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A coin sits 10 centimetres from the pencil. A stack of 5 coins balances it. How far out is the stack?",
+     "opts": [
+      "5 centimetres",
+      "2 centimetres",
+      "10 centimetres"
+     ],
+     "a": 1,
+     "why": "The stack is 5 times as heavy, so it sits one-fifth as far: 10 divided by 5 is 2. Choosing 10 means the stack is as far out as the single coin.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "A planet gives off no light of its own. It shines only by ____ a little of its star's light.",
+     "a": [
+      "reflecting",
+      "bouncing back"
+     ],
+     "why": "A planet reflects a tiny part of the starlight that falls on it, so it is hard to see next to the star.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A star sits perfectly still while its planets go round it.",
+     "a": false,
+     "why": "False. A star and its planets go round a shared balance point. The star's circle is small because the star is so heavy.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each way of finding a planet to what the astronomer sees.",
+     "pairs": [
+      [
+       "the wobble method",
+       "the star's light turns a little bluer and then redder"
+      ],
+      [
+       "the dip method",
+       "the star dims by a small, regular amount"
+      ],
+      [
+       "a direct photograph",
+       "a faint dot far out from a bright star"
+      ],
+      [
+       "a planet's air",
+       "some colours of starlight are missing"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each way catches a different thing a planet does to its star's light.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each clue by the method that gave it.",
+     "cats": [
+      "Wobble method",
+      "Dip method"
+     ],
+     "items": [
+      [
+       "the star 51 Pegasi changing colour every 4.2 days",
+       "Wobble method"
+      ],
+      [
+       "the Kepler telescope's 2,600 planets",
+       "Dip method"
+      ],
+      [
+       "a star dimming by 1 part in 12,000 for 13 hours",
+       "Dip method"
+      ],
+      [
+       "a planet's mass from the speed of its star's small circle",
+       "Wobble method"
+      ],
+      [
+       "a planet's width from how deep the dip is",
+       "Dip method"
+      ]
+     ],
+     "a": "as given",
+     "why": "The wobble gives a planet's mass from the star's motion. The dip gives its width from the lost light.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "A planet is twice as wide as another planet. How many times as much starlight does it block?",
+     "a": "4",
+     "why": "A round shape covers an area that grows with width times width: 2 times 2 is 4.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from nearest to farthest.",
+     "a": [
+      "The Sun, 8 light-minutes",
+      "Proxima Centauri, 4.2 light-years",
+      "TRAPPIST-1, about 40 light-years",
+      "K2-18b's star, about 120 light-years"
+     ],
+     "why": "Eight light-minutes is a tiny fraction of a light-year. The other three are in the order of their light-years.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "The Earth pulls on the Sun as hard as the Sun pulls on the Earth. Why does the Sun move less?",
+     "lines": 3,
+     "a": "The Sun has far more mass, so the balance point is very close to its centre. The Sun makes only a tiny circle, while the Earth makes a big one.",
+     "why": "A strong answer says that the heavier body moves less because the balance point is nearer to it.",
+     "outcome": 1
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? A dip graph, a measured wobble, a photograph of a planet's seas, a star's colour change.",
+     "a": "The photograph of a planet's seas, because no one has taken one. The other three are real kinds of evidence for planets.",
+     "why": "Pictures of exoplanet seas and clouds are artists' drawings. Astronomers read dips, wobbles and colours instead.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A star gives out 4 times as much light as the Sun. Where is its zone compared with the Sun's?",
+     "opts": [
+      "The same place",
+      "Closer in",
+      "Farther out"
+     ],
+     "a": 2,
+     "why": "A bright star gives out more heat, so a planet must be farther away to keep liquid water. A dim star's zone is close in.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A planet in the Goldilocks zone always has a mild surface.",
+     "a": false,
+     "why": "False. The air decides how much heat stays. Venus is near the zone and is at 465 degrees Celsius.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "What does the greenhouse effect do to a planet?",
+     "opts": [
+      "Some gases in the air hold in heat",
+      "It makes the planet bigger",
+      "It pushes the planet nearer to its star"
+     ],
+     "a": 0,
+     "why": "Gases such as carbon dioxide trap heat. Thick air warms a planet a lot and thin air warms it only a little.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Is the Earth rare, or an ordinary planet?",
+     "views": [
+      {
+       "who": "Peter Ward and Donald Brownlee",
+       "says": "Animals and plants needed many lucky conditions together, so worlds like the Earth are rare."
+      },
+      {
+       "who": "Carl Sagan, Frank Drake and many astronomers",
+       "says": "There are thousands of crores of planets, so even rare conditions will happen many times."
+      }
+     ],
+     "ask": "Which argument do you find stronger? What would you want to find out?",
+     "a": "Answers vary. No answer is marked right, because we have one example. A good answer gives one reason for each side.",
+     "why": "The views do not agree and the evidence cannot settle it yet. A good answer uses the same facts for both sides.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a star and a planet and the balance point between them, with the path of each.",
+     "a": "A big circle for the planet, a very small circle for the star, and the balance point at the centre of both.",
+     "why": "The star's circle is small because the star has more mass, and the balance point is nearer to it.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "A being who is poisoned by oxygen looks at the Earth. Would she call it just right? Why?",
+     "lines": 3,
+     "a": "No. Oxygen is a poison to her, so the Earth would not be just right. Just right depends on who is asking.",
+     "why": "A strong answer says that the word habitable means 'for some beings'.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Reading planets, zones and air (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet goes further with the clues that tell us about planets and with what decides liquid water.",
+   "items": [
+    {
+     "t": "count",
+     "p": "Four coins sit 5 centimetres from the pencil. A stack of 2 coins balances them. How far is the stack?",
+     "a": "10",
+     "why": "4 times 5 is 20, and 2 times 10 is 20. So the stack of 2 sits 10 centimetres out.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A star's light turns bluer for two days, then redder for two days, over and over. How long is the planet's year?",
+     "opts": [
+      "About 2 days",
+      "About 4 days",
+      "About 8 days"
+     ],
+     "a": 1,
+     "why": "The star makes one full circle for each trip of the planet, and the blue-then-red change takes about 4 days.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Nearly every planet crosses in front of its star as we see it from Earth.",
+     "a": false,
+     "why": "False. Only the planets whose path lines up with us cross. For a planet at the Earth's distance, only about 1 in 200 do.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why were hot Jupiters found first?",
+     "opts": [
+      "They are the commonest kind of planet",
+      "They are brighter than other planets",
+      "A big, close planet gives the biggest wobble and the deepest dip"
+     ],
+     "a": 2,
+     "why": "Big, close planets are easy to catch. They turned out to be uncommon, so the first finds were not typical.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each clue to what it tells us about a planet.",
+     "pairs": [
+      [
+       "the speed of the star's small circle",
+       "the planet's mass"
+      ],
+      [
+       "how deep the dip is",
+       "the planet's width"
+      ],
+      [
+       "mass and width together",
+       "whether it is rock or a ball of gases"
+      ],
+      [
+       "missing colours in the starlight through its air",
+       "which gases are in the air"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each measurement gives one fact, and together they say what the planet is like.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each fact by what decides the temperature or the water.",
+     "cats": [
+      "Distance",
+      "Air",
+      "Size"
+     ],
+     "items": [
+      [
+       "TRAPPIST-1's planets huddle close to a dim star",
+       "Distance"
+      ],
+      [
+       "Venus's thick carbon dioxide holds in heat",
+       "Air"
+      ],
+      [
+       "The Moon's weak pull lets gas escape",
+       "Size"
+      ],
+      [
+       "Mars's thin air leaves it at about minus 60 degrees Celsius",
+       "Air"
+      ],
+      [
+       "A bright star's zone is far out",
+       "Distance"
+      ]
+     ],
+     "a": "as given",
+     "why": "Distance sets how much heat arrives, air sets how much stays and size decides whether a world keeps its air.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "TRAPPIST-1 gives out less than one-thousandth of the Sun's light, so its zone is much ____ in.",
+     "a": [
+      "closer",
+      "nearer"
+     ],
+     "why": "A dim star gives little heat, so a planet must be close to keep liquid water.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Name three things besides distance that decide whether a planet has liquid water, and say what each does.",
+     "lines": 3,
+     "a": "The air holds in heat, as on Venus. The size of the planet decides whether it keeps its air, as with the Moon. Heat from inside, such as tides on icy moons, can keep water liquid under ice.",
+     "why": "A strong answer names three real things and gives one example for each.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Which place is outside every Goldilocks zone but may have liquid water?",
+     "opts": [
+      "An icy moon with an ocean under its ice",
+      "A world scorched at 460 degrees Celsius",
+      "A rocky world with no air"
+     ],
+     "a": 0,
+     "why": "The giant planet's pull squeezes the moon and heats it from inside, so an ocean can stay liquid under the ice.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Should astronomers search only for worlds with liquid water on the surface?",
+     "views": [
+      {
+       "who": "Most space agencies and telescope teams",
+       "says": "Every living being we know uses liquid water, and surface life changes the air in ways telescopes can read."
+      },
+      {
+       "who": "Scientists who study icy moons and other chemistries",
+       "says": "This would miss life under ice, in rock or built on another liquid."
+      }
+     ],
+     "ask": "Which would you choose for the first search, and what would you do next?",
+     "a": "Answers vary. Neither view is marked right. The first search follows the one example we know, and the other plan widens the search.",
+     "why": "The first view is practical and the second view is open-minded. A good answer weighs a cost and a gain for each.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "Jupiter blocks 1 part in 100 of a Sun-like star's light. The star is how many times as wide as Jupiter?",
+     "a": "10",
+     "why": "10 times 10 is 100, so Jupiter's width is one-tenth of the star's.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put these stars in order of how close in their zones are, closest first.",
+     "a": [
+      "A star with one-quarter of the Sun's light",
+      "The Sun",
+      "A star with 4 times the Sun's light"
+     ],
+     "why": "A dim star's zone is close in, the Sun's is in the middle and a bright star's zone is far out.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Where is the balance point of the Earth and Moon?",
+     "opts": [
+      "Exactly at the Earth's centre",
+      "Exactly halfway to the Moon",
+      "Inside the Earth, about 4,700 kilometres from its centre"
+     ],
+     "a": 2,
+     "why": "The Earth has about 80 times the Moon's mass, so the balance point lies much nearer the Earth, inside it.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw a planet that sits inside its star's zone but is frozen, and the reason.",
+     "a": "A planet in a green band, with a very thin air layer and a frozen surface, like Mars.",
+     "why": "Air decides how much heat stays, so a planet in the zone can be frozen if its air is thin.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "Every picture of seas and clouds on an exoplanet is an artist's drawing.",
+     "a": true,
+     "why": "True. No telescope has shown the surface of any exoplanet. We can only measure their light.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Hard numbers and open questions about other worlds (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks for harder sums and weighs views on questions that are still open.",
+   "items": [
+    {
+     "t": "count",
+     "p": "A planet is 1,000 times lighter than its star and 80,000,000 kilometres away. How far from the star's centre, in kilometres, is the balance point?",
+     "a": "80,000",
+     "why": "80,000,000 divided by 1,000 is about 80,000 kilometres.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A planet makes a dip of 1 part in 400. How wide is it compared with its star?",
+     "opts": [
+      "One-fourth",
+      "One-twentieth",
+      "One-four-hundredth"
+     ],
+     "a": 1,
+     "why": "20 times 20 is 400, so the planet's width is one-twentieth of the star's width. One-fourth would be a dip of 1 in 16.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Is our solar system an ordinary planet family or an unusual one?",
+     "views": [
+      {
+       "who": "Astronomers who think it is unusual",
+       "says": "Most stars surveyed have a super-Earth or mini-Neptune close in, and we have none."
+      },
+      {
+       "who": "Astronomers who say it is too early to tell",
+       "says": "Planet families like ours are the hardest for today's methods to find."
+      }
+     ],
+     "ask": "What would you want to measure before deciding?",
+     "a": "Answers vary. No view is marked right. A good answer asks for a fair count of small planets on year-long paths.",
+     "why": "Both views use the same data. The second says the count is unfair, so more data is needed.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Why is an exact twin of the Earth still out of reach of the wobble method?",
+     "lines": 3,
+     "a": "The Earth moves the Sun at only about 9 centimetres a second. The best instruments sense about 30 centimetres a second, so the wobble is too small to catch.",
+     "why": "A strong answer compares the two numbers.",
+     "outcome": 2
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Light-year, kilometre, light-minute, kilogram.",
+     "a": "Kilogram, because it measures mass and not distance. The other three measure distance.",
+     "why": "A light-year is a distance, not a time.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A being that needs oxygen would call every planet in the Goldilocks zone just right.",
+     "a": false,
+     "why": "False. A planet in the zone may have no oxygen or no liquid water at the surface. Just right depends on the air as well as the distance.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "What does the Rare Earth idea say?",
+     "opts": [
+      "The Earth is the only planet that has life",
+      "No planet can ever have liquid water",
+      "Complex life needs many unlikely conditions together"
+     ],
+     "a": 2,
+     "why": "Ward and Brownlee argued that animals and plants need a long run of luck. They say tiny life may be common.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Describe a living being and a world where 'just right' would not be the same as on Earth.",
+     "lines": 3,
+     "a": "A being who lives on methane lakes at minus 180 degrees Celsius would find the Earth far too hot. The world would need lakes of liquid methane.",
+     "why": "A good answer gives both the being's needs and the world's features.",
+     "outcome": 6
+    },
+    {
+     "t": "match",
+     "p": "Match each world to why its surface is not like the Earth's.",
+     "pairs": [
+      [
+       "Venus",
+       "thick carbon dioxide air holds in heat, 465 degrees Celsius"
+      ],
+      [
+       "Mars",
+       "thin air leaves it at about minus 60 degrees Celsius"
+      ],
+      [
+       "the Moon",
+       "too little pull to keep air"
+      ],
+      [
+       "the Earth",
+       "moderate air gives about plus 15 degrees Celsius"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each world's surface heat depends on its air and its size as well as its distance.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "A balance point is always nearer the ____ body.",
+     "a": [
+      "heavier",
+      "heavy"
+     ],
+     "why": "The heavier body has to move less to balance the lighter body's pull.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Instruments sense 30 centimetres per second. Which wobble can they detect?",
+     "opts": [
+      "Jupiter's pull on the Sun, 12 metres per second",
+      "The Earth's pull on the Sun, 9 centimetres per second",
+      "Both of them"
+     ],
+     "a": 0,
+     "why": "Twelve metres per second is far above 30 centimetres per second. Nine centimetres per second is below it, so an Earth twin is out of reach.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each claim by how well it stands.",
+     "cats": [
+      "Settled",
+      "Argued",
+      "Not shown yet"
+     ],
+     "items": [
+      [
+       "Planets are common round other stars",
+       "Settled"
+      ],
+      [
+       "Our solar system is a usual kind of planet family",
+       "Argued"
+      ],
+      [
+       "There is life on K2-18b",
+       "Not shown yet"
+      ],
+      [
+       "Mars once had flowing water",
+       "Settled"
+      ],
+      [
+       "Red dwarf planets can keep thick air",
+       "Argued"
+      ]
+     ],
+     "a": "as given",
+     "why": "Counts of planets and dry river valleys are measured. The others have no agreed answer yet.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Is it worth searching for life we could never visit?",
+     "views": [
+      {
+       "who": "People who say yes",
+       "says": "Knowing we are not alone would change how we see ourselves, and the search teaches us about our own planet."
+      },
+      {
+       "who": "People who say spend on Earth first",
+       "says": "The money and effort could solve problems here, and a signal may never be answered."
+      }
+     ],
+     "ask": "What would you decide, and what would you give up?",
+     "a": "Answers vary. Neither view is marked right. It is a question about values as well as science.",
+     "why": "Both views care about people and the future. A good answer weighs a gain and a cost on each side.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw three stars, a dim one, the Sun and a bright one, each with its zone.",
+     "a": "A dim star with a band very close in, the Sun with a band at the Earth's distance and a bright star with a band far out.",
+     "why": "The zone is closer for a dim star and farther for a bright star.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A team finds a gas made mostly by living beings on Earth in a planet's air. What is the best reply?",
+     "opts": [
+      "Accept it as proof of life at once",
+      "Ignore it because the planet is too far",
+      "Take it seriously, and wait for other teams to check it"
+     ],
+     "a": 2,
+     "why": "Other teams found the signal weak. A big claim needs strong, repeated evidence before it is accepted.",
+     "outcome": 5
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Why can't a telescope just photograph a planet that sits beside a faraway star?",
+   "opts": [
+    "Planets give out no light at all, so nothing can show them",
+    "The star's glare is far brighter, and they seem to overlap",
+    "Stars are too cold for their planets to be seen"
+   ],
+   "a": 1,
+   "why": "A planet only reflects a tiny part of its star's light, and the star outshines it by thousands of crores of times. So astronomers watch the star instead.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A magazine shows a blue planet with seas and clouds beyond our solar system. What is true of the picture?",
+   "opts": [
+    "It is a photograph from the Kepler telescope",
+    "It shows the planet's real colours",
+    "It is an artist's drawing, because no telescope shows an exoplanet's surface"
+   ],
+   "a": 2,
+   "why": "We know a handful of exoplanets as faint dots. Every picture of seas or clouds on one is drawn by an artist from what we measured.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A heavy star and a light planet go round a balance point. Where is it?",
+   "opts": [
+    "Very near the star's centre, and never exactly at it",
+    "Exactly at the star's centre",
+    "Halfway between the two"
+   ],
+   "a": 0,
+   "why": "The point lies nearer the heavier body. The star moves in a small circle, which is how a planet can be found.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "On the ruler, 4 coins sit 3 centimetres from the pencil to balance 1 coin. How far should the coin be?",
+   "opts": [
+    "3 centimetres",
+    "7 centimetres",
+    "12 centimetres"
+   ],
+   "a": 2,
+   "why": "4 times 3 is 12, so the single coin must sit at 12 centimetres. Adding the distances would give 7.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A star's light turns slightly bluer and then redder again every 5 days. What does this suggest?",
+   "opts": [
+    "An unseen planet pulls the star round a small circle",
+    "The star is spinning once in 5 days",
+    "The star's brightness changes with the Sun"
+   ],
+   "a": 0,
+   "why": "A star moving towards us looks bluer and moving away looks redder. The regular repeat is the planet's year.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A star dims by 1 part in 100 for a few hours every 5 days. What does this suggest?",
+   "opts": [
+    "A cloud of gas passes in front",
+    "A planet crosses the star and blocks a little light",
+    "The star is much closer than it looks"
+   ],
+   "a": 1,
+   "why": "The dip repeats at equal gaps, which fits a planet on a path that lines up with us. The size of the dip gives its width.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Planet B makes a dip 4 times as deep as Planet A. How wide is B compared with A?",
+   "opts": [
+    "Twice as wide",
+    "Four times as wide",
+    "The same width"
+   ],
+   "a": 0,
+   "why": "The dip depends on the area covered, which grows with the width times the width. 2 times 2 is 4.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "TRAPPIST-1 is a dim red star. Where is its Goldilocks zone, compared with the Sun's?",
+   "opts": [
+    "Much farther from the star",
+    "At the same distance",
+    "Much closer to the star"
+   ],
+   "a": 2,
+   "why": "A dim star gives little heat, so a planet must be close in to keep liquid water. A bright star's zone is far out.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Two planets are equally far from their stars. One has thick carbon dioxide air, one thin air. What follows?",
+   "opts": [
+    "They have the same heat",
+    "Their surfaces can differ by hundreds of degrees Celsius",
+    "The thin-air planet is hotter"
+   ],
+   "a": 1,
+   "why": "Distance sets the heat that arrives, and air decides how much stays. Venus and Mars show this.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "The Moon is at the Earth's distance from the Sun but has no seas. Why?",
+   "opts": [
+    "It is too far from the Sun",
+    "It has no water at all anywhere",
+    "It is too small to keep air, so water cannot stay liquid"
+   ],
+   "a": 2,
+   "why": "The Moon's weak gravity lets gas escape. Without air pressure, liquid water freezes or boils away.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Someone says that so many planets exist that worlds like the Earth must be common. What is a fair reply?",
+   "opts": [
+    "Wrong. The Earth is certainly unique",
+    "Possibly. We have one example, so we cannot tell what was needed",
+    "Right. Every planet in a zone has life"
+   ],
+   "a": 1,
+   "why": "Scientists disagree. Both views use the same facts, and one example cannot settle it.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A being who is poisoned by oxygen looks at the Earth. What does this show about 'habitable'?",
+   "opts": [
+    "A world is habitable for some beings and not for others",
+    "Oxygen is bad for every living being",
+    "A planet is either habitable or not for everyone"
+   ],
+   "a": 0,
+   "why": "For the first living beings on the Earth, oxygen was a poison. 'Just right' depends on who is asking.",
+   "outcome": 6
+  }
+ ],
+ "applications": [
+  {
+   "text": "Astronomers at the Physical Research Laboratory in Ahmedabad use PARAS at Mount Abu to weigh planets by the wobble of their stars. A planet's mass is found from the speed of its star's small circle.",
+   "art": "A telescope dome on a hilltop in Rajasthan at night."
+  },
+  {
+   "text": "Space telescopes such as Kepler watch about a lakh stars for dips. They look for the same small dimming every few days, then check with other telescopes.",
+   "art": "A space telescope with a long tube pointed at a field of stars."
+  },
+  {
+   "text": "Weather and climate scientists use the same idea of the greenhouse effect to understand why Venus is so hot and why the Earth's air matters for the Earth's heat.",
+   "art": "Venus and the Earth with arrows for heat held by air."
+  },
+  {
+   "text": "A steelyard or a beam balance uses the balance rule of the coins: the product of mass and distance is the same on both sides. It weighs goods without any electricity.",
+   "art": "A traditional beam balance with weights on two pans."
+  }
+ ],
+ "spotted": [
+  {
+   "text": "At a playground, watch a see-saw. When a heavier person sits nearer the middle, the see-saw can balance a lighter person sitting farther out. Notice where the middle is.",
+   "art": "A see-saw with a heavy child near the middle and a light child at the far end."
+  },
+  {
+   "text": "Some vegetable and spice sellers use a traditional steelyard, a stick with one weight that slides along it. Notice that the weight is slid farther out for heavier goods. It uses the same rule as the coins on the ruler.",
+   "art": "A seller's steelyard with a small hanging weight and a basket of vegetables."
+  },
+  {
+   "text": "Walk away from a street lamp at night and watch it get fainter. Notice that it looks much dimmer when you are twice as far away.",
+   "art": "A street lamp with a child walking away from it along a road at night."
+  },
+  {
+   "text": "On a clear dark night, look for a very bright 'star' that does not twinkle. It may be a planet, such as Venus or Jupiter. Ask a grown-up to help check a sky map or a calendar of planet sightings.",
+   "art": "A bright steady planet over a rooftop beside twinkling stars."
+  }
+ ],
+ "ask_kids": [
+  "You balanced a heavy stack of coins and one coin. If you were a star, where would you want your planet to sit to make your small circle bigger?",
+  "If a living being from another world looked at the Earth, what would they notice first about us? What would they not be able to tell?",
+  "Would you rather find life on a planet we can never visit, or never find any? Why?"
+ ],
+ "jokes": [
+  {
+   "j": "How do you organise a party in space?",
+   "a": "You planet!"
+  },
+  {
+   "j": "What do you call a stack of six coins that balances one coin on a long ruler?",
+   "a": "A fair trade."
+  },
+  {
+   "j": "Why did the child bring a ladder to the observatory?",
+   "a": "She heard the stars were up there."
+  },
+  {
+   "j": "What is an astronomer's favourite breakfast?",
+   "a": "Goldilocks porridge. Not too hot, not too cold, just right."
+  },
+  {
+   "j": "Why did the telescope win a prize?",
+   "a": "It was outstanding in its field."
+  },
+  {
+   "j": "How far is the nearest star?",
+   "a": "'4.2 light-years.' 'Then I will need more than a bus ticket.'"
+  },
+  {
+   "j": "Why do astronomers like a graph with one dip?",
+   "a": "It is a flat line with one big surprise."
+  },
+  {
+   "j": "Why do scientists measure the wobble of a star?",
+   "a": "Because stars never give a straight answer."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A planet blocks 1 part in 25 of its star's light. How wide is the planet compared with its star? If the star is 1,000,000 kilometres wide, how wide is the planet?",
+   "answer": "The planet is one-fifth as wide, so 200,000 kilometres.",
+   "explain": "The dip is the planet's width times its width, as a fraction of the star's. 5 times 5 is 25, so the width is 1 divided by 5. One-fifth of 1,000,000 is 200,000.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "e2",
+   "context": "This problem uses the dip method and the result of the Dip Count test.",
+   "why_maths": "Astronomers go from a measured dip back to a planet's width by finding a number that multiplies by itself to give the dip."
+  },
+  {
+   "problem": "Voyager 1 moves at about 17 kilometres each second. Light moves at about 300,000 kilometres each second. About how many times faster is light? Light takes 4.2 years to reach Proxima Centauri. About how many years would Voyager 1 take?",
+   "answer": "Light is about 17,600 times faster. Voyager 1 would take about 74,000 years, near 75,000.",
+   "explain": "300,000 divided by 17 is about 17,600. Voyager is that many times slower, so it takes 4.2 times 17,600, which is about 74,000 years.",
+   "math_unit": "math.multiplication.multi-digit.L4",
+   "context": "This problem uses the speed of Voyager 1 to work out how long a trip to the nearest other world would take.",
+   "why_maths": "A ratio of two speeds tells you how many times longer one trip takes than another."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.sky.L4",
+  "title": "Star, Planet, Moon",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "How astronomers find planets round other stars",
+   "channel": "an educational channel",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the wobble and the dip methods drawn out.",
+   "check": "Id still to find. Check the title and channel match before use. A parent should preview it."
+  },
+  {
+   "title": "What is the habitable zone?",
+   "channel": "an educational channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the Goldilocks zone for different stars.",
+   "check": "Id still to find. Check the title and channel match before use. A parent should preview it."
+  },
+  {
+   "title": "Finding planets from India: PARAS at Mount Abu",
+   "channel": "a science news channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the Indian instrument that weighed a planet.",
+   "check": "Id still to find. Check the title and channel match before use. A parent should preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler with millimetres",
+   "kind": "tool",
+   "why": "For the balance test, the dip count and the strip. A plastic or wooden ruler costs about ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=ruler+30+cm+wooden",
+   "used_in": [
+    "e1",
+    "e2",
+    "a1",
+    "a2",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Instead, use a flat stick of about 30 centimetres with marks every centimetre that you draw yourself."
+  },
+  {
+   "id": "b-washers",
+   "item": "10 identical steel washers (optional)",
+   "kind": "material",
+   "why": "A backup for coins, if the coins in your house differ in design and weight. About ₹20 to ₹50 for a small pack.",
+   "url": "https://www.amazon.in/s?k=steel+washers+assorted+pack",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Instead, use identical erasers or 7 coins of the same value and year."
+  },
+  {
+   "id": "b-masking-tape",
+   "item": "Paper masking tape",
+   "kind": "material",
+   "why": "To hold the coins in a stack and on the ruler. About ₹30 to ₹60 a roll.",
+   "url": "https://www.amazon.in/s?k=paper+masking+tape+1+inch",
+   "used_in": [
+    "e1",
+    "a1"
+   ],
+   "plan": "Instead, use small strips of ordinary sticky tape."
+  },
+  {
+   "id": "b-squared-paper",
+   "item": "Squared paper with 1 centimetre squares, 4 sheets",
+   "kind": "material",
+   "why": "For the dip count and the project. A maths notebook with squares costs about ₹30 to ₹80.",
+   "url": "https://www.amazon.in/s?k=graph+paper+notebook+1+cm",
+   "used_in": [
+    "e2",
+    "p1"
+   ],
+   "plan": "Instead, rule a grid of 1 centimetre squares on plain paper with a ruler."
+  },
+  {
+   "id": "b-printing",
+   "item": "Printing for the game cards",
+   "kind": "service",
+   "why": "The 18 cards and the score sheet fit on 3 pages. A stationery shop charges about ₹10 to ₹30 for black and white.",
+   "url": "https://www.amazon.in/s?k=a4+card+sheet+printing",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Instead, copy each card by hand onto a slip of paper."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What is a light-year?",
+   "a": "The distance light travels in one year, about 9.5 lakh crore kilometres."
+  },
+  {
+   "q": "Why does a planet shine?",
+   "a": "It reflects light from its star. It gives out no light of its own."
+  },
+  {
+   "q": "Which is the nearest star to our Sun, apart from the Sun?",
+   "a": "Proxima Centauri, about 4.2 light-years away."
+  },
+  {
+   "q": "What does the Goldilocks zone mean?",
+   "a": "The band of distances from a star where a planet with air could have liquid water on its surface."
+  },
+  {
+   "q": "Name two things that astronomers measure to find planets round other stars.",
+   "a": "The star's colour change from a wobble, and the dimming of the star as a planet crosses it."
+  },
+  {
+   "q": "Did you see a see-saw, a weighing scale or a lever today? How did the heavy side balance the light side?",
+   "a": "Answers vary. The heavy side sits nearer the middle."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "a2",
+   "a3",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

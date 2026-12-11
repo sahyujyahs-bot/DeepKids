@@ -633,7 +633,2123 @@
    "Yang and Song, 2023, on the Earth's inner core."
   ],
   "flashcard_words": [
-   "rule", "fair test", "fluke", "energy", "stored energy", "friction", "spring", "spin", "axis", "gyroscope", "lathe", "lac", "liquid", "solid", "core of a planet", "wobble", "blade", "turbine", "propeller", "centre of gravity", "balance", "stable", "unstable", "density", "matter", "squeeze (compress)", "swim bladder", "submarine", "surface tension", "model", "engineer", "play", "perpetual motion", "centrifuge"
+   "rule",
+   "fair test",
+   "fluke",
+   "energy",
+   "stored energy",
+   "friction",
+   "spring",
+   "spin",
+   "axis",
+   "gyroscope",
+   "lathe",
+   "lac",
+   "liquid",
+   "solid",
+   "core of a planet",
+   "wobble",
+   "blade",
+   "turbine",
+   "propeller",
+   "centre of gravity",
+   "balance",
+   "stable",
+   "unstable",
+   "density",
+   "matter",
+   "squeeze (compress)",
+   "swim bladder",
+   "submarine",
+   "surface tension",
+   "model",
+   "engineer",
+   "play",
+   "perpetual motion",
+   "centrifuge"
+  ]
+ },
+ "terms": [
+  {
+   "term": "rule",
+   "meaning": "A rule is a sentence about how something works that stays true each time you test it.",
+   "example": "Every time you let go of a ball, it falls. 'Things fall when let go' is a rule.",
+   "art": "A clear drawing that shows this: every time you let go of a ball, it falls. 'Things fall when let go' is a rule."
+  },
+  {
+   "term": "fair test",
+   "meaning": "A fair test changes only one thing and keeps everything else the same.",
+   "example": "Race two bottles from the same line on the same board, so that only what is inside is different.",
+   "art": "A clear drawing that shows this: race two bottles from the same line on the same board, so that only what is inside is different."
+  },
+  {
+   "term": "fluke",
+   "meaning": "A fluke is a result that happened by chance and might not happen again.",
+   "example": "A coin lands on its edge once. Toss it three more times and see if it was a fluke.",
+   "art": "A clear drawing that shows this: a coin lands on its edge once. Toss it three more times and see if it was a fluke."
+  },
+  {
+   "term": "energy",
+   "meaning": "Energy is what a thing needs in order to move, heat up or change. Science can count it, and nobody has a final answer to what it is.",
+   "example": "A rolling ball has energy. It gives some to a skittle, and the skittle moves.",
+   "art": "A clear drawing that shows this: a rolling ball has energy. It gives some to a skittle, and the skittle moves."
+  },
+  {
+   "term": "stored energy",
+   "meaning": "Stored energy is energy held in a stretched, squashed, twisted or lifted thing, ready to be given back.",
+   "example": "A pull-back car's coiled spring holds the energy of your pull until you let go.",
+   "art": "A clear drawing that shows this: a pull-back car's coiled spring holds the energy of your pull until you let go."
+  },
+  {
+   "term": "friction",
+   "meaning": "Friction is the rubbing between two things that touch. It slows moving things and makes a little heat.",
+   "example": "Rub your palms together fast, and they get hot.",
+   "art": "A clear drawing that shows this: rub your palms together fast, and they get hot."
+  },
+  {
+   "term": "spring",
+   "meaning": "A spring is a coil or strip of metal that goes back to its shape after it is squeezed, stretched or twisted.",
+   "example": "The spring inside a pull-back car winds up as you drag the car backwards.",
+   "art": "A clear drawing that shows this: the spring inside a pull-back car winds up as you drag the car backwards."
+  },
+  {
+   "term": "spin",
+   "meaning": "To spin is to turn round and round on a line through the middle of the thing.",
+   "example": "A top spins on its tip, and a ceiling fan spins on its middle.",
+   "art": "A clear drawing that shows this: a top spins on its tip, and a ceiling fan spins on its middle."
+  },
+  {
+   "term": "axis",
+   "meaning": "The axis is the line that a spinning thing turns around.",
+   "example": "A pencil pushed through the middle of a top shows its axis. The Earth's axis runs from the North Pole to the South Pole.",
+   "art": "A clear drawing that shows this: a pencil pushed through the middle of a top shows its axis. The Earth's axis runs from the North Pole to the South Pole."
+  },
+  {
+   "term": "gyroscope",
+   "meaning": "A gyroscope is a fast-spinning wheel held in a frame so that it keeps pointing the same way.",
+   "example": "Ships and spacecraft use gyroscopes to know which way they face.",
+   "art": "A clear drawing that shows this: ships and spacecraft use gyroscopes to know which way they face."
+  },
+  {
+   "term": "lathe",
+   "meaning": "A lathe is a machine that spins a piece of wood so that a tool can shape it round.",
+   "example": "Toy makers in Channapatna shape tops on a lathe.",
+   "art": "A clear drawing that shows this: toy makers in Channapatna shape tops on a lathe."
+  },
+  {
+   "term": "lac",
+   "meaning": "Lac is a hard, shiny colouring made from a sticky resin that tiny lac insects make on trees.",
+   "example": "Many Channapatna toys are coloured with lac.",
+   "art": "A clear drawing that shows this: many Channapatna toys are coloured with lac."
+  },
+  {
+   "term": "liquid",
+   "meaning": "A liquid flows and takes the shape of whatever holds it.",
+   "example": "Water poured from a jug takes the shape of the tumbler.",
+   "art": "A clear drawing that shows this: water poured from a jug takes the shape of the tumbler."
+  },
+  {
+   "term": "solid",
+   "meaning": "A solid keeps its own shape.",
+   "example": "A steel spoon stays a spoon when you put it in a bowl.",
+   "art": "A clear drawing that shows this: a steel spoon stays a spoon when you put it in a bowl."
+  },
+  {
+   "term": "core of a planet",
+   "meaning": "The core is the middle part of a planet, deep below the surface.",
+   "example": "The Earth's core is mostly metal. The outside of it is liquid and the very centre is solid.",
+   "art": "A clear drawing that shows this: the Earth's core is mostly metal. The outside of it is liquid and the very centre is solid."
+  },
+  {
+   "term": "wobble",
+   "meaning": "A wobble is a small, uneven tilting from side to side while something turns.",
+   "example": "A top wobbles just before it falls over.",
+   "art": "A clear drawing that shows this: a top wobbles just before it falls over."
+  },
+  {
+   "term": "blade",
+   "meaning": "A blade is a flat part, set at a slant, that meets moving air or water.",
+   "example": "Each wing of a paper pinwheel is a blade.",
+   "art": "A clear drawing that shows this: each wing of a paper pinwheel is a blade."
+  },
+  {
+   "term": "turbine",
+   "meaning": "A turbine is a machine whose slanted blades are turned by moving air, water or steam.",
+   "example": "The wind turbines at Muppandal in Tamil Nadu turn in the wind.",
+   "art": "A clear drawing that shows this: the wind turbines at Muppandal in Tamil Nadu turn in the wind."
+  },
+  {
+   "term": "propeller",
+   "meaning": "A propeller is a set of blades that a motor turns to push air or water backwards, so that the thing moves forwards.",
+   "example": "A ship's propeller pushes water backwards, and the ship moves forwards.",
+   "art": "A clear drawing that shows this: a ship's propeller pushes water backwards, and the ship moves forwards."
+  },
+  {
+   "term": "centre of gravity",
+   "meaning": "The centre of gravity is the one point where all the weight of a thing seems to be gathered. A thing balances when it is held at that point. Gravity is the pull of the Earth on things, and science has no final answer to what gravity is.",
+   "example": "A ruler balances on your finger when the finger is at the middle of the ruler.",
+   "art": "A clear drawing that shows this: a ruler balances on your finger when the finger is at the middle of the ruler."
+  },
+  {
+   "term": "balance",
+   "meaning": "To balance is to stay up without falling, because the weight is held at the right place.",
+   "example": "A ruler balances across one finger.",
+   "art": "A clear drawing that shows this: a ruler balances across one finger."
+  },
+  {
+   "term": "stable",
+   "meaning": "A thing is stable if a small push lifts its centre of gravity, so it falls back to where it was.",
+   "example": "A doll with a heavy round base rocks back upright.",
+   "art": "A clear drawing that shows this: a doll with a heavy round base rocks back upright."
+  },
+  {
+   "term": "unstable",
+   "meaning": "A thing is unstable if a small push lowers its centre of gravity, so it keeps falling.",
+   "example": "A pencil standing on its point falls over.",
+   "art": "A clear drawing that shows this: a pencil standing on its point falls over."
+  },
+  {
+   "term": "density",
+   "meaning": "Density is how much matter is packed into a bit of space. A thing that is denser than water sinks, and a thing that is less dense floats.",
+   "example": "A steel spoon is denser than water and sinks. A dry wooden spoon floats.",
+   "art": "A clear drawing that shows this: a steel spoon is denser than water and sinks. A dry wooden spoon floats."
+  },
+  {
+   "term": "matter",
+   "meaning": "Matter is the stuff that things are made of, such as water, sand and air. Scientists use the word for anything that has mass and takes up space.",
+   "example": "A bottle full of water holds more matter than the same bottle full of air.",
+   "art": "A clear drawing that shows this: a bottle full of water holds more matter than the same bottle full of air."
+  },
+  {
+   "term": "squeeze (compress)",
+   "meaning": "To squeeze or compress something is to push it into a smaller space.",
+   "example": "A bicycle pump squeezes a lot of air into a tyre.",
+   "art": "A clear drawing that shows this: a bicycle pump squeezes a lot of air into a tyre."
+  },
+  {
+   "term": "swim bladder",
+   "meaning": "A swim bladder is a bag of gas inside a fish. The fish adds gas to it or takes gas away to rise or sink.",
+   "example": "A rohu hangs still in a pond by adjusting her swim bladder.",
+   "art": "A clear drawing that shows this: a rohu hangs still in a pond by adjusting her swim bladder."
+  },
+  {
+   "term": "submarine",
+   "meaning": "A submarine is a ship that can go under water and come up again.",
+   "example": "A submarine fills tanks with sea water to dive and blows the water out to rise.",
+   "art": "A clear drawing that shows this: a submarine fills tanks with sea water to dive and blows the water out to rise."
+  },
+  {
+   "term": "surface tension",
+   "meaning": "Surface tension is the skin-like pull at the top of water, because water particles hold on to each other.",
+   "example": "A pond skater walks on a pond without sinking.",
+   "art": "A clear drawing that shows this: a pond skater walks on a pond without sinking."
+  },
+  {
+   "term": "model",
+   "meaning": "A model is a small or simple copy of a thing, used to study it.",
+   "example": "Ship makers tow a model ship a few metres long through a tank of water.",
+   "art": "A clear drawing that shows this: ship makers tow a model ship a few metres long through a tank of water."
+  },
+  {
+   "term": "engineer",
+   "meaning": "An engineer uses the rules of how things work to make something that does a job.",
+   "example": "An engineer designs a bridge, a ship or a toy.",
+   "art": "A clear drawing that shows this: an engineer designs a bridge, a ship or a toy."
+  },
+  {
+   "term": "play",
+   "meaning": "Play is doing something again and again for no reward that anyone can see. Scientists still argue about which actions of other animals count as play.",
+   "example": "A child spins a top for no prize.",
+   "art": "A clear drawing that shows this: a child spins a top for no prize."
+  },
+  {
+   "term": "perpetual motion",
+   "meaning": "Perpetual motion would be a machine that runs for ever with no energy put in. Nobody has made one that works.",
+   "example": "A wheel that turns by itself for a year would be perpetual motion. Every claim so far has had a hidden source of energy.",
+   "art": "A clear drawing that shows this: a wheel that turns by itself for a year would be perpetual motion. Every claim so far has had a hidden source of energy."
+  },
+  {
+   "term": "centrifuge",
+   "meaning": "A centrifuge is a machine that spins a tube fast so that the heavier parts move to the outer end.",
+   "example": "A paper centrifuge can separate the parts of a drop of blood.",
+   "art": "A clear drawing that shows this: a paper centrifuge can separate the parts of a drop of blood."
+  },
+  {
+   "term": "pressure",
+   "meaning": "Pressure is how hard something pushes on each bit of the surface it touches.",
+   "example": "Water deep in the sea pushes on a diver more than water near the top.",
+   "art": "A clear drawing that shows this: water deep in the sea pushes on a diver more than water near the top."
+  },
+  {
+   "term": "mineral",
+   "meaning": "A mineral is a hard, solid material found in rock, with its own regular make-up.",
+   "example": "Salt, quartz and the metal ores in a rock are minerals.",
+   "art": "A clear drawing that shows this: crystals of salt and quartz in a piece of rock."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Bottle Race: what is inside?",
+   "mins": 35,
+   "days": 1,
+   "context": "In this experiment you race three bottles that look the same down a slope. You find out whether what is inside changes how fast a bottle rolls, without opening any of them.",
+   "question": "Three bottles look the same from outside. One is full of water, one is packed tight with sand, salt or atta, and one is empty. Which should reach the bottom of a slope first, and does the heavier one win?",
+   "predict": "Before the first race, guess the order in which the three bottles will reach the bottom. Say why you think so. Write your guess down and do not change it.",
+   "fair_test": "The bottles, the caps, the board, the slope and the starting line all stay the same. The bottles are let go together and never pushed. Only what is inside changes. Each pair is raced three times with the lanes swapped each time, because one race can be a fluke.",
+   "results_table": [
+    "Pair",
+    "Race 1 winner",
+    "Race 2 winner",
+    "Race 3 winner",
+    "Wins out of 3"
+   ],
+   "materials": [
+    {
+     "item": "3 identical round plastic bottles with caps, about 500 millilitres, smooth and not ribbed",
+     "qty": 3,
+     "buy": "b-bottles"
+    },
+    {
+     "item": "about 1 kilogram of dry sand, fine salt or atta, to fill one bottle tight to the top",
+     "qty": 1,
+     "buy": "b-filling"
+    },
+    {
+     "item": "water, a funnel or a rolled paper cone, and a spoon",
+     "qty": 1
+    },
+    {
+     "item": "a smooth, flat board about 1 metre long and 30 centimetres wide, such as a folding table top, a wide shelf plank or a large tray",
+     "qty": 1
+    },
+    {
+     "item": "books to raise one end of the board by about 10 centimetres",
+     "qty": 4
+    },
+    {
+     "item": "a ruler, paper tape and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a phone with a stopwatch, only for the backup",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table for the three pairs. Count the wins for each bottle. Then write one sentence each for what you think, what you saw and why. Draw the three bottles and show what you think is inside each one while it rolls.",
+   "setup": [
+    {
+     "art": "Three identical bottles in a row: one full of water, one packed with sand to the very top, one empty, each with a tape letter on it.",
+     "caption": "1. Fill one bottle to the brim with water. Pack the second to the top with sand, salt or atta. Leave the third empty. Cap all three."
+    },
+    {
+     "art": "A flat board raised on a stack of books at one end, with a pencil line across the top and a ruler lying across the bottom as the finish line.",
+     "caption": "2. Raise one end of the board by about 10 centimetres. Draw a start line near the top and lay a ruler across the bottom."
+    },
+    {
+     "art": "Two bottles side by side on the start line, held by two hands, with a ruler across their backs ready to lift away.",
+     "caption": "3. Put two bottles side by side on the start line. Lift the ruler away at the same moment to let them go."
+    },
+    {
+     "art": "A paper table with three rows for the pairs and a tick for each winner.",
+     "caption": "4. Race each pair three times. Swap the lanes each time and tick the winner."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 8,
+     "do": "Fill bottle W to the very top with water and cap it. Use a funnel or a rolled paper cone to pour dry sand, salt or atta into bottle S. Tap the bottle on the floor and press the filling down with a spoon handle. Add more until not a spoonful more fits, then cap it. Cap bottle E empty. Stick a tape letter on each: W for water, S for solid filling, E for empty. Shake S gently and listen. It should not slide or rattle. If it does, there is loose space, so open it and add more.",
+     "say": "Here are three bottles that look the same. Pick each one up. Which feels heaviest? Which do you think will roll fastest, and why?",
+     "kid": "Fill the bottles as shown. Pack S so tight that nothing moves. Pick each one up and say which is heaviest.",
+     "adult": false,
+     "parent": "Dry sand, salt, atta, rava or fine rice all work, as long as the bottle is packed with no loose space. Loose space lets the filling slide, which spoils the test. Atta makes dust, so pour slowly. Water should reach the brim with no bubble.",
+     "ask": [
+      {
+       "q": "Which bottle do you think is heaviest, and which lightest?",
+       "good": [
+        "S is the heaviest because the filling is packed in.",
+        "E is the lightest because it holds only air."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1s2",
+     "mins": 3,
+     "do": "Ask your child to write down the order in which they think the bottles will reach the bottom, first to last. Ask for a reason too. Do not correct it. It is a guess.",
+     "say": "Which bottle do you think wins the whole race, and why? Which comes last? There is no wrong guess. We test it next.",
+     "kid": "Write your guess for the order, first to last. Write why.",
+     "adult": false,
+     "parent": "Let your child give a reason even if it is 'because it is heavy'. A guess with a reason is worth more than a correct guess without one."
+    },
+    {
+     "id": "e1s3",
+     "mins": 4,
+     "do": "Build the slope. Lay the board with one end on a stack of books, about 10 centimetres high. Draw a pencil start line near the top. Lay a ruler across the bottom as the finish line. Roll bottle E once on its own to check that it runs straight. If it rolls off the side, make sure the board is level from side to side. If it veers, slip a rolled towel along each edge as a rail.",
+     "say": "We want every bottle to start from the same line and go the same way. Why do we need the same slope for each one?",
+     "kid": "Build the slope with the books. Draw the start line. Lay the finish ruler.",
+     "adult": false,
+     "parent": "The bottles must be capped and must roll straight. If the board is narrow, still race a pair side by side. Keep your hands close so a stray bottle can be stopped.",
+     "ask": [
+      {
+       "q": "Why must the slope stay the same for every race?",
+       "good": [
+        "So that only what is inside the bottles is different.",
+        "If the slope changed, we would not know whether the slope or the filling made the difference."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1s4",
+     "mins": 10,
+     "do": "Race W against S. Put both on the start line side by side, with their sides touching the ruler laid across their backs. Lift the ruler away and let go without any push. Watch which one reaches the finish line first. Tick the winner. Swap lanes and race again. Do three races. Then do the same for S against E, and then for W against E.",
+     "say": "Hold your breath. Which one do you think wins this time? Watch the finish line, not the starts.",
+     "kid": "Race each pair three times. Swap the lanes each time. Tick the winner each time.",
+     "adult": false,
+     "parent": "Some races may be close or a tie. If so, note it as a tie and carry on. If two bottles keep tying, go to the backup in the last step.",
+     "ask": [
+      {
+       "q": "Did the heavier bottle win?",
+       "good": [
+        "Not always. The water bottle should beat the sand bottle even though sand is heavier.",
+        "It depends on what is inside, not only on how heavy the bottle is."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1s5",
+     "mins": 4,
+     "do": "Pour half of the filling out of bottle S, so that it is only half full, and cap it. Let it go down the slope alone, three times. Watch how it moves. It usually rolls very slowly or stops part way.",
+     "say": "This is the sand bottle with half of its sand gone. Guess first: will it roll faster, slower or the same as the full one?",
+     "kid": "Empty half of S. Let it roll down three times. Say what it does.",
+     "adult": false,
+     "parent": "The loose sand in a half-full bottle slides about inside and takes energy from the roll. Results can vary by bottle and by filling, so say 'usually'. Put the sand back in the bottle afterwards."
+    },
+    {
+     "id": "e1s6",
+     "mins": 6,
+     "do": "Look at the results. Which bottle won most? Ask your child to draw each bottle with a picture of what they think the inside is doing while it rolls. For S, the sand must turn round with the bottle. For W, the water does not have to turn round, so the bottle slips round it. For E, the plastic wall turns round, and the wall is far from the middle.",
+     "say": "The sand had to turn with the bottle. The water did not. What do you think that does to the race?",
+     "kid": "Draw what is inside each bottle as it rolls. Say who wins and why.",
+     "adult": false,
+     "parent": "The idea is that turning uses up energy. The more of the bottle's energy goes into turning, the less goes into rolling downhill. The water bottle spends the least on turning. Do not give this away before the child has drawn their own idea.",
+     "think": "A closed tin has no label. How could a slope tell you whether it holds a solid or a liquid?"
+    },
+    {
+     "id": "e1s7",
+     "mins": 3,
+     "do": "Backup if the bottles finish too close to judge. Use a longer board, a gentler slope and larger bottles. Make sure the packed bottle has no loose space. If you still cannot judge by eye, race one bottle at a time with a phone stopwatch. Do three runs each and use the middle time.",
+     "say": "If we cannot see who wins, we can measure. What would you measure?",
+     "kid": "If races are too close, time each bottle alone three times.",
+     "adult": false,
+     "parent": "Time from release to the ruler. Use the middle of three times for each bottle, because a finger on a stopwatch is never exactly on time."
+    },
+    {
+     "id": "e1s8",
+     "mins": 2,
+     "do": "Optional extra, only for homes that eat eggs. A grown-up boils one egg until hard and cools it fully. Spin it on a smooth floor beside a raw egg of the same size, to see how each spins. Touch the raw egg for a moment, then let go. It should start turning again.",
+     "say": "One egg is solid inside, and one is liquid inside. What do you think each does when you spin it?",
+     "kid": "Spin the cooled hard egg and the raw egg on the floor. Stop the raw egg for a moment and let go.",
+     "adult": true,
+     "parent": "Skip this if your home does not eat eggs, because the bottle race already shows the idea. Spin on the floor so that nothing can roll off a table. Wash hands after touching a raw egg. Do not use the egg for food afterwards."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The Balance Point Hunt: where does a shape balance?",
+   "mins": 25,
+   "days": 1,
+   "context": "In this experiment you find the one point where a card shape balances. You learn how to find the centre of gravity of any shape by hanging it.",
+   "question": "Does every flat shape have one point where it balances on a fingertip, and can you find that point by hanging the shape from different corners?",
+   "predict": "Before you hang the shape, draw where you think it will balance. Say why you think so.",
+   "fair_test": "The same card shape is hung from three different holes, each time from the same pencil, with the same thread and weight. Only the hole changes. The balance point is found three ways, to see if they agree.",
+   "results_table": [
+    "Hole",
+    "Where the thread line crosses the shape (drawn)",
+    "Does the shape balance at the crossing point?"
+   ],
+   "materials": [
+    {
+     "item": "a piece of thin card or a cereal box, about 15 by 15 centimetres, cut into an odd shape with 5 or 6 corners",
+     "qty": 1
+    },
+    {
+     "item": "a pencil, a ruler, a button or a key, and 40 centimetres of strong thread",
+     "qty": 1
+    },
+    {
+     "item": "a wooden or plastic skewer, or a second pencil, to hang the shape from",
+     "qty": 1
+    },
+    {
+     "item": "a small lump of atta dough, clay or sticky tack",
+     "qty": 1,
+     "buy": "b-clay"
+    },
+    {
+     "item": "a 30 centimetre ruler for the first test",
+     "qty": 1,
+     "buy": "b-ruler"
+    }
+   ],
+   "record": "Draw the shape and the three thread lines. Mark where they cross. Write one sentence each for what you think, what you saw and why.",
+   "setup": [
+    {
+     "art": "A ruler lying across the tips of two index fingers on either side of its middle, with the fingers sliding together.",
+     "caption": "1. Lay the ruler across both index fingers and slide the fingers slowly together."
+    },
+    {
+     "art": "A card shape with three small holes near three of its corners and a pencil hanging it up.",
+     "caption": "2. A grown-up makes three small holes near the edge of the card shape with a pencil point."
+    },
+    {
+     "art": "A card shape hanging from a pencil, with a thread and a key hanging beside it and a line drawn along the thread.",
+     "caption": "3. Hang the shape from one hole and hang the thread beside it. Draw along the thread."
+    },
+    {
+     "art": "Three lines on the shape crossing at one point, and the shape balancing on a fingertip at that point.",
+     "caption": "4. Draw lines from the other holes. Where they cross, balance the shape on a fingertip."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 5,
+     "do": "Lay a 30 centimetre ruler across the tips of both index fingers, with the fingers far apart. Slowly slide both fingers towards each other. Notice where they meet. Then press a lump of dough on one end of the ruler and try again. The meeting point should move towards the dough.",
+     "say": "Where will your fingers meet? Guess first. Then watch.",
+     "kid": "Slide your fingers together slowly. Where do they meet? Add dough to one end and try again.",
+     "adult": false,
+     "parent": "Each finger slides in turn, never both at once. The fingers should meet at the middle of an even ruler. The meeting point is the centre of gravity.",
+     "ask": [
+      {
+       "q": "Where did your fingers meet, and why there?",
+       "good": [
+        "At the middle, because the ruler is even.",
+        "Near the dough, because the weight there pulls the balance point towards it."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s2",
+     "mins": 5,
+     "do": "Cut an odd shape from card with five or six corners, such as a leaf, a star or a blob. A grown-up makes three small holes near three corners, using a pencil point pressed into a lump of dough behind the card. Make the holes large enough for a skewer to pass through and swing freely.",
+     "say": "Here is an odd shape. Where do you think it would balance? Mark your guess with a small pencil dot.",
+     "kid": "Ask a grown-up to make three holes in your shape. Mark your guess for the balance point.",
+     "adult": true,
+     "parent": "The holes need a grown-up because a pencil point or a compass is sharp. Keep the holes near the edge, so that the lines drawn later cross inside the shape."
+    },
+    {
+     "id": "e2s3",
+     "mins": 7,
+     "do": "Tie a button or key on the thread. Hang the shape from the skewer through one hole and hold the skewer level. Hang the thread from the same skewer next to the card so that the weight hangs freely. Let everything stop swinging. Lay the ruler along the thread on the card, and draw a line from the hole along the thread.",
+     "say": "The thread always hangs straight down. Why do you think it does that?",
+     "kid": "Hang the shape. Let it stop swinging. Draw a line along the thread.",
+     "adult": false,
+     "parent": "Gravity pulls the thread straight down. When the shape hangs still, its balance point is somewhere directly below the hole. So the line drawn along the thread must pass through the balance point."
+    },
+    {
+     "id": "e2s4",
+     "mins": 5,
+     "do": "Hang the shape from the second hole and draw a second line. Do it again from the third hole. All three lines should cross at one point, or very nearly. If they make a tiny triangle, the balance point is in the middle of the triangle.",
+     "say": "Do your lines cross at the same place? How can that happen if the shape was hung from three different corners?",
+     "kid": "Hang from the other holes and draw the lines. Find where they cross.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does it mean that all the lines cross at one point?",
+       "good": [
+        "There is one point that is directly under every hole, which is the balance point.",
+        "Any way you hang the shape, the same point ends up below the hole."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s5",
+     "mins": 3,
+     "do": "Rest the shape flat on a fingertip at the crossing point. It should balance. Move the fingertip a centimetre away, and it should tip. Then press a lump of dough on one corner, and find the new balance point by sliding the fingertip.",
+     "say": "Is your crossing point where the shape balances? What changes when you add weight at one corner?",
+     "kid": "Balance the shape on your fingertip at the crossing point. Add dough to one corner and find the new point.",
+     "adult": false,
+     "parent": "Where there is a lump, the centre of gravity moves towards it. A shape with a hole, like a bangle, has a centre of gravity in the empty middle, where there is no card at all. Clean up the dough afterwards and put it in the bin."
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "The button spinner: twist, pull and let it whirr",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you make a button spinner and find out that a twisted string stores your pull and gives it back as spin.",
+   "materials": [
+    {
+     "item": "a large flat button with two holes, or a card disc about 4 centimetres across with two holes made by a grown-up",
+     "qty": 1,
+     "buy": "b-button"
+    },
+    {
+     "item": "about 1 metre of strong thread or thin string, tied into a loop",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Make the spinner, spin it, and count the spins for two numbers of twists."
+    }
+   ],
+   "record": "Draw the string twisted and the string straight. Write how many twists gave a longer whirr, using three tries for each.",
+   "setup": [
+    {
+     "art": "A thread loop passing through two holes in a button, with a loop end held in each hand.",
+     "caption": "1. Thread a loop through the two holes of the button, and hold one end in each hand."
+    },
+    {
+     "art": "A hand swinging the button round a few times so the string twists.",
+     "caption": "2. Swing the button round and round so the string twists."
+    },
+    {
+     "art": "Two hands pulling the string apart so the button spins fast and a blur is drawn around it.",
+     "caption": "3. Pull your hands apart and let them come back, so the button spins and untwists the string."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Thread the loop of string through both holes of the button, with the button in the middle. Hold one end of the loop in each hand. Swing the button round and round about twenty times, to twist the string tight.",
+     "say": "This is a very old toy. Before we begin, what do you think will happen when the string is pulled tight?",
+     "kid": "Thread the string through the button. Twist it up by swinging the button.",
+     "adult": false,
+     "parent": "Small buttons are a choking risk for children under 5, so keep the button away from them. Use strong thread, because a thin thread may snap. Hold the string with both hands in front of the chest and keep it away from the face."
+    },
+    {
+     "id": "a1s2",
+     "mins": 5,
+     "do": "Pull both hands apart steadily. The button should whirr round. As the string untwists, relax your hands, and the button will twist the string the other way. Pull again. Keep a rhythm of pull and relax. Listen to the whirr, and feel the string pull on your fingers.",
+     "say": "Where do you think the energy is when the string is twisted? Where is it when the button is spinning fast?",
+     "kid": "Pull, relax, pull, relax. Listen to the whirr. Feel the pull on your fingers.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where is the energy when the string is twisted tight and the button is still?",
+       "good": [
+        "In the twist of the string. It is stored there.",
+        "It is stored in the string, ready to be given back as spin."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Test it fairly. Twist the button 10 times, pull, and count the spins you feel or hear in one pull. Do this three times. Then twist it 30 times and do it three times. Which number of twists makes a longer whirr?",
+     "say": "What do you think will happen with more twists? Why?",
+     "kid": "Try 10 twists three times. Try 30 twists three times. Which whirrs for longer?",
+     "adult": false,
+     "parent": "More twists should give a faster, longer whirr, up to the point where the string kinks. Twisted string stores more energy as it is twisted more. The little heat is friction in the string.",
+     "think": "The string gets a little warmer. Where did that heat come from?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "A paper frog and a paper helicopter",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you make two paper toys. The frog stores energy in a folded fold, and the helicopter turns falling air into a spin.",
+   "materials": [
+    {
+     "item": "2 sheets of old paper or thin card, one about 8 by 12 centimetres and one a strip 4 by 15 centimetres",
+     "qty": 2
+    },
+    {
+     "item": "safe scissors and a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a phone with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "a paperclip",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Fold a frog and make the toy jump three times. Make a helicopter and time its fall three times."
+    }
+   ],
+   "record": "Draw the frog before and after the jump. Draw the helicopter and show with arrows which way it turns. Write the three fall times.",
+   "setup": [
+    {
+     "art": "A paper frog made of a Z-fold with a finger pressing down on its back.",
+     "caption": "1. Fold a paper frog with a Z-shaped fold across the back."
+    },
+    {
+     "art": "A strip of paper with a long cut down the middle of its top half and two flaps folded out in opposite directions.",
+     "caption": "2. Cut a strip of paper and fold out the two flaps at the top in opposite directions. Fold the bottom up and add a paperclip."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "Fold an index card or a stiff paper strip into a frog. Fold a Z-shape across the middle so that the back end is a springy fold. Press the fold down with a finger, and slide the finger off. The frog should hop. Make it hop three times and mark where it lands each time.",
+     "say": "Where is the energy stored in the frog before the jump? Where does the energy go?",
+     "kid": "Fold the frog. Press down and slide your finger off. Make it jump three times.",
+     "adult": false,
+     "parent": "Paper has a spring in it. Pressing the fold squashes the paper, and the paper pushes back when freed. A card jumps better than thin paper. A frog may jump differently each time, so look at the three jumps together.",
+     "ask": [
+      {
+       "q": "What does the frog do with the energy you give?",
+       "good": [
+        "It stores the energy in the squashed fold, then gives it back as a jump.",
+        "It is stored energy, like the spring in a pull-back car."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s2",
+     "mins": 5,
+     "do": "Ask a grown-up to cut a strip of paper about 4 centimetres wide and 15 centimetres long. Cut down the middle of the top half, about 6 centimetres, to make two flaps. Fold one flap forwards and the other backwards. Fold the bottom up about 2 centimetres, and add a paperclip there. Hold it high above your head and let it go.",
+     "say": "As the helicopter falls, the air hits the slanted flaps. Which way do you think each flap is pushed?",
+     "kid": "Ask a grown-up to cut the strip. Fold the flaps in opposite ways and let it drop.",
+     "adult": true,
+     "parent": "The scissors are for the grown-up. Drop from the child's own raised hand, standing on the floor, with no climbing. If the helicopter just tumbles, bend the flaps further out or take the paperclip off."
+    },
+    {
+     "id": "a2s3",
+     "mins": 7,
+     "do": "Drop the helicopter from the same height three times and time each fall from release to floor. Then fold the flaps the opposite ways and watch which way it spins. Last, drop a flat paper strip of the same size and compare.",
+     "say": "What does the flap do to the air? What does the air do to the flap?",
+     "kid": "Time three drops. Swap the flaps and drop again. Then drop a flat strip.",
+     "adult": false,
+     "parent": "The slanted flaps turn the falling air into a spin, and the spin slows the fall. This is the same slanted-flap idea as a pinwheel. Seeds of the maple, mahogany and rubber trees spin down in a similar way.",
+     "think": "A maple seed spins as it falls. What might that do for the tree?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Sort your toys by rule",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you gather toys and everyday things at home and sort them by the rule that makes each one work.",
+   "materials": [
+    {
+     "item": "8 or more toys or objects from home, such as a top, a ball, a pinwheel, a doll, a spring pen and a toy car",
+     "qty": 8
+    },
+    {
+     "item": "6 sheets of paper, each with one rule written on it",
+     "qty": 6
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Write the six rules, sort the toys, and find one that fits two rules."
+    }
+   ],
+   "record": "Draw six boxes with a rule at the top of each and put the toy names in them. Circle any toy that fits two rules.",
+   "setup": [
+    {
+     "art": "Six sheets of paper laid in a row, each with a short rule written at the top.",
+     "caption": "1. Write the six rules on six sheets and lay them in a row."
+    },
+    {
+     "art": "A child placing a top on the sheet that says 'a spinning thing keeps pointing the same way'.",
+     "caption": "2. Put each toy on the sheet that fits it best. Toys that fit two rules go between the sheets."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Write one rule on each sheet. First, a stretched, twisted or squashed thing holds stored energy and gives it back as movement. Second, turning takes energy, so what is inside a rolling thing matters. Third, a spinning thing keeps pointing the same way. Fourth, a slanted fan wing turns moving air into a spin, and a spin into a push of air. Fifth, a low centre of gravity makes a thing stand back up. Sixth, density decides if a thing floats.",
+     "say": "Which of these rules do you remember using in this lesson? Which toy did we use for each?",
+     "kid": "Write each rule on a sheet. Lay the sheets in a row.",
+     "adult": false,
+     "parent": "Write the rules in your child's own words if they prefer. They need not copy mine. The test is that every toy can be explained by a rule."
+    },
+    {
+     "id": "a3s2",
+     "mins": 7,
+     "do": "Put each toy or object on the sheet whose rule makes it work. Say why. Some toys fit two rules, such as a yo-yo with stored energy and with spin. Leave such a toy between two sheets and say both reasons.",
+     "say": "Why does this toy go on this sheet? Does any toy go on two?",
+     "kid": "Put each toy on a rule sheet. Say why. Find one that fits two.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which toy fits two rules, and how?",
+       "good": [
+        "A yo-yo fits stored energy and the sharing of energy with spin.",
+        "A fan fits slanted blades, and its steady turning fits the spin rule too."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s3",
+     "mins": 3,
+     "do": "Find one toy at home that does not fit any of the six rules, or fits none well. Say what you think its rule might be.",
+     "say": "Is there a toy that does not fit? Is there a seventh rule?",
+     "kid": "Find a toy that does not fit. Make up a rule for it.",
+     "adult": false,
+     "parent": "A floating diver toy has its own full test in the floating and sinking lesson. A magnet toy or a light-up toy will not fit these six rules, and that is a good place to stop and ask a new question.",
+     "think": "Do you think more rules will turn out to be needed, or fewer?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "A doll that stands back up",
+   "days": 3,
+   "mins": 60,
+   "context": "In this project you build a rounded doll that stands back up when pushed over. You test where its weight must be.",
+   "materials": [
+    {
+     "item": "about 3 tablespoons of atta dough (flour and water kneaded stiff) or air-dry clay",
+     "qty": 1,
+     "buy": "b-clay"
+    },
+    {
+     "item": "a coin or two",
+     "qty": 2
+    },
+    {
+     "item": "a sheet of card for a cone, safe scissors and tape",
+     "qty": 1
+    },
+    {
+     "item": "a pencil, a ruler and a phone for photos",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Make a round dough base and a paper cone body. Make a second doll with the weight high up."
+    },
+    {
+     "day": 2,
+     "mins": 20,
+     "what": "Tilt each doll three times from the same angle and count how many times it rocks before it stops. Draw what happened."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Change one thing, such as the size of the base, and test again. Write the rule."
+    }
+   ],
+   "record": "Keep a table of the two dolls and the number of rocks for each of three tilts. Draw the doll and mark where you think its centre of gravity is.",
+   "setup": [
+    {
+     "art": "A rounded dough base with a coin pressed into it and a paper cone standing on top.",
+     "caption": "1. Press a coin into a round dough base and stand a paper cone on top."
+    },
+    {
+     "art": "A second doll with the coin stuck on the top of the cone and the dough base empty.",
+     "caption": "2. Make a second doll with the coin on top of the cone."
+    },
+    {
+     "art": "A finger tilting the doll with a small curved arrow showing it rocking back.",
+     "caption": "3. Tilt each doll by the same amount and watch."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 25,
+     "do": "Roll a lump of dough about the size of a lime into a smooth, rounded base with a slightly flat bottom. Press a coin into the middle of it. Roll a half sheet of card into a cone about 8 centimetres tall and tape it. Press the cone's wide end into the top of the dough. Make a second doll with the base empty and the coin taped to the top of the cone.",
+     "say": "The first doll has weight low down. The second has weight high up. Which do you think will stand back up when pushed, and why?",
+     "kid": "Make doll one with the coin low. Make doll two with the coin high.",
+     "adult": false,
+     "parent": "Use dough that is stiff enough that the base keeps its round shape. If the dolls will not stand at all, make the base larger and rounder. Keep small coins away from children under 5.",
+     "wait": "Leave the dolls to firm up until tomorrow"
+    },
+    {
+     "id": "p1s2",
+     "mins": 20,
+     "do": "Tilt each doll sideways by about 3 centimetres at the top and let go. Count the rocks before it stops. Do each doll three times. Take a photo of the tilt if you can. Write the numbers in the table.",
+     "say": "Which doll stands back up? Where is the weight in that doll?",
+     "kid": "Tilt each doll three times. Count the rocks.",
+     "adult": false,
+     "parent": "The first doll should usually rock back upright. The second may tip over or stand poorly. Results depend on the dough, so look for the pattern across three tries.",
+     "ask": [
+      {
+       "q": "Which doll stands back up, and why?",
+       "good": [
+        "The one with the weight low in the base, because tilting it lifts its centre of gravity and gravity pulls it back.",
+        "The low-weight doll. The high-weight doll tips because tilting lowers its centre of gravity."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "Change one thing, such as a larger base, a coin higher in the cone, or two coins low. Test again three times. Write the rule you have found in one sentence.",
+     "say": "What happens if you make the base wider? What do you expect and why?",
+     "kid": "Change one thing and test again. Write your rule.",
+     "adult": false,
+     "parent": "Put the dough and coins away when you have finished. The dough can go in the bin, since it is not for eating.",
+     "think": "A real Thanjavur doll is hollow and light on top, with a heavy, rounded base. Why do you think the makers chose that shape?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "The slowest spinner: a paper helicopter that falls as slowly as possible",
+   "mins": 35,
+   "context": "This is a design problem about slanted blades and falling air. You build a paper spinner and test how long she takes to fall.",
+   "problem": "Make a paper spinner that takes the longest time to fall to the floor from your raised hand. There is more than one good answer.",
+   "constraints": [
+    "Use one sheet of paper about 15 by 10 centimetres, no more than 3 cuts, and at most 2 paperclips.",
+    "Let it go from the same height every time, with your hand held above your head and your feet on the floor.",
+    "Time at least three drops for every design and write them down.",
+    "No climbing on furniture."
+   ],
+   "materials": [
+    "paper, safe scissors, paperclips, a phone with a stopwatch, a ruler"
+   ],
+   "setup": [
+    {
+     "art": "A paper spinner with two flaps, a paperclip at the foot and a hand holding it high.",
+     "caption": "1. Make the basic spinner from the activity."
+    },
+    {
+     "art": "Three spinner designs side by side, one with long flaps, one with wide flaps and one with a rounded top.",
+     "caption": "2. Change one thing at a time and make several designs."
+    },
+    {
+     "art": "A child dropping a spinner from a raised hand while another child times it.",
+     "caption": "3. Drop each design three times and write the times."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Make the basic spinner and time three drops. Write the three times and the middle one. This is the number to beat.",
+     "say": "What do you think makes a spinner fall slowly? Make a list of three ideas.",
+     "kid": "Make the basic spinner. Time three drops.",
+     "adult": false,
+     "parent": "Time from the moment of release until the spinner touches the floor. Use the middle of three times."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Try the usual solutions, one change at a time. Make the flaps longer. Make the flaps wider. Take the paperclip off, or add a second one. Time three drops of each change.",
+     "say": "Which one change slows the fall most? How do you know?",
+     "kid": "Try longer flaps, wider flaps and a different paperclip. Time each three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which change made the fall slowest?",
+       "good": [
+        "The one with the largest total of three times, once we checked it was not a fluke.",
+        "Wider flaps usually slow the fall, because they catch more air, but test it."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try something surprising. Cut four flaps. Round the flap tips like a seed's wing. Make a cup shape, or make one flap much bigger than the other. Look at a picture of a maple or mahogany seed for ideas. Time three drops of each.",
+     "say": "A winged seed falls slowly so that the wind can carry it far. How can you copy that?",
+     "kid": "Make a new kind of spinner. Time it.",
+     "adult": false,
+     "parent": "Do not rank one answer as the true one. A slow fall and a steady fall can both be good aims, and some designs may spin in the other direction.",
+     "think": "Is the slowest spinner also the best spinner? What else could 'best' mean?"
+    },
+    {
+     "id": "ch1s4",
+     "mins": 7,
+     "do": "Pick your best design. Draw it, and write the rule that explains why it falls slowly in a sentence or two.",
+     "say": "Why does your best spinner fall slowly? What does the air do to the flaps?",
+     "kid": "Draw your best spinner. Write why it falls slowly.",
+     "adult": false,
+     "parent": "A strong answer says that slanted flaps meet the air, and that the push of the air turns the spinner and slows its fall."
+    }
+   ],
+   "general": [
+    "Make the flaps longer and wider so they catch more air.",
+    "Add a small weight, such as a paperclip, at the foot so the spinner hangs straight and spins steadily.",
+    "Keep the two flaps the same size so that the spinner does not tumble."
+   ],
+   "creative": [
+    "Cut the shape of a mahogany seed's wing, with a thick rounded edge on one side.",
+    "Make three or four flaps instead of two.",
+    "Fold the flaps into a shallow curve like a cup, to catch even more air.",
+    "Make two spinners joined at the top and see if they fall more slowly."
+   ],
+   "your_turn": "Invent your own spinner shape that you have not seen anywhere. Test it three times and tell someone why it should fall slowly."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Toy Rule Sets: a card game of six rules",
+   "mins": 25,
+   "players": "1 to 4 players. A parent and a child are enough, and a child can play alone.",
+   "context": "This is a card game in which you collect sets of three toys or things that work by the same rule. You need to say the rule and defend each card.",
+   "setup": [
+    {
+     "art": "Six rule cards laid face up in a row, with a pile of 24 toy cards face down beside them.",
+     "caption": "1. Cut out the 24 toy cards and 6 rule cards. Lay the rule cards in a row, face up."
+    },
+    {
+     "art": "Two players holding five cards each, with a draw pile and a discard pile between them.",
+     "caption": "2. Deal 5 toy cards to each player, or 4 each for four players. Put the rest face down as the draw pile."
+    },
+    {
+     "art": "A player laying three cards in a row in front of them and saying the rule aloud.",
+     "caption": "3. Lay down a set of three that fit one rule, and say why each card fits."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "6 rule cards (laid face up)",
+     "items": [
+      "Rule 1. Stored energy. A stretched, twisted, squashed or lifted thing holds energy and gives it back as movement.",
+      "Rule 2. Turning takes energy. A rolling thing shares its energy between going forward and turning, so what is inside matters.",
+      "Rule 3. Spin holds a direction. A fast-spinning thing keeps its axis pointing the same way.",
+      "Rule 4. Slanted blades turn moving air or water into a spin, and a spin into a push.",
+      "Rule 5. Weight kept low lets a thing rock back upright.",
+      "Rule 6. Density decides if a thing floats or sinks. Changing the amount of gas changes the density."
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "24 toy cards",
+     "items": [
+      "Pull-back car. You drag it back and let go.",
+      "Paper frog. You press its fold and slide your finger away.",
+      "Clockwork radio. One minute of winding plays music for a long time.",
+      "Bow and arrow. A slow pull is given to the arrow in a flash.",
+      "Yo-yo falling on its string.",
+      "An empty steel tumbler rolling down a tray.",
+      "A water-filled bottle racing a bottle packed with sand.",
+      "A racing cycle with very light wheel rims.",
+      "A flat plastic lid thrown with a flick of the wrist.",
+      "A cricket ball bowled with spin, with its seam steady.",
+      "A space telescope pointing at one star for hours.",
+      "A coin rolling fast and upright.",
+      "A paper pinwheel in a breeze.",
+      "A ceiling fan on its slowest setting.",
+      "A ship's propeller.",
+      "A wind turbine at Muppandal.",
+      "A Thanjavur round-based doll.",
+      "A lorry stacked high with hay on a bend.",
+      "A balancing bird toy resting on its beak.",
+      "A tightrope walker with a long drooping pole.",
+      "A fish adjusting her swim bladder.",
+      "A submarine filling its tanks.",
+      "A raisin dancing in fizzy water.",
+      "A person floating in a pool and breathing in."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet to copy by hand: one row for each player and four columns",
+     "items": [
+      "Player name.",
+      "Sets laid down.",
+      "Bonus points for a card defended in a second set.",
+      "Total."
+     ]
+    }
+   ],
+   "rules": [
+    "Lay the 6 rule cards in a row, face up. Shuffle the 24 toy cards. Deal 5 to each player, or 4 each if four are playing. Put the rest face down as the draw pile.",
+    "On your turn, take the top card of the draw pile or the top card of the discard pile. Then do one of two things. Either lay down a set of 3 cards from your hand that fit the same rule, or throw one card face up on the discard pile.",
+    "When you lay a set, say the rule aloud and say why each card fits. Everyone else may question a card. If nobody can agree that a card fits, take the card back and discard one card instead.",
+    "Some cards fit two rules, such as the yo-yo. A card can go in either set if you can defend it. A card that you defend as fitting a rule other than the one it was drawn for earns 1 bonus point.",
+    "After you lay a set, draw cards from the pile until you hold your full hand again. If the pile is empty, you hold fewer.",
+    "Each set earns 1 point. The first player to lay 2 sets wins. If the draw pile runs out first, every player gets one more turn, and the player with the most points wins.",
+    "If two players have the same points, the one with fewer cards in hand wins. If this is still a tie, the players share the win.",
+    "The discard pile is never shuffled back in. The game always ends.",
+    "Playing alone: deal yourself 5 cards and play the same turns. Try to lay 2 sets before the draw pile runs out."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 6 rule cards and the 24 toy cards, or copy them by hand onto scraps of paper. Lay the rule cards in a row, face up. Shuffle the toy cards and deal 5 each.",
+     "say": "Read the six rules together. Which toy do you think goes with each rule?",
+     "kid": "Cut out the cards. Lay the rules. Deal 5 cards each.",
+     "adult": false,
+     "parent": "A grown-up cuts the cards if the child is under 8. Keep the cards in an envelope after the game."
+    },
+    {
+     "id": "g1s2",
+     "mins": 12,
+     "do": "Play round one. Take turns to draw a card and either lay a set or discard. Say the rule and the reason for each set aloud.",
+     "say": "Which rule does this card fit? Could it fit another?",
+     "kid": "Draw a card. Lay a set of three if you have one. Say why each card fits.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a falling yo-yo fit the rule about turning taking energy?",
+       "good": [
+        "Part of its energy goes into spinning as it unwinds, so it falls slowly.",
+        "The yo-yo has to turn as well as fall, which uses up some of its energy."
+       ]
+      }
+     ],
+     "think": "Which card was the hardest to place?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 8,
+     "do": "Keep playing until a player has two sets or the pile is empty. Add up the points. Then each player picks one card they found hard and tells the others which two rules it could fit.",
+     "say": "Which card did you find hard to place? Which two rules could it fit?",
+     "kid": "Add up the points. Pick a hard card and name two rules for it.",
+     "adult": false,
+     "parent": "No card has a single 'right' rule in every case. A strong game ends with an argument that two rules both fit. That is part of the idea of the lesson."
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Rolling, spinning and stored energy (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can plan a fair test, explain stored energy and say why the inside of a bottle matters.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Kavya wants to know if a longer string makes a button spinner whirr for longer. Which test is fair?",
+     "why": "A fair test changes only the length. A different button changes two things at once. Unequal tries give unequal chances for a fluke.",
+     "outcome": 0,
+     "opts": [
+      "A big button for the long string, a small one for the short.",
+      "Same button, change only the length, try each three times.",
+      "Try the long string once and the short string twice."
+     ],
+     "a": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A wind-up toy gives back more energy than your fingers put in.",
+     "a": false,
+     "why": "False. A toy can only give back what was stored, and a little is lost as heat where parts rub. It can seem like more because the toy gives it back slowly over a longer time.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "A pull-back car stores the energy of your pull in a coiled ____.",
+     "a": [
+      "spring"
+     ],
+     "why": "Dragging the car back winds the coiled spring. Letting go lets the spring unwind into the wheels.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one by whether it is holding stored energy right now.",
+     "cats": [
+      "Holds stored energy",
+      "Holds none yet"
+     ],
+     "items": [
+      [
+       "a wound-up clockwork toy",
+       "Holds stored energy"
+      ],
+      [
+       "a ball resting on the floor",
+       "Holds none yet"
+      ],
+      [
+       "a rubber band pulled out tight",
+       "Holds stored energy"
+      ],
+      [
+       "a spring lying loose on a table",
+       "Holds none yet"
+      ],
+      [
+       "a yo-yo held high by its string",
+       "Holds stored energy"
+      ]
+     ],
+     "a": "as given",
+     "why": "Stored energy is held in something stretched, twisted, squashed or lifted. A loose spring and a ball on the floor have nothing waiting to be given back.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each toy to the rule behind it.",
+     "pairs": [
+      [
+       "pull-back car",
+       "a coiled spring stores the pull"
+      ],
+      [
+       "pinwheel",
+       "slanted blades turn a flow into a spin"
+      ],
+      [
+       "Thanjavur doll",
+       "a low centre of gravity makes it stand back up"
+      ],
+      [
+       "spinning top",
+       "a spinning thing keeps its axis steady"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each toy shows one rule most clearly, though some toys use more than one.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of a fair test in order.",
+     "a": [
+      "Choose the one thing to change",
+      "Keep everything else the same",
+      "Run the test three times",
+      "Write down what happened",
+      "Say why you think it happened"
+     ],
+     "why": "We decide the one change first, so that we can keep all else the same. The repeats guard against a fluke, and the reasons come last, from the evidence.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A bottle is packed tight with salt, and another is half full of salt. Which should roll better down a slope?",
+     "why": "In the half-full bottle the salt slides and slumps inside and takes energy from the roll. Choosing the lighter bottle ignores where the energy goes.",
+     "outcome": 2,
+     "opts": [
+      "The packed bottle, because the salt inside cannot slide about.",
+      "The half-full bottle, because it is lighter.",
+      "They roll the same, because the salt is the same."
+     ],
+     "a": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A hard-boiled egg and a raw egg spin the same, because they weigh about the same.",
+     "a": false,
+     "why": "False. The hard egg is solid and spins easily. The raw egg has a liquid inside that does not have to turn with the shell, so the raw egg wobbles and slows.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "A tin of thick paste and a tin of thin juice roll down the same slope. Which should win, and why?",
+     "lines": 3,
+     "a": "The thin juice should win, because a liquid does not have to turn with the tin, so less energy goes into turning. The thick paste moves more like a solid and must turn round.",
+     "why": "A strong answer says what happens inside each tin and links it to energy shared between going forward and turning. It may say that thick paste lies between a solid and a runny liquid.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a water bottle rolling down a slope. Use arrows for what the bottle and the water inside each do.",
+     "a": "A bottle with a curved arrow for turning and a straight arrow for going down the slope. The water inside has no turning arrow. It stays nearly still or slides.",
+     "why": "The picture should show the bottle turning round the water, since the water does not have to turn with it.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Two ways to find out how a toy works.",
+     "views": [
+      {
+       "who": "A toy repairer (an imagined view)",
+       "says": "Take it apart. You can see the spring and the wheels, and so you know how it works."
+      },
+      {
+       "who": "A bottle racer (an imagined view)",
+       "says": "Test it from outside. Roll it, spin it and weigh it. The way it moves tells you about the inside without breaking anything."
+      }
+     ],
+     "ask": "Which way would you use for a sealed tin you cannot open? What would you lose by using the other?",
+     "a": "Answers vary. Taking a toy apart shows the parts directly but may break it. Testing from outside keeps the toy. It is the only way for a thing you cannot open, such as a planet, and it gives clues and not a picture.",
+     "why": "Both ways are used by scientists and engineers. Opening gives detail and risks damage. Testing from outside gives clues about the inside and can be used on a sealed thing.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A yo-yo and a ball fall from the same height. The yo-yo falls more slowly. Why?",
+     "why": "The yo-yo has to turn as it falls, so a part of its energy goes into the turning. If you chose the first, remember that weight alone is not the reason a thing falls faster.",
+     "outcome": 1,
+     "opts": [
+      "It weighs less than the ball.",
+      "Air pushes up only on the yo-yo.",
+      "Some of its energy goes into spinning as it unwinds."
+     ],
+     "a": 2
+    },
+    {
+     "t": "count",
+     "p": "A plain ruler balances on a finger at the 15 centimetre mark. How long is the ruler, in centimetres?",
+     "a": "30",
+     "why": "An even ruler balances at its middle. If the middle is at 15 centimetres, the whole ruler is 15 × 2 = 30 centimetres long.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? A pull-back car, a wind-up toy, a paper frog, a marble lying still.",
+     "a": "The marble lying still, because the others each hold stored energy in a spring or a fold, and the marble holds none.",
+     "why": "The first three are squeezed or wound and give the energy back when let go. A marble on a flat floor has nothing stored in it.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Which doll is hardest to knock over?",
+     "why": "With the weight low, any tilt lifts the doll's centre of gravity, and gravity pulls it back. The other dolls have a higher centre of gravity.",
+     "outcome": 3,
+     "opts": [
+      "A light body on a heavy, rounded base.",
+      "A heavy body on a light base.",
+      "A doll of the same weight all the way down."
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Balance, density and blades (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to use the rules of balance, density and slanted blades on new things, and to ask where a rule stops working.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Where is the centre of gravity of a bangle?",
+     "why": "For some shapes the point lies in empty space. The bangle's pulls add up to the middle, where there is no metal.",
+     "outcome": 3,
+     "opts": [
+      "On the metal at the top.",
+      "In the empty middle of the hole.",
+      "A bangle has no centre of gravity."
+     ],
+     "a": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A steel spoon sinks, but a steel ship floats. What is the best reason?",
+     "why": "Density is for the whole thing, air included. A ship's hull holds a lot of air, so the ship overall is less dense than water, and the steel itself is no lighter.",
+     "outcome": 4,
+     "opts": [
+      "The whole ship, with all its air, is less dense than water.",
+      "Steel in ships is lighter than steel in spoons.",
+      "Ships float because they are very big."
+     ],
+     "a": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A fish can rise in the water by putting more gas into her swim bladder.",
+     "a": true,
+     "why": "True. More gas makes the fish less dense overall, so she rises. Taking gas out lets her sink.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "A pinwheel is turned by a moving flow of air, so it is a small kind of ____.",
+     "a": [
+      "turbine"
+     ],
+     "why": "A turbine takes spin from a flow. A wind turbine at Muppandal does the same, only much bigger.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each thing to the reason it floats, stays up or stands back up.",
+     "pairs": [
+      [
+       "a bus with its engine low",
+       "a low centre of gravity"
+      ],
+      [
+       "a fish hanging still",
+       "gas in a swim bladder"
+      ],
+      [
+       "a submarine that dives",
+       "tanks filled with sea water"
+      ],
+      [
+       "a needle on water",
+       "skin-like surface tension"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each pair uses a different rule. The bus uses balance, the fish and the submarine change their density, and the needle is held by the water's surface.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each machine by how it works.",
+     "cats": [
+      "Takes spin from a flow",
+      "Makes a flow from a spin"
+     ],
+     "items": [
+      [
+       "a wind turbine at Muppandal",
+       "Takes spin from a flow"
+      ],
+      [
+       "a ceiling fan",
+       "Makes a flow from a spin"
+      ],
+      [
+       "a ship's propeller",
+       "Makes a flow from a spin"
+      ],
+      [
+       "a paper pinwheel in a breeze",
+       "Takes spin from a flow"
+      ],
+      [
+       "a water wheel in a stream",
+       "Takes spin from a flow"
+      ]
+     ],
+     "a": "as given",
+     "why": "A turbine's blades are pushed by moving air or water. A fan or propeller has blades pushed by a motor, and they push air or water.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from least dense to most dense.",
+     "a": [
+      "Air",
+      "Cooking oil",
+      "Water",
+      "A steel needle"
+     ],
+     "why": "Air is least dense, and oil floats on water, so oil is less dense than water. Steel is nearly eight times as dense as water.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Steel is denser than water, yet a needle can rest on water. Does that break the density rule? Explain.",
+     "lines": 3,
+     "a": "No. The density rule works for things large enough to break the water's skin. A very light needle is held up by surface tension, so another rule takes over. Every rule has a range in which it works.",
+     "why": "A strong answer names surface tension and says that the density rule has an edge, which is a kind of finding, not a failure.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Two unmarked eggs, one boiled and one raw. How can you tell which is which without cracking either?",
+     "lines": 3,
+     "a": "Spin each one on a flat surface. The boiled egg is solid and spins steadily. The raw egg has a liquid inside and wobbles and slows. Stop each for a moment and let go. The raw one starts turning again.",
+     "why": "The liquid inside the raw egg does not stop when the shell stops. A strong answer names the liquid inside and links it to the restart.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a doll that stands back up. Mark its centre of gravity and show where that point goes when she tilts.",
+     "a": "A doll with a rounded base and a dot for the centre of gravity low inside the base. A second drawing of the tilted doll shows the dot higher than before, with an arrow pulling it back down.",
+     "why": "A tilt lifts the centre of gravity, and gravity then pulls the doll upright.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Is a model ship in a tank a fair test for a full-sized ship?",
+     "views": [
+      {
+       "who": "A ship designer, like William Froude (a real view)",
+       "says": "Yes, because the way waves pull on a model can be turned into figures for a full ship with known sums."
+      },
+      {
+       "who": "A careful sceptic (an imagined view)",
+       "says": "Not wholly. A toy boat makes waves that look wrong beside a ship's, and the water's skin and the model's small size can change the result."
+      }
+     ],
+     "ask": "What would you check before trusting a model for a real ship?",
+     "a": "Answers vary. A strong answer says models are useful if engineers know which rules keep their form when size changes. It also says to check the model against a real ship when possible.",
+     "why": "Both views are held by engineers. Models are used because they work, and they are checked because some rules change with size.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a solid ball of dough usually beat an empty steel tumbler lying on its side, down the same tray?",
+     "why": "A thing with its weight far from the middle spends more of its energy on turning, and so goes down the slope more slowly. The heavier dough is not the reason.",
+     "outcome": 2,
+     "opts": [
+      "The dough is heavier than the tumbler.",
+      "Steel is slippery, so the tumbler slides.",
+      "Its weight is at the rim, so more energy goes into turning."
+     ],
+     "a": 2
+    },
+    {
+     "t": "count",
+     "p": "A toy at one speed holds 5 units of energy. How many units does it hold at twice that speed?",
+     "a": "20",
+     "why": "Energy goes up with the square of the speed. Twice the speed is 2 × 2 = 4 times the energy, and 5 × 4 = 20 units.",
+     "outcome": 1
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? A needle on water, a pond skater, a dewdrop, a rising raisin.",
+     "a": "The raisin rising in fizzy water, because the raisin rises by changing its density with gas bubbles. The others are held or shaped by surface tension.",
+     "why": "Surface tension is the skin-like pull at the top of water. The raisin's rise is the density rule at work.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A rule found with a toy always stays true when the thing is made much bigger.",
+     "a": false,
+     "why": "False. Some rules keep their form and some change. The diver's rule works for submarines, and the needle's rule stops working for a spoon.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty reasoning and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet asks you to spot faulty reasoning, to judge claims and to meet questions that science has not settled.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Meera says the sand bottle must win every slope race because it is heavier. What is missing from her thinking?",
+     "why": "Weight alone does not settle a rolling race. The energy must also turn what is inside, and sand cannot slip round the bottle as water does.",
+     "outcome": 2,
+     "opts": [
+      "Sand is slippery, so the bottle slides.",
+      "The sand must turn with the bottle, which uses energy.",
+      "Nothing is missing. Heavier things always win."
+     ],
+     "a": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A wind-up toy that runs for 3 minutes must have been wound for at least 3 minutes.",
+     "a": false,
+     "why": "False. Winding stores energy quickly and the toy gives it back slowly. A few seconds of winding can run a toy for much longer.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Someone shows you a wheel that has turned by itself for a whole day. What is the best first move?",
+     "why": "A wheel that never stops would be perpetual motion, and nobody has built a true one. Every claim has had a hidden source of energy, so check for one before you believe.",
+     "outcome": 6,
+     "opts": [
+      "Look for a hidden push or a hidden source of energy.",
+      "Believe it will turn for ever.",
+      "Decide that friction has stopped working."
+     ],
+     "a": 0
+    },
+    {
+     "t": "fill",
+     "p": "A pencil standing on its point is ____ because any tilt lowers its centre of gravity.",
+     "a": [
+      "unstable"
+     ],
+     "why": "A thing is unstable if a small push lowers its centre of gravity, so it keeps falling.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order, from hardest to knock over to easiest.",
+     "a": [
+      "A brick lying flat",
+      "A brick standing on its end",
+      "A pencil standing on its tip"
+     ],
+     "why": "A flat brick has a very low centre of gravity and a wide base. Standing on its end, the brick is higher and narrower. A pencil on its tip falls at the slightest tilt.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each big thing to the toy test that gives a clue about it.",
+     "pairs": [
+      [
+       "Mercury's liquid core",
+       "a raw egg that restarts after being stopped"
+      ],
+      [
+       "a submarine diving",
+       "a pen-cap diver that sinks when squeezed"
+      ],
+      [
+       "a wind farm",
+       "a paper pinwheel in a breeze"
+      ],
+      [
+       "a telescope pointing at one star",
+       "a spinning top that keeps its axis"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each big thing works by the rule that the toy shows. The toy is a small test of a rule that also runs the large thing.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Name one big thing that works by the same rule as a spinning top. Say what the rule is.",
+     "lines": 3,
+     "a": "The Earth keeps its axis pointing near the Pole Star all year. Or a gyroscope in a ship or telescope. The rule is that a spinning thing keeps its axis pointing the same way. The faster the spin, the stronger this is.",
+     "why": "A strong answer names a real big thing and states the rule in plain words.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A raw egg is stopped for a moment and then let go, and it starts turning again. What does that show?",
+     "why": "The liquid inside did not stop when the shell was stopped. It drags the shell round again, and the spin then fades because of friction.",
+     "outcome": 2,
+     "opts": [
+      "The shell holds spin like a spring.",
+      "The egg is a perpetual motion machine.",
+      "Something inside was still turning when the shell stopped."
+     ],
+     "a": 2
+    },
+    {
+     "t": "perspective",
+     "p": "A bumblebee rolls a small ball again and again, with no food as a reward. Is this play?",
+     "views": [
+      {
+       "who": "Samadi Galpayage and her team, who studied bumblebees (a real view)",
+       "says": "The bees' rolling meets the tests that scientists use for play. They did it for no reward, did it again and again, and younger bees did it more."
+      },
+      {
+       "who": "A cautious scientist (an imagined view)",
+       "says": "We cannot tell what the bee senses. The rolling may be a habit or a way of exploring, and 'play' may not be the right word."
+      }
+     ],
+     "ask": "What else would you want to know before you decide?",
+     "a": "Answers vary. A strong answer says it depends on what we mean by play, and that we do not know what any other animal experiences. It may suggest more tests, such as offering different objects.",
+     "why": "Scientists agree on what the bees did. They disagree on whether it counts as play, so neither answer is marked right.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Write one question about toys or how things work that nobody can answer yet. Say how someone could start to test it.",
+     "lines": 3,
+     "a": "Answers vary. For example: why does a spinning plate stop so suddenly? Or why do a few rules explain so many different things? A good answer is a real question and names one test or one observation.",
+     "why": "A good question is one that nobody has an agreed answer to. A strong answer also names a way to begin.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw how you would find the centre of gravity of an oddly shaped card with a pin, a thread and a weight.",
+     "a": "A card hung from a pin through one hole. A thread with a weight hangs from the same pin. A line is drawn along the thread. Then a second hole gives a second line, and a dot marks where the lines cross.",
+     "why": "The thread always hangs straight down, so the balance point must lie on the thread's line. Two lines cross at that point.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A ball and a tumbler start with 10 units each. The ball puts 9 into going down and the tumbler 5. How many more does the ball put in?",
+     "a": "4",
+     "why": "The ball spends 9 on going down and the tumbler spends 5, and 9 − 5 = 4. So the ball has more energy left for going forward and wins.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A shark has no swim bladder. How does a shark stay up in the water?",
+     "why": "The oil in the liver is less dense than water, which helps a shark rise. She also swims, so that her fins push her up.",
+     "outcome": 4,
+     "opts": [
+      "With an oily liver that is less dense than water, and by swimming.",
+      "She floats with a bag of air in her belly.",
+      "She stays still and the water holds her."
+     ],
+     "a": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Scientists all agree about what takes the energy away from a spun plate at the moment it stops.",
+     "a": false,
+     "why": "False. Everyone agrees on how the plate moves, but scientists have argued since the year 2000 about where the energy goes in the last moment.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A grown-up carries a heavy bucket in one hand and leans the other way. Why?",
+     "why": "The bucket's weight moves the combined centre of gravity to one side. Leaning the other way brings it back over the feet, so the grown-up does not tip.",
+     "outcome": 3,
+     "opts": [
+      "To make the bucket weigh less.",
+      "To push the bucket away from the body.",
+      "To keep her body and the bucket balanced over her feet."
+     ],
+     "a": 2
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Ananya wants to see if a heavier top spins for longer. Which test is fair?",
+   "why": "A fair test changes one thing, here the weight, and repeats the spin. Two different tops, or two different floors, change more than one thing.",
+   "outcome": 0,
+   "opts": [
+    "Same top, add a coin, and spin each three times.",
+    "Weigh two different tops and spin each once.",
+    "Use a smooth floor for one top and a rough floor for the other."
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Why do people try each test three times?",
+   "why": "A result that happens once may be by chance. Three tries show whether it happens again.",
+   "outcome": 0,
+   "opts": [
+    "The third try is always the best.",
+    "A test is not allowed to be done only once.",
+    "One try can be a fluke."
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A grown-up winds a clockwork toy for 5 seconds and it runs for 20 seconds. Where did the energy come from?",
+   "why": "The spring stored the energy of the winding and gave it back more slowly. A toy cannot give back more than was put in.",
+   "outcome": 1,
+   "opts": [
+    "The toy made new energy as it ran.",
+    "From the winding, stored in the spring and given back slowly.",
+    "From the toy being heavy."
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A pull-back car stops after rolling a few metres. What happens to its stored energy?",
+   "why": "The energy is not lost from the world. It spreads out as heat where the wheels and parts rub.",
+   "outcome": 1,
+   "opts": [
+    "It disappears into nothing.",
+    "It goes back into the spring.",
+    "Most of it becomes a little heat through friction."
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A tin of water and a tin of solid ice, the same size, roll down a slope. Which should win?",
+   "why": "The solid ice must turn with the tin, which uses energy. The liquid water slips round, so less energy goes into turning.",
+   "outcome": 2,
+   "opts": [
+    "The tin of ice, because ice is harder.",
+    "The tin of water, because the water need not turn with the tin.",
+    "They tie, because they hold the same amount."
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A tanker lorry half full of milk is harder to steer than a full one. What is the reason?",
+   "why": "A liquid does not stop and turn together with its container. In a half-full tank the milk can surge about, which shoves the lorry.",
+   "outcome": 2,
+   "opts": [
+    "The milk keeps moving after the lorry turns or brakes.",
+    "Half-full tankers weigh more.",
+    "The empty half pulls the lorry sideways."
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A doll with a heavy rounded base is tilted. What happens to its centre of gravity?",
+   "why": "Tilting the doll raises its low centre of gravity, so the doll rocks back upright. A pencil on its tip does the opposite.",
+   "outcome": 3,
+   "opts": [
+    "It drops lower and stays there.",
+    "It is lifted, and gravity pulls it back down.",
+    "It does not change."
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why are the heavy batteries or engines of a bus built low down?",
+   "why": "With the weight low, a tilt lifts the centre of gravity and the bus tends to settle back. A high load makes tipping easier.",
+   "outcome": 3,
+   "opts": [
+    "A low centre of gravity makes tipping harder on a bend.",
+    "Heavy things must always be at the bottom.",
+    "It makes the bus lighter."
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a submarine fill its tanks with sea water when it dives?",
+   "why": "The tanks add matter without adding space, so the whole submarine is denser than water and sinks. Blowing the water out with air lets it rise.",
+   "outcome": 4,
+   "opts": [
+    "The water pushes the submarine down like a hand.",
+    "Sea water is lighter than air.",
+    "The water makes the submarine more dense than the sea around it."
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A pinwheel and a ceiling fan are made differently. How are they related?",
+   "why": "A breeze pushes the slanted blades of a pinwheel round. In a fan, a motor turns the blades and they push the air. It is one idea used in two directions.",
+   "outcome": 5,
+   "opts": [
+    "They are unrelated.",
+    "One slanted blade, used in two directions.",
+    "Both are turned by a motor."
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A model boat in a tank behaves differently from a real ship. What does this show?",
+   "why": "Models are used because engineers know how a rule changes with size. A model is a good test when that is known.",
+   "outcome": 6,
+   "opts": [
+    "Some rules change with size, so engineers use known sums to adjust.",
+    "Models are useless.",
+    "The rules of science stop working for ships."
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which question about toys has no agreed answer yet?",
+   "why": "Science uses the fact that a few rules cover many things, but has no agreed reason why. The other two questions have tested answers.",
+   "outcome": 6,
+   "opts": [
+    "How does a spring store energy?",
+    "Does a heavier doll fall over more easily?",
+    "Why a few rules explain so many different things?"
+   ],
+   "a": 2
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A 500 millilitre bottle full of water has a mass of 500 grams. The same bottle packed with sand has a mass of 800 grams. Find the mass of 1 millilitre of each. Then say which is denser and by how many times.",
+   "answer": "Water: 1 gram for each millilitre. Sand: 1.6 grams for each millilitre. The sand is 1.6 times as dense.",
+   "explain": "Water: 500 ÷ 500 = 1 gram. Sand: 800 ÷ 500 = 1.6 grams. Compare 1.6 ÷ 1 = 1.6. This is density: mass divided by volume.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "e1",
+   "context": "This problem uses the numbers from the bottle race to compare how much matter is packed into the same space.",
+   "why_maths": "Density is a mass divided by a volume. It is the sum that tells us whether a thing sinks, floats or rolls fast."
+  },
+  {
+   "problem": "The energy of a moving toy goes up with the square of its speed. A toy at 1 metre per second has 3 units. How many units has it at 2 metres per second, at 3 metres per second and at 5 metres per second? What pattern do you notice?",
+   "answer": "12 units, 27 units and 75 units. Each time, multiply 3 by the speed times itself.",
+   "explain": "At 2: 3 × 2 × 2 = 12. At 3: 3 × 3 × 3 = 27. At 5: 3 × 5 × 5 = 75. The energy grows much faster than the speed.",
+   "math_unit": "math.algebra.input-output.L4",
+   "context": "This problem shows how fast the energy of a moving toy grows when the speed grows.",
+   "why_maths": "Doubling a speed means four times the energy. This is why fast things are so much harder to stop, and the sum is the real rule that engineers use."
+  },
+  {
+   "problem": "Two rolling things each start with 12 units of energy. The ball spends 5 out of every 6 units on going forward. The hollow tumbler spends 1 out of every 2. How many units does each spend on going forward? How many more units does the ball spend?",
+   "answer": "Ball 10 units, tumbler 6 units. The ball spends 4 more.",
+   "explain": "Ball: 12 ÷ 6 × 5 = 2 × 5 = 10. Tumbler: 12 ÷ 2 = 6. The difference is 10 − 6 = 4.",
+   "math_unit": "math.fractions.fractions-of-a-whole.L4",
+   "context": "This problem uses fractions to see how a rolling thing shares its energy between going forward and turning.",
+   "why_maths": "A fraction of the energy goes to turning and the rest goes to going forward. The fractions explain why one thing beats another down the same slope."
+  }
+ ],
+ "jokes": [
+  {
+   "j": "Why did the spinning top get a gold medal?",
+   "a": "It turned out to be the best at going round in circles."
+  },
+  {
+   "j": "What did the raw egg say to the boiled egg at the spinning race?",
+   "a": "'You are so solid. I am just going with the flow.'"
+  },
+  {
+   "j": "Why was the bottle of sand so sure it would win the race?",
+   "a": "It was packed with confidence. The water bottle just slipped past."
+  },
+  {
+   "j": "Why did the doll with the round base never fall over?",
+   "a": "She was always looking for the lowest point of view."
+  },
+  {
+   "j": "What did the pinwheel say to the breeze?",
+   "a": "'Thanks for the turn. I will be back in a spin.'"
+  },
+  {
+   "j": "What is a paper frog's favourite kind of music?",
+   "a": "Anything with a good fold and a big jump."
+  },
+  {
+   "j": "Why did the submarine have such a good appetite?",
+   "a": "It kept filling its tanks and then it sank into a good meal."
+  },
+  {
+   "j": "Why did the pencil standing on its point never keep a secret?",
+   "a": "It always fell for the first little push."
+  },
+  {
+   "j": "What did the yo-yo say after a very long day?",
+   "a": "'I am so wound up, and I just need to let go and come back down.'"
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What does a fair test change?",
+   "a": "Only one thing. Everything else stays the same."
+  },
+  {
+   "q": "What is stored energy? Give one example.",
+   "a": "Energy held in a stretched, twisted, squashed or lifted thing, ready to be given back. For example, a wound-up clockwork toy."
+  },
+  {
+   "q": "A boiled egg and a raw egg are spun. Which one wobbles and slows?",
+   "a": "The raw egg, because a liquid inside does not have to turn with the shell."
+  },
+  {
+   "q": "What is a centre of gravity?",
+   "a": "The one point where all the weight of a thing seems to be gathered. The thing balances there."
+  },
+  {
+   "q": "Is a doll with a heavy base stable or unstable?",
+   "a": "Stable. Tilting it lifts its centre of gravity, so it falls back."
+  },
+  {
+   "q": "What makes a pinwheel turn?",
+   "a": "Moving air hits its slanted blades and pushes them round."
+  },
+  {
+   "q": "Does a steel spoon float or sink in water? Why?",
+   "a": "It sinks, because steel is denser than water."
+  },
+  {
+   "q": "Give one reason a toy can teach us about something big.",
+   "a": "The same rule can run a toy and something huge, such as a submarine or a planet's core."
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Watch a ceiling fan switch on and slowly switch off. Notice that each blade is tilted the same way. Notice too that the fan keeps turning for a few seconds after the switch is off.",
+   "art": "A ceiling fan seen from the side with the tilt of one blade marked."
+  },
+  {
+   "text": "Look at a rolling coin or a cycle wheel being pushed along. Notice that it stays upright while it is fast and wobbles over as it slows.",
+   "art": "A child pushing a cycle wheel upright along a lane with a wobble line drawn as it slows."
+  },
+  {
+   "text": "Visit a toy shop, a fair or a Dussehra display with round-based dolls such as the Thanjavur dolls. Press the head of one and notice how she rocks and then stands upright.",
+   "art": "A round-based doll rocking and standing upright, with three positions drawn."
+  },
+  {
+   "text": "In a kitchen, spin a steel tumbler or a lid on its edge on the counter. Notice how the rattle gets faster and higher just before it stops.",
+   "art": "A steel lid spinning on its rim with curved lines to show the rattle."
+  },
+  {
+   "text": "On a bus or an autorickshaw, notice how you lean on a sharp bend. Notice that heavy bags are put on the floor, not on the roof rack, to keep the vehicle steady.",
+   "art": "A bus on a bend with a person leaning and a bag on the floor."
+  },
+  {
+   "text": "At the market, watch a fruit seller's stack of oranges or a vegetable seller's pans balance on a hanging scale. Notice where the string is tied and why the pans hang level.",
+   "art": "A hanging scale with two pans and a string held at the middle."
+  }
+ ],
+ "applications": [
+  "Clockwork torches and radios, such as the kind designed by Trevor Baylis, store the winding in a spring and give it back as light or sound without a battery.",
+  "The wind farms at Muppandal in Kanyakumari district use slanted turbine blades. The wind turns the blades, and a generator makes electricity.",
+  "Ships' propellers, ceiling fans and the blades of a helicopter all use slanted blades. A pinwheel is the same idea used the other way round.",
+  "Spacecraft and ships use gyroscopes to know which way they face, because a fast-spinning wheel keeps pointing the same way.",
+  "Engineers at the Indian Institute of Technology Madras test models of ships and harbours in a wave tank before a real one is built.",
+  "Toy makers at Channapatna in Karnataka and Thanjavur in Tamil Nadu use balance and spin, often by hand and by eye, to make tops and dolls that work."
+ ],
+ "ask_kids": [
+  "You can tell a boiled egg from a raw one without cracking it. What other closed things could you test from outside?",
+  "If you had a closed tin and no way to open it, what three tests would you try?",
+  "Which toy at home do you think works by the most rules at once? How could you check?",
+  "Where would you put the heavy things in a doll if you wanted it to stand back up? Where would you put them in a doll that you wanted to topple?",
+  "What do you think happens to a spun top's energy when it stops?",
+  "Why do you think toy makers spent hundreds of years making tops, if a top does only one thing?",
+  "A bumblebee rolls a ball for no food. Why might any living being repeat something that gives no reward?",
+  "Which rule from this lesson would you test next, and how?"
+ ],
+ "song": {
+  "topic_level": "sci.forces.L4",
+  "title": "Grip and Glide",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Spinning a boiled egg and a raw egg",
+   "channel": "A science teaching channel",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a solid egg and a liquid egg spin and restart differently.",
+   "check": "Search the title and preview it first. The video should show the restart of the raw egg."
+  },
+  {
+   "title": "How a tippe top flips over",
+   "channel": "A science teaching channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see friction lift a spinning top onto its stem.",
+   "check": "Search the title and preview it first. It should show a tippe top turning over in slow motion."
+  },
+  {
+   "title": "How a wind turbine turns wind into electricity",
+   "channel": "A science teaching channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how slanted blades take spin from the wind.",
+   "check": "Search the title and preview it first. Look for a clear drawing of the blade angle."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-bottles",
+   "item": "Three identical smooth plastic water bottles of 500 millilitres, with caps",
+   "kind": "material",
+   "why": "The bottle race needs three bottles that match. Used mineral water bottles will do. About ₹30 for three new ones.",
+   "url": "https://www.amazon.in/s?k=500+ml+plastic+water+bottle+pack",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use three used, clean bottles of the same size from the recycling. Ribbed bottles roll less steadily, so pick smooth ones."
+  },
+  {
+   "id": "b-filling",
+   "item": "1 kilogram of fine sand, salt or atta for packing a bottle",
+   "kind": "material",
+   "why": "A packed solid filling for the bottle race. Salt is about ₹20 a kilogram and atta about ₹50.",
+   "url": "https://www.amazon.in/s?k=iodised+salt+1+kg",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use dry sand from a garden or a building site, rava or fine rice. Anything that packs with no loose space will do."
+  },
+  {
+   "id": "b-button",
+   "item": "Two or three large flat buttons with two holes, and a strong thread",
+   "kind": "material",
+   "why": "For the button spinner. About ₹20 to ₹50 at a haberdashery shop.",
+   "url": "https://www.amazon.in/s?k=large+sewing+buttons+2+hole",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Make a disc from stiff card about 4 centimetres across and ask a grown-up to make two holes with a pencil point. Keep small buttons from children under 5."
+  },
+  {
+   "id": "b-clay",
+   "item": "Air-dry clay or modelling dough",
+   "kind": "material",
+   "why": "For the doll project and for weights in the balance test. About ₹50 to ₹150.",
+   "url": "https://www.amazon.in/s?k=air+dry+clay+for+kids",
+   "used_in": [
+    "e2",
+    "p1"
+   ],
+   "plan": "Knead stiff atta dough with a little water. It dries in a day or two. Throw it in the bin afterwards."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler",
+   "kind": "tool",
+   "why": "For the balance test and for measuring the slope. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=30+cm+ruler",
+   "used_in": [
+    "e1",
+    "e2",
+    "ch1"
+   ],
+   "plan": "Use any flat stick of the same length, or a strip of card marked at every centimetre."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game cards and worksheets",
+   "kind": "printing",
+   "why": "The card game needs 30 cards cut from one printed page, and the worksheets need printing. About ₹3 to ₹10 a page at a print shop.",
+   "url": "https://www.amazon.in/s?k=a4+paper+75+gsm",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the cards by hand onto 30 scraps of paper, and write the worksheet answers in a notebook."
+  }
+ ],
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

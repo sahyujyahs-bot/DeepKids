@@ -3,7 +3,7 @@
  "title": "Dimensions: growing a point into a cube, what comes after the cube, and why space seems to stop at three",
  "level": 4,
  "summary": {
-  "text": "Slide a point and you get a line. Slide the line and you get a square. Lift the square and you get a cube. What do you get if you slide the cube in a new direction? In this lesson you build these shapes from sticks and dough, find the counting rule that joins them, and use it to predict a shape with four dimensions that nobody can hold. Then you ask how we know space has three dimensions, and whether there could be more.",
+  "text": "Slide a point and you get a line, slide the line and you get a square, and lift the square and you get a cube. What do you get if you slide the cube in a new direction? In this lesson you build these shapes from sticks and dough and find the counting rule that joins them. You use it to predict a shape with four dimensions that nobody can hold. Then you ask how we know space has three dimensions, and whether there could be more.",
   "art": "A row of stick-and-dough models on a table: one ball, two balls joined by a stick, a square, a cube, and a cube inside a larger cube with their corners joined."
  },
  "intro": {
@@ -301,7 +301,7 @@
    "concept": "A dimension could be hidden if it is curled up very small",
    "status": "idea",
    "definition": "A curled-up dimension is a direction of space that loops back on itself within a distance far too small to notice.",
-   "description": "The fading test only rules out extra dimensions that are large. Look at a clothesline from across the road. It looks like a line, with one dimension. An ant on the clothesline knows better. The ant can walk along the line and also round it. The second dimension is there, curled into a tiny circle. In 1919 Theodor Kaluza, and in 1926 Oskar Klein, suggested that space might have a fourth direction curled up like this, far smaller than an atom. In Kaluza's mathematics, gravity in five dimensions looked like gravity and electricity together in four. It was a striking result. No experiment has yet found a curled-up dimension.",
+   "description": "The fading test only rules out extra dimensions that are large. Look at a clothesline from across the road. It looks like a line, with one dimension. An ant on the clothesline knows better. The ant can walk along the line and also round the rope. The second dimension is there, curled into a tiny circle. In 1919 Theodor Kaluza, and in 1926 Oskar Klein, suggested that space might have a fourth direction curled up like this, far smaller than an atom. In Kaluza's mathematics, gravity in five dimensions looked like gravity and electricity together in four. It was a striking result. No experiment has yet found a curled-up dimension.",
    "examples": [
     "A hosepipe seen from a balcony is a line. Close up, it has a round surface that a beetle can circle.",
     "Klein estimated the curled-up circle would be about a million million million times smaller than an atom."
@@ -316,7 +316,7 @@
      "explanation": "He admired it and delayed its publication for two years while he checked it. In the end he could not make it fit all the facts, and he set it aside."
     }
    ],
-   "art": "A clothesline seen from far away as a thin line, and a close-up showing an ant walking round its curved surface.",
+   "art": "A clothesline seen from far away as a thin line, and a close-up showing an ant walking round the rope's curved surface.",
    "context": "This card explains how an extra dimension of space could exist and still escape every test so far."
   },
   {
@@ -407,7 +407,7 @@
  "agreed": [
   {
    "text": "In three dimensions there are exactly five perfectly regular solids, in four dimensions exactly six, and in every higher number of dimensions only three.",
-   "evidence": "Euclid proved the count of five about 300 BCE. Ludwig Schläfli proved the counts for four and more dimensions in about 1852, and Alicia Boole Stott reached the count of six independently. The proofs have been checked many times."
+   "evidence": "Euclid proved the count of five about 300 BCE. Ludwig Schläfli proved the counts for four and higher dimensions in about 1852, and Alicia Boole Stott reached the count of six independently. The proofs have been checked many times."
   },
   {
    "text": "A flat picture seen with both eyes can be made to look solid.",
@@ -582,7 +582,7 @@
   ],
   "other_view": {
    "who": "Empiricist scientists, such as the physicist Sabine Hossenfelder in her book Lost in Math, 2018",
-   "view": "What we should believe about the world is what has been measured. Space has been measured to have three dimensions, and that is the end of the facts. Elegant mathematics has misled physicists before. On this view there is no reason to think the world extends beyond what instruments can reach, and awareness is something brains do inside three-dimensional space, not a ground beneath it."
+   "view": "What we should believe about the world is what has been measured. Space has been measured to have three dimensions, and that is the end of the facts. Elegant mathematics has misled physicists before. On this view there is no reason to think the world extends beyond what instruments can reach. Awareness is something brains do inside three-dimensional space, not a ground beneath it."
   },
   "practice": {
    "title": "Three directions, then one flat picture",
@@ -640,7 +640,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation uses thin sticks, such as pieces of coconut-leaf broomstick or toothpicks, and balls of stiff atta dough. It works in any flat in any season with no flame, no Sun and no mains electricity. A grown-up cuts or snaps the sticks to length, and sharp stick ends are kept away from eyes and from children under five. The shadow test in the cards uses a battery torch. The one-eye pencil test is done sitting down with blunt pencil ends. The cards on time and on 'why three' say in one plain sentence that science has no final definition of time or of space. The story includes a child who is blind, written as the one who knows the puppet best by touch. No family shape is assumed. The cards do not point to other lessons. Every item in the verify list was written from memory and must be checked before a quiz item is built on it.",
+  "note": "Deep fields only. The main investigation uses thin sticks, such as pieces of coconut-leaf broomstick or toothpicks, and balls of stiff atta dough. It works in any flat in any season with no flame, no Sun and no mains electricity. A grown-up cuts or snaps the sticks to length, and sharp stick ends are kept away from eyes and from children under five. The shadow test in the cards uses a battery torch. The one-eye pencil test is done sitting down with blunt pencil ends. The cards on time and on 'why three' say in one plain sentence that science has no final definition of time or of space. The story includes a child who is blind, written as the one who knows the puppet best by touch. No family shape is assumed. The cards do not point to other lessons. Every item in the verify list was written from memory and must be checked before a quiz item is built on it. Routine parts: the cube-in-cube lengths were checked by program (the connector length is about 3.46 centimetres). The one-eye test is seated with blunt pencils. Routine parts: the cube-in-cube lengths were checked by program (the connector length is about 3.46 centimetres). The one-eye test is seated with blunt pencils. Routine parts: the cube-in-cube lengths were checked by program (the connector length is about 3.46 centimetres). The one-eye test is seated with blunt pencils.",
   "main_investigation": "Grow a Shape, Count, Predict, Build. With sticks and small balls of stiff dough the child builds a point (1 ball), a line (2 balls, 1 stick), a square and a cube, each time by copying the last shape and joining matching corners. They record corners and edges in a table: 1 and 0, 2 and 1, 4 and 4, 8 and 12. Before building further, the child guesses how many corners and edges the next shape will have, and says why. They work out the rule and predict 16 corners and 32 edges. Then they build the shadow of that shape: a small cube from 12 sticks of 4 centimetres, eight sticks of about 3.5 centimetres pointing outward from its corners, and a large cube of 12 sticks of 8 centimetres built round it and pressed onto those eight sticks. They count balls and sticks and compare with the prediction, then hunt for the 8 cubes in the model. About 35 minutes. The child does not know beforehand whether the count will match. Backup if the model sags: make the dough stiffer with more atta, halve all stick lengths, or draw it instead: draw a cube as two overlapping squares with corners joined, draw a second cube shifted to one side, join the 8 matching corners and count the lines. Leftover dough goes in the bin, not back into food.",
   "verify": [
    "Tesseract counts: 16 corners, 32 edges, 24 square faces, 8 cubes. Five-dimensional cube: 32 corners, 80 edges.",
@@ -675,10 +675,2237 @@
    "People who gained two-eyed depth vision late in life and described it.",
    "Gödel, Penrose and Reuben Hersh's positions on whether mathematical objects exist. Fotini Markopoulou and Carlo Rovelli on emergent space.",
    "Tholpavakoothu details: leather puppets, white cloth screen, traditional oil lamps, Palakkad region.",
-   "A cube's shadow can be six-sided when a corner points at the light."
+   "A cube's shadow can be six-sided when a corner points at the light.",
+   "Routine parts: the project says 11 different arrangements of six squares fold into a cube, out of 35, and that a cross of 8 cubes unfolds a tesseract.",
+   "Routine parts: the challenge says a cube of pin joints needs at least 6 extra sticks (3 times 8 minus 6 is 18 sticks in all). This is the standard counting rule for rigid frames and may not hold for dough joints.",
+   "Routine parts: 5-dimensional cube has 32 corners, 80 edges and 80 square faces.",
+   "Routine parts: the project says 11 different arrangements of six squares fold into a cube, out of 35, and that a cross of 8 cubes unfolds a tesseract.",
+   "Routine parts: the challenge says a cube of pin joints needs at least 6 extra sticks (3 times 8 minus 6 is 18 sticks in all). This is the standard counting rule for rigid frames and may not hold for dough joints.",
+   "Routine parts: 5-dimensional cube has 32 corners, 80 edges and 80 square faces.",
+   "Routine parts: the project says 11 different arrangements of six squares fold into a cube, out of 35, and that a cross of 8 cubes unfolds a tesseract.",
+   "Routine parts: the challenge says a cube of pin joints needs at least 6 extra sticks (3 times 8 minus 6 is 18 sticks in all). This is the standard counting rule for rigid frames and may not hold for dough joints.",
+   "Routine parts: 5-dimensional cube has 32 corners, 80 edges and 80 square faces."
   ],
   "flashcard_words": [
-   "dimension", "direction", "right angle", "point", "line", "surface", "solid", "length", "width", "height", "corner (vertex)", "edge", "face", "square", "cube", "tesseract (hypercube)", "polytope", "circle", "sphere", "hypersphere", "centre", "slice", "shadow", "retina", "depth", "Flatland", "satire", "mirror image", "event", "spacetime", "time", "space", "gravity", "atom", "curled-up dimension", "string theory", "fractal", "coastline", "DNA", "protein", "cell", "latitude", "longitude", "prediction"
+   "dimension",
+   "direction",
+   "right angle",
+   "point",
+   "line",
+   "surface",
+   "solid",
+   "length",
+   "width",
+   "height",
+   "corner (vertex)",
+   "edge",
+   "face",
+   "square",
+   "cube",
+   "tesseract (hypercube)",
+   "polytope",
+   "circle",
+   "sphere",
+   "hypersphere",
+   "centre",
+   "slice",
+   "shadow",
+   "retina",
+   "depth",
+   "Flatland",
+   "satire",
+   "mirror image",
+   "event",
+   "spacetime",
+   "time",
+   "space",
+   "gravity",
+   "atom",
+   "curled-up dimension",
+   "string theory",
+   "fractal",
+   "coastline",
+   "DNA",
+   "protein",
+   "cell",
+   "latitude",
+   "longitude",
+   "prediction"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Dimension",
+   "meaning": "A direction you can move in that cannot be made from the other directions. It is also the number of separate numbers needed to say exactly where a point is.",
+   "example": "A train on one track has 1 dimension, a ship on the sea has 2 and an aeroplane in the air has 3.",
+   "art": "A track, a sea and a sky with the numbers needed for each"
+  },
+  {
+   "term": "Direction",
+   "meaning": "The way you point or move, such as forward, left or up.",
+   "example": "Pointing at the door is one direction. Pointing at the ceiling is another.",
+   "art": "Arrows pointing forward, left and up"
+  },
+  {
+   "term": "Right angle",
+   "meaning": "The corner of a square, like the corner of a page. Two directions at a right angle do not share any movement.",
+   "example": "The corner of a notebook is a right angle.",
+   "art": "A page corner with a small square mark"
+  },
+  {
+   "term": "Point",
+   "meaning": "A place with no size at all. It is an idea, and nobody has held one.",
+   "example": "The tip of a very sharp pencil is nearly a point, but under a lens it has size.",
+   "art": "A single dot"
+  },
+  {
+   "term": "Line",
+   "meaning": "A shape with length and no width, such as a very thin straight track. It has one dimension.",
+   "example": "A stretched string is nearly a line.",
+   "art": "A straight line between two dots"
+  },
+  {
+   "term": "Surface",
+   "meaning": "A shape with length and width and no thickness, such as the top of a table or the skin of a ball. It has two dimensions.",
+   "example": "The surface of a still pond is nearly flat.",
+   "art": "A flat sheet drawn in tilted view"
+  },
+  {
+   "term": "Solid",
+   "meaning": "A shape with length, width and height. Every real thing you can hold is a solid.",
+   "example": "A steel tumbler, a ball of dough and a brick are solids.",
+   "art": "A cube and a ball"
+  },
+  {
+   "term": "Length",
+   "meaning": "How long something is from end to end.",
+   "example": "A pencil is about 15 centimetres in length.",
+   "art": "A ruler along a pencil"
+  },
+  {
+   "term": "Width",
+   "meaning": "How wide something is from side to side.",
+   "example": "A page is about 21 centimetres in width.",
+   "art": "A double arrow across a page"
+  },
+  {
+   "term": "Height",
+   "meaning": "How tall something is from bottom to top.",
+   "example": "A door is about 2 metres in height.",
+   "art": "A double arrow up a door"
+  },
+  {
+   "term": "Corner (vertex)",
+   "meaning": "A place where edges meet. The mathematical word for a corner is vertex.",
+   "example": "A cube has 8 corners.",
+   "art": "A cube with its corners marked"
+  },
+  {
+   "term": "Edge",
+   "meaning": "A line where two flat sides meet.",
+   "example": "A cube has 12 edges, like the 12 sticks of a cube frame.",
+   "art": "A cube with one edge in bold"
+  },
+  {
+   "term": "Face",
+   "meaning": "One flat side of a solid.",
+   "example": "A cube has 6 faces, like the six sides of a die.",
+   "art": "A die with a face shaded"
+  },
+  {
+   "term": "Square",
+   "meaning": "A flat shape with four equal straight sides and four right angles.",
+   "example": "A tile on the floor is a square.",
+   "art": "A square with equal sides marked"
+  },
+  {
+   "term": "Cube",
+   "meaning": "A solid with 6 square faces, 12 edges and 8 corners.",
+   "example": "A die or a sugar cube is a cube.",
+   "art": "A cube drawn in tilted view"
+  },
+  {
+   "term": "Tesseract (hypercube)",
+   "meaning": "The shape made by sliding a cube in a fourth direction at a right angle to its other three. It has 16 corners and 32 edges.",
+   "example": "Nobody can build one, but a model of its shadow can be made with sticks.",
+   "art": "A cube inside a larger cube with the corners joined"
+  },
+  {
+   "term": "Polytope",
+   "meaning": "A shape with flat sides in any number of dimensions.",
+   "example": "A square, a cube and a tesseract are all polytopes.",
+   "art": "A square, a cube and a cube inside a cube in a row"
+  },
+  {
+   "term": "Circle",
+   "meaning": "A flat shape made of every point at the same distance from a centre.",
+   "example": "A kolam ring drawn round a centre dot is a circle.",
+   "art": "A circle with a centre dot and a compass"
+  },
+  {
+   "term": "Sphere",
+   "meaning": "A shape made of every point at the same distance from a centre in space, the skin of a ball.",
+   "example": "A cricket ball is nearly a sphere.",
+   "art": "A ball with a centre dot"
+  },
+  {
+   "term": "Hypersphere",
+   "meaning": "The shape made of every point at the same distance from a centre in four dimensions.",
+   "example": "Every slice of a hypersphere is a sphere.",
+   "art": "A sphere inside a sphere in grey"
+  },
+  {
+   "term": "Centre",
+   "meaning": "The middle point from which everything else is measured.",
+   "example": "The centre of a wheel is where the axle sits.",
+   "art": "A circle with a dot in the middle"
+  },
+  {
+   "term": "Slice",
+   "meaning": "A flat cut through a solid, or the shape you see where the cut goes.",
+   "example": "A slice of a round laddu is a circle.",
+   "art": "A ball cut in half"
+  },
+  {
+   "term": "Shadow",
+   "meaning": "A dark picture that a solid casts when light shines on it. It has one dimension fewer than the thing that casts it.",
+   "example": "A cube's shadow can be a square, a rectangle or a six-sided shape.",
+   "art": "A cube in torchlight with its shadow on a wall"
+  },
+  {
+   "term": "Retina",
+   "meaning": "The thin sheet at the back of the eye that senses light.",
+   "example": "Each of your eyes has a retina that gets a flat picture.",
+   "art": "An eye cut open showing a thin sheet at the back"
+  },
+  {
+   "term": "Depth",
+   "meaning": "How far away something is, or how deep it goes.",
+   "example": "Your brain works out depth from the two pictures from your eyes.",
+   "art": "Two eyes looking at a pencil"
+  },
+  {
+   "term": "Flatland",
+   "meaning": "A story of 1884 by Edwin Abbott Abbott about beings who live in a flat world with two dimensions.",
+   "example": "In Flatland a sphere passes through and looks like a growing and shrinking circle.",
+   "art": "A flat world with flat shapes and a ball passing through"
+  },
+  {
+   "term": "Satire",
+   "meaning": "A story or picture that makes fun of a prejudice or a habit in order to criticise it.",
+   "example": "Flatland is partly a satire of how its author's own society ranked people.",
+   "art": "A book with a mirror held up to a crowd"
+  },
+  {
+   "term": "Mirror image",
+   "meaning": "A shape turned the other way round, like your left hand and your right hand.",
+   "example": "A left glove cannot be turned into a right glove by sliding or spinning.",
+   "art": "Two hands side by side as mirror images"
+  },
+  {
+   "term": "Event",
+   "meaning": "Something that happens at a place and a time.",
+   "example": "A cricket match is an event: it needs a ground and a start time.",
+   "art": "A map pin with a clock"
+  },
+  {
+   "term": "Spacetime",
+   "meaning": "Space and time treated together as one four-dimensional whole.",
+   "example": "Every event has a place and a time in spacetime.",
+   "art": "A grid with a clock hand and a ruler"
+  },
+  {
+   "term": "Time",
+   "meaning": "What a clock measures. Science has no final definition of time: we can measure it very exactly, and nobody yet knows what time is at its deepest level. What do you think it is?",
+   "example": "You can walk back the way you came, and you cannot go back to yesterday.",
+   "art": "A clock and an arrow pointing forward"
+  },
+  {
+   "term": "Space",
+   "meaning": "The room in which everything is and moves. Science has no final definition of space: we can measure three of its dimensions, and nobody knows what space is made of.",
+   "example": "A cricket ball flies through space.",
+   "art": "A box of empty space with three arrows"
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull between things that have mass, such as the Earth and a stone. Science has no final definition of gravity: we can measure its pull very exactly, and nobody yet knows what gravity is at its deepest level.",
+   "example": "Gravity pulls a dropped ball to the floor. What do you think it might be?",
+   "art": "A ball falling to the Earth"
+  },
+  {
+   "term": "Atom",
+   "meaning": "A tiny building block of everything. Atoms are far too small to see.",
+   "example": "A soap film is hundreds of atoms thick.",
+   "art": "A tiny ball with a haze round it"
+  },
+  {
+   "term": "Curled-up dimension",
+   "meaning": "A direction of space that loops back on itself in a tiny circle, far too small to notice.",
+   "example": "A hosepipe seen from a balcony looks like a line, and a beetle on it can walk round it.",
+   "art": "A line that is really a thin tube"
+  },
+  {
+   "term": "String theory",
+   "meaning": "An unproven idea that the smallest parts of matter are tiny vibrating strings. It needs space to have more than three dimensions.",
+   "example": "Many physicists work on it, and others doubt it, because it has not made a confirmed prediction.",
+   "art": "A tiny loop vibrating"
+  },
+  {
+   "term": "Fractal",
+   "meaning": "A shape that shows new wiggles however closely you look.",
+   "example": "A coastline, a fern leaf and a cauliflower are like fractals.",
+   "art": "A fern leaf with smaller copies of itself"
+  },
+  {
+   "term": "Coastline",
+   "meaning": "The edge where land meets the sea.",
+   "example": "The length of India's coastline depends on how small a ruler you use.",
+   "art": "A wiggly coastline on a map"
+  },
+  {
+   "term": "DNA",
+   "meaning": "A very long thread-like molecule inside cells that holds the instructions for building a living body.",
+   "example": "The DNA in one of your cells would stretch about 2 metres, and it is folded into a tiny space.",
+   "art": "A coiled thread inside a tiny cell"
+  },
+  {
+   "term": "Protein",
+   "meaning": "A chain-like molecule, folded into a shape, that does a job in a living body.",
+   "example": "A protein starts as a line and then folds into a solid shape.",
+   "art": "A chain folding into a ball"
+  },
+  {
+   "term": "Cell",
+   "meaning": "A tiny living part of a body. Many living beings are made of just one cell.",
+   "example": "Your skin is made of cells.",
+   "art": "A round cell with a nucleus"
+  },
+  {
+   "term": "Latitude",
+   "meaning": "How far north or south a place is on the Earth, in degrees.",
+   "example": "Chennai is about 13 degrees north.",
+   "art": "A globe with horizontal rings"
+  },
+  {
+   "term": "Longitude",
+   "meaning": "How far east or west a place is on the Earth, in degrees.",
+   "example": "Chennai is about 80 degrees east.",
+   "art": "A globe with vertical lines from pole to pole"
+  },
+  {
+   "term": "Quantum physics",
+   "meaning": "The science of very small things such as atoms and light. It works very well, and scientists still argue about what it means.",
+   "example": "Quantum physics explains how a phone chip works.",
+   "art": "A tiny atom with a fuzzy cloud round it"
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard something pushes on a surface.",
+   "example": "Pushing a thumb on a table gives more pressure than pushing a palm.",
+   "art": "A thumb and a palm pressing on dough"
+  },
+  {
+   "term": "Prediction",
+   "meaning": "A careful guess about what will happen, made before you test it.",
+   "example": "You predicted a tesseract has 16 corners before you built the shadow.",
+   "art": "A child writing a number before testing"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "How Many Numbers? A card game about dimensions",
+   "mins": 25,
+   "players": [
+    "with a parent",
+    "with friends"
+   ],
+   "context": "In this card game you decide how many numbers are needed to say exactly where something is. The back of each card says if you were right.",
+   "setup": [
+    {
+     "art": "Four paper labels in a row and a face-down pile of cards.",
+     "caption": "1. Cut out the 24 cards and 4 labels. Lay the labels in a row."
+    },
+    {
+     "art": "A player reading a card aloud and putting it under a label while another waits to challenge.",
+     "caption": "2. Take turns to read a front and place the card under a label."
+    },
+    {
+     "art": "A player reading the back of a card aloud and awarding a point.",
+     "caption": "3. The player on your left reads the back and gives the point."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 situation cards, front and back",
+     "items": [
+      {
+       "f": "A bead sliding on a straight wire.",
+       "b": "1 number. The distance along the wire says where the bead is."
+      },
+      {
+       "f": "A train on a single straight track.",
+       "b": "1 number. The distance from the station fixes the train."
+      },
+      {
+       "f": "A house in a lane of houses, found by its door number.",
+       "b": "1 number. The door number is the only number you need."
+      },
+      {
+       "f": "A bird sitting on a thin straight branch.",
+       "b": "1 number. The distance along the branch fixes the bird."
+      },
+      {
+       "f": "A lift stopped at a floor of a tall building.",
+       "b": "1 number. The floor number fixes the lift."
+      },
+      {
+       "f": "A paper clip on a taut straight string.",
+       "b": "1 number. The distance along the string is all that is needed."
+      },
+      {
+       "f": "A ship on the open sea.",
+       "b": "2 numbers, latitude and longitude. The sea's surface has two dimensions."
+      },
+      {
+       "f": "A square on a chessboard.",
+       "b": "2 numbers, the row and the column."
+      },
+      {
+       "f": "A seat in a cinema hall on one floor.",
+       "b": "2 numbers, the row and the seat."
+      },
+      {
+       "f": "An ant walking on a flat wall.",
+       "b": "2 numbers, how far along and how far up."
+      },
+      {
+       "f": "A kite held on a taut string of fixed length. The string is straight.",
+       "b": "2 numbers, two angles. The kite is on the skin of a ball, and the string's length is already fixed."
+      },
+      {
+       "f": "A beetle on a hosepipe seen close up.",
+       "b": "2 numbers, how far along and how far round. From across the road the hosepipe looks like a line with 1."
+      },
+      {
+       "f": "A fly somewhere in a room.",
+       "b": "3 numbers: how far along the wall, how far out and how high."
+      },
+      {
+       "f": "A passenger aeroplane in the air.",
+       "b": "3 numbers: latitude, longitude and height."
+      },
+      {
+       "f": "A fish in a deep pond.",
+       "b": "3 numbers: two across the pond and one for depth."
+      },
+      {
+       "f": "A kite on a loose line that can be let out or pulled in.",
+       "b": "3 numbers. The length of the line is free, so it is the third number."
+      },
+      {
+       "f": "A colour on a phone screen made from red, green and blue light.",
+       "b": "3 numbers: how much red, how much green and how much blue."
+      },
+      {
+       "f": "A tiny dust speck floating inside a closed box.",
+       "b": "3 numbers: length, width and height."
+      },
+      {
+       "f": "A meeting: where and when it takes place.",
+       "b": "4 numbers: three for the place and one for the time."
+      },
+      {
+       "f": "A phone working out its position from satellite signals.",
+       "b": "4 numbers: three for the place and one for the time. That is why it needs at least four satellites."
+      },
+      {
+       "f": "A robot arm in a car factory with six joints.",
+       "b": "6 numbers, one for the angle of each joint."
+      },
+      {
+       "f": "A colour in a printer that uses four inks: cyan, magenta, yellow and black.",
+       "b": "4 numbers, one for the amount of each ink."
+      },
+      {
+       "f": "A drone's position and tilt: where it is and which way it is turned.",
+       "b": "6 numbers: three for the place and three for the tilt."
+      },
+      {
+       "f": "A bird's place at the moment of one sighting.",
+       "b": "4 numbers: three for the place and one for the time."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "4 labels for the table",
+     "items": [
+      "1 number",
+      "2 numbers",
+      "3 numbers",
+      "4 or more numbers"
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a box for each player's name and tally marks, with a total at the bottom",
+     "items": [
+      "A box for each player, with the name at the top.",
+      "A tally mark in the box for each card won.",
+      "A line for the total."
+     ]
+    }
+   ],
+   "rules": [
+    "Lay the four labels in a row. Shuffle the 24 cards and put them face down in a pile with the front on top. Do not read the backs.",
+    "Take turns clockwise. On your turn, turn over the top card, read the front aloud and say which label it belongs under, with one reason. Place the card under the label.",
+    "Before the back is read, any other player may challenge once. They say a different label and give a reason.",
+    "The player on your left reads the back aloud. If your label was right and nobody challenged, you keep the card and take 1 point. If you were challenged and you were right, you keep the card and take 1 point. If the challenger was right, the challenger keeps the card and takes 1 point.",
+    "If everyone was wrong, put the card in the tricky pile. Nobody scores.",
+    "The 24 cards share evenly: with 2 players each has 12 turns, with 3 players 8 and with 4 players 6. The game ends when the pile is finished.",
+    "Then play the tricky pile: take turns to draw a tricky card, read the front, place it and check the back. A right place is 1 point. No challenges.",
+    "The player with the most points wins. If there is a tie, the tied players share the win."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 24 cards and the four labels. Lay the labels in a row. Shuffle the cards and put them face down with the front on top. Read the four labels together.",
+     "say": "A bead on a wire needs 1 number. A fly in a room needs 3. Can you think why?",
+     "kid": "Cut out the cards and labels. Read the labels. Put the cards face down.",
+     "adult": false
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the game by the rules. After each card, spend a few seconds on the reason on the back. Notice which cards are tricky, especially the kite on a taut string.",
+     "say": "What is already fixed in this situation? Which numbers are left?",
+     "kid": "Take turns. Read the front, place the card and say why. Another player may challenge.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A kite is held on a taut string of fixed length. How many numbers? Why?",
+       "good": [
+        "2 numbers.",
+        "The length is already fixed, so only the two directions are left."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Play the tricky pile. Then count the points. Ask which cards were hardest and why.",
+     "say": "Which card changed your mind? What do you notice about the cards with 4 or more?",
+     "kid": "Play the tricky pile. Count your points. Which card was hardest?",
+     "adult": false,
+     "think": "Can you think of a thing that needs 5 numbers?"
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Grow a Shape: what does the next shape have?",
+   "mins": 42,
+   "days": 1,
+   "question": "If you grow a point into a line, a square and a cube, how many corners and edges will the next shape have?",
+   "predict": "Before you build the next shape, guess how many corners and edges it will have. Say why you think so.",
+   "fair_test": "Every shape is grown the same way: copy the last shape, move the copy in a new direction at a right angle, and join matching corners. All sticks of one kind are the same length, and all dough balls are the same size. Count every shape twice, because one miscount spoils the rule.",
+   "results_table": [
+    "Shape",
+    "Corners",
+    "Edges",
+    "My guess for the next shape"
+   ],
+   "materials": [
+    {
+     "item": "thin sticks, such as pieces of coconut-leaf broomstick, ice-cream sticks or cut bamboo skewers: 12 of 4 cm, 8 of 3.5 cm and 12 of 8 cm",
+     "qty": 32,
+     "buy": "b-sticks"
+    },
+    {
+     "item": "stiff atta dough, made from 4 tablespoons of atta, a pinch of salt and just enough water, rolled into 16 balls the size of marbles",
+     "qty": 16
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "scissors, for a grown-up to cut the sticks",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the table",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table with the corners and edges of the point, line, square and cube. Then write the corners and edges you predict for the next shape. After building the shadow, write what you counted. Write what you thought, what you saw and why.",
+   "context": "In this experiment you grow shapes from sticks and dough, find a counting rule and use it to predict a shape that nobody can hold. Then you build its shadow and count.",
+   "setup": [
+    {
+     "art": "A dough ball, then two dough balls joined by a stick, then a square of four balls and four sticks.",
+     "caption": "1. Make a point, a line and a square from dough balls and sticks."
+    },
+    {
+     "art": "A cube of eight dough balls and twelve short sticks standing on a table.",
+     "caption": "2. Copy the square, lift the copy, join matching corners and make a cube."
+    },
+    {
+     "art": "A cube floating inside a larger cube, with eight short sticks joining the corners.",
+     "caption": "3. Build a large cube round the small one and join matching corners."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 6,
+     "do": "A grown-up cuts the sticks to length. Cut 12 sticks of 4 centimetres, 8 sticks of 3.5 centimetres and 12 sticks of 8 centimetres. Keep each length in its own pile. Make the dough stiff, so it holds a stick. Roll 16 balls the size of marbles. Keep sharp stick ends away from eyes and from children under five.",
+     "say": "We will grow shapes from the simplest shape. What do you think the simplest shape is?",
+     "kid": "Ask a grown-up to cut the sticks. Roll 16 dough balls the size of marbles.",
+     "adult": true,
+     "parent": "Snap or cut the sticks, and push the cut end into the dough rather than leaving it exposed. If the sticks are rough, round the ends with sandpaper. Toothpicks are too short for the 8 centimetre sticks. Leftover dough goes in the bin and not back into food. If the dough is too soft to hold a stick, knead in more atta. Use plasticine or modelling clay if you have it."
+    },
+    {
+     "id": "e1s2",
+     "mins": 4,
+     "do": "Make a point: one ball. Count its corners (1) and edges (0). Make a line: copy the ball, move the copy one stick away and join the two with a 4 centimetre stick. Count 2 corners and 1 edge. Write both in the table.",
+     "say": "A point has 1 corner and no edges. The line has 2 corners and 1 edge. What do you notice about the corners?",
+     "kid": "Make a point and a line. Count the corners and edges. Write them in the table.",
+     "adult": false,
+     "parent": "A point has no size, so this ball is only a picture of one. The first doubling is the line's 2 corners."
+    },
+    {
+     "id": "e1s3",
+     "mins": 6,
+     "do": "Make a square: copy the line, with 2 balls and 1 stick. Move the copy to one side, at a right angle to the line, one stick away. Join the 2 pairs of matching corners with 2 sticks. Count 4 corners and 4 edges. Write them in the table.",
+     "say": "What do the corners do each time we copy and slide? What do the edges do?",
+     "kid": "Make a square. Count 4 corners and 4 edges. Write them in the table.",
+     "adult": false,
+     "parent": "The corners go 1, 2, 4, doubling. The edges go 0, 1, 4. Ask your child how many edges came from the old shape (2 lines, 1 each), and how many are new."
+    },
+    {
+     "id": "e1s4",
+     "mins": 7,
+     "do": "Make a cube: copy the square, with 4 balls and 4 sticks. Lift the copy straight up, one stick above the square, at a right angle to both its directions. Join the 4 pairs of matching corners with 4 sticks. Count 8 corners and 12 edges. Write them in the table.",
+     "say": "The corners went 1, 2, 4 and now 8. The edges went 0, 1, 4 and now 12. Can you see a rule?",
+     "kid": "Make a cube. Count 8 corners and 12 edges. Write them in the table.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is the rule for the corners, and what is the rule for the edges?",
+       "good": [
+        "The corners double each time.",
+        "The edges are twice the old edges plus the old corners."
+       ]
+      }
+     ],
+     "parent": "The rule is: corners double, and the new edges equal twice the old edges plus the old corners. For the cube, 2 times 4 plus 4 is 12. If the cube is wobbly, press the balls firmly, or let it dry for a few minutes."
+    },
+    {
+     "id": "e1s5",
+     "mins": 4,
+     "do": "Now guess before you build. Suppose you copy the cube, slide the copy in a new direction and join the corners. Ask your child how many corners and edges the new shape has. They write the guess and the working.",
+     "say": "If you could slide the cube in a fourth direction, how many corners would the new shape have? How many edges? How did you work it out?",
+     "kid": "Guess the corners and the edges of the next shape. Write your working.",
+     "adult": false,
+     "parent": "By the rule, 16 corners (twice 8) and 32 edges (twice 12 plus 8). Nobody can slide a cube in a fourth direction in a real room, so the shape cannot be built. Accept honest wrong guesses and let the count show what the rule gives. This shape is called a tesseract.",
+     "think": "Why can't a person build the tesseract in the room?"
+    },
+    {
+     "id": "e1s6",
+     "mins": 12,
+     "do": "Build the shadow of the next shape, a cube inside a cube. Make a flat square from 4 balls and 4 sticks of 8 centimetres on the table. Rest your small cube above it. Join its 4 bottom corners to the 4 balls with four 3.5 centimetre sticks pointing outward and downward. Put four more short sticks on the 4 top corners, pointing outward and upward, with a ball on each outer end. Join the top balls with 4 sticks of 8 centimetres. Join each top ball to the ball below it with 4 more sticks of 8 centimetres.",
+     "say": "The big cube has 8 corners and the small one has 8. Which sticks join them? How many are there?",
+     "kid": "Build a big cube round the small cube. Join each corner of the small cube to the matching corner of the big cube.",
+     "adult": false,
+     "parent": "If the model sags, knead more atta into the dough, or work with every stick half as long. Or draw it instead. Draw a cube as two overlapping squares with their corners joined. Draw a second cube shifted to one side, join the 8 matching corners and count the lines. The stick lengths are for dough balls of about 1.5 centimetres. Small errors are fine."
+    },
+    {
+     "id": "e1s7",
+     "mins": 3,
+     "do": "Count all the balls and all the sticks in the model. Write them in the table and compare with your guess. Look for the cubes in the model: the inner cube, the outer cube and the six cube-shaped blocks between them.",
+     "say": "Did the counts match your prediction? Can you find eight cubes in the model?",
+     "kid": "Count the balls and the sticks. Do they match your guess? Look for the eight cubes.",
+     "adult": false,
+     "parent": "You should count 16 balls and 32 sticks, as the rule said. There are 12 sticks in the small cube, 12 in the big cube and 8 joining them. This is a three-dimensional shadow of a four-dimensional shape, so it cannot show the real tesseract, which has a direction we cannot point in.",
+     "think": "If you could build a shape one step bigger than the tesseract, how many corners would it have?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The One-Eye Pencil Test: is depth built from two flat pictures?",
+   "mins": 20,
+   "days": 1,
+   "question": "Does a person find it harder to touch two pencil tips together with one eye closed?",
+   "predict": "Before you start, guess how many times out of 10 you will touch the tips together with both eyes open, and with one eye closed. Say why you think so.",
+   "fair_test": "The same person, the same pencils and the same distance are used every time. Only the number of open eyes changes. Each way is tried 10 times, alternating between them, because one try can be a fluke. Sit down so that nobody is hurt.",
+   "results_table": [
+    "Try number",
+    "Both eyes: tips met? (yes or no)",
+    "One eye: tips met? (yes or no)"
+   ],
+   "materials": [
+    {
+     "item": "2 pencils with blunt ends, one for each hand, or 2 rolled-up paper tubes",
+     "qty": 2
+    },
+    {
+     "item": "a chair",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the table",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in 10 tries for each way. Count the yeses for both eyes and for one eye. Then write what you thought, what you saw and why.",
+   "context": "In this experiment you try to touch two pencil tips together, first with both eyes open and then with one. You find out how much your seeing of depth depends on having two eyes.",
+   "setup": [
+    {
+     "art": "A child sitting with a pencil in each hand held out in front at arm's length, tips pointing at each other.",
+     "caption": "1. Sit down. Hold a pencil in each hand at arm's length with the tips pointing at each other."
+    },
+    {
+     "art": "The same child with one eye covered by a hand, moving one pencil sideways to meet the other.",
+     "caption": "2. Cover one eye and bring one pencil sideways to touch the other tip."
+    },
+    {
+     "art": "A table with two columns of ten yes and no boxes.",
+     "caption": "3. Write yes or no in the table after each try."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 5,
+     "do": "Sit on a chair. Hold one pencil still at arm's length in front of you, tip pointing across. Hold the other pencil in the other hand, to the side, also at arm's length with its tip pointing at the first. Practise bringing the second pencil in sideways, in one smooth movement, so the tips meet. Do not move the pencil towards your face. Use blunt ends only.",
+     "say": "How will you know if the tips touched? Is it hard? Why do you think it might be?",
+     "kid": "Sit down. Hold one pencil still. Bring the other in from the side so the tips meet. Keep both pencils away from your face.",
+     "adult": false,
+     "parent": "Seat the child, with the pencil held at arm's length and not near the face. Use pencils with blunt or capped ends. If your child sees with one eye only, or has low vision in one eye, they can be the recorder and compare with your results. Or they can try anyway and note what they do differently. This is a test of how two eyes work together, and no result is a failing."
+    },
+    {
+     "id": "e2s2",
+     "mins": 3,
+     "do": "Ask your child to guess how many times out of 10 the tips will touch with both eyes open, and with one eye closed. They write the guess and a reason.",
+     "say": "How many out of 10 will touch with two eyes? How many with one eye? Why?",
+     "kid": "Write your guess for both eyes and for one eye out of 10. Say why.",
+     "adult": false,
+     "parent": "Do not correct the guess. Many children expect no difference, because they can see the pencils clearly either way."
+    },
+    {
+     "id": "e2s3",
+     "mins": 10,
+     "do": "Do 10 tries with both eyes open and 10 tries with one eye covered, taking turns: both, one, both, one. Write yes if the tips touched in one movement and no if they did not. Do not correct by feeling the other pencil.",
+     "say": "What happens when one eye is closed? Does it get easier if you move your head?",
+     "kid": "Try 10 times with both eyes and 10 times with one eye. Write yes or no each time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which way gave more yeses? Which way felt easier?",
+       "good": [
+        "Both eyes.",
+        "With one eye the pencils looked as if they were at the same distance when they were not."
+       ]
+      }
+     ],
+     "parent": "Usually both eyes give most yeses and one eye gives noticeably fewer. Each eye gets only a flat picture, and the brain works out depth from the two. Some people do well with one eye by using clues such as moving the head. If your child's results are different, write them honestly and talk about what else gives depth."
+    },
+    {
+     "id": "e2s4",
+     "mins": 2,
+     "do": "Count the yeses for each way. Ask your child to write what they thought, what they saw and why.",
+     "say": "How many yeses for each way? What does this say about how you see depth?",
+     "kid": "Count the yeses. Write what you thought, what you saw and why.",
+     "adult": false,
+     "parent": "The test cannot tell us how the brain builds depth, or how people who have seen with one eye all their lives get on so well. It shows only that two eyes help.",
+     "think": "How do you think people who see with one eye manage to judge distances?"
+    }
+   ],
+   "safety": "Use pencils with blunt ends, sit down and keep the pencils at arm's length, away from the face."
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "How many numbers? Count the dimensions of ten places",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you decide how many numbers say exactly where each of ten things is. That gives the dimension of each space.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "10 paper slips, with one of the examples written on each",
+     "qty": 1
+    }
+   ],
+   "record": "Keep the sorted slips and write one sentence on what a dimension counts.",
+   "setup": [
+    {
+     "art": "Ten slips on a table in a row, each with a place or thing written on it.",
+     "caption": "1. Write each example on a slip."
+    },
+    {
+     "art": "Three groups of slips under the labels 1 number, 2 numbers and 3 numbers.",
+     "caption": "2. Sort the slips into groups by how many numbers are needed."
+    },
+    {
+     "art": "A slip of a kite on a taut string moved to the 2 numbers group.",
+     "caption": "3. Check any slip you were not sure about by asking what is already fixed."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Write each of ten examples on a slip. A lift in a tall building. A dot on a map. A moth in a room. A crow on a washing line. A boat on a lake. A bee in a garden. A point on the skin of a football. A stair in a staircase. A person in a cinema seat. A pigeon flying over a field.",
+     "say": "For each one, how many separate numbers would you need to say exactly where it is?",
+     "kid": "Write the ten examples on slips.",
+     "adult": false
+    },
+    {
+     "id": "a1s2",
+     "mins": 10,
+     "do": "Ask your child to sort the slips into three groups: 1 number, 2 numbers and 3 numbers. For each slip, ask them to say what the numbers would be.",
+     "say": "What are the numbers for the moth? For the dot on the map? Why only one for the crow?",
+     "kid": "Sort the slips. For each one, say what the numbers are.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which example needed three numbers? What are they?",
+       "good": [
+        "The moth, the bee and the pigeon.",
+        "Two for where on the ground, and one for how high."
+       ]
+      }
+     ],
+     "parent": "Lift: 1 (floor). Dot on a map: 2. Moth in a room: 3. Crow on a washing line: 1. Boat on a lake: 2. Bee in a garden: 3. Skin of a football: 2. Stair: 1. Cinema seat: 2. Pigeon in the air: 3."
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Ask your child to find one thing from the list that has no size at all, such as a point. Ask: are there any real things that have just one dimension, or two? Look at a thread, a sheet of paper and a pencil line. Is any of them truly one- or two-dimensional?",
+     "say": "Is a thread a real line? How thick is it? How thick is a sheet of paper?",
+     "kid": "Look at a thread and a sheet of paper. Are they truly one- or two-dimensional?",
+     "adult": false,
+     "parent": "No real thing is. A thread has width and a sheet has thickness. Lines and flat surfaces are ideas.",
+     "think": "Why do you think mathematicians use ideas like lines that cannot be held?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Do the whole activity in one sitting."
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Shadows tell less: which solids could cast this shadow?",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you cast shadows of solids with a torch and find that one shadow can come from many different solids.",
+   "materials": [
+    {
+     "item": "a battery torch or a phone torch",
+     "qty": 1,
+     "buy": "b-torch"
+    },
+    {
+     "item": "a steel tumbler, a ball, a coin or a flat plate, a small box shaped like a cube",
+     "qty": 1
+    },
+    {
+     "item": "a plain wall, in a room that can be made dark",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "record": "Keep the drawings. Write one sentence on what a shadow cannot tell you.",
+   "setup": [
+    {
+     "art": "A torch shining on a ball, with a round shadow on a wall.",
+     "caption": "1. Shine a torch on a ball and look at the shadow on the wall."
+    },
+    {
+     "art": "A coin held in front of the torch with the same round shadow on the wall.",
+     "caption": "2. Hold a coin and a plate in the same place. Look at the shadows."
+    },
+    {
+     "art": "A box held corner-first towards the torch with a six-sided shadow on the wall.",
+     "caption": "3. Hold the box corner-first, then face-on. Draw each shadow."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 6,
+     "do": "Make the room dark, and put a torch on a table pointing at a plain wall about 2 metres away. Put the ball between the torch and the wall. Look at the shadow and draw its outline on paper. Never use the Sun. Do not shine the torch at anyone's eyes.",
+     "say": "What shape is the shadow of the ball? Can you tell from the shadow alone that the thing is a ball?",
+     "kid": "Make the room dark. Shine the torch on a ball. Draw the shadow.",
+     "adult": false,
+     "parent": "A phone torch works. If the room cannot be made dark enough, wait until evening."
+    },
+    {
+     "id": "a2s2",
+     "mins": 10,
+     "do": "Hold a coin face-on to the torch. Look at its shadow. Then hold the plate face-on. Then the tumbler with its base facing the torch. Draw each shadow. Then turn the tumbler on its side and draw it again.",
+     "say": "Which things gave a round shadow? Can you tell them apart from the shadow alone?",
+     "kid": "Test the coin, the plate and the tumbler. Draw each shadow. Which ones look the same?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which different things gave the same shadow?",
+       "good": [
+        "The ball, the coin and the plate.",
+        "Several solids give the same round shadow."
+       ]
+      }
+     ],
+     "parent": "The ball, the coin, the plate and the base of the tumbler all cast round shadows. The tumbler on its side casts a rectangle."
+    },
+    {
+     "id": "a2s3",
+     "mins": 9,
+     "do": "Hold the box face-on to the torch and draw its shadow, a square. Turn the box slowly until a corner points at the torch, and draw the shadow, which can be six-sided. Ask: how many different shadows does one box give? What does a shadow lose?",
+     "say": "One box has many shadows. One shadow has many possible solids. What is lost in a shadow?",
+     "kid": "Turn the box and draw two shadows. What does a shadow lose?",
+     "adult": false,
+     "parent": "A shadow has one dimension fewer than the solid, and the lost direction takes information with it.",
+     "think": "If a four-dimensional shape had a three-dimensional shadow, what would it lose?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Do the whole activity in one sitting."
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "A ball passes through a flat world: the rings in the water",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you push a ball slowly down through the surface of water and watch the ring where the water meets the ball. This is what a flat being would see.",
+   "materials": [
+    {
+     "item": "a big steel bowl or a bucket, filled to near the top with cold tap water",
+     "qty": 1
+    },
+    {
+     "item": "a plastic ball, an orange or a lemon about 7 to 9 centimetres wide",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a towel or a tray under the bowl",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "record": "Keep your five rings. Write what a flat being would say a ball is.",
+   "setup": [
+    {
+     "art": "A bucket of water with a ball just touching the surface from above and a ring of ripples round one point.",
+     "caption": "1. Hold the ball just above the water. Slowly lower it until it touches."
+    },
+    {
+     "art": "The ball half under the water with a wide ring at the surface.",
+     "caption": "2. Push it down slowly and watch the ring grow."
+    },
+    {
+     "art": "The ball completely under with a tiny ring left on the surface at the top.",
+     "caption": "3. Push it fully under and watch the ring shrink and vanish."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Put the bowl on a towel. Fill it with cold tap water to about 3 centimetres from the top. Say: the water's top surface is our flat world. A flat being lives in that surface and can see only what touches it.",
+     "say": "If you lived on the water's surface and could never look down or up, what would you see when the ball comes through?",
+     "kid": "Put the bowl on a towel and fill it with cold water. Look at the surface.",
+     "adult": false,
+     "parent": "Use cold tap water. Wipe up any spill at once. Do not pour away the water if a child is slipping on it."
+    },
+    {
+     "id": "a3s2",
+     "mins": 10,
+     "do": "Lower the ball very slowly into the water, from above. Watch the place where the water meets the ball. At each step, stop, and look at the ring shape. Use the ruler to measure the width of the ring at three stops: just touching, half in, and nearly all in.",
+     "say": "What does the ring look like when the ball first touches? When half the ball is in? When the ball is nearly all in?",
+     "kid": "Lower the ball slowly. Stop and look at the ring at three places. Measure its width.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did the ring do while the ball went down?",
+       "good": [
+        "It started as a dot, grew to the full width of the ball, then shrank.",
+        "At the half-way place it was widest."
+       ]
+      }
+     ],
+     "parent": "The ring starts as a point and grows to a circle as wide as the ball when the ball is half in. It then shrinks and vanishes when the ball is fully under. If the ball floats, press it down gently with a flat hand."
+    },
+    {
+     "id": "a3s3",
+     "mins": 5,
+     "do": "Ask your child to write what a flat being would say about the ball. Would that being ever see the whole ball at once? Draw five rings in the order they were seen.",
+     "say": "What would a flat being say the ball is? Would she or he ever see the whole ball?",
+     "kid": "Draw five rings in order. Write what a flat being would say the ball is.",
+     "adult": false,
+     "parent": "A flat being would see a point that becomes a circle, grows, then shrinks and vanishes. The being would not see the ball as a whole.",
+     "think": "What would a four-dimensional ball look like to us in the same way?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Do the whole activity in one sitting."
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Unfolding a cube: how many flat sheets fold into one?",
+   "days": 4,
+   "mins": 75,
+   "context": "In this project you find which flat shapes of six squares fold into a cube. Then you see how a cube-world would unfold the four-dimensional cube into eight cubes in a cross.",
+   "materials": [
+    {
+     "item": "squared paper, 4 sheets",
+     "qty": 4,
+     "buy": "b-squared-paper"
+    },
+    {
+     "item": "scissors, for a grown-up or older child to use",
+     "qty": 1
+    },
+    {
+     "item": "sticky tape",
+     "qty": 1
+    },
+    {
+     "item": "8 small cubes such as dice, blocks or boxes of the same size (optional)",
+     "qty": 1
+    },
+    {
+     "item": "coloured pencils",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Draw as many different arrangements of six squares joined edge to edge as you can on squared paper, and number them."
+    },
+    {
+     "day": 2,
+     "mins": 20,
+     "what": "Cut out each one and fold it to see if it makes a cube. Sort them."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Count the shapes that fold into a cube. Look for patterns in the ones that do."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Unfold a cube-world: build or draw a cross of 8 cubes and say how it would fold up into a tesseract."
+    }
+   ],
+   "record": "A page with all the arrangements and a tick or a cross by each. Add a count of the shapes that fold into a cube and one sentence on the pattern.",
+   "setup": [
+    {
+     "art": "A page of squared paper with six squares joined into a cross shape.",
+     "caption": "1. Draw arrangements of six squares joined edge to edge."
+    },
+    {
+     "art": "A folded paper cross turning into a cube on a table.",
+     "caption": "2. Cut one out and fold it to see if it makes a cube."
+    },
+    {
+     "art": "Eight small cubes in a cross: a column of four with a cube on each side of the second one.",
+     "caption": "3. Build or draw the cross of eight cubes."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "On squared paper, draw arrangements of six squares. Each square must share a whole edge with another one, as in a cross or an L. Draw each one in a new place and number it. See how many different ones you can find, even if some look the same turned round or flipped over. Do not cut yet.",
+     "say": "Can you draw six squares joined edge to edge in a different way? How many can you find?",
+     "kid": "Draw six squares joined edge to edge in as many ways as you can. Number them.",
+     "adult": false,
+     "parent": "Two arrangements that are the same when turned or flipped count as one. There are 35 different ones in all. Children usually find 10 to 20 on the first day. Do not mention the answer."
+    },
+    {
+     "id": "p1s2",
+     "mins": 20,
+     "do": "A grown-up cuts out each arrangement along its outline. Fold each along the lines between the squares and tape it into a cube. Mark a tick for each one that makes a cube and a cross for each one that does not. If two squares land on top of each other, it does not work.",
+     "say": "Does this one make a cube? Where did it fail?",
+     "kid": "Cut out each one and fold it. Tick it if it makes a cube. Cross it if it does not.",
+     "adult": true,
+     "parent": "Cutting with scissors needs a grown-up or an older child. Expect the cross and the long strips of four to behave in different ways. A strip of six squares in a row does not fold into a cube: the squares pile up on each other."
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "Count the ticks. Sort the ones that make a cube into groups with the same look when turned or flipped. How many different ones are there? What is common to all the ones that fold? Look at whether any four squares are in a straight row, and where the last two squares are.",
+     "say": "How many different flat shapes fold into a cube? What do all of them have in common?",
+     "kid": "Count the ticks. Look for what the shapes that fold have in common.",
+     "adult": false,
+     "parent": "Exactly 11 different arrangements fold into a cube. A common pattern is that no four squares form a square block of 2 by 2, and no more than four are in a row. If your child finds fewer than 11, they have not yet found them all. Help by asking them to move one square at a time from a shape that works."
+    },
+    {
+     "id": "p1s4",
+     "mins": 15,
+     "do": "Build a cross of 8 cubes from 8 small cubes. Make a column of 4. Stick one cube on each of the four sides of the second cube. Or draw it. Say that this is how a tesseract would look if it were unfolded into three dimensions, as the cube unfolds into six squares. Say that it would fold up in a fourth direction that we cannot reach.",
+     "say": "A cube unfolds into six flat squares. What would a tesseract unfold into? How many cubes?",
+     "kid": "Build or draw the cross of 8 cubes. It is a tesseract unfolded into three dimensions.",
+     "adult": false,
+     "parent": "This unfolding is a standard picture in mathematics. It is a picture of a shape we cannot fold. It shows only that the idea fits together, and it does not show that a fourth direction exists. Dice or sugar-cube-sized blocks work, or draw the cross on squared paper.",
+     "think": "If a flat being could see only the cross of six squares, would they guess it folds into a cube?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A frame that does not wobble: stiffen a cube of sticks and dough",
+   "mins": 35,
+   "context": "This is a design problem. A cube made of sticks and dough joints wobbles and leans. You find ways to make it stiff with extra sticks.",
+   "problem": "Make a cube frame from 12 sticks and 8 dough balls that stays square when you push it. Use as few extra sticks as you can. There is more than one good answer.",
+   "constraints": [
+    "The frame is a cube with 8 dough balls and 12 sticks of the same length, about 6 centimetres.",
+    "You may add extra sticks, string or cards, but write down how many.",
+    "Test it by pushing gently on the top, sideways, at a corner. It must not lean more than a finger-width.",
+    "Test each design three times."
+   ],
+   "materials": [
+    [
+     "12 sticks of 6 centimetres, and 10 extra sticks",
+     "b-sticks"
+    ],
+    "stiff dough balls",
+    "string, thread, cards and tape",
+    "a ruler"
+   ],
+   "setup": [
+    {
+     "art": "A cube of sticks and dough balls leaning to one side.",
+     "caption": "1. Build a plain cube frame and push it to see how it wobbles."
+    },
+    {
+     "art": "A cube frame with a diagonal stick across one face.",
+     "caption": "2. Add a stick across a face and push again."
+    },
+    {
+     "art": "A cube frame with sticks across several faces and a child pushing it gently.",
+     "caption": "3. Try more designs and count the extra sticks."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 7,
+     "do": "Build a plain cube from 8 balls and 12 sticks of 6 centimetres. Push gently on the top from one side. Watch which way it leans. Write down what happens.",
+     "say": "Does the cube stay square when you push it? Which way does it lean?",
+     "kid": "Build the cube. Push the top gently from the side. Does it lean?",
+     "adult": false,
+     "parent": "A cube of sticks with ball joints leans easily, because a square can slant into a diamond. The sticks stay the same length but the angles change."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Add one stick across a face, corner to corner. Push again. Add more, one at a time. Count how many extra sticks you need before the cube feels stiff. Try the diagonals on different faces.",
+     "say": "Which faces need a stick across them? Does a stick across one face make the other faces stiff?",
+     "kid": "Add a stick across one face and push. Add more until the cube is stiff.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many extra sticks did you need to make the cube feel stiff?",
+       "good": [
+        "Answers vary. Many families need about 6.",
+        "A stick across a face makes triangles, and triangles do not slant."
+       ]
+      }
+     ],
+     "parent": "A stick across a face makes two triangles, and a triangle cannot slant. Counting suggests that a cube of pin joints needs at least 6 extra sticks to be fully rigid. The 8 balls have 3 numbers each, which is 24 numbers. Moving the whole cube uses 6 of them. Each stick fixes one number, so 18 sticks are needed in all. Dough joints that grip may help a little. This is an estimate and your tests may show something different."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try a different way to stiffen it. Try one of these. Cross string tight from corner to corner on the faces. Or tape a card triangle into each corner. Or put a ball in the middle with sticks out to the corners. Test each one three times and count what you used.",
+     "say": "Which way is stiffest for the fewest things? Which is easiest to make?",
+     "kid": "Try string, card corners or a middle ball. Test each three times.",
+     "adult": false,
+     "parent": "String works only when it is pulled tight, because string cannot push. Card corners add stiffness to a joint. A middle ball with sticks to the corners uses 8 extra sticks and is stiff against some pushes."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 8,
+     "do": "Draw your best design and write how many extra things you used. Say what you would change to make it stronger and lighter.",
+     "say": "What is your best design? What would you change?",
+     "kid": "Draw your best design. Write how many extra things you used.",
+     "adult": false,
+     "think": "Why do bridges, cranes and bicycle frames use triangles?"
+    }
+   ],
+   "general": [
+    "Add a diagonal stick across each face, which makes triangles and keeps the cube from leaning.",
+    "Add diagonals on as few faces as possible and test which ones matter.",
+    "Join a ball in the middle to every corner with a stick."
+   ],
+   "creative": [
+    "Cross tight string on the faces instead of sticks, which is light but only stiffens when it is pulled tight.",
+    "Tape a card triangle into each corner, so that the joints grip.",
+    "Use a thinner stick for the diagonals and a thicker one for the edges, to save material."
+   ],
+   "your_turn": "Design your own stiff cube with the fewest extra things you can. How did you test it?"
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Growing shapes and counting numbers (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks the counting rule, the idea of dimension and what a shadow loses.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A train runs on one straight track. How many numbers say exactly where it is?",
+     "opts": [
+      "2",
+      "1",
+      "3"
+     ],
+     "a": 1,
+     "why": "One number does it: how far along the track, from the station. A single track is one-dimensional.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "A line has 2 corners. Slide it sideways to make a square with ____ corners.",
+     "a": [
+      "4"
+     ],
+     "why": "The copy has 2 corners too, so the corners double: 2 + 2 = 4.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "A square has 4 edges and 4 corners. Twice the edges plus the corners gives how many edges for a cube?",
+     "a": "12",
+     "why": "Twice 4 is 8, and 8 plus 4 is 12. That matches the 12 sticks of a cube frame.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A pencil line on paper is a real one-dimensional line.",
+     "a": false,
+     "why": "False. A pencil line has width and the graphite has thickness. A true line is an idea that has length only.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each place by how many numbers say where it is.",
+     "cats": [
+      "1 number",
+      "2 numbers",
+      "3 numbers"
+     ],
+     "items": [
+      [
+       "a lift stopped at a floor",
+       "1 number"
+      ],
+      [
+       "a dot on a map",
+       "2 numbers"
+      ],
+      [
+       "a moth in a room",
+       "3 numbers"
+      ],
+      [
+       "a crow on a washing line",
+       "1 number"
+      ],
+      [
+       "a boat on a lake",
+       "2 numbers"
+      ],
+      [
+       "a bee in a garden",
+       "3 numbers"
+      ]
+     ],
+     "a": "as given",
+     "why": "A lift and a crow move along a single line. A dot and a boat are on a flat surface. A moth and a bee can also go up and down.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each shape to its corners and edges.",
+     "pairs": [
+      [
+       "point",
+       "1 corner and 0 edges"
+      ],
+      [
+       "line",
+       "2 corners and 1 edge"
+      ],
+      [
+       "square",
+       "4 corners and 4 edges"
+      ],
+      [
+       "cube",
+       "8 corners and 12 edges"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each shape is made by copying the last and joining the corners, so the numbers follow the rule.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of the sliding recipe in order.",
+     "a": [
+      "Take a shape and make a copy of it",
+      "Move the copy in a new direction at a right angle",
+      "Join each corner of the old shape to the matching corner of the copy"
+     ],
+     "why": "The copy has to be moved before the matching corners can be joined. The direction must be new.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Explain how you could predict that a tesseract has 16 corners without building it.",
+     "lines": 3,
+     "a": "Each slide doubles the corners. The cube has 8, so the next shape has twice 8, which is 16.",
+     "why": "A strong answer uses the doubling rule and says it works because each slide makes a copy.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A coin, a ball and a plate all cast the same round shadow. What does that show?",
+     "opts": [
+      "The ball and coin must be the same thing",
+      "Shadows tell you everything about a solid",
+      "One shadow can come from several different solids"
+     ],
+     "a": 2,
+     "why": "A shadow has one dimension fewer than the solid, so some information is lost.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw two different solid things that could cast the same round shadow.",
+     "a": "A ball and a coin, or a plate and the base of a tumbler, each with the same round shadow on a wall.",
+     "why": "Different solids can have the same shadow because the shadow loses one direction.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A flat being would see the whole ball at once when it passes through.",
+     "a": false,
+     "why": "False. The flat being sees only slices: a point, a growing circle, then a shrinking circle.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Which is evidence that space has three large dimensions?",
+     "opts": [
+      "Light and gravity get 4 times weaker at twice the distance",
+      "Everyone can name ten directions",
+      "A cube has 8 corners"
+     ],
+     "a": 0,
+     "why": "In three dimensions, light and gravity spread over a sphere whose area is 4 times as great at twice the distance. Ten names for directions can all be made from three.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Could space have tiny extra dimensions curled up?",
+     "views": [
+      {
+       "who": "Theodor Kaluza and Oskar Klein",
+       "says": "One extra tiny dimension could join gravity and electricity in one piece of mathematics, so it is worth taking seriously."
+      },
+      {
+       "who": "Physicists who doubt it",
+       "says": "No test has found any sign, and a claim that can shrink to any size is hard to test."
+      }
+     ],
+     "ask": "What would you want to measure first?",
+     "a": "Answers vary. No view is marked right. A good answer says what a test would need to find and admits that small dimensions are hard to rule out.",
+     "why": "The idea is mathematically neat and has no evidence yet. A good answer weighs both.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? A point, a line, a perfect square, a cube.",
+     "a": "The cube, because it is the only one that can be held in the hand as a real object. The others are ideas.",
+     "why": "Real things all have three dimensions. A point, a line and a flat square are ideas.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A flat being cannot see the ball itself, only its ____.",
+     "a": [
+      "slices",
+      "slice"
+     ],
+     "why": "At each moment the flat being meets only the part of the ball that touches the flat world, which is a slice.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Faces, flat maps and other dimensions (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet goes further with faces, flat pictures, time and the evidence for three dimensions.",
+   "items": [
+    {
+     "t": "count",
+     "p": "A square has 1 face and 4 edges. Twice the faces plus the edges gives how many faces for a cube?",
+     "a": "6",
+     "why": "Twice 1 is 2, plus 4 is 6.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "A cube has 6 faces and 12 edges. Twice the faces plus the edges gives how many faces for a tesseract?",
+     "a": "24",
+     "why": "Twice 6 is 12, and 12 plus 12 is 24.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A five-dimensional cube is made by sliding a tesseract in a fifth direction. How many corners does it have?",
+     "opts": [
+      "20",
+      "32",
+      "24"
+     ],
+     "a": 1,
+     "why": "The corners double each slide: 16 doubled is 32. Adding 4 would give 20.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each thing by whether it can be held.",
+     "cats": [
+      "Can be held",
+      "Only an idea"
+     ],
+     "items": [
+      [
+       "a soap film",
+       "Can be held"
+      ],
+      [
+       "a perfect point",
+       "Only an idea"
+      ],
+      [
+       "a perfect line",
+       "Only an idea"
+      ],
+      [
+       "a steel tumbler",
+       "Can be held"
+      ],
+      [
+       "a line of rice flour in a kolam",
+       "Can be held"
+      ]
+     ],
+     "a": "as given",
+     "why": "Every real thing has three dimensions. Points and perfect lines have none or one and exist only as ideas.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "On many wall maps Greenland looks as big as Africa. What does this show?",
+     "opts": [
+      "Greenland is really as big as Africa",
+      "Maps never show anything true",
+      "Flattening a ball onto paper stretches some places and loses information"
+     ],
+     "a": 2,
+     "why": "A flat map of a round Earth has to stretch something. Africa is about 14 times larger than Greenland.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these in order by number of edges, fewest first.",
+     "a": [
+      "A point",
+      "A line",
+      "A square",
+      "A cube",
+      "A tesseract"
+     ],
+     "why": "The edges are 0, 1, 4, 12 and 32.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A ball passes through a flat world. After the flat being sees a point, what comes next?",
+     "opts": [
+      "A small circle that grows",
+      "A big circle at once",
+      "The whole ball"
+     ],
+     "a": 0,
+     "why": "The ring where the ball meets the flat world starts as a point and grows to the ball's full width.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "How could a flat being find out that a third direction exists, without ever going up?",
+     "lines": 3,
+     "a": "She would see slices of a visiting ball appear from nowhere, grow and vanish. She could work out that something moves in a direction she cannot reach.",
+     "why": "A good answer says that the flat being would see slices appearing and disappearing, and puzzle over them.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A tesseract has 8 cubes making up its sides.",
+     "a": true,
+     "why": "True. It has 8 cubes, as a cube has 6 squares and a square has 4 edges.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "Each of your eyes receives a ____ picture, and your brain builds the depth.",
+     "a": [
+      "flat",
+      "two-dimensional"
+     ],
+     "why": "The retina is a thin sheet. Depth is built from the differences between the two flat pictures.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Is time a fourth dimension?",
+     "views": [
+      {
+       "who": "Hermann Minkowski",
+       "says": "Every event needs three numbers for where and one for when, so space and time make one four-dimensional whole."
+      },
+      {
+       "who": "Physicists such as Lee Smolin",
+       "says": "Time flows and has a direction, and space does not. Treating time as another dimension may hide what is most important about it."
+      }
+     ],
+     "ask": "In what ways is time like a dimension, and in what ways is it not?",
+     "a": "Answers vary. No view is marked right. A good answer says time is a number needed to fix an event, but you can go back along a road and not back to yesterday.",
+     "why": "Both views agree about the mathematics and disagree about what it tells us. Science cannot yet say what time is.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "An ant can walk along a clothesline and round the rope. What does this suggest?",
+     "opts": [
+      "The clothesline has no width",
+      "The ant is too small to count",
+      "A direction could be curled up too small to see"
+     ],
+     "a": 2,
+     "why": "From far away the clothesline is a line, and up close it has a round surface. An extra dimension could be hidden in the same way.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a cube as two overlapping squares with the corners joined, and count the lines.",
+     "a": "Two squares, shifted, with 4 lines joining the matching corners. The count is 4 + 4 + 4 = 12 lines.",
+     "why": "The drawing is a flat shadow of a cube. It still has 12 edges.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each person to their idea.",
+     "pairs": [
+      [
+       "Alicia Boole Stott",
+       "cardboard models of the slices of four-dimensional shapes"
+      ],
+      [
+       "Charles Wheatstone",
+       "two flat drawings make a person see a solid"
+      ],
+      [
+       "Benoit Mandelbrot",
+       "a coastline has a dimension between 1 and 2"
+      ],
+      [
+       "Theodor Kaluza",
+       "a curled-up extra dimension of space"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each of these people showed a way of thinking about dimensions beyond everyday ideas.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A phone needs signals to find where it is and the time. How many numbers does it solve for?",
+     "a": "4",
+     "why": "Three numbers for the place and one for the time.",
+     "outcome": 1
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Beyond the cube (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks for harder counts and weighs views on questions that are still open.",
+   "items": [
+    {
+     "t": "count",
+     "p": "A tesseract has 24 faces and 32 edges. Twice the faces plus the edges gives how many faces for a 5-D cube?",
+     "a": "80",
+     "why": "Twice 24 is 48, and 48 plus 32 is 80.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "In the cube-in-a-cube model, why are 8 short sticks needed to join the cubes?",
+     "lines": 3,
+     "a": "Each of the 8 corners of the small cube must be joined to its matching corner on the big cube, one stick for each. This is the same as joining a cube to its copy.",
+     "why": "A strong answer says there is one stick for each pair of matching corners, and that this is what the sliding recipe does.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why must the new direction be at a right angle to all the old directions?",
+     "opts": [
+      "Because right angles are lucky",
+      "Otherwise the slide makes no new dimension",
+      "Because the sticks would be too long"
+     ],
+     "a": 1,
+     "why": "Sliding along an old direction only lengthens the shape. A new direction adds a new dimension.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Is the tesseract real, or only an idea?",
+     "views": [
+      {
+       "who": "Plato and mathematicians such as Kurt Gödel and Roger Penrose",
+       "says": "Mathematicians in different places found the same shapes without knowing of each other, which feels like discovery."
+      },
+      {
+       "who": "Mathematicians such as Reuben Hersh",
+       "says": "Mathematics is a human activity like a language with rules, and two people following the same rules reach the same result."
+      }
+     ],
+     "ask": "Which view do you find more convincing, and why?",
+     "a": "Answers vary. No view is marked right, because philosophers have argued about it for centuries.",
+     "why": "Both views explain why different people reach the same shapes. A good answer gives a reason that does not just assume its conclusion.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? A bead on a wire, a train, a kite on a taut string, a lift.",
+     "a": "The kite on a taut string, which needs 2 numbers. The others need 1.",
+     "why": "The kite sits on the skin of a ball whose size is set by the string, so its place needs two angles.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A drone's place needs 3 numbers and its tilt needs 3 more. How many numbers fix the drone?",
+     "a": "6",
+     "why": "3 + 3 = 6.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A cube casts a six-sided shadow when it is held in which way?",
+     "opts": [
+      "With one face towards the torch",
+      "With one edge flat on the wall",
+      "With one corner pointing at the torch"
+     ],
+     "a": 2,
+     "why": "A face-on cube gives a square. A corner-first cube gives a six-sided outline.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "If light were 8 times weaker at twice the distance, space would have four large dimensions.",
+     "a": true,
+     "why": "True. With four dimensions of space there is more room to spread, so it would be 8 times weaker at twice the distance.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "A friend says tests prove there is no fourth dimension of space. What is missing from the claim?",
+     "lines": 3,
+     "a": "The tests rule out large extra dimensions. Very small curled-up ones, smaller than the distances tested, have not been ruled out, and none has been found.",
+     "why": "A strong answer says what the tests can and cannot show.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Tests show gravity fades the three-dimensional way down to 0.05 millimetres. What can they not rule out?",
+     "opts": [
+      "Extra dimensions curled up smaller than that",
+      "Any extra dimension of any size",
+      "That gravity exists"
+     ],
+     "a": 0,
+     "why": "The tests reach only to a certain distance. Smaller curled-up dimensions would not show.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "How many numbers fix a point on the skin of a ball, such as the Earth's surface?",
+     "a": "2",
+     "why": "Latitude and longitude. The surface has two dimensions though the ball has three.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each fact into the cube or the tesseract.",
+     "cats": [
+      "Cube",
+      "Tesseract"
+     ],
+     "items": [
+      [
+       "8 corners",
+       "Cube"
+      ],
+      [
+       "16 corners",
+       "Tesseract"
+      ],
+      [
+       "12 edges",
+       "Cube"
+      ],
+      [
+       "32 edges",
+       "Tesseract"
+      ],
+      [
+       "24 square faces",
+       "Tesseract"
+      ],
+      [
+       "6 square faces",
+       "Cube"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each new shape doubles the corners and gets more edges and faces by the rule.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each thing to how many numbers fix it.",
+     "pairs": [
+      [
+       "a colour on a phone screen, from red, green and blue",
+       "3"
+      ],
+      [
+       "a robot arm with six joints",
+       "6"
+      ],
+      [
+       "a seat in a cinema hall on one floor",
+       "2"
+      ],
+      [
+       "a meeting, with place and time",
+       "4"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each number is one separate thing that can change without changing the others.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw five slices that a flat being sees when a ball passes through, in order.",
+     "a": "A dot, a small circle, a big circle as wide as the ball, a small circle and a dot.",
+     "why": "The slices start as a point, grow, shrink and vanish.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Some people said in the 1870s that spirits in a fourth dimension untie knots. What did tests find?",
+     "opts": [
+      "The spirits were confirmed",
+      "Knots cannot be untied",
+      "Trickery. A possibility in mathematics is not something seen"
+     ],
+     "a": 2,
+     "why": "Tests found tricks. A shape that fits in mathematics does not show that a real fourth direction exists.",
+     "outcome": 6
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Which is the best test for how many dimensions a space has?",
+   "opts": [
+    "Count the names we have for directions",
+    "Count the separate numbers needed to say where a point is",
+    "Count the corners of a cube"
+   ],
+   "a": 1,
+   "why": "Ten directions can be named, and all of them can be made from three. The count of numbers needed is what stays the same.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A cinema seat is found by its row and seat number. How many dimensions does the seating plan have?",
+   "opts": [
+    "1",
+    "3",
+    "2"
+   ],
+   "a": 2,
+   "why": "Two numbers fix a seat, so the plan is two-dimensional. A third number would be needed only if the cinema had more floors.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A sailor on the open sea knows her latitude and longitude. Why are two numbers enough?",
+   "opts": [
+    "The sea's surface has two dimensions",
+    "The sea has no depth at all",
+    "She can only move north"
+   ],
+   "a": 0,
+   "why": "Her position on the surface needs two numbers. A diver would need a third, depth.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why can't you make a cube by sliding a square along the table?",
+   "opts": [
+    "The square is too thin",
+    "Cubes cannot be made from squares",
+    "It needs a new direction, and the table has none"
+   ],
+   "a": 2,
+   "why": "A cube needs the square to move at a right angle to both of its directions, which means lifting it.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A friend says a tesseract has 12 corners, because 8 plus 4. What shows the mistake?",
+   "opts": [
+    "Each slide doubles the corners, so 8 doubled is 16",
+    "A tesseract has 8 corners",
+    "A square has 4 corners"
+   ],
+   "a": 0,
+   "why": "Each slide copies the shape, so the corners double. Adding 4 would not copy every corner.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A cube made of sticks has 12 sticks. For a tesseract's cube-inside-a-cube, how many more sticks join the two cubes?",
+   "opts": [
+    "4",
+    "8",
+    "12"
+   ],
+   "a": 1,
+   "why": "Each of the 8 corners of the small cube is joined to its copy. That makes 12 + 12 + 8 = 32 edges.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A cube has 12 edges and 8 corners. Twice the edges plus the corners gives how many edges for a tesseract?",
+   "opts": [
+    "32",
+    "24",
+    "40"
+   ],
+   "a": 0,
+   "why": "Twice 12 is 24, plus 8 is 32. 24 forgets the joining sticks.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A shadow on the wall is a circle. What can you say about the thing that cast it?",
+   "opts": [
+    "It must be a ball",
+    "It must be a flat circle",
+    "It could be a ball, a coin or a plate"
+   ],
+   "a": 2,
+   "why": "Different solids can cast the same shadow. A shadow has lost one direction.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why is a cube inside a cube called a shadow of a tesseract?",
+   "opts": [
+    "It is the shadow of a real tesseract in a torch beam",
+    "A three-dimensional picture of a four-dimensional shape",
+    "It has exactly the same shape"
+   ],
+   "a": 1,
+   "why": "A shape with one fewer dimension cannot show everything about the original, just as a flat shadow cannot show a solid.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A ball passes through a flat world. What does a flat being see?",
+   "opts": [
+    "A whole ball",
+    "A circle that never changes",
+    "A point that grows into a circle, then shrinks and vanishes"
+   ],
+   "a": 2,
+   "why": "The flat being meets only the slice that touches the flat world, so the circle changes with time.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Light from a lamp is 8 times weaker at twice the distance. What would that suggest about space?",
+   "opts": [
+    "It has three large dimensions",
+    "It has four large dimensions",
+    "It has two large dimensions"
+   ],
+   "a": 1,
+   "why": "Four times weaker is the three-dimensional rule. Eight times weaker would need a fourth large dimension to spread into.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Someone says that no extra dimensions of space can exist because we cannot point in one. What is the best reply?",
+   "opts": [
+    "Only large ones are ruled out. Tiny curled-up ones might exist",
+    "They are certainly correct",
+    "Tests have proved a fourth dimension exists"
+   ],
+   "a": 0,
+   "why": "Light and gravity tests show three large dimensions. Smaller ones could be hidden, and none has been found.",
+   "outcome": 6
+  }
+ ],
+ "applications": [
+  {
+   "text": "Maps, GPS and delivery apps use two numbers for a place on the ground and a third for height. A phone needs at least four satellites to fix its place, because time is a fourth number to find.",
+   "art": "A phone showing a map pin with four satellites above."
+  },
+  {
+   "text": "Computer games and films store every object as three position numbers and then flatten the scene onto the two dimensions of a screen many times a second.",
+   "art": "A 3D shape on a screen drawn as a flat picture."
+  },
+  {
+   "text": "Engineers use frames of triangles in bridges, cranes and bicycles, because a triangle cannot slant. They count how many sticks a frame needs to stay stiff.",
+   "art": "A bridge made of triangles over a river."
+  },
+  {
+   "text": "Doctors use CT scans, which take many flat pictures of slices of the body and put them together into a three-dimensional view. This is the reverse of a shadow.",
+   "art": "A series of flat slices stacked into a solid shape."
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Look at a kolam on the floor. Notice that each line is made of rice flour with a width and a height. Ask how many numbers say where one dot is on the floor.",
+   "art": "A kolam with a finger pointing at a dot and the number 2."
+  },
+  {
+   "text": "Find a street map or a phone map. Notice that two numbers, a street name and a house number, say where a place is. Ask what a third number would be in a tall building.",
+   "art": "A map pin with a street and a floor number."
+  },
+  {
+   "text": "On a sunny wall, look at the shadow of a chair or a tree. Notice that a different time of day gives a different shadow of the same thing. Never look at the Sun.",
+   "art": "A chair with a long morning shadow and a short noon shadow on a wall."
+  },
+  {
+   "text": "On a train timetable, find the number of stations and the time of departure. Notice that a train's place and time make a pair, and that each train journey has a place and a time.",
+   "art": "A train timetable with columns for stations and times."
+  }
+ ],
+ "ask_kids": [
+  "How many numbers would you need to tell a friend exactly where your favourite place in the house is?",
+  "Which is easier to draw, a cube or a flat square? What is lost when you draw a cube on paper?",
+  "If you could add a fourth direction to the room, what would you want to be able to do?"
+ ],
+ "jokes": [
+  {
+   "j": "How many dimensions does a bad joke have?",
+   "a": "Zero. It has no point."
+  },
+  {
+   "j": "Why did the student bring a ladder to maths class?",
+   "a": "She heard the lessons were on a higher level."
+  },
+  {
+   "j": "A teacher asks, 'How many sides does a circle have?' What does Meena answer?",
+   "a": "'Two. An inside and an outside.'"
+  },
+  {
+   "j": "Why can you never find a tesseract at a party?",
+   "a": "There is no room for it."
+  },
+  {
+   "j": "What did the flat visitor say when the ball went through Flatland?",
+   "a": "'It came from nowhere, grew, shrank and vanished, just like my pocket money.'"
+  },
+  {
+   "j": "Why was the one-eye pencil test so funny?",
+   "a": "Everyone missed the point."
+  },
+  {
+   "j": "What is the best thing to do with a cube of jaggery?",
+   "a": "Count its 12 edges before it disappears."
+  },
+  {
+   "j": "What is flat, has no thickness and is great at hide and seek?",
+   "a": "A sheet of paper seen edge-on."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A line has 2 corners and 1 edge. A square has 4 corners and 4 edges. A cube has 8 corners and 12 edges. Use 'corners double, edges are twice the old edges plus the old corners' to find the corners and edges of a 5-dimensional cube.",
+   "answer": "32 corners and 80 edges.",
+   "explain": "A tesseract has 16 corners and 32 edges. Corners: 2 times 16 is 32. Edges: 2 times 32 is 64, plus 16 is 80.",
+   "math_unit": "math.shapes-3d.faces-edges-vertices.L4",
+   "how": "e1",
+   "context": "This problem uses the counting rule that you found in the stick model and takes it one step further.",
+   "why_maths": "A rule that works for three cases can predict a fourth case that nobody can build. This is how mathematicians explore shapes in more dimensions."
+  },
+  {
+   "problem": "Light from a lamp is 100 units bright at 1 metre. At 2 metres, in three dimensions, it is 4 times weaker. How bright is it at 2 metres, and how bright would it be if space had four dimensions and the light were 8 times weaker?",
+   "answer": "25 units in three dimensions and 12.5 units in four.",
+   "explain": "100 divided by 4 is 25. 100 divided by 8 is 12.5.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem uses the fading of light with distance to see how it would differ with more dimensions.",
+   "why_maths": "Comparing how fast a quantity weakens tells us how many dimensions the space has."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.space-time.L4",
+  "title": "Tick, Trickle, Turn",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "What is a tesseract, the four-dimensional cube?",
+   "channel": "an educational channel",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the cube-in-a-cube shadow turn and the rule for corners and edges drawn.",
+   "check": "Id still to find. Check the title and channel match before use. A parent should preview it."
+  },
+  {
+   "title": "Flatland: a story about a flat world",
+   "channel": "an educational channel",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the sphere's visit to Flatland acted out.",
+   "check": "Id still to find. Check the title and channel match before use. A parent should preview it."
+  },
+  {
+   "title": "How your two eyes make depth",
+   "channel": "an educational channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how the brain builds depth from two flat pictures.",
+   "check": "Id still to find. Check the title and channel match before use. A parent should preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-sticks",
+   "item": "Thin sticks: coconut-leaf broomsticks, ice-cream sticks or bamboo skewers",
+   "kind": "material",
+   "why": "For the stick-and-dough shapes and the frame challenge. A pack of ice-cream sticks costs about ₹30 to ₹60, and broomsticks come free from an old broom.",
+   "url": "https://www.amazon.in/s?k=ice+cream+sticks+wooden+craft",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Instead, cut straws or rolled paper tubes, or use thin coconut-leaf broomsticks from an old broom. A grown-up cuts them to length and blunts the ends."
+  },
+  {
+   "id": "b-modelling-clay",
+   "item": "Modelling clay or plasticine (optional)",
+   "kind": "material",
+   "why": "A steadier choice than atta dough for the joints. About ₹60 to ₹150 for a pack.",
+   "url": "https://www.amazon.in/s?k=modelling+clay+kids+non+toxic",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Instead, use stiff atta dough, with a pinch of salt. Do not eat it, and bin what is left."
+  },
+  {
+   "id": "b-torch",
+   "item": "A small battery torch",
+   "kind": "tool",
+   "why": "For the shadow activity. About ₹100 to ₹250.",
+   "url": "https://www.amazon.in/s?k=small+led+torch+battery",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Instead, use the torch on a phone. Do not use a lamp with a flame."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler with millimetres",
+   "kind": "tool",
+   "why": "For measuring the sticks and the rings. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=ruler+30+cm+wooden",
+   "used_in": [
+    "e1",
+    "a3",
+    "ch1"
+   ],
+   "plan": "Instead, mark a strip of paper every centimetre by copying a school ruler."
+  },
+  {
+   "id": "b-squared-paper",
+   "item": "Squared paper, 4 sheets",
+   "kind": "material",
+   "why": "For the net project and for drawing cubes. A maths notebook with squares costs about ₹30 to ₹80.",
+   "url": "https://www.amazon.in/s?k=graph+paper+notebook+1+cm",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Instead, rule 1 centimetre squares on plain paper with a ruler."
+  },
+  {
+   "id": "b-printing",
+   "item": "Printing for the game cards",
+   "kind": "service",
+   "why": "The 24 cards, the four labels and the score sheet fit on 3 pages. A stationery shop charges about ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=a4+card+sheet+printing",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Instead, copy each card by hand onto a paper slip."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "How many corners and edges does a cube have?",
+   "a": "8 corners and 12 edges."
+  },
+  {
+   "q": "What is a shadow?",
+   "a": "A dark picture of a solid, made when light is blocked. It has one dimension fewer than the solid."
+  },
+  {
+   "q": "Can you point in a fourth direction at a right angle to forward, left and up?",
+   "a": "No. Nobody can, which is why we say space has three dimensions."
+  },
+  {
+   "q": "Which has more dimensions, a table's top or the room's air?",
+   "a": "The air has 3 dimensions and the table's top has 2."
+  },
+  {
+   "q": "Which two eyes' pictures does your brain use to find depth?",
+   "a": "The slightly different flat pictures from each of your two eyes."
+  },
+  {
+   "q": "What did Alicia Boole Stott build to show four-dimensional shapes?",
+   "a": "Cardboard models of their slices."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "a1",
+   "a2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "a3",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

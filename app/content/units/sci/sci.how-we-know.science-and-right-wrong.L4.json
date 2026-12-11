@@ -503,7 +503,7 @@
   "note": "A made-up story set in Mysuru, Karnataka. The children, Shanthi akka and the institute are imagined. What is real: insulin was first taken from the bodies of pigs and cattle and, since the 1980s, has been made by bacteria and yeast who carry the human gene for insulin. Mouse pain is scored from the face and body, laboratory committees ask for fewer animals, and laboratory mice are handled in tunnels or cupped hands. What a mouse experiences, nobody knows.",
   "text": [
    "On the steps of the Mysuru flats, Meenakshi and Joseph were having the worst argument of their friendship. Meenakshi was nine and Joseph was ten.",
-   "It had started with a school debate. The topic was 'Medicines should not be tested on animals', and Meenakshi had been given the 'for' side. She had read for three evenings. 'They are someone,' she said now. 'A mouse has a face. A mouse feels pain. Nobody asks the mouse.'",
+   "It had started with a school debate. The debate was 'Medicines should not be tested on animals', and Meenakshi had been given the 'for' side. She had read for three evenings. 'They are someone,' she said now. 'A mouse has a face. A mouse feels pain. Nobody asks the mouse.'",
    "Joseph pulled a small blue pen from his pocket. It was not for writing. He used it four times a day to give himself insulin, because his body had stopped making its own when he was six. 'This was worked out on dogs,' he said. 'A hundred years ago. If nobody had done that, I would not be sitting here. So what should I say in your debate?'",
    "Neither of them had an answer to the other. That was what made it the worst argument.",
    "Shanthi akka came down the stairs with her tiffin bag. She lived on the second floor and worked at the research institute near the hill. Everybody thought she was a scientist. She always said, 'No. I am the one who looks after the animals.'",
@@ -669,7 +669,2188 @@
    "Recombinant insulin made by bacteria since about 1978 and sold from 1982. Insulin first worked out on dogs in Toronto in 1921."
   ],
   "flashcard_words": [
-   "value", "dilemma", "evidence", "medicine trial", "volunteer", "consent", "informed consent", "ethics committee", "pain sensor", "grimace scale", "consciousness", "replace", "reduce", "refine", "the three Rs", "organ on a chip", "gene", "DNA", "selective breeding", "genetic modification (GM)", "Bt cotton", "bacterium", "protein", "resistance", "gene editing", "CRISPR", "precautionary principle", "citizens' jury", "purva paksha", "anekantavada", "insulin", "vaccine", "species"
+   "value",
+   "dilemma",
+   "evidence",
+   "medicine trial",
+   "volunteer",
+   "consent",
+   "informed consent",
+   "ethics committee",
+   "pain sensor",
+   "grimace scale",
+   "consciousness",
+   "replace",
+   "reduce",
+   "refine",
+   "the three Rs",
+   "organ on a chip",
+   "gene",
+   "DNA",
+   "selective breeding",
+   "genetic modification (GM)",
+   "Bt cotton",
+   "bacterium",
+   "protein",
+   "resistance",
+   "gene editing",
+   "CRISPR",
+   "precautionary principle",
+   "citizens' jury",
+   "purva paksha",
+   "anekantavada",
+   "insulin",
+   "vaccine",
+   "species"
   ]
- }
+ },
+ "terms": [
+  {
+   "term": "Evidence",
+   "meaning": "Evidence is what we see, measure or are told that gives a reason to believe a claim.",
+   "example": "A thermometer reading of 38 degrees is evidence that a child has a fever.",
+   "art": "A thermometer beside a child with a hand on her forehead."
+  },
+  {
+   "term": "Value",
+   "meaning": "A value is something a person or a group cares about and tries to protect, such as health, fairness or the lives of other beings.",
+   "example": "A family that never wastes water holds the value of care for what is shared.",
+   "art": "Three hands each holding a card marked health, fairness and kindness."
+  },
+  {
+   "term": "Dilemma",
+   "meaning": "A dilemma is a hard choice where each option protects one thing you care about and harms another.",
+   "example": "Stay and finish a game, or leave early to help a friend who fell. Each choice costs something.",
+   "art": "A girl at a fork in a path, with a game on one side and a friend on the other."
+  },
+  {
+   "term": "Medicine trial",
+   "meaning": "A medicine trial is a planned test of a new medicine, in steps, to find out if it works and if it is safe.",
+   "example": "A group of adult volunteers takes a new syrup and another group takes a look-alike syrup with no medicine, and doctors compare the two groups.",
+   "art": "Two rows of volunteers with cups and a doctor writing on a clipboard."
+  },
+  {
+   "term": "Volunteer",
+   "meaning": "A volunteer is a person who freely chooses to take part, and who can stop at any time.",
+   "example": "An adult who signs up for a medicine trial after reading how it works is a volunteer.",
+   "art": "A person at a table signing a form with a pen."
+  },
+  {
+   "term": "Consent",
+   "meaning": "Consent means saying yes freely to something that will happen to you.",
+   "example": "Asking a friend before you borrow a pencil is a small kind of consent.",
+   "art": "A girl holding out a pencil and nodding."
+  },
+  {
+   "term": "Informed consent",
+   "meaning": "Informed consent is a yes that comes after you are told what will happen and what could go wrong, and a no is allowed.",
+   "example": "A volunteer for a medicine trial hears the risks, then decides. Someone who cannot decide for themselves needs a trusted person to speak for them.",
+   "art": "A doctor showing a page of risks to a person who is reading it."
+  },
+  {
+   "term": "Ethics committee",
+   "meaning": "An ethics committee is a group that reads a plan for a test and asks if it is fair and if the harm is as small as it can be.",
+   "example": "Before a laboratory may use mice, a committee reads the plan and can send it back.",
+   "art": "Five people around a table reading a plan with a pen."
+  },
+  {
+   "term": "Pain sensor",
+   "meaning": "A pain sensor is a nerve ending in the body that sends a signal when something might harm the body.",
+   "example": "The sensors in your fingertip fire when you touch something sharp, and you pull your hand away.",
+   "art": "A fingertip with tiny lines running to a nerve."
+  },
+  {
+   "term": "Grimace scale",
+   "meaning": "A grimace scale is a score sheet for the signs of pain on a face, such as narrowed eyes and flat ears.",
+   "example": "Laboratory carers look at a mouse face and score the eyes, nose, cheeks, ears and whiskers from 0 to 2.",
+   "art": "A mouse face drawn twice, one calm and one with narrowed eyes and flat ears."
+  },
+  {
+   "term": "Consciousness",
+   "meaning": "Consciousness is the fact of having experience, of there being something it is like to be you. Science has no final definition of it.",
+   "example": "You know what a mango tastes like to you. Nobody can say for sure what it tastes like to a squirrel.",
+   "art": "A child and a squirrel looking at the same mango."
+  },
+  {
+   "term": "Replace",
+   "meaning": "Replace is the first R: use a method with no animals when it can answer the question.",
+   "example": "Testing a skin cream on skin grown in a dish replaces testing on a rabbit.",
+   "art": "A dish of grown cells next to a rabbit with a cross over the rabbit."
+  },
+  {
+   "term": "Reduce",
+   "meaning": "Reduce is the second R: plan the test so that the fewest animals give a clear answer.",
+   "example": "If a plan asks for 200 mice and a careful sum shows 80 will do, the plan is cut to 80.",
+   "art": "A cage with fewer mice, and a sum on paper."
+  },
+  {
+   "term": "Refine",
+   "meaning": "Refine is the third R: change the method so that the animals feel as little pain and fear as possible.",
+   "example": "Holding a mouse in a tunnel and not by the tail, and giving pain relief, are refinements.",
+   "art": "A hand holding out a tunnel to a mouse."
+  },
+  {
+   "term": "The three Rs",
+   "meaning": "The three Rs are replace, reduce and refine: three questions to ask before any test on animals.",
+   "example": "A committee asks: can this be done without animals, with fewer, or with less pain?",
+   "art": "Three letter Rs in a row, each with a small drawing."
+  },
+  {
+   "term": "Organ on a chip",
+   "meaning": "An organ on a chip is a small plastic device with living human cells in tiny channels that copy part of an organ, such as a lung.",
+   "example": "Scientists test if a medicine harms a lung by running it over a lung on a chip.",
+   "art": "A clear chip the size of a thumb with two channels and a cell layer between them."
+  },
+  {
+   "term": "Gene",
+   "meaning": "A gene is an instruction written in DNA for making one part of a living body, such as a protein.",
+   "example": "One gene in a cotton plant helps to make the plant's fibres.",
+   "art": "A strand with one stretch coloured to show a single gene."
+  },
+  {
+   "term": "DNA",
+   "meaning": "DNA is a long molecule inside cells that holds the genes, the instructions for building and running a living being.",
+   "example": "Every cell in your body carries your DNA, and seeds carry the DNA of the plant that grows from them.",
+   "art": "A twisted ladder shape drawn inside a cell."
+  },
+  {
+   "term": "Protein",
+   "meaning": "A protein is a molecule that does a job in a cell, such as building a part, carrying a message or speeding up a change.",
+   "example": "Insulin is a protein that helps the body to use sugar from food.",
+   "art": "A string of beads folded into a lump."
+  },
+  {
+   "term": "Selective breeding",
+   "meaning": "Selective breeding is choosing which plants or animals to keep seed or young from, over many years, so that wanted features become common.",
+   "example": "Farmers who saved seed from the sweetest and tallest millet plants, year after year, slowly changed the crop.",
+   "art": "Three rows of grain plants, each taller than the last."
+  },
+  {
+   "term": "Genetic modification (GM)",
+   "meaning": "Genetic modification is moving one chosen gene directly into a living being in a laboratory, often from another species. A crop changed this way is a GM crop.",
+   "example": "Bt cotton has a gene from a soil bacterium who makes a protein that harms cotton bollworms.",
+   "art": "A gene drawn as a small piece moved by tweezers from one cell to another."
+  },
+  {
+   "term": "Bacterium",
+   "meaning": "A bacterium is a living being with one cell, too small to see without a microscope. Many bacteria are harmless and some do useful work.",
+   "example": "Bacteria who live in curd turn milk into curd.",
+   "art": "A magnified bacterium drawn as a small capsule with wavy hairs."
+  },
+  {
+   "term": "Bt cotton",
+   "meaning": "Bt cotton is cotton with a gene from a soil bacterium called Bacillus thuringiensis, so the plant makes a protein that harms bollworm caterpillars.",
+   "example": "In India, Bt cotton has been grown since 2002 and now covers most cotton fields.",
+   "art": "A cotton plant with a bollworm caterpillar and a small bacterium next to the plant."
+  },
+  {
+   "term": "Resistance",
+   "meaning": "Resistance is when a living being, such as a pest or a germ, survives something that used to harm them, and their young inherit it.",
+   "example": "Some pink bollworm caterpillars survived the Bt protein, and their young survived too, so it stopped working as well.",
+   "art": "Two caterpillars on a cotton boll, one marked with a shield."
+  },
+  {
+   "term": "Gene editing",
+   "meaning": "Gene editing is changing a few letters of a living being's own DNA at a chosen place, without adding a gene from another species.",
+   "example": "Scientists in India have made rice with a small edit that changes how the plant uses water.",
+   "art": "Scissors at one spot on a DNA strand with a small gap."
+  },
+  {
+   "term": "CRISPR",
+   "meaning": "CRISPR is a gene-editing tool that finds one place in DNA and cuts there. It was shown to work in 2012 by Jennifer Doudna and Emmanuelle Charpentier.",
+   "example": "CRISPR started as a way bacteria defend themselves from viruses.",
+   "art": "A molecule shaped like scissors guided by a short strand to a place on DNA."
+  },
+  {
+   "term": "Precautionary principle",
+   "meaning": "The precautionary principle says that when an action might do serious harm that cannot be undone, we should be careful even before the harm is proved.",
+   "example": "A town waits for a study before it releases a new kind of fish into a lake.",
+   "art": "A person pressing a pause button before a lake."
+  },
+  {
+   "term": "Citizens' jury",
+   "meaning": "A citizens' jury is a group of ordinary people who hear experts and then give their own view on a hard choice.",
+   "example": "In 2001 in Andhra Pradesh a jury of small farmers, many of them women, gave their view on the future of farming.",
+   "art": "A circle of people on mats listening to a speaker."
+  },
+  {
+   "term": "Purva paksha",
+   "meaning": "Purva paksha is an old Indian way of debating: you first state the other side's view, as well as they would, and only then answer it.",
+   "example": "A debater says, 'Here is the best reason on the other side,' before giving her own.",
+   "art": "Two debaters, with the first holding up a card with the other side's words."
+  },
+  {
+   "term": "Anekantavada",
+   "meaning": "Anekantavada is an idea from the Jain tradition that the truth has many sides, and that each view shows one side.",
+   "example": "The story of blind men and an elephant is often told to explain it, because each touches only one part.",
+   "art": "Several hands touching different parts of one elephant."
+  },
+  {
+   "term": "Insulin",
+   "meaning": "Insulin is a protein made by the body that helps cells use sugar. Some people need to take it as a medicine.",
+   "example": "Today insulin for medicine is made in tanks by bacteria and yeast that were given the human gene.",
+   "art": "A steel tank with tiny bacteria drawn inside."
+  },
+  {
+   "term": "Vaccine",
+   "meaning": "A vaccine is a medicine that teaches the body to defend itself against a germ before the germ arrives.",
+   "example": "Children get vaccines at a health centre so that their bodies are ready for measles.",
+   "art": "A child being given a vaccine by a health worker."
+  },
+  {
+   "term": "Species",
+   "meaning": "A species is a kind of living being, such as the Indian peafowl or the rice plant, whose members can have young together.",
+   "example": "A mouse and a rat are different species.",
+   "art": "Two similar animals side by side with a label for each."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Same Facts Test: do the same facts give everyone the same choice?",
+   "mins": 35,
+   "days": 1,
+   "context": "In this test your family reads the same case card and each person secretly chooses. You then find out which disagreements a fact could settle and which come from what each person cares about most.",
+   "question": "If everyone reads exactly the same facts about a hard choice, will everyone make the same choice? And when they differ, is it because of a fact or because of what matters most to them?",
+   "predict": "Before you read the case, guess. Will everyone choose the same option? If not, will the facts or the things people care about explain the difference? Say why you think so.",
+   "fair_test": "Everyone reads the same case card, with the same six facts, at the same time. Everyone writes a slip alone, before anyone speaks, so that nobody copies. The new fact is read out only after the slips are compared. The test needs at least two people, and three or four give more to compare. Others can join by phone.",
+   "results_table": [
+    "Person",
+    "Option chosen (A, B or C)",
+    "The one thing that mattered most to me",
+    "Disagreement is about: a fact we could check, or what matters most"
+   ],
+   "materials": [
+    {
+     "item": "paper, one sheet for each person plus one for the family list",
+     "qty": 1
+    },
+    {
+     "item": "pencils",
+     "qty": 1
+    },
+    {
+     "item": "a second sheet to rule into two columns",
+     "qty": 1
+    },
+    {
+     "item": "two or more people, in the room or on the phone",
+     "qty": 1
+    }
+   ],
+   "record": "Keep the slips and the family list. On the list, write every being the choice touches, and circle the ones who were at your table. Then write three sentences: what I thought would happen, what I saw, and why it happened.",
+   "setup": [
+    {
+     "art": "Family members sitting round a table with one case card in the middle and a slip of paper and a pencil each.",
+     "caption": "1. Read the case card together. Then each person writes a slip alone and folds it."
+    },
+    {
+     "art": "Folded slips opened in a row on a table with two columns drawn on a big sheet.",
+     "caption": "2. Open the slips together. Put each disagreement in one of two columns."
+    },
+    {
+     "art": "A big sheet with a long list of beings and a few circled at the top.",
+     "caption": "3. List everyone the choice touches. Circle those who were at your table."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Read the case card aloud. Title: The Marsh Road. This case is made up. The town of Thenpuram has a hospital on the far side of a marsh. Option A: build a short raised road across the marsh. Option B: raise and widen the old road around the marsh so that it never floods. Option C: wait one year for a study of the marsh and change nothing until then. Fact 1: On the old road the trip to the hospital takes 50 minutes, and the road floods for about 10 days each monsoon. Fact 2: The short road would make the trip 20 minutes, and it would stay open in floods. Fact 3: Each winter about 3,000 birds of many kinds rest and feed in the marsh, and so do fish and frogs. Fact 4: A raised road with tunnels under it lets some animals cross. Nobody has counted how many kinds would stay. Fact 5: The short road takes two years to build. Raising and widening the old road costs about twice as much and takes four years. Fact 6: Some 300 families fish in the marsh and sell their catch in the town market.",
+     "say": "This case is made up. Listen to all six facts. Then think about which option you would choose and why. Do not talk yet.",
+     "kid": "Listen to the six facts. Think alone. Do not talk yet.",
+     "adult": false,
+     "parent": "Read slowly and do not add anything. The case is balanced so that disagreement is likely. If a child asks what a hard word means, explain the word only and never the answer."
+    },
+    {
+     "id": "s2",
+     "mins": 4,
+     "do": "Give each person a slip of paper. Each writes the option they choose, A, B or C. Then each writes one sentence: The one thing that mattered most to me was. Fold the slip. Nobody talks until every slip is folded.",
+     "say": "Choose on your own. Write your option, and the one thing that mattered most to you. Fold the slip.",
+     "kid": "Write your option. Write the one thing that mattered most. Fold the slip.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do we write the slips alone and fold them?",
+       "good": [
+        "So that nobody copies or changes a choice after hearing someone else."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "mins": 4,
+     "do": "Open the slips together and read them out. Count how many chose each option. Write each person's choice and deciding value in the results table.",
+     "say": "Look at the slips. Did everyone choose the same? What did people say mattered most?",
+     "kid": "Open the slips. Count each option. Write them in the table.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which of you chose differently? What did each of you care about most?",
+       "good": [
+        "Names two different things, such as time, cost, the birds or the fishing families."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "mins": 3,
+     "do": "Do this step only if every slip chose the same option. Each person now argues for a different option for two minutes. Then read the second case card aloud. Read the second case card aloud. Title: The Beach Lights. This case is made up. A coastal town has a beach road that is dark at night. Option A: lights all night, all year. Option B: no lights. Option C: low amber lights, switched off in the months when turtles nest. Fact 1: Four people tripped into the drain beside the dark road last year. Fact 2: Olive ridley turtles nest on the beach each winter, and baby turtles find the sea by moving towards the brightest horizon. Lights on land can lead them the wrong way. Fact 3: Two hundred nests are laid on this beach in a year. Fact 4: Low amber lights confuse hatchlings less, but nobody has tested them on this beach. Fact 5: Lights all night cost about Rs 40,000 a year. Switching them off costs nothing. Fact 6: About 40 families live along the road, and some keep small shops open late. Then open the new slips and carry on from step 5.",
+     "say": "If everyone agrees, argue the other side. Then try a new case.",
+     "kid": "Only if all agree: argue another option for two minutes. Then try the Beach Lights card.",
+     "adult": false,
+     "parent": "If your slips already differ, skip this step and use its three minutes for step 5. When everyone chooses the same, that is a result too: it often means the case lacked a value pulling the other way. Say so."
+    },
+    {
+     "id": "s5",
+     "mins": 7,
+     "do": "Rule a sheet into two columns: A fact we could check, and What matters most. Take each disagreement from the table. Ask, could we settle it by finding something out? Write it in the matching column.",
+     "say": "Take one disagreement. Could a fact settle it, or does it come from what matters most?",
+     "kid": "Make two columns. Put each disagreement in one column.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Person one wants the short road. Person two wants to wait. What is the disagreement about?",
+       "good": [
+        "It may be partly a fact (how many kinds of birds would stay) and partly a value (how much a saved hour matters against the birds)."
+       ]
+      },
+      {
+       "q": "Is there a disagreement that no fact could settle?",
+       "good": [
+        "Yes: how much a bird's home counts against a patient's hour is about what matters most."
+       ]
+      }
+     ],
+     "parent": "Many disagreements are mixed. Split them into two lines, one for the part a fact could settle and one for the value."
+    },
+    {
+     "id": "s6",
+     "mins": 6,
+     "do": "On a new sheet, write a list of everyone and everything the choice touches. Include the birds, fish, frogs, the fishing families, patients, drivers and children not yet born. Then circle everyone who was at your table. Keep this list.",
+     "say": "Write a list of everyone the choice touches. Circle those at your table.",
+     "kid": "List everyone the choice touches. Circle those at your table. Keep the list.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many on the list were at the table? How many could not be asked?",
+       "good": [
+        "A few at the table and many more outside it; the birds, fish and frogs could not be asked."
+       ]
+      }
+     ],
+     "parent": "Keep this list. The roots part of this lesson uses it again.",
+     "think": "Who spoke for the ones who could not be asked?"
+    },
+    {
+     "id": "s7",
+     "mins": 6,
+     "do": "Read out one new fact. It comes from a made-up study of a similar marsh. Birds kept coming after a raised road with tunnels was built, but the fish catch fell by about one fifth. Each person says if the fact changes their choice. Then each says if it was a change of fact or a change of what matters. Finish with three sentences: what I think, what I saw, why.",
+     "say": "Does the new fact change your choice? Why, or why not?",
+     "kid": "Hear the new fact. Say if it changes your choice. Write three sentences.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did the new fact change anyone's choice? Which value did it touch?",
+       "good": [
+        "Some people change because it shrinks a worry about birds and grows one about the fishing families, and some do not change, because a different value decided for them."
+       ]
+      }
+     ],
+     "parent": "The test cannot tell us which choice is right. It shows how facts and values work together. Ask what other fact would change each person's mind. A made-up case does not prove how real marshes behave."
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Check or Weigh: a card game with 18 claim cards",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "In this card game you read a question about a hard choice and decide if a test could answer it, if it depends on what matters, or if it is both. It practises the first step of talking well about a hard choice.",
+   "setup": [
+    {
+     "art": "A table with 18 cards in a face-down pile, an empty space for a tricky pile, and a pencil and score sheet.",
+     "caption": "1. Cut out the 18 cards and shuffle them into one pile with the writing face down."
+    },
+    {
+     "art": "Two players, one reading a card and one holding the back of another card to check an answer.",
+     "caption": "2. One player reads a card aloud. The player on their left holds the back and says if the answer matches."
+    },
+    {
+     "art": "A score sheet with a column of ticks for each player.",
+     "caption": "3. Keep every card you earn. Count your cards at the end."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "18 claim cards (front says the question, back says the answer)",
+     "items": [
+      {
+       "f": "Does this new syrup bring a fever down sooner than plain sugar water?",
+       "b": "Check. A trial can answer it. Give the syrup to one group and sugar water to another, then compare the thermometers."
+      },
+      {
+       "f": "Do bees visit the flowers of a changed cotton crop as often as other flowers?",
+       "b": "Check. Count the visits at both fields on the same days, at the same hours."
+      },
+      {
+       "f": "How many mice does a test need to give a clear answer?",
+       "b": "Check. A careful sum can say, from how big a difference the test hopes to see."
+      },
+      {
+       "f": "Can a lung on a chip warn about a harm as well as a mouse can?",
+       "b": "Check. Scientists compare what the chip and the mouse showed with what later happened in people."
+      },
+      {
+       "f": "Does pollen from a changed crop reach wild plants a kilometre away?",
+       "b": "Check. Catch the pollen at measured distances and test it for the gene."
+      },
+      {
+       "f": "Do mice in pain narrow their eyes and pull their ears back?",
+       "b": "Check. Scientists filmed mice before and after a mildly painful event and scored their faces, and the signs were clear."
+      },
+      {
+       "f": "Is a mouse's pain worth a medicine that might help a sick child?",
+       "b": "Weigh. Facts about the pain and the benefit help, but how much each one counts depends on what a person values."
+      },
+      {
+       "f": "Should a farmer be free to save and sow seed from a changed crop?",
+       "b": "Weigh. A test cannot say who should own a seed. It depends on values such as freedom, fairness and payment for inventors."
+      },
+      {
+       "f": "Should the birds of a marsh count when a town plans a road?",
+       "b": "Weigh. Facts say how many birds there are. Whether they count, and how much, is about what matters."
+      },
+      {
+       "f": "Is it fair for experts alone to decide about a new crop?",
+       "b": "Weigh. People disagree about who should decide. Experts know facts, and farmers and eaters live with the result."
+      },
+      {
+       "f": "Is a year of waiting worth the risk of one more flood?",
+       "b": "Weigh. A study can count the floods. How to weigh a flood against more knowledge is about what matters."
+      },
+      {
+       "f": "Is it right to use one being's body to help someone else?",
+       "b": "Weigh. People and traditions answer this in different ways, and a careful person can give a reason for each answer."
+      },
+      {
+       "f": "Should a new rice with one edited gene be sold without a label?",
+       "b": "Both. Check: does the rice differ in anything a test can find? Weigh: do buyers have a right to know how their food was made?"
+      },
+      {
+       "f": "Should this medicine be tested on rabbits before people?",
+       "b": "Both. Check: how often do rabbit results match people, and could cells do the job? Weigh: how much the rabbits' pain counts."
+      },
+      {
+       "f": "Should farmers plant Bt cotton?",
+       "b": "Both. Check: harvests, spraying and the pink bollworm each year. Weigh: the cost of seed, and who carries the loss if a crop fails."
+      },
+      {
+       "f": "Should a town cut a banyan tree to widen a road?",
+       "b": "Both. Check: how many people use the road, and what lives in the tree. Weigh: what the shade and the home count against time saved."
+      },
+      {
+       "f": "Should a vaccine be tested on volunteers in a village?",
+       "b": "Both. Check: what earlier tests showed about safety. Weigh: how to make sure people are free to say no."
+      },
+      {
+       "f": "Should a factory pay for the river it dirtied?",
+       "b": "Both. Check: how much dirt the factory added and who drank the water. Weigh: who should pay, and how much."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one column for each player, with a row for each card earned in the first pass and a row for the tricky pile",
+     "items": [
+      "First pass. Cards earned.",
+      "Tricky pile. Cards earned.",
+      "Total cards for each player."
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the 18 cards and put them in a pile with the question side up on the table, and nobody looking at the backs until a card has been answered.",
+    "On your turn, take the top card and read the question aloud.",
+    "Call it Check, Weigh or Both. Check means a test or a measurement could answer it. Weigh means the answer depends on what a person values. Both means a test can answer part and values decide the rest.",
+    "Say why in one sentence. For Check, say what you would measure. For Weigh, say one value behind your answer. For Both, name the part to check and the part to weigh.",
+    "The player on your left reads the back. If your call and your reason fit the back, you keep the card. If not, the card goes into the tricky pile. With two players, the other player reads the back.",
+    "On a Weigh card, a different answer with a good value behind it is also welcome. The back only says the call is Weigh, and the reader should keep the card for any reason that names a value.",
+    "When the main pile is gone, shuffle the tricky pile and play through it once. Cards missed a second time are put aside.",
+    "The game ends after the second pass. The player with the most cards wins, and a tie is shared. Or play together and aim for 14 cards between you."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 18 cards. Shuffle them. Put the pile in the middle with the questions facing up and the backs hidden.",
+     "say": "We will sort each question into Check, Weigh or Both. Check means a test could answer it.",
+     "kid": "Cut out the cards. Shuffle them. Make one pile.",
+     "adult": false,
+     "parent": "A grown-up cuts for a child under 8. Keep the cards in an envelope."
+    },
+    {
+     "id": "g1s2",
+     "mins": 5,
+     "do": "Play one practice turn with the card about the syrup and sugar water. Read it aloud, call it, and read the back.",
+     "say": "Is this one a Check, a Weigh or a Both? What makes you say so?",
+     "kid": "Read a card. Call it Check, Weigh or Both. Give a reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is a question about a syrup a Check?",
+       "good": [
+        "Because a test with two groups can answer it."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 10,
+     "do": "Take turns through the main pile. After each card, the reader on your left reads the back. Move the cards you missed to the tricky pile.",
+     "say": "Read the card. Make your call. Give your reason.",
+     "kid": "Take turns. Read, call and give a reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which cards had two answers worth defending?",
+       "good": [
+        "The Weigh cards, where people with different values give different answers."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s4",
+     "mins": 5,
+     "do": "Shuffle the tricky pile and play it once. Then count the cards each player kept.",
+     "say": "Play the tricky pile once. Count your cards.",
+     "kid": "Play the tricky pile. Count your cards.",
+     "adult": false,
+     "parent": "A question that is hard to sort is usually a Both. Say that aloud when it happens.",
+     "think": "Which question was the hardest to sort, and why?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Is or Should? Sorting twelve questions into two heaps",
+   "mins": 15,
+   "days": 1,
+   "context": "This is a sorting game. You write twelve questions on strips of paper and sort them into questions a test could answer and questions that depend on what matters.",
+   "materials": [
+    {
+     "item": "12 strips of paper",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a big sheet of paper with two columns drawn",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Write the twelve questions on strips, sort them into two columns, then change one question so it moves from one column to the other."
+    }
+   ],
+   "record": "Glue or write the sorted strips on the sheet. Underline the one question that you found hardest to place.",
+   "setup": [
+    {
+     "art": "Twelve paper strips laid out in a row on a table beside a pencil.",
+     "caption": "1. Write each question on its own strip."
+    },
+    {
+     "art": "A big sheet with two columns headed A test could answer it and It depends on what matters.",
+     "caption": "2. Put each strip in a column."
+    },
+    {
+     "art": "One strip held up by a child with a new wording written under it.",
+     "caption": "3. Change one question so it belongs in the other column."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Write each of these questions on its own strip. How many seeds sprout in a week? Is it fair to sell seeds that farmers cannot save? Does this cough syrup lower a fever? Is a rabbit's comfort worth a new shampoo? How many birds rest in the marsh? Should a road go through the marsh? Does this crop need more water than that one? Who should decide about a new crop? Do bees visit this flower? Should we eat food made from changed seeds? How long does a mouse feel the pain? Is it right to cause a little pain for a big benefit?",
+     "say": "Here are twelve questions. Write each on a strip. Some a test can answer. Some depend on what we care about.",
+     "kid": "Write the twelve questions on twelve strips.",
+     "adult": false,
+     "parent": "The answers: strips 1, 3, 5, 7, 9 and 11 are test questions. Strips 2, 4, 6, 8, 10 and 12 are about what matters. Do not tell your child yet."
+    },
+    {
+     "id": "a1s2",
+     "mins": 5,
+     "do": "Draw two columns on the big sheet. Head one column A test could answer it. Head the other It depends on what matters. Put each strip in the column you think it belongs to. Then check each other's columns.",
+     "say": "Which strips can a test answer? Which depend on what we care about?",
+     "kid": "Sort the strips into two columns.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which strip was hardest to place? Why?",
+       "good": [
+        "Names a strip that mixes a fact and a value, and says which part is which."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Pick one strip from the matters column. Change its words so that a test could answer it. Change Should a road go through the marsh to How many birds would leave if a road went through the marsh. Then pick a strip from the test column and make it depend on what matters.",
+     "say": "Change one strip so it jumps to the other column.",
+     "kid": "Rewrite one strip so it moves to the other column.",
+     "adult": false,
+     "parent": "The part left behind is the value. A question about what to do usually needs both: facts first, and then a judgement.",
+     "think": "When you turn a should question into an is question, what do you leave behind?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "The empty chair: speaking for those who are not at the table",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you put an empty chair at the table for each being a choice touches. You say what the choice would do to them, using only what we know.",
+   "materials": [
+    {
+     "item": "2 or more people",
+     "qty": 1
+    },
+    {
+     "item": "3 or more chairs or cushions",
+     "qty": 1
+    },
+    {
+     "item": "paper labels and a pencil for each chair",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Set up the chairs with labels, speak for each chair in turn, then talk about whose chair was hardest to speak for."
+    }
+   ],
+   "record": "Write a label for each chair and one sentence under it: what the choice does to them, and one thing we do not know about them.",
+   "setup": [
+    {
+     "art": "Four chairs round a table with paper labels reading bird, fish, fishing family and child not yet born.",
+     "caption": "1. Write a label for each being the Marsh Road touches and put it on a chair."
+    },
+    {
+     "art": "A person standing behind a chair, speaking, while others listen.",
+     "caption": "2. Each person stands behind a chair and says what the choice would do to that being."
+    },
+    {
+     "art": "A big sheet with a sentence under each label.",
+     "caption": "3. Write one sentence for each chair, and one thing we do not know."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "Think of the Marsh Road case. Write a label for each of these on a chair or cushion: the migrating birds, the fish and frogs, the fishing families, patients on the old road, and children not yet born.",
+     "say": "Who does this choice touch? Put a label for each on a chair.",
+     "kid": "Label a chair for each being the choice touches.",
+     "adult": false
+    },
+    {
+     "id": "a2s2",
+     "mins": 10,
+     "do": "Take turns to stand behind a chair. Say what the choice would do to that being. Use only what we know. For the birds say where they rest and feed. Say what a bird feels or wants only where science knows it. Then say one thing we do not know.",
+     "say": "Stand behind a chair. Say what the choice does to them. Say one thing we do not know.",
+     "kid": "Stand behind a chair. Say what the choice does and what we do not know.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do we know about the chair you spoke for? What do we not know?",
+       "good": [
+        "Facts such as numbers, where and when, and honest gaps about what they experience or how many would stay."
+       ]
+      }
+     ],
+     "parent": "This is not acting a bird with human feelings. It is speaking from the facts for someone who cannot be at the table. Where science does not know what a being senses, say so plainly."
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Sit down and talk about which chair was hardest to speak for. Write one sentence under each label in the record.",
+     "say": "Which chair was hardest to speak for? Why?",
+     "kid": "Write one sentence for each chair.",
+     "adult": false,
+     "think": "Who spoke for the chair that nobody picked?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Say it back: stating the other side's best reason",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity two people disagree about a small choice and each says the other person's best reason until the other nods. This is the old Indian way of debating called purva paksha.",
+   "materials": [
+    {
+     "item": "2 people",
+     "qty": 1
+    },
+    {
+     "item": "a timer or a phone clock",
+     "qty": 1
+    },
+    {
+     "item": "paper and pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Pick a small disagreement, say each other's best reason back until you both nod, then write what would change each mind."
+    }
+   ],
+   "record": "Write the other person's best reason in one sentence, and one new fact that would change your own mind.",
+   "setup": [
+    {
+     "art": "Two people facing each other across a table with a phone timer between them.",
+     "caption": "1. Pick a small disagreement, such as whether to have a holiday at the sea or in the hills."
+    },
+    {
+     "art": "One person speaking while the other holds up a hand to say wait.",
+     "caption": "2. Say the other person's best reason, until they nod."
+    },
+    {
+     "art": "A page with two sentences written on it.",
+     "caption": "3. Write the other side's reason and what would change your mind."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 3,
+     "do": "Pick a small disagreement from your own day that has no right answer. For example, sweet or savoury for a picnic, or a holiday in the hills or at the sea. Each person says what they choose.",
+     "say": "Pick a small disagreement. Say what each of you chooses.",
+     "kid": "Pick a small choice. Say what each of you chooses.",
+     "adult": false
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "Person one says why they choose. Person two says that reason back, in their own words and as well as they can. Person one says, you have it, only when it is right. If it is wrong, person one explains again. Then swap.",
+     "say": "Say the other person's best reason back. Keep going until they nod.",
+     "kid": "Say their best reason back. Keep going until they nod.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How did it feel when someone said your reason back well?",
+       "good": [
+        "Heard, and ready to listen to the other side."
+       ]
+      }
+     ],
+     "parent": "Do not argue back yet. The only job is to say the reason so well that the other person agrees you have it."
+    },
+    {
+     "id": "a3s3",
+     "mins": 4,
+     "do": "Each person writes the other's best reason in one sentence. Then each writes one new fact that would change their own mind.",
+     "say": "Write their best reason. Write what would change your mind.",
+     "kid": "Write the best reason. Write what would change your mind.",
+     "adult": false,
+     "think": "Did saying the other side first change how you feel about your own choice?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The choice diary: five days of watching one real choice",
+   "days": 5,
+   "mins": 75,
+   "context": "In this project you follow one real choice from your own neighbourhood for five days. Each day you add one step of the careful way of talking about a hard choice.",
+   "materials": [
+    {
+     "item": "a notebook or stapled sheets",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "two grown-ups or friends to ask",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Pick one real choice, such as cutting a tree or a new road."
+    },
+    {
+     "day": 2,
+     "mins": 15,
+     "what": "Collect facts: write the questions a test could answer, and look up or ask for answers."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Write who the choice touches, and who cannot speak for themselves."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Ask two people their choice and say each one's best reason back to them."
+    },
+    {
+     "day": 5,
+     "mins": 15,
+     "what": "Hold a family talk and write what new fact would change your own mind."
+    }
+   ],
+   "record": "Keep a page for each day. Day 1 is the choice and day 2 is the facts. Day 3 is the list of those touched and day 4 is the two best reasons. Day 5 is your own choice and what would change it.",
+   "setup": [
+    {
+     "art": "A notebook open on day 1 with a choice written at the top.",
+     "caption": "1. Day 1: pick a real choice."
+    },
+    {
+     "art": "A page with a list of everyone touched and some circled.",
+     "caption": "2. Day 3: list everyone touched."
+    },
+    {
+     "art": "Two people talking with a child writing between them.",
+     "caption": "3. Day 4: ask two people and say their best reasons back."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Look around your street or school for a real choice that people are making. It could be a tree to be cut, a new road or plastic bags. Write it at the top of a page as a question that starts with Should.",
+     "say": "Pick one real choice near you. Write it as a Should question.",
+     "kid": "Pick a real choice. Write it as a Should question.",
+     "adult": false,
+     "parent": "Pick something where thoughtful people could disagree. Do not pick a choice about a person's body, health or family."
+    },
+    {
+     "id": "p1s2",
+     "mins": 15,
+     "do": "Write three questions about the choice that a test or a look could answer. Find the answers from a grown-up, a book, a notice or a trusted website. Write what you find and where you found it.",
+     "say": "Write three questions that a fact could answer. Find the answers.",
+     "kid": "Write three fact questions. Find the answers.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which answers could you find and which could you not?",
+       "good": [
+        "Some facts can be looked up and some have not been measured."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "List everyone and everything the choice touches, near and far. Include living beings who cannot speak, and people who are not yet born. Circle those who will be asked.",
+     "say": "List everyone the choice touches. Circle those who will be asked.",
+     "kid": "List everyone the choice touches. Circle those asked.",
+     "adult": false,
+     "think": "Who is touched but not asked?"
+    },
+    {
+     "id": "p1s4",
+     "mins": 15,
+     "do": "Ask two people what they choose and why. Say each person's best reason back to them until they nod. Write both reasons.",
+     "say": "Ask two people. Say their best reason back.",
+     "kid": "Ask two people. Say back their best reason.",
+     "adult": false
+    },
+    {
+     "id": "p1s5",
+     "mins": 15,
+     "do": "Hold a family talk. Say what you choose and which fact would change your mind. Then agree when to look at the choice again.",
+     "say": "Say your choice. Say what fact would change it.",
+     "kid": "Say your choice and what would change it.",
+     "adult": false,
+     "think": "What did you learn about the choice that no single fact could tell you?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A fair way to decide: design a table with room for those who cannot speak",
+   "mins": 30,
+   "context": "This is a design problem. The town of Thenpuram must choose a road, and you design the way it will decide, so that everyone touched is heard, including those who cannot speak.",
+   "problem": "Design a way for a town to decide about the Marsh Road so that people, and also those who cannot speak, are heard. There is more than one good answer.",
+   "constraints": [
+    "The decision must be made in about three meetings.",
+    "It must include the fishing families, patients, drivers and the marsh's birds, fish and frogs.",
+    "It must say what facts are gathered, and who gathers them.",
+    "It must say what happens if people still disagree."
+   ],
+   "materials": [
+    "paper, pencils and 3 coloured pens",
+    "a sheet for the plan, drawn as a table or a chart"
+   ],
+   "setup": [
+    {
+     "art": "A big sheet with three columns headed Meeting 1, Meeting 2 and Meeting 3.",
+     "caption": "1. Draw the three meetings as columns."
+    },
+    {
+     "art": "Cards with names such as fishing family, patient and marsh placed in a row on the sheet.",
+     "caption": "2. Place a card for each group that must be heard."
+    },
+    {
+     "art": "A finished plan with arrows from facts to a choice and a second date to look again.",
+     "caption": "3. Add how the choice is made and when it will be looked at again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 5,
+     "do": "Draw three columns, one for each meeting. Write the problem above them. Under it list the groups that must be heard, including the birds, fish and frogs.",
+     "say": "Draw the three meetings. List who must be heard.",
+     "kid": "Draw three meetings. List who must be heard.",
+     "adult": false
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Fill in each meeting. What facts are gathered, and who gathers them? Who speaks for the beings who cannot speak? How is the choice made at the end?",
+     "say": "Fill in each meeting. Who gathers facts? Who speaks for the marsh?",
+     "kid": "Plan each meeting. Say who gathers facts and who speaks for the marsh.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Who speaks for the birds, fish and frogs?",
+       "good": [
+        "A person who has studied the marsh, or a group chosen for the job, such as a local naturalist or a committee."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Test your plan. Take turns to play a fisher, a patient's relative, a driver and a bird expert. Ask of each one, were you heard? Change the plan where someone was missed.",
+     "say": "Test your plan. Play each person. Were they heard?",
+     "kid": "Test the plan by playing each person. Fix gaps.",
+     "adult": false,
+     "parent": "A good plan names what happens when people still disagree: for example, a vote, a trial period, or looking again after a year."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Compare with the usual and the creative solutions. Then say what your plan would do on a day when the facts change.",
+     "say": "Compare your plan with other ways. What if the facts change?",
+     "kid": "Compare your plan. Say what changes if new facts arrive.",
+     "adult": false,
+     "think": "Can any plan be completely fair to everyone?"
+    }
+   ],
+   "general": [
+    "A public meeting, followed by a vote of the people of the town.",
+    "A panel of experts who gather the facts and make the decision.",
+    "The elected council decides after asking experts and the public to write to it."
+   ],
+   "creative": [
+    "A citizens' jury: ordinary people picked by lot hear the experts and the fishing families, and give a view. In 2001 in Andhra Pradesh a jury like this was held on farming.",
+    "A trial period: build the road in a small test stretch first and look at what happens to the birds and the fish catch before building more.",
+    "An empty seat at every meeting, with a named person whose job is to speak from the facts for the marsh."
+   ],
+   "your_turn": "Invent your own way of deciding and test it on the Beach Lights case. What does your plan do better than the usual ways? What does it do worse? Is there any plan that is completely fair to everyone?"
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Look at a medicine strip at home with a grown-up. Notice the words trial, batch or approved by the regulator. Each word marks a step in the line from a test to a shelf.",
+   "art": "A hand holding a medicine strip with a magnifying glass over the printed words."
+  },
+  {
+   "text": "Watch a news item or a notice about a new road, a bridge or a building near you. Notice which sentences are facts a test could settle and which are about what people want.",
+   "art": "A newspaper cutting about a bridge with some sentences underlined in blue and some in orange."
+  },
+  {
+   "text": "In a market, look at a packet of cotton cloth, rice or brinjal. Notice that some packets carry a label such as organic or traditional seeds, and ask what question the label answers.",
+   "art": "A market stall with labelled bags of rice and a child looking at a label."
+  },
+  {
+   "text": "Look at a school rule, such as no phones in class. Notice who made it, who was asked and who was not, and which value it protects.",
+   "art": "A school notice board with a rule and a question mark beside it."
+  },
+  {
+   "text": "At a village panchayat meeting or a ward meeting notice, see who sits at the table and who is outside the circle. Ask who is touched by the decision but not in the room.",
+   "art": "A circle of people on a floor with a few standing outside the circle."
+  },
+  {
+   "text": "Look at a tree by the road, an old well or a pond near you. Notice every being who uses it, from ants and birds to people, and who would be touched if it changed.",
+   "art": "A banyan tree by a road with birds, ants, a vendor and a bus stop all around it."
+  }
+ ],
+ "applications": [
+  "Every new medicine in India goes through the steps of cell tests, tests on non-human animals, and trials on volunteers. A committee reads each plan, and a trial must be listed on a public register before it begins. Look up the Clinical Trials Registry of India and read one entry.",
+  "Since 2014 India has banned testing cosmetics on animals. A shop can tell you if its soap or cream is marked cruelty-free. This shows how a choice about values became a rule.",
+  "The Genetic Engineering Appraisal Committee in India reads the evidence on each GM crop before it is allowed. The public has been asked to comment on some of them, and the 2010 Bt brinjal meetings are a famous case.",
+  "Many hospitals have an ethics committee that reads plans for a research study. It includes doctors, a lawyer and people from outside medicine, so that the facts and the values are both heard.",
+  "A panchayat or a village council deciding about a pond, a road or a school is making a hard choice. The careful way (facts, who is touched, the other side's best reason) works for small choices as well as big ones.",
+  "A seed bank in a village, where farmers save and share local varieties of millet and rice, shows one answer to the question of who should hold seed."
+ ],
+ "ask_kids": [
+  "You were given the same pencil as a friend, and you each drew a different picture. What was the same and what was different? How is that like two people with the same facts?",
+  "What is one thing you would like to be asked about before a decision is made for you? Who would you like to ask?",
+  "Think of someone at home who cannot speak up, such as a plant or a pet. How would you know what is good or bad for them?",
+  "Say a question that a test could answer. Now say one that a test could not answer. How can you tell the difference?",
+  "If a friend says the opposite of what you think, what is the first thing you could say to show you have heard?",
+  "Can you think of a time when more facts changed your mind? Can you think of a time when they did not?",
+  "When a choice hurts someone, is it better to say so or to hide it? Why?",
+  "If you had to explain to a younger child why people disagree about testing medicines on animals, what would you say?"
+ ],
+ "jokes": [
+  {
+   "j": "What did the thermometer say when asked, Is it fair?",
+   "a": "Sorry. I only do degrees."
+  },
+  {
+   "j": "Why can a ruler not measure kindness?",
+   "a": "It only has centimetres."
+  },
+  {
+   "j": "Two friends read the same menu. One ordered dosa and one ordered idli. What did the waiter say?",
+   "a": "Same facts, different tummies."
+  },
+  {
+   "j": "Why did the bacterium win a medal?",
+   "a": "She made insulin by the tonne and never once asked for a break."
+  },
+  {
+   "j": "Why did the farmer stand in the middle of the field?",
+   "a": "She wanted to hear both sides of the fence."
+  },
+  {
+   "j": "Why did the judge bring a huge scale to the debate?",
+   "a": "She wanted to weigh both sides."
+  },
+  {
+   "j": "The teacher said, Write the best reason for the other side. A boy wrote, They are wrong. What did the teacher say?",
+   "a": "That is the worst reason for the other side."
+  },
+  {
+   "j": "What do you call an argument in which both sides have the same facts?",
+   "a": "A Tuesday at the dinner table."
+  },
+  {
+   "j": "What did the pencil say when the coin toss could not settle the choice?",
+   "a": "Then let me write down what we really care about."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A plan asks for 200 mice. A careful sum shows 80 will give a clear answer. How many mice are saved, and what percent of the plan is that?",
+   "answer": "120 mice, which is 60 percent.",
+   "explain": "200 - 80 = 120 mice saved. 120 out of 200 is 120 ÷ 200 = 0.6, which is 60 percent. Reduce, the second R, is exactly this sum.",
+   "math_unit": "math.fractions.decimals-and-percentages.L4",
+   "context": "This problem works out how much a plan shrinks when the second R, reduce, is used.",
+   "why_maths": "A percent lets a committee compare how much a change helps, even when the plans have different sizes."
+  },
+  {
+   "problem": "The short Marsh Road saves 30 minutes on each trip to the hospital. If 100 trips are made each day, how many hours are saved each day? And in a year of 365 days?",
+   "answer": "50 hours each day, and 18,250 hours in a year.",
+   "explain": "30 × 100 = 3,000 minutes. 3,000 ÷ 60 = 50 hours. 50 × 365 = 18,250 hours. The sum gives a fact. It cannot say how much one saved hour is worth against a marsh.",
+   "math_unit": "math.multiplication.multi-digit.L4",
+   "context": "This problem uses the numbers of the Marsh Road case to turn a small saving into a big total.",
+   "why_maths": "Working out the size of a benefit is the facts part of a hard choice. What the benefit is worth is the values part."
+  },
+  {
+   "problem": "Six people each choose one of three options at random. How many different ways can their choices fall? Only 3 of those ways have everyone choosing the same. What fraction is that?",
+   "answer": "729 ways. 3 out of 729, which is 1 out of 243.",
+   "explain": "Each person has 3 choices, so 3 × 3 × 3 × 3 × 3 × 3 = 729. Three of these have everyone on A, everyone on B or everyone on C. 3 ÷ 729 = 1 ÷ 243. People do not choose at random, but the sum shows that we should expect some disagreement.",
+   "math_unit": "math.logic.counting-ways.L4",
+   "context": "This problem counts the ways six people can choose among three options in the Same Facts Test.",
+   "why_maths": "Counting the possible outcomes shows that everyone agreeing would be rare if choices were random, so disagreement is the normal result."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.how-we-know.L4",
+  "title": "What Would We See?",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Animal testing: the three Rs explained",
+   "channel": "to be found",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To hear scientists explain replace, reduce and refine.",
+   "check": "Find a short video from a research or welfare charity, preview it, and check it does not show graphic scenes."
+  },
+  {
+   "title": "How Bt cotton works",
+   "channel": "to be found",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a gene from a soil bacterium is used in cotton, and what resistance means.",
+   "check": "Find a clear video from a university or an agricultural research body in India, and preview it for balance."
+  },
+  {
+   "title": "The blind men and the elephant",
+   "channel": "to be found",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To meet the old story that many Indian traditions tell about seeing only one side of the truth.",
+   "check": "Find a short animated telling that does not mock the men, and preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-paper-strips",
+   "item": "Thick plain paper or a pad of index cards",
+   "kind": "material",
+   "why": "For the game cards, the strips and the case cards. About Rs 50 to Rs 120. Used paper cut into strips also works.",
+   "url": "https://www.amazon.in/s?k=index+cards+plain",
+   "used_in": [
+    "g1",
+    "a1",
+    "a2"
+   ],
+   "plan": "Cut old cartons or the blank back of used paper into the same sizes."
+  },
+  {
+   "id": "b-pens",
+   "item": "A pack of 3 or 4 coloured pens or pencils",
+   "kind": "material",
+   "why": "For the sorting columns, the circled lists and the plans. About Rs 40 to Rs 100. Any pencils work.",
+   "url": "https://www.amazon.in/s?k=coloured+sketch+pens+pack",
+   "used_in": [
+    "e1",
+    "a1",
+    "ch1",
+    "p1"
+   ],
+   "plan": "One pencil and one pen is enough."
+  },
+  {
+   "id": "b-notebook",
+   "item": "A notebook for the choice diary",
+   "kind": "material",
+   "why": "The five-day project needs one place to keep each day's page. About Rs 30 to Rs 60. Stapled sheets also work.",
+   "url": "https://www.amazon.in/s?k=notebook+single+line",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Fold and staple five sheets."
+  },
+  {
+   "id": "b-printing",
+   "item": "Printing of the game cards and worksheets",
+   "kind": "service",
+   "why": "To print the 18 game cards and three worksheets. About Rs 2 to Rs 5 a page at any print shop.",
+   "url": "https://www.amazon.in/s?k=a4+paper+ream",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the cards by hand onto 18 pieces of paper. Do the worksheets on notebook pages."
+  },
+  {
+   "id": "b-sticky",
+   "item": "Sticky notes, a small pack",
+   "kind": "material",
+   "why": "For labels on the chairs, the plan boxes and the choice diary. About Rs 30 to Rs 60. Strips of paper and tape also work.",
+   "url": "https://www.amazon.in/s?k=sticky+notes+pack",
+   "used_in": [
+    "a2",
+    "ch1",
+    "p1"
+   ],
+   "plan": "Fold small pieces of paper and use a pencil mark, or tuck a label under a cushion."
+  },
+  {
+   "id": "b-timer",
+   "item": "A kitchen or sand timer (optional)",
+   "kind": "tool",
+   "why": "For the two-minute turns in the Same Facts Test and the Say it back activity. About Rs 80 to Rs 200. The phone clock does the same job.",
+   "url": "https://www.amazon.in/s?k=sand+timer+2+minute",
+   "used_in": [
+    "e1",
+    "a3"
+   ],
+   "plan": "Use the phone clock."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Name one fact question about a new syrup, and one should question.",
+   "a": "For example: does it lower a fever (a fact), and should it be tried on a rabbit first (a should)."
+  },
+  {
+   "q": "What is a value?",
+   "a": "Something people care about and try to protect, such as health, fairness or kindness."
+  },
+  {
+   "q": "What do the three Rs stand for?",
+   "a": "Replace, reduce and refine."
+  },
+  {
+   "q": "True or false: a test can tell us who is right in every hard choice.",
+   "a": "False. A test can answer questions of fact. What matters most is a judgement."
+  },
+  {
+   "q": "What is consent?",
+   "a": "Saying yes freely to something that will happen to you, after being told what it is."
+  },
+  {
+   "q": "Who is touched by a choice but may not be at the table?",
+   "a": "Those who cannot speak, such as other beings, and those who are far away or not yet born."
+  },
+  {
+   "q": "Why do we say the other side's best reason first?",
+   "a": "So that we understand what the disagreement is really about, and so they know they have been heard."
+  },
+  {
+   "q": "What is a gene?",
+   "a": "An instruction in DNA for making one part of a living body."
+  }
+ ],
+ "warm": {
+  "words": [
+   "VALUE",
+   "TRIAL",
+   "FACTS",
+   "WEIGH",
+   "VOICE"
+  ],
+  "quiz": [
+   [
+    "A thermometer can tell us if a medicine lowers a fever.",
+    true,
+    "This is a question of fact, so a measurement can answer it."
+   ],
+   [
+    "A test can tell us whether it is right to use animals for medicine.",
+    false,
+    "This depends on values, so a test alone cannot settle it."
+   ],
+   [
+    "People with the same facts must reach the same choice.",
+    false,
+    "People may weigh what matters in different ways."
+   ],
+   [
+    "A mouse in pain can change the look of their face.",
+    true,
+    "Scientists have scored the eyes, nose, ears and whiskers."
+   ],
+   [
+    "Informed consent means someone says yes after hearing the risks.",
+    true,
+    "They are told what could go wrong and may still say no."
+   ],
+   [
+    "A GM crop is made by saving the best seeds each year.",
+    false,
+    "That is selective breeding. GM moves a chosen gene directly."
+   ],
+   [
+    "Everyone touched by a choice is always at the table.",
+    false,
+    "Many beings and people cannot speak or be there."
+   ],
+   [
+    "The three Rs ask if animals can be replaced, reduced or refined.",
+    true,
+    "These are the three questions before a test on animals."
+   ],
+   [
+    "Waiting to decide is never a choice.",
+    false,
+    "Waiting has costs and benefits too."
+   ],
+   [
+    "Scientists agree on every hard choice.",
+    false,
+    "They share facts and still choose differently."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Evidence",
+     "Measure",
+     "Value",
+     "Test"
+    ],
+    "Value",
+    "The others are about finding facts. A value is about what matters."
+   ],
+   [
+    [
+     "Replace",
+     "Reduce",
+     "Refine",
+     "Repeat"
+    ],
+    "Repeat",
+    "The first three are the three Rs. Repeat is not one of them."
+   ],
+   [
+    [
+     "Mouse",
+     "Rabbit",
+     "Cotton plant",
+     "Thermometer"
+    ],
+    "Thermometer",
+    "The first three are living beings. A thermometer is a tool."
+   ],
+   [
+    [
+     "Gene",
+     "DNA",
+     "Protein",
+     "Marsh"
+    ],
+    "Marsh",
+    "The first three are parts of a cell. A marsh is a place."
+   ],
+   [
+    [
+     "Citizens' jury",
+     "Public meeting",
+     "Vote",
+     "Coin"
+    ],
+    "Coin",
+    "The first three are ways groups decide together. A coin is only a thing."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "g1",
+   "a1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "ch1",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Is, should and the three Rs (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can tell a question of fact from a question of values, and use the three Rs.",
+   "items": [
+    {
+     "t": "sort",
+     "p": "Sort each question.",
+     "cats": [
+      "A test could answer it",
+      "It depends on what matters"
+     ],
+     "items": [
+      [
+       "Does neem oil keep aphids off a chilli plant?",
+       "A test could answer it"
+      ],
+      [
+       "Should we use neem oil or leave the aphids alone?",
+       "It depends on what matters"
+      ],
+      [
+       "How many people use the bus stop every morning?",
+       "A test could answer it"
+      ],
+      [
+       "Is a faster bus worth cutting the old tree?",
+       "It depends on what matters"
+      ],
+      [
+       "Does this rice need more water than that rice?",
+       "A test could answer it"
+      ]
+     ],
+     "a": "as given",
+     "why": "Questions that start with Does or How many ask what is true, so counting or measuring can answer them. Questions that start with Should or Is it worth ask what matters.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each value to a scene.",
+     "pairs": [
+      [
+       "health",
+       "a clinic giving free check-ups"
+      ],
+      [
+       "fairness",
+       "sharing sweets equally"
+      ],
+      [
+       "honesty",
+       "telling the shopkeeper he gave too much change"
+      ],
+      [
+       "care for other beings",
+       "putting out water for birds"
+      ]
+     ],
+     "a": "as given",
+     "why": "A value is something people care about. Each scene shows one of them in action.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Once we know all the facts, the choice makes itself.",
+     "a": false,
+     "why": "False. Facts shrink the argument, but a choice also needs a judgement about what matters most.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "The three Rs are replace, reduce and ____.",
+     "a": [
+      "refine"
+     ],
+     "why": "The third R is refine: change the method so that animals feel as little pain and fear as possible.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Which is an example of replace?",
+     "opts": [
+      "Using fewer rabbits for the same test",
+      "Growing skin cells in a dish to test a cream",
+      "Giving rabbits softer bedding"
+     ],
+     "a": 1,
+     "why": "Replace means using a method with no animals. Fewer rabbits is reduce, and softer bedding is refine.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "What does informed consent need?",
+     "opts": [
+      "A signature, even if nobody explained the risks",
+      "Being paid enough to take part",
+      "Being told the risks, then being free to say no"
+     ],
+     "a": 2,
+     "why": "Consent is a free yes that comes after you know what will happen and what could go wrong. A signature without an explanation is not informed.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put the careful way to talk about a hard choice in order.",
+     "a": [
+      "Sort the is questions from the should questions",
+      "List everyone the choice touches",
+      "Say the other side's best reason",
+      "Say what new fact would change your mind",
+      "Decide, and agree when to look again"
+     ],
+     "why": "Facts come first, so that people know what they disagree about. Then we widen the circle, listen to the other side, say what would change our mind and decide.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "What is selective breeding?",
+     "opts": [
+      "Saving seed from the plants you like, year after year",
+      "Moving one gene into a plant in a laboratory",
+      "Spraying a crop so that it grows bigger"
+     ],
+     "a": 0,
+     "why": "Selective breeding changes a crop slowly, by choosing which seeds to sow. Moving one gene directly is genetic modification.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "Choosing not to test a medicine is also a choice, with its own possible harms.",
+     "a": true,
+     "why": "True. Not testing may spare animals but may harm the first people who take the medicine. A hard choice loses something whichever way you go.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A plan asks for 50 mice and is cut to 30. By what percent is the plan cut?",
+     "a": "40",
+     "why": "50 - 30 = 20, and 20 ÷ 50 = 0.4, which is 40 percent.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Write one question about a new road that a test could answer, and one about what matters.",
+     "lines": 3,
+     "a": "For example: How many cars use the old road each day? (a fact). Is a faster journey worth losing the old trees? (what matters).",
+     "why": "The first asks what is true and can be counted. The second needs a judgement about values.",
+     "outcome": 0
+    },
+    {
+     "t": "draw",
+     "p": "Draw four chairs at a table. Label four beings touched by cutting a banyan tree. Circle one who could come.",
+     "a": "Four labelled chairs, such as nesting birds, ants, people in the shade and a child who will walk there later, with one person circled.",
+     "why": "Many beings are touched by a choice. Few of them can come to the table.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Two views on testing a medicine on mice.",
+     "views": [
+      {
+       "who": "A doctor who supports the tests (an imagined view)",
+       "says": "A whole living body can show harms that a dish of cells cannot, and a missed harm could hurt many children."
+      },
+      {
+       "who": "A campaigner against the tests (an imagined view)",
+       "says": "Mice cannot agree, they feel pain, and results from mice often fail to match what happens in people."
+      }
+     ],
+     "ask": "Say the best reason of the view you agree with less, as well as you can.",
+     "a": "Answers vary. A strong answer states the other view fairly, in its own best words, without adding a weakness.",
+     "why": "Scientists and ethicists still disagree about this. Both views have evidence and both rest on values. Saying the other side well is the first skill of a careful talk.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why is the story of Bt cotton in India still argued over?",
+     "opts": [
+      "Everyone agrees it failed",
+      "Everyone agrees it was a perfect success",
+      "Harvests rose at first, then a pest became resistant, and studies disagree on the credit"
+     ],
+     "a": 2,
+     "why": "The facts have good and bad parts, and scientists weigh them differently. That is why it is a debated card.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "A friend wants a pet dog and a grown-up says no. Say the grown-up's best reason, as well as you can.",
+     "lines": 3,
+     "a": "A good answer gives a real reason, such as the cost, the time to walk and feed a dog, a small home, or who will care, in the grown-up's own words and without making it sound silly.",
+     "why": "Saying the other side well means they would nod.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Facts, values and who decides (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet takes the careful way of talking further, to GM crops, precaution and who decides.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "In some made-up numbers, mouse tests warned of a harm in people in 7 of 10 medicines. Which claim is fair?",
+     "opts": [
+      "They are useless because they miss some",
+      "They are a useful but imperfect warning, and how much weight they deserve is a judgement",
+      "They are perfect because they catch most"
+     ],
+     "a": 1,
+     "why": "A warning that works most of the time still misses some. How much a miss matters is a value judgement.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each sentence: a fact or a value.",
+     "cats": [
+      "A fact",
+      "A value"
+     ],
+     "items": [
+      [
+       "Bt cotton has a gene from a soil bacterium.",
+       "A fact"
+      ],
+      [
+       "Farmers should be free to save seed.",
+       "A value"
+      ],
+      [
+       "The pink bollworm in India can survive some Bt cotton.",
+       "A fact"
+      ],
+      [
+       "A label should say how a crop was made.",
+       "A value"
+      ],
+      [
+       "Farmers have chosen seeds for about 10,000 years.",
+       "A fact"
+      ]
+     ],
+     "a": "as given",
+     "why": "A fact can be checked by looking or measuring. A should sentence shows a value.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of a new medicine's tests in order.",
+     "a": [
+      "Tests on cells in a dish",
+      "Tests on non-human animals",
+      "A small group of volunteers",
+      "A larger group of volunteers",
+      "Sale at a chemist"
+     ],
+     "why": "The steps go from the safest and smallest to the largest, so that a harm is found as early as possible.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A new fishing net might harm turtles, but nobody has studied it. Which question helps most?",
+     "opts": [
+      "Has anyone proved harm already?",
+      "Which net is cheapest?",
+      "What harm could happen, and could it be undone?"
+     ],
+     "a": 2,
+     "why": "The precautionary principle asks about serious harm that cannot be undone, even before proof.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "If nobody has proved a thing is harmful, then it has been proved safe.",
+     "a": false,
+     "why": "False. No proof of harm can mean no one has looked, or has looked hard enough.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "A mouse cannot say yes or no to a test. Why does this matter for how a test is planned?",
+     "lines": 3,
+     "a": "A good answer says the mouse cannot consent, so someone must speak for the mouse. That is why committees check the plan and why the three Rs ask for fewer animals and less pain.",
+     "why": "Consent is a free yes. Where it cannot be asked, other people must take extra care.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A lab teaches carers to score mouse faces so that pain is noticed sooner. Which R is it?",
+     "opts": [
+      "Refine",
+      "Replace",
+      "Reduce"
+     ],
+     "a": 0,
+     "why": "Noticing pain sooner lets carers act, so animals feel less pain. That is refining the method.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each idea to what it means.",
+     "pairs": [
+      [
+       "purva paksha",
+       "stating the other side's view first"
+      ],
+      [
+       "anekantavada",
+       "the truth has many sides"
+      ],
+      [
+       "dilemma",
+       "each option harms something you care about"
+      ],
+      [
+       "precautionary principle",
+       "be careful before harm is proved"
+      ]
+     ],
+     "a": "as given",
+     "why": "Two of these come from Indian traditions of debate and thought, and two are modern names for ways of deciding.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "Eight people read the same case. 5 choose A, 2 choose B and 1 chooses C. How many chose differently from the most common choice?",
+     "a": "3",
+     "why": "8 - 5 = 3. So 3 of the 8 chose differently, even with the same facts.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Who should decide about a new crop?",
+     "views": [
+      {
+       "who": "A scientist (an imagined view)",
+       "says": "Experts know the facts best, so they should decide."
+      },
+      {
+       "who": "A farming family (an imagined view)",
+       "says": "The people who plant the crop and live with the result should have the main say."
+      }
+     ],
+     "ask": "What would you ask each of them? Is there a way to hear both?",
+     "a": "Answers vary. A strong answer says both hold a piece: experts know facts, and farmers live with the result. A citizens' jury or a public meeting hears both.",
+     "why": "No single group has every piece. In 2010 India held meetings in seven cities about Bt brinjal before pausing the release.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Give one question about Bt cotton that tests can settle, and one that tests cannot.",
+     "lines": 3,
+     "a": "Tests can settle: does the pink bollworm survive the Bt protein, or how much was sprayed. Tests cannot settle: who should own the seed, or who should carry the loss.",
+     "why": "The first kind asks what is true. The second asks what matters.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a diagram with facts on one side, values on the other and a choice between them. Use a school uniform choice and label one fact and one value.",
+     "a": "Two boxes with arrows to a choice in the middle. A fact might be the cost of the cloth. A value might be being able to dress as you like.",
+     "why": "A choice needs both facts and values, and a diagram shows them side by side.",
+     "outcome": 0
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? The thermometer reads 39. A plan has 120 mice. A mouse's pain should count. Eight in ten volunteers got better.",
+     "a": "A mouse's pain should count, because it is a statement of value. The other three are facts that can be counted or measured.",
+     "why": "Facts can be checked by measuring. A should or value statement shows what someone thinks matters.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Some people say a gene-edited tomato is new. Others say it is like old seed choosing. What is the disagreement mostly about?",
+     "opts": [
+      "Whether DNA exists",
+      "Whether a tomato is a plant",
+      "Whether editing is more like choosing seeds or like moving a gene"
+     ],
+     "a": 2,
+     "why": "Everyone accepts the facts of the edit. They differ on which older practice it resembles, and that affects what rules should apply.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "Saying the other side's best reason back shows that you have heard them, even if you still disagree.",
+     "a": true,
+     "why": "True. It does not mean you agree. It means you understand the other side well enough that they would nod.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Hard choices in the world (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks you to use the careful way on new and open cases.",
+   "items": [
+    {
+     "t": "write",
+     "p": "Many people ask whether to ban plastic bags in their town. Write two facts to check and two values that matter.",
+     "lines": 3,
+     "a": "Facts: how many bags are used, how long they last in a drain, what the alternatives cost. Values: care for rivers and other beings, the freedom to choose, fairness to poor shopkeepers.",
+     "why": "Splitting facts from values shows what a test can settle and what needs a talk.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "A vaccine trial is planned in a village.",
+     "views": [
+      {
+       "who": "A health worker (an imagined view)",
+       "says": "Early tests showed it is safe, and the village needs the protection."
+      },
+      {
+       "who": "A village elder (an imagined view)",
+       "says": "People must be told everything in a language they understand and be free to say no, with nobody pressed."
+      }
+     ],
+     "ask": "What fact would you want? What value does each person hold?",
+     "a": "Answers vary. A strong answer sees that both care for health, and that informed consent means each person is free to say no.",
+     "why": "Both views hold. Consent does not oppose the trial. It is part of doing the trial well.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Two countries read the same studies on a GM crop and decided differently. What is a fair conclusion?",
+     "opts": [
+      "One of them must have misread the studies",
+      "They may weigh risks and values differently, so neither is simply wrong",
+      "Studies cannot help with decisions"
+     ],
+     "a": 1,
+     "why": "Facts shrink an argument without ending it. Each country weighs the same facts against its own values and risks.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A town waits five years for a study before building a flood wall. What cost might the waiting have?",
+     "opts": [
+      "The study will certainly be wrong",
+      "Waiting has no cost, because nothing was done",
+      "Floods may harm people during the wait"
+     ],
+     "a": 2,
+     "why": "Waiting is also a choice. Not acting can cause harm, just as acting can.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "In an old Indian way of debating, you state the ____ side first.",
+     "a": [
+      "other"
+     ],
+     "why": "The purva paksha, or first side, is the view of the person you disagree with.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "A committee reads a plan that uses 100 rabbits. Write three questions it could ask, one for each R.",
+     "lines": 3,
+     "a": "Replace: could cells, a computer or volunteers answer the question? Reduce: could a smaller number give a clear answer? Refine: how will pain be noticed and eased?",
+     "why": "The three Rs are three questions to ask before any test on animals.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each way of changing a crop.",
+     "cats": [
+      "Selective breeding",
+      "Genetic modification",
+      "Gene editing"
+     ],
+     "items": [
+      [
+       "A farmer saves seed from plants with the biggest grains.",
+       "Selective breeding"
+      ],
+      [
+       "A gene from a soil bacterium is placed in cotton.",
+       "Genetic modification"
+      ],
+      [
+       "A few letters of a rice plant's own gene are changed at one spot.",
+       "Gene editing"
+      ],
+      [
+       "Pollen from one good plant is put on another good plant of the same crop.",
+       "Selective breeding"
+      ],
+      [
+       "CRISPR cuts DNA at a chosen place.",
+       "Gene editing"
+      ]
+     ],
+     "a": "as given",
+     "why": "The three differ in how directly, and with whose genes, the change is made. People still debate where to draw the line between the second and the third.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Which sentence mixes a fact and a value?",
+     "opts": [
+      "This marsh has 3,000 birds, so it must not be touched",
+      "The marsh has about 3,000 birds",
+      "Some birds rest in the marsh each winter"
+     ],
+     "a": 0,
+     "why": "The first part is a fact. Must not be touched is a judgement that needs its own reason.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "In a vote, the beings who are touched by a decision but cannot vote are not counted.",
+     "a": true,
+     "why": "True. A vote counts the voters. Birds, fish and children not yet born cannot vote, so someone must speak for them.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A choice about a new field touches many beings. Name three beings, and say who could speak for each at the table.",
+     "lines": 3,
+     "a": "Examples: the farmer who plants it, with a farmers' group. Soil beings and insects, with an ecologist. Children not yet born, with a council or a trust. Birds, with a naturalist.",
+     "why": "The table is small and those touched are many, so we ask who speaks for each.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw the five steps of the careful way as a path, with a sign at each step.",
+     "a": "A path with five signs: facts first, who is touched, the other side's best reason, what would change my mind, decide and look again.",
+     "why": "The path puts facts first and ends by agreeing when to look again.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Should a mouse's pain count as much as a person's pain?",
+     "views": [
+      {
+       "who": "Those who say pain counts the same, whoever feels it (an imagined view)",
+       "says": "Pain is pain. If a being can suffer, that suffering matters, and species is not a reason to ignore it."
+      },
+      {
+       "who": "Those who give people more weight (an imagined view)",
+       "says": "People have plans, relationships and the power to choose, so losing a human life or health is a greater harm."
+      }
+     ],
+     "ask": "Which fact would you want to know before you decide? What do you value?",
+     "a": "Answers vary. A strong answer separates facts about sensing pain from the value question of how much each matters.",
+     "why": "This is an open question. Science can show that both can feel pain. How much each pain counts is a judgement on which thoughtful people disagree.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "The old road takes 50 minutes and a new road takes 20. By what percent is the time cut?",
+     "a": "60",
+     "why": "50 - 20 = 30, and 30 ÷ 50 = 0.6, which is 60 percent.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A person says: I have seen every fact, so my choice is the only fair one. What is missing?",
+     "opts": [
+      "More facts would always settle it",
+      "The person needs more votes",
+      "A fact cannot decide without a value, and others may weigh the values differently"
+     ],
+     "a": 2,
+     "why": "Facts and values work together. Seeing all the facts does not show which values must come first.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "A child says: I am sure the other team cheated. Write a way to state the other side's best reason first.",
+     "lines": 3,
+     "a": "A good answer begins with the other team's best reason, such as the ball was close to the line and the referee agreed, and only then adds the child's own view.",
+     "why": "Stating the other side first keeps a talk fair and shows what the disagreement is about.",
+     "outcome": 6
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Which question can a test answer?",
+   "opts": [
+    "Should rice farmers use less fertiliser to protect the river?",
+    "Does this fertiliser raise the rice harvest on two matching plots?",
+    "Is a bigger harvest more important than a clean river?"
+   ],
+   "a": 1,
+   "why": "The first can be measured with matching plots. The other two ask what matters, which a measurement cannot say.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A town asks, should we ban cars from the old market street? What is the best first step?",
+   "opts": [
+    "Count votes at once and stop",
+    "Ask only experts what is right",
+    "Separate the facts to check from what matters most"
+   ],
+   "a": 2,
+   "why": "Sorting first shows which part of the argument a test could settle and which part needs a talk.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Two friends read the same facts about a new dam. One says build it and one says do not. What is the most likely reason?",
+   "opts": [
+    "They weigh what matters differently",
+    "One of them did not read the facts",
+    "Facts always point to one choice"
+   ],
+   "a": 0,
+   "why": "The same facts can be weighed against different values, such as farmland, wild rivers and electricity.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these is a value?",
+   "opts": [
+    "The weight of a mouse",
+    "The year a law was passed",
+    "Fairness to farmers"
+   ],
+   "a": 2,
+   "why": "A value is something people care about. A weight and a year are facts.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Which is a reason that supporters of tests on non-human animals give?",
+   "opts": [
+    "Animals do not have pain sensors",
+    "A whole body can show harms that cells in a dish cannot",
+    "Animal results always match people"
+   ],
+   "a": 1,
+   "why": "Supporters point to the way a medicine moves through a whole body. They do not say animals do not feel pain.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Which is a reason that critics of tests on non-human animals give?",
+   "opts": [
+    "The animals cannot agree, and results often do not hold for people",
+    "Mouse bodies are nothing like human bodies",
+    "Testing is never used for any good"
+   ],
+   "a": 0,
+   "why": "Critics point to missing consent, real pain and results that often fail. Most agree that the bodies are alike in many ways.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A plan asks for 150 mice, and a sum shows 60 will give a clear answer. Which R is used?",
+   "opts": [
+    "Replace",
+    "Refine",
+    "Reduce"
+   ],
+   "a": 2,
+   "why": "Using fewer animals is reduce. Replace means no animals, and refine means less pain.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Which is an example of refine?",
+   "opts": [
+    "Giving pain relief and soft bedding",
+    "Using a computer model instead of a mouse",
+    "Using 40 mice instead of 100"
+   ],
+   "a": 0,
+   "why": "Refine changes how animals are treated. A computer model is replace, and fewer animals is reduce.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "How does a GM crop differ from a crop grown by choosing seeds?",
+   "opts": [
+    "GM seed is always bigger",
+    "A chosen gene is moved directly, sometimes from another species",
+    "No farmer changed a crop before GM"
+   ],
+   "a": 1,
+   "why": "Farmers have changed crops for about 10,000 years by choosing seeds. GM moves a gene directly in a laboratory.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Which question about a new GM crop can tests settle?",
+   "opts": [
+    "Who should own the seed?",
+    "Is it fair for one company to hold the seed?",
+    "Does the added gene turn up in wild plants nearby?"
+   ],
+   "a": 2,
+   "why": "Pollen and genes can be traced by tests. Ownership and fairness are about values.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A pond near a school will be filled to make a playground. Who does the choice touch?",
+   "opts": [
+    "Only the children who will use it",
+    "Children, pond animals, plants, visiting birds and neighbours",
+    "Only people who can vote"
+   ],
+   "a": 1,
+   "why": "A choice touches everyone who is affected, including those who cannot speak.",
+   "outcome": 5
+  },
+  {
+   "t": "truefalse",
+   "p": "A being who cannot speak is not touched by a choice.",
+   "a": false,
+   "why": "False. Many beings are touched, and the list of those touched is usually longer than the list at the table.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Why say the other side's best reason before your own?",
+   "opts": [
+    "So they know they were heard and the real disagreement is clear",
+    "To prove that they are wrong",
+    "To get more votes"
+   ],
+   "a": 0,
+   "why": "Saying their best reason well shows what the disagreement is about. It does not mean you agree.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A new net might harm turtles but nothing is proved. Someone says, no proof, so go ahead. What is a useful question?",
+   "opts": [
+    "Is the net cheap?",
+    "What harm could happen, and could it be undone?",
+    "Who thought of the net first?"
+   ],
+   "a": 1,
+   "why": "Waiting and acting both have costs. The precautionary principle asks about serious harm that cannot be undone.",
+   "outcome": 4
+  }
+ ]
 }

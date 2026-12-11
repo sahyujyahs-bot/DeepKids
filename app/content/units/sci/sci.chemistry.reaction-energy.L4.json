@@ -3,7 +3,7 @@
  "title": "Reactions that give heat and take heat: how a hand-warmer gets hot and an instant ice pack gets cold",
  "level": 4,
  "summary": {
-  "text": "A hand-warmer pouch and an instant ice pack can lie in the same bag all day, both at the temperature of the bag. Open one, and it is hot for hours. Squeeze the other, and it is cold in seconds. Where was the heat hiding, and where does it go? In this lesson you stir kitchen powders into water to find which ones heat the water and which ones cool it. Then you find out what is inside the two pouches, and why a thermometer cannot show all the energy a thing holds.",
+  "text": "A hand-warmer pouch and an instant ice pack can lie in the same bag all day, both at the temperature of the bag. Open one and it is hot for hours, and squeeze the other and it is cold in seconds. Where was the heat hiding, and where does it go? In this lesson you stir kitchen powders into water to find which ones heat the water and which ones cool it. Then you find out what is inside the two pouches, and why a thermometer cannot show all the energy a thing holds.",
   "art": "A sports bag with a hand-warmer pouch and an instant ice pack lying side by side inside, and a thermometer beside them showing the same ordinary temperature for both."
  },
  "intro": {
@@ -595,7 +595,2200 @@
    "Story: December evenings in Shillong are cold enough for hand-warmers, and 'Kong' as a Khasi term of respect."
   ],
   "flashcard_words": [
-   "temperature", "thermometer", "degrees Celsius", "particle", "heat", "energy", "chemical reaction", "substance", "exothermic", "endothermic", "rust", "oxygen", "iron powder", "vermiculite", "charcoal", "chemical energy", "stored energy", "dissolve", "urea", "grain", "physical change", "chemical change", "baking soda", "glucose", "calorimeter", "calorie", "joule", "kilocalorie", "melt", "freeze", "crystal", "microbe", "compost", "quicklime", "swelling", "first aid", "caloric"
+   "temperature",
+   "thermometer",
+   "degrees Celsius",
+   "particle",
+   "heat",
+   "energy",
+   "chemical reaction",
+   "substance",
+   "exothermic",
+   "endothermic",
+   "rust",
+   "oxygen",
+   "iron powder",
+   "vermiculite",
+   "charcoal",
+   "chemical energy",
+   "stored energy",
+   "dissolve",
+   "urea",
+   "grain",
+   "physical change",
+   "chemical change",
+   "baking soda",
+   "glucose",
+   "calorimeter",
+   "calorie",
+   "joule",
+   "kilocalorie",
+   "melt",
+   "freeze",
+   "crystal",
+   "microbe",
+   "compost",
+   "quicklime",
+   "swelling",
+   "first aid",
+   "caloric"
+  ]
+ },
+ "terms": [
+  {
+   "term": "temperature",
+   "meaning": "Temperature is a number that says how hot or cold a thing is. It is measured in degrees Celsius.",
+   "example": "A pleasant room is about 25 degrees, and a healthy body is about 37 degrees.",
+   "art": "A clear drawing that shows this: a pleasant room is about 25 degrees, and a healthy body is about 37 degrees."
+  },
+  {
+   "term": "thermometer",
+   "meaning": "A thermometer is a tool that measures temperature.",
+   "example": "A digital thermometer shows the temperature of a tumbler of water as a number.",
+   "art": "A clear drawing that shows this: a digital thermometer shows the temperature of a tumbler of water as a number."
+  },
+  {
+   "term": "degrees Celsius",
+   "meaning": "Degrees Celsius is the unit of temperature on a thermometer. Water freezes at 0 degrees Celsius.",
+   "example": "A fridge is kept at about 4 degrees Celsius.",
+   "art": "A clear drawing that shows this: a fridge is kept at about 4 degrees Celsius."
+  },
+  {
+   "term": "particle",
+   "meaning": "A particle is a bit of matter far too small to see, such as an atom or a small group of atoms.",
+   "example": "A drop of water holds a huge number of particles that never stop moving.",
+   "art": "A clear drawing that shows this: a drop of water holds a huge number of particles that never stop moving."
+  },
+  {
+   "term": "heat",
+   "meaning": "Heat is energy that moves from a hotter thing to a cooler thing.",
+   "example": "Heat passes from a hot cup of tea into your cooler hands.",
+   "art": "A clear drawing that shows this: heat passes from a hot cup of tea into your cooler hands."
+  },
+  {
+   "term": "energy",
+   "meaning": "Energy is what a thing needs in order to move, heat up or change. Science can count it, and nobody has a final answer to what it is.",
+   "example": "A battery holds energy that a torch turns into light.",
+   "art": "A clear drawing that shows this: a battery holds energy that a torch turns into light."
+  },
+  {
+   "term": "chemical reaction",
+   "meaning": "A chemical reaction is a change in which substances turn into different substances.",
+   "example": "Milk turning to curd and iron turning to rust are chemical reactions.",
+   "art": "A clear drawing that shows this: milk turning to curd and iron turning to rust are chemical reactions."
+  },
+  {
+   "term": "substance",
+   "meaning": "A substance is one kind of material, such as water, iron or salt.",
+   "example": "Rust is a different substance from the iron it came from.",
+   "art": "A clear drawing that shows this: rust is a different substance from the iron it came from."
+  },
+  {
+   "term": "exothermic",
+   "meaning": "An exothermic reaction gives out heat. 'Exo' means out.",
+   "example": "Wet plaster setting on a broken arm is exothermic. The cast feels hot.",
+   "art": "A clear drawing that shows this: wet plaster setting on a broken arm is exothermic. The cast feels hot."
+  },
+  {
+   "term": "endothermic",
+   "meaning": "An endothermic change takes in heat. 'Endo' means in.",
+   "example": "Ice melting in a drink takes in heat from the drink, so the drink cools.",
+   "art": "A clear drawing that shows this: ice melting in a drink takes in heat from the drink, so the drink cools."
+  },
+  {
+   "term": "rust",
+   "meaning": "Rust is the brown, flaky substance that forms when iron joins with oxygen and water.",
+   "example": "An iron gate left in the rain turns brown with rust.",
+   "art": "A clear drawing that shows this: an iron gate left in the rain turns brown with rust."
+  },
+  {
+   "term": "oxygen",
+   "meaning": "Oxygen is a gas that makes up about a fifth of the air. Fires and living beings use it.",
+   "example": "A flame goes out in a closed jar when the oxygen is used up.",
+   "art": "A clear drawing that shows this: a flame goes out in a closed jar when the oxygen is used up."
+  },
+  {
+   "term": "iron powder",
+   "meaning": "Iron powder is iron ground very fine, so that a great deal of its surface is open to the air.",
+   "example": "A hand-warmer holds iron powder, which rusts fast when air reaches it.",
+   "art": "A clear drawing that shows this: a hand-warmer holds iron powder, which rusts fast when air reaches it."
+  },
+  {
+   "term": "vermiculite",
+   "meaning": "Vermiculite is a crumbly mineral that holds water and keeps a powder damp but loose.",
+   "example": "Gardeners also add vermiculite to soil to hold water.",
+   "art": "A clear drawing that shows this: gardeners also add vermiculite to soil to hold water."
+  },
+  {
+   "term": "charcoal",
+   "meaning": "Charcoal is a black fuel made from wood. It burns with a glow and gives out a lot of heat.",
+   "example": "A kangri is a clay pot of glowing charcoal.",
+   "art": "A clear drawing that shows this: a kangri is a clay pot of glowing charcoal."
+  },
+  {
+   "term": "chemical energy",
+   "meaning": "Chemical energy is energy stored in the way the particles of substances hold on to each other.",
+   "example": "Iron and oxygen kept apart hold chemical energy that comes out as heat when they join.",
+   "art": "A clear drawing that shows this: iron and oxygen kept apart hold chemical energy that comes out as heat when they join."
+  },
+  {
+   "term": "stored energy",
+   "meaning": "Stored energy is energy held in something, ready to be given back.",
+   "example": "A stretched rubber band holds stored energy.",
+   "art": "A clear drawing that shows this: a stretched rubber band holds stored energy."
+  },
+  {
+   "term": "dissolve",
+   "meaning": "To dissolve is to break up and spread through a liquid until you cannot see the pieces.",
+   "example": "Sugar dissolves in tea.",
+   "art": "A clear drawing that shows this: sugar dissolves in tea."
+  },
+  {
+   "term": "urea",
+   "meaning": "Urea is a white grain that farmers use as a fertiliser. Some instant ice packs hold it.",
+   "example": "The grains in an ice pack are sealed in a bag and never opened or tasted.",
+   "art": "A clear drawing that shows this: the grains in an ice pack are sealed in a bag and never opened or tasted."
+  },
+  {
+   "term": "grain",
+   "meaning": "A grain is one small hard piece of a powder or a crystal.",
+   "example": "A grain of salt is a tiny crystal.",
+   "art": "A clear drawing that shows this: a grain of salt is a tiny crystal."
+  },
+  {
+   "term": "physical change",
+   "meaning": "A physical change keeps the same substance and only changes its form.",
+   "example": "Ice melting into water is a physical change.",
+   "art": "A clear drawing that shows this: ice melting into water is a physical change."
+  },
+  {
+   "term": "chemical change",
+   "meaning": "A chemical change makes new substances.",
+   "example": "Iron turning to rust is a chemical change.",
+   "art": "A clear drawing that shows this: iron turning to rust is a chemical change."
+  },
+  {
+   "term": "baking soda",
+   "meaning": "Baking soda is a white powder used in cooking. It cools water a little as it dissolves.",
+   "example": "Cooks add baking soda to dhokla batter.",
+   "art": "A clear drawing that shows this: cooks add baking soda to dhokla batter."
+  },
+  {
+   "term": "glucose",
+   "meaning": "Glucose is a kind of sugar that the body uses as fuel. Shops sell it as a white powder.",
+   "example": "Glucose powder cools water as it dissolves.",
+   "art": "A clear drawing that shows this: glucose powder cools water as it dissolves."
+  },
+  {
+   "term": "calorimeter",
+   "meaning": "A calorimeter is a vessel in which a reaction heats a known amount of water. The rise in temperature shows how much heat came out.",
+   "example": "Scientists once measured the energy in food by burning a bit in a calorimeter.",
+   "art": "A clear drawing that shows this: scientists once measured the energy in food by burning a bit in a calorimeter."
+  },
+  {
+   "term": "calorie",
+   "meaning": "One calorie is the heat that raises 1 gram of water by 1 degree Celsius. It is about 4.2 joules.",
+   "example": "It takes 200 calories to raise 200 grams of water by 1 degree.",
+   "art": "A clear drawing that shows this: it takes 200 calories to raise 200 grams of water by 1 degree."
+  },
+  {
+   "term": "joule",
+   "meaning": "A joule is the unit of energy that scientists prefer. One calorie is about 4.2 joules.",
+   "example": "A resting person gives out a hundred joules each second.",
+   "art": "A clear drawing that shows this: a resting person gives out about 100 joules every second."
+  },
+  {
+   "term": "kilocalorie",
+   "meaning": "A kilocalorie is a thousand calories. Food packets give their energy in kilocalories.",
+   "example": "A biscuit packet shows energy in kilocalories.",
+   "art": "A clear drawing that shows this: a biscuit packet shows energy in kilocalories."
+  },
+  {
+   "term": "melt",
+   "meaning": "To melt is to change from a solid to a liquid. Melting takes in heat.",
+   "example": "An ice cube melts in a glass of juice.",
+   "art": "A clear drawing that shows this: an ice cube melts in a glass of juice."
+  },
+  {
+   "term": "freeze",
+   "meaning": "To freeze is to change from a liquid to a solid. Freezing gives out heat.",
+   "example": "Water freezes in a freezer tray.",
+   "art": "A clear drawing that shows this: water freezes in a freezer tray."
+  },
+  {
+   "term": "crystal",
+   "meaning": "A crystal is a solid whose particles sit in neat rows.",
+   "example": "A grain of salt is a tiny crystal.",
+   "art": "A clear drawing that shows this: a grain of salt is a tiny crystal."
+  },
+  {
+   "term": "microbe",
+   "meaning": "A microbe is a living being too small to see alone, such as a bacterium or a yeast.",
+   "example": "Microbes feed on kitchen peels in a compost heap.",
+   "art": "A clear drawing that shows this: microbes feed on kitchen peels in a compost heap."
+  },
+  {
+   "term": "compost",
+   "meaning": "Compost is rotted leaves and kitchen peels that microbes have turned into food for soil.",
+   "example": "A heap of compost feels hot in the middle.",
+   "art": "A clear drawing that shows this: a heap of compost feels hot in the middle."
+  },
+  {
+   "term": "quicklime",
+   "meaning": "Quicklime is a white solid that gets very hot when water is added. It can burn skin and is never handled by a child.",
+   "example": "Some self-heating meal packs use quicklime and water.",
+   "art": "A clear drawing that shows this: some self-heating meal packs use quicklime and water."
+  },
+  {
+   "term": "swelling",
+   "meaning": "Swelling is the puffing up of a hurt part of the body, as the body sends repair cells to it.",
+   "example": "A twisted ankle swells in the first hours.",
+   "art": "A clear drawing that shows this: a twisted ankle swells in the first hours."
+  },
+  {
+   "term": "first aid",
+   "meaning": "First aid is the first help given to someone who is hurt, before a doctor comes.",
+   "example": "A grown-up wraps a cold pack in cloth as first aid for a bump.",
+   "art": "A clear drawing that shows this: a grown-up wraps a cold pack in cloth as first aid for a bump."
+  },
+  {
+   "term": "caloric",
+   "meaning": "Caloric was an old guess that heat was a fluid that flowed from hot things to cold things. Later experiments showed that heat is energy, not a fluid.",
+   "example": "People who believed in caloric thought a hot spoon poured its caloric into cold water.",
+   "art": "A clear drawing that shows this: people who believed in caloric thought a hot spoon poured its caloric into cold water."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Three Powders, One Water: which kitchen powders heat water and which cool it?",
+   "mins": 35,
+   "days": 1,
+   "context": "In this experiment you stir powders into tumblers of room-temperature water. You feel which tumblers get hotter or colder than a plain one.",
+   "question": "Water and powder both start at room temperature. Does a tumbler get hotter, colder or stay the same when a powder is stirred in? Does it depend on the powder?",
+   "predict": "For each powder, guess if its tumbler will feel hotter than the plain tumbler, colder or the same. Say why you think so. Write the guesses down before you stir anything.",
+   "fair_test": "All the tumblers are the same, hold the same amount of water that has stood in the room, and use one spoon each. One tumbler stays plain for comparison. Only the powder changes. The test is done three times with fresh water, because one try can be a fluke.",
+   "results_table": [
+    "Tumbler",
+    "My guess (hotter, colder or same)",
+    "What I felt compared with the plain tumbler",
+    "Rank (1 is hottest)",
+    "Thermometer reading, if you have one"
+   ],
+   "materials": [
+    {
+     "item": "5 steel tumblers of the same size, never glass",
+     "qty": 5
+    },
+    {
+     "item": "a jug of tap water that has stood in the room for 30 minutes",
+     "qty": 1
+    },
+    {
+     "item": "2 heaped tablespoons each of washing powder (measured by a grown-up), baking soda, table salt, and glucose powder or sugar",
+     "qty": 4,
+     "buy": "b-powders"
+    },
+    {
+     "item": "a tablespoon for measuring and 5 spoons for stirring",
+     "qty": 6
+    },
+    {
+     "item": "a paper tag and pencil for each tumbler",
+     "qty": 5
+    },
+    {
+     "item": "a digital thermometer, if the home has one, never a glass one",
+     "qty": 1,
+     "buy": "b-thermo"
+    },
+    {
+     "item": "a towel, and a sink for pouring the liquids away",
+     "qty": 1
+    }
+   ],
+   "safety": "A grown-up measures the washing powder, which can sting eyes and dry skin. Nobody tastes anything. Keep the powders away from eyes, mouths and children under 5. Keep faces back from the tumblers. Wash hands afterwards. If any powder gets in an eye, rinse the eye with clean water for several minutes and tell a grown-up. If anyone is hurt, call 112.",
+   "record": "Fill in the table for all three tries. Write one sentence each for what you think, what you saw and why. Draw one tumbler before and after, and draw where you think the heat went.",
+   "setup": [
+    {
+     "art": "A jug of water standing on a kitchen counter with five steel tumblers in a row and a paper tag on each.",
+     "caption": "1. Let a jug of tap water stand in the room for 30 minutes. Set out five tumblers with tags: plain, washing powder, baking soda, salt, glucose or sugar."
+    },
+    {
+     "art": "A hand pouring 4 tablespoons of water into each of five tumblers.",
+     "caption": "2. Put 4 tablespoons of this water in each tumbler. Leave the plain one alone."
+    },
+    {
+     "art": "A grown-up adding 2 heaped tablespoons of powder to one tumbler while a child stirs with a spoon.",
+     "caption": "3. A grown-up adds 2 heaped tablespoons of a powder to a tumbler. Stir for 30 seconds."
+    },
+    {
+     "art": "A child holding a tumbler low down beside the plain tumbler, comparing them with fingertips.",
+     "caption": "4. Hold the tumbler low down beside the plain one and compare. Rank them from hottest to coldest."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 3,
+     "do": "Fill a jug with tap water and leave it in the room for 30 minutes, so that the water is the room's temperature. Do not use water from the fridge or from a geyser. Set five steel tumblers in a row and tag each: plain, washing powder, baking soda, salt, and glucose or sugar. A grown-up brings the washing powder.",
+     "say": "All of the powders and the water start at the temperature of the room. What do you think will happen when we stir them together?",
+     "kid": "Set out five tumblers and tag them.",
+     "adult": false,
+     "parent": "Do this step 30 minutes ahead. Use a powder washing detergent and not a liquid. If your shop sells 'washing soda' as large, clear crystals, keep them aside. They should cool the water, not heat it. If it is the dry powder, it should heat it. Keep the powders out of reach of children under 5."
+    },
+    {
+     "id": "e1s2",
+     "mins": 3,
+     "do": "Ask your child to guess what will happen to each tumbler: hotter, colder or the same as the plain tumbler. Write the guesses and a reason. Do not correct them.",
+     "say": "Which powder do you think will make its tumbler hotter? Which will make it colder? Why?",
+     "kid": "Write your guesses and why.",
+     "adult": false,
+     "parent": "Guesses are worth more than right answers here. A child may say a powder will be 'hot' because it is strong. Accept it and test it."
+    },
+    {
+     "id": "e1s3",
+     "mins": 3,
+     "do": "Measure 4 tablespoons of the room-temperature water into each tumbler. Hold each tumbler low down on the side and feel it. Notice that all five feel the same. Touch the plain tumbler first each time.",
+     "say": "Do all the tumblers feel the same now? We will use the plain one to compare.",
+     "kid": "Pour water into each tumbler. Feel them. Do they feel the same?",
+     "adult": false,
+     "parent": "If one tumbler already feels different, check that all the water and tumblers have been in the room for the same time."
+    },
+    {
+     "id": "e1s4",
+     "mins": 10,
+     "do": "A grown-up measures 2 heaped tablespoons of washing powder into its tumbler. Stir for 30 seconds with its own spoon. Wait a moment, then hold the tumbler low down and compare it with the plain one. Do the same for baking soda, salt, and glucose or sugar, each in its own tumbler with its own spoon. Keep your face back from the tumblers. Rank all five from hottest to coldest and write the ranks in the table.",
+     "say": "Is this tumbler hotter, colder or the same as the plain one? How sure are you?",
+     "kid": "Stir each powder for 30 seconds. Feel each tumbler beside the plain one. Rank them.",
+     "adult": true,
+     "parent": "The washing powder tumbler should feel slightly hotter than the plain one, though some brands give a very small rise. The baking soda and glucose tumblers should feel cooler. Salt may be a little cooler, and sugar about the same. If a difference is hard to feel, hold the tumbler against the inside of the wrist. A digital thermometer helps, but never use a glass one.",
+     "ask": [
+      {
+       "q": "Which tumbler felt hottest, and which coldest?",
+       "good": [
+        "The washing powder tumbler may feel slightly hot, and the baking soda or glucose tumbler cooler.",
+        "It depends on the powder. Some heat the water and some cool it."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1s5",
+     "mins": 6,
+     "do": "Rinse the tumblers and spoons, and do the whole test two more times with fresh room-temperature water. Change the order of the powders each time. Fill in the table each time. Check if the same powder is hottest and the same coldest each time.",
+     "say": "Did you get the same ranks the second and third time? Why do we try three times?",
+     "kid": "Do the test twice more with fresh water. Change the order.",
+     "adult": false,
+     "parent": "If the results change from try to try, that is useful. A small difference may be a fluke. A result that comes up three times is trustworthy."
+    },
+    {
+     "id": "e1s6",
+     "mins": 5,
+     "do": "Now change one thing. In the baking soda tumbler, use 4 heaped tablespoons of powder in 4 tablespoons of water. In a fresh tumbler, use 2 heaped tablespoons of powder in 8 tablespoons of water. Compare each with the first result.",
+     "say": "What do you think happens to the cooling if we double the powder? What if we double the water?",
+     "kid": "Double the powder in one tumbler. Double the water in another. Compare.",
+     "adult": false,
+     "parent": "A larger amount of powder should cool the water further. A larger amount of water should cool less, since the heat taken in is shared among more water. Baking soda may not all dissolve, so the effect may be small. Treat it as a guide."
+    },
+    {
+     "id": "e1s7",
+     "mins": 3,
+     "do": "Look at the table. Which powders heated and which cooled? Did any show no change you could feel? Write what the test cannot tell us. It cannot say by how many degrees, or which part of the washing powder gave out the heat.",
+     "say": "The powders and the water were at room temperature before we mixed them. Where do you think the heat came from, or went to?",
+     "kid": "Write what you found and what you cannot tell.",
+     "adult": false,
+     "parent": "This test cannot show how many degrees the water changed unless you used a thermometer. Washing powder is a mix of many things, so the test cannot tell which one gives out the heat. If no tumbler felt hotter, that is a true result for your brand. Different brands hold different amounts of the part that heats the water.",
+     "think": "A thermometer showed the water at room temperature before mixing. Was there any heat in the powder that the thermometer could not show?"
+    },
+    {
+     "id": "e1s8",
+     "mins": 2,
+     "do": "Pour all the liquids down the sink with plenty of water. Wash the tumblers, spoons and hands. Put the powders away out of reach.",
+     "say": "Why do we wash hands even though we only touched the outside of the tumblers?",
+     "kid": "Pour the liquids into the sink. Wash your hands.",
+     "adult": false,
+     "parent": "Do not keep the liquids or use them for anything. If the washing powder touched anyone's skin, wash it off with water."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The rusting test: what does iron need to rust?",
+   "mins": 20,
+   "days": 5,
+   "context": "In this experiment you set four iron nails in four different places and watch over several days which ones rust. You find out what rusting needs, and what speeds it up.",
+   "question": "Does an iron nail rust in dry air, in damp air, in salty damp air, and under a layer of oil? Which rusts first?",
+   "predict": "Before you set up the nails, guess which nail will rust first and which will not rust at all. Say why you think so.",
+   "fair_test": "All four nails are the same kind and the same size, in the same kind of dish, in the same room. Only the nail's surroundings change. Each is looked at at the same time of day, and a photograph or a drawing is made each time.",
+   "results_table": [
+    "Day",
+    "Dry nail",
+    "Damp nail",
+    "Salty damp nail",
+    "Oiled nail"
+   ],
+   "materials": [
+    {
+     "item": "4 plain iron nails of the same size from a hardware shop, not shiny silver ones",
+     "qty": 4,
+     "buy": "b-nails"
+    },
+    {
+     "item": "4 small dishes or lids, and kitchen tissue",
+     "qty": 4
+    },
+    {
+     "item": "water, a teaspoon of salt and a spoon of cooking oil",
+     "qty": 1
+    },
+    {
+     "item": "a pencil, paper tags and a phone for photographs",
+     "qty": 1
+    }
+   ],
+   "safety": "Hold nails by the head, with the point away from the body. A grown-up handles the nails and the sharp points. Wash hands after touching rust. If anyone is scratched by a nail, wash the cut with clean water and tell a grown-up.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Set up four nails: dry, damp, salty damp and oiled. Photograph them."
+    },
+    {
+     "day": 2,
+     "mins": 5,
+     "what": "Look at each nail and keep the tissues damp. Photograph them."
+    },
+    {
+     "day": 3,
+     "mins": 5,
+     "what": "Look again and photograph them. Add a few drops of water to the damp tissues."
+    },
+    {
+     "day": 4,
+     "mins": 5,
+     "what": "Look again and photograph them."
+    },
+    {
+     "day": 5,
+     "mins": 10,
+     "what": "Compare all four nails. Rank them and explain the order."
+    }
+   ],
+   "record": "Fill in the table for each day. Draw the four nails on day 5. Write one sentence each for what you think, what you saw and why. If one nail is still bright, say what it was missing.",
+   "setup": [
+    {
+     "art": "Four dishes in a row, each holding one iron nail, and a paper tag on each: dry, damp, salty damp, oiled.",
+     "caption": "1. Set up four dishes with a nail in each and a tag."
+    },
+    {
+     "art": "A dish with a nail on wet tissue, and another with a nail on tissue wet with salt water.",
+     "caption": "2. Wet the tissue in two dishes. Use plain water in one and salt water in the other."
+    },
+    {
+     "art": "A nail under a thin coat of oil on damp tissue.",
+     "caption": "3. Coat the fourth nail with oil, and lay it on damp tissue."
+    },
+    {
+     "art": "The four nails on day five, with rust on two and none on the others.",
+     "caption": "4. Look each day and compare."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 15,
+     "do": "A grown-up hands you four plain iron nails. Put one on dry tissue in a dish. Put the second on tissue wetted with plain water. Put the third on tissue wetted with a teaspoon of salt in half a cup of water. Rub the fourth nail with a few drops of cooking oil to coat it. Then put it on tissue wetted with plain water. Tag each dish. Photograph each one.",
+     "say": "Iron needs two things from the air and water to rust. Which nail do you think has both, and which is missing something?",
+     "kid": "Set up four nails with tags. Take a photo of each.",
+     "adult": true,
+     "parent": "Plain iron nails are dark grey. Shiny silver nails are coated and rust slowly, so choose plain ones. Wash the nails first in soapy water to remove any oil. If you are using screws or other iron things, check they are not stainless.",
+     "ask": [
+      {
+       "q": "Which nail do you think will rust first, and why?",
+       "good": [
+        "The salty damp one, because salt speeds rusting.",
+        "The damp one, because rust needs water and air."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s2",
+     "mins": 5,
+     "do": "Look at each nail. Note any brown or orange patches. Photograph them. Keep the tissues damp by adding a few drops of water to the damp and salty damp tissues. Do not add water to the dry dish.",
+     "say": "What has changed on each nail since yesterday? Which nail has the most change?",
+     "kid": "Look at the nails. Draw any brown patches.",
+     "adult": false,
+     "parent": "Rust on the salty damp nail may begin within a day. In dry weather it may take longer. If nothing has changed, keep going and add a little water to the tissues.",
+     "wait": "Leave the nails for a day"
+    },
+    {
+     "id": "e2s3",
+     "mins": 5,
+     "do": "Look again at the same time of day. Photograph the four nails. Add a few drops of water to the damp and salty damp tissues. Write what has changed.",
+     "say": "Which nail is changing fastest? Is the oiled nail changing?",
+     "kid": "Look again. Draw the brown patches.",
+     "adult": false,
+     "parent": "Check the oiled nail. It should stay bright because the oil keeps water and air from the iron.",
+     "wait": "Leave the nails for a day"
+    },
+    {
+     "id": "e2s4",
+     "mins": 5,
+     "do": "Look again and photograph the nails. Add a few drops of water to the damp tissues if they have dried. Note which nails have rust and how much.",
+     "say": "Is the dry nail changing? Why or why not?",
+     "kid": "Look again. Write what you see.",
+     "adult": false,
+     "parent": "If the nails still show no rust, it is a dry season. Keep the tissues damp for 2 more days. If still nothing, try nails that are not shiny, or iron wire.",
+     "wait": "Leave the nails for a day"
+    },
+    {
+     "id": "e2s5",
+     "mins": 10,
+     "do": "Compare all four nails with the photographs. Rank them from most rust to least. Say what each nail was missing or had too much of. Then say how this fits the hand-warmer, which is rusting made fast. Wash your hands, and throw away the tissue, nails and rust.",
+     "say": "Which nail rusted first? What does that tell us about what rust needs? What does salt do?",
+     "kid": "Rank the nails. Say what rusting needs.",
+     "adult": false,
+     "parent": "Expect the salty damp nail to rust most and the damp nail less. The dry and oiled nails should rust least or not at all. This test cannot show the heat of rusting, which is far too small and slow to feel. A hand-warmer hurries it with iron powder, salt and air. Throw the nails away in the bin.",
+     "think": "Rusting gives out heat, though you cannot feel a nail get hot. Why can you not feel it?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Two hands, three bowls: why a thermometer is needed",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you find out that your skin does not measure temperature. You also feel steel and cotton in one room.",
+   "materials": [
+    {
+     "item": "3 bowls of water: cool from the fridge, room temperature, and comfortably warm tap water mixed by a grown-up",
+     "qty": 3
+    },
+    {
+     "item": "a steel tumbler and a cotton towel, both left in the room all day",
+     "qty": 2
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Do the two-hands test, then compare steel and cotton."
+    }
+   ],
+   "record": "Draw the three bowls and your two hands. Write what each hand felt in the middle bowl.",
+   "setup": [
+    {
+     "art": "Three bowls in a row labelled cool, middle and warm.",
+     "caption": "1. Set out three bowls: cool, room temperature and comfortably warm."
+    },
+    {
+     "art": "One hand in the cool bowl and one hand in the warm bowl.",
+     "caption": "2. Put one hand in the cool bowl and the other in the warm bowl for one minute."
+    },
+    {
+     "art": "Both hands in the middle bowl, with a question mark above each.",
+     "caption": "3. Now put both hands in the middle bowl."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 3,
+     "do": "A grown-up prepares the bowls. One is cool, with water from the fridge. One is at room temperature. One is comfortably warm, mixed from the tap and tested on the grown-up's inner wrist so that it is only pleasantly warm. Never use boiling water or very hot water.",
+     "say": "Which bowl will feel the hottest, and which the coldest?",
+     "kid": "Look at the three bowls. Guess which is which.",
+     "adult": true,
+     "parent": "Mix the warm bowl only from the tap, with cool water, until it feels like a pleasant bath. Do not heat water on a stove for this."
+    },
+    {
+     "id": "a1s2",
+     "mins": 7,
+     "do": "Put one hand in the cool bowl and the other in the warm bowl for one minute. Then put both hands into the middle bowl. Notice what each hand says. Say what temperature the middle bowl really is.",
+     "say": "The same water feels different to each hand. Which hand is right?",
+     "kid": "Put one hand in each outer bowl for one minute. Then both hands in the middle.",
+     "adult": false,
+     "parent": "The middle bowl is the same for both hands. The hands report how fast heat is coming in or going out, not the temperature.",
+     "ask": [
+      {
+       "q": "Does the middle bowl feel hot or cold?",
+       "good": [
+        "It feels cold to the hand from the warm bowl and warm to the hand from the cool bowl.",
+        "Both, because each hand compares it with what it felt before."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Touch the steel tumbler and the cotton towel that have been in the same room all day. Which feels colder? Then say what a thermometer would show for each.",
+     "say": "Is the steel really colder than the towel?",
+     "kid": "Touch the steel and the towel. Which feels colder?",
+     "adult": false,
+     "parent": "Both are at the temperature of the room. Both are at room temperature, and a thermometer would show one number for both. Steel feels colder because it takes heat from the finger fast.",
+     "think": "If your skin can be fooled, how would you check?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Ink in cool water and warm water: how fast do particles jiggle?",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you drop ink or food colour into cool and warm water and see which spreads faster, as a picture of faster particles in warmer water.",
+   "materials": [
+    {
+     "item": "2 clear plastic cups or tall steel tumblers, one with cold fridge water and one with comfortably warm tap water",
+     "qty": 2
+    },
+    {
+     "item": "ink or food colour, and a dropper or a thin spoon",
+     "qty": 1
+    },
+    {
+     "item": "a phone timer",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Drop colour into both cups and watch it spread for 3 minutes."
+    }
+   ],
+   "record": "Draw both cups after one minute and after three minutes. Write which spread faster.",
+   "setup": [
+    {
+     "art": "Two clear cups, one labelled cool and one warm, on a table.",
+     "caption": "1. Fill two clear cups, one with cool water and one with comfortably warm tap water."
+    },
+    {
+     "art": "A drop of ink falling into each cup and spreading in swirls.",
+     "caption": "2. Drop one drop of ink in each cup at the same moment and watch."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "A grown-up fills one clear cup with cold water from the fridge and another with comfortably warm tap water, tested on the wrist. Leave them still for a minute so the water stops moving.",
+     "say": "We have two cups. Where do you think the ink will spread fastest?",
+     "kid": "Look at the two cups. Guess which ink spreads faster.",
+     "adult": true,
+     "parent": "Keep the warm water gentle. Do not use water from a kettle or a stove."
+    },
+    {
+     "id": "a2s2",
+     "mins": 10,
+     "do": "Drop one drop of ink in each cup at the same moment. Do not stir. Watch for three minutes and draw both cups after one minute and after three minutes. Say which ink spread faster.",
+     "say": "Why might the ink spread faster in one cup? What are the water particles doing?",
+     "kid": "Add a drop of ink to each cup. Watch for three minutes.",
+     "adult": false,
+     "parent": "The difference may be small if the warm water is only a little warmer. It should still be visible in the first minute. Pour the water and ink down the sink, and wash the cups.",
+     "ask": [
+      {
+       "q": "Which ink spread faster, and what does that tell us about the water particles?",
+       "good": [
+        "The warm cup. Its particles are jiggling faster and knock the ink about more.",
+        "The faster particles in warm water spread the ink faster."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "The kulfi trick: does salt make ice colder?",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you use ice and salt to freeze a small cup of sweet water, as a kulfi seller does. You find that salty ice is colder than plain ice.",
+   "materials": [
+    {
+     "item": "crushed ice or ice cubes, about 2 cups, from the freezer",
+     "qty": 1
+    },
+    {
+     "item": "3 tablespoons of table salt",
+     "qty": 1
+    },
+    {
+     "item": "a large steel bowl and a small steel cup or tumbler",
+     "qty": 2
+    },
+    {
+     "item": "a spoon, a cloth, and a cup of water with a spoon of sugar or juice",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Make two ice baths, one plain and one salty, and see which freezes the small cup first."
+    }
+   ],
+   "record": "Draw the two baths. Write what happened to the sugar water in each cup after 15 minutes.",
+   "setup": [
+    {
+     "art": "A large steel bowl of ice with a small cup of sugar water standing in the middle.",
+     "caption": "1. Put a small cup of sugar water in a bowl of ice."
+    },
+    {
+     "art": "A hand sprinkling salt over the ice around the small cup.",
+     "caption": "2. Add salt to the ice around one cup, and no salt to the other."
+    },
+    {
+     "art": "A small cup of slushy ice crystals beside a cup of plain water.",
+     "caption": "3. After 15 minutes, check which cup has started to freeze."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 8,
+     "do": "Make two ice baths. In each large bowl, pack ice around a small steel cup that holds half a cup of sugar water or juice. Sprinkle 3 tablespoons of salt over the ice in one bowl only. Stir the ice and salt gently with a spoon, never with bare fingers.",
+     "say": "We have two baths of ice. One has salt. Which do you think gets colder?",
+     "kid": "Pack ice round the small cups. Add salt to one bath only.",
+     "adult": false,
+     "parent": "Use the same amount of ice and the same cup in each. Do not hold the salty ice in bare hands, because it is colder than ice and can hurt skin. Use a cloth to hold the bowl. If there is a digital thermometer, check the temperature of each bath without touching the salty ice."
+    },
+    {
+     "id": "a3s2",
+     "mins": 12,
+     "do": "Stir the sugar water in each cup gently every few minutes. After 15 minutes, look at each cup. The cup in the salty bath should have started to freeze into slush or ice crystals. The cup in the plain ice bath should still be liquid. If you wait longer, the salty cup freezes more.",
+     "say": "Which cup is freezing? What did the salt do to the ice?",
+     "kid": "Stir each cup. After 15 minutes, check which has frozen.",
+     "adult": false,
+     "parent": "If the salty cup does not freeze, use more salt or more ice, and keep the bath out of the sun. In very hot weather it may take 25 minutes. Do not taste any liquid that has been in contact with the salty ice or the bowl.",
+     "ask": [
+      {
+       "q": "Why does the salty ice freeze the cup when plain ice does not?",
+       "good": [
+        "Salt makes the ice melt, melting takes in heat, and the salty ice gets far colder than 0 degrees.",
+        "The salty ice is colder than plain ice, so it takes heat out of the cup faster."
+       ]
+      }
+     ],
+     "think": "Where does the heat from the sugar water go?"
+    },
+    {
+     "id": "a3s3",
+     "mins": 5,
+     "do": "Pour away the salty water. Wash the bowls and cups. Dry the cloth.",
+     "say": "What other food could you freeze this way without a freezer?",
+     "kid": "Clean up and wash your hands.",
+     "adult": false,
+     "parent": "Do not taste the slush, because the salty bath may have splashed in. Pour the salty water down the sink."
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Heating foods and cooling foods: what do families say, and what does a thermometer say?",
+   "days": 3,
+   "mins": 60,
+   "context": "In this project you ask grown-ups which foods they call heating or cooling. You test a few foods with a thermometer or your fingers. Then you compare the two kinds of knowing.",
+   "materials": [
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "four foods at room temperature, such as cucumber, ginger, mint leaves and a green chilli",
+     "qty": 4
+    },
+    {
+     "item": "a digital thermometer, if you have one",
+     "qty": 1,
+     "buy": "b-thermo"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Ask three grown-ups which foods they call heating and which cooling. Write their words and where they learned it."
+    },
+    {
+     "day": 2,
+     "mins": 25,
+     "what": "Put four foods at room temperature on a plate. Measure the temperature or feel each one. Note what each food makes your mouth feel like, only if your family eats it."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Compare the lists with your measurements. Write what the word 'heating' might mean in each."
+    }
+   ],
+   "record": "A table with three columns: the food, what families call it, and what a thermometer showed. A few sentences on what 'heating' and 'cooling' might mean.",
+   "setup": [
+    {
+     "art": "A child asking a grown-up a question with a notebook open.",
+     "caption": "1. Ask three grown-ups which foods they call heating and which cooling."
+    },
+    {
+     "art": "Four foods on a plate with a thermometer touching one of them.",
+     "caption": "2. Put four foods on a plate and measure their temperature."
+    },
+    {
+     "art": "A table with the family lists on one side and the thermometer numbers on the other.",
+     "caption": "3. Compare the lists with the numbers."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "Ask three grown-ups which foods they call heating and which cooling, and where they learned this. Write their words. Ask politely and do not argue. Different families and regions may give different lists.",
+     "say": "Which foods do you call heating, which cooling, and why do you think so?",
+     "kid": "Ask three grown-ups. Write their lists.",
+     "adult": false,
+     "parent": "Lists differ between regions and families, and some foods are put in different groups in different places. Treat each list as what a family says, and not as a fact for the lesson. Do not make anyone feel wrong.",
+     "wait": "Ask on a day when people are free to talk"
+    },
+    {
+     "id": "p1s2",
+     "mins": 25,
+     "do": "Put four foods on a plate at room temperature, such as cucumber, ginger, mint and a green chilli. Measure the temperature of each with a digital thermometer, or touch each. Write the numbers. If your family eats these foods, notice what each makes the mouth feel like. Never taste anything you are not used to.",
+     "say": "If a family calls ginger heating and cucumber cooling, what would the thermometer say?",
+     "kid": "Measure each food at room temperature. Write the numbers.",
+     "adult": false,
+     "parent": "All four foods should read about the same, because they have been in the room. A chilli can make the mouth feel hot though its temperature is the same as the cucumber's. It acts on the skin's sensors for heat. Nobody tastes a food that they do not usually eat.",
+     "ask": [
+      {
+       "q": "What did the thermometer say about the foods the families called heating and cooling?",
+       "good": [
+        "The foods were all about the same temperature, which was the room's.",
+        "The thermometer measures the jiggling of particles, and the families may mean something else."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "Compare the three lists with the thermometer numbers. Write what 'heating' and 'cooling' could mean for the grown-ups, and what 'hot' and 'cold' mean on a thermometer. Are they one idea or two? Write your view.",
+     "say": "Is 'heating' about the temperature of the food, or about what the food does to the body?",
+     "kid": "Compare your lists with the numbers. Write what you think.",
+     "adult": false,
+     "parent": "Traditional systems such as Ayurveda use 'heating' and 'cooling' for how a food acts on the body. That is a different idea from temperature. Present both views fairly, and leave the question open.",
+     "think": "Can two different ideas share one word, and does that make either of them wrong?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Slow the melt: keep an ice cube from melting for as long as you can",
+   "mins": 40,
+   "context": "This is a design problem. Heat moves from the warm room into the ice. You design a wrapper from home things that slows that heat.",
+   "problem": "Keep one ice cube from melting for as long as possible, using only things from home. There is more than one good answer.",
+   "constraints": [
+    "Use one ice cube from the freezer for each design, all of the same size.",
+    "No electricity, no flame, no hot water, and no ice box made for the purpose.",
+    "Check each design every 15 minutes and write what is left of the ice.",
+    "Leave one ice cube in an open steel cup as the plain comparison."
+   ],
+   "materials": [
+    "a tray of ice cubes, steel and plastic cups, newspaper, a cloth, foil, a steel dabba with a lid, a towel and a phone timer"
+   ],
+   "setup": [
+    {
+     "art": "A plain ice cube in an open steel cup on a table.",
+     "caption": "1. Put one ice cube in an open steel cup as the plain comparison."
+    },
+    {
+     "art": "Three ice cubes wrapped in foil, newspaper and a cloth, each in a cup.",
+     "caption": "2. Wrap other ice cubes in different things and put each in a cup."
+    },
+    {
+     "art": "A child checking the ice cubes with a phone timer showing 15 minutes.",
+     "caption": "3. Check the cubes every 15 minutes and write what is left."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Put one ice cube in an open steel cup in the room and note the time. Check it every 15 minutes. Write how long it takes to melt to half its size and how long to melt away. This is the time to beat.",
+     "say": "What do you think makes ice melt? Where does the heat come from?",
+     "kid": "Put one ice cube in an open cup. Note the time.",
+     "adult": false,
+     "parent": "Use the same room position for every cube, away from sun, fans and the stove. Heat flows from the warm room into the cold ice, so the aim is to slow that flow."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 12,
+     "do": "Try the usual solutions, one at a time. Wrap an ice cube in newspaper. Wrap one in a cloth or an old sock. Put one in a closed steel dabba. Put each in its own cup and note the time. Check every 15 minutes.",
+     "say": "Which wrapping do you think will slow the melting most? Why?",
+     "kid": "Wrap three ice cubes in different things. Check them every 15 minutes.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which wrapping kept the ice longest?",
+       "good": [
+        "The one that slows heat the most, such as thick cloth or several layers of paper.",
+        "Trapped air in cloth or paper slows the heat."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 12,
+     "do": "Try something surprising. Wrap an ice cube in foil and then cloth, or in cloth with a layer of foil outside. Put it in a dabba padded with crumpled newspaper. Stand one cup on a folded towel. Try two or three designs and check them every 15 minutes.",
+     "say": "Why might crumpled paper keep the ice longer than flat paper?",
+     "kid": "Try two surprising wrappings. Check them every 15 minutes.",
+     "adult": false,
+     "parent": "Do not rank one answer as the true one. A design that keeps the ice long is only one kind of 'best'. Cost, weight and ease of carrying matter as well. If the room is cold, use a warmer spot, or check every 30 minutes.",
+     "think": "The same wrapping that keeps ice cold can keep hot food hot. Why?"
+    },
+    {
+     "id": "ch1s4",
+     "mins": 8,
+     "do": "Draw your best design. Write how long it kept the ice compared with the plain cup. Say how heat moves, and which way, in your design.",
+     "say": "Where does the heat go, and what does your wrapper do to it?",
+     "kid": "Draw your best design. Write how long it kept the ice.",
+     "adult": false,
+     "parent": "A strong answer says that heat moves from the warm room into the ice. The wrapper slows it, often by trapping air."
+    }
+   ],
+   "general": [
+    "Wrap the cube in several layers of cloth or newspaper to trap air.",
+    "Put the wrapped cube in a closed dabba so that warm air cannot flow past it.",
+    "Stand the cup on a towel or folded newspaper, so that less heat comes up from the table."
+   ],
+   "creative": [
+    "Wrap the cube in crumpled newspaper, then foil, then cloth.",
+    "Bury the cube in a bowl of dry rice or puffed rice.",
+    "Put a cup inside a larger dabba, and fill the space with crumpled paper."
+   ],
+   "your_turn": "Invent your own way to slow the melt. Check it every 15 minutes against the plain cup, and say how heat moves in your design."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Gives or Takes? A card game about heat",
+   "mins": 25,
+   "players": "1 to 4 players. A parent and a child are enough, and a child can play alone.",
+   "context": "In this card game you decide whether a change gives out heat, takes it in, or gives out little. Other players may challenge you.",
+   "setup": [
+    {
+     "art": "Three paper mats in a row labelled 'Gives out heat', 'Takes in heat' and 'Little or no heat', with a pile of cards beside them.",
+     "caption": "1. Make three mats from paper. Shuffle the 24 cards and deal 4 to each player."
+    },
+    {
+     "art": "A player placing a card face down on one of the mats while another player points and says challenge.",
+     "caption": "2. On your turn, put a card face down on a mat. Another player may challenge."
+    },
+    {
+     "art": "A card turned over to show the answer on its back and a score sheet beside it.",
+     "caption": "3. Turn the card over. Score the points."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 event cards, two-sided",
+     "items": [
+      {
+       "f": "Wet plaster setting on a broken arm.",
+       "b": "Gives out heat. A setting reaction is exothermic, so a cast feels hot for some minutes."
+      },
+      {
+       "f": "An iron gate rusting in the rain.",
+       "b": "Gives out heat, but far too slowly to feel. Rusting is exothermic."
+      },
+      {
+       "f": "A hand-warmer pouch after the wrapper is torn.",
+       "b": "Gives out heat. The iron powder rusts fast when air reaches it."
+      },
+      {
+       "f": "Charcoal glowing in a kangri.",
+       "b": "Gives out heat. Charcoal joins with oxygen and gives out a lot of heat."
+      },
+      {
+       "f": "A candle burning.",
+       "b": "Gives out heat, and light too. Burning is exothermic, and much more heat than light comes out."
+      },
+      {
+       "f": "Wet cement setting in a big dam.",
+       "b": "Gives out heat. Engineers must carry the heat away, or the concrete can crack."
+      },
+      {
+       "f": "A compost heap of peels and leaves.",
+       "b": "Gives out heat. Microbes feeding on the scraps make heat, and the middle can get hot."
+      },
+      {
+       "f": "Water freezing in an ice tray.",
+       "b": "Gives out heat. A liquid giving out heat as it turns solid is an exothermic change."
+      },
+      {
+       "f": "A click-disc hand-warmer after the click.",
+       "b": "Gives out heat. The liquid freezes into crystals and the pouch heats."
+      },
+      {
+       "f": "The body using a biscuit's energy.",
+       "b": "Gives out heat. Reactions in the cells give out the heat that keeps a body near 37 degrees."
+      },
+      {
+       "f": "Grains of urea dissolving in an ice pack.",
+       "b": "Takes in heat. Pulling the grains apart needs energy, and the water pays, so the pack gets cold."
+      },
+      {
+       "f": "Baking soda dissolving in water.",
+       "b": "Takes in heat. The water cools a little as the powder dissolves."
+      },
+      {
+       "f": "Baking soda stirred into vinegar.",
+       "b": "Takes in heat. This reaction is endothermic, and the tumbler turns a little colder."
+      },
+      {
+       "f": "Glucose powder dissolving in water.",
+       "b": "Takes in heat. The water should cool by a few degrees."
+      },
+      {
+       "f": "An ice cube melting in a glass of juice.",
+       "b": "Takes in heat. Melting takes heat from the juice, so the juice cools."
+      },
+      {
+       "f": "Salt thrown on ice by a kulfi seller.",
+       "b": "Takes in heat. Salt makes the ice melt, and melting takes in heat, so the ice gets far below zero."
+      },
+      {
+       "f": "Table salt dissolving in water.",
+       "b": "Takes in a little heat. The water cools very slightly, too little to use."
+      },
+      {
+       "f": "Fruit salt fizzing in a glass of water.",
+       "b": "Usually takes in a little heat. The fizzing mixture can feel a little cooler."
+      },
+      {
+       "f": "A click-disc hand-warmer being reset in hot water by a grown-up.",
+       "b": "Takes in heat. The crystals melt back into liquid."
+      },
+      {
+       "f": "A tray of ice cubes melting on a steel plate.",
+       "b": "Takes in heat. Melting takes heat from the plate, and steel carries heat in quickly."
+      },
+      {
+       "f": "Sugar dissolving in a cup of tea.",
+       "b": "Little or no change you can feel. Sugar changes the temperature of water only slightly."
+      },
+      {
+       "f": "A glow stick bent so its liquids mix.",
+       "b": "Little heat. The energy comes out mostly as light, and the stick stays at room temperature."
+      },
+      {
+       "f": "A firefly's light.",
+       "b": "Little heat. The energy comes out mostly as light, with almost no heat."
+      },
+      {
+       "f": "A torch cell lighting a bulb.",
+       "b": "Little heat in the cell itself. The reaction is arranged to make an electric current."
+      }
+     ]
+    },
+    {
+     "kind": "mats",
+     "title": "3 mats to write on three sheets of paper",
+     "items": [
+      "Gives out heat.",
+      "Takes in heat.",
+      "Little or no heat."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet to copy by hand: one row for each player, with a mark for each point",
+     "items": [
+      "Player name.",
+      "Points: 1 for a right card, 2 for a right card that was challenged.",
+      "Points for a right challenge: 1.",
+      "Total."
+     ]
+    }
+   ],
+   "rules": [
+    "Lay the three mats side by side. Shuffle the 24 cards, deal 4 to each player, and put the rest face down as the draw pile.",
+    "On your turn, pick one card from your hand and read the front aloud. Choose a mat for it and put it face down on that mat.",
+    "Any other player may say 'Challenge' and name a different mat. The first to speak is the challenger.",
+    "Turn the card over and read the back. If the owner chose the right mat and nobody challenged, the owner scores 1 point. If the owner was right and was challenged, the owner scores 2 points.",
+    "If the owner was wrong, the owner scores nothing. A challenger who named the right mat scores 1 point.",
+    "Put the card face up in the discard pile. Then draw one card from the pile, if any are left.",
+    "A player with no cards left in hand skips their turns. The game ends when all 24 cards have been played.",
+    "The player with the most points wins. A tie is a shared win. 24 cards are played in all, so each player has 12, 8 or 6 turns with 2, 3 or 4 players.",
+    "Playing alone: turn the cards over one at a time, say a mat first, and score 1 point for each right one. Try to score more than 18 out of 24.",
+    "Some answers say 'usually' or 'slightly'. If the back says a mat is right and you can argue for another mat, say so. The group may agree to score both."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Make three mats from three sheets of paper and label them. Cut out the cards or copy them by hand. Shuffle the cards and deal 4 to each player.",
+     "say": "Which changes give out heat, and which take it in? Which do you think are hard to place?",
+     "kid": "Make the mats. Shuffle the cards. Deal 4 each.",
+     "adult": false,
+     "parent": "A grown-up cuts the cards if the child is under 8. Do not tell the answers before the play."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the game. Take turns to place a card, face down, on a mat. Others may challenge. Turn the card to check, and score.",
+     "say": "Which mat does this card go on? Why do you think so?",
+     "kid": "Place a card. Challenge if you disagree. Turn it over and score.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a candle belong on 'gives out heat' even though it also gives out light?",
+       "good": [
+        "Most of the energy that leaves the candle is heat, with only a little as light.",
+        "The flame gives out far more heat than light."
+       ]
+      }
+     ],
+     "think": "Which card made you change your mind?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Add up the points. Then each player picks one card where the answer surprised them and says why it surprised them.",
+     "say": "Which answer surprised you most? What did you think before you saw the back?",
+     "kid": "Add the points. Pick a surprising card.",
+     "adult": false,
+     "parent": "Some answers may be debated. Dissolving, for example, is called a physical change in many books, and some chemists call it a reaction. The heat answer is the same either way."
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Heat, cold and the powders (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can tell heat from temperature, say which way heat moves and tell heat-giving changes from heat-taking ones.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which job do your fingers do well when testing temperature?",
+     "why": "Fingers feel how fast heat moves, so they can compare two similar things. They cannot give an exact number or the amount of heat.",
+     "outcome": 0,
+     "opts": [
+      "Telling the exact temperature of any material.",
+      "Telling which of two things made of the same material is hotter.",
+      "Telling how much heat a thing holds."
+     ],
+     "a": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "When an ice cube chills your hand, cold flows from the ice into your hand.",
+     "a": false,
+     "why": "False. Heat leaves your hand and flows into the ice. There is no separate thing called cold that flows.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "A reaction that gives out heat is called ____.",
+     "a": [
+      "exothermic"
+     ],
+     "why": "'Exo' means out and 'thermic' is about heat. Plaster setting and rusting are exothermic.",
+     "outcome": 5
+    },
+    {
+     "t": "sort",
+     "p": "Sort each change by whether it gives out heat or takes in heat.",
+     "cats": [
+      "Gives out heat",
+      "Takes in heat"
+     ],
+     "items": [
+      [
+       "plaster setting on a broken arm",
+       "Gives out heat"
+      ],
+      [
+       "iron rusting on a gate",
+       "Gives out heat"
+      ],
+      [
+       "grains dissolving in an ice pack",
+       "Takes in heat"
+      ],
+      [
+       "a hand-warmer pouch opened to air",
+       "Gives out heat"
+      ],
+      [
+       "ice melting in a drink",
+       "Takes in heat"
+      ]
+     ],
+     "a": "as given",
+     "why": "Setting, rusting and an opened hand-warmer give out heat. Dissolving the ice pack's grains and melting ice take heat in.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each part of a hand-warmer to its job.",
+     "pairs": [
+      [
+       "iron powder",
+       "rusts and gives out the heat"
+      ],
+      [
+       "salt",
+       "speeds up the rusting"
+      ],
+      [
+       "charcoal",
+       "spreads the heat"
+      ],
+      [
+       "vermiculite",
+       "holds the water"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each part has a job. The iron is the fuel, and the others help it rust steadily.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these steps of a hand-warmer in order.",
+     "a": [
+      "The wrapper is torn open",
+      "Air reaches the iron powder",
+      "The iron joins with oxygen",
+      "Heat comes out",
+      "The pouch stays hot for hours"
+     ],
+     "why": "The sealed wrapper keeps air out. Once it is open, oxygen reaches the iron, the reaction runs, and the heat comes out slowly through fine holes.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Why do we keep one plain tumbler of water beside the others?",
+     "lines": 3,
+     "a": "The plain tumbler is something to compare with. Fingers judge a difference between two things better than a single one.",
+     "why": "A strong answer says that the plain tumbler is the fair comparison, and that it shows what no change feels like.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A friend says: 'Washing powder in water got hot, so the powder was hot.' What is missing?",
+     "why": "Both started at room temperature. The heat came out of the powder as it dissolved, from energy stored in the way its particles are held.",
+     "outcome": 6,
+     "opts": [
+      "Both were at room temperature, so the heat came from the change.",
+      "Nothing, the powder was hot.",
+      "The tumbler was heated by the table."
+     ],
+     "a": 0
+    },
+    {
+     "t": "draw",
+     "p": "Draw an instant ice pack before and after the inner bag bursts. Show where the heat goes.",
+     "a": "The first picture shows a bag of water inside a bag of grains. The second shows the grains spread in water and arrows of heat going from the water into the grains.",
+     "why": "Dissolving takes in heat. The water gives it up, so the pack gets cold.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Should a fresh sprained ankle be treated with a cold pack?",
+     "views": [
+      {
+       "who": "A doctor who follows the older advice (a real view)",
+       "says": "Yes. Cooling eases pain and limits swelling for a while, so it helps at first."
+      },
+      {
+       "who": "A doctor who has changed his mind (a real view)",
+       "says": "Swelling is part of how the body mends, so ice may slow healing. Use it only for pain, for a few minutes."
+      }
+     ],
+     "ask": "What would you want to know before you decide? What would you do about the pain in the meantime?",
+     "a": "Answers vary. A strong answer says that doctors disagree about healing and that ice does ease pain. It adds that a cold pack is wrapped in cloth and used for short times.",
+     "why": "The cold pack does exactly what its chemistry says. What it does to healing is the open part, so neither view is marked right.",
+     "outcome": 7
+    },
+    {
+     "t": "truefalse",
+     "p": "A thermometer measures how much heat a thing holds.",
+     "a": false,
+     "why": "False. A thermometer measures temperature, which is how fast the particles jiggle. A bucket at 40 degrees holds far more heat than a cup at 70 degrees.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A hot spoon is put into cool water. What happens to the water's particles?",
+     "why": "Heat passes from the hotter spoon to the cooler water, until both are at one temperature. The water's particles gain speed.",
+     "outcome": 1,
+     "opts": [
+      "They slow down as the spoon's speed up.",
+      "Nothing happens to them.",
+      "They speed up as the spoon's particles slow down."
+     ],
+     "a": 2
+    },
+    {
+     "t": "count",
+     "p": "A room is at 25 degrees Celsius and a healthy body is at 37 degrees. How many degrees hotter is the body?",
+     "a": "12",
+     "why": "37 − 25 = 12 degrees. Heat leaves the warmer body for the cooler room.",
+     "outcome": 1
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Rusting, plaster setting, a hand-warmer opened, baking soda stirred into vinegar.",
+     "a": "Baking soda stirred into vinegar, because it takes in heat. The other three give out heat.",
+     "why": "Exothermic changes give out heat and endothermic changes take it in. Baking soda in vinegar is endothermic.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why is a hand-warmer sold in a sealed plastic wrapper?",
+     "why": "The reaction needs oxygen from the air. With the wrapper on, no oxygen reaches the iron, and the store of heat stays unused.",
+     "outcome": 3,
+     "opts": [
+      "It keeps air out, so the iron cannot rust until opened.",
+      "It keeps the heat in.",
+      "It stops the pouch from getting wet."
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Packs, amounts and forms of energy (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to use hand-warmers and ice packs on new cases. You also count how amounts change the result.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Heat leaves your ankle and goes into an ice pack. What happens to the ankle's particles?",
+     "why": "When heat leaves, the particles lose speed, and the ankle cools. They never stop moving.",
+     "outcome": 1,
+     "opts": [
+      "They speed up a little.",
+      "They slow down a little.",
+      "They stop moving."
+     ],
+     "a": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "An ice pack gets cold because dissolving the grains takes heat from the water.",
+     "a": true,
+     "why": "True. Pulling the grains apart needs energy, which comes from the motion of the water particles. Nothing cold was put in.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "A change that takes in heat is called ____.",
+     "a": [
+      "endothermic"
+     ],
+     "why": "'Endo' means in. Melting ice and dissolving the grains of an ice pack are endothermic.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Two spoons of powder cool four spoons of water by 4 degrees. The same powder goes into eight spoons of water. About how much does it cool?",
+     "why": "The same heat is shared among twice as much water, so the change is half as big. 4 ÷ 2 = 2.",
+     "outcome": 2,
+     "opts": [
+      "About 2 degrees.",
+      "About 8 degrees.",
+      "About 4 degrees."
+     ],
+     "a": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each thing to what makes it hot or cold.",
+     "pairs": [
+      [
+       "hand-warmer",
+       "iron rusting fast"
+      ],
+      [
+       "instant ice pack",
+       "grains dissolving in water"
+      ],
+      [
+       "click-disc warmer",
+       "a liquid freezing into crystals"
+      ],
+      [
+       "kulfi seller's ice",
+       "salt making ice melt"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each uses a different change. Two give out heat and two take heat in.",
+     "outcome": 5
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one by the main form in which its energy leaves.",
+     "cats": [
+      "Mostly heat",
+      "Mostly light",
+      "Electric current"
+     ],
+     "items": [
+      [
+       "a hand-warmer",
+       "Mostly heat"
+      ],
+      [
+       "a glow stick",
+       "Mostly light"
+      ],
+      [
+       "a torch cell",
+       "Electric current"
+      ],
+      [
+       "a compost heap",
+       "Mostly heat"
+      ],
+      [
+       "a firefly",
+       "Mostly light"
+      ]
+     ],
+     "a": "as given",
+     "why": "A reaction is a store being emptied. Heat is the commonest way out, though light and electric current are others.",
+     "outcome": 6
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from coldest to hottest.",
+     "a": [
+      "Ice and salt",
+      "An instant ice pack",
+      "Water at room temperature",
+      "A hand-warmer pouch"
+     ],
+     "why": "Salted ice can reach about minus 15 degrees. An ice pack is about 0 to 5. A room is about 25 degrees, and a hand-warmer is at 50 to 60.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "A hand-warmer in its wrapper is at room temperature. Where is its heat before the wrapper is torn?",
+     "lines": 3,
+     "a": "The heat is stored as chemical energy in the iron and oxygen, which are kept apart. When they join, the stored energy comes out as heat.",
+     "why": "A strong answer says that the energy was stored in how the iron and oxygen hold on to each other. A thermometer cannot show that.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "A friend's washing powder tumbler did not feel hotter. Give two reasons that may explain it.",
+     "lines": 3,
+     "a": "The brand may hold little of the part that gives out heat. The powder may be damp or old. She may have used too much water. The powder may have been washing soda crystals, which cool.",
+     "why": "A strong answer says that brands differ. It says a missing rise is a real result and not a failure.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw the table you would fill in for three powders, with its headings and rows.",
+     "a": "A table with a row for each tumbler. Columns for the guess, for what was felt compared with the plain one, and for the rank.",
+     "why": "A good table has a plain tumbler row to compare, and records the guess before the test.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Heating and cooling foods: are 'heating' and 'cooling' about temperature?",
+     "views": [
+      {
+       "who": "A traditional healer (an imagined view)",
+       "says": "These words describe how a food acts on the body, which has been learned over many generations."
+      },
+      {
+       "who": "A physicist (an imagined view)",
+       "says": "Hot and cold on a thermometer mean the speed of particles. A cucumber and a chilli at room temperature have the same temperature."
+      }
+     ],
+     "ask": "Are these two meanings of one idea or two ideas with one word? What would you ask each person?",
+     "a": "Answers vary. A strong answer says the words have different meanings in each way of knowing, and that neither is shown wrong by a thermometer.",
+     "why": "A thermometer measures temperature. Traditional lists describe something else, so the two views are not in direct conflict.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A tiny spark at over 1,000 degrees hardly hurts, but a cup of water at 100 degrees burns badly. Why?",
+     "why": "Heat depends on the amount of stuff as well as the temperature. The spark is tiny, so little heat goes into your hand.",
+     "outcome": 0,
+     "opts": [
+      "The spark is colder than it looks.",
+      "Water always carries more heat than a spark.",
+      "The spark has very few particles, so it holds very little heat."
+     ],
+     "a": 2
+    },
+    {
+     "t": "count",
+     "p": "One calorie raises 1 gram of water by 1 degree. How many calories raise 200 grams of water by 8 degrees?",
+     "a": "1600",
+     "why": "200 × 8 = 1,600 calories. This is about the heat from 1 gram of rusting iron.",
+     "outcome": 1
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Iron powder, salt, charcoal, sugar.",
+     "a": "Sugar, because a hand-warmer does not contain sugar. The other three are in a hand-warmer.",
+     "why": "A hand-warmer holds iron powder, salt, charcoal, water and vermiculite.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A refrigerator moves heat from the warm kitchen into its cold inside.",
+     "a": false,
+     "why": "False. Heat does not go from cold to hot by itself. A refrigerator uses a motor to push heat from its cold inside out into the kitchen.",
+     "outcome": 1
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty reasoning and open questions about heat (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet asks you to spot faulty reasoning, to judge claims and to meet questions about heat that nobody has settled.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A thermometer gives the same reading for a fresh hand-warmer and a spent one. What does that show?",
+     "why": "Temperature shows only the jiggling of particles. The store sits in how particles hold each other, and is not a temperature.",
+     "outcome": 6,
+     "opts": [
+      "Both pouches hold the same stored energy.",
+      "A thermometer cannot show stored chemical energy.",
+      "The thermometer is broken."
+     ],
+     "a": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "If a tumbler of salt water feels the same as the plain tumbler, salt changes the temperature not at all.",
+     "a": false,
+     "why": "False. Salt cools the water slightly, but the change may be too small for fingers to feel. A thermometer would show it.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why does an ice pack hold a lot of grains and only a little water?",
+     "why": "The same heat taken from a small amount of water gives a bigger drop in temperature.",
+     "outcome": 4,
+     "opts": [
+      "Less water shares the heat taken, so it cools more.",
+      "The water is too heavy to carry.",
+      "Grains make the pack look full."
+     ],
+     "a": 0
+    },
+    {
+     "t": "fill",
+     "p": "In a hand-warmer, the cloth's fine holes control how fast ____ reaches the iron.",
+     "a": [
+      "oxygen"
+     ],
+     "why": "The iron can rust only as fast as oxygen arrives, so the heat comes out slowly for hours.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order for a hot spoon in cool water.",
+     "a": [
+      "The spoon's particles jiggle fast",
+      "They knock the water's slower particles",
+      "The water's particles speed up",
+      "The spoon's particles slow down",
+      "The spoon and water are at one temperature"
+     ],
+     "why": "Fast particles pass energy to slow ones when they collide. The spoon cools, the water warms, and both end at one temperature.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each word to its meaning.",
+     "pairs": [
+      [
+       "exothermic",
+       "heat goes out"
+      ],
+      [
+       "endothermic",
+       "heat goes in"
+      ],
+      [
+       "dissolve",
+       "break up and spread through a liquid"
+      ],
+      [
+       "chemical energy",
+       "energy stored in how particles hold each other"
+      ]
+     ],
+     "a": "as given",
+     "why": "These four words are used when we talk about reactions that give or take heat.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A kulfi seller adds salt to ice and the ice gets colder. Explain how.",
+     "lines": 3,
+     "a": "Salt makes the ice melt. Melting takes in heat, so the salty ice falls far below zero, cold enough to freeze the kulfi mix.",
+     "why": "A strong answer links salt, melting, taking in heat and a lower temperature.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A doctor advised ice in 1978, and in 2014 said he might have been wrong. What does that show?",
+     "why": "Science changes with evidence. A doctor who says 'I was wrong' is behaving as a scientist should.",
+     "outcome": 7,
+     "opts": [
+      "Doctors should never be trusted.",
+      "Ice is harmful in all cases.",
+      "Advice can change with new evidence, and an honest scientist says so."
+     ],
+     "a": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Is dissolving a chemical reaction?",
+     "views": [
+      {
+       "who": "The usual school textbook view",
+       "says": "No. It is a physical change, because drying the water brings the same grains back."
+      },
+      {
+       "who": "Many working chemists",
+       "says": "Perhaps. When a salt dissolves, old attachments break and new ones form with water particles, like a reaction."
+      }
+     ],
+     "ask": "Does the label change anything about the heat that an ice pack takes in?",
+     "a": "Answers vary. A strong answer says the heat taken in is the same whatever we call it. People draw the physical-chemical line, and nature does not.",
+     "why": "Chemists do not agree on the label, so neither view is marked right.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Write one question about heat, cold or energy that nobody can answer yet.",
+     "lines": 3,
+     "a": "Answers vary. For example: what is energy? Or: does ice speed up or slow down healing? A good question is a real open one.",
+     "why": "A good question has no agreed answer yet, and a strong answer also names a way to begin to find out.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw the water particles before and after a grain dissolves in an ice pack. Show how their speed changes.",
+     "a": "Before: water particles with long motion lines around a grain. After: grains spread among water particles with shorter motion lines.",
+     "why": "The water's particles lose speed as they pull the grain apart, so the temperature falls.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "Two spoons of glucose cool four spoons of water by 6 degrees. How much would four spoons cool it? How much would two spoons in eight spoons of water?",
+     "a": "12 and 3",
+     "why": "Double the powder gives double the cooling, 6 × 2 = 12. Double the water halves it, 6 ÷ 2 = 3. This holds only while all the powder dissolves.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A friend seals a spent hand-warmer in an airtight bag to start it again. What happens?",
+     "why": "A spent pouch has no iron left to rust, so no reaction can run. Shaking does not put the energy back.",
+     "outcome": 6,
+     "opts": [
+      "Nothing. The iron has rusted and the store is used up.",
+      "It heats again when the bag is shaken.",
+      "It heats more than before."
+     ],
+     "a": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Heat can flow from a colder thing to a hotter thing by itself.",
+     "a": false,
+     "why": "False. Left alone, heat goes only from hotter to cooler, until both are at one temperature.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Wet plaster feels hot as it sets on a broken arm. What kind of change is this?",
+     "why": "The setting gives out heat, so the cast feels hot. Every reaction measured so far has either given out or taken in energy.",
+     "outcome": 5,
+     "opts": [
+      "An endothermic reaction.",
+      "A change with no energy.",
+      "An exothermic reaction."
+     ],
+     "a": 2
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Why does a steel spoon feel colder than a wooden spoon in the same room?",
+   "why": "Both are at room temperature. The skin senses how fast heat leaves, and steel takes it away faster than wood.",
+   "outcome": 0,
+   "opts": [
+    "Steel carries heat away from the finger faster.",
+    "Steel is at a lower temperature.",
+    "Wood warms up the room."
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which holds more heat energy: a cup of tea at 70 degrees or a bucket of water at 40 degrees?",
+   "why": "Heat depends on the amount of stuff as well as the temperature. The bucket has about a hundred times as much water.",
+   "outcome": 0,
+   "opts": [
+    "The cup, because it is hotter.",
+    "They hold the same.",
+    "The bucket, because it has many more particles."
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "You hold a cold steel tumbler. Which way does heat move?",
+   "why": "Heat goes from the hotter thing to the cooler thing. There is no cold that flows.",
+   "outcome": 1,
+   "opts": [
+    "From the tumbler into your hand.",
+    "From your hand into the tumbler.",
+    "It does not move."
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Which is the fair way to test what a powder does to water?",
+   "why": "A fair test changes one thing, here the powder, and keeps the rest the same. A plain tumbler shows what no change feels like.",
+   "outcome": 2,
+   "opts": [
+    "Different amounts of water for each powder.",
+    "Use hot water for one powder and cold water for another.",
+    "Equal room-temperature water, with one tumbler left plain."
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A child says, 'Baking soda made the water colder, so the baking soda must have been cold.' What is wrong?",
+   "why": "Everything began at room temperature. Dissolving took heat from the water.",
+   "outcome": 2,
+   "opts": [
+    "Nothing is wrong.",
+    "Both were at room temperature, so the cooling came from the dissolving.",
+    "The water was colder than the room."
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "What job does salt do in a hand-warmer?",
+   "why": "Salt makes iron rust faster. Vermiculite holds the water and charcoal spreads the heat.",
+   "outcome": 3,
+   "opts": [
+    "It speeds up the rusting.",
+    "It holds the water.",
+    "It spreads the heat."
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a hand-warmer run cooler in a pocket than in an open hand?",
+   "why": "The pouch's heat comes from rusting, which needs oxygen. Less oxygen means a slower reaction and cooler heat.",
+   "outcome": 3,
+   "opts": [
+    "The pocket takes the heat away faster.",
+    "Less air reaches the iron, so it rusts more slowly.",
+    "The iron is damp in a pocket."
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why does an instant ice pack get cold when its grains dissolve?",
+   "why": "The water's particles lose speed as they pull the grains apart. Nothing cold was put into the pack.",
+   "outcome": 4,
+   "opts": [
+    "Pulling the grains apart takes energy from the water's heat.",
+    "The grains are very cold.",
+    "The bag takes heat from the room."
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which change is endothermic?",
+   "why": "The tumbler turns colder, so heat is taken in. Setting and burning give out heat.",
+   "outcome": 5,
+   "opts": [
+    "Plaster setting on an arm.",
+    "A candle burning.",
+    "Baking soda stirred into vinegar."
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A hand-warmer in its wrapper is at room temperature, but gets hot when opened. Where was the heat before?",
+   "why": "Iron and oxygen kept apart hold more stored energy than the rust they make. When they join, the difference comes out as heat.",
+   "outcome": 6,
+   "opts": [
+    "It was hiding as heat in the wrapper.",
+    "Stored as chemical energy in the iron and oxygen.",
+    "It came from your hand."
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Rusting gives out heat. Why can nobody feel a rusty gate warm?",
+   "why": "The heat comes out a little each day, over years. It never builds up.",
+   "outcome": 6,
+   "opts": [
+    "Rusting is so slow that the heat drifts into the air.",
+    "Rusting gives out no heat.",
+    "Gates are too big to warm."
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which question about heat and cold has no agreed answer yet?",
+   "why": "Doctors still disagree about healing. The other two have been tested and have agreed answers.",
+   "outcome": 7,
+   "opts": [
+    "Does ice take in heat as it melts?",
+    "Does rust form faster near the sea?",
+    "Does a cold pack speed or slow healing of a fresh injury?"
+   ],
+   "a": 2
+  }
+ ],
+ "maths": [
+  {
+   "problem": "One calorie raises 1 gram of water by 1 degree Celsius. How many calories raise 200 grams of water by 8 degrees? Then say about how many joules that is, if 1 calorie is about 4.2 joules.",
+   "answer": "1,600 calories, which is about 6,700 joules.",
+   "explain": "200 × 8 = 1,600 calories. 1,600 × 4.2 = 6,720 joules, which is about 6,700 joules.",
+   "math_unit": "math.multiplication.multi-digit.L4",
+   "how": "e1",
+   "context": "This problem counts the heat that a rusting gram of iron can give to a tumbler of water.",
+   "why_maths": "Heat is the amount of water multiplied by its rise in temperature. This is the sum that a calorimeter uses."
+  },
+  {
+   "problem": "Two spoons of a powder cool 4 spoons of water by 4 degrees. Predict the cooling if all the powder dissolves. Try 4 spoons of powder in 4 spoons of water, then 2 spoons in 8, then 4 spoons in 8.",
+   "answer": "8 degrees, 2 degrees and 4 degrees.",
+   "explain": "Doubling the powder doubles the heat taken in, so 4 × 2 = 8. Doubling the water halves the cooling, so 4 ÷ 2 = 2. Doubling both gives 4 × 2 ÷ 2 = 4.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "e1",
+   "context": "This problem uses the amounts in the Three Powders test to predict how the cooling changes.",
+   "why_maths": "The change in temperature grows with the powder and shrinks with the water. This is the pattern that decides how an ice pack is built."
+  },
+  {
+   "problem": "A hand-warmer starts at 25 degrees and reaches 55 degrees in 10 minutes. By how many degrees does it rise each minute, on average? If it stays between 50 and 55 degrees for 6 hours, how many minutes is that?",
+   "answer": "3 degrees each minute on average. 6 hours is 360 minutes.",
+   "explain": "55 − 25 = 30 degrees in 10 minutes, and 30 ÷ 10 = 3 degrees each minute. 6 × 60 = 360 minutes.",
+   "math_unit": "math.time.duration.L4",
+   "context": "This problem uses the numbers of a hand-warmer to work out how fast it heats and how long it lasts.",
+   "why_maths": "A rate is a change divided by a time. It lets us compare a slow reaction, such as rusting, with a hurried one, such as a hand-warmer."
+  }
+ ],
+ "jokes": [
+  {
+   "j": "What did the ice pack say to the twisted ankle?",
+   "a": "'Don't worry. I will take your heat very coolly.'"
+  },
+  {
+   "j": "Why was the hand-warmer so calm in its wrapper?",
+   "a": "It was waiting for some fresh air before it got fired up."
+  },
+  {
+   "j": "Why does the kulfi seller trust salt?",
+   "a": "Because salt always gets the ice to give up."
+  },
+  {
+   "j": "What did the iron gate say to the monsoon rain?",
+   "a": "'Stop it. You are making me rusty.'"
+  },
+  {
+   "j": "Why did the compost heap get a promotion?",
+   "a": "It was always on top of things, and it was very hot stuff."
+  },
+  {
+   "j": "What did the steel tumbler say to the cotton towel?",
+   "a": "'Why do you feel so cosy?' The towel said, 'We are the same temperature. You just give your heat away faster.'"
+  },
+  {
+   "j": "Why did the baking soda go to the party?",
+   "a": "To make things fizz, and to cool everyone down a bit."
+  },
+  {
+   "j": "Why did the thermometer win the quiz?",
+   "a": "It was good at taking the temperature of the room."
+  },
+  {
+   "j": "What did the plain tumbler say to the washing powder tumbler?",
+   "a": "'I am just standing here to compare. You are the one with all the changes.'"
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Which way does heat go when a hot spoon is put in cool water?",
+   "a": "From the spoon into the water."
+  },
+  {
+   "q": "What does a thermometer measure?",
+   "a": "Temperature, which is how fast the particles jiggle."
+  },
+  {
+   "q": "What does exothermic mean?",
+   "a": "A change that gives out heat."
+  },
+  {
+   "q": "What does endothermic mean?",
+   "a": "A change that takes in heat."
+  },
+  {
+   "q": "What is the plain tumbler for?",
+   "a": "It is the thing to compare the others with."
+  },
+  {
+   "q": "What two things does iron need to rust?",
+   "a": "Oxygen from the air, and water."
+  },
+  {
+   "q": "Why must nobody taste the powders in the test?",
+   "a": "Washing powder is harmful, and no powder from a test is safe to eat."
+  },
+  {
+   "q": "What do we call energy stored in how particles hold on to each other?",
+   "a": "Chemical energy."
+  }
+ ],
+ "spotted": [
+  {
+   "text": "After rain, look at an iron gate or railing. Notice where the paint has chipped and the brown flakes of rust have begun.",
+   "art": "An iron gate with chipped paint and brown rust patches after rain."
+  },
+  {
+   "text": "At a kulfi stall, watch the seller pack salt and ice around the pot. Notice that the pot is placed in the salty ice and not in a freezer.",
+   "art": "A kulfi seller's earthen pot packed in salted ice with a layer of salt."
+  },
+  {
+   "text": "At a clinic or a building site, look at a plaster cast or fresh cement. Notice that the wet plaster or cement feels warm as it sets.",
+   "art": "A plaster cast on an arm and a mason mixing cement."
+  },
+  {
+   "text": "Feel a steel tumbler and a cloth that have been in the same room. Notice that the steel feels colder though a thermometer would show the same number.",
+   "art": "A hand on a steel tumbler and the other hand on a folded cloth."
+  },
+  {
+   "text": "Look at the back of a biscuit packet. Notice the energy in kilocalories and think of the calorimeter that was used to count it.",
+   "art": "A biscuit packet with a table of energy in kilocalories."
+  },
+  {
+   "text": "At a compost pit or a heap of rotting leaves, hold a hand a few centimetres above the middle. Notice the heat rising, and keep your hand off the heap.",
+   "art": "A hand held above a heap of rotting leaves with arrows of rising heat."
+  }
+ ],
+ "applications": [
+  "Trekkers, soldiers and pilgrims in the cold mountains of Ladakh and Himachal use disposable hand-warmers inside gloves and boots. Each pouch is rusting iron, made fast.",
+  "First-aid kits at kabaddi and football matches carry instant ice packs, because the grains and water inside make cold without a freezer.",
+  "People in Kashmir carry a kangri, a clay pot of glowing charcoal in a wicker basket, under a long woollen cloak in winter.",
+  "Dam builders cool wet concrete with ice and cold-water pipes, because setting cement gives out heat that could crack it.",
+  "Food companies find the energy in a biscuit with a calorimeter, then print it on the packet in kilocalories.",
+  "Farmers and compost makers use the heat of a rotting heap. Farmers also leave gaps when stacking damp hay, so that the heat can escape."
+ ],
+ "ask_kids": [
+  "If you leave a spoon and a plastic cup in the same room all day, which one feels colder in the morning? Why?",
+  "What do you think happens to the heat from your hand when you hold a cold glass?",
+  "Where do you think the heat of a hand-warmer comes from if nothing is plugged in?",
+  "Why do you think the makers of an ice pack seal the water in a separate bag?",
+  "Where else have you seen salt used with ice or water, and what was it for?",
+  "What would you want to measure to be sure that a food is 'heating' or 'cooling'?",
+  "A doctor changes her advice when new evidence comes. Is that a good sign or a bad sign? Why?",
+  "If you could make one thing in your home give out heat, what would you choose, and what would you need?"
+ ],
+ "song": {
+  "topic_level": "sci.chemistry.L4",
+  "title": "Mix, Fizz, Change",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "How a disposable hand-warmer works",
+   "channel": "A science teaching channel",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the iron powder, salt and air that make a hand-warmer hot.",
+   "check": "Search the title and preview it first. It should explain rusting as the heat source."
+  },
+  {
+   "title": "How an instant cold pack works",
+   "channel": "A science teaching channel",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the grains dissolving and the pack turning cold.",
+   "check": "Search the title and preview it first. It should say dissolving takes in heat."
+  },
+  {
+   "title": "Rusting: what iron needs to rust",
+   "channel": "A science teaching channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the rusting test with nails in dry, wet and salty conditions.",
+   "check": "Search the title and preview it first. It should show salt speeding up the rust."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-powders",
+   "item": "Washing powder, baking soda, table salt and glucose powder or sugar",
+   "kind": "material",
+   "why": "For the Three Powders test. Washing powder is about ₹20 to ₹50 a packet, baking soda about ₹20 to ₹50, glucose powder about ₹30 to ₹120.",
+   "url": "https://www.amazon.in/s?k=baking+soda+100+g",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use the washing powder, baking soda and salt in the kitchen. Use sugar instead of glucose powder. If the first washing powder does not heat the water, try a different brand."
+  },
+  {
+   "id": "b-thermo",
+   "item": "A digital kitchen thermometer (optional)",
+   "kind": "tool",
+   "why": "A thermometer lets you read the small changes that fingers cannot. About ₹150 to ₹400.",
+   "url": "https://www.amazon.in/s?k=digital+thermometer+kitchen+probe",
+   "used_in": [
+    "e1",
+    "p1"
+   ],
+   "plan": "Use the inside of the wrist and a plain tumbler to compare. Never use a glass thermometer in the activity."
+  },
+  {
+   "id": "b-nails",
+   "item": "Plain iron nails, not shiny silver ones",
+   "kind": "material",
+   "why": "For the rusting test. About ₹10 to ₹30 for a small packet from a hardware shop.",
+   "url": "https://www.amazon.in/s?k=iron+nails+assorted",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Use an old iron screw or a piece of plain iron wire. Shiny coated ones rust slowly."
+  },
+  {
+   "id": "b-tumblers",
+   "item": "Five steel tumblers of the same size",
+   "kind": "tool",
+   "why": "For the three-powders test. Most homes have them.",
+   "url": "https://www.amazon.in/s?k=steel+tumbler+small",
+   "used_in": [
+    "e1",
+    "a3"
+   ],
+   "plan": "Use steel katoris or steel cups. Never use glass."
+  },
+  {
+   "id": "b-ice",
+   "item": "A freezer tray for ice cubes",
+   "kind": "tool",
+   "why": "For the kulfi trick and the ice challenge. About ₹30 to ₹100.",
+   "url": "https://www.amazon.in/s?k=ice+cube+tray",
+   "used_in": [
+    "a3",
+    "ch1"
+   ],
+   "plan": "Ask a neighbour for ice, or freeze water in small plastic cups."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game cards and worksheets",
+   "kind": "printing",
+   "why": "The card game needs 24 two-sided cards and the worksheets need printing. About ₹3 to ₹10 a page at a print shop.",
+   "url": "https://www.amazon.in/s?k=a4+paper+75+gsm",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the cards by hand onto 24 scraps of paper, with the event on one side and the answer on the other."
+  }
+ ],
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "a1",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "e2",
+   "a3",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

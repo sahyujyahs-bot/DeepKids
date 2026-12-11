@@ -660,7 +660,2378 @@
    "Manamadurai pottery and the use of grog from old fired pots."
   ],
   "flashcard_words": [
-   "cause", "effect", "condition", "fair test", "force", "newton", "push", "pull", "action", "reaction", "Newton's third law", "mass", "kilogram", "interaction", "rocket", "feedback loop", "chain of causes", "root cause", "diclofenac", "vulture", "rabies", "chance", "atom", "choice", "free will", "intention", "karma", "rebirth", "dependent arising", "Samkhya", "Nyaya", "habit", "orbit", "responsible"
+   "cause",
+   "effect",
+   "condition",
+   "fair test",
+   "force",
+   "newton",
+   "push",
+   "pull",
+   "action",
+   "reaction",
+   "Newton's third law",
+   "mass",
+   "kilogram",
+   "interaction",
+   "rocket",
+   "feedback loop",
+   "chain of causes",
+   "root cause",
+   "diclofenac",
+   "vulture",
+   "rabies",
+   "chance",
+   "atom",
+   "choice",
+   "free will",
+   "intention",
+   "karma",
+   "rebirth",
+   "dependent arising",
+   "Samkhya",
+   "Nyaya",
+   "habit",
+   "orbit",
+   "responsible"
   ]
- }
+ },
+ "terms": [
+  {
+   "term": "Cause",
+   "meaning": "A cause is something that brings about a change. Most changes have several causes working together.",
+   "example": "A gust of wind is one cause of a mango falling. A soft stalk is another.",
+   "art": "A mango falling with a soft stalk and a gust of wind drawn around it."
+  },
+  {
+   "term": "Effect",
+   "meaning": "An effect is the change that follows from a cause.",
+   "example": "The rolling of a marble is the effect of a flick.",
+   "art": "A flicked marble rolling across a floor."
+  },
+  {
+   "term": "Condition",
+   "meaning": "A condition is something that has to be true for an effect to happen, even if nobody notices it.",
+   "example": "Water has to be in the soil for a seed to sprout, so the water is a condition. For a mango to fall, it has to be on a tree.",
+   "art": "A mango hanging on a branch with a label saying has to be on the tree."
+  },
+  {
+   "term": "Fair test",
+   "meaning": "A fair test changes one thing, keeps everything else the same, and sees if the effect changes.",
+   "example": "To test if a guava gave a stomach ache, compare the same child with and without the guava, and the same water.",
+   "art": "Two identical setups side by side with one difference marked."
+  },
+  {
+   "term": "Force",
+   "meaning": "A force is a push or a pull.",
+   "example": "A kick is a force on a ball. A rope pulling a cart is a force on the cart.",
+   "art": "A foot pushing a ball and a rope pulling a cart."
+  },
+  {
+   "term": "Newton",
+   "meaning": "The newton is the unit for measuring forces. One newton is about the pull of the Earth on a 100-gram lemon in your hand.",
+   "example": "A bag of 1 kilogram of rice is pulled down by about 10 newtons.",
+   "art": "A hand holding a lemon with an arrow marked 1 newton."
+  },
+  {
+   "term": "Push",
+   "meaning": "A push is a force that moves something away from you.",
+   "example": "You push a swing and it moves away.",
+   "art": "A child pushing a swing."
+  },
+  {
+   "term": "Pull",
+   "meaning": "A pull is a force that moves something towards you.",
+   "example": "You pull a drawer open.",
+   "art": "A hand pulling a drawer towards a child."
+  },
+  {
+   "term": "Action",
+   "meaning": "In Newton's rule, the action is one of the two forces between two things. In everyday speech, an action is something a person does.",
+   "example": "Your hand pressing on a wall is an action.",
+   "art": "A hand pressing a wall with an arrow."
+  },
+  {
+   "term": "Reaction",
+   "meaning": "The reaction is the other of the two forces between two things, equal in size and opposite in direction.",
+   "example": "The wall pushing back on your hand is the reaction.",
+   "art": "A wall with an arrow pointing back at a hand."
+  },
+  {
+   "term": "Newton's third law",
+   "meaning": "Newton's third law says that when one thing pushes or pulls a second thing, the second pushes or pulls the first equally hard, the other way.",
+   "example": "When you push a wall with 50 newtons, the wall pushes you with 50 newtons.",
+   "art": "Two equal arrows between a hand and a wall."
+  },
+  {
+   "term": "Mass",
+   "meaning": "Mass is how much matter a thing has. It is measured in kilograms.",
+   "example": "A bag of rice has more mass than a spoon.",
+   "art": "A bag of rice and a spoon on a scale."
+  },
+  {
+   "term": "Kilogram",
+   "meaning": "A kilogram is the unit for measuring mass. A litre of water has a mass of about one kilogram.",
+   "example": "A packet of sugar in a shop is often one kilogram.",
+   "art": "A one-kilogram packet of sugar on a scale."
+  },
+  {
+   "term": "Interaction",
+   "meaning": "An interaction is a meeting in which two things act on each other at once.",
+   "example": "Your foot and the floor interact each time you walk.",
+   "art": "A foot and the floor with two arrows."
+  },
+  {
+   "term": "Rocket",
+   "meaning": "A rocket is a machine that throws hot gas backward at great speed. The gas pushes the rocket forward.",
+   "example": "The rockets at Sriharikota push gas down and are pushed up.",
+   "art": "A rocket on a launch pad with gas flame downward."
+  },
+  {
+   "term": "Feedback loop",
+   "meaning": "A feedback loop is a chain of causes that goes round in a circle, so the effect changes its own cause.",
+   "example": "Thirst makes you drink, and the drink ends the thirst.",
+   "art": "A circle of arrows from thirst to drinking to no thirst."
+  },
+  {
+   "term": "Chain of causes",
+   "meaning": "A chain of causes is a line of events in which each one is the effect of the one before and the cause of the one after.",
+   "example": "A drop of rain wets the soil, the soil feeds a seed, the seed grows.",
+   "art": "Four boxes linked by arrows in a row."
+  },
+  {
+   "term": "Root cause",
+   "meaning": "A root cause is the first cause in a chain that you can change to stop the problem.",
+   "example": "If a tank overflows because a float switch is stuck, the stuck switch is the root cause.",
+   "art": "A water tank with a stuck float and a question mark."
+  },
+  {
+   "term": "Diclofenac",
+   "meaning": "Diclofenac is a painkiller once given to cattle. It poisoned vultures who ate the bodies of treated cattle.",
+   "example": "India banned diclofenac for cattle in 2006.",
+   "art": "A medicine bottle with a cross over it and a vulture beside it."
+  },
+  {
+   "term": "Vulture",
+   "meaning": "A vulture is a large bird who feeds on dead animals and so keeps the land clean. India has several kinds.",
+   "example": "White-backed vultures once crowded around dead cattle at the edge of villages.",
+   "art": "A vulture on a tree beside a village."
+  },
+  {
+   "term": "Rabies",
+   "meaning": "Rabies is a disease caused by a virus. A bite from an animal who carries the virus can pass the virus on, and vaccines protect against it.",
+   "example": "A person bitten by a dog should go to a doctor at once.",
+   "art": "A health worker holding a vaccine and a small dog sitting calmly nearby."
+  },
+  {
+   "term": "Chance",
+   "meaning": "Chance is what we call an event whose causes are too tangled to trace, and maybe sometimes an event that has no cause.",
+   "example": "A coin toss comes up heads or tails by chance.",
+   "art": "A coin in the air."
+  },
+  {
+   "term": "Atom",
+   "meaning": "An atom is an extremely small piece of matter. Everything around you is made of atoms.",
+   "example": "A drop of water holds more atoms than there are drops in all the seas.",
+   "art": "A tiny ball with an even tinier centre."
+  },
+  {
+   "term": "Choice",
+   "meaning": "A choice is a decision a living being makes between things they could do.",
+   "example": "A crow picks which twig to carry.",
+   "art": "A crow with two twigs in front of her."
+  },
+  {
+   "term": "Free will",
+   "meaning": "Free will is the idea that a person could really have chosen differently. Thinkers disagree about it.",
+   "example": "You feel free to choose a sweet or a fruit. Scientists and philosophers still argue about what that feeling means.",
+   "art": "A child standing at a table with a sweet and a fruit."
+  },
+  {
+   "term": "Intention",
+   "meaning": "An intention is what a person means to do.",
+   "example": "A child who carries a tray means to bring tea. If she trips, the spill was not her intention.",
+   "art": "A child carrying a tray with a small thought bubble."
+  },
+  {
+   "term": "Karma",
+   "meaning": "Karma is a Sanskrit word for action. As an idea held in many Indian traditions, it says that what a being does shapes what that being meets and becomes. Traditions differ about the details, and some thinkers criticise it.",
+   "example": "Many people hold the idea that kindness comes back to the one who gave it.",
+   "art": "A person giving water, and a small arrow leading round in a circle."
+  },
+  {
+   "term": "Rebirth",
+   "meaning": "Rebirth is the idea, held in several Indian traditions, that a being's life goes on in a new life after death. Other traditions and many scientists do not hold it.",
+   "example": "The idea of rebirth is part of many views of karma.",
+   "art": "A flowing line passing from one small figure to another."
+  },
+  {
+   "term": "Dependent arising",
+   "meaning": "Dependent arising is a Buddhist idea that everything comes to be because of other things. The old words are, when this is, that is.",
+   "example": "A flame depends on the wick, the oil and the air.",
+   "art": "A web of arrows between a seed, rain and soil."
+  },
+  {
+   "term": "Samkhya",
+   "meaning": "Samkhya is an old school of Indian thought. It said an effect is already present in its cause, in another form.",
+   "example": "Samkhya thinkers said oil is already in the sesame.",
+   "art": "A sesame seed with oil drops drawn inside."
+  },
+  {
+   "term": "Nyaya",
+   "meaning": "Nyaya is an old school of Indian logic and debate. It studied how we know things, including how we know a cause.",
+   "example": "Nyaya thinkers asked how you can be sure that one thing causes another.",
+   "art": "A thinker with a question mark above a chain of events."
+  },
+  {
+   "term": "Habit",
+   "meaning": "A habit is something you do so often that it comes easily.",
+   "example": "Brushing your teeth each morning is a habit.",
+   "art": "A child brushing teeth beside a clock."
+  },
+  {
+   "term": "Orbit",
+   "meaning": "An orbit is the path of one thing round another because of gravity.",
+   "example": "The Moon goes round in an orbit.",
+   "art": "A circle around a planet with a small moon."
+  },
+  {
+   "term": "Responsible",
+   "meaning": "To be responsible is to be one of the causes of something and to be asked to answer for it or help to mend it.",
+   "example": "A child who helps to wipe up spilled water is acting responsibly, whether or not she spilled it.",
+   "art": "A child holding a cloth next to a puddle."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Two Rubber Bands Test: who pulls harder, the hand or the handle?",
+   "mins": 35,
+   "days": 1,
+   "context": "In this test two rubber bands are linked in a chain between your hand and a door handle. You measure both bands at three pulls and with two people pulling, to find who pulls harder.",
+   "question": "When you pull a rubber band that is hooked to a door handle, does the handle pull back less than, the same as, or more than you pull?",
+   "predict": "Before you pull, guess. Who pulls harder, you or the handle? Will the band near your hand stretch more, less or the same as the band near the handle? Say why you think so.",
+   "fair_test": "The two bands are the same kind and size and come from the same pack. They are linked in a chain, so the same pull goes through both. The same helper measures with the same ruler each time. Each pull is held still for five seconds. Every pull is done three times, because one try can be a fluke. The only thing changed is how hard you pull.",
+   "results_table": [
+    "Pull",
+    "Band near the hand (cm)",
+    "Band near the handle (cm)",
+    "Difference (cm)"
+   ],
+   "materials": [
+    {
+     "item": "2 rubber bands of the same kind and size, from the same pack, about 6 to 8 centimetres long when laid flat",
+     "qty": 1,
+     "buy": "b-bands"
+    },
+    {
+     "item": "a door handle or a table leg that does not move",
+     "qty": 1
+    },
+    {
+     "item": "a 30 centimetre ruler with millimetres",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a second person who will measure or pull",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a hair elastic or a thin elastic cord, in case a band snaps",
+     "qty": 1
+    }
+   ],
+   "safety": "A rubber band can snap and sting. Stretch a band to no more than double its resting length. Keep faces out of the line of the bands. Small bands are a choking risk for children under 5, so keep them away from little ones.",
+   "record": "Fill in the table for all four pulls. Circle the biggest difference. Then write three sentences: what I think, what I saw, why.",
+   "setup": [
+    {
+     "art": "Two rubber bands linked like two rings in a chain, one end looped over a door handle and the other end around two fingers.",
+     "caption": "1. Link the bands. Loop one end over the handle and the other round your fingers."
+    },
+    {
+     "art": "A helper holding a ruler beside both bands while a child pulls them straight and steady.",
+     "caption": "2. Pull until the bands are stretched. A helper holds the ruler and reads both lengths."
+    },
+    {
+     "art": "Two people pulling opposite ends of the chain, with the ruler beside the bands and a table of numbers.",
+     "caption": "3. Now two people pull against each other, and the helper measures both bands again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "do": "Lay each band flat and measure its resting length with the ruler. Write both lengths. Loop one band through the other to make a chain. Hook one end over a door handle and put the other end round two of your fingers. Stand with the bands slack.",
+     "say": "We will test how hard a handle pulls back. Stand with your face to one side of the bands, never behind the band.",
+     "kid": "Measure both bands. Link them. Hook one end on the handle.",
+     "adult": false,
+     "parent": "Check both bands are the same kind. Close the door so the handle does not swing. If there is no handle, use a table leg or a second person holding that end. Keep faces out of the line."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Ask the question. Who pulls harder, you or the handle? Write the guess and the reason for it. Do not correct a guess. It is a guess.",
+     "say": "Who pulls harder, you or the handle? Why do you think so?",
+     "kid": "Guess who pulls harder. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Who pulls harder, the hand or the handle? Which band stretches more?",
+       "good": [
+        "Any guess with a reason, such as the hand because I am the one pulling, or the same because the bands are linked."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "mins": 10,
+     "do": "Pull gently so the bands start to straighten. Hold still for five seconds. The helper reads both band lengths. Then pull to a medium pull, and then to a firm pull. Never stretch a band beyond twice its resting length. Do each pull three times and write the middle value.",
+     "say": "Pull gently, then medium, then firm. Hold each for five seconds. Your helper reads both bands.",
+     "kid": "Pull gently, then medium, then firm. Hold still. The helper reads both bands.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which band stretched more, the one near your hand or the one near the handle?",
+       "good": [
+        "Both stretched the same, within a few millimetres."
+       ]
+      },
+      {
+       "q": "Could you make the hand band stretch more than the handle band?",
+       "good": [
+        "No, however hard you tried, they stayed equal."
+       ]
+      }
+     ],
+     "parent": "Call stop when a band reaches double its resting length. Any difference under about 5 millimetres is equal for this test."
+    },
+    {
+     "id": "s4",
+     "mins": 6,
+     "do": "Take the handle away. Ask a second person to hold the other end. Both people pull as hard as they can without going past double. Each tries to pull harder than the other. The helper reads both bands.",
+     "say": "Now two people pull against each other. Does one band stretch more?",
+     "kid": "Two people pull. The helper reads both bands.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did the stronger person make one band stretch more?",
+       "good": [
+        "No, both bands stretched the same amount, even if one person was stronger."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "mins": 6,
+     "do": "Swap the places of the two bands in the chain. Do a firm pull and measure both. If one band was longer before, check if the longer stretch moved with the band or stayed in the same place.",
+     "say": "Swap the bands and pull again. Does the longer stretch follow the band?",
+     "kid": "Swap the bands. Pull firmly. Measure again.",
+     "adult": false,
+     "parent": "If the two bands did not stretch the same before, the bands differ. The longer stretch should follow the band, not the puller. That shows the pull was still equal, because the bands are not quite alike."
+    },
+    {
+     "id": "s6",
+     "mins": 4,
+     "do": "Write three sentences: what I think, what I saw, why. Then say what this test cannot tell us.",
+     "say": "What did the two bands show? What can this test not tell us?",
+     "kid": "Write what you think, what you saw and why.",
+     "adult": false,
+     "parent": "The test cannot tell us how quickly the equal pulls begin, or what happens inside the bands. It shows equal lengths, which point to equal pulls only because the bands are alike. Scientists test the third law in many other ways.",
+     "think": "What would you test next to be sure the pull is equal at every moment?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The balloon rocket: does more air push farther?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this experiment a balloon runs along a string. You find out if the air pushes the balloon, and whether more air makes it go farther.",
+   "question": "A balloon is let go on a string. Does a balloon with more air in it travel farther along the string?",
+   "predict": "Guess how far each balloon will go: small, medium or big. Say why you think so.",
+   "fair_test": "The same balloon is used each time. The string, the straw and the tape stay the same. Only the amount of air changes: small is the size of your fist, medium is the size of your head and big is as full as you can safely make it. Each size is tried three times, because one try can be a fluke.",
+   "results_table": [
+    "Size of balloon",
+    "Distance 1 (cm)",
+    "Distance 2 (cm)",
+    "Distance 3 (cm)",
+    "Middle value (cm)"
+   ],
+   "materials": [
+    {
+     "item": "1 balloon, with 2 spares",
+     "qty": 3,
+     "buy": "b-balloons"
+    },
+    {
+     "item": "3 metres of plain thread or thin string, not coated",
+     "qty": 1
+    },
+    {
+     "item": "a drinking straw",
+     "qty": 1
+    },
+    {
+     "item": "2 chairs",
+     "qty": 2
+    },
+    {
+     "item": "tape",
+     "qty": 1
+    },
+    {
+     "item": "a measuring tape or a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a clothes peg",
+     "qty": 1
+    }
+   ],
+   "safety": "Balloons and burst pieces are a choking risk for children under 5. Collect every piece after the test. Do not put the balloon end in your mouth after the first blow.",
+   "record": "Fill in the table and circle the middle value in each row. Write three sentences: what I think, what I saw, why.",
+   "setup": [
+    {
+     "art": "A string stretched tight between two chairs with a straw threaded on it.",
+     "caption": "1. Thread the straw on the string and tie each end to a chair. Pull the string tight."
+    },
+    {
+     "art": "A blown-up balloon taped to the straw, its neck held shut by a clothes peg.",
+     "caption": "2. Blow up the balloon and tape it to the straw. Pinch the neck with a peg."
+    },
+    {
+     "art": "A balloon moving along the string, with its neck open and a measuring tape on the floor.",
+     "caption": "3. Take off the peg and let go. Measure how far the balloon runs."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 5,
+     "do": "Thread the straw onto the string. Tie the string between two chairs about three metres apart, pulled tight. Slide the straw to one end.",
+     "say": "Make a track with a string and a straw.",
+     "kid": "Thread the straw on the string. Tie it between two chairs.",
+     "adult": false,
+     "parent": "A tight string matters. If the balloon spins or sticks, pull the string tighter or put the chairs farther apart."
+    },
+    {
+     "id": "e2s2",
+     "mins": 10,
+     "do": "Blow up the balloon to the small size. Pinch the neck with the peg and tape the balloon to the straw, with the neck pointing back. Take off the peg and let go. Measure how far the balloon travels. Do three runs, then repeat with the medium size and the big size.",
+     "say": "Blow up a small balloon. Let it go. Measure how far it runs. Do it again with a bigger one.",
+     "kid": "Blow up a balloon. Peg it. Let go. Measure the run.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What pushes the balloon forward? What does the balloon push?",
+       "good": [
+        "The balloon pushes the air out backward, and the air pushes the balloon forward."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s3",
+     "mins": 5,
+     "do": "Write the middle value of each size. Say which size went farthest. Then write the three sentences: what I think, what I saw, why.",
+     "say": "Which size went farthest? Why?",
+     "kid": "Write the middle distances. Write what you think, saw and why.",
+     "adult": false,
+     "parent": "A rocket needs no air to push against. It pushes its own gas backward. If the balloon goes only a short way, check the string is tight and the straw is not rubbing the tape.",
+     "think": "What would happen in a room with no air?"
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Cause detectives: a card game with 30 cards",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "In this card game you decide whether each card is a cause of an effect by asking, would it have happened anyway? You collect the real causes and spot the look-alikes.",
+   "setup": [
+    {
+     "art": "Six effect cards laid face up in a row, with a pile of 24 cards face down beside them.",
+     "caption": "1. Lay the six effect cards face up. Shuffle the other 24 cards face down."
+    },
+    {
+     "art": "A player holding a card and saying a reason, while another player holds the back of the card.",
+     "caption": "2. Draw a card. Say where it goes and why. Another player reads the back."
+    },
+    {
+     "art": "A tricky pile and a pile of kept cards beside a score sheet.",
+     "caption": "3. Keep the cards you get right. Missed cards go to the tricky pile."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "30 cards: 6 effect cards, 18 cause cards and 6 look-alike cards (front and back)",
+     "items": [
+      {
+       "f": "A mango fell from the tree.",
+       "b": "Effect card. Keep it face up in the middle of the table."
+      },
+      {
+       "f": "A bicycle tyre went flat.",
+       "b": "Effect card. Keep it face up in the middle of the table."
+      },
+      {
+       "f": "The idli batter rose overnight.",
+       "b": "Effect card. Keep it face up in the middle of the table."
+      },
+      {
+       "f": "The school cricket match was cancelled.",
+       "b": "Effect card. Keep it face up in the middle of the table."
+      },
+      {
+       "f": "The pond dried up in summer.",
+       "b": "Effect card. Keep it face up in the middle of the table."
+      },
+      {
+       "f": "The paper boat sank.",
+       "b": "Effect card. Keep it face up in the middle of the table."
+      },
+      {
+       "f": "The stalk had gone soft.",
+       "b": "A cause of: A mango fell from the tree. Without it, the mango would have stayed up for now."
+      },
+      {
+       "f": "A gust of wind shook the branch.",
+       "b": "A cause of: A mango fell from the tree. Without it, the mango would have stayed on a little longer."
+      },
+      {
+       "f": "Gravity pulled the mango down.",
+       "b": "A cause of: A mango fell from the tree. Without it, nothing would pull the mango to the ground."
+      },
+      {
+       "f": "A thorn pierced the tyre.",
+       "b": "A cause of: A bicycle tyre went flat. Without it, there would be no hole."
+      },
+      {
+       "f": "The inner tube had an old weak patch.",
+       "b": "A cause of: A bicycle tyre went flat. Without it, the tube might have held."
+      },
+      {
+       "f": "Air escaped through the hole.",
+       "b": "A cause of: A bicycle tyre went flat. Without it, the tyre would stay hard."
+      },
+      {
+       "f": "Tiny living beings in the batter made gas.",
+       "b": "A cause of: The idli batter rose overnight. Without it, nothing would make the batter rise."
+      },
+      {
+       "f": "The night was warm enough for them to be busy.",
+       "b": "A cause of: The idli batter rose overnight. Without it, they would have worked far more slowly."
+      },
+      {
+       "f": "The batter was left to rest for many hours.",
+       "b": "A cause of: The idli batter rose overnight. Without it, they would not have had time to make enough gas."
+      },
+      {
+       "f": "Heavy rain soaked the ground.",
+       "b": "A cause of: The school cricket match was cancelled. Without it, the ground would have been dry enough to play."
+      },
+      {
+       "f": "The ground had no drain.",
+       "b": "A cause of: The school cricket match was cancelled. Without it, the water would have run away."
+      },
+      {
+       "f": "The umpires judged it unsafe to play.",
+       "b": "A cause of: The school cricket match was cancelled. Without it, the match would have gone ahead."
+      },
+      {
+       "f": "The hot sun turned water to vapour.",
+       "b": "A cause of: The pond dried up in summer. Without it, much less water would have left the pond."
+      },
+      {
+       "f": "No rain fell for weeks.",
+       "b": "A cause of: The pond dried up in summer. Without it, rain would have refilled it."
+      },
+      {
+       "f": "The stream that fed the pond was blocked upstream.",
+       "b": "A cause of: The pond dried up in summer. Without it, the stream would have kept filling it."
+      },
+      {
+       "f": "Water soaked into the paper.",
+       "b": "A cause of: The paper boat sank. Without it, the paper would have stayed dry and light."
+      },
+      {
+       "f": "The soaked paper became too heavy to float.",
+       "b": "A cause of: The paper boat sank. Without it, the boat would have kept floating."
+      },
+      {
+       "f": "A wave pushed the boat under.",
+       "b": "A cause of: The paper boat sank. Without it, the boat might have stayed on the surface a little longer."
+      },
+      {
+       "f": "A child watched from the window.",
+       "b": "Not a cause. A mango fell from the tree would have happened all the same."
+      },
+      {
+       "f": "The bicycle was painted red.",
+       "b": "Not a cause. A bicycle tyre went flat would have happened all the same."
+      },
+      {
+       "f": "The vessel was made of steel.",
+       "b": "Not a cause. The idli batter rose overnight would have happened all the same."
+      },
+      {
+       "f": "The ball was new.",
+       "b": "Not a cause. The school cricket match was cancelled would have happened all the same."
+      },
+      {
+       "f": "A heron stood in the pond on Tuesday.",
+       "b": "Not a cause. The pond dried up in summer would have happened all the same."
+      },
+      {
+       "f": "The paper was blue.",
+       "b": "Not a cause. The paper boat sank would have happened all the same."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one column for each player, with rows for the first pass, the tricky pile, and bonus points",
+     "items": [
+      "First pass. Cards kept.",
+      "Tricky pile. Cards kept.",
+      "Bonus points for a cause you thought of yourself.",
+      "Total points for each player."
+     ]
+    }
+   ],
+   "rules": [
+    "Lay the 6 effect cards face up in a row. Shuffle the other 24 cards and put them face down in a pile.",
+    "On your turn, take the top card and read the front aloud.",
+    "Decide where it goes: under one effect card as a cause, or in the not-a-cause pile.",
+    "Say your reason using the question, would it have happened anyway without this? If not, it is a cause.",
+    "The player on your left reads the back. If you were right, you keep the card. If you were wrong, the card goes in the tricky pile.",
+    "If you can name a real cause for an effect that is not on any card, and the others agree, you take a bonus point.",
+    "When the pile is gone, shuffle the tricky pile and play it once. Cards missed again are put aside.",
+    "The game ends after that second pass. Each card kept is 1 point. The player with the most points wins, and a tie is shared."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 30 cards. Lay the six effect cards face up in a row. Shuffle the other cards face down in one pile.",
+     "say": "Each effect has three causes and one look-alike. Your job is to find out which is which.",
+     "kid": "Cut out the cards. Lay the six effects face up. Shuffle the rest.",
+     "adult": false,
+     "parent": "A grown-up cuts for a child under 8. Keep the cards in an envelope."
+    },
+    {
+     "id": "g1s2",
+     "mins": 5,
+     "do": "Play one practice turn. Draw a card and read it. Ask the question, would it have happened anyway? Say where it goes. The player on your left reads the back.",
+     "say": "Would it have happened anyway, without this card? If not, it is a cause.",
+     "kid": "Draw a card. Ask if it would have happened anyway.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is a look-alike not a cause?",
+       "good": [
+        "Because the effect would have happened without it."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 10,
+     "do": "Take turns through the pile. Keep each card you place correctly. Put the missed cards into the tricky pile.",
+     "say": "Take turns. Keep the cards you get right.",
+     "kid": "Take turns. Keep the cards you get right.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which effect had a cause you did not expect?",
+       "good": [
+        "Answers vary, for example the warm night for the batter."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s4",
+     "mins": 5,
+     "do": "Play the tricky pile once. Add up your points, with bonus points. Say a cause that no card named.",
+     "say": "Play the tricky pile. Count your points.",
+     "kid": "Play the tricky pile. Count your points.",
+     "adult": false,
+     "parent": "Every effect here has many causes. Ask which one is easiest for a person to change.",
+     "think": "Which cause could you change to stop one of these effects?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Many causes of one spill: finding all the causes",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you pick a small thing that happened today and list everything that had to be true for it to happen. Then you test each cause with the question, would it have happened anyway?",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a small thing that happened today, such as a spilled glass of water",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Pick one small event, list its causes, test each cause, and pick the one cause you could change."
+    }
+   ],
+   "record": "Draw a box for the effect and arrows from every cause. Put a tick by each cause that passed the test. Circle the one you could change.",
+   "setup": [
+    {
+     "art": "A glass lying on its side on a table with a small puddle.",
+     "caption": "1. Pick a small event, such as a spilled glass of water."
+    },
+    {
+     "art": "A page with a box in the middle and five arrows pointing in.",
+     "caption": "2. Write the effect in a box. Write every cause on an arrow."
+    },
+    {
+     "art": "The same page with a tick on each arrow and one arrow circled.",
+     "caption": "3. Test each cause. Circle the one you could change."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Pick one small thing that happened today, such as a spilled glass of water. Write it in a box in the middle of a page. Write down everything that had to be true for it to happen.",
+     "say": "Pick something that happened today. Write what had to be true for it to happen.",
+     "kid": "Pick a small event. List what had to be true.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many causes can you find? Can you find more than three?",
+       "good": [
+        "Several, for example the glass was near the edge, a hand knocked it, the table was tilted, the glass was full."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s2",
+     "mins": 5,
+     "do": "Test each cause. Ask, if this had been different, and everything else the same, would it have happened anyway? Put a tick by each cause where the answer is no.",
+     "say": "For each cause, would it have happened anyway? If not, put a tick.",
+     "kid": "Test each cause. Tick the ones that are real.",
+     "adult": false
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Circle the one cause that you could change next time. Say how. Then ask a friend which cause they would circle.",
+     "say": "Which cause could you change? Does your friend pick the same?",
+     "kid": "Circle one cause you could change. Ask a friend.",
+     "adult": false,
+     "think": "Why do different people name different causes of the same event?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Loops around us: steady loops and runaway loops",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you sort six everyday loops into two kinds: loops that keep things steady and loops that run away. Then you draw one of them as a circle of arrows.",
+   "materials": [
+    {
+     "item": "6 paper strips",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a sheet with two columns, headed Keeps steady and Runs away",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Write the six loops on strips, sort them into two columns, and draw one as a circle."
+    }
+   ],
+   "record": "Draw the loop you chose as a circle of arrows, with one sentence on each arrow.",
+   "setup": [
+    {
+     "art": "Six strips of paper laid out in a row, each with a short sentence on it.",
+     "caption": "1. Write the six loops on six strips."
+    },
+    {
+     "art": "A sheet with two columns and strips sorted into them.",
+     "caption": "2. Sort the strips into the two columns."
+    },
+    {
+     "art": "A circle of four arrows with a short sentence along each arrow.",
+     "caption": "3. Draw one loop as a circle of arrows."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "Write each of these on a strip. You feel thirsty, so you drink, and then the thirst goes away. The water tank fills, a float rises, and the float shuts the tap. A rumour says salt will run out, so people buy extra, and then the shelves look empty. One child yawns, so others yawn, and then more yawn. The fridge gets warm, so the cooling switches on, and then it switches off again. A few people clap, so more join in, and then everyone claps louder.",
+     "say": "Write six loops on six strips. In each, an effect comes back to change its cause.",
+     "kid": "Write the six loops on six strips.",
+     "adult": false,
+     "parent": "Answers: thirst, tank, and fridge keep things steady. The rumour, the yawn and the clapping run away, though a yawn and applause stop by themselves."
+    },
+    {
+     "id": "a2s2",
+     "mins": 5,
+     "do": "Sort the strips. In a steady loop, the effect switches off its own cause. In a runaway loop, the effect makes its cause stronger. Put each strip in the right column.",
+     "say": "Does the loop switch itself off, or make itself bigger?",
+     "kid": "Sort the strips into two columns.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which loop was hardest to place? Why?",
+       "good": [
+        "One that does both, such as clapping that grows and then fades."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Pick one loop. Draw it as a circle of four arrows. Write one short sentence on each arrow. Then ask, in a loop, which is the cause and which is the effect?",
+     "say": "Draw one loop as a circle. Is any arrow the first?",
+     "kid": "Draw one loop as a circle with four arrows.",
+     "adult": false,
+     "think": "In a loop, is there a first cause?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Five whys: tracing a problem back to a cause you can change",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you pick a small problem from your day and ask why, again and again, about five times. You stop at a cause you can really change.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a small problem from today, such as being late for school",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Pick a problem, ask why five times, and circle the cause you can change."
+    }
+   ],
+   "record": "Write the problem at the top and five answers in a column below it. Circle the one you can change.",
+   "setup": [
+    {
+     "art": "A page with a problem written at the top and the word why beside it.",
+     "caption": "1. Write a small problem at the top of a page."
+    },
+    {
+     "art": "A column of five answers, each with an arrow to the next.",
+     "caption": "2. Ask why and write each answer."
+    },
+    {
+     "art": "The column with one answer circled.",
+     "caption": "3. Circle the cause you can change."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 3,
+     "do": "Pick a small problem from today. For example, I was late for school. Write it at the top of a page.",
+     "say": "Pick a small problem. Write it at the top.",
+     "kid": "Pick a small problem. Write it down.",
+     "adult": false
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "Ask, why did this happen? Write the answer. Then ask why of that answer. Keep going about five times. If you reach a cause you cannot change, such as the weather, go back and try another branch.",
+     "say": "Ask why. Write the answer. Ask why again. Do it five times.",
+     "kid": "Ask why five times. Write each answer.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which answer could you change? Which could you not?",
+       "good": [
+        "The ones about your own plans, such as when to pack the bag, can be changed. Rain cannot."
+       ]
+      }
+     ],
+     "parent": "Do not let the answers become blame. The aim is a cause that a person can change, not a person to be blamed."
+    },
+    {
+     "id": "a3s3",
+     "mins": 4,
+     "do": "Circle the cause that you or your family could change. Say what you would change, and when.",
+     "say": "Circle the cause you can change. Say what you will try.",
+     "kid": "Circle one cause you can change.",
+     "adult": false,
+     "think": "Is the cause you circled the root of the problem, or one of several?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "What I do, I become: five days of one small habit",
+   "days": 5,
+   "mins": 50,
+   "context": "In this project you pick one small kind act and do it each day for five days. You write down how the next day's act felt, to see how an action shapes the one who acts.",
+   "materials": [
+    {
+     "item": "a notebook or five sheets",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "Pick one small kind act and do it once."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Do the act again and write how it felt compared with yesterday."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Do the act and write how easy it was."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Do the act and write how it felt."
+    },
+    {
+     "day": 5,
+     "mins": 10,
+     "what": "Look back and write what changed in how easy the act was, and what else changed around you."
+    }
+   ],
+   "record": "Each day write the act, how easy it felt on a scale of 1 to 5, and what you noticed. On day 5 draw a line graph of the five numbers.",
+   "setup": [
+    {
+     "art": "A page with five boxes in a row for five days.",
+     "caption": "1. Draw five boxes for five days."
+    },
+    {
+     "art": "A child holding the door for another person.",
+     "caption": "2. Do one small kind act each day."
+    },
+    {
+     "art": "A small line graph with five points.",
+     "caption": "3. On day 5, draw the graph of how easy the act felt."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 10,
+     "do": "Pick one small kind act you can do every day. You could greet the watchman, put away your chappals or help to set the table. Do it today. Write what you did and how easy it felt, from 1 to 5.",
+     "say": "Pick one small kind act. Do it today. Write how easy it felt.",
+     "kid": "Pick one small act. Do it. Write how it felt.",
+     "adult": false,
+     "parent": "The act should be kind and free, never one that a child is told to do against their will. The project is about noticing, not about being good."
+    },
+    {
+     "id": "p1s2",
+     "mins": 10,
+     "do": "Do the same act again. Write how easy it felt, from 1 to 5, and what you noticed about yourself.",
+     "say": "Do your act again. Write how easy it felt.",
+     "kid": "Do the act again. Write how it felt.",
+     "adult": false
+    },
+    {
+     "id": "p1s3",
+     "mins": 10,
+     "do": "Do the act a third time. Write the number and a few words on what is different from day 1.",
+     "say": "Do your act. Write what is different from day 1.",
+     "kid": "Do the act. Write what is different.",
+     "adult": false
+    },
+    {
+     "id": "p1s4",
+     "mins": 10,
+     "do": "Do the act a fourth time. Write the number. Notice if you did it without thinking.",
+     "say": "Do your act. Did you have to think about it?",
+     "kid": "Do the act. Write the number.",
+     "adult": false
+    },
+    {
+     "id": "p1s5",
+     "mins": 10,
+     "do": "Look back at all five numbers. Draw a small line graph. Write what changed in how easy the act felt, and what changed around you.",
+     "say": "Draw a graph of your five numbers. What changed?",
+     "kid": "Draw a graph. Write what changed.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did the act become easier? Did anything else change?",
+       "good": [
+        "Many find the act got easier, and may notice other people responding, but results differ."
+       ]
+      }
+     ],
+     "parent": "This is one reading of karma, that what we do makes the next act easier. Studies of habit agree with that much. It cannot test ideas about other lives, and this project does not try to.",
+     "think": "Was it the act that changed you, or was it knowing you were watching?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Build a pull meter: make a rubber band tell how hard you pull",
+   "mins": 30,
+   "context": "This is a design problem. You build a pull meter from a rubber band and a ruler, so that the same pull always gives the same reading. Then you link two meters to see the equal pulls.",
+   "problem": "Build a pull meter from home things that gives the same reading each time for the same pull, and that two people can use to compare their pulls. There is more than one good answer.",
+   "constraints": [
+    "Use only things you can find at home. No springs from shops.",
+    "Keep every band to no more than twice its resting length.",
+    "Mark your scale with at least three known pulls, using packets of rice of 250 grams and 500 grams.",
+    "Check the same pull three times and show the readings agree."
+   ],
+   "materials": [
+    "2 rubber bands of the same kind",
+    "a 30 centimetre ruler and paper tape",
+    "packets of rice of 250 grams and 500 grams, with a loop of thread through each",
+    "a door handle or a table edge",
+    "a pencil"
+   ],
+   "setup": [
+    {
+     "art": "A rubber band hooked on a door handle with a packet of rice hanging from it and a ruler held beside it.",
+     "caption": "1. Hang a known weight from a band and mark where the end of the band reaches."
+    },
+    {
+     "art": "A ruler taped beside a rubber band with three marks on a paper strip.",
+     "caption": "2. Mark three known pulls on a paper scale beside the band."
+    },
+    {
+     "art": "Two pull meters linked end to end while two people pull.",
+     "caption": "3. Link two meters and pull. Both should read the same."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Hook a band on the handle. Hang the 250 gram packet from the band and mark where the band ends. Do the same with the 500 gram packet. Write the lengths. About 100 grams pulls with about 1 newton, so these are about 2.5 and 5 newtons.",
+     "say": "Hang a known weight from the band. Mark where it stops. Repeat with a bigger weight.",
+     "kid": "Hang the packets. Mark the length each time.",
+     "adult": false,
+     "parent": "Keep the floor soft and the head away from under the packet. Keep every stretch under double the resting length."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Tape a paper strip beside the band. Draw a mark for no pull, a mark for the 250 gram pull and a mark for the 500 gram pull. Check each mark three times. Do the readings agree?",
+     "say": "Make a paper scale. Mark three pulls. Check each three times.",
+     "kid": "Make a scale on paper. Check each mark three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Do your readings agree every time? What makes them differ?",
+       "good": [
+        "Close but not exact. Hand-held bands slip, warm up and are read at different angles."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 7,
+     "do": "Link two meters end to end. Hook one end on the handle. Pull the other end. Read both. Then swap the person who pulls with the handle, so two people pull against each other.",
+     "say": "Link two meters and pull. Do both read the same?",
+     "kid": "Link two meters. Pull. Read both.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do both meters read the same?",
+       "good": [
+        "The same pull goes through both, because every pull has an equal pull back."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Compare with the usual and the creative solutions. Then change one thing about your meter and test it again.",
+     "say": "Compare your meter with others. Change one thing.",
+     "kid": "Compare your meter. Change one thing.",
+     "adult": false,
+     "think": "Does any meter show the pull exactly?"
+    }
+   ],
+   "general": [
+    "Hang packets of known weight from a band and mark each length on a paper scale beside it.",
+    "Use a ruler and a table of lengths instead of a scale, and read the pull from the table.",
+    "Hang the band from a hook and use a cup into which a measured amount of rice is poured, until the band reaches a mark."
+   ],
+   "creative": [
+    "Use a long, thin elastic strip and a paper pointer, so a small stretch moves the pointer a long way.",
+    "Link two bands side by side to make a meter for bigger pulls.",
+    "Wrap a band around a bottle and mark the twist it makes, to measure a turning force."
+   ],
+   "your_turn": "Build the meter of your own design and test it against a friend's. What did you change that made the readings agree? Why can no meter ever show a pull exactly?"
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Push a door shut with one finger and notice the door pushing back on your fingertip. Lift your finger and notice that both pushes stop at the same moment.",
+   "art": "A finger on a door with two equal arrows, one on the finger and one on the door."
+  },
+  {
+   "text": "Step off a small boat or a wheeled chair onto the ground and notice what moves back. A lighter thing moves more than a heavier one.",
+   "art": "A child stepping from a rowing boat to a jetty with the boat sliding away."
+  },
+  {
+   "text": "On a bus ride, notice who lurches when the bus brakes. Think about which causes act on you and on the bus.",
+   "art": "A crowded bus with passengers leaning forward and a driver pressing the brake."
+  },
+  {
+   "text": "Look at a ceiling fan switch or a fridge. Notice that something switches it on and off again by itself, and ask what loop is running.",
+   "art": "A fridge with a small circle of arrows drawn on its door."
+  },
+  {
+   "text": "When the water tank fills, listen for the float valve shutting the tap. Notice that the water rising is what stops the water coming in.",
+   "art": "A water tank with a float and a pipe, with arrows round a loop."
+  },
+  {
+   "text": "Watch a kite or a paper plane. Notice that the wind pushes the kite and the kite pushes the air, and find where the air goes.",
+   "art": "A kite in the sky with arrows to show the air being pushed down."
+  }
+ ],
+ "applications": [
+  "ISRO rockets at Sriharikota work by action and reaction. The engines throw hot gas down and the gas pushes the rocket up. Women engineers have helped to lead missions that rely on this.",
+  "A swimmer pushes the water backward, and the water pushes the swimmer forward. Watch a swimmer or a boat's oars, and notice the water swirling behind.",
+  "A squid or an octopus swims by squirting water out and being pushed the other way. This is a rocket in a living body.",
+  "India's vulture story shows how a chain of causes can run far. When a cattle painkiller poisoned vultures, dogs and rabies cases rose, and the ban in 2006 broke the chain.",
+  "Engineers ask why five times when a pump, a bridge or a lift fails, to find a cause they can mend. The method began in a factory that built looms in Japan.",
+  "A thermostat in a fridge or a cooker is a steady feedback loop: the cooling stops when the fridge is cold enough, and starts when it is warm.",
+  "Doctors and public health workers trace the causes of an illness by asking which changes would stop it, as in a fair test. This is how people found that dirty water caused cholera."
+ ],
+ "ask_kids": [
+  "Think of something that went wrong today. How many causes can you find? Which one could you change?",
+  "When you push a wall, the wall pushes back. How could you test that it pushes as hard as you do?",
+  "A boat moves back when you step off it onto the jetty. Why does the jetty not move?",
+  "What loop have you seen, where something switches itself on or off?",
+  "A friend says, it was my fault the pot broke. How might you help the friend to think about all the causes?",
+  "When you make a choice, what are some causes behind the choice? Is it still yours?",
+  "Why do you think people want good things to happen to good people?",
+  "If you could undo one link in a chain of causes in your town, which link would you pick?"
+ ],
+ "jokes": [
+  {
+   "j": "What did the door handle say to the rubber band?",
+   "a": "Stop pulling my leg. I am pulling yours exactly as hard."
+  },
+  {
+   "j": "I asked the wall why it pushed me back so hard. What did it say?",
+   "a": "You started it. I said, we both started it at the same moment."
+  },
+  {
+   "j": "A boy says every time he eats a mango, his friend gets angry. What does the teacher say?",
+   "a": "Cause and effect. He eats his friend's mango."
+  },
+  {
+   "j": "How do you make a rubber band very sad?",
+   "a": "Ask it to stretch the truth."
+  },
+  {
+   "j": "Why was the rubber band late for school?",
+   "a": "It was stretched for time."
+  },
+  {
+   "j": "What did the feedback loop say?",
+   "a": "Hear me out. Hear me out. Hear me out."
+  },
+  {
+   "j": "I told my balloon a secret. What happened?",
+   "a": "It let it all out in one go and flew round the room telling everyone."
+  },
+  {
+   "j": "Why did the rocket scientist push the wall for an hour?",
+   "a": "She wanted to prove it would push back. It did. Nothing else happened."
+  },
+  {
+   "j": "What do you call a cause that nobody can find?",
+   "a": "A very good hider."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A rubber band is 7 centimetres long at rest. At a gentle pull it is 8.5, at a medium pull 10.5 and at a firm pull 14 centimetres. How much has it stretched each time? Which pull is exactly double the resting length?",
+   "answer": "1.5, 3.5 and 7 centimetres. The firm pull is exactly double.",
+   "explain": "8.5 - 7 = 1.5. 10.5 - 7 = 3.5. 14 - 7 = 7. Twice 7 is 14, so the firm pull reaches double. We never go past it.",
+   "math_unit": "math.measurement-basics.reading-scales.L4",
+   "context": "This problem uses lengths from a Two Rubber Bands Test to find each stretch.",
+   "why_maths": "The stretch is the length minus the resting length. A pull is read from the stretch, so the sum is how a rubber band becomes a measurer."
+  },
+  {
+   "problem": "A force of 16 newtons pushes a 2 kilogram trolley and a 8 kilogram trolley, one at a time. The lighter one speeds up 4 times as much. How do the masses show that?",
+   "answer": "8 ÷ 2 = 4. The mass is 4 times smaller, so the speeding up is 4 times bigger.",
+   "explain": "The same force changes motion more for a smaller mass. The 8 kilogram trolley has 4 times the mass of the 2 kilogram trolley, so it speeds up 4 times less.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem compares how a push changes the motion of a light and a heavy trolley.",
+   "why_maths": "A ratio of masses gives a ratio of effects, so equal forces can still give unequal results."
+  },
+  {
+   "problem": "In a town of 1,000 vultures, 95 in every 100 die. How many vultures are left? If each remaining vulture could raise 2 chicks a year, how many more would there be in 4 years if none died, counting only the chicks?",
+   "answer": "50 vultures are left. 50 vultures with 2 chicks each give 100 chicks a year, and 400 chicks over 4 years.",
+   "explain": "95 in 100 is 950 of 1,000, so 1,000 - 950 = 50 are left. 50 × 2 = 100 chicks a year. 100 × 4 = 400 chicks in 4 years. Real numbers are less simple, because chicks also die.",
+   "math_unit": "math.fractions.decimals-and-percentages.L4",
+   "context": "This problem uses the more than 95 in 100 fall in the vultures of India to show how big the change is.",
+   "why_maths": "Percents show the size of a change in a way that is easy to compare, and they show why a long chain of causes can matter."
+  },
+  {
+   "problem": "In a runaway loop 3 people rush to buy salt on day 1, and the number doubles each day. How many rush on day 6? In a steady loop the number stays at 3. How many times more is the runaway loop on day 6?",
+   "answer": "96 people, which is 32 times more than the steady 3.",
+   "explain": "The numbers are 3, 6, 12, 24, 48, 96. And 96 ÷ 3 = 32. A runaway loop grows by the same multiplier each time, and a steady loop stays near one number.",
+   "math_unit": "math.patterns.number-patterns.L4",
+   "context": "This problem compares a runaway loop and a steady loop with the numbers of people buying salt.",
+   "why_maths": "Doubling each time makes a pattern that grows very fast, which is why runaway loops are hard to stop."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.order-chaos.L4",
+  "title": "Spread Out, Mix Up",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Newton's third law explained",
+   "channel": "to be found",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see action and reaction with a balloon, a skater and a rocket.",
+   "check": "Find a short clear video of Newton's third law, preview it, and check it says the two forces act on different things."
+  },
+  {
+   "title": "The vultures of India and diclofenac",
+   "channel": "to be found",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To follow a chain of causes from a cattle painkiller to dogs and rabies.",
+   "check": "Find a video from a conservation group such as the Bombay Natural History Society, and preview it for any graphic pictures."
+  },
+  {
+   "title": "How feedback loops work",
+   "channel": "to be found",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see steady loops and runaway loops with everyday examples.",
+   "check": "Find a short video of examples such as a thermostat, and preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-bands",
+   "item": "A pack of 100 rubber bands, one size",
+   "kind": "material",
+   "why": "The Two Rubber Bands Test needs two bands of the same size. About Rs 30 to Rs 80. Use bands from the same pack. A hair elastic also works.",
+   "url": "https://www.amazon.in/s?k=rubber+bands+pack+100",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Use two identical hair elastics, or two strips cut from the same wide elastic."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler with millimetres",
+   "kind": "tool",
+   "why": "To read the lengths of the bands and the balloon track. About Rs 10 to Rs 40.",
+   "url": "https://www.amazon.in/s?k=30+cm+ruler",
+   "used_in": [
+    "e1",
+    "e2",
+    "ch1"
+   ],
+   "plan": "Mark a paper strip every centimetre against another ruler."
+  },
+  {
+   "id": "b-balloons",
+   "item": "A pack of balloons",
+   "kind": "material",
+   "why": "For the balloon rocket. About Rs 30 to Rs 80 a pack. Keep them away from children under 5 and collect all burst pieces.",
+   "url": "https://www.amazon.in/s?k=balloons+pack+latex",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Use a plastic bag held shut by a clothes peg, but ask a grown-up first."
+  },
+  {
+   "id": "b-thread",
+   "item": "A reel of plain cotton thread or thin string",
+   "kind": "material",
+   "why": "For the balloon track, 3 metres. About Rs 10 to Rs 30. Do not use coated or sharp thread.",
+   "url": "https://www.amazon.in/s?k=cotton+thread+reel",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Plain string from a tailor works."
+  },
+  {
+   "id": "b-straws",
+   "item": "Drinking straws, a small pack",
+   "kind": "material",
+   "why": "For the balloon track. About Rs 20. Paper straws work too.",
+   "url": "https://www.amazon.in/s?k=drinking+straws",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Use a thin cardboard tube cut from a paper roll."
+  },
+  {
+   "id": "b-paper",
+   "item": "Index cards or thick paper, and tape",
+   "kind": "material",
+   "why": "For the 30 game cards, the strips and the paper scale. About Rs 60 to Rs 150. Used paper cut to size works.",
+   "url": "https://www.amazon.in/s?k=index+cards+plain",
+   "used_in": [
+    "g1",
+    "a2",
+    "ch1"
+   ],
+   "plan": "Use cut up cartons and cellophane tape."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What is a cause, and what is an effect?",
+   "a": "A cause brings about a change, and the effect is the change that follows."
+  },
+  {
+   "q": "Why is a fair test fair?",
+   "a": "It changes one thing and keeps everything else the same."
+  },
+  {
+   "q": "Push a wall with 30 newtons. How hard does the wall push you?",
+   "a": "30 newtons, in the opposite direction."
+  },
+  {
+   "q": "Why can a cart move if the pull and the push-back are equal?",
+   "a": "Because the two forces act on different things, and only the forces on the cart decide if the cart moves."
+  },
+  {
+   "q": "What is a feedback loop?",
+   "a": "A chain of causes that goes round in a circle, so that the effect changes its own cause."
+  },
+  {
+   "q": "What does karma mean as a word?",
+   "a": "It is a Sanskrit word meaning action."
+  },
+  {
+   "q": "What did the vultures of India show about causes?",
+   "a": "A small change, such as a cattle painkiller, can travel along a long chain to reach people."
+  },
+  {
+   "q": "Why is it hard to say which cause of an event is the cause?",
+   "a": "Because an event has many causes, and which one we name depends on what we want to change."
+  }
+ ],
+ "warm": {
+  "words": [
+   "CAUSE",
+   "FORCE",
+   "LOOPS",
+   "CHAIN",
+   "CHOSE"
+  ],
+  "quiz": [
+   [
+    "A push always comes with an equal push back.",
+    true,
+    "The two forces appear and disappear together."
+   ],
+   [
+    "The action force and the reaction force act on the same thing.",
+    false,
+    "They act on two different things."
+   ],
+   [
+    "One effect usually has just one cause.",
+    false,
+    "Most effects have several causes working together."
+   ],
+   [
+    "A lighter thing moves more than a heavier thing under the same force.",
+    true,
+    "The same force changes a small mass more."
+   ],
+   [
+    "A rocket needs air to push against.",
+    false,
+    "A rocket pushes its own gas backward."
+   ],
+   [
+    "A thermostat is a steady feedback loop.",
+    true,
+    "The cooling stops when the room is cold enough."
+   ],
+   [
+    "Chance is always a sign of no cause.",
+    false,
+    "Chance can mean causes too tangled to trace."
+   ],
+   [
+    "Scientists agree about whether we have free will.",
+    false,
+    "This is still argued by scientists and philosophers."
+   ],
+   [
+    "Newton's third law is a kind of karma.",
+    false,
+    "They are different ideas with a shared shape."
+   ],
+   [
+    "A fair test changes many things at once.",
+    false,
+    "It changes only one thing."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Force",
+     "Push",
+     "Pull",
+     "Mango"
+    ],
+    "Mango",
+    "The first three are kinds of force or its parts. A mango is a fruit."
+   ],
+   [
+    [
+     "Cause",
+     "Effect",
+     "Chain",
+     "Wall"
+    ],
+    "Wall",
+    "The first three belong to the idea of cause and effect. A wall is a thing."
+   ],
+   [
+    [
+     "Thirst",
+     "Hunger",
+     "Tiredness",
+     "Gravity"
+    ],
+    "Gravity",
+    "The first three are body feelings that start loops. Gravity is a force."
+   ],
+   [
+    [
+     "Samkhya",
+     "Nyaya",
+     "Newton",
+     "Vaisheshika"
+    ],
+    "Newton",
+    "The others are old Indian schools of thought. Newton was an English scientist."
+   ],
+   [
+    [
+     "Rocket",
+     "Squid",
+     "Swimmer",
+     "Rock"
+    ],
+    "Rock",
+    "The first three move by pushing something backward. A rock does not move that way."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a1",
+   "a2",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a3",
+   "ch1",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Causes, pushes and loops (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can find causes, say what an equal push back means and sort loops.",
+   "items": [
+    {
+     "t": "sort",
+     "p": "In the story A thorn pierces a tyre, and the tyre goes flat, sort each part.",
+     "cats": [
+      "Cause",
+      "Effect"
+     ],
+     "items": [
+      [
+       "The thorn in the tyre",
+       "Cause"
+      ],
+      [
+       "The flat tyre",
+       "Effect"
+      ],
+      [
+       "Air escaping from the hole",
+       "Cause"
+      ],
+      [
+       "The rider having to walk",
+       "Effect"
+      ],
+      [
+       "The old weak patch in the tube",
+       "Cause"
+      ]
+     ],
+     "a": "as given",
+     "why": "A cause comes before the change and helps to bring it about. An effect is the change that follows. The same thing can be an effect of one cause and a cause of the next effect.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Which test best finds out if fertiliser made bean plants grow taller?",
+     "opts": [
+      "One pot, fertiliser added, and then measured",
+      "Two matching pots, same soil and water, fertiliser in only one",
+      "Ask which plant looks happier"
+     ],
+     "a": 1,
+     "why": "A fair test changes one thing and keeps everything else the same. One pot has nothing to compare with.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "You push a wall with 25 newtons. The wall pushes you with ____ newtons.",
+     "a": [
+      "25"
+     ],
+     "why": "The wall pushes back with a force of the same size, 25 newtons, in the opposite direction.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "The action force and the reaction force cancel because they act on the same thing.",
+     "a": false,
+     "why": "False. They act on two different things, so they cannot cancel each other.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A boy steps off a light boat onto the jetty. Why does the boat slide away?",
+     "opts": [
+      "The boat pushes harder than he does",
+      "The jetty pushes the boat away",
+      "The boat has little mass, so the push changes its motion a lot"
+     ],
+     "a": 2,
+     "why": "The push on the boat and the push on the boy are equal. A small mass changes its motion more.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each loop to its kind.",
+     "pairs": [
+      [
+       "thirst and drinking",
+       "keeps steady"
+      ],
+      [
+       "a rumour of a shortage",
+       "runs away"
+      ],
+      [
+       "a float valve in a water tank",
+       "keeps steady"
+      ],
+      [
+       "a crowd clapping louder",
+       "runs away"
+      ]
+     ],
+     "a": "as given",
+     "why": "In a steady loop the effect switches off its own cause. In a runaway loop the effect makes its cause stronger.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put this chain of causes in order.",
+     "a": [
+      "No monsoon rain falls",
+      "Wells run low",
+      "Farmers draw less water for the crop",
+      "The harvest is small",
+      "The price of grain rises"
+     ],
+     "why": "Each event is the effect of the one before and the cause of the one after.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "In a tug of war, team A pulls the rope with 300 newtons. How many newtons does the rope pull team A with?",
+     "a": "300",
+     "why": "The rope pulls back with an equal force, 300 newtons, the other way.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "A puddle of water is on the kitchen floor. Write three possible causes.",
+     "lines": 3,
+     "a": "Any three real causes, such as a glass was knocked over, the tap dripped, the pot was full and tilted, or a wet umbrella was left. A strong answer sees that several together may be needed.",
+     "why": "One effect usually has many causes.",
+     "outcome": 0
+    },
+    {
+     "t": "draw",
+     "p": "Draw two people pressing their palms together. Show both pushes with arrows.",
+     "a": "Two palms, one arrow on each hand, the same length, pointing at each other.",
+     "why": "The two pushes are equal and opposite, so the arrows are the same size.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A coin lands heads. Why do we call that chance?",
+     "opts": [
+      "The causes are too many and too fine to follow",
+      "Heads has no cause at all",
+      "The coin was lucky"
+     ],
+     "a": 0,
+     "why": "The thumb, the spin and the air all act as causes. We say chance when they are too tangled to trace.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Are your choices free?",
+     "views": [
+      {
+       "who": "A brain scientist (an imagined view)",
+       "says": "Wires on the head show the brain getting ready before you notice deciding, so the brain may decide first."
+      },
+      {
+       "who": "A philosopher (an imagined view)",
+       "says": "Even if the brain prepares first, you are the whole of your brain, and your choice is still yours."
+      }
+     ],
+     "ask": "Which would you ask a question of first? What would you want to find out?",
+     "a": "Answers vary. A strong answer sees that this is still an open question, and that both views use the same facts.",
+     "why": "Scientists and philosophers still argue about free will, and neither view is settled.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "If you push a heavy truck and a light cart, both push back on you equally hard when your pushes are equal.",
+     "a": true,
+     "why": "True. The size of the push back depends only on the size of your push, not on the mass of what you push.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Give one difference between Newton's action and reaction and the idea of karma.",
+     "lines": 3,
+     "a": "For example: Newton's two forces act at the same instant on two different objects, and are measured in newtons. Karma is an idea about deeds and what comes later, and has no unit.",
+     "why": "They are different kinds of idea, so one does not prove the other.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "If someone is in trouble, that proves they did something wrong.",
+     "a": false,
+     "why": "False. Trouble has causes that can be found, such as germs, accidents or chance. It is not evidence about a person's worth.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Mass, loops and ideas of cause (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet takes causes further, to mass, steady and runaway loops, chance and the idea of karma.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Umbrella sales and fever cases both rise in the monsoon. What is the best conclusion?",
+     "opts": [
+      "Umbrellas cause fevers",
+      "Rain and wet weather may explain both",
+      "Fevers make people buy umbrellas"
+     ],
+     "a": 1,
+     "why": "Two things that happen together may have a shared cause. A fair test would check each one separately.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each loop.",
+     "cats": [
+      "Keeps steady",
+      "Runs away"
+     ],
+     "items": [
+      [
+       "Your eyes' pupils shrink in bright light.",
+       "Keeps steady"
+      ],
+      [
+       "A microphone held near its speaker begins to squeal.",
+       "Runs away"
+      ],
+      [
+       "A pot plant droops, you water the plant, and then the plant perks up.",
+       "Keeps steady"
+      ],
+      [
+       "Interest on savings earns more interest.",
+       "Runs away"
+      ],
+      [
+       "A rumour of a petrol strike makes more people queue for petrol.",
+       "Runs away"
+      ]
+     ],
+     "a": "as given",
+     "why": "A steady loop switches off its own cause. A runaway loop makes its cause stronger, until something outside stops it.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "When you jump up you push the Earth down as hard as the Earth pushes you up. Why does the Earth not move?",
+     "opts": [
+      "The Earth pushes harder than you",
+      "Jumping does not push the Earth",
+      "The Earth has so much mass that the push changes its motion far too little to show"
+     ],
+     "a": 2,
+     "why": "The two forces are equal. A huge mass changes its motion by a tiny amount.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "A rocket moves by pushing hot ____ backward.",
+     "a": [
+      "gas"
+     ],
+     "why": "The rocket pushes the gas backward, and the gas pushes the rocket forward. No air is needed.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each word to what it means.",
+     "pairs": [
+      [
+       "root cause",
+       "the first cause in a chain that you can change"
+      ],
+      [
+       "feedback loop",
+       "an effect that comes back to change its cause"
+      ],
+      [
+       "chance",
+       "causes too tangled to trace"
+      ],
+      [
+       "free will",
+       "the idea that a person could have really chosen differently"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each word names a different part of the thinking about cause.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A heavy bullock cart and a light toy cart are pulled with the same force. Which speeds up more, and why?",
+     "lines": 3,
+     "a": "The toy cart. The same force changes a small mass a lot and a large mass only a little.",
+     "why": "Mass decides how much the same force changes the motion.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A 10 kilogram box and a 2 kilogram box get the same push. The 2 kilogram box speeds up how many times as much?",
+     "a": "5",
+     "why": "10 ÷ 2 = 5. The mass is 5 times smaller, so the speeding up is 5 times bigger.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Is Newton's action and reaction the same as karma?",
+     "views": [
+      {
+       "who": "A speaker who says science proves karma (an imagined view)",
+       "says": "Every action has an equal and opposite reaction. That is karma."
+      },
+      {
+       "who": "A physicist (an imagined view)",
+       "says": "Newton's rule is about two forces at the same instant. Karma is about deeds and what comes later."
+      }
+     ],
+     "ask": "Name two differences. Is there anything they share?",
+     "a": "Answers vary. The differences are units, timing, who receives the result and the kind of thing it is about. They share the shape that nothing done is one-sided. That is a likeness and not a proof.",
+     "why": "Newton's third law is physics. Karma is an idea that people hold, and it is not measured by physics.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "If two things always happen together, one must cause the other.",
+     "a": false,
+     "why": "False. Both may come from a third cause, or the match may be by chance.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "An atom of uranium breaks apart and nobody can find a cause. What is the fairest thing to say?",
+     "opts": [
+      "No cause has been found so far, and physicists disagree about whether there is one",
+      "Science has proved that it has no cause",
+      "There must be a hidden cause that science already knows"
+     ],
+     "a": 0,
+     "why": "This is an open question. We can say how many atoms break in a year, but not which one or when.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Name one feedback loop in your body, and say if it keeps things steady.",
+     "lines": 3,
+     "a": "For example: shivering when cold warms the body and then stops, so it keeps things steady. Sweating when hot cools the body, so it is steady.",
+     "why": "Many body loops keep things steady.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a loop for a room fan that switches on when the room gets hot and off when the room cools.",
+     "a": "A circle of arrows: room gets hot, fan switches on, room cools, fan switches off.",
+     "why": "The effect, a cooler room, switches off its own cause, so the loop keeps things steady.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Which describes karma fairly to a friend from another tradition?",
+     "opts": [
+      "A law of physics proved by Newton",
+      "The same idea in every tradition",
+      "An idea held in many Indian traditions, which differ on the details"
+     ],
+     "a": 2,
+     "why": "Karma is a teaching that people hold, and the traditions differ on the details. A fair report says whose view it is.",
+     "outcome": 6
+    },
+    {
+     "t": "sort",
+     "p": "Sort each description.",
+     "cats": [
+      "Newton's third law",
+      "Karma, as an idea people hold"
+     ],
+     "items": [
+      [
+       "It is measured in newtons.",
+       "Newton's third law"
+      ],
+      [
+       "Two forces exist at the same instant.",
+       "Newton's third law"
+      ],
+      [
+       "Its result is said to come later.",
+       "Karma, as an idea people hold"
+      ],
+      [
+       "It holds for a stone as much as for a person.",
+       "Newton's third law"
+      ],
+      [
+       "It is about deeds and intentions.",
+       "Karma, as an idea people hold"
+      ]
+     ],
+     "a": "as given",
+     "why": "These are the differences between a rule of physics and an idea about actions and their results.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "A person says, That family has bad luck because of what they did. Write two questions you could ask to find real causes.",
+     "lines": 3,
+     "a": "Examples: What else changed around them, such as weather, water or money? Did anyone else in the same place have the same trouble? A strong answer looks for causes that can be found.",
+     "why": "Asking about causes helps people and avoids blame.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Chains, choice and karma (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks you to use ideas of cause on new cases, and to think about open questions.",
+   "items": [
+    {
+     "t": "write",
+     "p": "A school tank overflowed. List five causes and say which is easiest to change.",
+     "lines": 3,
+     "a": "Five real causes, such as the float stuck, the pump did not stop, no one watched, the pipe was blocked, the switch was left on. The easiest to change is one a person can fix, such as a check on the switch.",
+     "why": "A tank overflow has many causes, and we pick the one we can change.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Fevers dropped after a new bus route began. What do you need before saying the route was the cause?",
+     "opts": [
+      "Fewer fevers after the route is enough",
+      "A similar town with no route, in the same weather and season",
+      "The bus driver's opinion"
+     ],
+     "a": 1,
+     "why": "A fair comparison keeps everything else the same. Fever also changes with the season.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each force.",
+     "cats": [
+      "Acts on the cart",
+      "Acts on the bullock"
+     ],
+     "items": [
+      [
+       "The bullock's pull forward",
+       "Acts on the cart"
+      ],
+      [
+       "The cart's pull back",
+       "Acts on the bullock"
+      ],
+      [
+       "The road's rub on the wheels",
+       "Acts on the cart"
+      ],
+      [
+       "The ground pushing the hooves forward",
+       "Acts on the bullock"
+      ],
+      [
+       "The Earth pulling the wheels down",
+       "Acts on the cart"
+      ]
+     ],
+     "a": "as given",
+     "why": "The action and the reaction act on different things. To see if the cart moves, look at the forces on the cart.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A child jumps backward off a light raft, and another off a big jetty. What moves back more?",
+     "opts": [
+      "The jetty",
+      "Both the same",
+      "The raft"
+     ],
+     "a": 2,
+     "why": "The pushes are equal. The raft has little mass, so it moves back a lot.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A force of 30 newtons pushes a 3 kilogram trolley and a 6 kilogram trolley. The first speeds up how many times as much as the second?",
+     "a": "2",
+     "why": "6 ÷ 3 = 2. The 3 kilogram trolley has half the mass, so it speeds up twice as much.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Do only people choose?",
+     "views": [
+      {
+       "who": "A view that choice belongs to people (an imagined view)",
+       "says": "Choosing needs reasons, words and plans, which only people have."
+      },
+      {
+       "who": "A view that many beings choose (an imagined view)",
+       "says": "A crow picks a twig and a bacterium swims on or tumbles, so choosing runs through living beings."
+      }
+     ],
+     "ask": "What would you watch to decide? What do we not know?",
+     "a": "Answers vary. A strong answer separates what we can see beings do from what we cannot know about their inner experience.",
+     "why": "This is an open question. We can see that many beings pick between options, and we cannot yet say what that is like for them.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A dam is built to stop floods. Name one effect downstream you would want a study to check, and why.",
+     "lines": 3,
+     "a": "For example, less silt reaching the fields, fewer fish, or less water in the dry months. The answer explains how a change spreads along a chain.",
+     "why": "Causes can travel far, so we look along the chain.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A speaker says, Every action has an equal and opposite reaction, so karma is proved. What is a fair reply?",
+     "opts": [
+      "Newton's rule is about forces at one instant. They share a shape, but one is not a proof of the other",
+      "Newton's rule is false",
+      "Newton's rule is the same thing as karma"
+     ],
+     "a": 0,
+     "why": "The two are different kinds of idea. A likeness is not a proof.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Why is it risky to say, she deserved it, about a person in trouble? Give two reasons.",
+     "lines": 3,
+     "a": "It may be wrong, because trouble has causes that can be found. It hides real causes. It hurts the person and stops people from helping.",
+     "why": "Looking for real causes helps more than blaming.",
+     "outcome": 7
+    },
+    {
+     "t": "order",
+     "p": "Put this chain in order, from the first cause to the last effect.",
+     "a": [
+      "A factory sends dirt into a river",
+      "Fish in the river fall ill",
+      "Fishing families catch fewer fish",
+      "Families earn less",
+      "Fewer children go to school"
+     ],
+     "why": "A change in one link travels along the chain.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "A force always needs ____ things: the one that pushes and the one that is pushed.",
+     "a": [
+      "two"
+     ],
+     "why": "Every force is between two things. That is why a push always comes with a push back.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a person pulling a rope tied to a tree. Draw both forces.",
+     "a": "A person, a rope and a tree, with an arrow on the person pointing along the rope towards the tree, and an arrow on the tree pointing towards the person, both the same length.",
+     "why": "The rope pulls the person back as hard as the person pulls the rope.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Do we ever see a cause?",
+     "views": [
+      {
+       "who": "David Hume, in 1748, as paraphrased",
+       "says": "We see one event after another, over and over, and our minds come to expect it. We never see the causing itself."
+      },
+      {
+       "who": "Judea Pearl, as paraphrased",
+       "says": "We can find causes by changing something and seeing what follows, and the maths of this lets us work out causes from data."
+      }
+     ],
+     "ask": "What would you do to test a cause? What does Hume's doubt leave us with?",
+     "a": "Answers vary. A strong answer sees that changing one thing and watching is a way to tell causes from things that merely happen together, though Hume is right that the tie is not seen.",
+     "why": "Science has not settled what causation finally is. It remains a working word.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A reporter says the dry spell caused the famine. What is a fairer way to say it?",
+     "opts": [
+      "The dry spell was the only cause",
+      "The dry spell was not a cause",
+      "The dry spell was one of several causes, with prices and stores"
+     ],
+     "a": 2,
+     "why": "A famine has many causes. Naming one depends on what we want to change.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each thinker or school to its idea.",
+     "pairs": [
+      [
+       "Samkhya",
+       "the effect is already present in the cause"
+      ],
+      [
+       "Nyaya",
+       "the effect is a new thing that did not exist before"
+      ],
+      [
+       "Hume",
+       "we see one event follow another, not the causing"
+      ],
+      [
+       "dependent arising",
+       "when this is, that is"
+      ]
+     ],
+     "a": "as given",
+     "why": "These are four different views about what ties a cause to its effect. None of them is marked right here.",
+     "outcome": 5
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A ball hits a shelf and a pot falls. Which statement is most accurate?",
+   "opts": [
+    "The ball was the only cause",
+    "The fall had several causes, and the ball was one of them",
+    "The ball was not a cause because the pot was already weak"
+   ],
+   "a": 1,
+   "why": "A weak pot, an edge, and a ball all helped. Take any one away and the pot may stay.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A plant wilts after being moved to a sunny window. How do you test if the window was a cause?",
+   "opts": [
+    "Ask the neighbours if the window looks sunny",
+    "Move the plant again and again",
+    "Keep a matching plant in the old place, with the same water, and compare"
+   ],
+   "a": 2,
+   "why": "A fair test changes one thing, the place, and keeps everything else the same.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Ice-cream sales and sunburn both rise in summer. What is the best conclusion?",
+   "opts": [
+    "Hot sunny weather may explain both",
+    "Ice-cream causes sunburn",
+    "Sunburn makes people buy ice-cream"
+   ],
+   "a": 0,
+   "why": "Two things that go together may share a cause.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A boy pushes a heavy cupboard with 80 newtons and it does not move. How hard does the cupboard push back?",
+   "opts": [
+    "0, because it did not move",
+    "Less than 80, because it did not move",
+    "80 newtons"
+   ],
+   "a": 2,
+   "why": "A push always comes with an equal push back. The cupboard does not move because the rub of the floor balances his push.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A swimmer pushes the water backward. What pushes the swimmer forward?",
+   "opts": [
+    "The air above the water",
+    "The water pushing on the swimmer",
+    "Nothing, she moves by herself"
+   ],
+   "a": 1,
+   "why": "The swimmer pushes the water and the water pushes the swimmer, with equal forces.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A bullock and a cart pull each other with equal force. Why does the cart still move?",
+   "opts": [
+    "The forces act on different things, and the pull on the cart is bigger than the rub of the road",
+    "The bullock pulls harder than the cart pulls him",
+    "Equal forces cancel, so the cart should not move"
+   ],
+   "a": 0,
+   "why": "To see if the cart moves, look only at the forces on the cart.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Two skaters push off from each other. One has twice the mass. Who rolls away faster?",
+   "opts": [
+    "The heavier skater",
+    "Both the same",
+    "The lighter skater"
+   ],
+   "a": 2,
+   "why": "The pushes are equal, and a small mass changes its motion more.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Which is a runaway feedback loop?",
+   "opts": [
+    "Shelves look empty, so more people rush to buy, and the shelves empty faster",
+    "A fridge switches off when it is cold enough",
+    "You drink, and the thirst ends"
+   ],
+   "a": 0,
+   "why": "The first makes its own cause stronger. The others switch off their cause.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "In a feedback loop, which is the cause and which is the effect?",
+   "opts": [
+    "Whichever came first in time",
+    "Each one is both a cause and an effect",
+    "Whichever is bigger"
+   ],
+   "a": 1,
+   "why": "In a loop the effect comes round to act on its cause, so each is both.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Scientists say a coin toss lands by chance. What does chance mean here?",
+   "opts": [
+    "The coin has no causes at all",
+    "The coin decides by itself",
+    "The causes are too many and too fine to trace"
+   ],
+   "a": 2,
+   "why": "The thumb, the spin and the air are all causes. Whether any event has no cause at all is still debated.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which question is still argued among scientists and philosophers?",
+   "opts": [
+    "Whether a push has a push back",
+    "Whether we could really have chosen differently",
+    "Whether a fair test changes one thing"
+   ],
+   "a": 1,
+   "why": "Free will is an open question. The others are settled by tests or by definition.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which is a real difference between Newton's third law and the idea of karma?",
+   "opts": [
+    "Newton's two forces act at one instant on two objects, and karma is about deeds and later results",
+    "Karma is measured in newtons",
+    "Newton's rule applies only to people"
+   ],
+   "a": 0,
+   "why": "They are different kinds of idea. This does not say which ideas people should hold.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "The traditions differ in what they say about karma. What does that show?",
+   "opts": [
+    "Only one tradition can be right",
+    "The details differ, so a fair report names whose view it is",
+    "Every tradition says the same"
+   ],
+   "a": 1,
+   "why": "Karma is a teaching that people hold, and a careful report says which tradition holds which version.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Someone says, they deserved what happened. Which is a good question to ask?",
+   "opts": [
+    "Why not agree, since bad things happen to bad people?",
+    "Why ask? It is rude to question",
+    "What evidence is there, and what other causes could explain it?"
+   ],
+   "a": 2,
+   "why": "Many troubles have causes that can be found, such as germs, accidents and chance. Asking looks for real causes.",
+   "outcome": 7
+  }
+ ]
 }

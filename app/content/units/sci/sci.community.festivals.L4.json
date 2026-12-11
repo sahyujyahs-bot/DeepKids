@@ -651,7 +651,2194 @@
    "Cajochen 2013 and de la Iglesia 2021 as summarised. Elisabeth Achelis and the World Calendar. Darvill 2022 and the 2023 reply."
   ],
   "flashcard_words": [
-   "festival", "calendar", "day", "lunar month", "year", "leap day", "solar calendar", "lunar calendar", "lunisolar calendar", "extra month (adhika masa)", "full moon", "new moon", "crescent", "phase of the Moon", "tilt", "axis", "season", "longest day (solstice)", "equal day and night (equinox)", "wobble of the Earth's axis", "almanac", "harvest", "granary", "gift", "langar", "synchrony", "mela", "planet", "Jupiter", "orbit", "crowd density", "square metre", "crush", "climate", "volunteer"
+   "festival",
+   "calendar",
+   "day",
+   "lunar month",
+   "year",
+   "leap day",
+   "solar calendar",
+   "lunar calendar",
+   "lunisolar calendar",
+   "extra month (adhika masa)",
+   "full moon",
+   "new moon",
+   "crescent",
+   "phase of the Moon",
+   "tilt",
+   "axis",
+   "season",
+   "longest day (solstice)",
+   "equal day and night (equinox)",
+   "wobble of the Earth's axis",
+   "almanac",
+   "harvest",
+   "granary",
+   "gift",
+   "langar",
+   "synchrony",
+   "mela",
+   "planet",
+   "Jupiter",
+   "orbit",
+   "crowd density",
+   "square metre",
+   "crush",
+   "climate",
+   "volunteer"
   ]
- }
+ },
+ "terms": [
+  {
+   "term": "Festival",
+   "meaning": "A festival is a day or a few days that a community sets apart to mark something together, such as a harvest, a new year or a full moon.",
+   "example": "A harvest festival is held when the crop has been gathered.",
+   "art": "A group of people of different ages gathered around a long table of food."
+  },
+  {
+   "term": "Calendar",
+   "meaning": "A calendar is a way of counting days and fitting them into months and years.",
+   "example": "The calendar on your wall tells you the date of each festival this year.",
+   "art": "A wall calendar with some days circled."
+  },
+  {
+   "term": "Day",
+   "meaning": "A day is one turn of the Earth, from light to dark to light again.",
+   "example": "A day starts when the Sun rises where you are, and ends with the next sunrise.",
+   "art": "The Earth turning with the Sun on one side."
+  },
+  {
+   "term": "Lunar month",
+   "meaning": "A lunar month is one full round of the Moon's shapes, about 29 and a half days.",
+   "example": "Count the days from one full moon to the next on a wall calendar and you get 29 or 30.",
+   "art": "A row of Moon shapes from thin to full to thin."
+  },
+  {
+   "term": "Year",
+   "meaning": "A year is one trip of the Earth round the Sun, about 365 and a quarter days. The seasons go through one round in a year.",
+   "example": "Rains come once every year, at about the same time.",
+   "art": "The Earth at four places round the Sun."
+  },
+  {
+   "term": "Leap day",
+   "meaning": "A leap day is an extra day added to February every four years, to keep the calendar in step with the Sun.",
+   "example": "In a leap year, February has 29 days.",
+   "art": "A February page with 29 circled."
+  },
+  {
+   "term": "Solar calendar",
+   "meaning": "A solar calendar counts the year by the Sun and lets its months drift free of the Moon, so a festival keeps nearly the same date every year.",
+   "example": "Pongal falls on 14 or 15 January every year.",
+   "art": "A calendar page with the Sun above one date."
+  },
+  {
+   "term": "Lunar calendar",
+   "meaning": "A lunar calendar counts twelve Moon-months as a year of 354 or 355 days, so its festivals come about 11 days earlier each year.",
+   "example": "The Islamic calendar is a lunar calendar.",
+   "art": "A calendar page with the Moon above one date and an arrow going back."
+  },
+  {
+   "term": "Lunisolar calendar",
+   "meaning": "A lunisolar calendar has months that follow the Moon and adds an extra month every two or three years, so its festivals stay in their seasons.",
+   "example": "Many Indian festivals, such as Diwali and Holi, are set by a lunisolar calendar.",
+   "art": "A calendar with a thirteenth month added."
+  },
+  {
+   "term": "Extra month (adhika masa)",
+   "meaning": "The extra month is a thirteenth month added to a lunisolar year, about once in two and a half years, so that the 11 missing days do not pile up.",
+   "example": "The extra month makes sure the harvest festival does not drift into the wrong season.",
+   "art": "A calendar with one extra month inserted and circled."
+  },
+  {
+   "term": "Full moon",
+   "meaning": "A full moon is when the whole round face of the Moon is lit as seen from the Earth.",
+   "example": "Holi and Buddha Purnima fall on a full moon.",
+   "art": "A bright round Moon over a hill at dusk."
+  },
+  {
+   "term": "New moon",
+   "meaning": "A new moon is when the Moon's lit side faces away from us, so the night is fully dark.",
+   "example": "A new moon night is the darkest night of the month.",
+   "art": "A dark sky with stars and no Moon."
+  },
+  {
+   "term": "Crescent",
+   "meaning": "A crescent is the thin curve of the Moon seen a day or two after the new moon, just after sunset.",
+   "example": "The Islamic month begins when the thin crescent is first seen.",
+   "art": "A thin crescent Moon low in the west after sunset."
+  },
+  {
+   "term": "Phase of the Moon",
+   "meaning": "A phase of the Moon is one of the shapes it shows during its month, from thin crescent to full and back.",
+   "example": "The phase tells you roughly what day of the lunar month it is. The lesson on the Sun, Moon and stars explains why the Moon has shapes.",
+   "art": "Four Moon shapes in a row."
+  },
+  {
+   "term": "Tilt",
+   "meaning": "The tilt is the lean of the Earth's axis, about 23 and a half degrees. It gives us the seasons.",
+   "example": "In June the northern half of the Earth leans towards the Sun.",
+   "art": "The Earth leaning on its axis."
+  },
+  {
+   "term": "Axis",
+   "meaning": "The axis is the imaginary line that the Earth spins around.",
+   "example": "The Earth turns once a day around its axis.",
+   "art": "The Earth with a line through it from top to bottom."
+  },
+  {
+   "term": "Season",
+   "meaning": "A season is a part of the year with its own usual weather, such as the hot weeks, the rains and the cooler weeks.",
+   "example": "Many farmers in India sow their crops when the rains begin.",
+   "art": "Four small pictures showing sun, rain and cool weather."
+  },
+  {
+   "term": "Longest day (solstice)",
+   "meaning": "The solstice is the day when the Sun's path across the sky is longest or shortest. In India the longest day is around 21 June and the shortest around 21 or 22 December.",
+   "example": "At the longest day the Sun is up for the most hours.",
+   "art": "A path of the Sun across the sky with a long arc."
+  },
+  {
+   "term": "Equal day and night (equinox)",
+   "meaning": "The equinox is one of two days in the year, around 20 March and 22 or 23 September, when day and night are about equal everywhere.",
+   "example": "On an equinox the Sun is up for about twelve hours.",
+   "art": "A circle half light and half dark."
+  },
+  {
+   "term": "Wobble of the Earth's axis",
+   "meaning": "The wobble is a very slow swing of the Earth's axis, like a spinning top, once round in about 26,000 years. It makes the stars slide slowly against the seasons.",
+   "example": "Because of the wobble, a calendar tied to the stars slips by one day in about 71 years.",
+   "art": "A spinning top with its tip drawing a slow circle."
+  },
+  {
+   "term": "Almanac",
+   "meaning": "An almanac is a book or table that gives the dates of festivals, the Moon's phases and the positions of the Sun and Moon for each day of the year.",
+   "example": "Many families check the almanac for the dates of festivals.",
+   "art": "A person reading a small book of dates with a pencil."
+  },
+  {
+   "term": "Harvest",
+   "meaning": "A harvest is the gathering of a crop when it is ripe.",
+   "example": "Rice is harvested after the rains.",
+   "art": "Hands cutting a stalk of rice."
+  },
+  {
+   "term": "Granary",
+   "meaning": "A granary is a place where grain is stored after harvest.",
+   "example": "Before sealed bins, families kept the year's rice in a granary.",
+   "art": "A round grain store with a thatched roof."
+  },
+  {
+   "term": "Gift",
+   "meaning": "A gift is something given freely to another person. Many communities have customs about when and what to give.",
+   "example": "Sweets given to neighbours at a festival are gifts.",
+   "art": "A hand passing a plate of sweets."
+  },
+  {
+   "term": "Langar",
+   "meaning": "A langar is a free community meal cooked and served by volunteers in a Sikh gurdwara, open to everyone who comes.",
+   "example": "In a langar, everyone sits in the same rows and eats the same food.",
+   "art": "People sitting in rows with plates and volunteers serving."
+  },
+  {
+   "term": "Synchrony",
+   "meaning": "Synchrony is doing the same thing at the same time as others, such as singing or walking in step.",
+   "example": "Dancers in a circle at a festival move in synchrony.",
+   "art": "A circle of people dancing in step."
+  },
+  {
+   "term": "Mela",
+   "meaning": "A mela is a great gathering at a fixed place and time, with markets, performances and meetings as well as the festival itself.",
+   "example": "The Pushkar fair is a mela.",
+   "art": "A busy fair with stalls, swings and crowds."
+  },
+  {
+   "term": "Planet",
+   "meaning": "A planet is a large world that goes round a star. Jupiter and Earth are planets.",
+   "example": "The Earth is a planet that goes round the Sun.",
+   "art": "The Sun with a few planets in orbit."
+  },
+  {
+   "term": "Jupiter",
+   "meaning": "Jupiter is the biggest planet in our solar system. It takes just under 12 years to go once round the Sun.",
+   "example": "The Kumbh Mela is timed by Jupiter's 12-year round.",
+   "art": "A big striped planet with small moons."
+  },
+  {
+   "term": "Orbit",
+   "meaning": "An orbit is the path of one thing round another because of gravity.",
+   "example": "Jupiter's orbit round the Sun takes just under 12 years.",
+   "art": "A planet on a ring round the Sun."
+  },
+  {
+   "term": "Crowd density",
+   "meaning": "Crowd density is the number of people standing on each square metre of ground.",
+   "example": "Two people on a square metre is comfortable. Six is dangerous.",
+   "art": "A square on the ground with small figures standing in it."
+  },
+  {
+   "term": "Square metre",
+   "meaning": "A square metre is a square one metre long and one metre wide, about the size of a small bath towel opened out.",
+   "example": "A floor tile of about 60 centimetres has about one third of a square metre.",
+   "art": "A square with a metre scale along two sides."
+  },
+  {
+   "term": "Crush",
+   "meaning": "A crush happens when a crowd is so tightly packed that people cannot move freely, and pushes travel through them like waves. Pressure can stop people from breathing.",
+   "example": "Safe design of gates and lanes keeps a crowd from becoming a crush.",
+   "art": "A tightly packed crowd with arrows."
+  },
+  {
+   "term": "Climate",
+   "meaning": "Climate is the usual weather of a place over many years.",
+   "example": "Many parts of India have a rainy season every year, and a warming climate may change when it comes.",
+   "art": "A map with small sun and cloud symbols."
+  },
+  {
+   "term": "Volunteer",
+   "meaning": "A volunteer is a person who freely gives time to help, without being paid.",
+   "example": "Volunteers cook and serve in a langar.",
+   "art": "A person in a bib helping a lost child at a fair."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Two Calendars Test: do twelve Moon-months fill a year?",
+   "mins": 35,
+   "days": 1,
+   "context": "In this test you count the days between full moons on a wall calendar, then lay paper strips for a Moon-year and a Sun-year side by side for three years to find the gap between them.",
+   "question": "If a year is made of twelve Moon-months, does it fill the Sun's year? If not, how big is the gap, and what happens to it year after year?",
+   "predict": "Before you measure, guess. Will twelve Moon-months fill a whole Sun-year, fall short, or go over? If the gap is small each year, will it matter after a few years? Say why you think so.",
+   "fair_test": "One day is drawn as one millimetre, so both strips use the same scale. Both strips start at the same line on the floor. The strips are measured with the same ruler and cut the same way. The gap is measured at the end of each of the three years, because one year alone might seem too small to trust.",
+   "results_table": [
+    "Years",
+    "Sun strips (mm)",
+    "Moon strips (mm)",
+    "Gap (mm)"
+   ],
+   "materials": [
+    {
+     "item": "a wall calendar or phone calendar that marks full moon days (most printed Indian calendars do)",
+     "qty": 1
+    },
+    {
+     "item": "old newspaper, 2 or 3 sheets",
+     "qty": 1
+    },
+    {
+     "item": "a ruler with millimetres",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "cellophane or paper tape",
+     "qty": 1
+    },
+    {
+     "item": "scissors, used with a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "about 1.2 metres of clear floor or a long bed",
+     "qty": 1
+    }
+   ],
+   "safety": "Use scissors with a grown-up, and cut away from your fingers. Do not look at the Sun. If you want to see the Moon, look only after the Sun has fully set.",
+   "record": "Fill in the table for one, two and three years. Circle the gap after three years and write if it is bigger than one month of 29 and a half days. Then write three sentences: what I think, what I saw, why.",
+   "setup": [
+    {
+     "art": "A wall calendar with full moon days circled in pencil and a child counting the squares between them.",
+     "caption": "1. Count the days from one full moon to the next on the calendar."
+    },
+    {
+     "art": "Newspaper strips cut to two lengths on a floor, one marked 365 and one marked 354.",
+     "caption": "2. Cut the strips. One day is one millimetre."
+    },
+    {
+     "art": "Three long strips end to end beside three slightly shorter strips on a floor, with a gap at the end.",
+     "caption": "3. Lay the strips side by side and measure the gap after each year."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Look at this year's calendar. Find three full moon days in a row. Count the days from the first full moon to the next, and from that one to the one after. Write both counts. If your calendar does not mark the Moon, use 29 days and then 30 days, one after the other.",
+     "say": "Count the days between full moons. Is it always the same number?",
+     "kid": "Count the days from one full moon to the next. Do it twice.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many days are there between full moons? Is it exactly the same each time?",
+       "good": [
+        "29 or 30. It is about 29 and a half, so the count is 29 or 30."
+       ]
+      }
+     ],
+     "parent": "Counts of 29 and 30 are both right. The Moon's month is about 29 and a half days, so the full moons fall 29 or 30 days apart. The shapes of the Moon are explained in the lesson on the Sun, Moon and stars, so do not teach them here."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Ask the question. Twelve Moon-months of 29 and a half days make a Moon-year. Will it fill a Sun-year of 365 days? Write the guess and the reason. Do not correct it. It is a guess.",
+     "say": "Will twelve Moon-months fill a whole year? Why do you think so?",
+     "kid": "Guess if twelve Moon-months fill a year. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think will happen? Will the Moon-year be longer, shorter or the same?",
+       "good": [
+        "Any guess with a reason. Many say the same, because twelve months seem to fill a year."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "mins": 10,
+     "do": "Work out the strip lengths. One day is 1 millimetre. A Sun-year is 365 millimetres. A Moon-year is 12 times 29 and a half, which is 354 millimetres. Cut one newspaper strip about 2 centimetres wide and exactly 365 millimetres long. Use it as a pattern to cut two more. Do the same for 354 millimetres, with the pattern strip. Mark each strip Sun or Moon.",
+     "say": "One day is one millimetre. Cut three strips of 365 and three strips of 354.",
+     "kid": "Cut three Sun strips of 365 millimetres. Cut three Moon strips of 354.",
+     "adult": false,
+     "parent": "A grown-up cuts for a child under 8. Cutting a pattern strip first and copying it makes all three the same. If you have no ruler with millimetres, mark paper at every centimetre against a school ruler."
+    },
+    {
+     "id": "s4",
+     "mins": 8,
+     "do": "Draw a start line on the floor. Lay the three Sun strips end to end along one row. Lay the three Moon strips end to end below it from the same start line. After each year, mark where the Sun strips end and where the Moon strips end. Measure the gap between the two marks. Write each gap in the table.",
+     "say": "Lay the strips side by side. Measure the gap after one, two and three years.",
+     "kid": "Lay the strips from the same line. Measure the gap each year.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How big is the gap after one year? After two? After three?",
+       "good": [
+        "11, 22 and 33 millimetres, which is 11, 22 and 33 days."
+       ]
+      }
+     ],
+     "parent": "If there is no 1.2 metres of clear floor, lay the strips along a long bed or a table. The gaps should be about 11, 22 and 33 millimetres. A difference of 1 or 2 millimetres is from the cutting."
+    },
+    {
+     "id": "s5",
+     "mins": 6,
+     "do": "Compare the gap with one Moon-month, which is 29 and a half millimetres. After how many years does the gap grow bigger than a whole month? Then work out how many years a Moon-only festival takes to travel all the way round the year. The gap grows by 11 each year, and a whole year is 365.",
+     "say": "Is the gap after three years bigger than one month? How long to go all the way round?",
+     "kid": "Compare the gap with one month. Work out the years to go round.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "After about how many years does a Moon-only festival come back to the same season?",
+       "good": [
+        "About 33 years, because 365 divided by 11 is about 33."
+       ]
+      }
+     ],
+     "parent": "365 ÷ 11 is a little over 33. So about 33 years."
+    },
+    {
+     "id": "s6",
+     "mins": 3,
+     "do": "Write three sentences: what I think, what I saw, why. Then say what this test cannot tell us.",
+     "say": "What did the strips show? What can they not tell us?",
+     "kid": "Write what you think, what you saw and why.",
+     "adult": false,
+     "parent": "The test shows the size of the gap. It cannot tell us which calendar is the best, because each community chose a way that fits what it values. It also uses 29 and a half days as the Moon's month, and the real month is about 29 days and 12 and a half hours, so the real gap is a little different.",
+     "think": "If you were a calendar-maker, how would you mend the gap?"
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Round the Year: a game about a festival that travels, with 12 cards and a 34-line answer sheet",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "In this game a festival that follows only the Moon moves 11 days earlier each year. Players guess which season it will fall in after a number of years, until it has gone all the way round.",
+   "setup": [
+    {
+     "art": "A paper with a 34-line answer sheet held by one player, and a pile of 12 cards face down.",
+     "caption": "1. One player keeps the answer sheet face down. Shuffle the 12 year cards."
+    },
+    {
+     "art": "A player holding a year card and counting back eleven days a year on a piece of paper.",
+     "caption": "2. Draw a card. Work out the date and the season after that many years."
+    },
+    {
+     "art": "A score sheet with ticks for correct seasons.",
+     "caption": "3. If your season matches the sheet, keep the card as a point."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "12 year cards",
+     "items": [
+      "Move 1 year.",
+      "Move 1 year.",
+      "Move 2 years.",
+      "Move 2 years.",
+      "Move 3 years.",
+      "Move 3 years.",
+      "Move 4 years.",
+      "Move 4 years.",
+      "Move 5 years.",
+      "Move 5 years.",
+      "Move 6 years.",
+      "Move 6 years."
+     ]
+    },
+    {
+     "kind": "answer sheet",
+     "title": "34-line answer sheet, kept face down by the checker",
+     "items": [
+      "Year 0: about 15 January, in the cooler weeks.",
+      "Year 1: about 4 January, in the cooler weeks.",
+      "Year 2: about 24 December, in the cooler weeks.",
+      "Year 3: about 13 December, in the cooler weeks.",
+      "Year 4: about 2 December, in the cooler weeks.",
+      "Year 5: about 21 November, in the cooler weeks.",
+      "Year 6: about 10 November, in the cooler weeks.",
+      "Year 7: about 30 October, in the rainy season.",
+      "Year 8: about 19 October, in the rainy season.",
+      "Year 9: about 8 October, in the rainy season.",
+      "Year 10: about 27 September, in the rainy season.",
+      "Year 11: about 16 September, in the rainy season.",
+      "Year 12: about 5 September, in the rainy season.",
+      "Year 13: about 25 August, in the rainy season.",
+      "Year 14: about 14 August, in the rainy season.",
+      "Year 15: about 3 August, in the rainy season.",
+      "Year 16: about 23 July, in the rainy season.",
+      "Year 17: about 12 July, in the rainy season.",
+      "Year 18: about 1 July, in the rainy season.",
+      "Year 19: about 20 June, in the rainy season.",
+      "Year 20: about 9 June, in the rainy season.",
+      "Year 21: about 29 May, in the hot weeks.",
+      "Year 22: about 18 May, in the hot weeks.",
+      "Year 23: about 7 May, in the hot weeks.",
+      "Year 24: about 26 April, in the hot weeks.",
+      "Year 25: about 15 April, in the hot weeks.",
+      "Year 26: about 4 April, in the hot weeks.",
+      "Year 27: about 24 March, in the hot weeks.",
+      "Year 28: about 13 March, in the hot weeks.",
+      "Year 29: about 2 March, in the hot weeks.",
+      "Year 30: about 19 February, in the cooler weeks.",
+      "Year 31: about 8 February, in the cooler weeks.",
+      "Year 32: about 28 January, in the cooler weeks.",
+      "Year 33: about 17 January, in the cooler weeks."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one column for each player, a row for each turn, a tick for a correct season, and the total",
+     "items": [
+      "Turn 1. Year reached and tick.",
+      "Turn 2. Year reached and tick.",
+      "Turn 3. Year reached and tick.",
+      "Turn 4. Year reached and tick.",
+      "Turn 5. Year reached and tick.",
+      "Turn 6. Year reached and tick.",
+      "Total points for each player."
+     ]
+    }
+   ],
+   "rules": [
+    "This game uses a made-up festival that follows only the Moon, as lunar calendars do. In year 0 it falls on about 15 January. Each year after, it falls 11 days earlier by the wall calendar.",
+    "One player is the checker and holds the answer sheet face down. The checker changes every turn.",
+    "Shuffle the 12 year cards. On your turn, draw one. It tells you how many more years to move.",
+    "Before looking at the sheet, work out the date after that many years. Count back 11 days for each year, or use 11 millimetres on a strip. Say the month and the season: cooler weeks from November to February, hot weeks from March to May, and the rainy season from June to October.",
+    "The checker reads the line from the answer sheet. If your season matches, keep the card as a point. If not, put the card back at the bottom of the pile.",
+    "The festival token moves to the year you reached. The next player starts from there.",
+    "The game ends when the festival has gone all the way round, which is when it reaches year 33. A card that would take it past year 33 is moved to year 33 and the game ends.",
+    "The player with the most cards wins. A tie is shared. The seasons here are for most of India, and your own place may have its rains at another time."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 12 cards and shuffle them. Choose a checker who holds the answer sheet face down. Write the festival at year 0 on 15 January.",
+     "say": "The festival starts on 15 January. Each year it moves 11 days earlier.",
+     "kid": "Cut out the cards. One player holds the answer sheet.",
+     "adult": false,
+     "parent": "A grown-up cuts for a child under 8. The checker changes each turn."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Take turns. Draw a card. Work out the date after that many years. Say the month and the season. The checker reads the sheet. Keep the card if you are right.",
+     "say": "Draw a card. Work out the date. Say the season.",
+     "kid": "Draw a card. Work out the date and the season.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How did you work out the date?",
+       "good": [
+        "By counting back 11 days for each year, or by using 11 millimetres on a strip."
+       ]
+      }
+     ],
+     "parent": "Checking is easy with the sheet. The challenge is working out the date first without looking."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Count your points. Look at the sheet from year 0 to year 33. Say what you notice about the season at year 33.",
+     "say": "Count your cards. What season is the festival in at year 33?",
+     "kid": "Count your cards. Look at year 33.",
+     "adult": false,
+     "parent": "Year 33 falls on about 17 January, which is close to the start. The real round is about 33 years, because 365 divided by 11 is not exactly a whole number.",
+     "think": "If a festival goes all the way round in about 33 years, how many times does it do that in a long life?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Which calendar? Sorting twelve festivals by how they keep time",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you sort twelve festivals from many communities by the way their dates are set: by the Sun, by the Moon alone, or by the Moon with an extra month. No festival is placed above another.",
+   "materials": [
+    {
+     "item": "12 paper strips",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a big sheet with three columns",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Write the twelve festivals on strips, sort them into three columns, and say what you notice about their seasons."
+    }
+   ],
+   "record": "Write or glue each strip in its column. Underline the festivals whose dates move the most.",
+   "setup": [
+    {
+     "art": "Twelve strips of paper in two rows on a table.",
+     "caption": "1. Write each festival on its own strip."
+    },
+    {
+     "art": "A sheet with three columns headed Sun calendar, Moon only and Moon with an extra month.",
+     "caption": "2. Put each strip in a column."
+    },
+    {
+     "art": "One strip held up by a child, with her finger on the column.",
+     "caption": "3. Check each column against the three answers: same date, travels, or moves a little."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Write each of these on its own strip. Pongal. Vishu. Baisakhi. Poila Boishakh. Holi. Diwali. Ugadi. Ganesh Chaturthi. Buddha Purnima. Ramzan. Eid. Muharram.",
+     "say": "Write the twelve festivals on twelve strips.",
+     "kid": "Write the twelve names on twelve strips.",
+     "adult": false,
+     "parent": "Answers: Pongal, Vishu, Baisakhi and Poila Boishakh follow the Sun, so they stay on nearly the same date. Holi, Diwali, Ugadi, Ganesh Chaturthi and Buddha Purnima follow the Moon with an extra month, so they move a little but stay in their seasons. Ramzan, Eid and Muharram follow only the Moon, so they travel through all the seasons. A younger child can start with the lesson on festivals around me."
+    },
+    {
+     "id": "a1s2",
+     "mins": 5,
+     "do": "Sort the strips into three columns. Ask of each one: does its date stay, move a little, or travel through all the seasons?",
+     "say": "Does each date stay, move a little or travel all round?",
+     "kid": "Sort the strips into three columns.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which column has the most festivals in it? Does that surprise you?",
+       "good": [
+        "Answers vary. The column of Moon with an extra month has the most in this list."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Pick one festival from the travelling column. Count 11 days earlier each year for three years. Then say which season it will be in.",
+     "say": "Count back 11 days each year. Where does it land?",
+     "kid": "Pick a travelling festival. Count back 11 days a year.",
+     "adult": false,
+     "think": "If your birthday moved 11 days earlier each year, what would you notice?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "How much room is a square metre? Feeling why crowds need space",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you mark a square metre on the floor and find out how many people fit in it comfortably. You then work out what a crowd of a lakh needs.",
+   "materials": [
+    {
+     "item": "masking tape or 4 long strips of newspaper",
+     "qty": 1
+    },
+    {
+     "item": "a metre ruler or tape",
+     "qty": 1
+    },
+    {
+     "item": "2 to 4 people",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "Never put more than four people in the square. The point is to feel why five or six is too many, never to try it. Stop at once if anyone feels uncomfortable.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Mark a square metre, try one, two, three and four people in it, and work out what a bigger area holds."
+    }
+   ],
+   "record": "Write how many people it was comfortable to stand in the square, and the number at which it first felt too close. Draw a small plan of the square with the people as dots.",
+   "setup": [
+    {
+     "art": "A square marked with tape on a floor, one metre on each side.",
+     "caption": "1. Mark a square, one metre by one metre, with tape."
+    },
+    {
+     "art": "One child standing in the square and then two, each with arms hanging down.",
+     "caption": "2. Stand one person in it, then two, then three."
+    },
+    {
+     "art": "A plan on paper with a square and dots.",
+     "caption": "3. Draw how the people stood."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 4,
+     "do": "Mark a square on the floor, one metre long and one metre wide. Measure each side with a ruler or a tape. Say what else is about a square metre, such as an open bath towel.",
+     "say": "Mark a square, one metre by one metre.",
+     "kid": "Mark a square metre on the floor.",
+     "adult": false
+    },
+    {
+     "id": "a2s2",
+     "mins": 7,
+     "do": "Let one person stand in the square. Then two, then three. Each time, say if you can move your arms and turn round. Try four only if everyone is comfortable, and stop there. Never add a fifth person.",
+     "say": "Stand one, then two, then three in the square. Can you turn round?",
+     "kid": "Stand people in the square, one more each time. Can you turn?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "At how many people did it first feel too close? Could you move your feet?",
+       "good": [
+        "Usually at three or four, when people touch. A crowd at five or six has no room to move at all."
+       ]
+      }
+     ],
+     "parent": "Stop at once if anyone is uncomfortable. A real crowd of five or six in every square metre is dangerous, which is why mela organisers keep the numbers lower."
+    },
+    {
+     "id": "a2s3",
+     "mins": 4,
+     "do": "Say your room is 4 metres by 5 metres. Work out how many people stand in it at two to every square metre. Then think about a field the size of a cricket ground.",
+     "say": "How many people fit in your room at two to a square metre?",
+     "kid": "Work out the people your room holds at two to a square metre.",
+     "adult": false,
+     "parent": "A room 4 metres by 5 metres is 20 square metres, so at two people each, 40 people.",
+     "think": "What would you do to keep a very big crowd moving?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "The gentler festival: matching a custom to its harm and its fix",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you match festival customs to the harm they can cause to birds, water or air, and to a gentler way that keeps the festival.",
+   "materials": [
+    {
+     "item": "8 paper strips",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a sheet with three columns headed Custom, Harm, Gentler way",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Write the strips, match each custom to its harm and a gentler way, and add one custom of your own."
+    }
+   ],
+   "record": "Fill in the three columns for each custom, and write one custom of your own.",
+   "setup": [
+    {
+     "art": "Eight strips of paper laid in a column on a table.",
+     "caption": "1. Write the customs on strips."
+    },
+    {
+     "art": "A sheet with three columns and some lines drawn between them.",
+     "caption": "2. Match each custom with its harm and its gentler way."
+    },
+    {
+     "art": "A child writing a ninth row at the bottom of the sheet.",
+     "caption": "3. Add a custom of your own."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Write each of these customs on a strip. One: a kite string coated with powdered glass. Two: an idol made of plaster of Paris put in a lake. Three: a plastic plate and cup used at a big feast. Four: very loud noise late at night near trees where birds roost. Five: flower garlands thrown into a river. Six: a feast with food left uncovered after it is finished.",
+     "say": "Write six customs on six strips.",
+     "kid": "Write six customs on six strips.",
+     "adult": false,
+     "parent": "Do not light or use any fireworks, lamps, candles or fire in this activity. It is about thinking and writing only."
+    },
+    {
+     "id": "a3s2",
+     "mins": 6,
+     "do": "For each custom, ask what it can harm, and what could replace it so the festival still goes on. For the first, plain cotton string does not cut birds. For the second, an idol of clay breaks down in water.",
+     "say": "Which beings or places does each custom harm? What could replace it?",
+     "kid": "Match each custom to a harm and a gentler way.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which of your fixes keeps the festival and changes only one thing?",
+       "good": [
+        "Changing the string, the idol material or the plates keeps the festival and changes one thing."
+       ]
+      }
+     ],
+     "parent": "Possible answers: harm to birds, water or air. Gentler ways: cotton string, clay idols, steel or leaf plates, quiet in the evening, flowers composted, food covered and shared."
+    },
+    {
+     "id": "a3s3",
+     "mins": 4,
+     "do": "Think of one more custom, from any festival you know or have read about, that could harm a being, water or air. Write it in a new row, with its gentler way.",
+     "say": "Add one custom of your own. Say a gentler way.",
+     "kid": "Add a custom of your own.",
+     "adult": false,
+     "think": "Whose voice is missing when people choose to keep a custom that harms others?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The festival of care: five days of watching sharing and harm",
+   "days": 5,
+   "mins": 75,
+   "context": "In this project you study one festival, from any community, over five days. You look at who shares what, which sky or season it marks, and what it costs the world around, and you plan one gentler change.",
+   "materials": [
+    {
+     "item": "a notebook or five sheets",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a grown-up, a neighbour or a book to ask",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Choose a festival you have seen, been invited to or read about, and list who shares what."
+    },
+    {
+     "day": 2,
+     "mins": 15,
+     "what": "Find what it marks: a harvest, a season, a full moon or a new year."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "List everything the festival uses, and who or what is touched by it, including birds, water and air."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Plan one gentler change that keeps the festival."
+    },
+    {
+     "day": 5,
+     "mins": 15,
+     "what": "Make a poster or a thank-you card that tells the plan."
+    }
+   ],
+   "record": "Keep one page a day. Day 1 is the sharing list. Day 2 is what it marks. Day 3 is who or what is touched. Day 4 is your plan. Day 5 is your poster.",
+   "setup": [
+    {
+     "art": "A notebook with a title for a festival and a list of foods and gifts.",
+     "caption": "1. Day 1: list who shares what."
+    },
+    {
+     "art": "A page with a sun, a moon and a crop drawn at the top.",
+     "caption": "2. Day 2: find what the festival marks."
+    },
+    {
+     "art": "A poster with a festival scene and one gentle change highlighted.",
+     "caption": "3. Day 5: make the poster."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Pick one festival from any community. It can be one you have seen, been invited to or read about. Write who shares food, gifts or help with whom. Ask a grown-up, a neighbour or a book.",
+     "say": "Pick one festival. List who shares what.",
+     "kid": "Pick a festival. List who shares what.",
+     "adult": false,
+     "parent": "Any community is fine, and no festival is better than another. Do not ask a child to describe their own family's beliefs. Use a festival that the child has seen or read about."
+    },
+    {
+     "id": "p1s2",
+     "mins": 15,
+     "do": "Find out what the festival marks. Is it a harvest, a season, a full moon, a new moon or a new year? Look at a calendar and see if the date is the same each year or moves.",
+     "say": "What does your festival mark? Is its date fixed or does it move?",
+     "kid": "Find what your festival marks. Check the date.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Does the date stay put or move? What does that tell you about its calendar?",
+       "good": [
+        "A fixed date points to a Sun calendar. A date that moves points to a Moon calendar."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "List everything the festival uses, such as food, plates, kite string, idols and flowers. Next to each, write who or what it touches, including birds, water and air.",
+     "say": "List what the festival uses. Who is touched?",
+     "kid": "List what is used. Say who is touched.",
+     "adult": false,
+     "think": "Who is touched by the festival but is never asked?"
+    },
+    {
+     "id": "p1s4",
+     "mins": 15,
+     "do": "Choose the custom that touches others the most. Plan one gentler change that keeps the festival, such as a different material. Write who would have to agree.",
+     "say": "Pick one custom. Plan a gentler change.",
+     "kid": "Plan one gentler change. Say who must agree.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Does your change keep the festival and change only one thing?",
+       "good": [
+        "Yes, it should keep the festival and change one thing, such as the string or the material."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s5",
+     "mins": 15,
+     "do": "Make a poster or a thank-you card. Show the festival, what it marks and your gentler change. Show it to someone who keeps the festival and ask what they think.",
+     "say": "Make a poster of your festival and your plan.",
+     "kid": "Make a poster. Show it to someone.",
+     "adult": false
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A safe mela ground: design gates and lanes for a big crowd",
+   "mins": 30,
+   "context": "This is a design problem. A town is making a ground for a big mela, and you design the gates and lanes so that the crowd stays safe.",
+   "problem": "Design a plan for a mela ground that is 200 metres long and 100 metres wide, so that a very large crowd moves safely. There is more than one good answer.",
+   "constraints": [
+    "No part of the ground may have more than 4 people on each square metre.",
+    "There must be at least two gates in and two exits, with lanes that go one way.",
+    "There must be a first aid post, drinking water, toilets and a point for the lost and found.",
+    "Everyone must be able to leave in a hurry, and the number to call for help, 112, must be on every sign."
+   ],
+   "materials": [
+    "a large sheet of paper and a ruler",
+    "pencils in 3 colours",
+    "small paper squares for people"
+   ],
+   "setup": [
+    {
+     "art": "A sheet with a big rectangle drawn on it and two scale marks.",
+     "caption": "1. Draw the ground as a rectangle. Let 1 centimetre on the paper be 10 metres."
+    },
+    {
+     "art": "The rectangle with arrows for lanes and boxes for gates.",
+     "caption": "2. Draw gates, one-way lanes and exits with arrows."
+    },
+    {
+     "art": "The same plan with coloured boxes for first aid, water, toilets and the lost and found.",
+     "caption": "3. Add the services and check each rule."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 6,
+     "do": "Work out the area. 200 metres times 100 metres is 20,000 square metres. At no more than 2 people on each square metre, how many people can stand on the ground at once? Write it.",
+     "say": "Work out the area. How many people at two to a square metre?",
+     "kid": "Work out the area and the number of people.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many people can the ground hold at two to each square metre?",
+       "good": [
+        "20,000 × 2 = 40,000 people."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s2",
+     "mins": 14,
+     "do": "Draw the ground on paper with 1 centimetre for 10 metres. Draw two gates in and two exits. Draw one-way lanes with arrows. Add a first aid post, water, toilets and a lost-and-found point. Write 112 on the signs.",
+     "say": "Draw the ground, gates and lanes. Add first aid, water and toilets.",
+     "kid": "Draw the plan. Add gates, lanes and services.",
+     "adult": false,
+     "parent": "A grown-up helps with the scale. The ground on paper is 20 centimetres by 10 centimetres."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 6,
+     "do": "Test your plan with the paper squares. Move people through a gate and down a lane. Look for places where lanes meet and the crowd could build up. Move or change them.",
+     "say": "Move paper people through. Where does the crowd build up?",
+     "kid": "Move paper people through. Fix the places that jam.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where could your crowd get tight, and how would you fix it?",
+       "good": [
+        "Where two lanes meet or a gate narrows. Widen the lane, make it one-way, or add another exit."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s4",
+     "mins": 4,
+     "do": "Compare with the usual and creative solutions. Then say what would change if twice as many people came.",
+     "say": "Compare your plan with other ways. What if twice as many came?",
+     "kid": "Compare your plan. Say what changes if more come.",
+     "adult": false,
+     "think": "Can any plan make a crowd completely safe?"
+    }
+   ],
+   "general": [
+    "Make lanes one-way, with separate gates for coming in and going out.",
+    "Keep the ground in blocks with gaps between them, so a crowd cannot build up in one place.",
+    "Count people at each gate and close the gate when the block is full."
+   ],
+   "creative": [
+    "Use colour and music to tell people which lane to take, so they walk at an even pace.",
+    "Have volunteers with flags every 50 metres to help people who are lost, and a place where children can find a trusted helper.",
+    "Give every visitor a time to come, so the arrivals spread over the day."
+   ],
+   "your_turn": "Make your own plan and test it with a friend. What did you change when the paper crowd got too tight? Why can no plan be perfect for every crowd?"
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Look at a wall calendar. Find the full moon and new moon days, if your calendar marks them, and count the days between them. Notice that it is 29 or 30 each time.",
+   "art": "A wall calendar with two full moon days circled and a child counting between them."
+  },
+  {
+   "text": "Look at the sunrise and sunset times in a newspaper or on a phone. Notice that the day grows longer from December to June and shorter again. Never look at the Sun to check.",
+   "art": "A newspaper box of sunrise and sunset times with an arrow showing the day growing."
+  },
+  {
+   "text": "In March or April, look at a konna tree in flower, or a tree near you that flowers at the same time each year. Notice which flowers appear near which festival.",
+   "art": "A tree in full yellow flower beside a calendar page."
+  },
+  {
+   "text": "At a market the week before a harvest festival, look at what is sold. Notice that the crops on sale are the crops of the season.",
+   "art": "A market with sugarcane, new rice and turmeric on sale."
+  },
+  {
+   "text": "Look at a school or bus-stop crowd at going-home time. Notice where it gets tight, and ask why it happens there.",
+   "art": "A crowd at a bus stop with a tight corner circled."
+  },
+  {
+   "text": "Look at a river or lake near you after a festival. Notice what lies on the bank, and think which of it would break down in water.",
+   "art": "A river bank with garlands, clay pieces and a plastic cup."
+  }
+ ],
+ "applications": [
+  "Almanacs, called panchangs, fix the dates of festivals by working out the positions of the Sun and Moon years ahead. Many families use them to plan weddings, sowing and travel.",
+  "In 1957 India adopted a national calendar, based on the Sun, beside the calendars of its communities. A committee led by the physicist Meghnad Saha worked on it.",
+  "Farmers in many regions read the sky and the plants for sowing, as the konna tree flowers near Vishu. This is a way of using the same sky that calendars use.",
+  "Fishing communities along India's coasts watch the Moon's shapes, because the tides are higher around full moon and new moon.",
+  "Planners of a large mela, such as the Kumbh at Prayagraj, build roads, bridges, water supply and clinics on river sand for a few weeks, and take them down again before the river rises.",
+  "Crowd scientists study video of crowds to find where the density rises, and design gates and one-way lanes to keep it below the dangerous limit.",
+  "The Kyoto cherry-blossom record and other festival diaries are used by climate scientists to see how spring has moved over a thousand years."
+ ],
+ "ask_kids": [
+  "Look at the Moon tonight, after the Sun has fully set. What shape do you see? About how many days do you think it will take to come back to that shape?",
+  "Which calendar would you like for your birthday: one that stays on the same date, or one that moves through every season? Why?",
+  "If a festival moved 11 days earlier each year, what would you notice after five years?",
+  "What would you tell a friend who thinks only their own calendar is right?",
+  "Why might people who share food at harvest feel more like one team?",
+  "Think of a festival you know. Which beings, apart from people, are touched by it? What could you change to be kind to them?",
+  "If you were lost at a big fair, who would you go to and what would you say?",
+  "Why do you think a crowd gets dangerous when people are pressed too tightly together?"
+ ],
+ "jokes": [
+  {
+   "j": "Why was the calendar so popular?",
+   "a": "It had a lot of dates."
+  },
+  {
+   "j": "Why is a leap year the most helpful year?",
+   "a": "It always gives you a day."
+  },
+  {
+   "j": "Why did the Moon-only festival always arrive early?",
+   "a": "Every year it left 11 days sooner."
+  },
+  {
+   "j": "Why did the Sun and the Moon argue about the calendar?",
+   "a": "They could not agree on a date."
+  },
+  {
+   "j": "Why is the konna tree such a good calendar?",
+   "a": "She never forgets to flower on time."
+  },
+  {
+   "j": "What did the farmer say to the extra month?",
+   "a": "Welcome. You saved my harvest."
+  },
+  {
+   "j": "What is a crowd marshal's favourite number?",
+   "a": "Four or less, on every square metre."
+  },
+  {
+   "j": "What did the lunar month say about fitting into the year?",
+   "a": "I am 29 and a half. Take me as I am."
+  },
+  {
+   "j": "Why did the paper strip go to school?",
+   "a": "It wanted to learn to measure up."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A Moon-only festival falls on 1 June in year 0. Each year it falls 11 days earlier. How many days earlier is it after 7 years? About how many Moon-months is that?",
+   "answer": "77 days, which is about 2 and a half months.",
+   "explain": "11 × 7 = 77. A Moon-month is about 29 and a half days, so 77 ÷ 29.5 is about 2.6 months. So after 7 years the festival has moved back more than 2 months.",
+   "math_unit": "math.multiplication.multi-digit.L4",
+   "context": "This problem follows a Moon-only festival for seven years.",
+   "why_maths": "Multiplying the yearly gap by the years shows how fast a festival travels through the seasons."
+  },
+  {
+   "problem": "The Kumbh Mela comes round with Jupiter, about every 12 years. Prayagraj held one in 2013. In which two years will the next two be, and how many in a 60 year life?",
+   "answer": "2025 and 2037. Five in 60 years.",
+   "explain": "2013 + 12 = 2025. 2025 + 12 = 2037. And 60 ÷ 12 = 5. So a person who lives 60 years sees about five rounds.",
+   "math_unit": "math.division.division-facts.L4",
+   "context": "This problem uses Jupiter's 12-year round to count melas.",
+   "why_maths": "Repeating the same step shows how a slow clock like Jupiter gives dates far ahead."
+  },
+  {
+   "problem": "A mela ground is 200 metres long and 100 metres wide. How many square metres is it? At 2 people on each square metre, how many can stand on it? At 5 people on each square metre, how many? Which number is unsafe?",
+   "answer": "20,000 square metres. 40,000 at 2 each, and 100,000 at 5 each. The 5 each is unsafe.",
+   "explain": "200 × 100 = 20,000. 20,000 × 2 = 40,000. 20,000 × 5 = 100,000. Five or six people on every square metre is where people can no longer choose their steps.",
+   "math_unit": "math.multiplication.multi-digit.L4",
+   "context": "This problem works out how many people a mela ground can safely hold.",
+   "why_maths": "Area times density is how planners decide how many people can enter at one time."
+  },
+  {
+   "problem": "Lunisolar calendars add 7 extra months in every 19 years. How many Moon-months is that in all? Use 29 and a half days for a month, and 365 days for a year, and find the difference between the 19 Sun-years and the Moon-months.",
+   "answer": "235 months, which is 6,932 and a half days. 19 Sun-years are 6,935 days, so the difference is only 2 and a half days.",
+   "explain": "19 × 12 = 228, and 228 + 7 = 235. 235 × 29.5 = 6,932.5. 19 × 365 = 6,935. And 6,935 - 6,932.5 = 2.5. So 7 extra months in 19 years nearly fills the gap.",
+   "math_unit": "math.multiplication.multi-digit.L4",
+   "context": "This problem checks the rule of 7 extra months in 19 years with numbers.",
+   "why_maths": "Testing a rule with numbers shows why calendar-makers settled on it."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.community.L4",
+  "title": "The Hands Behind the Plate",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Why calendars are hard: the Sun, the Moon and the year",
+   "channel": "to be found",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see why twelve Moon-months do not fill a year and how calendars mend the gap.",
+   "check": "Find a short video on lunar and solar calendars that includes Indian calendars, and preview it for accuracy."
+  },
+  {
+   "title": "How the Kumbh Mela is built and kept safe",
+   "channel": "to be found",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a city is built on river sand for a few weeks and how crowds are guided.",
+   "check": "Find a documentary clip on the pop-up city at Prayagraj and preview it, avoiding any scenes of a crush."
+  },
+  {
+   "title": "Harvest festivals across India",
+   "channel": "to be found",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see that Pongal, Onam, Baisakhi, Nuakhai and others mark the same event on different dates.",
+   "check": "Find a short video from a reliable source that shows several harvest festivals fairly, and preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler with millimetres, and a measuring tape",
+   "kind": "tool",
+   "why": "To cut the strips to 365 and 354 millimetres and to mark a square metre. About Rs 10 to Rs 40 for a ruler and Rs 30 to Rs 100 for a tape.",
+   "url": "https://www.amazon.in/s?k=measuring+tape+3+metre",
+   "used_in": [
+    "e1",
+    "a2"
+   ],
+   "plan": "Mark a paper strip against a school ruler, one centimetre at a time."
+  },
+  {
+   "id": "b-tape",
+   "item": "Masking tape or paper tape",
+   "kind": "material",
+   "why": "To join strips, and to mark a square metre. About Rs 30 to Rs 60 a roll.",
+   "url": "https://www.amazon.in/s?k=paper+masking+tape+1+inch",
+   "used_in": [
+    "e1",
+    "a2"
+   ],
+   "plan": "Use newspaper strips and rice paste, or chalk on a tiled floor."
+  },
+  {
+   "id": "b-scissors",
+   "item": "Safe scissors for children",
+   "kind": "tool",
+   "why": "To cut the strips with a grown-up. About Rs 40 to Rs 100.",
+   "url": "https://www.amazon.in/s?k=kids+safety+scissors",
+   "used_in": [
+    "e1",
+    "g1"
+   ],
+   "plan": "Tear along a folded edge with a ruler held on top."
+  },
+  {
+   "id": "b-calendar",
+   "item": "A printed wall calendar that marks full moon and new moon days",
+   "kind": "material",
+   "why": "For counting the days between full moons. Most printed Indian calendars do this. A free one from a shop or a temple often works.",
+   "url": "https://www.amazon.in/s?k=panchang+wall+calendar",
+   "used_in": [
+    "e1",
+    "a1"
+   ],
+   "plan": "Use the calendar on a phone that shows Moon phases, or alternate 29 and 30 days."
+  },
+  {
+   "id": "b-paper",
+   "item": "Plain paper, a few sheets, and strips for cards",
+   "kind": "material",
+   "why": "For the game cards, the answer sheet and the plans. About Rs 50 to Rs 120.",
+   "url": "https://www.amazon.in/s?k=a4+paper+ream",
+   "used_in": [
+    "g1",
+    "a1",
+    "a3",
+    "ch1",
+    "p1"
+   ],
+   "plan": "Use the blank backs of used paper."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Name the three rhythms of the sky that calendars use.",
+   "a": "The day, the Moon's month and the Sun's year."
+  },
+  {
+   "q": "How many days make twelve Moon-months, and how many days make a year?",
+   "a": "About 354 for twelve Moon-months, and about 365 for a year."
+  },
+  {
+   "q": "Does a festival set by the Sun calendar move each year?",
+   "a": "No. It stays on nearly the same date."
+  },
+  {
+   "q": "Why does a festival set only by the Moon travel through the seasons?",
+   "a": "It falls about 11 days earlier each year, so it goes all the way round in about 33 years."
+  },
+  {
+   "q": "What is an extra month for?",
+   "a": "It uses up the days that pile up, so festivals stay in their seasons."
+  },
+  {
+   "q": "Why do harvest festivals fall in different months across India?",
+   "a": "Each region cuts its main crop at its own time, set by its rain."
+  },
+  {
+   "q": "About how many people on a square metre is dangerous?",
+   "a": "About five or six."
+  },
+  {
+   "q": "Which number do you call in India if someone is in danger?",
+   "a": "112."
+  }
+ ],
+ "warm": {
+  "words": [
+   "LUNAR",
+   "CROWD",
+   "MONTH",
+   "YEARS",
+   "MELAS"
+  ],
+  "quiz": [
+   [
+    "A day is one turn of the Earth.",
+    true,
+    "The Earth turns once from sunrise to the next sunrise."
+   ],
+   [
+    "Twelve Moon-months are longer than a Sun-year.",
+    false,
+    "They are about 11 days shorter."
+   ],
+   [
+    "A Sun-calendar festival has nearly the same date each year.",
+    true,
+    "The calendar follows the Sun, so the season stays put."
+   ],
+   [
+    "A Moon-only festival returns to the same season after about 3 years.",
+    false,
+    "It takes about 33 years."
+   ],
+   [
+    "All harvest festivals fall in the same month.",
+    false,
+    "Each region cuts its crop at its own time."
+   ],
+   [
+    "Only one community shares food at festivals.",
+    false,
+    "Many communities build sharing into their festivals."
+   ],
+   [
+    "Kite string coated with powdered glass can cut birds.",
+    true,
+    "Plain cotton string does not."
+   ],
+   [
+    "Two people on a square metre is a comfortable crowd.",
+    true,
+    "People can walk freely."
+   ],
+   [
+    "Five or six people on a square metre is safe.",
+    false,
+    "Nobody can choose their steps."
+   ],
+   [
+    "The number to call for help in India is 112.",
+    true,
+    "It works for police, ambulance and fire."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Pongal",
+     "Vishu",
+     "Baisakhi",
+     "Ramzan"
+    ],
+    "Ramzan",
+    "The first three follow the Sun and stay on nearly the same date. Ramzan follows the Moon and travels."
+   ],
+   [
+    [
+     "Day",
+     "Month",
+     "Year",
+     "Crowd"
+    ],
+    "Crowd",
+    "The first three are rhythms of the sky. A crowd is a group of people."
+   ],
+   [
+    [
+     "Clay idol",
+     "Cotton string",
+     "Leaf plate",
+     "Coated string"
+    ],
+    "Coated string",
+    "The first three are gentler. Coated string can cut birds."
+   ],
+   [
+    [
+     "Jupiter",
+     "Earth",
+     "Mars",
+     "Moon"
+    ],
+    "Moon",
+    "The first three are planets. The Moon goes round the Earth."
+   ],
+   [
+    [
+     "Langar",
+     "Sadya",
+     "Feast",
+     "Fireworks"
+    ],
+    "Fireworks",
+    "The first three share food. Fireworks are loud and can frighten birds."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "g1",
+   "a1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a3",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a2",
+   "ch1",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "The sky, the gap and sharing (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can say how the Sun and Moon set festival dates, and why festivals share.",
+   "items": [
+    {
+     "t": "sort",
+     "p": "Sort each festival calendar by what happens to its date.",
+     "cats": [
+      "Same date each year",
+      "Travels through the seasons",
+      "Moves a little, stays in its season"
+     ],
+     "items": [
+      [
+       "A festival set by the Sun calendar",
+       "Same date each year"
+      ],
+      [
+       "A festival set by twelve Moon-months only",
+       "Travels through the seasons"
+      ],
+      [
+       "A festival set by Moon-months with an extra month added",
+       "Moves a little, stays in its season"
+      ],
+      [
+       "Pongal, which falls on 14 or 15 January",
+       "Same date each year"
+      ],
+      [
+       "A festival that was in the hot weeks ten years ago and is now in the rains",
+       "Travels through the seasons"
+      ]
+     ],
+     "a": "as given",
+     "why": "The Sun calendar keeps a date. Twelve Moon-months fall 11 days short and so travel. An extra month brings a Moon calendar back into its season.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "A Sun-year is 365 days and a Moon-year is 354 days. How many days is the gap?",
+     "a": "11",
+     "why": "365 - 354 = 11. This is the gap that every calendar has to deal with.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Which rhythm of the sky is the year?",
+     "opts": [
+      "One turn of the Earth",
+      "One trip of the Earth round the Sun",
+      "One round of the Moon's shapes"
+     ],
+     "a": 1,
+     "why": "A day is one turn of the Earth, a month is one round of the Moon's shapes and a year is one trip round the Sun.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A Moon-year is about ____ days shorter than a Sun-year.",
+     "a": [
+      "11"
+     ],
+     "why": "Twelve Moon-months make about 354 days, and the year has about 365.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A festival set by the Sun calendar moves 11 days earlier each year.",
+     "a": false,
+     "why": "False. It is the festival set only by the Moon that moves 11 days earlier. A Sun-calendar festival stays on nearly the same date.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each sky event to what it is.",
+     "pairs": [
+      [
+       "full moon",
+       "the Moon is opposite the Sun and shines all night"
+      ],
+      [
+       "new moon",
+       "the lit side of the Moon faces away, so the night is dark"
+      ],
+      [
+       "longest day in India",
+       "around 21 June"
+      ],
+      [
+       "equal day and night",
+       "around 20 March and 22 or 23 September"
+      ]
+     ],
+     "a": "as given",
+     "why": "These sky events mark many festivals in many communities.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why do harvest festivals fall in different months across India?",
+     "opts": [
+      "People forget the date",
+      "Calendars differ in every village",
+      "Each region cuts its main crop at its own time, set by its rain"
+     ],
+     "a": 2,
+     "why": "Tamil Nadu cuts rice in January and Punjab cuts wheat in April. The festival follows the harvest.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Why might giving away food at harvest help the giver in a bad year?",
+     "lines": 3,
+     "a": "Food shared with neighbours is not wasted, and it builds goodwill. If next year the giver's field floods, the neighbours may help. Giving works like saving.",
+     "why": "Sharing at harvest spreads the risk across the community.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these in order, from the shortest to the longest.",
+     "a": [
+      "A lunar month",
+      "A Moon-year of twelve months",
+      "A Sun-year",
+      "The time a Moon-only festival takes to go through all the seasons"
+     ],
+     "why": "About 29 and a half days, 354 days, 365 days and about 33 years.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Which kite string spares birds' wings?",
+     "opts": [
+      "Plain cotton string without any glass coating",
+      "String coated with powdered glass",
+      "A thicker string with a coating"
+     ],
+     "a": 0,
+     "why": "Glass-coated string can cut birds, and a plain string is gentler. The festival can still go on.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "About how many people on one square metre is where a crowd starts to be unsafe?",
+     "opts": [
+      "About one",
+      "About two",
+      "About five or six"
+     ],
+     "a": 2,
+     "why": "At one or two people, everyone walks freely. At five or six, people cannot choose their steps.",
+     "outcome": 7
+    },
+    {
+     "t": "perspective",
+     "p": "Should a calendar follow the Sun or the Moon?",
+     "views": [
+      {
+       "who": "A person who keeps a Sun calendar (an imagined view)",
+       "says": "My festival stays in its season, so the harvest feast is always at harvest."
+      },
+      {
+       "who": "A person who keeps a Moon calendar (an imagined view)",
+       "says": "My festival travels through every season, so over a lifetime I meet it in all kinds of weather."
+      }
+     ],
+     "ask": "What does each calendar let you notice? Is either one wrong?",
+     "a": "Answers vary. A strong answer sees that each gives something different, and that neither is wrong, because each follows a real rhythm of the sky.",
+     "why": "Calendars are choices. No calendar is the correct one, because the Sun, the Moon and the Earth do not keep time with each other.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a mela gate with two lanes, so that people coming in and people going out do not meet.",
+     "a": "A gate with two lanes side by side, one marked in and one marked out, with arrows pointing in opposite directions and a rail between them.",
+     "why": "One-way lanes keep people from pushing against each other.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Name two ways that festivals of different communities share food or goods.",
+     "lines": 3,
+     "a": "Examples: a free community meal served to everyone who comes, a feast laid for whoever arrives, a measure of food given before a prayer so that no family goes without, rice set out for birds.",
+     "why": "Sharing is built into festivals of many communities in their own ways.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "At a full moon, the Moon is up for most of the night.",
+     "a": true,
+     "why": "True. The full Moon rises as the Sun sets and shines the whole night.",
+     "outcome": 3
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Calendars, harvests and gentle festivals (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet takes calendars further, to extra months, many communities and care for others.",
+   "items": [
+    {
+     "t": "count",
+     "p": "A Moon-year is 354 days. After 5 years, how many days earlier does a Moon-only festival fall than it did?",
+     "a": "55",
+     "why": "The gap is 11 days a year, and 11 × 5 = 55.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Why does an extra month keep a festival in its season?",
+     "opts": [
+      "It slows down the Moon",
+      "It uses up the days that have piled up, about 11 each year",
+      "It makes the Sun-year shorter"
+     ],
+     "a": 1,
+     "why": "Eleven days a year add up to about a month in two and a half years, and then an extra month is added.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each clue.",
+     "cats": [
+      "Full moon",
+      "New moon",
+      "Longest day"
+     ],
+     "items": [
+      [
+       "The Moon rises as the Sun sets.",
+       "Full moon"
+      ],
+      [
+       "The darkest night of the month.",
+       "New moon"
+      ],
+      [
+       "The day with the most hours of daylight.",
+       "Longest day"
+      ],
+      [
+       "The Moon shines the whole night.",
+       "Full moon"
+      ],
+      [
+       "No Moon can be seen in the night sky.",
+       "New moon"
+      ]
+     ],
+     "a": "as given",
+     "why": "The Moon's shape and the Sun's turning points mark many festivals.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A friend says Eid moves 11 days earlier each year because the Moon is slowing down. What is a better explanation?",
+     "opts": [
+      "The Moon is slowing",
+      "People change the date at random",
+      "Twelve Moon-months are 11 days shorter than a Sun-year"
+     ],
+     "a": 2,
+     "why": "The gap between the Moon's months and the Sun's year is the cause, and the Moon's speed has nothing to do with it.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Explain in three sentences, with numbers, why twelve Moon-months fall short of a year.",
+     "lines": 3,
+     "a": "A Moon-month is about 29 and a half days. Twelve months make 354 days. A year is about 365, so twelve months fall 11 days short.",
+     "why": "The numbers show the gap that every calendar has to mend.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Who fixes the date: eyes on the sky, or calculation?",
+     "views": [
+      {
+       "who": "A community that waits to see the thin crescent (an imagined view)",
+       "says": "The month begins when trustworthy people see the new Moon with their own eyes."
+      },
+      {
+       "who": "A community that calculates the date in advance (an imagined view)",
+       "says": "Astronomers can work out the Moon's position years ahead, so everyone knows the date."
+      }
+     ],
+     "ask": "What does each way give? Which would you choose and why?",
+     "a": "Answers vary. A strong answer sees that sighting keeps a living link with the sky, and calculation gives certainty and one date for everyone.",
+     "why": "Communities disagree about this, and neither way is marked right.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Sharing food at festivals happens in only one community.",
+     "a": false,
+     "why": "False. Many communities build sharing into their festivals in their own ways.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Which is a fair way to speak about festivals of many communities?",
+     "opts": [
+      "Each marks something that its people share, and none is above another",
+      "Only the oldest festival is real",
+      "The festival of one region is the standard"
+     ],
+     "a": 0,
+     "why": "Festivals mark harvests, seasons and the sky in different ways. Each is a way of living with the same sky.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "In India the shortest day falls around 21 or 22 ____.",
+     "a": [
+      "December"
+     ],
+     "why": "The Earth's northern half leans away from the Sun in December, so the day is shortest.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Clay idol, cotton kite string, plaster of Paris idol in a lake, leaf plate.",
+     "a": "Plaster of Paris idol in a lake, because it does not break down in water as clay does. The others are gentle.",
+     "why": "A festival can stay and one material can change.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A festival harms a river. Which question helps find a fix?",
+     "opts": [
+      "Who started the festival?",
+      "How can we stop the festival?",
+      "Which material or custom causes the harm, and what could replace it?"
+     ],
+     "a": 2,
+     "why": "In each case the festival stayed and one material changed.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A square metre holds 4 people. A hall has 50 square metres. How many people are in it at that density?",
+     "a": "200",
+     "why": "50 × 4 = 200. At that density people keep touching others, so planners aim for lower.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "A child is separated from the family at a mela. Write two things the child can do.",
+     "lines": 3,
+     "a": "Stay in a safe, open place and ask a volunteer, a police officer or the lost-and-found point for help. Ask a helper to call 112 if there is danger.",
+     "why": "A calm plan helps a lost child to be found quickly.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw a harvest and two neighbours, with arrows showing how a gift today might come back in a bad year.",
+     "a": "A field with a farmer giving sacks to a neighbour, and a later picture with the neighbour helping the farmer after a flood.",
+     "why": "Giving at harvest works like saving.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Why do calendars never fit the three sky rhythms exactly?",
+     "opts": [
+      "People made mistakes long ago",
+      "A month and a year are not whole numbers of days",
+      "The Moon's month changes every year"
+     ],
+     "a": 1,
+     "why": "Nothing in nature makes the day, the month and the year agree, so every calendar must mend a gap.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Dates, gifts and crowds (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks you to use ideas about calendars, harvest and crowds on new cases.",
+   "items": [
+    {
+     "t": "write",
+     "p": "A made-up calendar has 10 months of 30 days. Does it fill a 365-day year? What is the gap and what could the people do?",
+     "lines": 3,
+     "a": "10 × 30 = 300 days, so it is 65 days short. They could add a short extra period, make some months longer, or add an extra month every so often.",
+     "why": "Every calendar has to choose how to mend a gap.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A Moon-only festival falls on 1 June. About what date does it fall on 5 years later? Count 11 days a year.",
+     "a": "7 April",
+     "why": "5 × 11 = 55 days earlier. 1 June minus 55 days is about 7 April.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A lunisolar calendar adds about 7 extra months in 19 years. What is that for?",
+     "opts": [
+      "To make the Moon slower",
+      "To use up the 11 days that pile up each year, so festivals stay in season",
+      "To make every month longer"
+     ],
+     "a": 1,
+     "why": "Without the extra months, a festival would drift through the seasons.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Should Makar Sankranti be moved back to the shortest day?",
+     "views": [
+      {
+       "who": "Reformers who want the date to match the seasons (an imagined view)",
+       "says": "The festival marks the Sun turning north, so its date should follow the Sun's turn."
+      },
+      {
+       "who": "Communities who keep the date by tradition (an imagined view)",
+       "says": "The date has been kept for centuries and changing it would break the link with the past."
+      }
+     ],
+     "ask": "What would change if the date moved? What would stay?",
+     "a": "Answers vary. A strong answer notes the date has slipped from the shortest day because of the wobble of the axis, and that a calendar can follow the stars or the seasons.",
+     "why": "Scientists and communities have argued about this, so no view is marked right.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Why might a harvest festival in a river village be on a different date from one in a hill village?",
+     "lines": 3,
+     "a": "The crops, and the rains that ripen them, may differ, so the harvest comes at different times. Each festival follows its own harvest.",
+     "why": "Harvest festivals mark a full granary on dates set by each region's rain and crop.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Which is a likely reason that sharing helps a village in a flood year?",
+     "opts": [
+      "Shared food is always cheaper",
+      "Sharing makes crops grow more",
+      "Giving in a good year builds goodwill that can be called on in a bad year"
+     ],
+     "a": 2,
+     "why": "Sharing works like saving. It does not make crops grow, but it spreads risk.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each custom.",
+     "cats": [
+      "Sharing food",
+      "Sharing song or dance"
+     ],
+     "items": [
+      [
+       "A free meal served to all who come",
+       "Sharing food"
+      ],
+      [
+       "Dancing in a circle in step",
+       "Sharing song or dance"
+      ],
+      [
+       "A feast laid for whoever comes",
+       "Sharing food"
+      ],
+      [
+       "Singing together in time",
+       "Sharing song or dance"
+      ],
+      [
+       "Food or its price given before a prayer, so no family goes without",
+       "Sharing food"
+      ]
+     ],
+     "a": "as given",
+     "why": "People share food, and they also share time and rhythm. Scientists have found that moving in step makes people trust each other more.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A friend says one community's festival is more important than another's. What would you say?",
+     "lines": 3,
+     "a": "A good answer says each festival marks something that matters to its people, such as a harvest, a season or the sky, and none is above another. It may ask the friend what the festival means to those who keep it.",
+     "why": "The lesson places no community above another.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A town wants to keep a festival and cut the harm to its lake. Which plan is most likely to work?",
+     "opts": [
+      "Keep the festival, change one material, and give people a clear alternative",
+      "Ban everyone from the lake",
+      "Do nothing, because tradition is tradition"
+     ],
+     "a": 0,
+     "why": "In the examples, the festival stayed and one material changed.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A ground is 200 metres by 100 metres. At most 2 people on a square metre. How many people can be on it at once?",
+     "a": "40000",
+     "why": "200 × 100 = 20,000 square metres. 20,000 × 2 = 40,000 people.",
+     "outcome": 7
+    },
+    {
+     "t": "order",
+     "p": "Put the steps in order for a child who is separated from the family at a mela.",
+     "a": [
+      "Stay in a safe, open place",
+      "Look for a volunteer, a police officer or a lost-and-found point",
+      "Ask them to call out for your family",
+      "Wait with the helper until your family comes"
+     ],
+     "why": "Staying put and asking a helper works better than walking through the crowd looking for people.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw a mela ground with two gates in, two exits out and one-way lanes.",
+     "a": "A rectangle with two gates in on one side and two exits on the other, one-way arrows in the lanes and boxes for first aid, water and the lost-and-found point.",
+     "why": "Separate lanes in and out keep a crowd from meeting head-on.",
+     "outcome": 7
+    },
+    {
+     "t": "perspective",
+     "p": "Is a gift free, or does it come with a duty to give back?",
+     "views": [
+      {
+       "who": "Marcel Mauss, in 1925, as paraphrased",
+       "says": "Almost everywhere a gift must be accepted and one day returned, and this round of giving holds a community together."
+      },
+      {
+       "who": "A view of giving from love or faith (an imagined view)",
+       "says": "People also give for love, faith and joy, and no single reason covers all of it."
+      }
+     ],
+     "ask": "Which gifts fit which view? Can both be true?",
+     "a": "Answers vary. A strong answer sees that both can be true, and that gifts can be a duty and a joy.",
+     "why": "This is an open question. The lesson says sharing is done for many reasons.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "The shortest day and Makar Sankranti fall on the same day.",
+     "a": false,
+     "why": "False. The shortest day is around 21 or 22 December. Makar Sankranti is about 24 days later, because the Earth's axis wobbles.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A month is not a whole number of days, and a year is not either. What does this show about calendars?",
+     "opts": [
+      "One calendar is correct and the rest are wrong",
+      "The sky has no regular rhythms",
+      "Every calendar must choose which rhythm to follow and how to mend the gap"
+     ],
+     "a": 2,
+     "why": "The day, the month and the year do not fit, so each community made its own choice.",
+     "outcome": 0
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Which are the three rhythms in the sky that calendars use?",
+   "opts": [
+    "The day, the week and the month",
+    "The day, the Moon's month and the Sun's year",
+    "The Sun, the planets and the stars"
+   ],
+   "a": 1,
+   "why": "A week is made by people. The day, the Moon's month and the Sun's year are in the sky.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Twelve Moon-months of 29 and a half days make 354 days. A year is about 365. How many days are missing?",
+   "opts": [
+    "About 1",
+    "About 30",
+    "About 11"
+   ],
+   "a": 2,
+   "why": "365 - 354 = 11. This gap is why no calendar fits both.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A Moon-year strip and a Sun-year strip are laid side by side for 3 years. What happens to the gap?",
+   "opts": [
+    "It grows by the same amount each year, to about one month",
+    "It stays the same",
+    "It shrinks"
+   ],
+   "a": 0,
+   "why": "The gap grows by 11 each year, so it is 33 after three years, more than one Moon-month.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A festival is set by a Sun calendar. How does its date change from year to year?",
+   "opts": [
+    "It moves 11 days earlier each year",
+    "It moves 11 days later each year",
+    "It stays at nearly the same date"
+   ],
+   "a": 2,
+   "why": "A Sun calendar follows the year of seasons, so the date stays put.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A festival follows only twelve Moon-months, with no extra month. What happens over 16 or 17 years?",
+   "opts": [
+    "It stays in the same season",
+    "It travels about half way through the seasons",
+    "It never moves"
+   ],
+   "a": 1,
+   "why": "It moves 11 days earlier each year, and about 33 years bring it all the way round.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A festival has Moon-months and an extra month added now and then. What happens to its date?",
+   "opts": [
+    "It moves a little, but stays in its season",
+    "It moves 11 days earlier every year",
+    "It never moves"
+   ],
+   "a": 0,
+   "why": "The extra month uses up the days that pile up, so the festival keeps its season.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Which date is nearest the shortest day in India?",
+   "opts": [
+    "Around 14 April",
+    "Around 21 June",
+    "Around 21 or 22 December"
+   ],
+   "a": 2,
+   "why": "In December the northern half of the Earth leans away from the Sun.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A night has no Moon in the sky at all. Which phase is it?",
+   "opts": [
+    "New moon",
+    "Full moon",
+    "Thin crescent"
+   ],
+   "a": 0,
+   "why": "At new moon the lit side of the Moon faces away from the Earth, so the night is fully dark.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why might many communities share food at a harvest festival?",
+   "opts": [
+    "Harvest food is always cheap",
+    "Harvest food arrives all at once, and giving builds goodwill for a bad year",
+    "A rule says that everyone must"
+   ],
+   "a": 1,
+   "why": "This is one likely reason, and sharing is also done for love, faith and joy.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Tamil Nadu cuts rice in January and Punjab cuts wheat in April. What does this show?",
+   "opts": [
+    "Festivals ignore crops",
+    "One date suits the whole of India",
+    "Harvest festivals fall when the local crop is cut, set by the local rain"
+   ],
+   "a": 2,
+   "why": "Each region's harvest festival marks the same event, a full granary, at its own time.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Which statement about sharing at festivals is fair?",
+   "opts": [
+    "Only one community shares food",
+    "Many communities build sharing into their festivals in their own ways",
+    "Sharing is found only in harvest festivals"
+   ],
+   "a": 1,
+   "why": "Free meals, feasts and gifts of food appear in festivals of many communities.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Why might singing or dancing in step make people share more?",
+   "opts": [
+    "Moving in time makes people feel more like one team",
+    "Singing makes people richer",
+    "Singing is a rule of sharing"
+   ],
+   "a": 0,
+   "why": "Experiments have found that people who moved in time shared more afterwards.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which choice keeps a festival and cuts harm to a river?",
+   "opts": [
+    "More idols put in at once",
+    "Idols made of clay instead of plaster of Paris",
+    "Bigger idols"
+   ],
+   "a": 1,
+   "why": "Clay breaks down in water as plaster of Paris does not. The festival stays and one material changes.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which kite string is gentler on birds?",
+   "opts": [
+    "Fly kites only at dusk, when birds roost",
+    "String coated with powdered glass",
+    "Plain cotton string with no coating"
+   ],
+   "a": 2,
+   "why": "Glass-coated string has cut birds' wings. A plain string avoids that.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "About five or six people stand on every square metre of a crowd. What is the danger?",
+   "opts": [
+    "Everyone walks faster",
+    "People cannot choose their steps, and a push can travel through them like a wave",
+    "Nothing, it only feels warm"
+   ],
+   "a": 1,
+   "why": "In a tight crowd pressure can stop people from breathing. That is why planners keep the numbers lower.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "You feel pressed in a big crowd. What is a good first step?",
+   "opts": [
+    "Push hard against the crowd to get out",
+    "Sit down and wait",
+    "Stay on your feet and move with the flow towards open space"
+   ],
+   "a": 2,
+   "why": "Pushing against a crowd or sitting down can cause harm. Call 112 for help when you can.",
+   "outcome": 7
+  }
+ ]
 }

@@ -645,7 +645,2115 @@
    "Daniel Bernoulli's 1738 gas model."
   ],
   "flashcard_words": [
-   "particle", "atom", "molecule", "Brownian motion", "temperature", "average", "collision", "diffusion", "melting", "melting point", "mixture", "glass", "evaporation", "vapour", "sublimation", "dissolving", "solution", "caramel", "wootz steel", "carbon", "enzyme", "bacteria", "yeast", "ferment", "paramanu", "model", "microscope", "scanning tunnelling microscope", "electron", "field", "caloric", "energy"
+   "particle",
+   "atom",
+   "molecule",
+   "Brownian motion",
+   "temperature",
+   "average",
+   "collision",
+   "diffusion",
+   "melting",
+   "melting point",
+   "mixture",
+   "glass",
+   "evaporation",
+   "vapour",
+   "sublimation",
+   "dissolving",
+   "solution",
+   "caramel",
+   "wootz steel",
+   "carbon",
+   "enzyme",
+   "bacteria",
+   "yeast",
+   "ferment",
+   "paramanu",
+   "model",
+   "microscope",
+   "scanning tunnelling microscope",
+   "electron",
+   "field",
+   "caloric",
+   "energy"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Particle",
+   "meaning": "A piece of matter far too small to see. In this lesson a particle means an atom or a molecule.",
+   "example": "One drop of water holds more particles than there are grains of sand on every beach in India.",
+   "art": "A simple drawing: One drop of water holds more particles than there are grains of sand on every beach in India."
+  },
+  {
+   "term": "Atom",
+   "meaning": "A tiny piece of matter. It is mostly empty space, with a tiny centre and electrons around it.",
+   "example": "A steel spoon is made of iron atoms packed in neat rows.",
+   "art": "A simple drawing: A steel spoon is made of iron atoms packed in neat rows."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined together.",
+   "example": "A water molecule is one oxygen atom joined to two hydrogen atoms.",
+   "art": "A simple drawing: A water molecule is one oxygen atom joined to two hydrogen atoms."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny piece of matter that moves around the centre of an atom.",
+   "example": "The electrons of the atoms in a steel tumbler hold the atoms together.",
+   "art": "A simple drawing: The electrons of the atoms in a steel tumbler hold the atoms together."
+  },
+  {
+   "term": "Energy",
+   "meaning": "What makes things move, heat up or change. Science has no final definition of energy, only working ones that let us count it.",
+   "example": "A rolling marble has energy because it can push another marble.",
+   "art": "A simple drawing: A rolling marble has energy because it can push another marble."
+  },
+  {
+   "term": "Energy of movement",
+   "meaning": "The energy a thing has because it is moving. Faster movement means more of it.",
+   "example": "A fast cricket ball has more energy of movement than a slow one.",
+   "art": "A simple drawing: A fast cricket ball has more energy of movement than a slow one."
+  },
+  {
+   "term": "Temperature",
+   "meaning": "A measure of the average energy of movement of the particles in a thing.",
+   "example": "A thermometer in hot tea shows a higher number than in cold water, because the tea's particles move with more energy.",
+   "art": "A simple drawing: A thermometer in hot tea shows a higher number than in cold water, because the tea's particles move with more energy."
+  },
+  {
+   "term": "Heat",
+   "meaning": "Energy that moves from a hotter thing to a cooler thing because of the movement of particles.",
+   "example": "Heat from a hot tawa goes into the dosa batter.",
+   "art": "A simple drawing: Heat from a hot tawa goes into the dosa batter."
+  },
+  {
+   "term": "Average",
+   "meaning": "The middle value of many numbers: add them up and divide by how many there are.",
+   "example": "If five children run 4, 5, 5, 6 and 5 laps, the average is 5 laps.",
+   "art": "A simple drawing: If five children run 4, 5, 5, 6 and 5 laps, the average is 5 laps."
+  },
+  {
+   "term": "Collision",
+   "meaning": "A knock between two moving things.",
+   "example": "Two carrom coins bump and bounce apart in a collision.",
+   "art": "A simple drawing: Two carrom coins bump and bounce apart in a collision."
+  },
+  {
+   "term": "Brownian motion",
+   "meaning": "The endless, jerky movement of tiny specks in a liquid or a gas, caused by moving particles hitting them.",
+   "example": "Under a microscope, tiny fat drops in milk-and-water tremble without stopping.",
+   "art": "A simple drawing: Under a microscope, tiny fat drops in milk-and-water tremble without stopping."
+  },
+  {
+   "term": "Microscope",
+   "meaning": "A tool that makes very small things look big enough to see.",
+   "example": "A school microscope shows the specks in a drop of pond water.",
+   "art": "A simple drawing: A school microscope shows the specks in a drop of pond water."
+  },
+  {
+   "term": "Diffusion",
+   "meaning": "The spreading of one substance through another, caused by the movement of their particles alone.",
+   "example": "A drop of colour spreads through still water by diffusion, a little at a time.",
+   "art": "A simple drawing: A drop of colour spreads through still water by diffusion, a little at a time."
+  },
+  {
+   "term": "Current",
+   "meaning": "A flow of water or air from one place to another.",
+   "example": "A slow current rises along a tumbler's wall if the wall is warmer than the water.",
+   "art": "A simple drawing: A slow current rises along a tumbler's wall if the wall is warmer than the water."
+  },
+  {
+   "term": "Mixture",
+   "meaning": "Two or more substances together, with their particles mixed.",
+   "example": "Sweet tea is a mixture of water, tea and sugar.",
+   "art": "A simple drawing: Sweet tea is a mixture of water, tea and sugar."
+  },
+  {
+   "term": "Melting",
+   "meaning": "A solid turning into a liquid when it is heated.",
+   "example": "Ghee in a pan melts and becomes a clear liquid.",
+   "art": "A simple drawing: Ghee in a pan melts and becomes a clear liquid."
+  },
+  {
+   "term": "Melting point",
+   "meaning": "The temperature at which a pure solid melts.",
+   "example": "Ice melts at 0 degrees Celsius.",
+   "art": "A simple drawing: Ice melts at 0 degrees Celsius."
+  },
+  {
+   "term": "Evaporation",
+   "meaning": "A liquid turning into a gas at its surface, below its boiling point.",
+   "example": "A wet floor dries because its water evaporates.",
+   "art": "A simple drawing: A wet floor dries because its water evaporates."
+  },
+  {
+   "term": "Vapour",
+   "meaning": "A substance in the form of a gas, when it is usually a liquid or solid.",
+   "example": "Water vapour is the water that has left a wet cloth and gone into the air.",
+   "art": "A simple drawing: Water vapour is the water that has left a wet cloth and gone into the air."
+  },
+  {
+   "term": "Sublimation",
+   "meaning": "A solid changing straight into a gas, with no liquid in between.",
+   "example": "A camphor tablet in a cupboard gets smaller week by week and never becomes a puddle.",
+   "art": "A simple drawing: A camphor tablet in a cupboard gets smaller week by week and never becomes a puddle."
+  },
+  {
+   "term": "Dissolving",
+   "meaning": "A solid spreading through a liquid, particle by particle, until it cannot be seen.",
+   "example": "Sugar dissolves in tea.",
+   "art": "A simple drawing: Sugar dissolves in tea."
+  },
+  {
+   "term": "Solution",
+   "meaning": "The mixture that forms when something has dissolved in a liquid.",
+   "example": "Salt water is a solution of salt in water.",
+   "art": "A simple drawing: Salt water is a solution of salt in water."
+  },
+  {
+   "term": "Glass",
+   "meaning": "A hard material whose particles are jumbled like those of a liquid and yet stuck in place like those of a solid.",
+   "example": "Bangle makers in Firozabad soften glass in a fire and pull it into coils.",
+   "art": "A simple drawing: Bangle makers in Firozabad soften glass in a fire and pull it into coils."
+  },
+  {
+   "term": "Caramel",
+   "meaning": "The brown, new substance that sugar turns into when it is heated strongly, with no water.",
+   "example": "Sugar heated in a dry pan turns brown and bitter-sweet.",
+   "art": "A simple drawing: Sugar heated in a dry pan turns brown and bitter-sweet."
+  },
+  {
+   "term": "Carbon",
+   "meaning": "A kind of atom found in charcoal, in steel's hardening and in every living body.",
+   "example": "Charcoal is mostly carbon.",
+   "art": "A simple drawing: Charcoal is mostly carbon."
+  },
+  {
+   "term": "Wootz steel",
+   "meaning": "A very hard steel made in South India long ago by heating iron with carbon in sealed clay pots.",
+   "example": "Wootz steel from South India was traded across West Asia and made into prized sword blades.",
+   "art": "A simple drawing: Wootz steel from South India was traded across West Asia and made into prized sword blades."
+  },
+  {
+   "term": "Enzyme",
+   "meaning": "A large molecule in a living cell that speeds up one particular change.",
+   "example": "An enzyme in your spit starts to break down the starch in rice.",
+   "art": "A simple drawing: An enzyme in your spit starts to break down the starch in rice."
+  },
+  {
+   "term": "Bacteria",
+   "meaning": "Tiny living beings, each a single cell, found nearly everywhere.",
+   "example": "Bacteria help idli batter to rise.",
+   "art": "A simple drawing: Bacteria help idli batter to rise."
+  },
+  {
+   "term": "Yeast",
+   "meaning": "Tiny single-celled fungi that make gas bubbles when they feed on sugar.",
+   "example": "Yeast in dosa batter makes bubbles that you can see on top.",
+   "art": "A simple drawing: Yeast in dosa batter makes bubbles that you can see on top."
+  },
+  {
+   "term": "Ferment",
+   "meaning": "To change food through the work of living cells such as yeast and bacteria.",
+   "example": "Idli batter ferments overnight and rises.",
+   "art": "A simple drawing: Idli batter ferments overnight and rises."
+  },
+  {
+   "term": "Model",
+   "meaning": "A drawing, a thing or an idea that helps us explain something we cannot see directly.",
+   "example": "A tray of rice grains can be a model of the particles of a solid.",
+   "art": "A simple drawing: A tray of rice grains can be a model of the particles of a solid."
+  },
+  {
+   "term": "Paramanu",
+   "meaning": "The Sanskrit word for the smallest part of a thing, used by thinkers of the Vaisheshika school of India.",
+   "example": "Kanada taught that every thing is built from paramanus, which cannot be cut any smaller.",
+   "art": "A simple drawing: Kanada taught that every thing is built from paramanus, which cannot be cut any smaller."
+  },
+  {
+   "term": "Scanning tunnelling microscope",
+   "meaning": "A tool with a very sharp needle that feels a surface and builds a picture in which single atoms show as bumps.",
+   "example": "In 1981 it gave the first pictures of single atoms on a metal surface.",
+   "art": "A simple drawing: In 1981 it gave the first pictures of single atoms on a metal surface."
+  },
+  {
+   "term": "Field",
+   "meaning": "In physics, something that fills all of space and can have a value at every place, such as a magnetic field.",
+   "example": "A magnet's field makes iron filings line up even where the magnet does not touch them.",
+   "art": "A simple drawing: A magnet's field makes iron filings line up even where the magnet does not touch them."
+  },
+  {
+   "term": "Life",
+   "meaning": "The thing that separates a living being from a stone. Science has no final definition of life, only working ones, and nobody can yet say exactly where life begins.",
+   "example": "A seed, a bacterium and a tiger are all alive, and scientists still argue about viruses.",
+   "art": "A simple drawing: A seed, a bacterium and a tiger are all alive, and scientists still argue about viruses."
+  },
+  {
+   "term": "Condensation",
+   "meaning": "A gas turning back into a liquid, usually when it cools.",
+   "example": "Water drops form on the outside of a cold steel tumbler because water vapour in the air condenses.",
+   "art": "A simple drawing: Water drops form on the outside of a cold steel tumbler because water vapour in the air condenses."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard a gas, liquid or solid pushes on each bit of a surface.",
+   "example": "Air pressure inside a bicycle tyre pushes outward on the rubber.",
+   "art": "A simple drawing: Air pressure inside a bicycle tyre pushes outward on the rubber."
+  },
+  {
+   "term": "Vibration",
+   "meaning": "A quick back-and-forth shaking.",
+   "example": "A guitar string vibrates when it is plucked.",
+   "art": "A simple drawing: A guitar string vibrates when it is plucked."
+  },
+  {
+   "term": "Friction",
+   "meaning": "The rubbing between two things that touch, which slows them down.",
+   "example": "Rubbing your palms together warms them because of friction.",
+   "art": "A simple drawing: Rubbing your palms together warms them because of friction."
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A sealed jar of still water stands on a shelf for a month. What are its water molecules doing?",
+   "opts": [
+    "Resting, because the water is still",
+    "Moving all the time",
+    "Moving only if the jar is shaken",
+    "Moving only near the surface"
+   ],
+   "a": 1,
+   "why": "The molecules never stop. Water that looks still only means the moving is too small and too mixed for us to see. Choosing resting mixes up what we see with what is there.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Cup A of tea is hotter than cup B. What is true of the molecules?",
+   "opts": [
+    "In A there are more of them",
+    "In A each one is bigger",
+    "In B they have stopped",
+    "In A they move faster on average"
+   ],
+   "a": 3,
+   "why": "Temperature tells us about the average energy of movement. A hotter cup has the same kinds of molecules, moving faster. Choosing more or bigger molecules mixes up speed with amount and size.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Colour spread sooner in warm water than in cold. A friend says diffusion alone did that. What is the best reply?",
+   "opts": [
+    "Currents may have helped too",
+    "Yes, currents never happen in a tumbler",
+    "No, warm water has fewer particles",
+    "No, colour spreads only when stirred"
+   ],
+   "a": 0,
+   "why": "Slow currents also carry colour in a tumbler, so the test cannot say how much was diffusion. Next time, ask how you could remove the currents.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A spoon of sugar vanishes in cold water. Which description is best?",
+   "opts": [
+    "Cold turned the sugar into liquid sugar",
+    "The sugar was destroyed",
+    "Water molecules pulled the sugar apart and mixed with it",
+    "The sugar floated into the air"
+   ],
+   "a": 2,
+   "why": "Dissolving needs two substances. Moving water molecules pull sugar molecules off the crystal, and every sugar molecule is still there. Melting needs heat and only one substance.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Air molecules fly at hundreds of metres a second. Why does a smell take a while to cross a room?",
+   "opts": [
+    "Smells move slower than air molecules",
+    "Each molecule is knocked in a new direction at every collision",
+    "Air molecules move only when there is wind",
+    "Smell molecules are not moving"
+   ],
+   "a": 1,
+   "why": "A molecule is hit before it has gone far, so its path zigzags and doubles back. It travels fast, but it gets nowhere fast.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "An idli batter is kept in the fridge overnight instead of on the counter. What happens to the yeast and bacteria?",
+   "opts": [
+    "They multiply faster",
+    "They work at the same pace",
+    "They are all killed at once",
+    "Their chemistry slows, so less gas forms"
+   ],
+   "a": 3,
+   "why": "Cold slows the molecules, so they meet less often and the work goes slowly. A fridge slows life's chemistry. It does not kill most bacteria.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "In 1908 Jean Perrin measured how far specks wander in water. Why did that win over doubters?",
+   "opts": [
+    "He finally saw a single atom",
+    "He was famous, so people believed him",
+    "The wandering matched sums that assumed real molecules",
+    "He proved atoms are hard balls"
+   ],
+   "a": 2,
+   "why": "Einstein had worked out how far a speck should wander if real molecules hit it, and Perrin's measurement matched. That was evidence, not fame. Nobody saw a single atom then.",
+   "outcome": 6
+  },
+  {
+   "t": "truefalse",
+   "p": "At 25 degrees, every molecule of the water in a tumbler moves at exactly the same speed.",
+   "a": false,
+   "why": "False. The molecules have a spread of speeds, with a few slow, most near the middle and a few fast. The temperature tells us about the average.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Which change needs two different substances?",
+   "opts": [
+    "Sugar dissolving",
+    "Ice melting",
+    "Water evaporating",
+    "Camphor sublimating"
+   ],
+   "a": 0,
+   "why": "In dissolving, one substance's particles are carried away and mixed with another's. Melting, evaporating and sublimating each need only one substance.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A tea bag goes into a cold cup and a bath-warm cup, with no stirring. Which colours sooner, and why?",
+   "opts": [
+    "Cold: slow molecules keep the tea in",
+    "Both together: temperature changes nothing",
+    "Cold: cold water is heavier",
+    "Warm: faster molecules spread the tea sooner"
+   ],
+   "a": 3,
+   "why": "Faster molecules knock the tea's particles about harder and more often. Currents help too. Choosing both together ignores the movement of the particles.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A bacterium relies on diffusion. A large body needs blood. Why?",
+   "opts": [
+    "Big bodies breathe faster",
+    "Diffusion is quick over tiny distances and very slow over big ones",
+    "Blood only carries heat",
+    "Bacteria need no oxygen or food"
+   ],
+   "a": 1,
+   "why": "Going twice as far by diffusion takes about four times as long, so it works across a cell and fails across a body. Blood carries oxygen the long way and diffusion does the last tiny step.",
+   "outcome": 4
+  },
+  {
+   "t": "truefalse",
+   "p": "A fridge keeps food fresh for longer because cold kills most bacteria.",
+   "a": false,
+   "why": "False. Cold slows the chemistry of bacteria and does not kill most of them. The same bacteria wake up when the food warms.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which question do scientists still not agree on?",
+   "opts": [
+    "What a particle finally is",
+    "Whether heating speeds up particles",
+    "Whether sugar dissolves in water",
+    "Whether atoms are real"
+   ],
+   "a": 0,
+   "why": "Atoms were shown to be real by about 1908, and heat's effect is well measured. What a particle finally is, a ball, a ripple in a field or something else, is still open.",
+   "outcome": 6
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Moving particles and heat (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know what particles are doing, what heat does to them, and how the same picture explains spreading, melting and dissolving.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which has particles that are always moving?",
+     "opts": [
+      "Only the air",
+      "Only water",
+      "A steel spoon, water and air alike",
+      "Only things that are hot"
+     ],
+     "a": 2,
+     "why": "All matter is made of particles that never stop moving. In a solid they shake on the spot, in a liquid they slide and in a gas they fly about.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Heating a thing makes its particles move ____.",
+     "a": [
+      "faster",
+      "quicker"
+     ],
+     "why": "Heat given to a thing goes into the movement of its particles, so they move faster.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Brownian motion is the jiggling of tiny specks in water, pushed by water molecules.",
+     "a": true,
+     "why": "True. The specks are hit from all sides by moving molecules, and the hits never balance exactly.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Which tells us about the average energy of movement of particles?",
+     "opts": [
+      "Its temperature",
+      "Its colour",
+      "Its weight",
+      "Its size"
+     ],
+     "a": 0,
+     "why": "A thermometer does not count particles. It reports how energetic their movement is, on average.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each change by how many substances it needs.",
+     "cats": [
+      "One substance changes",
+      "Two substances mix"
+     ],
+     "items": [
+      [
+       "ice turning into water",
+       "One substance changes"
+      ],
+      [
+       "sugar vanishing in tea",
+       "Two substances mix"
+      ],
+      [
+       "a wet floor drying",
+       "One substance changes"
+      ],
+      [
+       "salt vanishing in water",
+       "Two substances mix"
+      ],
+      [
+       "a camphor tablet shrinking in a cupboard",
+       "One substance changes"
+      ]
+     ],
+     "a": "as given",
+     "why": "Melting, evaporating and sublimating each involve one substance. Dissolving mixes a solid's particles into a liquid's.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each change to what the particles do.",
+     "pairs": [
+      [
+       "melting",
+       "shake so hard that they slide out of their places"
+      ],
+      [
+       "evaporating",
+       "the fast ones at the surface fly off"
+      ],
+      [
+       "dissolving",
+       "pulled off one by one and carried away"
+      ],
+      [
+       "diffusion",
+       "wander from collision to collision and spread"
+      ]
+     ],
+     "a": "as given",
+     "why": "One picture of moving particles explains all four.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put the water in order from least to most energy of movement of its molecules.",
+     "a": [
+      "Ice-cold water from the fridge",
+      "Water that has stood in the room",
+      "Bath-warm water",
+      "Water too hot to touch"
+     ],
+     "why": "A higher temperature means a higher average energy of movement.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Explain in two sentences why a drop of ink spreads in a tumbler of water that nobody stirs.",
+     "a": "A good answer says that water molecules keep moving and knocking the ink particles in all directions, so the ink particles wander away from where they fell. It may add that slow currents help too.",
+     "why": "The ink is moved by the water's own particles. No spoon is needed.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "A bacterium is crossed by diffusion in a tiny fraction of a second, because diffusion is quick over ____ distances.",
+     "a": [
+      "short",
+      "small",
+      "tiny"
+     ],
+     "why": "Diffusion works well over tiny distances and becomes very slow over big ones.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw three boxes showing the particles of a solid, a liquid and a gas. Add arrows to show how they move.",
+     "a": "Solid: particles packed in rows with small shake arrows. Liquid: particles close but with sliding arrows. Gas: particles far apart with long arrows in all directions.",
+     "why": "The picture shows that all three states are moving, in different ways.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "Does sugar 'melt' in tea?",
+     "views": [
+      {
+       "who": "A cook (an imagined view)",
+       "says": "It melts. It goes from solid to liquid, and in the kitchen that word is good enough."
+      },
+      {
+       "who": "A chemistry teacher (an imagined view)",
+       "says": "It dissolves. Melting needs heat and one substance. Dissolving mixes water and sugar molecules."
+      }
+     ],
+     "ask": "Which word would you use? What test would tell the two apart?",
+     "a": "Answers vary. A strong answer notes that sugar vanishes in cold water, far below any temperature that would melt it, so heat is not what is doing it.",
+     "why": "Both people see the sugar vanish. The word 'melt' hides that water molecules do the work.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "On which night will idli batter rise sooner?",
+     "opts": [
+      "A cold night in Kodaikanal",
+      "Both the same",
+      "Neither, the batter waits for morning",
+      "A hot night in Chennai"
+     ],
+     "a": 3,
+     "why": "The yeast and bacteria in the batter work by molecules meeting, and warmer molecules meet more often.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Most of the work of living cells runs faster when it is warmer, up to a limit.",
+     "a": true,
+     "why": "True. Warmer molecules move faster and meet more often. Above a limit, enzymes lose their shape and stop working.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why did some scientists doubt atoms around 1900?",
+     "opts": [
+      "Atoms had been shown to be false",
+      "Nobody had seen or counted one yet",
+      "They were not taught in schools",
+      "Atoms were thought to be alive"
+     ],
+     "a": 1,
+     "why": "Atoms explained many measurements, yet nobody had seen or counted one. Some scientists said that useful is not the same as real.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Dust dances in a sunbeam in your room. Is that Brownian motion? Say what else moves it.",
+     "a": "Most of the dancing is carried by small currents of air. Brownian motion is a much smaller tremble that is seen only under a microscope.",
+     "why": "A good scientist tells two causes apart instead of giving all the credit to one.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Speeds, spreading and the three states at work (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet pushes the particle idea further: the spread of speeds, how diffusion scales, and why heat changes so much.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "When a gas is heated, what happens to the share of very fast particles?",
+     "opts": [
+      "It stays the same",
+      "It shrinks to nothing",
+      "It becomes slow",
+      "It grows much bigger"
+     ],
+     "a": 3,
+     "why": "Heating moves the whole spread of speeds higher, and it makes the very fast share much bigger. This is why evaporation speeds up so much with heat.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "In a jelly, a molecule needs 100 seconds to diffuse 1 millimetre (imagined numbers). How many seconds for 3 millimetres?",
+     "a": "900",
+     "why": "Going three times as far takes 3 × 3 = 9 times as long. 9 × 100 = 900 seconds.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "In a tumbler, colour spreads by diffusion alone.",
+     "a": false,
+     "why": "False. Slow currents carry the colour too, because the water near the walls is a little warmer or cooler than the middle.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A camphor tablet shrinks in a cupboard and never becomes a puddle. Why?",
+     "opts": [
+      "Its fastest surface particles leave straight into the air",
+      "It melts and soaks into the cupboard",
+      "The cloth eats it",
+      "Heat turns it into water"
+     ],
+     "a": 0,
+     "why": "This is sublimation. In some solids the surface particles hold on weakly enough that the fastest ones fly off with no liquid stage.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one by what its particles are mostly doing.",
+     "cats": [
+      "Shaking in place",
+      "Sliding past each other",
+      "Flying about freely"
+     ],
+     "items": [
+      [
+       "a steel spoon",
+       "Shaking in place"
+      ],
+      [
+       "water in a tumbler",
+       "Sliding past each other"
+      ],
+      [
+       "air in a balloon",
+       "Flying about freely"
+      ],
+      [
+       "coconut oil on a hot day in Kochi",
+       "Sliding past each other"
+      ],
+      [
+       "ice in a freezer",
+       "Shaking in place"
+      ]
+     ],
+     "a": "as given",
+     "why": "Solids hold their particles in place, liquids let them slide and gases let them fly.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each person to what they did.",
+     "pairs": [
+      [
+       "Robert Brown",
+       "watched specks jiggle in water under a microscope"
+      ],
+      [
+       "James Clerk Maxwell",
+       "worked out how many particles have each speed"
+      ],
+      [
+       "Jean Perrin",
+       "measured the wandering of specks and matched real molecules"
+      ],
+      [
+       "Ludwig Boltzmann",
+       "argued that gas behaviour made sense only if particles were real"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each step helped to turn a helpful picture into a tested idea.",
+     "outcome": 6
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from the least to the most time for a molecule to cross, by diffusion alone.",
+     "a": [
+      "Across a bacterium",
+      "Across one centimetre of still water",
+      "Across one metre of still water"
+     ],
+     "why": "Going twice as far takes about four times as long, so a hundred times the distance takes ten thousand times as long.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Why does food last longer in a fridge, though the fridge does not kill most bacteria?",
+     "a": "A good answer says that cold molecules move slower and meet less often, so the bacteria's chemistry runs slowly and they make food spoil more slowly.",
+     "why": "Cold changes the pace of the chemistry. It does not remove the bacteria.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a cold and a warm tumbler a minute after a drop of colour. Show the spread and what pushes it.",
+     "a": "The warm tumbler shows the colour spread wider. Arrows show water molecules knocking the colour particles in all directions, with longer arrows in the warm tumbler.",
+     "why": "Faster water molecules knock harder and more often, so the colour spreads sooner.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Was Ernst Mach right to doubt atoms that nobody had seen?",
+     "views": [
+      {
+       "who": "Ernst Mach, a physicist in Vienna",
+       "says": "Science should rest on what can be observed. Nobody had seen an atom, so atoms were only a helpful way to do sums."
+      },
+      {
+       "who": "Ludwig Boltzmann, a physicist in Vienna",
+       "says": "The behaviour of gases made sense only if particles were real. A good explanation counts as evidence."
+      }
+     ],
+     "ask": "What would you have wanted to see before you accepted atoms?",
+     "a": "Answers vary. Both were careful thinkers. Mach's caution was a strength of science and Boltzmann's reasoning was one too. The doubt ended when the measurements of Brownian motion matched real molecules.",
+     "why": "Doubting until there is evidence is good science. The question is what counts as evidence.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A bicycle tyre feels harder after standing in the afternoon sun. Why?",
+     "opts": [
+      "More air has crept into the tyre",
+      "The rubber has got thinner",
+      "Faster air molecules hit the tyre wall harder and more often",
+      "The air molecules have grown bigger"
+     ],
+     "a": 2,
+     "why": "The amount of air did not change. Heating made the molecules move faster, so each hit is harder and there are more hits.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "Dissolving needs ____ substances, but melting needs only one.",
+     "a": [
+      "two",
+      "2"
+     ],
+     "why": "In dissolving, one substance's particles are mixed through another's.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "If colour spreads sooner in warm water, the water molecules in the warm water must be moving faster on average.",
+     "a": true,
+     "why": "True. That is what a higher temperature means, and it is the reason we expect the colour to spread sooner.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Birds and mammals keep their bodies at a steady temperature. What does that give them?",
+     "opts": [
+      "Particles that never move",
+      "Enzymes that work in ice",
+      "No need for food",
+      "Inner chemistry that runs at one pace in any weather"
+     ],
+     "a": 3,
+     "why": "Their cells' chemistry does not slow in the cold or speed up in the heat. It costs them a great deal of food energy.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A tray of rice grains is a model of a solid. What does it show well, and what does it get wrong?",
+     "a": "It shows grains shaking in place and sliding when shaken harder. It gets wrong that real particles never stop, so the model needs a hand to keep it moving, and that real particles are not hard balls.",
+     "why": "Every model helps and every model has limits. Saying the limits is part of the science.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Hard cases and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet takes the particle idea to places where the simple picture strains: the word temperature, glass, fair tests and the unsolved question of what a particle is.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "One molecule has a speed. Does it have a temperature?",
+     "opts": [
+      "Yes, the same as its speed",
+      "No, temperature belongs to a crowd, as an average",
+      "Yes, but only in water",
+      "No, because it does not move"
+     ],
+     "a": 1,
+     "why": "Temperature tells us about the average of many particles. One molecule alone has a speed and no temperature. Nobody has a final answer on how many are needed.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Glass has one exact melting temperature, like ice.",
+     "a": false,
+     "why": "False. Glass softens little by little, then runs, with no sharp step. How a cooling liquid turns into a glass is not settled.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Ghee turns grainy, then soft, then clear as it warms. What does that suggest?",
+     "opts": [
+      "Ghee is not made of particles",
+      "Ghee melts at exactly 35 degrees",
+      "Ghee dissolves in itself",
+      "It is a mixture of fats that let go at different temperatures"
+     ],
+     "a": 3,
+     "why": "A pure solid has a single melting point. A mixture has many kinds of particles, each letting go at its own temperature.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A molecule needs 4 seconds to diffuse 1 millimetre in a gel (imagined round numbers). How many seconds for 5 millimetres?",
+     "a": "100",
+     "why": "Five times as far takes 5 × 5 = 25 times as long. 25 × 4 = 100 seconds.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "In your race the warm tumbler won. How could you test diffusion with no currents?",
+     "opts": [
+      "Use less colour",
+      "Use a bigger tumbler",
+      "Put the colour into a set jelly, where nothing can flow",
+      "Use a faster clock"
+     ],
+     "a": 2,
+     "why": "In a jelly, colour can move only by its particles wandering. A better clock or a bigger tumbler still leaves currents.",
+     "outcome": 2
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Camphor shrinking, ice shrinking in a dry freezer, wet clothes drying, dry ice vanishing.",
+     "a": "Wet clothes drying, because their water goes from a liquid to a vapour. The other three go from a solid straight to a gas.",
+     "why": "Evaporation starts from a liquid. Sublimation starts from a solid.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Vaisheshika thinkers said baking changes each atom. Nyaya thinkers said it changes the whole pot. How might you test?",
+     "a": "Vaisheshika: the pot breaks into atoms, each atom changes, and they join again. Nyaya: nobody sees the pot fall apart, so heat changes the whole pot. A test needs a way to look at atoms, such as a very strong microscope, which neither side had.",
+     "why": "Both views were reasoned. Evidence we can reach today agrees with Vaisheshika that the change is at the level of atoms, and Nyaya's caution about what had been seen was fair.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw sugar dissolving. Show the water molecules, one sugar crystal and what happens to it in warm water.",
+     "a": "A crystal at the bottom with water molecules crowding its surface, sugar molecules pulled off and carried into the water, with longer arrows for the warm water molecules.",
+     "why": "Moving water molecules pull sugar molecules off one by one and carry them away.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Is glass a very slow liquid, or a solid?",
+     "views": [
+      {
+       "who": "Physicists who treat glass as a liquid slowed almost to a stop",
+       "says": "Glass has the jumbled particles of a liquid, so it is a liquid that moves too slowly to see."
+      },
+      {
+       "who": "Physicists who look for a true change of state hidden in glass",
+       "says": "Glass may hide a real change of state, so it could be its own kind of matter."
+      }
+     ],
+     "ask": "What evidence would change your mind?",
+     "a": "No side is marked right. Scientists do not agree on what happens when a cooling liquid turns into a glass. A strong answer names evidence, such as a hidden sharp step in the data.",
+     "why": "This is a live puzzle. Both sides use the same measurements and read them differently.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A speck of ground glass jiggles in still water. Which is the best explanation?",
+     "opts": [
+      "Water molecules hit it unevenly from all sides",
+      "The speck is alive",
+      "The speck wants to move",
+      "The microscope lamp pushes it"
+     ],
+     "a": 0,
+     "why": "Ground glass was never alive and it still jiggles, so the cause is outside the speck: molecules hitting it from every side.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Cold slows life's chemistry because the molecules meet less ____.",
+     "a": [
+      "often"
+     ],
+     "why": "Chemistry in a cell needs molecules to meet. Slower molecules meet less often.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Stirring helps a crystal dissolve because stirring warms the water.",
+     "a": false,
+     "why": "False. Stirring sweeps the sugary water away from the crystal and brings fresh water to it.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Why does the word 'average' matter in 'temperature tells us about the average energy of movement'?",
+     "a": "A good answer says that particles have many different speeds at once, so no single particle's speed is the temperature. A slow one now may be fast a moment later after a collision.",
+     "why": "Temperature belongs to the crowd. This is why one molecule alone has no temperature.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "Imagine microbes work twice as fast for each 10 degrees more. Batter takes 16 hours at 15 degrees. How long at 35?",
+     "a": "4",
+     "why": "From 15 to 25 degrees the work doubles, so 8 hours. From 25 to 35 it doubles again, so 4 hours.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Write one question about particles that nobody can answer yet. Say how someone might begin to test it.",
+     "a": "A good answer is a real open question, with a first idea for a test. Two examples are what a particle finally is, and how a liquid turns into glass.",
+     "why": "Questions with no answer are how science grows.",
+     "outcome": 6
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Still Water Race: which tumbler turns evenly coloured first?",
+   "days": 1,
+   "question": "One drop of food colour falls into still water that is fridge-cold, at room temperature or bath-warm. In which tumbler does the colour spread soonest, and what is doing the mixing?",
+   "predict": "Guess which tumbler will look evenly coloured first and which last. Say why you think so.",
+   "fair_test": "The tumblers, the water up to the marked line, the size of the drop and the place it falls from all stay the same. Only the temperature of the water changes. Nobody stirs or taps the tumblers. The race is run twice with fresh water and the tumblers in a different order on the table, because one race can be a fluke.",
+   "results_table": [
+    "Round and tumbler",
+    "Looks at 1 minute",
+    "Looks at 3 minutes",
+    "Looks at 10 minutes",
+    "Minutes until evenly coloured (stop at 15)"
+   ],
+   "materials": [
+    {
+     "item": "three identical clear plastic tumblers of about 250 millilitres",
+     "qty": 3,
+     "buy": "b-tumblers"
+    },
+    {
+     "item": "fridge-cold water, a jug of water that has stood in the room for an hour, and bath-warm water poured by a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "food colour or ink",
+     "qty": 1,
+     "buy": "b-colour"
+    },
+    {
+     "item": "a dropper or a clean teaspoon",
+     "qty": 1,
+     "buy": "b-dropper"
+    },
+    {
+     "item": "a sheet of white paper to stand behind the tumblers",
+     "qty": 1
+    },
+    {
+     "item": "a phone with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "a marker pen, paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "A grown-up pours the bath-warm water. It should feel comfortably warm on the inside of the wrist, never hot. Food colour stains hands and clothes. Pour the water down the sink afterwards.",
+   "record": "Fill in the table for both rounds. Then write one sentence each for what you think, what you saw and why.",
+   "context": "In this investigation you drop colour into still water at three temperatures and watch where it goes. You find out which tumbler mixes first and what the test can and cannot tell you about moving particles.",
+   "setup": [
+    {
+     "art": "Three clear tumblers in a row in front of white paper, labelled cold, room and warm, each filled to a pencil line.",
+     "caption": "1. Mark the same line on three plastic tumblers and fill them with cold, room and bath-warm water."
+    },
+    {
+     "art": "A hand holding a dropper just above the surface of a tumbler, with a drop of red colour falling.",
+     "caption": "2. Let the tumblers stand for 3 minutes, then let one drop of colour fall into each from just above the water."
+    },
+    {
+     "art": "Three tumblers side by side with red colour clouds of different sizes and a phone stopwatch beside them.",
+     "caption": "3. Watch and write what each tumbler looks like at 1, 3 and 10 minutes."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 8,
+     "do": "Mark the same line on three clear plastic tumblers, about two thirds full. Fill one with fridge-cold water and one with water that has stood in the room. A grown-up fills the third with bath-warm water. Stand all three on a table in front of white paper.",
+     "say": "These three tumblers are the same in every way except one. What is the one thing that is different?",
+     "kid": "Fill three tumblers to the same line. Cold, room and bath-warm. A grown-up pours the warm one.",
+     "adult": true,
+     "parent": "If you have no fridge, stand a tumbler of water with ice in it for 5 minutes and take the ice out before the race. Use plastic, never glass. Check the warm water on your own wrist first."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Ask your child for a guess. Which tumbler will turn evenly coloured first, and which last? Write the guess and the reason at the top of the page.",
+     "say": "Which tumbler do you think will look the same colour all through first? Why do you think so?",
+     "kid": "Guess which tumbler wins. Say why.",
+     "adult": false,
+     "parent": "Do not correct the guess. The test will answer it."
+    },
+    {
+     "id": "s3",
+     "mins": 3,
+     "do": "Leave the tumblers to stand for 3 minutes so that the swirls from pouring die down. Do not touch the table or the tumblers.",
+     "say": "While we wait, look at the water. Does it look still? Is anything in it moving?",
+     "kid": "Wait 3 minutes. Do not touch.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Does the water look still to you? What might still be moving inside it?",
+       "good": [
+        "The water molecules, which are too small to see.",
+        "Something tiny that we cannot see yet."
+       ]
+      }
+     ],
+     "parent": "The water looks still because the swirls have died down. That is the point of the wait.",
+     "wait": "Wait 3 minutes"
+    },
+    {
+     "id": "s4",
+     "mins": 12,
+     "do": "Hold a dropper just above the surface of the first tumbler and let one drop of colour fall. Do the same for the other two, with a drop the same size. Start the stopwatch at the first drop. At 1, 3 and 10 minutes, write what each tumbler looks like.",
+     "say": "Watch the first minute without speaking. Where does the colour go? Which tumbler spreads fastest?",
+     "kid": "Drop one drop in each. Start the clock. Look at 1, 3 and 10 minutes.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you see in the warm tumbler that the cold one does not show?",
+       "good": [
+        "The colour spreads out wider and faster.",
+        "The colour reaches the bottom first."
+       ]
+      }
+     ],
+     "parent": "Usually the bath-warm tumbler looks evenly coloured within a few minutes, the room one later and the fridge one last. Your times will differ. If all three finish within seconds, the drop fell too hard. Use a smaller drop, held right on the surface."
+    },
+    {
+     "id": "s5",
+     "mins": 10,
+     "do": "Pour away the water and rinse the tumblers. Fill them again with fresh cold, room and bath-warm water, with the tumblers in a different order. Wait 3 minutes and run the race again.",
+     "say": "Why are we using fresh water and a different order? What could go wrong if we did not?",
+     "kid": "Run the race again with fresh water. Swap the places.",
+     "adult": true,
+     "parent": "Swapping places means a draught or a sunny spot cannot be the reason for the result. A second race shows if the first was a fluke."
+    },
+    {
+     "id": "s6",
+     "mins": 5,
+     "do": "Look at both tables. Did the order stay the same? Then ask what this test cannot tell us.",
+     "say": "Warm won. Nobody stirred. So was it only the water molecules? Look at the colour near the wall of the tumbler. Does it sink in a stream?",
+     "kid": "Compare the two races. Then think: what can this test not tell us?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What other test could you try to take the currents away?",
+       "good": [
+        "Put the colour into a jelly.",
+        "Wait for the water to reach room temperature first and see.",
+        "Use a very narrow tube."
+       ]
+      }
+     ],
+     "parent": "The test shows that warmer water mixes sooner. It cannot separate two causes. One is diffusion, the random wandering of particles. The other is slow currents. A warm or cold tumbler differs from the room, so the water near its wall cools or warms and starts to flow. To test diffusion alone you need a place with no currents, such as the jelly in the project.",
+     "check": {
+      "t": "mcq",
+      "q": "Which statement does the race support best?",
+      "options": [
+       "Warmer water mixed the colour sooner",
+       "Diffusion alone is proven to be faster in warm water",
+       "Cold water has particles that do not move"
+      ],
+      "a": 0,
+      "why": "The race shows that warm water mixes sooner. It cannot say how much of that was diffusion and how much was slow currents."
+     }
+    }
+   ],
+   "mins": 41
+  },
+  {
+   "id": "e2",
+   "title": "The Sugar Race: cold or warm, stirred or still?",
+   "days": 1,
+   "question": "Four tumblers each get one spoon of sugar. In which does the sugar vanish first, and what do heat and stirring each do?",
+   "predict": "Guess the order in which the sugar vanishes in the four tumblers. Say why you think so.",
+   "fair_test": "The tumblers, the amount of water, the amount of sugar and the way it is poured all stay the same. Only two things change: the temperature of the water and whether it is stirred. Stirred tumblers are stirred at one slow turn each second. The test is checked once more with fresh water, because one try can be a fluke.",
+   "results_table": [
+    "Tumbler",
+    "Sugar left at 1 minute",
+    "Sugar left at 3 minutes",
+    "Sugar left at 10 minutes",
+    "Minutes until none is seen"
+   ],
+   "materials": [
+    {
+     "item": "four identical clear plastic tumblers",
+     "qty": 4,
+     "buy": "b-tumblers"
+    },
+    {
+     "item": "about 150 millilitres of fridge-cold water for two tumblers, and the same of bath-warm water for the other two, poured by a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "four level teaspoons of sugar, one for each tumbler",
+     "qty": 1
+    },
+    {
+     "item": "two clean spoons for stirring",
+     "qty": 1
+    },
+    {
+     "item": "a phone with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "a torch to shine from behind the tumbler",
+     "qty": 1
+    }
+   ],
+   "safety": "A grown-up pours the bath-warm water. It should feel comfortably warm on the wrist, never hot.",
+   "record": "Fill in the table. Then write what you think, what you saw and why, and say what stirring does.",
+   "context": "In this investigation you race sugar in four tumblers. You find out how heat and stirring each speed up dissolving, and why they do it in different ways.",
+   "setup": [
+    {
+     "art": "Four tumblers in a row labelled cold still, cold stirred, warm still and warm stirred.",
+     "caption": "1. Fill two tumblers with cold water and two with bath-warm water, to the same line."
+    },
+    {
+     "art": "Four spoons tipping sugar into four tumblers at once.",
+     "caption": "2. Tip one level teaspoon of sugar into each tumbler at the same time."
+    },
+    {
+     "art": "A hand stirring a warm tumbler while a torch shines from behind the cold still tumbler to show grains on the bottom.",
+     "caption": "3. Stir two tumblers, one cold and one warm, and watch the grains at the bottom."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "do": "Label four tumblers: cold still, cold stirred, warm still and warm stirred. Fill two with fridge-cold water and two with bath-warm water poured by a grown-up. Fill each to the same line. Put one level teaspoon of sugar in a cup beside each.",
+     "say": "Two things differ between these tumblers. What are they? Why must the sugar be the same in all of them?",
+     "kid": "Fill four tumblers. Two cold, two warm. A grown-up pours the warm ones.",
+     "adult": true,
+     "parent": "Use plastic. If you have no fridge, stand the water with ice for 5 minutes and take the ice out first."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Ask for the order guess, from first to last. Write it down with the reason.",
+     "say": "In which order will the sugar vanish? Why do you think so?",
+     "kid": "Guess the order. Say why.",
+     "adult": false,
+     "parent": "Do not correct the guess. The middle two may well come in either order."
+    },
+    {
+     "id": "s3",
+     "mins": 12,
+     "do": "Tip the four spoons of sugar in at the same moment. Stir the two stirred tumblers slowly, one turn each second, with a clean spoon. Start the stopwatch. At 1, 3 and 10 minutes, shine the torch from behind and write how much sugar is still on the bottom. Stop at 15 minutes.",
+     "say": "Look at the grains on the bottom. Which tumbler has the most left? Which has none?",
+     "kid": "Pour the sugar in. Stir two tumblers. Check at 1, 3 and 10 minutes.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why might stirring help, even though it does not add heat?",
+       "good": [
+        "Stirring keeps fresh water moving past the grains.",
+        "It moves water past the sugar."
+       ]
+      }
+     ],
+     "parent": "Usually the warm stirred tumbler wins and the cold still one comes last, with sugar still there at 10 minutes. The middle two can come either way. Write what you really see."
+    },
+    {
+     "id": "s4",
+     "mins": 6,
+     "do": "Compare the table with the guess. Then ask where the sugar went. Taste a spoon of the water from a tumbler that is clear.",
+     "say": "The sugar has gone from sight. Is it still there? How could we find out?",
+     "kid": "Compare with your guess. Is the sugar still there? Taste to find out.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "If the sugar is still there, what happened to it?",
+       "good": [
+        "It broke into molecules that spread through the water.",
+        "It mixed in, and we cannot see the pieces."
+       ]
+      }
+     ],
+     "parent": "Every sugar molecule is still in the water, too small and too spread out to see. Warm water gets the molecules moving harder and more often against the crystal. Stirring does something different. It keeps fresh water coming to the crystal. The test cannot tell us how much each of the two helps."
+    }
+   ],
+   "mins": 27
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "The rice tray: shake it faster and watch a solid melt",
+   "days": 1,
+   "context": "In this activity a tray of rice grains acts as a model of the particles of a solid. You shake it harder to stand for heat, and watch the grains move in the three ways that particles do.",
+   "materials": [
+    {
+     "item": "a steel or plastic tray with a rim, or a plate with a deep edge",
+     "qty": 1
+    },
+    {
+     "item": "one cup of rice or small dal grains",
+     "qty": 1
+    },
+    {
+     "item": "a big cardboard box or a large tray with a lid, to keep the grains in",
+     "qty": 1
+    }
+   ],
+   "record": "Draw three pictures of the grains: before, with a gentle shake and with a hard shake. Write what each stands for.",
+   "setup": [
+    {
+     "art": "A tray with a single layer of rice grains packed edge to edge.",
+     "caption": "1. Spread the rice in one layer so that the grains touch."
+    },
+    {
+     "art": "A tray tilted slightly, with grains sliding in a stream, and arrows for the shaking.",
+     "caption": "2. Shake the tray a little and watch the grains. Then shake harder."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Spread the rice in one layer on the tray so that the grains touch. Hold the tray flat and shake it very gently and quickly, a few millimetres each way.",
+     "say": "What are the grains doing? Do they leave their places?",
+     "kid": "Shake the tray very gently. Watch the grains.",
+     "adult": false
+    },
+    {
+     "id": "a1s2",
+     "mins": 5,
+     "do": "Shake a little harder. Then harder still, inside the big box. Watch which grains slide, and which jump out of the layer.",
+     "say": "What does shaking harder stand for in this model? What happens to the grains that move fastest?",
+     "kid": "Shake harder. Do the grains slide? Then shake very hard inside the box.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is the shaking in this model?",
+       "good": [
+        "Heat, which makes the particles move faster.",
+        "The energy that the particles have."
+       ]
+      }
+     ],
+     "parent": "Gentle shaking is a solid, with grains shaking in place. Harder shaking makes them slide, like a liquid. The hardest shaking sends some flying, like a gas. Ask what the hand stands for."
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Stop shaking and watch the grains. Then ask what the model gets wrong.",
+     "say": "In this model, the grains stop when you stop. Do real particles ever stop?",
+     "kid": "Stop shaking. Do the grains keep moving? Real particles do.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What else does the model get wrong?",
+       "good": [
+        "Real particles never stop moving.",
+        "Real particles are not hard grains.",
+        "Real particles are far smaller."
+       ]
+      }
+     ],
+     "parent": "In the model the hand supplies the movement, and the grains stop at once. Real particles never stop. Rice grains are also not atoms. Every model has limits, and saying them is part of the science."
+    }
+   ],
+   "mins": 15
+  },
+  {
+   "id": "a2",
+   "title": "The smell race: how long does a smell take to cross a room?",
+   "days": 1,
+   "context": "In this activity a smell crosses a still room and you time when it reaches each seat. You find out why smells travel more slowly than air molecules fly, and what else besides random wandering carries them.",
+   "materials": [
+    {
+     "item": "a cotton ball",
+     "qty": 1
+    },
+    {
+     "item": "a few drops of vanilla essence, or a crushed clove",
+     "qty": 1,
+     "buy": "b-vanilla"
+    },
+    {
+     "item": "three chairs or cushions placed 1, 2 and 4 metres from a table",
+     "qty": 1
+    },
+    {
+     "item": "a phone with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "a small plate or lid to hold the cotton ball",
+     "qty": 1
+    }
+   ],
+   "record": "Write the time the smell reached each seat. Draw a map of the room with the seats and the times.",
+   "setup": [
+    {
+     "art": "A plate with a cotton ball on a table in a closed room, with three seats at increasing distances.",
+     "caption": "1. Put the scented cotton ball on a plate on a table. Close the windows and doors, and keep fans and people still."
+    },
+    {
+     "art": "Three children seated at 1, 2 and 4 metres from the table, one with a hand up.",
+     "caption": "2. Each person sits at a seat with eyes closed and raises a hand when they smell it."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "Close the windows and doors. Switch off fans. Put the plate on a table and set out the seats at 1, 2 and 4 metres. Everyone sits with eyes closed. If you are alone, sit at 2 metres and note the minute.",
+     "say": "Which seat do you think will smell it first? Which last? Why?",
+     "kid": "Sit still. Close your eyes. Raise a hand when you smell it.",
+     "adult": false,
+     "parent": "A fan or someone walking would stir the air and spoil the test. Ask everyone to stay seated."
+    },
+    {
+     "id": "a2s2",
+     "mins": 5,
+     "do": "Drop the vanilla on the cotton ball and start the stopwatch. Write the time each person raises a hand. Stop after 10 minutes.",
+     "say": "Who smelled it first? How long did the farthest seat wait?",
+     "kid": "Start the clock. Raise your hand at the smell.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the smell take time, though air molecules fly at hundreds of metres a second?",
+       "good": [
+        "Each molecule is knocked in a new direction at every collision.",
+        "The path zigzags and doubles back."
+       ]
+      }
+     ],
+     "parent": "The nearest seat should smell it first. Times differ by room and by day. Do not worry if it takes a few minutes."
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Look at the times. Ask what carried the smell besides the wandering of molecules.",
+     "say": "Diffusion alone would take far longer across a room. What else could be moving the air?",
+     "kid": "Compare the times. What else moves the air in a room?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What else carried the smell across the room?",
+       "good": [
+        "Small currents of air, from warm people or open doors.",
+        "Moving air that we could not see."
+       ]
+      }
+     ],
+     "parent": "Warm air rises from people and lamps, and doors and bodies stir the air. These slow currents carry the smell far faster than diffusion alone. Diffusion does the last tiny steps."
+    }
+   ],
+   "mins": 15
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The still jelly: watch colour spread where nothing can flow",
+   "days": 4,
+   "context": "In this project colour spreads through set jelly, where no current can carry it. You measure how far it moves in a cold place and in a room, and find out how heat affects diffusion alone.",
+   "materials": [
+    {
+     "item": "a packet of jelly crystals, or china grass (agar), made by a grown-up",
+     "qty": 1,
+     "buy": "b-jelly"
+    },
+    {
+     "item": "two small clear plastic cups with straight sides",
+     "qty": 2,
+     "buy": "b-tumblers"
+    },
+    {
+     "item": "food colour and a toothpick",
+     "qty": 1,
+     "buy": "b-colour"
+    },
+    {
+     "item": "a ruler with millimetres",
+     "qty": 1
+    },
+    {
+     "item": "cling wrap or a plate to cover the cups",
+     "qty": 1
+    },
+    {
+     "item": "a fridge",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "A grown-up makes the jelly and pours it into the two cups. Set both in the fridge for about 6 hours or overnight."
+    },
+    {
+     "day": 2,
+     "mins": 15,
+     "what": "Touch a spot of colour to the middle of each jelly. Cover the cups. Keep one cup in the fridge and one in a cool corner of the room."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Measure how far the colour has moved from the spot, in millimetres, in both cups. Cover them again."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Measure again. Draw a graph of the movement and compare the cold cup with the room cup."
+    }
+   ],
+   "record": "Make a table with columns for the day, the movement in the cold cup and the movement in the room cup, in millimetres. Draw a graph with days across and millimetres up.",
+   "setup": [
+    {
+     "art": "Two clear plastic cups of orange jelly set in a fridge.",
+     "caption": "1. A grown-up pours the made jelly into two clear cups, which set in the fridge."
+    },
+    {
+     "art": "A toothpick pushing a blob of blue colour into the centre of a jelly.",
+     "caption": "2. Touch a toothpick dipped in food colour into the middle of the jelly surface, 5 millimetres down."
+    },
+    {
+     "art": "A ruler beside a clear cup of jelly, with a blue cloud around a dot.",
+     "caption": "3. Measure from the side how far the colour has moved each day."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "A grown-up makes the jelly with the amount of water on the packet and pours it into two clear cups. Leave both in the fridge for about 6 hours or overnight.",
+     "say": "How will we know if the jelly is ready? What do you think will happen when the colour touches it?",
+     "kid": "A grown-up makes the jelly. Set it in the fridge.",
+     "adult": true,
+     "parent": "A grown-up must make the jelly, as it uses boiling water. If the jelly has not set after 6 hours, make a fresh batch with a little less water."
+    },
+    {
+     "id": "p1s2",
+     "mins": 15,
+     "do": "Dip a toothpick in food colour. Push it 5 millimetres into the middle of each jelly and pull it out. Put one cup in the fridge and the other in a cool corner of the room. Cover both.",
+     "say": "In which cup will the colour move farther? Why do you think so?",
+     "kid": "Put a spot of colour in each jelly. Keep one cold and one in the room.",
+     "adult": false,
+     "parent": "Ask for the guess before the two cups are separated. Do not correct it."
+    },
+    {
+     "id": "p1s3",
+     "mins": 25,
+     "do": "On the next two days, hold a ruler to the cup. Measure from the spot to the edge of the colour, in millimetres. Write it in the table. On the last day, draw the graph.",
+     "say": "How far has the colour moved in a day? Is it the same in both cups?",
+     "kid": "Measure the colour each day. Draw a graph on the last day.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the colour move so slowly here, when it spread in minutes in the tumbler?",
+       "good": [
+        "The jelly cannot flow, so only diffusion moves the colour.",
+        "In the tumbler, currents helped a great deal."
+       ]
+      }
+     ],
+     "parent": "Usually the room cup shows the colour moving farther, but only by a few millimetres in a day. It moves slowly because only wandering particles carry it. The room cup may grow mould after four days, so throw the jelly away on day 4."
+    }
+   ],
+   "mins": 60
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "The fastest sugar: dissolve it in cool water as quickly as you can",
+   "days": 1,
+   "context": "This is a design problem. You use what you now know about moving particles to dissolve sugar in cool water faster than anyone can with a plain spoonful.",
+   "problem": "Dissolve 3 level teaspoons of sugar in 150 millilitres of cool tap water, with no heating, as fast as you can. The sugar is dissolved when no grains show on the bottom against a torch. There is more than one good answer.",
+   "constraints": [
+    "Use only water at room temperature. Nobody heats the water.",
+    "Use the same amount of sugar and water every time.",
+    "Time at least three tries for each method and write them down.",
+    "Compare your best method with the plain spoon-and-stir way."
+   ],
+   "materials": [
+    "sugar and a measuring spoon",
+    "tap water and a plastic tumbler",
+    "a clean spoon, a tea strainer and a plastic bottle with a lid",
+    "a phone with a stopwatch and a torch",
+    "paper and a pencil"
+   ],
+   "setup": [
+    {
+     "art": "A hand stirring a tumbler of water with sugar, with a phone stopwatch beside it.",
+     "caption": "1. Time the plain method first: pour in the sugar and stir with a spoon until it is gone."
+    },
+    {
+     "art": "A plastic bottle being shaken, a tea strainer holding sugar in water and a tumbler with crushed sugar side by side.",
+     "caption": "2. Try a way you design. Change one thing at a time."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Time the plain method three times. Pour in the sugar and stir with a spoon at one turn each second. Stop the clock when no grains show against the torch.",
+     "say": "How long does the plain way take? Why does stirring help?",
+     "kid": "Time the plain way three times.",
+     "adult": false,
+     "parent": "Always use fresh water at the same temperature for each try."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 15,
+     "do": "Design one new method. Change only one thing at a time. You could crush the sugar, shake it in the closed bottle or hang it in a tea strainer. Time each method three times.",
+     "say": "What does your method do to the water near the sugar? Does it bring fresh water to the crystals, or break the crystals into smaller bits?",
+     "kid": "Try your own method. Time it three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which part of your method made the biggest difference, and how do you know?",
+       "good": [
+        "The one that I changed alone and timed.",
+        "Stirring or shaking, because it brought fresh water to the sugar."
+       ]
+      }
+     ],
+     "parent": "Smaller grains have more surface for the water molecules to reach, and moving the water brings fresh water to the sugar. A closed bottle shaken hard works well."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 7,
+     "do": "Compare your best time with the plain method. Write what you changed and what happened.",
+     "say": "Which idea helped most? Is there another way to bring fresh water to the sugar?",
+     "kid": "Compare your times. Which idea won?",
+     "adult": false
+    }
+   ],
+   "general": [
+    "Stir with a spoon, which carries sugary water away from the crystals and brings fresh water.",
+    "Crush the sugar to powder first, so that more of its surface touches the water.",
+    "Shake the sugar in a closed bottle, which moves the water much faster than a spoon."
+   ],
+   "creative": [
+    "Hang the sugar in a tea strainer and swirl it, so that fresh water flows through it all the time.",
+    "Pour the water back and forth between two cups, which mixes and moves the water at once.",
+    "Dissolve the sugar in a small amount of water first, then add the rest, so that fresh water meets the grains at every step."
+   ],
+   "your_turn": "Design a method that nobody in your family has tried. What did you change, how much faster was it, and what does it tell you about what moves the particles?",
+   "mins": 30
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Race Call: a prediction game about moving particles",
+   "players": "2 to 4 players. A parent and a child are enough. A child can also play alone and score against the answers.",
+   "context": "This is a card game in which players call the winner of a race between two situations, then give a reason from the particle picture. The reasons are what score the points.",
+   "setup": [
+    {
+     "art": "Twelve cards on a table, each with two situations and a question mark between them.",
+     "caption": "1. Cut out the 12 race cards and shuffle them into one pile, front side up."
+    },
+    {
+     "art": "A parent reading a card while a child writes on a paper strip.",
+     "caption": "2. Give each player a pencil and a strip of paper. The oldest player reads the first card aloud."
+    },
+    {
+     "art": "Paper strips held up side by side, with a card turned over to show its back.",
+     "caption": "3. Everyone writes the winner and a one-sentence reason. Reveal together, then check the back of the card."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "12 race cards",
+     "items": [
+      {
+       "f": "Race 1. Colour in a tumbler of fridge-cold water, or colour in a tumbler of bath-warm water, both still. Which spreads sooner?",
+       "b": "Warm. Faster molecules knock the colour about harder and more often. Slow currents help too. 2 points for the winner and a particle reason, 1 point for the winner alone."
+      },
+      {
+       "f": "Race 2. Sugar in still cold water, or the same sugar in water stirred slowly. Which vanishes sooner?",
+       "b": "Stirred. Stirring brings fresh water to the sugar. It adds almost no heat. 2 points for the winner and a reason about fresh water or moving water, 1 point for the winner alone."
+      },
+      {
+       "f": "Race 3. A wet cloth on a line in a cool breeze, or the same cloth in a warm breeze. Which dries sooner?",
+       "b": "Warm. A larger share of the surface molecules move fast enough to leave. 2 points for the winner and a reason about fast surface molecules, 1 for the winner alone."
+      },
+      {
+       "f": "Race 4. A camphor tablet in a warm cupboard, or one in a cool cupboard. Which shrinks sooner?",
+       "b": "Warm. The fastest surface particles fly off more often when everything moves faster. 2 points for the winner and a reason, 1 for the winner alone."
+      },
+      {
+       "f": "Race 5. A molecule wanders 1 millimetre through jelly, or 2 millimetres. Which takes longer, and about how many times longer?",
+       "b": "2 millimetres, about four times as long, because the path zigzags and doubles back. 2 points for the winner and four times, 1 for the winner alone."
+      },
+      {
+       "f": "Race 6. A bacterium taking in food by diffusion, or a tiger's whole body trying the same. Which can manage?",
+       "b": "The bacterium. A bacterium is so small that diffusion crosses her in a tiny fraction of a second. A tiger's body is far too big, so blood must carry oxygen. 2 points for the winner and the size reason, 1 for the winner alone."
+      },
+      {
+       "f": "Race 7. Idli batter on a hot night in Chennai, or on a cold night in Kodaikanal. Which rises sooner?",
+       "b": "Chennai. The yeast and bacteria work by molecules meeting, and warmer molecules meet more often. 2 points for the winner and a reason about meeting more often, 1 for the winner alone."
+      },
+      {
+       "f": "Race 8. A drop of colour in jelly, or the same drop in water, both at room temperature. Where does the colour spread faster?",
+       "b": "Water. The jelly cannot flow, so only slow wandering moves the colour, while water has currents too. 2 points for the winner and a reason about currents, 1 for the winner alone."
+      },
+      {
+       "f": "Race 9. A tricky one. Warm still water, or cold stirred water, for dissolving sugar. Which wins?",
+       "b": "Either can win, so both answers score if the reason is good. Warmth makes molecules hit harder. Stirring brings fresh water. Nobody can tell without testing. 2 points for any good reason, 1 for a guess."
+      },
+      {
+       "f": "Race 10. Ice in room water, or the same ice on a plate in room air. Which melts sooner?",
+       "b": "Water. Water takes heat from the ice faster than air does, because water molecules are packed much closer and meet more often. 2 points for the winner and a reason, 1 for the winner alone."
+      },
+      {
+       "f": "Race 11. A hot tawa with the iron particles shaking hard, or a cold one. Whose particles have the higher average energy of movement?",
+       "b": "The hot tawa. Temperature tells us about the average energy of movement of the particles. 2 points for the winner and the word average, 1 for the winner alone."
+      },
+      {
+       "f": "Race 12. A tricky one. Is the water in a still tumbler moving or not?",
+       "b": "Both answers score if the reason is good. To the eye it is still. Its molecules move at hundreds of metres each second. 2 points for any good reason, 1 for a guess."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a row for each of 12 races and a column for each player",
+     "items": [
+      "Race 1 to Race 12. Write each player's points after each card.",
+      "Total points for each player."
+     ]
+    }
+   ],
+   "rules": [
+    "Place the 12 cards in one pile. Each round, the player on the left of the last reader reads the next card aloud, front only.",
+    "Everyone, including the reader, writes the winner and a one-sentence reason on a strip of paper. Do not show anyone.",
+    "Reveal the strips together. The reader turns the card over and reads the back.",
+    "Score 2 points for the right winner with a reason that uses moving particles. Score 1 point for the right winner alone. On a tricky card, any good reason scores 2.",
+    "After 12 cards the game ends. The player with the most points wins. Players who tie are joint winners. With 2, 3 or 4 players each player reads 6, 4 or 3 cards.",
+    "Alone: read each card, write your answer, then check the back and score yourself."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 12 race cards, shuffle them and read one example card together. Show how to write the winner and a reason.",
+     "say": "Every card is a race between two situations. You pick the winner and say why, using moving particles.",
+     "kid": "Cut out the cards. Read one together. Write a winner and a reason.",
+     "adult": false
+    },
+    {
+     "id": "g1s2",
+     "mins": 12,
+     "do": "Play all 12 cards. After each reveal, talk about any card where players disagree. Keep the score sheet up to date.",
+     "say": "Which cards were close? Where did currents or fresh water matter more than heat?",
+     "kid": "Play all 12 cards. Score after each one.",
+     "adult": false,
+     "parent": "On the tricky cards, ask each player to defend their side. The best reasons score the points."
+    },
+    {
+     "id": "g1s3",
+     "mins": 3,
+     "do": "Add up the scores. Ask which race surprised each player most.",
+     "say": "Which card did you get wrong the first time? What did the back of the card tell you?",
+     "kid": "Add up your scores. Which card surprised you?",
+     "adult": false
+    }
+   ],
+   "mins": 20
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Drop a tea bag into a cup of cold water and another into a cup of bath-warm water, poured by a grown-up. Notice how much faster the colour leaves the bag in the warm cup.",
+   "art": "Two cups, one with a dark cloud of tea around the bag and one with a thin pale cloud."
+  },
+  {
+   "text": "Look at a pot of idli or dosa batter on a hot day and on a cool day. Notice that bubbles and rising come sooner on the hot day.",
+   "art": "Two steel pots of batter, one high and frothy and one flat."
+  },
+  {
+   "text": "Watch a wet floor dry after the maid or a family member mops it. Notice that the patch near the sunny window dries first.",
+   "art": "A tiled floor with a dry patch near a sunny window and a wet patch in the shade."
+  },
+  {
+   "text": "Smell a pot of sambar being cooked from a room away. Notice that the smell comes in waves, and that it comes sooner when a door is open.",
+   "art": "A kitchen and a living room with wavy lines drifting through an open door."
+  },
+  {
+   "text": "Stir sugar or jaggery into cold milk and into warm tea. Notice which one disappears sooner and what the spoon does.",
+   "art": "Two cups, one with sugar settled at the bottom and one clear."
+  },
+  {
+   "text": "Open a packet of camphor or naphthalene balls kept with woollen clothes. Notice that the balls are smaller than months ago, and that nothing wet is left in the cupboard.",
+   "art": "A cupboard shelf with a few small white balls and folded wool."
+  }
+ ],
+ "applications": [
+  "Pressure cookers and kitchen stoves are designed around moving particles. Heating makes the water's molecules leave faster, which is why food cooks sooner when it is hotter.",
+  "A fridge slows the chemistry of the bacteria and moulds in food, so milk, curd and cooked rice last longer. At the other end, a pressure cooker heats food enough to stop most of them.",
+  "Phone chips are made of silicon. Makers heat the silicon to about 1,000 degrees Celsius and let other atoms diffuse into it, in tiny exact amounts. They plan each step with the rules of diffusion.",
+  "Makers harden gear teeth by heating the steel in air rich in carbon. Carbon atoms diffuse into the skin of the gear, and the middle stays tough.",
+  "A dialysis machine cleans the blood of a person whose kidneys do not work well. Waste molecules diffuse through a thin sheet into clean fluid. The sheet is very thin because diffusion is quick only over tiny distances.",
+  "Seed banks, such as the one at Chang La in Ladakh, store seeds at about minus 18 degrees Celsius. At that temperature the seeds' chemistry slows to a crawl, so they stay alive for many years."
+ ],
+ "ask_kids": [
+  "A glass of water on the table looks still. What do you think is going on inside it?",
+  "If you had to explain to a friend why a drop of colour spreads without a spoon, what would you say?",
+  "Why do you think we run the race twice, and not once?",
+  "What could you test to find out how much of the spreading is due to currents?",
+  "If particles never stop moving, what does 'still' really mean?",
+  "Would you have believed in atoms in 1900, if nobody had shown you one? What would you have asked for?"
+ ],
+ "jokes": [
+  {
+   "j": "Why can you never trust an atom?",
+   "a": "They make up everything."
+  },
+  {
+   "j": "What did the warm tumbler say to the cold one?",
+   "a": "'Why so slow? The colour and I have been everywhere!'"
+  },
+  {
+   "j": "Why did the idli batter in Kodaikanal refuse to rise on a winter night?",
+   "a": "It said, 'It is far too cold to get up.'"
+  },
+  {
+   "j": "Pollen asked a speck of ground glass, 'Why are you jiggling? Are you alive?'",
+   "a": "The glass said, 'No. But you should see what the water molecules are doing to me.'"
+  },
+  {
+   "j": "How does a sugar crystal leave a tea party?",
+   "a": "One molecule at a time, and nobody sees it go."
+  },
+  {
+   "j": "What did the camphor ball say when it was asked where it went?",
+   "a": "'I left without a puddle.'"
+  },
+  {
+   "j": "Why did the water molecule go to the party in a hurry?",
+   "a": "It had somewhere to be, and also it never stops moving."
+  },
+  {
+   "j": "Why did the scientist say that diffusion is like walking through a Chennai market?",
+   "a": "You go somewhere, but not in a straight line, and it takes four times as long to go twice as far."
+  },
+  {
+   "j": "What did Mach say when someone showed him a picture of an atom?",
+   "a": "'I will believe it when I see it.' (Later, he was shown.)"
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A molecule takes 10 seconds to diffuse 1 millimetre in a jelly. About how long does it need for 2 millimetres, for 3 millimetres and for 10 millimetres?",
+   "answer": "About 40 seconds, 90 seconds and 1,000 seconds, which is about 17 minutes.",
+   "explain": "The time grows with the square of the distance. 2 × 2 = 4, so 4 × 10 = 40. 3 × 3 = 9, so 9 × 10 = 90. 10 × 10 = 100, so 100 × 10 = 1,000 seconds.",
+   "math_unit": "math.patterns.number-patterns.L5",
+   "how": "p1",
+   "context": "This problem uses the diffusion rule to see why a jelly cup shows only a few millimetres of movement in a day.",
+   "why_maths": "Squares show why doubling a distance makes the diffusion four times as slow, and why diffusion fails across big distances."
+  },
+  {
+   "problem": "A random walker takes one step left or right every second, flipping a coin each time. After 4 steps, list the places the walker could be, in steps from the start, and say which is the most likely.",
+   "answer": "The walker could be at -4, -2, 0, 2 or 4. The most likely place is 0, which can happen in 6 of the 16 ways.",
+   "explain": "Each of the 4 steps has two choices, so there are 2 × 2 × 2 × 2 = 16 paths. Only 1 path ends at 4 and 1 at -4. 4 paths end at 2 and 4 at -2. 6 paths end back at 0.",
+   "math_unit": "math.patterns.number-patterns.L5",
+   "how": "a1",
+   "context": "This problem models one particle that is knocked left or right at every collision.",
+   "why_maths": "It shows why wandering spreads a crowd out slowly, and why a walker usually ends near where she started."
+  },
+  {
+   "problem": "In the Still Water Race, the cold tumbler took 12 minutes, the room one 7 and the warm one 3. How many times as long did the cold one take as the warm one? What fraction of the cold time did the warm one take?",
+   "answer": "4 times as long. The warm tumbler took one quarter of the cold time.",
+   "explain": "12 ÷ 3 = 4, so the cold one took 4 times as long. 3 ÷ 12 = 1 ÷ 4, one quarter. These are imagined numbers. Yours will differ.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "how": "e1",
+   "context": "This problem compares the times from a race with a ratio.",
+   "why_maths": "A ratio lets you compare two races without caring about the unit of time."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What does a particle mean in this lesson?",
+   "a": "An atom or a molecule."
+  },
+  {
+   "q": "True or false: particles of a solid never move.",
+   "a": "False. They shake on the spot all the time."
+  },
+  {
+   "q": "What does heating do to the speed of particles?",
+   "a": "It makes them move faster."
+  },
+  {
+   "q": "A thermometer tells us about the ____ energy of movement of the particles.",
+   "a": "Average."
+  },
+  {
+   "q": "Name one thing you can see that shows that particles are moving.",
+   "a": "Colour spreading in still water, or a smell crossing a room."
+  },
+  {
+   "q": "What is it called when a solid goes straight to a gas?",
+   "a": "Sublimation."
+  },
+  {
+   "q": "Does sugar melt or dissolve in tea?",
+   "a": "It dissolves. Melting needs one substance and dissolving needs two."
+  }
+ ],
+ "warm": {
+  "words": [
+   "ATOM",
+   "HEAT",
+   "SPREAD",
+   "SLOW",
+   "FAST"
+  ],
+  "quiz": [
+   [
+    "Particles in a solid stand perfectly still.",
+    false,
+    "They shake on the spot all the time."
+   ],
+   [
+    "Heating makes particles move faster.",
+    true,
+    "Heat goes into their movement."
+   ],
+   [
+    "Colour can spread in still water with no spoon.",
+    true,
+    "Moving water molecules knock the colour about."
+   ],
+   [
+    "Dissolving and melting are the same thing.",
+    false,
+    "Dissolving needs two substances."
+   ],
+   [
+    "A fridge kills most bacteria.",
+    false,
+    "It slows them down."
+   ],
+   [
+    "Camphor can turn straight into a gas.",
+    true,
+    "That is sublimation."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Ice melting",
+     "Sugar dissolving",
+     "Water evaporating",
+     "Camphor sublimating"
+    ],
+    "Sugar dissolving",
+    "The other three involve one substance."
+   ],
+   [
+    [
+     "Brown",
+     "Maxwell",
+     "Perrin",
+     "Newton"
+    ],
+    "Newton",
+    "The first three studied particles, specks and speeds in this lesson's story."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "song": {
+  "topic_level": "sci.states.L5",
+  "title": "Particles on the Move",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Brownian motion of specks in water, under a microscope",
+   "channel": "to be found",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see specks jiggle, pushed by water molecules too small to see.",
+   "check": "No video id yet. Search for this idea and preview before use."
+  },
+  {
+   "title": "Diffusion of food colour in hot and cold water",
+   "channel": "to be found",
+   "mins": 3,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a race like the Still Water Race, with the timing shown.",
+   "check": "No video id yet. Search for this idea and preview before use."
+  },
+  {
+   "title": "Single atoms seen with a scanning tunnelling microscope",
+   "channel": "to be found",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a needle builds a picture of single atoms, long after the argument about whether they are real.",
+   "check": "No video id yet. Search for this idea and preview before use."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-tumblers",
+   "item": "Clear plastic tumblers, a pack of 6",
+   "kind": "material",
+   "why": "Plastic tumblers let you see colour spread, and are safe with bath-warm water. About ₹50 to ₹100 a pack.",
+   "url": "https://www.amazon.in/s?k=clear+plastic+tumbler+pack",
+   "used_in": [
+    "e1",
+    "e2",
+    "p1"
+   ],
+   "plan": "Cut the top off a clean clear plastic bottle, with a grown-up's help, or use clear plastic cups from a tea stall."
+  },
+  {
+   "id": "b-colour",
+   "item": "Food colour or washable ink",
+   "kind": "material",
+   "why": "One drop shows where the water goes. About ₹30 to ₹60 for a small bottle.",
+   "url": "https://www.amazon.in/s?k=food+colour+liquid",
+   "used_in": [
+    "e1",
+    "p1"
+   ],
+   "plan": "Strong tea, beetroot juice or turmeric water also show colour, but more slowly."
+  },
+  {
+   "id": "b-dropper",
+   "item": "A plastic dropper",
+   "kind": "tool",
+   "why": "Makes every drop the same size. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=plastic+dropper+pack",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Dip the tip of a toothpick in the colour and touch it to the water surface."
+  },
+  {
+   "id": "b-jelly",
+   "item": "Jelly crystals or china grass (agar)",
+   "kind": "material",
+   "why": "A set jelly has no currents, so colour moves by diffusion alone. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=jelly+crystals",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Gelatine powder or agar from a grocery shop works too."
+  },
+  {
+   "id": "b-vanilla",
+   "item": "Vanilla essence",
+   "kind": "material",
+   "why": "A strong, safe smell for the smell race. About ₹20 to ₹40 for a small bottle.",
+   "url": "https://www.amazon.in/s?k=vanilla+essence",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "A crushed clove or a cut piece of orange peel works too."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the race cards and the score sheet",
+   "kind": "printing",
+   "why": "The game needs 12 cards and a score sheet. A few pages at a print shop cost about ₹5 to ₹10 a page.",
+   "url": "https://www.amazon.in/s?k=a4+paper+pack",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the cards by hand onto 12 pieces of paper."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "a1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "g1",
+   "ch1",
+   "p1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }
