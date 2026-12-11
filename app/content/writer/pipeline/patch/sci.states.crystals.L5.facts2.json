@@ -1,0 +1,37 @@
+{
+ "unit": "sci.states.crystals.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Salt has two kinds of atom in a simple pattern. The molecules of living beings have hundreds or thousands of atoms. Most chemists thought X-rays could never untangle them. Dorothy Hodgkin did it, three times. In 1945 she found the arrangement of the atoms in penicillin, a medicine that kills bacteria. Knowing the shape helped chemists to make new medicines of the same family. In 1956 she published the structure of vitamin B12, which has about 90 atoms apart from hydrogen. She first photographed crystals of insulin, the body's sugar-controlling molecule, in 1934. She solved them in 1969, after 35 years. She won the Nobel Prize in Chemistry in 1964. From her twenties her hands were bent by a painful joint disease, and she went on mounting tiny crystals herself."
+  },
+  {
+   "op": "set",
+   "path": "story.text.12",
+   "value": "'On and off, thirty-five years.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.22",
+   "value": "Mumtaz was still frowning at her bangle. 'Akka, the lady who spent thirty-five years on it. She never saw the insulin weave. She only saw spots and sums. Did she really know it? Or did she know the spots?'"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Try the Smash and Look Test: do crushed rock-salt pieces show square corners under a phone camera, and does a boiled sweet break in curves? Note what kalkandu does (it may show flat faces, curves or a mix).",
+    "Try the Cloth and Torch test: are separate spots visible through umbrella cloth with a phone torch at 3 to 4 metres, do they crowd closer for coarser cloth, and does a non-woven bag give only a glow?",
+    "Needs a reader of the texts: Arthashastra 2.11, the gem chapters of the Brihat Samhita, al-Biruni's gem weighing, Tattvartha Sutra 5.33 (5.32 in some editions) and Chandogya 6.1.5. The places cited are the standard ones.",
+    "Henry Armstrong's letter is confirmed (Nature, 1 October 1927, volume 120, page 478, headed 'Poor Common Salt!', against Bragg's 'chess-board' of atoms). The scan is hard to read, so check the page itself before quoting any words."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 5 confirmed, 1 corrected, 0 softened, 4 left. Corrected: Dorothy Hodgkin's insulin work ran from 1934 to 1969, which is 35 years, not 34 (card and story). Live sources read: Armstrong's 1927 letter in Nature, pages on Hodgkin (penicillin 1945, vitamin B12 1955 to 1956, book at 16), Shechtman (8 April 1982, asked to leave his group, Pauling's reported remark) and wootz steel (mid first millennium BCE; 'ukku' in Kannada and Telugu). The other confirmed items matched standard reference knowledge of the named papers and books; they were not each opened again."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

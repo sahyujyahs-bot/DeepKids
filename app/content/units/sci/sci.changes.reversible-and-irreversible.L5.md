@@ -237,7 +237,7 @@ Much of engineering is choosing between one-way and two-way changes. Many people
   For: In experiments, switching on some of Yamanaka's genes restored sight in old mice with damaged eye nerves. Cells treated this way show younger patterns of gene activity.  
   Against: The results come from a few tissues in mice. Other scientists point out that ageing has many causes and that reset cells can turn into tumours. No whole animal has been made younger.
 - **Bacteria who eat plastic will let us un-make plastic waste.** (Shosuke Yoshida and colleagues in Japan, who in 2016 described bacteria found outside a bottle-recycling plant in the city of Sakai, and engineers working with their enzymes since; *debated*)  
-  For: These bacteria make enzymes that take the plastic of water bottles apart into its starting pieces, which can be made into new plastic. Improved enzymes do this to ground-up bottles in hours at a factory in France.  
+  For: These bacteria make enzymes that take the plastic of water bottles apart into its starting pieces, which can be made into new plastic. Improved enzymes do this to ground-up bottles in hours at a demonstration plant in France.  
   Against: The enzymes work on one kind of plastic only, and slowly on thick or hard pieces. Most plastic waste is of other kinds or is mixed and dirty. Critics say the hope of un-making plastic can become an excuse to keep making more.
 
 ## Roots

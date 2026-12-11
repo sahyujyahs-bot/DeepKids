@@ -1,0 +1,27 @@
+{
+ "unit": "sci.changes.kitchen-science.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.examples.2",
+   "value": "The Manasollasa, a Sanskrit book of about 1129 CE credited to King Someshvara III, who ruled in what is now Karnataka, gives a whole section to recipes."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Try the Keeping Test in a hot damp place and a cool dry place: on which day does the plain damp chapati piece show mould, and do the salted, soured, dried and fridge pieces stay clear to day 7? Does half a teaspoon of salt in two teaspoons of water dissolve fully?",
+    "Try the nose-pinch test with jeera powder and with grated apple and potato.",
+    "Needs a reader of the texts: Taittiriya Upanishad 3.2 and 3.10.6, Tirukkural 322, Dogen's Tenzo Kyokun, and Charaka Samhita Sutrasthana 26 on the six tastes.",
+    "The Jain 'other view' wording (written respectfully, but a Jain reader should be asked to confirm it); soibum made without salt."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 4 confirmed, 0 corrected, 1 softened (the Manasollasa is credited to King Someshvara III, not written for him), 4 left. Live sources read: Kamala Sohonie (refused in 1933, doctorate 1939, born 1911, died 1998), Nicolas Appert (confectioner, book of 1810, bottles in boiling water), and PubMed lists Rajalakshmi and Vanaja's 1967 paper on fermented rice and gram foods. The other confirmed items matched standard reference knowledge of the named papers and books; they were not each opened again."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

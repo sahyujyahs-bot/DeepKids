@@ -162,7 +162,7 @@ A crystal does to X-rays what the cloth does to torch light. In 1912 Max von Lau
 ### Dorothy Hodgkin worked out the shapes of penicillin, vitamin B12 and insulin · *defined*
 **Definition:** Dorothy Crowfoot Hodgkin (1910 to 1994) was a British chemist who used X-ray crystallography to find the arrangement of atoms in large molecules made by living beings.
 
-Salt has two kinds of atom in a simple pattern. The molecules of living beings have hundreds or thousands of atoms. Most chemists thought X-rays could never untangle them. Dorothy Hodgkin did it, three times. In 1945 she found the arrangement of the atoms in penicillin, a medicine that kills bacteria. Knowing the shape helped chemists to make new medicines of the same family. In 1956 she published the structure of vitamin B12, which has about 90 atoms apart from hydrogen. She first photographed crystals of insulin, the body's sugar-controlling molecule, in 1934. She solved them in 1969, after 34 years. She won the Nobel Prize in Chemistry in 1964. From her twenties her hands were bent by a painful joint disease, and she went on mounting tiny crystals herself.
+Salt has two kinds of atom in a simple pattern. The molecules of living beings have hundreds or thousands of atoms. Most chemists thought X-rays could never untangle them. Dorothy Hodgkin did it, three times. In 1945 she found the arrangement of the atoms in penicillin, a medicine that kills bacteria. Knowing the shape helped chemists to make new medicines of the same family. In 1956 she published the structure of vitamin B12, which has about 90 atoms apart from hydrogen. She first photographed crystals of insulin, the body's sugar-controlling molecule, in 1934. She solved them in 1969, after 35 years. She won the Nobel Prize in Chemistry in 1964. From her twenties her hands were bent by a painful joint disease, and she went on mounting tiny crystals herself.
 - e.g. Each structure needed many thousands of sums. Hodgkin was among the first chemists to use early computers for them.
 - e.g. Insulin has nearly 800 atoms, counting hydrogen. Some of the insulins that people with diabetes take today were designed with help from that structure.
 - e.g. As a girl she grew crystals at home, and as a teenager she was given a book by William Henry Bragg about atoms and crystals.
@@ -302,7 +302,7 @@ Ilango had no answer.
 
 'How long did it take?'
 
-'On and off, thirty-four years.'
+'On and off, thirty-five years.'
 
 Ilango looked at the silk in his hand. He tried to imagine working backwards from the dots to the threads, with no way of ever checking by eye. 'How did she know she was right?'
 
@@ -322,7 +322,7 @@ Ilango looked from the bag to the silk and back. 'So the dots are not in the lam
 
 'And only then,' said Thenmozhi.
 
-Mumtaz was still frowning at her bangle. 'Akka, the lady who spent thirty-four years on it. She never saw the insulin weave. She only saw spots and sums. Did she really know it? Or did she know the spots?'
+Mumtaz was still frowning at her bangle. 'Akka, the lady who spent thirty-five years on it. She never saw the insulin weave. She only saw spots and sums. Did she really know it? Or did she know the spots?'
 
 Thenmozhi wound a loose thread round her finger before she answered. 'When I judge a sari in the dark, I do not see the threads either. In the morning I am never wrong. But she had no morning.' She shrugged. 'People make medicines today from her answer, and the medicines work. Is that the same as seeing? You tell me.'
 

@@ -202,7 +202,7 @@ Two more pieces of kitchen physics. A microwave oven sends out microwaves, a kin
 Much kitchen science was found by cooks, many of them women, whose names nobody wrote down. One case proves how much they knew. For at least 3,000 years the peoples of Mexico and Central America have cooked maize with lime or wood ash before grinding it. This step frees a vitamin called niacin that is locked up in the grain. When maize was carried to Europe, Africa and the southern United States, the lime step was left behind. People who lived mostly on maize there fell ill in huge numbers with a disease called pellagra. Doctors took until the 1930s to find the cause. The cooks who kept the lime step had never had the disease. In India the food scientist Kamala Sohonie studied the food value of pulses, rice and palm sap in the same spirit.
 - e.g. Kamala Sohonie was at first refused a place at the Indian Institute of Science in 1933 because she was a woman. In 1939 she became the first Indian woman to earn a doctorate in science.
 - e.g. Soaking and sprouting pulses, a habit in many Indian homes, makes some of their minerals easier for the body to take in.
-- e.g. The Manasollasa, a Sanskrit book written about 1129 CE for King Someshvara III in what is now Karnataka, gives a whole section to recipes.
+- e.g. The Manasollasa, a Sanskrit book of about 1129 CE credited to King Someshvara III, who ruled in what is now Karnataka, gives a whole section to recipes.
 ### Nobody can yet predict a flavour from its molecule, and two people may not taste the same thing · *idea*
 **Definition:** The link between the structure of a molecule and the smell or taste it produces is only partly understood. People also differ in their taste and smell sensors.
 
