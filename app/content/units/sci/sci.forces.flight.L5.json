@@ -1,0 +1,608 @@
+{
+ "id": "sci.forces.flight.L5",
+ "title": "How things fly: lift and drag in numbers, what a wing's shape does, and how a heavy plane stays up",
+ "level": 5,
+ "summary": {
+  "text": "A paper plane weighs about 5 grams and an airliner weighs about 70 tonnes, and both stay up. What do they have in common, and why does the big one need a long run before it can leave the ground? In this lesson you add paper clips to a paper plane and watch what the extra weight asks of it. You find out how lift grows with speed, wing size and tilt, why a wing has the shape it has, and why a plane's engines carry only a small part of its weight. Along the way you meet the people who measured lift, and the arguments that are still open about what it is.",
+  "art": "A paper plane with two paper clips on its nose beside a big airliner taking off, with the same curved line of air drawn over both wings."
+ },
+ "intro": {
+  "hook": "A paper plane weighs about 5 grams. Clip a paper clip to its nose and it weighs about 6. Will it still fly, and what will it ask of you?",
+  "text": "Guess first, then throw it gently across a clear room, and then throw it hard. Most people think a heavier plane simply falls sooner. The truth is stranger. A heavier plane can fly just as far, if it flies faster. That one fact is also the reason a jet needs a long runway. Today you test it with paper and paper clips, then learn how lift grows with speed, with wing size and with the tilt and curve of a wing. You find out why the engines of a big jet carry only a small share of its weight.",
+  "art": "A child launching a paper plane along a corridor with a paper clip on its nose, and a tape line on the floor measuring how far it goes."
+ },
+ "outcomes": [
+  "I can say what lift depends on: speed, wing area, how thick the air is, and the tilt and curve of the wing.",
+  "I can use the rule that doubling the speed makes about four times the lift.",
+  "I can say why level flight needs lift equal to weight, and why a heavier plane must fly faster.",
+  "I can explain what a stall is and why a wing stalls when it is tilted too far.",
+  "I can work out a glide ratio and say what it tells us about lift and drag.",
+  "I can say why the engines of a plane do not hold it up, and what they do instead.",
+  "I can describe at least two different explanations of lift and say why people still argue about them."
+ ],
+ "explanations": [
+  {
+   "concept": "Lift is a push upward from the air, and it depends on four things",
+   "status": "defined",
+   "definition": "Lift is the part of the air's push on a wing that points across the flow, and for a plane it points up. It grows with the speed of the wing through the air, the wing's area, how thick the air is, and the wing's tilt and curve.",
+   "description": "A wing meets the air and bends the flow, and the air pushes back on the wing. The part of the push that is upward is called lift. Four things make it bigger. The first is speed. Twice the speed through the air gives about four times the lift. The second is wing area. Twice the area gives about twice the lift. The third is the air itself. Air half as thick gives half the lift. The fourth is the tilt and the curve of the wing, which can raise the lift a lot, up to a limit. The earlier lessons showed that a wing pushes air down. This lesson puts numbers on how much.",
+   "examples": [
+    "A paper plane thrown twice as hard has about four times the lift, though the same wings.",
+    "A glider with a wing twice as big in area can carry about twice the load at the same speed.",
+    "An aeroplane at 11 kilometres up flies in air about one-third as thick as at the ground, so it needs much more speed for the same lift."
+   ],
+   "perspectives": [],
+   "one_view": "How lift grows with speed, area and thickness of the air is measured in wind tunnels and in flight and is agreed. What lift is, underneath, is argued about in a later card.",
+   "art": "Four small drawings of a wing: faster, bigger, in thinner air and more tilted, each with an arrow of lift that is longer or shorter.",
+   "context": "This card names the four things that decide how much lift a wing makes, before any number is used."
+  },
+  {
+   "concept": "In steady level flight, lift equals weight, so a heavy plane needs more speed or more wing",
+   "status": "defined",
+   "definition": "A plane flying level at a steady speed has lift that exactly matches its weight. The weight carried on each square metre of wing is called the wing loading.",
+   "description": "If lift were bigger than weight, the plane would climb. If it were smaller, the plane would sink. In steady level flight they are equal. Now compare two planes. A sheet of A4 paper weighs about 5 grams, and a dart-shaped plane made from it has about 0.03 square metres of wing. That is about 170 grams on each square metre. An airliner of 70 tonnes has about 122 square metres of wing, which is about 570 kilograms on each square metre. The airliner carries over three thousand times more weight on each square metre of wing. A wing that carries more on each square metre has to make that lift some other way, and speed is the easiest way.",
+   "examples": [
+    "Paper plane: about 5 grams on about 0.03 square metres, so about 0.17 kilograms on each square metre.",
+    "A single-seat glider: about 350 kilograms on about 10 square metres, which is about 35 kilograms on each square metre.",
+    "Airliner of about 70 tonnes with 122 square metres of wing: about 570 kilograms on each square metre."
+   ],
+   "perspectives": [],
+   "one_view": "That lift equals weight in steady level flight follows from the laws of motion, and the wing loadings are plain division of measured numbers.",
+   "art": "A balance with a paper plane on one pan and a drawn airliner on the other, each with its wing area marked and the weight on each square metre written below.",
+   "context": "This card gives the condition for staying up and puts numbers on how heavy the load on a wing is."
+  },
+  {
+   "concept": "Speed is the quickest way to get more lift, so heavy and high-up planes need faster take-offs",
+   "status": "defined",
+   "definition": "Lift grows with the square of the speed. So to lift four times the load on the same wing, a plane must fly twice as fast. In thinner air, it must fly faster still.",
+   "description": "If lift grows with the square of speed, the speed needed grows with the square root of the weight. A plane that is 21 percent heavier needs to go only about 10 percent faster, because 1.1 times 1.1 is about 1.21. A plane four times heavier needs twice the speed. A big jet at its heaviest leaves the ground at about 260 to 290 kilometres per hour, and it needs a runway of two or three kilometres to reach that speed. Thin air asks for more. At Leh, about 3,300 metres up, the air is about three-quarters as thick as at the coast. A plane there must go about 16 percent faster to get the same lift.",
+   "examples": [
+    "A jet with a full load uses more of the runway than the same jet with half a load.",
+    "A hot day makes air thinner, so planes need longer runs on hot afternoons.",
+    "At Leh in Ladakh, pilots plan the weight and the take-off run carefully, because the air is thin."
+   ],
+   "perspectives": [
+    {
+     "who": "Sarla Thakral, who flew a light Gipsy Moth biplane solo in 1936 CE and earned her pilot's licence in India",
+     "explanation": "A light biplane such as hers could leave the ground after a short run at well under 100 kilometres per hour, because its weight on each square metre of wing was small. Her plane's wings carried far less on each square metre than an airliner's."
+    }
+   ],
+   "art": "Two aeroplanes on a runway: a light biplane lifting off after a short run, and a big jet lifting off at the far end of a long runway, with speeds written beside them.",
+   "context": "This card turns the rule of lift growing with speed squared into a rule about take-off speed, weight and thin air."
+  },
+  {
+   "concept": "A wing stays up by pushing a great mass of air downward every second",
+   "status": "defined",
+   "definition": "A wing makes lift by turning air downward. The lift equals the mass of air turned each second multiplied by the downward speed that air is given.",
+   "description": "A plane does not rest on anything. It is held up by the air it moves. A rough sum shows how much. An airliner of 70 tonnes has a weight of about 690,000 newtons. At cruise it is about 233 metres per second through air about one-third as thick as at the ground. Its wings affect a column of air about as wide as the wingspan, 36 metres, which is about 1,000 square metres across. That is roughly 85 tonnes of air each second. To hold the plane, the air must be pushed down at about 8 metres per second. So the plane is carried by a river of air that it throws down, and the sum is only a size guide. In the end, the push of the air on the ground below adds up to the plane's weight.",
+   "examples": [
+    "A helicopter hovering pushes a column of air down so strongly that you can feel it on the ground.",
+    "A hand held out of a moving car and tilted up is pushed up by the air it turns away.",
+    "The laws of motion say that when a wing gives air a downward push, the air gives the wing an equal upward push, as the later lesson on Newton's third law explains."
+   ],
+   "perspectives": [],
+   "one_view": "That lift comes with downward-turned air is a matter of the laws of motion. Exact sums for any real plane are done by computers and wind tunnels.",
+   "art": "An airliner seen from the front with a wide tube of air in front of it, and a tube of air leaving behind it bent downward.",
+   "context": "This card shows how much air a heavy plane has to move down every second, and why it never rests on anything."
+  },
+  {
+   "concept": "Tilt a wing more and it lifts more, until it stalls",
+   "status": "defined",
+   "definition": "The angle between a wing and the air meeting it is the angle of attack. Lift grows as this angle grows. At about 15 degrees for most wings, the smooth flow breaks away from the top and lift suddenly falls. This is a stall.",
+   "description": "Hold your flat hand out of a bus window, or a card in the air as you walk, and tilt it up slightly. You feel a push upward. Tilt it more and the push grows. Tilt it too far and the push suddenly drops, and the card feels bumpy and wobbly. This is a stall. On a wing, the air flowing over the top follows the surface at small angles. At about 15 degrees, though, it cannot turn so sharply and breaks away, leaving a swirl of slow air behind. Lift falls and drag rises. A pilot who feels a stall begins pushing the nose down, so the wing tilts back to a smaller angle and the flow sticks again.",
+   "examples": [
+    "A paper plane thrown with its nose up too high rears up, hangs for a moment and then drops nose-first.",
+    "A bird about to land tilts the wings steeply, and raises a small group of feathers on the front edge of the wing called the alula, which seems to keep the air attached.",
+    "The leading-edge slats on an airliner's wing, which slide out for landing, do a similar job to the alula."
+   ],
+   "perspectives": [
+    {
+     "who": "Researchers who test bird wings in wind tunnels",
+     "explanation": "They report that raising the alula helps keep the flow smooth at steep angles, so the bird can fly more slowly without stalling. This idea is among the reasons aircraft makers copied the shape of such a feature."
+    }
+   ],
+   "art": "Three side views of a wing at 5, 12 and 20 degrees, with smooth lines of air on the first two and a swirl of broken air on top of the third.",
+   "context": "This card adds tilt to the list of what makes lift, and shows why more tilt is not always better."
+  },
+  {
+   "concept": "A curved wing makes more lift for less drag than a flat plate",
+   "status": "defined",
+   "definition": "A wing with a gentle curve, called camber, bends the air more smoothly than a flat sheet. It makes lift even at no tilt, and it stalls later than a flat plate.",
+   "description": "A flat plate tilted into the air makes lift, but it stalls early and makes a lot of drag, because the air splits and tumbles behind it. A wing with a rounded front, a smooth curve along the top, and a thin sharp back edge keeps the flow attached and bends it downward gently. That gives more lift at small tilts and less drag. Otto Lilienthal, a German engineer, measured curved wings in the 1880s and 1890s CE and flew gliders of his own. The brothers Wilbur and Orville Wright found errors in his tables, built a small wind tunnel in 1901 CE and tested about 200 wing shapes before they flew in 1903 CE. Charles Taylor, their mechanic, built the engine.",
+   "examples": [
+    "A cardboard wing folded with a gentle curve on top flies better than a flat one of the same size.",
+    "A bird's wing is curved from front to back, and is thicker near the front.",
+    "A kite made of flat paper and a plane wing both lift, but the wing does it with much less drag."
+   ],
+   "perspectives": [
+    {
+     "who": "Otto Lilienthal, in his book on bird flight as the basis of aviation, 1889 CE",
+     "explanation": "He studied how birds' wings are curved and measured the lift of curved surfaces in a spinning rig. His tables guided the first planes, and he made hundreds of glides before 1896 CE."
+    },
+    {
+     "who": "Wilbur and Orville Wright, and their mechanic Charles Taylor",
+     "explanation": "They found that Lilienthal's numbers did not match their own tests, and made their own tables with a small wind tunnel. Taylor built the light engine of the 1903 CE aeroplane in the Wrights' bicycle shop, and his work is less often told."
+    }
+   ],
+   "art": "Three wing cross-sections side by side: a flat plate with a messy wake, a curved thin wing with smooth air, and a thick rounded airliner wing.",
+   "context": "This card says why wings are curved and not flat, and credits the people who measured the difference."
+  },
+  {
+   "concept": "Flaps and slats change a wing's shape for slow flight",
+   "status": "defined",
+   "definition": "Flaps and slats are movable parts on a wing that make it larger and more curved for a short time. They let a plane make enough lift at a lower speed, for take-off and landing.",
+   "description": "A wing built for fast cruising at 840 kilometres per hour would need to fly very fast to make enough lift at the airport. So at take-off and landing, panels slide out from the back of the wing, called flaps, and from the front, called slats. Together they make the wing bigger and more curved. A wing that can make twice as much lift for the same speed can fly about 30 percent slower, since the speed needed goes with the square root. That is why landing speeds of airliners are about 250 kilometres per hour and not much higher. After landing, the panels are drawn back in for the next flight.",
+   "examples": [
+    "Look from the window as an airliner lands: you can see the panels slide back and down from the wing's back edge.",
+    "A paper plane with bent-down back edges, which you can make by folding them, is a flap.",
+    "A bird spreads its tail and wing feathers as it comes in to land, which does the same job."
+   ],
+   "perspectives": [
+    {
+     "who": "Frederick Handley Page and Gustav Lachmann, who worked on slots on wings from 1918 and 1919 CE",
+     "explanation": "They worked separately, in Britain and Germany, and each showed that a slot on the front edge lets a wing tilt much further before it stalls. Pilots could then fly slowly and land more safely."
+    },
+    {
+     "who": "Harlan Fowler, an American engineer, in 1924 CE",
+     "explanation": "He designed a flap that slides backward as it tilts down. This makes the wing larger as well as more curved, and the Fowler flap is still used on airliners."
+    }
+   ],
+   "art": "An airliner wing seen from behind with flaps down and slats out, and a dotted line showing the longer, more curved shape the wing has for landing.",
+   "context": "This card explains how a wing built for fast flight is changed for slow flight, so a heavy plane can land safely."
+  },
+  {
+   "concept": "Lift and drag come as a pair, and their ratio tells how far a plane glides",
+   "status": "defined",
+   "definition": "The glide ratio, or lift-to-drag ratio, is the lift divided by the drag. A plane with a ratio of 17 glides 17 metres forward for each 1 metre it falls. In steady flight, engines need only push as hard as the drag.",
+   "description": "A plane that glides without engines goes forward and down along a straight slope. The ratio of the distance forward to the height lost is its glide ratio, and it equals the ratio of lift to drag. An airliner's ratio is about 17. From a height of 1,000 metres it can glide about 17 kilometres. A good sailplane reaches 40 or more, and a wandering albatross is about 20. Here is a result that surprises many people. In steady cruise the engines have to push only as hard as the drag. For a 70-tonne plane with a weight of about 690,000 newtons, divided by 17, that is about 40,000 newtons. The engines carry about one-seventeenth of the weight, and the wings carry the rest.",
+   "examples": [
+    "In 2001 CE an Airbus A330 ran out of fuel over the Atlantic and glided about 120 kilometres, from about 12 kilometres up, to land in the Azores.",
+    "A paper dart often glides 4 or 5 metres forward for each 1 metre it falls. Yours will differ, and you will measure it.",
+    "A wandering albatross can glide for hours over the Southern Ocean with hardly a flap."
+   ],
+   "perspectives": [],
+   "one_view": "Glide ratios are measured numbers from flights and tests. The way lift and drag arise is the subject of the cards that follow.",
+   "art": "A glide path drawn on a hillside: a plane at height 1,000 metres, a slope down to the ground 17,000 metres away, and the two lengths written as a fraction.",
+   "context": "This card shows lift and drag as a pair, and the surprise that engines carry only a small share of a plane's weight."
+  },
+  {
+   "concept": "An engine moves air backward, and the plane is pushed forward",
+   "status": "defined",
+   "definition": "A propeller is a spinning wing that pushes air backward. A jet engine throws a great stream of air and hot gas backward. The plane is pushed forward by the equal and opposite push of that air, which is called thrust.",
+   "description": "Each blade of a propeller is a small wing. As the propeller turns, the blade's lift points forward instead of up. The blade pushes air backward and is pushed forward. A jet engine does the same in another way. It takes in air at the front, squeezes it, burns fuel in it, and throws the hot gas out of the back. A modern airliner's engine has a huge fan in front that pushes a great quantity of cooler air straight back as well. The engines do not hold the plane up. They only push it forward with enough thrust to beat the drag, so the wings can keep making lift. The lesson on Newton's laws explains why the push back makes the push forward.",
+   "examples": [
+    "A ceiling fan is a wing that spins, and it pushes air down.",
+    "A paper plane gets its push from your arm, once, and then glides.",
+    "A jet engine's loud roar is the sound of air and gas being thrown backward at high speed."
+   ],
+   "perspectives": [
+    {
+     "who": "Frank Whittle in Britain, who patented a jet engine in 1930 CE, and Hans von Ohain in Germany",
+     "explanation": "They worked without knowing about each other. Von Ohain's engine flew the first jet aeroplane in 1939 CE, and Whittle's engine flew in Britain in 1941 CE."
+    }
+   ],
+   "art": "A propeller blade seen from the side with its lift arrow pointing forward, and next to it a jet engine with a long arrow of air going out of the back.",
+   "context": "This card separates the job of engines, which is to push, from the job of wings, which is to lift."
+  },
+  {
+   "concept": "A heavier glider flies faster, and goes about as far",
+   "status": "defined",
+   "definition": "Adding weight to a glider does not change how far it goes for each metre of height it loses. It makes the glider fly faster along the same slope.",
+   "description": "This is the result that most people do not expect. A plane gliding at its best angle has a fixed ratio of lift to drag, set by the shape of its wing. Put in more weight, and lift must grow to match. The wing makes more lift by flying faster, since speed gives lift. The drag grows by the same amount, so the ratio stays about the same. The glider covers about the same distance for each metre of height. It does so faster, and so loses height faster each second. Glider pilots use this. Before a race across country they fill tanks in the wings with water, some 100 kilograms or more, to fly faster between rising columns of warm air, and they empty the tanks before landing.",
+   "examples": [
+    "A paper plane with a clip on the nose, thrown harder, can fly nearly as far as one without, though it needs more speed.",
+    "A heavy plane thrown gently dives, because its speed is too low for its weight. It flies better when launched faster.",
+    "A heavy truck and a light car coasting down the same hill both reach the bottom, but the truck goes faster."
+   ],
+   "perspectives": [
+    {
+     "who": "Glider pilots in races and long cross-country flights",
+     "explanation": "They add water ballast when the warm air columns, called thermals, are strong. A heavier glider spends less time between them, so it finishes sooner, even though it sinks faster in still air. When the thermals are weak, a light glider does better."
+    }
+   ],
+   "art": "Two gliders on the same sloping path: a light one drawn with a short speed arrow and a heavy one with a longer arrow, both landing at the same spot.",
+   "context": "This card gives the surprising result that your main test finds: extra weight asks for speed, not for a shorter flight."
+  },
+  {
+   "concept": "Long thin wings and short broad wings each do a different job",
+   "status": "defined",
+   "definition": "A long thin wing wastes less lift at its tips, so it glides better. A short broad wing lets a bird turn tightly and take off in small spaces. Designers and birds choose between the two.",
+   "description": "At the tip of a wing, air from below swirls round to the top, and this swirl wastes some lift and adds drag. A long thin wing has relatively small tips, so it wastes less. Sailplanes have wings longer than a cricket pitch, and an albatross has wings that are long and narrow. A short broad wing wastes more, but it is strong, and it can turn quickly, which suits a bird that dodges between trees. Many big soaring birds, such as vultures, have broad wings with spread feathers at the tips, like fingers, that break up the swirl. Airliners now have upturned tips called winglets that do the same job.",
+   "examples": [
+    "A house crow has short broad wings, and an albatross has long narrow ones.",
+    "A Himalayan griffon vulture has broad wings with spread fingers, and circles for hours on rising warm air.",
+    "A paper glider with long narrow wings can glide better than a dart with short ones."
+   ],
+   "perspectives": [
+    {
+     "who": "Richard Whitcomb, an engineer at NASA, in the 1970s CE",
+     "explanation": "He worked out the winglet by testing in a wind tunnel, and showed that it can cut drag on an airliner. Winglets were fitted to airliners from the 1980s CE, and they save fuel."
+    },
+    {
+     "who": "Biologists who study how birds with tip feathers fly",
+     "explanation": "They say that spread tip feathers split one big swirl into several small ones, and that this reduces the lost lift. Whether engineers copied birds or found the same answer separately is not always clear."
+    }
+   ],
+   "art": "Four wings side by side, from above: a sailplane's very long narrow wing, a vulture's broad fingered wing, a crow's short wing and an airliner wing with a small upturned tip.",
+   "context": "This card shows how the shape of a wing seen from above changes the lift that is wasted."
+  },
+  {
+   "concept": "Bigger flyers have more weight on each square metre of wing, so they must fly faster",
+   "status": "defined",
+   "definition": "If an animal or a plane is made twice as long in every direction, its weight grows eight times and its wing area only four times. So its weight on each square metre of wing doubles, and it must fly about 41 percent faster.",
+   "description": "Double every length, and the weight grows by 2 times 2 times 2, which is 8. The area of the wings grows by only 2 times 2, which is 4. So the wing loading doubles, and the speed that gives enough lift rises by the square root of 2, about 1.41. A mosquito can hover at a gentle pace, a crow flaps along at about 40 kilometres per hour, and a heavy bird must run before it can lift off. The heaviest flying birds weigh about 15 to 20 kilograms. A person has far too much weight for the area of arms, and too little muscle power to flap. In 1979 CE the pilot Bryan Allen pedalled the Gossamer Albatross, a very light plane with a 29 metre wingspan, 35 kilometres across the English Channel. Paul MacCready's team designed it.",
+   "examples": [
+    "Swans run across the water for some metres before they can lift off.",
+    "A butterfly, a dragonfly and a crow have very different wing loadings and very different flight speeds.",
+    "The Gossamer Albatross weighed about 32 kilograms without the pilot, spread over a very large wing."
+   ],
+   "perspectives": [],
+   "one_view": "That weight grows faster than wing area as size grows is a matter of geometry, and the effect on flight speed has been measured across many animals and machines.",
+   "art": "Three sizes of the same shape, with 1, 2 and 4 written for their lengths, and 1, 8 and 64 for their weights, and 1, 4 and 16 for their wing areas.",
+   "context": "This card explains why big flyers need more speed, and why there is a top size for flying animals."
+  },
+  {
+   "concept": "A balloon holds its weight up in another way, by pushing air aside",
+   "status": "defined",
+   "definition": "A hot-air balloon is held up by upthrust, the same push that holds up a boat. It is lighter than the air it pushes aside. It does not need to move, and it needs no wing.",
+   "description": "Each cubic metre of air at 20 degrees Celsius has a mass of about 1.2 kilograms. Heat it to about 100 degrees, and a cubic metre has a mass of about 0.95 kilograms, because the hot air is spread more thinly. So each cubic metre of hot air in the balloon lifts about a quarter of a kilogram. A balloon of 2,800 cubic metres can lift a few hundred kilograms, including its own cloth and basket. Wings and balloons are two ways to put the weight on the air. A wing keeps throwing air down and needs speed. A balloon sits in the air like a boat in water. The earlier lesson on air and water resistance explained upthrust.",
+   "examples": [
+    "A helium balloon floats up because helium is lighter than air.",
+    "Scientists at the Tata Institute's balloon facility in Hyderabad launch very large plastic balloons carrying instruments high into the air.",
+    "In 1783 CE the Montgolfier brothers in France sent up the first hot-air balloon with people."
+   ],
+   "perspectives": [],
+   "one_view": "How a balloon floats is settled and follows from the pressure of the air, the same rule that makes a boat float.",
+   "art": "A hot-air balloon with an arrow of upthrust, beside a wing with an arrow of lift, with the words 'push air aside' and 'push air down'.",
+   "context": "This card shows a second way to stay up, that needs no wing and no speed."
+  },
+  {
+   "concept": "A wing turned over pushes down, and a wing in water lifts a boat",
+   "status": "defined",
+   "definition": "A wing makes a push across the flow, and the push can point in any direction. Turn the wing over and the push points down. Put it in water and it works the same way.",
+   "description": "Racing cars have wings upside down. At high speed their wings and the shaped floor of the car push it down against the road with a force that can be larger than the car's own weight. This helps the wheels grip in corners. A hydrofoil boat has wings under the water. As the boat speeds up, they lift the hull clear of the water, and the boat skims with less drag. A sail is a wing standing on its edge. The wind that flows round it pushes the boat sideways and forward, so a boat can sail at an angle of about 45 degrees to the wind, which is not straight away from it.",
+   "examples": [
+    "A fish's fin and a bird's wing both make a push across the flow.",
+    "Seeds that spin down from a tree are small wings.",
+    "A frisbee is a spinning wing that lifts."
+   ],
+   "perspectives": [
+    {
+     "who": "Shipbuilders of Mandvi in Kutch, who have built wooden sailing ships for the Arabian Sea for centuries",
+     "explanation": "Sailors on such ships use a sail shaped like a wing and learn to sail at an angle across the wind, by feel and long practice. The knowledge is in hands and eyes more than in tables."
+    }
+   ],
+   "art": "A racing car with a wing on its back and a downward arrow, a hydrofoil boat with its hull lifted on underwater wings and a sailing boat with a sail seen from above and arrows for wind and push.",
+   "context": "This card shows that the push of a wing is not always upward, and the same rules work in water as in air."
+  },
+  {
+   "concept": "Near the speed of sound the rules change, and wings are swept back",
+   "status": "defined",
+   "definition": "Sound travels at about 343 metres per second in air at 20 degrees Celsius. Close to this speed, air in front of a plane cannot move out of the way in time, and shock waves form, with a sudden rise in drag. Planes that fly near this speed have wings swept back.",
+   "description": "At cruise height the air is cold, and sound travels at about 1,060 kilometres per hour there. Airliners cruise at about eight-tenths of that, 840 to 870 kilometres per hour. At that speed, air flowing over the curved top of the wing can reach the speed of sound before the plane does, and a shock wave forms. Drag jumps. A wing swept back like an arrow makes the air meet it at a gentler angle, so the problem comes later. The German engineer Adolf Busemann described the swept wing in 1935 CE, and the American Robert T. Jones found it too. At speeds above that of sound, thin and sharp wings are used instead, as in Concorde, which flew at twice the speed of sound.",
+   "examples": [
+    "Look at an airliner from above: its wings are swept back, but a small farm plane's are straight.",
+    "A whip's crack is a small shock wave, made by the tip moving faster than sound.",
+    "Concorde flew from 1976 to 2003 CE, at about 2,150 kilometres per hour."
+   ],
+   "perspectives": [
+    {
+     "who": "Engineers in wind tunnels, among them Mary Jackson at NASA's Langley centre",
+     "explanation": "They measured wings at speeds near and beyond sound. Jackson worked at a supersonic wind tunnel and later, in 1958 CE, became the first Black woman engineer at NASA. Her work and the work of others fed the numbers for faster aeroplanes."
+    }
+   ],
+   "art": "Two wings seen from above, a straight one and a swept one, with lines of air meeting each at different angles and a small shock wave sketched on the straight one.",
+   "context": "This card says where the earlier rules for lift stop being enough, and why fast planes look the way they do."
+  },
+  {
+   "concept": "Why is there lift? Three true explanations, and an argument about which is best",
+   "status": "debated",
+   "definition": "Three descriptions of lift are used: the air is turned downward and the wing is pushed up, the air pressure is lower above the wing than below it, and the air circulates round the wing. Each is correct, and people still argue about which is the clearest.",
+   "description": "The first description uses the laws of motion. The wing turns air downward, so the air pushes the wing upward. The second uses pressure. The air pressure above a wing is lower than the air pressure below, and the difference pushes the wing up. The third uses circulation. The air flow past a wing is like a steady flow plus a gentle swirl around the wing, and the swirl makes the lift. These do not disagree, since they are three views of the same flow. The argument is about which one explains it best to a learner. The idea that air going over the top must take exactly as long as air going under it is wrong, as the earlier lesson showed.",
+   "examples": [
+    "A tilted card held in the air turns the air down, and the pressure on its top is lower, and the air swirls round it. All three are true at once.",
+    "A wind-tunnel picture with smoke trails shows air bent downward behind the wing.",
+    "Pressure sensors along a wing show lower pressure on top and higher pressure underneath."
+   ],
+   "perspectives": [
+    {
+     "who": "Physicists who explain lift with the laws of motion, such as David Anderson and Scott Eberhardt in their book 'Understanding Flight', 2001 CE",
+     "explanation": "They say the clearest cause is that the wing gives the air a downward push, and that talk of pressure alone hides the cause."
+    },
+    {
+     "who": "Aerodynamicists who argue from pressure and circulation, such as Doug McLean in 'Understanding Aerodynamics', 2012 CE",
+     "explanation": "They say that the downward turning and the pressure difference come together, and that neither explains the other. The flow is a whole. Naming only one cause gives a wrong picture."
+    },
+    {
+     "who": "Martin Kutta and Nikolai Zhukovsky, who worked out the circulation rule in 1902 and 1906 CE",
+     "explanation": "They gave a sum that finds the lift from the strength of the circulation round a wing. Wings are still designed with it, and it says nothing about why the circulation forms."
+    }
+   ],
+   "art": "A wing in a smoke tunnel drawn three times: with arrows of downward-turned air, with high and low pressure marked above and below, and with a ring of swirl round it.",
+   "context": "This card is honest that lift has more than one correct explanation, and that people argue about which to teach."
+  },
+  {
+   "concept": "Old stories of flying machines in India, and what testing showed",
+   "status": "debated",
+   "definition": "Indian epics tell of flying chariots, called vimanas. A text called the Vymanika Shastra, written down early in the 1900s CE, claims to describe working aircraft from ancient times. A study in 1974 CE tested its designs and found they could not fly.",
+   "description": "The Ramayana tells of the Pushpaka vimana, a great chariot that flew through the sky. Many readers see it as poetry, a way of sending the imagination upward. Some say old texts record real machines. In 1974 CE, a team at the Indian Institute of Science in Bengaluru studied the Vymanika Shastra, which had been written down in the early 1900s in Bengaluru, and said to be dictated from an old source. They worked out the designs it gives, and concluded that the machines described could not fly. They also saw that the text's language and ideas come from a later time than it claims. Whether any ancient Indian people tried to fly in any way beyond kites and imagination has no firm evidence either way.",
+   "examples": [
+    "Kite-flying for pleasure and for festivals is old and well known in India.",
+    "The IISc team included engineers who tested the claimed shapes and engines on paper.",
+    "The wish to fly appears in many cultures, in stories of winged horses, flying carpets and Daedalus."
+   ],
+   "perspectives": [
+    {
+     "who": "The poets of the Ramayana, composed over many centuries",
+     "explanation": "The Pushpaka vimana is a chariot of wonder, which carries kings and friends across the sky. It stands in a story, and a reader does not need it to be a machine to be moved by it."
+    },
+    {
+     "who": "People who read the Vymanika Shastra as an engineering text",
+     "explanation": "They say it shows that ancient India knew aircraft. They point to its detailed lists of parts and metals as signs of real knowledge."
+    },
+    {
+     "who": "H. S. Mukunda and colleagues at the Indian Institute of Science, in 1974 CE",
+     "explanation": "They examined the designs and found that none of them would fly, and that some go against basic principles of flight. They also argued that the text was composed in the early 1900s CE, and not in ancient times."
+    }
+   ],
+   "art": "A mural-style sky with a winged chariot from a story, beside a drawn kite from a festival and a small modern glider, with a question mark between them.",
+   "context": "This card says what the lesson's rules of flight show about old stories of flying machines, and what is only story."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Doubling the speed of a wing through the air makes about four times the lift.",
+   "evidence": "In wind tunnels, models of wings are held in air at many speeds and the lift is measured on a balance. The measured lift rises with the square of the speed, and the same pattern is seen in flight tests of real aeroplanes."
+  },
+  {
+   "text": "A wing tilted beyond about 15 degrees to the air stalls, and its lift falls suddenly.",
+   "evidence": "Wind tunnel tests with smoke or threads show the smooth flow breaking away from the top of the wing at that angle, and balance readings show the fall in lift. Every pilot practises stalls with an instructor, at a safe height, because the effect is real and sharp."
+  },
+  {
+   "text": "The engines of a cruising airliner push with about one-seventeenth of the plane's weight, and the wings carry the rest.",
+   "evidence": "Flight records give the thrust and the weight, and the ratio of lift to drag measured in flight is near 17 for many airliners. Their engines need to push only as hard as the drag."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Lift is best explained by a difference in air pressure alone, with no need to talk about air being turned downward.",
+   "who": "Teachers and books that use the pressure explanation, against physicists such as David Anderson and Scott Eberhardt, whose book 'Understanding Flight' came out in 2001 CE",
+   "for": "Pressure sensors along a wing show lower pressure on the top and higher pressure below, and the pressure difference is exactly what carries the plane's weight. It gives numbers that match.",
+   "against": "Pressure is something the flow produces, so it does not say why the flow bends. The laws of motion say that a push up on the wing needs a push down on the air. Both views are correct, and the argument is about which one a learner should meet first.",
+   "status": "debated",
+   "context": "This is an argument about teaching and about explanation. The lift itself is not in doubt, and every side measures the same numbers."
+  },
+  {
+   "claim": "The same steady-flow sums that explain a jumbo jet also explain how an insect or a hummingbird stays up.",
+   "who": "Some early writers on animal flight, and researchers such as Charles Ellington, whose study of a hawkmoth was published in 1996 CE, who showed otherwise",
+   "for": "A moving wing in steady air is simple to work out, and the sums are the same for large and small wings in smooth flow.",
+   "against": "Small flappers beat their wings through the air and make swirls at the front edge that add lift for a short time. A steady-flow sum does not give these. Tiny and flapping flyers need their own sums.",
+   "status": "rejected",
+   "context": "This shows that the rules for heavy planes are not the whole story. Flying animals use ways of making lift that a plane does not."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A plane rests on nothing, and yet it is held up for hours. What is it that holds it, and where does the weight go?",
+   "kind": "deep",
+   "hint": "Follow the downward push of the air from the wings all the way to the ground, and ask what the ground is carrying."
+  },
+  {
+   "q": "If lift grows with speed, then a plane that stops moving through the air has no lift. Is a plane 'staying up', or is it 'being caught' again and again?",
+   "kind": "deep",
+   "hint": "Think about a river that stays in its place while its water is always changing."
+  },
+  {
+   "q": "Why does doubling the speed make four times the lift, and not twice?",
+   "kind": "deep",
+   "hint": "Count two things that double when the wing goes twice as fast: how much air it meets each second, and how hard it turns that air."
+  },
+  {
+   "q": "The engines carry only a small share of a plane's weight. So what is the plane's fuel really being used for?",
+   "kind": "deep",
+   "hint": "Think about drag, and what would happen to speed if the engines stopped."
+  },
+  {
+   "q": "Three correct explanations of lift exist. If three people explain the same thing in three ways, which one is the truth?",
+   "kind": "big",
+   "hint": "Think of three people describing a mountain from the north, the east and the west."
+  },
+  {
+   "q": "A bird keeps flying by feeling the air, and a pilot reads dials. Is one of them understanding flight better than the other?",
+   "kind": "big",
+   "hint": "Think about what a bird can do that a pilot cannot, and what a pilot can work out that a bird could not."
+  },
+  {
+   "q": "Why do the heaviest flying birds weigh only about 15 to 20 kilograms?",
+   "kind": "deep",
+   "hint": "Look at how weight and wing area grow when a flyer is made bigger."
+  },
+  {
+   "q": "People have told stories of flying chariots for thousands of years. What is a story of flight for, and what changes when the story becomes a machine?",
+   "kind": "big",
+   "hint": "Think of the wish to fly, and of what a test can say about a wish."
+  },
+  {
+   "q": "The air is invisible and light, and yet it can hold up 70 tonnes. Is there something else we have counted as 'nothing' that is doing a great deal of work?",
+   "kind": "big",
+   "hint": "Think of the empty-looking space in a spinning wheel, a room or a musical instrument."
+  }
+ ],
+ "story": {
+  "title": "The Plane That Had to Run",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set at an airport viewing gallery in Madurai, Tamil Nadu. Dhanya, Captain Ananya and Muthu are imagined. What is real: planes run along the runway to reach take-off speed, a Brahminy kite rises on warm air without a run, and an airliner's engines push with only a small part of its weight.",
+  "text": [
+   "On Saturday afternoon, Dhanya stood at the glass of the viewing gallery at Madurai airport, with her paper plane in her pocket and her nose against the window. She was nine. Beside her stood Muthu, who had mended aeroplane engines for thirty years and now came to the gallery to watch them.",
+   "A big silver plane was at the end of the runway. Its engines roared. It began to roll, slowly, and then faster, and faster, the whole length of the runway. Dhanya watched the wheels. They were still on the ground. Then, at last, the nose lifted and the wheels left the earth, almost at the end of the concrete.",
+   "'Why does it have to run so far?' she asked. 'A kite does not.'",
+   "Out over the field a Brahminy kite was rising in slow circles. The tarmac was hot, and the air above it was rising. The kite spread her wings, tilted them a little, and climbed without a single flap.",
+   "'The kite is small,' said Muthu. 'She has a big wing for her weight. The plane is the other way round. Its wing is small for its weight, so it must go very fast before the air holds it. It has to run until it is going about two hundred and seventy kilometres an hour.'",
+   "'But why fast?' said Dhanya. 'Why not just a bigger engine?'",
+   "Muthu smiled. 'Everybody thinks the engine holds the plane up. It does not. In the air, the engines carry about one part in seventeen of the weight. The wings carry the rest. The engine only pushes the plane forward so that the air keeps rushing past the wings. The wings hold the plane up by catching that air and throwing it downward. If the running stops, the catching stops.'",
+   "'Catching?' said Dhanya.",
+   "Muthu nodded slowly. 'In thirty years I mended a great many engines. I never once saw an engine lift a plane. I saw it pull. The lifting is always done by the wing, and the wing is only a curved plank that the air leans on, as long as the plank is moving fast enough through it.'",
+   "Dhanya thought of her paper plane. It had no engine at all. Her arm had pushed it once, and the air had done the rest, for as long as the plane kept moving. She understood, a little, that the arm and the engine were the same kind of thing.",
+   "'The plane is not resting on anything,' he said. 'Every second it throws about eighty tonnes of air downward. That is what holds it. If you ask the plane to carry a heavier load, it must throw more air down each second. The only way to do that is to go faster.'",
+   "A woman in a pilot's uniform had come to the gallery and was listening. Her name was Ananya, and she flew the Bengaluru route. 'He is right,' she said. 'Every morning we are given the weight of the bags and the people. Heavier means a faster take-off and a longer run. On hot days the air is thinner, and we need even more. I use a rule my first teacher gave me. If the weight goes up by a fifth, the speed goes up by a tenth.'",
+   "'A tenth,' said Dhanya. She took her paper plane from her pocket. It weighed about five grams. 'So if I clip a clip on it, it needs a harder throw.'",
+   "'Try it at home,' said Ananya. 'Do not throw it in here. But think of this. The big plane and your paper plane do the same thing. Each makes a river of air for itself by moving through the air, and each is held up by the river it makes. The plane that has to run is the one that carries more.'",
+   "Dhanya looked back at the runway. The big silver plane was now a small dot in the sky, its wings tilted just a little. It was held there by an invisible river that it had made by running. Below it the Brahminy kite turned slowly in a river of warm air that the ground had made for her.",
+   "'So there are two kinds of river,' she said. 'One you make by running, and one the ground makes for you.' Muthu laughed, because in thirty years of mending engines he had never said it so well."
+  ],
+  "epiphany": "A flying plane is not resting on anything. It is held up by a river of air that it makes by moving, and a heavier plane has to make a bigger one.",
+  "ask": [
+   "If a plane stopped moving through the air, what would happen to the river that holds it up?",
+   "The kite and the plane are both held up by moving air. How is the air moving in each case, and who is making it move?"
+  ],
+  "art": [
+   "A viewing gallery at an airport with a girl and an older mechanic at the glass, and a big plane at the far end of the runway.",
+   "A Brahminy kite circling over hot tarmac with faint arrows of rising air.",
+   "A paper plane with a paper clip on its nose held in a child's hand."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time, people thought that things heavier than air could not stay up, and that flying was for birds. They also thought that to fly, a machine had to flap its wings like a bird. Both ideas fitted what everyone saw. Sir George Cayley, in England in 1799 CE, drew a plane with fixed wings and an engine apart from them, so that lifting and pushing would be separate jobs. In the 1890s CE Otto Lilienthal flew gliders and published tables of lift on curved wings. Wilbur and Orville Wright found that the tables were not right, and in 1901 CE built a wind tunnel in Dayton, Ohio, where they tested about 200 wing shapes before they flew on 17 December 1903 CE. Their mechanic Charles Taylor built the engine. In 1902 and 1906 CE, Martin Kutta and Nikolai Zhukovsky worked out how to find the lift from the swirl of air round a wing.",
+  "who": "George Cayley, Otto Lilienthal, Wilbur and Orville Wright, Charles Taylor, Martin Kutta, Nikolai Zhukovsky",
+  "when": "1799 CE to 1906 CE",
+  "wrong_idea": "People thought a machine would have to flap to fly, because birds do. This was believable because every flyer anyone had seen flapped. Cayley saw that lifting and pushing could be separated, and later tests showed that fixed wings in moving air lift without flapping.",
+  "context": "This card tells how flying was worked out by splitting it into two jobs and then measuring each."
+ },
+ "roots": {
+  "context": "You have found how a plane stays up and what the extra weight asks of it. Now we ask what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Heavy Plane test, a paper plane with two clips dropped when thrown gently. Thrown hard, it flew well. The clips did not stop it flying. They only asked for more speed. So a plane stays up by how fast the air flows past it. It does not stay up by being light, as a book stays on a shelf.",
+   "habit": "We think of 'staying up' as a state, like a book that rests on a shelf. The test shows staying up is something that is done again and again, by moving air, and it stops when the moving stops.",
+   "evidence": "The same plane dropped nose-first when thrown gently and flew far when thrown hard. Each clip added made the gentle throw worse and asked for a harder throw to work."
+  },
+  "three": {
+   "who_am_i": "You stand up by using your legs to push on the ground, every moment, without noticing. If you stopped, you would fall. You are not at rest. You are held up by something you keep doing, as a plane is held up by the air it keeps moving.",
+   "what_is_life": "A bird, a bat and a seed on the wind each stay up by moving the air around them. A living being is not a thing at rest. She is a pattern of doing, kept going by the air, the water and the food around her.",
+   "what_is_this_world": "The air looks like nothing, and it can hold up 70 tonnes. Much of what holds the world is moving and unseen. A world that looks still is often made of a flow, and its steadiness is a steadiness of motion."
+  },
+  "thread": "A flying plane shows that staying is a kind of doing. It stays up by pushing air down second after second, and its steadiness is the steadiness of a river. The habit of thinking that things simply stay breaks down in the air. The same may be true on the ground. Consciousness is the ground that every thing arises from, and the plane, the air and the watcher are that one ground in motion. Many scientists do not accept this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Brihadaranyaka Upanishad 3.7.2",
+    "teaching": "In the conversation between Yajnavalkya and Uddalaka, the teacher says that the wind is the thread by which this world, the other world and all beings are strung together.",
+    "link": "The sage speaks of the wind in a symbolic way. The lesson gives a small plain picture of something like it: the air is the unseen thread that holds a plane up and carries a seed."
+   },
+   {
+    "source": "Zhuangzi, chapter 1, 'Free and Easy Wandering'",
+    "teaching": "The Chinese writer tells of a huge bird that rises on the wind. He says that if the wind is not thick enough, it has not the strength to carry great wings.",
+    "link": "The story is a tale and not a measurement. But the science agrees with it in a plain way. A bigger flyer needs more air to work with, and thin air asks for more speed."
+   }
+  ],
+  "science": [
+   {
+    "text": "A wing in moving air makes lift by turning air downward, and the lift grows with the square of the speed.",
+    "status": "settled"
+   },
+   {
+    "text": "What lift is, in a single best explanation, is still argued about by teachers and physicists, though they agree on the numbers.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "An aeronautical engineer",
+   "view": "Flight is a problem in the sums of air flow. A plane is held up by lift, and drawing a lesson about the world from a runway is poetry, not engineering. The sums work the same whether or not we find them meaningful."
+  },
+  "practice": {
+   "title": "Feel yourself held",
+   "mins": 3,
+   "say": "Stand on both feet. Notice that you are not simply standing. Your legs and feet are pushing on the floor, and the floor is pushing back, second by second. Sway a little, forwards and back, and feel the small pushes that keep you up. Breathe slowly three times and then stand still.",
+   "kid": "Stand up. Feel your feet push the floor. Sway a little. Feel what holds you up. Breathe slowly three times."
+  },
+  "ask": [
+   "If a plane stays up only by moving, what else that seems to rest might really be a kind of doing?",
+   "What is the air that holds up the plane doing, and who or what is making it do it?",
+   "When you stand still, what is holding you up?"
+  ],
+  "art": "A child standing with soft arrows from the feet to the floor, and in the background a plane in the sky with the river of air drawn under its wings."
+ },
+ "open_questions": [
+  {
+   "q": "What is the best single explanation of lift?",
+   "why_open": "Several descriptions give the same numbers, and physicists argue about which is the clearest for learners. The flow of air round a wing is complex, and no single sentence captures it all."
+  },
+  {
+   "q": "Exactly how do insects and small flapping birds make lift?",
+   "why_open": "Researchers have found that swirls at the front edge of a flapping wing give extra lift, but full sums for a whole flying animal are very hard. New wind tunnels and cameras keep changing the picture."
+  },
+  {
+   "q": "Could a very large flying animal exist?",
+   "why_open": "Some extinct flyers, such as large pterosaurs, may have been much heavier than any bird today. How they took off and how heavy they were is still argued from their bones."
+  },
+  {
+   "q": "Is it right to say that a plane is held up by the air, or by the downward push of the air on the ground?",
+   "why_open": "Both statements are true, and the second needs a long chain of pushes through the air to the ground. How best to describe the whole chain is a matter of taste and of how the sum is done."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: no age-gating, truthful, many views, plain writing, living beings are never 'it'."
+  ],
+  "science": [
+   "Otto Lilienthal, 'Der Vogelflug als Grundlage der Fliegekunst', 1889 CE.",
+   "Wilbur and Orville Wright, wind tunnel tests of 1901 CE and the flight of 17 December 1903 CE.",
+   "David Anderson and Scott Eberhardt, 'Understanding Flight', 2001 CE.",
+   "Doug McLean, 'Understanding Aerodynamics: Arguing from the Real Physics', 2012 CE.",
+   "Charles Ellington and colleagues, 'The aerodynamics of hovering insect flight', 1996 CE.",
+   "H. S. Mukunda and colleagues, 'A critical study of the work Vyamanika Shastra', Indian Institute of Science, 1974 CE.",
+   "Martin Kutta, 1902 CE, and Nikolai Zhukovsky, 1906 CE, on the lift of a wing from circulation.",
+   "Brihadaranyaka Upanishad 3.7.2.",
+   "Zhuangzi, chapter 1, 'Free and Easy Wandering'.",
+   "Richard Whitcomb, NASA, on winglets, 1970s CE."
+  ]
+ },
+ "playtest": {
+  "note": "Read as a parent and child in a city flat would use it, but not yet tried at home. The main test uses A4 paper, paper clips and tape, and a clear room or corridor at least 5 metres long. It uses no flame, no mains electricity and no hot water. Planes are thrown only along the length of the room, away from people and windows, never towards a face. Paper clips are small parts: collect them afterwards, and keep them away from children under 5.",
+  "main_investigation": "The Heavy Plane. Fold three identical dart planes from A4 paper, using the same folds, and tape over the nose so that it is blunt. Mark a launch line on the floor with tape and a measuring line along the room. Fly plane 1 with no clip, plane 2 with one paper clip on the nose, plane 3 with two clips on the nose. Throw each plane five times gently, then five times firmly, from the same line at shoulder height, aiming along the room. Mark where each lands and write down the middle distance for each case. Expect the gentle throw to make the clipped planes dive early, and the firm throw to let them fly nearly as far as the plain one. If a clipped plane dives even with a firm throw, slide the clips back a little along the body until it glides, because the weight has moved the balance forward. Then work out the glide ratio of your best throw from the height you let go and the distance it flew. Optional second test, for the hand-held card wing: hold a postcard bent into a gentle curve level in front of you and walk steadily along a clear corridor, tilting it a little and then more, and notice the push on your hand and the flutter when it is tilted too far. Never run, never walk backwards and never do this near people.",
+  "verify": [
+   "A sheet of A4 paper of 80 grams per square metre weighs about 5 grams, and a dart made from it has about 0.03 square metres of wing.",
+   "A 70 tonne airliner with about 122 square metres of wing has about 570 kilograms on each square metre.",
+   "Take-off speeds of big jets of about 260 to 290 kilometres per hour and runway runs of two to three kilometres.",
+   "The air at 3,300 metres, near Leh, is about three-quarters as thick as at sea level, and so speed must be about 16 percent higher.",
+   "A rough sum gives about 85 tonnes of air each second and a downward speed of about 8 metres per second, for a 70 tonne airliner at cruise.",
+   "A typical wing stalls at about 15 degrees of tilt, and the range is roughly 12 to 20 degrees.",
+   "Airliner glide ratio of about 17, a good sailplane of 40 or more, and a wandering albatross of about 20.",
+   "In 2001 CE an Airbus A330 glided about 120 kilometres from about 12 kilometres up to land in the Azores.",
+   "Cruise thrust of about 40,000 newtons for a 70 tonne airliner is about one-seventeenth of its weight.",
+   "Sarla Thakral earned a pilot's licence in India in 1936 CE flying a Gipsy Moth.",
+   "Lilienthal's book of 1889 CE, and the Wrights' wind tunnel of 1901 CE with about 200 wing shapes, and the flight of 17 December 1903 CE.",
+   "Charles Taylor built the Wrights' engine in 1903 CE.",
+   "Handley Page slots of 1919 CE, Lachmann's independent work, and Fowler's flap of 1924 CE.",
+   "Whittle patented a jet engine in 1930 CE, and von Ohain's engine flew in 1939 CE.",
+   "Gossamer Albatross crossed the English Channel on 12 June 1979 CE with pilot Bryan Allen and designer Paul MacCready, about 35 kilometres.",
+   "The heaviest flying birds weigh about 15 to 20 kilograms.",
+   "Adolf Busemann described the swept wing in 1935 CE and Robert T. Jones found it independently.",
+   "Mary Jackson became the first Black woman engineer at NASA in 1958 CE and worked in a supersonic tunnel.",
+   "Mukunda and colleagues at the Indian Institute of Science published a critical study of the Vymanika Shastra in 1974 CE, and the text was written down in the early 1900s CE.",
+   "Brihadaranyaka Upanishad 3.7.2 as the passage about the wind as a thread.",
+   "Zhuangzi, chapter 1, as the passage about the bird that needs deep wind.",
+   "A paper dart's glide ratio of about 4 or 5 is only an expectation, and each family should measure its own."
+  ],
+  "flashcard_words": [
+   "lift",
+   "drag",
+   "wing loading",
+   "angle of attack",
+   "stall",
+   "camber",
+   "flap",
+   "slat",
+   "glide ratio",
+   "thrust",
+   "propeller",
+   "winglet",
+   "upthrust",
+   "wind tunnel",
+   "shock wave",
+   "alula",
+   "thermal",
+   "density",
+   "square"
+  ]
+ }
+}

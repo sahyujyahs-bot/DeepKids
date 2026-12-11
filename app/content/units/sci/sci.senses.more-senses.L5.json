@@ -38,8 +38,8 @@
      "explanation": "He said that each kind of animal lives in a world shaped by the senses that animal has. He called this world an umwelt. A tick, a bee and a person share one place and live in three different worlds."
     },
     {
-     "who": "Jain thinkers, in the Tattvartha Sutra, chapter 2",
-     "explanation": "This text lists touch, taste, smell, sight and hearing, and counts the mind as a further organ. It teaches that living beings have from one up to five of these. This is an old and careful list, and modern biology finds many more."
+     "who": "Tolkappiyam, an ancient Tamil grammar, in its part on how living beings are grouped",
+     "explanation": "This old text groups living beings by how many senses they have, from one up to six, with touch first and the mind last. It is an old and careful list, and modern biology finds many more."
     }
    ],
    "art": "A gate drawn in a cell, with a small picture of light, a push and a chemical each trying a different gate, and one gate opening with a spark running along a nerve.",
@@ -510,27 +510,28 @@
   "read_aloud": true,
   "note": "A made-up story set on the Chennai coast. Mithra, Zainab Aunty and Selvi are imagined. What is real: olive ridley turtles nest on Chennai beaches in the cooler months and volunteers watch over the nests, hatchlings head for the brightest horizon and are confused by lights, some blind people click their tongues and use the echoes, and no one yet knows how adult turtles find their beach. What it is like to be a turtle is not known to anyone.",
   "text": [
-    "It was a February night on the beach at Neelankarai, and the only lights were the red lamps of the turtle walk. Mithra, who was nine, held the elbow of her neighbour Zainab Aunty, a retired physics teacher of seventy. Zainab Aunty had not seen since she was born. She walked with a cane in one hand and made small clicks with her tongue.",
-    "'Why do you click?' whispered Mithra.",
-    "'To listen to the beach,' said Zainab Aunty. 'Each click comes back from whatever is near. The dune comes back soon and sharp. The sea comes back as a wide soft hush. I know where the dune ends. I know that the volunteer ahead is standing still.'",
-    "Selvi, who led the walk, raised her hand. She was a college student with a red torch and a rope. 'Quiet, everyone. The nest has opened.'",
-    "The sand shook and fell in. A hundred turtles, each about as long as a matchbox, climbed out of one small hole and set off towards the sea. They moved in a crowd, flippers flicking, tiny and quick.",
-    "'How do they know the way?' whispered Mithra.",
-    "'They do not know about the sea,' Selvi said softly. 'They head for the brightest horizon. Over the water, the sky is a little lighter than over the land. And they go downhill. That is why we ask the tea stall to switch off its big lamp tonight.'",
-    "'So they find the sea by light,' said Zainab Aunty, 'and I find it by echo. Nobody gets the same beach.'",
-    "Mithra watched the stream of small shapes go. 'And when they are grown, how do they come back?'",
-    "'Some come back here,' said Selvi. 'Nobody is sure how. Scientists think the Earth's magnetic field may help them, as a compass and perhaps a kind of map. Smell may help too. We do not know.'",
-    "'A magnetic sense,' said Mithra. 'What does that feel like?'",
-    "Zainab Aunty laughed. 'Seventy years I have been asked what it is like not to see. I can tell you what I do. I can tell you the dune is two steps on my left. I cannot tell you what it is like, not really. And I think a turtle could not tell us about her field, even if she could talk. The honest thing for a scientist to say is, I can say what she does. I cannot say what it is like.'",
-    "She stopped and turned her face to the sea. 'Close your eyes, Mithra. Now point to the waves.' Mithra pointed. 'Open them.' The foam shone pale where her finger was aimed.",
-    "'It sounded as if it came from where it looked,' Mithra said.",
-    "'Your ears and your eyes agreed, so you never noticed that your brain was stitching them together. It does with light and sound what my clicks do with echoes. Both make one beach out of small pieces.'",
-    "Mithra shut her eyes again. Now she heard the hush of the sea and, under it, the dry whisper of small flippers on sand. 'It is a different beach with my eyes shut,' she said. 'It is the same beach,' said Zainab Aunty. 'You are only taking a different slice of it.'",
-    "One tiny turtle turned from the others and began to crawl towards the road, where a street lamp gleamed. Selvi did not touch her. She asked the stall owner, who stood nearby, to put out the last lamp. After a moment, the little turtle swung round and followed the others to the foam.",
-    "A wave lifted the last of them and took her. 'Out into the Bay of Bengal,' said Selvi. 'Nobody has followed one all the way and back.'",
-    "'In many years,' said Zainab Aunty, 'a grown female may crawl up this same beach. She will carry a picture of it that you cannot have and I cannot have. I would like to ask her what it was like.'",
-    "'What would she say?' asked Mithra.",
-    "'She could not tell us,' said Zainab Aunty. 'That is exactly why we have to be careful, when we tell stories for her.'"
+   "It was a February night on the beach at Neelankarai, and the only lights were the red lamps of the turtle walk. Mithra, who was nine, held the elbow of her neighbour Zainab Aunty, a retired physics teacher of seventy. Zainab Aunty had not seen since she was born. She walked with a cane in one hand and made small clicks with her tongue.",
+   "'Why do you click?' whispered Mithra.",
+   "'To listen to the beach,' said Zainab Aunty. 'Each click comes back from whatever is near. The dune comes back soon and sharp. The sea comes back as a wide soft hush. I know where the dune ends. I know that the volunteer ahead is standing still.'",
+   "Selvi, who led the walk, raised her hand. She was a college student with a red torch and a rope. 'Quiet, everyone. The nest has opened.'",
+   "The sand shook and fell in. A hundred turtles, each about as long as a matchbox, climbed out of one small hole and set off towards the sea. They moved in a crowd, flippers flicking, tiny and quick.",
+   "'How do they know the way?' whispered Mithra.",
+   "'They do not know about the sea,' Selvi said softly. 'They head for the brightest horizon. Over the water, the sky is a little lighter than over the land. And they go downhill. That is why we ask the tea stall to switch off its big lamp tonight.'",
+   "'So they find the sea by light,' said Zainab Aunty, 'and I find it by echo. Nobody gets the same beach.'",
+   "Mithra watched the stream of small shapes go. 'And when they are grown, how do they come back?'",
+   "'Some come back here,' said Selvi. 'Nobody is sure how. Scientists think the Earth's magnetic field may help them, as a compass and perhaps a kind of map. Smell may help too. We do not know.'",
+   "'A magnetic sense,' said Mithra. 'What does that feel like?'",
+   "Zainab Aunty laughed. 'Seventy years I have been asked what it is like not to see. I can tell you what I do. I can tell you the dune is two steps on my left. I cannot tell you what it is like, not really. And I think a turtle could not tell us about her field, even if she could talk. The honest thing for a scientist to say is, I can say what she does. I cannot say what it is like.'",
+   "She stopped and turned her face to the sea. 'Close your eyes, Mithra. Now point to the waves.' Mithra pointed. 'Open them.' The foam shone pale where her finger was aimed.",
+   "'It sounded as if it came from where it looked,' Mithra said.",
+   "'Your ears and your eyes agreed, so you never noticed that your brain was stitching them together. It does with light and sound what my clicks do with echoes. Both make one beach out of small pieces.'",
+   "Mithra shut her eyes again. Now she heard the hush of the sea and, under it, the dry whisper of small flippers on sand. 'It is a different beach with my eyes shut,' she said. 'It is the same beach,' said Zainab Aunty. 'You are only taking a different slice of it.'",
+   "One tiny turtle turned from the others and began to crawl towards the road, where a street lamp gleamed. Selvi did not touch her. She asked the stall owner, who stood nearby, to put out the last lamp. After a moment, the little turtle swung round and followed the others to the foam.",
+   "A wave lifted the last of them and took her. 'Out into the Bay of Bengal,' said Selvi. 'Nobody has followed one all the way and back.'",
+   "The red lamps burned low as the tide came in. The volunteers stood quietly for a moment longer, listening to the surf.",
+   "'In many years,' said Zainab Aunty, 'a grown female may crawl up this same beach. She will carry a picture of it that you cannot have and I cannot have. I would like to ask her what it was like.'",
+   "'What would she say?' asked Mithra.",
+   "'She could not tell us,' said Zainab Aunty. 'That is exactly why we have to be careful, when we tell stories for her.'"
   ],
   "epiphany": "Each being builds a picture of the world from the gates they have. A turtle follows light and perhaps a magnetic field, a blind teacher follows echoes, a girl follows foam and sound. Each picture is partial, and what a magnetic sense is like for a turtle is not known to anyone.",
   "ask": [
@@ -569,14 +570,14 @@
     "link": "The lesson shows signals arriving through the gates and a brain joining them. The sage points to a different kind of looking, at whoever is receiving the signals. Science does not yet have a way to look at that."
    },
    {
-    "source": "Kena Upanishad, chapter 1",
-    "teaching": "The text asks who sends the mind and who makes the eye see and the ear hear. It answers that what is behind the ear is the ear of the ear, and what is behind the eye is the eye of the eye.",
-    "link": "In the lesson, we found sensors and signals and a brain that builds one picture. The Kena asks the question that remains: who is it for? Science can follow the chain and cannot yet say."
+    "source": "Sabba Sutta, a discourse in the Samyutta Nikaya, an early Buddhist collection",
+    "teaching": "The Buddha is recorded as teaching that everything a person can know comes through six doors: the eye, the ear, the nose, the tongue, the body and the mind.",
+    "link": "In the lesson, we found sensors and signals and a brain that builds one picture from them. The discourse counts the mind as a door too. The question that remains is who or what receives the signals, and science cannot yet say."
    },
    {
-    "source": "Tattvartha Sutra, chapter 2, a Jain text by Umasvati, dated by historians between about the 2nd and 5th century CE",
-    "teaching": "The text counts the senses of living beings and teaches that every living being has at least one, touch, and that other beings have more, up to five, with the mind as a further organ.",
-    "link": "The lesson found many more senses than five, and some that we lack. It agrees with the Jain teaching that living beings are marked by their senses, and that none is without some way of sensing."
+    "source": "Tolkappiyam, an ancient Tamil grammar, the part on living beings, of uncertain date and often placed in the early centuries CE or earlier",
+    "teaching": "The text groups living beings by the number of senses, from one up to six, naming touch first and the mind last.",
+    "link": "The lesson found far more kinds of sensor than six, and some that people lack. The old Tamil list still holds the main point: every living being has some way of sensing the world."
    }
   ],
   "science": [
@@ -627,7 +628,7 @@
  "sources": {
   "founder": [
    "Founder's standing rules of 9 December 2026: non-human animals' senses without anthropomorphism, and say what science does not know",
-   "Roots teachings drawn from the Upanishads and Jain texts, as listed in the writer brief"
+   "Roots teachings drawn from an Upanishad, an early Buddhist discourse and an old Tamil grammar, as listed in the writer brief"
   ],
   "science": [
    "Kalmijn, A. J. (1971), The electric sense of sharks and rays, Journal of Experimental Biology",
@@ -674,7 +675,7 @@
    "MacIver's robotic knifefish, the compass belt study, and the matsya yantra in old Indian texts (name, text and date uncertain).",
    "Vine and Matthews 1963; last magnetic reversal about 780,000 years ago; Mrosovsky's hatchling tests; Simner 2006 figure of about 4 in 100.",
    "Bem 2011 and the failed replications; Papi and Gagliardo's work on pigeons and smell.",
-   "Katha Upanishad 2.1.1, Kena Upanishad chapter 1 and the Tattvartha Sutra chapter 2 and its dating."
+   "Katha Upanishad 2.1.1; the Sabba Sutta in the Samyutta Nikaya (the six doors); the Tolkappiyam on living beings grouped by senses (the part, the one to six grouping and the dating)."
   ],
   "flashcard_words": [
    "sense",
