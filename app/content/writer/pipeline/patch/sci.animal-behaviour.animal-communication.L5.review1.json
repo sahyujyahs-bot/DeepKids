@@ -1,0 +1,1266 @@
+{
+ "unit": "sci.animal-behaviour.animal-communication.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A Japanese tit has one call that means 'look out' and another that means 'come here', and when she joins them the other tits do both. Marmoset monkeys, dolphins and elephants use calls that work like names. Sperm whales build click patterns from parts, and honeybees dance a message about a faraway place. Scientists find out what a call means by playing it back, and whether any of this is 'language' is still argued."
+  },
+  {
+   "op": "set",
+   "path": "summary.art",
+   "value": "A small black-and-white Japanese tit on a branch with two sound-wave shapes joined by a plus sign, one beside a pair of watching eyes and one beside an arrow pointing to her."
+  },
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "Many animals give calls that carry information about the world, such as which predator is near. Some go further. They join two calls to make a third message, and the listeners understand the new message the first time they hear it. In this lesson you will meet the birds, monkeys, bees and whales that do this. You will learn how scientists test what a call means, and you will run the same kind of test with people at home. Smell, colour and touch messages are in the Class 4 lesson on how animals send messages. Barks, purrs and birdsong are in the Class 2 lesson."
+  },
+  {
+   "op": "insert",
+   "list": "outcomes",
+   "after": "end",
+   "item": "Describe how a honeybee's dance points to far-away food, and what apes taught human signs have shown."
+  },
+  {
+   "op": "insert",
+   "list": "outcomes",
+   "after": "end",
+   "item": "Say what science can measure about a call, and what it cannot yet tell us about the one who calls."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "Many alarm calls are not just cries of alarm. They carry information. Gunnison's prairie dogs, small burrowing animals in North America, give different alarm calls for a hawk, a dog, a coyote and a person. Their calls also seem to change with the colour of a person's shirt. Japanese tits give one alarm call for crows and a different one for snakes. Scientists call this a referential call, because the call refers to something. We cannot know what the caller feels or pictures. We can only show that the call matches one kind of thing, and that listeners act as if they know what it is."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples",
+   "value": [
+    "Prairie dogs called differently for a blue shirt and a yellow shirt, but not for green and yellow.",
+    "A Japanese tit gives her snake call only for snakes, and other tits then pay more attention to snake-shaped things.",
+    "Campbell's monkeys in West Africa give a 'krak' call for leopards."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives",
+   "value": [
+    {
+     "who": "Toshitaka Suzuki and his team",
+     "explanation": "The tits are reading two meanings and an order rule, which is a simple syntax."
+    },
+    {
+     "who": "Researchers who asked whether the tits had simply learned ABC-D as one whole sound",
+     "explanation": "This was a fair worry, because ABC-D is a natural call. Suzuki's next test, in the next idea, was built to answer it."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "To check whether tits read each part, Suzuki needed a combination they had never heard. Japanese tits feed in mixed flocks with willow tits. The willow tit's 'come here' call sounds different and is called 'tää'. In 2017 Suzuki played Japanese tits a new mix, ABC-tää. Twelve of fourteen tits scanned around and came within two metres of the speaker. When he played tää-ABC, only two of fourteen came that close. Neither mix happens in the wild, so the tits had never heard it. They seem to have read the parts, and applied their own order rule to another species' word."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives",
+   "value": [
+    {
+     "who": "Toshitaka Suzuki, Michael Griesser and David Wheatcroft",
+     "explanation": "This shows the tits read each part and the order, the way you understand a new sentence."
+    },
+    {
+     "who": "Philippe Schlenker and colleagues, linguists",
+     "explanation": "The tits may be treating the two calls as separate messages from one caller, with no combining rule. Fourteen birds per test is also a small number, so the test should be repeated."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.art",
+   "value": "A Japanese tit with a black cap and a plain brown willow tit on the same branch, each with a different sound-wave shape, joined in the middle."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "Joined calls are turning up in many animals. Southern pied babblers in southern Africa join an alert call and a recruitment call when a ground predator is near. The group then gathers to mob. Campbell's monkeys add an 'oo' ending to some alarm calls, which changes 'leopard' into a wider 'predator'. In 2025 Mélissa Berthet followed wild bonobos in the Kokolopori forest in the Congo. She and her team found that each of seven common call types appears in at least one meaningful combination. In three of these, one call seems to change the meaning of the other, not just add to it. Scientists argue about how close this is to grammar."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples",
+   "value": [
+    "Pied babblers: alert plus recruitment gives 'come and mob'.",
+    "Campbell's monkeys: 'krak' means leopard, 'krak-oo' means a wider predator.",
+    "Bonobos: three combinations where one call changes the other's meaning."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives",
+   "value": [
+    {
+     "who": "Mélissa Berthet and her team, who studied the bonobos",
+     "explanation": "Bonobos have combinations where one part changes the other, which was once thought to be only human."
+    },
+    {
+     "who": "Andreas Wartel and colleagues, who re-checked the maths in 2026",
+     "explanation": "The bonobo meanings were worked out from what was happening around the calls, not from playback tests. They say the method can find patterns that are not there, so the result is not settled."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "People call each other by name. Some non-human animals do something like it. Each bottlenose dolphin develops a signature whistle when young. In 2013 Stephanie King and Vincent Janik played wild dolphins off Scotland a copy of their own whistle, and they whistled back. They did not answer other whistles. In 2024 a team in Israel led by David Omer recorded marmoset monkeys in a lab. They found that marmosets use 'phee' calls to address one particular family member, and a marmoset answers more consistently when the call is for her. Family members use similar calls for the same individual, so the labels seem to be learned. In Kenya, a team led by Mickey Pardo found that wild African elephants answered rumbles first addressed to them, more than rumbles meant for others."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples",
+   "value": [
+    "A dolphin answers a copy of her own whistle.",
+    "Marmosets answer more consistently to calls aimed at them.",
+    "Elephants in Kenya reacted more to rumbles first addressed to them."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives",
+   "value": [
+    {
+     "who": "David Omer, who led the marmoset study",
+     "explanation": "Marmosets label each other, which suggests naming may be older than people."
+    },
+    {
+     "who": "Daniel Takahashi, a marmoset researcher in Brazil",
+     "explanation": "To show the labels are learned, we would need to see marmosets that did not know a label before joining a group, and then learn it."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Sperm whales talk in codas, short patterns of clicks. Scientists had sorted them by rhythm, meaning the pattern of gaps, and tempo, meaning how long the whole coda lasts. In 2024 a team from Project CETI, led by Pratyusha Sharma, looked at nearly 9,000 codas from whales near the island of Dominica. They found two more features. One is rubato, a smooth stretching or squeezing of the coda, which whales often match with each other. The other is an ornament, an extra click added at the end. Mixing these four features gives far more kinds of coda than sorting by rhythm alone. Nobody yet knows what any coda means."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples",
+   "value": [
+    "Rhythm: the pattern of gaps between clicks.",
+    "Tempo: how long the whole coda lasts.",
+    "Rubato: a coda stretched or squeezed in time.",
+    "Ornament: an extra click added at the end."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.perspectives",
+   "value": [
+    {
+     "who": "Pratyusha Sharma and the Project CETI team",
+     "explanation": "Sperm whales build codas from a small set of features, much like we build words from a small set of sounds."
+    },
+    {
+     "who": "The Project CETI team itself, in its own cautions",
+     "explanation": "They say they have found structure, not meaning, so 'alphabet' is a comparison and not a proven fact. The new features may carry timing or something else."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.art",
+   "value": "A sperm whale with four rows of dots above her head, each row showing a different way the clicks can change."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.concept",
+   "value": "Learned calls: dialects, and who to listen to"
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Sperm whale families of females and their young live in clans that can share the same sea and never mix. In 2022 Taylor Hersh and a large team studied more than 23,000 codas from 23 places in the Pacific and found seven clans. Each clan has identity codas that mostly its own members use. Where two clans share waters, their identity codas are even more different. Scientists think the codas work like a flag, telling other whales which clan a whale belongs to. Learning shapes listening too. In southern India, Uma Ramakrishnan and Robert Coss played bonnet macaques the alarm calls of langurs and sambar deer. Adult macaques in forests, where they meet these animals, knew the calls. Macaques in a city did not."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples",
+   "value": [
+    "Seven sperm whale clans in the Pacific, and every clan has identity codas.",
+    "Clans sharing waters have the most different identity codas.",
+    "Bonnet macaques in southern India learn to recognise the alarm calls of other species that live near them."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives",
+   "value": [
+    {
+     "who": "Taylor Hersh and the team who studied the clans",
+     "explanation": "Identity codas are symbols of belonging, which is a kind of culture."
+    },
+    {
+     "who": "Whale scientists who ask for playback tests",
+     "explanation": "We should not call this a symbol until we know what whales do on hearing another clan's coda. Those tests are still needed."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.context",
+   "value": "Calls carry more than danger and names. They can carry who you are, and listeners learn which calls to trust."
+  },
+  {
+   "op": "insert",
+   "list": "explanations",
+   "after": 6,
+   "item": {
+    "concept": "Bees dance a message about a place far away",
+    "status": "idea",
+    "description": "Honeybees give a message with movement, not sound, and it is about a place that is not here. A bee who has found flowers returns to the nest and dances. In the waggle part she runs forward, shaking her body from side to side. The direction of the run tells the bees who follow where the food is, measured from the Sun. A longer waggle means farther flowers. Karl von Frisch decoded this over many years and shared a Nobel Prize in 1973. India has several dancing honeybees. The little dwarf bee dances on the flat top of her open comb and points straight at the food. In Bangalore, researchers found that each species has its own distance dialect. The giant bee's waggle grows slowest with distance, and the Asian honeybee's grows fastest.",
+    "examples": [
+     "The longer the waggle, the farther the flowers.",
+     "Dwarf honeybees dance on the flat top of the comb and point straight at the food.",
+     "Giant honeybees dance on a hanging comb and show direction as an angle from straight up."
+    ],
+    "perspectives": [
+     {
+      "who": "Karl von Frisch",
+      "explanation": "The dance gives direction and distance, so it is a message about a place that is not here."
+     },
+     {
+      "who": "Adrian Wenner and others in the 1960s",
+      "explanation": "Bees may find food mostly by smell, not by reading the dance. Later work supported von Frisch, though the argument shaped how the dance was tested."
+     }
+    ],
+    "art": "A honeybee dancing on a comb, running forward and shaking her body, with other bees following close behind her.",
+    "context": "Calls so far were about things nearby. This idea is about a message for a place far away, which is one feature of language."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "explanations",
+   "after": 8,
+   "item": {
+    "concept": "Teaching apes human signs: what it showed and what it left open",
+    "status": "debated",
+    "description": "Another way to ask the language question is to teach a non-human animal our language. From the late 1960s Beatrix and Allen Gardner taught a young chimpanzee, Washoe, signs from American Sign Language. Herbert Terrace later studied more than 19,000 sign combinations from a chimpanzee named Nim. He found that most followed a teacher's signs, so they did not show sentences. Sue Savage-Rumbaugh worked with Kanzi, a bonobo who used symbol boards and came to follow many spoken English requests, even new ones. These animals learned a human system. That does not tell us what their own calls mean.",
+    "examples": [
+     "Washoe learned signs from American Sign Language.",
+     "Nim's signs were often prompted by his teachers' signs.",
+     "Kanzi followed new spoken requests such as 'put the pine needles in the refrigerator'."
+    ],
+    "perspectives": [
+     {
+      "who": "Sue Savage-Rumbaugh and colleagues",
+      "explanation": "Kanzi understood new spoken sentences about as well as a child of about two. Apes raised among speakers can learn something close to language."
+     },
+     {
+      "who": "Herbert Terrace and others",
+      "explanation": "Nim's results did not show real sentences, and Kanzi's grammar is still questioned. A fairer test listens to apes' own calls, as with the wild bonobos."
+     }
+    ],
+    "art": "A bonobo pointing at a board of symbols while a woman beside him holds a small toy, in a forest clearing.",
+    "context": "This is the other route to the big question: teach an animal our system, instead of listening to theirs."
+   }
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "In 1960 the American linguist Charles Hockett listed features of human language. Three matter most here. Language can talk about things that are not present, which is called displacement. Language can make new messages from old parts, which is called productivity. And language is learned from others, not just inborn. Tits, babblers and bonobos show some productivity. Marmosets and dolphins learn labels. Honeybees dance about food that is far away. But no other animal has yet been shown to have all the features at once, or to build long sentences inside sentences, as people do."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives",
+   "value": [
+    {
+     "who": "Noam Chomsky and linguists who follow him",
+     "explanation": "Human language is a different kind of thing, because people build sentences inside sentences without limit."
+    },
+    {
+     "who": "Animal-communication researchers such as Con Slobodchikoff and Toshitaka Suzuki",
+     "explanation": "Language is many features, and other animals share some of them, so it is a matter of degree."
+    },
+    {
+     "who": "Researchers who ask a different question",
+     "explanation": "'Do they have language?' may be the wrong question. We can ask instead what each species' calls do for them, in their own lives."
+    }
+   ]
+  },
+  {
+   "op": "insert",
+   "list": "explanations",
+   "after": "end",
+   "item": {
+    "concept": "What we cannot know from outside",
+    "status": "debated",
+    "description": "Everything in this lesson comes from what animals do after a sound. Scientists can measure the call, the order and the listener's move. They cannot measure what it is like to make or hear a call. Science has no test for that yet, so 'we do not know' is the honest answer for a bird, a monkey or a whale. People are animals too, and share many senses with other animals. Several Indian traditions hold that awareness is not only in people. Saying 'the tit acts as if she knows there is a snake' is a claim about what she does. It does not claim to know what she feels.",
+    "examples": [
+     "A fair test can show that tits come closer to ABC-D.",
+     "No test yet shows what hearing ABC-D is like for a tit.",
+     "A call that works like a name does not tell us how a marmoset feels about the one named."
+    ],
+    "perspectives": [
+     {
+      "who": "Researchers who stay with behaviour",
+      "explanation": "Only what listeners do can be tested, so we should say only that."
+     },
+     {
+      "who": "Several Indian traditions, including Advaita Vedanta",
+      "explanation": "Awareness is not only human. Other animals may well have inner lives, even if no test can show them yet."
+     }
+    ],
+    "art": "A Japanese tit on a branch with a ring of open space around her, and a researcher far away with binoculars and a notebook.",
+    "context": "This closes the lesson by saying plainly where measuring stops."
+   }
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "In tests with video screens, male chickens gave one alarm call to a hawk shape overhead and another to a raccoon on the ground. Hens who heard the calls reacted differently to each."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.text",
+   "value": "Meerkats give alarm calls that tell how urgent a danger is."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Marta Manser found that meerkat alarm calls change with the kind of predator and with how urgent the danger is. Listeners escape differently for each, with stronger escapes for urgent calls."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "Prairie dogs give different calls for a hawk, a dog and a person. Tits give one call only for snakes, and listeners then pay more attention to snake-shaped things."
+  },
+  {
+   "op": "insert",
+   "list": "challenging",
+   "after": "end",
+   "item": {
+    "claim": "A call that works like a name or a word shows that an animal thinks and feels as people do.",
+    "who": "Some news stories and some readers.",
+    "for": "The calls act like names and words, and listeners answer them.",
+    "against": "Tests show what listeners do. They do not show what it is like to call or to listen.",
+    "status": "debated",
+    "context": "The honest position is that science can describe what animals do with calls. What it is like for them is not yet something we can test."
+   }
+  },
+  {
+   "op": "set",
+   "path": "big_questions.3.hint",
+   "value": "Think about what a whale might notice and do if a boat sent her sounds she could not place."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.0.hint",
+   "value": "Think about what you do when you hear a new sentence for the first time. Science cannot yet say what it is like for a bird."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Gunnison's prairie dogs live in big colonies of burrows in the dry grasslands of the western United States. When a predator comes, they stand up and give alarm calls, and the colony dives underground. For a long time people assumed these calls simply meant 'danger!' From the mid-1980s the American biologist Con Slobodchikoff began recording them. He and his team walked through colonies themselves, and recorded the calls for hawks, dogs, coyotes and people. The calls for each predator had a different structure. Then the team tried something stranger. Different people walked through the same colony, and the calls changed with each person's shape and clothes. In a later test, three women of about the same size walked through wearing blue, green and yellow shirts. The calls for the blue shirt and the yellow shirt were clearly different. The calls for green and yellow were not, which fits what prairie dogs can see. This suggested that the calls carry a description of a predator, not just a warning."
+  },
+  {
+   "op": "set",
+   "path": "story.text",
+   "value": [
+    "Behind Ammamma's kitchen in Thrissur there was a strip of red earth, a heap of dry leaves, and seven brown birds who were never quiet.",
+    "'Kariyilakkili,' said Ammamma, pouring rice water onto the soil. 'Leaf birds. They talk all day, like my sisters.'",
+    "Anjali was ten, and she had a new phone with a voice recorder. She decided to find out what the leaf birds talked about.",
+    "For three mornings she sat on the back step with a notebook. She wrote down every sound she could tell apart. There was a soft 'chik-chik' when they turned over leaves. There was a harsh rattle, 'kek-kek-kek-kek', when a crow landed on the wall. And there was a rising 'kwee?' that one bird gave when she hopped away from the others.",
+    "After a 'kwee?', the other babblers always hopped towards her.",
+    "'Kwee means come here,' Anjali wrote. 'Kek means look out.'",
+    "On the fourth morning, a long brown rat snake slid out from under the woodpile.",
+    "Anjali froze. The babblers did not. One of them gave a sound Anjali had not written down yet. It started as the rattle and ended as the question. 'Kek-kek-kek-kwee? Kek-kek-kek-kwee?'",
+    "Every babbler in the garden came. They hopped round the snake in a ring, calling loudly and flicking their wings, until the snake slid back under the wood.",
+    "'Ammamma!' Anjali ran into the kitchen. 'They joined two words! Look out, and come here. Look out, come here! That means come and fight the snake!'",
+    "Ammamma wiped her hands. 'How do you know they did not just make a new noise for snakes?'",
+    "Anjali opened her mouth and shut it again. That was a good question.",
+    "That night she read about a scientist in Japan who had asked the same question about small birds called tits. He had played the two calls joined together from a hidden speaker, and the tits did both things. Then he played them the wrong way round, come here then look out. The tits mostly ignored it.",
+    "'If they were just one new noise,' Anjali said slowly, 'the backwards one would be a different noise, and they would not know it at all. But if the order matters, they must be listening to the parts.'",
+    "'So test it,' said Ammamma.",
+    "Anjali did not want to frighten the babblers by playing snake calls all day. So she asked her teacher, who said a careful scientist would play each sound only once to each group, and keep the tests short.",
+    "On Sunday she hid her phone under a coconut shell and played the joined call once, kek then kwee. Four babblers hopped straight to the shell and peered at it, calling. The next Sunday she played kwee then kek. Two babblers looked up. None came close.",
+    "It was only two Sundays and one family of birds. Anjali knew that was not enough to be sure. But she wrote it down carefully anyway, with the date, the time and what each bird did.",
+    "'What will you do with it?' Ammamma asked.",
+    "'Send it to someone who studies birds,' said Anjali. 'Maybe nobody has tested our babblers yet.'",
+    "Ammamma looked out at the seven brown birds, turning over leaves and chattering. 'All these years,' she said, 'I only heard noise.'",
+    "'Me too,' said Anjali. 'Now I think the order might matter. And I can only say what they do. I cannot say what it is like to be a babbler.'"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "Anjali, her grandmother and the house in Thrissur are imagined. Jungle babblers are real and very common in Kerala, where people call them kariyilakkili. They live in noisy groups, and they do mob snakes. Their call combinations have not yet been tested the way pied babbler calls were tested in southern Africa, so the story imagines what such a test might find."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.fair_test",
+   "value": "Use the same two signals for everyone, at the same loudness. Teach all listeners together, the same way. Each listener hears only one of the two orders, once, chosen by a coin toss. The watcher is not in the room. She later watches a silent phone video of each listener, in a shuffled order, so she cannot tell which order was played."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials",
+   "value": [
+    {
+     "item": "a whistle, or a steel spoon and plate to clang",
+     "qty": 1,
+     "buy": "b-whistle"
+    },
+    {
+     "item": "a coin for choosing the order",
+     "qty": 1,
+     "buy": "b-coin"
+    },
+    {
+     "item": "a phone with a camera and stopwatch, propped on a shelf",
+     "qty": 1
+    },
+    {
+     "item": "a notebook and pencil",
+     "qty": 1,
+     "buy": "b-notebook"
+    },
+    {
+     "item": "listeners from the family, building or friends (eight or more is best)",
+     "qty": 8
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "Do this indoors or in a safe garden, never near a road. Keep the whistle soft, and do not blow it close to anyone's ears. Film only people who agree, keep the clips private, and delete them afterwards."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.record",
+   "value": "The watcher fills in the yes/no and seconds columns from the silent clips. Seconds are counted from the moment the sound was played, which is always 10 seconds after the clip starts. Only afterwards does the signaller add the order column from her own list. Count how many in each group did both actions, then compare. If you can find only six listeners, test three and three anyway, and say that your test is small."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.setup",
+   "value": [
+    {
+     "caption": "1. Teach everyone the two signals together: a clap means 'look around the room', and a soft whistle means 'come to me'. Never play them together.",
+     "art": "A child clapping once while cousins look around a room, and then whistling while they walk towards her."
+    },
+    {
+     "caption": "2. Prop a phone on a shelf to film only the listener. Listeners wait in another room and do not talk about the test.",
+     "art": "A phone leaning on a bookshelf, pointing at a chair, with a doorway to a second room behind."
+    },
+    {
+     "caption": "3. The signaller tosses the coin out of sight, starts the video, hides behind a curtain and plays the chosen order once after ten seconds.",
+     "art": "A child behind a curtain blowing a whistle, with a coin and a small list of orders beside her."
+    },
+    {
+     "caption": "4. Later the watcher watches each clip with the sound off, fills in the table, and then the orders are added and compared.",
+     "art": "A girl watching a phone with the sound off, beside two columns of ticks headed CW and WC."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.do",
+   "value": "Teach all the listeners together for about five minutes: clap, and everyone looks around. Whistle, and everyone walks to the signaller. Do each three times, in a mixed order. Then listeners wait in another room."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Bring in one listener at a time. The signaller tosses the coin out of sight: heads is clap then whistle (CW), tails is whistle then clap (WC). If one order already has four listeners, the next listener gets the other. The listener sits down and is told nothing. The signaller starts the video, hides, counts ten seconds, and plays the order once. Stop the video after 30 seconds. Each listener takes about a minute and a half."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.say",
+   "value": "Play it only once. A second time would be a different test. The watcher is not in the room."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.check",
+   "value": {
+    "t": "mcq",
+    "q": "Why does the watcher see the clips with the sound off?",
+    "options": [
+     "So the test takes less time",
+     "So the listener cannot hear the whistle",
+     "So she cannot tell which order was played, and her hopes cannot change what she writes"
+    ],
+    "a": 2,
+    "why": "If the watcher knows the order, she might count a small movement as 'coming' because she expects it. Not knowing keeps the record fair."
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "Watch each clip with the sound off, in a shuffled order, and fill in the table. Then add the order from the signaller's list. Count how many listeners did both actions in each group. Write the two numbers side by side. Ask: did the order change what people did?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.materials",
+   "value": [
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a wooden or steel table top",
+     "qty": 1
+    },
+    {
+     "item": "four pattern cards drawn by hand with dots",
+     "qty": 4,
+     "buy": "b-cards"
+    },
+    {
+     "item": "a notebook",
+     "qty": 1,
+     "buy": "b-notebook"
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.check",
+   "value": {
+    "t": "mcq",
+    "q": "What did the Project CETI team find that whales do with the timing of a coda?",
+    "options": [
+     "They stretch and squeeze codas, and often match each other",
+     "They keep it the same every time",
+     "They never change it"
+    ],
+    "a": 0,
+    "why": "Whales stretch or squeeze codas in time. Scientists called this rubato."
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.say",
+   "value": "This is only a small home model of how rhythm and speed can be told apart. It does not show what whales do or what a coda means."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.do",
+   "value": "Count right answers out of eight for each round. A listener who guesses will get about two of eight right. Ask which patterns got mixed up, and why."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials",
+   "value": [
+    {
+     "item": "a whistle, or just your own whistling",
+     "qty": 1,
+     "buy": "b-whistle"
+    },
+    {
+     "item": "paper and coloured pens",
+     "qty": 1,
+     "buy": "b-pens"
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.your_turn",
+   "value": "Draw your code chart. Teach it to someone, then play three messages and see if they understand them. Write which message was hardest, and why. Test it only in a safe place. A code never replaces a grown-up watching children near a road."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.setup",
+   "value": [
+    {
+     "caption": "1. Day 1: record one call, and write down what the birds were doing as they called.",
+     "art": "A child at a window holding a phone towards crows on a wire."
+    },
+    {
+     "caption": "2. Days 2 and 3: play the call back at a low volume and watch for two minutes.",
+     "art": "A phone on a window ledge playing sound, with a notebook open beside it."
+    },
+    {
+     "caption": "3. Keep every play in the table, the quiet ones too.",
+     "art": "A notebook page with a table of days, sounds played and what the birds did."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "projects.0.safety",
+   "value": "Play the sound softly and only a few times. Watch from a window or doorway and keep off ledges. Do not play to birds that are at a nest. If the birds fly off each time, stop and try on another day. If no birds visit on a day, write that down too: it is a result."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items",
+   "value": [
+    {
+     "f": "A Japanese tit gives a special call when she sees a snake, and other tits then pay more attention to snake-shaped things.",
+     "b": "Word. One call, one meaning: snake."
+    },
+    {
+     "f": "A Japanese tit gives 'look out' and then 'come here' when she sees a predator she can mob.",
+     "b": "Mix. Joined, the two calls mean 'come and mob'. The swapped order gets much less response."
+    },
+    {
+     "f": "A wild bottlenose dolphin whistles back when she hears a copy of her own signature whistle.",
+     "b": "Name. Each dolphin develops her own signature whistle when young."
+    },
+    {
+     "f": "In a lab, a marmoset gives a slightly different 'phee' call to each family member.",
+     "b": "Name. A marmoset family shares the labels, so the labels seem to be learned."
+    },
+    {
+     "f": "A sperm whale adds an extra click at the end of a coda.",
+     "b": "Mystery. Scientists call it an ornament, but nobody knows what it means."
+    },
+    {
+     "f": "A Campbell's monkey says 'krak' for a leopard, but 'krak-oo' for a wider kind of danger.",
+     "b": "Mix. Adding 'oo' widens the meaning, like an ending on a word."
+    },
+    {
+     "f": "A pied babbler in southern Africa joins an alert call and a recruitment call when a ground predator is near.",
+     "b": "Mix. The group gathers round and mobs the predator."
+    },
+    {
+     "f": "A Gunnison's prairie dog gives a different alarm call for a hawk and for a dog.",
+     "b": "Word. Each call matches one kind of predator."
+    },
+    {
+     "f": "Sperm whales in one clan share codas that other clans rarely use.",
+     "b": "Mystery, in part. Identity codas seem to mark which clan a whale belongs to, but what a whale does on hearing another clan's coda is still to be tested."
+    },
+    {
+     "f": "A humpback whale sings a long song that changes over the years.",
+     "b": "Mystery. A song can spread from one group of whales to another, but nobody knows what it means."
+    },
+    {
+     "f": "In Kenya, an elephant answers a rumble first addressed to her, but not one addressed to another elephant.",
+     "b": "Name. Elephants seem to use name-like calls that do not copy the other elephant's own voice."
+    },
+    {
+     "f": "In the Congo, a wild bonobo joins two calls, and the joined call means more than the two meanings added.",
+     "b": "Mix. Berthet and colleagues found three such combinations in 2025, and other scientists are re-checking the method."
+    },
+    {
+     "f": "A crow gives harsh calls when an owl roosts nearby by day.",
+     "b": "Word. Other crows come to mob the owl."
+    },
+    {
+     "f": "A koel calls 'ku-oo' again and again in the breeding season, each call higher than the last.",
+     "b": "Mystery, in part. Males call to claim space and attract mates, but what each rise in pitch tells a listener is not well known."
+    },
+    {
+     "f": "A bonnet macaque in a southern Indian forest hears a sambar deer's alarm call and scans the surroundings.",
+     "b": "Word, understood across species. Adult forest macaques knew the calls of langurs and sambar, but city macaques did not."
+    },
+    {
+     "f": "A prairie dog calls differently when a woman wears a blue shirt than when she wears a yellow one.",
+     "b": "Word, with detail. The call seems to carry a description of the predator."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0.opts",
+   "value": [
+    "A cry that is just louder when the bird is scared",
+    "A cat purring on a lap",
+    "A tit's call given only for snakes"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.1.opts",
+   "value": [
+    "Come here",
+    "Look out",
+    "Food here"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.1.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5.items",
+   "value": [
+    [
+     "a prairie dog's hawk call",
+     "One meaning"
+    ],
+    [
+     "a dolphin's signature whistle",
+     "A name"
+    ],
+    [
+     "a tit's ABC-D",
+     "A mix"
+    ],
+    [
+     "a monkey's 'krak-oo'",
+     "A mix"
+    ],
+    [
+     "a marmoset's phee call to her sister",
+     "A name"
+    ],
+    [
+     "a chicken's alarm call for a hawk overhead",
+     "One meaning"
+    ]
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.p",
+   "value": "Scientists have found patterns in sperm whale codas, but not yet what the codas mean."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.a",
+   "value": true
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.why",
+   "value": "True. They have found patterns, such as rubato and ornament, but not meanings."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.opts",
+   "value": [
+    "An extra click at the end",
+    "The number of clicks",
+    "Stretching or squeezing a coda in time"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.opts",
+   "value": [
+    "To widen the meaning to a wider kind of danger",
+    "To make it louder",
+    "To make the call shorter"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.p",
+   "value": "Why do Campbell's monkeys add 'oo' to 'krak'?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.why",
+   "value": "'Krak' means leopard. 'Krak-oo' means a wider predator, a wider meaning."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7",
+   "value": {
+    "t": "write",
+    "p": "One bird flew away after you played a recording once. Why is that not enough to say what the call means?",
+    "lines": 2,
+    "a": "The bird might have flown anyway. You need many plays and a different sound played the same way to compare.",
+    "why": "A strong answer asks for repeats and a comparison sound.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9",
+   "value": {
+    "t": "count",
+    "p": "Scientists studied about 23,000 codas from 23 places. About how many codas per place, on average?",
+    "a": "Roughly 1,000 codas",
+    "why": "23,000 divided by 23 is 1,000.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.opts",
+   "value": [
+    "Marmosets are small",
+    "Family members use similar labels for the same marmoset",
+    "Marmosets live in trees"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.opts",
+   "value": [
+    "Displacement",
+    "Productivity",
+    "Mobbing"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.opts",
+   "value": [
+    "Play her own whistle",
+    "Count her whistles",
+    "See if she gives another dolphin's whistle when that dolphin is missing"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz",
+   "value": [
+    {
+     "t": "mcq",
+     "p": "What does a referential call do?",
+     "opts": [
+      "Shows how loud an animal can be",
+      "Calls a mate",
+      "Points to one kind of thing in the world",
+      "Copies another animal's voice"
+     ],
+     "a": 2,
+     "why": "A referential call matches one kind of thing, such as a snake.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Japanese tits heard 'look out, come here'. What did they do?",
+     "opts": [
+      "Looked around and came closer",
+      "Only looked around",
+      "Flew away at once",
+      "Only came closer, without looking"
+     ],
+     "a": 0,
+     "why": "They did both, which is what ABC-D asks.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why was ABC-tää a strong test?",
+     "opts": [
+      "It was very loud",
+      "It was played at night",
+      "It was recorded from the same tit species",
+      "The tits had never heard that mix, so it could not be a learned whole sound"
+     ],
+     "a": 3,
+     "why": "A new combination cannot have been learned as a whole sound.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "In a playback experiment, what do scientists measure?",
+     "opts": [
+      "The weather",
+      "What listeners do after the sound",
+      "The size of the speaker",
+      "How many speakers there are"
+     ],
+     "a": 1,
+     "why": "The meaning of a call is judged from listeners' responses.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "What do marmosets use their phee calls for, according to the 2024 study?",
+     "opts": [
+      "To label particular family members",
+      "To find fruit",
+      "To warn of rain",
+      "To warn of snakes"
+     ],
+     "a": 0,
+     "why": "Marmosets used phee calls to address particular individuals.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A dolphin's signature whistle is...",
+     "opts": [
+      "the same for all dolphins",
+      "only made by mothers",
+      "a sound only heard at night",
+      "developed by each dolphin when young"
+     ],
+     "a": 3,
+     "why": "Each dolphin develops her own whistle.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "What did scientists find in sperm whale codas in 2024?",
+     "opts": [
+      "Their exact meanings",
+      "That codas are random",
+      "Features that combine, like rubato and ornament",
+      "How many whales live in the sea"
+     ],
+     "a": 2,
+     "why": "They found combinable features, but not meanings.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "In the Two-Call Code Test, why toss a coin to choose the order?",
+     "opts": [
+      "To make it quicker",
+      "So the choice is fair and not picked by us",
+      "Because coins are noisy",
+      "To give the winner a prize"
+     ],
+     "a": 1,
+     "why": "A coin toss stops us from choosing what we hope to see.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "What is displacement?",
+     "opts": [
+      "Moving house",
+      "Calling loudly",
+      "Making a new call by joining two",
+      "Talking about things not here or not now"
+     ],
+     "a": 3,
+     "why": "A bee's dance about far-off flowers is one example.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Which statement do most scientists agree with today?",
+     "opts": [
+      "Some animals join calls, but it is argued whether this is grammar",
+      "No animal joins calls",
+      "All animals have full language",
+      "Only birds join calls"
+     ],
+     "a": 0,
+     "why": "The joining is agreed. Whether it is grammar is argued.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Prairie dogs gave different calls for blue and yellow shirts. What does this suggest?",
+     "opts": [
+      "Prairie dogs like yellow",
+      "Shirts make hawks come",
+      "Their calls can carry a description of what a predator looks like",
+      "Prairie dogs cannot see colour at all"
+     ],
+     "a": 2,
+     "why": "The calls seem to carry a description, though what the callers feel is not known.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "One bird flew away after a recording was played once. Why is that not enough to say what the call means?",
+     "opts": [
+      "Recordings are too quiet to count",
+      "The bird might have flown anyway, so a different sound played the same way is needed to compare",
+      "Birds only react to sounds from people",
+      "Only birds that stay are counted"
+     ],
+     "a": 1,
+     "why": "A fair test needs repeats and a comparison sound.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A tit comes closer when she hears a call. Which statement does science support?",
+     "opts": [
+      "The tit is happy to see her flock",
+      "The tit has no inner life at all",
+      "The tit acts as if she understands the call, but what hearing it is like for her is not known",
+      "Tits feel exactly what people feel"
+     ],
+     "a": 2,
+     "why": "Tests show what listeners do. They cannot yet show what it is like.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "Project CETI hopes its work will help protect sperm whales. It may show where they talk, so ships can keep away."
+  },
+  {
+   "op": "set",
+   "path": "spotted",
+   "value": [
+    {
+     "text": "Listen to crows when an owl or a cat is near. Their calls change, and other crows arrive to join in.",
+     "art": "A group of crows on wires calling down at a cat on a wall."
+    },
+    {
+     "text": "Listen to jungle babblers or bulbuls at dawn. Count how many different calls you can hear in five minutes.",
+     "art": "A child at a window at dawn, with babblers and a bulbul on a hibiscus bush outside."
+    },
+    {
+     "text": "Notice how a family uses short words that only they understand, like a pet name or a code for 'time to go'.",
+     "art": "A grown-up at a door holding up two fingers, and two children grabbing their shoes."
+    }
+   ]
+  },
+  {
+   "op": "insert",
+   "list": "open_questions",
+   "after": "end",
+   "item": {
+    "q": "Can an animal learn grammar from people, or only words?",
+    "why_open": "Kanzi followed new spoken requests, but scientists still argue about how much of this is grammar."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "open_questions",
+   "after": "end",
+   "item": {
+    "q": "What, if anything, is it like for a tit to hear a call?",
+    "why_open": "Science can test what listeners do. It has no test yet for what hearing is like."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes",
+   "value": [
+    {
+     "j": "Why did the scientist toss a coin before every playback?",
+     "a": "So the order was left to luck, and the only thing flipping was the coin."
+    },
+    {
+     "j": "What do you call a long story about whales?",
+     "a": "A tale with a tail."
+    },
+    {
+     "j": "What did the child write on page one of her babbler dictionary?",
+     "a": "'Kek'. Page two was a bit longer."
+    },
+    {
+     "j": "What did the researcher say after the tits ignored the backwards call?",
+     "a": "Well, that's the wrong order of things."
+    },
+    {
+     "j": "What did the sound recordist say as she left the whale research boat?",
+     "a": "Click you later!"
+    },
+    {
+     "j": "Why did the linguist love the tit study?",
+     "a": "It had order, it had rules, and it had no commas."
+    },
+    {
+     "j": "Why did the bird scientist bring a stopwatch to the playback?",
+     "a": "Because in this test, timing was everything."
+    },
+    {
+     "j": "What does a whale scientist call a very good ending?",
+     "a": "A coda."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "videos",
+   "value": [
+    {
+     "title": "Japanese songbirds visualizing danger",
+     "channel": "Kyoto University",
+     "mins": 4,
+     "youtube": "c7mfTYsO5dI",
+     "why": "To see a tit search around as if a snake were there, after hearing the snake call."
+    },
+    {
+     "title": "How does whale communication work?",
+     "channel": "TED-Ed",
+     "mins": 6,
+     "youtube": "00Ar2_irvJk",
+     "why": "To hear sperm whale codas and learn how scientists study how sperm whales sound and live together."
+    },
+    {
+     "title": "Scientists Call Elephant by Name, and She Calls Back",
+     "channel": "Colorado State University",
+     "mins": 3,
+     "youtube": "MXITyX9PPJM",
+     "why": "To hear the name-like rumbles of elephants and see how researchers tested whether an elephant answers a rumble first addressed to her."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "Meaning does not live in single sounds. It lives in how sounds are joined, and many non-human animals do this too."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We picture language as a wall, with one animal, the human, on one side and all the other animals on the other."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "Japanese tits understood 'look out, come here' even when the 'come here' part came from another species, the willow tit, and mostly ignored the swapped order."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "You are an animal who joins sounds into meanings. So is a small bird in a Japanese forest."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "Living beings keep each other safe by sharing what they notice. A call passes what one body senses to another body."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.link",
+   "value": "Whales, tits and marmosets share meanings without written words. The meaning is what matters."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view",
+   "value": {
+    "who": "Noam Chomsky and linguists who follow him",
+    "view": "They say human language is a different kind of thing, because people build sentences inside sentences without limit. To them, animal combinations are interesting but not language."
+   }
+  },
+  {
+   "op": "set",
+   "path": "roots.ask.0",
+   "value": "If a bird understands a combination she has never heard, what might be happening inside her? What can science say, and what can it not say?"
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Sit near a window and close your eyes. Breathe slowly three times. Now listen for two birds calling back and forth. Do not name them. Just notice when one calls and another calls after."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Close your eyes. Breathe slowly three times. Listen for two birds calling back and forth. Notice who calls first and who calls next."
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Waggle dance",
+    "meaning": "The dance a honeybee does on the comb, with a shaking run that points to food and shows how far it is.",
+    "example": "A longer waggle tells the bees who follow that the flowers are farther away.",
+    "art": "A honeybee running a straight line on a comb while shaking her body, with two bees following."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Lexigram",
+    "meaning": "A symbol on a board that stands for a word, used with apes such as Kanzi.",
+    "example": "Kanzi pointed to the lexigram for a food he wanted.",
+    "art": "A board with rows of small abstract symbols and a bonobo's hand pointing at one."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Blind test",
+    "meaning": "A test where the person who records the results does not know which version was used.",
+    "example": "The watcher saw silent clips and did not know whether the clap or the whistle came first.",
+    "art": "A girl watching a silent phone clip while a coin and a list lie face down beside her."
+   }
+  },
+  {
+   "op": "set",
+   "path": "sources.science",
+   "value": [
+    "Slobodchikoff, C. N., Kiriazis, J., Fischer, C. and Creef, E. (1991). Semantic information distinguishing individual predators in the alarm calls of Gunnison's prairie dogs. Animal Behaviour 42: 713-719.",
+    "Slobodchikoff, C. N., Paseka, A. and Verdolin, J. L. (2009). Prairie dog alarm calls encode labels about predator colors. Animal Cognition 12: 435-439.",
+    "Suzuki, T. N., Wheatcroft, D. and Griesser, M. (2016). Experimental evidence for compositional syntax in bird calls. Nature Communications 7: 10986.",
+    "Suzuki, T. N., Wheatcroft, D. and Griesser, M. (2017). Wild birds use an ordering rule to decode novel call sequences. Current Biology 27: 2331-2336.",
+    "Suzuki, T. N. (2018). Alarm calls evoke a visual search image of a predator in birds. PNAS 115: 1541-1545.",
+    "Engesser, S. and others (2016). Meaningful call combinations and compositional processing in the southern pied babbler. PNAS 113: 5976-5981.",
+    "Ouattara, K., Lemasson, A. and Zuberbühler, K. (2009). Campbell's monkeys use affixation to alter call meaning. PLoS ONE 4: e7808.",
+    "Berthet, M., Surbeck, M. and Townsend, S. W. (2025). Extensive compositionality in the vocal system of bonobos. Science 388: 104-108.",
+    "King, S. L. and Janik, V. M. (2013). Bottlenose dolphins can use learned vocal labels to address each other. PNAS 110: 13216-13221.",
+    "Oren, G. and others (2024). Vocal labeling of others by nonhuman primates. Science 385.",
+    "Pardo, M. A. and others (2024). African elephants address one another with individually specific name-like calls. Nature Ecology and Evolution 8: 1353-1364.",
+    "Sharma, P. and others (2024). Contextual and combinatorial structure in sperm whale vocalisations. Nature Communications 15.",
+    "Hersh, T. A. and others (2022). Evidence from sperm whale clans of symbolic marking in non-human cultures. PNAS 119: e2201692119.",
+    "Hockett, C. F. (1960). The origin of speech. Scientific American 203: 88-96.",
+    "Evans, C. S., Evans, L. and Marler, P. (1993). On the meaning of alarm calls: functional reference in an avian vocal system. Animal Behaviour 46: 23-38.",
+    "Manser, M. B. (2001). The acoustic structure of suricates' alarm calls varies with predator type and the level of response urgency. Proceedings of the Royal Society B 268: 2315-2324.",
+    "Ramakrishnan, U. and Coss, R. G. (2000). Recognition of heterospecific alarm vocalizations by bonnet macaques (Macaca radiata). Journal of Comparative Psychology 114: 3-12.",
+    "Terrace, H. S., Petitto, L. A., Sanders, R. J. and Bever, T. G. (1979). Can an ape create a sentence? Science 206: 891-902.",
+    "Savage-Rumbaugh, E. S. and others (1993). Language comprehension in ape and child. Monographs of the Society for Research in Child Development 58.",
+    "Gardner, R. A. and Gardner, B. T. (1969). Teaching sign language to a chimpanzee. Science 165: 664-672.",
+    "Adaptive evolution of honeybee dance dialects (2020). Proceedings of the Royal Society B 287: 20200190.",
+    "The Nobel Prize in Physiology or Medicine 1973, press release (Karl von Frisch): nobelprize.org.",
+    "Science eLetter, September 2026, on the bonobo compositionality paper (Wartel and colleagues): reanalysis of the statistics."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Written in a Duet session. Reviewed and fact-checked 11 Dec 2026 against the papers in sources and journal pages (PubMed, Science, PNAS, Current Biology, Nobel Prize site): the willow tit numbers (12 of 14 and 2 of 14), the 2009 shirt-colour test (blue and yellow differed, green and yellow did not), the 2013 dolphin playback (wild dolphins off Scotland), the 2024 marmoset study (recorded in a lab), the elephant study (Kenya), the 2024 sperm whale study, the 2022 clan study (23,429 codas, 23 places, seven clans) and the 2025 bonobo study were all checked. Corrected: the chicken test (male chickens called, hens listened), the meerkat line, the pied babbler line (ground predators, southern Africa), the Campbell's monkey meaning of 'krak-oo', and the 21-types and 9,000-codas numbers. Added from the curriculum 'covers': the waggle dance, apes taught signs, learned versus inborn, and what science cannot know of inner experience. Not yet tried at home."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Two-Call Code Test: check that eight or more listeners can be found, that one five-minute group lesson is enough to teach the two signals, and that the silent-video scoring works with the family's phone.",
+    "Coda Test: check that listeners can learn four tap patterns in six minutes, and that twice as fast is a clear change of speed.",
+    "Bird Call Diary and Playback Diary: check that a child can tell at least three calls apart from one kind of bird in ten minutes, and that the birds near the home answer a played call.",
+    "Videos: the elephant video (Colorado State University) and the TED-Ed whale video were found by search and not watched here. Watch both once to check they do not frame animals as human-like.",
+    "Waggle dance, Bangalore dialect study: check the species order (Asian honeybee steepest, giant honeybee lowest) against the Proceedings B 2020 paper before it is quoted in more detail.",
+    "Bonobo study (Berthet 2025): a 2026 re-analysis disputes the statistics. Check whether a reply or correction has been published."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.flashcard_words",
+   "value": [
+    "Referential call",
+    "Playback experiment",
+    "Call combination",
+    "Syntax",
+    "Vocal label",
+    "Coda",
+    "Displacement",
+    "Productivity",
+    "Waggle dance",
+    "Blind test"
+   ]
+  }
+ ]
+}

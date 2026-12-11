@@ -1,0 +1,38 @@
+{
+ "unit": "sci.mind.brains-and-computers.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "An artificial neuron is a tiny sum inside a computer. It adds its weighted inputs and fires when the total is big enough. Its weights can be nudged after each mistake, so it makes fewer mistakes. Real neurons are slow but work all at once. Brains of crows, octopuses and bees do hard jobs in very different ways, and nobody agrees whether any computer could have experience."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "An artificial neuron is one sum and one threshold. A real neuron has thousands of inputs on a tree of branches. Different branches can do their own small calculations. In 2021 David Beniaguev, Idan Segev and Michael London tried to copy one computer model of a real cortical neuron. They needed a network five to eight layers deep. So one real neuron may be more like a whole small network than like one artificial neuron."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.context",
+   "value": "People still argue whether surprising is the same as creative. They also ask whether the program did the creating, or the people and games behind it."
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Written in a Duet session, then reviewed on 11 Dec 2026. Review changes: story trimmed to about 635 words and made free of 'knows' and 'learns' for beans; the phone-app activity replaced by a paper one (Fool the Rule); game cards rewritten (no machine-versus-human framing, crow, bee and octopus cards added); quiz and worksheet answer positions mixed by hand; new cards on other brains, on whether a computer could have experience, and on using AI helpers safely; Indian examples (Bhashini, Aadhaar, ICRISAT farming pilot) and women's work (Li Fei-Fei, Buolamwini, Gebru, Hamilton, Boden) added; videos replaced with a Go tutorial and a shorter neural-network video. The Mango Machine was run by program: starting at 3 and 1 beans, the rounds give 3, 2 and 0 mistakes, ending at 1 and 2. Fact check 11 Dec 2026: 34 items checked. Fine: Hutchinson (implant Nov 2005, coffee 12 April 2011, about 15 years, 96 electrodes, Hochberg's smile line), Hochberg 2012, Willett 2023 (62 words a minute, 3.4 times the old record, 23.8 percent word errors), Kunz 2025 inner speech with password, Beniaguev 5 to 8 layers, AlphaGo 4 to 1, Moves 37 and 78 at 1 in 10,000, Lee Sedol 18 titles, Goodfellow 57.7 and 99.3 percent, Gender Shades 34.7 and 0.8 percent, ImageNet 2009 and Li Fei-Fei, Hamilton leading Apollo flight software, LeCun 1989 postal digits, Fukushima 1980 and Hubel and Wiesel, Lake 2015 one-shot, Bhashini, Aadhaar fingerprint failures, ICRISAT pilot (175 farmers, Telugu SMS), octopus 500 million neurons with two thirds in the arms, honeybee about a million neurons, bees learning same and different, New Caledonian crow hook tools and Betty. Corrected: Hutchinson's stroke year (sources differ, so no year is given); 'Pat Bennett's sensors' described as in speech areas, with the word error rate added. Softened: the Hochberg quote is kept as 'would never forget her smile'; no yield figure is given for the farming pilot. Removed: the cortical-neuron game card, the Move 37 'beats the champion' card, and the claim of a first-ever drink 'by herself'."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Mango Machine: check that a child can do the sums and bean changes without help after two cards.",
+    "One Look: check that parents can draw convincing zibs and near-misses in about five minutes.",
+    "Fool the Rule: check that a child can make a yellow, curved card that scores 6 or more and a real banana that scores under 6.",
+    "Videos: a grown-up should watch the Nature Video clip, the Science Buddies neural-network clip and the Go tutorial once before use; they could not be watched here.",
+    "Feldman and Ballard's 'about 100 steps' and nerve speeds up to about 120 metres a second come from standard textbooks and were not re-checked online.",
+    "Jean-Dominique Bauby (1997, blinking his left eyelid) and Childline 1098 are well known but were not re-checked online.",
+    "Indian women researchers in speech and language technology (for example at IISc and the IITs) could not be confirmed here, so none are named; a person could add one after checking."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1244 @@
+{
+ "unit": "sci.mind.brains-and-computers.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "An artificial neuron is a tiny sum inside a computer. It adds its weighted inputs and fires when the total is big enough. Its weights can be nudged after each mistake, so it makes fewer mistakes, and many layers of them can read handwriting. Real neurons are slow but work all at once, and brains of crows, octopuses and bees do hard jobs with very different designs. Programs can be fooled by tiny changes that people never notice, and nobody agrees whether any computer could have experience. In medical trials, brain implants let some people with paralysis move robot arms and turn attempted speech into words."
+  },
+  {
+   "op": "set",
+   "path": "intro.hook",
+   "value": "Can a pile of beans and a simple rule sort ripe mangoes from hard ones? And is that the same as learning the way you do?"
+  },
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "In the last lesson on the brain and nerves, you met neurons and heard that engineers copied some of their ideas. This lesson goes inside that copy. You will act out what one artificial neuron does, sorting mango cards with beans as your weights. You will test how fast you can pick up a new shape from one example. You will try to fool a scoring rule with paper cards. And you will meet people whose brain signals move robot arms and write their words. Everything works with paper, cards and beans, with no app. If you ever use an AI helper, do it with a grown-up nearby, and read the safety card first."
+  },
+  {
+   "op": "set",
+   "path": "terms.4.meaning",
+   "value": "An early program-and-machine built by Frank Rosenblatt in 1958. It changes its weights after each mistake, so that it makes fewer mistakes."
+  },
+  {
+   "op": "set",
+   "path": "terms.5.meaning",
+   "value": "Showing a program many examples, with the right answers, and nudging its weights to make fewer mistakes. Here 'learning' means only this."
+  },
+  {
+   "op": "set",
+   "path": "terms.13.meaning",
+   "value": "A program that has been adjusted using many examples to match patterns of brain signals with movements or sounds, and turn them into actions or text."
+  },
+  {
+   "op": "set",
+   "path": "terms.13.example",
+   "value": "The decoder was adjusted, session by session, to match some patterns with 'move left' and others with 'grip'."
+  },
+  {
+   "op": "set",
+   "path": "terms.14.example",
+   "value": "Ada Lovelace wrote a program for a machine that was never finished. Margaret Hamilton led the team that wrote the flight programs for the Apollo Moon missions."
+  },
+  {
+   "op": "set",
+   "path": "terms.15.art",
+   "value": "Two panda photos that look the same, one labelled panda and the other labelled gibbon."
+  },
+  {
+   "op": "set",
+   "path": "terms.16.example",
+   "value": "In 2016 a Go program called AlphaGo, made by a team at DeepMind, played five games against Lee Sedol, one of the world's best players."
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "AI (artificial intelligence)",
+    "meaning": "Computer programs that find patterns in large amounts of numbers, words or pictures, and use them to sort, predict or make new text, pictures or sounds. Whether any such program has experience of its own is something science and philosophy do not agree on.",
+    "example": "A phone that turns your voice into typed words uses a pattern-finding program.",
+    "art": "A phone showing a spoken sentence turning into typed words."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Experience",
+    "meaning": "The inner side of being alive: it feels like something to be you. Scientists and philosophers call it consciousness, and they do not agree on what has it or how it begins.",
+    "example": "You feel the heat of a sunny day. Whether a computer program feels anything at all is an open question.",
+    "art": "A child with eyes closed, a small glow in her chest, a mango held to her nose."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Paralysis",
+    "meaning": "When signals from the brain no longer reach some muscles, so they cannot move, even though the person's mind is clear.",
+    "example": "After a stroke, Cathy Hutchinson could not move her arms and legs.",
+    "art": "A person in a wheelchair, with a line of arrows from the brain stopping at the neck."
+   }
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Frank Rosenblatt's perceptron of 1958 had its weights nudged after mistakes. When it said yes but the answer was no, the weights of the inputs that were switched on were made a little smaller. When it said no but the answer was yes, they were made a little bigger. When it was right, nothing changed. After many rounds, the weights settle where the mistakes stop. Here 'learning' means only this: the numbers change so that mistakes become fewer. You did this with beans. Nobody told you the rule. The beans ended up with smell counting more than softness."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "In 1980 Kunihiko Fukushima in Japan built a network called the neocognitron. He copied the layers that Hubel and Wiesel had found in the visual brain of cats. The first layer picked out tiny edges. The next joined edges into curves and corners. Later layers joined those into whole shapes. In 1989 Yann LeCun and his team trained a layered network to read handwritten postcode digits from the United States Postal Service. In 2009 Li Fei-Fei and her team built ImageNet, millions of pictures labelled by many online workers, which later networks used for practice."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Show a child one picture of a strange new animal, and they can often spot others. Many picture programs need thousands of labelled pictures before they sort one new kind of thing well. In 2015 Brenden Lake and his team showed that people can learn a new handwritten letter from a single example. They built a program that also did well from one example. But how many examples does a child really get? A child takes in an endless flow of sights, sounds and touches every waking hour."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "In 2014 Ian Goodfellow and his team took a photo of a panda. A picture network said panda, but with only 57.7 percent confidence. They added a pattern so faint that people could not see it. The network now said gibbon, with 99.3 percent confidence. Pictures changed like this are called adversarial images. People are fooled by tricks too, such as optical illusions. But people are not fooled by these particular changes, so the program is using different clues from ours."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.perspectives",
+   "value": [
+    {
+     "who": "Joy Buolamwini and Timnit Gebru",
+     "explanation": "Mistakes are not only tricks. In 2018 they tested face programs. Some were wrong about one time in three for darker-skinned women, but under one time in a hundred for lighter-skinned men. The practice pictures were mostly of lighter-skinned faces."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples",
+   "value": [
+    "A faint pattern turns panda into gibbon.",
+    "A few stickers on a road sign can confuse some sign-reading programs."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "When you plan to move your hand, neurons in your motor cortex fire in patterns. After a stroke or illness, the signals may stop reaching the muscles, but the plans are often still there. In a medical trial, surgeons place a tiny sensor with electrodes on that part of the brain. A decoder program, adjusted with many examples from the person, matches the patterns with movements. Then the patterns can move a cursor or a robot arm. The same idea can turn attempted speech into words on a screen. Only trained medical teams ever do this, and only when the person agrees. It is never a home project."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples",
+   "value": [
+    "Trying to move the hand left moves the robot arm left.",
+    "Trying to say a word makes the word appear as text."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives",
+   "value": [
+    {
+     "who": "John Donoghue, Leigh Hochberg and the BrainGate team",
+     "explanation": "Movement plans stay in the motor cortex for years after paralysis, so they can be read and used."
+    },
+    {
+     "who": "Pat Bennett, who took part in a speech trial",
+     "explanation": "She wrote that the technology could help people who cannot speak stay connected to the wider world."
+    },
+    {
+     "who": "Many doctors and ethics experts",
+     "explanation": "Brain implants need surgery and careful long-term care, so their risks must be weighed for each person, and brain signals must stay private."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "In 1843 Ada Lovelace wrote about Charles Babbage's planned Analytical Engine. She said it could do whatever we know how to order it to perform, but had no power of originating anything. In 1950 Alan Turing called this Lady Lovelace's objection, and argued against it. In 2016 a team at DeepMind, led by David Silver, set the Go program AlphaGo against Lee Sedol, a master with 18 world titles. AlphaGo had been adjusted with thousands of human games, then with many games against copies of itself. In game two it played Move 37, which its makers' numbers said a person would choose about once in 10,000 times. In game four Lee Sedol played Move 78, also about 1 in 10,000, and it surprised the program. Were these moves creative?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples",
+   "value": [
+    "Move 37 surprised the world's best players.",
+    "Lee Sedol's own Move 78 in game four surprised the AlphaGo program."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives",
+   "value": [
+    {
+     "who": "Ada Lovelace",
+     "explanation": "A machine follows the steps we give it. Anything new comes from the people who set it up."
+    },
+    {
+     "who": "Alan Turing",
+     "explanation": "A machine can be adjusted by examples and surprise its makers, so it can produce things nobody put into it."
+    },
+    {
+     "who": "Lee Sedol",
+     "explanation": "After seeing Move 37 he said he changed his mind and now thought the program was creative."
+    },
+    {
+     "who": "Margaret Boden, who studies creativity",
+     "explanation": "An idea is creative if it is new, surprising and valuable. By that test Move 37 might count, but people still disagree about what that says about a program."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.context",
+   "value": "People still argue whether surprising is the same as creative, and whether the creating was done by the program or by the people and games behind it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "An artificial neuron is one sum and one threshold. A real neuron has thousands of inputs on a tree of branches. Different branches can do their own small calculations. In 2021 David Beniaguev, Idan Segev and Michael London asked how big an artificial network must be to copy one computer model of a real cortical neuron. They needed a network five to eight layers deep. So one real neuron may be more like a whole small network than like one artificial neuron."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives",
+   "value": [
+    {
+     "who": "David Beniaguev, Idan Segev and Michael London",
+     "explanation": "Single neurons in the cortex are far more powerful than the simple units used in artificial networks."
+    },
+    {
+     "who": "Many engineers who build artificial networks",
+     "explanation": "Planes fly without flapping their wings. Programs may not need to copy every detail of a neuron to work well."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives",
+   "value": [
+    {
+     "who": "Brenden Lake, Joshua Tenenbaum and their team",
+     "explanation": "People learn so fast because they build ideas about how things are made, not just patterns."
+    },
+    {
+     "who": "Yann LeCun",
+     "explanation": "By age four, a child's eyes have taken in a huge amount of information, so children are not learning from as little as it seems."
+    }
+   ]
+  },
+  {
+   "op": "insert",
+   "list": "explanations",
+   "after": 3,
+   "item": {
+    "concept": "Brains come in many designs",
+    "status": "idea",
+    "description": "Brains are not all built like ours, and many do hard jobs. A honeybee has about a million neurons, yet bees can learn ideas such as 'same' and 'different', and tell other bees where flowers are by dancing. New Caledonian crows trim twigs and leaves into hooks to pull insects from holes. In a laboratory, a crow called Betty bent a straight piece of wire into a hook. An octopus has about 500 million neurons, and about two thirds of them are in her arms, so each arm can work partly by itself. None of these brains works like a computer chip, and they do not work like ours either. So 'the brain' is not one thing.",
+    "examples": [
+     "A bee with a million neurons learns 'same' and 'different'.",
+     "An octopus with most of her neurons in her arms."
+    ],
+    "perspectives": [
+     {
+      "who": "Martin Giurfa and colleagues",
+      "explanation": "Small brains can learn ideas such as same and different, so a big brain is not always needed."
+     },
+     {
+      "who": "Binyamin Hochner",
+      "explanation": "An octopus's body and brain work as one design, with much of the control in the arms."
+     }
+    ],
+    "art": "A bee, a crow holding a hooked twig and an octopus, each beside a small drawing of her brain.",
+    "context": "For more on crows, octopuses and bees, see the lesson on animal minds (sci.animals.animal-minds.L5)."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "explanations",
+   "after": "end",
+   "item": {
+    "concept": "Could a computer have experience?",
+    "status": "debated",
+    "description": "You have experience: it feels like something to be you. A program that sorts mangoes or plays Go is a long list of sums on numbers. Does it feel anything? Science and philosophy do not agree, and no test is accepted by everyone. Some say experience comes from a pattern of work, so the right pattern in a computer might have it. Some say it needs a living body that keeps itself going. Some say a brain is not a computer at all. Some thinkers and traditions say consciousness is not only human: it may be in all living beings, or be the ground of everything. So we do not know. Chat programs are built to sound like people, and sounding like someone is no proof of being someone.",
+    "examples": [
+     "A chat program says 'I feel happy'. It is producing words that fit patterns in text.",
+     "A crow, an octopus and a bee are living beings; many scientists think they have some experience."
+    ],
+    "perspectives": [
+     {
+      "who": "Functionalist philosophers",
+      "explanation": "Experience comes from what a system does, so the right pattern of work on any machine could have it."
+     },
+     {
+      "who": "Anil Seth",
+      "explanation": "Experience may be tied to being alive, to bodies that keep themselves going, which a computer is not."
+     },
+     {
+      "who": "Giulio Tononi",
+      "explanation": "What matters is how a thing is physically built. An ordinary digital computer, even running a brain-like program, would have almost none."
+     },
+     {
+      "who": "Panpsychists such as Philip Goff, and Advaita Vedanta in India",
+      "explanation": "Consciousness is not made by brains. It may be a basic part of the world, found everywhere."
+     }
+    ],
+    "art": "A girl, a crow and a computer screen in a row, with a question mark glowing above each.",
+    "context": "For other minds and the question of experience, see sci.what-is-real.other-minds.L4. Thinking without brains comes in sci.mind.thinking-without-brains.L5, when it is ready."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "explanations",
+   "after": "end",
+   "item": {
+    "concept": "Using AI helpers safely",
+    "status": "defined",
+    "description": "Chat programs and AI helpers make words, pictures or answers by finding patterns in huge amounts of text and images. They can sound sure and still be wrong. What you type may be saved by the company. So use one only with a grown-up nearby. Never type your name, school, address, phone number, photos or passwords. Check anything important with a grown-up or a book. If a chat makes you feel scared, upset or uncomfortable, stop, close it and tell a grown-up you trust. If you or someone else is in danger, call 112. Childline 1098 is a free number in India for children who need help. Everything in this lesson can be done with paper, cards and beans.",
+    "examples": [
+     "A helper gives a confident answer that is wrong, so you check it in a book.",
+     "A chat asks where you go to school, so you stop and tell a grown-up."
+    ],
+    "perspectives": [],
+    "art": "A child and a grown-up side by side at a table, looking at one screen, with a closed notebook of private things.",
+    "context": "For the habits that help your own brain, see sci.mind.brain-habits.L5.",
+    "definition": "An AI helper is a pattern-finding program that can be wrong, so use it with a grown-up, share nothing private, and tell a trusted grown-up if something feels wrong.",
+    "one_view": "Child-safety groups and teachers agree on these rules."
+   }
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In 2012 the BrainGate team reported two people with paralysis in a medical trial. Using a sensor in the motor cortex, they reached and grasped objects with a robot arm."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.who",
+   "value": "Headlines such as 'machine beats human champion'."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "Computers add and search far faster, and some programs now play certain games at the level of the best players."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.who",
+   "value": "Adverts that say a program 'thinks like you do'."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "Artificial networks were inspired by neurons and can be adjusted with examples."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "AlphaGo was adjusted using games and played moves, such as Move 37, that its own makers did not expect."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.who",
+   "value": "People who worry about brain implants."
+  },
+  {
+   "op": "insert",
+   "list": "challenging",
+   "after": "end",
+   "item": {
+    "claim": "A program that talks like a person must feel like a person.",
+    "who": "Some people who chat with AI helpers.",
+    "for": "The words can sound caring and sure.",
+    "against": "The words come from patterns in text. Sounding like someone is not proof that there is someone, though nobody has a test that settles the question.",
+    "status": "debated",
+    "context": "Science and philosophy do not agree on whether any computer could have experience."
+   }
+  },
+  {
+   "op": "set",
+   "path": "big_questions.1.hint",
+   "value": "Think about your beans. Do beans understand anything? What would 'understanding' need?"
+  },
+  {
+   "op": "insert",
+   "list": "big_questions",
+   "after": "end",
+   "item": {
+    "q": "Is a brain a kind of computer, or is that only a comparison?",
+    "kind": "deep",
+    "hint": "Think of a crow, an octopus and a bee. Some scientists say brains compute. Others say a living brain is not like a computer at all."
+   }
+  },
+  {
+   "op": "set",
+   "path": "story.text",
+   "value": [
+    "Every May, mangoes came to Paati's house in Salem in great sacks from the farm. Some were ripe and sweet. Some were hard and sour, and needed a few more days in the rice bin.",
+    "Paati could tell which was which in a second. Kavya could not.",
+    "'How do you know?' Kavya asked, holding up a mango that looked perfect.",
+    "'Not ripe,' said Paati, without looking up from her newspaper.",
+    "That evening, Kavya's cousin Meena called from Bengaluru. She talked about a computer program at her college. 'It's made of tiny pretend neurons,' she said. 'Each one adds up numbers. When the answer is wrong, the numbers change a bit. That's all.'",
+    "After the call, Kavya sat at the kitchen table with a notebook. 'Paati, I am going to make a bean machine that sorts mangoes.'",
+    "'With what? We have no computer here, only the old radio.'",
+    "'With beans,' said Kavya.",
+    "She took twelve mangoes from the sack. For each one she gave a softness score from 0 to 3 by pressing gently with her thumb, and a smell score from 0 to 3 by sniffing near the stem. Paati sorted the same twelve into ripe and not ripe, and Kavya wrote the answer on the back of each card, without looking.",
+    "Then she put two steel saucers on the table, one for softness and one for smell. 'I think softness matters most,' she said. She put three beans on the softness saucer and one bean on the smell saucer.",
+    "'Now the rule. Multiply each score by its beans and add them up. If the total is 6 or more, I say ripe.'",
+    "Paati pulled her chair closer.",
+    "The first card was soft and sweet-smelling. Three times three, plus three times one. Twelve. 'Ripe!' said Kavya, and turned the card. Ripe. A tick.",
+    "The fourth card was hard as a stone but smelled wonderful. Zero for softness, three for smell. Total: three. 'Not ripe.' She turned the card. Paati had written ripe.",
+    "'Wrong,' said Kavya. 'I said no when the answer was yes. So I add a bean to each saucer whose score was not zero.' Only the smell score was more than zero, so smell got one more bean. Now softness had three and smell had two.",
+    "The seventh card was very soft but had no smell at all. Nine. 'Ripe!' She turned the card. Not ripe.",
+    "'Ah,' said Paati. 'Soft from being bruised in the sack. No smell, no sweetness.'",
+    "'I said yes when the answer was no, so I take a bean away.' She took one from softness.",
+    "By the end of the first round there had been three mistakes, and each saucer held one bean. 'Again,' said Kavya. Same cards, same order. This time there were two mistakes. 'Again!' In the third round, every card was right.",
+    "Kavya looked at the saucers. One bean for softness. Two beans for smell.",
+    "'Smell counts twice as much as softness,' she said slowly. 'I never told the beans that. I thought the opposite.'",
+    "Paati laughed and picked up the bruised mango. 'Your beans ended up where I ended up, long ago, with my amma. Trust your nose at the stem end.'",
+    "'So the beans are as clever as you?'",
+    "Paati shook her head. She turned a new mango in the light, pressed it, sniffed it and felt its weight in her palm. 'Your beans hold two numbers and a rule. I use the colour near the stem, the little wrinkles, the weight, which tree the mango grew on, and what the rain was like this year. And I know why I want a sweet one. It is for you.'",
+    "Kavya grinned and wrote in her notebook: The beans settled on a rule by fixing mistakes. Paati knows mangoes in a hundred ways at once."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "Kavya, her grandmother and her cousin Meena are imagined. The rule they use is Frank Rosenblatt's perceptron rule from 1958, and the numbers in the story really do work out this way."
+  },
+  {
+   "op": "set",
+   "path": "story.epiphany",
+   "value": "A simple rule can have its numbers nudged, mistake by mistake, until it sorts well. But a person uses many clues at once, and knows why the answer matters."
+  },
+  {
+   "op": "set",
+   "path": "story.ask",
+   "value": [
+    "What rule did the beans end up with that Kavya did not expect?",
+    "Why did card seven give the wrong answer at first?",
+    "What does Paati know about mangoes that two numbers cannot hold?"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Cathy Hutchinson had a stroke that left her unable to move her arms and legs or to speak. Her mind was clear, but the signals from her brain no longer reached her muscles. In 2005, many years later, she chose to join a research trial called BrainGate in the United States. Surgeons placed a sensor smaller than a fingernail, with 96 hair-thin electrodes, on her motor cortex. A decoder program was adjusted, session by session, to match patterns of firing with the movements she tried to make. In April 2011 the team filmed her guiding a robot arm by trying to move her own. She reached for a bottle of coffee, lifted it to her lips and drank. It was the first time in about 15 years that she had taken a drink without a helper. Leigh Hochberg, one of the scientists, said the team would never forget her smile. In 2023, Pat Bennett, who had lost clear speech to an illness called ALS, took part in a trial at Stanford. Sensors in speech areas of her brain let a program turn her attempted words into text at 62 words a minute, with about one word in four wrong. She has said she hopes it will help people who cannot speak stay connected to the wider world."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.1.item",
+   "value": "dried beans or chickpeas (or coins or paper scraps)"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.check",
+   "value": {
+    "t": "mcq",
+    "q": "Card 4 has softness 0 and smell 3. The rule says not ripe, but the answer is ripe. What do you do?",
+    "options": [
+     "Add one bean to both saucers",
+     "Add one bean to smell only",
+     "Take one bean off smell"
+    ],
+    "a": 1,
+    "why": "Only the smell score was more than zero, so only the smell weight changes."
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.say",
+   "value": "Starting with 3 and 1 beans, the rounds should give 3 mistakes, then 2, then none."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.context",
+   "value": "Now you think about what the beans settled on."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.say",
+   "value": "The rule came from the mistakes alone. Nobody told the beans, or you, that smell matters more."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.kid",
+   "value": "Say what rule the beans ended up with and whether it surprised you."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.ask",
+   "value": [
+    {
+     "q": "What can a mango expert notice that two numbers cannot hold?",
+     "good": [
+      "Colour, wrinkles, weight, which tree the fruit grew on, and many other clues at once."
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.check",
+   "value": {
+    "t": "mcq",
+    "q": "Why are the zibs on the test sheet drawn a little differently from the example?",
+    "options": [
+     "To make the test look nicer",
+     "To make it quicker",
+     "To check you learned the idea of a zib, not one exact picture"
+    ],
+    "a": 2,
+    "why": "Learning a kind of thing means spotting it even when it changes size or turns."
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.say",
+   "value": "Many picture programs need thousands of labelled examples before they sort a new kind of thing well."
+  },
+  {
+   "op": "set",
+   "path": "activities.0",
+   "value": {
+    "id": "a1",
+    "title": "Fool the Rule: trick a scoring rule with paper",
+    "mins": 30,
+    "days": 1,
+    "context": "In this activity, you write a scoring rule that sorts pictures of bananas from other things, using clues such as yellow, curved and long. Then you draw cards that fool the rule, and cards the rule wrongly rejects. It is a paper model of why picture-sorting programs can be right for the wrong reasons.",
+    "materials": [
+     {
+      "item": "plain cards or paper squares",
+      "qty": 12,
+      "buy": "b-cards"
+     },
+     {
+      "item": "coloured pencils, including a yellow one",
+      "qty": 1
+     },
+     {
+      "item": "a pencil and paper",
+      "qty": 1
+     },
+     {
+      "item": "small round stickers, optional",
+      "qty": 4,
+      "buy": "b-stickers"
+     }
+    ],
+    "record": "A table with a row for each card you drew: its score, what the rule said, and what a person would say.",
+    "setup": [
+     {
+      "caption": "1. Write four clues with marks, for example yellow 3, curved 2, long 2, dark tip 1. A total of 6 or more means banana.",
+      "art": "A card listing four clues with marks, and a drawing of a real banana scoring 8."
+     },
+     {
+      "caption": "2. Draw cards that fool the rule, and cards the rule wrongly rejects. Score each one.",
+      "art": "A yellow crescent moon card scoring 5 or more beside a green banana card scoring low."
+     }
+    ],
+    "flow": [
+     {
+      "id": "s1",
+      "mins": 8,
+      "context": "This is the first step of Fool the Rule. You write the rule and test it on a real banana.",
+      "do": "Write four clues with marks, for example yellow 3, curved 2, long 2, dark tip 1. A card scores the marks of the clues it shows. Draw a banana and add up its score. A total of 6 or more means 'banana'.",
+      "say": "This is a tiny scoring rule, like one artificial neuron with four inputs. A picture program has thousands of such clues, found by nudging weights.",
+      "kid": "Write your four clues and marks, and score a drawing of a banana.",
+      "adult": true,
+      "parent": "No phone or camera app is needed. The point is to feel how a rule can be right for the wrong reasons. Please do not upload family photos or faces to any app for this lesson."
+     },
+     {
+      "id": "s2",
+      "mins": 14,
+      "context": "Now you try to fool your own rule.",
+      "do": "Draw two cards that score 6 or more but are clearly not bananas, such as a yellow crescent moon. Then draw two bananas that score under 6, such as a green banana or one seen from the end. Score each card.",
+      "say": "Change one thing at a time, so you know which clue caused the mistake.",
+      "kid": "Draw four tricky cards and write each score.",
+      "ask": [
+       {
+        "q": "Which card fooled the rule most easily?",
+        "good": [
+         "Answers vary. A card that copies the highest-scoring clues, such as yellow and curved, usually works best."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "s3",
+      "mins": 8,
+      "context": "Now you compare the rule with a person.",
+      "do": "For each tricky card, ask: would a person be fooled? Mark yes or no. Then add one more clue and see if it helps.",
+      "say": "People and programs are fooled by different things. The panda picture is the same idea: a faint pattern changed the clues the program used.",
+      "kid": "Mark each card yes or no for a person.",
+      "check": {
+       "t": "mcq",
+       "q": "Which result best shows the rule does not 'see' bananas the way you do?",
+       "options": [
+        "A yellow moon scores 7 and is called banana",
+        "A real banana scores 8",
+        "The rule takes a minute to add up"
+       ],
+       "a": 0,
+       "why": "A person sees at once that a moon is not a banana. The rule only added up its clues."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "activities.1.materials.3.item",
+   "value": "four helpers, such as friends, neighbours or the people you live with"
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.check",
+   "value": {
+    "t": "mcq",
+    "q": "Why can the brain recognise a face in under a second with slow neurons?",
+    "options": [
+     "Neurons are faster than chips",
+     "The brain stores every face as a photo",
+     "Billions of neurons work in parallel"
+    ],
+    "a": 2,
+    "why": "Each neuron does a little, but all at the same moment, so the whole job is quick."
+   }
+  },
+  {
+   "op": "set",
+   "path": "games.0.title",
+   "value": "Brain, computer or both? 16 cards to sort"
+  },
+  {
+   "op": "set",
+   "path": "games.0.context",
+   "value": "This is a card game about how brains and computer programs differ. Each card describes a job. Players decide whether it is done by brains, by computer programs, or by both, and give a reason. Brains here include those of crows, octopuses and bees. Nobody wins against anybody: they are built differently."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items",
+   "value": [
+    {
+     "f": "Adds a million big numbers in one second.",
+     "b": "Computer. A chip takes billions of steps each second."
+    },
+    {
+     "f": "Learns a new word after hearing it once or twice.",
+     "b": "Brain. Young children often learn a word from very few examples."
+    },
+    {
+     "f": "Keeps working after a few of its parts are damaged.",
+     "b": "Brain. Other neurons can often take over some of the work."
+    },
+    {
+     "f": "Remembers every word of a thousand books exactly.",
+     "b": "Computer. Stored text stays exactly the same."
+    },
+    {
+     "f": "Recognises a familiar face in under a second.",
+     "b": "Both. Brains do this easily, and picture programs can sort faces too, with mistakes."
+    },
+    {
+     "f": "Gets fooled by a faint pattern nobody can see.",
+     "b": "Computer. Adversarial images fool picture programs but not people."
+    },
+    {
+     "f": "Gets fooled by an optical illusion.",
+     "b": "Brain. Illusions trick the way our brains fill in what we see."
+    },
+    {
+     "f": "Finds strong Go moves by practising against copies of itself.",
+     "b": "Computer. The AlphaGo program, made by a team at DeepMind, was adjusted this way and also searches ahead."
+    },
+    {
+     "f": "Learns by changing the strength of its connections.",
+     "b": "Both. Synapses change in brains, and weights change in networks."
+    },
+    {
+     "f": "Works with billions of slow parts all at the same moment.",
+     "b": "Brain. Neurons are slow, but billions work in parallel."
+    },
+    {
+     "f": "Has reasons, wishes and feelings about a sweet mango.",
+     "b": "Brain. People and other animals have these. Whether any computer could have them is something nobody agrees on."
+    },
+    {
+     "f": "Bends a straight wire into a hook to reach food.",
+     "b": "Brain. A New Caledonian crow called Betty did this in a laboratory in 2002."
+    },
+    {
+     "f": "Learns that two shapes are the same or different.",
+     "b": "Both. Honeybees, with about a million neurons, can learn this, and so can programs adjusted with many examples."
+    },
+    {
+     "f": "Needs thousands of labelled pictures to get good at sorting cats.",
+     "b": "Computer. Many picture programs need huge numbers of examples."
+    },
+    {
+     "f": "Plans to move a hand years after the hand stopped moving.",
+     "b": "Brain. The motor cortex kept making plans in BrainGate participants."
+    },
+    {
+     "f": "Works eight arms, each partly by itself.",
+     "b": "Brain. An octopus has about 500 million neurons, about two thirds of them in her arms."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.check",
+   "value": {
+    "t": "mcq",
+    "q": "Which of these do children often manage from very few examples?",
+    "options": [
+     "Adding a million numbers in a second",
+     "Learning a new word from one hearing",
+     "Remembering a thousand books exactly"
+    ],
+    "a": 1,
+    "why": "Children often learn a new word from one or two examples."
+   }
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.2.say",
+   "value": "Brains and programs are built differently, so they are good at different jobs."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.2",
+   "value": "Put the most common letters first, such as A, E and T."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.do",
+   "value": "Draw a grid of 5 or 6 rows. Put common letters such as A, E and T early. Ask for the row first, then the letter."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.schedule.0.what",
+   "value": "Choose your two kinds, cut out and label all fifty cards, and hide ten of them as your test."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.setup",
+   "value": [
+    {
+     "caption": "1. Day 1: glue each picture on a card and write your label on the back.",
+     "art": "A child cutting pictures from a newspaper and gluing them onto index cards."
+    },
+    {
+     "caption": "2. Keep ten cards in an envelope. Those are your test, and the rule never sees them while it is being made.",
+     "art": "Two piles of cards on a table, one marked 'make the rule' and one in an envelope marked 'test'."
+    },
+    {
+     "caption": "3. Each round, write the rule out and score it on the same ten test cards.",
+     "art": "A notebook page with a rule written as features and marks, and a small graph beside it."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0.opts",
+   "value": [
+    "Stores them as a photo",
+    "Sends them to the muscles",
+    "Multiplies each by a weight and adds them"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4.p",
+   "value": "In the Mango Machine, what rule did the beans settle on?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.opts",
+   "value": [
+    "Ada Lovelace",
+    "Yann LeCun",
+    "Frank Rosenblatt"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.opts",
+   "value": [
+    "Real neurons are simpler than artificial ones",
+    "One real neuron is like a deep network",
+    "Neurons cannot be copied"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.opts",
+   "value": [
+    "400",
+    "100",
+    "20"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.opts",
+   "value": [
+    "It memorised every position",
+    "It ignored the shape",
+    "Its layers looked for features anywhere in the picture"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.p",
+   "value": "Who should decide who may have a brain implant, and what should they ask first? Give one reason."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.a",
+   "value": "Answers vary. A strong answer weighs safety, privacy and fairness, and says that the person's own choice and a medical team matter."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.pairs.2",
+   "value": [
+    "Fool the Rule",
+    "a rule can be right for the wrong reasons"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz",
+   "value": [
+    {
+     "t": "mcq",
+     "p": "What does a weight tell an artificial neuron?",
+     "opts": [
+      "How heavy the computer is",
+      "How much an input counts",
+      "When to switch off"
+     ],
+     "a": 1,
+     "why": "A bigger weight makes that input count more.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A chat window asks where you go to school. What is best?",
+     "opts": [
+      "Do not share it, and tell a grown-up you trust",
+      "Type it, so the chat helps you better",
+      "Share it if the chat sounds friendly"
+     ],
+     "a": 0,
+     "why": "Never share private details with a chat program, and tell a trusted grown-up if something feels wrong.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "How is a perceptron's rule improved?",
+     "opts": [
+      "By reading a book",
+      "By guessing at random",
+      "By nudging weights after mistakes"
+     ],
+     "a": 2,
+     "why": "Each mistake changes the weights a little.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "In the Mango Machine, what did the final beans show?",
+     "opts": [
+      "Softness counts more than smell",
+      "Smell counts more than softness",
+      "Neither counts"
+     ],
+     "a": 1,
+     "why": "Smell ended with 2 beans and softness with 1.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Why can slow neurons recognise a face quickly?",
+     "opts": [
+      "Billions work in parallel",
+      "Each neuron is faster than a chip",
+      "Faces are simple"
+     ],
+     "a": 0,
+     "why": "Each does a little, all at once.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "What is often true of how children learn new things?",
+     "opts": [
+      "They need thousands of examples",
+      "They never make mistakes",
+      "They can learn from very few examples"
+     ],
+     "a": 2,
+     "why": "One look at a new letter is often enough.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "What does the first layer of a picture network often find?",
+     "opts": [
+      "Whole faces",
+      "Small edges",
+      "Names"
+     ],
+     "a": 1,
+     "why": "Later layers build edges into bigger shapes.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "What did Yann LeCun's team teach a network to read in 1989?",
+     "opts": [
+      "Chinese poems",
+      "Brain signals",
+      "Handwritten postcode digits"
+     ],
+     "a": 2,
+     "why": "This led to programs that read bank cheques.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "What did Cathy Hutchinson do in the BrainGate trial in 2011?",
+     "opts": [
+      "Drank coffee using a robot arm",
+      "Walked again",
+      "Played Go"
+     ],
+     "a": 0,
+     "why": "She guided the arm with signals from her motor cortex.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "What does a decoder do in a brain-computer interface?",
+     "opts": [
+      "Cools the brain",
+      "Turns brain signals into actions",
+      "Records music"
+     ],
+     "a": 1,
+     "why": "It is adjusted to match signal patterns with movements.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "What did Ada Lovelace say about the Analytical Engine?",
+     "opts": [
+      "It could think like a person",
+      "It would never work",
+      "It could not originate anything"
+     ],
+     "a": 2,
+     "why": "She said it does what we know how to order it to do.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "What happened when a faint pattern was added to the panda photo?",
+     "opts": [
+      "The network said gibbon",
+      "People saw a gibbon",
+      "Nothing changed"
+     ],
+     "a": 0,
+     "why": "The network changed its answer, but people saw no difference.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "applications",
+   "value": [
+    "Phones use layered networks to sort photos, read handwriting and turn speech into text.",
+    "Post offices and banks use networks to read handwritten addresses and cheques.",
+    "Brain-computer interfaces are being tested in medical trials to help people with paralysis move cursors, robot arms and speak through a screen.",
+    "Engineers test self-driving cars and medical scan readers against adversarial changes to make them safer.",
+    "Bhashini, a government mission, builds speech and translation tools for many Indian languages. More people can then use services in the language they speak. Like any pattern-finding tool, it works better for some voices than others, so people keep testing it.",
+    "Aadhaar can check a fingerprint, an iris or a face against stored patterns. Matching can fail, for example when hard work has worn a person's fingerprints. So there must always be another way, such as a one-time code, and a person to ask.",
+    "In 2016, ICRISAT and Microsoft sent 175 farmers in Kurnool, Andhra Pradesh, Telugu text messages on when to sow groundnut. The advice came from programs that looked for patterns in 30 years of rain records. It was a small pilot, and farmers' own knowledge still mattered."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "spotted.2",
+   "value": {
+    "text": "With a grown-up, try voice typing in your own language. Which words does it get wrong? Say nothing private.",
+    "art": "A child and a grown-up speaking toward a phone, with typed words on the screen and one word crossed out."
+   }
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2",
+   "value": {
+    "q": "Will brain implants ever read inner speech safely and privately?",
+    "why_open": "In 2025 a Stanford team showed that silent inner speech can be decoded a little, with many mistakes, in four people, and tested a password to keep private thoughts private. Researchers and ethics experts are still working out the risks and rules."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "open_questions",
+   "after": "end",
+   "item": {
+    "q": "Could any computer have experience?",
+    "why_open": "There is no test everyone accepts. Views differ, from 'only living bodies can' to 'consciousness is everywhere'."
+   }
+  },
+  {
+   "op": "set",
+   "path": "ask_kids.2",
+   "value": "People with paralysis sometimes choose to join implant trials. What would you want to ask before deciding?"
+  },
+  {
+   "op": "set",
+   "path": "jokes",
+   "value": [
+    {
+     "j": "What do you call a mango card with softness 3 and smell 3?",
+     "a": "A perfect score."
+    },
+    {
+     "j": "What is the crunchiest part of a computer?",
+     "a": "The microchips."
+    },
+    {
+     "j": "Why is an octopus a good example of working in parallel?",
+     "a": "About two thirds of her neurons are in her arms, so each arm does part of the work."
+    },
+    {
+     "j": "Why did Kavya go through the cards three times?",
+     "a": "Because the third round had no mistakes."
+    },
+    {
+     "j": "How many crows does it take to make a hook?",
+     "a": "One crow and one twig."
+    },
+    {
+     "j": "Why is a brain like a kitchen at festival time?",
+     "a": "Billions of cooks, all working at the same moment."
+    },
+    {
+     "j": "Why did the child put a pinch of beans on the smell saucer?",
+     "a": "Because smell counted twice."
+    },
+    {
+     "j": "What is a bee's best score at same and different?",
+     "a": "Full marks, with only a million neurons."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "maths.1.context",
+   "value": "In Fool the Rule you saw how a rule can be right for the wrong reasons. The panda picture shows the same thing."
+  },
+  {
+   "op": "set",
+   "path": "warmup.4",
+   "value": {
+    "q": "Name an animal who solves problems without a brain like yours.",
+    "a": "Crows, octopuses and bees all do."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Paralysed woman moves robot with her mind - by Nature Video",
+    "channel": "nature video",
+    "mins": 5,
+    "youtube": "ogBX18maUiM",
+    "why": "To see Cathy Hutchinson and the BrainGate trial of 2011 that the lesson describes. A grown-up should watch it first; it is calm and shows a real person who chose to take part."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Simple Explanation of Neural Networks",
+    "channel": "Science Buddies",
+    "mins": 4,
+    "youtube": "2wrcv28ODNg",
+    "why": "A short, plain explanation of neural networks for a first look. Preview it first, since it replaces a longer video made for older students."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How To Play Go (Beginner Tutorial)",
+    "channel": "Gather Together Games",
+    "mins": 4,
+    "youtube": "cFVM_hwh56s",
+    "why": "To see how the old board game Go is played, before the lesson's talk of the Go program AlphaGo. No screen time is needed for the rest of the lesson."
+   }
+  },
+  {
+   "op": "set",
+   "path": "buy.3.why",
+   "value": "For the cards in Fool the Rule and the labels in The Training Set."
+  },
+  {
+   "op": "set",
+   "path": "buy.5.item",
+   "value": "A small beginner's Go set with a 9 by 9 board, about ₹500, optional."
+  },
+  {
+   "op": "set",
+   "path": "buy.5.why",
+   "value": "To try the old board game Go that the AlphaGo team worked with."
+  },
+  {
+   "op": "set",
+   "path": "buy.1.used_in",
+   "value": [
+    "a1",
+    "e1",
+    "e2",
+    "g1",
+    "p1"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "The beans settled on a rule about mangoes, but a rule is not understanding. A picture network was fooled by a hidden pattern. Paati knew why she wanted a sweet mango."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "Kavya's beans, the fooled network and the robot arm all show the same thing. Tools can be powerful, but sense and care must guide them."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Pick up a fruit or any small object. Close your eyes. Notice its weight, its smell and its texture. Notice any memory it brings. Count how many clues you noticed at once."
+  },
+  {
+   "op": "set",
+   "path": "roots.ask.1",
+   "value": "What should never be decided by a program alone?"
+  },
+  {
+   "op": "set",
+   "path": "roots.ask.2",
+   "value": "What do you know that you could never learn from numbers alone?"
+  },
+  {
+   "op": "insert",
+   "list": "roots.teachings",
+   "after": "end",
+   "item": {
+    "source": "Advaita Vedanta teaching (paraphrased, no verse cited)",
+    "teaching": "One line of Indian thought says consciousness is the ground of everything that exists, not something that only humans or brains have.",
+    "link": "This is one view on whether a computer could have experience. Other views say experience comes only from living bodies, or from certain patterns of work. Nobody has settled it."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "roots.science",
+   "after": "end",
+   "item": {
+    "text": "Whether a computer could ever have experience is an open question.",
+    "status": "debated"
+   }
+  },
+  {
+   "op": "set",
+   "path": "sources.founder.1",
+   "value": "The Turing game and the Chinese room are covered in sci.what-is-real.other-minds.L4, and this lesson gives only one short card on whether a computer could have experience."
+  },
+  {
+   "op": "insert",
+   "list": "sources.science",
+   "after": "end",
+   "item": "Hunt, G. R. (1996). Manufacture and use of hook-tools by New Caledonian crows. Nature 379: 249-251."
+  },
+  {
+   "op": "insert",
+   "list": "sources.science",
+   "after": "end",
+   "item": "Weir, A. A. S., Chappell, J. and Kacelnik, A. (2002). Shaping of hooks in New Caledonian crows. Science 297: 981."
+  },
+  {
+   "op": "insert",
+   "list": "sources.science",
+   "after": "end",
+   "item": "Buolamwini, J. and Gebru, T. (2018). Gender Shades: intersectional accuracy disparities in commercial gender classification. PMLR 81: 77-91."
+  },
+  {
+   "op": "insert",
+   "list": "sources.science",
+   "after": "end",
+   "item": "Deng, J., Dong, W., Socher, R., Li, L.-J., Li, K. and Fei-Fei, L. (2009). ImageNet: a large-scale hierarchical image database. CVPR 2009."
+  },
+  {
+   "op": "insert",
+   "list": "sources.science",
+   "after": "end",
+   "item": "Kunz, E. M. and others (2025). Inner speech in motor cortex and implications for speech neuroprostheses. Cell 188."
+  },
+  {
+   "op": "insert",
+   "list": "sources.science",
+   "after": "end",
+   "item": "Avargues-Weber, A. and Giurfa, M. (2013). Conceptual learning by miniature brains. Proceedings of the Royal Society B 280: 20131907."
+  },
+  {
+   "op": "insert",
+   "list": "sources.science",
+   "after": "end",
+   "item": "Hochner, B. (2012). An embodied view of octopus neurobiology. Current Biology 22: R887-R892."
+  },
+  {
+   "op": "set",
+   "path": "playtest.flashcard_words",
+   "value": [
+    "Artificial neuron",
+    "Weight",
+    "Threshold",
+    "Perceptron",
+    "Layer",
+    "Feature",
+    "Brain-computer interface",
+    "Adversarial image",
+    "AI (artificial intelligence)",
+    "Experience"
+   ]
+  }
+ ]
+}

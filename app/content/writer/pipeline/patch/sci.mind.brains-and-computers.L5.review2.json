@@ -1,0 +1,46 @@
+{
+ "unit": "sci.mind.brains-and-computers.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "An artificial neuron is a tiny sum inside a computer. It adds its weighted inputs and fires when the total is big enough. Its weights can be nudged after each mistake, so it makes fewer mistakes. Real neurons are slow but work all at once, brains of crows, octopuses and bees do hard jobs in very different ways, and nobody agrees whether any computer could have experience. In medical trials, brain implants let some people with paralysis move robot arms and turn attempted speech into words."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "In 2025 a Stanford team decoded a little silent inner speech in four people, with many mistakes. They also tested a password to keep private thoughts private. Experts are still working out the risks and rules."
+  },
+  {
+   "op": "set",
+   "path": "terms.17.meaning",
+   "value": "Computer programs that find patterns in large amounts of numbers, words or pictures. They use the patterns to sort, predict or make new text, pictures or sounds. Science and philosophy do not agree on whether any program has experience of its own."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.definition",
+   "value": "An AI helper is a pattern-finding program that can be wrong. Use it with a grown-up, share nothing private, and tell a trusted grown-up if something feels wrong."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Cathy Hutchinson had a stroke that left her unable to move her arms and legs or to speak. Her mind was clear, but the signals from her brain no longer reached her muscles. In 2005, many years later, she chose to join a research trial called BrainGate in the United States. Surgeons placed a sensor smaller than a fingernail, with 96 hair-thin electrodes, on her motor cortex. A decoder program was adjusted, session by session, to match patterns of firing with the movements she tried to make. In April 2011 the team filmed her guiding a robot arm by trying to move her own. She reached for a bottle of coffee, lifted it to her lips and drank. It was the first time in about 15 years that she had taken a drink without a helper. Leigh Hochberg, one of the scientists, said the team would never forget her smile. In 2023, Pat Bennett, who had lost clear speech to an illness called ALS, took part in a trial at Stanford. Sensors in speech areas of her brain let a program turn her attempted words into text. It ran at 62 words a minute, with about one word in four wrong. She has said she hopes it will help people who cannot speak stay connected to the wider world."
+  },
+  {
+   "op": "set",
+   "path": "jokes.6",
+   "value": {
+    "j": "What do beans and neurons have in common?",
+    "a": "Both are small, and many together can do big jobs."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.7",
+   "value": {
+    "j": "Which saucer ended up heavier in the Mango Machine?",
+    "a": "Smell, with two beans to softness's one."
+   }
+  }
+ ]
+}
