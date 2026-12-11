@@ -39,7 +39,7 @@
     },
     {
      "who": "Jain thinkers, in the Tattvartha Sutra, chapter 2",
-     "explanation": "This text lists five senses of the body, and counts the mind as another organ. It teaches that living beings have from one to five senses. This is an old and careful list, and modern biology finds many more."
+     "explanation": "This text lists touch, taste, smell, sight and hearing, and counts the mind as a further organ. It teaches that living beings have from one up to five of these. This is an old and careful list, and modern biology finds many more."
     }
    ],
    "art": "A gate drawn in a cell, with a small picture of light, a push and a chemical each trying a different gate, and one gate opening with a spark running along a nerve.",
@@ -248,7 +248,7 @@
    "concept": "What it is like for another animal to sense a field is not known, and science has no way to measure it yet",
    "status": "debated",
    "definition": "An animal's experience, if she has one, is what it is like to be that animal. Science can measure signals and behaviour. It cannot measure experience directly.",
-   "description": "Researchers can show that a shark's nerve cells respond to a field the size of a speck of dust, and that the shark swims to a buried electrode. These are findings. What a shark experiences, whether it is like seeing, hearing or something we have no word for, is not known. In 1974, the philosopher Thomas Nagel asked 'What is it like to be a bat?' to make a point: even if we knew every fact about a bat's sonar, we might still not know what it is like. Some scientists think experience is likely in all animals with brains. Some think it may reach further. Others think we cannot tell. Any picture that we draw of a turtle's magnetic sense is ours.",
+   "description": "Researchers can show that a shark's nerve cells respond to a field the size of a speck of dust, and that the shark swims to a buried electrode. These are findings. What a shark experiences, whether it is like seeing, hearing or something we have no word for, is not known. In 1974, the philosopher Thomas Nagel asked 'What is it like to be a bat?' He made a point. Even if we knew every fact about a bat's sonar, we might still not know what it is like. Some scientists think experience is likely in all animals with brains. Some think it may reach further. Others think we cannot tell. Any picture that we draw of a turtle's magnetic sense is ours.",
    "examples": [
     "A thermal camera shows heat as colours. A pit viper's brain gets the same kind of heat news, but we cannot tell whether it feels like colour, like touch or like neither.",
     "A blind person who clicks to find a doorway can tell us how it works. She cannot show us a bat's experience.",
@@ -514,7 +514,7 @@
     "'Why do you click?' whispered Mithra.",
     "'To listen to the beach,' said Zainab Aunty. 'Each click comes back from whatever is near. The dune comes back soon and sharp. The sea comes back as a wide soft hush. I know where the dune ends. I know that the volunteer ahead is standing still.'",
     "Selvi, who led the walk, raised her hand. She was a college student with a red torch and a rope. 'Quiet, everyone. The nest has opened.'",
-    "The sand shook and fell in. A hundred turtles, each about as long as a matchbox, climbed out of one small hole and set off towards the sea. They moved in a crowd, flippers flicking, tiny and certain.",
+    "The sand shook and fell in. A hundred turtles, each about as long as a matchbox, climbed out of one small hole and set off towards the sea. They moved in a crowd, flippers flicking, tiny and quick.",
     "'How do they know the way?' whispered Mithra.",
     "'They do not know about the sea,' Selvi said softly. 'They head for the brightest horizon. Over the water, the sky is a little lighter than over the land. And they go downhill. That is why we ask the tea stall to switch off its big lamp tonight.'",
     "'So they find the sea by light,' said Zainab Aunty, 'and I find it by echo. Nobody gets the same beach.'",
@@ -525,6 +525,7 @@
     "She stopped and turned her face to the sea. 'Close your eyes, Mithra. Now point to the waves.' Mithra pointed. 'Open them.' The foam shone pale where her finger was aimed.",
     "'It sounded as if it came from where it looked,' Mithra said.",
     "'Your ears and your eyes agreed, so you never noticed that your brain was stitching them together. It does with light and sound what my clicks do with echoes. Both make one beach out of small pieces.'",
+    "Mithra shut her eyes again. Now she heard the hush of the sea and, under it, the dry whisper of small flippers on sand. 'It is a different beach with my eyes shut,' she said. 'It is the same beach,' said Zainab Aunty. 'You are only taking a different slice of it.'",
     "One tiny turtle turned from the others and began to crawl towards the road, where a street lamp gleamed. Selvi did not touch her. She asked the stall owner, who stood nearby, to put out the last lamp. After a moment, the little turtle swung round and followed the others to the foam.",
     "A wave lifted the last of them and took her. 'Out into the Bay of Bengal,' said Selvi. 'Nobody has followed one all the way and back.'",
     "'In many years,' said Zainab Aunty, 'a grown female may crawl up this same beach. She will carry a picture of it that you cannot have and I cannot have. I would like to ask her what it was like.'",
@@ -603,7 +604,7 @@
    "If your brain builds one picture from many pieces, who is looking at it?",
    "Is the picture you have the world, or only your part of it?"
   ],
-  "art": "A child sitting under a banyan tree with eyes closed and thin lines of sound, light and warmth arriving from different sides and meeting in a small glowing picture above her head."
+  "art": "A child sitting under a banyan tree with eyes closed and thin lines of sound, light and heat arriving from different sides and meeting in a small glowing picture above her head."
  },
  "open_questions": [
   {

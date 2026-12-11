@@ -1,0 +1,752 @@
+{
+ "id": "sci.mind.brain-habits.L5",
+ "title": "The resting brain: the default network, daydreams, the story we tell about ourselves, and how to notice a habit",
+ "level": 5,
+ "summary": {
+  "text": "When you are doing nothing at all, your brain still uses almost as much fuel as when you solve a puzzle. What is it doing? In this lesson you test whether a task you know by heart leaves more room for your mind to wander than a new one. You meet the default network of the brain, which remembers, imagines and tells stories about you, and the tools for noticing a habit in yourself. You also see what scientists still argue about, kindly and with no blame.",
+  "art": "A child sitting on a step at the edge of backwaters with a thought cloud above her head full of small pictures, a past festival, a drawing of a fish and tomorrow's school bag, and a ferry crossing in the distance."
+ },
+ "intro": {
+  "hook": "Think about the way to school or to the shop today. Can you remember every step? Where was your mind while you walked?",
+  "text": "Most people find that their mind was somewhere else, with a game, a friend, tomorrow or yesterday. That is not a fault. It is what a brain does. Today you test it. You copy words you know by heart, and then copy words in a new way, while a grown-up checks where your mind is. Then you meet a network of the brain that scientists found by accident, and ask who tells the story about you and how to notice what you do without thinking.",
+  "art": "A child writing the days of the week on lined paper while a grown-up taps the table with one finger, and a small timer between them."
+ },
+ "outcomes": [
+  "I can explain that a resting brain is busy, using the numbers for fuel, and say how scientists first noticed the default network.",
+  "I can say what the default network seems to do: remember, imagine, think about other people and think about oneself.",
+  "I can explain why practised tasks leave more room for the mind to wander, and give evidence from a study and from my own test.",
+  "I can say what daydreaming is good for, and what studies on wandering and happiness do and do not show.",
+  "I can describe the idea that the brain builds a story of 'me', and give the views of Dennett, Strawson and the Buddha.",
+  "I can name simple ways to notice a habit, with their strengths and limits, without blaming anyone.",
+  "I can say what scientists know and still argue about, and that anyone who finds attention or worry hard should tell a trusted grown-up and not diagnose themselves."
+ ],
+ "explanations": [
+  {
+   "concept": "The resting brain is not idle: it uses almost as much fuel as a working brain",
+   "status": "defined",
+   "definition": "A brain's fuel is mostly sugar and oxygen, brought by the blood. Brain scans can show where it is used.",
+   "description": "Your brain is about 2 parts in every 100 of your body's weight. It uses about 20 parts in every 100 of the fuel your body burns at rest. That is true when you are lying still and thinking of nothing in particular. When people do a hard task, the brain's fuel use rises by only a few parts in a hundred. Marcus Raichle at Washington University in St Louis stressed this point in the 1990s and 2000s. Most of the brain's work goes on whether or not you are given a job. For a long time, scientists pictured the brain as a machine that waits for a signal. The numbers say that it is always going.",
+   "examples": [
+    "A phone on standby with its screen dark is still running many small jobs, and it still uses charge.",
+    "A city at night has its lights on and its trains running, even when few people travel.",
+    "A ferry tied up at the jetty with its engine on idle still burns diesel."
+   ],
+   "perspectives": [],
+   "art": "Two brains side by side, one labelled 'resting' and one labelled 'solving a puzzle', each with a bar of fuel use, the two bars almost the same height.",
+   "context": "This card shows with numbers that a resting brain is busy, which is the starting point for the lesson.",
+   "one_view": "The fuel figures come from many laboratories and agree. What the brain does with all that fuel is the question the next cards take up."
+  },
+  {
+   "concept": "The default network was found by accident, when some brain areas went quiet during tasks",
+   "status": "defined",
+   "definition": "A brain scan, such as PET or fMRI, shows which parts of the brain use more fuel or blood flow at a given moment.",
+   "description": "In the 1990s, researchers used PET scans to find which brain areas work during a task, such as reading words. They compared a scan taken during the task with a scan taken while the person lay still, at rest. To their surprise, some areas used more fuel during rest than during the task. Gordon Shulman and colleagues reported this in 1997 across many tasks. In 2001, Marcus Raichle, with Debra Gusnard and others, named it the default mode of brain function. Nancy Andreasen's team had already noticed in 1995 that people at rest had streams of memory and thought. Also in 1995, Bharat Biswal showed that distant areas of a resting brain rise and fall together.",
+   "examples": [
+    "A person in a scanner is asked to rest, and later says that they thought about dinner and a friend's message.",
+    "In the same person, a reading task makes the reading areas more active and some of these other areas less active.",
+    "The same pattern has been found in people of many ages and countries."
+   ],
+   "perspectives": [
+    {
+     "who": "Gordon Shulman, Marcus Raichle and Debra Gusnard, at Washington University",
+     "explanation": "They argued that the quieting of these areas during tasks was a clue to a standing activity of the brain, and not just noise. They gave the pattern the name 'default mode'."
+    },
+    {
+     "who": "Nancy Andreasen, a psychiatrist at the University of Iowa",
+     "explanation": "In 1995 her team described what people thought about while resting in a scanner as random episodic silent thought. She tied it to memory areas, and her work is often left out of the usual story."
+    }
+   ],
+   "art": "Two brain scans with coloured patches, one labelled 'doing a task' with the patches in the reading area and one labelled 'resting' with different patches along the middle.",
+   "context": "This card tells how the default network was found, and by whom."
+  },
+  {
+   "concept": "A brain network is a set of areas that rise and fall together, and the default network often takes turns with networks for tasks",
+   "status": "defined",
+   "definition": "A brain network is a group of brain areas, joined by nerve fibres, that tend to be active together.",
+   "description": "Scientists find networks by checking which areas become active together over time. The default network includes areas along the middle of the brain, at the front and at the back, and on the sides. Another network switches on when you focus on something outside, such as copying a word. A third, called the salience network, notices something important, such as a loud noise or your own name, and switches attention. Often, when the focus network goes up, the default network goes down, like two children on a see-saw. But they are not always opposed. In creative thinking, researchers such as Roger Beaty have found them working together.",
+   "examples": [
+    "Reading a hard sentence turns up the focus network and turns down the default network.",
+    "Your name called across a crowded room makes you turn, because the salience network picks it out.",
+    "Planning how to rearrange a room can use focus and default networks together."
+   ],
+   "perspectives": [
+    {
+     "who": "Marcus Raichle and colleagues",
+     "explanation": "They describe the networks as taking turns, with the default network quieter during a demanding task and more active at other times."
+    },
+    {
+     "who": "Roger Beaty and colleagues, who study creative thinking",
+     "explanation": "They found that when people think of new ideas, the default and focus networks work together, so the see-saw picture is only part of the story."
+    }
+   ],
+   "art": "A head drawn in outline with three coloured networks, one for focus, one for default and one for noticing, and thin lines joining them.",
+   "context": "This card says what a brain network is and how three of them work with each other."
+  },
+  {
+   "concept": "The default network seems to help us remember, imagine, think about other people and think about ourselves",
+   "status": "idea",
+   "definition": "Autobiographical memory is memory of events in your own life, such as your last birthday.",
+   "description": "When people are asked to recall their own past, to picture a future event, to guess what another person is thinking, or to judge whether a word describes them, the default network becomes active. These jobs have one thing in common. Each takes you out of the present moment, into another time, another place or another mind. Researchers such as Randy Buckner, Jessica Andrews-Hanna and Daniel Schacter have argued that the network builds scenes and stories out of memory. That fits with daydreaming. But it is a summary of many experiments, and scientists do not yet agree on exactly what the network does.",
+   "examples": [
+    "Remembering where you sat at last year's festival uses autobiographical memory.",
+    "Picturing what you will say to a friend tomorrow uses the same areas.",
+    "Wondering why a friend is quiet today asks the brain to imagine another mind."
+   ],
+   "perspectives": [
+    {
+     "who": "Randy Buckner, Jessica Andrews-Hanna and Daniel Schacter",
+     "explanation": "They describe the default network as a system that uses memory to build mental scenes, whether of the past, the future or other people's minds."
+    },
+    {
+     "who": "Researchers who point out the limits",
+     "explanation": "They say that these are patterns in scans. A scan shows where blood flow changes, and it does not by itself say what job the network does."
+    }
+   ],
+   "art": "A child's head with a thought bubble divided into four small pictures: a remembered festival, a picture of tomorrow, a friend's face and a mirror.",
+   "context": "This card lists the jobs the default network seems to do, and where the evidence stops."
+  },
+  {
+   "concept": "Nearly half the time, people's minds are not on what they are doing",
+   "status": "defined",
+   "definition": "Mind-wandering is when your thoughts drift away from what you are doing.",
+   "description": "In 2010, Matthew Killingsworth and Daniel Gilbert at Harvard made a phone app that beeped at random moments and asked people what they were doing, what they were thinking about, and how they felt. About 2,250 adults answered. At nearly half of the beeps, about 47 in every 100, people's minds were on something other than what they were doing. This was true in nearly every activity. It was least in exercise and lively talk. People reported feeling less happy when their minds wandered to unpleasant or neutral things. When the thoughts were pleasant, people were about as happy as when they stayed on task. Nobody should be blamed for wandering. Nearly everyone does it.",
+   "examples": [
+    "A person washing dishes thinks about a party next week.",
+    "A student listening to a lesson thinks about what to eat at break.",
+    "A bus passenger realises she has passed her stop while thinking about a letter."
+   ],
+   "perspectives": [
+    {
+     "who": "Matthew Killingsworth and Daniel Gilbert",
+     "explanation": "They argued that a wandering mind is linked to unhappiness, and noted that the unhappiness seemed to follow the wandering more than the other way round."
+    },
+    {
+     "who": "Researchers who point to limits in the study",
+     "explanation": "The people were adult phone users, mostly in rich countries. Children and families in India were not in it. A link between two things does not show that one causes the other."
+    }
+   ],
+   "art": "A bar showing a day with 47 coloured segments out of 100 marked 'mind elsewhere', beside a phone with a small beep sound.",
+   "context": "This card gives a number for how often people's minds wander, and what that number does and does not show."
+  },
+  {
+   "concept": "Tasks you have practised leave more room for the mind to wander",
+   "status": "defined",
+   "definition": "An automatic task is one done well without having to decide each step.",
+   "description": "In 2007, Malia Mason, Michael Norton, Daniel Wegner and colleagues asked people to do a task. Some had practised it many times, and some had not. People who had practised, and so could do it without thinking about each step, reported more wandering thoughts and showed more activity in the default network. People doing a new task, which needed attention, had fewer wandering thoughts. A habit saves effort, and the saved effort leaves room. A walk to school that you have made a hundred times leaves your mind free to visit last night or tomorrow. It is also why you can hardly remember a journey that you make every day.",
+   "examples": [
+    "Chopping onions that you have chopped for years lets the cook's mind drift, while a new recipe holds her attention.",
+    "A child riding a bicycle for the first time thinks only about the bicycle. A year later, the same child thinks about lunch.",
+    "In the Beep and Check test, a sentence you know by heart should leave more room for the mind to leave than a sentence you copy a new way."
+   ],
+   "perspectives": [
+    {
+     "who": "Malia Mason, Michael Norton and Daniel Wegner",
+     "explanation": "They argued that the brain moves attention away from tasks that no longer need it, and the default network fills the room."
+    },
+    {
+     "who": "Jonathan Smallwood and Jonathan Schooler, who study failures of attention",
+     "explanation": "They note that mind-wandering also occurs during demanding tasks, and that it can then cost something, for example when you read a page and do not take it in."
+    }
+   ],
+   "art": "Two columns of a child's face, one writing a new word with a frown and one copying a practised word with a faraway look and a small cloud above the head.",
+   "context": "This card links habits to wandering: a habit saves effort, and the saving leaves room for the mind to leave."
+  },
+  {
+   "concept": "Mind-wandering is useful: it plans, and it helps ideas come",
+   "status": "defined",
+   "definition": "Incubation is the way a problem you have set aside can come to a solution while your mind is on something else.",
+   "description": "Much of what the mind wanders to is the future. In 2012, Benjamin Baird, Jonathan Schooler and colleagues gave people a problem of thinking up unusual uses for everyday objects. After a break, some people did an easy task that let the mind wander, some did a hard task, and some rested. On a repeat of the same problem, the people who did the easy task did best. They called this incubation. Daydreaming also lets you rehearse what you will say to a friend, plan a route or imagine how a story ends. Many writers and artists describe ideas arriving on a walk or in a bath. Wandering can also cost you, if you miss what a teacher says. The skill is to be able to choose when.",
+   "examples": [
+    "A weaver who is deep in a repeated pattern may find a new border design coming to her.",
+    "A child waiting for a bus plans how to build a bridge for a school project.",
+    "A walk can help with a problem. In 2014, Marily Oppezzo and Daniel Schwartz found that people walking gave more new ideas than people sitting."
+   ],
+   "perspectives": [
+    {
+     "who": "Benjamin Baird and Jonathan Schooler",
+     "explanation": "They argued that letting the mind wander on a simple task gives hidden ideas time to come up, which a hard task does not."
+    },
+    {
+     "who": "Teachers and parents who worry about attention",
+     "explanation": "They point out that wandering costs when it happens at the wrong time, such as during a lesson or while crossing a road. They say that children also need quiet time to daydream."
+    }
+   ],
+   "art": "A child on a long walk with a small light bulb appearing over her head, beside a desk with a closed book.",
+   "context": "This card shows what wandering is good for, and why it can still cost something."
+  },
+  {
+   "concept": "Part of the default network seems to build a story of 'me' from memory",
+   "status": "idea",
+   "definition": "Self-reference is thinking about yourself, such as 'I am good at drawing'.",
+   "description": "In 2002, William Kelley, Todd Heatherton and colleagues showed people words such as 'friendly' or 'clumsy' and asked whether each one describes them. Areas along the middle of the brain, which belong to the default network, were more active for these self-judgements than for judgements about a famous person. The brain does not keep a finished picture of you in one place. It builds a picture each time, from memories of what you did and what others said. The picture can be changed. Each telling is a little different. This is why the story you tell about yourself can drift, and why a friend's story of the same day may not match yours.",
+   "examples": [
+    "'I am always late' is a story. It may be based on three late days and many days on time.",
+    "Two cousins recall the same wedding and tell different stories, and both are sure.",
+    "A diary written at the time can differ from a memory of the same day later."
+   ],
+   "perspectives": [
+    {
+     "who": "William Kelley, Todd Heatherton and colleagues",
+     "explanation": "They argued that some of the middle areas of the brain help us think about ourselves, and that this is one of the jobs of the network."
+    },
+    {
+     "who": "Hazel Markus and Shinobu Kitayama, who study culture and the self",
+     "explanation": "In 1991 they argued that in many cultures people describe themselves mostly through their relationships, for example as a daughter, a neighbour or a friend, and not through traits. Brain studies since then suggest that the self-picture differs between cultures."
+    }
+   ],
+   "art": "A girl looking into a hand mirror that shows a drawing of several small scenes from her day, and a friend's mirror beside it showing slightly different scenes.",
+   "context": "This card shows how the brain builds a story of the self out of memory, and that the story can change."
+  },
+  {
+   "concept": "Is the 'me' a story? Philosophers and traditions disagree",
+   "status": "debated",
+   "definition": "A narrative self is the idea that who you are is the story you tell about your life.",
+   "description": "The philosopher Daniel Dennett argued that the self is like a centre of gravity. You cannot find it as a thing inside an object, yet it is a useful way of speaking about the whole. He called it a centre of narrative gravity, a story that a brain tells about itself. Galen Strawson answered that some people do not live their lives as a story at all, and that this is a normal way to live. The Buddha taught anatta, no fixed self, saying that what we call 'I' is a flow of body, feelings, perceptions, habits and awareness with no owner behind it. Advaita Vedanta says that the self is real, and is awareness itself. Science cannot settle this yet.",
+   "examples": [
+    "A person who has lost their memory of a year still seems to be the same person to those who love them.",
+    "A person who says 'I do not think about my life as a story' may still keep a clear sense of themselves.",
+    "A child who says 'I used to be shy' tells a story about the earlier self."
+   ],
+   "perspectives": [
+    {
+     "who": "Daniel Dennett, a philosopher",
+     "explanation": "He said the self is a helpful story that a brain builds, with no inner owner to find. The story is real as a pattern, in the way that a centre of gravity is real."
+    },
+    {
+     "who": "Galen Strawson, a philosopher, in 2004",
+     "explanation": "He argued that many people experience life as a series of moments with no story running through it, and that a good life needs no such story."
+    },
+    {
+     "who": "The Buddha, in the early teachings on anatta",
+     "explanation": "He taught that no fixed self can be found when one looks closely at body, feelings, perceptions, habits and awareness, and that clinging to a fixed self brings suffering."
+    },
+    {
+     "who": "Advaita Vedanta, a school of Indian thought",
+     "explanation": "It teaches that the self is the unchanging awareness that notices every thought and story. The stories change and the one who sees them does not."
+    }
+   ],
+   "art": "A central figure with four thought bubbles around it, one with a story book, one with a flowing river, one with a lamp and one with a blank square.",
+   "context": "This card gives four serious views on whether the self is a story, and says that the question is open."
+  },
+  {
+   "concept": "Thought habits: the same loop of cue, action and reward can run inside the head",
+   "status": "idea",
+   "definition": "A thought habit is a way of thinking that starts by itself when something sets it off.",
+   "description": "A habit has a cue, an action and a reward. The action can be a thought. A cue such as a test paper, a message or a quiet moment can set off a thought such as 'I will do badly', and a small feeling follows. If this repeats, the thought may come faster and faster. Nearly everyone has thoughts that loop. The psychologist Susan Nolen-Hoeksema studied thoughts that go round and round on the same worry, which she called rumination, and found that they are common, and can make a low mood last longer. This is not a fault of character. If a worry weighs heavy or will not leave, the right step is to tell a trusted grown-up. Doctors and counsellors help many people with this.",
+   "examples": [
+    "A child who always thinks 'everyone will laugh' on walking into a new class has a thought habit set off by the cue.",
+    "A person who thinks 'I should have said something else' for the third time that evening is looping.",
+    "A song that plays in the head all day is a loop of a harmless kind."
+   ],
+   "perspectives": [
+    {
+     "who": "Susan Nolen-Hoeksema, a psychologist, from the 1990s",
+     "explanation": "She found that people who dwell on the same worry tend to stay low for longer, and that taking a break by doing something absorbing helps for a time."
+    },
+    {
+     "who": "Patanjali, in the Yoga Sutras, chapter 1",
+     "explanation": "He described the mind's movements, which he called vrittis, as something that can be watched and slowed through practice. He saw watching as the start of freedom from them."
+    }
+   ],
+   "art": "A looping arrow going from a test paper to a thought cloud to a worried face and back to the paper, with a small hand holding a pencil near the arrow.",
+   "context": "This card shows that a habit can be a way of thinking, and that talking to a trusted grown-up helps when a loop weighs heavy."
+  },
+  {
+   "concept": "A habit can be noticed with a few simple tools, and noticing comes before changing",
+   "status": "defined",
+   "definition": "Self-monitoring is noticing or writing down your own actions as they happen.",
+   "description": "You cannot change what you cannot see. Psychologists teach three simple tools. First, a diary of the cue, the action and the reward. For three days, whenever you notice a habit, write what was happening just before, what you did, and how you felt after. Second, a pause. When you catch yourself, stop for one breath before going on. Third, a kind helper. Ask someone you trust to tell you, gently, when they see it. Studies find that simply keeping track of a behaviour can change it a little. A treatment called habit reversal, made by Nathan Azrin and Robert Nunn in 1973, begins with awareness. Therapists use it for habits such as nail-biting, and it is done with a trained person.",
+   "examples": [
+    "A child who bites her nails notes in a diary that it happens most while watching a screen.",
+    "A pause of one breath before reaching for a snack gives a moment to ask 'am I hungry?'",
+    "A friend says, with a smile, 'you are doing the foot thing again', and the child notices."
+   ],
+   "perspectives": [
+    {
+     "who": "Nathan Azrin and Robert Nunn, behavioural psychologists",
+     "explanation": "They showed in 1973 that awareness of a habit, followed by learning a different action, helped people stop habits that they found troubling."
+    },
+    {
+     "who": "Teachers of vipassana, a Buddhist way of watching",
+     "explanation": "They teach noticing breath, feelings and thoughts as they arise, without judgement. They say that seeing a habit clearly weakens its pull, and warn that noticing is not a way of scolding yourself."
+    }
+   ],
+   "art": "A small notebook with three columns headed cue, action and feeling, three lines filled in with pictures, and a pencil beside it.",
+   "context": "This card gives three plain ways to notice a habit, and says why noticing comes first."
+  },
+  {
+   "concept": "Putting a name to a feeling can calm it a little",
+   "status": "idea",
+   "definition": "Affect labelling is putting a feeling into words, such as 'I feel nervous'.",
+   "description": "In 2007, Matthew Lieberman and colleagues showed people pictures of faces with strong feelings. When people put a name to the feeling, activity in the amygdala, a part of the brain tied to alarm, was lower than when they only looked. Other studies find that saying 'I am nervous' can make the nervous feeling a little weaker. The effects are small and not found in every study. It does not mean that a feeling is wrong. It means that putting a name to a feeling is a first step in noticing it, and noticing is the start of choosing what to do. A simple way to try is to say, 'I notice I feel ...' and name it.",
+   "examples": [
+    "A child before a school play says quietly, 'I notice I feel nervous', and finds the feeling a bit smaller.",
+    "A child who says 'I feel cross because I was left out' may find it easier to talk about than a child who only slams a door.",
+    "Many families have a chart of feeling words on the fridge for this reason."
+   ],
+   "perspectives": [
+    {
+     "who": "Matthew Lieberman and colleagues, University of California, Los Angeles",
+     "explanation": "They argued that putting feelings into words engages thinking areas that quiet the alarm areas. They treat it as a simple, everyday way of coping."
+    },
+    {
+     "who": "Researchers who ask for more evidence",
+     "explanation": "They say the effects are small, vary between people and need to be repeated in children. They advise against promising too much."
+    }
+   ],
+   "art": "A child with a stormy cloud above her head, then the same child saying a feeling word, with the cloud smaller.",
+   "context": "This card shows how a simple naming of a feeling may help in noticing, and why scientists are careful about claims."
+  },
+  {
+   "concept": "Does mindfulness help? Results are mixed",
+   "status": "debated",
+   "definition": "Mindfulness is paying attention to the present moment, on purpose, and without judging it.",
+   "description": "Mindfulness comes from Buddhist practice. Jon Kabat-Zinn made it into a clinic programme in 1979. In 2011, Judson Brewer and colleagues found that experienced meditators showed less activity in the default network during meditation than beginners. Reviews of many studies find modest benefits for worry and low mood in adults. In 2022, a large trial of about 8,000 teenagers in English schools, called MYRIAD, found that teaching mindfulness did no better than usual lessons on the main measures of well-being. Scientists still argue about who it helps, how much, and how best to teach it. Many families find a minute of quiet breathing pleasant, and that is reason enough to try. It is not a cure.",
+   "examples": [
+    "A minute of watching your breath before a test is one way to try it.",
+    "Some schools in India begin the day with a quiet minute of sitting.",
+    "The MYRIAD trial followed students for a year after the lessons."
+   ],
+   "perspectives": [
+    {
+     "who": "Jon Kabat-Zinn and teachers of mindfulness",
+     "explanation": "They say that mindfulness is a skill built by practice, and that a short course is not enough to judge it. They say it is more than a technique."
+    },
+    {
+     "who": "Judson Brewer and colleagues, who studied the brain of meditators",
+     "explanation": "They found that experienced meditators showed less default network activity. They say that this may be how practice quiets rumination, though the link is not proven."
+    },
+    {
+     "who": "The MYRIAD trial team, led by Willem Kuyken",
+     "explanation": "They found no added benefit for the school programme as taught. They say that this does not rule out benefits for some students, or for other ways of teaching."
+    }
+   ],
+   "art": "A child sitting cross-legged with a hand on her tummy and a small wave drawn rising and falling over her, beside a graph with a flat line labelled 'school trial'.",
+   "context": "This card gives the evidence for and against mindfulness, and says that the question is open."
+  },
+  {
+   "concept": "A child's default network is still being built",
+   "status": "defined",
+   "definition": "A brain network matures when the connections between its areas grow stronger and work more smoothly together.",
+   "description": "In 2008, Damien Fair, Bradley Schlaggar and colleagues scanned children aged 7 to 9 and adults at rest. In children, the areas of the default network were less joined up than in adults, and looked more like separate pieces. They join with age, through the teenage years and into the twenties. So a child's wandering mind is not the same as an adult's. A nine-year-old's brain is still wiring itself, and a child cannot be blamed for what an unfinished system does. Connections that are used often grow stronger, which is why practice and sleep matter.",
+   "examples": [
+    "A nine-year-old finds it harder than an adult to sit through a long talk without drifting.",
+    "A teenager's networks are still changing, so her focus and wandering shift from year to year.",
+    "Sleep helps the brain strengthen the connections used during the day."
+   ],
+   "perspectives": [],
+   "art": "Two head outlines side by side, a child's with a network of dotted lines and gaps, and an adult's with the lines joined.",
+   "context": "This card says that a child's brain is still being built, so wandering is not a fault.",
+   "one_view": "The result has been found in several groups of children. How much the changes matter for daily life is still being studied."
+  },
+  {
+   "concept": "People differ in how much their minds wander, and no one should diagnose themselves or a friend",
+   "status": "defined",
+   "definition": "Attention is the brain's way of choosing which signals to follow.",
+   "description": "Some people's minds wander more than others', and the same person wanders more when tired, hungry, worried or bored. Some people find it much harder than others to keep attention where they want it. This can have many causes, such as too little sleep, worry, trouble seeing or hearing, or a difference in how a brain works. Doctors use the name attention-deficit hyperactivity disorder, ADHD, for a lasting pattern of difficulty with attention and activity, and only a doctor or psychologist can decide, after talking with the person and their family. Never decide for yourself, or for a friend, that something is wrong. If you find it hard to stay with things and it troubles you, tell a trusted grown-up, who can arrange help. Needing help is common and is no failure.",
+   "examples": [
+    "A child who was awake half the night finds it hard to keep attention the next day.",
+    "A child who cannot see the board well may seem to drift, and glasses may fix it.",
+    "Many children and adults with a diagnosis of ADHD do well when family, school and doctors work together."
+   ],
+   "perspectives": [
+    {
+     "who": "Doctors and psychologists who diagnose attention differences",
+     "explanation": "They describe it as a difference in how a brain develops, which has many forms. They say help can include routines, teaching changes and, for some people, medicines given by a doctor."
+    },
+    {
+     "who": "Teachers and parents who stress that children differ",
+     "explanation": "They say that sleep, hunger, noise, boredom and the way a lesson is taught change how well any child pays attention, and that these should be looked at first."
+    }
+   ],
+   "art": "A calm classroom with children sitting in different ways, one gazing at the window, one drawing, one writing and one asking a teacher a question, with a trusted grown-up kneeling beside one of them.",
+   "context": "This card says that people differ, that nobody should be blamed, and that the first step is to tell a trusted grown-up."
+  },
+  {
+   "concept": "Other animals have brain networks like the default network, and whether they daydream is not known",
+   "status": "idea",
+   "definition": "Replay is the way nerve cells fire again in the same order as during an earlier experience.",
+   "description": "In 2012, Hanbing Lu, Yihong Yang and colleagues found a network in the brains of rats with a plan like that of the default network in people. Researchers have since reported similar networks in monkeys and in dogs. This shows that an always-active brain is old. It does not show that a rat or a dog daydreams. Matthew Wilson and Bruce McNaughton found in 1994 that sleeping rats fire cells in the order that they did when running a maze by day. David Redish and Adam Johnson found in 2007 that rats stopped at a choice point seem to run through the paths ahead. These are findings about nerve cells. What it is like for the animal, if anything, is not known.",
+   "examples": [
+    "A rat paused at a fork in a maze fires nerve cells in the order of one path and then the other.",
+    "A dog lying quietly in the sun shows brain activity even with no task.",
+    "Many animals twitch and move while asleep, and researchers study what their nerve cells are doing."
+   ],
+   "perspectives": [
+    {
+     "who": "Researchers who study rats and other animals",
+     "explanation": "They say that the replay in rats gives a way to study memory and planning in a being who can be recorded from. They see links to human wandering."
+    },
+    {
+     "who": "Researchers who are careful about inner experience",
+     "explanation": "They say that nerve cells firing in order is a measurement, not a report of a thought or picture. They say we cannot yet tell whether a rat has anything like a daydream."
+    }
+   ],
+   "art": "A rat in a maze with a faint dotted path glowing ahead of her, and beside it a sleeping rat with the same path drawn in light above her head.",
+   "context": "This card shows that always-active brain networks are found in other animals, and says plainly what is not known."
+  },
+  {
+   "concept": "Scientists still argue about what to call this network and what it does",
+   "status": "debated",
+   "definition": "Reverse inference is the mistake of reasoning from 'this brain area is active' to 'this particular thought is happening'.",
+   "description": "Some scientists say that 'default' is a poor name, because the network is also active during many tasks, such as remembering and thinking about other people, and because it is never really at rest. Raichle himself noted that the name only says the network was found when people were not given a task. Others argue that the network is better seen as a set of smaller networks. Scans show blood flow, which is only an indirect sign of what nerve cells do, and different scanning methods do not always agree. Russell Poldrack warned in 2006 against reasoning from a scan to a thought. None of this makes the findings useless. It means today's map of the brain is a first draft.",
+   "examples": [
+    "A news headline says 'the brain's love centre found', but one area is active in many different things.",
+    "The same area may help in remembering and in imagining, so a scan cannot tell which one a person is doing.",
+    "Two research groups using different scanners can find slightly different borders for the network."
+   ],
+   "perspectives": [
+    {
+     "who": "Marcus Raichle",
+     "explanation": "He has said that 'default' only describes how the network was found. He sees it as an important system whose job is still being worked out."
+    },
+    {
+     "who": "Jessica Andrews-Hanna and colleagues",
+     "explanation": "They found that the network splits into smaller parts which do different jobs, such as thinking about the self and thinking about others, and they say that one name hides this."
+    },
+    {
+     "who": "Russell Poldrack, a neuroscientist",
+     "explanation": "In 2006 he warned that most brain areas take part in many tasks, so seeing an area active cannot tell you what a person thinks. He asked for more careful reasoning."
+    }
+   ],
+   "art": "A brain map drawn as a rough sketch with pencil lines and rubber marks, with a label 'first draft' and a magnifying glass over one blurry border.",
+   "context": "This card says why scientists treat today's picture of the default network as unfinished."
+  },
+  {
+   "concept": "Thinkers in India and elsewhere described the wandering mind long ago, and each offered a way of watching it",
+   "status": "idea",
+   "definition": "A contemplative practice is a regular, quiet exercise of attention, such as watching the breath.",
+   "description": "In the Bhagavad Gita, chapter 6, verses 34 and 35, Arjuna says that the mind is restless, strong and hard to hold, like the wind. His teacher answers that it can be held by practice, called abhyasa, and by letting go. In the Yoga Sutras, chapter 1, Patanjali begins by describing yoga as the quieting of the movements of the mind. Early Buddhist teaching, in the Dhammapada verses 33 and 34, says that the mind is flighty and hard to guard, and that a wise person makes it straight, as a maker of arrows straightens a shaft. Each saw wandering as part of the mind, and none called it a sin. Some studies find that attention can be trained a little, but the effects are small.",
+   "examples": [
+    "A Carnatic music student repeats the same short phrase of notes again and again, and notices each time the mind drifts.",
+    "A potter in a village near Thanjavur watches the wheel while her mind goes to the market, and comes back to the clay.",
+    "Many families use a few quiet minutes of breath-counting in the morning."
+   ],
+   "perspectives": [
+    {
+     "who": "The Bhagavad Gita, chapter 6",
+     "explanation": "It says that a restless mind can be held by steady practice and by not clinging to results, and that this is hard but possible."
+    },
+    {
+     "who": "Patanjali, in the Yoga Sutras",
+     "explanation": "He teaches that the mind's movements can be quieted by practice and by letting go, and that when they are quiet the one who watches stands clear."
+    },
+    {
+     "who": "The Buddhist Dhammapada",
+     "explanation": "It teaches that a trained mind brings happiness, and compares training the mind to a maker of arrows, who patiently straightens a shaft."
+    }
+   ],
+   "art": "A line of three seated figures, one with a lamp, one with a bow and arrow, and one beside a flowing stream, each with a thought cloud calming above them.",
+   "context": "This card shows that people noticed and worked with a wandering mind long before brain scans."
+  },
+  {
+   "concept": "Resting scans let scientists map brains without asking people to do anything, which helps with children and patients",
+   "status": "defined",
+   "definition": "A resting-state scan is a brain scan taken while a person simply lies still, with no task.",
+   "description": "Because a resting scan needs no task, it can be done with babies sleeping in a scanner, with people who cannot follow instructions, and with people who are very ill. Researchers can compare how networks are wired in different groups and at different ages. Hospitals and institutes in India, such as NIMHANS in Bengaluru, use brain imaging for research and care. Scans are also used to plan operations. But a scan tells us far more about groups of people than about one person. A doctor does not decide what is wrong with someone from a resting scan alone, and no scan can read a person's thoughts.",
+   "examples": [
+    "A sleeping baby can be scanned without being asked to do anything.",
+    "A surgeon plans around the areas for speech by mapping them before an operation.",
+    "A study compares how well-connected the networks are in children of different ages."
+   ],
+   "perspectives": [
+    {
+     "who": "Researchers and doctors who use scans in India and elsewhere",
+     "explanation": "They say that resting scans give a way to study the brain in people who cannot do tasks, and to follow how brains change as children grow."
+    },
+    {
+     "who": "Neuroscientists who warn about brain-scan headlines",
+     "explanation": "They say that colourful pictures can seem more certain than they are, and that stories such as 'a scan can read your mind' go far beyond the evidence."
+    }
+   ],
+   "art": "A sleeping baby on a small bed that slides into a scanner with a parent's hand resting on her foot, and a coloured map of the brain on a screen.",
+   "context": "This card shows how resting scans are used, and what they cannot do."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Your own name can catch your attention even when you are not listening for it.",
+   "evidence": "In 1959, Neville Moray asked people to repeat a message played into one ear while a different message played into the other. About one in three noticed their own name in the ear they were meant to ignore. The result shows that the brain sorts signals for importance below the level of attention."
+  },
+  {
+   "text": "People often do not notice for a while that their mind has wandered.",
+   "evidence": "Jonathan Schooler and colleagues, from 2002, asked people to read and press a key whenever they noticed their mind drift. They also sounded random checks. Many checks caught a mind that had wandered without the person noticing it, which is why the Beep and Check test uses a tap and not only the child's own notice."
+  },
+  {
+   "text": "Walking can help people think of new ideas.",
+   "evidence": "In four experiments published in 2014, Marily Oppezzo and Daniel Schwartz at Stanford found that people walking, indoors or outdoors, thought of more new uses for everyday objects than people sitting. The effect was strongest soon after the walk and was still found in a later test of the same people."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "People use only 10 percent of their brains.",
+   "who": "A popular saying, repeated in films and magazines",
+   "for": "Some areas look quiet in a scan, and people say they could do much more if they used the rest.",
+   "against": "Over a day, scans show activity in nearly every area, and damage to almost any small area causes some loss. The brain uses about a fifth of the body's fuel, and it would be wasteful to keep unused tissue.",
+   "status": "rejected",
+   "context": "This card takes on a popular saying that the lesson's numbers contradict."
+  },
+  {
+   "claim": "A wandering mind is a sign of a lazy or weak mind.",
+   "who": "A common belief at home and in classrooms",
+   "for": "Wandering can make people miss things and sometimes it goes with a low mood.",
+   "against": "Nearly half of ordinary waking time is spent wandering, and it helps with planning and new ideas. Brains differ and a child's network is still being built, so wandering says nothing about laziness.",
+   "status": "rejected",
+   "context": "This card says why wandering should not be treated as a fault."
+  },
+  {
+   "claim": "The default network is the seat of the self.",
+   "who": "Some neuroscientists and popular writers, against others who disagree",
+   "for": "Areas of the network are active when people think about themselves, remember their lives and imagine their futures.",
+   "against": "The same areas are active in many other tasks. People with damage to parts of the network can keep a clear sense of themselves. Many scientists say there is no one place where a self sits.",
+   "status": "debated",
+   "context": "This card is one of the main open arguments about the default network."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Your brain uses almost as much fuel at rest as at work. If it is always busy, what does 'doing nothing' even mean?",
+   "kind": "deep",
+   "hint": "Think about what you could mean by 'nothing', and what you are comparing with."
+  },
+  {
+   "q": "When your mind wanders, is it you who wanders, or does something happen to you?",
+   "kind": "deep",
+   "hint": "Think about who decides where the mind goes, and who notices when it has gone."
+  },
+  {
+   "q": "A practised task leaves the mind free to wander. Is a habit a gift of freedom or a loss of attention?",
+   "kind": "big",
+   "hint": "Think about what you would have to attend to if you had no habits at all, and what you would miss if you had only habits."
+  },
+  {
+   "q": "If the brain builds a story of 'me' each time it is asked, which version is the real one: the one you tell, the one friends tell, or the one a diary shows?",
+   "kind": "deep",
+   "hint": "Think about how you could check each version, and what each would leave out."
+  },
+  {
+   "q": "Some people say they live by a life story, and others say they do not. Could both be right about themselves?",
+   "kind": "deep",
+   "hint": "Think about what it would mean for two brains to build a self in different ways."
+  },
+  {
+   "q": "Seeing a thought as 'a thought' and not as 'the truth' sounds simple. What might make it easier, and what might make it harder?",
+   "kind": "big",
+   "hint": "Think about a thought you were sure of that turned out wrong, and what helped you see it."
+  },
+  {
+   "q": "If scientists cannot yet say what the default network does, how much should we trust a headline about a brain scan?",
+   "kind": "big",
+   "hint": "Think about what a scan measures, and what has to be added to turn it into a claim about a thought."
+  },
+  {
+   "q": "A rat who replays a maze path in sleep may or may not daydream. What would you need to find out to tell?",
+   "kind": "deep",
+   "hint": "Think about what nerve cells firing in order shows, and what it does not show."
+  },
+  {
+   "q": "People in many cultures described the wandering mind and made practices for watching it. What might it mean that so many arrived at the same problem?",
+   "kind": "big",
+   "hint": "Think about what in the brain, and in daily life, would make the problem easy to notice."
+  }
+ ],
+ "story": {
+  "title": "The Ferry and the Wandering Mind",
+  "mins": 7,
+  "read_aloud": true,
+  "note": "A made-up story set on the ferry between Vypin and Fort Kochi, Kerala. Anjali, Imran, Saraswathi and the old man are imagined. What is real: the Chinese fishing nets of Fort Kochi, the brain using about a fifth of the body's fuel at rest, and a study in which people's minds were away from what they were doing at nearly half of random checks.",
+  "text": [
+    "Every morning, Anjali, who was nine, crossed the water from Vypin to Fort Kochi on the ferry on her way to school. Every morning the ferry pulled out at the same time, past the same Chinese fishing nets and the same circling gulls. Today she realised that she had no memory of the crossing at all. Her body had been on the boat, but her mind had been somewhere else.",
+    "'You went away again,' said Imran, who was ten and sat beside her. 'You looked at the nets and you were not there.'",
+    "Anjali felt her ears turn hot. 'I should pay attention,' she said. 'I am useless.'",
+    "Saraswathi chechi, who steered the ferry, laughed from the wheel. She was fifty-eight, and she had made this crossing more times than she could count. 'Useless? Come here, both of you. Stand next to me.'",
+    "'Do you know what I did in the last ten minutes?' she asked. 'I thought about my niece's wedding, the price of sardines and whether the rain would hold. My hands steered the whole way. I did not decide to think any of it.'",
+    "'But you did not crash,' said Imran.",
+    "'A part of me keeps watch. Look.' A small fishing boat shot across their path. Before the children had even seen it, Saraswathi had eased back the engine and turned the wheel. 'You see? The part that wanders never switched off the part that watches.'",
+    "Anjali looked at the engine house. 'It is still running, even when we are tied up.'",
+    "'On idle,' said Saraswathi. 'It still burns diesel. A book I read says your brain is the same. Lying still and thinking of nothing, it burns nearly as much fuel as when you do a sum. It is never switched off.'",
+    "'Does everyone's mind wander?' asked Anjali.",
+    "'Nearly half the time, scientists say, when they ask people at random moments what they are thinking about. Mine used to go to unhappy places, and I scolded it, and it only went further. Now when I notice that I am gone, I say to myself, there you go again, and I come back. No scolding.'",
+    "An old man in a white mundu, who had been listening from the bench, spoke up. 'My teacher used to say the mind is like the water here. Move your hand through it and it ripples. Leave it alone and it settles. Only a fool hits the water to stop the ripples.'",
+    "'And hitting makes more ripples,' said Saraswathi.",
+    "'But why does it go at all?' asked Imran.",
+    "'Because the crossing is easy for me. What my hands know, my head can leave. You would not wander so much if you were learning something new.' She took a coil of rope from a hook and showed Imran a knot he had never tied. For five whole minutes his tongue stuck out and he thought of nothing else.",
+    "Anjali watched him. Then she said slowly, 'When I said I am useless, that was not what happened. What happened was that my mind went visiting. And then I told myself a story about it.'",
+    "'Mm,' said Saraswathi. 'A story comes quick. I am useless is a story. My mind wandered is what happened. Try to tell them apart, and be kind to the one who wandered. And when your mind goes, count three breaths. In, one. Out, two. That is all.'",
+    "'Where did your mind go this morning?' asked Imran.",
+    "Anjali thought. 'To last year's festival. And then to what to draw in art class. A fish, with the nets around it.'",
+    "'That is already a good drawing,' said Saraswathi. 'The mind goes visiting, and sometimes it brings something back.'",
+    "The ferry bumped the jetty, and the gulls rose. Anjali stepped onto the stones and turned around. 'Chechi, when I noticed that my mind had gone, who was it that noticed?'",
+    "Saraswathi smiled and reached for the rope. 'That,' she said, 'is a question for a much longer crossing.'"
+  ],
+  "epiphany": "A mind that has been given nothing to do is not empty. It remembers, imagines and tells stories, and a part of it keeps watch. A story such as 'I am useless' is not the same as what happened, and noticing the difference is a skill that can be practised kindly.",
+  "ask": [
+   "When you noticed that your mind had wandered, who or what was it that noticed?",
+   "What is a story you tell about yourself that may be only a story, and how could you check?"
+  ],
+  "art": [
+   "A small ferry crossing a wide backwater at morning with Chinese fishing nets on the shore, gulls overhead and a girl and boy standing beside a woman at the wheel.",
+   "A girl looking at the water with a thought bubble full of small scenes, a festival, a drawing of a fish and a school bag.",
+   "A woman's hand turning a ferry wheel as a small boat shoots across the water ahead, with a boy's hands tying a new knot with a rope in the foreground."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time, many scientists pictured the resting brain as quiet, switching on only when given a job, like a machine waiting for a signal. In 1924, Hans Berger, a German psychiatrist, recorded electrical waves from a person's head, and in 1929 published that they went on even when the person did nothing, but many doubted him for years. In the 1990s, brain scans showed more. In 1995, Nancy Andreasen's team described the random streams of memory and thought in people at rest, and Bharat Biswal showed that distant areas of a resting brain rise and fall together. In 1997, Gordon Shulman and colleagues saw that some areas used more fuel at rest than during tasks. In 2001, Marcus Raichle and Debra Gusnard named it the default mode. Much about what the network does is still argued.",
+  "who": "Hans Berger, Nancy Andreasen, Bharat Biswal, Gordon Shulman, Marcus Raichle, Debra Gusnard",
+  "when": "1924 CE to 2001 CE",
+  "wrong_idea": "That the resting brain is quiet and switches on only when it is given a task."
+ },
+ "roots": {
+  "context": "We have been learning about the resting brain, daydreams and the story the brain tells about me. Now we ask what this tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Beep and Check test, your mind was away more often when you copied words you knew by heart than when you copied them in a new way. Nobody sent it away. Part of you was copying, and another part was making thoughts of its own. So some of your thoughts arrive without being chosen, and you only find them by noticing.",
+   "habit": "We say 'I think' as if one boss chose every thought. The test shows thoughts arriving by themselves, and a second step, which is noticing them.",
+   "evidence": "In the Beep and Check test, a grown-up tapped the table at six surprise moments in each round, and each time you said whether your mind had been on the writing or somewhere else. Usually there were more 'elsewhere' answers during the practised writing than during the new one. If your counts were equal, that is a result too. It may mean that the new task was not very new."
+  },
+  "three": {
+   "who_am_i": "Part of what you call 'me' is a story that your brain builds from memory each time it is asked. You can notice the story, and see that it is not the same as what happened. So you are both the one inside the story and the one who can see it.",
+   "what_is_life": "A living brain does not rest. Even a rat in sleep seems to replay her day. A living being is a process that keeps going, with a rhythm of focus and wandering, and both are useful.",
+   "what_is_this_world": "A brain builds a world from the signals it gets, and builds a past and a future from memory. So the 'now' that we live in is made from what we remember and imagine, as well as from what we sense. The world as we know it is built by many such brains, joined by talk."
+  },
+  "thread": "The resting brain keeps telling stories about the past, the future and 'me', and a part of it can notice the stories. Consciousness is the ground from which every such process arises, and the one who tells, the one who notices and the story are that one ground at different levels. Many scientists do not accept this last step. They say that noticing is another brain process, with no extra ground behind it. Their view is given below.",
+  "teachings": [
+   {
+    "source": "Brihadaranyaka Upanishad 4.4.5",
+    "teaching": "A person is made of desire. As their desire is, so is their will. As their will is, so is their deed. And as their deed is, so they become.",
+    "link": "The lesson found a chain inside the head, from cue to thought to feeling to repeated habit. The Upanishad says that what is repeated shapes who we become, and noticing the chain is the first step to changing it."
+   },
+   {
+    "source": "Dhammapada, verses 1 and 2",
+    "teaching": "The mind comes before all things. If a person speaks or acts with a clear mind, happiness follows them like a shadow that never leaves.",
+    "link": "The lesson showed thoughts arriving by themselves and habits forming from them. The Dhammapada teaches that we are shaped by where the mind goes, which is why noticing it matters."
+   },
+   {
+    "source": "Thirukkural 34, by Thiruvalluvar",
+    "teaching": "To have no stain in the mind is the whole of virtue. All else is only noise.",
+    "link": "The lesson found a story-telling brain that can drift into worry loops. The Kural points to the inner state as the place to look, and the lesson gives simple, kind ways of looking at it."
+   }
+  ],
+  "science": [
+   {
+    "text": "The brain is always active, and a network that is active at rest takes part in remembering, imagining and thinking about people and about oneself.",
+    "status": "idea"
+   },
+   {
+    "text": "Noticing a habit or a thought is a first step in changing it, and simple tools such as a diary and a pause help.",
+    "status": "idea"
+   }
+  ],
+  "other_view": {
+   "who": "Many neuroscientists and philosophers who are physicalists",
+   "view": "Noticing a thought is another brain process, with no extra ground behind it. The sense of an inner watcher is something the brain produces, and it needs no deeper explanation."
+  },
+  "practice": {
+   "title": "Three breaths back",
+   "mins": 3,
+   "say": "Sit still and let your mind do what it likes for one minute. When you notice that it has gone somewhere, say quietly, 'there you are', and count three breaths. In, one. Out, two. In, three. Then go back to sitting. Do not scold yourself for the trips. Each time you notice is the practice.",
+   "kid": "Sit still for one minute. When you notice your mind has gone somewhere, say 'there you are'. Count three slow breaths. Do not scold yourself. Noticing is the practice."
+  },
+  "ask": [
+   "When you notice a thought, who is it that notices?",
+   "Which story about yourself have you told so often that it feels like a fact?",
+   "If your mind is always busy, what would it be like to be quiet, and who would be there?"
+  ],
+  "art": "A child sitting by water at dusk, with small thought clouds floating up from her head like lanterns, and a larger calm shape behind her watching them go."
+ },
+ "open_questions": [
+  {
+   "q": "What does the default network actually do?",
+   "why_open": "Scans show where it is active, and many jobs are listed, such as memory, imagining and thinking about people. No theory has yet explained how all of them fit together."
+  },
+  {
+   "q": "Is mind-wandering good or bad for learning in children?",
+   "why_open": "Wandering helps with planning and ideas, and it costs when you miss what is taught. The balance has been studied mostly in adults, and children differ widely."
+  },
+  {
+   "q": "Can attention really be trained, and how?",
+   "why_open": "Some studies find small benefits from practices such as mindfulness, and a large school trial found none. Researchers do not yet know who it helps and what kind of teaching works."
+  },
+  {
+   "q": "Why do some people's minds wander far more than others'?",
+   "why_open": "Tiredness, worry, interest and brain differences all matter. Scientists cannot yet say how much each one adds for a particular person."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "Founder's standing rules of 9 December 2026: brain habits with no blame, no self-diagnosis, and kindness about struggle",
+   "The Class 4 lesson on habits, rewards and the storytelling brain, used as the base so that cards do not repeat it"
+  ],
+  "science": [
+   "Raichle, M. E. and colleagues (2001), A default mode of brain function, Proceedings of the National Academy of Sciences",
+   "Shulman, G. L. and colleagues (1997), Searching for activations that generalize across tasks, and the decreases from rest, Journal of Cognitive Neuroscience",
+   "Andreasen, N. C. and colleagues (1995), Remembering the past: two facets of episodic memory explored with positron emission tomography, American Journal of Psychiatry",
+   "Biswal, B. and colleagues (1995), Functional connectivity in the motor cortex of resting human brain using echo-planar MRI, Magnetic Resonance in Medicine",
+   "Buckner, R. L., Andrews-Hanna, J. R. and Schacter, D. L. (2008), The brain's default network, Annals of the New York Academy of Sciences",
+   "Killingsworth, M. A. and Gilbert, D. T. (2010), A wandering mind is an unhappy mind, Science",
+   "Mason, M. F. and colleagues (2007), Wandering minds: the default network and stimulus-independent thought, Science",
+   "Baird, B. and colleagues (2012), Inspired by distraction: mind wandering facilitates creative incubation, Psychological Science",
+   "Oppezzo, M. and Schwartz, D. L. (2014), Give your ideas some legs, Journal of Experimental Psychology: Learning, Memory, and Cognition",
+   "Kelley, W. M. and colleagues (2002), Finding the self? An event-related fMRI study, Journal of Cognitive Neuroscience",
+   "Markus, H. R. and Kitayama, S. (1991), Culture and the self, Psychological Review",
+   "Dennett, D. C. (1992), The self as a center of narrative gravity; Strawson, G. (2004), Against narrativity, Ratio",
+   "Nolen-Hoeksema, S. (1991), Responses to depression and their effects on the duration of depressive episodes, Journal of Abnormal Psychology",
+   "Azrin, N. H. and Nunn, R. G. (1973), Habit-reversal: a method of eliminating nervous habits and tics, Behaviour Research and Therapy",
+   "Lieberman, M. D. and colleagues (2007), Putting feelings into words, Psychological Science",
+   "Brewer, J. A. and colleagues (2011), Meditation experience is associated with differences in default mode network activity and connectivity, Proceedings of the National Academy of Sciences",
+   "Kuyken, W. and colleagues (2022), Effectiveness of universal school-based mindfulness training compared with normal school provision (the MYRIAD trial), Evidence-Based Mental Health",
+   "Fair, D. A. and colleagues (2008), The maturing architecture of the brain's default network, Proceedings of the National Academy of Sciences",
+   "Lu, H. and colleagues (2012), Rat brains also have a default mode network, Proceedings of the National Academy of Sciences",
+   "Wilson, M. A. and McNaughton, B. L. (1994), Reactivation of hippocampal ensemble memories during sleep, Science; Johnson, A. and Redish, A. D. (2007), Journal of Neuroscience",
+   "Poldrack, R. A. (2006), Can cognitive processes be inferred from neuroimaging data?, Trends in Cognitive Sciences",
+   "Moray, N. (1959), Attention in dichotic listening, Quarterly Journal of Experimental Psychology; Smallwood, J. and Schooler, J. W. (2006), The restless mind, Psychological Bulletin"
+  ]
+ },
+ "playtest": {
+  "note": "Written as a deep part only. Brain facts are given as findings from named studies, and the limits of each are stated. Wandering is treated as normal and useful, with no blame. Card on attention says plainly that no one should diagnose themselves or a friend, and points to a trusted grown-up. Card on thought loops points to a trusted grown-up for heavy worries. No treatment is advised for children except naming feelings and breathing.",
+  "main_investigation": "The Beep and Check test. Materials: lined paper, a pencil, a timer or clock, a grown-up. Two tasks use the same seven words, the days of the week. Task A is the practised task: write the seven days in the usual order, again and again, neatly, for 3 minutes. Task B is the new task: write each day with its letters in reverse order, such as 'yadnoM', again and again, for 3 minutes. Before you start, write a guess: in which task will my mind be away more often, and why? During each round, the grown-up taps the table gently with one finger six times, at uneven gaps of about 10 to 40 seconds, and says nothing else. At each tap the child says 'on' if their mind was on the writing a moment ago, or 'off' if it was somewhere else, even a little, and the grown-up ticks the answer on a score sheet. Do the rounds in this order: A, B, A, B, with a one-minute rest between rounds. Total time is about 20 minutes, in one sitting, with no waiting days. Do it at the same place and time of day, with phones out of the room. Add the 'off' ticks for the two A rounds and for the two B rounds, and compare. The grown-up must not praise or scold any answer: 'off' is normal and is the thing being measured. Backup: if the counts are equal, make Task B harder, for example by writing the days backwards in alphabetical order, or run longer rounds of 5 minutes, and try again another day. If the child finds it stressful, stop. The grown-up can also do the test and compare.",
+  "verify": [
+   "Brain is about 2 parts in 100 of body weight and uses about 20 parts in 100 of resting fuel; task increases of a few parts in 100 (Raichle).",
+   "Shulman and colleagues 1997; Raichle and Gusnard 2001 (name 'default mode'); Andreasen 1995 random episodic silent thought; Biswal 1995 resting synchrony.",
+   "Roger Beaty's work on default and control networks working together in creative thinking.",
+   "Buckner, Andrews-Hanna and Schacter 2008; the jobs of the network.",
+   "Killingsworth and Gilbert 2010: about 2,250 adults, about 47 percent of samples off task, the direction of the link with happiness, and that wandering was least in exercise and lively talk.",
+   "Mason, Norton, Wegner and colleagues 2007: practised tasks and more mind-wandering and default network activity.",
+   "Baird, Schooler and colleagues 2012 incubation; Oppezzo and Schwartz 2014 walking.",
+   "Kelley, Heatherton and colleagues 2002 self-judgement and middle brain areas; Markus and Kitayama 1991.",
+   "Dennett's centre of narrative gravity; Strawson 2004 'Against narrativity'; the Buddha's anatta; Advaita Vedanta's view of the self.",
+   "Nolen-Hoeksema on rumination; Patanjali, Yoga Sutras chapter 1 on the mind's movements.",
+   "Azrin and Nunn 1973 habit reversal and its use for nail-biting; Lieberman and colleagues 2007 affect labelling and the amygdala.",
+   "Kabat-Zinn 1979; Brewer and colleagues 2011; MYRIAD trial 2022 (about 8,000 students, no added benefit on main measures).",
+   "Fair, Schlaggar and colleagues 2008 children aged 7 to 9 versus adults.",
+   "ADHD described only as a lasting pattern diagnosed by a doctor or psychologist; wording checked with a clinician.",
+   "Lu, Yang and colleagues 2012 rat default mode network; monkeys and dogs reports; Wilson and McNaughton 1994; Johnson and Redish 2007.",
+   "Poldrack 2006 on reverse inference; Raichle's remark on the name.",
+   "Bhagavad Gita 6.34 and 6.35; Dhammapada 33 and 34, and verses 1 and 2; Brihadaranyaka Upanishad 4.4.5; Thirukkural 34 and its wording.",
+   "Moray 1959 own name in an ignored ear, about one in three; Schooler on meta-awareness and random checks.",
+   "Hans Berger 1924 recording and 1929 paper; NIMHANS use of brain imaging.",
+   "Claim that nearly every brain area shows activity over a day and that damage to small areas causes loss (the 10 percent myth)."
+  ],
+  "flashcard_words": [
+   "habit",
+   "default network",
+   "network",
+   "brain scan",
+   "mind-wandering",
+   "attention",
+   "automatic",
+   "autobiographical memory",
+   "incubation",
+   "narrative",
+   "self",
+   "rumination",
+   "self-monitoring",
+   "mindfulness",
+   "amygdala",
+   "replay",
+   "reverse inference",
+   "meditation",
+   "diagnosis",
+   "trial"
+  ]
+ }
+}

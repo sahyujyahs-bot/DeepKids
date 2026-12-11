@@ -136,7 +136,7 @@
    "concept": "Cells also die on purpose, and this planned death helps a body stay well",
    "status": "defined",
    "definition": "Apoptosis is a tidy, planned way for a cell to die, when signals tell the cell to do so.",
-   "description": "Not every cell death is damage. Before you were born, your fingers were joined like a paddle, and cells in the gaps died on purpose to free each finger. A tadpole's tail disappears the same way as the tadpole becomes a frog. In a grown person, tens of billions of cells die on purpose each day and are replaced. The planned death keeps tissues tidy. It also removes cells that are badly damaged before they can cause trouble. In 1998, Sydney Brenner, Robert Horvitz and John Sulston showed, in a tiny worm, that exactly 131 cells die in the same places every time the worm grows. So dying cells are part of how a living body is built and kept.",
+   "description": "Not every cell death is damage. Before you were born, your fingers were joined like a paddle, and cells in the gaps died on purpose to free each finger. A tadpole's tail disappears the same way as the tadpole becomes a frog. In a grown person, tens of billions of cells die on purpose each day and are replaced. The planned death keeps tissues tidy. It also removes cells that are badly damaged before they can cause trouble. Sydney Brenner, Robert Horvitz and John Sulston, who shared the 2002 Nobel Prize, showed in a tiny worm that exactly 131 cells die in the same places every time the worm grows. So dying cells are part of how a living body is built and kept.",
    "examples": [
     "A tadpole's tail is taken in by the body as the legs grow.",
     "The cells in the gap between two growing fingers die so that each finger stands free.",
@@ -243,8 +243,7 @@
    "examples": [
     "A mouse: about 600 beats a minute, about 2 years, about 600 million beats in a lifetime.",
     "An elephant: about 30 beats a minute, about 60 years, about 900 million beats.",
-    "A person: about 70 beats a minute, about 80 years, about 3 billion beats.",
-    "Inside one kind, the rule can reverse. Large dog breeds usually live shorter lives than small ones."
+    "A person: about 70 beats a minute, about 80 years, about 3 billion beats."
    ],
    "perspectives": [
     {
@@ -381,7 +380,7 @@
    "description": "Large studies follow the same people for decades. The Seattle Longitudinal Study, begun by K. Warner Schaie in 1956, tested thousands of adults at intervals. On average, speed in solving new puzzles starts to slow in middle age. But vocabulary and general knowledge keep rising into the sixties and seventies. Laura Carstensen at Stanford found that older adults tend to put more weight on what matters most to them, and on closeness. Many surveys find that older adults report feeling calmer than younger adults. These are averages. Each person differs, and many people stay sharp, learn new skills and start new work in later life.",
    "examples": [
     "A fisherwoman who has worked the same coast for fifty years can read the sky and the sea in a way that a young person has not yet learned.",
-    "Karthyayani Amma of Kerala passed a literacy exam at the age of 96.",
+    "A teacher who has retired from school often knows a whole village's families and stories better than any new arrival.",
     "A grown-up who has told the same story many times often tells it better than any new teller."
    ],
    "perspectives": [
@@ -456,7 +455,7 @@
    "perspectives": [
     {
      "who": "Confucius, in the Analects, book 2, about 500 BCE",
-     "explanation": "He said that to give parents food is not enough, because we feed dogs and horses too. Without respect, he asked, what is the difference? Care is warmth and respect together."
+     "explanation": "He said that to give parents food is not enough, because we feed dogs and horses too. Without respect, he asked, what is the difference? Care means kindness and respect together."
     },
     {
      "who": "Indian traditions of seva, or selfless service",
@@ -738,7 +737,7 @@
    "Brain neurogenesis debate: Boldrini, Gage versus Sorrells and Alvarez-Buylla (2018); check names and sides.",
    "Hayflick and Moorhead 1961; Baker and van Deursen 2011 senescent cell clearance in mice; Judith Campisi's trade-off idea for senescent cells.",
    "Ohsumi 1990s yeast work and Nobel 2016; Beth Levine, Beclin 1, 1999; Lindahl, Modrich and Sancar, Nobel Prize in Chemistry 2015.",
-   "Brenner, Horvitz and Sulston and 131 cells that die in the worm, the Nobel year (2002, not 1998 as written in the apoptosis card: please fix to 2002 if the reviewer agrees).",
+   "Brenner, Horvitz and Sulston and 131 cells that die in the worm, the Nobel Prize of 2002 for the work on planned cell death.",
    "Medawar 1952, Williams 1957, Kirkwood 1977 (disposable soma), Rose 1984 fruit flies, Partridge and Farquhar 1981, Rubner 1908, Austad 1993 opossums (what exactly was measured), guppy study 2004 (Reznick) result.",
    "Heartbeats: mouse about 600 a minute, elephant about 30, person about 70 (sums: about 0.6, 0.9 and 3 billion).",
    "Jonathan the tortoise on Saint Helena, hatched about 1832, arrived 1882; Adwaita at Alipore Zoo died 2006, claimed age about 250, Clive died 1774.",

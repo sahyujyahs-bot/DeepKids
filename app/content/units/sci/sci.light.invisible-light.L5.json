@@ -1,0 +1,599 @@
+{
+ "id": "sci.light.invisible-light.L5",
+ "title": "Invisible light: how telescopes see the sky our eyes cannot, from radio to gamma rays",
+ "level": 5,
+ "summary": {
+  "text": "The same patch of sky looks quite different through a radio dish, an infrared camera and an X-ray telescope. Why does each kind of light show something new, and why are radio dishes so large? In this lesson you test how the size of an opening sets the finest detail you can see. Then you follow the whole range of light from radio waves to gamma rays, and meet the telescopes in India and in space that read each part of it.",
+  "art": "One galaxy drawn five times side by side in radio, infrared, visible light, ultraviolet and X-rays, each in a different colour set, with a telescope under each."
+ },
+ "intro": {
+  "hook": "Look at a car's headlights from far away. At first they are one blur of light. Come closer and they split into two. Nothing changed about the car. What changed was how much detail your eyes could pick out. Why do far-off things need big telescopes?",
+  "text": "Light comes in a long family of waves, from radio waves as long as a building to gamma rays smaller than an atom. Our eyes use a small slice. Telescopes can use every part of the family, and each part shows something the others hide. But there is a catch. The longer the wave, the bigger the opening needed to see fine detail. That is why a radio telescope can be as wide as a town. Today you will test that rule yourself, and then see what it has taught us about the sky.",
+  "art": "A child looking at two distant headlights that blur into one, then split into two as the car comes nearer."
+ },
+ "outcomes": [
+  "I can name the parts of the electromagnetic spectrum in order, from radio waves to gamma rays, and say what kind of thing each one tells us about in the sky.",
+  "I can say that the finest detail a telescope can see depends on its opening and on the wavelength, and use the rule to explain why radio dishes are so large.",
+  "I can explain why several dishes joined together can act as one very wide telescope.",
+  "I can say why some telescopes must be in space, and why some are on high, dry mountains.",
+  "I can give one example of a discovery made with radio, infrared, ultraviolet, X-ray and gamma-ray telescopes.",
+  "I can name Indian telescopes and the part of the spectrum each one reads.",
+  "I can say where the story of the sky is still argued over, including who should have been credited and where telescopes should be built."
+ ],
+ "explanations": [
+  {
+   "concept": "The spectrum is a ladder of wavelengths from radio to gamma rays, and each rung tells a different story",
+   "status": "defined",
+   "definition": "The electromagnetic spectrum is the whole family of light, ordered by wavelength. Radio waves are the longest, then microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays.",
+   "description": "Wavelength is the distance from one wave crest to the next. A radio wave of the kind used to look at hydrogen gas is about 21 centimetres long. A microwave is about a millimetre to a few centimetres. Infrared is about a thousandth of a millimetre long, and visible light is about half that, from 0.4 to 0.7 thousandths of a millimetre. Ultraviolet is shorter, X-rays are about the size of an atom, and gamma rays are smaller still. Different things send out different waves. Cool gas and dust give out radio waves and infrared. Stars give out visible and ultraviolet light. Gas heated to millions of degrees gives out X-rays. The most violent events give out gamma rays. A telescope that reads one rung hears one part of the story.",
+   "examples": [
+    "A hydrogen gas cloud in space that no eye could ever see sends out radio waves 21 centimetres long.",
+    "A baby star hidden in dust glows in infrared.",
+    "The gas around a black hole, heated to millions of degrees, glows in X-rays."
+   ],
+   "perspectives": [],
+   "art": "A long ladder of rungs from radio at the bottom to gamma rays at the top, each with its wavelength, an everyday object of the same size, and a space object that glows in it.",
+   "context": "This card lays out the whole spectrum with sizes, so that each telescope in the next cards can be placed on it.",
+   "one_view": "The order and sizes of the spectrum are measured and agreed. The lesson on why they are all one thing was the one before this."
+  },
+  {
+   "concept": "The finest detail a telescope can see is about the wavelength divided by the width of its opening",
+   "status": "defined",
+   "definition": "The smallest angle that a telescope can separate is about 1.2 times the wavelength divided by the width of the opening, measured in the same units. A bigger opening sees finer detail, and a longer wave blurs more.",
+   "description": "A wave spreads out a little as it passes through any opening. The narrower the opening compared with the wave, the more it spreads, and the more a point of light is smeared into a blur. This sets a limit on detail. For your eye, with a pupil about 4 millimetres wide, the limit is about one minute of arc, which is a sixtieth of a degree. Now a radio wave is about 380,000 times longer than a light wave. So to see as sharply as your eye does at 21 centimetres, a dish would have to be about 900 metres wide. A single dish 45 metres wide sees only as sharply as about two-thirds the width of the full Moon. This one rule explains why radio dishes are huge, and why the best optical telescopes are wide mirrors.",
+   "examples": [
+    "A telescope with a mirror 10 times wider sees detail 10 times finer, using the same colour of light.",
+    "At 21 centimetres, a dish 45 metres wide can only separate things that are about 20 minutes of arc apart, which is two-thirds the width of the Moon.",
+    "Your phone's tiny camera hole is limited by the same rule, so a bigger lens on a bigger camera gives crisper pictures in good light."
+   ],
+   "perspectives": [],
+   "art": "Two pictures of the same pair of stars: a wide opening shows two sharp points, and a narrow opening smears them into one blob, with the wave drawn spreading out of the narrow gap.",
+   "context": "This card gives the one rule that explains why different telescopes look so different, and sets up the investigation.",
+   "one_view": "This rule, called the diffraction limit, follows from the wave nature of light and has been tested for two hundred years."
+  },
+  {
+   "concept": "Radio astronomy began with a hiss, and a backyard dish, and a woman who was forced to resign",
+   "status": "defined",
+   "definition": "Radio astronomy is the study of the sky by the radio waves it sends out. It began in the 1930s with accidental and amateur work.",
+   "description": "In 1932, Karl Jansky, an engineer at Bell Laboratories in the United States, was hunting for the source of static that spoiled radio calls. He found a faint hiss that rose and fell every day, and he traced it to the direction of the centre of the Milky Way. Few astronomers took notice. In 1937, Grote Reber, an engineer, built a dish 9 metres wide in his own backyard and used it to make the first maps of the radio sky. In Australia, Ruby Payne-Scott, a physicist who was among the first people to work on radio waves from the Sun, helped show that the Sun sends out radio bursts. She was forced to resign from her job in 1951 because she had married, as the rules of her time required of married women. Her work is only now being widely credited.",
+   "examples": [
+    "A radio dish and an old TV aerial work the same way: a wave pushes electrons to and fro in metal, and the tiny current is amplified.",
+    "Radio waves pass through clouds and through dust, so radio telescopes work in the day, at night and in rain.",
+    "The early radio dishes were often built from war-surplus radar equipment, after the Second World War."
+   ],
+   "perspectives": [
+    {
+     "who": "Karl Jansky, Grote Reber and the first radio astronomers",
+     "explanation": "They were engineers more than astronomers, and the field grew from their curiosity about noise. Reber paid for his dish himself and for years was almost the only radio astronomer in the world."
+    },
+    {
+     "who": "Ruby Payne-Scott, Australia, 1940s and 1950s",
+     "explanation": "She was a pioneer who worked out how to read the Sun's radio bursts. The marriage bar, which made married women leave public service jobs, ended her career at the laboratory. Historians now count her among the founders of radio astronomy."
+    }
+   ],
+   "art": "A man in a backyard beside a nine-metre dish, a woman at a radio receiver with a chart of Sun bursts, and an old hissing radio.",
+   "context": "This card tells how radio astronomy started and who is often left out of the story."
+  },
+  {
+   "concept": "A radio dish is a huge antenna: waves push electrons in the metal and the tiny currents are counted",
+   "status": "defined",
+   "definition": "An antenna turns a passing radio wave into a tiny electric current. A dish collects the wave over a wide area and brings it to a point where the antenna sits.",
+   "description": "A radio wave is a pair of changing electric and magnetic fields. When it passes over a piece of metal, the changing field pushes the electrons in the metal back and forth. This is induction, the same effect that makes a current in a coil when a magnet moves. The current is very small, perhaps a million million million times smaller than the power of a torch, so it needs to be amplified. A curved dish gathers all the waves that fall on it and bounces them to one spot. The bigger the dish, the more it collects. Because the waves are long, a dish can be made of wire mesh, as long as the holes are much smaller than the wave. The mesh is light, and the wind goes through it.",
+   "examples": [
+    "A mesh dish for 21 centimetre waves can have holes of a couple of centimetres and still act like a solid mirror.",
+    "A satellite TV dish on a roof is a small version, collecting waves from a satellite that is about 36,000 kilometres above the Earth.",
+    "The power collected by all the radio telescopes in the world in the whole of their history would barely heat a spoonful of water by a fraction of a degree."
+   ],
+   "perspectives": [],
+   "art": "A mesh dish with curved lines of incoming waves reaching a small antenna on a stalk, and electrons shown shaking in a piece of wire.",
+   "context": "This card shows how a radio dish works and links radio to the induction you learnt in the lessons on magnets and electricity.",
+   "one_view": "How antennas work is standard engineering and is agreed."
+  },
+  {
+   "concept": "Radio waves show cold hydrogen gas, which gives out a faint signal 21 centimetres long",
+   "status": "defined",
+   "definition": "A hydrogen atom can flip a tiny magnetic property of its electron, and when it does so it gives out a radio wave 21 centimetres long. Radio telescopes use this to map the gas.",
+   "description": "Hydrogen is the commonest atom in the universe, and most of it is cold and dark. It does not shine in visible light. But in 1944, Hendrik van de Hulst, a Dutch student, worked out that hydrogen atoms should give out a radio wave 21 centimetres long. Each atom does so only once in about ten million years. But there are so many atoms in space that the whole sky glows faintly. In 1951, researchers in the United States and in the Netherlands found the signal. Radio telescopes then mapped the spiral arms of our own galaxy, which cannot be seen from inside in visible light because dust blocks the view. The same wavelength is used to study the gas in distant galaxies, and to look back to a time before the first stars.",
+   "examples": [
+    "A galaxy that looks small in a photograph can have a cloud of hydrogen gas many times wider, which only radio shows.",
+    "The 21 centimetre line has a slightly different wavelength if the gas is moving towards us or away, and so it shows how galaxies spin.",
+    "Teams in India and elsewhere try to catch the faint 21 centimetre glow from the time before the first stars, when the universe was only a few hundred million years old."
+   ],
+   "perspectives": [],
+   "art": "A drawing of the Milky Way seen from above with spiral arms of hydrogen glowing in a radio colour, and a single hydrogen atom giving out a 21 centimetre wave.",
+   "context": "This card shows one thing that only radio can see, and why it matters for mapping our own galaxy.",
+   "one_view": "The 21 centimetre line is well measured and is a standard tool."
+  },
+  {
+   "concept": "Pulsars: a graduate student found a clock in the sky, and the prize went to her supervisor",
+   "status": "debated",
+   "definition": "A pulsar is a very dense, spinning star, called a neutron star, whose beam of radio waves sweeps past the Earth like a lighthouse, giving a regular pulse.",
+   "description": "In 1967, Jocelyn Bell, a graduate student at Cambridge, was checking miles of paper chart from a radio telescope she had helped to build. She noticed a small 'scruff' that repeated every 1.3 seconds, exactly. It was too regular to be a natural noise, and the first idea was that it might be a signal from someone. It was soon found to be a spinning neutron star, a star squeezed so hard that a spoonful would weigh billions of tonnes. In 1974, the Nobel Prize in Physics for the discovery went to her supervisor, Antony Hewish, and to another radio astronomer, Martin Ryle. Many scientists, including Fred Hoyle, said she should have shared it. Bell Burnell has said that she accepts the way it was done, since the work was a team effort, and in 2018 she gave away a large prize to help students who are under-represented in physics.",
+   "examples": [
+    "The pulsar at the middle of the Crab Nebula spins about 30 times each second.",
+    "The fastest known pulsars spin hundreds of times each second, faster than a kitchen mixer.",
+    "Pulsars keep time so well that astronomers use groups of them as a clock in the sky."
+   ],
+   "perspectives": [
+    {
+     "who": "The Nobel Committee, 1974",
+     "explanation": "They honoured the leader of the research group. At the time, prizes usually went to supervisors, and the discovery was described as a result of a team's design and work."
+    },
+    {
+     "who": "Fred Hoyle and other astronomers",
+     "explanation": "They said the discovery was hers, since she saw the signal and insisted it was real. They thought the prize should have named her."
+    },
+    {
+     "who": "Jocelyn Bell Burnell herself",
+     "explanation": "She has said it is the way of the time, that a student should not receive the prize against a supervisor, and she has pointed out that a prize is not the only way to be recognised. She has used her later awards to support under-represented students."
+    }
+   ],
+   "art": "A strip of paper chart with a small repeating bump circled in red, and a spinning neutron star with a beam sweeping like a lighthouse.",
+   "context": "This card shows a radio discovery that changed astronomy, and keeps open the question of who gets credit."
+  },
+  {
+   "concept": "India's giant radio telescopes use a trough on a hill at Ooty and thirty mesh dishes near Pune",
+   "status": "defined",
+   "definition": "The Ooty Radio Telescope and the Giant Metrewave Radio Telescope, or GMRT, are two large Indian radio telescopes, built under the leadership of Govind Swarup.",
+   "description": "The Ooty Radio Telescope, in the Nilgiri hills of Tamil Nadu, began work in 1970. It is a long curved trough 530 metres long and 30 metres wide, laid up a hill. Ooty lies about 11 degrees north of the equator, and the hillside is tilted to match, so the trough points along the Earth's axis and can follow a source across the sky by turning slowly. The GMRT, near Pune in Maharashtra, has thirty dishes, each 45 metres wide, made of wire mesh. Some stand near the centre and others along three arms, so that the farthest are about 25 kilometres apart. It began observing in the 1990s and works at wavelengths from about 21 centimetres up to several metres. Together the dishes sharpen the picture, as the next card shows. Both were designed and built largely in India, at a low cost.",
+   "examples": [
+    "The GMRT dishes are made from stretched wire rope and mesh, which is lighter and cheaper than a solid dish, and the wind blows through.",
+    "The Ooty telescope helped to find that radio sources twinkle, because of gas blowing out from the Sun.",
+    "In 2023 an international team using several radio telescopes, including the GMRT, reported a faint hum in the signals of pulsars, which may come from gravitational waves."
+   ],
+   "perspectives": [],
+   "art": "A long trough of mesh on a green hillside at Ooty and a Y-shaped field of thirty white dishes near Pune.",
+   "context": "This card names India's own radio telescopes and shows how the sizes in the first rule are built in practice.",
+   "one_view": "The telescopes and their design are well documented. Their discoveries are shared among many teams."
+  },
+  {
+   "concept": "Dishes far apart can work together as one huge telescope, a method called interferometry",
+   "status": "defined",
+   "definition": "In interferometry, the signals from several dishes are timed and added together. The result acts as a single dish as wide as the distance between the farthest ones.",
+   "description": "A wave from a distant source reaches one dish a tiny moment before it reaches another. A computer records the time exactly and then adds the signals with the delay taken out. The sum is much sharper than any single dish could give. This is why the GMRT's dishes are spread over 25 kilometres. At 21 centimetres, its finest detail is about 2 seconds of arc, which is about thirty times finer than the human eye, and about 500 times finer than one dish alone. Interferometry has no gaps to fill with metal, so telescopes can be as wide as a continent. In 2019, the Event Horizon Telescope joined dishes on several continents to make the first picture of a black hole's shadow, in a galaxy called M87. The Earth itself was the size of the telescope.",
+   "examples": [
+    "Two dishes 25 kilometres apart in a line see detail in a stripe across the sky, and a third dish adds a second stripe. Thirty dishes fill in the picture.",
+    "The M87 picture needed a computer to join recordings from eight observatories, each stored on hard drives that were flown to a central place.",
+    "A small group of dishes in India and South Africa joins the Square Kilometre Array project, which is building thousands of dishes."
+   ],
+   "perspectives": [],
+   "art": "Thirty dishes in a Y shape with dotted lines to one central computer, and a globe with small dishes on several continents linked by arcs.",
+   "context": "This card shows how many separate telescopes can see as one, which is how radio astronomy reaches the sharpness of an eye.",
+   "one_view": "Interferometry is standard and has been used since the 1940s."
+  },
+  {
+   "concept": "Infrared telescopes see through dust and must be kept very cold, because warm things glow in infrared",
+   "status": "defined",
+   "definition": "Infrared light passes through clouds of dust that block visible light. Because every warm thing gives out infrared, an infrared telescope has to be cooled so that its own glow does not drown the faint signal.",
+   "description": "Stars are born inside thick clouds of dust. In visible light, such a cloud looks like a black patch. Infrared passes through, and so shows the baby stars inside. The James Webb Space Telescope, launched on 25 December 2021, has a mirror 6.5 metres wide, made of 18 gold-coated hexagons. It sits about 1.5 million kilometres from the Earth, behind a sunshield the size of a tennis court. The shield keeps the mirror colder than minus 220 degrees Celsius, so that the telescope's own heat does not glow. Light from the first galaxies has been stretched by the expansion of the universe until it reaches us as infrared, and the telescope was built to catch it. It has found galaxies whose light left them when the universe was less than a billion years old.",
+   "examples": [
+    "A warm cup shows up bright in an infrared camera, and a cold one looks dark.",
+    "Infrared telescopes on the ground are put on high, dry mountains, because water vapour in the air soaks up infrared.",
+    "The Webb telescope sees the heat of a planet round another star."
+   ],
+   "perspectives": [],
+   "art": "A gold mirror of 18 hexagons behind a layered silver sunshield, with a dark dust cloud that looks black in one panel and reveals glowing baby stars in an infrared panel.",
+   "context": "This card shows what infrared telescopes find and why they must be cold, using the idea from the lesson before this that every thing glows.",
+   "one_view": "The ways infrared telescopes work are agreed, and the results of the Webb telescope are still being studied."
+  },
+  {
+   "concept": "AstroSat is India's own space observatory, and it reads visible light, ultraviolet and X-rays together",
+   "status": "defined",
+   "definition": "AstroSat is a satellite launched by the Indian Space Research Organisation on 28 September 2015, carrying five instruments that watch the same object in several kinds of light at the same time.",
+   "description": "Ultraviolet light comes from very hot young stars, and the air blocks it, so ultraviolet telescopes must fly in space. AstroSat's Ultra Violet Imaging Telescope looks at galaxies in ultraviolet, and its X-ray instruments watch black holes and neutron stars. Because they look at once, a flare in X-rays can be matched with a change in ultraviolet and visible light at the same moment. In 2020, a team led by Kanak Saha of the Inter-University Centre for Astronomy and Astrophysics in Pune reported ultraviolet light from a galaxy called AUDFs01, about 9 billion light-years away, one of the farthest seen in this way. India's first satellite, Aryabhata, in 1975, also carried an experiment to study X-rays from space. On 1 January 2024, India launched XPoSat, a satellite to study the way X-rays from black holes and neutron stars are polarised.",
+   "examples": [
+    "The Sun's UV light is blocked by the ozone layer high in the air, and the same layer shields us from the ultraviolet of the stars.",
+    "A single hot star can give out most of its light in ultraviolet, and look quite faint in visible light.",
+    "A black hole eating gas in a companion star flickers in X-rays in a fraction of a second."
+   ],
+   "perspectives": [],
+   "art": "A satellite with five instruments pointing at one galaxy, and next to it small pictures of the galaxy in visible, ultraviolet and X-ray colours.",
+   "context": "This card names an Indian space telescope and shows why looking in several kinds of light at once is powerful.",
+   "one_view": "AstroSat's instruments and launch are public record. Individual discoveries are credited to the teams who report them."
+  },
+  {
+   "concept": "X-rays cannot be bent by ordinary mirrors, so X-ray telescopes graze them, and they reveal gas heated to millions of degrees",
+   "status": "defined",
+   "definition": "X-rays go straight into most mirrors instead of bouncing off. They can be steered only at a very shallow angle, like a flat stone skipping on water.",
+   "description": "Space telescopes for X-rays are built of nested metal tubes, polished smooth, which catch X-rays at a grazing angle and guide them to a detector. The Chandra X-ray Observatory, launched in 1999 by the United States, is named after Subrahmanyan Chandrasekhar, the Indian-born physicist who studied at Presidency College in Madras and won the Nobel Prize in 1983 for his work on how stars end. X-ray telescopes show gas heated to millions of degrees, as in clusters of galaxies, and the places where matter falls into black holes and neutron stars. The air blocks X-rays, so such telescopes must be above the air. We are lucky, because those X-rays would harm living cells if they reached the ground. The Earth's air is a shield, as well as a window.",
+   "examples": [
+    "A cluster of galaxies is full of gas at about 10 million degrees, which shines in X-rays and cannot be seen in visible light.",
+    "A star torn apart by a black hole gives a burst of X-rays.",
+    "Riccardo Giacconi, who built the first X-ray telescopes, shared the 2002 Nobel Prize in Physics."
+   ],
+   "perspectives": [],
+   "art": "Nested shiny tubes seen from the end, with a ray skimming along the inside wall, and an X-ray picture of a galaxy cluster in purple.",
+   "context": "This card says how X-ray telescopes are built, and links the work to an Indian-born scientist.",
+   "one_view": "The design of grazing-angle telescopes is engineering that is agreed."
+  },
+  {
+   "concept": "Gamma-ray bursts were found by accident, and some telescopes catch gamma rays from the flashes they make in the air",
+   "status": "defined",
+   "definition": "A gamma-ray burst is a very short, very bright flash of gamma rays from far outside our galaxy. Gamma rays that hit the air make a shower of particles, which gives a faint blue flash that ground telescopes can see.",
+   "description": "In the 1960s, the United States launched satellites called Vela to watch for gamma rays from secret nuclear tests. In 1967, they found flashes that did not come from the Earth. The finding was published in 1973. Later work showed that the flashes come from galaxies billions of light-years away, which means they are among the most powerful events in the universe. Some mark the death of a very heavy star, and others the crash of two neutron stars. A gamma ray that hits the air makes a cascade of particles that move faster than light does in air, and give out a faint blue light, called Cherenkov light. In Ladakh, at Hanle, high in the Himalayas, India's MACE telescope, one of the world's highest of its kind, catches those blue flashes to find out where the gamma rays came from.",
+   "examples": [
+    "A burst can give out as much energy in a few seconds as the Sun will in its whole life.",
+    "In October 2022, a burst from a galaxy over 2 billion light-years away was so bright that it overloaded many instruments.",
+    "Gamma-ray detectors use the same idea as the Geiger counter, counting single packets of light."
+   ],
+   "perspectives": [],
+   "art": "A flash from a far galaxy, a streak of gamma rays into the air, a cone of blue light, and a telescope on a Himalayan peak catching it.",
+   "context": "This card completes the spectrum at its short end, and shows how a ground telescope can catch gamma rays indirectly.",
+   "one_view": "Gamma-ray bursts and the Cherenkov method are well established. What exactly makes each kind of burst is still being worked out."
+  },
+  {
+   "concept": "Some telescopes sit on high dry mountains and some are in space, because the air lets only some light through",
+   "status": "defined",
+   "definition": "Air and water vapour block most of the infrared, ultraviolet, X-rays and gamma rays, and blur visible light. Telescopes go up mountains or into space to get above them.",
+   "description": "The lesson before this one explained that the air lets only some light through. Now think of what that means for building a telescope. Radio waves of most lengths and visible light come through, and so radio dishes and optical telescopes can stand on the ground. For infrared, water vapour in the air is the problem, so infrared telescopes go to places that are high and dry. India's Indian Astronomical Observatory at Hanle in Ladakh stands at about 4,500 metres. For ultraviolet, X-rays and gamma rays, the air is a wall, so only space will do. A telescope on the ground also fights twinkling, which is the air's motion, and radio dishes must avoid mobile phones and TV towers. A good radio site is a place where few people live.",
+   "examples": [
+    "The Kodaikanal Solar Observatory in Tamil Nadu, on a hill about 2,300 metres high, has recorded the Sun for more than a hundred years.",
+    "Hanle in Ladakh was declared a dark sky reserve in 2022, with rules to limit lights at night.",
+    "A mobile phone used near a radio dish can drown out a signal from a galaxy, so the GMRT keeps a quiet zone."
+   ],
+   "perspectives": [],
+   "art": "A mountain with a telescope above a cloud layer, a satellite above the air, and a wall labelled 'air' that stops short waves.",
+   "context": "This card connects where a telescope sits to the part of the spectrum it reads.",
+   "one_view": "Where each kind of telescope has to sit follows from how the air absorbs each wave and is agreed."
+  },
+  {
+   "concept": "The Crab Nebula seen in five kinds of light shows five different things about one exploded star",
+   "status": "defined",
+   "definition": "The Crab Nebula is the cloud left by a star that exploded, which Chinese astronomers recorded in 1054 CE. Each kind of light shows a different part of it.",
+   "description": "In 1054 CE, court astronomers in China recorded a 'guest star' that was bright enough to see in daytime for weeks. Astronomers in other places also wrote about it. Today, a cloud of gas is still spreading from that point. In visible light, it shows threads of glowing gas. In radio, it shows a smooth glow, from fast particles moving in a magnetic field. Infrared shows dust. X-rays show the very hot gas close to the centre, and a bright dot there. The dot is the pulsar that spins about 30 times each second, and it blinks in radio, visible light, X-rays and gamma rays. Each telescope sees a different part. None of the pictures is the whole truth. All of them together are a better view than any one.",
+   "examples": [
+    "The colours in the pictures of the Crab are chosen by astronomers, with red for the longest wave and blue for the shortest, so that a person can compare them.",
+    "The Crab is so well known and steady in X-rays that many telescopes use it to check their instruments.",
+    "A telescope needs to point at the same place each time, so that pictures in different light can be laid on top of each other."
+   ],
+   "perspectives": [
+    {
+     "who": "Chinese court astronomers of the Song dynasty, 1054 CE",
+     "explanation": "They recorded when it appeared, how bright it was and how long it lasted, because they believed events in the sky mattered to the state. Their records are still used by modern astronomers to date the explosion."
+    }
+   ],
+   "art": "Five pictures of the same cloud in radio, infrared, visible light, ultraviolet and X-rays, laid side by side, with a bright dot at the centre.",
+   "context": "This card shows how one object looks in all the kinds of light, using the pulsar of an earlier card.",
+   "one_view": ""
+  },
+  {
+   "concept": "Not everything invisible is light: gravitational waves and other messengers give a new kind of astronomy",
+   "status": "defined",
+   "definition": "Gravitational waves are ripples in space and time that travel at the speed of light. They are not a kind of light. Astronomers also catch particles such as neutrinos and cosmic rays from space.",
+   "description": "In 2015, the LIGO detectors in the United States caught gravitational waves for the first time. They came from two black holes that crashed together over a billion years ago. The detectors are long tunnels with beams of laser light, and a passing wave stretches one tunnel and squeezes the other by less than the width of an atom. This is not part of the electromagnetic spectrum. In 2017, a pair of neutron stars gave out gravitational waves, and then gamma rays, X-rays, visible light and radio. Telescopes of every kind turned to look. This is called multi-messenger astronomy. India is a partner, and a LIGO detector is planned at Aundha, in the Hingoli district of Maharashtra. It would give a third site to the network and a better fix on where a wave came from.",
+   "examples": [
+    "Neutrinos are particles that pass through the Earth almost without stopping, and detectors deep underground catch a few of them.",
+    "Cosmic rays are fast particles that hit the air, and some of them reach the ground.",
+    "In 2017, about 70 observatories turned to the same spot in the sky within days."
+   ],
+   "perspectives": [],
+   "art": "Two black holes spiralling together with ripples spreading out, and a ring of telescopes of different kinds all turning towards the same spot.",
+   "context": "This card shows that the sky can be read by other messengers besides light, and links the lesson to a project in India.",
+   "one_view": "The detections of gravitational waves are well established. The Indian detector is still planned and not yet built."
+  },
+  {
+   "concept": "Two ways of measuring how fast the universe grows give two different answers: the Hubble tension",
+   "status": "debated",
+   "definition": "The rate at which the universe is stretching is measured in two ways, with the oldest light and with nearby stars and exploded stars. The two results do not agree, and nobody yet knows why.",
+   "description": "The oldest light in the universe is a faint glow of microwaves, left from when the universe was very young. Telescopes such as the Planck satellite measured it very exactly, and from it, with the standard model of the universe, we get a rate of stretching of about 67 kilometres per second for every million parsecs of distance. A parsec is about 3.3 light-years. Another way uses nearby pulsing stars and exploded stars, seen by visible and infrared telescopes, and gives about 73. These two numbers differ by more than the errors allow. Some scientists think that one method has a small error that has not been found. Others think that the model of the universe is missing something, such as a new kind of particle or force. The Webb telescope is being used to check.",
+   "examples": [
+    "If you measured a room with two good rulers and got 67 and 73 in the same units, you would check the rulers first, and then the room.",
+    "Both teams are careful, and each has checked its work many times."
+   ],
+   "perspectives": [
+    {
+     "who": "Adam Riess and teams that measure distances with stars and exploded stars",
+     "explanation": "They find about 73, with small errors, and think the gap is real. They say the standard model of the early universe may be missing something."
+    },
+    {
+     "who": "Teams that use the oldest light, such as the Planck team",
+     "explanation": "They find about 67 and say the method is very exact, though it depends on the model. They think a hidden error in the other method is also possible."
+    },
+    {
+     "who": "Wendy Freedman and her colleagues, who use a different kind of star",
+     "explanation": "They find values closer to the first, around 70, and say the gap may be partly an error in the distance ladder. The matter is not settled."
+    }
+   ],
+   "art": "Two rulers side by side, one marked 67 and one marked 73, over a picture of an expanding universe, with a question mark between them.",
+   "context": "This card shows an open question that has come from telescopes of different kinds disagreeing.",
+   "one_view": ""
+  },
+  {
+   "concept": "Old views of light and heat: Kanada put them together, and the infrared proved partly right",
+   "status": "idea",
+   "definition": "Many old thinkers treated light and heat as related. In the Vaisheshika school of India, both belong to tejas, the element of fire.",
+   "description": "The Vaisheshika tradition, which goes back to Kanada, taught that light and heat belong to a single element called tejas. Fire gives both, and the Sun gives both. Modern physics found that the Sun's warmth reaches us as infrared light, a close cousin of visible light, which was shown in 1800 CE by William Herschel, who found that a thermometer put past the red end of a sunbeam's colours grew warm. The old view was not a theory of waves. It was a careful way to sort what the senses show: what lights the world also warms it. Other traditions told it differently. Ibn al-Haytham, writing in Cairo about 1021 CE, argued that light travels from objects into the eye. In China, the Mohist writers of the 4th and 3rd centuries BCE described light travelling in straight lines.",
+   "examples": [
+    "A hand held near a lit lamp, without touching, feels warm, because it takes in the infrared from the lamp.",
+    "The Sun gives out most of its energy as visible and infrared light."
+   ],
+   "perspectives": [
+    {
+     "who": "Kanada and the Vaisheshika school, India, the writings dating from perhaps about the 2nd century BCE to the 2nd century CE",
+     "explanation": "Light and heat are two forms of one element, tejas. A teaching of this kind rests on the fact that fire gives both."
+    },
+    {
+     "who": "Ibn al-Haytham, Cairo, about 1021 CE",
+     "explanation": "He showed by experiment that light comes from things to the eye and not from the eye to things. His Book of Optics was the base for later work in Europe."
+    },
+    {
+     "who": "William Herschel, in England, 1800 CE",
+     "explanation": "He measured heat beyond the red end of a prism's colours and showed there is invisible radiation that carries heat. He did not at first think it was the same as light, and it was shown to be so later."
+    }
+   ],
+   "art": "Three small drawings in a row: a lamp with a warm hand, a prism with a thermometer past the red, and a diagram of light going into an eye.",
+   "context": "This card gives some older ways of thinking about light and heat, so the lesson is not a single story.",
+   "one_view": ""
+  },
+  {
+   "concept": "Who is the sky for? A giant telescope on a mountain that people hold sacred has divided many",
+   "status": "debated",
+   "definition": "Some of the best sites for telescopes are on land that is sacred to local people. Whether and how to build there is argued by scientists and by the communities.",
+   "description": "Mauna Kea, a volcano on the island of Hawaii, is one of the best places on Earth to put a telescope, because it is high, dark and dry. It is also sacred to many Native Hawaiians. About a dozen observatories already stand on the summit. When a plan to build another, the Thirty Meter Telescope, went ahead in 2015 and 2019, many people sat on the road to stop the work, and called themselves protectors. Some scientists, including some Hawaiians, supported the plan. The telescope has not yet been built. The question is not only a matter of science. It asks who decides what is done with a place, and how the gains and costs are shared. India is a partner in the project, and has also faced the same kind of question about land and observatories closer to home.",
+   "examples": [
+    "A telescope site may also have been a place where local people have lived and prayed for many generations.",
+    "Some observatories now work with local communities, and employ local people and share the benefits."
+   ],
+   "perspectives": [
+    {
+     "who": "Native Hawaiian protectors of Mauna Kea",
+     "explanation": "The mountain is sacred, and its summit has already been crowded by buildings. They say the telescope would add to harm that has not been repaired, and that the people of the land have a right to decide."
+    },
+    {
+     "who": "Astronomers who support the Thirty Meter Telescope, including some Native Hawaiians",
+     "explanation": "They say it would let us see farther than any telescope on the ground, and that it can be built with care and shared benefits, such as education and jobs."
+    },
+    {
+     "who": "Astronomers who think the telescope could be built elsewhere, for example in the Canary Islands",
+     "explanation": "They say an alternative site exists, with a slightly poorer sky, and that the science would not be lost."
+    }
+   ],
+   "art": "A snow-topped volcano with white domes on its summit, people sitting on the road below, and a model of a large telescope.",
+   "context": "This card shows that where we look at the sky from is a matter of people and land, as well as of science.",
+   "one_view": ""
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The finest detail that a telescope can see depends on the width of its opening divided by the wavelength, so a radio telescope must be vastly wider than an optical one to see equally sharply.",
+   "evidence": "In the Wide Window Test, the same pairs of dots should look like two when seen through a wide hole and like one blur through a pinhole. For radio, a single 45-metre dish at 21 centimetres sees only as sharply as about two-thirds of the width of the Moon, and the GMRT joins 30 dishes over 25 kilometres to sharpen that to about 2 seconds of arc."
+  },
+  {
+   "text": "The Crab Nebula, left by the star that exploded in 1054 CE, shows five different structures in five kinds of light.",
+   "evidence": "Radio shows a smooth glow of fast particles. Infrared shows dust. Visible light shows threads of gas. X-rays show hot gas near the centre. The spinning star at the centre pulses in radio, visible, X-ray and gamma-ray light."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "The credit for discovering pulsars belongs to Jocelyn Bell as well as to her supervisor.",
+   "who": "Fred Hoyle and others in 1974, and many historians since",
+   "for": "Bell noticed the small signal in miles of chart, insisted it was real, and found more of them. Without her care, the discovery might have been missed.",
+   "against": "The Nobel committee honoured the leader of the research group, as was then the usual practice, and Bell Burnell herself has said that she accepts the decision.",
+   "status": "debated",
+   "context": "This is shown so the child sees that credit in science is a human decision, and can be argued."
+  },
+  {
+   "claim": "The universe's oldest light and nearby stars give different rates of stretching because the standard model of the universe is missing something.",
+   "who": "Some cosmologists since about 2016",
+   "for": "Two careful methods differ by more than their errors, and each has been checked many times.",
+   "against": "Other scientists think a hidden error in one of the methods is more likely than new physics, and some recent measurements give values in between.",
+   "status": "debated",
+   "context": "Open questions may mean a mistake somewhere, or a new idea. Science keeps both possible."
+  },
+  {
+   "claim": "A giant telescope should be built on Mauna Kea, even though the mountain is sacred to many Native Hawaiians.",
+   "who": "Supporters of the Thirty Meter Telescope, and the protectors who oppose it",
+   "for": "It is among the best places in the world for seeing faint, distant objects, and the project says it will share benefits with local people.",
+   "against": "The summit is sacred, and is already crowded with telescopes. Many say the people of the land have the right to decide, and that another site is possible.",
+   "status": "debated",
+   "context": "The argument is about people and values as well as science, which makes it a good example of a question science alone cannot settle."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The same cloud, the Crab Nebula, looks completely different in radio, infrared, visible light and X-rays. Which picture shows what the Crab really is?",
+   "kind": "deep",
+   "hint": "Ask what each picture leaves out, and whether a thing can be known except through some kind of light."
+  },
+  {
+   "q": "A narrow opening blurs a picture, though nothing about the scene has changed. Is sharpness a property of the scene, of the instrument, or of the two together?",
+   "kind": "deep",
+   "hint": "Think about the pair of dots through a wide hole and through a pinhole, and what stays the same."
+  },
+  {
+   "q": "Thirty separate dishes can act as one big telescope. When is a collection of separate things really one thing?",
+   "kind": "big",
+   "hint": "Think about what the dishes share, the timing, the sky and the computer, and what would happen if one were taken away."
+  },
+  {
+   "q": "Jocelyn Bell found the first pulsar as a student, and her supervisor shared a Nobel Prize for it. Who should a discovery belong to?",
+   "kind": "big",
+   "hint": "Think about the person who saw it, the person who built the tools, the person who led, and what you would say if it were your discovery."
+  },
+  {
+   "q": "Telescopes in orbit see light the air blocks. The air is a shield that keeps ultraviolet and X-rays from harming living cells. Is it better that we cannot see this light with our eyes?",
+   "kind": "deep",
+   "hint": "Think about what we would gain and lose if our eyes could see X-rays, and what living beings in other places might do."
+  },
+  {
+   "q": "A bee sees ultraviolet and a snake feels infrared. A radio telescope hears things neither can. If every being and every machine reads a different slice of the same light, is there such a thing as the whole picture?",
+   "kind": "big",
+   "hint": "Think about whether adding all the slices would give a complete picture, or only a bigger one."
+  },
+  {
+   "q": "Two excellent methods measure how fast the universe is stretching and give two answers. What should scientists do when two careful tests disagree?",
+   "kind": "deep",
+   "hint": "Think of two good rulers that give two lengths, and what you would check first."
+  },
+  {
+   "q": "A mountain may be the best place for a telescope and also sacred to the people who live around it. How should a choice like that be made, and who should be in the room?",
+   "kind": "big",
+   "hint": "Think about who gains, who loses, who knows the place, and how you would feel if it were your home."
+  }
+ ],
+ "story": {
+  "title": "The Trough on the Hill",
+  "mins": 8,
+  "read_aloud": true,
+  "note": "A made-up story set in Ooty, Tamil Nadu. The people are imagined. What is real: the Ooty Radio Telescope is a long mesh trough laid up a hillside and began work in 1970, radio waves pass through cloud, and the Crab pulsar spins about 30 times each second. The sound of a pulsar in the story is made by turning the pulses into sound, which is what scientists do. What a pulsar would sound like to anyone else is not known.",
+  "text": [
+   "It was raining in Ooty, the kind of rain that comes in sideways, and Thenmozhi could not see the other side of the valley. She was nine, and she had come with her class to a place she had only seen on a postcard, a long silver trough laid on a green hill. Beside her, a woman in a faded blue jacket held a clipboard under her arm. This was Mariamma, a technician who had helped to build it more than fifty years ago.",
+   "'There is no sky today,' said Thenmozhi. 'We have come for nothing.'",
+   "'Come inside,' said Mariamma.",
+   "In a small room, a loudspeaker was clicking. Tick, tick, tick, very fast, like a hundred insects. 'That is the sound of a star,' said Mariamma. 'It is spinning thirty times each second. The telescope is pointing at it now, through all this cloud.'",
+   "Thenmozhi frowned. 'But it is raining. We cannot see anything.'",
+   "'You cannot,' said Mariamma. 'Your eyes use light of one length, and cloud stops it. This telescope uses waves a metre long. Clouds hardly notice them.'",
+   "'So it is a different kind of light.'",
+   "'The same kind, a longer kind. The star we are hearing was the first of its sort anyone noticed. A student found it, long ago, in miles of paper. She saw a small scruff that kept returning, and she did not let it go.'",
+   "Thenmozhi watched the needle on a dial jump with each tick. 'But why is the telescope so big? The Moon is small and my eye can see its craters. This is as long as a street.'",
+   "Mariamma took a pencil and drew two dots on the clipboard. 'Your eye is only a few millimetres across. The waves it uses are very short, so it can pick out tiny details. Our waves are a million times longer. For the same detail, we would need an eye as wide as a hill. We cannot build that. So we build a trough, and we join many dishes far away at the other telescope near Pune, and they work together as one.'",
+   "'As one,' said Thenmozhi. 'Even though they are apart?'",
+   "'Each hears the same wave a moment apart. A computer lines up the moments. It is like many people clapping in a field, and you work out where the clap began from the order in which they hear it.'",
+   "The rain stopped. A shaft of light came through the window and fell on the dial. Thenmozhi looked up. 'Does it hear everything?'",
+   "'Never,' said Mariamma. 'Every telescope is deaf to something. Ours is deaf to the far end of the spectrum, and to anything that is faint and small. A telescope in space hears the X-rays that never reach us. Another reads the heat from cold dust. Each shows part of the Crab, the cloud this star lives in. In one picture the cloud is a ball of fire, in another a smooth glow, in another a thread of gas. Not one is the cloud. Together they tell you more.'",
+   "'Maybe nothing is the whole thing,' said Thenmozhi slowly. 'Maybe only the parts we can read.'",
+   "'That is what I think,' said Mariamma. 'But some of my colleagues say that if you put every reading together you would have the whole. And others say that putting them together only makes a bigger picture, and not the thing.'",
+   "'What do you think?'",
+   "'I think,' said Mariamma, 'that is something I like having a friend to argue about.'",
+   "They went out into the damp. The cloud had thinned, and the green hill steamed. The trough lay along it, slowly turning. Thenmozhi cupped her hands round her eyes to make a small window. Through it she saw a little piece of the hill, sharp and clear, and the rest of the world went out. She opened her hands, and the hill came back, with the sky above it.",
+   "'Is that how it is?' she asked. 'A narrow hole sees a little, and a wide hole sees more?'",
+   "'And a hundred holes spread across a country see more again,' said Mariamma. 'And the sky is still bigger.'"
+  ],
+  "epiphany": "Each opening and each kind of light gives a part of the sky. A longer wave needs a wider opening, and separate dishes can act as one, and no one picture is the whole.",
+  "ask": [
+   "If every telescope is deaf to something, what might the sky be telling us that no one has built a telescope to hear?",
+   "When you put many pictures together, do you get the thing, or a bigger picture of it?"
+  ],
+  "art": [
+   "A long mesh trough on a misty green hill and a girl cupping her hands round her eyes.",
+   "A loudspeaker, a dial with a jumping needle, and a technician with a clipboard drawing two dots."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For most of history, people thought the sky was only what the eye saw. In 1800 CE, William Herschel put a thermometer beyond the red end of a prism's colours and found it grew warm, so there was light we could not see. In 1932 CE, Karl Jansky found radio waves coming from the Milky Way. In 1937 CE, Grote Reber built a dish in his own backyard and made the first radio maps of the sky. Ruby Payne-Scott, in Australia, helped to show that the Sun gives out radio bursts, and then had to leave her post in 1951 because she was married. In 1967 CE, Jocelyn Bell found the first pulsar in a long paper chart. In 1962, Riccardo Giacconi's rocket found the first X-ray source beyond the Sun. India built the Ooty telescope in 1970, and the GMRT in the 1990s, led by Govind Swarup. Each step came from a person who looked at an odd signal and would not wave it away.",
+  "who": "William Herschel, Karl Jansky, Grote Reber, Ruby Payne-Scott, Jocelyn Bell, Riccardo Giacconi, Govind Swarup",
+  "when": "1800 CE to the 1990s CE",
+  "wrong_idea": "That the sky is all that can be seen with the eye, and that anything that cannot be seen is not part of astronomy."
+ },
+ "roots": {
+  "context": "You have tested how an opening sets the detail you can see, and followed light from radio to gamma rays. Now we ask what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Wide Window Test, the same two dots looked like two through a wide hole and like one blur through a pinhole. Nothing about the dots changed, only the size of the opening. So how sharp a thing looks belongs to the dots and the opening together. Thirty dishes far apart can act as one wide opening, so even a window can be made of separate pieces.",
+   "habit": "We say 'the sky as it is' as if a clear picture belonged to the sky alone. The label hides that sharpness is also set by the size of whatever looks.",
+   "evidence": "In the test, the pair of dots 4 millimetres apart, seen from 3 metres, should split into two through a 3 millimetre hole and blur into one through a 0.5 millimetre pinhole."
+  },
+  "three": {
+   "who_am_i": "Your eye is one opening of one size, and it gives you one level of detail. A friend with a different eye, or a telescope, gives another. What you know of the world is partly the size of your window, and it can be widened by joining with others.",
+   "what_is_life": "Living beings read the light with openings that suit their lives. A hawk's eye has fine detail, and a moth's eye drinks in dim light. Life is many windows of many sizes, and each sees what it needs.",
+   "what_is_this_world": "The sky holds waves of every length, from a building's width to the width of an atom. What we know of it depends on the windows we have built. Separate dishes can join to see as one, and so can separate people."
+  },
+  "thread": "A telescope does not simply show the sky. It shows the sky as seen through an opening of a certain size and a certain kind of light. Make the opening smaller and the picture blurs, though the sky is the same. Make several openings work together and the picture sharpens. This is a plain finding about looking, and it points somewhere. If what we see depends on how we look, then looking together is a way of seeing more. One view holds that consciousness is the ground in which the sky, the telescopes and the watchers all arise, so the different windows are one awareness looking through many openings. Many scientists do not accept this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Isha Upanishad, verse 15",
+    "teaching": "The face of truth is covered with a golden disc. The teaching asks that the disc be moved aside so the one who looks can see.",
+    "link": "Each telescope has a cover of a kind, the air, the size of its opening, the kind of light it reads. The lesson shows how engineers move such covers aside, and the text points to a deeper kind of looking."
+   },
+   {
+    "source": "Zhuangzi, chapter 17, the story of the frog in the well and the turtle of the eastern sea, China, about the 4th century BCE",
+    "teaching": "A frog in a well cannot talk about the sea, because she is limited by her place. A wise one asks what lies beyond her view.",
+    "link": "A radio dish and an eye are each a well of a particular width. The lesson's telescopes are a way to lean out of one well into many others."
+   },
+   {
+    "source": "Plato, Republic, book 7, the allegory of the cave, Greece, about 375 BCE",
+    "teaching": "People who have only seen shadows on a cave wall take the shadows for the world. One who steps out learns that there is more, and returns to tell the others.",
+    "link": "A map of the sky in one kind of light is a shadow of the whole. The lesson finds that the other kinds of light show what was out of view, though not even all of them together are said to be the whole."
+   }
+  ],
+  "science": [
+   {
+    "text": "The smallest detail any telescope can see is set by its wavelength and the width of its opening, and separate dishes can be joined to act as one opening.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether the picture from all the kinds of light, put together, is the whole object, or only a bigger picture of it, is a question about what we mean by an object.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Scientific realists, who hold that instruments report the world",
+   "view": "Blur and limits of detail are errors that can be measured and corrected. A good telescope and a careful calibration give the sky as it is, and the idea that every picture is partial gives too much weight to the limits."
+  },
+  "practice": {
+   "title": "Wide and Narrow",
+   "mins": 3,
+   "say": "Sit by a window and look out at a street. Make a small round hole with your fingers and look through it. Notice how little you see, and how steady it is. Open your hands and look at the whole window. Say what you gained and what you lost in each.",
+   "kid": "Look out of a window. Make a small hole with your fingers and look through it. Then open your hands and look again. Say what you can see in each, and what you cannot."
+  },
+  "ask": [
+   "If you could add one new kind of eye to your own, which kind of light would you pick, and what do you think it would show?",
+   "What would you need to ask others, to see more than your own window shows?",
+   "If every window shows only a part, how will you know when you have enough of them?"
+  ],
+  "art": "A child looking through a small hole made of cupped hands, a telescope array behind her, and a faint picture of the whole sky beyond."
+ },
+ "open_questions": [
+  {
+   "q": "Why do two good ways of measuring the stretching of the universe give two different answers?",
+   "why_open": "Either one method has a hidden error, or the model of the early universe is missing something. Several new measurements have given values in between, and the matter is unsettled."
+  },
+  {
+   "q": "What was the universe like before the first stars lit up, in the 'dark ages'?",
+   "why_open": "The 21 centimetre signal from that time is very faint and is drowned by closer sources. Several radio telescopes are trying to catch it, and the first claimed detection has not been confirmed."
+  },
+  {
+   "q": "What do the gamma-ray bursts and fast radio bursts, quick flashes from far away, come from?",
+   "why_open": "Some gamma-ray bursts are linked to exploding stars and crashing neutron stars. Fast radio bursts, which last a thousandth of a second, were found in 2007, and a few have been traced to a kind of neutron star, but many remain a puzzle."
+  },
+  {
+   "q": "Is there a kind of messenger from space that we have not yet learnt to detect?",
+   "why_open": "Light, particles and gravitational waves have each opened a new sky, each after long doubt. Nobody can say whether another kind exists, since we can only find what we can build a detector for."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: many views, India first, underdogs credited, say where science runs out"
+  ],
+  "science": [
+   "NASA Science, 'Tour of the Electromagnetic Spectrum'",
+   "National Centre for Radio Astrophysics, Pune, pages on the Giant Metrewave Radio Telescope and the Ooty Radio Telescope",
+   "Indian Space Research Organisation, pages on AstroSat, Aryabhata and XPoSat",
+   "Indian Institute of Astrophysics, pages on the Indian Astronomical Observatory at Hanle and the Kodaikanal Solar Observatory",
+   "Nobel Prize pages: Physics 1974 (Hewish and Ryle), 1983 (Chandrasekhar), 2002 (Giacconi and others), 2017 (gravitational waves)",
+   "Event Horizon Telescope Collaboration, first M87 results, Astrophysical Journal Letters, 2019",
+   "NASA and European Space Agency, pages on the James Webb Space Telescope and the Chandra X-ray Observatory",
+   "Jocelyn Bell Burnell, accounts of the discovery of pulsars, including 'Little Green Men, White Dwarfs or Pulsars?', 1977",
+   "CSIRO and Australian histories of radio astronomy, on Ruby Payne-Scott",
+   "Planck Collaboration 2018 results and Riess and others on the Hubble constant; Freedman and others on the tip of the red giant branch",
+   "LIGO-India project pages, Department of Atomic Energy and Department of Science and Technology, India"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The investigation has been planned on paper and has not been tried. It uses no battery, no mains and no light stronger than ordinary daylight or a room lamp. Nobody should look at the Sun, with or without a telescope or a hole in card. No ultraviolet lamps, no X-ray talk of doing it at home, and no microwave oven experiments are used. The lesson mentions cupping hands to look at a window, so tell the child never to point the hole at the Sun. Phone cameras and a TV remote are not needed in this lesson. The lesson says the Crab Nebula colours are chosen by astronomers. It does not name any living scientist's view as a fact except where marked.",
+  "main_investigation": "The Wide Window Test: the child tapes a sheet of paper on a wall in a well-lit room and draws rows of dot pairs, each pair with a gap of 1, 2, 4, 8 and 16 millimetres, using a sharp pencil. From 3 metres away they predict which pair they can just tell apart. They then make three holes in a stiff card or kitchen foil, about 0.5 millimetres (a pin prick), 1.5 millimetres and 3 millimetres, and look at the chart through each hole, three times each, writing down the smallest gap that looks like two dots. They are asked why a tiny hole blurs the dots and why astronomers build big dishes. Expected: the 0.5 millimetre pinhole blurs pairs with gaps of about 4 millimetres or less into one, while the 3 millimetre hole separates gaps of 1 to 2 millimetres, set by the eye. Backup: if the pinhole is too dim, use bright daylight near a window or a bulb behind the chart, and check by moving closer to the chart.",
+  "verify": [
+   "Diffraction rule: smallest angle about 1.22 times wavelength divided by width; eye about one minute of arc; 900 metres figure at 21 centimetres; single 45 metre dish about 20 minutes of arc; GMRT at 25 kilometres about 2 seconds of arc",
+   "21 centimetre hydrogen line: predicted by van de Hulst in 1944, found in 1951; once in about ten million years per atom",
+   "Jansky 1932, Reber 1937 with a 9 metre dish in Illinois; Ruby Payne-Scott and the marriage bar, and her resignation in 1951",
+   "Pulsar discovery 1967, period about 1.3 seconds; Nobel Prize 1974 to Hewish and Ryle; Hoyle's criticism; Bell Burnell's 2018 prize gift; Crab pulsar spin about 30 times a second",
+   "Ooty Radio Telescope began 1970, 530 by 30 metres; GMRT 30 dishes of 45 metres, up to about 25 kilometres apart; Govind Swarup's role; the 2023 pulsar-timing hum with GMRT as a contributor",
+   "Event Horizon Telescope 2019 M87 image and its eight observatories",
+   "James Webb Space Telescope: launched 25 December 2021, 6.5 metre mirror of 18 segments, about 1.5 million kilometres away, colder than minus 220 degrees Celsius",
+   "AstroSat launch on 28 September 2015, its five instruments; Kanak Saha's team and the galaxy AUDFs01 distance of about 9 billion light-years, 2020; Aryabhata 1975 X-ray experiment; XPoSat launched 1 January 2024",
+   "Chandra launched in 1999 and named for Subrahmanyan Chandrasekhar, who studied at Presidency College in Madras; Giacconi and the 2002 prize",
+   "Vela satellites 1967 and publication in 1973; gamma-ray burst GRB 221009A in October 2022; MACE at Hanle",
+   "Indian Astronomical Observatory at Hanle about 4,500 metres; Hanle Dark Sky Reserve declared 2022; Kodaikanal Solar Observatory about 2,300 metres and more than a hundred years of records",
+   "The Crab supernova of 1054 CE recorded by Song dynasty astronomers",
+   "LIGO first detection in 2015; neutron star merger of 2017 and the number of observatories; LIGO-India site at Aundha, Hingoli; whether it is still only planned",
+   "Hubble tension: about 67 and about 73 kilometres per second per megaparsec; Freedman's values around 70",
+   "Mauna Kea and the Thirty Meter Telescope: dates 2015 and 2019, India as a partner, and the count of observatories on the summit",
+   "Herschel 1800 and the thermometer past red; Kanada and tejas: place and period given as approximate; Ibn al-Haytham about 1021 CE; Mohist optics",
+   "Isha Upanishad 15, Zhuangzi chapter 17 and Plato's Republic book 7: given as paraphrase",
+   "The claim that a first detection of the cosmic dawn 21 centimetre signal in 2018 is not confirmed"
+  ],
+  "flashcard_words": [
+   "wavelength", "radio waves", "antenna", "dish", "resolution", "arcsecond", "interferometer", "pulsar", "neutron star", "infrared telescope",
+   "ultraviolet", "X-ray", "gamma-ray burst", "Cherenkov light", "nebula", "light-year", "gravitational wave", "neutrino", "cosmic ray", "dark sky reserve", "observatory"
+  ]
+ }
+}
