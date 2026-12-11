@@ -1,0 +1,41 @@
+{
+ "unit": "sci.states.phase-maps.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Henri Victor Regnault measured the vapour pressures of water and other liquids in the 1840s. In 1849, James Thomson in Belfast reasoned from the work of Sadi Carnot that, because ice is lighter than water, pressure should lower its melting point. His brother William Thomson, later Lord Kelvin, tested it in 1850 and found the lowering. Cagniard de la Tour found a first sign of the critical point in 1822. Dmitri Mendeleev wrote about an absolute boiling temperature around 1860, and Thomas Andrews showed it clearly for carbon dioxide in 1869. Gibbs joined all of it in a few rules, and Maxwell made a plaster model of a surface like his."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "Mendeleev, better known for the table of the elements, wrote about the critical temperature around 1860, nine years before Andrews named it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.who",
+   "value": "Dmitri Mendeleev, in Russia, around 1860"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "Mendeleev, better known for the table of the elements, wrote about the critical temperature in 1860, about nine years before Andrews named it."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trial of the Cold Boil Test and the Drying Cloth: bubbles seen, and gram losses, depend on the syringe seal and the freezer.",
+    "Mendeleev's paper is dated 1860 by one source and 1861 by another, so the text says 'around 1860'.",
+    "Kohinoor origin is only 'traditionally said' (Kollur mine, possibly): disputed in sources, kept hedged. Surat's share of diamond cutting ('most') and Panna's mine were not re-sourced: needs a person with an industry source.",
+    "Wording of Chandogya Upanishad 6.1.4, Tao Te Ching 78 and Dhammapada 277, and the accounts of Aristotle's elements and the five phases: needs a reader of the text.",
+    "National Physical Laboratory triple-point cells: the text says only 'many national laboratories', not confirmed for India's NPL."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "The map numbers were checked against standard steam tables and a standard model of the atmosphere. No home test has been run by a family yet. The Cold Boil Test uses a needle-free syringe with the plunger pulled, which can snap back, so it is to be done over a sink or tray. Do not use hot water at any step, and do not seal a syringe and push on the plunger hard enough for the seal to fly out. Dry ice, hot springs and pressure cookers are described and never to be tried by a child. Review and fact check 11 Dec 2026: answer keys rechecked by hand and by program, quiz positions respread by hand, numbers recomputed; claims that could not be confirmed were softened or removed. Second fact check (11 Dec 2026): 14 confirmed, 1 corrected, 1 softened, 5 left."
+  }
+ ]
+}

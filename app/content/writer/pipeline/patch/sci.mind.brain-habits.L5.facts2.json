@@ -1,0 +1,18 @@
+{
+ "unit": "sci.mind.brain-habits.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The ADHD wording (named once, as decided only by a doctor or psychologist): check with a clinician.",
+    "Bhagavad Gita 6.34 and 6.35; Dhammapada 1, 2, 33 and 34; Brihadaranyaka Upanishad 4.4.5; Thirukkural 34 and wording; Yoga Sutras 1.2."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 9 confirmed, 0 corrected, 0 softened, 2 left."
+  }
+ ]
+}

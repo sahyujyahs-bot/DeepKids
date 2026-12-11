@@ -1,0 +1,27 @@
+{
+ "unit": "sci.motion.newtons-laws.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Hyder Ali and his son Tipu Sultan, rulers of Mysore, had rocket troops in the 1780s and 1790s CE. Their rockets had iron tubes, strong enough to hold more powder than the paper or bamboo tubes used before, and they flew farther. They were used in battles. After the British captured some, William Congreve developed British rockets in the early 1800s CE, partly from these. On 21 November 1963 CE, a small rocket was launched from Thumba, a fishing village near Thiruvananthapuram. By the usual telling, the church of St Mary Magdalene served as a workshop, and parts were carried on bicycles and a bullock cart, though accounts differ on the details. The rocket left a glowing orange trail of sodium vapour across the evening sky. Vikram Sarabhai led the programme. Later rockets took India's Chandrayaan-3 to the Moon, and it landed near the Moon's south pole on 23 August 2023 CE."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The sums: skaters 1.5 and 1.0 metres per second, mosquito and bus ratio, Earth's acceleration, Earth-Moon force and the 4,670 kilometre point, astronaut 0.06 metres per second, rocket thrust 1.8 million newtons and about 8 metres per second each second (recomputed by program).",
+    "A snake boat in Alappuzha has close to 100 rowers, and women's teams row in some races.",
+    "The Mohist Canon and Vaisheshika vega are read by some historians as early signs of the first law; this reading is debated.",
+    "Isha Upanishad verse 1 and Tao Te Ching chapter 40 are paraphrased.",
+    "The sealed balloon test (balloon does not move) and the two-car band test are calculated and not tried by the writer; the balloon track distances in the maths problem are made up.",
+    "Thumba church, bicycle and bullock cart: told in many accounts, but a Wikipedia account says the first rockets were assembled in St Louis school; worded 'by the usual telling'. Bishop Pereira and the church land confirmed in several news accounts."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 4 confirmed, 0 corrected, 2 softened, 6 left."
+  }
+ ]
+}

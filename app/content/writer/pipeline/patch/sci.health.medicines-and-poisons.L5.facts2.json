@@ -1,0 +1,24 @@
+{
+ "unit": "sci.health.medicines-and-poisons.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Picture a pond sprayed against insects. Tiny water animals take up a little of a chemical that does not break down. Small fish eat many of them, and each fish carries the total of everything she ate. Larger fish and fish-eating birds carry the most. In the 1950s, DDT was sprayed widely for insects. In 1962, Rachel Carson, an American biologist, wrote Silent Spring. It argued that DDT thinned the eggshells of eagles and other birds so that the eggs cracked. Many countries banned DDT on farms in the 1970s. But DDT also saved lives by killing the mosquitoes that carry malaria. India has used it for indoor spraying against malaria and kala-azar. For kala-azar it switched to another spray from about 2015, because sandflies had become resistant. Rules on what is sprayed change, so ask a health worker what is used now."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "About one in ten medicines in tests on people approved; ten years or more.",
+    "Carson 1962; DDT in India today (the 2015 kala-azar switch is from a WHO India page; check what malaria programmes use now).",
+    "Jivaka and Taxila in the Pali Vinaya; Acaranga Sutra 1.4.1 wording; Isha Upanishad verse 1."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 14 confirmed, 0 corrected, 1 softened, 3 left."
+  }
+ ]
+}
