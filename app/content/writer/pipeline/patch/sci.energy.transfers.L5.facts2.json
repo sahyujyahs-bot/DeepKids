@@ -1,0 +1,38 @@
+{
+ "unit": "sci.energy.transfers.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "A buyer in a shop cannot see efficiency. So in 2006 India's Bureau of Energy Efficiency began to put star labels on appliances. More stars mean less electricity for the same cooling, washing or lighting. In 2015 the government began a programme named UJALA, which sold LED bulbs at low prices. More than 36 crore bulbs were sold. An LED bulb of about 9 watts gives roughly the light of an old 60 watt filament bulb. Ceiling fans show the same story. An ordinary fan takes about 75 watts. A fan with a newer kind of motor moves the same air with about 30 watts."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Norbert Rillieux, a Black American engineer born in New Orleans, patented this method for sugar factories in the 1840s. It greatly cut the fuel needed to thicken cane juice. It is still used in sugar mills across India and in making milk powder and salt."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Efficiencies not opened this pass: large transformer about 99 per cent, clean bicycle chain above 95, open fire or mud chulha about 10 to 15, gas stove about 55 to 60, induction about 85. (Filament bulb, LED, motor, petrol engine, muscle and power station figures fit the reference table.)",
+    "India's transmission and distribution losses about 15 to 20 per cent: not opened this pass.",
+    "That energy planners in India draw national Sankey diagrams. An electric car gaining charge on the descent from Ooty to Mettupalayam. Not opened this pass.",
+    "Gillingham and colleagues 2013: the paper is confirmed, the wording 'well under half' was not checked against the paper.",
+    "Einstein's 1935 words about Noether: the exact wording was not on the page opened.",
+    "The early-universe glow stretched about 1,100 times. Sean Carroll's 2010 essay. Tamara Davis's 2010 article. Edward Tryon 1973. Not opened this pass.",
+    "The Nyaya and Vaisheshika reply to Samkhya, Lucretius Book 1, and the Paris Academy of Sciences in 1775: not found on the pages opened. (Samkhya Karika verse 9 and its five reasons are confirmed.)",
+    "Rillieux's fuel saving: no figure found, so 'more than half' now reads 'greatly'.",
+    "Warm-blooded animals using roughly five to ten times the energy of cold-blooded animals of the same weight. Car energy split. Not opened this pass.",
+    "Story figures (steam at about 400 degrees Celsius or more, turbine exhaust about 130, about 15 parts to electricity and 60 to juice, last water about 45 degrees, jaggery shed about 15 parts): they sit inside the ranges in papers on bagasse plants (boilers above 450 degrees, exhaust steam at 1.5 to 2.5 bar), but no single mill's heat balance was found. A sugar engineer should check.",
+    "Bhagavad Gita 2.16, the Isha Upanishad invocation and the cloud teaching in Thich Nhat Hanh's No Death, No Fear: needs a reader of the text.",
+    "The whole Marble Relay needs a home trial."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 6 confirmed, 1 corrected (UJALA bulbs were sold, not handed out), 1 softened (Rillieux's fuel saving), 12 left."
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "unit": "sci.community.festivals-around-me.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In 2013 Björn Vickhoff and his team in Sweden measured the heartbeats of a group of young singers. When the singers sang slow, long lines together, they breathed at the same moments, and their heartbeats rose and fell in step."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time, many thinkers held that festivals were only for fun, or only a break from work. It was easy to believe, because a festival looks like play. In 1912 Émile Durkheim, in France, proposed something else. He had read reports of the great gatherings of Aboriginal peoples in Australia. He wrote that when people sing and move together, they feel joined into one body. He could not test this. Nearly a hundred years later, scientists could. In 2009 Scott Wiltermuth and Chip Heath, in the United States, had small groups walk in step or sing together. In a game played afterwards, those groups helped each other more. In 2013 Björn Vickhoff and his team in Sweden put heart monitors on a group of young singers, and found that when they sang slow lines together, their heartbeats rose and fell together. So some of what a festival does can be measured in the body. Why it happens is still open."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "These were small tests with students. In 2012 Wiltermuth also found that people who had moved in step with someone were more ready to do harm when that person asked them to. So moving together may join a group and also make its members easier to lead into harm."
+  },
+  {
+   "op": "set",
+   "path": "sources.science.1",
+   "value": "Scott Wiltermuth and Chip Heath, 'Synchrony and cooperation', Psychological Science, 2009. Scott Wiltermuth, 'Synchrony and destructive obedience', Social Influence, 2012, and 'Synchronous activity boosts compliance with requests to aggress', Journal of Experimental Social Psychology, 2012."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "At Göbekli Tepe in Turkey, archaeologists have found great stone rings about 11,000 years old, with heaps of animal bones that many archaeologists read as the remains of feasts. Songs, dances and flower patterns leave nothing in the ground. So festivals may be far older than anything that has been dug up."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Sarhul and sal flowers: not opened this pass. (Eid moving 10 or 11 days, Navroz about 21 March and the Parsi new year in August are confirmed.)",
+    "Bandi Chhor Divas and 1619; Guru Nanak 1469; lamps at Bodh Gaya, Sikkim and Ladakh on Buddha Purnima; old Holi colours from palash; Bathukamma: not opened this pass. (Mysuru Palace's nearly one lakh bulbs is confirmed.)",
+    "Bees and ultraviolet; Charaka Samhita six tastes; Ikeda 1908; the Onam sadya with 20 or more dishes; Fitra before the Eid prayer: not opened this pass. (The 1974 kolam paper is confirmed.)",
+    "Golden Temple langar numbers; Kanu and Mattu Pongal; pori urundai at Karthigai Deepam: not opened this pass. (Mata Khivi in the Guru Granth Sahib is confirmed.)",
+    "Noise Pollution Rules 2000; Shamoun-Baranes 2011 and its 45 minutes; Supreme Court order of October 2018 and Sivakasi; Hobsbawm and Ranger 1983; Velankanni; Article 25: not opened this pass. (The Suchitwa Mission green protocol is confirmed.)",
+    "The wording of the Sikh teaching kirat karo, vand chhako, naam japo, and of Quran 76:9: needs a reader of the text. (Tirukkural 322 and Quran 76:8 match standard translations.)",
+    "Compost time for leaves and flowers (weeks in Indian heat, months in cold weather). Rot or Stay project: results in cool weather. Needs a home trial."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): the named studies were checked (Samuelson 1954, Wiltermuth and Heath 2009, Dunbar's team, Goodall, Vickhoff 2013, Göbekli Tepe, Navroz, kolam paper, green protocol): 2 corrected (Vickhoff's singers were young people singing together, and their hearts matched, not slowed; Wiltermuth's 2012 finding is about doing harm when asked), 1 softened (feasting at Göbekli Tepe is a reading of the bones), 7 short items left."
+  }
+ ]
+}

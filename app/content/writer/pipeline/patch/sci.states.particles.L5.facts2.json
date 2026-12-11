@@ -1,0 +1,37 @@
+{
+ "unit": "sci.states.particles.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "In 1808 the English teacher John Dalton showed that atoms explain why substances join in fixed amounts. Chemists found atoms useful. But useful is not the same as real. The physicist Ernst Mach in Vienna, by the usual account, would ask people who spoke of atoms if they had ever seen one. The chemist Wilhelm Ostwald tried to build all of chemistry on energy alone. Against them, Ludwig Boltzmann argued that the behaviour of gases made sense only if particles were real. The doubt ended with Brownian motion. Albert Einstein's sums of 1905 told how far a speck should wander if real molecules were hitting it. In 1908 Jean Perrin in Paris measured it, and the numbers matched."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.1",
+   "value": "After Perrin's results, Ostwald wrote that he now accepted atoms. Mach, by most accounts, did not change his mind."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "The physicist Ernst Mach is said to have asked people if they had ever seen an atom. His question now has an answer. In 1981 Gerd Binnig and Heinrich Rohrer in Switzerland built a new kind of microscope. It does not use light, because atoms are far smaller than a wave of light. A very sharp needle is moved across a surface, almost touching it. A tiny electric current flows between the tip and the surface, and it changes as the tip passes over each atom. A computer turns those changes into a picture. In 1989 Don Eigler and Erhard Schweizer used such a needle to drag 35 xenon atoms, one by one, into the letters I, B and M."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Ghee softening between about 28 and 40 degrees Celsius: web sources found give about 31 to 36 for full melting, and Indian dairy books give wider ranges. A person could check with a kitchen thermometer. (Coconut oil 24 to 26 and gallium about 30 are confirmed.)",
+    "Clothes drying by sublimation in freezing air in Ladakh: the physics is sound, no source found for the place. Sugar turning to caramel at about 160 degrees Celsius or more: textbook figure, not opened this pass.",
+    "Silicon chips: diffusion steps at about 1,000 degrees Celsius. Enzymes losing their shape above about 45 to 60 degrees Celsius. Textbook figures, not opened this pass.",
+    "Ernst Mach asking if anyone had seen an atom is an often-told story with no first-hand source found, and historians disagree on whether he ever accepted atoms. The text now says 'by the usual account' and 'by most accounts'. Ostwald accepting atoms after Perrin is confirmed.",
+    "Isha Upanishad verse 1 and the meaning of jagat; Heraclitus fragment 12: needs a reader of the text. (Lucretius Book 2 on motes in a sunbeam is confirmed.)",
+    "Zero-point motion and liquid helium: textbook physics, not opened this pass."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 10 confirmed, 0 corrected, 1 softened (the Mach story), 6 left."
+  }
+ ]
+}
