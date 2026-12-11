@@ -191,9 +191,9 @@ In heavy traffic on a long road, a stop-and-go ripple can travel backwards along
 ## Roots
 You have caught the wavelength of a note in a tube and compared sound, light and water. Now we ask what a wave tells us about ourselves and the world.
 
-**Deep truth.** In the Tube Slap test, a long tube gave a low note and a short tube a high note, so each tube set its own beat. For every tube, the note times the wavelength came to about 340 metres each second, which is the air's number. The wavelength was whatever was left when the air's speed was shared among the beats. So no wave number belongs to the wave alone. The source gives one, the place gives another, and the third follows from the two.  
+**Deep truth.** In the Tube Slap test, a long tube gave a low note and a short tube a high note, so each tube set its own beat. For every tube, the note times the wavelength came to about 340 metres each second, which is the air's number. The wavelength was whatever was left when the air's speed was shared among the beats. So no wave number belongs to the wave alone. The source gives one, the place gives another, and the third follows from the two. These numbers were worked out on paper. They have not yet been tried, so a real test should come out close to them.  
 *Habit it breaks:* We speak of 'the wavelength of a note' as if it hung on the note like a label. The test shows the same note has a different wavelength in air, in water and on a warm day.  
-*Evidence:* Tubes of about 20, 30 and 40 centimetres rang at roughly 750, 520 and 400 hertz. In each, the note times the wavelength came to nearly the same speed.
+*Evidence:* Tubes of about 20, 30 and 40 centimetres should ring at roughly 750, 520 and 400 hertz. In each, the note times the wavelength should come to nearly the same speed.
 
 - *who am i:* Your voice has a beat set by your throat and a length set by the air around you. In water or on a hot day the same hum would stretch to a different length. You are a source, and the world you stand in decides how far each of your notes stretches.
 - *what is life:* Living beings keep their own beats: a heart, a cricket's chirp, a leaf's slow opening to the morning. The beat belongs to the being, and how far it reaches belongs to the world they live in. A whale's call can cross an ocean, and a cricket's reaches one field.

@@ -248,7 +248,7 @@
     },
     {
      "who": "Bangalore Nagarathnamma, a singer and scholar of 1878 to 1952 CE",
-     "explanation": "She helped keep the kritis of the composer Tyagaraja in use, and in 1921 CE she built a memorial for him at Thiruvaiyaru. Women musicians like her were often kept off the stage, and still preserved the songs."
+     "explanation": "She helped keep the kritis of the composer Tyagaraja in use. From 1921 CE she paid for a memorial to him at Thiruvaiyaru, finished in 1925 CE. Women musicians like her were often kept off the stage, and still preserved the songs."
     }
    ],
    "art": "A song shown as a path through a courtyard, with a returning loop labelled pallavi and three rooms labelled with the other parts.",
@@ -388,11 +388,11 @@
   },
   {
    "text": "Music from around the world has features in common, such as a small set of pitches and a regular beat.",
-   "evidence": "In 2015 researchers such as Patrick Savage studied 304 recordings from many parts of the world and reported features found in most of them."
+   "evidence": "In 2015 researchers such as Patrick Savage studied 304 recordings from many parts of the world. They reported 18 features that were common in every region, such as a regular beat and a small set of pitches. None was in every recording."
   },
   {
-   "text": "People can tell some kinds of song from far-off cultures, such as a lullaby from a dance song, better than chance.",
-   "evidence": "In 2019 researchers such as Samuel Mehr reported on listeners from many countries. They heard songs in languages they did not know, and could often tell lullabies from dance songs."
+   "text": "People can guess what some songs from far-off cultures are for, such as a lullaby or a dance song, better than chance.",
+   "evidence": "In 2019 researchers such as Samuel Mehr reported on listeners from many countries. They heard songs in languages they did not know. They guessed what each song was for, such as a dance or a lullaby, more often than chance would give."
   }
  ],
  "challenging": [
@@ -415,7 +415,7 @@
   {
    "claim": "Music is a universal language that everyone understands in the same way.",
    "who": "A saying often repeated since the 1800s CE and often credited to the poet Henry Wadsworth Longfellow",
-   "for": "Listeners in many countries can tell a lullaby from a dance song, and many cultures use beats and a few pitches.",
+   "for": "Listeners in many countries guess better than chance what a song is for. Many cultures use beats and a few pitches.",
    "against": "People differ on which sounds feel pleasant. The same tune can mean joy in one place and sadness in another. Meaning is learned as well as felt.",
    "status": "debated",
    "context": "Some features of music are shared widely. The meanings are not the same everywhere."
@@ -515,7 +515,7 @@
  "roots": {
   "context": "We have halved a string and a ruler, counted beats and sorted sounds. Now we ask what these patterns tell us about ourselves and the world.",
   "deep_truth": {
-   "truth": "In the Halve the Ruler test, halving a string made the note one octave higher. Halving the ruler's free end made it two octaves higher, though the cut was the same. 'Half the length, double the pitch' was never a law of music. It is a fact about strings, and everything else that rings has a rule of its own. To know the rule, you must test the thing.",
+   "truth": "In the Halve the Ruler test, halving a string made the note one octave higher. Halving the ruler's free end made it two octaves higher, though the cut was the same. 'Half the length, double the pitch' was never a law of music. It is a fact about strings, and everything else that rings has a rule of its own. To know the rule, you must test the thing. These numbers were worked out on paper. They have not yet been tried, so a real test should come out close to them.",
    "habit": "We learn a rule from the first example and carry it to everything, as if the rule belonged to music. The test shows that it belongs to the string.",
    "evidence": "A thin steel ruler with 20, 10 and 5 centimetres free should ring at about 10, 40 and 160 times each second. Each halving should multiply the pitch by 4. A halved string should give 2."
   },
@@ -609,30 +609,15 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation is Halve the Ruler. It needs a stiff plastic or thin steel ruler of about 30 centimetres, a firm table edge, a heavy book or block to pin the ruler flat, a ruler or tape, and a phone with a free tuner app (or slow-motion video to count flaps). Pin the ruler under the block so that the free length hangs over the table edge. Flick the tip gently. Use free lengths of 8, 4 and 2 centimetres. Expected for a plastic ruler about 2 millimetres thick: about 90, 360 and 1,400 hertz, each four times the one before, so two octaves apart. For a thin steel ruler of 0.5 millimetres: about 64, 255 and 1,020 hertz. The 8-centimetre note is a low hum that a tuner may not read, so feel it and use the 4 and 2 centimetre readings for the ratio. Accept a ratio between about 3.3 and 4.7. If the ruler slips or the block is loose, the pitch falls, so press firmly. If a guitar, ukulele, veena or tambura is on hand, check that a string stopped at its halfway point gives a ratio near 2. A rubber band with a pencil bridge is a poor test, because pressing changes its tension. Backup if no tuner app is available: use a keyboard app or a harmonium and match each note by ear, and count how many octaves apart they sound. Keep the face away from the ruler when it is flicked, and do not bend a plastic ruler far, because it can snap. No loud sounds near anyone's ears. The roots deep truth depends on the ratio coming out near 4 for the ruler and near 2 for a string. A second short investigation is a sound-sorting survey: each family member rates 8 recorded or remembered sounds from 1 to 5 for pleasantness, and the family compares and talks about where they disagree. The routine parts were written on paper only and not tried. The straw-pipe lengths were worked out for a closed pipe with an end extra of 0.3 times the width, so the notes may be a little out and need trimming. The ruler pitches depend on the ruler's material and thickness.",
+  "note": "Deep fields only. The main investigation is Halve the Ruler. It needs a stiff plastic or thin steel ruler of about 30 centimetres, a firm table edge, a heavy book or block to pin the ruler flat, a ruler or tape, and a phone with a free tuner app (or slow-motion video to count flaps). Pin the ruler under the block so that the free length hangs over the table edge. Flick the tip gently. Use free lengths of 8, 4 and 2 centimetres. Expected for a plastic ruler about 2 millimetres thick: about 90, 360 and 1,400 hertz, each four times the one before, so two octaves apart. For a thin steel ruler of 0.5 millimetres: about 64, 255 and 1,020 hertz. The 8-centimetre note is a low hum that a tuner may not read, so feel it and use the 4 and 2 centimetre readings for the ratio. Accept a ratio between about 3.3 and 4.7. If the ruler slips or the block is loose, the pitch falls, so press firmly. If a guitar, ukulele, veena or tambura is on hand, check that a string stopped at its halfway point gives a ratio near 2. A rubber band with a pencil bridge is a poor test, because pressing changes its tension. Backup if no tuner app is available: use a keyboard app or a harmonium and match each note by ear, and count how many octaves apart they sound. Keep the face away from the ruler when it is flicked, and do not bend a plastic ruler far, because it can snap. No loud sounds near anyone's ears. The roots deep truth depends on the ratio coming out near 4 for the ruler and near 2 for a string. A second short investigation is a sound-sorting survey: each family member rates 8 recorded or remembered sounds from 1 to 5 for pleasantness, and the family compares and talks about where they disagree. The routine parts were written on paper only and not tried. The straw-pipe lengths were worked out for a closed pipe with an end extra of 0.3 times the width, so the notes may be a little out and need trimming. The ruler pitches depend on the ruler's material and thickness. Fact check 11 Dec 2026: 20 items checked. Sources agreed on 9 (Venkatamakhin 1660 and the 72 melakartas, Govindacharya, Bhatkhande's ten thaats, Nagarathnamma's dates, Tirukkural 66, Taittiriya 1.2, Tao Te Ching 12, Savage 2015's 304 recordings, Mehr 2019). Corrected 4: Nagarathnamma's memorial was begun in 1921 and finished in 1925; the Natya Shastra names eight rasas; the straw width (bubble-tea straws are wider); one quiz answer that repeated an activity. Softened 3: Savage and Mehr findings, and the veena frets line. Removed 0. Still unverified 6 (listed).",
   "main_investigation": "Halve the Ruler: flick a ruler pinned over a table edge at free lengths of 8, 4 and 2 centimetres, read the pitches on a tuner, and compare the ratio of 4 with the ratio of 2 for a string.",
   "verify": [
-   "Steel ruler of 0.5 millimetres thickness: about 10, 41 and 163 hertz at 20, 10 and 5 centimetres free. Plastic ruler of about 2 millimetres: about 90, 360 and 1,430 hertz at 8, 4 and 2 centimetres.",
-   "A bar fixed at one end has frequency proportional to the inverse square of its free length. A xylophone bar an octave higher is about 0.71 times as long.",
-   "Piano range: lowest note about 27.5 hertz and highest about 4,186 hertz, with 88 keys.",
-   "The twelfth root of 2 is about 1.0595. A 440 hertz A gives 466.2, 493.9 and 523.3 hertz.",
-   "The twelve positions in Indian music: 7 main notes, 4 komal, 1 tivra. The Carnatic parent scale count of 72 as 2 times 6 times 6.",
-   "Dheerasankarabharanam, Bilawal and the major scale share the gaps 2, 2, 1, 2, 2, 2, 1. Mohanam and Bhoopali share the gaps 2, 2, 3, 2, 3.",
-   "Venkatamakhin of the 1600s CE and Govindacharya. V. N. Bhatkhande's ten thaats of the early 1900s CE.",
-   "Teental has 16 beats in 4 plus 4 plus 4 plus 4, with claps on 1, 5 and 13 and a wave on 9. Dadra 6 as 3 plus 3. Jhaptal 10 as 2 plus 3 plus 2 plus 3. Ektal 12 as six groups of 2. Adi tala 8 as 4 plus 2 plus 2. Misra chapu and rupak 7 as 3 plus 2 plus 2.",
-   "The five gatis: tisra 3, chatusra 4, khanda 5, misra 7 and sankirna 9. The konnakol syllables.",
-   "Tihai: 3 times P plus 2 times g equals the cycle. Examples 4 and 2 for 16, 2 and 2 for 10, 2 and 1 for 8, 3 and 1.5 for 12.",
-   "Annamacharya, 1408 to 1503 CE, and his pallavi and charanam songs. Bangalore Nagarathnamma, 1878 to 1952 CE, and her memorial at Thiruvaiyaru in 1921 CE.",
-   "The ear's most sensitive range of about 2,000 to 5,000 hertz. Roughness from loudness shaking at about 30 to 150 times a second, and the research on human screams, 2015.",
-   "Glass and Singer, noise and the sense of control, 1970s.",
-   "Winkler and colleagues 2009 on newborn babies and a missing beat. Patel and colleagues 2009 on Snowball. Schachner and colleagues 2009 on vocal mimics.",
-   "Savage and colleagues 2015 with 304 recordings. Mehr and colleagues 2019 on lullabies and dance songs.",
-   "Leonard Meyer 1956, David Huron 2006, Steven Pinker 1997, Darwin 1871, and the Natya Shastra date range of about 200 BCE to 200 CE.",
-   "Sarngadeva's Sangita Ratnakara in the 13th century CE and its three-part meaning of sangita. John Cage's piece of 1952. Edgard Varese's phrase 'organised sound'.",
-   "Plomp and Levelt 1965, Euler 1739, Helmholtz 1863. The Longfellow credit for the saying about music as a universal language.",
-   "Tirukkural 66, Taittiriya Upanishad 1.2 and Tao Te Ching chapter 12: check wording and numbering.",
+   "The Natya Shastra names eight rasas, with a ninth, shanta, added by later writers: from standard accounts, not fetched. Its date range of about 200 BCE to 200 CE.",
+   "Winkler 2009 (newborns), Patel 2009 (Snowball) and Schachner 2009: from the papers' titles and standard accounts, not fetched.",
+   "Arnal 2015 on screams, Glass and Singer 1970s, Meyer 1956, Huron 2006, Pinker 1997, Darwin 1871, Sarngadeva's 13th century date, Cage 1952, Varese's phrase, Plomp and Levelt 1965, Euler 1739, Helmholtz 1863, and the Longfellow credit for the saying about music.",
+   "Annamacharya, 1408 to 1503 CE, and his pallavi and charanam songs.",
    "Some studies suggest about 1 in 20 people have specific musical anhedonia.",
-   "The frets of the Thanjavur veena are set in wax and can be moved a little."
+   "Ruler pitches depend on the ruler's material and thickness (about 90, 360 and 1,400 hertz for 2-millimetre plastic; 64, 255 and 1,020 for 0.5-millimetre steel). Straw-pipe lengths assume 343 metres each second and straws about 0.6 centimetres wide, so they may need trimming. Veena frets are set in wax and moved by ear."
   ],
   "flashcard_words": [
    "octave",

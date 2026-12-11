@@ -170,12 +170,12 @@ A tambura note rings for seconds, and its pitch is sharp. A quick tap on a tabla
 ### Adding light waves can measure a change smaller than a proton: the LIGO detectors · *defined*
 **Definition:** An interferometer splits light into two beams, sends them down two paths and adds them again. The sum changes with a tiny change in path length.
 
-Split a beam of laser light. Send the halves down two tunnels 4 kilometres long at right angles, bring them back and add them. If the paths are equal, the two halves arrive in a fixed relation, and the sum has a fixed brightness. If one path changes by a tiny fraction of a wavelength, the brightness changes. This is how the LIGO detectors in the United States caught gravitational waves on 14 September 2015. The change they measured was about a thousandth of the width of a proton, a millionth of a millionth of a millionth of a metre. Scientists from institutes in India took part, and a detector called LIGO-India has been approved for Hingoli in Maharashtra.
+Split a beam of laser light. Send the halves down two tunnels 4 kilometres long at right angles, bring them back and add them. If the paths are equal, the two halves arrive in a fixed relation, and the sum has a fixed brightness. If one path changes by a tiny fraction of a wavelength, the brightness changes. This is how the LIGO detectors in the United States caught gravitational waves on 14 September 2015. The change they measured was about a thousandth of the width of a proton, a millionth of a millionth of a millionth of a metre. Scientists from institutes in India took part, and a detector called LIGO-India has been approved near Aundha, in the Hingoli district of Maharashtra.
 - e.g. The same trick was used in 1887 by Albert Michelson and Edward Morley. They tested whether the speed of light changed with the Earth's motion.
 - e.g. A thin film of soap shows colours because light from its front and back surfaces adds, with each colour in step at a different thickness.
-- e.g. A laser measuring tape on a building site uses the same adding to measure distances.
+- e.g. Some laser distance meters compare the light they send with the light that returns, to measure distance.
 - **Albert Michelson and Edward Morley in 1887 CE:** They used an interferometer to look for a change in the speed of light as the Earth moved. They found none, a result that later helped lead to Einstein's new ideas about space and time.
-- **Barry Barish, Kip Thorne and Rainer Weiss, who led the LIGO project:** They built interferometers so steady and quiet that waves from two black holes merging, a billion years away, could be seen. They shared the Nobel Prize in 2017.
+- **Barry Barish, Kip Thorne and Rainer Weiss, who helped lead the LIGO project:** They built interferometers so steady and quiet that waves from two black holes merging, more than a billion light-years away, could be seen. They shared the Nobel Prize in 2017.
 ### Is a sound one thing or many? A note is a sum, and yet we hear it as one · *idea*
 **Definition:** A sound can be taken apart into pure tones, yet the ear gives us one note. Where the 'one' comes from is not settled.
 
@@ -189,7 +189,7 @@ A veena note is a sum of many pure tones, and the ear can split it. Yet you hear
 
 ## Mostly agreed
 - On a piano, the higher multiples of a string are slightly sharper than exact multiples. So a piano is tuned a little sharp at the top and a little flat at the bottom. *How we know:* In 1964 Harvey Fletcher measured the multiples of real piano strings. He showed that a string's stiffness makes them slightly higher than exact multiples. Tuners apply 'stretch tuning' to match.
-- The whole Earth rings like a bell after a very large earthquake. *How we know:* After the Sumatra earthquake of 26 December 2004, instruments around the world recorded the Earth's own standing waves for weeks. One was a slow squeeze and stretch of about 54 minutes. Another was a swelling and shrinking of about 20 minutes.
+- The whole Earth rings like a bell after a very large earthquake. *How we know:* After the Sumatra earthquake of 26 December 2004, instruments around the world recorded the Earth's own standing waves for months. One was a slow squeeze and stretch of about 54 minutes. Another was a swelling and shrinking of about 20 minutes.
 - A songbird can sing two notes at once, because the two sides of its voice organ can each make a sound. *How we know:* Researchers such as Roderick Suthers recorded the sound from each side of a songbird's voice organ, the syrinx. The two sounds add in the air, and the bird can use them separately.
 
 ## How we found out
@@ -207,9 +207,9 @@ A veena note is a sum of many pure tones, and the ear can split it. Yet you hear
 ## Roots
 We have added waves, cancelled a hum and taken a note apart into tones. Now we ask what it means that one sound can be many, and what that tells us about ourselves and the world.
 
-**Deep truth.** In Two Phones, One Wobble, the phones played two steady notes, 600 and 604 hertz. You heard a single note whose loudness rose and fell 4 times each second. Nobody pressed a button 4 times a second. The swelling was made where the two waves met. So two sources can make a sound that neither makes alone, and what you hear as one thing can be two.  
+**Deep truth.** In Two Phones, One Wobble, the phones played two steady notes, 600 and 604 hertz. You heard a single note whose loudness rose and fell 4 times each second. Nobody pressed a button 4 times a second. The swelling was made where the two waves met. So two sources can make a sound that neither makes alone, and what you hear as one thing can be two. These numbers were worked out on paper. They have not yet been tried, so a real test should come out close to them.  
 *Habit it breaks:* We count sounds by their sources: two phones, two sounds. But the ear counts what arrives in the air, and what arrives is the sum.  
-*Evidence:* One phone alone gave a steady note. Both together gave a note that swelled and faded, and the swells came 4 times each second, the gap between 604 and 600.
+*Evidence:* One phone alone should give a steady note. Both together should give a note that swells and fades, with the swells coming 4 times each second, the gap between 604 and 600.
 
 - *who am i:* Your own voice is a sum of many tones from your throat, your chest and your mouth, joined into one. What you call 'my voice' is made of parts that you cannot hear one by one. You are a sum that feels like one thing.
 - *what is life:* A choir, a forest at dawn and a body are many things adding up to one. A living being is not a single thing but many beats that keep together. Life is a sum that holds.
@@ -531,9 +531,9 @@ Outside, the dark fields slid by. Over the wheels the two fans went on, wah, wah
 ### Adding waves, cancelling hums and standing patterns (core) (core, 15 questions)
 1. (count) Two crests meet. One is 3 centimetres high and the other 2. How high is the water there, in centimetres?  
    **Answer:** 5. *Why:* Heights add where waves overlap, so 3 + 2 = 5.
-2. (mcq) A crest 4 centimetres high meets a trough 4 centimetres deep. What is the water like there?  
-   Options: 8 centimetres high / 4 centimetres high / Flat / 4 centimetres deep  
-   **Answer:** Flat. *Why:* A crest of 4 and a trough of minus 4 add to zero, so the water is flat for that moment.
+2. (mcq) A crest 4 centimetres high meets a trough 1 centimetre deep. What is the water like there?  
+   Options: 5 centimetres high / Flat / 3 centimetres high / 3 centimetres deep  
+   **Answer:** 3 centimetres high. *Why:* A crest of 4 and a trough of minus 1 add to 3, so the water is 3 centimetres high there.
 3. (truefalse) After two waves cross, each wave is changed by the meeting.  
    **Answer:** False. *Why:* Each wave carries on exactly as before. The adding happens only while they overlap.
 4. (fill) A noise-cancelling headphone plays an ____ copy of the noise.  
@@ -689,16 +689,16 @@ Outside, the dark fields slid by. Over the wheels the two fans went on, wah, wah
 - Piano tuners listen for beats between two strings and tune until the swells slow and stop. A tuner can count the swells in ten seconds and find the gap in hertz.
 - Room designers avoid parallel bare walls, because standing waves make some notes boom. Soft furnishings and angled walls reduce this.
 - Phones and music players store sound as recipes of pure tones. This idea of Fourier lets files be small, and lets apps name a song or a bird's call from the recording.
-- LIGO and other detectors add two laser beams to find changes in length far smaller than a proton. India has taken part and a detector has been approved for Hingoli in Maharashtra.
+- LIGO and other detectors add two laser beams. They can find a change in length far smaller than a proton. India has taken part, and a new detector is planned near Aundha in Maharashtra.
 - Radio stations and phone networks share the same air without mixing up. Waves add and carry on unchanged, and each receiver picks out its own signal.
 - Doctors read the spectrum of a heartbeat or of a voice to look for changes. Speech therapists use spectrograms to show a child how a vowel looks.
 
 ## Spotted around us
 - Stand between two ceiling fans in a hall or a train compartment, when both are humming. Notice a slow wah, wah, wah. Count the swells for 10 seconds and divide by 10.
 - Hum in a small tiled bathroom, sliding the note up. Notice one note where the whole room seems to hum back. Try the same in a bedroom with curtains and a bed.
-- Pluck a rubber band stretched between two fingers, then press it at its middle and pluck again. Notice that the note rises. A string fixed at both ends rings only in certain patterns.
+- Pluck a rubber band stretched gently between two fingers, with your face turned away and no hard stretching. Then press it at its middle and pluck again. Notice that the note rises. A string fixed at both ends rings only in certain patterns.
 - Ask to try noise-cancelling headphones on a bus or train, if someone has a pair. Notice that the engine drone fades and voices stay.
-- Listen to a ceiling fan on high speed and then on low, and a tabla tap and a long tambura note. Notice that a short sound has a blurry pitch and a long one has a clear pitch.
+- Listen to a tabla tap and then a long tambura note. Notice that a short sound has a blurry pitch and a long one has a clear pitch.
 - Look at the colours on a soap bubble or a thin film of oil on a puddle. Notice that the colours change as the film thins. Light reflected from the two surfaces adds in some colours and cancels in others.
 
 ## Open questions
@@ -718,15 +718,15 @@ Outside, the dark fields slid by. Over the wheels the two fans went on, wah, wah
 - Where does the energy of two cancelling waves go? How would you explain it with a bank account?
 
 ## Jokes
-- Why did the two ceiling fans sing together? *They were close, but not in perfect harmony, so everyone could count the wobble.*
-- Why did the headphones get a job at the railway? *They were really good at taking the rumble out of the night.*
-- What did one wave say to the other when they crossed? *Nothing, they simply passed through and kept going, as waves do.*
-- Why is a bathroom a good place to practise? *The room will sing along at one note, whether you want it to or not.*
-- Why did the tabla tap get a blurry result in the singing test? *It was over before it could decide what note it was.*
+- What do two fans humming almost together give you? *A wobble that neither fan has, and a free counting lesson.*
+- What do you get from a hum plus its upside-down copy? *A very quiet sum.*
+- How do two ripples share one puddle? *They add up where they meet, and then each carries on.*
+- Why does one low note sound huge in a small bathroom? *Half its wavelength fits between the walls, so the note adds to itself.*
+- Why can you not tune a very quick click? *It is over before there is time for a note.*
 - Why do piano tuners count to ten? *They need ten seconds to listen to the swells, so that they can tune the swells away.*
 - What is the best way to build a square wave? *One tone at a time, taking care to add each one in step.*
-- Why did the wave cancel its plans? *Because it met a trough, and everything went flat.*
-- How does a rope say goodbye to a wave? *It sends it back upside down.*
+- Why was the party flat? *A crest met a trough, and the sum came to zero.*
+- Why does a tied rope send every wave back upside down? *So that the sum at the knot comes to zero.*
 
 ## Connected maths
 - Wave A has heights 0, 2, 3, 2, 0, -2 at six points and wave B has heights 1, 1, -3, 2, 1, 1. Add them point by point. At which point is the sum largest, and at which is it zero? **The sums are 1, 3, 0, 4, 1, -1. The largest is 4, at the fourth point, and the sum is zero at the third point.**. Add each pair of heights. The sums are 1, 3, 0, 4, 1 and -1. The largest is 4 and the zero is at the third point. (queues `math.add-and-subtract.L5`)

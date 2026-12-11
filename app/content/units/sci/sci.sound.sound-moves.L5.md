@@ -105,7 +105,7 @@ Stand in front of a wide staircase of stone steps and clap once. The clap comes 
 - e.g. At the Mayan pyramid of Chichen Itza in Mexico, a clap at the foot of the stairway is reported to return as a bird-like chirp.
 - e.g. A wide flight of steps at a temple tank or a river ghat should do the same. Try it on a quiet day, standing at the bottom.
 - **Acoustics researchers who studied the stairway of El Castillo at Chichen Itza, such as Nico Declercq and colleagues in 2004:** They worked out that the echoes from the steps should make a chirp with a pitch set by the step depth. That matches the sound people report.
-- **Archaeologists who study the Maya builders:** They point out that no record shows the builders meant the chirp. A staircase of equal steps would make it by accident. The physics is agreed, and whether it was planned is not.
+- **Researchers who ask whether the Maya planned the chirp:** Some, such as the engineer David Lubman, think the builders may have planned the chirp to sound like the quetzal, a bird sacred to the Maya. Others, such as Declercq's team, say that equal steps make a chirp by themselves, and that other staircases make echoes of their own. No Maya record settles it. The physics is agreed, and whether it was planned is not.
 ### A car's reversing sensor works by timing an echo of ultrasound · *defined*
 **Definition:** Ultrasound is sound too high for people to hear. A sensor sends out a short burst, times the echo, multiplies by the speed of sound and halves the answer.
 
@@ -198,9 +198,9 @@ The Vaisheshika school said that sound is the mark of akasha, the all-pervading 
 ## Roots
 We have timed a clap against its echo and followed sound as far as the gas of the Sun. Now we ask what the lateness of sound tells us about ourselves and the world.
 
-**Deep truth.** In the Clap-Echo Beat, the clap came back from the wall 0.35 seconds after it was made. What you heard was the clap as it had been, and the clap itself was over. A wall twice as far gave a report twice as old. This is true of every sound you hear: a drum across a field, thunder, a friend's call. Each reaches you after the event, and the later it arrives, the farther it came.  
+**Deep truth.** In the Clap-Echo Beat, the clap came back from the wall 0.35 seconds after it was made. What you heard was the clap as it had been, and the clap itself was over. A wall twice as far gave a report twice as old. This is true of every sound you hear: a drum across a field, thunder, a friend's call. Each reaches you after the event, and the later it arrives, the farther it came. These numbers were worked out on paper. They have not yet been tried, so a real test should come out close to them.  
 *Habit it breaks:* We treat what we hear as happening now. The word 'now' is borrowed from the moment the sound arrives. The test shows that the moment of arriving and the moment of happening are different, by a gap that grows with distance.  
-*Evidence:* At 60 metres the clap and its echo were about 0.35 seconds apart. At 90 metres the gap was about 0.52 seconds. The gap grew in step with the distance.
+*Evidence:* At 60 metres the clap and its echo should be about 0.35 seconds apart. At 90 metres the gap should be about 0.52 seconds. The gap should grow in step with the distance.
 
 - *who am i:* Your ears put you in the middle of a ring of reports, each from a different distance and so a different age. The crow beside you is fresh, and the thunder is nearly twenty seconds old. What you call 'now' is a mix of times. You are the place where all the delays meet.
 - *what is life:* Every living being acts on news that has already travelled. A swiftlet waits a few thousandths of a second for an echo. A fisherwoman waits seconds for thunder. A seed can lie in dry soil for months, and the rain decides when the seed sprouts. To be alive is to act on old news and guess what has happened since.

@@ -1,0 +1,15 @@
+{
+ "unit": "sci.sound.adding-waves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In Two Phones, One Wobble, the phones played two steady notes, 600 and 604 hertz. You heard a single note whose loudness rose and fell 4 times each second. Nobody pressed a button 4 times a second. The swelling was made where the two waves met. So two sources can make a sound that neither makes alone, and what you hear as one thing can be two. These numbers were worked out on paper. They have not yet been tried, so a real test should come out close to them."
+  },
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "LIGO and other detectors add two laser beams. They can find a change in length far smaller than a proton. India has taken part, and a new detector is planned near Aundha in Maharashtra."
+  }
+ ]
+}

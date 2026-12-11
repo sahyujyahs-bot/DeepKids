@@ -148,7 +148,7 @@ A Carnatic kriti usually has three parts: the pallavi, the anupallavi and the ch
 - e.g. A call-and-response song, where a leader sings one line and the group answers, is a shape too.
 - e.g. A lullaby that repeats one tune with changing words has a returning part.
 - **Annamacharya, a composer of Tallapaka in what is now Andhra Pradesh, 1408 to 1503 CE:** His songs are still sung today, and many follow a plan of a returning pallavi with several charanams.
-- **Bangalore Nagarathnamma, a singer and scholar of 1878 to 1952 CE:** She helped keep the kritis of the composer Tyagaraja in use, and in 1921 CE she built a memorial for him at Thiruvaiyaru. Women musicians like her were often kept off the stage, and still preserved the songs.
+- **Bangalore Nagarathnamma, a singer and scholar of 1878 to 1952 CE:** She helped keep the kritis of the composer Tyagaraja in use. From 1921 CE she paid for a memorial to him at Thiruvaiyaru, finished in 1925 CE. Women musicians like her were often kept off the stage, and still preserved the songs.
 ### A sound's pleasantness is not only its loudness: sounds can be sorted by what the sound itself does · *defined*
 **Definition:** Sounds can be sorted by whether they are steady or jagged, smooth or rough, soft or piercing, and clear or muddled.
 
@@ -203,8 +203,8 @@ Is a bird's song music? Is rain music? Is a drum beat without a tune? Scientists
 
 ## Mostly agreed
 - A bar rings at a pitch that falls with the square of its length, so halving it multiplies the pitch by four. *How we know:* Daniel Bernoulli and Leonhard Euler worked out the sums for the vibration of a bending bar in the 1700s. Makers of bells, tuning forks and xylophones have used them since, and a ruler on a table edge shows the same.
-- Music from around the world has features in common, such as a small set of pitches and a regular beat. *How we know:* In 2015 researchers such as Patrick Savage studied 304 recordings from many parts of the world and reported features found in most of them.
-- People can tell some kinds of song from far-off cultures, such as a lullaby from a dance song, better than chance. *How we know:* In 2019 researchers such as Samuel Mehr reported on listeners from many countries. They heard songs in languages they did not know, and could often tell lullabies from dance songs.
+- Music from around the world has features in common, such as a small set of pitches and a regular beat. *How we know:* In 2015 researchers such as Patrick Savage studied 304 recordings from many parts of the world. They reported 18 features that were common in every region, such as a regular beat and a small set of pitches. None was in every recording.
+- People can guess what some songs from far-off cultures are for, such as a lullaby or a dance song, better than chance. *How we know:* In 2019 researchers such as Samuel Mehr reported on listeners from many countries. They heard songs in languages they did not know. They guessed what each song was for, such as a dance or a lullaby, more often than chance would give.
 
 ## How we found out
 **Followers of Pythagoras, Leonhard Euler, Hermann von Helmholtz, Reinier Plomp, Willem Levelt, 6th century BCE to 1965 CE.** For more than two thousand years, people explained why some notes sound sweet together and others harsh with numbers. Followers of Pythagoras said that the sweetest pairs have the simplest fractions, such as 2 to 1 and 3 to 2. In 1739 the mathematician Leonhard Euler wrote a formula to score how pleasant a chord should be from its fractions. In 1863 Hermann von Helmholtz suggested another cause. When two notes are close in pitch, their waves make a quick flutter, which the ear hears as roughness. In 1965 two Dutch researchers, Reinier Plomp and Willem Levelt, tested this. They played pairs of pure tones to volunteers and asked which sounded smooth and which rough. The roughness depended on how far apart the two pitches were, and not on the fraction between them. So roughness is part of the answer. Why we find some sounds pleasant is still partly open.  
@@ -218,13 +218,13 @@ Is a bird's song music? Is rain music? Is a drum beat without a tune? Scientists
   For: The most settled pairs of notes, such as the octave and the fifth, have the simplest ratios, 2 to 1 and 3 to 2.  
   Against: Tests with pure tones found that roughness depends on how close two pitches are, and not on their ratio. Listeners in some communities do not prefer simple-ratio chords.
 - **Music is a universal language that everyone understands in the same way.** (A saying often repeated since the 1800s CE and often credited to the poet Henry Wadsworth Longfellow; *debated*)  
-  For: Listeners in many countries can tell a lullaby from a dance song, and many cultures use beats and a few pitches.  
+  For: Listeners in many countries guess better than chance what a song is for. Many cultures use beats and a few pitches.  
   Against: People differ on which sounds feel pleasant. The same tune can mean joy in one place and sadness in another. Meaning is learned as well as felt.
 
 ## Roots
 We have halved a string and a ruler, counted beats and sorted sounds. Now we ask what these patterns tell us about ourselves and the world.
 
-**Deep truth.** In the Halve the Ruler test, halving a string made the note one octave higher. Halving the ruler's free end made it two octaves higher, though the cut was the same. 'Half the length, double the pitch' was never a law of music. It is a fact about strings, and everything else that rings has a rule of its own. To know the rule, you must test the thing.  
+**Deep truth.** In the Halve the Ruler test, halving a string made the note one octave higher. Halving the ruler's free end made it two octaves higher, though the cut was the same. 'Half the length, double the pitch' was never a law of music. It is a fact about strings, and everything else that rings has a rule of its own. To know the rule, you must test the thing. These numbers were worked out on paper. They have not yet been tried, so a real test should come out close to them.  
 *Habit it breaks:* We learn a rule from the first example and carry it to everything, as if the rule belonged to music. The test shows that it belongs to the string.  
 *Evidence:* A thin steel ruler with 20, 10 and 5 centimetres free should ring at about 10, 40 and 160 times each second. Each halving should multiply the pitch by 4. A halved string should give 2.
 

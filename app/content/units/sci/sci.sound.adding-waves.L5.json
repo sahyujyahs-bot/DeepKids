@@ -300,11 +300,11 @@
    "concept": "Adding light waves can measure a change smaller than a proton: the LIGO detectors",
    "status": "defined",
    "definition": "An interferometer splits light into two beams, sends them down two paths and adds them again. The sum changes with a tiny change in path length.",
-   "description": "Split a beam of laser light. Send the halves down two tunnels 4 kilometres long at right angles, bring them back and add them. If the paths are equal, the two halves arrive in a fixed relation, and the sum has a fixed brightness. If one path changes by a tiny fraction of a wavelength, the brightness changes. This is how the LIGO detectors in the United States caught gravitational waves on 14 September 2015. The change they measured was about a thousandth of the width of a proton, a millionth of a millionth of a millionth of a metre. Scientists from institutes in India took part, and a detector called LIGO-India has been approved for Hingoli in Maharashtra.",
+   "description": "Split a beam of laser light. Send the halves down two tunnels 4 kilometres long at right angles, bring them back and add them. If the paths are equal, the two halves arrive in a fixed relation, and the sum has a fixed brightness. If one path changes by a tiny fraction of a wavelength, the brightness changes. This is how the LIGO detectors in the United States caught gravitational waves on 14 September 2015. The change they measured was about a thousandth of the width of a proton, a millionth of a millionth of a millionth of a metre. Scientists from institutes in India took part, and a detector called LIGO-India has been approved near Aundha, in the Hingoli district of Maharashtra.",
    "examples": [
     "The same trick was used in 1887 by Albert Michelson and Edward Morley. They tested whether the speed of light changed with the Earth's motion.",
     "A thin film of soap shows colours because light from its front and back surfaces adds, with each colour in step at a different thickness.",
-    "A laser measuring tape on a building site uses the same adding to measure distances."
+    "Some laser distance meters compare the light they send with the light that returns, to measure distance."
    ],
    "perspectives": [
     {
@@ -312,8 +312,8 @@
      "explanation": "They used an interferometer to look for a change in the speed of light as the Earth moved. They found none, a result that later helped lead to Einstein's new ideas about space and time."
     },
     {
-     "who": "Barry Barish, Kip Thorne and Rainer Weiss, who led the LIGO project",
-     "explanation": "They built interferometers so steady and quiet that waves from two black holes merging, a billion years away, could be seen. They shared the Nobel Prize in 2017."
+     "who": "Barry Barish, Kip Thorne and Rainer Weiss, who helped lead the LIGO project",
+     "explanation": "They built interferometers so steady and quiet that waves from two black holes merging, more than a billion light-years away, could be seen. They shared the Nobel Prize in 2017."
     }
    ],
    "art": "A laser splitting into two long arms at right angles, mirrors at their ends, and a screen where the two beams meet and add.",
@@ -354,7 +354,7 @@
   },
   {
    "text": "The whole Earth rings like a bell after a very large earthquake.",
-   "evidence": "After the Sumatra earthquake of 26 December 2004, instruments around the world recorded the Earth's own standing waves for weeks. One was a slow squeeze and stretch of about 54 minutes. Another was a swelling and shrinking of about 20 minutes."
+   "evidence": "After the Sumatra earthquake of 26 December 2004, instruments around the world recorded the Earth's own standing waves for months. One was a slow squeeze and stretch of about 54 minutes. Another was a swelling and shrinking of about 20 minutes."
   },
   {
    "text": "A songbird can sing two notes at once, because the two sides of its voice organ can each make a sound.",
@@ -475,9 +475,9 @@
  "roots": {
   "context": "We have added waves, cancelled a hum and taken a note apart into tones. Now we ask what it means that one sound can be many, and what that tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "In Two Phones, One Wobble, the phones played two steady notes, 600 and 604 hertz. You heard a single note whose loudness rose and fell 4 times each second. Nobody pressed a button 4 times a second. The swelling was made where the two waves met. So two sources can make a sound that neither makes alone, and what you hear as one thing can be two.",
+   "truth": "In Two Phones, One Wobble, the phones played two steady notes, 600 and 604 hertz. You heard a single note whose loudness rose and fell 4 times each second. Nobody pressed a button 4 times a second. The swelling was made where the two waves met. So two sources can make a sound that neither makes alone, and what you hear as one thing can be two. These numbers were worked out on paper. They have not yet been tried, so a real test should come out close to them.",
    "habit": "We count sounds by their sources: two phones, two sounds. But the ear counts what arrives in the air, and what arrives is the sum.",
-   "evidence": "One phone alone gave a steady note. Both together gave a note that swelled and faded, and the swells came 4 times each second, the gap between 604 and 600."
+   "evidence": "One phone alone should give a steady note. Both together should give a note that swells and fades, with the swells coming 4 times each second, the gap between 604 and 600."
   },
   "three": {
    "who_am_i": "Your own voice is a sum of many tones from your throat, your chest and your mouth, joined into one. What you call 'my voice' is made of parts that you cannot hear one by one. You are a sum that feels like one thing.",
@@ -569,27 +569,15 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation is Two Phones, One Wobble. It needs two phones, each with a free tone-generator app that can play a steady sine tone at a chosen frequency (any free one will do), set to a low, comfortable volume. Place the phones side by side on a table about 20 centimetres apart, speakers facing the listener, and sit about a metre away. Part A: both phones at 600 hertz. Expect a steady note, perhaps with a very slow drift. Part B: one at 600 and one at 604. Expect one note swelling and fading about 4 times each second. Count the swells for 10 seconds, expecting about 40. Part C: 600 and 608, expecting about 8 swells a second, too quick to count easily. Part D: 600 and 630, expecting a rough, buzzing sound. Part E: 600 and 900, expecting two clear notes, and no wobble. Predict first, then test. Backup if there is only one phone: use a keyboard app or a harmonium with a slightly out-of-tune reed, or a phone and a second device such as a laptop or tablet. Earphones with a different tone in each ear will not give true beats, because the beats need the two sounds to mix in the air. No loud sounds near anyone's ears. The roots deep truth depends on the count of swells matching the gap between the two frequencies. The routine parts were written on paper only and not tried. The quiet-spot challenge depends on the room and the phones, and the rope test depends on the rope. The spectrogram parts depend on a free app being available.",
+  "note": "Deep fields only. The main investigation is Two Phones, One Wobble. It needs two phones, each with a free tone-generator app that can play a steady sine tone at a chosen frequency (any free one will do), set to a low, comfortable volume. Place the phones side by side on a table about 20 centimetres apart, speakers facing the listener, and sit about a metre away. Part A: both phones at 600 hertz. Expect a steady note, perhaps with a very slow drift. Part B: one at 600 and one at 604. Expect one note swelling and fading about 4 times each second. Count the swells for 10 seconds, expecting about 40. Part C: 600 and 608, expecting about 8 swells a second, too quick to count easily. Part D: 600 and 630, expecting a rough, buzzing sound. Part E: 600 and 900, expecting two clear notes, and no wobble. Predict first, then test. Backup if there is only one phone: use a keyboard app or a harmonium with a slightly out-of-tune reed, or a phone and a second device such as a laptop or tablet. Earphones with a different tone in each ear will not give true beats, because the beats need the two sounds to mix in the air. No loud sounds near anyone's ears. The roots deep truth depends on the count of swells matching the gap between the two frequencies. The routine parts were written on paper only and not tried. The quiet-spot challenge depends on the room and the phones, and the rope test depends on the rope. The spectrogram parts depend on a free app being available. Fact check 11 Dec 2026: 18 items checked. Sources agreed on 8 (Draupner wave 25.6 metres in 12-metre seas, LIGO-India approval in April 2023, the Earth's 54 and 20.5 minute modes after 2004, the 1 centimetre in 29 millionths of a second sum, standing-wave sums, beat sums, bathroom 86 hertz, microwave 12.2 centimetres). Corrected 4: LIGO-India's site is near Aundha in the Hingoli district; the Earth rang for months, not weeks; the black holes were more than a billion light-years away; one worksheet question that repeated a quiz item. Softened 4 (laser tape line, LIGO leaders, rubber band, jokes where waves spoke). Removed 0. Still unverified 6 (listed).",
   "main_investigation": "Two Phones, One Wobble: play 600 hertz on one phone and 604 on another, and count the swells to find that they match the gap between the two notes.",
   "verify": [
-   "Sound crosses 1 centimetre in about 29 millionths of a second at 343 metres each second.",
-   "The 'quiet zone' of about a tenth of a wavelength for good cancelling.",
-   "Paul Lueg's patent of 1933, granted in the United States in 1936. Jeana Yeager and Dick Rutan's Voyager flight of December 1986, about 9 days, with early noise-cancelling headsets.",
-   "The Draupner wave of 1 January 1995: about 25.6 metres high, with waves around it of about 12 metres. Howell Peregrine, 1983.",
-   "A 65-centimetre string at 330 hertz has a wave speed along the string of about 430 metres each second.",
-   "The tube closed at one end, 17 centimetres long, has a lowest note of roughly 500 hertz and then 1,500.",
-   "A bathroom 2 metres wide has a standing wave at about 86 hertz. A microwave oven at 2,450 million hertz has waves of about 12.2 centimetres and hot spots about 6 centimetres apart.",
-   "A piano fifth from A to E beats about 1.5 times each second between the third multiple of A and the second multiple of E.",
-   "Giuseppe Tartini's third sounds, in about 1714 CE. Helmholtz 1856 on combination tones.",
-   "Joseph Fourier's memoir of 1807, Lagrange's doubts, the book of 1822, Dirichlet 1829, Helmholtz 1863.",
-   "The Seebeck 1841 and Ohm 1843 disagreement on pitch, and Schouten's residue pitch of 1938.",
-   "Georg von Bekesy's work on the cochlea and his Nobel Prize in 1961. The basilar membrane is about 3.5 centimetres long.",
-   "Dennis Gabor's rule of 1946, and its likeness to the quantum rule.",
-   "LIGO's first detection on 14 September 2015, and the size of the change in length. The Nobel Prize of 2017 to Weiss, Barish and Thorne. LIGO-India approved for Hingoli, Maharashtra, and the role of Indian institutes.",
-   "Michelson and Morley 1887.",
-   "Harvey Fletcher's study of stiff piano strings in 1964. The Earth's free oscillations of about 54 and 20 minutes after the Sumatra earthquake of 26 December 2004. Roderick Suthers's work on the songbird's two voice sources.",
-   "The Gestalt psychologists from 1912, Max Wertheimer. Bhartrihari's sphota in the Vakyapadiya, 5th century CE. Daniel Dennett's view.",
-   "Rig Veda 1.164.46, Chandogya Upanishad 6.1.4, Fazang's account of Indra's net: check wording and numbering."
+   "Paul Lueg's patents (German 1933, United States 1936), Voyager's flight of December 1986 and its early noise-cancelling headsets.",
+   "Peregrine 1983, Helmholtz 1856 and Tartini's third sounds (about 1714 CE), Fourier 1807 and 1822, Lagrange, Dirichlet 1829, Helmholtz 1863.",
+   "Ohm 1843, Seebeck 1841 and Schouten's residue pitch of 1938. Bekesy and the 1961 Nobel Prize; the basilar membrane about 3.5 centimetres long. Gabor 1946.",
+   "Michelson and Morley 1887. Fletcher 1964 on stiff piano strings. Roderick Suthers's work on the songbird's two voice sources. The size of the LIGO length change and the 2017 Nobel Prize.",
+   "The Gestalt psychologists from 1912, Bhartrihari's sphota (5th century CE), and Daniel Dennett's view.",
+   "Rig Veda 1.164.46, Chandogya Upanishad 6.1.4 and Fazang's account of Indra's net: check wording and numbering. The 65-centimetre string at 330 hertz and a 17-centimetre closed tube are sums from 343 metres each second."
   ],
   "flashcard_words": [
    "interference",
@@ -1804,15 +1792,15 @@
     },
     {
      "t": "mcq",
-     "p": "A crest 4 centimetres high meets a trough 4 centimetres deep. What is the water like there?",
+     "p": "A crest 4 centimetres high meets a trough 1 centimetre deep. What is the water like there?",
      "opts": [
-      "8 centimetres high",
-      "4 centimetres high",
+      "5 centimetres high",
       "Flat",
-      "4 centimetres deep"
+      "3 centimetres high",
+      "3 centimetres deep"
      ],
      "a": 2,
-     "why": "A crest of 4 and a trough of minus 4 add to zero, so the water is flat for that moment.",
+     "why": "A crest of 4 and a trough of minus 1 add to 3, so the water is 3 centimetres high there.",
      "outcome": 0
     },
     {
@@ -2510,7 +2498,7 @@
    "art": "A child humming in a tiled bathroom with sound lines bouncing off the walls."
   },
   {
-   "text": "Pluck a rubber band stretched between two fingers, then press it at its middle and pluck again. Notice that the note rises. A string fixed at both ends rings only in certain patterns.",
+   "text": "Pluck a rubber band stretched gently between two fingers, with your face turned away and no hard stretching. Then press it at its middle and pluck again. Notice that the note rises. A string fixed at both ends rings only in certain patterns.",
    "art": "A hand plucking a rubber band stretched between two fingers."
   },
   {
@@ -2518,7 +2506,7 @@
    "art": "A person on a bus wearing headphones with engine sound lines fading."
   },
   {
-   "text": "Listen to a ceiling fan on high speed and then on low, and a tabla tap and a long tambura note. Notice that a short sound has a blurry pitch and a long one has a clear pitch.",
+   "text": "Listen to a tabla tap and then a long tambura note. Notice that a short sound has a blurry pitch and a long one has a clear pitch.",
    "art": "A tabla and a tambura side by side with a short wave and a long wave."
   },
   {
@@ -2531,7 +2519,7 @@
   "Piano tuners listen for beats between two strings and tune until the swells slow and stop. A tuner can count the swells in ten seconds and find the gap in hertz.",
   "Room designers avoid parallel bare walls, because standing waves make some notes boom. Soft furnishings and angled walls reduce this.",
   "Phones and music players store sound as recipes of pure tones. This idea of Fourier lets files be small, and lets apps name a song or a bird's call from the recording.",
-  "LIGO and other detectors add two laser beams to find changes in length far smaller than a proton. India has taken part and a detector has been approved for Hingoli in Maharashtra.",
+  "LIGO and other detectors add two laser beams. They can find a change in length far smaller than a proton. India has taken part, and a new detector is planned near Aundha in Maharashtra.",
   "Radio stations and phone networks share the same air without mixing up. Waves add and carry on unchanged, and each receiver picks out its own signal.",
   "Doctors read the spectrum of a heartbeat or of a voice to look for changes. Speech therapists use spectrograms to show a child how a vowel looks."
  ],
@@ -2547,24 +2535,24 @@
  ],
  "jokes": [
   {
-   "j": "Why did the two ceiling fans sing together?",
-   "a": "They were close, but not in perfect harmony, so everyone could count the wobble."
+   "j": "What do two fans humming almost together give you?",
+   "a": "A wobble that neither fan has, and a free counting lesson."
   },
   {
-   "j": "Why did the headphones get a job at the railway?",
-   "a": "They were really good at taking the rumble out of the night."
+   "j": "What do you get from a hum plus its upside-down copy?",
+   "a": "A very quiet sum."
   },
   {
-   "j": "What did one wave say to the other when they crossed?",
-   "a": "Nothing, they simply passed through and kept going, as waves do."
+   "j": "How do two ripples share one puddle?",
+   "a": "They add up where they meet, and then each carries on."
   },
   {
-   "j": "Why is a bathroom a good place to practise?",
-   "a": "The room will sing along at one note, whether you want it to or not."
+   "j": "Why does one low note sound huge in a small bathroom?",
+   "a": "Half its wavelength fits between the walls, so the note adds to itself."
   },
   {
-   "j": "Why did the tabla tap get a blurry result in the singing test?",
-   "a": "It was over before it could decide what note it was."
+   "j": "Why can you not tune a very quick click?",
+   "a": "It is over before there is time for a note."
   },
   {
    "j": "Why do piano tuners count to ten?",
@@ -2575,12 +2563,12 @@
    "a": "One tone at a time, taking care to add each one in step."
   },
   {
-   "j": "Why did the wave cancel its plans?",
-   "a": "Because it met a trough, and everything went flat."
+   "j": "Why was the party flat?",
+   "a": "A crest met a trough, and the sum came to zero."
   },
   {
-   "j": "How does a rope say goodbye to a wave?",
-   "a": "It sends it back upside down."
+   "j": "Why does a tied rope send every wave back upside down?",
+   "a": "So that the sum at the knot comes to zero."
   }
  ],
  "maths": [

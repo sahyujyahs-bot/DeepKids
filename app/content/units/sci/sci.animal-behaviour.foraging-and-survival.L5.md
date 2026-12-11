@@ -42,7 +42,7 @@
 - **Sacred grove**: A patch of forest set apart by tradition, where cutting trees and hunting are limited. *e.g.* The devarakadu of Kodagu and the kavu of Kerala are sacred groves.
 - **Pressure**: A push or force that makes something change. In nature, anything that makes some ways of living leave more young is called a pressure. *e.g.* The pressure to run faster is strong on a rabbit, who runs for her life.
 - **Nectar**: The sweet liquid inside many flowers that bees and other animals drink. *e.g.* A bee drinks nectar from a flower.
-- **Slime mould**: A single huge cell that spreads as a network of tubes and finds food. It has no brain and no nerves. *e.g.* A slime mould can find the short path through a maze.
+- **Slime mould**: A single huge cell that spreads as a network of tubes and finds food. A slime mould has neither brain nor nerves. *e.g.* A slime mould can find the short path through a maze.
 - **Natural enemy**: A kind of animal that hunts or eats another kind in the wild. *e.g.* A bird is a natural enemy of butterflies.
 - **Nobel Prize**: A famous prize given each year for great work in science and other fields. *e.g.* Elinor Ostrom won a Nobel Prize for her study of shared patches.
 - **Toxic**: Poisonous or harmful to eat. *e.g.* A toxic butterfly makes a bird ill if the bird eats her.
@@ -190,9 +190,9 @@ In 1979 CE, Richard Dawkins and John Krebs wrote that a rabbit runs for her life
 ### When is a look-alike really mimicry? The mimic octopus and the scientists who ask · *debated*
 **Definition:** To count as mimicry, a copy must look like a model, fool an audience and gain from it. Scientists test each part, and not every claimed case passes every test.
 
-In 2001 CE, Mark Norman, Julian Finn and Tom Tregenza described an octopus in Indonesian waters that seemed to copy other animals. When it swam above the sand, it spread its arms like a poisonous lionfish. When it moved through open water, it held six arms together like a sea snake. Some scientists think this is a case of mimicry that changes with the danger. Others say that no hunter has been shown to be fooled, and the octopus may only be moving in ways that happen to resemble something else. It is hard to prove, since it needs a test with a real hunter. The claim is still discussed.
+In 2001 CE, Mark Norman, Julian Finn and Tom Tregenza described an octopus in Indonesian waters who seemed to copy other animals. When she swam above the sand, she spread her arms like a poisonous lionfish. At other times she hid six arms in a hole and waved the other two in opposite directions, like a banded sea snake. Some scientists think this is a case of mimicry that changes with the danger. Others say that no hunter has been shown to be fooled, and the octopus may only be moving in ways that happen to resemble something else. It is hard to prove, since it needs a test with a real hunter. The claim is still discussed.
 - e.g. An octopus swims with her arms spread like a lionfish.
-- e.g. The same octopus swims with six arms together like a sea snake.
+- e.g. The same octopus hides six arms and waves two like a banded sea snake.
 - e.g. A person who walks like another person is a copy, but not a trick unless someone is fooled.
 - **Mark Norman, Julian Finn and Tom Tregenza, in 2001 CE:** The octopus changes how she looks and moves depending on the kind of danger. This looks like mimicry of several different animals.
 - **Scientists who ask for tests with real hunters:** Without a hunter who is fooled, a likeness could be chance. A claim of mimicry needs evidence that the audience is deceived and the copy gains.
@@ -210,10 +210,10 @@ A forager who takes everything from a patch may do worse over a season, as the P
 ## Mostly agreed
 - Starlings feeding young carry bigger loads when the feeding place is farther from the nest. *How we know:* In 1984 CE, Alex Kacelnik watched starlings bring mealworms to a nest from feeders placed at different distances. The farther the feeder, the more mealworms each bird carried on each trip, as the best-rate rule predicts.
 - Hummingbirds can remember which flowers they have emptied, and avoid them until the nectar has refilled. *How we know:* In the 1990s CE, Susan Healy and Andy Hurly studied rufous hummingbirds. They used artificial flowers that refilled after a set time. The birds visited flowers that had refilled and avoided those that had not.
-- Some butterflies store poisons from the plants their caterpillars eat, and pass them on to their eggs. *How we know:* Miriam Rothschild, an English naturalist, studied the chemical defences of butterflies such as the monarch. She helped to show that the poisons in the adult came from the plants the caterpillar ate.
+- Some butterflies store poisons from the plants their caterpillars eat, and keep them as adults. *How we know:* Miriam Rothschild, an English naturalist, studied the chemical defences of butterflies such as the monarch. She helped to show that the poisons in the adult came from the plants the caterpillar ate.
 
 ## How we found out
-**Henry Walter Bates, Alfred Russel Wallace, Fritz Müller, Krushnamegh Kunte and colleagues, 1862 CE to 2014 CE.** For a long time, naturalists thought that butterflies of different families looked alike by accident, or because a Creator had planned it. Henry Walter Bates spent eleven years in the Amazon, from 1848 CE. In 1862 CE he showed that some harmless butterflies had the same colours as bad-tasting ones in other families, in the same places. He said natural selection explained it: copies that looked more like the toxic ones were eaten less and left more young. It was believable because it fitted what he saw so exactly. Charles Darwin praised it as one of the clearest cases for his theory. In 1879 CE, Fritz Müller used a simple sum to explain why bad-tasting species also look alike. In 2014 CE, Krushnamegh Kunte and his team in Bengaluru found that a single gene switches the pattern in the Common Mormon. A century and a half of ideas turned into a gene that anyone can name.  
+**Henry Walter Bates, Alfred Russel Wallace, Fritz Müller, Krushnamegh Kunte and colleagues, 1862 CE to 2014 CE.** For a long time, naturalists thought that butterflies of different families looked alike by accident, or because a Creator had planned it. Henry Walter Bates spent eleven years in the Amazon, from 1848 CE. In 1862 CE he showed that some harmless butterflies had the same colours as bad-tasting ones in other families, in the same places. He said natural selection explained it: copies that looked more like the toxic ones were eaten less and left more young. It was believable because it fitted what he saw so exactly. Charles Darwin welcomed it as strong support for his theory. In 1879 CE, Fritz Müller used a simple sum to explain why bad-tasting species also look alike. In 2014 CE, Krushnamegh Kunte and his team in Bengaluru found that a single gene switches the pattern in the Common Mormon. A century and a half of ideas turned into a gene that anyone can name.  
 *What people believed before:* That butterflies of different families looked alike by accident, or by a plan, and that no natural cause could explain such an exact likeness.
 
 ## Challenging perspectives
@@ -230,9 +230,9 @@ A forager who takes everything from a patch may do worse over a season, as the P
 ## Roots
 You tested when to leave a bowl, and followed hunters, prey and mimics. Now we ask what this says about who we are and what the world is.
 
-**Deep truth.** In the Patch Test, you compared emptying every bowl with leaving when the beans got hard to find. In most runs, leaving earlier collected more beans in the same time, because the last bean cost more time than a fresh bowl would. Bees and tits seem to follow a similar rule. A forager who leaves some behind also leaves the patch able to recover. So taking everything is rarely the way to eat the most.  
+**Deep truth.** In the Patch Test, you compared emptying every bowl with leaving when the beans got hard to find. Leaving earlier should usually collect more beans in the same time, because the last bean costs more time than a fresh bowl would. Bees and tits seem to follow a similar rule. A forager who leaves some behind also leaves the patch able to recover. So taking everything is rarely the way to eat the most.  
 *Habit it breaks:* We picture the best eater as the one who takes the most from where she stands. The test shows that the best eater leaves while food remains, and that 'enough' is part of eating well.  
-*Evidence:* In the Patch Test, the rule 'leave when it gets slow' usually gave more beans in three minutes than 'empty every bowl'. When the walk between bowls was made longer, staying a little longer paid better.
+*Evidence:* In the Patch Test, the rule 'leave when it gets slow' should usually give more beans in three minutes than 'empty every bowl'. With a longer walk between bowls, the best time to stay should be a little longer, but the change may be too small to see.
 
 - *who am i:* You decide every day when enough is enough, in a meal, a game or a task. Your body and your mind have their own rules about when to move on, and you can learn to listen to them.
 - *what is life:* A bee leaves nectar and the flower fills again. A butterfly wears another's colours and the bird remembers both. Life is a net of leaving and taking, in which no being feeds alone.
@@ -287,7 +287,7 @@ They played for three minutes each. Pavithra left each bowl when the beans got h
 
 'No,' said Dr. Fathima. 'No butterfly counts anything. Butterflies who happened to leave at about the right moment got more food and raised more young. The rule is in their bodies now. What it feels like to follow it, nobody knows.'
 
-Just then a large black and red butterfly landed on a lantana head. Anwar jumped. 'A Crimson Rose! Birds will not eat it. It tastes awful.'
+Just then a large black and red butterfly landed on a lantana head. Anwar jumped. 'A Crimson Rose! Birds will not eat her. She tastes awful.'
 
 Dr. Fathima raised her binoculars and smiled. 'Look again. That is a female Common Mormon. She is dressed as a Rose.' She explained that Rose caterpillars eat poisonous plants, and the poison stays in the butterfly, and birds who have tasted one learn to avoid it. A Mormon who looks like a Rose is left alone, though she is harmless. 'In 2014, scientists in Bengaluru found that a single gene, called doublesex, switches a female Mormon's wing pattern.'
 
@@ -298,8 +298,6 @@ Dr. Fathima raised her binoculars and smiled. 'Look again. That is a female Comm
 'So she needs the real Roses,' said Pavithra.
 
 Anwar frowned. 'If the Rose tastes bad, is the Rose a liar too?' 'No,' said Dr. Fathima. 'The Rose is only what she is. Her colours are true. A true warning and a false one can look the same, and that is the whole trouble. A bird has to learn which to trust, and she learns by meeting many of each.'
-
-'She does,' said Dr. Fathima.
 
 A bulbul landed on a branch near the lantana. The club held its breath. The butterfly opened and closed her wings. The bulbul looked, hopped once, and flew away. Nobody knew why. Dr. Fathima wrote it down anyway.
 
@@ -332,7 +330,7 @@ Later, Pavithra drew a picture in her notebook. On one side was a bee leaving a 
   - Ask: What happened to the best stay when the walk got longer? (good: It usually got longer, because a long walk makes each move costlier.)
 
 ## Experiments
-### e1 · The Patch Test: is it better to empty every bowl, or to leave while some beans are left? (55 min)
+### e1 · The Patch Test: is it better to empty every bowl, or to leave while some beans are left? (75 min)
 - **question:** Is it better to empty every bowl, or to leave while some beans are left, and does a longer walk change the best time to leave?
 - **predict:** Before you start, guess which rule will collect the most beans. The rules are to empty each bowl, to leave after 20 seconds, or to leave when 8 seconds pass with no bean. Say why you think so. Then guess what a longer walk between bowls will do.
 - **fair test:** Use the same six bowls, the same rice and ten beans in each bowl for every run, with the beans hidden and the rice stirred. The picker uses her fingers, with her eyes open, and no spoon. After leaving a bowl, she walks once round a chair, which takes about 10 seconds. Each run lasts 3 minutes or until she has visited all six bowls once. Run each rule twice, in a different order the second time. Swap the picker and timekeeper after the first three rules, because a picker gets better with practice.
@@ -349,21 +347,21 @@ Later, Pavithra drew a picture in her notebook. On one side was a bee leaving a 
   *Parent says:* The slices show how fast the beans come in a bowl, at the start and near the end.  
   *Child mode:* Empty each bowl before you leave it.
   - Ask: What did the slices show? (good: The first 10 seconds gave the most beans, and later slices gave fewer. The easy beans come first.)
-- **s3 (10 min)**  
+- **s3 (14 min)**  
   *Parent does:* Refill the bowls, so each has ten hidden beans, and stir. Run Rule B: the picker leaves each bowl after 20 seconds, and the timekeeper calls 'leave'. Then refill and run Rule C: the picker leaves when 8 seconds pass with no bean found, and the timekeeper counts the gap. Write the beans for each.  
   *Parent says:* Leaving early means walking more, but each bowl gives its easy beans first.  
   *Child mode:* Leave when the rule says.
   - Check: Why do we refill and stir the bowls before each run? → **So every run starts from the same fresh bowls**
-- **s4 (14 min)**  
+- **s4 (22 min)**  
   *Parent does:* Swap roles. The new picker runs Rule C, then Rule B, then Rule A, with fresh bowls each time. Write the beans for each run.  
   *Parent says:* A different order and a different picker help to show that the result is not a fluke or practice.  
   *Child mode:* Run the rules in the new order.
   - Ask: Why do we use a different order and a different picker? (good: Practice makes a picker better, and luck changes from run to run, so we mix the order and the people.)
-- **s5 (8 min)**  
+- **s5 (14 min)**  
   *Parent does:* Predict: if the walk between bowls were longer, would it pay to stay longer in each bowl? Then run two more runs with a longer walk, three times round the chair, about 30 seconds. Run Rule B (leave after 20 seconds), and then Rule D (leave after 45 seconds), each with fresh bowls. Write the beans.  
   *Parent says:* A long walk makes each move more costly, so a bowl is worth staying in a little longer.  
   *Child mode:* Run both rules with the long walk.
-- **s6 (3 min)**  
+- **s6 (5 min)**  
   *Parent does:* Add up the beans for each rule. Say which collected the most, and whether the longer walk changed the answer. Write what you saw, and what you think it means.  
   *Parent says:* If your results differ from the guess, that is a real result. One test is only a small look.  
   *Child mode:* Say what you think and why.
@@ -420,6 +418,7 @@ Later, Pavithra drew a picture in her notebook. On one side was a bee leaving a 
   - Ask: What does this say about copies in nature? (good: A copy is safe only while the real bad-tasting kind is common.)
   - Think: What might happen if copies became more common than the real thing?
 ### a2 · The Shared Bowl: what happens when everyone takes all they can? (30 min)
+- **safety:** Beans stay out of mouths, because raw rajma can make you ill. Keep beans away from children under 5.
 - **record:** A table with a row for each round and a column for each player. Write what each player took, and how many beans were left at the end of the round. Do this for both games.
 - **s1 (6 min)**  
   *Parent does:* Put 20 beans in the shared bowl. Each round, every player secretly writes how many beans she will take, from 0 to 6. Then all reveal together, and take beans in turn. If the bowl has too few, the players in turn order take what is left. After the taking, the beans left in the bowl are doubled, but never more than 20. Play 5 rounds.  
@@ -481,11 +480,11 @@ Later, Pavithra drew a picture in her notebook. On one side was a bee leaving a 
 - **general:** Choose bright, high-contrast colours, such as red and black or yellow and black.; Keep the pattern simple, so it can be drawn and recognised quickly.; Use the same pattern in every place, so a child learns it once.; Put the sign at eye level, near each hazard.
 - **creative:** Add a simple shape, such as a triangle, that can be felt as well as seen.; Add a sound or a tap to go with the pattern.; Use a pattern that is easy to draw by hand, so children can copy it.; Try a pattern with a colour that is rarely used for anything else at the school.
 - **s1 (12 min)**  
-  *Parent does:* Draw one pattern on five cards for Set A. Draw five different patterns, each in at most three colours, on five cards for Set B. Label the back of each card with the place it stands for. Do not use words on the front.  
+  *Parent does:* Draw one pattern on five cards for Set A, the same pattern on all five. Draw five different patterns, each in at most three colours, on five cards for Set B. Draw five more cards in other patterns as decoys, which are in neither set. Mark the back of each card 'real' or 'decoy'. Do not use words on the front.  
   *Parent says:* The test is whether people learn the places faster with one pattern or with five.  
   *Child mode:* Draw the two sets.
 - **s2 (18 min)**  
-  *Parent does:* Show each volunteer the five cards of one set, one at a time, for 30 seconds each. Say the place each card stands for. Then mix the cards and show them one at a time. Ask for the place each card stands for. Count how many she gets right. Try Set A on one volunteer and Set B on another, and then swap sets for two other volunteers if you can.  
+  *Parent does:* Show each volunteer the five cards of one set, one at a time, for 30 seconds each. Say that each card is a warning sign for a different place at school. Wait 5 minutes, or until the next day. Then mix the five real cards with the five decoys and show them one at a time. Ask 'Is this one of the warning signs, yes or no?' Count how many of the ten she gets right. Try Set A on one volunteer and Set B on another, and then swap sets for two other volunteers if you can.  
   *Parent says:* Use volunteers who have not seen the cards before. Do not hint.  
   *Child mode:* Show the cards and count the right answers.
   - Check: Why must the volunteers not see the cards before the test? → **Seeing them before would give some volunteers an unfair head start**
@@ -621,22 +620,22 @@ Later, Pavithra drew a picture in her notebook. On one side was a bee leaving a 
    Options: It gets shorter / It stays the same / It gets longer / She should never leave  
    **Answer:** It gets longer. *Why:* A long walk makes each move more costly, so a patch is worth more time before she leaves.
 5. (mcq) In the Patch Test, Rule B beat Rule A once and lost once. What is the best next step?  
-   Options: Say Rule A is better / Repeat it and swap pickers / Stop, since the test failed / Change the beans  
+   Options: Say Rule A is better / Change the beans / Stop, since the test failed / Repeat it and swap pickers  
    **Answer:** Repeat it and swap pickers. *Why:* A single run can be luck. Repeating and swapping show what the rule really does.
 6. (mcq) In the Patch Test, why does the picker walk once round a chair after each bowl?  
-   Options: It helps her find beans / It gives her a rest / It is a way to count / It stands for travel time to the next patch  
+   Options: It helps her find beans / It stands for travel time to the next patch / It is a way to count / It gives her a rest  
    **Answer:** It stands for travel time to the next patch. *Why:* Travel takes time, and that cost is part of the choice of when to leave.
 7. (mcq) A forager leaves more food behind in an open place than under cover. What does this suggest?  
-   Options: The open place feels riskier, so she feeds less there / She likes open places more / There was no food in the open place / Cover makes food taste bad  
+   Options: There was no food in the open place / She likes open places more / The open place feels riskier, so she feeds less there / Cover makes food taste bad  
    **Answer:** The open place feels riskier, so she feeds less there. *Why:* Time spent watching for hunters is time not spent feeding, so more food is left in a risky place.
 8. (mcq) Why might a very hungry animal take more risks than a well-fed one?  
-   Options: She is braver by nature / She cannot see danger / She has more to lose by not eating / She does not need to eat  
+   Options: She has more to lose by not eating / She cannot see danger / She is braver by nature / She does not need to eat  
    **Answer:** She has more to lose by not eating. *Why:* Hunger makes the cost of not eating bigger, so the risk is more worth taking.
 9. (mcq) A butterfly has bright orange and black wings and tastes bitter. What do the colours do?  
-   Options: They hide her from everyone / They warn hunters who have tried her before / They make her taste bitter / They help her find a mate only  
+   Options: They hide her from everyone / They help her find a mate only / They make her taste bitter / They warn hunters who have tried her before  
    **Answer:** They warn hunters who have tried her before. *Why:* Bright colours warn hunters who have learned that the pattern means a bad meal.
 10. (mcq) A harmless butterfly looks like a bad-tasting one. When is she safest?  
-   Options: When copies are more common than the real kind / When there are no hunters / When she is the brightest / When the bad-tasting kind is common  
+   Options: When copies are more common than the real kind / When the bad-tasting kind is common / When she is the brightest / When there are no hunters  
    **Answer:** When the bad-tasting kind is common. *Why:* A hunter who often meets the real bad-tasting kind learns to avoid the pattern, and the copy gets the benefit.
 11. (mcq) Two bad-tasting species look alike. Why does this help both?  
    Options: A hunter learns one pattern, so each loses fewer / They taste better together / They hide from each other / They breed together  
@@ -645,13 +644,13 @@ Later, Pavithra drew a picture in her notebook. On one side was a bee leaving a 
    Options: Scientists know exactly why / Scientists think they do not work / Scientists agree they work and argue about exactly why / Prey choose them by calculation  
    **Answer:** Scientists agree they work and argue about exactly why. *Why:* Several tricks have been tested and seem to work. How and why exactly is still argued.
 13. (mcq) A parent bird acts hurt and leads a hunter away from her nest. What do scientists argue about?  
-   Options: Whether the nest exists / How much she understands about what the hunter will do / Whether hunters eat eggs / Whether the display works every time  
+   Options: Whether the nest exists / Whether the display works every time / Whether hunters eat eggs / How much she understands about what the hunter will do  
    **Answer:** How much she understands about what the hunter will do. *Why:* The display seems to work. How much the bird plans is not known.
 14. (mcq) In the Shared Bowl game, every player takes as much as she can each round. What happens?  
-   Options: The bowl stays full / The bowl doubles each round / Nobody takes anything / The bowl runs out in a few rounds  
+   Options: The bowl runs out in a few rounds / The bowl doubles each round / Nobody takes anything / The bowl stays full  
    **Answer:** The bowl runs out in a few rounds. *Why:* When everyone takes all she can, there is too little left to double, and the bowl is used up.
 15. (mcq) Why have some communities made rules about taking from a forest?  
-   Options: A patch can be used up if each takes all / Forests grow faster with fewer people / Rules make trees taller / Nobody wants to take anything  
+   Options: Rules make trees taller / Forests grow faster with fewer people / A patch can be used up if each takes all / Nobody wants to take anything  
    **Answer:** A patch can be used up if each takes all. *Why:* A shared patch can be used up when each user takes all she can. Rules help it last.
 
 ## Applications

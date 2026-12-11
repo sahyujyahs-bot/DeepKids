@@ -3,12 +3,12 @@
  "title": "Atoms and particles: protons, neutrons, electrons and quarks, and what the empty space holds",
  "level": 5,
  "summary": {
-  "text": "A hydrogen atom is about 100,000 times wider than its proton, yet that tiny centre holds almost all of the atom's weight. So what is in the rest, and why can nothing else squeeze in? In this lesson you count the three pieces that build every atom, from hydrogen to gold, and you measure the empty space with simple sums. You follow a neutron as it turns into a proton, meet the quarks inside both, and see how starlight lets us read atoms that are billions of years away. Along the way you meet arguments that are still open, such as how long a neutron really lives.",
+  "text": "A hydrogen atom is about 100,000 times wider than its proton, yet that tiny centre holds almost all of the atom's weight. So what is in the rest, and why can nothing else squeeze in? In this lesson you count the three pieces that build every atom, from hydrogen to gold, and you measure the empty space with simple sums. You follow a neutron as it turns into a proton and meet the quarks inside both. You also see how starlight lets us read atoms that are billions of years away. Along the way you meet arguments that are still open, such as how long a neutron really lives.",
   "art": "A wide room with a single hair-thin speck at its centre, a faint mist of dots filling the whole room, and three small bowls of red, white and black beads at the door."
  },
  "intro": {
   "hook": "Take a grain of rice, a drop of water and a speck of gold. They look nothing alike. Yet at the very bottom, each one is built from the same three kinds of piece. How can only three pieces make so many different things?",
-  "text": "Every atom is built from protons, neutrons and electrons. Gold and air differ only in how many of each piece they hold, and how the pieces sit together. In this lesson you build atoms from beads, so the counting is in your own hands. You find that an atom is nearly all empty space, that the empty space does real work, and that protons and neutrons are made of smaller pieces called quarks. You also meet questions that scientists have not yet answered.",
+  "text": "Every atom is built from protons, neutrons and electrons. Gold and air differ only in how many of each piece they hold, and how the pieces sit together. In this lesson you build atoms from beads, so the counting is in your own hands. You find that an atom is nearly all empty space, and that the empty space does real work. You also find that protons and neutrons are made of smaller pieces called quarks. You also meet questions that scientists have not yet answered.",
   "art": "A child's hands sorting red, white and black beads into three bowls beside a sheet of paper with a small drawn circle."
  },
  "outcomes": [
@@ -27,8 +27,8 @@
    "description": "Protons and neutrons huddle in a tiny centre called the nucleus. The electrons move around it in a cloud. Count the pieces, and you know the atom. Hydrogen has 1 proton, no neutrons and 1 electron. Carbon has 6 protons, 6 neutrons and 6 electrons. Gold has 79 protons, 118 neutrons and 79 electrons. A proton in gold is exactly like a proton in hydrogen. Nothing is added to make an atom 'gold' except more of the same pieces. The Class 4 lesson 'Inside the atom' tells how these pieces were found. Here we keep the count, because the count explains a great deal.",
    "examples": [
     "The first ten atoms, as protons, neutrons and electrons, for the commonest kind of each: hydrogen 1, 0, 1. Helium 2, 2, 2. Lithium 3, 4, 3. Beryllium 4, 5, 4. Boron 5, 6, 5. Carbon 6, 6, 6. Nitrogen 7, 7, 7. Oxygen 8, 8, 8. Fluorine 9, 10, 9. Neon 10, 10, 10.",
-    "The silver and gold in a zari border of a Kanchipuram sari, the oxygen in your breath and the iron in a nail are all made of the same three pieces.",
-    "A bowl of red beads for protons, white for neutrons and black for electrons is enough to build a model of any atom, if you have enough beads."
+    "A zari border of silver and gold on a Kanchipuram sari is made of the same three pieces. So are the oxygen in your breath and the iron in a nail.",
+    "A bowl of red beads for protons, white for neutrons and black for electrons is enough to model any atom. You only need enough beads."
    ],
    "perspectives": [
     {
@@ -85,7 +85,7 @@
    "description": "Sodium has 11 protons and 11 electrons, so its charges cancel. Let one electron go, and the atom is left with 11 protons and 10 electrons. It now carries one step of positive charge. That is a sodium ion, written Na+. Chlorine has 17 protons. If it gains one electron, it has 17 protons and 18 electrons, and one step of negative charge. That is a chloride ion, written Cl−. Table salt is a crowd of these two kinds of ion, each held by the others. Only electrons come and go in this. The count of protons never changes.",
    "examples": [
     "When a nerve in your finger signals, sodium and potassium ions flow in and out through tiny gates in the nerve cell's skin.",
-    "A phone battery works by lithium ions, each a lithium atom with one electron removed, moving from one side of the battery to the other as the phone charges and runs.",
+    "A phone battery works by moving lithium ions. Each is a lithium atom with one electron removed. They move from one side of the battery to the other as the phone charges and runs.",
     "Tender coconut water holds a lot of potassium ions, and sea water holds sodium ions in enormous numbers."
    ],
    "perspectives": [],
@@ -111,7 +111,7 @@
   {
    "concept": "The nucleus is about 100,000 times narrower than its atom: a hair across a hall",
    "status": "defined",
-   "definition": "A hydrogen atom is about 100,000 times as wide as its nucleus, which is a single proton. Heavier atoms have bigger nuclei, so the ratio is smaller, about 20,000 for gold. An atom has no sharp edge, so these are rough numbers.",
+   "definition": "A hydrogen atom is roughly 100,000 times as wide as its nucleus, which is a single proton. Depending on where you place the atom's edge, the ratio runs from about 60,000 to 100,000. Heavier atoms have bigger nuclei, so the ratio is smaller, about 20,000 for gold. An atom has no sharp edge, so these are rough numbers.",
    "description": "Stretch a hydrogen atom across a hall 8 metres long. Its proton would then be a speck 0.08 millimetre wide, about as thick as a strand of hair. Check it with sums. 8 metres is 8,000 millimetres, and 8,000 divided by 100,000 is 0.08. The electron's cloud would spread through the whole hall, and the proton would be that one hair in the middle. For gold, the nucleus is bigger. In the same hall it would be about 0.4 millimetre, the size of a grain of fine sand.",
    "examples": [
     "A hair is about 0.05 to 0.1 millimetre thick. To measure one, wrap it ten times round a pencil, and divide the width by ten.",
@@ -158,7 +158,7 @@
      "explanation": "Even where there are no light particles, the electromagnetic field flickers. The electron is jostled by that flicker, which shifts its energy a little."
     },
     {
-     "who": "Physicists who prefer to say the electron acts on its own field, as in the sums of Julian Schwinger, Richard Feynman and Sin-Itiro Tomonaga, who shared the 1965 Nobel Prize",
+     "who": "Physicists who say the electron acts on its own field, as in the sums of Schwinger, Feynman and Tomonaga, who shared the 1965 Nobel Prize",
      "explanation": "The shift comes from the electron's push on its own field. Many say the two ways of speaking give the same numbers, and ask whether 'flickering fields' is a picture or a fact."
     }
    ],
@@ -169,16 +169,16 @@
    "concept": "Squeeze out the empty space and you get a white dwarf or a neutron star",
    "status": "defined",
    "definition": "A white dwarf is the Earth-sized core of a dead star, in which the atoms are pressed so close that the electron clouds almost touch. A neutron star is pressed further, until electrons and protons merge into neutrons.",
-   "description": "Gravity squeezes the leftover core of a dying star. A white dwarf holds about as much mass as the Sun in a ball about the size of the Earth. A teaspoon of it would weigh several tonnes. Squeeze harder, and electrons are driven into protons, and each pair becomes a neutron. The result is a neutron star, about 20 kilometres wide, with more mass than the Sun. A teaspoon of it would weigh billions of tonnes. This is what matter looks like when the empty space of its atoms is taken away.",
+   "description": "Gravity squeezes the leftover core of a dying star. A white dwarf holds between half and one Sun's worth of mass in a ball about the size of the Earth. A teaspoon of it would weigh several tonnes. Squeeze harder, and electrons are driven into protons, and each pair becomes a neutron. The result is a neutron star, about 20 kilometres wide, with more mass than the Sun. A teaspoon of it would weigh billions of tonnes. This is what matter looks like when the empty space of its atoms is taken away.",
    "examples": [
-    "If every atom in all 8 billion people were squeezed to the density of a nucleus, the whole of humanity would fit in a space about the size of a sugar cube.",
+    "Squeeze every atom in all 8 billion people to the density of a nucleus. All of humanity would then fit in a space about the size of a sugar cube.",
     "A neutron star spins as it flashes radio waves, and some spin hundreds of times every second.",
-    "The Giant Metrewave Radio Telescope near Pune times such flashing stars. In 2023 Indian astronomers joined teams in several countries who used this kind of timing to find signs of a faint hum of gravitational waves across the sky."
+    "In 2023, Indian astronomers joined teams in several countries. They used pulsar timing to find signs of a faint hum of gravitational waves across the sky."
    ],
    "perspectives": [
     {
      "who": "Subrahmanyan Chandrasekhar, born in Lahore in 1910 and trained in Madras, 1930",
-     "explanation": "On the ship that took him from Madras to England, aged 19, he worked out that a white dwarf heavier than about 1.4 Suns cannot hold itself up. He shared the Nobel Prize in Physics in 1983."
+     "explanation": "On the ship from Madras to England, aged 19, he worked out that a white dwarf heavier than about 1.4 Suns cannot hold itself up. He shared the Nobel Prize in Physics in 1983."
     },
     {
      "who": "Arthur Eddington, at the Royal Astronomical Society in London, 1935",
@@ -211,7 +211,7 @@
    "concept": "A nucleus weighs less than the pieces it is made of, and the missing weight is what holds it together",
    "status": "defined",
    "definition": "Add the masses of a nucleus's separate protons and neutrons, and the total is more than the mass of the nucleus itself. The missing mass is the energy that binds the pieces together.",
-   "description": "Helium has 2 protons, 2 neutrons and 2 electrons. In atomic mass units, where carbon-12 is exactly 12, a proton is 1.00728, a neutron 1.00866 and an electron 0.00055. Two of each add up to 2.01456 + 2.01732 + 0.00110 = 4.03298. A real helium atom weighs 4.00260. So about 0.0304 units, or 0.75 percent, is missing. Einstein's rule E = mc² says that mass and energy can turn into each other. The missing mass left as energy when the pieces joined, and the same energy must be put back to pull them apart. This is why the Sun shines. Joining four hydrogen atoms into one helium loses about 0.7 percent of their mass as light, and the Sun does it to about 4 million tonnes of its own mass every second.",
+   "description": "Helium has 2 protons, 2 neutrons and 2 electrons. In atomic mass units, where carbon-12 is exactly 12, a proton is 1.00728, a neutron 1.00866 and an electron 0.00055. Two of each add up to 2.01456 + 2.01732 + 0.00110 = 4.03298. A real helium atom weighs 4.00260. So about 0.0304 units, or 0.75 percent, is missing. Einstein's rule E = mc² says that mass and energy can turn into each other. The missing mass left as energy when the pieces joined, and the same energy must be put back to pull them apart. This is why the Sun shines. Joining four hydrogen atoms into one helium loses about 0.7 percent of their mass as light. The Sun does this to about 4 million tonnes of its own mass every second.",
    "examples": [
     "Four hydrogen atoms weigh 4.0313 mass units. One helium atom weighs 4.0026. The difference is 0.0287, which is about 0.7 percent.",
     "To pull a helium nucleus completely apart takes the same energy that was given out when it formed, about 28 million electron-volts.",
@@ -234,11 +234,11 @@
    "concept": "A neutron alone falls apart in about 15 minutes, though in many nuclei it lasts for ever",
    "status": "defined",
    "definition": "A free neutron, with no nucleus around it, turns into a proton, an electron and a neutrino. It does this after about 15 minutes on average. Inside most nuclei, the same neutron does not change.",
-   "description": "In 1920 Ernest Rutherford wondered whether a neutral particle might be a proton and an electron tucked tightly together. We now know there is no electron inside a neutron. The electron is made at the moment of the change. In January 1932 Irène Joliot-Curie and Frédéric Joliot in Paris saw an odd radiation knock protons out of paraffin wax. They took it for light of a very short wavelength. In February 1932 James Chadwick, in Cambridge, showed it was made of neutral particles about as heavy as protons. A free neutron lives about 880 seconds on average, which is about 15 minutes. Inside a nucleus, a neutron lasts as long as the nucleus does, because turning into a proton would cost the nucleus more energy than it gives back.",
+   "description": "In 1920 Ernest Rutherford wondered whether a neutral particle might be a proton and an electron tucked tightly together. We now know there is no electron inside a neutron. The electron is made at the moment of the change. In January 1932 Irène Joliot-Curie and Frédéric Joliot in Paris saw an odd radiation knock protons out of paraffin wax. They took it for light of a very short wavelength. In February 1932 James Chadwick, in Cambridge, showed it was made of neutral particles about as heavy as protons. A free neutron lives about 880 seconds on average, which is about 15 minutes. In a stable nucleus, a neutron lasts as long as the nucleus does. Turning into a proton would cost the nucleus more energy than it gives back.",
    "examples": [
     "After about 10 minutes, half of a big crowd of free neutrons is gone. After an hour, only about 2 in 100 remain.",
     "In carbon-14, which has 6 protons and 8 neutrons, one neutron turns into a proton in about half of the atoms every 5,730 years. The atom then has 7 protons and 7 neutrons, and is nitrogen-14.",
-    "Archaeologists date seeds and charcoal this way. Radiocarbon dates from seeds and charcoal at Keezhadi, near Madurai in Tamil Nadu, put the early layers of the town at more than 2,000 years old."
+    "Archaeologists date seeds and charcoal this way. Radiocarbon dates from seeds and charcoal at Keezhadi, near Madurai in Tamil Nadu, put the early layers of the town at more than 2,000 years old. Some archaeologists still ask exactly which layers the samples came from."
    ],
    "perspectives": [
     {
@@ -247,7 +247,7 @@
     },
     {
      "who": "Irène Joliot-Curie, Frédéric Joliot and James Chadwick, 1932",
-     "explanation": "The Joliot-Curies found the strange radiation and measured how it knocked protons out of wax, but they read it as light. Chadwick saw that only neutral particles of nearly proton mass could explain the numbers. He received the 1935 Nobel Prize in Physics, and the couple received the Chemistry prize that year for another discovery."
+     "explanation": "The Joliot-Curies found the strange radiation and measured how it knocked protons out of wax, but they read it as light. Chadwick saw that only neutral particles of nearly the mass of a proton fit the numbers. He received the 1935 Nobel Prize in Physics. The couple received the Chemistry prize that year for another discovery."
     }
    ],
    "art": "A single white bead sitting alone on a table, with an arrow showing it turning into a red bead while a tiny black bead and a faint ghost-shaped neutrino fly away.",
@@ -266,7 +266,7 @@
    "perspectives": [
     {
      "who": "Murray Gell-Mann, who named quarks in 1964",
-     "explanation": "At first he spoke of quarks as possibly only a mathematical way of keeping count, since nobody had seen one with a third of a step of charge. Later experiments showed that they are real pieces."
+     "explanation": "At first he spoke of quarks as possibly only a way of keeping count. Nobody had seen one with a third of a step of charge. Later experiments showed that they are real pieces."
     },
     {
      "who": "George Zweig, then a young researcher at CERN, 1964",
@@ -326,11 +326,11 @@
    "concept": "No proton has ever been seen to fall apart, and the measured limit is a number with 34 zeros",
    "status": "debated",
    "definition": "In the best searches, protons last for more than 10 to the power 34 years, which is a 1 followed by 34 zeros. The universe is only about 14 billion years old.",
-   "description": "Watch one proton for a year, and you will almost certainly see nothing. So physicists watch a great many. The Super-Kamiokande detector in Japan holds about 22,500 tonnes of very pure water, in a mine under a mountain. That is nearly 10^34 protons. If a proton lasted 10^34 years, about one would break up in the tank every year. In more than twenty years of watching, no clear break-up has been seen. So the average life of a proton in the best-searched kind of break-up must be longer than about 10^34 years. That is roughly a million million million million times the age of the universe.",
+   "description": "Watch one proton for a year, and you will almost certainly see nothing. So physicists watch a great many. The Super-Kamiokande detector in Japan holds about 50,000 tonnes of very pure water, in a mine under a mountain. The inner 22,500 tonnes are used for counting, and they hold nearly 10^34 protons. If a proton lasted 10^34 years, about one would break up in the tank every year. In more than twenty years of watching, no clear break-up has been seen. So the average life of a proton in the best-searched kind of break-up must be longer than about 10^34 years. That is roughly a million million million million times the age of the universe.",
    "examples": [
     "The tank is placed about a kilometre below ground so that cosmic rays are blocked.",
     "Among the first deep searches in the world was one in the Kolar Gold Fields mine in Karnataka, about 2.3 kilometres underground.",
-    "If protons did last only 10^30 years, your own body would have a proton break up every few minutes, which we would know."
+    "If protons lasted only 10^25 years, a body of 60 kilograms would have a proton break up every few hours, and we would have noticed."
    ],
    "perspectives": [
     {
@@ -438,7 +438,7 @@
    "hint": "Think about which of our answers depend on the pieces being the same everywhere."
   },
   {
-   "q": "If a living cell is only counts of the same three pieces, does life lie in the counts, or in the way the counts are arranged and kept going?",
+   "q": "If a living cell is only counts of the same three pieces, where does life lie? Is it in the counts, or in the way they are arranged and kept going?",
    "kind": "big",
    "hint": "Think about a kolam, and what is left when the flour is swept away."
   },
@@ -490,7 +490,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For a long time, people pictured a proton as a point, like the electron. In the 1950s Robert Hofstadter and his team at Stanford University in California fired electrons at hydrogen and watched how they bounced. The bounces showed that a proton is a fuzzy ball, a little less than one femtometre across. Over many years, tests with electrons and with the colours of light from hydrogen settled on a radius of about 0.88 femtometres. In 2010 a team working in Switzerland and Germany did something new. They replaced the electron in a hydrogen atom with a muon, a heavier copy of the electron that circles about 200 times closer in, so it feels the proton's size much more. They got 0.84 femtometres, which is about 4 percent smaller. Nobody could say who was wrong. Teams in Germany, Canada and the USA remeasured, using several methods. By 2019, most of the new results agreed on the smaller size. The older number was set aside, though scientists still discuss why some older measurements read high.",
+  "story": "For a long time, people pictured a proton as a point, like the electron. In the 1950s Robert Hofstadter and his team at Stanford University in California fired electrons at hydrogen and watched how they bounced. The bounces showed that a proton is a fuzzy ball, a little less than one femtometre across. Over many years, tests with electrons and with the colours of light from hydrogen settled on a radius of about 0.88 femtometres. In 2010 a team working in Switzerland and Germany did something new. They replaced the electron in a hydrogen atom with a muon, a heavier copy of the electron. A muon circles about 200 times closer in, so it feels the proton's size much more. They got 0.84 femtometres, which is about 4 percent smaller. Nobody could say who was wrong. Teams in Germany, Canada and the USA remeasured, using several methods. By 2019, most of the new results agreed on the smaller size. The older number was set aside, though scientists still discuss why some older measurements read high.",
   "who": "Robert Hofstadter's team at Stanford, and later teams in Switzerland, Germany, Canada and the USA",
   "when": "1950s to 2019",
   "wrong_idea": "That the size of the proton was settled at about 0.88 femtometres (and, earlier, that a proton is a point with no size)."
@@ -527,7 +527,7 @@
   ],
   "science": [
    {
-    "text": "Almost all of an atom's volume holds no pieces of matter, yet fields fill it and have effects that have been measured, such as the Lamb shift.",
+    "text": "Almost all of an atom's volume holds no pieces of matter. Yet fields fill it and have effects that have been measured, such as the Lamb shift.",
     "status": "settled"
    },
    {
@@ -562,7 +562,7 @@
    "why_open": "No decay has been seen in searches that would have found a life of up to about 10^34 years. Some theories say protons must decay in the end, and others say never. Bigger tanks are being built to look further."
   },
   {
-   "q": "Why is a proton exactly 1,836 times heavier than an electron, and why are their charges exactly opposite?",
+   "q": "Why is a proton about 1,836 times heavier than an electron, and why are their charges exactly opposite?",
    "why_open": "Both numbers are measured to many digits. No accepted theory explains either. Some physicists think the equal charges hint that quarks and electrons are linked in a deeper theory."
   },
   {
@@ -1150,7 +1150,7 @@
    "record": "Draw your three necklaces with the total charge under each, and write one sentence about where the charge went.",
    "materials": [
     {
-     "item": "6 small beads in two colours (pink and blue) and a black bead",
+     "item": "7 small beads in two colours (4 pink for up quarks and 3 blue for down quarks) and a black bead",
      "qty": 1,
      "buy": "b-beads"
     },
@@ -1181,7 +1181,7 @@
     {
      "id": "a1s1",
      "mins": 5,
-     "do": "Take 3 small beads of one colour for up quarks and 3 of another for down quarks. Write on a paper strip: up is +2 thirds, down is −1 third. Thread two up beads and one down bead on a string. Add the thirds.",
+     "do": "Take 4 small beads of one colour for up quarks and 3 of another for down quarks. Write on a paper strip: up is +2 thirds, down is −1 third. Thread two up beads and one down bead on a string. Add the thirds.",
      "say": "An up quark carries plus 2 thirds of a step. A down quark carries minus 1 third. Add them for two ups and a down.",
      "kid": "Thread up, up, down. Add the charges in thirds. What do you get?",
      "adult": false,
@@ -1213,7 +1213,7 @@
     {
      "id": "a1s3",
      "mins": 6,
-     "do": "Take the neutron string. Slide off one down bead and put an up bead in its place. Add the thirds. Add a black bead for the electron that leaves. Its charge is minus 1 step, which is minus 3 thirds. Add all the charges again.",
+     "do": "Take the neutron string. Slide off one down bead and put your spare up bead in its place. Add the thirds. Add a black bead for the electron that leaves. Its charge is minus 1 step, which is minus 3 thirds. Add all the charges again.",
      "say": "A neutron falls into a proton when one down quark turns into an up quark. The extra charge leaves as an electron and a neutrino. Check that the total stays zero.",
      "kid": "Swap one down bead for an up bead. Add a black bead for the electron. Is the total still zero?",
      "adult": false,
@@ -1505,7 +1505,7 @@
     {
      "id": "p1s3",
      "mins": 15,
-     "do": "Repeat the whole test with a new crowd of 100 beans. Write both runs in one table. Then add the two counts for each round and divide by 2 to get the average.",
+     "do": "Put all 100 beans back and repeat the whole test from the start. Write both runs in one table. Then add the two counts for each round and divide by 2 to get the average.",
      "say": "Run the test a second time. Compare the two runs round by round. Which is closer to the half-and-half pattern?",
      "kid": "Run the test again. Add the two runs. Divide by 2.",
      "adult": false,
@@ -1665,7 +1665,7 @@
        ]
       }
      ],
-     "parent": "2 kilometres is 200,000 centimetres. Divided by 100,000 it is 2 centimetres. A one-rupee coin is about 2.5 centimetres."
+     "parent": "2 kilometres is 200,000 centimetres. Divided by 100,000 it is 2 centimetres. A one-rupee coin is about 2 centimetres across."
     },
     {
      "id": "ch1s4",
@@ -1853,7 +1853,7 @@
    "title": "Counting the pieces and the empty space (core)",
    "tier": "core",
    "mins": 25,
-   "context": "This sheet checks that you can read a count of protons, neutrons and electrons, and that you can use simple sums on the size of an atom.",
+   "context": "This sheet checks that you can read a count of protons, neutrons and electrons. It also checks simple sums on the size of an atom.",
    "items": [
     {
      "t": "mcq",
@@ -2194,7 +2194,7 @@
       }
      ],
      "ask": "What would you test first, and why?",
-     "a": "Answers vary. A good answer picks a test that could show a hidden fault in one method, such as a trap with different walls or a beam with a different counter.",
+     "a": "Answers vary. A good answer picks a test that could show a hidden fault in one method. Examples are a trap with different walls or a beam with a different counter.",
      "why": "Neither team is known to be wrong. A sensible plan tests the weakest step in each method.",
      "outcome": 5
     },
@@ -2661,7 +2661,7 @@
    "art": "A night sky seen from a terrace, with a child and a grown-up looking up."
   },
   {
-   "text": "Read the label on a tube of toothpaste or a packet of iodised salt. Notice the names of elements such as fluoride, sodium and iodine, and think that each is a count of protons.",
+   "text": "Read the label on a tube of toothpaste or a packet of iodised salt. Notice names such as fluoride, sodium and iodine. Each comes from an element, and each element is a count of protons.",
    "art": "A packet of iodised salt and a toothpaste tube on a shelf, with labels visible."
   },
   {
@@ -2683,11 +2683,11 @@
    "a": "Her teacher said the electrons would be on different levels."
   },
   {
-   "j": "How do you make a hair look like a proton?",
-   "a": "Stand 8 metres away and squint."
+   "j": "What do a proton and a hair in an 8 metre hall have in common?",
+   "a": "Both are very hard to see from the other end."
   },
   {
-   "j": "A girl counted 6 red, 6 white and 6 black beads and said, 'Carbon!' Her brother counted 6 red, 8 white and 6 black. What did she say?",
+   "j": "A girl counted 6 red, 6 white and 6 black beads and said, 'Carbon!' Her friend counted 6 red, 8 white and 6 black. What did the girl say?",
    "a": "'Carbon again, only heavier.'"
   },
   {
@@ -2703,12 +2703,12 @@
    "a": "She wanted a proton she could point at."
   },
   {
-   "j": "Why was the quark stuck at the school gate?",
-   "a": "Because quarks are never found alone and the other two were still on the bus."
+   "j": "How many quarks have ever been found alone?",
+   "a": "None. They only turn up in groups, like a school trip."
   },
   {
-   "j": "What is a neutron star's favourite kind of rice?",
-   "a": "Heavy rice. One spoonful weighs more than a mountain."
+   "j": "Which rice is the heaviest in the universe?",
+   "a": "Neutron-star rice. One teaspoon weighs billions of tonnes."
   }
  ],
  "ask_kids": [

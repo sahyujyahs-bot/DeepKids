@@ -156,8 +156,8 @@
      "explanation": "They worked out that the echoes from the steps should make a chirp with a pitch set by the step depth. That matches the sound people report."
     },
     {
-     "who": "Archaeologists who study the Maya builders",
-     "explanation": "They point out that no record shows the builders meant the chirp. A staircase of equal steps would make it by accident. The physics is agreed, and whether it was planned is not."
+     "who": "Researchers who ask whether the Maya planned the chirp",
+     "explanation": "Some, such as the engineer David Lubman, think the builders may have planned the chirp to sound like the quetzal, a bird sacred to the Maya. Others, such as Declercq's team, say that equal steps make a chirp by themselves, and that other staircases make echoes of their own. No Maya record settles it. The physics is agreed, and whether it was planned is not."
     }
    ],
    "art": "A girl at the foot of a wide stone staircase with a clap sending thin lines up to each step and a series of tiny arrows returning in a stripe.",
@@ -456,9 +456,9 @@
  "roots": {
   "context": "We have timed a clap against its echo and followed sound as far as the gas of the Sun. Now we ask what the lateness of sound tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "In the Clap-Echo Beat, the clap came back from the wall 0.35 seconds after it was made. What you heard was the clap as it had been, and the clap itself was over. A wall twice as far gave a report twice as old. This is true of every sound you hear: a drum across a field, thunder, a friend's call. Each reaches you after the event, and the later it arrives, the farther it came.",
+   "truth": "In the Clap-Echo Beat, the clap came back from the wall 0.35 seconds after it was made. What you heard was the clap as it had been, and the clap itself was over. A wall twice as far gave a report twice as old. This is true of every sound you hear: a drum across a field, thunder, a friend's call. Each reaches you after the event, and the later it arrives, the farther it came. These numbers were worked out on paper. They have not yet been tried, so a real test should come out close to them.",
    "habit": "We treat what we hear as happening now. The word 'now' is borrowed from the moment the sound arrives. The test shows that the moment of arriving and the moment of happening are different, by a gap that grows with distance.",
-   "evidence": "At 60 metres the clap and its echo were about 0.35 seconds apart. At 90 metres the gap was about 0.52 seconds. The gap grew in step with the distance."
+   "evidence": "At 60 metres the clap and its echo should be about 0.35 seconds apart. At 90 metres the gap should be about 0.52 seconds. The gap should grow in step with the distance."
   },
   "three": {
    "who_am_i": "Your ears put you in the middle of a ring of reports, each from a different distance and so a different age. The crow beside you is fresh, and the thunder is nearly twenty seconds old. What you call 'now' is a mix of times. You are the place where all the delays meet.",
@@ -548,33 +548,17 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation is the Clap-Echo Beat. It needs a big, hard, flat wall at least 40 metres away (60 to 100 metres is best), such as the long side of a building across a compound, a school or temple boundary wall, or a stadium stand. The wall must face the clapper with open ground between. Two wooden spoons or two flat wooden blocks, held at arm's length and clapped together, give a sharp click that carries without being loud near the ears. A phone stopwatch with a helper, a tape or a phone map to measure the distance (or count steps after finding the length of one step against a tape), and a pencil. Clap once and listen for the echo. Then clap again exactly as the echo returns, and keep a steady beat. The helper counts 20 claps and times them. Work out the time for one clap and its echo, then speed = 2 times the distance divided by that time. Do three tries and average. Expected: for a wall at 60 metres, 20 claps take about 7.0 seconds, and the speed comes out between about 320 and 365 metres each second. Then predict the time for 20 claps at another distance, such as 90 metres, and test the prediction. Backup if no wall is far enough: stand as far as you can, count every second clap-echo as one beat (clap on every second echo), or use a school ground at the weekend. A steady wind along the line changes the result very little. Traffic noise can hide the echo, so choose a quiet hour. A grown-up should stay near if the ground is by a road. Never clap or bang pots close to anyone's ears. The roots deep truth depends on the delay growing with distance. The routine parts were written on paper only and not tried, so every time and result is a prediction. Times in the Clap-Echo Beat were worked out from 343 metres each second, and a real run should come within about 5 to 7 percent.",
+  "note": "Deep fields only. The main investigation is the Clap-Echo Beat. It needs a big, hard, flat wall at least 40 metres away (60 to 100 metres is best), such as the long side of a building across a compound, a school or temple boundary wall, or a stadium stand. The wall must face the clapper with open ground between. Two wooden spoons or two flat wooden blocks, held at arm's length and clapped together, give a sharp click that carries without being loud near the ears. A phone stopwatch with a helper, a tape or a phone map to measure the distance (or count steps after finding the length of one step against a tape), and a pencil. Clap once and listen for the echo. Then clap again exactly as the echo returns, and keep a steady beat. The helper counts 20 claps and times them. Work out the time for one clap and its echo, then speed = 2 times the distance divided by that time. Do three tries and average. Expected: for a wall at 60 metres, 20 claps take about 7.0 seconds, and the speed comes out between about 320 and 365 metres each second. Then predict the time for 20 claps at another distance, such as 90 metres, and test the prediction. Backup if no wall is far enough: stand as far as you can, count every second clap-echo as one beat (clap on every second echo), or use a school ground at the weekend. A steady wind along the line changes the result very little. Traffic noise can hide the echo, so choose a quiet hour. A grown-up should stay near if the ground is by a road. Never clap or bang pots close to anyone's ears. The roots deep truth depends on the delay growing with distance. The routine parts were written on paper only and not tried, so every time and result is a prediction. Times in the Clap-Echo Beat were worked out from 343 metres each second, and a real run should come within about 5 to 7 percent. Fact check 11 Dec 2026: 23 items checked. Sources agreed on 11 (Perseus cluster and 57 octaves from the Chandra release, Boyle 1660 from the book text, Thaler 2011, Ocker 2021, Fossat 2017, Sabine and Symphony Hall, Declercq 2004, Taittiriya 2.1, Kena 1.2, Tao 41, thunder arithmetic). Corrected 3: Boyle used a ticking watch, not a bell; the Perseus pitch is 57 octaves below middle C; Penzias and Wilson were radio astronomers. Softened 3: 'any ears', 'weather offices', and the claim that no one thinks the chirp was planned (now both views). Removed 0. Still unverified 6 (listed). A lightning safety line was added.",
   "main_investigation": "The Clap-Echo Beat: measure the speed of sound from the time of 20 claps, each made as the last echo returns, with a wall 60 metres away.",
   "verify": [
-   "Speed of sound in air: about 331 metres each second at 0 degrees Celsius, rising about 0.6 for each degree, so about 343 at 20 degrees.",
-   "About 295 metres each second at jet height, where the air is about 55 degrees below zero.",
-   "Mean speed of air particles at room temperature, about 450 to 500 metres each second.",
-   "Light covers 1 kilometre in about 3 millionths of a second.",
-   "That thunder is usually heard only from within about 10 to 15 kilometres.",
-   "The echo from a staircase, with a 25-centimetre step, gives about 690 echoes each second. Whether the Chichen Itza chirp was intended is debated, and the report of the chirp itself should be checked.",
-   "Wallace Sabine at Harvard in the 1890s, organ pipe and stopwatch, and that Boston Symphony Hall opened in 1900 as the first hall designed with his sums.",
-   "Car reversing sensors work at about 40,000 vibrations each second.",
-   "The Indian swiftlet nests in caves of the Western Ghats and uses audible echolocation clicks.",
-   "Lore Thaler and colleagues, 2011: two expert echolocators, visual brain areas active on echoes. Daniel Kish lost his sight as a baby.",
-   "About 25 million million million air particles in a cubic centimetre at room conditions, and about 7,000 million bumps per particle each second. About 1 particle per cubic centimetre between the stars.",
-   "The Moon's gas is about a hundred million million times thinner than air.",
-   "Air at 100 kilometres: a particle travels about 10 centimetres between bumps. The 100-kilometre line of the Federation Aeronautique Internationale, and the 80-kilometre (50 mile) US line.",
-   "Astronauts with helmets touching can hear each other directly.",
-   "The Moon is about 1.3 seconds away by radio, and ISRO's network is in Bengaluru.",
-   "Stella Koch Ocker and colleagues, 2021: a faint hum in interstellar plasma measured by Voyager 1, turned into sound. Wanda Diaz-Merced is a blind astronomer who uses sonification.",
-   "The Sun's surface oscillates about every 5 minutes. GONG has a station at Udaipur.",
-   "Perseus cluster: sound waves in hot gas found with Chandra in 2003, a pitch about 57 octaves below the piano's range, each wave millions of years long.",
-   "Early universe: sound speed about 58 percent of the speed of light, about 380,000 years, galaxies slightly more likely about 500 million light-years apart. Penzias and Wilson found the hiss in 1964.",
-   "The Vaisheshika, Nyaya and Mimamsa positions on sound, as stated. Kumarila Bhatta's date is only approximate.",
-   "Taittiriya Upanishad 2.1, Kena Upanishad 1.2, Tao Te Ching chapter 41: check wording and numbering.",
-   "Leighton 1960, Ulrich 1970, Leibacher and Stein 1971, Deubner 1975: dates and attributions.",
-   "Fossat and colleagues' 2017 report of core waves, and that others have not confirmed it.",
-   "Andrew Fabian's heating idea and what the studies on it say."
+   "Speed of sound figures, the particle speed of 450 to 500 metres each second, thunder usually heard within 10 to 15 kilometres, the 25 million million million particles in a cubic centimetre and the Moon's thin gas: standard reference values, not fetched in this pass.",
+   "The Indian swiftlet nests in caves of the Western Ghats and uses audible clicks. Daniel Kish lost his sight as a baby.",
+   "GONG has a station at Udaipur. The Sun's surface oscillates about every 5 minutes. Leighton 1960, Ulrich 1970, Leibacher and Stein 1971, Deubner 1975: dates and attributions.",
+   "Early universe: sound speed about 58 percent of light's, 380,000 years, about 500 million light-years (Eisenstein 2005 and 2dF). Penzias and Wilson 1964.",
+   "The Vaisheshika, Nyaya and Mimamsa positions on sound as stated. Kumarila Bhatta's date is only approximate.",
+   "Andrew Fabian's heating idea and what later studies say. Fossat 2017: not confirmed by others, as stated.",
+   "Taittiriya Upanishad 2.1 and Kena Upanishad 1.2 were checked against translations. Tao Te Ching chapter 41 wording ('the greatest sound is barely heard') depends on the translation.",
+   "All times and speeds in the experiments are worked out on paper from 343 metres each second; a real run should come within about 5 to 7 percent. The wall for the Clap-Echo Beat depends on the family's place."
   ],
   "flashcard_words": [
    "echo",
