@@ -1,0 +1,684 @@
+{
+ "id": "sci.space-time.dimensions.L4",
+ "title": "Dimensions: growing a point into a cube, what comes after the cube, and why space seems to stop at three",
+ "level": 4,
+ "summary": {
+  "text": "Slide a point and you get a line. Slide the line and you get a square. Lift the square and you get a cube. What do you get if you slide the cube in a new direction? In this lesson you build these shapes from sticks and dough, find the counting rule that joins them, and use it to predict a shape with four dimensions that nobody can hold. Then you ask how we know space has three dimensions, and whether there could be more.",
+  "art": "A row of stick-and-dough models on a table: one ball, two balls joined by a stick, a square, a cube, and a cube inside a larger cube with their corners joined."
+ },
+ "intro": {
+  "hook": "Point straight ahead. Now point to your left. Now point up. Each of those directions is at a right angle to the other two. Can you point in a fourth direction that is at a right angle to all three?",
+  "text": "You cannot, and nobody can. That is what people mean when they say space has three dimensions. But is three a rule that had to be, or just what we happen to find? Mathematicians worked out long ago what shapes with four dimensions would be like, without ever seeing one. Today you will follow their trail with sticks and balls of dough, and predict a four-dimensional shape before you build its shadow.",
+  "art": "A child pointing forward, with ghost arms pointing left and up, and a faint dotted arm with a question mark pointing in an impossible direction."
+ },
+ "outcomes": [
+  "I can say what a dimension is: a direction of movement that cannot be made from the other directions.",
+  "I can tell how many dimensions a thing has by counting the numbers needed to say where a point on it is.",
+  "I can grow a point into a line, a square and a cube, and count the corners and edges of each.",
+  "I can use the counting rule to predict the corners and edges of a four-dimensional cube, and check my prediction on a model of its shadow.",
+  "I can explain why a shadow or a flat picture cannot tell you everything about a solid.",
+  "I can describe what a flat being would see when a ball passes through their flat world.",
+  "I can give the evidence that space has three large dimensions, and say honestly what is not known about more."
+ ],
+ "explanations": [
+  {
+   "concept": "A dimension is a direction you can move in that cannot be made from the other directions",
+   "status": "defined",
+   "definition": "The number of dimensions of a space is the number of separate numbers needed to say exactly where a point in it is.",
+   "description": "A train on a single track can go only forward or back. One number tells you where it is: how many kilometres from the station. The track is one-dimensional. A ship on the sea can also go left or right. It needs two numbers, and maps call them latitude and longitude. The sea's surface is two-dimensional. An aeroplane can go up and down as well. It needs a third number, its height. The air is three-dimensional. So here is a simple test for any space. Count the numbers you need to pin down one point. That count is the number of dimensions.",
+   "examples": [
+    "A bead on a string: one number, the distance along the string.",
+    "A square on a chessboard: two numbers, the row and the column.",
+    "A fly in your room: three numbers, how far along the wall, how far out from it and how high."
+   ],
+   "perspectives": [],
+   "one_view": "This is the standard meaning of dimension in mathematics and physics. Other meanings of the word come in later cards.",
+   "art": "Three panels: a train on a straight track with one number, a ship on a grid of sea with two numbers, and a plane in the sky with three numbers.",
+   "context": "This card gives the working meaning of a dimension, with a test anyone can use: count the numbers needed to say where something is."
+  },
+  {
+   "concept": "Indian tradition names ten directions, and three numbers are enough to reach all of them",
+   "status": "defined",
+   "definition": "Any direction in space can be described as so much forward or back, so much left or right and so much up or down. No fourth number is needed.",
+   "description": "Indian tradition speaks of ten directions: north, south, east, west, the four corners between them, up and down. So does space have ten dimensions? No. North-east is just some north and some east together. It can be made from the others. South is north counted backwards. When you remove every direction that can be made from others, three remain. You could keep north, east and up. You could just as well keep three quite different ones. The choice is free, but the count always comes to three. That is what makes three a fact about space and not about our names for it.",
+   "examples": [
+    "To walk north-east for 10 steps, you could walk about 7 steps north and then about 7 steps east and arrive at the same place.",
+    "A carrom striker can be sent anywhere on the board by mixing just two motions: along the board and across it."
+   ],
+   "perspectives": [
+    {
+     "who": "Indian traditions of the ten directions, found in Hindu, Buddhist and Jain texts",
+     "explanation": "Naming ten directions is practical for finding your way, for laying out a house and for describing the whole of space around a person."
+    },
+    {
+     "who": "René Descartes of France, in 1637",
+     "explanation": "He showed that two or three numbers measured along fixed lines can describe every point. Maps, graphs and screens have used this ever since."
+    }
+   ],
+   "art": "A compass of eight directions on the ground with up and down arrows, and beside it the same picture reduced to just three arrows at right angles.",
+   "context": "This card shows why space has three dimensions even though we can name many more directions."
+  },
+  {
+   "concept": "Zero, one, two and three dimensions: the point, the line, the flat surface and the solid",
+   "status": "defined",
+   "definition": "A point has no size at all. A line has length only. A surface has length and width. A solid has length, width and height.",
+   "description": "Mathematicians give each count of dimensions its own kind of shape. A point has position and no size. A line has only length. A flat shape such as a square has length and width, and no thickness at all. A solid has all three. But look closely at real things. A sheet of paper is about one-tenth of a millimetre thick. A pencil line has width, and under a lens it is a heap of dark grains. Every real thing you can touch is three-dimensional. Points, lines and perfectly flat squares are ideas. They are very useful ideas, and nobody has ever held one.",
+   "examples": [
+    "A kolam is drawn as lines looping round dots, but the rice flour of each line has a width and a height.",
+    "A soap film is among the thinnest things you can see, and even that is hundreds of atoms thick."
+   ],
+   "perspectives": [
+    {
+     "who": "Euclid of Alexandria, in the Elements, book 1, about 300 BCE",
+     "explanation": "A point is that which has no part. A line is length without breadth. He began geometry from these ideal things and never claimed they can be drawn."
+    },
+    {
+     "who": "The makers of the Sulba Sutras, such as Baudhayana, about 800 BCE",
+     "explanation": "They worked geometry out with stretched cords and bricks, to lay out squares and build altars of exact area. Their geometry started from real ropes and real solids."
+    },
+    {
+     "who": "Plato of Athens, about 380 BCE",
+     "explanation": "The perfect square that reasoning deals with is more real than any drawn square, because drawn ones are always a little wrong. Many mathematicians today still feel this way, and many others think shapes are tools invented by minds."
+    }
+   ],
+   "art": "A dot, a line, a square and a cube in a row, and beneath each a magnified real version: a blob of ink, a strip of pencil grains, a sheet of paper seen edge-on, and a brick.",
+   "context": "This card names the shapes of zero to three dimensions and points out that only the three-dimensional ones can be held."
+  },
+  {
+   "concept": "Each new dimension is made by sliding the last shape in a brand-new direction",
+   "status": "defined",
+   "definition": "Sliding a shape in a direction at a right angle to all of its own directions sweeps out a shape with one more dimension.",
+   "description": "Here is a recipe that grows shapes. Take a point and slide it. Its trail is a line. Slide the line sideways, at a right angle to itself, for the same distance. Its trail is a square. Lift the square straight up, at a right angle to both of its directions. Its trail is a cube. Each step copies the old shape, moves the copy in a new direction and joins the old shape to the copy. The new direction must be one the old shape does not have. That is why you cannot make a cube by sliding a square along the table.",
+   "examples": [
+    "Press a ruler's edge into soft dough and drag it sideways: the line sweeps out a flat patch.",
+    "A stack of square dosai rising on a plate is a square being lifted into a block."
+   ],
+   "perspectives": [],
+   "one_view": "This is a construction in geometry, and it gives the same result however it is carried out.",
+   "art": "Four steps with motion trails: a dot sliding into a line, a line sliding into a square, a square lifting into a cube, each new direction drawn as a bold arrow.",
+   "context": "This card gives the sliding recipe that turns a point into a line, a square and a cube."
+  },
+  {
+   "concept": "The corners double at every step, and the edges follow a rule too",
+   "status": "defined",
+   "definition": "Each slide doubles the corners. The new number of edges is twice the old edges plus the old corners.",
+   "description": "Count as you grow. A point has 1 corner. A line has 2. A square has 4. A cube has 8. Each slide makes a copy, so the corners double. Now the edges. A point has none. A line has 1. A square has 4. A cube has 12. Why 12? The old square had 4 edges and its copy has 4 more. Then each of the 4 old corners left a trail to its copy, which makes 4 new edges. Twice 4, plus 4, is 12. The same rule gave the square its 4: twice 1, plus 2. A rule that has worked three times running invites a question. What does it give next?",
+   "examples": [
+    "Corners: 1, 2, 4, 8.",
+    "Edges: 0, 1, 4, 12.",
+    "Flat square faces: a square has 1 and a cube has 6. The rule is the same kind: twice the old faces plus the old edges, so twice 1 plus 4 is 6."
+   ],
+   "perspectives": [],
+   "one_view": "These are counts that anyone can check on a model.",
+   "art": "A table of shapes with columns for corners and edges, and little arrows showing 'double' between the corner numbers and 'twice plus corners' between the edge numbers.",
+   "context": "This card finds the counting rule that links the point, line, square and cube, which the next step will stretch further."
+  },
+  {
+   "concept": "The rule does not stop at the cube: the next shape is the tesseract",
+   "status": "defined",
+   "definition": "A tesseract, or hypercube, is the four-dimensional shape made by sliding a cube in a fourth direction at a right angle to its other three. It has 16 corners, 32 edges, 24 square faces and 8 cubes.",
+   "description": "Apply the recipe once more. Copy the cube, move the copy in a new direction and join matching corners. Corners: twice 8 is 16. Edges: twice 12, plus 8, is 32. Square faces: twice 6, plus 12, is 24. This shape is called a tesseract. The name was made up by Charles Howard Hinton in 1888. Nobody can build one, because the room has no fourth direction to slide the cube in. But its shadow can be built: a small cube inside a large cube, with matching corners joined. Count that model and you find exactly 16 corners and 32 edges, as the rule said.",
+   "examples": [
+    "In the cube-inside-a-cube model, the tesseract's 8 cubes are the inner cube, the outer cube and 6 squashed-looking cubes between them.",
+    "A five-dimensional cube would have 32 corners and 80 edges by the same rule."
+   ],
+   "perspectives": [
+    {
+     "who": "Mathematicians since the 1840s, such as Arthur Cayley, Hermann Grassmann and Ludwig Schläfli",
+     "explanation": "A four-dimensional shape is a perfectly sound piece of mathematics. Its corners, edges, angles and volumes can be calculated exactly, in the way a cube's can."
+    },
+    {
+     "who": "Physicists who measure space",
+     "explanation": "That the mathematics works does not mean space has a fourth direction. Whether it does is a separate question, to be settled by experiment."
+    }
+   ],
+   "art": "A small cube nested inside a large cube with the eight pairs of corners joined by slanting edges, drawn as a stick-and-ball model.",
+   "context": "This card uses the counting rule to predict a four-dimensional cube and explains how its shadow can be modelled."
+  },
+  {
+   "concept": "Alicia Boole Stott saw four-dimensional shapes in her mind and built their slices in cardboard",
+   "status": "defined",
+   "definition": "A polytope is a shape with flat sides in any number of dimensions. The word was brought into English by Alicia Boole Stott.",
+   "description": "In three dimensions there are exactly five perfectly regular solids, such as the cube. How many are there in four? Alicia Boole Stott, born in Ireland in 1860, worked it out for herself. She had no university training, because universities there did not admit women. As a girl she played with a set of wooden cubes that Charles Howard Hinton had brought to the house. She found that she could picture four-dimensional shapes, and that there are exactly six regular ones. She then cut cardboard models of what each would look like, slice by slice, as it passed through our space. In 1914 the University of Groningen gave her an honorary doctorate.",
+   "examples": [
+    "The Swiss mathematician Ludwig Schläfli had found the same six shapes in about 1852. Almost nobody read his work in his lifetime, and Stott did not know of it.",
+    "Her cardboard models are still kept at the University of Groningen and at Cambridge."
+   ],
+   "perspectives": [],
+   "one_view": "Her results are proved mathematics, and the record of her work is well documented.",
+   "art": "A woman at a table in the 1890s cutting and gluing a row of small cardboard solids, each a little different from the last, like frames of a film.",
+   "context": "This card credits a self-taught woman who explored four-dimensional shapes by imagining their slices."
+  },
+  {
+   "concept": "From circle to sphere: one rule in different numbers of dimensions",
+   "status": "defined",
+   "definition": "A circle is every point at one fixed distance from a centre in a flat surface. A sphere is every point at one fixed distance from a centre in space.",
+   "description": "The cube family grows by sliding. The round family grows by one rule: stay the same distance from a centre. On a line, only two points are exactly 5 centimetres from a centre, one on each side. In a flat surface, the points 5 centimetres from a centre make a circle. In space, they make a sphere, the skin of a ball. The rule never changed. Only the number of dimensions changed. So in four dimensions the same rule makes a hypersphere. We can say one true thing about it straight away. Slice a sphere and every cut is a circle. Slice a hypersphere and every cut is a sphere.",
+   "examples": [
+    "Tie a pencil to a string pinned at one end and you draw a circle. A ball on a string swung in every direction marks out a sphere.",
+    "Slices of a round laddu are circles: small near the top, largest in the middle, small again."
+   ],
+   "perspectives": [],
+   "one_view": "These are definitions in geometry and hold in every number of dimensions.",
+   "art": "Three pictures in a row: two dots either side of a centre on a line, a circle round a centre on a page, and a sphere round a centre in space, each with the same arrow marked '5 cm'.",
+   "context": "This card shows that two points, a circle and a sphere are the same idea in one, two and three dimensions."
+  },
+  {
+   "concept": "A shadow drops one dimension, and information goes with it",
+   "status": "defined",
+   "definition": "A shadow is a flat, two-dimensional picture of a three-dimensional thing. Many different solids can cast the same shadow.",
+   "description": "Hold a cube in torchlight and look at the wall. Face-on, the shadow is a square. Turned a little, it is a rectangle. Pointed corner-first at the torch, it is a six-sided shape. One solid has many shadows. Now try the reverse. A round shadow could come from a ball, a coin, a plate or the end of a steel tumbler. From the shadow alone you cannot tell which. When a thing with three dimensions is pressed into two, one direction is lost and so is everything that direction held. This is why the cube-inside-a-cube is called a shadow of the tesseract. It is a three-dimensional shadow of a four-dimensional shape, with its own missing direction.",
+   "examples": [
+    "A steel tumbler casts a circle when its base faces the torch and a rectangle when its side does.",
+    "Every map of the round Earth on flat paper stretches something. On many wall maps Greenland looks as large as Africa, though Africa is about 14 times larger."
+   ],
+   "perspectives": [],
+   "one_view": "That flattening loses information is a fact of geometry.",
+   "art": "A torch shining on a tilted cube with a six-sided shadow on the wall, and beside it a ball, a coin and a tumbler all casting the same round shadow.",
+   "context": "This card shows what is lost when three dimensions are flattened to two, which is how we must picture four."
+  },
+  {
+   "concept": "Each of your eyes receives a flat picture, and your brain builds the depth",
+   "status": "defined",
+   "definition": "The retina at the back of each eye is a thin sheet, so each eye receives a two-dimensional picture. The brain works out distance from the small differences between the two pictures and from other clues.",
+   "description": "We feel that we see a solid world. Yet the light-sensing layer at the back of each eye, the retina, is a thin sheet. The picture that falls on it is flat, like a shadow. Your two eyes sit about 6 centimetres apart and get slightly different flat pictures. Your brain compares them and works out how far away things are. Test it. Hold a pencil in each hand at arm's length, close one eye and try to touch the two tips together. Most people miss the first time. So the third dimension you see is something your brain builds from two flat pictures, using what it has learned.",
+   "examples": [
+    "A photograph or a painting can look deep though it is flat, because artists use the same clues the brain uses: far things are drawn smaller and paler.",
+    "Bats and dolphins send out sounds and time the echoes, which gives them the distance to a thing directly."
+   ],
+   "perspectives": [
+    {
+     "who": "Vision scientists, since Charles Wheatstone's work in 1838",
+     "explanation": "Depth is computed by the brain from two flat pictures. Wheatstone showed that two slightly different flat drawings, one for each eye, make a person see a solid."
+    },
+    {
+     "who": "People who are blind and know shapes by touch",
+     "explanation": "A hand wrapped round a cup meets its front, back and inside together. Touch gives the three dimensions of near things directly, with nothing flattened."
+    }
+   ],
+   "art": "A side view of a head with two eyes, each receiving a slightly different flat picture of a cup, and the two pictures merging into a solid cup in a thought bubble.",
+   "context": "This card shows that even our own seeing starts from two-dimensional pictures."
+  },
+  {
+   "concept": "Flatland: what a flat being would make of a ball",
+   "status": "defined",
+   "definition": "Flatland is a story of 1884 by Edwin Abbott Abbott about beings who live in a flat world with only two dimensions and cannot imagine a third.",
+   "description": "Edwin Abbott Abbott, a school headmaster in London, wrote a small book called Flatland. Its people are flat shapes who live in a surface, like drawings that can slide but never lift. They have forward and sideways and no up. One night a sphere visits the narrator, who is a square. The sphere passes through Flatland. What does the square see? First a point, where the sphere touches the surface. Then a small circle that grows, then shrinks to a point and vanishes. The square cannot see a sphere. He sees its slices, one after another, spread out in time.",
+   "examples": [
+    "Push a ball slowly down through the surface of a bucket of water. The ring where the water meets the ball starts as a dot, grows, shrinks and vanishes.",
+    "A flat being's house could be a closed outline with no gap. From above, the sphere can see everything inside, though no wall is open."
+   ],
+   "perspectives": [
+    {
+     "who": "Edwin Abbott Abbott, in Flatland, 1884",
+     "explanation": "The story is also a satire. Flatland's rulers rank everyone by the number of their sides and treat women, drawn as plain lines, as lesser. Abbott was mocking the England of his day. He worked for the education of girls."
+    },
+    {
+     "who": "Some readers today",
+     "explanation": "The mockery is easy to miss, and on a quick reading the book seems to agree with the insults. A story meant to attack a prejudice can also repeat it."
+    },
+    {
+     "who": "Stephen Hawking, in A Brief History of Time, 1988",
+     "explanation": "A flat animal could hardly exist. A food tube running right through the body would cut a flat animal into two separate halves. Two dimensions may be too few for complicated life."
+    }
+   ],
+   "art": "A flat sheet with a square-shaped being on it, and a sphere passing down through the sheet shown at four moments, leaving a dot, a small circle, a large circle and a small circle.",
+   "context": "This card retells the central scene of Flatland and gives three views on the book."
+  },
+  {
+   "concept": "By the same reasoning, what would a visitor from a fourth dimension look like to us?",
+   "status": "idea",
+   "definition": "If space had a fourth direction, a four-dimensional ball passing through our space would appear to us as its three-dimensional slices, one after another.",
+   "description": "Now move the Flatland story up by one. A ball with four dimensions passes through our room. We would not see the whole of it. We would see a tiny ball appear from nowhere, swell, shrink and vanish. Such a visitor could see inside a closed box without opening it, as the sphere saw inside the square's house. A left-hand glove lifted into the fourth direction and turned over would come back as a right-hand glove. All this follows from the mathematics. None of it has ever been observed. It tells us what a fourth dimension of space would mean, and it is no evidence that one exists.",
+   "examples": [
+    "August Möbius pointed out in 1827 that a turn through a fourth dimension would change a left-handed shape into a right-handed one.",
+    "A knot in a loop of string can always be undone in four dimensions, because the string has an extra direction in which to step past itself."
+   ],
+   "perspectives": [
+    {
+     "who": "Mathematicians",
+     "explanation": "These are proved results about four-dimensional geometry. They are as certain as any fact about cubes."
+    },
+    {
+     "who": "Physicists and careful sceptics",
+     "explanation": "In the 1870s some people claimed that spirits lived in a fourth dimension and could untie knots from there. Tests found trickery. A mathematical possibility is not a report of something seen."
+    }
+   ],
+   "art": "A room where a small glowing ball appears in mid-air, drawn at three sizes to show it growing, and a left glove on a table beside a faint turned-over copy that is a right glove.",
+   "context": "This card works out what a fourth dimension of space would allow, and says plainly that none of it has been seen."
+  },
+  {
+   "concept": "Time is counted as a fourth dimension, of a different kind from the three of space",
+   "status": "defined",
+   "definition": "An event is something that happens at a place and a time. Fixing an event takes four numbers: three for where and one for when.",
+   "description": "Try to meet a friend. You say which street and which building, which is two numbers. You say which floor, which is a third. Is that enough? No. You must also say when. Everything that happens needs four numbers. In 1908 the mathematician Hermann Minkowski showed that Albert Einstein's physics is clearest when space and time are treated as one four-dimensional whole, called spacetime. Time is not just another direction of space, though. You can walk back the way you came, and you cannot go back to yesterday. So physicists say three dimensions of space and one of time. What time is, science cannot yet say.",
+   "examples": [
+    "A train ticket carries where and when: the station, the platform, the coach and the departure time.",
+    "A phone needs signals from at least four navigation satellites to fix its place, because it must solve for four unknown numbers: three of position and one of time."
+   ],
+   "perspectives": [
+    {
+     "who": "Hermann Minkowski, in a lecture at Cologne in 1908",
+     "explanation": "Space by itself and time by itself are like shadows. Only a union of the two is the same for all observers."
+    },
+    {
+     "who": "Philosophers and physicists who think time is special, such as Lee Smolin",
+     "explanation": "Time flows and has a direction, and space does not. Treating time as a fourth dimension is good mathematics, and it may hide what is most important about time."
+    }
+   ],
+   "art": "A calendar page pinned to a map with a building marked, three arrows for the position and a clock for the fourth number.",
+   "context": "This card explains in what sense time is called the fourth dimension, and how it differs from the three of space."
+  },
+  {
+   "concept": "Engineers work in many dimensions every day",
+   "status": "defined",
+   "definition": "In mathematics and engineering, a dimension can be any quantity that varies independently of the others. A system described by six separate numbers is said to have six dimensions.",
+   "description": "Once a dimension means 'one more number you need', it need not be a direction in space at all. A colour on a phone screen is three numbers: how much red, how much green and how much blue. So every colour is a point in a three-dimensional space of colours. A robot arm in a car factory often has six joints. Its pose is six numbers, a point in six dimensions, and the software that steers it does geometry there. A weather forecast tracks temperature, pressure, wind and dampness at lakhs of places. That is a space of lakhs of dimensions, and computers move through it without trouble.",
+   "examples": [
+    "A video game stores every object as three position numbers, then flattens the scene to the two dimensions of the screen many times a second.",
+    "A 3D printer builds a solid by laying down thin flat layers one above another."
+   ],
+   "perspectives": [],
+   "one_view": "This wider use of the word is standard across mathematics, computing and engineering.",
+   "art": "A robot arm with six numbered joints, a phone pixel split into red, green and blue bars, and a weather map dotted with numbers.",
+   "context": "This card shows the everyday engineering use of spaces with more than three dimensions."
+  },
+  {
+   "concept": "How we know space has three large dimensions: the way light and gravity fade",
+   "status": "defined",
+   "definition": "In three dimensions, anything that spreads out evenly from a point becomes four times weaker at twice the distance. With four dimensions of space it would become eight times weaker.",
+   "description": "Could there be a fourth direction of space that we simply cannot point along? There is a way to test this. Light from a lamp spreads outward in every direction it can. At twice the distance, it covers a sphere with four times the area, so it is four times dimmer. That 'four' comes straight from the number three. If space had four dimensions, light would have more room to spread and would be eight times dimmer. Gravity fades in the same way. Measurements give four times, from the width of a hair to the size of the solar system. So space has three dimensions that are large enough to spread into.",
+   "examples": [
+    "In 1917 Paul Ehrenfest calculated that with four dimensions of space, planets could not keep steady paths round a star. They would spiral in or fly off.",
+    "A team at the University of Washington has tested gravity between small weights only about one-twentieth of a millimetre apart, and it still fades by the three-dimensional rule."
+   ],
+   "perspectives": [],
+   "one_view": "The four-times rule has been measured over a huge range of distances. What happens at distances smaller than those tested is taken up in the next two cards.",
+   "art": "A lamp at the centre of two nested spheres, the outer at twice the distance with a patch four times as large receiving the same light as a small patch on the inner one.",
+   "context": "This card gives the evidence that space has three dimensions, from how light and gravity weaken with distance."
+  },
+  {
+   "concept": "A dimension could be hidden if it is curled up very small",
+   "status": "idea",
+   "definition": "A curled-up dimension is a direction of space that loops back on itself within a distance far too small to notice.",
+   "description": "The fading test only rules out extra dimensions that are large. Look at a clothesline from across the road. It looks like a line, with one dimension. An ant on the clothesline knows better. The ant can walk along the line and also round it. The second dimension is there, curled into a tiny circle. In 1919 Theodor Kaluza, and in 1926 Oskar Klein, suggested that space might have a fourth direction curled up like this, far smaller than an atom. In Kaluza's mathematics, gravity in five dimensions looked like gravity and electricity together in four. It was a striking result. No experiment has yet found a curled-up dimension.",
+   "examples": [
+    "A hosepipe seen from a balcony is a line. Close up, it has a round surface that a beetle can circle.",
+    "Klein estimated the curled-up circle would be about a million million million times smaller than an atom."
+   ],
+   "perspectives": [
+    {
+     "who": "Theodor Kaluza and Oskar Klein, in 1919 and 1926",
+     "explanation": "One extra, tiny dimension would let two separate forces be described as one. That neatness suggests the idea is worth taking seriously."
+    },
+    {
+     "who": "Albert Einstein, who studied the idea on and off for years",
+     "explanation": "He admired it and delayed its publication for two years while he checked it. In the end he could not make it fit all the facts, and he set it aside."
+    }
+   ],
+   "art": "A clothesline seen from far away as a thin line, and a close-up showing an ant walking round its curved surface.",
+   "context": "This card explains how an extra dimension of space could exist and still escape every test so far."
+  },
+  {
+   "concept": "String theory needs nine or ten dimensions of space, and physicists disagree about it",
+   "status": "debated",
+   "definition": "String theory is an unproven idea that the smallest parts of matter are tiny vibrating strings. Its mathematics works only if space has nine or ten dimensions, most of them curled up.",
+   "description": "Since the 1980s, many physicists have worked on string theory. It says that particles such as electrons are tiny loops or threads that vibrate. The mathematics is consistent only if space has nine dimensions, or ten in a later version, plus time. We see three, so the other six or seven would have to be curled up very small. The theory can join gravity with the physics of the very small, which no tested theory can. But after about forty years it has not made a prediction that an experiment has confirmed. The great particle machine at CERN in Europe has looked for signs of extra dimensions and found none so far.",
+   "examples": [
+    "Ashoke Sen, working at Allahabad in India, is one of the world's leading string theorists and showed how different versions of the theory are connected.",
+    "The six curled-up dimensions could be folded in an enormous number of ways, and the theory does not say which is ours."
+   ],
+   "perspectives": [
+    {
+     "who": "String theorists such as Edward Witten and Ashoke Sen",
+     "explanation": "It is the most complete attempt to join gravity and quantum physics, and it has led to new mathematics that has been proved correct. The sizes involved are too small for any present machine, so lack of a test so far is no surprise."
+    },
+    {
+     "who": "Critics such as Sabine Hossenfelder and Peter Woit",
+     "explanation": "A theory that fits almost any result predicts nothing. After four decades with no confirmed prediction, extra dimensions remain a guess, however beautiful the mathematics."
+    }
+   ],
+   "art": "A zoom from an atom down to a tiny vibrating loop, with a small knotted, many-folded shape beside it labelled 'curled-up dimensions?'.",
+   "context": "This card presents the best-known theory that needs extra dimensions, with the case for it and the case against."
+  },
+  {
+   "concept": "Some shapes have dimensions that are not whole numbers",
+   "status": "defined",
+   "definition": "A fractal is a shape that shows new wiggles at every scale of zooming in. Its dimension, measured by how its detail grows, can fall between two whole numbers.",
+   "description": "How long is India's coastline? The answer depends on the ruler. Measure with a long ruler and you skip over the small bays. Measure with a shorter one and the length goes up. For years India's coast was given as about 7,500 kilometres. When it was measured again on finer maps, the figure rose to about 11,000 kilometres. The coast had not grown. In 1967 Benoit Mandelbrot explained what is going on. A coastline is more than a one-dimensional line and less than a two-dimensional surface. Using an idea from Felix Hausdorff in 1918, he gave such shapes a dimension between 1 and 2.",
+   "examples": [
+    "The Koch snowflake curve, drawn by Helge von Koch in 1904, has a dimension of about 1.26.",
+    "A cauliflower, a fern leaf and a lightning flash all repeat their shape at smaller and smaller scales."
+   ],
+   "perspectives": [
+    {
+     "who": "The counting meaning of dimension, used in the earlier cards",
+     "explanation": "Dimension is the number of numbers needed to fix a point, so it is always a whole number. A coastline needs one number, the distance along it."
+    },
+    {
+     "who": "Felix Hausdorff and Benoit Mandelbrot",
+     "explanation": "Dimension can also measure how fast a shape's detail grows as you zoom in. By that measure a very crinkled line is partway to filling a surface, and its dimension is a fraction."
+    }
+   ],
+   "art": "A stretch of crinkled coastline measured three times with rulers of different lengths, the measured path growing longer as the ruler shrinks.",
+   "context": "This card shows a second meaning of dimension, under which a coastline has a dimension between 1 and 2."
+  },
+  {
+   "concept": "Living beings write in one dimension, spread in two and live in three",
+   "status": "defined",
+   "definition": "Bodies fold long threads and wide sheets into small spaces, so that a one-dimensional or two-dimensional structure does its work inside a three-dimensional body.",
+   "description": "Bodies use every dimension. The instructions for building a body are written along DNA molecules, letter after letter, in one dimension. The DNA molecules in one of your cells would stretch about 2 metres if laid end to end. They are folded into a space about one-hundredth of a millimetre across. Each protein, too, starts as a chain in a line and then folds into the solid shape that lets the protein do a job. Your lungs need a huge surface to pass oxygen into the blood. That surface is about 70 square metres, nearly a badminton court, folded into your chest. So life keeps moving between one, two and three dimensions.",
+   "examples": [
+    "A banyan spreads flat leaves to catch light, each a thin sheet, arranged through a three-dimensional crown so that few leaves shade others.",
+    "An ant walking on a wall moves in two dimensions for most purposes, and a weaver bird threading a nest works in three."
+   ],
+   "perspectives": [],
+   "one_view": "The measurements of DNA length and lung surface are well established.",
+   "art": "A strand of DNA drawn as a long line that coils and folds into a tiny ball, beside a pair of lungs unfolded into a flat sheet the size of a badminton court.",
+   "context": "This card shows how living bodies fold threads and sheets into solids."
+  },
+  {
+   "concept": "Why three? Nobody knows",
+   "status": "idea",
+   "definition": "No accepted theory explains why space has three large dimensions. Science also has no final definition of what space is.",
+   "description": "We have measured three dimensions of space. We have not explained them. The laws of physics can be written for any number of dimensions, and they do not pick three. Some physicists note that steady planet paths and steady atoms are possible only with three, so only a three-dimensional world could hold anyone to ask the question. Others think that answer explains nothing. A few suspect that space is not basic at all, and that it is built from something deeper which only looks three-dimensional at our scale. What do you think you would need to measure to find out?",
+   "examples": [
+    "In 2005 Renate Loll, Jan Ambjørn and Jerzy Jurkiewicz ran computer models of space built from tiny pieces. At the very smallest scales their model space behaved as if it had about two dimensions, and at large scales, four with time.",
+    "In 1997 Max Tegmark argued that with more than one dimension of time, or with other than three of space, nothing could be predicted and no complex beings could live."
+   ],
+   "perspectives": [
+    {
+     "who": "Paul Ehrenfest in 1917 and Max Tegmark in 1997",
+     "explanation": "Only three dimensions of space allow steady paths and stable atoms. Perhaps many kinds of universe exist and observers appear only in the three-dimensional ones."
+    },
+    {
+     "who": "Renate Loll and other researchers on the make-up of space",
+     "explanation": "The number of dimensions may be something that emerges, as the smoothness of water emerges from many molecules. If so, three is a result to be calculated and not a starting fact."
+    },
+    {
+     "who": "Aristotle of Greece, in On the Heavens, book 1, about 350 BCE",
+     "explanation": "Three dimensions are all there are, because three is complete: it has a beginning, a middle and an end. Few would accept this reason now, and it stood for about two thousand years."
+    }
+   ],
+   "art": "Three arrows at right angles with a large question mark where they meet, and faint sketches of a planet path and an atom beside them.",
+   "context": "This card says honestly that the number of dimensions of space is measured and not explained."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "In three dimensions there are exactly five perfectly regular solids, in four dimensions exactly six, and in every higher number of dimensions only three.",
+   "evidence": "Euclid proved the count of five about 300 BCE. Ludwig Schläfli proved the counts for four and more dimensions in about 1852, and Alicia Boole Stott reached the count of six independently. The proofs have been checked many times."
+  },
+  {
+   "text": "A flat picture seen with both eyes can be made to look solid.",
+   "evidence": "In 1838 Charles Wheatstone built a device with two mirrors that showed each eye its own slightly different drawing. Viewers saw one solid object. 3D films and headsets work on the same finding."
+  },
+  {
+   "text": "Gravity follows the three-dimensional fading rule down to about one-twentieth of a millimetre.",
+   "evidence": "Eric Adelberger's group at the University of Washington hung a small disc on a fine wire above a turning disc and measured the twist caused by gravity between them. Results published up to 2020 showed no departure from the rule at separations of about 50 thousandths of a millimetre."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Space has extra dimensions that are curled up too small to see.",
+   "who": "Theodor Kaluza in 1919, Oskar Klein in 1926, and string theorists since the 1980s",
+   "for": "Extra dimensions let gravity and the other forces be described in one piece of mathematics. Nothing measured so far rules out dimensions smaller than the smallest distances tested.",
+   "against": "No experiment has found any sign of one. The particle machine at CERN and fine tests of gravity have both come back empty. A claim that can retreat to ever smaller sizes is hard to test at all.",
+   "status": "debated",
+   "context": "A serious proposal from working physicists with no evidence yet either way. It shows how a measured fact, three dimensions, can still be questioned."
+  },
+  {
+   "claim": "Space is not basic. Its three dimensions emerge from something deeper.",
+   "who": "Renate Loll, Carlo Rovelli, Fotini Markopoulou and other researchers on quantum gravity",
+   "for": "Computer models that build space from tiny pieces can produce a large smooth space with the right number of dimensions. Smoothness and temperature also emerge from many small parts, so there is a pattern for this in nature.",
+   "against": "The models are not yet tied to any measurement. Different approaches disagree with one another, and none has made a tested prediction.",
+   "status": "minority",
+   "context": "An idea at the edge of physics. It is here because it asks whether 'dimension' is a starting fact or a result."
+  },
+  {
+   "claim": "Mathematical shapes such as the tesseract are real things that exist whether or not anyone thinks of them.",
+   "who": "Plato, and many mathematicians since, such as Kurt Gödel and Roger Penrose",
+   "for": "Mathematicians in different centuries and countries, such as Schläfli and Stott, found the same six shapes without knowing of each other. That feels like discovery and not like invention.",
+   "against": "Others, such as the mathematician Reuben Hersh, hold that mathematics is a human activity, like a language with strict rules. Two people following the same rules will reach the same result, and that does not show the shapes exist anywhere.",
+   "status": "debated",
+   "context": "An old argument in philosophy with no sign of ending. It matters here because you predicted a shape nobody can hold."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "You predicted that a tesseract has 32 edges, and nobody has ever held one. Is your prediction true? What is it true of?",
+   "kind": "deep",
+   "hint": "Think about where a rule lives when there is no object to check it on."
+  },
+  {
+   "q": "A perfect point has no size, and nobody has seen one. Do points exist?",
+   "kind": "deep",
+   "hint": "Compare a point with other things you use every day and cannot touch, such as a number."
+  },
+  {
+   "q": "Your eyes receive flat pictures and you see a solid world. Is the depth you see out there, or made in you, or both?",
+   "kind": "deep",
+   "hint": "Try the one-eye pencil test again, and notice what changes and what does not."
+  },
+  {
+   "q": "The square in Flatland could not imagine 'up'. Is there anything you cannot imagine that might still be real?",
+   "kind": "deep",
+   "hint": "Ask how the square could have found out about 'up' without ever seeing it."
+  },
+  {
+   "q": "A coastline's length depends on the ruler. Are there other 'facts' whose answer depends on how closely you look?",
+   "kind": "big",
+   "hint": "Think of the edge of a cloud, the number of colours in a rainbow or the start of a river."
+  },
+  {
+   "q": "If an idea is beautiful and fits together perfectly, but has never been tested, how much should we trust it?",
+   "kind": "big",
+   "hint": "Take the two sides on string theory and say what would change each side's mind."
+  },
+  {
+   "q": "Abbott wrote a story that mocks a prejudice by showing it. Can a story do that without also spreading the prejudice?",
+   "kind": "big",
+   "hint": "Think of a joke or story you know that some people find funny and others find hurtful."
+  },
+  {
+   "q": "If space had only two dimensions, could anything be alive in it?",
+   "kind": "deep",
+   "hint": "Try to draw a flat animal that can eat, and a flat knot, and see what goes wrong."
+  },
+  {
+   "q": "Is 'three dimensions' a fact about space, or a fact about the kind of beings who are measuring it?",
+   "kind": "deep",
+   "hint": "Compare the ant on the clothesline with the person across the road. Each is right about what they can reach."
+  }
+ ],
+ "story": {
+  "title": "The Deer Who Could Not Turn Round",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in a village near Palakkad, Kerala. The people are imagined. Tholpavakoothu is a real shadow-puppet tradition of Kerala, performed with leather puppets behind a white cloth screen. It is traditionally lit by a row of oil lamps, and the practice lamp in the story is a battery lamp. What is real in the mathematics: a flat shape cannot be turned into its mirror image by sliding and spinning in its own surface, and it can by a flip through a third dimension. Mathematicians have shown that a left hand could be turned into a right hand through a fourth dimension of space, and no such dimension has been found.",
+  "text": [
+   "Ambika akka made shadow puppets, and on Saturdays she let the children of the lane into her practice shed. It had a white cloth stretched across one end and a battery lamp behind it. Devika, who was nine, sat in front of the cloth. Her friend Sahil, who was ten, sat behind it with Ambika akka, because Sahil had been blind since he was born and the front of a shadow screen was no use to him.",
+   "'Today, the deer,' said Ambika akka. She put the leather deer in Sahil's hands first, as she always did.",
+   "Sahil ran his fingers over the puppet. 'Four legs. Antlers. Hundreds of little holes. Someone punched every one.' He turned the deer over. 'And the back is rougher than the front.'",
+   "Then Ambika akka pressed the deer flat against the cloth, and on Devika's side a shadow deer appeared, sharp and black, facing left. Light came through the punched holes like stars.",
+   "'Devika,' Ambika akka called. 'The deer has heard something behind. The deer must face right. Tell me how to move the puppet. One rule: the puppet stays flat on the cloth, always.'",
+   "'Slide to the right,' said Devika. The deer slid right. Still facing left.",
+   "'Spin,' said Devika. The deer turned like a wheel. Now the legs were in the air, and the nose still pointed the wrong way round. She tried a half spin, a quarter spin, a slide and a spin together. She got a deer standing on its nose. She got a deer lying on its back. She never got a deer facing right.",
+   "'It cannot be done,' she said at last. 'Not if the puppet stays on the cloth.'",
+   "'Then watch what cannot be done,' said Ambika akka, and she lifted one edge of the puppet away from the cloth and turned it over like a page.",
+   "From the front it was the strangest thing. The shadow deer grew thin. For a moment the shadow was a single dark line. Then it opened out again, and the deer faced right.",
+   "'The deer went into a line and came out backwards!' said Devika.",
+   "Behind the screen Sahil laughed. 'No, the deer did not. I had my hand on the puppet the whole time. Nothing got thin. Akka flipped the leather over, that is all. Front, edge, back.'",
+   "Devika came round the cloth to look. Of course. Behind the screen there was room: the whole depth of the shed. The puppet had turned through that room. But a shadow lives only on the cloth. A shadow has sideways and up-and-down. It has no towards-and-away. For the shadow deer, the flip had happened in a direction that was not there.",
+   "'So if I lived on the cloth,' she said slowly, 'I would say it was magic.'",
+   "'You would say it could not be done,' said Ambika akka. 'You said so yourself, two minutes ago.'",
+   "Devika held up her hands, palms facing her. Left hand, right hand. The same shape and opposite ways round, like the two deer. She turned her left hand every way she could. It stayed a left hand.",
+   "'Akka. Is there a flip for this?'",
+   "'People who study such things say yes,' said Ambika akka. 'If there were one more direction, as the shed is one more than the cloth, your left hand could turn over in it and come back as a right hand. They have worked it out exactly. Nobody has ever found the direction.'",
+   "'Maybe there is none,' said Sahil.",
+   "'Maybe,' said Ambika akka.",
+   "Sahil was quiet, turning the deer in his fingers. 'Devika knew the deer by the shadow, and she was sure of what the deer could not do. I knew the deer by my hands, and I was sure nothing strange had happened. We were both right about our own side of the cloth.'",
+   "'And the deer?' asked Devika.",
+   "'The deer is leather,' said Ambika akka, hanging the puppet back on its nail. 'The deer has a front, an edge and a back, and more besides that neither of you has asked about yet.'",
+   "Devika looked at the white cloth, empty now, and then at her two hands."
+  ],
+  "epiphany": "A turn that is impossible inside a flat world is an easy flip in a world with one more direction. Devika's eyes and Sahil's hands each met a different number of the puppet's dimensions, and each was right about what they met.",
+  "ask": [
+   "Devika said the flip could not be done, and she was right for the shadow. Was she wrong?",
+   "Sahil never saw the deer go thin. Which of the two friends knew the deer better?",
+   "If someone told you that your left hand could become a right hand through a direction nobody can find, what would you want as proof?"
+  ],
+  "art": [
+   "A white cloth screen in a dim shed with the sharp black shadow of a deer facing left, light shining through many punched holes, and a girl sitting in front.",
+   "Behind the screen: a woman flipping a flat leather deer like a page while a boy's hand rests on it, and on the cloth the shadow shrunk to a thin line.",
+   "A girl holding up her two hands, palms towards her, looking from one to the other."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For about two thousand years, nearly every thinker held that three dimensions are all there can be. Aristotle wrote it about 350 BCE, and about 150 CE the astronomer Ptolemy is reported to have offered a proof. It was believable for a plain reason: nobody can point in a fourth direction. As late as 1685 the English mathematician John Wallis called a fourth dimension a monster in nature, less possible than a centaur. The change came from mathematics, and from the edges of it. In the 1840s Arthur Cayley in England and Hermann Grassmann, a schoolteacher in Germany, showed that geometry works with any number of dimensions. About 1852 Ludwig Schläfli in Switzerland worked out the regular shapes of four dimensions. His long paper was turned down as too large to print, and most of it appeared only after his death. In the 1880s and 1890s Charles Howard Hinton and Alicia Boole Stott found ways to picture such shapes through their slices and shadows. Then, in 1908, Hermann Minkowski showed that physics itself needs four numbers for every event.",
+  "who": "Aristotle, Ptolemy, John Wallis, Arthur Cayley, Hermann Grassmann, Ludwig Schläfli, Charles Howard Hinton, Alicia Boole Stott, Hermann Minkowski",
+  "when": "About 350 BCE to 1908",
+  "wrong_idea": "More than three dimensions cannot even be thought about sensibly. It was believable because nobody can point in a fourth direction or picture a shape there."
+ },
+ "roots": {
+  "context": "You have grown a point into a cube and predicted the shape that comes next. Now we ask what the number three tells us about space, about our senses and about ourselves.",
+  "deep_truth": {
+   "truth": "You made each shape by copying the last one and joining matching corners. The corners went 1, 2, 4, 8, and the edges went 0, 1, 4, 12. The same rule then gave 16 corners and 32 edges, and your model of the shadow had exactly those. Nothing in the rule told you to stop at the cube. So three is the number of directions we have measured, and the pattern of shapes carries on past it.",
+   "habit": "We say 'space has three dimensions' as if three were the only number space could have had. That mixes up two different things: what our bodies and instruments have found, and what is possible. The stick models show that the pattern of shapes carries on past three. Only measurement tells us where space itself stops.",
+   "evidence": "The cube-inside-a-cube model had 16 dough balls and 32 sticks, as predicted from the cube's 8 corners and 12 edges. Tests of how gravity and light fade give three dimensions of space, and no test has yet explained why."
+  },
+  "three": {
+   "who_am_i": "Each of your eyes takes in a flat picture, and you see a solid world. So you do not only receive the world. You build part of what you see, using two pictures and everything you have learned. Knowing this, you can ask of anything you are sure about: how much of this did I build?",
+   "what_is_life": "A living body is written along a thread of DNA, spread across folded sheets and lived as a solid. Life does not sit in one number of dimensions. A living being is a thread that knows how to become a body.",
+   "what_is_this_world": "The space we can measure has three directions, joined to time. The mathematics of shape does not stop there, and nobody knows why space does, or whether space is built from something deeper. The world we can reach may be a part of what there is."
+  },
+  "thread": "The sliding recipe and the counting rule took you one step past anything you can hold. That step is certain as mathematics and unknown as fact. It shows how to keep two things apart: the limits of our senses and the limits of the world. The shadow, the flat picture in the eye and the square in Flatland all teach the same care. Each is a true but partial meeting with something that has more to it. Consciousness is the ground in which every such meeting happens, in an eye, a hand or an ant's feet, and no single meeting holds the whole. Many scientists do not take this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Chandogya Upanishad 8.1.3",
+    "teaching": "As large as the space outside is, so large is the space within the heart. Heaven and earth are both held within it, and so are fire and air, the Sun and the Moon.",
+    "link": "The sage speaks of awareness and not of geometry. The lesson gives a small parallel: about 2 metres of DNA folded into one cell, and a whole solid world built in the mind from two flat pictures. A small space can hold more than its outside size suggests."
+   },
+   {
+    "source": "Plato, Republic, book 7, the opening passage on the cave",
+    "teaching": "Prisoners chained in a cave see only shadows cast on a wall and take the shadows for the real things. One who is freed and turns round finds the objects that cast them, and at first cannot believe what he sees.",
+    "link": "A shadow has one dimension fewer than the thing that casts it. The torch test showed that many solids share one shadow, so a watcher of shadows cannot know the solid. Plato used this as a picture of how much of the world our senses may miss."
+   },
+   {
+    "source": "Zhuangzi, chapter 17, 'Autumn Floods', about the 4th century BCE",
+    "teaching": "You cannot speak of the sea to a frog in a well, because the frog is bounded by the space the frog lives in. You cannot speak of ice to a summer insect, because the insect knows only one season.",
+    "link": "The square in Flatland is such a frog, with no way to picture 'up'. The lesson asks whether we, bounded by three directions, are in the same position. The mathematics says it is possible, and no measurement says it is so."
+   }
+  ],
+  "science": [
+   {
+    "text": "The brain constructs seen depth from two flat pictures and from learned clues. People who gain the use of both eyes together late in life have described seeing depth for the first time.",
+    "status": "settled"
+   },
+   {
+    "text": "Several approaches to joining gravity with quantum physics treat space, and its number of dimensions, as something that emerges from deeper parts.",
+    "status": "idea"
+   }
+  ],
+  "other_view": {
+   "who": "Empiricist scientists, such as the physicist Sabine Hossenfelder in her book Lost in Math, 2018",
+   "view": "What we should believe about the world is what has been measured. Space has been measured to have three dimensions, and that is the end of the facts. Elegant mathematics has misled physicists before. On this view there is no reason to think the world extends beyond what instruments can reach, and awareness is something brains do inside three-dimensional space, not a ground beneath it."
+  },
+  "practice": {
+   "title": "Three directions, then one flat picture",
+   "mins": 3,
+   "say": "Sit comfortably with me. Stretch one arm straight ahead and say 'forward'. Stretch the other to the side and say 'sideways'. Now lift your chin and look up, and say 'up'. Those are all the directions there are, and you are sitting where they cross. Now lower your arms and cover one eye with your hand. Look at the room for three slow breaths. Notice how it goes a little flat, like a picture. Now uncover your eye. Watch the depth come back. Your mind made that. Take one more breath and enjoy it.",
+   "kid": "Point one arm forward, one arm sideways, and look up. You are where three directions cross. Now cover one eye and look at the room for three slow breaths. See how flat it goes. Uncover your eye and watch the depth come back. Your mind made that."
+  },
+  "ask": [
+   "If a flat being asked you to prove that 'up' exists, what could you do that they could check from inside their flat world?",
+   "You built the depth you see from two flat pictures. What else that seems to be simply 'out there' might be partly built by you?",
+   "Mathematics went past three dimensions long before any experiment could. Should mathematics lead, or should measurement?"
+  ],
+  "art": "A child sitting where three glowing arrows cross, one hand over one eye, with the room on the covered side drawn flat like a painting and the other side drawn deep."
+ },
+ "open_questions": [
+  {
+   "q": "Why does space have three large dimensions?",
+   "why_open": "The known laws of physics can be written in any number of dimensions and do not select three. Arguments from stable planet paths say why we could not live in other numbers, and do not say why the number is what it is."
+  },
+  {
+   "q": "Are there extra dimensions of space, curled up small?",
+   "why_open": "Tests of gravity reach down to about one-twentieth of a millimetre and particle machines reach much smaller distances for other forces. Neither has found a sign, and neither can rule out dimensions smaller still."
+  },
+  {
+   "q": "Is space basic, or is it built from something that is not space?",
+   "why_open": "A tested theory joining gravity and quantum physics does not exist. Several candidate theories build space from deeper parts, and none has yet made a prediction that an experiment confirmed."
+  },
+  {
+   "q": "Do mathematical shapes exist apart from the minds that think of them?",
+   "why_open": "This is a question of philosophy that no experiment is known to decide. Mathematicians themselves are divided, and both sides can explain why different people reach the same results."
+  },
+  {
+   "q": "What is it like to sense space as a bat, an ant or a tree root does?",
+   "why_open": "Scientists can measure which signals each living being uses to find their way. Nobody has a method for learning what the experience is like from the inside."
+  }
+ ],
+ "sources": {
+  "founder": [],
+  "science": [
+   "E. A. Abbott, 'Flatland: A Romance of Many Dimensions', 1884",
+   "C. H. Hinton, 'A New Era of Thought', 1888",
+   "A. Boole Stott, 'On certain series of sections of the regular four-dimensional hypersolids', Royal Netherlands Academy of Arts and Sciences, 1900",
+   "I. Polo-Blanco, 'Alicia Boole Stott, a geometer in higher dimension', Historia Mathematica, 2008",
+   "H. S. M. Coxeter, 'Regular Polytopes', 3rd edition, Dover, 1973",
+   "H. Minkowski, 'Space and Time', lecture at Cologne, 1908",
+   "P. Ehrenfest, 'In what way does it become manifest in the fundamental laws of physics that space has three dimensions?', 1917",
+   "M. Tegmark, 'On the dimensionality of spacetime', Classical and Quantum Gravity, 1997",
+   "T. Kaluza, 1921, and O. Klein, 1926, papers on a fifth dimension",
+   "J. G. Lee, E. G. Adelberger and others, 'New test of the gravitational inverse-square law at the submillimeter range', Physical Review Letters, 2020",
+   "B. Mandelbrot, 'How long is the coast of Britain?', Science, 1967",
+   "J. Ambjørn, J. Jurkiewicz and R. Loll, 'Spectral dimension of the universe', Physical Review Letters, 2005",
+   "C. Wheatstone, 'Contributions to the physiology of vision', Philosophical Transactions of the Royal Society, 1838",
+   "S. Hawking, 'A Brief History of Time', 1988",
+   "S. Hossenfelder, 'Lost in Math', 2018"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The main investigation uses thin sticks, such as pieces of coconut-leaf broomstick or toothpicks, and balls of stiff atta dough. It works in any flat in any season with no flame, no Sun and no mains electricity. A grown-up cuts or snaps the sticks to length, and sharp stick ends are kept away from eyes and from children under five. The shadow test in the cards uses a battery torch. The one-eye pencil test is done sitting down with blunt pencil ends. The cards on time and on 'why three' say in one plain sentence that science has no final definition of time or of space. The story includes a child who is blind, written as the one who knows the puppet best by touch. No family shape is assumed. The cards do not point to other lessons. Every item in the verify list was written from memory and must be checked before a quiz item is built on it.",
+  "main_investigation": "Grow a Shape, Count, Predict, Build. With sticks and small balls of stiff dough the child builds a point (1 ball), a line (2 balls, 1 stick), a square and a cube, each time by copying the last shape and joining matching corners. They record corners and edges in a table: 1 and 0, 2 and 1, 4 and 4, 8 and 12. Before building further, the child guesses how many corners and edges the next shape will have, and says why. They work out the rule and predict 16 corners and 32 edges. Then they build the shadow of that shape: a small cube from 12 sticks of 4 centimetres, eight sticks of about 3.5 centimetres pointing outward from its corners, and a large cube of 12 sticks of 8 centimetres built round it and pressed onto those eight sticks. They count balls and sticks and compare with the prediction, then hunt for the 8 cubes in the model. About 35 minutes. The child does not know beforehand whether the count will match. Backup if the model sags: make the dough stiffer with more atta, halve all stick lengths, or draw it instead: draw a cube as two overlapping squares with corners joined, draw a second cube shifted to one side, join the 8 matching corners and count the lines. Leftover dough goes in the bin, not back into food.",
+  "verify": [
+   "Tesseract counts: 16 corners, 32 edges, 24 square faces, 8 cubes. Five-dimensional cube: 32 corners, 80 edges.",
+   "Hinton coined 'tesseract' in 1888.",
+   "Alicia Boole Stott: born 1860 in Ireland, no university education, Hinton's wooden cubes, six regular four-dimensional shapes, cardboard models of sections, the word 'polytope', honorary doctorate from Groningen in 1914, models kept at Groningen and Cambridge.",
+   "Schläfli's work of about 1852, rejected for its length and mostly published after his death.",
+   "Regular shapes: five in three dimensions, six in four, three in every higher number.",
+   "Euclid's Elements, book 1, definitions of point and line, about 300 BCE. Baudhayana's Sulba Sutra about 800 BCE. Plato's date about 380 BCE.",
+   "Descartes 1637.",
+   "Ten directions in Indian traditions.",
+   "Flatland 1884, Abbott a London headmaster who supported girls' education. The satire reading.",
+   "Hawking's point about a two-dimensional animal's food tube, in A Brief History of Time.",
+   "Möbius 1827 on turning a left-handed shape through a fourth dimension. Knots come undone in four dimensions.",
+   "Claims in the 1870s about spirits in a fourth dimension, and that tests found trickery.",
+   "Minkowski's lecture at Cologne in 1908 and its paraphrase. Lee Smolin's position on time.",
+   "A phone needs at least four navigation satellites.",
+   "Robot arms commonly have six joints.",
+   "Ehrenfest 1917. Tegmark 1997.",
+   "University of Washington tests of gravity down to about 50 thousandths of a millimetre, published up to 2020, Eric Adelberger's group.",
+   "Kaluza's idea of 1919, published 1921, delayed by Einstein for about two years. Klein 1926 and his size estimate.",
+   "String theory needs nine space dimensions, or ten in M-theory. No confirmed prediction. CERN searches found no extra dimensions. Ashoke Sen's work and that he worked at Allahabad.",
+   "India's coastline figure revised from about 7,500 to about 11,000 kilometres after measurement on finer maps.",
+   "Mandelbrot 1967, Hausdorff 1918, Koch 1904, Koch curve dimension about 1.26.",
+   "DNA about 2 metres per human cell, nucleus about one-hundredth of a millimetre across. Lung surface about 70 square metres. A badminton court is about 82 square metres.",
+   "Loll, Ambjørn and Jurkiewicz 2005: about two dimensions at the smallest scales.",
+   "Aristotle, On the Heavens, book 1, on three dimensions. Ptolemy's reported proof, about 150 CE. Wallis 1685 quotation.",
+   "Cayley and Grassmann in the 1840s.",
+   "Wheatstone 1838 and the stereoscope.",
+   "Greenland and Africa: Africa about 14 times larger.",
+   "A soap film is hundreds of atoms thick at its thinnest visible. Paper about one-tenth of a millimetre thick.",
+   "Chandogya Upanishad 8.1.3. Plato, Republic, book 7. Zhuangzi chapter 17.",
+   "People who gained two-eyed depth vision late in life and described it.",
+   "Gödel, Penrose and Reuben Hersh's positions on whether mathematical objects exist. Fotini Markopoulou and Carlo Rovelli on emergent space.",
+   "Tholpavakoothu details: leather puppets, white cloth screen, traditional oil lamps, Palakkad region.",
+   "A cube's shadow can be six-sided when a corner points at the light."
+  ],
+  "flashcard_words": [
+   "dimension", "direction", "right angle", "point", "line", "surface", "solid", "length", "width", "height", "corner (vertex)", "edge", "face", "square", "cube", "tesseract (hypercube)", "polytope", "circle", "sphere", "hypersphere", "centre", "slice", "shadow", "retina", "depth", "Flatland", "satire", "mirror image", "event", "spacetime", "time", "space", "gravity", "atom", "curled-up dimension", "string theory", "fractal", "coastline", "DNA", "protein", "cell", "latitude", "longitude", "prediction"
+  ]
+ }
+}

@@ -1,0 +1,691 @@
+{
+ "id": "sci.health.exercise-and-rest.L4",
+ "title": "Exercise, food and rest: what your pulse tells you, and what a body needs around it",
+ "level": 4,
+ "summary": {
+  "text": "You jump for two minutes and then sit down. Your legs have stopped, so why is your heart still racing? In this lesson you count your pulse lying, sitting, standing, after jumping and while you recover. You find out how the heart, muscles, bones and brain change with use, how hunger and fullness signals work, and what rest does while you are awake. Then you look outside the body, at the air, the heat, the quiet and the safe places that moving, eating and resting all depend on.",
+  "art": "A child sitting on a floor mat with two fingers on her wrist, a phone timer beside her, and a small chart with five rows half filled in."
+ },
+ "intro": {
+  "hook": "Press two fingers gently on the inside of your wrist, below the thumb. Wait. Something is tapping back at you. Who is knocking, and can you make them knock faster?",
+  "text": "The tapping is your pulse. Each tap is one squeeze of your heart, felt far away at your wrist. You cannot tell your heart to speed up, the way you tell your legs to jump. But your heart changes speed all day, when you stand, run, eat, rest and sleep. Today you will count your pulse in five different states and watch it climb and come back. After that you will follow the same body to the plate, to the mat and out into the street, to see what a body needs in order to move, eat and rest well.",
+  "art": "A close view of two fingers resting on a wrist, with small ripples drawn along the wrist to show the pulse."
+ },
+ "outcomes": [
+  "I can find my pulse, count it for 30 seconds and work out the beats in one minute.",
+  "I can explain why the heart beats faster in exercise and why the pulse takes minutes to come back down.",
+  "I can give two ways a body changes when it is used often, and say what scientists still argue about.",
+  "I can describe the signals for hunger and fullness, and what paying attention to a meal changes.",
+  "I can tell the difference between sleep and rest while awake, and say what the brain does in each.",
+  "I can name four things in the surroundings that a body needs in order to move and rest safely.",
+  "I can explain why 'health' is a word with more than one definition."
+ ],
+ "explanations": [
+  {
+   "concept": "The heart is a muscle that pumps blood, and the pulse lets you count its beats",
+   "status": "defined",
+   "definition": "The heart is a hollow muscle that squeezes blood into tubes called arteries. The pulse is the wave of pressure from each squeeze, felt where an artery lies close to the skin.",
+   "description": "Your heart is a hollow muscle about the size of your fist. Each time the heart squeezes, a push of blood goes into the arteries. Arteries are the tubes that carry blood away from the heart. Their walls are stretchy, so the push travels along them as a wave. At your wrist an artery runs close to the skin, over a bone. Press there gently and you feel the wave arrive. That is the pulse. One pulse means one heartbeat. So you can count your heart from the outside, with two fingers and a clock.",
+   "examples": [
+    "Count the taps for 30 seconds and double the number. That gives the beats in one minute.",
+    "The pulse can also be felt at the side of the neck, beside the windpipe, where a larger artery passes.",
+    "Use your fingers and never your thumb. The thumb has a small pulse of its own, which mixes up the count."
+   ],
+   "perspectives": [
+    {
+     "who": "Ibn al-Nafis of Damascus and Cairo, about 1242 CE, and William Harvey of England, in 1628",
+     "explanation": "Ibn al-Nafis wrote that blood goes from the right side of the heart through the lungs to the left side. Harvey later showed by measurements that blood goes round the whole body in a loop and comes back to the heart. Before them, most doctors held that blood was made fresh in the liver and used up."
+    },
+    {
+     "who": "Vaidyas who practise nadi pariksha in Ayurveda, and doctors of traditional Chinese medicine",
+     "explanation": "In these traditions the healer feels more than the count. She notes how strong, how deep and how even the pulse is, with three fingers on the wrist. Modern tests have not found that two healers reliably read the same thing from one pulse. Modern doctors also note the rhythm and strength of a pulse, but in fewer words."
+    }
+   ],
+   "art": "A cut-away drawing of a child's chest and arm, with the heart as a fist-sized pump and one red artery running down to the wrist, where two fingers rest.",
+   "context": "This card says what the heart is and what you are feeling when you count a pulse."
+  },
+  {
+   "concept": "A resting pulse is a number that differs between people, between ages and between animals",
+   "status": "defined",
+   "definition": "The resting pulse is the number of heartbeats in one minute when the body has been still and calm for a few minutes.",
+   "description": "Sit quietly for five minutes and then count. A child of about nine often counts between 70 and 110 beats in a minute. A grown-up often counts between 60 and 100. Your own number moves through the day. It is usually lowest when you lie down and a little higher when you stand, because the heart must then push blood upwards against gravity. Among animals, smaller bodies usually have faster hearts. So there is no single correct pulse. There is your pulse, in this position, at this moment.",
+   "examples": [
+    "A house mouse has a resting heart rate of roughly 500 to 700 beats a minute.",
+    "An Asian elephant's heart beats about 30 times a minute.",
+    "In 2019 a team from Stanford University fixed a sensor on a blue whale with suction cups. During deep dives the whale's heart slowed to as few as 2 beats a minute.",
+    "People who train for long races for years often have a resting pulse of 40 to 60."
+   ],
+   "perspectives": [],
+   "one_view": "These are measured counts. The numbers for other animals are averages from a few measured individuals, so each is given as 'about'.",
+   "art": "A row of four hearts of different sizes under a mouse, a child, an adult and an elephant, each with a number of beats per minute written below.",
+   "context": "This card gives real numbers for a heart at rest, in people and in other animals."
+  },
+  {
+   "concept": "When muscles work, the heart beats faster and pushes out more blood with each beat",
+   "status": "defined",
+   "definition": "In exercise the heart raises both the number of beats in a minute and the amount of blood in each beat, so that working muscles get more oxygen and fuel.",
+   "description": "A working muscle uses oxygen and fuel many times faster than a resting one. Blood brings both. So when you start to jump, two things change within seconds. Your heart beats more often, and each beat pushes out more blood. An adult's heart moves about 5 litres of blood a minute at rest. In hard exercise that can rise to 20 litres or more. The blood is also sent to different places. The small arteries inside the working muscles widen, and those in the gut narrow. Your pulse after jumping is the part of this change that you can count.",
+   "examples": [
+    "At rest, muscles receive about one fifth of the blood leaving the heart. In hard exercise they receive about four fifths.",
+    "A child's pulse after two minutes of star jumps is often between 130 and 170 beats a minute.",
+    "Your face goes red in hard play because blood is also sent to the skin, to carry heat out of the body."
+   ],
+   "perspectives": [],
+   "one_view": "How the heart and blood vessels respond to exercise has been measured directly for about a hundred years, and physiologists agree on it.",
+   "art": "Two outlines of the same child, one sitting and one jumping, with thin red arrows to the legs in the first and thick red arrows in the second.",
+   "context": "This card explains why a pulse climbs in exercise: working muscles need more blood."
+  },
+  {
+   "concept": "After you stop, the pulse comes down over several minutes, quickly at first and then slowly",
+   "status": "defined",
+   "definition": "Heart rate recovery is the fall in pulse in the minutes after exercise ends.",
+   "description": "Sit down after hard play and your legs are still at once. Your heart is not. The muscles still have fuel stores to refill. The body also has extra heat to move to the skin. Both jobs need blood, so the heart stays fast and then slows as the jobs finish. The pulse usually drops a lot in the first minute and less in each minute after that. In people who are active often, the pulse usually comes down faster. One slow comeback tells you little, though. A hot room, a cold, excitement or a short night can each slow it.",
+   "examples": [
+    "A pulse of 150 straight after jumping might read about 120 one minute later, 105 after two minutes and 95 after five.",
+    "In 1999 Christopher Cole and other doctors in Cleveland, in the United States, reported on about 2,400 adults. Those whose pulse fell slowly in the first minute after exercise had more heart trouble in later years.",
+    "You keep breathing hard for a while after a race for the same reason: the body is still using extra oxygen."
+   ],
+   "perspectives": [],
+   "one_view": "The shape of the recovery curve is measured and agreed. What one person's curve means on one day is a question for a doctor, and this lesson does not judge it.",
+   "art": "A line graph with minutes along the bottom and beats per minute up the side, showing a steep fall in the first minute and a gentle fall after.",
+   "context": "This card explains why the heart stays fast after the legs stop, and how the pulse returns to rest."
+  },
+  {
+   "concept": "A body changes where it is used: heart, muscles and bones grow stronger under load",
+   "status": "defined",
+   "definition": "Training is the slow change in a body part that is used often and a little harder than usual. The part rebuilds itself to match the load.",
+   "description": "The pulse comes back faster in active people because their bodies have changed. A heart that is asked to work hard on many days grows a little larger and stronger. Then each beat moves more blood, and fewer beats are needed at rest. Muscles add more of the tiny threads that pull. Bones change too. Bone is living tissue, and bone cells sense bending and squeezing. Where a bone is loaded often, the cells lay down more bone. Where a bone is not loaded, the cells take bone away. So your body is rebuilt, a little each week, by what you do with it.",
+   "examples": [
+    "In players who have played tennis since childhood, the upper arm bone of the playing arm is clearly thicker than the bone of the other arm.",
+    "Astronauts on the space station float, so their leg bones carry no weight. They lose about 1 part in 100 of their hip bone each month, and they exercise for about two hours a day to slow the loss.",
+    "A person who stays in bed for some weeks loses muscle, and gains the muscle back by moving again."
+   ],
+   "perspectives": [
+    {
+     "who": "Julius Wolff, a German surgeon, in 1892",
+     "explanation": "Wolff studied the fine struts inside bones and argued that a bone is built along the lines of the forces that act on it. This is still called Wolff's law. Later scientists found the cells that sense the load and do the rebuilding."
+    },
+    {
+     "who": "The Sushruta Samhita and the Charaka Samhita, the old Sanskrit books of medicine from India",
+     "explanation": "Both books describe vyayama, which means bodily exercise. They say that regular exercise gives lightness, steadiness and the strength to bear hard work. They also warn that too much exercise harms the body. Their explanation uses the body's doshas, which modern physiology does not use."
+    }
+   ],
+   "art": "Two upper arm bones side by side, the right one thicker, under a drawing of a girl serving a tennis ball with her right arm.",
+   "context": "This card shows that exercise changes the body over weeks: the heart, muscles and bones rebuild to match their load."
+  },
+  {
+   "concept": "Does moving help thinking? Probably a little, and scientists disagree about how much",
+   "status": "debated",
+   "definition": "Scientists agree that exercise sends more blood to the brain. They disagree about how much it improves attention and learning.",
+   "description": "If use changes muscle and bone, does movement change the brain as well? During exercise more blood flows through the brain. In 2009 Charles Hillman's team in Illinois, in the United States, tested children of nine and ten. After 20 minutes of brisk walking, the children did a little better on an attention test and a reading test than after 20 minutes of sitting. Many studies since have found similar small gains. Other studies found none. In 2023 a large review found that the proof was weaker than many people had claimed. So moving may help you think, but nobody can promise by how much.",
+   "examples": [
+    "Many children say they can sit and read more easily after running about. That is a report worth testing, and it is not yet proof.",
+    "You could test yourself: do the same kind of puzzle after ten minutes of sitting on one day and after ten minutes of skipping on the next."
+   ],
+   "perspectives": [
+    {
+     "who": "Charles Hillman and his team, University of Illinois, 2009",
+     "explanation": "Children's brain waves and test scores were a little better after one brisk walk. They argue that schools which cut play time to add study time may lose more than they gain."
+    },
+    {
+     "who": "Luis Ciria and colleagues in Spain, in a review of many trials, 2023",
+     "explanation": "They re-checked 24 earlier summaries covering more than a hundred trials. The benefit for thinking shrank when small and poorly controlled studies were set aside. They say exercise is worth doing for the body anyway, and the claim about thinking needs better trials."
+    }
+   ],
+   "art": "A child at a desk with a puzzle, and beside her the same child skipping, with a small question mark between the two pictures.",
+   "context": "This card asks whether exercise helps attention and learning, and gives the evidence on both sides."
+  },
+  {
+   "concept": "How much movement? The world's health body suggests an hour a day for children, and most do not get it",
+   "status": "defined",
+   "definition": "The World Health Organization advises that people aged 5 to 17 average at least 60 minutes a day of activity that makes them breathe harder, with bone and muscle strengthening on at least 3 days a week.",
+   "description": "The benefits for heart, muscle and bone are firm, so health bodies give advice on amounts. The World Health Organization updated its advice in 2020. For ages 5 to 17 it suggests an average of at least 60 minutes a day of activity that makes you breathe harder. On three days a week, some of it should load the bones and muscles, such as jumping, climbing or skipping. You can judge the effort without any gadget. If you can talk but cannot sing, the effort is moderate. If you can say only a few words before a breath, the effort is vigorous.",
+   "examples": [
+    "The 60 minutes need not come at once. Ten minutes of skipping, a walk to the shop and a game of kho-kho in the evening add up.",
+    "In 2019 Regina Guthold and others at the World Health Organization studied 16 lakh school students aged 11 to 17 in 146 countries. About 8 in every 10 did not reach an hour a day.",
+    "In that study girls were less active than boys in nearly every country. The study did not test why. Other researchers point to fewer safe places for girls to play and less encouragement, and not to any difference in their bodies."
+   ],
+   "perspectives": [],
+   "one_view": "The advice is a published guideline. The exact number of minutes is a judgment made from many studies, and the same document says that some activity is better than none.",
+   "art": "A clock face with 60 minutes shaded in three separate coloured slices labelled skipping, walking and kho-kho.",
+   "context": "This card gives the amount of daily movement that health bodies suggest for children, and a simple way to judge effort."
+  },
+  {
+   "concept": "Is long sitting harmful in itself? A bus study began the question, and it is still argued",
+   "status": "debated",
+   "definition": "People who sit for most of the day have more heart disease on average. Scientists disagree on whether the sitting itself causes harm or only the lack of movement.",
+   "description": "If an hour of movement helps, what about the other hours? In 1953 Jerry Morris, a doctor in London, compared the two workers on double-decker buses. Drivers sat all day. Conductors climbed the stairs hundreds of times a day. The conductors had clearly fewer heart attacks. Since then, long sitting has been linked with illness in many studies. But the cause is argued. Perhaps sitting itself does harm. Perhaps sitters simply move less. The way of resting may matter too. People who rest by squatting or sitting on the floor keep their leg muscles lightly at work.",
+   "examples": [
+    "Sitting cross-legged on the floor to eat, and squatting to wash clothes or draw a kolam, both use the leg and back muscles more than a chair does.",
+    "In 2020 David Raichlen's team measured the Hadza people of Tanzania, who live by hunting and gathering. The Hadza rest for about nine to ten hours a day, as much as office workers do, but mostly by squatting and kneeling."
+   ],
+   "perspectives": [
+    {
+     "who": "James Levine, a doctor at the Mayo Clinic in the United States",
+     "explanation": "He argues that chairs are the problem. Hours in a chair switch off the large leg muscles, and that harms the body even in a person who exercises. He made the saying 'sitting is the new smoking' popular."
+    },
+    {
+     "who": "Ulf Ekelund and colleagues in Norway, 2016",
+     "explanation": "They pooled studies of more than ten lakh adults. In people who were active for about 60 to 75 minutes a day, long sitting was linked with no extra risk of early death. They conclude that enough movement seems to cancel the harm, and that comparing sitting to smoking goes too far."
+    }
+   ],
+   "art": "A double-decker bus cut open to show a driver seated at the wheel and a conductor climbing the stairs with a ticket bag.",
+   "context": "This card tells how a study of bus workers linked sitting with heart disease, and why scientists still argue about the cause."
+  },
+  {
+   "concept": "Exercise is any movement that makes the body work, and there are many ways to do it",
+   "status": "defined",
+   "definition": "Physical activity is any movement of the body made by muscles that uses more energy than resting. Sport is only one kind.",
+   "description": "The bus conductors were not playing a sport. They were climbing stairs at work. Exercise means any movement that makes muscles, heart and lungs work harder than at rest. Carrying a pot of water counts. So do dancing, cycling to a friend's house and sweeping a courtyard. India has many old arts of movement, and each trains the body differently. Bodies differ too. A person who uses a wheelchair trains the arms, shoulders and heart. What matters to the body is that it works, and not which game is being played.",
+   "examples": [
+    "Kalaripayattu from Kerala and silambam from Tamil Nadu train balance, speed and bending. Mallakhamb from Maharashtra is done on a wooden pole or a rope. Thang-ta comes from Manipur.",
+    "Kabaddi and kho-kho need no equipment at all, only a patch of ground and a line.",
+    "Sheetal Devi, an archer from Jammu and Kashmir, was born without arms. She draws the bow with her foot and shoulder, and she won a bronze medal at the Paris Paralympic Games in 2024."
+   ],
+   "perspectives": [],
+   "one_view": "This is the definition used by the World Health Organization. It is wide on purpose, so that daily work and play are counted along with sport.",
+   "art": "Six small scenes in a grid: a girl with a silambam staff, a child on a mallakhamb pole, a kho-kho chase, a boy carrying a water pot, a dancer and a wheelchair racer.",
+   "context": "This card widens the word exercise to cover work, play, dance and India's own movement arts, for every kind of body."
+  },
+  {
+   "concept": "Do other animals exercise? Wild mice ran on a wheel that nobody made them use",
+   "status": "idea",
+   "definition": "Many non-human animals move when they do not need to for food or escape. Scientists have only hypotheses about why.",
+   "description": "People are animals, so it is fair to ask if other animals also move for no outside reason. Young goats leap and puppies chase, and biologists call this play. In 2014 Johanna Meijer and Yuri Robbers, in the Netherlands, tried a test. They placed a running wheel outdoors, in a garden and in sand dunes, and filmed it for three years. Wild mice came and ran on the wheel, again and again. Many still came when there was no food nearby. Rats, shrews and frogs used the wheel as well. Why they run is not known.",
+   "examples": [
+    "Some of the wild mice ran for as long as mice in a laboratory cage do, and some for up to 18 minutes at a stretch.",
+    "A lion rests or sleeps for most of the day and hunts in short bursts. A pattern of long rest and brief hard effort suits a lion's body and way of finding food."
+   ],
+   "perspectives": [
+    {
+     "who": "Johanna Meijer, Leiden University",
+     "explanation": "Running seems to be rewarding in itself for a mouse, as it is for many people. So wheel running in a cage is a natural behaviour, and need not be a sign of distress."
+    },
+    {
+     "who": "Other researchers of animal behaviour who commented on the study",
+     "explanation": "A wheel is a new and strange object. The mice may have been exploring, or the turning may have caught them in a loop. What a mouse experiences while running cannot yet be measured."
+    }
+   ],
+   "art": "A running wheel standing in garden grass at night with a wild mouse running inside and a small camera on a stick pointed at the wheel.",
+   "context": "This card asks whether non-human animals also move for the sake of moving, using a study of wild mice."
+  },
+  {
+   "concept": "Movement and repair run on food, and most of a child's fuel is spent while sitting still",
+   "status": "debated",
+   "definition": "The body gets its fuel and its building material from food. Scientists count the fuel as energy, in kilocalories. They agree on how the fuel is spent at rest and argue about how much extra a very active life uses.",
+   "description": "Running, mouse or child, has to be paid for. The fuel comes from food. The body breaks food down, and blood carries the fuel to every cell. Scientists count this fuel as energy, in units called kilocalories. Energy is a number that physicists can calculate and track very exactly. What energy finally is, science cannot yet say. A child of about nine uses roughly 1,700 to 2,000 kilocalories a day. Most of this is spent just staying alive: keeping the body's heat, pumping blood and running the brain. Food also gives protein and minerals, the material from which muscle and bone are rebuilt.",
+   "examples": [
+    "In 2014 Christopher Kuzawa's team worked out that a child's brain, at about five years old, uses close to half of the energy the resting body spends.",
+    "A meal of rice, sambar, a vegetable and curd gives fuel from the rice, protein from the dal and curd, and minerals from the vegetables."
+   ],
+   "perspectives": [
+    {
+     "who": "The usual view in nutrition textbooks",
+     "explanation": "Energy use adds up. The more a person moves, the more energy the body spends that day, step by step."
+    },
+    {
+     "who": "Herman Pontzer and colleagues, from their study of the Hadza people, 2012",
+     "explanation": "The Hadza walk many kilometres a day. Yet for their body size they spent about the same energy each day as city office workers. Pontzer argues that a very active body saves energy on other tasks, so the daily total stays in a narrow range. Other scientists question how far this holds."
+    }
+   ],
+   "art": "A plate of rice, sambar, vegetable and curd with three arrows leading to a brain, a heart and a leg muscle, the thickest arrow going to the brain.",
+   "context": "This card connects exercise to food: where the body's fuel comes from, what the word energy means, and how the fuel is spent."
+  },
+  {
+   "concept": "Hunger and fullness are signals sent between the gut and the brain, and fullness arrives late",
+   "status": "defined",
+   "definition": "Hunger and fullness are feelings made in the brain from signals: stretch sensors in the stomach wall, and hormones, which are chemical messengers carried in the blood.",
+   "description": "A body that needs fuel has to know when to eat and when to stop. Signals do this. When the stomach has been empty for a while, the stomach wall releases a hormone called ghrelin. A hormone is a chemical messenger carried in the blood. Ghrelin reaches the brain, and you feel hungry. As you eat, the stomach wall stretches, and sensors in the wall report this through nerves. The gut also releases other hormones as food arrives. These signals take time to build, often many minutes. So a person who eats very fast can pass the point of enough before the message of enough arrives.",
+   "examples": [
+    "Ghrelin was found in 1999 by Masayasu Kojima and Kenji Kangawa in Japan.",
+    "A rumbling stomach is the sound of the stomach and gut squeezing air and fluid along. It happens more when they are empty.",
+    "You often feel hungry at your usual mealtime even after a late snack, because ghrelin also rises by habit and by the body's daily clock."
+   ],
+   "perspectives": [],
+   "one_view": "The hormones and nerves are measured. The often-quoted figure of '20 minutes' for fullness is a rough guide and not a measured constant, so this card says 'many minutes'.",
+   "art": "An outline of a body with a stomach and a brain joined by two arrows, one labelled 'empty: ghrelin' going up and one labelled 'stretched: nerves' going up, with a small clock beside them.",
+   "context": "This card explains how the body signals hunger and fullness, and why the feeling of fullness comes after a delay."
+  },
+  {
+   "concept": "Mindful eating means giving your attention to the meal, and attention changes how much people eat",
+   "status": "defined",
+   "definition": "Mindful eating is eating with attention on the food and on the body's own signals of hunger and fullness. It is a way of noticing, and not a rule about what or how much to eat.",
+   "description": "Because fullness arrives late and quietly, it is easy to miss. Mindful eating means noticing the meal: the smell, the taste, the chewing, and how your stomach feels as you go. In 2013 Eric Robinson and colleagues in Britain reviewed 24 experiments. People who ate while distracted, for example by a screen, ate more at that meal. They also ate more at the next one, perhaps because they remembered the first meal less well. Mindful eating is not about eating less or about a body's size. It is about hearing the signals your own body sends.",
+   "examples": [
+    "Try the first three bites of a meal in silence, and say what you taste before you say whether you like it.",
+    "A well-known study claimed that people eat far more soup from a bowl that secretly refills. In 2018 and 2019 many papers by its author, Brian Wansink, were withdrawn for faulty data. The idea may still be true, but that study can no longer be used as proof."
+   ],
+   "perspectives": [
+    {
+     "who": "Tiruvalluvar, in the Tirukkural, chapter 95, 'Medicine', kurals 942 and 943",
+     "explanation": "The poet says a body needs no medicine if a person eats only after the last meal has been digested. He adds that one should eat a measured amount, knowing what the body can take. The advice is about waiting for hunger and noticing enough."
+    },
+    {
+     "who": "Thich Nhat Hanh, a Vietnamese Buddhist teacher",
+     "explanation": "He taught people to eat one tangerine slowly, noticing each piece, and to think of the tree, rain, sunlight and farmers who made the fruit. For him the point was to be fully present with the food."
+    },
+    {
+     "who": "Elders of Okinawa, in Japan, with the saying 'hara hachi bu'",
+     "explanation": "The saying means 'stomach eight parts full'. People say it before a meal as a reminder to stop a little before feeling full."
+    },
+    {
+     "who": "Evelyn Tribole and Elyse Resch, dietitians in the United States, in 'Intuitive Eating', 1995",
+     "explanation": "They argue that strict food rules make people stop trusting their own hunger. They teach people to eat when hungry and to stop when comfortable, without calling any food good or bad."
+    }
+   ],
+   "art": "A child sitting cross-legged before a banana leaf meal with eyes on the food, and beside her a faded second picture of the same child eating while staring at a screen.",
+   "context": "This card says what mindful eating is, what experiments found about eating while distracted, and what older traditions advised."
+  },
+  {
+   "concept": "Working muscles make heat, and the body sheds the heat with sweat and needs water back",
+   "status": "defined",
+   "definition": "Most of the energy a muscle uses becomes heat. Sweat cools the body when it evaporates, which means when it turns from liquid into vapour on the skin.",
+   "description": "Food is fuel, and burning fuel gives heat. When a muscle works, about three quarters of the energy it uses turns into heat. Blood carries this heat to the skin. Sweat glands put water on the skin, and as the water evaporates, it takes heat away. Evaporate means to turn from liquid into vapour. So hard play costs the body water, and you need to drink. In humid air, such as in Chennai or Kochi before the rains, sweat evaporates slowly, and the body cools less well. On very hot days, play in the early morning or evening, rest in shade and drink water often.",
+   "examples": [
+    "Wet the back of one hand and blow on it. The wet hand feels cooler, because evaporating water carries heat away.",
+    "Dogs have few sweat glands, so a dog cools by panting, which evaporates water from the tongue and airways. An elephant passes blood through large thin ears and flaps them.",
+    "Feeling dizzy, sick or very tired with a headache in the heat means stop, sit in the shade, drink water and tell a grown-up. If someone faints or seems confused in the heat, a grown-up should call 112."
+   ],
+   "perspectives": [],
+   "one_view": "Heat production by muscle and cooling by evaporation are measured physics and physiology.",
+   "art": "A child's arm with tiny drops of sweat and wavy arrows rising from the skin, beside a steel tumbler of water.",
+   "context": "This card explains why exercise makes you hot and sweaty, why you need water, and how to stay safe in the heat."
+  },
+  {
+   "concept": "Rest while awake is not an idle state: the resting brain stays almost as busy as the working brain",
+   "status": "defined",
+   "definition": "Wakeful rest is a state of being awake with no task. The brain's energy use hardly drops, and a set of brain areas called the default mode network becomes more active.",
+   "description": "After the game and the water, you lie on the mat and do nothing. The muscles refill. What does the brain do? In 2001 Marcus Raichle, in the United States, measured brains at rest. He found that a resting brain uses nearly as much energy as a brain working on a hard sum. Some areas even become more active when a person stops a task and lets the mind wander. He named them the default mode network. So there are different kinds of rest. The muscles can rest while the mind is busy, and attention can rest while the body walks.",
+   "examples": [
+    "Lying still in shavasana at the end of yoga is rest for the muscles while you stay awake.",
+    "Looking out of a window at a tree for five minutes rests your attention after a page of sums, though your eyes and brain are still at work.",
+    "Ideas often arrive while bathing or walking, when no task is holding your attention."
+   ],
+   "perspectives": [
+    {
+     "who": "Marcus Raichle, Washington University in St. Louis, 2001",
+     "explanation": "The brain's main cost is its own inner activity, which goes on whether or not a task is given. He suggests that this activity keeps memories in order and prepares for what may come next."
+    },
+    {
+     "who": "Rachel and Stephen Kaplan, psychologists in the United States, 1989",
+     "explanation": "They proposed that looking at trees, water or sky rests the kind of attention that study uses up, because such scenes hold the eye without effort. Tests since then have given mixed results."
+    }
+   ],
+   "art": "A child lying on a mat with eyes open, and a small outline of a brain above with several areas glowing.",
+   "context": "This card looks at rest while awake, and shows that the brain keeps working when the body and attention rest."
+  },
+  {
+   "concept": "Sleep is the deepest rest, and children of six to twelve need about nine to twelve hours of it",
+   "status": "defined",
+   "definition": "Sleep is a daily state in which the body is still and responds less to the world. Much of the body's growth and repair work is done during sleep.",
+   "description": "Wakeful rest cannot replace sleep. In deep sleep the body releases most of its growth hormone, the messenger that tells bones and muscles to build. So the rebuilding that exercise sets off is largely done at night. Sleep doctors in the United States reviewed the studies in 2016. They advise 9 to 12 hours of sleep in every 24 for children aged 6 to 12. Sleep also changes how well a body moves the next day. Exercise, food and sleep are three parts of one cycle: use, refuel, rebuild.",
+   "examples": [
+    "In 2011 Cheri Mah, at Stanford University, asked eleven basketball players to sleep for about ten hours a night for some weeks. They sprinted faster, and their shooting improved by about 9 hits in every 100 throws.",
+    "A child who goes to bed at 9 at night and wakes at 6:30 in the morning has slept for nine and a half hours."
+   ],
+   "perspectives": [],
+   "one_view": "The amount is advice from a panel that reviewed many studies. Needs differ a little from child to child, which is why the advice is a range.",
+   "art": "A night sky over a sleeping child with a small arrow from the brain to a leg bone labelled 'growth hormone'.",
+   "context": "This card places sleep beside exercise and food, as the time when most rebuilding is done."
+  },
+  {
+   "concept": "A body at hard play pulls in several times more air, so the air around you matters",
+   "status": "defined",
+   "definition": "Air quality is a measure of how much dust, smoke and harmful gas the air holds. India reports it as the Air Quality Index, a number from 0 to 500 in six colour bands.",
+   "description": "Sleep, food and movement all happen somewhere. So a body's health also depends on the place. Start with air. A child at rest breathes in a few litres of air each minute. In hard play the same child breathes in several times more, and breathes through the mouth, which filters less than the nose. If the air holds smoke or fine dust, more of the dust reaches deep into the lungs. India's Air Quality Index gives the day's air a number and a colour. On days marked 'poor' or worse, play indoors, play more gently or choose a place away from traffic.",
+   "examples": [
+    "The index has six bands: good (0 to 50), satisfactory, moderate, poor, very poor and severe (401 to 500). Many weather apps and news pages show the day's number for your city.",
+    "Smoke from a wood or dung stove indoors, and from burning rubbish, counts as dirty air as much as traffic smoke does.",
+    "A lane with trees and few vehicles usually has cleaner air than the edge of a main road a hundred metres away."
+   ],
+   "perspectives": [
+    {
+     "who": "Marko Tainio and colleagues at the University of Cambridge, 2016",
+     "explanation": "They compared the benefit of cycling and walking with the harm from breathing dirty air. For most cities, the benefit of moving was larger. Only in the most polluted air, and after long hours outdoors, did the harm become greater. So on most days it is better to move than to stay still."
+    },
+    {
+     "who": "Doctors who treat children's lungs in Delhi and other cities with heavy winter smog",
+     "explanation": "Children's lungs are still growing, and children breathe more air for their size than adults do. These doctors advise moving play indoors on 'very poor' and 'severe' days, and they ask cities to clean the air so that families need not choose."
+    }
+   ],
+   "art": "A strip of six coloured boxes from green to dark red labelled with the index bands, with a child skipping under the green end and playing indoors under the red end.",
+   "context": "This card begins the look at surroundings: why clean air matters most during hard play, and how India measures air."
+  },
+  {
+   "concept": "A body rests fully only where it is safe: quiet, dark, clean water and trusted people",
+   "status": "defined",
+   "definition": "A safe environment is a place where the air, water, food, sound, light, ground and people around a person do not harm them. Moving, eating and resting all depend on it.",
+   "description": "Air is one part of the surroundings. Sound, light and safety are others, and they decide how well a body can rest. In 2016 Masako Tamaki, in the United States, studied people sleeping in a new place. On the first night, one half of the brain slept less deeply than the other and woke faster at an odd sound. The brain keeps a kind of watch in a place it does not know. Noise at night speeds up the heart even when the sleeper does not wake. Bright light late in the evening pushes sleep later. A body also needs clean water, safely kept food, and ground to play on away from traffic.",
+   "examples": [
+    "Many people sleep poorly on the first night at a relative's house or in a hotel, and better on the second.",
+    "A darker, quieter corner, a fan's steady hum or a curtain against a street light can each make sleep easier.",
+    "A helmet on a cycle, shoes on rough ground and a grown-up who knows where you are playing are parts of a safe place to move.",
+    "Every child needs at least one trusted grown-up to tell if any place or person feels unsafe."
+   ],
+   "perspectives": [],
+   "one_view": "These are measured effects of noise, light and unfamiliar places on sleep. How to give every child a safe place is a question for families, schools and cities, and not a scientific dispute.",
+   "art": "A quiet room at night with a curtain drawn against a street light, a child asleep and a covered pot of drinking water on a stool.",
+   "context": "This card completes the look at surroundings: what a place needs for a body to rest, eat and play safely."
+  },
+  {
+   "concept": "Engineers have built tools that count the heart and steps, and one famous target began as an advertisement",
+   "status": "defined",
+   "definition": "A pulse sensor in a fitness band shines light into the skin and measures how much comes back. Blood takes in the light, so each pulse changes the reading.",
+   "description": "You counted your pulse with fingers. Engineers have built tools for the same job. In 1816 a French doctor, René Laennec, rolled paper into a tube to hear a patient's heart, and so invented the stethoscope. A fitness band shines green light into the wrist. Blood takes in green light. With each pulse there is more blood under the band, and less light bounces back. The band counts these dips. A step counter uses a tiny sensor that feels each jolt of a step. Tools give numbers, and a number still needs someone to ask where it came from.",
+   "examples": [
+    "In 1974 the Japanese engineer Takuo Aoyagi invented the pulse oximeter, the clip that is put on a finger in hospitals. It uses light to measure both the pulse and the oxygen carried in the blood.",
+    "The target of 10,000 steps a day comes from a Japanese step counter sold in 1965. Its name, manpo-kei, means '10,000 steps meter'. The number was chosen for the advertisement.",
+    "In 2019 I-Min Lee, at Harvard, studied about 16,700 older women. The benefit of walking grew up to about 7,500 steps a day and then levelled off."
+   ],
+   "perspectives": [],
+   "one_view": "How these devices work is known engineering. The history of the 10,000 steps target is documented.",
+   "art": "A fitness band on a wrist drawn in cut-away, with a small green light shining into the skin and a sensor catching the light that returns.",
+   "context": "This card shows how engineers measure pulse and steps with light and motion sensors, and why a target number should be questioned."
+  },
+  {
+   "concept": "What is health? The word has several definitions, and none is final",
+   "status": "debated",
+   "definition": "Health is the word for a body and mind doing well. Doctors and thinkers have defined it in different ways, and there is no single agreed definition.",
+   "description": "Pulse, steps, hours of sleep and air quality are all numbers. Do good numbers add up to health? In 1948 the World Health Organization defined health as complete physical, mental and social well-being, and not only the absence of disease. Critics answer that almost nobody is ever 'complete', so by this definition almost nobody is healthy. Others have offered different definitions. Science can measure a pulse exactly. It has no final definition of the health that the pulse is supposed to show. What would you count as being healthy?",
+   "examples": [
+    "A person who has used a wheelchair since birth can be strong, active and well. A definition that needs a 'complete' body would wrongly call them unhealthy.",
+    "A person can have perfect numbers on every test and still be lonely, frightened or unable to rest."
+   ],
+   "perspectives": [
+    {
+     "who": "The World Health Organization, in its founding document, 1948",
+     "explanation": "Health is a state of complete physical, mental and social well-being. The aim was to make governments care about more than hospitals, such as housing, food and peace."
+    },
+    {
+     "who": "Machteld Huber, a Dutch doctor, with colleagues, 2011",
+     "explanation": "Health is the ability to adapt and to manage one's own life in the face of physical, emotional and social challenges. By this view a person with a long illness who lives well is healthy."
+    },
+    {
+     "who": "The Sushruta Samhita, Sutrasthana, chapter 15",
+     "explanation": "The healthy person, called svastha, is one whose bodily functions, digestion, tissues and wastes are in balance, and whose self, senses and mind are content. The word svastha means 'settled in oneself'."
+    }
+   ],
+   "art": "Three speech bubbles around the word 'health', one with a balance scale, one with a person steering a small boat in waves and one with a group of people holding hands.",
+   "context": "This card asks what the word health means and shows that science and tradition give several answers."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Working muscles send chemical messages to the rest of the body.",
+   "evidence": "From about 2000, Bente Pedersen and her team in Copenhagen measured the blood entering and leaving a working leg. The muscle released messenger molecules into the blood, and the amounts rose with longer exercise. She named them myokines. Hundreds have been found since, and some act on fat, liver and bone."
+  },
+  {
+   "text": "Most of the bone a person will ever have is built by the end of the teenage years.",
+   "evidence": "Scans that measure bone show that bone mass rises through childhood, climbs fastest around the growth spurt and reaches its peak in early adult life. Studies that followed children for years, such as one in Saskatchewan in Canada, found that the more active children had built more bone by adulthood."
+  },
+  {
+   "text": "The heart beats without any order from the brain.",
+   "evidence": "A small patch of cells in the wall of the heart starts each beat by themselves. Arthur Keith and Martin Flack described this patch in 1907. Nerves from the brain only speed the patch up or slow it down. A heart moved into another person in a transplant beats with its nerves cut."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Stretching before exercise prevents injuries.",
+   "who": "Generations of coaches and physical education teachers, and many sports manuals",
+   "for": "A stretched muscle feels looser and moves through a wider range. Many athletes report feeling safer after stretching, and some studies of sprinting sports found fewer muscle strains.",
+   "against": "In 2002 Rob Herbert and Michael Gabriel in Australia reviewed the trials and found that stretching before exercise made little or no difference to injuries or to soreness. A gentle warm-up of easy movement has better support.",
+   "status": "debated",
+   "context": "Almost every child is told to stretch before a game. This asks if the evidence agrees."
+  },
+  {
+   "claim": "Sweating cleans poisons out of the body.",
+   "who": "Advertisements for saunas, 'detox' wraps and hot yoga classes",
+   "for": "Tiny traces of some metals and other chemicals can be measured in sweat.",
+   "against": "Sweat is almost all water with a little salt. In 2018 Pascal Imbeault and colleagues in Canada calculated that the amount of pollutants lost in a day's heavy sweating is far below one hundredth of what a person takes in from food. The liver and kidneys clear wastes. Sweat is for cooling.",
+   "status": "rejected",
+   "context": "A common belief about sweat, tested with measurement."
+  },
+  {
+   "claim": "Children should not do strength training, because it harms growing bones.",
+   "who": "Many parents and some doctors, especially before the 1990s",
+   "for": "The growing ends of children's bones are softer than adult bone, and injuries were reported when children lifted heavy weights without teaching or care.",
+   "against": "Reviews by Avery Faigenbaum and by children's doctors' associations found no evidence that supervised strength training slows growth. Climbing, hanging, push-ups and light weights with good teaching build bone and muscle, and injuries are rare.",
+   "status": "rejected",
+   "context": "An old warning that later studies did not support, with the caution about supervision that remains."
+  },
+  {
+   "claim": "Each heart has a fixed number of beats, so exercise uses a life up faster.",
+   "who": "A popular saying, drawing on the finding that most mammals have about the same number of heartbeats in a lifetime",
+   "for": "Across mammals, small animals with fast hearts live short lives and large animals with slow hearts live long, giving a similar total of very roughly 100 crore beats. Humans are an exception, with about two to three times as many.",
+   "against": "Exercise speeds the heart for an hour and lowers the resting pulse for the other 23, so an active person uses fewer beats in a day. Active people live longer on average. The pattern across species does not act as a rule inside one life.",
+   "status": "rejected",
+   "context": "A saying that sounds like arithmetic. The arithmetic, done fully, points the other way."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "You decide to jump, and your legs obey. Your heart speeds up, and you did not decide that. Is the one who jumps the same 'you' as the one who sets the pulse?",
+   "kind": "deep",
+   "hint": "List what you can start and stop at will, and what goes on without asking you. Then look for anything that sits in both lists."
+  },
+  {
+   "q": "A resting brain uses almost as much energy as a working brain. So what exactly is resting when you rest?",
+   "kind": "deep",
+   "hint": "Think separately about muscles, attention and the brain's own inner activity."
+  },
+  {
+   "q": "If your bones are rebuilt to match how you use them, how much of your body's shape was given to you, and how much did you make by living?",
+   "kind": "deep",
+   "hint": "Think of the tennis player's two arms, which began the same."
+  },
+  {
+   "q": "Wild mice ran on a wheel with no reward. People run races for no need. Is moving for the sake of moving something all animals share?",
+   "kind": "big",
+   "hint": "Ask what you could observe that would tell play apart from searching for food or fleeing."
+  },
+  {
+   "q": "Is a person with perfect pulse, sleep and step numbers healthy if they have nobody to talk to and nowhere safe to play?",
+   "kind": "big",
+   "hint": "Try each of the three definitions of health on this person."
+  },
+  {
+   "q": "Girls in most countries get less active play than boys. If the cause is places and permission, and not bodies, who should change what?",
+   "kind": "big",
+   "hint": "Look at one playground or lane near you. Count who is playing, and ask why."
+  },
+  {
+   "q": "The air you breathe at play is shared with buses, kitchens and trees. Can one person be healthy by their own effort alone?",
+   "kind": "big",
+   "hint": "Sort what you can change yourself from what only a street or a city can change."
+  },
+  {
+   "q": "A band on your wrist says 72. Your fingers say 80. Which do you trust, and how would you find out who is right?",
+   "kind": "deep",
+   "hint": "Think about how each one counts, and what could make each one miss a beat."
+  }
+ ],
+ "story": {
+  "title": "The Gap in the Beat",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set near Vatakara in Kerala, where kalaripayattu is taught. All the people are imagined. What is true: at rest the heart muscle squeezes for roughly one third of each beat and relaxes for the remainder, the heart muscle receives most of its own blood supply while it is relaxed, a faster heart shortens the relaxed part most, and trained hearts beat more slowly at rest. Farmers in many places leave a field unsown for a season so that the soil recovers.",
+  "text": [
+   "The rain had stopped, and the red earth floor of the kalari smelt of oil and wet mud. Nila, who was nine, stood with her hands on her knees, breathing hard. Beside her Irfan, who was ten, was still swinging his leg up to his palm. Forty-one. Forty-two.",
+   "'You stopped at thirty,' he said, without stopping. 'I never stop. Stopping is for weak people.'",
+   "Nila's face went hot. She had stopped. Her leg had started to wobble, and she had put her foot down.",
+   "Asha gurukkal, their teacher, had been oiling a long cane staff by the door. She put it down. 'Irfan, enough. Both of you sit. Two fingers here.' She touched the side of her own neck. 'Find the knock.'",
+   "Nila found it at once. It was fast and strong, like someone running up stairs.",
+   "'Now tap the floor each time it knocks,' said the gurukkal. They tapped. The two rhythms were different, and both slowed as the minutes passed.",
+   "'Listen again,' she said. 'Is your heart knocking all the time?'",
+   "Nila closed her eyes. Knock. Then nothing. Knock. Then nothing. 'There is a gap,' she said.",
+   "'Which is longer now, the knock or the gap?'",
+   "Nila waited for ten beats before she answered. 'The gap.'",
+   "'The gap,' said the gurukkal. 'A heart squeezes for about one third of each beat. For the other two thirds the muscle lets go. In that letting go, the heart fills with blood again. And listen to this part. The heart's own muscle gets most of its own blood in the gap, not in the squeeze. A heart that never let go would starve.'",
+   "Irfan frowned. 'But the heart never stops. Everybody says that. It works day and night.'",
+   "'It does,' she said. 'And it rests after every single beat. Add up the gaps, and your heart lets go for more than half of every day. Which is true, Irfan? That it never stops, or that it rests more than it works?'",
+   "Irfan opened his mouth and shut it again.",
+   "From the corner came a dry laugh. Kunjipennu, who was past seventy, came every morning to light the kalari's lamp and sweep the steps. 'When I was a girl in the paddy,' she said, 'a woman who sat down was called lazy. So nobody sat. But even then, every few years, we left one field unsown. The land looked idle. The next crop from that field was the best one.' She shook her broom at Irfan. 'Nobody called the field lazy.'",
+   "'A field is not a fighter,' Irfan muttered.",
+   "'Then test a fighter,' said the gurukkal. 'Both of you, run to the gate and back, three times, fast.'",
+   "They ran. They came back gasping and pressed their fingers to their necks.",
+   "Nila listened. Knock-knock-knock-knock. She searched for the gap. It was still there, but it had shrunk to almost nothing. The knocks had hardly changed. 'The squeeze is the same,' she said slowly. 'It is the gap that got small.'",
+   "'Yes. When a heart must hurry, the rest is what it gives up first,' said the gurukkal. 'That is fine for some minutes. Now tell me. My heart beats about fifty times a minute when I sit. Yours beats about ninety. Whose heart has the longer gaps?'",
+   "'Yours,' said Irfan. He looked surprised at his own answer. 'So the stronger heart is the one that rests more?'",
+   "'Thirty years of training,' said Asha gurukkal, 'and what I have to show for it is a longer gap.'",
+   "Nila thought about her wobbling leg. She had put her foot down, and she had called that failing. But her heart put its foot down ninety times a minute.",
+   "She stood and took the first stance again. This time, at the top of each swing, she let her leg come all the way down. She let it be still for one breath before the next swing. Thirty. Forty. Fifty. Her leg did not wobble.",
+   "Irfan watched her. Then, without a word, he began again too, with a pause in every swing.",
+   "Walking home through the wet lane, Nila kept two fingers on her neck. Knock, gap. Knock, gap. She could not decide something. Was the gap a stop between two beats? Or was the gap half of what a beat is?"
+  ],
+  "epiphany": "A heart never stops, and a heart rests after every beat. Both are true, because the rest is inside the work. When the heart hurries, the rest shrinks first, and a trained heart is one that has earned longer rests.",
+  "ask": [
+   "Is the gap between two heartbeats a pause in the beating, or a part of the beat?",
+   "Kunjipennu's field looked idle for a season. What might have been going on in the soil?",
+   "Where else can you find a rest that sits inside the work: in a song, in walking, in breathing?"
+  ],
+  "art": [
+   "A sunken red-earth training floor with an oil lamp in the corner, a woman teacher oiling a cane staff and two children swinging their legs high.",
+   "Two children sitting cross-legged with two fingers on their necks and eyes closed, tapping the floor with the other hand.",
+   "A girl holding still for a moment in a low stance, one leg just set down, with an old woman holding a broom watching from the steps."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For most of history, doctors treated a weak heart with rest. It fitted what they saw: a sick person felt worse on walking and better in bed. Many also feared that hard exercise strained the heart. In London in 1949, the doctor Jerry Morris began collecting the records of about 31,000 transport workers. He compared the two kinds of worker on double-decker buses. The drivers sat for nine tenths of a shift. The conductors climbed about 500 to 750 stairs a day. In 1953 he reported that conductors had roughly half as many deadly heart attacks as drivers. Postmen who walked their rounds did better than clerks at desks in the same way. Many doctors doubted him. Perhaps fitter men chose to be conductors. Morris tested that doubt himself. He checked the waist sizes of the uniforms first given to both groups, and found that the drivers had been a little larger from the start. So the question stayed open. In the 1960s and 1970s Ralph Paffenbarger followed dock workers and then about 17,000 former students in the United States for years. The more active people again had less heart disease, whatever their build. Today people recovering from heart illness are given exercise, with a doctor's guidance, where once they were given bed rest.",
+  "who": "Jerry Morris, Ralph Paffenbarger",
+  "when": "1949 to the 1970s",
+  "wrong_idea": "People believed that exercise strains and wears out the heart, and that rest protects it. It was believable because sick people do feel worse when they exert themselves. Comparing thousands of active and seated workers over years showed the opposite pattern."
+ },
+ "roots": {
+  "context": "You have counted your pulse in five states and seen what food, rest and surroundings do to a body. Now we ask what a pulse tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Pulse Comeback Test your heart gave one number lying down, another standing and a much higher one after jumping. You did not choose any of these numbers. Each time, your heart answered what your legs, your blood and the room were asking for. So your pulse is a report on your whole body and the place around you, counted at one wrist. Nobody has a pulse that belongs to the heart alone.",
+   "habit": "We say 'my heart rate' and 'my health' as if each were a private thing kept inside one organ or one skin. That way of speaking hides how much of the number is set from outside the heart: by the muscles, the posture, the heat, the air and the last meal.",
+   "evidence": "The same heart, within one half hour, usually gave five different counts: lowest lying down, a little higher sitting and standing, highest after two minutes of star jumps, and falling minute by minute in recovery. Only the demands on the heart had changed."
+  },
+  "three": {
+   "who_am_i": "You are the one who decides to jump, and you are also the one who sets the pulse without deciding. Both are you. When you sit and count your own heartbeat, one part of you is quietly listening to another. So 'I' is wider than the part that makes choices.",
+   "what_is_life": "A living body is never finished. Your bones, muscles and heart are rebuilt a little every week to match what you ask of them. Life is this constant answering: to load, to food, to rest. A body that stopped answering would stop living.",
+   "what_is_this_world": "Your pulse changes with the air, the heat and the noise of the street. The air you pull in at play was breathed out by trees and passed by buses. The world is not a stage that your body stands on. The world goes through your body with every breath and every meal."
+  },
+  "thread": "A pulse seems the most private number a person has. Yet the test shows the number being set by posture, effort and surroundings. Follow that outwards and the edge of 'my body' becomes hard to place. The air, the food and the safety of the lane are all part of how the heart beats. The sages of the Upanishads taught that one consciousness is the ground of the heart, the breath and the world alike. Science does not claim this. What the lesson's science does show is that no body keeps itself well alone.",
+  "teachings": [
+   {
+    "source": "Bhagavad Gita, chapter 6, verses 16 and 17",
+    "teaching": "Krishna tells Arjuna that yoga is not for one who eats too much or eats too little, nor for one who sleeps too much or stays awake too long. For a person who is measured in food, in movement, in work, in sleep and in waking, yoga ends sorrow.",
+    "link": "The verses put eating, moving, sleeping and waking in one sentence, as parts of one balance. The lesson's science found the same four tied together in one cycle of use, fuel and rebuilding. The Gita's aim is freedom from sorrow, which science does not measure."
+   },
+   {
+    "source": "Tirukkural, chapter 95, 'Medicine', kural 942",
+    "teaching": "Tiruvalluvar says that the body needs no medicine if a person eats only after making sure that the earlier meal has been digested.",
+    "link": "The poet asks the eater to consult the body before eating. That is the practice of noticing hunger signals, written about 1,500 or more years before ghrelin was found. The kural's claim that no medicine would ever be needed is wider than the evidence supports."
+   },
+   {
+    "source": "The Sona Sutta, Anguttara Nikaya 6.55, in the Buddhist Pali Canon",
+    "teaching": "The monk Sona had walked in meditation until his feet bled. The Buddha asked him about his lute. A string wound too tight snaps, and a string too slack gives no sound. Tuned between the two, it plays. Effort, the Buddha said, should be tuned in the same way.",
+    "link": "The story is about effort of the mind. The body's version is the lesson's finding that bone and muscle weaken with no load, break down with too much and grow between the two."
+   }
+  ],
+  "science": [
+   {
+    "text": "The heart rate is set by signals from muscles, blood, lungs, skin and brain, and it changes with posture, heat and effort within seconds.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether health can be defined for one body apart from its surroundings and its community is argued among doctors and philosophers of medicine.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalist physiologists, who hold that a person is the body and nothing more",
+   "view": "The pulse changes with the surroundings because sensors and nerves adjust a pump. That is control engineering, and it says nothing about a self wider than the body or about consciousness. On this view the boundary of a person is the skin, and the surroundings are simply inputs."
+  },
+  "practice": {
+   "title": "Listening to the answer",
+   "mins": 3,
+   "say": "Sit comfortably and find your pulse with two fingers. Do not count. Just feel each tap for ten breaths. Now stand up slowly, and feel if the tapping changes. Sit down again. Ask your child: 'Who changed the beat just now? Did you decide it?' Then sit quietly together for one more minute, feeling the pulse settle.",
+   "kid": "Sit and find your pulse. Feel the taps for ten breaths without counting. Stand up slowly and feel the taps change. Sit again and feel them settle. You did not order any of that, and it happened."
+  },
+  "ask": [
+   "Your heart answered your legs without asking you. What else in you answers the world without your deciding?",
+   "If the air, the food and the lane are part of how your heart beats, where does your body end?",
+   "When you listen to your own pulse, who is listening and who is being heard?"
+  ],
+  "art": "A child sitting with fingers on her wrist, with faint lines joining her heart to her legs, to a plate of food, to an open window and to a tree outside."
+ },
+ "open_questions": [
+  {
+   "q": "Why do wild animals such as mice run when they do not need to?",
+   "why_open": "The wheel study shows that they do. Whether the running is play, exploring or something else cannot be told from film, and there is not yet a way to measure what a mouse experiences."
+  },
+  {
+   "q": "What is the resting brain's constant activity for?",
+   "why_open": "The default mode network is well mapped. Ideas about its job include sorting memories, imagining the future and thinking about oneself. No experiment has yet settled which, or whether it has one job at all."
+  },
+  {
+   "q": "Does a very active life really use no more energy in a day than a quiet one?",
+   "why_open": "Herman Pontzer's measurements of the Hadza suggest that the body balances its budget. Other teams find that energy use does rise with activity, at least up to a point. The measurements are hard and costly, so there are few of them."
+  },
+  {
+   "q": "How should health be defined?",
+   "why_open": "Each definition leaves someone out or counts something odd. Completeness leaves out nearly everyone. Adapting well depends on what the surroundings demand. Doctors, philosophers and patients have not agreed, and may never need to."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: living beings are never 'it', humans are animals, no false simplifying, many views, India first, no assumed family shape, women lead"
+  ],
+  "science": [
+   "World Health Organization, 'Guidelines on physical activity and sedentary behaviour', 2020",
+   "R. Guthold and others, 'Global trends in insufficient physical activity among adolescents', The Lancet Child and Adolescent Health, 2020 (published online 2019)",
+   "J. N. Morris and others, 'Coronary heart-disease and physical activity of work', The Lancet, 1953",
+   "C. R. Cole and others, 'Heart-rate recovery immediately after exercise as a predictor of mortality', New England Journal of Medicine, 1999",
+   "J. H. Meijer and Y. Robbers, 'Wheel running in the wild', Proceedings of the Royal Society B, 2014",
+   "C. H. Hillman and others, Neuroscience, 2009; L. F. Ciria and others, Nature Human Behaviour, 2023",
+   "U. Ekelund and others, The Lancet, 2016; D. A. Raichlen and others, Proceedings of the National Academy of Sciences, 2020",
+   "H. Pontzer and others, 'Hunter-gatherer energetics and human obesity', PLoS ONE, 2012; C. W. Kuzawa and others, Proceedings of the National Academy of Sciences, 2014",
+   "E. Robinson and others, 'Eating attentively', American Journal of Clinical Nutrition, 2013",
+   "M. E. Raichle and others, 'A default mode of brain function', Proceedings of the National Academy of Sciences, 2001",
+   "M. Tamaki and others, 'Night watch in one brain hemisphere during sleep', Current Biology, 2016",
+   "S. Paruthi and others, American Academy of Sleep Medicine consensus statement on sleep for children, 2016; C. D. Mah and others, Sleep, 2011",
+   "M. Tainio and others, 'Can air pollution negate the health benefits of cycling and walking?', Preventive Medicine, 2016",
+   "Central Pollution Control Board, India: National Air Quality Index",
+   "M. Huber and others, 'How should we define health?', BMJ, 2011; Constitution of the World Health Organization, 1948",
+   "J. A. Goldbogen and others, 'Extreme bradycardia and tachycardia in the world's largest animal', Proceedings of the National Academy of Sciences, 2019",
+   "I-M. Lee and others, JAMA Internal Medicine, 2019",
+   "Indian Council of Medical Research, National Institute of Nutrition, 'Nutrient Requirements for Indians', 2020"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The investigation was planned on paper and has not been tried by a person. Children often take a few tries to find the wrist pulse. The backup is the side of the neck, pressed gently on one side only, or a flat hand on the chest straight after jumping. Counting for 30 seconds and doubling is easier than a full minute. The differences between lying, sitting and standing are small (often 5 to 15 beats) and may not show in every child, so the write-up must say 'usually' and accept a flat result. The jump step should be two minutes of star jumps or skipping on the spot, with a softer option of brisk marching for any child who cannot or should not jump. A child with a known heart or breathing condition follows their own doctor's advice. No step judges whether a pulse is 'good'. The story's kalari details (leg swings, sunken earth floor, oiled cane staff) should be checked by someone who knows kalaripayattu.",
+  "main_investigation": "The Pulse Comeback Test: count the pulse for 30 seconds lying down (after 3 minutes still), sitting, and standing (after 1 minute each). Then do 2 minutes of star jumps, sit at once and count for 30 seconds straight away and again at the start of minutes 1, 2, 3 and 5. Double each count, fill a table and draw the comeback as a line graph. Guess beforehand which state will be lowest and how many minutes the comeback will take. About 25 minutes, with a timer and paper. Repeat on a second day to see if the pattern holds.",
+  "verify": [
+   "Resting pulse ranges: about 70 to 110 for a child of nine, 60 to 100 for adults",
+   "Heart rates of a house mouse (about 500 to 700), an Asian elephant (about 30) and the blue whale's 2 beats a minute in a dive (Goldbogen and others, 2019)",
+   "Cardiac output of about 5 litres a minute at rest and 20 or more in hard exercise, and the share of blood going to muscle (one fifth at rest, about four fifths in hard exercise)",
+   "Cole and others 1999: about 2,400 adults",
+   "Astronaut bone loss of about 1 part in 100 a month at the hip, and about two hours of daily exercise on the space station",
+   "Tennis players' playing-arm bone being thicker",
+   "Hillman 2009 (20 minutes of walking, children of 9 and 10) and Ciria 2023 (24 earlier reviews, more than a hundred trials)",
+   "Guthold study: 16 lakh students, 146 countries, about 8 in 10 not reaching an hour, girls less active in nearly every country",
+   "Morris bus study details: about 31,000 workers, 500 to 750 stairs, roughly half the deadly heart attacks, the uniform waist sizes",
+   "Raichlen 2020: Hadza rest about nine to ten hours a day, mostly squatting and kneeling",
+   "Ekelund 2016: more than ten lakh adults, 60 to 75 minutes",
+   "Sheetal Devi: bronze at Paris 2024 Paralympics, and the description of how she shoots",
+   "Meijer and Robbers 2014: wheel outdoors for about three years, frogs, rats and shrews also used the wheel, runs of up to 18 minutes",
+   "Child energy need of roughly 1,700 to 2,000 kilocalories at about nine (ICMR-NIN 2020), and Kuzawa 2014 on the child's brain using close to half of resting energy at about five",
+   "Ghrelin: Kojima and Kangawa, 1999",
+   "Robinson 2013: 24 experiments. Brian Wansink's retractions in 2018 and 2019",
+   "Tirukkural 942 and 943 paraphrases, and the chapter number 95",
+   "About three quarters of muscle energy becoming heat",
+   "Raichle 2001, Kaplan 1989, Tamaki 2016 (which half of the brain is not stated here)",
+   "Sleep advice of 9 to 12 hours for ages 6 to 12, and Cheri Mah's study (eleven players, about ten hours, 9 in 100 improvement)",
+   "India's Air Quality Index bands and numbers, and Tainio 2016",
+   "Laennec 1816, Aoyagi 1974, the 1965 manpo-kei, I-Min Lee 2019 (about 16,700 women, 7,500 steps)",
+   "Sushruta Samhita Sutrasthana chapter 15 as the place of the svastha definition, and the vyayama passages in Sushruta and Charaka",
+   "Nadi pariksha and the claim that modern tests have not found reliable agreement between healers",
+   "Ibn al-Nafis about 1242 CE and Harvey 1628",
+   "Agreed: Bente Pedersen and myokines, Keith and Flack 1907, the Saskatchewan bone study",
+   "Challenging: Herbert and Gabriel 2002, Imbeault 2018, Faigenbaum's reviews, the lifetime heartbeat figures",
+   "Bhagavad Gita 6.16 and 6.17 and the Sona Sutta (Anguttara Nikaya 6.55) paraphrases",
+   "Story facts: the heart squeezes for about one third of a beat at rest, the heart muscle is supplied mostly while relaxed, the relaxed part shortens most at high heart rates"
+  ],
+  "flashcard_words": [
+   "heart", "artery", "pulse", "resting pulse", "beats per minute", "oxygen", "muscle", "heart rate recovery", "training", "bone", "load", "attention", "moderate activity", "vigorous activity", "physical activity", "play", "energy", "kilocalorie", "protein", "mineral", "hormone", "ghrelin", "hunger", "fullness", "mindful eating", "digest", "sweat", "evaporate", "humid", "wakeful rest", "default mode network", "sleep", "growth hormone", "air quality", "Air Quality Index", "pollution", "environment", "stethoscope", "sensor", "health", "well-being", "kalaripayattu", "gravity"
+  ]
+ }
+}

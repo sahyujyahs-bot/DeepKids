@@ -1,0 +1,639 @@
+{
+ "id": "sci.light.lasers.L4",
+ "title": "Lasers: light of one colour with its waves in step, and how it reads, measures and cuts",
+ "level": 4,
+ "summary": {
+  "text": "The light of a small laser is about a hundred times weaker than the light of a phone torch. Yet the laser can read a music disc, measure the distance to the Moon and harm an eye, and the torch can do none of these. What is different about laser light? In this lesson you test how torchlight spreads and what it costs to make it narrow or one colour. Then you find out how a laser makes light that is one colour, with every wave in step, and how shops, surgeons and music players use it.",
+  "art": "A phone torch throwing a wide, soft patch of light on a wall, and beside it a drawing of a thin straight laser beam making one small dot, with a child measuring the torch patch with a ruler."
+ },
+ "intro": {
+  "hook": "Clap along with a few people, each at any speed you like. Listen to the sound. Now all clap together on a count of one, two, three, four. The same hands are clapping just as hard. Why is the sound so different?",
+  "text": "The first sound is a blur, and the second is a row of sharp beats that carry across the house. Nothing was added. The claps were only put in step. Light can be like the first sound or like the second. Torchlight, sunlight and lamplight are like the jumbled clapping. Laser light is like the clapping in step. Today you will find out what 'in step' means for light, how a laser gets its light that way, and why that makes it so useful. No laser is used in this lesson. A torch is enough.",
+  "art": "A group of people clapping at random with scribbled sound lines, and the same group clapping together with neat, evenly spaced sound lines."
+ },
+ "outcomes": [
+  "I can measure how a torch beam spreads, and say what it costs to make torchlight narrower or one colour.",
+  "I can explain that light is a wave and that the length of the wave is what we see as colour.",
+  "I can explain what it means for waves to be in step, and show how two waves can add up or cancel out.",
+  "I can tell the story of how a laser works: excited atoms, copied light, pumping and two mirrors.",
+  "I can name the three ways that laser light differs from torchlight.",
+  "I can explain how a barcode scanner, a music disc player and an eye surgeon each use one of those differences.",
+  "I can say why nobody should ever look into a laser or point one at a living being.",
+  "I can name one question about lasers or about light that scientists have not settled."
+ ],
+ "explanations": [
+  {
+   "concept": "A torch beam spreads out as it travels",
+   "status": "defined",
+   "definition": "A beam is light going mostly one way. The light from a torch leaves in slightly different directions, so the beam gets wider the further it goes.",
+   "description": "Shine a torch at a wall from one metre away. You see a bright patch, perhaps 20 centimetres wide. Step back to two metres, and the patch is about twice as wide and much dimmer. The torch is giving out the same light as before. That light is now spread over four times the area, so each part of the wall gets a quarter as much. At the far end of a playground the patch is too faint to see. A torch cannot light a small spot far away, however strong it is. Is there a kind of light that does not spread like this?",
+   "examples": [
+    "A lighthouse uses a large curved lens to gather its lamp's light into a beam that ships can see from about 40 kilometres away. Even that beam is hundreds of metres wide by then.",
+    "A small laser makes a spot that is only about 1 or 2 centimetres wide after crossing 10 metres."
+   ],
+   "perspectives": [],
+   "one_view": "How a beam spreads and dims with distance is measured with a ruler and agreed.",
+   "art": "A torch at three distances from a wall, with the patch of light drawn twice and three times as wide and fainter each time.",
+   "context": "This card shows the problem a laser solves: ordinary light spreads out and grows dim as it travels."
+  },
+  {
+   "concept": "Light is a wave, and the length of the wave is its colour",
+   "status": "defined",
+   "definition": "Light travels as a wave. The distance from one crest of the wave to the next is called the wavelength. Our eyes see different wavelengths as different colours.",
+   "description": "To see why torchlight spreads, we need to know what light is like. Drop a pebble in a still pond, and rings of ripples move outwards. The top of a ripple is a crest. Light also behaves as a wave, though nothing we can see is rippling. Its waves are very short. Red light has a wavelength of about 700 nanometres. A nanometre is a millionth of a millimetre. Violet light has a wavelength of about 400 nanometres. The colours of the rainbow lie in between. About 100 waves of red light, end to end, would fit across the thickness of one hair.",
+   "examples": [
+    "Green light, in the middle of the rainbow, has a wavelength of about 530 nanometres.",
+    "Light with a wavelength a little longer than red is called infrared. Our eyes cannot see it, and a television remote control uses it."
+   ],
+   "perspectives": [
+    {
+     "who": "Christiaan Huygens in the Netherlands, in 1678, and Thomas Young in England, in 1801",
+     "explanation": "They held that light is a wave. Young showed that two beams of light can cancel each other, which only waves can do."
+    },
+    {
+     "who": "Isaac Newton, in his book 'Opticks', 1704",
+     "explanation": "He thought light was a stream of tiny particles, because light travels in straight lines and casts sharp shadows. For about a hundred years most scientists followed him. The last card of this lesson shows that he was not simply wrong."
+    }
+   ],
+   "art": "A red wave with long gaps between crests above a violet wave with short gaps, a ruler below marked in nanometres, and a single hair drawn to the same scale.",
+   "context": "This card says that light is a wave and that each colour has its own wavelength, which the idea of 'one colour' depends on."
+  },
+  {
+   "concept": "White light is many colours mixed, and a filter gives one colour only by throwing the rest away",
+   "status": "defined",
+   "definition": "White light is a mix of all the wavelengths we can see. A colour filter lets some wavelengths through and absorbs the others.",
+   "description": "The light of a torch or the Sun looks white because it holds every colour at once. A glass of water in sunlight can spread it into a band from red to violet. Suppose you want light of one colour only. Hold a red sweet wrapper over the torch. The patch on the wall turns red. It is also dimmer, because the wrapper has absorbed the green and the blue. And the red that passes is still a broad range of wavelengths. To get one exact wavelength with a filter, you would have to throw away nearly all the light. So with ordinary light, a purer colour always means less light.",
+   "examples": [
+    "A red LED lamp gives a narrower range than a filtered torch, about 20 to 30 nanometres wide.",
+    "A good laser gives a range thousands of times narrower than that."
+   ],
+   "perspectives": [],
+   "one_view": "That white light is a mix and that filters work by absorbing is measured and agreed.",
+   "art": "A white torch beam passing through a red wrapper, with green and blue arrows stopping inside the wrapper and a thinner red arrow coming out.",
+   "context": "This card explains what 'one colour' means and why ordinary light can be made one colour only by wasting most of it."
+  },
+  {
+   "concept": "Two waves can add up or cancel out",
+   "status": "defined",
+   "definition": "When two waves meet, crest on crest makes a bigger wave, and crest on trough makes them cancel. This adding and cancelling is called interference.",
+   "description": "Waves do something that balls and grains never do. Tap the water in a wide tray with two fingers at once. Where a crest from one finger meets a crest from the other, the water rises higher. Where a crest meets a trough, which is the dip between crests, the water stays flat. Light does this too. Light added to light can make darkness. You have seen it. A soap bubble has a thin skin. Light bounces off the front of the skin and off the back. For some colours the two bounces cancel, and for others they add. That is where the moving colours of a bubble come from.",
+   "examples": [
+    "The rainbow colours of a thin film of oil on a wet road come from interference.",
+    "Coatings on spectacle lenses use interference to cancel reflections, which is why they look faintly green or purple."
+   ],
+   "perspectives": [],
+   "one_view": "Interference of light has been measured since Thomas Young's tests of 1801 and is agreed.",
+   "art": "Two rings of ripples spreading from two fingertips in a tray and crossing, with high points and flat points marked, beside a soap bubble with bands of colour.",
+   "context": "This card shows that waves can add up or cancel, which explains soap-bubble colours and is used later to read a music disc."
+  },
+  {
+   "concept": "Waves that keep in step are called coherent, and ordinary light is not",
+   "status": "defined",
+   "definition": "Waves are in step when their crests line up and stay lined up. Light whose waves are in step is called coherent light.",
+   "description": "Think of a crowd walking out of a railway station. Every person walks at a different pace and starts at a different moment. That is torchlight. Countless tiny waves leave the lamp, each with its own wavelength, its own direction and its own starting moment. Now think of a marching band on Republic Day. Everyone has the same length of step and puts the left foot down at the same instant. That is coherent light. All its waves have the same wavelength, and their crests rise together. Such waves add up fully instead of partly cancelling. They can also be made to cancel fully, which jumbled light cannot.",
+   "examples": [
+    "At the Thrissur Pooram in Kerala, more than two hundred drummers play in step, and the beat can be felt in the chest from far away.",
+    "In 1665 Christiaan Huygens hung two pendulum clocks from one beam and found that after a while they always swung exactly in step."
+   ],
+   "perspectives": [],
+   "one_view": "The difference between coherent and jumbled light is measured in every optics laboratory and agreed.",
+   "art": "A top row of mixed-colour waves of different lengths starting at different places, and a bottom row of identical red waves stacked with every crest lined up.",
+   "context": "This card explains 'marching in step': in coherent light every wave has the same wavelength and their crests rise together."
+  },
+  {
+   "concept": "Atoms give out light in small bursts when they drop from a higher energy to a lower one",
+   "status": "defined",
+   "definition": "An atom is one of the tiny particles that everything is made of. An atom that has taken in extra energy is called excited. When the atom drops back, it gives out the extra energy as a small burst of light.",
+   "description": "So where do light waves come from? They come from atoms. An atom can hold only certain amounts of energy, like the steps of a ladder with nothing in between. Heat or electricity can lift an atom to a higher step. The atom does not stay there. After a moment the atom drops back, and the energy leaves as a small burst of light. The size of the drop sets the wavelength. In a lamp, each atom drops at its own moment and sends its light in its own direction. That is why lamplight is jumbled. Scientists can count energy exactly, but what energy is has no final answer.",
+   "examples": [
+    "Sodium atoms always give out the same yellow, which is the colour of many street lamps and of a gas flame when salty water spills on it.",
+    "Neon atoms in a glowing shop sign give out orange-red."
+   ],
+   "perspectives": [],
+   "one_view": "That atoms give out light of fixed wavelengths when they drop between energy steps was shown by Niels Bohr in 1913 and has been confirmed since.",
+   "art": "An atom drawn beside a short ladder, with a dot falling from the second rung to the first and a small wavy arrow of light leaving.",
+   "context": "This card explains where light comes from: excited atoms dropping to a lower energy, each at its own moment."
+  },
+  {
+   "concept": "A passing light wave can make an excited atom give out an exact copy of itself",
+   "status": "defined",
+   "definition": "If light of the right wavelength passes an excited atom, the atom drops at once and gives out a second wave. The new wave has the same wavelength, the same direction and is in step with the first. This is called stimulated emission.",
+   "description": "An excited atom does not have to drop at its own moment. In 1917 Albert Einstein worked out a second way. Suppose a light wave passes an excited atom, and the wave has exactly the wavelength that the atom would give out. Then the wave can trigger the atom to drop at that instant. The atom's light joins the passing wave as a perfect copy. One wave went in, and two leave, in step. If those two pass two more excited atoms, four leave. This copying is the heart of a laser. Einstein found it on paper. For more than thirty years, nobody saw a use for it.",
+   "examples": [
+    "One wave that is copied at each of 20 excited atoms in a row becomes more than ten lakh waves, all in step.",
+    "In a lamp this copying hardly happens, because almost all the atoms are in the low-energy state and absorb passing light instead."
+   ],
+   "perspectives": [
+    {
+     "who": "Satyendra Nath Bose, at Dhaka University, in 1924",
+     "explanation": "Bose found a new way of counting the smallest portions of light, in which the portions cannot be told apart and tend to gather in the same state. He sent his paper to Einstein, who had it published. Particles that behave this way are now called bosons, after him. Their gathering is why copied light joins the wave so exactly."
+    }
+   ],
+   "art": "One wave arriving at an excited atom from the left and two identical waves, crest above crest, leaving on the right, with the atom's dot now on the lower rung.",
+   "context": "This card explains stimulated emission: light of the right wavelength makes an excited atom add an exact copy to the passing wave."
+  },
+  {
+   "concept": "Copying wins only when more atoms are excited than not, so a laser must be pumped",
+   "status": "defined",
+   "definition": "Pumping means feeding energy into the atoms of a laser so that most of them are excited at the same time.",
+   "description": "There is a difficulty. An atom on the low step does the opposite of copying. It absorbs the passing wave and is lifted up. Left alone, nearly all atoms sit on the low step. So in ordinary matter, light loses more waves than it gains. To make the gains win, more than half of the atoms must be excited at once. That takes a steady supply of energy from outside, and this is called pumping. The first laser was pumped by a bright flash lamp. The tiny lasers in disc players and scanners are pumped by an electric current. Stop the pumping, and the laser stops at once.",
+   "examples": [
+    "A laser is never more than a way of changing other energy into orderly light. Most lasers turn less than half of the energy they are given into the beam, and the rest becomes heat.",
+    "Large cutting lasers need cooling water to carry that heat away."
+   ],
+   "perspectives": [],
+   "one_view": "The need for pumping follows from measured facts about how atoms absorb and give out light, and is agreed.",
+   "art": "Two rows of atoms on ladders: in the first row most dots are on the bottom rung and a wave shrinks as it passes, in the second most are on the top rung and the wave grows.",
+   "context": "This card explains why a laser needs a constant supply of energy: most of its atoms must be kept excited for copying to beat absorbing."
+  },
+  {
+   "concept": "Two mirrors turn the copying into a beam",
+   "status": "defined",
+   "definition": "A laser is a pumped material between two facing mirrors. Light that runs straight between the mirrors is copied again and again, and a part of it leaves through one mirror as the beam.",
+   "description": "Put the pumped atoms between two mirrors that face each other. One atom drops by chance and sends out a wave. If that wave happens to run straight along the line between the mirrors, it is copied as it goes. It reaches a mirror and comes back, and is copied again. It crosses thousands of times, growing all the while. Waves that set off at any slant miss the mirrors and are lost. One of the mirrors lets a small part of the light through. That part is the laser beam. The word laser is made from the first letters of 'light amplification by stimulated emission of radiation'. To amplify is to make stronger.",
+   "examples": [
+    "The first laser, built by Theodore Maiman in California in May 1960, was a rod of pink ruby the size of a fingertip, with silvered ends for mirrors and a flash lamp coiled round it.",
+    "In 1964 C. Kumar N. Patel, who was born in Baramati in Maharashtra, built the carbon dioxide laser, which is still used to cut and weld."
+   ],
+   "perspectives": [],
+   "one_view": "How the two mirrors select and build up the light is the working design of every laser and is agreed.",
+   "art": "A cut-away laser: a rod of glowing atoms between a full mirror and a part-mirror, arrows bouncing back and forth along the rod, slanted arrows escaping through the sides, and a thin beam leaving through the part-mirror.",
+   "context": "This card completes the working of a laser: pumped atoms between two mirrors build up one wave and let a part of it out as a beam."
+  },
+  {
+   "concept": "Laser light differs from torchlight in three ways: one colour, in step, one direction",
+   "status": "defined",
+   "definition": "Laser light has almost a single wavelength, its waves are in step, and it travels almost entirely in one direction.",
+   "description": "Each of the three differences comes from the way the light was made. Every wave is a copy of the first, so all have one wavelength. Every copy joined in step, so the light is coherent. Only waves running straight between the mirrors grew, so the beam goes one way and hardly spreads. A torch can be given any one of these, but only by throwing light away with filters and tubes. A laser makes all of its light this way from the start. That is why a weak laser does what a strong torch cannot. A lens can also gather laser light into a point about as small as its own wavelength.",
+   "examples": [
+    "Scientists fire laser beams at mirrors that astronauts and landers have left on the Moon, about 3,84,000 kilometres away. The beam is only a few kilometres wide when it arrives.",
+    "A torch beam aimed at the Moon would be far wider than the Moon long before it got there."
+   ],
+   "perspectives": [],
+   "one_view": "The three properties of laser light are measured and agreed.",
+   "art": "A torch beam shown as a widening fan of mixed-colour, out-of-step waves, beside a laser beam shown as a thin straight bundle of identical red waves with crests lined up.",
+   "context": "This card gathers the three things that make laser light special, each of which a later card puts to use."
+  },
+  {
+   "concept": "A weak laser can still harm an eye, because its light stays together",
+   "status": "defined",
+   "definition": "The lens of the eye gathers a laser beam onto one tiny point at the back of the eye. All the beam's energy lands on that point and can burn it.",
+   "description": "The eye has a lens at the front and a sheet of light-sensing cells at the back, called the retina. When torchlight enters, the lens spreads it over a wide patch of the retina. When a laser beam enters, the lens brings the whole beam to a point far smaller than a full stop. The cells at that point can be burnt before a person has time to blink, and they do not grow back. So the rules are firm. Nobody looks into a laser. Nobody points one at a person, another animal, a vehicle or an aircraft. In this lesson no child holds a laser at all.",
+   "examples": [
+    "A common laser pointer gives out about one thousandth of a watt. A phone torch gives out a hundred times as much light or more, and is safe to glance at because its light spreads.",
+    "Pointing a laser at an aircraft is against the law in many countries, because it can dazzle the pilot."
+   ],
+   "perspectives": [],
+   "one_view": "Eye injury from laser beams is recorded by eye doctors and the cause is agreed.",
+   "art": "Two cut-away eyes: torchlight entering and spreading over a wide area of the retina, and a laser beam entering and meeting at one tiny point, marked with a warning sign.",
+   "context": "This card explains why even a small laser is dangerous to eyes, and gives the safety rules."
+  },
+  {
+   "concept": "Timing the echo of a laser flash measures distance",
+   "status": "defined",
+   "definition": "Light travels at a known speed, about 3 lakh kilometres each second. If a flash of laser light is sent to a thing and the time for it to return is measured, the distance can be worked out.",
+   "description": "The first use comes from the narrow beam. A short flash is sent to a distant thing, and a sensor waits for the light that bounces back. Half the travel time, multiplied by the speed of light, is the distance. A flash sent to the Moon returns in about two and a half seconds. From this, scientists know the Moon's distance to within a few centimetres. They have found that the Moon moves away from the Earth by about 3.8 centimetres each year. The same method, called lidar, is carried on aircraft to map the ground with lakhs of flashes each second.",
+   "examples": [
+    "In 2023 the Vikram lander of India's Chandrayaan-3 carried a small panel of mirrors to the Moon. In December 2023 a spacecraft in orbit round the Moon bounced laser light off it.",
+    "In 2018 lidar flown over the forests of Guatemala showed the remains of more than 60,000 buildings of the Maya people, hidden under the trees."
+   ],
+   "perspectives": [],
+   "one_view": "Measuring distance by timing light is a direct use of the measured speed of light and is agreed.",
+   "art": "A laser on Earth sending a dotted flash to a small mirror panel on the Moon and the flash returning, with a stopwatch reading two and a half seconds.",
+   "context": "This card shows how a laser's narrow beam measures distance, from a room to the Moon."
+  },
+  {
+   "concept": "In shops, a laser reads the bars of a barcode",
+   "status": "defined",
+   "definition": "A barcode is a number written as dark and light bars. A scanner sweeps a spot of light across the bars and reads the pattern of light that bounces back.",
+   "description": "Look at the back of a biscuit packet. The row of black and white bars is a number, written so that a machine can read it. A laser scanner sweeps a small red spot across the bars many times each second. White bars reflect the light, and black bars absorb it. A sensor turns the flicker of reflected light into the number, and the shop's computer looks up the price. A laser suits the job because its spot stays small at any distance, so the packet can be held near or far. Many newer scanners, and all phones, use a camera to take a picture of the bars instead.",
+   "examples": [
+    "The first barcode scanned in a shop was on a pack of chewing gum, in Ohio in the United States, on 26 June 1974.",
+    "The last digit of a barcode is a check digit, worked out from the others, so the scanner knows if it has misread."
+   ],
+   "perspectives": [],
+   "one_view": "How a barcode scanner works is an engineering design and is not in dispute.",
+   "art": "A red line of laser light crossing the barcode on a biscuit packet, and below it a graph of high and low reflected light matching the white and black bars.",
+   "context": "This card explains how the scanner at a shop counter uses a small, steady laser spot to read a barcode."
+  },
+  {
+   "concept": "In a music disc, a laser reads tiny pits by making its own waves cancel",
+   "status": "defined",
+   "definition": "A compact disc stores sound as a long spiral of tiny pits. A laser spot follows the spiral, and the reflected light dims each time it crosses the edge of a pit.",
+   "description": "The second use needs light that is in step. A compact disc has a spiral track about 5 kilometres long, wound into a disc you can hold in one hand. Along the track are pits, each about half a thousandth of a millimetre wide. The depth of a pit is a quarter of the laser's wavelength. Light that bounces from the pit travels half a wavelength further than light from the flat beside it. So the two are exactly out of step, and they cancel. The sensor sees the light dim. The pattern of bright and dim is a long number, and the player turns the number back into sound.",
+   "examples": [
+    "A compact disc is read with infrared light of 780 nanometres and holds about 80 minutes of music.",
+    "A Blu-ray disc is read with violet light of 405 nanometres. A shorter wavelength can be gathered into a smaller spot, so the pits can be smaller, and the disc holds about 35 times as much."
+   ],
+   "perspectives": [],
+   "one_view": "The way optical discs store and read data is an engineering design and is not in dispute.",
+   "art": "A greatly enlarged strip of disc showing a row of pits, a laser spot crossing a pit edge, and two reflected waves drawn exactly out of step.",
+   "context": "This card explains how a disc player reads music with a laser, using waves that cancel at the edge of each pit."
+  },
+  {
+   "concept": "In surgery, a laser cuts and seals with light",
+   "status": "defined",
+   "definition": "Body tissue absorbs laser light of a chosen wavelength and heats up in a spot much smaller than a knife tip. A surgeon uses this to cut, to remove or to seal.",
+   "description": "The third use needs both the single colour and the tiny spot. Different parts of the body absorb different wavelengths. A surgeon chooses a wavelength that the target absorbs and the parts around it let through. To treat the retina, laser light is shone through the clear front of the eye, which is not harmed. It makes tiny burns that seal leaking blood vessels in people with diabetes. To correct eyesight, an ultraviolet laser removes thin layers from the cornea, the clear window at the front of the eye, and changes its curve. A laser also closes small blood vessels as it cuts, so there is less bleeding.",
+   "examples": [
+    "In 1981 Rangaswamy Srinivasan, who was born in Madras and studied there, found with Samuel Blum and James Wynne that an ultraviolet laser removes living tissue cleanly without burning what lies beside it. Sight-correcting surgery grew from that finding.",
+    "Patricia Bath, an eye surgeon in the United States, invented a laser tool for removing cataracts, the clouding of the lens of the eye. Her patent of 1988 was the first medical patent given to a Black woman doctor in that country."
+   ],
+   "perspectives": [],
+   "one_view": "The medical uses named here are standard treatments, tested in many trials.",
+   "art": "An eye surgeon, a woman, looking through an instrument at a patient's eye, with a thin beam drawn passing through the front of the eye to a point on the retina.",
+   "context": "This card explains how surgeons use a laser's exact colour and tiny spot to cut and seal, especially in the eye."
+  },
+  {
+   "concept": "Squeezing laser light into a very short flash makes it strong enough to cut steel",
+   "status": "defined",
+   "definition": "Power is how fast energy is delivered. The same energy delivered in a shorter time is a higher power.",
+   "description": "A laser can be made stronger by pumping it harder. There is a second way, which is to deliver the light in a shorter time. The energy of one clap of the hands, pressed into a millionth of a millionth of a second, is for that instant stronger than a power station. Very short flashes can drill and cut without heating the material around the cut. In factories, lasers cut steel sheet for cars and mark dates on bottles. In offices, a laser printer uses a beam to draw each page on a drum, and black powder sticks where the beam has drawn.",
+   "examples": [
+    "In 1985 Donna Strickland, then a student in the United States, and her teacher Gérard Mourou found how to make very short, very strong flashes without destroying the laser. They stretched each flash out, made it stronger, and then squeezed it short again. They shared the Nobel Prize in Physics in 2018.",
+    "Strickland was the third woman to win that prize, after Marie Curie in 1903 and Maria Goeppert Mayer in 1963."
+   ],
+   "perspectives": [],
+   "one_view": "The link between energy, time and power is a definition, and short-pulse lasers are working machines.",
+   "art": "Two blocks of the same area on a graph, one long and low, one very narrow and very tall, labelled 'same energy', beside a laser head cutting a curve in a steel sheet.",
+   "context": "This card explains how the same light energy becomes far more powerful when it is packed into a shorter flash, and what factories and printers do with it."
+  },
+  {
+   "concept": "A laser can also cool atoms, and hold a living cell",
+   "status": "defined",
+   "definition": "Light gives a very small push to whatever it strikes. With laser light of an exactly chosen wavelength, that push can slow atoms down or hold a tiny thing in place.",
+   "description": "Lasers that burn and cut make it seem that a laser is always hot. The opposite can be true. The temperature of a gas is the speed of its atoms. Laser light pushes gently on atoms. If the wavelength is chosen with care, only the atoms moving towards the beam absorb the light and are slowed. With beams from six sides, a cloud of atoms can be slowed almost to a stop. That makes it one of the coldest things in the universe, within a millionth of a degree of the lowest temperature there can be. The same gentle push can hold one living cell at the bright centre of a beam.",
+   "examples": [
+    "Steven Chu, Claude Cohen-Tannoudji and William Phillips shared the Nobel Prize in 1997 for cooling atoms with laser light.",
+    "In 1987 Arthur Ashkin held single living bacteria in a laser beam and moved them about. The bacteria stayed alive and went on dividing."
+   ],
+   "perspectives": [],
+   "one_view": "Laser cooling and trapping are measured results used in atomic clocks and biology laboratories.",
+   "art": "A small cloud of atoms at the meeting point of six laser beams with a thermometer reading close to the lowest mark, and beside it a single bacterium held in the bright centre of a beam.",
+   "context": "This card shows that laser light can push gently enough to cool atoms and to hold a living cell, which pushes against the idea that lasers only heat."
+  },
+  {
+   "concept": "Lasers were in the sky before people built one",
+   "status": "defined",
+   "definition": "A maser is a laser that works with microwaves, which are waves of the light family much longer than those we see. Natural masers and natural lasers exist in space.",
+   "description": "We call the laser an invention. Yet in 1965 astronomers in California picked up very strong microwaves of one exact wavelength from gas clouds where stars are forming. The source was too bright and too pure to be ordinary heat. The clouds turned out to be natural masers. Light from young stars pumps the molecules, and a wave crossing the huge cloud is copied all along its path. In 1981 Michael Mumma and his team found the air of Mars doing the same with infrared light, pumped by the Sun. These have no mirrors and no narrow beam, but the copying is real.",
+   "examples": [
+    "Radio astronomers use natural masers as markers to measure the distances and speeds of faraway clouds and galaxies.",
+    "Venus has a natural infrared laser in the upper air as well."
+   ],
+   "perspectives": [
+    {
+     "who": "Engineers and historians of technology",
+     "explanation": "A laser with mirrors and a beam is a made thing. Nature never built one, so 'invention' is the right word."
+    },
+    {
+     "who": "Astronomers who study natural masers",
+     "explanation": "The copying of light by excited matter was there for billions of years. People discovered it and then learned to arrange it. On this view the line between inventing and discovering is not sharp."
+    }
+   ],
+   "art": "A glowing gas cloud with a young star inside and a single wave growing as it crosses the cloud towards a radio dish on Earth, with Mars shown small in a corner giving off a faint infrared glow.",
+   "context": "This card shows that the copying of light happens naturally in space, and asks if the laser was invented or discovered."
+  },
+  {
+   "concept": "Who invented the laser? Three answers, and a fight that lasted thirty years",
+   "status": "debated",
+   "definition": "Several people had the ideas behind the laser at about the same time. Courts and historians have not agreed on a single inventor.",
+   "description": "In 1954 Charles Townes and his students in New York built the first maser. In Moscow, Nikolay Basov and Aleksandr Prokhorov had worked out the same idea. In 1957 Gordon Gould, a student at Townes's university, wrote a design for a light version in his notebook, and coined the word laser. In 1958 Townes and Arthur Schawlow published their own design. In 1960 Theodore Maiman built the first one that worked. Gould had not applied for a patent in time. He fought in the courts for about thirty years and won in the end.",
+   "examples": [
+    "Maiman's report was turned down by one physics journal before a shorter version was printed in Nature in August 1960.",
+    "Ali Javan, a physicist born in Tehran, built the first laser that used a gas and gave a steady beam, in December 1960."
+   ],
+   "perspectives": [
+    {
+     "who": "The Nobel committee, in 1964",
+     "explanation": "The prize went to Townes, Basov and Prokhorov for the idea and the maser. Neither Gould nor Maiman was included."
+    },
+    {
+     "who": "United States patent courts, from 1977 to 1987",
+     "explanation": "The courts accepted Gould's dated notebook and gave him patents covering most lasers then being sold."
+    },
+    {
+     "who": "Many working physicists",
+     "explanation": "Maiman made the first laser that gave light, with a design that the leading groups had said could not work. On this view the builder is the inventor."
+    }
+   ],
+   "art": "Three desks side by side: a notebook page with the word LASER and a stamp, a printed physics paper, and a small ruby rod inside a coiled flash lamp.",
+   "context": "This card tells the argument over who invented the laser, which shows that a discovery often has several makers."
+  },
+  {
+   "concept": "Can lasers start the reaction that powers the Sun? It has been done once, and its future is argued over",
+   "status": "debated",
+   "definition": "Fusion is the joining of very light atoms, which gives out energy. The Sun shines by fusion. Very strong lasers can squeeze a tiny pellet hard enough to start it.",
+   "description": "The strongest lasers are used to try something the Sun does. At a laboratory in California, 192 laser beams strike a fuel pellet the size of a peppercorn from all sides at once. In December 2022, for the first time, the pellet gave out more energy than the laser light that struck it: about 3 units out for every 2 units in. That was a real first. But the lasers themselves drew about a hundred times more electricity than the pellet gave back. So this is a long way from a power station.",
+   "examples": [
+    "The Sun squeezes its fuel with its own enormous gravity. On Earth the squeeze must come from lasers or from strong magnets."
+   ],
+   "perspectives": [
+    {
+     "who": "The team at the National Ignition Facility and supporters of laser fusion",
+     "explanation": "The hardest step was to show that the fuel can be lit at all. Better lasers, which waste far less electricity, already exist. A power station is a matter of engineering and time."
+    },
+    {
+     "who": "Critics, among them physicists who work on fusion with magnets",
+     "explanation": "A power station would have to light about ten pellets every second, day and night, with pellets that cost almost nothing. The laboratory fires about once a day. They doubt that this gap can be closed at a price anyone would pay."
+    }
+   ],
+   "art": "A tiny pellet at the centre of a large round chamber with many laser beams meeting on it from all sides, and beside it a small Sun for comparison.",
+   "context": "This card describes the use of giant lasers to start fusion, and gives both sides of the argument about its future."
+  },
+  {
+   "concept": "Light is a wave, and light also arrives in separate portions. Nobody has a final picture of both together",
+   "status": "idea",
+   "definition": "Light spreads and interferes as a wave. Light is also given out and taken in only in whole portions, called photons. Science can predict both and has no agreed picture of what light is underneath.",
+   "description": "This lesson has spoken of light as waves. But an atom gives out light in one whole portion at a time, and a sensor receives it in whole portions, never half of one. These portions are called photons. A laser beam can be described as a vast number of photons that all share one state. So is light a wave or a stream of portions? Every test gives a clear result. Tests for waves find waves. Tests that count portions find portions. The mathematics of quantum physics predicts both correctly. What light is like when nobody is measuring is not agreed.",
+   "examples": [
+    "A laser made so dim that it sends one photon at a time still builds up a pattern of bright and dark bands, dot by dot.",
+    "In physics, 'measuring' means meeting any detector, such as a sensor. It does not mean being looked at by a mind."
+   ],
+   "perspectives": [
+    {
+     "who": "Niels Bohr and the Copenhagen school, from 1927",
+     "explanation": "Wave and particle are two pictures that we need for two kinds of test. Neither is the whole truth, and we should not ask what light is apart from a test."
+    },
+    {
+     "who": "Louis de Broglie in 1927 and David Bohm in 1952",
+     "explanation": "There are real particles, and each is guided by a real wave. This gives the same predictions and is held by a minority of physicists."
+    },
+    {
+     "who": "The Vaisheshika school of Indian philosophy",
+     "explanation": "Its thinkers treated light as a form of tejas, one of the basic substances, made of very small parts that move very fast. This was reasoning and not experiment, and it is one of the old particle views of light."
+    }
+   ],
+   "art": "A screen on which single dots of light have built up into bright and dark bands, with a wave drawn faintly behind the bands.",
+   "context": "This card says honestly that light behaves as a wave and as separate portions, and that science has no agreed picture of what lies underneath."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Laser beams have detected ripples in space itself, caused by black holes that collided far away.",
+   "evidence": "On 14 September 2015, two detectors in the United States, each with laser beams running along two arms 4 kilometres long, recorded the same tiny change within a hundredth of a second of each other. The arms had changed length by far less than the width of an atom. A third detector of this kind is being built in Hingoli district, Maharashtra."
+  },
+  {
+   "text": "A hologram is a picture that records the full shape of light waves from an object, and it needs coherent light to make.",
+   "evidence": "Dennis Gabor worked out the idea in 1947, before lasers existed, and could make only poor ones. Once lasers arrived, Emmett Leith and Juris Upatnieks in the United States and Yuri Denisyuk in Russia made clear three-dimensional holograms in the early 1960s. The shiny security stickers on bank cards and medicine packs are a simple kind."
+  },
+  {
+   "text": "A single living cell can be made to give out laser light.",
+   "evidence": "In 2011 Malte Gather and Seok-Hyun Yun placed one living cell, which had been given the means to make a green glowing protein, between two tiny mirrors. Pumped with flashes of blue light, the cell gave out green laser light and stayed alive."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "A maser or a laser cannot work, because nature does not allow waves to be kept so exactly in step.",
+   "who": "Several senior physicists in the early 1950s. Charles Townes wrote that two of his seniors at Columbia University, Isidor Rabi and Polykarp Kusch, asked him to stop wasting the department's money.",
+   "for": "In quantum physics there are limits on how exactly some pairs of quantities can be known together. It seemed that these limits would stop a large group of molecules from acting as one.",
+   "against": "Townes's maser worked in 1954. The limits apply to single particles in a way that does not forbid a great many acting together.",
+   "status": "rejected",
+   "context": "This view was held by respected scientists and was shown wrong by building the thing. It is a reminder that expert opinion is tested by experiment."
+  },
+  {
+   "claim": "Shining weak laser light on the body speeds up healing.",
+   "who": "Endre Mester in Budapest, from 1967, and many clinics today",
+   "for": "Mester found that hair grew back faster on shaved mice under weak laser light. Some careful trials since have found that it eases mouth sores in people having cancer treatment.",
+   "against": "For most other uses the trials are small, differ in dose and wavelength, and give mixed results. How weak light would act on cells is not fully worked out.",
+   "status": "debated",
+   "context": "Lasers used to cut and seal are proven. The use of weak laser light as a healing lamp is still being tested, and sellers often claim more than the evidence shows."
+  },
+  {
+   "claim": "Lasers on Earth could push tiny spacecraft to another star within a human lifetime.",
+   "who": "Philip Lubin, a physicist in California, and the Breakthrough Starshot project announced in 2016",
+   "for": "Light pushes on what it strikes. A very strong laser shining on a very light, mirror-like sail weighing about a gram could, by the sums, bring it to a fifth of the speed of light.",
+   "against": "The laser would need the power of many power stations and would cost a great deal. The sail must survive the beam without melting, and nobody knows how such a small craft would send pictures home.",
+   "status": "minority",
+   "context": "The physics is sound and the engineering is far beyond what exists. It is here to show how far the idea of a narrow beam can be stretched."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A laser gives out less light than a torch and can do far more with it. What does that say about the difference between how much there is of something and how it is arranged?",
+   "kind": "deep",
+   "hint": "Think of a crowd and a team with the same number of people."
+  },
+  {
+   "q": "In a laser, each atom's light is an exact copy of the wave that passed. Is that atom's light its own?",
+   "kind": "deep",
+   "hint": "Ask what the atom gave, and what the passing wave gave."
+  },
+  {
+   "q": "Natural masers were shining in space for billions of years. Was the laser invented, or discovered?",
+   "kind": "big",
+   "hint": "Decide what you would call the first fire that a person lit on purpose."
+  },
+  {
+   "q": "Light added to light can make darkness. Where has the light gone?",
+   "kind": "deep",
+   "hint": "Look at a soap bubble. Where one colour is missing from the reflection, check what passes through to the other side."
+  },
+  {
+   "q": "Einstein worked out stimulated emission in 1917, and no laser was built until 1960. Why might a true idea wait more than forty years?",
+   "kind": "big",
+   "hint": "Think about what has to exist around an idea before it can be used: tools, needs and people who believe it."
+  },
+  {
+   "q": "The same laser light can repair an eye and blind an eye. Is a tool good or bad, or is that question about something else?",
+   "kind": "big",
+   "hint": "List what differs between the two cases, and what stays the same."
+  },
+  {
+   "q": "When a great many waves are in step, they act as one large wave. Are they then many things, or one thing?",
+   "kind": "deep",
+   "hint": "Try the same question on a marching band, and on the cells of your heart."
+  },
+  {
+   "q": "Tests for waves find that light is a wave, and tests for portions find portions. Does the kind of question we ask help to decide the kind of answer we get?",
+   "kind": "deep",
+   "hint": "Think about asking a friend 'how tall are you?' and 'how kind are you?'. Is the friend changed by the question, or only measured differently?"
+  }
+ ],
+ "story": {
+  "title": "The Finest Finger",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Kozhikode, Kerala. Nadira teacher, Devika and Sameer are imagined. What is real: Braille dots are about two and a half millimetres apart, and Bharati Braille is used for Malayalam and other Indian languages. A compact disc's pits are about half a thousandth of a millimetre wide. The disc is read by infrared laser light gathered into a tiny spot, and the reflected light dims at each pit edge because the waves cancel. Nobody in the story opens a disc player or switches on a laser.",
+  "text": [
+   "Devika, who was nine, found the disc at the back of a drawer. It was silver on one side, and when she tilted it, rainbows slid across it. 'Old film songs', said the faded writing on the other side.",
+   "She took it next door to Nadira teacher, who taught music and Braille, and who had been blind since she was born. Sameer, who was eleven, was already there for his harmonium lesson.",
+   "'Teacher, how can songs be inside a plate? There is nothing on it. It is smooth.'",
+   "Nadira teacher ran her thumb across the silver side. 'Smooth to my thumb,' she agreed. 'Now give me that book.'",
+   "It was a Braille book in Malayalam. She laid Devika's whole palm flat on the page. 'Read.'",
+   "'I can feel that it is bumpy. I cannot feel any letters.'",
+   "'Now one fingertip.'",
+   "Devika slid one fingertip along the line. This time she felt them. Two dots, then a gap, then three dots in a corner shape.",
+   "'A palm touches twenty dots at once and mixes them up,' said Nadira teacher. 'A fingertip is small enough to touch one letter at a time. The dots are about two and a half millimetres apart, because a fingertip cannot read anything finer. If I had fingers as fine as needles, my books could be the size of postage stamps.'",
+   "Sameer was turning the disc in the light. 'So the disc has dots too. Only smaller.'",
+   "'Pits,' said Nadira teacher. 'I asked the man who repairs players. Each pit is half a thousandth of a millimetre wide. Two thousand of them, side by side, in the width of one Braille dot.'",
+   "'Then what finger is fine enough to read them?' asked Devika.",
+   "'What do you think?'",
+   "'Light,' said Sameer. 'There is a little lamp in the player.'",
+   "'Would a torch do?' asked Nadira teacher. 'You have told me what torchlight does. It spreads. It would land on ten thousand pits at once.'",
+   "'Like my palm,' said Devika.",
+   "'Like your palm. So the player needs light that can be gathered into a point as small as one pit. Sameer, come to the harmonium. Press all the keys you can with both arms.'",
+   "He did. The room filled with a thick, sour roar.",
+   "'That is a torch,' she said. 'Every note at once. Now one key only, and hold it.'",
+   "One clear note. It seemed to stand in the air like a pole.",
+   "'People tell me that white light is every colour at once, and that a colour is to light what a pitch is to sound. I have never seen red. But I know one note from a roar. The repair man says a lens cannot gather mixed light to one point, because each colour bends a little differently, and a blur is left. One colour alone can be brought to a point. So the player uses light of one colour. One note.'",
+   "'A laser,' said Sameer.",
+   "'A laser. And there is a second thing, which I like even more.' She took two small bells from the shelf, the same size, and rang them together. The sound swelled and faded, swelled and faded, in slow beats. 'These two are a tiny bit apart in pitch. Their waves drift in and out of step. When they are in step, loud. When they are out of step, they cancel, and you hear the dip. In the player, light that bounces from a pit and light that bounces from the flat beside it are set to be exactly out of step. They cancel. The player feels a dip of darkness at every pit edge. That only works because the laser's waves keep in step with each other, the way one bell keeps in step with itself.'",
+   "Devika looked at the disc, and then at the Braille page. 'So the player is reading in the dark. Inside a shut box. The way you do.'",
+   "Nadira teacher laughed. 'People say to me, how sad, you read without seeing. I say, reading never needed seeing. Reading needs a pattern, and a touch fine enough and steady enough to follow it. My fingertip is one such touch. That beam is another.'",
+   "'And the beep at the shop,' said Sameer suddenly. 'The red line that goes over the stripes on the packet. That is a touch too.'",
+   "'I have heard that beep a thousand times,' said Nadira teacher. 'I always wondered what it was feeling.'",
+   "Devika put her fingertip back on the page and moved it slowly along the line. Two dots. A gap. Three dots. She wondered what it was like to be a point of light, running along five kilometres of pits in the dark, feeling every one. Could it be like anything at all?"
+  ],
+  "epiphany": "Reading a Braille page, a barcode and a music disc are one act: an orderly touch following a pattern. A palm cannot read Braille and a torch cannot read a disc, for the same reason. Each is a jumble that covers too much at once. The laser is light made fine and steady enough to feel one pit.",
+  "ask": [
+   "Nadira teacher says that reading never needed seeing. What does reading need?",
+   "She has never seen red, yet she understood 'one colour' through one note. Did she understand the same thing as someone who sees?",
+   "A fingertip that reads belongs to someone who feels the dots. The laser spot follows the pits just as exactly. What would you need to know before you could say if that is like anything for the light or the player?"
+  ],
+  "art": [
+   "A girl holding a silver disc that shows rainbow reflections, standing at the door of a room where a woman sits beside a harmonium with a Braille book on her lap.",
+   "A child's single fingertip on a line of raised Braille dots, and beside it, greatly enlarged, a point of light on a line of pits.",
+   "A boy pressing one key of a harmonium with one finger while the woman holds up two small bells."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "Until the 1950s, physicists took it for granted that light from any source is a jumble, because every lamp and star they knew was one. Making waves keep in step was something done only with radio. In 1917 Albert Einstein had shown on paper that light can make an excited atom give out a copy of itself, and for decades this was treated as a small detail. One morning in 1951, sitting on a park bench in Washington, Charles Townes saw how to use it. Senior colleagues told him it would not work. In 1954 he and his students James Gordon and Herbert Zeiger ran the first maser, with microwaves. Nikolay Basov and Aleksandr Prokhorov in Moscow had reached the idea separately. The race to do the same with visible light was won on 16 May 1960 by Theodore Maiman, with a ruby rod that the leading groups had ruled out. For some years the laser was called a solution looking for a problem. Then came surgery in the 1960s, the barcode scanner in 1974 and the music disc in 1982.",
+  "who": "Albert Einstein, Charles Townes, James Gordon, Herbert Zeiger, Nikolay Basov, Aleksandr Prokhorov, Gordon Gould, Theodore Maiman",
+  "when": "1917 to 1960",
+  "wrong_idea": "Light is always a jumble of waves, and waves as short as light can never be kept in step. It was believable because every lamp, flame and star gives jumbled light. The working maser and then the ruby laser showed otherwise."
+ },
+ "roots": {
+  "context": "You have learned how a laser puts light waves in step. Now we ask what light in step tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Spreading Spot Test, a tube made the torch's patch smaller and a wrapper made it one colour. Each time, the patch also grew dimmer, because the tube and the wrapper only took light away. A laser gives out far less light than your torch. Its light can still read a disc, because every wave has the same length, the same direction and the same step. So what a laser changes is how the light is arranged, and the amount of light matters much less.",
+   "habit": "We rank things by how much there is: a stronger lamp, a bigger crowd, a louder sound. We treat 'more' as the same as 'more able'. The laser shows that what a thing can do depends on how its parts are arranged with each other.",
+   "evidence": "The torch patch should get dimmer with each tube and each wrapper, and still spread. A laser pointer gives out about a hundred times less light than a phone torch, and its spot stays small across a room."
+  },
+  "three": {
+   "who_am_i": "Your heart is made of a vast number of muscle cells. A heart cell alone in a dish beats to their own rhythm. In your chest they beat in step, and that makes one heartbeat. What you call 'my heartbeat' is the being-in-step of many cells, and it is not found in any one of them.",
+   "what_is_life": "A living body and the same atoms scattered as dust hold the same matter. The difference is arrangement, kept up every moment by a supply of energy, the way a laser is kept going by pumping. When the supply stops, the order goes. Life is order that must be fed.",
+   "what_is_this_world": "The light of a lamp and the light of a laser are the same light. Natural lasers shine in clouds between the stars. So order is not something people forced onto a jumbled world. The world can fall into step by its own rules, and people learned how from the world."
+  },
+  "thread": "A laser adds no new kind of light. It takes light that would have gone out as a jumble and lets each wave join the wave already passing. The result can do things that no amount of jumbled light can. This is true of many things: the same bricks are a heap or a house, and the same voices are a noise or a song. Consciousness is the ground from which every wave and every atom arises, and where the many move as one, that single ground shows a little more plainly. Many scientists would stop before that last sentence, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Rig Veda 10.191, verses 2 to 4",
+    "teaching": "Come together, speak together, let your minds be of one accord. May your purpose be one and your hearts be joined, so that you may live well together.",
+    "link": "The hymn is addressed to people, asking them to act in step. The lesson's science shows what being in step does even for waves of light: the same light, united, reaches where scattered light cannot."
+   },
+   {
+    "source": "Aristotle, Metaphysics, Book 8, chapter 6",
+    "teaching": "Where a thing has parts and is not a mere heap, the whole is something besides the parts.",
+    "link": "Aristotle asks what makes many parts one thing. Laser light gives a clear case: nothing is in the beam but ordinary light waves, yet the beam has powers that come only from how the waves stand to each other."
+   },
+   {
+    "source": "Milindapanha, the dialogue of the chariot between the monk Nagasena and King Milinda",
+    "teaching": "Nagasena asks if the chariot is the wheels, the axle or the pole. It is none of these. 'Chariot' is a name used when the parts are put together in a certain way.",
+    "link": "This Buddhist text goes further than Aristotle and says the whole is only a name. On that view 'laser beam' names an arrangement of waves, and there is no extra thing called the beam. The lesson's science fits either reading, and does not choose between them."
+   }
+  ],
+  "science": [
+   {
+    "text": "Many separate things that each follow a simple rule can fall into step without a leader: atoms in a laser, pendulum clocks on one beam, the cells of a heart.",
+    "status": "settled"
+   },
+   {
+    "text": "What light is, apart from how it shows up in tests for waves and tests for separate portions, is not agreed.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalist scientists and philosophers",
+   "view": "Order in a laser is fully explained by the physics of atoms and light. Nothing more is shown by it. A heartbeat, a marching band and a laser are alike only in the loose sense that parts keep time, and it is a mistake to read a message about oneness into a likeness."
+  },
+  "practice": {
+   "title": "Falling into step",
+   "mins": 3,
+   "say": "Sit facing each other. Each of us taps one knee with one finger at our own speed, with eyes open, for a little while. Do not try to match. Now close your eyes and keep tapping, and only listen. Notice if our taps drift towards each other. Then rest your hand on your chest and feel your heartbeat, which is a great many cells keeping one time. Breathe in for four beats and out for four beats, three times.",
+   "kid": "Tap your knee slowly with one finger and listen to a clock or a fan in the room. Notice if your taps start to keep time with the sound. Then put your hand on your chest and feel your heartbeat. Breathe in for four beats and out for four beats, three times."
+  },
+  "ask": [
+   "Your heartbeat is found in no single heart cell. Where is it?",
+   "When you and a friend fall into step while walking, who decided the pace?",
+   "The same light can be a jumble or a beam. What in your own day is a jumble that could be put in step?"
+  ],
+  "art": "A row of scattered, mixed-colour waves on the left gradually lining up into one bundle of identical waves on the right, with a small beating heart drawn above the place where they join."
+ },
+ "open_questions": [
+  {
+   "q": "Can fusion started by lasers ever be a practical source of electricity?",
+   "why_open": "The fuel has been lit, once giving more energy than the light that struck it. A power station would need this many times a second with far less wasted electricity, and engineers disagree on whether that can be reached at a bearable cost."
+  },
+  {
+   "q": "What is light when nothing is measuring it?",
+   "why_open": "Quantum physics predicts every result of every test done so far. Physicists hold several different pictures of what is happening underneath, and no test yet devised tells the pictures apart."
+  },
+  {
+   "q": "Can a laser be built for gamma rays, the shortest waves of the light family?",
+   "why_open": "The shorter the wave, the harder it is to keep atoms excited and to make mirrors. X-ray lasers needed machines kilometres long. For gamma rays, nobody has found a workable way to pump or to reflect."
+  },
+  {
+   "q": "Does any living being make laser light without help?",
+   "why_open": "Many living beings make ordinary light, and a living cell has been made to give laser light in a laboratory with mirrors and a pump. No living being has been found doing so unaided, and it is not known if anything in biology forbids it."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: no age-gating, truthful, many views, say where science runs out, no laser in any child's hand"
+  ],
+  "science": [
+   "Standard school and first-year college optics: wavelength, interference, coherence, energy levels, stimulated emission, population inversion and the optical cavity",
+   "Albert Einstein, 'On the quantum theory of radiation', 1917",
+   "Charles Townes, How the Laser Happened: Adventures of a Scientist, 1999",
+   "T. H. Maiman, 'Stimulated optical radiation in ruby', Nature, 1960",
+   "Jeff Hecht, Beam: The Race to Make the Laser, 2005",
+   "R. Srinivasan, 'Ablation of polymers and biological tissue by ultraviolet lasers', Science, 1986",
+   "D. Strickland and G. Mourou, 'Compression of amplified chirped optical pulses', Optics Communications, 1985",
+   "A. Ashkin, J. Dziedzic and T. Yamane, 'Optical trapping and manipulation of single cells using infrared laser beams', Nature, 1987",
+   "M. J. Mumma and others, 'Discovery of natural gain amplification in the 10-micrometer carbon dioxide laser bands on Mars', Science, 1981",
+   "M. C. Gather and S. H. Yun, 'Single-cell biological lasers', Nature Photonics, 2011",
+   "Lawrence Livermore National Laboratory reports on the National Ignition Facility result of 5 December 2022",
+   "NASA reports on lunar laser ranging and on the laser retroreflector carried by Chandrayaan-3"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. Nothing here has been tried by hand: the later writer must describe every result with 'should' or 'usually'. No laser of any kind is used in this lesson, by a child or by a grown-up: every hands-on part uses a torch or a phone torch, paper, wrappers, water and soap. Nobody opens a disc player, a printer or a scanner, because the laser inside can harm eyes. Never look at the Sun, including to see its colours: use the torch, or sunlight that has already fallen on a floor or wall. Do not shine the torch into anyone's eyes. No mains electricity, no flame. Never assume a family shape: the investigation needs one partner of any age to hold the torch or the ruler. If anyone is hurt, call 112.",
+  "main_investigation": "The Spreading Spot Test. In a dim room, the child shines a torch or phone torch straight at a plain wall from 50 centimetres, 1 metre and 2 metres, and measures the width of the bright patch each time. First the child guesses how wide the patch will be at 2 metres and says why. Then the child tries to make a small spot far away: with a paper tube about 20 centimetres long taped round the torch, then a tube about 40 centimetres long. The child guesses if the spot will be smaller, and if it will be brighter. Brightness is scored by laying sheets of plain paper over the patch on a table, one at a time, and counting how many sheets the glow can still be seen through from behind. Last, a red or green transparent sweet wrapper is held over the torch and the patch is scored again. Each measurement is made three times. The patch should about double in width when the distance doubles. The tubes should make it smaller with a sharper edge, and no brighter. The wrapper should make it one colour and dimmer. About 25 minutes. Backup if the patch has no clear edge: use a torch with a single LED, or mark the edge where a pencil's shadow can no longer be seen.",
+  "verify": [
+   "Spreading Spot Test with a phone torch and with a small hand torch: patch widths at 50 centimetres, 1 metre and 2 metres, the effect of 20 and 40 centimetre paper tubes, and whether the sheets-of-paper score is easy for a child to judge.",
+   "Typical laser pointer spot of 1 to 2 centimetres at 10 metres. Typical pointer power about one thousandth of a watt, and a phone torch giving a hundred times as much light or more.",
+   "Lighthouse range about 40 kilometres.",
+   "Wavelengths: red about 700, green about 530, violet about 400 nanometres. About 100 red wavelengths across a hair (hair about 0.07 millimetres).",
+   "Red LED range about 20 to 30 nanometres.",
+   "Huygens 1678 and Young 1801 on waves. Newton's 'Opticks', 1704. Huygens's two clocks, 1665.",
+   "Thrissur Pooram: more than two hundred drummers in the main ensemble.",
+   "Bohr, 1913. Einstein, 1917. Bose, Dhaka University, 1924.",
+   "Twenty doublings give more than ten lakh.",
+   "Maiman, May 1960, ruby rod about the size of a fingertip. C. K. N. Patel born in Baramati, carbon dioxide laser 1964.",
+   "Moon distance about 3,84,000 kilometres. Laser beam a few kilometres wide at the Moon. Round trip about two and a half seconds. Moon receding about 3.8 centimetres a year.",
+   "Chandrayaan-3's Vikram lander carried a laser mirror panel, and a lunar orbiter ranged to it in December 2023.",
+   "Guatemala lidar survey, 2018, more than 60,000 structures.",
+   "First barcode scan, 26 June 1974, chewing gum, Ohio.",
+   "Compact disc: track about 5 kilometres, pit width about half a thousandth of a millimetre, pit depth a quarter wavelength, 780 nanometres, about 80 minutes. Blu-ray 405 nanometres and about 35 times the capacity.",
+   "Laser treatment of the retina in diabetes, and ultraviolet laser reshaping of the cornea.",
+   "Rangaswamy Srinivasan born and educated in Madras, with Blum and Wynne, 1981. Patricia Bath's patent, 1988, and the 'first' claim.",
+   "Strickland and Mourou, 1985, Nobel Prize 2018. Strickland the third woman physics laureate after Curie (1903) and Goeppert Mayer (1963).",
+   "Laser cooling Nobel Prize 1997, and 'within a millionth of a degree'. Ashkin, 1987, living bacteria.",
+   "Natural masers found in 1965 by astronomers in California. Mumma and others, 1981, Mars. Venus as well.",
+   "Townes maser 1954 with Gordon and Zeiger. Basov and Prokhorov. Gould's notebook, 1957. Schawlow and Townes, 1958. Gould's court cases, 1977 to 1987. Nobel Prize 1964. Maiman's paper refused by one journal and printed in Nature, August 1960. Ali Javan born in Tehran, gas laser, December 1960.",
+   "Townes's own account of Rabi and Kusch, and of the park bench in Washington in 1951.",
+   "National Ignition Facility: 192 beams, December 2022, about 3 units out for 2 in, lasers drawing about a hundred times more electricity, about one shot a day.",
+   "De Broglie 1927 and Bohm 1952. The Vaisheshika view of light as fast-moving small parts of tejas: find the text and place before publishing, or soften.",
+   "Gravitational waves, 14 September 2015, 4 kilometre arms. LIGO-India site in Hingoli district.",
+   "Gabor 1947, Leith and Upatnieks, Denisyuk. Gather and Yun, 2011.",
+   "Endre Mester, 1967. Evidence for weak laser light and mouth sores in cancer treatment. Breakthrough Starshot, 2016, and Philip Lubin.",
+   "Heart muscle cells beat separately in a dish and in step when joined.",
+   "Rig Veda 10.191 verses 2 to 4, Aristotle's Metaphysics Book 8 chapter 6 and the chariot dialogue of the Milindapanha: check each paraphrase.",
+   "Story: Braille dot spacing about two and a half millimetres, Bharati Braille for Malayalam, a lens blurring mixed colours, and two bells of slightly different pitch giving slow beats."
+  ],
+  "flashcard_words": [
+   "beam", "wave", "crest", "trough", "wavelength", "nanometre", "white light", "filter", "absorb", "reflect", "interference", "in step", "coherent", "atom", "energy", "excited atom", "stimulated emission", "pumping", "amplify", "laser", "lens", "retina", "cornea", "cataract", "echo", "lidar", "barcode", "scanner", "sensor", "compact disc", "pit", "infrared", "ultraviolet", "power", "pulse", "maser", "microwave", "fusion", "photon", "hologram", "patent"
+  ]
+ }
+}

@@ -1,0 +1,639 @@
+{
+ "id": "sci.forces.how-toys-work.L4",
+ "title": "How things work: finding the rules inside toys that spin, balance, float and sink",
+ "level": 4,
+ "summary": {
+  "text": "A bottle packed with sand and a bottle full of water roll down the same slope. The sand bottle is heavier. Which one gets to the bottom first? In this lesson you test toys and home-made toys, changing one thing at a time, to find the rules that make them work. You find that a few rules about stored energy, spin, balance and density run every toy, and that the same rules run fish, submarines and planets.",
+  "art": "Two identical plastic bottles side by side at the top of a sloping board, one filled with sand and one with water, and a child crouching at the bottom to see which arrives first."
+ },
+ "intro": {
+  "hook": "Take two things that look the same from outside, such as two closed steel dabbas. Ask someone to put a spoon of rice in one while you look away. How many ways can you find out which one holds the rice, without opening either?",
+  "text": "You may have shaken them, weighed them in your hands, rolled them or spun them. Each time, you made the dabba move and read the answer from the movement. That is how people find out how things work. A toy is a good place to practise, because a toy does one thing clearly and nothing breaks if you try it a hundred times. Today you will test spinning, rolling, balancing and floating toys, and look for the rule behind each.",
+  "art": "Two identical closed steel dabbas on a floor, a child's hands about to roll one of them, and a question mark drawn over each lid."
+ },
+ "outcomes": [
+  "I can test a toy by changing one thing at a time and keeping everything else the same.",
+  "I can explain how a button spinner, a yo-yo and a pull-back car store energy and give it back.",
+  "I can predict which of two filled bottles rolls down a slope faster, and say why what is inside matters.",
+  "I can find the centre of gravity of a thing and explain why a toy with a low centre of gravity stands back up.",
+  "I can explain how a diver toy sinks and rises by changing its density.",
+  "I can sort toys by the rule that makes them work, and name a big thing that works by the same rule.",
+  "I can say where a rule found in a toy stops working, and name one question about toys that scientists have not settled."
+ ],
+ "explanations": [
+  {
+   "concept": "A toy does one thing clearly, so a toy is a good place to look for a rule",
+   "status": "defined",
+   "definition": "A rule of how a thing works is a statement that stays true each time you test it. To find one, change one thing about the toy, keep everything else the same, and see what happens.",
+   "description": "A lorry engine does hundreds of things at once. A spinning top does one. That is why people who study how things work often begin with something small and plain. The way to question a toy is to change one thing only. Roll a ball down a board. Then raise the board by one book and roll the same ball again. If the ball is faster, the height did it, because nothing else changed. If you had also swapped the ball, you could not tell which change mattered. A test where only one thing changes is called a fair test. Try each test three times, because one try can be a fluke.",
+   "examples": [
+    "To find out if a longer string makes a top spin longer, use the same top, the same floor and the same person, and change only the string.",
+    "A cook who changes the salt and the tamarind in the same pot of rasam cannot tell which change improved the taste.",
+    "Tapputi, a perfume maker in Babylon about 3,200 years ago, is one of the first people known by name to have tested recipes step by step and written the steps down."
+   ],
+   "perspectives": [
+    {
+     "who": "Laboratory scientists since the 1600s",
+     "explanation": "Change one thing at a time and measure. This way of working gave us most of what we know about forces and motion."
+    },
+    {
+     "who": "Craftspeople, such as the toy turners of Channapatna in Karnataka",
+     "explanation": "A turner learns the rules through the hands, over years of making tops that either spin well or do not. The rule is known and used, though it may never be written as a sentence. Many historians of science now count this as real knowledge too."
+    }
+   ],
+   "art": "The same ball rolling down the same board at two heights, one book and two books, with a tick beside 'only one thing changed'.",
+   "context": "This card says what a rule is and how to test a toy fairly, which every later test in the lesson uses."
+  },
+  {
+   "concept": "The button spinner: a twisted string stores your pull and gives it back as spin",
+   "status": "defined",
+   "definition": "Energy is what a thing needs in order to move, heat up or change. Stored energy is energy held in a stretched, squashed, twisted or lifted thing, ready to be given back.",
+   "description": "Thread a loop of string through two holes of a big button. Swing the button round to twist the string, then pull your hands apart. The twisted string untwists and spins the button fast. The button does not stop when the string is straight. It keeps spinning and twists the string the other way. Now the twist holds the energy again. Pull once more, and it comes back as spin. So the energy goes back and forth between the twist and the spin, and your hands add a little with each pull. Science can count energy exactly, but has no final answer to what energy is.",
+   "examples": [
+    "Discs with two holes, made of bone, clay and shell, have been found in many countries. People have made this toy for thousands of years.",
+    "In 2017 a team led by Saad Bhamla and Manu Prakash, who was born in Meerut, built a paper button spinner that reaches about 1,25,000 turns each minute. Health workers can use it to separate the parts of a drop of blood without electricity."
+   ],
+   "perspectives": [],
+   "one_view": "How a twisted string stores energy and returns it as spin can be measured with a camera and a ruler, and those who have measured it agree.",
+   "art": "A child's two hands pulling a looped string with a blurred spinning button in the middle, and small arrows showing the twist on each side.",
+   "context": "This card uses the button spinner to show what stored energy is and how it turns into spin and back."
+  },
+  {
+   "concept": "Stored energy is the rule behind the yo-yo, the pull-back car and the jumping paper frog",
+   "status": "defined",
+   "definition": "Many toys work by the same rule: you put energy in slowly, the toy stores it, and the toy gives it back quickly as movement.",
+   "description": "Once you know the button spinner's rule, you can find it in other toys. A pull-back car has a coiled metal spring inside. Dragging the car backwards winds the spring, and letting go unwinds it into the wheels. A folded paper frog jumps because your finger squashes a paper fold, which springs back. A yo-yo stores energy by being lifted, and again in its spin at the bottom of the string. The toys look nothing alike, yet one sentence describes them all. None of them gives back more than you put in. Each time, a little energy leaves as heat where parts rub. That rubbing is called friction.",
+   "examples": [
+    "A wind-up toy that runs for 20 seconds was wound by your fingers for about 5 seconds. It gives the energy back more slowly than you put it in.",
+    "A bow stores a slow pull of the arm and gives it to the arrow in a fraction of a second.",
+    "A clockwork radio, designed by Trevor Baylis in 1991, plays for about half an hour on one minute of winding."
+   ],
+   "perspectives": [
+    {
+     "who": "Bhaskara II, in the Siddhanta Shiromani, about 1150 CE",
+     "explanation": "The astronomer from the Deccan described a wheel whose curved spokes were half filled with mercury. He expected the shifting mercury to keep the wheel turning by itself for ever. Many inventors in India, the Arab world and Europe tried such wheels for the next 700 years."
+    },
+    {
+     "who": "Physicists since the 1840s",
+     "explanation": "Careful measurement shows that energy is never made from nothing. A wheel can only give back what was put in, less the part that friction turns into heat. No wheel of this kind has ever kept turning."
+    }
+   ],
+   "art": "Four toys in a row, a button spinner, a pull-back car cut open to show the coiled spring, a yo-yo and a paper frog, each with a small 'in slowly, out quickly' arrow.",
+   "context": "This card shows that toys which look different can share one rule, the storing and giving back of energy, and that none gives back more than was put in."
+  },
+  {
+   "concept": "Turning uses up energy, so a rolling thing moves forward more slowly than a sliding one",
+   "status": "defined",
+   "definition": "A thing that rolls is doing two things at once: moving forward and turning. The energy it has must be shared between the two.",
+   "description": "Drop a yo-yo with the string wound up, and drop a ball beside it. The ball lands first by a long way. Both were lifted to the same height, so both began with the same stored energy for each gram. The ball spends almost all of that energy on going down. The yo-yo must also spin as it unwinds, and the spinning takes most of its energy. So little is left for going down. The same happens on a slope. A rolling thing has to turn as well as travel, so a part of its energy goes into the turning. How big that part is depends on where the weight sits.",
+   "examples": [
+    "An empty steel tumbler lying on its side and a solid ball of atta dough roll down a tilted tray. The tumbler has all its weight at the rim, far from the middle, so more of its energy goes into turning. The dough ball usually wins.",
+    "A racing cycle has light wheel rims, so that less of the rider's push goes into turning the wheels."
+   ],
+   "perspectives": [],
+   "one_view": "The sharing of energy between moving forward and turning was worked out by Leonhard Euler and others in the 1700s and has been confirmed by measurement ever since.",
+   "art": "A yo-yo and a ball dropped from the same hand height, the ball already on the floor and the yo-yo only a third of the way down, spinning.",
+   "context": "This card explains why a yo-yo falls slowly and why some shapes roll down a slope faster than others."
+  },
+  {
+   "concept": "What is inside decides how a thing rolls and spins",
+   "status": "defined",
+   "definition": "A liquid inside a container does not have to turn when the container turns. A solid inside must turn with the container.",
+   "description": "Now pack one bottle tight with sand and fill another with water. On a slope, the sand must turn round with its bottle. The water need not. The bottle slips round the water, and the water mostly slides down without turning. So the water bottle spends very little energy on turning and should reach the bottom first, though the sand bottle is heavier. An egg shows the same rule in a spin. A hard-boiled egg is solid inside and spins easily. A raw egg is liquid inside and spins slowly, with a wobble. Touch a spinning raw egg for a moment to stop the shell, then let go. The liquid inside is still turning, and it starts the shell again.",
+   "examples": [
+    "Cooks in many countries use the spin to tell a boiled egg from a raw one without cracking either.",
+    "A half-empty tanker lorry is harder to drive than a full one, because the liquid inside keeps moving after the lorry turns or brakes. Tankers are built with walls inside to hold the liquid back."
+   ],
+   "perspectives": [],
+   "one_view": "That a liquid filling lags behind its container, in rolling and in spinning, is measured and agreed.",
+   "art": "A cut-away view of two rolling bottles: in one, sand grains turning round with the bottle, and in the other, water staying level while the bottle wall turns round it.",
+   "context": "This card explains the result of the bottle race and the egg spin: a liquid filling does not join in the turning straight away."
+  },
+  {
+   "concept": "The same test reads the inside of a planet that nobody can open",
+   "status": "defined",
+   "definition": "The way a body turns and wobbles depends on what is inside, so measuring the motion tells us about the inside.",
+   "description": "The egg test works on worlds too. The planet Mercury wobbles a little as he or she is spoken of in many old stories, but as a planet it is a ball of rock and metal. In 2007 a team led by Jean-Luc Margot bounced radio waves off Mercury and measured that small wobble. The wobble was about twice as big as a fully solid planet could have. The outer shell was sliding over something. So part of Mercury's metal core must be liquid, like the inside of a raw egg. Nobody has drilled into Mercury. The answer came from motion alone. Our own Earth has been read from outside as well, by its wobble and by the way earthquake waves pass through.",
+   "examples": [
+    "In 1936 the Danish scientist Inge Lehmann studied records of earthquake waves and found that the Earth's liquid core has a solid ball at its centre.",
+    "The deepest hole ever drilled, in Russia, went down about 12 kilometres. The centre of the Earth is about 6,400 kilometres down."
+   ],
+   "perspectives": [],
+   "one_view": "Mercury's partly liquid core and the Earth's liquid outer core are measured results that planetary scientists accept.",
+   "art": "A raw egg spinning on a table beside a cut-away Mercury with a liquid layer inside, and a radio dish on Earth sending a dotted beam to the planet.",
+   "context": "This card shows the egg-spin rule at the size of a planet: scientists found liquid inside Mercury and the Earth from the way each one moves."
+  },
+  {
+   "concept": "A spinning thing keeps pointing the same way",
+   "status": "defined",
+   "definition": "The line a thing spins around is called its axis. A spinning thing resists any change in the direction of its axis, and the faster the spin, the stronger this is.",
+   "description": "Spin does more than use energy. Throw a flat plastic lid without spin, and it tumbles and drops. Throw it with a flick of the wrist, and it stays flat and sails across the room. The spin holds its axis steady. A bowler who spins a cricket ball keeps the seam at the same tilt all the way down the pitch. The biggest example is under your feet. The Earth spins once a day, and its axis keeps pointing near the same star, the Pole Star, all year. A fast wheel held in a frame so that it can keep its direction is called a gyroscope. Ships and spacecraft use gyroscopes to know which way they are facing.",
+   "examples": [
+    "Léon Foucault built and named the gyroscope in Paris in 1852, to show that the Earth turns.",
+    "The Hubble Space Telescope points at one star for hours by using spinning wheels inside it.",
+    "A rolling coin stays upright while it is fast and falls over as it slows."
+   ],
+   "perspectives": [],
+   "one_view": "That a spinning body keeps the direction of its axis is measured and used every day in navigation.",
+   "art": "A plastic lid thrown twice across a room: once tumbling with no spin, once flat and level with small curved arrows showing the spin.",
+   "context": "This card shows that spin steadies a thing's direction, in a thrown lid, a cricket ball, the Earth and a gyroscope."
+  },
+  {
+   "concept": "Friction can lift a spinning thing: the boiled egg that stands on its end",
+   "status": "defined",
+   "definition": "When a fast-spinning rounded thing rubs on the table, the rubbing can turn it so that it rises onto its end.",
+   "description": "Friction usually slows toys down. With spin, friction can do something stranger. Lay a hard-boiled egg on a smooth table and spin it as fast as you can. The egg should rise and spin standing on one end. The centre of the egg has gone up, which seems to break the habit that things settle as low as they can. A toy called the tippe top does the same and flips right over onto its stem. The lifting comes from the rubbing at the point where the egg meets the table. That rubbing pushes sideways on a spinning thing, and a sideways push on a spinning thing tilts its axis. The energy for the lift is taken from the spin, which slows.",
+   "examples": [
+    "A raw egg cannot do this, because the liquid inside soaks up the spin.",
+    "A well-known photograph of 1951 shows the physicists Niels Bohr and Wolfgang Pauli bending over a tippe top spinning on the floor in Lund, Sweden."
+   ],
+   "perspectives": [
+    {
+     "who": "Physicists in the 1950s, among them C. M. Braams and N. M. Hugenholtz in the Netherlands",
+     "explanation": "They showed with sums that sliding friction at the point of contact is what turns the tippe top over. On a perfectly slippery table the top would never flip."
+    },
+    {
+     "who": "Keith Moffatt and Yutaka Shimomura, in the journal Nature in 2002",
+     "explanation": "They worked out the full motion of the rising egg and found a quantity that stays almost the same as the egg rises. Before their paper, the rising egg had no complete explanation, though children had spun eggs for centuries."
+    }
+   ],
+   "art": "Three drawings of one boiled egg on a table: lying and spinning, tilting up, and spinning upright on its end.",
+   "context": "This card shows a surprise of spin: friction with the table can raise a fast-spinning boiled egg onto its end."
+  },
+  {
+   "concept": "The rattling plate: why does a spun plate speed up its rattle and then stop dead?",
+   "status": "debated",
+   "definition": "A flat disc spun on its rim settles lower and lower, rattling faster and faster, and then stops suddenly. Scientists agree on how it moves and disagree on what takes its energy away at the end.",
+   "description": "Stand a steel plate or a large coin on its rim on a hard floor and give it a spin. Soon it leans over and begins to roll on its rim in a circle. As it sinks, the rattle gets faster and higher in pitch. Then there is sudden silence. The speeding-up is understood. The lower the plate lies, the faster its rim must run round to keep it from falling flat. The sudden stop is the puzzle. The energy has to go somewhere in that last moment. Scientists have argued since the year 2000 about where it goes.",
+   "examples": [
+    "A heavy polished steel disc sold as a toy can keep rolling on a smooth dish for more than a minute before it stops.",
+    "The sound of the plate rises to a buzz just before the end, which you can hear from across the room."
+   ],
+   "perspectives": [
+    {
+     "who": "Keith Moffatt, in the journal Nature in 2000",
+     "explanation": "He proposed that the thin layer of air trapped under the sinking disc takes the energy. The air has to be squeezed out faster and faster as the gap closes."
+    },
+    {
+     "who": "Ger van den Engh, Peter Nelson and Jared Roach, replying in Nature in 2000",
+     "explanation": "They spun discs with most of the air pumped away and found that the discs stopped in about the same time. They concluded that rolling friction between the rim and the surface matters more than the air."
+    }
+   ],
+   "art": "A steel plate rolling on its rim close to the floor, with sound lines getting closer together, and a small graph of rattle speed climbing and then dropping to zero.",
+   "context": "This card gives a puzzle from the kitchen floor that scientists still argue about: what stops a spun plate so suddenly."
+  },
+  {
+   "concept": "A slanted blade turns a flow into a spin, and a spin into a flow",
+   "status": "defined",
+   "definition": "A blade set at a slant to moving air or water is pushed sideways by it and turns. The same blade, turned by a motor, pushes the air or water along.",
+   "description": "A paper pinwheel turns when you blow on it. Each blade is slanted. The moving air hits the slant and is turned aside, and the blade is pushed the other way. All the blades are pushed the same way round, so the wheel spins. Now think of a ceiling fan. The fan has slanted blades too, but here a motor turns the blades and the blades push the air. So a pinwheel and a fan are one machine used in two directions. A machine that takes spin from a flow is called a turbine. A machine that makes a flow from spin is called a fan or a propeller.",
+   "examples": [
+    "At Muppandal in Kanyakumari district, Tamil Nadu, hundreds of wind turbines stand in a gap in the hills where the wind blows hard for much of the year.",
+    "A ship's propeller pushes water backwards with slanted blades, and the water pushes the ship forwards.",
+    "The winged seeds of a maple or a mahogany tree spin as they fall, which slows the fall and lets the wind carry the seed further from the parent tree."
+   ],
+   "perspectives": [],
+   "one_view": "How a slanted blade trades flow for spin is measured in every wind tunnel and agreed.",
+   "art": "A paper pinwheel with wind arrows turning it, beside a ceiling fan with arrows of air pushed down, and an equals sign with two arrows between them.",
+   "context": "This card finds one rule in the pinwheel and the fan: a slanted blade changes a straight flow into spin, or spin into a flow."
+  },
+  {
+   "concept": "Every thing has one balance point, called the centre of gravity",
+   "status": "defined",
+   "definition": "The centre of gravity of a thing is the one point where all its weight acts as if it were gathered. A thing balances when it is held up exactly below or above that point.",
+   "description": "Spinning is one way a toy stays up. Balance is another. Lay a ruler across one finger. It tips unless the finger is under the middle. Stick a lump of dough on one end and try again. The balance point has moved towards the dough. Every thing, of any shape, has one such point. The Earth pulls on every grain of the thing, and all those small pulls add up to one pull at this point. For some shapes the point lies in empty space. The centre of gravity of a bangle is in the middle of the hole.",
+   "examples": [
+    "To find the centre of gravity of a cardboard shape, hang it from a pin at one corner with a weighted thread, and draw along the thread. Do it again from another corner. The lines cross at the point.",
+    "A person carrying a heavy bag in one hand leans the other way, which keeps the centre of gravity of body and bag over the feet."
+   ],
+   "perspectives": [
+    {
+     "who": "Archimedes of Syracuse, about 250 BCE",
+     "explanation": "He was the first person known to have written proofs about the centre of gravity of flat shapes, in his work 'On the Equilibrium of Planes'."
+    },
+    {
+     "who": "Astronomers",
+     "explanation": "The Earth and the Moon turn together about their shared balance point, which lies inside the Earth, about 4,700 kilometres from its centre. So the idea works for two bodies that do not even touch."
+    }
+   ],
+   "art": "A ruler balanced on a finger at its middle, and the same ruler with a lump of dough on one end, balanced with the finger moved towards the dough.",
+   "context": "This card says what the centre of gravity is and how to find it, which the standing-up toys depend on."
+  },
+  {
+   "concept": "A low centre of gravity makes a toy stand back up",
+   "status": "defined",
+   "definition": "A thing is stable if a small push raises its centre of gravity, because it then falls back to where it was. A thing is unstable if a small push lowers its centre of gravity.",
+   "description": "Now we can explain a doll that cannot be knocked over. A Thanjavur doll has a light body on a heavy rounded base. The centre of gravity is very low, inside the base. Tilt the doll, and that point is lifted. The Earth pulls it down again, so the doll rocks upright. A pencil standing on its point is the opposite. Any tilt lowers its centre of gravity, so it keeps falling. A balancing bird toy rests on its beak with wings spread forward. Small weights in the wing tips put its centre of gravity just below the beak. So the bird hangs from the beak, though the bird looks as if it is standing on it.",
+   "examples": [
+    "Buses and lorries are built with engines and fuel tanks low down. A lorry loaded high with hay tips more easily on a bend.",
+    "A person on a tightrope carries a long drooping pole, which lowers the centre of gravity and slows any tipping."
+   ],
+   "perspectives": [],
+   "one_view": "The link between a low centre of gravity and stability is measured and agreed.",
+   "art": "A round-based Thanjavur doll tilted to one side with a dot marking the low centre of gravity and an arrow showing it falling back, beside a pencil on its point falling over.",
+   "context": "This card explains why a round-based doll rights itself and a pencil on its point falls, using the height of the centre of gravity."
+  },
+  {
+   "concept": "Floating and sinking depend on density, and a diver toy changes its own density",
+   "status": "defined",
+   "definition": "Density is how much matter is packed into each bit of space. A thing sinks in water if it is denser than water and floats if it is less dense.",
+   "description": "Balance decides if a toy stands. Density decides if a toy floats. Put a pen cap with a small lump of clay on it, open end down, into a plastic bottle full of water. A bubble of air is trapped in the cap, and the cap just floats. Close the bottle and squeeze it. The cap sinks. Let go, and the cap rises. Water can hardly be squeezed smaller, so your squeeze is passed on to the bubble. The air is squeezed smaller and more water enters the cap. Now the cap, clay, air and water together take the same space but hold more matter. The diver has become denser than water, so the diver sinks.",
+   "examples": [
+    "Look closely at the cap as you squeeze: the water level inside the cap should rise by a few millimetres.",
+    "An Italian scientist, Raffaello Magiotti, published the first known description of this toy in 1648."
+   ],
+   "perspectives": [],
+   "one_view": "Why the diver sinks is fully explained by density and the squeezing of air, and scientists agree.",
+   "art": "A plastic bottle full of water shown twice: unsqueezed with a pen-cap diver at the top and a large bubble inside the cap, and squeezed with the diver at the bottom and a smaller bubble.",
+   "context": "This card explains floating and sinking through density, using a pen-cap diver that sinks when the bottle is squeezed."
+  },
+  {
+   "concept": "Fish, submarines and dancing raisins use the diver's rule",
+   "status": "defined",
+   "definition": "A body in water rises or sinks when the amount of gas it holds changes, because that changes its density.",
+   "description": "Many fishes carry a bag of gas inside the body, called a swim bladder. By adding gas to the bladder or taking gas away, a fish can hang still at any depth without swimming. A submarine has large tanks. To dive, the crew let sea water into the tanks. To rise, they blow the water out with air kept squeezed in bottles. Drop a few raisins into a tumbler of freshly opened fizzy drink. Bubbles of gas collect on each raisin until raisin and bubbles together are less dense than the drink, and the raisin rises. At the top the bubbles burst, and the raisin sinks again. A fish, a ship and a raisin are three users of one rule.",
+   "examples": [
+    "Sharks have no swim bladder. A shark has a very large liver full of oil, which is less dense than water, and must also keep swimming to stay up.",
+    "A person floating in a pool rises a little with a deep breath in and sinks a little when breathing out.",
+    "The Indian Navy's submarines dive and rise with tanks of this kind."
+   ],
+   "perspectives": [],
+   "one_view": "How swim bladders and submarine tanks change density is measured and agreed.",
+   "art": "A fish with a gas bag drawn inside, a submarine with water tanks along its sides and a raisin covered in bubbles, all at different depths in one tank of water.",
+   "context": "This card finds the diver toy's rule in fishes, submarines and raisins in a fizzy drink."
+  },
+  {
+   "concept": "A steel needle can rest on water: a rule that works only for small things",
+   "status": "defined",
+   "definition": "The surface of water behaves like a thin stretched skin. This is called surface tension. A very light thing can rest on the surface without breaking through.",
+   "description": "Steel is nearly eight times as dense as water, so by the density rule a steel needle must sink. Lay a dry needle flat on a scrap of tissue paper floating on water. The paper soaks and sinks, and the needle should stay on top. Look from the side, and you see the surface dented under the needle. Water particles hold on to each other, and at the surface this makes a kind of skin. For a thing as light as a needle, the skin is strong enough. For a spoon it is not. So the density rule has an edge. Below a certain size, another rule takes over. Every rule in science has a range in which it works.",
+   "examples": [
+    "Pond skaters are insects who walk on ponds. Their feet dent the surface without breaking it, and their legs are covered with fine hairs that keep water off.",
+    "Touch the water beside the floating needle with a drop of dish soap. Soap weakens the skin, and the needle should sink."
+   ],
+   "perspectives": [],
+   "one_view": "Surface tension is measured and agreed. The card's other point, that each rule has a range, is how all scientists treat rules.",
+   "art": "A side view of a needle resting on water with the surface dented under it, and a pond skater standing beside it with four dents under their feet.",
+   "context": "This card shows where the density rule for floating stops working: very small things are held up by surface tension."
+  },
+  {
+   "concept": "Does a rule found in a toy hold for big things?",
+   "status": "defined",
+   "definition": "A model is a small or simple copy of a thing, used to study it. Some rules stay the same when the size changes, and some change.",
+   "description": "The needle shows that size matters. So how far can a toy be trusted? The diver's rule held for a submarine 70 metres long. The egg's rule held for a planet. But a toy boat makes waves that look wrong beside a real ship's, and a needle floats where a girder sinks. Engineers have learned which rules keep their form and which do not. Before a ship is built, a model a few metres long is towed through a long tank of water, and the pull is measured. The engineers then use known sums to work out what the full-sized ship will need. The model answers the question only because they know how the rule changes with size.",
+   "examples": [
+    "William Froude in England worked out in the 1860s how to turn the measurements from a model ship into figures for a full-sized one.",
+    "The Indian Institute of Technology Madras in Chennai has large wave tanks in which models of ships and harbours are tested.",
+    "An ant can fall from a rooftop unhurt and a horse cannot, as the biologist J. B. S. Haldane pointed out in 1926. Weight grows faster than surface as a body gets bigger."
+   ],
+   "perspectives": [
+    {
+     "who": "Galileo Galilei, in 'Two New Sciences', 1638",
+     "explanation": "He argued that a giant with a person's shape could not stand, because bones grow weaker for their load as size goes up. He was among the first to say plainly that size changes how things work."
+    },
+    {
+     "who": "Ship and aircraft engineers today",
+     "explanation": "Models are trusted when the important numbers are matched between model and full size. When those numbers cannot all be matched at once, the engineers run computer models as well and compare."
+    }
+   ],
+   "art": "A small model ship being towed along a long indoor water tank by a carriage, with a full-sized ship drawn faintly behind it.",
+   "context": "This card asks when a rule found in a small toy can be trusted for a large machine or a living body."
+  },
+  {
+   "concept": "Toy makers are engineers",
+   "status": "defined",
+   "definition": "An engineer uses the rules of how things work to make something that does a job. A toy maker does this with spin, balance and stored energy.",
+   "description": "Each rule in this lesson has been used by toy makers for a very long time. In Channapatna in Karnataka, turners shape tops from the pale wood of the aale tree on a turning machine called a lathe. The turner keeps the weight low and even, and sets the tip exactly on the axis, or the top wobbles. In Thanjavur in Tamil Nadu, doll makers build the round-based dolls that stand back up. In Kondapalli in Andhra Pradesh, makers carve light softwood figures. Small clay carts with wheels were made in the cities of the Indus valley about 4,500 years ago. A good toy is a rule that someone understood well enough to build.",
+   "examples": [
+    "Arvind Gupta, an engineer who studied at the Indian Institute of Technology Kanpur, has spent decades showing how to make working science toys from matchsticks, old slippers, straws and bottles.",
+    "Sudarshan Khanna of the National Institute of Design in Ahmedabad recorded hundreds of folk toys made by street sellers across India, and the science in each.",
+    "Many of the turners and painters of Channapatna toys today are women who work in groups they run themselves."
+   ],
+   "perspectives": [],
+   "one_view": "That toy making uses the rules of forces, balance and energy is plain from the toys themselves. Nobody disputes it.",
+   "art": "A woman at a lathe in a Channapatna workshop pressing a stick of coloured lac against a spinning wooden top, with finished tops and round-based dolls on a shelf.",
+   "context": "This card credits the toy makers of India as engineers who put the rules of spin, balance and stored energy to work."
+  },
+  {
+   "concept": "Other animals handle and test objects too, and scientists argue about what to call it",
+   "status": "debated",
+   "definition": "Play is doing something again and again for no reward that an observer can see. Whether an action by another animal counts as play is judged by rules that scientists have agreed on, and some cases are still argued over.",
+   "description": "People are animals, and we are not the only animals who test objects. In 2022 Samadi Galpayage and her team in London gave bumblebees small wooden balls. The bees rolled the balls again and again, though no food came of it. Younger bees rolled more than older ones. In 1999 Jennifer Mather and Roland Anderson watched octopuses in an aquarium. Some of them pushed a floating bottle away with a jet of water and waited for the tank's flow to bring the bottle back, many times over. Crows have been filmed sliding down snowy roofs on lids. What each animal experiences while doing this is not known.",
+   "examples": [
+    "Dolphins blow rings of air under water and then swim through or bite the rings.",
+    "Young Asian elephants in Kerala and Assam have been seen sliding down mud banks, climbing back and sliding again."
+   ],
+   "perspectives": [
+    {
+     "who": "Gordon Burghardt, in 'The Genesis of Animal Play', 2005",
+     "explanation": "He set out five tests for play, such as being repeated, being started by the animal freely, and happening when the animal is fed and safe. By these tests, play is found in mammals, birds, some reptiles, fishes, octopuses and insects."
+    },
+    {
+     "who": "More cautious researchers of animal behaviour",
+     "explanation": "They ask for more evidence before using the word. A bee rolling a ball might be practising a movement used in feeding, or searching for food by a fixed routine. The action is agreed. The name and the reason are not."
+    }
+   ],
+   "art": "A bumblebee holding and rolling a small wooden ball, an octopus aiming a jet of water at a floating bottle, and a crow on a snowy roof with a lid.",
+   "context": "This card shows that handling and testing objects is not only a human habit, and gives both sides of the debate about calling it play."
+  },
+  {
+   "concept": "Why do a few rules cover so many things? Nobody knows",
+   "status": "idea",
+   "definition": "The same few rules describe a toy, a fish and a planet. Science uses this fact every day and has no agreed explanation for it.",
+   "description": "Count the rules in this lesson: stored energy, the sharing of energy with spin, the steady axis, the slanted blade, the centre of gravity, density. Six rules explained more than twenty toys, and also submarines, wind farms and a planet's core. Nature might have been otherwise, with a separate rule for each thing. Then a diver in a bottle would tell us nothing about the sea. Scientists do not agree on why the world is so orderly. This is a question you are free to think about, because nobody has the final answer.",
+   "examples": [
+    "The sum that gives the speed of a rolling bottle also gives the speed of a rolling moon rock, with only the strength of gravity changed.",
+    "A child who has only ever played with tops can predict how a spinning coin will fall."
+   ],
+   "perspectives": [
+    {
+     "who": "Eugene Wigner, a physicist, in an essay of 1960",
+     "explanation": "He called it an unreasonable gift that simple mathematics fits nature so well, and said we neither understand it nor deserve it."
+    },
+    {
+     "who": "Philosophers who follow Immanuel Kant, and some scientists who study the brain",
+     "explanation": "The order may come partly from us. A mind can only notice what repeats, so it finds rules and overlooks whatever has none. People also see patterns that are not there, such as faces in clouds."
+    },
+    {
+     "who": "The Samkhya school of Indian philosophy, in the Samkhya Karika of Ishvarakrishna",
+     "explanation": "All the many things of the world unfold from one root nature, called prakriti. If everything has one source, shared rules are what one would expect. This is a teaching and has not been tested by experiment."
+    }
+   ],
+   "art": "Six small rule cards in the middle of a page, with lines fanning out to more than twenty toys, a fish, a submarine, a wind turbine and a planet.",
+   "context": "This card asks why so few rules explain so many different things, and says honestly that science has no agreed answer."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "A spinning body turns faster when its weight is pulled in towards the axis, and slower when the weight moves out.",
+   "evidence": "Sit on a swivel chair with arms out, get a gentle push and pull your arms in: you speed up. Skaters and divers use this. Measurements show that a quantity made from weight, distance from the axis and spin rate stays the same when no outside twist acts."
+  },
+  {
+   "text": "Water can be squeezed smaller, but only very slightly.",
+   "evidence": "In 1762 John Canton in England measured the tiny shrinking of water under pressure. At the bottom of the deepest sea, about 11 kilometres down, water is squeezed by only about 5 parts in 100. Air at the surface is halved in size by a squeeze far smaller than that."
+  },
+  {
+   "text": "The bottom point of a rolling wheel is at rest on the road for an instant, while the top point moves at twice the speed of the axle.",
+   "evidence": "In photographs of rolling cycle wheels taken with a slow camera, the spokes near the road are sharp and the spokes at the top are blurred. Marks left by a rolling wet wheel are clean prints, not smears."
+  },
+  {
+   "text": "The energy of a moving thing goes up with the square of its speed, so doubling the speed needs four times the energy.",
+   "evidence": "Willem 's Gravesande in the Netherlands dropped brass balls into soft clay in the 1720s. A ball going twice as fast made a dent four times as deep. Émilie du Châtelet explained and defended this result in her physics book of 1740."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "A wheel can be built that turns for ever by itself.",
+   "who": "Bhaskara II about 1150 CE, and many inventors in India, the Arab world and Europe until the 1800s",
+   "for": "Shifting weights on one side of a wheel do pull harder for a moment, and a well-made wheel can turn for a long time on one push.",
+   "against": "Every such wheel that was built stopped. Measurements since the 1840s show that energy is never made from nothing, and friction always turns some of it into heat. Patent offices in several countries no longer examine such machines without a working model.",
+   "status": "rejected",
+   "context": "This old idea came from serious thinkers. It is here because testing it, and failing, taught people that energy is kept and never created."
+  },
+  {
+   "claim": "Play exists because it trains young animals for adult life.",
+   "who": "Karl Groos, in 'The Play of Animals', 1896, and many biologists since",
+   "for": "Young animals play most, and play fighting and chasing look like the hunting and fighting of adults. Rats kept from playing when young handle later social meetings badly.",
+   "against": "Lynda Sharpe followed wild meerkats for years in the Kalahari in the early 2000s. Those who had played more did not fight better or get on better with others later. Play costs energy and can be risky, so many scientists think its benefits are still unproved.",
+   "status": "debated",
+   "context": "Scientists agree that many animals play. They do not agree on what play is for, or if it must be for anything."
+  },
+  {
+   "claim": "Toys with batteries, lights and sounds teach a young child less than plain toys do.",
+   "who": "Anna Sosa in a study of 2016, and other researchers of child development",
+   "for": "In her study, parents and babies used fewer words and took fewer turns in talk while playing with electronic toys than with blocks or books.",
+   "against": "The study was small and looked at babies and talk only. Other researchers point out that some electronic kits let older children build and test their own machines, which plain toys cannot do.",
+   "status": "debated",
+   "context": "Parents often ask which toys are better. The honest answer is that it depends on what the child does with the toy, and the research is not settled."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "You found out what was inside the bottle without opening it. Is there anything whose inside can never be found out from the way it moves?",
+   "kind": "deep",
+   "hint": "Think of two different fillings that might roll in exactly the same way. Then think about what other test you would add."
+  },
+  {
+   "q": "A turner in Channapatna makes a perfect top and cannot state the rule in words. A student can state the rule and cannot make a top. Who knows how a top works?",
+   "kind": "big",
+   "hint": "Ask what you would want from each of them, and what 'knowing' would have to mean for both to count."
+  },
+  {
+   "q": "The pinwheel and the fan are one machine run in two directions. Which other machines in your home could be run backwards, and what would they do?",
+   "kind": "deep",
+   "hint": "Look for machines where something goes in and something else comes out, and imagine swapping the two."
+  },
+  {
+   "q": "The density rule says steel sinks, and a needle rests on water. Does that make the density rule wrong?",
+   "kind": "deep",
+   "hint": "Think about what a rule promises, and for which things it was tested."
+  },
+  {
+   "q": "A bumblebee rolls a ball for no food. A child spins a top for no prize. Is finding out how things behave something living beings need, in the way they need food?",
+   "kind": "big",
+   "hint": "Think about what a young animal who never tried anything would know about their world."
+  },
+  {
+   "q": "If someone showed you a wheel that had turned by itself for a whole day, what would you check before you believed that it would turn for ever?",
+   "kind": "deep",
+   "hint": "List every way that energy could be getting in without being seen."
+  },
+  {
+   "q": "Six rules explained more than twenty toys. Would you expect the number of rules to keep shrinking as we learn more, down to one?",
+   "kind": "big",
+   "hint": "Think about the needle on the water, where a new rule had to be added."
+  },
+  {
+   "q": "Is a toy still a toy when an engineer uses it to design a ship?",
+   "kind": "big",
+   "hint": "Ask what makes a thing a toy: the thing, or what someone is doing with it."
+  }
+ ],
+ "story": {
+  "title": "Two Tops That Looked the Same",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Channapatna, Karnataka. Rathnamma, Ishani, Kabir and the two tops are imagined. What is real: Channapatna turners shape aale wood on a lathe and colour it by pressing a stick of lac against the spinning wood, where the heat of rubbing melts the lac. A top with a hidden weight on one side wobbles, and a top with its weight high falls sooner.",
+  "text": [
+   "The workshop smelt of wood dust and hot lac. Ishani, who was nine, stood just inside the door with her cousin Kabir, who was seven. On the lathe a pale stick of aale wood was turning so fast that it looked still.",
+   "Rathnamma held a chisel to the wood. Curls fell away, and a top came out of the stick as if it had been waiting inside. She pressed a red stick of lac against it. The rubbing made heat, the lac melted, and the top turned red.",
+   "'Aunty,' said Ishani, 'our science book has a chapter on tops. It says the weight must be low and spread evenly round the axis.'",
+   "Rathnamma did not look up. 'What is an axis?'",
+   "'The line a top spins around.'",
+   "'Ah. We call it the heart line. My teacher was a woman called Sakamma. She never said why it mattered. She would spin my tops and throw the bad ones in the firewood basket. After two years my hands stopped making bad ones.' She cut the top free and gave it to Kabir. 'Thirty years of tops, and I could not tell you one rule.'",
+   "Kabir spun it on the stone floor. It stood so steady that it seemed to sleep.",
+   "'But you do know the rule,' said Ishani. 'You must. Your tops work.'",
+   "'Do I?' Rathnamma reached to a shelf and took down two blue tops. They were the same size and the same shape, with the same yellow ring. 'One of these has a small nail hidden in its side, under the lac. A boy who worked here did it for a joke before he left. I have never found out which. Your book knows the rule. Let the book find the nail.'",
+   "Ishani turned the tops over in her hands. She could see no mark. She weighed one in each palm. They felt the same. She shook them. Nothing rattled.",
+   "'We could cut them open,' said Kabir.",
+   "'Then I would have no tops,' said Rathnamma.",
+   "Ishani thought about the chapter. Weight spread evenly round the axis. A nail on one side would make one side heavier. So what would a top do with one heavy side?",
+   "She wound the string on the first top and threw it. It spun, hummed, slept. She threw the second. It spun, but its stem drew a small circle in the air, round and round, and it walked sideways across the floor until it hit the wall.",
+   "'That one,' said Ishani. 'The heavy side keeps pulling the top off its line.'",
+   "Rathnamma picked up the walking top. She did not spin it. She rested its tip on her fingernail and let it hang loose between two fingers. Slowly the top rolled until one part of the yellow ring faced the floor. She did it again. The same part came down.",
+   "'There,' she said, and scratched the lac with her thumbnail. A grey nail head showed. 'The heavy side goes to the bottom. I have used this to check wheels for toy carts since I was a girl. I never thought to use it on these two.'",
+   "Kabir looked from one to the other. 'So who found it? Ishani did it with spinning. You did it with hanging.'",
+   "'We both asked the top to move,' said Ishani slowly, 'and the top told us. Aunty's way and my way are the same rule. The weight is not even, so the top cannot behave as if it is.'",
+   "'The same rule,' Rathnamma agreed. 'You have it in a sentence, and I have it in my fingers. But tell me this. Your book says the weight must be low. Why?'",
+   "Ishani opened her mouth and shut it again. The book had said so. It had not said why. 'I do not know,' she said.",
+   "Rathnamma took a fresh stick, and in a few minutes she had turned a top with a fat head and a long thin body, like a mushroom. 'Sakamma would have burnt this one.' She spun it. The top stood for a moment, leaned, and clattered down, long before the red top had even begun to tilt.",
+   "'Now you have seen why,' she said. 'I still cannot say it.'",
+   "'When the weight is high, a small lean moves it a long way sideways,' said Ishani, working it out as she spoke. 'So it tips sooner.' She stopped. 'I only know that because you made the wrong top on purpose. The book never showed a wrong one.'",
+   "Rathnamma laughed and dropped the mushroom top in the firewood basket. Then she took it out again and gave it to Kabir. 'Keep it. A bad top teaches more than a good one.'",
+   "On the bus home, Kabir held one top in each fist. Ishani watched the road. Was the rule in the book, or in Rathnamma's hands, or in the tops? The tops had been obeying it before anyone was there to say it."
+  ],
+  "epiphany": "The turner's hands and the science book hold the same rule in two forms. Each could find the hidden nail, and each needed the top to move before the top's inside could be known. The rule did not belong to the book, the hands or the top alone.",
+  "ask": [
+   "Rathnamma could make a perfect top and could not say the rule. Did she know the rule?",
+   "Ishani learned why the weight must be low only when she saw a top built wrongly. What does a wrong example show that a right one cannot?",
+   "The tops spun by the rule before anyone had words for it. Where was the rule then?"
+  ],
+  "art": [
+   "A woman at a lathe pressing a red stick of lac against a spinning wooden top, while a girl and a younger boy watch from the workshop door.",
+   "Two identical blue tops with yellow rings on a stone floor, one spinning upright and still, the other wobbling and drifting towards the wall.",
+   "A top hanging loosely between two fingers with its tip on a fingernail, rolled so that a hidden nail head on its side points to the floor."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For about two thousand years, most scholars who followed the Greek thinker Aristotle held that a heavier thing always gets down faster than a lighter one. It fitted daily life: a stone beats a feather. About 1604 in Padua, Galileo Galilei rolled bronze balls down a long grooved board and timed them with a water clock. Balls of different weights kept pace with each other. Weight alone did not decide the race. In 1648 Raffaello Magiotti, who had learned from Galileo's circle, described the little diver that sinks when its vessel is pressed. He used it to show that water resists squeezing while air gives way. The toy was later named after René Descartes, who had no known part in it. In 1740 Émilie du Châtelet showed from experiments with balls dropped into clay that the energy of motion grows with the square of the speed. In the 1750s Leonhard Euler worked out the mathematics of spinning bodies. His sums explain why a hollow roller loses to a solid one, which Galileo's rule alone could not.",
+  "who": "Galileo Galilei, Raffaello Magiotti, Émilie du Châtelet, Leonhard Euler",
+  "when": "About 1604 to the 1750s",
+  "wrong_idea": "A heavier thing always gets down faster. It was believable because stones do beat feathers and leaves. Rolling and dropping tests showed that weight alone does not decide it: air, shape and where the weight sits do."
+ },
+ "roots": {
+  "context": "You have raced bottles, spun eggs and sunk a diver, and found a few rules that run them all. Now we ask what those rules tell us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the bottle race, the two bottles looked the same from outside. The heavier sand bottle lost, because the sand had to turn and the water did not. So the way each bottle moved told you what was inside. Scientists learned that Mercury is partly liquid inside in the same way. The inside of a thing shows in everything that thing does.",
+   "habit": "We speak of the 'inside' and the 'outside' of a thing as two separate places, and we think the inside stays hidden until the thing is opened. That makes us believe some things can be known only by breaking them. The race shows that what is inside is already acting in every movement.",
+   "evidence": "The water bottle should reach the bottom of the slope first, three times out of three, though the sand bottle is heavier. A raw egg, stopped for a moment and let go, starts to turn again because the liquid inside never stopped."
+  },
+  "three": {
+   "who_am_i": "Nobody can open you to see what you are like. People learn it from how you move, speak and act, as you learned the bottle's filling from its roll. You learn about yourself in the same way, by watching what you do when you are pushed or tilted.",
+   "what_is_life": "A fish adjusts a bag of gas, a maple seed spins, a bumblebee rolls a ball. Living beings use the same rules of density, spin and balance as toys do. Life did not get a separate rule book. Living bodies are part of the same working world as bottles and tops.",
+   "what_is_this_world": "A rule found in a bottle on your floor held for a planet nobody has touched. So the far parts of the world and the near parts are run by the same rules. When you understand a toy well, you understand a little of everything."
+  },
+  "thread": "A toy seems small and apart from serious things. Yet the diver's rule lifts submarines, and the egg's rule reads the core of a planet. Nothing marks where 'toy' ends and 'world' begins, because the rules pass straight through. You, too, balance over your feet by the rule that rights a Thanjavur doll. Consciousness is the ground that every thing and every rule arises from, and a child finding a rule in a toy is the world coming to know its own ways. Many scientists do not take that last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Brahma Sutra 2.1.33",
+    "teaching": "The making of the world is like play, as we see play in ordinary life. It is done for no gain and out of no need.",
+    "link": "The sutra is about the source of the world, not about tops. The lesson offers a small meeting point: the rules that run the planets were first met by people at play, in toys made for no purpose but delight."
+   },
+   {
+    "source": "Heraclitus of Ephesus, fragment 52 in the Diels-Kranz numbering, about 500 BCE",
+    "teaching": "Time is a child at play, moving the pieces of a game. The kingdom belongs to the child.",
+    "link": "Heraclitus pictures the order of the world as a game with rules that a child can follow. In this lesson a child's game with bottles and eggs did turn out to follow the rules that order a planet."
+   },
+   {
+    "source": "Chandogya Upanishad 6.1.4",
+    "teaching": "By knowing one lump of clay, everything made of clay is known. The different pots are different names and shapes, and the clay is what is real in them.",
+    "link": "The teacher is speaking of the one ground of all things. The lesson's science has the same shape on a small scale: by knowing one diver well, you knew the fish, the raisin and the submarine."
+   }
+  ],
+  "science": [
+   {
+    "text": "The same laws of motion hold on Earth, on the Moon and on every planet and star so far measured.",
+    "status": "settled"
+   },
+   {
+    "text": "Why nature follows a small number of rules that can be written in mathematics is not explained by any accepted theory.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalist scientists and philosophers, and before them the Charvaka thinkers of India",
+   "view": "The rules of motion are facts about matter and nothing more. A child finding a rule is a brain doing what brains have grown to do, which is to predict. On this view there is no need to speak of the world knowing itself, and play needs no meaning beyond its use."
+  },
+  "practice": {
+   "title": "Find your own balance point",
+   "mins": 3,
+   "say": "Stand beside a wall with your feet together. Close your eyes and let your body sway a little, forward and back. Notice the small pushes in your feet that bring you upright each time. Now lift one foot. Feel how your body shifts so that your weight is over the other foot. Nobody taught you this rule in words. Your body has used it since you first stood. Breathe in and out three times, then open your eyes.",
+   "kid": "Stand near a wall with your feet together and close your eyes. Sway a little and feel your feet push you back upright. Lift one foot and feel your weight move over the other. Take three slow breaths, then open your eyes."
+  },
+  "ask": [
+   "Your body balanced itself before you knew the words 'centre of gravity'. What else does your body know that you have no words for yet?",
+   "If the rules in a toy and the rules in a planet are the same, is anything really far away?",
+   "People learn what you are like from what you do. Is there a part of you that nothing you do ever shows?"
+  ],
+  "art": "A child balancing on one foot beside a round-based doll and a spinning top, with the curve of a planet rising faintly behind them."
+ },
+ "open_questions": [
+  {
+   "q": "What takes away the last of a spun plate's energy, so that it stops so suddenly?",
+   "why_open": "One group points to the air squeezed out from under the plate, and another to rolling friction at the rim. Tests in thin air favour friction, but the very last instant is too fast and too small to measure cleanly."
+  },
+  {
+   "q": "Why do so many kinds of animals play?",
+   "why_open": "Play costs energy and time. Some studies find later benefits and some careful field studies find none. It may have several uses, or none that can be measured."
+  },
+  {
+   "q": "Does the solid ball at the centre of the Earth turn at the same rate as the rest of the planet?",
+   "why_open": "Earthquake waves that pass through the inner core have changed slightly over the decades. In 2023 Yi Yang and Xiaodong Song reported that its turning, compared with the surface, may have paused. Other teams read the same records differently."
+  },
+  {
+   "q": "Why can nature be described by a few rules at all?",
+   "why_open": "Science depends on this and cannot explain it from inside. Some think the order is in the world, some think it is partly in the minds that look, and no test has yet been found that would decide."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: no age-gating, truthful, many views, not human-centred, say where science runs out"
+  ],
+  "science": [
+   "Standard school and first-year college mechanics: energy, rolling motion, moment of inertia, centre of gravity, stability, density and buoyancy, surface tension",
+   "H. K. Moffatt, 'Euler's disk and its finite-time singularity', Nature, 2000, and the reply by G. van den Engh, P. Nelson and J. Roach, Nature, 2000",
+   "H. K. Moffatt and Y. Shimomura, 'Spinning eggs: a paradox resolved', Nature, 2002",
+   "J. L. Margot and others, 'Large longitude libration of Mercury reveals a molten core', Science, 2007",
+   "M. S. Bhamla and others, 'Hand-powered ultralow-cost paper centrifuge', Nature Biomedical Engineering, 2017",
+   "H. S. Galpayage Dona and others, 'Do bumble bees play?', Animal Behaviour, 2022",
+   "J. A. Mather and R. C. Anderson, 'Exploration, play and habituation in octopuses', Journal of Comparative Psychology, 1999",
+   "Gordon Burghardt, The Genesis of Animal Play, 2005",
+   "Eugene Wigner, 'The unreasonable effectiveness of mathematics in the natural sciences', 1960",
+   "Arvind Gupta, Toys from Trash, and Sudarshan Khanna, Dynamic Folk Toys"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. Nothing here has been tried by hand: the later writer must describe every result with 'should' or 'usually'. All tests use water, sand or salt, plastic bottles, a board, eggs, a steel plate, paper and a pen cap. No flame, no mains electricity, no hot water handled by a child: a grown-up boils the egg and it is used cold. Use plastic bottles, never glass. A spun plate or egg can leave the table, so spin on the floor. Small parts such as buttons, raisins, needles and clay are kept away from children under five, and a grown-up handles the needle. Never assume the home eats eggs: the bottle race needs none, and the egg test is an optional extra. If anyone is hurt, call 112.",
+  "main_investigation": "The Bottle Race: What Is Inside? Three identical round plastic bottles with caps (about 500 millilitres): one filled to the top with water, one packed tight to the top with dry sand, fine salt or atta, one empty. The child guesses the finishing order and says why. Two bottles at a time are let go side by side, without a push, from the top of the longest smooth board in the home (an ironing board, a shelf plank or a folding table with books under two legs, raised about 10 centimetres at one end). Each pair is raced three times and the lanes are swapped. The water bottle should win, then the packed bottle, then the empty one. Then a half-filled sand bottle is tried, which usually rolls very slowly or stops. Optional extra for homes that use eggs: spin a cold hard-boiled egg and a raw egg, then stop each for a moment and let go. About 25 minutes. Backup if the bottles finish too close to judge: use a longer board, a gentler slope and larger bottles, and make sure the packed bottle has no loose space.",
+  "verify": [
+   "Bottle race: on a real board, does the full water bottle clearly beat the tightly packed sand, salt or atta bottle, and does the empty bottle come last? Check with 500 millilitre and 1 litre bottles and with ribbed bottles.",
+   "Half-filled sand bottle rolls very slowly or stops on a gentle slope.",
+   "Empty steel tumbler against a solid dough ball on a tray: the dough ball usually wins.",
+   "A hard-boiled egg spun fast on a smooth surface rises onto its end, and how hard a child must spin it.",
+   "Raw egg restarts after a brief stop.",
+   "A dry needle on tissue paper floats on tap water in most homes, and sinks when dish soap is added.",
+   "Pen-cap diver with clay works in a 1 litre plastic bottle, and the tuning steps needed.",
+   "Raisins rise and sink in a freshly opened fizzy drink.",
+   "Saad Bhamla and Manu Prakash paper centrifuge, 2017: about 1,25,000 turns a minute, and Prakash born in Meerut.",
+   "Tapputi of Babylon, about 1200 BCE, as an early named maker who recorded steps.",
+   "Trevor Baylis clockwork radio, 1991, and the playing time per minute of winding.",
+   "Bhaskara II's mercury wheel in the Siddhanta Shiromani, about 1150 CE.",
+   "Margot and others, 2007: Mercury's wobble about twice that of a solid planet.",
+   "Inge Lehmann, 1936, solid inner core. Depth of the Kola borehole (about 12 kilometres).",
+   "Léon Foucault named the gyroscope in 1852.",
+   "Bohr and Pauli tippe top photograph, Lund, 1951. Braams and Hugenholtz, 1950s.",
+   "Moffatt 2000 and van den Engh, Nelson and Roach 2000 on the spun disc. Moffatt and Shimomura 2002 on the egg.",
+   "Muppandal wind farm is in Kanyakumari district.",
+   "Earth and Moon balance point about 4,700 kilometres from the Earth's centre.",
+   "Magiotti, 1648, first description of the diver.",
+   "Sharks have no swim bladder and rely on an oily liver and swimming.",
+   "Steel is nearly eight times as dense as water.",
+   "William Froude, 1860s. IIT Madras wave tanks. Haldane's essay 'On Being the Right Size', 1926. Galileo, 'Two New Sciences', 1638.",
+   "Channapatna: aale wood (Wrightia tinctoria), lac applied on the lathe by the heat of rubbing, and women's groups among today's makers. Thanjavur round-based dolls. Kondapalli softwood toys.",
+   "Indus valley clay carts with wheels, about 2500 BCE.",
+   "Arvind Gupta studied at IIT Kanpur. Sudarshan Khanna at the National Institute of Design.",
+   "Galpayage and others 2022 on bumblebees, including that younger bees rolled more. Mather and Anderson 1999 on octopuses. Burghardt's five tests, 2005.",
+   "Reports of crows sliding on snowy roofs, dolphins blowing rings, and young elephants sliding on mud banks in Kerala and Assam.",
+   "Wigner, 1960. Samkhya Karika on prakriti as the one root.",
+   "Canton, 1762, and water squeezed about 5 parts in 100 at 11 kilometres depth.",
+   "'s Gravesande's clay tests in the 1720s and du Châtelet's book of 1740.",
+   "Karl Groos, 1896. Lynda Sharpe's meerkat studies. Anna Sosa, 2016.",
+   "Galileo's rolling tests about 1604 in Padua with a water clock. Euler's work on spinning bodies in the 1750s.",
+   "Brahma Sutra 2.1.33, Heraclitus fragment 52 and Chandogya Upanishad 6.1.4: check each paraphrase.",
+   "Yang and Song, 2023, on the Earth's inner core."
+  ],
+  "flashcard_words": [
+   "rule", "fair test", "fluke", "energy", "stored energy", "friction", "spring", "spin", "axis", "gyroscope", "lathe", "lac", "liquid", "solid", "core of a planet", "wobble", "blade", "turbine", "propeller", "centre of gravity", "balance", "stable", "unstable", "density", "matter", "squeeze (compress)", "swim bladder", "submarine", "surface tension", "model", "engineer", "play", "perpetual motion", "centrifuge"
+  ]
+ }
+}

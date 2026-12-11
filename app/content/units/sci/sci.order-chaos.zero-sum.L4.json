@@ -1,0 +1,671 @@
+{
+ "id": "sci.order-chaos.zero-sum.L4",
+ "title": "Zero-sum and win-win: games where one must lose, games where all can gain, and whether nature balances out",
+ "level": 4,
+ "summary": {
+  "text": "In some games, every point you win is a point somebody else loses. Is every game like that? In this lesson you play two short games with a handful of chana and add up both players' piles after each round. In one game the total never changes, and in the other the total depends on how the two of you choose. Then you look for both kinds of game in the living world: bats who share food, fungi who trade with trees, and the cells of your own body. Last, you ask an old question: does nature balance everything out?",
+  "art": "Two children facing each other across a floor mat with small piles of chana, a steel katori of chana between them and a sheet with a column headed 'both piles added'."
+ },
+ "intro": {
+  "hook": "Cut one dosa into two pieces for two people. If your piece gets bigger, what happens to the other piece? Now think of teaching a friend a song you know. After you teach it, how much of the song do you have left?",
+  "text": "With the dosa, a bigger piece for you means a smaller piece for the other person. With the song, your friend gains the whole song and you lose nothing. These are two different kinds of sharing, and people mix them up all the time. Many arguments, at home and between countries, come from treating a song as if it were a dosa. Today you will learn a simple test to tell the two kinds apart. All you need to do is add.",
+  "art": "A dosa cut into two unequal pieces on a plate, and beside it two children singing the same song with identical music notes above each."
+ },
+ "outcomes": [
+  "I can say what a zero-sum game is and test for it by adding everyone's gains and losses.",
+  "I can give examples of win-win, where the total grows, and lose-lose, where the total shrinks.",
+  "I can explain why two people who each choose what is best for themselves can both end up worse off.",
+  "I can say why meeting again and again makes cooperation more likely.",
+  "I can describe partnerships between living beings where both gain, and say why scientists argue about some of them.",
+  "I can say what is strictly balanced in nature, such as energy, and what is not, such as the numbers of animals.",
+  "I can spot zero-sum thinking in an everyday argument and ask if the total could grow."
+ ],
+ "explanations": [
+  {
+   "concept": "In a zero-sum game, one player's gain is exactly another player's loss",
+   "status": "defined",
+   "definition": "A zero-sum game is any contest in which the gains and losses of all the players add up to zero.",
+   "description": "Two friends play marbles. The rule is that the winner of each round takes one marble from the loser. After a round, one friend is up by one marble and the other is down by one. Write the gain as +1 and the loss as −1. Add them: +1 and −1 make 0. That is true after every round, however long they play. A contest like this is called a zero-sum game. Nothing is made and nothing is lost. Things only move from one player to another. For one player to end with more, another must end with less.",
+   "examples": [
+    "A chess game: the winner scores +1 and the loser −1. A draw gives 0 to both.",
+    "Two children betting stickers on a coin toss: every sticker one wins, the other loses.",
+    "A penalty kick in football: a goal is good for the kicker's team by exactly as much as it is bad for the keeper's team."
+   ],
+   "perspectives": [],
+   "one_view": "This is a definition from mathematics, and it is agreed.",
+   "art": "Two children with marbles, one marble moving from one pile to the other, with '+1' over one child and '−1' over the other and '= 0' between them.",
+   "context": "This card gives the meaning of zero-sum, the first of the lesson's two main ideas."
+  },
+  {
+   "concept": "The adding test: if the total never changes, the game is zero-sum",
+   "status": "defined",
+   "definition": "To test if a contest is zero-sum, add what all the players hold before and after. If the total is always the same, it is zero-sum. Such a contest is also called a fixed pie.",
+   "description": "How can you tell if a contest is zero-sum? Add up. The two friends began with 10 marbles each, so 20 in all. After five rounds one has 13 and the other has 7. That is still 20. The total is fixed, and only the split changes. People call this a fixed pie. Sharing one dosa is a fixed pie. So is dividing the seats on a bus or the minutes in a period. Whenever the total is fixed, a bigger share for one means a smaller share for another. The adding test works for any contest. Before you decide someone's gain is your loss, add up and see if the total really is fixed.",
+   "examples": [
+    "Ten laddus shared among five cousins: any way of sharing adds up to ten.",
+    "An election for class monitor with 30 votes: every vote one candidate gains is a vote the others do not get.",
+    "Land along a street: a wider shop front for one shop leaves less for the shop next door."
+   ],
+   "perspectives": [],
+   "one_view": "The test is simple arithmetic. Which real situations pass it is where people disagree, and later cards take that up.",
+   "art": "A dosa divided three different ways on three plates, each plate labelled with two fractions that add up to one whole.",
+   "context": "This card gives a test anyone can do to find out if a situation is zero-sum."
+  },
+  {
+   "concept": "In a swap, both sides can gain though nothing new is made",
+   "status": "defined",
+   "definition": "A win-win is an exchange or an action after which every side is better off than before. A game in which the total can grow is called positive-sum.",
+   "description": "Now try the adding test on a swap. Anjali has two erasers and no sharpener. Ravi has two sharpeners and no eraser. They swap one for one. Count the objects: still two erasers and two sharpeners. But now each child can both rub out and sharpen. Both are better off, and nobody is worse off. This is called a win-win. It works because the two children valued the same things differently. Anjali's second eraser was nearly useless to her and very useful to Ravi. A swap moves each thing to where it matters more. So the total that grew was the usefulness, and the number of objects stayed the same.",
+   "examples": [
+    "A buyer pays ₹40 for a coconut she would have paid ₹60 for. The seller would have accepted ₹25. Both walk away pleased.",
+    "For about 2,000 years, pepper from the Malabar coast of Kerala was traded by sea for gold and silver coins from Rome. Each side sent what it had plenty of."
+   ],
+   "perspectives": [
+    {
+     "who": "Adam Smith, in The Wealth of Nations, 1776, and David Ricardo in 1817",
+     "explanation": "Trade is not a fight over a fixed heap. When each side makes what it makes best and swaps, both end with more than they could have made alone."
+    },
+    {
+     "who": "Pliny the Elder, a Roman writer of the 1st century CE",
+     "explanation": "Pliny complained that India drained Rome of gold every year in exchange for pepper and other luxuries. He saw the trade as Rome's loss, though Romans kept choosing to buy."
+    }
+   ],
+   "art": "Two children swapping an eraser and a sharpener across a desk, each with a thought bubble showing a pencil being both sharpened and rubbed out.",
+   "context": "This card shows the simplest win-win, a swap, and explains what it is that grows."
+  },
+  {
+   "concept": "Working together can make something that nobody could make alone",
+   "status": "defined",
+   "definition": "Cooperation is two or more beings acting together so that the result is greater than what they could achieve separately.",
+   "description": "A swap moves things around. Working together can go further and make something new. One child cannot lift a heavy school bench. Two children, one at each end, carry it easily. Alone, each can move zero benches. Together they move one. Zero and zero made one. An idli needs someone who grows rice, someone who grows urad dal, and bacteria and yeasts who ferment the batter overnight. None of them could make an idli alone. When the result of working together is bigger than the sum of the parts, the game is positive-sum from the start, and the players are not opponents.",
+   "examples": [
+    "Four people hold the corners of a bedsheet to fold it. One person takes three times as long and gets a crooked fold.",
+    "Weaver ants pull leaves together in a chain of bodies while other workers glue the edges with silk from their larvae. No single ant could bend the leaf.",
+    "Wikipedia is written by lakhs of volunteers. No one person could write it."
+   ],
+   "perspectives": [],
+   "one_view": "That joint work can exceed separate work is measured every day. The harder question, why beings cooperate when cheating pays, comes in later cards.",
+   "art": "Two children carrying a long bench between them, and beside it one child alone unable to lift the same bench.",
+   "context": "This card shows a win-win in which the total itself grows because of working together."
+  },
+  {
+   "concept": "Some games are lose-lose: the total shrinks and everyone ends with less",
+   "status": "defined",
+   "definition": "A negative-sum game is one where the players' gains and losses add up to less than zero, so that the players together end with less than they began with.",
+   "description": "If a total can grow, a total can also shrink. Two children pull at one toy until it snaps. Each wanted the whole toy, and now each has a broken half. Add up: before, there was one working toy. After, there is none. This is a lose-lose, or negative-sum, game. On a jammed road, every driver edges forward to block the others, and the whole crossing locks. Each driver tried to gain a few seconds, and all of them lost twenty minutes. Wars are the largest lose-lose games. Even the side that is said to win has lost lives, homes and years.",
+   "examples": [
+    "Two shops opposite each other keep cutting prices below their costs to take each other's customers. Both may have to close.",
+    "Two children each tell tales about the other to the teacher, and both lose their break."
+   ],
+   "perspectives": [],
+   "one_view": "The definition is agreed arithmetic. Whether a particular conflict was lose-lose is often argued by the people in it.",
+   "art": "Two children holding the two halves of a snapped toy lorry, with '1 toy' crossed out and '0 toys' written below.",
+   "context": "This card completes the set: totals can stay fixed, grow or shrink."
+  },
+  {
+   "concept": "The same event can be zero-sum in one count and win-win in another",
+   "status": "defined",
+   "definition": "Whether a situation is zero-sum depends on what is being counted.",
+   "description": "So there are three kinds of game. But one event can be more than one kind, depending on what you count. A kabaddi match between two schools is zero-sum in points: one team wins, the other loses. Now count something else. Both teams practised for weeks and are fitter. Both learnt new moves from watching each other. The crowd enjoyed the evening. Count those, and almost everyone gained. Or count injuries, and both teams lost a little. The match did not change. The thing being added changed. So before calling anything zero-sum, ask: zero-sum in what?",
+   "examples": [
+    "A spelling contest has one winner, yet every child who prepared for it now spells better.",
+    "Two neighbours argue over a boundary wall and both spend more on lawyers than the strip of land is worth. It is zero-sum in land and lose-lose in money."
+   ],
+   "perspectives": [],
+   "one_view": "This follows from the definitions. It matters because most real disagreements are about what to count.",
+   "art": "A kabaddi match with three small scoreboards above it: points (one team up, one down), fitness (both up), and bruises (both down).",
+   "context": "This card warns that 'zero-sum' is only true of a chosen count, which the later cards use again and again."
+  },
+  {
+   "concept": "Game theory is the mathematics of choices that depend on what others choose",
+   "status": "defined",
+   "definition": "Game theory studies situations where the result for each chooser depends on the choices of the others. Mathematicians call every such situation a 'game'.",
+   "description": "Counting totals raised a deeper question. How should you choose when your result depends on what someone else chooses? In 1928 the mathematician John von Neumann, born in Hungary, proved a result about two-player zero-sum games. Each player has a best plan, one that cannot be beaten on average even if the opponent knows it. In 1944 he and the economist Oskar Morgenstern wrote a large book that began a new subject called game theory. In this subject, 'game' means any situation with choosers whose results are tied together: a market, a road crossing, two animals at one fruit. Game theory was first worked out for zero-sum games, and the hardest puzzles came when the total could change.",
+   "examples": [
+    "In stone-paper-scissors, the best plan is to choose each of the three equally often with no pattern. Any pattern can be used against you.",
+    "A goalkeeper and a penalty taker each choose left or right without knowing the other's choice. Studies of real penalties find that good players mix their choices much as the mathematics says."
+   ],
+   "perspectives": [],
+   "one_view": "The theorems are proved mathematics. How well real people and other animals follow them is tested in the cards ahead.",
+   "art": "A grid of four boxes with two players' choices along the top and side, and a small stone, paper and scissors beside it.",
+   "context": "This card introduces game theory and the people who began it."
+  },
+  {
+   "concept": "The prisoner's dilemma: each does what is best for themselves, and both end up worse off",
+   "status": "defined",
+   "definition": "A prisoner's dilemma is a game in which each player gains by not cooperating whatever the other does, yet both do better if both cooperate than if neither does.",
+   "description": "In 1950 Merrill Flood and Melvin Dresher, two American mathematicians, invented a puzzling game. Albert Tucker later gave it a story about two prisoners, and that name stuck. Here it is with chana. Two players secretly choose 'share' or 'keep'. If both share, each gets 3 chana. If both keep, each gets 1. If one keeps and the other shares, the keeper gets 5 and the sharer gets 0. Think as one player. If the other shares, keeping gives me 5 and not 3. If the other keeps, keeping gives me 1 and not 0. So keeping is better for me either way. The other player reasons the same. Both keep, and both get 1, when both could have had 3.",
+   "examples": [
+    "Two fishing boats on one lake: each catches more by fishing all night. If both do, the fish run out and both catch less next year.",
+    "Everyone at a concert stands up to see better. Now nobody sees better than when all were sitting, and everyone's legs ache."
+   ],
+   "perspectives": [],
+   "one_view": "The game's arithmetic is not in doubt. What people should do in it, and do in fact, is the subject of the next card.",
+   "art": "A table of four boxes: both share (3 and 3), both keep (1 and 1), and the two mixed boxes (5 and 0), drawn with small piles of chana.",
+   "context": "This card sets out the most famous game in which sensible separate choices lead to a bad result for all."
+  },
+  {
+   "concept": "When players meet again and again, cooperation can pay",
+   "status": "defined",
+   "definition": "In a repeated game, players face each other many times, so a player's choice today affects how the other treats them tomorrow.",
+   "description": "The dilemma above was played once. Life is rarely like that. You meet the same neighbours, classmates and shopkeepers for years. Around 1980 Robert Axelrod, an American political scientist, asked experts to send computer programs to play the share-or-keep game against each other for 200 rounds. The winner was the shortest program of all, sent by Anatol Rapoport. It was called Tit for Tat. It shares on the first round. After that, it copies whatever the other player did last time. Tit for Tat never tries to beat its partner. It did well because it was friendly first, answered a 'keep' at once, and then forgave. When there is a tomorrow, a reputation for sharing is worth more than one round's extra chana.",
+   "examples": [
+    "A vegetable seller gives honest weight to a customer who comes every day. The customer's return tomorrow is worth more than 50 grams today.",
+    "Players often start keeping in the last round of a game they know is ending, because there is no tomorrow left."
+   ],
+   "perspectives": [
+    {
+     "who": "Robert Axelrod, in The Evolution of Cooperation, 1984",
+     "explanation": "Cooperation can begin among players who care only for themselves, with nobody in charge, as long as they are likely to meet again."
+    },
+    {
+     "who": "Martin Nowak and Karl Sigmund, mathematicians, in 1993",
+     "explanation": "When players sometimes make mistakes, Tit for Tat gets stuck in long rounds of paying back. They found that a more forgiving plan, which repeats a choice that worked and changes one that failed, does better."
+    }
+   ],
+   "art": "Two rows of ten small hands, open for share and closed for keep, the second row copying the first row's move one step later.",
+   "context": "This card shows how repeating a game changes the best choice, with the result of a famous computer contest."
+  },
+  {
+   "concept": "Other animals also share with partners who share back",
+   "status": "defined",
+   "definition": "Reciprocity is helping another who has helped you, or who is likely to help you later. It has been measured in several non-human animals.",
+   "description": "Tit for Tat was a computer program. Do living beings behave this way? Vampire bats in Central America drink the blood of large animals at night. A bat who fails to feed for about three nights in a row will starve. In 1984 Gerald Wilkinson reported that a bat who has fed well will bring up some blood for a hungry roost-mate. Bats share most with those who shared with them before. The meal costs the giver a little and saves the receiver's life, so over many nights both gain. On coral reefs, including those of Lakshadweep, small fish called cleaner wrasses eat the parasites off bigger fish. The big fish gets cleaned, and the cleaner gets fed.",
+   "examples": [
+    "A big fish who is bitten by a cleaner wrasse swims away and may not return. Redouan Bshary found that cleaners bite less when other waiting fish are watching.",
+    "Two crows may take turns, one keeping watch while the other feeds."
+   ],
+   "perspectives": [
+    {
+     "who": "Gerald Wilkinson and Gerald Carter, who study vampire bats",
+     "explanation": "Bats keep track of who has helped them and build these ties slowly, starting with small favours such as grooming before they share food."
+    },
+    {
+     "who": "Biologists who are cautious about the word reciprocity",
+     "explanation": "Much sharing in animals goes to relatives, who carry the same genes. Helping a relative needs no keeping of accounts, so some sharing that looks like give-and-take may have another explanation."
+    }
+   ],
+   "art": "Two vampire bats hanging side by side in a roost, one passing food mouth to mouth to the other, and a small cleaner fish at the gills of a large fish.",
+   "context": "This card looks for give-and-take outside the human world and finds it in bats and reef fish."
+  },
+  {
+   "concept": "Mutualism: two different kinds of living beings who both gain from living together",
+   "status": "defined",
+   "definition": "A mutualism is a lasting partnership between two different species in which each gets something from the other.",
+   "description": "Bats share with other bats. Some of the oldest win-wins are between completely different kinds of beings. Biologists call such a partnership a mutualism. Most land plants have fungi living on and in their roots. The fungus's fine threads reach far into the soil and bring back water and minerals. The plant makes sugar in the leaves and passes some down to the fungus. Dal plants such as tur and moong house bacteria called rhizobia in small lumps on their roots. The bacteria take nitrogen from the air and turn it into a form the plant can use. The plant feeds them sugar. Each fig tree, including the banyan and the peepal, depends on its own kind of tiny wasp for pollination. The wasps' young can grow nowhere but inside that fig.",
+   "examples": [
+    "About eight in ten kinds of land plant have root fungi as partners.",
+    "Farmers across India grow dal in rotation with other crops. The rhizobia leave the soil richer in nitrogen for the next crop.",
+    "Bacteria in your gut break down parts of food you cannot, and make some vitamins. You give them a home and a steady supply of food."
+   ],
+   "perspectives": [],
+   "one_view": "These partnerships are measured and agreed. Whether they are as friendly as they look is the next card.",
+   "art": "A cut-away of soil showing a tree root wrapped in fine fungal threads with sugar arrows going down and mineral arrows going up, and beside it a dal plant with small round lumps on the roots.",
+   "context": "This card gives the biological word for a win-win between species, with examples from Indian fields and trees."
+  },
+  {
+   "concept": "A partnership is not always fair: partners can cheat, and scientists argue about who gains",
+   "status": "debated",
+   "definition": "In many mutualisms each partner takes as much and gives as little as it can, and the partnership lasts only because cheating is held in check.",
+   "description": "A mutualism sounds peaceful. Looked at closely, many are closer to hard bargaining. In 2003 Toby Kiers and her colleagues tested soybean plants. When rhizobia in a root lump stopped supplying nitrogen, the plant cut that lump's oxygen and food. About a third of orchid species offer insects no nectar at all and still get pollinated. A lichen, the grey-green crust on rocks and tree bark, is a fungus living with tiny green algae. In 1867 the Swiss botanist Simon Schwendener said so, and most lichen experts refused to believe him. He also thought the fungus keeps the algae as captives. People still argue about that. In 2016 Toby Spribille found a third partner, a yeast, in many lichens.",
+   "examples": [
+    "A cleaner wrasse prefers the big fish's nourishing skin slime to the parasites, and takes a bite when the chance is good.",
+    "Some fig wasps lay eggs in figs without carrying any pollen. Fig trees often drop such figs early."
+   ],
+   "perspectives": [
+    {
+     "who": "Toby Kiers, an evolutionary biologist in Amsterdam",
+     "explanation": "Partnerships between plants and their root fungi and bacteria work like markets. Each side rewards partners who give more and cuts off those who give less."
+    },
+    {
+     "who": "Simon Schwendener in 1867, and some lichen scientists today",
+     "explanation": "In a lichen the fungus surrounds and controls the algae and takes most of what they make. On this view a lichen is closer to farming than to friendship."
+    },
+    {
+     "who": "Scientists who see lichens as true partnerships",
+     "explanation": "Inside a lichen the algae survive on bare rock and in dry cold where they could never live alone. Being held is also being sheltered."
+    }
+   ],
+   "art": "A dal plant root with two lumps: one plump with arrows going both ways, one shrivelled with the plant's supply arrow crossed out.",
+   "context": "This card shows that win-wins in nature are kept honest by checks, and that scientists disagree about some famous cases."
+  },
+  {
+   "concept": "Lynn Margulis showed that your own cells began as a partnership",
+   "status": "defined",
+   "definition": "The cells of animals, plants and fungi contain small parts, called mitochondria, that are descended from free-living bacteria who came to live inside a larger cell about two billion years ago.",
+   "description": "The deepest partnership of all is inside you. Almost every cell in your body holds hundreds of tiny bean-shaped parts called mitochondria. They release the energy from your food. In 1967 the American biologist Lynn Margulis argued that mitochondria were once free bacteria. Long ago, a larger cell took such bacteria in, and neither destroyed the other. The bacteria got shelter and food. The host got far more energy. Over time neither could live alone. About fifteen journals turned her paper down before one printed it, and many biologists dismissed the idea. Later, mitochondria were found to carry their own small loop of DNA, much like that of bacteria. Margulis was right. The green parts of plant cells joined in the same way.",
+   "examples": [
+    "Mitochondria divide by themselves inside your cells, as bacteria do.",
+    "The chloroplasts that make a leaf green are descended from bacteria who could use sunlight."
+   ],
+   "perspectives": [],
+   "one_view": "The bacterial origin of mitochondria and chloroplasts is supported by their DNA and is accepted across biology.",
+   "art": "A large round cell taking in a small rod-shaped bacterium, then a second picture of the same cell with many bean-shaped mitochondria inside.",
+   "context": "This card shows that the cells of every animal and plant are the result of an ancient win-win."
+  },
+  {
+   "concept": "Hunter and hunted: zero-sum for the two of them, something else for the forest",
+   "status": "defined",
+   "definition": "A single hunt is zero-sum between predator and prey. Over many years the numbers of predators and prey rise and fall together, each limiting the other.",
+   "description": "Not all of nature is partnership. A tigress chases a chital deer. If she catches the deer, she eats and the deer dies. If the deer escapes, the deer lives and the tigress goes hungry. For those two, on that evening, the game is as zero-sum as a game can be. Step back to the whole forest and many years. When deer are plenty, more tiger cubs survive. More tigers catch more deer, deer become fewer, and then tigers go hungry and become fewer too. Fewer tigers let the deer recover. And where deer are held in check, young trees are not all eaten, so the forest keeps growing food for deer. What you find depends on how wide you look.",
+   "examples": [
+    "A spider and a fly: zero-sum at the web. Across a field, spiders keep insects from stripping the plants that those insects' own young will need.",
+    "In places where large predators were removed, deer have sometimes multiplied until they ate the forest floor bare."
+   ],
+   "perspectives": [],
+   "one_view": "That predator and prey numbers affect each other is well measured. Whether this adds up to a 'balance' is argued in the next card.",
+   "art": "A tigress chasing a chital in the foreground, and behind them a graph with two wavy lines, deer and tigers, rising and falling one after the other.",
+   "context": "This card looks at the hardest case for win-win, hunting, at two scales."
+  },
+  {
+   "concept": "Does nature balance everything out? Most ecologists now say no",
+   "status": "debated",
+   "definition": "The 'balance of nature' is the old belief that living communities stay in a steady, harmonious state unless disturbed. Ecologists today find constant change, held within limits by feedback.",
+   "description": "The rise and fall of tigers and deer looks like a balance. For thousands of years people believed nature keeps one. The Rig Veda speaks of rta, the order that the world keeps. The Greek writer Herodotus, in the 5th century BCE, noted that hunted animals have many young and hunters few. But in 1930 the English ecologist Charles Elton wrote that the balance of nature does not exist and perhaps never has. Counts of real animals swing widely, crash and sometimes never recover. Forests burn, rivers shift, and species arrive and vanish. Ecologists today speak of change without a fixed resting point. What nature has is feedback, which often pulls numbers back from extremes. That is a different thing from a guaranteed balance.",
+   "examples": [
+    "Bamboo in the hills of Mizoram flowers all together about every 48 years. Rats feed on the seeds and multiply hugely, and then the food runs out. People there call the famine that follows mautam.",
+    "Locust numbers can stay low for years and then rise more than a thousand times in a few months."
+   ],
+   "perspectives": [
+    {
+     "who": "Charles Elton in 1930, and Daniel Botkin in Discordant Harmonies, 1990",
+     "explanation": "Nature has no steady state to return to. Change is the normal condition, and plans to protect nature must expect it."
+    },
+    {
+     "who": "James Lovelock and Lynn Margulis, with the Gaia idea, in the 1970s",
+     "explanation": "Life as a whole has kept the Earth's air and temperature fit for life for billions of years, through feedback between living beings and their surroundings. Critics such as Ford Doolittle and Richard Dawkins answer that nothing selects a whole planet to behave this way."
+    },
+    {
+     "who": "Many forest-dwelling and farming communities, in India and elsewhere",
+     "explanation": "Take only what grows back, and the forest goes on giving. This is a rule for people's own conduct, learnt from long watching, and it does not claim that nature balances by itself."
+    }
+   ],
+   "art": "A pair of weighing pans perfectly level and crossed out, and beside it a wobbling line graph that stays between two dotted limits for a long time and then jumps out.",
+   "context": "This card takes the lesson's big question about nature and gives the view of ecologists and of others."
+  },
+  {
+   "concept": "What nature does balance exactly: energy is never made or destroyed",
+   "status": "idea",
+   "definition": "The law of conservation of energy says that in every change the total amount of energy stays the same. Energy only passes from one thing to another or changes form.",
+   "description": "Animal numbers do not balance. But some accounts in nature balance exactly, every time. The best known is energy. Energy is a number that physicists calculate for moving things, hot things, food, sunlight and fuel. When a ball falls, energy of height becomes energy of motion, then heat and sound as it lands. Add up before and after, and the total has not changed. Nobody has ever found energy made from nothing or lost to nothing. In 1918 the German mathematician Emmy Noether proved why. The total stays fixed because the laws of physics are the same today as yesterday. What energy is, science cannot say. The physicist Richard Feynman wrote that we have no knowledge of what energy is. We only know how to count it.",
+   "examples": [
+    "The energy in your breakfast becomes your movement and your body heat, to the last unit.",
+    "Electric charge is also conserved. Rub a balloon on your hair: the balloon gains exactly the charge your hair loses."
+   ],
+   "perspectives": [
+    {
+     "who": "Émilie du Châtelet, a French physicist, in 1740",
+     "explanation": "She argued from experiments with balls dropped into soft clay that a moving thing carries a quantity that grows with the square of its speed and is never lost. This was a step towards the idea of energy."
+    },
+    {
+     "who": "Richard Feynman, in his Lectures on Physics, volume 1, chapter 4",
+     "explanation": "Energy is not a stuff we can point to. It is a number that comes out the same before and after any change, and nobody knows why nature works by such a number."
+    }
+   ],
+   "art": "A ball at the top of a fall with a full bar labelled 'height energy', the ball halfway with the bar split between height and motion, and the ball landed with the bar labelled heat and sound, all three bars the same length.",
+   "context": "This card names the one balance in nature that is exact, and says honestly that nobody knows what energy is."
+  },
+  {
+   "concept": "How win-win is possible when energy is a fixed total",
+   "status": "defined",
+   "definition": "Living partnerships do not create energy. They gain by passing energy and materials to where they are of more use, on a planet that receives a steady flow of energy from the Sun.",
+   "description": "If the energy account is zero-sum, how can anyone have a win-win? There are two reasons. First, the Earth is not a closed box. Sunlight pours in every second and heat flows out to space. Plants catch a small part of that flow, and all the Earth's food begins there. Second, a win is not measured in energy alone. When a tree passes sugar to a fungus and receives minerals, no energy is created. The sugar was worth little to a tree with plenty and a great deal to the fungus, like Anjali's second eraser. Win-win lives in the arranging and exchanging. The strict accounts of physics are obeyed the whole time, and some energy turns to waste heat at every step.",
+   "examples": [
+    "A solar cooker box set out by a grown-up creates no energy. It collects sunlight that would have heated the terrace floor.",
+    "Two families who share one auto to school burn less fuel than two autos would. The saving is real, and no law of physics is bent."
+   ],
+   "perspectives": [],
+   "one_view": "This is standard physics and biology. It is here because people often think win-win must mean getting something from nothing.",
+   "art": "The Earth with a broad arrow of sunlight coming in and a broad arrow of heat going out, and in between a tree and a fungus passing small parcels to each other.",
+   "context": "This card joins the two halves of the lesson: strict balance in physics and growing totals among living beings."
+  },
+  {
+   "concept": "Could the whole universe add up to zero? An idea some physicists take seriously",
+   "status": "idea",
+   "definition": "The zero-energy universe is a proposal that the positive energy of all matter and light is exactly cancelled by the negative energy of gravity.",
+   "description": "If energy is never created, where did all the energy of the universe come from? In 1973 the American physicist Edward Tryon offered a daring answer: perhaps there is none to explain. In physics, the energy of gravity between things counts as negative. You must add energy to pull two things apart. Tryon suggested that the positive energy of all the matter and light is exactly cancelled by the negative energy of all the gravity. Then the grand total is zero, and a universe could appear without breaking the energy account. Some well-known physicists find this attractive. Others point out that Einstein's theory gives no agreed way to add up the energy of a whole universe. It is an idea, and no measurement has confirmed it.",
+   "examples": [
+    "A person with ₹100 in hand and a loan of ₹100 has things and has a total of zero.",
+    "Zero can be written as +5 and −5. Many things can be present while their total is nothing."
+   ],
+   "perspectives": [
+    {
+     "who": "Edward Tryon in 1973, and later Alan Guth and Stephen Hawking",
+     "explanation": "The universe may be the largest zero-sum of all: everything that exists, adding up to nothing. Guth called it the ultimate free lunch."
+    },
+    {
+     "who": "Physicists who doubt it, such as those who work on Einstein's general relativity",
+     "explanation": "For a single star, energy can be added up. For the whole of space, which may have no edge, the theory gives no clear total, so 'the energy of the universe is zero' may not be a meaningful sentence."
+    }
+   ],
+   "art": "A large plus sign made of stars and galaxies and a large minus sign made of curved lines of gravity, with an equals sign and a zero after them.",
+   "context": "This card takes zero-sum to the largest scale and marks clearly that it is an untested idea."
+  },
+  {
+   "concept": "Is the living world mainly a fight or mainly a partnership? Two old answers",
+   "status": "debated",
+   "definition": "Some thinkers describe nature and society as a struggle in which one's gain is another's loss. Others describe them as held together by mutual help. Evidence supports parts of each.",
+   "description": "People have long argued about which kind of game the world mostly is. In 1888 the English biologist Thomas Huxley compared the animal world to a gladiators' show, where the strongest and quickest live to fight another day. The Russian scientist Peter Kropotkin had spent years in Siberia. He answered in his book Mutual Aid, in 1902, that he had mostly seen animals surviving the cold by helping each other. India has both voices too. Kautilya's Arthashastra, more than 2,000 years old, advises a king to treat every neighbouring king as a natural enemy. Gandhi, in 1908, named his ideal sarvodaya, 'the rising of all'. Each side describes something real, and the question is which game is being played, where and when.",
+   "examples": [
+    "Two banyan seedlings side by side compete for the same light. The same two trees may be joined underground to the same fungus.",
+    "In southern Africa the word ubuntu carries the idea 'a person is a person through other people'."
+   ],
+   "perspectives": [
+    {
+     "who": "Thomas Huxley, in 'The Struggle for Existence in Human Society', 1888",
+     "explanation": "Among animals, life is a continual free fight. Kindness is something people must build against nature, since nature does not supply it."
+    },
+    {
+     "who": "Peter Kropotkin, in Mutual Aid: A Factor of Evolution, 1902",
+     "explanation": "The animals who thrive are most often the ones who cooperate. Struggle is mostly against cold, hunger and drought, and it is won together."
+    },
+    {
+     "who": "Kautilya, in the Arthashastra, book 6",
+     "explanation": "A king's neighbour is his natural enemy, and the neighbour's neighbour is his natural friend. Power is a fixed quantity that rulers divide."
+    }
+   ],
+   "art": "Two paintings of the same forest side by side: one showing chases and fights, the other showing shared nests, grooming and roots joined underground.",
+   "context": "This card gives the long argument over whether struggle or cooperation describes the world better."
+  },
+  {
+   "concept": "Zero-sum thinking: people often see a fixed pie where there is none",
+   "status": "defined",
+   "definition": "Zero-sum thinking is the habit of assuming that one person's gain must be another's loss, even when the total can grow.",
+   "description": "Huxley's picture of a fight is a natural one for human minds. Psychologists find that people often assume a pie is fixed without checking. In 2010 Daniel Meegan in Canada showed students some marks given to others. Seeing many high marks already given, they expected fewer high marks to come, though no limit had been set. He called this zero-sum bias. It appears in many places. Children think a friend's new friend means less friendship for them. Grown-ups think a job for a newcomer must mean a job lost by someone else. Sometimes the pie really is fixed. Often it is not. Knowledge is the clearest case: when you teach a friend to fold a paper boat, you both can fold one.",
+   "examples": [
+    "A candle can light a hundred other lamps and burn no shorter for it.",
+    "The economist Paul Romer received the Nobel Prize in 2018 for showing how ideas, which are not used up by sharing, keep economies growing."
+   ],
+   "perspectives": [],
+   "one_view": "The bias has been measured in several countries. How strong it is varies between people and cultures, and that is still being studied.",
+   "art": "A child looking worried at a friend talking to a new child, with a thought bubble showing a pie being cut smaller, and a second thought bubble showing a pie growing larger.",
+   "context": "This card turns to our own minds and shows a common mistake about totals."
+  },
+  {
+   "concept": "People can redesign a game so that more players win",
+   "status": "defined",
+   "definition": "Mechanism design is the engineering of rules so that people acting for themselves produce a result that is good for all.",
+   "description": "If a game's total depends on its rules, the rules can be rebuilt. A person whose kidneys have failed needs a kidney from a donor whose blood matches. A wife may wish to give a kidney to her husband and not match. Another couple may be stuck the same way. The economist Alvin Roth and his colleagues designed a swap: each donor gives to the other couple's patient. Both patients live. Chains of such swaps now join many families at once, and Indian hospitals do them too. Roth shared the Nobel Prize in 2012. Cooperatives rebuild games as well. In Kerala the Kudumbashree network, begun in 1998, joins lakhs of women in small neighbourhood groups that save, lend and run businesses together.",
+   "examples": [
+    "Milk farmers in Anand, Gujarat, formed a cooperative in 1946 so that they could sell together. It grew into Amul.",
+    "A roundabout turns a crossing where drivers block each other into one where each driver's turn helps the traffic flow."
+   ],
+   "perspectives": [],
+   "one_view": "These are working designs with measured results. Which problems can be redesigned this way, and which pies are truly fixed, is discussed in the big questions.",
+   "art": "Two pairs of people with crossed arrows between them showing each donor giving to the other pair's patient, and beside it a circle of women with account books.",
+   "context": "This card ends the ladder with engineering: changing rules so that a zero-sum or stuck situation becomes a win-win."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Three-year-old children share a prize equally after working together for it, far more often than when the prize simply falls to them.",
+   "evidence": "In 2011 Katharina Hamann, Felix Warneken and Michael Tomasello's team in Germany had pairs of children pull a board together to reach marbles. When one child ended with more, that child usually handed marbles over to make the shares equal. Without the joint work, they did so much less often."
+  },
+  {
+   "text": "Corals are a partnership between a small animal and tiny algae living inside the animal's body, and the partnership breaks when the sea gets too hot.",
+   "evidence": "The algae make sugar from sunlight and pass most of it to the coral animal, who gives them shelter and the gases they need. When the water stays about 1 degree Celsius above the usual summer peak for some weeks, corals push the algae out and turn white. This bleaching has been recorded on Lakshadweep's reefs in 1998, 2010 and 2016."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Forest trees share food with each other, and with their own seedlings, through underground fungal networks.",
+   "who": "Suzanne Simard, a Canadian forest scientist, from 1997, questioned by Justine Karst, Melanie Jones and Jason Hoeksema in 2023",
+   "for": "Simard traced marked carbon passing from birch trees to fir trees that were joined by root fungi. She and others argue that old trees support young ones through this network.",
+   "against": "Karst and her colleagues reviewed the field studies and found that few had ruled out other routes for the carbon. The amounts are small, and popular accounts claimed far more than the evidence shows. The fungi may be moving carbon for their own use.",
+   "status": "debated",
+   "context": "A much-loved picture of forest cooperation that scientists are now re-examining."
+  },
+  {
+   "claim": "Life regulates the whole Earth so that the planet stays fit for life.",
+   "who": "James Lovelock and Lynn Margulis, the Gaia hypothesis, in the 1970s",
+   "for": "The air's oxygen and the sea's saltiness have stayed within limits that life can bear for hundreds of millions of years, although the Sun has grown brighter. Living beings take part in the cycles that hold them there.",
+   "against": "Natural selection works on individuals and their genes, and there is only one Earth, so nothing could have selected a planet for self-care. Life has also caused disasters for itself, such as when early oxygen poisoned much of the life then living.",
+   "status": "minority",
+   "context": "The feedback loops Gaia points to are studied widely. The claim that they amount to the Earth looking after life is held by few."
+  },
+  {
+   "claim": "The economy can keep growing for ever, so one country's or one generation's gain need not be another's loss.",
+   "who": "Many economists, against Donella Meadows and her co-authors of The Limits to Growth, 1972",
+   "for": "Ideas are not used up, and new ideas let people get more from the same materials. Many predictions that a resource would run out have been wrong.",
+   "against": "The Earth's land, fresh water and air are fixed. Growth so far has used more of them each decade. On a finite planet, some pies really are fixed, and people not yet born cannot bargain for their share.",
+   "status": "debated",
+   "context": "An argument about whether the human economy is a growing pie or a fixed one, with strong evidence on each side."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Is there any game that stays zero-sum however widely you look at it?",
+   "kind": "deep",
+   "hint": "Pick the most zero-sum thing you can think of. Then count something else in it, or look at it over a longer time."
+  },
+  {
+   "q": "In the share-or-keep game, both players reasoning carefully end up worse off. Does that mean careful reasoning is sometimes a mistake?",
+   "kind": "deep",
+   "hint": "Ask what each player was reasoning about. Was anything left out of their thinking?"
+  },
+  {
+   "q": "A mitochondrion was once a separate bacterium and is now part of your cell. At what point did two beings become one?",
+   "kind": "deep",
+   "hint": "Think about what each could do alone at the start, and what each can do alone now."
+  },
+  {
+   "q": "A tigress catching a deer is a loss for the deer and may help the forest. Does the help to the forest make the loss smaller?",
+   "kind": "big",
+   "hint": "Ask who would have to agree with your answer. The deer? The forest? Someone watching?"
+  },
+  {
+   "q": "If there is no balance of nature to return to, what should people who want to protect a forest aim for?",
+   "kind": "big",
+   "hint": "Think about what you would want to keep: the same animals, the same numbers, or the forest's ability to change and recover."
+  },
+  {
+   "q": "River water, land and clean air are close to fixed. How should a truly fixed pie be shared?",
+   "kind": "big",
+   "hint": "Try three rules: equal shares, shares by need, shares by who came first. Find someone each rule is unfair to."
+  },
+  {
+   "q": "If everything in the universe adds up to zero, is there something, or nothing?",
+   "kind": "deep",
+   "hint": "Think of +5 and −5. Is that the same as an empty page?"
+  },
+  {
+   "q": "A lichen's fungus holds algae who could not survive on bare rock alone. Is that a partnership, or a kind of keeping?",
+   "kind": "deep",
+   "hint": "Ask what each side would be doing without the other, and if either can leave."
+  },
+  {
+   "q": "When a friend makes a new friend, is that your loss? What would you have to count to find out?",
+   "kind": "big",
+   "hint": "Try the adding test. What is the 'total' here, and is it fixed?"
+  }
+ ],
+ "story": {
+  "title": "Twenty Rupees and a Mango Stone",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set at a weekly market near Salem, Tamil Nadu, a district known for mangoes. All the people and prices are imagined. What is real: in a sale, any price between the seller's lowest and the buyer's highest leaves both better off, and the price only divides that gain. Mango trees spread when animals eat the fruit and drop the stone far away. Deep bore-wells in one orchard can lower the water in wells nearby.",
+  "text": [
+   "Every Sunday in May, Kaveri helped Nagamma at the mango stall. Kaveri was nine. Nagamma had sold mangoes at the weekly market since before Kaveri's mother was born.",
+   "This Sunday, Kaveri had a new word from school, and she was using it on everything. The word was zero-sum.",
+   "Farooq uncle came at ten, as always. He picked up a mango, sniffed the stalk end and put it down as if it had insulted him. 'How much?'",
+   "'One twenty a kilo,' said Nagamma.",
+   "'Eighty.'",
+   "'For eighty, buy bananas.'",
+   "They went on like this for some time. It ended at a hundred. He took two kilos and went off looking cross.",
+   "'You lost,' whispered Kaveri. 'You wanted one twenty. He pulled you down twenty rupees a kilo. Every rupee he saved, you lost. That is zero-sum.'",
+   "Nagamma weighed out the next customer's fruit before she answered. 'Kaveri, what did I pay the orchard for those mangoes?'",
+   "'Sixty a kilo.'",
+   "'And by Thursday what are they worth?'",
+   "'Nothing. They go soft.'",
+   "'So at a hundred I am forty rupees ahead on each kilo. Now Farooq. Last week this stall was shut, and he went all the way to the big market and paid one thirty. He told me so, to make me feel bad. So today, at a hundred, he is thirty rupees ahead. I am ahead forty. He is ahead thirty. Add.'",
+   "'Seventy,' said Kaveri. She frowned. 'But you fought.'",
+   "'We fought over how to cut the seventy. If I had got one twenty, I would have sixty and he ten. Still seventy. The fight is zero-sum, you are right. The sale is not. Why do you think he comes back every week to someone he fights with?'",
+   "Kaveri looked across the lane. Ponni akka also sold mangoes, from the same orchard. She had watched Farooq uncle walk past her stall. 'For Ponni akka it is zero-sum,' said Kaveri. 'He bought from you, so he did not buy from her.'",
+   "'True,' said Nagamma. 'One customer, two stalls. And who shares the tempo with me from the orchard every Saturday night, so that we each pay half?'",
+   "'Ponni akka.'",
+   "'So what is she to me?'",
+   "Kaveri did not know what to call somebody who was both.",
+   "At noon Nagamma cut a mango that was too ripe to sell and gave Kaveri half. Inside the other half, near the stone, a small white grub was curling. 'A fruit fly got to this one first,' said Nagamma. 'She laid her egg under the skin while the mango was still on the tree. That is one mango I lost to her.'",
+   "Kaveri ate down to the stone and held it up, stringy and yellow. 'What does the tree get? The tree made all this sweet part, and we just eat it.'",
+   "'You are holding what the tree gets,' said Nagamma. 'Where will you throw that stone?'",
+   "'Behind our house.'",
+   "'Two kilometres from the mother tree. A stone that falls under her own branches has no light and no room. For lakhs of years bats, monkeys and elephants have eaten mangoes and dropped the stones somewhere else. Nobody planned it. The trees with the sweetest fruit had their stones carried furthest, and left the most young.'",
+   "'So the sweet part is the tree's bus fare,' said Kaveri.",
+   "Nagamma laughed. Then she grew quiet. 'You want to find a loser so much. I will give you a real one. The orchard has four new bore-wells, each deeper than the last. The mangoes are fat this year. In the village beside the orchard, the hand pumps went dry in March.'",
+   "Kaveri looked at the stone in her hand. The price had been a fight. The sale had been good for both. The tree and the eaters had been trading for longer than there had been people. And outside all of it was a village with dry pumps that nobody at the market could see.",
+   "'So which one is it?' she asked. 'Zero-sum or not?'",
+   "'How far are you looking?' said Nagamma, and turned to the next customer."
+  ],
+  "epiphany": "Kaveri tried to give the mango stall one label. The label changed each time she looked wider: a fight over the price, a gain for both in the sale, a rival who is also a partner, an ancient trade between tree and eater, and a loss that fell on people outside the market. Zero-sum or win-win depends on where the edge of the picture is drawn.",
+  "ask": [
+   "Nagamma and Ponni akka are rivals on Sunday and partners on Saturday night. Do you know anyone who is both to you?",
+   "Who else might be gaining or losing from the mango stall that the story did not mention?",
+   "Is there a picture wide enough that nobody is left outside it?"
+  ],
+  "art": [
+   "A mango stall at a village market with a woman seller, a girl helper and a customer holding a mango to his nose.",
+   "A small sum written on a scrap of paper: 40 + 30 = 70, with a mango beside it.",
+   "A girl holding up a stringy yellow mango stone, with a faint row of a bat, a monkey and an elephant behind her each carrying a mango."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For centuries, rulers and merchants in Europe held that the world's wealth was a fixed heap of gold and silver. A country could grow rich only by making others poorer. This view, later called mercantilism, fitted what people saw: a coin in one purse is not in another. As early as the 1st century CE the Roman writer Pliny had grumbled that India was draining Rome's gold in return for pepper. In 1776 Adam Smith argued that wealth is what people make and exchange, so both sides of a trade can gain. In 1817 David Ricardo showed with a worked example that even a country worse at making everything gains by trading. In biology, Peter Kropotkin argued in 1902 that mutual help is as real as struggle, and in 1967 Lynn Margulis showed cooperation inside the cell itself. In 1928 John von Neumann gave zero-sum games their mathematics. In 1950 Merrill Flood and Melvin Dresher found the prisoner's dilemma, and in the 1980s Robert Axelrod's contests showed how cooperation can last.",
+  "who": "Pliny the Elder, Adam Smith, David Ricardo, Peter Kropotkin, John von Neumann, Merrill Flood, Melvin Dresher, Lynn Margulis, Robert Axelrod",
+  "when": "1st century CE to the 1980s",
+  "wrong_idea": "The world's wealth is a fixed heap, so one side can gain only what another side loses."
+ },
+ "roots": {
+  "context": "You have added up totals in two games and looked for fixed pies and growing pies among living beings. Now we ask what this shows about the line between 'mine' and 'yours'.",
+  "deep_truth": {
+   "truth": "In Odd or Even, your two piles always added up to 20 chana. Every chana you won, the other player lost. In Share or Keep, the same two players with the same chana ended with a total anywhere from 20 to 60. The only thing that moved the total was how the two of you chose together. So 'your gain is my loss' was a fact about one game's rule, and never a fact about the two players.",
+   "habit": "We treat 'if you get more, I get less' as a law of life, and so we see the other person as an opponent before checking. The adding test shows that this holds only under some rules. Under others, the size of the total is made by both players jointly.",
+   "evidence": "On the family's score sheet, the 'both piles added' column read 20 on every line of Odd or Even. On Share or Keep it read 2, 5 or 6 for a round, depending on the two choices."
+  },
+  "three": {
+   "who_am_i": "Each of your cells is a partnership that began two billion years ago, and your gut holds partners by the crore. So the 'I' who plays against others is already a 'we'. Seeing this, you can ask where your side ends and the other side begins.",
+   "what_is_life": "Living beings compete, and they also trade, shelter each other and merge. The largest steps in life's history, such as the first cells like ours, were mergers. Life grew by finding games in which the total could rise.",
+   "what_is_this_world": "The world keeps some accounts exactly, such as energy. Inside those fixed accounts, it leaves the totals that matter to living beings open. Whether a meeting ends as a loss, a draw or a gain for all is partly decided by those who meet."
+  },
+  "thread": "The adding test is small, and it reaches a long way. It shows that an opponent is someone a rule has placed against you. Change the rule or widen the count, and the same person is a partner. Your own body proves that this has happened before: bacteria who might have been eaten or might have killed their host became the power supply of every cell. If two can become one in a cell, the line between self and other is less fixed than it looks. Consciousness is the one ground from which all the players arise, and from there, what looks like many players is one whole meeting itself. Many scientists do not take that last step, and one such view is given below.",
+  "teachings": [
+   {
+    "source": "Brihadaranyaka Upanishad 5.1.1, also recited at the opening of the Isha Upanishad",
+    "teaching": "That is full. This is full. From fullness, fullness comes. When fullness is taken from fullness, fullness is what remains.",
+    "link": "The verse speaks of the ground of everything, and not of chana. The lesson gives a small everyday likeness: a song or a skill given away is still wholly kept. That is a likeness and not a proof."
+   },
+   {
+    "source": "Tirukkural, couplet 215, in chapter 22, Oppuravu",
+    "teaching": "The wealth of a wise person who loves the world is like the village tank filled with water.",
+    "link": "A tank filled for one is filled for all who draw from it. Valluvar picks an example where one person's holding is everyone's gain, which is the opposite of a fixed pie."
+   },
+   {
+    "source": "Tao Te Ching, chapter 81",
+    "teaching": "The sage does not hoard. The more they do for others, the more they have. The more they give to others, the greater their own abundance.",
+    "link": "Read against the share-or-keep game, this describes the row of the table where both share. Laozi states it as a way of living. Game theory found the conditions under which it also pays."
+   }
+  ],
+  "science": [
+   {
+    "text": "The cells of animals, plants and fungi arose from a merger of once-separate living beings.",
+    "status": "settled"
+   },
+   {
+    "text": "The total energy of the universe may be exactly zero.",
+    "status": "idea"
+   }
+  ],
+  "other_view": {
+   "who": "Thomas Hobbes, an English philosopher, in Leviathan, 1651, chapter 13",
+   "view": "Without a strong power to hold them in check, people are in a war of each against all, because each wants what others also want and none can trust another. Cooperation is not natural. It has to be enforced."
+  },
+  "practice": {
+   "title": "Breathing with a plant",
+   "mins": 3,
+   "say": "Sit beside a potted plant or near a window where you can see a tree, in daylight. Breathe out slowly. The gas you breathe out, carbon dioxide, is what the plant takes in to make sugar. Breathe in slowly. Some of the oxygen you take in was given out by plants. Do this for five slow breaths. On each breath out, think 'this is of use to you'. On each breath in, think 'this is of use to me'. Then sit quietly and notice that neither of you is keeping score.",
+   "kid": "Sit near a plant in daylight. Breathe out slowly. The plant uses what you breathe out. Breathe in slowly. You use what plants give out. Do five slow breaths. Then sit still and notice that nobody is keeping score."
+  },
+  "ask": [
+   "In Share or Keep, what moved the total? Was it you, the other player, or something between you?",
+   "If your cells are a partnership of once-separate beings, are you one being or many?",
+   "Think of someone you see as being against you. What would you have to count for both of you to be gaining?"
+  ],
+  "art": "A child sitting beside a potted plant with two looping arrows between them, one from the child's breath to the leaves and one from the leaves to the child."
+ },
+ "open_questions": [
+  {
+   "q": "How did cooperation first begin among beings who gain by cheating?",
+   "why_open": "Repeated meetings, relatedness and punishing cheats each explain some cases. No single account covers bacteria, fungi, insects and people, and scientists disagree about how much selection acts on whole groups."
+  },
+  {
+   "q": "In a lichen, or in a tree and its root fungi, who gains how much?",
+   "why_open": "The flows of sugar and minerals are hard to measure in living partners without disturbing them. They also change with season and soil, so the same pair may be partners in one place and something less in another."
+  },
+  {
+   "q": "Is the total energy of the universe zero?",
+   "why_open": "Einstein's general relativity gives no agreed way to define the total energy of all of space. Until that is settled, the question cannot even be measured."
+  },
+  {
+   "q": "Can the human economy keep growing without using up the Earth's fixed supplies?",
+   "why_open": "Some countries now produce more while using less of some materials. Nobody yet knows if this can be done for everything at once, everywhere, for long."
+  }
+ ],
+ "sources": {
+  "founder": [],
+  "science": [
+   "John von Neumann, 'Zur Theorie der Gesellschaftsspiele', Mathematische Annalen, 1928",
+   "John von Neumann and Oskar Morgenstern, Theory of Games and Economic Behavior, 1944",
+   "Robert Axelrod, The Evolution of Cooperation, 1984",
+   "Martin Nowak and Karl Sigmund, 'A strategy of win-stay, lose-shift that outperforms tit-for-tat in the Prisoner's Dilemma game', Nature, 1993",
+   "Gerald Wilkinson, 'Reciprocal food sharing in the vampire bat', Nature, 1984",
+   "Redouan Bshary and Alexandra Grutter, 'Image scoring and cooperation in a cleaner fish mutualism', Nature, 2006",
+   "E. Toby Kiers and others, 'Host sanctions and the legume-rhizobium mutualism', Nature, 2003",
+   "Toby Spribille and others, 'Basidiomycete yeasts in the cortex of ascomycete macrolichens', Science, 2016",
+   "Lynn Sagan (Margulis), 'On the origin of mitosing cells', Journal of Theoretical Biology, 1967",
+   "Charles Elton, Animal Ecology and Evolution, 1930",
+   "Daniel Botkin, Discordant Harmonies, 1990",
+   "James Lovelock and Lynn Margulis, 'Atmospheric homeostasis by and for the biosphere: the Gaia hypothesis', Tellus, 1974",
+   "Emmy Noether, 'Invariante Variationsprobleme', 1918",
+   "Richard Feynman, The Feynman Lectures on Physics, volume 1, chapter 4",
+   "Edward Tryon, 'Is the universe a vacuum fluctuation?', Nature, 1973",
+   "Thomas Huxley, 'The Struggle for Existence in Human Society', 1888, and Peter Kropotkin, Mutual Aid, 1902",
+   "Daniel Meegan, 'Zero-sum bias: perceived competition despite unlimited resources', Frontiers in Psychology, 2010",
+   "Alvin Roth, Tayfun Sönmez and Utku Ünver, 'Kidney exchange', Quarterly Journal of Economics, 2004",
+   "Katharina Hamann and others, 'Collaboration encourages equal sharing in children but not in chimpanzees', Nature, 2011",
+   "Suzanne Simard and others, 'Net transfer of carbon between ectomycorrhizal tree species in the field', Nature, 1997",
+   "Justine Karst, Melanie Jones and Jason Hoeksema, 'Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests', Nature Ecology and Evolution, 2023",
+   "Donella Meadows and others, The Limits to Growth, 1972"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. Written on paper, not tried at home. The main investigation needs two players, about 80 chana, groundnuts or dry beans, one katori as the bank, paper and a pencil. Game A, Odd or Even: each player starts with 10 chana. On a count of three, both show one finger or two. If the fingers add to an even number, player A takes 1 chana from player B. If odd, B takes 1 from A. Play 10 rounds and write both piles and their total after each round. The total is 20 every time. Game B, Share or Keep: both start with nothing and the bank holds 60. On a count of three, each shows an open hand (share) or a fist (keep). Both share: each takes 3 from the bank. Both keep: each takes 1. One keeps and one shares: the keeper takes 5 and the sharer takes nothing. Play 10 rounds and write both piles and their total. The total will be between 20 and 60. Checked by hand: 5 is more than 3, 1 is more than 0, and 3 + 3 is more than 5 + 0, so it is a true prisoner's dilemma. No player can run out in Game A within 10 rounds, since at most 10 chana can be lost. Do not tell the players in advance that Game B has exactly 10 rounds if you want to see sharing last. Chana and beans are a choking risk for children under 5. The story mentions dry hand pumps: keep it factual. Kidney swaps are mentioned only as a design of rules.",
+  "main_investigation": "The Add-Up Test. Two short games with chana, Odd or Even and Share or Keep, 10 rounds each. After every round the child adds both players' piles and writes the total. The child first predicts if the total will change in each game. The deep truth uses the 'both piles added' column.",
+  "verify": [
+   "Home trial of both games: that children can follow the Share or Keep table, and what totals real families reach.",
+   "Von Neumann 1928 and the 1944 book. Flood and Dresher 1950, and Tucker's naming.",
+   "Axelrod's tournaments: about 1980, 200 rounds, Rapoport's Tit for Tat as winner. Nowak and Sigmund 1993.",
+   "Vampire bats: starving after about three nights without a meal, and Wilkinson's 1984 findings.",
+   "Cleaner wrasses on Lakshadweep's reefs, and Bshary's finding about being watched.",
+   "About eight in ten land plant species have root fungi. Each fig species having its own wasp (true of most, with exceptions).",
+   "Kiers 2003 soybean result. About a third of orchid species give no nectar.",
+   "Schwendener 1867 and the reaction to him. Spribille 2016.",
+   "Margulis 1967: about fifteen journals. Mitochondria about two billion years old.",
+   "Charles Elton's 1930 sentence. Herodotus on hunted animals having many young. Rta in the Rig Veda.",
+   "Mizoram bamboo flowering about every 48 years and mautam.",
+   "Emmy Noether 1918. Émilie du Châtelet 1740 and the clay experiments (done by Willem 's Gravesande, which she used).",
+   "Feynman's words on energy. Tryon 1973, Guth's 'free lunch', Hawking's support.",
+   "Huxley 1888, Kropotkin 1902, Arthashastra book 6, Gandhi's Sarvodaya of 1908.",
+   "Meegan 2010 as described. Paul Romer's Nobel Prize, 2018.",
+   "Alvin Roth's Nobel Prize in 2012 and kidney swap transplants in Indian hospitals.",
+   "Kudumbashree begun in 1998. The Anand milk cooperative of 1946.",
+   "Hamann and colleagues 2011. Lakshadweep bleaching years 1998, 2010 and 2016, and the 1 degree Celsius figure.",
+   "Simard 1997 and Karst 2023 as summarised. Gaia critics Doolittle and Dawkins.",
+   "Brihadaranyaka Upanishad 5.1.1, Tirukkural 215 and its chapter, Tao Te Ching 81, Hobbes's Leviathan chapter 13: each wording.",
+   "Pliny the Elder on India draining Rome's gold. Smith 1776 and Ricardo 1817.",
+   "Weaver ants using larval silk. Studies of penalty kicks matching game theory (Ignacio Palacios-Huerta, 2003).",
+   "Mango stones spread by bats, monkeys and elephants."
+  ],
+  "flashcard_words": [
+   "zero-sum", "gain", "loss", "total", "fixed pie", "win-win", "positive-sum", "lose-lose", "negative-sum", "swap", "trade", "cooperation", "game theory", "prisoner's dilemma", "repeated game", "Tit for Tat", "reputation", "reciprocity", "mutualism", "fungus", "rhizobia", "nitrogen", "lichen", "alga", "mitochondria", "bacterium", "predator", "prey", "balance of nature", "feedback", "energy", "conservation of energy", "zero-sum thinking", "cooperative", "parasite"
+  ]
+ }
+}

@@ -1,0 +1,622 @@
+{
+ "id": "sci.states.expanding-when-hot.L5",
+ "title": "Expanding with heat: how a thermometer turns growth into a number, and why water breaks the rule",
+ "level": 5,
+ "summary": {
+  "text": "Mix a mug of ice-cold water with a mug of warm water, and the mixture is halfway between them in temperature. So should the liquid in a thermometer stand halfway between its cold mark and its warm mark? In this lesson you build a water thermometer in a steel bottle and test exactly that. You find out how people turned the swelling of a liquid into degrees, why different liquids give different answers, and why water is the worst liquid of all for the job. Then you follow water down to freezing, where it swells when almost everything else shrinks.",
+  "art": "A plain steel bottle with a clear straw sealed into its mouth, standing in a bowl of water, with three marks on the straw labelled cold, mix and warm, the mix mark much nearer the cold mark."
+ },
+ "intro": {
+  "hook": "Touch a steel tumbler of tap water and say how hot the water is. Use a number if you can. Now ask someone else to do the same. Did you both say the same thing?",
+  "text": "Your hand can tell hotter from colder. Your hand cannot give a number that another hand will agree with. A thermometer can. But a thermometer does not feel heat. A thermometer only shows a liquid getting a little bigger. Today you will find out how a little swelling was turned into degrees, and what people had to decide along the way.",
+  "art": "Two children each touching the same steel tumbler and holding up different numbers of fingers."
+ },
+ "outcomes": [
+  "I can explain how a liquid thermometer makes a tiny expansion big enough to see.",
+  "I can say what a temperature scale needs: fixed points and equal steps between them.",
+  "I can explain why two thermometers filled with different liquids can agree at the fixed points and disagree in between.",
+  "I can show with a test that water does not expand evenly, and explain why water is a poor liquid for a thermometer.",
+  "I can say why scientists chose gases, and then a fixed number, to define temperature.",
+  "I can name thermometers that do not use expansion and say what each one watches.",
+  "I can say that water expands when it freezes, name other substances that do the same, and describe what this does to living cells.",
+  "I can explain why 'normal body temperature is 37 degrees' is being questioned."
+ ],
+ "explanations": [
+  {
+   "concept": "A thermometer makes a tiny expansion visible by squeezing it into a very narrow tube",
+   "status": "defined",
+   "definition": "A liquid thermometer has a bulb of liquid joined to a very narrow tube. When the liquid is heated it expands a little, and the extra liquid has nowhere to go but up the tube.",
+   "description": "Liquids grow when heated, as the Class 3 and Class 4 lessons on expanding with heat show. The growth is small. Mercury grows by less than one five-thousandth of its volume for each degree Celsius. Nobody could see that in a tumbler. A thermometer collects the growth of a whole bulb and sends all of it into a tube narrower than a hair. A change too small to see in the bulb becomes several millimetres of movement in the tube. So a thermometer is first of all a magnifier. The narrower the tube and the bigger the bulb, the more it magnifies.",
+   "examples": [
+    "A glass room thermometer with a red thread holds dyed alcohol. Alcohol expands about six times as much as mercury, so its tube can be wider and easier to read.",
+    "A bottle of water with a straw sealed into its mouth is a thermometer with a very wide tube. It needs a big change of temperature to move the level by a centimetre.",
+    "A thermometer with a large bulb takes longer to settle, because the whole bulb has to reach the new temperature."
+   ],
+   "perspectives": [],
+   "one_view": "How a liquid thermometer magnifies expansion is plain geometry and is not in dispute.",
+   "art": "A thermometer drawn large, with the bulb shaded and a zoom on the tube showing it thinner than a hair, and an arrow from 'tiny swelling here' at the bulb to 'big movement here' in the tube.",
+   "context": "This card explains the trick inside every liquid thermometer: a small expansion is made visible by a narrow tube."
+  },
+  {
+   "concept": "The first instruments showed hotter and colder, with no numbers",
+   "status": "defined",
+   "definition": "A thermoscope is an instrument that shows a change in temperature without measuring it. The early ones used the expansion of trapped air.",
+   "description": "Before anyone thought of degrees, people built devices that only showed a change. About 2,200 years ago, Philo of Byzantium joined a hollow lead ball to a jug of water with a tube. In the sun, air bubbled out of the tube. In the shade, water crept up it. Around the year 1600 in Italy, Galileo Galilei and the doctor Santorio Santorio made a glass version. A bulb of air sat on top of a thin tube that dipped into water. When the bulb was heated, the air expanded and pushed the water down. Santorio added marks to the tube. These devices had a hidden fault. The water level also moved when the pressure of the outside air changed.",
+   "examples": [
+    "An upturned bottle with its mouth under water is a thermoscope. Hold the bottle in both hands, and bubbles escape as the air inside expands.",
+    "Historians disagree about who first made the glass thermoscope. Galileo, Santorio, the Dutch inventor Cornelis Drebbel and the English doctor Robert Fludd have each been named."
+   ],
+   "perspectives": [
+    {
+     "who": "Healers trained in Ayurveda, Siddha and Unani medicine",
+     "explanation": "For many centuries they judged fever by the touch of the hand and the feel of the pulse. A skilled hand can tell a great deal, including changes from one day to the next. A hand cannot give a number that another healer in another town can compare."
+    },
+    {
+     "who": "Santorio Santorio, a doctor in Padua, in 1612",
+     "explanation": "He held that medicine needs numbers. He used his marked thermoscope to compare the heat of a patient's mouth from day to day, and he weighed himself and his food for thirty years."
+    }
+   ],
+   "art": "An old glass thermoscope: a round bulb at the top, a long thin tube dipping into a bowl of coloured water, with a few scratched marks on the tube.",
+   "context": "This card shows the step before measurement: a device that shows change and cannot yet give a number."
+  },
+  {
+   "concept": "Sealing a liquid in glass made a thermometer that ignores the weather, and then every maker had a different scale",
+   "status": "defined",
+   "definition": "A sealed liquid-in-glass thermometer is closed to the outside air, so its level depends on temperature alone.",
+   "description": "The fault of the thermoscope was cured in Florence about 1654. Glassblowers working for Ferdinand II de' Medici filled a bulb and tube with coloured spirit of wine, which is alcohol, and melted the top of the tube shut. Now the outside air could not push on the liquid. Only heat could move it. These thermometers were beautiful and were sent across Europe. But each maker put the marks wherever they liked. One had 50 marks, another 100, another 300. A reading in Florence could not be compared with a reading in Paris. People had an instrument. They did not yet have a shared way to put numbers on it.",
+   "examples": [
+    "By the early 1700s, dozens of different thermometer scales were in use in Europe.",
+    "Two weather watchers could each write '20 degrees' on the same day and mean quite different things."
+   ],
+   "perspectives": [],
+   "one_view": "This is the history of the instruments as historians of science record it.",
+   "art": "A row of three old sealed glass thermometers of different lengths, each with a different number of bead-like marks, standing in the same bowl of water at different heights.",
+   "context": "This card shows the problem that came next: good instruments with no agreed numbers."
+  },
+  {
+   "concept": "A temperature scale needs fixed points that anyone can reproduce, and steps between them",
+   "status": "defined",
+   "definition": "A fixed point is a temperature that is the same every time, such as that of melting ice. A scale is made by marking the liquid's level at two fixed points and dividing the gap into steps called degrees.",
+   "description": "To share numbers, makers needed marks that anyone could find again. They looked for things that always happen at the same temperature. In 1724 Daniel Fahrenheit, an instrument maker in Amsterdam, described a scale on which melting ice came to 32 and boiling water to 212. In 1742 the Swedish astronomer Anders Celsius chose the same two events and put 100 steps between them. He numbered them the other way up, with 100 for melting ice and 0 for boiling water. The scale was turned over soon after his death. The Class 5 lesson on the properties of water explains why water was chosen for these marks.",
+   "examples": [
+    "A thermometer in Chennai and one in Shillong, each marked in melting ice and in the steam of boiling water, can be compared without ever meeting.",
+    "In 1743 Jean-Pierre Christin in Lyon made a thermometer with 0 for melting ice and 100 for boiling water, without knowing of Celsius. Historians disagree about who first turned the Swedish scale over.",
+    "The United States still uses Fahrenheit's numbers in daily life. India uses Celsius."
+   ],
+   "perspectives": [],
+   "one_view": "How the scales were set up is a matter of record. What 'equal steps' means is a real question, and it is the subject of the cards on mercury against alcohol and on the Halfway Test.",
+   "art": "A blank thermometer in a bowl of melting ice with a hand marking a line, the same thermometer in steam above a kettle held by a grown-up, and a ruler dividing the gap into 100 parts.",
+   "context": "This card gives the recipe for a scale: two marks anyone can reproduce, and a way of dividing the gap."
+  },
+  {
+   "concept": "Equal steps on the tube are equal steps of temperature only if the liquid grows evenly, and liquids do not agree",
+   "status": "defined",
+   "definition": "A thermometer with evenly spaced marks assumes that its liquid expands by the same amount for every degree. Different liquids expand in different patterns, so they give different readings between the fixed points.",
+   "description": "Dividing the tube into 100 equal lengths hides an assumption. It assumes that the liquid grows by the same amount from 10 to 11 degrees as from 80 to 81. Does it? Makers found a worrying clue. A mercury thermometer and an alcohol thermometer, both marked at melting ice and boiling water, agreed at those two points. In between, they disagreed by a few degrees. Both could not be right. In 1772 Jean-André De Luc in Geneva found a way to test them. He mixed equal amounts of cold water and hot water. The mixture should be exactly halfway in temperature. Mercury came out close to the halfway mark. Alcohol came out too low.",
+   "examples": [
+    "Put a mercury thermometer and an alcohol thermometer in a bath at what mercury calls 50 degrees, and the alcohol one, divided evenly, reads several degrees less.",
+    "Even two mercury thermometers made of different kinds of glass disagree slightly, because the glass bulb expands as well."
+   ],
+   "perspectives": [
+    {
+     "who": "Jean-André De Luc, in 1772",
+     "explanation": "Mixing gives a temperature we can work out without trusting any thermometer. The liquid that agrees with mixing is the one to use, and that liquid is mercury."
+    },
+    {
+     "who": "Critics of De Luc, such as the chemist John Dalton in the early 1800s",
+     "explanation": "The mixing test assumes that water needs the same amount of heat for each degree at every temperature. That is a new assumption, and it turned out to be only roughly true."
+    }
+   ],
+   "art": "Two thermometers side by side in one bath, one filled with silver liquid reading 50, one with red liquid reading 44, both with the same marks at 0 and 100.",
+   "context": "This card uncovers the assumption hidden in evenly spaced marks, and the first test of it."
+  },
+  {
+   "concept": "Water fails the halfway test badly: it grows little when cold and much more when warm",
+   "status": "defined",
+   "definition": "Water does not expand evenly. Between 0 and 20 degrees Celsius it grows by about 0.16 per cent. Between 20 and 40 degrees it grows by about 0.6 per cent, nearly four times as much.",
+   "description": "Now try the same test on a thermometer filled with water. Mark the level in ice-cold water. Mark it again in warm water. Then mix equal amounts of the two and stand the thermometer in the mixture. If water grew evenly, the level would stand halfway between the marks. It should not. It should stand far below halfway, nearer a fifth of the way up. Cold water hardly expands at all for each degree. Warm water expands much more. So a water thermometer with evenly spaced marks would call a mild 20 degrees something like 8 or 10. Nothing is wrong with the mixing. The liquid in the tube is a poor judge.",
+   "examples": [
+    "From 0 to 20 degrees Celsius, one litre of water gains about 1.6 millilitres. From 20 to 40 degrees it gains about 6.",
+    "A mercury thermometer in the same mixture would stand very close to halfway.",
+    "The same uneven growth makes the sea rise faster for each degree of warming in the tropics than near the poles."
+   ],
+   "perspectives": [],
+   "one_view": "These are measured volumes of water, repeated to high accuracy for more than a century.",
+   "art": "A graph of the volume of one litre of water against temperature from 0 to 40 degrees: a curve that is nearly flat at the left and climbs more and more steeply to the right, with the halfway point of the temperature marked and the volume there shown as far below half.",
+   "context": "This card gives the result of the Halfway Test and the numbers behind it."
+  },
+  {
+   "concept": "Below 4 degrees, water goes backwards, so a water thermometer would give one reading for two different temperatures",
+   "status": "defined",
+   "definition": "Water is smallest at about 4 degrees Celsius. Cooled below that, it expands again. So the same volume of water can belong to two different temperatures.",
+   "description": "Follow the curve for water down towards freezing and something stranger appears. From 40 degrees down to 4, water shrinks as it cools, as most liquids do. From 4 degrees down to 0, water grows again. The Class 4 lesson on expanding with heat shows this turn. Think what it does to a water thermometer. The level would be the same at 2 degrees as at 6 degrees. Seeing that level, you could not tell which temperature you had. Here is the leading explanation. Cold liquid water holds loose, open clusters of molecules, joined rather as they are in ice. Cooling makes more of these roomy clusters, while it also pulls the molecules closer. Below 4 degrees the clusters win.",
+   "examples": [
+    "At the bottom of a deep lake in Kashmir in winter, the water is at about 4 degrees Celsius, because water at that temperature is the heaviest and sinks.",
+    "A thermometer liquid must change in one direction only across the whole range it is used for. Water does not, near freezing.",
+    "The Class 5 lesson on the properties of water explains the six-sided rings of ice that these clusters resemble."
+   ],
+   "perspectives": [
+    {
+     "who": "Most scientists who study water",
+     "explanation": "Two things happen at once as water cools: molecules slow and draw together, and more of them join into open, ice-like groups. The balance tips at 4 degrees."
+    },
+    {
+     "who": "Scientists who propose that cold water is a blend of two kinds of liquid",
+     "explanation": "They hold that water has a roomy form and a dense form that keep changing into each other, and that this explains the turn at 4 degrees and several other oddities. Experiments on very cold water since 2017 give some support, and the matter is not settled."
+    }
+   ],
+   "art": "A straw thermometer drawn three times at 2, 4 and 6 degrees, the level lowest at 4 and equal at 2 and 6, with a question mark over the two equal ones.",
+   "context": "This card shows the worst fault of water as a thermometer liquid: near freezing, it gives the same reading for two temperatures."
+  },
+  {
+   "concept": "Why mercury and alcohol were chosen, and what each cannot do",
+   "status": "defined",
+   "definition": "A good thermometer liquid expands evenly, stays liquid over the range needed, is easy to see and does not cling to the glass.",
+   "description": "So which liquid should go in the tube? Makers settled on two. Mercury is a metal that is liquid at room temperature. Mercury expands very evenly, is easy to see, does not wet the glass and conducts heat quickly, so it settles fast. But mercury freezes at about minus 39 degrees Celsius, and it is poisonous. Alcohol stays liquid down to about minus 114 degrees, so it serves in the coldest places. But alcohol boils at about 78 degrees, expands less evenly, is colourless until dyed, and wets the glass, so drops can be left behind in the tube. No liquid is good at everything. Each thermometer is a choice made for one range and one use.",
+   "examples": [
+    "In Dras in Ladakh, where winter nights can fall below minus 30 degrees Celsius, weather stations cannot rely on mercury, which would be close to freezing solid.",
+    "A sweet maker testing sugar syrup at 115 degrees cannot use an alcohol thermometer, which would burst.",
+    "Some modern glass thermometers hold a silvery mixture of the metals gallium, indium and tin, which is liquid at room temperature and far safer than mercury."
+   ],
+   "perspectives": [],
+   "one_view": "These are the measured properties of the two liquids, and the reasons makers themselves gave.",
+   "art": "A table with two columns headed by a silver thermometer and a red one, with ticks and crosses beside small pictures: a snowflake, a boiling pot, an eye, a skull-and-crossbones warning sign.",
+   "context": "This card explains the choice of thermometer liquids as a set of trade-offs."
+  },
+  {
+   "concept": "Gases became the referee, and then temperature was defined without any material at all",
+   "status": "defined",
+   "definition": "All gases at low pressure expand by nearly the same share for each degree. A gas thermometer was therefore taken as the standard. The kelvin scale, proposed in 1848, defines temperature from the laws of heat and not from any one substance.",
+   "description": "Mercury and alcohol disagree, because each liquid has its own pattern. Gases are different. As the Class 4 lesson shows, every gas grows by the same share when heated through the same range. So a thermometer filled with air or hydrogen does not depend much on which gas is inside. In the 1840s Henri Victor Regnault in France spent years comparing thermometers of every kind. He concluded that the gas thermometer was the one to trust. In 1848 William Thomson, later Lord Kelvin, went a step further. He showed how to define temperature from the way heat engines work, with no mention of any gas or liquid. His scale starts at the coldest possible temperature, and its step is now called the kelvin.",
+   "examples": [
+    "0 degrees Celsius is 273.15 kelvin, and 100 degrees Celsius is 373.15 kelvin. The steps are the same size, and only the starting point differs.",
+    "A gas thermometer is a large, awkward thing. Laboratories use one to check the small glass and electronic thermometers that everyone else uses."
+   ],
+   "perspectives": [],
+   "one_view": "The kelvin scale and the use of gas thermometers as standards are agreed by all national measurement laboratories.",
+   "art": "A large glass bulb of gas joined to a U-shaped tube of liquid, labelled 'the referee', with a small mercury thermometer and a small alcohol thermometer beside it being checked.",
+   "context": "This card shows how scientists escaped from the quirks of each liquid: first by using gases, then by a definition that needs no substance."
+  },
+  {
+   "concept": "The circle in measuring temperature: how do you test a thermometer without a better thermometer?",
+   "status": "debated",
+   "definition": "To check that a thermometer reads correctly, you seem to need to know the true temperature already. Philosophers and scientists give different accounts of how this circle was broken.",
+   "description": "Look back at the path so far. Makers wanted to know if mercury expands evenly with temperature. To check, they would need to know the temperature by some other means. But the thermometer was the means. De Luc used mixing, which needed its own assumption. Regnault used gases, and had to assume that gases are even. Each test leaned on something not yet tested. The measuring did improve all the same. Thermometers came to agree to a thousandth of a degree. Thinkers still discuss how a measurement can be made trustworthy when there is nothing more trustworthy to compare it with.",
+   "examples": [
+    "The same puzzle arises for clocks. To check that a clock keeps even time, you would need a better clock.",
+    "A child's first sense of hot and cold is rough and sometimes wrong, and yet thermometers were built by starting from it."
+   ],
+   "perspectives": [
+    {
+     "who": "Hasok Chang, a historian and philosopher of science, in his book Inventing Temperature (2004)",
+     "explanation": "Science begins with a rough standard, such as the feeling of hot and cold, and uses it to build a better one. The better one then corrects the first. There is no solid floor at the bottom. Progress comes from each round improving on the last."
+    },
+    {
+     "who": "Percy Bridgman, a physicist, in The Logic of Modern Physics (1927)",
+     "explanation": "A scientific idea means nothing more than the steps used to measure it. Temperature is what the agreed procedure with the agreed thermometer gives. On this view there is no circle, because there is no hidden true temperature to worry about."
+    },
+    {
+     "who": "Physicists in the tradition of Ludwig Boltzmann",
+     "explanation": "Temperature is a real feature of the world: it tells us about the average energy of movement of particles. Thermometers are attempts to find it, and they can be more right or less right about it."
+    }
+   ],
+   "art": "A circle of arrows joining three pictures: a hand feeling a tumbler, a glass thermometer, and a gas thermometer, each arrow labelled 'checks'.",
+   "context": "This card names a real puzzle under every measurement of temperature and gives three ways people answer it."
+  },
+  {
+   "concept": "Since 2019 the kelvin has been defined by a fixed number, and no longer by water",
+   "status": "defined",
+   "definition": "The kelvin is now defined by giving an exact value to the Boltzmann constant, the number that links the temperature of a thing to the average energy of movement of its particles.",
+   "description": "For most of the last century, the whole temperature scale hung on one special state of water. At exactly one temperature and pressure, ice, liquid water and water vapour can all exist together. From 1954 that temperature was given the value 273.16 kelvin by agreement. But water from different places differs very slightly, because some of its atoms are heavier. So on 20 May 2019 the world's measurement laboratories changed the definition. They fixed the value of the Boltzmann constant. Now temperature is defined through the energy of particles, and no sample of any substance is needed. Nothing changed in any kitchen or clinic that day.",
+   "examples": [
+    "The CSIR National Physical Laboratory in New Delhi keeps India's measurement standards and checks the thermometers that other laboratories use.",
+    "The metre, the second and the kilogram are also now defined by fixed numbers of nature, and not by any object kept in a vault."
+   ],
+   "perspectives": [],
+   "one_view": "This is an international agreement, in force since 20 May 2019.",
+   "art": "A calendar page marked 20 May 2019, with a sealed glass cell of water, ice and vapour on one side fading out, and a row of digits on the other side fading in.",
+   "context": "This card brings the story of the scale up to today: temperature now rests on a number, not on a substance."
+  },
+  {
+   "concept": "A kink in the tube lets a thermometer remember the highest temperature it reached",
+   "status": "defined",
+   "definition": "A glass clinical thermometer has a narrow pinch in the tube just above the bulb. Expanding liquid is forced up through the pinch and cannot fall back by itself.",
+   "description": "A scale was one problem. Reading the thing was another. A thermometer taken out of a patient's mouth starts to cool at once, and the level falls before anyone can read it. In the 1860s makers solved this with a pinch in the glass. The expanding liquid pushes through the pinch. When the bulb cools and the liquid shrinks, the thread breaks at the pinch, and the top part stays where it was. The reading waits until someone shakes it down. In 1780 the English scientist James Six had solved a similar problem for weather. His U-shaped thermometer pushes two tiny markers, one up each arm, and leaves them at the highest and lowest temperatures of the day.",
+   "examples": [
+    "Weather offices across India report a maximum and a minimum temperature for each day. For more than a century these came from thermometers of Six's kind.",
+    "The quick flick of the wrist that a nurse gives a glass thermometer sends the liquid back through the pinch."
+   ],
+   "perspectives": [],
+   "one_view": "These are designs of instruments, and how they work is not in dispute.",
+   "art": "A close-up of the bottom of a glass clinical thermometer showing the pinch above the bulb and a broken thread of liquid above it, beside a U-shaped maximum and minimum thermometer with two small markers.",
+   "context": "This card shows engineering added to expansion: a thermometer that keeps its reading."
+  },
+  {
+   "concept": "Many thermometers today do not use expansion at all",
+   "status": "defined",
+   "definition": "Anything that changes in a steady, repeatable way with temperature can be made into a thermometer. Modern ones use electrical resistance, tiny voltages or infrared rays.",
+   "description": "Expansion was the first change that people learned to read. It is no longer the only one. A digital clinical thermometer has a small bead at its tip, called a thermistor. The bead lets electricity through more easily as it gets hotter, and a chip turns that into a number. A forehead thermometer catches the infrared rays coming from the skin. A thermocouple is two different metal wires joined at a point, which give a tiny voltage that grows with temperature. Makers also had a pressing reason to change. Mercury is poisonous, and a broken thermometer spills it. Under an agreement called the Minamata Convention, adopted in 2013, countries including India are ending the making and sale of mercury thermometers.",
+   "examples": [
+    "A broken mercury thermometer is a job for a grown-up. Nobody should touch the silver beads or sweep them with a broom.",
+    "The thermostat in an electric iron still uses expansion. Two metals joined in a strip bend when heated, as the Class 4 lesson shows.",
+    "Thomas Seebeck found the effect behind the thermocouple in 1821. Thermocouples now measure the temperature inside furnaces and jet engines."
+   ],
+   "perspectives": [],
+   "one_view": "How these instruments work is settled physics and engineering.",
+   "art": "Three thermometers in a row with a zoom on each: a digital stick with a bead at the tip, a forehead thermometer with wavy rays entering it, and two wires twisted together at a point.",
+   "context": "This card widens the idea of a thermometer: any steady change with temperature will do."
+  },
+  {
+   "concept": "A shared scale let people compare places and centuries",
+   "status": "defined",
+   "definition": "Once thermometers everywhere agreed, readings from different places and years could be put side by side.",
+   "description": "A number that everyone shares does something a hand never could. It can be written down and compared a century later. At the Madras Observatory, founded in 1792, astronomers kept daily weather readings from the 1790s onward. That gives Chennai one of the longest temperature records anywhere in the tropics. The India Meteorological Department, set up in 1875, gathered such readings from across the country. Scientists today join records like these from thousands of stations. They find that the Earth's surface has warmed by a little over 1 degree Celsius since the late 1800s. Nobody could know this from memory or from the feeling of the weather. Careful people had to write down a small number every day.",
+   "examples": [
+    "Old records must be handled with care. A thermometer moved from a rooftop to a shaded box, or a town that grew into a city around it, changes the readings.",
+    "Ships' logbooks, in which sailors noted the temperature of sea water hauled up in buckets, are now used to trace how the oceans have warmed."
+   ],
+   "perspectives": [],
+   "one_view": "The existence of the records and the size of the warming are agreed among the groups that analyse them, who work separately and get closely matching results.",
+   "art": "A hand writing a number in an old ledger beside a glass thermometer in a white slatted box, and above it a long graph of yearly temperature wiggling slowly upward.",
+   "context": "This card shows what a shared number makes possible: knowledge that no single person could hold."
+  },
+  {
+   "concept": "Is normal body temperature 37 degrees? The famous number is being questioned",
+   "status": "debated",
+   "definition": "The figure of 37 degrees Celsius for a healthy human body comes from measurements made in Germany in the 1850s and 1860s. Recent large studies find a lower average, and scientists disagree about why.",
+   "description": "Here is a number that almost everyone knows. In 1868 the German doctor Carl Wunderlich published the results of about a million readings from 25,000 patients. He gave 37 degrees Celsius as the normal temperature. In 2020 a team at Stanford University led by Julie Parsonnet compared records from American soldiers of the 1860s with modern health records. They found that the average had fallen, decade by decade, to about 36.6 degrees. Did human bodies cool? Or were the old thermometers at fault? One of Wunderlich's own thermometers, tested in a museum, read too high. A body also has no single temperature. The mouth, the armpit, the ear and the forehead differ, and all of them rise through the day.",
+   "examples": [
+    "A healthy person is usually coolest in the early morning and warmest in the late afternoon, by about half a degree.",
+    "A reading taken in the armpit is usually a little lower than one taken in the mouth."
+   ],
+   "perspectives": [
+    {
+     "who": "Julie Parsonnet and her colleagues, in 2020",
+     "explanation": "The fall is real. People today have fewer long-lasting infections, so their bodies spend less energy on fighting germs and produce less heat."
+    },
+    {
+     "who": "Philip Mackowiak and others who tested Wunderlich's instrument",
+     "explanation": "Wunderlich measured in the armpit with a long thermometer that read high. Much of the difference from modern figures may come from the instrument and the method."
+    },
+    {
+     "who": "Michael Gurven and colleagues, who measured Tsimane people in Bolivia from 2002 to 2018",
+     "explanation": "Body temperature fell there too, within sixteen years, among people who still have many infections. So infection alone cannot be the whole story, and the cause is still open."
+    }
+   ],
+   "art": "A line of people from different times, each with a thermometer, under a line graph that slopes gently down from 37.0 to 36.6.",
+   "context": "This card shows that even a number everyone knows depends on the instrument, the method and the people measured."
+  },
+  {
+   "concept": "Most liquids shrink as they freeze. Water expands, and so do a few other substances",
+   "status": "defined",
+   "definition": "When most liquids freeze, their particles pack closer, and the solid is smaller than the liquid. Water, bismuth, gallium, silicon and antimony do the opposite: the solid takes more room.",
+   "description": "The lesson has followed water down to 0 degrees. At that point water does its strangest thing. As it freezes, it grows by about 9 per cent. The Class 5 lesson on the properties of water tests this and explains the open rings of molecules that cause it. Water is not quite alone. The metals bismuth and gallium, and the elements silicon and antimony, also expand on freezing. In each, the particles of the solid lock into an open pattern that takes more room than the jumbled liquid. People have put this to use. Printers' type, the small metal letters once used to print every book, was cast from a mixture of lead, tin and antimony. The antimony helped the cooling metal to fill every corner of the mould.",
+   "examples": [
+    "A sealed plastic bottle filled to the brim with water and frozen will bulge or split. A bottle of cooking oil frozen the same way dips in at the top.",
+    "A lump of solid wax sinks in melted wax, because wax shrinks as it sets. A lump of ice floats in water.",
+    "Metal type was used for printing in Korea by 1377 CE and in Germany from about 1450 CE."
+   ],
+   "perspectives": [],
+   "one_view": "Which substances expand on freezing is measured and agreed. How much the antimony in type metal expanded the whole mixture is described differently in different books.",
+   "art": "Two rows of 'before and after freezing': a bottle of water that bulges, and a bottle of oil that dips in, with a tray of small metal letters beside them.",
+   "context": "This card places water's swelling on freezing among a small group of substances that do the same."
+  },
+  {
+   "concept": "What freezing does to living cells, and how some living beings avoid the damage",
+   "status": "defined",
+   "definition": "When water in or around a cell freezes, sharp ice crystals form and the water expands. This can tear the cell. Some living beings make substances that stop ice from growing.",
+   "description": "A living cell is mostly water inside a thin skin. When that water freezes, growing ice crystals push and pierce, and the water takes up more room. Put a cucumber or a tomato in the freezer overnight and thaw it. The piece comes out limp and wet, because many cell walls have broken. Living beings in cold places meet this danger every winter. Fishes in the sea around Antarctica swim in water at about minus 2 degrees Celsius, below the freezing point of their blood. In the late 1960s the biologist Arthur DeVries found out how they survive. Their blood carries special proteins who attach to tiny ice crystals and stop them from growing.",
+   "examples": [
+    "Dry seeds survive freezing far better than soaked seeds, because they hold very little water that could turn to ice.",
+    "Makers of ice cream freeze and stir at the same time to keep the ice crystals small, which gives a smooth feel.",
+    "Hospitals that store blood cells or embryos at very low temperatures add substances that stop large ice crystals from forming."
+   ],
+   "perspectives": [],
+   "one_view": "The damage done by ice crystals and the working of antifreeze proteins have been measured and are agreed.",
+   "art": "A zoom of plant cells before and after freezing: plump boxes with whole walls, then boxes torn by pointed ice crystals, and beside them a fish with a zoom showing small proteins sitting on a tiny ice crystal.",
+   "context": "This card carries water's expansion on freezing into living cells."
+  },
+  {
+   "concept": "What is temperature? The word works well and still hides puzzles",
+   "status": "idea",
+   "definition": "In everyday science, temperature tells us about the average energy of movement of the particles in a thing. This working meaning breaks down for single particles and for some unusual systems.",
+   "description": "After all this, you might expect that science can say exactly what temperature is. For a tumbler of water, the working answer is good: it tells us how energetic the movement of the molecules is, on average. But an average needs a crowd. One molecule alone has a speed and no temperature. So temperature is a property of many things together, which no single member has. Stranger still, physicists have made special systems in the laboratory whose temperature, by the exact definition, is below zero on the kelvin scale. These are not colder than the coldest possible. They behave as if hotter than anything. So temperature is a word that science uses with great success, and its deepest meaning is still discussed.",
+   "examples": [
+    "Edward Purcell and Robert Pound first reported such a 'negative temperature' in 1951, in the tiny magnets of atoms in a crystal.",
+    "In 2013 a team in Munich made a gas of atoms with a negative temperature. Physicists argued in print for years afterwards about whether the definition used was the right one."
+   ],
+   "perspectives": [
+    {
+     "who": "Physicists who define temperature through particle energy",
+     "explanation": "Temperature is the average energy of movement. Systems that do not fit are special cases and need not trouble the idea."
+    },
+    {
+     "who": "Physicists who define temperature through the number of ways a system can be arranged",
+     "explanation": "Temperature tells how the number of possible arrangements changes when energy is added. This definition is wider, and it allows negative temperatures. The Class 5 lesson on the laws of energy introduces counting arrangements."
+    }
+   ],
+   "art": "A crowd of dots with a thermometer beside it reading a number, and one dot alone with a thermometer showing only a question mark.",
+   "context": "This card says honestly that temperature, like energy and time, is a word science uses well without a final definition."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Water can be heated well above 100 degrees Celsius without boiling, if it is very clean, still and free of dissolved air.",
+   "evidence": "Jean-André De Luc showed this in the 1770s by driving the air out of water and heating it slowly in a smooth flask. Modern laboratories repeat it. This is why the upper fixed point was set by the steam above boiling water, and why a cup of water heated in a microwave oven can suddenly erupt. A grown-up should handle such cups."
+  },
+  {
+   "text": "The glass of a thermometer expands too, and for a moment the level goes the wrong way.",
+   "evidence": "When a liquid thermometer is plunged into hot water, the glass bulb heats first and grows, so the level dips briefly before it climbs. Makers measured this in the 1800s and found that glass also takes months to settle after it is made, which shifts the zero mark. Fine thermometers were aged for a year before being marked."
+  },
+  {
+   "text": "The deep sea is close to 4 degrees Celsius or colder almost everywhere, even under the hot tropics.",
+   "evidence": "Sailors on the British ship Challenger lowered thermometers on long lines across the oceans from 1872 to 1876 and found cold water at depth everywhere. Thousands of drifting robot floats now confirm it daily. Sea water, being salty, has no turn at 4 degrees, and its coldest water is its heaviest."
+  },
+  {
+   "text": "A child's temperature can be read well enough for home care from the forehead, though not as exactly as in the mouth.",
+   "evidence": "Hospital studies comparing infrared forehead readings with readings taken inside the body find that forehead readings scatter more and are affected by sweat and by coming in from the cold or the heat. They are still useful for a quick check. A grown-up who is worried about a fever should ask a doctor, and in an emergency in India call 112."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "A degree is a degree: any properly made thermometer divides temperature into equal steps.",
+   "who": "Most thermometer makers before the 1770s, and most of us today",
+   "for": "The marks on the tube are evenly spaced, and thermometers agree at the fixed points.",
+   "against": "Liquids expand in different patterns. Mercury, alcohol and water thermometers with even marks disagree between the fixed points. Even marks are steps of the liquid's growth, and they match steps of temperature only for a liquid that grows evenly.",
+   "status": "rejected",
+   "context": "This is the assumption the Halfway Test is built to check."
+  },
+  {
+   "claim": "Temperature is nothing more than what a standard thermometer reads.",
+   "who": "Percy Bridgman in 1927, and others who hold that a measured idea means only its method of measurement",
+   "for": "It keeps science honest. It forbids talk of a hidden 'true temperature' that nobody can reach.",
+   "against": "Scientists replaced one standard thermometer with a better one several times, and each time they could say why the new one was better. That makes sense only if there is something the thermometers are trying to get right.",
+   "status": "debated",
+   "context": "A serious view about what measurement is, still argued by philosophers of science."
+  },
+  {
+   "claim": "Human bodies have cooled by about 0.4 degrees Celsius since the 1800s.",
+   "who": "Julie Parsonnet and colleagues at Stanford University, 2020",
+   "for": "Three large sets of records across 150 years show a steady fall, and the fall appears even within recent decades when thermometers were alike.",
+   "against": "Old readings were taken in different parts of the body with instruments that may have read high. The proposed cause, fewer infections, does not fit the fall seen among Tsimane people in Bolivia.",
+   "status": "debated",
+   "context": "A live question in which the history of thermometers decides how to read the evidence."
+  },
+  {
+   "claim": "Very cold liquid water is two different liquids mixed together.",
+   "who": "Peter Poole, Francesco Sciortino, Ulrich Essmann and Eugene Stanley in 1992, and many researchers since",
+   "for": "It would explain the turn at 4 degrees and other oddities with one idea. Experiments with X-ray flashes on tiny, very cold drops, reported from 2017, show signs of two forms.",
+   "against": "Water that cold freezes within a fraction of a second, so the measurements are extremely hard, and some scientists read them differently.",
+   "status": "debated",
+   "context": "The lesson on the properties of water meets this idea too. It is here because it would explain why water is such a poor thermometer liquid."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The mixture was halfway in temperature, and the water level was not halfway up the straw. Which of the two deserves to be called 'halfway', and who decides?",
+   "kind": "deep",
+   "hint": "Ask what 'halfway in temperature' was based on. Then ask what a mercury thermometer, a gas thermometer and a water thermometer would each say."
+  },
+  {
+   "q": "If the only thermometers ever invented had been filled with water, what would people believe about temperature?",
+   "kind": "deep",
+   "hint": "Think about 2 degrees and 6 degrees, and about how they would describe a mild day."
+  },
+  {
+   "q": "A skilled hand can tell that a fever is worse than it was last night. A thermometer says 38.4. What does each know that the other does not?",
+   "kind": "big",
+   "hint": "Think about what can be written down and sent to another town, and what cannot."
+  },
+  {
+   "q": "To check a thermometer you need a better thermometer. To check that one you need a better one still. How did anyone ever get started?",
+   "kind": "deep",
+   "hint": "Think about how you learned what words mean, when every word in the dictionary is explained using other words."
+  },
+  {
+   "q": "One molecule has no temperature, and a tumbler of molecules does. At what number of molecules does temperature appear?",
+   "kind": "deep",
+   "hint": "Try the same question with 'a crowd' or 'a traffic jam'. Is there a sharp line?"
+  },
+  {
+   "q": "The world's laboratories voted in 2018 to redefine the kelvin, and the change took effect in 2019. Can a fact about nature be changed by a vote?",
+   "kind": "big",
+   "hint": "Sort out what was decided by people and what was not. Did any tumbler of water get hotter or colder that day?"
+  },
+  {
+   "q": "Everyone 'knew' that the body's normal temperature was 37 degrees. If a number that famous can be doubted, how should you treat other numbers you have been told?",
+   "kind": "big",
+   "hint": "Ask of any number: who measured it, with what, on whom, and when?"
+  },
+  {
+   "q": "Water breaks the rule that things shrink as they cool, and ice floats because of it. Is a rule with exceptions still a rule?",
+   "kind": "deep",
+   "hint": "Think about what the exception taught scientists that the rule alone could not."
+  }
+ ],
+ "story": {
+  "title": "Three Numbers for One Fever",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set at a small health centre in Wayanad, Kerala. The people are imagined. What is real: a glass thermometer, a digital stick thermometer and an infrared forehead thermometer work in the three different ways described, readings from the mouth, armpit and forehead usually differ a little, and body temperature rises through the day. The story is not medical advice.",
+  "text": [
+   "Thenmozhi was ten, and she had carried her little cousin Mani's bag all the way up the hill to the health centre. Mani was five. He had been hot and cross since the night before. Their grandmother walked beside them with one hand on the back of his neck.",
+   "'Burning,' said Paati, to nobody in particular. 'More than last night. Less than at dawn.'",
+   "Sister Shaila, the nurse, was busy with a line of people. A young health worker named Deepu pointed a white thermometer at Mani's forehead. It beeped. 'Thirty-seven point four,' he said. 'Hardly a fever.'",
+   "'Hardly a fever!' said Paati. 'Feel him.'",
+   "Sister Shaila came over, wiping her hands. She slid a thin digital stick under Mani's arm and held his arm down gently. After a while the stick beeped too. 'Thirty-eight point one.'",
+   "Thenmozhi looked from one to the other. 'Those are different.'",
+   "'They are,' said Sister Shaila. She did not seem worried. From a drawer she took a glass thermometer with a thread of silvery liquid inside. 'Not mercury,' she said, seeing Thenmozhi's face. 'A safer metal mixture. Mani, under your tongue, mouth shut, and count the fish on the wall chart.' When she drew it out and turned it to the light, she read, 'Thirty-eight point four.'",
+   "'Three thermometers and three numbers,' said Thenmozhi. 'Two of them are broken.'",
+   "'None of them is broken. Deepu, what does yours measure?'",
+   "Deepu turned the white thermometer over. 'Temperature.'",
+   "'It catches the heat rays coming off his forehead skin,' said Sister Shaila. 'Skin is on the outside. He has just walked up a hill in the breeze, so his skin has cooled. The stick has a tiny bead in its tip. Electricity passes through that bead more easily when the bead is hot, and the stick turns that into a number. It was in his armpit, which is closed in but not deep. This glass one holds a metal that swells with heat and climbs the tube. It was in his mouth, which is nearer the inside of him.'",
+   "'So not one of them touched the fever,' said Thenmozhi slowly. 'One watched rays. One watched electricity. One watched a metal getting bigger. And then each one guessed.'",
+   "'Each one translated,' said Sister Shaila. 'Somebody long ago worked out how much swelling goes with how many degrees, and how much electricity goes with how many degrees. They did that carefully. But yes. A thermometer always watches something else change.'",
+   "'Then which is his real temperature?'",
+   "Sister Shaila sat down on the bench. 'His toes are cooler than his forehead. His forehead is cooler than his mouth. His liver is warmer than all of them. He is warmer now than he was at dawn, and so are you. There is no one number sitting inside Mani waiting to be read. We have an agreement instead. Doctors agreed: under the tongue, mouth closed, this long. When I write 38.4 in his book, the doctor in Kalpetta knows what I did and what it means.'",
+   "Paati had been listening with her lips pressed together. 'I did not need three machines. I said he was burning.'",
+   "'You said more than that,' said Thenmozhi. 'You said more than last night and less than at dawn.'",
+   "'Because I felt him last night and at dawn.'",
+   "'That is a good measurement,' said Sister Shaila. 'Your hand felt how fast heat came out of his neck into your palm, and you compared it with your own memory. No thermometer here can do that. Mine have never met him before.' She smiled. 'But I cannot post your hand to the doctor in Kalpetta.'",
+   "Paati thought about that. 'So my hand is for Mani, and your number is for strangers.'",
+   "'Something like that.'",
+   "Mani, who was bored, had picked up the forehead thermometer and pointed it at the window, the floor and Thenmozhi's nose. It beeped each time. 'Everything has a number,' he announced.",
+   "Thenmozhi watched him. The floor had a number, and the window had a different one. She thought of the silver thread climbing its tube because someone, hundreds of years ago, had decided what to call each mark.",
+   "'Sister,' she said. 'Before there were any thermometers, was Mani's fever 38.4?'",
+   "Sister Shaila opened Mani's book and wrote the number down. Then she looked at it for a moment before she answered."
+  ],
+  "epiphany": "Thenmozhi had thought that a thermometer reads a temperature the way an eye reads a word on a page. Three thermometers showed her that each one watches something else change, a metal swelling, electricity flowing or rays arriving, and translates that into degrees by an agreement people made. The fever was real. The number came from the fever and the agreement together.",
+  "ask": [
+   "Thenmozhi asked if Mani's fever was 38.4 before there were any thermometers. What would you answer?",
+   "Paati said her hand is for Mani and the number is for strangers. What did she mean? Is she right?",
+   "Mani said that everything has a number. Does everything have a temperature? Does everything have only one?"
+  ],
+  "art": [
+   "A small hill health centre: a girl with a bag, a small boy looking cross, an older woman with a hand on the back of his neck.",
+   "A nurse on a bench holding three thermometers fanned out in one hand: a white forehead one, a thin digital stick and a glass one with a silver thread.",
+   "A small boy pointing the forehead thermometer at a girl's nose, the girl looking thoughtful."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "Makers of the first scales believed that water always boils at one temperature. It fitted what they saw: a pot on a fire bubbles and gets no hotter. So boiling water seemed a perfect upper mark. Then careful people looked closer. In 1724 Daniel Fahrenheit noticed that the boiling mark shifted with the weather, moving as the barometer moved. The pressure of the air was changing the boiling point. In the 1770s Jean-André De Luc, a watchmaker's son from Geneva, shook the dissolved air out of water for weeks and then heated it gently. It stayed liquid far above the usual boiling mark and then boiled with a bang. The depth of the water, the shape of the pot and even its material changed the reading. In 1777 the Royal Society in London asked a committee of seven, led by Henry Cavendish and including De Luc, to sort this out. They found that the steam just above boiling water holds a much steadier temperature than the water itself. They told makers to hold the thermometer in the steam, in a covered pot, when the barometer stood at an agreed height. The fixed point had to be made fixed, by agreement and by care.",
+  "who": "Daniel Fahrenheit, Jean-André De Luc, Henry Cavendish and the Royal Society committee",
+  "when": "1724 to 1777",
+  "wrong_idea": "Water always boils at exactly one temperature, so any pot of boiling water gives the upper mark of a thermometer. It was believable because boiling water plainly stops getting hotter."
+ },
+ "roots": {
+  "context": "We have been learning how the swelling of a liquid was turned into degrees, and where water refuses to fit. Now we ask what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Halfway Test, the mixture was halfway between cold and warm. The water in the straw should stand far below halfway. Mercury in the same mixture would stand near the middle. So the even steps on a thermometer do not come from heat alone. People chose a substance, and chose to call its growth even.",
+   "habit": "We treat '20 degrees' as a plain fact that a thermometer reads off the world, as we would count mangoes in a basket. We forget that a degree was built from fixed points that people picked and a liquid that people picked.",
+   "evidence": "A water thermometer marked in ice-cold water and in warm water should put a half-and-half mixture about a fifth of the way up, not halfway. A different liquid gives a different place for the same mixture."
+  },
+  "three": {
+   "who_am_i": "You sense hot and cold directly, and your sense is rough and personal. A thermometer gives a number that strangers can share, and it gets that number by watching something else change. You hold both ways of knowing. Neither one is the heat itself.",
+   "what_is_life": "A living body has no single temperature. The mouth, the skin and the liver differ, and all of them shift through the day. A fish in the Antarctic sea and a seed in a frozen field each meet the cold in their own way. Life cannot be summed up by one number, though numbers help us care for it.",
+   "what_is_this_world": "The hotness of things is real, and it was here long before any scale. The degrees are a net of agreements that people laid over it, improved over three hundred years. The world we describe is always the world together with the measures we bring to it."
+  },
+  "thread": "You began by finding that two hands cannot agree on a number for one tumbler of water. People solved that by letting a liquid in a tube speak for them, and then they found that different liquids say different things. Each better thermometer was built by leaning on a rougher one. So a temperature reading joins three things: the hot thing, the instrument, and the agreement among people about what the marks mean. The knower and the known are never fully apart in it. Consciousness is the ground from which the heat, the instrument and the one who reads the number all arise. Many scientists do not take that step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Tao Te Ching, chapter 1",
+    "teaching": "The way that can be spoken of is not the constant way. The name that can be named is not the constant name.",
+    "link": "Laozi separates a thing from the name we give it. The lesson separates the hotness of a thing from the number on a scale. The number is extremely useful, and it was made by people from choices that could have been different."
+   },
+   {
+    "source": "Kena Upanishad, first part, verses 4 to 8",
+    "teaching": "That which speech cannot express, but by which speech is expressed. That which the eye does not see, but by which the eye sees. Know that to be the real, and not what people point to here.",
+    "link": "The verses say that the ground of knowing cannot itself be made into one more object that is known. The lesson's science found something of the same shape on a small scale. Every check of a thermometer needed another thermometer, and there was no outside place to stand."
+   },
+   {
+    "source": "Percy Bridgman, The Logic of Modern Physics (1927), chapter 1",
+    "teaching": "We mean by any concept nothing more than a set of operations. The concept, he wrote, is the same as the set of operations by which it is measured.",
+    "link": "Bridgman was a physicist who won a Nobel Prize for measuring things under great pressure. He drew a strict lesson from measurement: do not speak of what lies behind the method. The sages above drew the opposite lesson. The child can weigh both."
+   }
+  ],
+  "science": [
+   {
+    "text": "Temperature is defined for large numbers of particles together, and a single particle has none.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether the ideas of physics describe a world that exists apart from all measuring, or only the results of measurements, is argued among physicists and philosophers.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Scientific realists, including most working physicists",
+   "view": "The scale is a human choice, as the name 'Tuesday' is. What the scale measures is not. Particles had their energies of movement billions of years before anyone made a thermometer, and they would have them if no one were here. On this view, the lesson shows only that our tools were clumsy at first. It shows nothing about the knower being part of the known."
+  },
+  "practice": {
+   "title": "Before the number",
+   "mins": 3,
+   "say": "Hold a tumbler of tap water in both hands and close your eyes. For five slow breaths, feel the temperature without giving it any name or number. If the word 'cool' or 'warm' comes, let it go and feel again. Now open your eyes and guess a number of degrees. Notice the difference between the feeling and the number. Tell me which one felt closer to the water.",
+   "kid": "Hold a tumbler of tap water in both hands. Close your eyes. Breathe slowly five times and only feel. Do not name it. Then open your eyes and guess a number of degrees. Which was closer to the water, the feeling or the number?"
+  },
+  "ask": [
+   "If people had chosen a different liquid and different fixed points, would the world be any different? Would our picture of it be?",
+   "Paati's hand in the story knows this one child. The thermometer's number can travel to strangers. Which kind of knowing do you use more?",
+   "Water follows the usual rule down to 4 degrees and then breaks it. When something refuses to fit our measure, what should we change: the thing, the measure or our minds?"
+  ],
+  "art": "A child with eyes closed holding a steel tumbler in both hands, a faint thermometer scale floating beside the tumbler like a ruler held up to it."
+ },
+ "open_questions": [
+  {
+   "q": "Is very cold liquid water really two liquids?",
+   "why_open": "Experiments must be done in millionths of a second, before the water freezes. Some show signs of two forms and some scientists read them otherwise. The answer would explain why water expands so unevenly."
+  },
+  {
+   "q": "Why has measured human body temperature fallen over the last 150 years?",
+   "why_open": "Fewer infections, better food and housing, and changes in the instruments have all been proposed. The fall has been seen among people living very differently from each other, so no single cause fits all the data yet."
+  },
+  {
+   "q": "What is temperature for a system of only a few particles, or one that is far from balance?",
+   "why_open": "The definitions of temperature were made for large crowds of particles that have settled down. For tiny machines inside cells and for fast-changing systems, physicists use several different definitions that do not always agree."
+  },
+  {
+   "q": "How can any measurement be shown to be correct when there is nothing more exact to compare it with?",
+   "why_open": "This is a question in the philosophy of science. Some say measurement improves in rounds with no final floor, some say a measured idea is only its method, and some say the world fixes the answer. The discussion is not settled."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids philosophy: oneness, many views, India first, no age-gating, living beings are never 'it'."
+  ],
+  "science": [
+   "Hasok Chang, Inventing Temperature: Measurement and Scientific Progress (Oxford University Press, 2004).",
+   "W. E. Knowles Middleton, A History of the Thermometer and Its Use in Meteorology (1966).",
+   "Jean-André De Luc, Recherches sur les modifications de l'atmosphère (1772).",
+   "Henry Cavendish and others, 'The report of the committee appointed by the Royal Society to consider of the best method of adjusting the fixed points of thermometers', Philosophical Transactions (1777).",
+   "Daniel Fahrenheit, papers in Philosophical Transactions (1724).",
+   "William Thomson, 'On an absolute thermometric scale', Philosophical Magazine (1848).",
+   "Percy Bridgman, The Logic of Modern Physics (1927).",
+   "Bureau International des Poids et Mesures, The International System of Units, 9th edition (2019).",
+   "M. Protsiv, C. Ley, J. Lankester, T. Hastie and J. Parsonnet, 'Decreasing human body temperature in the United States since the Industrial Revolution', eLife (2020).",
+   "P. A. Mackowiak, S. S. Wasserman and M. M. Levine, 'A critical appraisal of 98.6 °F', Journal of the American Medical Association (1992).",
+   "M. Gurven and others, 'Rapidly declining body temperature in a tropical human population', Science Advances (2020).",
+   "A. L. DeVries and D. E. Wohlschlag, 'Freezing resistance in some Antarctic fishes', Science (1969).",
+   "S. Braun and others, 'Negative absolute temperature for motional degrees of freedom', Science (2013).",
+   "P. H. Poole, F. Sciortino, U. Essmann and H. E. Stanley, 'Phase behaviour of metastable water', Nature (1992).",
+   "Minamata Convention on Mercury (adopted 2013).",
+   "NCERT Science, Class 7, chapter on heat, and standard tables of the density of water."
+  ]
+ },
+ "playtest": {
+  "note": "Deep part only. Written on paper and not yet tried by a person. This is the unit most in need of a real trial. No flame, no mains electricity. A grown-up prepares the warm water, no hotter than a comfortable bath. Build: a plain single-wall steel bottle of about 300 to 500 millilitres (not a vacuum flask, which would keep heat out). Fill it to the brim with fridge-cold water. Seal a clear straw into the mouth with modelling clay or stiff atta dough so that no air is trapped and water stands a little way up the straw. A drop of food colour helps. Steel is chosen because a soft plastic bottle changes volume when squeezed and may expand nearly as much as the water. Marks: stand the bottle in a bowl of water with plenty of ice for 10 minutes, add water through the straw with a dropper until the level is about 2 centimetres above the seal, and mark it 'cold'. Move the bottle to a bowl of warm water for 10 minutes and mark 'warm'. The level may dip for a moment first, because the steel expands before the water does. Then mix equal mugs of the ice-cold water (no ice in it) and the warm water in a bucket, at least 4 mugs of each, stand the bottle in it for 10 minutes and mark 'mix'. The child guesses first where the mix mark will be. Expected: far below halfway, roughly a tenth to a quarter of the way up from the cold mark. Fairer still: come to the mix once from the warm side and once from the cold side, with fresh mix each time, since the bottle itself shifts the bucket's temperature a little. Both marks should be well below halfway. Total climb from cold to warm should be several centimetres with an ordinary straw. A thinner straw gives more. Risks: a leaking seal (level creeps down), trapped air (level jumps about), a warm bath that cools during the wait. Backup: a small rigid plastic bottle with hot tap water poured by a grown-up. What the test cannot tell: the mixing itself assumes water needs the same heat for each degree, which is close to true and not exact. Do not use a glass bottle.",
+  "main_investigation": "The Halfway Test: a water thermometer made from a steel bottle and a straw is marked in ice-cold water and in warm water. Where does the level stand in an equal mixture of the two, halfway or somewhere else?",
+  "verify": [
+   "Mercury expands by about 0.018 per cent per degree Celsius. Alcohol expands about six times as much as mercury.",
+   "Philo of Byzantium's device, about 2,200 years ago. Galileo and Santorio, about 1600 and 1612. The dispute among Galileo, Santorio, Drebbel and Fludd.",
+   "Sealed spirit thermometers in Florence about 1654 under Ferdinand II de' Medici.",
+   "Fahrenheit's 1724 description, 32 and 212. Celsius 1742 with 100 for ice and 0 for boiling. Christin in Lyon, 1743.",
+   "De Luc's 1772 mixing test: mercury near halfway, alcohol too low. Dalton's criticism.",
+   "Mercury and alcohol thermometers with even marks differ by several degrees near the middle of the range.",
+   "Water: about 0.16 per cent growth from 0 to 20 degrees Celsius and about 0.6 per cent from 20 to 40. Equal volume at about 2 and 6 degrees.",
+   "The claim that the sea rises faster per degree of warming in the tropics because warm water expands more.",
+   "Mercury freezes at about minus 39 degrees Celsius. Alcohol freezes at about minus 114 and boils at about 78.",
+   "Dras winter night temperatures below minus 30 degrees Celsius.",
+   "Regnault's comparisons in the 1840s. Kelvin's 1848 scale. 273.15.",
+   "Triple point of water fixed at 273.16 kelvin from 1954. Redefinition in force 20 May 2019, voted November 2018.",
+   "CSIR National Physical Laboratory, New Delhi, keeps India's standards.",
+   "The pinch in clinical thermometers dating from the 1860s. James Six, 1780.",
+   "Minamata Convention adopted 2013, and India's position on mercury thermometers.",
+   "Seebeck 1821.",
+   "Madras Observatory founded 1792 and daily weather readings from the 1790s. India Meteorological Department 1875.",
+   "Global surface warming of a little over 1 degree Celsius since the late 1800s.",
+   "Wunderlich 1868: about a million readings, 25,000 patients. Parsonnet and colleagues 2020: about 36.6 degrees. Mackowiak's test of a Wunderlich thermometer. Gurven and colleagues: Tsimane people, 2002 to 2018.",
+   "Water expands about 9 per cent on freezing. Bismuth, gallium, silicon and antimony expand on freezing. The role of antimony in type metal.",
+   "Metal type in Korea by 1377 CE and in Germany from about 1450 CE.",
+   "Antarctic sea water at about minus 2 degrees Celsius. Arthur DeVries and antifreeze proteins, late 1960s.",
+   "Purcell and Pound 1951. The Munich experiment of 2013 and the later dispute.",
+   "De Luc's superheated water. The Royal Society committee of 1777, seven members, led by Cavendish, including De Luc.",
+   "The brief dip when a thermometer enters hot water, and the ageing of glass thermometers.",
+   "HMS Challenger deep-sea temperatures, 1872 to 1876. Sea water has no density turn at 4 degrees.",
+   "Poole, Sciortino, Essmann and Stanley 1992. X-ray experiments on cold drops from 2017.",
+   "Tao Te Ching chapter 1. Kena Upanishad part 1, verses 4 to 8. Bridgman's wording in chapter 1 of The Logic of Modern Physics.",
+   "The whole Halfway Test, especially with a steel bottle: size of the climb and the place of the mix mark."
+  ],
+  "flashcard_words": [
+   "expand", "thermometer", "bulb", "thermoscope", "air pressure", "sealed", "scale", "fixed point", "degree", "Celsius", "Fahrenheit", "kelvin", "mercury", "alcohol", "mixture", "even", "volume", "per cent", "gas thermometer", "standard", "Boltzmann constant", "clinical thermometer", "maximum and minimum", "thermistor", "infrared", "thermocouple", "poisonous", "record", "body temperature", "fever", "freeze", "antimony", "type metal", "cell", "ice crystal", "antifreeze protein", "average", "temperature"
+  ]
+ }
+}

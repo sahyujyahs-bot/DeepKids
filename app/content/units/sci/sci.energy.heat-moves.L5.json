@@ -1,0 +1,678 @@
+{
+ "id": "sci.energy.heat-moves.L5",
+ "title": "How heat moves: three ways working together, how to slow each one, and how the Sun's heat crosses empty space",
+ "level": 5,
+ "summary": {
+  "text": "An ice cube sits in the air of a room. A second ice cube sits in water that is at the same temperature as that air. Which melts first, and why should there be any difference at all? In this lesson you race ice cubes in air, in still water and in stirred water, and find that the path heat takes matters as much as the temperatures at each end. You follow conduction, convection and radiation as they work together, learn how each can be slowed, and trace the Sun's heat across 15 crore kilometres of almost empty space.",
+  "art": "Three clear plastic bowls in a row, one empty with an ice cube on a dry saucer inside, one with an ice cube in still water, one with an ice cube in water being stirred with a spoon."
+ },
+ "intro": {
+  "hook": "Hold your open palm close to your cheek without touching it. Wait five slow breaths. Do you feel anything? Now blow gently across the same palm. What changed?",
+  "text": "Your cheek felt heat from your palm, though nothing touched. When you blew, your palm felt cooler, though your breath is warm. Heat was moving both times, by different routes. Today you will find out what those routes are, which one is at work where, and how fast each one carries heat.",
+  "art": "A child holding a palm a finger-width from one cheek, with faint wavy lines between palm and cheek."
+ },
+ "outcomes": [
+  "I can describe conduction, convection and radiation using particles and waves, and say what each one needs in order to work.",
+  "I can explain why heat moves faster when the temperature difference is bigger.",
+  "I can explain why an ice cube melts sooner in water than in air at the same temperature, and sooner still when the water is stirred.",
+  "I can explain how the Sun's heat crosses empty space, and why space itself is not heated on the way.",
+  "I can say why every object sends out heat rays all the time, and why a clear night is colder than a cloudy one.",
+  "I can match an insulator to the way of heat travel that it slows.",
+  "I can explain how the Earth keeps a steady temperature, and what gases such as carbon dioxide do to heat rays.",
+  "I can describe one real disagreement among scientists about how heat moves in nature."
+ ],
+ "explanations": [
+  {
+   "concept": "Heat moves whenever two places differ in temperature, and it usually uses three ways at once",
+   "status": "defined",
+   "definition": "Heat travels from a hotter place to a cooler one by conduction, by convection and by radiation. In most real cases all three are at work together.",
+   "description": "Conduction is heat passed along through a material that stays where it is. Convection is heat carried by a liquid or a gas that is itself moving. Radiation is heat carried by rays that need no material at all. The Class 4 lesson on heat on the move meets each of the three in turn. Now look at one steel tumbler of hot tea on a table. The steel conducts heat to the table. The air above the tea heats up, rises and carries heat away. The tea and the tumbler also send out heat rays in every direction. This lesson asks how the three share the work, and how much each one carries.",
+   "examples": [
+    "A person sitting in a room loses heat by all three ways at once: to the chair by conduction, to moving air by convection, and to the walls by radiation.",
+    "A hot idli on a steel plate cools from below by conduction, from above by rising air and steam, and all over by heat rays.",
+    "Close to a hot tawa, your hand held to the side feels mainly heat rays. Held high above, it feels mainly hot rising air."
+   ],
+   "perspectives": [],
+   "one_view": "That heat travels in these three ways is agreed and measured. How scientists came to tell them apart, and where they still disagree, comes in later cards.",
+   "art": "A steel tumbler of hot tea on a table with three kinds of arrow: short arrows down into the table, curling arrows rising from the top, and straight wavy arrows going out all round.",
+   "context": "This card sets the scene: three ways of heat travel, usually all working at once."
+  },
+  {
+   "concept": "The bigger the temperature difference, the faster heat moves",
+   "status": "defined",
+   "definition": "The rate at which a thing loses heat to its surroundings grows with the difference between its temperature and theirs. This is called Newton's law of cooling.",
+   "description": "Tea just poured is too hot to sip. Five minutes later the tea is drinkable. After that the tea stays lukewarm for a long time. The cooling is quick at first and slow later, because heat moves faster when the difference in temperature is big. Tea at 80 degrees Celsius in a room at 30 is 50 degrees above the room. Tea at 40 is only 10 degrees above. For the same tumbler, the hotter tea loses heat about five times as fast. Isaac Newton published this rule in 1701. The rule works well when the difference is modest and air is moving steadily past.",
+   "examples": [
+    "Ice cream melts faster on a May afternoon in Nagpur than on a January morning, because the air is further above the melting point.",
+    "A fridge in a hot kitchen runs for longer each hour, because more heat leaks in through its walls.",
+    "A bucket of bath water left overnight ends at room temperature and then stops changing, because the difference has fallen to nothing."
+   ],
+   "perspectives": [
+    {
+     "who": "Isaac Newton, in a short paper of 1701",
+     "explanation": "He let a hot iron bar cool in a steady wind and proposed that the loss of heat is in proportion to the temperature difference."
+    },
+    {
+     "who": "Pierre Dulong and Alexis Petit in France, in 1817",
+     "explanation": "They cooled bodies from much higher temperatures and found that Newton's rule fails there. Very hot things lose heat much faster than the rule says, because radiation grows steeply with temperature."
+    }
+   ],
+   "art": "A graph of tea temperature against time: a curve falling steeply at first and then flattening towards a dotted line marked 'room temperature'.",
+   "context": "This card gives the first thing that sets the pace of heat: the size of the temperature difference."
+  },
+  {
+   "concept": "Conduction with particles: jiggling is passed from neighbour to neighbour",
+   "status": "defined",
+   "definition": "Conduction is the passing of heat through a material by its particles knocking against their neighbours. The material itself does not travel.",
+   "description": "Heat is the movement of particles. In the hot end of a steel ladle the particles shake hard. They knock their neighbours, who shake harder and knock the next ones. The shaking is handed along, while each particle stays in its own place. So conduction needs particles that touch or nearly touch. In metals, loose electrons carry heat as well, which the Class 5 lesson on conductors and insulators explains. In a gas the particles are far apart and meet less often. So still air conducts poorly. Water conducts heat more than 20 times better than still air.",
+   "examples": [
+    "A steel dosa turner left on a hot tawa heats up along its whole length. A wooden one hardly heats beyond the tip.",
+    "Cold floor tiles pull heat from bare feet by conduction. A cotton mat on the tiles slows it.",
+    "Moon dust conducts very badly, because the dry grains touch only at tiny points with empty space between."
+   ],
+   "perspectives": [],
+   "one_view": "The particle account of conduction is agreed. Its exceptions in very small things are in the card on heat in tiny wires and sheets.",
+   "art": "A row of particles joined by springs, the left ones shaking hard and the shaking fading towards the right, with an arrow marked 'heat' along the row.",
+   "context": "This card explains conduction as a hand-to-hand passing of movement, and why it needs matter."
+  },
+  {
+   "concept": "Convection: a moving liquid or gas carries heat along with it",
+   "status": "defined",
+   "definition": "Convection is the transfer of heat by a liquid or gas that moves and takes its heat with it. Natural convection is driven by heating itself. Forced convection is driven by a fan, a pump, a spoon or the wind.",
+   "description": "In conduction the material stays put. In convection the material travels. Heated air expands, becomes lighter than the cooler air around it, and is pushed upwards. Cooler air moves in to take its place. That is natural convection. We can also push the liquid or gas ourselves. Blowing on hot tea, stirring payasam and switching on a fan are forced convection. Forced convection can carry heat many times faster than natural convection, because it does not wait for the slow rising and sinking. Convection cannot happen inside a solid, because the particles of a solid cannot flow.",
+   "examples": [
+    "Stirring a pot of hot milk cools the milk sooner, because hot milk from the middle keeps being brought to the surface and the sides.",
+    "A car engine is cooled by water pumped through it and then through a radiator, where moving air takes the heat away.",
+    "Sea breezes on the Marina in Chennai and monsoon winds across India are natural convection on a large scale."
+   ],
+   "perspectives": [],
+   "one_view": "How convection works is agreed. Why hot fluid rises is tested in the Class 4 lesson on heat on the move.",
+   "art": "Two pots of hot liquid: one with slow looping arrows marked 'natural', one with a spoon and fast swirling arrows marked 'forced'.",
+   "context": "This card separates heat carried by a travelling fluid from heat passed through a still material, and shows that we can speed convection up."
+  },
+  {
+   "concept": "Every surface in air or water wears a thin layer of nearly still fluid, and that layer is an insulator",
+   "status": "defined",
+   "definition": "Right against any surface, a liquid or gas hardly moves. Heat must cross this thin still layer by conduction. Moving the fluid faster makes the layer thinner.",
+   "description": "Forced convection works faster for a reason you cannot see. The air touching your skin clings to it and barely moves. Just outside it the air moves a little, and further out it moves freely. Your heat must first cross the clinging layer by slow conduction. Only then can moving air carry it off. In still air the layer is a few millimetres thick, and it is warmed by your skin. A fan thins the layer and sweeps the warmed air away. The fan does not make the air colder. It shortens the slow part of the path. The German engineer Ludwig Prandtl described this layer in 1904.",
+   "examples": [
+    "At a bus stop in Shimla, a winter day with wind feels far colder than a still day at the same temperature. Weather offices call this wind chill.",
+    "Blowing across a spoon of hot rasam cools it quickly. The same breath does nothing to cool your arm on a day hotter than your skin.",
+    "Fur and feathers work by holding a thick layer of still air that wind cannot easily strip away."
+   ],
+   "perspectives": [],
+   "one_view": "The still layer at a surface is measured in wind tunnels and water tanks, and engineers use it in every design that heats or cools.",
+   "art": "A close-up of skin with three bands of air above it: a thin band with no arrows, a band with short arrows, a band with long arrows, and a fan making the first band thinner.",
+   "context": "This card explains why moving air or water takes heat faster: it thins the still layer that heat must cross by conduction."
+  },
+  {
+   "concept": "Same temperature, different pace: water takes heat from you far faster than air does",
+   "status": "defined",
+   "definition": "How fast heat moves depends on the path as well as on the temperature difference. Water conducts better than air and carries more heat for each degree, so it moves heat many times faster.",
+   "description": "Put together the last three ideas. An ice cube in room air and an ice cube in room water face the same temperature difference. Yet the cube in water should melt many times sooner. Water conducts heat more than 20 times better than air. Water can also carry far more heat in each spoonful. Stir the water and the cube melts sooner still, because the still layer around the cube is thinned. So a temperature tells you which way heat will go. A temperature alone does not tell you how fast.",
+   "examples": [
+    "Air at 25 degrees Celsius feels pleasant. A pool at 25 degrees feels cold, because water takes heat from skin several times faster.",
+    "A hot boiled egg cools in a minute or two in a bowl of tap water and takes much longer on a plate.",
+    "Frozen peas thaw sooner in a bowl of tap water than on the kitchen counter.",
+    "A person who falls into a cold lake is in danger far sooner than a person standing in air at the same temperature. In any such emergency in India, call 112."
+   ],
+   "perspectives": [],
+   "one_view": "These are measured properties of water and air. No other scientific account is in use.",
+   "art": "Two thermometers both reading 28 degrees, one in a bowl of air and one in a bowl of water, with a large ice cube in the air bowl and a small, nearly gone ice cube in the water bowl.",
+   "context": "This card gives the result of the Ice Cube Race: the path sets the pace of heat."
+  },
+  {
+   "concept": "Radiation: heat that travels as invisible light called infrared",
+   "status": "defined",
+   "definition": "Radiation is heat carried by electromagnetic waves. Infrared is the part of this family of waves that lies just beyond red light. Our eyes cannot see it, and our skin senses it as heat.",
+   "description": "Your cheek felt your palm without touching it. Almost no heat was conducted through that gap of still air, and the air was not flowing. The heat crossed as rays. In 1800 the astronomer William Herschel, working in England, spread sunlight into its colours with a glass prism. He placed a thermometer in each colour. Then he placed one just beyond the red end, where he saw no light. That thermometer rose the most. He had found rays that carry heat and cannot be seen. They were later named infrared. Infrared rays are light of a kind our eyes cannot see, and they travel at the speed of light.",
+   "examples": [
+    "A television remote sends its signals as flashes of infrared. A phone camera often shows them as a faint glow that the eye cannot see.",
+    "At a campsite, the side of your face towards a fire feels hot and the other side stays cold, because rays travel in straight lines.",
+    "A forehead thermometer reads the infrared rays coming from skin and works out the temperature without touching."
+   ],
+   "perspectives": [
+    {
+     "who": "Émilie du Châtelet, in an essay on the nature of fire written in France in 1737",
+     "explanation": "She proposed that the different colours of light carry different powers of heating. This was more than sixty years before Herschel's thermometers showed it."
+    },
+    {
+     "who": "Macedonio Melloni, an Italian physicist, in the 1830s",
+     "explanation": "He showed that heat rays can be reflected, bent and filtered as light can. From this he argued that heat rays and light are the same kind of thing, differing as colours differ."
+    }
+   ],
+   "art": "A prism throwing a rainbow onto a table with a row of thermometers, one in each colour and one beyond the red in the dark, the last one reading highest.",
+   "context": "This card names the third way of heat travel and tells how invisible heat rays were found."
+  },
+  {
+   "concept": "Every object sends out heat rays all the time, and a hotter object sends far more",
+   "status": "defined",
+   "definition": "Anything above the coldest possible temperature radiates. The power radiated rises very steeply with temperature.",
+   "description": "It is not only fires and palms that radiate. The wall, the floor, a tree, an ice cube and you are all sending out infrared rays every moment. Each is also taking in rays from everything around. You notice only the difference. Stand near a cold window on a winter night, and that side of you feels chilled. Your skin is sending rays to the glass and getting few back. In 1879 Josef Stefan found the rule for how much a body sends out. If its temperature, counted from the coldest possible temperature, is doubled, the body radiates 16 times as much.",
+   "examples": [
+    "A thermal camera shows people, pipes and wires as bright shapes in the dark, because the camera makes pictures from infrared rays.",
+    "A Malabar pit viper of the Western Ghats has a small pit on each side of the face. Each pit senses infrared, so the snake can find a warm mouse in complete darkness.",
+    "A person's skin sends out several hundred watts as infrared and takes back nearly as much from the walls of a room."
+   ],
+   "perspectives": [],
+   "one_view": "That all bodies radiate, and how the amount grows with temperature, has been measured since the 1870s and is agreed.",
+   "art": "A dark room in thermal-camera colours: a bright child, a fairly bright tumbler of tea, a dim wall and a darker ice cube, each with small wavy arrows going out.",
+   "context": "This card shows that radiation is not special to the Sun or a fire: everything radiates, always."
+  },
+  {
+   "concept": "The colour of a glow tells the temperature, from a blacksmith's iron to a star",
+   "status": "defined",
+   "definition": "As a thing gets hotter, the rays it sends out shift from infrared towards red, then yellow-white, then blue-white.",
+   "description": "A hotter body radiates more. Its rays also change in kind. Iron at room temperature sends out infrared only. At about 500 to 600 degrees Celsius it begins to glow dull red. Hotter, it glows orange, then yellow, then white. A blacksmith judges the heat of iron by this colour. Astronomers do the same with stars. The surface of the Sun is at about 5,500 degrees and shines yellow-white. Betelgeuse, the reddish star at the shoulder of Orion, is cooler, at about 3,300 degrees. Rigel, the blue-white star at Orion's foot, is hotter, at about 12,000 degrees. Wilhelm Wien gave the rule that links colour to temperature in 1893.",
+   "examples": [
+    "The coil of an electric heater glows red-orange. Do not touch or go close to one, and never look at the Sun to judge its colour.",
+    "Your own body, at about 37 degrees Celsius, glows only in infrared.",
+    "A blue star is hotter than a red star, which is the opposite of the colours painted on taps."
+   ],
+   "perspectives": [],
+   "one_view": "The link between colour and temperature is measured in laboratories and used across astronomy. It is not disputed.",
+   "art": "A bar of iron drawn four times, grey, dull red, orange and white, with temperatures under each, and above them three stars coloured red, yellow-white and blue-white.",
+   "context": "This card shows that the kind of ray changes with temperature, which lets us read the temperature of things we can never touch."
+  },
+  {
+   "concept": "Why the Sun's heat can cross empty space",
+   "status": "defined",
+   "definition": "Between the Sun and the Earth there is almost no matter, so conduction and convection cannot work there. The Sun's energy crosses as light and infrared rays, which need nothing to travel through.",
+   "description": "The Sun is about 15 crore kilometres away. The space between holds so few particles that it is a better vacuum than any pump can make. Conduction needs neighbours to knock. Convection needs a fluid to flow. Neither can cross. Rays can. Sunlight makes the crossing in about 8 minutes and 20 seconds. Above the air, each square metre facing the Sun receives about 1,361 watts. The rays do not heat the space they pass through, because there is almost nothing there to take them in. They become heat only where they are absorbed: on your skin, on a road in Ahmedabad, on a leaf.",
+   "examples": [
+    "On a high mountain the sunlight is strong and the air is cold. The rays pass through thin air and heat your face directly.",
+    "Sunlight through a closed window heats the floor, though the glass stays much cooler than the floor.",
+    "A solar cooker in Gujarat or Ladakh gathers rays that left the Sun about 8 minutes before, and turns them into heat only inside the dark pot."
+   ],
+   "perspectives": [
+    {
+     "who": "Most scientists of the 1800s, including James Clerk Maxwell",
+     "explanation": "Light and heat rays are waves, and a wave must be a wave in something. So they held that space is filled with an invisible material, the ether. Careful experiments from 1887 onwards could not find it."
+    },
+    {
+     "who": "Physicists since Albert Einstein's work of 1905",
+     "explanation": "Light needs no material to carry it. It is a travelling pattern of electric and magnetic fields. What a field is, when no material is there, is still a deep question."
+    }
+   ],
+   "art": "The Sun on the left, the Earth on the right, a long dark gap between with wavy arrows crossing it, labelled '15 crore kilometres, about 8 minutes', and a dark pot on Earth where the arrows end.",
+   "context": "This card answers the question in the lesson's title: only radiation can cross a vacuum, and the rays turn into heat where they land."
+  },
+  {
+   "concept": "In space, radiation is the only way to lose heat, so the sunlit side is very hot and the shade is very cold",
+   "status": "defined",
+   "definition": "With no air around it, an object in space gains heat only from rays that reach it and loses heat only by sending out rays of its own.",
+   "description": "On Earth, air evens things out. In space there is nothing to do that. In August 2023 the Indian lander of Chandrayaan-3 pushed a probe into the soil near the south pole of the Moon. In daylight it found the surface at about 50 to 60 degrees Celsius. Only 8 centimetres down, the soil was at about minus 10. Moon soil is a very poor conductor, so the Sun's heat stays in the top layer. Spacecraft face the same problem. Their sunlit side bakes and their shaded side freezes. Engineers wrap them in many thin shiny layers and fit large flat panels, called radiators, to send spare heat out as infrared.",
+   "examples": [
+    "The gold-coloured wrapping on ISRO's satellites is a stack of thin shiny sheets with gaps between. Each sheet reflects heat rays back.",
+    "The International Space Station carries radiator panels bigger than a classroom wall to get rid of the heat of its machines and crew.",
+    "An astronaut's suit must cool the person inside, because body heat cannot escape quickly through a vacuum."
+   ],
+   "perspectives": [],
+   "one_view": "These are direct measurements from spacecraft and the working practice of space engineers.",
+   "art": "A Moon lander with a thin probe pushed into grey soil, a scale beside it marked '+50 at the top' and '-10 at 8 cm', and a satellite above wrapped in gold foil with flat radiator panels.",
+   "context": "This card shows what heat does where conduction and convection are missing, with India's own measurement on the Moon."
+  },
+  {
+   "concept": "Heat in equals heat out: the Earth's temperature is a balance, and some gases shift it",
+   "status": "defined",
+   "definition": "The Earth stays at a steady average temperature when the energy it sends to space as infrared equals the energy it takes in as sunlight. Gases such as carbon dioxide and water vapour absorb infrared and so make the surface warmer than it would otherwise be.",
+   "description": "The Earth gains heat only by radiation and loses heat only by radiation. Sunlight comes in, mostly as visible light, and the air lets most of it through. The heated ground sends out infrared. Here is the twist. Some gases in the air, among them water vapour and carbon dioxide, let visible light pass but absorb infrared. They send part of it back down. So the ground has to be warmer before the outgoing rays match the incoming ones. Without these gases the Earth's average surface temperature would be about minus 18 degrees Celsius. With them it is about 15. Burning coal, oil and gas adds carbon dioxide, and the balance point is moving up.",
+   "examples": [
+    "A car parked in the sun gets far hotter inside than the air outside. The glass lets sunlight in, and the closed windows stop the hot air from leaving.",
+    "Venus has a very thick blanket of carbon dioxide and a surface hot enough to melt lead.",
+    "A humid night in Kochi cools less than a dry desert night in Jaisalmer, partly because water vapour sends infrared back to the ground."
+   ],
+   "perspectives": [
+    {
+     "who": "Eunice Newton Foote, an American scientist, in a paper of 1856",
+     "explanation": "She filled glass cylinders with different gases and stood them in the sun. The one with carbon dioxide grew hottest and stayed hot longest. She wrote that more of this gas in the air would give the Earth a higher temperature."
+    },
+    {
+     "who": "John Tyndall in London, from 1859",
+     "explanation": "He measured, with a sensitive instrument and a source of infrared, exactly which gases absorb heat rays. Oxygen and nitrogen hardly do. Water vapour and carbon dioxide do so strongly."
+    },
+    {
+     "who": "Climate scientists today, including the many authors of the reports of the Intergovernmental Panel on Climate Change",
+     "explanation": "That added carbon dioxide warms the Earth is agreed. What is still argued is how much warming each further addition brings, mostly because clouds can both shade the ground and trap infrared."
+    }
+   ],
+   "art": "The Earth with yellow arrows of sunlight coming in through a thin layer of air, red wavy arrows of infrared going up, and some of the red arrows turned back down by small gas molecules.",
+   "context": "This card applies 'only radiation crosses space' to the whole planet, and shows how a gas can change the balance."
+  },
+  {
+   "concept": "A clear night is colder than a cloudy night, because the ground radiates to the open sky",
+   "status": "defined",
+   "definition": "At night the ground keeps sending out infrared. Under a clear, dry sky much of it escapes to space. Clouds absorb it and send some back.",
+   "description": "After sunset the ground gets no sunlight, and it goes on radiating. If the sky is clear and the air is dry, a large part of those rays passes straight out to space. The ground, the leaves and the roofs then cool below the temperature of the air around them. That is why dew and frost form on still, clear nights, and on surfaces that face the open sky. A layer of cloud works like a lid for infrared. Engineers now use this loss on purpose. In 2014 Aaswath Raman and his colleagues at Stanford University made a thin coating that stayed cooler than the air in full sunlight, by reflecting sunlight and radiating infrared to space.",
+   "examples": [
+    "In the tea estates around Munnar in Kerala, frost forms on some clear, still January nights, though the air a metre above the grass is above freezing.",
+    "A car parked in the open is wet with dew in the morning. A car under a tree or a shed is often dry.",
+    "In 2021 Xiulin Ruan's team at Purdue University made a white paint that reflects about 98 per cent of sunlight and cools a roof below the air temperature."
+   ],
+   "perspectives": [],
+   "one_view": "Night cooling by radiation to the sky is measured by weather offices and is not disputed.",
+   "art": "Two night scenes side by side: a clear starry sky with long red wavy arrows leaving a frosted field, and a cloudy sky with the arrows turned back and no frost.",
+   "context": "This card brings radiation home: the open sky is a cold place that the ground loses heat to."
+  },
+  {
+   "concept": "Insulation means slowing the right way of travel, so name the way before you choose the material",
+   "status": "defined",
+   "definition": "An insulator slows heat. Trapped air or foam slows conduction and stops convection. A shiny surface turns back radiation. A vacuum stops conduction and convection together.",
+   "description": "Each of the three ways needs its own barrier. A quilt, a woollen cap and thermocol hold small pockets of air still. Still air conducts poorly, and air that cannot flow cannot convect. But rays cross trapped air easily. To stop rays you need a shiny surface, which reflects them. A vacuum flask uses all of this, as the Class 5 lesson on conductors and insulators shows. A good designer first asks which way is carrying most of the heat. For a hot casserole it is mostly convection and rays. For a body lying on cold ground it is conduction. For a roof in the afternoon sun it is radiation.",
+   "examples": [
+    "A thin shiny emergency blanket, first made for the American space programme in 1964, keeps an injured person from losing heat by radiation. It works best with a dry layer underneath against conduction.",
+    "A trekker in Sikkim puts a foam mat under the sleeping bag, because the bag's fluffy filling is squashed flat underneath and the ground conducts heat away.",
+    "Food-delivery bags are lined with foil against rays and padded with foam against conduction and convection."
+   ],
+   "perspectives": [],
+   "one_view": "Which barrier slows which way of heat travel is settled engineering. The arguments are about cost and about which houses suit which climate, and those are in the lesson on conductors and insulators.",
+   "art": "A table with three rows: a quilt with tiny trapped air pockets, a sheet of foil bouncing wavy arrows back, and a double wall with nothing between, each row labelled with the way it slows.",
+   "context": "This card turns the three ways into a rule for choosing insulation."
+  },
+  {
+   "concept": "Evaporation carries heat too, so 'three ways' is not the whole list",
+   "status": "defined",
+   "definition": "When a liquid evaporates, the particles that leave carry energy away with them. This moves large amounts of heat, and it is not conduction, convection or radiation.",
+   "description": "Textbooks list three ways for heat to move between things. Living bodies and the weather rely heavily on a fourth route. When water evaporates from skin, the fastest molecules leave and take their energy with them. A person working hard in the sun in Vijayawada loses most of their spare heat this way. The heat reappears somewhere else, when the vapour turns back into liquid. Water that evaporates from the Bay of Bengal carries the Sun's energy up into the air. When the vapour condenses into cloud drops, that energy is released, and it drives cyclones. The lessons on evaporation test how this cooling works.",
+   "examples": [
+    "A dog has few sweat glands. A panting dog cools by evaporating water from the tongue and the airways.",
+    "Honey bees fan their wings over drops of water in the hive on hot days. The evaporating water helps to hold the young bees at about 35 degrees Celsius.",
+    "A wet cloth round a water bottle cools the water on a hot, dry day in Bikaner and does much less on a humid day in Mumbai."
+   ],
+   "perspectives": [
+    {
+     "who": "Many physics textbooks",
+     "explanation": "There are exactly three ways of heat transfer. Evaporation is a change of state and belongs in a different chapter."
+    },
+    {
+     "who": "Weather scientists and those who study how bodies keep their temperature",
+     "explanation": "In the air and in living beings, the heat taken up and released by evaporating and condensing water is often the biggest flow of all. A list that leaves it out cannot explain a sweating person or a monsoon."
+    }
+   ],
+   "art": "A split picture: a sweating runner with water molecules leaving the skin carrying small energy stars, and a tall monsoon cloud over the sea with the same stars released inside it.",
+   "context": "This card questions the tidy list of three by adding the heat that water carries when it changes state."
+  },
+  {
+   "concept": "Do termite mounds work as air conditioners? Scientists have changed their answer more than once",
+   "status": "debated",
+   "definition": "Some termites build tall mounds of soil with a network of air passages. How air and heat move through the mound, and what the movement is for, has been explained in several different ways.",
+   "description": "Termites who grow fungus live in a nest below a tall mound. Millions of termites and their fungus give off heat and carbon dioxide. In 1961 the Swiss scientist Martin Lüscher proposed that the nest's heat drives a steady convection loop through the mound, which cools the nest and refreshes the air. Later measurements did not show such a steady loop. In 2015 Hunter King, Samuel Ocko and L. Mahadevan measured mounds near Bengaluru. They found that the thin outer flutes heat up by day and cool by night faster than the thick centre. The air inside flows one way by day and the other way by night, so the mound breathes once a day.",
+   "examples": [
+    "Mounds of the termite Odontotermes obesus, common in South India, can stand taller than a grown person.",
+    "The Eastgate Centre, an office building in Harare, Zimbabwe, opened in 1996 with a cooling design inspired by the older account of termite mounds."
+   ],
+   "perspectives": [
+    {
+     "who": "Martin Lüscher, in 1961",
+     "explanation": "The heat of the colony makes air rise in the centre and sink in the outer channels. The mound is a self-driven air conditioner that holds the nest at a steady temperature."
+    },
+    {
+     "who": "J. Scott Turner, who measured mounds in southern Africa from the 1990s",
+     "explanation": "Nest temperature follows the temperature of the deep soil, so the mound is not a thermostat. Gusts of wind slosh air in and out. The mound works more like a lung, exchanging gases."
+    },
+    {
+     "who": "Hunter King, Samuel Ocko and L. Mahadevan, with measurements in Karnataka published in 2015",
+     "explanation": "The daily swing of outside temperature drives the flow, with no need for wind or the colony's own heat. They agree that the main job is to exchange gases. Which account fits which species and climate is still being worked out."
+    }
+   ],
+   "art": "A cut-away termite mound with a thick centre and thin outer flutes, arrows going up the flutes on a sunny side panel and down the flutes on a night side panel.",
+   "context": "This card shows a living example of heat-driven flow that scientists are still measuring and arguing about."
+  },
+  {
+   "concept": "Lord Kelvin worked out the Earth's age from cooling by conduction, and his own assistant spotted what he had missed",
+   "status": "defined",
+   "definition": "The inside of the Earth is hot, and heat leaks out through the ground. In the 1860s this leak was used to estimate how long the Earth had been cooling.",
+   "description": "Deep mines are hot, so the Earth is losing heat from inside. In 1862 the physicist William Thomson, later Lord Kelvin, assumed that the Earth began as a ball of melted rock and has cooled ever since by conduction alone. From the heat leaking out, he worked out an age of between 2 crore and 40 crore years, and later settled near the lower figure. Geologists and Charles Darwin needed far longer. In 1895 John Perry, who had once been Kelvin's assistant, showed what a different assumption would do. If the deep rock can flow slowly, convection brings heat up from the depths, and the same surface leak fits an Earth billions of years old.",
+   "examples": [
+    "The Earth is now dated at about 454 crore years, from the steady breakdown of radioactive atoms in rocks and meteorites.",
+    "In the Kolar gold mines of Karnataka, among the deepest in the world before they closed in 2001, the rock more than 3 kilometres down was too hot to touch."
+   ],
+   "perspectives": [
+    {
+     "who": "Lord Kelvin, from 1862",
+     "explanation": "The laws of heat are the firmest in physics. A solid Earth cooling by conduction cannot be older than some tens of crores of years, whatever the geologists wish."
+    },
+    {
+     "who": "John Perry, in 1895",
+     "explanation": "Kelvin's sums are correct, and the answer depends on his assumption that heat moves through the Earth by conduction only. Allow the inside to convect, and the limit on age disappears."
+    },
+    {
+     "who": "Philip England, Peter Molnar and Frank Richter, in a study of 2007",
+     "explanation": "Books usually say Kelvin failed because radioactivity, which heats the Earth, was unknown. They argue that Perry's point about convection was the bigger miss, and that Kelvin would have been wrong even with radioactivity added."
+    }
+   ],
+   "art": "A cut-away Earth drawn twice: once solid with short arrows of conduction near the surface, once with slow looping convection arrows deep inside, and a small figure at a desk doing sums beside each.",
+   "context": "This card shows that choosing the wrong way of heat travel can put a calculation wrong by a factor of a hundred."
+  },
+  {
+   "concept": "The glow of hot things could not be explained until energy was counted in packets",
+   "status": "defined",
+   "definition": "The exact mix of rays that a hot body sends out is explained only if light carries energy in separate packets, called quanta or photons.",
+   "description": "By the 1890s physicists could measure exactly how much of each kind of ray a hot oven sends out. Their best theories could not match the measurements. The theories said that a hot body should pour out endless energy as ultraviolet rays, which plainly does not happen. In 1900 Max Planck in Berlin found a formula that fitted. To get it, he had to assume that energy is given out in small fixed packets. He thought of this as a trick with numbers. In 1924 Satyendra Nath Bose, teaching at the University of Dhaka, derived Planck's formula in a new way, by counting packets of light that cannot be told apart. He sent his paper to Albert Einstein, who had it published.",
+   "examples": [
+    "Bose's way of counting is now called Bose-Einstein statistics, and the particles that follow it are named bosons after him.",
+    "The faint glow left over from the early universe has exactly the mix of rays that Planck's formula gives for a body at about 2.7 degrees above the coldest possible temperature."
+   ],
+   "perspectives": [
+    {
+     "who": "Max Planck, in 1900 and for years after",
+     "explanation": "The packets were a step in the mathematics, and he hoped to remove them later. He did not at first believe that light itself comes in packets."
+    },
+    {
+     "who": "Albert Einstein in 1905 and Satyendra Nath Bose in 1924",
+     "explanation": "The packets are real. Light itself is made of them, and the glow of a hot body is a gas of such packets."
+    }
+   ],
+   "art": "A glowing oven door with a small hole, a hill-shaped graph of 'how much light' against 'colour' above it, and a hand writing sums on a page addressed with the words 'Dhaka, 1924'.",
+   "context": "This card shows that the everyday glow of a hot thing led to quantum physics, with a decisive step taken by an Indian physicist."
+  },
+  {
+   "concept": "In very small and very pure things, heat does not follow the usual rule of conduction",
+   "status": "idea",
+   "definition": "Fourier's law of 1822 says that heat spreads smoothly from hot to cold, at a rate set by the material. In some tiny or very pure materials, measurements do not fit it.",
+   "description": "For a ladle, a wall or the Earth's crust, Joseph Fourier's rule of 1822 works very well. It treats heat as something that seeps evenly through a material. Underneath, heat in a solid is carried by tiny waves of shaking that run through the particles. In an ordinary lump these waves are scattered so often that the seeping picture is right. In a wire a few hundred atoms wide, or a sheet one atom thick, the waves can run a long way without scattering. Then heat can move far faster than the rule says. In 2019 a team in the United States saw heat cross a piece of graphite as a travelling pulse, which Fourier's rule does not allow. Physicists have no complete theory of this yet.",
+   "examples": [
+    "Chips in phones and computers now have parts only a few dozen atoms wide. Getting heat out of them is one of the hardest problems in their design.",
+    "Graphene, a sheet of carbon one atom thick, conducts heat better than copper or diamond in some measurements."
+   ],
+   "perspectives": [
+    {
+     "who": "Engineers who design buildings, engines and cookware",
+     "explanation": "Fourier's rule is correct to within their needs, and they use it without worry."
+    },
+    {
+     "who": "Physicists who study heat in tiny structures",
+     "explanation": "Fourier's rule is an average that works for crowds of scattering waves. At small sizes heat can travel in straight lines or even flow like a liquid, and new rules are needed."
+    }
+   ],
+   "art": "A thick metal bar with heat seeping along it as a smooth fading colour, beside a hair-thin wire with heat shooting along it as a single bright pulse.",
+   "context": "This card says honestly where the simple picture of conduction stops working, and that the science there is unfinished."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Wet soil protects plants from frost better than dry soil.",
+   "evidence": "Farm scientists have measured that moist soil takes in more of the Sun's heat by day and conducts it back up to the surface at night. Dry, loose soil is full of air and conducts poorly, so its surface gets colder. Growers of tea, grapes and vegetables in many countries water lightly before a frost night for this reason."
+  },
+  {
+   "text": "The inside of a closed car in the sun can become hot enough to kill within an hour.",
+   "evidence": "Measurements published by doctors in 2005 found that the air in a closed car rose by about 20 degrees Celsius in the first half hour, even on a mild day, and opening the windows a little made almost no difference. Sunlight enters as rays, and the heated air cannot convect away. No child or other animal should ever be left in a parked car. If you see one in distress, call 112."
+  },
+  {
+   "text": "The sky itself sends infrared down to the ground, and it can be measured.",
+   "evidence": "Weather stations use instruments that face upward at night and record the infrared arriving from the air and the clouds. The reading is higher under cloud than under a clear sky, and it has risen slowly over the decades as carbon dioxide has increased."
+  },
+  {
+   "text": "A flame in an orbiting spacecraft is round and dim.",
+   "evidence": "The Class 4 lesson shows this picture. The measurements behind it come from flame experiments on space shuttles and the space station since the 1990s. With no rising of hot gas, fresh air reaches the flame only by slow diffusion, so the flame burns weakly and in a ball."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Space is cold, so anything put into space quickly freezes.",
+   "who": "Many films and stories",
+   "for": "Far from any star, an object does end up extremely cold. The shaded side of the Moon falls below minus 150 degrees Celsius.",
+   "against": "Space is nearly empty, so it has almost nothing that can take heat by conduction or convection. An object there loses heat only by radiating, which is slow. Spacecraft and astronauts near the Earth more often struggle to get rid of heat.",
+   "status": "rejected",
+   "context": "This is a common picture, and the card on spacecraft explains why it is wrong."
+  },
+  {
+   "claim": "A fan cools a room.",
+   "who": "Everyday speech",
+   "for": "Everyone under a fan feels cooler at once.",
+   "against": "A fan moves air and does not lower its temperature. Its motor adds a little heat. People feel cooler because moving air thins the still layer on skin and speeds evaporation. An empty room with a fan running gets very slightly hotter.",
+   "status": "rejected",
+   "context": "This shows the difference between how heat moves and what a temperature is."
+  },
+  {
+   "claim": "Each doubling of carbon dioxide in the air will raise the Earth's average temperature by about 3 degrees Celsius.",
+   "who": "Most climate scientists, summed up in the 2021 report of the Intergovernmental Panel on Climate Change",
+   "for": "Ice-age records, a century and a half of thermometer readings, and computer models all point to a figure near 3 degrees.",
+   "against": "The same report gives a likely range from 2.5 to 4 degrees. The spread comes mainly from clouds, which reflect sunlight and also trap infrared, and may change as the world warms. A few scientists argue for figures outside this range.",
+   "status": "debated",
+   "context": "That carbon dioxide warms the Earth is settled. The exact amount is a live question, and it rests on how radiation, convection and evaporation work together in the air."
+  },
+  {
+   "claim": "Termite mounds are natural air conditioners that people should copy in buildings.",
+   "who": "Martin Lüscher in 1961, and many architects and writers since",
+   "for": "The mounds have a striking network of channels, and termite nests do hold a fairly steady temperature.",
+   "against": "Later measurements show that the steady temperature comes mostly from the deep soil around the nest, and that the air flow serves mainly to exchange gases. Buildings inspired by the old account still work, for reasons of ordinary engineering.",
+   "status": "debated",
+   "context": "A lovely idea that was repeated for decades before anyone measured it closely."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The air and the water were at the same temperature, and the ice melted at very different speeds. So what does a temperature actually tell you about what a place will do to you?",
+   "kind": "deep",
+   "hint": "Think of a temperature as one end of a path. What else about the path would you need to know?"
+  },
+  {
+   "q": "Sunlight crosses space for eight minutes without heating anything. Is it heat during those eight minutes?",
+   "kind": "deep",
+   "hint": "Ask what would have to be present for anyone to call something hot. Then ask what the rays are carrying."
+  },
+  {
+   "q": "Everything around you is sending you rays, and you are sending rays to everything. If you could see infrared, would you still think of things as separate from each other?",
+   "kind": "big",
+   "hint": "Imagine the room as a pit viper might sense it at night."
+  },
+  {
+   "q": "Kelvin used the best physics of his time, did his sums correctly, and was wrong by a factor of a hundred. How can a person know which of their own assumptions is the weak one?",
+   "kind": "big",
+   "hint": "Think about who noticed the weak assumption, and what that person did differently."
+  },
+  {
+   "q": "Eunice Foote's finding of 1856 was almost forgotten for 150 years. Does it matter who gets remembered for a discovery, if the discovery itself is known?",
+   "kind": "big",
+   "hint": "Think about who decides to become a scientist, and what stories they have heard."
+  },
+  {
+   "q": "A blanket of gases keeps the Earth 33 degrees warmer than bare rock would be, and life depends on it. When does a thing that keeps you alive become a thing that harms you?",
+   "kind": "big",
+   "hint": "Think about salt in food, or water for a plant. Is the answer in the thing or in the amount?"
+  },
+  {
+   "q": "A light ray can cross empty space as a wave, with nothing there to do the waving. What is a wave in nothing?",
+   "kind": "deep",
+   "hint": "Compare a wave on a pond with a ray of light. What is missing in the second case, and what do physicists put in its place?"
+  },
+  {
+   "q": "The termites build a mound that breathes once a day, and no single termite has seen the whole mound. Who, or what, knows how to build it?",
+   "kind": "deep",
+   "hint": "Think about how a kolam pattern can come from one simple rule repeated."
+  }
+ ],
+ "story": {
+  "title": "The Night the Clouds Left",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set on a tea estate near Munnar, Kerala. The people are imagined. What is real: frost forms there on some clear, still January nights, it forms on surfaces open to the sky while the air just above is still above freezing, covers and tree shade prevent it, and growers water the soil before a frost night. Some of the infrared leaving the ground on a clear night does escape to space.",
+  "text": [
+   "For a week the hills above Munnar had been wrapped in cloud, and nobody on the estate had worried. On the eighth evening the cloud lifted. The sky turned a deep, clean blue, and the wind dropped to nothing.",
+   "Ponni, who was eleven, thought it was the most beautiful evening of her holiday. Mariamma chechi did not. Mariamma was the estate's field officer. She stood among the young tea plants in the nursery beds with her hands on her hips, looking up.",
+   "'No cloud, no wind,' she said. 'Frost tonight. We cover the seedlings.'",
+   "Rajamma paati, who had plucked tea on these slopes for forty years, nodded from her doorway. 'When the sky is that clear, the frost falls. It comes down from the stars, the way dew does. I have felt it land on my hair.'",
+   "Ponni's cousin Jomon, who was eight, looked up as if he might see it coming.",
+   "'Paati, how cold will the air get tonight?' Mariamma asked.",
+   "'Three degrees. Four. It never goes below that here.'",
+   "'And water freezes at zero,' said Ponni. She frowned. 'So how does anything freeze at all, at three degrees?'",
+   "'That,' said Mariamma, 'is worth losing some sleep over.' She fetched three steel saucers and poured the same amount of water into each. The first she put in the middle of the open bed. The second she put under the old jackfruit tree. The third she put in the open, with a sheet of newspaper propped over it on four sticks, like a small roof. 'Guess,' she said. 'Then we look at dawn.'",
+   "'All three freeze,' said Jomon. 'It is the same cold everywhere.'",
+   "'The open one and the tree one,' said Rajamma paati. 'Leaves have gaps. Frost falls through gaps. Not the newspaper one. Frost cannot fall through paper.'",
+   "Ponni took longer. 'Only the open one,' she said at last, and could not say why.",
+   "They watered the soil of the beds, because Mariamma said wet soil sends more of the day's heat back up at night. Then they spread old saris and sacking over the seedlings on low frames.",
+   "At six the next morning the grass crunched under Ponni's chappals. The open saucer had a skin of ice right across it. The saucer under the jackfruit tree was plain water. So was the saucer under the newspaper. But the top of the newspaper was white with frost.",
+   "'There,' said Rajamma paati. 'It fell on the paper and could not get through.'",
+   "'Then why did it not fall through the gaps in the jackfruit tree?' asked Ponni. 'There is no frost on the ground under it. Not even at the edge.'",
+   "Rajamma paati opened her mouth and looked at the dry, dark ground under the tree for a while.",
+   "Mariamma held the thermometer she had hung on a post. 'The air was at three degrees all night. The air never froze anything. So something made that water colder than the air around it.'",
+   "'Something took its heat,' said Ponni slowly. 'But nothing was touching it except air, and the air was warmer. And nothing was flowing. There was no wind.'",
+   "'So which way is left?'",
+   "'Rays.' Ponni looked straight up. 'The water was sending out heat rays all night. Everything does. The saucer under the tree sent rays up, and the leaves sent rays back down. Same under the newspaper. But the open one sent its rays up and…' She stopped. 'There was nothing up there to send any back.'",
+   "'Almost nothing,' said Mariamma. 'A clear, dry sky lets a good part of those rays straight through. On a cloudy night the cloud sends rays down. Last night the saucer was paying out and getting very little in return.'",
+   "Jomon touched the frost on the newspaper. 'So the paper was open to the sky too. The paper got cold. And the wet in the air froze onto it.'",
+   "'So nothing fell,' said Rajamma paati. She did not sound cross. She sounded as if she was trying the idea on. 'It went up. All these years I thought the cold came down on us. And it was our own heat leaving.' She pulled her shawl closer. 'I still felt it land on my hair.'",
+   "'You felt your hair lose heat to the sky,' said Mariamma. 'I think that is a real thing to feel.'",
+   "Ponni was still looking up. The stars had gone, and the sky was turning white in the east. 'Chechi. The rays that left the saucer at midnight. Where are they now?'",
+   "'They travel as fast as light. Six hours.' Mariamma worked it out on her fingers and gave up. 'Past the planets Jupiter and Saturn. Past Neptune, I think. Still going.'",
+   "Ponni looked down at the thin skin of ice, and then up again. A saucer of water in a tea nursery had spent the night giving heat to the space beyond Neptune. Nobody had seen a thing.",
+   "'Does it ever come back?' she asked."
+  ],
+  "epiphany": "Ponni had thought of cold as something that arrives. The three saucers showed her that the ice formed where heat could leave for the open sky with nothing to send any back. Frost marked the places that had the clearest view of space.",
+  "ask": [
+   "Ponni asked if the heat that left for space ever comes back. What do you think happens to it?",
+   "Rajamma paati had felt the frost 'land' on her hair for forty years. Was her feeling wrong, or only her explanation?",
+   "Jomon guessed that all three saucers would freeze because 'it is the same cold everywhere'. What did he leave out?"
+  ],
+  "art": [
+   "A clear evening sky over tea slopes, a woman with hands on hips among nursery beds, an older woman in a doorway and two children looking up.",
+   "Three steel saucers of water: one in the open, one under a big jackfruit tree, one under a sheet of newspaper propped on four sticks.",
+   "Dawn: a skin of ice on the open saucer, white frost on top of the newspaper, plain water beneath it, and a girl looking straight up at a pale sky."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time people took the air to be perfectly clear to heat rays, as it is to light. It fitted what they saw: sunshine arrives and the heat of a fire crosses a room. In 1824 the French scientist Joseph Fourier worked out that the Earth, at its distance from the Sun, ought to be colder than it is. He suggested that the air somehow holds back the Earth's own heat. Nobody knew how. In 1856 Eunice Newton Foote, in the United States, stood glass cylinders of different gases in the sun with thermometers inside. The cylinder of carbon dioxide grew the hottest. She wrote that an atmosphere with more of that gas would make a warmer Earth. Her paper was read aloud at a science meeting by a man, Joseph Henry, and then it was largely forgotten. From 1859 John Tyndall in London measured the effect more exactly, using infrared rays and not sunlight, and showed which gases absorb them. Historians disagree about whether Tyndall knew of Foote's work. Her paper was noticed again only in 2011, by Raymond Sorenson, a retired geologist.",
+  "who": "Joseph Fourier, Eunice Newton Foote, Joseph Henry, John Tyndall, Raymond Sorenson",
+  "when": "1824 to 1859, and 2011",
+  "wrong_idea": "Air lets all heat rays pass, so the gases of the air play no part in the Earth's temperature. It was believable because air looks perfectly clear, and nobody could see infrared."
+ },
+ "roots": {
+  "context": "We have been learning how heat travels by conduction, convection and radiation, and how its pace is set. Now we ask what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Ice Cube Race, the air and the water were at the same temperature. The ice in the water should melt many times sooner. Stirring adds almost no heat, and it should make the ice melt sooner still. So the two ends alone did not decide what happened. What lay between them, and how it moved, set the pace.",
+   "habit": "We describe an exchange by naming its two ends: the hot thing and the cold thing, the Sun and the Earth, me and the room. We treat what lies between as empty or unimportant. The race shows that the in-between decides how much passes, and how fast.",
+   "evidence": "Ice in room air, ice in still room water and ice in stirred room water all had the same hot end and the same cold end. Only the path differed, and the melting times should differ many times over."
+  },
+  "three": {
+   "who_am_i": "You are at about 37 degrees, and you hold that by managing paths: a thin layer of still air, a shirt, sweat, blood sent to the skin or kept from it. You feel the paths, and you do not feel temperatures. So what you call your comfort is a way of being joined to the air, the floor and the walls.",
+   "what_is_life": "A termite colony, a honey bee hive and your body all stay alive by shaping how heat leaves them. No living being can stop the flow. Each one sets its pace, and each depends on the Sun's rays coming in and on the dark sky taking heat away.",
+   "what_is_this_world": "The Earth takes in sunlight and sends infrared out to space, and the thin layer of air between decides how warm the ground is. From a saucer on a hillside to the whole planet, nothing has a temperature that belongs to it alone. Each temperature is a balance kept with everything around."
+  },
+  "thread": "You began with two ice cubes facing the same temperature and melting at different speeds. The answer was that heat needs a path, and the path sets the pace. Follow the paths far enough and they join everything: your skin to the wall, the ground to the night sky, the Earth to the Sun and to the space beyond. You have never been cut off from any of it, even for a moment. Consciousness is the ground from which the Sun, the space between and the one who feels the sunshine all arise. Many scientists do not take that step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Bhagavad Gita, chapter 15, verse 12",
+    "teaching": "The light in the Sun that lights up the whole world, the light in the Moon and the light in fire: know that light to be mine.",
+    "link": "The verse treats the radiance of the Sun, of moonlight and of a cooking fire as one radiance. Physics also finds one thing there, electromagnetic rays, differing only in kind. The verse goes further and names a single source behind them, which is a teaching and not a measurement."
+   },
+   {
+    "source": "Tao Te Ching, chapter 11",
+    "teaching": "Thirty spokes share one hub, and the empty space at the centre makes the wheel useful. Clay is shaped into a pot, and the empty space inside makes the pot useful. So what is there gives us things to hold, and what is not there makes them work.",
+    "link": "This lesson kept finding that the gap does the work: the still layer of air on skin, the vacuum in a flask, the empty space that only rays can cross. Laozi was speaking of how to live, and the science gives a plain case of his point."
+   },
+   {
+    "source": "Thich Nhat Hanh, The Heart of Understanding (1988), the passage on the sheet of paper",
+    "teaching": "If you look deeply into a sheet of paper, he wrote, you can see the sunshine in it. Without sunshine the forest cannot grow, and without the forest there is no paper. So the paper and the sunshine inter-are.",
+    "link": "The lesson traced the same line with numbers: rays leave the Sun, cross space in about 8 minutes, and become the heat of a leaf. A Vietnamese Buddhist teacher and a physicist describe one chain, and they draw different lessons from it."
+   }
+  ],
+  "science": [
+   {
+    "text": "Every object above the coldest possible temperature exchanges radiation with every other object in view of it, all the time.",
+    "status": "settled"
+   },
+   {
+    "text": "What a field is, when it carries a wave of light across a space with no matter in it, has a precise mathematical description and no agreed plain meaning.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalists, including most physicists and neuroscientists",
+   "view": "The exchange of heat among all things is a fact about energy, and it carries no further meaning. Being joined by heat rays does not make things one, any more than two shops are one because money passes between them. On this view, awareness is something that brains do, and the Sun and the saucer have no share in it."
+  },
+  "practice": {
+   "title": "Palm and cheek",
+   "mins": 3,
+   "say": "Hold your palm a finger-width from your cheek, without touching. Take five slow breaths and feel the heat pass. Now move the palm a hand-width away and take five more. Can you still feel it? Now turn your face towards a window or a wall, eyes closed, and take five breaths. You are sending rays to that wall and the wall is sending rays to you. Tell me how far away something has to be before you stop being joined to it.",
+   "kid": "Hold your palm close to your cheek without touching. Breathe slowly five times. Feel the heat cross the gap. Move your palm further away and try again. Then close your eyes and face a wall. Rays are passing between you and the wall right now. How far away does something have to be before you are not joined to it?"
+  },
+  "ask": [
+   "If the path between two things decides what passes between them, is the path part of the two things or a third thing?",
+   "The saucer of water gave heat to the night sky and got almost nothing back. Is anything in the world only a giver, or only a taker?",
+   "You cannot stop heat leaving you, only set its pace. What else in your life is like that?"
+  ],
+  "art": "A child standing in a room with faint wavy lines joining the child to the wall, the floor, a potted plant, the window and, through the window, the Sun."
+ },
+ "open_questions": [
+  {
+   "q": "How will clouds change as the Earth warms, and will that speed the warming or slow it?",
+   "why_open": "Low clouds shade the ground, and high clouds trap infrared. Both kinds are too small and too varied for computer models of the whole Earth to follow in detail. This is the main reason the forecast of warming has a wide range."
+  },
+  {
+   "q": "What rule describes how heat moves in things only a few atoms wide?",
+   "why_open": "Fourier's rule fails there. Heat has been seen to travel in straight lines, as a pulse, and with a flow like that of a liquid. Several partial theories exist, and none covers all the measurements."
+  },
+  {
+   "q": "How do termites, each working alone in the dark, build a mound that moves air and heat so well?",
+   "why_open": "Each termite seems to follow local signals such as humidity, scent and the flow of air. How millions of such choices add up to a mound suited to its climate is only partly understood, and what a termite senses of the whole is not known."
+  },
+  {
+   "q": "Exactly how does heat get out of the deep Earth?",
+   "why_open": "The slow flow of rock in the mantle cannot be seen directly. Scientists use earthquake waves and computer models, and they disagree about whether the mantle turns over as one layer or two, and how much heat comes up in narrow plumes."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids philosophy: oneness, many views, India first, no age-gating, living beings are never 'it'."
+  ],
+  "science": [
+   "Isaac Newton, 'Scala graduum caloris', Philosophical Transactions (1701).",
+   "William Herschel, 'Experiments on the refrangibility of the invisible rays of the Sun', Philosophical Transactions (1800).",
+   "Émilie du Châtelet, Dissertation sur la nature et la propagation du feu (written 1737, printed 1739 and 1744).",
+   "Eunice Foote, 'Circumstances affecting the heat of the sun's rays', American Journal of Science and Arts (1856).",
+   "John Tyndall, Bakerian Lecture on the absorption and radiation of heat by gases and vapours, Philosophical Transactions (1861).",
+   "Raymond Sorenson, 'Eunice Foote's pioneering research on CO2 and climate warming', Search and Discovery (2011).",
+   "ISRO, first observations from the ChaSTE payload on the Chandrayaan-3 lander (August 2023).",
+   "A. P. Raman and others, 'Passive radiative cooling below ambient air temperature under direct sunlight', Nature (2014).",
+   "X. Li and others (X. Ruan's group), 'Ultrawhite BaSO4 paints and films for remarkable daytime subambient radiative cooling', ACS Applied Materials and Interfaces (2021).",
+   "H. King, S. Ocko and L. Mahadevan, 'Termite mounds harness diurnal temperature oscillations for ventilation', Proceedings of the National Academy of Sciences (2015).",
+   "J. S. Turner, 'On the mound of Macrotermes michaelseni as an organ of respiratory gas exchange', Physiological and Biochemical Zoology (2001).",
+   "P. England, P. Molnar and F. Richter, 'John Perry's neglected critique of Kelvin's age for the Earth', GSA Today (2007).",
+   "S. N. Bose, 'Plancks Gesetz und Lichtquantenhypothese', Zeitschrift für Physik (1924).",
+   "S. Huberman and others, 'Observation of second sound in graphite at temperatures above 100 K', Science (2019).",
+   "C. McLaren and others, 'Heat stress from enclosed vehicles', Pediatrics (2005).",
+   "Intergovernmental Panel on Climate Change, Sixth Assessment Report, Working Group I (2021).",
+   "NCERT Science, Class 7, chapter on heat."
+  ]
+ },
+ "playtest": {
+  "note": "Deep part only. Written on paper and not yet tried by a person. The main investigation uses no flame, no hot water and no mains electricity. Fill a jug with tap water and leave it in the room for at least an hour, so the water is at room temperature. Take three same-sized ice cubes from one tray. Put one on a dry saucer inside an empty plastic bowl (air). Put one in a bowl with about two tumblers of the room water, left still. Put one in a third bowl with the same amount of room water and stir gently and steadily with a spoon. The child first guesses the order and gives a reason, then times each cube until it is gone. Expected: stirred water first (a few minutes), still water next, air last by a long way (tens of minutes, more in a cold room). Repeat once, because cubes differ. Any season: in a cold room all three take longer and the order should hold. Backup if cubes vary in size: freeze water in bottle caps for equal pieces. Optional extra: a cube frozen with food colour in still water should show a coloured stream sinking from the cube. What the test cannot tell: how much of the difference is due to water's better conduction and how much to its carrying more heat for each degree. The intro's palm and cheek check and the roots practice need nothing.",
+  "main_investigation": "The Ice Cube Race: three equal ice cubes, one in room air, one in still water at room temperature and one in stirred water at room temperature. Which melts first, and why should the same temperature give different times?",
+  "verify": [
+   "Newton's 1701 paper on cooling, and Dulong and Petit's 1817 finding that the rule fails at high temperatures.",
+   "Water conducts heat more than 20 times better than still air.",
+   "Ludwig Prandtl described the boundary layer in 1904. Still-air layer on skin of a few millimetres.",
+   "Herschel's 1800 experiment and that the thermometer beyond red rose the most.",
+   "Émilie du Châtelet's 1737 essay proposing that different colours of light carry different heating power.",
+   "Melloni's work on radiant heat in the 1830s.",
+   "Stefan's 1879 rule: doubling the absolute temperature gives 16 times the radiation. Skin radiating several hundred watts.",
+   "The Malabar pit viper has heat-sensing pits and senses infrared.",
+   "Iron begins to glow dull red at about 500 to 600 degrees Celsius. Sun's surface about 5,500 degrees, Betelgeuse about 3,300, Rigel about 12,000. Wien's rule 1893.",
+   "Sun to Earth about 15 crore kilometres, about 8 minutes 20 seconds, about 1,361 watts on each square metre above the air.",
+   "Chandrayaan-3 ChaSTE: about 50 to 60 degrees Celsius at the surface and about minus 10 at 8 centimetres depth, August 2023. Later analyses gave other surface figures.",
+   "Earth's average would be about minus 18 degrees Celsius without greenhouse gases and is about 15 with them.",
+   "Eunice Foote 1856: carbon dioxide cylinder grew hottest, paper read by Joseph Henry, her statement about a warmer Earth. Historians' disagreement about Tyndall. Sorenson 2011.",
+   "Fourier 1824 on the atmosphere holding heat.",
+   "Frost in the Munnar area on clear January nights with air above freezing a metre up.",
+   "Aaswath Raman and colleagues, Stanford, 2014. Xiulin Ruan's paint, Purdue, 2021, about 98 per cent reflection.",
+   "Emergency blanket first made for the American space programme in 1964.",
+   "Honey bees hold the brood at about 35 degrees Celsius and use evaporating water to cool the hive.",
+   "Lüscher 1961, Turner's measurements, King, Ocko and Mahadevan 2015 on Odontotermes obesus near Bengaluru. Eastgate Centre, Harare, opened 1996.",
+   "Kelvin's 1862 estimate of 2 crore to 40 crore years, John Perry's 1895 argument, England, Molnar and Richter 2007. Earth's age about 454 crore years.",
+   "Kolar gold mines: more than 3 kilometres deep, closed 2001, hot rock at depth.",
+   "Planck 1900. Bose 1924 at the University of Dhaka, paper sent to Einstein.",
+   "The glow left from the early universe fits a body at about 2.7 degrees above absolute zero.",
+   "Second sound in graphite, 2019. Graphene's heat conduction compared with copper and diamond.",
+   "Closed car heating by about 20 degrees Celsius in the first half hour (McLaren and others, 2005).",
+   "Climate sensitivity: best estimate 3 degrees Celsius, likely range 2.5 to 4, in the 2021 IPCC report.",
+   "Shaded side of the Moon below minus 150 degrees Celsius.",
+   "Wet soil and frost protection.",
+   "Light travels past Neptune's distance in about 6 hours (Neptune is about 4 light-hours from the Sun).",
+   "Bhagavad Gita 15.12, Tao Te Ching 11, and the sheet-of-paper passage in Thich Nhat Hanh's The Heart of Understanding."
+  ],
+  "flashcard_words": [
+   "heat", "temperature", "conduction", "convection", "natural convection", "forced convection", "radiation", "infrared", "ray", "electromagnetic wave", "vacuum", "particle", "fluid", "still layer", "wind chill", "insulator", "radiator", "watt", "absorb", "reflect", "carbon dioxide", "water vapour", "greenhouse gas", "frost", "dew", "evaporation", "condense", "prism", "thermal camera", "termite mound", "mantle", "radioactive", "photon", "graphite", "balance"
+  ]
+ }
+}

@@ -1,0 +1,696 @@
+{
+ "id": "sci.sky.other-worlds.L4",
+ "title": "Other worlds: how we find planets round other stars, and what 'just right for life' really means",
+ "level": 4,
+ "summary": {
+  "text": "A planet beside a far star is lost in the star's glare, so how have astronomers found more than 6,000 of them? In this lesson you balance coins on a ruler and discover that a star and its planet both move round a shared balance point. That small movement of the star is how the first planets were caught. Then you ask what makes a planet good for life, meet the Goldilocks zone, and see why distance from the star is only the start of the answer.",
+  "art": "A ruler balanced on a pencil with one coin far out on one side and a stack of coins close in on the other, and above it a star with a small planet drawn the same way."
+ },
+ "intro": {
+  "hook": "Every star you see at night is a sun. Our Sun has eight planets. So do the other suns have planets too? And how could anyone tell, when even a big telescope shows a star as one dot of light?",
+  "text": "For more than two thousand years people argued about this and nobody could check. The first planets round other stars were found only in the 1990s. Almost none of them were seen. They were found by what they do to their stars. Today you will work out one of those tricks with a ruler, a pencil and some coins. Then you will ask the harder question: on which of these worlds could anyone live?",
+  "art": "A night sky of stars over a rooftop, with one star circled and a question mark beside a tiny dot next to it."
+ },
+ "outcomes": [
+  "I can say what an exoplanet is and why it is so hard to see one directly.",
+  "I can show with a ruler and coins that a heavy thing and a light thing balance at a point nearer the heavy one, and never exactly on it.",
+  "I can explain how a star's wobble and a star's dip in brightness each give away a planet, and what each one tells us.",
+  "I can say what the Goldilocks zone is and why it lies in a different place for a dim star and a bright star.",
+  "I can give three things besides distance that decide whether a planet has liquid water.",
+  "I can give one argument that Earth-like worlds are common and one argument that they are rare.",
+  "I can say what 'habitable' leaves out, using oceans under ice and living beings for whom oxygen is a poison."
+ ],
+ "explanations": [
+  {
+   "concept": "An exoplanet is a planet that goes round a star other than the Sun",
+   "status": "defined",
+   "definition": "An exoplanet is a planet outside our solar system. Most of the ones found so far go round other stars.",
+   "description": "The Sun is a star, and the stars are suns. They look like dots only because they are very far away. The nearest one, Proxima Centauri, is about 40 lakh crore kilometres from us. Numbers that big are awkward, so astronomers use the light-year. One light-year is the distance light travels in a year, about 9.5 lakh crore kilometres. Proxima Centauri is 4.2 light-years away. A planet that goes round a star like that, and not round our Sun, is called an exoplanet. Proxima Centauri has at least one, found in 2016.",
+   "examples": [
+    "Light from the Sun reaches you in about 8 minutes. Light from Proxima Centauri takes more than 4 years.",
+    "The star 51 Pegasi, about 50 light-years away, was the first Sun-like star found to have a planet."
+   ],
+   "perspectives": [],
+   "one_view": "That stars are distant suns, and how far the near ones are, has been measured directly and is agreed.",
+   "art": "The Sun with its planets on the left, a long dotted line marked 4.2 light-years, and a small red star with one planet on the right.",
+   "context": "This card says what an exoplanet is and introduces the light-year, the unit for distances to stars."
+  },
+  {
+   "concept": "People argued about other worlds for two thousand years before anyone found one",
+   "status": "defined",
+   "definition": "Whether other worlds exist was a question for argument alone until instruments could test it, in the 1990s.",
+   "description": "Long before telescopes, thinkers asked whether our world is the only one. Early Buddhist texts speak of thousands of world-systems, each with its own sun and moon. In Greece about 300 BCE, Epicurus wrote that there are endless worlds, some like ours and some unlike. Aristotle, a little earlier, had argued the opposite: there can be only one world, with the Earth at its centre. His view was taught in Europe for many centuries. None of them could test the idea. A planet beside a far star was beyond every instrument until about thirty years ago.",
+   "examples": [
+    "About 1200 CE the scholar Fakhr al-Din al-Razi, writing in Persia, argued that God could make a thousand thousand worlds beyond this one.",
+    "In 1584 Giordano Bruno wrote in Italy that the stars are suns with their own worlds."
+   ],
+   "perspectives": [
+    {
+     "who": "The Anguttara Nikaya, an early Buddhist collection, in its teaching on world-systems",
+     "explanation": "As far as suns and moons revolve and light up the directions, there are a thousand worlds, with a thousand suns and a thousand moons. Larger world-systems hold thousands of these."
+    },
+    {
+     "who": "Epicurus of Greece, in his Letter to Herodotus, about 300 BCE",
+     "explanation": "Atoms are endless in number and space has no edge, so there must be endless worlds, both like and unlike ours."
+    },
+    {
+     "who": "Aristotle of Greece, in On the Heavens, book 1, about 350 BCE",
+     "explanation": "Earth, water, air and fire each have one natural place, with earth at the centre. So there can be only one centre and one world."
+    }
+   ],
+   "art": "Three old manuscripts side by side, Indian palm leaf, Greek scroll and Persian book, each with a small drawing of many suns or of one Earth at the centre.",
+   "context": "This card shows that the idea of many worlds is ancient and was argued both ways, long before it could be tested."
+  },
+  {
+   "concept": "A planet is hidden in its star's glare",
+   "status": "defined",
+   "definition": "A planet gives off no light of its own. It shines only by reflecting a tiny part of its star's light.",
+   "description": "Why did it take so long? A planet only reflects light, and it sits very close to something enormously bright. Seen from another star, our Sun would outshine Jupiter about 100 crore times. It would outshine the Earth about 1,000 crore times. From so far away, the planet and the star also look almost on top of each other. Looking for the planet directly is like looking for a firefly sitting on the rim of a lighthouse lamp, from the next town. So astronomers stopped looking for the planet. They began to watch the star for signs that a planet is there.",
+   "examples": [
+    "Since 2004 a few dozen large, hot, young planets far from their stars have been photographed, each as a faint dot.",
+    "No photograph of an exoplanet shows any surface. Every picture of clouds or seas on one is an artist's drawing."
+   ],
+   "perspectives": [],
+   "one_view": "How much light a planet reflects compared with its star is worked out from measured sizes and distances and is agreed.",
+   "art": "A blazing lighthouse lamp with a tiny firefly on its rim, seen from a far hill at night.",
+   "context": "This card explains why almost no exoplanet has been seen directly, which is why astronomers watch the star instead."
+  },
+  {
+   "concept": "A star and its planet both go round a shared balance point",
+   "status": "defined",
+   "definition": "Two bodies joined by gravity each go round their common balance point. The point lies nearer the heavier body, and never exactly at its centre.",
+   "description": "We say a planet goes round its star. Look closer. Balance a ruler on a pencil with one coin on one side and six on the other. It balances only when the six coins sit close to the pencil and the one coin sits far out. A star and a planet are joined by gravity in a similar way. Both go round the balance point between them. The planet makes a big circle and the star makes a small one. Jupiter is about one-thousandth as heavy as the Sun. So their balance point is about 7.4 lakh kilometres from the Sun's centre, just outside the Sun's surface.",
+   "examples": [
+    "Two skaters of different weights who hold hands and spin both go round a point between them, nearer the heavier skater.",
+    "The Earth and the Moon go round a balance point that lies inside the Earth, about 4,700 kilometres from its centre."
+   ],
+   "perspectives": [
+    {
+     "who": "Everyday speech and most school books",
+     "explanation": "The planets go round the Sun. This is very nearly right, because the Sun is so heavy that its own circle is tiny."
+    },
+    {
+     "who": "Isaac Newton, in his Principia of 1687",
+     "explanation": "Every body pulls every other. So the Sun must move too, a little, as the planets pull on it. The true still point is the balance point of the whole system."
+    }
+   ],
+   "art": "A large star and a small planet on opposite sides of a marked balance point, the planet's path a big circle and the star's path a small circle around the same point.",
+   "context": "This card shows that a star with a planet cannot sit still, which is the key to finding planets we cannot see."
+  },
+  {
+   "concept": "The wobble method: a star's changing colour gives away a planet",
+   "status": "defined",
+   "definition": "As a star goes round its small circle it moves towards us and then away. Its light shifts very slightly bluer and then redder, and the size of the shift gives the planet's mass.",
+   "description": "How can anyone see a star make a small circle from light-years away? Listen to an auto horn as it passes. The note is higher as it comes and lower as it goes. Light does something similar. When a star moves towards us its light turns a touch bluer, and when it moves away, a touch redder. In 1995 Michel Mayor and Didier Queloz found the star 51 Pegasi doing this every 4.2 days. It was moving at about 56 metres per second, the speed of a fast train. An unseen planet about half as heavy as Jupiter was pulling it round. A heavier planet makes a bigger wobble.",
+   "examples": [
+    "Jupiter makes the Sun move at about 12 metres per second, the speed of a sprinting athlete.",
+    "The Earth makes the Sun move at only about 9 centimetres per second, slower than a crawling baby. The best instruments can sense about 30 centimetres per second, so an exact twin of the Earth is still just out of reach of this method."
+   ],
+   "perspectives": [
+    {
+     "who": "Michel Mayor and Didier Queloz, of Geneva, in 1995",
+     "explanation": "Theirs was the first planet found round a star like the Sun. They shared the Nobel Prize in Physics for it in 2019."
+    },
+    {
+     "who": "Aleksander Wolszczan and Dale Frail, in 1992",
+     "explanation": "They had already found two planets round a pulsar, the spinning core of a dead star, by tiny changes in the timing of its radio pulses. Pulsars themselves were discovered by Jocelyn Bell Burnell in 1967. Many astronomers count these as the first exoplanets."
+    }
+   ],
+   "art": "A star making a small circle, with its light drawn as waves squeezed bluer on the side coming towards a telescope and stretched redder on the side going away.",
+   "context": "This card explains how the first planet round a Sun-like star was found from its star's wobble in 1995."
+  },
+  {
+   "concept": "The dip method: a planet crossing its star blocks a little of the light",
+   "status": "defined",
+   "definition": "A transit is a planet passing in front of its star as seen from Earth. The star dims by a small, regular amount, and the size of the dip gives the planet's width.",
+   "description": "There is a second trick. If a planet's path happens to pass between its star and us, the planet blocks a little starlight on every trip. The star dims, then recovers, again and again at equal gaps. A planet as wide as Jupiter covers about 1 part in 100 of a Sun-like star. A planet as wide as the Earth covers only about 1 part in 12,000. The Kepler space telescope, launched in 2009, stared at about 1.5 lakh stars for four years. It could catch dips that small, and it found more than 2,600 planets.",
+   "examples": [
+    "A planet twice as wide covers four times as much of the star, because what counts is the area of the planet's disc.",
+    "Most planets never cross their star as seen from here. For a planet at the Earth's distance from a Sun-like star, only about 1 path in 200 is lined up with us."
+   ],
+   "perspectives": [],
+   "one_view": "The dip method is plain geometry, and thousands of dips have been confirmed by other methods.",
+   "art": "A star with a small dark dot crossing its face, and below it a graph of brightness against time with a flat line and a shallow, flat-bottomed dip.",
+   "context": "This card explains the dip method, which has found most of the planets known today."
+  },
+  {
+   "concept": "Width from the dip and mass from the wobble together tell rock from gas",
+   "status": "defined",
+   "definition": "A planet's density is its mass divided by its volume. A high density means rock and metal, and a low density means mostly gas.",
+   "description": "Each method gives one fact. The dip gives how wide the planet is. The wobble gives how heavy it is. Put the two together and you know how tightly the planet's material is packed, which is called its density. A small heavy planet must be rock and iron, like the Earth. A wide light planet must be mostly gas, like Jupiter. In 2011 Natalie Batalha and the Kepler team announced Kepler-10b. It is about 1.4 times as wide as the Earth and several times as heavy. It was the first planet outside our solar system shown beyond doubt to be rocky.",
+   "examples": [
+    "Kepler-10b goes round its star in less than one Earth day, so close that its day side is hot enough to melt rock.",
+    "Some planets have turned out to be as light for their size as a ball of thermocol. Astronomers call them puffy planets."
+   ],
+   "perspectives": [],
+   "one_view": "Density from mass and width is ordinary measurement. What the inside of each planet is really like is less certain and is studied with models.",
+   "art": "Two planets on a balance scale and against a measuring ruler: a small one that weighs a lot labelled rock, and a wide one that weighs little labelled gas.",
+   "context": "This card shows how astronomers tell a rocky world from a gas world they have never seen."
+  },
+  {
+   "concept": "India finds planets too, from Mount Abu",
+   "status": "defined",
+   "definition": "PARAS is an instrument at Mount Abu in Rajasthan, built by the Physical Research Laboratory in Ahmedabad, that measures the wobble of stars.",
+   "description": "The wobble method needs an instrument that splits starlight into its colours very finely and stays steady for years. The Physical Research Laboratory in Ahmedabad built one, called PARAS, and fixed it to a telescope at Mount Abu. In 2018 a team led by Abhijit Chakraborty used it to weigh a planet now called K2-236b, about 600 light-years away. The planet is about 27 times as heavy as the Earth and about 6 times as wide. It goes round its star in about 19 and a half days. This made India one of a small number of countries that have measured the mass of an exoplanet with their own instrument.",
+   "examples": [
+    "In 2019 a star about 340 light-years away was named Bibha, after the physicist Bibha Chowdhuri, who studied particles from space in the 1930s and 1940s and was little credited in her lifetime. Its planet was named Santamasa, a Sanskrit word for clouded.",
+    "The names Bibha and Santamasa were chosen through a public contest in India."
+   ],
+   "perspectives": [],
+   "one_view": "These discoveries and names are a matter of published record.",
+   "art": "A telescope dome on a rocky hilltop at Mount Abu at night, with a thin beam of starlight entering and a rainbow strip with dark lines beside it.",
+   "context": "This card tells of the planet weighed from Mount Abu and the star named after Bibha Chowdhuri."
+  },
+  {
+   "concept": "The first surprise: giant planets right beside their stars",
+   "status": "defined",
+   "definition": "A hot Jupiter is a gas giant planet that goes round very close to its star, in a few days.",
+   "description": "Before 1995, astronomers expected other planet families to look like ours: small rocky planets near the star, and gas giants far out with years lasting a decade or more. The very first find broke the pattern. The planet of 51 Pegasi is a gas giant with a year of 4.2 days. It is far closer to its star than Mercury is to the Sun. Dozens more like it followed. A gas giant cannot gather so close in, where it is too hot for ice. So most astronomers now think these planets formed far out and then moved inward. Planets do not always stay where they are born.",
+   "examples": [
+    "Mercury, our innermost planet, takes 88 days to go round the Sun. Some hot Jupiters take less than one day.",
+    "Hot Jupiters were found first because a big, close planet makes the biggest wobble and the deepest dip. They turned out to be uncommon."
+   ],
+   "perspectives": [
+    {
+     "who": "Douglas Lin and colleagues, in 1996",
+     "explanation": "A young giant planet is dragged inward by the disc of gas it was born in, and stops close to the star."
+    },
+    {
+     "who": "Other planet scientists, since the 2000s",
+     "explanation": "Some hot Jupiters go round tilted or even backwards compared with their star's spin. A smooth drift through a disc would not do that. They suggest a tug from another planet or star flung the giant inward."
+    }
+   ],
+   "art": "Our solar system's layout on top, with small planets near and giants far, and below it a star with a giant planet hugging it closely.",
+   "context": "This card tells how the first planets found overturned the expectation that every planet family looks like ours."
+  },
+  {
+   "concept": "The second surprise: the most common kind of planet is missing from our solar system",
+   "status": "debated",
+   "definition": "Planets between the Earth and Neptune in size are the most common kind found so far. Our solar system has none.",
+   "description": "The Earth is our biggest rocky planet. The next size up here is Neptune, about four times as wide. Round other stars, the gap between is crowded. Planets one and a half to three and a half times as wide as the Earth are the most common kind that Kepler found. The smaller ones are called super-Earths and seem to be rocky. The larger are called mini-Neptunes and have thick gas wrappings. So is our own planet family unusual? Nobody can say yet, and the reason is the methods. Both tricks find big planets close to their stars easily, and miss small ones far out.",
+   "examples": [
+    "An astronomer using today's instruments on our Sun from far away would probably find Jupiter after watching for 12 years, and might miss every other planet.",
+    "In 2012 a study that used a different method, the bending of starlight by gravity, estimated that stars in our galaxy have at least one planet each on average. That would mean at least 10,000 crore planets in the Milky Way."
+   ],
+   "perspectives": [
+    {
+     "who": "Astronomers who think our solar system is unusual",
+     "explanation": "Most stars surveyed have a super-Earth or mini-Neptune close in, and we have none. A big planet like Jupiter in a wide, round path also seems to be uncommon."
+    },
+    {
+     "who": "Astronomers who say it is too early to tell",
+     "explanation": "Planet families like ours are exactly the kind that today's methods are worst at finding. Until we can find Earth-sized planets with year-long paths, the count is unfair."
+    }
+   ],
+   "art": "A row of planets by size from Earth to Neptune, with the middle sizes drawn in bright colour and labelled 'most common', and an empty outlined gap where our solar system has none.",
+   "context": "This card explains why nobody yet knows whether our solar system is ordinary or odd."
+  },
+  {
+   "concept": "What counts as a planet? Astronomers have a working rule and no final one",
+   "status": "debated",
+   "definition": "The working rule: an exoplanet is a body lighter than about 13 Jupiters that goes round a star. Heavier bodies that still do not shine like stars are called brown dwarfs.",
+   "description": "With thousands of new worlds, a simple question became hard: what is a planet? The official definition of 2006 was written only for our own solar system. For other stars, astronomers use a working rule based on mass. Above about 13 times Jupiter's mass, a body can briefly fuse a rare kind of hydrogen, and it is called a brown dwarf. Below that, it is a planet. But some bodies of planet size drift between the stars with no sun at all. And some argue that how a body formed matters more than its mass. The word 'planet' is still being worked out.",
+   "examples": [
+    "Starless planet-sized bodies, often called rogue planets, have been found by the way their gravity briefly brightens a star behind them.",
+    "Pluto was called a planet from 1930 until the 2006 definition placed it among the dwarf planets, and some scientists still disagree with that."
+   ],
+   "perspectives": [
+    {
+     "who": "The International Astronomical Union's working group on exoplanets",
+     "explanation": "Mass is something we can measure, so the line is drawn by mass, at about 13 Jupiters."
+    },
+    {
+     "who": "Planet scientists who study how worlds form",
+     "explanation": "A planet grows from the disc round a young star, and a brown dwarf forms from a collapsing cloud as a star does. Two bodies of the same mass can have different histories, so history should decide the name."
+    }
+   ],
+   "art": "A line of bodies from Earth to Jupiter to a brown dwarf to a small star, with a dotted line marked '13 Jupiters' and a lone planet drifting in the dark apart from them.",
+   "context": "This card shows that the word 'planet' has only a working definition once we look beyond our own solar system."
+  },
+  {
+   "concept": "What does life need? We know only one example, life on Earth",
+   "status": "idea",
+   "definition": "Science has no agreed final definition of life. All the life we know needs liquid water, a source of energy and certain chemical building blocks.",
+   "description": "Now the second question: where could anyone live? To answer, we should know what life is, and here science runs out. There is no agreed definition of life, only working ones. What we have is one example. Every living being found on Earth, from bacteria in hot springs to banyan trees, is built with carbon and uses liquid water inside their cells. They also need energy, from sunlight or from chemicals. So the search starts with liquid water. This is a sensible place to start and it is also a guess. Life elsewhere may not follow Earth's recipe.",
+   "examples": [
+    "Water is liquid only between 0 and 100 degrees Celsius at the air pressure we live in. Below that it is ice, and above that it is steam.",
+    "On Saturn's moon Titan there are lakes and rain of liquid methane at about minus 180 degrees Celsius. Some scientists ask whether a different kind of life could use that liquid."
+   ],
+   "perspectives": [
+    {
+     "who": "NASA's working definition, used since the 1990s",
+     "explanation": "Life is a chemical system that keeps itself going and can evolve. It was written to guide searches, and its authors say it is not final."
+    },
+    {
+     "who": "Chemists who study other possible chemistries, such as Steven Benner",
+     "explanation": "Water and carbon are what Earth life uses. Other liquids and other building blocks might work, and we should not rule them out before looking."
+    }
+   ],
+   "art": "A drop of water in the middle with arrows to a bacterium, a leaf and a fish, and a second, greyed-out drop labelled 'methane?' with a question mark.",
+   "context": "This card says plainly that life has no final definition, and explains why the search for living worlds begins with liquid water."
+  },
+  {
+   "concept": "The Goldilocks zone is the band of distances where a planet's water could be liquid",
+   "status": "defined",
+   "definition": "The habitable zone, or Goldilocks zone, is the range of distances from a star within which a planet with air could have liquid water on its surface.",
+   "description": "Close to a star a planet gets so much heat that its water boils away. Far from a star its water freezes. In between is a band where water on the surface could stay liquid. The astronomer Su-Shu Huang named it the habitable zone in 1959. Its nickname comes from an English children's tale in which a girl called Goldilocks finds one bowl of porridge too hot, one too cold and one just right. For our Sun, the band starts just inside the Earth's path. Estimates of its outer edge run from about 1.4 to about 1.7 times the Earth's distance. Mars lies at 1.5.",
+   "examples": [
+    "Venus is at 0.7 times the Earth's distance, inside the hot edge of the zone.",
+    "The Earth is close to the hot edge. By one estimate, moving it 1 part in 100 nearer the Sun would put it outside."
+   ],
+   "perspectives": [
+    {
+     "who": "James Kasting and colleagues, in 1993",
+     "explanation": "Their careful estimate for the Sun ran from 0.95 to 1.37 times the Earth's distance, which leaves Mars outside."
+    },
+    {
+     "who": "Ravi Kumar Kopparapu and colleagues, in 2013",
+     "explanation": "With better measurements of how water vapour and carbon dioxide trap heat, they moved the band outward, from 0.99 to 1.70. That puts Mars inside and the Earth very near the hot edge."
+    }
+   ],
+   "art": "The Sun with a green ring-shaped band around it, Venus inside the band's inner edge, Earth just within it and Mars near its fuzzy outer edge.",
+   "context": "This card defines the Goldilocks zone and shows that even for our own Sun its edges are estimates."
+  },
+  {
+   "concept": "A dim star's zone is close in, and a bright star's zone is far out",
+   "status": "defined",
+   "definition": "The distance of the habitable zone depends on how much light and heat the star gives out.",
+   "description": "The zone is not at one fixed distance. It depends on the star. A dim red star gives out little heat, so a planet must huddle close to it to keep water liquid. The star TRAPPIST-1, about 40 light-years away, is barely bigger than Jupiter and gives off less than one-thousandth of the Sun's light. In 2017 Michaël Gillon's team showed it has seven rocky planets. All seven go round closer to their star than Mercury is to the Sun. Three or four lie in its zone, with years of about 6, 9 and 12 Earth days.",
+   "examples": [
+    "Proxima Centauri's planet has a year of about 11 days and lies in that dim star's zone.",
+    "Round a star twice as bright as the Sun, the zone would start farther out than Mars is from us."
+   ],
+   "perspectives": [],
+   "one_view": "That the zone's distance scales with the star's brightness follows directly from how light spreads, and is agreed.",
+   "art": "Three stars in a row, a small red one, a yellow one and a large white one, each with a green band drawn round it, close in for the red and far out for the white.",
+   "context": "This card shows that 'the right distance' is different for every star."
+  },
+  {
+   "concept": "The zone is not enough: air decides the temperature",
+   "status": "defined",
+   "definition": "Some gases in a planet's air, such as carbon dioxide and water vapour, hold in heat. This is called the greenhouse effect, and it can change a planet's temperature by hundreds of degrees.",
+   "description": "Distance says how much heat arrives. Air decides how much stays. Venus has very thick air of carbon dioxide, and its surface is at about 465 degrees Celsius, hot enough to melt lead. Mars has very thin air, and averages about minus 60. The Earth's air holds in a moderate amount of heat. Without it the Earth's average would be about minus 18 degrees and the seas would freeze. With it, the average is about plus 15. So a planet inside the zone can be frozen or scorched, depending on its air.",
+   "examples": [
+    "The air pressure on Venus's surface is about 90 times the Earth's.",
+    "The Earth's own air changed greatly over time. Tiny living beings called cyanobacteria began filling it with oxygen more than 200 crore years ago."
+   ],
+   "perspectives": [],
+   "one_view": "The temperatures of Venus, the Earth and Mars and the part their air plays are measured and agreed.",
+   "art": "Venus, Earth and Mars in a row, each wrapped in a blanket of different thickness, with thermometers reading 465, 15 and minus 60 degrees Celsius.",
+   "context": "This card shows why being in the Goldilocks zone does not by itself make a planet's surface the right temperature."
+  },
+  {
+   "concept": "Size matters too: the Moon is in the zone and has no seas",
+   "status": "defined",
+   "definition": "A planet needs enough gravity to hold on to its air. A body that is too small loses its air to space.",
+   "description": "The Moon is the same distance from the Sun as the Earth is. It sits in the Goldilocks zone. Yet it has no air, no rain and no seas. The Moon's gravity is one-sixth of the Earth's, too weak to keep gases from escaping to space. Without air pressing down, liquid water cannot stay on a surface. It freezes or boils away. Mars is in between. Its gravity is a bit more than one-third of the Earth's. Dry river valleys show that Mars once had flowing water, and it has lost most of its air since. So a world must be the right size as well as in the right place.",
+   "examples": [
+    "A planet much heavier than the Earth may hold on to so much gas that it becomes a mini-Neptune with no surface to stand on.",
+    "Ice does exist on the Moon, in craters near the poles that sunlight never reaches. India's Chandrayaan-1 helped to find signs of water there in 2008 and 2009."
+   ],
+   "perspectives": [],
+   "one_view": "That small bodies lose their air is well understood and is seen across our solar system.",
+   "art": "The Earth and the Moon side by side at the same distance from the Sun, the Earth with a blue layer of air and seas, the Moon bare and grey, with small arrows showing gas escaping from it.",
+   "context": "This card uses the Moon to show that distance from the star is only one condition for liquid water."
+  },
+  {
+   "concept": "Is the Earth rare? Scientists disagree about what else a living world needs",
+   "status": "debated",
+   "definition": "The Rare Earth idea says that many unlikely conditions had to come together for complex life here. The opposite idea says the Earth is an ordinary planet.",
+   "description": "Distance, air and size may not be the whole list. The Earth also has a magnetic field that turns aside harmful particles from the Sun. It has moving plates of crust that slowly recycle carbon and steady the climate. It has a large Moon and a giant neighbour, Jupiter. Are all of these needed? In 2000 Peter Ward and Donald Brownlee argued that they are, and that worlds with animals and plants must be very rare. Others reply that we have one example and cannot know which of its features matter. Both sides agree that tiny single-celled life may be far more common than large life.",
+   "examples": [
+    "In 1993 Jacques Laskar calculated that the Moon keeps the Earth's tilt steady, and so steadies the seasons. Later calculations found the Earth's tilt might stay fairly steady even without the Moon.",
+    "For most of the Earth's history, the only living beings here were single cells."
+   ],
+   "perspectives": [
+    {
+     "who": "Peter Ward and Donald Brownlee, in their book Rare Earth, 2000",
+     "explanation": "Complex life needed a long run of luck: the right star, a big Moon, a guarding giant planet, moving plates. Few planets will have all of them."
+    },
+    {
+     "who": "Carl Sagan, Frank Drake and many astronomers since",
+     "explanation": "Every time we assumed our place was special, we were wrong. With thousands of crores of planets in one galaxy, even rare conditions will occur many times."
+    },
+    {
+     "who": "Biologists who study life in extreme places",
+     "explanation": "Life on Earth has settled in boiling springs, acid pools and solid rock. It may need fewer comforts than the Rare Earth list supposes."
+    }
+   ],
+   "art": "The Earth with labelled helpers round it: a magnetic field, a large Moon, Jupiter in the distance and a crack showing moving plates, each with a small question mark.",
+   "context": "This card gives the argument over whether worlds like the Earth are common or rare, with the evidence each side uses."
+  },
+  {
+   "concept": "Red dwarf worlds: the most common homes may be the strangest",
+   "status": "debated",
+   "definition": "A red dwarf is a small, cool, dim star. About three out of every four stars in our galaxy are red dwarfs.",
+   "description": "Most stars are red dwarfs, so most Goldilocks-zone planets go round red dwarfs. Life there would face two problems. A planet so close to its star is likely to keep one face always towards it, as the Moon does towards the Earth. One side has endless day and the other endless night. Also, many red dwarfs throw out violent flares that could strip a planet's air. In 2023 the James Webb Space Telescope measured the heat of the two innermost TRAPPIST-1 planets. They seem to have little or no thick air. Whether the planets farther out have kept theirs is not yet known.",
+   "examples": [
+    "On a planet with one face always to its star, the star would never rise or set. It would hang at one spot in the sky.",
+    "Red dwarfs shine steadily for far longer than the Sun will, for thousands of crores of years."
+   ],
+   "perspectives": [
+    {
+     "who": "Astronomers who doubt red dwarf worlds can hold life",
+     "explanation": "Flares and the star's fierce early years would blow the air away. The first measurements at TRAPPIST-1 fit this."
+    },
+    {
+     "who": "Climate modellers such as Manoj Joshi, since 1997",
+     "explanation": "If a planet keeps a thick enough air, winds would carry heat from the day side to the night side. The ring of twilight between could be mild."
+    }
+   ],
+   "art": "A planet beside a red star, half in permanent daylight and half in darkness, with a thin green ring marked 'twilight' between, and a flare leaping from the star.",
+   "context": "This card looks at planets of red dwarf stars, the most common stars, and why their fitness for life is argued over."
+  },
+  {
+   "concept": "Liquid water also exists far outside the zone, so the zone is only one guide",
+   "status": "idea",
+   "definition": "The Goldilocks zone is about water on a surface heated by starlight. Water can also be kept liquid inside a world by other sources of heat.",
+   "description": "The zone rests on an assumption: that the heat must come from the star and the water must be on top. Our own solar system breaks it. Jupiter's moon Europa and Saturn's moon Enceladus are far outside the Sun's zone, with frozen surfaces. Yet each has an ocean of liquid water under the ice. The heat comes from the giant planet's gravity, which squeezes and flexes the moon on every trip round. On the Earth too, bacteria live in rock about 3 kilometres underground, with no sunlight at all. So 'habitable zone' means one kind of habitable. It is a place to start looking, and it may leave out many living worlds.",
+   "examples": [
+    "In 2005 the Cassini spacecraft saw jets of water vapour and ice shooting out of cracks near the south pole of Enceladus.",
+    "In a South African gold mine, about 2.8 kilometres down, scientists found bacteria who live on chemicals made in the rock, with no help from the Sun."
+   ],
+   "perspectives": [
+    {
+     "who": "Astronomers who plan telescope time, such as Lisa Kaltenegger",
+     "explanation": "We can study a far planet only through its air. Life sealed under ice would leave no sign we could read from here. So the surface zone is the practical place to search, though it is not the only place life could be."
+    },
+    {
+     "who": "Scientists who study icy moons, such as Kevin Hand",
+     "explanation": "Oceans under ice may be the most common home for water in the galaxy. If so, most living worlds might lie outside every Goldilocks zone."
+    }
+   ],
+   "art": "A cutaway of an icy moon showing an ice shell, a dark ocean below and a rocky core, with a giant planet in the sky and arrows showing the moon being squeezed.",
+   "context": "This card shows where the Goldilocks idea falls short, using hidden oceans and life deep in rock."
+  },
+  {
+   "concept": "Reading a far planet's air: the next step, and its first argument",
+   "status": "debated",
+   "definition": "When a planet crosses its star, a little starlight passes through the planet's air. Each gas removes its own colours from that light, so the missing colours show which gases are there.",
+   "description": "How could we ever know what a far planet's air holds? During a dip, a thin ring of starlight shines through the planet's air on its way to us. Each gas takes out its own set of colours. The James Webb Space Telescope, launched in 2021, is the first that can read this for small planets. In 2023 a team led by Nikku Madhusudhan, an astronomer who grew up in India and works at Cambridge, found methane and carbon dioxide in the air of a planet called K2-18b. They also reported a faint hint of a gas that on Earth is made mostly by living beings in the sea. Other teams studied the same data and did not find that hint convincing.",
+   "examples": [
+    "K2-18b is about 120 light-years away and about 2.6 times as wide as the Earth. It lies in its star's Goldilocks zone.",
+    "In 2022 the same telescope made the first clear finding of carbon dioxide in the air of any exoplanet, a hot giant called WASP-39b."
+   ],
+   "perspectives": [
+    {
+     "who": "Nikku Madhusudhan and his team, in 2023 and 2025",
+     "explanation": "The data fit a world with a deep ocean under air rich in hydrogen. The extra gas, if real, would be hard to explain without life, and more observing time will settle it."
+    },
+    {
+     "who": "Other astronomers who re-examined the same data",
+     "explanation": "The signal is weak and other gases fit it as well. The planet may be a hot ball of gas with no ocean at all. A claim this large needs much stronger evidence."
+    }
+   ],
+   "art": "A planet crossing a star with a thin glowing ring of air around it, and a rainbow strip of the star's light with a few dark gaps, each gap labelled with a gas name.",
+   "context": "This card explains how astronomers read the air of a far planet, and tells of one claim that is being argued over now."
+  },
+  {
+   "concept": "Could we go there? The distances are far beyond any spacecraft built so far",
+   "status": "defined",
+   "definition": "The nearest exoplanet is 4.2 light-years away. The fastest craft that has left the solar system would take about 75,000 years to cover that.",
+   "description": "Voyager 1, launched in 1977, is the farthest spacecraft from the Earth. It moves at about 17 kilometres each second, which is fast enough to cross India from north to south in about three minutes. At that speed, the trip to Proxima Centauri's planet would take about 75,000 years. In 2016 a group of scientists proposed a different approach. They would push very light sails, each a few grams, with powerful lasers to one-fifth of light's speed. The trip would then take about 20 years. Nobody knows yet how to build the lasers or keep the sails whole. For now, other worlds are studied by their light alone.",
+   "examples": [
+    "A radio message to Proxima Centauri's planet would take 4.2 years to arrive, and any answer would take 4.2 years to come back.",
+    "Everything we know about every exoplanet has come from light collected by telescopes."
+   ],
+   "perspectives": [],
+   "one_view": "The distances and the speeds of our spacecraft are measured. Faster ways of travel are proposals that have not been built.",
+   "art": "A long dotted line from the Sun to a red star, with a small spacecraft barely off the starting point and a sign reading '75,000 years'.",
+   "context": "This card gives an honest picture of how far away even the nearest other world is."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Planets are common. Most stars that have been checked carefully have at least one.",
+   "evidence": "By late 2025 more than 6,000 exoplanets had been confirmed by at least two kinds of evidence each. The Kepler telescope's count, corrected for the planets it could not have seen, implies more planets than stars in our galaxy."
+  },
+  {
+   "text": "Planet families can be packed far more tightly than ours.",
+   "evidence": "Thousands of dips recorded by Kepler and its follow-up telescopes show systems with five, six or seven planets all closer to their star than Mercury is to the Sun. The planets' pulls on one another shift the dip times, and those shifts confirm that they are real."
+  },
+  {
+   "text": "Seen from other stars, the Earth is itself a planet that crosses its sun.",
+   "evidence": "In 2021 Lisa Kaltenegger and Jackie Faherty used star positions from the Gaia spacecraft to list about 1,700 stars within about 300 light-years that have been lined up to see the Earth cross the Sun at some time in the last 5,000 years."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Worlds with complex life, such as animals and plants, are extremely rare.",
+   "who": "Peter Ward and Donald Brownlee, in 2000",
+   "for": "On Earth, single cells appeared early but large life took about 300 crore more years and seems to have needed steady climate, plate movement, a large Moon and protection from impacts. Our solar system's layout looks uncommon among those found.",
+   "against": "We have one example, so we cannot tell which features were needed and which were accidents. Today's methods are poor at finding planet families like ours, so calling them uncommon is premature.",
+   "status": "debated",
+   "context": "A serious argument among scientists, with no way to settle it until more Earth-sized worlds can be studied."
+  },
+  {
+   "claim": "The gas found in the air of K2-18b is a sign of life.",
+   "who": "Nikku Madhusudhan and colleagues, in 2023 and 2025",
+   "for": "On Earth the gas in question is made almost only by living beings, mainly tiny ones in the sea. The planet lies in its star's Goldilocks zone, and methane and carbon dioxide were clearly found.",
+   "against": "Independent teams found the signal too weak to trust, and showed that other gases fit the data as well. Comets carry the same gas with no life involved. The planet may have no ocean.",
+   "status": "minority",
+   "context": "A recent claim that most astronomers do not yet accept. It is here to show how a sign of life would be tested."
+  },
+  {
+   "claim": "Liquid water on the surface is the right thing to search for.",
+   "who": "Most space agencies and telescope teams",
+   "for": "Every living being known uses liquid water, and surface life changes a planet's air in ways a telescope can read.",
+   "against": "Scientists who study icy moons and other chemistries say this search would miss life under ice, life in rock and any life built on another liquid. It looks for ourselves.",
+   "status": "accepted",
+   "context": "This is the working plan of the field. It is accepted as practical, and its limits are openly admitted."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Nobody has seen the planet of 51 Pegasi. In what sense do we know it is there?",
+   "kind": "deep",
+   "hint": "List other things you are sure of without seeing them, and ask what makes you sure."
+  },
+  {
+   "q": "A star and its planet both go round a point that is empty. What, if anything, is at the centre?",
+   "kind": "deep",
+   "hint": "Think about your ruler. Was the balance point a thing, or a relation between the things?"
+  },
+  {
+   "q": "'Just right' for whom? Would a being for whom oxygen is a poison put the Earth inside the Goldilocks zone?",
+   "kind": "deep",
+   "hint": "Try drawing the zone for a living being with different needs from yours."
+  },
+  {
+   "q": "Did the Earth happen to suit life, or did living beings help make the Earth suit them?",
+   "kind": "deep",
+   "hint": "Find out where the oxygen in the air came from, and what the air was like before."
+  },
+  {
+   "q": "We have exactly one example of a living world. How much can anyone learn from one example?",
+   "kind": "deep",
+   "hint": "Imagine trying to say what 'a fruit' is after tasting only a mango."
+  },
+  {
+   "q": "If a living world is found that we can never visit or speak to, what would change for people on Earth?",
+   "kind": "big",
+   "hint": "Think about what changed when people learned the Earth is not at the centre."
+  },
+  {
+   "q": "Is it more surprising if we are alone in the galaxy, or if we are not?",
+   "kind": "big",
+   "hint": "Give the best reason for each side before you choose."
+  },
+  {
+   "q": "Before anyone could test it, some thinkers said there were many worlds and some said one. Was either side doing science?",
+   "kind": "big",
+   "hint": "Ask what turned the question from an argument into something that could be checked."
+  }
+ ],
+ "story": {
+  "title": "The Dip That Was Us",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set at the Vainu Bappu Observatory at Kavalur in the Javadi Hills of Tamil Nadu, a real observatory that welcomes visitors on some evenings. The people and the conversation are imagined. What is real: the Earth crossing the Sun would dim it by about 1 part in 12,000 for about 13 hours once a year, the Earth moves the Sun at about 9 centimetres per second, about 1,700 nearby stars are placed to see that crossing, and for many of the Earth's earliest living beings oxygen was a poison.",
+  "text": [
+   "The road to Kavalur climbs through sandalwood forest, and by the time the school van reached the top it was dark. Thenmozhi, who was nine, had waited all term for this. Tonight she would see a planet of another star.",
+   "Dr Revathi met them in a small room beside the great dome. She did not take them to a telescope. She opened a laptop. On the screen was a line of dots, flat as a road, with one shallow dent in it.",
+   "'There,' said Dr Revathi. 'That is a planet.'",
+   "Thenmozhi looked at the dent. She looked at Dr Revathi. 'That is a graph.'",
+   "'It is the light of a star, measured every few minutes. Here the planet passes in front, and the star dims by one part in a hundred. That dent is all anyone has ever had of this world.'",
+   "Imran, who was eight and sat next to Thenmozhi in class, said what she was thinking. 'We came up a mountain for a dent?'",
+   "Dr Revathi laughed. 'Fair. Let us turn it round. Suppose someone lives by that star, and she has pointed her telescope at ours. What does she see of you?'",
+   "'Our Sun,' said Thenmozhi. 'As a dot.'",
+   "'And once a year, for thirteen hours, the dot dims by one part in twelve thousand. That is the Earth going across. That is everything. You, the van, the Javadi Hills, every sea, every forest. One small dent.'",
+   "Nobody said anything for a moment.",
+   "'From the dent she gets our width,' said Dr Revathi. 'If her instruments are better than ours, she also sees the Sun sway at nine centimetres a second, and gets our weight. So she knows we are a ball of rock. Then she reads the colours of sunlight that has passed through our air.'",
+   "'And sees what?' asked Imran.",
+   "'Water vapour. A little methane. And a great deal of oxygen, which should not be there. Oxygen joins itself to rocks and vanishes unless something keeps making it. She would write in her notebook: something on the third planet is making oxygen, all the time.'",
+   "'The trees,' said Thenmozhi. 'And the green scum on the tank. They make it.'",
+   "'So she would say we are in the Goldilocks zone,' said Imran. 'Just right.'",
+   "'Would she?' said Dr Revathi. 'Here is something most people do not know. For the first living beings on the Earth, oxygen was a poison. Many of their descendants still hide from it, deep in mud and inside the stomachs of cows. If our astronomer is that kind of being, she looks at our oxygen and shudders. She crosses the Earth off her list. Too dangerous. Not just right at all.'",
+   "Thenmozhi frowned. 'But it is just right. We are here.'",
+   "'It is just right for whoever grew up in it,' said Dr Revathi. 'And the ones who grew up in it changed it. The green scum made the oxygen. The oxygen made room for beings who breathe. The beings who breathe then call the place perfect.'",
+   "Imran turned back to the laptop. 'So this planet. With the dent. Is it just right?'",
+   "'It is the right distance from its star for water to be liquid. That is all I can say. Whether anyone is there, and whether they would call it right, I cannot tell from a dent.'",
+   "'About seventeen hundred stars near us are lined up to see our dent,' Dr Revathi added. 'I sometimes wonder if on one of them a child is being shown a graph, and is just as disappointed as you two.'",
+   "Thenmozhi looked at the flat line and its one small dip. It did not look like nothing any more. It looked the way the whole Earth would look, to someone far away who was trying her best to know us.",
+   "'Can I see it again tomorrow?' she asked.",
+   "'It comes round every four days,' said Dr Revathi. 'It has never once been late.'"
+  ],
+  "epiphany": "Seen from another star, the whole Earth is one small dip in the Sun's light. And 'just right' is not a fact about a planet alone. A world is right for the living beings who grew up on that world, and those beings helped to make it so.",
+  "ask": [
+   "Dr Revathi says the Earth is just right for whoever grew up in it. Is that different from saying the Earth is just right?",
+   "What would the far astronomer know about the Earth, and what could she never learn from a dip?",
+   "Thenmozhi was disappointed by the graph at first. What changed her mind? Would it change yours?"
+  ],
+  "art": [
+   "A white observatory dome on a forested hilltop at night, with a school van parked below and stars overhead.",
+   "A laptop screen showing a flat line of dots with one shallow dip, and two children leaning in, one frowning.",
+   "A far-off view of a tiny yellow star with a barely visible speck crossing it, and in the corner a telescope on an unknown world pointed towards it."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "Until the 1990s, most astronomers expected other planet families to look like ours, with giant planets far from the star and years lasting a decade or more. It was a reasonable guess, since ours was the only family known. So the people who hunted for wobbling stars planned to watch each star for many years. In 1992 Aleksander Wolszczan and Dale Frail found two planets where nobody had thought to look, round a pulsar. Then, in 1995, Michel Mayor and Didier Queloz, at an observatory in the south of France, saw the star 51 Pegasi wobble once every 4.2 days. A giant planet so close to a star seemed impossible, and many doubted it. Within weeks Geoffrey Marcy and Paul Butler in California confirmed it. They then searched their own eight years of records for quick wobbles and found more planets waiting there. In 1999 a team that included Debra Fischer found the first star with several planets. The same year, David Charbonneau and Gregory Henry each caught a planet crossing its star.",
+  "who": "Aleksander Wolszczan, Dale Frail, Michel Mayor, Didier Queloz, Geoffrey Marcy, Paul Butler, Debra Fischer, David Charbonneau, Gregory Henry",
+  "when": "1992 to 1999",
+  "wrong_idea": "Every planet family is laid out like ours, with giant planets far from the star on slow paths. It was believable because our solar system was the only example anyone had."
+ },
+ "roots": {
+  "context": "You have balanced coins on a ruler and learned how planets of other stars are found. Now we ask what these other worlds tell us about our own place, and about who is at the centre.",
+  "deep_truth": {
+   "truth": "On your ruler, one coin balanced six coins only when the six sat about 2 centimetres from the pencil. However many coins you added, the stack never balanced on the pencil itself. A star and its planet go round their balance point in the same way. Astronomers found the first planets by catching the star's own small circle. So no star sits still at the middle while its planets do all the moving.",
+   "habit": "We say 'the planets go round the Sun' as if the Sun were a fixed centre and the planets its followers. That way of speaking makes the biggest thing in a group look like the one that never has to move. The balance test shows that each body moves, each by an amount that depends on the other, round a point that belongs to neither.",
+   "evidence": "One coin at 12 centimetres balanced two coins at about 6, three at about 4, four at about 3 and six at about 2. The distance shrank and never reached zero. The star 51 Pegasi was measured moving at about 56 metres per second, pulled round by a planet nobody has seen."
+  },
+  "three": {
+   "who_am_i": "You pull on the Earth exactly as hard as the Earth pulls on you. When you jump, the Earth moves too, by an amount far too small to measure. So you are not a passenger on a fixed stage. You are one of the bodies that the whole balance is made of.",
+   "what_is_life": "A world is fit for life through many things together: its star, its distance, its size, its air. And living beings change the air, as the makers of oxygen did on Earth. So life is not a guest that arrives on a ready planet. Life and a planet shape each other.",
+   "what_is_this_world": "Planets are ordinary. There are more of them than stars. No star stands still at a centre, and no planet family has been found that must be the model for the rest. The world has many places and no single middle."
+  },
+  "thread": "For a long time people placed the Earth at the centre, and then the Sun. The balance test removes the last fixed centre: even a star circles a point it shares with its planets. The search for living worlds teaches something similar about 'just right'. Fitness for life is not a property a planet owns. It is a relation among a star, a world, the air and the living beings themselves. Consciousness is the ground from which stars, planets and living beings all arise, and none of them stands apart from the rest as its centre. Many scientists do not take this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Anguttara Nikaya, Book of the Threes, the discourse on world-systems",
+    "teaching": "The Buddha tells Ananda that as far as suns and moons revolve and shine, there is a thousandfold world, with a thousand suns and a thousand moons, and that there are world-systems thousands of times larger still.",
+    "link": "The text does not describe exoplanets and was not based on measurement. It does refuse to treat our own sun and moon as the only ones, which is what the wobble and the dip have now shown by measurement."
+   },
+   {
+    "source": "Epicurus, Letter to Herodotus, about 300 BCE",
+    "teaching": "There are endless worlds, both like and unlike this one, because the atoms that could make them are endless and have not been used up on one world.",
+    "link": "Epicurus reasoned from numbers alone: so much material must make more than one world. Astronomers now use a similar argument, with counts from real surveys, to estimate thousands of crores of planets in our galaxy."
+   },
+   {
+    "source": "Nicholas of Cusa, On Learned Ignorance, book 2, chapters 11 and 12, written in 1440 CE",
+    "teaching": "The universe has its centre everywhere and its edge nowhere. The Earth is not the centre, and it moves, though we do not notice. Other stars may have dwellers of their own.",
+    "link": "Cusa wrote this a century before Copernicus, by argument and not by observation. The balance test gives a small measured version: the centre of a star and planet is a shared point, and not a throne that one body holds."
+   }
+  ],
+  "science": [
+   {
+    "text": "Living beings altered the Earth's air. Cyanobacteria began releasing oxygen more than 200 crore years ago, and the oxygen-rich air that animals need is their work.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether life usually regulates a planet's climate in ways that keep it fit for life, as James Lovelock and Lynn Margulis proposed in the 1970s, is still argued over.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "The biologist Jacques Monod, in Chance and Necessity, 1970",
+   "view": "Monod argued that life arose on Earth by a chemical accident so unlikely that it may have happened only once. On this view the universe is not full of life or leaning towards it. We are alone in a vast indifferent space, and whatever meaning there is, people must make for themselves."
+  },
+  "practice": {
+   "title": "Feel the shared balance",
+   "mins": 3,
+   "say": "Stand facing me and hold both my hands. Now we both lean back slowly, with our arms straight, until we are holding each other up. Notice that neither of us is standing alone. If I am heavier than you, I lean back less and you lean back more, like the coins on the ruler. Now we turn slowly together, one full circle. The point we are turning round is between us. It is not in me and it is not in you. Let us stop and stand straight. Take one slow breath and feel the floor holding you, and you pressing on the floor just as hard.",
+   "kid": "Fill a water bottle and hold it out in front of you with both arms straight. Turn slowly on the spot, one full circle. Feel how you lean back a little to stay steady. You and the bottle are turning round a point between you. Put the bottle down. Stand still for one slow breath and feel the floor pushing up on your feet."
+  },
+  "ask": [
+   "If nothing in the universe is the fixed centre, what do you measure your own place from?",
+   "The makers of oxygen changed the Earth for everyone who came later. In what ways are living beings changing the Earth for those who will come after us?",
+   "Would you still care about a living world if you could never go there or get an answer from it? Why?"
+  ],
+  "art": "Two figures of different sizes leaning back holding hands and turning, with a small dot on the ground between them, and above them a star and planet drawn in the same pose."
+ },
+ "open_questions": [
+  {
+   "q": "Is there life on any planet other than the Earth?",
+   "why_open": "No sign of life beyond the Earth has been confirmed. Telescopes have only just become able to read the air of small planets, and the first hints are disputed."
+  },
+  {
+   "q": "Is our solar system an ordinary planet family or an unusual one?",
+   "why_open": "Present methods easily find big planets close to their stars and mostly miss small planets on year-long paths. Until those can be counted fairly, nobody can say how common a family like ours is."
+  },
+  {
+   "q": "Can a planet of a red dwarf star keep its air?",
+   "why_open": "The first heat measurements of the innermost TRAPPIST-1 planets suggest little or no thick air. The planets farther out have not been measured well enough, and flares from each star differ."
+  },
+  {
+   "q": "What does life need, at the very least?",
+   "why_open": "Science has no agreed definition of life and only one example to study. Whether liquid water and carbon are required, or are just what Earth life happened to use, cannot be decided from one case."
+  },
+  {
+   "q": "How do super-Earths and mini-Neptunes form, and why does our solar system have none?",
+   "why_open": "Models can make such planets in several ways, and none yet explains both their great number elsewhere and their absence here."
+  }
+ ],
+ "sources": {
+  "founder": [],
+  "science": [
+   "M. Mayor and D. Queloz, 'A Jupiter-mass companion to a solar-type star', Nature, 1995",
+   "A. Wolszczan and D. A. Frail, 'A planetary system around the millisecond pulsar PSR1257+12', Nature, 1992",
+   "D. Charbonneau and others, 'Detection of planetary transits across a Sun-like star', Astrophysical Journal Letters, 2000",
+   "N. M. Batalha and others, 'Kepler's first rocky planet: Kepler-10b', Astrophysical Journal, 2011",
+   "A. Chakraborty and others, 'Evidence of a sub-Saturn around EPIC 211945201', Astronomical Journal, 2018",
+   "International Astronomical Union, NameExoWorlds 2019 results (Bibha and Santamasa)",
+   "J. F. Kasting, D. P. Whitmire and R. T. Reynolds, 'Habitable zones around main sequence stars', Icarus, 1993",
+   "R. K. Kopparapu and others, 'Habitable zones around main-sequence stars: new estimates', Astrophysical Journal, 2013",
+   "M. Gillon and others, 'Seven temperate terrestrial planets around the nearby ultracool dwarf star TRAPPIST-1', Nature, 2017",
+   "T. P. Greene and others, 2023, and S. Zieba and others, 2023, Nature, on the heat of TRAPPIST-1 b and c",
+   "A. Cassan and others, 'One or more bound planets per Milky Way star from microlensing observations', Nature, 2012",
+   "N. Madhusudhan and others, 'Carbon-bearing molecules in a possible Hycean atmosphere', Astrophysical Journal Letters, 2023, and the 2025 follow-up and replies",
+   "L. Kaltenegger and J. K. Faherty, 'Past, present and future stars that can see Earth as a transiting exoplanet', Nature, 2021",
+   "P. D. Ward and D. Brownlee, 'Rare Earth', Copernicus Books, 2000",
+   "M. M. Joshi, R. M. Haberle and R. T. Reynolds, 'Simulations of the atmospheres of synchronously rotating terrestrial planets orbiting M dwarfs', Icarus, 1997",
+   "NASA Exoplanet Archive, confirmed planet counts"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The main investigation uses a 30-centimetre ruler, a pencil with flat sides, sticky tape and seven coins of the same kind and design. It works in any flat in any season, with no flame, no Sun and no mains electricity. Coins are small parts, so they stay away from children under five. 'Heat' is used where heat is meant. Living beings are 'they' or 'who' throughout, including bacteria. The card on life says plainly that life has no final definition. No family shape is assumed. The cards do not point to other lessons. Every item in the verify list was written from memory and must be checked before a quiz item is built on it.",
+  "main_investigation": "The Balance Point Test. The child rests a 30-centimetre ruler across a flat-sided pencil at the 15-centimetre mark and checks that it balances empty. They tape one coin with its middle on the 3-centimetre mark, which is 12 centimetres from the pencil. Before each round the child guesses where a stack must sit on the other side to balance, and says why. They slide a stack of 1, 2, 3, 4 and then 6 coins until the ruler balances, read the stack's distance from the pencil, and try each three times, because one try can be a fluke. They should find about 12, 6, 4, 3 and 2 centimetres, and that the number of coins multiplied by the distance is about 12 each time. The child then predicts where a stack of 12 coins would sit, and whether any stack could balance exactly on the pencil. Last, they tape the six-stack and the single coin in place, hang the ruler by a thread tied at the balance point and turn it gently: the stack should make a small circle and the single coin a large one. About 30 minutes. The child does not know the pattern beforehand. Backup: if the coins differ in design they may differ in weight, so use identical steel washers or identical erasers. If the ruler will not settle, use a thicker marker pen as the rest and accept half a centimetre either way.",
+  "verify": [
+   "More than 6,000 confirmed exoplanets by late 2025 (NASA Exoplanet Archive).",
+   "Proxima Centauri 4.2 light-years, about 40 lakh crore kilometres. Its planet found in 2016 with a year of about 11 days.",
+   "One light-year about 9.5 lakh crore kilometres.",
+   "51 Pegasi about 50 light-years away. Period 4.2 days, star's speed about 56 metres per second, planet about half Jupiter's mass. Found at an observatory in the south of France. Nobel Prize in Physics 2019.",
+   "Wolszczan and Frail 1992 pulsar planets. Jocelyn Bell Burnell and pulsars in 1967.",
+   "Sun outshines Jupiter about 100 crore times and the Earth about 1,000 crore times in visible light.",
+   "Sun and Jupiter balance point about 7.4 lakh kilometres from the Sun's centre, Sun's radius about 7 lakh kilometres. Earth and Moon balance point about 4,700 kilometres from the Earth's centre.",
+   "Sun's speed from Jupiter about 12 metres per second and from the Earth about 9 centimetres per second. Best instruments about 30 centimetres per second.",
+   "Dip sizes: Jupiter about 1 in 100, Earth about 1 in 12,000. About 1 path in 200 lined up for an Earth-like distance. The Earth's crossing would last about 13 hours.",
+   "Kepler: launched 2009, about 1.5 lakh stars, more than 2,600 planets.",
+   "Kepler-10b: announced 2011 by Natalie Batalha and team, about 1.4 Earth widths, year under one day.",
+   "K2-236b: 2018, PARAS at Mount Abu, Abhijit Chakraborty's team, about 27 Earth masses, about 6 Earth widths, about 19.5 days, about 600 light-years.",
+   "Star HD 86081 named Bibha and its planet Santamasa in 2019, about 340 light-years away. Bibha Chowdhuri's work and dates.",
+   "Lin and colleagues 1996 on inward movement of hot Jupiters. Tilted and backward hot Jupiters.",
+   "Super-Earths and mini-Neptunes as the most common kind found. Cassan and others 2012.",
+   "Working limit of about 13 Jupiter masses. The 2006 definition applies only to the solar system. Pluto discovered 1930.",
+   "Titan's methane lakes at about minus 180 degrees Celsius. Steven Benner's work on other chemistries.",
+   "Su-Shu Huang named the habitable zone in 1959. Kasting 1993: 0.95 to 1.37. Kopparapu 2013: 0.99 to 1.70. Mars at 1.5 and Venus at 0.7 times the Earth's distance.",
+   "TRAPPIST-1: about 40 light-years, seven planets announced 2017 by Michaël Gillon's team, all closer than Mercury is to the Sun, years of about 6, 9 and 12 days for three in the zone. Star gives off less than one-thousandth of the Sun's light. Webb results of 2023 for planets b and c.",
+   "Venus about 465 degrees Celsius and 90 times Earth's pressure. Mars about minus 60. Earth minus 18 without greenhouse gases and plus 15 with them.",
+   "Moon's gravity one-sixth, Mars a bit more than one-third of the Earth's. Chandrayaan-1 and lunar water, 2008 to 2009.",
+   "Cyanobacteria and oxygen more than 200 crore years ago.",
+   "Ward and Brownlee 2000. Laskar 1993 on the Moon and the Earth's tilt, and later work that softened it.",
+   "About three in four stars are red dwarfs. Manoj Joshi's 1997 model.",
+   "Enceladus jets seen by Cassini in 2005. Bacteria about 2.8 kilometres down in a South African gold mine. Kevin Hand and Lisa Kaltenegger's positions as paraphrased.",
+   "K2-18b: about 120 light-years, 2.6 Earth widths, methane and carbon dioxide in 2023, the disputed gas hint and the replies. Nikku Madhusudhan grew up in India and works at Cambridge. WASP-39b carbon dioxide in 2022. Webb launched 2021.",
+   "Voyager 1 at about 17 kilometres per second, about 75,000 years to Proxima. The 2016 light-sail proposal.",
+   "Kaltenegger and Faherty 2021: about 1,700 stars within about 300 light-years.",
+   "Anguttara Nikaya, Book of the Threes, discourse on the thousandfold world-system: confirm the place and wording.",
+   "Epicurus, Letter to Herodotus. Aristotle, On the Heavens, book 1. Fakhr al-Din al-Razi about 1200 CE. Bruno 1584. Nicholas of Cusa, On Learned Ignorance, book 2, chapters 11 and 12, 1440 CE.",
+   "Monod, Chance and Necessity, 1970. Lovelock and Margulis in the 1970s.",
+   "Mayor and Queloz's discovery was confirmed within weeks by Marcy and Butler. Fischer and the first multi-planet system in 1999. Charbonneau and Henry, 1999.",
+   "Vainu Bappu Observatory at Kavalur in the Javadi Hills and its visitor evenings."
+  ],
+  "flashcard_words": [
+   "star", "planet", "exoplanet", "solar system", "light-year", "orbit (path round a star)", "glare", "reflect", "gravity", "mass", "balance point", "wobble method", "transit (crossing)", "dip", "telescope", "density", "rocky planet", "gas giant", "hot Jupiter", "super-Earth", "mini-Neptune", "brown dwarf", "pulsar", "life", "liquid", "habitable", "Goldilocks zone (habitable zone)", "greenhouse effect", "carbon dioxide", "oxygen", "methane", "atmosphere (air of a planet)", "air pressure", "red dwarf", "flare", "magnetic field", "bacteria", "cyanobacteria", "galaxy", "Milky Way"
+  ]
+ }
+}

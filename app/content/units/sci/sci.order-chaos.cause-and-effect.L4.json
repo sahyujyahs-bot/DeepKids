@@ -1,0 +1,666 @@
+{
+ "id": "sci.order-chaos.cause-and-effect.L4",
+ "title": "Cause and effect: action and reaction, chance, choice, and the idea of karma",
+ "level": 4,
+ "summary": {
+  "text": "You pull a rubber band that is hooked to a door handle. Who pulls harder, you or the handle? In this lesson you measure the answer with two rubber bands and a ruler, and meet a rule of physics called action and reaction. Then you follow the idea of cause out into the world: effects with many causes, effects that loop back, and effects nobody can trace. You ask if your own choice is a cause, and you look at karma, an old idea about actions and their results that many people hold.",
+  "art": "A child pulling two linked rubber bands hooked to a door handle, with a ruler held beside the bands and equal arrows pointing both ways."
+ },
+ "intro": {
+  "hook": "Press your palms together in front of your chest and push. Now make only your right hand push, and keep the left hand from pushing back at all. Can you do it?",
+  "text": "You cannot. The moment the right hand pushes, the left hand is pushing too, or the hands simply move away to the left. We usually talk as if one thing does the pushing and the other thing gets pushed. Your two palms show that this way of talking leaves something out. Today you will test this with rubber bands. Then you will ask what the test means for the biggest pair of words in science: cause and effect.",
+  "art": "Two palms pressed together with one arrow on each hand, the same size, pointing at each other."
+ },
+ "outcomes": [
+  "I can say what a cause and an effect are, and show that one effect usually has many causes.",
+  "I can check a cause by asking if the effect would have happened without it.",
+  "I can state action and reaction: when one thing pushes another, the other pushes back equally hard in the opposite direction.",
+  "I can explain why equal pushes still let things move, and why a light thing moves more than a heavy one.",
+  "I can describe an effect that loops back and changes its own cause.",
+  "I can say what chance and choice add to the idea of cause, and where scientists disagree.",
+  "I can explain what people mean by karma, how traditions differ about it, and why it is not the same as Newton's rule.",
+  "I can say why 'bad things happen to people who deserve them' is a belief to question."
+ ],
+ "explanations": [
+  {
+   "concept": "A cause makes something happen, and the effect is what happens",
+   "status": "defined",
+   "definition": "A cause is something that brings about a change. The effect is the change that follows from it.",
+   "description": "Flick a marble, and the marble rolls. The flick is the cause, and the rolling is the effect. Leave a steel tumbler of water in the freezer, and the water turns to ice. The cold is the cause, and the ice is the effect. In everyday life the cause comes first and the effect comes after, even if the gap is too short to notice. People hunt for causes all day long. Why is the milk sour? Why is the bus late? Why did the plant on the balcony droop? Knowing a cause lets you do two useful things. You can predict what will happen next time, and you can change what happens.",
+   "examples": [
+    "Cause: no water for a week. Effect: the tulsi plant's leaves hang down.",
+    "Cause: a wet floor. Effect: a chappal slips.",
+    "Cause: salt stirred into water. Effect: the water tastes salty though no salt can be seen."
+   ],
+   "perspectives": [],
+   "one_view": "These are the everyday meanings of the two words. The cards that follow show where the everyday meaning stops working.",
+   "art": "A finger flicking a marble with an arrow labelled 'cause', and the marble rolling away with an arrow labelled 'effect'.",
+   "context": "This card gives the two words, cause and effect, that the whole lesson is about."
+  },
+  {
+   "concept": "One effect usually has many causes, and we pick the one we care about",
+   "status": "defined",
+   "definition": "Most effects need several things to be true together. What people call 'the cause' is usually one of these, chosen because of the question being asked.",
+   "description": "A ripe mango drops from a tree. What was the cause? The stalk had gone soft. A gust of wind shook the branch. A crow landed beside the mango. Gravity pulled the mango down. Take away any one of these, and the mango stays up for now. So the fall had at least four causes working together. Which one a person names depends on what they want to know. A farmer asks about ripeness. A weather watcher asks about the wind. A physicist asks about gravity. None of them is wrong. 'The cause' is usually short for 'the cause I am interested in'.",
+   "examples": [
+    "A bus is late: a burst tyre, a diversion for road work, a slow start from the depot, rain. The passenger blames the rain, and the mechanic looks at the tyre.",
+    "A dosa sticks to the pan: the pan was not hot enough, there was too little oil, the batter was too thin."
+   ],
+   "perspectives": [
+    {
+     "who": "John Mackie, an Australian philosopher, in 1965",
+     "explanation": "What we call the cause is one needed part of a whole set of conditions. The set together is enough for the effect, and other sets could have done the job too."
+    },
+    {
+     "who": "The Buddha's teaching of dependent arising, in the Samyutta Nikaya, chapter 12",
+     "explanation": "Nothing arises from one cause alone. Each thing arises when many conditions come together, and ends when they part. The teaching is put in one line: 'When this is, that is.'"
+    }
+   ],
+   "art": "A mango falling from a branch with four arrows pointing at it, labelled soft stalk, wind, crow and gravity.",
+   "context": "This card shows that asking for 'the' cause hides a whole group of causes."
+  },
+  {
+   "concept": "To check a cause, ask: would it have happened anyway?",
+   "status": "defined",
+   "definition": "A thing is a cause of an effect if, without that thing and with everything else the same, the effect would not have happened or would have happened differently.",
+   "description": "With so many possible causes, how do you find out which ones are real? You ask one question about each. If this had been different, and everything else the same, would the effect still have come? A child eats a guava and gets a stomach ache. Was the guava the cause? Three friends ate from the same guava and feel fine. The child also drank from a roadside tap that the friends did not use. So the guava looks innocent, and the tap water looks guilty. This is the thinking behind every fair test: change one thing only, and see if the effect changes. Two things that merely happen together need this check before either is called a cause.",
+   "examples": [
+    "A torch does not light. Swap in new cells and change nothing else. If the torch lights, the old cells were a cause.",
+    "A rooster crows and then the Sun rises. Keep the rooster quiet one morning. The Sun rises anyway, so the crow is not a cause."
+   ],
+   "perspectives": [
+    {
+     "who": "John Stuart Mill, an English philosopher, in A System of Logic, 1843",
+     "explanation": "Mill wrote this down as the 'method of difference'. If two cases are alike in everything except one thing, and the effect appears only in one, that one thing is a cause or part of the cause."
+    },
+    {
+     "who": "Judea Pearl, a computer scientist, in his book Causality, 2000",
+     "explanation": "Watching is not enough. To know a cause you must reach in and change something, or work out carefully what would have happened if you had."
+    }
+   ],
+   "art": "Two torches side by side, alike except for the cells, one lit and one dark, with the cells circled.",
+   "context": "This card gives the test for a real cause: change that one thing and see if the effect changes."
+  },
+  {
+   "concept": "In physics, a push or pull is called a force, and a force always needs two things",
+   "status": "defined",
+   "definition": "A force is a push or a pull. Every force is between two things: the one that pushes and the one that is pushed.",
+   "description": "Physics studies the simplest causes of all: pushes and pulls. A push or a pull is called a force. A force can start a thing moving, stop it, turn it or squash it. Forces are measured in newtons. One newton is about the pull of the Earth on a 100-gram lemon resting in your hand. Look closely at any force and you find two things in it. A foot kicks a ball. A hand pulls a drawer. The Earth pulls a mango. Nobody has ever found a push with only one thing in it. Try to push when there is nothing to push against, and no push happens.",
+   "examples": [
+    "A school bag of 5 kilograms is pulled down by the Earth with a force of about 50 newtons.",
+    "A magnet pulls a pin without touching. There are still two things: the magnet and the pin.",
+    "A swimmer needs water to push on. In mid-air during a dive, her arm strokes move her nowhere."
+   ],
+   "perspectives": [],
+   "one_view": "The meaning of force and its unit are agreed. What a force finally is, deep down, is still asked by physicists, but that question does not change this card.",
+   "art": "Three small scenes each with two things joined by a double-headed arrow: a foot and a ball, a hand and a drawer, the Earth and a mango.",
+   "context": "This card says what a force is and points out that every force involves two things."
+  },
+  {
+   "concept": "Action and reaction: when you push something, that thing pushes you back just as hard",
+   "status": "defined",
+   "definition": "When one thing pushes or pulls a second thing, the second pushes or pulls the first with a force of the same size in the opposite direction. This is Newton's third law of motion.",
+   "description": "Since every force is between two things, what does each of the two feel? Isaac Newton gave the answer in 1687. If you push a wall with 50 newtons, the wall pushes you with 50 newtons, the other way. Not a little less. Exactly the same. He called the two pushes 'action' and 'reaction'. Lean on a wall and you can feel the wall pressing into your palm. Two rubber bands linked together show the rule well. Pull one end, with the other end on a door handle, and both bands stretch by the same amount. The handle pulls back as hard as you pull. This is true for every force ever measured.",
+   "examples": [
+    "A book of 1 kilogram presses down on a table with 10 newtons. The table presses up on the book with 10 newtons.",
+    "Hit a table with your fist. The table hits your fist equally hard, which is why your hand hurts.",
+    "The Earth pulls a falling mango down. The mango pulls the Earth up with the same force."
+   ],
+   "perspectives": [],
+   "one_view": "Newton's third law has been tested for more than 300 years, from colliding marbles to planets, and no exception has been found for forces between two bodies.",
+   "art": "A child pushing a wall with a 50 newton arrow from hand to wall, and an equal 50 newton arrow from wall to hand.",
+   "context": "This card states the rule of action and reaction with numbers."
+  },
+  {
+   "concept": "The two forces act on two different things, which is why anything can move at all",
+   "status": "defined",
+   "definition": "The action force and the reaction force never act on the same object, so they cannot cancel each other.",
+   "description": "If the wall pushes back exactly as hard as you push, a puzzle follows. How does anything ever move? A bullock pulls a cart forward, and the cart pulls the bullock back equally hard. Should they not stay stuck? The answer is that the two forces act on different things. One acts on the cart. The other acts on the bullock. To see if the cart moves, look only at the forces on the cart: the bullock's pull forward, and the small rub of the road backward. The pull is bigger, so the cart goes. The bullock moves forward because the hooves push the ground backward, and the ground pushes the bullock forward.",
+   "examples": [
+    "When you walk, your foot pushes the ground backward and the ground pushes you forward. On smooth ice your foot cannot push back, so you cannot walk.",
+    "A bird's wings push air down and back. The air pushes the bird up and forward."
+   ],
+   "perspectives": [],
+   "one_view": "This is how the law is applied, and it is agreed. It answers the most common mistake people make about action and reaction.",
+   "art": "A bullock and cart with the forces on the cart drawn in one colour and the forces on the bullock in another, and the hoof pushing the ground backward.",
+   "context": "This card solves the puzzle of how things move even though every push is matched by an equal push back."
+  },
+  {
+   "concept": "Equal forces, unequal effects: the lighter thing moves more",
+   "status": "defined",
+   "definition": "The same force changes the motion of a small mass a lot and of a large mass very little.",
+   "description": "The forces on the two things are equal, but the effects are not. Mass is how much matter a thing has, measured in kilograms. The same force makes a small mass speed up a lot and a large mass speed up only a little. Step from a small boat to the jetty. Your foot pushes the boat back, and the boat pushes you forward. The boat is light, so the boat slides away fast. Jump up from the floor, and you push the Earth down as hard as the Earth pushes you up. The Earth has a mass of about 6 followed by 24 zeros, in kilograms. So the Earth moves far too little for any instrument to show.",
+   "examples": [
+    "A cricket bat and ball push each other equally for the instant they touch. The light ball flies off, and the heavy bat only slows a little.",
+    "A person on roller skates who throws a heavy bag forward rolls backward.",
+    "A mosquito and a bus windscreen meet with equal force. The effect on the mosquito is enormous, and on the bus it is too small to detect."
+   ],
+   "perspectives": [],
+   "one_view": "This follows from Newton's second law, which is measured and agreed.",
+   "art": "A child stepping from a small boat to a jetty, with a long arrow on the boat sliding back and a short arrow on the child going forward.",
+   "context": "This card explains why equal forces do not give equal results, using mass."
+  },
+  {
+   "concept": "Rockets and squid move by pushing something backward",
+   "status": "defined",
+   "definition": "A rocket throws hot gas backward at great speed, and the gas pushes the rocket forward. A rocket needs nothing outside to push against.",
+   "description": "Throwing a heavy bag makes a skater roll back. A rocket does this without stopping. It burns fuel and throws the hot gas out of the back at several kilometres each second. The rocket pushes the gas backward, and the gas pushes the rocket forward. No air is needed, so a rocket works in empty space. In 1920 an American newspaper mocked the rocket builder Robert Goddard, saying a rocket would have nothing to push against in space. In 1969, as people flew to the Moon, the paper printed a correction. India's LVM3 rocket, about 640 tonnes at lift-off, sent Chandrayaan-3 towards the Moon on 14 July 2023. Ritu Karidhal Srivastava had been mission director of Chandrayaan-2, four years earlier.",
+   "examples": [
+    "A squid draws water into their body and squirts it out through a narrow tube. The water goes one way and the squid shoots the other way.",
+    "Let go of a blown-up balloon without tying it. Air rushes out of the neck and the balloon flies the opposite way.",
+    "A garden hose turned on full snakes backward as the water shoots forward."
+   ],
+   "perspectives": [],
+   "one_view": "How rockets work is settled engineering, used at every launch.",
+   "art": "A rocket rising with gas pouring down, a squid jetting with water squirting behind, and a balloon flying, each with two opposite arrows.",
+   "context": "This card shows action and reaction at work in engineering and in a living being."
+  },
+  {
+   "concept": "In action and reaction, neither comes first, so which one is the cause?",
+   "status": "defined",
+   "definition": "The action force and the reaction force begin and end at the same instant. Neither one causes the other. They are two sides of one meeting between two things.",
+   "description": "Earlier, the cause came first and the effect after. Action and reaction break that pattern. When your palm meets the wall, the wall's push does not arrive a moment later as an answer. Both pushes are there from the very same instant, and both stop together. So neither can be the cause of the other. The names 'action' and 'reaction' mislead a little. You could swap the two names and nothing in the physics would change. What really happens is one event, a meeting of palm and wall, which we describe from two sides. Physicists call such a meeting an interaction. Here the tidy picture of a doer and a done-to does not fit.",
+   "examples": [
+    "Two magnets on a table jump together. Each pulls the other. Asking 'which one started the pull?' has no answer.",
+    "In a tug of war, the rope is equally tight along its whole length. The winning team is the one that pushes the ground harder with their feet."
+   ],
+   "perspectives": [
+    {
+     "who": "Isaac Newton's own wording, in the Principia, 1687",
+     "explanation": "Newton wrote of the 'mutual actions' of two bodies on each other. The word 'mutual' already says that there is one event shared by two, though the names action and reaction suggest a first and a second."
+    },
+    {
+     "who": "Ernst Mach, an Austrian physicist, in The Science of Mechanics, 1883",
+     "explanation": "Mach said that what we observe is two bodies changing each other's motion together. He treated 'force' as our bookkeeping for that, and not as a thing passing from one body to the other."
+    }
+   ],
+   "art": "A palm against a wall drawn once, with the same picture labelled two ways: 'hand pushes wall' and 'wall pushes hand', and an equals sign between the labels.",
+   "context": "This card shows that the pair of forces is one event, which the words cause and effect do not describe well."
+  },
+  {
+   "concept": "Some effects loop back and change their own cause",
+   "status": "defined",
+   "definition": "A feedback loop is a chain in which an effect comes round to act on the thing that caused it, making it weaker or stronger.",
+   "description": "A single push and push-back is over in a moment. Many chains of cause and effect run in a circle. You feel thirsty, so you drink. The water ends the thirst, so you stop drinking. The effect has gone back and switched off its own cause. This is called a feedback loop, and this kind keeps things steady. Another kind runs away. A few people hear that salt is running out, so they buy extra. The shelves look empty, so more people rush to buy, and the shelves empty faster. In a loop, asking 'which is the cause and which is the effect?' gets the answer 'each one is both'.",
+   "examples": [
+    "You get hot, so you sweat. The sweat dries and cools you, so the sweating slows.",
+    "A cistern fills until a float rises and shuts the valve. The effect, a full cistern, stops the cause, the flowing water.",
+    "A microphone held near its own speaker picks up its own sound, makes it louder, picks that up, and squeals."
+   ],
+   "perspectives": [],
+   "one_view": "Feedback loops are measured in bodies, machines and markets. Engineers and biologists use the same idea.",
+   "art": "A circle of four arrows: thirsty, drink, body has water, not thirsty, with a small minus sign where the loop closes.",
+   "context": "This card moves from straight chains of cause and effect to chains that run in a circle."
+  },
+  {
+   "concept": "A cause can travel far before its effect shows: the vultures of India",
+   "status": "defined",
+   "definition": "In a web of living beings, a small change in one place can pass through many links and show up as a large effect somewhere unexpected.",
+   "description": "Loops and chains can be very long. In the 1990s India's vultures began dying in huge numbers. Within about fifteen years, more than 95 in every 100 were gone. Vibhu Prakash of the Bombay Natural History Society had been counting them and raised the alarm. Nobody knew the cause until 2004. Then a team led by Lindsay Oaks traced it to diclofenac, a painkiller given to cattle. Vultures who ate the bodies of treated cattle died of kidney failure. The chain went on. With few vultures left, dead cattle lay in the open. Dogs who fed on them grew in number, and more people were bitten and caught rabies. India banned the cattle drug in 2006. A kindness to a cow had reached, link by link, to a child bitten by a dog.",
+   "examples": [
+    "Diclofenac in a cow, then a dead vulture, then uneaten carcasses, then more dogs, then more dog bites, then more rabies in people.",
+    "Vulture breeding centres such as the one at Pinjore in Haryana now raise chicks to release."
+   ],
+   "perspectives": [],
+   "one_view": "The link from diclofenac to the vultures' deaths was confirmed by tests and is accepted. How many human deaths followed is an estimate and is given in the notes for checking.",
+   "art": "A chain of six pictures joined by arrows: a medicine bottle beside a cow, a vulture on the ground, a carcass in a field, a pack of dogs, a bandaged hand, a hospital.",
+   "context": "This card follows one real chain of causes across India, to show how far an effect can be from its start."
+  },
+  {
+   "concept": "Engineers trace causes backwards by asking 'why?' again and again",
+   "status": "defined",
+   "definition": "Root cause analysis is a way of solving a problem by tracing the chain of causes backwards until you reach one you can change.",
+   "description": "The vulture puzzle was solved by tracing a long chain backwards. Engineers do this on purpose. One method came from Sakichi Toyoda, who built looms in Japan about a hundred years ago. When something fails, ask 'why?' and then ask 'why?' of each answer, about five times. A water tank on a terrace overflows. Why? The pump did not switch off. Why? The float switch stuck. Why? It was coated in scale. Why? Nobody cleaned it for two years. Why? Nobody had the job of cleaning it. Mopping the terrace treats the last effect. Giving someone the job treats the first cause. After every plane or train accident, investigators work this way.",
+   "examples": [
+    "A doctor does not stop at 'the child has a fever'. She asks what is causing the fever.",
+    "A cycle tyre goes flat every week. Pumping it treats the effect. Finding the thorn stuck in the tyre treats the cause."
+   ],
+   "perspectives": [],
+   "one_view": "This is a working method used in factories, hospitals and accident inquiries. People differ only about how many 'whys' are enough.",
+   "art": "A staircase going down with five steps, each marked 'why?', from an overflowing tank at the top to a blank duty chart at the bottom.",
+   "context": "This card shows how the idea of chains of causes is used to fix real problems."
+  },
+  {
+   "concept": "Chance: a name for causes we cannot follow, or for no cause at all?",
+   "status": "debated",
+   "definition": "People say an event happened 'by chance' when they cannot trace or predict its causes. Physicists disagree about whether some events have no cause at all.",
+   "description": "Asking 'why?' sometimes hits a wall. Toss a coin. Heads. Why? The causes are all there: the flick of the thumb, the height, the spin, the air. But they are so many and so fine that nobody can follow them, so we say 'chance'. Here chance means 'causes too tangled to trace'. There may be a deeper kind. An atom of the metal uranium can sit unchanged for millions of years and then suddenly break apart. Physicists can say what fraction of a pile of atoms will break in a year. They have found no cause that picks which atom breaks, or when. The lesson on chance and probability looks at this more closely.",
+   "examples": [
+    "Where a single raindrop lands on a window is chance of the first kind: too many causes to follow.",
+    "A device that counts breaking atoms clicks at uneven gaps that nobody can predict, though the average rate is steady."
+   ],
+   "perspectives": [
+    {
+     "who": "Niels Bohr, Werner Heisenberg and most physicists since the 1920s",
+     "explanation": "At the smallest scale, nature gives only the odds. The moment an atom breaks has no hidden cause waiting to be found."
+    },
+    {
+     "who": "Albert Einstein, and later David Bohm in 1952",
+     "explanation": "Einstein could not accept events without causes. Bohm built a version of the theory in which every particle has a definite path guided by a hidden wave. It gives the same predictions, and most physicists do not use it."
+    }
+   ],
+   "art": "A spinning coin with dozens of tiny arrows around it labelled spin, air, thumb, height, and beside it a single atom with a question mark above.",
+   "context": "This card asks what 'chance' means for someone looking for causes."
+  },
+  {
+   "concept": "Choice: when you decide, you become one of the causes",
+   "status": "idea",
+   "definition": "A choice is a decision made by a living being between things they could do. A choice is a cause, because the world goes differently depending on it.",
+   "description": "Besides traceable causes and chance, there is a third thing in the world's chains: choosing. A ball lies on the floor. You can kick it or leave it. If you kick, the window may break. Your choice has become a cause. Choosing is not only human. A crow picks which twig to carry. A bacterium swims on towards sugar or tumbles and tries a new direction. A plant's root grows towards the damp side of a pot. Living beings sense, weigh and decide. Many scientists call the simpler cases automatic responses. But your choice also has causes behind it: hunger, memories, what you were taught, what you ate this morning. So is a choice a new beginning, or one more link in the chain?",
+   "examples": [
+    "You are angry and choose not to shout. The chain that anger usually starts does not run.",
+    "In 2007 Björn Brembs and his colleagues found that a fruit fly held in a plain white space still turned left and right in patterns. The turns were neither steady nor like tossed coins."
+   ],
+   "perspectives": [
+    {
+     "who": "The Samkhya and Yoga schools of India",
+     "explanation": "The mind and its deciding belong to nature and follow causes like everything else. Behind them is the pure witness, awareness, which does not act at all."
+    },
+    {
+     "who": "Biologists such as Martin Heisenberg, who studies the brains of flies",
+     "explanation": "Animals start actions from the inside and try things out. They are not machines waiting for a push from outside. This 'starting from within' is the beginning of what people call freedom."
+    }
+   ],
+   "art": "A child standing over a ball with two faint paths ahead: one where the ball is kicked towards a window, one where the child walks past.",
+   "context": "This card adds choice to the picture and asks if a choice is a fresh cause or an effect of earlier causes."
+  },
+  {
+   "concept": "Is your choice free? Scientists and philosophers still argue",
+   "status": "debated",
+   "definition": "Free will is the idea that a person could really have chosen differently. Thinkers disagree about whether we have it and what the words mean.",
+   "description": "The question about choice has a name: the problem of free will. In 1983 Benjamin Libet asked volunteers to move a finger whenever they felt like it and to note the moment they decided. Wires on the scalp showed the brain getting ready about a third of a second before that noted moment. Some said this proves the brain decides first and 'you' only hear about it afterwards. In 2012 Aaron Schurger showed another reading. The early signal may be ordinary background activity drifting up, and not a decision. The experiment settled nothing, but it made the question one that laboratories can work on. Nobody yet knows how a feeling of choosing is tied to the cells that fire.",
+   "examples": [
+    "You choose a mango over a banana. Could you, at that exact moment, with that exact brain, have picked the banana?",
+    "Courts treat a planned act and an accident differently, because we hold a chooser responsible in a way we do not hold a falling branch."
+   ],
+   "perspectives": [
+    {
+     "who": "Robert Sapolsky, an American brain scientist, in Determined, 2023",
+     "explanation": "Every choice comes from the brain as it is at that second, and the brain was shaped by genes, childhood and the last few minutes. There is no gap for a free chooser, so blame and praise make little sense."
+    },
+    {
+     "who": "Daniel Dennett, an American philosopher, in Freedom Evolves, 2003",
+     "explanation": "Freedom does not mean being outside the chain of causes. A being who can weigh reasons, look ahead and change course is free in the only sense worth wanting, and people are such beings."
+    },
+    {
+     "who": "Robert Kane, an American philosopher",
+     "explanation": "At some hard moments, the outcome is truly open, and the person's own effort settles it. In those moments we shape who we become."
+    }
+   ],
+   "art": "A head in outline with a wavy line rising inside it, a clock face showing a small gap, and a finger lifting, in that order.",
+   "context": "This card gives the main views on free will and one famous experiment that is read in two ways."
+  },
+  {
+   "concept": "Karma: an old idea that actions have results that return to the one who acts",
+   "status": "idea",
+   "definition": "Karma is a Sanskrit word meaning 'action'. As an idea held in many Indian traditions, it says that what a being does shapes what that being later meets and becomes.",
+   "description": "Long before laboratories asked about choice, India's thinkers had tied choice to its results. The word karma means 'action', 'something done'. The idea is that an action does not end when it is finished. It leaves a result that comes back to the doer, sooner or later. The traditions differ on the details. The Brihadaranyaka Upanishad (4.4.5) says a person becomes good by good action and bad by bad action. The Buddha said, in the Anguttara Nikaya (6.63), that it is the intention he calls karma. Jain texts such as the Tattvartha Sutra describe karma as very fine matter that clings to the soul. Karma is a teaching that people hold. Science has not measured it, and it is not a law of physics.",
+   "examples": [
+    "The same accident, stepping on an ant without knowing, counts very differently in a teaching where intention is what matters.",
+    "In everyday speech people say 'that is their karma' to mean both 'that is what they did' and 'that is what they got for it'."
+   ],
+   "perspectives": [
+    {
+     "who": "Hindu, Buddhist, Jain and Sikh teachers who hold the idea",
+     "explanation": "Actions and intentions bear fruit, in this life or in later ones. The teaching asks a person to act with care, because nothing done is ever simply over."
+    },
+    {
+     "who": "The Charvaka thinkers of ancient India, known mostly from what their opponents wrote",
+     "explanation": "Only what the senses show can be trusted. Nobody has seen a result carried to another life, so karma and rebirth should not be believed. Things happen from their own natures."
+    }
+   ],
+   "art": "A hand dropping a pebble into still water with rings spreading out and one ring curving back to the hand.",
+   "context": "This card explains karma as an idea people hold, in the words of three traditions and of their old critics."
+  },
+  {
+   "concept": "The same word, read in different ways, and why karma must never be used to blame",
+   "status": "debated",
+   "definition": "Karma can be read as a statement about habits in this life, or as a claim about justice across many lives. The first can be studied. The second cannot be tested.",
+   "description": "People who use the word karma mean two rather different things. One reading stays inside a single life. Each kind act makes the next kind act easier, and each lie makes the next lie easier. What you do, you become. Studies of habit agree with this much. The other reading says the universe keeps accounts across lives, so that each being's luck is earned. No test can check this, because any result can be explained by a life nobody remembers. This second reading has been used to do harm. B. R. Ambedkar wrote that it was used to tell people born into hardship that they deserved it. A child's illness has causes that can be found: a germ, a gene, an accident, chance. It is never a punishment.",
+   "examples": [
+    "In the 1960s the psychologist Melvin Lerner found that people who watched someone suffer for no reason often began to think badly of that person. People want the world to be fair so much that they invent a reason.",
+    "Saying 'she must have done something to deserve it' about a person who is ill or poor is this mistake."
+   ],
+   "perspectives": [
+    {
+     "who": "B. R. Ambedkar, in The Buddha and His Dhamma, 1957",
+     "explanation": "Ambedkar argued that the Buddha taught karma as the moral order among the living, and did not teach that a person's birth or suffering is payment for a past life. He rejected that second idea as unjust."
+    },
+    {
+     "who": "Teachers such as Swami Vivekananda, in Karma Yoga, 1896",
+     "explanation": "Karma means each person is the maker of their own future. Read this way, the teaching is about freedom and effort, and it calls for helping those who suffer, never for blaming them."
+    }
+   ],
+   "art": "Two speech bubbles from the word 'karma': one shows a path worn smooth by many footsteps, the other shows a large ledger book with a question mark over it.",
+   "context": "This card separates two meanings of karma and names the harm that one of them has been used for."
+  },
+  {
+   "concept": "Newton's action and reaction is not karma, though people often say it is",
+   "status": "defined",
+   "definition": "Newton's third law is about two forces, equal in size, at the same instant, on two different objects. Karma is about a being's actions and what later comes to that same being.",
+   "description": "People often say 'Every action has an equal and opposite reaction, so science has proved karma.' Set the two side by side. Newton's rule is about forces, measured in newtons. Karma is about deeds and intentions, which have no unit. In Newton's rule both forces exist at the same instant. In karma the result comes later, perhaps much later. Newton's reaction acts on the other object. Karma's result is said to return to the doer. And Newton's rule holds for a stone as much as for a person, with no question of good or bad. The English word 'action' is doing two different jobs. The two ideas share a shape, that nothing done is one-sided. That is a likeness, and it is not a proof.",
+   "examples": [
+    "A boy pushes his friend. Newton's rule says the friend's body pushed the boy's hand back at that instant. It says nothing about whether the boy will be pushed tomorrow.",
+    "A phrase can sound scientific because it borrows a law's words. Check if it borrows the law's meaning too."
+   ],
+   "perspectives": [],
+   "one_view": "The comparison uses only the plain definitions of each idea. Physicists and scholars of Indian philosophy alike say the two are different kinds of statement.",
+   "art": "A table with two columns headed 'Newton's third law' and 'Karma', and four rows: about what, when, on whom, measured how.",
+   "context": "This card compares the physics rule and the idea of karma point by point, because they are often mixed up."
+  },
+  {
+   "concept": "Is the pot already in the clay? An old Indian debate about cause and effect",
+   "status": "debated",
+   "definition": "Indian philosophers argued about whether an effect is something new, or the cause itself in a new form.",
+   "description": "With causes of so many kinds, what is the tie between a cause and its effect? Indian thinkers argued about this for more than a thousand years, using a potter's clay and pot. The Samkhya school said the effect is already present in the cause before it appears. Oil can be pressed from sesame and never from sand, so the oil must be in the sesame in a hidden way. The pot is clay in a new shape. Verse 9 of the Samkhya Karika gives these arguments. The Nyaya school said no. The pot is a new thing that did not exist before. If the pot were already in the clay, the potter's work would be pointless. Each side explains something the other finds hard.",
+   "examples": [
+    "Curd comes from milk and never from water. Is the curd 'in' the milk?",
+    "A physicist today might say the atoms are the same and only the arrangement is new. Is an arrangement a thing?"
+   ],
+   "perspectives": [
+    {
+     "who": "The Samkhya school, in Ishvarakrishna's Samkhya Karika, verse 9",
+     "explanation": "Nothing comes from what is not. The effect exists in the cause in an unshown form, and 'causing' is bringing it into view."
+    },
+    {
+     "who": "The Nyaya and Vaisheshika schools",
+     "explanation": "The effect is new. A cause is whatever always comes before the effect and cannot be left out. Kanada's Vaisheshika Sutra (1.2.1) says that where there is no cause, there is no effect."
+    },
+    {
+     "who": "Nagarjuna, a Buddhist philosopher of about the 2nd century CE",
+     "explanation": "Both views fail when pressed. If the effect is already there, nothing is produced. If the effect is wholly new, anything could come from anything. Cause and effect depend on each other and neither stands alone."
+    }
+   ],
+   "art": "A lump of clay on a potter's wheel with a faint outline of a pot inside it, and a finished pot beside it, with a question mark between the two.",
+   "context": "This card gives the debate between Indian schools about what joins a cause to its effect."
+  },
+  {
+   "concept": "Do we ever see a cause, or only one thing following another?",
+   "status": "debated",
+   "definition": "Some thinkers hold that 'cause' names a real tie in the world. Others hold that we only ever observe patterns, and the tie is added by our minds.",
+   "description": "The potter's debate points at a question still open today. Watch one marble hit another. You see the first marble arrive. You see the second marble leave. Do you see the causing? In 1748 David Hume said you do not. You see one event and then another, again and again, and your mind comes to expect it. In 1912 Bertrand Russell went further. He pointed out that the equations of physics, such as those for the planets, never use the word 'cause'. They only say how things change together, and they run backwards as well as forwards. Yet doctors and engineers cannot work without the idea of cause. Science has not settled what causation finally is, and it remains a working word.",
+   "examples": [
+    "A film of two marbles colliding looks just as possible when played backwards. Nothing in the film marks which marble was 'the cause'.",
+    "A doctor asked 'what caused the infection?' cannot answer with an equation. She needs the idea of a cause to choose a medicine."
+   ],
+   "perspectives": [
+    {
+     "who": "David Hume, in An Enquiry Concerning Human Understanding, 1748",
+     "explanation": "All we ever observe is that one kind of event regularly follows another. The feeling that the first 'makes' the second comes from our habit of expecting."
+    },
+    {
+     "who": "Bertrand Russell, in his 1912 lecture 'On the Notion of Cause'",
+     "explanation": "Advanced physics has no use for the word. It deals in equations that relate quantities at all times. 'Cause' survives only because people wrongly think it does no harm."
+    },
+    {
+     "who": "Judea Pearl and Nancy Cartwright, a computer scientist and a philosopher of science",
+     "explanation": "Equations alone cannot tell you what will happen if you step in and change something. Cause is the idea that does this, and science cannot do without it."
+    }
+   ],
+   "art": "A strip of film frames showing two marbles colliding, with a magnifying glass over the moment of touch showing nothing but the two marbles.",
+   "context": "This card asks what a cause really is, and gives three answers from thinkers who disagree."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The Moon does not simply go round the Earth. The Earth and the Moon both go round a point between their centres.",
+   "evidence": "The Earth pulls the Moon, and the Moon pulls the Earth equally hard. Because the Earth has about 81 times the Moon's mass, the shared point lies about 4,700 kilometres from the Earth's centre, which is still inside the Earth. Astronomers measure the Earth's small monthly wobble around this point."
+  },
+  {
+   "text": "A star wobbles when a planet goes round it, and this wobble was how the first planet of another Sun-like star was found.",
+   "evidence": "In 1995 Michel Mayor and Didier Queloz measured the star 51 Pegasi moving towards and away from us every 4.2 days. An unseen planet was pulling the star, as the star pulled the planet. They received the Nobel Prize in 2019."
+  },
+  {
+   "text": "Rubbing the same painkiller on the skin of cattle, or swapping it for a different one, breaks the chain that killed the vultures.",
+   "evidence": "Tests on vultures in South Africa and India, led by Gerry Swan and Vibhu Prakash's colleagues in 2006, showed that the painkiller meloxicam does not harm them. It became the replacement for diclofenac in cattle, and counts suggest that the fall in vulture numbers has slowed since the ban."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "An effect can sometimes come before its cause.",
+   "who": "Huw Price, a philosopher, and Ken Wharton, a physicist",
+   "for": "The basic equations of physics work equally well in both directions of time. If the future can influence the past at the smallest scale, some strange results of quantum experiments become easier to explain without faster-than-light effects.",
+   "against": "Nobody has ever sent a message into the past or seen an everyday effect before its cause. Most physicists think the idea adds a deep oddity to avoid another, and see no experiment that requires it.",
+   "status": "minority",
+   "context": "This idea, called retrocausality, is taken seriously by a small group. It is here to show that even 'cause comes first' is questioned."
+  },
+  {
+   "claim": "Some young children remember details of a past life, which supports rebirth.",
+   "who": "Ian Stevenson, a psychiatrist at the University of Virginia, from the 1960s, with many cases from India and Sri Lanka",
+   "for": "Stevenson and his colleagues recorded more than 2,000 cases. In some, a child gave names and details of a person who had died, and families said the details matched before the two families had met.",
+   "against": "Most scientists are not convinced. The cases were collected after the families had talked, memories change in the telling, and they come mostly from places where rebirth is already believed. No way is known for a memory to pass between bodies.",
+   "status": "minority",
+   "context": "This is the main attempt to test one part of the karma idea with evidence. It has not persuaded most researchers."
+  },
+  {
+   "claim": "Nobody should be blamed or punished for anything, because every choice is fully caused.",
+   "who": "Robert Sapolsky, in Determined, 2023",
+   "for": "If a person's act comes from a brain they did not design, in a life they did not choose, then blame is aimed at the wrong target. We do not blame a car with failed brakes. We repair it and keep people safe.",
+   "against": "Philosophers such as Daniel Dennett reply that holding each other responsible is itself one of the causes that help people behave well. Remove it and people act worse, as some experiments suggest.",
+   "status": "debated",
+   "context": "A live argument about what follows for fairness if choices have causes."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "When your palm presses a wall, there are two pushes at the same instant. Is that two things happening, or one thing with two names?",
+   "kind": "deep",
+   "hint": "Try to imagine one push without the other. Then ask what that tells you."
+  },
+  {
+   "q": "If every effect has many causes, and each of those has many causes, where does the chain behind one falling mango begin?",
+   "kind": "deep",
+   "hint": "Follow one cause back three steps and count how many new causes you meet at each step."
+  },
+  {
+   "q": "Your choices have causes: your mood, your memories, what you were taught. Are they still your choices?",
+   "kind": "deep",
+   "hint": "Ask what would make a choice 'yours'. Would a choice with no causes at all be more yours, or less?"
+  },
+  {
+   "q": "If nobody could ever be blamed, because every act has causes, what should a school do when one child hurts another?",
+   "kind": "big",
+   "hint": "Think about what blame is for: making someone suffer, or changing what happens next."
+  },
+  {
+   "q": "Why do people want so much to believe that good things happen to good people and bad things to bad people?",
+   "kind": "big",
+   "hint": "Think about how it feels to believe that suffering can strike anyone for no reason."
+  },
+  {
+   "q": "Is the pot already in the clay?",
+   "kind": "deep",
+   "hint": "Ask what is the same before and after the potter's work, and what is different. Is the difference a thing?"
+  },
+  {
+   "q": "If an atom breaks apart with no cause, is the sentence 'everything has a cause' false, or does it need to be said differently?",
+   "kind": "deep",
+   "hint": "Think about the pile of atoms and the single atom. Which of them follows a rule?"
+  },
+  {
+   "q": "A kind act towards a cow ended up harming vultures, dogs and people. Can anyone ever know all the effects of what they do?",
+   "kind": "big",
+   "hint": "If the answer is no, think about what a careful person should do anyway."
+  },
+  {
+   "q": "A crow, a bacterium and you all choose. Is it the same kind of choosing?",
+   "kind": "big",
+   "hint": "List what each one senses and what each one can do next. Then ask what is added, if anything, in your case."
+  }
+ ],
+ "story": {
+  "title": "Who Broke the Paanai?",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Manamadurai, Tamil Nadu, a town known for its clay pots. All the people are imagined. What is real: a hairline crack from firing can take water for years before a pot fails, potters grind old fired pots into grit called grog and mix it into fresh clay, and a ball and a shelf push each other equally when they meet. Kamala paati's view of karma is one of several views in this lesson, and Thenmozhi's doubt is another.",
+  "text": [
+   "The crash came in the middle of a power cut, so everybody on the lane heard it.",
+   "Anbu, who was eight, stood frozen in the front room with his hand still out. His rubber ball was rolling under the bench. On the floor lay Kamala paati's water paanai in eleven pieces, and the water was running towards the door.",
+   "'I broke it,' said Anbu. His voice shook.",
+   "Thenmozhi, who was ten and lived next door, had come running. She looked at the pieces and at the shelf, which was hanging by one corner. 'Wait,' she said. 'Tell me exactly what happened.'",
+   "'I threw the ball at the wall. It hit the shelf. The shelf tipped, and the pot fell.'",
+   "'The ball hit the shelf,' said Thenmozhi, 'and the shelf hit the ball. That is why the ball came back to you. Both got pushed.' She took a pencil from behind her ear and wrote on the back of a calendar page: 1. Anbu's throw.",
+   "Zeenath aunty came in from across the lane. She mended furniture for half the town. She took one look at the shelf and groaned. 'That bracket has been loose since Pongal. Kamala amma asked me twice. A good bracket would have laughed at a rubber ball. Write me down.'",
+   "Thenmozhi wrote: 2. Loose bracket.",
+   "Kamala paati came slowly from the back with a cloth for the water. She was not angry. 'I put the pot at the very edge,' she said. 'The middle was full of pickle jars. Write that.' She wiped the floor. 'And child, do not look so stricken. Everything that is made has its day. It was this pot's time. And what a person throws comes back to them. That is karma.'",
+   "Thenmozhi stopped writing. 'Paati, the pot did nothing bad.'",
+   "'Karma only means doing,' said Kamala paati. 'I say that doing has results. Is that not what your list says?'",
+   "Thenmozhi thought it was and was not, and wrote: 3. Pot at the edge. She did not write karma. She did not cross anything out either.",
+   "'Why were you playing inside?' she asked Anbu.",
+   "'Power cut. Rain.' She wrote: 4. No current, so no fan, so we stayed in. 5. Rain.",
+   "Then Selvi akka arrived. Selvi akka was the potter who had made the paanai, two summers ago. She squatted and turned the pieces over one by one. She held up the biggest piece.",
+   "'Look at the edge here. See this dark line, like a hair? The rest of the break is clean and red. This line is stained. Water has been going into it for a long time. This crack began in my kiln. I fired that batch too fast, because a wedding order was waiting.' She set the piece down. 'This pot has been breaking for two years. Your ball only finished the job.'",
+   "Thenmozhi wrote: 6. Old crack from the kiln. 7. A wedding order. She looked at her list. 'If I take away any one of these, the pot is still on the shelf.'",
+   "'So it is not my fault?' said Anbu.",
+   "Nobody answered at once.",
+   "'Read me your list,' said Selvi akka. Thenmozhi read all seven. 'Now each of you,' said Selvi akka, 'put a finger on the one you can do differently tomorrow.'",
+   "Zeenath aunty put her finger on the bracket. Kamala paati put hers on the edge of the shelf. Selvi akka touched the kiln. Anbu looked for a while. The rain was not his, and the current was not his. He put his finger on number 1.",
+   "'Four fingers,' said Thenmozhi. 'For one pot.'",
+   "Selvi akka gathered the pieces into her sari end. 'I will pound these into grit and mix them into Thursday's clay. Old pot makes new pot stronger. That has been so since my grandmother's grandmother.'",
+   "Thenmozhi watched her go. Then she added one more line at the bottom of the calendar page: 8. This pot was made with an older pot inside it. She wondered how far back that line went."
+  ],
+  "epiphany": "The pot fell because seven things were true together, and no one of them was 'the' cause. When each person was asked which cause they could change, each found a different one, and each answer was right. The cause a person names depends on what they can do about it.",
+  "ask": [
+   "Anbu asked if it was his fault, and nobody answered. What would you have said to him?",
+   "Kamala paati and Thenmozhi did not agree about karma, and neither tried to win. What did each of them mean?",
+   "The broken pot goes into the next pot. Is the old pot a cause of the new one, or part of it, or both?"
+  ],
+  "art": [
+   "A front room during rain with a clay water pot in pieces on the floor, a shelf hanging by one corner, a rubber ball under a bench and a boy with his hand still out.",
+   "A potter woman holding up a large piece of pot and pointing to a thin dark line along its broken edge.",
+   "Four fingers of four different people each resting on a different line of a pencil list written on the back of a calendar page."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For about 2,000 years, most scholars who followed the Greek thinker Aristotle held that force goes one way: a mover acts, and the moved thing only receives. This fitted what people saw. The bullock pulls, and the cart follows. In India, Kanada's Vaisheshika Sutra, more than 2,000 years old, had already tied motion to causes and said that without a cause there is no effect. In 1668 and 1669 John Wallis, Christopher Wren and Christiaan Huygens each sent the Royal Society in London their rules for how balls bounce off each other. Isaac Newton built on them. He hung balls of wool, steel, cork and glass on long threads and let them collide. Each time, what one ball lost in motion the other gained. He floated a magnet and a piece of iron on water in separate dishes. They drifted together and stopped. Had one pulled harder, the pair would have sailed off. In 1687 he printed the rule as his third law. Émilie du Châtelet translated and explained his book in French, and her version, printed in 1759, carried the ideas across Europe.",
+  "who": "Kanada, Aristotle, John Wallis, Christopher Wren, Christiaan Huygens, Isaac Newton, Émilie du Châtelet",
+  "when": "About the 4th century BCE to 1759 CE",
+  "wrong_idea": "A force goes one way only, from the thing that pushes to the thing that is pushed."
+ },
+ "roots": {
+  "context": "You have measured a pull and its equal pull back, and followed causes through chains, loops, chance and choice. Now we ask what this shows about the line we draw between the one who acts and the one acted on.",
+  "deep_truth": {
+   "truth": "You pulled the rubber band, and the door handle pulled back. Both bands stretched by the same amount. You could not make your pull any bigger than the handle's pull, however you tried. So the pull did not belong to you. A pull is one thing shared by two, and we usually name it from one side only.",
+   "habit": "We say 'I pulled the door' and sort the world into doers and things done to. The sentence has a subject and an object, so we assume the event has them too. The two bands show one stretch shared equally, with no doer's side and receiver's side.",
+   "evidence": "In the Two Rubber Bands Test, the band on the hand and the band on the handle measured the same length at every pull, gentle or hard, and stayed the same when two people pulled against each other."
+  },
+  "three": {
+   "who_am_i": "Every time you act, something acts on you in that same moment. The floor you walk on is pushing you along. So you are never only a doer standing apart. You are one side of each meeting you take part in.",
+   "what_is_life": "A living being chooses, and each choice enters a web of causes that loops back. The crow, the bacterium and you all change the world and are changed by it in the same act. Being alive means being inside the web, as one of the causes.",
+   "what_is_this_world": "No force in the world has only one end. No effect has only one cause. Follow any event back and it spreads into everything else. The world is less like a row of separate things bumping each other and more like one cloth, where a tug anywhere is felt along every thread."
+  },
+  "thread": "The rubber bands give a small, exact fact: a pull cannot be owned by one side. The mango and the broken pot give a wider one: no effect has a single cause. Put together, they loosen the picture of a world made of separate actors. What we call 'my action' is the place where a great many causes pass through a chooser. That does not make choosing unreal. It makes the chooser part of something larger. Consciousness is the ground of that larger whole, and each being who chooses is that ground acting at one place. Many scientists stop before this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Chandogya Upanishad 6.1.4",
+    "teaching": "By knowing one lump of clay, all that is made of clay is known. The different shapes are names given in speech. The clay is what is real.",
+    "link": "The teacher uses the potter's cause and effect to say that the effect is the cause in a new form. The lesson's Samkhya and Nyaya card shows that Indian schools argued about exactly this, and the argument is not over."
+   },
+   {
+    "source": "Samyutta Nikaya, chapter 12, the Buddha's sayings on dependent arising",
+    "teaching": "When this is, that is. From the arising of this, that arises. When this is not, that is not. From the ending of this, that ends.",
+    "link": "This is close to the test for a cause in this lesson: take the thing away and see if the effect goes too. The Buddha applied it to everything, including the self."
+   },
+   {
+    "source": "Bhagavad Gita 2.47",
+    "teaching": "You have a right to your action, and never to its fruits. Do not let the fruit be your reason for acting, and do not cling to doing nothing.",
+    "link": "The vulture story shows that the results of an act travel further than anyone can see. The verse draws a way of living from that: put your care into the act, which is yours, and not into the outcome, which has many other causes."
+   }
+  ],
+  "science": [
+   {
+    "text": "Every force between two bodies comes as an equal and opposite pair acting at the same instant.",
+    "status": "settled"
+   },
+   {
+    "text": "What causation is, and whether it belongs to the world or to the way minds describe the world, is not agreed.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "The Charvaka thinkers of ancient India, and many physicalist philosophers today",
+   "view": "There are only bodies and their natures. Fire is hot and water is cool because that is what they are. No unseen web, ground or moral order lies behind events. A person is one such body, and a choice is what a brain does."
+  },
+  "practice": {
+   "title": "Two palms",
+   "mins": 2,
+   "say": "Press your palms together in front of your chest. Push gently. Feel the right hand pushing the left. Now, without changing anything, feel the left hand pushing the right. Go back and forth a few times. Then stop choosing a side and just feel the one pressing between them. Breathe in and out three times, and let your hands rest.",
+   "kid": "Press your palms together. Feel the right hand push. Now feel the left hand push. Nothing changed, only what you noticed. Now feel one pressing between both hands. Take three slow breaths and rest."
+  },
+  "ask": [
+   "When you pulled the band and the handle pulled back, where exactly was the pull?",
+   "Think of something you did today. How many other causes had to be in place for you to do it?",
+   "If no cause stands alone, does anything stand alone?"
+  ],
+  "art": "Two hands pressed together, with faint threads spreading from them to a mango tree, a pot, a vulture and the Moon."
+ },
+ "open_questions": [
+  {
+   "q": "Do some events, such as one atom breaking apart, truly have no cause?",
+   "why_open": "The standard theory gives only odds, and experiments have ruled out the simplest kinds of hidden cause. Theories with other kinds of hidden cause still fit every result, and no experiment yet tells them apart."
+  },
+  {
+   "q": "How is the feeling of choosing connected to what the brain's cells do?",
+   "why_open": "Laboratories can find brain activity that goes with a choice. They cannot yet say if the activity is the choice, comes before it, or is only preparation. Nobody knows how any feeling arises from cells."
+  },
+  {
+   "q": "Why do causes come before effects, when the basic equations of physics work the same both ways in time?",
+   "why_open": "Many physicists think the answer lies in how orderly the universe was at its start. Why it began that way is unknown."
+  },
+  {
+   "q": "Is 'cause' part of the world, or a tool that minds use to deal with the world?",
+   "why_open": "Hume, Russell, the Nyaya thinkers and modern scientists give different answers. No observation has been found that would settle it, since both sides agree on everything that can be observed."
+  }
+ ],
+ "sources": {
+  "founder": [],
+  "science": [
+   "Isaac Newton, Philosophiae Naturalis Principia Mathematica, 1687, laws of motion and the scholium that follows them",
+   "Émilie du Châtelet, Principes mathématiques de la philosophie naturelle, 1759",
+   "Ernst Mach, The Science of Mechanics, 1883",
+   "John Stuart Mill, A System of Logic, 1843",
+   "J. L. Mackie, 'Causes and Conditions', American Philosophical Quarterly, 1965",
+   "Judea Pearl, Causality, 2000",
+   "David Hume, An Enquiry Concerning Human Understanding, 1748",
+   "Bertrand Russell, 'On the Notion of Cause', Proceedings of the Aristotelian Society, 1913",
+   "J. Lindsay Oaks and others, 'Diclofenac residues as the cause of vulture population decline in Pakistan', Nature, 2004",
+   "Vibhu Prakash and others, 'Catastrophic collapse of Indian white-backed and long-billed vulture populations', Biological Conservation, 2003",
+   "Gerry Swan and others, 'Removing the threat of diclofenac to critically endangered Asian vultures', PLoS Biology, 2006",
+   "Eyal Frank and Anant Sudarshan, 'The Social Costs of Keystone Species Collapse: Evidence from the Decline of Vultures in India', American Economic Review, 2024",
+   "Benjamin Libet and others, 'Time of conscious intention to act in relation to onset of cerebral activity', Brain, 1983",
+   "Aaron Schurger, Jacobo Sitt and Stanislas Dehaene, 'An accumulator model for spontaneous neural activity prior to self-initiated movement', PNAS, 2012",
+   "Alexander Maye, Björn Brembs and others, 'Order in spontaneous behavior', PLoS ONE, 2007",
+   "Robert Sapolsky, Determined, 2023, and Daniel Dennett, Freedom Evolves, 2003",
+   "Melvin Lerner and Carolyn Simmons, 'Observer's reaction to the innocent victim', Journal of Personality and Social Psychology, 1966",
+   "B. R. Ambedkar, The Buddha and His Dhamma, 1957",
+   "Ishvarakrishna, Samkhya Karika, verse 9, and Kanada, Vaisheshika Sutra 1.2.1",
+   "Michel Mayor and Didier Queloz, 'A Jupiter-mass companion to a solar-type star', Nature, 1995",
+   "Ian Stevenson, Twenty Cases Suggestive of Reincarnation, 1966"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. Written on paper, not tried at home. The main investigation needs two rubber bands of the same kind and size, a ruler, a door handle or a table leg, and a second person. Link the two bands by looping one through the other. Stretch gently, never to more than about twice the resting length, and keep faces away from the line of the bands, because a band can snap. The bands should usually stretch equally at every pull. If they do not, the bands differ: swap their places, and the longer stretch should follow the band, not the puller. The roots deep truth depends on this equal stretch. A balloon let go untied can be a second, quick test for the rocket card. Small rubber bands and balloons are a choking risk for children under 5. Karma is taught as an idea people hold: no quiz item should mark a view of karma right or wrong, and none should ask a child about their own family's beliefs.",
+  "main_investigation": "The Two Rubber Bands Test. Two linked rubber bands, one end on a door handle and the other in the child's hand. The child first predicts who pulls harder, the hand or the handle. Then the family measures the length of each band at a gentle pull, a medium pull and a firm pull, and again with two people pulling against each other, one trying to 'pull harder'. Both bands should measure the same each time.",
+  "verify": [
+   "Home trial of the Two Rubber Bands Test: do two ordinary same-size bands stretch equally enough for a child's ruler to show it, and is the swap check clear?",
+   "Newton's scholium: collisions of balls of wool, steel, cork and glass, and the floating magnet and iron.",
+   "Wallis, Wren and Huygens sent collision rules to the Royal Society in 1668 and 1669. Du Châtelet's translation printed in 1759.",
+   "The 1920 newspaper editorial about Goddard and the 1969 correction (The New York Times).",
+   "LVM3 lift-off mass of about 640 tonnes, Chandrayaan-3 launch date, and Ritu Karidhal Srivastava as mission director of Chandrayaan-2.",
+   "Vultures: more than 95 in 100 lost within about fifteen years, Vibhu Prakash's counts, Oaks 2004, India's ban in 2006, the link to dogs and rabies, the Pinjore breeding centre, and the meloxicam tests of 2006.",
+   "Sakichi Toyoda as the source of the 'five whys'.",
+   "Libet 1983: the size of the gap (given as about a third of a second) and Schurger's 2012 reading.",
+   "Brembs and colleagues' 2007 fruit fly study, and Martin Heisenberg's view as paraphrased.",
+   "Brihadaranyaka Upanishad 4.4.5, Anguttara Nikaya 6.63, Tattvartha Sutra on karma as fine matter, Samkhya Karika verse 9, Vaisheshika Sutra 1.2.1, Chandogya Upanishad 6.1.4, Bhagavad Gita 2.47, and the 'when this is, that is' line in Samyutta Nikaya chapter 12: each wording needs a reader of the text.",
+   "Ambedkar's and Vivekananda's views of karma as paraphrased. Melvin Lerner's 1966 finding.",
+   "Mackie 1965, Mill 1843, Hume 1748, Russell 1912, Mach 1883, Pearl 2000, Nancy Cartwright's view.",
+   "Earth and Moon: mass ratio of about 81 and the shared point about 4,700 kilometres from the Earth's centre.",
+   "51 Pegasi: 4.2-day period, 1995, Nobel Prize 2019.",
+   "Ian Stevenson: more than 2,000 cases.",
+   "Manamadurai pottery and the use of grog from old fired pots."
+  ],
+  "flashcard_words": [
+   "cause", "effect", "condition", "fair test", "force", "newton", "push", "pull", "action", "reaction", "Newton's third law", "mass", "kilogram", "interaction", "rocket", "feedback loop", "chain of causes", "root cause", "diclofenac", "vulture", "rabies", "chance", "atom", "choice", "free will", "intention", "karma", "rebirth", "dependent arising", "Samkhya", "Nyaya", "habit", "orbit", "responsible"
+  ]
+ }
+}

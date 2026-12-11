@@ -1,0 +1,723 @@
+{
+ "id": "sci.sky.sun-moon-stars.L4",
+ "title": "Sun, Moon and stars: three sky rhythms that never fit together, and the festivals people built on them",
+ "level": 4,
+ "summary": {
+  "text": "Pongal comes on almost the same date every year, but Eid comes about 11 days earlier each year, and Diwali swings back and forth. Why? In this lesson you count the Moon's months along a year of squares and find that they do not fit. The day, the Moon's month and the year come from three separate movements, and people have joined them in different ways. You will learn to read a festival date as a message about the Sun, the Moon and the stars.",
+  "art": "A night terrace with a thin crescent Moon low in the west after sunset, a row of festival lamps, and a long paper strip of squares with Moon marks on it."
+ },
+ "intro": {
+  "hook": "Ask the people at home: on what date was Diwali last year, and on what date is it this year? Now ask the same about Pongal or Makar Sankranti. One festival moved and the other stayed. Who decides?",
+  "text": "Nobody in an office decides. Festival dates are read from the sky. Some follow the Sun, some follow the Moon, and some wait for both, with a star as well. The trouble is that the Sun's year and the Moon's months do not fit into each other. Today you will find the misfit yourself, with squared paper and a pencil, and then see what people all over the world did about it.",
+  "art": "Two calendar pages side by side, one with Pongal circled on the same date in two years, one with Diwali circled on two different dates."
+ },
+ "outcomes": [
+  "I can name the three rhythms of the sky, the day, the Moon's month and the year, and say which movement makes each one.",
+  "I can count Moon months along a year and show that 12 of them end about 11 days before the year does.",
+  "I can sort festivals into those that follow the Sun, those that follow the Moon, and those that need both.",
+  "I can explain why Eid moves through all the seasons and why Pongal does not.",
+  "I can say what an extra month is and why some calendars add one about every three years.",
+  "I can tell apart a sky practice that has been tested, such as reading tides from the Moon, from a claim that failed its tests.",
+  "I can give two ways that non-human animals use the Sun, Moon or stars."
+ ],
+ "explanations": [
+  {
+   "concept": "The sky keeps three rhythms: the day, the Moon's month and the year",
+   "status": "defined",
+   "definition": "A day is one turn of the Earth. A Moon month is one trip of the Moon round the Earth, from one new Moon to the next. A year is one trip of the Earth round the Sun.",
+   "description": "Three things in the sky repeat, and each repeats at its own pace. The Sun rises, sets and rises again. That is a day, and it comes from the Earth turning once. The Moon grows from a thin curve to a full circle and thins again. That is a Moon month, and it comes from the Moon going once round the Earth. The hot months, the rains and the cool months come round again. That is a year, and it comes from the Earth going once round the Sun. These are three separate movements. Nothing joins them together.",
+   "examples": [
+    "A day is 24 hours from one noon to the next.",
+    "A Moon month is about 29 and a half days from one new Moon to the next.",
+    "A year is about 365 and a quarter days from one hottest season to the next."
+   ],
+   "perspectives": [],
+   "one_view": "The three movements and their lengths are measured and agreed. How people count them differs, and the later cards give those views.",
+   "art": "Three loops drawn side by side: the Earth spinning, the Moon circling the Earth, and the Earth circling the Sun, each labelled with its length.",
+   "context": "This card names the three repeating movements that every calendar and every festival date is built from."
+  },
+  {
+   "concept": "People do not agree on when a day begins",
+   "status": "defined",
+   "definition": "The length of a day is set by the Earth's turn. The moment a day starts is a choice that people make.",
+   "description": "The Earth turns smoothly and gives no signal that says 'a new day starts here'. So people picked a starting point, and they picked different ones. The clock on your wall starts a new date at midnight. A traditional Indian almanac, called a panchang, starts the day at sunrise. The Islamic calendar and the Jewish calendar start the day at sunset. That is why Eid begins in the evening, when the new crescent Moon is seen. Astronomers count days from noon. All of them count the same turning Earth.",
+   "examples": [
+    "A baby born at 3 in the morning has one birthday by the wall calendar and the day before by a panchang, because sunrise had not yet come.",
+    "The first fast of Ramzan is kept on the day after the evening on which the crescent is seen, because that evening already belongs to the new day."
+   ],
+   "perspectives": [
+    {
+     "who": "Makers of the panchang, the traditional Indian almanac",
+     "explanation": "The day starts at sunrise, because that is when the Sun, which makes the day, appears."
+    },
+    {
+     "who": "The Islamic and Jewish calendars",
+     "explanation": "The day starts at sunset. A month begins with the new crescent, and the crescent can be seen only in the evening, so the evening comes first."
+    },
+    {
+     "who": "Railways, courts and phones across the world",
+     "explanation": "The day starts at midnight, when most people are asleep, so that the date does not change in the middle of the working day."
+    }
+   ],
+   "art": "One turning Earth with three little flags on it: sunrise, sunset and midnight, each marked 'day starts here' by a different group of people.",
+   "context": "This card shows that even the simplest sky rhythm, the day, needs a starting point chosen by people."
+  },
+  {
+   "concept": "Through the year the Sun rises at a different place on the horizon",
+   "status": "defined",
+   "definition": "The Sun rises exactly in the east on only two days of the year. For six months its rising point moves north, and for six months it moves south.",
+   "description": "Many people say the Sun rises in the east. It does so exactly on only two days, near 21 March and 23 September. From late December to late June the rising point slides north along the horizon. This northward half is called Uttarayana. From late June to late December it slides back south, and this half is called Dakshinayana. The days on which the Sun turns round are called solstices. The Sun's noon height changes too, so shadows at noon are short in summer and long in winter. Never look at the Sun to check this. Watch a shadow instead.",
+   "examples": [
+    "In Chennai the Sun rises about 24 degrees north of east in June and about 24 degrees south of east in December. That is a wide swing, about a quarter of the way from east towards north or south.",
+    "In Chennai the longest day is about one and a half hours longer than the shortest. In Srinagar the difference is about four and a half hours.",
+    "Mark the edge of a window's morning shadow on the wall with a bit of tape once a week. The mark creeps sideways as the weeks pass."
+   ],
+   "perspectives": [],
+   "one_view": "The yearly swing of the sunrise point is measured the same way everywhere. Its cause is the tilt of the Earth, which is not in dispute.",
+   "art": "A horizon with three sunrise points marked June, March and September, and December, and a child marking a window shadow on a wall with tape.",
+   "context": "This card shows how the year can be read from the Sun's rising point and from shadows, without ever looking at the Sun."
+  },
+  {
+   "concept": "The year is not a whole number of days, so calendars need leap days",
+   "status": "defined",
+   "definition": "One year, from one March equinox to the next, lasts about 365 days, 5 hours and 49 minutes.",
+   "description": "The Earth does not finish its trip round the Sun on a stroke of midnight. The trip takes about 365 days and nearly 6 hours more. A calendar of 365 days is therefore short by about a quarter of a day each year. In four years the shortfall is about one day, so every fourth year gets a 29th of February. Even that is slightly too much. So the calendar used worldwide skips the leap day in century years such as 1900, unless the year divides by 400, as 2000 did. Here is the first misfit: days do not fit evenly into a year.",
+   "examples": [
+    "In 1582 CE the calendar of Europe had slipped 10 days against the seasons. That October, the day after the 4th was called the 15th.",
+    "The Tamil and Malayalam solar calendars handle the same misfit in another way. Each month starts when the Sun enters a new star sign, so months are 29 to 32 days long."
+   ],
+   "perspectives": [],
+   "one_view": "The length of the year has been measured to a fraction of a second, and the leap-day rule follows from it.",
+   "art": "A circle track for the Earth round the Sun with a finish line, and the Earth crossing it a quarter turn past midnight.",
+   "context": "This card shows the first misfit between sky rhythms: a year is about 365 and a quarter days, never a whole number."
+  },
+  {
+   "concept": "The Moon's month runs from new Moon to new Moon in about 29 and a half days",
+   "status": "defined",
+   "definition": "A Moon month, or lunar month, is the time from one new Moon to the next. It lasts about 29.5 days.",
+   "description": "The Moon's lit shape goes through one full round in about 29 and a half days. Indian calendars split this round into two halves. The bright half, Shukla paksha, runs from the new Moon, called Amavasya, to the full Moon, called Purnima. The dark half, Krishna paksha, runs from full back to new. Each half has 15 steps called tithis. A tithi is one-thirtieth of the Moon's round, a little shorter than a day. Many festivals are named by their tithi. Because a Moon month is 29 and a half days, calendars make months of 29 and 30 days in turn.",
+   "examples": [
+    "Ganesh Chaturthi is on the fourth tithi of the bright half. Chaturthi means fourth.",
+    "Buddha Purnima, Guru Purnima and Holi all fall on a full Moon.",
+    "Diwali falls on an Amavasya, the darkest night of the Moon month, which is one reason lamps are lit."
+   ],
+   "perspectives": [],
+   "one_view": "The length of the Moon's round of shapes is measured and agreed. Where a month should start is a choice, and that comes in a later card.",
+   "art": "A ring of 30 small Moons from new to full and back, the bright half shaded gold and the dark half shaded blue, with tithi numbers.",
+   "context": "This card gives the length of the Moon's month and the Indian way of counting its 30 steps."
+  },
+  {
+   "concept": "The Moon rises about 50 minutes later each day, so it is often in the daytime sky",
+   "status": "defined",
+   "definition": "Each day the Moon moves on a little in its trip round the Earth, so the turning Earth needs about 50 extra minutes to bring it into view again.",
+   "description": "Many people think the Moon belongs to the night. But the Moon rises about 50 minutes later every day, so its rising time goes right round the clock in one Moon month. A full Moon rises around sunset and stays up all night. A week later the half Moon rises around midnight and is still high in the morning sky. A thin new crescent is up almost all day, close to the Sun, and shows only for a short while after sunset. So the Moon spends about half its time in the daytime sky.",
+   "examples": [
+    "About a week after a full Moon, look west in the morning on the way to school. A pale half Moon is often there.",
+    "The crescent that starts Eid sets less than an hour after the Sun, which is why people must look quickly and carefully."
+   ],
+   "perspectives": [],
+   "one_view": "The daily delay of moonrise follows from the Moon's measured movement, and anyone can check it over a week.",
+   "art": "A clock face with moonrise times marked for new, half, full and half Moon, and a pale half Moon in a blue morning sky above a school gate.",
+   "context": "This card shows why the Moon is not only a night object, and why a new crescent is so hard to catch."
+  },
+  {
+   "concept": "The Moon has a second, shorter month measured against the stars: the 27 nakshatras",
+   "status": "defined",
+   "definition": "The Moon returns to the same stars in about 27.3 days. It returns to the same shape in about 29.5 days. These are two different months.",
+   "description": "Watch which stars the Moon sits near, and you find it moves past new stars every night. Indian sky-watchers divided the Moon's path into 27 parts called nakshatras, one for each night. The Moon comes back to the same nakshatra in about 27 and a third days. Yet the shapes take 29 and a half days to repeat. Why two answers? While the Moon goes round, the Earth also moves on round the Sun. So the Moon must travel about two more days to line up with the Sun again and be new. Which is the real month? Both are real. Each answers a different question.",
+   "examples": [
+    "A birth star in many Indian families is the nakshatra the Moon was in on the day of birth.",
+    "The Chinese and Arab sky-watchers made their own lists of 28 Moon stations for the same purpose."
+   ],
+   "perspectives": [
+    {
+     "who": "Makers of Moon calendars, such as the Islamic calendar",
+     "explanation": "The month is the round of shapes, 29 or 30 days, because a shape is what everyone can see."
+    },
+    {
+     "who": "Indian nakshatra tradition",
+     "explanation": "The Moon's place among the stars matters as well, so each day is named by its nakshatra, and that round takes about 27 days."
+    }
+   ],
+   "art": "The Moon's path as a ring of 27 star groups, with the Earth having moved a short way along its own path so that the Moon needs extra steps to line up with the Sun again.",
+   "context": "This card shows that 'one month' has two honest meanings, depending on whether you compare the Moon with the Sun or with the stars."
+  },
+  {
+   "concept": "The stars are a yearly calendar, and they are in the sky by day as well",
+   "status": "defined",
+   "definition": "Each star rises about 4 minutes earlier every night. After one year it rises at the same time again.",
+   "description": "The stars do not vanish in the morning. The bright sky hides them. As the Earth goes round the Sun, the night side of the Earth faces a different part of space each month. So the evening stars of January are not the evening stars of July. Each star rises about 4 minutes earlier each night, which adds up to 2 hours a month and a full day in a year. Seen from the Earth, the Sun seems to pass in front of 12 star groups in a year. Indian calendars call these the 12 rashis. A solar month is the time the Sun spends in one rashi.",
+   "examples": [
+    "Orion is high in the evening sky in January and February. By June the Sun is in that part of the sky, so Orion is up only in daytime and cannot be seen.",
+    "During a total solar eclipse the sky darkens for a few minutes and bright stars and planets appear in the daytime. Never look at the Sun to see this without proper eclipse viewers and a grown-up."
+   ],
+   "perspectives": [],
+   "one_view": "The yearly shift of the stars is measured and follows from the Earth's trip round the Sun.",
+   "art": "The Earth at two places on its path round the Sun, with the night side facing different star groups in January and in July.",
+   "context": "This card shows how the stars mark the year, which is the third rhythm that festivals use."
+  },
+  {
+   "concept": "The big misfit: 12 Moon months are about 11 days shorter than a year",
+   "status": "defined",
+   "definition": "Twelve Moon months last about 354 days. A year lasts about 365 days. The gap is about 11 days.",
+   "description": "Now put the Moon and the Sun on one line. Twelve Moon months of 29 and a half days make 354 days. The year of the seasons is 365 days. So a calendar that follows the Moon finishes its 12 months about 11 days too soon. Next year the gap is 22 days. In the third year it is 33 days, which is more than a whole Moon month. There is no number of Moon months that fits exactly into one year. Every people who watched both the Moon and the seasons ran into this, and each had to decide what to do. There are three main answers.",
+   "examples": [
+    "12 Moon months: 6 months of 30 days and 6 months of 29 days make 354 days.",
+    "3 years are 1,095 days. 36 Moon months are 1,062 days. The 33 days left over hold one more Moon month, the 37th."
+   ],
+   "perspectives": [],
+   "one_view": "The gap of about 11 days is plain arithmetic on two measured lengths. The disagreement is about what to do with it.",
+   "art": "A long strip of 365 squares for the year, with 12 coloured Moon months laid along it and 11 empty squares left at the end.",
+   "context": "This card states the misfit between the Moon's months and the Sun's year that every calendar has to deal with."
+  },
+  {
+   "concept": "Answer one: follow only the Moon, and let festivals travel through the seasons",
+   "status": "defined",
+   "definition": "A lunar calendar has 12 Moon months and adds no extra month. Its year is 354 or 355 days long.",
+   "description": "The Islamic calendar, called the Hijri calendar, keeps strictly to the Moon. Its year is 12 Moon months and nothing is added. So each of its months comes about 11 days earlier in the seasons every year. The month of Ramzan, in which many Muslims fast from dawn to sunset, slides through the whole year in about 33 years. A person may fast in the short cool days of December as a child and in the long hot days of June as an adult. Many Muslims see this as fair, since no part of the world gets the easy season for ever.",
+   "examples": [
+    "Eid at the end of Ramzan fell in early November in 2005, in mid-July in 2015 and at the end of March in 2025.",
+    "In about 33 years the Hijri calendar counts one more year than the calendar on your wall."
+   ],
+   "perspectives": [
+    {
+     "who": "The Hijri calendar, used by Muslims since the 7th century CE",
+     "explanation": "The Moon alone sets the months. A calendar that anyone can read from the sky with their own eyes needs no experts to add months."
+    },
+    {
+     "who": "Farmers in many lands",
+     "explanation": "Sowing and harvest follow the seasons. A calendar that drifts through the seasons cannot say when to sow, so farming people kept a Sun or star calendar beside the Moon one."
+    }
+   ],
+   "art": "A year wheel with the four seasons, and a small crescent marked 'Ramzan' stepping backwards round the wheel, 11 days at a time.",
+   "context": "This card explains why Ramzan and Eid come about 11 days earlier every year."
+  },
+  {
+   "concept": "Answer two: follow only the Sun, so festivals keep their season",
+   "status": "defined",
+   "definition": "A solar calendar is built on the year of the Sun. Its months are not tied to the Moon's shapes.",
+   "description": "Other calendars follow the Sun and let the Moon go its own way. The Tamil calendar, the Malayalam calendar, the Bengali calendar and the calendar on your wall all do this. Their festivals stay in one season and on nearly one date. Pongal and Makar Sankranti come when the Sun enters the rashi called Makara, on 14 or 15 January. Puthandu in Tamil Nadu, Vishu in Kerala, Baisakhi in Punjab, Bohag Bihu in Assam and Pohela Boishakh in Bengal all come within a day or two of 14 April. They mark the Sun entering the rashi called Mesha. On these days the Moon can be any shape.",
+   "examples": [
+    "Look at Pongal over five years of calendars. The date hardly moves, and the Moon's shape on that night is different each year.",
+    "Christmas is fixed on 25 December in the solar calendar, close to the December solstice."
+   ],
+   "perspectives": [],
+   "one_view": "Which festivals follow the Sun is a matter of record in each calendar.",
+   "art": "A map of India with Pongal, Vishu, Baisakhi, Bohag Bihu and Pohela Boishakh pinned to their regions, each joined by a thread to one small Sun.",
+   "context": "This card explains why harvest and new-year festivals such as Pongal and Vishu keep almost the same date each year."
+  },
+  {
+   "concept": "Answer three: follow the Moon, and add an extra month to stay with the Sun",
+   "status": "defined",
+   "definition": "A lunisolar calendar counts Moon months and adds a thirteenth month about every three years, so that its festivals stay in their season.",
+   "description": "The third answer keeps both. Months follow the Moon, so festivals keep their Moon shape. When the 11-day gap has grown to about a month, a whole extra month is added. In Indian calendars this is called adhika masa, and it comes about once in 32 or 33 months. That is why Diwali, Holi, Ugadi and Dasara swing by up to four weeks but never leave their season. The Chinese, Jewish and Tibetan calendars add months in a similar way. An old rule helps: 19 years hold almost exactly 235 Moon months. So 7 extra months in every 19 years keep the Moon and the Sun together.",
+   "examples": [
+    "Diwali can fall anywhere from mid-October to mid-November.",
+    "Chinese New Year falls between 21 January and 20 February.",
+    "Your birthday by tithi and your birthday by date come close together again every 19 years."
+   ],
+   "perspectives": [
+    {
+     "who": "The Rig Veda, hymn 1.25, verse 8",
+     "explanation": "The hymn speaks of one who knows the twelve months and also the month that is born beside them. Scholars read this as an extra month, so the misfit was known in India more than 3,000 years ago."
+    },
+    {
+     "who": "Babylonian sky-watchers, by about 500 BCE, and Meton of Athens in 432 BCE",
+     "explanation": "They used the rule of 19 years and 235 Moon months to decide when to add months."
+    },
+    {
+     "who": "Lagadha, in the Vedanga Jyotisha, composed more than 2,000 years ago",
+     "explanation": "This Indian text uses a cycle of 5 years holding 62 Moon months, which means 2 extra months in every 5 years. It is simpler than the 19-year rule and drifts sooner."
+    }
+   ],
+   "art": "A row of three years, each with 12 Moon months, and a thirteenth month in a different colour slotted into the third year to close the gap.",
+   "context": "This card explains the extra month that keeps Diwali, Ugadi and Chinese New Year in their seasons."
+  },
+  {
+   "concept": "Some festivals wait for the Sun, the Moon and a star together",
+   "status": "defined",
+   "definition": "A festival date can be a rule with two or three sky conditions that must all be true on the same day.",
+   "description": "Now you can read harder dates. Onam's main day comes in the Malayalam solar month of Chingam, on the day the Moon is in the nakshatra called Thiruvonam. So Onam needs the Sun in one place and the Moon in another. Karthigai Deepam in Tamil Nadu comes in the solar month of Karthigai, on the full Moon night. On that night the Moon stands near the little star cluster called Krittika. Easter, kept by Christians, is the first Sunday after the first full Moon on or after 21 March. That rule uses the Sun, the Moon and the seven-day week.",
+   "examples": [
+    "Onam can fall from late August to mid-September, because the Moon reaches Thiruvonam on a different date of Chingam each year.",
+    "Easter can fall on any date from 22 March to 25 April."
+   ],
+   "perspectives": [],
+   "one_view": "These date rules are written down by the communities that keep the festivals.",
+   "art": "A lock with three dials marked Sun, Moon and star, opening on the day all three line up, with an Onam flower carpet behind it.",
+   "context": "This card shows how one festival date can combine the Sun's month, the Moon's shape and a star."
+  },
+  {
+   "concept": "See the Moon or calculate it? People still disagree about when a month begins",
+   "status": "debated",
+   "definition": "A Moon month can begin when the thin crescent is actually seen, or when calculation says the Moon has passed the Sun.",
+   "description": "Astronomers can work out the Moon's place to the second, years ahead. Seeing the first crescent is harder to predict. The crescent is thin and low, and sets soon after the Sun. Usually the Moon must be about 15 to 24 hours past new before a sharp eye can find it. Haze or cloud can hide it. So one town may see the crescent while another, with cloud, does not, and Eid can fall on two different days in two places. In some years Kerala has kept Eid a day before Delhi. Always wait until the Sun has fully set before looking for a crescent.",
+   "examples": [
+    "Moon-sighting committees in Indian cities gather reports from people who say they saw the crescent, and then announce the date.",
+    "The Indian panchang uses calculation for its months, and has done so for many centuries."
+   ],
+   "perspectives": [
+    {
+     "who": "Muslim scholars and communities who hold to sighting with the eye",
+     "explanation": "The month begins when people see the crescent. This keeps the calendar in everyone's own hands and eyes, and it is the practice handed down from the Prophet's time."
+    },
+    {
+     "who": "Muslim scholars and councils who use calculation, as in Turkey and parts of North America",
+     "explanation": "Calculation is now exact. A date known years ahead lets families, schools and workplaces plan, and it keeps everyone on the same day."
+    },
+    {
+     "who": "Astronomers who study crescent sighting",
+     "explanation": "The Moon's place is certain. Whether a human eye will pick out a very young crescent depends on the air and the eye, so they can give only a chance, not a promise."
+    }
+   ],
+   "art": "Two rooftops under one sky, one with clear air and people pointing at a thin crescent, one under cloud with people waiting, and a phone showing a calculated Moon.",
+   "context": "This card explains why Eid is sometimes kept on different days in different places, and gives the views on seeing against calculating."
+  },
+  {
+   "concept": "The Moon's rhythm can be read in the sea: tides",
+   "status": "defined",
+   "definition": "A tide is the rise and fall of the sea, caused mainly by the Moon's gravity, with a smaller share from the Sun's.",
+   "description": "People by the sea have a Moon calendar that needs no sky. The Moon's gravity pulls the oceans into two bulges, and the turning Earth carries each coast through both. So most coasts get two high tides and two low tides in about 24 hours and 50 minutes. Those 50 minutes are the same daily delay as moonrise. At new Moon and full Moon the Sun and the Moon pull along one line, and the tides are strongest. These are called spring tides. At half Moon the tides are weakest. Fishing communities plan their days by this.",
+   "examples": [
+    "On the mudflats of the Gulf of Khambhat in Gujarat the sea level can change by about 10 metres between low and high tide.",
+    "At Chennai's Marina Beach the tide changes the sea level by only about 1 metre, so few visitors notice it."
+   ],
+   "perspectives": [],
+   "one_view": "The link between the Moon and the tides is measured daily at every port, and tide tables are printed years ahead from it.",
+   "art": "A harbour drawn twice, at high tide with boats afloat and at low tide with boats on mud, with the Moon's shape shown above each.",
+   "context": "This card shows a tested sky practice: fishing people reading the Moon's month from the tides."
+  },
+  {
+   "concept": "Farmers and travellers read the sky as a working tool",
+   "status": "defined",
+   "definition": "A sky practice is a way of using the Sun, Moon or stars to decide when or where to do something.",
+   "description": "Festivals are one use of the sky. Work is another. Farmers in Kerala divide the year into 27 parts called njattuvela, each about 13 or 14 days, named after the nakshatra the Sun is in. Thiruvathira njattuvela starts around 21 June, in the rains, and is the traditional time to plant pepper vines. Sailors of the Pacific islands steered canoes across thousands of kilometres of open sea by the points where known stars rise and set. Aboriginal peoples of Australia see an emu in the dark lanes of the Milky Way. When the emu shape stands a certain way in the evening sky, emus are laying their eggs.",
+   "examples": [
+    "Sawai Jai Singh II built the Jantar Mantar in Jaipur, finished about 1734 CE. Its largest sundial is about 27 metres tall and shows the time from a shadow.",
+    "Before clocks, many Indian homes used the length of a person's own shadow to tell the time of day."
+   ],
+   "perspectives": [
+    {
+     "who": "Kerala's farming tradition of njattuvela",
+     "explanation": "The Sun's place among the stars tells the season of rain more steadily than any single day's weather, so planting is timed by it."
+    },
+    {
+     "who": "The India Meteorological Department and crop scientists",
+     "explanation": "The monsoon's arrival shifts from year to year and the climate is changing, so star dates are a guide to the usual season and forecasts are needed for the real one."
+    }
+   ],
+   "art": "A split picture: a Kerala farmer planting a pepper vine in rain under a small star chart, and a Pacific canoe steering towards a star rising at the horizon.",
+   "context": "This card gives sky practices used for farming and travel, in Kerala, the Pacific and Australia."
+  },
+  {
+   "concept": "Non-human animals keep time and find their way by the Sun, Moon and stars",
+   "status": "defined",
+   "definition": "Many living beings sense the light of the Sun, Moon or stars and use it to time what they do or to steer.",
+   "description": "People are not the only animals who read the sky. Corals on the Great Barrier Reef of Australia release their eggs together on a few nights after a full Moon in late spring. Dung beetles in South Africa roll their dung balls in straight lines at night. In 2013 Marie Dacke and her team showed that the beetles steer by the band of the Milky Way. Young indigo buntings, small birds of North America, watch the night sky turn. In the 1960s and 1970s Stephen Emlen showed that they learn where north is from the point the stars turn around.",
+   "examples": [
+    "In Dacke's test, beetles under a planetarium sky showing only the Milky Way still rolled straight. With the sky hidden by small caps, they wandered.",
+    "Many flowers, such as the night-blooming jasmine called parijat, open by the daily rhythm of light and dark."
+   ],
+   "perspectives": [
+    {
+     "who": "Marie Dacke, Stephen Emlen and other biologists who test animal navigation",
+     "explanation": "Controlled tests under planetarium skies show which sky cue each animal uses. They show what the animal does, and cannot show what the sky is like for that animal."
+    },
+    {
+     "who": "Many Indian and Indigenous traditions",
+     "explanation": "All beings share one sky and live by its rhythms. People learned many of their sky signs by watching when birds, fish and flowers changed what they did."
+    }
+   ],
+   "art": "A dung beetle rolling a ball in a straight line under the band of the Milky Way, and corals releasing eggs under a nearly full Moon.",
+   "context": "This card shows that corals, beetles and birds also use the Moon and the stars."
+  },
+  {
+   "concept": "A slow wobble of the Earth has moved Makar Sankranti away from the shortest day",
+   "status": "defined",
+   "definition": "The Earth's axis slowly swings round like a tilting top, once in about 26,000 years. This is called precession. It shifts the seasons against the stars by one day in about 71 years.",
+   "description": "Makar Sankranti is often called the day the Sun turns north. But the Sun turns north on the December solstice, about 21 December, and Sankranti is on 14 or 15 January. Why the gap of 24 days? The Earth's axis wobbles very slowly. So the stars behind the Sun on the solstice change, by one day's worth in about 71 years. About 1,700 years ago the solstice and the Sun's entry into Makara fell together. Calendars that follow the stars have kept Sankranti with Makara, and the solstice has drifted away. The gap will keep growing.",
+   "examples": [
+    "24 days multiplied by 71 years is about 1,700 years.",
+    "The star we call the Pole Star will not stay near the pole. In about 12,000 years the bright star Vega will be the star nearest the north point of the sky."
+   ],
+   "perspectives": [
+    {
+     "who": "Hipparchus of Greece, about 130 BCE",
+     "explanation": "He compared his own star positions with records about 150 years older and found that the stars had shifted against the equinox."
+    },
+    {
+     "who": "Varahamihira of Ujjain, in the Brihat Samhita, about 550 CE",
+     "explanation": "He wrote that older books placed the Sun's turning points among different stars from the ones he saw in his own time, and told readers to check by watching."
+    },
+    {
+     "who": "Wang Zhenyi of China, who lived from 1768 to 1797",
+     "explanation": "She taught herself astronomy and wrote an explanation of how the equinox points move, at a time when women in her country were not expected to study the sky."
+    }
+   ],
+   "art": "A tilted spinning top with its axis tracing a slow circle, next to an Earth doing the same, and a calendar showing 21 December and 14 January with an arrow between them.",
+   "context": "This card explains why Makar Sankranti no longer falls on the December solstice, and names three people who noticed the slow shift."
+  },
+  {
+   "concept": "One calendar for India? The question Meghnad Saha's committee faced",
+   "status": "debated",
+   "definition": "India has many calendars in daily use, and people disagree on whether the country's festivals should follow the stars or the seasons.",
+   "description": "In 1952 the Government of India asked the physicist Meghnad Saha to lead a Calendar Reform Committee. The committee found about 30 calendars in use across the country. They gave different dates for the same festival. The committee designed the Indian National Calendar, which uses Saka years and starts on the day after the March equinox. India adopted it on 22 March 1957. It is printed on government papers and read out on the news. Yet almost every family still uses its regional panchang for festivals, so the argument continues.",
+   "examples": [
+    "The National Calendar's year begins with the month of Chaitra on 22 March, or on 21 March in a leap year.",
+    "A newspaper's front page often carries three dates: the worldwide calendar, the Saka date and a regional or Hijri date."
+   ],
+   "perspectives": [
+    {
+     "who": "Meghnad Saha and the Calendar Reform Committee, in their report of 1955",
+     "explanation": "A calendar should stay with the seasons. Festivals named for a solstice or equinox should fall on the real one, so the slow drift should be corrected."
+    },
+    {
+     "who": "Makers of traditional star-based panchangs",
+     "explanation": "The festivals are tied to the Sun's place among the stars, as the old texts set them. Moving them would break a long chain of practice."
+    },
+    {
+     "who": "Regional communities across India",
+     "explanation": "Each calendar carries a language, a history and a new year of its own. One calendar for all would be tidy, and something would be lost."
+    }
+   ],
+   "art": "A table with many regional almanacs in different scripts spread out, and one page headed 'National Calendar' in the middle.",
+   "context": "This card tells how India tried to agree on one calendar in the 1950s, and why families still use many."
+  },
+  {
+   "concept": "Eclipse practices: an old story, an old explanation and what tests show",
+   "status": "defined",
+   "definition": "An eclipse of the Sun happens when the Moon passes in front of the Sun. An eclipse of the Moon happens when the Moon passes through the Earth's shadow.",
+   "description": "An eclipse breaks the sky's steady rhythm, so people everywhere made practices around it. A story told across India says that Rahu swallows the Sun or the Moon. Many families fast, bathe or stay indoors during an eclipse. In 499 CE Aryabhata wrote the cause plainly: the Moon covers the Sun, and the Earth's great shadow covers the Moon. Tests have found no change in food, water or air during an eclipse. One danger is real. Looking at the Sun burns the eye, during an eclipse as on any day. Use only certified eclipse viewers, with a grown-up.",
+   "examples": [
+    "A lunar eclipse is safe to watch with bare eyes for as long as you like, because you are looking at the Moon in shadow.",
+    "Astronomers print the time of every eclipse for centuries ahead, to the second."
+   ],
+   "perspectives": [
+    {
+     "who": "Aryabhata, in the Aryabhatiya, Gola section, verse 37, written in 499 CE",
+     "explanation": "The Moon covers the Sun, and the great shadow of the Earth covers the Moon. An eclipse is a shadow, and it can be calculated."
+    },
+    {
+     "who": "Families who keep eclipse fasts and baths",
+     "explanation": "The practices are a way to mark a rare event together, with quiet and care. Many who keep them know the scientific cause as well."
+    },
+    {
+     "who": "Doctors and science groups such as the Astronomical Society of India",
+     "explanation": "Food cooked before an eclipse is safe to eat, and pregnant women face no danger from one. The only harm comes from looking at the Sun without proper viewers."
+    }
+   ],
+   "art": "Two small diagrams, the Moon between the Sun and the Earth and the Moon inside the Earth's shadow, with a family watching a red eclipsed Moon from a terrace.",
+   "context": "This card sets the Rahu story, Aryabhata's explanation and present-day tests side by side, with the one real safety rule."
+  },
+  {
+   "concept": "Do the Sun, Moon and stars shape a person's life? Claims and tests",
+   "status": "debated",
+   "definition": "Astrology is the practice of reading a person's character or future from the places of the Sun, Moon and planets at birth. It is a different thing from astronomy, which measures and explains the sky.",
+   "description": "The Moon moves the sea, and sunlight sets the body's daily rhythm. Those effects are measured. Astrology claims more: that sky positions at birth shape a person's nature and future. This can be tested. In 1985 the physicist Shawn Carlson asked 28 astrologers to match birth charts to people's personality records. They did no better than guessing. In Pune in 2008 Jayant Narlikar and his team gave horoscopes of children to 27 astrologers to sort into two groups. Again the results matched chance. The Moon and sleep is a more open matter. Some studies find people sleep a little less near a full Moon, and others find nothing.",
+   "examples": [
+    "The Moon's gravity on a newborn baby is smaller than the gravity of the building the baby is in, because the building is so much nearer.",
+    "A study of 2021 found that people in three communities in Argentina, and students in the city of Seattle, went to sleep later in the nights before a full Moon."
+   ],
+   "perspectives": [
+    {
+     "who": "Practitioners of jyotisha, the Indian tradition of astrology",
+     "explanation": "The tradition is thousands of years old and guides many families in choosing dates and making decisions. Practitioners say a chart must be read whole, by a skilled person, and that simple tests miss this."
+    },
+    {
+     "who": "Jayant Narlikar, Shawn Carlson and most scientists",
+     "explanation": "When the predictions are tested fairly, with the astrologers agreeing to the test beforehand, they match chance. No known force from the planets is strong enough to act on a person."
+    },
+    {
+     "who": "Sleep scientists such as Christian Cajochen and Horacio de la Iglesia",
+     "explanation": "A small effect of the Moon on sleep shows up in some careful studies and not in others. This question is still open, and it is about sleep, not about fate."
+    }
+   ],
+   "art": "A balance scale with a birth chart on one pan and a stack of test result sheets on the other, and a sleeping child under a full Moon at a window.",
+   "context": "This card separates measured effects of the Moon and Sun from astrology's claims, and tells how those claims were tested."
+  },
+  {
+   "concept": "The rhythms themselves are slowly changing, so no calendar is ever finished",
+   "status": "defined",
+   "definition": "The Earth's turning is slowing down very gradually, and the Moon is moving away from the Earth by about 3.8 centimetres a year.",
+   "description": "You might think that a clever enough rule could fix the calendar for ever. It cannot, because the sky's rhythms drift. The tides rub against the sea floor and slow the Earth's turning. Each century the day grows longer by about 2 thousandths of a second. The same tug pushes the Moon outward by about 3.8 centimetres a year, so the Moon's month is slowly growing longer too. Fossil corals show it. In 1963 John Wells counted the daily growth lines in corals about 40 crore years old. He found about 400 lines in each year's band. A year then had about 400 shorter days.",
+   "examples": [
+    "Since 1969 scientists have measured the Moon's distance by timing laser flashes bounced off mirrors that astronauts left there.",
+    "Timekeepers have added 27 leap seconds to the world's clocks since 1972, partly because the Earth's turn is not steady."
+   ],
+   "perspectives": [],
+   "one_view": "The slowing of the Earth and the retreat of the Moon are measured directly by lasers and atomic clocks.",
+   "art": "A cut fossil coral showing fine daily lines inside yearly bands, with a small Earth and a Moon whose path is drawn slightly wider than an older dotted path.",
+   "context": "This card shows that the day and the month are slowly changing, which is why calendars will always need correcting."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The year of the seasons is 365.2422 days long, and this length itself changes very slowly.",
+   "evidence": "Observatories time the Sun's return to the March equinox, and atomic clocks compare thousands of such returns. The result agrees to within a second across observatories on every continent."
+  },
+  {
+   "text": "The Moon's month of shapes varies. It can be as short as about 29.3 days and as long as about 29.8 days.",
+   "evidence": "The Moon's path round the Earth is an oval, not a circle, and the Earth's path round the Sun is an oval too. Eclipse records and laser ranging both show the month's length changing through the year. The figure of 29.53 days is an average."
+  },
+  {
+   "text": "The Sun and the Moon look almost the same size in our sky.",
+   "evidence": "The Sun is about 400 times as wide as the Moon and about 390 times as far away. Each covers about half a degree of sky, which is why the Moon can just cover the Sun in a total solar eclipse."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Indian festivals should be moved to match the real solstices and equinoxes.",
+   "who": "Meghnad Saha's Calendar Reform Committee in 1955, and some astronomers since",
+   "for": "Makar Sankranti is described in old texts as the start of the Sun's northward journey, which now happens about 24 days earlier. If nothing changes, in about 9,000 years Sankranti will fall in the hot season.",
+   "against": "Traditional calendar makers answer that the festival is defined by the Sun entering Makara among the stars, and it still does so. They also say a shared practice matters more than a matching solstice.",
+   "status": "debated",
+   "context": "This is a live disagreement about what a festival date is really tied to: a star position or a season."
+  },
+  {
+   "claim": "The full Moon changes how people sleep.",
+   "who": "Christian Cajochen's team in Switzerland in 2013, and Leandro Casiraghi and Horacio de la Iglesia's team in 2021",
+   "for": "In a sleep laboratory with no windows, volunteers slept about 20 minutes less near full Moon. In 2021, wrist trackers showed later bedtimes before full Moon in villages without electricity and in a large city.",
+   "against": "Several larger studies, which looked back at thousands of nights of sleep records, found no effect. The first study was small, and nobody has shown how the body would sense the Moon indoors.",
+   "status": "debated",
+   "context": "A real scientific argument about a small effect. It is here to show how a sky claim is tested and that some stay open."
+  },
+  {
+   "claim": "The places of the planets at birth decide a person's character and future.",
+   "who": "Astrologers in many traditions, including jyotisha in India",
+   "for": "The practice is very old and widely used. Many people feel that a reading described them well.",
+   "against": "Fair tests in 1985 and 2008, designed with astrologers taking part, found matches no better than chance. Descriptions that fit nearly anyone tend to feel personal, which psychologists have shown with made-up readings.",
+   "status": "rejected",
+   "context": "Science has tested this claim and it failed. Many families still value the practice, and the card on astrology gives their view."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "If the Earth had no Moon, would people still have invented months?",
+   "kind": "deep",
+   "hint": "Think about what a month is for, and what else in the sky or in your body repeats every few weeks."
+  },
+  {
+   "q": "A day starts at midnight, at sunrise or at sunset, depending on whom you ask. Does a day have a real beginning at all?",
+   "kind": "deep",
+   "hint": "Picture the Earth turning. Look for a place on the turn where something actually changes."
+  },
+  {
+   "q": "The Moon has passed the Sun, but cloud hides the crescent. Has the new month begun?",
+   "kind": "deep",
+   "hint": "Ask what a month is made of: the Moon's movement, the sums, or people seeing. Each choice gives a different answer."
+  },
+  {
+   "q": "Is 14 January a fact about the sky, or a fact about people?",
+   "kind": "deep",
+   "hint": "Think about which parts of the date come from the Earth's movement and which parts were chosen, such as where the count starts."
+  },
+  {
+   "q": "A coral, a dung beetle and a fishing family all time their lives by the Moon. Do they share one Moon, or does each have a different one?",
+   "kind": "big",
+   "hint": "Compare what each one senses of the Moon: light, direction, or the pull on the sea."
+  },
+  {
+   "q": "Should everyone in a country keep a festival on the same day, or is it fine for towns to differ?",
+   "kind": "big",
+   "hint": "List what is gained when everyone agrees, and what is gained when each town trusts its own sky."
+  },
+  {
+   "q": "A practice has been kept for a thousand years. Does that make it true, useful, both or neither?",
+   "kind": "big",
+   "hint": "Take two practices from this lesson, one that passed its tests and one that did not, and ask why people keep each."
+  },
+  {
+   "q": "The day is getting longer and the Moon is moving away. What would 'a year' and 'a month' mean a hundred crore years from now?",
+   "kind": "deep",
+   "hint": "Decide which stays the same for you: the word, the number of days, or the movement behind it."
+  }
+ ],
+ "story": {
+  "title": "The Moon Nobody Saw",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Fort Kochi, Kerala. The people and the diary are imagined. What is real: a month of the Hijri calendar begins when the new crescent is seen after sunset, the tide falls lowest around new Moon and full Moon, Vishu falls on 14 or 15 April, and Eid fell in the months the diary gives. A sighting accepted from another town is a real practice, though rules differ from place to place.",
+  "text": [
+   "On the twenty-ninth evening of Ramzan, the terrace above the old school in Fort Kochi was full. Zainab, who was nine, had the best place, at the western wall. Nobody looked yet. Ammini teacher, who had taught in the school downstairs for thirty years, did not let anyone search the west until the Sun had gone completely into the sea.",
+   "'Now,' said Ammini teacher. Twenty faces turned west. If someone saw the thin new Moon tonight, tomorrow would be Eid. If nobody did, there would be one more day of fasting first. Zainab had helped knead the dough for tomorrow's pathiri, just in case.",
+   "A long grey cloud lay on the sea, exactly where the Moon should be.",
+   "Appu from next door, who was ten, held up his phone. 'My app says the Moon is there. Nine degrees above the water. Seventeen hours old.'",
+   "'Then where is it?' said Zainab.",
+   "'Behind the cloud. But it is there. So it is Eid tomorrow. Simple.'",
+   "'It is not simple,' said Zainab. 'The month starts when someone sees the Moon. Your phone did not see anything. It did a sum.'",
+   "Ammini teacher brought out a fat notebook with a cloth cover. 'Forty years of sky,' she said. 'Read me the Eid pages, Zainab. Every fifth year.'",
+   "Zainab ran her finger down the page. 'Two thousand and five, early November. Two thousand and ten, September. Two thousand and fifteen, July. Two thousand and twenty, May. Two thousand and twenty-five, the last day of March.' She looked up. 'Eid is walking backwards through the year.'",
+   "'Now Vishu,' said Ammini teacher.",
+   "Appu read it. 'April fourteen. April fourteen. April fifteen. April fourteen. It never goes anywhere.'",
+   "'Twelve Moons from one Eid to the next,' said Ammini teacher. 'Count the days.'",
+   "Appu's lips moved. 'Three hundred and fifty-four.'",
+   "'And Vishu waits for the Sun to come back to the same stars. Three hundred and sixty-five. Two festivals, two clocks in the sky. They were never meant to agree.'",
+   "Someone laughed on the stairs. It was Mary chechi, who sold fish at the harbour and mended nets in the evenings. She had a net over her shoulder now. 'All of you with your notebooks and telephones,' she said. 'I knew at five this morning that the Moon was new. The water ran out so far that the boats were lying in the mud like sleeping buffaloes. It only goes that far twice a month. The sea saw your Moon before any of you got out of bed.'",
+   "Zainab stared at her. 'The sea can tell?'",
+   "'The sea, the crabs, the fish. They all keep the Moon's time. I just read them.'",
+   "'Then that is three ways of knowing,' said Appu. 'The sum, the sea and the eye. Two of them say the Moon is new. So it is the new month.'",
+   "'Two of them say the Moon has turned,' said Zainab. 'That is not the same as a month beginning. A month is something people keep. My people keep it by seeing.'",
+   "Ammini teacher did not say who was right. 'The astronomers can tell you where the Moon is to the second,' she said. 'Ask them if an eye will catch a seventeen-hour crescent through sea haze, and even they will only give you a chance.'",
+   "The cloud did not lift. The west went from orange to grey to dark. People began to fold their mats.",
+   "Then the phone of the man from the mosque committee rang. He listened, and his face opened. 'Kozhikode,' he said. 'Clear sky. Three people saw the crescent, and the committee there has accepted it. Eid is tomorrow.'",
+   "The terrace cheered. Zainab did not, at first. Kozhikode was a hundred and eighty kilometres up the coast. Someone she would never meet had looked up and seen what she had waited a month to see. Was their seeing hers as well?",
+   "She looked at the cloud once more. Behind it the Moon had been going round all evening, pulling the sea, seventeen hours old, counted by a phone and seen by a stranger. The Moon kept no calendar. It only went round. The counting belonged to the people, and to the crabs, and to the sea.",
+   "'Ammini teacher,' she said, 'write it in the book. Not seen in Kochi. Eid anyway.'",
+   "'I will write exactly that,' said Ammini teacher."
+  ],
+  "epiphany": "The Moon gives a movement and people make the month. Mary chechi read that movement in the tide, Appu in a sum and Zainab with her eyes. All three were reading one Moon, and each kept a different kind of calendar.",
+  "ask": [
+   "Zainab says the Moon turning is not the same as a month beginning. Do you agree with her?",
+   "Three people in Kozhikode saw the crescent and Zainab did not. Was their seeing enough for her? Would it be enough for you?",
+   "Mary chechi says the sea saw the Moon first. In what way is that true, and in what way is it only a manner of speaking?"
+  ],
+  "art": [
+   "A crowded terrace at dusk in Fort Kochi with people facing a long cloud lying on the sea, and a girl at the western wall.",
+   "An old cloth-covered notebook open to handwritten dates, with a girl's finger on one line and a boy holding a phone beside it.",
+   "A harbour at dawn at very low tide, fishing boats resting on mud and a woman with a net looking at the water line."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "The oldest calendars treated the year as 12 months of 30 days, which makes 360. It was a fair first count: the Moon's round looks like 30 days, and 12 rounds nearly fill the seasons. A hymn of the Rig Veda pictures the year as a wheel with 12 spokes and 360 pegs. But farmers found that a 360-day calendar slid out of step with the rains within a few years. The same Rig Veda already mentions a month born beside the twelve. Egyptians added 5 days at the year's end. In Babylon, scribes wrote the date of each new crescent on clay tablets for centuries. From those records, by about 500 BCE, they found that 19 years hold 235 Moon months. In India, Lagadha's Vedanga Jyotisha gave a simpler rule of 2 extra months in 5 years. About 130 BCE Hipparchus compared old star records with his own and found that even the stars shift against the seasons. Around 550 CE Varahamihira saw the same shift in Indian records. Each correction came from the same habit: write down what the sky does, keep the records, and compare.",
+  "who": "The Rig Veda's poets, Babylonian scribes, Lagadha, Meton of Athens, Hipparchus, Varahamihira",
+  "when": "From before 1000 BCE to about 550 CE",
+  "wrong_idea": "A year is 12 months of 30 days, so the Moon's months fit exactly into the Sun's year. It was believable because the Moon's round is close to 30 days and 12 rounds are close to a year."
+ },
+ "roots": {
+  "context": "You have counted the Moon's months along a year and found that they do not fit. Now we ask what that tells us about dates, about ourselves and about the world.",
+  "deep_truth": {
+   "truth": "On your squared paper, 12 Moon months ended on day 354, and the year ended on day 365. After three years the gap was 33 days, more than a whole Moon month. The day, the Moon's month and the year come from three separate movements, and none divides evenly into another. People joined them in different ways, and each way is a calendar. So the sky gives movements, and a date is a count that people agreed to keep.",
+   "habit": "We say 'today's date' and 'the date of Diwali' as if dates were written in the sky and people only read them off. That way of speaking hides the choosing. It also makes one community's calendar look correct and another's look odd, when each is an honest way of counting the same movements.",
+   "evidence": "The 13th new Moon on the strip fell 11 squares before the first day of the second year. The 37th Moon month ended 3 squares before the end of the third year. The same Eid can be read as a date that moves, and the same Pongal as a date that stays, depending only on which movement is counted."
+  },
+  "three": {
+   "who_am_i": "Your body keeps the day's rhythm without being told. You grow sleepy and hungry by the turn of the Earth. Your birthday, your age and your festival days are counts of the same movements that carry the Moon. So when you ask how old you are, you are counting trips of the Earth that you made along with everything else on it.",
+   "what_is_life": "A coral, a jasmine bush and a dung beetle each keep time by the sky, with no calendar at all. Living beings did not wait for people to notice these rhythms. Life grew up inside them, and each being reads the part of the sky that their body can sense.",
+   "what_is_this_world": "The world does not come with dates on it. It turns, circles and wobbles, and the turns do not fit neatly together. Every calendar is the world being counted by some of its own members. The movements are shared by all, and the counts belong to those who keep them."
+  },
+  "thread": "The strip of squares showed that the Moon's months and the Sun's year cannot be made to fit. That is why there are many calendars, and why none of them is the sky's own. Seeing this loosens the idea that my community's dates are the real ones. Under every calendar is one Earth turning under one Moon, shared by fishing families, corals and beetles alike. Consciousness is the ground from which the turning and the counting both arise, and each calendar is one way that ground keeps track of itself. Many scientists do not take this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Rig Veda 1.164, verse 48",
+    "teaching": "The hymn describes one wheel with twelve rims, three hubs and three hundred and sixty pegs set in it, and asks who has understood it.",
+    "link": "The poet sees the year as a single turning wheel and counts its parts. The count of 360 is close but not exact, which is the very misfit the lesson's strip shows. The hymn ends on a question, as honest counting should."
+   },
+   {
+    "source": "Quran 10:5",
+    "teaching": "The verse says that the Sun was made a shining light and the Moon a light, with stages measured out for the Moon, so that people may know the number of years and the count of time.",
+    "link": "The verse treats the Moon's stages as something given for people to count by. The lesson shows the same split: the stages are in the sky, and the knowing and counting are done by people."
+   },
+   {
+    "source": "Zhuangzi, chapter 1, 'Free and Easy Wandering', about the 4th century BCE",
+    "teaching": "The morning mushroom knows nothing of the month's beginning and end, and the summer cicada knows nothing of spring and autumn. Short-lived beings and long-lived beings measure by different spans.",
+    "link": "Each being counts with the rhythm their own life can hold. A coral keeps the Moon's month, a farmer the year, and nobody alive can watch the 26,000-year wobble. What we call the calendar is the part of the sky's movement that fits a human life."
+   }
+  ],
+  "science": [
+   {
+    "text": "The daily body clock is found in nearly every living being studied, from bacteria that live by sunlight to people, and it keeps running for days in constant darkness.",
+    "status": "settled"
+   },
+   {
+    "text": "How corals sense the Moon's month well enough to release eggs on the same few nights is only partly understood. Light-sensing molecules in corals respond to moonlight, and the full chain is still being worked out.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalist scientists and philosophers, such as the cosmologist Sean Carroll",
+   "view": "The Earth, the Moon and the Sun move by gravity alone and have no purpose or awareness. Calendars are useful inventions of human brains, and brains are matter doing what matter does. On this view nothing in the sky's movements points to a shared ground of consciousness, and the feeling of belonging to the sky is a human feeling, though a valuable one."
+  },
+  "practice": {
+   "title": "Find tonight's place in three rhythms",
+   "mins": 3,
+   "say": "Sit near a window after dark, or step outside with me. First, notice the day: is the sky fully dark yet, and how tired does your body feel? That is the Earth's turn. Second, find the Moon if we can. Is it thin, half or round? That tells us where we are in the Moon's month. If we cannot see it, guess from when we last saw it. Third, think of the season: hot, wet or cool? That is where the Earth is on its trip round the Sun. Now say all three together: the time of day, the part of the Moon's month and the season. Take three slow breaths and feel that you are riding on all three movements at once.",
+   "kid": "Sit by a window after dark. First notice how dark it is and how sleepy you feel. That is the day. Then look for the Moon and say its shape. That is the month. Then say the season. That is the year. Take three slow breaths. You are riding on all three at once."
+  },
+  "ask": [
+   "If you had to make a calendar for your own home, which sky movement would you count, and where would you start?",
+   "Your birthday comes once in each trip of the Earth round the Sun. What exactly comes back on that day, and what never comes back?",
+   "A coral keeps the Moon's month without numbers. What do numbers add to keeping time, and do they take anything away?"
+  ],
+  "art": "A child at a night window with three faint loops drawn around the scene: a small one for the day, a middle one with the Moon on it, and a wide one with the Sun at its centre."
+ },
+ "open_questions": [
+  {
+   "q": "Does the Moon affect human sleep or other body rhythms?",
+   "why_open": "Some careful studies find slightly shorter sleep before a full Moon and others, with more people, find nothing. Nobody has shown how the body would sense the Moon indoors, so the question waits for larger tests."
+  },
+  {
+   "q": "How do corals and other sea animals sense the Moon's month so exactly?",
+   "why_open": "Corals have molecules that respond to dim blue light such as moonlight, and tests show moonlight matters. How this joins with sea temperature and day length to pick the same few nights across a whole reef is not fully worked out."
+  },
+  {
+   "q": "Can the first sighting of a new crescent ever be predicted with certainty?",
+   "why_open": "The Moon's position is known exactly, but sighting depends on haze, dust, the observer's eyes and the brightness of the evening sky. Astronomers have rules that give a likely answer, and borderline evenings still surprise them."
+  },
+  {
+   "q": "How fast will the Earth's turning slow in future?",
+   "why_open": "Tides slow the Earth steadily, but melting ice, earthquakes and movements deep inside the Earth also change the turn by tiny amounts in both directions. These cannot be forecast well, which is why leap seconds are announced only months ahead."
+  }
+ ],
+ "sources": {
+  "founder": [],
+  "science": [
+   "Report of the Calendar Reform Committee, Government of India, Council of Scientific and Industrial Research, 1955 (chair M. N. Saha, secretary N. C. Lahiri)",
+   "E. G. Richards, 'Mapping Time: The Calendar and Its History', Oxford University Press, 1998",
+   "N. Dershowitz and E. M. Reingold, 'Calendrical Calculations', Cambridge University Press",
+   "Aryabhata, Aryabhatiya, Gola section, with the translation of K. S. Shukla and K. V. Sarma, Indian National Science Academy, 1976",
+   "Varahamihira, Brihat Samhita, chapter 3, on the Sun's course",
+   "M. Dacke, E. Baird, M. Byrne, C. H. Scholtz and E. J. Warrant, 'Dung beetles use the Milky Way for orientation', Current Biology, 2013",
+   "S. T. Emlen, 'Celestial rotation: its importance in the development of migratory orientation', Science, 1970",
+   "P. L. Harrison and others, 'Mass spawning in tropical reef corals', Science, 1984",
+   "J. W. Wells, 'Coral growth and geochronometry', Nature, 1963",
+   "S. Carlson, 'A double-blind test of astrology', Nature, 1985",
+   "J. V. Narlikar, S. Kunte, N. Dabholkar and P. Ghatpande, 'A statistical test of astrology', Current Science, 2009",
+   "C. Cajochen and others, 'Evidence that the lunar cycle influences human sleep', Current Biology, 2013",
+   "L. Casiraghi and others, 'Moonstruck sleep: synchronization of human sleep with the moon cycle under field conditions', Science Advances, 2021",
+   "R. P. Norris and D. W. Hamacher, papers on the astronomy of Aboriginal Australia, including the Emu in the Sky"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The main investigation uses squared paper and a pencil, works in any flat in any season and needs no sky, no Sun and no flame. Every activity that mentions the Sun says never to look at it, and the crescent card says to wait until the Sun has fully set. No family shape is assumed. 'Heat' is not needed in this lesson. The cards do not point to other lessons. The astrology card states the test results plainly and gives the practitioners' view fairly. Every item in the verify list was written from memory and must be checked before a quiz item is built on it.",
+  "main_investigation": "The Moon Count on a Year of Squares. On squared paper the child rules off 3 years as squares, one square for one day: 18 rows of 20 squares and 5 more squares make 365, and a thick line marks each year's end. Before counting, the child guesses whether the 13th new Moon will land on the first square of year 2, and says why. Starting from a new Moon on square 1, the child counts Moon months of 30 and 29 squares in turn, and colours the first square of each month. They record where month 13, month 25 and month 37 begin, and how many squares each falls before the year line. They should find gaps of 11, 22 and 33 squares, and that a 37th Moon month fits inside the third year with 3 squares to spare. About 30 minutes. The child does not know beforehand that the gap passes a whole month in the third year. Backup if counting goes wrong: count in rows, writing the running total at the end of each row, and check 354 against 6 times 30 plus 6 times 29. An optional extra, weather allowing: a two-week Moon diary of rising time and shape, begun only after sunset or in the morning with the Sun behind a building.",
+  "verify": [
+   "Rig Veda 1.25.8 mentions the twelve months and an additional month. Rig Veda 1.164.48 gives one wheel, twelve rims, three hubs and 360 pegs.",
+   "Quran 10:5 wording as paraphrased.",
+   "Zhuangzi chapter 1: the morning mushroom and the summer cicada.",
+   "Aryabhatiya, Gola 37: the Moon covers the Sun and the Earth's shadow covers the Moon.",
+   "Varahamihira, Brihat Samhita chapter 3, notes the shift of the solstice points from older texts. Date about 550 CE.",
+   "Vedanga Jyotisha: 5-year cycle with 62 lunar months. Its date is disputed, so the text says only 'more than 2,000 years ago'.",
+   "Babylonian use of the 19-year cycle by about 500 BCE, and Meton in 432 BCE.",
+   "Hipparchus found precession about 130 BCE using records about 150 years older.",
+   "Wang Zhenyi, 1768 to 1797, wrote on the movement of the equinoxes.",
+   "Precession period about 26,000 years, one day in about 71 years, and the solstice and Makara entry together about 1,700 years ago. Vega near the pole in about 12,000 years.",
+   "Calendar Reform Committee: set up 1952, report 1955, about 30 calendars, National Calendar adopted 22 March 1957, Chaitra 1 on 22 March or 21 March in a leap year.",
+   "Eid al-Fitr in India: early November 2005, September 2010, July 2015, May 2020, 31 March 2025. Vishu on 14 or 15 April in those years.",
+   "Hijri calendar passes through the seasons in about 33 years.",
+   "Adhika masa about every 32 or 33 months. 19 years close to 235 lunar months.",
+   "Date ranges: Diwali mid-October to mid-November, Chinese New Year 21 January to 20 February, Easter 22 March to 25 April, Onam late August to mid-September.",
+   "Onam on Thiruvonam nakshatra in Chingam. Karthigai Deepam on the full Moon of Karthigai near Krittika.",
+   "In some years Kerala has kept Eid a day before Delhi. Turkey and some North American councils use calculation.",
+   "A new crescent usually needs to be about 15 to 24 hours old to be seen.",
+   "Chennai sunrise swing about 24 degrees either side of east. Day-length differences: Chennai about 1.5 hours, Srinagar about 4.5 hours.",
+   "Year length 365 days 5 hours 49 minutes. October 1582 CE: the 4th followed by the 15th. Century-year leap rule.",
+   "Tidal range about 10 metres in the Gulf of Khambhat and about 1 metre at Chennai. Tide cycle 24 hours 50 minutes.",
+   "Njattuvela: 27 periods of 13 to 14 days, Thiruvathira njattuvela from about 21 June, pepper planting.",
+   "Jantar Mantar Jaipur finished about 1734 CE, largest sundial about 27 metres.",
+   "Emu in the Sky and the season of emu eggs, among Aboriginal peoples such as the Kamilaroi.",
+   "Dacke 2013 dung beetle test, Emlen's indigo bunting work in the 1960s and 1970s, coral mass spawning after full Moon in late spring on the Great Barrier Reef.",
+   "Carlson 1985: 28 astrologers. Narlikar and others, Pune, 2008: 27 astrologers. Both results at chance level.",
+   "Cajochen 2013: about 20 minutes less sleep. Casiraghi 2021: three Toba-Qom communities in Argentina and students in Seattle.",
+   "Day lengthening about 2 milliseconds per century, Moon receding 3.8 centimetres a year, laser ranging since 1969, 27 leap seconds since 1972.",
+   "Wells 1963: about 400 daily lines per year in corals about 40 crore years old.",
+   "Sun about 400 times the Moon's width and about 390 times as far. Moon month varies from about 29.3 to 29.8 days.",
+   "Kozhikode to Kochi about 180 kilometres.",
+   "The story's detail that a sighting in Kozhikode is accepted for Kochi: check against how Kerala's committees actually announce Eid.",
+   "The statement that tests found no change in food during an eclipse, and the Astronomical Society of India's public advice.",
+   "The roots science line on light-sensing molecules in corals."
+  ],
+  "flashcard_words": [
+   "day", "Moon month (lunar month)", "year", "horizon", "solstice", "equinox", "Uttarayana", "Dakshinayana", "leap year", "new Moon (Amavasya)", "full Moon (Purnima)", "crescent", "tithi", "paksha", "nakshatra", "rashi", "panchang", "lunar calendar", "solar calendar", "lunisolar calendar", "adhika masa (extra month)", "Hijri calendar", "Saka calendar", "tide", "spring tide", "gravity", "axis", "precession", "eclipse", "shadow", "astronomy", "astrology", "njattuvela", "Milky Way", "planetarium", "fossil", "coral", "atomic clock"
+  ]
+ }
+}
