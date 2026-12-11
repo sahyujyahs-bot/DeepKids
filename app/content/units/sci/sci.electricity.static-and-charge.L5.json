@@ -616,7 +616,7 @@
   ]
  },
  "playtest": {
-  "note": "Only the deep fields are written here. The Two Tapes Test was checked on paper against the well-known sticky tape experiments used in physics teaching. A family has not yet tried it for this lesson. It needs only sticky tape, a plastic comb, a balloon and a plastic ruler. Tape keeps its charge for a few minutes in dry air and for under a minute on a very damp day, so on monsoon days make fresh tapes for each test, keep hands dry and switch the fan off. Which tape is positive depends on the brand of tape, so the lesson never states it as a fact. Safety for the later parts: static tests use only combs, balloons, paper and tape. Nothing in this lesson is done with a television screen, a wall socket, a tester lamp, a Tesla coil or a home-made charge-storing jar. The spoon example for induction uses a dry plastic plate and a finger only.",
+  "note": "Only the deep fields are written here. The Two Tapes Test was checked on paper against the well-known sticky tape experiments used in physics teaching. A family has not yet tried it for this lesson. It needs only sticky tape, a plastic comb, a balloon and a plastic ruler. Tape keeps its charge for a few minutes in dry air and for under a minute on a very damp day, so on monsoon days make fresh tapes for each test, keep hands dry and switch the fan off. Which tape is positive depends on the brand of tape, so the lesson never states it as a fact. Safety for the later parts: static tests use only combs, balloons, paper and tape. Nothing in this lesson is done with a television screen, a wall socket, a tester lamp, a Tesla coil or a home-made charge-storing jar. The spoon example for induction uses a dry plastic plate and a finger only. The routine parts add the tape-lean ladder, a tap-water stream test, a steel tumbler test, a three-questions sorting activity, a five-day weather project, a detector challenge and a card game. All are written on paper and need a family trial.",
   "main_investigation": "The Two Tapes Test: make two pairs of sticky tape strips (a top and a bottom strip peeled apart), hang them from a ruler laid across two plastic tumblers, and find which strips attract and which repel. Then bring up a rubbed comb, a rubbed balloon, a rubbed plastic ruler and a bare finger, three tries each, and sort every object by what it does to each tape. The unknown result: does any object repel both tapes?",
   "verify": [
    "The tape test gives clear attraction and repulsion with ordinary Indian clear tape and with brown packing tape, in dry and in humid weather, and how long the charge lasts.",
@@ -641,10 +641,2404 @@
    "Rig Veda 1.164.46, Chandogya Upanishad 6.1.4 and Empedocles fragment 17: check each paraphrase against the text.",
    "Kahruba as the Persian word for amber meaning straw-robber.",
    "Georgi and Glashow 1974 and Dirac 1931 as described.",
-   "The 2012 ball lightning recording by Jianyong Cen's team and the Gurevich 1992 proposal."
+   "The 2012 ball lightning recording by Jianyong Cen's team and the Gurevich 1992 proposal.",
+   "The tape-lean ladder: a hanging tape pushed by a rubbed balloon leans clearly at 4 and 2 centimetres, little at 8 and not at 16, with ordinary clear tape and a lined paper behind.",
+   "A thin tap-water stream bends towards a rubbed comb in dry and humid weather, and the puffed-rice backup works.",
+   "A charged tape hung in the middle of a steel tumbler about 8 centimetres wide does not lean when a rubbed balloon is held against the outside wall.",
+   "Tall towers are struck by lightning many times in a year. Many Indian chimneys carry electrostatic filters. Fuel tankers are earthed at filling points. Photocopier drums hold toner by charge.",
+   "A 15-minute dry mode on an air conditioner makes the tape test work on a damp day."
   ],
   "flashcard_words": [
-   "charge", "atom", "nucleus", "proton", "electron", "neutral", "positive charge", "negative charge", "attract", "repel", "coulomb", "force", "electric field", "conductor", "insulator", "induction", "Faraday cage", "volt", "voltage", "spark", "capacitor", "static electricity", "current", "ion", "electromagnetic wave", "radio wave", "alternating current", "direct current", "transformer", "Tesla coil", "patent", "legend", "finding", "wireless power", "molecule", "quark", "positron", "amber"
+   "charge",
+   "atom",
+   "nucleus",
+   "proton",
+   "electron",
+   "neutral",
+   "positive charge",
+   "negative charge",
+   "attract",
+   "repel",
+   "coulomb",
+   "force",
+   "electric field",
+   "conductor",
+   "insulator",
+   "induction",
+   "Faraday cage",
+   "volt",
+   "voltage",
+   "spark",
+   "capacitor",
+   "static electricity",
+   "current",
+   "ion",
+   "electromagnetic wave",
+   "radio wave",
+   "alternating current",
+   "direct current",
+   "transformer",
+   "Tesla coil",
+   "patent",
+   "legend",
+   "finding",
+   "wireless power",
+   "molecule",
+   "quark",
+   "positron",
+   "amber"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Charge",
+   "meaning": "A property of tiny particles that makes them push or pull on each other without touching. It comes in two kinds.",
+   "example": "A comb pulled through dry hair can lift small bits of paper, because the comb now carries charge.",
+   "art": "A plastic comb lifting small paper scraps off a table."
+  },
+  {
+   "term": "Friction",
+   "meaning": "The rubbing force between two things that touch, which slows a sliding thing down.",
+   "example": "Rubbing a balloon on wool uses friction, and the rubbing is what moves electrons from one to the other.",
+   "art": "A balloon being rubbed on a woollen sleeve."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull that things with mass have on each other, such as the Earth pulling you down.",
+   "example": "A falling pencil is pulled by gravity. Electric force follows a rule of the same shape, but it can push as well as pull.",
+   "art": "A pencil falling towards the Earth."
+  },
+  {
+   "term": "Atom",
+   "meaning": "A very small building block of matter. Everything you can touch is made of atoms.",
+   "example": "The steel of a spoon is made of vast numbers of iron atoms packed together.",
+   "art": "A spoon with a magnified circle showing a few packed atoms."
+  },
+  {
+   "term": "Nucleus",
+   "meaning": "The small heavy centre of an atom. It holds the protons.",
+   "example": "If an atom were the size of a cricket stadium, the nucleus would be about the size of a mustard seed in the middle.",
+   "art": "An atom drawn as a large circle with a tiny dot in the middle."
+  },
+  {
+   "term": "Proton",
+   "meaning": "A particle inside the nucleus of an atom. It carries positive charge.",
+   "example": "A copper atom has 29 protons in its nucleus, which hold 29 electrons near it.",
+   "art": "A nucleus with several marked plus signs."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A very light particle that moves around the nucleus. It carries negative charge, and in a metal some electrons can wander from atom to atom.",
+   "example": "When you peel tape off a roll, electrons move from one surface to the other.",
+   "art": "A small dot with a minus sign circling a nucleus."
+  },
+  {
+   "term": "Neutral",
+   "meaning": "Having equal amounts of positive and negative charge, so that there is no overall charge.",
+   "example": "A steel tumbler on a shelf is neutral, though it holds huge numbers of both kinds of charge.",
+   "art": "A tumbler with equal plus and minus signs inside."
+  },
+  {
+   "term": "Positive charge",
+   "meaning": "One of the two kinds of charge. A thing is positively charged when it has fewer electrons than protons.",
+   "example": "A glass rod rubbed with silk can be left short of electrons and so be positively charged.",
+   "art": "A rod with plus signs along its surface."
+  },
+  {
+   "term": "Negative charge",
+   "meaning": "The other kind of charge. A thing is negatively charged when it has more electrons than protons.",
+   "example": "A plastic comb pulled through dry hair usually collects extra electrons and becomes negatively charged.",
+   "art": "A comb with minus signs along its teeth."
+  },
+  {
+   "term": "Attract",
+   "meaning": "To pull towards each other. Charges of different kinds attract.",
+   "example": "A rubbed balloon attracts a hanging strip of tape that carries the other kind of charge.",
+   "art": "Two arrows pointing towards each other between a balloon and a tape."
+  },
+  {
+   "term": "Repel",
+   "meaning": "To push away from each other. Charges of the same kind repel.",
+   "example": "Two strips of tape that were both peeled off the same way repel each other and hang apart.",
+   "art": "Two hanging tape strips leaning away from each other."
+  },
+  {
+   "term": "Coulomb",
+   "meaning": "The unit for measuring the amount of charge. One coulomb is the charge of about 6.24 million million million electrons.",
+   "example": "A comb rubbed on hair carries far less than a millionth of a coulomb.",
+   "art": "A scale with a tiny pinch of dots on one side and a huge heap on the other."
+  },
+  {
+   "term": "Force",
+   "meaning": "A push or a pull on something.",
+   "example": "The pull of a rubbed balloon on a tape strip is an electric force.",
+   "art": "A hand pushing a box and a balloon pulling a tape."
+  },
+  {
+   "term": "Electric field",
+   "meaning": "The space around a charge in which another charge feels a force.",
+   "example": "A tape bends towards your arm before it touches you, because your arm sits in the field of the tape.",
+   "art": "Arrows spreading out from a charged ball, crowded near it."
+  },
+  {
+   "term": "Conductor",
+   "meaning": "A material that lets charge move through it easily.",
+   "example": "Steel, copper and your own body are conductors.",
+   "art": "A charge path drawn through a steel spoon."
+  },
+  {
+   "term": "Insulator",
+   "meaning": "A material that does not let charge move through it easily.",
+   "example": "Plastic, dry wood and rubber are insulators, so a rubbed comb keeps its charge.",
+   "art": "A plastic comb and a rubber band with no charge path."
+  },
+  {
+   "term": "Induction",
+   "meaning": "Moving charge around inside an object by bringing a charged thing near, without touching.",
+   "example": "A charged comb held near a hanging foil ball makes the foil's electrons shift, and the ball swings towards the comb.",
+   "art": "A comb near a foil ball with plus signs on the near side and minus on the far."
+  },
+  {
+   "term": "Faraday cage",
+   "meaning": "A closed shell of metal or fine metal mesh. The charge in the metal shifts until it cancels the outside field inside the shell.",
+   "example": "A steel tumbler keeps a charged balloon's field away from a tape hung inside it.",
+   "art": "A hanging tape inside a steel tumbler and a balloon outside."
+  },
+  {
+   "term": "Volt",
+   "meaning": "The unit for how hard charge is pushed between two places.",
+   "example": "Wall sockets in India push at 230 volts, and one AA cell pushes at 1.5 volts.",
+   "art": "A battery drawn next to a wall socket with the numbers 1.5 and 230."
+  },
+  {
+   "term": "Voltage",
+   "meaning": "The push on charge between two places, measured in volts.",
+   "example": "A spark from a door handle can have thousands of volts, but it carries a tiny amount of charge.",
+   "art": "A hill drawn with a ball at the top to show a push."
+  },
+  {
+   "term": "Spark",
+   "meaning": "A flash and crackle made when charge jumps through the air.",
+   "example": "On a dry day a spark can jump between your finger and a metal door handle.",
+   "art": "A finger and a door handle with a small zigzag between them."
+  },
+  {
+   "term": "Capacitor",
+   "meaning": "Two conductors set close together with an insulator between them. It stores charge.",
+   "example": "A camera flash fills a capacitor for a few seconds and then empties it in a thousandth of a second.",
+   "art": "Two metal sheets with a gap, plus and minus signs on facing surfaces."
+  },
+  {
+   "term": "Static electricity",
+   "meaning": "Charge that stays in one place instead of flowing.",
+   "example": "The charge on a rubbed balloon stays on the balloon, so it can stick to a wall.",
+   "art": "A balloon stuck to a wall."
+  },
+  {
+   "term": "Current",
+   "meaning": "Charge that keeps moving through a material.",
+   "example": "The current in a torch bulb is charge moving through the thin wire inside it.",
+   "art": "Arrows of moving dots along a wire into a bulb."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom or molecule that has lost or gained electrons, so that it carries a charge.",
+   "example": "Salt dissolved in water breaks into ions, and that is why salty water conducts.",
+   "art": "A salt grain breaking into plus and minus dots in water."
+  },
+  {
+   "term": "Electromagnetic wave",
+   "meaning": "A ripple that spreads through space when a charge is shaken. Radio waves and light are examples.",
+   "example": "Light from a torch is an electromagnetic wave, and so is the signal from a phone tower.",
+   "art": "A wavy line leaving a small shaking charge."
+  },
+  {
+   "term": "Radio wave",
+   "meaning": "An electromagnetic wave used to carry radio, television and phone signals.",
+   "example": "An old radio crackles when lightning flashes far away, because the flash sends out radio waves.",
+   "art": "A tower sending curved lines towards a house."
+  },
+  {
+   "term": "Alternating current",
+   "meaning": "Current that swings back and forth many times each second. In Indian wall sockets it swings back and forth 50 times each second.",
+   "example": "Every ceiling fan at home runs on alternating current.",
+   "art": "A line that swings up and down like a wave, labelled 50 each second."
+  },
+  {
+   "term": "Direct current",
+   "meaning": "Current that flows in one direction only.",
+   "example": "A torch cell gives direct current, which flows one way round the torch.",
+   "art": "A straight arrow along a wire from a cell."
+  },
+  {
+   "term": "Transformer",
+   "meaning": "A device that raises or lowers voltage in alternating current.",
+   "example": "A transformer on the street pole lowers the voltage before the supply reaches homes.",
+   "art": "A grey box on an electric pole with wires going in and out."
+  },
+  {
+   "term": "Tesla coil",
+   "meaning": "A pair of wire coils that makes a very high voltage that changes direction very fast. It is a museum machine and never a home project.",
+   "example": "At a science centre a demonstrator holds a tube light near a Tesla coil, and it glows with no wire.",
+   "art": "A tall coil with branching sparks and a glowing tube beside it."
+  },
+  {
+   "term": "Patent",
+   "meaning": "A paper from a government that says who first described an invention, and who may sell it.",
+   "example": "Tesla patented his alternating current motor in 1888.",
+   "art": "A paper with a stamp and a small drawing of a motor."
+  },
+  {
+   "term": "Legend",
+   "meaning": "A claim that is told often but fails a test. Nobody named who saw it, or nothing was written down, or nobody has repeated it.",
+   "example": "The story of lamps lit from 26 miles away is a legend.",
+   "art": "A speech bubble that fades away at the edges."
+  },
+  {
+   "term": "Finding",
+   "meaning": "A claim that someone saw, wrote down at the time, and that others have repeated.",
+   "example": "That a rubbed comb attracts tape is a finding, because anyone can repeat it today.",
+   "art": "A notebook with a tick beside an experiment."
+  },
+  {
+   "term": "Wireless power",
+   "meaning": "Sending energy across a gap through a field, with no wire. It works well over short gaps.",
+   "example": "An electric toothbrush charges on its stand with no metal touching.",
+   "art": "A toothbrush on a stand with curved lines between."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "Two or more atoms joined together.",
+   "example": "A molecule of water has two hydrogen atoms and one oxygen atom.",
+   "art": "Three joined balls in a V shape."
+  },
+  {
+   "term": "Quark",
+   "meaning": "A particle that is smaller than a proton. Protons are built from three quarks.",
+   "example": "Each quark carries a part of a step of charge, and the three in a proton add up to one whole step. Single quarks are never found alone.",
+   "art": "A circle holding three small dots."
+  },
+  {
+   "term": "Positron",
+   "meaning": "A particle with the same mass as an electron and the opposite charge.",
+   "example": "Carl Anderson found the first positron in 1932 in tracks made by cosmic rays.",
+   "art": "A small dot with a plus sign next to an electron with a minus sign."
+  },
+  {
+   "term": "Amber",
+   "meaning": "A hard, golden resin that has dried from tree sap over millions of years.",
+   "example": "In ancient Greece people found that rubbed amber picked up feathers, and the Greek word for amber gave us 'electricity'.",
+   "art": "A golden stone with a feather leaning towards it."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Two Tapes Test: how many kinds of charge are there?",
+   "mins": 46,
+   "days": 1,
+   "question": "If you peel two strips of sticky tape apart, do they attract or repel other charged things? Is there any object that repels both tapes?",
+   "predict": "Before you start, guess what a rubbed comb will do to the two tapes. Will it pull both, push both, or push one and pull the other? Say why you think so.",
+   "fair_test": "Every strip is the same length, torn from the same roll and peeled apart in one quick pull. The object is held 3 centimetres from a tape and never touches it. Each object is rubbed 20 times. Every try uses a fresh pair of tapes, because a tape loses its charge when something touches it. Each object is tested three times, because one try can be a fluke.",
+   "results_table": [
+    "Object",
+    "Try",
+    "What it does to the top tape (attracts, repels or nothing)",
+    "What it does to the bottom tape (attracts, repels or nothing)"
+   ],
+   "materials": [
+    {
+     "item": "clear sticky tape, a roll with at least 6 metres on it",
+     "qty": 1,
+     "buy": "b-tape-roll"
+    },
+    {
+     "item": "a wooden ruler or a pencil, to hang the strips from",
+     "qty": 1
+    },
+    {
+     "item": "plastic or steel tumblers of the same height, to hold up the ruler",
+     "qty": 2
+    },
+    {
+     "item": "a plastic comb",
+     "qty": 1,
+     "buy": "b-comb"
+    },
+    {
+     "item": "a balloon, blown up and tied",
+     "qty": 1,
+     "buy": "b-balloons"
+    },
+    {
+     "item": "a plastic ruler, to rub and test",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "something woollen to rub with, such as a woollen scarf or sleeve (or your own dry hair)",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper for the results table",
+     "qty": 1
+    }
+   ],
+   "safety": "Keep the balloon away from children under 5, and bin a burst balloon at once, because the pieces can choke a small child.",
+   "record": "Fill in the table for three tries of each object. Then sort the objects into groups by what they did to the two tapes. Write one sentence each for what you think, what you saw and why.",
+   "context": "In this experiment you peel sticky tape to make two tapes that behave in opposite ways. Then you test a comb, a balloon, a ruler and a finger against them. You find out how many kinds of charge it takes to explain everything you see.",
+   "setup": [
+    {
+     "art": "Two tumblers standing 20 centimetres apart with a wooden ruler laid across their rims, and a small sheet of paper behind.",
+     "caption": "1. Stand two tumblers 20 centimetres apart and lay a ruler across them."
+    },
+    {
+     "art": "A hand pressing a strip of tape on a table, with a second strip pressed on top of it and both folded ends sticking up as handles.",
+     "caption": "2. Stick one strip on the table. Press a second strip on top, with both ends folded over as handles."
+    },
+    {
+     "art": "A child lifting the stuck pair off the table together, then pulling the two strips apart in one quick pull.",
+     "caption": "3. Lift the pair off the table together. Then pull the strips apart in one quick pull."
+    },
+    {
+     "art": "Two strips hanging from the ruler, one leaning towards a plastic comb held 3 centimetres away.",
+     "caption": "4. Hang the two strips from the ruler, well apart. Bring a rubbed comb near each."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Stand two tumblers 20 centimetres apart. Lay the ruler across their rims. Tear off six strips of tape, each about as long as your hand. Fold 1 centimetre at one end of each strip to make a handle. Put the strips on the edge of the table, ready to use. Switch the fan off and dry your hands.",
+     "say": "We will make two kinds of tape. First we need a bridge to hang them from. Why do you think I asked you to switch the fan off?",
+     "kid": "Build the bridge of tumblers and a ruler. Tear six strips. Fold a handle on each. Fan off.",
+     "adult": false,
+     "parent": "Fan air moves the strips and hides the small pushes we want to see. Use a wooden ruler or a pencil, not a steel one, because steel could carry the charge away from the tape."
+    },
+    {
+     "id": "s2",
+     "mins": 6,
+     "do": "Make one pair. Stick a strip firmly on the table, sticky side down, handle up. Write B on its handle. Press a second strip on top and write T on its handle. Rub along the top with a fingertip. Lift both off the table together by their handles. Then pull them apart in one quick, smooth pull. Stick the handle of T to the ruler so that it hangs. Bring B by its handle to 3 centimetres from T.",
+     "say": "We call one strip the top tape and the other the bottom tape. What do you think they will do when they come close?",
+     "kid": "Make a pair, T and B. Pull them apart fast. Hang T. Bring B near.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did the two tapes do when they came close?",
+       "good": [
+        "They leaned towards each other.",
+        "They attracted.",
+        "They were pulled together."
+       ]
+      }
+     ],
+     "parent": "The strips should swing together within a second and often stick. Do not say which tape has which charge, because that depends on the brand of tape. If nothing moves, read the damp-day help in step 8."
+    },
+    {
+     "id": "s3",
+     "mins": 3,
+     "do": "Ask for the prediction and the reason. Write both at the top of the results page. Ask a second guess too: will any object repel both tapes?",
+     "say": "A rubbed comb will meet two tapes. Will it pull both, push both, or push one and pull the other? Why do you think so?",
+     "kid": "Write your guess and your reason. Will any object push away both tapes?",
+     "adult": false,
+     "parent": "Do not say who is right. The tapes will answer. A child who guesses 'pull both' or 'push both' has a good idea to test."
+    },
+    {
+     "id": "s4",
+     "mins": 9,
+     "do": "Test the tapes against each other. Make two fresh pairs. Call them T1 and B1, and T2 and B2. Hang T1. Bring B1 near, then T2 near, each to 3 centimetres. Then hang B1 and bring B2 near. Write attracts or repels for each meeting. Do this whole round three times with fresh pairs each time.",
+     "say": "Look at which meetings pulled together and which pushed apart. What do you notice about two tapes of the same name?",
+     "kid": "Hang T1. Bring B1, then T2. Then hang B1 and bring B2. Write what each did. Do it three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which meetings were pushes and which were pulls?",
+       "good": [
+        "Same names pushed apart.",
+        "Different names pulled together.",
+        "T and B attracted. T with T and B with B repelled."
+       ]
+      }
+     ],
+     "parent": "Expect top with bottom to attract, top with top to repel, and bottom with bottom to repel. If the strips touch each other they lose their charge, so make a fresh pair."
+    },
+    {
+     "id": "s5",
+     "mins": 12,
+     "do": "Now test the objects. For each try, make one fresh pair. Hang T at the left end of the ruler and B at the right end, 20 centimetres apart. Rub the comb 20 times on wool or dry hair. Bring the comb to 3 centimetres from T, then from B. Write what each tape did. Do three tries with the comb, each with a fresh pair. Then do the same with the balloon and with the plastic ruler.",
+     "say": "The comb has been rubbed, so it has a charge. Does it push or pull each tape? Write it down. Remember to use a fresh pair every time.",
+     "kid": "Rub the comb 20 times. Bring it near T and then near B. Write what happens. Do three tries.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did the comb treat the two tapes in the same way?",
+       "good": [
+        "No. It pushed one and pulled the other.",
+        "It repelled one tape and attracted the other."
+       ]
+      }
+     ],
+     "parent": "Hang the tapes far apart so they cannot reach each other. Let your child do the rubbing and the holding. A grown-up can make the next fresh pair while the child writes. If a tape sticks to the object, that pair is finished."
+    },
+    {
+     "id": "s6",
+     "mins": 5,
+     "do": "Test your bare finger. Make three fresh pairs, one for each try. Do not rub the finger. Bring a clean, dry finger to 3 centimetres from T, then from B. Write what each tape did.",
+     "say": "Your finger was not rubbed on anything. What do you think it will do to the tapes?",
+     "kid": "Bring a dry finger near T and then near B. Write what happens.",
+     "adult": false,
+     "parent": "A neutral finger usually pulls both tapes a little. The pull is weak, so hold the finger very close and keep your hand steady."
+    },
+    {
+     "id": "s7",
+     "mins": 5,
+     "do": "Sort the objects. Make a group for objects that pushed one tape and pulled the other. Make another group for objects that pulled both. Look at your table for an object that pushed both. Then write three sentences: what I think, what I saw, why.",
+     "say": "Did any object push both tapes away? What would that mean? What does it mean that your finger pulled both?",
+     "kid": "Sort the objects into groups. Did any push both tapes? Write what you think, saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What would it mean if one object had pushed both tapes?",
+       "good": [
+        "There might be a third kind of charge.",
+        "It would not fit the two kinds we found, so we would test again."
+       ]
+      }
+     ],
+     "parent": "Most families find that each rubbed object pushes one tape and pulls the other, and nothing pushes both. The test cannot tell which tape has which kind of charge. Another test would be needed, and the answer changes with the brand of tape. It also cannot show that a third kind of charge does not exist anywhere, only that none showed up here.",
+     "think": "You tested four things and found two groups. How many more things would you test before you felt sure there is no third kind?"
+    },
+    {
+     "id": "s8",
+     "mins": 1,
+     "do": "If the strips hardly move, the air is probably damp. Pull the strips apart faster. Tear shorter strips, about 8 centimetres, because lighter strips move more. Work in the driest room at home, in the afternoon, with the fan off. If you have an air conditioner with a dry mode, run it for 15 minutes first. Keep your hands dry.",
+     "say": "On a damp day, the charge leaks away through the air quickly. Fast peeling and short strips help.",
+     "kid": "Damp day? Pull faster. Use shorter strips. Use the driest room.",
+     "adult": false,
+     "parent": "This help step takes no time of its own. In the monsoon the tapes may hold their charge for under a minute, so work quickly after each peel. A plan for a day of cool, dry air is another backup: try the test in winter mornings."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The tape-lean ladder: how does the push change with distance?",
+   "mins": 28,
+   "days": 1,
+   "question": "A charged balloon pushes a hanging tape away. How much does the tape lean when the balloon is 16, 8, 4 and 2 centimetres away?",
+   "predict": "Guess how far the tape will lean at each distance. When the balloon comes half as close, will the lean be the same, double, or more than double? Say why you think so.",
+   "fair_test": "The same balloon is rubbed 20 times before every try. The tape is always the same kind, the one the balloon pushed away in the Two Tapes Test. The balloon is always held at the height of the tape's tip. Only the distance changes. Each distance is tried three times, because one try can be a fluke.",
+   "results_table": [
+    "Distance from tape to balloon (centimetres)",
+    "Lean, try 1 (centimetres)",
+    "Lean, try 2 (centimetres)",
+    "Lean, try 3 (centimetres)"
+   ],
+   "materials": [
+    {
+     "item": "two tumblers, a wooden ruler and sticky tape, set up as before",
+     "qty": 1
+    },
+    {
+     "item": "a balloon, blown up and tied",
+     "qty": 1,
+     "buy": "b-balloons"
+    },
+    {
+     "item": "something woollen to rub with, or your own dry hair",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of paper with vertical pencil lines 1 centimetre apart, stuck on the wall or a book behind the tape",
+     "qty": 1
+    },
+    {
+     "item": "a ruler to measure the distance from tape to balloon",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a pencil and paper for the results table",
+     "qty": 1
+    }
+   ],
+   "safety": "Keep the balloon away from children under 5, and bin a burst balloon at once, because the pieces can choke a small child.",
+   "record": "Fill in the table. For each distance, write how far the bottom of the tape moved along the lines, in centimetres. Circle the middle value of the three tries. Draw a bar for each distance. Then write what you think, what you saw and why.",
+   "context": "In this experiment you hold one charged balloon at four distances from a hanging tape and measure how far the tape leans. You find out how quickly the push gets stronger as the balloon comes closer.",
+   "setup": [
+    {
+     "art": "A paper sheet with vertical lines on a wall, with a tape hanging from a ruler across two tumblers in front of it.",
+     "caption": "1. Hang a fresh tape in front of the lined paper. Make sure the tape hangs still."
+    },
+    {
+     "art": "A balloon being rubbed on a woollen sleeve.",
+     "caption": "2. Rub the balloon on wool or hair 20 times before every try."
+    },
+    {
+     "art": "A balloon held at 16, 8, 4 and 2 centimetres from a hanging tape, with the tape leaning more each time.",
+     "caption": "3. Hold the balloon at the tape's tip height at 16, 8, 4 and 2 centimetres."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 5,
+     "do": "Make one fresh pair of tapes as in the Two Tapes Test. Test the balloon on both tapes, and pick the tape that the balloon pushes away. Hang only that tape from the ruler, in front of the lined paper. Throw away the other tape. Stand the ruler so the tape hangs 1 centimetre from the paper, with its tip at the zero line.",
+     "say": "We use the tape that the balloon pushes away. A tape that is pulled might stick to the balloon, and that would end the test. Can you see why?",
+     "kid": "Find which tape the balloon pushes. Hang it in front of the lined paper.",
+     "adult": false,
+     "parent": "Use the same tape each time. Test the balloon on both tapes and keep the one that is pushed away. Use the same tape each time."
+    },
+    {
+     "id": "e2s2",
+     "mins": 3,
+     "do": "Ask for the prediction and the reason. Write both on the results page.",
+     "say": "When the balloon is half as close, will the lean be the same, double, or more than double? Why do you think so?",
+     "kid": "Guess the lean at each distance. Write your guess and your reason.",
+     "adult": false,
+     "parent": "Do not say who is right. Many children guess the lean doubles each time the distance halves."
+    },
+    {
+     "id": "e2s3",
+     "mins": 14,
+     "do": "For each distance, rub the balloon 20 times, then hold it at the tape's tip height at 16 centimetres from the tape. Measure the lean of the tape's tip against the lines. Write it down. Then try 8, 4 and 2 centimetres. Make a fresh tape if the old one touches the balloon. Do the whole ladder three times.",
+     "say": "Rub the balloon each time, because it loses some charge. How far does the tip move at each distance?",
+     "kid": "Rub the balloon. Hold it 16, 8, 4 and 2 centimetres away. Write each lean. Do it three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "When the balloon came half as close, did the lean double or grow even more?",
+       "good": [
+        "It grew more than double.",
+        "It grew a lot more as the balloon came close."
+       ]
+      }
+     ],
+     "parent": "Expect almost no lean at 16 centimetres, a small lean at 8, and a big lean at 4 and 2. The exact numbers will differ with the balloon and the day. If a tape swings wildly, stand still and do not breathe on it. If there is no lean at any distance, read the help below."
+    },
+    {
+     "id": "e2s4",
+     "mins": 6,
+     "do": "Circle the middle lean for each distance. Draw one bar for each distance on a graph. Then write: what I think, what I saw, why. If no lean showed at any distance, make the strip shorter and rub the balloon more strokes, and try again.",
+     "say": "The push does not grow in steady steps. It rushes up when the balloon gets close. What do you think happens at 1 centimetre?",
+     "kid": "Circle the middle lean for each distance. Draw four bars. Write what you saw.",
+     "adult": false,
+     "parent": "Scientists found that when the distance halves, the force between two small charges becomes 4 times as big. A balloon is large, so your numbers will not match that exactly. What the test cannot tell us is the force itself, only the lean it causes.",
+     "think": "At 2 centimetres the balloon is close to touching the tape. What would you test next to find out if the force ever stops growing?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Bend a stream of water with a comb",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity a thin stream of tap water bends towards a charged comb. It shows that a charged thing can pull on something that has no overall charge, and that the pull works across a gap.",
+   "materials": [
+    {
+     "item": "a plastic comb",
+     "qty": 1,
+     "buy": "b-comb"
+    },
+    {
+     "item": "something woollen or your own dry hair",
+     "qty": 1
+    },
+    {
+     "item": "a kitchen tap that can run a very thin stream",
+     "qty": 1
+    },
+    {
+     "item": "puffed rice or small scraps of paper, for the backup",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Turn the tap down to a pencil-thin stream, rub the comb, and bring it near the stream."
+    }
+   ],
+   "record": "Draw the stream with and without the comb near it. Write how far from the stream the comb was when the stream began to bend.",
+   "setup": [
+    {
+     "art": "A kitchen tap running a thin, straight stream into a steel sink.",
+     "caption": "1. Turn the tap down until the stream is about as thin as a pencil."
+    },
+    {
+     "art": "A child rubbing a plastic comb on a woollen scarf.",
+     "caption": "2. Rub the comb 20 times on wool or on dry hair."
+    },
+    {
+     "art": "A comb held beside the stream with the water bending towards it.",
+     "caption": "3. Hold the comb beside the stream, about 2 centimetres away."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 4,
+     "do": "Turn the tap down to a thin steady stream about as thick as a pencil. Look at it for a moment. Then hold an unrubbed comb beside the stream, 2 centimetres away.",
+     "say": "Water is not charged. Watch the stream. What do you think a comb that has not been rubbed will do?",
+     "kid": "Run a thin stream. Hold a plain comb beside it. Watch.",
+     "adult": false,
+     "parent": "Hold the comb beside the stream and do not let it touch the water. If the stream breaks into drops, turn the tap down a little."
+    },
+    {
+     "id": "a1s2",
+     "mins": 6,
+     "do": "Rub the comb 20 times on wool or dry hair. Hold it 2 centimetres from the stream, at the same height as before. Slowly move it 10 centimetres away, then back. Try three times.",
+     "say": "Does the stream bend now? How far away can the comb be before the stream stops bending?",
+     "kid": "Rub the comb. Hold it near the stream. Move it away and back.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The stream carries no charge overall. Why might a charged comb still pull on it?",
+       "good": [
+        "The comb's field shifts the charge inside the water.",
+        "The comb moves the charges in the water so the near side has the opposite kind.",
+        "A charged thing can pull on a neutral thing by induction."
+       ]
+      }
+     ],
+     "parent": "The stream should bend towards the comb in a clear curve. If it does not, rub the comb for longer, and dry the comb with a towel. On a damp day, use puffed rice or paper scraps instead, as in the backup."
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Backup, or a second test. Put some puffed rice or paper scraps on the table. Hold the rubbed comb 3 centimetres above them. Then try a rubbed balloon. Watch which one lifts more.",
+     "say": "The water bent and the rice jumps. Neither had any charge to begin with. What do they have in common with your finger in the tape test?",
+     "kid": "Hold the comb over puffed rice. Then try the balloon. Which lifts more?",
+     "adult": false,
+     "parent": "This links to the finger in the Two Tapes Test. A neutral thing was pulled by both tapes, and it is pulled by a charged comb too, because charge shifts inside it.",
+     "think": "A neutral thing is pulled by a charged comb, whichever kind of charge the comb has. Why would that be?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Hide a charged tape inside a steel tumbler",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you put a charged tape inside a steel tumbler and bring a charged balloon close to the outside. You find out whether a closed metal shell keeps the balloon's field out, which is how a Faraday cage works.",
+   "materials": [
+    {
+     "item": "a steel tumbler about 8 centimetres wide",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "sewing thread",
+     "qty": 1,
+     "buy": "b-thread"
+    },
+    {
+     "item": "clear sticky tape",
+     "qty": 1,
+     "buy": "b-tape-roll"
+    },
+    {
+     "item": "a balloon, blown up and tied",
+     "qty": 1,
+     "buy": "b-balloons"
+    },
+    {
+     "item": "something woollen to rub with",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Hang a charged tape inside the tumbler, bring a charged balloon near, then try the same with the tumbler taken away."
+    }
+   ],
+   "record": "Write how far the tape leaned in three cases. Case 1: balloon outside the tumbler. Case 2: balloon at the same distance with no tumbler. Case 3: no balloon.",
+   "setup": [
+    {
+     "art": "A pencil across the top of a steel tumbler with a thread hanging from it and a tape on the thread inside the tumbler.",
+     "caption": "1. Hang a charged tape on a thread inside the tumbler, from a pencil laid across the top."
+    },
+    {
+     "art": "A charged balloon held next to the outside of the tumbler at the height of the tape, with the tape hanging still.",
+     "caption": "2. Hold the balloon against the outside of the tumbler. Watch the tape."
+    },
+    {
+     "art": "The same tape hanging in the open with the balloon held at the same distance, and the tape leaning away.",
+     "caption": "3. Take the tumbler away. Hold the balloon at the same distance from the tape."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 6,
+     "do": "Lay a pencil across the top of the tumbler. Tie thread to the middle of the pencil so the thread hangs in the centre of the tumbler. Make a fresh pair of tapes. Rub the balloon 20 times and find which tape the balloon pushes away. Stick that tape's handle to the thread. The tape should hang in the middle of the tumbler, with its tip about 3 centimetres above the bottom.",
+     "say": "We hang the tape in the middle of the tumbler, away from the steel. A charged tape also pulls on steel close by. Why do you think it matters that the tape hangs in the middle?",
+     "kid": "Hang the pushed-away tape in the middle of the tumbler.",
+     "adult": false,
+     "parent": "The tape should hang still and centred, at least 3 centimetres from the wall. If the tape leans to the wall by itself, hang it further in the middle or use a wider tumbler."
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "Rub the balloon 20 times. Hold it flat against the outside of the tumbler wall, at the height of the tape. Do not let it touch the tape. Watch the tape for 5 seconds. Then take the tumbler away carefully and hang the same tape from the pencil in the open. Hold the balloon at the same distance from the tape as before. Rub the balloon again each time. Do each case three times.",
+     "say": "In which case will the tape lean away from the balloon? Why do you think so?",
+     "kid": "Balloon outside the tumbler: watch the tape. Then take the tumbler away. Try again.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did the steel tumbler do to the balloon's push?",
+       "good": [
+        "It kept it out.",
+        "It shielded the tape.",
+        "The charge in the steel moved to cancel the balloon's field inside."
+       ]
+      }
+     ],
+     "parent": "Expect the tape to stay still, or almost still, while the steel is in the way. With the tumbler removed, the tape should lean clearly. Because the top of the tumbler is open, the shield is not perfect. A closed box or mesh does better."
+    },
+    {
+     "id": "a2s3",
+     "mins": 6,
+     "do": "Write down the three cases. Ask your child to say why a closed steel box could keep out a charged balloon's field.",
+     "say": "Inside the steel, some electrons can move freely. What do you think they do when the balloon comes close?",
+     "kid": "Write what the tape did in each case. Say why the steel helps.",
+     "adult": false,
+     "parent": "The free electrons in the steel shift until their own field cancels the balloon's field inside. This happens in far less than a second. A mesh with small holes works nearly as well as solid steel.",
+     "think": "A car is a metal box. Where would you want to be in a thunderstorm, and why?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Legend or finding? Three questions for eight claims",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you sort eight claims into findings and legends. For each one you ask three questions: who saw it, what was written down, and has anyone done it again. Then you try the questions on a claim from your own life.",
+   "materials": [
+    {
+     "item": "a pencil and paper to write the three questions at the top",
+     "qty": 1
+    },
+    {
+     "item": "a comb and a few paper scraps to test claim 1",
+     "qty": 1,
+     "buy": "b-comb"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Read the eight claims aloud, sort them, and then find one claim from your own life to test."
+    }
+   ],
+   "record": "Write the three questions at the top of a page. Write each claim's number under 'finding', 'legend' or 'not enough evidence yet', with the reason.",
+   "setup": [
+    {
+     "art": "Three questions written at the top of a page: who saw it, what was written down, has anyone repeated it.",
+     "caption": "1. Write the three questions at the top of a page."
+    },
+    {
+     "art": "Eight numbered claims on slips of paper laid in a row on a table.",
+     "caption": "2. Lay out the eight claims in a row."
+    },
+    {
+     "art": "Slips sorted into three columns on the page: finding, legend and not enough evidence yet.",
+     "caption": "3. Sort the claims into three columns."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Write the three questions at the top of a page: Who saw it? What was written down at the time? Has anyone done it again? Tell your child that a finding passes all three and a legend fails at least one.",
+     "say": "A claim can be told by millions of people and still not be true. These three questions help us decide how much to trust a claim.",
+     "kid": "Write the three questions. A finding passes all three.",
+     "adult": false,
+     "parent": "The three questions are a tool, not a proof. A claim that fails them is not shown to be false. It is just not yet shown to be true."
+    },
+    {
+     "id": "a3s2",
+     "mins": 10,
+     "do": "Read the claims aloud one at a time and sort each. Claim 1: a comb rubbed on dry hair picks up scraps of paper (test it now). Claim 2: a message says a scientist made a ray that stops every aeroplane, and nobody has ever seen it. Claim 3: lightning never strikes the same place twice. Claim 4: a book printed long after someone died says they did a wonder that nobody wrote down at the time. Claim 5: sticky tape peeled in a dark room glows faintly, which many people with rested eyes have seen. Claim 6: a video says a small stone worn on the wrist removes all the charge from your body for life. Claim 7: Tesla's alternating current motor is in fans and pumps, and anyone can read his patents. Claim 8: a friend says a steel box blocks a charged balloon's field, and offers to show you.",
+     "say": "Take each claim and ask the three questions. Who saw it? Was it written down at the time? Has anyone done it again?",
+     "kid": "Read each claim. Ask the three questions. Sort it.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which claim fails all three questions?",
+       "good": [
+        "Claim 6, the stone, because nobody is named, nothing is written down and nobody has repeated it.",
+        "The ray in claim 2 fails all three."
+       ]
+      }
+     ],
+     "parent": "Suggested sorting. Findings: 1 (test it now), 5, 7 and 8 (you can test it yourself, as in the steel tumbler). Legends or untested: 2, 4 and 6. Claim 3 fails the repeat test, because tall towers are struck many times in a year. Let your child argue if they disagree."
+    },
+    {
+     "id": "a3s3",
+     "mins": 5,
+     "do": "Ask your child to pick one claim from their own life. It could be an advertisement, a forwarded message or a rumour. Ask the three questions of it and write down the answers.",
+     "say": "Think of something you have heard that sounds amazing. Who saw it? What was written down? Has anyone done it again?",
+     "kid": "Pick one claim from your own life. Ask the three questions.",
+     "adult": false,
+     "parent": "Be gentle with beliefs your child's family holds dear. Asking the three questions is not saying a claim is false.",
+     "think": "Does a claim become more likely to be true because many people repeat it?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Does the weather change the tapes? A five-day record",
+   "days": 5,
+   "mins": 80,
+   "context": "In this project you hang two tapes at the same time each day and measure how far apart they stay after one minute. You find out whether damp air, dry air, or the weather changes how long tape holds its charge.",
+   "materials": [
+    {
+     "item": "two tumblers and a wooden ruler to make the bridge",
+     "qty": 1
+    },
+    {
+     "item": "clear sticky tape",
+     "qty": 1,
+     "buy": "b-tape-roll"
+    },
+    {
+     "item": "a ruler to measure the gap",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a sheet of lined paper behind the tapes",
+     "qty": 1
+    },
+    {
+     "item": "a clock or phone stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "a notebook for the weather record",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Set up the bridge and measure the gap at 10 seconds, 1 minute and 3 minutes. Write down how the air feels."
+    },
+    {
+     "day": 2,
+     "mins": 12,
+     "what": "Repeat at the same time of day. Write how the air feels."
+    },
+    {
+     "day": 3,
+     "mins": 12,
+     "what": "Repeat at the same time of day. Write how the air feels."
+    },
+    {
+     "day": 4,
+     "mins": 12,
+     "what": "Repeat at the same time of day. Write how the air feels."
+    },
+    {
+     "day": 5,
+     "mins": 19,
+     "what": "Repeat once more, then draw a graph of all five days and write what you found."
+    }
+   ],
+   "record": "Make a table with one row for each day. Columns: weather and how the air feels, the gap in centimetres at 10 seconds, at 1 minute and at 3 minutes. On day 5, draw a line for each day on one graph.",
+   "setup": [
+    {
+     "art": "Two tumblers with a ruler across and two tapes of the same kind hanging 3 centimetres apart, leaning away from each other.",
+     "caption": "1. Hang two top tapes 3 centimetres apart. They repel and lean away."
+    },
+    {
+     "art": "A hand measuring the gap between two tape bottoms against a lined paper.",
+     "caption": "2. Measure the gap between the bottoms at 10 seconds, 1 minute and 3 minutes."
+    },
+    {
+     "art": "A notebook table with five days of gaps and a weather note on each row.",
+     "caption": "3. Write the gaps and the weather in the table. Do the same at the same time each day."
+    },
+    {
+     "art": "A graph with five coloured lines, gap against time.",
+     "caption": "4. On day 5, draw one line for each day."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 25,
+     "do": "Day 1. Stand the tumblers 20 centimetres apart with the ruler across. Put lined paper behind. Make two fresh pairs of tapes, and hang the two top tapes 3 centimetres apart from the ruler. Start the clock as you let go. Measure the gap between the bottoms of the tapes at 10 seconds, 1 minute and 3 minutes. Write down the weather and whether the air feels damp or dry. Do it twice and use the middle of the two.",
+     "say": "Two tapes of the same kind push each other apart. The gap shows how much charge is left. What do you think will make the gap shrink?",
+     "kid": "Hang two top tapes. Measure the gap at three times. Write the weather.",
+     "adult": false,
+     "parent": "Write whether the clothes on the line are dry, whether it rained, and whether the fan or an air conditioner is on. Always test in the same room at the same time of day. Use fresh strips every time."
+    },
+    {
+     "id": "p1s2",
+     "mins": 12,
+     "do": "Day 2. At the same time and in the same room, make fresh tapes and measure the gap at the same three times. Write the weather.",
+     "say": "What is different about the air today?",
+     "kid": "Repeat the test. Write the weather.",
+     "adult": false,
+     "parent": "Keep the fan state the same each day. A fan blows the strips about and spoils the numbers."
+    },
+    {
+     "id": "p1s3",
+     "mins": 12,
+     "do": "Day 3. Repeat exactly as on days 1 and 2.",
+     "say": "Is the gap bigger or smaller than yesterday? Is the air more damp or more dry?",
+     "kid": "Repeat the test. Write the weather.",
+     "adult": false,
+     "parent": "If nothing changes between days, that is a result too: some places stay damp or dry all week."
+    },
+    {
+     "id": "p1s4",
+     "mins": 12,
+     "do": "Day 4. Repeat exactly as before.",
+     "say": "Which day has had the biggest gap so far?",
+     "kid": "Repeat the test. Write the weather.",
+     "adult": false,
+     "parent": "In a city that is damp all year, the gaps may be small every day. Compare early morning with the afternoon on one day if you want a bigger difference."
+    },
+    {
+     "id": "p1s5",
+     "mins": 19,
+     "do": "Day 5. Repeat the test once more. Then draw a graph with time across and gap up, with one line for each day. Write which days held their charge best and what the weather was on those days.",
+     "say": "Which day's tapes kept pushing each other apart for longest? What was the air like on that day?",
+     "kid": "Repeat the test. Draw one line for each day. Write what you found.",
+     "adult": false,
+     "parent": "Scientists find that damp air lets charge leak away faster, so static is stronger on dry days. Your numbers may or may not show it. What this project cannot tell us is why, which needs a test of the air itself.",
+     "think": "If damp air takes charge away, why might a Delhi winter give more shocks than Chennai?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A charge detector that finds a rubbed comb from 10 centimetres away",
+   "mins": 35,
+   "context": "This is a design problem. You build a detector from household things that shows when something charged is near. Then you make it sensitive enough to notice a rubbed comb from 10 centimetres away.",
+   "problem": "Build a charge detector that moves clearly when a comb rubbed 20 times on wool is held 10 centimetres away. There is more than one good answer.",
+   "constraints": [
+    "Use only things you can find at home, and nothing that plugs into a socket.",
+    "Do not touch the detector with the comb, because touching changes the charge.",
+    "Test at 5, 10 and 15 centimetres, three times each, and write the movement.",
+    "Say how you know that the movement is caused by the comb and not by a breath of air."
+   ],
+   "materials": [
+    "a strip of sticky tape, thread and a pencil",
+    {
+     "item": "kitchen foil, a few small pieces",
+     "buy": "b-foil"
+    },
+    "a steel tumbler or a glass jar to use as a wind shield",
+    {
+     "item": "a plastic comb",
+     "buy": "b-comb"
+    },
+    "something woollen to rub with",
+    "a ruler, paper and a pencil"
+   ],
+   "setup": [
+    {
+     "art": "A tape strip hanging from a ruler across two tumblers in front of a paper with centimetre lines.",
+     "caption": "1. Start with the simplest detector: one tape strip hanging from a ruler."
+    },
+    {
+     "art": "A comb held 10 centimetres from the detector, which leans a little.",
+     "caption": "2. Test it at 5, 10 and 15 centimetres and write how far it moves."
+    },
+    {
+     "art": "A better detector with a very light strip on a long thread inside a jar, with a comb held outside the jar.",
+     "caption": "3. Improve it so it moves more, and compare."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Build the simplest detector. Hang a strip of tape from a ruler on two tumblers. Charge the comb with 20 rubs and hold it 15, 10 and 5 centimetres away. Write how far the strip moves each time. Do each distance three times.",
+     "say": "A detector is only useful if it moves enough to see. How far does yours move at 10 centimetres?",
+     "kid": "Hang a tape strip. Test it with a rubbed comb at 15, 10 and 5 centimetres.",
+     "adult": false,
+     "parent": "A plain strip may move only a little at 10 centimetres. That is the problem to solve. Breathing on the strip makes it move too, so work with the room still and stand back."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 12,
+     "do": "Try the usual fixes one at a time. Use a shorter, thinner strip. Hang the strip from a longer thread. Put the whole detector inside a jar to stop air moving it. Hang a small ball of kitchen foil on a thread. Test each fix at 10 centimetres three times and write the movement.",
+     "say": "Which fix gave the biggest movement? Which one was hardest to keep still?",
+     "kid": "Try one fix at a time. Test at 10 centimetres three times. Write the movement.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a lighter detector move more?",
+       "good": [
+        "The same force moves a lighter thing farther.",
+        "There is less weight to move."
+       ]
+      }
+     ],
+     "parent": "Change one thing at a time so that you know which change helped. A jar with a gap at the top still protects from room air."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try something unusual. Hang a piece of puffed rice or a thin foil strip. Or balance a straw on a pin stuck into an eraser. Test it at 10 centimetres three times. Compare it with your best usual detector.",
+     "say": "Which detector is best at 10 centimetres? Could a different idea beat all of them?",
+     "kid": "Try an unusual detector. Test it at 10 centimetres. Compare.",
+     "adult": false,
+     "parent": "Do not rank the ideas by how clever they are. Rank them by the movement at 10 centimetres, measured in the same way each time."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Write down the best detector, its movement at 5, 10 and 15 centimetres, and one more change you would try.",
+     "say": "How far away could your detector find the comb? How do you know the comb made it move?",
+     "kid": "Write your best detector and its three distances. What would you try next?",
+     "adult": false,
+     "parent": "A good answer to 'how do you know' mentions a test with no comb, or with a comb that was not rubbed."
+    }
+   ],
+   "general": [
+    "Use a lighter strip, such as a thin strip of tape or a narrow strip of foil, because the same force moves it farther.",
+    "Hang it from a longer thread, so that a small sideways push gives a big swing at the bottom.",
+    "Put the detector in a jar or tumbler, so that moving air cannot make it swing, and test the shield with no comb first."
+   ],
+   "creative": [
+    "Hang a tiny ball of kitchen foil from a long silk or cotton thread, because a conducting ball is pulled even when it carries no charge.",
+    "Balance a straw on a pin stuck in an eraser. The long straw swings far when the comb pulls on one end.",
+    "Hang a single puffed-rice grain on a thread. It is very light, and a comb can move it from far away."
+   ],
+   "your_turn": "Design your own detector from things at home. How far away could it find a rubbed comb? Is a detector that moves more always better? What if it also moves when you breathe?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "The Force Ladder: a card game about charge and distance",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "In this card game, two charges start with a pull of 12 units. Change cards make the charges bigger or smaller, or move them nearer or farther. You choose cards to reach a target force. The force doubles when one charge doubles, and falls to a quarter when the distance doubles.",
+   "setup": [
+    {
+     "art": "A table with 24 change cards in a draw pile, 10 target cards in a separate pile and a score sheet.",
+     "caption": "1. Cut out the cards. Shuffle the change cards into one pile and the target cards into another."
+    },
+    {
+     "art": "Each player holding five change cards, with a start card in the middle that says: attract 12 units.",
+     "caption": "2. Deal 5 change cards to each player. Put the start card in the middle."
+    },
+    {
+     "art": "A target card turned up and each player placing two or three cards face down.",
+     "caption": "3. Turn up a target. Everyone puts down 1 to 3 cards face down, then turns them over together."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 change cards",
+     "items": [
+      "Double one charge. Force times 2.",
+      "Double one charge. Force times 2.",
+      "Double one charge. Force times 2.",
+      "Double one charge. Force times 2.",
+      "Double one charge. Force times 2.",
+      "Triple one charge. Force times 3.",
+      "Triple one charge. Force times 3.",
+      "Halve one charge. Force times one half.",
+      "Halve one charge. Force times one half.",
+      "Halve one charge. Force times one half.",
+      "Double the distance. Force times one quarter.",
+      "Double the distance. Force times one quarter.",
+      "Double the distance. Force times one quarter.",
+      "Double the distance. Force times one quarter.",
+      "Triple the distance. Force times one ninth.",
+      "Halve the distance. Force times 4.",
+      "Halve the distance. Force times 4.",
+      "Halve the distance. Force times 4.",
+      "Halve the distance. Force times 4.",
+      "Swap the kind of one charge. Attract becomes repel, and repel becomes attract.",
+      "Swap the kind of one charge. Attract becomes repel, and repel becomes attract.",
+      "Swap the kind of one charge. Attract becomes repel, and repel becomes attract.",
+      "Swap the kind of one charge. Attract becomes repel, and repel becomes attract.",
+      "Swap the kind of one charge. Attract becomes repel, and repel becomes attract."
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "10 target cards",
+     "items": [
+      "Attract 48",
+      "Repel 12",
+      "Repel 24",
+      "Attract 3",
+      "Repel 3",
+      "Attract 96",
+      "Attract 36",
+      "Repel 36",
+      "Attract 6",
+      "Attract 192"
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "1 start card",
+     "items": [
+      "Start. Two charges of different kinds, 1 centimetre apart. They attract with a force of 12 units."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: five rows for rounds 1 to 5, with a column for each player's points",
+     "items": [
+      "Round 1. Points for each player.",
+      "Round 2. Points for each player.",
+      "Round 3. Points for each player.",
+      "Round 4. Points for each player.",
+      "Round 5. Points for each player.",
+      "Total points for each player."
+     ]
+    }
+   ],
+   "rules": [
+    "Every round starts with the same two charges: they attract with a force of 12 units.",
+    "Each player holds 5 change cards. Turn up one target card. It says what force to make, such as Attract 48 or Repel 24.",
+    "Everyone secretly picks 1, 2 or 3 of their cards and puts them face down. Then all turn them over together.",
+    "Work out the new force, one card at a time, starting from 12. Times 2 means the force is doubled. Times one quarter means it is divided by 4. A swap card changes attract to repel, or repel to attract, and never changes the number.",
+    "A player who makes the wrong kind of force, attract or repel, scores 0 for the round.",
+    "A player who makes exactly the target scores 3 points. Otherwise, the player with the right kind of force and the number closest to the target scores 1 point. Tied players each score 1 point.",
+    "Everyone puts the cards they used on the discard pile, and draws back up to 5 cards. When the draw pile runs out, shuffle the discard pile to make a new one.",
+    "Play 5 rounds. The player with the most points wins. If there is a tie, play one more round with a new target.",
+    "Say each sum aloud as you work it out. For example: start 12, double one charge gives 24, halve the distance gives 4 times 24, which is 96."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 24 change cards and the 10 target cards from the printed sheet. Keep them in two piles. Read the start card together. Read three change cards and say what each does to the force.",
+     "say": "Two charges of different kinds pull on each other with a force of 12 units. If we double one charge, what happens to the force? What if we move them twice as far apart?",
+     "kid": "Cut out the cards. Read the start card. Read three change cards.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope. The rule on the cards is Coulomb's rule: the force grows with each charge and falls to a quarter when the distance doubles."
+    },
+    {
+     "id": "g1s2",
+     "mins": 8,
+     "do": "Play round 1 together with all cards face up, so you can talk about it. Turn up a target, such as Attract 48. Find a card, or two, that turns 12 into 48.",
+     "say": "The target is Attract 48. We start at 12. What do we multiply 12 by to get 48? Which card does that?",
+     "kid": "Turn up a target. Find the cards that reach it. Say each sum aloud.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does doubling one charge and then doubling the other make the force 4 times as big?",
+       "good": [
+        "Each doubling doubles the force, so 2 times 2 is 4.",
+        "Both charges count, so doubling both multiplies the force by 4."
+       ]
+      }
+     ],
+     "parent": "For Attract 48 the answer is one card: halve the distance, which multiplies the force by 4. Let your child find it. If a child suggests two double cards, that also gives 4: double one charge, then double the other."
+    },
+    {
+     "id": "g1s3",
+     "mins": 10,
+     "do": "Play rounds 2 to 5 with hands hidden. Use the rules and the score sheet. After each round, show the sums.",
+     "say": "Choose your cards in secret. Say the sums aloud when we turn them over.",
+     "kid": "Choose cards in secret. Turn them over together. Say the sums.",
+     "adult": false,
+     "parent": "With 4 players the cards run out sooner, so shuffle the discards when needed. Wrong kind of force scores 0, so watch the swap cards."
+    },
+    {
+     "id": "g1s4",
+     "mins": 2,
+     "do": "Add up the points. Then ask: which card was the most powerful, and which card made the push or the pull weakest?",
+     "say": "Which card changed the force the most? Why does moving the charges even a little matter so much?",
+     "kid": "Add the points. Which card changed the force most?",
+     "adult": false,
+     "parent": "The strongest single card is halving the distance (times 4). The weakest is tripling it (times one ninth). Distance matters more than charge because it works by squares.",
+     "think": "If you could change only the distance, or only one charge, which would you choose to make a big change?"
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Two kinds of charge and the rule they follow (core)",
+   "tier": "core",
+   "mins": 30,
+   "context": "This sheet asks you to use the Two Tapes Test and the rule for charges to work out what will attract, what will repel and why.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "You pull two sticky tapes apart: a top tape and a bottom tape. What do they do to each other?",
+     "opts": [
+      "They attract",
+      "They repel",
+      "They do nothing"
+     ],
+     "a": 0,
+     "why": "The two strips carry different kinds of charge, and different kinds attract. If you chose repel, you were thinking of two strips with the same kind.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A rubbed comb repels the top tape. What will it do to the bottom tape?",
+     "opts": [
+      "Repel it too",
+      "Do nothing to it",
+      "Attract it"
+     ],
+     "a": 2,
+     "why": "The comb has one of the two kinds of charge. The top tape has the same kind and the bottom tape has the other, so the comb pulls the bottom tape.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Two bottom tapes hung side by side will attract each other.",
+     "a": false,
+     "why": "False. Both were peeled in the same way and carry the same kind of charge, so they repel and lean apart.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "A proton has ____ charge and an electron has ____ charge.",
+     "a": [
+      "positive",
+      "negative"
+     ],
+     "why": "Protons are positive and electrons are negative. A neutral atom has equal numbers of each.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each result by what it suggests about the object.",
+     "cats": [
+      "Charged",
+      "Probably neutral"
+     ],
+     "items": [
+      [
+       "pushes the top tape away and pulls the bottom tape",
+       "Charged"
+      ],
+      [
+       "pulls both tapes a little",
+       "Probably neutral"
+      ],
+      [
+       "pushes the bottom tape away and pulls the top tape",
+       "Charged"
+      ],
+      [
+       "does nothing to either tape",
+       "Probably neutral"
+      ]
+     ],
+     "a": "as given",
+     "why": "A push shows a charge, because only a charge can push. A pull on both tapes is what a neutral thing does, since its charge shifts a little.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each word to its meaning.",
+     "pairs": [
+      [
+       "electric field",
+       "space around a charge where another charge feels a force"
+      ],
+      [
+       "conductor",
+       "a material that lets charge move through it easily"
+      ],
+      [
+       "insulator",
+       "a material that holds charge in place"
+      ],
+      [
+       "coulomb",
+       "the unit for the amount of charge"
+      ]
+     ],
+     "a": "as given",
+     "why": "A conductor lets electrons wander, and an insulator holds them. The field is where the force is felt, and the coulomb counts the charge.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these tape pairs in order of the push, weakest first. The tapes are the same each time.",
+     "a": [
+      "16 centimetres apart",
+      "8 centimetres apart",
+      "4 centimetres apart",
+      "2 centimetres apart"
+     ],
+     "why": "The push gets stronger as the tapes come closer, and faster than steadily: each halving of the distance makes it 4 times as big.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Why does every try in the Two Tapes Test use a fresh pair of tapes?",
+     "lines": 3,
+     "a": "A tape loses its charge when something touches it, and damp air takes charge away too. A used tape could give a weak result and make the test unfair. A fresh pair makes each try start the same way.",
+     "why": "A strong answer says that charge leaks away or is lost on touching, and that a fair test keeps the start the same.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "A friend says the big balloon pulls the small tape but the tape does not pull the balloon. What would you say?",
+     "lines": 3,
+     "a": "Each pulls the other with the same force. The balloon is held still or is heavier, so you notice only the tape moving.",
+     "why": "The two forces are equal. We notice the lighter, free thing moving. A strong answer says the force belongs to both of them.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw two hanging tapes that attract each other, and two that repel. Show which way each tape leans.",
+     "a": "Two tapes leaning towards each other, and two leaning away from each other, with arrows to show the direction.",
+     "why": "Attracting tapes lean together and repelling tapes lean apart, and each moves equally.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "A comb pulls a scrap of paper towards itself.",
+     "views": [
+      {
+       "who": "Classmate A (an imagined view)",
+       "says": "The paper must be charged, or the comb could not pull it."
+      },
+      {
+       "who": "Classmate B (an imagined view)",
+       "says": "The paper can be neutral. The comb's field shifts the charge inside the paper, and then pulls it."
+      }
+     ],
+     "ask": "Which test could show which classmate is right?",
+     "a": "Hold the scrap near the top tape and then near the bottom tape. A charged scrap would push one of them away. A neutral scrap pulls both. Paper is usually neutral, so Classmate B is right.",
+     "why": "A neutral thing is pulled by a charged thing because charge moves inside it. Only a push proves a charge.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "An atom has 8 protons and 8 electrons. How would you describe it?",
+     "opts": [
+      "Positive",
+      "Neutral",
+      "Negative"
+     ],
+     "a": 1,
+     "why": "Equal numbers of positive and negative charge balance. A neutral thing can still be pulled by a charged comb, because its charge shifts.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "Two tapes 1 centimetre apart push with 16 units. How many units at 4 centimetres?",
+     "a": "1",
+     "why": "Four times the distance makes the force 4 × 4 = 16 times smaller, so 16 ÷ 16 = 1.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Two charged tapes move from 3 centimetres apart to 9 centimetres apart. What happens to the force?",
+     "opts": [
+      "It becomes a third as big",
+      "It becomes 3 times as big",
+      "It becomes a ninth as big"
+     ],
+     "a": 2,
+     "why": "Three times the distance means one ninth of the force, because 3 × 3 = 9. If you chose a third, you forgot that the rule uses the square.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Write one thing about charge that nobody can yet explain, and say how you might start to test it.",
+     "lines": 3,
+     "a": "For example: why there are exactly two kinds of charge, or why a proton and an electron have charges of exactly the same size. A test might look for a particle or object that behaves in a third way.",
+     "why": "A good answer names a real open question and an idea for a test. It does not need to be right.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "The field, induction, the cage and the spark (stretch)",
+   "tier": "stretch",
+   "mins": 35,
+   "context": "This sheet uses the idea of a field. You explain why a neutral ball is pulled, why a metal box is safe and why a spark can be harmless.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A charged comb is brought near a hanging foil ball with no charge. The ball swings towards the comb. Why?",
+     "opts": [
+      "The ball is secretly charged already",
+      "The comb's field shifts charge inside the ball",
+      "Foil always swings towards combs"
+     ],
+     "a": 1,
+     "why": "The comb's field pushes the ball's free electrons to one side, so the near side has the opposite charge and is pulled in. This is induction.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "The electric field around a charged comb is there even when no tape is near to show it.",
+     "a": true,
+     "why": "True. The field belongs to the charge. A tape or a ball only shows it by moving.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why are people inside a closed car usually safe from a lightning strike?",
+     "opts": [
+      "The rubber tyres stop the lightning",
+      "Lightning cannot reach the ground",
+      "Charge runs round the outside metal body"
+     ],
+     "a": 2,
+     "why": "The metal body works as a cage, and the charge travels around the outside. A flash that has jumped kilometres of air is not stopped by a few centimetres of tyre.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "A door-handle spark can have thousands of ____ but carries a tiny amount of ____.",
+     "a": [
+      "volts",
+      "charge"
+     ],
+     "why": "Volts measure the push, and the amount of charge is tiny. Harm depends on both.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each word to what it describes.",
+     "pairs": [
+      [
+       "induction",
+       "charge shifts inside an object near a charged thing"
+      ],
+      [
+       "Faraday cage",
+       "a closed metal shell that cancels outside fields inside"
+      ],
+      [
+       "capacitor",
+       "two conductors close together that store charge"
+      ],
+      [
+       "ion",
+       "an atom or molecule that has gained or lost electrons"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each word names a way charge can move, or be held, without needing a spark.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of induction in order, first to last.",
+     "a": [
+      "A negative comb is held near a steel spoon on a dry plastic plate",
+      "The spoon's free electrons shift to its far end",
+      "A finger touches the far end for a moment, and some electrons escape",
+      "The finger and then the comb are taken away, and the spoon is left positive"
+     ],
+     "why": "The comb never touches the spoon. Its field shifts the charge, and touching lets some of the crowded electrons leave.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each material by what it does with charge.",
+     "cats": [
+      "Conductor",
+      "Insulator"
+     ],
+     "items": [
+      [
+       "a steel spoon",
+       "Conductor"
+      ],
+      [
+       "a plastic comb",
+       "Insulator"
+      ],
+      [
+       "a copper wire",
+       "Conductor"
+      ],
+      [
+       "a rubber band",
+       "Insulator"
+      ],
+      [
+       "salty water",
+       "Conductor"
+      ]
+     ],
+     "a": "as given",
+     "why": "Metals have free electrons, and salty water has moving ions. Plastic and rubber hold their charge in place.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A small radio is put into a closed steel tin and goes quiet. Explain what the steel does.",
+     "lines": 3,
+     "a": "The radio waves are fields. The free electrons in the steel shift until they cancel the field inside the tin, so the waves do not reach the radio.",
+     "why": "A strong answer says that the charge in the metal moves and cancels the field inside.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A wall socket in India pushes at 230 volts. A spark of thousands of volts is less dangerous. Explain why.",
+     "lines": 3,
+     "a": "The spark carries a tiny amount of charge for a very short time, and then nothing is left. The socket keeps supplying charge for as long as the path stays joined.",
+     "why": "Harm depends on the push and on how much charge keeps flowing, not on volts alone.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw arrows to show the electric field around one negatively charged ball.",
+     "a": "Arrows pointing towards the ball from all sides, crowded close to it and further apart farther away.",
+     "why": "By the rule for drawing fields, arrows point the way a small positive charge would be pushed, which is towards a negative charge.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Two ideas about static sparks.",
+     "views": [
+      {
+       "who": "A classmate (an imagined view)",
+       "says": "A spark from a door handle is only static, so it is never a worry."
+      },
+      {
+       "who": "A phone repair technician (an imagined view)",
+       "says": "A small spark can still harm tiny electronic parts, so I touch a metal case first."
+      }
+     ],
+     "ask": "Can both views be right?",
+     "a": "Yes. A tiny spark is harmless to a person because very little charge moves. It can still damage delicate circuits, which are far smaller.",
+     "why": "The harm depends on what the charge flows through. A body and a tiny chip react differently.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Which change makes the push between two charges weakest?",
+     "opts": [
+      "Moving them 3 times farther apart",
+      "Doubling both charges",
+      "Moving them twice as close"
+     ],
+     "a": 0,
+     "why": "Moving 3 times farther gives one ninth of the force. Doubling both charges gives 4 times, and halving the distance also gives 4 times.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "Two tapes 3 centimetres apart push with 18 units. How many units when they are 1 centimetre apart?",
+     "a": "162",
+     "why": "One third of the distance makes the force 3 × 3 = 9 times bigger, and 18 × 9 = 162.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A negatively charged object always attracts a neutral object.",
+     "a": true,
+     "why": "True. Its field shifts the charge in the neutral object, so the near side is positive. The pull on the near side is stronger than the push on the far side.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw a steel spoon beside a negative comb. Mark where the electrons crowd and which end is positive.",
+     "a": "The electrons crowded at the far end from the comb, and the end near the comb positive, with a plus sign near the comb.",
+     "why": "The comb's field pushes the spoon's free electrons away from it, so the near end has too few.",
+     "outcome": 3
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Legends, radio and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks you to sort legends from findings, use the rule for charges in harder sums and think about what we still cannot explain.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A story says lamps were lit without wires from far away. It first appeared in a book 40 years later. What next?",
+     "opts": [
+      "Believe it, since a book printed it",
+      "Say it is certainly false",
+      "Look for notes from the time and a repeat"
+     ],
+     "a": 2,
+     "why": "Notes from the time and a repeat are what turn a story into a finding. A claim that fails the tests is not shown false, only not shown true.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A claim that fails the three questions is proved false.",
+     "a": false,
+     "why": "False. It only means we have no good evidence yet. Evidence might turn up later.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these is a legend, by the three questions?",
+     "opts": [
+      "A sailor's tale that nobody saw or wrote down",
+      "A recipe tried in many kitchens",
+      "A motor with a published patent"
+     ],
+     "a": 0,
+     "why": "A legend has no named witness, no notes from the time and no repeat. A recipe and a patent can be checked.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "Charge comes in whole steps. You can have 5 or 6 extra electrons, but never ____.",
+     "a": [
+      "five and a half",
+      "5.5",
+      "5 and a half"
+     ],
+     "why": "Charge goes up in steps of one electron's charge, so half a step is never found on a thing.",
+     "outcome": 6
+    },
+    {
+     "t": "sort",
+     "p": "Sort each claim by whether it passes the tests for a finding.",
+     "cats": [
+      "Passes",
+      "Fails"
+     ],
+     "items": [
+      [
+       "A cousin saw it, nobody else did, and there is no photo",
+       "Fails"
+      ],
+      [
+       "Three schools repeated it and wrote their numbers",
+       "Passes"
+      ],
+      [
+       "A book printed 50 years later tells it, with no notes",
+       "Fails"
+      ],
+      [
+       "A dated video with a witness, repeated by others",
+       "Passes"
+      ]
+     ],
+     "a": "as given",
+     "why": "A finding has a named witness, notes from the time and a repeat by others. A claim missing all three is a legend.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Rank these pairs by the push between them, weakest first. All sizes are in units, and distances in centimetres.",
+     "a": [
+      "1 and 1 at 4 centimetres",
+      "2 and 1 at 4 centimetres",
+      "2 and 2 at 4 centimetres",
+      "1 and 1 at 1 centimetre"
+     ],
+     "why": "Multiply the two charges and divide by the distance times itself. The four pairs give 1 over 16, 2 over 16, 4 over 16 and 1 over 1.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Bose showed wireless signals in Kolkata in 1895 and did not patent his early work. Marconi patented his and became famous.",
+     "views": [
+      {
+       "who": "Someone who values sharing (an imagined view)",
+       "says": "Bose gave more to the world by publishing freely, so that anyone could build on it."
+      },
+      {
+       "who": "Someone who values protecting inventions (an imagined view)",
+       "says": "A patent lets an inventor fund more work, and it gives a way to settle who made what."
+      }
+     ],
+     "ask": "Which would you choose to do, and what is the cost of each choice?",
+     "a": "Answers vary. A strong answer names a gain and a cost for each, such as wide use against a lack of money or credit.",
+     "why": "Both choices have costs. Sharing can leave the inventor out of the story, and a patent can slow others down.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A tape is pushed with 5 units at 6 centimetres. At what distance would the force be 20 units?",
+     "opts": [
+      "12 centimetres",
+      "3 centimetres",
+      "1.5 centimetres"
+     ],
+     "a": 1,
+     "why": "4 times the force needs half the distance, because halving the distance gives 4 times the force. Half of 6 is 3.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Your finger never truly touches a table. Use what you know about charge to say what 'touching' means.",
+     "lines": 3,
+     "a": "The outer electrons of the finger and the table repel each other, so the two never get closer than a tiny gap. We call the push 'touch'.",
+     "why": "A strong answer says that the hardness comes from the electric force between electrons.",
+     "outcome": 1
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? A top tape, a bottom tape, a rubbed comb, a bare finger.",
+     "a": "The bare finger, because it is neutral and the others carry charge.",
+     "why": "The finger pulls both tapes without pushing either. The others each push one of the tapes.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Scientists have found a third kind of charge.",
+     "a": false,
+     "why": "False. Every charged thing ever tested behaves like one of the two kinds. The question of why there are two is still open.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a graph with distance across and force up for two charges. Mark 1, 2 and 4 centimetres.",
+     "a": "A curve that starts high at 1 centimetre and drops to a quarter at 2 and a sixteenth at 4, flattening out as it goes right.",
+     "why": "A force that falls with the square of the distance falls steeply at first and then flattens.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Is the electric field a real thing, or a useful way of doing sums?",
+     "views": [
+      {
+       "who": "A physicist who treats the field as real (an imagined view)",
+       "says": "The field carries energy and ripples through empty space as waves, so it must be something."
+      },
+      {
+       "who": "A physicist who treats it as a tool (an imagined view)",
+       "says": "The field is a handy way to get the forces right, and we need not say more than that."
+      }
+     ],
+     "ask": "What test could help decide?",
+     "a": "Answers vary. A strong answer notes that both views make the same predictions so far, and says what new kind of test might tell them apart.",
+     "why": "Scientists still disagree about what a field is, though they agree on every number it gives.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "Two charges push with 36 units at 2 centimetres. How many units at 6 centimetres?",
+     "a": "4",
+     "why": "Three times the distance gives one ninth of the force, and 36 ÷ 9 = 4.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Write one question about charge that nobody can answer yet. Say how someone might start to test it.",
+     "lines": 3,
+     "a": "For example: why the charges of a proton and an electron match so closely. Someone might measure them more exactly, or look for a particle with a different charge.",
+     "why": "A good answer is a real open question with an idea for a test.",
+     "outcome": 6
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A rubbed ruler repels tape A and attracts tape B. Your finger attracts both tapes. What does this suggest?",
+   "opts": [
+    "The finger has a third kind of charge",
+    "The finger is probably neutral",
+    "The finger has the ruler's kind of charge"
+   ],
+   "a": 1,
+   "why": "A neutral thing is pulled a little by both tapes, because its charge shifts. Only a push proves that something is charged. If you chose a third kind, you counted a pull on both as a new charge.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "You test an object and it pushes away both tapes. What is the best way to think about this?",
+   "opts": [
+    "A mistake, or a third kind of charge",
+    "The object must be neutral",
+    "Both tapes must be neutral"
+   ],
+   "a": 0,
+   "why": "Every object ever tested has pushed one tape and pulled the other. A push on both would be a big surprise, so you would repeat the test with fresh tapes before you believed it. A neutral object or tape cannot push.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Two balloons hang from threads. Both were rubbed on the same wool in the same way. What do they do?",
+   "opts": [
+    "They swing towards each other",
+    "They hang still",
+    "They swing apart"
+   ],
+   "a": 2,
+   "why": "Two balloons made charged in the same way carry the same kind of charge, and the same kind repel. If you chose towards each other, you used the rule for different kinds.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A big charged balloon pulls on a small charged tape. What does the tape do to the balloon?",
+   "opts": [
+    "It pulls back, but less",
+    "It pulls back just as hard",
+    "It cannot pull back"
+   ],
+   "a": 1,
+   "why": "The force is something two charges do to each other, so the two forces are equal. The balloon hardly moves because it is held or heavy, and the light tape swings.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Two tapes 3 centimetres apart push with 8 units. What is the force when they are 6 centimetres apart?",
+   "opts": [
+    "2 units",
+    "4 units",
+    "1 unit"
+   ],
+   "a": 0,
+   "why": "Twice the distance gives one quarter of the force, and 8 ÷ 4 = 2. If you chose 4, you halved the force and forgot that the rule uses the square of the distance.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "You double the charge on both tapes and keep the distance the same. What happens to the force?",
+   "opts": [
+    "It doubles",
+    "It becomes 8 times as big",
+    "It becomes 4 times as big"
+   ],
+   "a": 2,
+   "why": "Each charge doubles the force, and 2 × 2 = 4. If you chose doubles, you counted only one of the two charges.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A charged tape hangs inside a steel tumbler. A charged balloon is held outside. Why does the tape stay still?",
+   "opts": [
+    "Steel cannot be touched by fields",
+    "Charge moves in the steel and cancels the field inside",
+    "Air inside the tumbler blocks the push"
+   ],
+   "a": 1,
+   "why": "The free electrons in the steel shift until their own field cancels the balloon's field inside. This is the Faraday cage. A field can pass through air.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a charged comb pull on a neutral piece of kitchen foil?",
+   "opts": [
+    "Foil carries a third kind of charge",
+    "Neutral things always attract each other",
+    "The comb's field shifts charge inside the foil"
+   ],
+   "a": 2,
+   "why": "The comb pushes the foil's free electrons to one side, so the near side has the opposite kind of charge and is pulled. This is induction. The foil stays neutral overall.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A door-handle spark is thousands of volts and does little harm. Why?",
+   "opts": [
+    "Very little charge crosses, for a very short time",
+    "Static electricity is a weaker kind of electricity",
+    "Volts have no part in how much harm is done"
+   ],
+   "a": 0,
+   "why": "Harm depends on the push and on how much charge flows and for how long. A spark carries a tiny amount, and then nothing is left. Faraday showed that static and cell electricity are the same charge.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Which two things together decide how much harm electricity can do?",
+   "opts": [
+    "The colour of the wire and its length",
+    "The push in volts and the charge that keeps flowing",
+    "The time of day and the weather"
+   ],
+   "a": 1,
+   "why": "A large push can do little if almost no charge crosses. A smaller push can be deadly if the supply keeps flowing, as in a wall socket.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A forwarded message claims a marvel. No notes from the time exist and nobody has repeated it. What is the best response?",
+   "opts": [
+    "Treat it as a legend until there is evidence",
+    "Believe it because so many people share it",
+    "Believe it because the inventor was clever"
+   ],
+   "a": 0,
+   "why": "Who saw it, what was written down and whether anyone has repeated it are the tests for a finding. Being popular or from a clever person is not evidence.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which evidence would most change your mind about a claim that a device works?",
+   "opts": [
+    "Several people repeat it alone and get the same result",
+    "Many people tell the story",
+    "A famous name tells the story"
+   ],
+   "a": 0,
+   "why": "A repeat by others is the strongest test. A story told often, or told by someone famous, can still be wrong.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which question about charge has no agreed answer yet?",
+   "opts": [
+    "What happens when two like charges meet?",
+    "Does charge come in whole steps?",
+    "Why are the charges of a proton and an electron exactly equal in size?"
+   ],
+   "a": 2,
+   "why": "Science can say what charge does and measure it to many places. It cannot yet say why charge has two kinds, or why the steps match so exactly.",
+   "outcome": 6
+  }
+ ],
+ "applications": [
+  "Photocopiers and laser printers use charge to hold fine black powder on a drum, in the shape of the page, before it is pressed onto paper.",
+  "Many factories and power stations in India fit electrostatic filters in their chimneys. The filter charges the dust in the smoke and pulls it onto metal plates, so less dust goes into the air.",
+  "Touchscreens on phones and bank machines are grids of tiny capacitors. A finger changes the field at the spot it touches, and the phone reads where.",
+  "Car factories spray paint as charged droplets onto an earthed metal car body. The droplets are pulled onto the metal and the paint goes on evenly, with less waste.",
+  "A lightning rod on a tall building gives lightning an easy path to the ground. Fuel tankers and the pipes at petrol pumps are joined to the earth so that a static spark does not jump near fuel.",
+  "Repair technicians wear a wrist strap joined to the earth when they handle phone parts. A static spark too small to feel can damage tiny circuits."
+ ],
+ "spotted": [
+  {
+   "text": "On a dry day, walk across the room in synthetic clothes and touch a steel almirah or a door handle. Notice the small spark or tingle. Then notice how often it happens in the rainy season, when the air is damp.",
+   "art": "A child's finger just before a metal door handle with a tiny spark between them."
+  },
+  {
+   "text": "Look at the dust on the blades of a ceiling fan when the fan is off. Notice that the dust sticks to the blades, and often in a thick grey layer. The moving blades pick up charge from the air and pull dust in.",
+   "art": "A ceiling fan blade seen from below with a thick grey line of dust on its edge."
+  },
+  {
+   "text": "Pull a woollen cap or a synthetic dupatta off your head and watch your hair. Notice that the hairs rise and push away from each other. Each hair has the same kind of charge, so each pushes on the others.",
+   "art": "A child holding a woollen cap with hair standing up from the head."
+  },
+  {
+   "text": "Look at a plastic bag after you rub it. Notice that it clings to your hand or arm, and that it clings more on a dry day. Notice where it clings and where it does not.",
+   "art": "A thin plastic bag stuck to a child's forearm."
+  },
+  {
+   "text": "With a grown-up, sit in a very dark room for five minutes and then peel sticky tape quickly off its roll. Notice the faint glow along the line where the tape leaves the roll. Only eyes that have got used to the dark can see it. This is an optional extra.",
+   "art": "A strip of tape leaving a roll with a faint blue line of light, in a dark room."
+  },
+  {
+   "text": "Look at a tall building in your city. Notice the metal rod on its roof, joined to a thick wire that runs down to the ground. A lightning flash has an easy path to follow, so it does not go through the people inside.",
+   "art": "A tall building with a rod on top and a thick wire running down its side to the ground."
+  }
+ ],
+ "ask_kids": [
+  "Why do you think you get more static shocks from door handles in dry winter than in the rainy season?",
+  "Think of something you have heard that sounded amazing. How could you check whether it is a finding or a legend?",
+  "What do you think holds the atoms of your hand together?",
+  "Look around your home. Where is there a closed metal box that might keep a field out?",
+  "If the charge of a proton were a tiny bit different from an electron's, what do you think would happen to a table?",
+  "Science cannot yet say what the space between two charges is made of, when nothing is in it. What do you think is there?",
+  "The tapes were pulled apart and became charged. Where do you think the charge came from?"
+ ],
+ "jokes": [
+  {
+   "j": "Why do electricians make good teachers?",
+   "a": "They always know how to keep things current."
+  },
+  {
+   "j": "Why did nobody believe the story about lamps lit from 26 miles away?",
+   "a": "It was a long way to go for the proof."
+  },
+  {
+   "j": "Why did the story fail its quiz?",
+   "a": "Nobody could answer the first question: 'Who saw it?'"
+  },
+  {
+   "j": "How do you start a party for the two kinds of charge?",
+   "a": "Invite one of each. Opposites attract."
+  },
+  {
+   "j": "Why do physics students love sticky tape?",
+   "a": "It always holds their attention."
+  },
+  {
+   "j": "Why did the physicist take a ladder to the lab?",
+   "a": "She wanted to reach the high voltage."
+  },
+  {
+   "j": "What is the difference between a steel dabba and a gossip?",
+   "a": "The dabba keeps every field outside."
+  },
+  {
+   "j": "Meera pulled off her woollen cap and her hair stood up. Her friend asked, 'Are you scared?' What did she say?",
+   "a": "'No, every hair has the same charge, and they are all pushing each other away.'"
+  },
+  {
+   "j": "Why was the comb good at the quiz on charge?",
+   "a": "It had been well rubbed up on the subject."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "Two charged tapes 3 centimetres apart push each other with a force of 8 units. Find the force at 6 centimetres and at 1 centimetre.",
+   "answer": "2 units at 6 centimetres, and 72 units at 1 centimetre.",
+   "explain": "6 centimetres is twice as far, so the force is 8 ÷ (2 × 2) = 2. 1 centimetre is one third of the distance, so the force is 8 × (3 × 3) = 72.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "e2",
+   "context": "This problem uses the rule that the force changes with the square of the distance, the same rule you tried with the balloon at different distances.",
+   "why_maths": "The push does not change in equal steps with distance. It changes with the square, and this is the rule that physicists use for charges."
+  },
+  {
+   "problem": "Suppose a comb carries a charge of 0.00000001 coulomb. One coulomb is about 6.24 × 10^18 electrons. About how many extra electrons is that?",
+   "answer": "About 62 thousand million, or 6.24 × 10^10.",
+   "explain": "0.00000001 is 10^-8. Then 6.24 × 10^18 × 10^-8 = 6.24 × 10^10, which is 62,400,000,000.",
+   "math_unit": "math.number-sense.place-value.L5",
+   "context": "This problem turns the size of a very small charge into a count of electrons.",
+   "why_maths": "Charge comes in whole steps of one electron, so a charge can always be turned into a count. Powers of ten make such huge counts easy to handle."
+  },
+  {
+   "problem": "Suppose three oil drops have charges of 4.8, 8.0 and 11.2, all times 10^-19 coulomb. What is the biggest step that fits all three, and how many steps does each drop hold?",
+   "answer": "The step is 1.6 times 10^-19 coulomb. The drops hold 3, 5 and 7 steps.",
+   "explain": "4.8 ÷ 1.6 = 3, 8.0 ÷ 1.6 = 5 and 11.2 ÷ 1.6 = 7. No bigger step divides all three exactly: 1.6 is the biggest common step.",
+   "math_unit": "math.number-sense.place-value.L5",
+   "context": "This problem works the way Robert Millikan and Harvey Fletcher found that charge comes in whole steps.",
+   "why_maths": "Finding the biggest number that divides every measurement exactly is how a hidden step shows itself in data."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.electricity.L5",
+  "title": "Plus, Minus and the Push Between",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Sticky tape electrostatics: two kinds of charge",
+   "channel": "to be found",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the sticky tape experiment done by another teacher, with the two tapes pushing and pulling.",
+   "check": "Search for a short demonstration of the two-tapes experiment. Confirm that it does not state which tape is positive as a fact, and add the video id."
+  },
+  {
+   "title": "How a Faraday cage works",
+   "channel": "to be found",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a closed metal cage keep out a charge, and to see the charge move on the outside of the metal.",
+   "check": "Find a clear demonstration of a Faraday cage with an explanation of the charge moving on the metal. Preview it for safety, as some videos use big sparks."
+  },
+  {
+   "title": "Jagadish Chandra Bose and the first radio waves",
+   "channel": "to be found",
+   "mins": 10,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To hear about Bose's millimetre waves in Kolkata, and to learn about someone whose work was shared freely.",
+   "check": "Find a documentary or explainer that agrees with the lesson on Bose and radio. Check every date against the lesson's facts."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-tape-roll",
+   "item": "A roll of clear sticky tape, at least 6 metres",
+   "kind": "material",
+   "why": "The Two Tapes Test, the tape-lean ladder, the steel tumbler test, the weather project and the detector challenge all use strips. About ₹20 to ₹40. Brown packing tape also works.",
+   "url": "https://www.amazon.in/s?k=transparent+tape+roll",
+   "used_in": [
+    "e1",
+    "e2",
+    "a2",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Buy one roll for the whole lesson, and a second one if you want to repeat the weather project."
+  },
+  {
+   "id": "b-balloons",
+   "item": "A packet of balloons",
+   "kind": "material",
+   "why": "A balloon rubbed on wool carries a lot of charge for the tape tests. About ₹20 to ₹40 a packet. A rubbed plastic ruler or comb is a weaker substitute.",
+   "url": "https://www.amazon.in/s?k=balloons+pack",
+   "used_in": [
+    "e1",
+    "e2",
+    "a2"
+   ],
+   "plan": "Buy a packet in case some burst. Keep burst pieces away from children under 5."
+  },
+  {
+   "id": "b-comb",
+   "item": "A plastic comb",
+   "kind": "material",
+   "why": "The comb is the object most often rubbed to give a charge. About ₹10 to ₹30. A plastic pen or a plastic spoon also works.",
+   "url": "https://www.amazon.in/s?k=plastic+comb",
+   "used_in": [
+    "e1",
+    "a1",
+    "a3",
+    "ch1"
+   ],
+   "plan": "Any dry plastic comb will do. A metal comb will not work."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A plastic ruler and a wooden ruler with centimetre marks",
+   "kind": "tool",
+   "why": "The wooden ruler is the bridge for the tape strips and the plastic one is an object to test. About ₹10 to ₹30 each. A pencil can be the bridge.",
+   "url": "https://www.amazon.in/s?k=ruler+30+cm+plastic",
+   "used_in": [
+    "e1",
+    "e2",
+    "a2",
+    "p1"
+   ],
+   "plan": "Use a steel ruler only to measure, not as the bridge, because steel can take charge away from the tape."
+  },
+  {
+   "id": "b-thread",
+   "item": "Sewing thread",
+   "kind": "material",
+   "why": "Thread hangs the tape inside the tumbler and the detector in the challenge. About ₹10 for a reel. Silk or cotton thread both work.",
+   "url": "https://www.amazon.in/s?k=sewing+thread+reel",
+   "used_in": [
+    "a2",
+    "ch1"
+   ],
+   "plan": "Ask at home before buying, because most homes have a reel."
+  },
+  {
+   "id": "b-foil",
+   "item": "Kitchen foil",
+   "kind": "material",
+   "why": "A foil ball or strip makes a very light detector in the challenge. About ₹40 to ₹100 for a small roll. A silver sweet wrapper also works.",
+   "url": "https://www.amazon.in/s?k=aluminium+foil+roll+9+metre",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Use a few pieces from a roll at home."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game cards and score sheet",
+   "kind": "printing",
+   "why": "The Force Ladder game needs 24 change cards, 10 target cards, a start card and a score sheet. About ₹10 to ₹20 at a print shop. Cards can also be copied by hand on small pieces of paper.",
+   "url": "",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Ask for one page to be printed on thin card. Cut the cards out and keep them in an envelope."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What are the two kinds of charge called?",
+   "a": "Positive and negative."
+  },
+  {
+   "q": "Which particle inside an atom carries negative charge?",
+   "a": "The electron."
+  },
+  {
+   "q": "Two things carry the same kind of charge. Do they attract or repel?",
+   "a": "They repel."
+  },
+  {
+   "q": "When you rub a balloon on wool, which particles move from one to the other?",
+   "a": "Electrons."
+  },
+  {
+   "q": "Name one conductor and one insulator.",
+   "a": "For example, steel is a conductor and plastic is an insulator."
+  },
+  {
+   "q": "Is a small spark from a door handle moving charge or standing charge?",
+   "a": "Moving charge. A spark is charge jumping through the air."
+  },
+  {
+   "q": "Does a rubbed comb attract bits of paper, or push them away?",
+   "a": "It attracts them, because charge shifts inside the paper."
+  }
+ ],
+ "warm": {
+  "words": [
+   "FIELD",
+   "SPARK",
+   "VOLTS",
+   "AMBER",
+   "TAPES"
+  ],
+  "quiz": [
+   [
+    "Two charges of the same kind repel each other.",
+    true,
+    "Like charges push apart and unlike charges pull together."
+   ],
+   [
+    "A neutral thing has no charge in it at all.",
+    false,
+    "A neutral thing has equal amounts of positive and negative charge, and they balance."
+   ],
+   [
+    "A rubbed comb can pick up paper from a distance.",
+    true,
+    "The comb's field shifts charge inside the paper, and the paper is pulled."
+   ],
+   [
+    "Doubling the distance between two charges halves the force.",
+    false,
+    "The force falls to one quarter, because it follows the square of the distance."
+   ],
+   [
+    "Steel is a conductor.",
+    true,
+    "Some of its electrons can move freely from atom to atom."
+   ],
+   [
+    "A spark of thousands of volts is always deadly.",
+    false,
+    "A spark carries so little charge that it does little harm."
+   ],
+   [
+    "The field around a charge is there even when nothing is near to feel it.",
+    true,
+    "A tape or a ball only shows the field by moving."
+   ],
+   [
+    "A story told by millions of people must be true.",
+    false,
+    "A claim needs a witness, notes from the time and a repeat, not just many tellings."
+   ],
+   [
+    "Charge comes in whole steps of one electron's charge.",
+    true,
+    "Nobody finds a thing with 5.5 extra electrons."
+   ],
+   [
+    "Scientists agree on why there are exactly two kinds of charge.",
+    false,
+    "This is an open question. We can measure what charge does, but we cannot yet say why it has this pattern."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Steel spoon",
+     "Copper wire",
+     "Salty water",
+     "Rubber band"
+    ],
+    "Rubber band",
+    "The first three let charge move. Rubber holds charge in place."
+   ],
+   [
+    [
+     "Comb",
+     "Balloon",
+     "Plastic ruler",
+     "Steel tumbler"
+    ],
+    "Steel tumbler",
+    "The first three keep a charge when rubbed. Steel lets the charge run away."
+   ],
+   [
+    [
+     "Radio wave",
+     "Light",
+     "Microwave",
+     "Sound"
+    ],
+    "Sound",
+    "The first three are waves of the electric field. Sound is a wave in air."
+   ],
+   [
+    [
+     "Volt",
+     "Coulomb",
+     "Atom",
+     "Metre"
+    ],
+    "Atom",
+    "The others are units of measurement. An atom is a thing."
+   ],
+   [
+    [
+     "Who saw it?",
+     "What was written down?",
+     "Has anyone repeated it?",
+     "How many people like it?"
+    ],
+    "How many people like it?",
+    "The first three are tests for a finding. Liking something tells you nothing about whether it is true."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "g1",
+   "a1",
+   "a2",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a3",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

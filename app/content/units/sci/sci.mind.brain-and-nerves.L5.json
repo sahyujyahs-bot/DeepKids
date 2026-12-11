@@ -3,7 +3,7 @@
  "title": "Inside the brain: neurons, the brain's three main parts, and how the brain rebuilds itself all through life",
  "level": 5,
  "summary": {
-  "text": "Try to write your name while watching your hand only in a mirror. Your hand goes the wrong way, though you know exactly what you want. Why can you not simply tell your hand what to do? In this lesson you practise a mirror drawing and measure your brain changing over two days. You meet neurons, the cells who carry signals, and the brain's three main parts and their jobs. You also learn how a brain keeps rebuilding itself, at eight years old and at ninety-six.",
+  "text": "Try to write your name while watching your hand only in a mirror. Your hand goes the wrong way, though you know exactly what you want, so why can you not simply tell it what to do? In this lesson you practise a mirror drawing and measure your brain changing over two days. You meet neurons, the cells who carry signals, and the brain's three main parts and their jobs. You also learn how a brain keeps rebuilding itself, at eight years old and at ninety-six.",
   "art": "A child tracing a star on paper while looking only into a small mirror, with a wobbly pencil line and a look of surprise."
  },
  "intro": {
@@ -723,7 +723,2270 @@
    "Text places: Kena Upanishad 1.1 to 1.2, Katha Upanishad 1.3.3 to 1.3.4, Zhuangzi chapter 2 passage on the hundred joints. Crick 1994."
   ],
   "flashcard_words": [
-   "brain", "skull", "cerebrospinal fluid", "blood vessel", "oxygen", "cell", "neuron", "cell body", "dendrite", "axon", "nerve", "ion", "nerve impulse (spike)", "synapse", "neurotransmitter", "glia", "myelin", "cerebrum", "cortex", "lobe", "cerebellum", "brain stem", "spinal cord", "carbon dioxide", "hormone", "localisation", "myth", "plasticity", "pruning", "critical period", "stroke", "Braille", "hippocampus", "nervous system", "consciousness", "artificial neural network", "cochlear implant"
+   "brain",
+   "skull",
+   "cerebrospinal fluid",
+   "blood vessel",
+   "oxygen",
+   "cell",
+   "neuron",
+   "cell body",
+   "dendrite",
+   "axon",
+   "nerve",
+   "ion",
+   "nerve impulse (spike)",
+   "synapse",
+   "neurotransmitter",
+   "glia",
+   "myelin",
+   "cerebrum",
+   "cortex",
+   "lobe",
+   "cerebellum",
+   "brain stem",
+   "spinal cord",
+   "carbon dioxide",
+   "hormone",
+   "localisation",
+   "myth",
+   "plasticity",
+   "pruning",
+   "critical period",
+   "stroke",
+   "Braille",
+   "hippocampus",
+   "nervous system",
+   "consciousness",
+   "artificial neural network",
+   "cochlear implant"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Brain",
+   "meaning": "The organ inside the head that receives signals from the whole body and sends signals out.",
+   "example": "A grown person's brain weighs about 1.3 to 1.4 kilograms and is as soft as set curd.",
+   "art": "A child with a pinkish brain drawn inside the head."
+  },
+  {
+   "term": "Skull",
+   "meaning": "The case of bone around the brain.",
+   "example": "A helmet adds one more hard layer outside the skull.",
+   "art": "A skull outline with a soft pink shape inside."
+  },
+  {
+   "term": "Cerebrospinal fluid",
+   "meaning": "The clear liquid around the brain that works as a floating cushion.",
+   "example": "About a small tumblerful of it surrounds the brain.",
+   "art": "A brain floating in a clear liquid inside a skull."
+  },
+  {
+   "term": "Blood vessel",
+   "meaning": "A tube that carries blood.",
+   "example": "Thin blood vessels run over and through the brain and make a living brain pinkish.",
+   "art": "A branching red tube on a brain."
+  },
+  {
+   "term": "Oxygen",
+   "meaning": "A gas in the air that cells use to get energy from food.",
+   "example": "The brain uses about a fifth of the body's oxygen while at rest.",
+   "art": "Air entering a lung and going to a cell."
+  },
+  {
+   "term": "Cell",
+   "meaning": "The smallest unit of a living body that does the work of life.",
+   "example": "The brain is made of cells, including neurons and glia.",
+   "art": "Many round cells with one enlarged."
+  },
+  {
+   "term": "Neuron",
+   "meaning": "A nerve cell, which sends signals.",
+   "example": "A human brain has about 86 billion neurons.",
+   "art": "A neuron with branches and a long tail."
+  },
+  {
+   "term": "Cell body",
+   "meaning": "The main part of a neuron, which holds the centre of the cell.",
+   "example": "The branches and the long fibre grow out of the cell body.",
+   "art": "A neuron with the round middle part coloured."
+  },
+  {
+   "term": "Dendrite",
+   "meaning": "A short branch of a neuron that receives signals.",
+   "example": "Dendrites look like the branches of a neem tree.",
+   "art": "A neuron with the short branches coloured."
+  },
+  {
+   "term": "Axon",
+   "meaning": "The long, thin fibre of a neuron that carries the signal on.",
+   "example": "The axon from the base of the spine to the big toe is about a metre long.",
+   "art": "A neuron with the long tail coloured."
+  },
+  {
+   "term": "Nerve",
+   "meaning": "A bundle of many axons wrapped together.",
+   "example": "The nerve at your elbow tingles when you bump it.",
+   "art": "A bundle of fibres wrapped like a cable."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom that carries an electric charge.",
+   "example": "Sodium and potassium ions from salt help a spike to travel.",
+   "art": "Small plus and minus signs on either side of a gate."
+  },
+  {
+   "term": "Nerve impulse",
+   "meaning": "A brief electrical change, also called a spike, that travels along an axon.",
+   "example": "A light touch on a fingertip sends a few spikes each second and a firm press sends hundreds.",
+   "art": "A ripple running along a fibre."
+  },
+  {
+   "term": "Synapse",
+   "meaning": "The junction where one neuron passes a signal to another cell.",
+   "example": "A brain has more than 100 trillion synapses.",
+   "art": "Two neurons with a tiny gap between them."
+  },
+  {
+   "term": "Neurotransmitter",
+   "meaning": "A chemical released at a synapse that carries the signal across the gap.",
+   "example": "Glutamate is the main 'go' messenger and GABA the main 'hold' messenger.",
+   "art": "Small dots drifting across a gap."
+  },
+  {
+   "term": "Glia",
+   "meaning": "The cells of the brain other than neurons, who feed, wrap, clean and help shape the network.",
+   "example": "There are about as many glia as neurons.",
+   "art": "Star-shaped cells beside a neuron."
+  },
+  {
+   "term": "Myelin",
+   "meaning": "A fatty coat that wraps some axons and makes signals travel many times faster.",
+   "example": "Well-used axons in a child's brain are wrapped in myelin.",
+   "art": "A fibre with a wrapped coat in segments."
+  },
+  {
+   "term": "Cerebrum",
+   "meaning": "The largest part of the brain, which does speaking, hearing, smelling, thinking and remembering and starts chosen movements.",
+   "example": "With your cerebrum you read these words.",
+   "art": "A brain with the large top part coloured."
+  },
+  {
+   "term": "Cortex",
+   "meaning": "The thin, folded outer layer of the cerebrum.",
+   "example": "The cortex is only 2 to 4 millimetres thick and is folded to fit inside the skull.",
+   "art": "A brain with its outer wrinkled layer shown."
+  },
+  {
+   "term": "Lobe",
+   "meaning": "One of the four regions of each half of the cerebrum.",
+   "example": "The lobe at the back handles sight.",
+   "art": "A brain with four regions coloured differently."
+  },
+  {
+   "term": "Cerebellum",
+   "meaning": "The part at the back, below the cerebrum, that times and smooths the work of the muscles.",
+   "example": "Learning to cycle is largely the cerebellum learning the corrections.",
+   "art": "A brain with the small part at the back coloured."
+  },
+  {
+   "term": "Brain stem",
+   "meaning": "The stalk at the base of the brain that runs heartbeat, breathing and other automatic actions.",
+   "example": "The brain stem triggers each breath while you sleep.",
+   "art": "A brain with the stalk at the bottom coloured."
+  },
+  {
+   "term": "Spinal cord",
+   "meaning": "The thick bundle of nerves inside the backbone that joins the brain stem to the body.",
+   "example": "A hand pulls away from a hot vessel on a signal from the spinal cord.",
+   "art": "A backbone with a cord inside."
+  },
+  {
+   "term": "Carbon dioxide",
+   "meaning": "A waste gas that the body makes and breathes out.",
+   "example": "The brain stem measures carbon dioxide in the blood to decide when to breathe.",
+   "art": "Breath leaving a mouth with small bubbles."
+  },
+  {
+   "term": "Hormone",
+   "meaning": "A chemical message made in one part of the body and carried in the blood to other parts.",
+   "example": "A hungry body sends hormones to the brain.",
+   "art": "A small gland sending dots along a blood vessel."
+  },
+  {
+   "term": "Localisation",
+   "meaning": "The finding that particular parts of the brain are especially important for particular jobs.",
+   "example": "Broca found damage at the front left of the cerebrum in a man who could not speak.",
+   "art": "A brain with labelled spots."
+  },
+  {
+   "term": "Myth",
+   "meaning": "A widely repeated statement that evidence does not support.",
+   "example": "'We use only 10 per cent of our brains' is a myth.",
+   "art": "A speech bubble with a cross over it."
+  },
+  {
+   "term": "Plasticity",
+   "meaning": "The brain's ability to change its own connections as a result of what the being does and meets.",
+   "example": "After three months of juggling, scans showed growth in areas that follow moving objects.",
+   "art": "A path being worn deeper by many feet."
+  },
+  {
+   "term": "Pruning",
+   "meaning": "The removal of synapses that are little used, which leaves used pathways stronger and faster.",
+   "example": "A small child has far more synapses than a grown-up.",
+   "art": "A bush with weak branches trimmed off."
+  },
+  {
+   "term": "Critical period",
+   "meaning": "A stretch of early life in which a certain kind of experience shapes the brain especially strongly.",
+   "example": "Kittens with one eye shut in early months did not see well with it afterwards.",
+   "art": "A calendar with a highlighted window."
+  },
+  {
+   "term": "Stroke",
+   "meaning": "A sudden loss of blood flow to part of the brain, which damages that part.",
+   "example": "Many people regain movement or speech over months of practice after a stroke.",
+   "art": "A brain with a blocked red vessel."
+  },
+  {
+   "term": "Braille",
+   "meaning": "A way of reading with the fingertips, using raised dots.",
+   "example": "In people blind from early life, the back of the brain is active when they read Braille.",
+   "art": "A fingertip on a page of raised dots."
+  },
+  {
+   "term": "Hippocampus",
+   "meaning": "A curved part deep in the brain needed for making new memories and finding the way.",
+   "example": "London taxi drivers have a larger rear part of the hippocampus.",
+   "art": "A brain cutaway with a curved seahorse shape."
+  },
+  {
+   "term": "Nervous system",
+   "meaning": "The whole network of neurons in an animal.",
+   "example": "An octopus has about 50 crore neurons, and two-thirds are in her arms.",
+   "art": "A body outline with branching lines."
+  },
+  {
+   "term": "Consciousness",
+   "meaning": "Inner experience: what it is like to see red, taste jaggery or feel glad. Science has no agreed definition of it and no agreed explanation.",
+   "example": "A person under full anaesthesia has busy neurons and, as far as anyone can tell, no experience.",
+   "art": "An eye drawn inside a head."
+  },
+  {
+   "term": "Artificial neural network",
+   "meaning": "A computer program built from many small adding units joined by adjustable links, loosely modelled on neurons and synapses.",
+   "example": "A program that reads handwritten pin codes on letters is a small one.",
+   "art": "A web of dots joined by lines."
+  },
+  {
+   "term": "Cochlear implant",
+   "meaning": "A device that turns sound into electrical pulses and feeds them to the hearing nerve.",
+   "example": "It helps many people who cannot hear with their ears.",
+   "art": "An ear with a small device and a wire."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined together, too small to see.",
+   "example": "Water is made of molecules, and a neurotransmitter is a molecule too.",
+   "art": "Three small balls joined together."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny particle that carries a negative electric charge.",
+   "example": "A spike is a movement of electric charge, and wires carry electrons.",
+   "art": "A tiny dot with a minus sign orbiting a larger one."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard something pushes on each patch of a surface.",
+   "example": "The air pressure inside a laboratory can be lower than outside.",
+   "art": "A hand pressing a small and a large area."
+  },
+  {
+   "term": "Reflex",
+   "meaning": "A quick action started by the spinal cord before the brain has heard.",
+   "example": "A hand pulls back from a hot vessel in a reflex.",
+   "art": "A hand pulling back from a hot steel pot."
+  }
+ ],
+ "warm": {
+  "words": [
+   "BRAIN",
+   "AXON",
+   "CORTEX",
+   "SPIKE",
+   "NERVE"
+  ],
+  "quiz": [
+   [
+    "A living brain is pinkish because of its many thin blood vessels.",
+    true,
+    "The vessels carry the oxygen the brain needs. A preserved brain looks grey since its blood is gone."
+   ],
+   [
+    "A neuron sends a bigger spike to say 'more'.",
+    false,
+    "A spike is all or nothing. A neuron says 'more' by sending spikes more often."
+   ],
+   [
+    "The cerebellum holds most of the brain's neurons.",
+    true,
+    "About four in every five of them are in the cerebellum, though it is a tenth of the size."
+   ],
+   [
+    "We use only 10 per cent of our brains.",
+    false,
+    "Scans show activity across the whole brain through a day."
+   ],
+   [
+    "The brain stops changing when a person is grown.",
+    false,
+    "A woman of 96 passed a literacy test, and adults who learn to read show changes in their brains."
+   ],
+   [
+    "Science can say why neurons firing comes with an experience.",
+    false,
+    "Nobody can yet say. This is called the hard problem."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Mirror Star Test: can you watch your own brain learn?",
+   "mins": 55,
+   "days": 2,
+   "question": "Do your times and slips fall with practice in the mirror star test, and is the gain still there tomorrow?",
+   "predict": "Before the first round, guess. How will the time change from round 1 to round 6? Will you still be faster tomorrow? Say why you think so.",
+   "fair_test": "The same star, the same pencil, the same mirror, the same seat and the same hand are used for every round. Only the number of rounds of practice changes. The time is measured from the first touch of the pencil to the last, and a slip is counted every time the pencil crosses a line. The same person times and counts slips every round. Day 1 has six rounds and day 2 has four, at about the same time of day. This is a small test on one child, so the result is a hint and not a proof. A second child can try it too.",
+   "results_table": [
+    "Round",
+    "Day",
+    "Time round the star (seconds)",
+    "Slips (crossings of a line)"
+   ],
+   "safety": "Use a small unbreakable mirror made of plastic or polished steel. Do not use a glass mirror or any mirror with bare glass edges.",
+   "materials": [
+    {
+     "item": "a small unbreakable mirror, such as a plastic or steel one",
+     "qty": 1,
+     "buy": "b-mirror"
+    },
+    {
+     "item": "10 copies of a star drawn with a double outline",
+     "qty": 10,
+     "buy": "b-copies"
+    },
+    {
+     "item": "a pencil, used every time",
+     "qty": 1
+    },
+    {
+     "item": "several books to lean the mirror on",
+     "qty": 1
+    },
+    {
+     "item": "a notebook or a piece of card to hide the hand",
+     "qty": 1
+    },
+    {
+     "item": "a phone or clock with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the results table for the ten rounds. Draw two graphs with the rounds along the bottom: one for time and one for slips. Write what you think, what you saw and why. Then say what the test cannot tell you.",
+   "context": "In this experiment you trace a star while seeing your hand only in a mirror. You time each round and count slips. You see a brain learn over two days.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 35,
+     "what": "Make the star sheets, set up the mirror, make your guess, and do six rounds."
+    },
+    {
+     "day": 2,
+     "mins": 20,
+     "what": "Do four more rounds, draw the graphs and read them fairly."
+    }
+   ],
+   "setup": [
+    {
+     "art": "A star with two outlines, about 12 centimetres wide, with a narrow track between the lines.",
+     "caption": "1. Draw a star with a double outline. The two lines are about half a centimetre apart."
+    },
+    {
+     "art": "A small mirror leaning on books behind a sheet of paper, with a card hiding the hand.",
+     "caption": "2. Lean the mirror on books. Hide your hand with the card, so that you see it only in the mirror."
+    },
+    {
+     "art": "A child tracing between the two lines while looking into the mirror, and a grown-up with a phone stopwatch.",
+     "caption": "3. Trace once round the star between the lines. A grown-up times you and counts slips."
+    },
+    {
+     "art": "A graph with rounds along the bottom and a falling line for time.",
+     "caption": "4. Plot time and slips for each round."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 10,
+     "do": "Draw one star about 12 centimetres wide with a ruler. Draw a second outline half a centimetre outside it. Make ten copies. Lean the mirror on books. Place the card above the drawing hand. Write your guess.",
+     "say": "Today you will watch your own brain learn. First, guess. How will your times change from round 1 to round 6?",
+     "kid": "Make the star sheets. Set up the mirror. Write your guess.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Will round 6 be faster than round 1? Will tomorrow be faster?",
+       "good": [
+        "Any guess with a reason. Most children guess yes for round 6. Tomorrow is a more open question."
+       ]
+      }
+     ],
+     "parent": "Draw the star with straight lines. For the second outline, slide a 5 millimetre strip of card along each line and mark dots. Join the dots. Make nine copies by tracing on thin paper held against a window, or ask a print shop to photocopy the master. If the two lines are too tight, widen the gap to 1 centimetre. The child must see the hand and paper only in the mirror. The mirror must be unbreakable."
+    },
+    {
+     "id": "s2",
+     "mins": 15,
+     "do": "Rounds 1 to 3. For each round, start the stopwatch at the first touch of the pencil. The child traces once round the star between the two lines. Stop at the last touch. Count each time the pencil crosses a line. Write both numbers in the table.",
+     "say": "Trace round the star between the two lines. Look only in the mirror. I will time you and count slips.",
+     "kid": "Trace once round the star, looking only in the mirror.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What goes wrong when you try to move your hand?",
+       "good": [
+        "The hand goes the wrong way, because left and right and near and far are swapped. Any honest answer is good."
+       ]
+      }
+     ],
+     "parent": "Slips are expected and welcome. Round 1 often takes about 2 to 4 minutes with many slips. If the child is upset, say that this is how a brain learns, and take a short break. Do not press the child to hurry."
+    },
+    {
+     "id": "s3",
+     "mins": 10,
+     "do": "Rounds 4 to 6. Do the same, and write the numbers. Then draw a graph of time against round for day 1.",
+     "say": "Three more rounds. Look at your numbers. Are they falling?",
+     "kid": "Do rounds 4 to 6. Draw the graph for day 1.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is different about round 6?",
+       "good": [
+        "Usually much faster, with fewer slips. A good answer compares the numbers."
+       ]
+      }
+     ],
+     "parent": "Usually the times fall steeply by round 6, to about a third or a half of round 1. If the times do not fall, add five more rounds. Do not change anything else.",
+     "wait": "Rest. Do not practise tonight. Do rounds 7 to 10 tomorrow at about the same time."
+    },
+    {
+     "id": "s4",
+     "mins": 12,
+     "do": "Day 2. Set up the same mirror, the same star, the same seat. Do four rounds, rounds 7 to 10. Write the time and the slips each time.",
+     "say": "Yesterday you learned something new. Do you still have it today?",
+     "kid": "Do four rounds. Write the numbers.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is round 7 faster or slower than round 1? Than round 6?",
+       "good": [
+        "Usually much faster than round 1 and about the same as round 6, or a little slower. Most of the gain is kept overnight."
+       ]
+      }
+     ],
+     "parent": "An optional last round: trace with the other hand. Time it and count slips. This shows how much of the skill belongs to one hand."
+    },
+    {
+     "id": "s5",
+     "mins": 8,
+     "do": "Draw the graphs for all ten rounds. Compare the shapes. Compare your guess with what you saw. Say what the test cannot tell you, for example if a slow round was just tiredness.",
+     "say": "Where did the biggest drop come? What stayed the same overnight? What could the test not tell you?",
+     "kid": "Draw both graphs. Write what you think, saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where is the biggest drop, and why do you think it is there?",
+       "good": [
+        "Usually in the first few rounds, when the brain is learning the new rule fastest. Later gains are smaller."
+       ]
+      },
+      {
+       "q": "What could the test not tell us?",
+       "good": [
+        "It cannot say how much came from the brain and how much from other things, such as getting used to the mirror, or being less tired. It is one child."
+       ]
+      }
+     ],
+     "parent": "Scientists agree that learning changes connections in the brain. This test shows a change in the skill, not in the brain itself, which a scan would be needed to see.",
+     "think": "Your brain changed a little in two days, and nobody opened your head. What other things could you change by practising, and how would you measure them?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Dominoes for a spike: all or nothing",
+   "mins": 20,
+   "days": 1,
+   "context": "This activity uses a row of dominoes to model a spike running down an axon. You find out that the spike is always the same size, and that a neuron says 'more' by sending spikes more often.",
+   "materials": [
+    {
+     "item": "a row of 12 dominoes, tiles or thin books that stand on edge",
+     "qty": 12,
+     "buy": "b-dominoes"
+    },
+    {
+     "item": "a phone stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "a flat table or floor",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Set up the row, topple it, and time it."
+    }
+   ],
+   "record": "A table with the time for the row to fall three times, and notes on what happened when you tried a harder push.",
+   "setup": [
+    {
+     "art": "Twelve dominoes standing in a row about a finger-width apart.",
+     "caption": "1. Stand 12 dominoes in a row, about a finger-width apart."
+    },
+    {
+     "art": "A hand giving a gentle push to the first domino, and the row falling.",
+     "caption": "2. Push the first domino gently. Time how long the whole row takes to fall."
+    },
+    {
+     "art": "A hand giving a hard push, with the same wave running along the row.",
+     "caption": "3. Push the first domino hard. Time the row again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Stand 12 dominoes on edge in a row, about a finger-width apart. Check that they all stand. Practise once with a gentle push.",
+     "say": "The row is like an axon. A push at the start makes a wave run along it. Let us see how fast.",
+     "kid": "Stand 12 dominoes in a row. Push the first one.",
+     "adult": false,
+     "parent": "If you have no dominoes, use thin books, thick cards or small boxes. Keep the gaps the same."
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "Stand the row again. Push the first domino gently. Time from the first touch to the last domino falling. Do this three times. Then do it three times with a hard push.",
+     "say": "Does a harder push make the wave faster or bigger? Guess first.",
+     "kid": "Push gently three times. Then push hard three times. Time each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Does a hard push make the wave run faster along the row?",
+       "good": [
+        "Usually not. The wave goes at about the same speed, because each domino knocks over the next in the same way."
+       ]
+      }
+     ],
+     "parent": "The row falls in about a second or two. Use the lap or total time."
+    },
+    {
+     "id": "a1s3",
+     "mins": 6,
+     "do": "Stand the row up again. Push the first domino, reset, and push again, a few seconds apart. Talk about how a neuron says 'more' by sending spikes more often.",
+     "say": "If a neuron cannot send a bigger spike, how can it say 'stronger'?",
+     "kid": "Say how a neuron says 'more'.",
+     "adult": false,
+     "parent": "A real spike is all or nothing, and each spike lasts about a thousandth of a second. The row is only a picture. Real axons restore themselves in a moment, while dominoes must be stood up again.",
+     "think": "A firm press on your fingertip makes more spikes each second than a light touch. How is a dominoes' row like that, and how is it unlike it?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "A dough brain in the right sizes",
+   "mins": 25,
+   "days": 1,
+   "context": "This activity builds the three parts of the brain from dough in sizes that match their real sizes. You see that the cerebrum is far the largest part, and that the cerebellum is small but packed with neurons.",
+   "materials": [
+    {
+     "item": "atta dough or clay, about the size of a small orange",
+     "qty": 1
+    },
+    {
+     "item": "three colours of food colour or three kinds of dough, if you have them",
+     "qty": 1
+    },
+    {
+     "item": "a kitchen scale, if you have one",
+     "qty": 1
+    },
+    {
+     "item": "paper for labels",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Build the three parts, label them and compare."
+    }
+   ],
+   "record": "A drawing of your dough brain with the three parts labelled and one job written beside each.",
+   "setup": [
+    {
+     "art": "Twenty small balls of dough in a row, counted out on a plate.",
+     "caption": "1. Make 20 equal dough balls."
+    },
+    {
+     "art": "A dough brain with a large top part, a small part at the back and a stalk below.",
+     "caption": "2. Shape 17 balls into the cerebrum, 2 into the cerebellum and 1 into the brain stem."
+    },
+    {
+     "art": "The three parts joined with paper labels.",
+     "caption": "3. Join them. Label each part with its job."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "Make 20 equal balls of dough. Put 17 together and shape them into the large top part, a wrinkled dome, for the cerebrum. Roll 2 balls into a small lump for the cerebellum. Roll the last ball into a short stalk for the brain stem.",
+     "say": "The cerebrum is about 85 parts in 100 of the brain. Let us make it with 17 of 20 balls.",
+     "kid": "Make 20 balls. Shape the three parts.",
+     "adult": false,
+     "parent": "The sizes are only about right. The brain stem is not exactly one twentieth. If you use colours, use one for each part."
+    },
+    {
+     "id": "a2s2",
+     "mins": 10,
+     "do": "Join the three parts: the cerebellum tucked under the back of the cerebrum, and the brain stem running down from below. Make paper flags with the names. Write one job on each flag.",
+     "say": "Where does each part go? What does each part do?",
+     "kid": "Join the parts. Write a name and a job on each flag.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does each part mainly do?",
+       "good": [
+        "Cerebrum: speaking, hearing, smelling, thinking, remembering and starting chosen movements. Cerebellum: times and smooths movements. Brain stem: heartbeat, breathing and other automatic actions."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s3",
+     "mins": 7,
+     "do": "Now say what your model gets wrong. The cerebellum looks small but holds about four in five of the brain's neurons. The dough does not show this. Add a note on your drawing.",
+     "say": "The cerebellum is small but has most of the neurons. What does that tell us about size?",
+     "kid": "Write one thing the model leaves out.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why might size not match the number of neurons?",
+       "good": [
+        "Neurons in the cerebellum are packed very tightly. Size and neuron count are different things."
+       ]
+      }
+     ],
+     "think": "If a part with most of the neurons is small, what else could matter besides size? What could you measure?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "A three-part body hunt",
+   "mins": 20,
+   "days": 1,
+   "context": "This activity gives six small tasks and asks which part of the brain does the main work in each. You see that one action uses several parts together.",
+   "materials": [
+    {
+     "item": "a pencil and paper",
+     "qty": 1
+    },
+    {
+     "item": "a notebook to balance on the head",
+     "qty": 1
+    },
+    {
+     "item": "a clear floor space of about 3 metres",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Try the six tasks and decide which part works hardest in each."
+    }
+   ],
+   "record": "A table with the six tasks and the part you think does the main work in each.",
+   "setup": [
+    {
+     "art": "A child standing on one foot with arms out.",
+     "caption": "1. Try each task in turn."
+    },
+    {
+     "art": "A child touching the nose with a finger, eyes closed.",
+     "caption": "2. Notice what your body does without you telling it."
+    },
+    {
+     "art": "A table with six tasks and three columns for the parts.",
+     "caption": "3. Tick the part you think does the main work."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 10,
+     "do": "Try these six things. Stand on one foot for ten seconds, first with eyes open and then with eyes shut. Touch your nose with a finger, eyes shut. Say a tongue twister three times. Walk three steps with a book on your head. Notice your breathing as you rest. Sneeze or cough if you need to, and notice you did not choose it.",
+     "say": "Try each task. What do you notice? Which part of your brain is working hardest?",
+     "kid": "Try the six tasks. Notice your body.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which task was hardest to do while thinking about it?",
+       "good": [
+        "Answers vary. Balance and finger-to-nose are mostly steered by the cerebellum, and become harder to do if you stop to think about every step."
+       ]
+      }
+     ],
+     "parent": "Do not hold the breath on purpose. The tasks are gentle and safe on a clear floor. Stop if the child feels dizzy."
+    },
+    {
+     "id": "a3s2",
+     "mins": 10,
+     "do": "Fill in the table. For each task, tick the cerebrum, the cerebellum or the brain stem. More than one may be ticked. Talk about why a task may need all three.",
+     "say": "Which part did the most in each? Did any task use all three?",
+     "kid": "Tick the part for each task. Say if any needed all three.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which tasks used more than one part?",
+       "good": [
+        "Walking with a book on the head: the cerebrum plans, the cerebellum steers and balances, and the brain stem keeps the breathing and heartbeat going."
+       ]
+      }
+     ],
+     "parent": "The board line, that one part controls the muscles, is the starting point. The fuller picture is that the cerebrum starts the movement and the cerebellum times and corrects it.",
+     "think": "If one action uses all three parts at once, is it fair to say 'one part controls the muscles'? What would you say instead?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Your other hand: a five-day practice project",
+   "days": 5,
+   "mins": 55,
+   "context": "In this project you practise writing your name with your other hand for five days and measure how it improves. You see how practice changes the brain's connections a little each day.",
+   "materials": [
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a notebook with plain pages",
+     "qty": 1
+    },
+    {
+     "item": "a phone stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Write your name three times with the other hand, time each, and rate the neatness."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Practise for 5 minutes. Then write three times and time each."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Practise for 5 minutes. Then write three times and time each."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Practise for 5 minutes. Then write three times and time each."
+    },
+    {
+     "day": 5,
+     "mins": 10,
+     "what": "Write three times, time each, and compare all five days."
+    }
+   ],
+   "record": "A table of the five days, the average time for writing the name, and a neatness mark from 1 to 5. A graph of the average time for each day.",
+   "setup": [
+    {
+     "art": "A child writing a name in large letters with the other hand.",
+     "caption": "1. Write your name with your other hand."
+    },
+    {
+     "art": "A notebook page with a row of five names each a little neater.",
+     "caption": "2. Practise for 5 minutes each day."
+    },
+    {
+     "art": "A graph with five days along the bottom and a falling line.",
+     "caption": "3. Plot your average time for each day."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Write your name three times with your other hand, big letters, each on its own line. Time each. Rate the neatness yourself, from 1 for very wobbly to 5 for very neat. Write a guess for day 5.",
+     "say": "Today is day 1 of learning to write with your other hand. How different will day 5 be?",
+     "kid": "Write your name three times with the other hand. Time each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How will day 5 be different from day 1?",
+       "good": [
+        "Any guess with a reason. A good guess says the writing will be faster and neater, and says why."
+       ]
+      }
+     ],
+     "parent": "Use the same pencil and paper each day, and write at about the same time. Be kind about neatness. Wobbly writing on day 1 is expected."
+    },
+    {
+     "id": "p1s2",
+     "mins": 10,
+     "do": "Practise writing your name for 5 minutes. Then write it three times and time each. Write the average and the neatness mark.",
+     "say": "Practise for five minutes. Then write it three times.",
+     "kid": "Practise 5 minutes. Write three times. Time each.",
+     "adult": false,
+     "wait": "Do the same tomorrow."
+    },
+    {
+     "id": "p1s3",
+     "mins": 10,
+     "do": "Practise 5 minutes. Then write it three times, and time each. Write the average and neatness mark.",
+     "say": "Day 3. Same plan. Is it getting easier?",
+     "kid": "Practise 5 minutes. Write three times. Time each.",
+     "adult": false,
+     "wait": "Do the same tomorrow."
+    },
+    {
+     "id": "p1s4",
+     "mins": 10,
+     "do": "Practise 5 minutes. Then write it three times, and time each. Write the average and the neatness mark.",
+     "say": "Day 4. Same plan.",
+     "kid": "Practise 5 minutes. Write three times. Time each.",
+     "adult": false,
+     "wait": "Do the last day tomorrow."
+    },
+    {
+     "id": "p1s5",
+     "mins": 10,
+     "do": "Write your name three times, time each, and rate the neatness. Plot the five daily averages on a graph. Compare your day 1 and day 5.",
+     "say": "Look at your graph. Where was the biggest change?",
+     "kid": "Write three times. Plot the five averages.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "On which day did your time change the most, and why might that be?",
+       "good": [
+        "Usually in the first two days. The biggest gains in learning come early, when the brain is learning the rule fastest."
+       ]
+      }
+     ],
+     "parent": "Scientists found that jugglers' brain growth after three months of practice had mostly faded three months after they stopped. Use is what keeps the change.",
+     "think": "If your other hand is now faster, what has changed? What if you stopped for three months?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A helmet for a soft egg brain",
+   "mins": 40,
+   "context": "This is a design problem. In this design problem you build a case for a cooked egg, which stands for a soft brain, and test it by dropping it.",
+   "problem": "Design a case that stops an egg cooked hard by a grown-up from cracking when you drop it from 50 centimetres onto a folded towel. There is more than one good answer.",
+   "constraints": [
+    "Use an egg that a grown-up has cooked hard and cooled. Never use a raw egg.",
+    "Drop each design three times from 50 centimetres onto a folded towel.",
+    "Score each drop: 0 for no crack, 1 for a hairline crack, 2 for a break.",
+    "The case must weigh less than a mobile phone."
+   ],
+   "materials": [
+    "a cooked egg for each test, cooked by a grown-up and cooled",
+    "a plastic tub with a lid or a small box",
+    "zip bags or plastic bags",
+    "cotton, crumpled paper, a sponge or cloth",
+    "water",
+    "paper tape and rubber bands",
+    "a folded towel for the landing",
+    "a ruler for the drop height"
+   ],
+   "setup": [
+    {
+     "art": "A cooked egg alone on a folded towel with a ruler beside it.",
+     "caption": "1. Drop a plain egg from 50 centimetres and look for cracks."
+    },
+    {
+     "art": "An egg in a bag of water inside a plastic tub with the lid closed.",
+     "caption": "2. Try a hard case with fluid inside, like a skull and fluid."
+    },
+    {
+     "art": "A table with three columns for scores 0, 1 and 2.",
+     "caption": "3. Score each drop and compare designs."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Measure 50 centimetres with a ruler against a wall. Drop a plain cooked egg onto the folded towel from that height. Look for cracks. Score it 0, 1 or 2. Do this with a fresh egg three times.",
+     "say": "Does a plain egg crack? What do you think a skull and fluid would do?",
+     "kid": "Drop a plain egg three times. Score each drop.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happened to the plain egg?",
+       "good": [
+        "Often a hairline crack or a break. The result depends on the egg and the landing."
+       ]
+      }
+     ],
+     "parent": "Use a cooked egg only. Cook extra eggs, because some will crack. Eat or compost the eggs afterwards if they are clean. Do the drops over a towel and not on a hard floor."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 12,
+     "do": "Try the usual fixes. Wrap the egg in cotton and crumpled paper inside a box. Or put it in a sponge. Drop it three times and score each drop.",
+     "say": "What can soak up the blow? Where should the soft part go, inside or outside?",
+     "kid": "Wrap the egg in padding in a box. Drop three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did padding help?",
+       "good": [
+        "Usually yes. Soft padding inside a firm case takes up the blow."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 12,
+     "do": "Try creative fixes. Put the egg in a zip bag full of water. Put the bag in a tub with the lid closed, so that the egg floats in fluid. Or build a case in layers. Test three times and score each.",
+     "say": "Can you copy the brain: a hard shell, soft layers and fluid?",
+     "kid": "Try a creative design. Drop it three times. Score each drop.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which design protected the egg best?",
+       "good": [
+        "Answers vary. A hard outer shell with a fluid or soft layer inside tends to do well."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s4",
+     "mins": 8,
+     "do": "Compare the scores. Pick the best design. Write how it is like a skull, three coverings and fluid. Say what a real brain has that your case does not.",
+     "say": "Which design worked best? How is it like a real head?",
+     "kid": "Pick the best. Say how it is like a head.",
+     "adult": false,
+     "parent": "A real brain floats in about a small tumblerful of fluid, and a helmet adds a hard shell outside and a soft lining inside. The egg test is only a model.",
+     "think": "A real skull also has a hole for the spinal cord and many holes for nerves and blood vessels. How could your case have those and still be safe?"
+    }
+   ],
+   "general": [
+    "Soft padding such as cotton or sponge inside a firm box.",
+    "A helmet-like hard shell with a soft lining.",
+    "A tub that is large enough for the egg to hang in the middle."
+   ],
+   "creative": [
+    "The egg in a bag of water inside a closed tub, so it floats like a brain in fluid.",
+    "Layers: a bag of water, then cotton, then a box, to copy the three coverings.",
+    "Springs made of folded card strips that hold the egg away from the walls."
+   ],
+   "your_turn": "Design your own case. Predict the score it will get, test it three times, and write what you found."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Brain Bingo: a game of parts and jobs",
+   "mins": 25,
+   "players": [
+    "alone",
+    "with a parent",
+    "with friends"
+   ],
+   "context": "In this bingo game one player reads clues about the parts of the brain and the cells inside it, and the others cover the answers on their cards. You find out which part does which job.",
+   "setup": [
+    {
+     "art": "16 clue cards in a pile and four bingo cards laid out with nine words each.",
+     "caption": "1. Cut out the 16 clue cards and the bingo cards."
+    },
+    {
+     "art": "One player reading a clue and others covering a word with a button.",
+     "caption": "2. The caller reads a clue. Players cover the answer on their cards."
+    },
+    {
+     "art": "A bingo card with a row of three covers in a line.",
+     "caption": "3. The first player with a line of three wins."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "16 clue cards. Read the front aloud. The back is the answer.",
+     "items": [
+      {
+       "f": "I am the largest part. With me you speak, hear, smell, think and remember.",
+       "b": "cerebrum"
+      },
+      {
+       "f": "I sit at the back, below the cerebrum. I time and smooth the work of your muscles.",
+       "b": "cerebellum"
+      },
+      {
+       "f": "I am the stalk at the bottom of the brain. I run the heartbeat and each breath.",
+       "b": "brain stem"
+      },
+      {
+       "f": "I am a cell who sends signals. A human brain has about 86 billion of me.",
+       "b": "neuron"
+      },
+      {
+       "f": "I am the long, thin fibre that carries a neuron's signal on.",
+       "b": "axon"
+      },
+      {
+       "f": "I am a short branch of a neuron. I receive signals.",
+       "b": "dendrite"
+      },
+      {
+       "f": "I am the junction where one neuron passes a signal to the next.",
+       "b": "synapse"
+      },
+      {
+       "f": "I am a chemical that carries the signal across the gap.",
+       "b": "neurotransmitter"
+      },
+      {
+       "f": "I am a fatty coat that makes a signal travel many times faster.",
+       "b": "myelin"
+      },
+      {
+       "f": "I am one of the cells in the brain who is not a neuron. I feed, wrap and clean.",
+       "b": "glia"
+      },
+      {
+       "f": "I am the thin, folded outer layer of the cerebrum.",
+       "b": "cortex"
+      },
+      {
+       "f": "I carry signals between the brain stem and the body. A hand can pull away on my signal.",
+       "b": "spinal cord"
+      },
+      {
+       "f": "I am the hard case of bone around the brain.",
+       "b": "skull"
+      },
+      {
+       "f": "I am the clear liquid in which the brain floats.",
+       "b": "cerebrospinal fluid"
+      },
+      {
+       "f": "I am a thin tube. I bring the oxygen that makes a living brain pink.",
+       "b": "blood vessel"
+      },
+      {
+       "f": "I am a curved part deep in the brain. I am needed for making new memories.",
+       "b": "hippocampus"
+      }
+     ]
+    },
+    {
+     "kind": "bingo card",
+     "title": "Bingo card A: three rows of three squares",
+     "items": [
+      "Row 1: neuron, cerebrospinal fluid, cerebrum",
+      "Row 2: neurotransmitter, myelin, cerebellum",
+      "Row 3: blood vessel, synapse, cortex"
+     ]
+    },
+    {
+     "kind": "bingo card",
+     "title": "Bingo card B: three rows of three squares",
+     "items": [
+      "Row 1: cerebrospinal fluid, neuron, cerebellum",
+      "Row 2: myelin, neurotransmitter, brain stem",
+      "Row 3: skull, cortex, glia"
+     ]
+    },
+    {
+     "kind": "bingo card",
+     "title": "Bingo card C: three rows of three squares",
+     "items": [
+      "Row 1: spinal cord, myelin, skull",
+      "Row 2: blood vessel, dendrite, cerebellum",
+      "Row 3: hippocampus, neurotransmitter, neuron"
+     ]
+    },
+    {
+     "kind": "bingo card",
+     "title": "Bingo card D: three rows of three squares",
+     "items": [
+      "Row 1: cortex, blood vessel, skull",
+      "Row 2: cerebrum, cerebellum, glia",
+      "Row 3: myelin, neuron, axon"
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet to copy by hand: one row for each game",
+     "items": [
+      "Game number, who called, who won, and how many clues were read before the first line.",
+      "Total wins for each player."
+     ]
+    }
+   ],
+   "rules": [
+    "Cut out the 16 clue cards and the bingo cards. One player is the caller and holds the clue cards, front side up for reading. The caller does not play that game.",
+    "Each other player takes one bingo card. Use buttons, beans or paper bits as covers. With two people, one is the caller and one plays. Swap for the next game.",
+    "Shuffle the clue cards. The caller reads the top clue aloud without showing the back.",
+    "Each player says the answer to themselves. If it is on the card, the player covers it.",
+    "The caller then shows the back and reads the answer aloud. A player who covered a wrong word takes the cover off and misses the next clue.",
+    "A line is three covers in a row, column or the diagonal. The first player to call 'Line!' with a correct line wins the game. If two players get a line on the same clue, they share the win.",
+    "If all 16 clues have been read and nobody has a line, the player with the most correct covers wins. Every card holds 9 of the 16 answers, so by the end every word on every card has been called.",
+    "Play as many games as there are players, so that each player calls once. The player with the most wins at the end is the winner of the set.",
+    "Playing alone: shuffle the clue cards and read one at a time. Say the answer aloud, then turn the card over to check. Cover the word if you were right. Count how many clues you read before you get a line. Try to beat your count.",
+    "After the game, choose one clue that you found hard. Say what the part or cell does in your own words."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 8,
+     "do": "Cut out the clue cards and the four bingo cards. Read the 16 answers aloud together: the brain parts, the cell parts and the protectors.",
+     "say": "Sixteen answers hide in the clues. Which do you already know?",
+     "kid": "Cut out the cards. Read the sixteen answers.",
+     "adult": false,
+     "parent": "If you cannot print, write the clues on small cards with the answers on the back, and write each bingo card on a paper with 9 squares."
+    },
+    {
+     "id": "g1s2",
+     "mins": 5,
+     "do": "Choose a caller. Hand out the bingo cards and covers. Read the rules for a line and for a wrong cover.",
+     "say": "The caller reads the clue and keeps the answer hidden. Players say the answer to themselves and cover it.",
+     "kid": "Choose a caller. Take a bingo card and covers.",
+     "adult": false,
+     "parent": "With 3 or 4 players, a grown-up or older child can call the first game."
+    },
+    {
+     "id": "g1s3",
+     "mins": 10,
+     "do": "Play the game. After each clue, show the answer. Stop when someone has a line or all 16 clues are read. Write the result on the score sheet.",
+     "say": "Which clue did you know at once? Which one fooled you?",
+     "kid": "Listen to each clue. Cover the right word.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which clue was the hardest, and which answer was it?",
+       "good": [
+        "Answers vary. Many players find the spinal cord or the hippocampus hard."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s4",
+     "mins": 2,
+     "do": "Play again with a new caller if there is time. Add up wins.",
+     "say": "Who won? Who called?",
+     "kid": "Add up the wins.",
+     "adult": false,
+     "think": "Which part of the brain would you most like to learn more about, and why?"
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Protection, neurons and three parts (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know how the brain is protected, how a neuron works and what the three parts do.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A helmet and a skull share one idea. What is it?",
+     "opts": [
+      "A soft shell outside only",
+      "A thick hard block all through",
+      "A hard shell outside, a soft cushion inside"
+     ],
+     "a": 2,
+     "why": "The skull is a hard case, and the fluid and coverings cushion the brain. A helmet copies that. If you chose a soft shell, notice that it would not stop a hard blow.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "The clear liquid in which the brain floats is called ____ fluid.",
+     "a": [
+      "cerebrospinal"
+     ],
+     "why": "The brain floats in cerebrospinal fluid, which cushions it and lowers its effective weight to about 50 grams.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A living brain is grey.",
+     "a": false,
+     "why": "False. A living brain is pinkish, because of its many thin blood vessels. A preserved brain looks grey since its blood is gone.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each part of a neuron to its job.",
+     "pairs": [
+      [
+       "dendrite",
+       "receives signals"
+      ],
+      [
+       "axon",
+       "carries the signal on"
+      ],
+      [
+       "myelin",
+       "speeds the signal up"
+      ],
+      [
+       "synapse",
+       "the junction where a chemical passes the signal on"
+      ]
+     ],
+     "a": "as given",
+     "why": "A neuron's parts work in a line: signals come in, travel along and go on to the next cell.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of a signal passing from one neuron to the next in order.",
+     "a": [
+      "A spike runs down the axon",
+      "A chemical messenger is released at the end",
+      "The chemical crosses the gap",
+      "The next neuron adds up the pushes and holds and may fire"
+     ],
+     "why": "A spike cannot jump the gap, so a chemical carries the news across.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each job by the part that does the main work.",
+     "cats": [
+      "Cerebrum",
+      "Cerebellum",
+      "Brain stem"
+     ],
+     "items": [
+      [
+       "understanding words",
+       "Cerebrum"
+      ],
+      [
+       "smoothing a hand reaching for a tumbler",
+       "Cerebellum"
+      ],
+      [
+       "triggering each breath",
+       "Brain stem"
+      ],
+      [
+       "planning tomorrow",
+       "Cerebrum"
+      ],
+      [
+       "keeping balance while walking",
+       "Cerebellum"
+      ],
+      [
+       "setting the heartbeat",
+       "Brain stem"
+      ]
+     ],
+     "a": "as given",
+     "why": "The cerebrum thinks and starts movements, the cerebellum corrects them and the brain stem runs the automatic actions.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "A book says that one part of the brain controls the muscles. Write the fuller picture.",
+     "lines": 3,
+     "a": "Movement starts in a strip of the cerebrum. The cerebellum gets a copy of the order and reports from the muscles, compares them and sends corrections many times a second.",
+     "why": "A strong answer keeps the book's point and adds that the cerebrum starts movement and the cerebellum coordinates it.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "The gut has a nerve net of its own. What does that show about 'the brain controls every function'?",
+     "opts": [
+      "Some functions run partly on their own, so 'nearly' matters",
+      "The brain is not needed at all",
+      "The gut is a second skull"
+     ],
+     "a": 0,
+     "why": "Signals also run from the body to the brain. The gut can move food along without orders, and the heart starts its own beats.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Most of the brain's neurons are in the cerebrum.",
+     "a": false,
+     "why": "False. The cerebellum holds about 69 billion of the 86 billion neurons, though it is only about a tenth of the size.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a neuron. Label the cell body, the dendrites and the axon, and draw an arrow for the way the signal goes.",
+     "a": "A cell body with short branches on one side labelled dendrites, a long fibre labelled axon and an arrow from the dendrites to the axon end.",
+     "why": "The signal comes in through the dendrites, passes the cell body and goes out along the axon.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Where do thinking and feeling happen: in the heart or in the head?",
+     "views": [
+      {
+       "who": "Aristotle, in the 4th century BCE",
+       "says": "The heart is the seat of thought, and the brain only cools the blood."
+      },
+      {
+       "who": "Alcmaeon of Croton and the Hippocratic doctors",
+       "says": "Thinking and sensing are done by the brain."
+      }
+     ],
+     "ask": "What evidence would you look for?",
+     "a": "Answers vary. A strong answer mentions injury, nerves or the way the voice stops when the nerve is cut. Science now says the signals go through the brain, but cannot yet say what the mind is.",
+     "why": "The Charaka Samhita calls the heart the seat of consciousness and the head the seat of the senses. The old views differ.",
+     "outcome": 7
+    },
+    {
+     "t": "count",
+     "p": "A brain has about 86 billion neurons. One billion is 100 crore. How many crore is that?",
+     "a": "8600",
+     "why": "86 × 100 = 8,600 crore.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Penfield touched an awake patient's brain with weak current, and a thumb tingled. What did it show?",
+     "opts": [
+      "The thumb is in the brain",
+      "Each brain spot links to a body part",
+      "The brain feels pain"
+     ],
+     "a": 1,
+     "why": "Penfield mapped the body on the brain this way. The brain itself has no pain sensors.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Why might a child's brain be more open to learning than a grown-up's? Use the word synapses.",
+     "lines": 3,
+     "a": "A small child has far more synapses than a grown-up, and use decides which are kept and which are trimmed away.",
+     "why": "A strong answer says there are more synapses early, and that used ones stay and unused ones are pruned.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "What can science say about consciousness?",
+     "opts": [
+      "It has fully explained it",
+      "It has shown that only humans have it",
+      "It can trace firing, but not why experience comes with it"
+     ],
+     "a": 2,
+     "why": "This is called the hard problem. Many scientists have signed declarations that mammals and birds are conscious, and quite possibly octopuses, fish and insects too.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Reading the evidence about the brain (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to use what you know about neurons, brain parts and changes to read evidence and weigh different views.",
+   "items": [
+    {
+     "t": "count",
+     "p": "The cerebellum holds about 69 billion of the brain's 86 billion neurons. About how many in every 100 is that?",
+     "a": "80",
+     "why": "69 ÷ 86 is about 0.8, which is about 80 out of every 100.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A firm press feels stronger than a light touch, though spikes are all or nothing. How?",
+     "opts": [
+      "The spikes get bigger",
+      "Touch neurons send spikes more often",
+      "The spikes get longer"
+     ],
+     "a": 1,
+     "why": "A spike is always the same size. The neuron says 'more' by firing more often.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Brain scanners called fMRI see thoughts directly.",
+     "a": false,
+     "why": "False. They track where extra blood flows, because busy neurons draw more blood.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from the most synapses to the fewest.",
+     "a": [
+      "A small child",
+      "A teenager",
+      "A grown-up"
+     ],
+     "why": "A small child has the most. Less-used synapses are trimmed through childhood and the teenage years.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each scientist to the finding.",
+     "pairs": [
+      [
+       "Paul Broca",
+       "damage at the front left of the cerebrum in a man who could say only one syllable"
+      ],
+      [
+       "Wilder Penfield",
+       "a map of the body on the brain from touching with weak current"
+      ],
+      [
+       "Suzana Herculano-Houzel",
+       "a count of 86 billion neurons by dissolving brains"
+      ],
+      [
+       "Hodgkin and Huxley",
+       "how a spike works, using a squid's giant axon"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each used a different method: injury, touch, counting and measuring.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each action by who starts it.",
+     "cats": [
+      "The brain starts it",
+      "Starts without orders from the brain"
+     ],
+     "items": [
+      [
+       "walking to the door",
+       "The brain starts it"
+      ],
+      [
+       "the heart's own beat",
+       "Starts without orders from the brain"
+      ],
+      [
+       "moving food along the gut",
+       "Starts without orders from the brain"
+      ],
+      [
+       "speaking a sentence",
+       "The brain starts it"
+      ],
+      [
+       "a hand pulling back from a hot vessel",
+       "Starts without orders from the brain"
+      ]
+     ],
+     "a": "as given",
+     "why": "The brain sets the pace of some of these but does not start them. The spinal cord handles reflexes before the brain has heard.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Doctors first learned which part does what from injuries. Say one good thing and one limit of that method.",
+     "lines": 3,
+     "a": "Good: a lost job shows which part is important for it. Limit: a lost job does not prove that part alone does it, since many parts work together.",
+     "why": "A strong answer gives a benefit and a limit.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw the graph you expect from the Mirror Star Test, with rounds across and time up.",
+     "a": "A line that falls steeply over day 1, then a small rise or flat start at day 2 and a slow fall.",
+     "why": "Practice gives big gains early and smaller gains later, and most of the gain is kept overnight.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Are there windows for learning that close?",
+     "views": [
+      {
+       "who": "David Hubel and Torsten Wiesel, 1960s",
+       "says": "Kittens with one eye shut in early months never saw well with it, so early experience is vital."
+      },
+      {
+       "who": "Pawan Sinha's Project Prakash, 2005 onwards",
+       "says": "Children and teenagers who had been blind from birth learned to see after operations, so the windows are wider than thought."
+      }
+     ],
+     "ask": "What would you want to test?",
+     "a": "Answers vary. A strong answer says both are right about something, and asks how old a person can be and what can be learned. Neither view is marked right.",
+     "why": "Early experience matters a lot, and later learning is possible too. The evidence is debated.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Rats in big cages with companions had a thicker cortex than rats alone in bare cages. What does it suggest?",
+     "opts": [
+      "Rats grow bigger brains by eating more",
+      "Cages change a brain's colour",
+      "Experience can change the brain's structure"
+     ],
+     "a": 2,
+     "why": "Marian Diamond showed this under the microscope in 1964.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "The number of neurons alone tells how clever an animal is.",
+     "a": false,
+     "why": "False. Brain size alone predicts little. What matters more is how many neurons there are, where they are and how they are joined.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A myth says we use only 10 per cent of our brains. Which fact shows it is false?",
+     "opts": [
+      "Damage to almost any part has some effect",
+      "The cortex is thin",
+      "Brains are soft"
+     ],
+     "a": 0,
+     "why": "Scans show activity across the brain, and a brain that uses a fifth of the body's oxygen would not keep most of itself idle.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "The thin, folded outer layer of the cerebrum is called the ____.",
+     "a": [
+      "cortex"
+     ],
+     "why": "The cortex is only 2 to 4 millimetres thick and is folded to fit inside the skull.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Women near Lucknow who had never been to school learned to read. Scans showed brain changes. What does it show?",
+     "opts": [
+      "Only children can learn to read",
+      "Learning to read changes the brain even in adults",
+      "Reading is not a skill"
+     ],
+     "a": 1,
+     "why": "The brain keeps changing at any age.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Neurons fire when you taste jaggery, and you also feel sweetness. Why is it hard to explain how these go together?",
+     "lines": 3,
+     "a": "Scientists can trace which neurons fire, but no one can yet say why that firing comes with an experience. This is the hard problem that David Chalmers named in 1995.",
+     "why": "A strong answer says measuring neurons is not the same as explaining experience, and that science does not yet know.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty reasoning and open questions about the brain (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet asks you to find the flaw in an argument, weigh evidence and say what nobody knows yet.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A friend says the cerebellum is only a tenth of the brain, so it cannot matter much. What is wrong?",
+     "opts": [
+      "It holds four in five neurons and times movement",
+      "The cerebellum is the biggest part",
+      "Size always shows importance"
+     ],
+     "a": 0,
+     "why": "Neurons in the cerebellum are packed tightly. The cerebellum is small but does a great deal.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A person who loses a job after an injury to a part proves that this part alone did the job.",
+     "a": false,
+     "why": "False. Many parts work together, so a lost job shows that the part matters, and not that it works alone.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "The brain growth in the jugglers shrank back after they stopped practising. What does this say about practice?",
+     "lines": 3,
+     "a": "Use shapes the brain, and the change partly fades without use. Keeping a skill means keeping on using it.",
+     "why": "A strong answer says the change depends on use.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A woman of 24 born with no cerebellum walked late but lived an ordinary life. What does it suggest?",
+     "opts": [
+      "The cerebellum does nothing",
+      "Nothing in the brain can change",
+      "The brain can often take over much of the work"
+     ],
+     "a": 2,
+     "why": "The cerebellum helps with timing, but other parts can make up some of it. This is one reported case.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out?",
+     "opts": [
+      "cerebrum",
+      "cerebellum",
+      "brain stem",
+      "skull"
+     ],
+     "a": "skull",
+     "why": "The skull is a case of bone around the brain. The others are parts of the brain.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put the changes in a growing brain in order.",
+     "a": [
+      "A baby makes synapses at a huge rate",
+      "A small child has far more synapses than a grown-up",
+      "Less-used synapses are trimmed and used axons gain myelin",
+      "The front of the cerebrum finishes in a person's twenties"
+     ],
+     "why": "Pruning and myelin make the used paths stronger and faster. The planning part finishes last.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "An octopus has about two-thirds of her neurons in her arms. What does it suggest?",
+     "opts": [
+      "Octopus arms have no neurons",
+      "Sensing and deciding can be spread out",
+      "Only a head brain can sense"
+     ],
+     "a": 1,
+     "why": "An arm can explore and grip on its own signals. Living beings with no neurons also sense and signal.",
+     "outcome": 7
+    },
+    {
+     "t": "perspective",
+     "p": "Do computer programs that copy neurons think?",
+     "views": [
+      {
+       "who": "Engineers who build artificial neural networks",
+       "says": "They learn by strengthening links that help, as Hebb said a brain does."
+      },
+      {
+       "who": "Neuroscientists who point to living cells",
+       "says": "A living neuron is a whole cell that feeds, repairs and changes with thousands of chemical signals. An artificial one is far plainer."
+      }
+     ],
+     "ask": "What would you want to see before you decided?",
+     "a": "Answers vary. A strong answer separates doing a task from having an experience. Science has no agreed definition of thinking or consciousness. Neither view is marked right.",
+     "why": "Programs are useful models. Whether they think or have experience is not known.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "A neighbour aged 70 says her brain is too old to learn. Write a kind, true reply using one study.",
+     "lines": 3,
+     "a": "A woman of 96 in Kerala passed a literacy examination, and adult women near Lucknow who learned to read showed brain changes in six months. Brains keep changing at any age.",
+     "why": "A strong answer is kind, uses a real study and does not promise a cure.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "The cerebrum is 85 parts out of 100 of brain weight. For a 1.4 kilogram brain, about how many grams?",
+     "a": "1190",
+     "why": "1.4 kg = 1,400 g, and 1,400 × 85 ÷ 100 = 1,190 grams.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A child's mirror times are 150, 100, 80, 70, 60 and 55 seconds. Why do the drops get smaller?",
+     "opts": [
+      "Early practice gives big gains and later gains are small",
+      "The mirror is getting easier",
+      "The child is becoming stronger"
+     ],
+     "a": 0,
+     "why": "Learning is fastest at the start. The drops are 50, 20, 10, 10 and 5 seconds.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "Scans of 1,011 people showed that some use mainly their left brain and others mainly their right.",
+     "a": false,
+     "why": "False. In 2013 Jared Nielsen's team found that nobody used one half more than the other overall.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Kittens with one eye shut never saw well. Children blind from birth learned to see. What is a fair summary?",
+     "opts": [
+      "Early experience does not matter",
+      "Only babies can learn to see",
+      "Early experience matters, but windows are wider than thought"
+     ],
+     "a": 2,
+     "why": "Both findings are right about something, and the evidence is still debated.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Write one question about the brain that nobody can answer yet. Say how someone might start to test it.",
+     "lines": 3,
+     "a": "Examples: Why does neuron firing come with an experience? How is one memory held? A first test might compare animals or use scans while people report what they experience.",
+     "why": "A strong answer names a real open question and a first test.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw a brain from the side and label the three main parts. Write one job beside each.",
+     "a": "A side view with the cerebrum on top, the cerebellum at the back below it and the brain stem below, each labelled with one job.",
+     "why": "The three parts work together, and each has a main job.",
+     "outcome": 2
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Why does the brain float in fluid inside the skull?",
+   "opts": [
+    "Fluid makes the brain pink",
+    "Floating cushions it and lowers its effective weight",
+    "Fluid helps it think faster"
+   ],
+   "a": 1,
+   "why": "The brain floats in about a small tumblerful of fluid. Floating cushions it and makes it press down with only about 50 grams.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A living brain is pinkish and a preserved one is grey. What explains it?",
+   "opts": [
+    "Blood vessels give colour, and the blood is gone in a jar",
+    "Living brains have no cells",
+    "Brains are grey when they are young"
+   ],
+   "a": 0,
+   "why": "The colour comes from the thin blood vessels that bring oxygen to a working brain.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A neuron wants to say 'more'. What does it do?",
+   "opts": [
+    "It sends a bigger spike",
+    "It sends a longer spike",
+    "It sends spikes more often"
+   ],
+   "a": 2,
+   "why": "A spike is all or nothing, so the only way to say more is to send spikes more often.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why can a spike not cross the gap between two neurons?",
+   "opts": [
+    "The gap is closed",
+    "A chemical carries the signal across",
+    "The spike is too small"
+   ],
+   "a": 1,
+   "why": "The gap is very thin but a spike cannot jump it. A neurotransmitter crosses.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A boy lifts a full tumbler to his mouth without spilling. Which part sends the corrections?",
+   "opts": [
+    "Cerebellum",
+    "Brain stem",
+    "Skull"
+   ],
+   "a": 0,
+   "why": "The order to move starts in the cerebrum, and the cerebellum compares it with what happens and corrects it.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "While a girl sleeps, her heart beats and she breathes. Which part runs this?",
+   "opts": [
+    "Cerebrum",
+    "Cerebellum",
+    "Brain stem"
+   ],
+   "a": 2,
+   "why": "The brain stem runs the actions you never have to think about, even in sleep.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A book says the brain controls nearly every function. Which fact shows why 'nearly' matters?",
+   "opts": [
+    "The brain only controls the head",
+    "The heart starts its own beats; the brain sets the pace",
+    "Signals only go from the body to the brain"
+   ],
+   "a": 1,
+   "why": "Parts of the body also work on their own, and they report to the brain all the time.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A hand pulls back from a hot steel pot before the brain has heard. What carries the signal?",
+   "opts": [
+    "The spinal cord",
+    "The heart",
+    "The cerebellum"
+   ],
+   "a": 0,
+   "why": "A reflex is handled by the spinal cord. The brain hears just after.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A man understood speech but said one syllable. Damage was found in one place. What did this help show?",
+   "opts": [
+    "The heart makes speech",
+    "All parts do the same job",
+    "A particular part of the cerebrum matters for speech"
+   ],
+   "a": 2,
+   "why": "Careful study of injuries showed that parts of the brain are especially important for particular jobs.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why can doctors operate on the brain with the patient awake?",
+   "opts": [
+    "The brain is too hard to hurt",
+    "The brain itself has no pain sensors",
+    "The patient feels nothing anywhere"
+   ],
+   "a": 1,
+   "why": "The brain has no pain sensors, though the skin and coverings around it do.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Jugglers' brains grew after three months, and much of it faded after they stopped. What does it show?",
+   "opts": [
+    "Use shapes the brain, and the change partly fades without use",
+    "Brains cannot change after childhood",
+    "The growth was permanent"
+   ],
+   "a": 0,
+   "why": "The brain's wiring changes with use and partly changes back without it.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A woman of 96 passed a literacy test. What does it suggest?",
+   "opts": [
+    "Old brains cannot learn",
+    "She was born clever",
+    "The brain can keep changing at any age"
+   ],
+   "a": 2,
+   "why": "Studies of adults who learned to read show changes in the brain at any age.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A child's first mirror round took 150 seconds and the sixth took 60. What does it show?",
+   "opts": [
+    "The mirror got easier by itself",
+    "Practice changed how hand and eye work together",
+    "The child became stronger"
+   ],
+   "a": 1,
+   "why": "A new skill is learned by practice, and the brain's connections change. The test shows the change in the skill.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Why count slips as well as time in the mirror test?",
+   "opts": [
+    "A fast round with many slips is not careful",
+    "Slips are not important",
+    "Time alone shows everything"
+   ],
+   "a": 0,
+   "why": "Speed and care are different. Both are measures of learning.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which question about the brain has no agreed answer yet?",
+   "opts": [
+    "Do neurons send spikes?",
+    "Does the cerebellum help with movement?",
+    "Why does neurons firing come with an experience?"
+   ],
+   "a": 2,
+   "why": "The first is the hard problem. The others are well established.",
+   "outcome": 7
+  }
+ ],
+ "applications": [
+  "Helmets copy the skull's idea: a hard shell outside and a soft lining inside. Look at a cycle helmet or a scooter helmet and find the shell and the lining.",
+  "Doctors operate on a patient who is awake when they must find which part of the brain does a task such as speech. This is possible because the brain has no pain sensors.",
+  "Cochlear implants turn sound into electrical pulses and feed them to the hearing nerve. Ask an audiologist at a hospital in your city how the device is fitted.",
+  "Project Prakash in Delhi gave free eye operations to children and teenagers blind from birth. Look up its story in the news.",
+  "Speech therapists help people after a stroke to regain speech by practice, because nearby areas of the brain can take over. This is done by a specialist, and the lesson gives no advice.",
+  "A chess player and a veena player build brain wiring by practice. Ask a veena or violin teacher how they teach practice in small steps.",
+  "Computer programs that translate or recognise speech are built from artificial neural networks, which are loosely modelled on neurons and synapses."
+ ],
+ "spotted": [
+  {
+   "text": "Watch a person walk while carrying a tray of tea glasses. Notice how the hands stay steady while the body moves, and think of the cerebellum making corrections.",
+   "art": "A tea seller walking with a tray of glasses."
+  },
+  {
+   "text": "When a bright light comes on, watch your own or someone else's blink. Notice how quick it is, before you decided to blink.",
+   "art": "A child's face with a torch light beside it."
+  },
+  {
+   "text": "Look at the head of a child learning to ride a bicycle for the first time. Notice how the wobbles shrink over many tries.",
+   "art": "A child riding a wobbly bicycle on a lane."
+  },
+  {
+   "text": "Listen as someone learns a new language. Notice how some sounds are harder for them, and which sounds they find easy.",
+   "art": "Two people talking in different languages with speech bubbles."
+  },
+  {
+   "text": "At a temple, school or fair, notice a person who plays an instrument or draws a kolam without looking. Notice what they do without thinking.",
+   "art": "A woman drawing a kolam at dawn."
+  },
+  {
+   "text": "Find a helmet, and look at its outer shell and soft lining. Think of a skull, coverings and fluid.",
+   "art": "A cycle helmet cut in half showing the shell and lining."
+  }
+ ],
+ "ask_kids": [
+  "Where would you put your hand if you wanted to feel your brain? Why can you not feel it?",
+  "If you wanted to know which part of the brain does a job, what would you do? What would you need to be careful about?",
+  "Why is it better that a spike is always the same size? Could that be a good idea in a message?",
+  "Do you think the heart or the head is the seat of thinking? What would convince you?",
+  "What might it feel like to learn something at 96 years old? What would you want to learn?",
+  "If another animal has neurons in her arms, how might she think about the world?",
+  "Is a computer program that copies neurons thinking? What would you want to see before you decided?",
+  "Why do you think brains come in so many different designs?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the neuron get a prize at the relay race?",
+   "a": "It passed the baton across the gap without ever dropping the chemical."
+  },
+  {
+   "j": "What did the dendrite say to the axon?",
+   "a": "'I take the news in and you take it on. Let us split the work.'"
+  },
+  {
+   "j": "Why is the cerebellum the best at the tea tray?",
+   "a": "It carries 69 billion neurons without spilling a single tea glass."
+  },
+  {
+   "j": "Why are brains pink in the living and grey in the jar?",
+   "a": "Because it takes a good flow of blood to keep colour in anyone's cheeks."
+  },
+  {
+   "j": "What did the brain stem say about sleep?",
+   "a": "'I am on night duty, so I keep the breathing going while the rest take a break.'"
+  },
+  {
+   "j": "Why did the mirror star feel like drawing in a funhouse?",
+   "a": "Because every move your hand tried went the wrong way, and the star laughed."
+  },
+  {
+   "j": "How is a skull like a good friend?",
+   "a": "It stays hard when things bump into you, and keeps the soft part safe."
+  },
+  {
+   "j": "What do you call a neuron with a big idea?",
+   "a": "A signal worth sending twice."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "In a mirror test a child's six round times were 150, 110, 90, 75, 65 and 60 seconds. By how many seconds did the time fall from round 1 to round 6, and what fraction of round 1 is round 6? Which two rounds had the biggest drop?",
+   "answer": "90 seconds. 60 is two-fifths of 150. The biggest drop was between rounds 1 and 2, which was 40 seconds.",
+   "explain": "150 − 60 = 90 seconds. 60 ÷ 150 = 0.4, which is 2/5. The drops are 40, 20, 15, 10 and 5 seconds.",
+   "math_unit": "math.data.line-graphs.L4",
+   "how": "e1",
+   "context": "This problem uses the times of one child in the Mirror Star Test to read a learning curve.",
+   "why_maths": "The differences between rounds show where learning is fastest, which is what a curve on a graph shows at a glance."
+  },
+  {
+   "problem": "An African elephant brain has about 257 billion neurons, with about 98 out of every 100 in the cerebellum. About how many billion neurons are in the elephant's cerebellum? A human cerebellum has about 69 billion. About how many times as many is the elephant's?",
+   "answer": "About 252 billion. About 3.7 times as many.",
+   "explain": "257 × 98 ÷ 100 = 251.86, or about 252 billion. 252 ÷ 69 = 3.65, or about 3.7.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "a2",
+   "context": "This problem uses the neuron counts of an elephant and a person to compare cerebellums.",
+   "why_maths": "A share of a total and a ratio let us compare brains of very different sizes."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.mind.L5",
+  "title": "Rebuilt Every Time",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "How a neuron sends a signal",
+   "channel": "",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a spike run down an axon and a chemical cross a synapse.",
+   "check": "Find a short animation of a neuron firing. Preview it first."
+  },
+  {
+   "title": "Project Prakash: children who gained sight late",
+   "channel": "",
+   "mins": 10,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how children in Delhi learned to see after operations.",
+   "check": "Find a short documentary on Pawan Sinha and Project Prakash. Preview it first."
+  },
+  {
+   "title": "How the brain changes with learning",
+   "channel": "",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see plasticity and the juggling and taxi driver findings explained.",
+   "check": "Find a short explainer on brain plasticity. Preview it first."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-mirror",
+   "item": "Unbreakable mirror of acrylic or polished steel",
+   "kind": "tool",
+   "why": "The Mirror Star Test needs a small mirror that will not break. About ₹50 to ₹150.",
+   "url": "https://www.amazon.in/s?k=acrylic+mirror+small+unbreakable",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use a polished steel plate or a steel serving tray. Never use a glass mirror."
+  },
+  {
+   "id": "b-copies",
+   "item": "Photocopies of the star sheet",
+   "kind": "material",
+   "why": "The test needs ten star sheets. A print shop charges about ₹1 to ₹2 a copy.",
+   "url": "https://www.amazon.in/s?k=photocopy+paper",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Trace each star on thin paper against a window."
+  },
+  {
+   "id": "b-dominoes",
+   "item": "A box of dominoes",
+   "kind": "material",
+   "why": "For the spike model. About ₹50 to ₹150.",
+   "url": "https://www.amazon.in/s?k=domino+set",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Use small thin books, tiles or boxes standing on edge."
+  },
+  {
+   "id": "b-tub",
+   "item": "A plastic tub with a lid and zip bags",
+   "kind": "material",
+   "why": "For the helmet challenge. About ₹30 to ₹100.",
+   "url": "https://www.amazon.in/s?k=plastic+container+with+lid+zip+lock+bags",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Use any small plastic box or a clean steel dabba."
+  },
+  {
+   "id": "b-eggs",
+   "item": "A few eggs",
+   "kind": "material",
+   "why": "The helmet challenge uses cooked eggs, cooked by a grown-up. About ₹7 each.",
+   "url": "https://www.amazon.in/s?k=eggs+tray",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Use ripe, firm fruit such as a guava instead. If you do not eat eggs, use a firm tomato."
+  },
+  {
+   "id": "b-dough",
+   "item": "Atta or clay for the dough brain",
+   "kind": "material",
+   "why": "About ₹10 for atta, or ₹30 for clay.",
+   "url": "https://www.amazon.in/s?k=modelling+clay",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Use atta dough or mud kneaded with water."
+  },
+  {
+   "id": "b-button",
+   "item": "Small covers for bingo: buttons, beans or paper bits",
+   "kind": "material",
+   "why": "For the game. About ₹10.",
+   "url": "https://www.amazon.in/s?k=buttons+assorted",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Use dried beans."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing for the game cards and the score sheet",
+   "kind": "tool",
+   "why": "Printing a page costs about ₹5.",
+   "url": "https://www.amazon.in/s?k=printed+paper",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the cards by hand."
+  },
+  {
+   "id": "b-paper",
+   "item": "Plain paper, pencils and a ruler",
+   "kind": "material",
+   "why": "For writing, tables and graphs. About ₹30.",
+   "url": "https://www.amazon.in/s?k=pencil+ruler+paper+set",
+   "used_in": [
+    "e1",
+    "a3",
+    "p1"
+   ],
+   "plan": "Use any paper, pencil and ruler you have."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What are the three main parts of the brain?",
+   "a": "The cerebrum, the cerebellum and the brain stem."
+  },
+  {
+   "q": "What is a neuron?",
+   "a": "A nerve cell, who sends signals."
+  },
+  {
+   "q": "What colour is a living brain, and why?",
+   "a": "Pinkish, because of its many thin blood vessels."
+  },
+  {
+   "q": "What carries the signal across the gap between neurons?",
+   "a": "A chemical called a neurotransmitter."
+  },
+  {
+   "q": "True or false: a spike can be bigger or smaller.",
+   "a": "False. A spike is all or nothing."
+  },
+  {
+   "q": "Which part of the brain runs the heartbeat and breathing?",
+   "a": "The brain stem."
+  },
+  {
+   "q": "Name something that can still change in a very old brain.",
+   "a": "Its connections, as with a woman who passed a literacy exam at 96."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "a1",
+   "story",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "a3",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "g1",
+   "a1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

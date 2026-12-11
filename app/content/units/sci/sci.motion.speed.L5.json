@@ -663,7 +663,2366 @@
    "In the story, a boat making 2 metres per second across a 100 metre river with a 1 metre per second current lands 50 metres downstream when pointed straight across."
   ],
   "flashcard_words": [
-   "speed", "distance", "time", "metres per second", "kilometres per hour", "knot", "Mach number", "average speed", "top speed", "steady speed", "predict", "dead reckoning", "timetable", "relative speed", "gap", "overtake", "current", "upstream", "downstream", "tailwind", "orbit", "satellite", "docking", "dive", "level flight", "sprint", "body length", "tracking collar", "motion sensor", "muscle", "quick fuel", "spring", "latch", "pollen", "spore", "maglev", "rocket", "air resistance", "power", "streamlined", "speed of sound", "supersonic", "shock wave", "sonic boom", "speedometer", "radar", "navigation satellite", "caesium", "atomic clock", "inference"
+   "speed",
+   "distance",
+   "time",
+   "metres per second",
+   "kilometres per hour",
+   "knot",
+   "Mach number",
+   "average speed",
+   "top speed",
+   "steady speed",
+   "predict",
+   "dead reckoning",
+   "timetable",
+   "relative speed",
+   "gap",
+   "overtake",
+   "current",
+   "upstream",
+   "downstream",
+   "tailwind",
+   "orbit",
+   "satellite",
+   "docking",
+   "dive",
+   "level flight",
+   "sprint",
+   "body length",
+   "tracking collar",
+   "motion sensor",
+   "muscle",
+   "quick fuel",
+   "spring",
+   "latch",
+   "pollen",
+   "spore",
+   "maglev",
+   "rocket",
+   "air resistance",
+   "power",
+   "streamlined",
+   "speed of sound",
+   "supersonic",
+   "shock wave",
+   "sonic boom",
+   "speedometer",
+   "radar",
+   "navigation satellite",
+   "caesium",
+   "atomic clock",
+   "inference"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Speed",
+   "meaning": "How far something goes in each second, minute or hour: the distance divided by the time.",
+   "example": "A girl who walks 60 metres in 40 seconds has a speed of 1.5 metres each second.",
+   "art": "A girl walking beside a row of metre marks with a clock."
+  },
+  {
+   "term": "Distance",
+   "meaning": "How far it is from one place to another, measured along the way.",
+   "example": "The distance from the school gate to the bus stop is 200 metres.",
+   "art": "A road with two marked points and a measuring tape between them."
+  },
+  {
+   "term": "Time",
+   "meaning": "How long something takes, measured with a clock. Scientists use the word with great exactness, but nobody can say what time finally is.",
+   "example": "The walk to school takes 15 minutes by the clock.",
+   "art": "A clock showing 15 minutes passed on a school walk."
+  },
+  {
+   "term": "Metres per second",
+   "meaning": "A unit of speed. A mover with this speed covers that many metres in each second.",
+   "example": "A fast walk of 1.5 metres per second covers 1.5 metres every second.",
+   "art": "A walker with a label of 1.5 metres per second."
+  },
+  {
+   "term": "Kilometres per hour",
+   "meaning": "A unit of speed used on roads. A mover with this speed covers that many kilometres in each hour.",
+   "example": "A bus on a main road may go at 60 kilometres per hour.",
+   "art": "A road sign with 60 and a bus below it."
+  },
+  {
+   "term": "Knot",
+   "meaning": "A unit of speed for ships and aircraft. One knot is one nautical mile in an hour, about 1.85 kilometres per hour.",
+   "example": "A fishing boat moving at 5 knots is going at about 9 kilometres per hour.",
+   "art": "A fishing boat on the sea with a label of 5 knots."
+  },
+  {
+   "term": "Mach number",
+   "meaning": "A speed given as a number of times the speed of sound. Mach 2 is twice as fast as sound.",
+   "example": "A jet at Mach 2 covers in one second what sound covers in two.",
+   "art": "A jet next to a dotted line showing sound at half its speed."
+  },
+  {
+   "term": "Average speed",
+   "meaning": "The whole distance of a trip divided by the whole time, stops included.",
+   "example": "A bus covers 60 kilometres in 1 hour of driving and waits half an hour. Its average over the 1 and a half hours is 40 kilometres per hour.",
+   "art": "A bus with a stop sign and the sum 60 divided by 1.5."
+  },
+  {
+   "term": "Top speed",
+   "meaning": "The highest speed a mover reaches, perhaps only for a moment.",
+   "example": "A sprinter's top speed is reached in the middle of the race.",
+   "art": "A runner with a speed needle at the highest point in the middle of a race."
+  },
+  {
+   "term": "Steady speed",
+   "meaning": "A speed that stays the same, so equal distances take equal times.",
+   "example": "The tip of a clock's second hand moves at a steady speed.",
+   "art": "A second hand moving along its circle."
+  },
+  {
+   "term": "Predict",
+   "meaning": "To say what will happen before it happens, using what you know.",
+   "example": "A timetable predicts when the train will arrive.",
+   "art": "A child pointing at a train timetable."
+  },
+  {
+   "term": "Dead reckoning",
+   "meaning": "Working out where you are from your speed, your direction and how long you have travelled, with no landmarks.",
+   "example": "A sailor who sails 6 hours at 5 kilometres per hour knows the boat has gone about 30 kilometres.",
+   "art": "A sailor with a chart and a pencil, drawing a line of the day's travel."
+  },
+  {
+   "term": "Timetable",
+   "meaning": "A list that says when each bus or train is planned to leave and arrive.",
+   "example": "A railway timetable is made from distances divided by planned speeds.",
+   "art": "A station timetable board."
+  },
+  {
+   "term": "Relative speed",
+   "meaning": "The speed at which the gap between two movers grows or shrinks.",
+   "example": "Two walkers who walk towards each other at 1 and 2 metres per second close the gap at 3 metres per second.",
+   "art": "Two walkers with a shrinking gap drawn between them."
+  },
+  {
+   "term": "Gap",
+   "meaning": "The distance between two things.",
+   "example": "The gap between two walkers is 6 metres.",
+   "art": "Two walkers with a bracket between them."
+  },
+  {
+   "term": "Overtake",
+   "meaning": "To pass something that moves in the same direction as you.",
+   "example": "A bus overtakes a cycle on the road.",
+   "art": "A bus passing a cyclist on a road."
+  },
+  {
+   "term": "Current",
+   "meaning": "The flow of water in a river, or of air in a wind, that carries things along.",
+   "example": "A coconut thrown in a river moves downstream with the current.",
+   "art": "A coconut floating in a river with arrows showing the flow."
+  },
+  {
+   "term": "Upstream",
+   "meaning": "The direction from which a river flows, against the current.",
+   "example": "A ferry going upstream is slowed by the river.",
+   "art": "A ferry going against the current."
+  },
+  {
+   "term": "Downstream",
+   "meaning": "The direction in which a river flows, with the current.",
+   "example": "A ferry going downstream is carried along by the river.",
+   "art": "A ferry going with the current."
+  },
+  {
+   "term": "Tailwind",
+   "meaning": "A wind that blows the same way a mover is going, so it carries the mover along.",
+   "example": "A plane with a tailwind of 100 kilometres per hour passes the ground faster.",
+   "art": "A plane with arrows of wind behind it."
+  },
+  {
+   "term": "Orbit",
+   "meaning": "The curved path of one thing round another in space, held by gravity.",
+   "example": "A satellite is in orbit round the Earth.",
+   "art": "A small satellite on a circle round the Earth."
+  },
+  {
+   "term": "Satellite",
+   "meaning": "A thing that circles a planet. The Moon is a natural satellite. We also send up machines.",
+   "example": "India's NavIC satellites circle the Earth and send out signals for navigation.",
+   "art": "A machine satellite above the Earth."
+  },
+  {
+   "term": "Docking",
+   "meaning": "Joining two spacecraft in space.",
+   "example": "Two satellites of the SpaDeX mission docked in January 2025.",
+   "art": "Two spacecraft touching at their ends."
+  },
+  {
+   "term": "Dive",
+   "meaning": "A steep fall through the air, with the wings folded.",
+   "example": "A peregrine falcon dives on her prey.",
+   "art": "A falcon falling with folded wings."
+  },
+  {
+   "term": "Level flight",
+   "meaning": "Flying along without climbing or diving.",
+   "example": "A common swift in level flight beats only their own wings for power.",
+   "art": "A swift flying straight across the sky."
+  },
+  {
+   "term": "Sprint",
+   "meaning": "A very fast run for a short distance.",
+   "example": "A cheetah sprints for a few hundred metres.",
+   "art": "A cheetah running across a plain."
+  },
+  {
+   "term": "Body length",
+   "meaning": "The length of an animal's body. We can count a speed as the number of body lengths covered in a second.",
+   "example": "A small mouse covers many of her body lengths in a second.",
+   "art": "A mouse and a long line of body-length marks."
+  },
+  {
+   "term": "Tracking collar",
+   "meaning": "A small band with a sensor that records where an animal goes. Scientists fit it on a wild animal with care.",
+   "example": "A tracking collar on a cheetah records her speed and where she runs.",
+   "art": "A cheetah with a small collar."
+  },
+  {
+   "term": "Motion sensor",
+   "meaning": "A small part of a phone or a collar that measures how it moves.",
+   "example": "A motion sensor on a bird records how fast the bird flaps.",
+   "art": "A small chip with arrows."
+  },
+  {
+   "term": "Muscle",
+   "meaning": "A part of an animal's body that shortens to make a movement.",
+   "example": "The muscles of a runner's legs push on the ground.",
+   "art": "A leg with muscles drawn in red."
+  },
+  {
+   "term": "Quick fuel",
+   "meaning": "The store of energy in muscle that can be used at once, but that lasts only seconds.",
+   "example": "A sprinter runs out of quick fuel after about ten seconds of full effort.",
+   "art": "A runner with a fuel gauge running low."
+  },
+  {
+   "term": "Spring",
+   "meaning": "A part that stores energy when it is bent or stretched, and gives it back when released.",
+   "example": "A bow is a spring that stores the archer's effort.",
+   "art": "A bow drawn back."
+  },
+  {
+   "term": "Latch",
+   "meaning": "A catch that holds something until it is released.",
+   "example": "A door latch keeps a door shut until it is lifted.",
+   "art": "A door latch holding a door."
+  },
+  {
+   "term": "Pollen",
+   "meaning": "A fine dust made by flowers. Each grain carries a cell needed to make seeds.",
+   "example": "A mulberry flower flings pollen into the air.",
+   "art": "A mulberry flower with a cloud of pollen."
+  },
+  {
+   "term": "Spore",
+   "meaning": "A tiny cell that a fungus, a moss or a fern sends out. Each one can grow into a new fungus, moss or fern.",
+   "example": "A hat-thrower fungus shoots a packet of spores about 2 metres.",
+   "art": "A small fungus on dung shooting spores."
+  },
+  {
+   "term": "Maglev",
+   "meaning": "A train held up by magnets so that it floats just above its track and touches nothing.",
+   "example": "A maglev train reached 603 kilometres per hour in a test in Japan.",
+   "art": "A train floating above a track."
+  },
+  {
+   "term": "Rocket",
+   "meaning": "An engine that pushes out hot gas in one direction and is pushed in the other. It works in space, where there is no air.",
+   "example": "A rocket carries a satellite up to its orbit.",
+   "art": "A rocket launching with a stream of gas below."
+  },
+  {
+   "term": "Air resistance",
+   "meaning": "The push of the air against something moving through it.",
+   "example": "Air resistance is strong on your hand out of a fast auto's window.",
+   "art": "A hand outside a moving auto with arrows of air."
+  },
+  {
+   "term": "Power",
+   "meaning": "How fast energy is used or delivered. A bigger power gets a job done faster.",
+   "example": "A bigger engine has more power than a smaller engine.",
+   "art": "Two engines of different sizes."
+  },
+  {
+   "term": "Streamlined",
+   "meaning": "Shaped so that air or water slips smoothly past.",
+   "example": "A kingfisher's beak is a streamlined shape.",
+   "art": "A kingfisher diving into water."
+  },
+  {
+   "term": "Speed of sound",
+   "meaning": "How fast sound travels, about 340 metres each second in air at room temperature.",
+   "example": "Thunder arrives 3 seconds after a flash if the lightning is about 1 kilometre away.",
+   "art": "A flash and a sound wave moving to a child."
+  },
+  {
+   "term": "Supersonic",
+   "meaning": "Faster than sound in the air around.",
+   "example": "A supersonic jet outruns its own sound.",
+   "art": "A jet outrunning waves of sound."
+  },
+  {
+   "term": "Shock wave",
+   "meaning": "A thin, sharp wave of squeezed air made by something that moves faster than sound.",
+   "example": "A shock wave spreads out like a cone behind a supersonic jet.",
+   "art": "A jet with a cone of shock wave."
+  },
+  {
+   "term": "Sonic boom",
+   "meaning": "The loud bang heard when a shock wave passes over you.",
+   "example": "The crack of a whip is a small sonic boom.",
+   "art": "A whip with a small cone of sound."
+  },
+  {
+   "term": "Speedometer",
+   "meaning": "A dial that shows a vehicle's speed, often by counting wheel turns.",
+   "example": "A cycle speedometer counts turns of the wheel.",
+   "art": "A cycle dial with a needle."
+  },
+  {
+   "term": "Radar",
+   "meaning": "A tool that bounces radio waves off a mover and uses the returning waves to find the mover's speed or place.",
+   "example": "A radar gun at a cricket ground measures the speed of the ball.",
+   "art": "A radar gun aimed at a ball."
+  },
+  {
+   "term": "Navigation satellite",
+   "meaning": "A satellite that sends signals that a phone or a ship uses to find where it is.",
+   "example": "India's NavIC satellites are navigation satellites.",
+   "art": "A satellite sending signals to a phone."
+  },
+  {
+   "term": "Caesium",
+   "meaning": "A soft metal. The atoms of one kind of caesium beat at a very steady rate, and the second is defined by counting these beats.",
+   "example": "An atomic clock counts the beats of caesium atoms.",
+   "art": "A tiny jar of metal with a clock."
+  },
+  {
+   "term": "Atomic clock",
+   "meaning": "A very exact clock that counts the beats of atoms.",
+   "example": "India's standard time is kept by atomic clocks in New Delhi.",
+   "art": "A clock cabinet in a laboratory."
+  },
+  {
+   "term": "Inference",
+   "meaning": "A conclusion that we reach by reasoning from what we know, without seeing it directly.",
+   "example": "We infer that a train will arrive from its timetable, though we do not see it yet.",
+   "art": "A child reading a timetable and looking down the line."
+  },
+  {
+   "term": "Mass",
+   "meaning": "How much stuff a thing is made of, measured in grams or kilograms.",
+   "example": "A packet of sugar has a mass of 1 kilogram, and a lorry has a mass of many tonnes.",
+   "art": "A packet of sugar and a lorry side by side."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How crowded a push is: the force divided by the area it is spread over. Water pressure is the push of water on each square centimetre.",
+   "example": "A hat-thrower fungus builds up water pressure in a stalk before shooting out spores.",
+   "art": "A stalk with water pushing on its walls."
+  },
+  {
+   "term": "Quantum",
+   "meaning": "A word from the science of the very small. It means that some things come in tiny steps and not in smooth amounts. Nobody has a final account of how quantum ideas fit with gravity.",
+   "example": "Quantum gravity is the name of the search for a single account of the very small and of gravity.",
+   "art": "A staircase of tiny steps beside a smooth ramp."
+  },
+  {
+   "term": "Evolution",
+   "meaning": "The slow change of kinds of living beings over many generations, which shapes how their bodies work.",
+   "example": "The long legs of a cheetah are shaped by evolution over a very long time.",
+   "art": "A line of cheetahs over many generations, with longer legs."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A tiny group of atoms joined together. Water, air and sugar are all made of molecules.",
+   "example": "A drop of water is made of countless water molecules.",
+   "art": "A water molecule drawn as three joined balls."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Meeting Point test: can two speeds tell you where two walkers will meet?",
+   "mins": 35,
+   "days": 1,
+   "question": "Two walkers start from opposite ends of a measured floor at the same moment. Can their two speeds tell you where they will pass each other, before they walk?",
+   "predict": "Before any timing, guess. Will the two walkers meet in the middle of the floor, or nearer one end? Say which end and why you think so.",
+   "fair_test": "The floor, the two lanes and the two walkers stay the same. Each walker walks at one steady, ordinary pace and starts from standing still. Each walker is timed alone three times over the full floor, and the middle time is used. Then the meeting is tried three times with the same paces.",
+   "results_table": [
+    "Walker",
+    "Time 1 (seconds)",
+    "Time 2 (seconds)",
+    "Time 3 (seconds)",
+    "Middle time (seconds)",
+    "Speed (metres per second)"
+   ],
+   "materials": [
+    {
+     "item": "a clear, straight floor 4 to 6 metres long, such as a corridor or a terrace",
+     "qty": 1
+    },
+    {
+     "item": "a measuring tape of 3 metres or more, or a ruler and a string",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "paper tape or chalk for the start lines, the finish lines and the meeting mark",
+     "qty": 1,
+     "buy": "b-masking-tape"
+    },
+    {
+     "item": "a phone with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "two walkers, such as the child and a grown-up or an older child",
+     "qty": 2
+    },
+    {
+     "item": "a pencil and paper for the table",
+     "qty": 1
+    }
+   ],
+   "safety": "Walk, never run. Keep the two lanes about an arm's length apart so that the walkers pass and do not bump. Clear the floor of mats and toys first.",
+   "record": "Fill in the table. Work out each speed. Write your guess, your sum for the meeting place, and the three places where the walkers really passed. Then write one sentence each for what you think, what you saw and why.",
+   "context": "In this investigation you use two speeds to predict where two walkers will pass, and then you test the prediction. The earlier lesson on speed timed a toy car. Here you use speeds to say what will happen before it happens.",
+   "setup": [
+    {
+     "art": "A corridor with two paper-tape start lines at its two ends, and a measuring tape laid between them.",
+     "caption": "1. Mark the start lines at the two ends of a measured floor. Write the length."
+    },
+    {
+     "art": "A grown-up walking along lane 1 with a child holding a phone stopwatch.",
+     "caption": "2. Time one walker alone over the whole floor, three times. Then time the other."
+    },
+    {
+     "art": "A child dividing the floor length by the two speeds added together on paper, and marking a piece of tape on the floor.",
+     "caption": "3. Work out the meeting place and mark it with tape before anyone walks."
+    },
+    {
+     "art": "Two walkers in two lanes, side by side near the tape, and a watcher marking where they pass.",
+     "caption": "4. Both walkers start together from opposite ends. A watcher marks where they pass."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Choose a clear, straight floor 4 to 6 metres long. Measure its length and write it. Put a strip of tape across each end for the start lines. Mark two lanes side by side, about an arm's length apart. Put away rugs and toys.",
+     "say": "We will see if two speeds can tell us where two walkers will pass. First, we measure the floor.",
+     "kid": "Measure the floor and write its length. Put a tape start line at each end.",
+     "adult": true,
+     "parent": "If only 3 metres are free, both walkers walk heel to toe, so that the times are long enough to measure. Without a second walker, the second mover can be a ball rolled gently along a wall by the same child. This is less steady, so the result will be weaker."
+    },
+    {
+     "id": "s2",
+     "mins": 6,
+     "do": "Ask the first walker to walk the whole floor at a steady, ordinary pace, starting from standing still at one start line. Time the walk. Do it three times and write the times in the table. Ask the second walker to do the same.",
+     "say": "Walk as you would walk in a shop. Do not hurry and do not dawdle. Keep the same pace each time.",
+     "kid": "Walk the whole floor three times at one steady pace. The other person times you.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do we time each walk three times?",
+       "good": [
+        "One time may be wrong, because a finger on the stopwatch is never exactly right.",
+        "To take the middle time, so that one bad try does not spoil the answer."
+       ]
+      }
+     ],
+     "parent": "Two people walking at a natural, steady pace over 5 metres should repeat their own time to within about a tenth of a second or two. If the times vary a lot, walk a little more slowly and try again."
+    },
+    {
+     "id": "s3",
+     "mins": 4,
+     "do": "Ask for the guess before any sums. Write it. Ask each person to say who will walk farther before they meet.",
+     "say": "If we start together from opposite ends, where do we meet? In the middle, or nearer one end? Why?",
+     "kid": "Guess where the two walkers will meet. Write your reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Who will have walked farther at the moment they meet?",
+       "good": [
+        "The faster walker, because they cover more floor in the same time.",
+        "The one with the bigger speed."
+       ]
+      }
+     ],
+     "parent": "Do not say who is right. Most children say 'in the middle' first. The sums will show why that is not so."
+    },
+    {
+     "id": "s4",
+     "mins": 7,
+     "do": "Work out each speed by dividing the floor length by the walker's middle time. Add the two speeds. Divide the floor length by the sum, to get the meeting time. Multiply that time by the first walker's speed, to get the distance from that walker's start line. Measure it and mark it with tape.",
+     "say": "Their speeds add up, because they are closing the gap from both ends. How long until they meet? How far has each walked?",
+     "kid": "Work out two speeds, and add them. Divide the floor by the total. Multiply by one speed. Mark the place with tape.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do we add the two speeds?",
+       "good": [
+        "Each walker closes part of the gap, so the gap shrinks by both speeds together.",
+        "Because they move towards each other."
+       ]
+      }
+     ],
+     "parent": "As an example, take a floor of 5 metres. A child who takes 5 seconds has a speed of 1.0 metres per second. A grown-up who takes 4 seconds has 1.25. Together they close the gap at 2.25 metres per second. 5 ÷ 2.25 is 2.22 seconds, and the child has walked 2.22 metres. The meeting place is nearer the slower walker's end."
+    },
+    {
+     "id": "s5",
+     "mins": 9,
+     "do": "Ask both walkers to stand on their start lines. A third person says 'go'. Both walk at their usual steady pace. A watcher stands beside the tape and marks, with a second piece of tape, the place where the walkers are side by side. Do this three times and write each distance from the first start line.",
+     "say": "Ready, walk. Did they pass at the tape? Which side of the tape?",
+     "kid": "Both walkers start together when someone says 'go'. The watcher marks where they pass. Do it three times.",
+     "adult": false,
+     "parent": "They should pass within about half a metre of the tape, and nearer to the slower walker's end. If they do not, lengthen the floor or slow the walk. The pace changes a little each time, so three tries give a better answer."
+    },
+    {
+     "id": "s6",
+     "mins": 4,
+     "do": "Compare the three real meeting places with the predicted place. Say how far each was from the tape, and which side. Write what the test cannot tell you, such as what would happen on a longer floor or with a walker who speeds up.",
+     "say": "How close was the sum? What is the biggest reason it was not exact?",
+     "kid": "Compare the real places with your tape. Write one thing that made it not exact.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The speeds changed a little with each walk. What does the prediction assume?",
+       "good": [
+        "That each walker keeps one steady pace the whole way.",
+        "A steady speed. A walker who speeds up spoils the sum."
+       ]
+      }
+     ],
+     "think": "If the faster walker started one step behind the line, where would they meet?",
+     "check": {
+      "t": "mcq",
+      "q": "Two walkers start at opposite ends. One is faster. Where will they meet?",
+      "options": [
+       "Nearer the slower walker's end",
+       "In the exact middle",
+       "Nearer the faster walker's end"
+      ],
+      "a": 0,
+      "why": "The faster walker covers more floor in the same time, so the meeting place is nearer the slower walker's end."
+     }
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The two-speed walk: is an average speed the average of two speeds?",
+   "mins": 20,
+   "days": 1,
+   "question": "A person walks 2 metres very slowly and then 2 metres briskly. Is the average speed for the 4 metres halfway between the two speeds?",
+   "predict": "Before you walk, guess. The slow part is 0.25 metres per second and the brisk part is 1.5. Will the average for the whole walk be more than, the same as, or less than the number halfway between? Say why.",
+   "fair_test": "The floor, the walker and the two lengths of 2 metres stay the same. Only the pace changes between the two halves. The walk is done three times, and the middle time is used.",
+   "results_table": [
+    "Try",
+    "Time for the first 2 metres (seconds)",
+    "Time for the second 2 metres (seconds)",
+    "Total time (seconds)"
+   ],
+   "materials": [
+    {
+     "item": "a clear floor of 4 metres",
+     "qty": 1
+    },
+    {
+     "item": "a measuring tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "tape or chalk for three lines",
+     "qty": 1,
+     "buy": "b-masking-tape"
+    },
+    {
+     "item": "a phone with a stopwatch and a Lap button",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "Walk, never run, and keep the floor clear.",
+   "record": "Write the times, work out the speed of each half and of the whole walk, and write the number halfway between the two speeds. Compare it with the true average.",
+   "context": "In this experiment you walk two halves of a track at two very different paces. You compare the true average speed with the number halfway between the two speeds. You find out why the slow part counts for more.",
+   "setup": [
+    {
+     "art": "Three tape lines on a floor, 2 metres apart, labelled start, middle and end.",
+     "caption": "1. Mark three lines, 2 metres apart."
+    },
+    {
+     "art": "A person walking very slowly, a step every two seconds, past the first two lines.",
+     "caption": "2. Walk the first half very slowly, a step every two seconds."
+    },
+    {
+     "art": "The same person walking briskly past the second two lines.",
+     "caption": "3. Walk the second half briskly."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Mark a start line, a middle line 2 metres on, and an end line 4 metres from the start. Practise a very slow walk, one step about every two seconds, and a brisk walk.",
+     "say": "We will walk the first half very slowly, and the second half briskly.",
+     "kid": "Mark three lines. Practise a slow walk and a brisk walk.",
+     "adult": false,
+     "parent": "A slow walk of one step every two seconds, with steps about half a metre long, is about 0.25 metres per second. A brisk walk is about 1.5 metres per second."
+    },
+    {
+     "id": "s2",
+     "mins": 8,
+     "do": "Press Start as the walker leaves the first line. Press Lap as the walker crosses the middle line. Press Stop at the end line. The walker walks the first half very slowly and the second half briskly. Do it three times and write the times.",
+     "say": "Slow for the first half, quick for the second. How long does each half take?",
+     "kid": "Walk three times. Write the time for each half and the total.",
+     "adult": false,
+     "parent": "Most walks give about 8 seconds for the slow half and about 1.5 seconds for the brisk half."
+    },
+    {
+     "id": "s3",
+     "mins": 5,
+     "do": "For each half, divide 2 by its time, to get its speed. Add the two speeds and halve the total. Then divide 4 by the total time. Compare the two answers.",
+     "say": "What is the number halfway between the two speeds? What is the true average? Are they the same?",
+     "kid": "Work out the two speeds, the number halfway between and the true average.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is the true average lower than the number halfway between?",
+       "good": [
+        "The slow half took much longer, so it counts for more.",
+        "The walker spent more time going slowly."
+       ]
+      }
+     ],
+     "parent": "As an example, a slow half of 8 seconds gives 0.25 metres per second and a brisk half of 1.33 seconds gives 1.5. The number halfway between is 0.875. The true average is 4 divided by 9.33, which is 0.43 metres per second."
+    },
+    {
+     "id": "s4",
+     "mins": 2,
+     "do": "Say it in one sentence: 'The average speed is the whole distance divided by the whole time, so the slow part...'",
+     "say": "Finish the sentence.",
+     "kid": "Finish the sentence about the slow part.",
+     "adult": false,
+     "think": "If you walked the first half briskly and the second half slowly, would the average change?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Predict your walk to the gate: use your own speed to say how long it will take",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you work out your own walking speed. Then you use it to predict how long a longer walk will take, before you walk it.",
+   "materials": [
+    {
+     "item": "a measuring tape or a long string",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a phone with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Time a short walk, work out your speed, predict a longer walk and test it with a grown-up."
+    }
+   ],
+   "record": "Write: your short distance, your time, your speed, the long distance, the predicted time and the real time.",
+   "setup": [
+    {
+     "art": "A child walking along a measured 10 metre path with a grown-up timing.",
+     "caption": "1. Time yourself over 10 metres."
+    },
+    {
+     "art": "A child dividing the distance by the time on paper.",
+     "caption": "2. Work out your speed."
+    },
+    {
+     "art": "A child and a grown-up walking to a gate, a stopwatch in hand.",
+     "caption": "3. Predict how long a longer walk takes, and test it."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Measure 10 metres along a corridor or the pavement outside. Time a steady walk over it, three times. Take the middle time. Work out your speed in metres per second.",
+     "say": "How fast do you walk? Let us find the number.",
+     "kid": "Time yourself over 10 metres, three times. Work out your speed.",
+     "adult": false,
+     "parent": "If the child cannot walk a steady pace, count steps instead: write how many steps in 10 seconds."
+    },
+    {
+     "id": "a1s2",
+     "mins": 7,
+     "do": "Choose a longer walk that you can measure, such as to the gate of your building or the end of the road. Measure it with the tape or by counting 10-metre lengths. Ask your child to predict how long the walk will take, using the speed and the distance.",
+     "say": "Distance divided by speed gives time. How long will the walk to the gate take?",
+     "kid": "Measure a longer walk. Predict the time using your speed.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which part of the rule do you use to find the time?",
+       "good": [
+        "Time is distance divided by speed.",
+        "Divide the distance by the speed."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 8,
+     "do": "Walk to the gate with a grown-up and time the walk. Compare the real time with the prediction. Work out how many seconds were different, and say why.",
+     "say": "Was the prediction close? What could have changed your speed?",
+     "kid": "Walk to the gate and time it. Compare with your prediction.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "The real time was longer than the prediction. What might have happened?",
+       "good": [
+        "You slowed down, stopped or went around something.",
+        "The speed was not steady the whole way."
+       ]
+      }
+     ],
+     "parent": "A walk in the building or outside should stay on pavements and paths, and a grown-up should come along."
+    },
+    {
+     "id": "a1s4",
+     "mins": 4,
+     "do": "Change the speed to kilometres per hour. Multiply the speed in metres per second by 3.6. Compare it with the speed of a bus.",
+     "say": "What is your speed in kilometres per hour? How much slower than a bus?",
+     "kid": "Change your speed to kilometres per hour. Multiply by 3.6.",
+     "adult": false,
+     "think": "If a bus goes 30 kilometres per hour, how many times faster is it than you?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "The paper river: two motions at once",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity a strip of paper is the river and a pencil is the boat. You see how a mover can go straight across while the river carries it along.",
+   "materials": [
+    {
+     "item": "a long paper strip about 8 centimetres wide and 60 centimetres long, made from taped sheets",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a flat table",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Pull a paper strip steadily along a table while a pencil moves straight across it along a ruler."
+    }
+   ],
+   "record": "Draw the line your pencil made on the paper river and write what you notice about its direction.",
+   "setup": [
+    {
+     "art": "A paper strip on a table, a ruler laid across it at a right angle and a pencil on the ruler.",
+     "caption": "1. Lay the strip on the table. Lay the ruler across it."
+    },
+    {
+     "art": "A helper pulling the strip along the table while a child runs a pencil along the ruler.",
+     "caption": "2. A helper pulls the strip along. At the same time, draw across along the ruler."
+    },
+    {
+     "art": "A slanted pencil line on the strip, drawn across the river.",
+     "caption": "3. Look at the line on the strip."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 4,
+     "do": "Lay the paper strip on a smooth table. Lay the ruler across the strip at a right angle and hold it still. Put a pencil point at one edge of the strip, against the ruler.",
+     "say": "The strip is a river. The pencil is a boat. The ruler shows the straight way across. What will the line look like?",
+     "kid": "Lay the strip and the ruler. Put the pencil at one edge.",
+     "adult": false,
+     "parent": "Do this on a table, with a hard surface under the paper."
+    },
+    {
+     "id": "a2s2",
+     "mins": 7,
+     "do": "Ask a helper to pull the strip slowly and steadily along the table, in the direction of its length. At the same moment, draw a straight line along the ruler from one edge of the strip to the other, at a steady pace. Try three times.",
+     "say": "The river flows along. The boat goes straight across the table. What happens on the paper?",
+     "kid": "Draw across along the ruler while a helper pulls the paper along. Try three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The pencil went straight across the table. Why is the line on the paper slanted?",
+       "good": [
+        "The paper moved along while the pencil went across.",
+        "The paper is the river carrying the line along."
+       ]
+      }
+     ],
+     "parent": "The line on the paper shows the path through the water, which is slanted. The path along the table, over the bank, is straight across the ruler. The same motion looks different when it is measured against the paper and against the table."
+    },
+    {
+     "id": "a2s3",
+     "mins": 4,
+     "do": "Try again. This time, the helper pulls the paper twice as fast. Notice how the slant of the line changes.",
+     "say": "What happens to the slant when the river flows faster?",
+     "kid": "Try a faster river. Does the line get steeper or flatter?",
+     "adult": false,
+     "think": "To land straight across a river, which way would a boat have to point?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Walk beside a friend: how the gap between two walkers grows",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity two walkers go the same way at slightly different paces, and you measure how fast the gap between them grows. That is their relative speed.",
+   "materials": [
+    {
+     "item": "a clear floor or terrace of 5 metres",
+     "qty": 1
+    },
+    {
+     "item": "a measuring tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a phone with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "two walkers and a watcher",
+     "qty": 3
+    }
+   ],
+   "safety": "Walk, never run, and keep the lanes an arm's length apart.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Two walkers start together and walk the same way, one a little faster. Measure the gap after 4 seconds."
+    }
+   ],
+   "record": "Write: the speed of each walker, the gap after 4 seconds and the gap divided by 4.",
+   "setup": [
+    {
+     "art": "Two walkers side by side at a start line, a watcher with a stopwatch.",
+     "caption": "1. Both walkers stand on a start line, side by side."
+    },
+    {
+     "art": "The two walkers after four seconds, one ahead, with a tape between them.",
+     "caption": "2. After 4 seconds, say 'stop'. Measure the gap."
+    },
+    {
+     "art": "A child dividing the gap by 4 on paper.",
+     "caption": "3. Divide the gap by 4 to find the relative speed."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 4,
+     "do": "Mark a start line. Both walkers stand on it, side by side, in two lanes an arm's length apart. One walker will walk at an ordinary pace and the other at a slightly quicker pace.",
+     "say": "We will see how the gap between two walkers grows. Which one will pull ahead? By how much, do you think?",
+     "kid": "Stand side by side on the line. One walker goes a bit faster.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "If the walkers are 0.3 metres per second different in speed, how big is the gap after 4 seconds?",
+       "good": [
+        "About 1.2 metres, because 0.3 × 4 = 1.2.",
+        "The speed difference times the time."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s2",
+     "mins": 6,
+     "do": "A watcher says 'go' and times 4 seconds, then says 'stop'. Both walkers stop at once. Measure the gap between them with the tape. Do it three times and take the middle gap.",
+     "say": "Go. Stop. How big is the gap?",
+     "kid": "Walk for 4 seconds. Measure the gap. Do it three times.",
+     "adult": false,
+     "parent": "Each walker should keep one steady pace. If the gap changes a lot from try to try, ask the walkers to keep a more even pace."
+    },
+    {
+     "id": "a3s3",
+     "mins": 5,
+     "do": "Divide the middle gap by 4, to get how fast the gap grew each second. If you timed each walker alone in the Meeting Point test, subtract the slower speed from the faster one, and compare it with this number.",
+     "say": "The gap grew by this much each second. That is the relative speed. Is it the same as the difference of the two speeds?",
+     "kid": "Divide the gap by 4. Compare it with the difference of the two speeds.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do we subtract the speeds when the walkers go the same way?",
+       "good": [
+        "The slower walker takes away part of the faster walker's gain.",
+        "The gap only grows by the difference."
+       ]
+      }
+     ],
+     "think": "What would the gap do if the walkers went at the same speed?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "A real trip, logged: the speed of each part and the average speed",
+   "days": 3,
+   "mins": 85,
+   "context": "In this project you log a real trip with times and distances. You work out the speed of each part and the average speed of the whole trip. You see how stops pull the average down.",
+   "materials": [
+    {
+     "item": "a phone or a watch with a clock",
+     "qty": 1
+    },
+    {
+     "item": "a map app or a printed map, to read distances",
+     "qty": 1
+    },
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a calculator",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Choose a real trip with a grown-up. Find the distances between four or five places on it from a map. Guess the average speed."
+    },
+    {
+     "day": 2,
+     "mins": 45,
+     "what": "Make the trip. At each place, write the clock time."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Work out the speed of each part and the average speed, and compare them."
+    }
+   ],
+   "record": "Make a table with the places, the distance of each part, the time of each part and the speed of each part. Then write the total distance, the total time and the average speed.",
+   "setup": [
+    {
+     "art": "A child and a grown-up looking at a map with five places marked along a route.",
+     "caption": "1. Choose a trip and mark four or five places on a map."
+    },
+    {
+     "art": "A child on a bus holding a notebook, writing the clock time at a stop.",
+     "caption": "2. At each place, write the time."
+    },
+    {
+     "art": "A table with columns for distance, time and speed, filled in.",
+     "caption": "3. Work out the speed of each part and then the whole trip."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "Choose a trip you will really make. It could be a bus ride to a market, a metro ride, a train journey or a walk to a relative's house. With a grown-up, mark four or five places on the route and find the distances between them on a map. Guess the average speed for the whole trip. Write the guess.",
+     "say": "We will log a trip. Where will you go? Which part of the trip do you think will be fastest?",
+     "kid": "Choose a trip. Mark four or five places. Guess the average speed.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Will the average speed be nearer the fastest part or the slowest part?",
+       "good": [
+        "Usually nearer the slowest, because stops and slow parts take a lot of time.",
+        "Often lower than you think, because slow parts last longer."
+       ]
+      }
+     ],
+     "parent": "If you have no trip to make, use a railway timetable. A long-distance train lists its stations, distances and times. Treat that train as your trip and work from the table."
+    },
+    {
+     "id": "p1s2",
+     "mins": 45,
+     "do": "Make the trip with a grown-up. At each of the places you marked, write the clock time in the notebook. Also write the time you wait at any stop.",
+     "say": "What time is it now? How far have we come since the last place?",
+     "kid": "Write the time at every place on the trip.",
+     "adult": true,
+     "parent": "Keep to pavements and seats, and let the grown-up handle the route and any road crossing. The child only reads the clock and writes."
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "For each part, divide the distance by the time, and write the speed in kilometres per hour. Add all the distances and all the times, including the stops, and divide to get the average speed. Compare the average with your guess, and with the speed of the fastest part.",
+     "say": "Which part was fastest? Is the average of all the speeds the same as the whole trip's average speed?",
+     "kid": "Work out each part's speed and the average. Compare with your guess.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is the average lower than the fastest part?",
+       "good": [
+        "Stops and slow parts add time but little distance.",
+        "The slow parts last longer, so they count for more."
+       ]
+      }
+     ],
+     "think": "If the stops had been half as long, how would the average speed change?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Meet in the middle: make two walkers of different speeds meet at the exact middle",
+   "mins": 35,
+   "context": "This is a design problem. Two walkers of different speeds start together from opposite ends of the floor, and they meet nearer the slower one. You change the starts so that they meet exactly in the middle.",
+   "problem": "Plan a start that makes two walkers of different speeds meet at the exact middle of the floor, and test it. There is more than one good answer.",
+   "constraints": [
+    "Use the floor and the two walkers from the Meeting Point test, with their speeds.",
+    "Both walkers walk at their own steady paces, and nobody runs.",
+    "You may change a start line or a start time, but not the paces.",
+    "Test each plan three times and write where the walkers passed."
+   ],
+   "materials": [
+    {
+     "item": "the measured floor, the tape and the stopwatch from the Meeting Point test",
+     "qty": 1
+    },
+    {
+     "item": "paper tape or chalk",
+     "qty": 1,
+     "buy": "b-masking-tape"
+    },
+    {
+     "item": "a pencil and paper",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A floor with two start lines and a tape mark at the exact middle.",
+     "caption": "1. Mark the middle of the floor with tape."
+    },
+    {
+     "art": "The slower walker's start line moved nearer the middle, shown by an arrow.",
+     "caption": "2. Try giving the slower walker a head start in distance."
+    },
+    {
+     "art": "The faster walker waiting with a stopwatch while the slower walker sets off.",
+     "caption": "3. Try giving the slower walker a head start in time instead."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 6,
+     "do": "Mark the middle of the floor with tape. Let both walkers start together from their ends and see where they pass. Write how far from the middle they pass, and which way.",
+     "say": "Do they meet at the middle? Which way are they off?",
+     "kid": "Mark the middle. Walk both ways from the ends and see where they pass.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do they not meet in the middle?",
+       "good": [
+        "The faster walker covers more floor in the same time.",
+        "Their speeds are different."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s2",
+     "mins": 12,
+     "do": "Try the usual solution. Move the slower walker's start line towards the middle, so that the slower walker has a shorter way. Work out how far to move it, so that both walkers take the same time to reach the middle. Test three times.",
+     "say": "To reach the middle in the same time, who has to walk a shorter way? How much shorter?",
+     "kid": "Move the slower walker's start line. Test three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How can you work out the distance for each walker?",
+       "good": [
+        "Each walker's distance to the middle is their speed times the same time.",
+        "Speed multiplied by time. The faster walker's distance is bigger."
+       ]
+      }
+     ],
+     "parent": "If the faster walker is twice as fast as the slower walker, the faster walker should have twice the distance to the middle."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 12,
+     "do": "Try a surprising solution. Keep the start lines at the ends, and let the slower walker leave first. Work out how many seconds' head start the slower walker needs, so that both reach the middle at the same moment. Or ask the faster walker to walk with a slower, heel-to-toe pace. Test each plan three times.",
+     "say": "How long should the faster walker wait? How will you check it?",
+     "kid": "Try a head start in time. Or change one walker's pace. Test each plan three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How long should the faster walker wait?",
+       "good": [
+        "The difference between the two walkers' times to reach the middle.",
+        "The slower walker's time to the middle minus the faster walker's time."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Write which plan met nearest the middle. Say what could make any plan not exact.",
+     "say": "Which plan worked best? Why was it not exactly in the middle?",
+     "kid": "Write which plan was best. Write one reason it was not exact.",
+     "adult": false,
+     "think": "Is a head start in distance or in time fairer to the slower walker?"
+    }
+   ],
+   "general": [
+    "Move the slower walker's start line closer to the middle, so that both have a fair way to go.",
+    "Let the slower walker start a few seconds earlier, and keep the lines at the ends.",
+    "Ask the faster walker to walk at a slower pace, so that both speeds match better."
+   ],
+   "creative": [
+    "Have the walkers carry a ball between them and pass it at the middle.",
+    "Use a longer or shorter lane for each walker by walking round a chair.",
+    "Give the faster walker a small task, such as picking up a pencil, that costs a fixed time."
+   ],
+   "your_turn": "Plan your own way to make two walkers meet in the middle. Test it three times. What worked, and what did you learn about speeds from it?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Speed Showdown: a card game about the speeds of the world",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a card game in which every card shows a mover and its speed, in different units. You change the units to compare the cards, and the fastest card wins each round.",
+   "setup": [
+    {
+     "art": "Twenty-four speed cards, cut out and shuffled, and a converter card on the table.",
+     "caption": "1. Cut out the 24 cards and the converter card. Shuffle the cards."
+    },
+    {
+     "art": "Each player with a face-down pile of cards in front of them.",
+     "caption": "2. Share all the cards out equally. Keep your pile face down."
+    },
+    {
+     "art": "Two players each turning over their top card, and one working out a conversion on paper.",
+     "caption": "3. Everyone turns over a card. Work out the fastest."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 speed cards to cut out (the speed in metres per second is on the back)",
+     "items": [
+      {
+       "f": "A continent drifting: 5 centimetres per year",
+       "b": "about 0.000000002 metres per second, which is two billionths of a metre each second. The slowest card."
+      },
+      {
+       "f": "A bamboo shoot growing in the monsoon: 90 centimetres per day",
+       "b": "about 0.0000104 metres per second."
+      },
+      {
+       "f": "A garden snail: 1 millimetre per second",
+       "b": "about 0.001 metres per second."
+      },
+      {
+       "f": "A child walking: 1.5 metres per second",
+       "b": "about 1.5 metres per second."
+      },
+      {
+       "f": "A child running: 3 metres per second",
+       "b": "about 3.0 metres per second."
+      },
+      {
+       "f": "A cyclist: 18 kilometres per hour",
+       "b": "about 5.0 metres per second."
+      },
+      {
+       "f": "An autorickshaw in slow traffic: 20 kilometres per hour",
+       "b": "about 5.6 metres per second."
+      },
+      {
+       "f": "A city bus: 30 kilometres per hour",
+       "b": "about 8.3 metres per second."
+      },
+      {
+       "f": "A fast sprinter: 44 kilometres per hour",
+       "b": "about 12.2 metres per second."
+      },
+      {
+       "f": "A bar-tailed godwit on a long flight: 50 kilometres per hour",
+       "b": "about 13.9 metres per second."
+      },
+      {
+       "f": "A pronghorn running for kilometres: 65 kilometres per hour",
+       "b": "about 18.1 metres per second."
+      },
+      {
+       "f": "A blackbuck: 80 kilometres per hour",
+       "b": "about 22.2 metres per second."
+      },
+      {
+       "f": "A cheetah's sprint: 100 kilometres per hour",
+       "b": "about 27.8 metres per second."
+      },
+      {
+       "f": "A common swift in level flight: 111 kilometres per hour",
+       "b": "about 30.8 metres per second."
+      },
+      {
+       "f": "A cricket ball bowled fast: 144 kilometres per hour",
+       "b": "about 40.0 metres per second."
+      },
+      {
+       "f": "A Vande Bharat train at its top running speed: 160 kilometres per hour",
+       "b": "about 44.4 metres per second."
+      },
+      {
+       "f": "A peregrine falcon in a dive: 300 kilometres per hour",
+       "b": "about 83.3 metres per second."
+      },
+      {
+       "f": "A mantis shrimp's strike: 23 metres per second",
+       "b": "about 23.0 metres per second."
+      },
+      {
+       "f": "A passenger jet: 900 kilometres per hour",
+       "b": "about 250 metres per second."
+      },
+      {
+       "f": "Sound in air: 340 metres per second",
+       "b": "about 340 metres per second."
+      },
+      {
+       "f": "A satellite in low orbit: 28,000 kilometres per hour",
+       "b": "about 7,778 metres per second."
+      },
+      {
+       "f": "The Earth going round the Sun: 30 kilometres per second",
+       "b": "about 30,000 metres per second."
+      },
+      {
+       "f": "The Parker Solar Probe: 6.9 lakh kilometres per hour",
+       "b": "about 191,667 metres per second."
+      },
+      {
+       "f": "Light in empty space: 299,792 kilometres per second",
+       "b": "about 300 million metres per second. The fastest card."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "1 converter card, cut out",
+     "items": [
+      {
+       "f": "Converter card",
+       "b": "1 metre per second is 3.6 kilometres per hour. 1 kilometre per second is 1,000 metres per second. 1 day is 86,400 seconds. 1 year is about 31.6 million seconds. 1 lakh is 100,000."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one column for each player and one row for each round, with a last row for cards won",
+     "items": [
+      "Each row: write the winner of the round and the number of cards won.",
+      "Total cards won by each player."
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the 24 speed cards and share them out equally: 12 each for two players, 8 each for three, 6 each for four. Keep your pile face down.",
+    "Each round, every player turns over their top card, without looking at the back. Say the speed aloud.",
+    "Work out which card is fastest. Use the converter card to change units. Everyone may use paper.",
+    "The player with the fastest card wins the round and takes all the cards played in it. Put them in your won pile.",
+    "Every fourth round is a snail round. In a snail round, the slowest card wins. Rounds 4, 8 and 12 are snail rounds.",
+    "If players disagree, turn over the cards. The back of each card shows the speed in metres per second. The biggest number is the fastest.",
+    "The game ends when everyone has played all their cards: 12 rounds for two players, 8 for three and 6 for four. The player with the most cards won, wins. If two players tie, they share the win.",
+    "To play alone, turn over two cards at a time, and say which is faster, then check. Score 1 point for each right call. The most possible is 12."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 24 cards and the converter card. Shuffle the cards and share them out. Read the rules together and look at the converter card.",
+     "say": "Each card shows a speed in different units. We change the units to compare them. Which do you think is the slowest card?",
+     "kid": "Cut out the cards. Share them out. Look at the converter card.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Put the cards in an envelope after the game."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the rounds. In each round, turn over, compare, work out the fastest, and check with the backs if you disagree. Remember that every fourth round is a snail round.",
+     "say": "Which speed is faster: 90 kilometres per hour or 20 metres per second? How do you check?",
+     "kid": "Turn over a card each round. Compare the speeds. Check with the backs.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A card says 72 kilometres per hour and another says 20 metres per second. Which is faster?",
+       "good": [
+        "They are the same speed, because 20 × 3.6 = 72.",
+        "Neither. Both are 20 metres per second."
+       ]
+      }
+     ],
+     "think": "Which speed was hardest to compare, and why?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Count the cards each player won. Talk about the biggest jump between two cards in the game, and which ones you could only compare by changing units.",
+     "say": "Which two cards were farthest apart? How many times faster was the faster one?",
+     "kid": "Count the cards you won. Find the two cards that are farthest apart.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "About how many times faster is light than a satellite in low orbit?",
+       "good": [
+        "About 38,000 times faster.",
+        "Light is tens of thousands of times faster."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A cyclist rides at 15 kilometres per hour. How long does a 10 kilometre ride take?",
+   "why": "Time is distance divided by speed. 10 ÷ 15 is two thirds of an hour, which is 40 minutes. If you chose 1 hour 30 minutes, you multiplied 10 by 15 instead of dividing.",
+   "outcome": 0,
+   "opts": [
+    "25 minutes",
+    "40 minutes",
+    "1 hour 30 minutes"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A train moves at 54 kilometres per hour. How far does it go in each second?",
+   "why": "To change kilometres per hour into metres per second, divide by 3.6. 54 ÷ 3.6 = 15. If you chose 194, you multiplied by 3.6 instead.",
+   "outcome": 1,
+   "opts": [
+    "54 metres",
+    "194 metres",
+    "15 metres"
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A girl walks 3 kilometres at 6 kilometres per hour, then 3 kilometres at 3. What is her average speed?",
+   "why": "The first part takes half an hour and the second takes a whole hour. She covers 6 kilometres in 1.5 hours, so 6 ÷ 1.5 = 4. If you chose 4.5, you halved the sum of the two speeds.",
+   "outcome": 2,
+   "opts": [
+    "4 kilometres per hour",
+    "4.5 kilometres per hour",
+    "6 kilometres per hour"
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A bus drives 60 kilometres in 1 hour, then waits 30 minutes. What is its average speed over the 1.5 hours?",
+   "why": "The average speed is the whole distance divided by the whole time, stops included. 60 ÷ 1.5 = 40. The 60 is the speed while moving.",
+   "outcome": 2,
+   "opts": [
+    "60 kilometres per hour",
+    "30 kilometres per hour",
+    "40 kilometres per hour"
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Two cyclists start 20 kilometres apart and ride towards each other at 12 and 8 kilometres per hour. When do they meet?",
+   "why": "The gap closes at 12 + 8 = 20 kilometres per hour. 20 ÷ 20 = 1 hour. If you chose 2 hours, you used only one speed.",
+   "outcome": 3,
+   "opts": [
+    "After 1 hour",
+    "After 2 hours",
+    "After 1 hour 40 minutes"
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A bus at 60 kilometres per hour is 5 kilometres behind a lorry at 50. How long until the bus catches up?",
+   "why": "Going the same way, the gap closes at 60 − 50 = 10 kilometres per hour. 5 ÷ 10 is half an hour. If you chose 5 minutes, you divided by 60 and not by the difference.",
+   "outcome": 3,
+   "opts": [
+    "5 minutes",
+    "30 minutes",
+    "1 hour"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A boat goes 10 kilometres per hour in still water. A river flows at 3. How fast does it pass the bank going upstream?",
+   "why": "Going upstream, the river carries the boat back, so 10 − 3 = 7. If you chose 13, you added the flow, which is for going downstream.",
+   "outcome": 4,
+   "opts": [
+    "7 kilometres per hour",
+    "13 kilometres per hour",
+    "3 kilometres per hour"
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A boat points straight across a flowing river and is steered the same way all the way. Where does it land?",
+   "why": "The boat goes across and is carried along at the same time. The two motions are separate, so it lands downstream of the point opposite.",
+   "outcome": 4,
+   "opts": [
+    "Exactly opposite the start",
+    "Downstream of the point straight opposite",
+    "Upstream of the point straight opposite"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A newspaper says an animal ran at 120 kilometres per hour. Which question helps you decide whether to trust it?",
+   "why": "A record depends on how and over what distance the speed was measured. The size of the animal does not say whether the number is right.",
+   "outcome": 5,
+   "opts": [
+    "How big was the animal?",
+    "Is the number a round one?",
+    "How was it measured, and over what distance?"
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A cyclist speeds up from 15 to 30 kilometres per hour. About how much more power does she need against the air?",
+   "why": "At double speed, the air pushes about four times as hard, and the cyclist moves twice as far each second. Four times two is eight.",
+   "outcome": 6,
+   "opts": [
+    "About twice as much",
+    "About eight times as much",
+    "About the same"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A cycle's speedometer counts wheel turns. The tyre is changed for one with a larger wheel. What does the reading do?",
+   "why": "A bigger wheel covers more road in each turn. The speedometer still counts turns as before, so it under-reads. Every tool compares the mover with something, and here it is turns against the road.",
+   "outcome": 7,
+   "opts": [
+    "It shows more than the true speed",
+    "It is still right",
+    "It shows less than the true speed"
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A roadside radar shows a car at 70 kilometres per hour. A truck driver says the car passed at 20. Which is right?",
+   "why": "The radar compares the car with the road. The truck driver compares it with the truck. A speed is always a speed compared with something.",
+   "outcome": 7,
+   "opts": [
+    "Both, because each compares with something different",
+    "Only the radar",
+    "Only the truck driver"
+   ],
+   "a": 0
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Using speed to find a speed, a distance and a time (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can use the one rule in three ways, change the units of speed and find an average and a relative speed.",
+   "items": [
+    {
+     "t": "fill",
+     "p": "A snail crawls 18 centimetres in 3 minutes. Its speed is ____ centimetres per minute.",
+     "a": [
+      "6"
+     ],
+     "why": "18 ÷ 3 = 6. The snail covers 6 centimetres in each minute.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Which sum finds the time to walk 3 kilometres at 4 kilometres per hour?",
+     "why": "Time is distance divided by speed. 3 ÷ 4 is three quarters of an hour, which is 45 minutes.",
+     "outcome": 0,
+     "opts": [
+      "3 × 4",
+      "3 ÷ 4",
+      "4 ÷ 3"
+     ],
+     "a": 1
+    },
+    {
+     "t": "fill",
+     "p": "A cyclist rides at 12 kilometres per hour for 2 and a half hours. The distance is ____ kilometres.",
+     "a": [
+      "30"
+     ],
+     "why": "Distance is speed times time. 12 × 2.5 = 30.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "A runner covers 100 metres in 12.5 seconds. How many metres does she cover each second?",
+     "a": "8",
+     "why": "100 ÷ 12.5 = 8 metres in each second.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each speed with the same speed in other units.",
+     "pairs": [
+      [
+       "10 metres per second",
+       "36 kilometres per hour"
+      ],
+      [
+       "5 metres per second",
+       "18 kilometres per hour"
+      ],
+      [
+       "72 kilometres per hour",
+       "20 metres per second"
+      ],
+      [
+       "1 metre per second",
+       "3.6 kilometres per hour"
+      ]
+     ],
+     "a": "as given",
+     "why": "Multiply by 3.6 to change metres per second into kilometres per hour. Divide by 3.6 to change back.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A car goes 108 kilometres per hour. What is that in metres per second?",
+     "why": "Divide by 3.6. 108 ÷ 3.6 = 30. Multiplying gives 388.8, which is not a sensible speed for a car.",
+     "outcome": 1,
+     "opts": [
+      "388.8",
+      "108",
+      "30"
+     ],
+     "a": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "If a car averages 60 kilometres per hour on a trip, it never went faster than 60.",
+     "a": false,
+     "why": "False. An average mixes fast and slow parts. The car may have gone at 90 on a highway and been stopped at a signal.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Which working finds what is asked?",
+     "cats": [
+      "Distance divided by time",
+      "Speed times time",
+      "Distance divided by speed"
+     ],
+     "items": [
+      [
+       "How fast is a girl who walks 60 metres in 40 seconds?",
+       "Distance divided by time"
+      ],
+      [
+       "How far does a bus go in 2 hours at 30 kilometres per hour?",
+       "Speed times time"
+      ],
+      [
+       "How long does a 10 kilometre ride at 20 kilometres per hour take?",
+       "Distance divided by speed"
+      ],
+      [
+       "How fast is a train that covers 150 kilometres in 2 hours?",
+       "Distance divided by time"
+      ],
+      [
+       "How far does a snail go in 10 minutes at 6 centimetres per minute?",
+       "Speed times time"
+      ]
+     ],
+     "a": "as given",
+     "why": "The three questions use one rule. Speed asks for a division, a distance asks for a multiplication, and a time asks for a division by the speed.",
+     "outcome": 0
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from slowest to fastest.",
+     "a": [
+      "A bamboo shoot growing in the monsoon",
+      "A person walking",
+      "A cheetah sprinting",
+      "Sound in air"
+     ],
+     "why": "A bamboo shoot grows about 90 centimetres in a day, and a person walks about 1.5 metres each second. A cheetah goes about 28 and sound about 340.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Asha ran 30 metres in 6 seconds. Bela ran 40 metres in 10 seconds. Who was faster? Show the working.",
+     "lines": 3,
+     "a": "Asha. 30 ÷ 6 = 5 metres in each second. 40 ÷ 10 = 4 metres in each second. Asha covers more metres in each second.",
+     "why": "A strong answer divides each distance by its time and compares the two speeds. The longer distance alone does not decide.",
+     "outcome": 0
+    },
+    {
+     "t": "draw",
+     "p": "Draw a floor with two walkers who start at opposite ends. One is twice as fast. Mark where they meet.",
+     "a": "A line for the floor with a walker at each end. The meeting point is marked one third of the way from the slower walker's end, and two thirds from the faster walker's end.",
+     "why": "In the same time, the faster walker covers twice as far as the slower walker, so the meeting place is nearer the slower walker's end.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "A bus company writes the speed for a route on its timetable. Which speed should it use?",
+     "views": [
+      {
+       "who": "A passenger (an imagined view)",
+       "says": "Use the average speed, stops included. It tells me when I will arrive."
+      },
+      {
+       "who": "A driver (an imagined view)",
+       "says": "Use the moving speed. It tells how fast the bus can go on the road."
+      }
+     ],
+     "ask": "Which would you want on the timetable, and why?",
+     "a": "Answers vary. A strong answer says the average speed, with stops, predicts the arrival time, while the moving speed says how fast the bus travels. Both are true and they answer different questions.",
+     "why": "Both speeds are real. A timetable needs the one that predicts the arrival.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Two people 9 metres apart walk towards each other at 1 and 2 metres per second. How fast does the gap close?",
+     "why": "They close the gap from both ends, so their speeds add. 1 + 2 = 3 metres per second.",
+     "outcome": 3,
+     "opts": [
+      "3 metres per second",
+      "1 metre per second",
+      "2 metres per second"
+     ],
+     "a": 0
+    },
+    {
+     "t": "fill",
+     "p": "The same two people meet after ____ seconds.",
+     "a": [
+      "3"
+     ],
+     "why": "The gap is 9 metres and it closes at 3 metres per second. 9 ÷ 3 = 3 seconds.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Two walkers who go the same way at the same speed stay the same distance apart.",
+     "a": true,
+     "why": "True. The gap grows by the difference of the speeds, which is zero here.",
+     "outcome": 3
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Averages, rivers and measuring tools (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet checks that you can find meeting times, work out speeds on moving water and air and say what a measuring tool compares with.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A car goes 50 kilometres at 100 kilometres per hour and the next 50 at 50. What is its average speed?",
+     "why": "The first part takes half an hour and the second takes 1 hour. 100 ÷ 1.5 is about 67. The average of 100 and 50, which is 75, ignores the time spent at each speed.",
+     "outcome": 2,
+     "opts": [
+      "75 kilometres per hour",
+      "50 kilometres per hour",
+      "About 67 kilometres per hour"
+     ],
+     "a": 2
+    },
+    {
+     "t": "fill",
+     "p": "A bus covers 120 kilometres in 2 and a half hours, with a half hour stop. Its average speed is ____ kilometres per hour.",
+     "a": [
+      "48"
+     ],
+     "why": "120 ÷ 2.5 = 48. The stop counts in the time.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A jeep at 80 kilometres per hour chases a van at 60, 5 kilometres ahead. How long until it catches up?",
+     "why": "The gap closes at 80 − 60 = 20 kilometres per hour. 5 ÷ 20 is a quarter of an hour.",
+     "outcome": 3,
+     "opts": [
+      "15 minutes",
+      "30 minutes",
+      "1 hour"
+     ],
+     "a": 0
+    },
+    {
+     "t": "count",
+     "p": "Two cyclists start 36 kilometres apart and ride towards each other at 10 and 8 kilometres per hour. How far from the faster cyclist's start do they meet?",
+     "a": "20",
+     "why": "They close the gap at 18 kilometres per hour, so they meet after 2 hours. The faster cyclist rides 10 × 2 = 20 kilometres.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A person walks at 1 metre per second on a moving walkway that goes 0.5 metres per second the same way. She passes the wall at 1.5 metres per second.",
+     "a": true,
+     "why": "True. The speeds add when the walker and the walkway go the same way.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "A ferry goes 15 kilometres per hour in still water. A river flows at 5. A trip 20 kilometres down and back takes ____ hours.",
+     "a": [
+      "3"
+     ],
+     "why": "Downstream the ferry passes the bank at 20, so 1 hour. Upstream it passes at 10, so 2 hours. The total is 3 hours.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each tool with what it compares the mover with.",
+     "pairs": [
+      [
+       "a cycle speedometer",
+       "the road, by counting wheel turns"
+      ],
+      [
+       "a phone's satellite fix",
+       "its own position a moment ago"
+      ],
+      [
+       "a radar gun",
+       "the gun, using bounced radio waves"
+      ],
+      [
+       "a boat's water-speed meter",
+       "the water that flows past"
+      ]
+     ],
+     "a": "as given",
+     "why": "Every tool compares the mover with something. The speed it gives is speed compared with that thing.",
+     "outcome": 7
+    },
+    {
+     "t": "sort",
+     "p": "Is each speed measured against the ground or against the water or air?",
+     "cats": [
+      "Against the ground",
+      "Against the water or air"
+     ],
+     "items": [
+      [
+       "a boat's satellite receiver",
+       "Against the ground"
+      ],
+      [
+       "a boat's water-speed meter",
+       "Against the water or air"
+      ],
+      [
+       "an aircraft's air-speed dial",
+       "Against the water or air"
+      ],
+      [
+       "the ground speed on a flight display",
+       "Against the ground"
+      ],
+      [
+       "the feel of water streaming past a swimmer",
+       "Against the water or air"
+      ]
+     ],
+     "a": "as given",
+     "why": "A satellite fix and a ground speed compare with the land. A water meter and an air dial compare with the flowing water or air.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "A swimmer heads straight across a canal 20 metres wide at 1 metre per second. The water flows at 0.5. How far downstream does she land?",
+     "lines": 3,
+     "a": "She lands 10 metres downstream. The crossing takes 20 seconds, because 20 ÷ 1 = 20. The flow does not slow it. In 20 seconds the water carries her 0.5 × 20 = 10 metres.",
+     "why": "A strong answer treats the across motion and the along motion as separate, and uses time for both.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a graph of time against distance from the left wall. Show two walkers who start at opposite walls and walk towards each other.",
+     "a": "A graph with one line rising from zero and another falling from the full length of the floor. The lines cross at the meeting time and the meeting place.",
+     "why": "The crossing point of the two lines shows both when and where the walkers meet.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Should a falcon's dive count as the fastest speed of any animal?",
+     "views": [
+      {
+       "who": "A record keeper (an imagined view)",
+       "says": "Count it. The falcon reaches the highest speed that any animal reaches, by any means."
+      },
+      {
+       "who": "A biologist (an imagined view)",
+       "says": "A dive is a fall with steering. Count the fastest speed that an animal makes with her own muscles."
+      }
+     ],
+     "ask": "Which rule would you choose for 'fastest animal', and what does it leave out?",
+     "a": "Answers vary. A strong answer says each rule answers a different question, and neither is the only fair one. A dive leaves out power, and power leaves out the falcon's skill.",
+     "why": "Both rules count real speeds. The word 'fastest' needs more words to be fair.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A crow flies at 36 kilometres per hour. How many metres does she cover in 5 seconds?",
+     "a": "50",
+     "why": "36 ÷ 3.6 = 10 metres in each second. 10 × 5 = 50 metres.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a car need far more than twice the power to go twice as fast?",
+     "why": "At twice the speed, the push of the air is about four times as great. The car also covers twice as much road each second. Four times two is eight.",
+     "outcome": 6,
+     "opts": [
+      "The engine gets twice as hot",
+      "The tyres grip twice as hard",
+      "The air pushes four times as hard, and the distance doubles"
+     ],
+     "a": 2
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out: a speedometer, a stopwatch, a radar gun, a satellite receiver.",
+     "a": "The stopwatch. It measures only time. The other three tools give a speed by comparing the mover with something.",
+     "why": "A speed needs a distance and a time. A stopwatch gives only the time.",
+     "outcome": 7
+    },
+    {
+     "t": "truefalse",
+     "p": "A speed of 5 centimetres per year can be called a speed.",
+     "a": true,
+     "why": "True. A speed is any distance covered in a time. A drifting continent has a speed too, though it is very small.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty sums, two motions at once and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "context": "This sheet checks that you can use speeds in harder cases and say what is still open about speed.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A girl walks 2 kilometres to a friend's house at 4 kilometres per hour and back at 2. What is her average speed?",
+     "why": "The way there takes half an hour and the way back takes 1 hour. She covers 4 kilometres in 1.5 hours, so 4 ÷ 1.5 is about 2.7. The slow half lasts longer, so it counts for more.",
+     "outcome": 2,
+     "opts": [
+      "About 2.7 kilometres per hour",
+      "3 kilometres per hour",
+      "2 kilometres per hour"
+     ],
+     "a": 0
+    },
+    {
+     "t": "fill",
+     "p": "A boat points straight across a river 120 metres wide at 2 metres per second. The current is 1. How far downstream does it land?",
+     "a": [
+      "60"
+     ],
+     "why": "The crossing takes 120 ÷ 2 = 60 seconds. In that time the current carries it 1 × 60 = 60 metres.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "To land directly opposite across a flowing river, a boat should point straight across.",
+     "a": false,
+     "why": "False. The current carries the boat downstream, so the pilot must point the bow upstream.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Two satellites in one orbit each go 28,000 kilometres per hour but touch at 1 centimetre per second. Which speed matters for the bump?",
+     "why": "A bump depends on how fast the two things approach each other, which is their relative speed.",
+     "outcome": 3,
+     "opts": [
+      "Their speed round the Earth",
+      "Their speed compared with the Sun",
+      "Their speed relative to each other"
+     ],
+     "a": 2
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of the time each takes to go 1 kilometre, least time first.",
+     "a": [
+      "A Vande Bharat train at 160 kilometres per hour",
+      "A bus at 30 kilometres per hour",
+      "A cyclist at 15 kilometres per hour",
+      "A walker at 5 kilometres per hour"
+     ],
+     "why": "A faster mover takes less time for the same distance. 1 kilometre takes the train about 22 seconds, the bus 2 minutes, the cyclist 4 minutes and the walker 12 minutes.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each speed with the same speed in other words.",
+     "pairs": [
+      [
+       "1 kilometre per second",
+       "3,600 kilometres per hour"
+      ],
+      [
+       "1 metre per second",
+       "3.6 kilometres per hour"
+      ],
+      [
+       "60 kilometres per hour",
+       "about 17 metres per second"
+      ],
+      [
+       "1 centimetre per second",
+       "36 metres per hour"
+      ]
+     ],
+     "a": "as given",
+     "why": "Use 3.6 between metres per second and kilometres per hour. A second is 1 over 3,600 of an hour, so 1 kilometre per second is 3,600 kilometres per hour.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A sprinter's average speed in a 100 metre race is lower than her top speed. Why?",
+     "why": "The average counts the whole race, including the start from rest. Her top speed comes in the middle, so the average is lower.",
+     "outcome": 2,
+     "opts": [
+      "She goes slower in the middle",
+      "She starts from rest, so part of the race is slow",
+      "The stopwatch adds time"
+     ],
+     "a": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "The speed of a mover is the same number for every watcher.",
+     "a": false,
+     "why": "False. A speed is always a speed compared with something. A passenger in a bus is still compared with the seat and moving compared with the road.",
+     "outcome": 7
+    },
+    {
+     "t": "odd",
+     "p": "Which cannot be a unit of speed: kilometres per second, centimetres per year, newtons per second, knots.",
+     "a": "Newtons per second. A newton measures force, and a speed is a distance covered in a time. Knots are nautical miles per hour.",
+     "why": "A speed unit has a distance on top and a time below.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Explain in your own words why two walkers who start together from opposite ends meet nearer the slower walker's end.",
+     "lines": 3,
+     "a": "In the same time, the faster walker covers more floor. So when they have used up the gap between them, the faster walker has walked farther, and they meet nearer the slower walker's end.",
+     "why": "A strong answer uses the idea that the distances are in proportion to the speeds, and that they walk for the same time.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw a river with a boat pointing straight across. Show the boat's arrow, the current's arrow and the path it really takes.",
+     "a": "Two arrows from the boat, one across the river and one along it. The path is a straight line between them, slanted downstream.",
+     "why": "The real path is the two motions added, and it is slanted.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Painted stripes, closer together before a bend, make drivers feel faster. Is it fair to trick drivers like this?",
+     "views": [
+      {
+       "who": "A road engineer (an imagined view)",
+       "says": "Yes. It saves lives, and drivers slow down without having to think."
+      },
+      {
+       "who": "A driver (an imagined view)",
+       "says": "I would rather be told than tricked. Signs and humps tell me the truth."
+      }
+     ],
+     "ask": "Which would you choose for a dangerous bend, and why?",
+     "a": "Answers vary. A strong answer weighs the lives saved against honesty, and may suggest using both a sign and stripes.",
+     "why": "People feel speed by how the scene streams past, which can be fooled. Whether to use that is a question about fairness and not only about science.",
+     "outcome": 7
+    },
+    {
+     "t": "count",
+     "p": "Thunder is heard 4 seconds after lightning. Sound travels about 340 metres each second. How far away was the flash?",
+     "a": "1360",
+     "why": "340 × 4 = 1,360 metres. The light arrives almost at once.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "On a flight at 900 kilometres per hour you feel almost still. Why?",
+     "why": "We judge our speed from how fast the scene streams across our eyes. A far ground streams past slowly, so the plane feels still.",
+     "outcome": 7,
+     "opts": [
+      "The ground is far away and streams across your eyes slowly",
+      "The speed of the plane is steady",
+      "The air is moving at the same speed"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A friend says that a mover with a speed of zero is not moving. What should you ask?",
+     "why": "A thing at rest compared with the ground may be moving compared with the Sun. A speed is always compared with something.",
+     "outcome": 7,
+     "opts": [
+      "Is it a very slow mover?",
+      "Does it have a stopwatch?",
+      "Zero compared with what?"
+     ],
+     "a": 2
+    }
+   ]
+  }
+ ],
+ "maths": [
+  {
+   "problem": "Two walkers start 10 metres apart and walk towards each other at 1 and 1.5 metres per second. Find how long until they meet, and how far each has walked. Say how far the meeting place is from the middle of the floor.",
+   "answer": "They meet after 4 seconds. The slower walker has walked 4 metres and the faster walker 6 metres. The meeting place is 1 metre from the middle, nearer the slower walker's end.",
+   "explain": "The gap shrinks by 2.5 metres each second, so 10 ÷ 2.5 = 4 seconds. 1 × 4 = 4 metres and 1.5 × 4 = 6 metres. The middle is 5 metres from each end, so the meeting place is 1 metre from the middle.",
+   "math_unit": "math.division.division-facts.L5",
+   "how": "e1",
+   "context": "This problem uses the Meeting Point sums with new numbers, and compares the answer with the middle of the floor.",
+   "why_maths": "The meeting place needs two steps: adding speeds and then multiplying by time. It shows how a prediction is built from two measured speeds."
+  },
+  {
+   "problem": "A car travels 120 kilometres. It goes the first 60 kilometres at 30 kilometres per hour and the second 60 kilometres at 60 kilometres per hour. Find the time for each part, the total time and the average speed. Say why the answer is not 45.",
+   "answer": "The first part takes 2 hours and the second takes 1 hour. The total is 3 hours, so the average speed is 40 kilometres per hour, not 45.",
+   "explain": "60 ÷ 30 = 2 and 60 ÷ 60 = 1. 120 ÷ 3 = 40. The number 45 is halfway between 30 and 60, but the car spent twice as long at the slower speed.",
+   "math_unit": "math.time.duration.L5",
+   "how": "e2",
+   "context": "This problem shows an average speed that is lower than the middle of two speeds.",
+   "why_maths": "Time and distance are tied together, so an average of speeds must be weighted by the time spent at each."
+  },
+  {
+   "problem": "A cricket ball is bowled at 144 kilometres per hour over a pitch of 20 metres. Change the speed to metres per second and find the time to cross the pitch. Compare the time with a reaction time of about 0.2 seconds.",
+   "answer": "40 metres per second, so 0.5 seconds. The ball takes only two and a half times as long as a typical reaction time.",
+   "explain": "144 ÷ 3.6 = 40 metres per second. 20 ÷ 40 = 0.5 seconds. 0.5 ÷ 0.2 = 2.5.",
+   "math_unit": "math.length.standard-units-length.L5",
+   "context": "This problem changes the units of a fast speed and finds a short time.",
+   "why_maths": "Changing units makes the speed and the distance match. It shows why batters must predict where the ball will be."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "A cyclist goes 36 kilometres in 3 hours. What is her speed?",
+   "a": "12 kilometres per hour. 36 ÷ 3 = 12."
+  },
+  {
+   "q": "Which two numbers do you add to find how fast two movers close a gap when they go towards each other?",
+   "a": "Their two speeds."
+  },
+  {
+   "q": "A river flows at 2 kilometres per hour. A boat's own speed is 10. How fast does it pass the bank going downstream?",
+   "a": "12 kilometres per hour."
+  },
+  {
+   "q": "What does every speed-measuring tool compare the mover with?",
+   "a": "Something else, such as the road, the water, the air or the tool itself."
+  },
+  {
+   "q": "What is 1 metre per second in kilometres per hour?",
+   "a": "3.6 kilometres per hour."
+  },
+  {
+   "q": "Is the average speed the same as the average of the speeds?",
+   "a": "No. It is the whole distance divided by the whole time."
+  }
+ ],
+ "ask_kids": [
+  "Walk across your room and time it. How far did you go? So what was your speed?",
+  "If a friend started from the far wall at the same time as you, where would you meet? How could you check?",
+  "A bus takes 30 minutes for 15 kilometres. Does it mean that it went at 30 the whole way? Why or why not?",
+  "When you are in a train and see another train beside you, how can you tell which one is moving?",
+  "Why do you think a cheetah can be the fastest on land, but is not the biggest animal?",
+  "Is a speed always a speed compared with something? Can you think of a time when you were moving and not moving at once?"
+ ],
+ "spotted": [
+  {
+   "text": "At a railway station, read a timetable. Pick one train, and find the distance and the times. Divide to find its average speed, and notice that stops lower it.",
+   "art": "A railway timetable board with a finger on one train's row."
+  },
+  {
+   "text": "Watch a ferry or a boat on a river or backwater. Notice how the boat points a little upstream while it crosses, and how a floating leaf drifts with the flow.",
+   "art": "A ferry crossing a river at a slant, with a leaf floating downstream."
+  },
+  {
+   "text": "In a bus or auto, look at the speedometer needle for one minute. Notice how it keeps changing, though the trip will have only one average speed.",
+   "art": "A bus speedometer with the needle in three positions."
+  },
+  {
+   "text": "When a bus overtakes another on a main road, notice how slowly the faster bus seems to pass. Count the seconds from the front of one to the front of the other.",
+   "art": "Two buses side by side on a highway, with one slightly ahead."
+  },
+  {
+   "text": "In a thunderstorm, count the seconds from a lightning flash to the thunder. Divide by 3 to get the kilometres to the lightning.",
+   "art": "A child counting on her fingers at a window with a flash over the rooftops."
+  }
+ ],
+ "applications": [
+  "Railway planners in India write timetables from average speeds. A train that covers about 500 kilometres in about 6 and a half hours, such as the Vande Bharat from Chennai to Mysuru, averages about 77 kilometres per hour. That is much lower than its top running speed.",
+  "Pilots and sailors work with two speeds at once, a speed through the air or water and a speed over the ground. An aircraft with a tailwind passes the ground faster than its air-speed dial shows.",
+  "Air traffic controllers and railway controllers use relative speeds and gaps to decide where two movers will pass, and to keep them far enough apart.",
+  "India's navigation satellites, called NavIC, send signals that phones and ships use to find their position. A phone works out its speed from how far its position moves each second.",
+  "Road engineers paint stripes that make a driver feel faster, so that drivers slow down before a bend. Designers of high-speed trains shape the nose like a kingfisher's beak to cut the push of the air.",
+  "Cricketers and coaches use radar guns to measure the speed of a ball just after it leaves the hand. The ball slows before it reaches the batter."
+ ],
+ "jokes": [
+  {
+   "j": "How do you measure the speed of a snail?",
+   "a": "With a stopwatch and a lot of patience."
+  },
+  {
+   "j": "Why did the maths student take a map to the test on average speed?",
+   "a": "She wanted to find the mean distance."
+  },
+  {
+   "j": "Two walkers start from opposite ends of a corridor. The slower one says, 'Let us meet in the middle.' What does the faster one say?",
+   "a": "'Sure, if you start from the middle.'"
+  },
+  {
+   "j": "What is the fastest speed a child ever reaches?",
+   "a": "From the school gate to the ice-cream cart."
+  },
+  {
+   "j": "Why does thunder arrive after lightning?",
+   "a": "Light travels by rocket, and sound travels by auto in traffic."
+  },
+  {
+   "j": "Why did the cyclist ride just behind her friend?",
+   "a": "Going twice as fast costs eight times the effort, and a friend's shelter costs nothing."
+  },
+  {
+   "j": "What do you get if you divide the time of a long journey by a child's patience?",
+   "a": "A very loud 'Are we there yet?'"
+  },
+  {
+   "j": "A passenger says she has not moved all journey. The driver says they have gone 200 kilometres. Who is right?",
+   "a": "Both. One compares with the seat and the other with the road."
+  }
+ ],
+ "videos": [
+  {
+   "title": "Relative speed and meeting problems",
+   "channel": "to be found",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see two movers closing a gap and the sum for the meeting place.",
+   "check": "No video id has been found yet. A parent should search for a short video on relative speed and preview it."
+  },
+  {
+   "title": "How fast animals really are",
+   "channel": "to be found",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how animal speeds are measured with cameras and tracking collars.",
+   "check": "No video id has been found yet. A parent should search for a short video on measuring animal speeds and preview the video for accuracy."
+  },
+  {
+   "title": "Why is there a speed limit on a bend? Sound barrier and shock waves",
+   "channel": "to be found",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the shock wave and sonic boom made by a thing faster than sound.",
+   "check": "No video id has been found yet. A parent should search for a short explainer on shock waves and preview it first."
+  }
+ ],
+ "links": [],
+ "buy": [
+  {
+   "id": "b-tape",
+   "item": "A measuring tape of 3 metres or more",
+   "kind": "tool",
+   "why": "To measure the floor for the Meeting Point test. About ₹30 to ₹100.",
+   "url": "https://www.amazon.in/s?k=measuring+tape+3+metre",
+   "used_in": [
+    "e1",
+    "e2",
+    "a1",
+    "a3"
+   ],
+   "plan": "Mark a string at every 10 centimetres against a 30 centimetre ruler, or count 30 centimetre ruler lengths."
+  },
+  {
+   "id": "b-masking-tape",
+   "item": "Masking tape, one roll",
+   "kind": "tool",
+   "why": "To mark start lines and the meeting place on the floor. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=masking+tape",
+   "used_in": [
+    "e1",
+    "e2",
+    "ch1"
+   ],
+   "plan": "Use chalk on a floor that can be wiped, or strips of newspaper held by a book."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler",
+   "kind": "tool",
+   "why": "As a guide for the paper river. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=30+cm+ruler",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Use a straight book or a steel scale."
+  },
+  {
+   "id": "b-paper",
+   "item": "Printing the game cards and the three worksheets",
+   "kind": "printing",
+   "why": "The game needs 24 cards and a converter card, and each worksheet is a page or two. About ₹20 to ₹60 at a print shop.",
+   "url": "https://www.amazon.in/s?k=printer+paper+a4",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the cards by hand onto cut paper and write the worksheet answers in a notebook."
+  },
+  {
+   "id": "b-stopwatch",
+   "item": "A simple stopwatch with a lap button",
+   "kind": "tool",
+   "why": "A phone stopwatch is enough. A cheap stopwatch is useful if you have no phone. About ₹150 to ₹300.",
+   "url": "https://www.amazon.in/s?k=stopwatch",
+   "used_in": [
+    "e1",
+    "e2",
+    "a1",
+    "a3"
+   ],
+   "plan": "Use a phone, or a clock with a second hand."
+  },
+  {
+   "id": "b-paper-strip",
+   "item": "A4 paper sheets and tape for the paper river",
+   "kind": "material",
+   "why": "To make a long strip for the paper river. About ₹5 for a few sheets.",
+   "url": "https://www.amazon.in/s?k=a4+paper",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Use a strip of newspaper cut from a page."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.motion.L5",
+  "title": "How Fast, How Far, How Long?",
+  "note": "Topic-level song"
+ },
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "a1",
+   "a2",
+   "a3",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

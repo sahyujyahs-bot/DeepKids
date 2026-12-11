@@ -83,7 +83,7 @@
    "concept": "An applied force is a push or pull that someone or something gives on purpose",
    "status": "defined",
    "definition": "An applied force is a push or a pull that a person, a non-human animal or a machine gives to a thing, usually by touching it or through a rope.",
-   "description": "A hand pressing dough, a bullock pulling a cart and a crane lifting a beam all give applied forces. 'Applied' means 'put on'. This name is different from the other two. 'Gravity' and 'normal force' say how a force arises. 'Applied force' says only that someone chose to give it. If you look closely, the push of your palm on a door is a push between two surfaces, like a normal force. We still give it a separate name, because it is the force we can change as we like. Gravity and the normal force then have to answer to it.",
+   "description": "A hand pressing dough, a bullock pulling a cart and a crane lifting a beam all give applied forces. 'Applied' means 'put on'. This name is different from the other two. 'Gravity' and 'normal force' say how a force arises. 'Applied force' says only that someone chose to give it. If you look closely, the push of your palm on a door is a push between two surfaces, like a normal force. We still give it a separate name, because it is the force we can change as we like. Gravity stays the same, and the normal force changes so that the forces balance.",
    "examples": [
     "You press a rubber stamp down on paper: an applied force downward.",
     "A person draws a bucket up from a well: the rope gives an applied force upward on the bucket.",
@@ -178,7 +178,7 @@
    "concept": "An applied force can make the normal force bigger or smaller than the weight",
    "status": "defined",
    "definition": "The normal force is as big as it needs to be to stop the thing going through the surface. If a hand presses down, it grows. If a hand or a rope lifts, it shrinks.",
-   "description": "A 2 kilogram box sits on the floor. Its weight is 20 newtons, and the floor pushes up with 20. Now press down on the box with a force of 10 newtons. The diagram has two arrows down, 20 and 10, so the floor must push up with 30. Next, stop pressing and pull the box upward with a thread, with 5 newtons. The thread helps the floor. The floor now needs to give only 15. Pull up with the full 20, and the floor gives nothing, though the box still touches it. Pull harder than 20 and the box leaves the floor. So the normal force is not the weight. It answers to everything else in the diagram.",
+   "description": "A 2 kilogram box sits on the floor. Its weight is 20 newtons, and the floor pushes up with 20. Now press down on the box with a force of 10 newtons. The diagram has two arrows down, 20 and 10, so the floor must push up with 30. Next, stop pressing and pull the box upward with a thread, with 5 newtons. The thread helps the floor. The floor now needs to give only 15. Pull up with the full 20, and the floor gives nothing, though the box still touches it. Pull harder than 20 and the box leaves the floor. So the normal force is not the weight. It is set by everything else in the diagram, so that the arrows balance.",
    "examples": [
     "Kneading atta: you lean on the dough, and the counter pushes up with the dough's weight and your push together.",
     "A grown-up helps a small child stand by holding up their hands. The floor pushes less on the child's feet than the child weighs.",
@@ -222,8 +222,8 @@
   {
    "concept": "On a slope gravity does two jobs: it presses the thing into the slope and it pulls the thing along the slope",
    "status": "defined",
-   "definition": "The pull of gravity on a thing on a slope can be split into a part pressing into the slope and a part pointing down along the slope. The normal force answers the first part. Friction, or a hand, must answer the second.",
-   "description": "If the tray pushes less, what else holds the packet? Think of gravity's pull as doing two jobs at once. One part presses the packet into the tray. The normal force answers that part exactly. The other part pulls the packet down along the tray. On the flat this part is zero. At 30 degrees it is half the weight, and at 45 degrees it is about 71 parts in 100. Something must answer it, or the packet slides. On a rough tray, friction answers it. So the force diagram of a packet resting on a slope has three arrows: gravity straight down, the normal force straight out of the slope, and friction pointing up along the slope.",
+   "definition": "The pull of gravity on a thing on a slope can be split into a part pressing into the slope and a part pointing down along the slope. The normal force balances the first part. Friction, or a hand, must balance the second.",
+   "description": "If the tray pushes less, what else holds the packet? Think of gravity's pull as doing two jobs at once. One part presses the packet into the tray. The normal force balances that part exactly. The other part pulls the packet down along the tray. On the flat this part is zero. At 30 degrees it is half the weight, and at 45 degrees it is about 71 parts in 100. Something must balance it, or the packet slides. On a rough tray, friction balances it. So the force diagram of a packet resting on a slope has three arrows: gravity straight down, the normal force straight out of the slope, and friction pointing up along the slope.",
    "examples": [
     "A ramp for wheelchairs in India is built to rise no more than 1 metre in every 12 metres of length. On so gentle a slope the part of gravity pulling a wheelchair backward is about 8 parts in 100 of its weight.",
     "A playground slide is steep and smooth, so friction cannot answer the pull along the slide, and you go down.",
@@ -292,7 +292,7 @@
    "concept": "Living bodies sense the normal force, and they build themselves to match it",
    "status": "defined",
    "definition": "Cells have sensors that respond to being pressed or stretched. Bones, muscles and tree trunks grow stronger where they are loaded and weaker where they are not.",
-   "description": "You know where the floor is with your eyes shut. Sensors in the skin of your soles respond to pressure and report to the brain many times a second. Deeper down, single cells sense being squeezed. In 2010 Bertrand Coste, working in the laboratory of Ardem Patapoutian, found two proteins that open like tiny gates when a cell is pressed. They are named Piezo1 and Piezo2. Bodies also answer the normal force slowly. In 1892 the surgeon Julius Wolff described how bone grows denser along the lines where it is loaded. Astronauts float with no floor pushing on them, and they lose about 1 part in 100 of the bone in their hips each month. A tree who sways in wind grows a thicker trunk than a tree tied to a stake.",
+   "description": "You know where the floor is with your eyes shut. Sensors in the skin of your soles respond to pressure and report to the brain many times a second. Deeper down, single cells sense being squeezed. In 2010 Bertrand Coste, working in the laboratory of Ardem Patapoutian, found two proteins that open like tiny gates when a cell is pressed. They are named Piezo1 and Piezo2. Bodies also change slowly in response to the normal force. In 1892 the surgeon Julius Wolff described how bone grows denser along the lines where it is loaded. Astronauts float with no floor pushing on them, and they lose about 1 part in 100 of the bone in their hips each month. A tree who sways in wind grows a thicker trunk than a tree tied to a stake.",
    "examples": [
     "The bones of the arm that holds the racket grow thicker in people who play tennis for years.",
     "A climbing root that meets a stone senses the push of the stone and grows round it.",
@@ -608,7 +608,7 @@
   ]
  },
  "playtest": {
-  "note": "Written from reading and working out on paper, not yet tried at home. The main investigation needs a digital kitchen scale, a tray or chopping board, a non-slip mat or a damp cloth, a sealed 500 gram packet and a ruler. Keep the packet light, tilt slowly over a folded towel, and have a grown-up steady the scale's base at the steepest tilt so that nothing slides off. If the home has no kitchen scale, the backup is a thick kitchen sponge under the packet on the tray: measure with a ruler how far the sponge is squashed on the flat and at each tilt. The sponge backup shows the direction of the change and not exact numbers.",
+  "note": "Written from reading and working out on paper, not yet tried at home. The main investigation needs a digital kitchen scale, a tray or chopping board, a non-slip mat or a damp cloth, a sealed 500 gram packet and a ruler. Keep the packet light, tilt slowly over a folded towel, and have a grown-up steady the scale's base at the steepest tilt so that nothing slides off. If the home has no kitchen scale, the backup is a thick kitchen sponge under the packet on the tray: measure with a ruler how far the sponge is squashed on the flat and at each tilt. The sponge backup shows the direction of the change and not exact numbers. The scale is set to zero while empty at every tilt, so that the weight of the scale's own top is not counted. Trying the test on two different scales was not possible here, so the numbers have been worked out by program from the geometry and not yet checked on any scale. A family with a second scale should compare them.",
   "main_investigation": "The Tilting Scale test: does a slope push on a packet as hard as flat ground does? A 500 gram packet sits on a kitchen scale on a tray. The child guesses, then raises one end of the tray until its height is a quarter, a half and three-quarters of the tray's length, and reads the scale three times at each height. Expected readings are about 97, 87 and 66 parts in 100 of the flat reading. The child then draws the three-arrow force diagram for each tilt.",
   "verify": [
    "A digital kitchen scale tilted to 15, 30 and 49 degrees should read close to 97, 87 and 66 parts in 100 of its flat reading. Check on two different scales, because some load cells behave badly when tilted or when the load sits off-centre.",
@@ -633,7 +633,2468 @@
    "The story's figure: a tilt of about 14 degrees makes a scale read 970 for a true 1,000 grams."
   ],
   "flashcard_words": [
-   "force", "giver and receiver", "newton", "mass", "weight", "gravity", "normal force", "right angle", "surface", "applied force", "force diagram", "arrow", "label", "contact", "friction", "balance", "slope", "degree", "ramp", "pressure", "area", "square centimetre", "centre of gravity", "base", "tip over", "sensor", "protein", "cell", "bone", "atom", "electron", "electric charge", "repel", "free fall", "motion sensor", "space and time", "graviton", "load cell", "footing", "momentum"
+   "force",
+   "giver and receiver",
+   "newton",
+   "mass",
+   "weight",
+   "gravity",
+   "normal force",
+   "right angle",
+   "surface",
+   "applied force",
+   "force diagram",
+   "arrow",
+   "label",
+   "contact",
+   "friction",
+   "balance",
+   "slope",
+   "degree",
+   "ramp",
+   "pressure",
+   "area",
+   "square centimetre",
+   "centre of gravity",
+   "base",
+   "tip over",
+   "sensor",
+   "protein",
+   "cell",
+   "bone",
+   "atom",
+   "electron",
+   "electric charge",
+   "repel",
+   "free fall",
+   "motion sensor",
+   "space and time",
+   "graviton",
+   "load cell",
+   "footing",
+   "momentum"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Force",
+   "meaning": "A push or a pull that one thing gives to another thing.",
+   "example": "A hand pushing a steel dabba across a table gives a force to the dabba.",
+   "art": "A hand pushing a steel dabba along a table, with a short arrow on the dabba."
+  },
+  {
+   "term": "Giver and receiver",
+   "meaning": "The two things in every force. The giver gives the push or pull and the receiver gets it.",
+   "example": "In 'the pull of the Earth on a mango', the Earth is the giver and the mango is the receiver.",
+   "art": "A mango with an arrow pointing down and the words giver: Earth, receiver: mango."
+  },
+  {
+   "term": "Newton",
+   "meaning": "The unit we use to measure force. One newton is about the weight of a small lemon.",
+   "example": "A 1 kilogram packet of rice is pulled by the Earth with about 10 newtons.",
+   "art": "A small lemon on a hand with a label of 1 newton."
+  },
+  {
+   "term": "Mass",
+   "meaning": "How much stuff a thing is made of. We measure it in grams and kilograms, and it does not change when the thing is tilted or taken to the Moon.",
+   "example": "A packet of sugar has a mass of 1 kilogram on a table and on a hill.",
+   "art": "A packet of sugar on a table and on a hill, both labelled 1 kilogram."
+  },
+  {
+   "term": "Weight",
+   "meaning": "The pull of the Earth on a thing. It is a force, so we measure it in newtons.",
+   "example": "A 500 gram packet of salt has a weight of about 5 newtons.",
+   "art": "A salt packet on a hand with a down arrow labelled 5 newtons."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull of the Earth on every thing near it. It pulls towards the middle of the Earth, which we call down.",
+   "example": "A mango that drops from a tree falls down because of gravity.",
+   "art": "A mango falling from a tree with an arrow pointing to the ground."
+  },
+  {
+   "term": "Normal force",
+   "meaning": "The push of a surface on a thing pressed against it. It points at a right angle to the surface, away from the surface.",
+   "example": "A table pushes up on a book with a normal force.",
+   "art": "A book on a table with one arrow pointing straight up out of the table."
+  },
+  {
+   "term": "Right angle",
+   "meaning": "A square corner, like the corner of a book or a floor tile.",
+   "example": "A wall meets the floor at a right angle.",
+   "art": "A floor tile corner marked with a small square."
+  },
+  {
+   "term": "Surface",
+   "meaning": "The outside face of a thing, where it can touch another thing.",
+   "example": "The top of a table is a surface. So is the side of a wall.",
+   "art": "A table top and a wall with their surfaces shaded."
+  },
+  {
+   "term": "Applied force",
+   "meaning": "A push or pull that a person, another animal or a machine gives to a thing, usually by touching it or by a rope.",
+   "example": "A grown-up pulling a trunk with a rope gives an applied force.",
+   "art": "A person pulling a trunk with a rope, with an arrow along the rope."
+  },
+  {
+   "term": "Force diagram",
+   "meaning": "A drawing of one thing alone, with an arrow for each force on it and a label for each arrow.",
+   "example": "A diagram of a mango on a plate has two arrows, one down and one up.",
+   "art": "A box drawn alone with a down arrow and an up arrow, each with a label."
+  },
+  {
+   "term": "Magnetism",
+   "meaning": "A pull that a magnet gives to some metals, such as iron, from a short distance without touching.",
+   "example": "A magnet sticker on a fridge door is held on by magnetism.",
+   "art": "A magnet sticker on a fridge door with an arrow pointing towards the door."
+  },
+  {
+   "term": "Arrow",
+   "meaning": "In a force diagram, a line with a point at one end. It starts on the thing and points the way the force points. A longer arrow is a bigger force.",
+   "example": "A long arrow pointing up shows a strong push upwards.",
+   "art": "Two arrows from a box, one long and one short."
+  },
+  {
+   "term": "Label",
+   "meaning": "The words beside an arrow that say which force it is and who gives it.",
+   "example": "The label 'pull of the Earth, 5 newtons' sits beside a down arrow.",
+   "art": "A down arrow with the label pull of the Earth, 5 newtons."
+  },
+  {
+   "term": "Contact",
+   "meaning": "Touching. Many forces need two things to be touching.",
+   "example": "A hand pushing a door is in contact with the door.",
+   "art": "A hand touching a door at the point of the push."
+  },
+  {
+   "term": "Friction",
+   "meaning": "The grip between two surfaces that touch. It acts against sliding.",
+   "example": "A shoe on a rough floor does not slide because of friction.",
+   "art": "A shoe on a floor with a small arrow pointing against the slide."
+  },
+  {
+   "term": "Balance",
+   "meaning": "Two or more forces balance when their effects cancel and the thing does not start to move.",
+   "example": "A book on a table is balanced because the up push equals the down pull.",
+   "art": "A book with two equal arrows pointing in opposite ways."
+  },
+  {
+   "term": "Slope",
+   "meaning": "A surface that is tilted, so that one end is higher than the other.",
+   "example": "A ramp for a wheelchair is a gentle slope.",
+   "art": "A ramp rising from a pavement to a doorway."
+  },
+  {
+   "term": "Degree",
+   "meaning": "A unit for measuring how much a surface is tilted or how far something turns. A right angle is 90 degrees.",
+   "example": "A flat floor is tilted 0 degrees and a wall is tilted 90 degrees.",
+   "art": "A protractor measuring a ramp at 30 degrees."
+  },
+  {
+   "term": "Ramp",
+   "meaning": "A slope made on purpose so that things can be rolled, slid or walked up with less effort.",
+   "example": "A ramp lets a cart roll up to a platform without lifting.",
+   "art": "A cart on a ramp up to a stage."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How crowded a force is: the force divided by the area it is spread over.",
+   "example": "A drawing pin's point has a high pressure because the push is on a tiny area.",
+   "art": "A thumb on a pin head and a pin point entering a board."
+  },
+  {
+   "term": "Area",
+   "meaning": "The amount of flat surface that something covers.",
+   "example": "A page of a notebook covers a bigger area than a postage stamp.",
+   "art": "A page and a stamp side by side on squared paper."
+  },
+  {
+   "term": "Square centimetre",
+   "meaning": "A square that is 1 centimetre long on each side. We use it to measure small areas.",
+   "example": "A postage stamp covers about 6 square centimetres.",
+   "art": "A one-centimetre square drawn on squared paper."
+  },
+  {
+   "term": "Centre of gravity",
+   "meaning": "The point where the whole weight of a thing can be taken to act.",
+   "example": "The centre of gravity of a book standing upright is near its middle.",
+   "art": "A standing book with a dot at its middle and a line down."
+  },
+  {
+   "term": "Base",
+   "meaning": "The part of a thing that touches the ground, and the area it covers.",
+   "example": "A table's base is the area marked out by its four feet.",
+   "art": "A table with a dotted rectangle on the floor under the feet."
+  },
+  {
+   "term": "Tip over",
+   "meaning": "To fall because the line down from the centre of gravity is outside the base.",
+   "example": "A tall cupboard tips over if you lean it far enough.",
+   "art": "A cupboard tilted until its centre of gravity is past its edge."
+  },
+  {
+   "term": "Sensor",
+   "meaning": "A part of a body or a machine that responds to something, such as a push, light or heat.",
+   "example": "Skin on your sole has sensors that respond to the push of the floor.",
+   "art": "A foot sole with small dots marking sensors."
+  },
+  {
+   "term": "Protein",
+   "meaning": "A large molecule that does jobs inside a living cell, such as opening a gate or holding a shape.",
+   "example": "Piezo1 and Piezo2 are proteins that open when a cell is pressed.",
+   "art": "A cell with a protein gate opening in its wall."
+  },
+  {
+   "term": "Cell",
+   "meaning": "The smallest living part of a body. Every plant, fungus, bacterium and animal is made of one or more cells.",
+   "example": "Your skin is made of cells, and some of them sense a push.",
+   "art": "A single cell with a wall and a nucleus."
+  },
+  {
+   "term": "Bone",
+   "meaning": "A hard part inside the body of many animals that holds the body up. Bone is alive and changes all through life.",
+   "example": "The bones of your leg carry your weight when you stand.",
+   "art": "A leg bone in a standing child."
+  },
+  {
+   "term": "Atom",
+   "meaning": "A tiny building block of all matter. Atoms are far too small to see.",
+   "example": "A table and a book are both made of atoms.",
+   "art": "A drawing of an atom with a core and dots around it."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny piece of an atom that carries electric charge. Electrons are on the outside of atoms.",
+   "example": "When you press a table, the electrons in your skin and the table come close.",
+   "art": "An atom with electrons drawn around its outside."
+  },
+  {
+   "term": "Electric charge",
+   "meaning": "A property of some tiny pieces of matter. Two pieces with the same kind of charge push apart.",
+   "example": "Electrons all carry the same charge, so they push each other away.",
+   "art": "Two electrons with arrows pushing them apart."
+  },
+  {
+   "term": "Repel",
+   "meaning": "To push away. Two things repel when each pushes the other apart.",
+   "example": "Two electrons repel each other.",
+   "art": "Two small circles pushed apart by arrows."
+  },
+  {
+   "term": "Free fall",
+   "meaning": "Falling with no push from anything holding you up, only the pull of gravity.",
+   "example": "An astronaut in orbit is in free fall round the Earth.",
+   "art": "An astronaut floating inside a spacecraft above the Earth."
+  },
+  {
+   "term": "Motion sensor",
+   "meaning": "A small part in a phone that measures how its push changes, so that the phone knows how it is moving.",
+   "example": "A phone lying on a table has a motion sensor that reads about 9.8 upward.",
+   "art": "A phone on a table with an up arrow on the screen."
+  },
+  {
+   "term": "Space and time",
+   "meaning": "The room in which things are and the time in which they happen. Einstein joined them into one idea.",
+   "example": "Einstein's theory says that mass bends space and time.",
+   "art": "A stretched sheet bent by a heavy ball."
+  },
+  {
+   "term": "Graviton",
+   "meaning": "A tiny piece that some physicists guess carries gravity. Nobody has found one.",
+   "example": "A graviton is only a guess. Nobody has ever found one.",
+   "art": "A question mark inside a small circle between the Earth and the Moon."
+  },
+  {
+   "term": "Load cell",
+   "meaning": "The part inside a kitchen scale that measures a push.",
+   "example": "A kitchen scale has a load cell under its top.",
+   "art": "A kitchen scale cut open to show a small metal block under the top."
+  },
+  {
+   "term": "Footing",
+   "meaning": "A wide base of concrete under a pillar or a wall, which spreads the weight over the ground.",
+   "example": "A house stands on footings under every wall.",
+   "art": "A wall standing on a wide strip of concrete in the soil."
+  },
+  {
+   "term": "Momentum",
+   "meaning": "How much motion a thing has: its mass times its speed.",
+   "example": "A moving lorry has far more momentum than a bicycle at the same speed.",
+   "art": "A lorry and a bicycle with arrows of different lengths."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A word we use for what a moving, heated or stretched thing can pass on to other things. Scientists use it in sums, but nobody has a final answer for what energy is.",
+   "example": "A rolling ball can push another ball and give it energy. We can measure the change, though nobody can say what energy is made of.",
+   "art": "A rolling ball hitting a second ball that starts to roll."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Tilting Scale test: does a slope push on a packet as hard as flat ground does?",
+   "mins": 35,
+   "days": 1,
+   "question": "A 500 gram packet sits on a kitchen scale on a tray. Does the scale show the same number when one end of the tray is raised?",
+   "predict": "Before you tilt, guess. When the tray is tilted, will the scale show more than the flat reading, the same, or less? Guess for each of the three tilts, and say why you think so.",
+   "fair_test": "The packet, the scale, the tray and the mat stay the same. Only the height of the raised end changes. It is 10, 20 and 30 centimetres on a 40 centimetre tray, which is one quarter, one half and three-quarters of its length. At every tilt the scale is set to zero while empty, so that only the packet is weighed. Each tilt is read three times, because one reading can be a fluke, and the middle reading is used.",
+   "results_table": [
+    "Raised end (centimetres)",
+    "Reading 1 (grams)",
+    "Reading 2 (grams)",
+    "Reading 3 (grams)",
+    "Middle reading (grams)",
+    "Parts in 100 of the flat reading"
+   ],
+   "materials": [
+    {
+     "item": "a digital kitchen scale that shows grams",
+     "qty": 1,
+     "buy": "b-kitchen-scale"
+    },
+    {
+     "item": "a sealed 500 gram packet of sugar, rice or atta (or a bag with 500 grams weighed out)",
+     "qty": 1,
+     "buy": "b-packet"
+    },
+    {
+     "item": "a tray or chopping board about 40 centimetres long",
+     "qty": 1
+    },
+    {
+     "item": "a non-slip mat or a damp cloth, cut to fit under the scale",
+     "qty": 1,
+     "buy": "b-nonslip"
+    },
+    {
+     "item": "a second small piece of mat or a loop of masking tape for the packet",
+     "qty": 1,
+     "buy": "b-masking-tape"
+    },
+    {
+     "item": "a 30 centimetre ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "books or a box to hold up the raised end, and a folded towel on the table under it",
+     "qty": 4
+    },
+    {
+     "item": "a pencil and paper for the table",
+     "qty": 1
+    }
+   ],
+   "safety": "Keep the packet light and work over a folded towel on a table. Ask a grown-up to steady the scale and tray at the steepest tilt, so that nothing slides off.",
+   "record": "Fill in the table. Circle the middle reading at each tilt. Divide each middle reading by the flat reading and multiply by 100, to get parts in 100. Then draw the force diagram for the packet at the half tilt with three labelled arrows. Write one sentence each for what you think, what you saw and why.",
+   "context": "The earlier lesson on the normal force (Level 4) showed that a table pushes up. In this investigation you catch a surface changing how hard it pushes. A kitchen scale reads how hard its own top pushes on the packet, so the reading tells you the normal force of the tray.",
+   "setup": [
+    {
+     "art": "A tray on a folded towel with a non-slip mat on it, a kitchen scale on the mat and a sealed packet on the scale.",
+     "caption": "1. Put the mat on the tray, the scale on the mat and the packet on the scale. Check the flat reading."
+    },
+    {
+     "art": "The tray with one end held on a stack of books 10 centimetres high, a ruler standing beside the stack.",
+     "caption": "2. Raise one end to 10 centimetres, then 20, then 30. Measure straight up from the table."
+    },
+    {
+     "art": "A hand pressing the zero button on the tilted empty scale, and then the packet being placed on it.",
+     "caption": "3. At each tilt, press zero with the scale empty, then place the packet and read."
+    },
+    {
+     "art": "A box for the packet with three labelled arrows: the pull of the Earth, the normal force of the scale and friction along the tray.",
+     "caption": "4. Draw the packet alone and add the three arrows."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Put the non-slip mat on the tray and the scale on the mat. Put a strip of masking tape or a ruler across the low end of the tray, so that the scale cannot slide down. Check that you can raise one end of the tray over a folded towel on a table.",
+     "say": "We are going to see if a slope pushes on a packet as hard as flat ground does. First we set up so that nothing can slide.",
+     "kid": "Put the mat on the tray and the scale on the mat. Put a stop at the low end of the tray.",
+     "adult": true,
+     "parent": "If the scale still slides at the steepest tilt, tape its base to the mat with two small pieces of masking tape. The scale may switch itself off after a minute. If it does, switch it on again and press zero."
+    },
+    {
+     "id": "s2",
+     "mins": 4,
+     "do": "With the tray flat, switch the scale on and press zero with the scale empty. Put the packet on the scale, read the number, lift the packet off and put it back. Do this three times and write the readings in the first row. The flat reading should be close to 500 grams.",
+     "say": "What does the scale show on the flat? The number tells us how hard the scale's top pushes up on the packet.",
+     "kid": "Press zero with the scale empty. Put the packet on. Read the number three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The Earth pulls the packet down. Why does the packet not sink through the scale?",
+       "good": [
+        "The scale pushes up on the packet.",
+        "The top of the scale is pushing back with the same force as the pull."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "mins": 3,
+     "do": "Ask for the guesses before any tilting. Write them at the top of the page. Ask for a diagram of the packet on the flat tray with two labelled arrows.",
+     "say": "When one end of the tray is raised, will the scale show more, the same or less? Why do you think so?",
+     "kid": "Guess for each tilt: more, the same or less. Write your reason. Draw the packet on the flat with two arrows.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you expect at the steepest tilt?",
+       "good": [
+        "Less, because the packet will lean on the tray more gently.",
+        "Any honest guess with a reason."
+       ]
+      }
+     ],
+     "parent": "Do not say who is right. The readings will answer. A child who guesses 'the same' is using the idea that weight does not change when the packet is tilted. That is true, and it is the puzzle."
+    },
+    {
+     "id": "s4",
+     "mins": 7,
+     "do": "Raise one end of the tray to 10 centimetres, measured straight up from the table. A grown-up holds the tray steady. With the scale empty, press zero. Place the packet on the scale and read the number. Lift the packet off, press zero again and repeat. Write three readings.",
+     "say": "Press zero with the scale empty each time, then put the packet on. Does the number change from the flat?",
+     "kid": "Raise the end to 10 centimetres. Press zero with the scale empty. Put the packet on and read. Do this three times.",
+     "adult": true,
+     "parent": "On paper the readings should be near 484 grams, which is about 97 in every 100 of the flat reading. The tilt is about 14 degrees. We could not check your scale from here. If your numbers differ a little, that is normal."
+    },
+    {
+     "id": "s5",
+     "mins": 6,
+     "do": "Raise the end to 20 centimetres, and then to 30 centimetres. At each height, press zero with the scale empty, place the packet and read three times. If the packet slides at 30 centimetres, stick a loop of masking tape between the packet and the scale top, sticky side out. Hold the tray steady while the child reads.",
+     "say": "Now steeper. Keep a close watch. Does the number go down again?",
+     "kid": "Raise the end to 20, then 30 centimetres. Zero, place, read. Three times each.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "What do you notice as the tray gets steeper?",
+       "good": [
+        "The reading gets smaller each time.",
+        "The number fell, though the packet did not change."
+       ]
+      }
+     ],
+     "parent": "On paper the middle readings should be near 433 grams at 20 centimetres and near 331 grams at 30 centimetres. At the highest tilt most packets will slide unless they are held on by tape. This is the same slope on which the packet needs the tray's grip to stay."
+    },
+    {
+     "id": "s6",
+     "mins": 5,
+     "do": "In each row, put the three readings in order and circle the middle one. Divide the middle reading by the flat reading, and multiply by 100. Write the result in the last column. Compare the answers with the guesses.",
+     "say": "The packet is the same packet. What does the scale tell us about the tray's push at each tilt?",
+     "kid": "Circle the middle reading in each row. Work out the parts in 100. Compare with your guesses.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The packet did not change, so why did the reading change?",
+       "good": [
+        "The scale shows only the push of its own top.",
+        "The tray pushes less hard when it is tilted, so something else must hold the packet."
+       ]
+      }
+     ],
+     "check": {
+      "t": "mcq",
+      "q": "The scale read 500 on the flat and 433 at the half tilt. What is true?",
+      "options": [
+       "The tray's push on the packet was smaller than on the flat.",
+       "The packet lost some mass.",
+       "The Earth pulled the packet less hard."
+      ],
+      "a": 0,
+      "why": "The scale shows the push of its own top, and that push got smaller. The mass and the pull of the Earth stayed the same."
+     }
+    },
+    {
+     "id": "s7",
+     "mins": 5,
+     "do": "Draw the packet alone as a box for the half tilt. Draw gravity straight down, labelled 'pull of the Earth, 5 newtons'. Draw the push of the scale out of the scale top at a right angle, labelled 'normal force, about 4.3 newtons'. Then draw a third arrow along the tray, pointing up the slope, labelled 'grip of the mat, friction, about 2.5 newtons'.",
+     "say": "The packet is still, so the arrows must balance. Gravity pulls straight down, but the scale pushes at a slant. What third force must be there to stop the packet sliding?",
+     "kid": "Draw the packet as a box. Add three arrows. Label every arrow with its name and its giver.",
+     "adult": false,
+     "parent": "The three arrows balance. Gravity has a part pressing into the tray, and the normal force balances that part exactly. It also has a part along the tray, and friction balances that part. Nothing 'finds' the right amount of push. The scale top squeezes down by a tiny amount until the squeeze pushes back as much as is needed. The sponge backup shows the same squeeze as a dent you can see. If you have no kitchen scale, put a thick kitchen sponge on the tray under the packet. Mark the sponge's thickness under the packet with a ruler on the flat and at each tilt. The sponge is squashed less as the tilt grows. This shows only which way the change goes and not exact numbers. We could not check the numbers on a second kind of scale from here, so treat them as what should usually happen.",
+     "think": "If you made the tray as smooth as ice, what would happen to the packet?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Press and lift: what does a hand do to the push of the scale?",
+   "mins": 15,
+   "days": 1,
+   "question": "A packet rests on a kitchen scale. If you press down on the packet with a flat hand, or lift it a little with a thread, what does the scale show?",
+   "predict": "Guess. If you press down gently on the packet, will the scale show more, the same or less? What if you lift it with a thread? Say why.",
+   "fair_test": "The same packet and scale are used for pressing and lifting. The scale is set to zero when empty before the packet goes on. Each push and lift is done three times, and the middle reading is used.",
+   "results_table": [
+    "What the hand does",
+    "Reading 1 (grams)",
+    "Reading 2 (grams)",
+    "Reading 3 (grams)",
+    "Middle reading (grams)"
+   ],
+   "materials": [
+    {
+     "item": "the kitchen scale and the 500 gram packet from the first investigation",
+     "qty": 1,
+     "buy": "b-kitchen-scale"
+    },
+    {
+     "item": "a thread about 30 centimetres long, and masking tape",
+     "qty": 1,
+     "buy": "b-masking-tape"
+    },
+    {
+     "item": "a pencil and paper",
+     "qty": 1
+    }
+   ],
+   "record": "Write the three readings for pressing and for lifting. Work out how many grams of push the hand gave. Draw two force diagrams, one with a pressing hand and one with a lifting thread.",
+   "context": "In this experiment you add a hand or a thread to the packet and watch the normal force change. A weight on a scale is not the same as the packet's weight, once a hand joins in.",
+   "setup": [
+    {
+     "art": "A packet on a kitchen scale reading 500 grams.",
+     "caption": "1. Put the packet on the scale. The reading is the starting point."
+    },
+    {
+     "art": "A flat hand pressing gently down on the packet while the scale shows a bigger number.",
+     "caption": "2. Press down gently and read the scale."
+    },
+    {
+     "art": "A thread taped to the packet and a hand lifting it a little while the scale shows a smaller number.",
+     "caption": "3. Tape a thread to the packet, lift it a little and read the scale."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 4,
+     "do": "With the scale empty, press zero. Put the packet on and read the number. Tape the thread to the top of the packet.",
+     "say": "Here is the packet on the scale. What does the scale read?",
+     "kid": "Zero the scale. Put the packet on. Tape the thread to the top.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Before we touch it, how big is the push of the scale?",
+       "good": [
+        "About 500 grams-worth, the same as the weight of the packet.",
+        "The same as the pull of the Earth."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "mins": 4,
+     "do": "Place a flat hand on top of the packet and press down gently. Ask your child to read the number. Try three presses. Write the readings. The scale should show well over 500 grams.",
+     "say": "I am going to press gently on the packet. What will the scale show?",
+     "kid": "Press down gently three times. Read the number each time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The packet is still the same packet. Why does the scale show more?",
+       "good": [
+        "The scale now has to hold the pull of the Earth and my hand's push together.",
+        "There are two forces pushing down, so the scale must push up with both."
+       ]
+      }
+     ],
+     "parent": "Pressing about 5 newtons more makes the scale show about 1,000 grams. The extra grams show how hard the hand pushes. It is a push of about 500 grams-worth, which is about 5 newtons."
+    },
+    {
+     "id": "s3",
+     "mins": 4,
+     "do": "Hold the thread and lift the packet up a little, without taking it off the scale. Read the scale. Do this three times. The scale should show well under 500 grams. Do not lift until the packet leaves the scale.",
+     "say": "Now I will help to hold the packet up with the thread. What will the scale show?",
+     "kid": "Lift the thread a little, without lifting the packet off. Read the scale three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the scale show less when the thread lifts?",
+       "good": [
+        "The thread holds up some of the weight, so the scale has less to hold.",
+        "Two forces now push or pull up, so the scale needs only a smaller push."
+       ]
+      }
+     ],
+     "parent": "If the thread pulls up with 2 newtons, the scale shows about 300 grams. If it pulls with the full 5 newtons, the scale shows nearly zero, though the packet still touches it."
+    },
+    {
+     "id": "s4",
+     "mins": 3,
+     "do": "Draw two force diagrams. For the pressing hand, draw gravity down, the push of the hand down and the normal force up. For the lifting thread, draw gravity down, the pull of the thread up and the normal force up.",
+     "say": "In each picture, which arrow is the longest? Why?",
+     "kid": "Draw two diagrams. Make the longest arrow the biggest force.",
+     "adult": false,
+     "parent": "Nothing in the scale 'chooses' its push. It squeezes down a tiny amount, and the squeeze grows until the arrows balance.",
+     "think": "Could a hand ever make the normal force zero? What would the packet do then?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Name the giver: draw the forces on four things in your home",
+   "mins": 20,
+   "days": 1,
+   "context": "This is practice in drawing force diagrams. You pick four everyday things, draw each alone, and name the giver of every arrow.",
+   "materials": [
+    {
+     "item": "four sheets or four boxes on one page of plain paper",
+     "qty": 4
+    },
+    {
+     "item": "a pencil and a coloured pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Choose four things, draw each alone, and label every arrow with its force and giver."
+    }
+   ],
+   "record": "Keep the four diagrams. Beside each arrow write who gives it and who receives it. Mark any arrow that has no giver with a cross and rub it out.",
+   "setup": [
+    {
+     "art": "A table with four household things on it: a steel tumbler on a shelf, a bag on a hook, a door being pushed and a magnet on the fridge.",
+     "caption": "1. Choose four things in your home. One is hanging, one rests on a surface, one is being pushed and one sticks to something."
+    },
+    {
+     "art": "A sheet of paper with a small box in the middle and a down arrow labelled pull of the Earth.",
+     "caption": "2. Draw the first thing as a small box, alone. Draw gravity first."
+    },
+    {
+     "art": "A finger travelling round the edge of a drawn box, stopping at touches.",
+     "caption": "3. Go round the edge with a finger. Stop at every touch and add an arrow."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 4,
+     "do": "Walk round the home with your child. Choose four things. One hangs from something. One rests on a shelf or table. One is being pushed or pulled. One is stuck to a surface, such as a magnet on a fridge door.",
+     "say": "Let us find four things. One hangs, one rests, one is pushed, one sticks.",
+     "kid": "Find four things. One hangs, one rests, one is pushed and one sticks.",
+     "adult": false,
+     "parent": "Do not choose anything breakable that your child must carry."
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "For each thing, ask your child to draw it alone as a small box. First draw gravity straight down. Then go round the edge of the thing with a finger and stop at every touch. At each touch, draw an arrow and say its giver aloud. If there is no giver, there is no arrow.",
+     "say": "First the pull of the Earth. Now, where does something touch it? Who gives that force? Which way does it point?",
+     "kid": "Draw each thing as a box. Draw gravity first. Then add an arrow for every touch, and say who gives it.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The bag hangs from a hook. What are the forces on the bag?",
+       "good": [
+        "The pull of the Earth, down, and the pull of the strap, up.",
+        "Two arrows, equal in length, pointing opposite ways."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Look at the magnet on the fridge. Count the arrows. There should be four: gravity down, the magnetic pull of the door, the normal force of the door pushing out, and friction pointing up. Ask your child to say the giver of each.",
+     "say": "A magnet pulls the door and the door pushes the magnet away from itself. Which arrow stops the magnet sliding down?",
+     "kid": "Check your fridge-magnet drawing. Is there an arrow for friction?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What stops the magnet sliding down the door?",
+       "good": [
+        "Friction, the grip of the door on the magnet.",
+        "The grip between the magnet and the door."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s4",
+     "mins": 3,
+     "do": "Look at all four diagrams. Ask which arrows were the same in every diagram. Gravity is always there. Which are different?",
+     "say": "Which arrow is in every diagram? Which arrows are different, and why?",
+     "kid": "Look at your four pictures. Which arrow is the same in all of them?",
+     "adult": false,
+     "think": "Is there any thing near you that has no forces on it at all?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Same push, different dent: pressure in a ball of dough",
+   "mins": 20,
+   "days": 1,
+   "context": "This is a test of pressure. The same push goes into dough through a pencil point and through a flat end, and you compare the dents.",
+   "materials": [
+    {
+     "item": "a ball of atta dough about the size of a lemon, made with a little water",
+     "qty": 1
+    },
+    {
+     "item": "the kitchen scale",
+     "qty": 1,
+     "buy": "b-kitchen-scale"
+    },
+    {
+     "item": "a sharp pencil with an eraser at the end",
+     "qty": 1
+    },
+    {
+     "item": "a steel spoon",
+     "qty": 1
+    },
+    {
+     "item": "a toothpick and a 30 centimetre ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Press the dough on the scale with a pencil point, an eraser and a spoon back, each with the same push."
+    }
+   ],
+   "record": "Draw three dents and write how deep each was. Fill in a small table: tool, area it touches (small, medium, large), depth in millimetres.",
+   "setup": [
+    {
+     "art": "A ball of dough on a kitchen scale showing zero.",
+     "caption": "1. Put the dough on the scale. Press zero. The scale will show how hard you push."
+    },
+    {
+     "art": "A pencil, pressed point-down on the dough while the scale shows 500 grams.",
+     "caption": "2. Press with the pencil point until the scale shows 500 grams, and hold for a count of 3."
+    },
+    {
+     "art": "Three dents in the dough, a toothpick standing in the deepest one.",
+     "caption": "3. Do the same with the eraser end and the back of a spoon. Measure each dent."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 4,
+     "do": "Flatten the dough into a thick round on the scale and switch the scale on. Press zero. The dough should be at least 2 centimetres thick.",
+     "say": "We will give the dough exactly the same push three times. The scale tells us how hard we press.",
+     "kid": "Flatten the dough on the scale. Press zero.",
+     "adult": false,
+     "parent": "If the dough sticks to the scale top, put a small piece of paper between them."
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "Press the pencil point straight down into the dough, using the eraser end as your hand's rest, until the scale reads 500 grams. Hold for a count of 3, and lift. Smooth the dough. Then do the same with the eraser end held down, and then with the back of the spoon.",
+     "say": "Each time, push until the scale says 500. Which tool do you think will make the deepest dent? Why?",
+     "kid": "Press with the point, the eraser and the spoon, each until the scale reads 500 grams.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The push was the same each time. Why were the dents different?",
+       "good": [
+        "The same push was spread over a different area.",
+        "The pencil point is small, so the push is more crowded."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Use the toothpick and ruler to measure each dent's depth in millimetres. Write the numbers in the table. The point should make the deepest dent and the spoon back the shallowest.",
+     "say": "How deep was each dent? Which one had the most crowded push?",
+     "kid": "Measure each dent. Put the numbers in your table.",
+     "adult": false,
+     "parent": "The pencil point touches about 1 square millimetre. The spoon back touches several square centimetres. So the pressure under the point is hundreds of times greater."
+    },
+    {
+     "id": "a2s4",
+     "mins": 3,
+     "do": "Ask your child to say it in a sentence: 'The push was the same, so the pressure was greater where...' and complete it.",
+     "say": "Finish the sentence: the push was the same, but the pressure was greater where the push was...",
+     "kid": "Finish the sentence about pressure and area.",
+     "adult": false,
+     "think": "Why does a sharp knife cut better than a blunt one with the same push of the hand?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "How much of my foot touches the floor? Pressure under your own feet",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you trace your own foot on squared paper, count its area, and work out how crowded the floor's push is under your foot.",
+   "materials": [
+    {
+     "item": "a sheet of squared paper with 1 centimetre squares",
+     "qty": 1,
+     "buy": "b-squared-paper"
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "your mass in kilograms from a school health card or a bathroom scale",
+     "qty": 1
+    },
+    {
+     "item": "a calculator",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Trace both feet, count squares, work out the weight in newtons, and divide to find pressure."
+    }
+   ],
+   "record": "Write down the area of both soles in square centimetres. Write your mass in kilograms, your weight in newtons and the pressure on both feet. Then write the pressure if you stand on one foot.",
+   "setup": [
+    {
+     "art": "A child standing barefoot on squared paper, a grown-up tracing round one foot with a pencil.",
+     "caption": "1. Stand on the paper and trace round your foot."
+    },
+    {
+     "art": "A traced foot on squared paper with whole squares marked with a cross.",
+     "caption": "2. Count whole squares and half squares inside the line."
+    },
+    {
+     "art": "A sum written on paper: weight divided by area.",
+     "caption": "3. Work out your weight in newtons and divide it by the area."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 6,
+     "do": "Stand barefoot on the squared paper. Ask a grown-up or a friend to trace round one foot, holding the pencil upright. Trace the other foot too.",
+     "say": "Trace carefully round the edge of your foot.",
+     "kid": "Stand on the paper and trace round each foot with the pencil upright.",
+     "adult": false,
+     "parent": "If the child cannot stand still, trace with the foot lifted slightly and the toes down. Counting is a fair estimate."
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "Count the whole squares inside one foot, and count each part-square as a half if it is about half filled. Write the total area of one foot. Double it for both feet. A foot of a child of about 10 years often covers 80 to 120 square centimetres.",
+     "say": "Each square is 1 centimetre by 1 centimetre. How many fit inside your foot? Estimate the parts.",
+     "kid": "Count the squares inside one foot. Count part squares as half. Double it for two feet.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is your count exact?",
+       "good": [
+        "No, it is an estimate, because the edges are part squares.",
+        "It is close but not exact, and that is fine for this job."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s3",
+     "mins": 8,
+     "do": "Find your mass in kilograms and multiply by 10 to get your weight in newtons. For example 30 kilograms is 300 newtons. Divide your weight by the area of both feet to find the pressure in newtons on each square centimetre. Then divide it by the area of one foot, for standing on one foot.",
+     "say": "Weight is mass times 10. Pressure is weight divided by area. What is yours on two feet? On one foot?",
+     "kid": "Work out your weight in newtons. Divide by the area of both feet. Divide again by one foot.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "When you stand on one foot, did the floor push on you with a bigger force?",
+       "good": [
+        "No, the total push is the same, because it must balance your weight.",
+        "The force is the same but the pressure under the foot doubles."
+       ]
+      }
+     ],
+     "parent": "Do not ask the child to say their mass aloud if they would rather not. They may use a made-up mass or the average 30 kilograms."
+    },
+    {
+     "id": "a3s4",
+     "mins": 3,
+     "do": "Compare your answer with the 4,000 kilogram elephant in the lesson, who has about 8 newtons on each square centimetre. Who presses harder on the ground, you on one foot or the elephant on four feet?",
+     "say": "Is it you or the elephant who presses harder on each square centimetre?",
+     "kid": "Compare your pressure with the elephant's 8 newtons on each square centimetre.",
+     "adult": false,
+     "think": "What would you do to make your pressure under your foot smaller on soft sand?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Slope hunt: how much does the ground push on you on the slopes near home?",
+   "days": 3,
+   "mins": 70,
+   "context": "In this project you make a simple tilt-measurer and measure three slopes near home. Then you use the lesson's table to say how much of your weight each one holds up.",
+   "materials": [
+    {
+     "item": "a protractor from a geometry box",
+     "qty": 1
+    },
+    {
+     "item": "a thread about 20 centimetres long and a key or a steel nut",
+     "qty": 1
+    },
+    {
+     "item": "masking tape and a flat stick or ruler about 30 centimetres long",
+     "qty": 1,
+     "buy": "b-masking-tape"
+    },
+    {
+     "item": "a notebook and pencil",
+     "qty": 1
+    },
+    {
+     "item": "a measuring tape of 3 metres",
+     "qty": 1,
+     "buy": "b-tape"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Make the tilt-measurer and check it on the tray, which you know is raised to 14.5 and 30 degrees."
+    },
+    {
+     "day": 2,
+     "mins": 35,
+     "what": "With a grown-up, measure three slopes near home: a ramp, a path or road verge and a set of steps or a slide."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Work out the normal force for each slope, draw the diagrams and compare with the wheelchair ramp rule of 1 in 12."
+    }
+   ],
+   "record": "Make a table with the slope, its angle in degrees, and the normal force as parts in 100 of the weight. Draw one force diagram for the steepest slope.",
+   "setup": [
+    {
+     "art": "A protractor taped to a stick with a thread and a key hanging from its centre point.",
+     "caption": "1. Tape the protractor to the stick. Hang a thread with a key from its centre mark."
+    },
+    {
+     "art": "The measurer lying on a tray tilted to 30 degrees, with the thread hanging at the 60 degree mark.",
+     "caption": "2. Check it on a tray raised 20 centimetres at the end of 40, which is 30 degrees."
+    },
+    {
+     "art": "A child and a grown-up on a pavement ramp, the child holding the measurer along the slope.",
+     "caption": "3. Lay the stick along a slope and read where the thread hangs."
+    },
+    {
+     "art": "A table with slopes, angles and parts in 100 written in three columns.",
+     "caption": "4. Fill in your table and draw the diagram of the steepest slope."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "Tape the protractor to the ruler so that the flat edge lines up with the ruler's edge. Tie the thread through the hole at the centre of the straight edge and hang the key or nut from it. Lay the ruler flat on a table. The thread should hang beside the 90 mark. Raise the table end of a tray 20 centimetres on a 40 centimetre tray. Lay the ruler along the tray and read the thread. The angle of the tray is 90 minus the number the thread points to, so a reading of 60 means 30 degrees.",
+     "say": "We make a clinometer. That is a tool for measuring a slope. We check it on a tray whose slope we already know.",
+     "kid": "Tape the protractor to the ruler. Hang a thread and key from the middle. Check it on the tray.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the thread always hang straight down?",
+       "good": [
+        "Gravity pulls the key straight down, and the thread follows.",
+        "The pull of the Earth on the key is straight down."
+       ]
+      }
+     ],
+     "parent": "Many protractors have the centre hole in the middle of the straight edge. Read the angle between the thread and the 90 mark, and take that away from 90, if the protractor is held that way. If your clinometer does not give 30 degrees on the 20 centimetre rise, check that the thread hangs freely."
+    },
+    {
+     "id": "p1s2",
+     "mins": 35,
+     "do": "With a grown-up, walk to three slopes near home. Choose slopes on pavements, in a car park or on a ramp, never in the road. Lay the clinometer along each slope and read the angle three times. Write each angle. Try one ramp, one steep path or road verge and one set of steps or a slide.",
+     "say": "Which slope do you think is steepest? Which do you think holds you up least?",
+     "kid": "Measure three slopes. Read the angle three times at each, and write the middle one.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Which of your three slopes is the steepest? Is it the one you guessed?",
+       "good": [
+        "Answers will vary. A good answer compares the angle with the guess.",
+        "The one with the largest number of degrees."
+       ]
+      }
+     ],
+     "parent": "Stay on pavements, paths and ramps, with a grown-up, and keep away from traffic. A slope with a drop at its edge is not for measuring. Most ramps are a few degrees. A gentle pavement ramp may be 3 to 6 degrees. Steps and slides are often 30 degrees or more."
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "Use these figures. At 5 degrees the normal force is about 99.6 parts in every 100. At 10 degrees it is about 98.5, at 15 degrees about 96.6 and at 20 degrees about 94. At 30 degrees it is about 87, at 45 degrees about 71 and at 60 degrees 50. For each slope, find the nearest angle. Compare the gentlest one with the wheelchair ramp rule of 1 metre of rise in 12 metres of length, which is about 4.8 degrees.",
+     "say": "How much of your weight does each slope hold up? How much of it must your shoes' grip handle?",
+     "kid": "Work out the normal force for each slope. Draw the three arrows for the steepest one.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which of your slopes could a wheelchair use under the 1 in 12 rule?",
+       "good": [
+        "Any slope that is no more than about 5 degrees.",
+        "Only slopes that rise by 1 metre or less in every 12 metres."
+       ]
+      }
+     ],
+     "think": "Why would a very steep slope be hard to climb even though it holds you up with a smaller push?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "The steepest stable ramp: stop a packet sliding without glue or tape",
+   "mins": 30,
+   "context": "A packet on a tilted tray slides when friction cannot balance the part of gravity along the slope. You design a tray that holds the packet at a steeper tilt.",
+   "problem": "Make a tray that holds a 500 gram packet still at the steepest tilt you can reach. There is more than one good answer.",
+   "constraints": [
+    "Use only things from home, with no glue and no tape on the packet.",
+    "The packet must stay still for 10 seconds at the tilt you report.",
+    "Measure the tilt as the height raised divided by the tray's length, for example 20 centimetres on 40 centimetres.",
+    "Test each design three times."
+   ],
+   "materials": [
+    {
+     "item": "the tray and the sealed packet",
+     "qty": 1
+    },
+    {
+     "item": "cloth, rubber mat, sandpaper, a plastic sheet and a sheet of newspaper",
+     "qty": 1
+    },
+    {
+     "item": "cardboard strips and a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a few rubber bands",
+     "qty": 4
+    },
+    {
+     "item": "a pencil and paper",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A tray at a steady tilt with a packet sliding down on a smooth plastic sheet.",
+     "caption": "1. Find the tilt at which a packet slides on plain plastic."
+    },
+    {
+     "art": "Three tray surfaces: a rubber mat, a cloth and sandpaper, each holding a packet.",
+     "caption": "2. Try rougher surfaces. Which holds the packet at a steeper tilt?"
+    },
+    {
+     "art": "A tray with steps made of cardboard strips, and a packet on one step.",
+     "caption": "3. Try a surprising design: make steps, like terraces, so that the packet rests on a flat part."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 6,
+     "do": "Put a smooth plastic sheet on the tray. Raise one end slowly, a few centimetres at a time, until the packet just begins to slide. Write the raised height and the tray's length.",
+     "say": "At what tilt does the packet start to slide on plain plastic? Why does it slide?",
+     "kid": "Tilt the tray slowly until the packet slides. Write the height.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "At that tilt, what is the packet's problem?",
+       "good": [
+        "Friction is too small to balance the part of gravity along the tray.",
+        "The pull along the slope is bigger than the grip."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Try the usual solutions. Cover the tray in turn with a rubber mat, a cloth, sandpaper and a damp cloth. Find the height at which the packet slides on each. Write them.",
+     "say": "Which surface lets you tilt the tray the most before the packet slides? Why?",
+     "kid": "Try four surfaces. Find the height at which the packet slides on each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does a rough surface change?",
+       "good": [
+        "It gives more friction for the same push.",
+        "It grips the packet more, so the tray can be steeper."
+       ]
+      }
+     ],
+     "think": "Does a steeper tilt need more grip or less?"
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try a surprising solution. Make small steps from cardboard strips taped across the tray, so that the packet sits on a flat part. Or tilt the tray's surface back with a wedge, so that the packet leans into a corner. Test each design three times. Write the tilt at which each holds the packet.",
+     "say": "Can you design a tray that holds the packet on a steep slope without a rough surface? How do the arrows change?",
+     "kid": "Build a stepped tray or a tray with a lip. Test it three times.",
+     "adult": false,
+     "parent": "A step turns the slope into small flat shelves, like the terraced fields in the lesson. On a flat step the normal force carries the whole weight again."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 4,
+     "do": "Ask your child to draw the force diagram of the packet on their best design and name each arrow.",
+     "say": "Draw your best design with the packet's arrows. Which arrow became bigger, and which smaller, compared with the plain tray?",
+     "kid": "Draw your best tray with the packet's arrows. Name each one.",
+     "adult": false,
+     "think": "Is the steepest tray always the best tray? What else might matter?"
+    }
+   ],
+   "general": [
+    "Cover the tray with a rubber mat, a cloth or sandpaper, so that friction is bigger.",
+    "Raise the tray only a little, so that the part of gravity along the tray is small.",
+    "Put a ruler or a strip of card across the low end, as a stop."
+   ],
+   "creative": [
+    "Make steps like terraced fields, so the packet rests on a flat part of each step.",
+    "Put the packet in a shallow tray or lid, so that its edge leans on a low wall.",
+    "Tilt the tray at a slant sideways and down, so that the packet rests in a corner."
+   ],
+   "your_turn": "Make your own design with things from home. Test it three times. What did you change that held the packet at the steepest slope? Is there a limit?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Arrow Table: a card game about every force on a thing",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough. One child can play alone and try to beat a score.",
+   "context": "This is a card game. You name every force on the thing shown on a card, with its giver and its direction. You score a point for each force you get right.",
+   "setup": [
+    {
+     "art": "Twelve scene cards, cut out and shuffled face down in one pile, with a score sheet and a pencil.",
+     "caption": "1. Cut out the 12 cards. Shuffle them and put them face down in a pile."
+    },
+    {
+     "art": "A player holding one card and drawing a box with arrows on paper while the others watch.",
+     "caption": "2. On your turn, take the top card and read only the front."
+    },
+    {
+     "art": "Another player reading the back of the card and ticking arrows on the score sheet.",
+     "caption": "3. Another player reads the back and scores your answer."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "12 scene cards to cut out (the answer is on the back)",
+     "items": [
+      {
+       "f": "A mango rests on a plate on a table. The thing: the mango.",
+       "b": "2 forces. The pull of the Earth on the mango, down. The push of the plate on the mango (normal force), up. The two are equal."
+      },
+      {
+       "f": "A school bag hangs from a hook by its strap. The thing: the bag.",
+       "b": "2 forces. The pull of the Earth on the bag, down. The pull of the strap on the bag, up."
+      },
+      {
+       "f": "A steel dabba is pushed along a table by a hand at a steady pace. The thing: the dabba.",
+       "b": "4 forces. The pull of the Earth, down. The normal force of the table, up. The push of the hand, forward. The friction of the table, backward."
+      },
+      {
+       "f": "A carrom striker slides across the board after the flick. The thing: the striker.",
+       "b": "3 forces. The pull of the Earth, down. The normal force of the board, up. The friction of the board, backward. There is no forward force, because the finger has let go."
+      },
+      {
+       "f": "A packet of rice rests on a tray tilted to 30 degrees. The thing: the packet.",
+       "b": "3 forces. The pull of the Earth, straight down. The normal force of the tray, at a right angle out of the tray. The friction of the tray, along the tray and up the slope."
+      },
+      {
+       "f": "A magnet sticker is stuck on a fridge door. The thing: the sticker.",
+       "b": "4 forces. The pull of the Earth, down. The magnetic pull of the door, towards the door. The normal force of the door, out of the door. The friction of the door, up."
+      },
+      {
+       "f": "A child stands in a lift that moves up at a steady speed. The thing: the child.",
+       "b": "2 forces. The pull of the Earth, down. The normal force of the floor, up. They are equal, because the speed is steady."
+      },
+      {
+       "f": "A cricket ball flies through the air after leaving the bat. Ignore the air. The thing: the ball.",
+       "b": "1 force. The pull of the Earth, down. There is no forward force, because the bat has gone."
+      },
+      {
+       "f": "A bucket hangs still on a rope in a well. The thing: the bucket.",
+       "b": "2 forces. The pull of the Earth, down. The pull of the rope, up."
+      },
+      {
+       "f": "A ladder leans on a smooth wall and stands on a rough floor. The thing: the ladder.",
+       "b": "4 forces. The pull of the Earth, down. The normal force of the floor, up. The friction of the floor, towards the wall. The normal force of the wall, sideways, away from the wall."
+      },
+      {
+       "f": "A hand presses down on a box that rests on the floor. The thing: the box.",
+       "b": "3 forces. The pull of the Earth, down. The push of the hand, down. The normal force of the floor, up, and it is longer than the pull of the Earth alone."
+      },
+      {
+       "f": "A wheeled suitcase is pulled forward at a steady pace by its handle, which slants upward. The thing: the suitcase.",
+       "b": "4 forces. The pull of the Earth, down. The normal force of the floor, up, and it is smaller than the weight. The pull of the handle, forward and up. The friction of the floor, backward."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one column for each player, one row for each of the 12 cards, and a last row for total points",
+     "items": [
+      "Row for each card: the number of right forces, minus false arrows, plus any stolen points.",
+      "Bonus: 2 points on a card for every force named correctly with no false arrow.",
+      "Total points for each player."
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the 12 cards and put them face down. Players take turns, so each gets the same number of turns: 6 each for two players, 4 each for three and 3 each for four.",
+    "On your turn, take the top card and read the front aloud. Do not look at the back.",
+    "Draw the thing alone as a small box on paper. Then name every force on it. For each force say its full name: the giver, the receiver and the direction. For example: the pull of the Earth on the mango, down.",
+    "Another player reads the back and ticks each force you named correctly. Each right force scores 1 point. Each false arrow, a force with no giver, takes away 1 point from that card, down to zero.",
+    "If you named every force and had no false arrow, take 2 bonus points.",
+    "Any other player may steal. If you missed a force, the first other player to name it correctly takes that 1 point.",
+    "The game ends when the pile is empty. The player with the most points wins. If two players tie, they share the win.",
+    "If you play alone, play all 12 cards. Add up your points. The most possible is 34. Try to beat your own score next time."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 12 cards and shuffle them. Read the rules together. Talk about what a full name of a force is: its giver, its receiver and its direction.",
+     "say": "Every card shows a thing. We name each force on it with its giver. A force with no giver is not a force.",
+     "kid": "Cut out the cards and shuffle them. Learn the rules. A force has a giver.",
+     "adult": false,
+     "parent": "A parent who is stuck can use the lesson's four-step method: gravity first, then go round the edge and stop at every touch."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the game. On each turn, draw the card's thing alone and name the forces. Keep a score sheet. Let the player who is not taking a turn check the back.",
+     "say": "What forces are on this thing? Who gives each one?",
+     "kid": "Take turns. Name each force and its giver. Check the back.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A card shows a ball flying with no air. A friend says there is a forward arrow. What do you ask?",
+       "good": [
+        "Who gives that force? The bat has gone, so there is no giver.",
+        "Ask for the giver. No giver means no arrow."
+       ]
+      }
+     ],
+     "think": "Which card had the arrow you almost forgot?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Add up the points and name the winner. Ask: which cards made the most trouble? Which had a force that is smaller than the weight, and which one bigger?",
+     "say": "Which card had a normal force that was bigger than the weight? Which had one that was smaller?",
+     "kid": "Add the points. Find the card where the normal force was bigger than the weight, and one where it was smaller.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "On which card was the floor's push bigger than the weight?",
+       "good": [
+        "The box with a hand pressing down on it.",
+        "The one where a hand pressed down on the box."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Which is the full name of a force?",
+   "why": "A full name says the giver (the string), the receiver (the kite) and the kind of force. 'The kite's string' is only a thing, and 'the force of flying' has no giver.",
+   "outcome": 0,
+   "opts": [
+    "The force of flying",
+    "The pull of the string on the kite",
+    "The kite's string"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A steel tumbler stands on a shelf. What kind of force is the shelf's push on the tumbler?",
+   "why": "The shelf is a surface pushing straight out of itself, so it is a normal force. An applied force needs someone to give it on purpose. Gravity is the pull of the Earth, not the push of a shelf.",
+   "outcome": 1,
+   "opts": [
+    "An applied force",
+    "Gravity",
+    "A normal force"
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Which is a correct force diagram of a crate on the floor?",
+   "why": "A force diagram shows one thing alone, with an arrow for each force that acts on that thing. Joining arrows between several things shows what pushes where, not forces on one thing.",
+   "outcome": 2,
+   "opts": [
+    "The crate alone, with an arrow for each force on it",
+    "The crate, the floor and the hand with arrows joining them",
+    "The crate with one arrow showing its motion"
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A carrom striker slides across the board after the flick. Which arrow does not belong on its diagram?",
+   "why": "The finger has let go, so no one gives a forward force now. Friction backward is why the striker slows. A moving thing needs no force to keep moving.",
+   "outcome": 2,
+   "opts": [
+    "A backward arrow of friction",
+    "A down arrow of gravity",
+    "A forward arrow called 'the push of the flick'"
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A 4 kilogram bag hangs still from a hook. How strongly does the hook pull up on it?",
+   "why": "The Earth pulls with about 40 newtons. The bag is still, so the arrows balance and the hook must pull up with 40. Stillness means balance, not zero force. And 4 is the mass, not the force.",
+   "outcome": 3,
+   "opts": [
+    "About 40 newtons",
+    "About 4 newtons",
+    "Zero, because the bag is not moving"
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Anjali presses down with 20 newtons on a 6 kilogram box on the floor. How hard does the floor push up?",
+   "why": "The Earth pulls with about 60 newtons and the hand adds 20 more. Both push down, so the floor must push up with 80. If you chose 60, you forgot the hand. If you chose 40, you took the hand away instead of adding it.",
+   "outcome": 5,
+   "opts": [
+    "About 60 newtons",
+    "About 80 newtons",
+    "About 40 newtons"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A tray under a packet is tilted. Why does the scale under the packet show a smaller number?",
+   "why": "The Earth's pull and the packet's mass did not change. The surface now leans, so the push of the tray (the normal force) is smaller, and the grip along the tray holds the rest.",
+   "outcome": 4,
+   "opts": [
+    "The tray's push is smaller than the weight",
+    "The packet loses mass when it is tilted",
+    "Gravity pulls less on a slope"
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "The tray is tilted from 30 to 45 degrees. What happens to the push of the tray and to gravity along the tray?",
+   "why": "On a steeper slope less of gravity presses into the tray, while a larger part pulls along the tray. Gravity itself does not change.",
+   "outcome": 4,
+   "opts": [
+    "Both get smaller",
+    "The tray's push falls and the pull along it grows",
+    "The push stays the same and gravity gets weaker"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A rope pulls up with 20 newtons on a 6 kilogram box that stays on the floor. What does the floor push with?",
+   "why": "The rope helps the floor. The Earth pulls down with 60, the rope pulls up with 20, so the floor needs only 40. If you chose 80, you added the rope instead of taking it away.",
+   "outcome": 5,
+   "opts": [
+    "About 80 newtons",
+    "About 60 newtons",
+    "About 40 newtons"
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A 60 kilogram person stands on two feet and then on one foot. What changes?",
+   "why": "The person is still, so the floor must always push up with the weight, 600 newtons. On one foot the same push is on half the area, so the pressure doubles.",
+   "outcome": 6,
+   "opts": [
+    "The total push of the floor halves",
+    "The total push stays 600 newtons and the pressure doubles",
+    "The total push of the floor doubles"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A knife with a sharp edge cuts a tomato more easily than a blunt knife with the same push. Why?",
+   "why": "Pressure is force divided by area. A thin edge puts the same force on a tiny area. The force from your hand does not change.",
+   "outcome": 6,
+   "opts": [
+    "A sharp knife is pushed with a bigger force",
+    "A sharp knife weighs more",
+    "The same push is on a smaller area"
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A phone lies on a table. Its sensor reads about 9.8 upward. What do Newton's and Einstein's pictures agree on?",
+   "why": "Newton counts two forces, gravity and the table's push. Einstein drops gravity as a force. Both agree that the table pushes up, which is what the sensor feels.",
+   "outcome": 7,
+   "opts": [
+    "The table really pushes up on the phone",
+    "Gravity is a force in both pictures",
+    "The phone feels no force at all"
+   ],
+   "a": 0
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Naming and drawing the forces on a thing (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can name a force by its giver, tell the three kinds of force apart and draw a force diagram.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A bucket hangs still in a well on a rope. Who gives the force that holds the bucket up?",
+     "why": "The rope touches the bucket and pulls it. The well is not touching the bucket, and the bucket is the receiver, not the giver.",
+     "outcome": 0,
+     "opts": [
+      "The well",
+      "The rope",
+      "The bucket"
+     ],
+     "a": 1
+    },
+    {
+     "t": "forces",
+     "p": "A steel tumbler rests on a shelf. Show the forces on the tumbler.",
+     "obj": "a steel tumbler on a shelf",
+     "options": [
+      "pull of the Earth",
+      "normal force of the shelf",
+      "friction",
+      "push of a hand"
+     ],
+     "a": [
+      {
+       "name": "pull of the Earth",
+       "dir": "down",
+       "size": "equal"
+      },
+      {
+       "name": "normal force of the shelf",
+       "dir": "up",
+       "size": "equal"
+      }
+     ],
+     "why": "The Earth pulls the tumbler down. The shelf touches it and pushes up. Nothing slides and no hand touches it, so there is no friction and no push of a hand.",
+     "outcome": 1
+    },
+    {
+     "t": "forces",
+     "p": "A bunch of bananas hangs from a hook. Show the forces on the bananas.",
+     "obj": "a bunch of bananas on a hook",
+     "options": [
+      "pull of the Earth",
+      "pull of the hook",
+      "normal force of a table",
+      "friction"
+     ],
+     "a": [
+      {
+       "name": "pull of the Earth",
+       "dir": "down",
+       "size": "equal"
+      },
+      {
+       "name": "pull of the hook",
+       "dir": "up",
+       "size": "equal"
+      }
+     ],
+     "why": "The hook touches the bananas and pulls up. No table touches them, so there is no normal force.",
+     "outcome": 2
+    },
+    {
+     "t": "forces",
+     "p": "A trunk is pulled to the left by a flat rope at a steady pace. Show the forces on the trunk.",
+     "obj": "a trunk pulled left along a floor",
+     "options": [
+      "pull of the Earth",
+      "normal force of the floor",
+      "pull of the rope",
+      "friction of the floor",
+      "force of motion"
+     ],
+     "a": [
+      {
+       "name": "pull of the Earth",
+       "dir": "down",
+       "size": "equal"
+      },
+      {
+       "name": "normal force of the floor",
+       "dir": "up",
+       "size": "equal"
+      },
+      {
+       "name": "pull of the rope",
+       "dir": "left",
+       "size": "equal"
+      },
+      {
+       "name": "friction of the floor",
+       "dir": "right",
+       "size": "equal"
+      }
+     ],
+     "why": "The pace is steady, so the arrows balance both up and down and left and right. 'Force of motion' has no giver, so it is not a force.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "A sack of rice has a mass of 5 kilograms. The Earth pulls it with about ____ newtons.",
+     "a": [
+      "50"
+     ],
+     "why": "5 × 10 = 50. Each kilogram is pulled by about 10 newtons.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A ball thrown upward and now rising has a force arrow pointing up from the throw.",
+     "a": false,
+     "why": "False. The hand has let go, so the giver of that force has gone. Only the pull of the Earth acts, and the ball slows because of it.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each force to the scene that shows it.",
+     "pairs": [
+      [
+       "gravity",
+       "a mango falling from a branch"
+      ],
+      [
+       "normal force",
+       "a floor under a child's feet"
+      ],
+      [
+       "applied force",
+       "a hand pushing a door"
+      ],
+      [
+       "friction",
+       "a shoe gripping a path"
+      ]
+     ],
+     "a": "as given",
+     "why": "Gravity is the pull of the Earth. A normal force is the push of a surface. An applied force is given on purpose. Friction is the grip against sliding.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each arrow. Is it on the diagram of a book resting on a table?",
+     "cats": [
+      "On the book's diagram",
+      "Not on the book's diagram"
+     ],
+     "items": [
+      [
+       "the pull of the Earth on the book",
+       "On the book's diagram"
+      ],
+      [
+       "the push of the table on the book",
+       "On the book's diagram"
+      ],
+      [
+       "the push of the book on the table",
+       "Not on the book's diagram"
+      ],
+      [
+       "the pull of the Earth on the table",
+       "Not on the book's diagram"
+      ],
+      [
+       "a force of resting",
+       "Not on the book's diagram"
+      ]
+     ],
+     "a": "as given",
+     "why": "A diagram holds only forces on the book. The push of the book on the table acts on the table, and a force of resting has no giver.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Which way does a tilted tray push on a packet?",
+     "why": "A surface pushes at a right angle to itself. When the tray leans, so does its push. The push along the tray is friction.",
+     "outcome": 1,
+     "opts": [
+      "Straight up",
+      "Along the tray, up the slope",
+      "Straight out of the tray, at a right angle"
+     ],
+     "a": 2
+    },
+    {
+     "t": "count",
+     "p": "A 2 kilogram packet reads 1,740 grams on a tilted scale and 2,000 grams on the flat. How many grams short is it?",
+     "a": "260",
+     "why": "2,000 − 1,740 = 260 grams. The tilted scale shows its own top's push, which is about 87 in every 100 of the weight at 30 degrees.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these steps in order for finding every force on a thing.",
+     "a": [
+      "Draw the pull of the Earth",
+      "Go round the edge and stop at every touch",
+      "Ask if anything pulls from a distance",
+      "Say each giver and rub out any arrow with none"
+     ],
+     "why": "Gravity is always there, so it comes first. Touches come next. Then pulls from a distance, such as a magnet. The last check removes arrows that have no giver.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A mango rests on a plate. Name the force that stops it sinking through. Say its giver, receiver and direction.",
+     "lines": 2,
+     "a": "The push of the plate on the mango, or the normal force of the plate on the mango. The plate is the giver, the mango is the receiver, and it points straight up.",
+     "why": "A strong answer names the giver and the receiver and the direction, not only 'support'.",
+     "outcome": 0
+    },
+    {
+     "t": "draw",
+     "p": "Draw a force diagram for a 200 gram book on a shelf. The weight is about 2 newtons. Label each arrow.",
+     "a": "A box drawn alone. An arrow down labelled 'pull of the Earth on the book, 2 newtons'. An arrow up of the same length labelled 'push of the shelf on the book, 2 newtons'.",
+     "why": "Two arrows of the same length show a balance. Both arrows are labelled with a giver and a size.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Is the normal force a real force?",
+     "views": [
+      {
+       "who": "A builder (an imagined view)",
+       "says": "Yes. I feel the floor push on my feet, and I can measure it with a scale."
+      },
+      {
+       "who": "A physicist (an imagined view)",
+       "says": "It is real, but it is made of countless tiny pushes between atoms. It is not one of nature's basic forces."
+      }
+     ],
+     "ask": "Which view do you find more useful? Can both be right?",
+     "a": "Answers vary. A strong answer says both views describe the same push. One is useful for building and the other asks what the push is made of. The answer does not need to choose one.",
+     "why": "The scale measures a real push. Physicists also ask what causes it. Both ways of seeing it are true at different sizes.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A table pushes up on a book with exactly as much force as needed. Which statement is plain and true?",
+     "why": "A table does not decide anything. It squeezes a little, and the squeeze pushes back more as it grows, until the forces balance.",
+     "outcome": 1,
+     "opts": [
+      "The table squeezes a tiny bit until its push balances the pull",
+      "The table works out the force it needs",
+      "The table pushes harder when it wants to"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Slopes, hands, lifts and pressure (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet checks that you can say how a hand, a slope or a lift changes the normal force, and that you can use pressure.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A packet rests on a tray. At which tilt does the scale under it show the smallest reading?",
+     "why": "The steeper the tray, the smaller the normal force. At 60 degrees it is half the weight.",
+     "outcome": 4,
+     "opts": [
+      "15 degrees",
+      "30 degrees",
+      "60 degrees"
+     ],
+     "a": 2
+    },
+    {
+     "t": "fill",
+     "p": "A 1 kilogram packet weighs about 10 newtons. On a 60 degree slope the normal force is ____ newtons.",
+     "a": [
+      "5"
+     ],
+     "why": "At 60 degrees the normal force is exactly half the weight, so 10 ÷ 2 = 5.",
+     "outcome": 4
+    },
+    {
+     "t": "forces",
+     "p": "A box on the floor is pressed down by a hand and does not move. Show the forces on the box.",
+     "obj": "a box on the floor with a hand pressing down",
+     "options": [
+      "pull of the Earth",
+      "push of the hand",
+      "normal force of the floor",
+      "friction"
+     ],
+     "a": [
+      {
+       "name": "pull of the Earth",
+       "dir": "down",
+       "size": "smaller"
+      },
+      {
+       "name": "push of the hand",
+       "dir": "down",
+       "size": "smaller"
+      },
+      {
+       "name": "normal force of the floor",
+       "dir": "up",
+       "size": "bigger"
+      }
+     ],
+     "why": "Two forces push down, so the floor must push up with both of them added. There is no sideways push, so there is no friction.",
+     "outcome": 5
+    },
+    {
+     "t": "forces",
+     "p": "A magnet sticker rests on a fridge door that is on its right. Show the forces on the sticker.",
+     "obj": "a magnet sticker on a fridge door on its right",
+     "options": [
+      "pull of the Earth",
+      "friction of the door",
+      "magnetic pull of the door",
+      "normal force of the door"
+     ],
+     "a": [
+      {
+       "name": "pull of the Earth",
+       "dir": "down",
+       "size": "equal"
+      },
+      {
+       "name": "friction of the door",
+       "dir": "up",
+       "size": "equal"
+      },
+      {
+       "name": "magnetic pull of the door",
+       "dir": "right",
+       "size": "equal"
+      },
+      {
+       "name": "normal force of the door",
+       "dir": "left",
+       "size": "equal"
+      }
+     ],
+     "why": "The door pulls the sticker with magnetism towards itself and pushes it away with a normal force. Friction holds it from sliding down.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A child of 40 kilograms stands on a scale in a lift that starts to go up. What does the scale show?",
+     "why": "To speed up, the child needs an upward push from the floor that is bigger than the weight. The scale reads that push.",
+     "outcome": 5,
+     "opts": [
+      "More than 40 kilograms",
+      "Exactly 40 kilograms",
+      "Less than 40 kilograms"
+     ],
+     "a": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A person standing on one foot is pushed up by the floor with a larger total force than on two feet.",
+     "a": false,
+     "why": "False. The person is still, so the floor's total push equals the weight in both cases. On one foot the same push is on a smaller area, so the pressure is larger.",
+     "outcome": 6
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of the pressure under them, least to most, for the same push of 20 newtons.",
+     "a": [
+      "The flat of a hand, about 100 square centimetres",
+      "A fingertip, about 1 square centimetre",
+      "The point of a drawing pin, about 0.01 square centimetre"
+     ],
+     "why": "Pressure is force divided by area. The smaller the area, the larger the pressure, so the pin point is greatest.",
+     "outcome": 6
+    },
+    {
+     "t": "match",
+     "p": "Match each situation to what the floor's or surface's push is like.",
+     "pairs": [
+      [
+       "a packet on a 30 degree tray",
+       "about 87 parts in every 100 of the weight"
+      ],
+      [
+       "a child in a lift speeding up",
+       "more than the weight"
+      ],
+      [
+       "a child in a lift at a steady speed",
+       "equal to the weight"
+      ],
+      [
+       "a box lifted a little by a rope",
+       "less than the weight"
+      ]
+     ],
+     "a": "as given",
+     "why": "The surface pushes with whatever balances the other forces. A tilt and a lifting rope make it smaller. A hand pressing down or a lift speeding up make it larger.",
+     "outcome": 5
+    },
+    {
+     "t": "sort",
+     "p": "Does each make the normal force bigger or smaller than the weight?",
+     "cats": [
+      "Bigger than the weight",
+      "Smaller than the weight"
+     ],
+     "items": [
+      [
+       "a hand pressing down on a box",
+       "Bigger than the weight"
+      ],
+      [
+       "a rope lifting the box a little",
+       "Smaller than the weight"
+      ],
+      [
+       "a tray tilted to 30 degrees",
+       "Smaller than the weight"
+      ],
+      [
+       "a lift starting upward, with a child on its floor",
+       "Bigger than the weight"
+      ],
+      [
+       "a kite string pulling a flier's hands upward",
+       "Smaller than the weight"
+      ]
+     ],
+     "a": "as given",
+     "why": "The normal force is whatever it must be to balance everything else. Pressing down or speeding up raises it, and lifting or tilting lowers it.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Selvi lifts the rope of a pulled sled so that it slants steeper. What happens to the normal force and to friction? Why?",
+     "lines": 3,
+     "a": "The normal force gets smaller, because more of her pull lifts the sled. Friction gets smaller, because it depends on how hard the surfaces are pressed together.",
+     "why": "A strong answer links the lifting part of the pull to a smaller normal force and a smaller friction.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw the force diagram of a packet resting on a slope. Draw and label three arrows.",
+     "a": "A box on a tilted line. An arrow straight down labelled pull of the Earth. An arrow at a right angle out of the slope labelled normal force of the slope. An arrow along the slope, pointing up it, labelled friction.",
+     "why": "The three arrows balance. The normal force leans with the slope, and friction holds back the part of gravity along the slope.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Newton and Einstein draw different pictures of a book on a table. Both give the right scale reading.",
+     "views": [
+      {
+       "who": "A physicist using Newton's picture (an imagined view)",
+       "says": "The book has two forces on it, gravity and the table's push. The two balance."
+      },
+      {
+       "who": "A physicist using Einstein's picture (an imagined view)",
+       "says": "Gravity is not a force. The table pushes the book off its free fall, and that push is what we call weight."
+      }
+     ],
+     "ask": "Which picture would you use to design a ramp, and why? Does it matter?",
+     "a": "Answers vary. A strong answer says both give the same reading, so either works for a ramp, and Newton's is simpler. The difference matters for orbits and for deeper questions about what gravity is.",
+     "why": "Two pictures can both give the right answers. Science keeps the simpler one for everyday work and keeps asking which is nearer the truth.",
+     "outcome": 7
+    },
+    {
+     "t": "count",
+     "p": "A tray is raised to half its length. The scale reads 87 parts in 100 of the flat 500 grams. How many grams?",
+     "a": "435",
+     "why": "500 × 87 ÷ 100 = 435. The exact figure is about 433, which is close.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A heavy cupboard is standing on its four legs. Which change lowers the pressure under its legs without changing its weight?",
+     "why": "Pressure is force divided by area. Wide blocks spread the same weight over a bigger area.",
+     "outcome": 6,
+     "opts": [
+      "Put a heavier cupboard in the room",
+      "Make the legs thinner",
+      "Put wide wooden blocks under the legs"
+     ],
+     "a": 2
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out: weight of a mango, push of a table, friction of a floor, mass of a mango.",
+     "a": "The mass of a mango. Mass is how much stuff something has and is measured in kilograms. The other three are forces, measured in newtons.",
+     "why": "Weight, the push of a table and friction are all pushes or pulls. Mass is an amount, not a push or pull.",
+     "outcome": 1
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Unequal arrows, living bodies and two pictures of gravity (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "context": "This sheet checks that you can use force diagrams in harder places, and that you can say what is still open about gravity.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A scale under a packet reads 600 grams on a tilted tray and 1,000 grams on the flat. What is the tilt?",
+     "why": "At 45 degrees the reading is about 71 in 100 and at 60 degrees it is 50. A reading of 60 in 100 sits between them.",
+     "outcome": 4,
+     "opts": [
+      "Between 45 and 60 degrees",
+      "Between 15 and 30 degrees",
+      "Less than 10 degrees"
+     ],
+     "a": 0
+    },
+    {
+     "t": "fill",
+     "p": "At 30 degrees, the part of gravity pulling a packet along the slope is ____ parts in every 100 of the weight.",
+     "a": [
+      "50"
+     ],
+     "why": "At 30 degrees the part along the slope is half the weight, and the part into the slope is about 87 in 100.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A packet pressed against a vertical wall by nothing at all is held up by the normal force of the wall.",
+     "a": false,
+     "why": "False. The normal force of a wall points sideways, out of the wall. It cannot hold the packet up. Friction or a hand would be needed.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A 50 kilogram person's scale reads 550 newtons for a moment in a lift. What is the lift doing?",
+     "why": "The weight is 500 newtons. The floor pushes with more than that, so the person's motion is changing upward. A steady speed would read 500. A lift slowing while going down would also read more than 500, but this is the usual case.",
+     "outcome": 4,
+     "opts": [
+      "Starting to go down",
+      "Moving up at a steady speed",
+      "Starting to go up"
+     ],
+     "a": 2
+    },
+    {
+     "t": "forces",
+     "p": "A ladder leans on a smooth wall on its right and stands on a rough floor. Show the forces on the ladder.",
+     "obj": "a ladder leaning against a smooth wall on its right",
+     "options": [
+      "pull of the Earth",
+      "normal force of the floor",
+      "friction of the floor",
+      "normal force of the wall",
+      "force of leaning"
+     ],
+     "a": [
+      {
+       "name": "pull of the Earth",
+       "dir": "down",
+       "size": "equal"
+      },
+      {
+       "name": "normal force of the floor",
+       "dir": "up",
+       "size": "equal"
+      },
+      {
+       "name": "friction of the floor",
+       "dir": "right",
+       "size": "equal"
+      },
+      {
+       "name": "normal force of the wall",
+       "dir": "left",
+       "size": "equal"
+      }
+     ],
+     "why": "The wall pushes the ladder to the left, so the floor's friction must push it to the right. The floor's normal force holds up the weight. 'Force of leaning' has no giver.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of the pressure under them, least to most.",
+     "a": [
+      "A 30 kilogram child standing on both flat feet",
+      "An elephant of 4,000 kilograms on four feet",
+      "A 30 kilogram child on the toes of one foot"
+     ],
+     "why": "The child on both feet has about 1.5 newtons on each square centimetre. The elephant has about 8. The child on tiptoe has about 15.",
+     "outcome": 6
+    },
+    {
+     "t": "match",
+     "p": "Match each scene to what the floor's push is like.",
+     "pairs": [
+      [
+       "a lift speeding up upward",
+       "more than the weight"
+      ],
+      [
+       "a lift moving at a steady speed",
+       "equal to the weight"
+      ],
+      [
+       "a lift slowing near the top",
+       "less than the weight"
+      ],
+      [
+       "an astronaut in orbit",
+       "no floor push, so no weight is felt"
+      ]
+     ],
+     "a": "as given",
+     "why": "Whenever the push of the floor is more than the weight, you feel heavier, and less, you feel lighter. In free fall there is no push at all.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A potted tree held by a stake grows a thinner trunk than a tree that sways in wind. What does this match?",
+     "why": "The swaying tree grows thicker where the loads are. This matches bone growing denser where it is loaded.",
+     "outcome": 7,
+     "opts": [
+      "Living bodies grow stronger where they are pushed and loaded",
+      "Plants grow best when nothing disturbs them",
+      "Thin trunks are always weaker in the wind"
+     ],
+     "a": 0
+    },
+    {
+     "t": "sort",
+     "p": "Does each belong to Newton's picture or Einstein's picture of a book on a table?",
+     "cats": [
+      "Newton's picture",
+      "Einstein's picture"
+     ],
+     "items": [
+      [
+       "gravity is a force that pulls the book down",
+       "Newton's picture"
+      ],
+      [
+       "a freely falling person feels no weight",
+       "Einstein's picture"
+      ],
+      [
+       "the table's push is the only force on the book",
+       "Einstein's picture"
+      ],
+      [
+       "two forces on the book balance",
+       "Newton's picture"
+      ],
+      [
+       "mass bends space and time",
+       "Einstein's picture"
+      ]
+     ],
+     "a": "as given",
+     "why": "Newton counts gravity as a force. Einstein says the book is held off its free fall by the table, and that push is the only force.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Explain, with a made-up example, how a force diagram of a still thing can tell you a force that nobody measured.",
+     "lines": 3,
+     "a": "A 3 kilogram pot rests on a shelf. The Earth pulls with 30 newtons. The pot is still, so the shelf must push up with 30 newtons, though nobody measured it.",
+     "why": "A strong answer says the arrows balance because the thing is still, then finds the missing force by subtraction or equality.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw the force diagram of a child just starting to go up in a lift. Make the arrows the right lengths.",
+     "a": "A box, a short arrow down labelled pull of the Earth, and a longer arrow up labelled normal force of the lift floor.",
+     "why": "The floor pushes harder than the Earth pulls, so the child's motion changes upward.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Is the single normal-force arrow real, or a useful story?",
+     "views": [
+      {
+       "who": "A teacher (an imagined view)",
+       "says": "It is real. The scale measures it, and it is the sum of real pushes."
+      },
+      {
+       "who": "An atomic physicist (an imagined view)",
+       "says": "It is a summary of billions of tiny pushes between electrons. The arrow is a good way to talk, but the reality is the tiny pushes."
+      }
+     ],
+     "ask": "Which would you choose, and what would you test?",
+     "a": "Answers vary. A strong answer says the arrow stands for something real. Scientists use the arrow for the everyday size and the tiny pushes for the inside view.",
+     "why": "Both views describe the same push. One tells how big it is. The other tells what it is made of.",
+     "outcome": 7
+    },
+    {
+     "t": "count",
+     "p": "A 60 kilogram adult stands on two flat feet covering about 400 square centimetres. How many newtons are on each square centimetre?",
+     "a": "1.5",
+     "why": "The weight is 600 newtons. 600 ÷ 400 = 1.5.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "When does a tall cupboard start to tip?",
+     "why": "The floor can push only where the cupboard touches it. When the line from the centre of gravity leaves the base, the floor's push cannot get under it.",
+     "outcome": 1,
+     "opts": [
+      "When it weighs more than the floor",
+      "The line from its centre of gravity leaves its base",
+      "When the push of the floor becomes zero everywhere"
+     ],
+     "a": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "The normal force on a thing can be bigger than the thing's weight.",
+     "a": true,
+     "why": "True. A hand pressing down or a lift speeding up makes the floor's push larger than the weight.",
+     "outcome": 5
+    }
+   ]
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A tray is 40 centimetres long. One end is raised 10, 20 or 30 centimetres. Draw each as a right-angled triangle, with the tray as the long side. The flat side of the triangle is the length of the tray's footprint on the table. Work out the flat side with the rule: flat side × flat side = tray × tray − raised height × raised height. Then divide the flat side by 40. Compare the three answers with 97, 87 and 66.",
+   "answer": "The flat sides are about 38.7, 34.6 and 26.5 centimetres. Divided by 40 they give about 0.97, 0.87 and 0.66, so 97, 87 and 66 parts in every 100.",
+   "explain": "10: 1,600 − 100 = 1,500, and the square root is 38.7. 38.7 ÷ 40 = 0.97. 20: 1,600 − 400 = 1,200, root 34.6, 34.6 ÷ 40 = 0.87. 30: 1,600 − 900 = 700, root 26.5, 26.5 ÷ 40 = 0.66. The normal force is this fraction of the weight.",
+   "math_unit": "math.geometry.right-angled-triangles.L5",
+   "how": "e1",
+   "context": "This problem works out the lesson's three readings from the shape of the tilted tray.",
+   "why_maths": "The scale's reading comes from the shape of a right-angled triangle. The same sum can predict the reading at any tilt."
+  },
+  {
+   "problem": "A 45 kilogram girl has about 250 square centimetres of sole under both feet and about 25 square centimetres under the toes of one foot. Find the pressure in each case, in newtons on each square centimetre, and say how many times greater the second is.",
+   "answer": "1.8 newtons on each square centimetre on two feet, and 18 on the toes of one foot. The second is 10 times greater.",
+   "explain": "The weight is 45 × 10 = 450 newtons. 450 ÷ 250 = 1.8. 450 ÷ 25 = 18. 18 ÷ 1.8 = 10.",
+   "math_unit": "math.division.division-facts.L5",
+   "how": "a3",
+   "context": "This problem shows how a tenth of the area makes ten times the pressure.",
+   "why_maths": "Pressure is a division. It shows that the same force can be gentle or harsh depending on the area."
+  },
+  {
+   "problem": "A packet weighs 10 newtons on a slope of 30 degrees. The normal force is about 8.7 newtons and the part of gravity along the slope is 5 newtons. Check that 8.7 and 5 fit with 10 by using the rule: 8.7 × 8.7 + 5 × 5 should be about 10 × 10.",
+   "answer": "8.7 × 8.7 = 75.7 and 5 × 5 = 25, together 100.7, close to 100.",
+   "explain": "75.7 + 25 = 100.7, and 10 × 10 = 100. They agree within the rounding of 8.7. This shows that the two parts of gravity make a right-angled triangle with the weight as the long side.",
+   "math_unit": "math.geometry.right-angled-triangles.L5",
+   "context": "This problem checks that the two parts of gravity on a slope add up to the whole weight.",
+   "why_maths": "The two parts of a force at a right angle are joined by the same rule that gives the sides of a right-angled triangle."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "In 'the push of the floor on your feet', who is the giver?",
+   "a": "The floor."
+  },
+  {
+   "q": "A 3 kilogram bag is pulled by the Earth with about how many newtons?",
+   "a": "About 30 newtons. 3 × 10 = 30."
+  },
+  {
+   "q": "Which way does the normal force of a wall point?",
+   "a": "Sideways, straight out of the wall."
+  },
+  {
+   "q": "Does a coin sliding across a table have a forward force on it?",
+   "a": "No. Nothing is pushing it forward now, so it has no forward force."
+  },
+  {
+   "q": "What do we call force divided by area?",
+   "a": "Pressure."
+  },
+  {
+   "q": "What does a kitchen scale measure?",
+   "a": "How hard its own top pushes on the thing placed on it."
+  }
+ ],
+ "ask_kids": [
+  "Lean on a wall with both hands. Which way does the wall push on your hands? Which way does the floor push on your feet?",
+  "Pick up your bag. What are all the forces on the bag? Who gives each one?",
+  "Look at a ramp or a slope near you. Do you think the ground pushes harder or softer on you there than on a flat floor? Why?",
+  "Why do you think elephants have wide, round feet and not thin ones?",
+  "When you go up in a lift, do you feel heavier or lighter at the start? What about at the end?",
+  "Can anything be drawn alone on a page? Every arrow needs a giver. Who or what are the givers for your own arrows?"
+ ],
+ "spotted": [
+  {
+   "text": "Look at the ramp at your building's entrance, a hospital or a railway station. Notice how gentle it is compared with a staircase. The ramp holds up almost all of a wheelchair's weight and asks very little of friction.",
+   "art": "A gentle ramp beside a short flight of steps at a station entrance, with a wheelchair at the bottom."
+  },
+  {
+   "text": "At a vegetable shop, notice where the digital scale sits. If it is on a crate that leans, ask the shopkeeper to level it. Notice the reading change when it is tilted.",
+   "art": "A vegetable seller's digital scale on a slightly tilted crate, with a level line drawn beside it."
+  },
+  {
+   "text": "In a lift in a mall or a block of flats, notice the first second of going up and the last second of stopping. Notice that you feel heavier at the start and lighter at the end.",
+   "art": "A child standing in a lift with an arrow up at the start of the ride."
+  },
+  {
+   "text": "Look at footprints in damp sand or soft soil. Notice that the deepest part is under the heel or the toes. Where the foot presses harder on each square centimetre, the print is deeper.",
+   "art": "A line of footprints in wet sand with the heels and toes darker and deeper."
+  },
+  {
+   "text": "On a bus that goes round a hill road, watch how the passengers lean. Notice the push of the seat's side or the window on a person's shoulder.",
+   "art": "A bus on a winding hill road with passengers leaning towards the window."
+  }
+ ],
+ "applications": [
+  "Ramps for wheelchairs, prams and trolleys in India are built to rise no more than about 1 metre in 12. On so gentle a slope the surface still holds up nearly all of the weight, and friction needs to hold very little.",
+  "A sharp knife, a needle and a drawing pin all put a push on a very small area, so the pressure is large. A cook in a kitchen sharpens a knife so that the same hand pressure cuts more easily.",
+  "Buildings stand on wide footings of concrete under every wall. The footings spread the weight of the building over a bigger area of soil, so the pressure on the soil is low.",
+  "Weighbridges for lorries in India use load cells under a platform. Each load cell measures the push of the ground that holds the lorry up, and the total gives the lorry's weight.",
+  "Astronauts on the International Space Station exercise about two hours a day with springs and straps. This gives their bones and muscles a push like the push of a floor.",
+  "Hill farmers terrace steep slopes into flat steps, as in the tea gardens of Munnar and the rice fields of Nagaland. Soil and water are then held by the ground and not pulled downhill."
+ ],
+ "jokes": [
+  {
+   "j": "What is normal about a normal force?",
+   "a": "Nothing. It just comes out at a right angle to everything else."
+  },
+  {
+   "j": "What do you call a picture of a mango on a plate with all its forces drawn?",
+   "a": "A still life, with arrows."
+  },
+  {
+   "j": "A boy asked his friend to stand on one toe for a whole minute. What did she say?",
+   "a": "'Under this pressure? No way.'"
+  },
+  {
+   "j": "What did the teacher say to the student who drew the Earth's pull pointing up?",
+   "a": "'That is upside-down thinking.'"
+  },
+  {
+   "j": "Why is a drawing pin a good maths student?",
+   "a": "It always gets to the point."
+  },
+  {
+   "j": "Why did the child love the first second of a lift going down?",
+   "a": "She felt lighter without losing a single gram."
+  },
+  {
+   "j": "What do a tipping cupboard and a bad excuse have in common?",
+   "a": "Neither has a base to stand on."
+  },
+  {
+   "j": "A shopkeeper's scale shows 970 grams on a slope and 1,000 on the flat. Is it telling a lie?",
+   "a": "No. It tells exactly how hard its own top is pushed. We only asked the wrong question."
+  }
+ ],
+ "videos": [
+  {
+   "title": "Normal force explained with force diagrams",
+   "channel": "to be found",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see free-body force diagrams drawn for a box on a table and on a slope.",
+   "check": "No video id has been found yet. A parent should search for a short video on free-body diagrams and the normal force, and preview it first."
+  },
+  {
+   "title": "Why astronauts' bones get weaker in space",
+   "channel": "to be found",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how the push of a floor, and the lack of it, changes bones.",
+   "check": "No video id has been found yet. A parent should search for a short video on bone loss in space and preview it for accuracy."
+  },
+  {
+   "title": "Einstein's picture of gravity and free fall",
+   "channel": "to be found",
+   "mins": 10,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the idea that a freely falling person feels no weight.",
+   "check": "No video id has been found yet. A parent should search for a short explainer on the equivalence of free fall and weightlessness and preview it first."
+  }
+ ],
+ "links": [],
+ "buy": [
+  {
+   "id": "b-kitchen-scale",
+   "item": "A digital kitchen scale that shows grams",
+   "kind": "tool",
+   "why": "The main investigation and the press-and-lift experiment need a scale that shows grams. About ₹300 to ₹600.",
+   "url": "https://www.amazon.in/s?k=digital+kitchen+scale",
+   "used_in": [
+    "e1",
+    "e2",
+    "a2"
+   ],
+   "plan": "Borrow one from a neighbour or a grocer. With no scale, use a thick kitchen sponge under the packet and measure how far it is squashed with a ruler. This shows only which way the change goes."
+  },
+  {
+   "id": "b-packet",
+   "item": "A sealed packet of 500 grams of sugar, rice or atta",
+   "kind": "material",
+   "why": "A packet is steady and does not spill. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=sugar+500+g",
+   "used_in": [
+    "e1",
+    "e2",
+    "ch1"
+   ],
+   "plan": "Weigh 500 grams of rice into a strong zip bag and tape it closed."
+  },
+  {
+   "id": "b-nonslip",
+   "item": "A non-slip shelf liner or mat",
+   "kind": "material",
+   "why": "The scale and the packet must not slide at a tilt. About ₹100 to ₹200 for a roll.",
+   "url": "https://www.amazon.in/s?k=non+slip+shelf+liner",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use a damp cloth, or the rubber sole cut from an old chappal."
+  },
+  {
+   "id": "b-masking-tape",
+   "item": "Masking tape, one roll",
+   "kind": "tool",
+   "why": "To make a stop at the low end of the tray and a loop of sticky tape under the packet. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=masking+tape",
+   "used_in": [
+    "e1",
+    "e2",
+    "p1"
+   ],
+   "plan": "Use any sticky tape, or a few rubber bands."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler with millimetres",
+   "kind": "tool",
+   "why": "To measure the height of the raised end and the depth of dents. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=30+cm+ruler",
+   "used_in": [
+    "e1",
+    "a2",
+    "ch1"
+   ],
+   "plan": "Mark a strip of paper in centimetres using another ruler."
+  },
+  {
+   "id": "b-tape",
+   "item": "A measuring tape of 3 metres",
+   "kind": "tool",
+   "why": "To measure the slopes in the project. About ₹30 to ₹100.",
+   "url": "https://www.amazon.in/s?k=measuring+tape+3+metre",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Use a ruler and count how many rulers' lengths a slope is."
+  },
+  {
+   "id": "b-squared-paper",
+   "item": "Squared paper with 1 centimetre squares",
+   "kind": "material",
+   "why": "To trace your foot and count the squares. About ₹30 to ₹60 for a pad.",
+   "url": "https://www.amazon.in/s?k=graph+paper+1+cm",
+   "used_in": [
+    "a3"
+   ],
+   "plan": "Draw a grid of 1 centimetre squares on plain paper with a ruler."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game cards and the three worksheets",
+   "kind": "printing",
+   "why": "The game needs 12 cards and a score sheet, and each worksheet is a page or two. About ₹10 to ₹40 at a print shop.",
+   "url": "https://www.amazon.in/s?k=printer+paper+a4",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the cards by hand onto cut paper, and write the worksheet answers in a notebook."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.forces.L5",
+  "title": "Name the Force, Draw the Arrow",
+  "note": "Topic-level song"
+ },
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "a1",
+   "a2",
+   "a3",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

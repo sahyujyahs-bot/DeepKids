@@ -683,7 +683,2325 @@
    "Dengue and malaria mosquito biting hours. Parijat and rain tree behaviour."
   ],
   "flashcard_words": [
-   "rhythm", "circadian rhythm", "body clock", "cell", "gene", "DNA", "protein", "neuron", "suprachiasmatic nucleus (SCN)", "hormone", "retina", "rods and cones", "melanopsin", "lux", "melatonin", "pineal gland", "adenosine", "sleep pressure", "caffeine", "chronotype", "jet lag", "shift work", "light pollution", "hatchling", "migrate", "hippocampus", "memory consolidation", "replay", "slow waves", "skill memory", "cyanobacteria", "plankton", "consciousness", "turiya"
+   "rhythm",
+   "circadian rhythm",
+   "body clock",
+   "cell",
+   "gene",
+   "DNA",
+   "protein",
+   "neuron",
+   "suprachiasmatic nucleus (SCN)",
+   "hormone",
+   "retina",
+   "rods and cones",
+   "melanopsin",
+   "lux",
+   "melatonin",
+   "pineal gland",
+   "adenosine",
+   "sleep pressure",
+   "caffeine",
+   "chronotype",
+   "jet lag",
+   "shift work",
+   "light pollution",
+   "hatchling",
+   "migrate",
+   "hippocampus",
+   "memory consolidation",
+   "replay",
+   "slow waves",
+   "skill memory",
+   "cyanobacteria",
+   "plankton",
+   "consciousness",
+   "turiya"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Rhythm",
+   "meaning": "A change that repeats in the same pattern again and again.",
+   "example": "A drum beat, the tide and your own heartbeat are all rhythms.",
+   "art": "A drum, a tide line and a heartbeat trace drawn side by side."
+  },
+  {
+   "term": "Circadian rhythm",
+   "meaning": "A change inside a living being that repeats about once every 24 hours.",
+   "example": "Your body temperature falls in the last hours of the night and rises by early evening.",
+   "art": "A temperature curve that dips at night and peaks in the evening."
+  },
+  {
+   "term": "Body clock",
+   "meaning": "The working part inside a living being that keeps a rhythm of about 24 hours going.",
+   "example": "A touch-me-not plant in a dark cupboard still opens her leaves each morning.",
+   "art": "A small clock face drawn inside a plant leaf."
+  },
+  {
+   "term": "Cell",
+   "meaning": "The smallest unit of a living body that does the work of life.",
+   "example": "Skin, liver and brain are all made of cells, and almost every one holds a clock.",
+   "art": "Many small round cells, one enlarged with a clock face inside."
+  },
+  {
+   "term": "DNA",
+   "meaning": "The long molecule inside a cell that holds the instructions for building proteins.",
+   "example": "One stretch of the DNA in a fly's cells holds the period gene.",
+   "art": "A twisted ladder with one short stretch coloured."
+  },
+  {
+   "term": "Gene",
+   "meaning": "A stretch of DNA that carries the instructions for making one protein.",
+   "example": "The period gene carries the instructions for one clock protein.",
+   "art": "A short coloured stretch of a DNA ladder labelled gene."
+  },
+  {
+   "term": "Protein",
+   "meaning": "A molecule that does a job in a cell.",
+   "example": "A clock protein builds up in the cell through the day and then switches its own gene off.",
+   "art": "A bead-like chain folded into a shape."
+  },
+  {
+   "term": "Neuron",
+   "meaning": "A nerve cell, which sends signals.",
+   "example": "The master clock is made of about 20,000 neurons.",
+   "art": "A neuron with branches and a long tail."
+  },
+  {
+   "term": "Suprachiasmatic nucleus (SCN)",
+   "meaning": "The tiny cluster of neurons in the brain that keeps the body's cell clocks in step.",
+   "example": "Rats with a damaged SCN lost their daily rhythm of sleep and running.",
+   "art": "A brain cut in half with a small rice-grain-sized spot above the eyes' nerves."
+  },
+  {
+   "term": "Hormone",
+   "meaning": "A chemical message made in one part of the body and carried in the blood to other parts.",
+   "example": "Melatonin is a hormone that tells the body it is night.",
+   "art": "A tiny gland sending dots along a blood vessel."
+  },
+  {
+   "term": "Retina",
+   "meaning": "The layer at the back of the eye that catches light.",
+   "example": "The retina holds rods, cones and the cells that measure how bright the day is.",
+   "art": "A cross-section of an eye with the back layer coloured."
+  },
+  {
+   "term": "Rods and cones",
+   "meaning": "The retina cells that make pictures: rods for dim light and cones for colour and detail.",
+   "example": "You use your cones to see the colours of a rangoli.",
+   "art": "A retina with rod and cone shapes in two colours."
+  },
+  {
+   "term": "Melanopsin",
+   "meaning": "A light-catching molecule in a few cells of the retina that measure how bright the world is.",
+   "example": "Some people who cannot see pictures still set their clock by light through melanopsin cells.",
+   "art": "A single retina cell with a sun symbol and a line to the brain."
+  },
+  {
+   "term": "Lux",
+   "meaning": "A unit for how bright light is.",
+   "example": "Sunlight is thousands of lux and a dim bedroom lamp is only a few tens.",
+   "art": "A scale with a Sun, a cloud, a room lamp and a candle."
+  },
+  {
+   "term": "Melatonin",
+   "meaning": "A hormone made at night that tells the body's cells it is dark.",
+   "example": "Bright light at night lowers a person's melatonin within minutes.",
+   "art": "A graph that rises in the evening and falls by morning."
+  },
+  {
+   "term": "Pineal gland",
+   "meaning": "A pea-sized gland in the middle of the brain that releases melatonin in the dark.",
+   "example": "The pineal gland starts releasing melatonin about two hours before a usual bedtime.",
+   "art": "A head in outline with a small pea shape marked in the middle."
+  },
+  {
+   "term": "Adenosine",
+   "meaning": "A substance that collects in the brain the longer a person is awake.",
+   "example": "After a whole day awake, more adenosine has collected, so sleep feels needed.",
+   "art": "A bucket slowly filling with dots through the day."
+  },
+  {
+   "term": "Sleep pressure",
+   "meaning": "The need for sleep that builds up with every hour awake and drains away in sleep.",
+   "example": "A long afternoon nap lowers sleep pressure, so bedtime sleep can come slowly.",
+   "art": "A bucket filling by day and emptying by night."
+  },
+  {
+   "term": "Caffeine",
+   "meaning": "A chemical in tea and coffee that fits where adenosine should fit on neurons.",
+   "example": "Tea makes many people feel less sleepy for a few hours.",
+   "art": "A key shape blocking a lock shape on a neuron."
+  },
+  {
+   "term": "Chronotype",
+   "meaning": "The time of day a person's body clock prefers for sleeping and waking.",
+   "example": "A lark wakes early and bright. An owl is at their best late in the evening.",
+   "art": "Two people, one with a sunrise and one with a moon above them."
+  },
+  {
+   "term": "Jet lag",
+   "meaning": "The tired, out-of-step feeling when the body clock is set to one time and the day around runs at another.",
+   "example": "After a flight from Chennai to London, a traveller is hungry at midnight.",
+   "art": "A traveller with two clocks showing different times."
+  },
+  {
+   "term": "Shift work",
+   "meaning": "Work done at hours when most people sleep, such as through the night.",
+   "example": "Nurses, bakers and security guards often work night shifts.",
+   "art": "A nurse walking down a lit ward corridor at night."
+  },
+  {
+   "term": "Light pollution",
+   "meaning": "Light from lamps that spills into places and hours that used to be dark.",
+   "example": "Street lamps behind a beach can lead turtle hatchlings away from the sea.",
+   "art": "A glowing street lamp behind a dark beach."
+  },
+  {
+   "term": "Hatchling",
+   "meaning": "A young animal who has just come out of an egg.",
+   "example": "Olive ridley hatchlings crawl from the sand towards the sea at night.",
+   "art": "A tiny turtle on sand crawling to waves."
+  },
+  {
+   "term": "Migrate",
+   "meaning": "To travel a long way each year and then return.",
+   "example": "Many birds migrate at night and can be drawn off course by lit towers.",
+   "art": "Birds in a line crossing a night sky over a lit tower."
+  },
+  {
+   "term": "Hippocampus",
+   "meaning": "A curved part deep in the brain needed for making new memories of places and events.",
+   "example": "A rat's hippocampus fires in a set order as she runs a track.",
+   "art": "A brain cutaway with a curved seahorse-shaped part."
+  },
+  {
+   "term": "Memory consolidation",
+   "meaning": "The slow change that turns a fresh, easily lost memory into one that lasts.",
+   "example": "Word pairs learned in the evening are usually kept better after a night's sleep.",
+   "art": "A fragile sketch turning slowly into a firm drawing."
+  },
+  {
+   "term": "Replay",
+   "meaning": "The firing again, during sleep, of the same neurons in the same order as during something done awake.",
+   "example": "A sleeping rat's neurons fire in the order of the track she ran.",
+   "art": "Dots lighting in order along a track, once slowly and once fast."
+  },
+  {
+   "term": "Slow waves",
+   "meaning": "Large, slow sweeps of brain activity that cross the brain about once a second in deep sleep.",
+   "example": "Replay rides on the slow waves of deep sleep.",
+   "art": "A long slow wave line over a sleeping head."
+  },
+  {
+   "term": "Skill memory",
+   "meaning": "A memory of how to do something, such as tying a knot or playing a tune.",
+   "example": "Zebra finch neurons fire in the pattern of their song while the bird sleeps.",
+   "art": "Fingers tapping a pattern of keys."
+  },
+  {
+   "term": "Cyanobacteria",
+   "meaning": "Tiny single-celled beings who use sunlight to make food and are among the oldest kinds of life.",
+   "example": "Cyanobacteria keep a 24-hour clock with only three proteins.",
+   "art": "A green pond scum under a microscope."
+  },
+  {
+   "term": "Plankton",
+   "meaning": "Tiny living beings who drift in the sea.",
+   "example": "Plankton swim towards the surface each night and sink again by day.",
+   "art": "Tiny drifting shapes rising towards a moonlit sea surface."
+  },
+  {
+   "term": "Fossil",
+   "meaning": "The remains or marks of a long-dead being, kept in rock.",
+   "example": "Fine daily lines in fossil corals show how many days fitted in a year long ago.",
+   "art": "A coral fossil in rock with fine lines."
+  },
+  {
+   "term": "Evolution",
+   "meaning": "The slow change in living beings over many generations.",
+   "example": "A body clock kept by evolution may have helped living beings get ready for dawn.",
+   "art": "A row of beings changing slowly from left to right."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A word for what lets things move or change. Science has working descriptions and no final definition.",
+   "example": "A cell uses fuel to do its work, and the leftover of that work builds up as adenosine.",
+   "art": "A cell with a small arrow of fuel going in."
+  },
+  {
+   "term": "Magnetism",
+   "meaning": "The pull or push that magnets have on iron and on each other.",
+   "example": "A compass needle turns to the Earth because of magnetism.",
+   "art": "A compass needle beside a magnet."
+  },
+  {
+   "term": "Conductor",
+   "meaning": "A person who leads a band so that all the players keep time together.",
+   "example": "The master clock in the brain is like a conductor who keeps the cell clocks together.",
+   "art": "A conductor with a baton before a small band."
+  },
+  {
+   "term": "Consciousness",
+   "meaning": "Being aware, the having of an inner experience.",
+   "example": "Old Indian thinkers asked who is aware in deep dreamless sleep.",
+   "art": "An eye drawn inside a sleeping head."
+  },
+  {
+   "term": "Turiya",
+   "meaning": "The Sanskrit word for the 'fourth' state of awareness that is said to be present through waking, dreaming and deep sleep.",
+   "example": "The Mandukya Upanishad names turiya after waking, dreaming and deep sleep.",
+   "art": "Three ripples and a still circle beneath them."
+  }
+ ],
+ "warm": {
+  "words": [
+   "CLOCK",
+   "LIGHT",
+   "SLEEP",
+   "NIGHT",
+   "GENES"
+  ],
+  "quiz": [
+   [
+    "A body clock keeps running in the dark.",
+    true,
+    "Plants, flies and people kept in the dark still keep a rhythm of about a day."
+   ],
+   [
+    "Melatonin means 'sleep'.",
+    false,
+    "Owls and rats are awake at night and make melatonin too. It means 'dark'."
+   ],
+   [
+    "The clock in your cells is made of a gene and its protein.",
+    true,
+    "The protein switches the gene off, then breaks down, and the loop starts again."
+   ],
+   [
+    "Only animals with big brains sleep.",
+    false,
+    "Fruit flies, bees and a jellyfish with no brain have been found to rest in ways that match a working description of sleep."
+   ],
+   [
+    "Light at night can mislead turtle hatchlings.",
+    true,
+    "They crawl towards the brightest part of their view, which should be the sea."
+   ],
+   [
+    "Sleep does nothing for memory.",
+    false,
+    "Many studies find that a new memory lasts better after sleep. How it helps is still argued."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Day Curve Test: does your sleepiness and your dot count follow the clock?",
+   "mins": 83,
+   "days": 5,
+   "question": "Does the number of dots you can make in 20 seconds, and how sleepy you feel, change with the time of day in a pattern that repeats?",
+   "predict": "Before you start, guess. At which of the four times will you make the most dots, and at which the fewest? When will you feel sleepiest? Say why you think so.",
+   "fair_test": "This test measures the clock and not you. The same pencil, the same squared paper, the same writing hand, the same chair and the same 20-second timer are used every time. Only the time of day changes. The four times are the same on every day, within half an hour. A practice day comes first, so that getting better with practice is not mistaken for a pattern in the clock. You do not change your bedtime or your meals for the test. Three test days give three tries at each time, because one try can be a fluke. Three days is a small test, so the answer is a hint and not a proof.",
+   "results_table": [
+    "Time of day",
+    "Test day 1: dots",
+    "Test day 1: sleepiness (1 to 5)",
+    "Test day 2: dots",
+    "Test day 2: sleepiness",
+    "Test day 3: dots",
+    "Test day 3: sleepiness",
+    "Average dots",
+    "Average sleepiness"
+   ],
+   "materials": [
+    {
+     "item": "a squared notebook or graph paper, one page for each of the 4 days",
+     "qty": 4,
+     "buy": "b-squared"
+    },
+    {
+     "item": "one pencil, kept the same for the whole test",
+     "qty": 1
+    },
+    {
+     "item": "a phone, clock or watch that can count 20 seconds",
+     "qty": 1
+    },
+    {
+     "item": "a ruler to draw the boxes",
+     "qty": 1
+    },
+    {
+     "item": "a grown-up to count the seconds and, if they wish, to do the test too",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of plain paper for the graph, and coloured pencils",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table for the three test days. Work out the average of each column. Draw two curves with the four times along the bottom: one for the average dots and one for the average sleepiness. Then write one sentence each for what you think, what you saw and why. If the dot counts show no pattern, use the sleepiness scores. If neither shows a pattern, that is also a result.",
+   "context": "In this experiment you catch your own body clock at work. You do one 20-second dot task and give one sleepiness score at four fixed times each day, and then look for a pattern that repeats.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 22,
+     "what": "Make the four sheets, write your guess, then do the four practice sessions at the four times."
+    },
+    {
+     "day": 2,
+     "mins": 12,
+     "what": "Test day 1: the four sessions."
+    },
+    {
+     "day": 3,
+     "mins": 12,
+     "what": "Test day 2: the four sessions."
+    },
+    {
+     "day": 4,
+     "mins": 12,
+     "what": "Test day 3: the four sessions."
+    },
+    {
+     "day": 5,
+     "mins": 25,
+     "what": "Work out the averages, draw the two curves and read them fairly."
+    }
+   ],
+   "setup": [
+    {
+     "art": "A page of squared paper with four boxes, each 10 squares across and 10 down, labelled Waking, Midday, Afternoon and Bed.",
+     "caption": "1. Draw four boxes on each page, one for each time of day. Each box is 10 squares by 10 squares."
+    },
+    {
+     "art": "A child with a pencil making one dot in each square of a box while a grown-up holds a phone timer.",
+     "caption": "2. In 20 seconds, make one dot in each square, row after row, as fast as you can."
+    },
+    {
+     "art": "A small row of five faces from wide awake to nearly asleep, numbered 1 to 5, with one ringed.",
+     "caption": "3. Before the dots, ring how sleepy you feel, from 1 (wide awake) to 5 (can hardly keep my eyes open)."
+    },
+    {
+     "art": "A graph with four times along the bottom and two curves, one for dots and one for sleepiness.",
+     "caption": "4. On day 5, draw the two curves from your averages."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 10,
+     "do": "Draw four boxes on each of four pages. Each box is 10 squares across and 10 squares down. Label the boxes Waking, Midday, Afternoon and Bed. Choose the four times. Write them at the top of the page.",
+     "say": "Today we will try to catch your body clock. First, guess when you will make the most dots and when the fewest. What is your guess, and why?",
+     "kid": "Draw four boxes on each page. Write your guess for the best time and the worst time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "At which time of day will you make the most dots, and why?",
+       "good": [
+        "Any guess with a reason is fine. For example, 'midday, because I am awake', or 'afternoon, because I am warm'."
+       ]
+      },
+      {
+       "q": "When will you feel sleepiest?",
+       "good": [
+        "Any guess with a reason. Many children guess bedtime, which gives the test a fair chance to show a different pattern."
+       ]
+      }
+     ],
+     "parent": "Fix the four times now and keep them within half an hour each day: soon after waking (after washing, before screens), about midday (before lunch), late afternoon (about 4 to 5), and just before bed. On a school day, choose times that fit the school day and keep them the same. Do not change bedtime or meals for this test."
+    },
+    {
+     "id": "s2",
+     "mins": 12,
+     "do": "Today is the practice day. At each of the four times, do one session. First ring the sleepiness number. Then start the 20-second timer. Your child makes one dot in each square, row by row. Count the dots that fall inside squares.",
+     "say": "Ring how sleepy you feel, from 1 to 5. Now, when I say go, dot one square after another. Stop when I say stop.",
+     "kid": "Ring your sleepiness. Dot the squares for 20 seconds. Count the dots.",
+     "adult": false,
+     "parent": "Each session takes about 3 minutes. Practice day numbers are not used in the averages. Their job is to take away the effect of learning the task. Never talk about a low count as bad. The pencil, hand and chair stay the same.",
+     "wait": "Do the other three sessions at their times today."
+    },
+    {
+     "id": "s3",
+     "mins": 12,
+     "do": "Test day 1. Do the four sessions at the same four times. Write the dots and the sleepiness score in the table after each one.",
+     "say": "This is a real test day. Same pencil, same hand, same chair. Ring your sleepiness first. Then dot for 20 seconds.",
+     "kid": "Ring your sleepiness. Dot for 20 seconds. Write both numbers in the table.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How awake did you feel, and did the dots match?",
+       "good": [
+        "Answers will vary. A good answer compares the feeling with the count and does not blame the child."
+       ]
+      }
+     ],
+     "parent": "If the night was bad, noisy or short, write 'poor night' in the margin and still do the test. A bad night is also data. Skip the test only if the child is ill.",
+     "wait": "Come back at the next of the four times."
+    },
+    {
+     "id": "s4",
+     "mins": 12,
+     "do": "Test day 2. Do the four sessions at the same four times as before, and write the numbers in the table.",
+     "say": "Same times, same pencil. Ring your sleepiness first. Then dot for 20 seconds.",
+     "kid": "Ring your sleepiness. Dot for 20 seconds. Write both numbers.",
+     "adult": false,
+     "parent": "Do not show your child the earlier day's numbers just before a session, because a child may then try to beat them. Keep the earlier days on another page.",
+     "wait": "Do the same tomorrow."
+    },
+    {
+     "id": "s5",
+     "mins": 12,
+     "do": "Test day 3. Do the four sessions in the same way. Then count the dots in every box once more, to check for mistakes.",
+     "say": "Last test day. Do it the same way. At the end, we will look at all your numbers.",
+     "kid": "Do the four sessions. Write the numbers. Check each count once.",
+     "adult": false,
+     "parent": "If a day was missed, add a fourth test day. Do not fill in numbers from memory."
+    },
+    {
+     "id": "s6",
+     "mins": 10,
+     "do": "Work out the average dots and the average sleepiness for each of the four times. Add the three days and divide by three. Write the averages in the last two columns.",
+     "say": "Add up the three days for Waking. Then divide by three. Do the same for the other times.",
+     "kid": "Work out the four averages for dots. Then work out the four for sleepiness.",
+     "adult": false,
+     "parent": "For example, dots of 52, 58 and 55 add up to 165, and 165 divided by 3 is 55."
+    },
+    {
+     "id": "s7",
+     "mins": 10,
+     "do": "Draw a graph. Put the four times along the bottom. Mark the average dots as one curve and the average sleepiness as another, in two colours. Join the dots with a line.",
+     "say": "Mark your four averages. Join them. What shape does the line make?",
+     "kid": "Draw the two curves on one graph. Use two colours.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where is each curve highest, and where is it lowest?",
+       "good": [
+        "Answers will vary. A good answer names the times and compares them with the guess."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "mins": 5,
+     "do": "Read the curves fairly. Compare the best and worst times with your guess. Then say what the test cannot tell you. For example, the differences may be small, or the three days may not agree.",
+     "say": "Was your guess right? Do the days agree? What could we not tell from three days?",
+     "kid": "Compare your guess with the curves. Write what you think, what you saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What else could make the numbers go up or down, besides the clock?",
+       "good": [
+        "Hunger before lunch, a busy day, how much practice you had, mood, or a different pencil grip."
+       ]
+      },
+      {
+       "q": "If the dots show no pattern but sleepiness does, what does that mean?",
+       "good": [
+        "The clock still shows in how you feel, though a 20-second task may be too short or too easy to show it."
+       ]
+      }
+     ],
+     "parent": "No pattern at all is a real result, and not a failure of the child. Hunger, practice and mood also change dots. Three days is a small test. Be careful to say 'usually' and 'in this test'.",
+     "think": "If a friend did the test and saw a different pattern, whose clock would be wrong? Or would both be right?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "The cell clock in beans: act out a gene and its protein",
+   "mins": 20,
+   "days": 1,
+   "context": "This activity is a model of the clock inside one cell. You add dried beans for the protein through the day, and take them away at night, and see a rise and fall that repeats.",
+   "materials": [
+    {
+     "item": "24 dried beans, chana or pebbles, to stand for clock protein",
+     "qty": 1
+    },
+    {
+     "item": "two cards or paper slips, one marked GENE ON and one marked GENE OFF",
+     "qty": 1
+    },
+    {
+     "item": "a paper plate or sheet drawn with a circle for the cell",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of paper and a pencil for a graph",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Run the clock for one full day of 12 turns, then plot the bean counts."
+    }
+   ],
+   "record": "Draw a graph with the hours across and the number of beans up. Mark the count after each turn.",
+   "setup": [
+    {
+     "art": "A paper plate cell with a GENE ON card beside it and a pile of dried beans.",
+     "caption": "1. The plate is the cell. The pile of beans is the supply of clock protein."
+    },
+    {
+     "art": "Hands adding two beans to the plate, with a clock ring marked in hours.",
+     "caption": "2. Each turn is 2 hours. While the gene is ON, add 2 beans."
+    },
+    {
+     "art": "A GENE OFF card beside a plate holding 12 beans, with hands taking 2 beans away.",
+     "caption": "3. At 12 beans the protein switches the gene OFF. Then take away 2 beans each turn."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Start with an empty plate and the GENE ON card showing. Say that it is the morning. Each turn is two hours. On each turn, add 2 beans to the plate.",
+     "say": "The gene is on. The cell is building clock protein. Add two beans for the next two hours.",
+     "kid": "Put the card on GENE ON. Add 2 beans for each turn.",
+     "adult": false,
+     "parent": "Keep a tally of the turns on paper. Six turns are 12 hours."
+    },
+    {
+     "id": "a1s2",
+     "mins": 5,
+     "do": "When the plate holds 12 beans, turn the card to GENE OFF. For the next six turns, take away 2 beans each turn. When the plate is empty, turn the card back to GENE ON.",
+     "say": "Now there is so much protein that the gene is switched off. The protein slowly breaks down.",
+     "kid": "At 12 beans, turn the card to GENE OFF. Take 2 beans away each turn.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many hours is one full round?",
+       "good": [
+        "24 hours. Twelve turns of 2 hours each."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 6,
+     "do": "Draw the graph of the bean counts after each turn. Join the points with a line. Look at the shape.",
+     "say": "What shape do the beans make over one day? What would the next day look like?",
+     "kid": "Draw the graph of beans against hours. Join the points.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happens to the line on the second day?",
+       "good": [
+        "It rises and falls again in the same way, so the pattern repeats."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s4",
+     "mins": 4,
+     "do": "Now change the model. Add 1 bean each turn instead of 2, with the same switch at 12 beans. Predict how many hours a full round takes, then run it.",
+     "say": "If the protein builds more slowly, will the day be longer or shorter?",
+     "kid": "Add 1 bean each turn. Guess how long a round takes. Then try it.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How long is a round with 1 bean for each turn?",
+       "good": [
+        "Both halves take twice as long, so about 48 hours. The speed of building sets the length of the day."
+       ]
+      }
+     ],
+     "parent": "Real clocks are more complicated than this model. The real loop is set by many proteins, so only the idea is the same.",
+     "think": "The real clock is about 24 hours because the Earth turns in about 24 hours. What would a clock be like on a planet with a 30-hour day?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Replay in fast forward: a model of a sleeping brain",
+   "mins": 20,
+   "days": 1,
+   "context": "This is a model of replay. You walk a track of six stops slowly, then 'replay' it in a fraction of the time with a pencil, to see how a pattern can be run again faster.",
+   "materials": [
+    {
+     "item": "6 household things such as a spoon, a cup, a book, a shoe, a pencil box and a bottle",
+     "qty": 1
+    },
+    {
+     "item": "a clear path of about 3 metres",
+     "qty": 1
+    },
+    {
+     "item": "a phone timer",
+     "qty": 1
+    },
+    {
+     "item": "paper and pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Walk the track, then replay it on paper, then time both."
+    }
+   ],
+   "record": "Write the time of the walk and the time of the replay. Work out how many times faster the replay was.",
+   "setup": [
+    {
+     "art": "Six household things in a line on the floor, labelled 1 to 6.",
+     "caption": "1. Set the six things in a line. This is the track."
+    },
+    {
+     "art": "A child walking along the line touching each thing in turn.",
+     "caption": "2. Walk the track and touch each thing in order. Time the walk."
+    },
+    {
+     "art": "A child tapping six dots in order on paper with a pencil.",
+     "caption": "3. Draw six dots on paper. Tap them in order, as fast as you can, and time it."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "Put the six things in a line about half a metre apart. Name them 1 to 6 in order. Say the order aloud as you point to each.",
+     "say": "A rat ran a track and her brain fired at each place in order. Let us make a track too.",
+     "kid": "Set six things in a line. Say the order aloud.",
+     "adult": false,
+     "parent": "The rat's neurons fired at each spot in order. This is a model, and not the real brain."
+    },
+    {
+     "id": "a2s2",
+     "mins": 5,
+     "do": "Time your child walking the track and touching each thing in turn. Write the time in seconds.",
+     "say": "Walk the track. Touch each thing. I will time you.",
+     "kid": "Walk the track and touch each thing in order.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many seconds did the walk take?",
+       "good": [
+        "Usually about 8 to 15 seconds for six stops half a metre apart."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Draw six dots on a page and number them in the same order. With eyes closed for a short time, picture the track. Then tap the six dots in order as fast as you can. Time it.",
+     "say": "Now replay the track on paper. Touch the six dots in the same order, very fast.",
+     "kid": "Tap the six dots in order. Go fast. Time it.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many times faster was the replay?",
+       "good": [
+        "Divide the walk time by the replay time. Many children find 5 or more times faster."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s4",
+     "mins": 5,
+     "do": "Work out how many times faster the replay was. Talk about what is the same and what is different between the model and a sleeping brain.",
+     "say": "The order stayed the same. The speed changed. What did the order do for the replay?",
+     "kid": "Divide the walk time by the replay time. Write the answer.",
+     "adult": false,
+     "parent": "Scientists agree that replay happens. What replay is for is still argued, and the lesson gives three views.",
+     "think": "If a brain replays a day while the body lies still, what do you think it might be doing with the day's memories? What else could the replay be for?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "My Day Ring: when does each clock in the house run?",
+   "mins": 20,
+   "days": 1,
+   "context": "This activity draws a 24-hour ring of when different people in your home, and other beings you know, are awake and active. You see that clocks differ and that this is normal.",
+   "materials": [
+    {
+     "item": "a large sheet of paper",
+     "qty": 1
+    },
+    {
+     "item": "a plate or lid to trace a circle",
+     "qty": 1
+    },
+    {
+     "item": "coloured pencils, one colour for each being or person",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Draw the ring, mark the hours, then colour in who is awake when."
+    }
+   ],
+   "record": "A ring with each person or being shown by a coloured arc for the hours of waking.",
+   "setup": [
+    {
+     "art": "A circle on paper divided into 24 hours like a clock with midnight at the top.",
+     "caption": "1. Draw a circle. Mark 24 hours, with midnight at the top and noon at the bottom."
+    },
+    {
+     "art": "Coloured arcs around the circle showing when different people are awake.",
+     "caption": "2. Colour an arc for the hours each person is awake, outside the ring."
+    },
+    {
+     "art": "Two arcs compared, one early and one late, with the question 'who is up first?'",
+     "caption": "3. Compare arcs. Notice that clocks differ."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 6,
+     "do": "Trace a circle on the paper. Mark 24 even points around it, one for each hour. Write midnight at the top and noon at the bottom. Write 6 and 18 at the sides.",
+     "say": "This ring is a whole day. Midnight is at the top. Let us put the hours on it.",
+     "kid": "Trace a circle. Mark the 24 hours.",
+     "adult": false,
+     "parent": "Use 'the grown-up who cares for you' and any other people who live with you, but you need not include anyone. Some homes share a room or work at night, so there is no right answer."
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "Choose three beings. They can be the child, a grown-up in the home, a pet or a bird who visits. Colour outside the ring the hours each one is usually awake.",
+     "say": "When is each of them usually awake? Colour an arc for each one.",
+     "kid": "Colour one arc for each being. Use a different colour for each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Whose arc starts earliest, and whose ends latest?",
+       "good": [
+        "Answers will vary. A good answer names a person or being and says the hour."
+       ]
+      }
+     ],
+     "parent": "Do not say that anyone sleeps too late or too early. The point is that clocks differ, and a late or early clock is not laziness."
+    },
+    {
+     "id": "a3s3",
+     "mins": 6,
+     "do": "Look at the arcs together. Find the hours when everyone is awake and the hours when someone is awake while the rest sleep. Write them beside the ring.",
+     "say": "Is there an hour when everybody is asleep? Is there an hour when at least one person is awake?",
+     "kid": "Find the hours when someone is always awake.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why might it help a group that some are awake while others sleep?",
+       "good": [
+        "Someone can notice danger, such as a fire or a stranger. Scientists call this the sentinel idea and still debate it."
+       ]
+      }
+     ],
+     "think": "Is it better when everyone has the same clock, or when clocks are mixed? What would be good and bad about each?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The daylight ledger: how long is the day in four places?",
+   "days": 5,
+   "mins": 50,
+   "context": "In this project you collect sunrise and sunset times for four places in India over three days, work out the length of each day, and compare. You see how much light each place gets for the clock to read.",
+   "materials": [
+    {
+     "item": "a wall calendar or panchangam that lists sunrise and sunset, or a newspaper weather box, or a weather app",
+     "qty": 1,
+     "buy": "b-calendar"
+    },
+    {
+     "item": "a sheet of paper ruled into a table",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a map of India or an atlas, if you have one",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Choose four places and make the table."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Write sunrise and sunset for each place."
+    },
+    {
+     "day": 3,
+     "mins": 5,
+     "what": "Write sunrise and sunset again."
+    },
+    {
+     "day": 4,
+     "mins": 5,
+     "what": "Write sunrise and sunset once more."
+    },
+    {
+     "day": 5,
+     "mins": 15,
+     "what": "Work out the day lengths and the change from day to day, then compare."
+    }
+   ],
+   "record": "A table of the four places, the three dates, sunrise, sunset and day length. A short note about which place has the longest day and how much each day changed.",
+   "setup": [
+    {
+     "art": "A table with four places down the side and three dates across, with sunrise and sunset columns.",
+     "caption": "1. Rule a table for four places and three dates."
+    },
+    {
+     "art": "A hand writing a sunrise time from a printed calendar column.",
+     "caption": "2. Copy each place's sunrise and sunset from your source."
+    },
+    {
+     "art": "Two bars drawn side by side showing a longer and a shorter day.",
+     "caption": "3. Work out each day length, then draw bars to compare."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Choose four places, for example Kanyakumari, Chennai, Delhi and Leh. Rule a table. Find a source that gives sunrise and sunset for each. Ask for help to find the times if your calendar lists only one town.",
+     "say": "Which four places will we look at? Which do you think has the longest day today?",
+     "kid": "Choose four places. Rule the table. Guess which day is longest.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which place do you think has the longest day, and why?",
+       "good": [
+        "Any guess with a reason. In summer the north has longer days, and in winter the south does."
+       ]
+      }
+     ],
+     "parent": "If a calendar lists only one town, use a weather app for the others. If there is no internet and no calendar, use the school or a neighbour's calendar. The list of places can be any four, but pick two far apart north and south."
+    },
+    {
+     "id": "p1s2",
+     "mins": 10,
+     "do": "Write today's sunrise and sunset for each place in the table.",
+     "say": "What time does the Sun rise in each place? What time does it set?",
+     "kid": "Write sunrise and sunset for each place.",
+     "adult": false,
+     "parent": "Times differ by a few minutes between sources. Use one source throughout."
+    },
+    {
+     "id": "p1s3",
+     "mins": 5,
+     "do": "Write the sunrise and sunset again for each place, one day later.",
+     "say": "Are the times the same as yesterday?",
+     "kid": "Write the times again.",
+     "adult": false,
+     "wait": "Do it once more tomorrow."
+    },
+    {
+     "id": "p1s4",
+     "mins": 5,
+     "do": "Write the sunrise and sunset a third time, one more day later.",
+     "say": "Have the times moved yet?",
+     "kid": "Write the times a third time.",
+     "adult": false,
+     "wait": "Tomorrow, work out the lengths."
+    },
+    {
+     "id": "p1s5",
+     "mins": 15,
+     "do": "Work out each day's length by subtracting sunrise from sunset. Find the change from one day to the next. Rank the four places by day length.",
+     "say": "Subtract sunrise from sunset. Which place has the longest day? How much does it change in a day?",
+     "kid": "Work out the day lengths. Rank the four places.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which place had the longest and the shortest day? Was that what you guessed?",
+       "good": [
+        "Answers will vary. In winter the south has the longer days, and in summer the north does."
+       ]
+      },
+      {
+       "q": "How much did the day change from one day to the next?",
+       "good": [
+        "Usually only a minute or two, which is why the clock can keep up by resetting each day."
+       ]
+      }
+     ],
+     "parent": "Day length changes very slowly from one day to the next, usually by a minute or two. Over weeks the change adds up.",
+     "think": "If the clock needs light to reset each day, do people in a place with a very short or very long day have a harder or easier job keeping time? What would you want to know?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A beach lamp for people that does not mislead turtles",
+   "mins": 40,
+   "context": "This is a design problem. Real lamps on beaches help people walk safely, but their light also spills towards the sea where turtle hatchlings head for the brightest part. You build a hood that lights a path but keeps light off the 'sea side'.",
+   "problem": "Design a hood for a small torch so that a white sheet on the floor (the path) is clearly lit but a white card standing 1.5 metres away (the sea side) stays dim. There is more than one good answer.",
+   "constraints": [
+    "Use a small battery torch or the torch of a phone. Never shine a torch into anyone's eyes.",
+    "The path sheet must be lit enough to read a line of large print on it.",
+    "The torch stays in the same place for every test.",
+    "Test each hood three times in the same dim room, and score by eye with a second person who does not see which hood is used."
+   ],
+   "materials": [
+    "a small battery torch, or a phone torch",
+    {
+     "item": "cardboard, a paper cone or a steel tumbler to make hoods",
+     "buy": "b-card"
+    },
+    "two sheets of white paper",
+    "paper tape or masking tape",
+    "scissors, used by a grown-up or with a grown-up beside",
+    "a dim room, such as a room with the curtains drawn in the evening",
+    "paper and pencil for a score table"
+   ],
+   "setup": [
+    {
+     "art": "A torch standing on a table with no hood, lighting both a flat white sheet below and a standing white card at a distance.",
+     "caption": "1. Test the plain torch first. Both the path sheet and the sea-side card are lit."
+    },
+    {
+     "art": "A torch inside a cardboard hood pointing downwards over a flat sheet, with a standing card in the dark behind it.",
+     "caption": "2. Make a hood that points the light downwards. Test again."
+    },
+    {
+     "art": "A table of scores, with columns for path, sea side and hood name.",
+     "caption": "3. Score the path and the sea side from 0 to 2 for each hood."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 10,
+     "do": "Set up the torch, the flat sheet below it and the standing card 1.5 metres away. Draw the curtains for dim light. Switch the torch on without a hood. Score the path sheet and the sea-side card, each from 0 (dark) to 2 (clearly lit). Do it three times with a second person scoring too.",
+     "say": "Which sheets are lit? Do both get light? What would a turtle hatchling see?",
+     "kid": "Test the torch with no hood. Score the path and the sea side from 0 to 2.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you see on the sea-side card?",
+       "good": [
+        "The card is lit, which would be misleading for a hatchling."
+       ]
+      }
+     ],
+     "parent": "Light spills in all directions from a bare torch. Do not shine the torch at anyone's face, and do not look into it."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 12,
+     "do": "Make the usual fixes first. Try a downward-pointing hood made of a cone of paper or a tumbler with the bottom cut away by a grown-up. Test it three times and score.",
+     "say": "What happens to the light on the sea-side card when the torch is pointed down?",
+     "kid": "Make a hood. Point the light down. Test and score three times.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Did the path stay lit, and did the sea side become darker?",
+       "good": [
+        "Usually yes. If the path became too dim, the hood is too narrow."
+       ]
+      }
+     ],
+     "parent": "Cutting a steel tumbler or thick card needs a grown-up. Use scissors with care."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try creative fixes. Cover the torch with a layer of red or orange see-through paper. Or try a shorter hood. Or try a tilted hood. Score each one three times.",
+     "say": "Can you light the path and keep the sea side dark in a new way?",
+     "kid": "Try a new idea. Score it three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which hood gave the best path and the darkest sea side?",
+       "good": [
+        "Answers will vary by the materials."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s4",
+     "mins": 8,
+     "do": "Compare the scores. Choose a winner by adding the path score and the sea-side darkness score. Say what a town could do on a real beach.",
+     "say": "Which hood worked best? Could a real beach lamp be like it?",
+     "kid": "Pick a winner. Say what you would change next.",
+     "adult": false,
+     "parent": "Lamp makers for turtle beaches use the same two ideas: dim amber light, and a hood that aims it down.",
+     "think": "Women's groups in many cities have asked for better street lamps so that they can walk home safely. How could a lamp be good for them and also for the turtles?"
+    }
+   ],
+   "general": [
+    "A downward-pointing hood, so that most of the light falls on the path.",
+    "A short, narrow beam made by a cardboard tube around the torch.",
+    "A lamp placed low, so that the light cannot travel far sideways."
+   ],
+   "creative": [
+    "An amber or red cover over the torch, so that the light is dim and long-wave.",
+    "Two small lamps, each pointing down and placed low along the path, instead of one tall bright lamp.",
+    "A timer or switch that turns the light off for the hours when hatchlings are likely to be on the beach."
+   ],
+   "your_turn": "Design your own lamp hood. Predict the score you think it will get for the path and for the sea side, test it three times, and write what you found."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Who Is Up Now? A card game about daily rhythms",
+   "mins": 25,
+   "players": [
+    "alone",
+    "with a parent",
+    "with friends"
+   ],
+   "context": "In this game a clock card shows an hour of the day, and each player plays a being who is usually active then. You find out that a day has many different rhythms, from flowers to mosquitoes to people.",
+   "setup": [
+    {
+     "art": "20 being cards and 12 hour cards cut out of paper, in two piles.",
+     "caption": "1. Cut out the cards. Keep the hour cards in one pile and the being cards in another."
+    },
+    {
+     "art": "Each player holding four being cards close to their chest with a pile of hour cards in the middle.",
+     "caption": "2. Deal 4 being cards to each player. Put the rest face down as the draw pile."
+    },
+    {
+     "art": "A hour card turned face up with one being card played beside it.",
+     "caption": "3. Turn over an hour card. Each player in turn plays a being who is active then."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "20 being cards (the back is read aloud after the card is played)",
+     "items": [
+      {
+       "f": "Hibiscus flower",
+       "b": "Active: Dawn, Day. The flower opens in the morning."
+      },
+      {
+       "f": "Parijat (night jasmine) flower",
+       "b": "Active: Dusk, Night. The flowers open after dark and are gone by morning."
+      },
+      {
+       "f": "Touch-me-not plant leaves",
+       "b": "Active: Day. The leaves open in the morning and fold in the evening, even in a dark cupboard."
+      },
+      {
+       "f": "Tamarind tree leaflets",
+       "b": "Active: Day. The leaflets fold every evening and open after sunrise."
+      },
+      {
+       "f": "Fruit bat",
+       "b": "Active: Dusk, Night. A bat leaves the roost at sunset."
+      },
+      {
+       "f": "House crow",
+       "b": "Active: Dawn, Day. A crow wakes before sunrise."
+      },
+      {
+       "f": "Koel",
+       "b": "Active: Dawn, Day. The koel calls loudly in the early morning."
+      },
+      {
+       "f": "Dengue-spreading mosquito",
+       "b": "Active: Dawn, Dusk. This kind bites mostly in the early morning and before dusk."
+      },
+      {
+       "f": "Malaria-spreading mosquito",
+       "b": "Active: Night. This kind bites mostly at night."
+      },
+      {
+       "f": "Plankton in the sea",
+       "b": "Active: Night. Many kinds swim up towards the surface each night and sink again by day."
+      },
+      {
+       "f": "Spotted owlet",
+       "b": "Active: Dusk, Night. Owlets hunt in the dark."
+      },
+      {
+       "f": "Firefly",
+       "b": "Active: Dusk, Night. Fireflies flash after dark."
+      },
+      {
+       "f": "Palm squirrel",
+       "b": "Active: Day. Squirrels run about in the daylight."
+      },
+      {
+       "f": "Moth at a lamp",
+       "b": "Active: Dusk, Night. Moths fly at night and circle lamps."
+      },
+      {
+       "f": "Olive ridley hatchlings",
+       "b": "Active: Night. Hatchlings come out of the sand at night and head for the brightest part of their view."
+      },
+      {
+       "f": "A lark: a person whose clock runs early",
+       "b": "Active: Dawn, Day. A lark wakes early and bright. This is a clock setting and not a fault."
+      },
+      {
+       "f": "An owl: a person whose clock runs late",
+       "b": "Active: Dusk, Night. An owl is at their best late in the evening. This is a clock setting and not a fault."
+      },
+      {
+       "f": "A nurse on night duty",
+       "b": "Active: Night. People who work night shifts are awake at night, so their body clock is working against the day."
+      },
+      {
+       "f": "Pigeon",
+       "b": "Active: Day. Pigeons feed in the daylight."
+      },
+      {
+       "f": "Honeybee foraging",
+       "b": "Active: Day. Bees fly to flowers by day and rest at night."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "12 hour cards",
+     "items": [
+      "4:30 in the morning, before sunrise. Band: Dawn.",
+      "5 in the morning. Band: Dawn.",
+      "6 in the morning. Band: Dawn.",
+      "9 in the morning. Band: Day.",
+      "12 noon. Band: Day.",
+      "3 in the afternoon. Band: Day.",
+      "6 in the evening. Band: Dusk.",
+      "7 in the evening. Band: Dusk.",
+      "8 at night. Band: Night.",
+      "10 at night. Band: Night.",
+      "Midnight. Band: Night.",
+      "2 in the night. Band: Night."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet to copy by hand: one row for each round, 12 rows",
+     "items": [
+      "Round 1 to 12. Write each player's points for the round.",
+      "Total points for each player."
+     ]
+    }
+   ],
+   "rules": [
+    "Cut out the 20 being cards and the 12 hour cards. Shuffle the being cards. Put the hour cards in a pile, in any order, face down.",
+    "Deal 4 being cards to each player. Look at the front of your cards only. Put the rest of the being cards face down as the draw pile.",
+    "Each round, turn over the top hour card. Read the time and the band aloud.",
+    "Going round the table, each player may play one being card who is usually active in that band. Say why you think so.",
+    "After a card is played, turn it over and read the back aloud. If the band is on the back, the player scores 1 point. If it is not, the card goes back into the player's hand and scores nothing.",
+    "A card that lists two bands, one of which is the band on the hour card, scores 1 point. A player who names both bands before turning it over scores 2.",
+    "If you have no card to play, or do not want to play one, you pass. Then draw back up to 4 cards, if the draw pile has any left.",
+    "Another player may say 'Challenge!' before the back is read. If the challenger is right that the card does not fit, the challenger scores 1 point and the card returns to the hand.",
+    "The game ends after the 12th hour card, or when every hand is empty. The player with the most points wins. If points are equal, the players share the win.",
+    "Playing alone: deal yourself 4 cards, and play one card in each round if you can. Try to score 8 or more. Try again to beat your best score."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the cards from the printed sheet and shuffle the being cards. Keep the hour cards in a separate pile, and look at the four bands together: Dawn, Day, Dusk and Night.",
+     "say": "Every being has a daily rhythm. This game asks who is up at a given time. Which being do you think is up at 5 in the morning?",
+     "kid": "Cut out the cards. Read the four bands.",
+     "adult": false,
+     "parent": "If you cannot print, write the being names on small pieces of paper and keep the back facts on a separate sheet."
+    },
+    {
+     "id": "g1s2",
+     "mins": 5,
+     "do": "Read the rules together. Deal 4 being cards to each player. Put the rest face down as the draw pile. Put the hour cards beside them.",
+     "say": "Each round has an hour card. You play a being who is usually up then. Let us deal.",
+     "kid": "Deal 4 cards each. Put the rest in a pile.",
+     "adult": false,
+     "parent": "With 2 players, every player gets 4 and the pile has 12. With 4 players the pile has 4, and hands run low towards the end."
+    },
+    {
+     "id": "g1s3",
+     "mins": 12,
+     "do": "Play the 12 rounds. After each card is played, read the back aloud and then score. Write the points on the score sheet.",
+     "say": "Turn the hour card. Who is up now? Play a card and say why.",
+     "kid": "Turn an hour card. Play a being who is up then.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which card surprised you most?",
+       "good": [
+        "Any honest answer. Many children are surprised by the mosquitoes or the plankton."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s4",
+     "mins": 3,
+     "do": "Add up the points. Talk about the cards that fitted two bands, and the people cards.",
+     "say": "Beings have different clocks, and so do people. Was a lark or an owl better?",
+     "kid": "Add up the points. Say which card was the most surprising.",
+     "adult": false,
+     "think": "If a lark and an owl both lived in one house, how could they share the day fairly? What do you think nobody is to blame for?"
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Rhythms, clocks and light (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know what a body rhythm is, how a clock is built inside a cell, and how light and sleep pressure work.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A night jasmine tree opens flowers after dark and drops them by morning. What does this show?",
+     "opts": [
+      "The tree is cold at night",
+      "The tree follows a daily rhythm",
+      "The flowers cannot be made by day"
+     ],
+     "a": 1,
+     "why": "Opening flowers at about the same hour every day, as many kinds of living beings do, is a daily rhythm. If you chose the cold, the tree opens at the same hour in warm weather too.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "The word 'circadian' joins 'circa', which means ____, and 'dies', which means a day.",
+     "a": [
+      "about"
+     ],
+     "why": "'Circadian' means about a day, because the rhythm repeats about every 24 hours, and not exactly.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A person's body temperature is highest in the last hours of the night.",
+     "a": false,
+     "why": "False. It is lowest at about 4 or 5 in the morning and highest in the early evening, by about half a degree Celsius.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each change by whether it is a daily rhythm.",
+     "cats": [
+      "A daily rhythm",
+      "Not a daily rhythm"
+     ],
+     "items": [
+      [
+       "kidneys making less urine at night",
+       "A daily rhythm"
+      ],
+      [
+       "a cut finger healing over a week",
+       "Not a daily rhythm"
+      ],
+      [
+       "a hibiscus flower opening each morning",
+       "A daily rhythm"
+      ],
+      [
+       "a seed sprouting after rain",
+       "Not a daily rhythm"
+      ]
+     ],
+     "a": "as given",
+     "why": "A daily rhythm repeats about once each day and keeps going without a signal. Healing and sprouting happen once, and are not repeated each day.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Fruit flies kept in constant darkness still rest and move in a daily pattern. What does this suggest?",
+     "opts": [
+      "Flies need light each moment",
+      "The flies see through darkness",
+      "The clock runs inside the fly"
+     ],
+     "a": 2,
+     "why": "A rhythm that goes on with no daylight must come from inside. If you chose the first answer, notice that the flies had no daylight and still kept a pattern.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of one turn of a cell clock in order.",
+     "a": [
+      "The clock gene switches on in the morning",
+      "The cell keeps building clock protein",
+      "The protein switches the gene off",
+      "The protein breaks down and the gene switches on again"
+     ],
+     "why": "The loop runs in this order and takes about 24 hours. The protein that the gene makes is what switches the gene off.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each part to what it does.",
+     "pairs": [
+      [
+       "Melanopsin cells in the retina",
+       "tell the master clock how bright it is"
+      ],
+      [
+       "The SCN in the brain",
+       "keeps the cell clocks in step"
+      ],
+      [
+       "The pineal gland",
+       "releases melatonin in the dark"
+      ],
+      [
+       "Adenosine",
+       "builds up the longer you are awake"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each part plays one role in telling the body the time or in building the need for sleep.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Late in the evening the clock's 'stay awake' signal drops. Sleep pressure has been building all day. What happens?",
+     "opts": [
+      "The pressure wins and sleep comes",
+      "The pressure disappears",
+      "The clock restarts at once"
+     ],
+     "a": 0,
+     "why": "Two things decide when you are sleepy. When the clock's signal drops, the pressure is no longer held back. If you chose another answer, remember that pressure drains only in sleep.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Why might a bright screen in the evening make some people fall asleep later? Use the words clock and melatonin.",
+     "lines": 3,
+     "a": "Light in the evening lowers melatonin and tells the clock that it is still day, so the clock moves later and sleep comes later. How much a screen adds is still argued.",
+     "why": "A strong answer links light to melatonin and to the clock, and says that how much screens matter is argued.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Melatonin means 'sleep', so animals awake at night make none.",
+     "a": false,
+     "why": "False. Owls and rats are awake at night and make melatonin then. It tells the body it is dark, and each animal does what suits their life.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "Dot counts on three test days were 52, 58 and 55. What is the average?",
+     "a": "55",
+     "why": "52 + 58 + 55 = 165, and 165 ÷ 3 = 55. An average of three days is less likely to be a fluke than one day.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw one cell with its clock loop. Show the gene, the protein and the arrow that switches the gene off.",
+     "a": "A cell shape with a gene (a short stretch of DNA), an arrow to a protein, and an arrow from the protein back to the gene marked 'switches off'.",
+     "why": "The loop works because the product of the gene shuts the gene down for some hours.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Why does sleep help a new memory last?",
+     "views": [
+      {
+       "who": "Jan Born and Susanne Diekelmann",
+       "says": "Sleep actively strengthens chosen memories by replaying them."
+      },
+      {
+       "who": "Giulio Tononi and Chiara Cirelli",
+       "says": "Sleep turns down all the links between neurons a little, so the important ones stand out."
+      }
+     ],
+     "ask": "Which view would you test first, and how?",
+     "a": "Answers vary. A strong answer picks a view and names a test, for example a sound cue in deep sleep for the first view, or counting links after sleep for the second. Neither view is marked right, because scientists still argue.",
+     "why": "Scientists agree that sleep helps memory. They hold different views on how, and each has experiments behind it.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Street lamps behind a beach confuse turtle hatchlings. Which change helps most?",
+     "opts": [
+      "Brighter white lamps",
+      "Painting the sand dark",
+      "Dim amber lamps that point down"
+     ],
+     "a": 2,
+     "why": "Hatchlings head for the brightest part of their view. Lamps that are dim, amber and point down leave the sea as the brightest part.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Why is it hard for scientists to say whether a jellyfish with no brain sleeps?",
+     "lines": 3,
+     "a": "Science has no final definition of sleep. The jellyfish rests at night, responds slowly and rests more after a disturbed night, which fits a working description. But some scientists say sleep needs a brain with measurable waves.",
+     "why": "A strong answer says there is no agreed definition and gives one reason for each side.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Clocks, light and memory: reading the evidence (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to use what you know about clocks, light and sleep to read evidence and design fair tests.",
+   "items": [
+    {
+     "t": "count",
+     "p": "A clock without daylight runs 24 hours and 10 minutes. After 6 days, how many minutes out of step is it?",
+     "a": "60",
+     "why": "6 × 10 = 60 minutes. This is why light must reset the clock each day.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Sleepers remember more. A critic says sleep only shields memory. Which test could tell the two views apart?",
+     "opts": [
+      "Ask more students the same question",
+      "Cue a sound in deep sleep, then test",
+      "Make the word list longer"
+     ],
+     "a": 1,
+     "why": "If sleep only shielded the memory, a cue in deep sleep should not help. If the cue helps, sleep is doing something active. The other tests would not separate the views.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A person who cannot see pictures at all can never have their clock set by light.",
+     "a": false,
+     "why": "False. Melanopsin cells in the retina measure how bright it is and do not make pictures, so some people who cannot see pictures still set their clock by light.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from the least to the most sleep pressure.",
+     "a": [
+      "Just after waking from a full night",
+      "Mid-morning",
+      "Late afternoon",
+      "Bedtime after a long day"
+     ],
+     "why": "Sleep pressure builds with every hour awake and drains away in sleep.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each living being to what light at night does to them.",
+     "pairs": [
+      [
+       "Turtle hatchlings",
+       "crawl towards the lamps and away from the sea"
+      ],
+      [
+       "Night migrating birds",
+       "are drawn off course by lit towers"
+      ],
+      [
+       "Moths",
+       "circle lamps until they are worn out"
+      ],
+      [
+       "Trees by a street lamp",
+       "often keep their leaves longer into the cool season"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each being reads light as a signal that used to match the natural night.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each description as the clock or as sleep pressure.",
+     "cats": [
+      "The clock",
+      "Sleep pressure"
+     ],
+     "items": [
+      [
+       "builds the longer you stay awake",
+       "Sleep pressure"
+      ],
+      [
+       "follows the time of day even in a dark room",
+       "The clock"
+      ],
+      [
+       "adenosine collects in the brain",
+       "Sleep pressure"
+      ],
+      [
+       "cleared away during sleep",
+       "Sleep pressure"
+      ],
+      [
+       "the SCN sends nerve and hormone signals",
+       "The clock"
+      ]
+     ],
+     "a": "as given",
+     "why": "The two-process model says that these two together decide when you are sleepy.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "At 6 a boy felt sleepy by 8. At 15 he cannot sleep before 11. Explain using chronotype, without blame.",
+     "lines": 3,
+     "a": "In the teenage years the clock moves later, and it moves back in the twenties. His clock has changed, which is not laziness or anyone's fault.",
+     "why": "A strong answer uses chronotype and says that the shift is normal and not a fault.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Street lights help people feel safe but confuse sea turtles. Write one way a town could do both.",
+     "lines": 3,
+     "a": "Use dim amber lamps that point down, placed low and switched off or lowered in nesting season, and keep well-lit streets away from the beach.",
+     "why": "A strong answer meets both needs and does not say that one group should lose.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Sketch a Day Curve Test graph: four times across, dots up. What does a flat line mean?",
+     "a": "A graph with four times across and dots up, probably rising from waking to midday or afternoon and falling at bed, or flat. A flat line means no pattern in the dots, and sleepiness may still show one.",
+     "why": "A flat line is a real result. The test measures the clock, not the child.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Why do people in one group have clocks set to different hours?",
+     "views": [
+      {
+       "who": "Frederick Snyder, 1966, and David Samson's team, 2017",
+       "says": "Mixed clocks may have kept groups safe, because someone is nearly always awake to notice danger. This is called the sentinel idea."
+      },
+      {
+       "who": "Scientists who study chronotype",
+       "says": "Clock genes, age and light differ between people, and the mix may simply be what results, without any purpose."
+      }
+     ],
+     "ask": "What would you want to measure to decide between them?",
+     "a": "Answers vary. A strong answer asks for more groups, more nights or tests of whether a mixed group notices danger sooner. In a group of 33 people over 20 nights, scientists agree that it is hard to be sure.",
+     "why": "The sentinel idea fits one study of 33 people, but it is hard to test. No view is marked right.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "In mice fed at odd hours, the liver clock follows food and the brain clock follows light. What can follow?",
+     "opts": [
+      "The two kinds of clocks can drift apart",
+      "The brain clock stops",
+      "Melatonin rises in the daytime"
+     ],
+     "a": 0,
+     "why": "Different clocks listen to different signals, so they can fall out of step. How much harm this does in people is still being studied.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Caffeine fits where adenosine should fit. After it wears off, what do you expect?",
+     "opts": [
+      "The clock has moved earlier",
+      "The adenosine that collected is felt again",
+      "Sleep pressure is lower than before"
+     ],
+     "a": 1,
+     "why": "Caffeine hides the adenosine for some hours. It does not remove it, so sleepiness can come back.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "If sleepers remember more than people who stay awake, that proves replay is the reason.",
+     "a": false,
+     "why": "False. Replay is one explanation. A second view says sleep turns down links, and a third says the help is modest. The result alone does not pick one.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "Light in the morning moves the body clock ____.",
+     "a": [
+      "earlier"
+     ],
+     "why": "Light in the morning moves the clock earlier. Light late in the evening moves it later.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A fossil coral year shows about 400 days. A year now is 8,760 hours. How long was a day then?",
+     "a": "22",
+     "why": "365 × 24 = 8,760 hours in a year. Divided by 400 days, that is about 21.9, or 22 hours. The Moon's pull has slowly made the day longer.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty sums and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet asks you to find the flaw in an argument, design a test of your own and say what nobody knows yet.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "One day of dots: 40, 62, 58, 44. A friend says her clock 'proves' a midday peak. Best reply?",
+     "opts": [
+      "She is right, since the numbers rise",
+      "One day is too few to rule out luck",
+      "Dots cannot show a clock at all"
+     ],
+     "a": 1,
+     "why": "One day is one try, and a fluke is possible. Repeating the test on more days and after a practice day is how to be fairer. The first answer jumps to everyone from one person.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "If dot counts stay flat but sleepiness scores rise and fall, the Day Curve Test found nothing.",
+     "a": false,
+     "why": "False. The sleepiness scores found a pattern. Either measure can show the clock, and no pattern at all is also a result.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Plan a fair test: does a bright tablet before bed delay sleep in adults? Say what stays the same.",
+     "lines": 3,
+     "a": "Use the same people on both kinds of evenings. Alternate the order. Keep the room, the hour and the book content the same. Use enough evenings and measure how long it takes to fall asleep or melatonin. Say that the answer may be small.",
+     "why": "A strong answer changes one thing and keeps others the same, and repeats.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A jellyfish rests at night, and longer after a poor night. A critic says sleep needs a brain. What next?",
+     "opts": [
+      "Decide who is right by voting",
+      "Say that jellyfish cannot rest",
+      "Check if she responds slowly when resting"
+     ],
+     "a": 2,
+     "why": "A working description of sleep includes slower response and making up lost rest. The test checks the working description, and the argument about the word can stay open.",
+     "outcome": 7
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out?",
+     "opts": [
+      "melatonin",
+      "adenosine",
+      "caffeine",
+      "melanopsin"
+     ],
+     "a": "caffeine",
+     "why": "The first three are made inside the body. Caffeine comes from outside, from tea and coffee plants.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put the steps in order for how a lamp left on in the evening moves the clock.",
+     "a": [
+      "A lamp stays on after sunset",
+      "Light-sensing cells in the retina measure the brightness",
+      "They send news to the SCN",
+      "The pineal gland makes less melatonin",
+      "The clock moves later"
+     ],
+     "why": "The news of light reaches the master clock through the eye, and the clock tells the pineal gland.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Cyanobacteria keep a 24-hour clock with only three proteins. What does this suggest?",
+     "opts": [
+      "Clocks are old and need no brain",
+      "Clocks need a brain",
+      "Bacteria never rest"
+     ],
+     "a": 0,
+     "why": "They keep time with only three proteins, so a clock can be very simple and very old, and does not need a brain.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "A town has to choose between bright lights for the beach road and darkness for turtles.",
+     "views": [
+      {
+       "who": "City planners and people who walk home at night",
+       "says": "Street lighting helps people see the road and feel safer after dark."
+      },
+      {
+       "who": "Ecologists who study light pollution",
+       "says": "Bright light at night harms turtles, birds, insects and trees, so lights should be dim, low and shielded."
+      }
+     ],
+     "ask": "How could the town honour both?",
+     "a": "Answers vary. A strong answer keeps the aim of safety and shields, dims or times the lights, and does not say that either group does not matter.",
+     "why": "Both views are about real needs. A design like the beach lamp challenge can meet both.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A student says, 'Sleep for eight hours means all my memories are kept.' Say what is wrong with the claim.",
+     "lines": 3,
+     "a": "Sleep helps new memories last better, but it does not keep everything. Studies find that sleepers remember more, not all. Some links are turned down on purpose in one view, so forgetting is part of the process.",
+     "why": "A strong answer says 'helps' is not 'keeps all' and uses the evidence.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "The clock shifts about 1 hour a day. A flight lands 5.5 hours behind. About how many days to adjust?",
+     "a": "6",
+     "why": "5.5 hours at about 1 hour a day is about 6 days. This is why jet lag lasts several days.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw how clock protein in a cell changes over two days. Mark when the gene is on and off.",
+     "a": "A wave that rises for about 12 hours with the gene on and falls for about 12 hours with the gene off, repeated twice.",
+     "why": "The loop repeats, so the line is a wave, and it is about 24 hours long.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Caffeine gives the brain energy, so it takes away adenosine.",
+     "a": false,
+     "why": "False. Caffeine blocks the places where adenosine fits. The adenosine is still there.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "Scientists who say replay moves memories and scientists who say sleep turns links down both agree that sleep helps memory.",
+     "a": true,
+     "why": "True. They agree on the fact and argue about how it works.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Write one question about sleep that nobody can answer yet. Say how someone might start to test it.",
+     "lines": 3,
+     "a": "Examples: why did sleep first begin? Does a plant sleep? Is anything felt in deep sleep? A test might compare resting patterns in different beings or ask what changes when one is kept from resting.",
+     "why": "A strong answer names a real open question and a first test.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Without light, a clock runs 24 hours 10 minutes. After 30 days, how would wake-up time change?",
+     "opts": [
+      "It would stay fixed",
+      "It would drift about 5 hours earlier",
+      "It would drift about 5 hours later"
+     ],
+     "a": 2,
+     "why": "30 × 10 minutes = 300 minutes, or 5 hours later. Light resets the clock each day, so in normal life this drift does not build up.",
+     "outcome": 1
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A tamarind tree folds her leaflets at dusk and opens them after sunrise. Which words fit best?",
+   "opts": [
+    "A one-off reaction",
+    "A circadian rhythm",
+    "A yearly rhythm"
+   ],
+   "a": 1,
+   "why": "It is a change that repeats about every day, so it is a circadian rhythm. If you chose a one-off reaction, notice that it repeats each day.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which change repeats about every 24 hours?",
+   "opts": [
+    "Body temperature rising to an evening high",
+    "A bruise changing colour",
+    "A cut finger healing"
+   ],
+   "a": 0,
+   "why": "Body temperature follows a daily rhythm. A bruise and a cut change once and are over.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A plant opens her leaves each morning inside a dark cupboard. What does this suggest?",
+   "opts": [
+    "She can see the Sun through the door",
+    "The cupboard is warmer",
+    "She has a clock inside"
+   ],
+   "a": 2,
+   "why": "A rhythm that goes on in the dark must come from inside. The first answer needs light that the cupboard blocks.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A cave dweller with no clock keeps a day just over 24 hours. What does this show?",
+   "opts": [
+    "Light is needed for any rhythm",
+    "The rhythm runs without outside signals",
+    "The cave is a day"
+   ],
+   "a": 1,
+   "why": "The rhythm kept going in the cave. It ran a little longer than 24 hours, which is why light resets it each day.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "In a cell clock, what switches the clock gene off?",
+   "opts": [
+    "The protein the gene made",
+    "The Moon's pull",
+    "The age of the cell"
+   ],
+   "a": 0,
+   "why": "The clock protein builds up and switches off its own gene, then breaks down so that the loop restarts. If you chose the Moon, the loop runs without any outside pull.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A rat's SCN is damaged. What is most likely to happen to her daily pattern?",
+   "opts": [
+    "It runs perfectly at 24 hours",
+    "She never sleeps again",
+    "It breaks up"
+   ],
+   "a": 2,
+   "why": "The SCN keeps the cell clocks in step. Without it, the daily pattern of sleep and activity breaks up.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A person cannot see pictures but still sets their clock by light. How is that possible?",
+   "opts": [
+    "Their skin reads light",
+    "Retina cells measure brightness, not pictures",
+    "They hear the dawn"
+   ],
+   "a": 1,
+   "why": "Melanopsin cells measure how bright it is and send the news to the SCN. They do not need to make pictures.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Hatchlings head for the brightest part of their view. Why do lamps behind a beach confuse them?",
+   "opts": [
+    "The lamps now look brighter than the sea",
+    "Lamps are warm",
+    "Hatchlings like noise"
+   ],
+   "a": 0,
+   "why": "For millions of years the brightest part was the sea under the Moon and stars. Now the lamps can be brighter.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Caffeine fits where adenosine should fit on neurons. What does this change?",
+   "opts": [
+    "It removes the adenosine",
+    "It moves the clock by 12 hours",
+    "The brain counts less adenosine"
+   ],
+   "a": 2,
+   "why": "The adenosine is still there, but the brain cannot count it for some hours.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A long nap late in the afternoon makes sleep slow to come that night. Which idea explains it best?",
+   "opts": [
+    "The clock stops for the day",
+    "The nap drained some sleep pressure",
+    "Naps destroy melatonin"
+   ],
+   "a": 1,
+   "why": "Sleep drains sleep pressure. If the pressure is lower at bedtime, sleep can be slow.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Sleepers remember more than people who stay awake for the same hours. What is the fairest conclusion?",
+   "opts": [
+    "Sleep helps, but how is still argued",
+    "Sleep proves replay is the cause",
+    "Staying awake erases memory"
+   ],
+   "a": 0,
+   "why": "Many studies find that sleep helps. Replay is one explanation among several.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "One says replay strengthens chosen memories. Another says sleep turns links down. What kind of disagreement is this?",
+   "opts": [
+    "They disagree that sleep helps",
+    "Only one has read the evidence",
+    "Both agree it helps but explain how differently"
+   ],
+   "a": 2,
+   "why": "They agree on the fact and differ on how it works. That is how science often moves.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Kavya counts dots made in 20 seconds at four times a day. Why does she begin with a practice day?",
+   "opts": [
+    "To warm up the pencil",
+    "So practice is not mistaken for a pattern",
+    "To make the test harder"
+   ],
+   "a": 1,
+   "why": "If she improved only because she practised, the numbers would rise even with no clock. A practice day takes that out.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which question about sleep has no agreed answer yet?",
+   "opts": [
+    "Why did sleep first begin in living beings?",
+    "Does melatonin rise in the dark?",
+    "Does bright light at night lower melatonin?"
+   ],
+   "a": 0,
+   "why": "The other two have been measured many times. Why sleep began is still open.",
+   "outcome": 7
+  }
+ ],
+ "applications": [
+  "Hospitals and neonatal wards that dim lights at night follow the finding that light at night lowers melatonin. Notice in a hospital or clinic whether the ward lights are dim at night.",
+  "Chrysanthemum growers in Tamil Nadu and Karnataka light their fields for a few hours at night, so the plants flower when the market wants flowers. Look at a flower seller's stall in the season and think about what clock the flowers kept.",
+  "Astronauts on the International Space Station see about 16 sunrises a day. Since 2016 their LED lamps have been bright and bluish for work, and dim and reddish before sleep.",
+  "Beach towns that want turtles to find the sea choose lamps that are dim, amber and aimed down. Ask a beach town's office or a turtle group what lamps they use.",
+  "The village of Hanle in Ladakh became the centre of India's first dark sky reserve in 2022. Lights are kept low so that the night sky and the night animals are left alone.",
+  "Railway and airline timetables are written with rest rules for the crew. Look at a timetable and ask why long night duties need a rest afterwards.",
+  "Some doctors study whether the hour of the day matters for a medicine. That is a doctor's question for each person, and this lesson gives no advice on it."
+ ],
+ "spotted": [
+  {
+   "text": "At the evening aarti or when the lamps are lit, look at the flowers on the plants and trees nearby. Notice which flowers are open and which have closed.",
+   "art": "A courtyard at dusk with a tulsi plant, some closed flowers and an oil lamp."
+  },
+  {
+   "text": "Listen for the first crows and koels in the morning. Notice if they begin before the sky is light, and write the time of the first call for three mornings.",
+   "art": "A child at a window with a notebook and a sky just turning pale before sunrise."
+  },
+  {
+   "text": "On a road at night, look at the lights near a house or a lamp post. Notice the insects who gather around the lamp and how long they stay.",
+   "art": "A street lamp at night with moths circling in the light."
+  },
+  {
+   "text": "Look at the leaves of a tamarind, rain tree or touch-me-not plant at midday and again at dusk. Notice if the leaflets are open or folded.",
+   "art": "Two pictures of the same leaf branch, one open at midday and one folded at dusk."
+  },
+  {
+   "text": "Ask a grown-up you know who works at night, such as a nurse, a baker or a security guard, what hour they feel sleepiest and what helps. Notice how their clock is set by their work.",
+   "art": "A baker kneading dough in a shop lit by a single bulb before dawn."
+  },
+  {
+   "text": "On a trip, notice the hour when you first feel hungry or sleepy and whether it is the same as at home. Notice if it changes when your day changes.",
+   "art": "A child by a bus window at dusk with a lunchbox half open."
+  }
+ ],
+ "ask_kids": [
+  "What time of day do you usually feel most awake? Is it the same as the grown-up next to you? Why might they differ?",
+  "If you lived in a cave with no clocks for a week, what would you do to keep track of days? What would the clock inside you do?",
+  "Why might a flower open at night while another opens in the morning? Who visits each flower?",
+  "If a lamp is on all night near a tree, what do you think the tree might do? How could you find out?",
+  "Some people work at night. How could a town help them rest in the day?",
+  "A sea turtle hatchling heads for the brightest part of her view. How would you design a street so that she is not misled?",
+  "If sleep helps a memory last, what could that tell us about a rest day before a big event? What would you want to test first?",
+  "Do you think a jellyfish sleeps? What would you want to see before you decided?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the clock gene go on a diet?",
+   "a": "Because its protein kept switching it off."
+  },
+  {
+   "j": "What did the tired protein say to the gene at the end of the day?",
+   "a": "'I will switch you off now, and I will be gone by morning.' (Only in a joke. Proteins do not talk.)"
+  },
+  {
+   "j": "Why are turtle hatchlings poor at reading street maps?",
+   "a": "They only read the sea, and the streetlight keeps printing the wrong map."
+  },
+  {
+   "j": "What is a bat's favourite time of day?",
+   "a": "The hour when everyone else says 'Good night' and the bat says 'Good evening'."
+  },
+  {
+   "j": "Why did the owl and the lark never share a calendar?",
+   "a": "One kept writing 'meet at dawn' and the other wrote 'meet at dusk'. They finally met for lunch."
+  },
+  {
+   "j": "What did the SCN say about the band of cell clocks?",
+   "a": "'I am just the conductor. Everyone else plays the music.'"
+  },
+  {
+   "j": "Why do night-shift bakers know the best time of day?",
+   "a": "It is about 3 in the morning, and the bread is only just beginning to rise."
+  },
+  {
+   "j": "What is the problem with a clock on a planet with a 30-hour day?",
+   "a": "You can never be sure if your lunch is early or late, and you always have six extra hours of homework."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "In the bean model, 2 beans are added each 2 hours while the gene is on. It switches off at 12 beans. Then 2 beans are removed each 2 hours. How many beans are there at hour 8? At hour 18? At what hour is the plate empty again?",
+   "answer": "8 beans at hour 8. 6 beans at hour 18. Empty at hour 24.",
+   "explain": "From hour 0 to 12 the count rises by 2 every 2 hours, so at hour 8 it is 4 steps × 2 = 8. After hour 12, the count falls by 2 every 2 hours, so at hour 18 it is 12 − 3 × 2 = 6. It reaches 0 at hour 24.",
+   "math_unit": "math.patterns.number-patterns.L4",
+   "how": "a1",
+   "context": "This problem uses the bean model of a cell clock to predict a pattern that repeats every 24 hours.",
+   "why_maths": "A repeating pattern with a steady rise and fall lets you predict any hour by counting steps, which is how scientists describe clocks."
+  },
+  {
+   "problem": "Without daylight, a person's clock runs 24 hours and 10 minutes. Every day the clock gets 10 minutes further from the real day. After how many days is the clock a whole hour out? A person wakes at 6 in the morning by their clock on day 1. At what real time do they wake on day 13?",
+   "answer": "6 days. 8:00 in the morning, since 12 × 10 = 120 minutes = 2 hours.",
+   "explain": "60 ÷ 10 = 6 days. From day 1 to day 13 is 12 days of drift. 12 × 10 = 120 minutes, or 2 hours, so the clock wakes at 8 o'clock real time.",
+   "math_unit": "math.time.duration.L4",
+   "how": "e1",
+   "context": "This problem uses the drift of an unreset clock to show why light must reset the clock each day.",
+   "why_maths": "A small steady error adds up. The sum shows why a daily reset is needed, and the same idea is used for any clock."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.health.L5",
+  "title": "Clean, Strong and Happy",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Michel Siffre and the cave experiments",
+   "channel": "",
+   "mins": 10,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the story of the man who lived without clocks and what his body did.",
+   "check": "Find a short documentary or talk about Michel Siffre. Preview it first."
+  },
+  {
+   "title": "How the body clock works",
+   "channel": "",
+   "mins": 10,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the gene and protein loop and the Nobel Prize work on clocks explained.",
+   "check": "Find a short, clear animation about the circadian clock genes. Preview it first."
+  },
+  {
+   "title": "Why hatchlings need dark beaches",
+   "channel": "",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how light pollution affects turtles on Indian coasts.",
+   "check": "Find a short film about olive ridley turtles and beach lighting. Preview it first."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-torch",
+   "item": "A small battery torch",
+   "kind": "tool",
+   "why": "The beach lamp challenge needs a small torch with a steady beam. About ₹100 to ₹200.",
+   "url": "https://www.amazon.in/s?k=small+led+torch+battery",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Use the torch of a phone, held in a fixed place."
+  },
+  {
+   "id": "b-beans",
+   "item": "A packet of dried beans, chana or rajma",
+   "kind": "material",
+   "why": "The cell clock model uses 24 dried beans. About ₹30.",
+   "url": "https://www.amazon.in/s?k=dry+rajma+packet",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Use small pebbles, or paper balls."
+  },
+  {
+   "id": "b-tape",
+   "item": "Masking tape or paper tape",
+   "kind": "tool",
+   "why": "To hold the hood and the cards in place in the challenge. About ₹20 to ₹40.",
+   "url": "https://www.amazon.in/s?k=masking+tape",
+   "used_in": [
+    "ch1",
+    "a2"
+   ],
+   "plan": "Use a few drops of glue or a stuck-on paper strip."
+  },
+  {
+   "id": "b-pencils",
+   "item": "A box of coloured pencils",
+   "kind": "material",
+   "why": "For the day ring, the graph and the daylight ledger. About ₹40 to ₹100.",
+   "url": "https://www.amazon.in/s?k=colour+pencils+box",
+   "used_in": [
+    "e1",
+    "a3",
+    "p1"
+   ],
+   "plan": "Use two different ordinary pencils or pens."
+  },
+  {
+   "id": "b-paper",
+   "item": "A few sheets of plain white paper",
+   "kind": "material",
+   "why": "For the day ring, the graphs and the white sheets in the beach lamp challenge. About ₹10.",
+   "url": "https://www.amazon.in/s?k=white+a4+paper",
+   "used_in": [
+    "a3",
+    "p1",
+    "ch1",
+    "a1"
+   ],
+   "plan": "Use the back of used paper."
+  },
+  {
+   "id": "b-squared",
+   "item": "A squared notebook or graph paper",
+   "kind": "material",
+   "why": "The Day Curve Test needs squared paper for the dot boxes. About ₹30 to ₹60 at a stationery shop.",
+   "url": "https://www.amazon.in/s?k=squared+notebook+maths",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Rule your own grid of 10 by 10 squares on plain paper with a ruler."
+  },
+  {
+   "id": "b-card",
+   "item": "Thin card, a paper cone or a steel tumbler",
+   "kind": "material",
+   "why": "For the beach lamp hood in the challenge. About ₹20 to ₹40 for a few sheets of card.",
+   "url": "https://www.amazon.in/s?k=chart+paper+card+sheets",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Use an empty cereal box or a clean steel tumbler."
+  },
+  {
+   "id": "b-calendar",
+   "item": "A wall calendar or panchangam with sunrise and sunset times",
+   "kind": "material",
+   "why": "The daylight project needs a source of daily sunrise and sunset. About ₹50 to ₹150.",
+   "url": "https://www.amazon.in/s?k=panchangam+calendar",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Use a newspaper weather box or a free weather app on a phone."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing for the game and a score sheet",
+   "kind": "tool",
+   "why": "Printing one page of cards costs about ₹5 at a print shop.",
+   "url": "https://www.amazon.in/s?k=printed+paper",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the cards by hand onto small pieces of paper."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What does the word 'circadian' mean?",
+   "a": "About a day. 'Circa' means about and 'dies' means a day."
+  },
+  {
+   "q": "What is a gene?",
+   "a": "A stretch of DNA that carries the instructions for building one protein."
+  },
+  {
+   "q": "Name the small cluster of neurons in the brain that keeps the cell clocks in step.",
+   "a": "The suprachiasmatic nucleus, or SCN."
+  },
+  {
+   "q": "True or false: melatonin is made in the dark.",
+   "a": "True. The pineal gland makes it at night and bright light lowers it."
+  },
+  {
+   "q": "What builds up in the brain the longer you are awake?",
+   "a": "Adenosine, which makes sleep pressure."
+  },
+  {
+   "q": "Which kind of light does the clock's sensor respond to most strongly?",
+   "a": "Blue light, the kind that fills a daytime sky."
+  },
+  {
+   "q": "Why do olive ridley hatchlings crawl towards the sea?",
+   "a": "They head for the brightest part of their view, which was the sea."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "a1",
+   "story",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a3",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a2",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "g1",
+   "a1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

@@ -569,7 +569,10 @@
    "Day lengthening by roughly 2 thousandths of a second a century. The lean of the axis changing between about 22 and 24.5 degrees over about 41,000 years.",
    "Aitareya Brahmana 3.44: the wording and the place. Zhuangzi chapter 2, Penumbra and Shadow. Heraclitus fragment 6.",
    "Story: how far a flat dial marked for 27 degrees lags when used at 13 degrees (worked out here as reading about one o'clock at two hours past noon). Jaipur's latitude is nearer 26.9 degrees.",
-   "Konark wheels: that no old record describes them as sundials."
+   "Konark wheels: that no old record describes them as sundials.",
+   "Routine parts: the four Draw It First set-ups should give predicted shadows of 30, 45, 20 and 25 centimetres, and a small torch should land within about 2 centimetres of them. Try it with a phone torch and a pocket torch.",
+   "Routine parts, project p1: the paper equatorial dial (stick leaning by the latitude, plate at a right angle, afternoon lines to the left when facing south from the north side, top face used from late March to late September). Check the layout with a real sunny day and a compass before families use it.",
+   "Routine parts, challenge ch1: for a window 100 centimetres tall under a chajja, a flat chajja of 9 to 32 centimetres shades all of it at the 85 degree noon Sun of Delhi in June and lights at least three quarters of it at 38 degrees in December. Check the torch test with a card model."
   ],
   "flashcard_words": [
    "shadow number (ratio)",
@@ -602,6 +605,2234 @@
    "chajja",
    "caesium atom",
    "leap second"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Shadow number",
+   "meaning": "The length of a shadow divided by the height of the upright thing that makes it.",
+   "example": "A 10 centimetre pencil with a 15 centimetre shadow has a shadow number of 1.5.",
+   "art": "A pencil and its shadow with the two lengths marked and a division sign between them."
+  },
+  {
+   "term": "Angle",
+   "meaning": "The amount of turn between two straight lines that meet at a point.",
+   "example": "The corner of a book is a right angle, and the two hands of a clock at 3 o'clock make one.",
+   "art": "Two lines meeting at a point with a curved arrow between them."
+  },
+  {
+   "term": "Degree",
+   "meaning": "The unit for measuring an angle. A full turn is 360 degrees.",
+   "example": "A quarter turn, from flat ground to straight up, is 90 degrees.",
+   "art": "A circle cut into four quarters with 90 degrees marked on one."
+  },
+  {
+   "term": "Height angle (altitude)",
+   "meaning": "The angle between the flat ground and the direction the sunlight comes from.",
+   "example": "When a stick's shadow is as long as the stick, the Sun's height angle is 45 degrees.",
+   "art": "A stick, its shadow and a slanting sunlight line with the angle at the shadow's tip marked."
+  },
+  {
+   "term": "Horizon",
+   "meaning": "The far line where the ground or sea seems to meet the sky.",
+   "example": "At sunrise the Sun sits on the horizon, so its height angle is 0 degrees.",
+   "art": "A flat landscape with the Sun touching the far line of the ground."
+  },
+  {
+   "term": "Parallel rays",
+   "meaning": "Lines of light that run side by side and never meet.",
+   "example": "Sunlight reaches your town as nearly parallel rays, so all of them slant at the same angle.",
+   "art": "Three straight sunbeams running side by side down to a pencil, a ruler and a tree."
+  },
+  {
+   "term": "Scale drawing",
+   "meaning": "A picture in which every length is made smaller by the same number of times.",
+   "example": "A pencil of 10 centimetres is drawn 1 centimetre tall on a drawing that is ten times smaller.",
+   "art": "A small drawing of a pencil and lamp beside the real pencil and lamp, with a ruler under each."
+  },
+  {
+   "term": "Similar triangles",
+   "meaning": "Triangles with the same angles but different sizes.",
+   "example": "The triangle on your paper and the triangle made by a real tower and its shadow can be similar.",
+   "art": "A small triangle drawn inside a big triangle with the matching angles marked."
+  },
+  {
+   "term": "Latitude",
+   "meaning": "How far north or south of the equator a place is, measured as an angle.",
+   "example": "Chennai is at about 13 degrees north and Srinagar is at about 34 degrees north.",
+   "art": "A globe with lines of latitude and Chennai and Srinagar marked."
+  },
+  {
+   "term": "Longitude",
+   "meaning": "How far east or west of a chosen line a place is, measured as an angle.",
+   "example": "Dibrugarh is about 12 degrees east of the line used for Indian clock time, and Dwarka is about 13 degrees west.",
+   "art": "A map of India with vertical lines of longitude and the 82.5 degree line drawn in bold."
+  },
+  {
+   "term": "Equator",
+   "meaning": "The imaginary line round the middle of the Earth, at 0 degrees latitude.",
+   "example": "A traveller who walks north from the equator has a latitude that grows from 0 degrees.",
+   "art": "The Earth with a bold line round its middle."
+  },
+  {
+   "term": "Axis",
+   "meaning": "The imaginary line through the Earth from the North Pole to the South Pole, which the Earth spins around.",
+   "example": "The Earth turns once round its axis in about 24 hours, like a top on its point.",
+   "art": "The Earth drawn with a leaning line through it and a curved arrow showing the spin."
+  },
+  {
+   "term": "Tilt",
+   "meaning": "A lean away from straight up or straight across.",
+   "example": "The Earth's axis leans by about 23.4 degrees, and a sundial's stick leans by the latitude.",
+   "art": "A pole leaning away from an upright line with the angle marked."
+  },
+  {
+   "term": "Equal day and night (equinox)",
+   "meaning": "One of two days each year, in March and September, when day and night last about the same time.",
+   "example": "On those days Chennai's noon Sun stands at 90 minus 13, which is 77 degrees.",
+   "art": "The Earth beside the Sun with the Sun's light lying along the equator."
+  },
+  {
+   "term": "Shanku",
+   "meaning": "The upright stick that old Indian astronomers used to cast a shadow. It was 12 finger-widths tall.",
+   "example": "A shanku set up near Ujjain on a day of equal day and night has a noon shadow of about 5 finger-widths.",
+   "art": "A tall stick 12 units high standing on flat ground with its short noon shadow."
+  },
+  {
+   "term": "Angula",
+   "meaning": "A finger-width, the unit that old Indian astronomers used for lengths.",
+   "example": "A shanku is 12 angulas tall.",
+   "art": "A hand with one finger-width marked."
+  },
+  {
+   "term": "Gnomon",
+   "meaning": "The part of a sundial that casts the shadow.",
+   "example": "The tall wall of the Samrat Yantra in Jaipur is a gnomon.",
+   "art": "A sundial with its slanted stick labelled and the shadow falling on a marked plate."
+  },
+  {
+   "term": "Sundial",
+   "meaning": "A clock that tells the time from the shadow of a gnomon.",
+   "example": "A sundial in a garden shows noon when the Sun is highest in the sky.",
+   "art": "A sundial with the shadow touching an hour line."
+  },
+  {
+   "term": "Pole Star",
+   "meaning": "A star that stays almost still in the northern sky because it lies close to the line of the Earth's axis.",
+   "example": "A gnomon tilted at your latitude points close to the Pole Star.",
+   "art": "The night sky with other stars drawn as small circles round one still star."
+  },
+  {
+   "term": "Samrat Yantra",
+   "meaning": "The largest sundial of the Jantar Mantar observatory in Jaipur, built in the 1720s.",
+   "example": "Its gnomon wall is about 27 metres high and its shadow moves about 1 millimetre each second.",
+   "art": "A huge stone triangle with a staircase along its slope and two curved marble scales beside it."
+  },
+  {
+   "term": "Equation of time",
+   "meaning": "The number of minutes by which a sundial runs ahead of or behind a steady clock on a given date.",
+   "example": "In early November a sundial is about 16 minutes ahead of a steady clock.",
+   "art": "A curve that rises and falls through twelve months with minutes marked up and down."
+  },
+  {
+   "term": "Analemma",
+   "meaning": "The thin figure of eight drawn by the Sun's position in the sky at the same clock time through a year.",
+   "example": "Marking the tip of a stick's shadow at one clock time each week for a year makes an analemma.",
+   "art": "A tall thin figure of eight drawn on the ground by dots."
+  },
+  {
+   "term": "Indian Standard Time",
+   "meaning": "The one clock time used all over India, taken from the Sun's time at the line 82.5 degrees east.",
+   "example": "A watch in Dwarka and a watch in Dibrugarh both show Indian Standard Time.",
+   "art": "A map of India with the 82.5 degree line and two watches showing the same time."
+  },
+  {
+   "term": "Time zone",
+   "meaning": "A region that agrees to use one clock time.",
+   "example": "India uses one time zone, and Russia uses eleven.",
+   "art": "A map cut into bands of different colours with a clock in each band."
+  },
+  {
+   "term": "Bagan time",
+   "meaning": "The clock time kept on many Assam tea gardens, one hour ahead of the national clock.",
+   "example": "A tea garden that starts work at 8 by bagan time starts at 7 by the national clock.",
+   "art": "Two clocks on a tea garden wall, one showing an hour later than the other."
+  },
+  {
+   "term": "Crater",
+   "meaning": "A bowl-shaped hollow on a moon or planet, left by something that crashed into it.",
+   "example": "Some craters near the Moon's poles have floors that the Sun never reaches.",
+   "art": "A round hollow on the Moon with a long shadow inside one side."
+  },
+  {
+   "term": "Solar panel",
+   "meaning": "A flat plate that turns sunlight into electricity.",
+   "example": "A rooftop panel in Chennai is tilted up by about 13 degrees and faces south.",
+   "art": "A rooftop with a tilted panel and a sunbeam meeting it squarely."
+  },
+  {
+   "term": "Chajja",
+   "meaning": "The sloping or flat shade that sticks out above a window or door.",
+   "example": "An old house in Kochi has a chajja above every window to keep out the high Sun and the rain.",
+   "art": "A window with a shade above it and a high sunbeam stopped by the shade."
+  },
+  {
+   "term": "Caesium atom",
+   "meaning": "A kind of atom whose very regular vibrations are used to count the second.",
+   "example": "A caesium atom vibrates 9,192,631,770 times in one second.",
+   "art": "A tiny atom with a wavy arrow beside it and a clock showing one second."
+  },
+  {
+   "term": "Leap second",
+   "meaning": "One extra second added to the clocks now and then, so that clock time keeps up with the Earth's turning.",
+   "example": "Clocks have shown 23:59:60 on a few last days of June or December.",
+   "art": "A digital clock showing 23:59:60."
+  },
+  {
+   "term": "Eclipse",
+   "meaning": "A time when the Moon or the Earth blocks sunlight and throws a shadow on the other.",
+   "example": "In a solar eclipse the Moon's shadow falls on part of the Earth. People never look at the Sun, even then.",
+   "art": "The Sun, the Moon and the Earth in a line with the Moon's shadow falling on the Earth."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined together, such as the smallest piece of water.",
+   "example": "A water molecule has two hydrogen atoms and one oxygen atom joined together.",
+   "art": "Three small balls joined in a bent shape."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull that things with mass have on each other. The Earth's gravity pulls things down.",
+   "example": "A dropped pencil falls because the Earth's gravity pulls it. Scientists measure gravity very well, and they have no final answer to why mass pulls on mass.",
+   "art": "A pencil falling toward the Earth with an arrow pointing down."
+  },
+  {
+   "term": "Protractor",
+   "meaning": "A flat tool, often a half circle, for measuring and drawing angles.",
+   "example": "You set a protractor's centre on the corner of an angle and read the number where the other line crosses its edge.",
+   "art": "A half-circle protractor laid on a drawn angle."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Shadow Number Quiz-Off: a card game of shadow sums",
+   "mins": 25,
+   "players": [
+    "with a parent",
+    "with friends"
+   ],
+   "context": "This is a card game in which players take turns to ask each other a shadow sum from a card. A player who answers before the card is turned over scores points. A player who explains a wrong answer also scores.",
+   "setup": [
+    {
+     "art": "A table with 16 sum cards cut out from the sheet, shuffled and stacked face down, and a pencil and a score sheet.",
+     "caption": "1. Cut out the 16 cards and shuffle them face down in one pile."
+    },
+    {
+     "art": "Two players sitting opposite each other, one reading a card aloud and the other writing an answer on paper.",
+     "caption": "2. The reader reads a card aloud. The other players write their answers on paper."
+    },
+    {
+     "art": "A score sheet with columns for each player and rows for each round.",
+     "caption": "3. Turn the card over to check. Write the points on the score sheet."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "16 shadow sum cards",
+     "items": [
+      {
+       "f": "A 20 centimetre stick has a 40 centimetre shadow. What is the shadow number? Is the Sun higher or lower than 45 degrees?",
+       "b": "The shadow number is 2, because 40 divided by 20 is 2. The shadow is longer than the stick, so the Sun is lower than 45 degrees, at about 27 degrees."
+      },
+      {
+       "f": "A 1 metre post has a 50 centimetre shadow. What is the shadow number? Is the Sun higher or lower than 45 degrees?",
+       "b": "The shadow number is 0.5. The shadow is shorter than the post, so the Sun is higher than 45 degrees, at about 63 degrees."
+      },
+      {
+       "f": "The shadow number is 1.5. A girl is 130 centimetres tall. How long is her shadow?",
+       "b": "195 centimetres, because 130 times 1.5 is 195."
+      },
+      {
+       "f": "The shadow number is 0.5. A tree's shadow is 12 metres long. How tall is the tree?",
+       "b": "24 metres, because 12 divided by 0.5 is 24."
+      },
+      {
+       "f": "The shadow number is 0.75. A water tank's shadow is 9 metres long. How tall is the tank?",
+       "b": "12 metres, because 9 divided by 0.75 is 12."
+      },
+      {
+       "f": "A 3 metre pole's shadow is exactly 3 metres long. What is the Sun's height angle?",
+       "b": "45 degrees, because the shadow is as long as the pole."
+      },
+      {
+       "f": "A town is at 20 degrees north latitude. On a day of equal day and night, how high is the noon Sun?",
+       "b": "70 degrees, because 90 minus 20 is 70."
+      },
+      {
+       "f": "A town is at 30 degrees north latitude. On a day of equal day and night, how high is the noon Sun?",
+       "b": "60 degrees, because 90 minus 30 is 60."
+      },
+      {
+       "f": "On a day of equal day and night the noon Sun stands at 55 degrees. What is the town's latitude?",
+       "b": "35 degrees north, because 90 minus 55 is 35."
+      },
+      {
+       "f": "A sundial stick is made for a town at 18 degrees north. How much does it tilt up from flat?",
+       "b": "18 degrees, the same as the latitude."
+      },
+      {
+       "f": "A sundial's stick in Jaipur tilts up by about 27 degrees. A town 10 degrees south of Jaipur makes a dial. What is its tilt?",
+       "b": "About 17 degrees, because the tilt is the latitude and the town is 10 degrees south."
+      },
+      {
+       "f": "A town is 5 degrees west of the 82.5 degree line. Each degree is 4 minutes. When does the Sun's noon come by the clock?",
+       "b": "At 20 minutes past 12, because 5 times 4 is 20 and west means later."
+      },
+      {
+       "f": "A town is 3 degrees east of the 82.5 degree line. Each degree is 4 minutes. When does the Sun's noon come by the clock?",
+       "b": "At 12 minutes before 12, which is 11:48, because 3 times 4 is 12 and east means earlier."
+      },
+      {
+       "f": "A torch lamp is 60 centimetres high and 90 centimetres from a 20 centimetre stick. How long is the shadow? (Shadow = stick times distance, divided by lamp height minus stick.)",
+       "b": "45 centimetres, because 20 times 90 is 1,800 and 60 minus 20 is 40, and 1,800 divided by 40 is 45."
+      },
+      {
+       "f": "A drawing is ten times smaller than real life. Its shadow line is 3 centimetres long. How long is the real shadow?",
+       "b": "30 centimetres, because 3 times 10 is 30."
+      },
+      {
+       "f": "Two sticks stand in the same sunlight. The short one has a shadow number of 1.2. What is the taller one's shadow number?",
+       "b": "Also 1.2. In the same sunlight every upright thing has the same shadow number."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each card read, with a column for every player",
+     "items": [
+      "Card number, then each player's points.",
+      "Total points for each player at the end."
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the 16 cards and stack them face down. The reader is the player to the left of the dealer. The reader changes after every card.",
+    "The reader turns up the top card and reads the front aloud. The reader does not show the back.",
+    "Everyone else writes an answer on paper. Use the working on the back to check it. You have one minute.",
+    "The reader turns the card over and reads the back. Each player whose answer is right scores 2 points.",
+    "A player whose answer is wrong can score 1 point by explaining, in one sentence, what they did and what the right working is.",
+    "With 2 players, the reader scores 1 point for a card the other player gets wrong, and the other player explains. With 3 players, set one card aside, so that every player is the reader 5 times. With 4 players, each player is the reader 4 times.",
+    "After the last card is read, add up the points. The player with the most points wins. If two players tie, they read the first card from the pile of read cards again together, and the first to answer wins."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Print or copy the card sheet and cut out the 16 cards, with a grown-up using the scissors. Shuffle them and stack them face down. Read the rules aloud.",
+     "say": "Each card is a shadow sum. The reader asks. Everyone writes an answer. Then the back shows how to work it out.",
+     "kid": "Cut out the cards. Shuffle them. Read the rules.",
+     "adult": true,
+     "parent": "Cutting is for the grown-up. Keep the cards in an envelope for next time. The back of each card shows the working."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play through all the cards, taking turns to read. Each time, check the answer and write the points.",
+     "say": "Read the front aloud. Everyone writes. Then check together.",
+     "kid": "Take turns to read a card. Write your answer and check it.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which card was the hardest, and what did you do that helped?",
+       "good": [
+        "Draw a picture or a small triangle first.",
+        "Work out the shadow number first, then multiply or divide."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Add up the points, name the winner and talk about the cards you got wrong.",
+     "say": "Which kind of sum was hardest to do in your head? Why?",
+     "kid": "Add up the points. Say which card was the trickiest.",
+     "adult": false,
+     "think": "Which of these sums would help a builder or an astronomer most?"
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Draw It First, then Two Sticks, One Number: can a drawing predict a shadow, and do two sticks share one number?",
+   "mins": 45,
+   "days": 1,
+   "question": "Can a small drawing predict how long a torch's shadow will be before the torch is switched on? In real sunlight, do a short stick and a tall stick give the same shadow number?",
+   "predict": "Before you draw, guess how close your drawing will come to the real shadow. Then guess if a 10 centimetre pencil and a 20 centimetre ruler will give the same shadow number in the Sun. Say why you think so.",
+   "fair_test": "In part 1 the pencil, the floor and the torch stay the same, and only the lamp's height or distance changes between set-ups. Each shadow is measured three times and the middle value is used, because one measurement can be spoiled by a fuzzy edge. In part 2 both sticks stand side by side on one board. Both shadows are measured within one minute, so that the Sun has not moved.",
+   "results_table": [
+    "Set-up",
+    "Lamp height (cm)",
+    "Lamp distance (cm)",
+    "Shadow predicted by the drawing (cm)",
+    "Shadow measured, 3 tries (cm)",
+    "Middle value (cm)",
+    "Part 2: stick",
+    "Height (cm)",
+    "Shadow (cm)",
+    "Shadow number",
+    "Sun's height angle (degrees)"
+   ],
+   "materials": [
+    {
+     "item": "a small torch, or a phone torch, with a small bright lamp",
+     "qty": 1,
+     "buy": "b-torch"
+    },
+    {
+     "item": "a 10 centimetre pencil, or a pencil with 10 centimetres sticking out of the dough",
+     "qty": 1
+    },
+    {
+     "item": "a 30 centimetre ruler for the second stick, and for measuring",
+     "qty": 1,
+     "buy": "b-geometry"
+    },
+    {
+     "item": "a lump of atta dough or clay for each stick",
+     "qty": 2,
+     "buy": "b-clay"
+    },
+    {
+     "item": "2 sheets of plain A4 paper for the floor, and 4 sheets for drawings",
+     "qty": 6
+    },
+    {
+     "item": "a stack of books to lift the torch to 30 to 50 centimetres",
+     "qty": 1
+    },
+    {
+     "item": "a measuring tape or a metre ruler",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a protractor and a set square or the corner of a book",
+     "qty": 1,
+     "buy": "b-geometry"
+    },
+    {
+     "item": "masking tape or rubber bands to hold the torch steady",
+     "qty": 1
+    },
+    {
+     "item": "a long room, hall or corridor of at least 5 metres, for the cloudy-day backup only",
+     "qty": 1
+    }
+   ],
+   "safety": "Never look at the Sun, not even for a moment, and not at sunrise or sunset. Look down at the shadows only. Never shine the torch into anyone's eyes.",
+   "record": "Fill in the table. For part 1, write each prediction before you switch the torch on. For part 2, write the two shadow numbers side by side. Then write one sentence each for what you think, what you saw and why.",
+   "context": "In part 1 you draw a small picture of a torch and a pencil and use it to predict a shadow before you make it. In part 2 you stand two sticks of different heights in the Sun. You test if every upright thing in the same sunlight has the same shadow number.",
+   "setup": [
+    {
+     "art": "A pencil standing in a lump of dough on a sheet of paper on a floor, with a small torch taped to a stack of books 30 centimetres high and 60 centimetres away, in a dim room.",
+     "caption": "1. Part 1: stand the pencil in dough. Put the torch on books so that its lamp is 30 centimetres high and 60 centimetres from the pencil."
+    },
+    {
+     "art": "A scale drawing on squared paper with a floor line, a pencil 1 centimetre tall, a lamp 3 centimetres up and 6 centimetres away, and a ruled line from the lamp through the pencil's top to the floor.",
+     "caption": "2. Draw it first. On your drawing, 1 centimetre stands for 10 centimetres. Rule a line from the lamp through the top of the pencil to the floor."
+    },
+    {
+     "art": "A ruler lying on the floor beside the real pencil's shadow with the tip of the shadow marked by a pencil dot.",
+     "caption": "3. Switch the torch on. Measure the shadow from the pencil's foot to its tip, and compare it with your drawing."
+    },
+    {
+     "art": "A pencil and a 20 centimetre ruler standing in two lumps of dough on one board in a patch of sunlight, with two shadows lying side by side.",
+     "caption": "4. Part 2: in direct sunlight, stand the pencil and the ruler side by side on one board."
+    },
+    {
+     "art": "A right-angled triangle drawn on paper with the stick as the upright side, the shadow as the flat side and a protractor measuring the angle at the shadow's tip.",
+     "caption": "5. Draw the triangle at full size. Measure the angle at the tip of the shadow. That is the Sun's height angle."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 3,
+     "do": "Lay a sheet of paper on the floor in a room where you can dim the light. Press a lump of dough in the middle. Stand the pencil in it, so that exactly 10 centimetres of pencil stand up. Check with a ruler. Mark a floor line on the paper with a pencil, running away from the pencil, to measure along.",
+     "say": "We will predict a shadow with a drawing. First, how close do you think a drawing on paper can come to a real shadow?",
+     "kid": "Stand the pencil in dough so that 10 centimetres stick up. Lay a straight line on the paper for measuring.",
+     "adult": false,
+     "parent": "Ask for the guess and the reason, and write both at the top of the page. Do not say who is right. The torch will answer."
+    },
+    {
+     "id": "s2",
+     "mins": 8,
+     "do": "Build four set-ups on paper first. In set-up A the lamp is 30 centimetres high and 60 centimetres away. In B it is 30 high and 90 away. In C it is 40 high and 60 away. In D it is 50 high and 100 away. For each one, draw a floor line. Draw the pencil 1 centimetre tall, so that 1 centimetre on paper stands for 10 centimetres in the room. Mark the lamp the same way. Rule a straight line from the lamp through the top of the pencil down to the floor line. Measure the floor line from the pencil to where your ruled line lands. Multiply by 10 and write that as the predicted shadow.",
+     "say": "Light travels in straight lines. So a ruler line can stand in for a ray of light. Where will the ray that touches the top of the pencil land?",
+     "kid": "Draw the four set-ups on paper. Rule the line from the lamp over the pencil's top. Measure where it lands. Multiply by 10.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do you multiply the length on the paper by 10?",
+       "good": [
+        "Because the drawing is ten times smaller than the real room.",
+        "One centimetre on the paper stands for ten centimetres on the floor."
+       ]
+      }
+     ],
+     "parent": "Predicted shadows should come to about 30, 45, 20 and 25 centimetres. A line a little off is fine. The test is how close the drawing and the torch come."
+    },
+    {
+     "id": "s3",
+     "mins": 6,
+     "do": "Dim the room. Tape the torch to the stack of books. Its lamp should be 30 centimetres above the floor and 60 centimetres from the pencil, pointing straight at it. Switch it on. Measure the shadow on the floor from the pencil's foot to the middle of the fuzzy tip. Do this three times, moving the torch away and back each time. Write all three and circle the middle one. Compare it with the drawing's prediction for set-up A.",
+     "say": "Before you measure, say what you expect. Then we measure and see how near the drawing came.",
+     "kid": "Switch on the torch. Measure the shadow three times. Circle the middle number. Compare it with your drawing.",
+     "adult": false,
+     "parent": "The shadow's tip is fuzzy, because the lamp is not a single point. Measure to the middle of the fuzzy edge each time. A gap of a centimetre or two between the drawing and the shadow is normal."
+    },
+    {
+     "id": "s4",
+     "mins": 7,
+     "do": "Repeat the same three measurements for set-ups B, C and D. Change the books for height C and D, and move the torch for the distances. Measure the lamp's height and distance with the ruler every time. Write each measured shadow and the middle value.",
+     "say": "Which set-up do you think will have the longest shadow? Why? Then check.",
+     "kid": "Do set-ups B, C and D the same way. Write the middle number for each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which set-up gave the longest shadow, and what was different about it?",
+       "good": [
+        "B, because the lamp was low and far away.",
+        "A low lamp, or a far lamp at the same height, gives a longer shadow."
+       ]
+      }
+     ],
+     "parent": "Longest should be B at about 45 centimetres. The shortest should be C at about 20. If the numbers differ by more than 3 centimetres from the drawing, check the lamp's height, the pencil's height and the torch's aim."
+    },
+    {
+     "id": "s5",
+     "mins": 3,
+     "do": "Ask your child to say what they think, what they saw and why. Write it in the record.",
+     "say": "What do you think about the drawing method now? What did you see? Why do you think it worked or did not work?",
+     "kid": "Write one sentence each: what I think, what I saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What could make the drawing and the real shadow differ?",
+       "good": [
+        "The lamp is not a single point, so the edge is fuzzy.",
+        "Our measuring could be a little off.",
+        "The torch may not have been at exactly the height we wrote."
+       ]
+      }
+     ],
+     "parent": "Say what this test cannot tell us. It cannot tell us how sunlight behaves, because a torch only one metre away sends out rays that spread. The sunlight part comes next.",
+     "think": "A drawing on paper told you where light would go. What does that say about how light travels?"
+    },
+    {
+     "id": "s6",
+     "mins": 5,
+     "do": "On a sunny day, find a patch of direct sunlight on a floor, a sill or a doorstep. It should last at least 10 minutes. Lay a flat board or a sheet of card there. Press two lumps of dough on it, close together but not shading each other. Stand the 10 centimetre pencil in one, and the 20 centimetre ruler in the other. Check that both stand straight up using a set square or the corner of a book. Do not look at the Sun. If no direct Sun is coming for several days, use the backup in the parent note.",
+     "say": "Both sticks stand in the same sunlight, side by side. The ruler is twice as tall as the pencil. Do you think its shadow will be twice as long, more or less? Why?",
+     "kid": "Stand the pencil and the ruler upright on a board in the Sun. Do not look up at the Sun. Look only at the shadows.",
+     "adult": false,
+     "parent": "Backup for a cloudy week: put the torch as far from the sticks as the room allows, at least 5 metres. Its lamp should be about 1.5 metres above the floor. Use a 5 centimetre stick and a 10 centimetre stick. The numbers will come out close to each other, within about 1 part in 20, but not exactly the same."
+    },
+    {
+     "id": "s7",
+     "mins": 5,
+     "do": "Within one minute, measure both shadows. Measure each from the stick's foot to the tip of its shadow. Write both in the table. Measure again two more times and use the middle value for each.",
+     "say": "We measure both within one minute, so that the Sun has not moved. Why does that matter?",
+     "kid": "Measure the two shadows quickly, one after the other. Do it three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why measure both within a minute?",
+       "good": [
+        "The Sun moves, so the shadow changes as the minutes go by.",
+        "We want both sticks to be in the same sunlight at the same moment."
+       ]
+      }
+     ],
+     "parent": "The Sun's height changes slowly, but over ten minutes a shadow can change by a noticeable amount. Speed makes the test fair."
+    },
+    {
+     "id": "s8",
+     "mins": 4,
+     "do": "For each stick, divide the shadow's length by the stick's height. This is the shadow number. Write both numbers, then compare. They should come out within a few hundredths of each other.",
+     "say": "Work out the shadow number for each stick. Are they the same, or very close? What does that say about every stick in this sunlight?",
+     "kid": "Divide each shadow by its stick's height. Compare the two numbers.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Were the two shadow numbers the same? Why do you think so?",
+       "good": [
+        "Very nearly the same. The sunlight comes in nearly side by side, so every upright thing has one shadow number.",
+        "A small difference is from measuring and the fuzzy edge."
+       ]
+      }
+     ],
+     "parent": "A difference up to about 0.05 is normal. If the numbers are far apart, check that both sticks are upright and that nothing shades them."
+    },
+    {
+     "id": "s9",
+     "mins": 4,
+     "do": "On plain paper, draw a flat line as long as the middle shadow of the ruler, at full size. At one end draw a line straight up that is as tall as the ruler. Join the two tips with a slanting line. This is the sunlight. Use a protractor to measure the angle between the slanting line and the flat line at the shadow's end. This is the Sun's height angle. Write it in the table.",
+     "say": "The slanting line is the sunlight. The angle at the shadow's tip is how high the Sun stands above the ground. How big do you think it is?",
+     "kid": "Draw the stick, the shadow and the slanting sunlight. Measure the angle at the tip of the shadow.",
+     "adult": false,
+     "parent": "Say what the test cannot tell us. A short test at one time of day cannot show how the Sun's height changes through the year. The lesson shows that with sums. The shadow table in activity a1 also turns any shadow number into an angle.",
+     "think": "You found the Sun's height without looking at the Sun. What else could a shadow tell you?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Build your own shadow table with a protractor",
+   "mins": 25,
+   "days": 1,
+   "context": "You draw sunbeams at five different heights and measure the shadow each one makes. This gives a table that turns any shadow number into the Sun's height angle.",
+   "materials": [
+    {
+     "item": "a protractor",
+     "qty": 1,
+     "buy": "b-geometry"
+    },
+    {
+     "item": "a 30 centimetre ruler",
+     "qty": 1,
+     "buy": "b-geometry"
+    },
+    {
+     "item": "a sheet of plain paper, A4, turned the long way",
+     "qty": 1
+    },
+    {
+     "item": "a sharp pencil and a rubber",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Draw five sunbeam triangles, measure the shadows and make the table."
+    }
+   ],
+   "record": "Make a table with five rows: Sun's height angle, shadow length for a 5 centimetre stick, and shadow number. Keep it, because you can use it in the sunlight test and in the other parts of this lesson.",
+   "setup": [
+    {
+     "art": "A sheet of paper with a flat line along the bottom and a 5 centimetre stick drawn straight up at the left end.",
+     "caption": "1. Draw a flat ground line and a 5 centimetre stick standing up at its left end."
+    },
+    {
+     "art": "A protractor with its centre on the top of the stick measuring 75 degrees from a downward line.",
+     "caption": "2. Use the protractor to draw a sunbeam from the top of the stick that slopes down to the ground at 75 degrees."
+    },
+    {
+     "art": "Five sunbeams of different slopes fanning out from the top of the stick to the ground line, with their shadow lengths marked.",
+     "caption": "3. Draw beams at 75, 60, 45, 30 and 15 degrees. Measure each shadow from the stick's foot."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Turn a sheet of paper the long way. Draw a flat line near the bottom, about 25 centimetres long. At the left end, draw a straight stick 5 centimetres tall, standing at a right angle to the line. Use a set square or the corner of a book to check the right angle.",
+     "say": "This is a pretend stick on flat ground. We will draw sunlight coming down at different heights and see how long the shadow is.",
+     "kid": "Draw the ground line and a 5 centimetre stick standing straight up.",
+     "adult": false,
+     "parent": "Use a sharp pencil. A line that is a little thick will add error at the low Sun angles."
+    },
+    {
+     "id": "a1s2",
+     "mins": 12,
+     "do": "Set the protractor's centre on the ground line, to the right of the stick. Its zero line lies along the ground. Make a small dot at 75 degrees. Rule a line from the top of the stick, through the dot, until it hits the ground line. Do the same for 60, 45, 30 and 15 degrees, using a new dot each time. Measure each shadow from the foot of the stick to where the line lands. Write each length.",
+     "say": "A high Sun means a steep beam. A low Sun means a flat beam. Before you measure, which beam do you think makes the longest shadow?",
+     "kid": "Draw five beams at 75, 60, 45, 30 and 15 degrees. Measure each shadow.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which beam made the longest shadow, and why?",
+       "good": [
+        "The 15 degree beam, because it is the flattest.",
+        "The lowest Sun gives the longest shadow."
+       ]
+      }
+     ],
+     "parent": "With a 5 centimetre stick the shadows should be near 1.3, 2.9, 5, 8.7 and 18.7 centimetres. The 15 degree line needs a long ground line, about 20 centimetres."
+    },
+    {
+     "id": "a1s3",
+     "mins": 8,
+     "do": "For each beam, divide the shadow by 5 to get the shadow number. Write the table: angle, shadow, shadow number. Check that the 45 degree number is 1. Then guess the angle for a shadow number of 2. It falls between the 30 and 45 degree rows.",
+     "say": "The shadow number is the shadow divided by the stick's height. A shadow number of 1 means the shadow is as long as the stick. At what angle did that happen?",
+     "kid": "Divide each shadow by 5. Write the shadow number beside each angle. Which angle gives a number of 1?",
+     "adult": false,
+     "parent": "The numbers should be near 0.27, 0.58, 1.0, 1.73 and 3.73. For a number of 2 the angle is about 27 degrees. Small errors in the low Sun rows are normal.",
+     "think": "A shadow number of 2 sits between two rows. What would you say its angle is, about?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Five Indian towns: how high is the noon Sun?",
+   "mins": 25,
+   "days": 1,
+   "context": "You work out the noon Sun's height in five towns from their latitudes, for the day of equal day and night and for late December. Then you turn the heights into the shadow of a 1 metre stick.",
+   "materials": [
+    {
+     "item": "paper, a pencil and a calculator or phone",
+     "qty": 1
+    },
+    {
+     "item": "your shadow table from activity a1, or a protractor and ruler",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Work out the noon Sun's height for five towns and compare the shadows."
+    }
+   ],
+   "record": "Make a table with five rows. For each town write the latitude. Then write the noon Sun's height on a day of equal day and night, and the noon Sun's height in late December. Last write the noon shadow of a 1 metre stick in late December.",
+   "setup": [
+    {
+     "art": "A map of India with five towns marked and their latitudes written beside them.",
+     "caption": "1. Mark Thiruvananthapuram, Chennai, Hyderabad, Delhi and Srinagar on a map with their latitudes."
+    },
+    {
+     "art": "A table with five rows and columns for latitude, Sun's height at equal day and night, Sun's height in December, and shadow length.",
+     "caption": "2. Make the table and fill in the sums."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "Write the five towns and their latitudes in a table: Thiruvananthapuram about 8.5 degrees north, Chennai about 13, Hyderabad about 17.4, Delhi about 28.6 and Srinagar about 34.1. A phone map can confirm each one.",
+     "say": "Which of these towns do you think has the lowest noon Sun in December? Why do you think so?",
+     "kid": "Write the five towns and their latitudes. Guess which has the lowest noon Sun in December.",
+     "adult": false,
+     "parent": "Ask for the guess before any sums are done. Write it down."
+    },
+    {
+     "id": "a2s2",
+     "mins": 10,
+     "do": "On a day of equal day and night, the noon Sun's height is 90 minus the latitude. Work this out for each town. Then in late December the Sun is 23.4 degrees lower, so subtract 23.4 more. Write both heights for each town.",
+     "say": "Ninety minus the latitude gives the noon Sun on the day of equal day and night. In December we take away another 23.4 degrees. Work out all five.",
+     "kid": "Work out two heights for each town. First 90 minus the latitude, then take away 23.4 more.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which town has the lowest noon Sun in December, and by how much is it lower than the highest?",
+       "good": [
+        "Srinagar, at about 32.5 degrees. Thiruvananthapuram has about 58, so Srinagar is about 25 degrees lower.",
+        "The town farthest north has the lowest Sun."
+       ]
+      }
+     ],
+     "parent": "The December heights should be about 58.1, 53.6, 49.2, 38.0 and 32.5 degrees, in the order of the list."
+    },
+    {
+     "id": "a2s3",
+     "mins": 10,
+     "do": "Look up each December angle in your shadow table or draw it with a protractor. Read off the shadow number, and use it to find the noon shadow of a 1 metre stick. Write it in centimetres. Compare the five.",
+     "say": "A bigger shadow number means a longer shadow. Which town has the longest noon shadow of a 1 metre stick in December?",
+     "kid": "Turn each December angle into a shadow number. Write the shadow of a 1 metre stick in centimetres.",
+     "adult": false,
+     "parent": "The shadows should be about 62, 74, 86, 128 and 157 centimetres. A shadow table with a protractor gives answers within about 10 centimetres of these.",
+     "think": "At the same day in December, Srinagar and Thiruvananthapuram stand under the same Sun. Why are their shadows so different?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "One clock or two? Sums and a family debate about time zones",
+   "mins": 25,
+   "days": 1,
+   "context": "You work out how many minutes before or after 12 on the clock the Sun's noon comes in three Indian towns. Then your family argues for and against two clock times for India, each person playing one side.",
+   "materials": [
+    {
+     "item": "paper, a pencil and a calculator or phone",
+     "qty": 1
+    },
+    {
+     "item": "3 slips of paper to write roles on",
+     "qty": 3
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Work out three noon times and hold a ten-minute debate."
+    }
+   ],
+   "record": "Write the three noon times. Then write one reason for and one reason against two time zones, and what you would say to the other side.",
+   "setup": [
+    {
+     "art": "A map of India with a vertical line at 82.5 degrees east and three towns marked east and west of it with their distances in degrees.",
+     "caption": "1. Mark the 82.5 degree line and the three towns on a map of India."
+    },
+    {
+     "art": "Three family members sitting round a table each holding a slip of paper with a role on it.",
+     "caption": "2. Give out the roles and take turns to speak for two minutes each."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 8,
+     "do": "Use this rule. The Sun's noon comes 4 minutes later for every degree of longitude west of the 82.5 degree line. It comes 4 minutes earlier for every degree east of it. Work out the noon time in Dibrugarh (94.9 degrees east), Dwarka (69.0 degrees east) and Kochi (76.3 degrees east). Ignore the date correction for now.",
+     "say": "Which of these three towns do you think has its Sun's noon earliest on the clock? Why do you think so?",
+     "kid": "Work out when the Sun's noon comes in Dibrugarh, Dwarka and Kochi.",
+     "adult": false,
+     "parent": "Expect about 50 minutes before 12 in Dibrugarh, 54 minutes after 12 in Dwarka and 25 minutes after 12 in Kochi. Dibrugarh and Dwarka are about 1 hour 44 minutes apart."
+    },
+    {
+     "id": "a3s2",
+     "mins": 3,
+     "do": "Write three roles on three slips. One is a teacher in a north-eastern town who wants school to start when the Sun is up. One is a railway timetable planner. One is a scientist at the National Physical Laboratory in Delhi, which keeps India's time. Each person draws one and plays it, even if they disagree.",
+     "say": "Each of you will speak for the person on your slip, for two minutes. You may change your mind later.",
+     "kid": "Pick a role from the slips. You will speak for that person.",
+     "adult": false
+    },
+    {
+     "id": "a3s3",
+     "mins": 10,
+     "do": "Hold the debate. Each person speaks for two minutes, using the three-town sums and what they know. After that, each person says whether they changed their mind and why. There is no right answer. Scientists and the government still disagree.",
+     "say": "Say what your person would like and what it would cost someone else. Listen to the others before you decide.",
+     "kid": "Speak for your role. Then say what you think yourself.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is one good reason for each side?",
+       "good": [
+        "For: daylight and the clock match better in the north-east, so lights and sleep suit the Sun.",
+        "Against: one time everywhere avoids confusion for trains and for people who travel."
+       ]
+      }
+     ],
+     "parent": "Do not steer toward an answer. Both sides have real reasons. Some researchers suggest a middle way, moving the whole country half an hour forward. Mention it if no one does.",
+     "think": "Is a clock more like a fact about the Sun, or more like an agreement among people?"
+    },
+    {
+     "id": "a3s4",
+     "mins": 4,
+     "do": "Each person writes one reason for and one reason against two time zones, and what they would say to the other side. Keep the slips.",
+     "say": "Write one reason for, one against, and one sentence to the other side.",
+     "kid": "Write one reason for and one reason against two time zones.",
+     "adult": false
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "A paper sundial against your watch: five days of checking",
+   "days": 7,
+   "mins": 110,
+   "context": "You build a paper sundial with a stick that leans by your town's latitude. Over five days you compare what it says with your watch, and work out how much of the gap comes from your town's longitude.",
+   "materials": [
+    {
+     "item": "a stiff card or the side of a cereal box, A4 size",
+     "qty": 1
+    },
+    {
+     "item": "a new pencil",
+     "qty": 1
+    },
+    {
+     "item": "a protractor and a 30 centimetre ruler",
+     "qty": 1,
+     "buy": "b-geometry"
+    },
+    {
+     "item": "a pair of scissors for the grown-up to cut the card",
+     "qty": 1
+    },
+    {
+     "item": "a small compass or a phone compass app, to find north",
+     "qty": 1,
+     "buy": "b-compass"
+    },
+    {
+     "item": "lumps of clay or dough to hold the dial",
+     "qty": 3,
+     "buy": "b-clay"
+    },
+    {
+     "item": "a watch or phone showing the time to the minute",
+     "qty": 1
+    },
+    {
+     "item": "a sunny window sill, balcony or doorstep that gets direct sun from 10 to 2 on at least three days",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 40,
+     "what": "Find your town's latitude. Build the dial and draw the hour lines."
+    },
+    {
+     "day": 2,
+     "mins": 15,
+     "what": "Set the dial pointing north. At 10, 12 and 2 by the watch, mark where the shadow falls and read the dial."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Repeat the three readings. If the day is cloudy, wait and do it on the next sunny day."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Repeat the three readings."
+    },
+    {
+     "day": 5,
+     "mins": 15,
+     "what": "Repeat the three readings. You need at least three sunny days in all."
+    },
+    {
+     "day": 6,
+     "mins": 5,
+     "what": "Work out the average gap between the dial and your watch."
+    },
+    {
+     "day": 7,
+     "mins": 5,
+     "what": "Compare your gap with the sum for your town's longitude, and write what you found."
+    }
+   ],
+   "record": "Make a table with the day, the watch time and the dial time for each reading, and the gap in minutes. Then write the average gap, and the gap your town's longitude predicts.",
+   "setup": [
+    {
+     "art": "A square of card with a hole in its middle and a pencil pushed through at a right angle, with hour lines drawn 15 degrees apart round the hole.",
+     "caption": "1. Make the dial plate. Push the pencil through the centre at a right angle. Draw hour lines every 15 degrees."
+    },
+    {
+     "art": "A small wedge of clay holding the dial so that the pencil leans up toward the north at your latitude, with a protractor showing the angle.",
+     "caption": "2. Prop the dial so that the pencil points north and leans up by your latitude."
+    },
+    {
+     "art": "A watch beside the dial showing a time, with the pencil's shadow lying across an hour line.",
+     "caption": "3. Read the dial at a time you check on your watch, and write both."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 40,
+     "do": "Look up your town's latitude on a phone map. Ask a grown-up to cut a 15 centimetre square from the card. Mark its centre and make a small hole with a pencil point. Draw a line from the hole to the edge that will be lowest when the dial is propped up. Write 12 at its end. This is the noon line. Centre a protractor on the hole. Draw lines every 15 degrees on both sides of the noon line, up to 75 degrees. Number the left lines 1, 2, 3, 4 and 5 for the afternoon. Number the right lines 11, 10, 9, 8 and 7 for the morning. Push the pencil through the hole at a right angle, with about 8 centimetres sticking out of the numbered face. Hold it in place with a ring of clay.",
+     "say": "Each line is one hour because the Earth turns 15 degrees every hour. Why do you think the lines are the same distance apart?",
+     "kid": "Find your latitude. Make the dial plate and draw the hour lines. Push the pencil through at a right angle.",
+     "adult": true,
+     "parent": "A grown-up cuts the card. The lines are 15 degrees apart because the dial plate is made to face the sky's turning, so the shadow turns evenly. Afternoon lines go to the left of the noon line when you stand north of the dial and look south at it.",
+     "wait": "Choose a sunny window sill for the next day"
+    },
+    {
+     "id": "p1s2",
+     "mins": 15,
+     "do": "On a sunny day, set the dial on a flat sill or step in direct sun. Use the compass to turn the pencil so that it points north. Prop the dial plate with clay so that the pencil leans up from the flat by the angle of your latitude. Check the lean with the protractor. At 10, 12 and 2 by your watch, read which hour line the shadow touches. Write the watch time and the dial time. Do not look at the Sun.",
+     "say": "The pencil points along the Earth's axis, toward the northern sky. What time do you think the dial will show at 12 by your watch?",
+     "kid": "Point the pencil north and tilt it up by your latitude. Read the dial at 10, 12 and 2.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Does the dial agree with your watch?",
+       "good": [
+        "Not exactly. Some difference is normal.",
+        "The dial may be early or late by some minutes, because of where we live and the date."
+       ]
+      }
+     ],
+     "parent": "From late March to late September the shadow falls on the top face. From late September to late March the Sun is on the other side of the dial plate, so the shadow falls on the underside. Draw the lines on the underside too, as a mirror copy, if you start in winter. A paper dial is accurate to about 5 to 10 minutes."
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "Repeat the three readings on another sunny day. Keep the dial in the same place, pointing the same way. Write each pair of times and the gap. If the day is cloudy, wait for the next sunny day. You need at least three sunny days.",
+     "say": "Do the readings again. Is the gap about the same as yesterday?",
+     "kid": "Read the dial at 10, 12 and 2. Write the watch time and the dial time.",
+     "adult": false,
+     "wait": "Wait for another sunny day"
+    },
+    {
+     "id": "p1s4",
+     "mins": 15,
+     "do": "Repeat the three readings again and write the gaps.",
+     "say": "Do the three readings again. Does the gap change from day to day, or stay about the same?",
+     "kid": "Read the dial at 10, 12 and 2 again. Write the gaps.",
+     "adult": false
+    },
+    {
+     "id": "p1s5",
+     "mins": 15,
+     "do": "Repeat the readings on a fifth sunny day if you can. Stop when you have at least three sunny days of readings.",
+     "say": "Do the three readings once more if the Sun is out.",
+     "kid": "Read the dial at 10, 12 and 2 for the last time.",
+     "adult": false
+    },
+    {
+     "id": "p1s6",
+     "mins": 5,
+     "do": "Add all the gaps and divide by the number of readings to find the average gap between the dial and the watch. Write whether the dial is ahead of the watch or behind it.",
+     "say": "Add up the gaps and divide by how many readings you made. This is your average gap.",
+     "kid": "Work out the average gap. Is the dial ahead or behind your watch?",
+     "adult": false,
+     "parent": "If the dial is ahead of the watch, the Sun's noon comes before 12 on the clock, as in the east of India. If it is behind, the Sun's noon comes after 12, as in the west."
+    },
+    {
+     "id": "p1s7",
+     "mins": 5,
+     "do": "Work out what your town's longitude predicts. Take 82.5 minus your town's longitude. Multiply the difference in degrees by 4 to get minutes. If your town is east of the line, the dial is ahead. If it is west, the dial is behind. Compare this with your average gap. Write what could explain any difference.",
+     "say": "Your town's longitude predicts a gap. Is it close to the gap you measured? What else could add to the difference?",
+     "kid": "Work out the gap your town's longitude predicts. Compare it with your measured gap.",
+     "adult": false,
+     "parent": "The date also matters. In early November the dial is about 16 minutes ahead of a steady clock, and in mid February about 14 minutes behind, besides the longitude gap. If your town is within about 2 degrees of the 82.5 degree line, the longitude gap is small. That result is worth writing down too.",
+     "think": "A watch shows what people agreed. A sundial shows where the Sun is. Which one would you trust to say 'now'?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A chajja for a window: shade in June, sunshine in December",
+   "mins": 40,
+   "context": "This is a design problem. You work out how long a window's shade should be. It must block the high noon Sun of June and let in the low noon Sun of December.",
+   "problem": "A window faces south in Delhi, at about 28.6 degrees north. It is 100 centimetres tall. Design a chajja, the shade that sticks out above it. At noon in late June, the whole window must be in shade. At noon in late December, at least three quarters of the window must be in sunlight. There is more than one good answer.",
+   "constraints": [
+    "The chajja must stick out straight from the wall, above the top of the window.",
+    "Build a card model with 1 centimetre for every 10 centimetres, so the window is 10 centimetres tall.",
+    "Test the model with a torch held about a metre away, sloped at the angle the Sun makes at noon.",
+    "Write down the length you chose and why."
+   ],
+   "materials": [
+    "stiff card, scissors for the grown-up, tape and a ruler",
+    {
+     "item": "a small torch",
+     "buy": "b-torch"
+    },
+    {
+     "item": "a protractor",
+     "buy": "b-geometry"
+    },
+    "a tray or a thick book to stand the wall on",
+    "paper for the drawing and a pencil"
+   ],
+   "setup": [
+    {
+     "art": "A card wall standing on a tray with a window cut out and a card chajja sticking out above it.",
+     "caption": "1. Build the card wall with a window 10 centimetres tall and a chajja that sticks out above it."
+    },
+    {
+     "art": "A torch held 1 metre from the wall and tilted so that its beam slopes downward at 85 degrees, with the shade's shadow falling on the window.",
+     "caption": "2. Hold the torch high and slope the beam at the noon Sun's angle for June, about 85 degrees."
+    },
+    {
+     "art": "The same model with the torch beam sloping at 38 degrees, with sunlight reaching far into the window.",
+     "caption": "3. Repeat at the December angle, about 38 degrees, and see how much window is lit."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Draw the wall side-on, with the window as a vertical line 100 centimetres tall. Mark a chajja of a trial length sticking out above it. Draw a line for the June sunbeam at 85 degrees from the ground, touching the tip of the chajja. See where it falls on the wall. Then draw the December beam at 38 degrees from the tip of the chajja.",
+     "say": "A chajja stops sunlight that comes in at a steep angle. Where on the wall does the June beam land? Where does the December beam land? Which do you want to reach the window?",
+     "kid": "Draw the wall, the window and a chajja. From its tip, draw a sunbeam at 85 degrees. Draw another at 38 degrees.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which beam is steeper, the June one or the December one?",
+       "good": [
+        "The June one, at 85 degrees, because the Sun is higher.",
+        "The one with the larger angle."
+       ]
+      }
+     ],
+     "parent": "A beam from the tip of the chajja shows the edge of the shade. Below the beam the wall is in shade. Above it the Sun shines in."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Try the usual fix. Pick a chajja length. Check on the drawing that the June beam from its tip lands below the bottom of the window. Then check that the December beam from its tip shades less than a quarter of the window.",
+     "say": "A longer chajja shades more of the window in every month. How long can it be before it shades too much in December?",
+     "kid": "Pick a chajja length. Check the June beam lands below the window and the December beam shades under a quarter of it.",
+     "adult": false,
+     "parent": "Any length from about 9 to 32 centimetres on the real wall works, which is 0.9 to 3.2 centimetres on the model. At 20 centimetres, the June beam drops about 229 centimetres, so the whole window is in shade. The December beam drops about 16 centimetres, so about 84 in 100 of the window is lit."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Now find a creative fix. Try a tilted chajja, a chajja made of slats, or one that folds up in winter. Build one on your card wall. Test it with the torch at 85 and 38 degrees.",
+     "say": "What other shapes could keep out the high Sun and let in the low Sun?",
+     "kid": "Build a different kind of shade. Test it with the torch at both angles.",
+     "adult": true,
+     "parent": "Scissors are for the grown-up. Test with the torch at a distance of at least one metre, with its beam sloping at the angle. Use a protractor to check the slope of the torch."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 12,
+     "do": "Test your best design. Hold the torch about a metre from the wall and slope its beam at 85 degrees, nearly straight down. Check that the window is in shade. Slope it at 38 degrees and check how much of the window is lit. Write what you found and what you would change.",
+     "say": "Which of your designs worked best? What would you change if the window faced another way?",
+     "kid": "Test your chajja with the torch at both angles. Write what you found.",
+     "adult": false,
+     "think": "Why do old houses in hot towns have chajjas, and what could a house in Srinagar do differently?"
+    }
+   ],
+   "general": [
+    "A fixed flat chajja between about 9 and 32 centimetres long on the real wall.",
+    "A chajja plus a cloth or bamboo screen that can be raised for winter.",
+    "Growing a leafy climber on a frame in front of the window. The leaves block the high Sun in summer. A climber that drops the leaves in winter lets the low Sun in."
+   ],
+   "creative": [
+    "A tilted chajja made of angled slats that stops steep sunlight and lets flatter sunlight through.",
+    "A shade that slides out in summer and slides in during winter.",
+    "A chajja that doubles as a shelf for solar panels."
+   ],
+   "your_turn": "Design a shade for a window of your own, using your own latitude and the same sums. What would change if the window faced east, where the Sun is low in the morning? Is any single shade the best for every season?"
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Shadow numbers and the Sun's height (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can find a shadow number and read the Sun's height from it. It also uses scale drawings and clock times.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A 50 centimetre stick has a 75 centimetre shadow. What is the shadow number?",
+     "opts": [
+      "1.5",
+      "25",
+      "0.67"
+     ],
+     "a": 0,
+     "why": "Shadow number = 75 ÷ 50 = 1.5. If you chose 0.67, you divided the stick by the shadow, which is upside down.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "At the same moment, a 1 metre stick has a 0.8 metre shadow. A 5 metre pole's shadow is ____ metres.",
+     "a": [
+      "4"
+     ],
+     "why": "The number is 0.8, and 5 × 0.8 = 4 metres.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A tall tree and a short bush in the same sunlight have the same shadow number.",
+     "a": true,
+     "why": "True. The tree's shadow is longer, but the number is the same, because both are measured against their own height.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one by where the Sun must be.",
+     "cats": [
+      "Sun is high",
+      "Sun is low"
+     ],
+     "items": [
+      [
+       "a shadow much shorter than its stick",
+       "Sun is high"
+      ],
+      [
+       "a shadow three times as long as its stick",
+       "Sun is low"
+      ],
+      [
+       "a shadow number of 0.3",
+       "Sun is high"
+      ],
+      [
+       "a shadow number of 4",
+       "Sun is low"
+      ],
+      [
+       "a shadow that is half the stick's height",
+       "Sun is high"
+      ]
+     ],
+     "a": "as given",
+     "why": "Shorter than the stick means higher than 45 degrees. Longer than the stick means lower than 45 degrees.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "When a shadow is exactly as long as its stick, the Sun's height angle is ____ degrees.",
+     "a": [
+      "45"
+     ],
+     "why": "The upright stick and the flat shadow are equal, so the sunbeam slopes halfway between flat and straight up.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these shadow numbers in order, from the lowest Sun to the highest Sun: 0.3, 4, 1, 2.",
+     "a": [
+      "4",
+      "2",
+      "1",
+      "0.3"
+     ],
+     "why": "A bigger shadow number means a longer shadow and a lower Sun. So 4 comes first and 0.3 comes last.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "A friend wants to predict a torch shadow before switching the torch on. What should the friend measure and draw?",
+     "lines": 3,
+     "a": "Measure the stick's height, the lamp's height and the lamp's distance. Draw them to scale. Rule a line from the lamp over the top of the stick to the floor. Measure the shadow on the drawing and multiply by the scale.",
+     "why": "A strong answer names the three measurements, the ruled line and the multiplication back to real size.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "On a drawing ten times smaller, a stick is 1.5 centimetres tall. How tall is the real stick?",
+     "opts": [
+      "0.15 centimetres",
+      "15 centimetres",
+      "11.5 centimetres"
+     ],
+     "a": 1,
+     "why": "Real length is the drawn length times 10. So 1.5 × 10 = 15. Dividing by 10 or adding 10 gives the wrong answers.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a stick, its shadow and a slanting line of sunlight. Mark the Sun's height angle.",
+     "a": "An upright stick, a flat shadow along the ground, and a slanting line from the stick's top to the shadow's tip. The angle is marked between the slanting line and the ground, at the shadow's tip.",
+     "why": "The angle sits at the shadow's tip, between the ground and the beam. It is not the angle at the stick.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each place to the noon Sun's height on a day of equal day and night.",
+     "pairs": [
+      [
+       "a town at 10 degrees north",
+       "80 degrees"
+      ],
+      [
+       "a town at 30 degrees north",
+       "60 degrees"
+      ],
+      [
+       "a town at 45 degrees north",
+       "45 degrees"
+      ],
+      [
+       "a town on the equator",
+       "90 degrees"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each answer is 90 minus the latitude. On the equator the noon Sun stands straight overhead on that day.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Which says how high the Sun is?",
+     "opts": [
+      "Kilometres above the ground",
+      "The length of the stick",
+      "An angle above the ground"
+     ],
+     "a": 2,
+     "why": "The Sun is about 15 crore kilometres away all day, so kilometres do not change. How steeply its light comes down is measured as an angle.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A stick tilted to point along the Earth's axis gets a shadow that turns by the same amount every hour.",
+     "a": true,
+     "why": "True. The Earth turns 15 degrees every hour, and the Sun circles a stick along the axis evenly, so the shadow turns 15 degrees each hour.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Should every part of a big country use one clock time?",
+     "views": [
+      {
+       "who": "A railway timetable planner (an imagined view)",
+       "says": "One time everywhere keeps timetables simple and avoids mistakes."
+      },
+      {
+       "who": "A teacher in a far north-eastern town (an imagined view)",
+       "says": "School should start when the Sun is up, so the clock should follow our Sun."
+      }
+     ],
+     "ask": "Which reason matters more to you? What could the other side do to help?",
+     "a": "Answers vary. A strong answer takes one side and says what the other side could do. For example, a clear time border or a school day that starts earlier.",
+     "why": "Both views have real costs. One time is simple, and many times follow the Sun better.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Your sundial says noon, but your watch says 12:20. Give one reason for the gap.",
+     "lines": 2,
+     "a": "Your town may be west of the line that sets India's clock, and every degree west makes the Sun's noon 4 minutes later. Or the date is one when a sundial runs behind a steady clock.",
+     "why": "A strong answer gives longitude or the date, with the number of minutes it adds.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "The Sun's highest point reaches Kolkata before Mumbai. Why?",
+     "opts": [
+      "Kolkata is farther east, so the Sun reaches it first",
+      "Kolkata stands higher above the sea",
+      "The Earth is more tilted over Mumbai"
+     ],
+     "a": 0,
+     "why": "The Earth turns toward the east, so places farther east meet the Sun first. Height above the sea and tilt do not change the order.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Latitude, tilt and tall things (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet uses shadow numbers to find tall things, links a town's latitude to the noon Sun and the sundial's tilt, and asks about clock times.",
+   "items": [
+    {
+     "t": "fill",
+     "p": "A 4 metre pole has a 6 metre shadow. The shadow number is ____.",
+     "a": [
+      "1.5"
+     ],
+     "why": "6 ÷ 4 = 1.5.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A 1 metre stick has a 0.5 metre shadow. At that moment a temple's shadow is 40 metres. How tall is the temple?",
+     "opts": [
+      "20 metres",
+      "80 metres",
+      "40.5 metres"
+     ],
+     "a": 1,
+     "why": "The number is 0.5, so the temple is 40 ÷ 0.5 = 80 metres. 20 comes from multiplying by 0.5 and not dividing. 40.5 comes from adding.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "A town is at 15 degrees north. On a day of equal day and night, how high is the noon Sun in degrees?",
+     "a": "75",
+     "why": "The noon Sun is 90 minus the latitude, so 90 − 15 = 75 degrees.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A town is at 25 degrees north. About how high is the noon Sun in late December?",
+     "opts": [
+      "About 65 degrees",
+      "About 48 degrees",
+      "About 42 degrees"
+     ],
+     "a": 2,
+     "why": "On a day of equal day and night the height is 90 − 25 = 65. In December the Sun is 23.4 degrees lower, so about 41.6 degrees. 65 forgets the December drop. 48 adds the lean instead of taking it away.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "In late December the noon Sun is higher in Kochi than in Delhi.",
+     "a": true,
+     "why": "True. Kochi is farther south, at about 10 degrees north, so its noon Sun stands higher than Delhi's, at about 29 degrees north.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "In late June in Delhi, a 1 metre stick has a noon shadow of only 9 centimetres. Why so short?",
+     "lines": 3,
+     "a": "In June the northern half of the Earth leans toward the Sun, so the noon Sun is very high, about 85 degrees. A high Sun gives a short shadow. In December the Earth leans away, so the Sun is low and the shadow is long.",
+     "why": "A strong answer links the Earth's lean, a high Sun and a short shadow.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Order these by sundial tilt, flattest first: Chennai (13 degrees), Jaipur (27), Srinagar (34), Thiruvananthapuram (8.5).",
+     "a": [
+      "Thiruvananthapuram",
+      "Chennai",
+      "Jaipur",
+      "Srinagar"
+     ],
+     "why": "The tilt equals the latitude, so the order follows the latitudes from smallest to largest.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "At the North Pole, the stick of a sundial would stand ____.",
+     "a": [
+      "straight up",
+      "upright",
+      "vertical"
+     ],
+     "why": "The latitude there is 90 degrees, so the stick tilts up by 90 degrees and stands straight up.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a flat ground line and a sundial stick that rises from it at 20 degrees, pointing north. Mark the angle.",
+     "a": "A flat ground line and a slanting stick rising from it at 20 degrees. The angle is marked between ground and stick. The word north is at the stick's high end.",
+     "why": "A sundial stick leans by the latitude from the ground, not from the vertical.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each town's position to when the Sun's noon comes by the clock, ignoring the date.",
+     "pairs": [
+      [
+       "5 degrees west of the clock line",
+       "20 minutes after 12"
+      ],
+      [
+       "5 degrees east of the clock line",
+       "20 minutes before 12"
+      ],
+      [
+       "10 degrees west of the clock line",
+       "40 minutes after 12"
+      ],
+      [
+       "2.5 degrees east of the clock line",
+       "10 minutes before 12"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each degree is 4 minutes. West means later and east means earlier.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A sundial and a watch differ. Which two things explain the gap?",
+     "opts": [
+      "The town's longitude and the date of the year",
+      "The sundial's colour and its size",
+      "The weather and the heat of the day"
+     ],
+     "a": 0,
+     "why": "Longitude shifts the Sun's noon by 4 minutes a degree. The date adds up to about 16 minutes ahead or 14 minutes behind. Colour, size and weather do not change when noon comes.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Some researchers say India should keep one time but move all clocks forward half an hour. What do people say?",
+     "views": [
+      {
+       "who": "A researcher who suggests this",
+       "says": "One clock a little closer to the east's Sun, with no time border to cause confusion."
+      },
+      {
+       "who": "A railway timetable planner (an imagined view)",
+       "says": "Changing every timetable and device at one time would cause many mistakes."
+      },
+      {
+       "who": "A parent in western India (an imagined view)",
+       "says": "Mornings would be darker there when school begins."
+      }
+     ],
+     "ask": "Whose problem is the biggest? Is there a fourth idea?",
+     "a": "Answers vary. A strong answer picks one problem and gives a reason, or suggests school or work hours that differ from region to region.",
+     "why": "No single choice helps everyone, and each view names a real cost.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "A friend says, 'A shorter stick has a smaller shadow number.' Explain what is wrong.",
+     "lines": 2,
+     "a": "In the same sunlight every upright thing has the same shadow number. The shorter stick has a shorter shadow, but dividing by its smaller height gives the same number.",
+     "why": "A strong answer separates the length of the shadow from the number, and says the number stays the same.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A drawing is ten times smaller. On it, the shadow line is 3.2 centimetres long. How long is the real shadow?",
+     "opts": [
+      "3.2 centimetres",
+      "32 centimetres",
+      "13.2 centimetres"
+     ],
+     "a": 1,
+     "why": "Multiply by 10 to go back to real size, so 3.2 × 10 = 32. Leaving 3.2 forgets the scale, and 13.2 adds instead of multiplying.",
+     "outcome": 2
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Post, 1 metre, shadow 2. Pole, 3 metres, shadow 6. Rod, 2 metres, shadow 3. Tree, 5 metres, shadow 10.",
+     "a": "The 2 metre rod, because its shadow number is 1.5 and the others are 2.",
+     "why": "Divide each shadow by its height. Three give 2. In one sunlight every upright thing has the same number, so the rod's reading shows a different moment or a measuring slip.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty sums, odd clocks and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet asks you to check faulty sums and think about what they mean for shadows and clocks. It also asks you to weigh arguments that scientists have not settled.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A pencil of 10 centimetres has a 6 centimetre shadow. A friend says a 20 centimetre ruler has a 16 centimetre shadow, adding 10. What is wrong?",
+     "opts": [
+      "Shadows grow in proportion, so the shadow is 12 centimetres",
+      "Nothing, adding is right",
+      "The ruler's shadow is 3 centimetres"
+     ],
+     "a": 0,
+     "why": "The number is 6 ÷ 10 = 0.6. The ruler's shadow is 20 × 0.6 = 12. A shadow is a fixed share of the height, not height plus a fixed length.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A torch very close to a stick gives the same shadow number for a tall stick as for a short one.",
+     "a": false,
+     "why": "False. The rays of a close torch spread out, so a taller stick gets a longer share of the spread, and the numbers differ. Sunlight is far enough away for the numbers to match.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "At 30 degrees, a 10 metre pole's shadow is about 17.3 metres. A 20 metre pole's is about ____ metres.",
+     "a": [
+      "34.6",
+      "35",
+      "34"
+     ],
+     "why": "The shadow number is 1.73, so 20 × 1.73 = 34.6 metres.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "In late June in Delhi the noon Sun is about 85 degrees high. How does a 1 metre stick's shadow look?",
+     "opts": [
+      "Longer than the stick",
+      "Very short, about 9 centimetres",
+      "There is no shadow at all"
+     ],
+     "a": 1,
+     "why": "At 85 degrees the Sun is nearly overhead, so the shadow is short but not zero. A shadow number of about 0.09 gives 9 centimetres.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "At 13 degrees north in late June, 90 − 13 + 23.4 is more than 90. What does that say about the shadow?",
+     "lines": 3,
+     "a": "The noon Sun has passed overhead and stands a little to the north. So the noon shadow falls on the south side of the stick.",
+     "why": "A strong answer says the Sun is north of overhead and the shadow points south.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw the Earth as a circle with its tilted axis. Add a sundial stick for a northern town, parallel to the axis.",
+     "a": "A circle for the Earth and a line through it, leaning from upright. A stick near the top of the circle is drawn tilted the same way as that line.",
+     "why": "The gnomon is parallel to the axis, so the lines never meet and slant the same way.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A sundial maker in Jaipur (27 degrees north) wants a dial for Thiruvananthapuram (8.5 degrees north). What must change?",
+     "opts": [
+      "Nothing, the Sun is the same",
+      "Only the height of the stick",
+      "The stick's tilt, to about 8.5 degrees"
+     ],
+     "a": 2,
+     "why": "The tilt of the stick equals the latitude, so it must be lowered from 27 to about 8.5 degrees. The Earth's axis is the same line for everyone, but its slope above the ground differs.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each idea to what it tells you.",
+     "pairs": [
+      [
+       "Gnomon",
+       "casts the shadow"
+      ],
+      [
+       "Dial plate",
+       "carries the hour lines"
+      ],
+      [
+       "Equation of time",
+       "minutes to add for the date"
+      ],
+      [
+       "Longitude correction",
+       "minutes to add for the place"
+      ]
+     ],
+     "a": "as given",
+     "why": "A sundial has a part that makes the shadow and a part that shows the hour. Two corrections turn the dial time into clock time.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A town is 6 degrees west of the clock line. When does the Sun's noon come by the clock, ignoring the date?",
+     "opts": [
+      "About 24 minutes after 12",
+      "About 24 minutes before 12",
+      "About 6 minutes after 12"
+     ],
+     "a": 0,
+     "why": "6 × 4 = 24 minutes. West means the Sun arrives later. 6 minutes forgets to multiply by 4.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Some Assam tea gardens keep 'bagan time', an hour ahead of the national clock. Should each community keep its own time?",
+     "views": [
+      {
+       "who": "A tea garden worker (an imagined view)",
+       "says": "Work should start when the daylight does, so our own time suits us."
+      },
+      {
+       "who": "A train guard (an imagined view)",
+       "says": "Different clocks in neighbouring places cause missed trains and mistakes."
+      },
+      {
+       "who": "A National Physical Laboratory scientist who proposed two zones in 2018",
+       "says": "Two zones would fit daylight better and still keep one time in each large region."
+      }
+     ],
+     "ask": "Which would you choose, and what would you do to reduce its problem?",
+     "a": "Answers vary. A strong answer picks one view, says what it costs and offers a way to lessen it, such as printing both times on timetables.",
+     "why": "Each view solves one problem and makes another. Scientists and governments still disagree.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out and why? Longitude, equation of time, latitude, time zone.",
+     "a": "Latitude, because it changes the Sun's height but not when the Sun's noon comes by the clock.",
+     "why": "The other three are about clock time. Longitude and the equation of time change when noon comes, and a time zone is the agreement about it.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A day is now 86,400 seconds counted by atoms. Is a day still real, or a number people chose? Give a reason.",
+     "lines": 3,
+     "a": "Answers vary. One view is that the day is real, because the Earth really turns, and the second only measures it. Another is that the length of a day is an agreement, since people chose to average it and later chose to count atoms.",
+     "why": "A strong answer gives a reason and notices that the Earth's turning and our counting have separated.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A girl predicts a 24 centimetre shadow from her drawing. The torch's shadow measures 27 centimetres. What is the best next step?",
+     "opts": [
+      "Say that drawings cannot predict shadows",
+      "Throw away the 27 and keep the 24",
+      "Check the lamp's height and distance, then repeat"
+     ],
+     "a": 2,
+     "why": "A gap of 3 centimetres is larger than usual, so first check the measurements and repeat. One gap does not prove the method wrong, and a measurement cannot be thrown out for disagreeing.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Sunlight travels in straight lines on the Moon too. So a crater wall's shadow can show the wall's height.",
+     "a": true,
+     "why": "True. Galileo reasoned this way about lunar mountains, and spacecraft that measure heights with radar and laser agree with the shadow method.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Name one reason a measured torch shadow can differ a little from the drawing's prediction.",
+     "lines": 2,
+     "a": "The lamp is not a single point, so the shadow's edge is fuzzy. The measuring may be off a little. The lamp may not be at exactly the height written down.",
+     "why": "A strong answer names a real source of error and does not blame the method.",
+     "outcome": 2
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A 2 metre pole has a 3 metre shadow. A 6 metre tree stands beside the pole. How long is the tree's shadow?",
+   "opts": [
+    "7 metres",
+    "9 metres",
+    "6 metres"
+   ],
+   "a": 1,
+   "why": "The pole's shadow number is 3 ÷ 2 = 1.5. The tree's number is the same, so the tree's shadow is 6 × 1.5 = 9 metres. 7 metres comes from adding the pole's extra length, and 6 metres wrongly says that shadow equals height.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A torch 40 centimetres away lights a pencil and a ruler. Their shadow numbers differ. Why?",
+   "opts": [
+    "The ruler is made of a different material",
+    "Shadow numbers cannot be measured indoors",
+    "Rays from a near torch spread out"
+   ],
+   "a": 2,
+   "why": "Sunlight arrives almost side by side, so every upright thing has one number. Rays from a close torch spread out, so the numbers differ. The farther the torch, the nearer the numbers come to being equal.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A stick's shadow is twice as long as the stick. Where is the Sun?",
+   "opts": [
+    "Lower than 45 degrees",
+    "Higher than 45 degrees",
+    "Exactly 45 degrees"
+   ],
+   "a": 0,
+   "why": "A shadow as long as the stick means 45 degrees. A longer shadow means a lower Sun. If you chose higher, remember that a high Sun makes a short shadow.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A 1 metre stick has a noon shadow of 0.4 metres on Monday and 1.2 metres on Friday. Which day has the higher Sun?",
+   "opts": [
+    "Friday, with the longer shadow",
+    "Both days have the same Sun",
+    "Monday, with the shorter shadow"
+   ],
+   "a": 2,
+   "why": "Monday's shadow number is 0.4 and Friday's is 1.2. A smaller number means a higher Sun. A longer shadow always comes from a lower Sun.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A drawing is ten times smaller than real life. Its shadow line measures 4.5 centimetres. How long is the real shadow?",
+   "opts": [
+    "45 centimetres",
+    "4.5 centimetres",
+    "14.5 centimetres"
+   ],
+   "a": 0,
+   "why": "Every length on the drawing is ten times smaller, so multiply by 10. 4.5 × 10 = 45. Adding 10 gives 14.5, which is the wrong operation.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why can a line ruled on paper predict where torch light falls?",
+   "opts": [
+    "Paper copies the torch's brightness",
+    "Light goes straight, and a small triangle keeps its angles",
+    "The pencil bends the light to fit"
+   ],
+   "a": 1,
+   "why": "Light travels in straight lines, so a ruled line can stand in for a ray. Shrinking a triangle keeps its angles, so the small drawing and the real set-up have the same shape.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "On a day of equal day and night, a town is at 20 degrees north. How high is the noon Sun?",
+   "opts": [
+    "20 degrees",
+    "110 degrees",
+    "70 degrees"
+   ],
+   "a": 2,
+   "why": "The noon Sun's height on that day is 90 minus the latitude, so 90 − 20 = 70 degrees. If you chose 20, you gave the latitude and not the Sun's height.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Which town has the lowest noon Sun in late December?",
+   "opts": [
+    "Srinagar, about 34 degrees north",
+    "Chennai, about 13 degrees north",
+    "Thiruvananthapuram, about 8.5 degrees north"
+   ],
+   "a": 0,
+   "why": "The farther north a town is, the lower its noon Sun, and in December the Sun is lower everywhere. Srinagar is farthest north in this list.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A town is at 11 degrees north. By how much should its sundial's stick tilt up from flat?",
+   "opts": [
+    "79 degrees",
+    "11 degrees",
+    "90 degrees"
+   ],
+   "a": 1,
+   "why": "The stick must point along the Earth's axis, and that means tilting up by the latitude. 79 degrees is 90 minus the latitude, which is the lean of a dial plate and not the stick. 90 degrees is a stick standing straight up, which suits only a pole.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A sundial made in Jaipur is used in Chennai. What goes wrong?",
+   "opts": [
+    "Its hour lines were drawn for another latitude",
+    "The Sun turns slower over Chennai",
+    "Shadows are fainter in the south"
+   ],
+   "a": 0,
+   "why": "A flat dial marked for one latitude shows wrong hours at another, because the Sun's path crosses the sky at a different slope there. The Earth turns at the same rate everywhere.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A watch in Dwarka and a watch in Dibrugarh show the same time. Their sundials differ by nearly two hours. Why?",
+   "opts": [
+    "The Earth turns faster over Assam",
+    "One of the two sundials must be tilted wrongly",
+    "Clock time follows one line, and the Sun's noon moves with longitude"
+   ],
+   "a": 2,
+   "why": "The Earth turns 1 degree every 4 minutes. So the Sun's noon reaches places farther east earlier. India's clocks all follow one line, so the clocks agree while the sundials do not.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "In early November a sundial reads 16 minutes ahead of a steady clock in the same town. What does this show?",
+   "opts": [
+    "The sundial is broken",
+    "Days by the Sun are not all the same length",
+    "The clock gains time in November"
+   ],
+   "a": 1,
+   "why": "The Earth's path round the Sun is a squashed circle, and its axis leans. So some days by the Sun are a little longer than 24 hours and others a little shorter. The difference builds up. Nothing is broken.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which is a reason against giving India two clock times?",
+   "opts": [
+    "A time border could confuse train timetables",
+    "Daylight in the north-east starts much earlier",
+    "Tea gardens already keep their own time"
+   ],
+   "a": 0,
+   "why": "This is the reason the government gives for keeping one time. The other two are reasons given for two times. Both sides have real reasons, and the question is still open.",
+   "outcome": 6
+  }
+ ],
+ "applications": [
+  "Architects use shadow sums to check where a new building's shadow falls at noon in late December. This shows if a neighbour's garden or window would stay dark all winter.",
+  "A fixed rooftop solar panel in India faces south and tilts up by about the latitude. In Bengaluru, at about 13 degrees north, that is a gentle slope. Look at a panel on a rooftop and notice how steep it is.",
+  "Engineers who set rows of solar panels find the longest noon shadow of the year, in late December. They leave a gap between rows at least that wide.",
+  "Old houses in hot towns have a chajja over each window. Its length is a shadow sum. It stops the high Sun of summer and lets in the low Sun of winter.",
+  "The Jantar Mantar in Jaipur lets a visitor read the time to about 2 seconds. Visit it, or look at its pictures, and notice how large the dials are.",
+  "A farmer who plants coconut palms in rows can choose the gap with the same sums. One tree's noon shadow should not fall on the next tree's leaves.",
+  "Railways, phone clocks and banks all use India's one clock time. A ticket booked in Guwahati and one booked in Gandhinagar mean the same hour."
+ ],
+ "spotted": [
+  {
+   "text": "On a sunny day, hold up a pencil and a bigger thing like a water bottle next to each other on a sill. Look at their shadows. Notice that the bottle's shadow is longer, and that both are the same number of times their heights.",
+   "art": "A pencil and a water bottle on a sill with their shadows lying side by side."
+  },
+  {
+   "text": "Look at the shade over a window or a balcony in your building or in an old house. Notice how far it sticks out, and think about whether it keeps out the noon Sun in summer.",
+   "art": "A window with a long shade above it and a slanting line of sunlight."
+  },
+  {
+   "text": "Look at a rooftop solar panel or a solar water heater on a building near you. Notice which way it faces and how steeply it is tilted.",
+   "art": "A rooftop with a solar panel tilted up toward the south."
+  },
+  {
+   "text": "At the same time on two different days in different months, notice how long your own shadow is on the ground. Notice that it is longer in winter than in summer at noon.",
+   "art": "A child's shadow on a ground in two seasons, short in summer and long in winter."
+  },
+  {
+   "text": "Look at a temple, a gopuram or a clock tower and notice the shadow it throws in the late afternoon. Notice that the shadow is much longer than the building at 4 or 5 o'clock.",
+   "art": "A tall gopuram with a very long shadow stretching across a courtyard in late afternoon."
+  },
+  {
+   "text": "Look at the clock on a phone, a station and a bank. Notice that they all show the same time, though the Sun is at a different height in each part of India.",
+   "art": "Three clocks showing the same time with different Sun positions in the sky behind each."
+  }
+ ],
+ "ask_kids": [
+  "If you could stand a stick on the ground at the same time every day for a year, what do you think the shadow would do?",
+  "Your friend lives in Assam and you live in Gujarat. You both have the same clock time. Whose sunrise is first, and how do you know?",
+  "A bee has no ruler and no drawing. How could a bee still keep track of the Sun's angle?"
+ ],
+ "jokes": [
+  {
+   "j": "What is the tallest thing in the world at 4 in the evening?",
+   "a": "Your shadow."
+  },
+  {
+   "j": "I measured my shadow and found it was 3 metres long. My friend said, 'Have you grown?'",
+   "a": "I said, 'No, it is just late afternoon.'"
+  },
+  {
+   "j": "My uncle in Assam says he gets up with the Sun every morning.",
+   "a": "He is very proud of it, until we remind him that the Sun gets up at 4:30."
+  },
+  {
+   "j": "A student wrote a very long answer to a shadow question and the teacher said it was too long.",
+   "a": "The student said, 'It was written when the Sun was low.'"
+  },
+  {
+   "j": "What do you call a clock that only works when the Sun is out?",
+   "a": "A sundial with a part-time job."
+  },
+  {
+   "j": "A sundial made in Jaipur was moved to Chennai and showed the wrong afternoon hours. Its owner said, 'It is the Chennai heat.'",
+   "a": "The mason said, 'No, it is the 14 degrees of latitude.'"
+  },
+  {
+   "j": "Why did the girl bring a ruler to the temple?",
+   "a": "She wanted to measure the tower's shadow, and she did not want to climb it."
+  },
+  {
+   "j": "Why did the torch do so well at the scale drawing?",
+   "a": "Its light always went in straight lines."
+  },
+  {
+   "j": "What do you get if you measure your shadow twice, once at noon and once at 5 o'clock?",
+   "a": "Two very different heights and one very confused tailor."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A tower's shadow is 18 metres long at the moment a 1.5 metre stick has a 0.9 metre shadow. How tall is the tower? Show the shadow number.",
+   "answer": "30 metres.",
+   "explain": "The shadow number is 0.9 ÷ 1.5 = 0.6. The tower's shadow is 0.6 times its height, so its height is 18 ÷ 0.6 = 30 metres.",
+   "math_unit": "math.length.standard-units-length.L5",
+   "how": "e1",
+   "context": "This problem uses a shadow number from a small stick to find the height of a tall thing.",
+   "why_maths": "A ratio found on a small stick gives a length that nobody could reach with a ruler."
+  },
+  {
+   "problem": "A town is 7.5 degrees west of the line that sets India's clock. The Earth turns 360 degrees in 24 hours. At what clock time does the Sun's noon come, ignoring the date? Show where the 4 minutes comes from.",
+   "answer": "12:30.",
+   "explain": "360 degrees in 24 hours is 15 degrees an hour, which is 1 degree every 4 minutes. 7.5 × 4 = 30 minutes. West means later, so noon comes at 12:30.",
+   "math_unit": "math.time.telling-time.L5",
+   "context": "This problem turns an angle on the map into minutes on the clock.",
+   "why_maths": "A turn of the Earth is both an angle and a time, so the same number links the map and the clock."
+  },
+  {
+   "problem": "A torch lamp is 45 centimetres high and 90 centimetres from a 15 centimetre stick. Use shadow = stick × distance ÷ (lamp height − stick) to find the shadow. Then say how long the shadow line is on a drawing ten times smaller.",
+   "answer": "45 centimetres, and 4.5 centimetres on the drawing.",
+   "explain": "The lamp height minus the stick is 45 − 15 = 30. Then 15 × 90 = 1,350 and 1,350 ÷ 30 = 45. On a drawing ten times smaller, 45 ÷ 10 = 4.5 centimetres.",
+   "math_unit": "math.length.standard-units-length.L5",
+   "context": "This problem checks what a scale drawing predicts by using the sum as well.",
+   "why_maths": "Two different methods that agree show that the drawing and the sum describe the same light."
+  },
+  {
+   "problem": "A shadow table gives these numbers for a 5 centimetre stick: 75 degrees 1.3, 60 degrees 2.9, 45 degrees 5, 30 degrees 8.7, 15 degrees 18.7 centimetres. Draw a graph of angle across and shadow up. Does the line rise evenly? Where does it rise fastest?",
+   "answer": "No. It rises slowly for high angles and very fast at low angles.",
+   "explain": "From 75 to 45 degrees the shadow grows by 3.7 centimetres. From 45 to 15 degrees it grows by 13.7 centimetres. Equal steps of angle give unequal steps of shadow, so the graph curves up steeply at the left.",
+   "math_unit": "math.data.line-graphs.L5",
+   "context": "This problem uses the numbers from the shadow table to find a pattern in a graph.",
+   "why_maths": "The graph shows why a low Sun makes a very long shadow, and why the shadow of an upright stick turns unevenly."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.light.L5",
+  "title": "Follow the Light",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Reading the Samrat Yantra at the Jantar Mantar in Jaipur",
+   "channel": "to be found",
+   "status": "find-id",
+   "mins": 5,
+   "youtube": "",
+   "why": "To see how large a sundial reads time to a few seconds and how the shadow moves along its marble scale.",
+   "check": "Not yet found. Find one, watch it, and check that it gives the gnomon as about 27 metres and the scale marked to about 2 seconds, or does not give numbers."
+  },
+  {
+   "title": "How a shadow stick shows the Sun's height and your latitude",
+   "channel": "to be found",
+   "status": "find-id",
+   "mins": 6,
+   "youtube": "",
+   "why": "To see a stick's noon shadow used to work out the Sun's height and a place's latitude.",
+   "check": "Not yet found. Find one, watch it, and check that it never asks anyone to look at the Sun."
+  },
+  {
+   "title": "Why India has one time zone and what two time zones would mean",
+   "channel": "to be found",
+   "status": "find-id",
+   "mins": 6,
+   "why": "To hear both sides of the argument about one clock time for the whole country.",
+   "youtube": "",
+   "check": "Not yet found. Find one, watch it, and check that it presents both the argument for and the argument against two time zones fairly."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-torch",
+   "item": "A small LED torch with a small bright lamp",
+   "kind": "tool",
+   "why": "The drawing test and the chajja test need a small lamp. A phone torch also works. A small torch costs about ₹100 to ₹250.",
+   "url": "https://www.amazon.in/s?k=small+led+torch+pocket",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Use the torch on a phone and hold it in place with tape."
+  },
+  {
+   "id": "b-geometry",
+   "item": "A geometry box with a protractor, a 30 centimetre ruler and a set square",
+   "kind": "tool",
+   "why": "For measuring angles and drawing lines in the experiment, the shadow table and the sundial. About ₹60 to ₹150.",
+   "url": "https://www.amazon.in/s?k=geometry+box+protractor+set+square",
+   "used_in": [
+    "e1",
+    "a1",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Cut a quarter of a circle from stiff card and mark every 5 degrees, using the corner of a book to check the right angle."
+  },
+  {
+   "id": "b-tape",
+   "item": "A measuring tape of 3 metres",
+   "kind": "tool",
+   "why": "For measuring the lamp's height and distance. A tailor's tape costs about ₹30 to ₹100.",
+   "url": "https://www.amazon.in/s?k=measuring+tape+3+metre",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Mark a string every 10 centimetres against a 30 centimetre ruler and use that."
+  },
+  {
+   "id": "b-clay",
+   "item": "Modelling clay or plasticine",
+   "kind": "material",
+   "why": "To hold the pencil and ruler upright, and to prop the sundial. About ₹40 to ₹80.",
+   "url": "https://www.amazon.in/s?k=modelling+clay+kids",
+   "used_in": [
+    "e1",
+    "p1"
+   ],
+   "plan": "Use a lump of atta dough from the kitchen, and wash your hands after."
+  },
+  {
+   "id": "b-compass",
+   "item": "A small magnetic compass",
+   "kind": "tool",
+   "why": "To point the sundial north. About ₹50 to ₹150.",
+   "url": "https://www.amazon.in/s?k=small+magnetic+compass",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Use a phone's compass app, held away from metal, or find north from the earlier lesson's equal shadow method."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game card sheet, 2 pages",
+   "kind": "service",
+   "why": "The game needs 16 cards printed and cut. A print shop charges about ₹2 to ₹10 a page.",
+   "url": "any stationery shop or print shop",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the cards by hand onto small pieces of paper, front and back."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "A 1 metre stick has a 2 metre shadow. What is the shadow number?",
+   "a": "2, because 2 ÷ 1 = 2."
+  },
+  {
+   "q": "Are shadows long when the Sun is high or when it is low?",
+   "a": "When it is low. A low Sun gives a long shadow."
+  },
+  {
+   "q": "How many degrees is a quarter of a full turn?",
+   "a": "90 degrees, because 360 ÷ 4 = 90."
+  },
+  {
+   "q": "The Earth turns once in 24 hours. How many degrees does it turn each hour?",
+   "a": "15 degrees, because 360 ÷ 24 = 15."
+  },
+  {
+   "q": "In Delhi at noon in winter, which way does a stick's shadow point?",
+   "a": "North, because the Sun is in the south."
+  },
+  {
+   "q": "What part of a sundial casts the shadow?",
+   "a": "The gnomon."
+  }
+ ],
+ "warm": {
+  "words": [
+   "SHADE",
+   "ANGLE",
+   "NORTH",
+   "DIALS",
+   "STICK"
+  ],
+  "quiz": [
+   [
+    "In the same sunlight, a taller stick has a longer shadow than a shorter stick.",
+    true,
+    "Both shadows are the same number of times their sticks' heights, so the taller stick has the longer shadow."
+   ],
+   [
+    "A shadow as long as its stick means the Sun is 45 degrees high.",
+    true,
+    "The sunbeam slopes halfway between flat and straight up."
+   ],
+   [
+    "A high Sun makes a long shadow.",
+    false,
+    "A high Sun makes a short shadow. A low Sun makes a long one."
+   ],
+   [
+    "Sunlight reaches the Earth as rays that spread out like a torch's.",
+    false,
+    "The Sun is so far away that its rays arrive almost side by side."
+   ],
+   [
+    "A sundial's stick tilts up by the latitude of its town.",
+    true,
+    "That points the stick along the Earth's axis, so the shadow turns evenly."
+   ],
+   [
+    "All sundials in India show the same time as watches.",
+    false,
+    "Sundials show the Sun's time, and watches show Indian Standard Time, so they differ by place and date."
+   ],
+   [
+    "The Earth turns 15 degrees every hour.",
+    true,
+    "A full turn is 360 degrees and it takes 24 hours."
+   ],
+   [
+    "A flat sundial made for Jaipur is correct in Chennai.",
+    false,
+    "A dial marked for one latitude shows wrong hours at another."
+   ],
+   [
+    "India has one clock time, and some scientists argue for two.",
+    true,
+    "This is a real, open argument."
+   ],
+   [
+    "Scientists know exactly what time is.",
+    false,
+    "They count it very exactly, but have no agreed answer to what it is."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Gnomon",
+     "Dial plate",
+     "Torch",
+     "Hour line"
+    ],
+    "Torch",
+    "The other three are parts of a sundial."
+   ],
+   [
+    [
+     "Latitude",
+     "Longitude",
+     "Pencil",
+     "Equator"
+    ],
+    "Pencil",
+    "The other three are about places on the Earth."
+   ],
+   [
+    [
+     "45 degrees",
+     "90 degrees",
+     "15 degrees",
+     "Kilometres"
+    ],
+    "Kilometres",
+    "The other three are angles."
+   ],
+   [
+    [
+     "Chajja",
+     "Solar panel",
+     "Gnomon",
+     "Crayon"
+    ],
+    "Crayon",
+    "The other three use the Sun's angle."
+   ],
+   [
+    [
+     "Noon",
+     "Dawn",
+     "Dusk",
+     "Rain"
+    ],
+    "Rain",
+    "The other three are times of day."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "a1",
+   "story",
+   "a2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

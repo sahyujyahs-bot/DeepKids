@@ -3,7 +3,7 @@
  "title": "Many forces on one still thing: the resultant force, how supports share a load, and the forces hidden inside things at rest",
  "level": 5,
  "summary": {
-  "text": "A ruler hangs still from two rubber bands with a small bag on it. Slide the bag along, and the ruler is still again. Has anything changed? In this lesson you count the forces on still things, and you learn to replace many forces by one, called the resultant force. You find that 'still' only says the resultant is zero. It does not say how many forces there are, how big they are or how they are shared. Then you look for the forces hidden inside chains, arches, leaves, mountains and the air around you.",
+  "text": "A ruler hangs still from two rubber bands with a small bag on it, and when you slide the bag along, the ruler is still again. Has anything changed? In this lesson you count the forces on still things, and you replace many forces by one, called the resultant force. You find that 'still' says only that the resultant is zero, not how many forces there are, how big they are or how they are shared. Then you look for the forces hidden inside chains, arches, leaves, mountains and the air around you.",
   "art": "A ruler hanging level from two rubber bands with a small cloth bag hung near one end, the band nearer the bag stretched longer than the other."
  },
  "intro": {
@@ -542,8 +542,8 @@
   "practice": {
    "title": "Find the balance in standing",
    "mins": 3,
-   "say": "Stand with your feet together near a wall or a chair you can touch. Look at one spot. Now close your eyes. Notice your body moving a little, forward, back, to the side. Do not stop it. Feel your ankles and toes answer each small lean. Stay for ten slow breaths. Open your eyes and notice how the swaying gets smaller. You were never simply still. You were balancing the whole time.",
-   "kid": "Stand with your feet together near a wall. Close your eyes and feel your body sway a little. Feel your ankles and toes answer each lean. Stay for ten slow breaths, then open your eyes."
+   "say": "Stand with your feet together near a wall or a chair you can touch. Look at one spot. Now close your eyes. Notice your body moving a little, forward, back, to the side. Do not stop it. Feel your ankles and toes tighten and loosen with each small lean. Stay for ten slow breaths. Open your eyes and notice how the swaying gets smaller. You were never simply still. You were balancing the whole time.",
+   "kid": "Stand with your feet together near a wall. Close your eyes and feel your body sway a little. Feel your ankles and toes tighten and loosen with each lean. Stay for ten slow breaths, then open your eyes."
   },
   "ask": [
    "When you feel calm, is that because nothing is pushing on you, or because the pushes balance?",
@@ -566,7 +566,7 @@
    "why_open": "Some of the sensor proteins are known, and cells clearly respond to stretch and squeeze. How a cell adds up many forces and decides to grow, divide or stiffen is only partly understood, and the tensegrity picture is still debated."
   },
   {
-   "q": "How much does a living root thicken in answer to the pull it carries?",
+   "q": "How much does a living root thicken in response to the pull it carries?",
    "why_open": "Trees are known to add wood where they are strained. For the aerial roots of living bridges this has been measured in only a few studies, and engineers cannot yet predict the strength of a growing bridge."
   }
  ],
@@ -624,7 +624,2476 @@
    "The India Meteorological Department's use of the Coriolis force in explaining cyclone spin."
   ],
   "flashcard_words": [
-   "force", "newton", "gravity", "weight", "friction", "resultant force", "net force", "balanced forces", "equilibrium", "support", "load", "share", "turning effect", "centre of gravity", "plumb line", "tension", "compression", "link", "arch", "dome", "cable", "tensegrity", "spoke", "air pressure", "square centimetre", "barometer", "strain", "turgor pressure", "cell wall", "wilt", "sway", "sensor", "crust", "isostasy", "density", "stable balance", "inertia", "fictitious force", "cyclone", "energy", "dark energy", "thruster"
+   "force",
+   "newton",
+   "gravity",
+   "weight",
+   "friction",
+   "resultant force",
+   "net force",
+   "balanced forces",
+   "equilibrium",
+   "support",
+   "load",
+   "share",
+   "turning effect",
+   "centre of gravity",
+   "plumb line",
+   "tension",
+   "compression",
+   "link",
+   "arch",
+   "dome",
+   "cable",
+   "tensegrity",
+   "spoke",
+   "air pressure",
+   "square centimetre",
+   "barometer",
+   "strain",
+   "turgor pressure",
+   "cell wall",
+   "wilt",
+   "sway",
+   "sensor",
+   "crust",
+   "isostasy",
+   "density",
+   "stable balance",
+   "inertia",
+   "fictitious force",
+   "cyclone",
+   "energy",
+   "dark energy",
+   "thruster"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Force",
+   "meaning": "A push or a pull that one thing gives to another thing.",
+   "example": "A hand pushing a door gives a force to the door.",
+   "art": "A hand pushing a door with a short arrow."
+  },
+  {
+   "term": "Newton",
+   "meaning": "The unit we use to measure force. One newton is about the weight of a small lemon.",
+   "example": "A 1 kilogram bag of rice is pulled by the Earth with about 10 newtons.",
+   "art": "A small lemon in a hand with a label of 1 newton."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull of the Earth on every thing near it, towards the middle of the Earth. We use the word for the pull we can measure, but science has no final answer for what gravity is.",
+   "example": "A mango that drops from a tree is pulled down by gravity.",
+   "art": "A mango falling from a branch."
+  },
+  {
+   "term": "Weight",
+   "meaning": "The pull of the Earth on a thing, measured in newtons.",
+   "example": "A 2 kilogram lamp has a weight of about 20 newtons.",
+   "art": "A lamp with a down arrow labelled 20 newtons."
+  },
+  {
+   "term": "Friction",
+   "meaning": "The grip between two surfaces that touch. It acts against sliding.",
+   "example": "A trunk dragged across a floor is held back by friction.",
+   "art": "A trunk on a floor with a small arrow pointing backward."
+  },
+  {
+   "term": "Resultant force",
+   "meaning": "The one force that has the same effect as all the forces on a thing together. It is also called the net force.",
+   "example": "Three children push a scooter with 100, 80 and 60 newtons, so the resultant is 240 newtons forward.",
+   "art": "Three arrows on a scooter replaced by one long arrow."
+  },
+  {
+   "term": "Net force",
+   "meaning": "Another name for the resultant force: what is left when all the forces are added, with directions counted.",
+   "example": "A cart pulled forward with 500 newtons and dragged back with 450 has a net force of 50 newtons forward.",
+   "art": "A cart with a long arrow forward and a shorter arrow back."
+  },
+  {
+   "term": "Balanced forces",
+   "meaning": "Forces whose resultant is zero, so they do not change the motion of the thing.",
+   "example": "A book on a table has balanced forces, the pull of the Earth and the push of the table.",
+   "art": "A book with two equal arrows in opposite directions."
+  },
+  {
+   "term": "Equilibrium",
+   "meaning": "The state of a thing when the forces on it balance and the turning effects balance too.",
+   "example": "A still ruler hanging from two bands is in equilibrium.",
+   "art": "A ruler hanging level from two bands."
+  },
+  {
+   "term": "Support",
+   "meaning": "Something that holds a thing up, such as a table, a rope or a person's hands.",
+   "example": "Two bricks are the supports of a plank laid across them.",
+   "art": "A plank resting on two bricks."
+  },
+  {
+   "term": "Load",
+   "meaning": "The weight that a support has to carry.",
+   "example": "A bundle hanging from a pole is the load that two people carry.",
+   "art": "A pole on two shoulders with a bundle hanging from it."
+  },
+  {
+   "term": "Share",
+   "meaning": "The part of a load that one support carries. The shares of all the supports add up to the whole load.",
+   "example": "If two people carry a 60 newton bundle equally, each has a share of 30 newtons.",
+   "art": "Two people carrying a pole, each labelled with 30 newtons."
+  },
+  {
+   "term": "Turning effect",
+   "meaning": "How much a force tends to turn a thing about a point. A force far from the point turns more strongly.",
+   "example": "A thumb and finger on a tap give it a turning effect.",
+   "art": "A tap handle with a thumb and finger pushing opposite ways."
+  },
+  {
+   "term": "Centre of gravity",
+   "meaning": "The one point where the whole weight of a thing can be taken to act.",
+   "example": "A ruler balances on a finger at its middle mark, where its centre of gravity is.",
+   "art": "A ruler balanced on a finger with a dot at the middle."
+  },
+  {
+   "term": "Plumb line",
+   "meaning": "A weight on a string. It hangs straight down and shows which way is down.",
+   "example": "A mason uses a plumb line to check that a wall is upright.",
+   "art": "A key on a thread hanging beside a wall."
+  },
+  {
+   "term": "Tension",
+   "meaning": "A force inside a thing that is being pulled apart, such as in a rope or chain.",
+   "example": "A rope holding a bucket in a well is under tension.",
+   "art": "A rope with arrows pulling outward at both ends."
+  },
+  {
+   "term": "Compression",
+   "meaning": "A force inside a thing that is being squeezed, such as in a pillar.",
+   "example": "A pile of books squeezes the bottom book with compression.",
+   "art": "A pillar with arrows pushing inward at both ends."
+  },
+  {
+   "term": "Link",
+   "meaning": "One ring of a chain.",
+   "example": "Each link of a bicycle chain carries the pull of the links below it.",
+   "art": "A chain of five links hanging from a hook."
+  },
+  {
+   "term": "Arch",
+   "meaning": "A curved shape that spans a gap and holds up a load, with every part squeezed.",
+   "example": "A stone arch in a bridge carries its load by compression.",
+   "art": "A stone arch over a stream."
+  },
+  {
+   "term": "Dome",
+   "meaning": "A round roof like half a ball. It is an arch turned round in every direction.",
+   "example": "The Gol Gumbaz in Vijayapura has a huge dome with no pillars under it.",
+   "art": "A large stone dome over a hall."
+  },
+  {
+   "term": "Cable",
+   "meaning": "A thick rope or bundle of wires that carries a pull.",
+   "example": "The cables of a sea bridge carry the road in tension.",
+   "art": "A bridge with cables hanging from tall towers."
+  },
+  {
+   "term": "Tensegrity",
+   "meaning": "A way of building in which stiff sticks never touch and are held in place by a net of tight cords.",
+   "example": "A sculpture of sticks and wires with no stick touching another is a tensegrity structure.",
+   "art": "Sticks floating in a net of tight wires."
+  },
+  {
+   "term": "Spoke",
+   "meaning": "One of the thin rods that join the middle of a wheel to its rim.",
+   "example": "A bicycle wheel has about 36 spokes, and each carries a pull.",
+   "art": "A bicycle wheel with spokes drawn from hub to rim."
+  },
+  {
+   "term": "Air pressure",
+   "meaning": "The push of the air on every surface it touches, about 10 newtons on each square centimetre at sea level.",
+   "example": "Air pushes on your palm with about 1,000 newtons from every side.",
+   "art": "A palm with small arrows pointing in from every side."
+  },
+  {
+   "term": "Square centimetre",
+   "meaning": "A square that is 1 centimetre long on each side, used to measure small areas.",
+   "example": "A postage stamp covers about 6 square centimetres.",
+   "art": "A one-centimetre square on squared paper."
+  },
+  {
+   "term": "Barometer",
+   "meaning": "An instrument that measures air pressure.",
+   "example": "A barometer shows a lower pressure on a high mountain than at the sea.",
+   "art": "A round barometer dial with a needle."
+  },
+  {
+   "term": "Strain",
+   "meaning": "The squeezing, stretching or bending inside a thing that is held by forces.",
+   "example": "A bent ruler has strain inside it, though the forces on it balance.",
+   "art": "A bent plastic ruler with arrows inside."
+  },
+  {
+   "term": "Turgor pressure",
+   "meaning": "The push of water inside a plant cell against its wall.",
+   "example": "Turgor pressure keeps a spinach leaf stiff.",
+   "art": "A plant cell full of water, with arrows pushing out on the wall round the cell."
+  },
+  {
+   "term": "Cell wall",
+   "meaning": "The firm outer layer of a plant cell, outside the thin skin of the cell.",
+   "example": "The cell wall of a leaf cell is stretched by water pushing from inside.",
+   "art": "A plant cell with a thick wall drawn round the outside."
+  },
+  {
+   "term": "Wilt",
+   "meaning": "To droop, when a plant loses water and its cells are no longer firm.",
+   "example": "A plant left without water wilts by afternoon.",
+   "art": "A drooping plant beside a firm one."
+  },
+  {
+   "term": "Sway",
+   "meaning": "To lean a little one way and then the other.",
+   "example": "When you stand with your eyes shut, you sway by about a centimetre.",
+   "art": "A standing child drawn with a faint back-and-forth line."
+  },
+  {
+   "term": "Sensor",
+   "meaning": "A part of a body or machine that responds to a push, light or heat.",
+   "example": "Sensors in your ankles detect the lean of your body.",
+   "art": "An ankle with small dots on the skin."
+  },
+  {
+   "term": "Crust",
+   "meaning": "The thin outer layer of rock of the Earth, on which we live.",
+   "example": "The crust under the Himalaya is about 70 kilometres thick.",
+   "art": "A cutaway of the Earth with a thin outer layer."
+  },
+  {
+   "term": "Isostasy",
+   "meaning": "The balance in which the crust floats on the hotter, denser rock below, so high mountains have deep roots.",
+   "example": "A mountain floats in the rock below, as a boat floats on water.",
+   "art": "A mountain with a deep root, like an iceberg."
+  },
+  {
+   "term": "Density",
+   "meaning": "How much mass a thing has in a given space. A dense thing has more mass in the same size.",
+   "example": "A steel spoon is denser than a plastic spoon of the same size.",
+   "art": "A steel and a plastic spoon on a scale."
+  },
+  {
+   "term": "Stable balance",
+   "meaning": "A balance in which a small push makes the thing come back, as a marble comes back to the bottom of a bowl.",
+   "example": "A marble in a kadai returns to the lowest point.",
+   "art": "A marble rolling to the bottom of a round bowl."
+  },
+  {
+   "term": "Inertia",
+   "meaning": "The way that a thing keeps its motion, or its stillness, unless a resultant force changes it.",
+   "example": "A passenger leans forward when a bus brakes, because of inertia.",
+   "art": "A bus braking with the passengers leaning forward."
+  },
+  {
+   "term": "Fictitious force",
+   "meaning": "A force that we add to our sums only because we describe things from inside a speeding-up or turning vehicle. It has no giver.",
+   "example": "The sideways shove you feel in a turning bus is described by a fictitious force.",
+   "art": "A bus turning left with a passenger leaning right."
+  },
+  {
+   "term": "Cyclone",
+   "meaning": "A huge spinning storm with strong winds round a calm centre.",
+   "example": "Cyclones form over the warm Bay of Bengal and Arabian Sea.",
+   "art": "A cyclone seen from space with a calm centre."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A word we use for what a moving, heated or stretched thing can pass on to others. Scientists use it in sums, but nobody has a final answer for what energy is.",
+   "example": "A stretched rubber band can pass on energy to a pebble and make it fly.",
+   "art": "A stretched rubber band beside a small pebble."
+  },
+  {
+   "term": "Dark energy",
+   "meaning": "The name for whatever makes the universe expand faster and faster. Nobody knows what it is.",
+   "example": "Astronomers found in 1998 that the expansion is speeding up, and call the cause dark energy.",
+   "art": "Galaxies moving apart with arrows that grow longer."
+  },
+  {
+   "term": "Thruster",
+   "meaning": "A small rocket engine that gives a spacecraft a gentle push.",
+   "example": "A satellite fires its thruster to stay in its place.",
+   "art": "A satellite with a small puff from a thruster."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Sharing Bands test: how do two rubber bands share a load when the load moves?",
+   "mins": 35,
+   "days": 1,
+   "question": "When a small pouch moves along a ruler that hangs still from two rubber bands, what happens to the length of each band?",
+   "predict": "Before you move the pouch, guess. When the pouch is at the quarter mark, which band will be longer, or will they be the same? What will the two lengths add up to? Say why you think so.",
+   "fair_test": "The ruler, the two bands, the pouch and the height of the hanger stay the same. Only the place of the pouch changes: the middle, the quarter mark and right under one band. With the ruler alone, both bands are measured first, so that we can find the extra stretch caused by the pouch. Each place is measured three times, because one reading can be a fluke, and the middle reading is used. The pouch is lifted off and hung again between readings.",
+   "results_table": [
+    "Pouch place",
+    "Left band (millimetres)",
+    "Right band (millimetres)",
+    "Extra stretch, left (millimetres)",
+    "Extra stretch, right (millimetres)",
+    "Left plus right (millimetres)"
+   ],
+   "materials": [
+    {
+     "item": "two rubber bands of the same kind, from the same packet",
+     "qty": 2,
+     "buy": "b-rubber-bands"
+    },
+    {
+     "item": "a 30 centimetre ruler, plastic or wooden",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a second ruler or a measuring tape, to measure the bands in millimetres",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a clothes hanger or a broom handle, laid across the backs of two heavy chairs",
+     "qty": 1
+    },
+    {
+     "item": "sewing thread and masking tape",
+     "qty": 1,
+     "buy": "b-masking-tape"
+    },
+    {
+     "item": "a small cloth pouch holding 60 to 70 grams, such as about nine ten-rupee coins or the right weight of rice",
+     "qty": 1,
+     "buy": "b-kitchen-scale"
+    },
+    {
+     "item": "a folded towel on the floor under the ruler",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper for the table",
+     "qty": 1
+    }
+   ],
+   "safety": "Do not stretch a rubber band to more than about twice its length, and keep your face away from a band that is stretched. Hang everything about a hand-width above a folded towel, so that nothing falls far.",
+   "record": "Fill in the table. Circle the middle reading at each place. Work out the extra stretch of each band by taking away its length with the ruler alone. Add the two band lengths in each row. Then draw the force diagram of the ruler with four labelled arrows, and write one sentence each for what you think, what you saw and why.",
+   "context": "In this investigation you test how two supports share a load. Each rubber band stretches more when it carries more, so its length tells you how big its share is. The ruler stays still all the time, so the forces on it always balance.",
+   "setup": [
+    {
+     "art": "A broom handle laid across the backs of two chairs, a folded towel on the floor underneath, and two rubber bands hanging from the handle.",
+     "caption": "1. Lay the handle across two chairs. Hang the two bands from it, a ruler's length apart."
+    },
+    {
+     "art": "A 30 centimetre ruler hanging level from two bands, with thread loops near each end, and a second ruler held beside one band.",
+     "caption": "2. Hang the ruler from the bands by thread loops near its ends. Measure each band from its top knot to its bottom loop."
+    },
+    {
+     "art": "The small pouch hanging by a thread loop from the middle of the ruler, with the ruler still level.",
+     "caption": "3. Hang the pouch at the middle. Measure both bands again."
+    },
+    {
+     "art": "The pouch hanging a quarter of the way along, and then right under one band.",
+     "caption": "4. Move the pouch to the quarter mark, and then under one band. Measure each time."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "do": "Lay the handle across the backs of two heavy chairs and put a folded towel under it. Tie a thread loop round the ruler at about the 3 centimetre mark and another at about the 27 centimetre mark, and tape them in place. Hang one band from the handle above each loop, and hook the loops into the bottom of the bands. Check that the ruler hangs about level.",
+     "say": "We are going to see how two rubber bands share a load. First we hang the ruler.",
+     "kid": "Lay the handle across two chairs. Hang the ruler from two bands by thread loops near its ends.",
+     "adult": true,
+     "parent": "Use two bands from the same packet. If the ruler hangs tilted, swap the two bands or move one thread loop a little. Weigh the pouch on a kitchen scale and aim for 60 to 70 grams. If you have no scale, nine ten-rupee coins weigh about 70 grams, but check against the coin you have. Keep the chairs apart by a ruler's length."
+    },
+    {
+     "id": "s2",
+     "mins": 4,
+     "do": "With the ruler alone, measure each band from its top knot to the loop it holds, in millimetres. Write the left and right lengths at the top of the table as the starting lengths. Do this three times and use the middle value.",
+     "say": "Here is the ruler with no pouch. How long is each band? Are they equal?",
+     "kid": "Measure the left band and the right band. Write both lengths.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The ruler is still. What forces are on it?",
+       "good": [
+        "The pull of the Earth, down, and the pull of each band, up.",
+        "Gravity and two band pulls, which balance."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "mins": 3,
+     "do": "Ask for the guesses. Write them before the pouch is hung. Ask about the quarter mark and about the end.",
+     "say": "When the pouch is a quarter of the way along, will the bands be the same length? Which will be longer? Why?",
+     "kid": "Guess which band will be longer at the quarter mark. Write your reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What will the two lengths add up to when the pouch moves?",
+       "good": [
+        "About the same total, though each one changes.",
+        "One goes up and the other goes down, so the total may stay about the same."
+       ]
+      }
+     ],
+     "parent": "Do not say who is right. A child who says 'the bands will be the same because the ruler is level' has noticed that it stays level. Ask how a level ruler could still have different shares."
+    },
+    {
+     "id": "s4",
+     "mins": 6,
+     "do": "Hang the pouch at the middle of the ruler. Measure both bands. Lift the pouch off and hang it again. Do this three times. Write the middle reading for each band. Work out the extra stretch of each band by taking away its starting length.",
+     "say": "Now the pouch is in the middle. Does each band get longer? By the same amount?",
+     "kid": "Hang the pouch in the middle. Measure both bands three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do the two bands stretch by about the same amount?",
+       "good": [
+        "Each carries half the pouch.",
+        "The pouch is the same distance from each band, so they share it equally."
+       ]
+      }
+     ],
+     "parent": "Each band should stretch by about the same amount, perhaps a few millimetres up to a centimetre or two, depending on the band. If one band stretches much more, the bands are not alike. Swap them and try again."
+    },
+    {
+     "id": "s5",
+     "mins": 6,
+     "do": "Move the pouch to the quarter mark, which is one quarter of the way from the left loop to the right loop. Measure both bands three times as before. Then move the pouch so that it hangs right under the left loop and measure again.",
+     "say": "Which band is longer now? Is the ruler still level?",
+     "kid": "Move the pouch to the quarter mark and then under the left band. Measure each time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which band carries more when the pouch is nearer to it?",
+       "good": [
+        "The nearer band.",
+        "The band that is closer to the pouch."
+       ]
+      }
+     ],
+     "parent": "On paper, the extra stretch at the quarter mark should be about three times larger in the nearer band than in the farther one. Under the left band, the farther band should stretch hardly at all. As an example, suppose each band stretches 1 centimetre for every 30 grams. A 60 gram pouch then gives 1.0 and 1.0 centimetres at the middle, 1.5 and 0.5 at the quarter mark, and 2.0 and 0.0 under one band. Your bands will differ, but the pattern should be the same."
+    },
+    {
+     "id": "s6",
+     "mins": 5,
+     "do": "Add the left and right lengths in every row. Compare the totals with the total at the start plus the extra stretch. The totals should be roughly the same in every row. Also compare the extra stretch of the nearer and the farther band at the quarter mark.",
+     "say": "When one band got longer, what did the other do? What did the two lengths add up to?",
+     "kid": "Add the two bands in each row. What do you notice?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why would the two lengths add up to about the same?",
+       "good": [
+        "The two shares always add to the whole load, so what one band gains the other loses.",
+        "The pouch is the same weight, so the total stretch stays about the same."
+       ]
+      }
+     ],
+     "check": {
+      "t": "mcq",
+      "q": "The pouch moves closer to the left band. What happens to the right band?",
+      "options": [
+       "It gets shorter and carries less.",
+       "It gets longer and carries more.",
+       "It does not change at all."
+      ],
+      "a": 0,
+      "why": "The two shares add up to the same load. The left band takes more, so the right band takes less and shortens."
+     }
+    },
+    {
+     "id": "s7",
+     "mins": 5,
+     "do": "Draw the ruler alone as a long thin box. Draw four arrows on it for the quarter-mark position. Draw the pull of the Earth on the ruler, the pull of the pouch's thread, and the pulls of the two bands. Make the nearer band's arrow longer. Label every arrow with its giver.",
+     "say": "The ruler is still, so the arrows must balance. Which arrows go up and which go down? Which up-arrow is longer?",
+     "kid": "Draw the ruler as a box. Add four arrows. Label every arrow.",
+     "adult": false,
+     "parent": "The two up arrows add up to the two down arrows. Nothing 'knows' the sharing. Each band stretches until its pull has grown enough to balance. A rubber band is not a perfect spring, so the sums are only rough. The backup, if there are no rubber bands, is two hair ties or two strips cut from one old balloon.",
+     "think": "If you hung a second pouch at the other end, what would each band do?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Where does a shape balance? Find the centre of gravity of a cardboard shape",
+   "mins": 25,
+   "days": 1,
+   "question": "Where on a cardboard shape can you rest it on one fingertip so that it stays level? Can you find the place by hanging it?",
+   "predict": "Mark with a pencil dot where you think your shape will balance. Say why you chose that place.",
+   "fair_test": "The same cardboard shape and the same thread and key are used for each hanging. The thread hangs from the same hole as the shape. The shape is hung from three different holes, and the lines are compared.",
+   "results_table": [
+    "Hole used",
+    "Does the line start at the hole?",
+    "Where does the line cross the other lines?"
+   ],
+   "materials": [
+    {
+     "item": "a piece of thin cardboard about the size of a postcard, cut into an uneven shape such as a rough map of India",
+     "qty": 1
+    },
+    {
+     "item": "a pencil with a sharp point, for making holes in a soft pad such as a folded towel",
+     "qty": 1
+    },
+    {
+     "item": "a second pencil to hang the shape from, laid across two books",
+     "qty": 1
+    },
+    {
+     "item": "thread about 25 centimetres long and a key or steel nut",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "masking tape",
+     "qty": 1,
+     "buy": "b-masking-tape"
+    }
+   ],
+   "safety": "A grown-up makes the holes. Use a pencil point on a folded towel and not a pin or a nail.",
+   "record": "Mark the three lines on the shape. Draw a dot where they cross. Write whether the shape balanced on a fingertip at that dot, and how far the dot was from your guess.",
+   "context": "In this experiment you find the one point where the whole weight of a shape can be taken to act. The pull of the Earth is a resultant of countless tiny pulls, and this point shows where to draw its arrow.",
+   "setup": [
+    {
+     "art": "A cardboard shape in the form of a rough map, with three small holes near the edge.",
+     "caption": "1. Cut an uneven shape and make three holes near its edge."
+    },
+    {
+     "art": "The shape hanging loosely from a pencil laid across two books, a key on a thread hanging beside it.",
+     "caption": "2. Hang the shape from one hole. Hang the thread from the same pencil."
+    },
+    {
+     "art": "A pencil line drawn along the thread on the shape, and then lines from the other two holes crossing at one point.",
+     "caption": "3. Draw along the thread. Repeat for the other holes."
+    },
+    {
+     "art": "A fingertip supporting the shape at the point where the lines cross, with the shape level.",
+     "caption": "4. Rest the shape on a fingertip at the crossing."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "A grown-up cuts a cardboard shape about 12 to 15 centimetres across, with one or two notches, so that it is uneven. Make three small holes, each a pencil-point wide, near the edge and far apart, using a pencil point on a folded towel.",
+     "say": "We want to find where the Earth's pull acts on this shape. First, where do you guess it balances? Put a pencil dot there.",
+     "kid": "Make an uneven shape. Put a pencil dot where you guess it balances.",
+     "adult": true,
+     "parent": "Cut with child scissors if the child is over 8 and the cardboard is thin. A grown-up makes the holes."
+    },
+    {
+     "id": "s2",
+     "mins": 8,
+     "do": "Lay a pencil across two stacks of books so that it sticks out over the table's edge. Hang the shape from the first hole, so that it swings freely. Tape the thread to the pencil at the same place and let the key hang. When everything is still, draw a line on the shape along the thread, from the hole outward. Take the shape off.",
+     "say": "The shape hangs and then stops swinging. The Earth's pull and the pencil's pull are balanced. Where is the thread?",
+     "kid": "Hang the shape from one hole and the thread from the same pencil. Draw along the thread.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the thread always hang straight down?",
+       "good": [
+        "The pull of the Earth on the key is straight down.",
+        "Gravity pulls the key, and the thread follows."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "mins": 6,
+     "do": "Do the same with the second hole and then with the third. Draw each line. The three lines should cross at, or very near, one point. If the lines make a small triangle instead, use the middle of the triangle.",
+     "say": "Where do the three lines cross?",
+     "kid": "Hang from the other two holes and draw the lines. Find where they cross.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why must the centre of gravity lie on each line?",
+       "good": [
+        "When a thing hangs still, the pull of the pencil must be straight above the point where the weight acts.",
+        "The weight acts straight below the hole, so the point is on each line."
+       ]
+      }
+     ],
+     "parent": "If the three lines make a tiny triangle, the thread may have touched the card or the hole may be too tight. Hang it again and let it swing a little before it settles."
+    },
+    {
+     "id": "s4",
+     "mins": 6,
+     "do": "Put the tip of a finger under the shape at the crossing point. Lift gently. The shape should stay level or nearly so. Check how far your first guess was from the crossing point. Draw the pull of the Earth as one arrow from this point.",
+     "say": "Does the shape balance at the crossing? How close was your guess?",
+     "kid": "Rest the shape on a finger at the crossing. Compare it with your guess.",
+     "adult": false,
+     "parent": "If the shape does not balance, try a point a little to one side. A card is never perfectly even. Balance to within about 3 millimetres is a good result.",
+     "think": "Where would the point be for a ring, or a bowl with a hole in the middle?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Count, add and check: the forces on still things at home",
+   "mins": 20,
+   "days": 1,
+   "context": "This is practice in listing all the forces on a still thing and checking that they add up to zero in each direction. You work on three things at home.",
+   "materials": [
+    {
+     "item": "paper and two coloured pencils",
+     "qty": 1
+    },
+    {
+     "item": "a book, a school bag and a steel dabba",
+     "qty": 3
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Choose three things, list every force, then add up forces in each direction."
+    }
+   ],
+   "record": "For each thing write the forces with their givers, and then two sums: up and down, and sideways. Tick the sums that come to zero.",
+   "setup": [
+    {
+     "art": "A school bag hanging from a hook by two straps, with arrows drawn on a paper beside it.",
+     "caption": "1. Choose a bag on a hook, a book on a table, and a dabba held by a hand."
+    },
+    {
+     "art": "A list of forces on the bag, each with a giver written beside it.",
+     "caption": "2. List every force on each thing and its giver."
+    },
+    {
+     "art": "Two sums written under a diagram: up minus down equals zero, left minus right equals zero.",
+     "caption": "3. Write the two sums and check that each is zero."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Choose three still things at home, such as a bag on a hook, a book on a table and a dabba held in a hand. Draw each alone as a small box.",
+     "say": "We will count every force on three still things. What is still near you now?",
+     "kid": "Choose three still things. Draw each as a box.",
+     "adult": false,
+     "parent": "Let the child choose. A thing resting on a shelf is as good as a thing in a hand."
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "For each thing, draw an arrow for the pull of the Earth, and then an arrow for each touch. Write the giver beside every arrow. Put a guess of size on each arrow, such as 'about 20 newtons' for a 2 kilogram thing.",
+     "say": "Gravity first. Then every place where something touches. Who gives each force?",
+     "kid": "Draw the arrows. Write the giver beside every arrow.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many forces are on a bag hanging from a hook by two straps?",
+       "good": [
+        "Three: the pull of the Earth and the pull of each strap.",
+        "One down and two up."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Under each diagram, write two sums. First, add the arrows pointing up and subtract the arrows pointing down. Then add the arrows pointing right and subtract those pointing left. Check that both come to zero.",
+     "say": "Up less down. Right less left. Are both zero? If not, what force have you missed?",
+     "kid": "Write two sums for each thing. Check that each comes to zero.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A sum does not come to zero. What does that tell you?",
+       "good": [
+        "You may have missed a force, or the thing is not still.",
+        "Something is missing or the thing is moving."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s4",
+     "mins": 2,
+     "do": "Look at all three diagrams. Which thing had the most forces? Which had the fewest?",
+     "say": "Which still thing had the most forces on it?",
+     "kid": "Look at your three pictures. Which had the most arrows?",
+     "adult": false,
+     "think": "Can a still thing have a force on it that nobody can see or feel?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "The card on the cup: air holds up a tumbler of water",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you see air pressure balance the weight of water. The push of the air on the card matches the pull of the Earth on the water.",
+   "materials": [
+    {
+     "item": "a plastic tumbler",
+     "qty": 1
+    },
+    {
+     "item": "a stiff card or a postcard, bigger than the tumbler's mouth",
+     "qty": 1
+    },
+    {
+     "item": "a large bowl or a kitchen sink",
+     "qty": 1
+    },
+    {
+     "item": "a jug of water",
+     "qty": 1
+    }
+   ],
+   "safety": "Do this over a sink or a large bowl, because the water may spill. Do not use a glass tumbler.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Fill a tumbler to the brim, cover it with a card, turn it over a bowl and let go of the card."
+    }
+   ],
+   "record": "Draw the tumbler upside down with two arrows. The pull of the Earth on the water points down. The push of the air on the card points up.",
+   "setup": [
+    {
+     "art": "A plastic tumbler filled to the brim over a sink, and a card lying on its mouth.",
+     "caption": "1. Fill the tumbler to the very top and cover it with the card."
+    },
+    {
+     "art": "A hand holding the card against the tumbler and turning it over the bowl.",
+     "caption": "2. Hold the card. Turn the tumbler over the bowl."
+    },
+    {
+     "art": "The tumbler upside down with the card in place and a hand letting go.",
+     "caption": "3. Let go of the card slowly. The card stays."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 4,
+     "do": "Stand over a sink or a bowl. Fill the plastic tumbler right to the brim, so that the water bulges a little above the rim. Slide the card flat over the mouth of the tumbler, with no air bubble under it.",
+     "say": "What do you think will happen if we turn the tumbler upside down? Why?",
+     "kid": "Fill the tumbler to the brim. Slide a card over the top.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Before you turn it, what do you think will happen to the card and the water?",
+       "good": [
+        "Any honest guess with a reason.",
+        "Many people think the card will fall and the water will pour out."
+       ]
+      }
+     ],
+     "parent": "A wet rim helps the card to seal. Fill the tumbler to the very top. If there is a bubble under the card, tip the tumbler back and fill it again."
+    },
+    {
+     "id": "a2s2",
+     "mins": 6,
+     "do": "Press the card to the tumbler with one palm. Turn the tumbler upside down over the bowl. Slowly take your hand away from the card. If the card stays, hold the tumbler up for a count of ten. Try it three times.",
+     "say": "The card is holding up a whole tumbler of water. What is pushing the card up?",
+     "kid": "Turn the tumbler over the bowl. Slowly let go of the card. Try it three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What holds the card up against the weight of the water?",
+       "good": [
+        "The air pushes on the card from below.",
+        "Air pressure, which is a push from the air under the card."
+       ]
+      }
+     ],
+     "parent": "Air pushes up on the card with about 10 newtons on every square centimetre. The tumbler's mouth is about 30 square centimetres, so the push is about 300 newtons. The water weighs only about 2 newtons for 200 grams. If the card falls, fill the tumbler higher and wet the rim."
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Draw the tumbler upside down. Draw an arrow down for the pull of the Earth on the water. Draw a longer arrow up for the push of the air on the card.",
+     "say": "Two forces on the water and card. Which is bigger? What does that tell you?",
+     "kid": "Draw the upside-down tumbler. Draw the two arrows.",
+     "adult": false,
+     "parent": "The push of the air can be bigger than the weight. The card holds because water cannot bend it, and because no air gets into the tumbler to push down on the water from above.",
+     "think": "Why does the card fall if there is a lot of air under the water?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Squeezed and still: dough between your palms",
+   "mins": 10,
+   "days": 1,
+   "context": "This activity shows that balanced forces still do something. Two equal pushes leave the dough in place, but they flatten it.",
+   "materials": [
+    {
+     "item": "a ball of atta dough about the size of a lemon",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "Squeeze a ball of dough between two palms and measure what happens."
+    }
+   ],
+   "record": "Write the height of the dough ball before and after squeezing. Draw the two pushes on the dough as arrows.",
+   "setup": [
+    {
+     "art": "A round ball of dough on a table with a ruler standing beside it.",
+     "caption": "1. Measure the ball's height."
+    },
+    {
+     "art": "A ball of dough pressed between two flat palms.",
+     "caption": "2. Squeeze it between your palms."
+    },
+    {
+     "art": "A flattened dough disk with a ruler beside it.",
+     "caption": "3. Measure it again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 2,
+     "do": "Roll the dough into a ball. Stand it on the table and measure its height with a ruler. Write it down.",
+     "say": "How tall is the ball?",
+     "kid": "Make a ball and measure its height.",
+     "adult": false,
+     "parent": "If the dough is dry or cracks, work in a few drops of water."
+    },
+    {
+     "id": "a3s2",
+     "mins": 4,
+     "do": "Press the dough between two flat palms, with equal pushes, and hold it there for a count of five. The dough should stay where it is, and flatten. Open your hands and measure the height.",
+     "say": "Your hands push with equal forces. Does the dough move to the left or right? Does anything change?",
+     "kid": "Squeeze the dough between your palms. Measure its height.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The two pushes are equal and opposite. Did they do nothing?",
+       "good": [
+        "No. The dough did not move, but it went flat.",
+        "They balanced for the motion of the whole ball, but they still squeezed it."
+       ]
+      }
+     ],
+     "parent": "The resultant on the dough is zero, so the dough as a whole does not move. Inside it, every part is squeezed."
+    },
+    {
+     "id": "a3s3",
+     "mins": 4,
+     "do": "Draw the dough with two arrows, one from each palm, and write: 'resultant zero, but squeezed'. Think of a nut in a nutcracker or a rope in a tug of war that holds still and yet can snap.",
+     "say": "A zero resultant means the thing will not speed up. Does it mean nothing is happening inside?",
+     "kid": "Draw the two pushes. Write what happened to the dough.",
+     "adult": false,
+     "think": "A rope in a tug of war is still. Where could it break?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "A hanging mobile: every thread carries what hangs below it",
+   "days": 3,
+   "mins": 80,
+   "context": "In this project you build a mobile with two sticks and three pieces. You work out the pull in every thread from the weights, and you check the top thread by weighing the whole mobile.",
+   "materials": [
+    {
+     "item": "two ice-cream sticks or two thin straws about 15 and 20 centimetres long",
+     "qty": 2,
+     "buy": "b-sticks"
+    },
+    {
+     "item": "sewing thread",
+     "qty": 1,
+     "buy": "b-thread"
+    },
+    {
+     "item": "three small light things, such as a paper cup, a small plastic spoon and a button, with a bit of clay or tape",
+     "qty": 3
+    },
+    {
+     "item": "a kitchen scale that shows grams, or a friend's",
+     "qty": 1,
+     "buy": "b-kitchen-scale"
+    },
+    {
+     "item": "masking tape",
+     "qty": 1,
+     "buy": "b-masking-tape"
+    },
+    {
+     "item": "a pencil, paper and a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Weigh the three pieces and the two sticks. Plan where each thread must go."
+    },
+    {
+     "day": 2,
+     "mins": 40,
+     "what": "Build the mobile from the bottom up and slide each thread until its stick is level."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Draw the force diagram of every part, work out each thread's pull and check the top thread on the scale."
+    }
+   ],
+   "record": "Write the weight of every piece and stick in grams. Write the pull in each thread. Draw a force diagram for the lower stick and for the whole mobile.",
+   "setup": [
+    {
+     "art": "Three small pieces and two sticks on a kitchen scale, one at a time.",
+     "caption": "1. Weigh every piece and every stick. Write the grams."
+    },
+    {
+     "art": "A short stick with two pieces hanging from it, a thread tied nearer to the heavier piece.",
+     "caption": "2. Hang two pieces from the short stick. Slide the thread until the stick is level."
+    },
+    {
+     "art": "The short stick hanging from the end of a longer stick, with a third piece at the other end.",
+     "caption": "3. Hang the short stick and a third piece from the long stick. Slide its thread until the stick is level."
+    },
+    {
+     "art": "The finished mobile hanging from a hook, with arrows drawn on a diagram beside it.",
+     "caption": "4. Hang the mobile up. Draw the pull in each thread."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "Weigh each of the three pieces and each of the two sticks on the kitchen scale, in grams. Write the numbers. Plan: the two heavier pieces will hang from the short stick, and the lightest piece with the short stick will hang from the long stick.",
+     "say": "The mobile is a set of still things. Each thread holds what hangs below it. What will the top thread have to hold?",
+     "kid": "Weigh every piece and every stick. Write the grams.",
+     "adult": false,
+     "parent": "Pieces of about 10 to 30 grams are best. Clay or tape on a light piece can make it heavier. If you have no scale, ask a neighbour or a shop. Without a scale you can still build the mobile and do the balance steps, but not the weighing check on day 3."
+    },
+    {
+     "id": "p1s2",
+     "mins": 40,
+     "do": "Tie a thread near the middle of the short stick, and hang the two heavier pieces from its two ends on short threads. Slide the thread along until the stick hangs level. Then tie the short stick's thread to one end of the long stick and hang the lightest piece at the other end. Slide the long stick's top thread until it is level. Tape each thread so it cannot slip.",
+     "say": "Where must the thread go for the stick to hang level? Nearer the heavy end or the light end?",
+     "kid": "Hang the pieces. Slide each thread until the stick is level. Tape it.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where does the thread go on a stick that has a heavy piece at one end and a light piece at the other?",
+       "good": [
+        "Nearer the heavy end.",
+        "Close to the heavy piece, so the light piece is farther out."
+       ]
+      }
+     ],
+     "parent": "As an example, pieces of 20 and 30 grams on a 15 centimetre stick balance with the thread 9 centimetres from the lighter piece and 6 from the heavier one. This is because 20 × 9 = 30 × 6.",
+     "think": "Why is the light piece hung farther from the thread than the heavy piece?"
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "Draw each stick alone as a box, with an arrow down for each thing hanging from it and an arrow up for the thread above it. Write the pull in each thread as the sum of everything below it. Then lay the whole mobile on a flat plate on the kitchen scale, set to zero when the plate is empty. Check that the scale shows the top thread's pull.",
+     "say": "Each thread holds up everything below it. What should the top thread's pull be? Does the scale agree?",
+     "kid": "Draw each stick with its arrows. Add what hangs below each thread. Weigh the whole mobile.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is the top thread's pull the biggest?",
+       "good": [
+        "It holds up everything below it.",
+        "It carries the whole mobile, so it has the most to hold."
+       ]
+      }
+     ],
+     "parent": "Using the example, the lower stick's thread holds 53 grams. The top thread holds 66 grams, or about 0.66 newtons. To weigh the mobile, lay it carefully on a plate on the scale, with the scale set to zero when the plate is empty."
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A paper bridge that holds the most coins",
+   "mins": 30,
+   "context": "This is a design problem. A flat sheet of paper sags under almost nothing. You make a bridge that holds more by changing its shape, so that its parts are pulled or squeezed instead of bent.",
+   "problem": "Make a bridge from one sheet of A4 paper that spans a gap of 20 centimetres and holds as many coins as possible. There is more than one good answer.",
+   "constraints": [
+    "Use one sheet of A4 paper and up to 20 centimetres of masking tape.",
+    "The bridge must rest on two stacks of books 20 centimetres apart, and may not be stuck to them.",
+    "Load a small cup at the middle with coins, one at a time, until the bridge fails.",
+    "Test each design three times and write the number of coins."
+   ],
+   "materials": [
+    {
+     "item": "sheets of A4 paper",
+     "qty": 4
+    },
+    {
+     "item": "masking tape",
+     "qty": 1,
+     "buy": "b-masking-tape"
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "books to make two stacks",
+     "qty": 6
+    },
+    {
+     "item": "a small paper cup",
+     "qty": 1
+    },
+    {
+     "item": "one-rupee coins",
+     "qty": 30,
+     "buy": "b-coins"
+    }
+   ],
+   "setup": [
+    {
+     "art": "Two stacks of books 20 centimetres apart with a flat sheet of paper laid across.",
+     "caption": "1. Make two stacks of books 20 centimetres apart. Lay a flat sheet across."
+    },
+    {
+     "art": "A paper strip folded into a zigzag, like a fan, laid across the gap with a cup of coins on it.",
+     "caption": "2. Fold the paper in other ways: pleats, a tube, an upside-down U."
+    },
+    {
+     "art": "A curved paper arch with its two feet held by a thread tied across the bottom.",
+     "caption": "3. Try a surprising design, such as an arch held together by a thread."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 6,
+     "do": "Lay a flat sheet across the gap and put the cup at the middle. Add coins one at a time. Count the coins when it sags so far that the cup touches the table or the paper drops. Do this three times.",
+     "say": "How many coins does a flat sheet hold? Why does it sag?",
+     "kid": "Test the flat sheet three times. Write the number of coins.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The paper is made of the same stuff in all designs. What can change?",
+       "good": [
+        "The shape.",
+        "How the paper is folded or curved."
+       ]
+      }
+     ],
+     "parent": "A flat sheet often holds only a few coins. The paper is bent, so the top is squeezed and the bottom is pulled, and it is thin."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Try the usual solutions one at a time. Fold the sheet into pleats like a fan. Roll it into a tube and tape the edge. Fold the edges up into a shallow upside-down U. Test each design three times and write the number of coins.",
+     "say": "Which shape holds the most? What are the folds doing?",
+     "kid": "Try three usual designs. Test each three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a folded sheet hold more than a flat one?",
+       "good": [
+        "The folds make it stiffer, so it bends less.",
+        "A fold keeps the sheet from bending, so its parts only push or pull."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try a surprising design. Curve the sheet into an arch, with its feet resting on the books and a thread tied between the feet so that they cannot spread. Or glue small triangles of folded paper under the sheet. Test each design three times.",
+     "say": "Does an arch work better than a pleated sheet? What does the thread do?",
+     "kid": "Build an arch. Tie a thread between its feet. Test it three times.",
+     "adult": false,
+     "parent": "In an arch, the paper is mainly squeezed. The thread is in tension, and stops the feet being pushed apart. It is like the chain and arch idea, turned upside down."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 4,
+     "do": "Draw the force diagram of your best bridge. Add arrows for the weight of the coins, the pushes of the two stacks, and the pull of the Earth on the paper. Say which parts are pulled and which are squeezed.",
+     "say": "In your best bridge, which parts are pulled and which are squeezed?",
+     "kid": "Draw your best bridge with its arrows. Name each part: pulled or squeezed.",
+     "adult": false,
+     "think": "Is the bridge that holds the most coins always the best bridge? What else might matter?"
+    }
+   ],
+   "general": [
+    "Fold the sheet into pleats, like a fan, so that it is stiffer.",
+    "Roll the sheet into a tube and tape the edge, so that it carries the load without bending.",
+    "Fold up the two edges to make a shallow channel, which is stiffer than a flat sheet."
+   ],
+   "creative": [
+    "Curve the sheet into an arch and tie a thread between its feet.",
+    "Fold a row of small triangles into a zigzag, like the girders of a truss bridge.",
+    "Tape two tubes side by side and lay a flat sheet on top, so that the load is shared."
+   ],
+   "your_turn": "Make your own bridge from one sheet of paper. Test it three times. What did you change that held more coins? Is there a limit to what paper can hold?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Stillness Detective: a card game about the forces on still things",
+   "mins": 25,
+   "players": "1 to 4 players. A parent and a child are enough. One child can play alone against the clock.",
+   "context": "This is a puzzle game. Each card shows a thing and the forces on it, with one force or sum missing. You work out the missing force on paper and score points.",
+   "setup": [
+    {
+     "art": "Twelve puzzle cards, cut out and put in a face-down pile, with paper and pencils for each player.",
+     "caption": "1. Cut out the 12 cards. Shuffle them. Give each player paper and a pencil."
+    },
+    {
+     "art": "Everyone writing an answer on their own paper while one player holds the top card.",
+     "caption": "2. Turn over the top card. Everyone works out the answer on their own paper."
+    },
+    {
+     "art": "The card turned over to show its answer, and a score sheet with ticks.",
+     "caption": "3. Say 'still' and show your paper. Turn the card over to check."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "12 puzzle cards to cut out (the answer is on the back)",
+     "items": [
+      {
+       "f": "A 3 kilogram bag hangs still from a hook. Gravity pulls it down with 30 newtons. What does the hook pull with?",
+       "b": "30 newtons, upward. The bag is still, so the pull up equals the pull down."
+      },
+      {
+       "f": "A 4 kilogram lamp hangs still from two equal chains. How hard does each chain pull?",
+       "b": "20 newtons each, upward. The lamp's weight is 40 newtons and two equal pulls share it."
+      },
+      {
+       "f": "A trunk is dragged to the right at a steady pace. The Earth pulls it down with 240 newtons, the floor pushes it up with 240, and the rope pulls right with 70. What is the friction?",
+       "b": "70 newtons, to the left. The sideways forces must add to zero."
+      },
+      {
+       "f": "Three children push a scooter forward with 90, 70 and 50 newtons. The brake drags it back with 30. What is the resultant?",
+       "b": "180 newtons, forward. 90 + 70 + 50 = 210, and 210 − 30 = 180."
+      },
+      {
+       "f": "A box on the floor has a weight of 60 newtons. A hand presses down on it with 20 newtons and the box is still. What does the floor push with?",
+       "b": "80 newtons, upward. The floor holds the weight and the hand's push together."
+      },
+      {
+       "f": "A 2 kilogram melon rests on a shelf. A thread pulls it up with 5 newtons and it stays still. What does the shelf push with?",
+       "b": "15 newtons, upward. The weight is 20, and the thread already holds up 5 of it."
+      },
+      {
+       "f": "Two porters carry a 60 newton bundle hung in the middle of a pole. How much does each carry?",
+       "b": "30 newtons each. The two shares add up to the whole load, and the middle is the same distance from both."
+      },
+      {
+       "f": "The bundle on the pole is now a quarter of the way along from the front porter. How much does the front porter carry?",
+       "b": "45 newtons. The nearer porter carries three-quarters of 60, and the other carries 15."
+      },
+      {
+       "f": "Two equal pulls of 10 newtons act on the two ends of a ruler on a table, in opposite directions, but not along one line. What is the resultant? Will the ruler stay still?",
+       "b": "The resultant is zero, but the ruler will not stay still. It will spin, because the two forces turn it."
+      },
+      {
+       "f": "A cycle rolls along a flat road with no pedalling. The only sideways force is friction, 15 newtons backward. What is the resultant? Will the cycle speed up or slow down?",
+       "b": "15 newtons, backward. The cycle will slow down, though it is still moving forward."
+      },
+      {
+       "f": "A ball of 0.5 kilograms is rising after a throw. Ignore the air. What is the resultant, and which way does it point?",
+       "b": "5 newtons, downward. Only the pull of the Earth acts, so the ball slows as it rises."
+      },
+      {
+       "f": "A child of 25 kilograms sits still on a swing hung from two equal chains. How hard does each chain pull?",
+       "b": "125 newtons each. The weight is 250 newtons, shared by the two chains."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one column for each player, 12 rows for the cards, and a last row for total points",
+     "items": [
+      "Each row: 1 point for a right answer, and 1 extra point for the first right answer shown.",
+      "Total points for each player."
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the 12 cards and put them face down in a pile. Every round uses the top card.",
+    "One player turns over the top card and reads the front aloud. Everyone works out the answer on their own paper at the same time. Draw the thing and its arrows if you need to.",
+    "When you are sure, say 'still' and hold up your paper. After the first player says 'still', everyone else has 20 seconds to finish.",
+    "Turn the card over and read the answer. Every player with a right answer scores 1 point. The first player who said 'still' with a right answer also scores 1 extra point.",
+    "If nobody is right, read the answer together and talk about which force was missed. Nobody scores.",
+    "Play all 12 cards, one round for each card. The player with the most points wins. Two players with the same points share the win.",
+    "To play alone, set a timer for 15 minutes. Score 1 point for each card you get right. Try to beat your score next time. The most possible is 12."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 12 cards and shuffle them. Read the rules together. Check that everyone has paper and a pencil.",
+     "say": "Each card is a puzzle about a still thing. The forces must add to zero. Find the missing force.",
+     "kid": "Cut out the cards and shuffle them. Learn the rules. A still thing has balanced forces.",
+     "adult": false,
+     "parent": "A parent can play along and let the child say 'still' first."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the rounds. After each round, read the answer and say how you worked it out. Keep the score sheet.",
+     "say": "What forces do we know? Which way do they point? What must the missing force be?",
+     "kid": "Work out each card on your paper. Say 'still' when you are sure.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A card says a thing is still and shows 20 newtons down. What must the missing force be?",
+       "good": [
+        "20 newtons up.",
+        "The same size as the force down, but pointing up."
+       ]
+      }
+     ],
+     "think": "Which card did you find hardest? What was the trick?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Add up the points. Look at the card with the ruler and the two equal pulls. Talk about why a zero resultant is not enough for a thing to stay still.",
+     "say": "The ruler had a zero resultant. Why did it still spin?",
+     "kid": "Add up your points. Talk about the spinning ruler card.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a ruler with two equal and opposite pulls on its ends still spin?",
+       "good": [
+        "The forces act at different places, so together they turn it.",
+        "A zero resultant does not cancel the turning effects."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A girl lies still in a hammock. Which is not a force on her?",
+   "why": "A force needs a giver. The Earth and the cloth both give forces. There is no giver of a 'force of stillness', so it is not a force. She is still because the forces balance.",
+   "outcome": 0,
+   "opts": [
+    "The pull of the Earth",
+    "A force of stillness",
+    "The pull of the cloth"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Three people pull a boat right with 50, 40 and 30 newtons. The water drags it left with 20. What is the resultant?",
+   "why": "Add the three pulls: 120. Then take away the drag of 20 to get 100. If you chose 140, you added the drag instead of taking it away. If you chose 60, you used only the first two pulls.",
+   "outcome": 1,
+   "opts": [
+    "140 newtons to the right",
+    "60 newtons to the right",
+    "100 newtons to the right"
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A trunk's up-and-down forces balance. A rope pulls it right with 70 newtons and friction drags left with 50. What happens?",
+   "why": "The sideways forces are separate from the up-and-down ones. They give a resultant of 20 newtons to the right, so the motion changes to the right.",
+   "outcome": 2,
+   "opts": [
+    "It speeds up to the right",
+    "It stays at the same speed",
+    "It slows down"
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A 6 kilogram pot hangs still from two equal ropes. How hard does each rope pull?",
+   "why": "The pot's weight is about 60 newtons. Two equal ropes share it, so 30 each. If you chose 60, you forgot to share. If you chose 6, you used the mass as if it were a force.",
+   "outcome": 3,
+   "opts": [
+    "About 60 newtons",
+    "About 6 newtons",
+    "About 30 newtons"
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A coin slides along a table to a stop. Which way does the resultant on it point?",
+   "why": "Only friction acts sideways, and it points backward. The coin moves forward, but the resultant shows how its motion changes: it slows down.",
+   "outcome": 4,
+   "opts": [
+    "Backward, against the motion",
+    "Forward, the way it is moving",
+    "It points down"
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A plank lies on two bathroom scales. A girl stands near the left scale. Which scale reads more?",
+   "why": "Two supports share a load, and the nearer support carries the larger share. The total of the two scales stays the same.",
+   "outcome": 5,
+   "opts": [
+    "The right scale",
+    "The left scale",
+    "Both read the same"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A load hangs on a pole between two porters, one third of the way from the front. How much does the front porter carry?",
+   "why": "The nearer porter carries the larger share. With the load a third of the way from the front, the front porter carries two-thirds and the back porter one third.",
+   "outcome": 5,
+   "opts": [
+    "Two-thirds",
+    "One third",
+    "Half"
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Two equal and opposite forces act on the two ends of a ruler, but not along one line. Which is true?",
+   "why": "The two forces cancel as pushes on the whole ruler, so the resultant is zero. They act at different places, so they make a turning effect. Stillness needs the turning effects to cancel too.",
+   "outcome": 6,
+   "opts": [
+    "The ruler stays perfectly still",
+    "The resultant is zero, but the ruler turns",
+    "The ruler moves in a straight line"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Two equal teams hold a tug-of-war rope still. What is true of the rope?",
+   "why": "Each team pulls with the same force, so the resultant is zero. But the two pulls stretch the rope all along, so it is under tension, and it could snap.",
+   "outcome": 7,
+   "opts": [
+    "It has no forces on it",
+    "It is relaxed",
+    "It is under tension and could snap"
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A spinach leaf wilts when it loses water. Which explains this?",
+   "why": "Water inside the cells pushes out on the walls, and the walls pull in. When water is lost, the push drops, the balance changes and the leaf droops.",
+   "outcome": 7,
+   "opts": [
+    "The walls of the cells get heavier",
+    "The push of the water on the cell walls drops",
+    "The leaf gets less air pressure"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "The air pushes with about 10 newtons on each square centimetre. Why is a person's palm not crushed?",
+   "why": "The air pushes from every side and the fluids inside the body push out just as hard, so the forces balance.",
+   "outcome": 7,
+   "opts": [
+    "The air only pushes down",
+    "The palm is too small to feel it",
+    "Air inside the body pushes out equally"
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A box sits still. A hand pushes it with 20 newtons and friction is 20 newtons. What is the sideways resultant?",
+   "why": "The hand pushes one way and friction the other way with the same force, so the sideways sum is zero. The box stays still, though forces act on it.",
+   "outcome": 3,
+   "opts": [
+    "Zero",
+    "20 newtons",
+    "40 newtons"
+   ],
+   "a": 0
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Counting and adding the forces on still things (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can count the forces on a still thing, add them along each line and find a missing force.",
+   "items": [
+    {
+     "t": "forces",
+     "p": "A bucket hangs still from a rope in a well. Show the forces on the bucket.",
+     "obj": "a bucket on a rope in a well",
+     "options": [
+      "pull of the Earth",
+      "pull of the rope",
+      "push of the floor",
+      "force of the well"
+     ],
+     "a": [
+      {
+       "name": "pull of the Earth",
+       "dir": "down",
+       "size": "equal"
+      },
+      {
+       "name": "pull of the rope",
+       "dir": "up",
+       "size": "equal"
+      }
+     ],
+     "why": "The Earth pulls the bucket down. The rope touches the bucket and pulls it up. Nothing else touches it.",
+     "outcome": 0
+    },
+    {
+     "t": "forces",
+     "p": "A plank lies across two bricks, with a child sitting on its middle. Show the forces on the plank.",
+     "obj": "a plank on two bricks with a child sitting on it",
+     "options": [
+      "pull of the Earth on the plank",
+      "push of the child",
+      "push of the left brick",
+      "push of the right brick",
+      "friction"
+     ],
+     "a": [
+      {
+       "name": "pull of the Earth on the plank",
+       "dir": "down",
+       "size": "equal"
+      },
+      {
+       "name": "push of the child",
+       "dir": "down",
+       "size": "equal"
+      },
+      {
+       "name": "push of the left brick",
+       "dir": "up",
+       "size": "equal"
+      },
+      {
+       "name": "push of the right brick",
+       "dir": "up",
+       "size": "equal"
+      }
+     ],
+     "why": "Two forces push down, and the two bricks push up. The plank is still, so the two up-pushes together equal the two down-forces.",
+     "outcome": 0
+    },
+    {
+     "t": "forces",
+     "p": "A trunk is dragged to the right at a steady pace. Show the forces on the trunk.",
+     "obj": "a trunk dragged to the right along a floor",
+     "options": [
+      "pull of the Earth",
+      "push of the floor",
+      "pull of the rope",
+      "friction of the floor",
+      "force of motion"
+     ],
+     "a": [
+      {
+       "name": "pull of the Earth",
+       "dir": "down",
+       "size": "equal"
+      },
+      {
+       "name": "push of the floor",
+       "dir": "up",
+       "size": "equal"
+      },
+      {
+       "name": "pull of the rope",
+       "dir": "right",
+       "size": "equal"
+      },
+      {
+       "name": "friction of the floor",
+       "dir": "left",
+       "size": "equal"
+      }
+     ],
+     "why": "The pace is steady, so the forces balance up and down and sideways. A 'force of motion' has no giver.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "Three children push a scooter with 70, 50 and 30 newtons. A brake drags back with 20. The resultant is ____ newtons forward.",
+     "a": [
+      "130"
+     ],
+     "why": "70 + 50 + 30 = 150. Then 150 − 20 = 130 newtons forward.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A thing is perfectly still. What is true of the resultant force on it?",
+     "why": "A still thing can have many forces, but they cancel when added with their directions. The resultant is zero.",
+     "outcome": 1,
+     "opts": [
+      "It points down",
+      "It is zero",
+      "There are no forces"
+     ],
+     "a": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A thing with five forces on it cannot be still.",
+     "a": false,
+     "why": "False. A thing is still if the forces cancel. Five forces can cancel, and so can two or fifty.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A 4 kilogram lamp hangs still from one chain. How hard does the chain pull up?",
+     "why": "The lamp is still, so the chain's pull must equal the lamp's weight of 40 newtons. Using the mass, 4, as a force gives the wrong size.",
+     "outcome": 3,
+     "opts": [
+      "About 4 newtons",
+      "About 80 newtons",
+      "About 40 newtons"
+     ],
+     "a": 2
+    },
+    {
+     "t": "sort",
+     "p": "Does each force belong in the up-and-down sum or in the sideways sum?",
+     "cats": [
+      "Up-and-down sum",
+      "Sideways sum"
+     ],
+     "items": [
+      [
+       "the pull of the Earth on a box",
+       "Up-and-down sum"
+      ],
+      [
+       "a hand pushing a box along the floor",
+       "Sideways sum"
+      ],
+      [
+       "friction of the floor on a sliding box",
+       "Sideways sum"
+      ],
+      [
+       "the push of the floor under a box",
+       "Up-and-down sum"
+      ],
+      [
+       "a rope lifting a bucket",
+       "Up-and-down sum"
+      ]
+     ],
+     "a": "as given",
+     "why": "Forces that point along different lines are never added in one sum. Gravity, the floor's push and a lifting rope act up or down. The hand and friction act sideways.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each thing to its resultant force.",
+     "pairs": [
+      [
+       "a boat with 250 newtons forward and 250 back",
+       "zero"
+      ],
+      [
+       "a cart pulled 400 newtons forward and dragged 340 back",
+       "60 newtons forward"
+      ],
+      [
+       "two people lifting a bucket with 40 newtons each",
+       "80 newtons up"
+      ],
+      [
+       "a ball rising after a throw",
+       "the pull of the Earth, down"
+      ]
+     ],
+     "a": "as given",
+     "why": "Add the forces along each line, with directions counted. Equal opposite forces give zero.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these steps in order for finding an unknown force on a still thing.",
+     "a": [
+      "Draw the thing alone with the known forces",
+      "Sort the forces into up-and-down and sideways",
+      "Add up the known forces in each direction",
+      "Make each sum zero, and read off the missing force"
+     ],
+     "why": "The thing must be drawn first. Then the forces are sorted into the two lines. Then the known ones are added, and the missing one is what makes each sum zero.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A coconut hangs still from a palm by its stalk. Name each force on the coconut and its giver.",
+     "lines": 2,
+     "a": "The pull of the Earth, down. The pull of the stalk, up. They are equal because the coconut is still.",
+     "why": "A strong answer gives two forces with their givers, and says that they are equal.",
+     "outcome": 0
+    },
+    {
+     "t": "draw",
+     "p": "A 1 kilogram book lies under a 2 kilogram book on a table. Draw the lower book's forces with sizes.",
+     "a": "A box with an arrow down labelled 'pull of the Earth, 10 newtons'. An arrow down labelled 'push of the upper book, 20 newtons'. An arrow up labelled 'push of the table, 30 newtons'.",
+     "why": "The table must hold both books, so its push is the sum of the two forces down.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Is a still thing 'doing nothing'?",
+     "views": [
+      {
+       "who": "A passer-by (an imagined view)",
+       "says": "A hanging pot is doing nothing. It does not move."
+      },
+      {
+       "who": "A builder (an imagined view)",
+       "says": "A hanging pot is doing a lot. The rope, the hook and the beam all pull with forces that exactly balance."
+      }
+     ],
+     "ask": "Which would you say, and what would you point to?",
+     "a": "Answers vary. A strong answer says that a still thing has forces on it and inside it. Stillness is a balance and not a lack of forces.",
+     "why": "A still thing is the result of forces that cancel. The forces are there even if nothing moves.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "A stool weighs 30 newtons and a child of 270 newtons sits in its middle. What does each of its three legs push up with?",
+     "a": "100",
+     "why": "The total weight is 300 newtons, shared equally by three legs, so 300 ÷ 3 = 100 newtons each.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A bus is slowing down at a signal. Which way does the resultant on the bus point?",
+     "why": "A slowing thing has a resultant against its motion. The resultant shows how the motion changes, not where the thing is going.",
+     "outcome": 4,
+     "opts": [
+      "Backward, against its motion",
+      "Forward, the way it is moving",
+      "There is no resultant"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Shares, turns and inner forces (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet checks that you can predict how supports share a load, say why a zero resultant is not enough and name forces inside things.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A parachutist falls at a steady speed. What is the resultant force on her?",
+     "why": "A steady speed means the motion does not change, so the resultant is zero. The push of the air balances the pull of the Earth.",
+     "outcome": 4,
+     "opts": [
+      "Down, because she is falling",
+      "Up, because she is slowing",
+      "Zero"
+     ],
+     "a": 2
+    },
+    {
+     "t": "fill",
+     "p": "A boat is pushed forward with 90 newtons and the water drags back with 40. The forward sum is ____ newtons.",
+     "a": [
+      "50"
+     ],
+     "why": "90 − 40 = 50 newtons forward.",
+     "outcome": 1
+    },
+    {
+     "t": "forces",
+     "p": "A book is pressed against a wall on its left by a hand, and stays still. Show the forces on the book.",
+     "obj": "a book held against a wall by a hand",
+     "options": [
+      "pull of the Earth",
+      "push of the hand",
+      "push of the wall",
+      "friction of the wall",
+      "force of holding"
+     ],
+     "a": [
+      {
+       "name": "pull of the Earth",
+       "dir": "down",
+       "size": "equal"
+      },
+      {
+       "name": "push of the hand",
+       "dir": "left",
+       "size": "equal"
+      },
+      {
+       "name": "push of the wall",
+       "dir": "right",
+       "size": "equal"
+      },
+      {
+       "name": "friction of the wall",
+       "dir": "up",
+       "size": "equal"
+      }
+     ],
+     "why": "The hand and the wall push the book with equal forces from opposite sides, and friction holds up the weight. The up and down forces balance and the sideways forces balance.",
+     "outcome": 2
+    },
+    {
+     "t": "forces",
+     "p": "A tug of war rope is held still by two equal teams. Ignore its weight. Show the forces on the rope.",
+     "obj": "a rope pulled by a team on each side",
+     "options": [
+      "pull of the left team",
+      "pull of the right team",
+      "pull of the Earth",
+      "friction"
+     ],
+     "a": [
+      {
+       "name": "pull of the left team",
+       "dir": "left",
+       "size": "equal"
+      },
+      {
+       "name": "pull of the right team",
+       "dir": "right",
+       "size": "equal"
+      }
+     ],
+     "why": "Each team pulls with the same force, so the rope is still. It is under tension all along.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A 40 newton plank lies on two scales. A 200 newton child stands right above the left scale. What does it read?",
+     "why": "The plank's weight is shared equally, 20 on each scale. The child stands right above the left scale, so it carries all 200. The left scale reads 220 and the right reads 20.",
+     "outcome": 5,
+     "opts": [
+      "220 newtons",
+      "120 newtons",
+      "240 newtons"
+     ],
+     "a": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A zero resultant means that no part of the thing is strained.",
+     "a": false,
+     "why": "False. Equal pushes can squeeze a thing, and equal pulls can stretch it. The resultant is zero for the whole thing, but the inside is strained.",
+     "outcome": 7
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of the size of the resultant force, smallest first.",
+     "a": [
+      "a 300 newton push against 300 newtons of drag",
+      "a 450 newton pull against 400 newtons of drag",
+      "a 700 newton pull against 300 newtons of drag"
+     ],
+     "why": "The first is zero, the second 50 newtons and the third 400 newtons.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each part to the inner force on it.",
+     "pairs": [
+      [
+       "a chain holding up a lamp",
+       "tension"
+      ],
+      [
+       "a pile of books",
+       "compression"
+      ],
+      [
+       "a bicycle spoke holding the hub",
+       "tension"
+      ],
+      [
+       "a stone in an arch",
+       "compression"
+      ]
+     ],
+     "a": "as given",
+     "why": "A thing that is pulled apart is under tension. A thing that is squeezed is under compression.",
+     "outcome": 7
+    },
+    {
+     "t": "sort",
+     "p": "Is the load on each of these shared by many supports or by one?",
+     "cats": [
+      "Shared by supports",
+      "Held by one thing"
+     ],
+     "items": [
+      [
+       "a plank across two bricks",
+       "Shared by supports"
+      ],
+      [
+       "a lamp hung from one chain",
+       "Held by one thing"
+      ],
+      [
+       "a bridge on several piers",
+       "Shared by supports"
+      ],
+      [
+       "a bucket on one rope",
+       "Held by one thing"
+      ],
+      [
+       "a stool on three legs",
+       "Shared by supports"
+      ]
+     ],
+     "a": "as given",
+     "why": "When several supports hold a load, they split it, and the shares add to the whole load.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Why can two equal and opposite forces still make a ruler spin?",
+     "lines": 3,
+     "a": "The forces cancel as pushes on the whole ruler, so its middle goes nowhere. But they act at different places, so together they turn the ruler.",
+     "why": "A strong answer says the resultant is zero, but the turning effects do not cancel.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw the forces on a ruler hanging from two bands with a pouch at its middle. Label every arrow.",
+     "a": "A long box. Two arrows up labelled 'pull of the left band' and 'pull of the right band'. One arrow down labelled 'pull of the Earth on the ruler'. One arrow down labelled 'pull of the pouch'. The two up arrows add up to the two down arrows.",
+     "why": "Four forces act on the still ruler, and the two up arrows together equal the two down arrows.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "Is the sideways shove you feel in a turning bus a real force?",
+     "views": [
+      {
+       "who": "A passenger (an imagined view)",
+       "says": "I feel it, so it is a real force, pushing me towards the window."
+      },
+      {
+       "who": "A person on the roadside (an imagined view)",
+       "says": "Nothing pushes the passenger sideways. The bus turns and the passenger tries to go straight on."
+      },
+      {
+       "who": "A bus designer (an imagined view)",
+       "says": "We add the shove to our sums, because it makes them work. Whether it is real is a question of words."
+      }
+     ],
+     "ask": "Which view makes most sense to you, and what is the giver of the shove?",
+     "a": "Answers vary. A strong answer says no giver can be found, so most physicists call it a fictitious force. All three views give the same sums, and the argument is about words.",
+     "why": "Physicists agree on the sums and differ on what to call real.",
+     "outcome": 7
+    },
+    {
+     "t": "count",
+     "p": "A 100 newton load hangs on a pole, two-fifths of the way from the front porter. How much does the front porter carry?",
+     "a": "60",
+     "why": "The nearer porter carries the larger share. The front porter carries three-fifths of the load, which is 60 newtons, and the back porter carries 40.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Air pushes with about 10 newtons on each square centimetre. A palm covers about 100 square centimetres. What is the push on it?",
+     "why": "100 × 10 = 1,000 newtons. We do not feel it because the air and the fluids inside the body push out just as hard.",
+     "outcome": 7,
+     "opts": [
+      "About 10 newtons",
+      "About 100 newtons",
+      "About 1,000 newtons"
+     ],
+     "a": 2
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out: a guitar string, a hanging rope, a swing chain or a house pillar?",
+     "a": "The pillar of a house. It is squeezed, so it is under compression. The other three are pulled, so they are under tension.",
+     "why": "Strings, ropes and chains can only pull. A pillar holds up a load by being squeezed.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Hard cases and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "context": "This sheet checks that you can use the balance rules in harder places, and that you know where they stop.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A 12 newton book rests on a shelf. A hand pulls it sideways with 5 newtons and it stays still. What is the friction?",
+     "why": "The book is still, so the sideways forces cancel. Friction must be 5 newtons the other way. The 12 newtons is the weight, which is an up-and-down force.",
+     "outcome": 3,
+     "opts": [
+      "5 newtons, against the pull",
+      "Zero",
+      "12 newtons"
+     ],
+     "a": 0
+    },
+    {
+     "t": "fill",
+     "p": "At the quarter mark, the nearer rubber band's extra stretch is about ____ times the farther band's.",
+     "a": [
+      "3"
+     ],
+     "why": "The nearer band carries three-quarters of the pouch and the farther one a quarter, so its extra stretch is 3 times as large.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "With four or more supports, the balance rules alone can always say how the load is shared.",
+     "a": false,
+     "why": "False. With three supports the balance rules fix each force. With four or more, tiny differences in length and stiffness decide the sharing too.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A four-legged table wobbles on an uneven floor. Which explains this?",
+     "why": "Three legs are always enough to hold a table still. The fourth may be a hair short, and then it hangs free or carries a share that depends on tiny differences.",
+     "outcome": 5,
+     "opts": [
+      "The table has lost weight on one leg",
+      "The floor pushes only on tables with three legs",
+      "Three legs fix the balance, so a fourth leg may not touch"
+     ],
+     "a": 2
+    },
+    {
+     "t": "forces",
+     "p": "A girl pushes on a wall on her right with both hands, and stays still. Show the forces on the girl.",
+     "obj": "a girl leaning on a wall with both hands",
+     "options": [
+      "pull of the Earth",
+      "push of the floor",
+      "push of the wall",
+      "friction of the floor",
+      "force of leaning"
+     ],
+     "a": [
+      {
+       "name": "pull of the Earth",
+       "dir": "down",
+       "size": "equal"
+      },
+      {
+       "name": "push of the floor",
+       "dir": "up",
+       "size": "equal"
+      },
+      {
+       "name": "push of the wall",
+       "dir": "left",
+       "size": "equal"
+      },
+      {
+       "name": "friction of the floor",
+       "dir": "right",
+       "size": "equal"
+      }
+     ],
+     "why": "The wall pushes her back with the same force as her hands push it. Friction of the floor stops her feet sliding, and it points towards the wall.",
+     "outcome": 0
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of the strain inside, least first, for the same thin rope.",
+     "a": [
+      "a rope hanging a 1 kilogram bag",
+      "a rope hanging a 10 kilogram sack",
+      "a rope in a tug of war with two teams of 300 newtons each"
+     ],
+     "why": "A 1 kilogram bag pulls with 10 newtons, a 10 kilogram sack with 100 and the tug of war with 300 newtons along the rope.",
+     "outcome": 7
+    },
+    {
+     "t": "match",
+     "p": "Match each shape to the inner force that it uses.",
+     "pairs": [
+      [
+       "a hanging chain",
+       "all parts in tension"
+      ],
+      [
+       "a stone arch",
+       "all parts in compression"
+      ],
+      [
+       "a bicycle wheel's spokes",
+       "in tension, holding the hub"
+      ],
+      [
+       "sticks floating in a net of wires",
+       "sticks squeezed, wires pulled"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each shape arranges pulls and pushes so that each part works in the way it is strongest.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A tent stands. The pole pushes up and the ropes pull down and outward. Which is in compression?",
+     "why": "The pole is squeezed between the ground and the cloth, and the ropes are stretched.",
+     "outcome": 7,
+     "opts": [
+      "The pole",
+      "The ropes",
+      "Both"
+     ],
+     "a": 0
+    },
+    {
+     "t": "sort",
+     "p": "Can the balance rules alone find the forces in each case?",
+     "cats": [
+      "Balance rules are enough",
+      "Not enough alone"
+     ],
+     "items": [
+      [
+       "a stool with three legs",
+       "Balance rules are enough"
+      ],
+      [
+       "a table with four legs",
+       "Not enough alone"
+      ],
+      [
+       "two porters sharing a load",
+       "Balance rules are enough"
+      ],
+      [
+       "a bridge on ten piers",
+       "Not enough alone"
+      ],
+      [
+       "a lamp on one chain",
+       "Balance rules are enough"
+      ]
+     ],
+     "a": "as given",
+     "why": "Balance gives three facts for a table top. So three supports are fixed, while four or more are not.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Two teams of 100 newtons pull on a rope that stays still. What is true of the forces on it and inside it?",
+     "lines": 3,
+     "a": "The resultant is zero, so the rope stays still. The tension in the rope is about 100 newtons all along it. It is strained and could snap if the pull were larger.",
+     "why": "A strong answer says the forces cancel for the whole rope, and that the rope is still stretched inside.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw a ruler on a table with two equal and opposite pushes on its ends, not along one line. Show the turn.",
+     "a": "A long box with an arrow pushing up on one end of the drawing and an arrow pushing down on the other end. A curved arrow showing a turn. The words 'resultant zero, but the ruler spins'.",
+     "why": "Equal and opposite forces that are not along one line cancel as a push but turn the thing.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Could the total energy of the whole universe be exactly zero?",
+     "views": [
+      {
+       "who": "Edward Tryon, who guessed it in 1973",
+       "says": "The energy of matter might be cancelled by the energy of gravity, which counts as negative, so the universe adds up to zero."
+      },
+      {
+       "who": "Critics (an imagined view)",
+       "says": "The total energy of the universe may not be a well-defined amount in Einstein's theory, so the guess may have no meaning."
+      }
+     ],
+     "ask": "Which view would you want to test, and how?",
+     "a": "Answers vary. A strong answer says the guess is not confirmed, and that a test would need a way to define and measure the total energy.",
+     "why": "Scientists still argue about this. Neither view is tested and confirmed.",
+     "outcome": 7
+    },
+    {
+     "t": "count",
+     "p": "A flat plate is 25 centimetres by 20 centimetres. Air pushes with 10 newtons on each square centimetre. What is the push on one face?",
+     "a": "5000",
+     "why": "25 × 20 = 500 square centimetres, and 500 × 10 = 5,000 newtons.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Why do high mountains have deep roots?",
+     "why": "A floating thing sinks until the push of the dense rock below balances its weight. A tall mountain of light crust has to sink deep.",
+     "outcome": 7,
+     "opts": [
+      "The ground is soft under mountains",
+      "The crust floats on denser rock below, like an iceberg",
+      "Mountains grow roots as trees do"
+     ],
+     "a": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A zero made from 5 minus 5 and a zero made from 5,000 minus 5,000 are the same state for a thing.",
+     "a": false,
+     "why": "False. The resultant is zero in both, but in the second there are huge forces and strain inside. A zero tells us the motion will not change, and nothing more.",
+     "outcome": 7
+    }
+   ]
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A pole 3 metres long is carried by two porters, one at each end. A 120 newton load hangs 1 metre from the front porter. Find what each carries. Then check it by turning effects about the front porter: load × its distance should equal the back porter's share × 3 metres.",
+   "answer": "The front porter carries 80 newtons and the back porter 40 newtons.",
+   "explain": "The load is one third of the way along, so the front porter carries two thirds, 80. The back porter carries 40. The check: 120 × 1 = 120 and 40 × 3 = 120, so the turning effects balance.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "how": "e1",
+   "context": "This problem works out how two supports share a load, and checks the answer by turning effects.",
+   "why_maths": "The shares are fractions of the load, and the turning-effect check shows why the nearer support takes more."
+  },
+  {
+   "problem": "Forward forces on a trolley are 70, 50 and 30 newtons. Backward forces are 20 and 10 newtons. Find the resultant. Say which way the trolley's motion changes.",
+   "answer": "The resultant is 120 newtons forward. The trolley speeds up forward, if it moves forward now.",
+   "explain": "Forward: 70 + 50 + 30 = 150. Backward: 20 + 10 = 30. 150 − 30 = 120 newtons forward. The motion changes in the direction of the resultant.",
+   "math_unit": "math.addition-subtraction.mental-strategies.L5",
+   "context": "This problem adds forces with directions and finds the resultant.",
+   "why_maths": "The resultant is an addition and subtraction with direction. It shows that the sum of the arrows is what changes the motion."
+  },
+  {
+   "problem": "A school notebook cover is 22 centimetres by 18 centimetres. Air pushes with about 10 newtons on each square centimetre. Find the push on one face. Compare it with the weight of a 400 kilogram object, which is about 4,000 newtons.",
+   "answer": "About 3,960 newtons, close to 4,000.",
+   "explain": "22 × 18 = 396 square centimetres. 396 × 10 = 3,960 newtons. A 400 kilogram object weighs about 4,000 newtons, so the push on one face is about that.",
+   "math_unit": "math.length.standard-units-length.L5",
+   "context": "This problem shows how a small area still has a huge push of air on it.",
+   "why_maths": "Area times pressure gives a force. The balance of the push on both faces is why the notebook is not crushed."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "A cart is pulled forward with 300 newtons and dragged back with 300. What is the resultant?",
+   "a": "Zero. The two forces cancel."
+  },
+  {
+   "q": "A still ruler hangs from two bands. Name two of the forces on it.",
+   "a": "The pull of the Earth, down, and the pull of a band, up."
+  },
+  {
+   "q": "What do we call a force inside a thing that is being pulled apart?",
+   "a": "Tension."
+  },
+  {
+   "q": "What do we call a force inside a thing that is being squeezed?",
+   "a": "Compression."
+  },
+  {
+   "q": "At sea level, about how many newtons does air push with on one square centimetre?",
+   "a": "About 10 newtons."
+  },
+  {
+   "q": "Is a resultant force something that someone actually gives to a thing?",
+   "a": "No. It is a stand-in for all the forces together."
+  },
+  {
+   "q": "A four-legged table seems to 'know' how to share its load. Is that true?",
+   "a": "No. Nothing knows or keeps the answer. The legs and floor squash by tiny amounts until all the forces balance."
+  }
+ ],
+ "ask_kids": [
+  "Press your palms together as hard as you can. Do they move? What is happening to your hands?",
+  "Look at a ceiling fan switched off. How many forces can you find on it, and who gives each one?",
+  "A friend says that a still thing has no forces on it. What would you say?",
+  "Why do you think a spider's web, which is so thin, can hold still in the wind?",
+  "If you stand on one foot with your eyes shut, do you stay perfectly still? What is your body doing?"
+ ],
+ "spotted": [
+  {
+   "text": "Look at a clothesline with wet clothes hanging from it. Notice that the line sags in the middle. However tight it is tied, it cannot be pulled perfectly straight.",
+   "art": "A clothesline with wet cloth sagging in a curve between two poles."
+  },
+  {
+   "text": "Watch two people carry a heavy bag of rice on a pole. Notice how the one nearer the bag has to carry more. If they slide the bag, the shares change.",
+   "art": "Two porters carrying a sack on a pole, with the sack close to the front one."
+  },
+  {
+   "text": "At a temple or old fort, look at the arches over doors and windows. Notice that the arch curves upward and each stone presses on the next.",
+   "art": "A stone arch of a fort gate with the stones drawn with arrows between them."
+  },
+  {
+   "text": "Look at a bicycle wheel. Notice how thin the spokes are, yet the wheel carries a whole rider.",
+   "art": "A bicycle wheel with arrows along the top spokes."
+  },
+  {
+   "text": "Put a hand on a tight tent or umbrella rope. Notice how tight it is. Press the pole and notice the push.",
+   "art": "A tent with a tight rope and a pole, with arrows for pull and push."
+  }
+ ],
+ "applications": [
+  "Bridge builders find the force in every cable and beam by the balance rules, before the bridge exists. The cables of the Bandra-Worli Sea Link in Mumbai carry the road by tension, and the towers carry the cables by compression.",
+  "The dome of the Gol Gumbaz in Vijayapura stands without pillars under it. Its builders used the arch shape, in which each stone is squeezed by the stones round it.",
+  "A bicycle wheel is a tension structure. The hub hangs from the thin spokes at the top, and a rider's weight is carried by the pull in 36 thin spokes.",
+  "Engineers know that a table with four legs may rock, and that a stool with three legs never does. Camera tripods and milking stools use three legs for this reason.",
+  "A weather forecaster at the India Meteorological Department adds the Coriolis force to the sums to explain why a cyclone over the Bay of Bengal spins.",
+  "Plants hold themselves up by balance. A spinach leaf is firm because the push of the water in its cells balances the pull of the cell walls."
+ ],
+ "jokes": [
+  {
+   "j": "A student says, 'A still thing has no forces on it.' What does the teacher say?",
+   "a": "'That is a bit of a stretch.'"
+  },
+  {
+   "j": "Why did the child hang a pouch of coins from a ruler?",
+   "a": "She wanted to see how far a little pocket money could stretch."
+  },
+  {
+   "j": "Why did the maths teacher hang a mobile in the classroom?",
+   "a": "To show how to balance equations."
+  },
+  {
+   "j": "Why do architects love arches?",
+   "a": "They are a great way to stay under pressure without cracking."
+  },
+  {
+   "j": "Why does a cyclone spin?",
+   "a": "Because the Earth keeps turning the tables on it."
+  },
+  {
+   "j": "Why are good arch builders hard to argue with?",
+   "a": "They never give way."
+  },
+  {
+   "j": "Why is a tug of war between two equal teams so tiring?",
+   "a": "The resultant is zero, but everyone's tension is high."
+  },
+  {
+   "j": "What does a porter say when the bundle slides towards her on the pole?",
+   "a": "'My share just went up.'"
+  }
+ ],
+ "videos": [
+  {
+   "title": "Free-body diagrams and net force",
+   "channel": "to be found",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see several forces on one still thing, added into a net force.",
+   "check": "No video id has been found yet. A parent should search for a short video on net force and free-body diagrams and preview it."
+  },
+  {
+   "title": "Tensegrity structures",
+   "channel": "to be found",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see sticks that float in a net of tight wires.",
+   "check": "No video id has been found yet. A parent should search for a short video on tensegrity and preview it."
+  },
+  {
+   "title": "The living root bridges of Meghalaya",
+   "channel": "to be found",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see living bridges held by balanced tension and compression.",
+   "check": "No video id has been found yet. A parent should search for a short film on the root bridges of Meghalaya and preview it first."
+  }
+ ],
+ "links": [],
+ "buy": [
+  {
+   "id": "b-rubber-bands",
+   "item": "A packet of rubber bands of one kind",
+   "kind": "material",
+   "why": "The main investigation needs two bands that match. About ₹10 to ₹30 for a packet.",
+   "url": "https://www.amazon.in/s?k=rubber+bands+pack",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use two hair ties of the same kind, or two strips cut from one old balloon."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler with millimetres",
+   "kind": "tool",
+   "why": "To hang from the bands and to measure them. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=30+cm+ruler",
+   "used_in": [
+    "e1",
+    "e2",
+    "a3",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Mark a paper strip in centimetres from another ruler."
+  },
+  {
+   "id": "b-kitchen-scale",
+   "item": "A digital kitchen scale that shows grams",
+   "kind": "tool",
+   "why": "To weigh the pouch and the pieces of the mobile. About ₹300 to ₹600.",
+   "url": "https://www.amazon.in/s?k=digital+kitchen+scale",
+   "used_in": [
+    "e1",
+    "p1"
+   ],
+   "plan": "Borrow one from a neighbour or a shop. Use about nine ten-rupee coins for the pouch."
+  },
+  {
+   "id": "b-masking-tape",
+   "item": "Masking tape, one roll",
+   "kind": "tool",
+   "why": "To hold the loops, the shape and the bridge. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=masking+tape",
+   "used_in": [
+    "e1",
+    "e2",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Use any sticky tape."
+  },
+  {
+   "id": "b-thread",
+   "item": "Sewing thread",
+   "kind": "material",
+   "why": "For the loops, the plumb line and the mobile. About ₹10 to ₹20.",
+   "url": "https://www.amazon.in/s?k=sewing+thread",
+   "used_in": [
+    "e1",
+    "e2",
+    "p1"
+   ],
+   "plan": "Use a long thread pulled from an old cloth."
+  },
+  {
+   "id": "b-sticks",
+   "item": "Ice-cream sticks, one packet",
+   "kind": "material",
+   "why": "For the mobile. About ₹30 to ₹50 for a packet.",
+   "url": "https://www.amazon.in/s?k=ice+cream+sticks",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Use thin straws, a clean pencil or a thin bamboo skewer with its point cut off by a grown-up."
+  },
+  {
+   "id": "b-coins",
+   "item": "One-rupee coins",
+   "kind": "material",
+   "why": "To load the paper bridge. Most homes have them. About ₹30 for 30 coins.",
+   "url": "https://www.amazon.in/s?k=coin+bank",
+   "used_in": [
+    "ch1",
+    "e1"
+   ],
+   "plan": "Use paper clips, small stones or dried beans, in a cup."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game cards and the three worksheets",
+   "kind": "printing",
+   "why": "The game needs 12 cards and a score sheet, and each worksheet is a page or two. About ₹10 to ₹40 at a print shop.",
+   "url": "https://www.amazon.in/s?k=printer+paper+a4",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the cards by hand onto cut paper and write answers in a notebook."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.forces.L5",
+  "title": "Name the Force, Draw the Arrow",
+  "note": "Topic-level song"
+ },
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "a1",
+   "a2",
+   "a3",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

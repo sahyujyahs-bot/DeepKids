@@ -656,7 +656,10 @@
    "Arago 1809 on polarised skylight. Saussure's cyanometer of 1789 with 52 shades. Purkinje's observation.",
    "Chandogya Upanishad 6.4 on the three colours. Shvetashvatara Upanishad 4.1. Democritus fragment 125. Tao Te Ching 12. The description of the Nyaya and Vaisheshika view of colour.",
    "Mars: yellowish-brown day sky and blue near the setting Sun.",
-   "Story: indigo cloth leaving the vat yellowish green and turning blue in air. Sunset in Kurnool about ten to twelve minutes after Machilipatnam. That the blue scattered from a sunset beam lights sky some hundreds of kilometres to the west."
+   "Story: indigo cloth leaving the vat yellowish green and turning blue in air. Sunset in Kurnool about ten to twelve minutes after Machilipatnam. That the blue scattered from a sunset beam lights sky some hundreds of kilometres to the west.",
+   "Routine parts, e1: the Long Path Test is set with a phone torch under a standing 1 litre bottle, viewing from the side and from above. Check that 8 drops in 1 litre give a pale blue beam and a yellow to orange lamp, and 16 or 32 drops if not, and the 8 centimetre depth against the full depth.",
+   "Routine parts, a2: red squares look dark before blue and white ones as the light fades after sunset. Try it in a room that does not face the setting Sun.",
+   "Routine parts, a3 and the challenge sheet: the idea that mantis shrimps may recognise colours from the pattern of their signals and not compare small differences is from the 2014 paper. Check the wording."
   ],
   "flashcard_words": [
    "pigment",
@@ -689,6 +692,2169 @@
    "consciousness",
    "indigo",
    "prism"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Pigment",
+   "meaning": "A coloured material that absorbs some colours of light and sends back the rest.",
+   "example": "Turmeric looks yellow because it absorbs blue light and sends back the yellow and red.",
+   "art": "A pinch of turmeric on a white plate beside a beam of light with the blue part going into the powder."
+  },
+  {
+   "term": "Absorb",
+   "meaning": "To take light in so that it does not come back out as light.",
+   "example": "A black shirt absorbs most of the light that falls on it, so it feels hotter in the sun.",
+   "art": "A black cloth and a white cloth in a sunbeam with arrows going in and out."
+  },
+  {
+   "term": "Cyan",
+   "meaning": "A blue-green colour. Cyan ink removes red light.",
+   "example": "The cyan ink in a printer looks like the colour of a clear shallow sea.",
+   "art": "A square of blue-green with a red arrow stopping at it."
+  },
+  {
+   "term": "Magenta",
+   "meaning": "A pinkish purple. Magenta ink removes green light.",
+   "example": "The magenta ink in a printer looks like the colour of bougainvillea flowers.",
+   "art": "A square of pinkish purple with a green arrow stopping at it."
+  },
+  {
+   "term": "Primary colours",
+   "meaning": "A small set of colours that can be mixed to make many others. Which set depends on whether you mix lights or inks.",
+   "example": "Red, green and blue are the primary colours of lamps. Cyan, magenta and yellow are the primary colours of ink.",
+   "art": "Two overlapping sets of three circles, one of lights and one of inks."
+  },
+  {
+   "term": "Cone",
+   "meaning": "A colour sensor in the eye. People have three kinds.",
+   "example": "A cone that answers best to red light reports the red in a ripe tomato.",
+   "art": "The back of an eye drawn as a layer with small cone shapes pointing toward the light."
+  },
+  {
+   "term": "Rod",
+   "meaning": "A sensor in the eye that works in very dim light and does not tell colours apart.",
+   "example": "At night under a full Moon your rods do most of the seeing, so things look grey.",
+   "art": "A tall thin sensor beside a short cone-shaped one."
+  },
+  {
+   "term": "Opposite colour pairs",
+   "meaning": "Pairs of colours that the eye's nerve cells compare against each other, red against green and blue against yellow.",
+   "example": "Nobody sees a reddish green, because red and green are opposite ends of one comparison.",
+   "art": "Two lines, one with red at one end and green at the other, and one with blue and yellow."
+  },
+  {
+   "term": "Scattering",
+   "meaning": "Very small things sending light off in new directions without using it up.",
+   "example": "A beam of sunlight in a dusty room can be seen from the side because the dust scatters it.",
+   "art": "A torch beam passing a cloud of tiny specks that send small arrows sideways."
+  },
+  {
+   "term": "Wave",
+   "meaning": "A pattern of up-and-down movement that travels along.",
+   "example": "Light travels as a wave, much like a ripple on a pond.",
+   "art": "A pond with ripples spreading from a dropped stone."
+  },
+  {
+   "term": "Wavelength",
+   "meaning": "The length of one wave, from one crest to the next.",
+   "example": "Red light has a longer wavelength than blue light.",
+   "art": "A wavy line with one crest to the next marked and two lines of different lengths."
+  },
+  {
+   "term": "Nanometre",
+   "meaning": "A unit for very small lengths. One nanometre is one millionth of a millimetre.",
+   "example": "A wave of red light is about 700 nanometres long.",
+   "art": "A millimetre ruler with one tick magnified until it holds a million tiny marks."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined together, such as the smallest piece of water.",
+   "example": "A water molecule has two hydrogen atoms and one oxygen atom.",
+   "art": "Three small balls joined in a bent shape."
+  },
+  {
+   "term": "Atom",
+   "meaning": "A very small piece of matter. Everything we touch is made of atoms.",
+   "example": "The air you breathe is made of atoms of nitrogen and oxygen joined into molecules.",
+   "art": "A tiny ball with a smaller ball circling it, drawn inside a drop."
+  },
+  {
+   "term": "Ultraviolet",
+   "meaning": "Light with waves shorter than violet, which people cannot see.",
+   "example": "Many flowers have patterns in ultraviolet that bees can see and people cannot.",
+   "art": "A flower drawn twice, once plain and once with dark ultraviolet lines near the middle."
+  },
+  {
+   "term": "Polarised light",
+   "meaning": "Light whose waves shake mostly in one direction.",
+   "example": "Some of the blue light of the sky is polarised, and bees can use this to find the Sun's direction.",
+   "art": "A wave shaking only up and down compared with a wave shaking in every direction."
+  },
+  {
+   "term": "Structural colour",
+   "meaning": "Colour made by tiny structures that scatter or reflect some wavelengths more than others, with no coloured material needed.",
+   "example": "A kingfisher's blue back is made by the structure of the feather. Crushed to powder, it turns brown.",
+   "art": "A kingfisher feather magnified to show a spongy structure."
+  },
+  {
+   "term": "Sensor",
+   "meaning": "A part of a living being or a machine that reacts to something, such as light, heat or touch.",
+   "example": "A cone is a sensor for light. Bees have sensors for light in both of their eyes.",
+   "art": "An eye and a phone camera side by side, each with an arrow for light going in."
+  },
+  {
+   "term": "Colour vision deficiency",
+   "meaning": "A different way of seeing colour in which one kind of cone is missing or works differently, so some colours are harder to tell apart. It is not an illness.",
+   "example": "A person with colour vision deficiency may find a red and a green hard to tell apart, and may notice shape and texture very well.",
+   "art": "Two people looking at the same traffic light with a thought bubble over each."
+  },
+  {
+   "term": "Chromosome",
+   "meaning": "A long thread inside a cell that carries many of the instructions for building and running a body.",
+   "example": "The instructions for two of the three kinds of cone sit on the X chromosome.",
+   "art": "A cell with a pair of thread-like shapes labelled X."
+  },
+  {
+   "term": "Tetrachromat",
+   "meaning": "A being who uses four kinds of colour sensor separately. Most birds are tetrachromats.",
+   "example": "A hummingbird is a tetrachromat, and so may be a few women.",
+   "art": "A bird's eye with four small coloured circles beside it."
+  },
+  {
+   "term": "Mantis shrimp",
+   "meaning": "A sea animal that lives on coral reefs and has twelve or more kinds of colour sensor.",
+   "example": "A mantis shrimp on a reef can punch and has eyes on stalks that move separately.",
+   "art": "A colourful mantis shrimp on a reef with eyes on stalks."
+  },
+  {
+   "term": "Hawkmoth",
+   "meaning": "A large moth that feeds at flowers at dusk and in the dark.",
+   "example": "Hawkmoths in tests have found a blue card in light as dim as starlight.",
+   "art": "A hawkmoth hovering at a pale flower at night."
+  },
+  {
+   "term": "Phytoplankton",
+   "meaning": "Tiny floating living beings in the sea that make food from sunlight.",
+   "example": "Where phytoplankton are many, the sea looks greener from a satellite.",
+   "art": "A glass of sea water with tiny green dots floating in it."
+  },
+  {
+   "term": "Algae",
+   "meaning": "Simple living beings that live in water and make food from sunlight. They are not plants.",
+   "example": "Green slime on a wet rock in a pond is made of algae.",
+   "art": "A wet rock with a green coat of algae."
+  },
+  {
+   "term": "Chlorophyll",
+   "meaning": "The green pigment that plants and algae use to catch sunlight.",
+   "example": "A leaf looks green because chlorophyll absorbs red and blue light and sends back green.",
+   "art": "A leaf with arrows of red and blue light going into it and green coming out."
+  },
+  {
+   "term": "Satellite",
+   "meaning": "An object that circles the Earth, Moon or another world.",
+   "example": "India's Oceansat satellites circle the Earth and measure the colour of the sea.",
+   "art": "A satellite circling the Earth with a beam pointing down at the sea."
+  },
+  {
+   "term": "Consciousness",
+   "meaning": "Awareness, or what it is like to be someone who senses or thinks. Science has no final definition of it and does not agree on how it comes about.",
+   "example": "Nobody can say what a bee's experience of ultraviolet is like, or whether it is like anything.",
+   "art": "A bee and a child looking at the same flower with a question mark between them."
+  },
+  {
+   "term": "Indigo",
+   "meaning": "A deep blue dye made from the leaves of the indigo plant.",
+   "example": "Kalamkari dyers in Andhra Pradesh use indigo, and cloth lifted from the vat turns blue in the air.",
+   "art": "A cloth lifted from a dye vat, yellowish green at the top and blue at the bottom."
+  },
+  {
+   "term": "Prism",
+   "meaning": "A piece of clear glass or plastic with flat sides that splits light into colours.",
+   "example": "A prism held in the sunlight throws a rainbow on the wall.",
+   "art": "A triangular prism with a white beam going in and a rainbow coming out."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A very tiny particle with an electric charge that moves around the middle of an atom.",
+   "example": "Electrons in a wire carry electric current, and electrons in atoms take part in how atoms absorb and send out light.",
+   "art": "An atom with a small dot circling its middle."
+  },
+  {
+   "term": "Eclipse",
+   "meaning": "A time when the Moon or the Earth blocks sunlight and throws a shadow on the other.",
+   "example": "In a total eclipse of the Moon, the Moon turns a dull red. People never look at the Sun, even in an eclipse.",
+   "art": "The Sun, the Earth and the Moon in a line with the Earth's shadow falling on the Moon."
+  },
+  {
+   "term": "Cyanometer",
+   "meaning": "A chart of blue shades that is used to measure how deep the blue of the sky is.",
+   "example": "A cyanometer made of eight blue boxes can be held up against the sky.",
+   "art": "A strip of eight blue boxes from pale to deep."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Light Left Over: a prediction card game",
+   "mins": 25,
+   "players": [
+    "with a parent",
+    "with friends"
+   ],
+   "context": "This is a card game in which players take turns to read a colour puzzle aloud. Everyone writes a prediction, and then the card is turned over to check it.",
+   "setup": [
+    {
+     "art": "A table with 16 puzzle cards cut out, shuffled and stacked face down, with a pencil and paper.",
+     "caption": "1. Cut out the 16 cards and stack them face down in one pile."
+    },
+    {
+     "art": "Two players sitting opposite each other, one reading a card aloud and the other writing an answer.",
+     "caption": "2. The reader reads the front aloud. Everyone else writes a one-sentence answer."
+    },
+    {
+     "art": "A score sheet with a column for each player and a row for each card.",
+     "caption": "3. Turn the card over, check the answers and write the points."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "16 puzzle cards",
+     "items": [
+      {
+       "f": "A white page lies under a red lamp only. What colour does the page look?",
+       "b": "Red. A white page sends back all the light that arrives, and only red light is arriving."
+      },
+      {
+       "f": "A red rose is lit by a green lamp only. What colour does the rose look?",
+       "b": "Almost black. A red petal sends back only red, and a green lamp gives it none to send."
+      },
+      {
+       "f": "Cyan ink and yellow ink are printed on the same spot of white paper. Which colour of light is left?",
+       "b": "Green. Cyan removes red and yellow removes blue, so green is left."
+      },
+      {
+       "f": "Magenta ink and yellow ink are printed on the same spot of white paper. Which colour of light is left?",
+       "b": "Red. Magenta removes green and yellow removes blue, so red is left."
+      },
+      {
+       "f": "A phone screen shows white. Which coloured dots are switched on?",
+       "b": "All three kinds, red, green and blue. Adding all three lights makes white."
+      },
+      {
+       "f": "A torch beam in clean air cannot be seen from the side. Why not?",
+       "b": "Nothing in the air sends the light sideways toward your eye. Add smoke or dust and the beam shows."
+      },
+      {
+       "f": "Which does clean air scatter more strongly, red light or blue light?",
+       "b": "Blue light, because the shorter the wave, the stronger the scattering."
+      },
+      {
+       "f": "At sunset the Sun looks orange. Why?",
+       "b": "The light crosses a long path through air, which scatters most of the blue out of it. Orange and red are left."
+      },
+      {
+       "f": "What colour is the daytime sky on the Moon, and why?",
+       "b": "Black. The Moon has no air to scatter sunlight, so the sky has no blue glow."
+      },
+      {
+       "f": "A cloud is made of clear water drops. Why is it white?",
+       "b": "The drops are large compared with the waves of light, so they scatter every colour about equally, and the mix looks white."
+      },
+      {
+       "f": "A kingfisher's blue feather is crushed to powder. What happens to the blue?",
+       "b": "It goes and a dull brown is left, because the blue came from the feather's tiny structure and not from a blue pigment."
+      },
+      {
+       "f": "Why can you not tell a red shirt from a green one by moonlight?",
+       "b": "In dim light the cones stop answering and the rods take over. All rods are of one kind, so there is no comparison and no colour."
+      },
+      {
+       "f": "Can we say that an animal with more kinds of colour sensor must see more colours?",
+       "b": "No. The mantis shrimp has twelve or more kinds but in tests told similar colours apart less well than people. Scientists still argue about why."
+      },
+      {
+       "f": "Why is deep clean sea water blue, besides reflecting the sky?",
+       "b": "Water absorbs red light, and its molecules scatter the blue light that is left. C. V. Raman showed this."
+      },
+      {
+       "f": "Two people both call a mango yellow. Can science check that their yellows feel the same?",
+       "b": "No. Science can test which colours an eye tells apart. It has no agreed way to check what the experience is like."
+      },
+      {
+       "f": "A bee can tell ultraviolet from blue. What do we not know about this?",
+       "b": "What ultraviolet is like for the bee. This is an open question, and nobody knows if there is any experience there at all."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a row for each card read, with a column for every player",
+     "items": [
+      "Card number, then each player's points.",
+      "Total points for each player at the end."
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the 16 cards and stack them face down. The reader is the player to the left of the dealer. The reader changes after every card.",
+    "The reader turns up the top card and reads the front aloud. The reader does not show the back.",
+    "Every other player writes a one-sentence answer and the reason. You have one minute.",
+    "The reader turns the card over and reads the back. A player whose answer has the same idea as the back scores 2 points.",
+    "A player whose answer is different can score 1 point by saying, in one sentence, what they thought and why.",
+    "With 2 players, the reader scores 1 point for a card the other player misses. With 3 players, set one card aside, so that every player reads 5 cards. With 4 players, each player reads 4 cards.",
+    "Cards 15 and 16 have no agreed answer. Every player who explains their view in one sentence scores 2 points.",
+    "After the last card, add up the points. The player with the most points wins. If two players tie, they share the win."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Print or copy the cards, and cut them out with a grown-up using the scissors. Shuffle them and stack them face down. Read the rules aloud.",
+     "say": "Each card asks which light reaches the eye or why a colour is as it is. Write your answer, then check the back.",
+     "kid": "Cut out the cards. Shuffle them. Read the rules.",
+     "adult": true,
+     "parent": "Cutting is for the grown-up. Keep the cards in an envelope for next time. Cards 15 and 16 are open questions, so do not mark anyone wrong on them."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Take turns to read a card. Write your answers, check the back and score the points.",
+     "say": "Read the front aloud and give everyone a minute to write.",
+     "kid": "Take turns to read a card. Write your answer and check it.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which card made you change your mind?",
+       "good": [
+        "Any card where the back showed a different idea from the first guess.",
+        "The cloud card or the Moon sky card."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Add up the points and talk about the two open cards.",
+     "say": "What do you think is the answer to cards 15 and 16? How could anyone find out?",
+     "kid": "Add up the points. Say what you think about the last two cards.",
+     "adult": false,
+     "think": "Which card changed what you thought about colour?"
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Long Path Test: what colour is a torch beam in milky water?",
+   "mins": 43,
+   "days": 1,
+   "question": "A torch beam goes up through water with a few drops of milk in it. What colour does the beam look from the side? What colour does the lamp look when you look down along the beam? Does a longer path change the lamp's colour?",
+   "predict": "Before you add any milk, guess two things. First, what colour will the beam be from the side, and what colour will the lamp be from above? Second, will a short path or a long path make the lamp more orange? Say why you think so.",
+   "fair_test": "The torch, the paper over it, the bottle, the room's darkness and the stirring stay the same. Only one thing changes at a time. First the number of drops changes, from 0 to 1, 2, 4 and 8 in all. Then the depth of the water changes, from about 25 centimetres to 8 centimetres, with the same milky water. Each look is done three times, and the middle rating is used, because one look can be spoiled by a bright glint.",
+   "results_table": [
+    "Drops of milk in all",
+    "Beam from the side (colour)",
+    "Lamp looked at through about 25 cm of water (0 to 4)",
+    "Lamp looked at through 8 cm of water (0 to 4)"
+   ],
+   "materials": [
+    {
+     "item": "a clear, smooth-sided plastic bottle of 1 litre with the label off (not a ribbed bottle)",
+     "qty": 1
+    },
+    {
+     "item": "a phone with a torch on its back, or a small torch with a white or cool light",
+     "qty": 1,
+     "buy": "b-torch"
+    },
+    {
+     "item": "2 sheets of thin white paper to cover the lamp and make it faint",
+     "qty": 2
+    },
+    {
+     "item": "packet milk, about 1 teaspoon in a small cup",
+     "qty": 1
+    },
+    {
+     "item": "a clean dropper or a straw",
+     "qty": 1,
+     "buy": "b-dropper"
+    },
+    {
+     "item": "a clean spoon or straw for stirring",
+     "qty": 1
+    },
+    {
+     "item": "a jug to hold the water you pour out, and a ruler",
+     "qty": 1
+    },
+    {
+     "item": "crayons: yellow, orange and red-orange",
+     "qty": 3,
+     "buy": "b-crayons"
+    },
+    {
+     "item": "a plain sheet of paper for the colour strip",
+     "qty": 1
+    },
+    {
+     "item": "a room where you can close the curtains and switch off the lights",
+     "qty": 1
+    }
+   ],
+   "safety": "Never look at the Sun, not even at sunset. Do not look straight into a bare torch lamp. Always look through the water, with paper over the lamp. Use a plastic bottle and never glass. Pour the milky water on a plant or down the sink afterwards.",
+   "record": "Make the colour strip first, with boxes numbered 0 to 4. Then fill in the table. Write each colour as a number from the strip, or as a word for the beam. Then write one sentence each for what you think, what you saw and why.",
+   "context": "In this test you shine a faint torch up through water and add milk a drop at a time. You look at the beam from the side and at the lamp from above. You find out how colour changes with the drops and with the length of the path.",
+   "setup": [
+    {
+     "art": "A sheet of paper with a row of five boxes coloured white, pale yellow, yellow, orange and red-orange and numbered 0 to 4.",
+     "caption": "1. Make a colour strip. Colour five boxes from white to red-orange and number them 0 to 4."
+    },
+    {
+     "art": "A phone lying face down on a table with its torch on under a sheet of thin paper, and a clear bottle of water standing on it over the lamp.",
+     "caption": "2. Put the phone torch face down with a sheet of paper over the lamp. Stand the bottle of water over it."
+    },
+    {
+     "art": "A child in a dark room looking at the beam from the side, and then looking down through the top of the bottle at the lamp.",
+     "caption": "3. Look at the beam from the side. Then look down through the water at the lamp."
+    },
+    {
+     "art": "A dropper adding one drop of milk to the water, with a straw ready for stirring.",
+     "caption": "4. Add milk one drop at a time, stir gently and look again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Take a plain sheet of paper and draw five boxes in a row. Leave box 0 white. Colour box 1 very pale yellow, box 2 yellow, box 3 orange and box 4 red-orange. Write the numbers under the boxes. This is your colour strip. You will hold it up and pick the box that is nearest to the lamp's colour.",
+     "say": "How will you decide what colour a lamp is? A strip lets you pick a number, so that your answer can be written down.",
+     "kid": "Draw five boxes and colour them from white to red-orange. Number them 0 to 4.",
+     "adult": false,
+     "parent": "Do not worry about perfect crayon colours. The strip only has to go from white to a deep orange in even steps."
+    },
+    {
+     "id": "s2",
+     "mins": 4,
+     "do": "Fill the bottle with tap water up to the bottom of its neck. Close the curtains and switch off the lights so that the room is as dark as you can make it. Turn the phone torch on. Lay the phone face down on the table, and put two thin sheets of paper over the lamp to make it faint. Stand the bottle on the phone with its base over the lamp. If you use a small torch, stand it on its end under the bottle in the same way.",
+     "say": "What colour will the beam be from the side? What colour will the lamp be from above? Which path gives a more orange lamp, short or long? Why?",
+     "kid": "Fill the bottle. Make the room dark. Stand the bottle over the lamp. Guess what you will see.",
+     "adult": false,
+     "parent": "Ask for the guesses and the reasons, and write them down. Do not say who is right. A faint, white or cool light works best. A warm yellow torch hides the blue. If the glow through the paper is too bright to look at, add a third sheet."
+    },
+    {
+     "id": "s3",
+     "mins": 5,
+     "do": "Look at the bottle of plain water from the side. Look down through the open top at the lamp. Rate the lamp on the strip. Write the number in the first row of the table, for 0 drops. Do each look three times and write the middle number.",
+     "say": "This is the starting point, with no milk. What colour is the lamp? Can you see the beam from the side?",
+     "kid": "Look from the side and from above. Write what you see for 0 drops.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Can you see the beam from the side in plain water? Why or why not?",
+       "good": [
+        "Hardly at all. Clean water scatters very little light sideways.",
+        "There is nothing in the water to send light toward our eyes."
+       ]
+      }
+     ],
+     "parent": "Plain water should show a white lamp, number 0, and almost no beam. This is the starting point to compare with."
+    },
+    {
+     "id": "s4",
+     "mins": 14,
+     "do": "Add 1 drop of milk from the dropper. Stir gently five times with a clean straw. Wait 20 seconds. Look at the beam from the side and at the lamp from above. Write the colour of the beam and the number for the lamp. Then add 1 more drop, so there are 2 in all. Look again. Then add 2 more, for 4 in all. Look again. Then add 4 more, for 8 in all. Look again. Do each look three times and write the middle number.",
+     "say": "Each time we add drops, look at both the beam and the lamp. What changes, and in which order do the changes come?",
+     "kid": "Add the milk a drop at a time. Look from the side and from above after each step. Write each colour.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happened to the beam as the drops went in?",
+       "good": [
+        "It showed up and looked pale blue or blue-white.",
+        "It got brighter with more drops."
+       ]
+      },
+      {
+       "q": "What happened to the lamp's colour?",
+       "good": [
+        "It turned yellow, then more orange.",
+        "It moved from white to a warmer colour."
+       ]
+      }
+     ],
+     "parent": "Expect a pale blue-white beam from the side and a lamp that moves from white to yellow and then to orange. If nothing changes by 8 drops, the room may not be dark enough or the torch may be too bright. Keep doubling the drops to 16 and then 32. Stop as soon as the beam looks white, because then there is too much milk."
+    },
+    {
+     "id": "s5",
+     "mins": 8,
+     "do": "Now keep the water as it is, with the milk in it. Look down at the lamp through the full depth, about 22 to 25 centimetres, three times. Rate each look on the strip. Then pour water out into the jug until the water above the lamp is about 8 centimetres deep. Check the depth with the ruler against the outside of the bottle. Look down three times, and rate each look. Pour the water back in.",
+     "say": "Now we change only the length of the path that the light takes through the milky water. Which path do you think gives the more orange lamp?",
+     "kid": "Look down through the full depth three times. Pour out water to 8 centimetres and look three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which path gave the more orange lamp?",
+       "good": [
+        "The longer path of about 25 centimetres.",
+        "The more water the light crosses, the more orange it looks."
+       ]
+      }
+     ],
+     "parent": "The long path should give a more orange lamp than the short one, by at least one number on the strip. If the difference is small, add 4 more drops and repeat, because the effect depends on how much milk is in the water."
+    },
+    {
+     "id": "s6",
+     "mins": 4,
+     "do": "Ask your child to say what they think, what they saw and why. Write it in the record. Then ask them to say what this test cannot tell us.",
+     "say": "What do you think now about the colour of the beam and the lamp? What did you see? Why do you think it happened?",
+     "kid": "Write one sentence each: what I think, what I saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What could this test not tell us?",
+       "good": [
+        "How the real sky behaves, because the bottle is only a small model.",
+        "What the lamp looks like to a bee or a dog."
+       ]
+      }
+     ],
+     "parent": "Optional: add two teaspoons of milk to the bottle. The water should turn white, like a cloud, because larger pieces scatter all colours. The test is a small model and cannot show the real sky's size or what it looks like to other animals.",
+     "think": "The blue was in the beam from the side. The orange was in the lamp at the end. Where did the blue go when you looked at the lamp?"
+    },
+    {
+     "id": "s7",
+     "mins": 3,
+     "do": "Pour the milky water on a plant or down the sink. Rinse the bottle and the jug. Turn the torch off.",
+     "say": "Where should we pour the milky water?",
+     "kid": "Pour the milky water out. Rinse the bottle. Switch the torch off.",
+     "adult": false,
+     "parent": "Do not keep the milky water, because it goes sour within a day or two."
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Ink dots: find cyan, magenta, yellow and black in a printed picture",
+   "mins": 20,
+   "days": 1,
+   "context": "You look closely at a colour picture printed on paper and find the four inks that make every colour in it.",
+   "materials": [
+    {
+     "item": "a glossy leaflet, a magazine page or a newspaper colour picture",
+     "qty": 1
+    },
+    {
+     "item": "a magnifying glass, or a phone camera with zoom",
+     "qty": 1,
+     "buy": "b-magnifier"
+    },
+    {
+     "item": "a clear plastic sheet or a plastic bag and a drop of water, as a backup lens",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Look for ink dots in four coloured patches of a printed picture and note which dots make each colour."
+    }
+   ],
+   "record": "Make a table with four rows: a white patch, a red patch, a green patch and a black patch. For each, write which dot colours you saw.",
+   "setup": [
+    {
+     "art": "A magazine page with a colour photograph and a magnifying glass held above a red patch.",
+     "caption": "1. Pick a printed colour picture with a red patch, a green patch, a black patch and a white patch."
+    },
+    {
+     "art": "A close view of a magnified red patch showing small pink and yellow dots.",
+     "caption": "2. Look closely at each patch and note which dot colours you see."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Choose a colour picture with a clear red patch, a green patch, a black patch and some white paper. Hold the magnifying glass close to the picture, then move it slowly away until the dots come into focus. With no magnifying glass, put a drop of water on a clear plastic sheet and hold it over the picture. Or zoom in with your phone camera.",
+     "say": "Before you look, guess. What do you think a red patch is made from, at a very small scale?",
+     "kid": "Pick a picture and look closely at a patch. Move the lens until the dots come into focus.",
+     "adult": false,
+     "parent": "Glossy leaflets and magazines show the dots best. Many newspapers use only a few colours, and the dots can look blurry."
+    },
+    {
+     "id": "a1s2",
+     "mins": 10,
+     "do": "Look at the red patch, then the green, the black and the white patches. For each, write the colours of the dots you can see. Then look at an in-between colour, such as orange. Note how many kinds of dot you can see.",
+     "say": "Which dots make the red patch? Which make the green? Why do you think the printer needs those inks?",
+     "kid": "Look at four patches. Write the dot colours for each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which inks make the red patch?",
+       "good": [
+        "Magenta and yellow dots.",
+        "Pink and yellow dots together."
+       ]
+      },
+      {
+       "q": "Which inks make the green patch?",
+       "good": [
+        "Cyan and yellow.",
+        "Blue-green and yellow dots."
+       ]
+      }
+     ],
+     "parent": "A red patch is usually made of magenta and yellow dots, and a green patch of cyan and yellow dots. White is bare paper with no dots, and black is dots of black ink, sometimes with other inks beside them."
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Compare what you wrote with the rule: cyan removes red, magenta removes green and yellow removes blue. Say which colour of light is left in the red patch and in the green patch.",
+     "say": "Magenta takes away green and yellow takes away blue. What light is left in the red patch?",
+     "kid": "Use the rule to say which light is left in each patch.",
+     "adult": false,
+     "parent": "The red patch has green and blue taken away, so red is left. The green patch has red and blue taken away, so green is left.",
+     "think": "If your eye only gets the light that is left, what colour is the white paper sending back?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "The window at dusk: which colours fade first?",
+   "mins": 35,
+   "days": 1,
+   "context": "You watch coloured paper squares on a window sill as the light fades after sunset and notice which colours stay visible longest.",
+   "materials": [
+    {
+     "item": "5 squares of coloured paper, 5 centimetres wide: red, yellow, green, blue and white",
+     "qty": 5,
+     "buy": "b-paper"
+    },
+    {
+     "item": "a window sill or table in a room with a window that does not face the setting Sun",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper",
+     "qty": 1
+    },
+    {
+     "item": "a clock or phone, with the screen facing down",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 35,
+     "what": "Lay out five squares near a window as the light fades, and note what you see at 10-minute steps."
+    }
+   ],
+   "record": "Write what you see at 0, 10, 20 and 30 minutes. Write which squares look dark first and which look pale last.",
+   "setup": [
+    {
+     "art": "Five coloured paper squares in a row on a window sill, with the evening sky outside and no room lights on.",
+     "caption": "1. Lay the five squares in a row near a window, in the order red, yellow, green, blue, white."
+    },
+    {
+     "art": "A child sitting by the window writing in a notebook as the light fades, with squares dimmer than before.",
+     "caption": "2. Look at the squares every 10 minutes as the light fades. Write what you see."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "Do this about 20 minutes before sunset, in a room that does not face the setting Sun. Switch off all the lights. Write a letter on the back of each square, so that you can tell them apart by touch if needed. Lay the squares in a row on the sill in the order red, yellow, green, blue, white.",
+     "say": "Which colour do you think will look dark first when the light gets very faint? Why do you think so?",
+     "kid": "Lay the squares on the sill. Guess which colour fades first.",
+     "adult": false,
+     "parent": "Never look at the setting Sun. Stay inside, away from direct light. If anyone finds some of the colours hard to tell apart, that is fine. They can use the letters on the back, and the test still works by comparing how light or dark each square looks."
+    },
+    {
+     "id": "a2s2",
+     "mins": 25,
+     "do": "Look at the squares now, and again after 10, 20 and 30 minutes. Write what you see each time. Notice which squares look dark and which still look pale. Do not switch any light on until you have finished.",
+     "say": "Look at all five squares. Which looks darkest now? Which looks palest? Look again in ten minutes.",
+     "kid": "Look at the squares every 10 minutes. Write which looks darkest and which looks palest.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which squares looked dark first?",
+       "good": [
+        "Usually red, and sometimes green.",
+        "The red one usually fades to dark before the blue one does."
+       ]
+      },
+      {
+       "q": "Could you still see shapes when the colours were gone?",
+       "good": [
+        "Yes, the squares looked grey but their edges were clear.",
+        "Shapes stay when colours go."
+       ]
+      }
+     ],
+     "parent": "Most people find red looks dark first and blue and white last. The colour fades before the shape does, because dim light is handled by rods, which do not tell colours apart. Results differ with the sky and the room."
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Switch on a light and compare each square with how it looked before. Write one sentence about what changed.",
+     "say": "What happened to the colours when the light came back?",
+     "kid": "Switch on the light and look at the squares again. Write what changed.",
+     "adult": false,
+     "think": "If one kind of sensor works in dim light, what would a being with only that kind of sensor see by day?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "More sensors, more colours? Sort the animal cards and argue the question",
+   "mins": 25,
+   "days": 1,
+   "context": "You sort animal cards by how many kinds of colour sensor they have and then argue whether more kinds must mean seeing more colours.",
+   "materials": [
+    {
+     "item": "7 small cards or paper slips, one for each animal below",
+     "qty": 7
+    },
+    {
+     "item": "a pencil and a sheet of paper",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Sort seven cards by number of sensor kinds, then talk about what the numbers can and cannot tell us."
+    }
+   ],
+   "record": "Write the order of your cards, and one sentence on whether more kinds of sensor must mean more colours.",
+   "setup": [
+    {
+     "art": "Seven small cards laid out in a row, each with an animal's name and a number of sensor kinds.",
+     "caption": "1. Write the animals and their numbers on seven cards."
+    },
+    {
+     "art": "The cards sorted from the fewest kinds of sensor to the most.",
+     "caption": "2. Sort the cards from the fewest kinds of colour sensor to the most."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Write each animal's name and number on a separate card. Use these: whale or dolphin 1, dog 2, person 3, honeybee 3, goldfish 4, hummingbird 4 and mantis shrimp 12 or more. These are the numbers of kinds of cone that scientists have counted.",
+     "say": "Which animal do you think sees the most colours? Why do you think so?",
+     "kid": "Write the animals and their numbers on seven cards.",
+     "adult": false,
+     "parent": "These are counts of kinds of colour sensor. Some counts are from light-absorbing tests and some are estimates. Say that the numbers are what scientists have measured so far."
+    },
+    {
+     "id": "a3s2",
+     "mins": 5,
+     "do": "Sort the cards from the fewest kinds of sensor to the most. Read the order aloud.",
+     "say": "Put the cards in order. Which animal has the most? Which has the fewest?",
+     "kid": "Sort the cards. Read the order aloud.",
+     "adult": false
+    },
+    {
+     "id": "a3s3",
+     "mins": 15,
+     "do": "Talk it through. Say what the mantis shrimp tests found. In tests, mantis shrimps told similar colours apart less well than people do, even with twelve or more kinds of sensor. Ask what that means. Then ask what else besides sensors a being needs in order to tell colours apart.",
+     "say": "A mantis shrimp has the most kinds of sensor but did not tell colours apart better in the tests. Why do you think that is?",
+     "kid": "Talk about why more sensors may not mean more colours. Write your idea.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Does more kinds of sensor mean seeing more colours?",
+       "good": [
+        "Not simply. What the nerves and the brain do with the signals matters too.",
+        "Scientists do not agree yet on why the mantis shrimp has so many."
+       ]
+      }
+     ],
+     "parent": "Do not give an answer. Scientists still argue about this. Some think the shrimp's eye reads colours by a quick match against a stored list of signals, instead of comparing sensors as our eyes do. This is an idea and not settled.",
+     "think": "If you were a mantis shrimp, would you want more sensors or a different use for them? What would you test?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "A cyanometer: measure the blue of the sky for a week",
+   "days": 7,
+   "mins": 75,
+   "context": "You make a chart of eight blue shades. Then you hold it up against the sky at noon on five days. You find out if the blue changes from day to day.",
+   "materials": [
+    {
+     "item": "a blue crayon, blue colour pencil or blue paint, and a brush",
+     "qty": 1,
+     "buy": "b-crayons"
+    },
+    {
+     "item": "a strip of white card 40 centimetres by 5 centimetres",
+     "qty": 1
+    },
+    {
+     "item": "a ruler and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a notebook for the daily record",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Make the cyanometer, a strip of eight blue boxes from pale to deep."
+    },
+    {
+     "day": 2,
+     "mins": 8,
+     "what": "At noon, match the sky to a box and write the number, the weather and the haze."
+    },
+    {
+     "day": 3,
+     "mins": 8,
+     "what": "Repeat the match at noon."
+    },
+    {
+     "day": 4,
+     "mins": 8,
+     "what": "Repeat the match at noon."
+    },
+    {
+     "day": 5,
+     "mins": 8,
+     "what": "Repeat the match at noon."
+    },
+    {
+     "day": 6,
+     "mins": 8,
+     "what": "Repeat the match at noon. You need at least three clear days of five."
+    },
+    {
+     "day": 7,
+     "mins": 10,
+     "what": "Compare the five numbers with the weather you wrote and say what you think changed the blue."
+    }
+   ],
+   "record": "Make a table with the day, the box number, the weather and haze (clear, hazy or cloudy), and whether it had rained recently. Then write one sentence about the deepest blue and one about the palest.",
+   "setup": [
+    {
+     "art": "A white card strip divided into eight boxes with a blue getting deeper from left to right and numbers 1 to 8 below.",
+     "caption": "1. Make the strip with eight blue boxes from pale to deep."
+    },
+    {
+     "art": "A child standing with their back to the Sun holding the strip up against the sky, looking at a patch of sky about halfway up.",
+     "caption": "2. Stand with your back to the Sun. Hold the strip at arm's length against a patch of sky about halfway up."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 25,
+     "do": "Rule a strip of white card into eight boxes, each 5 centimetres wide. Colour box 8 with a deep blue, pressing hard. Colour box 1 with the palest blue you can, pressing very lightly. Fill the six boxes between them in even steps from pale to deep. Number the boxes 1 to 8 from palest to deepest.",
+     "say": "The sky is not one blue. How could we measure how deep its blue is?",
+     "kid": "Rule eight boxes. Colour them from the palest blue to the deepest. Number them.",
+     "adult": false,
+     "parent": "Saussure made a chart like this in 1789 and called it a cyanometer. Take care to make steps that look even. If it is hard to tell the shades apart, use the lightness only, from pale to dark, or ask someone to check the order."
+    },
+    {
+     "id": "p1s2",
+     "mins": 8,
+     "do": "At noon, go to a spot where you can see open sky. Stand with your back to the Sun. Never look toward the Sun. Pick a patch of sky about halfway between the horizon and straight up, on the side away from the Sun. Hold the strip at arm's length against that patch. Pick the box that is nearest in colour. Write the number, the weather and the haze.",
+     "say": "Which box is nearest to the colour of the patch of sky? Is the sky clear or hazy today?",
+     "kid": "Hold up the strip against the sky, with your back to the Sun. Pick the nearest box. Write it down.",
+     "adult": false,
+     "parent": "Do this at the same time each day and look at the same part of the sky. If the sky is cloudy at noon, write cloudy and match a patch between clouds, or skip the day. You need at least three clear days.",
+     "wait": "Repeat tomorrow at noon"
+    },
+    {
+     "id": "p1s3",
+     "mins": 8,
+     "do": "Repeat the match at noon on this day.",
+     "say": "Is the sky bluer or paler than yesterday?",
+     "kid": "Match the sky again. Write the number.",
+     "adult": false,
+     "wait": "Repeat tomorrow at noon"
+    },
+    {
+     "id": "p1s4",
+     "mins": 8,
+     "do": "Repeat the match at noon on this day.",
+     "say": "Has anything changed in the air, such as rain, dust or smoke?",
+     "kid": "Match the sky again. Write the number.",
+     "adult": false,
+     "wait": "Repeat tomorrow at noon"
+    },
+    {
+     "id": "p1s5",
+     "mins": 8,
+     "do": "Repeat the match at noon on this day.",
+     "say": "Match the sky again. Is the number the same as yesterday?",
+     "kid": "Match the sky again. Write the number.",
+     "adult": false,
+     "wait": "Repeat tomorrow at noon"
+    },
+    {
+     "id": "p1s6",
+     "mins": 8,
+     "do": "Repeat the match at noon on this day. This is the last reading.",
+     "say": "Match the sky for the last time. Write the number.",
+     "kid": "Match the sky one last time. Write the number.",
+     "adult": false
+    },
+    {
+     "id": "p1s7",
+     "mins": 10,
+     "do": "Look at the five numbers and the weather notes. Find the deepest blue and the palest. Say what the weather and the air were like on those days. A deeper blue usually comes on a clear day after rain has washed dust out of the air. A paler sky comes with more dust, smoke or moisture.",
+     "say": "Which day had the deepest blue? What was the air like that day? What do you think made the blue deeper?",
+     "kid": "Compare your five numbers with the weather you wrote. Which day was bluest?",
+     "adult": false,
+     "parent": "The pattern may not show clearly in five days. If the numbers do not change, that is a result too. The sky is bluest when the air is clean and dry, because scattering from dust and large droplets turns the sky whiter.",
+     "think": "You matched the sky against a chart that you made. Would someone else choose the same box? How could you check?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A sign that works for every pair of eyes",
+   "mins": 35,
+   "context": "This is a design problem. People see colour in different ways, so a sign that depends on colour alone does not work for everyone. You design a sign that works with or without colour.",
+   "problem": "Design a safety map of your home or school that shows four kinds of place: exits, first-aid boxes, fire extinguishers and places to stay away from. Colour may be used, but the map must still be clear when every colour is taken away. There is more than one good answer.",
+   "constraints": [
+    "Use at most four colours. Add something else to every colour, so that the meaning does not depend on colour alone.",
+    "Test the map by taking a phone photo and turning the phone's greyscale setting on, or by looking at a black and white copy.",
+    "Ask someone else to read the map without telling them the key.",
+    "Write down what you changed after the test."
+   ],
+   "materials": [
+    "white paper and a pencil",
+    {
+     "item": "coloured markers: red, green, blue and black",
+     "buy": "b-markers"
+    },
+    "a phone with a camera and a greyscale or black and white setting, or a photocopier",
+    "a ruler"
+   ],
+   "setup": [
+    {
+     "art": "A hand-drawn map of a room with four coloured symbols for exits, first-aid, fire extinguishers and danger.",
+     "caption": "1. Draw a plan of a room or your home with four kinds of place marked in four colours."
+    },
+    {
+     "art": "The same map seen on a phone screen in black and white, with some symbols hard to tell apart.",
+     "caption": "2. Turn the colours off with the phone's greyscale setting and see which symbols look alike."
+    },
+    {
+     "art": "A new version of the map with a different shape or pattern added to each colour.",
+     "caption": "3. Add a different shape or pattern to each colour so that the map reads clearly without colour."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Draw a plan of a room, your home or your school's hall. Mark the four kinds of place, one colour for each. For example, use green for exits, red for fire extinguishers, blue for first-aid and black for danger. Make a key beside the map.",
+     "say": "Colour is a quick way to show meaning. What could go wrong if the map used only colour?",
+     "kid": "Draw the plan. Mark the four kinds of place with four colours. Make a key.",
+     "adult": false,
+     "parent": "Make this a design task for a map that suits many readers. Do not ask your child to test their own colour vision."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 8,
+     "do": "Take a photo of your map and turn on the phone's greyscale setting. If your phone has no such setting, make a black and white copy at a print shop. Look at the map. Which symbols now look alike? Write down the pairs.",
+     "say": "With the colours gone, which symbols look alike? What do you need to add to tell them apart?",
+     "kid": "Turn off the colours. Write which symbols look alike.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which symbols look alike in grey?",
+       "good": [
+        "The red and the green ones, if they are equally dark.",
+        "The ones with the same lightness."
+       ]
+      }
+     ],
+     "parent": "Red and green of the same darkness look alike in grey. That is also close to what some people with colour vision deficiency find, though the match is not exact. A phone's greyscale is only a rough check."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 12,
+     "do": "Fix the map. Try the usual fixes first. Add a different shape to each colour, such as a circle, a square, a triangle and a cross. Write a short label such as EXIT beside each. Then try a creative fix. Use a pattern of stripes, dots or waves. Or make the symbols differ in size or darkness. Test each fix with greyscale.",
+     "say": "What can tell the symbols apart besides colour? Try shapes, labels, patterns and size.",
+     "kid": "Add a shape or a label to each colour. Check the map in grey again.",
+     "adult": false,
+     "parent": "A good map uses colour as one clue and not the only clue. This is why road signs use shapes as well as colours."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 7,
+     "do": "Show the new map to someone else, with the key covered. Ask them to find the nearest exit and the nearest first-aid box. Notice if they hesitate. Write down one thing you would change.",
+     "say": "Can a reader find the exit without the key? What would help them most?",
+     "kid": "Ask someone to read your map without the key. Write what you would change.",
+     "adult": false,
+     "think": "Why might a sign that works for everyone also be better for people who are tired, in a hurry or in poor light?"
+    }
+   ],
+   "general": [
+    "Add a different shape to each colour, such as a circle, a square, a triangle and a cross.",
+    "Write a short word beside each symbol, such as EXIT or FIRST AID.",
+    "Use darker and lighter versions of colours, so that they differ in lightness as well as in hue."
+   ],
+   "creative": [
+    "Use patterns such as stripes, dots and waves, one for each kind of place.",
+    "Make the symbols differ in size, so that bigger means more urgent.",
+    "Add a raised or textured version for touch, so that a person who cannot see the map can still read it."
+   ],
+   "your_turn": "Design a sign or a map for a place you use every day, such as a school corridor or a bus stop. Which clues does it use besides colour? Is there a sign that works for every possible reader?"
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Light left over, scattering and sky colours (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can say which light reaches the eye. It also asks you to use scattering to explain a blue sky and a red sunset.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A white page is lit only by a green lamp. Which light reaches the eye?",
+     "opts": [
+      "Green",
+      "White",
+      "No light at all"
+     ],
+     "a": 0,
+     "why": "A white page sends back whatever light arrives. Only green is arriving, so only green is sent back.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Two lamps shining on one spot make a brighter light than one lamp.",
+     "a": true,
+     "why": "True. Lamps add light, so the spot gets more light and looks brighter.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A pigment is a material that ____ some colours of light and sends back the rest.",
+     "a": [
+      "absorbs",
+      "takes in"
+     ],
+     "why": "A pigment absorbs part of the light. The eye then receives the part that is sent back.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each ink by the colour of light it removes.",
+     "cats": [
+      "Removes red",
+      "Removes green",
+      "Removes blue"
+     ],
+     "items": [
+      [
+       "cyan ink",
+       "Removes red"
+      ],
+      [
+       "magenta ink",
+       "Removes green"
+      ],
+      [
+       "yellow ink",
+       "Removes blue"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each ink has one job. It takes away one of the three colours of light our eyes work with.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match the inks printed on the same spot to the light that is left.",
+     "pairs": [
+      [
+       "yellow and cyan",
+       "green is left"
+      ],
+      [
+       "yellow and magenta",
+       "red is left"
+      ],
+      [
+       "cyan and magenta",
+       "blue is left"
+      ],
+      [
+       "all three inks",
+       "almost no light, a dark brown"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each ink removes one colour. What is not removed reaches the eye.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "What is scattering?",
+     "opts": [
+      "Light being used up as heat",
+      "Small things send light in new directions",
+      "Light bouncing off a mirror only"
+     ],
+     "a": 1,
+     "why": "Scattering changes the direction of the light without using it up. Mirrors reflect, and heat is a different thing.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "In perfectly clean air, a torch beam shows clearly when you look from the side.",
+     "a": false,
+     "why": "False. Nothing sends the light toward your eye, so the beam is hard to see from the side. Dust or smoke makes it show.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of how far the Sun's light travels through air, shortest first: sunset, noon, mid-afternoon.",
+     "a": [
+      "noon",
+      "mid-afternoon",
+      "sunset"
+     ],
+     "why": "The lower the Sun, the longer the slanting path through the air. Noon has the shortest path and sunset the longest.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "In two sentences, explain why the Sun looks orange near the horizon.",
+     "lines": 3,
+     "a": "Near the horizon, the Sun's light crosses a long path through air. Air scatters blue light out of the beam on the way, so the light that arrives is mostly orange and red.",
+     "why": "A strong answer says the path is long, the blue is scattered away and orange and red are left.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Snow is made of clear ice crystals. Why does it look white?",
+     "opts": [
+      "Ice turns white when it is cold",
+      "Snow has white pigment in it",
+      "Many crystals scatter every colour about equally"
+     ],
+     "a": 2,
+     "why": "Each clear crystal sends light in many directions, and no colour is favoured. The mix looks white.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a sunbeam crossing the air at noon and at sunset. Show the longer path and where the blue goes.",
+     "a": "Two beams from the Sun to a person. The noon one is short and nearly straight. The sunset one is long and slanting through more air. Blue arrows leave the long beam sideways, and the beam that arrives is orange.",
+     "why": "The picture should show that the blue is scattered sideways and not destroyed.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Which blue has no blue pigment in it?",
+     "opts": [
+      "A kingfisher's blue back",
+      "Blue ink in a pen",
+      "Cloth dyed with indigo"
+     ],
+     "a": 0,
+     "why": "Ink and indigo are pigments. A kingfisher's blue comes from the tiny structure inside the feather.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Is colour in the things we look at, or only in the one who looks?",
+     "views": [
+      {
+       "who": "Thomas Nagel and David Chalmers, philosophers of mind",
+       "says": "Facts about eyes and light do not tell us what a colour is like for someone. The experience still needs explaining."
+      },
+      {
+       "who": "Daniel Dennett and many brain scientists",
+       "says": "Once we know how the brain works, nothing extra is left to explain. Colour experience is part of that working."
+      }
+     ],
+     "ask": "Which view makes more sense to you? What would you ask the other side?",
+     "a": "Answers vary. A strong answer takes a side, gives a reason and says what the other side would need to show.",
+     "why": "Both views are held by serious thinkers. Science has not settled what an experience of colour is.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Can science check that your red is the same as a friend's red? Say why or why not.",
+     "lines": 3,
+     "a": "Answers vary. Science can test which lights two people can tell apart, and the answers often agree. It has no agreed way to compare the experiences themselves.",
+     "why": "A strong answer separates what can be tested from what cannot.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a moonlit garden look grey?",
+     "opts": [
+      "Moonlight has no colour in it",
+      "Dim light uses one kind of sensor, so colours cannot be compared",
+      "The Moon is grey, so everything looks grey"
+     ],
+     "a": 1,
+     "why": "Colour needs a comparison between at least two kinds of sensor. In dim light only rods work, and all of them are one kind.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Wavelengths, paths and animal eyes (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet uses wavelengths and paths to work out how much light is scattered, and asks what different eyes can tell apart.",
+   "items": [
+    {
+     "t": "count",
+     "p": "If the wavelength of light is halved, air scatters it about how many times more strongly?",
+     "a": "16",
+     "why": "Halving the wavelength multiplies the scattering by 2 × 2 × 2 × 2 = 16.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Light A has a wavelength of 500 nanometres and light B has 700. Which does air scatter more?",
+     "opts": [
+      "B, about 4 times as much",
+      "A, about 4 times as much",
+      "A, about 1.4 times as much"
+     ],
+     "a": 1,
+     "why": "The scattering goes with the wavelength ratio multiplied four times. 700 ÷ 500 = 1.4, and 1.4 × 1.4 × 1.4 × 1.4 is about 3.8. The shorter wave is scattered more.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "A sunset sky near the Sun looks orange and red because the ____ light has been scattered away.",
+     "a": [
+      "blue"
+     ],
+     "why": "On the long path through air, short blue waves are scattered sideways. The long orange and red waves go straight on.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "The blue light that leaves a sunset beam is lost for ever.",
+     "a": false,
+     "why": "False. It is scattered sideways and lights the sky for people to the west, where the Sun is still higher.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why is the sky often bluer after rain?",
+     "opts": [
+      "Rain washes out dust, so clean air does the scattering",
+      "Rain adds a blue dye to the air",
+      "Wet air scatters red light more"
+     ],
+     "a": 0,
+     "why": "Dust and large drops scatter all colours and make the sky paler. Clean air scatters blue most.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Fog is made of clear water drops, yet it looks white. Explain using the size of the drops.",
+     "lines": 3,
+     "a": "The drops are large compared with the waves of light. Drops that big scatter all the colours about equally, so the mix looks white. Tiny air molecules scatter blue most, which is why a clear sky is blue.",
+     "why": "A strong answer links drop size to every colour being scattered alike.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Incense smoke looks bluish against a dark wall. What does that suggest about the smoke's specks?",
+     "opts": [
+      "They are very large",
+      "They are made of blue dye",
+      "They are very small"
+     ],
+     "a": 2,
+     "why": "Very small specks scatter blue most, as air molecules do. Large specks scatter every colour alike and look white or grey.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from the fewest to the most kinds of colour sensor: person, whale, mantis shrimp, bird.",
+     "a": [
+      "whale",
+      "person",
+      "bird",
+      "mantis shrimp"
+     ],
+     "why": "A whale has one kind, a person three, most birds four and a mantis shrimp twelve or more. A bigger count does not alone show richer colour.",
+     "outcome": 6
+    },
+    {
+     "t": "match",
+     "p": "Match each colour to the way it is made.",
+     "pairs": [
+      [
+       "a kingfisher's blue back",
+       "tiny structure"
+      ],
+      [
+       "turmeric's yellow",
+       "a pigment"
+      ],
+      [
+       "colours of a soap bubble",
+       "a thin film of different thickness"
+      ],
+      [
+       "a peacock feather that changes as you tilt it",
+       "tiny structure"
+      ]
+     ],
+     "a": "as given",
+     "why": "A pigment keeps its colour from every angle. Colours made by structure or by thin films change with the angle or the thickness.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw two beams. One meets a tiny air molecule. One meets a large water drop. Show which colours go sideways.",
+     "a": "One beam meets a tiny molecule, and mostly blue arrows leave sideways. One beam meets a large drop, and arrows of every colour leave. That mix is white.",
+     "why": "A tiny scatterer favours blue. A large one sends all colours alike.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Do the colour words of a language change the colours people see?",
+     "views": [
+      {
+       "who": "Brent Berlin and Paul Kay, in a study published in 1969",
+       "says": "Many languages divide colours in similar ways, which suggests that the eye and brain shape colour words."
+      },
+      {
+       "who": "Debi Roberson, Jules Davidoff and their team, working with Himba speakers",
+       "says": "Himba speakers sort colours in ways that follow their own words, which suggests that language shapes how colours are grouped."
+      }
+     ],
+     "ask": "Which result would you trust more, and what could you test?",
+     "a": "Answers vary. A strong answer picks a view, gives a reason and suggests a fair test.",
+     "why": "Scientists still argue about how much words change what is seen. Both studies tell us something real.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "A friend says the sunset is red because the Sun is tired at the end of the day. What really happens?",
+     "lines": 3,
+     "a": "The Sun's light is the same, but near sunset it takes a long path through the air. The air scatters the blue away, and the light that is left is orange and red.",
+     "why": "A strong answer says nothing changes in the Sun and names the long path and scattering.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A printer uses black ink as well as cyan, magenta and yellow. Why?",
+     "opts": [
+      "Black is the opposite of white light",
+      "The three together make only a muddy brown",
+      "Black ink makes the dots bigger"
+     ],
+     "a": 1,
+     "why": "Real inks do not remove all light, so the three together give a dark brown. A black ink gives a true black.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A red rose looks red under a green lamp.",
+     "a": false,
+     "why": "False. The petals absorb green, and no red light arrives to be sent back, so the rose looks nearly black.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A wave of red light is about 700 nanometres long. About ____ such waves fit in 1 millimetre.",
+     "a": [
+      "1430",
+      "1,430",
+      "about 1430",
+      "about 1,430"
+     ],
+     "why": "1 millimetre is 1,000,000 nanometres. 1,000,000 ÷ 700 is about 1,430.",
+     "outcome": 2
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty claims and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet asks you to check faulty claims and work out what the colours of the sky and the sea tell us. It also asks you to weigh questions that scientists have not settled.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A friend says, 'Red and green lamps make yellow light, so red and green paints make yellow paint.' What is wrong?",
+     "opts": [
+      "Two paints remove more light, so they make a dark brown",
+      "Nothing, the same rule works for both",
+      "Paints cannot be red or green"
+     ],
+     "a": 0,
+     "why": "Lamps add light. Red and green lights together look yellow. Paints remove light, so red and green together remove almost everything and look brown.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "The sky is blue because it reflects the blue of the sea.",
+     "a": false,
+     "why": "False. The sky is blue because air scatters blue light. The sea is blue partly because water absorbs red light and scatters the blue that is left.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Sunsets are redder after a big volcanic eruption or in heavy smoke. Give a reason.",
+     "lines": 3,
+     "a": "Extra fine particles in the air scatter more of the short waves away along the long sunset path, so even more orange and red is left.",
+     "why": "A strong answer links more scatterers to more blue removed.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "The Moon turns dull red in a total eclipse of the Moon. Why?",
+     "opts": [
+      "The Moon cools and glows red",
+      "Only light that skimmed through the Earth's air reaches it, with the blue gone",
+      "The Earth's shadow is red paint"
+     ],
+     "a": 1,
+     "why": "The Moon sits in the Earth's shadow, but air bends some sunlight round the Earth. That light has crossed a very long path and lost its blue, like sunset light.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Bluish incense smoke, a beam in a dusty room, a clear window, a beam in milky water.",
+     "a": "A clear window, because nothing in it scatters light toward your eye.",
+     "why": "The other three show light being scattered by small things. A clean pane of glass scatters almost none.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "On Mars the daytime sky is yellowish brown and the sky near the setting Sun is blue. What does this suggest?",
+     "opts": [
+      "Mars has a different kind of Sun",
+      "Blue light cannot reach Mars",
+      "The kind and size of particles in the air decide the colours"
+     ],
+     "a": 2,
+     "why": "Mars has thin air with fine reddish dust. Different particles scatter light differently, so the colours differ from Earth's.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "C. V. Raman looked at the sea through a prism that cuts glare, and it stayed blue. What did that show about the idea that the sea only reflects the sky?",
+     "lines": 3,
+     "a": "The blue was still there when reflected light was cut out, so the water itself must send back blue. The idea that the sea is blue only by reflection was not the whole story.",
+     "why": "A strong answer says the blue came from the water.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A person with colour vision deficiency cannot see any colours at all.",
+     "a": false,
+     "why": "False. It usually means one kind of cone is missing or works differently, so some colours are harder to tell apart. People who have it see well in every other way.",
+     "outcome": 6
+    },
+    {
+     "t": "match",
+     "p": "Match each animal to the number of kinds of colour sensor.",
+     "pairs": [
+      [
+       "a whale or dolphin",
+       "1 kind"
+      ],
+      [
+       "a dog",
+       "2 kinds"
+      ],
+      [
+       "a person",
+       "3 kinds"
+      ],
+      [
+       "a hummingbird",
+       "4 kinds"
+      ]
+     ],
+     "a": "as given",
+     "why": "A bigger count gives an eye more ways to compare light, but how the brain uses the signals matters too.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Mantis shrimps have twelve or more kinds of colour sensor. In tests they told similar colours apart less well than people. Why?",
+     "views": [
+      {
+       "who": "Hanne Thoen, Justin Marshall and their team, who ran the tests in 2014",
+       "says": "The shrimp's eye may work in a different way, quickly recognising a colour from its pattern of signals and not comparing small differences."
+      },
+      {
+       "who": "Other vision scientists",
+       "says": "The many sensors may do other jobs too, so more tests are needed before anyone can say."
+      }
+     ],
+     "ask": "What test would you try next?",
+     "a": "Answers vary. A strong answer names a test that could tell the ideas apart, such as offering the shrimp other kinds of choice.",
+     "why": "Scientists do not agree yet. Neither view is marked right.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "A scientist knows all about colour but has lived in a black and white room. When she first sees red, does she learn something new? Give a reason.",
+     "lines": 4,
+     "a": "Answers vary. One view is that she learns what red is like, so facts about light are not everything. Another is that she only gains a new way to know what she already knew.",
+     "why": "A strong answer takes a side and gives a reason.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Peacock feather colours shift as you tilt the feather. A pigment's colour does not shift. What does that suggest?",
+     "opts": [
+      "The peacock's colours come from tiny structure",
+      "The peacock's feather has a moving pigment",
+      "Light bends inside the feather's dye"
+     ],
+     "a": 0,
+     "why": "A pigment gives the same colour at every angle. Structure sends back different wavelengths at different angles.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "The blue that left your sunset beam lit the sky to the west. Was the blue lost? Give a reason.",
+     "lines": 3,
+     "a": "Not lost. It was scattered sideways and lit the afternoon sky for people to the west, where the Sun is higher.",
+     "why": "A strong answer says the blue was sent in other directions and not destroyed.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw a torch beam through milky water. Show blue from the side, orange at the end, and where the blue goes.",
+     "a": "A horizontal beam through a bottle. Blue arrows leave sideways to the viewer. At the far end, an eye sees an orange lamp. The note says the blue was scattered sideways out of the beam.",
+     "why": "The picture should show that the same light sends blue out sideways and leaves orange at the end.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "Each metre of milky water removes a quarter of the blue light reaching it. After 2 metres, how much blue is left out of 100?",
+     "a": "56",
+     "why": "After 1 metre 75 is left, and after 2 metres 75 × 0.75 = 56.25, which is about 56.",
+     "outcome": 2
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A white shirt is lit only by a blue lamp. What colour does the shirt look?",
+   "opts": [
+    "White, because the cloth is white",
+    "Blue",
+    "Almost black"
+   ],
+   "a": 1,
+   "why": "A white cloth sends back all the light that reaches it, and only blue light is arriving. If you chose white, you looked at the cloth and not at the light that arrives.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Why do mixed paints get darker while mixed lamps get brighter?",
+   "opts": [
+    "Paints are heavier than lamps",
+    "Lamps cannot really be mixed",
+    "Paints take light away and lamps add light"
+   ],
+   "a": 2,
+   "why": "The eye only receives the light that is left. A paint absorbs some colours, so two paints absorb more. Two lamps send more light than one.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which colour of light does yellow ink remove?",
+   "opts": [
+    "Blue",
+    "Red",
+    "Green"
+   ],
+   "a": 0,
+   "why": "Yellow ink is white light with the blue taken out. Red and green are left, and together they look yellow.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Cyan ink is printed over magenta ink on white paper. Which light is left?",
+   "opts": [
+    "Green",
+    "Blue",
+    "Red"
+   ],
+   "a": 1,
+   "why": "Cyan removes red and magenta removes green. Only blue is left.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these does clean air scatter most strongly?",
+   "opts": [
+    "Red light",
+    "Yellow light",
+    "Blue light"
+   ],
+   "a": 2,
+   "why": "Air scatters short waves far more than long waves. Blue has shorter waves than yellow or red.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A torch beam in clean air cannot be seen from the side. A little smoke makes it show. Why?",
+   "opts": [
+    "Smoke specks send some light toward your eye",
+    "Smoke makes the torch brighter",
+    "Smoke makes light travel slower"
+   ],
+   "a": 0,
+   "why": "Scattering sends light sideways. With nothing to scatter it, no light reaches your eye from the side. The smoke supplies the scatterers.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why does the low evening Sun look orange?",
+   "opts": [
+    "The Sun cools down at sunset",
+    "Its light crosses far more air, which scatters the blue out",
+    "The Sun itself changes colour"
+   ],
+   "a": 1,
+   "why": "The Sun does not change. Near sunset its light takes a long path through air, and the blue is scattered away on the way. Orange and red are left.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "The daytime sky on the Moon is black. What does that show?",
+   "opts": [
+    "The Moon is too far from the Sun",
+    "Blue light cannot reach the Moon",
+    "A blue sky needs air to scatter sunlight"
+   ],
+   "a": 2,
+   "why": "Sunlight reaches the Moon with all its colours. With no air to scatter it, no blue glow lights the sky.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A cloud is made of clear water drops. Why is it white?",
+   "opts": [
+    "The large drops scatter every colour about equally",
+    "Water turns white in cold air",
+    "White light cannot pass through water"
+   ],
+   "a": 0,
+   "why": "Drops much bigger than a wave of light scatter all colours alike, and the mix looks white. Tiny air molecules scatter blue most.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Sugar crystals are clear, but a heap of sugar looks white. Why?",
+   "opts": [
+    "Sugar has white pigment inside",
+    "Many clear pieces scatter every colour alike",
+    "The crystals absorb all the blue"
+   ],
+   "a": 1,
+   "why": "Each clear crystal sends light off in many directions, and all colours are scattered alike. Together the pieces send back white light.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A kingfisher feather is crushed to powder and its blue goes. What does that show?",
+   "opts": [
+    "The blue was a dye that washed out",
+    "Powder cannot have any colour",
+    "The blue came from tiny structure, not pigment"
+   ],
+   "a": 2,
+   "why": "A pigment stays blue when ground up. A structural colour needs the feather's tiny structure, so crushing it destroys the blue.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Animal A has four kinds of colour sensor and animal B has two. What can we say?",
+   "opts": [
+    "A has more sensor kinds, which alone does not show more colours",
+    "A must see twice as many colours as B",
+    "B cannot see any colour at all"
+   ],
+   "a": 0,
+   "why": "The number of kinds is a count of sensors. What the nerves and the brain do with the signals matters too, so a count alone does not settle how many colours are seen.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A being has only one kind of colour sensor. What can its eye tell?",
+   "opts": [
+    "Every colour, if the light is bright",
+    "How bright a light is, not its colour",
+    "Colour, but not brightness"
+   ],
+   "a": 1,
+   "why": "One sensor gives one signal, strong or weak. A dim blue light and a bright red light could give the same signal, so colour needs at least two kinds to compare.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Science can show that a bee tells ultraviolet from blue. What can it not yet say?",
+   "opts": [
+    "Whether the bee can tell them apart",
+    "Which flowers show ultraviolet marks",
+    "What ultraviolet is like for the bee"
+   ],
+   "a": 2,
+   "why": "Tests can show which lights a bee tells apart. Science has no agreed way to find out what that experience is like, or whether it is like anything.",
+   "outcome": 7
+  }
+ ],
+ "maths": [
+  {
+   "problem": "The strength of scattering goes up by the ratio of the wavelengths, multiplied by itself four times. Green light is 500 nanometres and red light is 700. How many times more strongly is green scattered than red?",
+   "answer": "About 3.8 times.",
+   "explain": "The ratio is 700 ÷ 500 = 1.4. Then 1.4 × 1.4 = 1.96, 1.96 × 1.4 = 2.744, and 2.744 × 1.4 = 3.84. Green is scattered about 3.8 times as strongly as red.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem uses Rayleigh's rule to compare how strongly air scatters two colours.",
+   "why_maths": "A small difference in wavelength becomes a large difference in scattering when it is multiplied four times. That is why the sky is blue."
+  },
+  {
+   "problem": "In the milky water, each equal stretch removes a quarter of the blue light that reaches it, and a tenth of the red light. Start with 100 of each. How much blue and red is left after 1, 2, 4 and 8 stretches? Draw a graph of both.",
+   "answer": "Blue: about 75, 56, 32 and 10. Red: 90, 81, 66 and 43.",
+   "explain": "Each stretch multiplies the blue by 0.75 and the red by 0.9. After 8 stretches the blue is 0.75 multiplied eight times, about 0.10, and the red is 0.9 multiplied eight times, about 0.43. Red left is about four times the blue left, so the lamp looks orange.",
+   "math_unit": "math.data.line-graphs.L5",
+   "how": "e1",
+   "context": "This problem uses repeated multiplication to show why a long path through milky water leaves orange light.",
+   "why_maths": "A small loss on each stretch adds up over a long path. That is why sunset light and the lamp at the end of the bottle look orange."
+  },
+  {
+   "problem": "A wave of red light is 700 nanometres long. A nanometre is one millionth of a millimetre. How many waves fit in 1 millimetre, and how many across a fingernail 10 millimetres wide?",
+   "answer": "About 1,430 in 1 millimetre, and about 14,300 across a fingernail.",
+   "explain": "1 millimetre is 1,000,000 nanometres. 1,000,000 ÷ 700 is about 1,430. Ten millimetres hold ten times as many, which is about 14,300.",
+   "math_unit": "math.length.standard-units-length.L5",
+   "context": "This problem changes between nanometres and millimetres to show how small a wave of light is.",
+   "why_maths": "The size of a wave is the key number for scattering, so a child needs to feel how tiny it is."
+  },
+  {
+   "problem": "Machilipatnam is about 81.1 degrees east and Kurnool is about 78.0 degrees east. The Earth turns 1 degree every 4 minutes. About how many minutes later does the Sun set in Kurnool?",
+   "answer": "About 12 minutes.",
+   "explain": "The difference is 81.1 − 78.0 = 3.1 degrees. 3.1 × 4 = 12.4 minutes. West means the Sun sets later.",
+   "math_unit": "math.time.telling-time.L5",
+   "context": "This problem uses the turn of the Earth to find how much later sunset comes in a town to the west.",
+   "why_maths": "The Earth's turn spreads sunset over the land. The blue scattered out of one town's sunset lights the sky of the next town to the west."
+  }
+ ],
+ "applications": [
+  "A phone or TV screen makes every colour from tiny red, green and blue dots. Look at a switched-on screen through a magnifying glass and notice the small coloured stripes.",
+  "When the cyan ink runs out in a colour printer, pictures turn reddish, because nothing removes the red.",
+  "India's Oceansat satellites measure the colour of the sea. INCOIS in Hyderabad uses the greener patches, where tiny algae are many, to advise fishing communities where fish are likely to be.",
+  "Satellites also measure dust and smoke in the air over Indian cities by the way the air scatters sunlight.",
+  "A photographer waits for the low Sun of early morning or evening, because its light has crossed more air and is warm gold.",
+  "Road signs, railway signals and exit signs use shapes and words as well as colours. They then work for people who see colour differently, and for anyone in poor light.",
+  "Stage lights in a theatre add light, so red and green lamps together on one spot make yellow, and all three colours make white."
+ ],
+ "spotted": [
+  {
+   "text": "At a window or a doorway, look at a shaft of daylight crossing a dusty room, seen from the side. Notice that you see the beam only where dust is. Never look toward the Sun.",
+   "art": "A shaft of daylight in a dim room with dust specks glowing in it."
+  },
+  {
+   "text": "Watch the smoke from an incense stick against a dark wall. Notice if it looks bluish, and notice that smoke against a bright window looks different.",
+   "art": "Smoke rising from an incense stick, bluish against a dark wall."
+  },
+  {
+   "text": "Look at a white cloud and a dark rain cloud on a monsoon day. Notice that the thick cloud is grey underneath, because less light gets through.",
+   "art": "A white cloud and a thick grey cloud over rooftops."
+  },
+  {
+   "text": "Look at the sky overhead and the sky near the horizon, with your back to the Sun. Notice that the sky near the horizon is paler.",
+   "art": "A sky that is deep blue overhead and pale near the horizon."
+  },
+  {
+   "text": "Look at a CD, a soap bubble or a peacock feather and tilt it. Notice that the colours change as you tilt, which a dye does not do.",
+   "art": "A soap bubble with bands of colour and a hand tilting a feather."
+  },
+  {
+   "text": "In the last light of the evening, look at red and blue flowers or cloths. Notice which one turns dark first.",
+   "art": "A red hibiscus and a blue flower on a balcony in fading light."
+  }
+ ],
+ "ask_kids": [
+  "Think of a colour you love. What light has to reach the eye for you to see it?",
+  "If the sea were not blue and the sky were not blue, what would you guess about the air and the water?",
+  "A friend says the sunset is red because the Sun is red then. What question would you ask the friend?"
+ ],
+ "jokes": [
+  {
+   "j": "I am white, though I am made of clear drops of water. What am I?",
+   "a": "A cloud."
+  },
+  {
+   "j": "My uncle says the sea is blue because it is full of blue fish.",
+   "a": "I said, 'Then the sky must be full of blue birds.'"
+  },
+  {
+   "j": "Why did the bottle experiment win at the science fair?",
+   "a": "It had a long path to success and a glowing review."
+  },
+  {
+   "j": "What do you get if you cross a blue sky with a red sunset?",
+   "a": "A very long journey for the light."
+  },
+  {
+   "j": "A teacher asked, 'Why is the sunset orange?' A student said, 'In the evening the light takes the scenic route.'",
+   "a": "The teacher said, 'And the blue goes to see the view in the west.'"
+  },
+  {
+   "j": "Why did the printer ask for black ink?",
+   "a": "Three inks together only made a muddy brown, and it needed a darker idea."
+  },
+  {
+   "j": "Why did the kingfisher not need a box of paints?",
+   "a": "Its blue was built in, not painted on."
+  },
+  {
+   "j": "Why is the daytime sky on the Moon so good for photographers who love stars?",
+   "a": "No air, no scattering, and stars all afternoon."
+  },
+  {
+   "j": "A student said, 'I do not believe in scattering.'",
+   "a": "The teacher said, 'Then explain why the beam looks different from the side, and I will believe you.'"
+  }
+ ],
+ "song": {
+  "topic_level": "sci.light.L5",
+  "title": "Follow the Light",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Why the sky is blue and sunsets are red, with a bottle and a torch",
+   "channel": "to be found",
+   "status": "find-id",
+   "mins": 6,
+   "youtube": "",
+   "why": "To see the blue from the side and the orange from the end shown with milky water, as in the Long Path Test.",
+   "check": "Not yet found. Find one, watch it, and check that it says blue is scattered most and that nobody looks at the Sun."
+  },
+  {
+   "title": "C. V. Raman and the colour of the sea",
+   "channel": "to be found",
+   "status": "find-id",
+   "mins": 6,
+   "youtube": "",
+   "why": "To hear how a voyage from India to England led Raman to question a famous scientist's explanation of the sea's colour.",
+   "check": "Not yet found. Find one, watch it, and check that it says water absorbs red light and scatters blue, and not only that the sea reflects the sky."
+  },
+  {
+   "title": "How animals see colour: bees, birds and the mantis shrimp",
+   "channel": "to be found",
+   "status": "find-id",
+   "mins": 6,
+   "youtube": "",
+   "why": "To see how different animals have different numbers of colour sensors and how scientists test what they can tell apart.",
+   "check": "Not yet found. Find one, watch it, and check that it does not say that the mantis shrimp sees the most colours as a settled fact."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-torch",
+   "item": "A small torch with a white or cool light, or use a phone torch",
+   "kind": "tool",
+   "why": "The Long Path Test needs a faint white light. A phone torch under paper works well. A small torch costs about ₹100 to ₹250.",
+   "url": "https://www.amazon.in/s?k=small+led+torch+pocket",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use the torch on any phone, and put thin paper over it."
+  },
+  {
+   "id": "b-dropper",
+   "item": "A medicine dropper or an ear-drop bottle",
+   "kind": "tool",
+   "why": "To add milk one drop at a time. A pharmacy sells a dropper for about ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=glass+dropper+plastic",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Dip a straw into milk, close the top end with a finger and let a drop fall from the lower end."
+  },
+  {
+   "id": "b-crayons",
+   "item": "A box of wax crayons or colour pencils, with yellow, orange, red and blue",
+   "kind": "material",
+   "why": "For the colour strip and the cyanometer. A box costs about ₹40 to ₹100.",
+   "url": "https://www.amazon.in/s?k=wax+crayons+box",
+   "used_in": [
+    "e1",
+    "p1"
+   ],
+   "plan": "Use any coloured pencils or paints at home."
+  },
+  {
+   "id": "b-magnifier",
+   "item": "A magnifying glass",
+   "kind": "tool",
+   "why": "To see the ink dots in a printed picture. A small one costs about ₹30 to ₹100.",
+   "url": "https://www.amazon.in/s?k=magnifying+glass+kids",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Use the zoom on a phone camera, or a drop of water on a clear plastic sheet."
+  },
+  {
+   "id": "b-paper",
+   "item": "A pack of coloured paper",
+   "kind": "material",
+   "why": "For the dusk test squares. A pack of assorted sheets costs about ₹40 to ₹80.",
+   "url": "https://www.amazon.in/s?k=coloured+paper+a4+pack",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Cut squares from old magazines or gift wrap in red, yellow, green, blue and white."
+  },
+  {
+   "id": "b-markers",
+   "item": "Markers or crayons in red, green, blue and black",
+   "kind": "material",
+   "why": "For the map design challenge. A set costs about ₹50 to ₹150.",
+   "url": "https://www.amazon.in/s?k=sketch+pens+set",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Use pencils or the crayons you already have."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game card sheet, 2 pages",
+   "kind": "service",
+   "why": "The game needs 16 cards printed and cut. A print shop charges about ₹2 to ₹10 a page.",
+   "url": "any stationery shop or print shop",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the cards by hand onto small pieces of paper, front and back."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Which three colours of light are mixed on a screen to make white?",
+   "a": "Red, green and blue."
+  },
+  {
+   "q": "What does an ink do to the light that falls on it?",
+   "a": "It takes away, or absorbs, some colours and sends back the rest."
+  },
+  {
+   "q": "Which has longer waves, red light or violet light?",
+   "a": "Red light."
+  },
+  {
+   "q": "What do we call light being sent off in new directions by small things?",
+   "a": "Scattering."
+  },
+  {
+   "q": "Is a glass of clean water colourless or blue?",
+   "a": "Nearly colourless. A deep, clean pool is blue, because water absorbs red light."
+  },
+  {
+   "q": "How many millimetres is 1,000 nanometres?",
+   "a": "One thousandth of a millimetre, 0.001 millimetre."
+  }
+ ],
+ "warm": {
+  "words": [
+   "LIGHT",
+   "CLOUD",
+   "WAVES",
+   "GREEN",
+   "MILKY"
+  ],
+  "quiz": [
+   [
+    "Mixing paints gives darker colours because paints take light away.",
+    true,
+    "Each paint absorbs some colours, so two paints absorb more."
+   ],
+   [
+    "Mixing lamps gives a lighter colour because lamps add light.",
+    true,
+    "More light arrives at the eye."
+   ],
+   [
+    "Air scatters red light more than blue light.",
+    false,
+    "Air scatters short waves, such as blue, far more than long waves."
+   ],
+   [
+    "The Sun changes colour at sunset.",
+    false,
+    "Its light only crosses more air, which scatters out the blue."
+   ],
+   [
+    "A cloud is white because water drops are white.",
+    false,
+    "The drops are clear, but they scatter every colour about equally."
+   ],
+   [
+    "A kingfisher's blue comes from a blue pigment.",
+    false,
+    "It comes from tiny structure in the feather."
+   ],
+   [
+    "Colour vision needs at least two kinds of sensor to compare.",
+    true,
+    "One kind can only tell more light from less light."
+   ],
+   [
+    "Every animal with many kinds of colour sensor sees more colours than people do.",
+    false,
+    "The mantis shrimp has twelve or more kinds and did not tell similar colours apart better in tests."
+   ],
+   [
+    "Science can measure which colours an animal tells apart.",
+    true,
+    "Training tests and eye measurements do this."
+   ],
+   [
+    "Science knows exactly what a colour is like for a bee.",
+    false,
+    "This is an open question."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Cyan",
+     "Magenta",
+     "Yellow",
+     "Violet"
+    ],
+    "Violet",
+    "The first three are printer inks."
+   ],
+   [
+    [
+     "Dust",
+     "Smoke",
+     "Mist",
+     "Clear glass"
+    ],
+    "Clear glass",
+    "The first three scatter light and the glass scatters almost none."
+   ],
+   [
+    [
+     "Rod",
+     "Cone",
+     "Prism",
+     "Eye"
+    ],
+    "Prism",
+    "The first three are in the eye."
+   ],
+   [
+    [
+     "Kingfisher blue",
+     "Peacock colour",
+     "Soap bubble colour",
+     "Turmeric yellow"
+    ],
+    "Turmeric yellow",
+    "The first three come from structure and turmeric is a pigment."
+   ],
+   [
+    [
+     "Noon",
+     "Sunset",
+     "Dawn",
+     "Midnight"
+    ],
+    "Midnight",
+    "The first three have the Sun on or above the horizon."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "a1",
+   "story",
+   "a2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

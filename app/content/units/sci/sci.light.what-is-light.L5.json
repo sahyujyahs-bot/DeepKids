@@ -3,7 +3,7 @@
  "title": "What is light? The evidence that it is a wave, the evidence that it is particles, and what nobody knows",
  "level": 5,
  "summary": {
-  "text": "Look at a far torch through a thin cloth and you see a cross of extra bright spots that are not on the cloth and not on the torch. Where do they come from? In this lesson you test that puzzle and find that only a wave could make those spots. Then you meet experiments in which the same light arrives in separate packets, called photons, as only particles could. You follow how James Clerk Maxwell found what kind of wave light is, and why nothing travels faster. At the end you reach a place where science says plainly that nobody knows what light is.",
+  "text": "Look at a far torch through a thin cloth and you see a cross of extra bright spots that are not on the cloth and not on the torch. Where do they come from? In this lesson you test that puzzle and find that only a wave could make those spots, and then you meet experiments in which the same light arrives in separate packets, called photons, as only particles could. You follow how James Clerk Maxwell found what kind of wave light is, and why nothing travels faster. At the end you reach a place where science says plainly that nobody knows what light is.",
   "art": "A child in a dark room looking through a stretched piece of thin cloth at a small far torch, with a cross-shaped pattern of bright spots drawn around the torch's light."
  },
  "intro": {
@@ -623,7 +623,11 @@
    "About 8 to 10 photons for each oxygen molecule in photosynthesis. Retinal's change of shape on absorbing one photon.",
    "Compton 1923. Kimble, Dagenais and Mandel 1977. The 2017 satellite test over about 1,200 kilometres.",
    "Rig Veda 10.129 verses 6 and 7. Mulamadhyamakakarika 24.8 to 24.10. Tao Te Ching 2. Bohr's coat of arms, 1947.",
-   "Pavagada and Bhadla solar parks."
+   "Pavagada and Bhadla solar parks.",
+   "Routine parts, e1: check the Cloth and Torch Test with real cloths and a pinhole torch at 3 to 5 metres. Check how many spots show along one arm and which cloths give a wider pattern.",
+   "Routine parts, p1: photos of a torch-lit page at 25, 50, 100 and 200 centimetres should get grainier with distance in a phone's normal mode. Check on two phones.",
+   "Routine parts, ch1: a thin beam skimming across a CD should throw a band of colours on a wall in a dark room. Check with a CD and a DVD, and the widths.",
+   "Routine parts: voices have waves of about 20 centimetres to 3 metres."
   ],
   "flashcard_words": [
    "particle",
@@ -657,6 +661,2231 @@
    "light-emitting diode (LED)",
    "light year",
    "consciousness"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Particle",
+   "meaning": "A small piece of something that is in one place at a time and can be counted.",
+   "example": "A grain of sand is a particle. You can count grains one by one.",
+   "art": "A hand pouring grains of sand onto a plate."
+  },
+  {
+   "term": "Wave",
+   "meaning": "A moving pattern that spreads out and carries energy from place to place.",
+   "example": "A ripple spreads across a pond while the water only bobs up and down.",
+   "art": "Ripples spreading in rings from a dropped pebble, with a leaf bobbing."
+  },
+  {
+   "term": "Crest",
+   "meaning": "The top of a wave, where it is highest.",
+   "example": "On a pond ripple, the crest is the ring of water raised above the rest.",
+   "art": "A wavy line with the highest points marked."
+  },
+  {
+   "term": "Trough",
+   "meaning": "The bottom of a wave, where it is lowest.",
+   "example": "Between two ripples the water dips into a trough.",
+   "art": "A wavy line with the lowest points marked."
+  },
+  {
+   "term": "Wavelength",
+   "meaning": "The distance from one crest of a wave to the next.",
+   "example": "The waves of green light are about half a thousandth of a millimetre long.",
+   "art": "A wavy line with one crest to the next marked."
+  },
+  {
+   "term": "Frequency",
+   "meaning": "The number of waves that pass a point each second.",
+   "example": "About 600 million million crests of green light pass a point every second.",
+   "art": "A wave with a stopwatch and a count of crests."
+  },
+  {
+   "term": "Interference",
+   "meaning": "What happens when waves meet and add. Crest meets crest and makes a bigger wave. Crest meets trough and they cancel.",
+   "example": "Two sets of ripples on a pond make lines of calm water where they cancel.",
+   "art": "Two sets of ripples crossing, with calm lines marked."
+  },
+  {
+   "term": "Diffraction",
+   "meaning": "The spreading of a wave when it passes an edge or goes through a narrow gap.",
+   "example": "You hear a voice from round a corner because sound waves spread round the edge.",
+   "art": "A wave passing a gap and spreading in a fan beyond it."
+  },
+  {
+   "term": "Slit",
+   "meaning": "A very narrow opening.",
+   "example": "Young's test used two slits side by side in a card.",
+   "art": "A card with two thin slits."
+  },
+  {
+   "term": "Field",
+   "meaning": "The reach of a force through space.",
+   "example": "A magnet's field turns a compass needle without touching it.",
+   "art": "A bar magnet with a compass beside it and curved lines in the space between."
+  },
+  {
+   "term": "Electric field",
+   "meaning": "The reach of an electric force through space.",
+   "example": "A balloon rubbed on dry hair has an electric field that lifts bits of paper.",
+   "art": "A balloon over scraps of paper that jump up toward it."
+  },
+  {
+   "term": "Magnetic field",
+   "meaning": "The reach of a magnet's force through space.",
+   "example": "A magnet's field makes iron filings line up round it.",
+   "art": "A bar magnet with iron filings in curved lines."
+  },
+  {
+   "term": "Electromagnetic wave",
+   "meaning": "A wave in which an electric field and a magnetic field keep changing and keep each other going.",
+   "example": "Light, radio waves and X-rays are all electromagnetic waves with different wavelengths.",
+   "art": "A wave with an up-and-down arrow and a sideways arrow crossing."
+  },
+  {
+   "term": "Mass",
+   "meaning": "The amount of matter in a thing.",
+   "example": "A full steel tumbler has more mass than an empty one.",
+   "art": "Two tumblers on a pan balance, one full and one empty."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A measure of what is needed to make things move, heat up or change. Science measures it very well and has no final definition of what it is.",
+   "example": "A cricket ball thrown hard carries more energy than the same ball thrown gently.",
+   "art": "Two cricket balls thrown at different speeds with arrows of different length."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A very tiny particle with an electric charge. Electrons moving along a wire make electric current.",
+   "example": "An electron knocked out of a metal plate by light is what a solar panel uses.",
+   "art": "A small dot leaving a metal surface with a beam of light shining on it."
+  },
+  {
+   "term": "Photoelectric effect",
+   "meaning": "Light falling on a metal and knocking electrons out of it.",
+   "example": "Dim violet light knocks electrons out of a clean metal, and bright red light may knock out none.",
+   "art": "A beam of violet light hitting a metal plate with electrons flying off."
+  },
+  {
+   "term": "Photon",
+   "meaning": "The smallest amount of light of one colour. Light is given out and taken in only in whole photons.",
+   "example": "A torch gives out about a billion billion photons every second.",
+   "art": "A stream of tiny glowing dots leaving a torch."
+  },
+  {
+   "term": "Boson",
+   "meaning": "A kind of particle, named after S. N. Bose, that follows his way of counting. Many bosons can be in exactly the same state.",
+   "example": "Photons are bosons, and that is what makes a laser possible.",
+   "art": "A crowd of identical dots in a single box."
+  },
+  {
+   "term": "Detector",
+   "meaning": "A device or thing that records whether something has reached it, and sometimes where.",
+   "example": "A phone camera sensor is a detector for light.",
+   "art": "A square sensor with light falling on it and dots recorded."
+  },
+  {
+   "term": "Observer (in physics)",
+   "meaning": "Anything that measures, such as a detector. A person is not needed.",
+   "example": "A detector that records which slit a photon used is an observer, even if nobody reads it.",
+   "art": "A small detector beside a slit with a recording light on."
+  },
+  {
+   "term": "Quantum physics",
+   "meaning": "The physics of the very small. It predicts what atoms and light will do, in terms of chances.",
+   "example": "Quantum physics gives the right answer for every test of light ever made.",
+   "art": "A tiny atom with a cloud of dots around it showing where things are likely to be."
+  },
+  {
+   "term": "Atom",
+   "meaning": "A very small piece of matter. Everything we touch is made of atoms.",
+   "example": "A grain of salt holds more atoms than there are grains in a hundred tonnes of sand.",
+   "art": "A tiny ball with a smaller ball circling it."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined together, such as the smallest piece of water.",
+   "example": "A water molecule has two hydrogen atoms and one oxygen atom.",
+   "art": "Three small balls joined in a bent shape."
+  },
+  {
+   "term": "Retinal",
+   "meaning": "A small molecule in the eye's light-sensing cells that changes shape when it takes in one photon.",
+   "example": "When one photon is absorbed, one retinal molecule snaps from a bent shape to a straight one.",
+   "art": "A bent molecule and a straight one with a photon arrow between."
+  },
+  {
+   "term": "Chlorophyll",
+   "meaning": "The green pigment in leaves that catches sunlight.",
+   "example": "A leaf looks green because chlorophyll absorbs red and blue light and sends back green.",
+   "art": "A leaf with arrows of red and blue light going in and green coming out."
+  },
+  {
+   "term": "Photosynthesis",
+   "meaning": "The way plants, algae and some bacteria make food from light, water and air.",
+   "example": "A green leaf makes sugar from sunlight, water and air.",
+   "art": "A leaf with sunlight, water and air arrows going in and sugar going out."
+  },
+  {
+   "term": "Solar panel",
+   "meaning": "A flat plate that turns sunlight into electricity.",
+   "example": "A rooftop solar panel frees electrons when photons strike it.",
+   "art": "A rooftop panel with photons arriving and a wire carrying current."
+  },
+  {
+   "term": "Light-emitting diode (LED)",
+   "meaning": "A small lamp that gives out light when electrons drop into place inside it.",
+   "example": "The tiny lamp of a phone torch is an LED.",
+   "art": "A tiny LED with light spreading from it."
+  },
+  {
+   "term": "Light year",
+   "meaning": "The distance that light travels in one year.",
+   "example": "The nearest star beyond the Sun is more than 4 light years away.",
+   "art": "A line from the Earth to a star with the words one light year marked along it."
+  },
+  {
+   "term": "Consciousness",
+   "meaning": "Awareness, or what it is like to be someone who senses or thinks. Science has no final definition of it and does not agree on how it comes about.",
+   "example": "Nobody can say what a bee's experience of a flower is like, or whether there is any experience at all.",
+   "art": "A bee and a child looking at one flower with a question mark between them."
+  },
+  {
+   "term": "Tejas",
+   "meaning": "The word used by thinkers of the Vaisheshika school in India for light and heat, one of the basic kinds of matter in their list.",
+   "example": "In that school's view, a ray of light is a stream of tiny pieces of tejas.",
+   "art": "A ray of light drawn as a line of tiny dots."
+  },
+  {
+   "term": "Prism",
+   "meaning": "A piece of clear glass or plastic with flat sides.",
+   "example": "J. C. Bose bent short radio waves through a prism made of sulphur.",
+   "art": "A triangular prism with a beam bent as it passes through."
+  },
+  {
+   "term": "Magnetism",
+   "meaning": "The push or pull of magnets, and of moving electric charges, on other magnets and on iron.",
+   "example": "A fridge magnet pulls on an iron pin without touching it.",
+   "art": "A magnet drawing a pin across a gap."
+  },
+  {
+   "term": "Reflection",
+   "meaning": "Light bouncing off a surface.",
+   "example": "A mirror sends light back at the same angle at which it arrived.",
+   "art": "A torch beam hitting a mirror and bouncing off at an equal angle."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull that things with mass have on each other. Scientists measure it very well and have no final answer to why mass pulls on mass.",
+   "example": "A dropped pencil falls because the Earth's gravity pulls it down.",
+   "art": "A pencil falling toward the ground with a downward arrow."
+  },
+  {
+   "term": "Pinhole",
+   "meaning": "A very small hole, made with a pin.",
+   "example": "A pinhole in foil over a torch makes the torch into a small point of light.",
+   "art": "A sheet of foil with a tiny hole and light coming through it."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Bright, Dim or Dark? A wave-adding card game",
+   "mins": 25,
+   "players": [
+    "with a parent",
+    "with friends"
+   ],
+   "context": "This is a card game about two sets of waves meeting. Players read a puzzle, write a prediction, and check it against the card's back.",
+   "setup": [
+    {
+     "art": "A table with 16 puzzle cards cut out, shuffled and stacked face down, with a pencil and paper.",
+     "caption": "1. Cut out the 16 cards and stack them face down in one pile."
+    },
+    {
+     "art": "Two players sitting opposite each other, one reading a card aloud and the other writing an answer.",
+     "caption": "2. The reader reads the front aloud. Everyone else writes bright, dim or dark, or a short answer."
+    },
+    {
+     "art": "A score sheet with a column for each player and a row for each card.",
+     "caption": "3. Turn the card over, check the answers and write the points."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "16 puzzle cards",
+     "items": [
+      {
+       "f": "Light reaches a spot from both slits. Path A is 10 wavelengths long and path B is 10 wavelengths long. Bright, dim or dark?",
+       "b": "Bright. The paths are equal, so crest meets crest and the waves add."
+      },
+      {
+       "f": "Path A is 10 wavelengths and path B is 10 and a half. Bright, dim or dark?",
+       "b": "Dark. The paths differ by half a wavelength, so crest meets trough and the waves cancel."
+      },
+      {
+       "f": "Path A is 7 wavelengths and path B is 8. Bright, dim or dark?",
+       "b": "Bright. The paths differ by one whole wavelength, so crests still meet crests."
+      },
+      {
+       "f": "Path A is 7 wavelengths and path B is 8 and a half. Bright, dim or dark?",
+       "b": "Dark. The paths differ by one and a half wavelengths, which puts a crest on a trough."
+      },
+      {
+       "f": "Path A is 20 wavelengths and path B is 22. Bright, dim or dark?",
+       "b": "Bright. The paths differ by two whole wavelengths."
+      },
+      {
+       "f": "Path A is 20 wavelengths and path B is 22 and a half. Bright, dim or dark?",
+       "b": "Dark. The paths differ by two and a half wavelengths."
+      },
+      {
+       "f": "Path A is 5 wavelengths and path B is 5 and a quarter. Bright, dim or dark?",
+       "b": "Dim, about half as bright as the brightest bands. The paths differ by a quarter wavelength, which is part way between adding and cancelling."
+      },
+      {
+       "f": "Path A is 9 wavelengths and path B is 9 and three quarters. Bright, dim or dark?",
+       "b": "Dim, about half as bright as the brightest bands. Three quarters of a wavelength is also part way between."
+      },
+      {
+       "f": "Path A is 14 wavelengths and path B is 17. Bright, dim or dark?",
+       "b": "Bright. The paths differ by three whole wavelengths."
+      },
+      {
+       "f": "Path A is 12 wavelengths and path B is 15 and a half. Bright, dim or dark?",
+       "b": "Dark. The paths differ by three and a half wavelengths."
+      },
+      {
+       "f": "A spot is exactly the same distance from both slits. Bright, dim or dark?",
+       "b": "Bright. This is the middle of the screen, where the paths are equal."
+      },
+      {
+       "f": "Only one slit is open. Is there a dark band anywhere in the middle of the pattern?",
+       "b": "No. With one slit there is nothing to cancel the light, so the bands disappear."
+      },
+      {
+       "f": "A detector records which slit each photon used. What happens to the bands?",
+       "b": "They disappear. The dots form two plain patches. The detector is the observer, and nobody needs to look."
+      },
+      {
+       "f": "Photons go through the slits one at a time. Can anyone say where the first photon will land?",
+       "b": "No. Each photon lands as one dot. Only after thousands of dots do the bands appear."
+      },
+      {
+       "f": "Light from a torch looks smooth, though it comes as photons. Why?",
+       "b": "A small torch sends out about a billion billion photons each second, each with very little energy. They blur into a smooth flow, like rice pouring from a sack."
+      },
+      {
+       "f": "Is a photon a particle, a wave, both or neither?",
+       "b": "Physicists do not agree. Physics predicts exactly what light does, and scientists give different views about what it is. This card has no right answer."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a row for each card read, with a column for every player",
+     "items": [
+      "Card number, then each player's points.",
+      "Total points for each player at the end."
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the 16 cards and stack them face down. The reader is the player to the left of the dealer. The reader changes after every card.",
+    "The reader turns up the top card and reads the front aloud. The reader does not show the back.",
+    "Every other player writes an answer and a reason. You have one minute.",
+    "The reader turns the card over and reads the back. A player whose answer matches the back scores 2 points.",
+    "A player whose answer is different can score 1 point by saying, in one sentence, what they thought and why.",
+    "Path differences work like this. A whole number of wavelengths makes a bright spot. Half a wavelength more makes a dark spot. A quarter or three quarters makes a dim spot.",
+    "With 2 players, the reader scores 1 point for a card the other player misses. With 3 players, set one card aside, so that every player reads 5 cards. With 4 players, each player reads 4 cards.",
+    "Card 16 has no agreed answer. Every player who explains their view in one sentence scores 2 points.",
+    "After the last card, add up the points. The player with the most points wins. If two players tie, they share the win."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Print or copy the cards, and cut them out with a grown-up using the scissors. Shuffle them and stack them face down. Read the rules aloud.",
+     "say": "Each card asks about two waves meeting at a spot. Write your answer, then check the back.",
+     "kid": "Cut out the cards. Shuffle them. Read the rules.",
+     "adult": true,
+     "parent": "Cutting is for the grown-up. Keep the cards in an envelope for next time. Card 16 is open, so do not mark anyone wrong on it."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Take turns to read a card. Write your answers, check the back and score the points.",
+     "say": "Read the front aloud and give everyone a minute to write.",
+     "kid": "Take turns to read a card. Write your answer and check it.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which card taught you something new about waves?",
+       "good": [
+        "Any card where the half wavelength made a dark spot.",
+        "The one about a single slit or the detector."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Add up the points and talk about card 16.",
+     "say": "What do you think is the answer to card 16? How could anyone find out?",
+     "kid": "Add up the points. Say what you think about the last card.",
+     "adult": false,
+     "think": "Which card changed how you think about light?"
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Cloth and Torch Test: what does a point of light look like through a cloth?",
+   "mins": 40,
+   "days": 1,
+   "question": "A tiny point of light is seen through a thin cloth. Is it only dimmer, or does the cloth make a pattern? Does a finer cloth make the pattern wider or narrower?",
+   "predict": "Before you look through any cloth, guess what the point of light will look like through it: dimmer, blurred or something else. Say why you think so. Then guess which cloth will spread the pattern widest.",
+   "fair_test": "The torch, the pinhole, the distance, the dark room and the distance of the cloth from your eye stay the same. Only the cloth changes. You look through each cloth three times, stretched flat in the same way. You use the pattern you see most often, because one look can be spoiled by a blink or a wrinkle.",
+   "results_table": [
+    "Cloth",
+    "Pattern I saw (draw it)",
+    "Spots along one arm of the cross",
+    "Spacing rank (1 = widest apart)",
+    "What stretching and turning did"
+   ],
+   "materials": [
+    {
+     "item": "a small battery torch or a phone torch",
+     "qty": 1,
+     "buy": "b-torch"
+    },
+    {
+     "item": "a piece of kitchen foil about 10 centimetres square",
+     "qty": 1
+    },
+    {
+     "item": "a sewing pin or a thick needle, for the grown-up to make the pinhole",
+     "qty": 1,
+     "buy": "b-pins"
+    },
+    {
+     "item": "tape",
+     "qty": 1
+    },
+    {
+     "item": "a thin cotton handkerchief",
+     "qty": 1,
+     "buy": "b-cloths"
+    },
+    {
+     "item": "a fine dupatta, a sari border or a thin synthetic scarf",
+     "qty": 1,
+     "buy": "b-cloths"
+    },
+    {
+     "item": "a piece of umbrella cloth or net curtain",
+     "qty": 1,
+     "buy": "b-cloths"
+    },
+    {
+     "item": "a tea strainer or a piece of coarse mesh",
+     "qty": 1,
+     "buy": "b-strainer"
+    },
+    {
+     "item": "paper and a pencil for the drawings",
+     "qty": 1
+    },
+    {
+     "item": "a dark room, hall or corridor with 3 to 5 metres of clear space",
+     "qty": 1
+    }
+   ],
+   "safety": "Never look at the Sun through a cloth, a pinhole or anything else. No laser pointer is used in this lesson. The grown-up makes the pinhole with the pin. Keep the torch at the far end of the room and never shine it into anyone's eyes.",
+   "record": "Fill in the table for each cloth. Draw the pattern. Count the spots along one arm. Rank the cloths by how far apart the spots are. Then write one sentence each for what you think, what you saw and why.",
+   "context": "In this test you turn a torch into a tiny point of light and look at it through four cloths. You find out if a cloth only dims the light or makes a pattern, and how the pattern depends on the cloth.",
+   "setup": [
+    {
+     "art": "A small torch wrapped at its lamp end with kitchen foil that has one tiny hole in the middle, standing on a table at the end of a dark room.",
+     "caption": "1. Cover the torch's lamp with foil. A grown-up pricks one tiny hole in the middle with a pin."
+    },
+    {
+     "art": "A child at the far end of a dark hall holding a thin cloth stretched in front of one eye and looking at a small bright dot of light 4 metres away.",
+     "caption": "2. Stand 3 to 5 metres away. Hold a stretched cloth close to one eye and look at the dot through it."
+    },
+    {
+     "art": "A drawing of a bright dot in the middle with a cross of smaller bright spots round it.",
+     "caption": "3. Draw what you see. Count the spots along one arm of the cross."
+    },
+    {
+     "art": "A hand turning the cloth round and another hand stretching it sideways, with the cross of spots turning and changing.",
+     "caption": "4. Turn the cloth. Then stretch it sideways. See what the pattern does."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "do": "Cover the lamp of the torch with a piece of foil. Press the foil flat over the lamp and tape it round the torch. Ask a grown-up to prick one tiny hole in the foil, right in front of the lamp, with the pin. Switch the torch on in the dark and check that you see one small bright dot.",
+     "say": "A torch is too wide to show what we want. A tiny hole turns it into a point of light. Why do you think we need a point?",
+     "kid": "Cover the torch with foil. A grown-up makes one tiny hole. Check that you see a small bright dot.",
+     "adult": true,
+     "parent": "The pinhole should be as small as the pin makes it. A hole larger than about a millimetre smears the pattern. If the dot is too dim to see from 4 metres, use a slightly bigger hole or a brighter torch."
+    },
+    {
+     "id": "s2",
+     "mins": 4,
+     "do": "Close the curtains and switch off the lights. Stand the torch on a table at one end of the room. Stand 3 to 5 metres away. Gather the four cloths and the strainer.",
+     "say": "Will the cloth only make the dot dimmer, or will it make something else? Which cloth will spread the pattern widest? Why do you think so?",
+     "kid": "Make the room dark. Stand 3 to 5 metres from the torch. Guess what you will see.",
+     "adult": false,
+     "parent": "Ask for the guesses and the reasons, and write them down. Do not say who is right. The cloths will answer."
+    },
+    {
+     "id": "s3",
+     "mins": 4,
+     "do": "Look at the pinhole without any cloth. Draw it. Look again with your eyes half closed. Write what you see in the first row of the table.",
+     "say": "This is the starting point. What shape is the dot? Does it have any spots round it?",
+     "kid": "Look at the dot with no cloth. Draw it.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does the dot look like with no cloth?",
+       "good": [
+        "A small round dot of light and nothing else.",
+        "A plain bright dot, perhaps a little fuzzy."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "mins": 14,
+     "do": "Take the first cloth. Stretch it flat between your hands and hold it close to one eye, about a finger-width away. Look at the dot through it. Draw what you see. Count the spots along one arm of the cross, from the middle outward. Look three times and draw the pattern that you see most often. Do the same for the other three cloths. Rank the cloths by how far apart their spots are. Give rank 1 to the cloth with the widest spacing.",
+     "say": "Look through each cloth in turn. What do you see round the dot? How many spots can you count along one arm?",
+     "kid": "Look at the dot through each cloth. Draw the pattern. Count the spots on one arm.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did the thin cloths do to the dot?",
+       "good": [
+        "They made a cross or a grid of bright spots round it.",
+        "More than dimming, they made a pattern."
+       ]
+      },
+      {
+       "q": "Which cloth spread the spots widest?",
+       "good": [
+        "The finest cloth, with the threads closest together.",
+        "The umbrella cloth or the thin scarf, usually."
+       ]
+      }
+     ],
+     "parent": "Expect a cross or grid of bright spots round the dot, wider apart for finer cloth, with faint colour at the edges. A coarse mesh such as a tea strainer may show nothing, and that is a useful result to record. If no spots show, move the torch farther away, make the pinhole smaller or try a finer cloth."
+    },
+    {
+     "id": "s5",
+     "mins": 5,
+     "do": "Pick one cloth that showed spots. Turn it slowly in front of your eye, like turning a page. Watch what the pattern does. Then stretch the cloth sideways so the threads move apart in one direction. Watch what the pattern does. Write both in the last column.",
+     "say": "What happens to the pattern when you turn the cloth? What happens when you stretch it?",
+     "kid": "Turn the cloth. Then stretch it. Write what the pattern does each time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happened when you turned the cloth?",
+       "good": [
+        "The cross of spots turned with it.",
+        "The pattern turned the same way as the threads."
+       ]
+      },
+      {
+       "q": "What happened when you stretched it?",
+       "good": [
+        "The spots moved closer together in one direction.",
+        "A looser weave gave a narrower pattern."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "mins": 4,
+     "do": "Ask your child to say what they think, what they saw and why. Write it in the record. Then ask what this test cannot tell us.",
+     "say": "What do you think now? What did you see? Why do you think a cloth makes spots of light?",
+     "kid": "Write one sentence each: what I think, what I saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What could this test not tell us?",
+       "good": [
+        "What light is made of.",
+        "Whether light is a wave, a particle or something else."
+       ]
+      }
+     ],
+     "parent": "Say what the test cannot tell us. It shows that light spreads and adds up round small gaps, as waves do. It cannot show what light is. The lesson says why.",
+     "think": "Light went through the gaps in the cloth and reached places that a straight line could not reach. What does that say about how light travels?"
+    },
+    {
+     "id": "s7",
+     "mins": 3,
+     "do": "Take the foil off the torch and put the cloths away. Open the curtains.",
+     "say": "Let us tidy up. What was the best cloth for spreading the spots?",
+     "kid": "Take off the foil. Put the cloths away.",
+     "adult": false,
+     "parent": "Keep the pin out of reach of small children."
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Two sets of ripples in a tray: where do they add and where do they cancel?",
+   "mins": 20,
+   "days": 1,
+   "context": "You make ripples in a tray of water with two marbles and look for where the ripples cross and where the water stays calm.",
+   "materials": [
+    {
+     "item": "a large steel plate or tray with raised edges",
+     "qty": 1
+    },
+    {
+     "item": "water, about 1 centimetre deep in the tray",
+     "qty": 1
+    },
+    {
+     "item": "2 marbles or 2 clean pebbles",
+     "qty": 2,
+     "buy": "b-marbles"
+    },
+    {
+     "item": "a torch for side light, if the room is bright",
+     "qty": 1
+    },
+    {
+     "item": "a towel for spills",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Drop one marble and then two marbles into a tray of water and watch the ripples."
+    }
+   ],
+   "record": "Draw the ripples from one marble, and then from two marbles dropped together. Mark where you see calm water between rough water.",
+   "setup": [
+    {
+     "art": "A steel tray with a shallow layer of water on a table, with a towel beneath and two marbles beside it.",
+     "caption": "1. Put 1 centimetre of water in a flat tray on a towel. Wait until the water is still."
+    },
+    {
+     "art": "Rings of ripples spreading from two marbles dropped at the same moment about 6 centimetres apart.",
+     "caption": "2. Drop two marbles 6 centimetres apart at the same moment and watch the rings meet."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Place the tray on a table with a towel under it. Pour in water to about 1 centimetre deep. Wait until the water is completely still. If the room is bright, dim the lights and shine a torch across the tray from the side at a low angle.",
+     "say": "Before you drop anything, guess what the ripples will do when two sets meet. Will they bounce back, stop, or pass through?",
+     "kid": "Fill the tray with 1 centimetre of water. Wait until it is still. Guess what two sets of ripples will do.",
+     "adult": false
+    },
+    {
+     "id": "a1s2",
+     "mins": 5,
+     "do": "Drop one marble from about 5 centimetres above the water. Watch the rings spread. Note what happens when they reach the edge of the tray.",
+     "say": "Watch one set of ripples. What shape do they make as they spread?",
+     "kid": "Drop one marble. Watch the rings. Draw them.",
+     "adult": false
+    },
+    {
+     "id": "a1s3",
+     "mins": 10,
+     "do": "Wait until the water is still. Hold one marble in each hand about 6 centimetres apart, 5 centimetres above the water. Let go of both at the same moment. Watch where the rings meet. Look for lines of calm water between lines of rough water. Do it a few times. Draw the pattern and mark the calm lines.",
+     "say": "Where the two sets of rings cross, do they stop each other or pass through? Is the water calm anywhere?",
+     "kid": "Drop two marbles at once. Watch the rings meet. Draw the calm lines.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did the two sets of ripples stop each other?",
+       "good": [
+        "No. They passed through each other and carried on.",
+        "They crossed and went on as before."
+       ]
+      },
+      {
+       "q": "Where was the water calm?",
+       "good": [
+        "On lines between the two marbles, where a crest met a trough.",
+        "In places where the two sets cancelled."
+       ]
+      }
+     ],
+     "parent": "Calm lines may be faint. Tilt your head and look at the reflections of a window or a lamp in the water to see them better. If no calm lines show, try a deeper layer or marbles closer together. Say what this model cannot tell us. Ripples are water waves, and the model only shows how waves add. It does not show what light is.",
+     "think": "If light is a wave, what would calm lines be, for light?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Round the corner: why a voice bends round a wall and a torch beam does not",
+   "mins": 20,
+   "days": 1,
+   "context": "You compare how a voice, a ball and a torch beam behave at a doorway. This shows why waves of different lengths bend round edges by different amounts.",
+   "materials": [
+    {
+     "item": "a doorway with a door that can stand half open",
+     "qty": 1
+    },
+    {
+     "item": "a ball or a rolled-up sock",
+     "qty": 1
+    },
+    {
+     "item": "a torch",
+     "qty": 1,
+     "buy": "b-torch"
+    },
+    {
+     "item": "a helper to stand round the corner",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Try a voice, a thrown ball and a torch beam at a half-open door and compare."
+    }
+   ],
+   "record": "Make a table with three columns: voice, ball and torch beam. For each, write whether it reached the helper round the corner and whether it had a sharp edge.",
+   "setup": [
+    {
+     "art": "A half-open door with a helper standing in the hall behind it, round the corner from a child who is speaking.",
+     "caption": "1. Stand where you cannot see your helper round the corner. Speak. Can the helper hear you?"
+    },
+    {
+     "art": "A ball thrown straight toward the helper's side of the wall and landing against the wall.",
+     "caption": "2. Throw the ball straight along the wall. Does it turn the corner?"
+    },
+    {
+     "art": "A torch beam through a half-open door making a sharp-edged bright patch on the far wall.",
+     "caption": "3. Shine the torch through the gap. Look at the edge of the lit patch."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "Ask your helper to stand in the hall, round the corner from you, where you cannot see each other. Speak in a normal voice and ask if they can hear you. Count to three between words.",
+     "say": "Can the voice go round a corner? Why do you think it does or does not?",
+     "kid": "Speak to your helper round the corner. Can they hear you?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Can your helper hear you round the corner?",
+       "good": [
+        "Yes. Sound spreads round the edge of the wall.",
+        "Yes, though it may be fainter."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s2",
+     "mins": 5,
+     "do": "Throw the ball straight along the wall toward the corner, without aiming round it. See where it goes. Then say what the ball would have to do to reach your helper.",
+     "say": "Does the ball turn the corner by itself?",
+     "kid": "Throw the ball along the wall. See if it turns the corner.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did the ball turn the corner?",
+       "good": [
+        "No. It went straight and hit the wall.",
+        "A ball goes straight unless something pushes it."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s3",
+     "mins": 10,
+     "do": "Dim the lights. Shine the torch through the half-open door at a wall in the next room. Look at the edge of the bright patch. Is the edge clear and straight? Ask your helper to stand just outside the beam round the corner. Do they see the torch? Compare with the voice. Then say why sound and light behave so differently.",
+     "say": "A torch beam has a sharp edge, but a voice goes round the corner. Why do you think the two are different?",
+     "kid": "Shine the torch through the gap. Look at the edge of the lit patch. Compare it with the voice.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do you think a voice bends round the corner but a torch beam hardly does?",
+       "good": [
+        "Sound waves are very long, about as long as a person. Light waves are tiny, about 2,000 to the millimetre.",
+        "The longer the wave, the more it spreads round an edge."
+       ]
+      }
+     ],
+     "parent": "A voice has waves between about 20 centimetres and 3 metres long, much longer than the door's gap. Light has waves about half a thousandth of a millimetre long, far smaller than the gap, so it bends by a tiny amount. Say that the test shows why waves of different lengths bend by different amounts. It does not show that light is a wave. Other tests do.",
+     "think": "If light's waves were as long as sound's, what would shadows look like?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "What does each result point to? Sort the evidence cards",
+   "mins": 25,
+   "days": 1,
+   "context": "You sort eight results about light by what they point to. This is a way of seeing why scientists changed their minds, and why some results fit both pictures.",
+   "materials": [
+    {
+     "item": "8 slips of paper or small cards",
+     "qty": 8
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a table or floor to lay out three piles",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Write eight results on cards, sort them into three piles and talk about the pile that fits both."
+    }
+   ],
+   "record": "Write the three piles and the cards in each. Write one sentence on which result you find most convincing and why.",
+   "setup": [
+    {
+     "art": "Eight small cards laid out in two rows, each with one result written on it.",
+     "caption": "1. Write each result on its own card."
+    },
+    {
+     "art": "Three piles labelled easy for particles, needs a wave and needs packets, with cards in each.",
+     "caption": "2. Sort the cards into three piles and say why each card goes where it does."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 6,
+     "do": "Write each of these eight results on its own card. A shadow with clear edges. Two beams of light that meet and make a dark band. Light bouncing off a mirror at the same angle, like a ball off a wall. A bright spot in the middle of the shadow of a round disc. Dim violet light knocking electrons out of a metal while bright red light knocks out none. Dots arriving one by one on a screen. Two beams of light that cross and carry on, unchanged. Light speed measured from coils and magnets, with no light involved. Put three labels on the table: Easy for particles, Needs a wave, and Needs packets of energy.",
+     "say": "Each card tells a result from an experiment. Which picture of light does each result favour? Make your best guess.",
+     "kid": "Write each result on a card. Make three labels.",
+     "adult": false,
+     "parent": "Some cards fit more than one picture. That is part of the lesson. Reflection from a mirror and sharp shadows are easy for particles, and waves can explain them too. The bands, the bright spot, the crossing beams and the coils-and-magnets speed point to a wave. The knocked-out electrons point to packets, and the dots arriving one by one are consistent with packets."
+    },
+    {
+     "id": "a3s2",
+     "mins": 10,
+     "do": "Sort the cards into the three piles. Say aloud why each card goes where it does. If a card could go in two piles, choose the pile where the other picture would find it hardest to explain.",
+     "say": "Which card would be hardest to explain with the other picture? Put it in that pile.",
+     "kid": "Sort the cards into three piles. Say why for each card.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which cards point most strongly to a wave?",
+       "good": [
+        "Two beams making a dark band, the bright spot in the shadow, and beams crossing unchanged.",
+        "The ones where light adds or cancels."
+       ]
+      },
+      {
+       "q": "Which card points to packets?",
+       "good": [
+        "Dim violet light knocking electrons out when bright red light cannot.",
+        "Light arriving as dots one by one."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s3",
+     "mins": 9,
+     "do": "Look at the piles. Do any results fit both pictures? Talk about what that means for the question of what light is. Write one sentence on which result you find most convincing and why.",
+     "say": "Light has results in all three piles. What does that say about calling light a wave or a particle?",
+     "kid": "Talk about the cards that need a wave and the cards that need packets. Write one sentence.",
+     "adult": false,
+     "parent": "Do not give an answer. Light behaves as a wave in some tests and as packets in others. Physics predicts what light does, and it has no agreed answer to what light is while nobody is measuring.",
+     "think": "If one picture explains some tests and another explains others, what could a better picture look like?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Photon grain: photos in less and less light",
+   "days": 5,
+   "mins": 75,
+   "context": "You photograph the same scene lit by a torch at four distances and compare how grainy each picture is. You find out how dim light makes pictures grainy, and how that fits light arriving in photons.",
+   "materials": [
+    {
+     "item": "a phone with a camera",
+     "qty": 1
+    },
+    {
+     "item": "a small battery torch or a second phone with its torch on",
+     "qty": 1,
+     "buy": "b-torch"
+    },
+    {
+     "item": "a plain object with fine detail, such as a printed page or a patterned cloth",
+     "qty": 1
+    },
+    {
+     "item": "a stack of books to hold the phone steady",
+     "qty": 1
+    },
+    {
+     "item": "a metre ruler or tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a notebook",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Set up the scene, the phone and the torch in a dark room and mark four torch distances."
+    },
+    {
+     "day": 2,
+     "mins": 20,
+     "what": "Take three photos at each of the four torch distances."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Zoom in on each photo and rate its grain from 0 to 4."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Work out how much less light each distance gives and draw a graph."
+    },
+    {
+     "day": 5,
+     "mins": 10,
+     "what": "Write what the graph shows and what it cannot tell us."
+    }
+   ],
+   "record": "Make a table with four rows for the torch distances 25, 50, 100 and 200 centimetres. For each row write the light share, the grain rating of each of three photos, and the middle rating.",
+   "setup": [
+    {
+     "art": "A phone propped on a stack of books facing a printed page, with a torch on a second stack of books to the side.",
+     "caption": "1. Prop the phone on books facing the scene. Put the torch on books beside the scene."
+    },
+    {
+     "art": "Four torch positions marked on a table at 25, 50, 100 and 200 centimetres from the scene.",
+     "caption": "2. Mark the four torch distances on the table with tape."
+    },
+    {
+     "art": "Four photos in a row from a clear one to a very grainy one, with a number 0 to 4 under each.",
+     "caption": "3. Rate each photo's grain from 0 to 4 after zooming in."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "Use a room that you can make dark. Prop the phone on books so that it faces a printed page on the table about 40 centimetres away. Switch the phone to its normal camera mode, with night mode off and flash off. Mark four places for the torch in a line from the page, at 25, 50, 100 and 200 centimetres, with tape.",
+     "say": "A torch lights the page. Which distance do you think will give the most grainy picture? Why do you think so?",
+     "kid": "Prop the phone. Put the page in front of it. Mark four torch distances.",
+     "adult": false,
+     "parent": "Keep the phone in the same place for every photo. Tap the page on the screen once to focus, and do not change any other setting. If the phone has a night mode, switch it off. Pictures at 200 centimetres will be very dark."
+    },
+    {
+     "id": "p1s2",
+     "mins": 20,
+     "do": "Switch off the room lights. Put the torch at 25 centimetres from the page, pointing at it. Take three photos with the phone. Move the torch to 50, 100 and 200 centimetres, taking three photos each time.",
+     "say": "At each distance the page gets less light. What do you expect the pictures to look like?",
+     "kid": "Take three photos at each torch distance.",
+     "adult": false,
+     "parent": "Do not look into the torch. If the torch is very bright, put a sheet of paper over it, and use the same sheet each time. Three photos at each distance help, because phone cameras sometimes change their settings between photos."
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "Zoom in on each photo until you can see the tiny dots. Rate the grain from 0, no grain, to 4, very grainy. Write each rating. Find the middle rating for each distance.",
+     "say": "Which photo is grainiest? Which is smoothest?",
+     "kid": "Zoom in on each photo. Give each a grain rating from 0 to 4.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which distance gave the grainiest photos?",
+       "good": [
+        "The farthest, at 200 centimetres, where the page got the least light.",
+        "The dimmest ones."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s4",
+     "mins": 10,
+     "do": "Work out how much of the first distance's light the page gets at each distance. At 50 centimetres the torch is twice as far. The light spreads over four times the area, so the page gets one quarter. Find the share for 100 and 200 centimetres. Draw a graph with the light share across and the grain rating up.",
+     "say": "Each time the distance doubles, the light on the page becomes a quarter. What is the share at 100 centimetres? At 200?",
+     "kid": "Work out the light share at each distance. Draw the graph.",
+     "adult": false,
+     "parent": "The shares are 1, one quarter, one sixteenth and one sixty-fourth. Use fractions or percentages as your child finds easier.",
+     "wait": "Write your conclusion tomorrow"
+    },
+    {
+     "id": "p1s5",
+     "mins": 10,
+     "do": "Look at the graph and write what it shows. Then write one thing the test cannot tell us.",
+     "say": "What happens to the grain as the light drops? Why might that be?",
+     "kid": "Look at the graph. Write what it shows and one thing it cannot show.",
+     "adult": false,
+     "parent": "Dim photos are grainy partly because few photons reach each tiny square, so the dots in the picture are uneven. The phone's own electronics also add some grain, and the camera brightens dim pictures, which makes grain more visible. So the test cannot show photon counts on its own. It shows that less light gives more grain, as the idea of photons predicts.",
+     "think": "A dim picture is made of fewer photons in each small square of the sensor. What would a picture look like with only a handful?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Make a rainbow with a CD and a torch: the best spreader",
+   "mins": 35,
+   "context": "This is a design problem. The tiny grooves of a compact disc split light into colours by diffraction. You find the set-up that gives the widest, clearest band of colours on a wall.",
+   "problem": "Use an old CD or DVD, a battery torch and a card with a thin slit. Throw a band of rainbow colours on a white wall in a dark room. Make the band as wide and clear as you can. There is more than one good answer.",
+   "constraints": [
+    "Use only a battery torch or a phone torch. Never use the Sun.",
+    "Ask a grown-up to cut the slit in the card.",
+    "Measure the width of the colour band on the wall for each design, in centimetres.",
+    "Test at least three different set-ups and write down what you changed."
+   ],
+   "materials": [
+    "an old CD or DVD",
+    {
+     "item": "a small battery torch or a phone torch",
+     "buy": "b-torch"
+    },
+    "a piece of dark card about 10 centimetres square, with a slit 1 to 2 millimetres wide cut by a grown-up",
+    "a ruler",
+    "tape",
+    "a white wall in a room that you can make dark",
+    {
+     "item": "a blank CD or DVD, if you have no old one",
+     "buy": "b-cd"
+    }
+   ],
+   "setup": [
+    {
+     "art": "A CD lying shiny side up on a table with a torch and a card with a thin slit in front of it, and a white wall beyond.",
+     "caption": "1. Lay the CD on a table. Put the card with the slit in front of the torch so a thin line of light falls on the CD."
+    },
+    {
+     "art": "A band of rainbow colours on a white wall, with a ruler beside it measuring its width.",
+     "caption": "2. Look for a rainbow on the wall. Measure how wide the colour band is."
+    },
+    {
+     "art": "Three different set-ups: CD and torch at different angles, a DVD in place of the CD, and a wider slit.",
+     "caption": "3. Change one thing at a time: the angle, the slit width or the distance to the wall."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 10,
+     "do": "Ask a grown-up to cut a slit 1 to 2 millimetres wide in the middle of the card. Dim the room. Put the CD on a table with its shiny side up. Hold the torch behind the card so that a thin line of light skims across the CD at a low angle. Look at the wall for a band of colours. Move the torch or the CD slowly until you see a rainbow.",
+     "say": "A CD has grooves much finer than a hair. What do you think they do to white light?",
+     "kid": "Dim the room. Skim a thin line of light across the CD. Look for a rainbow on the wall.",
+     "adult": true,
+     "parent": "Scissors or a craft knife are for the grown-up. Never use the Sun. If no rainbow shows, make the beam more nearly flat across the CD and move the wall closer. The slit must be thin and the room dark."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Try the usual fixes. Make the slit thinner. Make the room darker. Move the wall closer or farther. Tilt the CD a little. Measure the width of the colour band each time with a ruler and write it down.",
+     "say": "Which change makes the colours clearer, and which makes them wider?",
+     "kid": "Try a thinner slit, a darker room and a closer wall. Measure the band each time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happened when you made the slit thinner?",
+       "good": [
+        "The colours were clearer and the edges sharper.",
+        "The light was dimmer but the colours were separate."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try a surprising fix. Use a DVD instead of the CD. Use a phone camera to photograph the band and compare the colours. Put the torch farther back so that the beam is more parallel. Measure the band each time.",
+     "say": "A DVD has finer grooves than a CD. What do you think it will do to the band?",
+     "kid": "Swap the CD for a DVD. Try photographing the band. Measure the band each time.",
+     "adult": false,
+     "parent": "A DVD has grooves closer together than a CD, so it usually spreads the colours at a wider angle. The measurements may vary. Write what you find."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Pick your best set-up. Draw it with the angles and distances. Write what made it best.",
+     "say": "Which set-up made the widest, clearest rainbow?",
+     "kid": "Draw your best set-up. Say what made it best.",
+     "adult": false,
+     "think": "The CD sent each colour in its own direction. What does that say about each colour's wavelength?"
+    }
+   ],
+   "general": [
+    "Make the slit thinner and the room darker, so the colours are clearer.",
+    "Move the wall farther away, so the band spreads wider.",
+    "Tilt the CD to find the angle where the colours are brightest."
+   ],
+   "creative": [
+    "Swap the CD for a DVD, whose finer grooves spread the colours more.",
+    "Photograph the band with a phone camera and measure it on the screen.",
+    "Use the CD to compare two different lamps and see if their colours differ."
+   ],
+   "your_turn": "Find your own way to split a torch's light into colours, with something that has fine lines, such as a feather or a fine cloth. What did you change that made the colours clearer? Does the cloth pattern from the Cloth and Torch Test have anything in common with the CD's rainbow?"
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Waves, particles and bands of light (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can say what a wave and a particle are, and what the two-slit and shadow tests show. It also asks what an observer is in physics.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which picture of light says that light arrives in separate small lumps?",
+     "opts": [
+      "A stream of particles",
+      "A ripple on a pond",
+      "A sound wave only"
+     ],
+     "a": 0,
+     "why": "A particle picture counts light in pieces. A ripple spreads out as a pattern.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Two sets of ripples on a pond pass through each other and carry on.",
+     "a": true,
+     "why": "True. Waves add where they meet, and then each goes on as before. Marbles would collide.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "The distance from one crest of a wave to the next is called the ____.",
+     "a": [
+      "wavelength"
+     ],
+     "why": "The wavelength is the length of one whole wave, from crest to crest.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each result by how it fits the two pictures.",
+     "cats": [
+      "Easy for particles",
+      "Needs a wave"
+     ],
+     "items": [
+      [
+       "a sharp shadow edge",
+       "Easy for particles"
+      ],
+      [
+       "two beams that cancel into a dark band",
+       "Needs a wave"
+      ],
+      [
+       "bouncing off a mirror like a ball off a wall",
+       "Easy for particles"
+      ],
+      [
+       "spreading round an edge",
+       "Needs a wave"
+      ]
+     ],
+     "a": "as given",
+     "why": "Straight lines and bouncing suit particles. Adding, cancelling and spreading round edges are what waves do.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Two pebbles make ripples that cross, leaving calm lines. Why is this like the dark bands in Young's test?",
+     "lines": 3,
+     "a": "Where a crest meets a trough, the two ripples cancel and the water is calm. In Young's test, light from the two openings cancels in the same way where a crest meets a trough, so a dark band appears.",
+     "why": "A strong answer says that crest meeting trough cancels, and links calm water to a dark band.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Poisson's sums said a small round disc's shadow would have a bright spot at its centre. What did the spot show?",
+     "opts": [
+      "Light is made of grains",
+      "Light waves bend round the edge and add up there",
+      "Shadows are always completely dark"
+     ],
+     "a": 1,
+     "why": "The spot was found. Waves bending round the edge reach the centre of the shadow and add up. Grains travelling straight could not.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw two sets of ripples meeting. Mark where they add and where they cancel.",
+     "a": "Two sets of rings crossing. Places where crest meets crest are marked as bigger waves. Places where crest meets trough are marked as calm.",
+     "why": "The calm places lie along lines between the two centres.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "What two things keep each other going in a light wave?",
+     "opts": [
+      "Heat and sound",
+      "Air and dust",
+      "An electric field and a magnetic field"
+     ],
+     "a": 2,
+     "why": "Maxwell showed that a changing electric field makes a magnetic field, and the reverse. Together they travel as a wave with no material needed.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Radio waves and light are the same kind of wave, with different wavelengths.",
+     "a": true,
+     "why": "True. Both are waves of electric and magnetic fields. Radio waves are far longer.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "If the Sun went dark this instant, when would we see it go dark?",
+     "opts": [
+      "After about 8 minutes",
+      "At once",
+      "After about 8 hours"
+     ],
+     "a": 0,
+     "why": "Light takes about 8 minutes and 20 seconds to cross the space between the Sun and the Earth, and nothing can tell us sooner.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "Light that knocks electrons out of a metal arrives in packets called ____.",
+     "a": [
+      "photons",
+      "photon"
+     ],
+     "why": "A photon is the smallest amount of light of one colour.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "In the one-photon two-slit test, what does each photon make on the screen? What builds up after many?",
+     "lines": 3,
+     "a": "Each photon makes one dot at one place. After thousands of dots, the dots pile up into bright and dark bands, and they stay out of the dark gaps.",
+     "why": "A strong answer says one dot each, and bands after many dots.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Two physicists give different pictures of what a photon does between the lamp and the detector. How do they differ?",
+     "views": [
+      {
+       "who": "Niels Bohr and the Copenhagen view",
+       "says": "We can only talk about what experiments show. Asking where a photon is between measurements has no answer in physics."
+      },
+      {
+       "who": "Louis de Broglie and David Bohm",
+       "says": "A photon is a real particle guided by a real wave, so it always has a place and passes through one slit."
+      }
+     ],
+     "ask": "Which view would you want to test, and how?",
+     "a": "Answers vary. A strong answer says which question the view needs answered and suggests an experiment that could tell them apart.",
+     "why": "The two views make the same predictions for the tests so far. They differ about what the sums mean.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "A friend says that light 'knows it is being watched'. Explain what an observer means in physics.",
+     "lines": 3,
+     "a": "An observer is anything that measures, such as a detector. No person has to look. If a device records the path, the bands vanish, even if nobody reads the record.",
+     "why": "A strong answer says an observer is any recorder and that a mind is not required.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A solar panel makes electric current from sunlight. Which idea explains how?",
+     "opts": [
+      "Light waves pump electrons round and round",
+      "Each photon with enough energy frees one electron",
+      "Heat melts the electrons loose"
+     ],
+     "a": 1,
+     "why": "A photon that carries enough energy frees one electron. Many freed electrons moving together make the current.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Wavelengths, photons and slits (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet uses wavelength, light's speed and photon counts, and asks what the one-photon test shows and what it does not.",
+   "items": [
+    {
+     "t": "count",
+     "p": "Green light has about 2,000 waves in 1 millimetre. About how many waves are in 1 centimetre?",
+     "a": "20000",
+     "why": "1 centimetre is 10 millimetres. 10 × 2,000 = 20,000.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "You hear a voice round a corner but a torch beam hardly bends. Why?",
+     "opts": [
+      "Light is faster than sound",
+      "Sound waves are very long and light waves are tiny",
+      "Voices are made of particles"
+     ],
+     "a": 1,
+     "why": "A wave bends noticeably only round things about as small as its wavelength. A voice's waves are about as long as a person. Light's are 2,000 to the millimetre.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "In two-slit bands, dark means that no light arrived because the two waves cancelled.",
+     "a": true,
+     "why": "True. At a dark band the crest of one wave meets the trough of the other, and together they leave nothing.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Order by light's travel time, shortest first: the Sun, the Moon, a lamp 3 metres away, the nearest star.",
+     "a": [
+      "a lamp 3 metres away",
+      "the Moon",
+      "the Sun",
+      "the nearest star beyond the Sun"
+     ],
+     "why": "The lamp takes a hundred millionth of a second. The Moon takes about a second. The Sun takes about 8 minutes. The nearest star takes more than 4 years.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "At one moment Mars is 12 light-minutes from the Earth. About how long does a radio message take to arrive?",
+     "opts": [
+      "12 seconds",
+      "No time at all",
+      "12 minutes"
+     ],
+     "a": 2,
+     "why": "Radio waves travel at the speed of light. A light-minute is the distance light covers in a minute, so 12 light-minutes take 12 minutes.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "Light takes 8 minutes and 20 seconds to come from the Sun. How many seconds is that?",
+     "a": "500",
+     "why": "8 × 60 = 480, and 480 + 20 = 500 seconds.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Violet light is made twice as bright in the photoelectric test. What is the result?",
+     "opts": [
+      "Twice as many electrons, each no faster",
+      "The same number of electrons, each twice as fast",
+      "No electrons at all"
+     ],
+     "a": 0,
+     "why": "Twice as many photons arrive each second, so twice as many electrons are freed. Each photon still carries the same energy.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each result to what it points to.",
+     "pairs": [
+      [
+       "bands from two slits",
+       "waves adding and cancelling"
+      ],
+      [
+       "dim violet light frees electrons, bright red does not",
+       "packets of energy"
+      ],
+      [
+       "a bright spot in a round shadow",
+       "waves bending round an edge"
+      ],
+      [
+       "one dot at a time on the screen",
+       "light arriving in photons"
+      ]
+     ],
+     "a": "as given",
+     "why": "Bands and bending point to waves. The photoelectric result and single dots point to photons.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "In the one-photon test the first few dots look random. Why does this not mean that there is no pattern?",
+     "lines": 3,
+     "a": "The pattern appears only after many dots. Each photon lands at one place by chance, but dots pile up in the bright bands and never in the dark gaps.",
+     "why": "A strong answer says the pattern is in the pile of many dots, not in one dot.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw what the screen looks like after 10 dots and after 10,000 dots in the one-photon test.",
+     "a": "After 10 dots, a few scattered dots with no clear pattern. After 10,000 dots, clear vertical bright bands with dark gaps between them.",
+     "why": "The same test gives scattered dots first and a clear pattern later.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Feynman told a lecture audience in 1964 that nobody understands quantum physics. What is the best reading?",
+     "opts": [
+      "Scientists cannot do any sums with it",
+      "We predict results very well but have no agreed picture of what happens",
+      "It is not real science"
+     ],
+     "a": 1,
+     "why": "The sums give exact predictions for every test. What they say about what is happening is still disputed.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Physicists give different pictures of what is going on in the two-slit test. What are three of them?",
+     "views": [
+      {
+       "who": "Niels Bohr",
+       "says": "Only the results of measurements are the business of physics."
+      },
+      {
+       "who": "Hugh Everett",
+       "says": "Every possible result happens, each in its own branch of the world."
+      },
+      {
+       "who": "Willis Lamb",
+       "says": "The word photon misleads. Light should be described as a field, and its energy is taken in whole packets."
+      }
+     ],
+     "ask": "Which view is easiest to test, and which is hardest?",
+     "a": "Answers vary. A strong answer picks one view and says what the test would look like, or why it is hard to test.",
+     "why": "Each view gives the same predictions so far. The disagreement is about what they mean.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "A detector that records the path but is never read by anyone still counts as an observer.",
+     "a": true,
+     "why": "True. In physics an observer is anything that measures. A record in the equipment is enough to remove the bands.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Why is it misleading to say that light 'knows' it is being watched?",
+     "lines": 3,
+     "a": "In physics the watcher is a detector. No person has to look, and the bands vanish if the path is recorded, even if nobody reads the record. The test does not show that a mind changes the light.",
+     "why": "A strong answer says that a detector, not a mind, is the observer.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Bose made radio waves about 5 millimetres long. Why were these good for tests that people usually do with light?",
+     "opts": [
+      "They are made of a different material than light",
+      "They travel faster than light",
+      "They are short enough to be used with small table-top equipment"
+     ],
+     "a": 2,
+     "why": "Radio waves and light are the same kind of wave. Bose's waves were short enough to reflect, bend and sort on a table top, as light does.",
+     "outcome": 2
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty claims, odd evidence and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet asks you to check faulty claims and to weigh what each test shows. It also asks about questions that physicists have not settled.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A friend says two beams of light can never cancel, because light is a stream of grains. What is wrong?",
+     "opts": [
+      "Young got dark bands from two beams, which grains alone cannot explain",
+      "Nothing, grains always add up",
+      "Beams only cancel in water"
+     ],
+     "a": 0,
+     "why": "Two grains never make no grain. Young's dark bands show that light from two openings can cancel, as waves do.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Maxwell worked out the speed of his wave by measuring light with lamps and mirrors.",
+     "a": false,
+     "why": "False. He used measurements made with coils, wires and magnets. The speed he found matched the speed of light, and that was the clue.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Poisson thought a bright spot in a round shadow absurd. Arago tested it. What does this say about ideas we think are wrong?",
+     "lines": 3,
+     "a": "Even a person who disagrees with an idea can test it, and the test decides. Poisson meant the spot as an argument against the wave theory, and the spot appeared and supported it.",
+     "why": "A strong answer says that a test beats an opinion.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Light slows to about 225,000 kilometres each second in water. Does this break the rule that nothing goes faster than light?",
+     "opts": [
+      "Yes, light must always go 299,792 kilometres each second",
+      "No, the limit is light's speed in empty space",
+      "Yes, water is a faster path than space"
+     ],
+     "a": 1,
+     "why": "The limit is for empty space. In water, light goes slower. A thing with mass cannot be pushed to the speed of light in empty space.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Solar panel, LED, camera sensor, phone aerial.",
+     "a": "The phone aerial, because it is designed with wave sums while the other three are designed with photon sums.",
+     "why": "A solar panel, an LED and a camera sensor all work with single photons. An aerial deals with radio waves, whose photons are too small to count one by one.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Why do a million weak photons of red light not free an electron when one violet photon does?",
+     "lines": 3,
+     "a": "Each photon works alone. An electron needs a single packet with enough energy, and a red photon is smaller than the least that is needed. A million small packets cannot add up in one go.",
+     "why": "A strong answer says that the energy comes in packets and the electron needs one big enough packet.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "In the one-photon two-slit test, one slit is covered. What happens to the bands?",
+     "opts": [
+      "They get brighter",
+      "They stay just the same",
+      "They disappear"
+     ],
+     "a": 2,
+     "why": "With one slit open there is nothing to cancel the light. The bands need both slits open.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw the two-slit test with a detector at each slit. Show what the screen would look like.",
+     "a": "A light source, a card with two slits and a small detector beside each slit. The screen shows two plain patches of dots, one behind each slit, and no bands.",
+     "why": "A recorded path removes the bands, so two patches appear.",
+     "outcome": 7
+    },
+    {
+     "t": "perspective",
+     "p": "Some people say a conscious mind is needed to turn a spread-out wave into one result. What do others say?",
+     "views": [
+      {
+       "who": "Eugene Wigner, who held this idea in 1961 and later gave it up",
+       "says": "A mind may be needed to make one result out of many chances."
+      },
+      {
+       "who": "Most physicists today",
+       "says": "A detector is enough. Nothing in the tests needs a mind, and the same result appears when nobody reads the record."
+      }
+     ],
+     "ask": "What test could tell the two views apart?",
+     "a": "Answers vary. A strong answer notes that the record alone changes the pattern, and suggests a way to separate a detector from a mind.",
+     "why": "This is a debated question. The tests so far do not need a mind.",
+     "outcome": 7
+    },
+    {
+     "t": "match",
+     "p": "Match each name to what that person showed.",
+     "pairs": [
+      [
+       "Thomas Young",
+       "light from two openings makes bands"
+      ],
+      [
+       "James Clerk Maxwell",
+       "light is a wave of electric and magnetic fields"
+      ],
+      [
+       "Albert Einstein, 1905",
+       "light's energy comes in packets"
+      ],
+      [
+       "S. N. Bose",
+       "photons of one kind cannot be told apart"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each person added a piece to the story of light, and each piece came from a measurement or a calculation.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Write one question about light that nobody can answer yet, and how someone might begin to test it.",
+     "lines": 3,
+     "a": "Answers vary. For example: what is a photon doing between the lamp and the detector? A first test might compare two pictures that give different predictions in an unusual set-up.",
+     "why": "A strong answer asks a question that cannot be answered yet and suggests something to measure.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A star is 4 light years away. If it vanished today, when would we see it vanish?",
+     "opts": [
+      "In 4 years",
+      "At once",
+      "In 4 days"
+     ],
+     "a": 0,
+     "why": "Light from the star takes 4 years to reach us, so the last light would still be on its way. News of the vanishing cannot travel faster than light.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "In the one-photon test, two photons cancel each other to make the dark bands.",
+     "a": false,
+     "why": "False. Only one photon is in the equipment at a time, so none can cancel another. The bands still build up, and nobody has a settled answer why.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A violet photon carries nearly twice the energy of a red one. About how many red photons' worth do 3 violet photons carry?",
+     "a": "6",
+     "why": "Twice as much each, so about 3 × 2 = 6 red photons' worth.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "In 1951 Einstein wrote that fifty years had not shown him what light quanta are. Is 'we do not know' a weakness or a strength? Why?",
+     "lines": 4,
+     "a": "Answers vary. One view is that it is a strength, because it shows where the questions are and stops us from claiming more than we know. Another is that it is a weakness only if science stops trying to find out.",
+     "why": "A strong answer takes a side and gives a reason.",
+     "outcome": 6
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Marbles and ripples both go through a doorway. What is different just beyond the doorway?",
+   "opts": [
+    "Both spread out the same amount",
+    "Ripples spread out, marbles go on straight",
+    "Marbles spread out more than ripples"
+   ],
+   "a": 1,
+   "why": "Waves spread out as they pass an edge or a gap. Marbles carry on in a straight line. This is one way to tell the two pictures apart.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which result would a stream of tiny particles, moving straight, lead you to expect for light?",
+   "opts": [
+    "Dark bands where two beams meet",
+    "Light bending round a wall",
+    "A sharp-edged shadow"
+   ],
+   "a": 2,
+   "why": "Particles moving in straight lines leave sharp shadows. Dark bands and bending round corners are what waves do.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Two narrow openings side by side make bright and dark bands on a screen. Why does this point to waves?",
+   "opts": [
+    "Waves can cancel where a crest meets a trough",
+    "Grains of light pile up in the dark bands",
+    "Two streams of grains make the same bands"
+   ],
+   "a": 0,
+   "why": "Particles from two openings would make two bright lines. Waves add and cancel, so some places get no light at all.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Light's waves are about two thousand to the millimetre. What does that tell us about shadows?",
+   "opts": [
+    "Light cannot bend round anything",
+    "Light bends only round very small things, so shadows look sharp",
+    "Light bends round large things easily"
+   ],
+   "a": 1,
+   "why": "A wave bends noticeably only round things about as small as its wavelength. Light's waves are tiny, so the bending is tiny.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "What did Maxwell find when he worked out the speed of a wave of electric and magnetic fields?",
+   "opts": [
+    "It was twice the speed of light",
+    "It changed with the colour of the wave",
+    "It matched the speed that people had measured for light"
+   ],
+   "a": 2,
+   "why": "His speed came from numbers measured with coils and magnets, with no light involved. It matched light's speed, so he concluded that light is this wave.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "What keeps a wave of electric and magnetic fields going in empty space?",
+   "opts": [
+    "A changing electric field makes a magnetic one, and the reverse",
+    "A thin invisible material carries it",
+    "The Sun keeps pushing it"
+   ],
+   "a": 0,
+   "why": "The two fields feed each other as they travel. Experiments found no thin material that carries it.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A spaceship needs ever greater energy to go faster. Why can it never reach light's speed?",
+   "opts": [
+    "Light is too bright to catch",
+    "It would need endless energy",
+    "Space is too crowded"
+   ],
+   "a": 1,
+   "why": "The nearer a thing with mass gets to light's speed, the more energy it needs. At light's speed it would need endless energy.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A message is sent from the Earth to Mars. Which is true?",
+   "opts": [
+    "A strong enough signal arrives at once",
+    "A radio message travels faster than light",
+    "It cannot arrive sooner than light would"
+   ],
+   "a": 2,
+   "why": "Radio waves are light of a longer wavelength, so they travel at light's speed in empty space. No message goes faster.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Dim violet light frees electrons from a metal but bright red light does not. What does this suggest?",
+   "opts": [
+    "Each packet needs enough energy, and colour sets the size of a packet",
+    "Red light is weaker only because it is far away",
+    "Brightness alone decides if electrons are freed"
+   ],
+   "a": 0,
+   "why": "A wave picture says brighter light should free more. The results fit light coming in packets whose energy depends on colour.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "In the photoelectric test, making violet light brighter changes what?",
+   "opts": [
+    "The speed of every electron",
+    "The number of electrons knocked out",
+    "The colour of the light"
+   ],
+   "a": 1,
+   "why": "More photons per second means more electrons are freed. Each photon still carries the same energy, so each electron comes out no faster.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Light goes through two slits one photon at a time. What appears after thousands of photons?",
+   "opts": [
+    "Two plain bright patches",
+    "A smooth, even glow",
+    "Dots that pile up into bright and dark bands"
+   ],
+   "a": 2,
+   "why": "Each photon lands as one dot. Together the dots make the same bands that Young saw, with dark gaps between them.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "In the one-photon test, why cannot two photons cancelling explain the dark bands?",
+   "opts": [
+    "Only one photon is in the equipment at a time",
+    "Photons carry no energy to cancel",
+    "The screen makes the dark bands"
+   ],
+   "a": 0,
+   "why": "No two photons are ever present together, so none can cancel another. The bands still appear, which is the puzzle.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Two physicists agree on every measurement of light but picture a photon differently between lamp and detector. What does that show?",
+   "opts": [
+    "One of them must have made a mistake",
+    "The sums are settled, but what they mean is still debated",
+    "They have not read the experiments"
+   ],
+   "a": 1,
+   "why": "Different pictures can give the same predictions. Physics predicts what light does exactly, and it has no agreed answer yet to what light is.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "In a two-slit test, which of these counts as an observer in physics?",
+   "opts": [
+    "Only a person looking at the screen",
+    "Only a trained physicist",
+    "A detector that records the path, even if nobody reads it"
+   ],
+   "a": 2,
+   "why": "In physics an observer is anything that measures. A recorded path is enough to remove the bands, so a mind is not required.",
+   "outcome": 7
+  }
+ ],
+ "maths": [
+  {
+   "problem": "Green light has about 2,000 waves in 1 millimetre. How long is one wave, in millimetres and in nanometres? A nanometre is one millionth of a millimetre.",
+   "answer": "0.0005 millimetres, which is 500 nanometres.",
+   "explain": "One wave is 1 ÷ 2,000 = 0.0005 millimetres. One millimetre is 1,000,000 nanometres, so 0.0005 × 1,000,000 = 500 nanometres.",
+   "math_unit": "math.length.standard-units-length.L5",
+   "context": "This problem finds the length of a light wave from how many fit in a millimetre.",
+   "why_maths": "A wavelength is a tiny length, so the units must be right. This number shows why light bends so little round everyday things."
+  },
+  {
+   "problem": "Light travels about 300,000 kilometres each second. The Sun is about 15 crore kilometres, or 150,000,000 kilometres, away. How long does sunlight take to reach the Earth? Give the answer in seconds, and then in minutes and seconds.",
+   "answer": "500 seconds, which is 8 minutes and 20 seconds.",
+   "explain": "150,000,000 ÷ 300,000 = 500. 500 seconds is 8 minutes (480 seconds) and 20 seconds.",
+   "math_unit": "math.division.decimal-answers.L5",
+   "context": "This problem divides a distance by a speed to get a time.",
+   "why_maths": "It shows that every look at the Sun is a look at the past. Light needs time, and nothing travels faster."
+  },
+  {
+   "problem": "A torch gives out about 1,000,000,000,000,000,000 photons each second, which is a billion billion. Write this as a power of 10. How many photons does it give out in one minute?",
+   "answer": "10 to the power 18 each second, and 60 times that, which is 6 times 10 to the power 19, in a minute.",
+   "explain": "A billion is 10 to the power 9, so a billion billion is 10 to the power 18. In 60 seconds there are 60 × 10 to the power 18 photons, which is 6 times 10 to the power 19.",
+   "math_unit": "math.number-sense.powers-and-roots.L5",
+   "context": "This problem uses powers of 10 to handle a very large count of photons.",
+   "why_maths": "Powers of 10 let us write and compare numbers too large to count, such as the photons from one torch."
+  },
+  {
+   "problem": "Light from two slits reaches five spots on a screen. The path from slit B is longer than the path from slit A by 0, a half, 1, one and a half and 2 wavelengths. Write bright (B) or dark (D) for each spot, in order. What pattern do you get?",
+   "answer": "B, D, B, D, B. The pattern alternates.",
+   "explain": "A whole number of wavelengths puts crest on crest, which is bright. An odd number of halves puts crest on trough, which is dark. So the spots go bright, dark, bright, dark, bright.",
+   "math_unit": "math.patterns.pascals-triangle.L5",
+   "context": "This problem uses path differences to find the bands.",
+   "why_maths": "The pattern of bands is a pattern in numbers, and counting half and whole wavelengths predicts it."
+  }
+ ],
+ "applications": [
+  "Look at a rooftop solar panel or a solar calculator. Each photon with enough energy frees one electron, and the freed electrons make the current. The large solar parks at Pavagada and Bhadla work the same way.",
+  "The tiny lamp of a phone torch is an LED. It runs the solar panel's process backwards, because each electron that drops into place gives out one photon.",
+  "A phone tower and a Wi-Fi box send radio waves, and engineers design them with wave sums: wavelength, bending round buildings and adding and cancelling.",
+  "Look at the coloured sheen on a camera lens or a pair of spectacles. A thin coating makes reflected light cancel, so there is less glare.",
+  "A phone camera counts photons. In a dark room the picture turns grainy, because few photons reach each tiny square of the sensor.",
+  "An electron microscope uses the waves of electrons, which are far shorter than the waves of light, to show things much smaller than light can show.",
+  "A compact disc or a DVD splits white light into colours with its fine grooves. Tilt one under a lamp to see the colours."
+ ],
+ "spotted": [
+  {
+   "text": "At night, look at a far street lamp through an umbrella cloth, a fine curtain or a net held close to your eye. Notice the cross of spots round the lamp. Never look at the Sun this way.",
+   "art": "A street lamp seen through a fine cloth with a cross of small bright spots around it."
+  },
+  {
+   "text": "Tilt an old CD or DVD under a lamp. Notice how the colours sweep across the disc.",
+   "art": "A compact disc showing bands of rainbow colour under a lamp."
+  },
+  {
+   "text": "Look at a soap bubble or a thin film of oil on a wet road. Notice the colours that shift as the film changes.",
+   "art": "A soap bubble with swirling bands of colour."
+  },
+  {
+   "text": "Listen to a voice from another room, round a corner. Notice that you hear it though you cannot see the speaker.",
+   "art": "A child at a corner hearing a voice from a room beyond."
+  },
+  {
+   "text": "Take a phone photo in a very dim room. Zoom in and notice the grainy dots.",
+   "art": "A zoomed phone photo made of rough dots."
+  },
+  {
+   "text": "Look at a solar calculator or a rooftop solar panel. Notice that the calculator works in room light but not in the dark.",
+   "art": "A small solar calculator on a desk beside a window."
+  }
+ ],
+ "ask_kids": [
+  "Where have you seen a pattern of bright and dark bands, in a pond, in a soap bubble or on a wall?",
+  "If your voice can bend round a corner and a torch beam cannot, what does that tell you about how long their waves are?",
+  "If nobody knows what light is, how can everyone still use it to see, grow plants and make phones work?"
+ ],
+ "jokes": [
+  {
+   "j": "A student was asked, 'Is light a wave or a particle?'",
+   "a": "The student said, 'Yes.' The teacher said, 'That is the hard part.'"
+  },
+  {
+   "j": "Why was the physicist's party so dim?",
+   "a": "Only five photons arrived."
+  },
+  {
+   "j": "My teacher says light is a wave and also a particle. I said, 'Make up your mind.'",
+   "a": "She said, 'Physicists have been trying since 1704.'"
+  },
+  {
+   "j": "Which is the physicist's favourite band?",
+   "a": "The one with bright and dark bands."
+  },
+  {
+   "j": "How many ping-pong balls does it take to knock a mango off a tree?",
+   "a": "It depends on how hard you throw each one, not how many."
+  },
+  {
+   "j": "I told my cousin that a torch gives out a billion billion photons every second.",
+   "a": "She asked, 'Who pays the bill?' I said, 'Only the battery.'"
+  },
+  {
+   "j": "What do you get if you drop rice flour one pinch at a time into a pattern?",
+   "a": "An alpona, eventually."
+  },
+  {
+   "j": "Why did the cloth pass the physics test?",
+   "a": "It knew how to make a pattern."
+  },
+  {
+   "j": "My grandfather asked me how fast light is.",
+   "a": "I said, 'Faster than the news in our colony.'"
+  }
+ ],
+ "song": {
+  "topic_level": "sci.light.L5",
+  "title": "Follow the Light",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Young's two-slit test, and the same test with one photon at a time",
+   "channel": "to be found",
+   "status": "find-id",
+   "mins": 6,
+   "youtube": "",
+   "why": "To see bands build up from single dots, as in the one-photon test.",
+   "check": "Not yet found. Find one, watch it, and check that it says that a detector, not a person, is the observer, and that it does not claim that a mind changes the light."
+  },
+  {
+   "title": "J. C. Bose and the first short radio waves in Kolkata",
+   "channel": "to be found",
+   "status": "find-id",
+   "mins": 6,
+   "youtube": "",
+   "why": "To hear how Bose made waves 5 millimetres long and used them to test reflection and bending.",
+   "check": "Not yet found. Find one, watch it, and check that it gives the 1890s and the Kolkata setting, and treats the questions of credit fairly."
+  },
+  {
+   "title": "The photoelectric effect, explained for young learners",
+   "channel": "to be found",
+   "status": "find-id",
+   "mins": 6,
+   "youtube": "",
+   "why": "To see why dim violet light frees electrons from a metal when bright red light does not.",
+   "check": "Not yet found. Find one, watch it, and check that it gives the result that depends on colour and not on brightness, without saying what a photon is as a settled fact."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-torch",
+   "item": "A small battery torch, or use a phone torch",
+   "kind": "tool",
+   "why": "For the Cloth and Torch Test, the photon-grain project and the CD rainbow. A small torch costs about ₹100 to ₹250.",
+   "url": "https://www.amazon.in/s?k=small+led+torch+pocket",
+   "used_in": [
+    "e1",
+    "a2",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Use the torch on any phone."
+  },
+  {
+   "id": "b-pins",
+   "item": "A packet of sewing pins",
+   "kind": "tool",
+   "why": "For the grown-up to make one tiny hole in foil. About ₹10 to ₹20.",
+   "url": "any stationery or tailoring shop",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use a thick sewing needle."
+  },
+  {
+   "id": "b-cloths",
+   "item": "Scraps of fine cloth: cotton handkerchief, thin dupatta, umbrella cloth or net curtain",
+   "kind": "material",
+   "why": "Each cloth has a different thread spacing. Ask a tailor for scraps, which usually cost nothing, or use old clothes.",
+   "url": "any tailoring shop",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use a mosquito net, an old scarf or a fine curtain."
+  },
+  {
+   "id": "b-strainer",
+   "item": "A tea strainer",
+   "kind": "tool",
+   "why": "A coarse mesh to compare with the fine cloths. About ₹20 to ₹60.",
+   "url": "https://www.amazon.in/s?k=tea+strainer+steel",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use any kitchen sieve with a fine mesh."
+  },
+  {
+   "id": "b-marbles",
+   "item": "A bag of marbles",
+   "kind": "material",
+   "why": "To make ripples in a tray. About ₹20 to ₹40. Keep away from children under 5.",
+   "url": "https://www.amazon.in/s?k=glass+marbles+bag",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Use two clean pebbles."
+  },
+  {
+   "id": "b-tape",
+   "item": "A measuring tape of 3 metres",
+   "kind": "tool",
+   "why": "To mark the torch distances in the photon-grain project. A tailor's tape costs about ₹30 to ₹100.",
+   "url": "https://www.amazon.in/s?k=measuring+tape+3+metre",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Use a metre ruler or mark a string every 10 centimetres."
+  },
+  {
+   "id": "b-cd",
+   "item": "A blank CD or DVD",
+   "kind": "material",
+   "why": "For the rainbow challenge, if you have no old disc at home. About ₹10 to ₹20.",
+   "url": "https://www.amazon.in/s?k=blank+dvd+disc",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Use an old disc that nobody needs."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game card sheet, 2 pages",
+   "kind": "service",
+   "why": "The game needs 16 cards printed and cut. A print shop charges about ₹2 to ₹10 a page.",
+   "url": "any stationery shop or print shop",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the cards by hand onto small pieces of paper, front and back."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What is the distance from one crest of a wave to the next called?",
+   "a": "The wavelength."
+  },
+  {
+   "q": "When two crests meet, do the waves add or cancel?",
+   "a": "They add and make a bigger wave."
+  },
+  {
+   "q": "When a crest meets a trough, what happens?",
+   "a": "They cancel, and the water is calm."
+  },
+  {
+   "q": "How long does light take to cross from the Sun to the Earth, about?",
+   "a": "About 8 minutes."
+  },
+  {
+   "q": "Is a radio wave the same kind of wave as light or a different kind?",
+   "a": "The same kind of wave, with a much longer wavelength."
+  },
+  {
+   "q": "What is the smallest amount of light of one colour called?",
+   "a": "A photon."
+  }
+ ],
+ "warm": {
+  "words": [
+   "LIGHT",
+   "WAVES",
+   "SLITS",
+   "FIELD",
+   "BANDS"
+  ],
+  "quiz": [
+   [
+    "Light can make darkness when two beams meet.",
+    true,
+    "Where crest meets trough, the waves cancel."
+   ],
+   [
+    "Light's waves are so long that shadows look fuzzy.",
+    false,
+    "Light's waves are tiny, so shadows look sharp."
+   ],
+   [
+    "A radio wave is a kind of light with a longer wavelength.",
+    true,
+    "Both are waves of electric and magnetic fields."
+   ],
+   [
+    "Light can travel through empty space.",
+    true,
+    "Sunlight crosses the empty space between the Sun and the Earth."
+   ],
+   [
+    "Nothing with mass can reach light's speed in empty space.",
+    true,
+    "It would need endless energy."
+   ],
+   [
+    "Brighter red light always frees more electrons from a metal than dim violet light does.",
+    false,
+    "Colour decides whether any are freed, not brightness."
+   ],
+   [
+    "A photon is a packet of light of one colour.",
+    true,
+    "Light comes in whole photons, never in parts."
+   ],
+   [
+    "A person has to look for light's bands to disappear in the two-slit test.",
+    false,
+    "A detector that records the path is enough."
+   ],
+   [
+    "Scientists agree on what light is while nobody is measuring it.",
+    false,
+    "Physics predicts what light does but there is no agreed answer to what it is."
+   ],
+   [
+    "Your eye and a leaf both begin by taking in single photons.",
+    true,
+    "One photon is taken in by one molecule."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Crest",
+     "Trough",
+     "Wavelength",
+     "Grain"
+    ],
+    "Grain",
+    "The first three are about waves."
+   ],
+   [
+    [
+     "Radio wave",
+     "X-ray",
+     "Light",
+     "Sound"
+    ],
+    "Sound",
+    "The first three are electromagnetic waves."
+   ],
+   [
+    [
+     "Solar panel",
+     "LED",
+     "Camera sensor",
+     "Pebble"
+    ],
+    "Pebble",
+    "The first three work with photons."
+   ],
+   [
+    [
+     "Young",
+     "Maxwell",
+     "Einstein",
+     "Kolam"
+    ],
+    "Kolam",
+    "The first three are scientists."
+   ],
+   [
+    [
+     "Photon",
+     "Electron",
+     "Detector",
+     "Ripple"
+    ],
+    "Ripple",
+    "The first three are used in the tests of single photons."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "a1",
+   "story",
+   "a2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

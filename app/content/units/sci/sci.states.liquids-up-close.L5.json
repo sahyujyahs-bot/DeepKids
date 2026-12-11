@@ -667,5 +667,2223 @@
    "lattice",
    "froth"
   ]
+ },
+ "terms": [
+  {
+   "term": "Particle",
+   "meaning": "A tiny piece of a material, too small to see. A liquid is made of countless particles that pull on each other.",
+   "example": "A drop of water holds more particles than there are people on Earth, many times over.",
+   "art": "A drop of water zoomed in to a crowd of small dots."
+  },
+  {
+   "term": "Surface",
+   "meaning": "The outside layer of something, where it meets the air or another material.",
+   "example": "The top layer of water in a bowl is its surface.",
+   "art": "A bowl of water with an arrow to the top layer."
+  },
+  {
+   "term": "Surface tension",
+   "meaning": "The pull that makes a liquid's surface shrink as small as it can, as if it were a stretched skin.",
+   "example": "A drop hanging from a tap is held together by surface tension.",
+   "art": "A drop hanging from a tap with arrows pulling inward all round."
+  },
+  {
+   "term": "Sphere",
+   "meaning": "A perfectly round ball shape.",
+   "example": "A marble and a free-floating drop of water are both spheres.",
+   "art": "A marble and a water drop drawn side by side."
+  },
+  {
+   "term": "Surface area",
+   "meaning": "The size of the outside of a shape, measured in square units.",
+   "example": "The surface area of a cube with sides of 1 centimetre is 6 square centimetres.",
+   "art": "A cube with its six faces coloured one by one."
+  },
+  {
+   "term": "Volume",
+   "meaning": "The amount of space that something fills.",
+   "example": "A teaspoon holds about 5 millilitres, which is its volume of water.",
+   "art": "A spoon of water drawn beside a measuring cup."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull between things that have mass. On Earth it pulls everything down towards the ground.",
+   "example": "Gravity flattens a spoonful of water into a puddle.",
+   "art": "A drop falling toward the ground with an arrow pointing down."
+  },
+  {
+   "term": "Newton",
+   "meaning": "The unit for measuring a push or a pull. An apple weighs about one newton.",
+   "example": "Water's surface pulls with about 0.072 newtons along each metre of edge.",
+   "art": "A hand holding an apple, with the word 1 newton."
+  },
+  {
+   "term": "Millilitre",
+   "meaning": "A small amount of liquid. A thousand millilitres make one litre.",
+   "example": "A teaspoon is about 5 millilitres.",
+   "art": "A medicine dropper drawn to the 1 millilitre mark."
+  },
+  {
+   "term": "Wetting",
+   "meaning": "How much a liquid spreads over a surface instead of staying in a ball.",
+   "example": "Water wets a steel plate and spreads, and beads up on a waxy leaf.",
+   "art": "A drop spread flat on steel and a drop beaded on a waxy leaf."
+  },
+  {
+   "term": "Wax",
+   "meaning": "A smooth, water-repelling material made by plants, bees and other beings.",
+   "example": "A lotus or colocasia leaf is covered with wax, so water beads up and rolls off.",
+   "art": "A leaf with round beads of water on it."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A small group of atoms joined together and acting as one unit.",
+   "example": "A water molecule is two hydrogen atoms and one oxygen atom.",
+   "art": "Three joined dots forming a water molecule."
+  },
+  {
+   "term": "Monolayer",
+   "meaning": "A layer that is only one molecule thick.",
+   "example": "Oil poured on a pond spreads until it is a monolayer.",
+   "art": "A thin sheet of oil on a pond drawn with a close-up of one row of molecules."
+  },
+  {
+   "term": "Soap film",
+   "meaning": "A very thin sheet of water held between two layers of soap molecules.",
+   "example": "A soap bubble's skin is a soap film.",
+   "art": "A bubble with a cut-away view of its skin."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard something pushes on each bit of surface it touches.",
+   "example": "The air in a balloon pushes on the rubber, so there is pressure on the inside surface.",
+   "art": "A balloon with small arrows pushing outward."
+  },
+  {
+   "term": "Angle",
+   "meaning": "The amount of turn between two lines that meet. A full turn is 360 degrees.",
+   "example": "Three soap films meet at angles of 120 degrees, a third of a full turn.",
+   "art": "Three lines meeting at a point, each pair marked with an angle arc."
+  },
+  {
+   "term": "Plateau's laws",
+   "meaning": "The rules, found by Joseph Plateau, for how soap films meet: three at a time, at 120 degrees.",
+   "example": "In a bowl of froth, you can see three films meeting along every line.",
+   "art": "A Y-shaped meeting of three soap films with 120 degrees marked."
+  },
+  {
+   "term": "Interference",
+   "meaning": "What happens when two waves meet: they can add up, or cancel each other out.",
+   "example": "The colours of a soap bubble come from the interference of light reflecting from the two sides of its skin.",
+   "art": "Two waves meeting and making a bigger wave and a flat line."
+  },
+  {
+   "term": "Wave",
+   "meaning": "A disturbance that carries energy from place to place in repeating ups and downs.",
+   "example": "Light travels as a wave.",
+   "art": "A wave drawn with a crest and a trough."
+  },
+  {
+   "term": "Camphor",
+   "meaning": "A white waxy substance with a strong smell, used in puja as karpooram. It is not food and must not go near the face or mouth.",
+   "example": "A crumb of camphor on water darts about.",
+   "art": "A small white tablet and a crumb of camphor on water."
+  },
+  {
+   "term": "Marangoni effect",
+   "meaning": "The dragging of a liquid's surface towards the place where its surface tension is stronger.",
+   "example": "A camphor crumb darts on water because the surface pulls harder on one side.",
+   "art": "A crumb with arrows showing the stronger side pulling the surface."
+  },
+  {
+   "term": "Viscosity",
+   "meaning": "How strongly a liquid resists flowing. It is the friction between its layers.",
+   "example": "Honey has a high viscosity and water has a low one.",
+   "art": "Honey creeping from a tilted jar beside water running quickly."
+  },
+  {
+   "term": "Friction",
+   "meaning": "The drag that appears when two things rub against each other.",
+   "example": "Your palm gets warm when you rub it on a table because of friction.",
+   "art": "Two hands rubbing together with small heat marks."
+  },
+  {
+   "term": "Temperature",
+   "meaning": "How hot or cold something is.",
+   "example": "Tap-warm water has a higher temperature than water from a fridge.",
+   "art": "A thermometer with a low and a high mark."
+  },
+  {
+   "term": "Gas",
+   "meaning": "A material whose particles are far apart and move freely, with no shape of its own.",
+   "example": "Air is a mixture of gases.",
+   "art": "A few spread-out dots in a box with arrows."
+  },
+  {
+   "term": "Blood vessel",
+   "meaning": "A narrow tube in the body that carries blood.",
+   "example": "The smallest blood vessels are thinner than a hair.",
+   "art": "A branching drawing of narrowing tubes."
+  },
+  {
+   "term": "Lava",
+   "meaning": "Melted rock that flows out of a volcano.",
+   "example": "The thick lava of the Deccan flowed over a huge part of India long ago.",
+   "art": "A volcano with a thick red stream running down."
+  },
+  {
+   "term": "Bacterium",
+   "meaning": "A living being made of one small cell. Many bacteria are helpful and a few cause disease.",
+   "example": "A bacterium swimming in water meets drag as thick as honey is for us.",
+   "art": "A rod-shaped bacterium with a tail."
+  },
+  {
+   "term": "Helium",
+   "meaning": "A very light gas used to fill balloons. When made very cold it becomes a liquid with strange properties.",
+   "example": "A party balloon floats because it is filled with helium.",
+   "art": "A balloon on a string with the word helium."
+  },
+  {
+   "term": "Superfluid",
+   "meaning": "A liquid with no viscosity at all, such as helium cooled close to the coldest possible temperature.",
+   "example": "A superfluid can creep up the side of its own container.",
+   "art": "A cup of liquid with a thin film creeping up and over its wall."
+  },
+  {
+   "term": "Fluidity",
+   "meaning": "How easily something flows. Old Indian science called it dravatva.",
+   "example": "Water has more fluidity than ghee that is not warmed.",
+   "art": "A jug pouring water beside a pot of cool ghee."
+  },
+  {
+   "term": "Pitch",
+   "meaning": "A black, tar-like material that shatters under a hammer and also flows very slowly.",
+   "example": "Pitch used to seal roads and boats can drip out of a funnel over years.",
+   "art": "A black lump with a drop forming slowly beneath it."
+  },
+  {
+   "term": "Mantle",
+   "meaning": "The thick layer of hot rock between the Earth's crust and its core.",
+   "example": "Over millions of years the mantle flows by a few centimetres a year.",
+   "art": "A cut-away Earth with the mantle layer in orange."
+  },
+  {
+   "term": "Lattice",
+   "meaning": "The regular arrangement of atoms in a crystal.",
+   "example": "Ice is a lattice of water molecules.",
+   "art": "A grid of dots in even rows."
+  },
+  {
+   "term": "Froth",
+   "meaning": "A heap of many small bubbles packed together.",
+   "example": "Soap froth in a bowl shows films meeting in threes.",
+   "art": "A bowl of froth with a close-up of three films meeting."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Drop Count: how many drops make one millilitre?",
+   "mins": 35,
+   "days": 1,
+   "question": "A dropper empties 1 millilitre of plain water, of soapy water and of cooking oil. Which liquid gives the most drops, and which the fewest?",
+   "predict": "Before counting, guess which liquid will give the most drops in 1 millilitre and which the fewest. Say why you think so.",
+   "fair_test": "The same dropper, held upright at the same height over the same bowl, is squeezed slowly each time. Each count uses exactly 1 millilitre. Each liquid is counted three times, because one try can be a fluke, and the middle value is used. Only the liquid changes.",
+   "results_table": [
+    "Liquid",
+    "Try 1 (drops)",
+    "Try 2 (drops)",
+    "Try 3 (drops)",
+    "Middle value"
+   ],
+   "materials": [
+    {
+     "item": "a medicine dropper or a small syringe without a needle, with a 1 millilitre mark",
+     "qty": 1,
+     "buy": "b-dropper"
+    },
+    {
+     "item": "three small steel bowls or cups",
+     "qty": 3
+    },
+    {
+     "item": "tap water",
+     "qty": 1
+    },
+    {
+     "item": "cooking oil, about 2 tablespoons",
+     "qty": 1
+    },
+    {
+     "item": "dish-washing liquid, 3 drops, to stir into a bowl of water",
+     "qty": 1
+    },
+    {
+     "item": "a spoon for stirring gently",
+     "qty": 1
+    },
+    {
+     "item": "a bowl or tray to catch the drops",
+     "qty": 1
+    },
+    {
+     "item": "kitchen paper",
+     "qty": 1
+    },
+    {
+     "item": "a pen and the results table",
+     "qty": 1
+    }
+   ],
+   "safety": "Wipe up spilled oil at once, because it makes a floor slippery. Wipe oil with kitchen paper and bin the paper. Taste nothing.",
+   "backup": "If your dropper has no millilitre mark, make your own: count the drops needed to fill a clean bottle cap to a pen line. If you have no dropper, use a clean plastic straw. Mark it with a pen 3 centimetres from the bottom. Dip it to the mark and close the top with a finger. Lift it out. Let drops fall one at a time by lifting your finger a little, and count them until the liquid is gone. Do not compare straw counts with dropper counts. Compare only liquids counted in the same way.",
+   "record": "Fill the table for the three liquids. Circle the middle value for each. Then write one sentence each for what you think, what you saw, and why.",
+   "context": "In this experiment you count drops of three liquids from one dropper. You compare how strongly the liquids pull on themselves, which is called surface tension, without any special equipment.",
+   "setup": [
+    {
+     "art": "Three small steel bowls labelled water, oil and soapy water, with a dropper and a catching bowl on a tray.",
+     "caption": "1. Pour a little of each liquid into its own bowl. Label them."
+    },
+    {
+     "art": "A hand holding a dropper upright over a bowl with a single round drop leaving the tip.",
+     "caption": "2. Draw up exactly 1 millilitre. Hold the dropper upright over a bowl."
+    },
+    {
+     "art": "A tally mark chart with columns for each liquid and three tries.",
+     "caption": "3. Squeeze slowly, count each drop aloud and write the number."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Pour about 2 tablespoons of tap water into bowl A and the same of cooking oil into bowl B. In bowl C put 2 tablespoons of water. Stir in 3 drops of dish-washing liquid very gently, so that no foam forms. Label the bowls. Put the catching bowl and the kitchen paper beside you.",
+     "say": "We have three liquids. Which one do you think will make the most drops in 1 millilitre? Which the fewest?",
+     "kid": "Pour water, oil and soapy water into three bowls. Label them A, B and C.",
+     "adult": false,
+     "parent": "Count the plain water first, then the oil, then the soapy water last. Soap left in a dropper spoils a plain-water count."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Ask for the guess and the reason. Write both at the top of the results table.",
+     "say": "Guess which liquid gives the most drops in 1 millilitre. Why do you think so?",
+     "kid": "Guess which liquid gives the most drops. Write why.",
+     "adult": false,
+     "parent": "Do not explain surface tension yet. Any guess is fine.",
+     "think": "Does a thicker liquid always give bigger drops?"
+    },
+    {
+     "id": "s3",
+     "mins": 5,
+     "do": "Practise once with water. Draw up exactly 1 millilitre. Hold the dropper upright, with your elbow resting on the table. Squeeze very slowly, so that each drop forms and falls on its own. Count the drops aloud as they fall.",
+     "say": "Squeeze slowly. If you squeeze fast the water comes out as a jet and not as drops.",
+     "kid": "Practise squeezing slowly with water. Count each drop.",
+     "adult": false,
+     "parent": "Hold the dropper at the same height each time, about 2 centimetres above the bowl. If the dropper has no mark, use the backup in the materials."
+    },
+    {
+     "id": "s4",
+     "mins": 10,
+     "do": "Count the water three times. Wipe the tip, shake out the dropper, and count the oil three times, drawing up 1 millilitre each time. Write each count in the table.",
+     "say": "Count out loud. How many drops did you get? Is it close to the last time?",
+     "kid": "Count the drops for water, then for oil. Do each three times. Write the numbers.",
+     "adult": false,
+     "parent": "Expected: water about 20 drops for each millilitre and oil about 35 to 50. The exact numbers depend on the tip. Only the comparison counts. If the three counts differ by more than 3, do them again more slowly.",
+     "ask": [
+      {
+       "q": "Which liquid gave more drops, water or oil?",
+       "good": [
+        "Oil gave more drops.",
+        "Oil made smaller drops, so there were more."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "mins": 7,
+     "do": "Draw up soapy water and squirt it out into the catching bowl twice, to rinse the dropper. Count 1 millilitre of soapy water three times. Write the numbers.",
+     "say": "Is the number of drops for soapy water more or fewer than for plain water?",
+     "kid": "Rinse the dropper with the soapy water. Count 1 millilitre of soapy water three times.",
+     "adult": false,
+     "parent": "Count the soapy water last. Soap left in the dropper would change the water count. Expected: roughly 35 to 50, like the oil."
+    },
+    {
+     "id": "s6",
+     "mins": 5,
+     "do": "Circle the middle value for each liquid. Put the liquids in order from the most drops to the fewest. Then write what I think, what I saw and why. Wipe oil with kitchen paper and bin it. Rinse the dropper and bowls with soapy water.",
+     "say": "Which liquid makes the biggest drops? What might that say about how strongly the liquid pulls on itself?",
+     "kid": "Circle the middle values. Put the liquids in order. Write three sentences.",
+     "adult": false,
+     "parent": "A liquid with strong surface tension can hold up a bigger drop before it falls, so the same millilitre gives fewer drops. Say what the test cannot tell us. The drop count does not give an exact number for surface tension. It also depends on the dropper's tip, so counts from different droppers cannot be compared.",
+     "think": "If you had a drop count for honey, would it tell you how fast honey pours?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The Camphor Dance: why does a crumb move and then stop?",
+   "mins": 20,
+   "days": 1,
+   "question": "A tiny crumb of camphor sits on clean water. Why does it dart around, and what happens when a soapy finger touches the water?",
+   "predict": "Guess what the crumb will do on clean water. Then guess what a touch of soap will do. Say why you think so.",
+   "fair_test": "The plate, the water and the size of the crumb stay the same for every try. The only change is whether the water is clean or has a touch of soap. Try the clean water three times with fresh water or a new crumb.",
+   "results_table": [
+    "Try",
+    "What the crumb did on clean water",
+    "What it did after a soapy finger touched the water"
+   ],
+   "materials": [
+    {
+     "item": "a wide, shallow plate or a steel thali, washed well with plain water and no soap",
+     "qty": 1
+    },
+    {
+     "item": "clean tap water, about 1 centimetre deep",
+     "qty": 1
+    },
+    {
+     "item": "a camphor tablet (karpooram), from which a grown-up breaks off a crumb the size of a rice grain",
+     "qty": 1,
+     "buy": "b-camphor"
+    },
+    {
+     "item": "a toothpick or a dry matchstick to place the crumb",
+     "qty": 1
+    },
+    {
+     "item": "a drop of dish-washing liquid on a fingertip",
+     "qty": 1
+    },
+    {
+     "item": "kitchen paper",
+     "qty": 1
+    }
+   ],
+   "safety": "Camphor is not food and is poisonous if eaten. Keep the tablet and the crumb away from the face, the nose and the mouth. Keep every flame, such as a diya or a match, far away from camphor. A grown-up breaks the crumb. Wash hands afterwards. Put the used water down the sink and the crumb in the bin.",
+   "backup": "If the crumb does not move, the plate probably has soap or oil on it. Rinse the plate three times with plain water and try again with fresh water and a smaller crumb. Try a wider plate. Never use a hot plate.",
+   "record": "Draw the path of the crumb for one try. Write what happened after the soapy touch. Write one sentence each for what I think, what I saw, and why.",
+   "context": "In this experiment you watch a camphor crumb dart on water and then stop. You find out that a surface pulls harder where its tension is stronger, and that soap weakens the whole surface.",
+   "setup": [
+    {
+     "art": "A wide steel plate with clean water 1 centimetre deep, resting on a flat table.",
+     "caption": "1. Wash the plate with plain water only. Pour in 1 centimetre of clean water and let it settle."
+    },
+    {
+     "art": "A grown-up placing a tiny white crumb of camphor on the water with a toothpick.",
+     "caption": "2. A grown-up lays a rice-grain crumb on the middle of the water."
+    },
+    {
+     "art": "A soapy fingertip touching the water at the edge of the plate, and the crumb lying still.",
+     "caption": "3. Touch the water at the edge with a soapy finger. See what the crumb does."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Wash the plate with plain water only and rinse it three times, so that no soap is left. Fill it with about 1 centimetre of clean tap water. Wait until the water is still.",
+     "say": "Why do you think the water must be still and the plate free of soap? We will see.",
+     "kid": "Wash the plate with plain water. Fill it with 1 centimetre of water. Wait until it is still.",
+     "adult": false,
+     "parent": "Any trace of soap or oil spoils the test. Do not use a plate that held a greasy food."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Ask for both guesses and the reasons. Write them down.",
+     "say": "What will the crumb do? What will the soap do? Why do you think so?",
+     "kid": "Guess what the crumb will do on water. Guess what soap will do.",
+     "adult": false,
+     "parent": "Do not tell the answer. The surprise is part of the learning."
+    },
+    {
+     "id": "s3",
+     "mins": 6,
+     "do": "A grown-up breaks off a crumb of camphor the size of a rice grain. They lay it gently on the middle of the water with a toothpick. Watch for 2 minutes and draw its path. Do this three times, with fresh water or a new crumb.",
+     "say": "Tell me exactly what you see. Does the crumb move straight or does it dart about?",
+     "kid": "Watch the crumb for 2 minutes. Draw its path.",
+     "adult": true,
+     "parent": "Expected: the crumb should dart and spin about, then slow down as the water fills with camphor. If it stays still, use the backup. Keep every flame away from camphor.",
+     "ask": [
+      {
+       "q": "Which way did the crumb move?",
+       "good": [
+        "In different directions, in sudden darts.",
+        "It kept changing direction."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "mins": 3,
+     "do": "While the crumb is darting, touch the water at the plate's edge with a fingertip that has a drop of dish-washing liquid. See what the crumb does. Try once.",
+     "say": "What happens when the soap touches the water? Was it what you guessed?",
+     "kid": "Touch the edge of the water with a soapy fingertip. Watch the crumb.",
+     "adult": false,
+     "parent": "Expected: the crumb should stop darting, because the soap weakens the whole surface. Wash the plate again afterwards if you want to try again."
+    },
+    {
+     "id": "s5",
+     "mins": 3,
+     "do": "Wash hands with soap. Put the water down the sink and the crumb in the bin. The child writes: what I think, what I saw, and why.",
+     "say": "Say it in three parts: what I thought, what I saw, and why I think it happened.",
+     "kid": "Wash your hands. Write three sentences: what I think, what I saw, and why.",
+     "adult": false,
+     "parent": "Why it happens: camphor slowly dissolves and weakens the surface next to the crumb. The stronger surface farther away pulls harder, so the crumb is tugged one way and then another. Soap weakens the whole surface, so no side pulls harder. Say what the test cannot tell us. We cannot see the surface pull, only its effect, and different camphor tablets behave a little differently.",
+     "think": "Could a beetle on a pond use this trick to escape from a danger?"
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Pull and Flow Pairs: a memory game with 12 pairs",
+   "mins": 25,
+   "players": "1 to 4 players. A parent and a child are enough.",
+   "context": "In this memory game you turn over two cards at a time, looking for something you can see and the reason behind it. The player with the most pairs wins.",
+   "setup": [
+    {
+     "art": "Twenty-four cards laid face down in four rows of six on a table.",
+     "caption": "1. Cut out the 24 cards and shuffle them. Lay them face down in four rows of six."
+    },
+    {
+     "art": "A player turning over two cards, one starting with What you see and one starting with Why.",
+     "caption": "2. On your turn, turn over two cards."
+    },
+    {
+     "art": "A player collecting a matched pair and saying the reason aloud.",
+     "caption": "3. If the two cards fit, say why aloud and keep them."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 cards: 12 What you see and 12 Why",
+     "items": [
+      "What you see: A tiny drop of water on a waxy colocasia leaf is a ball.",
+      "Why: Water clings to itself more than to wax, and surface tension pulls the drop into a ball.",
+      "What you see: A spoonful of water lies flat on a steel plate.",
+      "Why: Water clings to steel strongly, and gravity is strong enough to flatten the larger amount.",
+      "What you see: Bubbles in plain water burst the moment they reach the top.",
+      "Why: Plain water's surface pull is so strong that a thin sheet pulls itself back into drops.",
+      "What you see: Bubbles in soapy water last for a while.",
+      "Why: Soap lowers the surface pull and lets a thin spot draw liquid back in.",
+      "What you see: Three soap films meet along every line in a froth.",
+      "Why: Three equal pulls balance only when the films are 120 degrees apart.",
+      "What you see: One millilitre of cooking oil gives more drops than one millilitre of water.",
+      "Why: Oil's surface tension is weaker, so each drop lets go while it is still small.",
+      "What you see: A camphor crumb darts about on clean water.",
+      "Why: Camphor weakens the surface on one side, so the stronger side pulls the crumb.",
+      "What you see: One touch of soap stops the camphor dance.",
+      "Why: Soap weakens the whole surface, so no part pulls harder than another.",
+      "What you see: Honey creeps out of a tilted jar and water runs.",
+      "Why: Honey has high viscosity, which means strong friction between its layers.",
+      "What you see: Honey in a bowl of tap-warm water pours faster.",
+      "Why: Heat makes the particles jostle, so the layers slide more easily.",
+      "What you see: Warm air is a little harder to push through a narrow tube than cold air.",
+      "Why: In a gas, fast particles carry speed between layers and drag on them harder.",
+      "What you see: A raindrop under one millimetre across falls as a ball.",
+      "Why: Surface tension easily beats the push of the air."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each player, with a tally mark for each pair won",
+     "items": [
+      "Name of each player.",
+      "A tally mark for each pair won.",
+      "Total pairs."
+     ]
+    }
+   ],
+   "rules": [
+    "Cut out all 24 cards. Twelve begin with 'What you see' and twelve begin with 'Why'. Each 'What you see' card has exactly one 'Why' card that explains it.",
+    "Shuffle the cards and lay them face down in four rows of six.",
+    "On your turn, turn over any two cards so that everyone can read them. If one says 'What you see' and the other says 'Why' and the reason really explains what you see, say aloud why, and keep both cards. Then take another turn.",
+    "If the cards do not fit, turn them back face down in the same places. The next player goes.",
+    "If you think a pair fits that the back would not match, say why. If everyone agrees, you may keep it. If the table cannot agree, turn them back.",
+    "The game ends when all the cards are taken. The player with the most pairs wins. If players tie, they share the win.",
+    "Playing alone: try to take all 12 pairs in as few turns as you can, and write down your turns. Try to beat your score."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 24 cards. Sort them into 'What you see' and 'Why' piles. Read two or three of each together. Shuffle all the cards and lay them face down in four rows of six.",
+     "say": "Each card says either something you could see or the reason behind it. Which of these have you seen yourself?",
+     "kid": "Cut out the cards. Read a few. Shuffle and lay them face down.",
+     "adult": false,
+     "parent": "The grown-up cuts if the child is under 8. Keep the cards in an envelope."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play. On each turn, turn over two cards. If they fit, say the reason aloud in your own words and keep them. If not, turn them back. Remember where the cards are.",
+     "say": "Say the reason in your own words before you take the pair. What is pulling on what?",
+     "kid": "Turn two cards. If they fit, say why. Keep the pair.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the same water make a ball on a leaf and lie flat on steel?",
+       "good": [
+        "Water clings to steel more than to wax.",
+        "On wax the water holds to itself, and on steel it spreads."
+       ]
+      }
+     ],
+     "think": "Which pair was hardest to explain in your own words?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Count your pairs. Choose one pair and teach it to someone who did not play.",
+     "say": "Which pair would you pick to explain to a friend? Why?",
+     "kid": "Count your pairs. Choose one to explain to someone else.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does soap stop the camphor crumb?",
+       "good": [
+        "There is no stronger side left to drag the crumb.",
+        "There is no stronger side left to pull."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Froth watch: three films, one angle",
+   "mins": 20,
+   "days": 1,
+   "context": "You make soap froth and look for the place where films meet. You check the angle with a paper template.",
+   "materials": [
+    {
+     "item": "a wide bowl or deep plate",
+     "qty": 1
+    },
+    {
+     "item": "water and dish-washing liquid, 3 drops",
+     "qty": 1
+    },
+    {
+     "item": "a drinking straw",
+     "qty": 1
+    },
+    {
+     "item": "a round piece of paper about 10 centimetres across",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a hand lens or phone zoom",
+     "qty": 1,
+     "buy": "b-lens"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Make froth, look at where films meet, make a paper template of three equal parts, and check the angle."
+    }
+   ],
+   "record": "Draw a patch of froth with the place where three films meet marked. Write what you notice about the angle.",
+   "setup": [
+    {
+     "art": "A bowl with an inch of soapy water and a straw blowing froth into it.",
+     "caption": "1. Put 3 drops of dish-washing liquid in a bowl with 2 centimetres of water. Blow gently through a straw to make froth."
+    },
+    {
+     "art": "A circle of paper folded into three equal parts like a Y with three arms.",
+     "caption": "2. Fold a round paper in half, then fold it into three equal parts so that it makes a Y shape."
+    },
+    {
+     "art": "The paper Y held over froth, with each arm lined up with a film.",
+     "caption": "3. Hold the Y over a place where films meet. Do the arms fit?"
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Pour 2 centimetres of water into the bowl and stir in 3 drops of dish-washing liquid gently. Blow slowly through a straw, ending in the bowl, until you have a heap of froth. Never suck through the straw.",
+     "say": "Look at the froth. Where do the films meet? How many films meet along each line?",
+     "kid": "Blow froth with a straw. Never suck. Find where films meet.",
+     "adult": false,
+     "parent": "Blow out only. The grown-up should check that the child blows rather than sucks."
+    },
+    {
+     "id": "a1s2",
+     "mins": 6,
+     "do": "Look with a hand lens at three places where films meet. Count how many films meet along each line. Draw three of them.",
+     "say": "Are there ever four films? Or two? Tell me what you see.",
+     "kid": "Look at three places where films meet. Count the films.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many films meet along each line?",
+       "good": [
+        "Three.",
+        "Always three, never four."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 8,
+     "do": "Make a paper Y. Fold a round paper in half. Then fold the half into three parts, so that the folds make a Y with three arms of about equal angle. Hold it over a place where films meet. Do the arms line up with the films?",
+     "say": "If three equal pulls meet, what angle would balance them? Does your Y fit?",
+     "kid": "Make a paper Y. Hold it over a place where three films meet.",
+     "adult": false,
+     "parent": "Each angle of the Y is about 120 degrees, a third of a full turn. Rough folding is fine. Real froth films are curved, so look at where the films meet and not at the bubbles' far sides.",
+     "think": "What would happen if four films tried to meet at one line?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "The Honey Slide: cold, cool and warm",
+   "mins": 30,
+   "days": 1,
+   "context": "You time a spoonful of honey sliding down a tilted tray at three temperatures. This shows that heat makes a liquid flow more easily.",
+   "materials": [
+    {
+     "item": "honey, about 3 tablespoons, in a small steel bowl",
+     "qty": 1
+    },
+    {
+     "item": "a steel plate or tray tilted on a book to a gentle slope",
+     "qty": 1
+    },
+    {
+     "item": "a teaspoon",
+     "qty": 1
+    },
+    {
+     "item": "a bowl of tap-warm water, as warm as a bath for a baby and never hot",
+     "qty": 1
+    },
+    {
+     "item": "a phone stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "a ruler and pencil",
+     "qty": 1
+    },
+    {
+     "item": "paper and the results table",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 30,
+     "what": "Chill a little honey in a fridge for 30 minutes, time a spoon of it, then time room-temperature honey, then warmed honey."
+    }
+   ],
+   "record": "Write the three times in a table: cold, room and warm. Work out which was fastest and by how many seconds.",
+   "setup": [
+    {
+     "art": "A small bowl of honey in a fridge shelf and another in a bowl of tap-warm water.",
+     "caption": "1. Cool one portion in a fridge for 30 minutes. Warm another in tap-warm water for 10 minutes."
+    },
+    {
+     "art": "A steel plate tilted on a book with a pencil line 10 centimetres below a spoon of honey.",
+     "caption": "2. Tilt a plate on a book. Mark a start line and a finish line 10 centimetres apart."
+    },
+    {
+     "art": "A stopwatch beside the plate as a spoon of honey slides to the finish line.",
+     "caption": "3. Time how long a spoon of honey takes to travel from the start line to the finish line."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 4,
+     "do": "Put one tablespoon of honey in a small bowl in the fridge. A grown-up pours a second tablespoon into a small bowl and floats the bowl in a bowl of tap-warm water, not hot, for 10 minutes. Leave a third portion on the table.",
+     "say": "We will time honey at three temperatures. Which do you think will be fastest? Why?",
+     "kid": "Put honey in the fridge. Float a second bowl in tap-warm water. Leave a third on the table.",
+     "adult": true,
+     "parent": "Tap-warm water is as warm as the tap gives. Never use hot water or heat the honey on a stove. Do the cold step first, because it needs 30 minutes."
+    },
+    {
+     "id": "a2s2",
+     "mins": 5,
+     "do": "Prop a plate on a book to a gentle tilt. Draw a start line near the top and a finish line 10 centimetres lower. Wipe the plate between tries.",
+     "say": "Why must the plate always have the same tilt and the same lines?",
+     "kid": "Prop a plate on a book. Mark a start line and a finish line.",
+     "adult": false,
+     "parent": "Use the same plate, the same tilt and the same size spoonful for every try."
+    },
+    {
+     "id": "a2s3",
+     "mins": 15,
+     "do": "Put a teaspoon of room-temperature honey on the start line. Start the stopwatch when you let go, and stop when the front edge crosses the finish line. Do it three times. Do the same with cold honey and warm honey. Write the times.",
+     "say": "Tell me what you see before you say why. Which honey is fastest? Which is slowest?",
+     "kid": "Time honey from each temperature. Do each three times.",
+     "adult": false,
+     "parent": "Expected: warm honey should be fastest and cold honey slowest, by a clear gap. Wipe the plate between tries. If the cold honey will not move, stop the clock at 60 seconds and write 60 plus.",
+     "ask": [
+      {
+       "q": "Which honey went fastest?",
+       "good": [
+        "The warm honey.",
+        "The honey that had been warmed in the water."
+       ]
+      },
+      {
+       "q": "Why might warm honey flow more easily?",
+       "good": [
+        "The particles jostle harder and slip past each other.",
+        "Heat makes the layers slide more easily."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s4",
+     "mins": 6,
+     "do": "Work out the difference in seconds between cold and warm honey. Wash the plate and spoon in warm soapy water, and wash hands.",
+     "say": "How many times faster was the warm honey? Why do you think so?",
+     "kid": "Compare your times. Clean up.",
+     "adult": false,
+     "think": "Why do cooks warm honey, ghee or jaggery syrup before they pour it?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Bead, bun or flat: one drop on four surfaces",
+   "mins": 15,
+   "days": 1,
+   "context": "You place the same drop on four surfaces and draw its side view. This shows that how a liquid shapes itself depends on the surface too.",
+   "materials": [
+    {
+     "item": "a dropper or a spoon",
+     "qty": 1,
+     "buy": "b-dropper"
+    },
+    {
+     "item": "a clean steel plate",
+     "qty": 1
+    },
+    {
+     "item": "a piece of waxed paper or a plastic bag",
+     "qty": 1
+    },
+    {
+     "item": "a waxy leaf such as colocasia, rose or any smooth leaf",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of ordinary paper",
+     "qty": 1
+    },
+    {
+     "item": "a drop of dish-washing liquid on a toothpick",
+     "qty": 1
+    },
+    {
+     "item": "pencil and paper",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Put one drop on each surface, draw its side view, then touch one drop with soap."
+    }
+   ],
+   "record": "Draw the side view of one drop on each surface. Write the words ball, bun or flat beside each drawing.",
+   "setup": [
+    {
+     "art": "Four surfaces side by side: a steel plate, plastic, a leaf and paper.",
+     "caption": "1. Lay out four surfaces: a steel plate, waxed paper or plastic, a leaf and plain paper."
+    },
+    {
+     "art": "A single drop on each surface seen from the side, with different shapes.",
+     "caption": "2. Place one drop of water on each surface."
+    },
+    {
+     "art": "A toothpick with soap touching one drop which spreads out.",
+     "caption": "3. Touch one drop on the leaf with soap and watch."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Place one drop of water on each of the four surfaces. Crouch so your eyes are level with the table and look at each drop from the side. Draw what you see.",
+     "say": "What shape is each drop? Is it the same on every surface?",
+     "kid": "Put one drop on each surface. Look from the side. Draw each drop.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "On which surface was the drop most like a ball?",
+       "good": [
+        "On the leaf or the plastic.",
+        "On the waxy surface."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s2",
+     "mins": 5,
+     "do": "Touch the tip of a toothpick with a little dish-washing liquid to the drop on the waxy surface. See what happens to the shape. Then touch the drop on the steel.",
+     "say": "What does the soap do? Why might it do that?",
+     "kid": "Touch the soapy toothpick to a drop on the leaf. Watch the shape.",
+     "adult": false,
+     "parent": "Soap lowers the surface tension, so the drop spreads. This links to why soapy water cleans: it wets surfaces."
+    },
+    {
+     "id": "a3s3",
+     "mins": 5,
+     "do": "Wipe each surface and put the leaf back where you found it. Talk about which surfaces water clings to and which it does not.",
+     "say": "Which surface does water like best? Which does it like least? How can you tell?",
+     "kid": "Wipe the surfaces. Tell someone which surface made the roundest drop.",
+     "adult": false,
+     "think": "How might a plant use a waxy surface in the monsoon?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "A three-day bubble recipe test",
+   "days": 3,
+   "mins": 70,
+   "context": "You make three bubble mixes and time how long a bubble lasts on a wet plate, on two different days.",
+   "materials": [
+    {
+     "item": "three clean jars or bottles with lids",
+     "qty": 3
+    },
+    {
+     "item": "water, dish-washing liquid, sugar, and glycerine from a chemist if you can find it",
+     "qty": 1,
+     "buy": "b-glycerine"
+    },
+    {
+     "item": "a drinking straw",
+     "qty": 1
+    },
+    {
+     "item": "a wet plate",
+     "qty": 1
+    },
+    {
+     "item": "a phone stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Mix three recipes and leave them overnight."
+    },
+    {
+     "day": 2,
+     "mins": 25,
+     "what": "Blow bubbles on a wet plate and time how long each lasts, three times for each mix."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Test again at a different time of day and compare with day 2."
+    }
+   ],
+   "record": "Write the times in a table with three recipes and two days. Circle the longest-lasting mix.",
+   "setup": [
+    {
+     "art": "Three jars labelled A, B and C with water and a little dish-washing liquid in each.",
+     "caption": "1. Day 1: make three mixes. A is soap and water, B adds sugar, C adds glycerine or a little more soap."
+    },
+    {
+     "art": "A child blowing a bubble from a straw onto a wet plate while someone holds a stopwatch.",
+     "caption": "2. Day 2: blow one small bubble onto a wet plate. Start timing."
+    },
+    {
+     "art": "A table of three recipes and two days.",
+     "caption": "3. Day 3: test again and compare."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 25,
+     "do": "Day 1. Put 1 cup of water in each of three jars. In all three, stir in 1 tablespoon of dish-washing liquid gently so that no foam forms. In jar B add 1 teaspoon of sugar and stir until it dissolves. In jar C add 1 teaspoon of glycerine, or if you have none, 1 extra teaspoon of dish-washing liquid. Label and cover the jars. Leave them overnight.",
+     "say": "Which mix do you think will make the longest-lasting bubble? Why?",
+     "kid": "Make three mixes. Label them A, B and C. Leave them overnight.",
+     "adult": false,
+     "parent": "Leave the mixes to rest, because a rested mix usually makes better bubbles. Avoid foam when stirring.",
+     "wait": "Leave the jars overnight"
+    },
+    {
+     "id": "p1s2",
+     "mins": 25,
+     "do": "Day 2. Wet a plate with a little of mix A. Dip a straw in mix A, touch the wet plate, and blow a small bubble about the size of a ping-pong ball. Start the stopwatch and stop it when the bubble bursts. Do this three times for each mix. Never suck.",
+     "say": "Which mix lasts longest? Tell me exactly what you see.",
+     "kid": "Blow bubbles onto a wet plate. Time each one. Do this three times for each mix.",
+     "adult": false,
+     "parent": "Use the same plate, the same straw and the same bubble size each time. The room's air matters too, so test all three mixes together."
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "Day 3. Test the three mixes again, at a different time of day, such as an evening after a day of rain or a dry afternoon. Compare the two days.",
+     "say": "Did the order of the mixes stay the same? Did the times change?",
+     "kid": "Test again at a different time of day. Compare days.",
+     "adult": false,
+     "think": "Why might a bubble last longer on a damp evening than on a dry afternoon?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "The Drop Slide: make a surface that sheds water at a gentle tilt",
+   "mins": 30,
+   "context": "This is a design problem. You use household materials to build a surface where a water drop rolls off at the gentlest tilt you can manage.",
+   "problem": "Build a tilted slide where a drop of water from a dropper rolls off without leaving a trail, at the smallest tilt you can manage. There is more than one good answer.",
+   "constraints": [
+    "Use only paper, cards, plastic bags and household materials. No flame.",
+    "Use the same size drop (one drop from a dropper) for every test.",
+    "Tilt each slide by adding books one at a time. Record how many books it takes before the drop rolls the whole way.",
+    "Test each slide at least three times."
+   ],
+   "materials": [
+    {
+     "item": "a card or stiff paper about 20 centimetres long",
+     "qty": 1
+    },
+    {
+     "item": "a plastic bag, waxed paper or cling film",
+     "qty": 1
+    },
+    {
+     "item": "a wax crayon or a candle stub",
+     "qty": 1
+    },
+    {
+     "item": "a few spoons of flour or talcum powder",
+     "qty": 1
+    },
+    {
+     "item": "a dropper or a spoon",
+     "qty": 1,
+     "buy": "b-dropper"
+    },
+    {
+     "item": "books to tilt the slide",
+     "qty": 5
+    },
+    {
+     "item": "a ruler and a pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A card ramp tilted on two books with a drop of water at the top.",
+     "caption": "1. Prop a card ramp on one book. Put one drop at the top."
+    },
+    {
+     "art": "A ramp covered in plastic with a drop running down it.",
+     "caption": "2. Cover the card with plastic or rub it with wax, and test again."
+    },
+    {
+     "art": "A ramp lightly dusted with flour so a drop rolls as a bead.",
+     "caption": "3. Try a creative fix: dust it very lightly with flour."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 6,
+     "do": "Test a plain card first. Put one drop at the top of a card tilted on one book. Add books one at a time until the drop rolls off. Write how many books it took.",
+     "say": "What do you think will happen to the drop on plain card? Will it roll or soak in?",
+     "kid": "Test a plain card. Count the books needed.",
+     "adult": false,
+     "parent": "Plain card is the baseline. Use the same drop size every time."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Try the usual fixes. Cover the card with a plastic bag, with waxed paper, or rub it hard with a wax crayon. Test each one three times and write the number of books.",
+     "say": "Which surface let the drop roll off at the lowest tilt? Why might it work?",
+     "kid": "Try plastic, waxed paper and a crayon rub. Count the books for each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which fix needed the fewest books?",
+       "good": [
+        "A waxy or plastic surface.",
+        "The surface that water clings to least."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 9,
+     "do": "Try a creative fix. A lotus leaf is waxy and also covered with tiny bumps. Rub the card with crayon, then dust it very lightly with flour or talcum and tip off the extra. Test it. Try other bumpy surfaces such as a crumpled foil sheet.",
+     "say": "Does a bumpy waxy surface help? What does the drop do?",
+     "kid": "Try a waxy surface dusted with flour. Count the books.",
+     "adult": false,
+     "parent": "Flour on wax makes a bumpy, water-repelling surface. The drop may roll like a bead, and it may pick up flour. Both are fine to record."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Compare all the slides. Write which needed the fewest books and say why you think so.",
+     "say": "Which slide is most like a lotus leaf? What makes water roll off a lotus leaf?",
+     "kid": "Compare your slides. Write which was best and why.",
+     "adult": false,
+     "think": "Where would you want a surface that sheds water, and where would you want one that holds it?"
+    }
+   ],
+   "general": [
+    "Cover the card with a plastic bag or waxed paper.",
+    "Rub a wax crayon hard over the card, so that the paper is coated with wax.",
+    "Tilt the slide by a small number of books and test three times."
+   ],
+   "creative": [
+    "Rub the card with wax, then dust it very lightly with flour, so the surface is waxy and bumpy like a lotus leaf.",
+    "Fold a plastic sheet into small ridges and test whether the drop rolls along the ridges.",
+    "Use a tilted gutter of folded plastic so that drops gather into one stream."
+   ],
+   "your_turn": "Invent a surface of your own that sheds water better than ours. Test it three times and write how many books it needed.",
+   "think": "Is the best slide always the one the drop leaves fastest, or does it depend on what you want the drop to do?"
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Why is a particle at a liquid's surface held less well than one inside?",
+   "opts": [
+    "It has fewer neighbours pulling on it",
+    "It is heavier than the others",
+    "It is hotter than the others"
+   ],
+   "a": 0,
+   "why": "A particle inside is pulled from every side. At the surface there are almost no neighbours above, so it is pulled mostly inwards. Weight and heat are not the reason.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A liquid's surface acts like a stretched skin. What is that skin made of?",
+   "opts": [
+    "A thin layer of a different material",
+    "The pull of dust from the air",
+    "The same particles, drawn inward by their neighbours"
+   ],
+   "a": 2,
+   "why": "There is no separate skin. The surface particles are pulled inward by their neighbours, and that pull makes the surface shrink.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A blob of water floats freely inside a spaceship. What shape is it?",
+   "opts": [
+    "A flat pancake",
+    "A ball",
+    "A cube"
+   ],
+   "a": 1,
+   "why": "With no gravity to flatten it, surface tension makes the blob shrink to the shape with the least surface, which is a ball.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why is a big puddle flat but a tiny drop of the same water round?",
+   "opts": [
+    "Puddle water is different water",
+    "Puddles are always warmer",
+    "Gravity wins over surface tension when there is more water"
+   ],
+   "a": 2,
+   "why": "Gravity pulls on the whole amount and grows faster than the surface pull. A tiny drop is held in shape by its surface. A puddle is flattened.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Liquid X gives 40 drops in 1 millilitre. Water gives 20. What follows?",
+   "opts": [
+    "X has weaker surface tension",
+    "X has stronger surface tension",
+    "X is thicker than water"
+   ],
+   "a": 0,
+   "why": "A liquid with weak surface tension lets go of each drop while it is small, so a millilitre makes more drops. Drops measure the pull and say nothing about thickness.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why must every liquid in a drop count be counted with the same dropper?",
+   "opts": [
+    "Droppers get tired after a few tries",
+    "The tip's size changes the size of the drops",
+    "One dropper cannot hold more than one liquid"
+   ],
+   "a": 1,
+   "why": "A wider or narrower tip lets go of bigger or smaller drops. Using one dropper means only the liquid changes.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why can soapy water mend a thin spot in a bubble film, but plain water cannot?",
+   "opts": [
+    "Soap seals holes like glue",
+    "Soap makes the water thick and still",
+    "A thin spot has less soap, so it pulls harder and draws liquid back"
+   ],
+   "a": 2,
+   "why": "Where the film is stretched, the soap is spread out and the surface tension goes up. That spot pulls the liquid in from around it. Plain water has no such mending.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A bubble is blown with a straw in plain water. What happens?",
+   "opts": [
+    "It bursts at once, because a thin sheet pulls back into drops",
+    "It lasts for an hour",
+    "It rises and floats on the surface"
+   ],
+   "a": 0,
+   "why": "Plain water has strong surface tension and no mending. Any thin sheet pulls itself back into drops.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Three equal soap films meet along a line. What is the angle between each pair?",
+   "opts": [
+    "90 degrees",
+    "120 degrees",
+    "60 degrees"
+   ],
+   "a": 1,
+   "why": "Three equal pulls balance only when each pair is 120 degrees apart. That is a third of a full turn.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why do films in froth meet three at a time and not four?",
+   "opts": [
+    "Four films would be too heavy",
+    "Soap can only make three films at once",
+    "Three equal pulls can balance and four arrangements rearrange themselves"
+   ],
+   "a": 2,
+   "why": "Plateau found that froth films meet three at a time at 120 degrees. A line with four films would shift until it became threes.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Honey is described as having high viscosity. What does that tell you?",
+   "opts": [
+    "Its surface tension is high",
+    "Its layers drag strongly on each other",
+    "It is heavier than water"
+   ],
+   "a": 1,
+   "why": "Viscosity is friction between the layers of a liquid as it flows. A high viscosity means that the layers drag on each other strongly.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Two liquids give the same drop count, but one pours far slower. What do the drops tell you?",
+   "opts": [
+    "Nothing about the pouring: drops measure surface tension, not viscosity",
+    "The slower one has weaker surface tension",
+    "The slower one weighs less"
+   ],
+   "a": 0,
+   "why": "Drop counts compare surface pull. How fast a liquid pours depends on viscosity, which is a different property.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A bottle of honey is warmed in tap-warm water. What happens to its viscosity?",
+   "opts": [
+    "It rises, because heat makes the particles cling",
+    "It falls, because the particles jostle and slip past easily",
+    "It stays the same"
+   ],
+   "a": 1,
+   "why": "Heat is the movement of particles. In warmer honey the particles break free of their neighbours more often, so the layers slide more easily.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Air is warmed. How does its viscosity change?",
+   "opts": [
+    "It falls, as it does in liquids",
+    "It does not change",
+    "It rises, because fast particles carry speed between layers"
+   ],
+   "a": 2,
+   "why": "In a gas, particles fly between layers and carry their speed with them. Hotter particles fly faster, and drag on the layers more.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which question about liquids has no agreed answer yet?",
+   "opts": [
+    "Whether we can predict when smooth flow turns to swirls",
+    "Why a drop on a waxy leaf is a ball",
+    "Whether warm honey flows faster than cold"
+   ],
+   "a": 0,
+   "why": "The first two questions have solid answers. Exactly when and how smooth flow turns into swirls is still open.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "Pitch shatters under a hammer but also drips very slowly. What does this say about the word liquid?",
+   "opts": [
+    "Pitch is certainly a liquid",
+    "The line between liquid and solid depends on how long you wait",
+    "Pitch is certainly a solid"
+   ],
+   "a": 1,
+   "why": "For a short time pitch acts as a solid, and for a long time it flows. Scientists use the words to suit the time they care about.",
+   "outcome": 7
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Drops, bubbles and flow (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can explain round drops, bubbles and viscosity in your own words.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A water drop hangs from a tap. What pulls it into a rounded shape?",
+     "opts": [
+      "The tap squeezing it",
+      "Water particles pulling each other inward",
+      "The air only"
+     ],
+     "a": 1,
+     "why": "The particles of the drop attract each other and pull the surface inward. The tap and the air do not shape it that way.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A free drop is round because a ball has the ____ surface for its amount of water.",
+     "a": [
+      "smallest",
+      "least"
+     ],
+     "why": "The pull shrinks the surface as far as it can, and no shape has a smaller surface than a ball.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A big puddle is flat because its water is different from a drop's water.",
+     "a": false,
+     "why": "It is the same water. Gravity matters more as the amount grows, so a big amount lies flat.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A dropper gives 40 drops in 1 millilitre of liquid Z. How many drops would 5 millilitres give, counted the same way?",
+     "a": "200",
+     "why": "40 × 5 = 200 drops.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each thing by whether it is mainly about surface tension or viscosity.",
+     "cats": [
+      "Surface tension",
+      "Viscosity"
+     ],
+     "items": [
+      [
+       "why a drop on a leaf is a ball",
+       "Surface tension"
+      ],
+      [
+       "why syrup is slower than water in a pipe",
+       "Viscosity"
+      ],
+      [
+       "why a soap bubble holds its shape",
+       "Surface tension"
+      ],
+      [
+       "why engine oil is thin for a cold place",
+       "Viscosity"
+      ],
+      [
+       "why a camphor crumb darts about",
+       "Surface tension"
+      ]
+     ],
+     "a": "as given",
+     "why": "Surface tension is about the pull of a liquid's surface. Viscosity is about friction as the liquid flows.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match what you see to what is happening.",
+     "pairs": [
+      [
+       "bubbles in plain water",
+       "burst at once"
+      ],
+      [
+       "bubbles in soapy water",
+       "last and mend thin spots"
+      ],
+      [
+       "camphor on clean water",
+       "darts about"
+      ],
+      [
+       "camphor, then a soapy touch",
+       "stops moving"
+      ]
+     ],
+     "a": "as given",
+     "why": "Plain water pulls back into drops, soap lowers the pull, camphor weakens the surface on one side, and soap weakens it all round.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from runniest to thickest.",
+     "a": [
+      "Water",
+      "Cooking oil",
+      "Warm honey",
+      "Cold honey"
+     ],
+     "why": "Water runs most easily. Cooking oil is thicker. Honey is thicker again, and cold honey is thicker than warm honey.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Why do we use the same dropper for each liquid in a drop count?",
+     "lines": 3,
+     "a": "The tip of the dropper changes the size of every drop. With one dropper, the only thing that changes is the liquid, so the counts can be compared.",
+     "why": "A strong answer says that the tip, and the way of squeezing, must stay the same so that only the liquid changes.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "A particle at the surface of a liquid is different from one inside. Explain using the word neighbours.",
+     "lines": 3,
+     "a": "A particle inside has neighbours on every side and is pulled evenly. A particle at the surface has almost no neighbours above it, so it is pulled inward and the surface shrinks.",
+     "why": "A strong answer says that the surface has fewer neighbours, and that the pull makes the surface smaller.",
+     "outcome": 0
+    },
+    {
+     "t": "draw",
+     "p": "Draw the side view of a spoonful of water on a steel plate and a tiny drop on a waxy leaf.",
+     "a": "A flat low pool on the steel and a round bead on the leaf.",
+     "why": "The pool is flat because gravity and clinging to steel win. The bead is round because water holds to itself on wax.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Is honey a solid or a liquid?",
+     "views": [
+      {
+       "who": "A cook (an imagined view)",
+       "says": "Honey pours, so it is a liquid."
+      },
+      {
+       "who": "A scientist who studies flow (an imagined view)",
+       "says": "Whether we call something a liquid or a solid depends on how long we wait to see it flow."
+      }
+     ],
+     "ask": "Which would you say? Does the answer depend on time?",
+     "a": "Answers vary. A strong answer says that honey flows within minutes, so it is called a liquid. It adds that the words depend on the time we watch.",
+     "why": "Both views are fair. The second says the word depends on time, and the first says what we see in our day.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "How many soap films meet along a line in froth?",
+     "opts": [
+      "Two",
+      "Four",
+      "Three"
+     ],
+     "a": 2,
+     "why": "Plateau found that films meet three at a time at 120 degrees.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "Air becomes thicker to flow through when it is heated.",
+     "a": true,
+     "why": "Hotter gas particles fly faster between layers and carry more speed from one layer to the next, so the viscosity of a gas rises with heat.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which does not belong with the others? Viscosity, thickness, runniness, surface tension.",
+     "a": "Surface tension. The other three are words for how easily a liquid flows.",
+     "why": "Surface tension is about the pull of a surface, while the others are about flow.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why do bubble makers add a little sugar to the mix?",
+     "opts": [
+      "The film dries more slowly, so the bubble lasts longer",
+      "Sugar makes the film heavy so it floats",
+      "Sugar stops soap from working"
+     ],
+     "a": 0,
+     "why": "A little sugar or glycerine slows drying, so the film stays wet longer.",
+     "outcome": 3
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Drop counts, angles and temperature (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet checks that you can use drop counts and angles, and explain how heat changes flow.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A drop count gives 35 drops for liquid A and 22 for liquid B. Which has the weaker surface tension?",
+     "opts": [
+      "B",
+      "A",
+      "They are equal"
+     ],
+     "a": 1,
+     "why": "A gives more drops, so each drop lets go smaller, which means a weaker surface tension.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "The shape with the smallest surface for its volume is a ____.",
+     "a": [
+      "ball",
+      "sphere"
+     ],
+     "why": "This is why a free drop is round.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A falling raindrop is shaped like a tear with a pointed top.",
+     "a": false,
+     "why": "Small drops fall as balls. Larger drops are flattened underneath by the air.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Four soap films meet along one line in a froth. What would happen?",
+     "opts": [
+      "The froth would rearrange itself into threes",
+      "The froth would stay that way",
+      "The bubbles would turn into cubes"
+     ],
+     "a": 0,
+     "why": "Four films cannot balance in a lasting way. The line would shift until films meet three at a time.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these steps of a drop count in order.",
+     "a": [
+      "Draw up exactly 1 millilitre",
+      "Hold the dropper upright over a bowl",
+      "Squeeze slowly and count the drops",
+      "Repeat three times and take the middle value"
+     ],
+     "why": "First measure the amount, then set the dropper, then count. Repeating gives a fair middle value.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each effect to its cause.",
+     "pairs": [
+      [
+       "a round drop",
+       "surface tension"
+      ],
+      [
+       "honey runs slowly",
+       "viscosity"
+      ],
+      [
+       "colours on a bubble",
+       "light reflecting from two faces of the film"
+      ],
+      [
+       "a camphor crumb darting",
+       "uneven surface tension"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each effect has its own cause. Colour comes from light waves meeting, which has nothing to do with viscosity or tension.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A little soap is stirred into water. Predict what happens to the drop count and explain.",
+     "lines": 3,
+     "a": "The drop count should rise, because soap lowers the surface tension, so each drop lets go smaller and there are more drops in a millilitre.",
+     "why": "A strong answer predicts more drops and links it to weaker surface tension.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Explain why engine oil for cold places like Ladakh is made thinner than oil for Chennai.",
+     "lines": 3,
+     "a": "Cold makes oil thicker, so oil that is thicker to start with would hardly flow on a freezing morning. Thinner oil still flows when it is cold.",
+     "why": "A strong answer says that cold raises viscosity, and that the oil must still flow when it is cold.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw three equal bubbles touching in a row and mark the angles where the films meet.",
+     "a": "Three bubbles with films meeting at points, with three angles of about 120 degrees marked at each meeting.",
+     "why": "The angles around a meeting add up to 360 degrees, three of 120 degrees each.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Many books say 'a liquid has no shape of its own.' Should we keep teaching it?",
+     "views": [
+      {
+       "who": "A teacher (an imagined view)",
+       "says": "It is a simple rule that fits a glass of water. Keep it."
+      },
+      {
+       "who": "A scientist (an imagined view)",
+       "says": "It hides the liquid's own pull. Say that a liquid in large amounts takes the shape of its container."
+      }
+     ],
+     "ask": "Which would you choose? What could you add to make it truer?",
+     "a": "Answers vary. A strong answer notes that a small amount of liquid makes its own ball, so the rule needs the words 'when there is a lot'.",
+     "why": "Both views have a reason. The simple rule is easy to say, and the longer one is truer.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Syrup and water are pushed with equal force through the same thin tube. Which flows faster?",
+     "opts": [
+      "Syrup, because its surface pulls more",
+      "They flow equally fast",
+      "Water, because it has lower viscosity"
+     ],
+     "a": 2,
+     "why": "Viscosity is the friction between the layers, and syrup has more of it. It flows slower.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A dropper gives 25 drops in 1 millilitre of liquid L. How many millilitres are 100 drops?",
+     "a": "4",
+     "why": "100 ÷ 25 = 4 millilitres.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Plain water makes lasting bubbles if you blow gently enough.",
+     "a": false,
+     "why": "Plain water cannot mend thin spots, so its bubbles burst at once however gently you blow.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why is honey runnier on a hot Chennai afternoon than on a cold morning in Shimla?",
+     "opts": [
+      "Honey is lighter in Chennai",
+      "Warm honey has lower viscosity",
+      "Honey has more sugar in Chennai"
+     ],
+     "a": 1,
+     "why": "Warm honey has its particles moving more, so its layers slide more easily.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which does not belong? The viscosity of honey, the viscosity of warm oil, the drop count of water, the thickness of syrup.",
+     "a": "The drop count of water, because it measures surface tension. The other three measure how easily a liquid flows.",
+     "why": "Drop counts compare surface tension and not flow.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Surface tension, viscosity and the open questions (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet checks that you can tell the two properties apart and reason about open questions.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "On a waxy leaf a water drop is a ball, and on glass it spreads. Why?",
+     "opts": [
+      "Water holds to itself more than to wax, but clings to glass",
+      "Glass is hotter than wax",
+      "Water is a different liquid on leaves"
+     ],
+     "a": 0,
+     "why": "The shape depends on whether the water clings more to the surface or to itself.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Scientists agree on the exact point where a liquid becomes a solid.",
+     "a": false,
+     "why": "For slow materials such as pitch, the answer depends on how long you wait.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "A small narrowing of a blood vessel matters a lot for blood flow. Explain why.",
+     "lines": 3,
+     "a": "Narrow tubes slow a flow by far more than their width suggests. Halving the width cuts the flow by a large amount, so a small narrowing makes flow much harder.",
+     "why": "A strong answer says that flow falls steeply as a tube narrows.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "Drop size follows surface tension. Water gives 20 drops and liquid L gives 30. What fraction of water's tension has L?",
+     "a": "about two thirds",
+     "why": "20 ÷ 30 is about 0.67, so the liquid has about two thirds of water's surface tension.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Is pitch a solid or a liquid?",
+     "views": [
+      {
+       "who": "A materials scientist (an imagined view)",
+       "says": "It shatters under a hammer, so it is a solid."
+      },
+      {
+       "who": "A chemist who watches funnels (an imagined view)",
+       "says": "It drips out of a funnel over years, so it is a very slow liquid."
+      },
+      {
+       "who": "A physicist (an imagined view)",
+       "says": "The words depend on the time we watch. Pitch is a solid for a day and a liquid for years."
+      }
+     ],
+     "ask": "Which view would you take? What would you test?",
+     "a": "Answers vary. A strong answer gives a reason and says what could be tested, such as watching a lump for a long time.",
+     "why": "Each view describes the same material for a different time. Scientists have not agreed on one dividing line.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Why do bubbles last longer on a damp monsoon evening?",
+     "opts": [
+      "Damp air is heavier",
+      "Soap is stronger when damp",
+      "The film dries more slowly"
+     ],
+     "a": 2,
+     "why": "A bubble ends when its water drains or dries away. Damp air dries it more slowly.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from slowest to fastest to pour.",
+     "a": [
+      "Honey from the fridge",
+      "Honey at room temperature",
+      "Honey in tap-warm water"
+     ],
+     "why": "The colder the honey, the higher its viscosity and the slower it pours.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "A friend says that surface tension is a skin of a different material. How would you correct her, using particles?",
+     "lines": 3,
+     "a": "There is no separate skin. The surface particles are pulled inward by their neighbours, so the surface shrinks like a stretched skin. It is made of the same liquid.",
+     "why": "A strong answer says that the surface is the same liquid, pulled inward by neighbours.",
+     "outcome": 0
+    },
+    {
+     "t": "draw",
+     "p": "Draw a spoonful, a bun-shaped drop and a bead of water on a waxy leaf. Label surface tension and gravity.",
+     "a": "Three shapes from flat to round, with an arrow for gravity pulling down and arrows for surface tension pulling in.",
+     "why": "Gravity wins in the big amount and surface tension wins in the small one.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Which pair is right? Surface tension is:",
+     "opts": [
+      "friction inside a liquid, and viscosity is the pull of its surface",
+      "the pull of its surface, and viscosity is friction inside a liquid",
+      "the same thing as viscosity"
+     ],
+     "a": 1,
+     "why": "Surface tension is a pull along a liquid's surface. Viscosity is friction between its layers as it flows.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "In a gas, heating makes the viscosity ____.",
+     "a": [
+      "rise",
+      "go up",
+      "increase"
+     ],
+     "why": "Fast particles carry more speed from layer to layer, so the layers drag harder.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "Drop counts from a different dropper can be compared directly.",
+     "a": false,
+     "why": "The tip changes the drop size, so a count means something only within one dropper.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Write one question about liquids that nobody can answer yet. Say how a scientist might begin.",
+     "lines": 3,
+     "a": "For example: when does smooth flow turn to swirls? A scientist might watch flows at slowly increasing speeds, or run computer models.",
+     "why": "Any real open question is fine. A strong answer names something that could be measured.",
+     "outcome": 7
+    },
+    {
+     "t": "match",
+     "p": "Match each word to its meaning.",
+     "pairs": [
+      [
+       "Marangoni effect",
+       "the surface is dragged towards the stronger part"
+      ],
+      [
+       "viscosity",
+       "friction inside a flowing liquid"
+      ],
+      [
+       "surface tension",
+       "the pull that shrinks a surface"
+      ],
+      [
+       "Plateau's laws",
+       "three films meet at 120 degrees"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each word names a different idea from the lesson.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Hot oil flows more easily, but heated air gets thicker. What is the difference?",
+     "opts": [
+      "Liquid particles slip free, gas particles carry speed across layers",
+      "Air is a liquid",
+      "Oil is a gas when hot"
+     ],
+     "a": 0,
+     "why": "In a liquid, heat frees particles from their neighbours. In a gas, faster particles carry more speed between layers.",
+     "outcome": 6
+    }
+   ]
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Watch a tap drip. Notice the drop swell, hang for a moment and then fall as a round bead.",
+   "art": "A tap with a swelling drop about to fall."
+  },
+  {
+   "text": "After rain, look at a colocasia, lotus, banana or rose leaf. Notice that some drops sit up as round beads and roll off, and some spread flat.",
+   "art": "A waxy leaf with round beads of rain on it."
+  },
+  {
+   "text": "Blow a bubble from dish-washing liquid. Look at its colours move and swirl before it bursts. Notice where the colours go.",
+   "art": "A soap bubble with bands of colour on its skin."
+  },
+  {
+   "text": "Pour honey from a spoon and notice how it folds into a thick ribbon. Then pour water and notice the difference.",
+   "art": "Honey folding into a ribbon beside water running from a spoon."
+  },
+  {
+   "text": "Look at the froth on filter coffee or on soapy water in a sink. Notice where three bubble walls meet.",
+   "art": "A cup of filter coffee with froth and a close-up of three films meeting."
+  },
+  {
+   "text": "On a cold winter morning, see how coconut oil or ghee has gone thick or white, and how it runs again in a warm kitchen. Notice the change in how it pours.",
+   "art": "A jar of coconut oil, thick on a cold shelf and clear on a warm one."
+  }
+ ],
+ "applications": [
+  "Bubble makers add a little sugar or glycerine to their mix. It slows the drying of the film, so the bubbles last longer.",
+  "Paint makers adjust how thick a paint is, so that it brushes on smoothly and does not drip down the wall.",
+  "Doctors give a soapy lung liquid to babies who are born very early and whose lungs cannot yet make it. It lowers the surface tension in the lungs and helps them open.",
+  "Rainwear, umbrellas and some paints copy a waxy leaf. Their surface makes water stay as beads and roll off.",
+  "Cooks warm honey, jaggery syrup or ghee before pouring. Warming lowers the viscosity, so the liquid pours easily.",
+  "Chemists test liquids with a tool that counts drops, in the same way as the Drop Count in this lesson.",
+  "Dish-washing liquid lowers the surface tension of water, so that water spreads over a greasy plate and gets into small gaps."
+ ],
+ "ask_kids": "Look at one drop of water on a spoon. What shape is it? What do you think is holding it that way?",
+ "jokes": [
+  {
+   "j": "Why did the water drop get top marks in geometry?",
+   "a": "It always came out a perfect sphere."
+  },
+  {
+   "j": "How do you speed up a slow jar of honey?",
+   "a": "Give it a warm bath."
+  },
+  {
+   "j": "What do you call a drop that is good at sport?",
+   "a": "A well-rounded drop."
+  },
+  {
+   "j": "Why do soap films meet in threes and never in fours?",
+   "a": "Four's a crowd, and it soon rearranges itself."
+  },
+  {
+   "j": "Why was the honey joke so slow?",
+   "a": "The punchline had very high viscosity."
+  },
+  {
+   "j": "Why did the plain-water bubble go to the counsellor?",
+   "a": "It kept bursting into drops."
+  },
+  {
+   "j": "What is a bubble's favourite kind of exam?",
+   "a": "One with plenty of film questions."
+  },
+  {
+   "j": "Why did the camphor crumb never finish its dance?",
+   "a": "Somebody kept changing the tension."
+  },
+  {
+   "j": "Why do bubbles never win an argument?",
+   "a": "They are full of hot air and they always burst."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A dropper gives 20 drops in 1 millilitre of plain water and 40 drops in 1 millilitre of soapy water. Find the volume of one drop of each. Then say how the soapy drop compares with the water drop. If the size of a drop is in proportion to surface tension, what does that say about the soapy water's surface tension compared with water's?",
+   "answer": "One water drop is 0.05 millilitres and one soapy drop is 0.025 millilitres. The soapy drop is half the size, so soapy water has about half of water's surface tension.",
+   "explain": "1 ÷ 20 = 0.05 millilitres. 1 ÷ 40 = 0.025 millilitres. 0.025 ÷ 0.05 = 0.5, so the soapy drop is half the size. If drop size follows surface tension, soapy water has about half the tension. This is a rough rule, because the weight of the liquid and the tip also matter.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "how": "e1",
+   "context": "This problem uses the numbers from the Drop Count to turn drop numbers into drop sizes and a comparison.",
+   "why_maths": "Turning 'drops in 1 millilitre' into 'millilitres in one drop' and then into a ratio is the real way chemists compare liquids by counting drops."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.states.L5",
+  "title": "Particles on the Move",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Surface tension and why drops are round",
+   "channel": "Search for a short explainer from a science museum or a university",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see drops, bubbles and a water strider at work.",
+   "check": "Not yet chosen. A parent should preview any video for accuracy against this lesson before use."
+  },
+  {
+   "title": "Soap bubbles and the angles of films",
+   "channel": "Search for a short explainer from a science museum or a university",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see films meeting in threes in froth and in frames dipped in soap.",
+   "check": "Not yet chosen. A parent should preview it."
+  },
+  {
+   "title": "Viscosity: why honey is slow and water is fast",
+   "channel": "Search for a short explainer from a science museum or a university",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see layers of liquid sliding and a comparison of flows.",
+   "check": "Not yet chosen. A parent should preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-dropper",
+   "item": "A medicine dropper or a plastic syringe without a needle, 1 to 5 millilitres",
+   "kind": "tool",
+   "why": "For the Drop Count and the drop shapes. Many homes have one from a syrup bottle. A chemist sells one for about Rs 10 to 30.",
+   "url": "https://www.amazon.in/s?k=medicine+dropper",
+   "used_in": [
+    "e1",
+    "a3",
+    "ch1"
+   ],
+   "plan": "Use a clean plastic straw marked with a pen, as in the experiment's backup."
+  },
+  {
+   "id": "b-camphor",
+   "item": "A camphor tablet (karpooram)",
+   "kind": "material",
+   "why": "For the Camphor Dance. It costs about Rs 10 to 30 for a small packet at a puja shop or grocery shop.",
+   "url": "https://www.amazon.in/s?k=camphor+tablets",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "If you cannot find camphor, watch the froth activity and skip the camphor test."
+  },
+  {
+   "id": "b-lens",
+   "item": "A hand lens, 5 to 10 times",
+   "kind": "tool",
+   "why": "To look at where soap films meet. About Rs 30 to 120 at a stationery or toy shop.",
+   "url": "https://www.amazon.in/s?k=magnifying+glass+kids",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Use the zoom on a phone camera."
+  },
+  {
+   "id": "b-glycerine",
+   "item": "Glycerine, a small bottle",
+   "kind": "material",
+   "why": "A good addition to bubble mix. About Rs 20 to 40 at a chemist.",
+   "url": "https://www.amazon.in/s?k=glycerine",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Leave it out. Use an extra teaspoon of dish-washing liquid instead."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the 24 pair cards and the score sheet",
+   "kind": "printing",
+   "why": "For the memory game. About Rs 2 to 5 a page at a print shop.",
+   "url": "any print or stationery shop",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Write the cards by hand on 24 pieces of paper cut to the same size."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Water in a glass takes the shape of the glass. What shape does a small drop have on its own?",
+   "a": "A round bead, or a ball when it is falling."
+  },
+  {
+   "q": "Water vapour is a gas. What do we call water as a liquid?",
+   "a": "Water, or a liquid. It takes the shape of its container."
+  },
+  {
+   "q": "What happens when you add dish-washing liquid to greasy water?",
+   "a": "The grease breaks up and the water spreads over the plate more easily."
+  },
+  {
+   "q": "Honey is runnier on a warm day. What is heat?",
+   "a": "The movement of the tiny particles in a material."
+  },
+  {
+   "q": "What do the particles of a liquid do?",
+   "a": "They stay close together and slide past each other."
+  },
+  {
+   "q": "Why does a rubber duck float but a steel spoon sinks?",
+   "a": "It depends on how heavy each is for its size."
+  }
+ ],
+ "warm": {
+  "words": [
+   "DROPS",
+   "FILMS",
+   "HONEY",
+   "SOAPY",
+   "FROTH"
+  ],
+  "quiz": [
+   [
+    "A small free drop of water is round.",
+    true,
+    "Surface tension pulls it into the shape with the smallest surface, a ball."
+   ],
+   [
+    "A big puddle is flat because its water is different.",
+    false,
+    "It is the same water. Gravity matters more when there is more water."
+   ],
+   [
+    "Soap lowers the surface tension of water.",
+    true,
+    "This lets soapy water make bubbles that last."
+   ],
+   [
+    "Honey is runnier when it is warm.",
+    true,
+    "Heat lowers the viscosity of a liquid."
+   ],
+   [
+    "Viscosity and surface tension are the same thing.",
+    false,
+    "Surface tension is a surface pull and viscosity is friction inside a liquid."
+   ],
+   [
+    "Three soap films meet along a line in froth.",
+    true,
+    "They meet at 120 degrees."
+   ],
+   [
+    "Plain water makes bubbles that last for hours.",
+    false,
+    "A thin sheet of plain water pulls back into drops at once."
+   ],
+   [
+    "Heated air gets less viscous.",
+    false,
+    "In a gas, heat raises the viscosity."
+   ],
+   [
+    "A camphor crumb darts on clean water.",
+    true,
+    "The surface pulls harder on one side."
+   ],
+   [
+    "Scientists agree on exactly when smooth flow becomes swirls.",
+    false,
+    "This is still an open question."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Water",
+     "Oil",
+     "Honey",
+     "Rock"
+    ],
+    "Rock",
+    "The first three are liquids."
+   ],
+   [
+    [
+     "Bubble",
+     "Drop",
+     "Froth",
+     "Brick"
+    ],
+    "Brick",
+    "The first three are shaped by surface tension."
+   ],
+   [
+    [
+     "Viscosity",
+     "Friction",
+     "Layers",
+     "Crystal"
+    ],
+    "Crystal",
+    "The first three are about how a liquid flows."
+   ],
+   [
+    [
+     "Camphor",
+     "Soap",
+     "Surface",
+     "Wall"
+    ],
+    "Wall",
+    "The first three are in the camphor test."
+   ],
+   [
+    [
+     "Warm honey",
+     "Hot oil",
+     "Cold honey",
+     "Cool water"
+    ],
+    "Cold honey",
+    "The first and second are thinner and runnier. Cold honey is thick."
+   ]
+  ]
+ },
+ "cards_mins": 25,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a1",
+   "a2",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
  }
 }

@@ -3,7 +3,7 @@
  "title": "Current, voltage and resistance: how the push and the path decide the flow, and what happens where a circuit forks",
  "level": 5,
  "summary": {
-  "text": "One bulb sits before a fork in a circuit, and two bulbs sit in the two branches after it. Which bulb glows brightest? And what happens to the others when you unscrew one? In this lesson you build that forked circuit with cells and torch bulbs, and find the rule for current at a junction. You learn Ohm's law, which joins the push of the cells, the flow of charge and the narrowness of the path. Then you follow resistance from a pencil line to power lines across India, and to materials that have no resistance at all.",
+  "text": "One bulb sits before a fork in a circuit, and two bulbs sit in the two branches after it. Which bulb glows brightest, and what happens to the others when you unscrew one? In this lesson you build that forked circuit with cells and torch bulbs, and find the rule for current at a junction. You learn Ohm's law, which joins the push of the cells, the flow of charge and the narrowness of the path. Then you follow resistance from a pencil line to power lines across India, and to materials that have no resistance at all.",
   "art": "Three small torch bulbs on a table joined to two AA cells: one bulb before a fork in the wires and one in each branch, with a child's hand about to unscrew a branch bulb."
  },
  "intro": {
@@ -589,7 +589,7 @@
   ]
  },
  "playtest": {
-  "note": "Only the deep fields are written here. The Fork Test was checked on paper with Ohm's law and typical torch bulbs. A family has not yet tried it for this lesson. It needs two or three AA cells in a holder, three torch bulbs of the same marking (2.5 volts or 3.8 volts, about 0.3 amperes) in holders, and wires. With two cells the branch bulbs may glow only dull orange or not visibly at all. The backup is a third cell, and never more than three. If the branch bulbs still stay dark, shade the bulbs with a cupped hand or do the test in a dim room. Safety: only AA cells are used, a bulb is always in the loop so that no wire can overheat, and the two ends of a cell are never joined by wire or foil alone. LEDs are not used as current meters because they do not follow Ohm's law. No test in this lesson touches the wall supply, a phone, a charger or a power bank. Button cells are not needed at all.",
+  "note": "Only the deep fields are written here. The Fork Test was checked on paper with Ohm's law and typical torch bulbs. A family has not yet tried it for this lesson. It needs two or three AA cells in a holder, three torch bulbs of the same marking (2.5 volts or 3.8 volts, about 0.3 amperes) in holders, and wires. With two cells the branch bulbs may glow only dull orange or not visibly at all. The backup is a third cell, and never more than three. If the branch bulbs still stay dark, shade the bulbs with a cupped hand or do the test in a dim room. Safety: only AA cells are used, a bulb is always in the loop so that no wire can overheat, and the two ends of a cell are never joined by wire or foil alone. LEDs are not used as current meters because they do not follow Ohm's law. No test in this lesson touches the wall supply, a phone, a charger or a power bank. Button cells are not needed at all. The routine parts add a push and path test, draining cups, a label-reading activity, a pencil-lead dimmer, a model house project, a festival-lights challenge and the Ohm Trios card game. All are written on paper and need a family trial.",
   "main_investigation": "The Fork Test: join two AA cells to one bulb (A), then to a fork with one bulb in each branch (B and C), and back to the cells. Guess which bulb is brightest and say why, then compare. Then unscrew bulb C and watch what A and B do, and screw it back. Repeat each step three times and record bright, medium, dim or dark for each bulb. The unknown results: A carries all the current and B and C half each, and removing C should make B brighter and A dimmer.",
   "verify": [
    "The Fork Test with real 2.5 volt and 3.8 volt torch bulbs on two and on three AA cells: that the brightness differences are visible, and that bulb A is not overdriven with three cells.",
@@ -613,10 +613,2357 @@
    "Gurzhi 1963 and the graphene experiments of 2016 and 2017. Subir Sachdev's birthplace and his work on strange metals.",
    "Feynman's sentence about energy in Lectures on Physics, volume 1, chapter 4.",
    "Bhagavad Gita 2.16, Marcus Aurelius Meditations 5.20 and the Cook Ding story in Zhuangzi chapter 3: check each paraphrase against the text.",
-   "The kanmoi, the madai and the neerkatti as described in the story note."
+   "The kanmoi, the madai and the neerkatti as described in the story note.",
+   "The push and path test: one cell with one bulb and two cells with two bulbs in a row look about the same, and one cell with two bulbs in a row is dark or nearly dark, with 2.5 volt and 3.8 volt torch bulbs.",
+   "Draining cups with one, two and three holes of the same size empty in roughly the ratio 1 to one half to one third.",
+   "A 2 millimetre pencil lead dims a torch bulb as the clip slides from 1 to 9 centimetres. If the lead is too good a conductor, no change shows.",
+   "A model house with three branches and paper-clip switches works on two fresh AA cells with 3.8 volt bulbs, and the cells run down faster with all three on.",
+   "Three bulbs on three branches with 3.8 volt bulbs on two cells all glow, and the other two stay lit when one is unscrewed.",
+   "Typical labels: AA cell 1.5 volts, torch bulb 2.5 volts 0.3 amperes or 3.8 volts 0.3 amperes."
   ],
   "flashcard_words": [
-   "current", "charge", "electron", "ampere", "voltage", "volt", "cell", "battery", "resistance", "ohm", "conductor", "graphite", "filament", "scatter", "Ohm's law", "ohmic", "LED", "resistor", "loop", "energy", "junction", "branch", "parallel", "series", "short circuit", "fuse", "power line", "pylon", "ammeter", "voltmeter", "multimeter", "sensor", "thermistor", "membrane", "ion", "nerve cell", "superconductor", "liquid nitrogen", "constant of nature", "model"
+   "current",
+   "charge",
+   "electron",
+   "ampere",
+   "voltage",
+   "volt",
+   "cell",
+   "battery",
+   "resistance",
+   "ohm",
+   "conductor",
+   "graphite",
+   "filament",
+   "scatter",
+   "Ohm's law",
+   "ohmic",
+   "LED",
+   "resistor",
+   "loop",
+   "energy",
+   "junction",
+   "branch",
+   "parallel",
+   "series",
+   "short circuit",
+   "fuse",
+   "power line",
+   "pylon",
+   "ammeter",
+   "voltmeter",
+   "multimeter",
+   "sensor",
+   "thermistor",
+   "membrane",
+   "ion",
+   "nerve cell",
+   "superconductor",
+   "liquid nitrogen",
+   "constant of nature",
+   "model"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Current",
+   "meaning": "The flow of charge, counted as how much charge passes one spot each second.",
+   "example": "The current in a small torch bulb is about 0.3 amperes, a steady stream of charge through the thin wire inside it.",
+   "art": "A wire with dots moving along it and a marked spot where they are counted."
+  },
+  {
+   "term": "Charge",
+   "meaning": "A property of tiny particles that makes them push or pull on each other. It comes in two kinds.",
+   "example": "The electrons that carry current in a wire each carry a tiny negative charge.",
+   "art": "A wire with small dots marked with minus signs."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A very light particle with negative charge. In a metal some electrons can wander between atoms, and they carry the current.",
+   "example": "When a bulb glows in a torch, electrons are drifting through its filament.",
+   "art": "A small dot with a minus sign inside a wire."
+  },
+  {
+   "term": "Ampere",
+   "meaning": "The unit for current. One ampere is about 6.24 million million million electrons passing a point each second.",
+   "example": "A small torch bulb takes about 0.3 amperes, and an electric kettle takes about 8.",
+   "art": "A wire with a counting spot and the number 1 beside it."
+  },
+  {
+   "term": "Voltage",
+   "meaning": "The push on charge between two points. Charge flows only if there is a difference between the two points.",
+   "example": "A cell keeps a difference of 1.5 volts between its two ends, so it can push current round a loop.",
+   "art": "A cell with an arrow showing a push from one end to the other."
+  },
+  {
+   "term": "Volt",
+   "meaning": "The unit for voltage. A volt measures the energy given to each bit of charge.",
+   "example": "An AA cell gives 1.5 volts, and two of them in a row give 3 volts.",
+   "art": "Two AA cells in a row with the number 3 beside them."
+  },
+  {
+   "term": "Cell",
+   "meaning": "A small store of chemicals that keeps a difference of voltage between its two ends. It is what people often call a battery.",
+   "example": "An AA cell from a torch keeps a difference of 1.5 volts between its ends.",
+   "art": "An AA cell with a plus end and a minus end."
+  },
+  {
+   "term": "Battery",
+   "meaning": "Two or more cells joined in a row. In daily speech, one cell is often called a battery too.",
+   "example": "A 9 volt battery holds six small cells in a row inside its case.",
+   "art": "A rectangular battery with six small cells drawn inside."
+  },
+  {
+   "term": "Resistance",
+   "meaning": "How much a path holds the current back. A long, thin path resists more than a short, wide one.",
+   "example": "A thin torch-bulb filament resists much more than the thick wire leading to it.",
+   "art": "A thin pipe and a wide pipe with water flowing in each."
+  },
+  {
+   "term": "Ohm",
+   "meaning": "The unit for resistance. One ohm lets 1 ampere flow when the push is 1 volt.",
+   "example": "A small torch bulb that is glowing has a resistance of about 8 ohms.",
+   "art": "A zigzag line labelled with a number of ohms."
+  },
+  {
+   "term": "Conductor",
+   "meaning": "A material that lets charge move through it easily.",
+   "example": "Copper wire is a conductor, so it carries the current to the bulb with almost no loss.",
+   "art": "A copper wire joining a cell to a bulb."
+  },
+  {
+   "term": "Graphite",
+   "meaning": "A soft, grey form of carbon. It is the dark core of a pencil and it conducts, though it resists much more than metal.",
+   "example": "A pencil line drawn thick on paper is a path of graphite for current.",
+   "art": "A pencil with its dark core drawn in the centre."
+  },
+  {
+   "term": "Filament",
+   "meaning": "The very thin wire inside a torch bulb. It gets so hot when current flows that it glows.",
+   "example": "A torch bulb's filament is thinner than a hair, so it takes most of the loop's push.",
+   "art": "A bulb with a tiny coil of wire inside it."
+  },
+  {
+   "term": "Scatter",
+   "meaning": "To knock off course. In a metal, shaking atoms scatter the moving electrons.",
+   "example": "Electrons in a hot filament are scattered again and again, and that turns their energy into heat and light.",
+   "art": "An electron dot bouncing off shaking atoms in a row."
+  },
+  {
+   "term": "Ohm's law",
+   "meaning": "The rule that the current equals the voltage divided by the resistance, when the resistance stays the same.",
+   "example": "A 3 volt push across 10 ohms makes a current of 0.3 amperes.",
+   "art": "A triangle with V on top, and I and R at the bottom."
+  },
+  {
+   "term": "Ohmic",
+   "meaning": "Obeying Ohm's law: the current rises in step with the voltage because the resistance stays the same.",
+   "example": "A cool copper wire is ohmic. A glowing filament is not, because it resists more when hot.",
+   "art": "A straight line on a graph of current against voltage."
+  },
+  {
+   "term": "LED",
+   "meaning": "A small lamp that lights when current flows through it the right way round. It does not obey Ohm's law.",
+   "example": "The tiny red light on a TV remote or a night lamp is often an LED.",
+   "art": "A small LED with a long leg and a short leg."
+  },
+  {
+   "term": "Resistor",
+   "meaning": "A part made to resist the current by a known amount.",
+   "example": "An LED lamp in a toy has a small resistor beside it to keep the current low.",
+   "art": "A small striped cylinder with a wire at each end."
+  },
+  {
+   "term": "Loop",
+   "meaning": "A closed path round which current can flow from one end of a cell to the other.",
+   "example": "A cell, two wires and a bulb make a loop. Break it anywhere, and the bulb goes dark.",
+   "art": "A cell, a bulb and two wires drawn in a ring."
+  },
+  {
+   "term": "Energy",
+   "meaning": "What lets things move, heat up or glow. We can calculate it and it is never lost, but science has no final answer to what energy is.",
+   "example": "A cell gives energy to the charge it pushes, and the bulb turns it into light and heat.",
+   "art": "A cell with arrows going to a bulb that glows."
+  },
+  {
+   "term": "Junction",
+   "meaning": "A place where a wire splits into two or more paths, or where paths join again.",
+   "example": "In a fork of two bulbs, a junction sits where the wire splits and another where it joins.",
+   "art": "A wire forking into two with a dot at the fork."
+  },
+  {
+   "term": "Branch",
+   "meaning": "One of the paths that start at a junction.",
+   "example": "A circuit with two bulbs side by side has two branches.",
+   "art": "A fork with two lines labelled branch."
+  },
+  {
+   "term": "Parallel",
+   "meaning": "Placed side by side on separate branches, so that each part has the same voltage across it.",
+   "example": "Two bulbs wired in parallel both glow brightly, and one still glows if the other is unscrewed.",
+   "art": "Two bulbs on two lines between the same two points."
+  },
+  {
+   "term": "Series",
+   "meaning": "Placed one after another in a single loop, so that the same current passes through each part.",
+   "example": "Two bulbs in series with one cell each glow dimly, and both go out if one is unscrewed.",
+   "art": "Two bulbs in a row on one loop."
+  },
+  {
+   "term": "Short circuit",
+   "meaning": "A path with almost no resistance across a cell or a supply, so that a huge current flows and things overheat.",
+   "example": "A coin touching both ends of a spare cell in a pocket can make a short circuit.",
+   "art": "A wire joined straight across the two ends of a cell, crossed out."
+  },
+  {
+   "term": "Fuse",
+   "meaning": "A thin wire put in a loop on purpose that melts when the current is too large, and so opens the loop.",
+   "example": "A fuse in a car melts in a short circuit before the wires can overheat.",
+   "art": "A small glass tube with a thin wire inside it."
+  },
+  {
+   "term": "Power line",
+   "meaning": "A long set of wires that carry electricity from a power station towards towns.",
+   "example": "A power line across fields in Tamil Nadu may carry 400,000 volts.",
+   "art": "A row of pylons with wires across a field."
+  },
+  {
+   "term": "Pylon",
+   "meaning": "A tall steel tower that holds a high-voltage power line far above the ground.",
+   "example": "The tall pylons beside a road in Karnataka carry the highest voltages. Street poles carry the lower ones.",
+   "art": "A tall steel tower with wires on long glass discs."
+  },
+  {
+   "term": "Ammeter",
+   "meaning": "A meter that measures current. It is placed in the path so that all the current goes through it.",
+   "example": "An electrician puts an ammeter in the loop to read the current in amperes.",
+   "art": "A round meter with a needle and a scale marked in amperes."
+  },
+  {
+   "term": "Voltmeter",
+   "meaning": "A meter that measures voltage. Its probes touch the two ends of the part being measured.",
+   "example": "A voltmeter on the two ends of a fresh AA cell reads a little above 1.5 volts.",
+   "art": "A meter with two probes touching a cell's ends."
+  },
+  {
+   "term": "Multimeter",
+   "meaning": "One meter that can measure current, voltage and resistance, by turning a dial.",
+   "example": "An electrician turns the dial of a multimeter to volts to test a cell.",
+   "art": "A hand-held meter with a dial and two probes."
+  },
+  {
+   "term": "Sensor",
+   "meaning": "A part that changes a change in the world, such as light or heat, into a change in current.",
+   "example": "A light sensor in a street lamp switches it on when the evening gets dark.",
+   "art": "A small sensor next to a street lamp at dusk."
+  },
+  {
+   "term": "Thermistor",
+   "meaning": "A part whose resistance changes with temperature.",
+   "example": "A digital thermometer measures the resistance of a thermistor and shows it as degrees.",
+   "art": "A tiny bead on two wires inside a thermometer."
+  },
+  {
+   "term": "Membrane",
+   "meaning": "The thin skin around a cell, with gates in it that let some particles through.",
+   "example": "The membrane of a nerve cell keeps a voltage of about 0.07 volts between its inside and its outside.",
+   "art": "A cell drawn with a thin wavy skin and gates in it."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom or molecule that has lost or gained electrons, so that it carries charge.",
+   "example": "Salt in water splits into ions, which is why salty water carries current.",
+   "art": "A salt grain breaking into plus and minus dots in water."
+  },
+  {
+   "term": "Nerve cell",
+   "meaning": "A long cell in a body of an animal that sends signals as brief flows of ions in and out through its skin.",
+   "example": "A nerve cell in your arm sends a signal when you touch something hot.",
+   "art": "A long nerve cell from a fingertip to the spine."
+  },
+  {
+   "term": "Superconductor",
+   "meaning": "A material that has no resistance at all when it is cooled enough.",
+   "example": "A superconducting coil in a hospital MRI scanner can carry current for years with no supply joined.",
+   "art": "A coil of wire with a frost-covered cold jacket."
+  },
+  {
+   "term": "Liquid nitrogen",
+   "meaning": "Nitrogen gas cooled to about 196 degrees below zero Celsius so that it is a liquid. Laboratories use it to cool things.",
+   "example": "Some ceramic superconductors work in liquid nitrogen, which is far cheaper than the liquid helium older ones needed.",
+   "art": "A flask with a white cold mist rising."
+  },
+  {
+   "term": "Constant of nature",
+   "meaning": "A number that is the same everywhere in the world, such as the charge of one electron.",
+   "example": "The charge of one electron is a constant of nature, and it is used to define the ampere.",
+   "art": "A number with a globe behind it."
+  },
+  {
+   "term": "Model",
+   "meaning": "A picture, a drawing or a set of rules that helps us think about something we cannot see.",
+   "example": "A water pipe is a model for a wire. It helps us think, and it goes wrong in places.",
+   "art": "A water pipe drawn beside a wire."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Fork Test: which bulb is brightest, and what happens when one is unscrewed?",
+   "mins": 42,
+   "days": 1,
+   "question": "A circuit has one bulb before a fork and one bulb in each of the two branches. Which of the three bulbs is brightest? What happens to the other two when one branch bulb is unscrewed?",
+   "predict": "Before you build the fork, guess which bulb will be brightest and say why you think so. Then guess what A and B will do when bulb C is unscrewed.",
+   "fair_test": "All three bulbs have the same marking, and the same cells push through all of them. Only one thing changes: bulb C is in or out. Each step is looked at three times, because one look can be a fluke. Each look lasts about 10 seconds so that the cells are not run down. Once, bulb A and bulb B swap places, to check that no bulb is weaker than the others.",
+   "results_table": [
+    "Step",
+    "Look",
+    "Bulb A (before the fork): bright, medium, dim or dark",
+    "Bulb B (branch): bright, medium, dim or dark",
+    "Bulb C (branch): bright, medium, dim or dark"
+   ],
+   "materials": [
+    {
+     "item": "fresh AA cells in one-cell holders, joined in a row",
+     "qty": 2,
+     "buy": "b-aa-holder"
+    },
+    {
+     "item": "three torch bulbs of the same marking, 2.5 volts or 3.8 volts, each in a screw holder",
+     "qty": 3,
+     "buy": "b-bulbs"
+    },
+    {
+     "item": "insulated wires with clips, or wires with bare ends to twist on",
+     "qty": 8,
+     "buy": "b-clip-leads"
+    },
+    {
+     "item": "a dim corner of a room, or a cupped hand to shade the bulbs",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper for the results table",
+     "qty": 1
+    }
+   ],
+   "safety": "Use AA cells only. Keep a bulb in every loop. Never join the two ends of a cell, or of the row of cells, with only a wire or foil. Never use the wall socket, a phone, a charger or a power bank. Keep spare cells and any small button cells away from children under 5.",
+   "record": "Fill in the table for three looks at each step. Then draw the circuit. Write one sentence each for what you think, what you saw and why.",
+   "context": "In this experiment you build a circuit with a fork and watch three identical bulbs. You find out how the current splits at the fork and what happens to the whole circuit when you take one branch away.",
+   "setup": [
+    {
+     "art": "A holder with two AA cells in a row, two clip leads, and a single torch bulb in a holder, forming a loop.",
+     "caption": "1. Test the parts with a loop of two cells and one bulb. Look for a glow."
+    },
+    {
+     "art": "A drawing of a circuit with bulb A, then a fork into bulb B and bulb C, then a join back to the cells.",
+     "caption": "2. Plan the fork. Draw it before you build it."
+    },
+    {
+     "art": "A real circuit on a table with three bulbs in holders, and a child pointing to the junction.",
+     "caption": "3. Build the fork. Check each clip. Put the second cell in last."
+    },
+    {
+     "art": "The same circuit with bulb C unscrewed and its holder empty.",
+     "caption": "4. Unscrew bulb C. Look at A and B."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Check that the three bulbs have the same marking, such as 2.5 V 0.3 A. Screw each bulb into a holder. Put the two cells in a row in their holders but leave one lead loose, so that no loop is made yet. Look at your table.",
+     "say": "Bulbs and cells have numbers printed on them. Why do you think we need three bulbs with the same numbers?",
+     "kid": "Check the three bulbs have the same marking. Do not close the loop yet.",
+     "adult": false,
+     "parent": "A bulb with a different marking would glow differently for a reason that has nothing to do with its place in the circuit. With any doubt, swap the bulbs round later, as in step 4."
+    },
+    {
+     "id": "s2",
+     "mins": 5,
+     "do": "Test the parts. Make a loop of the two cells and bulb A alone, and look for 10 seconds. Then open the loop by taking off one clip. Write bright, medium, dim or dark for bulb A on its own.",
+     "say": "One bulb on its own gives us a reference. How bright is it? We will compare the fork against it.",
+     "kid": "Make a loop with one bulb. Look for 10 seconds. Open the loop.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "What would you see if the loop were broken anywhere?",
+       "good": [
+        "The bulb would go dark.",
+        "Nothing would flow, so there would be no glow."
+       ]
+      }
+     ],
+     "parent": "A grown-up checks every clip before the loop is closed. A bulb is always in the loop. If the bulb does not glow, check that the bulb is screwed in, each clip is on bare metal and the cells face the right way."
+    },
+    {
+     "id": "s3",
+     "mins": 3,
+     "do": "Ask for the prediction and the reason. Write both at the top of the results page. Draw the fork circuit on paper.",
+     "say": "In the fork, A comes first and B and C sit side by side. Which bulb will be brightest? Why do you think so?",
+     "kid": "Guess which bulb is brightest and why. Draw the fork.",
+     "adult": false,
+     "parent": "Do not say who is right. Many people guess that all three will glow the same, or that the first one will be brightest. Either is a good guess to test."
+    },
+    {
+     "id": "s4",
+     "mins": 10,
+     "do": "Build the fork. Clip bulb A's holder to the cells. From A's other terminal, clip one lead to bulb B and a second lead to bulb C. Join the other terminals of B and C to the same lead, and take that lead back to the cells. A grown-up checks every clip. Close the loop. Look for 10 seconds and write each bulb's brightness. Do this three times, opening the loop between looks. Once, swap bulbs A and B and look again.",
+     "say": "We have a fork. Which bulb is brightest? Are B and C the same as each other?",
+     "kid": "Build the fork. A grown-up checks it. Look three times and write what you see.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Which bulb is brightest, and are B and C the same as each other?",
+       "good": [
+        "Bulb A is brightest, and B and C are dimmer and look alike.",
+        "A glows most. B and C glow less and equally."
+       ]
+      }
+     ],
+     "parent": "Work in a dim corner. With two cells and 2.5 volt bulbs, expect A bright, and B and C about equally dull, perhaps barely glowing orange. If B and C look dark, that is a result too. The swap checks that A is not just a stronger bulb. If the brightest bulb moves with the position and not with the bulb, the position matters."
+    },
+    {
+     "id": "s5",
+     "mins": 8,
+     "do": "Unscrew bulb C, and close the loop. Look at A and B for 10 seconds and write each. Screw C back in and look again. Do this three times.",
+     "say": "Bulb C is out. What do A and B do now? Is it what you guessed?",
+     "kid": "Unscrew C. Look at A and B. Screw C back. Do it three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happened to B when C was taken away?",
+       "good": [
+        "B got brighter.",
+        "B glowed more, because it now had more of the flow."
+       ]
+      }
+     ],
+     "parent": "Expect B to look brighter and A a little dimmer. A is brighter than B whether or not C is in, because A always carries all the current. If A hardly changes, try again in a darker corner."
+    },
+    {
+     "id": "s6",
+     "mins": 6,
+     "do": "Write the three sentences: what I think, what I saw, why. Ask your child to explain, with the help of the drawing, why A is brightest and why B changes when C goes.",
+     "say": "Current is a flow of charge. All of it passes through A, and then it splits. If C is not there, what does the flow have to do?",
+     "kid": "Write what you think, saw and why. Use your drawing.",
+     "adult": false,
+     "parent": "Scientists say that all the current goes through A and splits at the fork, so each branch carries half. When C is removed, the cells face a larger total resistance and the total current falls, so A dims. All of the current now goes through B, which makes it brighter. A look at a bulb cannot measure current. It can only compare equal bulbs, and a meter would be needed for numbers.",
+     "think": "If a string of old festival lights goes dark when one bulb is removed, are its bulbs in a fork or in a row?"
+    },
+    {
+     "id": "s7",
+     "mins": 5,
+     "do": "Backup if B and C stay dark. Work in a dim corner, or shade the bulbs with a cupped hand. If you have 3.8 volt bulbs, add a third fresh cell to the row, and no more than three cells. With 2.5 volt bulbs, do not add a third cell, because bulb A would be pushed too hard. Look again and write what you see.",
+     "say": "If we add a cell, the push grows. What do you think B and C will do?",
+     "kid": "Dark? Dim the room. With 3.8 volt bulbs, add a third cell and look again.",
+     "adult": true,
+     "parent": "Never use more than three cells. If a bulb gets hot to touch, open the loop at once. This step is only for the case where the branch bulbs stay dark, so it is counted as extra time."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Push and path: one cell or two, one bulb or two",
+   "mins": 28,
+   "days": 1,
+   "question": "A bulb glows when a cell pushes current through it. If we add a second bulb in a row, and then a second cell, how does the glow change? Is one cell with one bulb the same as two cells with two bulbs?",
+   "predict": "Before you test, guess how the four set-ups will rank from brightest to darkest, and say why you think so. Will two cells with two bulbs be brighter than, the same as or dimmer than one cell with one bulb?",
+   "fair_test": "The same bulbs and the same fresh cells are used each time, in the same dim corner. Only the number of cells and the number of bulbs in the row change. Each set-up is looked at three times for about 10 seconds, because one look can be a fluke.",
+   "results_table": [
+    "Set-up",
+    "Look 1",
+    "Look 2",
+    "Look 3"
+   ],
+   "materials": [
+    {
+     "item": "the same two fresh cells in their holders",
+     "qty": 2,
+     "buy": "b-aa-holder"
+    },
+    {
+     "item": "two bulbs of the same marking in their holders",
+     "qty": 2,
+     "buy": "b-bulbs"
+    },
+    {
+     "item": "five wires with clips",
+     "qty": 5,
+     "buy": "b-clip-leads"
+    },
+    {
+     "item": "a dim corner of a room",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper for the results table",
+     "qty": 1
+    }
+   ],
+   "safety": "Use AA cells only, and keep a bulb in every loop. Do not put a wire or foil straight across a cell or the row of cells. Look at a bulb on two cells for no more than 10 seconds at a time.",
+   "record": "Fill in the table with bright, medium, dim or dark. Then say which two set-ups look the same, and why Ohm's law would say so. Write what you think, what you saw and why.",
+   "context": "In this experiment you change the push and the path in a loop and watch one bulb or two. You find out how the push of the cells and the resistance of the bulbs decide the current, without any meter.",
+   "setup": [
+    {
+     "art": "A single cell in a holder joined to one bulb in a loop.",
+     "caption": "1. Set-up a: one cell and one bulb."
+    },
+    {
+     "art": "Two cells in a row joined to one bulb in a loop.",
+     "caption": "2. Set-up b: two cells and one bulb."
+    },
+    {
+     "art": "One cell joined to two bulbs in a row in one loop.",
+     "caption": "3. Set-up c: one cell and two bulbs in a row."
+    },
+    {
+     "art": "Two cells joined to two bulbs in a row in one loop.",
+     "caption": "4. Set-up d: two cells and two bulbs in a row."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 4,
+     "do": "Look at the four set-ups on the results table. Ask for a ranking from brightest to darkest. Write the guess and the reason.",
+     "say": "We will try four loops. Which will be brightest, and which darkest? Why do you think so?",
+     "kid": "Guess the order of the four set-ups. Write why.",
+     "adult": false,
+     "parent": "Do not say who is right. A good guess uses push and path. More cells push harder. More bulbs in a row make the path harder."
+    },
+    {
+     "id": "e2s2",
+     "mins": 10,
+     "do": "Build set-up a with one cell and bulb 1. Close the loop for 10 seconds, write bright, medium, dim or dark, and open the loop. Do it three times. Then build set-up b with two cells and one bulb. Look for no more than 10 seconds each time.",
+     "say": "What does a second cell do to the glow? What does it add to the loop?",
+     "kid": "Do set-up a, then set-up b. Look three times at each.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "What happened to the glow when the second cell was added?",
+       "good": [
+        "It got brighter.",
+        "The push was bigger, so more current flowed."
+       ]
+      }
+     ],
+     "parent": "A grown-up checks every clip. With a 2.5 volt bulb on two cells, the glow is bright and the bulb is pushed a little hard, so keep each look short. Expect set-up a to be a dull glow and set-up b to be bright."
+    },
+    {
+     "id": "e2s3",
+     "mins": 10,
+     "do": "Build set-up c with one cell and two bulbs in a row. Look three times for 10 seconds. Then build set-up d with two cells and two bulbs in a row. Look three times. Compare set-up d with set-up a.",
+     "say": "Two bulbs in a row make the path harder. What does that do to the glow? What do two cells do?",
+     "kid": "Do set-up c, then set-up d. Look three times at each. Compare d with a.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Why might two cells with two bulbs look like one cell with one bulb?",
+       "good": [
+        "Twice the push and twice the path give the same flow.",
+        "Each bulb gets the same push as one bulb had from one cell."
+       ]
+      }
+     ],
+     "parent": "Expect set-up c to be dark or hardly glowing, and set-up d to look the same as set-up a. Doubling the push and doubling the resistance leaves the current the same, so the glow is the same. The match will not be perfect, because a hotter filament resists more."
+    },
+    {
+     "id": "e2s4",
+     "mins": 4,
+     "do": "Write the three sentences: what I think, what I saw, why. Say which two set-ups matched, and use the words push and path.",
+     "say": "Which two set-ups look the same? What did you double in each?",
+     "kid": "Write what you think, saw and why. Which two set-ups matched?",
+     "adult": false,
+     "parent": "Ohm's law says the current is the push divided by the resistance. In set-up a that is one cell over one bulb, and in set-up d two cells over two bulbs, so the answer is the same. The test cannot give numbers for the current, since a bulb's glow is only a rough sign of it.",
+     "think": "Why would a hotter filament make the match between a and d not perfect?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Two doors, one queue: draining cups for one, two and three holes",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you drain three cups of water through one, two and three holes. You find out how an extra path changes the flow, which is how an extra branch changes the current.",
+   "materials": [
+    {
+     "item": "paper or thin plastic cups, all the same size",
+     "qty": 3
+    },
+    {
+     "item": "a pencil with a sharpened tip, for a grown-up to make the holes",
+     "qty": 1
+    },
+    {
+     "item": "a jug of water and a bowl or a sink",
+     "qty": 1
+    },
+    {
+     "item": "a clock or a phone stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper to write the times",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Make the holes, fill each cup to the same line, and time how long each cup takes to empty."
+    }
+   ],
+   "record": "Write the time each cup took to empty. Work out how many times faster the cup with two holes was than the cup with one hole.",
+   "setup": [
+    {
+     "art": "Three paper cups on a table, with one, two and three holes near the bottom and a pencil line near the top.",
+     "caption": "1. A grown-up makes one, two and three holes of the same size low down in three cups. Draw a line near the top."
+    },
+    {
+     "art": "A child holding a cup over a sink with a thumb over the holes while a parent pours water to the line.",
+     "caption": "2. Hold the cup over the sink. Fill it to the line with a thumb over the holes."
+    },
+    {
+     "art": "A cup draining over a sink and a stopwatch on the counter.",
+     "caption": "3. Take the thumb away and start the clock. Stop it when the cup is empty."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "A grown-up pushes the sharpened tip of a pencil through the side of each cup, about 1 centimetre above the bottom. Twist it to make a round hole. Make one hole in the first cup, two in the second and three in the third. Keep the holes the same size and height. Draw a line around each cup 2 centimetres below the rim.",
+     "say": "Each cup has a different number of exits. Which cup do you think will empty first? How many times faster will the cup with two holes be?",
+     "kid": "A grown-up makes the holes. Draw a line near the top of each cup.",
+     "adult": true,
+     "parent": "Holes of the same size at the same height are the whole test. If one hole is bigger, tape over some of it, or start that cup again."
+    },
+    {
+     "id": "a1s2",
+     "mins": 10,
+     "do": "Hold the first cup over the sink with a thumb over its hole, and fill the cup to the line. Take your thumb away and start the clock. Stop it when the last of the water has run out. Write the time. Do the same for the second and third cups. Then do all three cups a second time.",
+     "say": "Start the clock when the water begins to run. Stop it when the cup is empty. Which cup was fastest?",
+     "kid": "Fill to the line. Thumb off. Time until empty. Do each cup twice.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happened to the time when there were two holes instead of one?",
+       "good": [
+        "It was about half as long.",
+        "The water ran out about twice as fast."
+       ]
+      }
+     ],
+     "parent": "Expect about 30 to 60 seconds for the cup with one hole, about half that for two holes, and about a third for three holes. Your numbers will be different, and the ratios will not be exact, because the water level drops differently."
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Look at your times. Work out how many times faster the two-hole cup was. Ask your child how a fork of two bulbs is like a cup with two holes.",
+     "say": "Each hole is one more way out for the water. What is each branch in a circuit one more way for?",
+     "kid": "Compare the times. A branch is one more way for what?",
+     "adult": false,
+     "parent": "Each branch is one more way for the current to flow. A cup with more holes empties faster, and cells with more branches supply more current. The model fails where the cup's water level falls, because the cells' push stays steady.",
+     "think": "What would be the same in a circuit as a bigger hole instead of a second hole?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Label detective: volts, amperes and ohms on cells and bulbs",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you read the numbers printed on cells and torch bulbs and use them to work out the resistance of a bulb. You find out how volts, amperes and ohms are tied together by one rule.",
+   "materials": [
+    {
+     "item": "an AA cell",
+     "qty": 1
+    },
+    {
+     "item": "a torch bulb with its marking, such as 2.5 V 0.3 A",
+     "qty": 1,
+     "buy": "b-bulbs"
+    },
+    {
+     "item": "a toy, torch or remote control with a battery box, to look at the cells inside",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Read the labels, work out the resistance of the bulb and the voltage of the cells in the toy."
+    }
+   ],
+   "record": "Write what each label says. Show your working for the bulb's resistance and for the voltage of the cells in the toy.",
+   "setup": [
+    {
+     "art": "An AA cell and a torch bulb lying on a page, with the printed numbers circled.",
+     "caption": "1. Find the numbers printed on a cell and on a bulb."
+    },
+    {
+     "art": "A page with the working 2.5 ÷ 0.3 written beside a bulb.",
+     "caption": "2. Work out the bulb's resistance by dividing volts by amperes."
+    },
+    {
+     "art": "A battery box with three cells in a row in a toy.",
+     "caption": "3. Count the cells in a toy and work out the push they give."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "Read the label on an AA cell and on a torch bulb. Write down the voltage on the cell. Write down the volts and amperes on the bulb. Do not open anything or touch any plug.",
+     "say": "Cells and bulbs tell us their numbers. What does the bulb need, and what does the cell give?",
+     "kid": "Read the cell label and the bulb label. Write the numbers.",
+     "adult": false,
+     "parent": "A typical cell says 1.5 V. A typical torch bulb says 2.5 V 0.3 A or 3.8 V 0.3 A. Read only. Do not open a toy or a remote with a screwdriver. Just open the battery cover if it has one."
+    },
+    {
+     "id": "a2s2",
+     "mins": 5,
+     "do": "Divide the bulb's volts by its amperes to find its resistance. For a bulb marked 2.5 V and 0.3 A that is 2.5 ÷ 0.3, which is about 8 ohms. Then work out the current the bulb would take from 3 volts if the resistance stayed the same.",
+     "say": "Volts divided by amperes gives ohms. What is your bulb's resistance? What would 3 volts push through it?",
+     "kid": "Divide volts by amperes. That is the resistance in ohms.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is it a bad idea to push a bulb with a much bigger voltage than its label?",
+       "good": [
+        "The current would be far bigger than it was made for.",
+        "The filament would get too hot and burn out."
+       ]
+      }
+     ],
+     "parent": "3 ÷ 8.3 is about 0.36 amperes. That is more than the 0.3 amperes the bulb was made for. Real bulbs get hotter and resist more, so the current is a little less, but the bulb is still being pushed hard."
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Look at a toy, torch or remote that has a battery box. Count the cells in a row. Multiply by 1.5 volts to find the push they give. Write it down.",
+     "say": "Cells in a row add their pushes. How many volts does this toy get?",
+     "kid": "Count the cells in the toy. Multiply by 1.5 volts.",
+     "adult": false,
+     "parent": "Three cells in a row give 4.5 volts. Two cells give 3 volts. A flat battery in a toy leaves the push too low for its parts.",
+     "think": "Why do some toys need cells in a row, and others cells side by side?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "A pencil-lead dimmer: does a longer path resist more?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity a bulb is joined to cells through a thick pencil lead. You slide a clip along the lead to make the path longer. You find out how a longer path of graphite resists the current more, and the bulb dims.",
+   "materials": [
+    {
+     "item": "a thick pencil lead, 2 millimetres or more, from a clutch pencil, or a very soft pencil (6B) sharpened at both ends",
+     "qty": 1,
+     "buy": "b-lead"
+    },
+    {
+     "item": "two fresh AA cells, each in a one-cell holder",
+     "qty": 2,
+     "buy": "b-aa-holder"
+    },
+    {
+     "item": "one torch bulb with its holder",
+     "qty": 1,
+     "buy": "b-bulbs"
+    },
+    {
+     "item": "three wires with clips",
+     "qty": 3,
+     "buy": "b-clip-leads"
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper",
+     "qty": 1
+    }
+   ],
+   "safety": "Use AA cells only, and keep the bulb in the loop. A pencil lead on its own across the cells would be a short circuit, so never clip it that way.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Join the lead and the bulb in one loop, and slide one clip along the lead to lengths of 1, 3, 6 and 9 centimetres."
+    }
+   ],
+   "record": "Make a table with the length of lead in centimetres and the brightness: bright, medium, dim or dark. Draw a line to show how the glow changes.",
+   "setup": [
+    {
+     "art": "A pencil lead lying on the table with one clip at its end and a second clip 3 centimetres along it.",
+     "caption": "1. Clip one lead to the end of the pencil lead. Clip the second 1 centimetre along."
+    },
+    {
+     "art": "A loop of cells, the bulb in its holder and a pencil lead, drawn in order.",
+     "caption": "2. Join the cells, the bulb and the lead in one loop."
+    },
+    {
+     "art": "The second clip moved 9 centimetres along the lead while the bulb is dimmer.",
+     "caption": "3. Slide the clip along the lead to 3, 6 and 9 centimetres."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Lay the pencil lead on a table. Join one clip to its end. Join the loop in this order: cells, bulb, one clip on the lead's end, and a second clip on the lead. The second clip goes 1 centimetre from the first. A grown-up checks the loop before the cells are joined. Look at the bulb.",
+     "say": "The current must now pass through a short piece of graphite. How bright is the bulb?",
+     "kid": "Join the loop. Clip 1 centimetre apart on the lead. Look at the bulb.",
+     "adult": true,
+     "parent": "The bulb is always in the loop, so nothing can overheat. A pencil lead conducts less well than metal. Expect a bright glow at 1 centimetre. If the bulb does not light at all, the lead is too thin or too hard. Use a softer, thicker lead."
+    },
+    {
+     "id": "a3s2",
+     "mins": 10,
+     "do": "Slide the second clip to 3, 6 and then 9 centimetres from the first. At each place, look at the bulb for 10 seconds and write its brightness. Open the loop between each look. Do the sequence again to check.",
+     "say": "What happens to the bulb as the path of graphite gets longer? Why might that be?",
+     "kid": "Slide the clip to 3, 6 and 9 centimetres. Look at the bulb at each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why did the bulb get dimmer when the lead was longer?",
+       "good": [
+        "A longer path has more resistance.",
+        "The current had less flow because the path held it back more."
+       ]
+      }
+     ],
+     "parent": "Expect the bulb to get dimmer as the length grows, though not to go dark. A longer path doubles the resistance when the length doubles. If the bulb stays about the same, the lead is too good a conductor, and a thinner or harder lead would show more."
+    },
+    {
+     "id": "a3s3",
+     "mins": 5,
+     "do": "Write down the lengths and the brightness. Ask your child what would happen with a lead twice as thick at the same length.",
+     "say": "A thicker lead is like a wider pipe. What do you think it would do to the glow?",
+     "kid": "Write the table. What would a thicker lead do?",
+     "adult": false,
+     "parent": "A lead twice as thick has half the resistance for the same length. This activity cannot tell how many ohms the lead has, only that more length means a dimmer bulb.",
+     "think": "What would you change to make the bulb dim to half its brightness?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "A model house with three rooms on one pair of cells",
+   "days": 4,
+   "mins": 80,
+   "context": "In this project you wire three bulbs, one for each room of a model house, side by side, each with its own paper-clip switch. You find out how a house can switch each room by itself. Then you compare it with a string of bulbs wired in a row.",
+   "materials": [
+    {
+     "item": "a shoebox or a piece of thick card for the house",
+     "qty": 1
+    },
+    {
+     "item": "two fresh AA cells with holders, in a row",
+     "qty": 2,
+     "buy": "b-aa-holder"
+    },
+    {
+     "item": "three matching torch bulbs with holders, 3.8 volts if you can get them",
+     "qty": 3,
+     "buy": "b-bulbs"
+    },
+    {
+     "item": "eight wires with clips",
+     "qty": 8,
+     "buy": "b-clip-leads"
+    },
+    {
+     "item": "paper clips and metal paper fasteners to make three switches",
+     "qty": 3
+    },
+    {
+     "item": "a pencil, paper and a ruler",
+     "qty": 1
+    }
+   ],
+   "safety": "Use AA cells only. Every branch needs a bulb. No wire may run from one end of the cells to the other without a bulb on the way. Keep spare cells away from children under 5.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Draw the house and its circuit. Make three paper-clip switches."
+    },
+    {
+     "day": 2,
+     "mins": 25,
+     "what": "Wire one room with a bulb and a switch. Then add the second room beside it."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Add the third room and test every switch, one at a time and together."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Wire the three bulbs in a row, test, and compare the two wirings."
+    }
+   ],
+   "record": "Draw the circuit for the house. Make a table with eight rows, one for each way of setting the three switches, and write which bulbs glow. Then write what happened when the bulbs were wired in a row.",
+   "setup": [
+    {
+     "art": "A shoebox house with three small rooms, a bulb in each, and a paper-clip switch on its wall.",
+     "caption": "1. Make a house with three rooms and a bulb in each."
+    },
+    {
+     "art": "A circuit drawing with two cells, a pair of wires running along the house and three branches, each with a bulb and a switch.",
+     "caption": "2. Draw the circuit with three branches, each with a bulb and a switch."
+    },
+    {
+     "art": "A paper clip held under two metal paper fasteners on a piece of card, with the clip swung to touch one fastener.",
+     "caption": "3. Make a switch: a paper clip under two paper fasteners."
+    },
+    {
+     "art": "The same three bulbs in a row, with one bulb unscrewed and all dark.",
+     "caption": "4. Rewire the three bulbs in a row and unscrew one."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "Day 1. Draw a house with three rooms on paper. Draw a circuit for it with two cells at one end and two wires that run the length of the house. Draw each room's bulb and switch as a branch between the two wires. Make three switches. Push a metal paper fastener through a card and hook a paper clip under it. Push a second fastener through the card a paper clip's length away. Swing the clip to touch the second fastener to close the switch.",
+     "say": "A house has many rooms. Each room has a light and a switch. Can you draw the circuit so that one switch turns on only one light?",
+     "kid": "Draw the house and the circuit. Make three paper-clip switches.",
+     "adult": true,
+     "parent": "The key idea is three branches between the same two wires. If your child draws the bulbs in a row, ask what would happen when one switch is off, and let them find the problem."
+    },
+    {
+     "id": "p1s2",
+     "mins": 25,
+     "do": "Day 2. Build the first room. Clip the cells to a wire, a bulb and a switch in one loop. Test it. Then add the second room: clip a second bulb and switch as a second branch, beside the first, between the same two wires. A grown-up checks the clips. Close each switch alone, and then both together.",
+     "say": "One room works on its own. Add a second room as a branch. Does one switch still work alone? What happens when both are on?",
+     "kid": "Wire the first room. Add the second room as a branch. Test the switches.",
+     "adult": true,
+     "parent": "Close each switch alone first. Both bulbs should light brightly together, and either alone should still light. Always keep a bulb in every branch. A wire joining the two main wires with no bulb is a short circuit."
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "Day 3. Add the third room as another branch. Test the eight ways of setting three switches and write which bulbs glow for each. Notice if the bulbs look a little dimmer when all three are on.",
+     "say": "With three rooms, how many ways can the switches be set? Is any room affected by the others?",
+     "kid": "Add the third room. Test all eight switch settings. Write which bulbs glow.",
+     "adult": true,
+     "parent": "Each room should be independent. With all three on, the cells supply three times the current of one room. They run down faster, and the bulbs may look slightly dimmer. Keep tests short to save the cells."
+    },
+    {
+     "id": "p1s4",
+     "mins": 15,
+     "do": "Day 4. Take the bulbs out of the branches and wire all three in a row, with one switch in the loop. Test. Then unscrew one bulb and see what the other two do. Write what you notice, and decide which wiring a real house should use.",
+     "say": "Three bulbs in a row share the push. What happens when one is taken out? Why do real houses not wire rooms this way?",
+     "kid": "Wire the bulbs in a row. Unscrew one. Compare with the branch wiring.",
+     "adult": true,
+     "parent": "In a row, each of three bulbs gets a third of the push, so they are dim, and taking one away stops them all. This is how old festival lights behaved. The comparison answers why houses use branches, though a real house has other reasons too, such as the same voltage at every socket.",
+     "think": "Where in your home do you see lights that go out together, and where do you see ones that work alone?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A festival string of three bulbs that keeps shining when one goes out",
+   "mins": 35,
+   "context": "This is a design problem. Old festival lights were wired in a row, and the whole string went dark when one bulb failed. You find a way to wire three bulbs on two AA cells so that the other two keep shining when one is unscrewed.",
+   "problem": "Wire three bulbs on two AA cells so that when you unscrew any one bulb, the other two keep glowing. There is more than one good answer.",
+   "constraints": [
+    "Use only AA cells and torch bulbs, with clip wires.",
+    "A bulb must be in every loop. Never join the two ends of a cell with only a wire.",
+    "Test the string three times with each bulb unscrewed in turn.",
+    "Say which of your bulbs glow brightest, and why."
+   ],
+   "materials": [
+    {
+     "item": "two or three AA cells with holders",
+     "buy": "b-aa-holder"
+    },
+    {
+     "item": "three matching torch bulbs with holders, 3.8 volts if you can get them",
+     "buy": "b-bulbs"
+    },
+    {
+     "item": "wires with clips",
+     "buy": "b-clip-leads"
+    },
+    "paper and a pencil to draw each plan before building it"
+   ],
+   "setup": [
+    {
+     "art": "Three bulbs wired in a row to two cells, with the middle bulb unscrewed and all three dark.",
+     "caption": "1. First wire the bulbs in a row. Unscrew one and see what happens."
+    },
+    {
+     "art": "A drawing of three branches between two wires with a bulb on each branch.",
+     "caption": "2. Draw a plan in which every bulb has its own path."
+    },
+    {
+     "art": "The three-branch wiring with one bulb unscrewed and the other two glowing.",
+     "caption": "3. Build the plan and unscrew each bulb in turn."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Wire the three bulbs in a row with the two cells. A grown-up checks the clips. Look at the glow. Unscrew one bulb and look again. Write what happens.",
+     "say": "Old festival lights went out when one bulb failed. Do your three bulbs in a row do the same? How bright are they?",
+     "kid": "Wire three bulbs in a row. Unscrew one. Write what happens.",
+     "adult": true,
+     "parent": "Expect all three bulbs to be dim, perhaps barely visible, and all to go out when one is removed. That is the problem to solve."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 12,
+     "do": "Draw a plan in which each bulb has its own path from one end of the cells to the other. Build it. Test it three times, each time unscrewing a different bulb. Write down what the other two bulbs do and how bright they are.",
+     "say": "If each bulb had its own path, what would happen when one path is broken? What happens to the other two?",
+     "kid": "Draw a plan with three paths. Build it. Unscrew each bulb.",
+     "adult": true,
+     "parent": "This is three branches side by side, like the model house. The bulbs glow brightly because each has the full push. The cells run down faster, because three branches draw three times the current of one."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try a second idea. For example, wire two bulbs in a row on one branch with the third on its own branch. Test it by unscrewing each bulb in turn. Which bulbs stay lit in each case? Which glow brightest?",
+     "say": "Which bulbs stay lit when you unscrew one? Does every case work as the problem asks?",
+     "kid": "Try a mixed plan. Unscrew each bulb. Which stay lit?",
+     "adult": true,
+     "parent": "A mixed plan solves part of the problem: unscrewing one bulb of the pair puts the other out too, so it does not meet the rule. Let your child find the fault rather than telling them."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Write down the plan that works best and how bright each bulb was. Add one more way to wire three bulbs that you would like to try.",
+     "say": "Which plan met the rule? Which made the brightest bulbs? Which would run the cells down fastest?",
+     "kid": "Write the best plan and why. What would you try next?",
+     "adult": false,
+     "parent": "A good answer connects the brightness to the push across each bulb, and the speed at which the cells run down to the total current."
+    }
+   ],
+   "general": [
+    "Wire every bulb in its own branch between the same two wires. Each has its own path, and so the other two keep glowing when one is removed.",
+    "Keep every bulb on the full push of the cells. A bulb in a row with another gets only half.",
+    "Test each bulb in turn by unscrewing it, so that you know the plan works in all three cases."
+   ],
+   "creative": [
+    "Split the cells into two separate loops. Give one bulb its own loop with its own cell, and put the other two bulbs side by side on the second loop.",
+    "Put a paper-clip switch in each branch so that you can choose which bulbs glow, and compare this with a string that has no choice.",
+    "Choose 3.8 volt bulbs, so that each glows well on 3 volts. See how many branches the cells can feed before the glow fades."
+   ],
+   "your_turn": "Design a string of lights for a festival at home that is safe, bright and keeps going when a bulb fails. How would you decide how many bulbs your cells can light? What would you change if one bulb were much brighter than the others?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Ohm Trios: a card game of volts, amperes and ohms",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "In this card game you collect trios of three cards: one in volts, one in amperes and one in ohms. A trio is complete when the volts equal the amperes times the ohms. Each player lays down trios and says the sum aloud, so you practise Ohm's law.",
+   "setup": [
+    {
+     "art": "A table with 30 cards in a draw pile, five cards in front of each player, and a discard pile.",
+     "caption": "1. Cut out the 30 cards and shuffle them. Deal 5 cards to each player."
+    },
+    {
+     "art": "A player laying three cards in a row on the table: 6 volts, 2 amperes, 3 ohms.",
+     "caption": "2. Lay down a trio when you can, and say the sum aloud."
+    },
+    {
+     "art": "Two players checking a laid trio on paper with a calculation.",
+     "caption": "3. Any player may check a laid trio. A wrong trio goes back to the player's hand."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "30 trio cards",
+     "items": [
+      "2 volts",
+      "1 ampere",
+      "2 ohms",
+      "3 volts",
+      "1 ampere",
+      "3 ohms",
+      "4 volts",
+      "2 amperes",
+      "2 ohms",
+      "6 volts",
+      "2 amperes",
+      "3 ohms",
+      "6 volts",
+      "3 amperes",
+      "2 ohms",
+      "8 volts",
+      "2 amperes",
+      "4 ohms",
+      "9 volts",
+      "3 amperes",
+      "3 ohms",
+      "10 volts",
+      "2 amperes",
+      "5 ohms",
+      "12 volts",
+      "4 amperes",
+      "3 ohms",
+      "12 volts",
+      "3 amperes",
+      "4 ohms"
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a row for each player with a tick for each trio laid",
+     "items": [
+      "Player 1. A tick for each trio laid.",
+      "Player 2. A tick for each trio laid.",
+      "Player 3. A tick for each trio laid.",
+      "Player 4. A tick for each trio laid."
+     ]
+    }
+   ],
+   "rules": [
+    "Every card shows a number of volts, amperes or ohms. A trio is one card of each kind where the volts equal the amperes times the ohms.",
+    "A trio may be made from any three cards that fit, and not only the three that were printed side by side. For example, 6 volts, 3 amperes and 2 ohms fit, and so do 12 volts, 3 amperes and 4 ohms.",
+    "Deal 5 cards to each player. Put the rest face down as the draw pile. Turn the top card face up beside it as the discard pile.",
+    "On your turn, draw one card from the draw pile or take the top card of the discard pile. Then lay down any trios you can, face up, and say each sum aloud, such as 'six volts equals two amperes times three ohms'.",
+    "End your turn by putting one card on the discard pile. You may lay down more than one trio in a turn.",
+    "Any player may check a trio that was just laid by multiplying the amperes by the ohms. If the trio is wrong, its cards go back to the player's hand, and that player takes no more turns until the next round.",
+    "If the draw pile runs out, shuffle the discard pile except its top card, and use it as a new draw pile.",
+    "Each player takes 8 turns. The player with the most trios laid wins. If there is a tie, the tied players each draw a card and the one with the most volts wins, or a new round decides."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 30 cards from the printed sheet. Read ten of them aloud and put them in three piles: volts, amperes and ohms. Then shuffle all 30 together.",
+     "say": "Each card is a volt, an ampere or an ohm. How can three cards make a trio? Which sum shows that the three fit together?",
+     "kid": "Cut out the cards. Sort ten into volts, amperes and ohms.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. The rule used is Ohm's law, which says that the current is the push divided by the resistance. In this game we check it as volts = amperes × ohms."
+    },
+    {
+     "id": "g1s2",
+     "mins": 8,
+     "do": "Play a practice round with all cards face up on the table. Find a trio together. Say the sum aloud: for example, 6 volts equals 2 amperes times 3 ohms.",
+     "say": "With all cards face up, can you find a trio? Show that 2 amperes times 3 ohms really equals 6 volts.",
+     "kid": "Find a trio with all cards face up. Say the sum.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How do you know three cards make a trio?",
+       "good": [
+        "The volts equal the amperes times the ohms.",
+        "Multiply the amperes by the ohms. If it equals the volts, they fit."
+       ]
+      }
+     ],
+     "parent": "Let your child find the first trio. If a child finds a trio by matching the printed number, check it with a multiplication. A trio can be made in more than one way. For example, 12 volts goes with 4 amperes and 3 ohms, or with 3 amperes and 4 ohms."
+    },
+    {
+     "id": "g1s3",
+     "mins": 10,
+     "do": "Play the real game. Each player takes 8 turns, draws and discards, and lays down trios. Check trios by doing the multiplication on paper.",
+     "say": "Say the sum aloud every time you lay a trio. If another player doubts it, check it together.",
+     "kid": "Draw. Lay trios. Say the sums. Discard one card.",
+     "adult": false,
+     "parent": "With 4 players the draw pile is small, so the discard pile will be reshuffled. A wrong trio costs a lot, so there is a reason to check by multiplying before laying cards down."
+    },
+    {
+     "id": "g1s4",
+     "mins": 2,
+     "do": "Count the trios and find the winner. Then ask: which kind of card was hardest to find a partner for, and why?",
+     "say": "Look at the trio 12 volts, 4 amperes and 3 ohms. If the ohms went up to 6 and the volts stayed at 12, what would the amperes be?",
+     "kid": "Count trios. If the ohms double, what happens to the amperes?",
+     "adult": false,
+     "parent": "Doubling the resistance at the same push halves the current. This is Ohm's law in its most useful form.",
+     "think": "If you could change only one card in a trio, which one would you choose to make the current bigger?"
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Current, voltage, resistance and Ohm's law (core)",
+   "tier": "core",
+   "mins": 30,
+   "context": "This sheet asks you to use current, voltage and resistance and the rule that joins them, in plain sums and short explanations.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A river carries 5 litres past a bridge every second. Which electric word is like the 5 litres a second?",
+     "opts": [
+      "Current",
+      "Voltage",
+      "Resistance"
+     ],
+     "a": 0,
+     "why": "Current counts how much charge passes a point each second, as the litres each second count the water. Voltage is the push, and resistance is the narrowness of the path.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A 5 ohm part has 10 volts across it. What current flows?",
+     "opts": [
+      "50 amperes",
+      "0.5 amperes",
+      "2 amperes"
+     ],
+     "a": 2,
+     "why": "Current is volts divided by ohms: 10 ÷ 5 = 2 amperes. If you chose 50, you multiplied. If you chose 0.5, you divided the wrong way round.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Charge can flow between two points that are at the same voltage.",
+     "a": false,
+     "why": "False. Charge flows only when there is a difference of voltage between two points. A bird on one wire has almost no difference between its feet.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "The unit of current is the ____, the unit of voltage is the ____ and the unit of resistance is the ____.",
+     "a": [
+      "ampere",
+      "volt",
+      "ohm"
+     ],
+     "why": "Current is counted in amperes, the push in volts and the resistance in ohms.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each thing by whether it makes a path resist more or less.",
+     "cats": [
+      "Resists more",
+      "Resists less"
+     ],
+     "items": [
+      [
+       "a longer wire",
+       "Resists more"
+      ],
+      [
+       "a thicker wire",
+       "Resists less"
+      ],
+      [
+       "a thinner wire",
+       "Resists more"
+      ],
+      [
+       "a shorter wire",
+       "Resists less"
+      ]
+     ],
+     "a": "as given",
+     "why": "A longer path holds the current back more, and a thicker path leaves more room. Length and thickness work in opposite ways.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each part of a loop to its job.",
+     "pairs": [
+      [
+       "cell",
+       "keeps a difference of voltage between its two ends"
+      ],
+      [
+       "bulb",
+       "turns the energy of the charge into light and heat"
+      ],
+      [
+       "wire",
+       "carries current with very little resistance"
+      ],
+      [
+       "switch",
+       "opens or closes the loop"
+      ]
+     ],
+     "a": "as given",
+     "why": "The cell pushes, the wire carries, the bulb uses the energy and the switch controls the path.",
+     "outcome": 0
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of resistance, from the least to the most. All have the same length and thickness.",
+     "a": [
+      "Copper wire",
+      "Nichrome wire",
+      "Pencil lead",
+      "Dry paper strip"
+     ],
+     "why": "Copper resists very little. Nichrome resists about 60 times more. Pencil lead resists more again, and dry paper hardly conducts at all.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Why does a bulb in a loop with a cell glow, but go dark if you take off one wire?",
+     "lines": 3,
+     "a": "Current flows only in a closed loop. Taking off a wire opens the loop, so the charge cannot go round, and there is no flow through the bulb.",
+     "why": "A strong answer says current needs a closed loop and that an open loop stops the flow everywhere in it.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "A friend says a bigger cell always makes a bulb brighter. Do you agree? What else matters?",
+     "lines": 3,
+     "a": "Not always. The current depends on the push and on the resistance. A cell pushes the bulb, but a very thin or long wire could hold the current back.",
+     "why": "A good answer uses both the push and the resistance: current equals volts divided by ohms.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw a loop with a cell, a bulb and a switch. Mark where the current would be counted by a meter.",
+     "a": "A ring with a cell, a bulb and a switch, and an ammeter drawn in the ring so that all current passes through it.",
+     "why": "An ammeter goes in the path, so that all the current flows through the meter.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "Is a water pipe a good picture of a wire?",
+     "views": [
+      {
+       "who": "A teacher who likes the water picture (an imagined view)",
+       "says": "A pipe has pressure and flow, just like voltage and current. It helps a child to see why a narrow path resists more."
+      },
+      {
+       "who": "A teacher who dislikes the water picture (an imagined view)",
+       "says": "Water has weight and spills from a cut pipe. A cut wire does not spill charge. The picture can mislead."
+      }
+     ],
+     "ask": "Which would you use, and where does the picture fail?",
+     "a": "Answers vary. A strong answer uses the picture for the idea of push and path and names a place where it fails, such as the spilling water.",
+     "why": "A model can help us think and still be wrong in places. Good scientists say where their pictures fail.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A cell is 1.5 volts. Two in a row are joined to a bulb. What is the push on the bulb?",
+     "opts": [
+      "3 volts",
+      "1.5 volts",
+      "0.75 volts"
+     ],
+     "a": 0,
+     "why": "Cells in a row add their pushes: 1.5 + 1.5 = 3 volts.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "A 3 volt push drives 0.3 amperes through a bulb. How many ohms is its resistance?",
+     "a": "10",
+     "why": "Resistance is volts divided by amperes: 3 ÷ 0.3 = 10 ohms.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A wire is cut to half its length. What happens to its resistance?",
+     "opts": [
+      "It doubles",
+      "It halves",
+      "It stays the same"
+     ],
+     "a": 1,
+     "why": "A path half as long gives the charge half as much metal to get through, so the resistance halves.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Name one thing that nobody can yet say about voltage or energy, and what you would ask next.",
+     "lines": 3,
+     "a": "For example, science cannot yet say what energy is. We can calculate it, but we have no final picture. A good next question is what a cell really gives to the charge.",
+     "why": "A good answer names something we use and cannot fully explain, and asks a real question about it.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Forks, junctions and the cell's inside (stretch)",
+   "tier": "stretch",
+   "mins": 35,
+   "context": "This sheet uses the junction rule and Ohm's law on forks. You explain what happens when a path is added or taken away.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "0.6 amperes arrive at a fork with two equal branches. How much flows in each branch?",
+     "opts": [
+      "0.3 amperes",
+      "0.6 amperes",
+      "1.2 amperes"
+     ],
+     "a": 0,
+     "why": "Charge does not pile up at a fork, and it does not vanish. Two equal branches share the flow equally, so each takes half of 0.6.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Electricity takes only the path of least resistance.",
+     "a": false,
+     "why": "False. Current takes every path at once, in amounts that depend on each path's resistance. The easier path gets more, and the harder path still gets some.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Two equal bulbs in two branches replace one bulb. What happens to the current taken from the cells?",
+     "opts": [
+      "It halves",
+      "It stays the same",
+      "It doubles"
+     ],
+     "a": 2,
+     "why": "Each branch carries the same current as the single bulb did, so the cells now supply twice as much. A second path lowers the total resistance.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "Two equal resistances side by side act like one of ____ the size.",
+     "a": [
+      "half"
+     ],
+     "why": "Two equal paths side by side give the charge twice the room, so the combined resistance is half of one.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each situation to what happens.",
+     "pairs": [
+      [
+       "a bulb unscrewed from one branch of a fork",
+       "the total current falls"
+      ],
+      [
+       "a second branch added",
+       "the total current rises"
+      ],
+      [
+       "a short wire across a cell",
+       "a huge current and heat"
+      ],
+      [
+       "an open switch in a loop",
+       "no current anywhere in the loop"
+      ]
+     ],
+     "a": "as given",
+     "why": "Adding paths lowers the total resistance and raises the current. Taking one away does the reverse. A short circuit gives almost no resistance at all.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of the current they carry, from the least to the most, when each is joined across 6 volts.",
+     "a": [
+      "30 ohms",
+      "20 ohms",
+      "10 ohms",
+      "2 ohms"
+     ],
+     "why": "Current is 6 divided by the resistance: 0.2, 0.3, 0.6 and 3 amperes. A smaller resistance carries more current for the same push.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each by whether it is wired in a row (series) or side by side (parallel) in a typical home.",
+     "cats": [
+      "In a row",
+      "Side by side"
+     ],
+     "items": [
+      [
+       "a switch and the lamp it controls",
+       "In a row"
+      ],
+      [
+       "two lamps in two rooms",
+       "Side by side"
+      ],
+      [
+       "a fuse and the appliance it guards",
+       "In a row"
+      ],
+      [
+       "three sockets on one extension board",
+       "Side by side"
+      ]
+     ],
+     "a": "as given",
+     "why": "A switch or fuse must be in the same path as the thing it controls. Lamps and sockets sit on branches, so that each has the full push.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "In the Fork Test, bulb C is unscrewed. Explain why bulb B gets brighter and bulb A gets dimmer.",
+     "lines": 3,
+     "a": "With one branch gone, the total resistance goes up, so the total current falls and A dims. All the current now goes through B, so B carries more than before and glows more.",
+     "why": "A strong answer says the total current falls, that A carries all of it and that B now carries all of it too.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A cell lights a bulb dimly when it is old, but measures 1.4 volts with a meter. Suggest a reason.",
+     "lines": 3,
+     "a": "An old cell has more resistance inside. When the bulb draws current, the cell uses up part of its own push, so the bulb gets less. A meter with almost no current reads the full 1.4 volts.",
+     "why": "A good answer says the cell resists its own current when it is old.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a fork with a 10 ohm bulb and a 20 ohm bulb across 6 volts. Label the current in each branch.",
+     "a": "A fork with 0.6 amperes in the 10 ohm branch and 0.3 amperes in the 20 ohm branch.",
+     "why": "Each branch has the full 6 volts across it, so 6 ÷ 10 = 0.6 and 6 ÷ 20 = 0.3 amperes.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Ohm's law is a law of nature, or only a good description of many things?",
+     "views": [
+      {
+       "who": "A physicist who calls it a law (an imagined view)",
+       "says": "It holds for most metals at steady temperature to a high accuracy, so we can rely on it."
+      },
+      {
+       "who": "A physicist who calls it a good description (an imagined view)",
+       "says": "A filament, an LED and salty water all break it. A law of nature should have no such exceptions."
+      }
+     ],
+     "ask": "How would you describe Ohm's law, and what would you add?",
+     "a": "Answers vary. A strong answer says it works for many materials at steady temperature and fails for some, and says what test would show where it stops.",
+     "why": "This is a question about words as well as science. Good scientists say exactly when a rule holds.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "12 volts drive 0.4 amperes through a heater. How many ohms is the heater?",
+     "a": "30",
+     "why": "Resistance is volts divided by amperes: 12 ÷ 0.4 = 30 ohms.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A wire joined straight across a cell makes a short circuit. Why is it dangerous?",
+     "opts": [
+      "The cell's push becomes zero",
+      "The current is huge and makes heat",
+      "The wire cools the cell"
+     ],
+     "a": 1,
+     "why": "With almost no resistance, the current is far larger than the cell was meant to give. All that energy becomes heat in the wire and the cell.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A voltmeter is placed across the two ends of a part to read the voltage across it.",
+     "a": true,
+     "why": "True. Voltage is a difference between two points, so the meter touches both ends. An ammeter is different: it goes in the path.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Why is every circuit in this lesson built with a bulb in it?",
+     "lines": 3,
+     "a": "The bulb adds resistance, so the current is limited. A loop with only a wire and a cell is a short circuit, and the lit bulb shows that the path is safe.",
+     "why": "A good answer says that a bulb limits the current and prevents a short circuit.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Heat in wires, strange materials and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet uses Ohm's law on harder cases. They are the heat in power lines, materials that break the rule and open questions.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A power line sends the same energy at 10 times the voltage. What happens to the current?",
+     "opts": [
+      "It rises 10 times",
+      "It falls to a tenth",
+      "It stays the same"
+     ],
+     "a": 1,
+     "why": "The same energy needs a tenth of the current if the push is ten times bigger, so the line carries less current.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Doubling the current makes 4 times the heat in a wire. How does the heat change with a tenth of the current?",
+     "opts": [
+      "100 times less",
+      "10 times less",
+      "20 times less"
+     ],
+     "a": 0,
+     "why": "Heat grows with the square of the current. A tenth of the current gives a hundredth of the heat.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Doubling the voltage across a glowing filament exactly doubles the current.",
+     "a": false,
+     "why": "False. The filament gets hotter and resists more, so the current rises by less than double.",
+     "outcome": 6
+    },
+    {
+     "t": "fill",
+     "p": "An LED lets almost no current through below about ____ volts.",
+     "a": [
+      "2"
+     ],
+     "why": "An LED needs a push of about 2 volts before it passes much current, which is why it does not follow Ohm's law.",
+     "outcome": 6
+    },
+    {
+     "t": "sort",
+     "p": "Sort each by whether it obeys Ohm's law closely at a steady temperature.",
+     "cats": [
+      "Obeys closely",
+      "Does not obey"
+     ],
+     "items": [
+      [
+       "a cool copper wire",
+       "Obeys closely"
+      ],
+      [
+       "a glowing bulb filament",
+       "Does not obey"
+      ],
+      [
+       "a light-emitting diode",
+       "Does not obey"
+      ],
+      [
+       "a cool nichrome wire",
+       "Obeys closely"
+      ]
+     ],
+     "a": "as given",
+     "why": "A cool metal wire has a steady resistance. A hot filament and an LED change their resistance as the current changes.",
+     "outcome": 6
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of the current they carry across the same voltage, from the least to the most.",
+     "a": [
+      "a wire 30 centimetres long and thin",
+      "a wire 20 centimetres long and thin",
+      "a wire 20 centimetres long and thick",
+      "a wire 5 centimetres long and thick"
+     ],
+     "why": "A shorter wire and a thicker wire both lower the resistance, so more current flows.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Should we spend money on a superconducting power cable, which loses no energy as heat but must be kept very cold?",
+     "views": [
+      {
+       "who": "An engineer who wants it (an imagined view)",
+       "says": "A line with no loss would save a lot of energy, and the cooling cost may be lower than the heat we lose now."
+      },
+      {
+       "who": "An engineer who does not (an imagined view)",
+       "says": "Cooling a line over hundreds of kilometres costs energy and money, and better high-voltage lines already lose little."
+      }
+     ],
+     "ask": "What would you want to know before you chose?",
+     "a": "Answers vary. A strong answer asks for numbers on cost, energy saved and how long the cable lasts.",
+     "why": "Both views accept that no resistance means no heat. They differ about the total cost, which is a question to be measured.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Three equal lamps are in a row on a 6 volt supply. What is the push across each?",
+     "opts": [
+      "6 volts",
+      "2 volts",
+      "18 volts"
+     ],
+     "a": 1,
+     "why": "Voltages in a loop add up to the supply: 6 ÷ 3 = 2 volts across each equal lamp.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A 12 volt supply drives current through a 20 ohm and a 40 ohm part in a row. How many amperes flow?",
+     "a": "0.2",
+     "why": "The resistances add to 60 ohms in a row, and 12 ÷ 60 = 0.2 amperes.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "A pylon carries 400,000 volts, but a bird on one wire is unharmed. Explain.",
+     "lines": 3,
+     "a": "The bird's two feet are on the same wire, so there is almost no difference of voltage between them. Charge flows between two points with a difference, and there is none across the bird's body.",
+     "why": "A strong answer says voltage is a difference between two points, and that the bird's feet touch only one wire.",
+     "outcome": 0
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Copper, graphite, nichrome, glass.",
+     "a": "Glass, because it is an insulator, and the others are conductors.",
+     "why": "Copper, graphite and nichrome all let current through, though they resist by different amounts. Glass hardly conducts at all.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a graph of current against voltage for a cool wire and for a bulb filament. Say how they differ.",
+     "a": "A straight line from the corner for the wire. A line that bends over, rising more slowly, for the filament.",
+     "why": "A steady resistance gives a straight line. A resistance that grows with heat flattens the curve.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "A cell that reads 1.5 volts on a meter can still light a bulb dimly if it is old.",
+     "a": true,
+     "why": "True. An old cell has more resistance inside. A meter draws almost no current, so it reads the full push. A bulb draws more, and the cell uses up part of its own push.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Write one question about resistance that nobody can yet answer, and say how someone could start to test it.",
+     "lines": 3,
+     "a": "For example: can any material have no resistance at room temperature and ordinary air pressure? Someone could test new materials, or look for a reason why it cannot be.",
+     "why": "A good answer is a real open question about resistance with an idea for a test.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Is a battery empty of charge when it runs flat? Explain with what you know of cells and energy.",
+     "lines": 3,
+     "a": "No. A used cell has as many electrons as a fresh one. It has less energy to give them. The chemicals have changed, so the cell cannot keep up the difference of voltage.",
+     "why": "A strong answer says the cell holds energy, not a tank of charge.",
+     "outcome": 6
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Which of these tells you how much charge passes a spot in a wire each second?",
+   "opts": [
+    "Voltage",
+    "Current",
+    "Resistance"
+   ],
+   "a": 1,
+   "why": "Current counts the charge passing a spot each second, as the litres each second count a river's flow. Voltage is the push, and resistance is how much the path holds the flow back.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A bird sits on one bare power line and is unharmed. Why?",
+   "opts": [
+    "Almost no voltage lies between its feet",
+    "Its feet are good insulators",
+    "Power lines carry no current"
+   ],
+   "a": 0,
+   "why": "Charge flows only between two points at different voltages. Both feet touch the same wire, so there is hardly any push across the bird.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A 12 ohm part has 6 volts across it. What current flows?",
+   "opts": [
+    "2 amperes",
+    "18 amperes",
+    "0.5 amperes"
+   ],
+   "a": 2,
+   "why": "Current is volts divided by ohms: 6 ÷ 12 = 0.5 amperes. If you chose 2, you divided the ohms by the volts.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "The voltage across a part is doubled, and its resistance stays the same. What happens to the current?",
+   "opts": [
+    "It doubles",
+    "It halves",
+    "It stays the same"
+   ],
+   "a": 0,
+   "why": "Current is the push divided by the resistance. Twice the push over the same resistance gives twice the flow.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Which wire resists the current most?",
+   "opts": [
+    "A short thick copper wire",
+    "A long thick copper wire",
+    "A long thin nichrome wire"
+   ],
+   "a": 2,
+   "why": "Nichrome resists much more than copper, and a long thin path resists more than a short thick one. This wire is the worst in all three ways.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a hot metal wire resist more than a cool one?",
+   "opts": [
+    "Shaking atoms knock more electrons off course",
+    "The electrons run out",
+    "The wire gets thicker"
+   ],
+   "a": 0,
+   "why": "A hotter metal has atoms that shake harder, so they scatter the moving electrons more. If you chose running out, the electrons are all still there.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "0.4 amperes arrive at a fork with two equal branches. How much flows down one branch?",
+   "opts": [
+    "0.4 amperes",
+    "0.2 amperes",
+    "0.8 amperes"
+   ],
+   "a": 1,
+   "why": "Charge does not pile up or vanish at a fork. Two equal branches share the flow, so each takes half of 0.4.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A meter shows 0.5 amperes flowing into a fork and 0.3 amperes in one branch. How much is in the other branch?",
+   "opts": [
+    "0.8 amperes",
+    "0.3 amperes",
+    "0.2 amperes"
+   ],
+   "a": 2,
+   "why": "The branches must carry what goes in: 0.5 − 0.3 = 0.2 amperes. If you chose 0.3, you thought both branches are always equal.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A second equal bulb is added on its own branch beside the first. What happens to the current from the cells?",
+   "opts": [
+    "It doubles",
+    "It halves",
+    "It stays the same"
+   ],
+   "a": 0,
+   "why": "Each branch carries the same current as the first, so the cells supply twice as much. A second path lowers the total resistance.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Two bulbs share the same cells on two branches. Compared with one bulb alone, the cells run down",
+   "opts": [
+    "more slowly",
+    "faster, because more current flows",
+    "at the same rate"
+   ],
+   "a": 1,
+   "why": "More current each second uses up the cell's chemicals sooner, even though each bulb glows as brightly as before.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why is a wire joined straight across the two ends of a cell dangerous?",
+   "opts": [
+    "Almost no resistance, so a huge current heats it",
+    "The cell's push turns round",
+    "The wire cools the cell too fast"
+   ],
+   "a": 0,
+   "why": "A tiny resistance in Ohm's law gives a huge current, and all that energy turns to heat in the wire and cell.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a lit bulb in the loop make the circuit safe?",
+   "opts": [
+    "It stores the charge",
+    "It makes the cell push more weakly",
+    "It adds resistance and limits the current"
+   ],
+   "a": 2,
+   "why": "A bulb's filament resists the current by a good amount, so the flow is far smaller than a short circuit would allow.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these does not obey Ohm's law at a steady temperature?",
+   "opts": [
+    "An LED",
+    "A cool copper wire",
+    "A cool nichrome wire"
+   ],
+   "a": 0,
+   "why": "An LED passes almost no current below about 2 volts and then a great deal more, so its resistance is not steady.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which question can no meter answer?",
+   "opts": [
+    "How many volts a cell gives",
+    "What energy finally is",
+    "How much current a bulb takes"
+   ],
+   "a": 1,
+   "why": "A meter gives numbers for volts, amperes and ohms. It cannot say what energy is, which science has no final answer to.",
+   "outcome": 6
+  }
+ ],
+ "applications": [
+  "Electric heaters, toasters and irons use wire that resists strongly, so that the energy of the current comes out as heat.",
+  "A fuse in a car or a switchboard is a thin wire that melts when the current is too large. A short circuit then cannot overheat the other wires.",
+  "India's main power lines run at 400,000 and 765,000 volts so that less current is needed and less heat is lost in the wire.",
+  "A street lamp that switches on at dusk uses a light-dependent resistor. Its resistance is high in the dark and low in the light.",
+  "A digital kitchen scale and a digital thermometer measure a change in resistance and turn it into a number on the screen.",
+  "Hospital MRI scanners use coils of superconducting wire kept very cold, so that the current flows for years with no resistance."
+ ],
+ "spotted": [
+  {
+   "text": "Look at the printing on a torch bulb or at the back of a torch. Notice the numbers, such as 3.8 V and 0.3 A. These tell you the push the bulb likes and the current it takes.",
+   "art": "A torch bulb held close with its printed numbers visible."
+  },
+  {
+   "text": "Look at a string of festival lights, if your family has one. Notice that a good string keeps glowing when one bulb is out. Ask a grown-up whether it is wired in branches or in a row.",
+   "art": "A string of small lights on a balcony railing, with one bulb dark and the rest glowing."
+  },
+  {
+   "text": "On a long road trip in Tamil Nadu, Karnataka or any state, look at the tall steel pylons that carry power lines across fields. Notice that the insulators are long stacks of discs. The more discs, the higher the voltage.",
+   "art": "A steel pylon with long stacks of glass discs hanging from its arms."
+  },
+  {
+   "text": "Look at the plug of a ceiling fan's regulator or at the thick cable that goes to a big appliance. Notice that the cable for a big appliance is thicker than the cable for a lamp. A thicker wire has less resistance.",
+   "art": "Two cables side by side, a thin lamp cable and a thick appliance cable."
+  },
+  {
+   "text": "Watch an electrician or a street-light worker. Notice that they never touch two different wires at once, and that a bird sits safely on one wire. Voltage is a difference between two points.",
+   "art": "A bird on a single wire between two poles."
+  },
+  {
+   "text": "Feel the thin pencil line drawn on paper. Notice that a long line of graphite is a path for current, and a short thick line is a better path than a long thin one.",
+   "art": "Two pencil lines on a page, one short and thick, one long and thin."
+  }
+ ],
+ "ask_kids": [
+  "Is a pipe a good picture of a wire? Where does the picture work, and where does it fail?",
+  "If the voltage is a difference between two points, what do you think the voltage is at just one point?",
+  "Why do you think festival lights are now wired in branches, and not in a row?",
+  "Where in your home can you find a path that resists the current very little, and one that resists it very much?",
+  "What would happen to a bulb if its filament were thicker? What would you test?",
+  "Nobody can see an electron in a wire. How do we know the current is there?",
+  "Which do you think matters more for the current: a strong cell or a good path? Why?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the electrician bring a ladder to the power station?",
+   "a": "He wanted to reach the high voltage."
+  },
+  {
+   "j": "What did the teacher say to the student who kept guessing 'ohms'?",
+   "a": "'You are resisting the right answer.'"
+  },
+  {
+   "j": "Why was the festival light string no good at keeping a secret?",
+   "a": "When one bulb went out, everybody found out."
+  },
+  {
+   "j": "What is the difference between a cell and a battery in a quiz?",
+   "a": "About two marks, if you say it wrongly."
+  },
+  {
+   "j": "Why did the student say the circuit was a good listener?",
+   "a": "It was always in a loop."
+  },
+  {
+   "j": "How does an electrician stay calm in a short circuit argument?",
+   "a": "She takes the long way round."
+  },
+  {
+   "j": "What did the girl say when her bulb dimmed after she added a second bulb in a row?",
+   "a": "'Now we all have to share.'"
+  },
+  {
+   "j": "Why is a good teacher like a good wire?",
+   "a": "She passes along what she knows with very little resistance."
+  },
+  {
+   "j": "Why did the student bring a pencil to the electricity lesson?",
+   "a": "To draw the lead through."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A torch bulb is marked 3.8 volts and 0.3 amperes. Work out its resistance when it glows. Then find the current if it were joined to 4.5 volts and the resistance did not change.",
+   "answer": "About 12.7 ohms, and about 0.35 amperes.",
+   "explain": "Resistance is volts divided by amperes: 3.8 ÷ 0.3 = 12.7 ohms. Then 4.5 ÷ 12.7 = 0.35 amperes. A real filament gets hotter and resists more, so the true current is a little less.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "e1",
+   "context": "This problem uses the numbers printed on a torch bulb, the same bulbs you used in the Fork Test.",
+   "why_maths": "Dividing volts by amperes turns two printed numbers into the third quantity, resistance. Engineers do this every day to pick parts that fit."
+  },
+  {
+   "problem": "6 volts are across two branches, one of 10 ohms and one of 20 ohms. Find the current in each branch, the total current, and the resistance the two branches act like together.",
+   "answer": "0.6 amperes and 0.3 amperes. The total is 0.9 amperes. Together they act like about 6.7 ohms.",
+   "explain": "6 ÷ 10 = 0.6 and 6 ÷ 20 = 0.3. The total is 0.6 + 0.3 = 0.9 amperes. Together: 6 ÷ 0.9 = 6.7 ohms, which is less than the smaller branch alone.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "e1",
+   "context": "This problem works out how a fork shares the current, the way the Fork Test does with bulbs.",
+   "why_maths": "Currents in branches add up to the total, and the total resistance of branches is always less than the smallest branch. This is the maths behind the Fork Test."
+  },
+  {
+   "problem": "A line wastes 400 units of heat each day when it carries a current at 10,000 volts. The same power is sent at 100,000 volts. How much heat is lost now?",
+   "answer": "4 units.",
+   "explain": "Ten times the voltage needs a tenth of the current for the same power. Heat in the wire grows with the square of the current. A tenth of the current gives one hundredth of the heat, and 400 ÷ 100 = 4.",
+   "math_unit": "math.number-sense.place-value.L5",
+   "context": "This problem shows why power lines use very high voltages.",
+   "why_maths": "The loss in a wire depends on the square of the current, so a small cut in current gives a big cut in loss. That one fact shapes the power grid of every country."
+  },
+  {
+   "problem": "A 12 volt supply drives current through a 20 ohm part and a 40 ohm part in one loop. Find the current, and the volts across each part.",
+   "answer": "0.2 amperes, with 4 volts across the 20 ohm part and 8 volts across the 40 ohm part.",
+   "explain": "The resistances add up to 60 ohms, and 12 ÷ 60 = 0.2 amperes. Then 0.2 × 20 = 4 volts and 0.2 × 40 = 8 volts. The shares add to 12 volts.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem splits the push of the cells across two parts in a row.",
+   "why_maths": "Volts across parts in a loop always add up to the supply, and the larger resistance takes the larger share. This is Kirchhoff's loop rule in numbers."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.electricity.L5",
+  "title": "Plus, Minus and the Push Between",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Ohm's law: voltage, current and resistance",
+   "channel": "to be found",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see Ohm's law explained with a water model and a simple circuit, and to see where the model works.",
+   "check": "Find a short explainer that agrees with the lesson's wording and does not use mains electricity. Check that the model is not presented as the truth."
+  },
+  {
+   "title": "Series and parallel circuits with bulbs",
+   "channel": "to be found",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To watch bulbs in a row and in branches, and to see what happens when one bulb is unscrewed.",
+   "check": "Find a clear demonstration with cells and torch bulbs only. Check it does not use mains power."
+  },
+  {
+   "title": "What is a superconductor?",
+   "channel": "to be found",
+   "mins": 10,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a superconductor lose all its resistance when cold, and to hear what scientists still do not know.",
+   "check": "Find an explainer that says clearly that room-temperature superconductors have not been confirmed. Check every claim and date against the lesson."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-aa-holder",
+   "item": "AA cells and one-cell holders (3 holders)",
+   "kind": "tool",
+   "why": "Used in the Fork Test, in the push and path test, in the pencil-lead dimmer and in the model house. About ₹10 to ₹15 for a holder and ₹10 to ₹20 for each fresh cell. Two cells in a row can also be clipped between wires.",
+   "url": "https://www.amazon.in/s?k=AA+battery+holder+single",
+   "used_in": [
+    "e1",
+    "e2",
+    "a3",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Buy three holders so that you can run one, two or three cells in a row. Always use fresh cells."
+  },
+  {
+   "id": "b-bulbs",
+   "item": "Torch bulbs in screw holders: 3 or more of the same marking (3.8 volts, 0.3 amperes if you can get them)",
+   "kind": "tool",
+   "why": "The bulbs show the current. About ₹5 to ₹10 for each bulb and ₹10 for each holder. Bulbs of 2.5 volts also work for two cells but are pushed harder.",
+   "url": "https://www.amazon.in/s?k=torch+bulb+holder+3.8v",
+   "used_in": [
+    "e1",
+    "e2",
+    "a2",
+    "a3",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Buy five bulbs in case one is a different brand or burns out. An old torch can give a bulb for the label detective."
+  },
+  {
+   "id": "b-clip-leads",
+   "item": "Insulated wires with crocodile clips, 10 or more",
+   "kind": "tool",
+   "why": "These join the parts without twisting. About ₹50 to ₹150 for a set. Plain insulated wire with the ends stripped by a grown-up and twisted on also works.",
+   "url": "https://www.amazon.in/s?k=crocodile+clip+leads",
+   "used_in": [
+    "e1",
+    "e2",
+    "a3",
+    "p1",
+    "ch1"
+   ],
+   "plan": "A set of 10 is enough for every circuit in the lesson."
+  },
+  {
+   "id": "b-lead",
+   "item": "A thick pencil lead (2 millimetres) for a clutch pencil",
+   "kind": "material",
+   "why": "The graphite path in the dimmer. About ₹10 to ₹30 from a stationery shop. A very soft pencil (6B) sharpened at both ends can be used in its place.",
+   "url": "https://www.amazon.in/s?k=2mm+clutch+pencil+lead+2b",
+   "used_in": [
+    "a3"
+   ],
+   "plan": "If you cannot find one, skip the dimmer. Everything else in the lesson works without it."
+  },
+  {
+   "id": "b-cups",
+   "item": "Paper cups, all the same size",
+   "kind": "material",
+   "why": "For the draining cups. About ₹20 for a pack. Thin plastic cups also work.",
+   "url": "https://www.amazon.in/s?k=paper+cups+150+ml",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Three cups are needed. Take a few spares in case a hole is made wrongly."
+  },
+  {
+   "id": "b-card",
+   "item": "Shoebox or thick card, paper fasteners and paper clips",
+   "kind": "material",
+   "why": "For the model house and its switches. About ₹20 to ₹40 for fasteners and clips from a stationery shop. A shoebox is free.",
+   "url": "https://www.amazon.in/s?k=metal+paper+fasteners",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Any small box will do. Brass paper fasteners work better than plastic ones."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game cards and score sheet",
+   "kind": "printing",
+   "why": "The Ohm Trios game needs 30 cards and a score sheet. About ₹10 to ₹20 at a print shop. The cards can also be copied by hand on small pieces of paper.",
+   "url": "",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Ask for one page on thin card. Cut the cards out and keep them in an envelope."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What are the two kinds of charge called?",
+   "a": "Positive and negative."
+  },
+  {
+   "q": "What is a conductor? Name one.",
+   "a": "A material that lets charge move through it easily, such as copper or steel."
+  },
+  {
+   "q": "What must a circuit have for a bulb to glow?",
+   "a": "A closed loop with a cell."
+  },
+  {
+   "q": "What carries the current in a metal wire?",
+   "a": "Electrons."
+  },
+  {
+   "q": "How many volts does one AA cell give?",
+   "a": "About 1.5 volts."
+  },
+  {
+   "q": "What does a switch do to a loop?",
+   "a": "It opens or closes the path."
+  },
+  {
+   "q": "Why is a bulb always put in the loop in these tests?",
+   "a": "To limit the current, so that no wire overheats."
+  }
+ ],
+ "warm": {
+  "words": [
+   "VOLTS",
+   "AMPS",
+   "OHMS",
+   "LOOP",
+   "FORK"
+  ],
+  "quiz": [
+   [
+    "Current is the push that drives charge round a loop.",
+    false,
+    "Current is the flow of charge. The push is the voltage."
+   ],
+   [
+    "A longer wire resists the current more than a shorter one of the same kind.",
+    true,
+    "The charge must get through more metal."
+   ],
+   [
+    "Two cells in a row give twice the push of one cell.",
+    true,
+    "Cells in a row add their pushes."
+   ],
+   [
+    "A bird on a power line is safe because the bird's feet are good insulators.",
+    false,
+    "The bird is safe because both feet are at almost the same voltage."
+   ],
+   [
+    "Doubling the resistance at the same push halves the current.",
+    true,
+    "Current is volts divided by ohms."
+   ],
+   [
+    "Charge piles up at a fork in a circuit.",
+    false,
+    "What flows into a fork flows out again, split between the branches."
+   ],
+   [
+    "A bulb in the loop limits the current.",
+    true,
+    "The bulb adds resistance, so no wire overheats."
+   ],
+   [
+    "A glowing filament obeys Ohm's law exactly.",
+    false,
+    "It resists more when hot, so the current rises less than the voltage."
+   ],
+   [
+    "An ammeter goes in the path of the current.",
+    true,
+    "All the current must pass through it to be counted."
+   ],
+   [
+    "Scientists have a final answer for what energy is.",
+    false,
+    "We can calculate it, but there is no final picture of what it is."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Copper",
+     "Steel",
+     "Graphite",
+     "Rubber"
+    ],
+    "Rubber",
+    "The first three conduct. Rubber is an insulator."
+   ],
+   [
+    [
+     "Volt",
+     "Ampere",
+     "Ohm",
+     "Metre"
+    ],
+    "Metre",
+    "The first three are electrical units. A metre measures length."
+   ],
+   [
+    [
+     "Cell",
+     "Bulb",
+     "Switch",
+     "Pylon"
+    ],
+    "Pylon",
+    "The first three are parts of a small circuit. A pylon holds up a power line."
+   ],
+   [
+    [
+     "Voltmeter",
+     "Ammeter",
+     "Multimeter",
+     "Thermometer"
+    ],
+    "Thermometer",
+    "The first three measure electrical quantities. A thermometer measures temperature."
+   ],
+   [
+    [
+     "Short circuit",
+     "Fuse",
+     "Thick cable",
+     "Broken wire"
+    ],
+    "Broken wire",
+    "The first three are about too much current or its safety. A broken wire stops the current altogether."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "g1",
+   "a1",
+   "a2",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

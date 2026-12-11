@@ -688,5 +688,2373 @@
    "niacin",
    "starch"
   ]
+ },
+ "terms": [
+  {
+   "term": "Boiling point",
+   "meaning": "The temperature at which a liquid boils and turns into gas. For water it is about 100 degrees Celsius.",
+   "example": "Boiling water in a pot stays at about 100 degrees Celsius, however high the flame.",
+   "art": "A pot of boiling water with a thermometer showing 100."
+  },
+  {
+   "term": "Temperature",
+   "meaning": "A measure of how hot or cold something is.",
+   "example": "Hot frying oil has a higher temperature than boiling water.",
+   "art": "A thermometer with a low and a high mark."
+  },
+  {
+   "term": "Protein",
+   "meaning": "A large molecule that does work in a living body and is found in food such as dal, egg and milk.",
+   "example": "The white of an egg is mostly protein.",
+   "art": "A long beaded chain folded into a shape."
+  },
+  {
+   "term": "Amino acid",
+   "meaning": "One of the small units that are joined in a chain to make a protein.",
+   "example": "Dal holds proteins, and proteins are chains of amino acids.",
+   "art": "A necklace of coloured beads, each bead an amino acid."
+  },
+  {
+   "term": "Sugar",
+   "meaning": "A sweet molecule that living beings use for energy.",
+   "example": "Sugar is found in fruit, in honey, in milk and in sugarcane.",
+   "art": "A sugarcane stalk beside a spoonful of sugar."
+  },
+  {
+   "term": "Maillard reaction",
+   "meaning": "A change in which sugars and amino acids join in strong heat and make hundreds of new flavour and colour molecules.",
+   "example": "The golden crust of a dosa or a baked loaf comes from the Maillard reaction.",
+   "art": "A dosa with golden-brown edges."
+  },
+  {
+   "term": "Caramelisation",
+   "meaning": "The browning of plain sugar when it is heated, which needs no protein.",
+   "example": "Sugar melted in a dry pan turns golden and then brown.",
+   "art": "Sugar melting in a pan from white to amber to brown."
+  },
+  {
+   "term": "Acrylamide",
+   "meaning": "A substance made in starchy foods when they are heated strongly, as in frying and baking. Scientists argue about how much it matters.",
+   "example": "Very brown chips and toast hold more acrylamide than pale ones.",
+   "art": "A golden-brown crisp beside a pale one."
+  },
+  {
+   "term": "Flavour",
+   "meaning": "What we sense when we eat: taste from the tongue and smell from the nose together.",
+   "example": "The flavour of a mango is mostly its smell.",
+   "art": "A mango with arrows to the tongue and the nose."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A small group of atoms joined together and acting as one unit.",
+   "example": "A sugar molecule has 45 atoms, and chilli's capsaicin is a larger molecule.",
+   "art": "Several atoms joined by lines."
+  },
+  {
+   "term": "Sensor",
+   "meaning": "A part of a body or a machine that picks up one kind of signal, such as heat, smell or taste.",
+   "example": "Your tongue has taste sensors and your nose has smell sensors.",
+   "art": "A nose, a tongue and an eye with small arrows pointing into them."
+  },
+  {
+   "term": "Taste bud",
+   "meaning": "A tiny cluster of taste cells, found on the tongue, the roof of the mouth and the throat.",
+   "example": "A tongue holds thousands of taste buds.",
+   "art": "A tongue with a close-up of one taste bud."
+  },
+  {
+   "term": "Umami",
+   "meaning": "The savoury taste of foods such as ripe tomato, mushroom, cheese and broth.",
+   "example": "The savoury taste of rasam is umami.",
+   "art": "A bowl of broth with a tomato and a mushroom."
+  },
+  {
+   "term": "Astringent",
+   "meaning": "A drying, puckering feeling in the mouth, as from a raw banana or strong tea.",
+   "example": "A raw banana or a very strong tea leaves a dry, puckering feeling.",
+   "art": "A face puckering beside a cup of strong tea."
+  },
+  {
+   "term": "Pungent",
+   "meaning": "A sharp, biting flavour, as in mustard, wasabi or raw onion.",
+   "example": "A mustard seed or raw onion gives a pungent bite.",
+   "art": "A jar of mustard seeds and an onion."
+  },
+  {
+   "term": "Capsaicin",
+   "meaning": "The molecule in chillies that switches on the mouth's heat sensor.",
+   "example": "Capsaicin is why a green chilli burns the mouth although it is not hot.",
+   "art": "A chilli with a small molecule drawing."
+  },
+  {
+   "term": "Menthol",
+   "meaning": "The molecule in mint that switches on the mouth's cold sensor.",
+   "example": "Menthol is why mint leaves feel cool.",
+   "art": "A mint leaf with a small molecule drawing."
+  },
+  {
+   "term": "Tempering",
+   "meaning": "Frying whole spices in hot oil to give the oil their flavour and colour, as in tadka.",
+   "example": "Mustard seeds and curry leaves are tempered in oil for sambar.",
+   "art": "A pan with mustard seeds and curry leaves in oil."
+  },
+  {
+   "term": "Dissolve",
+   "meaning": "To spread out in a liquid so that the pieces become too small to see.",
+   "example": "Salt dissolves in water and the yellow of turmeric dissolves in oil.",
+   "art": "A spoon of salt vanishing into water."
+  },
+  {
+   "term": "Emulsion",
+   "meaning": "A liquid in which tiny droplets of one liquid are spread through another that they do not mix with.",
+   "example": "Milk is an emulsion of tiny fat droplets in water.",
+   "art": "Milk with a close-up of fat droplets floating in water."
+  },
+  {
+   "term": "Emulsifier",
+   "meaning": "A substance that keeps the droplets of an emulsion apart, so the liquids do not separate.",
+   "example": "Egg yolk is an emulsifier in mayonnaise.",
+   "art": "Oil and water droplets with a coat of small molecules around each."
+  },
+  {
+   "term": "Microbe",
+   "meaning": "A living being too small to see without a microscope, such as a bacterium, a yeast or a mould.",
+   "example": "Microbes in the air land on cooked rice and begin to feed.",
+   "art": "A pot of rice with tiny microbes drawn greatly enlarged."
+  },
+  {
+   "term": "Bacterium",
+   "meaning": "A living being made of one small cell. Many bacteria help us and a few make us ill.",
+   "example": "A bacterium in curd turns milk sugar into acid.",
+   "art": "A rod-shaped bacterium."
+  },
+  {
+   "term": "Yeast",
+   "meaning": "A tiny living being, a kind of fungus, that feeds on sugar and gives off gas.",
+   "example": "Yeast makes idli and dosa batter rise.",
+   "art": "Round yeast cells in a bubbling batter."
+  },
+  {
+   "term": "Mould",
+   "meaning": "A thread-like fungus that grows on food in a fuzzy patch.",
+   "example": "Green or white fuzz on old bread is mould.",
+   "art": "A slice of bread with fuzzy patches."
+  },
+  {
+   "term": "Spore",
+   "meaning": "A tiny seed-like cell that a mould or a bacterium makes. Spores float in the air and can grow on food.",
+   "example": "A mould's spores land on a chapati from the air.",
+   "art": "A mould with tiny dots floating away."
+  },
+  {
+   "term": "Enzyme",
+   "meaning": "A protein that helps a chemical change to happen faster, in a living being or outside.",
+   "example": "Enzymes in a banana's own cells turn it from ripe to soft and brown.",
+   "art": "A small enzyme cutting a long molecule in two."
+  },
+  {
+   "term": "Oxygen",
+   "meaning": "A gas in the air that many materials join with, and that living beings use to breathe.",
+   "example": "Oxygen slowly attacks fats, so old oil smells sharp.",
+   "art": "Oxygen arrows reaching a jar of oil."
+  },
+  {
+   "term": "Spoilage",
+   "meaning": "The changes that make food unsafe or unpleasant to eat, caused by microbes, enzymes and oxygen.",
+   "example": "Cooked rice left out in summer shows spoilage by night.",
+   "art": "A bowl of rice with a sour-smell cloud."
+  },
+  {
+   "term": "Osmosis",
+   "meaning": "The movement of water through a thin skin from the weaker salty side towards the saltier side.",
+   "example": "Salt on fish draws water out of the fish and out of the microbes.",
+   "art": "Water arrows crossing a thin wall towards salt."
+  },
+  {
+   "term": "Cell",
+   "meaning": "The smallest unit of a living being, able to do the work of life.",
+   "example": "Every microbe and every part of your body is made of cells.",
+   "art": "A round cell with a nucleus in the middle."
+  },
+  {
+   "term": "Acid",
+   "meaning": "A substance that tastes sour. Lemon juice, vinegar, tamarind and curd are acidic.",
+   "example": "Lemon juice is an acid.",
+   "art": "A lemon with a drop falling from it."
+  },
+  {
+   "term": "pH",
+   "meaning": "A scale that measures how acidic something is. Lower numbers are more sour.",
+   "example": "Vinegar has a lower pH than water.",
+   "art": "A scale from sour to plain to soapy, with a lemon and a bar of soap at the ends."
+  },
+  {
+   "term": "Botulism",
+   "meaning": "A rare, serious illness caused by a poison made by a bacterium who grows in sealed food with little air and little acid.",
+   "example": "Home canning must be done carefully to avoid botulism.",
+   "art": "A sealed jar with a warning sign beside it."
+  },
+  {
+   "term": "Fermentation",
+   "meaning": "A change in which helpful microbes feed on sugars in food and make acids, gases or alcohol.",
+   "example": "Curd, idli batter and soibum are fermented.",
+   "art": "A jar of curd and a bowl of batter with bubbles."
+  },
+  {
+   "term": "Pasteurise",
+   "meaning": "To heat a food or drink briefly to kill harmful microbes, then cool it.",
+   "example": "Packet milk is pasteurised by heating it at 72 degrees Celsius for 15 seconds.",
+   "art": "A milk packet with a heat symbol."
+  },
+  {
+   "term": "Preservative",
+   "meaning": "A substance that is added to food in tiny amounts to slow microbes.",
+   "example": "Sodium benzoate is a preservative in some squashes.",
+   "art": "A jar label with a list of ingredients."
+  },
+  {
+   "term": "Microwave",
+   "meaning": "A kind of invisible light that makes the water in food heat up. The word also means the oven that uses it.",
+   "example": "A microwave oven heats a bowl of dal by shaking its water.",
+   "art": "A microwave oven with waves going into a bowl."
+  },
+  {
+   "term": "Steam",
+   "meaning": "Water as an invisible gas, which looks like a white cloud when it cools into tiny drops.",
+   "example": "Steam rises from a pot of idlis.",
+   "art": "A pot of idlis with a cloud of steam above."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard something pushes on each bit of surface it touches.",
+   "example": "Steam trapped in a pressure cooker pushes on the lid.",
+   "art": "A cooker with arrows pushing out against the lid."
+  },
+  {
+   "term": "Vitamin",
+   "meaning": "A small substance that the body needs in tiny amounts to stay healthy.",
+   "example": "Fermented batter holds more of some B vitamins than unfermented batter.",
+   "art": "A plate of food with a sparkle and the word vitamin."
+  },
+  {
+   "term": "Niacin",
+   "meaning": "A B vitamin. A person who gets too little can fall ill with a disease called pellagra.",
+   "example": "Cooking maize with lime frees the niacin that is locked in the grain.",
+   "art": "A maize cob with a small bottle of niacin."
+  },
+  {
+   "term": "Starch",
+   "meaning": "A food material made of long chains of sugar, found in rice, wheat and potato.",
+   "example": "A potato is full of starch.",
+   "art": "A potato and a chain of sugar units."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Keeping Test: which chapati piece moulds first?",
+   "mins": 42,
+   "days": 7,
+   "question": "Five pieces of the same chapati are treated in five ways and sealed in clear bags: plain and damp, salted, soured, dried, and damp in the fridge. Which one grows mould first?",
+   "predict": "Before you start, put the five pieces in the order you think they will grow mould, first to last. Say why you think so.",
+   "fair_test": "All five pieces come from the same chapati and are about the same size. Pieces 1, 2, 3 and 4 sit together in the same shaded, warm place and piece 5 goes in the fridge. The bags are sealed and never opened. Only the treatment changes. Each piece has the same teaspoon of liquid, except the dried piece. If you have enough bags, make a second set, because one try can be a fluke.",
+   "results_table": [
+    "Day",
+    "Piece 1 plain and damp",
+    "Piece 2 salted",
+    "Piece 3 soured",
+    "Piece 4 dried",
+    "Piece 5 in the fridge"
+   ],
+   "materials": [
+    {
+     "item": "one chapati, or one slice of bakery bread (packet bread with a preservative can take longer than a week)",
+     "qty": 1
+    },
+    {
+     "item": "five small clear zip bags or clear lidded boxes",
+     "qty": 5,
+     "buy": "b-bags"
+    },
+    {
+     "item": "one teaspoon of salt stirred into two teaspoons of water",
+     "qty": 1
+    },
+    {
+     "item": "one teaspoon of vinegar or lemon juice",
+     "qty": 1
+    },
+    {
+     "item": "plain water, 2 teaspoons",
+     "qty": 1
+    },
+    {
+     "item": "a fan or a sunny, airy spot for drying one piece",
+     "qty": 1
+    },
+    {
+     "item": "a shaded, warm place, such as a shelf, and a tray",
+     "qty": 1
+    },
+    {
+     "item": "a fridge",
+     "qty": 1
+    },
+    {
+     "item": "a marker pen for labels",
+     "qty": 1
+    },
+    {
+     "item": "pencil and the results table",
+     "qty": 1
+    }
+   ],
+   "safety": "Mould spores can set off asthma and allergies. Never open a bag, sniff it or taste what is inside. On the last day, all five bags go unopened into the dustbin, and everyone washes their hands. A grown-up handles the bags if the child has asthma or an allergy. Keep the bags out of reach of pets and younger children.",
+   "backup": "If piece 1 shows no mould by day 7, which can happen in a cool, dry winter or with bread that has a preservative, keep the bags in the warmest room and look until day 10. If piece 1 never moulds, that is a result to discuss. Read the label of the bread for preservatives. If piece 4 does not snap dry within a day in humid weather, seal it on day 2 and count its days from then.",
+   "record": "Write the first day you see any fuzz or a coloured spot on each piece, or write 'none' for a piece that stays clear. Then write one sentence each for what I think, what I saw, and why.",
+   "context": "In this experiment you give five pieces of the same chapati five different treatments, seal them in bags and watch them for a week. You find out which treatment keeps mould away the longest, and why.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Tear the chapati into five pieces, treat each one, seal the bags, label them and place them."
+    },
+    {
+     "day": 2,
+     "mins": 3,
+     "what": "Look through the plastic and write what you see."
+    },
+    {
+     "day": 3,
+     "mins": 3,
+     "what": "Look and write."
+    },
+    {
+     "day": 4,
+     "mins": 3,
+     "what": "Look and write."
+    },
+    {
+     "day": 5,
+     "mins": 3,
+     "what": "Look and write."
+    },
+    {
+     "day": 6,
+     "mins": 3,
+     "what": "Look and write."
+    },
+    {
+     "day": 7,
+     "mins": 7,
+     "what": "Look, compare, then put all five bags unopened in the bin and wash hands."
+    }
+   ],
+   "setup": [
+    {
+     "art": "A chapati torn into five equal pieces on a plate beside five labelled bags.",
+     "caption": "1. Day 1: tear a chapati into five equal pieces. Label five bags 1 to 5."
+    },
+    {
+     "art": "Five bags in a row, each with a different treatment written on its label.",
+     "caption": "2. Treat each piece: plain water, salt water, vinegar, dried, and plain water for the fridge. Seal the bags."
+    },
+    {
+     "art": "A tray of four sealed bags on a shelf and one bag in a fridge, with a table beside them.",
+     "caption": "3. Put bags 1 to 4 on a tray in a shaded, warm place and bag 5 in the fridge."
+    },
+    {
+     "art": "Five bags in a row on day 7 with fuzz showing in one of them.",
+     "caption": "4. Look through the plastic each day. Never open a bag."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 8,
+     "do": "Wash your hands. Tear one chapati into five pieces of about the same size. Label five bags 1 to 5. Guess first: write the order in which you think the pieces will grow mould, and why.",
+     "say": "Five pieces of chapati will each be treated differently. Which one do you think will grow mould first? Which last? Why?",
+     "kid": "Tear the chapati into five equal pieces. Label five bags. Write your guess.",
+     "adult": false,
+     "parent": "Keep the pieces about the same size. A grown-up should handle the bags if the child has asthma or an allergy.",
+     "ask": [
+      {
+       "q": "Which piece do you think will mould first?",
+       "good": [
+        "The plain damp one.",
+        "The one with water and nothing to stop microbes."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "mins": 10,
+     "do": "Piece 1 goes in bag 1 with 1 teaspoon of plain water sprinkled on. Piece 2 goes in bag 2 with 1 teaspoon of salt water. Piece 3 goes in bag 3 with 1 teaspoon of vinegar or lemon juice. Piece 4 is laid on a plate under a fan or in the Sun until it snaps when bent, which can take a few hours and up to a day in the monsoon, and is then sealed dry in bag 4. Piece 5 goes in bag 5 with 1 teaspoon of plain water. Press out most of the air and seal each bag.",
+     "say": "Each piece gets a different treatment. Which treatment do you think takes away what mould needs?",
+     "kid": "Add the treatments to the pieces. Seal the bags. Press out the air.",
+     "adult": false,
+     "parent": "Do not open a bag again after sealing. If piece 4 is still bendy by evening, leave it overnight under the fan and seal it the next morning, then write that date on its bag."
+    },
+    {
+     "id": "s3",
+     "mins": 2,
+     "do": "Put bags 1 to 4 on a tray on a shaded, warm shelf, away from direct sun. Put bag 5 in the fridge. Write the date and time on the results table. Draw the table with a row for each day.",
+     "say": "Which place is warm and which is cold? What do microbes like?",
+     "kid": "Put bags 1 to 4 on a shelf and bag 5 in the fridge. Write the date.",
+     "adult": false,
+     "parent": "Choose the warmest shaded spot. Heat helps moulds to grow, so a warm shelf gives a clearer result."
+    },
+    {
+     "id": "s4",
+     "mins": 15,
+     "do": "Days 2 to 6. Once a day, at about the same time, look at each bag through the plastic without opening it. Do not shake it. Write 'clear' or what you see for each piece. Mark the first day you see any fuzz or coloured spot.",
+     "say": "Tell me exactly what you see. Is there any fuzz or any coloured spot? Which piece looks different today?",
+     "kid": "Look at the bags once a day. Do not open them. Write what you see.",
+     "adult": false,
+     "parent": "Expected: piece 1 should grow mould first, in about 2 to 5 days in hot, damp weather and up to 7 to 10 days in a cool, dry winter. Pieces 2, 3, 4 and 5 should stay clear much longer. Do these checks only through the plastic. Never open, sniff or taste.",
+     "ask": [
+      {
+       "q": "Which piece grew mould first?",
+       "good": [
+        "The plain damp one.",
+        "Piece 1, with only water."
+       ]
+      },
+      {
+       "q": "Which pieces have stayed clear so far?",
+       "good": [
+        "The salted, soured, dried and fridge pieces.",
+        "Those with something that stops microbes."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "mins": 7,
+     "do": "Day 7. Look at all five bags and compare them. Write the first day for each piece. Put all five bags, unopened, in the dustbin. Wash hands with soap. Write what I think, what I saw and why.",
+     "say": "Why do you think the plain damp piece grew mould first? What did each of the others take away or change?",
+     "kid": "Compare the bags. Put all five in the bin unopened. Wash your hands. Write three sentences.",
+     "adult": true,
+     "parent": "Why: mould needs water, warmth and food. Salt draws water out, sourness stops many microbes, drying takes the water away, and cold slows growth. Say what the test cannot tell us. One chapati and one set show one result in one place and one week. A salted piece may mould later, and we cannot tell from outside which microbes are present. Wash hands even though no bag was opened.",
+     "think": "If dried chapati keeps so well, why do we not dry everything we eat?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The Nose-Pinch Test: how much of taste is smell?",
+   "mins": 25,
+   "days": 1,
+   "question": "With the nose pinched, can a taster tell grated apple, grated potato and a pinch of jeera in curd apart as well as with the nose open?",
+   "predict": "Guess how well a taster can tell the three foods apart with the nose pinched compared with the nose open. Say why you think so.",
+   "fair_test": "The same three foods, in the same small amounts, are given in a hidden order by a partner. The taster keeps eyes closed. Each food is tried three times with the nose pinched and three times with the nose open, in a mixed order. Only the nose changes.",
+   "results_table": [
+    "Food",
+    "Guess with nose pinched",
+    "Right?",
+    "Guess with nose open",
+    "Right?"
+   ],
+   "materials": [
+    {
+     "item": "a small apple, grated, about 3 teaspoons",
+     "qty": 1
+    },
+    {
+     "item": "a small boiled and cooled potato, mashed, or raw potato grated if the family eats it, about 3 teaspoons",
+     "qty": 1
+    },
+    {
+     "item": "one pinch of jeera powder mixed into 3 teaspoons of plain curd",
+     "qty": 1
+    },
+    {
+     "item": "three small plates or steel katoris",
+     "qty": 3
+    },
+    {
+     "item": "clean teaspoons, one for each food",
+     "qty": 3
+    },
+    {
+     "item": "a cloth to cover eyes, or closed eyes",
+     "qty": 1
+    },
+    {
+     "item": "water to rinse the mouth between tries",
+     "qty": 1
+    },
+    {
+     "item": "pencil and the results table",
+     "qty": 1
+    }
+   ],
+   "safety": "Use only foods that the family already eats, and ask about allergies first. A grown-up grates or mashes the foods. Spit out if you do not like a taste. Rinse the mouth between tries. Wash hands.",
+   "backup": "If you cannot use curd or jeera, use a pinch of grated ginger on a spoonful of mashed banana. If the child guesses all right even with a pinched nose, which can happen because texture helps, use the same foods mashed to the same texture, and say so in the results.",
+   "record": "Count how many of the nine guesses were right with the nose pinched and how many were right with the nose open. Then write one sentence each for what I think, what I saw, and why.",
+   "context": "In this experiment you taste foods with the nose pinched and then with the nose open. You find out how much of what we call taste comes from smell.",
+   "setup": [
+    {
+     "art": "Three small bowls of different foods with a cloth over them.",
+     "caption": "1. A grown-up prepares apple, potato and jeera curd in three bowls and covers them."
+    },
+    {
+     "art": "A child with eyes closed and the nose pinched taking a small spoonful from a partner's hand.",
+     "caption": "2. The taster pinches the nose, closes the eyes and chews a spoonful for three chews."
+    },
+    {
+     "art": "The same child letting go of the nose and breathing out through the nose.",
+     "caption": "3. Let go of the nose and breathe out through it. Guess again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Ask about allergies. A grown-up grates the apple, mashes the potato and mixes a pinch of jeera into the curd, and puts each in a small bowl with its own spoon. Cover the bowls. The partner decides a secret mixed order of the nine tries.",
+     "say": "We will try three foods with our eyes shut. How will you tell which one is which?",
+     "kid": "A grown-up prepares three foods. The partner decides a secret order.",
+     "adult": true,
+     "parent": "Use foods that the family already eats. Keep each spoon with its bowl."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Ask for the guess and the reason. Write both at the top of the results table.",
+     "say": "With your nose pinched, do you think you can still tell them apart? Why do you think so?",
+     "kid": "Guess how well you can tell the foods apart with a pinched nose.",
+     "adult": false,
+     "parent": "Do not explain smell yet. Any guess is fine."
+    },
+    {
+     "id": "s3",
+     "mins": 10,
+     "do": "The taster closes the eyes and pinches the nose. The partner gives a small spoonful. The taster chews three times, guesses the food, and then lets go of the nose and breathes out through it. The taster guesses again. Rinse the mouth with water. Repeat so that every food is tried three times, with the partner mixing the order. Write each guess.",
+     "say": "Tell me exactly what you taste before you guess. What changes when you let go of your nose?",
+     "kid": "Close your eyes and pinch your nose. Chew three times. Guess. Let go of your nose and guess again.",
+     "adult": false,
+     "parent": "Expected: with the nose pinched the guesses should be less sure, and the jeera in curd should taste of little more than sour curd. When the nose opens, the flavour should arrive. If every pinched-nose guess is right, texture is helping. Use the backup.",
+     "ask": [
+      {
+       "q": "What changed when you let go of your nose?",
+       "good": [
+        "The flavour came flooding in.",
+        "I could suddenly tell what it was."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "mins": 4,
+     "do": "Count the right guesses for the pinched nose and for the open nose. Work out which was higher and by how many.",
+     "say": "Which was easier, nose pinched or nose open? By how much?",
+     "kid": "Count your right guesses for each. Compare.",
+     "adult": false,
+     "parent": "Say what the test cannot tell us. With only nine tries and one person, a result can be luck. Swapping the roles and adding tries would make it more reliable."
+    },
+    {
+     "id": "s5",
+     "mins": 3,
+     "do": "The taster and the partner swap roles if there is time. Everyone washes hands. The child writes: what I think, what I saw, and why.",
+     "say": "Say it in three parts: what I thought, what I saw, and why I think it happened.",
+     "kid": "Wash your hands. Write three sentences: what I think, what I saw, and why.",
+     "adult": false,
+     "parent": "Why: when we chew, small molecules float up behind the roof of the mouth into the nose. Smell sensors high in the nose send most of the flavour. The tongue senses sweet, sour, salty, bitter and umami only.",
+     "think": "Why does food taste dull when you have a cold?"
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Hurdle Hop: a card game about keeping food",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "In this game players take turns reading a card about a food and the others guess how it is kept: by taking away water, by making it sour, by helpful microbes, or by cold or heat. Each right guess moves a paper marker one step along a path.",
+   "setup": [
+    {
+     "art": "A paper path of five squares labelled Start, 1, 2, 3, 4 and Pantry, with a paper marker for each player on Start.",
+     "caption": "1. Draw a path of squares on paper. Put a paper marker for each player on Start."
+    },
+    {
+     "art": "Four slips for each player labelled A, B, C and D.",
+     "caption": "2. Each player takes four slips: A water taken away, B sour, C helpful microbes, D cold or heat."
+    },
+    {
+     "art": "A card turned face down with a player holding up one slip.",
+     "caption": "3. The reader reads a card. Everyone else holds up a slip."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 keeping cards, with the food on the front and the answer on the back",
+     "items": [
+      {
+       "f": "Papad and vathal dried in the Sun.",
+       "b": "A: The water is taken away. Dry food leaves no water for microbes."
+      },
+      {
+       "f": "Karuvadu, dried fish.",
+       "b": "A: The water is taken away, with the help of salt."
+      },
+      {
+       "f": "A jar of fruit jam.",
+       "b": "A: Sugar holds the water so tightly that microbes cannot use it."
+      },
+      {
+       "f": "A jar of honey on a shelf.",
+       "b": "A: Very little free water is left for microbes to use."
+      },
+      {
+       "f": "Raisins, which are dried grapes.",
+       "b": "A: The water is taken away by drying."
+      },
+      {
+       "f": "Dried red chillies on a rooftop.",
+       "b": "A: The water is taken away by the Sun."
+      },
+      {
+       "f": "Dal kept dry in a closed tin.",
+       "b": "A: Dry grains give microbes no water."
+      },
+      {
+       "f": "A block of jaggery.",
+       "b": "A: Jaggery is mostly sugar with very little water."
+      },
+      {
+       "f": "Tamarind packed with salt.",
+       "b": "A: Salt draws the water out, so microbes cannot grow."
+      },
+      {
+       "f": "Pickled onions in vinegar.",
+       "b": "B: The food is made sour, and most harmful bacteria cannot grow in sour food."
+      },
+      {
+       "f": "Green chillies pickled in vinegar.",
+       "b": "B: Sourness stops most harmful microbes."
+      },
+      {
+       "f": "★ A mango pickle (avakaya) with salt, spices and oil.",
+       "b": "A or B. Either answer counts. Salt draws the water out, and the mango's own sourness stops many microbes."
+      },
+      {
+       "f": "★ A lime pickle in a jar.",
+       "b": "A or B. Either answer counts. Salt takes water out, and the lime is very sour."
+      },
+      {
+       "f": "★ Soibum, bamboo shoots fermented for months in Manipur.",
+       "b": "B or C. Either answer counts. Helpful microbes ferment it first and make acid."
+      },
+      {
+       "f": "Curd made by stirring a spoon of curd into warm milk.",
+       "b": "C: Helpful microbes move in first and turn the milk sugar into acid, so there is no room for harmful ones."
+      },
+      {
+       "f": "Kanji, a drink of fermented carrots.",
+       "b": "C: Helpful microbes feed on the sugar and make acid and a sour taste."
+      },
+      {
+       "f": "Idli batter left to rise overnight.",
+       "b": "C: Yeasts and bacteria move in and make acid and gas. Even so, the batter is best kept only a few days."
+      },
+      {
+       "f": "A packet of milk in the fridge.",
+       "b": "D: The cold slows microbes."
+      },
+      {
+       "f": "Frozen peas in a freezer.",
+       "b": "D: The freezing cold stops growth."
+      },
+      {
+       "f": "A carton of milk heated at the dairy for 15 seconds.",
+       "b": "D: Heat kills most microbes. This is pasteurising."
+      },
+      {
+       "f": "A tin of sardines.",
+       "b": "D: The tin is sealed and heated so that microbes are killed and no new ones can get in."
+      },
+      {
+       "f": "Fish packed in ice at the harbour.",
+       "b": "D: The cold slows the microbes."
+      },
+      {
+       "f": "Leftover sambar in the fridge.",
+       "b": "D: The cold slows microbes, so the sambar keeps for a few days."
+      },
+      {
+       "f": "A boiled egg kept in a fridge.",
+       "b": "D: The cold slows microbes in the cooked egg."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "4 answer slips for each player, to cut out",
+     "items": [
+      "A. The water is taken away (drying, salt or sugar).",
+      "B. It is made sour.",
+      "C. Helpful microbes move in first.",
+      "D. Cold or heat."
+     ]
+    },
+    {
+     "kind": "board",
+     "title": "The path, to draw by hand: five squares in a row, labelled Start, 1, 2, 3, 4 and Pantry",
+     "items": [
+      "Start",
+      "Square 1",
+      "Square 2",
+      "Square 3",
+      "Square 4",
+      "Pantry"
+     ]
+    }
+   ],
+   "rules": [
+    "Cut out the 24 cards, the answer slips and a paper marker for each player. Draw a path of five squares on paper, with Start at the left and Pantry at the right.",
+    "Shuffle the cards and put them face down. A starred card (★) has two fair answers, as the back says.",
+    "Each player takes a turn as reader. The reader draws a card, reads the front aloud and does not look at the back or guess.",
+    "All the other players choose a slip in secret, then hold them up together.",
+    "The reader turns the card over and reads the back aloud. Every guesser with a right slip moves their marker one square towards Pantry.",
+    "If you think the back is wrong, say why. The table may agree to move you.",
+    "The first player to reach Pantry wins. If nobody has reached Pantry after every player has read 6 cards, the player furthest along wins. Tied players share the win."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the cards, slips and markers. Draw the path. Read the four answers together and give one example of each that is not on a card.",
+     "say": "Every old way of keeping food takes away something that microbes need, or slows them down. Which of the four do you already know?",
+     "kid": "Cut out the cards. Learn the four answers. Draw the path.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play. The reader draws a card and reads the front. The others choose and hold up slips. Turn the card, read the back, and move the markers. Pass the reading to the next player.",
+     "say": "Say why you chose before you look at the back. What does the food take away from the microbes?",
+     "kid": "Hold up a slip. Say why. Move your marker if you are right.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does salting keep fish?",
+       "good": [
+        "Salt draws the water out.",
+        "There is too little water left for microbes."
+       ]
+      }
+     ],
+     "think": "Which card had two fair answers, and how could you test which one is more important?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "If nobody has reached Pantry, count squares. Choose one food you eat and say which of the four ways keeps it.",
+     "say": "Which food from home would go on a card? How is it kept?",
+     "kid": "Count squares. Choose a food from your home and say how it is kept.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why can curd keep better than milk?",
+       "good": [
+        "Helpful microbes make it sour first.",
+        "The acid stops harmful microbes."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Where does the yellow go? Turmeric in water and in oil",
+   "mins": 15,
+   "days": 1,
+   "context": "You stir turmeric into cold water and into cold oil. You see that the yellow molecules dissolve in oil and hardly at all in water, which is why spices are tempered in oil.",
+   "materials": [
+    {
+     "item": "turmeric powder, a pinch for each cup",
+     "qty": 2
+    },
+    {
+     "item": "two small clear glasses",
+     "qty": 2
+    },
+    {
+     "item": "cooking oil, 3 tablespoons",
+     "qty": 1
+    },
+    {
+     "item": "plain water, 3 tablespoons",
+     "qty": 1
+    },
+    {
+     "item": "two teaspoons",
+     "qty": 2
+    },
+    {
+     "item": "a sheet of white paper as a background",
+     "qty": 1
+    },
+    {
+     "item": "pencil and paper",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Stir turmeric into water and into oil, wait, look from the side, and draw both glasses."
+    }
+   ],
+   "record": "Draw both glasses after 5 minutes. Write the colour of the liquid and of the powder at the bottom.",
+   "setup": [
+    {
+     "art": "Two clear glasses, one holding water and one holding oil, each with a pinch of turmeric on top.",
+     "caption": "1. Put 3 tablespoons of water in one glass and 3 of oil in the other. Add a pinch of turmeric to each."
+    },
+    {
+     "art": "Both glasses being stirred with different teaspoons.",
+     "caption": "2. Stir each glass for 30 seconds with its own spoon."
+    },
+    {
+     "art": "The two glasses side by side after 5 minutes, one with yellow oil and one with cloudy water and powder on the bottom.",
+     "caption": "3. Wait 5 minutes and look from the side against white paper."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 4,
+     "do": "Put 3 tablespoons of cold water in one glass and 3 of cold cooking oil in another. Guess: in which liquid will the turmeric turn the liquid yellow?",
+     "say": "Turmeric is a yellow powder. Which will it colour, the water or the oil? Why?",
+     "kid": "Put water in one glass and oil in another. Guess which one turmeric will colour.",
+     "adult": false,
+     "parent": "Use cold liquids only. No heat is needed."
+    },
+    {
+     "id": "a1s2",
+     "mins": 6,
+     "do": "Add a pinch of turmeric to each glass. Stir each with its own spoon for 30 seconds. Stand the glasses against white paper and look from the side after 5 minutes.",
+     "say": "What colour is the water? What colour is the oil? Where is the rest of the turmeric?",
+     "kid": "Add turmeric to both glasses. Stir. Wait 5 minutes. Look from the side.",
+     "adult": false,
+     "parent": "Expected: the oil should turn yellow, and the water should look cloudy with most of the powder settling at the bottom."
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Draw both glasses. Talk about why a cook fries turmeric and mustard seeds in oil before adding them to a dish. Put the oil and water down the sink with plenty of water and wipe the glasses.",
+     "say": "Why do you think cooks fry spices in oil first? What does the oil carry?",
+     "kid": "Draw both glasses. Say why cooks fry spices in oil.",
+     "adult": false,
+     "parent": "Many flavour and colour molecules dissolve in fat and hardly at all in water. Tempering puts them into the oil, which then carries them through the dish. Say what the activity cannot tell us. It does not show which molecules carry the smell.",
+     "think": "What else in your kitchen might dissolve in oil and not in water?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Oil, water and a helper: shake it and wait",
+   "mins": 20,
+   "days": 1,
+   "context": "You shake oil and water, watch them separate, and then see what curd does when it joins them. This shows what an emulsion is.",
+   "materials": [
+    {
+     "item": "two small clear jars with tight lids",
+     "qty": 2
+    },
+    {
+     "item": "water, 4 tablespoons",
+     "qty": 1
+    },
+    {
+     "item": "cooking oil, 4 tablespoons",
+     "qty": 1
+    },
+    {
+     "item": "plain curd, 1 tablespoon",
+     "qty": 1
+    },
+    {
+     "item": "a spoon",
+     "qty": 1
+    },
+    {
+     "item": "a phone clock or a timer",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Shake oil and water in two jars, add a spoon of curd to one, and time how long each takes to separate."
+    }
+   ],
+   "record": "Write how long each jar took to separate, and draw both after 5 minutes.",
+   "setup": [
+    {
+     "art": "Two clear jars each holding two tablespoons of water and two of oil.",
+     "caption": "1. Put 2 tablespoons of water and 2 of oil in each of two jars."
+    },
+    {
+     "art": "A spoonful of curd going into one jar.",
+     "caption": "2. Add one tablespoon of curd to jar B."
+    },
+    {
+     "art": "Two jars after shaking, one separating in layers and one cloudy and mixed.",
+     "caption": "3. Shake both jars and watch how long they stay mixed."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "Put 2 tablespoons of water and 2 of oil in each jar. Add 1 tablespoon of curd to jar B only. Close both lids tightly. Guess: which jar will stay mixed longer?",
+     "say": "Oil and water do not like to mix. What might curd do?",
+     "kid": "Put oil and water in two jars. Add curd to one. Close the lids. Guess which stays mixed longer.",
+     "adult": false,
+     "parent": "Make sure the lids are tight."
+    },
+    {
+     "id": "a2s2",
+     "mins": 10,
+     "do": "Shake both jars hard for 20 seconds. Put them on the table and start the timer. Watch both and write the time when a clear layer of oil first shows in each.",
+     "say": "Which jar separates first? How long does each take?",
+     "kid": "Shake both jars. Time how long each takes to separate.",
+     "adult": false,
+     "parent": "Expected: jar A should separate within about a minute or two, and jar B should stay cloudy much longer, because the proteins in curd coat the droplets.",
+     "ask": [
+      {
+       "q": "Which jar stayed mixed longer?",
+       "good": [
+        "The one with curd.",
+        "Jar B, because curd helped the droplets stay apart."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Draw both jars. Say how milk is like jar B. Pour the oil mixtures into a container for the bin and wash the jars with soapy water.",
+     "say": "Milk is water with fat droplets in it. What keeps the droplets apart?",
+     "kid": "Draw both jars. Say how milk is like jar B.",
+     "adult": false,
+     "parent": "Milk fat droplets are a few thousandths of a millimetre across, and each is coated with proteins that keep the droplets apart. Mayonnaise uses egg yolk in the same way.",
+     "think": "What else in your kitchen is an emulsion?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Cold without cold: why does mint feel cool?",
+   "mins": 10,
+   "days": 1,
+   "context": "You chew a mint leaf and breathe in, and notice a cool feeling in the mouth. This shows that a feeling of cold can come from a sensor, not from a change in temperature.",
+   "materials": [
+    {
+     "item": "two or three fresh mint leaves (or a mint sweet, if the family eats them)",
+     "qty": 1
+    },
+    {
+     "item": "a cup of water at room temperature",
+     "qty": 1
+    },
+    {
+     "item": "pencil and paper",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "Chew a mint leaf, breathe in and out, and compare the cool feeling in the mouth with a sip of room-temperature water."
+    }
+   ],
+   "record": "Write down where in the mouth you felt the cool, and whether the water felt cooler or warmer than the mint breath.",
+   "setup": [
+    {
+     "art": "A child chewing a fresh mint leaf.",
+     "caption": "1. Chew a mint leaf for 20 seconds."
+    },
+    {
+     "art": "A child breathing in through the mouth with small arrows showing the cool feeling on the tongue.",
+     "caption": "2. Breathe in through your mouth. Notice where the cool is."
+    },
+    {
+     "art": "A cup of room-temperature water and a drawing of a mouth.",
+     "caption": "3. Sip room-temperature water. Does it feel warmer or cooler?"
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 3,
+     "do": "Check that the family eats mint and that nobody has an allergy. Chew one mint leaf for 20 seconds. Breathe in through your mouth.",
+     "say": "What do you feel in the mouth when you breathe in? Is it hot or cold?",
+     "kid": "Chew a mint leaf. Breathe in through your mouth. Notice what you feel.",
+     "adult": false,
+     "parent": "Use mint the family already eats. A mint sweet works too."
+    },
+    {
+     "id": "a3s2",
+     "mins": 4,
+     "do": "Take a sip of room-temperature water. Does the water feel cooler or warmer than usual? Breathe out through your nose. Write what you notice.",
+     "say": "Is the water really cooler? How could you check?",
+     "kid": "Sip water after the mint. Does it feel different?",
+     "adult": false,
+     "parent": "The water is at room temperature, so it is the sensor that has changed, not the water. Menthol in mint switches on the mouth's cold sensor. Capsaicin in chilli switches on the heat sensor in the same way, and a thermometer would show no change in either case.",
+     "ask": [
+      {
+       "q": "Is the mint really cold?",
+       "good": [
+        "No, it is at room temperature.",
+        "Menthol only makes the cold sensor fire."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s3",
+     "mins": 3,
+     "do": "Rinse your mouth with water. Write one sentence about why a feeling can come from a sensor and not from a real change in temperature.",
+     "say": "Why would a chilli feel hot when it isn't?",
+     "kid": "Rinse your mouth. Write one sentence on why a feeling can come from a sensor.",
+     "adult": false,
+     "think": "Can a feeling be real if there is nothing outside that matches it?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The Curd Clock: warm place against a cool place",
+   "days": 3,
+   "mins": 55,
+   "context": "You set two cups of lukewarm milk with a spoon of curd and compare how fast they set in a warm place and a cooler one.",
+   "materials": [
+    {
+     "item": "milk, about 1 cup, boiled and cooled to lukewarm by a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "plain curd with live cultures, 2 teaspoons",
+     "qty": 1
+    },
+    {
+     "item": "two clean steel or glass cups with lids or plates",
+     "qty": 2
+    },
+    {
+     "item": "a warm place, such as a covered pot or a small cupboard",
+     "qty": 1
+    },
+    {
+     "item": "a cooler place, such as a bowl of water on the floor",
+     "qty": 1
+    },
+    {
+     "item": "a clean spoon",
+     "qty": 2
+    },
+    {
+     "item": "pencil and paper",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "A grown-up boils and cools the milk. Stir curd into two cups. Put one in the warm place and one in the cooler place."
+    },
+    {
+     "day": 2,
+     "mins": 15,
+     "what": "Tilt each cup gently and look. Write whether the milk has set."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Look again. Compare how firm and how sour each is by smell, and write the times."
+    }
+   ],
+   "record": "Write whether each cup was set or runny on each check, and write the time you first noticed a cup had set.",
+   "setup": [
+    {
+     "art": "A grown-up pouring lukewarm milk from a pan into two cups.",
+     "caption": "1. Day 1: a grown-up boils the milk and lets it cool until it is lukewarm."
+    },
+    {
+     "art": "A spoon of curd being stirred into each cup.",
+     "caption": "2. Stir one teaspoon of curd into each cup. Cover them."
+    },
+    {
+     "art": "One cup in a warm cupboard and one on a cool floor.",
+     "caption": "3. Put one cup in a warm place and the other in a cooler place."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 25,
+     "do": "Day 1, in the evening. A grown-up boils 1 cup of milk and lets it cool until it is lukewarm, as warm as a baby's bath. Pour half into each of two clean cups. Stir 1 teaspoon of curd into each with a clean spoon. Cover each. Put one in a warm place and the other in a cooler place. Write the time. Guess which cup will set first.",
+     "say": "Curd is made by helpful bacteria. Which cup do you think will set first, the warm one or the cooler one? Why?",
+     "kid": "Pour lukewarm milk into two cups. Stir in a teaspoon of curd. Put one in a warm place and one in a cooler place.",
+     "adult": true,
+     "parent": "The milk must be only lukewarm. Hot milk would kill the bacteria. Use curd that has live cultures, with no sugar or flavour.",
+     "wait": "Leave the cups overnight"
+    },
+    {
+     "id": "p1s2",
+     "mins": 15,
+     "do": "Day 2, in the morning. Tilt each cup very gently. Write 'set' if the curd holds together, or 'runny' if it moves like milk. Write the time.",
+     "say": "Which cup has set? Which has not? Why might warmth matter?",
+     "kid": "Tilt each cup gently. Write set or runny.",
+     "adult": false,
+     "parent": "Expected: the warm cup should set in about 6 to 10 hours, and the cooler cup may take a day or may not set. Warmer places let the bacteria multiply faster.",
+     "ask": [
+      {
+       "q": "Which cup set first?",
+       "good": [
+        "The warm one.",
+        "The one in the warm place."
+       ]
+      }
+     ],
+     "wait": "Wait until day 3"
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "Day 3. Look at both cups again. Smell each. Write which is firmer and which smells more sour. Put any curd that is not wanted in the bin or give it to the grown-up for cooking. Wash the cups.",
+     "say": "Why does the curd taste sour? What are the bacteria making?",
+     "kid": "Look at both cups. Write which is firmer and which is more sour.",
+     "adult": false,
+     "parent": "The bacteria turn milk sugar into acid. The acid sets the milk and makes it sour. Tasting is optional and only for families who eat curd. Do not eat curd that has pink or black patches or smells wrong.",
+     "think": "Why does curd keep longer than milk?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Build a sun-dryer: which design dries leaves fastest?",
+   "mins": 40,
+   "context": "This is a design problem. You build a small dryer from a box and compare it with an open plate to see which takes the water out of mint or curry leaves fastest.",
+   "problem": "Dry a handful of fresh mint or curry leaves as quickly as you can without any heat other than the Sun or room air. Compare at least three designs, and write which dried the leaves fastest and how you know. There is more than one good answer.",
+   "constraints": [
+    "No flame, no mains electricity and no heating by a child.",
+    "Use the same amount of leaves, the same size and the same time in each design.",
+    "Check the leaves at the same time each hour and record when they first crumble when pressed.",
+    "Test at least three designs, and write how the weather affected the result."
+   ],
+   "materials": [
+    {
+     "item": "fresh mint or curry leaves, about 4 stalks",
+     "qty": 1
+    },
+    {
+     "item": "a shoe box or small carton",
+     "qty": 1
+    },
+    {
+     "item": "black paper or a black bag",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of clear plastic or cling film",
+     "qty": 1,
+     "buy": "b-clingfilm"
+    },
+    {
+     "item": "three plates",
+     "qty": 3
+    },
+    {
+     "item": "tape and a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a sunny window or terrace, or a room with a fan",
+     "qty": 1
+    },
+    {
+     "item": "paper and pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "Three plates with equal heaps of mint leaves: one open in the shade, one open in the Sun and one in a box with a clear lid.",
+     "caption": "1. Put equal amounts of leaves on three plates and place them in the three set-ups."
+    },
+    {
+     "art": "A shoe box lined with black paper with a clear plastic lid held by tape and a small gap at one end.",
+     "caption": "2. Build the box dryer: line a box with black paper and cover it with clear plastic, leaving a small gap at one end for air."
+    },
+    {
+     "art": "A table with three rows of tick marks, one for each design, recording when the leaves crumble.",
+     "caption": "3. Check each hour. Write when the leaves first crumble."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Divide the leaves into three equal heaps of the same size and spread each in a single layer on a plate. Write which design you think will dry fastest and why.",
+     "say": "Drying takes the water away. Which design do you think will do it fastest? Why?",
+     "kid": "Spread equal leaves on three plates. Guess which design will win.",
+     "adult": false,
+     "parent": "Use the same leaves, the same size and the same amount for each plate."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 12,
+     "do": "Build the three designs. Plate 1: open, in the shade. Plate 2: open, in a sunny place. Plate 3: inside a box lined with black paper, covered with clear plastic with a small air gap at one end, in the same sunny place. Write the start time.",
+     "say": "Why might a black box with a clear lid get warmer and dry the leaves faster? Why does it need an air gap?",
+     "kid": "Set the plates out. Build a box with a clear lid and a gap. Write the time.",
+     "adult": false,
+     "parent": "The black paper takes in the Sun's heat. The clear lid traps the heat, and the gap lets damp air leave. If the day is cloudy or rainy, use a sunny window or a room with a fan, and note the weather.",
+     "wait": "Check once an hour"
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Every hour, press a leaf from each plate between two fingers. Write 'soft' or 'crumbles'. Do this until all three crumble, or until the end of the day. If they have not crumbled by evening, bring the plates in and check the next morning.",
+     "say": "Which design's leaves crumble first? What does that tell you?",
+     "kid": "Check each plate every hour. Write soft or crumbles.",
+     "adult": false,
+     "parent": "Expected: the covered box in the sun should dry the leaves fastest, and the open shade plate the slowest. In humid weather all may take more than a day. Write that as a result.",
+     "ask": [
+      {
+       "q": "Which design dried the leaves first?",
+       "good": [
+        "The box in the sun.",
+        "The one that traps heat and lets damp air out."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s4",
+     "mins": 10,
+     "do": "Compare the results. Write which design was fastest, by how many hours, and why. Think about how you could improve the box. Put the dry leaves in a jar if you like. Wash the plates.",
+     "say": "Which design would you use? How could you make it better?",
+     "kid": "Compare the three designs. Write which was fastest and why.",
+     "adult": false,
+     "think": "Why might a traditional drying rack on a roof still be the best choice in some places?"
+    }
+   ],
+   "general": [
+    "Spread the leaves thinly in the Sun on an open plate.",
+    "Cover a plate with a clear lid so that it traps heat.",
+    "Place the plate on a dark surface that takes in the heat."
+   ],
+   "creative": [
+    "Line a box with black paper and cover it with clear plastic, with a small gap at one end so that damp air escapes.",
+    "Raise the plate on a rack so that air moves under the leaves too.",
+    "Add a sloped, shiny card as a mirror to throw more sun into the box."
+   ],
+   "your_turn": "Invent a dryer of your own using things you have at home. Test it against an open plate and write the result.",
+   "think": "Is the fastest dryer always the best one, or does the food, the place and the weather matter too?"
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Potatoes boiled in water stay pale, but fried ones turn golden. Why?",
+   "opts": [
+    "Oil is a different colour",
+    "Water washes out all the sugar",
+    "Oil can get far hotter than boiling water"
+   ],
+   "a": 2,
+   "why": "Boiling water stays near 100 degrees Celsius, and browning needs about 140 or more. Oil and a dry tawa can reach that. The colour of the oil is not the reason.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A cook turns up the flame under a pot of boiling water. What happens to the water's temperature?",
+   "opts": [
+    "It stays near 100 degrees and more steam forms",
+    "It keeps rising as the flame grows",
+    "It drops, because of the steam"
+   ],
+   "a": 0,
+   "why": "The extra heat turns more water into steam, so the water itself stays at about 100 degrees Celsius.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Sugar heated alone in a dry pan turns brown. Which kind of browning is this?",
+   "opts": [
+    "Caramelising, which needs only sugar",
+    "The Maillard reaction",
+    "Rusting"
+   ],
+   "a": 1,
+   "why": "With no protein present, the heat alone breaks the sugar molecules apart and they join into brown ones. This is caramelising.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Which two things must be present for the Maillard reaction?",
+   "opts": [
+    "Sugar and water only",
+    "Oil and salt",
+    "Sugars and amino acids from protein"
+   ],
+   "a": 0,
+   "why": "The Maillard reaction joins sugars and amino acids in strong heat. A food with only sugar would caramelise instead.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why does food taste dull when you have a blocked nose?",
+   "opts": [
+    "The tongue stops working in a cold",
+    "Food has less flavour in a cold",
+    "Smell is a large part of flavour and the nose cannot send it"
+   ],
+   "a": 2,
+   "why": "Smell molecules reach the nose from the back of the mouth. When the nose is blocked, most of the flavour is lost, while the tongue still senses sweet, sour, salty, bitter and umami.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these is a taste that the tongue senses?",
+   "opts": [
+    "Umami, the savoury taste",
+    "The coolness of mint",
+    "The smell of ginger"
+   ],
+   "a": 1,
+   "why": "The tongue senses at least five tastes, including umami. Mint's coolness is a feeling from a cold sensor, and ginger's smell is sensed by the nose.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Biting a green chilli burns the mouth, yet a thermometer shows no change. Why?",
+   "opts": [
+    "The chilli is secretly hot inside",
+    "Capsaicin switches on the mouth's heat sensor",
+    "The mouth is warmer after chewing"
+   ],
+   "a": 0,
+   "why": "Capsaicin fits the same sensor that fires above about 43 degrees Celsius, so the brain gets a heat signal with no heat.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why does mint feel cold in the mouth?",
+   "opts": [
+    "Mint dries the mouth",
+    "Menthol switches on a cold sensor",
+    "The leaf is always cold"
+   ],
+   "a": 2,
+   "why": "Menthol fits a cold sensor and fires it, so the brain gets a cold signal though the mint is at room temperature.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Cooked rice left out all day smells wrong by night. What is mostly responsible?",
+   "opts": [
+    "The rice getting tired",
+    "Microbes that landed on it and multiplied",
+    "The air making it older"
+   ],
+   "a": 1,
+   "why": "Bacteria, yeasts and moulds landed on the rice and fed on it. In good conditions a bacterium divides about every 20 minutes.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A cut apple goes brown even in a spotless kitchen. What causes it?",
+   "opts": [
+    "Its own enzymes and oxygen from the air",
+    "A mould growing in a minute",
+    "Dirt on the knife"
+   ],
+   "a": 2,
+   "why": "Enzymes inside the apple's cells work with oxygen, and no microbes are needed. Food can spoil in more than one way.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why does salting keep fish for months?",
+   "opts": [
+    "Salt kills every microbe at once",
+    "Salt makes the fish sweet",
+    "Salt draws water out, leaving little for microbes"
+   ],
+   "a": 0,
+   "why": "Microbes need water. Salt takes the water out of both the fish and the microbes, so growth stops.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A jar of cut raw mango has lemon juice added. What does the lemon add?",
+   "opts": [
+    "Water for the mango",
+    "Sourness that stops many harmful bacteria",
+    "Warmth"
+   ],
+   "a": 1,
+   "why": "Most bacteria that make people ill cannot grow in sour food. Acid is one of several hurdles used to keep food.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which is a fair argument for added preservatives?",
+   "opts": [
+    "They keep food safe longer and cut waste",
+    "Food never needs any",
+    "They are always natural"
+   ],
+   "a": 2,
+   "why": "A preservative slows microbes in tiny amounts, which means less food is thrown away. People still argue about the details, and 'natural' does not mean safe.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which is a fair argument against added preservatives?",
+   "opts": [
+    "Some people prefer foods without them, and a few may react to some",
+    "They make food go off faster",
+    "They are made only of poison"
+   ],
+   "a": 0,
+   "why": "Some people choose to avoid them, and some may react to some kinds. Everything in food is a chemical, so the argument is about amounts, safety and choice.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which question has no agreed answer yet?",
+   "opts": [
+    "Whether salt keeps fish",
+    "Whether we can predict a smell from the shape of its molecule",
+    "Whether mint feels cold"
+   ],
+   "a": 1,
+   "why": "We know that salt keeps fish and that menthol fires a cold sensor. Predicting a smell from a molecule's shape is still an open problem.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "Two friends taste the same coriander. One finds it soapy and the other fresh. What does this suggest?",
+   "opts": [
+    "One friend is wrong",
+    "The coriander changed",
+    "People may sense the same food in different ways"
+   ],
+   "a": 0,
+   "why": "People differ in their smell sensors, and nobody can test whether two people share the same experience of a taste. Both friends may be right about what they sense.",
+   "outcome": 7
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Cooking, taste and keeping food (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can explain browning, taste, heat and the ways food is kept.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which stays at about 100 degrees Celsius, however high the flame is turned?",
+     "opts": [
+      "Boiling water",
+      "Frying oil",
+      "A hot dry tawa"
+     ],
+     "a": 1,
+     "why": "Extra heat turns more water into steam, so boiling water stays near its boiling point. Oil and a dry tawa can get much hotter.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Browning that needs only sugar, and no protein, is called ____.",
+     "a": [
+      "caramelising",
+      "caramelisation"
+     ],
+     "why": "Sugar alone breaks apart and rejoins into brown molecules.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Most of what we call taste comes from the nose.",
+     "a": true,
+     "why": "Smell molecules from the back of the mouth reach the nose, and most of a food's flavour is sensed there.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each case by what spoils the food.",
+     "cats": [
+      "Living microbes",
+      "The food's own enzymes or oxygen"
+     ],
+     "items": [
+      [
+       "cooked rice left out in summer",
+       "Living microbes"
+      ],
+      [
+       "a cut apple turning brown",
+       "The food's own enzymes or oxygen"
+      ],
+      [
+       "curd with green mould on top",
+       "Living microbes"
+      ],
+      [
+       "old oil smelling sharp",
+       "The food's own enzymes or oxygen"
+      ],
+      [
+       "a banana going soft and black",
+       "The food's own enzymes or oxygen"
+      ]
+     ],
+     "a": "as given",
+     "why": "Microbes eat food and multiply. Enzymes and oxygen change food on their own.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each way of keeping food to how it works.",
+     "pairs": [
+      [
+       "drying",
+       "leaves no water for microbes"
+      ],
+      [
+       "salting",
+       "draws the water out"
+      ],
+      [
+       "sourness",
+       "stops many harmful bacteria"
+      ],
+      [
+       "a fridge",
+       "slows microbe growth"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each method removes or slows something that microbes need.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from coldest to hottest.",
+     "a": [
+      "A freezer",
+      "A fridge",
+      "Boiling water",
+      "Hot frying oil"
+     ],
+     "why": "A freezer is about minus 18 degrees Celsius, a fridge about 4, boiling water about 100, and frying oil well above 100.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Why does a blocked nose make food seem dull?",
+     "lines": 3,
+     "a": "Most of a food's flavour is smell. The smell molecules reach the nose from the back of the mouth, and a blocked nose cannot sense them.",
+     "why": "A strong answer says that smell makes most of flavour and the nose is blocked.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Why do pickles use salt, sourness and oil together?",
+     "lines": 3,
+     "a": "Each one is a hurdle for microbes. Salt takes water out, sourness stops many bacteria, and oil keeps air away. Together they keep a pickle for months.",
+     "why": "A strong answer names at least two hurdles and says that several together are stronger.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a mouth with the tongue, the nose and a chilli. Draw arrows for taste, smell and the heat sensor.",
+     "a": "A mouth with arrows from the tongue marked taste, from the back of the mouth to the nose marked smell, and one marked heat sensor near the chilli.",
+     "why": "Taste, smell and the heat sensor are three different signals.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Should bread in a shop have added preservatives?",
+     "views": [
+      {
+       "who": "A baker (an imagined view)",
+       "says": "A preservative keeps bread from moulding in days, and less food is wasted."
+      },
+      {
+       "who": "A parent who prefers fresh foods (an imagined view)",
+       "says": "Fresh bread bought daily needs none, and fewer additives is a simple choice."
+      }
+     ],
+     "ask": "Which would you choose? What would you want to know?",
+     "a": "Answers vary. A strong answer gives a reason and says what evidence would help, such as how long bread keeps without any.",
+     "why": "Both views are fair. Preservatives reduce waste, and people can reasonably prefer food without them.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A baked loaf's crust and a pan of golden caramel both brown. What is different?",
+     "opts": [
+      "Caramel is baked in an oven",
+      "Both come from the same reaction",
+      "The loaf's crust has protein and sugar, and caramel has only sugar"
+     ],
+     "a": 2,
+     "why": "Bread holds sugars and proteins, so its browning is the Maillard reaction. Caramel from sugar alone is a different kind of browning.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Food cooks faster in boiling water if you turn up the flame.",
+     "a": false,
+     "why": "The water stays near 100 degrees, so the food gets no hotter. The extra heat makes more steam.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "A bacterium divides every 20 minutes. Starting with 1, how many are there after 1 hour?",
+     "a": "8",
+     "why": "There are 3 doublings in an hour: 1, 2, 4, 8.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which is not sensed by the taste buds? Sweet, sour, salty, mint's coolness.",
+     "a": "Mint's coolness, which is sensed by a cold sensor and not by taste buds.",
+     "why": "Sweet, sour and salty are tastes. Mint's coolness is a feeling.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why must the bags in the Keeping Test never be opened?",
+     "opts": [
+      "Opening makes the mould smaller",
+      "Spores can set off asthma and allergies",
+      "The bags would lose their label"
+     ],
+     "a": 0,
+     "why": "Mould spores float in the air and can be breathed in. The bags go unopened into the dustbin.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Flavour, fats and the fridge (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet checks that you can reason about smell, spoilage and how fast microbes grow.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A dosa tawa gets far hotter than boiling water in a pot. Why?",
+     "opts": [
+      "The tawa is made of better metal",
+      "Water cannot get hotter than its boiling point, because extra heat makes steam",
+      "The pot is thicker"
+     ],
+     "a": 1,
+     "why": "Boiling water stays at about 100 degrees Celsius. A dry tawa has no water to turn to steam, so it can get much hotter.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "The Maillard reaction joins sugars and ____ in strong heat.",
+     "a": [
+      "amino acids",
+      "protein",
+      "proteins"
+     ],
+     "why": "The pieces of protein, called amino acids, join the sugars and make hundreds of flavour molecules.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A chilli makes the mouth warmer in temperature.",
+     "a": false,
+     "why": "Capsaicin switches on the heat sensor. A thermometer would show no change.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Food spoils in 4 days at 24 degrees. Chemical changes go half as fast for each 10 degrees colder. About how long at 14 degrees?",
+     "opts": [
+      "About 8 days",
+      "About 40 days",
+      "About 2 days"
+     ],
+     "a": 2,
+     "why": "Ten degrees colder halves the speed, so the food keeps about twice as long, which is about 8 days. This is a rough rule only.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these in the order they happen when cooked rice spoils.",
+     "a": [
+      "Spores land on the rice",
+      "Microbes feed and multiply",
+      "The smell changes",
+      "The rice becomes unsafe to eat"
+     ],
+     "why": "Microbes must arrive first, then grow, then change the food, and only then does the food become unsafe.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each molecule to what it fires.",
+     "pairs": [
+      [
+       "capsaicin in chilli",
+       "the mouth's heat sensor"
+      ],
+      [
+       "menthol in mint",
+       "the mouth's cold sensor"
+      ],
+      [
+       "sugar",
+       "the sweet taste cells"
+      ],
+      [
+       "a smell molecule",
+       "a smell sensor high in the nose"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each molecule fits a particular sensor, and the sensor fires.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Why might two people taste the same food differently?",
+     "lines": 3,
+     "a": "People differ in their smell sensors and taste cells, and in what they have eaten before. Nobody can yet test whether two people share the same experience of a taste.",
+     "why": "A strong answer gives one cause of difference and notes that nobody can compare experiences directly.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Why does turmeric colour oil yellow but make water cloudy?",
+     "lines": 3,
+     "a": "The yellow molecules dissolve in fat and hardly at all in water. In oil the colour spreads through the liquid, and in water most of the powder stays as a cloud.",
+     "why": "A strong answer says that the molecules dissolve in oil and not in water.",
+     "outcome": 0
+    },
+    {
+     "t": "draw",
+     "p": "Draw the three ways food spoils: microbes, enzymes and oxygen, with an arrow to the food for each.",
+     "a": "A food in the middle with three arrows: tiny microbes, enzymes inside the food, and oxygen from the air.",
+     "why": "The drawing shows three separate causes of spoilage.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Do spices keep food from spoiling?",
+     "views": [
+      {
+       "who": "Jennifer Billing and Paul Sherman, American scientists who studied recipes from many countries",
+       "says": "Hot countries use more spices, which suggests that spices protect food from microbes."
+      },
+      {
+       "who": "A critic of that idea (an imagined view)",
+       "says": "Spices may be liked for flavour or tradition, and a pattern in recipes does not prove the cause."
+      }
+     ],
+     "ask": "Which view would you take? What would you test?",
+     "a": "Answers vary. A strong answer gives a reason and a test, such as keeping spiced and unspiced meat in the same way and comparing.",
+     "why": "Many spices slow bacteria in a dish, but whether that is why cooks use them is still argued.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Why do some people find coriander soapy?",
+     "opts": [
+      "People differ in their smell sensors",
+      "The coriander is not fresh",
+      "They have no tongue taste"
+     ],
+     "a": 0,
+     "why": "People have different sets of working smell sensors, so they can sense the same molecule differently.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "A bacterium divides every 20 minutes. Starting from 1, how many are there after 2 hours?",
+     "a": "64",
+     "why": "Two hours has 6 doublings: 1 × 2 × 2 × 2 × 2 × 2 × 2 = 64.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A fridge kills all the microbes in milk.",
+     "a": false,
+     "why": "A fridge slows growth, and most microbes begin again when the milk warms.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which does not keep food by taking out water? Salting, sun-drying, sugaring, a fridge.",
+     "a": "A fridge, because it slows microbes with cold and does not remove water.",
+     "why": "The other three take water out of food or tie it up.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why does honey keep for years in a jar?",
+     "opts": [
+      "It is full of preservatives",
+      "It has so little free water that microbes cannot grow",
+      "It is always kept cold"
+     ],
+     "a": 1,
+     "why": "Honey is mostly sugar, which holds on to the water so tightly that microbes cannot use it.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Pickles, preservatives and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet checks that you can compare views about preservatives and spices, and reason about open questions.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A pickle uses salt, sourness and oil together. Why?",
+     "opts": [
+      "Each one makes it taste better only",
+      "Each is a hurdle, and together they are stronger",
+      "Oil is the only one that works"
+     ],
+     "a": 1,
+     "why": "Salt takes out water, sourness stops many bacteria, and oil keeps air away. Several hurdles work better than one.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Scientists agree that spices were first added to food to protect it.",
+     "a": false,
+     "why": "This is debated. Spices slow bacteria, but people may have used them for flavour or tradition.",
+     "outcome": 7
+    },
+    {
+     "t": "fill",
+     "p": "Boiling water cannot get hotter than about 100 degrees because extra heat makes ____.",
+     "a": [
+      "steam"
+     ],
+     "why": "The extra heat turns more water into steam.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "A friend says chilli really raises the temperature of the mouth. How could you show it does not?",
+     "lines": 3,
+     "a": "Put a thermometer in the mouth before and after eating chilli, or compare the temperature of a sip of water. The thermometer would show no change, since capsaicin fires the heat sensor without heat.",
+     "why": "A strong answer describes a test that measures the temperature.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Should a shop be allowed to sell bread with added preservatives?",
+     "views": [
+      {
+       "who": "A baker (an imagined view)",
+       "says": "They stop waste and keep bread safe longer."
+      },
+      {
+       "who": "A food scientist (an imagined view)",
+       "says": "The amounts are tiny and limited by law, so the risk is very small."
+      },
+      {
+       "who": "A parent who prefers fresh foods (an imagined view)",
+       "says": "Fresh bread is a good choice, and fewer additives is easy to ask for."
+      }
+     ],
+     "ask": "Which view would you take? What would you want to know?",
+     "a": "Answers vary. A strong answer gives a reason and says what evidence would help.",
+     "why": "All three views have a good reason. The question is partly about science and partly about choices.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Idli batter has yeasts and bacteria. Why are they helpful but mould on a chapati is not?",
+     "opts": [
+      "Mould is always poisonous and yeast never is",
+      "They are the same microbes",
+      "Helpful microbes are invited in first, so there is no room for harmful ones"
+     ],
+     "a": 2,
+     "why": "In fermented food, helpful microbes fill the food and make acid. Mould on a chapati arrived uninvited and grows on food that has nothing to stop it.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "Chemical changes go about half as fast for each 10 degrees colder. How fast are they at 10 degrees compared with 30 degrees?",
+     "a": "1/4 as fast",
+     "why": "Two drops of 10 degrees halve the speed twice, so they run at 1/2 × 1/2 = 1/4 of the speed.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Write one question about taste or flavour that nobody can answer yet. Say how a scientist might begin.",
+     "lines": 3,
+     "a": "For example: can we predict a smell from the shape of its molecule? A scientist might collect many smells and molecules and look for patterns with a computer.",
+     "why": "Any real open question is fine. A strong answer names something that could be measured.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw the path of a smell from a spoonful of food to the brain.",
+     "a": "A mouth, an arrow up behind the roof of the mouth into the nose, smell sensors high in the nose, and a nerve to the brain.",
+     "why": "The drawing shows that the smell travels to the nose from the back of the mouth.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why will a pot of boiling dal never brown?",
+     "opts": [
+      "It stays near 100 degrees, which is too cool for browning",
+      "Dal has no sugar",
+      "Water prevents all chemical changes"
+     ],
+     "a": 0,
+     "why": "Browning needs about 140 degrees Celsius or more. Water stays near 100, so the Maillard reaction cannot take off.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Pinching your nose makes sweetness vanish.",
+     "a": false,
+     "why": "Sweetness is sensed by the tongue. Pinching the nose takes away the smell part of flavour.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Turmeric is fried in oil and the oil turns yellow. What does that show?",
+     "opts": [
+      "Oil is yellow",
+      "The yellow molecules dissolve in fat",
+      "Turmeric is a kind of oil"
+     ],
+     "a": 1,
+     "why": "Many flavour and colour molecules dissolve in fat and not in water, and that is why spices are tempered in oil.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each kind of spoilage to its cause.",
+     "pairs": [
+      [
+       "bacteria on rice",
+       "living microbes"
+      ],
+      [
+       "a cut apple browning",
+       "its own enzymes and oxygen"
+      ],
+      [
+       "old oil smelling sharp",
+       "oxygen attacking fats"
+      ],
+      [
+       "bread with fuzz",
+       "a mould from spores in the air"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each spoilage has its own cause.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Some families, such as many Jain families, avoid fermented foods and food kept overnight. Others value them. Write one respectful sentence about each view.",
+     "lines": 3,
+     "a": "Many Jain families avoid such foods because they hold countless tiny living beings, and they follow non-harm. Other families value fermented foods for their flavour and nourishment. Both views are about how people live with microbes.",
+     "why": "A strong answer states each view fairly, without saying that one is right.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "How could you fairly test whether spices protect meat?",
+     "opts": [
+      "Taste both and choose",
+      "Ask a friend",
+      "Keep spiced and plain meat the same way and compare"
+     ],
+     "a": 2,
+     "why": "A fair test changes only the spices and keeps everything else the same. Never taste meat that may have gone off, and ask a grown-up to run such a test.",
+     "outcome": 7
+    }
+   ]
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Look at dried red chillies, papad or vathal on a rooftop or a shelf. Notice that they are completely dry and ask yourself why they do not grow mould.",
+   "art": "Red chillies spread on a rooftop mat in the Sun."
+  },
+  {
+   "text": "Open a jar of pickle and look at it. Notice the salt, the oil on top and the sourness. Which of them is keeping it?",
+   "art": "A jar of mango pickle with oil on top."
+  },
+  {
+   "text": "Pinch your nose while eating a piece of fruit, then let go. Notice what changes in the flavour.",
+   "art": "A child pinching the nose while chewing a piece of fruit."
+  },
+  {
+   "text": "Watch the tadka sizzle when mustard seeds meet hot oil. Notice how the smell rises and how the oil takes the colour of the spices.",
+   "art": "Mustard seeds popping in hot oil in a small pan."
+  },
+  {
+   "text": "Look at the crust of a loaf, a dosa or a roasted chapati. Notice the golden-brown places where the heat was strongest and the pale places where it was not.",
+   "art": "A dosa with golden-brown edges and a pale centre."
+  },
+  {
+   "text": "Look in the fridge door and the cold shelf. Notice what the family keeps cold, and what is kept dry, salted or sour instead.",
+   "art": "A fridge shelf beside a shelf of jars with pickle and dried food."
+  }
+ ],
+ "applications": [
+  "Fishing families on the coasts dry and salt fish in the Sun so that it keeps for months without ice or power.",
+  "A cook who adds a spoon of curd to lukewarm milk uses helpful microbes to turn it into curd, which keeps longer than milk.",
+  "A dairy heats milk at 72 degrees Celsius for 15 seconds and cools it. This pasteurising kills most harmful microbes, and packet milk keeps longer.",
+  "Canning factories seal food in tins and heat them. The heat kills microbes and the seal keeps new ones out, as Nicolas Appert showed in 1810.",
+  "Bakers adjust the oven temperature and the time so that bread browns without burning, and so that very little acrylamide forms.",
+  "Food scientists use pH, the scale of sourness, to decide if a food is safe to keep in a jar at home.",
+  "Chefs and perfume makers train their noses to tell many smells apart, because most of flavour is smell."
+ ],
+ "ask_kids": "Pinch your nose the next time you eat a piece of fruit. What happens to the flavour when you let go?",
+ "jokes": [
+  {
+   "j": "Why was the fish put in salt?",
+   "a": "It was in a pickle."
+  },
+  {
+   "j": "Why do bacteria make terrible dinner guests?",
+   "a": "They double in number every twenty minutes."
+  },
+  {
+   "j": "Why is dosa batter such a good scientist?",
+   "a": "It rises to every occasion overnight."
+  },
+  {
+   "j": "Why does a boiling pot never get hotter than 100 degrees?",
+   "a": "Any extra heat just goes up in steam."
+  },
+  {
+   "j": "What do you call a mango that you can keep all year?",
+   "a": "A real keeper."
+  },
+  {
+   "j": "Why did the chilli fail the thermometer test?",
+   "a": "It was hot to the tongue but not to the thermometer."
+  },
+  {
+   "j": "What is a pickle's favourite subject?",
+   "a": "Salt-ematics."
+  },
+  {
+   "j": "Why does food taste dull when you have a cold?",
+   "a": "The flavour is knocking on a door that is blocked."
+  },
+  {
+   "j": "How do you make mint feel cold without a fridge?",
+   "a": "Just add menthol."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "One bacterium divides into two every 20 minutes, and each new one divides again. Find how many there are after 1 hour, 2 hours and 3 hours. After how long are there more than 1,000? Then, if cold makes the dividing take 80 minutes instead of 20, how many are there after 2 hours?",
+   "answer": "8 after 1 hour, 64 after 2 hours, 512 after 3 hours. More than 1,000 after 200 minutes, which is 3 hours 20 minutes. With 80 minutes for each division, there are 2 after 2 hours.",
+   "explain": "Each hour has three 20-minute doublings, so 2 × 2 × 2 = 8. Two hours is six doublings, so 64. Three hours is nine doublings, so 512. One more doubling makes 1,024, which is ten doublings or 200 minutes. At 80 minutes for each division, 2 hours (120 minutes) has just 1 doubling, which makes 2 bacteria, and a second is not yet complete.",
+   "math_unit": "math.number-sense.powers-and-roots.L5",
+   "how": "e1",
+   "context": "This problem turns the growth of microbes on food into doubling numbers, and compares warm and cold storage.",
+   "why_maths": "Doubling grows far faster than adding, and that is why food left out for one day is risky and food in the cold is safer."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.changes.L5",
+  "title": "One Fire, Many Speeds",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Why does food go off, and how do we keep it?",
+   "channel": "Search for a short explainer from a science museum or a university",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see microbes at work on food and the old ways of keeping it.",
+   "check": "Not yet chosen. A parent should preview any video for accuracy against this lesson before use."
+  },
+  {
+   "title": "The Maillard reaction and caramelisation",
+   "channel": "Search for a short explainer from a food science lab or a university",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the two kinds of browning side by side.",
+   "check": "Not yet chosen. A parent should preview it."
+  },
+  {
+   "title": "How taste and smell work together",
+   "channel": "Search for a short explainer from a science museum or a university",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how the nose and the tongue share flavour.",
+   "check": "Not yet chosen. A parent should preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-bags",
+   "item": "Small clear zip bags, 20 or more, or small clear lidded boxes",
+   "kind": "material",
+   "why": "For the Keeping Test, so mould can be seen without opening. About Rs 30 to 60 for a packet of zip bags.",
+   "url": "https://www.amazon.in/s?k=small+zip+lock+bags",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use five small clear boxes with lids or clear food containers, and tape the lids shut."
+  },
+  {
+   "id": "b-clingfilm",
+   "item": "A roll of cling film or a clear plastic sheet",
+   "kind": "material",
+   "why": "For the lid of the sun-dryer. About Rs 40 to 100.",
+   "url": "https://www.amazon.in/s?k=cling+film",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Cut a clear plastic bag open to make a sheet."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the 24 keeping cards and the answer slips",
+   "kind": "printing",
+   "why": "For the card game. About Rs 2 to 5 a page at a print shop.",
+   "url": "any print or stationery shop",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Write the cards by hand on 24 pieces of paper cut to the same size."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Why does a lid on a pot of boiling water get wet underneath?",
+   "a": "Steam is water as a gas, and it turns back into drops on the cooler lid."
+  },
+  {
+   "q": "What makes dosa batter rise overnight?",
+   "a": "Yeasts and bacteria feed on sugar and make gas."
+  },
+  {
+   "q": "Which five tastes does the tongue sense?",
+   "a": "Sweet, sour, salty, bitter and umami."
+  },
+  {
+   "q": "Why do we keep milk in the fridge?",
+   "a": "Cold slows the growth of microbes."
+  },
+  {
+   "q": "What happens to a cut apple left on the table?",
+   "a": "It turns brown as enzymes and oxygen change it."
+  },
+  {
+   "q": "What is a microbe?",
+   "a": "A living being too small to see without a microscope."
+  }
+ ],
+ "warm": {
+  "words": [
+   "STEAM",
+   "YEAST",
+   "MOULD",
+   "SPORE",
+   "SALTS"
+  ],
+  "quiz": [
+   [
+    "Boiling water stays at about 100 degrees however high the flame is.",
+    true,
+    "Extra heat turns more water into steam."
+   ],
+   [
+    "The Maillard reaction needs sugars and amino acids.",
+    true,
+    "They join in strong heat and make flavour and colour."
+   ],
+   [
+    "Caramelising needs protein.",
+    false,
+    "Plain sugar browns by itself when heated."
+   ],
+   [
+    "Most of flavour comes from the nose.",
+    true,
+    "Smell molecules reach the nose from the back of the mouth."
+   ],
+   [
+    "A chilli raises the temperature of the mouth.",
+    false,
+    "Capsaicin switches on a heat sensor with no real heat."
+   ],
+   [
+    "Salt keeps fish by drawing the water out.",
+    true,
+    "Microbes need water to grow."
+   ],
+   [
+    "A fridge kills all the microbes in milk.",
+    false,
+    "It only slows them."
+   ],
+   [
+    "Mould spores in a bag are safe to sniff.",
+    false,
+    "Spores can set off asthma and allergies."
+   ],
+   [
+    "Sourness helps to keep food.",
+    true,
+    "Most harmful bacteria cannot grow in sour food."
+   ],
+   [
+    "Scientists can predict a smell from a molecule's shape.",
+    false,
+    "This is still an open problem."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Salting",
+     "Sun-drying",
+     "Sugaring",
+     "Boiling"
+    ],
+    "Boiling",
+    "The first three take out water. Boiling kills microbes with heat."
+   ],
+   [
+    [
+     "Capsaicin",
+     "Menthol",
+     "Umami",
+     "Mould"
+    ],
+    "Mould",
+    "The first three are about taste and feeling in the mouth."
+   ],
+   [
+    [
+     "Curd",
+     "Kanji",
+     "Idli batter",
+     "Fresh milk"
+    ],
+    "Fresh milk",
+    "The first three are fermented."
+   ],
+   [
+    [
+     "Yeast",
+     "Bacterium",
+     "Mould",
+     "Enzyme"
+    ],
+    "Enzyme",
+    "The first three are living beings. An enzyme is a molecule."
+   ],
+   [
+    [
+     "Tawa",
+     "Frying oil",
+     "Boiling water",
+     "Hot sand"
+    ],
+    "Boiling water",
+    "The first three can reach more than 100 degrees."
+   ]
+  ]
+ },
+ "cards_mins": 25,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a1",
+   "a2",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
  }
 }
