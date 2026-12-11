@@ -1,0 +1,663 @@
+{
+ "id": "sci.community.transport-and-communication.L4",
+ "title": "Transport and communication, then and now: how things and messages came to travel separately, and what each still costs",
+ "level": 4,
+ "summary": {
+  "text": "Two hundred years ago, news from Chennai reached Delhi no faster than a horse could carry it. Today a message crosses the world in less than a second, yet a parcel still takes days. Why did messages become so much faster than things? In this lesson you race a runner against a knock code to find out what 'fast' means for a message. Then you follow transport from muscle, wind and steam to electric trains, and communication from runners and drums to radio and satellites, and ask what each gain has cost.",
+  "art": "A split picture: on one side a runner with a message stick and a horse rider on a dusty road, on the other a child holding a phone beside a parcel van, with the same two cities marked at each end."
+ },
+ "intro": {
+  "hook": "Think of someone you know who lives far away. You could send that person a photo of a laddu right now, and it would arrive before you finish this sentence. How long would it take to send the laddu?",
+  "text": "The photo and the laddu travel in completely different ways. The laddu is a thing, and a thing must be carried the whole way by something that moves. That is transport. The photo is a pattern, and a pattern can be copied from place to place with nothing solid making the journey. That is communication. For most of history the two were tied together, because the only way to send a pattern was to carry a thing that held it. Today you will find out how they came apart, and how they still depend on each other.",
+  "art": "A laddu on a plate beside a phone showing a photo of the same laddu, with a dotted arrow from the phone racing ahead of a small delivery cycle carrying a box."
+ },
+ "outcomes": [
+  "I can say what transport moves and what communication moves, and give an example where the two are joined.",
+  "I can explain why loads move more easily on water and on rails than on a rough road.",
+  "I can compare one journey across five ages of travel, and say what made each age faster.",
+  "I can explain why going faster costs more energy, and name a way of travelling that uses little.",
+  "I can explain how the telegraph let a message travel without a messenger, and how radio did it without a wire.",
+  "I can explain why a network needs addresses and relays, using a PIN code as an example.",
+  "I can test two ways of sending a message and say why 'fastest' depends on how long the message is.",
+  "I can give one gain and one cost of modern transport or communication, and one question that is still argued over."
+ ],
+ "explanations": [
+  {
+   "concept": "Transport moves things, and communication moves patterns",
+   "status": "defined",
+   "definition": "Transport is the carrying of people and things from one place to another. Communication is the passing of a message, which is a pattern that means something to the one who receives it.",
+   "description": "A sack of rice sent from Thanjavur to Chennai has to make the whole journey itself. Something must carry it every metre of the way. A message is different. The words 'the rice has been sent' can be written on paper, spoken down a wire or flashed with a lamp. Whatever carries them, the same message arrives. So a message is a pattern, and a pattern can be copied onto anything. The rice cannot be copied. This one difference explains most of the history in this lesson. A pattern can travel on things far lighter and faster than a lorry.",
+   "examples": [
+    "A printed train ticket and a ticket on a phone are the same message carried in two ways.",
+    "A letter is both at once: a thing that must be transported, holding a pattern that communicates."
+   ],
+   "perspectives": [],
+   "one_view": "These are the working definitions used by engineers and historians, and they are not in dispute.",
+   "art": "A sack of rice on a lorry with a long road ahead, and above it the words 'rice sent' shown three ways: on a paper slip, on a telephone wire and as flashes from a lamp.",
+   "context": "This card defines transport and communication and gives the difference between a thing and a pattern, which the whole lesson builds on."
+  },
+  {
+   "concept": "For most of history, a message could travel only as fast as whoever carried it",
+   "status": "defined",
+   "definition": "Before about 1800, nearly every message that went further than a shout was carried by a person, a horse, a ship or a bird.",
+   "description": "Because a letter is a thing, news once moved at the speed of transport. A good runner covers about 10 kilometres in an hour and then must rest. Rulers solved this with relays. Runners or riders waited at stations along the road, and each carried the bag to the next station at full speed. A message never rested, though every carrier did. In this way news could cover 150 to 300 kilometres in a day. A homing pigeon flies at about 80 kilometres an hour, but only back to the loft where the bird was raised. That was the limit for thousands of years.",
+   "examples": [
+    "The traveller Ibn Battuta, who reached Delhi about 1333 CE, described the foot post of the Sultan. Runners stood about a third of a mile apart, each with a rod hung with bells, so that the next runner heard the bells and was ready.",
+    "The Inca of South America sent runners called chasquis along mountain roads with knotted cords that held numbers.",
+    "In 1815, news of a great battle in Belgium took about three days to reach London, 350 kilometres away."
+   ],
+   "perspectives": [],
+   "one_view": "The speeds of runners, horses and relay posts are well recorded and agreed.",
+   "art": "A chain of runners along a road, each handing a bag to the next at a small roadside hut, with a rod of bells in the hand of the one arriving.",
+   "context": "This card shows the old limit: a message was a carried thing, so news moved at the speed of runners, riders, ships and birds."
+  },
+  {
+   "concept": "Muscles set the first limits on speed and load",
+   "status": "defined",
+   "definition": "Power is how fast energy is supplied, measured in watts. A carrier with more power can move a load faster or move a bigger load.",
+   "description": "Why were those speeds so low? All the energy came from food, through muscle. A fit person can keep up about 100 watts for hours, which is the power of one old light bulb. A bullock gives about 500 watts and a horse about 750. With that power a person can carry about 25 kilograms for 25 kilometres in a day. A pair of bullocks pulls a cart of about one tonne at walking pace. The wheel helps, because rolling wastes far less energy than dragging. But a wheel adds no power. So for thousands of years the size of a town was limited by how much food muscles could bring in each day.",
+   "examples": [
+    "Porters in the Himalaya still carry loads to villages that no road reaches, and mules carry supplies for the army on high paths.",
+    "The oldest known pictures and remains of wheeled carts are about 5,500 years old.",
+    "Clay toy carts with wheels have been found in the cities of the Indus valley."
+   ],
+   "perspectives": [],
+   "one_view": "The power of people and working animals has been measured and is agreed.",
+   "art": "Three figures with their power written beside them in watts: a person carrying a headload, a bullock cart and a horse rider.",
+   "context": "This card explains why early transport was slow: its power came only from the muscles of people and other animals."
+  },
+  {
+   "concept": "Water carries heavy loads cheaply",
+   "status": "defined",
+   "definition": "A floating load is held up by the water, and at low speed water resists motion very little. So the same pull moves far more on water than on land.",
+   "description": "There was one way to move far more with the same muscles. Put the load on water. A boat's weight is carried by the water, so nothing has to be held up or rolled over bumps. A horse that pulls about one tonne in a cart on a road can pull about thirty tonnes in a barge on a canal. That is why the great old cities stand on rivers and coasts. On the Tamil coast, fishers tied logs together to make a raft called a kattumaram, which means 'tied wood'. The English word catamaran comes from it. Even today, ships carry more than four-fifths of all the goods traded between countries.",
+   "examples": [
+    "In the backwaters of Kerala, long boats called kettuvallam carried rice and spices to the ports for centuries.",
+    "The planks of old ships on the west coast of India were sewn together with coconut-fibre rope and used no nails."
+   ],
+   "perspectives": [
+    {
+     "who": "S. R. Rao, the archaeologist who dug at Lothal in Gujarat in the 1950s",
+     "explanation": "He identified a large brick-lined basin there, about 215 metres long and more than 4,000 years old, as a dock where sea-going boats were loaded. That would make it one of the oldest docks known."
+    },
+    {
+     "who": "Lawrence Leshnik in 1968, and other critics",
+     "explanation": "They argued that the basin was a tank for storing fresh water, because its inlet seemed badly placed for boats. In 2024 a team at the Indian Institute of Technology Gandhinagar traced an old river channel beside the site on satellite pictures, which supports the dock view. The question is not fully closed."
+    }
+   ],
+   "art": "A horse on a towpath pulling a loaded barge along a canal, beside the same horse pulling a much smaller cart on a road, with the loads labelled thirty tonnes and one tonne.",
+   "context": "This card explains why boats and ships have always carried the heaviest loads: water holds the weight and resists slow motion very little."
+  },
+  {
+   "concept": "Wind was the first engine that needed no food, and the monsoon was a timetable",
+   "status": "defined",
+   "definition": "A sail catches moving air and uses its push to drive a boat. The monsoon is a wind over the Indian Ocean that blows one way for some months and the other way for the rest of the year.",
+   "description": "On water, people found a source of power beyond muscle. A sail takes energy from the wind. Sailors of the Indian Ocean learned that from about June to September the wind blows steadily from the south-west, towards India. From about November to February it blows back from the north-east. A ship could cross from Arabia to the Kerala coast with one wind and go home with the other. So the sea had a timetable, set by the seasons. Pepper, cloth, beads and ideas moved on it for more than two thousand years.",
+   "examples": [
+    "The Roman writer Pliny, in the first century CE, recorded that a ship using this wind could reach Muziris on the Kerala coast in about forty days from the mouth of the Red Sea.",
+    "Ports had busy and quiet seasons, and merchants often stayed for months waiting for the wind to turn."
+   ],
+   "perspectives": [],
+   "one_view": "The pattern of the monsoon winds and its use by sailors is recorded in many old sources and agreed.",
+   "art": "A map of the Arabian Sea with a curved arrow from Arabia to Kerala marked June to September, a return arrow marked November to February, and a sailing ship on each.",
+   "context": "This card adds wind to muscle as a source of power, and shows how the monsoon set the timetable of sea trade to India."
+  },
+  {
+   "concept": "A traveller has to know where they are: finding the way with the sky, and with instruments",
+   "status": "defined",
+   "definition": "Navigation is the skill of knowing where you are and which way to go, especially at sea where there are no landmarks.",
+   "description": "A ship out of sight of land needs more than wind. The sailors of the Pacific islands crossed thousands of kilometres of open sea in double-hulled canoes, with no instruments. They learned the points where each star rises and sets. They read the direction of the long ocean swells by the way the canoe rocked, and they watched the flight of birds who nest on land. Arab, Indian and Chinese sailors measured the height of the Pole Star above the horizon to know how far north they were. The magnetic compass, first used at sea in China about 1100 CE, gave direction under cloud. Today satellites do this work, which a later card explains.",
+   "examples": [
+    "In 1976 Mau Piailug, a navigator from the small island of Satawal, guided the canoe Hokule'a about 4,000 kilometres from Hawaii to Tahiti with no instruments.",
+    "A simple wooden board on a knotted string, called a kamal, was used on Indian Ocean ships to measure the height of a star."
+   ],
+   "perspectives": [
+    {
+     "who": "Andrew Sharp, a historian in New Zealand, in 1956",
+     "explanation": "He argued that the Pacific islands were settled by accident, by canoes blown off course, because nobody could steer so far without instruments."
+    },
+    {
+     "who": "Pacific navigators, and the researchers Ben Finney and David Lewis who sailed with them in the 1960s and 1970s",
+     "explanation": "They showed by sailing the routes that the old methods work. Computer studies of winds and currents also found that drifting canoes would almost never reach the islands. Sharp's view is no longer held."
+    }
+   ],
+   "art": "A double-hulled canoe at night under a sky of stars, with one sailor pointing to a star near the horizon and long swells drawn as curved lines crossing the sea.",
+   "context": "This card covers the knowledge side of transport: how travellers found their way across open sea, with and without instruments."
+  },
+  {
+   "concept": "Engines turn heat into motion, and railways joined the engine to a smooth steel track",
+   "status": "defined",
+   "definition": "An engine is a machine that turns the heat of a burning fuel, or electricity, into motion. A railway runs steel wheels on steel rails, which roll with very little resistance.",
+   "description": "The great change came when people learned to get motion from heat. Burning coal boils water, and the steam pushes a piston that turns wheels. One early locomotive gave the power of dozens of horses and did not tire. Rails solved the other half of the problem. A hard steel wheel on a hard steel rail hardly sinks in, so it rolls with several times less resistance than a tyre on a road. India's first passenger train ran on 16 April 1853, from Bombay to Thane, a distance of 34 kilometres. A modern Indian goods locomotive gives about 9,000 kilowatts, as much as 12,000 horses, and pulls several thousand tonnes.",
+   "examples": [
+    "Today most Indian trains are pulled by electric locomotives, which take their power from a wire above the track.",
+    "One goods train can carry what would need more than two hundred lorries."
+   ],
+   "perspectives": [
+    {
+     "who": "Railway builders and many historians",
+     "explanation": "Railways joined distant regions, carried grain to places where crops had failed and let ordinary people travel far for the first time."
+    },
+    {
+     "who": "Mohandas Gandhi, in Hind Swaraj, 1909, chapter 9",
+     "explanation": "He argued that railways in India mainly served the rulers. They carried grain away to wherever the price was highest, spread plague from town to town and made people rush. He asked if faster was the same as better."
+    },
+    {
+     "who": "Historians of the Indian economy, such as Dadabhai Naoroji in the 1800s",
+     "explanation": "The lines were laid out to carry cotton, coal and other raw goods to the ports for export, and Indian taxpayers paid a guaranteed profit to the British companies that built them."
+    }
+   ],
+   "art": "A steam locomotive of the 1850s pulling carriages out of an Indian station, and beside it a modern electric goods locomotive under an overhead wire, with their power written in kilowatts.",
+   "context": "This card explains the two ideas behind the railway, an engine and a low-resistance track, and gives three views on what railways did for India."
+  },
+  {
+   "concept": "Agreed standards let journeys join up: one gauge, one box, one time",
+   "status": "defined",
+   "definition": "A standard is a size, a rule or a measure that everyone agrees to use, so that parts made by different people fit together.",
+   "description": "A powerful engine is of little use if the journey keeps stopping. Three agreements removed three stops. The first is gauge, the distance between the two rails. A train cannot run onto track of another gauge, so everything had to be unloaded where two gauges met. Since 1992 India has been changing its lines to one broad gauge. The second is the container, a steel box of fixed size that fits ships, trains and lorries alike. It was first shipped in 1956. The third is time. Each town once set its clocks by its own noon. Trains needed one timetable, so railways made the towns along a line keep the same time.",
+   "examples": [
+    "Before containers, a ship might spend more days in port being loaded by hand than at sea.",
+    "India took one standard time for the whole country in 1906. Calcutta and Bombay kept their own local times for many years after that."
+   ],
+   "perspectives": [],
+   "one_view": "That shared standards speed up transport is plain from the records of ports and railways.",
+   "art": "Three small pictures: two railway tracks of different widths meeting at a platform piled with goods, a crane lifting a container from a ship to a train, and two station clocks showing the same time.",
+   "context": "This card shows that agreements, and not only engines, made transport fast: one track width, one size of box and one shared time."
+  },
+  {
+   "concept": "One journey in five ages: Chennai to Delhi",
+   "status": "defined",
+   "definition": "The time a journey takes is its distance divided by the average speed, counting every stop.",
+   "description": "Put the pieces together on one route. Chennai to Delhi is about 2,200 kilometres by land. On foot, at 30 kilometres a day, it takes about 73 days. By bullock cart it takes about as long, though the cart carries far more. With relays of horses, a letter could do it in about two weeks. An express train of the 1930s took about two days. A fast train today takes about 28 hours, and an aeroplane under 3 hours. Each step used a new source of power or a smoother path. Notice also what did not change for thousands of years, and how much changed in the last two hundred.",
+   "examples": [
+    "From walking to flying, the journey became about 600 times shorter in time.",
+    "A phone call between the two cities connects in a few seconds, which no way of carrying a thing can match."
+   ],
+   "perspectives": [],
+   "one_view": "These are worked figures from distance and speed. The exact times vary with the route and the train.",
+   "art": "A bar chart of one journey with five bars of very different lengths labelled on foot, bullock cart, horse relay, train and aeroplane, with the times written on each.",
+   "context": "This card compares one long Indian journey across five ages of travel, to show how much and how recently travel time has shrunk."
+  },
+  {
+   "concept": "Speed has a price in energy",
+   "status": "defined",
+   "definition": "The faster a vehicle goes, the harder the air pushes back. At double the speed the air resistance is about four times as great, so each kilometre costs more energy.",
+   "description": "The fast ways are not free. A vehicle has to push air aside, and the air pushes back much harder at higher speed. So an aeroplane or a fast car spends far more energy on each kilometre than a slow vehicle of the same weight. The other cost is empty seats. A car with one person in it uses roughly ten times as much energy, for each passenger and each kilometre, as a full bus or train. The lightest traveller of all is a person on a bicycle. In 1973 the engineer S. S. Wilson compared many animals and machines. He found that a cyclist uses less energy to move a kilogram one kilometre than any of the others.",
+   "examples": [
+    "Most of the fuel burnt by transport today is oil, and burning it puts carbon dioxide and soot into the air.",
+    "A goods ship is slow, and that is part of why it is the cheapest way to move a tonne."
+   ],
+   "perspectives": [],
+   "one_view": "The growth of air resistance with speed and the energy figures for vehicles are measured and agreed.",
+   "art": "A row of travellers, a cyclist, a full bus, a train, a car with one person and an aeroplane, each with a fuel gauge showing the energy used for one passenger over one kilometre.",
+   "context": "This card gives the cost of fast travel: energy use climbs steeply with speed and with empty seats, and the bicycle uses least."
+  },
+  {
+   "concept": "Does faster travel save time? People seem to travel for about an hour a day in every age",
+   "status": "idea",
+   "definition": "When travel gets faster, people may not spend less time travelling. They may go further in the same time.",
+   "description": "One would expect faster transport to give people more free time. In the 1970s Yacov Zahavi, a transport engineer, gathered travel records from many cities. He found that people spent about one hour a day on the move, in rich places and poor, by foot and by car. The physicist Cesare Marchetti argued in 1994 that this has held since ancient times. Old walking cities were about 5 kilometres across, which is an hour's walk out and back. Cities grew wider with each faster vehicle. If this is right, speed does not give time back. It makes the daily world bigger.",
+   "examples": [
+    "When a new metro line opens, many people use it to live further from their work and do not shorten their day.",
+    "Widened roads in many cities have filled up with new traffic within a few years."
+   ],
+   "perspectives": [
+    {
+     "who": "Yacov Zahavi in the 1970s and Cesare Marchetti in 1994",
+     "explanation": "The daily travel time is close to constant across places and centuries. People seem to have a fixed amount of time they are willing to spend moving."
+    },
+    {
+     "who": "Transport researchers who have rechecked the figures, among them Patricia Mokhtarian",
+     "explanation": "The average hides wide differences. Many people in large Indian cities travel for two or three hours a day, and women, older people and those without vehicles show different patterns. The 'one hour' is a rough average and should not be treated as a law."
+    }
+   ],
+   "art": "Three maps of a city at the same scale, a small walking city, a larger tram city and a very wide car city, each with a clock showing one hour.",
+   "context": "This card questions the idea that faster transport saves time, and gives the evidence for and against a constant daily travel time."
+  },
+  {
+   "concept": "Signals faster than any runner: drums, fires and flags need a code and a clear path",
+   "status": "defined",
+   "definition": "A signal is a change that can be noticed from far away, such as a sound, a light or a moving shape. A code is an agreement about what each signal means.",
+   "description": "Now turn from things to messages. People always knew two carriers faster than a runner: sound and light. A drum can be heard several kilometres away. A fire on a hilltop can be seen from the next hill. To send more than 'danger', the sender and the receiver must agree on a code beforehand. In the 1790s Claude Chappe in France built towers about 10 kilometres apart, each with wooden arms that could be set in many positions. Watchers with telescopes copied each position to the next tower. A message crossed France in under an hour. But fog, rain and night stopped it, and every tower needed people on watch.",
+   "examples": [
+    "The Yoruba people of West Africa play a drum whose pitch can be changed by squeezing. Their language uses pitch to tell words apart, so the drum can follow the tune of a sentence.",
+    "In Kongthong, a village in Meghalaya, each person is given a short tune of their own at birth, and people call each other across the hills by whistling it."
+   ],
+   "perspectives": [],
+   "one_view": "How drum, fire and tower signals worked is well recorded and agreed.",
+   "art": "A line of hilltop towers with jointed wooden arms set in different positions, a watcher with a telescope on each, and rain clouds hiding one tower in the middle of the line.",
+   "context": "This card shows the first ways a message outran a messenger, using sound and light with an agreed code, and their limits."
+  },
+  {
+   "concept": "The electric telegraph separated the message from the messenger",
+   "status": "defined",
+   "definition": "A telegraph sends a message as pulses of electric current along a wire. A code of short and long pulses stands for the letters.",
+   "description": "The lasting break came with electricity. A change in an electric current at one end of a wire shows up at the other end almost at once, by day or night and in any weather. In the 1830s and 1840s inventors in several countries turned this into the telegraph. A key at one end switched the current on and off, and the pattern of pulses spelled out letters. In India, William O'Shaughnessy, a doctor in Calcutta, tested a line in 1839 and opened the first working line in 1851. In 1870 a cable laid along the sea floor joined Bombay to London. A message that had taken a month by ship now took a few hours.",
+   "examples": [
+    "Seebchunder Nandy, who had worked with O'Shaughnessy from the first tests, supervised the laying of hundreds of kilometres of line and became one of the first Indian officers of the telegraph service.",
+    "India's telegram service sent its last telegram in July 2013."
+   ],
+   "perspectives": [],
+   "one_view": "The working of the telegraph and these dates are recorded history.",
+   "art": "A telegraph key on a desk with a wire leading out of a window, across poles and under the sea to a second desk far away where a paper strip shows dots and dashes.",
+   "context": "This card marks the moment communication left transport behind: electric pulses in a wire carried a message with no messenger."
+  },
+  {
+   "concept": "Radio waves carry messages with no wire at all",
+   "status": "defined",
+   "definition": "Radio waves are waves of the same family as light, which our eyes cannot see. They spread out from an aerial through air and empty space, and can pass through walls.",
+   "description": "A wire has to be laid, and a ship at sea cannot trail one. In 1888 Heinrich Hertz in Germany showed that an electric spark sends out invisible waves. In 1895, in Calcutta, Jagadish Chandra Bose sent such waves through walls and through a person's body. At the far side they rang a bell and set off a small charge of gunpowder. Guglielmo Marconi in Italy built this kind of work into a system for sending telegraph code, and in 1901 he signalled across the Atlantic Ocean. Later, voices and music were sent the same way. One sender could now reach lakhs of listeners at the same moment.",
+   "examples": [
+    "A mobile phone is a small radio sender and receiver. It talks to the nearest tower by radio waves, and the tower passes the call on.",
+    "All India Radio took its name in 1936. Television came to Delhi in 1959."
+   ],
+   "perspectives": [
+    {
+     "who": "The Nobel committee in 1909, and many textbooks",
+     "explanation": "Marconi, with Karl Ferdinand Braun, is credited with wireless telegraphy, because he built a working service that ships and newspapers could use."
+    },
+    {
+     "who": "Historians of radio, among them Probir Bondyopadhyay in 1998",
+     "explanation": "Bose showed wireless signalling in public before Marconi and invented a detector of the kind Marconi used in 1901. Bose chose not to patent most of his work. Oliver Lodge in England, Alexander Popov in Russia and Nikola Tesla in the United States also have claims. Radio had several makers."
+    }
+   ],
+   "art": "A man in 1890s Calcutta beside a small spark device, with rings of waves passing through a wall to ring a bell in the next room, and beside it a modern phone and a tower joined by the same kind of rings.",
+   "context": "This card explains radio, which freed messages from wires, and gives the argument over who deserves the credit."
+  },
+  {
+   "concept": "A network needs addresses and relays, from the PIN code to the internet",
+   "status": "defined",
+   "definition": "A network is many places joined by links. An address tells the network where a thing or a message must go, and a relay passes it on at each joining point.",
+   "description": "With many senders and many receivers, a new problem appears: how does a message find the right one? The post answers with an address. India's PIN code, begun in 1972, has six digits. The first digit names one of nine zones of the country, the next two narrow it to a sorting district, and the last three name the post office. A sorter needs to read only one part at each step. The internet works in a similar way. A photo is cut into small pieces called packets. Each packet carries the address of the phone it is going to. Machines called routers read the address and pass each packet along, and the pieces are joined up at the end.",
+   "examples": [
+    "Shriram Bhikaji Velankar, an officer of the postal service and a Sanskrit poet, designed the PIN code.",
+    "Paul Baran in the United States and Donald Davies in Britain worked out packet sending separately in the 1960s. Radia Perlman, in 1985, found the method by which the joining machines avoid sending packets round in circles."
+   ],
+   "perspectives": [],
+   "one_view": "How postal codes and packet networks work is an engineering design and is not in dispute.",
+   "art": "A six-digit PIN code with brackets under the first digit, the next two and the last three, labelled zone, district and post office, beside a photo cut into four numbered pieces taking different paths to one phone.",
+   "context": "This card explains how a message finds one receiver among crores: an address read in parts, and relays that pass it on."
+  },
+  {
+   "concept": "Satellites relay messages, and they tell vehicles where they are",
+   "status": "defined",
+   "definition": "A communication satellite is a relay in space that receives radio signals from the ground and sends them back down to a wide area. Navigation satellites send timed signals from which a receiver can work out its own position.",
+   "description": "Radio waves travel in straight lines, and the Earth is curved, so a tower cannot reach far. A relay high enough can see a third of the world. At about 36,000 kilometres above the equator, a satellite goes round once a day, in step with the turning Earth, and so stays above one place. Three of them can link almost the whole planet. Other satellites help transport. Each sends out the exact time. A phone that hears four of them can work out where it is to within a few metres. This is how a map on a phone follows a bus. So communication, which had left transport behind, now guides it.",
+   "examples": [
+    "In 1981 Indian engineers tested the aerial of their first communication satellite, called APPLE, on a wooden bullock cart, because a metal lorry would have disturbed the radio waves.",
+    "India's own navigation satellites are called NavIC."
+   ],
+   "perspectives": [],
+   "one_view": "The orbits and working of these satellites are measured and agreed.",
+   "art": "A satellite high above India sending a wide cone of signal down to several villages with dish aerials, and in a corner a small photograph-style drawing of a satellite aerial standing on a bullock cart.",
+   "context": "This card explains what satellites do for both communication and transport: they relay signals over the curve of the Earth and let vehicles find their position."
+  },
+  {
+   "concept": "Messages have a speed limit, which is the speed of light",
+   "status": "defined",
+   "definition": "Radio waves and light travel at about 3 lakh kilometres each second in empty space. No message can travel faster.",
+   "description": "On Earth, a radio signal seems to arrive at once. It does not. It travels at the speed of light, which is very great and not endless. A call relayed by a high satellite goes up 36,000 kilometres and down again, which takes about a quarter of a second each way. You can sometimes hear the pause. A signal to the Moon takes about 1.3 seconds. A command to a rover on Mars takes between 4 and 24 minutes, depending on where the two planets are. So nobody can steer a Mars rover the way one steers a toy car. The rover is given a list of instructions and works through them alone.",
+   "examples": [
+    "The spacecraft Voyager 1, launched in 1977, is now so far away that a radio signal from it takes about a day to reach the Earth.",
+    "When India's Chandrayaan-3 lander came down on the Moon in 2023, the last minutes of the landing were run by its own computer."
+   ],
+   "perspectives": [],
+   "one_view": "The speed of light and these delays are measured and agreed.",
+   "art": "The Earth with three dotted lines going out to a satellite, the Moon and Mars, each labelled with a stopwatch showing a quarter of a second, 1.3 seconds and 4 to 24 minutes.",
+   "context": "This card shows that even the fastest message takes time, and gives the delays to a satellite, the Moon and Mars."
+  },
+  {
+   "concept": "A slow carrier can beat a fast signal, because 'fast' has two meanings",
+   "status": "defined",
+   "definition": "Delay is the time before the first part of a message arrives. Rate is how much of the message arrives each second. The total time depends on both.",
+   "description": "Suppose you send a message by knocking on a wall, with a code for each letter. The first knock arrives at once, so the delay is almost nothing. But each letter takes several seconds, so the rate is low. Now suppose a runner carries the message on paper round the building. Nothing arrives for a minute. Then every letter arrives together, however long the message is. For two letters the knocks win. For a whole page the runner wins easily. This is true of modern networks as well. When a company must move a very large store of data between cities, it is sometimes quicker to load the disks onto a lorry than to send the data down a cable.",
+   "examples": [
+    "A film downloads slowly on a weak phone signal, though each small piece arrives in a fraction of a second.",
+    "In 2009 a company in South Africa raced a pigeon carrying a memory card against its own internet line over about 80 kilometres. The pigeon's data arrived first."
+   ],
+   "perspectives": [],
+   "one_view": "Delay and rate are measured quantities, and engineers plan every network with both.",
+   "art": "A split picture: a child knocking on a wall with letters appearing one by one on the far side, and a runner arriving with a whole written page, each with a stopwatch.",
+   "context": "This card explains the result of the Runner and the Knock Test: how soon a message starts to arrive and how much arrives each second are different things."
+  },
+  {
+   "concept": "Messages also travel across time, and old carriers can outlast new ones",
+   "status": "defined",
+   "definition": "Writing lets a message reach people who are not yet born. How long it lasts depends on what it is written on, and on whether later people can still read it.",
+   "description": "So far, messages crossed distance. Some must cross time. About 2,250 years ago the emperor Ashoka had his messages cut into rocks and stone pillars, from Afghanistan to Karnataka. The stone lasted. But the script was forgotten, and for more than a thousand years nobody could read it, until James Prinsep and his helpers worked it out again in 1837. Palm-leaf books last a few hundred years, so they were copied by hand again and again. A photo on a phone seems safer than either. Yet a disk may fail in ten years, and the programs that open old files stop being made.",
+   "examples": [
+    "U. V. Swaminatha Iyer spent decades from the 1880s finding and printing old Tamil poems from crumbling palm leaves, and saved much of the Sangam literature.",
+    "Some libraries now store their most important records as tiny marks inside pieces of glass, which should last far longer than disks."
+   ],
+   "perspectives": [
+    {
+     "who": "Vint Cerf, one of the engineers who designed the internet, in 2015",
+     "explanation": "He warned of a 'digital dark age'. People in the future may know less about our time than about earlier ones, because our records sit in forms that will not be readable."
+    },
+    {
+     "who": "Archivists and librarians",
+     "explanation": "Copying has always been how records survive, on palm leaf and on disk alike. Digital records are easy to copy many times and keep in many places. The danger is neglect, which no material can prevent."
+    }
+   ],
+   "art": "A stone pillar with cut letters, a bundle of palm leaves tied with string, a paper book and a computer disk in a row, each with a bar beneath showing how long it usually lasts.",
+   "context": "This card looks at messages sent across time, and shows that a newer carrier does not always last longer than an older one."
+  },
+  {
+   "concept": "Living bodies run both systems too: blood transports, and nerves and chemicals carry messages",
+   "status": "defined",
+   "definition": "Every large living body has a way to move materials between its parts and a way to pass signals between them.",
+   "description": "Transport and communication are older than people. Your blood is a transport system. It carries oxygen and food to every cell and takes waste away, and a drop goes round the body in about a minute. Your nerves are a fast message system. A signal runs along a nerve at up to about 100 metres each second. Your body also sends slow messages by transport. Chemicals called hormones are released into the blood and carried everywhere, like letters in the post. A tree moves water up from the roots and sugar down from the leaves in two separate sets of tubes, and sends chemical and electrical signals between leaf and root.",
+   "examples": [
+    "When you are startled, nerves tell your heart to speed up within a second. A hormone called adrenaline, carried by the blood, keeps the heart fast for minutes afterwards.",
+    "Ants lay chemical trails that tell other ants where food is, and the trail is also the road."
+   ],
+   "perspectives": [
+    {
+     "who": "Suzanne Simard, a forest scientist in Canada, from 1997",
+     "explanation": "She found that sugar made by one tree can reach another through threads of fungi that join their roots. She and others suggest that forests share food and warning signals through this underground network."
+    },
+    {
+     "who": "Justine Karst and other forest scientists, in a review of 2023",
+     "explanation": "They checked the published studies and found that the evidence for trees sending useful amounts of food or warnings to each other this way in real forests is thin. The fungal links are real. How much they carry is unsettled."
+    }
+   ],
+   "art": "An outline of a child's body with blood vessels in one colour and nerves in another, beside a tree with its two sets of tubes drawn in the trunk and fine threads joining its roots to a neighbour's.",
+   "context": "This card finds transport and communication inside living bodies, and gives both sides of a debate about messages between trees."
+  },
+  {
+   "concept": "Electric vehicles are an old idea returning, and how clean they are is argued over",
+   "status": "debated",
+   "definition": "An electric vehicle is driven by a motor that runs on electricity stored in a battery. It burns no fuel as it moves, so nothing comes out of it on the road.",
+   "description": "Transport now uses about a quarter of the world's fuel energy, and the smoke harms lungs and heats the planet. One answer is older than it looks. About 1900, roughly one car in three in the United States was electric. Petrol won because it stored far more energy in each kilogram and could be refilled in minutes. Better batteries have brought electric vehicles back. An electric scooter or bus gives off nothing in the street where people breathe. But the electricity has to be made somewhere, and in India most of it still comes from burning coal. The battery also needs metals that must be mined.",
+   "examples": [
+    "Indian cities such as Bengaluru, Delhi and Pune now run hundreds of electric buses.",
+    "A train running under an electric wire has been an electric vehicle for more than a hundred years."
+   ],
+   "perspectives": [
+    {
+     "who": "The International Council on Clean Transportation, in a study of 2021",
+     "explanation": "Counting everything from making the battery to scrapping the car, an electric car in India causes less greenhouse gas than a petrol car, even with today's coal power. The gap will widen as more power comes from the Sun and wind."
+    },
+    {
+     "who": "Critics, including some engineers and environmental groups",
+     "explanation": "The gain in India is small while coal dominates. Mining for battery metals damages land and water, often in poor regions. Fewer and smaller vehicles, and more buses, trains and cycles, would do more than changing the motor."
+    }
+   ],
+   "art": "An electric car of about 1900 with large spoked wheels beside a modern electric scooter at a charging point, with a faint line leading from the charger to a distant power station and a solar farm.",
+   "context": "This card looks at one answer to the pollution caused by transport, shows that it is an old idea, and gives both sides on how much it helps."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "People crossed open sea in boats tens of thousands of years before anyone wrote anything down.",
+   "evidence": "Australia has never been joined to Asia by land in the time humans have existed. Tools and hearths found there are at least 50,000 years old. So the first people to arrive must have come over the sea, on rafts or boats that have not survived."
+  },
+  {
+   "text": "A whistle or a tune carries much further than a spoken word across open country.",
+   "evidence": "On the island of La Gomera in Spain, people use a whistled form of Spanish that has been measured carrying more than 3 kilometres across valleys. A shout carries a few hundred metres. Whistled speech is found in mountain and forest villages in many countries."
+  },
+  {
+   "text": "The Earth is curved enough to hide a ship or a tower about 5 kilometres away from an eye at sea level.",
+   "evidence": "From a beach, the hull of a departing ship disappears before its mast. The higher the watcher climbs, the further the ship can be seen. This is why signal towers, lighthouses and phone towers are built tall."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "As communication improves, people will need to travel less.",
+   "who": "Many planners since the telephone arrived, and again when video calls became common",
+   "for": "A meeting by video replaces a journey. During the lockdowns of 2020, office travel fell sharply while work went on.",
+   "against": "Patricia Mokhtarian, who has studied this since the 1990s, found that over the long run travel and communication have grown together. A call often leads to a visit, and people who work from home often make other trips. After 2020, travel returned to nearly its old level in most countries.",
+   "status": "debated",
+   "context": "It seems obvious that messages should replace journeys. The records suggest they also create journeys, and researchers do not agree on the balance."
+  },
+  {
+   "claim": "On the internet, false news travels faster and further than true news.",
+   "who": "Soroush Vosoughi, Deb Roy and Sinan Aral, in a study published in 2018",
+   "for": "They followed about 1,26,000 stories on one social network over eleven years. False stories reached more people, more quickly, than true ones. People, and not automatic programs, did most of the sharing.",
+   "against": "The study covered one network and only stories that fact-checkers had examined, which may not be typical. Other researchers find that most people see little false news, and that a small group shares most of it.",
+   "status": "debated",
+   "context": "Fast communication carries errors as fast as facts. How serious the problem is, and why it happens, is still being studied."
+  },
+  {
+   "claim": "Pods running in tubes with the air pumped out will replace trains and short flights.",
+   "who": "Elon Musk, who published the 'hyperloop' design in 2013. The idea of tube travel goes back to George Medhurst in England in 1799.",
+   "for": "With almost no air in the tube, a pod meets almost no air resistance and could, by the sums, pass 1,000 kilometres an hour on little energy. Students at the Indian Institute of Technology Madras have built a test tube about 400 metres long.",
+   "against": "Keeping hundreds of kilometres of tube empty of air is costly and hard to make safe. No full-speed passenger line exists, and several companies that tried have closed.",
+   "status": "minority",
+   "context": "This is here to show that the next 'now' in transport is not decided, and that a sound idea in physics can still fail as engineering."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A message is a pattern and not a thing. When the same message is carried by paper, by wire and by light, what exactly is it that stays the same?",
+   "kind": "deep",
+   "hint": "Think about what the receiver must already know for any of the three to work."
+  },
+  {
+   "q": "In the Runner and the Knock Test, the runner won for the long message. Can you think of a message so short that nothing could beat a shout, and one so long that nothing could beat a lorry?",
+   "kind": "deep",
+   "hint": "Work out what takes the time in each way of sending."
+  },
+  {
+   "q": "If people travel for about an hour a day in every age, what has faster transport really given us?",
+   "kind": "big",
+   "hint": "Compare what a person in a walking city could reach in a day with what you can reach."
+  },
+  {
+   "q": "Gandhi asked if faster is the same as better. Think of one thing in your own week that is better slow.",
+   "kind": "big",
+   "hint": "Think about meals, journeys, letters and learning, and ask what would be lost at ten times the speed."
+  },
+  {
+   "q": "Ashoka's stone lasted two thousand years, but for half that time nobody could read it. Was it a message during those years?",
+   "kind": "deep",
+   "hint": "Decide if a message needs a reader to be a message, or only to be read."
+  },
+  {
+   "q": "Your body sends some messages by nerve and some by blood. Why might a body keep the slow way when it has a fast one?",
+   "kind": "deep",
+   "hint": "Think about who needs to receive each message: one muscle, or every cell at once."
+  },
+  {
+   "q": "You can talk to someone on the other side of the world in a second. Does that make them near?",
+   "kind": "big",
+   "hint": "List what reaches you through the phone, and what does not."
+  },
+  {
+   "q": "Bose did not patent his radio work and Marconi did. Who gave more to the world, and what would you have done?",
+   "kind": "big",
+   "hint": "Think about what a patent protects and what sharing freely makes possible."
+  },
+  {
+   "q": "Every way of travelling has a cost that someone or something pays. For your last long journey, who and what paid, besides the ticket?",
+   "kind": "big",
+   "hint": "Follow the fuel, the road and the air."
+  }
+ ],
+ "story": {
+  "title": "The Jar and the Call",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Kuttanad, the canal country of Alappuzha district, Kerala. Sherin, Leela, Ammini ammachi and Jessy are imagined. What is real: post is delivered by boat to many houses in the backwaters, which no road reaches. A video call between Kerala and Qatar travels by radio to a tower and then mostly as light through cables on the sea floor. Parcels are tracked by scanning a code at each stop.",
+  "text": [
+   "The post canoe was narrow, and Sherin, who was nine, sat very still in the middle of it. Behind her, her aunt Leela pushed on the long pole, and the green water slid past. Leela aunty had been the postwoman for these canals for eleven years.",
+   "'Why not a van?' Sherin asked. 'Vans are faster.'",
+   "'Show me the road,' said Leela aunty. Sherin looked. On both sides there were paddy fields lower than the water, held back by mud banks, and coconut palms, and houses that stood with their front steps in the canal. There was no road.",
+   "'A van is fast where there is a road,' said Leela aunty. 'Here, this is the fastest thing there is.'",
+   "At the fourth house an old woman was already waiting on the steps. Sherin knew her as Ammini ammachi. She had a phone in one hand.",
+   "'Has it come?' she called.",
+   "Leela aunty held up a square parcel wrapped in brown tape. 'From Doha. Nine days.'",
+   "Ammini ammachi sat down on the step with the parcel in her lap and did not open it. 'My Jessy sent it,' she told Sherin. 'She is a nurse there. She called me this morning. She calls every morning. I see her face, and I see the kitchen behind her.'",
+   "'Then you already know what is in the parcel,' said Sherin.",
+   "'She told me nine days ago. A shawl, and a jar of dates stuffed with almonds. I have known for nine days.' Ammini ammachi patted the tape. 'And still I have been sitting on this step since seven.'",
+   "Sherin thought about that as her aunt tied up the canoe. 'The call comes in one second,' she said. 'The parcel takes nine days. And you wait for the slow one.'",
+   "'The call brings me her news,' said Ammini ammachi. 'I cannot eat news.' She tore the tape, took out the jar and unscrewed the lid. A sweet, heavy smell came out. 'She packed these herself. Her hands closed this lid. Can your phone send me that?'",
+   "'It could send a photo of the dates.'",
+   "'I have the photo. It has no taste.'",
+   "Leela aunty laughed. 'She is right, Sherin. A face is a pattern of light, and a voice is a pattern of sound. Patterns can be copied onto a wire. A date is not a pattern. It has to come.'",
+   "'But the call has to come too,' said Sherin slowly. She had learned this at school, and it had not seemed real until now. 'It does not just appear. It goes from Jessy aunty's phone to a tower by radio waves. Then into a cable, and the cable goes under the sea, all the way. Something is moving the whole distance. Only it is light, and nobody has to carry it.'",
+   "'So the call is transported as well,' said Leela aunty. 'By the lightest porter there is.'",
+   "'And your parcel talks,' said Ammini ammachi, and held up her phone. On the screen was a list. Doha, sorted. Kochi airport, arrived. Alappuzha, out for delivery. 'Every day it sent me a message to say where it was. A box, sending messages.'",
+   "Sherin looked from the jar to the phone. The call needed a cable that a ship had laid on the sea floor. The parcel needed the messages to find its way. She tried to think of a message that travelled on nothing at all. She tried to think of a journey that needed no message, not even a word of where to go. She could not think of either.",
+   "'Ammachi,' she said, 'when Jessy aunty calls, is she here?'",
+   "Ammini ammachi took a date from the jar and gave it to her. 'When she calls, I can see her and I cannot give her this. When the parcel comes, I can hold what she held and I cannot see her.' She shrugged. 'One day she will come on the aeroplane, and then I will not need either.'",
+   "'That is transport,' said Sherin.",
+   "'That is my daughter,' said Ammini ammachi.",
+   "Leela aunty untied the canoe. There were nine more houses before noon. Sherin sat in the middle and ate her date very slowly. It had crossed a sea in nine days. The news of it had crossed in one second. Both had ended on the same stone step. Which of them, she wondered, had really brought Jessy aunty home?"
+  ],
+  "epiphany": "A face and a voice are patterns and can be copied down a cable in a second. A jar of dates is a thing and must make the journey. Yet the call was carried the whole way by moving light, and the parcel was guided the whole way by messages. Sherin could not find a message that travels on nothing or a journey that needs no message.",
+  "ask": [
+   "Ammini ammachi had known for nine days what was in the parcel, and still waited for it. What did the parcel bring that the call could not?",
+   "Sherin could not think of a message that travels on nothing. Can you?",
+   "When Jessy calls, she can be seen and heard. Is she there? What would have to arrive for you to say yes?"
+  ],
+  "art": [
+   "A narrow post canoe on a green canal between paddy fields and coconut palms, a woman poling at the back and a girl sitting in the middle with a bag of letters.",
+   "An old woman on stone steps at the water's edge with a brown parcel in her lap and a phone in her hand, and the canoe tied up beside her.",
+   "An open jar of dates on the step beside a phone whose screen shows a list of places a parcel has passed through."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "Until the 1800s it seemed plain that news must be carried. A message was a thing, and things move at the speed of horses and ships. Electricity was known mainly as sparks. In 1820 Hans Christian Ørsted in Denmark noticed that a current in a wire moves a compass needle nearby. That meant a current switched on in one place could cause a movement in another. Within twenty years several people had built telegraphs on this idea: Pavel Schilling in Russia, William Cooke and Charles Wheatstone in England, and Samuel Morse and Alfred Vail in the United States, whose code of short and long pulses spread widely. In Calcutta in 1839, William O'Shaughnessy ran current through about 30 kilometres of wire and used the Hooghly river as part of the path. With Seebchunder Nandy he opened a working line in 1851. Many doubted that a signal could cross an ocean. The first Atlantic cable, laid in 1858, failed within weeks. A better one worked in 1866, and Bombay was joined to London in 1870.",
+  "who": "Hans Christian Ørsted, Pavel Schilling, William Cooke, Charles Wheatstone, Samuel Morse, Alfred Vail, William O'Shaughnessy, Seebchunder Nandy",
+  "when": "1820 to 1870",
+  "wrong_idea": "News can travel no faster than something that carries it. It was believable because every message people had ever received had been brought by a person, a rider, a ship or a bird. The telegraph showed that a pattern can be passed along a wire with nothing making the journey."
+ },
+ "roots": {
+  "context": "You have followed things and messages from runners and boats to trains and satellites. Now we ask what all this carrying and telling shows about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Runner and the Knock Test, the knocks began to arrive at once, and the runner brought nothing for most of a minute. Yet the runner won with the long message, because every letter came together on one paper. So 'fast' means two things: how soon a message starts to arrive, and how much arrives each second. No way of sending is the fastest for every message.",
+   "habit": "We line up the ways of travelling and telling on one ladder, from old and slow at the bottom to new and fast at the top. That makes older ways look like poor versions of newer ones. The test shows that each way is good at a different thing.",
+   "evidence": "The knock code should win for a two-letter message and the runner for a twenty-letter one. Companies that own the fastest cables still move their largest stores of data by lorry."
+  },
+  "three": {
+   "who_am_i": "The food in you came from fields you have never seen, and most of the words you think with were made by people who lived long ago. Transport and communication built you. You are a place where many journeys and many messages meet and are joined.",
+   "what_is_life": "A cell moves materials in and out and answers signals from its neighbours. A body does the same with blood and nerves, and a forest with roots, fungi and wind. Wherever there is life, something is being carried and something is being told.",
+   "what_is_this_world": "For a person in 1800, Delhi was two months from Chennai. For you it is three hours, or one second. The ground has not moved. How big the world is, for anyone, depends on how its parts are joined."
+  },
+  "thread": "Take away everything that reached you from somewhere else, and very little is left: no food, no words, no air that someone else has not breathed. The same is true of a village, a city and a forest. Each exists by what flows in and out. Transport and communication are the names we give to those flows when people build them. Consciousness is the ground that all things arise from, and every road and every signal is that one ground reaching itself by another path. Many thinkers would not go that far, and one such view is given below.",
+  "teachings": [
+   {
+    "source": "Atharva Veda 12.1, the hymn to the Earth, verse 45",
+    "teaching": "The Earth bears people who speak many different languages and follow many different customs, as if they were of one household.",
+    "link": "The poet saw peoples who could not understand each other and still called them one household, because one ground carried them all. Roads, ships and cables have since joined those peoples in ways the poet could not have known."
+   },
+   {
+    "source": "A proverb of the Zulu and Xhosa peoples of southern Africa, the root of the idea called ubuntu",
+    "teaching": "A person is a person through other persons.",
+    "link": "The proverb says that nobody becomes themselves alone. The lesson shows the plain mechanics of it: what you eat, know and say reached you from others, along some path."
+   },
+   {
+    "source": "John Donne, Devotions upon Emergent Occasions, Meditation 17, 1624",
+    "teaching": "No one is an island, complete alone. Each is a piece of the continent, a part of the whole.",
+    "link": "Donne wrote when news of a death in the next town came by a church bell. Today the links are wires and waves, and the point has become easier to see: every person is joined to the rest by things that travel."
+   }
+  ],
+  "science": [
+   {
+    "text": "All living beings on Earth so far studied move materials and exchange signals, within the body and with other beings.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether being joined by fast communication makes people understand each other better is not known.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Sherry Turkle, a researcher who has studied how people use phones and computers, in her book 'Alone Together', 2011",
+   "view": "Being connected is not the same as being close. She found people who exchanged hundreds of messages a day and felt more alone. On this view, more links do not show a deeper oneness and can even hide the lack of it. Closeness needs time, attention and presence, which no network supplies."
+  },
+  "practice": {
+   "title": "What reached me",
+   "mins": 3,
+   "say": "Sit quietly with a glass of water or a piece of fruit in front of you. Before you touch it, close your eyes and listen. Find the furthest sound you can hear, and then the nearest. Each one is a message that has travelled to you. Now open your eyes and look at the water or the fruit. Think of one place it has been before this table, and one person or other being who helped it on its way. Take one slow sip or bite. Then put two fingers on your wrist and feel your blood carrying it onward.",
+   "kid": "Sit with a glass of water or a piece of fruit. Close your eyes and find the furthest sound and the nearest sound. Open your eyes. Think of one place the water or fruit came from. Take a slow sip or bite, then feel the beat in your wrist."
+  },
+  "ask": [
+   "If nothing had ever reached you from anywhere else, what would be left of you?",
+   "The world is one second across for a message and many days across for a jar. Which is its real size?",
+   "Who, that you will never meet, carried something to you today?"
+  ],
+  "art": "A child sitting with a glass of water, with faint lines running outward from the child to a field, a river, a ship, a tower and many small figures of people."
+ },
+ "open_questions": [
+  {
+   "q": "How do pigeons and other travelling birds find their way home?",
+   "why_open": "Birds use the Sun, the stars, landmarks and smells, and they can sense the Earth's magnetism. How the magnetic sense works inside the body is not agreed. One group points to a light-sensitive chemical in the eye and another to tiny grains of iron mineral, and the tests so far have not settled it."
+  },
+  {
+   "q": "Can long-distance flying be done without heating the planet?",
+   "why_open": "Batteries are too heavy for large aircraft over long distances. Fuels made from plants or from captured carbon, and hydrogen, are being tried. Each is costly or scarce, and nobody yet knows which, if any, can supply the world's flights."
+  },
+  {
+   "q": "What will still be readable from our time in a thousand years?",
+   "why_open": "Stone and good paper have lasted that long. Disks and the programs that read them change every few years. Engineers are testing glass and even DNA as stores, and it is not known who will keep the readers working."
+  },
+  {
+   "q": "Does being able to reach anyone at once make people closer or lonelier?",
+   "why_open": "Studies point both ways and differ by age, place and how the tools are used. It is hard to run a fair test on whole societies, and the tools change faster than the studies can be finished."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: no age-gating, truthful, many views, India first, underdogs credited, not human-centred"
+  ],
+  "science": [
+   "Standard school science and social science on transport and communication, and school physics on power, friction, air resistance, radio waves and the speed of light",
+   "Ibn Battuta, the Rihla, in the translation by H. A. R. Gibb, on the post of the Delhi Sultanate",
+   "Pliny the Elder, Natural History, Book 6, on the sea route to India",
+   "S. R. Rao, Lothal: A Harappan Port Town, and L. S. Leshnik, 'The Harappan port at Lothal: another view', American Anthropologist, 1968",
+   "Ben Finney, Hokule'a: The Way to Tahiti, 1979, and David Lewis, We, the Navigators, 1972",
+   "M. K. Gandhi, Hind Swaraj, 1909",
+   "Marc Levinson, The Box: How the Shipping Container Made the World Smaller and the World Economy Bigger, 2006",
+   "S. S. Wilson, 'Bicycle technology', Scientific American, 1973",
+   "C. Marchetti, 'Anthropological invariants in travel behavior', Technological Forecasting and Social Change, 1994",
+   "P. K. Bondyopadhyay, 'Sir J. C. Bose's diode detector received Marconi's first transatlantic wireless signal of December 1901', Proceedings of the IEEE, 1998",
+   "S. Vosoughi, D. Roy and S. Aral, 'The spread of true and false news online', Science, 2018",
+   "J. Karst and others, 'Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests', Nature Ecology and Evolution, 2023",
+   "International Council on Clean Transportation, 'A global comparison of the life-cycle greenhouse gas emissions of combustion engine and electric passenger cars', 2021",
+   "India Post on the PIN code, and ISRO on APPLE, NavIC and Chandrayaan-3"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. Nothing here has been tried by hand: the later writer must describe every result with 'should' or 'usually'. The hands-on parts need only paper, a pencil, a clock or phone stopwatch and a table or wall to knock on. No flame, no mains electricity, no hot water. The runner walks and does not run indoors, and nobody walks backwards or with eyes shut. Road, rail and water safety are described only: no activity sends a child onto a road, a platform, a boat or near open water. Never assume a family shape: the investigation needs two people of any age, and nobody is asked about their own family's travel or relatives living far away. If anyone is hurt, call 112.",
+  "main_investigation": "The Runner and the Knock Test. Two people sit where they cannot see each other's paper, in two rooms or at the two ends of one room with backs turned. They agree a knock code: the alphabet without K is written in a grid of five rows and five columns, and each letter is sent as knocks for its row, a short pause, then knocks for its column. Three messages are prepared, of 2, 6 and 20 letters. The child guesses, for each message, which way will be quicker and which will have more mistakes, and says why. Way one, the runner: the sender writes the message on a chit and walks it twice round a fixed loop of the home before handing it over. Way two, the knock code: the sender knocks the message on a table or the wall and the receiver writes it down. Each message is sent three times each way, timed from 'go' until the receiver has the whole message, and the wrong letters are counted. The knock code should win for 2 letters, the runner for 20, and the 6-letter message should be close. About 30 minutes. Backup if the knock code always wins: make the long message 30 letters. Backup if the runner always wins: walk the loop three times, or shorten the pause between knocks.",
+  "verify": [
+   "Runner and Knock Test in a real home: time for two loops, seconds per letter with the grid code, and that the crossing point falls between 2 and 20 letters. Adjust the loop count or message lengths if not.",
+   "Relay post speeds of 150 to 300 kilometres a day. Homing pigeon speed of about 80 kilometres an hour.",
+   "Ibn Battuta's description of the foot post (runners a third of a mile apart, a rod with bells) and the date of about 1333 CE.",
+   "Inca chasquis and knotted cords. News of Waterloo taking about three days to reach London in 1815.",
+   "Power of a person (about 100 watts), a bullock (about 500) and a horse (about 750). A day's carry of 25 kilograms over 25 kilometres. A bullock cart load of about one tonne.",
+   "Oldest wheeled carts about 5,500 years old. Indus valley toy carts.",
+   "A horse pulling about one tonne on a road and about thirty on a canal. Ships carrying more than four-fifths of traded goods.",
+   "Kattumaram as the source of 'catamaran'. Kettuvallam. Sewn-plank ships of the west coast.",
+   "Lothal basin about 215 metres long. S. R. Rao, Leshnik 1968, and the 2024 study from IIT Gandhinagar.",
+   "Monsoon months and directions. Pliny's forty days to Muziris.",
+   "Compass at sea in China about 1100 CE. The kamal. Mau Piailug and Hokule'a, 1976, about 4,000 kilometres. Andrew Sharp, 1956. Finney and Lewis.",
+   "First passenger train, 16 April 1853, Bombay to Thane, 34 kilometres. Modern goods locomotive of about 9,000 kilowatts or 12,000 horsepower. One goods train equal to more than two hundred lorries.",
+   "Steel wheel on rail rolling with several times less resistance than a tyre on a road.",
+   "Hind Swaraj chapter 9 on railways: check the paraphrase. Naoroji on the guaranteed returns to railway companies.",
+   "Project Unigauge from 1992. First container voyage, 1956. Indian Standard Time, 1906, and Calcutta and Bombay keeping local time.",
+   "Chennai to Delhi about 2,200 kilometres, and each travel time in the card.",
+   "Air resistance four times at double speed. A car with one person using roughly ten times the energy per passenger of a full bus or train. S. S. Wilson, 1973.",
+   "Zahavi and Marchetti on about one hour of travel a day, and Mokhtarian's criticisms.",
+   "Chappe towers about 10 kilometres apart, a message across France in under an hour. Yoruba pitch drum. Kongthong tunes.",
+   "O'Shaughnessy's 1839 test and 1851 line. Seebchunder Nandy's role. Bombay to London cable, 1870. Last telegram, July 2013.",
+   "Hertz, 1888. Bose's Calcutta demonstration, 1895. Marconi, 1901. Nobel Prize 1909 with Braun. Bondyopadhyay, 1998. All India Radio named in 1936, television in Delhi in 1959.",
+   "PIN code, 1972, nine zones, meaning of the digits, Velankar. Baran, Davies, Radia Perlman 1985.",
+   "Geostationary height of about 36,000 kilometres. APPLE aerial test on a bullock cart, 1981. NavIC. Four satellites needed for a position.",
+   "Delays: a quarter of a second each way by satellite, 1.3 seconds to the Moon, 4 to 24 minutes to Mars, about a day for Voyager 1 at the date of publishing. Chandrayaan-3's landing run by its own computer.",
+   "South African pigeon and data race, 2009, about 80 kilometres.",
+   "Ashoka's edicts about 2,250 years ago, their spread from Afghanistan to Karnataka, and Prinsep, 1837. U. V. Swaminatha Iyer. Glass data storage in libraries. Vint Cerf, 2015.",
+   "Blood going round the body in about a minute. Nerve signals up to about 100 metres a second. Simard, 1997. Karst and others, 2023.",
+   "Transport using about a quarter of the world's fuel energy. One car in three electric in the United States about 1900. Electric buses in Bengaluru, Delhi and Pune. ICCT, 2021, result for India.",
+   "People in Australia at least 50,000 years ago. Whistled speech of La Gomera carrying more than 3 kilometres. A ship hidden by the Earth's curve at about 5 kilometres for an eye at sea level.",
+   "Mokhtarian on travel and telecommunication. Vosoughi, Roy and Aral, 2018, about 1,26,000 stories over eleven years. Musk, 2013, Medhurst, 1799, and the IIT Madras test tube of about 400 metres.",
+   "Atharva Veda 12.1.45, the ubuntu proverb and Donne's Meditation 17: check each paraphrase. Sherry Turkle, 'Alone Together', 2011.",
+   "Story: post delivered by boat in Kuttanad, paddy fields below water level, and parcel times from Qatar."
+  ],
+  "flashcard_words": [
+   "transport", "communication", "message", "pattern", "relay", "power", "watt", "barge", "canal", "sail", "monsoon", "navigation", "compass", "engine", "locomotive", "rail", "gauge", "standard", "container", "air resistance", "signal", "code", "telegraph", "electric current", "cable", "radio waves", "aerial", "network", "address", "PIN code", "packet", "router", "satellite", "orbit", "delay", "rate", "edict", "script", "palm-leaf book", "hormone", "nerve", "electric vehicle", "battery", "greenhouse gas"
+  ]
+ }
+}

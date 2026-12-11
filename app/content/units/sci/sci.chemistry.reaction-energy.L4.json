@@ -34,7 +34,7 @@
    "perspectives": [
     {
      "who": "Ayurveda, in the Charaka Samhita, and the Unani and Chinese traditions of medicine",
-     "explanation": "These traditions sort foods and medicines as heating or cooling by their effect on the body. Mango and ginger are called heating, and curd and cucumber cooling, whatever temperature they are served at. This is a different meaning of hot and cold from the one a thermometer gives."
+     "explanation": "These traditions sort foods and medicines as heating or cooling by their effect on the body. Mango and ginger are called heating, and cucumber and tender coconut water cooling, whatever temperature they are served at. This is a different meaning of hot and cold from the one a thermometer gives."
     },
     {
      "who": "Scientists who study the senses",
@@ -112,7 +112,7 @@
    "concept": "Rusting gives out heat, too slowly to feel",
    "status": "defined",
    "definition": "Rusting is a chemical reaction in which iron joins with oxygen from the air, with water present, to make a new brown substance called rust.",
-   "description": "Now look at a reaction you have seen all your life. An iron gate left in the rain turns brown and flaky. The iron has joined with oxygen, a gas that makes up about a fifth of the air. Rusting is exothermic. Each gram of iron that rusts gives out about as much heat as would raise a tumbler of water by 7 or 8 degrees. But nobody has ever felt a hot gate from rust. The reason is time. A gate takes years to rust, so the heat comes out a tiny bit each day and drifts off into the air. The heat is real, and the slowness hides it.",
+   "description": "Now look at a reaction you have seen all your life. An iron gate left in the rain turns brown and flaky. The iron has joined with oxygen, a gas that makes up about a fifth of the air. Rusting is exothermic. Each gram of iron that rusts gives out about as much heat as would raise a tumbler of water by about 8 degrees. But nobody has ever felt a hot gate from rust. The reason is time. A gate takes years to rust, so the heat comes out a tiny bit each day and drifts off into the air. The heat is real, and the slowness hides it.",
    "examples": [
     "Iron needs both water and oxygen to rust. A nail in dry air, or under boiled water sealed with oil, stays bright for a long time.",
     "Near the sea, in Chennai or Kochi, iron railings rust faster, because salt in the damp air speeds the reaction."
@@ -364,7 +364,7 @@
    "for": "Digesting protein makes the body give out clearly more heat than digesting sugar or fat. Chilli triggers the skin's heat sensors and causes sweating. Mint triggers the cold sensors.",
    "against": "The traditional lists do not match these measured effects food by food, and few careful trials have tested them. Many researchers think the lists describe how foods feel and how they affect digestion, and do not describe body temperature.",
    "status": "debated",
-   "context": "Families often hear that mango is heating and curd is cooling. Science has found some real effects of food on body heat, and has not confirmed the traditional lists as a whole."
+   "context": "Families often hear that mango is heating and tender coconut water is cooling. Science has found some real effects of food on body heat, and has not confirmed the traditional lists as a whole."
   },
   {
    "claim": "A reaction in a jar of water at room temperature can release the energy that powers the Sun.",
@@ -475,7 +475,7 @@
    "evidence": "The tumblers were at one temperature before the powders went in and at different temperatures after, with no heater or ice. A fresh hand-warmer and a spent one are both at room temperature, and only one of them can heat a hand."
   },
   "three": {
-   "who_am_i": "Your body is at 37 degrees on a cold day and on a hot one. That steadiness comes from reactions in your cells, which release energy stored in your food. You are not a thing that happens to be warm-blooded. You are a slow, controlled reaction that keeps itself going.",
+   "who_am_i": "Your body is at 37 degrees on a cold day and on a hot one. That steadiness comes from reactions in your cells, which release energy stored in your food. You are not a thing that happens to be at 37 degrees. You are a slow, controlled reaction that keeps itself going.",
    "what_is_life": "A compost heap heats up because the microbes in the heap are alive and feeding. Every living being takes in stored energy and gives out heat. A body that has stopped giving out heat has stopped living. Life can be found with a thermometer.",
    "what_is_this_world": "The heat of a hand-warmer was put into iron by a furnace, into the furnace by coal, and into the coal by sunlight on leaves long ago. Nothing in that chain was made or lost. The world's energy is one account, and every hot and cold thing you touch is a line in it."
   },
@@ -569,13 +569,13 @@
    "Steel and towel at the same temperature. The two-hands, three-bowls test.",
    "Ink spreading faster in hot water than in cold.",
    "Air particles moving at about 500 metres a second. Lowest temperature about minus 273 degrees Celsius.",
-   "Charaka Samhita on heating and cooling foods: find the section before publishing. Mango and ginger as heating, curd and cucumber as cooling, in common Ayurvedic lists (curd is called heating in some lists: check, and change the example if so).",
+   "Charaka Samhita on heating and cooling foods: find the section before publishing. Mango and ginger as heating, cucumber and tender coconut water as cooling, in common Ayurvedic lists.",
    "Menthol and capsaicin acting on the skin's cold and heat sensors.",
    "Vaisheshika Sutra: tejas in the list of nine substances.",
    "A spark from a sparkler at more than a thousand degrees. A gram of iron rising about 9 degrees for the heat that raises a gram of water by 1 degree.",
    "Joseph Black, 1760s.",
    "Plaster setting gives out heat. Baking soda in vinegar turns colder.",
-   "Heat of rusting: one gram of iron giving enough heat to raise a tumbler of water (about 200 millilitres) by 7 or 8 degrees.",
+   "Heat of rusting: one gram of iron giving enough heat to raise a tumbler of water (about 200 millilitres) by about 8 degrees.",
    "Hand-warmer contents (iron powder, water, salt, charcoal, vermiculite), temperature of 50 to 60 degrees and several hours of heat. Boot warmers having more porous cloth than hand warmers.",
    "Kangri: clay pot of embers in a wicker basket, carried under a cloak.",
    "Iron ore as a compound of iron and oxygen, reduced with coke.",
