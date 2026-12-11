@@ -7,7 +7,7 @@
   "art": "A long paper strip marked 'one Sun-year' on a floor with a slightly shorter strip marked 'twelve Moon-months' beside it, a child pointing at the gap, and a wall calendar nearby."
  },
  "intro": {
-  "hook": "Think of a festival your family or a neighbour keeps. On what date will it fall next year? Is it the same date as this year? How does anyone know?",
+  "hook": "Think of a festival your family or a neighbour takes part in. On what date will it fall next year? Is it the same date as this year? How does anyone know?",
   "text": "Some festivals keep the same date every year. Some slide a few weeks back and forth. Some travel right round the year. Nobody chose this to be confusing. Long before printed calendars, people fixed their festivals by the two great clocks they could all see: the Sun and the Moon. The trouble is that these two clocks do not keep time with each other. Today you will measure by how much, and then you will see what people across India and the world did about it.",
   "art": "A wall calendar page with three festivals circled in different colours and arrows showing one staying put, one wobbling and one sliding backwards."
  },
@@ -130,7 +130,7 @@
    "concept": "The tilted Earth gives a longest day, a shortest day and two days of equal light, and festivals gather at all four",
    "status": "defined",
    "definition": "The Earth's axis is tilted by about 23 and a half degrees. This gives the seasons, a longest day in June and a shortest day in December for India, and two days in March and September when day and night are equal.",
-   "description": "The Sun has turning points too. The Earth leans by about 23 and a half degrees as it goes round the Sun. In June the northern half leans towards the Sun, and India has its longest day, around 21 June. In December the northern half leans away, and the shortest day comes around 21 or 22 December. Twice a year, around 20 March and 22 or 23 September, day and night are equal everywhere. People in many lands placed festivals at these four points. Nowruz, the new year kept by Iranian families and by some Parsi families, begins at the March equal day. Christmas, the Chinese Dongzhi festival and the old northern festival of Yule sit close to the shortest day.",
+   "description": "The Sun has turning points too. The Earth leans by about 23 and a half degrees as it goes round the Sun. In June the northern half leans towards the Sun, and India has its longest day, around 21 June. In December the northern half leans away, and the shortest day comes around 21 or 22 December. Twice a year, around 20 March and 22 or 23 September, day and night are equal everywhere. People in many lands placed festivals at these four points. Nowruz, the new year celebrated by Iranian families and by some Parsi families, begins at the March equal day. Christmas, the Chinese Dongzhi festival and the old northern festival of Yule sit close to the shortest day.",
    "examples": [
     "In Chennai the longest day is only about an hour and a half longer than the shortest. In Srinagar the longest day is more than four hours longer than the shortest.",
     "South of the equator the seasons are reversed. The Inca festival of the Sun, Inti Raymi in Peru, is held in June, at their shortest day.",
@@ -176,7 +176,7 @@
    "concept": "Who fixes the date: eyes on the sky, or a calculation?",
    "status": "debated",
    "definition": "A festival date can be fixed by actually seeing the Moon or by working out its position ahead of time. Communities disagree about which should count.",
-   "description": "Even with a calendar chosen, someone has to name the day. There are two ways. One is to look. In much of the Muslim world, Eid begins only when trustworthy people have seen the new crescent with their own eyes. Clouds or geography can make this differ from place to place, so Kerala sometimes keeps Eid a day apart from the rest of India. The other way is to calculate. Astronomers can work out the Moon's position centuries ahead. Turkey and some councils of Muslim scholars use calculation. Hindu almanacs split in a similar way. In Tamil Nadu the older Vakya almanacs use formulas handed down for centuries, and the Drik almanacs use modern astronomy. Now and then the two give different days for one festival.",
+   "description": "Even with a calendar chosen, someone has to name the day. There are two ways. One is to look. In much of the Muslim world, Eid begins only when trustworthy people have seen the new crescent with their own eyes. Clouds or geography can make this differ from place to place, so Kerala sometimes marks Eid a day apart from the rest of India. The other way is to calculate. Astronomers can work out the Moon's position centuries ahead. Turkey and some councils of Muslim scholars use calculation. Hindu almanacs split in a similar way. In Tamil Nadu the older Vakya almanacs use formulas handed down for centuries, and the Drik almanacs use modern astronomy. Now and then the two give different days for one festival.",
    "examples": [
     "Western churches fix Easter with a calendar reformed in 1582, and Eastern Orthodox churches with the older one. Their Easters fall on the same day in some years, and one, four or five weeks apart in others.",
     "A printed calendar says 'Eid (subject to sighting of the Moon)'."
@@ -270,7 +270,7 @@
    "concept": "Sharing is built into the festivals of many communities",
    "status": "defined",
    "definition": "Most festivals include a set way of sharing food or goods with relatives, neighbours, strangers and people in need.",
-   "description": "Whatever its first cause, sharing has been built into festivals of every community. In a Sikh gurdwara, the langar is a free meal cooked and served by volunteers on every day of the year. Everyone sits in the same rows and eats the same food, whatever their religion, caste or wealth. Before the Eid prayer, Muslim families give a fixed measure of food or its price for each member of the household, so that no family goes without on the festival. At Onam, the sadya feast is laid for whoever comes. At Pongal, the first pot is shared, cattle are fed and honoured the next day, and in many homes rice is set out for birds. Christmas, Buddha Purnima, Durga Puja and Paryushan each have their own giving.",
+   "description": "Whatever its first cause, sharing has been built into festivals of every community. In a Sikh gurdwara, the langar is a free meal cooked and served by volunteers on every day of the year. Everyone sits in the same rows and eats the same food, whatever their religion, caste or wealth. Before the Eid prayer, Muslim families give a fixed measure of food or its price for each member of the household, so that no family goes without on the festival. At Onam, the sadya feast is laid for whoever comes. At Pongal, the first pot is shared, cattle are fed and honoured the next day, and in many homes rice is set out for birds. Christmas, Buddha Purnima, Durga Puja and Paryushan each have their own giving. Many festivals also hold prayer, and families use their own words for it. At Diwali and Durga Puja, many families do pooja (puja) at home or in a temple. At Eid, many families pray namaz. At Christmas and Easter, many go to prayers at church. At Baisakhi and Guru Nanak Jayanti, many go to prayers at the gurdwara. At Buddha Purnima, many go to a vihara. At Nowruz, some Parsi families pray at a fire temple. Some families pray at home. A family that does none of these still enjoys the day.",
    "examples": [
     "The langar at the Golden Temple in Amritsar feeds many tens of thousands of people every day.",
     "During Paryushan, Jain families ask forgiveness of everyone they may have hurt in the year, which is a sharing of another kind.",
@@ -480,7 +480,7 @@
    "'And why,' said Ameena, who had wondered about this all month, 'was Eid in the middle of the rains in my baby photos, and now it is in the hot weeks before the rains?'",
    "Ummumma settled herself on the mat. 'How old am I, Ameena?'",
    "'Seventy-five.'",
-   "'I kept my first full fast when I was nine, as old as you. Count.'",
+   "'I did my first full fast when I was nine, as old as you. Count.'",
    "'That was sixty-six years ago,' said Devika, who was quicker at sums.",
    "'Sixty-six years. When I was nine, Ramzan came in exactly this season, the hot weeks before the rains. The next year it came eleven days sooner. And the next, eleven days sooner again. I have broken my fast in June with the rain coming in sideways through the window. I have fasted in December, when the Sun sets early and the day is done before you are tired. When your mother was small, it had come all the way round to the heat again. Thirty-three years for one round. Now it has come round a second time. The Moon has walked me through the whole year twice.'",
    "Ameena tried to imagine the same month being hot and rainy and cool.",
@@ -503,7 +503,7 @@
   ],
   "epiphany": "The three families fix their festivals by three different readings of the sky, and the dates almost never match. Yet the crescent over the sea was one Moon, seen first by a child whose festival it was not. The dishes that pass between the doors keep a round of their own that belongs to no calendar.",
   "ask": [
-   "Ummumma has kept the same fast in every kind of weather. What might she know about the year that someone whose festivals stay put does not?",
+   "Ummumma has done the same fast in every kind of weather. What might she know about the year that someone whose festivals stay put does not?",
    "Why do you think the rule on that floor is that a dish never goes home empty?",
    "In 33 years, which season will Eid be in? Where do you think you will be?"
   ],
@@ -527,7 +527,7 @@
    "evidence": "In the Two Calendars Test the twelve-month strip measured 354 against the year strip's 365. Three years left a gap of 33, more than one whole month, with no way to make the ends meet without adding or dropping something."
   },
   "three": {
-   "who_am_i": "The date of your birthday, and of every festival you keep, was fixed by people who chose one way of counting the sky. Under the counting is the sky itself, which you see with your own eyes. You belong to a community with its calendar, and you are also one of the watchers of the one sky.",
+   "who_am_i": "The date of your birthday, and of every festival you take part in, was fixed by people who chose one way of counting the sky. Under the counting is the sky itself, which you see with your own eyes. You belong to a community with its calendar, and you are also one of the watchers of the one sky.",
    "what_is_life": "A konna tree, a coral and a falcon time their lives by the same Sun and Moon that set the festivals. Living beings are tuned to the sky's rhythms. Human festivals are one more way that life keeps time with the turning Earth.",
    "what_is_this_world": "The day, the month and the year come from three separate motions that share no common measure. The world does not come cut into tidy units. The units are ours, and what is there to be measured is one sky in motion."
   },
@@ -566,7 +566,7 @@
   "practice": {
    "title": "One sky",
    "mins": 3,
-   "say": "After the Sun has fully set, stand at a window or on a balcony with a grown-up. Find the Moon if it is up. If it is not, look at the darkening sky. Take five slow breaths. On each breath, think of one family somewhere who keeps a different festival from yours and who can see this same sky tonight. Then stand quietly for a few breaths more.",
+   "say": "After the Sun has fully set, stand at a window or on a balcony with a grown-up. Find the Moon if it is up. If it is not, look at the darkening sky. Take five slow breaths. On each breath, think of one family somewhere who takes part in a different festival from yours and who can see this same sky tonight. Then stand quietly for a few breaths more.",
    "kid": "After sunset, look at the sky from a window. Find the Moon if you can. Take five slow breaths. On each one, think of someone with a different festival who sees this same sky. Then stand quietly."
   },
   "ask": [
@@ -1537,7 +1537,7 @@
     {
      "id": "p1s5",
      "mins": 15,
-     "do": "Make a poster or a thank-you card. Show the festival, what it marks and your gentler change. Show it to someone who keeps the festival and ask what they think.",
+     "do": "Make a poster or a thank-you card. Show the festival, what it marks and your gentler change. Show it to someone who takes part in the festival and ask what they think.",
      "say": "Make a poster of your festival and your plan.",
      "kid": "Make a poster. Show it to someone.",
      "adult": false
@@ -2538,7 +2538,7 @@
      "t": "write",
      "p": "A friend says one community's festival is more important than another's. What would you say?",
      "lines": 3,
-     "a": "A good answer says each festival marks something that matters to its people, such as a harvest, a season or the sky, and none is above another. It may ask the friend what the festival means to those who keep it.",
+     "a": "A good answer says each festival marks something that matters to its people, such as a harvest, a season or the sky, and none is above another. It may ask the friend what the festival means to those who take part in it.",
      "why": "The lesson places no community above another.",
      "outcome": 5
     },

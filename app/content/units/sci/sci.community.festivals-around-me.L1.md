@@ -3,7 +3,7 @@
 
 **Summary.** Break one murukku in two, and each person gets half. Sing one song to two people, and each person hears the whole song. Why does one kind of sharing leave less, and the other does not? In this lesson you test both kinds at home, and you meet the festivals of India's many seasons, regions and faiths. You also find out how to care for people, other animals and the place when a festival comes.
 
-**Intro.** *Think of a day when your street or your building looked, sounded and smelt different from other days. What was different? Who was there?* On some days many people do the same things together. They put up lights. They draw patterns on the floor. They cook food that is made only on that day. They sing, they visit and they give. Such a day is called a festival. India has a great many festivals, and each family keeps different ones. Some families keep none. Today you will look at what festivals share, and you will test what happens to a thing when it is shared.
+**Intro.** *Think of a day when your street or your building looked, sounded and smelt different from other days. What was different? Who was there?* On some days many people do the same things together. They put up lights. They draw patterns on the floor. They cook food that is made only on that day. They sing, they visit and they give. Such a day is called a festival. India has a great many festivals, and each family takes part in different ones. Some families take part in none. Today you will look at what festivals share, and you will test what happens to a thing when it is shared.
 
 ## Learning outcomes
 0. I can say what a festival is: a day or days when many people gather, remember, eat, sing and share.
@@ -13,19 +13,19 @@
 4. I can say how to keep lights safe: a flame is lit only by a grown-up, and my own light is a torch.
 5. I can say who needs quiet at a festival, including babies, people who are ill, dogs and birds.
 6. I can leave a festival place as clean as it was before.
-7. I can ask a friend which festivals they keep, and not guess.
+7. I can ask a friend which festivals they take part in, and not guess.
 
 ## Terms
-- **Festival**: A festival is a special day, or a few days, that many people keep together. *e.g.* On Pongal morning, many homes in a lane cook rice in pots outside their doors.
+- **Festival**: A festival is a special day, or a few days, that many people celebrate together. *e.g.* On Pongal morning, many homes in a lane cook rice in pots outside their doors.
 - **Gather**: To gather is to come together in one place. *e.g.* Neighbours gather on a terrace at dusk.
 - **Remember**: To remember is to bring something from long ago back to mind. *e.g.* An elder tells the story of the day, so that the children remember it.
 - **Calendar**: A calendar is a count of the days of the year. It tells people when a festival has come. *e.g.* On a wall calendar, a circle is drawn round the day of a festival.
-- **Full Moon**: A full Moon is the night when the Moon looks like a whole round disc. *e.g.* Buddha Purnima is kept on a full Moon night.
+- **Full Moon**: A full Moon is the night when the Moon looks like a whole round disc. *e.g.* Buddha Purnima is marked on a full Moon night.
 - **New Moon**: A new Moon is the night when the Moon cannot be seen. *e.g.* Deepavali falls on a new Moon night, when the sky is very dark.
 - **Season**: A season is a part of the year with its own kind of weather, such as the rainy season. *e.g.* In Kerala the heavy rains end, and then Onam comes.
 - **Harvest**: A harvest is the time when a ripe crop is cut and brought in. *e.g.* After the rice harvest in January, new rice is cooked at Pongal.
 - **Faith**: A faith is a way of believing and living that many people share. Some people follow none. *e.g.* Hinduism, Islam, Christianity, Sikhism, Buddhism and Jainism are faiths, and so are the old ways of many Adivasi communities.
-- **National festival**: A national festival is a day that the whole country keeps, whatever the faith of each family. *e.g.* On Republic Day, 26 January, schools in every state raise the flag.
+- **National festival**: A national festival is a day that the whole country celebrates, whatever the faith of each family. *e.g.* On Republic Day, 26 January, schools in every state raise the flag.
 - **Lamp**: A lamp is a small thing that gives light. Many festival lamps are clay bowls with oil and a flame. *e.g.* A row of clay lamps on a step at Deepavali, lit by a grown-up.
 - **Flame**: A flame is the hot, glowing part of a fire. It can burn skin and cloth in a moment. *e.g.* The flame on a lamp is small, but it is very hot. Only a grown-up lights it.
 - **Torch**: A torch is a light that runs on a battery. It has no flame. *e.g.* A torch shines inside a paper star at Christmas, and no one gets burnt.
@@ -61,49 +61,49 @@
 
 ## Explanations
 ### A festival is a day or days when many people gather, remember, eat, sing and share · *defined*
-**Definition:** A festival is a special day, or a few days, that many people keep together. They gather, remember something, eat special food, make music and share.
+**Definition:** A festival is a special day, or a few days, that many people celebrate together. They gather, remember something, eat special food, make music and share.
 
-On most days, each home does its own work. On a festival day, many homes do the same things on the same day. People gather, which means they come together in one place. They remember something that matters to them. They cook and eat food kept for that day. They sing, play drums or dance. They share with others. A birthday has some of these things too. A festival is different because a whole street, town or people keeps the day together.
+On most days, each home does its own work. On a festival day, many homes do the same things on the same day. People gather, which means they come together in one place. They remember something that matters to them. They cook and eat food kept for that day. They sing, play drums or dance. They share with others. A birthday has some of these things too. A festival is different because a whole street, town or people celebrates the day together.
 - e.g. At Pongal in Tamil Nadu, families cook new rice with milk and jaggery in a pot, often out in the open.
-- e.g. At Eid, people pray together in the morning and then visit each other's homes to eat.
+- e.g. At Eid, many people pray namaz together in the morning and then visit each other's homes to eat.
 - e.g. At Onam in Kerala, neighbours sit in long rows and eat a feast from banana leaves.
 - e.g. At Christmas, people sing songs called carols, some of them from door to door.
 - e.g. At Bihu in Assam, young people dance in open fields to the beat of the dhol, a drum.
-- **Families who keep a festival as part of their faith:** For them the festival is first a day to thank and to pray. The food, the lights and the music come after that.
+- **Families who take part in a festival as part of their faith:** For them the festival is first a day to thank and to pray. Families do this in their own words: pooja at home or in a temple, namaz, prayers at church, prayers at the gurdwara, or prayers in a vihara or fire temple. Some families pray at home. The food, the lights and the music come after that. A family that does none of these still enjoys the day.
 - **Émile Durkheim, a French thinker, in a book of 1912:** He wrote that the gathering itself is the centre of a festival. When people do the same things side by side, they feel part of something larger than one person.
 - **Families who follow no religion, and families of one faith who join another faith's day:** Many of them still cook, visit and share on festival days. For them a festival is a day for neighbours and friends.
 ### A festival comes back, most of them once every year · *defined*
-**Definition:** A festival is kept again and again on its own day. A calendar is the count of days that tells people when that day has come.
+**Definition:** A festival comes again and again on its own day. A calendar is the count of days that tells people when that day has come.
 
-A festival is not kept once and then forgotten. It comes back. People know when, because they count days with a calendar. Many calendars count by the Sun and the seasons. By these, Pongal comes in the middle of January every year, and Christmas comes on 25 December. Some calendars count by the Moon. Eid follows the Moon. So Eid comes about 10 or 11 days earlier each year. Over many years, Eid moves through the hot months, the rainy months and the cold months.
+A festival is not held once and then forgotten. It comes back. People know when, because they count days with a calendar. Many calendars count by the Sun and the seasons. By these, Pongal comes in the middle of January every year, and Christmas comes on 25 December. Some calendars count by the Moon. Eid follows the Moon. So Eid comes about 10 or 11 days earlier each year. Over many years, Eid moves through the hot months, the rainy months and the cold months.
 - e.g. A child who is seven years old has lived through seven Republic Days, one each year on 26 January.
-- e.g. Buddha Purnima is kept on a full Moon night in April or May. A full Moon is the night when the Moon looks like a whole round disc.
+- e.g. Buddha Purnima is marked on a full Moon night in April or May. A full Moon is the night when the Moon looks like a whole round disc.
 - e.g. Deepavali falls on a new Moon night in October or November. A new Moon is the night when the Moon cannot be seen.
 - e.g. Onam comes in August or September, at the end of the heavy rains in Kerala.
 ### Many festivals mark a season, most often a harvest · *defined*
-**Definition:** A harvest is the time when a ripe crop is cut and brought in. Many festivals are kept when a harvest is done or when a new season begins.
+**Definition:** A harvest is the time when a ripe crop is cut and brought in. Many festivals are celebrated when a harvest is done or when a new season begins.
 
 Why do so many festivals come at fixed times of the year? Food plants grow by the seasons. A farmer sows seeds, waits for months and then cuts the ripe crop. This cutting is called the harvest. After a harvest there is new grain and a little rest. So people gather then to give thanks and to eat. The same harvest time has different festivals in different parts of India. Each region gives its own name and its own ways to the day.
-- e.g. In the middle of January the rice is in. Tamil Nadu keeps Pongal, Karnataka and Andhra Pradesh keep Sankranti, Punjab keeps Lohri, and Assam keeps Magh Bihu.
-- e.g. In the middle of April, Punjab keeps Baisakhi when the wheat is ripe. Kerala keeps Vishu, Tamil Nadu keeps Puthandu, and Assam keeps Bohag Bihu.
-- e.g. Navroz is a new year day kept about 21 March, at the start of spring, by many people across Iran and Central Asia and by some Parsi families. Many Parsi families in India keep a new year day in August instead.
-- e.g. In Jharkhand, many Adivasi communities keep Sarhul in spring, when the sal trees come into flower.
+- e.g. In the middle of January the rice is in. Tamil Nadu celebrates Pongal, Karnataka and Andhra Pradesh celebrate Sankranti, Punjab celebrates Lohri, and Assam celebrates Magh Bihu.
+- e.g. In the middle of April, Punjab celebrates Baisakhi when the wheat is ripe. Kerala celebrates Vishu, Tamil Nadu celebrates Puthandu, and Assam celebrates Bohag Bihu.
+- e.g. Navroz is a new year day celebrated about 21 March, at the start of spring, by many people across Iran and Central Asia and by some Parsi families. Many Parsi families in India mark a new year day in August instead.
+- e.g. In Jharkhand, many Adivasi communities celebrate Sarhul in spring, when the sal trees come into flower.
 - e.g. In Telangana and Andhra Pradesh, Ugadi starts the new year in March or April, when the neem trees flower and the first raw mangoes come.
 - **Farming families of Tamil Nadu and Punjab:** For them a harvest festival is thanks for the crop. Many also thank the Sun, the rain, the soil and the cattle who pulled the plough.
-- **Families in cities who have never farmed:** They keep the same days, though they buy their rice in a shop. The festival carries the memory of the fields into the city.
+- **Families in cities who have never farmed:** They celebrate the same days, though they buy their rice in a shop. The festival carries the memory of the fields into the city.
 ### Some festivals remember a person, an event or a teaching · *defined*
-**Definition:** To remember is to bring something from the past back to mind. Many festivals are kept so that a people does not forget a person, an event or a teaching.
+**Definition:** To remember is to bring something from the past back to mind. Many festivals are marked so that a people does not forget a person, an event or a teaching.
 
-Not every festival follows a crop. Some are kept to remember. One person can forget. When a whole people tells the same story on the same day every year, the story is kept for a very long time. Some of these days belong to a faith. A faith is a way of believing and living that many people share. Some of these days belong to the whole country. They are called national festivals.
+Not every festival follows a crop. Some are held to remember. One person can forget. When a whole people tells the same story on the same day every year, the story is kept for a very long time. Some of these days belong to a faith. A faith is a way of believing and living that many people share. Some of these days belong to the whole country. They are called national festivals.
 - e.g. Buddha Purnima remembers the birth, the awakening and the death of the Buddha, who taught in North India about 2,500 years ago.
 - e.g. Christmas remembers the birth of Jesus, about 2,000 years ago.
 - e.g. Eid al-Fitr marks the end of Ramzan, a month in which many Muslims fast from dawn to sunset.
 - e.g. Guru Nanak Jayanti remembers the birth of Guru Nanak in 1469 CE. Mahavir Jayanti remembers the birth of Mahavira, a great Jain teacher.
-- e.g. Durga Puja, the biggest festival of West Bengal, remembers the goddess Durga's victory over Mahishasura.
+- e.g. Durga Puja, the biggest festival of West Bengal, remembers the goddess Durga's victory over Mahishasura. Many families do pooja at home or at a pandal.
 - e.g. Independence Day, on 15 August, remembers the day in 1947 when India became free. Republic Day, on 26 January, remembers the day in 1950 when India's Constitution began.
-- **Families in North India who keep Diwali:** Many of them light rows of lamps to remember the return of Rama to the city of Ayodhya.
-- **Families in Tamil Nadu and Karnataka who keep Deepavali:** Many of them remember the defeat of Narakasura on the same festival, and begin the day before sunrise.
-- **Jain families and Sikh families:** Jain families remember on this day that Mahavira reached freedom. Sikh families keep Bandi Chhor Divas, which remembers Guru Hargobind's release from prison in 1619. One day of lamps carries several memories.
+- **Families in North India who celebrate Diwali:** Many of them light rows of lamps to remember the return of Rama to the city of Ayodhya.
+- **Families in Tamil Nadu and Karnataka who celebrate Deepavali:** Many of them remember the defeat of Narakasura on the same festival, and begin the day before sunrise.
+- **Jain families and Sikh families:** Jain families remember on this day that Mahavira reached freedom. Sikh families mark Bandi Chhor Divas, which remembers Guru Hargobind's release from prison in 1619. One day of lamps carries several memories.
 ### Many festivals fill the dark with lights · *defined*
 **Definition:** Light travels out from a lamp in every direction. A person sees the lamp when some of its light enters their eyes.
 
@@ -171,15 +171,15 @@ Giving sounds as if it always leaves the giver with less. Test it. Put 16 pieces
 - e.g. A kolam design that you teach to a friend is still in your own hands and head.
 - **Paul Samuelson, an economist in the United States, in a paper of 1954:** He sorted goods into two kinds. With one kind, such as bread, what one person uses is gone for the next person. With the other kind, one person's use leaves no less for anyone else. Teachers often use a lighthouse beam as an example.
 - **Elinor Ostrom, who studied shared things in many countries and won a Nobel Prize in 2009:** She studied shared things such as forests, fish and water for fields. Many of them can be used up if too many people take from them, and communities can agree on rules to share them. A song is not used up, but the room to stand and hear it can run out. So a crowded festival ground still needs rules that people agree on.
-### Why do people everywhere keep festivals? There are several ideas, and no final answer · *idea*
+### Why do people everywhere have festivals? There are several ideas, and no final answer · *idea*
 **Definition:** Festivals are found among peoples all over the world. Scientists have several ideas about why, and none of them is proved.
 
 Most of a festival is made of things that stay whole when shared. That may be part of why festivals can be so large. But why do people gather in this way at all? Peoples who never met each other all have festivals. Scientists have tested some ideas. In 2009, Scott Wiltermuth and Chip Heath asked small groups to walk in step or to sing together. In a game played afterwards, these groups helped each other more than groups who had walked or sung out of time. That is one clue. It does not settle the question.
 - e.g. After a big match, strangers in a crowd sing the same song and feel like friends for an evening.
 - e.g. A class that says a poem together finds that the voices fall into one beat without anyone giving an order.
-- **Émile Durkheim, in 1912:** Doing the same things side by side lifts people out of their separate lives. A people keeps festivals to feel that it is one people.
+- **Émile Durkheim, in 1912:** Doing the same things side by side lifts people out of their separate lives. A people has festivals to feel that it is one people.
 - **Robin Dunbar and his team at the University of Oxford:** Singing, dancing and laughing together make the body release its own pain-easing chemicals, called endorphins. In the team's tests, people could bear more pain after moving in time together. Dunbar thinks this is how very large groups hold together.
-- **Hindu, Muslim, Christian and Sikh teachers:** A festival is kept because it is right to thank and to remember. Asking what use a festival has, they say, misses what a festival is.
+- **Hindu, Muslim, Christian and Sikh teachers:** A festival is held because it is right to thank and to remember. Asking what use a festival has, they say, misses what a festival is.
 - **Jane Goodall, who watched chimpanzees at Gombe in Tanzania from 1960:** She saw chimpanzees sway, stamp and drag branches beside a waterfall and in heavy rain, and then sit and watch the water. She asked if they sense something like wonder. Nobody knows what the chimpanzees sense at these times.
 ### Caring for everyone at a festival: safe lights, and quiet for those who need it · *defined*
 **Definition:** To care at a festival is to make sure that your joy does not hurt another person or another animal.
@@ -200,15 +200,15 @@ Sound fades by morning. What a festival drops on the ground does not. Flowers, l
 - e.g. Flowers from a pookalam or a Bathukamma can be put into a pot of soil to rot.
 - e.g. A steel tumbler carried from home is used a thousand times. A paper cup is used once.
 - e.g. In Kerala, the state government, helped by an office called the Suchitwa Mission, asks big events and festivals to follow a 'green protocol': steel plates and tumblers, and no throwaway plastic.
-### No festival is better than another, and you cannot tell by looking which ones a family keeps · *defined*
-**Definition:** No measurement ranks one festival above another. Which festivals a family keeps can be known only by asking them.
+### No festival is better than another, and you cannot tell by looking which ones a family takes part in · *defined*
+**Definition:** No measurement ranks one festival above another. Which festivals a family takes part in can be known only by asking them.
 
-Every festival in this lesson has the same five things: light, colour, food, music and giving. There is no test that makes one of them better. You also cannot tell from a name, from clothes or from food which festivals a family keeps. Some families keep one. Some keep many, their own and their neighbours'. Some keep none. A family may skip a festival in a year when someone they love has died. So the way to know is to ask kindly, and to listen.
+Every festival in this lesson has the same five things: light, colour, food, music and giving. There is no test that makes one of them better. You also cannot tell from a name, from clothes or from food which festivals a family takes part in. Some families take part in one. Some take part in many, their own and their neighbours'. Some take part in none. A family may skip a festival in a year when someone they love has died. So the way to know is to ask kindly, and to listen.
 - e.g. In Kerala, people of many faiths lay a pookalam and eat a sadya at Onam.
 - e.g. At Velankanni in Tamil Nadu, people of many faiths walk to the church festival in September.
 - e.g. In many towns, neighbours of every faith are invited home for biryani at Eid and for cake at Christmas.
-- e.g. You can ask a friend: 'Which festivals does your family keep? What do you like best about them?'
-- **The Constitution of India, Article 25:** Every person in India is free to follow any faith, or none, and to keep its festivals. The country itself has no religion of its own.
+- e.g. You can ask a friend: 'Which festivals does your family take part in? What do you like best about them?'
+- **The Constitution of India, Article 25:** Every person in India is free to follow any faith, or none, and to take part in its festivals. The country itself has no religion of its own.
 - **Some believers in every faith:** They hold that their own festival is the truest one. This is a belief about faith. No measurement can prove it or disprove it, and a person can hold it and still respect a neighbour's day.
 
 ## Mostly agreed
@@ -227,7 +227,7 @@ Every festival in this lesson has the same five things: light, colour, food, mus
 - **Firecrackers should be limited at every festival and celebration.** (The Supreme Court of India, in an order of October 2018; *debated*)  
   For: The court heard evidence that smoke from firecrackers harms the lungs of children. It allowed only less smoky 'green' crackers, and only in fixed hours, for all festivals and weddings alike.  
   Against: Many families and cracker makers say that firecrackers are a loved part of their festivals, that lakhs of workers in Sivakasi in Tamil Nadu earn their living from them, and that traffic and factories put far more smoke into the air over a year.
-- **A festival should be kept exactly as it was long ago.** (Elders in many communities, and against them the historians Eric Hobsbawm and Terence Ranger in a book of 1983; *debated*)  
+- **A festival should be held exactly as it was long ago.** (Elders in many communities, and against them the historians Eric Hobsbawm and Terence Ranger in a book of 1983; *debated*)  
   For: Elders say that a festival carries memory only if its ways are handed on unchanged. If each family changes what it likes, the festival is lost in a few lifetimes.  
   Against: Hobsbawm and Ranger showed that many customs thought to be very old began quite recently. Festivals have always changed. Electric bulbs, paper stars and baked cakes were all new once.
 
@@ -261,10 +261,10 @@ The puffed rice had to be divided, and the light did not. That is a plain fact a
 - *deep:* Could one person, quite alone, have a festival? (hint: Go through the five things festivals share. Ask which of them need a second person.)
 - *big:* A loud drum is joy for one person and pain for another person, or for a dog. Who should decide how loud a festival may be? (hint: Think about who chose to hear the drum and who did not. Then think about how many days it lasts.)
 - *big:* Ants carry off the kolam's rice flour, and cattle are fed sweet pongal on Mattu Pongal. Are they part of the festival? (hint: Ask what it takes to be part of a festival: knowing its name, or being there and being fed.)
-- *deep:* Peoples who never met each other all keep festivals. What might that tell us about people? (hint: Think about what every group of people has in common, wherever they live: nights, seasons, food, each other.)
+- *deep:* Peoples who never met each other all have festivals. What might that tell us about people? (hint: Think about what every group of people has in common, wherever they live: nights, seasons, food, each other.)
 
 ## Story: Twelve Murukkus and One Song
-*A made-up story set in Coimbatore, Tamil Nadu. The people, the flats and the dog are imagined. What is real: in Kerala people of many faiths keep Onam, balls of puffed rice called pori urundai are made at Karthigai Deepam, Bihu songs come from Assam, and dogs hear higher and fainter sounds than people do. What a dog senses when crackers burst is not known to anyone.*
+*A made-up story set in Coimbatore, Tamil Nadu. The people, the flats and the dog are imagined. What is real: in Kerala people of many faiths celebrate Onam, balls of puffed rice called pori urundai are made at Karthigai Deepam, Bihu songs come from Assam, and dogs hear higher and fainter sounds than people do. What a dog senses when crackers burst is not known to anyone.*
 
 On Friday a notice went up beside the lift of Vaigai Flats in Coimbatore. Zarina teacher from the second floor had written it. 'Terrace evening on Saturday. Bring one thing from a festival you love.'
 
@@ -298,7 +298,7 @@ Just then, crackers burst in the next street. Bang! Bang! Karuppi, the brown dog
 
 Joel put down the steel plate he had been drumming on. Rimjhim sang more softly. Thenmozhi sat down a little way from Karuppi and kept still. After a while Karuppi's legs stopped shaking. Nobody could say what she had sensed.
 
-Gurpreet uncle looked at the star, the flower ring and the dog. 'I kept no festival this year,' he said. 'But I think one came up the stairs anyway.'
+Gurpreet uncle looked at the star, the flower ring and the dog. 'I did not take part in a festival this year,' he said. 'But I think one came up the stairs anyway.'
 
 Thenmozhi had the four spare halves on her plate. She held one out to him. Then she stopped and looked at the plate, and at the twenty people.
 
@@ -308,7 +308,7 @@ Thenmozhi had the four spare halves on her plate. She held one out to him. Then 
 
 - Ask: Thenmozhi's guesses were all wrong. How could she have known the right answers from the start?
 - Ask: Which things on the terrace got smaller when more people came? Which did not?
-- Ask: Gurpreet uncle kept no festival, and he came and sat. Was he part of the evening?
+- Ask: Gurpreet uncle did not take part in a festival, and he came and sat. Was he part of the evening?
 - Ask: The children made less noise for Karuppi. What else could people do for a dog on a loud night?
 
 ## Games
@@ -406,10 +406,10 @@ Thenmozhi had the four spare halves on her plate. She held one out to him. Then 
   *Child mode:* Fold your paper into five boxes. Draw a small sign in each: a torch, a colour blob, a bowl, a drum and two hands.
 - **s2 (6 min)**  
   *Parent does:* Read the four festival lines in the say box aloud, one at a time. Stop after each festival. Your child ticks the boxes that fit, using a new crayon colour for each festival.  
-  *Parent says:* Onam in Kerala has a round flower carpet called a pookalam. There is a feast on banana leaves, and chenda drums play. Neighbours invite each other. At Eid, people pray together in the morning. Then they visit homes to eat sheer khurma, a sweet dish of vermicelli, milk and dates. The night before, the markets are strung with lights. At Christmas, there is a paper star with a light in it. People sing carols and share cake with neighbours. At Baisakhi in Punjab, people dance bhangra to the dhol. They cut the new wheat, and a free meal is served at the gurdwara to anyone who comes. Which of the five things can you hear in each one? Tick those boxes.  
+  *Parent says:* Onam in Kerala has a round flower carpet called a pookalam. There is a feast on banana leaves, and chenda drums play. Neighbours invite each other. At Eid, many people pray namaz together in the morning. Then they visit homes to eat sheer khurma, a sweet dish of vermicelli, milk and dates. The night before, the markets are strung with lights. At Christmas, there is a paper star with a light in it. People sing carols and share cake with neighbours. At Baisakhi in Punjab, people dance bhangra to the dhol. They cut the new wheat, and a free meal is served at the gurdwara to anyone who comes. Which of the five things can you hear in each one? Tick those boxes.  
   *Child mode:* Listen to each festival. Tick the boxes that fit.
   - Ask: Which box got the most ticks? Was there a festival that did not fit one of the boxes? (good: Food got ticks for every festival.; Eid had no music in what you read, so that box stayed empty.)
-  - Note: If your child knows other festivals, use those. If your family keeps none, read these as stories about neighbours. A festival may have only some of the five. Many have all of them.
+  - Note: If your child knows other festivals, use those. If your family takes part in none, read these as stories about neighbours. A festival may have only some of the five. Many have all of them.
 - **s3 (2 min)**  
   *Parent does:* Ask the check question.  
   *Parent says:* Look at the chart. Which box would you tick for a pookalam?  
@@ -492,23 +492,23 @@ Thenmozhi had the four spare halves on her plate. She held one out to him. Then 
 - **record:** A small book with three pages. Each page has a person's name and a drawing of their favourite thing about their festivals.
 - **schedule:** day 1: Ask the first person. Draw their answer on page 1. (8 min); day 2: Ask the second person. Draw their answer on page 2. (8 min); day 3: Ask the third person. Draw their answer on page 3. Read the book together. (8 min)
 - **s1 (8 min)**  
-  *Parent does:* 1. Make the book. 2. Your child asks any one person they know, such as a friend, a neighbour, a teacher or someone at home: 'Which festivals does your family keep? What do you like best about them?' 3. Your child draws the answer on page 1 and writes the person's name.  
+  *Parent does:* 1. Make the book. 2. Your child asks any one person they know, such as a friend, a neighbour, a teacher or someone at home: 'Which festivals does your family take part in? What do you like best about them?' 3. Your child draws the answer on page 1 and writes the person's name.  
   *Parent says:* Today we ask one person about their festivals. We do not guess. We ask kindly, and we listen.  
-  *Child mode:* Ask one person: 'Which festivals do you keep? What do you like best?' Draw their answer on page 1.
+  *Child mode:* Ask one person: 'Which festivals do you take part in? What do you like best?' Draw their answer on page 1.
   - Ask: What did the person like best about their festivals? (good: The food that is made.; Meeting everyone.; The lights.)
-  - Note: Choose someone easy to talk to. If the person says that they keep no festival, that is a fine answer. Ask instead, 'What is your favourite day of the year?' If someone does not want to talk about it, thank them and ask someone else. A person who is sad may not be keeping any festival this year.
+  - Note: Choose someone easy to talk to. If the person says that they take part in no festival, that is a fine answer. Ask instead, 'What is your favourite day of the year?' If someone does not want to talk about it, thank them and ask someone else. A person who is sad may not be taking part in any festival this year.
   - Wait: The next day.
 - **s2 (8 min)**  
   *Parent does:* Your child asks a second person, a different one, the same two questions. They draw the answer on page 2.  
-  *Parent says:* Today we ask a second person. Do you think they will keep the same festivals as the first person?  
+  *Parent says:* Today we ask a second person. Do you think they will take part in the same festivals as the first person?  
   *Child mode:* Ask a second person the same questions. Draw their answer on page 2.
   - Wait: The next day.
 - **s3 (8 min)**  
   *Parent does:* 1. Your child asks a third person and draws the answer on page 3. 2. Read the book together. 3. Ask the check question.  
-  *Parent says:* Today we ask a third person. Then we read the whole book. Did any two people keep the same festivals?  
+  *Parent says:* Today we ask a third person. Then we read the whole book. Did any two people take part in the same festivals?  
   *Child mode:* Ask a third person. Draw on page 3. Then look at all three pages.
-  - Note: Look at the three pages together. Did any two people keep the same festivals? Did anyone surprise you? Never ask a child to report on their own family.
-  - Check: A new friend says that her family keeps no festival. What is a kind thing to say? → **Thank you for telling me. What is your favourite day?**
+  - Note: Look at the three pages together. Did any two people take part in the same festivals? Did anyone surprise you? Never ask a child to report on their own family.
+  - Check: A new friend says that her family takes part in no festival. What is a kind thing to say? → **Thank you for telling me. What is your favourite day?**
 
 ## Challenges
 ### c1 · One Torch, Four Seats (15 min)
@@ -561,8 +561,8 @@ Thenmozhi had the four spare halves on her plate. She held one out to him. Then 
 2. (mcq) Why do many festivals come soon after a harvest?  
    Options: The Sun is bigger after a harvest / There is new food, and people can rest and give thanks / Shops sell more things then  
    **Answer:** There is new food, and people can rest and give thanks. *Why:* A harvest brings new grain and a little rest, so people gather to give thanks and to eat.
-3. (truefalse) All families in India keep the same festivals.  
-   **Answer:** False. *Why:* False. Some families keep one festival, some keep many, and some keep none. The only way to know is to ask.
+3. (truefalse) All families in India take part in the same festivals.  
+   **Answer:** False. *Why:* False. Some families take part in one festival, some in many, and some in none. The only way to know is to ask.
 4. (sort) Does it get smaller for each person when shared, or does it stay whole? Sort each one.  
    **Answer:** A laddu cut for guests → Gets smaller; A song sung to a class → Stays whole; A bowl of kheer ladled out → Gets smaller; A kolam that everyone looks at → Stays whole; The light of a torch on a wall → Stays whole. *Why:* A laddu and a bowl of kheer are divided, so each person gets less. A song, a kolam and the light of a torch are not divided. Each person has all of them.
 5. (draw) Draw a festival day you have seen, or would like to see. Show the light, the food and the music.  
@@ -603,7 +603,7 @@ Thenmozhi had the four spare halves on her plate. She held one out to him. Then 
 9. (perspective) A grandmother and her granddaughter plan the festival lights.  
    **Answer:** A strong answer picks a side and gives a reason, and then says what each has right. Both can be right.. *Why:* Lakshmi is right that a lamp links the festival to long ago. Divya is right that a torch is safer for small children. A family can use both, with a grown-up lighting the flame.
 10. (write) You want to ask a new friend about their festivals. Say the question that you would ask.  
-   **Answer:** Which festivals does your family keep? What do you like best about them?. *Why:* A strong question asks and does not guess. It also leaves room for the answer 'none'.
+   **Answer:** Which festivals does your family take part in? What do you like best about them?. *Why:* A strong question asks and does not guess. It also leaves room for the answer 'none'.
 ### Think like a festival planner (challenge) (challenge, 10 questions)
 1. (mcq) Ten people look at a wall lit by a torch, from the side. How does the light on the wall change?  
    Options: It gets less as more people look / It gets more as more people look / It stays the same  
@@ -615,9 +615,9 @@ Thenmozhi had the four spare halves on her plate. She held one out to him. Then 
    Options: Foam plates, thrown in a bin / Steel plates, washed and used again / Paper plates with a plastic coat  
    **Answer:** Steel plates, washed and used again. *Why:* Steel plates leave nothing behind, but they need water to wash. Foam and coated plates stay in the ground for many years. Every choice has a cost, so people weigh them.
 4. (truefalse) A festival with no drum and no lamps is not a real festival.  
-   **Answer:** False. *Why:* False. Many festivals are kept quietly, with prayer, a meal or visits. Many festivals share the five things, but none is needed for a day to be a festival.
+   **Answer:** False. *Why:* False. Many festivals are held quietly, with prayer, a meal or visits. Many festivals share the five things, but none is needed for a day to be a festival.
 5. (sort) Which of these is asking, and which is guessing?  
-   **Answer:** Which festivals does your family keep? → Asking; I am sure you keep Pongal, because you live in Chennai. → Guessing; What do you like best about your festivals? → Asking; Everyone in this building keeps my festivals, so you must too. → Guessing. *Why:* Asking invites the answer and listens. Guessing decides for the other person, and the guess can be wrong.
+   **Answer:** Which festivals does your family take part in? → Asking; I am sure you celebrate Pongal, because you live in Chennai. → Guessing; What do you like best about your festivals? → Asking; Everyone in this building takes part in my festivals, so you must too. → Guessing. *Why:* Asking invites the answer and listens. Guessing decides for the other person, and the guess can be wrong.
 6. (draw) Draw a way for one torch to light four seats. Show the torch, the four seats and the light.  
    **Answer:** A torch pointing at a ceiling, or under a bottle of water, with light going to four seats.. *Why:* A strong drawing shows light reaching every seat, and the child can say how.
 7. (write) A song is not used up when you sing it for a friend. Is anything about singing used up? Say what.  
@@ -627,7 +627,7 @@ Thenmozhi had the four spare halves on her plate. She held one out to him. Then 
 9. (mcq) Hira has 24 pori and wants every bowl to get 3. How many bowls does she need?  
    Options: 3 / 21 / 8  
    **Answer:** 8. *Why:* 24 divided by 3 is 8. Count in threes: 3, 6, 9, 12, 15, 18, 21, 24. That is 8 bowls.
-10. (write) A village keeps a loud drum festival for three nights. Say two ways drummers and neighbours can both be happy.  
+10. (write) A village holds a loud drum festival for three nights. Say two ways drummers and neighbours can both be happy.  
    **Answer:** Play more softly late at night, stop at set hours, move the drums further from homes, or tell the neighbours the plan.. *Why:* A strong answer gives two ways that keep the drum and also give quiet, and not a choice of only one side.
 
 ## Videos
@@ -637,10 +637,10 @@ Thenmozhi had the four spare halves on her plate. She held one out to him. Then 
 
 ## Quiz
 1. (mcq) Which makes a day a festival, and not just a dinner at home?  
-   Options: The food costs a lot of money / Many people keep the day together / There is a very loud drum  
-   **Answer:** Many people keep the day together. *Why:* A festival is kept by many people together, in a street, a town or a whole people. Money and loudness do not make a festival. Many festivals are kept quietly.
-2. (mcq) A girl in Punjab and a girl in Kerala both keep a harvest festival. What is most likely true?  
-   Options: Both keep the same festival with one name / Only one of the two keeps a festival / Each festival has its own name and ways  
+   Options: The food costs a lot of money / Many people share the day together / There is a very loud drum  
+   **Answer:** Many people share the day together. *Why:* A festival is shared by many people together, in a street, a town or a whole people. Money and loudness do not make a festival. Many festivals are held quietly.
+2. (mcq) A girl in Punjab and a girl in Kerala both celebrate a harvest festival. What is most likely true?  
+   Options: Both celebrate the same festival with one name / Only one of the two celebrates a festival / Each festival has its own name and ways  
    **Answer:** Each festival has its own name and ways. *Why:* Harvest time brings festivals all over India, and each region gives its own name and ways to the day. Baisakhi in Punjab and Vishu in Kerala are two of them.
 3. (mcq) Neighbours hang lanterns and play drums at dusk. Which two of the five things is this?  
    Options: Light and music / Colour and giving / Food and light  
@@ -660,9 +660,9 @@ Thenmozhi had the four spare halves on her plate. She held one out to him. Then 
 8. (mcq) Why does a banana leaf plate leave less litter than a foam plate?  
    Options: The leaf rots back into soil / The leaf is smaller, so nobody notices it / The foam plate melts in the rain  
    **Answer:** The leaf rots back into soil. *Why:* Fungi and bacteria in the soil break the leaf down into soil. Foam stays in the ground for many years.
-9. (mcq) Kiran wants to know which festivals a new friend keeps. What is the best way to find out?  
+9. (mcq) Kiran wants to know which festivals a new friend takes part in. What is the best way to find out?  
    Options: Guess from the friend's name / Ask kindly, then listen / Guess from the friend's clothes  
-   **Answer:** Ask kindly, then listen. *Why:* A name or clothes cannot tell you what a family keeps. Some families keep one festival, some keep many, and some keep none. Only the friend can tell you.
+   **Answer:** Ask kindly, then listen. *Why:* A name or clothes cannot tell you what a family takes part in. Some families take part in one festival, some in many, and some in none. Only the friend can tell you.
 10. (mcq) A woman hands free plates of rice to people passing by. Which of the five things is the handing out?  
    Options: Colour / Music / Giving  
    **Answer:** Giving. *Why:* Giving is handing something of yours to another without asking for anything back. The rice is also food, but the handing out is the giving.
@@ -686,7 +686,7 @@ Thenmozhi had the four spare halves on her plate. She held one out to him. Then 
 ## Open questions
 - **Why does moving and singing in time make people act more kindly to their group?** Tests show the effect in small groups. Robin Dunbar's team thinks the body's own pain-easing chemicals do it. Others think people simply pay more attention to each other. Nobody has yet shown which is right, or how long the effect lasts.
 - **Do any other animals have gatherings that are like festivals?** Jane Goodall reported chimpanzees swaying and stamping beside waterfalls, and many animals gather in great numbers at set times of year. Scientists can record what the animals do. They have no way yet to find out what the animals sense while they do it.
-- **When and where did people keep the first festival?** At Göbekli Tepe in Turkey, archaeologists have found great stone rings about 11,000 years old, with heaps of animal bones that many archaeologists read as the remains of feasts. Songs, dances and flower patterns leave nothing in the ground. So festivals may be far older than anything that has been dug up.
+- **When and where did people hold the first festival?** At Göbekli Tepe in Turkey, archaeologists have found great stone rings about 11,000 years old, with heaps of animal bones that many archaeologists read as the remains of feasts. Songs, dances and flower patterns leave nothing in the ground. So festivals may be far older than anything that has been dug up.
 - **How loud is too loud for the birds, dogs and other animals who live beside people?** Radar shows birds flying up when fireworks start, and veterinarians report frightened dogs. How much lasting harm one loud night does to each kind of animal has been measured for only a few kinds.
 
 ## Questions to ask kids
@@ -732,7 +732,7 @@ Look Left, Look Right, Look Left (sci.community.L1): Topic-level song
 - Does a song get used up when two people listen? → No. Each person hears all of it.
 - What happens to leaves and flowers after a feast? → They rot into soil.
 - What is the dark, crumbly soil made from rotted leaves called? → Compost.
-- How can you find out which festivals a friend keeps? → Ask kindly and listen.
+- How can you find out which festivals a friend takes part in? → Ask kindly and listen.
 
 ## Plan
 - Start options: intro, a1, e1, story, g1, cards

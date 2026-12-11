@@ -544,8 +544,2117 @@
    "Faraday's quote about Marcet's book from his own account: not quoted in the lesson"
   ],
   "flashcard_words": [
-   "flux", "induction", "induced voltage", "turns", "Lenz's law", "push-back", "eddy current", "rotor", "stator", "frequency", "hertz", "three-phase",
-   "transformer", "high voltage", "grid", "synchronous", "back voltage", "load", "efficiency", "inverter", "symmetry"
+   "flux",
+   "induction",
+   "induced voltage",
+   "turns",
+   "Lenz's law",
+   "push-back",
+   "eddy current",
+   "rotor",
+   "stator",
+   "frequency",
+   "hertz",
+   "three-phase",
+   "transformer",
+   "high voltage",
+   "grid",
+   "synchronous",
+   "back voltage",
+   "load",
+   "efficiency",
+   "inverter",
+   "symmetry"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Generator",
+   "meaning": "A machine that makes an electric current when its shaft is turned.",
+   "example": "The small dynamo on a bicycle is a generator that the pedalling turns.",
+   "art": "A simple drawing for: The small dynamo on a bicycle is a generator that the pedalling turns."
+  },
+  {
+   "term": "Motor",
+   "meaning": "A machine that turns a shaft when an electric current flows through it.",
+   "example": "The motor in a ceiling fan turns the blades when the current flows.",
+   "art": "A simple drawing for: The motor in a ceiling fan turns the blades when the current flows."
+  },
+  {
+   "term": "Coil",
+   "meaning": "Wire wound round and round, so that its turns add up their pushes.",
+   "example": "A coil of 100 turns gives about ten times the push of a coil of 10 turns.",
+   "art": "A simple drawing for: A coil of 100 turns gives about ten times the push of a coil of 10 turns."
+  },
+  {
+   "term": "Flux",
+   "meaning": "How much of a magnetic field passes through a loop, which depends on the field's strength, the loop's area and how squarely the loop faces the field.",
+   "example": "Rain through a window is the same kind of thing: more rain, a bigger window and facing the rain all let more through.",
+   "art": "A simple drawing for: Rain through a window is the same kind of thing: more rain, a bigger window and facing the rain all let more through."
+  },
+  {
+   "term": "Induction",
+   "meaning": "Making an electric push in a wire by changing the magnetic field through it.",
+   "example": "Moving a magnet into a coil of wire makes a push in the coil by induction.",
+   "art": "A simple drawing for: Moving a magnet into a coil of wire makes a push in the coil by induction."
+  },
+  {
+   "term": "Induced voltage",
+   "meaning": "The electric push that appears in a coil when the flux through it changes.",
+   "example": "A meter joined to a coil flickers when a magnet is moved in, and then settles back to zero.",
+   "art": "A simple drawing for: A meter joined to a coil flickers when a magnet is moved in, and then settles back to zero."
+  },
+  {
+   "term": "Volt",
+   "meaning": "The unit for the size of an electric push.",
+   "example": "An AA cell gives about 1.5 volts, and the supply at home is 230 volts.",
+   "art": "A simple drawing for: An AA cell gives about 1.5 volts, and the supply at home is 230 volts."
+  },
+  {
+   "term": "Electric current",
+   "meaning": "A flow of electric charge round a complete loop, such as through a wire, a bulb and a cell.",
+   "example": "The glow of an LED shows that a current flows through it.",
+   "art": "A simple drawing for: The glow of an LED shows that a current flows through it."
+  },
+  {
+   "term": "Ampere",
+   "meaning": "The unit for the size of an electric current.",
+   "example": "A small fan takes about a third of an ampere from the supply.",
+   "art": "A simple drawing for: A small fan takes about a third of an ampere from the supply."
+  },
+  {
+   "term": "Lenz's law",
+   "meaning": "The rule that an induced current always pushes against the change that makes it.",
+   "example": "Pushing a magnet into a coil makes the coil push the magnet back.",
+   "art": "A simple drawing for: Pushing a magnet into a coil makes the coil push the magnet back."
+  },
+  {
+   "term": "Push-back",
+   "meaning": "The pushing against your hand that you feel when you turn a generator that has a current flowing.",
+   "example": "A hand-crank torch gets harder to crank when the lamp is bright.",
+   "art": "A simple drawing for: A hand-crank torch gets harder to crank when the lamp is bright."
+  },
+  {
+   "term": "Eddy current",
+   "meaning": "A swirl of induced current inside a solid piece of metal when the field through it changes.",
+   "example": "A magnet falls slowly down a copper pipe because eddy currents push back on it.",
+   "art": "A simple drawing for: A magnet falls slowly down a copper pipe because eddy currents push back on it."
+  },
+  {
+   "term": "Load",
+   "meaning": "Whatever takes electricity from a generator, such as lamps, fans and motors.",
+   "example": "On a festival evening the load on the grid is large because so many lamps are lit.",
+   "art": "A simple drawing for: On a festival evening the load on the grid is large because so many lamps are lit."
+  },
+  {
+   "term": "Rotor",
+   "meaning": "The spinning part of a generator, which is an electromagnet.",
+   "example": "A power-station rotor can be as long as a bus.",
+   "art": "A simple drawing for: A power-station rotor can be as long as a bus."
+  },
+  {
+   "term": "Stator",
+   "meaning": "The fixed outer coils of a generator, where the large current is made.",
+   "example": "The stator stays still while the rotor spins inside it.",
+   "art": "A simple drawing for: The stator stays still while the rotor spins inside it."
+  },
+  {
+   "term": "Turbine",
+   "meaning": "A wheel with blades that is turned by steam, water or wind and that turns a generator's shaft.",
+   "example": "Water falling through a dam at Mettur turns a turbine.",
+   "art": "A simple drawing for: Water falling through a dam at Mettur turns a turbine."
+  },
+  {
+   "term": "Frequency",
+   "meaning": "How many times something repeats each second.",
+   "example": "The electricity supply in India repeats its cycle 50 times each second.",
+   "art": "A simple drawing for: The electricity supply in India repeats its cycle 50 times each second."
+  },
+  {
+   "term": "Cycle",
+   "meaning": "One full forward-and-back swing of the push in a wire.",
+   "example": "The supply at home makes 50 cycles each second.",
+   "art": "A simple drawing for: The supply at home makes 50 cycles each second."
+  },
+  {
+   "term": "Hertz",
+   "meaning": "The unit for frequency. One hertz is one cycle each second.",
+   "example": "The supply in India is 50 hertz.",
+   "art": "A simple drawing for: The supply in India is 50 hertz."
+  },
+  {
+   "term": "Alternating current",
+   "meaning": "A current that flows one way and then the other, over and over.",
+   "example": "The supply at home is alternating current, and a battery gives direct current.",
+   "art": "A simple drawing for: The supply at home is alternating current, and a battery gives direct current."
+  },
+  {
+   "term": "Direct current",
+   "meaning": "A current that flows one way only.",
+   "example": "A torch cell gives direct current.",
+   "art": "A simple drawing for: A torch cell gives direct current."
+  },
+  {
+   "term": "Three-phase power",
+   "meaning": "Power from three sets of coils, a third of a turn apart, so that the pushes peak one after another.",
+   "example": "Pylons carry wires in sets of three.",
+   "art": "A simple drawing for: Pylons carry wires in sets of three."
+  },
+  {
+   "term": "Transformer",
+   "meaning": "A device that raises or lowers the voltage of an alternating current, using two coils on an iron core.",
+   "example": "The grey box on a street pole is a transformer that lowers the voltage for homes.",
+   "art": "A simple drawing for: The grey box on a street pole is a transformer that lowers the voltage for homes."
+  },
+  {
+   "term": "High voltage",
+   "meaning": "A very large electric push, such as thousands of volts, used to send power a long way.",
+   "example": "Lines in India carry 400,000 volts or more.",
+   "art": "A simple drawing for: Lines in India carry 400,000 volts or more."
+  },
+  {
+   "term": "Grid",
+   "meaning": "The linked network of power stations and wires that supplies a whole country.",
+   "example": "The lamp in your room is part of the grid.",
+   "art": "A simple drawing for: The lamp in your room is part of the grid."
+  },
+  {
+   "term": "Synchronous",
+   "meaning": "Running together in step.",
+   "example": "All the generators of India's main grid turn in step with each other.",
+   "art": "A simple drawing for: All the generators of India's main grid turn in step with each other."
+  },
+  {
+   "term": "Back voltage",
+   "meaning": "The push made by a motor's own coil as it spins, which opposes the supply that drives it.",
+   "example": "A fan draws the most current when it starts, because it is still and the back voltage is zero.",
+   "art": "A simple drawing for: A fan draws the most current when it starts, because it is still and the back voltage is zero."
+  },
+  {
+   "term": "Efficiency",
+   "meaning": "The share of the energy put in that comes out as the useful kind.",
+   "example": "A large generator turns about 98 of every 100 units of work into electricity.",
+   "art": "A simple drawing for: A large generator turns about 98 of every 100 units of work into electricity."
+  },
+  {
+   "term": "Energy",
+   "meaning": "What lets things move, heat up, glow or change. Science has no final definition of energy, only working rules for counting it.",
+   "example": "A generator turns the energy of the moving shaft into the energy of the current.",
+   "art": "A simple drawing for: A generator turns the energy of the moving shaft into the energy of the current."
+  },
+  {
+   "term": "Watt",
+   "meaning": "The unit for how fast energy is used or made. One watt is one joule each second.",
+   "example": "A ceiling fan may use 75 watts.",
+   "art": "A simple drawing for: A ceiling fan may use 75 watts."
+  },
+  {
+   "term": "Kilowatt-hour",
+   "meaning": "The amount of energy used by a thing that uses 1,000 watts for one hour. It is one unit on the electricity bill.",
+   "example": "A 100-watt lamp lit for 10 hours uses one kilowatt-hour.",
+   "art": "A simple drawing for: A 100-watt lamp lit for 10 hours uses one kilowatt-hour."
+  },
+  {
+   "term": "Inverter",
+   "meaning": "A box that changes direct current into alternating current.",
+   "example": "A solar panel makes direct current, and an inverter changes it for the grid.",
+   "art": "A simple drawing for: A solar panel makes direct current, and an inverter changes it for the grid."
+  },
+  {
+   "term": "Symmetry",
+   "meaning": "A sameness that stays when something is changed, such as the laws of nature staying the same from one day to the next.",
+   "example": "A pendulum clock swings the same way on Monday and on Friday.",
+   "art": "A simple drawing for: A pendulum clock swings the same way on Monday and on Friday."
+  },
+  {
+   "term": "Circuit",
+   "meaning": "A complete loop of wire that a current can flow round.",
+   "example": "The wires of a toy motor joined together make a circuit.",
+   "art": "A simple drawing for: The wires of a toy motor joined together make a circuit."
+  },
+  {
+   "term": "LED",
+   "meaning": "A small light that glows when a current of a small size flows through it in the right direction.",
+   "example": "A torch with a row of tiny white lights has LEDs.",
+   "art": "A simple drawing for: A torch with a row of tiny white lights has LEDs."
+  },
+  {
+   "term": "Heat engine",
+   "meaning": "A machine that turns heat into movement by letting heat flow from hot to cold.",
+   "example": "A steam turbine is part of a heat engine.",
+   "art": "A simple drawing for: A steam turbine is part of a heat engine."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Hold the 50: a team card game about the grid",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "In this team game you are the people who run a country's power stations. When demand changes, the shafts speed up or slow down, and the whole team must keep the supply near 50 cycles each second.",
+   "setup": [
+    {
+     "art": "A paper strip marked from 47 to 53 with a coin on 50 and the middle three numbers 49, 50 and 51 coloured in.",
+     "caption": "1. Draw the strip with the numbers 47 to 53 and put a coin or a button on 50."
+    },
+    {
+     "art": "Two piles of cards face down, a demand pile and a station pile, with three cards held by each player.",
+     "caption": "2. Shuffle the demand cards and the station cards into two piles. Deal 3 station cards to each player."
+    },
+    {
+     "art": "Three small paper tokens marked 'blackout' beside the strip.",
+     "caption": "3. Make three blackout tokens from scraps of paper."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "16 demand cards",
+     "items": [
+      "Festival evening, lamps lit all over town: the marker moves down 3",
+      "A huge factory switches on all its machines: the marker moves down 3",
+      "Cricket final starts, all televisions on: the marker moves down 2",
+      "Hot afternoon, every fan and cooler running: the marker moves down 2",
+      "Evening meal, mixers and cookers on: the marker moves down 2",
+      "Hot night, air coolers on: the marker moves down 1",
+      "School exam week, lights on late: the marker moves down 1",
+      "Pumps start in the fields: the marker moves down 1",
+      "Cloudy, cool afternoon: the marker moves no move",
+      "Cool night, fans slow: the marker moves up 1",
+      "Rain begins, fewer pumps: the marker moves up 1",
+      "A holiday, offices closed: the marker moves up 1",
+      "Late night, most homes asleep: the marker moves up 2",
+      "Cool morning, lamps switched off: the marker moves up 2",
+      "Big rain, fans off all over town: the marker moves up 2",
+      "A large factory shuts down for the day: the marker moves up 3"
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "22 station cards",
+     "items": [
+      "Idukki dam: gates opened wider: the marker moves up 2",
+      "Mettur dam: gates opened wider: the marker moves up 2",
+      "Kudankulam: extra output: the marker moves up 2",
+      "Shivanasamudra: another turbine started: the marker moves up 1",
+      "A steam station: more coal fed in: the marker moves up 1",
+      "Muppandal: the wind picks up: the marker moves up 1",
+      "Kudankulam: small rise in output: the marker moves up 1",
+      "A hydro station: one more gate: the marker moves up 1",
+      "A steam station: a boiler warms up: the marker moves up 1",
+      "A station holds steady: the marker moves no move",
+      "A station holds steady: the marker moves no move",
+      "A station holds steady: the marker moves no move",
+      "A station holds steady: the marker moves no move",
+      "Muppandal: the wind drops: the marker moves down 1",
+      "A steam station: coal supply slows: the marker moves down 1",
+      "A dam: gates partly closed to save water: the marker moves down 1",
+      "A solar farm at dusk loses its sun: the marker moves down 1",
+      "A station: a turbine is stopped for repair: the marker moves down 1",
+      "A station: one boiler trips off: the marker moves down 1",
+      "A big station: sudden loss of a unit: the marker moves down 2",
+      "A big dam: gates closed after rain: the marker moves down 2",
+      "A big plant: the whole unit trips off: the marker moves down 2"
+     ]
+    },
+    {
+     "kind": "sheet",
+     "title": "The frequency strip and 3 blackout tokens",
+     "items": [
+      "Draw a strip of 7 boxes in a row and write 47, 48, 49, 50, 51, 52, 53 in them. Colour boxes 49, 50 and 51. Put a coin on 50. Make 3 paper tokens and write 'blackout' on each."
+     ]
+    }
+   ],
+   "rules": [
+    "The marker on the strip is the frequency of the supply in hertz. It starts at 50. Boxes 49, 50 and 51 are the safe zone.",
+    "Shuffle the demand cards and the station cards into two face-down piles. Deal 3 station cards to each player. Players may talk but must not show their cards.",
+    "Each round, turn over the top demand card and move the marker as it says. A 'down' card means demand is up and the shafts slow, so the frequency falls.",
+    "Then, in turn, each player plays exactly one station card from their hand, face up. The marker moves at once as the card says. Put each played card in a discard pile.",
+    "After everyone has played, check the marker. If it is outside boxes 49 to 51, take a blackout token. The marker does not go back to 50.",
+    "Everyone draws back up to 3 station cards. If the station pile runs out, shuffle the discard pile into a new station pile.",
+    "If the marker ever reaches 47 or below, or 53 or above, the grid collapses and the team loses. If the team takes the third blackout token, the team also loses.",
+    "If the team plays 8 rounds with fewer than 3 blackouts and no collapse, the team wins. For a harder game, lose at the second blackout."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Draw the strip, make the tokens and cut out the cards. Read the rules together. Put the coin on 50.",
+     "say": "The marker shows the frequency. When more lamps come on, every generator's shaft feels more push-back and slows a little. What happens to the frequency then?",
+     "kid": "Draw the strip. Make the tokens. Cut out the cards. Put the coin on 50.",
+     "adult": false,
+     "parent": "With 4 players the game is easier. With 2 players it is a real challenge. The harder rule makes it hard for all."
+    },
+    {
+     "id": "g1s2",
+     "mins": 18,
+     "do": "Play 8 rounds. Turn over a demand card, move the marker, and then each player plays one station card in turn. Check the marker at the end of each round and take a blackout token if it is outside the safe zone.",
+     "say": "Which card should go first, the big one or the small one? What if you play a card that overshoots?",
+     "kid": "Play 8 rounds. Move the marker after each card. Take a blackout if it is outside the safe zone.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The marker is on 49 and the next demand card says 'down 2'. What can the team do?",
+       "good": [
+        "Play station cards that move it up, such as 'up 2' and 'up 1'.",
+        "The marker would fall to 47, so the team must play at least up 2 to get back above 48 and ideally up 3 to reach 50."
+       ]
+      }
+     ],
+     "parent": "Players may say what kinds of card they hold, such as 'I have a big one', without showing it."
+    },
+    {
+     "id": "g1s3",
+     "mins": 2,
+     "do": "Count the blackout tokens. Say whether the team won. Then say what a real operator does that the game cannot show.",
+     "say": "What is a real control room doing every second?",
+     "kid": "Count the tokens. Say if the team won. Say what a real operator does.",
+     "adult": false,
+     "think": "In real life, who sees the frequency, and who can change it?"
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Push-Back Test: why does a motor with joined wires stop sooner?",
+   "mins": 40,
+   "days": 1,
+   "question": "Does the same toy motor coast for the same time when its wires are apart, joined together, or joined through a small light?",
+   "predict": "Guess before you pull the thread. Which of the three will coast the longest, and which the shortest? Say why you think so.",
+   "fair_test": "The same motor, the same thread and the same hand are used for all three cases. The thread is pulled the same distance in about the same time each try. The only thing that changes is what the two wires are joined to. Each case is tried three times, because one pull can be a fluke, and the middle value is used.",
+   "results_table": [
+    "Try (1 to 3)",
+    "Wires apart: coast time (seconds)",
+    "Wires joined: coast time (seconds)",
+    "Light across the wires: coast time (seconds)"
+   ],
+   "materials": [
+    {
+     "item": "a small toy motor with two wires, from a toy car or a battery fan (never from a mains machine)",
+     "qty": 1,
+     "buy": "b-motor"
+    },
+    {
+     "item": "about 60 centimetres of thread",
+     "qty": 1
+    },
+    {
+     "item": "a strip of paper 2 centimetres long to tape on the shaft as a flag",
+     "qty": 1
+    },
+    {
+     "item": "a small LED of any colour",
+     "qty": 1,
+     "buy": "b-led"
+    },
+    {
+     "item": "paper tape",
+     "qty": 1
+    },
+    {
+     "item": "a phone with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    }
+   ],
+   "safety": "No battery and no mains wire is used anywhere. The motor is turned only by the thread and by hand. Use a motor from a battery toy, never from a machine that plugs into the wall.",
+   "record": "Fill in the table for three tries of each case. Circle the middle time in each column. Work out how many times longer the 'wires apart' time is than the 'wires joined' time. Then write one sentence each for what you thought, what you saw and why.",
+   "context": "In this experiment you spin a toy motor by hand, with no battery, and time how long the shaft coasts. You find that joining the wires makes a push-back on the shaft, which is the same push-back that every generator has.",
+   "setup": [
+    {
+     "art": "A toy motor taped to a table edge with a paper flag on its shaft and a thread wound round the shaft.",
+     "caption": "1. Tape the motor to the table edge. Tape a paper flag on the shaft and wind the thread round the shaft five times."
+    },
+    {
+     "art": "A hand pulling the thread out along a ruler while the flag spins and a phone stopwatch runs.",
+     "caption": "2. Pull the thread out quickly along a ruler, the same length each time, and time the coast until the flag stops."
+    },
+    {
+     "art": "The two motor wires twisted together in one picture and joined to an LED in another.",
+     "caption": "3. Twist the two wires together for the second case. Touch an LED to the two wires for the third case."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 8,
+     "do": "Tape the motor to the edge of a table, with the shaft sticking out past the edge. Tape a small paper flag on the shaft. Wind about 5 turns of thread round the shaft, tied loosely at the end. Mark 50 centimetres on the table with a ruler. Practise pulling the thread out along the ruler in about half a second, 3 times.",
+     "say": "This motor is made to turn when current flows. Today nothing flows in at all. We spin it by hand and watch how long it keeps going. Why do you think we practise first?",
+     "kid": "Tape the motor on the table. Tape a flag on the shaft. Wind the thread on. Practise the pull three times.",
+     "adult": false,
+     "parent": "Use a motor from a battery toy such as a car, a fan or a small machine. A bare shaft of about 2 millimetres is typical. If the thread slips, add a little paper tape on the shaft. After the practice pulls, do not change anything again."
+    },
+    {
+     "id": "s2",
+     "mins": 4,
+     "do": "Ask for the prediction and the reason before any timing. Write both on the page.",
+     "say": "There are three cases: the two wires apart, the two wires joined, and the two wires joined through a little light. Which will coast longest? Why?",
+     "kid": "Guess which case will coast longest and which shortest. Write your guess and your reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What could make a spinning shaft stop?",
+       "good": [
+        "Rubbing in the bearings.",
+        "The air.",
+        "Something that pushes against it, such as a magnet."
+       ]
+      }
+     ],
+     "parent": "Do not say who is right. The motor will answer."
+    },
+    {
+     "id": "s3",
+     "mins": 10,
+     "do": "Keep the two wires apart, not touching each other or anything. Pull the thread and start the stopwatch the moment the thread leaves the shaft. Stop it when the flag stops. Write the time. Do this 3 times.",
+     "say": "Watch the flag, and not the thread. When does it stop completely?",
+     "kid": "Keep the wires apart. Pull the thread and time the coast, 3 times.",
+     "adult": false,
+     "parent": "Expect a coast of about 1 to 4 seconds for a small motor. Your motor may be different. If the coast is under half a second, a stronger pull or a bigger motor will help."
+    },
+    {
+     "id": "s4",
+     "mins": 10,
+     "do": "Twist the bare ends of the two wires together. Pull the thread the same way and time the coast, 3 times. Then turn the shaft slowly with two fingers, first with the wires apart and then with the wires twisted together. Feel the difference.",
+     "say": "What do you notice about the coast? What do you feel in your fingers?",
+     "kid": "Twist the two wires together. Pull the thread and time the coast, 3 times. Then turn the shaft slowly with your fingers.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is the shaft easier or harder to turn when the wires are joined?",
+       "good": [
+        "Harder. It feels stiff, as though something is holding it."
+       ]
+      },
+      {
+       "q": "Nothing new touched the shaft. What do you think is pushing back?",
+       "good": [
+        "A current that flows round the loop of joined wires makes a field that pushes back."
+       ]
+      }
+     ],
+     "parent": "With the wires joined, the shaft should coast for much less time, perhaps a third or a tenth of the open time, and it feels stiffer to turn slowly. Your numbers will differ."
+    },
+    {
+     "id": "s5",
+     "mins": 6,
+     "do": "Untwist the wires. Touch the two legs of the LED to the two bare wire ends and hold them there. Pull the thread and time the coast, 3 times. Look at the LED while the shaft spins. If the LED does not light, swap its two legs and try again.",
+     "say": "Does the light come on? What do you think the light is using?",
+     "kid": "Touch the LED to the two wires. Pull the thread and time the coast, 3 times. Watch the light.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where does the light's energy come from?",
+       "good": [
+        "From the spinning of the shaft, which you started by pulling the thread."
+       ]
+      }
+     ],
+     "parent": "A dim room helps. The LED may flash for a moment only, because it needs a push of about 2 volts to glow. The coast should be between the other two."
+    },
+    {
+     "id": "s6",
+     "mins": 2,
+     "do": "Put the three middle times side by side. Say which case was longest and which was shortest, and divide the longest by the shortest.",
+     "say": "Why do you think the joined wires made the shaft stop so soon?",
+     "kid": "Compare the three middle times. Say which was longest and which was shortest.",
+     "adult": false,
+     "think": "Is the stopping force a force you can see? What would it be like in a real power station?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Two motors, one turning the other: a motor is also a generator",
+   "mins": 30,
+   "days": 1,
+   "question": "If you turn the shaft of one toy motor by hand, can its wires make a second motor turn?",
+   "predict": "Guess before you turn the first motor. Will the second motor turn, and which way? Say why you think so.",
+   "fair_test": "The same two motors and the same wires are used each time. Only the way the wires are joined changes between the first and the second try. The shaft is turned the same way and at a similar speed each time, and each try is done three times.",
+   "results_table": [
+    "Try",
+    "Wires joined one way: does motor B turn? which way?",
+    "Wires swapped over: does motor B turn? which way?",
+    "Motor B held still: how does motor A feel?"
+   ],
+   "materials": [
+    {
+     "item": "two identical small toy motors with wires, from battery toys",
+     "qty": 2,
+     "buy": "b-motor"
+    },
+    {
+     "item": "two short wires with bare ends",
+     "qty": 2,
+     "buy": "b-wire"
+    },
+    {
+     "item": "paper tape",
+     "qty": 1
+    },
+    {
+     "item": "two paper flags to tape on the shafts",
+     "qty": 1
+    }
+   ],
+   "safety": "No battery and no mains wire is used. Use motors from battery toys only.",
+   "record": "Fill in the table. Draw the two motors with the wires between them and an arrow for each shaft. Write one sentence each for what you thought, what you saw and why.",
+   "context": "In this experiment you join two toy motors with wires and turn one by hand. You find that a motor is also a generator, and that the second motor pushes back on the first.",
+   "setup": [
+    {
+     "art": "Two toy motors side by side on a table, taped down, with two wires joining their terminals and paper flags on both shafts.",
+     "caption": "1. Tape the two motors down with their shafts pointing off the table edge. Join the terminals with two wires."
+    },
+    {
+     "art": "A hand turning the shaft of the first motor while the flag of the second motor turns.",
+     "caption": "2. Turn the first shaft quickly with your fingers and watch the second flag."
+    },
+    {
+     "art": "A hand holding the second shaft still while the other hand turns the first, which looks stiff.",
+     "caption": "3. Hold the second shaft still with a fingertip and feel the first one get stiff."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 6,
+     "do": "Tape the two motors to the table with their shafts sticking out past the edge. Tape a flag on each shaft. Join one terminal of motor A to one terminal of motor B with a wire, and the other terminal of A to the other terminal of B with a second wire.",
+     "say": "One motor will be the turner and the other the follower. What do you think will happen when we turn the turner?",
+     "kid": "Tape the two motors down. Tape on the flags. Join them with two wires.",
+     "adult": false,
+     "parent": "Twist wire ends tightly round the motor terminals or tape them down. If a motor has a soldered tag, press the bare wire against it with tape."
+    },
+    {
+     "id": "e2s2",
+     "mins": 3,
+     "do": "Ask for the prediction and the reason. Write both down.",
+     "say": "Will the second motor turn? If it turns, will it turn the same way or the other way?",
+     "kid": "Guess what motor B will do. Write your guess and your reason.",
+     "adult": false,
+     "parent": "Do not say who is right."
+    },
+    {
+     "id": "e2s3",
+     "mins": 7,
+     "do": "Spin the shaft of motor A with two fingers, as fast as you can, and watch the flag on motor B. Try 3 times and write what happens.",
+     "say": "What is making motor B turn? There is no battery.",
+     "kid": "Spin motor A with your fingers. Watch motor B. Try it 3 times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is carrying the push from A to B?",
+       "good": [
+        "The wires carry a current made by motor A as a generator.",
+        "Motor A makes the current, and motor B turns because of it."
+       ]
+      }
+     ],
+     "parent": "Motor B should turn a little each time, and not as fast as A. If it does not move, spin A faster, or check that the wires touch the terminals."
+    },
+    {
+     "id": "e2s4",
+     "mins": 4,
+     "do": "Swap the two wires on motor B, so they go to the other terminals. Spin motor A the same way as before and see which way B turns now.",
+     "say": "Which way do you think B turns now?",
+     "kid": "Swap the wires on motor B. Spin A the same way. Watch which way B turns.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does swapping the wires change?",
+       "good": [
+        "The direction of the current in B, so B turns the other way."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s5",
+     "mins": 6,
+     "do": "Hold the shaft of motor B still with a fingertip. Spin A with your other hand. Then let B go, and spin A again. Say how A feels each time.",
+     "say": "When is motor A easier to turn, and when is it harder?",
+     "kid": "Hold B still and spin A. Let B go and spin A again. Say when A is stiffer.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is A stiffer when B cannot turn?",
+       "good": [
+        "More current flows when B is held, so A pushes back more.",
+        "Holding B is a bigger load on A."
+       ]
+      }
+     ],
+     "parent": "With B held, A should feel stiffer, since B's back voltage is zero and the current is larger. Never use a motor with a battery for this test."
+    },
+    {
+     "id": "e2s6",
+     "mins": 4,
+     "do": "Draw the two motors and the wires. Write 'generator' under the one you turn and 'motor' under the one that follows. Then say what would happen if you swapped their jobs.",
+     "say": "Is a motor different from a generator?",
+     "kid": "Draw the two motors. Label the generator and the motor. Say what happens if you swap them.",
+     "adult": false,
+     "think": "If a motor and a generator are the same machine, where else might you find a generator hiding?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Hand-crank torch: feel what the lamp costs",
+   "mins": 20,
+   "days": 1,
+   "context": "This activity uses a hand-crank torch or a bicycle with a dynamo lamp to feel the push-back with your own hand. It is also the backup if you have no toy motor.",
+   "materials": [
+    {
+     "item": "a hand-crank torch with an LED, or a bicycle with a dynamo lamp",
+     "qty": 1,
+     "buy": "b-crank"
+    },
+    {
+     "item": "a pencil and the results page",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Crank the torch with the lamp on and with the lamp off, and compare how hard it feels."
+    }
+   ],
+   "record": "Draw two faces or write two words for how hard the crank felt with the lamp on and off. Write one sentence on where the extra effort went.",
+   "setup": [
+    {
+     "art": "A hand-crank torch held in one hand while the other hand turns the crank handle.",
+     "caption": "1. Hold the torch firmly. Turn the crank at a steady pace for ten turns."
+    },
+    {
+     "art": "A bicycle turned upside down on its seat with a hand turning a pedal and the dynamo lamp lit.",
+     "caption": "2. If you use a bicycle, an adult turns it so the back wheel is free, then you turn a pedal by hand."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 8,
+     "do": "Turn the crank at a steady pace, ten turns, with the lamp switched off. Notice how easy or hard it feels.",
+     "say": "With the lamp off, nothing is taking the electricity. How hard do you think the crank will feel?",
+     "kid": "Turn the crank ten times with the lamp off. Say how it feels.",
+     "adult": false,
+     "parent": "Many cranks have a switch that joins the LED to the generator. If yours has none, cover the LED with a thick card to see the difference in glow, and compare the effort anyway. For a bicycle, an adult must hold it steady with the wheel off the ground."
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "Switch the lamp on and turn the crank for ten turns at the same pace. Notice how hard it feels now.",
+     "say": "Is it easier or harder with the lamp on? Where does the extra effort go?",
+     "kid": "Switch the lamp on and turn ten times. Say how it feels.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where does the extra effort go?",
+       "good": [
+        "Into the current that lights the lamp.",
+        "The generator pushes back harder when the lamp takes current."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 4,
+     "do": "Say, in your own words, what the push-back is, and why a brighter lamp costs more effort.",
+     "say": "Would a bigger lamp feel harder or easier to light?",
+     "kid": "Say what the push-back is and why a bigger lamp costs more effort.",
+     "adult": false,
+     "think": "If everyone in a town switches on a lamp at once, who feels the push-back?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Rating label detective: what do the numbers on your fan say?",
+   "mins": 25,
+   "days": 1,
+   "context": "This activity reads the rating label on three machines at home and works out the current each takes. It also looks at the wires on a pole from a safe distance and finds the number 50 hertz.",
+   "materials": [
+    {
+     "item": "a fan, a mixer and a lamp or a charger with their rating labels (all switched off at the wall)",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper",
+     "qty": 1
+    },
+    {
+     "item": "a phone calculator",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Read three rating labels, work out the current for each and look at a pole from a distance."
+    }
+   ],
+   "record": "Copy the volts, the watts and the hertz from each label. Work out watts divided by volts for each one. Write which machine takes the most current.",
+   "setup": [
+    {
+     "art": "A hand pointing at a rating label on the back of a ceiling fan motor, with numbers for volts, hertz and watts.",
+     "caption": "1. Find the label on three machines. Copy the volts, the hertz and the watts."
+    },
+    {
+     "art": "A child on a pavement looking up at a pole with a grey box and wires, from a safe distance.",
+     "caption": "2. From a safe distance, look at the wires and the box on the nearest pole. Count the wires. Never touch a pole, a wire or a box."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 10,
+     "do": "Find the rating label on a fan, a mixer and a lamp or a charger. Copy the number of volts, the number of hertz and the number of watts from each. Do not switch anything on.",
+     "say": "The label tells you what the machine expects from the supply. What do you notice about the volts and the hertz on the three labels?",
+     "kid": "Find three rating labels. Copy the volts, hertz and watts.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do the hertz tell you about the supply?",
+       "good": [
+        "The supply makes 50 cycles each second. A generator far away spins in step to make them."
+       ]
+      }
+     ],
+     "parent": "Not every label shows all three numbers. A label that shows amperes already gives the current, and you can check the sum."
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "For each machine, divide the watts by the volts. The answer is the current in amperes that the machine takes. Write which machine takes the most.",
+     "say": "If the watts double, what happens to the current?",
+     "kid": "Divide the watts by the volts for each machine. Say which takes the most current.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which takes more current: a 75 watt fan or a 500 watt mixer?",
+       "good": [
+        "The mixer. 500 divided by 230 is about 2.2 amperes, and 75 divided by 230 is about 0.33."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s3",
+     "mins": 7,
+     "do": "With a grown-up, go outside to look at a pole or a pylon from the pavement. Count the wires on one arm, and look for a grey box. Say what you think the box does. Stay well away, and tell a grown-up about any wire that is hanging down or sparking.",
+     "say": "Wires on tall pylons often come in threes. Why might that be?",
+     "kid": "Look at a pole from a safe distance. Count the wires. Do not go near or touch anything.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "What do you think the grey box on a pole does?",
+       "good": [
+        "It lowers the voltage for houses. It is a transformer."
+       ]
+      }
+     ],
+     "parent": "If you see a fallen wire or sparks, keep everyone well back and call 112. This step must be done with a grown-up."
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The meter diary: how much does your home use in a week?",
+   "days": 7,
+   "mins": 60,
+   "context": "In this project you read your home's electricity meter at the same time each morning for a week and work out how much energy the home uses each day. You find what the push-back adds up to over a week.",
+   "materials": [
+    {
+     "item": "the electricity meter, read only and never touched",
+     "qty": 1
+    },
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a phone calculator",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Find the meter with a grown-up, write the first reading and guess how many units the home uses in a day."
+    },
+    {
+     "day": 2,
+     "mins": 6,
+     "what": "Read the meter, subtract and write what happened yesterday."
+    },
+    {
+     "day": 3,
+     "mins": 6,
+     "what": "Read, subtract and write."
+    },
+    {
+     "day": 4,
+     "mins": 6,
+     "what": "Read, subtract and write."
+    },
+    {
+     "day": 5,
+     "mins": 6,
+     "what": "Read, subtract and write."
+    },
+    {
+     "day": 6,
+     "mins": 6,
+     "what": "Read, subtract and write."
+    },
+    {
+     "day": 7,
+     "mins": 15,
+     "what": "Read, subtract, then find the average per day and the average power in watts."
+    }
+   ],
+   "record": "A table of 7 days with the reading, the units used and one note about the day, such as a festival, guests or very hot weather. Then the average units each day and the average power.",
+   "setup": [
+    {
+     "art": "A child reading the number on a digital electricity meter beside a notebook.",
+     "caption": "1. Read the meter at the same time each morning and copy the number."
+    },
+    {
+     "art": "A notebook table with seven rows for the days and columns for the reading, the units and a note.",
+     "caption": "2. Subtract the earlier reading from the new one each day to find the units used."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "With a grown-up, find the meter. Read the number that shows kilowatt-hours, which are called units. Write it in the table with the date and the time. Guess how many units the home uses in one day, and why.",
+     "say": "A unit is the energy used by 1,000 watts in one hour. Every unit was made by a shaft turning somewhere. How many units do you think your home uses in a day?",
+     "kid": "Find the meter with a grown-up. Write the reading. Guess how many units a day the home uses.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think will use the most?",
+       "good": [
+        "A fan, an air cooler, a geyser or a fridge, depending on the home and the weather."
+       ]
+      }
+     ],
+     "parent": "Only read the meter. Never open its cover or touch its wires. If the meter is shared or you cannot read it, use the last electricity bill: units for the month divided by 30 gives a daily figure, and you can follow the other steps with that."
+    },
+    {
+     "id": "p1s2",
+     "mins": 30,
+     "do": "Each morning at the same time, read the meter and write it. Subtract the day before to find the units used. Add a note about the day. Do this for 6 mornings.",
+     "say": "Which day used the most? Was it hotter, or were there guests?",
+     "kid": "Read the meter each morning. Subtract the day before. Write a note.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Was the day with the most units different in some way?",
+       "good": [
+        "Yes. It may have been hotter, or the family used more machines."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "On the last day, add all 6 days of units and divide by 6 to get the average each day. Multiply by 1,000 and divide by 24 to get the average power in watts. Compare with the label of a fan.",
+     "say": "What does the average power tell you in terms of fans?",
+     "kid": "Work out the average units a day and the average power. Compare it with a fan.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "If the average power is 300 watts, about how many 75 watt fans is that?",
+       "good": [
+        "About 4 fans running all day and all night."
+       ]
+      }
+     ],
+     "think": "Where did all this energy come from, and what turned a shaft to make it?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Light the LED by hand: a faster generator from a toy motor",
+   "mins": 35,
+   "context": "This is an engineering problem. A pulled thread does not spin a toy motor fast enough to keep an LED lit. You find ways to turn the shaft faster for longer.",
+   "problem": "Make an LED across a toy motor glow for at least 3 seconds from one hand movement, with no battery. There is more than one good way.",
+   "constraints": [
+    "Use only things from home and the motor from a battery toy. No battery and no mains wire.",
+    "The LED must be joined only to the motor's two wires.",
+    "Try each method three times and write how long the LED glows.",
+    "Say what is still wrong with your best method."
+   ],
+   "materials": [
+    {
+     "item": "a small toy motor with two wires",
+     "qty": 1,
+     "buy": "b-motor"
+    },
+    {
+     "item": "an LED",
+     "qty": 1,
+     "buy": "b-led"
+    },
+    {
+     "item": "a CD or a large plastic lid, about 12 centimetres across",
+     "qty": 1
+    },
+    {
+     "item": "a rubber band",
+     "qty": 1
+    },
+    {
+     "item": "a pencil, a straw and paper tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a cardboard box to hold the pencil axle",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A toy motor with an LED touching its two wires and a thread wound round the shaft.",
+     "caption": "1. Start with the plain thread pull and see if the LED glows at all."
+    },
+    {
+     "art": "A CD wheel on a pencil axle in a cardboard box, with a rubber band running round the CD and the motor shaft.",
+     "caption": "2. Build a big wheel and join it to the small shaft with a rubber band."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Try the plain thread pull with the LED touching the two wires. Write how long it glows, if at all.",
+     "say": "The LED needs a push of about 2 volts. How fast must the shaft go to make it?",
+     "kid": "Pull the thread with the LED on the wires. Write how long it glows.",
+     "adult": false,
+     "parent": "Do this in a dim room. A small motor often gives under 1 volt from a gentle pull, and more from a fast pull."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 9,
+     "do": "Try the usual fixes. Wind more thread so the pull is longer. Pull faster. Use a motor with a bigger shaft. Write the times.",
+     "say": "What changes with a faster pull?",
+     "kid": "Try a longer, faster pull. Write the times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a faster pull make the LED glow more?",
+       "good": [
+        "The coil turns faster, so the flux changes faster and the push is bigger."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 14,
+     "do": "Try a surprising fix. Push a pencil through the middle of the CD as an axle, and make it spin in a card frame. Put a rubber band round the edge of the CD and round the motor's shaft. Spin the CD by hand. The big wheel turns slowly, and the small shaft turns many times for each turn of the CD. Write how long the LED glows.",
+     "say": "The CD is 12 centimetres across and the shaft is half a centimetre. How many times faster does the shaft turn?",
+     "kid": "Build the CD wheel and rubber-band it to the motor. Spin the CD and watch the LED.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many times faster does the shaft turn than the CD?",
+       "good": [
+        "About 24 times, because 12 divided by 0.5 is 24."
+       ]
+      },
+      {
+       "q": "Why does a big wheel help?",
+       "good": [
+        "It turns the shaft many times for each turn of your hand."
+       ]
+      }
+     ],
+     "parent": "The band may slip. Use a tape wrap round the shaft to make it fatter, then use a thinner band. This is the same idea as the gears of a hand-crank torch."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 4,
+     "do": "Compare the times for all your ideas. Say which glowed the longest and why.",
+     "say": "What would make it glow even longer?",
+     "kid": "Compare your times. Say which was the best and why.",
+     "adult": false,
+     "think": "A power station's generator turns thousands of times each minute. How could a river turn it that fast?"
+    }
+   ],
+   "general": [
+    "Pull the thread harder and for a longer length, by winding on more thread.",
+    "Use a motor with a bigger shaft and a bigger coil.",
+    "Pull the thread through a long path so that the motor keeps spinning, like pulling a string-top."
+   ],
+   "creative": [
+    "Build a big wheel on a pencil and join it to the small shaft with a rubber band, as in a gear. Each turn of the wheel turns the shaft many times.",
+    "Make a paper windmill or a water wheel from a bottle and tape, join it to the shaft and blow on it or pour water on it from a bowl.",
+    "Use the wheel of a bicycle held upside down, with the motor's shaft pressed against the tyre."
+   ],
+   "your_turn": "Design your own way to spin the motor fast. What did you change? What would a real hand-crank torch do differently?"
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Push and push-back (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know a push appears only when the flux changes, and that every generator pushes back.",
+   "items": [
+    {
+     "t": "truefalse",
+     "p": "A strong magnet that rests inside a coil makes a steady push in the coil.",
+     "a": false,
+     "why": "False. The push appears only while the flux through the coil is changing, and a magnet at rest changes nothing.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A loop gets the most flux when it faces the field squarely, and none when it is ____ to the field.",
+     "a": [
+      "edge-on",
+      "edge on"
+     ],
+     "why": "Rain through a window is the picture: facing the rain lets in the most, and turning the window edge-on lets in none.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each word to what it means.",
+     "pairs": [
+      [
+       "flux",
+       "how much field passes through a loop"
+      ],
+      [
+       "induction",
+       "making a push by changing the flux"
+      ],
+      [
+       "push-back",
+       "the stiffness felt when a generator has a current"
+      ],
+      [
+       "load",
+       "whatever takes electricity from the generator"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each word names one step in the idea: the field through a loop, the change that makes a push, and what it costs.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Two coils get the same magnet moved the same way. One has 20 turns and gives 2 volts. The other has 60 turns. How many volts does it give?",
+     "opts": [
+      "2 volts",
+      "6 volts",
+      "60 volts"
+     ],
+     "a": 1,
+     "why": "Every turn adds its own push, so 3 times the turns gives 3 times the push. Choosing 2 forgets the extra turns.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A magnet pushed in over 1 second gives 0.4 volts. Pushed in over 0.1 second, it gives how many volts?",
+     "a": "4",
+     "why": "A change that is 10 times faster gives a push 10 times bigger. 0.4 × 10 = 4.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these in the order they happen when you push a magnet into a coil with its ends joined.",
+     "a": [
+      "The magnet moves towards the coil",
+      "The flux through the coil rises",
+      "A current flows in the coil",
+      "The coil pushes the magnet back"
+     ],
+     "why": "A change in flux makes the push, the push drives a current, and by Lenz's law the current's own field opposes the change, so the magnet is pushed back.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "You pull the north end of a magnet away from a coil. What pole does the coil's near face become?",
+     "opts": [
+      "A north pole",
+      "No pole at all",
+      "A south pole"
+     ],
+     "a": 2,
+     "why": "The coil tries to stop the magnet leaving, so it attracts the magnet. A south pole attracts a north pole. Choosing north would push the magnet away and help it leave.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Why does a toy motor with its wires joined stop sooner than one with its wires apart?",
+     "lines": 3,
+     "a": "With the wires joined, the spinning shaft makes a current round the loop. The current makes a field that pushes back on the shaft. With the wires apart, no current can flow, so there is no push-back.",
+     "why": "Lenz's law says the induced current opposes the motion that makes it.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A generator can give out more energy than is put into turning it.",
+     "a": false,
+     "why": "False. A generator gives out what is put in, less a little lost as heat. Nobody has ever made more.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "A two-pole generator that turns 50 times each second makes ____ cycles each second.",
+     "a": [
+      "50"
+     ],
+     "why": "One turn of a two-pole magnet makes one full cycle, so 50 turns make 50 cycles.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each case by how hard the crank of a hand-crank torch feels.",
+     "cats": [
+      "Harder to turn",
+      "Easier to turn"
+     ],
+     "items": [
+      [
+       "the lamp is bright and on",
+       "Harder to turn"
+      ],
+      [
+       "the LED is not joined to the crank",
+       "Easier to turn"
+      ],
+      [
+       "two lamps are joined at once",
+       "Harder to turn"
+      ],
+      [
+       "the lamp is off at the switch",
+       "Easier to turn"
+      ]
+     ],
+     "a": "as given",
+     "why": "A joined lamp takes current, and the current makes the push-back. A lamp that is off or not joined takes none.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Which loses less heat in the wire for the same power sent: 10,000 volts or 100,000 volts?",
+     "opts": [
+      "100,000 volts",
+      "10,000 volts",
+      "They lose the same"
+     ],
+     "a": 0,
+     "why": "The same power at ten times the voltage needs one-tenth of the current, and the heat lost depends on the square of the current.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Where should a power station be built?",
+     "views": [
+      {
+       "who": "An engineer who favours building near a city (an imagined view)",
+       "says": "Short wires lose less power and cost less, and the city is close."
+      },
+      {
+       "who": "An engineer who favours building near the coal field or the dam (an imagined view)",
+       "says": "The fuel or the water is there, and high-voltage lines can carry the power a long way."
+      }
+     ],
+     "ask": "Which would you choose, and what else would you want to know?",
+     "a": "Answers vary. A strong answer notes that a city has people who breathe the smoke and little space, and that far plants need long lines and good wires, and that each choice has costs.",
+     "why": "Both views have costs. A good answer names who is helped and who is affected.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Switching on a lamp at home is felt in a power station far away. Say how.",
+     "lines": 3,
+     "a": "The lamp takes a current from the grid. Each generator then feels a little more push-back on its shaft, so it must be driven a little harder.",
+     "why": "The push you feel in a toy motor is the same push in the generators at a larger size.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a toy motor with its wires joined, a hand turning the shaft and an arrow for the push on the hand.",
+     "a": "A motor, two wires joined into a loop, a hand on the shaft and an arrow pointing against the direction the hand turns.",
+     "why": "The arrow shows that the current pushes against the turning.",
+     "outcome": 3
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "From coils to the grid (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to use the rules of flux, turns and speed on new cases, and to judge two views.",
+   "items": [
+    {
+     "t": "count",
+     "p": "A water turbine turns 300 times each minute. How many turns is that each second?",
+     "a": "5",
+     "why": "300 ÷ 60 = 5 turns each second.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "To make 50 cycles each second from a rotor turning 5 times each second, the rotor needs ____ poles.",
+     "a": [
+      "20"
+     ],
+     "why": "Each pair of poles gives one cycle in a turn. 50 cycles from 5 turns needs 10 cycles per turn, so 10 pairs, which is 20 poles.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A magnet falls slowly down a copper pipe. What slows it?",
+     "opts": [
+      "The air in the pipe",
+      "Swirls of current in the copper that push back",
+      "The copper attracts it"
+     ],
+     "a": 1,
+     "why": "The moving magnet makes eddy currents in the copper, and by Lenz's law they push against its motion.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A solid sheet of metal can carry induced currents, even though it has no coil.",
+     "a": true,
+     "why": "True. Circles of current, called eddy currents, swirl inside the metal when the field through it changes.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A fan blade gets stuck while the fan is on, and the motor gets hot. Why?",
+     "opts": [
+      "The wire gets thinner",
+      "The motor makes more back voltage",
+      "The motor's back voltage is gone, so the current is large"
+     ],
+     "a": 2,
+     "why": "A spinning motor makes a back voltage that cuts the current. A stuck motor has none, so a large current heats the coil.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each case by whether the flux through the coil is changing.",
+     "cats": [
+      "Flux changes",
+      "Flux does not change"
+     ],
+     "items": [
+      [
+       "a magnet is moved towards the coil",
+       "Flux changes"
+      ],
+      [
+       "a magnet rests in the coil",
+       "Flux does not change"
+      ],
+      [
+       "the coil is turned in the field",
+       "Flux changes"
+      ],
+      [
+       "a nearby coil is switched on",
+       "Flux changes"
+      ],
+      [
+       "both magnet and coil are held still",
+       "Flux does not change"
+      ]
+     ],
+     "a": "as given",
+     "why": "A push needs a change in flux, from a moving magnet, a turning loop or a nearby coil that is switched.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "A transformer works only with a changing current. Why?",
+     "lines": 3,
+     "a": "A steady current makes a steady field, and a steady field through the second coil does not change, so no push appears. A changing current makes a changing field and a push.",
+     "why": "This is the same rule as a magnet at rest in a coil.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A line carries 1,000 amperes. The voltage is raised 4 times for the same power. What is the new current in amperes?",
+     "a": "250",
+     "why": "Power is voltage times current. 4 times the voltage needs one-quarter of the current. 1,000 ÷ 4 = 250.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Who should be called the discoverer of induction?",
+     "views": [
+      {
+       "who": "A historian who credits Faraday (an imagined view)",
+       "says": "He published first, and he studied it completely."
+      },
+      {
+       "who": "A historian who also credits Joseph Henry (an imagined view)",
+       "says": "Henry saw it independently and understood self-induction."
+      }
+     ],
+     "ask": "Which would you say, and why?",
+     "a": "Answers vary. A strong answer notes that credit can be shared, that publishing first matters in science and that other people, such as Jane Marcet, helped the work along.",
+     "why": "Both are honest. Historians usually say that both found the effect independently.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A friend says a motor joined to a generator can power a lamp for ever. What is the best reply?",
+     "opts": [
+      "Each step wastes some energy as heat, so it must slow and stop",
+      "Yes, but only with big magnets",
+      "Yes, if the wires are short"
+     ],
+     "a": 0,
+     "why": "Wires heat and bearings rub, so each round loses a little. Nobody has made energy from nothing.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Without any numbers, say why the grid's frequency falls when more lamps are switched on.",
+     "lines": 3,
+     "a": "More lamps draw more current, so each generator feels more push-back and its shaft slows a little. A slower shaft makes fewer cycles each second.",
+     "why": "The speed of the rotor sets the frequency.",
+     "outcome": 6
+    },
+    {
+     "t": "match",
+     "p": "Match each station to what turns its turbine.",
+     "pairs": [
+      [
+       "Idukki",
+       "falling water"
+      ],
+      [
+       "Kudankulam",
+       "steam from nuclear heat"
+      ],
+      [
+       "Muppandal",
+       "wind"
+      ],
+      [
+       "a coal plant",
+       "steam from burnt coal"
+      ]
+     ],
+     "a": "as given",
+     "why": "Different things turn the shaft, but each turbine ends at a generator that works in the same way.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these lines in order of heat lost in the wire, most first, for the same power.",
+     "a": [
+      "10,000 volts",
+      "20,000 volts",
+      "40,000 volts",
+      "100,000 volts"
+     ],
+     "why": "Each rise in voltage cuts the current and so the loss. The lowest voltage loses the most.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "Three-phase generators have coils spaced a ____ of a turn apart.",
+     "a": [
+      "third"
+     ],
+     "why": "Three coils a third of a turn apart peak one after another, so the power never dips to zero.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A phone on a wireless charger a little off centre charges slowly. Why?",
+     "opts": [
+      "The phone gets lighter",
+      "Less of the field passes through the phone's coil",
+      "The charger switches off"
+     ],
+     "a": 1,
+     "why": "Less flux through the receiving coil means a smaller push.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "One grid, many switches (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks you to work out sizes in a power line and to weigh the choices in how we make electricity.",
+   "items": [
+    {
+     "t": "count",
+     "p": "A lamp is 40 watts on 230 volts. About how many amperes does it take (two decimal places)?",
+     "a": "0.17",
+     "why": "Current is watts divided by volts. 40 ÷ 230 = 0.174, so about 0.17 amperes.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A line sends 100 million watts at 100,000 volts, and then at 400,000 volts. By how many times is the heat lost in the wire smaller at the higher voltage?",
+     "a": "16",
+     "why": "Current at 100,000 volts is 1,000 amperes and at 400,000 volts is 250. The loss depends on the square, and 4 times less current is 16 times less loss.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Why does the keeping of energy stop a motor and generator joined in a loop from running a lamp for ever?",
+     "lines": 3,
+     "a": "Each step loses some energy as heat, and energy cannot be made from nothing. So the loop gives less each round and it stops.",
+     "why": "A generator can only give out what is put in.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Should India build more water dams or more wind farms for power?",
+     "views": [
+      {
+       "who": "An engineer who favours dams (an imagined view)",
+       "says": "A dam gives steady power and stores water, and a hydro plant wastes little."
+      },
+      {
+       "who": "An engineer who favours wind farms (an imagined view)",
+       "says": "Wind needs no fuel and no reservoir, but it comes and goes with the weather."
+      }
+     ],
+     "ask": "What costs and gains would you want to weigh?",
+     "a": "Answers vary. A strong answer mentions that dams can flood land and move people and affect rivers, and that wind varies and needs other power to fill the gaps.",
+     "why": "A choice among power sources always has costs for someone. The best answers name them.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "The speed of the rotor sets the ____ of the supply.",
+     "a": [
+      "frequency"
+     ],
+     "why": "A rotor turning faster makes more cycles each second.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A motor draws the most current at which moment?",
+     "opts": [
+      "When it is at full speed",
+      "When it starts, because it is still",
+      "When it is switched off"
+     ],
+     "a": 1,
+     "why": "A still motor has no back voltage, so the supply drives a large current. At full speed the back voltage cuts the current.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A transformer works on the steady current from a torch cell.",
+     "a": false,
+     "why": "False. A transformer needs a changing current to make a changing field in the core.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Einstein noticed that a moving magnet and a moving coil have the same current but two explanations. What did he decide?",
+     "lines": 3,
+     "a": "He decided that electric and magnetic fields are two views of one thing, and which one you see depends on how you move.",
+     "why": "This idea led to his theory of relativity.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each person to what they are known for here.",
+     "pairs": [
+      [
+       "Faraday",
+       "showed that a changing field makes a current"
+      ],
+      [
+       "Lenz",
+       "found the rule for the direction of the push"
+      ],
+      [
+       "Henry",
+       "understood self-induction in a coil"
+      ],
+      [
+       "Jane Marcet",
+       "wrote the book that started Faraday on science"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each added a piece to the same idea.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each into 'Works by induction' or 'Does not'.",
+     "cats": [
+      "Works by induction",
+      "Does not"
+     ],
+     "items": [
+      [
+       "a wireless phone charger",
+       "Works by induction"
+      ],
+      [
+       "a torch with a battery",
+       "Does not"
+      ],
+      [
+       "a pole transformer",
+       "Works by induction"
+      ],
+      [
+       "a tap card",
+       "Works by induction"
+      ],
+      [
+       "a solar panel",
+       "Does not"
+      ]
+     ],
+     "a": "as given",
+     "why": "Induction needs a changing field and a coil. A battery torch and a solar panel have neither.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "If the frequency falls from 50 to 49.5 hertz, a two-pole generator turns at what number of turns each minute?",
+     "a": "2970",
+     "why": "49.5 turns a second × 60 = 2,970 turns a minute.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "What does the lamp in your room have in common with a turbine far away?",
+     "lines": 3,
+     "a": "The lamp's current makes a push-back that is felt in the generator driven by the turbine, so they are linked in one grid.",
+     "why": "They are one happening at two sizes.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "A factory owner says that switching on a huge motor is her own business. A grid operator says it affects everyone. Who is right?",
+     "views": [
+      {
+       "who": "The factory owner (an imagined view)",
+       "says": "She pays for the power and is within the rules."
+      },
+      {
+       "who": "The grid operator (an imagined view)",
+       "says": "A large load slows every generator a little, so it affects all users."
+      }
+     ],
+     "ask": "How might the two agree?",
+     "a": "Answers vary. A strong answer says that both are partly right: the load is the owner's, but its effect is shared, so rules and warnings help.",
+     "why": "One switch is a small thing, but everyone's switches add up in one grid.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw three coils spaced round a spinning magnet and mark which is strongest at one moment.",
+     "a": "A magnet in the middle, three coils a third of a turn apart, with one marked at its peak.",
+     "why": "The three pushes peak one after another, so at least one is strong at any moment.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A hand-crank torch is cranked at a steady pace. The lamp gets brighter. What happens to the push-back?",
+     "opts": [
+      "It stays zero",
+      "It gets smaller",
+      "It gets larger"
+     ],
+     "a": 2,
+     "why": "A brighter lamp takes more current, so the push-back is larger.",
+     "outcome": 3
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A strong magnet is held still inside a coil. What push does the coil make?",
+   "opts": [
+    "None, because the flux is not changing",
+    "A big push, because the magnet is strong",
+    "A small steady push"
+   ],
+   "a": 0,
+   "why": "A push appears only while the flux changes. A still magnet changes nothing, however strong it is.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these does NOT change the flux through a loop?",
+   "opts": [
+    "Turning the loop in the field",
+    "Holding both still",
+    "Moving the magnet nearer"
+   ],
+   "a": 1,
+   "why": "Flux changes when the field, the area or the tilt changes. Holding everything still changes none of them.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A magnet is pushed into a coil five times faster than before. How does the push change?",
+   "opts": [
+    "It is about the same",
+    "It is about five times smaller",
+    "It is about five times bigger"
+   ],
+   "a": 2,
+   "why": "The same change in flux in one-fifth of the time makes a push five times bigger.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Coil A has 50 turns and coil B has 200. The same magnet moves the same way. How do their pushes compare?",
+   "opts": [
+    "B gives 4 times the push of A",
+    "B gives the same push as A",
+    "A gives 4 times the push of B"
+   ],
+   "a": 0,
+   "why": "Each turn adds its own push, so 4 times the turns gives 4 times the push.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "The north end of a magnet is pushed towards a coil. What happens to the coil's near face?",
+   "opts": [
+    "It becomes a south pole and pulls the magnet in",
+    "It becomes a north pole and pushes the magnet away",
+    "It has no pole"
+   ],
+   "a": 1,
+   "why": "By Lenz's law the coil opposes the change. A north pole facing a north pole pushes the magnet back.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "What would go wrong if an induced current helped the change that made it?",
+   "opts": [
+    "The magnet would stop",
+    "The coil would get cold",
+    "The magnet would speed up and make still more current, from nothing"
+   ],
+   "a": 2,
+   "why": "A help would grow and grow with nobody pushing, which would make energy from nothing. This has never been seen.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Rina spins a toy motor with its wires joined, and the shaft stops quickly. What stopped it?",
+   "opts": [
+    "A current in the loop makes a field that pushes back",
+    "The wires touched the air",
+    "The wires made the shaft heavier"
+   ],
+   "a": 0,
+   "why": "The spinning shaft makes a current, and the current makes a push-back on the shaft. Nothing touched the shaft.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a hand-crank torch feel harder to crank when the lamp is brighter?",
+   "opts": [
+    "The crank gets heavier",
+    "The lamp takes more current, so there is more push-back",
+    "The air pushes harder"
+   ],
+   "a": 1,
+   "why": "A bigger load means more current, and more current means more push-back to work against.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A two-pole generator turns 25 times each second. How many cycles each second does it make?",
+   "opts": [
+    "12",
+    "50",
+    "25"
+   ],
+   "a": 2,
+   "why": "A two-pole generator makes one cycle for each turn, so 25 turns make 25 cycles.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why is electricity sent a long way at very high voltage?",
+   "opts": [
+    "For the same power, the current is smaller and far less heat is lost",
+    "The wires get lighter",
+    "It travels faster"
+   ],
+   "a": 0,
+   "why": "Power is voltage times current. A higher voltage needs less current, and the heat lost depends on the square of the current.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "The voltage on a line is raised 10 times for the same power. The heat lost in the wire becomes about what?",
+   "opts": [
+    "10 times as much",
+    "One hundredth",
+    "The same"
+   ],
+   "a": 1,
+   "why": "The current falls to one-tenth, and the heat depends on the square of the current, which is one hundredth.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A million lamps come on at once, and no station raises its output. What happens to the grid's frequency?",
+   "opts": [
+    "It does not change",
+    "It rises a little",
+    "It falls a little"
+   ],
+   "a": 2,
+   "why": "The extra current makes more push-back on every generator, so all the shafts slow a little.",
+   "outcome": 6
+  }
+ ],
+ "applications": [
+  "Hand-crank torches and radios and bicycle dynamo lamps are small generators turned by a person. The push-back that you feel is the price of the light.",
+  "Water turns generators at Mettur in Tamil Nadu, Idukki in Kerala and many other dams. A hydro plant has no heat engine, so it can waste less than a steam plant.",
+  "Wind turbines in rows at Muppandal, in Kanyakumari district, turn generators directly. Their output rises and falls with the wind, and the grid has to make up the difference.",
+  "The grey transformer on a street pole lowers the voltage from the lines to the 230 volts of a home. The lines run at hundreds of thousands of volts to save power in the wires.",
+  "Wireless phone chargers and tap cards for buses and metros use a coil in the sender and a coil in the receiver. The changing field of one makes a push in the other.",
+  "Trains and amusement rides that brake with magnets use eddy currents, so no part rubs. Some electric locomotives turn their motors into generators when they brake and send power back to the line."
+ ],
+ "spotted": [
+  {
+   "text": "Look at the arms of a pylon in the countryside. Count the wires on one arm and notice that they come in threes.",
+   "art": "A tall pylon seen from below with three wires on each arm."
+  },
+  {
+   "text": "Listen near a grey transformer box on a street pole. Notice the low hum, which comes from the iron core shaking 100 times each second.",
+   "art": "A pole with a grey transformer box and wavy lines for sound."
+  },
+  {
+   "text": "Look at the number of hertz and volts on the label of a fan or a mixer. Notice that the supply of every home has the same numbers.",
+   "art": "A label on the back of a fan motor with volts, hertz and watts."
+  },
+  {
+   "text": "On a bicycle with a dynamo lamp, notice that the pedals get a little harder when the lamp is on.",
+   "art": "A bicycle with a lamp lit and a dynamo touching the front wheel."
+  },
+  {
+   "text": "Hold a phone on a wireless charger a little off centre. Notice that it charges slower, because less of the field passes through its coil.",
+   "art": "A phone sitting slightly off centre on a round charger."
+  }
+ ],
+ "ask_kids": [
+  "You joined the wires of a toy motor and it stopped sooner. What did you feel in your fingers, and why do you think it was there?",
+  "When you switch on a fan, who feels it besides you?",
+  "A friend says a generator makes energy. What would you say?",
+  "Why do you think a bicycle with a dynamo lamp is harder to pedal at night?",
+  "If the lamps of a whole town come on at once, what do you think happens in the power station?",
+  "What do you think would happen if two toy motors were joined and both were spun by hand?",
+  "Which is more important for a big push: a faster magnet or more turns of wire? How would you test it?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the electrician bring a ladder to the power station?",
+   "a": "She had heard that the voltage was high."
+  },
+  {
+   "j": "Why was Rani so good at debating?",
+   "a": "Every time someone pushed, she pushed back, just like Lenz's law."
+  },
+  {
+   "j": "What did the cyclist say about her dynamo lamp?",
+   "a": "'I pay for every ray of it with my own legs!'"
+  },
+  {
+   "j": "Why does a coil with more turns give a bigger push?",
+   "a": "Because every turn counts."
+  },
+  {
+   "j": "What did the grid operator say when the frequency started to fall?",
+   "a": "'Time to step up!'"
+  },
+  {
+   "j": "Why did the teacher put the toy motor in the cupboard with its wires joined?",
+   "a": "She said it was getting too stiff to move on its own."
+  },
+  {
+   "j": "What do you call a fan that stops when a hand is held in the way of its blades?",
+   "a": "An early-warning system. Never try it with a fan that is switched on."
+  },
+  {
+   "j": "How did the child say a hand-crank torch was different from a battery torch?",
+   "a": "'With the battery torch you press a button. With this one the button presses you back!'"
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A coil of 10 turns gives 0.4 volts when a magnet moves in at a steady pace. Another coil has 100 turns, and the magnet moves 5 times as fast. How many volts does it give?",
+   "answer": "20 volts.",
+   "explain": "Ten times the turns gives 10 times the push. Five times the speed gives 5 times the push. 0.4 × 10 × 5 = 20.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "how": "e1",
+   "context": "This problem uses the two rules of induction together, to see how turns and speed multiply.",
+   "why_maths": "When two things each scale a push, the effects multiply, which is what ratios are for."
+  },
+  {
+   "problem": "A generator makes 50 cycles each second. How many turns each minute must a 2-pole, a 4-pole and a 20-pole rotor make?",
+   "answer": "3,000, 1,500 and 300 turns each minute.",
+   "explain": "Turns each second = 50 ÷ (number of poles ÷ 2). 2 poles: 50 turns a second, which is 3,000 a minute. 4 poles: 25 a second, which is 1,500. 20 poles: 5 a second, which is 300.",
+   "math_unit": "math.division.L5",
+   "how": "e2",
+   "context": "This problem finds how fast different generators must turn to keep the supply at 50 cycles each second.",
+   "why_maths": "Dividing a fixed number of cycles among more poles shows why slow water turbines need many poles."
+  },
+  {
+   "problem": "A wire has a resistance of 5 ohms. It carries 100 million watts at 100,000 volts, and then at 400,000 volts. The heat lost is the current squared times 5. How much heat is lost each second in the two cases?",
+   "answer": "5 million watts at 100,000 volts, and about 0.3 million watts at 400,000 volts.",
+   "explain": "At 100,000 volts the current is 100,000,000 ÷ 100,000 = 1,000 amperes. 1,000 × 1,000 × 5 = 5,000,000 watts. At 400,000 volts the current is 250 amperes. 250 × 250 × 5 = 312,500 watts. The loss is 16 times smaller.",
+   "math_unit": "math.number-sense.powers-and-roots.L5",
+   "how": "a2",
+   "context": "This problem puts numbers on why high voltage saves power, using squares.",
+   "why_maths": "Squaring a current shows why a small drop in current makes a big drop in the heat lost."
+  },
+  {
+   "problem": "A 75 watt fan runs for 8 hours and a 9 watt LED lamp runs for 5 hours. How many units, which are kilowatt-hours, do the two use together?",
+   "answer": "0.645 units.",
+   "explain": "Fan: 75 × 8 = 600 watt-hours = 0.6 units. Lamp: 9 × 5 = 45 watt-hours = 0.045 units. Together 0.645 units.",
+   "math_unit": "math.fractions.decimal-operations.L5",
+   "how": "p1",
+   "context": "This problem works out the units on your meter from the labels of two machines.",
+   "why_maths": "Multiplying watts by hours and dividing by 1,000 turns a label into a bill."
+  },
+  {
+   "problem": "Suppose a power plant turns 40 of every 100 units of fuel energy into electricity. How many units of fuel energy does it need to give 10 units of electricity?",
+   "answer": "25 units.",
+   "explain": "10 is 40 out of every 100, so the plant needs 100 units for 40 delivered. For 10 delivered it needs 10 ÷ 0.4 = 25.",
+   "math_unit": "math.fractions.percentages.L5",
+   "how": "a1",
+   "context": "This problem shows why the shaft's energy source matters, by counting how much fuel a plant uses for a given output.",
+   "why_maths": "A percentage works backwards to show the fuel needed for a given output."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.magnets.L5",
+  "title": "The Pull You Cannot See",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "How a generator makes electricity",
+   "channel": "to be found",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a magnet spin inside coils and the current appear.",
+   "check": "No id chosen yet. Choose a video from a trusted science channel and preview it for accuracy."
+  },
+  {
+   "title": "Faraday and the discovery of induction",
+   "channel": "to be found",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the ring and the copper disc that started it.",
+   "check": "No id chosen yet. A parent should preview it, and check that it credits Joseph Henry and Jane Marcet fairly."
+  },
+  {
+   "title": "How power reaches your home: the grid",
+   "channel": "to be found",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see step-up and step-down transformers and the grid.",
+   "check": "No id chosen yet. Choose one that shows India's grid if possible, and preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-motor",
+   "item": "Small DC toy motors, two",
+   "kind": "material",
+   "why": "The Push-Back Test, the two-motor test and the LED challenge all use a small motor with two wires. About ₹30 to ₹80 each at an electronics or toy shop.",
+   "url": "https://www.amazon.in/s?k=small+dc+toy+motor+3v",
+   "used_in": [
+    "e1",
+    "e2",
+    "ch1"
+   ],
+   "plan": "Take the motors from old battery toys, such as a toy car or a small fan. Never use a motor from a machine that plugs into the wall."
+  },
+  {
+   "id": "b-led",
+   "item": "Small LEDs, a few",
+   "kind": "material",
+   "why": "To show that the motor makes electricity. About ₹10 for a few.",
+   "url": "https://www.amazon.in/s?k=5mm+led+assorted",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Take an LED from a broken torch or a broken toy."
+  },
+  {
+   "id": "b-wire",
+   "item": "Thin insulated wire, 2 metres",
+   "kind": "material",
+   "why": "To join the two motors. About ₹30 at an electrical shop.",
+   "url": "https://www.amazon.in/s?k=thin+insulated+copper+wire",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Thin wire from old earphones or a broken charger, with the ends scraped by a grown-up."
+  },
+  {
+   "id": "b-crank",
+   "item": "A hand-crank torch with an LED",
+   "kind": "tool",
+   "why": "For the crank activity and as the backup if you have no motor. About ₹150 to ₹300.",
+   "url": "https://www.amazon.in/s?k=hand+crank+torch+led",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "A bicycle with a dynamo lamp, turned upside down and held by a grown-up, works too."
+  },
+  {
+   "id": "b-tape",
+   "item": "Paper tape and a pencil",
+   "kind": "material",
+   "why": "To hold the motors and build the wheel. About ₹30.",
+   "url": "https://www.amazon.in/s?k=masking+tape+paper",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Use sticky tape or a small knot of thread."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing for the game cards",
+   "kind": "printing",
+   "why": "One copy of the 16 demand cards and 22 station cards. About ₹10 to ₹20 per page at a print shop.",
+   "url": "https://www.amazon.in/s?k=printer+paper+a4",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Cut 38 small pieces of paper and write the cards by hand."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What must change in a coil to make a push in it?",
+   "a": "The magnetic flux through it."
+  },
+  {
+   "q": "Name two ways to make the push bigger.",
+   "a": "Move the magnet faster, or use more turns of wire."
+  },
+  {
+   "q": "True or false: a magnet at rest in a coil makes a current.",
+   "a": "False. Nothing is changing."
+  },
+  {
+   "q": "What does Lenz's law say?",
+   "a": "The induced current pushes against the change that makes it."
+  },
+  {
+   "q": "What is the unit of frequency?",
+   "a": "The hertz, one cycle each second."
+  },
+  {
+   "q": "What does a transformer change?",
+   "a": "The voltage of an alternating current."
+  },
+  {
+   "q": "How many cycles each second does the supply in India make?",
+   "a": "50."
+  }
+ ],
+ "cards_mins": 15,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "e2",
+   "a1",
+   "g1",
+   "story",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a2",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

@@ -1710,7 +1710,7 @@
   {
    "t": "mcq",
    "p": "A spider's silk gene is put into bacteria in a tank. What can the bacteria then do?",
-   "why": "A gene is the instruction for a protein. The bacteria follow it and make the silk protein, which people then collect and spin into thread.",
+   "why": "A gene is the instruction for a protein. The bacteria follow the instruction and make the silk protein, which people then collect and spin into thread.",
    "outcome": 4,
    "opts": [
     "Spin finished cloth",
@@ -2663,9 +2663,9 @@
     "The wave pushes water back."
    ],
    [
-    "Spiders are farmed for silk the way silkworms are.",
-    false,
-    "Many spiders kept together attack each other."
+    "Silkworms can be kept together in trays and farmed for silk.",
+    true,
+    "Silkworms live together and spin cocoons."
    ],
    [
     "Silk is made of protein.",

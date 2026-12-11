@@ -611,7 +611,7 @@ The robot had reached the shed and stood quietly, as three of its legs rested on
    **Answer:** The stretch slows her gradually, so the thread does not tear. *Why:* A stiff thread would take the whole hit at once and break. Stretch spreads the stop over a longer time.
 10. (mcq) A spider's silk gene is put into bacteria in a tank. What can the bacteria then do?  
    Options: Spin finished cloth / Make silk protein / Grow legs  
-   **Answer:** Make silk protein. *Why:* A gene is the instruction for a protein. The bacteria follow it and make the silk protein, which people then collect and spin into thread.
+   **Answer:** Make silk protein. *Why:* A gene is the instruction for a protein. The bacteria follow the instruction and make the silk protein, which people then collect and spin into thread.
 11. (mcq) The human eye has light-sensing cells facing backwards, with a blind spot. What does this show?  
    Options: Nature's designs are always the best / Eyes are badly made on purpose / Living designs are often compromises, not perfect  
    **Answer:** Living designs are often compromises, not perfect. *Why:* Evolution works with what earlier bodies had. A design only has to work well enough for the being to leave young.

@@ -8,7 +8,7 @@
  },
  "intro": {
   "hook": "Think of a day when your street or your building looked, sounded and smelt different from other days. What was different? Who was there?",
-  "text": "On some days many people do the same things together. They put up lights. They draw patterns on the floor. They cook food that is made only on that day. They sing, they visit and they give. Such a day is called a festival. India has a great many festivals, and each family keeps different ones. Some families keep none. Today you will look at what festivals share, and you will test what happens to a thing when it is shared.",
+  "text": "On some days many people do the same things together. They put up lights. They draw patterns on the floor. They cook food that is made only on that day. They sing, they visit and they give. Such a day is called a festival. India has a great many festivals, and each family takes part in different ones. Some families take part in none. Today you will look at what festivals share, and you will test what happens to a thing when it is shared.",
   "art": "A lane seen from above on an ordinary day and on a festival day, side by side: the second has a floor pattern, a string of small lights and neighbours carrying covered plates."
  },
  "outcomes": [
@@ -19,25 +19,25 @@
   "I can say how to keep lights safe: a flame is lit only by a grown-up, and my own light is a torch.",
   "I can say who needs quiet at a festival, including babies, people who are ill, dogs and birds.",
   "I can leave a festival place as clean as it was before.",
-  "I can ask a friend which festivals they keep, and not guess."
+  "I can ask a friend which festivals they take part in, and not guess."
  ],
  "explanations": [
   {
    "concept": "A festival is a day or days when many people gather, remember, eat, sing and share",
    "status": "defined",
-   "definition": "A festival is a special day, or a few days, that many people keep together. They gather, remember something, eat special food, make music and share.",
-   "description": "On most days, each home does its own work. On a festival day, many homes do the same things on the same day. People gather, which means they come together in one place. They remember something that matters to them. They cook and eat food kept for that day. They sing, play drums or dance. They share with others. A birthday has some of these things too. A festival is different because a whole street, town or people keeps the day together.",
+   "definition": "A festival is a special day, or a few days, that many people celebrate together. They gather, remember something, eat special food, make music and share.",
+   "description": "On most days, each home does its own work. On a festival day, many homes do the same things on the same day. People gather, which means they come together in one place. They remember something that matters to them. They cook and eat food kept for that day. They sing, play drums or dance. They share with others. A birthday has some of these things too. A festival is different because a whole street, town or people celebrates the day together.",
    "examples": [
     "At Pongal in Tamil Nadu, families cook new rice with milk and jaggery in a pot, often out in the open.",
-    "At Eid, people pray together in the morning and then visit each other's homes to eat.",
+    "At Eid, many people pray namaz together in the morning and then visit each other's homes to eat.",
     "At Onam in Kerala, neighbours sit in long rows and eat a feast from banana leaves.",
     "At Christmas, people sing songs called carols, some of them from door to door.",
     "At Bihu in Assam, young people dance in open fields to the beat of the dhol, a drum."
    ],
    "perspectives": [
     {
-     "who": "Families who keep a festival as part of their faith",
-     "explanation": "For them the festival is first a day to thank and to pray. The food, the lights and the music come after that."
+     "who": "Families who take part in a festival as part of their faith",
+     "explanation": "For them the festival is first a day to thank and to pray. Families do this in their own words: pooja at home or in a temple, namaz, prayers at church, prayers at the gurdwara, or prayers in a vihara or fire temple. Some families pray at home. The food, the lights and the music come after that. A family that does none of these still enjoys the day."
     },
     {
      "who": "Émile Durkheim, a French thinker, in a book of 1912",
@@ -54,11 +54,11 @@
   {
    "concept": "A festival comes back, most of them once every year",
    "status": "defined",
-   "definition": "A festival is kept again and again on its own day. A calendar is the count of days that tells people when that day has come.",
-   "description": "A festival is not kept once and then forgotten. It comes back. People know when, because they count days with a calendar. Many calendars count by the Sun and the seasons. By these, Pongal comes in the middle of January every year, and Christmas comes on 25 December. Some calendars count by the Moon. Eid follows the Moon. So Eid comes about 10 or 11 days earlier each year. Over many years, Eid moves through the hot months, the rainy months and the cold months.",
+   "definition": "A festival comes again and again on its own day. A calendar is the count of days that tells people when that day has come.",
+   "description": "A festival is not held once and then forgotten. It comes back. People know when, because they count days with a calendar. Many calendars count by the Sun and the seasons. By these, Pongal comes in the middle of January every year, and Christmas comes on 25 December. Some calendars count by the Moon. Eid follows the Moon. So Eid comes about 10 or 11 days earlier each year. Over many years, Eid moves through the hot months, the rainy months and the cold months.",
    "examples": [
     "A child who is seven years old has lived through seven Republic Days, one each year on 26 January.",
-    "Buddha Purnima is kept on a full Moon night in April or May. A full Moon is the night when the Moon looks like a whole round disc.",
+    "Buddha Purnima is marked on a full Moon night in April or May. A full Moon is the night when the Moon looks like a whole round disc.",
     "Deepavali falls on a new Moon night in October or November. A new Moon is the night when the Moon cannot be seen.",
     "Onam comes in August or September, at the end of the heavy rains in Kerala."
    ],
@@ -70,13 +70,13 @@
   {
    "concept": "Many festivals mark a season, most often a harvest",
    "status": "defined",
-   "definition": "A harvest is the time when a ripe crop is cut and brought in. Many festivals are kept when a harvest is done or when a new season begins.",
+   "definition": "A harvest is the time when a ripe crop is cut and brought in. Many festivals are celebrated when a harvest is done or when a new season begins.",
    "description": "Why do so many festivals come at fixed times of the year? Food plants grow by the seasons. A farmer sows seeds, waits for months and then cuts the ripe crop. This cutting is called the harvest. After a harvest there is new grain and a little rest. So people gather then to give thanks and to eat. The same harvest time has different festivals in different parts of India. Each region gives its own name and its own ways to the day.",
    "examples": [
-    "In the middle of January the rice is in. Tamil Nadu keeps Pongal, Karnataka and Andhra Pradesh keep Sankranti, Punjab keeps Lohri, and Assam keeps Magh Bihu.",
-    "In the middle of April, Punjab keeps Baisakhi when the wheat is ripe. Kerala keeps Vishu, Tamil Nadu keeps Puthandu, and Assam keeps Bohag Bihu.",
-    "Navroz is a new year day kept about 21 March, at the start of spring, by many people across Iran and Central Asia and by some Parsi families. Many Parsi families in India keep a new year day in August instead.",
-    "In Jharkhand, many Adivasi communities keep Sarhul in spring, when the sal trees come into flower.",
+    "In the middle of January the rice is in. Tamil Nadu celebrates Pongal, Karnataka and Andhra Pradesh celebrate Sankranti, Punjab celebrates Lohri, and Assam celebrates Magh Bihu.",
+    "In the middle of April, Punjab celebrates Baisakhi when the wheat is ripe. Kerala celebrates Vishu, Tamil Nadu celebrates Puthandu, and Assam celebrates Bohag Bihu.",
+    "Navroz is a new year day celebrated about 21 March, at the start of spring, by many people across Iran and Central Asia and by some Parsi families. Many Parsi families in India mark a new year day in August instead.",
+    "In Jharkhand, many Adivasi communities celebrate Sarhul in spring, when the sal trees come into flower.",
     "In Telangana and Andhra Pradesh, Ugadi starts the new year in March or April, when the neem trees flower and the first raw mangoes come."
    ],
    "perspectives": [
@@ -86,7 +86,7 @@
     },
     {
      "who": "Families in cities who have never farmed",
-     "explanation": "They keep the same days, though they buy their rice in a shop. The festival carries the memory of the fields into the city."
+     "explanation": "They celebrate the same days, though they buy their rice in a shop. The festival carries the memory of the fields into the city."
     }
    ],
    "art": "A map of India with one small picture in each region for mid-January: a boiling pot, a kite, a bonfire seen from far away and a rice cake.",
@@ -95,28 +95,28 @@
   {
    "concept": "Some festivals remember a person, an event or a teaching",
    "status": "defined",
-   "definition": "To remember is to bring something from the past back to mind. Many festivals are kept so that a people does not forget a person, an event or a teaching.",
-   "description": "Not every festival follows a crop. Some are kept to remember. One person can forget. When a whole people tells the same story on the same day every year, the story is kept for a very long time. Some of these days belong to a faith. A faith is a way of believing and living that many people share. Some of these days belong to the whole country. They are called national festivals.",
+   "definition": "To remember is to bring something from the past back to mind. Many festivals are marked so that a people does not forget a person, an event or a teaching.",
+   "description": "Not every festival follows a crop. Some are held to remember. One person can forget. When a whole people tells the same story on the same day every year, the story is kept for a very long time. Some of these days belong to a faith. A faith is a way of believing and living that many people share. Some of these days belong to the whole country. They are called national festivals.",
    "examples": [
     "Buddha Purnima remembers the birth, the awakening and the death of the Buddha, who taught in North India about 2,500 years ago.",
     "Christmas remembers the birth of Jesus, about 2,000 years ago.",
     "Eid al-Fitr marks the end of Ramzan, a month in which many Muslims fast from dawn to sunset.",
     "Guru Nanak Jayanti remembers the birth of Guru Nanak in 1469 CE. Mahavir Jayanti remembers the birth of Mahavira, a great Jain teacher.",
-    "Durga Puja, the biggest festival of West Bengal, remembers the goddess Durga's victory over Mahishasura.",
+    "Durga Puja, the biggest festival of West Bengal, remembers the goddess Durga's victory over Mahishasura. Many families do pooja at home or at a pandal.",
     "Independence Day, on 15 August, remembers the day in 1947 when India became free. Republic Day, on 26 January, remembers the day in 1950 when India's Constitution began."
    ],
    "perspectives": [
     {
-     "who": "Families in North India who keep Diwali",
+     "who": "Families in North India who celebrate Diwali",
      "explanation": "Many of them light rows of lamps to remember the return of Rama to the city of Ayodhya."
     },
     {
-     "who": "Families in Tamil Nadu and Karnataka who keep Deepavali",
+     "who": "Families in Tamil Nadu and Karnataka who celebrate Deepavali",
      "explanation": "Many of them remember the defeat of Narakasura on the same festival, and begin the day before sunrise."
     },
     {
      "who": "Jain families and Sikh families",
-     "explanation": "Jain families remember on this day that Mahavira reached freedom. Sikh families keep Bandi Chhor Divas, which remembers Guru Hargobind's release from prison in 1619. One day of lamps carries several memories."
+     "explanation": "Jain families remember on this day that Mahavira reached freedom. Sikh families mark Bandi Chhor Divas, which remembers Guru Hargobind's release from prison in 1619. One day of lamps carries several memories."
     }
    ],
    "art": "A tree with four big branches, each holding a small picture: a full Moon, a star, a crescent Moon and a flag.",
@@ -213,7 +213,7 @@
     "Tap a steel plate with a spoon in one room. A person in the next room hears it too."
    ],
    "perspectives": [],
-   "one_view": "How a drum makes sound and how sound spreads is measured and agreed. What moving in time does to people is still being studied, and that comes in the card on why people keep festivals.",
+   "one_view": "How a drum makes sound and how sound spreads is measured and agreed. What moving in time does to people is still being studied, and that comes in the card on why people have festivals.",
    "art": "A drummer with a dhak, curved lines of sound spreading out, and a ring of people of different ages clapping at the same moment.",
    "context": "This card looks at the fourth thing many festivals share, which is music and moving together."
   },
@@ -268,7 +268,7 @@
    "context": "This card gives the main finding of the lesson: sharing divides food, and does not divide light, sound or a pattern."
   },
   {
-   "concept": "Why do people everywhere keep festivals? There are several ideas, and no final answer",
+   "concept": "Why do people everywhere have festivals? There are several ideas, and no final answer",
    "status": "idea",
    "definition": "Festivals are found among peoples all over the world. Scientists have several ideas about why, and none of them is proved.",
    "description": "Most of a festival is made of things that stay whole when shared. That may be part of why festivals can be so large. But why do people gather in this way at all? Peoples who never met each other all have festivals. Scientists have tested some ideas. In 2009, Scott Wiltermuth and Chip Heath asked small groups to walk in step or to sing together. In a game played afterwards, these groups helped each other more than groups who had walked or sung out of time. That is one clue. It does not settle the question.",
@@ -279,7 +279,7 @@
    "perspectives": [
     {
      "who": "Émile Durkheim, in 1912",
-     "explanation": "Doing the same things side by side lifts people out of their separate lives. A people keeps festivals to feel that it is one people."
+     "explanation": "Doing the same things side by side lifts people out of their separate lives. A people has festivals to feel that it is one people."
     },
     {
      "who": "Robin Dunbar and his team at the University of Oxford",
@@ -287,7 +287,7 @@
     },
     {
      "who": "Hindu, Muslim, Christian and Sikh teachers",
-     "explanation": "A festival is kept because it is right to thank and to remember. Asking what use a festival has, they say, misses what a festival is."
+     "explanation": "A festival is held because it is right to thank and to remember. Asking what use a festival has, they say, misses what a festival is."
     },
     {
      "who": "Jane Goodall, who watched chimpanzees at Gombe in Tanzania from 1960",
@@ -295,7 +295,7 @@
     }
    ],
    "art": "A globe with small groups of people dancing in rings on every continent, and a large question mark drawn in chalk beside it.",
-   "context": "This card asks why people keep festivals at all, and gives four ideas that are still open."
+   "context": "This card asks why people have festivals at all, and gives four ideas that are still open."
   },
   {
    "concept": "Caring for everyone at a festival: safe lights, and quiet for those who need it",
@@ -320,7 +320,7 @@
     }
    ],
    "art": "A child holding a torch a few steps back from a row of lamps that a grown-up is lighting, with a dog lying under a bed in a quiet room beside a closed window.",
-   "context": "This card shows how to keep a festival safe and kind for every person and every other animal nearby."
+   "context": "This card shows how to make a festival safe and kind for every person and every other animal nearby."
   },
   {
    "concept": "Caring for the place: a festival ends when the place is clean again",
@@ -339,20 +339,20 @@
    "context": "This card shows how to care for the ground, water and soil after a festival."
   },
   {
-   "concept": "No festival is better than another, and you cannot tell by looking which ones a family keeps",
+   "concept": "No festival is better than another, and you cannot tell by looking which ones a family takes part in",
    "status": "defined",
-   "definition": "No measurement ranks one festival above another. Which festivals a family keeps can be known only by asking them.",
-   "description": "Every festival in this lesson has the same five things: light, colour, food, music and giving. There is no test that makes one of them better. You also cannot tell from a name, from clothes or from food which festivals a family keeps. Some families keep one. Some keep many, their own and their neighbours'. Some keep none. A family may skip a festival in a year when someone they love has died. So the way to know is to ask kindly, and to listen.",
+   "definition": "No measurement ranks one festival above another. Which festivals a family takes part in can be known only by asking them.",
+   "description": "Every festival in this lesson has the same five things: light, colour, food, music and giving. There is no test that makes one of them better. You also cannot tell from a name, from clothes or from food which festivals a family takes part in. Some families take part in one. Some take part in many, their own and their neighbours'. Some take part in none. A family may skip a festival in a year when someone they love has died. So the way to know is to ask kindly, and to listen.",
    "examples": [
     "In Kerala, people of many faiths lay a pookalam and eat a sadya at Onam.",
     "At Velankanni in Tamil Nadu, people of many faiths walk to the church festival in September.",
     "In many towns, neighbours of every faith are invited home for biryani at Eid and for cake at Christmas.",
-    "You can ask a friend: 'Which festivals does your family keep? What do you like best about them?'"
+    "You can ask a friend: 'Which festivals does your family take part in? What do you like best about them?'"
    ],
    "perspectives": [
     {
      "who": "The Constitution of India, Article 25",
-     "explanation": "Every person in India is free to follow any faith, or none, and to keep its festivals. The country itself has no religion of its own."
+     "explanation": "Every person in India is free to follow any faith, or none, and to take part in its festivals. The country itself has no religion of its own."
     },
     {
      "who": "Some believers in every faith",
@@ -395,7 +395,7 @@
    "context": "This is here because caring for neighbours and keeping a loved custom can pull in different directions. Courts, doctors and families still argue about the balance."
   },
   {
-   "claim": "A festival should be kept exactly as it was long ago.",
+   "claim": "A festival should be held exactly as it was long ago.",
    "who": "Elders in many communities, and against them the historians Eric Hobsbawm and Terence Ranger in a book of 1983",
    "for": "Elders say that a festival carries memory only if its ways are handed on unchanged. If each family changes what it likes, the festival is lost in a few lifetimes.",
    "against": "Hobsbawm and Ranger showed that many customs thought to be very old began quite recently. Festivals have always changed. Electric bulbs, paper stars and baked cakes were all new once.",
@@ -430,7 +430,7 @@
    "hint": "Ask what it takes to be part of a festival: knowing its name, or being there and being fed."
   },
   {
-   "q": "Peoples who never met each other all keep festivals. What might that tell us about people?",
+   "q": "Peoples who never met each other all have festivals. What might that tell us about people?",
    "kind": "deep",
    "hint": "Think about what every group of people has in common, wherever they live: nights, seasons, food, each other."
   }
@@ -439,7 +439,7 @@
   "title": "Twelve Murukkus and One Song",
   "mins": 6,
   "read_aloud": true,
-  "note": "A made-up story set in Coimbatore, Tamil Nadu. The people, the flats and the dog are imagined. What is real: in Kerala people of many faiths keep Onam, balls of puffed rice called pori urundai are made at Karthigai Deepam, Bihu songs come from Assam, and dogs hear higher and fainter sounds than people do. What a dog senses when crackers burst is not known to anyone.",
+  "note": "A made-up story set in Coimbatore, Tamil Nadu. The people, the flats and the dog are imagined. What is real: in Kerala people of many faiths celebrate Onam, balls of puffed rice called pori urundai are made at Karthigai Deepam, Bihu songs come from Assam, and dogs hear higher and fainter sounds than people do. What a dog senses when crackers burst is not known to anyone.",
   "text": [
    "On Friday a notice went up beside the lift of Vaigai Flats in Coimbatore. Zarina teacher from the second floor had written it. 'Terrace evening on Saturday. Bring one thing from a festival you love.'",
    "Thenmozhi, who was seven, made a list at once. Beside each flat she wrote a festival. 'Zarina teacher will bring Eid seviyan,' she said. 'Joel will bring Christmas cake.'",
@@ -457,7 +457,7 @@
    "Just then, crackers burst in the next street. Bang! Bang! Karuppi, the brown dog who slept under the stairs, ran up onto the terrace. She pressed herself flat behind the water tank, and her legs shook.",
    "'Her ears catch more than ours do,' said Zarina teacher.",
    "Joel put down the steel plate he had been drumming on. Rimjhim sang more softly. Thenmozhi sat down a little way from Karuppi and kept still. After a while Karuppi's legs stopped shaking. Nobody could say what she had sensed.",
-   "Gurpreet uncle looked at the star, the flower ring and the dog. 'I kept no festival this year,' he said. 'But I think one came up the stairs anyway.'",
+   "Gurpreet uncle looked at the star, the flower ring and the dog. 'I did not take part in a festival this year,' he said. 'But I think one came up the stairs anyway.'",
    "Thenmozhi had the four spare halves on her plate. She held one out to him. Then she stopped and looked at the plate, and at the twenty people.",
    "'Zarina teacher,' she said, 'if murukku were like songs, would we still call it giving?'"
   ],
@@ -465,7 +465,7 @@
   "ask": [
    "Thenmozhi's guesses were all wrong. How could she have known the right answers from the start?",
    "Which things on the terrace got smaller when more people came? Which did not?",
-   "Gurpreet uncle kept no festival, and he came and sat. Was he part of the evening?",
+   "Gurpreet uncle did not take part in a festival, and he came and sat. Was he part of the evening?",
    "The children made less noise for Karuppi. What else could people do for a dog on a loud night?"
   ],
   "art": [
@@ -547,7 +547,7 @@
    "why_open": "Jane Goodall reported chimpanzees swaying and stamping beside waterfalls, and many animals gather in great numbers at set times of year. Scientists can record what the animals do. They have no way yet to find out what the animals sense while they do it."
   },
   {
-   "q": "When and where did people keep the first festival?",
+   "q": "When and where did people hold the first festival?",
    "why_open": "At Göbekli Tepe in Turkey, archaeologists have found great stone rings about 11,000 years old, with heaps of animal bones that many archaeologists read as the remains of feasts. Songs, dances and flower patterns leave nothing in the ground. So festivals may be far older than anything that has been dug up."
   },
   {
@@ -632,7 +632,7 @@
  "terms": [
   {
    "term": "Festival",
-   "meaning": "A festival is a special day, or a few days, that many people keep together.",
+   "meaning": "A festival is a special day, or a few days, that many people celebrate together.",
    "example": "On Pongal morning, many homes in a lane cook rice in pots outside their doors.",
    "art": "A lane with pots steaming outside several doors and neighbours standing in a row."
   },
@@ -657,7 +657,7 @@
   {
    "term": "Full Moon",
    "meaning": "A full Moon is the night when the Moon looks like a whole round disc.",
-   "example": "Buddha Purnima is kept on a full Moon night.",
+   "example": "Buddha Purnima is marked on a full Moon night.",
    "art": "A big round white Moon over a row of rooftops."
   },
   {
@@ -686,7 +686,7 @@
   },
   {
    "term": "National festival",
-   "meaning": "A national festival is a day that the whole country keeps, whatever the faith of each family.",
+   "meaning": "A national festival is a day that the whole country celebrates, whatever the faith of each family.",
    "example": "On Republic Day, 26 January, schools in every state raise the flag.",
    "art": "A school ground with children in rows and a flag going up a pole."
   },
@@ -1143,7 +1143,7 @@
      "id": "s2",
      "mins": 6,
      "do": "Read the four festival lines in the say box aloud, one at a time. Stop after each festival. Your child ticks the boxes that fit, using a new crayon colour for each festival.",
-     "say": "Onam in Kerala has a round flower carpet called a pookalam. There is a feast on banana leaves, and chenda drums play. Neighbours invite each other. At Eid, people pray together in the morning. Then they visit homes to eat sheer khurma, a sweet dish of vermicelli, milk and dates. The night before, the markets are strung with lights. At Christmas, there is a paper star with a light in it. People sing carols and share cake with neighbours. At Baisakhi in Punjab, people dance bhangra to the dhol. They cut the new wheat, and a free meal is served at the gurdwara to anyone who comes. Which of the five things can you hear in each one? Tick those boxes.",
+     "say": "Onam in Kerala has a round flower carpet called a pookalam. There is a feast on banana leaves, and chenda drums play. Neighbours invite each other. At Eid, many people pray namaz together in the morning. Then they visit homes to eat sheer khurma, a sweet dish of vermicelli, milk and dates. The night before, the markets are strung with lights. At Christmas, there is a paper star with a light in it. People sing carols and share cake with neighbours. At Baisakhi in Punjab, people dance bhangra to the dhol. They cut the new wheat, and a free meal is served at the gurdwara to anyone who comes. Which of the five things can you hear in each one? Tick those boxes.",
      "kid": "Listen to each festival. Tick the boxes that fit.",
      "ask": [
       {
@@ -1154,7 +1154,7 @@
        ]
       }
      ],
-     "parent": "If your child knows other festivals, use those. If your family keeps none, read these as stories about neighbours. A festival may have only some of the five. Many have all of them."
+     "parent": "If your child knows other festivals, use those. If your family takes part in none, read these as stories about neighbours. A festival may have only some of the five. Many have all of them."
     },
     {
      "id": "s3",
@@ -1776,7 +1776,7 @@
    "title": "Ask Three People: festivals near me",
    "mins": 24,
    "days": 3,
-   "context": "In this project you ask three people which festivals they keep and what they like best about them. You make a small book from what they tell you.",
+   "context": "In this project you ask three people which festivals they take part in and what they like best about them. You make a small book from what they tell you.",
    "materials": [
     {
      "item": "3 sheets of paper, folded in half and tied with thread to make a small book",
@@ -1812,16 +1812,16 @@
     },
     {
      "art": "A girl asking an older neighbour at a doorway, with a pencil and her little book in her hand.",
-     "caption": "2. Ask a person: which festivals do you keep? What do you like best?"
+     "caption": "2. Ask a person: which festivals do you take part in? What do you like best?"
     }
    ],
    "flow": [
     {
      "id": "s1",
      "mins": 8,
-     "do": "1. Make the book. 2. Your child asks any one person they know, such as a friend, a neighbour, a teacher or someone at home: 'Which festivals does your family keep? What do you like best about them?' 3. Your child draws the answer on page 1 and writes the person's name.",
+     "do": "1. Make the book. 2. Your child asks any one person they know, such as a friend, a neighbour, a teacher or someone at home: 'Which festivals does your family take part in? What do you like best about them?' 3. Your child draws the answer on page 1 and writes the person's name.",
      "say": "Today we ask one person about their festivals. We do not guess. We ask kindly, and we listen.",
-     "kid": "Ask one person: 'Which festivals do you keep? What do you like best?' Draw their answer on page 1.",
+     "kid": "Ask one person: 'Which festivals do you take part in? What do you like best?' Draw their answer on page 1.",
      "ask": [
       {
        "q": "What did the person like best about their festivals?",
@@ -1832,14 +1832,14 @@
        ]
       }
      ],
-     "parent": "Choose someone easy to talk to. If the person says that they keep no festival, that is a fine answer. Ask instead, 'What is your favourite day of the year?' If someone does not want to talk about it, thank them and ask someone else. A person who is sad may not be keeping any festival this year.",
+     "parent": "Choose someone easy to talk to. If the person says that they take part in no festival, that is a fine answer. Ask instead, 'What is your favourite day of the year?' If someone does not want to talk about it, thank them and ask someone else. A person who is sad may not be taking part in any festival this year.",
      "wait": "The next day."
     },
     {
      "id": "s2",
      "mins": 8,
      "do": "Your child asks a second person, a different one, the same two questions. They draw the answer on page 2.",
-     "say": "Today we ask a second person. Do you think they will keep the same festivals as the first person?",
+     "say": "Today we ask a second person. Do you think they will take part in the same festivals as the first person?",
      "kid": "Ask a second person the same questions. Draw their answer on page 2.",
      "wait": "The next day."
     },
@@ -1847,19 +1847,19 @@
      "id": "s3",
      "mins": 8,
      "do": "1. Your child asks a third person and draws the answer on page 3. 2. Read the book together. 3. Ask the check question.",
-     "say": "Today we ask a third person. Then we read the whole book. Did any two people keep the same festivals?",
+     "say": "Today we ask a third person. Then we read the whole book. Did any two people take part in the same festivals?",
      "kid": "Ask a third person. Draw on page 3. Then look at all three pages.",
-     "parent": "Look at the three pages together. Did any two people keep the same festivals? Did anyone surprise you? Never ask a child to report on their own family.",
+     "parent": "Look at the three pages together. Did any two people take part in the same festivals? Did anyone surprise you? Never ask a child to report on their own family.",
      "check": {
       "t": "mcq",
-      "q": "A new friend says that her family keeps no festival. What is a kind thing to say?",
+      "q": "A new friend says that her family takes part in no festival. What is a kind thing to say?",
       "options": [
-       "That is wrong, everyone keeps one",
+       "That is wrong, everyone takes part in one",
        "Thank you for telling me. What is your favourite day?",
        "Then you must be sad"
       ],
       "a": 1,
-      "why": "Families are different. Some keep one festival, some keep many and some keep none. We ask, listen and thank, and we never guess."
+      "why": "Families are different. Some take part in one festival, some in many, and some in none. We ask, listen and thank, and we never guess."
      }
     }
    ]
@@ -2085,9 +2085,9 @@
     },
     {
      "t": "truefalse",
-     "p": "All families in India keep the same festivals.",
+     "p": "All families in India take part in the same festivals.",
      "a": "False",
-     "why": "False. Some families keep one festival, some keep many, and some keep none. The only way to know is to ask."
+     "why": "False. Some families take part in one festival, some in many, and some in none. The only way to know is to ask."
     },
     {
      "t": "sort",
@@ -2315,7 +2315,7 @@
      "views": [
       {
        "who": "Lakshmi, a grandmother",
-       "says": "I have lit clay lamps for sixty years. A festival should be kept as it always was."
+       "says": "I have lit clay lamps for sixty years. A festival should be held as it always was."
       },
       {
        "who": "Divya, her granddaughter",
@@ -2328,7 +2328,7 @@
     {
      "t": "write",
      "p": "You want to ask a new friend about their festivals. Say the question that you would ask.",
-     "a": "Which festivals does your family keep? What do you like best about them?",
+     "a": "Which festivals does your family take part in? What do you like best about them?",
      "why": "A strong question asks and does not guess. It also leaves room for the answer 'none'.",
      "lines": 2
     }
@@ -2377,7 +2377,7 @@
      "t": "truefalse",
      "p": "A festival with no drum and no lamps is not a real festival.",
      "a": "False",
-     "why": "False. Many festivals are kept quietly, with prayer, a meal or visits. Many festivals share the five things, but none is needed for a day to be a festival."
+     "why": "False. Many festivals are held quietly, with prayer, a meal or visits. Many festivals share the five things, but none is needed for a day to be a festival."
     },
     {
      "t": "sort",
@@ -2390,11 +2390,11 @@
      ],
      "items": [
       [
-       "Which festivals does your family keep?",
+       "Which festivals does your family take part in?",
        "Asking"
       ],
       [
-       "I am sure you keep Pongal, because you live in Chennai.",
+       "I am sure you celebrate Pongal, because you live in Chennai.",
        "Guessing"
       ],
       [
@@ -2402,7 +2402,7 @@
        "Asking"
       ],
       [
-       "Everyone in this building keeps my festivals, so you must too.",
+       "Everyone in this building takes part in my festivals, so you must too.",
        "Guessing"
       ]
      ]
@@ -2433,7 +2433,7 @@
       },
       {
        "who": "Meera, aged 7",
-       "says": "No. A festival is when many people keep a day together, so there must be a second person."
+       "says": "No. A festival is when many people share a day together, so there must be a second person."
       }
      ],
      "ask": "Who do you agree with? Why? Say it out loud, and a grown-up writes it down.",
@@ -2453,7 +2453,7 @@
     },
     {
      "t": "write",
-     "p": "A village keeps a loud drum festival for three nights. Say two ways drummers and neighbours can both be happy.",
+     "p": "A village holds a loud drum festival for three nights. Say two ways drummers and neighbours can both be happy.",
      "a": "Play more softly late at night, stop at set hours, move the drums further from homes, or tell the neighbours the plan.",
      "why": "A strong answer gives two ways that keep the drum and also give quiet, and not a choice of only one side.",
      "lines": 3
@@ -2467,19 +2467,19 @@
    "p": "Which makes a day a festival, and not just a dinner at home?",
    "opts": [
     "The food costs a lot of money",
-    "Many people keep the day together",
+    "Many people share the day together",
     "There is a very loud drum"
    ],
    "a": 1,
-   "why": "A festival is kept by many people together, in a street, a town or a whole people. Money and loudness do not make a festival. Many festivals are kept quietly.",
+   "why": "A festival is shared by many people together, in a street, a town or a whole people. Money and loudness do not make a festival. Many festivals are held quietly.",
    "outcome": 0
   },
   {
    "t": "mcq",
-   "p": "A girl in Punjab and a girl in Kerala both keep a harvest festival. What is most likely true?",
+   "p": "A girl in Punjab and a girl in Kerala both celebrate a harvest festival. What is most likely true?",
    "opts": [
-    "Both keep the same festival with one name",
-    "Only one of the two keeps a festival",
+    "Both celebrate the same festival with one name",
+    "Only one of the two celebrates a festival",
     "Each festival has its own name and ways"
    ],
    "a": 2,
@@ -2560,14 +2560,14 @@
   },
   {
    "t": "mcq",
-   "p": "Kiran wants to know which festivals a new friend keeps. What is the best way to find out?",
+   "p": "Kiran wants to know which festivals a new friend takes part in. What is the best way to find out?",
    "opts": [
     "Guess from the friend's name",
     "Ask kindly, then listen",
     "Guess from the friend's clothes"
    ],
    "a": 1,
-   "why": "A name or clothes cannot tell you what a family keeps. Some families keep one festival, some keep many, and some keep none. Only the friend can tell you.",
+   "why": "A name or clothes cannot tell you what a family takes part in. Some families take part in one festival, some in many, and some in none. Only the friend can tell you.",
    "outcome": 7
   },
   {
@@ -2679,14 +2679,14 @@
     "Fungi and bacteria break down leaves and flowers. They do not break down plastic."
    ],
    [
-    "You can tell which festivals a family keeps by their name.",
+    "You can tell which festivals a family takes part in by their name.",
     false,
-    "A name cannot tell you. Families keep one festival, many or none, and only the family can say."
+    "A name cannot tell you. Families take part in one festival, many or none, and only the family can say."
    ],
    [
-    "Pongal is kept when the new rice has come in.",
+    "Pongal is celebrated when the new rice has come in.",
     true,
-    "Pongal is kept in the middle of January, after the rice harvest, and new rice is cooked in a pot."
+    "Pongal is celebrated in the middle of January, after the rice harvest, and new rice is cooked in a pot."
    ],
    [
     "Only a grown-up should light a flame lamp.",
@@ -2923,7 +2923,7 @@
    "a": "Compost."
   },
   {
-   "q": "How can you find out which festivals a friend keeps?",
+   "q": "How can you find out which festivals a friend takes part in?",
    "a": "Ask kindly and listen."
   }
  ],
