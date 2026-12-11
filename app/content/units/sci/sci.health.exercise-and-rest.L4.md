@@ -606,7 +606,7 @@ Walking home through the wet lane, Nila kept two fingers on her neck. Knock, gap
    **Answer:** Nothing about their hearts from one number. *Why:* Different starting pulses, effort, heat and excitement change a number. One reading from one day cannot judge a heart.
 2. (truefalse) Because fullness arrives late, a slow meal gives your body more time to send the signal.  
    **Answer:** True. *Why:* True. Slowing down lets the signal catch up, which is why attention at a meal changes how people eat.
-3. (write) Plan a fair test: does lying down bring the pulse down faster after jumping than sitting? Say what you keep the same.  
+3. (write) Plan a fair test: does lying down bring the pulse down faster after jumping than sitting?  
    **Answer:** Two days, same child, same 2-minute jump, same counting times and same room. One day sit after jumping and the other day lie down. Compare the counts at minutes 1, 2, 3 and 5. Repeat each three times.. *Why:* A strong answer changes only sitting versus lying and keeps the jumps, room, times and counting the same, and repeats.
 4. (perspective) Is 10,000 steps a day a good target for everyone?  
    **Answer:** Answers vary. A strong answer keeps the idea of moving often and adds ways that fit different bodies.. *Why:* A number can help some people and leave others out. Scientists find benefits at many step counts, and no single number fits every body.
