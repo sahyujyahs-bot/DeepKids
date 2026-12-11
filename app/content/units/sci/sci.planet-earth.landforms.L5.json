@@ -645,26 +645,16 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only, written on paper and not tried at home, so the deep truth says 'should'. The helper who writes the experiment must give amounts as a range (about half a cup, 100 millilitres, poured over 10 seconds), a backup (dry rava or rice for sand, red or garden soil from a flowerpot for packed soil), and a note that the trays are only models. Group rules were followed: no outdoor activity in storms or lightning, no going near water edges or dry river beds in the rains, no digging near roads or walls, safe household and garden materials only. Soil and sand go back to a pot, and are never washed down the sink.",
+  "note": "Deep fields only, written on paper and not tried at home, so the deep truth says 'should'. The helper who writes the experiment must give amounts as a range (about half a cup, 100 millilitres, poured over 10 seconds), a backup (dry rava or rice for sand, red or garden soil from a flowerpot for packed soil), and a note that the trays are only models. Group rules were followed: no outdoor activity in storms or lightning, no going near water edges or dry river beds in the rains, no digging near roads or walls, safe household and garden materials only. Soil and sand go back to a pot, and are never washed down the sink. Fact check 11 Dec 2026: 17 items checked against reference knowledge (no web page re-fetched). Corrected: Deccan eruption span now hundreds of thousands of years; the 1980 iridium paper now credits Luis Alvarez, Walter Alvarez, Frank Asaro and Helen Michel; Sikdar is 'credited with' the finding; sand quantity for the trough is about 4 kg (3.5 kg fills 4 cm); Western Ghats rivers begin within about 150 km of the sea; Agumbe 'more than 7,000 mm'. Softened: the 363 of Khejarli stays 'by tradition'; Ghaggar-Hakra argument; visibility of the Himalaya from a train. The distances in the Vanishing River Test are estimates and now say so.",
   "main_investigation": "The Vanishing River Test: two deep trays or plastic boxes, one with about 5 centimetres of dry sand and one with packed damp soil, each tilted on a book and with a finger-wide groove down the middle about 40 centimetres long. About half a cup of water is poured at the top over 10 seconds, and the child marks how far the water runs before it vanishes. Then the sand is soaked and the test is repeated. Each test is done three times. Fair test: same amount of water, same slope, same pouring height, only the ground changes.",
   "verify": [
-   "Latitude and longitude limits of India, its area, and the 15,000 km and 7,500 km border and coast figures.",
-   "The count of 28 states and 8 Union Territories, and the dates of Telangana (2014) and Ladakh (2019).",
-   "Heights: Everest about 8,849 m, Kangchenjunga about 8,586 m, Nanda Devi about 7,816 m, Anamudi about 2,695 m, Khardung La about 5,359 m.",
-   "The states through which the Tropic of Cancer passes, and the 82.5 degree east meridian near Prayagraj.",
-   "Atal Tunnel opened in 2020, and the Nathu La trade dates.",
-   "Harappan dates (about 2600 to 1900 BCE), the 1921 first excavation of Harappa, and the sites named.",
-   "The age and area of the Deccan Traps (66 million years, about 500,000 square kilometres, up to about 2 km thick).",
-   "The Kallanai (Grand Anicut) age, and the Palakkad Gap width of about 30 km.",
-   "Khejarli 1730 CE and the figure 363, and the claim that it inspired Chipko.",
-   "Luni length (about 500 km), the 2017 flow, and its name from the Sanskrit word for salt.",
-   "Mawsynram and Cherrapunji rainfall above 11,000 mm, and Agumbe about 7,000 mm.",
-   "The Sundarbans as the only mangrove forest home to tigers.",
-   "Gadgil panel 2011 CE and Kasturirangan committee 2013 CE, and the 37 per cent figure.",
-   "The survey story: Lambton 1802, Sikdar 1852, naming 1865.",
-   "Rig Veda 10.75, Japji Sahib closing salok and Acharanga Sutra 1.1 as sources.",
-   "One degree of latitude is about 111 kilometres, used in the north to south sum.",
-   "Sand and soil quantities and the ranges of distance in the Vanishing River Test depend on the real sand and soil, and must be checked by a parent trying it once."
+   "Latitude and longitude limits, area, border and coast lengths; 28 states, 8 Union Territories; Telangana 2014 and Ladakh 2019 CE.",
+   "Heights of Everest, Kangchenjunga, Nanda Devi, Anamudi, Khardung La; Atal Tunnel 2020 CE; Nathu La trade dates.",
+   "Harappan dates, the 1921 CE excavation, Deccan Traps area and thickness, Kallanai age, Palakkad Gap about 30 km.",
+   "Khejarli 1730 CE, the figure 363 and the link to Chipko; Luni length and the 2017 CE flow; Mawsynram and Cherrapunji rainfall; the Sundarbans and tigers.",
+   "Gadgil panel 2011 CE, Kasturirangan committee 2013 CE and the 37 per cent figure; Lambton 1802, Sikdar 1852, naming 1865 CE.",
+   "Rig Veda 10.75, Japji Sahib closing salok, Acharanga Sutra 1.1 as sources.",
+   "Distances in the Vanishing River Test are estimates: a parent must try it once with the real sand and soil and note the real numbers."
   ],
   "flashcard_words": [
    "latitude",

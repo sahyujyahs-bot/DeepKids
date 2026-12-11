@@ -505,20 +505,15 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only, written on paper and not tried at home, so the deep truth says 'should'. The helper who writes the experiment must give amounts and a backup (a round chickpea or a clay ball if no marble). Group rules were followed: no outdoor activity in storms or lightning, no going near water edges, no digging near roads or walls, safe household materials only. Small round objects must be kept from children under 5.",
+  "note": "Deep fields only, written on paper and not tried at home, so the deep truth says 'should'. The helper who writes the experiment must give amounts and a backup (a round chickpea or a clay ball if no marble). Group rules were followed: no outdoor activity in storms or lightning, no going near water edges, no digging near roads or walls, safe household materials only. Small round objects must be kept from children under 5. Fact check 11 Dec 2026: 11 items checked. Web-checked: Cyclone Fani (more than a million moved, about 64 deaths, against over 10,000 in 1999), Kalpana-1 (launched 2002 as METSAT, renamed 2003, now worded so), ECMWF data counts (softened). Corrected: Molchanov's first name is Pavel; the stratosphere starts near 16 km over India, not 11; Lorenz's runs drifted after months, not two; ensemble example now 35 of 50 runs. Softened: AI model run time, satellite and data numbers. The 'in 100' wording now reads 'out of 100'. The Forks Test result is written as 'usually'; a parent must try it once.",
   "main_investigation": "The Forks Test: a marble is rolled down a tilted tray with one round block in its way, then with three, from a start point marked on a line, ten times each. The child compares how many different places the marble ends in, and how far apart two starts only a finger-width apart end up. Fair test: same marble, same tray angle, same release height, only the number of blocks changes.",
   "verify": [
-   "Richardson's six-hour calculation, his ambulance work and his 64,000 'computers'.",
-   "The 1961 CE rounding story of Edward Lorenz and the role of Ellen Fetter in 1963 CE.",
-   "Kalpana-1 launch year (2002 CE) and the naming after Kalpana Chawla.",
-   "Teisserenc de Bort and Assmann's reports in 1902 CE and Molchanov's radiosonde in 1930 CE.",
-   "About a million moved to shelters before Cyclone Fani in 2019 CE.",
-   "The claim that 5-day forecasts today match 1-day forecasts of about 1980.",
-   "The names and years of AI models (Pangu-Weather, FourCastNet, GraphCast).",
-   "The 1814 CE statement of Laplace, and Udana 6.4 and Tao Te Ching 64 as sources.",
-   "Klara Dan von Neumann's part in the first computer forecast (ENIAC).",
-   "About a million satellite readings a day for a large model, and the 36,000 km and 800 km heights of the two orbits.",
-   "The speed of light (about 300,000 km each second) and the Earth's area (about 510 million square kilometres), used in the sums."
+   "The 1961 CE rounding story of Edward Lorenz and Ellen Fetter's programming in 1963 CE (from reference knowledge, not re-fetched).",
+   "Richardson's six-hour calculation, ambulance work and 64,000 'computers' (reference knowledge).",
+   "Klara Dan von Neumann's part in the first ENIAC forecast (reference knowledge).",
+   "Names and years of AI models (Pangu-Weather, FourCastNet, GraphCast) and the claim that 5-day forecasts today match 1-day forecasts of about 1980 (Bauer and others 2015, not re-fetched).",
+   "Udana 6.4 and Tao Te Ching 64 as sources; Laplace 1814 CE.",
+   "The Forks Test spread of the marble depends on the tray and must be tried once by a parent."
   ],
   "flashcard_words": [
    "forecast",
