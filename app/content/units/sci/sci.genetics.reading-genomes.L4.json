@@ -16,13 +16,13 @@
   "I can explain what a DNA profile is: counts of short repeats at about 20 places in the DNA.",
   "I can show with multiplication why a list of common numbers can still point to one person.",
   "I can describe how a laboratory gets a profile from a few cells.",
-  "I can explain how DNA shows biological relatives, and how it has been used to clear innocent people.",
+  "I can explain how DNA shows biological relatives, and how DNA has been used to clear innocent people.",
   "I can give three reasons why a DNA match is not, taken alone, proof of what happened.",
   "I can give both sides of the argument about who should keep people's DNA."
  ],
  "explanations": [
   {
-   "concept": "A genome is the whole set of DNA of one living being, and reading it means finding the order of the letters",
+   "concept": "A genome is the whole set of DNA of one living being, and reading a genome means finding the order of the letters",
    "status": "defined",
    "definition": "A genome is one complete set of the DNA of a living being. Sequencing is finding the order of the four chemical letters, A, T, G and C, along the DNA.",
    "description": "DNA is a very long molecule shaped like a twisted ladder. Each rung is a pair of small parts called bases. There are four bases, written as the letters A, T, G and C. The order of the letters carries the instructions a cell uses. One complete set of a being's DNA is called their genome. A human genome has about 300 crore letters. Printed in a book, the letters would fill a row of volumes many metres long. To read a genome means to find the order of all the letters. Scientists call this sequencing.",
@@ -68,7 +68,7 @@
    "concept": "You carry two copies of every such place, so each place gives two numbers",
    "status": "defined",
    "definition": "At each place in the genome a person has two copies, one from the egg cell and one from the sperm cell that began them. The two repeat counts at a place are written as a pair, such as 8 and 11.",
-   "description": "A person's body began when an egg cell and a sperm cell joined. Each brought one copy of the genome. So at every stutter place, you have two copies, and each has a repeat count of its own. One of your copies might say 8 and the other 11. Your result at that place is written as the pair 8, 11. Someone else might have 9, 9 or 7, 12. With about ten possible counts at a place, there are dozens of possible pairs. Each pair is fairly common, though. Many thousands of people share your pair at any one place.",
+   "description": "A person's body began when an egg cell and a sperm cell joined. Each brought one copy of the genome. So at every stutter place, you have two copies, and each has a repeat count of its own. One of your copies might say 8 and the other 11. Your result at that place is written as the pair 8, 11. Someone else might have 9, 9 or 7, 12. With about ten possible counts at a place, there are dozens of possible pairs. Each pair is fairly common, though. Crores of people share your pair at any one place.",
    "examples": [
     "If both copies have the same count, the pair is written with the number twice, such as 9, 9.",
     "A pair that one person in 12 has is shared by more than 60 crore people on Earth. So one place alone cannot identify anyone."
@@ -139,7 +139,7 @@
    "context": "This card explains how DNA profiles reveal biological relatives, with two true histories."
   },
   {
-   "concept": "The first time DNA was used in a crime, it cleared an innocent person",
+   "concept": "The first time DNA was used in a crime case, the result cleared an innocent person",
    "status": "defined",
    "definition": "Forensic science is science used to help find out what happened in a crime or accident. In forensic DNA work, a profile from a trace left at a place is compared with a profile from a person.",
    "description": "The same comparison can be made between a person and a trace. Skin cells, saliva or blood left at a place give a profile. If a person's profile differs from the trace at even one place, the trace is not theirs. In 1986 police near Leicester, in England, were investigating two very serious crimes. A young man of 17 had confessed to one of them. Alec Jeffreys, who had invented DNA fingerprinting two years before, tested the traces. The same person had done both crimes, and the young man was not that person. He was set free. The guilty man was found the next year.",
@@ -262,7 +262,7 @@
    "concept": "A genome does not spell out who a person will be",
    "status": "defined",
    "definition": "Genetic determinism is the mistaken idea that a person's DNA alone fixes their body, abilities and behaviour. Most traits depend on very many places in the genome together with the life a person lives.",
-   "description": "Reading a whole genome can sound like reading a person's future. That idea is false. Take height. More than 12,000 places in the genome each nudge height by a tiny amount. Food, illness and sleep in childhood matter as well. For abilities, likes and character, the link to DNA is weaker still. Life, family, friends, effort and chance all shape a person. DNA also gives no support for sorting people into races. Geneticists find more variety inside any one group of people than between groups. A genome is a list of ingredients that a life then cooks in its own way.",
+   "description": "Reading a whole genome can sound like reading a person's future. That idea is false. Take height. More than 12,000 places in the genome each nudge height by a tiny amount. Food, illness and sleep in childhood matter as well. For abilities, likes and character, the link to DNA is weaker still. Life, family, friends, effort and chance all shape a person. DNA also gives no support for sorting people into races. Geneticists find more variety inside any one group of people than between groups. A genome sets out what a body has to work with. The life that person leads does much of the shaping.",
    "examples": [
     "Identical twins have the same genome. They still differ in fingerprints, in illnesses and often in interests.",
     "In 1972 Richard Lewontin measured variation in blood proteins around the world. About 85 parts in 100 of all human variation was found between individuals within the same local group.",
@@ -274,12 +274,12 @@
      "explanation": "Studies of twins and adopted children show that DNA differences account for a good part of the differences between people in many traits. He argues that genome scores will become useful for understanding each child."
     },
     {
-     "who": "Geneticists and writers such as Richard Lewontin and Kathryn Paige Harden's critics, including Eric Turkheimer",
+     "who": "Geneticists and psychologists such as Richard Lewontin and Eric Turkheimer",
      "explanation": "Such studies describe averages across groups living in one kind of society. They do not say what any one child can do, and the scores predict poorly across different communities. A number read from DNA at birth should never be used to decide a child's schooling or worth."
     }
    ],
    "art": "Two identical twin girls, one holding a cricket bat and one holding a paintbrush, with the same small DNA ladder drawn above each.",
-   "context": "This card states what a genome cannot tell: it does not fix a person's body, abilities, character or group."
+   "context": "This card states what a genome cannot tell: a genome does not fix a person's body, abilities, character or group."
   },
   {
    "concept": "One body can hold more than one genome, which upsets the idea of 'one person, one DNA'",
@@ -404,7 +404,7 @@
    "hint": "Think about which mistake is worse, and how many separate kinds of evidence you would want."
   },
   {
-   "q": "A tigress leaves her DNA on every path, and scientists read it without asking. Is that different from reading a person's DNA without asking?",
+   "q": "A tigress leaves her DNA on every path, and scientists read that DNA without asking. Is that different from reading a person's DNA without asking?",
    "kind": "deep",
    "hint": "Ask what the reading is used for, and who gains or loses by it."
   },
@@ -583,7 +583,7 @@
    "Rakhigarhi 2019: one woman, about 4,500 years ago, and the sentence about present-day South Asian ancestry",
    "Greenland DNA of about 20 lakh years (2022)",
    "Height influenced by more than 12,000 places (Yengo 2022). Lewontin 1972: about 85 in 100",
-   "The names given as holders of the two views on behaviour genetics (Plomin, Turkheimer, Harden)",
+   "The names given as holders of the two views on behaviour genetics (Plomin, Lewontin, Turkheimer)",
    "Lydia Fairchild 2002 and the court-witnessed birth. Marmoset chimerism. Donor DNA in blood after a bone marrow transplant",
    "The 2018 California case and Barbara Rae-Venter's role. Erlich 2018. S. and Marper 2008. India's DNA bill: introduced 2019, withdrawn 2023. Stephen Sedley 2007. Usha Ramanathan's position. Alec Jeffreys's stated views",
    "Agreed: Jonsson 2021 (381 twin pairs, about 5 differences), Taberlet and the first water DNA study of 2008, the zoo air studies, Azizul Haque and Hem Chandra Bose and the later official recognition",

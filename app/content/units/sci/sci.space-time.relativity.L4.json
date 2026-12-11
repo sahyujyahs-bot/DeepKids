@@ -1,0 +1,662 @@
+{
+ "id": "sci.space-time.relativity.L4",
+ "title": "Relativity and time travel: twins who age differently, the clocks behind every phone map, and what wormholes can and cannot promise",
+ "level": 4,
+ "summary": {
+  "text": "A phone shows your place on a map to within a few metres. How does a phone know where it is? In this lesson you find a hidden point on paper using nothing but three travel times, and see what one wrong clock does to the answer. That leads to the satellites whose clocks must be corrected with Einstein's relativity every day. Then you follow relativity to its strangest results: twins who end up with different ages, real travel into the future, and the honest state of ideas about wormholes and travel into the past.",
+  "art": "A sheet of paper with three marked points and three large pencil arcs meeting at one spot, a strip of card with holes used as a compass, and a phone showing a map pin."
+ },
+ "intro": {
+  "hook": "Open a map on a phone and watch the blue dot follow you down the street. Nobody is watching you from above. The phone is only listening. What could a phone hear that tells it where it is?",
+  "text": "The phone hears time signals. Satellites high above send out the exact time, again and again. The phone notes how long each signal took to arrive and turns each time into a distance. That only works if the clocks are right to a few billionths of a second. And clocks on satellites do not tick at the rate of clocks on the ground. Albert Einstein worked out why, long before any satellite flew. Today you will play the phone's part with paper and pencil, and then follow Einstein's idea as far as it goes.",
+  "art": "A child holding a phone with a blue dot on a map, and faint dotted lines rising from the phone to four small satellites."
+ },
+ "outcomes": [
+  "I can state the two starting rules of relativity in plain words.",
+  "I can work through the twin journey with numbers and say which twin is younger and by how much.",
+  "I can explain why the twin puzzle is not a contradiction: only one twin changed from one steady motion to another.",
+  "I can find a hidden point from three travel times, and show what a clock error does to the answer.",
+  "I can say why satellite clocks run fast by about 38 millionths of a second a day, and what would happen if nobody corrected them.",
+  "I can tell apart travel to the future, which has been measured, from travel to the past, which is only an idea.",
+  "I can say what a wormhole is, what it would need, and that none has ever been found."
+ ],
+ "explanations": [
+  {
+   "concept": "Relativity begins from two rules",
+   "status": "defined",
+   "definition": "Rule one: no test done inside a smoothly moving room can show that the room is moving. Rule two: everyone who measures the speed of light in empty space gets the same number.",
+   "description": "Relativity sounds grand, and it rests on two plain rules. The first is old. In a train running smoothly, a dropped coin falls straight to your feet, as it would at home. In 1632 Galileo wrote that no test inside the closed cabin of a smoothly sailing ship can tell you that the ship is moving. The second rule is odd. Light in empty space travels at about 3 lakh kilometres each second, and every measurer gets that same speed. It does not matter how fast the measurer or the lamp is moving. In 1905 Albert Einstein asked what must be true if both rules hold together.",
+   "examples": [
+    "Throw a ball forward inside a moving bus and a person on the road sees the ball's speed plus the bus's speed. Shine a torch forward inside the bus and that person measures the light at the same speed as the people on the bus do.",
+    "You are moving round the Sun at about 30 kilometres each second, and no test in your room shows it."
+   ],
+   "perspectives": [],
+   "one_view": "Both rules have passed every test for more than a century. What they lead to is where the surprises and the arguments lie, and the later cards give those.",
+   "art": "A child dropping a coin in a smooth-running train, the coin falling straight down, and outside the window a lamp whose beam is labelled with the same speed for two watchers.",
+   "context": "This card gives the two starting rules from which all of relativity follows."
+  },
+  {
+   "concept": "From the two rules it follows that a moving clock ticks more slowly, and here is by how much",
+   "status": "defined",
+   "definition": "A clock that moves past you ticks more slowly than your own clock. The effect is tiny at everyday speeds and large near the speed of light.",
+   "description": "If light's speed is the same for everyone, something else has to give, and that something is time. Einstein showed that a clock moving past you must tick more slowly than yours. This is true of every kind of clock, including a heartbeat. How much slower? At the speed of a passenger aeroplane, a clock loses about one billionth of a second each hour. At six-tenths of light's speed, it ticks 8 times for every 10 of yours. At eight-tenths, 6 times for every 10. At 99 and a half hundredths of light's speed, only once for every 10. Those numbers are the tools for the next card.",
+   "examples": [
+    "Speed as a part of light's speed, and ticks for every 10 of yours: six-tenths gives 8, eight-tenths gives 6, and 99.5 hundredths gives 1.",
+    "A fast-moving ruler also measures shorter along its direction of travel, by the same fraction."
+   ],
+   "perspectives": [],
+   "one_view": "These amounts have been confirmed with particles, aeroplanes and satellites, and no measurement disagrees.",
+   "art": "Three identical clocks flying past at different speeds, each with a ticking rate shown as a bar: 8 out of 10, 6 out of 10 and 1 out of 10.",
+   "context": "This card gives the size of the slowing of a moving clock at several speeds, ready for the twin journey."
+  },
+  {
+   "concept": "The twin journey, with numbers",
+   "status": "defined",
+   "definition": "If one twin makes a fast round trip and the other stays at home, the traveller comes back younger than the twin who stayed.",
+   "description": "Picture twins. One stays on the Earth. The other flies to a star 4 light-years away at eight-tenths of light's speed, turns round and flies home. By the Earth's clocks, each leg takes 5 years, because 4 divided by 0.8 is 5. The whole trip takes 10 years. But the traveller's clocks tick 6 times for every 10 of the Earth's. So the traveller's body, watch and thoughts all pass through only 6 years. At the reunion, the twin who stayed is 10 years older. The twin who travelled is 6 years older. They were born on the same day, and they are no longer the same age.",
+   "examples": [
+    "For the traveller, the distance to the star is also shorter: 2.4 light-years. At eight-tenths of light's speed that takes 3 years each way, which agrees with the 6 years on the traveller's watch.",
+    "No spacecraft can travel anything like this fast today. The fastest have reached less than one-thousandth of light's speed."
+   ],
+   "perspectives": [],
+   "one_view": "The result follows from the measured slowing of moving clocks, and round-trip tests with real clocks agree with it.",
+   "art": "Two children at a launch pad, then two panels ten years later: one twin grown ten years older at home, the other stepping from a ship six years older.",
+   "context": "This card works through the famous twin journey with one set of numbers."
+  },
+  {
+   "concept": "Why the twin journey is called a paradox",
+   "status": "defined",
+   "definition": "A paradox is a line of reasoning that seems sound and ends in a contradiction. The twin paradox asks why the traveller could not equally say that the Earth moved away and came back.",
+   "description": "Here is the puzzle. Motion is relative. From the ship, the traveller sees the Earth rush away and later rush back. So the traveller could say: I stayed still, the Earth did the moving, and the Earth's clocks ran slow. Then the stay-at-home twin should be the younger one. Both cannot be younger. When they stand side by side there is one answer. So who is right? The French physicist Paul Langevin put the puzzle this way in 1911, with a traveller in a fast projectile. It bothered people for years. The puzzle has an answer, and it comes from looking closely at what each twin did.",
+   "examples": [
+    "During each straight leg of the trip, it is true that each twin measures the other's clock running slow.",
+    "Langevin's traveller spent 2 years away by the ship's clock and came home to an Earth 200 years older."
+   ],
+   "perspectives": [],
+   "one_view": "That the puzzle arises from the first rule of relativity is agreed. The next cards give its solution and the different ways of explaining it.",
+   "art": "Two speech bubbles facing each other, one from a rocket and one from the Earth, each saying 'You moved, so your clock ran slow.'",
+   "context": "This card states exactly what the puzzle is, before solving it."
+  },
+  {
+   "concept": "The answer: the twins did not do the same thing, and counting flashes shows it",
+   "status": "defined",
+   "definition": "The stay-at-home twin kept to one steady motion throughout. The traveller used two different steady motions, out and back, joined by a turn-round that the traveller could feel.",
+   "description": "Rule one says steady motion cannot be felt. A turn-round can. The traveller is pressed into the seat when the ship slows, turns and speeds back. The stay-at-home twin feels nothing. So the two are not in matching situations, and there is no contradiction. You can check by counting. Let each twin flash a light once a year. On the way out, the traveller receives a home flash only once every 3 years, and gets 1. On the way back the flashes arrive 3 a year, and the traveller gets 9. That is 10 home flashes in 6 years of travel. Nobody sees anything run backwards.",
+   "examples": [
+    "The stay-at-home twin sees the traveller's flashes arrive once every 3 years for the first 9 years, which makes 3 flashes. In the last year 3 more arrive. That makes 6 flashes in 10 years.",
+    "Both twins count the same totals: 10 flashes sent from home and 6 sent from the ship."
+   ],
+   "perspectives": [],
+   "one_view": "This counting is ordinary bookkeeping with the measured rules of light and motion, and both twins agree on the totals.",
+   "art": "A chart with time going up the page: a straight upright line for the home twin and a bent line out and back for the traveller, with yearly light flashes drawn as slanted lines between them.",
+   "context": "This card solves the twin puzzle by showing that only one twin turned round, and checks the ages by counting yearly flashes."
+  },
+  {
+   "concept": "What really makes the traveller younger? Three ways of saying it",
+   "status": "debated",
+   "definition": "Physicists agree on the twins' ages. They explain the cause in different ways, and one question underneath is still open.",
+   "description": "Everyone who does the sums gets 10 years and 6 years. But what is the reason, in plain words? Some say it is the turn-round, which only the traveller makes. Others say the turn is just a corner, and what matters is the whole route. In this view each twin draws a path through space and time together. The paths start and end together and have different lengths in time, as two roads between the same towns have different lengths in kilometres. There is a twist. Between two meetings, the straight path through space and time is the one with the most time on its clock.",
+   "examples": [
+    "A map shows the same thing with distance. A straight road from Madurai to Chennai is shorter than a road that bends through Coimbatore, and nobody asks which corner added the extra kilometres.",
+    "A traveller who makes three small trips with many turns can age more than one who makes a single long fast trip with one turn. The number of turns does not decide the answer."
+   ],
+   "perspectives": [
+    {
+     "who": "Many textbooks, following Paul Langevin and Max von Laue, about 1911",
+     "explanation": "The traveller changes from one steady motion to another and the stay-at-home twin does not. That change breaks the sameness between them and settles who is younger."
+    },
+    {
+     "who": "Hermann Minkowski's geometry of space and time, 1908, as used by most physicists now",
+     "explanation": "Each clock measures the length in time of its own path. Two different paths between the same two meetings have different lengths. No force or special moment is needed to explain it."
+    },
+    {
+     "who": "Ernst Mach, in 1883, and physicists who follow his question",
+     "explanation": "The traveller turns round compared with what? If the universe held only the two twins and nothing else, would it still mean anything to say one of them turned? Nobody has a tested answer."
+    }
+   ],
+   "art": "Two routes between the same two dots on a chart of space against time, one straight and one bent, each with a clock showing a different total.",
+   "context": "This card gives the main ways physicists explain the twins' different ages, and the open question beneath them."
+  },
+  {
+   "concept": "Speed alone does it: particles whirled in a ring at CERN",
+   "status": "defined",
+   "definition": "A muon is a short-lived particle. At rest a muon lasts about 2.2 millionths of a second on average before changing into other particles.",
+   "description": "Is it the hard turning that slows a traveller's clock, or just the speed? An experiment answered this. In 1977, at the CERN laboratory in Europe, a team led by John Bailey sent muons round a ring 14 metres across at 99.94 hundredths of light's speed. Muons are natural clocks, because they last a fixed time on average. The circling muons were turning extremely hard, far harder than anything a person could survive. If turning itself slowed time, their lives would show an extra change. They did not. The muons lasted 29 times longer than muons at rest, exactly the amount their speed alone predicts.",
+   "examples": [
+    "A muon at rest lasts about 2.2 millionths of a second. In the ring the muons lasted about 64 millionths of a second.",
+    "The measured stretch matched the prediction to within about 1 part in 1,000."
+   ],
+   "perspectives": [],
+   "one_view": "This is a direct measurement, repeated since with greater accuracy.",
+   "art": "A ring-shaped machine seen from above with tiny particles circling inside it, and two small clocks: a still one showing a short life and a circling one showing a life 29 times as long.",
+   "context": "This card reports the experiment showing that speed, and not the force of turning, sets how slowly a moving clock ticks."
+  },
+  {
+   "concept": "Real space travellers have come home a little younger",
+   "status": "defined",
+   "definition": "An astronaut on the International Space Station ages more slowly than people on the ground, by about one-hundredth of a second for each year spent there.",
+   "description": "The twin journey has been made in a small way. The International Space Station circles the Earth at about 28,000 kilometres per hour, about 400 kilometres up. At that speed its clocks tick slightly slow. Sunita Williams has spent 608 days in space over three missions. She is about 15 thousandths of a second younger than she would have been on the ground. The American astronaut Scott Kelly has an identical twin, Mark, who is also an astronaut. Scott was born 6 minutes after Mark. After Scott's 340 days on the station, ending in 2016, the gap between them had grown by a few thousandths of a second.",
+   "examples": [
+    "Shubhanshu Shukla of India spent 18 days on the station in 2025 and came back younger by less than one-thousandth of a second.",
+    "The Russian cosmonaut Gennady Padalka spent 878 days in space over five missions, about one-fiftieth of a second of travel into the future."
+   ],
+   "perspectives": [],
+   "one_view": "These amounts are calculated from the station's measured speed and height using effects confirmed by clocks. The differences are too small to see in a body.",
+   "art": "The space station above the Earth, with an astronaut at a window and a wristwatch drawn large, its second hand a hair behind an identical watch on the ground.",
+   "context": "This card gives real cases of the twin effect among astronauts, with the true, tiny sizes."
+  },
+  {
+   "concept": "Height matters too: a clock higher up ticks faster",
+   "status": "defined",
+   "definition": "A clock farther from a large mass such as the Earth ticks faster than a clock nearer to it.",
+   "description": "Speed is one thing that changes a clock's rate. Height is the other. In 1915 Einstein extended relativity to include gravity. One result is that a clock deep in the Earth's gravity ticks more slowly than a clock higher up. In 2020 Hidetoshi Katori's team in Japan put one very exact clock at the foot of the Tokyo Skytree tower and another 450 metres up. The upper clock ran ahead by about 4 billionths of a second each day, as predicted. For the space station, the speed effect is the bigger one. For satellites that fly much higher, the height effect wins.",
+   "examples": [
+    "A person who lives on the tenth floor ages faster than a person on the ground floor, by less than a millionth of a second in a whole lifetime.",
+    "For a satellite about 3,200 kilometres up, the speed effect and the height effect cancel, and its clock keeps step with clocks on the ground."
+   ],
+   "perspectives": [],
+   "one_view": "The effect of height on clocks has been measured many times, over heights from a millimetre to thousands of kilometres.",
+   "art": "A tall tower with one clock at its foot and one at its top, the top clock's hand drawn a tiny step ahead.",
+   "context": "This card adds the second cause of clock differences, height in gravity, which is needed to understand satellite clocks."
+  },
+  {
+   "concept": "How a phone finds its place: it turns times into distances",
+   "status": "defined",
+   "definition": "Satellite navigation works by timing radio signals from several satellites. Each travel time, multiplied by the speed of light, gives the distance to that satellite.",
+   "description": "About 30 navigation satellites circle the Earth, about 20,000 kilometres up. Each carries atomic clocks and keeps broadcasting its position and the exact time. A radio signal is a kind of light, so it travels at light's speed. Your phone notes when a signal arrives and compares that with the time stamped on it. The difference is the travel time, about 7 hundredths of a second. Travel time multiplied by light's speed is the distance. One distance puts the phone somewhere on a huge sphere round that satellite. Several spheres cross at one point. Light covers about 30 centimetres in one billionth of a second, so every billionth counts.",
+   "examples": [
+    "A phone uses at least four satellites: three numbers for its place and one more to correct its own cheap clock.",
+    "A clock error of one millionth of a second would put the map pin wrong by about 300 metres."
+   ],
+   "perspectives": [],
+   "one_view": "This is how the system is built, and it is documented by the engineers who run it.",
+   "art": "Four satellites above a curved Earth, each with a clock face, and dotted lines of different lengths running down to one phone.",
+   "context": "This card explains how satellite navigation turns signal travel times into a position."
+  },
+  {
+   "concept": "Navigation satellite clocks run fast by 38 millionths of a second a day, and relativity predicts exactly that",
+   "status": "defined",
+   "definition": "Because of their speed, navigation satellite clocks lose about 7 millionths of a second a day. Because of their height, they gain about 45. The net gain is about 38.",
+   "description": "A navigation satellite moves at about 14,000 kilometres per hour, so its clock ticks slow by about 7 millionths of a second each day. It is also 20,000 kilometres up, where gravity is weaker, so its clock ticks fast by about 45 millionths a day. Together the clock gains about 38 millionths of a second every day. That sounds like nothing. But light travels about 11 kilometres in 38 millionths of a second. Left alone, the timing would drift by 11 kilometres' worth every day. So engineers build the correction in. Each clock is set to tick a little slow on the ground, so that once in its path above the Earth it ticks at the right rate.",
+   "examples": [
+    "The factory setting slows each clock by about 4 and a half parts in 1,000 crore.",
+    "45 minus 7 is 38. Multiply 38 millionths of a second by 3 lakh kilometres per second and you get about 11 kilometres."
+   ],
+   "perspectives": [],
+   "one_view": "The numbers are measured on working satellites every day and match Einstein's predictions.",
+   "art": "A satellite with two arrows on its clock, a small one marked 'speed: 7 slow' and a larger one marked 'height: 45 fast', and a sum showing 38.",
+   "context": "This card gives the two relativity effects on navigation satellite clocks and how engineers correct for them."
+  },
+  {
+   "concept": "In 1977 engineers tested relativity in orbit before trusting it",
+   "status": "defined",
+   "definition": "The first navigation test satellite carried a switch so that the relativity correction could be left off at first, and turned on only if the clock really ran fast.",
+   "description": "When the first test satellite for satellite navigation was being built, some engineers doubted that Einstein's effects would matter. So a switch was added. The satellite, called NTS-2, was launched in June 1977 with its clock uncorrected. For about 20 days the team compared it with clocks on the ground. The satellite clock ran fast by about 442 parts in a million million. Relativity had predicted about 446. The switch was turned on. The system also needs to know the Earth's exact shape, which is slightly squashed and lumpy. The mathematician Gladys West, working for the United States Navy, built the computer models of that shape.",
+   "examples": [
+    "The measured rate and the predicted rate agreed to within about 1 part in 100.",
+    "Gladys West's part went almost unknown until 2018, when she was honoured for it at the age of 87."
+   ],
+   "perspectives": [],
+   "one_view": "The test and its result are recorded by the engineers who ran it, including the physicist Neil Ashby.",
+   "art": "A 1970s control room with a large switch labelled 'relativity correction: off / on', a satellite on a screen, and a woman at a desk with printouts of the Earth's lumpy shape.",
+   "context": "This card tells how the relativity correction was checked in orbit, and credits Gladys West."
+  },
+  {
+   "concept": "NavIC: India's own navigation satellites, and why their clocks are their heart",
+   "status": "defined",
+   "definition": "NavIC is India's satellite navigation system, built by the Indian Space Research Organisation. It covers India and about 1,500 kilometres around.",
+   "description": "India runs its own navigation system, called NavIC. Its satellites sit much higher than the worldwide ones, about 36,000 kilometres up, and stay over the Indian region. Each carries atomic clocks that use the element rubidium, and each needs its own relativity correction. The clocks matter more than anything else on board. In 2016 and 2017 all three clocks on the first satellite stopped working, and that satellite could no longer be used for finding positions. A newer satellite, launched in 2023, carries a rubidium clock designed and built in India, at the Space Applications Centre in Ahmedabad.",
+   "examples": [
+    "Fishing boats along India's coasts use NavIC receivers that also warn them of cyclones and of the sea border.",
+    "Many newer phones sold in India can use NavIC signals along with the worldwide systems."
+   ],
+   "perspectives": [],
+   "one_view": "These are facts published by the Indian Space Research Organisation.",
+   "art": "A map of India and the seas around it under a ring of satellites, with a fishing boat holding a small receiver.",
+   "context": "This card describes India's navigation satellites and shows why a working clock is the part that matters most."
+  },
+  {
+   "concept": "Relativity is inside ordinary things: the colour of gold",
+   "status": "defined",
+   "definition": "In heavy atoms such as gold, the innermost electrons move at more than half the speed of light, and relativity changes how the atom takes in light.",
+   "description": "Relativity is not only for satellites. Look at a gold bangle. Most metals are silvery, because they reflect every colour of light about equally. Gold takes in some blue light and reflects the rest, which is why it looks yellow. Chemists can calculate why. A gold atom has a heavy centre with a strong electric charge, and the electrons nearest to it move at more than half of light's speed. At that speed relativity shifts the energies of the electrons. Work the sums without relativity and gold comes out silvery. The same effect helps to explain why mercury is a liquid at room temperature.",
+   "examples": [
+    "Silver sits just above gold in the table of elements. Its atoms are lighter, the effect is weaker, and silver stays silvery.",
+    "The Finnish chemist Pekka Pyykkö did much of the work showing how relativity shapes the chemistry of heavy elements."
+   ],
+   "perspectives": [],
+   "one_view": "Calculations with and without relativity have been compared with measurements, and only the ones with relativity match.",
+   "art": "A gold bangle and a silver anklet side by side, with a zoom into a gold atom showing an inner electron racing round the centre.",
+   "context": "This card shows relativity at work in something found in many homes."
+  },
+  {
+   "concept": "Travel to the future is real, and the cost in energy is enormous",
+   "status": "defined",
+   "definition": "Moving very fast, or staying deep in strong gravity, carries a traveller into the future of those left behind. There is no return ticket.",
+   "description": "The twin journey is a kind of time travel. The traveller lived 6 years and arrived 10 years on. Go faster and the jump grows. At 99.5 hundredths of light's speed, one year on board is 10 years at home. Nothing in physics forbids this, and astronauts do it by thousandths of a second. The trouble is energy. To push a craft with the mass of a small car to eight-tenths of light's speed would take about one-tenth of all the energy that people on Earth use in a year. And the trip goes one way. Getting back to the past is a different question altogether.",
+   "examples": [
+    "The fastest spacecraft so far, the Parker Solar Probe, has reached about 190 kilometres each second near the Sun. That is less than one-thousandth of light's speed.",
+    "Many old stories tell of someone who returns after a short absence to find that ages have passed. Relativity says such a jump forward is possible in principle. It gives no support to the details of any story."
+   ],
+   "perspectives": [],
+   "one_view": "That fast travel carries clocks into the future is measured. The energy needed follows from the same tested physics.",
+   "art": "A small spacecraft beside a huge stack of energy blocks labelled 'one-tenth of a year of the world's energy', with a one-way arrow marked 'future'.",
+   "context": "This card says plainly that travel to the future is real, and gives the size of the practical barrier."
+  },
+  {
+   "concept": "Travel to the past runs into trouble with cause and effect",
+   "status": "idea",
+   "definition": "A cause comes before its effect. Travel to the past would let an effect go back and change its own cause.",
+   "description": "Why is the past harder? Because of what would follow. Suppose a traveller went back one hour and hid the key of the time machine. Then the traveller could not have set out. But then nobody hid the key, so the traveller did set out. The story has no consistent ending. Puzzles like this are called paradoxes of time travel. The twin puzzle dissolved when the details were worked out. These do not dissolve so easily. They do not prove that travel to the past is impossible. They show that if it were possible, something we take for granted about cause and effect would have to change.",
+   "examples": [
+    "A message sent faster than light could, for some moving observers, arrive before it was sent. This is one reason physicists think nothing carries a message faster than light.",
+    "Looking at the past is easy and happens all the time. You see the Sun as it was about 8 minutes ago."
+   ],
+   "perspectives": [
+    {
+     "who": "Most physicists",
+     "explanation": "The paradoxes are a strong hint that nature does not allow travel to the past, though no law yet proved forbids it."
+    },
+    {
+     "who": "Philosophers such as David Lewis, in 1976",
+     "explanation": "A journey to the past need not be contradictory, as long as the traveller does only what was always part of the past. The traveller simply fails to hide the key, for some ordinary reason."
+    }
+   ],
+   "art": "A looping arrow that leaves a clock, curls back and points at its own starting point, with a small key lying at the join.",
+   "context": "This card explains why travel to the past raises problems that travel to the future does not."
+  },
+  {
+   "concept": "Three proposed ways out of the paradoxes, and no agreement",
+   "status": "debated",
+   "definition": "Physicists have proposed that only self-consistent histories can happen, that a traveller arrives in a different branch of the world, or that nature blocks time machines from forming at all.",
+   "description": "Scientists who take the question seriously have offered three answers. The Russian physicist Igor Novikov proposed in the 1980s that only stories with no contradiction can ever happen. In 1991 Kip Thorne and his students tested this on paper with a billiard ball sent into the past to knock its earlier self off course. They always found a consistent path, in which the ball is only nudged. The same year David Deutsch suggested that the traveller arrives in another branch of the world, so the traveller's own past is untouched. In 1992 Stephen Hawking guessed that the laws of physics always stop a time machine from forming.",
+   "examples": [
+    "On 28 June 2009 Stephen Hawking held a party for time travellers at Cambridge. He sent out the invitations only afterwards. Nobody came.",
+    "Hawking called his guess the chronology protection conjecture, and joked that it keeps the world safe for historians."
+   ],
+   "perspectives": [
+    {
+     "who": "Igor Novikov, with Kip Thorne's group, in the 1980s and 1991",
+     "explanation": "The laws of physics allow only histories that fit together. A traveller to the past cannot change it, because whatever the traveller does there was always part of it."
+    },
+    {
+     "who": "David Deutsch, in 1991",
+     "explanation": "If the world has many branches, as one reading of quantum physics says, a traveller to the past lands in a different branch. No contradiction arises, and the traveller cannot return to the branch they left."
+    },
+    {
+     "who": "Stephen Hawking, in 1992",
+     "explanation": "Whenever a time machine is about to form, effects of quantum physics pile up and destroy it. He could not prove this, and it would need a theory of quantum gravity to settle."
+    }
+   ],
+   "art": "Three small panels: a billiard ball nudging its earlier self, a path splitting into two branches, and a doorway marked 'past' with a barrier across it.",
+   "context": "This card sets out the three main scientific proposals for what would happen to cause and effect if travel to the past were possible."
+  },
+  {
+   "concept": "Einstein's own equations have solutions with loops in time",
+   "status": "idea",
+   "definition": "A closed loop in time is a path through space and time that returns to its own starting moment. Some mathematical solutions of Einstein's equations contain such loops.",
+   "description": "Does relativity itself allow a path into the past? In 1949 the logician Kurt Gödel, a close friend of Einstein, found a surprise. He solved Einstein's equations for a universe that rotates as a whole. In that universe, a traveller who went far enough round could return to their own past. Gödel presented it for Einstein's seventieth birthday, and Einstein admitted that it troubled him. Our universe does not rotate in that way, as far as the best measurements can tell. So Gödel's universe is not ours. But it showed that the equations alone do not forbid loops in time. Something else must, if anything does.",
+   "examples": [
+    "In 1974 Frank Tipler showed that a very dense cylinder spinning fast enough would make loops in time, but only if it were endlessly long.",
+    "Measurements of the oldest light in the sky show no sign that the universe as a whole is rotating."
+   ],
+   "perspectives": [
+    {
+     "who": "Kurt Gödel, in 1949",
+     "explanation": "If loops in time are possible in some universe that obeys the laws, then the flow of time may not be a basic feature of the world."
+    },
+    {
+     "who": "Most cosmologists",
+     "explanation": "A solution on paper is not a description of the real universe. Solutions with time loops need conditions, such as overall rotation or endless cylinders, that are not found in nature."
+    }
+   ],
+   "art": "A universe drawn as a slowly turning disc, with a traveller's path spiralling outward and curving back to meet its own start.",
+   "context": "This card tells how Gödel found that Einstein's equations, by themselves, allow paths into the past."
+  },
+  {
+   "concept": "Wormholes: a shortcut through space that the equations allow and nobody has seen",
+   "status": "idea",
+   "definition": "A wormhole is a possible tunnel joining two distant places in space and time. It is a solution of Einstein's equations. No wormhole has ever been observed.",
+   "description": "Fold a sheet of paper so that two far corners touch, and push a pencil through both. The pencil hole is a shortcut. In 1935 Einstein and Nathan Rosen found that the equations of gravity allow something like it, a bridge between two regions of space. John Wheeler named it a wormhole in 1957. But in 1962 he and Robert Fuller showed that such a bridge pinches shut too fast for even light to get through. In 1988 Kip Thorne and Michael Morris worked out what could hold one open. It needs a material with negative energy, which pushes space apart. Nobody knows if enough of it can exist.",
+   "examples": [
+    "Thorne took up the problem because the astronomer Carl Sagan asked him for a scientifically honest way for the heroine of his novel Contact to cross the galaxy.",
+    "A tiny amount of negative energy is real. In 1948 Hendrik Casimir predicted that two metal plates held very close together in empty space would be pushed together, and in 1997 Steve Lamoreaux measured it. The amount is far too small to hold open a tunnel."
+   ],
+   "perspectives": [
+    {
+     "who": "Kip Thorne and Michael Morris, in 1988",
+     "explanation": "The laws as we know them do not clearly forbid a wormhole that can be crossed. It is worth working out exactly what one would need, because that tests the laws themselves."
+    },
+    {
+     "who": "Physicists such as Matt Visser who have studied the energy needed",
+     "explanation": "A wormhole wide enough for a person would need negative energy in amounts comparable to the mass of a planet or more. Nothing suggests nature can supply that."
+    }
+   ],
+   "art": "A sheet of space folded over, with a short tunnel joining two far-apart points, and a long dotted line showing the ordinary route round the fold.",
+   "context": "This card says what a wormhole is, what it would require, and that it remains an idea on paper."
+  },
+  {
+   "concept": "A wormhole plus the twin effect would make a time machine, on paper",
+   "status": "idea",
+   "definition": "If one mouth of a wormhole were taken on a fast round trip, its clock would fall behind the other mouth's clock. Stepping through would then be a step between two different times.",
+   "description": "Here the lesson's ideas join up. A wormhole has two mouths. Suppose one mouth stays at home and the other is carried off on a fast trip and brought back, like the travelling twin. The travelling mouth's clock now reads earlier than the home mouth's. But through the tunnel the two mouths are still side by side. So someone who steps into the home mouth comes out of the other at an earlier time. Kip Thorne, Michael Morris and Ulvi Yurtsever published this in 1988. It has a strict limit. Nobody could travel back to a time before the machine was first made.",
+   "examples": [
+    "If such a machine were first switched on in the year 3000, a traveller could never use it to visit the year 2025.",
+    "This limit is one possible reason, among several, why no visitors from the future are seen. The simplest reason is still that travel to the past cannot be done."
+   ],
+   "perspectives": [
+    {
+     "who": "Kip Thorne and colleagues, in 1988",
+     "explanation": "This is a thought experiment to push the laws of physics to their edge. Whether an advanced civilisation could ever build it is unknown."
+    },
+    {
+     "who": "Stephen Hawking and others, since 1992",
+     "explanation": "Just as the two mouths become a time machine, energy would circulate through the tunnel again and again, grow without limit and probably destroy it."
+    }
+   ],
+   "art": "Two tunnel mouths, one beside a house with a clock reading noon, one returning on a spacecraft with a clock reading ten o'clock, joined by a short tunnel.",
+   "context": "This card shows how the twin effect and a wormhole together would give a path into the past, and why that is still speculation."
+  },
+  {
+   "concept": "Where relativity stops, and what nobody yet knows about time, space and gravity",
+   "status": "idea",
+   "definition": "A singularity is a place where Einstein's equations give endless values and stop making sense. Relativity predicts singularities, which means the theory marks its own limit.",
+   "description": "Relativity has passed every test put to it. It also tells us where it must fail. In 1955 Amal Kumar Raychaudhuri, a college teacher in Kolkata, published an equation showing how gravity makes paths of matter crowd together. In 1965 Roger Penrose used it to prove that inside a black hole, Einstein's equations run into a point where they break down. A full answer needs a theory that joins gravity with quantum physics, and that does not exist yet. Until it does, nobody can say for certain whether wormholes or time loops are possible. Science uses the words time, space and gravity every day and has no final definition of any of them.",
+   "examples": [
+    "Raychaudhuri worked almost alone and his paper waited more than a year to be printed. His equation is now in every advanced textbook on gravity.",
+    "Roger Penrose received the Nobel Prize in Physics in 2020 for this proof."
+   ],
+   "perspectives": [
+    {
+     "who": "Researchers on quantum gravity, such as Abhay Ashtekar",
+     "explanation": "Singularities are signs of an unfinished theory. When gravity and quantum physics are joined, the breakdown should be replaced by something that can be calculated."
+    },
+    {
+     "who": "Other physicists, such as Roger Penrose",
+     "explanation": "Singularities may be real limits where space and time themselves end. A deeper theory would have to explain time and space, and not assume them."
+    }
+   ],
+   "art": "A chalkboard with an equation trailing off into a smudge at one point, and a question mark over the smudge, in a small Kolkata classroom.",
+   "context": "This card credits Raychaudhuri, shows that relativity predicts its own limit, and says plainly what science cannot yet define."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "A launch mistake became one of the best tests of relativity.",
+   "evidence": "In 2014 two European navigation satellites were put by mistake into stretched, oval paths, rising and falling by about 8,500 kilometres twice a day. Their clocks sped up and slowed down with height. In 2018 two teams, led by Pacôme Delva and Sven Herrmann, reported that the changes matched Einstein's prediction about five times more closely than the best earlier test, a rocket flight of 1976."
+  },
+  {
+   "text": "Black holes ring like struck bells when disturbed, as an Indian physicist predicted in 1970.",
+   "evidence": "C. V. Vishveshwara calculated in 1970 that a disturbed black hole would give off waves that fade in a set pattern. In 2015 the LIGO detectors in the United States caught gravitational waves from two black holes merging, and the fading end of the signal had that pattern."
+  },
+  {
+   "text": "The metre is defined by a time.",
+   "evidence": "Since 1983 the metre has been defined as the distance light travels in empty space in one part in 299,792,458 of a second. Every national standards laboratory, including India's National Physical Laboratory, uses this definition."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Travel to the past is possible, provided the history stays consistent.",
+   "who": "Igor Novikov, Kip Thorne and colleagues, in the 1980s and 1990s",
+   "for": "Einstein's equations have solutions with loops in time. Every case worked out on paper, such as the billiard ball meeting its earlier self, has at least one consistent path.",
+   "against": "Every known route needs something not found in nature: a rotating universe, an endless cylinder or large amounts of negative energy. Stephen Hawking argued that quantum effects would destroy any time machine as it formed.",
+   "status": "minority",
+   "context": "A small number of respected physicists keep this open as a way to test the laws. Most expect the answer to be no."
+  },
+  {
+   "claim": "Wormholes that can be crossed exist somewhere in the universe.",
+   "who": "Some theorists, including Juan Maldacena and colleagues in work since 2017",
+   "for": "The equations permit them, and recent calculations found wormhole solutions that need no unknown kind of matter, only known quantum effects. Astronomers have proposed ways a wormhole might look different from a black hole.",
+   "against": "No observation has shown one. The solutions found so far would be slower to cross than the ordinary route outside, or far too small. A search of telescope data has turned up only black holes.",
+   "status": "debated",
+   "context": "Active research with real mathematics behind it and no evidence from the sky yet."
+  },
+  {
+   "claim": "The satellite navigation system would work even without relativity corrections, because a shared clock error cancels out.",
+   "who": "Some engineers and critics, in discussions since the 1990s",
+   "for": "A receiver already solves for one unknown clock error using a fourth satellite. An error that is the same in every satellite clock would be absorbed there, so positions might stay accurate for longer than the figure of 11 kilometres a day suggests.",
+   "against": "The physicist Neil Ashby and the system's designers answer that the satellites differ in height and speed, their paths are not perfect circles, and the system also supplies exact time to the world. Without the corrections the satellite clocks, the ground clocks and the predicted paths would drift apart and the system could not be kept together.",
+   "status": "debated",
+   "context": "The clock drift is measured and agreed. How quickly the map pin itself would go wrong is argued over, and this is flagged honestly."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Twins born 6 minutes apart are now years apart in age. Which of them is the elder?",
+   "kind": "deep",
+   "hint": "Decide what 'age' counts: days on a calendar, or time lived through by a body."
+  },
+  {
+   "q": "If the universe held only two twins and nothing else, would it mean anything to say that one of them turned round?",
+   "kind": "deep",
+   "hint": "Ask what you compare a turn with. Then take that thing away."
+  },
+  {
+   "q": "Your phone finds where you are by measuring when. Are 'where' and 'when' two things or one?",
+   "kind": "deep",
+   "hint": "Look at how the metre is defined, and at what your three circles were made from."
+  },
+  {
+   "q": "You see the Sun as it was 8 minutes ago and a friend across the room as she was a few billionths of a second ago. Do you ever see the present?",
+   "kind": "deep",
+   "hint": "Try to name one thing you sense with no delay at all."
+  },
+  {
+   "q": "If you could travel 100 years into the future but never return, would you go? What would you be leaving, and what would be leaving you?",
+   "kind": "big",
+   "hint": "Think about who and what makes your present yours."
+  },
+  {
+   "q": "If the past could be visited but never changed, would a traveller there be free to choose anything?",
+   "kind": "big",
+   "hint": "Compare the traveller with yourself today. Is your own past fixed, and are you free?"
+  },
+  {
+   "q": "Gödel found a universe on paper where time loops back. Does something that is allowed by the equations have to exist somewhere?",
+   "kind": "deep",
+   "hint": "Think of things that are allowed and do not happen, such as a coin landing heads a thousand times in a row."
+  },
+  {
+   "q": "Engineers in 1977 added a switch because they were not sure Einstein was right. When is doubt about a famous idea good science, and when is it stubbornness?",
+   "kind": "big",
+   "hint": "Notice what they did with their doubt, and what they did when the result came in."
+  },
+  {
+   "q": "Is it worth scientists' time to study wormholes if none may exist?",
+   "kind": "big",
+   "hint": "Find one thing in this lesson that was learned by asking an 'impossible' question seriously."
+  }
+ ],
+ "story": {
+  "title": "Two Curry-Leaf Trees",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in a future that does not exist. No spacecraft can travel at eight-tenths of light's speed, and nobody knows how to build one. The people, the ship and the spaceport are imagined. What is real: the numbers. On a round trip to a star 4 light-years away at eight-tenths of light's speed, 10 years pass at home and 6 on board, and the traveller measures the distance as 2.4 light-years. Every clock on board, including every living body, keeps the ship's time.",
+  "text": [
+   "On the morning the Vaigai left, the twins were nine years old. Kayal was staying. Nila was going, with forty others, to look at a planet of a star four light-years away.",
+   "Their teacher, Shanthi miss, came to the spaceport with a paper bag. Inside were two curry-leaf seedlings, each as long as a finger, grown from the seeds of the one tree in the school yard. 'One each,' she said. 'Same seeds, same soil, same size pot. Water them the same. When you meet again, bring them.'",
+   "Kayal planted hers by the kitchen door in Thoothukudi. Every year on their birthday she stood beside the tree and made a pencil mark on the door frame. At ten the tree reached her knee. At thirteen, her shoulder. At sixteen the top leaves were above the door, and the neighbours came for sprigs. At nineteen Kayal had to tilt her head back to see the crown.",
+   "That was the year the Vaigai came home.",
+   "Kayal waited at the gate with half the town. People came down the ramp. Then a girl came, thin and quick, hugging a pot against her chest. In the pot was a curry-leaf tree that reached her shoulder.",
+   "The girl was fifteen.",
+   "They held each other for a long time. Then they stood back and looked, and both laughed, because one of them had to look up.",
+   "'You took ten years,' said Kayal.",
+   "'Six,' said Nila. 'I counted every one. Six birthdays. Three out and three back.'",
+   "'Ten. I have the door frame to prove it.'",
+   "'And it was not four light-years either,' said Nila. 'We measured. Two point four.'",
+   "'It is four. Every book says four.'",
+   "They were not really quarrelling. They had both known what would happen, in numbers, since they were nine. Knowing in numbers turned out to be different from standing next to a sister who had been your exact size.",
+   "The trouble started at the registrar's desk. The registrar had the twins' birth record on her screen. 'Born the same day, six minutes apart. Kayal first. Both are nineteen. Sign here.'",
+   "'She is not nineteen,' said the ship's doctor, who had come along with Nila's papers. 'I have measured her bones every year. She has lived fifteen years and not one day more. If you write nineteen, you are saying she lived four years that she never had.'",
+   "'The calendar says nineteen.'",
+   "'Whose calendar?' said the doctor. 'We had one on the ship. A perfectly good one.'",
+   "The registrar looked at Shanthi miss, who was quite old now and had come to see her seedlings. 'You were their teacher. Which is it?'",
+   "Shanthi miss did not answer. She walked to the two trees. Kayal's had been brought on a cart. It stood taller than anyone in the room. Nila's stood on the desk in its pot.",
+   "'Same seeds,' said Shanthi miss. 'Same soil and same water. A tree cannot be told how old to be. This one grew for ten years. That one grew for six. Neither tree made a mistake.' She touched a leaf on each. 'I asked you to bring them because I knew people would argue. The trees do not have to argue.'",
+   "Nila looked from her tree to her sister's. 'So nobody's time was the wrong one.'",
+   "'There were two journeys from that morning to this one,' said Shanthi miss. 'Yours was shorter in time. That is all.'",
+   "The registrar sighed and added a new line to her form. She did not seem pleased about it.",
+   "That evening Kayal picked leaves from both trees for the rasam, a handful from each. In the pot nobody could have said which was which.",
+   "'I am still the elder,' said Kayal. 'By six minutes.'",
+   "'By four years and six minutes,' said Nila. 'I have decided to enjoy it.'"
+  ],
+  "epiphany": "Each living being keeps the time of their own path. Two trees from the same seeds grew for ten years and for six, and neither was wrong. 'How old are you?' has a hidden second half: along which journey?",
+  "ask": [
+   "The registrar says nineteen and the doctor says fifteen. What would you write on the form, and why?",
+   "Shanthi miss says a tree cannot be told how old to be. What does a tree's size measure that a calendar does not?",
+   "Kayal says the star is 4 light-years away and Nila says 2.4. Each measured carefully. Can both be right?"
+  ],
+  "art": [
+   "Two nine-year-old twin girls at a spaceport gate, each holding a small pot with a finger-length seedling, and an older woman teacher between them.",
+   "A kitchen door frame with ten pencil marks climbing it and a tall curry-leaf tree beside the door.",
+   "A desk with a registrar's screen, a small curry-leaf tree in a pot on the desk and a much taller one beside it on a cart, with a nineteen-year-old and a fifteen-year-old twin looking at them."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For decades after 1905, many engineers thought of relativity as a theory about things moving near the speed of light, with no use in everyday machines. It was a fair view. At the speed of a train or a plane, the effect on a clock is a few billionths of a second, and no ordinary clock could show it. Atomic clocks changed that. In 1971 Joseph Hafele and Richard Keating flew four of them round the world on passenger planes and found the predicted differences. In 1976 Robert Vessot sent a clock 10,000 kilometres up on a rocket, and it ran fast as Einstein's theory of gravity said it would. Still, when the first navigation test satellite was built, some of its engineers were unconvinced. The satellite was launched in June 1977 with its relativity correction switched off. After about 20 days its clock had run fast by almost exactly the predicted amount, and the correction was switched on. Every navigation satellite since has carried it. A theory once thought to be remote from daily life now sits behind every map on every phone.",
+  "who": "Albert Einstein, Joseph Hafele, Richard Keating, Robert Vessot, the engineers of the NTS-2 satellite, Neil Ashby",
+  "when": "1905 to 1977",
+  "wrong_idea": "Relativity matters only near the speed of light and has no part in practical engineering. It was believable because at everyday speeds the effect is billionths of a second, too small for any clock before the atomic clock."
+ },
+ "roots": {
+  "context": "You have found a hidden point from three times, and followed relativity from twins to wormholes. Now we ask what it means that 'where' is measured by 'when', and what that says about your own place and your own present.",
+  "deep_truth": {
+   "truth": "You found the phone's place on your paper from three travel times and nothing else. Each time became a distance, because the signal covered 1 centimetre in each tick. When the clock was wrong by 2 ticks, the three circles stopped meeting, and the gap showed you the clock's error. Real navigation finds places in the same way, from the times of signals. So where a thing is and when a signal left it are worked out together, from one set of measurements.",
+   "habit": "We treat 'where' and 'when' as two separate questions, one for a ruler and one for a clock. That way of speaking makes space look like a fixed stage with time ticking over it separately. In the test there was no ruler to the hidden point at all. Its place came from times, and a wrong time showed up as a wrong place.",
+   "evidence": "With travel times of 13, 13 and 12 ticks, the three circles met at one point. With every time 2 ticks too long, they left a gap about 5 centimetres wide and 6 centimetres tall. Shrinking all three by the same 2 centimetres closed it. Satellite clocks that gain 38 millionths of a second a day would be out by 11 kilometres of light travel."
+  },
+  "three": {
+   "who_am_i": "Everything you see reaches you by light that left a little earlier: a friend's face a few billionths of a second ago, the Moon about a second ago, the Sun 8 minutes ago. Your present is put together from many pasts, and it is centred on you. Nobody else has exactly your present.",
+   "what_is_life": "Every living body is a clock that keeps the time of its own path. The travelling twin, her heartbeat and her tree all pass through the same 6 years together. A life is one path through space and time, with a length that belongs to that life alone.",
+   "what_is_this_world": "The world is not a set of things sitting in places at one shared moment. No shared moment has been found. The world is made of happenings, joined to one another by signals that take time to arrive. Space and time are two sides of how those happenings are related."
+  },
+  "thread": "The circle test showed that a place can be found from times alone, and the twins showed that time depends on the path taken. Together they take away the picture of a fixed stage with one clock ticking over it. What is left is a web of happenings, each seen from somewhere, each with its own present. No point in that web is the master view, and none is outside it. Consciousness is the ground from which the web and every view of it arise, so each present is that one ground met from one place. Many scientists do not take this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Bhagavad Gita 8.17",
+    "teaching": "Those who know day and night understand that a day of Brahma lasts a thousand ages, and a night of Brahma as long again.",
+    "link": "The verse holds that the length of a day depends on whose day is meant. It is a teaching about scales of being, not a physical claim. The twins give a measured case of the same shape: one stretch between two meetings was ten years for one and six for the other."
+   },
+   {
+    "source": "Quran 22:47",
+    "teaching": "A day with your Lord is like a thousand years of what you count.",
+    "link": "Here too, time counted by people is set beside another measure, with no claim that either count is mistaken. Relativity found that even between two human beings, honest clocks can disagree."
+   },
+   {
+    "source": "Nagarjuna, Mulamadhyamakakarika, chapter 19, 'Examination of time', about the 2nd century CE",
+    "teaching": "Nagarjuna, a Buddhist philosopher of South India, argues that past, present and future cannot be found standing by themselves. If time depends on things, he asks, how could time exist apart from things?",
+    "link": "In physics, time is always read from some thing: a swinging weight, an atom, a heartbeat, a growing tree. Relativity shows that these things keep different times on different paths. No time has been found apart from them."
+   }
+  ],
+  "science": [
+   {
+    "text": "There is no single present moment shared by the whole universe. Which far-apart happenings count as 'at the same time' depends on how the observer is moving.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether time is a basic part of the world, or appears from something deeper that has no time in it, is not known.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "The physicist Steven Weinberg, in The First Three Minutes, 1977, and many working physicists",
+   "view": "Relativity is a theory about clocks, light and gravity. It describes how measurements made by different observers fit together, and it says nothing about awareness. On this view the lack of a shared present is a fact about signals, with no deeper message. Weinberg wrote that the more the universe seems comprehensible, the more it also seems pointless, and that giving it meaning is a human task."
+  },
+  "practice": {
+   "title": "How old is your now?",
+   "mins": 3,
+   "say": "Sit with me and look at your own hand. The light from your hand takes about one billionth of a second to reach your eye. Now look at the far wall. That light is a little older. Now listen. A sound from the street left its source a noticeable moment ago, because sound is slow. If the Moon is up, its light is more than a second old. Close your eyes. Your present is made of all these arrivals, each of a different age, meeting in you. Take three slow breaths and let them arrive. This meeting place is where you are, and when you are.",
+   "kid": "Look at your hand. Its light reached you in a billionth of a second. Look at the far wall. That light is a bit older. Listen for a far sound. That left even earlier. Close your eyes. Your 'now' is all of these arriving together in you. Take three slow breaths and let them arrive."
+  },
+  "ask": [
+   "If nobody shares your exact present, what do two people mean when they say 'right now'?",
+   "The two trees in the story each grew for a different time and neither was wrong. Can two people both be right about how long something took?",
+   "Science cannot yet say what time is. What would you want to measure, or ask, to find out?"
+  ],
+  "art": "A child sitting with eyes closed at the centre of faint rings, with arrows of different lengths arriving from a hand, a wall, a street and the Moon, each labelled with how old its light or sound is."
+ },
+ "open_questions": [
+  {
+   "q": "Is travel to the past possible at all?",
+   "why_open": "Einstein's equations have solutions with loops in time, and every known one needs conditions not found in nature. Whether quantum physics forbids them cannot be settled without a theory joining gravity and quantum physics."
+  },
+  {
+   "q": "Do wormholes that can be crossed exist?",
+   "why_open": "They are allowed on paper and need negative energy. Small amounts of negative energy are real, and nobody knows whether nature permits the amounts or arrangements a wormhole would need. None has been observed."
+  },
+  {
+   "q": "What happens where relativity breaks down, at the centre of a black hole?",
+   "why_open": "The equations give endless values there, which means they have stopped describing nature. The theory that should take over has not been found or tested."
+  },
+  {
+   "q": "Compared with what does a traveller 'turn round'?",
+   "why_open": "Relativity says turning and speeding up can be felt, and steady motion cannot. Whether this is a property of space itself, or comes from all the matter in the universe as Ernst Mach suggested, has not been decided by any experiment."
+  },
+  {
+   "q": "Why is there one speed, the speed of light, that is the same for everyone?",
+   "why_open": "Relativity starts from this fact and does not explain it. Most physicists suspect the answer lies in what space and time are made of, which is unknown."
+  }
+ ],
+ "sources": {
+  "founder": [],
+  "science": [
+   "A. Einstein, 'On the Electrodynamics of Moving Bodies', 1905",
+   "P. Langevin, 'L'évolution de l'espace et du temps', Scientia, 1911",
+   "J. Bailey and others, 'Measurements of relativistic time dilatation for positive and negative muons in a circular orbit', Nature, 1977",
+   "N. Ashby, 'Relativity in the Global Positioning System', Living Reviews in Relativity, 2003",
+   "M. Takamoto and others, 'Test of general relativity by a pair of transportable optical lattice clocks', Nature Photonics, 2020",
+   "P. Delva and others, and S. Herrmann and others, tests of the gravitational redshift with Galileo satellites, Physical Review Letters, 2018",
+   "R. F. C. Vessot and others, 'Test of relativistic gravitation with a space-borne hydrogen maser', Physical Review Letters, 1980",
+   "Indian Space Research Organisation, NavIC and NVS-01 mission pages",
+   "P. Pyykkö, 'Relativistic effects in chemistry: more common than you thought', Annual Review of Physical Chemistry, 2012",
+   "K. Gödel, 'An example of a new type of cosmological solutions of Einstein's field equations of gravitation', Reviews of Modern Physics, 1949",
+   "A. Einstein and N. Rosen, 'The particle problem in the general theory of relativity', Physical Review, 1935",
+   "M. S. Morris and K. S. Thorne, 'Wormholes in spacetime and their use for interstellar travel', American Journal of Physics, 1988",
+   "M. S. Morris, K. S. Thorne and U. Yurtsever, 'Wormholes, time machines, and the weak energy condition', Physical Review Letters, 1988",
+   "F. Echeverria, G. Klinkhammer and K. S. Thorne, 'Billiard balls in wormhole spacetimes with closed timelike curves', Physical Review D, 1991",
+   "D. Deutsch, 'Quantum mechanics near closed timelike lines', Physical Review D, 1991",
+   "S. W. Hawking, 'Chronology protection conjecture', Physical Review D, 1992",
+   "A. K. Raychaudhuri, 'Relativistic cosmology I', Physical Review, 1955",
+   "C. V. Vishveshwara, 'Scattering of gravitational radiation by a Schwarzschild black-hole', Nature, 1970",
+   "K. S. Thorne, 'Black Holes and Time Warps', W. W. Norton, 1994"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The main investigation uses one sheet of A4 paper, a ruler, two pencils and a strip of thin card from a food box. It works in any flat in any season with no flame, no Sun and no mains electricity. A grown-up makes the holes in the card strip with a pencil point. The story is marked as set in an imagined future, with only its numbers real. Old time-jump stories are mentioned without being used as evidence. The last card says in one plain sentence that science has no final definition of time, space or gravity. The claim that uncorrected satellite clocks would put positions wrong by 11 kilometres a day is written as 11 kilometres' worth of light travel, and the argument about how fast the map pin itself would fail is given under challenging views. No family shape is assumed in any step: the story's twins are characters. The cards do not point to other lessons. Every item in the verify list was written from memory and must be checked before a quiz item is built on it.",
+  "main_investigation": "Find the Phone: Three Circles and a Wrong Clock. On A4 paper laid lengthways, measuring from the bottom-left corner, the child marks satellite A at 2 centimetres across and 2 up, satellite B at 26 across and 2 up, and satellite C at 14 across and 19 up. The rule of the game: a signal covers 1 centimetre in 1 tick. A strip of card with one hole near the end and more holes 12, 13, 14 and 15 centimetres from the first serves as a compass, with one pencil holding the first hole on the satellite and the other drawing through a far hole. Round 1: the travel times are 13, 13 and 12 ticks. The child draws the three arcs and finds that they meet at one point, 14 across and 7 up. Round 2: the phone's clock is wrong, so every time reads 2 ticks too long: 15, 15 and 14. Before drawing, the child guesses whether the circles will still meet at one point, somewhere else, and says why. They draw in another colour and should find no meeting point, only a three-cornered gap about 5 centimetres wide and 6 centimetres tall with the true point inside. Round 3: the child shrinks all three by 1 centimetre, then 2, and finds that the circles close up again at 2, which reveals the clock error. Last, they cover circle C and see that A and B alone meet neatly at a wrong point, 4 centimetres too high, with no warning. About 30 minutes. The child does not know beforehand that a shared error breaks the meeting point, or that a third circle exposes it. Backup: if the card strip stretches or the holes are loose, use a ruler to mark several points at the right distance from each satellite and join them freehand. If the arcs miss by a few millimetres in round 1, that is normal drawing error and worth talking about: real receivers face the same.",
+  "verify": [
+   "Geometry of the investigation: A (2, 2), B (26, 2), C (14, 19), true point (14, 7), distances 13, 13, 12. With radii 15, 15, 14: A and B meet at (14, 11), C's circle reaches down to (14, 5), and the other two corners of the gap are near (11.3, 5.3) and (16.7, 5.3). Check by drawing.",
+   "Galileo's ship passage, 1632. Einstein 1905 and 1915.",
+   "Clock rates: 8 in 10 at six-tenths of light's speed, 6 in 10 at eight-tenths, 1 in 10 at 99.5 hundredths. About one billionth of a second lost per hour at aeroplane speed.",
+   "Twin numbers: 4 light-years at eight-tenths of light's speed, 5 years each way at home, 3 each way on board, 2.4 light-years for the traveller. Flash counts 1 and 9 for the traveller, 3 and 3 for the stay-at-home twin.",
+   "Langevin 1911, with 2 years on board and 200 years on Earth. Max von Laue's part. Mach 1883.",
+   "CERN muon ring 1977, John Bailey's team: ring 14 metres across, 99.94 hundredths of light's speed, lifetime stretched about 29 times from 2.2 to about 64 millionths of a second, agreement about 1 part in 1,000.",
+   "Sunita Williams: 608 days over three missions, about 15 thousandths of a second. Scott Kelly: 340 days ending 2016, born 6 minutes after Mark, gap grew by a few thousandths of a second. Shubhanshu Shukla: 18 days on the station in 2025. Gennady Padalka: 878 days over five missions, about one-fiftieth of a second. Station speed about 28,000 kilometres per hour at about 400 kilometres. About one-hundredth of a second per year.",
+   "Tokyo Skytree test 2020, Hidetoshi Katori's team, 450 metres, about 4 billionths of a second a day.",
+   "Speed and height effects cancel at about 3,200 kilometres up. Tenth-floor lifetime figure of less than a millionth of a second.",
+   "Navigation satellites: about 30, about 20,000 kilometres up, about 14,000 kilometres per hour, signal travel time about 7 hundredths of a second. Minus 7, plus 45, net 38 millionths of a second a day, equal to about 11 kilometres of light travel. Factory offset about 4.5 parts in 1,000 crore.",
+   "NTS-2: launched June 1977, about 20 days uncorrected, measured 442 against predicted 446 parts in a million million, then the correction was switched on.",
+   "Gladys West: modelled the Earth's shape for the United States Navy, honoured in 2018 at the age of 87.",
+   "NavIC: about 36,000 kilometres up, covers India and about 1,500 kilometres around, rubidium clocks, all three clocks on the first satellite failed in 2016 to 2017, NVS-01 in 2023 with a clock built at the Space Applications Centre, Ahmedabad. NavIC receivers on fishing boats and in newer phones.",
+   "Gold: innermost electrons at more than half light's speed, gold silvery without relativity, mercury liquid partly because of relativity, Pekka Pyykkö's work.",
+   "Energy to bring a 1-tonne craft to eight-tenths of light's speed is about one-tenth of the world's yearly energy use. Parker Solar Probe about 190 kilometres per second.",
+   "David Lewis 1976 on consistent time travel.",
+   "Novikov's principle in the 1980s. Echeverria, Klinkhammer and Thorne 1991. Deutsch 1991. Hawking 1992 and the 'safe for historians' remark. Hawking's party on 28 June 2009 at Cambridge.",
+   "Gödel 1949, for Einstein's seventieth birthday, and Einstein's reaction. Tipler 1974. No measured overall rotation of the universe.",
+   "Einstein and Rosen 1935. Wheeler coined 'wormhole' in 1957. Fuller and Wheeler 1962. Morris and Thorne 1988 and Sagan's request for Contact. Matt Visser on the negative energy needed. Casimir 1948 and Lamoreaux 1997.",
+   "Morris, Thorne and Yurtsever 1988, and the limit that travel cannot reach before the machine was made.",
+   "Raychaudhuri 1955 in Kolkata, the delay in printing, Penrose 1965 and the Nobel Prize of 2020. Abhay Ashtekar's and Penrose's positions as paraphrased.",
+   "Galileo satellites 2014, height change about 8,500 kilometres, results of 2018 about five times better than the 1976 rocket test. Vessot's rocket reached about 10,000 kilometres.",
+   "Vishveshwara 1970 and the LIGO detection of 2015.",
+   "Metre definition of 1983.",
+   "Maldacena and colleagues on wormholes since 2017.",
+   "The argument that a shared satellite clock error would be absorbed by the receiver, and Ashby's reply.",
+   "Bhagavad Gita 8.17. Quran 22:47. Nagarjuna, Mulamadhyamakakarika chapter 19.",
+   "Weinberg's sentence from The First Three Minutes, 1977.",
+   "Light from a hand reaches the eye in about one billionth of a second. The Moon's light is about 1.3 seconds old."
+  ],
+  "flashcard_words": [
+   "relativity", "steady motion", "speed of light", "light-year", "clock", "atomic clock", "tick", "twin", "paradox", "turn-round (change of motion)", "path through space and time", "spacetime", "particle", "muon", "astronaut", "space station", "orbit (path round the Earth)", "gravity", "mass", "satellite", "satellite navigation", "signal", "radio wave", "travel time", "billionth of a second", "millionth of a second", "correction", "NavIC", "rubidium", "atom", "electron", "energy", "cause and effect", "time travel", "time loop", "wormhole", "negative energy", "black hole", "singularity", "quantum physics", "thought experiment", "prediction", "time", "space"
+  ]
+ }
+}

@@ -3,7 +3,7 @@
  "title": "Zero-sum and win-win: games where one must lose, games where all can gain, and whether nature balances out",
  "level": 4,
  "summary": {
-  "text": "In some games, every point you win is a point somebody else loses. Is every game like that? In this lesson you play two short games with a handful of chana and add up both players' piles after each round. In one game the total never changes, and in the other the total depends on how the two of you choose. Then you look for both kinds of game in the living world: bats who share food, fungi who trade with trees, and the cells of your own body. Last, you ask an old question: does nature balance everything out?",
+  "text": "In some games, every point you win is a point somebody else loses. Is every game like that? In this lesson you play two short games with a handful of chana and add up both players' piles after each round. Then you look for both kinds of game in the living world: bats who share food, fungi who trade with trees, and the cells of your own body. Last, you ask an old question: does nature balance everything out?",
   "art": "Two children facing each other across a floor mat with small piles of chana, a steel katori of chana between them and a sheet with a column headed 'both piles added'."
  },
  "intro": {
@@ -192,7 +192,7 @@
    "concept": "Mutualism: two different kinds of living beings who both gain from living together",
    "status": "defined",
    "definition": "A mutualism is a lasting partnership between two different species in which each gets something from the other.",
-   "description": "Bats share with other bats. Some of the oldest win-wins are between completely different kinds of beings. Biologists call such a partnership a mutualism. Most land plants have fungi living on and in their roots. The fungus's fine threads reach far into the soil and bring back water and minerals. The plant makes sugar in the leaves and passes some down to the fungus. Dal plants such as tur and moong house bacteria called rhizobia in small lumps on their roots. The bacteria take nitrogen from the air and turn it into a form the plant can use. The plant feeds them sugar. Each fig tree, including the banyan and the peepal, depends on its own kind of tiny wasp for pollination. The wasps' young can grow nowhere but inside that fig.",
+   "description": "Bats share with other bats. Some of the oldest win-wins are between completely different kinds of beings. Biologists call such a partnership a mutualism. Most land plants have fungi living on and in their roots. The fungus's fine threads reach far into the soil and bring back water and minerals. The plant makes sugar in the leaves and passes some down to the fungus. Dal plants such as tur and moong house bacteria called rhizobia in small lumps on their roots. The bacteria take nitrogen from the air and turn it into a form the plant can use. The plant feeds them sugar. Each fig tree, including the banyan and the peepal, depends on their own kind of tiny wasp for pollination. The wasps' young can grow nowhere but inside that fig.",
    "examples": [
     "About eight in ten kinds of land plant have root fungi as partners.",
     "Farmers across India grow dal in rotation with other crops. The rhizobia leave the soil richer in nitrogen for the next crop.",
@@ -206,7 +206,7 @@
   {
    "concept": "A partnership is not always fair: partners can cheat, and scientists argue about who gains",
    "status": "debated",
-   "definition": "In many mutualisms each partner takes as much and gives as little as it can, and the partnership lasts only because cheating is held in check.",
+   "definition": "In many mutualisms each partner takes as much and gives as little as they can, and the partnership lasts only because cheating is held in check.",
    "description": "A mutualism sounds peaceful. Looked at closely, many are closer to hard bargaining. In 2003 Toby Kiers and her colleagues tested soybean plants. When rhizobia in a root lump stopped supplying nitrogen, the plant cut that lump's oxygen and food. About a third of orchid species offer insects no nectar at all and still get pollinated. A lichen, the grey-green crust on rocks and tree bark, is a fungus living with tiny green algae. In 1867 the Swiss botanist Simon Schwendener said so, and most lichen experts refused to believe him. He also thought the fungus keeps the algae as captives. People still argue about that. In 2016 Toby Spribille found a third partner, a yeast, in many lichens.",
    "examples": [
     "A cleaner wrasse prefers the big fish's nourishing skin slime to the parasites, and takes a bite when the chance is good.",
@@ -597,7 +597,7 @@
    "why_open": "Repeated meetings, relatedness and punishing cheats each explain some cases. No single account covers bacteria, fungi, insects and people, and scientists disagree about how much selection acts on whole groups."
   },
   {
-   "q": "In a lichen, or in a tree and its root fungi, who gains how much?",
+   "q": "In a lichen, or in a tree and their root fungi, who gains how much?",
    "why_open": "The flows of sugar and minerals are hard to measure in living partners without disturbing them. They also change with season and soil, so the same pair may be partners in one place and something less in another."
   },
   {
@@ -645,7 +645,7 @@
    "Axelrod's tournaments: about 1980, 200 rounds, Rapoport's Tit for Tat as winner. Nowak and Sigmund 1993.",
    "Vampire bats: starving after about three nights without a meal, and Wilkinson's 1984 findings.",
    "Cleaner wrasses on Lakshadweep's reefs, and Bshary's finding about being watched.",
-   "About eight in ten land plant species have root fungi. Each fig species having its own wasp (true of most, with exceptions).",
+   "About eight in ten land plant species have root fungi. Each fig species having their own wasp (true of most, with exceptions).",
    "Kiers 2003 soybean result. About a third of orchid species give no nectar.",
    "Schwendener 1867 and the reaction to him. Spribille 2016.",
    "Margulis 1967: about fifteen journals. Mitochondria about two billion years old.",

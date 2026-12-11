@@ -1,0 +1,657 @@
+{
+ "id": "sci.community.festivals.L4",
+ "title": "Festivals of the sky and the seasons: how the Sun and the Moon set the dates, why festivals share, and the science of a mela",
+ "level": 4,
+ "summary": {
+  "text": "Pongal comes on nearly the same date every January, Eid comes about eleven days earlier each year, and Diwali moves but never far. Why? In this lesson you lay twelve Moon-months along one Sun-year with paper strips and find a gap that every calendar-maker in history has had to deal with. You see how communities across India solved it in different ways, why so many festivals are about sharing food, and how lakhs of people can gather at a mela and stay safe.",
+  "art": "A long paper strip marked 'one Sun-year' on a floor with a slightly shorter strip marked 'twelve Moon-months' beside it, a child pointing at the gap, and a wall calendar nearby."
+ },
+ "intro": {
+  "hook": "Think of a festival your family or a neighbour keeps. On what date will it fall next year? Is it the same date as this year? How does anyone know?",
+  "text": "Some festivals keep the same date every year. Some slide a few weeks back and forth. Some travel right round the year. Nobody chose this to be confusing. Long before printed calendars, people fixed their festivals by the two great clocks they could all see: the Sun and the Moon. The trouble is that these two clocks do not keep time with each other. Today you will measure by how much, and then you will see what people across India and the world did about it.",
+  "art": "A wall calendar page with three festivals circled in different colours and arrows showing one staying put, one wobbling and one sliding backwards."
+ },
+ "outcomes": [
+  "I can name the three sky rhythms that calendars use: the day, the Moon's month and the Sun's year.",
+  "I can show with numbers that twelve Moon-months are about 11 days shorter than one year.",
+  "I can explain why Pongal keeps its date, why Eid moves through the seasons, and why Diwali moves only a little.",
+  "I can say which festivals fall at full moon, at new moon, and near the longest or shortest day.",
+  "I can explain why harvest festivals are tied to sharing food.",
+  "I can give examples of sharing in the festivals of several communities, without placing one above another.",
+  "I can say how a festival can affect birds, rivers and air, and one way to reduce the harm.",
+  "I can say what makes a large crowd dangerous and what to do if I am in one."
+ ],
+ "explanations": [
+  {
+   "concept": "Many festivals mark something that happens in the sky or in the seasons",
+   "status": "defined",
+   "definition": "A festival is a day or a few days that a community sets apart to mark something together. Many festivals mark a harvest, a new year, a full moon, or the longest or shortest day.",
+   "description": "Look at when festivals fall, and a pattern appears. Pongal in Tamil Nadu, Lohri in Punjab and Magh Bihu in Assam all come in mid-January, when the days have begun to grow longer. Buddha Purnima, Holi and Guru Nanak's birthday each fall on a full moon. Eid begins when a thin new Moon is first seen. Onam, Nuakhai in Odisha and Wangala in Meghalaya follow a harvest. Easter and the Parsi spring new year come near the day in March when day and night are equal. So a great many festivals are fixed by what the Sun, the Moon or the crops are doing. To set the date, someone has to keep track of the sky.",
+   "examples": [
+    "Karthigai Deepam in Tamil Nadu falls on a full moon in November or December.",
+    "Losar, the Tibetan and Ladakhi new year, begins at a new moon in late winter.",
+    "Hornbill Festival in Nagaland is set by the ordinary calendar, on 1 to 10 December, and is not tied to the sky."
+   ],
+   "perspectives": [],
+   "one_view": "That these festivals fall at these points of the sky and season is a matter of record. What the festivals mean to each community is for that community to say.",
+   "art": "A ring showing the year with small pictures around it: a pot of rice, a full moon, a thin crescent, a sheaf of grain, a flowering tree.",
+   "context": "This card shows that many festivals follow the sky and the seasons, which raises the question of how the dates are fixed."
+  },
+  {
+   "concept": "The sky gives three rhythms: the day, the Moon's month and the Sun's year",
+   "status": "defined",
+   "definition": "A day is one turn of the Earth. A lunar month is one full round of the Moon's shapes, about 29 and a half days. A year is one trip of the Earth round the Sun, about 365 and a quarter days.",
+   "description": "To keep track of the sky, people used three rhythms that anyone can watch. The first is the day: light, dark, light again, as the Earth turns once. The second is the Moon. The Moon grows from a thin curve to a full circle and shrinks back, and one full round takes about 29 and a half days. This is where the word 'month' comes from. The third is the year. The Sun's noon height, the length of the day and the seasons all go through one round in about 365 and a quarter days, as the Earth travels once round the Sun. A calendar is a way of counting days so that months and years come out right.",
+   "examples": [
+    "From one full moon to the next is 29 days, 12 hours and 44 minutes on average.",
+    "One year is 365 days, 5 hours and 49 minutes.",
+    "In Tamil, Malayalam, Hindi and many other languages, a word for 'month' is also a word for the Moon."
+   ],
+   "perspectives": [],
+   "one_view": "These lengths are measured to a fraction of a second and are agreed.",
+   "art": "Three clocks drawn as circles: a small one showing the Earth turning, a middle one showing eight shapes of the Moon, a large one showing the Earth going round the Sun.",
+   "context": "This card names the three rhythms and gives their lengths, which the next card compares."
+  },
+  {
+   "concept": "The rhythms do not fit: twelve Moon-months fall about 11 days short of a year",
+   "status": "defined",
+   "definition": "Twelve lunar months make about 354 days. A year has about 365 days. The gap is about 11 days, and no whole number of months fits exactly into a year.",
+   "description": "Here is the trouble. Try to build a year out of Moon-months. Twelve months of 29 and a half days make 354 days. The year of seasons is 365 days. Twelve months fall 11 days short. Thirteen months make 383 or 384 days, which is 18 or 19 days too long. Nothing fits. The day does not fit either. A month is not a whole number of days, and a year is not a whole number of days. Nothing in nature makes these three rhythms agree. So every people who wanted a calendar had to choose which rhythm to follow closely and how to patch the gaps. The different choices explain why festivals behave so differently.",
+   "examples": [
+    "12 × 29.5 = 354. And 365 − 354 = 11.",
+    "After three years the gap has grown to about 33 days, which is more than a whole month.",
+    "The extra quarter day in a year adds up to one whole day every four years. That is the leap day, 29 February."
+   ],
+   "perspectives": [],
+   "one_view": "This is arithmetic on measured lengths. The choices people made in answer to it differ, and the next cards give them.",
+   "art": "A long bar marked 365 with twelve short bars laid along it, ending before the long bar does, and the leftover part shaded and labelled '11 days'.",
+   "context": "This card states the mismatch that every calendar has to solve."
+  },
+  {
+   "concept": "A Sun calendar keeps a festival in its season: Pongal, Vishu and the April new years",
+   "status": "defined",
+   "definition": "A solar calendar counts the year by the Sun and lets its months drift free of the Moon. A festival set by a solar calendar falls on nearly the same date every year.",
+   "description": "The first answer is to follow the Sun and stop worrying about the Moon. The Tamil and Malayalam calendars, and those of Bengal, Assam, Odisha and Punjab, start each month when the Sun enters a new group of stars. So their festivals stay put. Pongal is the first day of the Tamil month Thai, on 14 or 15 January every year. Vishu in Kerala, Puthandu in Tamil Nadu, Bohag Bihu in Assam, Poila Boishakh in Bengal and Baisakhi in Punjab all fall around 14 April. The everyday calendar on your wall is a Sun calendar too, so Christmas is always 25 December. The cost is that a full moon can fall on any date of such a month.",
+   "examples": [
+    "Sri Lanka's Sinhala and Tamil new year and Thailand's Songkran fall in the same mid-April days.",
+    "A Sun calendar must still add a leap day. The Parsi calendar used by most Parsis in India counts 365 days with no leap day. Over many centuries their new year has slid from spring to August."
+   ],
+   "perspectives": [],
+   "one_view": "How these calendars work is agreed. Which stars or seasons a Sun calendar should follow is argued in a later card.",
+   "art": "A wall calendar showing January with the 14th circled and a pot of rice boiling over beside it, and April with the 14th circled and a tray of yellow flowers.",
+   "context": "This card gives the first solution to the mismatch, following the Sun, with festivals from many parts of India."
+  },
+  {
+   "concept": "A Moon calendar lets a festival travel through every season: Ramzan and Eid",
+   "status": "defined",
+   "definition": "A lunar calendar counts twelve Moon-months as a year of 354 or 355 days. Its festivals come about 11 days earlier each solar year.",
+   "description": "The second answer is the opposite: follow the Moon faithfully and let the seasons go. The Islamic calendar does this. Each month begins when the thin new crescent is first seen after sunset. Twelve such months make a year of 354 or 355 days, with no patching. So each festival arrives about 11 days earlier by the wall calendar every year. The month of fasting, Ramzan, and the Eid that follows it slowly travel backwards through the year. In about 33 years they pass through every season and return to where they began. A person who fasts for a lifetime fasts in long summer days and short winter days, in the rains and in the dry heat.",
+   "examples": [
+    "365 divided by 11 is about 33. That is how many years a full round takes.",
+    "In Srinagar a midsummer fast lasts several hours longer than a midwinter one. In Kochi, near the equator, the difference is only about an hour.",
+    "The Islamic calendar counts its years from 622 CE."
+   ],
+   "perspectives": [],
+   "one_view": "The working of the lunar calendar is agreed. How the first crescent should be confirmed is argued in a later card.",
+   "art": "A ring of the year with twelve small crescent moons placed around it, each a little earlier than the last, and an arrow going backwards round the ring.",
+   "context": "This card gives the second solution, following the Moon, and shows why Eid moves through the seasons."
+  },
+  {
+   "concept": "A calendar can follow both Moon and Sun by adding an extra month every few years",
+   "status": "defined",
+   "definition": "A lunisolar calendar has months that follow the Moon and adds a thirteenth month about seven times in nineteen years, so that the year stays in step with the Sun.",
+   "description": "The third answer keeps both. Months follow the Moon, so a full moon always falls in the middle of a month. The 11 missing days are allowed to pile up. When they come to about a month, a whole extra month is added. In Indian calendars it is called adhika masa. This happens about once in two and a half years. So Diwali, Holi, Dussehra, Ganesh Chaturthi, Ugadi and Buddha Purnima move back and forth by up to a month, but stay in their seasons. The Chinese, Tibetan and Jewish calendars work the same way. The fit is close: 235 Moon-months and 19 Sun-years both come to about 6,940 days, with only about two hours between them.",
+   "examples": [
+    "A hymn of the Rig Veda (1.25.8) speaks of one who knows the twelve months and the month that is born besides them.",
+    "Chinese New Year always falls between 21 January and 20 February.",
+    "Diwali falls between mid-October and mid-November."
+   ],
+   "perspectives": [],
+   "one_view": "The arithmetic of the extra month is agreed. Different lunisolar calendars place the extra month by slightly different rules.",
+   "art": "A row of nineteen year-boxes with seven of them shaded and labelled '13 months', and a full moon drawn in the middle of each month.",
+   "context": "This card gives the third solution, used by most Hindu, Buddhist, Jain, Chinese and Jewish festival calendars."
+  },
+  {
+   "concept": "The Moon's shape picks the day: festivals of the full moon and of the new moon",
+   "status": "defined",
+   "definition": "A full moon happens when the Moon is on the far side of the Earth from the Sun. A new moon happens when the Moon is between the Earth and the Sun and cannot be seen.",
+   "description": "In calendars that follow the Moon, the Moon's shape tells you the day of the month, and many festivals sit at its two extremes. At full moon the Moon is opposite the Sun in the sky. The Moon rises as the Sun sets and shines the whole night. Holi, Buddha Purnima, Raksha Bandhan, Guru Nanak's birthday and Karthigai Deepam fall on full moons. The Jewish Passover begins on one. At new moon the Moon is in the Sun's direction and its lit side faces away from us, so the night is fully dark. Diwali falls on a new-moon night, the darkest of its month. That is when grown-ups in many homes set out rows of lamps.",
+   "examples": [
+    "Easter is the first Sunday after the first full moon after the March day of equal day and night. So Easter needs the Sun, the Moon and the week.",
+    "Eid does not fall at the invisible new moon. It falls a day or two later, when the first thin crescent can be seen low in the west after sunset.",
+    "The Mid-Autumn Festival of China and Vietnam is held at a full moon."
+   ],
+   "perspectives": [],
+   "one_view": "Why the Moon shows these shapes is settled astronomy.",
+   "art": "The Earth in the middle with the Sun far to the left, the Moon drawn to the right and labelled 'full: up all night', and again to the left and labelled 'new: dark night'.",
+   "context": "This card connects the Moon's shape to the days chosen for many festivals."
+  },
+  {
+   "concept": "The tilted Earth gives a longest day, a shortest day and two days of equal light, and festivals gather at all four",
+   "status": "defined",
+   "definition": "The Earth's axis is tilted by about 23 and a half degrees. This gives the seasons, a longest day in June and a shortest day in December for India, and two days in March and September when day and night are equal.",
+   "description": "The Sun has turning points too. The Earth leans by about 23 and a half degrees as it goes round the Sun. In June the northern half leans towards the Sun, and India has its longest day, around 21 June. In December the northern half leans away, and the shortest day comes around 21 or 22 December. Twice a year, around 20 March and 22 or 23 September, day and night are equal everywhere. People in many lands placed festivals at these four points. Nowruz, the new year kept by Iranian and many Parsi families, begins at the March equal day. Christmas, the Chinese Dongzhi festival and the old northern festival of Yule sit close to the shortest day.",
+   "examples": [
+    "In Chennai the longest day is only about an hour and a half longer than the shortest. In Srinagar the longest day is more than four hours longer than the shortest.",
+    "South of the equator the seasons are reversed. The Inca festival of the Sun, Inti Raymi in Peru, is held in June, at their shortest day.",
+    "Never look at the Sun to check any of this. Use the sunrise and sunset times printed in a newspaper."
+   ],
+   "perspectives": [
+    {
+     "who": "Historians who link Christmas to the shortest day",
+     "explanation": "The Romans held midwinter festivals in late December, when the Sun's noon height begins to rise again. On this view the church set Christmas there in the 4th century CE to sit among them."
+    },
+    {
+     "who": "Historians who think the date was calculated",
+     "explanation": "Some early Christian writers counted nine months forward from 25 March, a date they held for the beginning of Jesus's life. On this view the nearness to the shortest day was not the reason."
+    }
+   ],
+   "art": "The tilted Earth at four places round the Sun, labelled June, September, December and March, with India marked and the lit half shown each time.",
+   "context": "This card gives the Sun's four turning points in the year and the festivals found near them."
+  },
+  {
+   "concept": "Makar Sankranti has slid away from the shortest day, and scientists argued about fixing it",
+   "status": "debated",
+   "definition": "The Earth's axis slowly swings round in a circle about once in 26,000 years. A calendar tied to the stars therefore slides against the seasons by about one day in 71 years.",
+   "description": "Pongal and Makar Sankranti are said to mark the Sun's turn northward, when days begin to lengthen. But the shortest day is 21 or 22 December, about 24 days earlier. Why the gap? The Earth's axis wobbles very slowly, like a spinning top, once round in about 26,000 years. The Greek astronomer Hipparchus noticed the effect in the 2nd century BCE. Most Indian calendars track the Sun against the stars, and because of the wobble the stars slide against the seasons by one day in about 71 years. About 1,700 years ago the two matched. In 1952 India set up a Calendar Reform Committee under the physicist Meghnad Saha. It proposed a national calendar tied to the seasons, used by the government since 1957. Most festival almanacs kept the star-based dates.",
+   "examples": [
+    "24 days × 71 years for each day is about 1,700 years.",
+    "If nothing changes, Makar Sankranti will reach February in about 1,200 years.",
+    "The Indian national calendar begins its year on 22 March, the day after the equal day and night."
+   ],
+   "perspectives": [
+    {
+     "who": "Meghnad Saha and the Calendar Reform Committee, in its report of 1955",
+     "explanation": "A festival of the seasons should follow the seasons. A calendar that ignores the slow slide will one day celebrate the harvest in the wrong part of the year."
+    },
+    {
+     "who": "Makers of traditional almanacs across India",
+     "explanation": "The festival marks the Sun entering a group of stars, as the old texts define it. The stars are the fixed background, and the date should stay tied to them."
+    }
+   ],
+   "art": "A spinning top leaning and tracing a slow circle with its upper tip, beside the Earth doing the same, and a calendar with 22 December and 14 January both circled.",
+   "context": "This card explains a 24-day gap in a well-known festival and a real disagreement about what a calendar should follow."
+  },
+  {
+   "concept": "Who fixes the date: eyes on the sky, or a calculation?",
+   "status": "debated",
+   "definition": "A festival date can be fixed by actually seeing the Moon or by working out its position ahead of time. Communities disagree about which should count.",
+   "description": "Even with a calendar chosen, someone has to name the day. There are two ways. One is to look. In much of the Muslim world, Eid begins only when trustworthy people have seen the new crescent with their own eyes. Clouds or geography can make this differ from place to place, so Kerala sometimes keeps Eid a day apart from the rest of India. The other way is to calculate. Astronomers can work out the Moon's position centuries ahead. Turkey and some councils of Muslim scholars use calculation. Hindu almanacs split in a similar way. In Tamil Nadu the older Vakya almanacs use formulas handed down for centuries, and the Drik almanacs use modern astronomy. Now and then the two give different days for one festival.",
+   "examples": [
+    "Western churches fix Easter with a calendar reformed in 1582, and Eastern Orthodox churches with the older one. Their Easters are usually one to five weeks apart, and sometimes fall on the same day.",
+    "A printed calendar says 'Eid (subject to sighting of the Moon)'."
+   ],
+   "perspectives": [
+    {
+     "who": "Scholars and communities who hold to sighting",
+     "explanation": "The teaching speaks of seeing the Moon. Looking together is itself part of the festival, and it keeps the date in the hands of ordinary watchers."
+    },
+    {
+     "who": "Scholars and astronomers who favour calculation",
+     "explanation": "The sums are now exact. A calculated date lets families, schools and workplaces plan, and keeps a community on one day."
+    }
+   ],
+   "art": "A family on a terrace after sunset pointing at a thin crescent low over rooftops, and beside them an astronomer's chart with the same crescent and a date.",
+   "context": "This card shows that fixing a date is partly a human decision, with two honest ways of making it."
+  },
+  {
+   "concept": "Trees, corals and birds keep the same calendars, without any almanac",
+   "status": "defined",
+   "definition": "Many living beings time their flowering, breeding or travel by the length of the day, the temperature or the phase of the Moon.",
+   "description": "People are not the only ones who read the sky. In 1920 Wightman Garner and Harry Allard in the United States found that many plants flower only when the nights reach a certain length. Plants measure the dark hours. The golden flowers of the konna tree open around Vishu, and Kerala families place them in the first sight of the new year. In Jharkhand and nearby states, Adivasi communities hold Sarhul when the sal trees flower. On coral reefs, many kinds of coral release their eggs together on a few nights just after a full moon. In Nagaland, lakhs of Amur falcons stop every October and November on their way from Siberia to Africa. The village of Pangti, where people once hunted them, now protects them.",
+   "examples": [
+    "Rice and chrysanthemum flower as the days shorten. Wheat and spinach flower as the days lengthen.",
+    "The neelakurinji of the Western Ghats flowers about once in twelve years, and whole hillsides near Munnar turn blue."
+   ],
+   "perspectives": [
+    {
+     "who": "Plant scientists who study flowering",
+     "explanation": "Leaves hold a light-sensing pigment. When the night is the right length, the leaves send a signal up to the buds. Many scientists describe this as an automatic chemical switch."
+    },
+    {
+     "who": "Scientists such as Monica Gagliano, who study plant behaviour",
+     "explanation": "Plants sense, remember and decide. A plant weighs night length together with temperature and their own condition before flowering, which is more than a simple switch."
+    }
+   ],
+   "art": "A konna tree hanging with yellow flower chains, a sal branch in flower, a coral releasing tiny round eggs under a full moon, and a line of small falcons on a wire.",
+   "context": "This card shows that other living beings follow the same sky rhythms that festivals follow."
+  },
+  {
+   "concept": "Old festival diaries are among the longest climate records on Earth",
+   "status": "defined",
+   "definition": "Written records of when a seasonal festival was held each year show how the timing of the seasons has changed over centuries.",
+   "description": "Since flowers keep a calendar, festivals tied to flowers become a kind of thermometer. In Kyoto, Japan, people have held cherry-blossom viewing parties for more than a thousand years. Court diaries noted the date. The scientist Yasuyuki Aono gathered these notes, going back to 812 CE. For most of that time the peak of flowering came in mid-April. Since about 1900 it has moved steadily earlier. In 2021 the peak came on 26 March, the earliest in the whole record. Cherry trees flower earlier when spring is hotter. So a record kept for joy turned out to measure a heating climate. In Kerala, people report konna flowering weeks before Vishu in some recent years.",
+   "examples": [
+    "Records of grape-harvest festivals in France since the 1300s CE show harvests coming earlier in recent decades.",
+    "A family that notes each year when the first mango flowers appear on a nearby tree is keeping the same kind of record."
+   ],
+   "perspectives": [],
+   "one_view": "The Kyoto record and its reading are published and widely accepted. The konna reports are newer and less complete.",
+   "art": "A scroll with a row of cherry-blossom dates, a graph line that stays level for centuries and bends downward at the right end, and a blossoming branch.",
+   "context": "This card shows how festival records have become evidence about climate."
+  },
+  {
+   "concept": "Harvest festivals follow the crop, so the same thanks comes in different months across India",
+   "status": "defined",
+   "definition": "A harvest festival is held when a main crop has been gathered. Its month depends on the crop and on when that region gets its rain.",
+   "description": "The oldest reason for a festival of the seasons is food. A crop is sown with the rain and cut months later, and the cutting is the high point of a farming year. So harvest festivals fall where the harvest falls. Tamil Nadu gets its main rain from October to December and cuts rice in January: Pongal. Kerala's rice ripens after the June rains: Onam, in August or September. Punjab's wheat is cut in April: Baisakhi. Western Odisha eats the first new rice at Nuakhai in August or September. The Garo people of Meghalaya hold Wangala in November, and Assam has Magh Bihu in January. These festivals mark the same event, a full granary, on dates set by each region's rain and crop.",
+   "examples": [
+    "On the first day of new rice, many families cook it before any is sold.",
+    "Outside India: the Yam Festival of Ghana, Chuseok in Korea, Sukkot among Jewish families and Thanksgiving in North America all follow a harvest."
+   ],
+   "perspectives": [],
+   "one_view": "The link between each festival and its crop season is plain from farm calendars.",
+   "art": "A map of India with small pictures placed on it: a rice pot at Tamil Nadu marked January, a flower carpet at Kerala marked August, wheat at Punjab marked April, drums at Meghalaya marked November.",
+   "context": "This card ties harvest festivals to rain and crops, with examples from across India."
+  },
+  {
+   "concept": "Why harvest and sharing go together: food given away is food stored in your neighbours",
+   "status": "idea",
+   "definition": "Sharing at harvest spreads risk. A household that gives in a good year can expect help in a bad one, and gifts tie a community together.",
+   "description": "A harvest brings a problem with it. All the food arrives at once, and before fridges and sealed bins much of it could not be kept. Rats, damp and insects took a share. One answer was to feast and to give. Food eaten by a neighbour is not wasted. It becomes a debt of goodwill, and next year your field may be the one that floods. So giving at harvest works like saving. In 1925 the French scholar Marcel Mauss studied gift customs around the world. He found that almost everywhere a gift must be accepted and must one day be returned, and that this round of giving holds a community together. Sharing is also done for love, for faith and for joy, and no single reason covers it all.",
+   "examples": [
+    "In many Indian homes a neighbour's dish is never sent back empty. Something is put in it first, so the giving never comes to a stop.",
+    "Among peoples of the north-west coast of North America, such as the Kwakwaka'wakw, a leader gains honour by giving away wealth at a feast called a potlatch. Canada banned it from 1885 to 1951."
+   ],
+   "perspectives": [
+    {
+     "who": "Marcel Mauss, in The Gift, 1925",
+     "explanation": "A gift is never free. It carries a duty to receive and to give back, and that duty is the thread that sews people into a society."
+    },
+    {
+     "who": "Many religious teachers across traditions",
+     "explanation": "The best giving expects nothing back. Teachings on dana, zakat, seva and charity all praise the gift made without counting."
+    }
+   ],
+   "art": "A full grain bin with a rat nearby, and beside it the same grain in pots being carried to three neighbouring houses, with thin lines joining all the houses.",
+   "context": "This card explains from the science of storing food and sharing risk why harvest festivals are festivals of giving."
+  },
+  {
+   "concept": "Sharing is built into the festivals of many communities",
+   "status": "defined",
+   "definition": "Most festivals include a set way of sharing food or goods with relatives, neighbours, strangers and people in need.",
+   "description": "Whatever its first cause, sharing has been built into festivals of every community. In a Sikh gurdwara, the langar is a free meal cooked and served by volunteers on every day of the year. Everyone sits in the same rows and eats the same food, whatever their religion, caste or wealth. Before the Eid prayer, Muslim families give a fixed measure of food or its price for each member of the household, so that no family goes without on the festival. At Onam, the sadya feast is laid for whoever comes. At Pongal, the first pot is shared, cattle are fed and honoured the next day, and in many homes rice is set out for birds. Christmas, Buddha Purnima, Durga Puja and Paryushan each have their own giving.",
+   "examples": [
+    "The langar at the Golden Temple in Amritsar feeds many tens of thousands of people every day.",
+    "During Paryushan, Jain families ask forgiveness of everyone they may have hurt in the year, which is a sharing of another kind.",
+    "On Buddha Purnima, many Buddhist families give food to monks and to people in need."
+   ],
+   "perspectives": [],
+   "one_view": "These are descriptions of what the communities do. They are listed in no order of importance.",
+   "art": "Long rows of people of all ages seated on the floor eating from plates, with volunteers walking between the rows serving from buckets.",
+   "context": "This card gives real examples of sharing from the festivals of several communities."
+  },
+  {
+   "concept": "Singing, moving and eating together in time makes people feel closer, and scientists have measured it",
+   "status": "defined",
+   "definition": "Synchrony is doing the same thing at the same time as others. Experiments find that people who have moved or sung in step trust and help each other more afterwards.",
+   "description": "A festival shares more than food. People sing together, drum together, walk in step and dance in circles. In 2009 Scott Wiltermuth and Chip Heath at Stanford University asked small groups of strangers to walk in step or sing in time. Other groups walked or sang out of step. Afterwards all played a game in which they could share or keep money. The groups who had moved in time shared more and said they felt more like one team. Later, Bronwyn Tarr and Robin Dunbar at Oxford found that dancing in step raises a person's tolerance of pain, a sign of the body's own soothing chemicals. So the feeling of being one crowd at a festival has a measurable base in the body.",
+   "examples": [
+    "The circle dances of Garba in Gujarat, Bihu in Assam, Thiruvathira in Kerala and the Cheraw bamboo dance of Mizoram all need many people moving on one beat.",
+    "Rowers pulling a snake boat at an Onam race keep time to a song."
+   ],
+   "perspectives": [
+    {
+     "who": "Émile Durkheim, a French sociologist, in 1912",
+     "explanation": "He named the lift people feel in a gathering 'collective effervescence'. He held that what they sense as a power greater than themselves is the group itself."
+    },
+    {
+     "who": "Researchers who are cautious about these experiments",
+     "explanation": "The studies are small and mostly done with students in a few countries. Moving in step also binds armies and mobs, so it strengthens whatever the group is for, kind or unkind."
+    }
+   ],
+   "art": "A ring of dancers stepping on the same foot with arms raised together, and a small inset of four people walking exactly in step.",
+   "context": "This card gives the measured effect of doing things together in time, which festivals are full of."
+  },
+  {
+   "concept": "A festival is shared with everyone it touches, including birds, rivers and the air",
+   "status": "defined",
+   "definition": "Festival customs can harm non-human animals, water and air. Communities and engineers have found ways to keep the festival and reduce the harm.",
+   "description": "A festival's sharing can go wider than people, and so can its harm. When fireworks go off, radar in the Netherlands shows thousands of birds leaving their night roosts in fright within minutes. Judy Shamoun-Baranes and her colleagues recorded this in 2011. The smoke also raises the fine dust in city air for days. During the kite festival of Uttarayan, kite strings coated with powdered glass cut the wings of birds, and volunteers in Ahmedabad rescue thousands each year. India's green tribunal banned such string in 2017. Idols made of plaster of Paris do not break down in water as clay does, so many towns now use clay idols and special tanks. In each case the festival stayed, and one material was changed.",
+   "examples": [
+    "A clay idol with seeds inside can be dissolved in a pot at home, and the seeds grow.",
+    "Dogs and cats can hear far higher and fainter sounds than people can. A loud bang that is fun for a person may be terrifying for a dog."
+   ],
+   "perspectives": [
+    {
+     "who": "People who say festival customs should be left alone",
+     "explanation": "A festival lasts a few days, and traffic and factories pollute all year. Singling out festivals puts the blame on ordinary families' joy."
+    },
+    {
+     "who": "Bird rescuers, doctors of lung disease and river scientists",
+     "explanation": "A few days of harm can still kill birds and send people who have asthma to hospital. The change asked for is small, and the heart of the festival does not depend on the harmful material."
+    }
+   ],
+   "art": "A night sky with a flock of birds lifting off from trees, a kite with a plain cotton string, and a clay idol dissolving in a bucket with a seedling beside it.",
+   "context": "This card widens 'sharing' to the other beings and places a festival affects, with solutions already in use."
+  },
+  {
+   "concept": "A mela is a great gathering at a set time, and some are timed by the planet Jupiter",
+   "status": "defined",
+   "definition": "A mela is a large fair or gathering held at a fixed place and time. The Kumbh Mela and several South Indian river festivals come round about every twelve years, following Jupiter.",
+   "description": "When a festival draws people from far away to one place, it becomes a mela. Some melas keep the slowest clock of all. The planet Jupiter takes just under 12 years to go once round the Sun, so it returns to the same group of stars every 12 years. The Kumbh Mela is held at Prayagraj, Haridwar, Ujjain and Nashik in turn, each time Jupiter and the Sun reach set positions. At Kumbakonam in Tamil Nadu, the Mahamaham festival comes once in 12 years. It was held in 2016 and is due in 2028. Rivers have such festivals too: the Godavari, the Krishna and ten others each have a Pushkaram once in 12 years. In 2017 UNESCO placed the Kumbh Mela on its list of humanity's living heritage.",
+   "examples": [
+    "Jupiter's trip round the Sun takes 11.86 years.",
+    "The 2025 gathering at Prayagraj ran for 45 days. The state government counted more than 60 crore visits, a figure that is hard to check."
+   ],
+   "perspectives": [],
+   "one_view": "The dates and the link to Jupiter's twelve-year round are matters of record. The meaning of the gathering belongs to those who attend.",
+   "art": "The Sun in the middle with the Earth's small orbit and Jupiter's wide orbit divided into twelve parts, and a river bank crowded with tents below.",
+   "context": "This card introduces the mela and shows that some of the largest are timed by a planet."
+  },
+  {
+   "concept": "A mela is also a market, a meeting place and a stage",
+   "status": "defined",
+   "definition": "At a mela, people who live far apart meet at one time to trade, exchange news, arrange work and marriages, perform and play.",
+   "description": "People come to a mela for more than one purpose. Before shops and phones, a mela was the one time in the year when far-flung villages met. Farmers sold animals and bought tools. Craftspeople found buyers. Singers and puppeteers found crowds. The Pushkar fair in Rajasthan and the Sonepur fair in Bihar both gather around the full moon of the month of Kartik, in October or November. By then the main harvest is in, so people have something to sell and time to travel. One likely reason for choosing a full moon is light for the road at night. The Poush Mela at Shantiniketan in Bengal and the weekly santhe or haat in thousands of towns are the same idea at other sizes.",
+   "examples": [
+    "A weekly market that meets every Tuesday is a small mela timed by the seven-day week.",
+    "At the Surajkund fair in Haryana, weavers and potters from every state sell directly to visitors."
+   ],
+   "perspectives": [],
+   "one_view": "What happens at these fairs is plain to any visitor. The reason for the full-moon timing is a reasonable guess and is marked as one.",
+   "art": "A fairground under a full moon with stalls of pots and cloth, a puppet show, a row of camels, and families walking between them.",
+   "context": "This card shows what a mela does for the people who come, and why its timing after harvest makes sense."
+  },
+  {
+   "concept": "The science of crowds: when people are packed too tightly, the crowd flows like a liquid",
+   "status": "defined",
+   "definition": "Crowd density is the number of people on each square metre of ground. Above about five people per square metre, a person can no longer choose where to move, and a crowd becomes dangerous.",
+   "description": "A mela of lakhs of people is safe only if someone understands crowds. The key number is density: how many people stand on one square metre, a patch about the size of a small bath towel. At one or two people, everyone walks freely. At four, you keep touching others. Above about five or six, you cannot choose your own steps. People are pressed together, and pushes travel through the crowd like waves through water. If anyone falls, others are carried over them. Most people who die in a crush were unable to breathe because of the pressure. This has happened at melas, including at Prayagraj in January 2025. Crowd scientists such as Keith Still and Dirk Helbing study videos of crowds and design routes that keep density low.",
+   "examples": [
+    "One-way lanes, separate ways in and out, wide bridges and holding areas that let people through in batches all keep the density down.",
+    "In a crowd, agree on a meeting place with your grown-up before you enter, and keep a slip with a phone number in your pocket.",
+    "If the crowd gets tight, move sideways towards the edge, keep your arms up in front of your chest, and do not bend down for a dropped thing. In an emergency, call 112."
+   ],
+   "perspectives": [],
+   "one_view": "The density limits come from measurements of many real crowds and are used by planners worldwide.",
+   "art": "Three squares of ground seen from above with two, four and six people standing in each, coloured green, yellow and red.",
+   "context": "This card gives the measurement that keeps a mela safe, and what a child should do in a crowd."
+  },
+  {
+   "concept": "A city built for a few weeks, and the people who find the lost",
+   "status": "defined",
+   "definition": "A very large mela needs the services of a city, built in weeks and taken down again: roads, bridges, water, toilets, lights, clinics and a way to reunite people who are separated.",
+   "description": "Keeping a crowd safe takes a whole city, built for a few weeks. At Prayagraj the mela ground lies on river sand that is under water during the monsoon. After the rains, workers lay steel-plate roads, float bridges on rows of hollow tanks, run water pipes and power lines, and set up toilets and clinics. When the mela ends, all of it is taken away before the river rises. In 2013 a team from Harvard University led by the architect Rahul Mehrotra mapped it and called it a pop-up megacity. In such a crowd people get separated. In 1946 Raja Ram Tiwari began a camp for the lost at the Prayagraj mela, with volunteers and a loudspeaker. Over seventy years his camp helped lakhs of lost people find their families.",
+   "examples": [
+    "A lost child at a mela is taken to the lost-and-found camp, and the child's name is read out over loudspeakers across the ground.",
+    "Sanitation workers who clean the mela ground day and night do the work that prevents outbreaks of disease."
+   ],
+   "perspectives": [],
+   "one_view": "The building of the mela city is documented by the planners and by outside studies.",
+   "art": "A sandy river bank with rows of tents, a floating bridge on tanks, a loudspeaker tower, and a volunteer holding a child's hand beside a sign reading 'lost and found'.",
+   "context": "This card shows the engineering and the volunteer work behind a great mela."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The Moon is slowly moving away from the Earth, so the month is very slowly getting longer.",
+   "evidence": "Astronauts left mirrors on the Moon from 1969. Scientists bounce laser light off them and time its return. The distance grows by about 3.8 centimetres a year."
+  },
+  {
+   "text": "The Earth's spin is slowing, so long ago a year held more days than it does now.",
+   "evidence": "Some corals lay down a thin layer of skeleton each day and thicker bands each year. In 1963 John Wells counted the daily layers in fossil corals about 40 crore years old and found about 400 days in a year. The year was the same length, and each day was shorter."
+  },
+  {
+   "text": "India has had official calendars of both kinds side by side since 1957.",
+   "evidence": "The national calendar, based on the Saka era and the seasons, is printed beside the everyday dates in the Gazette of India and announced on government radio. Festival holidays are still fixed each year from the traditional Sun, Moon and combined calendars of each community."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "The full moon changes how people sleep.",
+   "who": "Christian Cajochen's team in Switzerland in 2013, and Horacio de la Iglesia's team in 2021",
+   "for": "Cajochen found that volunteers in a windowless sleep laboratory slept about 20 minutes less around full moon. De la Iglesia found that people in Toba communities in Argentina, with and without electric light, went to sleep later in the nights before a full moon.",
+   "against": "Other laboratories looked through their own records of hundreds of sleepers and found no effect. The first study was small and was not planned to test the Moon. No way is known for the Moon to affect a sleeper who cannot see it.",
+   "status": "debated",
+   "context": "An old belief that some careful studies support and others do not."
+  },
+  {
+   "claim": "The whole world should use one fixed calendar in which every date falls on the same weekday every year.",
+   "who": "Elisabeth Achelis, an American who founded the World Calendar Association in 1930",
+   "for": "Every year would be the same, which makes planning simple. Quarters would be equal. Nobody would need a new calendar each January.",
+   "against": "To make it fit, one day each year has to stand outside the seven-day week. Many Jewish, Christian and Muslim groups objected that this would break the unbroken round of the week. The United Nations set the idea aside in the 1950s.",
+   "status": "rejected",
+   "context": "A reform that was tidy in arithmetic and failed because calendars carry meaning as well as numbers."
+  },
+  {
+   "claim": "Stonehenge in England was built as a calendar that counted the days of the year.",
+   "who": "Timothy Darvill, a British archaeologist, in 2022, answered by Giulio Magli and Juan Antonio Belmonte in 2023",
+   "for": "The monument lines up with midsummer sunrise and midwinter sunset. Darvill argued that the numbers of its great stones can be read as a count of 365 days with a leap day.",
+   "against": "Magli and Belmonte replied that the alignment to the solstices is real, but the day-count needs stones that are no longer there and rules chosen to make the numbers work. A solstice marker is not a full calendar.",
+   "status": "debated",
+   "context": "Everyone agrees the builders marked the longest and shortest days. The argument is over how much more to read into the stones."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The Sun, the Moon and the turning Earth do not keep time with each other. Is any one calendar the correct one?",
+   "kind": "deep",
+   "hint": "Ask what each calendar is trying to stay true to. Then ask what 'correct' could mean here."
+  },
+  {
+   "q": "Would a festival still be the same festival if its date were moved to fit the seasons better?",
+   "kind": "deep",
+   "hint": "Think about what makes Pongal Pongal: the date, the star position, the harvest, or the people doing it together."
+  },
+  {
+   "q": "A fast that moves through all the seasons, and a harvest feast that always stays in one season: what does each kind of calendar let people experience?",
+   "kind": "big",
+   "hint": "Imagine keeping the same festival in the rains, the cold and the heat. Then imagine it always in the same weather."
+  },
+  {
+   "q": "If a gift always creates a duty to give back, is any gift truly free? Does it matter?",
+   "kind": "big",
+   "hint": "Think of a time you gave something and wanted nothing. Did anything come back anyway?"
+  },
+  {
+   "q": "A konna tree and an almanac both 'know' when Vishu is near. Is that the same kind of knowing?",
+   "kind": "deep",
+   "hint": "List what the tree senses and what the almanac-maker calculates. Which of them can be surprised by an early summer?"
+  },
+  {
+   "q": "When a custom that people love harms birds or a river, who should decide what changes?",
+   "kind": "big",
+   "hint": "List everyone the custom touches. Which of them can speak at a meeting, and which cannot?"
+  },
+  {
+   "q": "In a tight crowd, nobody chooses where the crowd goes, yet the crowd moves. Who is moving it?",
+   "kind": "deep",
+   "hint": "Think about each person's small push, and what happens when thousands of small pushes add up."
+  },
+  {
+   "q": "Why does being in step with others, in a dance or a song, feel so different from doing the same thing alone?",
+   "kind": "big",
+   "hint": "Try clapping a beat alone and then with someone. Notice what changes in you."
+  }
+ ],
+ "story": {
+  "title": "Twice Round the Year",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Kozhikode, Kerala. The families are imagined. What is real: the Islamic calendar's festivals come about 11 days earlier each year and return to the same season in about 33 years. Onam follows the Sun's month of Chingam. Easter is the first Sunday after the first full moon after the March day of equal day and night. The new crescent is seen low in the west shortly after sunset. The children go up to look only after the Sun has fully set. Nobody should ever look at the Sun.",
+  "text": [
+   "On the twenty-ninth evening of Ramzan, the whole third floor went up to the terrace.",
+   "Ameena, who was nine, carried the mat. Her grandmother, Ummumma, came up slowly behind her, one hand on the rail. Devika from the flat opposite was already there with her uncle, Unni maman. Rosy aunty from the corner flat brought a flask of tea.",
+   "'Not yet,' said Ummumma, as the children ran to the west wall. 'Let the Sun go down completely. We do not look at the Sun. We look at the sky the Sun leaves behind.'",
+   "So they waited. The sky over the sea went from orange to a deep green-blue.",
+   "'If we see the new Moon tonight,' Ameena told Devika, 'tomorrow is Eid. If we do not, we fast one more day.'",
+   "Devika found this very strange. 'Onam is not like that. Onam is on the calendar. Why does nobody know when Eid is until the night before?'",
+   "'And why,' said Ameena, who had wondered about this all month, 'was Eid in the middle of the rains in my baby photos, and now it is in the hot weeks before the rains?'",
+   "Ummumma settled herself on the mat. 'How old am I, Ameena?'",
+   "'Seventy-five.'",
+   "'I kept my first full fast when I was nine, as old as you. Count.'",
+   "'That was sixty-six years ago,' said Devika, who was quicker at sums.",
+   "'Sixty-six years. When I was nine, Ramzan came in exactly this season, the hot weeks before the rains. The next year it came eleven days sooner. And the next, eleven days sooner again. I have broken my fast in June with the rain coming in sideways through the window. I have fasted in December, when the Sun sets early and the day is done before you are tired. When your mother was small, it had come all the way round to the heat again. Thirty-three years for one round. Now it has come round a second time. The Moon has walked me through the whole year twice.'",
+   "Ameena tried to imagine the same month being hot and rainy and cool.",
+   "'Our months follow only the Moon,' said Ummumma. 'Twelve Moons is eleven days less than a year. We let it be less.'",
+   "'Ours follow the Sun,' said Unni maman. He was the one who cooked the Onam sadya for the whole floor. 'Onam is in the month of Chingam, when the Sun is in one part of the sky. So it always comes when the heavy rain is ending and the flowers are out. If Onam moved to May there would be nothing to make the pookkalam with.'",
+   "'And we wait for everybody,' said Rosy aunty. 'For Easter, first the Sun must reach the day when light and dark are equal. Then we wait for the full Moon after it. Then we wait for the Sunday after that. Sun, Moon and week.'",
+   "'Three ways,' said Devika. 'And they never agree?'",
+   "'Hardly ever,' said Rosy aunty cheerfully.",
+   "It was Devika who saw it first. 'There!' Low over the water was the thinnest curve of light, like a paring from a fingernail. A minute later a shout went up from two terraces away, and then from the street.",
+   "'You saw it before any of us,' Ummumma told Devika. 'And it is not even your festival.'",
+   "'It is the same Moon,' said Devika.",
+   "In the morning Ameena carried plates of warm pathiri and sweet unnakkaya to both flats. On the way back she noticed the round cake tin on top of the fridge. It had been there since December.",
+   "'That is Rosy aunty's tin, from Christmas,' she said. 'We never gave it back.'",
+   "'I am giving it back today,' said Ummumma, filling it. 'A tin never goes home empty. That is the rule on this floor.'",
+   "'Then she will have to send our plate back with something in it. And Unni maman too.'",
+   "'At Onam, most likely.'",
+   "Ameena worked it out. 'So the tins and plates never stop going round. Nobody on this floor is ever even.'",
+   "'I should hope not,' said Ummumma. 'If we were even, we would have no reason to knock on each other's doors.'",
+   "Ameena took the tin across the corridor. Three calendars lived on that floor and almost never agreed on a date. The tins went round all the same. She thought about being forty-two, when Eid would come back to this season again. She wondered who would be standing at the west wall then."
+  ],
+  "epiphany": "The three families fix their festivals by three different readings of the sky, and the dates almost never match. Yet the crescent over the sea was one Moon, seen first by a child whose festival it was not. The dishes that pass between the doors keep a round of their own that belongs to no calendar.",
+  "ask": [
+   "Ummumma has kept the same fast in every kind of weather. What might she know about the year that someone whose festivals stay put does not?",
+   "Why do you think the rule on that floor is that a dish never goes home empty?",
+   "In 33 years, which season will Eid be in? Where do you think you will be?"
+  ],
+  "art": [
+   "A terrace at dusk in a seaside town with three families on a mat, the children at the west wall, and the sky still glowing after sunset.",
+   "A very thin crescent Moon low over the sea with a girl pointing at it.",
+   "A corridor with three doors, a girl carrying a round cake tin from one door to another."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "The earliest calendars in many lands counted twelve Moons and called that a year. It was believable, because twelve Moons bring the seasons round almost to where they began. Within a few years, though, harvest festivals fell before the harvest. People who watched the sky found the patch. A hymn of the Rig Veda already speaks of a thirteenth month. The Vedanga Jyotisha, an Indian text more than 2,000 years old, gives a rule of two extra months in every five years. By about 500 BCE, sky-watchers in Babylon were using the better rule of seven extra months in nineteen years, and Meton announced it in Athens in 432 BCE. In 46 BCE the astronomer Sosigenes of Alexandria helped Julius Caesar fix the Roman year at 365 and a quarter days. That was eleven minutes too long, and by 1582 the dates had slid ten days. Aloysius Lilius and Christopher Clavius designed the correction that most of the world now uses. In 499 CE Aryabhata had given the length of the year to within a few minutes. In 1955 Meghnad Saha's committee reviewed the many calendars then in use in India.",
+  "who": "Unnamed sky-watchers of India and Babylon, Lagadha (author of the Vedanga Jyotisha), Meton, Sosigenes, Aryabhata, Aloysius Lilius, Christopher Clavius, Meghnad Saha",
+  "when": "Before 1000 BCE to 1955 CE",
+  "wrong_idea": "Twelve Moon-months make a year, so a calendar of twelve Moons will keep festivals in their seasons."
+ },
+ "roots": {
+  "context": "You have measured the gap between the Moon's months and the Sun's year, and seen how many communities built their festivals around it. Now we ask what this says about the dates we take for granted, and about the sky we share.",
+  "deep_truth": {
+   "truth": "You laid twelve Moon-months along one Sun-year, and they stopped 11 days short. No whole number of months fills a year, and no whole number of days fills a month. The sky never handed anyone a calendar. Each calendar is a people's choice about which rhythm to follow and how to mend the gap. All of those choices were made by watching one Sun and one Moon.",
+   "habit": "We treat a date as a fact of nature, and 'our' festival day as simply the day it is. That makes other people's dates look odd or mistaken. The strips show that the mismatch is in the sky itself, and every calendar is one honest way of living with it.",
+   "evidence": "In the Two Calendars Test the twelve-month strip measured 354 against the year strip's 365. Three years left a gap of 33, more than one whole month, with no way to make the ends meet without adding or dropping something."
+  },
+  "three": {
+   "who_am_i": "The date of your birthday, and of every festival you keep, was fixed by people who chose one way of counting the sky. Under the counting is the sky itself, which you see with your own eyes. You belong to a community with its calendar, and you are also one of the watchers of the one sky.",
+   "what_is_life": "A konna tree, a coral and a falcon time their lives by the same Sun and Moon that set the festivals. Living beings are tuned to the sky's rhythms. Human festivals are one more way that life keeps time with the turning Earth.",
+   "what_is_this_world": "The day, the month and the year come from three separate motions that share no common measure. The world does not come cut into tidy units. The units are ours, and what is there to be measured is one sky in motion."
+  },
+  "thread": "Festival dates look like the thing that separates communities: yours is in January, mine moves, theirs needs a full moon. The strips on the floor show where the differences come from. Everyone faced the same 11-day gap, and each tradition chose its own way of living with it. Under the many calendars is one sky. Under the many ways of sharing food is one need, to be tied to others. Consciousness is the single ground from which the Sun, the Moon and all the watchers arise, so the many festivals are one world marking its own turning. Many scholars explain festivals fully by farming and social life, without this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Rig Veda 1.164.46",
+    "teaching": "Truth is one. The wise speak of it in many ways.",
+    "link": "The hymn speaks of the highest reality. The lesson offers a small, checkable likeness: one Moon and one Sun, and many correct calendars."
+   },
+   {
+    "source": "The Quran, chapter 10, verse 5",
+    "teaching": "The Sun was made a shining light and the Moon a light with measured stages, so that people may know the number of years and the count of time.",
+    "link": "The verse treats the Moon's phases as a clock set in the sky for everyone. That is exactly how a Moon calendar is used, and why the first crescent is looked for with the eyes."
+   },
+   {
+    "source": "Purananuru, poem 192, by Kaniyan Pungundranar, in Tamil, about 2,000 years old",
+    "teaching": "Every town is my town, and every person is my kin.",
+    "link": "The poet draws no line around his own people. A mela, a langar row and a plate passed across a corridor each act this out for a few hours."
+   }
+  ],
+  "science": [
+   {
+    "text": "The day, the lunar month and the year come from three separate motions whose lengths share no common measure.",
+    "status": "settled"
+   },
+   {
+    "text": "Moving and singing in time with others raises trust and the feeling of closeness, in the experiments done so far.",
+    "status": "idea"
+   }
+  ],
+  "other_view": {
+   "who": "Émile Durkheim, in The Elementary Forms of Religious Life, 1912, and many social scientists since",
+   "view": "Festivals are made by societies for their own needs: to mark the farming year, to renew ties and to teach the young who they are. The sense of something greater that people feel in the crowd is the force of the group itself, and nothing beyond it."
+  },
+  "practice": {
+   "title": "One sky",
+   "mins": 3,
+   "say": "After the Sun has fully set, stand at a window or on a balcony with a grown-up. Find the Moon if it is up. If it is not, look at the darkening sky. Take five slow breaths. On each breath, think of one family somewhere who keeps a different festival from yours and who can see this same sky tonight. Then stand quietly for a few breaths more.",
+   "kid": "After sunset, look at the sky from a window. Find the Moon if you can. Take five slow breaths. On each one, think of someone with a different festival who sees this same sky. Then stand quietly."
+  },
+  "ask": [
+   "If the sky gave no ready-made calendar, where do dates come from?",
+   "What is the same in every festival you know, under the different dates and foods?",
+   "When you saw the 11-day gap with your own strips, did any festival's moving date stop seeming strange?"
+  ],
+  "art": "A night sky with one Moon above a row of different rooftops, with a small lit window in each and a different festival decoration at each window."
+ },
+ "open_questions": [
+  {
+   "q": "Does the Moon's phase affect human sleep or mood?",
+   "why_open": "Some careful studies find a small effect on sleep, and others of the same size find none. No way is known for the Moon to act on a person indoors, and larger studies planned for this question are few."
+  },
+  {
+   "q": "How will a heating climate change the timing of harvests and flowering, and will festivals drift away from what they mark?",
+   "why_open": "Flowering and harvest dates are already shifting in many records. How fast they will go on shifting depends on future heating and on how each plant responds, which differs from plant to plant."
+  },
+  {
+   "q": "How do corals on a whole reef release their eggs on the same few nights?",
+   "why_open": "Moonlight, water temperature and day length each play a part, and some light-sensing molecules have been found in corals. How the corals combine these signals so exactly is still being worked out."
+  },
+  {
+   "q": "Why does moving in time with others change how people treat each other?",
+   "why_open": "Experiments show the effect. Researchers disagree about the cause: the body's own soothing chemicals, a blurring of the sense of self and other, or simply shared attention."
+  }
+ ],
+ "sources": {
+  "founder": [],
+  "science": [
+   "Report of the Calendar Reform Committee, Government of India (chair Meghnad Saha, secretary N. C. Lahiri), 1955",
+   "Aryabhata, Aryabhatiya, 499 CE",
+   "Lagadha, Vedanga Jyotisha",
+   "Wightman Garner and Harry Allard, 'Effect of the relative length of day and night on flowering', Journal of Agricultural Research, 1920",
+   "Peter Harrison and others, 'Mass spawning in tropical reef corals', Science, 1984",
+   "Yasuyuki Aono and Keiko Kazui, 'Phenological data series of cherry tree flowering in Kyoto, Japan', International Journal of Climatology, 2008",
+   "Marcel Mauss, The Gift, 1925",
+   "Scott Wiltermuth and Chip Heath, 'Synchrony and cooperation', Psychological Science, 2009",
+   "Bronwyn Tarr, Jacques Launay, Emma Cohen and Robin Dunbar, 'Synchrony and exertion during dance independently raise pain threshold and encourage social bonding', Biology Letters, 2015",
+   "Émile Durkheim, The Elementary Forms of Religious Life, 1912",
+   "Judy Shamoun-Baranes and others, 'Birds flee en mass from New Year's Eve fireworks', Behavioral Ecology, 2011",
+   "National Green Tribunal of India, order on glass-coated and nylon kite string, 2017",
+   "Dirk Helbing, Anders Johansson and Habib Al-Abideen, 'Dynamics of crowd disasters', Physical Review E, 2007",
+   "G. Keith Still, Introduction to Crowd Science, 2014",
+   "Rahul Mehrotra and Felipe Vera (editors), Kumbh Mela: Mapping the Ephemeral Megacity, 2015",
+   "John Wells, 'Coral growth and geochronometry', Nature, 1963",
+   "Christian Cajochen and others, 'Evidence that the lunar cycle influences human sleep', Current Biology, 2013",
+   "Leandro Casiraghi, Horacio de la Iglesia and others, 'Moonstruck sleep', Science Advances, 2021",
+   "Timothy Darvill, 'Keeping time at Stonehenge', Antiquity, 2022, and the reply by Giulio Magli and Juan Antonio Belmonte, Antiquity, 2023",
+   "UNESCO, Representative List of the Intangible Cultural Heritage of Humanity: Kumbh Mela, 2017"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. Written on paper, not tried at home. The main investigation needs a wall calendar or phone calendar that marks full moon and new moon days (most Indian printed calendars do), old newspaper, a ruler, a pencil, tape, and scissors used with a grown-up. Scale: 1 day is 1 millimetre. Three Sun-year strips of 365 mm and three Moon-year strips of 354 mm are laid end to end on the floor, which needs about 1.1 metres of clear floor. Checked by hand: 12 × 29.5 = 354. The gap is 11 mm after one year, 22 after two and 33 after three, which is more than one month of 29.5. And 365 ÷ 11 is about 33 years for a full round. If the calendar does not mark the Moon, use 29 and 30 days alternately. Festival rules for every later part: no fireworks or crackers, no lamp, candle or bonfire lit by a child, no kite with coated string, and never look at the Sun. Any Moon-watching is done after the Sun has fully set. No festival or community is placed above another, and no quiz item asks which festivals the child's own family keeps. The crowd card mentions deaths in a crush once and plainly: keep later parts calm and practical, with 112 first.",
+  "main_investigation": "The Two Calendars Test. First the child counts the days from each full moon to the next on this year's calendar and finds 29 or 30 each time. Then the child predicts if twelve Moon-months will fill a year. Paper strips of a Moon-year (354 mm) and a Sun-year (365 mm) are laid side by side for three years, and the growing gap is measured each year. The child works out when the gap passes a whole month and how many years a Moon-only festival takes to travel round the year.",
+  "verify": [
+   "Home trial of the Two Calendars Test: that 11 mm gaps are easy to see and measure with newspaper strips.",
+   "Lengths: lunar month 29 days 12 hours 44 minutes, year 365 days 5 hours 49 minutes, and that 235 months and 19 years differ by about two hours.",
+   "Solar festivals and dates: Pongal on 14 or 15 January, the mid-April new years, Poila Boishakh, Baisakhi, Songkran. That Ugadi is lunisolar.",
+   "The Parsi (Shahenshahi) calendar having no leap day and its new year now falling in August.",
+   "Rig Veda 1.25.8 on the extra month, and Rig Veda 1.164.46 wording. Quran 10:5 wording. Purananuru 192 wording and age.",
+   "Chinese New Year range (21 January to 20 February) and the Diwali range.",
+   "Full-moon festivals listed: Holi, Buddha Purnima, Raksha Bandhan, Guru Nanak's birthday, Karthigai Deepam, Passover, Mid-Autumn Festival. The Easter rule as stated. Losar at a new moon.",
+   "Day lengths: Chennai's longest day about an hour and a half longer than its shortest, Srinagar's more than four hours longer, Kochi's about an hour.",
+   "The two views on the date of Christmas.",
+   "Precession: about 26,000 years, one day in about 71 years, the match about 1,700 years ago, Hipparchus in the 2nd century BCE, and 'February in about 1,200 years'.",
+   "Calendar Reform Committee: set up in 1952, report in 1955, national calendar in use from 22 March 1957.",
+   "Kerala sometimes keeping Eid on a different day, and Turkey's use of calculation. Vakya and Drik almanacs in Tamil Nadu. Easter dates of Western and Orthodox churches one to five weeks apart.",
+   "Garner and Allard 1920. Konna flowering around Vishu and reports of early flowering. Sarhul and sal flowers. Coral spawning after the full moon. Amur falcons at Pangti in October and November. Neelakurinji every twelve years. Monica Gagliano's view as paraphrased.",
+   "Kyoto record from 812 CE and the 26 March 2021 peak. French grape-harvest records.",
+   "Harvest festival months: Onam, Nuakhai, Wangala, Magh Bihu, Baisakhi.",
+   "Mauss 1925. Potlatch ban from 1885 to 1951.",
+   "Langar numbers at the Golden Temple. The measure of food given before the Eid prayer. Rice set out for birds at Pongal (Kanu).",
+   "Wiltermuth and Heath 2009, and Tarr and Dunbar's dance studies.",
+   "Shamoun-Baranes 2011. Ahmedabad bird rescues. The 2017 tribunal ban. Rules on plaster of Paris idols.",
+   "Jupiter 11.86 years. Kumbh places. Mahamaham in 2016 and 2028. Twelve rivers with Pushkaram. UNESCO 2017. The 2025 visit count and 45 days.",
+   "Pushkar and Sonepur at Kartik full moon.",
+   "Crowd density limits of about five to six people per square metre. The crush at Prayagraj in January 2025.",
+   "Raja Ram Tiwari's camp from 1946. The Harvard study of the 2013 mela.",
+   "Moon moving away by 3.8 centimetres a year. Wells 1963: about 400 days in a year about 40 crore years ago.",
+   "Vedanga Jyotisha's five-year rule, Babylon's nineteen-year rule by about 500 BCE, Meton 432 BCE, Sosigenes 46 BCE, Lilius and Clavius 1582, Aryabhata's year length.",
+   "Cajochen 2013 and de la Iglesia 2021 as summarised. Elisabeth Achelis and the World Calendar. Darvill 2022 and the 2023 reply."
+  ],
+  "flashcard_words": [
+   "festival", "calendar", "day", "lunar month", "year", "leap day", "solar calendar", "lunar calendar", "lunisolar calendar", "extra month (adhika masa)", "full moon", "new moon", "crescent", "phase of the Moon", "tilt", "axis", "season", "longest day (solstice)", "equal day and night (equinox)", "wobble of the Earth's axis", "almanac", "harvest", "granary", "gift", "langar", "synchrony", "mela", "planet", "Jupiter", "orbit", "crowd density", "square metre", "crush", "climate", "volunteer"
+  ]
+ }
+}

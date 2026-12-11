@@ -1,0 +1,634 @@
+{
+ "id": "sci.energy.transfers.L5",
+ "title": "Energy transfers: counting how much is passed on, how much is wasted, and why none is ever lost",
+ "level": 5,
+ "summary": {
+  "text": "A marble rolls down a slope and hits a row of still marbles, and one marble leaves the far end. Did that marble get all the energy, most of it, or only some? In this lesson you measure the share of energy that gets through a chain, link by link, and find where the rest went. You learn to give that share a number called efficiency, to draw it, and to follow it through a power line, a cooking stove, a bicycle and a forest. Then you ask why the total of energy never changes, and who decides which part of it is called waste.",
+  "art": "A long V-shaped card channel sagging between two piles of books, a marble rolling down one side towards a row of four marbles at the bottom, and the last marble starting up the other side."
+ },
+ "intro": {
+  "hook": "Rub your palms together hard for ten seconds. Now hold them against your cheeks. Where did that heat come from? And where will it be one minute from now?",
+  "text": "Your arms moved, and the movement became heat in your palms. In a minute the heat will have gone into your cheeks and the air. No energy was made, and none will be destroyed. But some of it went where you wanted, and some did not. Today you will learn to count both parts.",
+  "art": "A child rubbing palms together with small heat lines rising, then holding the palms to the cheeks."
+ },
+ "outcomes": [
+  "I can explain that energy is never used up: it is passed on or changed in form, and the total stays the same.",
+  "I can draw an energy chain and put numbers of joules on each link.",
+  "I can measure what share of the energy gets through a row of marbles, and say where the rest went.",
+  "I can work out an efficiency: the useful energy out, divided by the total energy in.",
+  "I can show that the efficiencies of the links in a chain multiply, and draw the result as a Sankey diagram.",
+  "I can explain why wasted energy is nearly always heat, and why the same heat can be waste in one place and the useful part in another.",
+  "I can give examples from India of machines and stoves that waste less, and describe the debate about what happens when they do.",
+  "I can say why physicists hold that the total of energy cannot change, and where even that is still discussed."
+ ],
+ "explanations": [
+  {
+   "concept": "Energy is never used up. 'Used up' means it has gone where it is no longer useful to us",
+   "status": "defined",
+   "definition": "Energy can be passed from one thing to another and changed from one form to another. The total amount stays the same. This is called the conservation of energy.",
+   "description": "A torch goes dim, and people say the cell is used up. A scooter stops, and people say the petrol is finished. The Class 4 lesson on energy on the move follows such chains and finds that the energy has only moved on, mostly as heat. The Class 5 lesson on the laws of energy calls this the first law. This lesson takes the next step and counts. At each link of a chain, how much goes where we want it? How much goes elsewhere? One honest note before the counting begins. Physicists can count energy exactly. No one can yet say what energy is made of.",
+   "examples": [
+    "A phone that has 'run out of charge' has passed its energy to the screen, the speaker and the air around it as light, sound and heat.",
+    "A ball that has stopped bouncing has made the floor, the air and its own rubber very slightly hotter.",
+    "A dosa that has been eaten is not gone. Its energy is in the eater's movements, growth and body heat."
+   ],
+   "perspectives": [],
+   "one_view": "The conservation of energy has passed every test for more than 170 years. Why it holds, and whether it holds for the whole universe, come in later cards.",
+   "art": "A torch drawn dim, with arrows leaving it labelled light, heat and a little sound, and a box beside it marked 'total: the same as before'.",
+   "context": "This card states the rule the whole lesson counts with: energy moves and changes, and the total stays the same."
+  },
+  {
+   "concept": "An energy chain can carry numbers: the joule",
+   "status": "defined",
+   "definition": "The joule is the unit of energy. One joule is about the energy needed to lift a 100 gram tomato by one metre.",
+   "description": "To count, we need a unit. Scientists measure energy in joules, named after James Joule. One joule is small. Lifting a tomato from the floor to a table takes about one joule. So everyday amounts are large numbers. One idli gives your body about 2 lakh joules. An electricity bill counts in kilowatt-hours, and one kilowatt-hour is 36 lakh joules. Food packets use kilocalories, and one kilocalorie is about 4,200 joules. All of these measure the same thing. With one unit, we can write a number on every link of a chain and check that nothing is missing.",
+   "examples": [
+    "A marble of 5 grams lifted 20 centimetres stores about one hundredth of a joule.",
+    "A ceiling fan marked 75 watts takes 75 joules of electrical energy every second.",
+    "A phone battery holds about 50,000 joules when full, which is less than the energy in one idli."
+   ],
+   "perspectives": [],
+   "one_view": "The joule is a unit fixed by international agreement.",
+   "art": "A hand lifting a tomato from floor to table beside a 1 metre ruler, labelled 'about 1 joule', with an idli labelled 'about 2 lakh joules'.",
+   "context": "This card gives the unit that lets us put numbers on an energy chain."
+  },
+  {
+   "concept": "At every link of a chain, the energy splits: part goes on, and part goes somewhere else",
+   "status": "defined",
+   "definition": "When energy is passed on or changed in form, some of it nearly always goes to places we did not intend, mostly as heat and a little as sound.",
+   "description": "Roll a marble down one side of a sagging track, and it climbs the other side, but not quite as high. The height it reaches shows the energy it still has. Now stand a row of marbles at the bottom. The rolling marble stops, and the last marble in the row leaves and climbs. It should climb a little less high than a lone marble did. With a longer row, less again. Each collision makes a click, which is sound, and heats the glass a tiny bit. Swap one glass marble for a ball of atta dough, and almost nothing should come out at the far end. The dough took the energy, changed shape and became very slightly hotter.",
+   "examples": [
+    "On a carrom board, a striker that hits a coin head-on nearly stops, and the coin moves off a little slower than the striker came in.",
+    "A row of hanging steel balls, the desk toy called Newton's cradle, clicks for a long time and still stops in the end.",
+    "A cricket ball caught in a gloved hand passes its energy into the padding, which squashes and heats."
+   ],
+   "perspectives": [],
+   "one_view": "That real transfers always send some energy to unintended places is measured in every machine. The reason, counting arrangements, is in the Class 5 lesson on the laws of energy.",
+   "art": "A sagging V-channel with a marble released at a mark on the left, a row of three marbles at the bottom, and the last marble reaching a lower mark on the right, with small 'click' marks at each contact.",
+   "context": "This card gives the result of the Marble Relay: a little energy leaves the chain at every link."
+  },
+  {
+   "concept": "Efficiency: the share of the energy that goes where we want it",
+   "status": "defined",
+   "definition": "Efficiency is the useful energy that comes out, divided by the total energy that went in. It is usually written as a percentage.",
+   "description": "Engineers give the split a number. Suppose a marble is released 20 centimetres up the track, and the last marble of the row climbs to 14 centimetres. Then 14 parts out of 20 got through. Fourteen divided by 20 is 0.7, or 70 per cent. That is the efficiency of the relay. The other 30 per cent became heat and sound. Every machine has such a number. An old filament bulb turns about 5 per cent of its electrical energy into light. An LED bulb turns about 30 to 40 per cent into light. A large electric motor turns more than 90 per cent into movement. A petrol engine turns only about a quarter of the fuel's energy into movement.",
+   "examples": [
+    "The big transformers that change voltage on power lines pass on about 99 per cent of the energy. They still need cooling, because 1 per cent of a huge flow is a great deal of heat.",
+    "A clean, oiled bicycle chain passes on more than 95 per cent of the energy from the pedals to the wheel.",
+    "No machine has ever shown an efficiency above 100 per cent. That would mean energy from nowhere."
+   ],
+   "perspectives": [],
+   "one_view": "Efficiency is a definition. The figures for each machine are measured and vary a little with make and use.",
+   "art": "A bar divided into 100 small squares shown three times: 5 squares coloured for a filament bulb, about 35 for an LED bulb, about 90 for an electric motor.",
+   "context": "This card turns the split into one number that lets machines be compared."
+  },
+  {
+   "concept": "Along a chain, the efficiencies multiply, so long chains deliver little",
+   "status": "defined",
+   "definition": "The efficiency of a whole chain is found by multiplying the efficiencies of its links.",
+   "description": "One link at 90 per cent sounds good. But chains have many links, and each takes its share of what the one before delivered. Follow the light from an LED bulb back to a coal power station. Burn coal holding 100 joules. The power station turns about 35 of them into electrical energy. The power lines and transformers of India lose about 15 to 20 of every 100 units on the way, so about 29 joules reach the home. The LED turns about 35 per cent of that into light. Thirty-five per cent of 29 is about 10. So about 10 joules of light come from 100 joules of coal. The other 90 became heat somewhere along the way.",
+   "examples": [
+    "In the Marble Relay, if each collision passes on 9 parts in 10, then three collisions pass on about 7 parts in 10, because 0.9 times 0.9 times 0.9 is about 0.73.",
+    "An electric scooter charged from rooftop solar panels has a short chain. A petrol scooter's chain runs through an oil well, a refinery, a tanker lorry and an engine.",
+    "Shortening the chain, or improving its worst link, saves more than polishing a link that is already good."
+   ],
+   "perspectives": [],
+   "one_view": "Multiplying the links is arithmetic. The figures for power stations and power lines are published yearly and change a little from year to year.",
+   "art": "A chain of four boxes, coal, power station, power lines, LED bulb, with the numbers 100, 35, 29 and 10 on the arrows between them and a heat arrow leaving each box.",
+   "context": "This card shows why the number of links matters: shares multiply."
+  },
+  {
+   "concept": "A Sankey diagram draws an energy chain as arrows whose widths show the amounts",
+   "status": "defined",
+   "definition": "A Sankey diagram is a picture of a flow in which the width of each arrow is in proportion to the amount flowing.",
+   "description": "Numbers on a chain are easier to grasp as a picture. In 1898 the Irish engineer Captain Matthew Sankey drew the energy of a steam engine as one broad band entering from the left. Narrower bands peeled off, each as wide as the energy it carried: heat up the chimney, heat to the cooling water, friction. A thin band at the end showed the useful work. One look tells you where the big losses are. To draw one, choose a scale, such as 1 millimetre for each joule. Draw the input as a band of that width. At each link, split off a band for the energy that leaves, and carry the rest on. The widths going out must add up to the width coming in.",
+   "examples": [
+    "For the LED chain, a band 100 millimetres wide enters, bands of 65, 6 and 19 millimetres peel away as heat, and a band 10 millimetres wide arrives as light.",
+    "India's energy planners publish a Sankey diagram of the whole country's energy, from coal, oil, sunlight and wind on the left to homes, farms, factories and transport on the right.",
+    "In 1869 the French engineer Charles Minard used the same kind of drawing to show an army shrinking on a long march."
+   ],
+   "perspectives": [],
+   "one_view": "A Sankey diagram is a way of drawing. It adds no new science, and it makes missing energy easy to spot.",
+   "art": "A broad arrow entering from the left labelled '100 J coal', with three downward branches labelled as heat at the power station, the lines and the lamp, and a thin arrow leaving on the right labelled '10 J light'.",
+   "context": "This card gives a drawing tool that shows a whole energy chain at a glance."
+  },
+  {
+   "concept": "The energy that leaves a chain is nearly always heat, spread too thinly to use again",
+   "status": "defined",
+   "definition": "Wasted energy is energy that goes to a place or a form we did not want. It usually ends as low-temperature heat in the surroundings.",
+   "description": "Where does the unwanted share go? Follow any chain and you find the same few exits. Surfaces that rub turn movement into heat by friction. Wires heat up as electric current passes through them. Air stirred by a fan blade or a moving car ends as slightly hotter air. Sound fades into heat as well. All of these exits lead to the same place: the air, the ground and the water around us, made a tiny bit hotter. The energy is all still there. But it is now spread among countless particles at nearly the temperature of everything else, and no machine can gather it back cheaply. The Class 5 lesson on the laws of energy explains why spreading runs one way.",
+   "examples": [
+    "The back of a phone gets hot during a long video call. That heat is the share of the battery's energy that did not become light, sound or signals.",
+    "A mixer-grinder jar is hot after making chutney. The motor's movement ended as heat in the food and the jar.",
+    "After a bus brakes at a signal, the brake drums are hot. The energy of the moving bus has gone into them."
+   ],
+   "perspectives": [],
+   "one_view": "That waste energy ends as spread-out heat is measured wherever anyone has looked.",
+   "art": "Four small scenes, a phone, a mixer jar, a brake drum and a wire, each with wavy heat lines, all joined by arrows to one large faintly glowing cloud labelled 'the surroundings, very slightly hotter'.",
+   "context": "This card follows the wasted share to where it ends up."
+  },
+  {
+   "concept": "Whether heat counts as waste depends on what you wanted",
+   "status": "defined",
+   "definition": "'Useful' and 'wasted' are not kinds of energy. They are labels that depend on the purpose of the person or the living being who is using the energy.",
+   "description": "An old filament bulb is a poor lamp, because 95 per cent of its energy becomes heat. Put the same bulb in a box of newly hatched chicks on a cold night in Coonoor, and the heat is the point. The bulb is now a good heater that gives a little light as well. The physics did not change. The purpose did. Engineers use this. In a sugar mill, the crushed cane stalks are burnt to make steam. The steam first spins a turbine to make electricity. The same steam, now cooler, then boils the cane juice. Heat that one job cannot use is handed to a job that needs less. This is called cogeneration.",
+   "examples": [
+    "An electric room heater is close to 100 per cent efficient, because heat is what it is for.",
+    "Many sugar mills in Maharashtra, Karnataka, Tamil Nadu and Uttar Pradesh make electricity and process heat from the same fire and sell the spare electricity.",
+    "In Stockholm, heat from rooms full of computers is piped into the system that heats nearby homes.",
+    "In a Chennai summer, the heat from a fridge's back coil is a nuisance. In a Srinagar winter the same heat is welcome."
+   ],
+   "perspectives": [
+    {
+     "who": "Engineers who design machines",
+     "explanation": "A machine has a stated job. Useful energy is the part that does that job, and the rest is loss. Without a fixed purpose, efficiency cannot be worked out at all."
+    },
+    {
+     "who": "Ecologists, who study how living beings depend on each other",
+     "explanation": "In a forest, nothing is waste. The heat a deer's body gives off, their dung and finally their body all become the supply of other living beings. 'Waste' appears only when we look at one user alone."
+    }
+   ],
+   "art": "The same glowing filament bulb drawn twice: over a reading desk with most of its output crossed out as waste, and in a box of chicks with most of its output ticked as useful.",
+   "context": "This card shows that 'wasted' is a label that comes from a purpose, and that the same heat can be either."
+  },
+  {
+   "concept": "Engineers catch energy before it spreads, and send it back into the chain",
+   "status": "defined",
+   "definition": "Energy recovery means collecting energy that would have been wasted and using it again, before it has spread into the surroundings.",
+   "description": "If waste is energy that has spread out, the trick is to catch it first. An ordinary brake turns a train's movement into heat in the brake blocks. In regenerative braking, the motors of an electric train are switched to work as generators while the train slows. The train's movement becomes electrical energy and goes back into the overhead line, where another train can use it. The Delhi Metro has used this since its early years and recovers roughly a third of the energy its trains draw. Electric scooters and cars do the same on a smaller scale. Heat can be caught too. A heat exchanger passes hot outgoing gas or water close to the cold incoming supply, so the heat crosses over.",
+   "examples": [
+    "An electric car going down the ghat road from Ooty to Mettupalayam can arrive with more charge than it had at the top.",
+    "In a dairy, hot milk that has just been heated to make it safe is run past cold incoming milk in thin plates. The outgoing milk cools and the incoming milk heats, with little fuel.",
+    "Your nose is a heat exchanger. Air breathed out gives some of its heat and water back to the passages that the next cold breath will cross."
+   ],
+   "perspectives": [],
+   "one_view": "Energy recovery is everyday engineering. The exact share recovered depends on the route, the timetable and the machine.",
+   "art": "An electric metro train slowing into a station with an arrow from its wheels up to the overhead wire and along to a second train that is speeding up.",
+   "context": "This card shows how part of the wasted share can be caught and reused."
+  },
+  {
+   "concept": "India's star labels and the switch to LED bulbs: efficiency as public policy",
+   "status": "defined",
+   "definition": "An energy label tells a buyer how much electrical energy an appliance needs for the same job. In India the Bureau of Energy Efficiency gives appliances one to five stars.",
+   "description": "A buyer in a shop cannot see efficiency. So in 2006 India's Bureau of Energy Efficiency began to put star labels on appliances. More stars mean less electricity for the same cooling, washing or lighting. In 2015 the government began a programme named UJALA, which sold LED bulbs at low prices. More than 36 crore bulbs were handed out. An LED bulb of about 9 watts gives roughly the light of an old 60 watt filament bulb. Ceiling fans show the same story. An ordinary fan takes about 75 watts. A fan with a newer kind of motor moves the same air with about 30 watts.",
+   "examples": [
+    "A five-star fridge and a two-star fridge of the same size keep food equally cold. The label on each shows how many kilowatt-hours it should need in a year.",
+    "Swapping one 60 watt bulb used 5 hours a day for a 9 watt LED saves about 93 kilowatt-hours in a year.",
+    "A cheaper appliance with fewer stars can cost more in the end, once the electricity is paid for."
+   ],
+   "perspectives": [],
+   "one_view": "The labels and programme figures are published by the Government of India. How much energy the country saves as a result is discussed in the card on the rebound effect.",
+   "art": "An Indian appliance star label with five stars, three of them filled, beside a 9 watt LED bulb and a 60 watt filament bulb giving the same circle of light.",
+   "context": "This card shows efficiency at work in Indian shops and homes."
+  },
+  {
+   "concept": "The kitchen's energy chain: chulha, gas stove and induction stove",
+   "status": "defined",
+   "definition": "A stove's efficiency is the share of the fuel's or the electricity's energy that ends up in the pot and the food.",
+   "description": "Cooking is the energy chain that every home runs daily. On an open three-stone fire or a simple mud chulha, only about 10 to 15 per cent of the wood's energy enters the pot. The rest heats the air and leaves as smoke. A gas stove puts about 55 to 60 per cent into the pot. An induction stove, which heats the base of the pot directly, reaches about 85 per cent. A pressure cooker helps any of them, because the food cooks in less time. The wasted share of a chulha matters for another reason. Its smoke fills the kitchen, and the people who cook, most often women, breathe it for hours.",
+   "examples": [
+    "A lid on a pot keeps in heat that would leave with the steam, so less fuel is needed.",
+    "A flame that licks up the sides of a small pot is heating the kitchen air, not the food.",
+    "Soaking dal or rajma for some hours shortens the cooking time, and so shortens the energy chain."
+   ],
+   "perspectives": [
+    {
+     "who": "Kalpana Balakrishnan of Sri Ramachandra Institute in Chennai, and other researchers of household air",
+     "explanation": "They have measured the smoke that women and young children breathe beside wood and dung fires in Indian homes, and linked it to illness of the lungs and heart. For them, a cleaner stove is first a matter of health, and efficiency comes second."
+    },
+    {
+     "who": "Many families who cook on wood fires",
+     "explanation": "Wood, twigs and dung cakes can be gathered without money, and a gas cylinder cannot. Some foods taste right only from a fire, and the fire's smoke keeps insects from the thatch. A stove that scores well in a laboratory may not suit the pots, the fuel and the dishes of a home."
+    },
+    {
+     "who": "Engineers who design improved chulhas",
+     "explanation": "A chulha with a closed firebox and a chimney can roughly double the share of heat that reaches the pot, and take the smoke outside. Many designs have failed because the designers did not first ask the cooks what they needed."
+    }
+   ],
+   "art": "Three stoves side by side, a mud chulha, a gas stove and an induction stove, each with the same pot and a bar beneath showing 10 to 15, 55 to 60 and 85 squares coloured out of 100.",
+   "context": "This card applies efficiency to cooking, and shows that the best choice depends on more than one number."
+  },
+  {
+   "concept": "A body is an energy changer too, and a person on a bicycle is among the most efficient travellers known",
+   "status": "defined",
+   "definition": "Muscles turn about a fifth to a quarter of the energy from food into movement. The rest becomes heat.",
+   "description": "Your own body runs an energy chain. Food energy is released in your cells, and your muscles turn part of it into movement. That part is about 20 to 25 per cent, similar to a petrol engine. The rest becomes heat, which is why running makes you hot. Because the chain inside a body is fixed, the way to travel well is to waste less of the movement. Walking wastes energy at every step, as each leg is swung, stopped and lifted. A bicycle carries the body's weight on wheels and passes the legs' push smoothly to the road. A person cycling uses about a fifth of the energy of a person walking the same distance.",
+   "examples": [
+    "In 1973 the engineer S. S. Wilson compared the energy needed to move one gram of body over one kilometre for many animals and machines. A person on a bicycle came out best, ahead of a salmon, a horse and a jet plane.",
+    "A hummingbird hovering, a mouse running and a bee flying use much more energy for each gram than a cyclist does.",
+    "Shivering is muscles working with almost no movement, so nearly all the energy becomes heat. In the cold that heat is the useful part."
+   ],
+   "perspectives": [],
+   "one_view": "The efficiency of muscle and the cost of travel for different animals have been measured many times with close agreement.",
+   "art": "A girl on a bicycle beside a walking girl, each with a food-energy bar above, the cyclist's bar one fifth as long, and small heat lines rising from both.",
+   "context": "This card finds the same split of useful movement and heat inside the body."
+  },
+  {
+   "concept": "Living energy chains: about 1 part in 100 of sunlight is stored by plants, and about 1 part in 10 passes up at each step of feeding",
+   "status": "defined",
+   "definition": "A food chain is an energy chain. Plants store a small share of the sunlight that reaches them. Each living being that eats another stores only a small share of the energy eaten.",
+   "description": "Now count the longest chain of all. Sunlight falls on a field of grass. The grass plants store about 1 per cent of that energy as new growth. A chital deer who eats the grass uses most of that energy to move, to stay at a steady temperature and to live. Only about a tenth becomes more deer. A tiger who eats the deer keeps about a tenth again. Multiply the links, as for any chain. From 10,000 joules stored in grass, about 1,000 become deer and about 100 become tiger. In 1942 the young American ecologist Raymond Lindeman worked this out for a lake. The figure of one tenth is a rough average, and real figures range widely.",
+   "examples": [
+    "A tiger in Bandipur or Kanha needs a home range of many square kilometres, because each tiger depends on a very large amount of plant growth.",
+    "A field of ragi feeds many more people when they eat the grain themselves than when the grain is fed to chickens and the people eat the chickens.",
+    "The 'lost' nine tenths at each step is not lost. It is the energy the deer and the tiger lived on, and it left them as heat."
+   ],
+   "perspectives": [
+    {
+     "who": "Raymond Lindeman, in 1942",
+     "explanation": "An ecosystem can be understood by following its energy from one feeding level to the next, with a fairly steady share passed up each time."
+    },
+    {
+     "who": "Ecologists since the 1970s",
+     "explanation": "The share passed on ranges from about 1 part in 100 to more than 3 parts in 10, depending on the living beings. Many also feed at several levels at once, so neat levels are a simplification."
+    }
+   ],
+   "art": "A pyramid of three layers, a wide layer of grass, a narrower layer of deer and a small top layer with one tiger, labelled 10,000, 1,000 and 100 joules, with heat arrows leaving each layer.",
+   "context": "This card uses multiplying efficiencies to explain why there are few large hunters and many plants."
+  },
+  {
+   "concept": "Cold light: a firefly turns chemical energy into light with very little heat",
+   "status": "defined",
+   "definition": "A firefly makes light by a chemical reaction inside special cells. Much of the reaction's energy leaves as light, and the firefly's light organ stays cool.",
+   "description": "A filament bulb makes light by getting very hot, and wastes 95 per cent. A firefly has a different way. In a firefly's light organ, a molecule called luciferin joins with oxygen, helped by an enzyme. The reaction gives off light directly, and the organ does not heat up. For decades books said that nearly 90 of every 100 reactions gave a flash of light, from a measurement made in 1960. In 2008 a team in Japan measured again with better instruments and found about 41 in 100. That is still far better than a filament. LED lamps also make light directly, without needing to be hot, though by a different route.",
+   "examples": [
+    "In the weeks before the monsoon, thousands of fireflies flash together in forests of the Western Ghats, such as those near Bhandardara in Maharashtra and in the Anamalai hills of Tamil Nadu.",
+    "Glowing fungi on rotting wood, and many living beings of the deep sea, also make cold light.",
+    "Doctors and biologists use the firefly's enzyme in the laboratory to show, by a glow, where a certain reaction is happening."
+   ],
+   "perspectives": [],
+   "one_view": "That firefly light is made chemically with little heat is agreed. The exact share of reactions that give light was corrected in 2008 and may be refined again.",
+   "art": "A firefly on a leaf at dusk with a glowing tail and no heat lines, beside a filament bulb with many heat lines, and a small sign on each showing a hand that can or cannot touch.",
+   "context": "This card shows a living being who avoids the heat step that makes old lamps so wasteful."
+  },
+  {
+   "concept": "Does better efficiency always mean less energy used? The rebound effect",
+   "status": "debated",
+   "definition": "The rebound effect is the increase in the use of something after it becomes cheaper to run. It takes back part of the energy that better efficiency would have saved.",
+   "description": "It seems obvious that efficient machines save energy. In 1865 the English economist William Stanley Jevons noticed something odd. Steam engines had become far more efficient with coal, and Britain was burning more coal than ever, not less. Efficient engines made steam power cheap, so people found a thousand new uses for it. The same can happen today. When light is cheap, people leave more lamps on and light more places. When cars go further on a litre, people drive further. Researchers agree that some of the saving is taken back. They disagree on how much, and on whether it matters.",
+   "examples": [
+    "A family that replaces five filament bulbs with LEDs, and then adds lights to the balcony and the stairs, has taken back part of the saving.",
+    "A family that had one dim bulb and can now afford to light a room where children study has gained something real. The extra use is not a failure."
+   ],
+   "perspectives": [
+    {
+     "who": "William Stanley Jevons in 1865, and later Daniel Khazzoom, Leonard Brookes and Harry Saunders",
+     "explanation": "Across a whole economy, cheaper energy services lead to growth and new uses. The rebound can be large, and in some cases total energy use ends higher than before."
+    },
+    {
+     "who": "Kenneth Gillingham and colleagues, in a 2013 article in the journal Nature",
+     "explanation": "Measured rebounds are real but modest. In most studies well under half the saving is taken back. Efficiency still saves energy and should not be doubted because of rebound."
+    },
+    {
+     "who": "Researchers on energy and poverty in India and Africa",
+     "explanation": "Where people have too little light, cooling or transport, using more is a gain in health and learning. For them, rebound is the purpose of efficiency and not a flaw in it."
+    }
+   ],
+   "art": "A see-saw with a single LED bulb on one side labelled 'each lamp uses less' and a whole street of lit windows on the other labelled 'more lamps are lit'.",
+   "context": "This card gives a real debate: a more efficient machine does not by itself guarantee that less energy is used in all."
+  },
+  {
+   "concept": "Why the total of energy never changes: Emmy Noether's answer",
+   "status": "defined",
+   "definition": "Noether's theorem shows that energy is conserved because the laws of nature are the same at every moment in time.",
+   "description": "For seventy years physicists knew that energy is conserved and did not know why. In 1918 the German mathematician Emmy Noether proved a remarkable link. If the laws of nature do not change from one moment to the next, then a certain quantity must stay constant. That quantity is energy. Here is a way to see it. Suppose gravity were weaker every Tuesday. You could lift a heavy stone on Tuesday, when lifting is cheap, and let it fall on Wednesday, when falling gives more back. You would gain energy from nowhere, week after week. Because the laws are the same on every day, no such trick is possible.",
+   "examples": [
+    "The same theorem shows that another quantity, momentum, is conserved because the laws of nature are the same in every place.",
+    "Noether worked at the University of Göttingen. For years she was not allowed a paid post because she was a woman, and she lectured under the name of a male colleague, David Hilbert.",
+    "Albert Einstein wrote in 1935 that she was the most significant creative mathematical genius produced since the higher education of women began."
+   ],
+   "perspectives": [],
+   "one_view": "Noether's theorem is a proved piece of mathematics and is used across all of modern physics.",
+   "art": "A calendar week with a small figure lifting a stone easily on 'Tuesday' and the stone falling hard on 'Wednesday', crossed out, and beside it a woman at a blackboard.",
+   "context": "This card gives the deepest known reason for the rule that the whole lesson has been using."
+  },
+  {
+   "concept": "Is energy conserved for the whole expanding universe? Physicists give different answers",
+   "status": "debated",
+   "definition": "Space itself is stretching, so the universe is not the same from one moment to the next. Noether's reason for conservation then does not apply in a simple way to the universe as a whole.",
+   "description": "Emmy Noether showed that energy is conserved when the laws of nature give the same results from one moment to the next. That is a condition. For any experiment on Earth, they do. But the universe as a whole is expanding. Light that has travelled for billions of years has been stretched along with space, and stretched light carries less energy. The faint glow left from the early universe has lost almost all the energy it began with. Where did that energy go? Physicists agree on the sums and disagree on how to say the answer in words. Energy is conserved, with complete accuracy, in every region small enough to test. For the universe as a whole, the question may not even have a clear meaning.",
+   "examples": [
+    "The glow left from the early universe has been stretched about 1,100 times, from light and infrared to microwaves.",
+    "No machine on Earth can use this effect to get free energy, because no laboratory spans a stretching universe."
+   ],
+   "perspectives": [
+    {
+     "who": "The physicist Sean Carroll, in an essay of 2010",
+     "explanation": "The honest statement is that energy is not conserved in an expanding universe. The equations say exactly how it changes, and we should not pretend otherwise."
+    },
+    {
+     "who": "The astrophysicist Tamara Davis, in Scientific American in 2010",
+     "explanation": "Energy is conserved locally, everywhere and always. For the universe as a whole there is no agreed way to add up a total, so asking whether the total is conserved is asking a question that has no definite answer."
+    },
+    {
+     "who": "Physicists who count the energy of gravity",
+     "explanation": "If gravity is given a negative energy, the loss by light can be balanced and the total kept constant, perhaps at exactly zero. Others object that the energy of gravity cannot be pinned to any place."
+    }
+   ],
+   "art": "A balloon being blown up with a wavy line drawn on it, the wave stretching longer as the balloon grows, and a question mark beside a small 'energy' meter.",
+   "context": "This card says honestly where the rule 'energy is never lost' is still being discussed, at the scale of the whole universe."
+  },
+  {
+   "concept": "Nothing comes from nothing: an Indian debate about causes that is older than the science of energy",
+   "status": "idea",
+   "definition": "Thinkers of the Samkhya school held that an effect already exists in its cause in a hidden form. Thinkers of the Nyaya and Vaisheshika schools held that an effect is something new.",
+   "description": "Long before anyone measured energy, Indian philosophers argued about whether anything truly new can appear. The Samkhya school said no. Oil comes from sesame seeds because the oil was already in the seeds. Curd comes from milk and never from water. What we call making is only a change of form, they said, and nothing comes from nothing. The Nyaya and Vaisheshika schools disagreed. A pot is a new thing, they said. Before the potter worked, there was clay and no pot, and a pot can hold water as a lump of clay cannot. These were arguments about being and cause, reached by reasoning. They are not the measured law of energy, though the Samkhya view runs close to it.",
+   "examples": [
+    "The Samkhya view is close to the modern rule for energy: the amount is the same before and after, and only the form differs.",
+    "The Nyaya view also fits something real. When energy changes form, new things do become possible. A lit lamp can do what a charged cell alone cannot."
+   ],
+   "perspectives": [
+    {
+     "who": "Ishvarakrishna, in the Samkhya Karika, verse 9, about the 4th century CE",
+     "explanation": "The effect exists in the cause, because what does not exist cannot be produced, because a thing is made only from its own proper material, and because not everything can come from everything."
+    },
+    {
+     "who": "The Nyaya and Vaisheshika schools",
+     "explanation": "If the pot already existed in the clay, the potter's work would be pointless and we would see the pot before it was made. So the effect is a new beginning."
+    },
+    {
+     "who": "Lucretius, in Rome, about 55 BCE, in On the Nature of Things, Book 1",
+     "explanation": "Nothing can be made from nothing, and nothing can be brought to nothing. He argued this from the regular way that each kind of seed gives each kind of plant."
+    }
+   ],
+   "art": "A heap of sesame seeds beside a small pot of oil, and a lump of clay beside a finished clay pot, with a question mark between each pair.",
+   "context": "This card places the idea of conservation in a much older argument about whether anything new can come to be."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "A machine that gives out more energy than it takes in has never been built, and patent offices no longer examine such claims without a working model.",
+   "evidence": "The Paris Academy of Sciences stopped considering designs for self-running machines in 1775, after a long run of failures. Every device tested since has been found to have a hidden supply or to stop. The Class 5 lesson on the laws of energy tells more of this history."
+  },
+  {
+   "text": "Steam from one boiling pan can be used to boil the next, and the next, if each is kept at a lower pressure.",
+   "evidence": "Norbert Rillieux, a Black American engineer born in New Orleans, patented this method for sugar factories in the 1840s. It cut the fuel needed to thicken cane juice by more than half. It is still used in sugar mills across India and in making milk powder and salt."
+  },
+  {
+   "text": "A warm-blooded animal uses several times more food energy than a cold-blooded animal of the same size.",
+   "evidence": "Measurements of oxygen use show that a mammal or a bird at rest uses roughly five to ten times the energy of a lizard or a snake of the same weight, because the mammal or bird holds a steady body temperature. So a python can go for weeks between meals, and a shrew of the same weight as a small lizard must eat every few hours."
+  },
+  {
+   "text": "Most of the energy of the petrol in a car never reaches the wheels.",
+   "evidence": "Tests of cars on rolling roads, published by government laboratories in several countries, find that about two thirds or more of the fuel's energy leaves as heat from the engine and the exhaust. A further share is lost in the gears and in idling. Only about one fifth or less moves the car."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Wasted energy is energy that has been destroyed.",
+   "who": "Everyday speech, and many advertisements",
+   "for": "After a machine has run, the fuel is gone, and nothing useful is left to show for the wasted part.",
+   "against": "Whenever the heat, sound and other outputs have been measured, they add up to the energy that went in. The wasted part exists as heat in the surroundings.",
+   "status": "rejected",
+   "context": "This is the idea the whole lesson tests with numbers."
+  },
+  {
+   "claim": "Making machines more efficient will, by itself, bring down the total energy that people use.",
+   "who": "Many governments and campaigners",
+   "for": "Each efficient appliance does use less for the same job, and measured national savings are large.",
+   "against": "Since Jevons in 1865, studies have found that cheaper energy services lead people to use more of them. Part of the saving is taken back, and how large a part is disputed.",
+   "status": "debated",
+   "context": "This is here because the rebound debate decides how far efficiency alone can be relied on."
+  },
+  {
+   "claim": "The total energy of the universe is exactly zero.",
+   "who": "Edward Tryon in 1973, and later Alan Guth, Stephen Hawking and others",
+   "for": "The positive energy of all matter and light may be exactly balanced by the negative energy of gravity. A universe with zero total energy could arise without breaking the conservation of energy.",
+   "against": "In Einstein's theory of gravity there is no agreed way to say where the energy of gravity is or to add it up for the whole universe. Many physicists think the statement cannot be tested.",
+   "status": "minority",
+   "context": "An idea, not a finding. It shows how far the question 'is the total fixed?' can be pushed."
+  },
+  {
+   "claim": "'Forms of energy' is a misleading way to teach, and we should speak only of energy stores and the pathways between them.",
+   "who": "The Institute of Physics in Britain and several science educators, since about 2005",
+   "for": "A long list of forms, light energy, sound energy, heat energy, can make energy sound like a substance that keeps turning into different substances. Stores and pathways keep attention on where the energy is and how it gets there.",
+   "against": "Engineers, biologists and most textbooks, including India's, use forms without confusion, and the two ways of speaking give the same numbers. The Class 4 lesson on energy on the move gives both.",
+   "status": "debated",
+   "context": "A disagreement about words, not about nature. It is here so that a child who meets both ways of speaking knows that they describe the same thing."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The marble relay 'lost' three tenths of its energy, and you know that energy is never lost. So what exactly was lost?",
+   "kind": "deep",
+   "hint": "Ask what you could do with the energy before the relay that you cannot do with it afterwards."
+  },
+  {
+   "q": "The same heat is waste from a lamp and the useful part from a heater. If the label depends on who is asking, is there such a thing as waste in nature?",
+   "kind": "deep",
+   "hint": "Think of a forest floor. Then think of a city's rubbish. What is different?"
+  },
+  {
+   "q": "A gas stove wastes less heat than a chulha. A family may still prefer the chulha. Who should decide what counts as the better stove?",
+   "kind": "big",
+   "hint": "List what each stove gives and costs: money, time, health, taste, smoke. Who feels each cost?"
+  },
+  {
+   "q": "If more efficient lamps lead people to light more places, has energy been saved? Has anything better than saving happened?",
+   "kind": "big",
+   "hint": "Think about one family with too much light and another with too little."
+  },
+  {
+   "q": "Energy is conserved because the laws of nature are the same today as tomorrow. How do we know that the laws will be the same tomorrow?",
+   "kind": "deep",
+   "hint": "Think about what evidence we have, and whether evidence from the past can ever prove something about the future."
+  },
+  {
+   "q": "Only one part in a thousand of the sunlight that falls on a grassland ends up as tiger. Is the tiger an inefficient use of sunlight?",
+   "kind": "big",
+   "hint": "Ask whose purpose the word 'use' assumes. Then ask what the other 999 parts did along the way."
+  },
+  {
+   "q": "Emmy Noether found the reason for one of the deepest laws of physics and was not allowed a paid post. What did the world risk losing, and how often might it have lost such things?",
+   "kind": "big",
+   "hint": "Think about who is in the room when discoveries are made, and who is kept outside."
+  },
+  {
+   "q": "Physicists can count energy to many decimal places and cannot say what energy is. Is it enough to be able to count something without knowing what it is?",
+   "kind": "deep",
+   "hint": "Think of other things you can count or measure without being able to say what they are. Time is one."
+  }
+ ],
+ "story": {
+  "title": "The Steam That Worked Three Times",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set at a sugar mill near Mandya, Karnataka. The people and the mill are imagined. What is real: sugar mills burn bagasse, the crushed stalks of cane, to raise steam. The steam drives a turbine and is then used to boil the juice in a row of vessels, each heated by the vapour of the one before, a method patented by Norbert Rillieux in the 1840s. Village jaggery sheds, called alemane in Kannada, also burn bagasse. The percentages in the story are rounded and differ from mill to mill.",
+  "text": [
+   "The chimney of the sugar mill stood taller than any coconut tree in Mandya district, and a long white plume leaned away from its top. Chaitra, who was eleven, had looked at it from the school bus every day of the crushing season.",
+   "'All that heat going up into the sky,' she said. 'What a waste.'",
+   "Shanthamma, who lived two doors from Chaitra, was the mill's boiler engineer. On Sunday she took Chaitra and her classmate Imran through the gate, with hard hats that slid over their eyes. An old farmer named Basavaraju came too. He had brought his cane in that morning and had nothing to do until it was weighed.",
+   "They began where the cane was crushed between steel rollers. Juice ran one way. A pale, stringy heap of squashed stalks came out the other. 'Bagasse,' said Shanthamma. 'This is our fuel. The cane plant stored sunlight in the stalks all year. We burn the stalks to raise steam.'",
+   "Through a small thick window in the boiler wall they saw a roar of orange. 'The steam leaves here at more than 400 degrees, pushing very hard. Now follow it.'",
+   "The steam went first to a hall where a machine the size of a bus whined steadily. 'The turbine. The steam pushes its blades round, and that makes electricity. Enough for the mill, and some for the town. When the steam comes out, it has dropped to about 130 degrees. Is it waste now?'",
+   "'It is still hot,' said Imran.",
+   "'Too cool to make more electricity worth having. So yes, for the turbine it is finished.' She led them on to a row of tall closed vessels joined by fat pipes. 'But cane juice boils at a little over 100. So the same steam goes round the first vessel and boils the juice. The vapour that rises off that juice is cooler again, and we pipe it to the second vessel, where we keep the pressure lower so the juice boils more easily. And that vapour heats the third. An engineer named Norbert Rillieux worked this out in America, long ago. People there did not want to listen to him at first, because he was a Black man.'",
+   "'The steam works three times,' said Chaitra.",
+   "'Four, here. After the last vessel we have warm water, about 45 degrees. We use it to wash the cane.' Shanthamma spread her hands. 'From every 100 parts of heat in the bagasse, about 15 become electricity and about 60 go into boiling juice. So tell me, at which step did the heat become waste?'",
+   "Chaitra opened her mouth and found that she had no answer. At every step, someone had stood ready with a job that needed a little less.",
+   "Basavaraju had said nothing so far. Now he laughed. 'You talk as if you invented this. My mother ran an alemane, a jaggery shed, behind our house. We crushed the cane with bullocks. We burnt the bagasse under the pan. The smoke kept the mosquitoes from the calves. We sat round the furnace mouth on January nights. The ash went on the fields. I never once heard the word waste.'",
+   "'Ajja, with respect,' said Shanthamma, 'I have measured sheds like that. Of every 100 parts of heat, perhaps 15 reached the juice. The rest went up the flue.'",
+   "'Up the flue and into us, sitting there. Into the calves. You did not measure that.'",
+   "Shanthamma thought about it. 'No. My instruments were on the pan. I measured the job I was asked about.' She smiled. 'By my sums your mother's shed wasted most of its heat. By yours it wasted almost none. I think we are counting different things.'",
+   "'So who is right?' asked Imran.",
+   "'Whose purpose are we counting?' said Chaitra slowly. 'The pan's, or the family's?'",
+   "They came out behind the mill, where the last warm water ran down a channel to a pond. A pond heron stood in the shallows, and a thin mist rose where the water met the cold morning air.",
+   "'There,' said Shanthamma. 'That is where I finally give up. Forty-five degrees. I have no job left that wants it. And the 25 parts that go up the chimney, I have not caught either. I am working on that.'",
+   "Chaitra watched the mist curl and disappear. Somewhere inside that warm water was sunlight that a cane plant had stored last year. The sunlight had driven a turbine, boiled juice three times and washed tomorrow's cane. Now it was heating a pond and the air above a pond.",
+   "'It is still all there,' she said. 'Every bit of it. Only nobody here needs it any more.'",
+   "'Nobody here,' said Basavaraju, looking at the heron.",
+   "Chaitra looked at the heron too, and then at the mist, and then up at the sky, where the white plume was thinning out. 'Is there anybody for whom the very last of it is useful?' she said."
+  ],
+  "epiphany": "Chaitra had thought that waste was a kind of energy that comes out of chimneys. The mill showed her the same heat being handed from job to job, useful each time to whoever needed a little less. The farmer showed her that the answer changes with whose needs are counted. The heat never stopped existing. It only ran out of people nearby who wanted it.",
+  "ask": [
+   "Chaitra asked if there is anybody for whom the very last of the heat is useful. What do you think?",
+   "Shanthamma and Basavaraju got very different answers for the jaggery shed. Was one of them wrong?",
+   "Think of something in your home that is thrown away. Is there anyone, human or not, who could use it?"
+  ],
+  "art": [
+   "A sugar mill with a tall chimney and a leaning white plume, seen from a road lined with cane fields, a school bus in the foreground.",
+   "A woman engineer in a hard hat pointing along a row of tall closed vessels joined by pipes, two children in oversized hard hats and an old farmer listening.",
+   "A channel of faintly steaming water running into a pond behind the mill, a pond heron standing in the shallows, and a girl looking up at the thinning plume."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "In the early 1700s most followers of Isaac Newton measured the 'force' of a moving body as its mass times its speed. It fitted what they saw in colliding balls. It also meant that when two lumps of soft clay met and stopped, motion had simply vanished. In 1722 the Dutch teacher Willem 's Gravesande dropped brass balls into soft clay. A ball moving twice as fast sank four times as deep, not twice. In France, Émilie du Châtelet saw what this meant. In her book of 1740 she argued, following Gottfried Leibniz, that the quantity to count is mass times speed times speed, and that it is never destroyed, only handed on or hidden. Many leading men disagreed with her in print. A century later a German ship's doctor, Julius Robert Mayer, noticed in Java that sailors' blood from the veins was brighter red than in Europe. He reasoned that bodies in the tropics burn less food to keep their heat, so heat and work must be the same kind of thing. His paper of 1842 was ignored for years. James Joule's measurements in England and Hermann von Helmholtz's paper of 1847 then made the conservation of energy a law.",
+  "who": "Willem 's Gravesande, Émilie du Châtelet, Gottfried Leibniz, Julius Robert Mayer, James Joule, Hermann von Helmholtz",
+  "when": "1722 to 1847",
+  "wrong_idea": "The motion of a body is measured by its mass times its speed, and in a soft collision that motion is simply destroyed. It was believable because two lumps of clay that collide and stop show no sign of where the motion went."
+ },
+ "roots": {
+  "context": "We have been counting how energy is shared out along a chain, and what we call useful and wasted. Now we ask what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Marble Relay, a ball of dough should stop almost all the energy from getting through. The energy was not destroyed. It went into squashing and heating the dough. That same heat would be the useful part in a heater. So nothing in the energy itself makes it waste. The label comes from what we wanted.",
+   "habit": "We speak of 'wasted energy' and 'useful energy' as if they were two kinds of energy, as milk and water are two kinds of liquid. That makes our own purpose look like a fact about the world.",
+   "evidence": "With glass marbles, most of the energy should reach the last marble. With one dough ball in the row, almost none should. In both cases all the energy still exists afterwards. Only the share that served our chosen purpose changed."
+  },
+  "three": {
+   "who_am_i": "Three quarters of the energy in your food leaves you as heat. You could call that waste. Yet that heat is what holds you at 37 degrees, and without it you would not be alive to call anything useful. So even inside you, the line between useful and wasted depends on what you count as you.",
+   "what_is_life": "A deer lives on a hundredth of the sunlight that the grass received, and a tiger on a tenth of the deer. What each living being gives off as heat and leavings is another being's supply. Life is a long chain of energy handed on, in which nothing is thrown away.",
+   "what_is_this_world": "The total of energy has stayed the same through every change you have ever seen. The marbles, the mill, the firefly and the Sun are one amount, taking different forms. The world keeps perfect accounts, and has no column for waste."
+  },
+  "thread": "You began by asking how much energy gets through a row of marbles. You found that the rest is never lost, and that calling it 'wasted' says something about your aim. Follow any chain far enough and every joule is still there, passed from the Sun to a leaf, to a body, to the air, to the dark sky. The separate things in the chain are stages of one unbroken amount. Consciousness is the ground from which the energy, its forms and the one who sorts them into useful and wasted all arise. Many scientists do not take that step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Bhagavad Gita, chapter 2, verse 16",
+    "teaching": "What is not real never comes to be, and what is real never ceases to be. Those who see the truth have seen the boundary between the two.",
+    "link": "Krishna is speaking of the self, and not of joules. The law of energy has the same shape on its own ground: what exists is never destroyed and only changes form. The verse makes a far wider claim, which science does not test."
+   },
+   {
+    "source": "Isha Upanishad, the opening invocation",
+    "teaching": "That is whole, and this is whole. From the whole, the whole comes forth. When the whole is taken from the whole, the whole remains.",
+    "link": "Every transfer in this lesson took energy from one place and left the total untouched. The invocation speaks of a fullness that giving does not lessen. The science gives one measurable case of something that is passed on without being used up."
+   },
+   {
+    "source": "Thich Nhat Hanh, No Death, No Fear (2002), the teaching on the cloud",
+    "teaching": "A cloud does not die, he taught. It becomes rain, then a river, then tea in your cup. Nothing is born from nothing and nothing passes into nothing. There is only change of form.",
+    "link": "A Vietnamese Buddhist teacher uses the water cycle as his example, and this lesson used a marble's energy. Both follow one thing through many forms. He draws from it a way to meet loss without fear, which is beyond what the measurements say."
+   }
+  ],
+  "science": [
+   {
+    "text": "In every tested region of space and time, the total energy before a change equals the total after it.",
+    "status": "settled"
+   },
+   {
+    "text": "The total energy of the whole universe may be exactly zero, with the positive energy of matter balanced by the negative energy of gravity. Edward Tryon proposed this in 1973.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "The Charvaka thinkers of ancient India, and many scientists today",
+   "view": "The conservation of energy is a rule of accounting, tested and reliable, and nothing more should be read into it. That energy lasts does not mean that a self lasts. A body's energy carries on after death as heat in the soil and the air, but the person was a particular arrangement, and the arrangement ends. On this view there is no comfort and no oneness to be found in a sum that balances."
+  },
+  "practice": {
+   "title": "Follow one breath of heat",
+   "mins": 3,
+   "say": "Rub your palms together for ten seconds and hold them a little apart. Feel the heat. Now sit still and follow that heat in your mind for five slow breaths. It is leaving your palms. It is in the air of this room. It is passing through the wall or the window. It is outside, rising. Ask yourself where it was before it was in your arms: in your breakfast, in a plant, in the Sun. Tell me at which moment, if any, that energy was yours.",
+   "kid": "Rub your palms together for ten seconds. Feel the heat. Now breathe slowly five times and follow that heat in your mind: into the air, out of the room, up into the sky. Then think backwards: before your arms, where was it? At which moment was that energy yours?"
+  },
+  "ask": [
+   "If 'waste' depends on what someone wants, can you think of anything that would be waste for every living being?",
+   "The energy in your body today was in a plant last month and in the Sun before that. In what sense is it yours?",
+   "A sum that always balances could mean that the world is one thing changing form, or it could be only good book-keeping. What would you want to know before you chose?"
+  ],
+  "art": "A single glowing thread running from the Sun through a cane plant, a plate of food, a child's rubbing hands and out into the night sky, never breaking, only changing colour."
+ },
+ "open_questions": [
+  {
+   "q": "Does the idea of total energy have a meaning for the whole universe?",
+   "why_open": "Space is expanding, so the condition in Noether's theorem does not hold for the universe as a whole. Einstein's theory of gravity gives no agreed way to say where gravity's energy is. Physicists agree on the equations and not on the words."
+  },
+  {
+   "q": "How large is the rebound effect across a whole country over many years?",
+   "why_open": "Rebound in one home can be measured. Across an economy, cheaper energy services change what is made, bought and built, and those effects are very hard to separate from everything else that changes over decades."
+  },
+  {
+   "q": "What is energy?",
+   "why_open": "Physics defines energy by how to calculate it and by the fact that the total stays fixed. Noether showed why it stays fixed. No accepted account says what energy is made of, or whether that question has an answer."
+  },
+  {
+   "q": "How close to its upper limit can photosynthesis be pushed?",
+   "why_open": "Crop plants store about 1 per cent of sunlight, and the best possible figure for a plant is a few per cent. Researchers are trying to change how plants handle light and carbon dioxide. Some field trials have shown gains, and it is not known how far this can go or what it would cost the plants."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids philosophy: oneness, many views, India first, no age-gating, living beings are never 'it'."
+  ],
+  "science": [
+   "Émilie du Châtelet, Institutions de Physique (1740).",
+   "J. R. Mayer, 'Bemerkungen über die Kräfte der unbelebten Natur', Annalen der Chemie und Pharmacie (1842).",
+   "Emmy Noether, 'Invariante Variationsprobleme', Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen (1918).",
+   "W. S. Jevons, The Coal Question (1865).",
+   "K. Gillingham, M. Kotchen, D. Rapson and G. Wagner, 'The rebound effect is overplayed', Nature (2013).",
+   "R. L. Lindeman, 'The trophic-dynamic aspect of ecology', Ecology (1942).",
+   "S. S. Wilson, 'Bicycle technology', Scientific American (March 1973).",
+   "Y. Ando and others, 'Firefly bioluminescence quantum yield and colour change by pH-sensitive green emission', Nature Photonics (2008).",
+   "Bureau of Energy Efficiency, Government of India: Standards and Labelling Programme, and UJALA programme figures.",
+   "Central Electricity Authority, Government of India: yearly figures for power station efficiency and for transmission and distribution losses.",
+   "K. Balakrishnan and others, studies of household air pollution and health in India, including the India State-Level Disease Burden Initiative paper in The Lancet Planetary Health (2019).",
+   "Tamara Davis, 'Is the universe leaking energy?', Scientific American (July 2010).",
+   "Edward Tryon, 'Is the universe a vacuum fluctuation?', Nature (1973).",
+   "Ishvarakrishna, Samkhya Karika, verse 9.",
+   "Robin Millar, 'Teaching about energy', University of York (2005), and Institute of Physics teaching guidance on energy stores and pathways.",
+   "NCERT Science, Classes 6 to 9, chapters on energy, work and sources of energy."
+  ]
+ },
+ "playtest": {
+  "note": "Deep part only. Written on paper and not yet tried by a person. The main investigation uses no flame, no heat and no electricity. Track: cut a strip of corrugated card about 1 metre long and 8 centimetres wide, fold it lengthwise into a V-shaped channel, and rest each end on a pile of books about 10 centimetres high so that the middle sags down to the table in a smooth curve. Mark every centimetre along both slopes from the bottom. Round 1: release one marble from the 20 centimetre mark and note the highest mark it reaches on the other side, three tries. Round 2: stand 1, then 3, then 5 marbles touching in a row at the bottom, release from 20 again, and note how high the last marble climbs. The child guesses first. Expected: a lone marble climbs to somewhere between half and three quarters of its release mark, and each added marble lowers the climb a little. Round 3: swap a middle marble for a ball of atta dough of the same size. Expected: the last marble hardly moves. Share passed on is the climb divided by 20. Because both slopes are alike, distance along the slope stands in for height. Risks: a kink in the card, a channel too wide so that marbles wobble, marbles of different sizes. Backup with nothing to build: a carrom board. Flick the striker gently and squarely into a row of 1, 3 and 5 touching coins and measure how far the last coin slides. Second backup: 5 identical coins in the groove between two rulers taped to a table. What the test cannot tell: how the lost share divides between sound, heat in the glass and rolling friction on the card. No instrument at home can measure the tiny heating.",
+  "main_investigation": "The Marble Relay: a marble rolls down a sagging card channel into a row of marbles, and the last one climbs the other side. What share of the energy gets through a row of 1, 3 and 5 marbles, and what happens when one marble is swapped for a ball of dough?",
+  "verify": [
+   "One joule is about a 100 gram mass lifted 1 metre. One idli gives about 2 lakh joules. One kilowatt-hour is 36 lakh joules. One kilocalorie is about 4,200 joules. A phone battery holds about 50,000 joules.",
+   "Efficiencies: filament bulb about 5 per cent, LED bulb about 30 to 40 per cent to light, large electric motor above 90, petrol engine about a quarter, large transformer about 99, clean bicycle chain above 95.",
+   "Indian coal power stations about 35 per cent. India's transmission and distribution losses about 15 to 20 per cent.",
+   "Captain Matthew Sankey's diagram of 1898 and that he was Irish. Charles Minard's flow map of 1869. That India's planners publish a national energy Sankey diagram.",
+   "Bagasse cogeneration in sugar mills of Maharashtra, Karnataka, Tamil Nadu and Uttar Pradesh.",
+   "Stockholm's use of data-centre heat for homes.",
+   "Delhi Metro regenerative braking: roughly a third of traction energy recovered.",
+   "An electric car gaining charge on the descent from Ooty to Mettupalayam.",
+   "Bureau of Energy Efficiency star labels from 2006. UJALA from 2015, more than 36 crore bulbs. 9 watt LED about equal to a 60 watt filament bulb. Fan figures of about 75 and about 30 watts. The sum 51 watts times 5 hours times 365 days is about 93 kilowatt-hours.",
+   "Stove efficiencies: open fire or mud chulha about 10 to 15 per cent, gas about 55 to 60, induction about 85. Improved chulhas roughly doubling the share.",
+   "Kalpana Balakrishnan's post and research area.",
+   "Muscle efficiency about 20 to 25 per cent. Cycling uses about a fifth of the energy of walking the same distance. S. S. Wilson's 1973 comparison.",
+   "Plants store about 1 per cent of sunlight. Lindeman 1942. The range of 1 part in 100 to more than 3 parts in 10 for transfer between feeding levels.",
+   "Firefly: the 1960 figure of nearly 90 per cent and the 2008 figure of about 41 per cent. Firefly displays near Bhandardara and in the Anamalai hills.",
+   "Jevons 1865. Khazzoom, Brookes, Saunders. Gillingham and colleagues 2013: 'well under half'.",
+   "Noether's theorem published 1918. Her unpaid years at Göttingen and lecturing under Hilbert's name. Einstein's 1935 words about her.",
+   "The early-universe glow stretched about 1,100 times. Sean Carroll's 2010 essay. Tamara Davis's 2010 article.",
+   "Samkhya Karika verse 9 and its reasons. The Nyaya and Vaisheshika reply. Lucretius Book 1.",
+   "Paris Academy of Sciences, 1775, on self-running machines.",
+   "Norbert Rillieux: born in New Orleans, patents in the 1840s, fuel saving of more than half, and that he met prejudice.",
+   "Warm-blooded animals using roughly five to ten times the energy of cold-blooded animals of the same weight.",
+   "Car energy split: about two thirds or more lost as heat, about one fifth or less to the wheels.",
+   "'s Gravesande 1722. Du Châtelet 1740. Mayer in Java and his 1842 paper. Helmholtz 1847.",
+   "Story figures: steam above 400 degrees Celsius, turbine exhaust about 130, about 15 parts to electricity and 60 to juice, last water about 45 degrees, jaggery shed about 15 parts to the juice.",
+   "Edward Tryon 1973. Institute of Physics guidance on stores and pathways.",
+   "Bhagavad Gita 2.16. The Isha Upanishad invocation. The cloud teaching in Thich Nhat Hanh's No Death, No Fear.",
+   "The whole Marble Relay: the size of the climb for a lone marble and the drop for each added marble."
+  ],
+  "flashcard_words": [
+   "energy", "transfer", "conservation of energy", "energy chain", "joule", "kilowatt-hour", "kilocalorie", "watt", "collision", "efficiency", "per cent", "useful energy", "wasted energy", "Sankey diagram", "friction", "surroundings", "cogeneration", "bagasse", "turbine", "regenerative braking", "generator", "heat exchanger", "star label", "LED", "filament", "chulha", "induction stove", "muscle", "food chain", "photosynthesis", "luciferin", "enzyme", "rebound effect", "theorem", "momentum", "expanding universe", "cause and effect"
+  ]
+ }
+}

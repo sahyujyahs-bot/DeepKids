@@ -1,0 +1,654 @@
+{
+ "id": "sci.frontiers.medicine-of-tomorrow.L4",
+ "title": "Medicine of tomorrow: vaccines, new organs and repairing bodies",
+ "level": 4,
+ "summary": {
+  "text": "Cut an onion into three pieces and stand each piece in water. One piece grows new roots and leaves, and the other two do not. Why? In this lesson you run that test and learn what a body needs in order to rebuild a lost part. You find out how vaccines train the body's own defence, and how surgeons and engineers replace an eye lens, a foot or a kidney. Then you look at what scientists are trying now: growing skin and corneas from a few cells, organs from pigs, mended genes, and the hard question of who will get these treatments.",
+  "art": "Three steel bowls on a windowsill, each holding a slice of onion in shallow water, with green shoots rising from only one."
+ },
+ "intro": {
+  "hook": "A house gecko on the wall drops their tail to escape a cat, and in a few weeks a new tail has grown. You lose a milk tooth, and a new tooth grows once. If you lost a finger, no new finger would grow. Why can some parts come back and others not?",
+  "text": "Your body repairs itself every day without being asked. It closes cuts, knits broken bones and replaces worn-out blood cells. But the repair has limits. For thousands of years, healers have looked for ways to help: by preparing the body before an illness arrives, by rebuilding a damaged part, or by replacing a part altogether. Today scientists are trying things that sounded impossible fifty years ago. This lesson starts with a test on an onion. Then it follows three roads that medicine is taking: preventing, replacing and regrowing. At each step it asks what is already real, what is still being tried, and what nobody knows.",
+  "art": "A house gecko on a wall with a short, paler new tail, and a child below holding up a milk tooth."
+ },
+ "outcomes": [
+  "I can describe how my body repairs itself each day, and give examples of what it can and cannot regrow.",
+  "I can explain how a vaccine uses the immune system's memory, and how a vaccinated group protects those who are not.",
+  "I can explain why a body rejects a transplanted organ and name two ways doctors and engineers replace a lost part.",
+  "I can say what a stem cell is and give one real use of cells grown in a laboratory.",
+  "I can tell apart treatments that are in use, treatments still being tested and ideas for the future.",
+  "I can give two sides of an argument about fairness or limits in new medicine."
+ ],
+ "explanations": [
+  {
+   "concept": "Your body repairs and replaces itself every day",
+   "status": "defined",
+   "definition": "Repair is the body's own rebuilding of damaged or worn-out tissue. A tissue is a group of similar cells working together, such as skin, muscle or bone.",
+   "description": "Your body is made of cells, the tiny living units that build every part of you. Cells wear out, and your body replaces them all the time. The outer layer of your skin is replaced about once a month. The lining of your gut is replaced every few days. Your bone marrow, the soft tissue inside bones, makes about 20 lakh new red blood cells every second. When you are hurt, the same system speeds up. A cut closes in days. A child's broken arm bone knits together in about four to eight weeks. Medicine began by helping this repair, with a clean bandage or a splint.",
+   "examples": [
+    "Much of the dust in a home is flakes of dead skin that people and pets have shed.",
+    "A person can give half of their liver to someone else. Within a few months, both half-livers grow back to nearly full size.",
+    "A scar is a quick patch. The body fills a deep wound with tough fibres. Scar tissue lacks the hair roots and sweat glands that the original skin had."
+   ],
+   "perspectives": [],
+   "one_view": "The turnover of skin, gut lining and blood cells has been measured directly.",
+   "art": "A cut on a knee shown in four small pictures over a week: bleeding, a scab, a smaller scab and new pink skin.",
+   "context": "This card shows that the body is always repairing itself, which is the starting point for all medicine."
+  },
+  {
+   "concept": "Some animals regrow whole limbs and hearts, and people regrow only a little",
+   "status": "defined",
+   "definition": "Regeneration is the regrowth of a lost body part so that the new part has the full form and working of the old.",
+   "description": "A scar is a patch, and regeneration is a full rebuild. Some animals do far more of it than people do. An axolotl, a salamander from Mexico, can regrow a whole leg with bones, muscles and nerves in the right places. A flatworm called a planarian can be cut into many pieces, and each piece grows into a whole worm. A zebrafish can regrow a missing part of the heart. People regrow liver, skin and blood. Young children can sometimes regrow the very tip of a finger, with nail and fingerprint. Nobody yet knows why human regrowth stops there.",
+   "examples": [
+    "Cynthia Illingworth, a doctor in Sheffield, England, reported in 1974 that young children's cut fingertips regrew well when the wound was simply kept clean and covered.",
+    "In 2002 Kenneth Poss showed that a zebrafish regrows heart muscle within about two months after a fifth of the lower heart is removed.",
+    "A house gecko's new tail has a rod of cartilage inside where the old tail had bones. So even this regrowth is not a perfect copy."
+   ],
+   "perspectives": [
+    {
+     "who": "Biologists who study regeneration, such as Elly Tanaka in Vienna",
+     "explanation": "Salamanders and people share most of the genes involved. Tanaka's work shows that cells near an axolotl's wound go back to an earlier, less fixed state and then rebuild the limb. This suggests that the ability may be switched off in mammals and not altogether lost."
+    },
+    {
+     "who": "Biologists who study how regeneration evolved, such as Alexandra Bely",
+     "explanation": "Regrowing a limb takes weeks of food and safety. For a warm-blooded animal who must eat often, sealing a wound fast with a scar may have been the safer course. On this view, mammals gave up regrowth in exchange for speed."
+    }
+   ],
+   "art": "An axolotl with feathery gills, one front leg shown as a small regrowing bud, beside a zebrafish and a flatworm cut into three pieces that are each regrowing.",
+   "context": "This card compares regrowth in axolotls, flatworms, fish and people, and marks the limits of human repair."
+  },
+  {
+   "concept": "The body's defence system remembers every germ it has beaten",
+   "status": "defined",
+   "definition": "The immune system is the body's defence against germs. Immune memory is the store of long-lived cells that recognise a germ the body has met before and respond faster the second time.",
+   "description": "Repair is one way the body protects itself. Defence is the other. Germs are tiny living beings and viruses, and some of them cause illness. Your immune system is the set of cells that find and destroy them. The first time a new germ arrives, the immune cells take days to work out a response, and you may fall ill. When the germ is beaten, some of those cells stay on as memory cells. They can live for many years. If the same germ returns, they recognise them at once and respond within hours.",
+   "examples": [
+    "In 1846 measles reached the Faroe Islands, in the north Atlantic, for the first time in 65 years. The Danish doctor Peter Panum recorded that the old people who had had measles in 1781 did not catch measles again.",
+    "A person usually has chickenpox only once.",
+    "You catch colds again and again because more than a hundred different viruses cause colds, and because some of them keep changing."
+   ],
+   "perspectives": [],
+   "one_view": "Memory cells have been seen, counted and followed for decades in people. How some of them last a lifetime is still being worked out.",
+   "art": "A round white blood cell holding a small badge shaped like a spiky germ, with a calendar behind showing many years passing.",
+   "context": "This card explains immune memory, which is what a vaccine makes use of."
+  },
+  {
+   "concept": "A vaccine gives the immune system the memory without the illness",
+   "status": "defined",
+   "definition": "A vaccine is a preparation that shows the immune system a harmless form or part of a germ, so that the body builds memory cells against that germ without first having the disease.",
+   "description": "If memory protects, could the body get the memory without the danger? That is what a vaccine does. A vaccine shows the immune system something that looks like the germ and cannot cause the disease. The immune cells respond as if to the real thing and leave memory cells behind. Later, if the real germ arrives, the body is ready. A vaccine does no fighting. It trains, and the body does the work. Vaccines ended smallpox, a disease that had killed about 3 of every 10 people who caught it. The last natural case anywhere was in 1977.",
+   "examples": [
+    "India's last case of smallpox was in 1975, after health workers searched house to house across the country.",
+    "India's last case of polio was a two-year-old girl in Howrah, West Bengal, in January 2011. She recovered. In 2014 India was declared free of polio.",
+    "After a vaccine, a sore arm or a mild fever for a day shows the immune system responding. Serious harm from a vaccine is rare, and doctors track every report of it."
+   ],
+   "perspectives": [],
+   "one_view": "How vaccines work, and the ending of smallpox, are settled. Each new vaccine must still be tested for safety and benefit before use.",
+   "art": "A training ground where round immune cells practise on a cardboard cut-out of a spiky germ.",
+   "context": "This card defines a vaccine as training for the immune system, with smallpox and polio as examples."
+  },
+  {
+   "concept": "There are several ways to show the body a germ, and the newest sends only a message",
+   "status": "defined",
+   "definition": "Vaccines differ in what they show the immune system: a weakened germ, a killed germ, one part of a germ, or instructions for the body's own cells to make one part. The last kind uses a molecule called messenger RNA.",
+   "description": "A vaccine needs something that looks like the germ. There are four main ways to supply it. The first uses a living germ weakened so that they cannot cause the disease. The second uses germs that have been killed. The third uses only one part of the germ, often a protein from the surface. The fourth is new. Scientists write the instructions for that one protein as a strand of messenger RNA, wrapped in a tiny bubble of fat. Your cells read the message and make the protein for a few days. The immune system sees the protein and builds its memory. The messenger RNA is broken down soon after and does not enter or change your DNA.",
+   "examples": [
+    "The polio drops given by mouth in India use a weakened virus. The injected polio vaccine uses a killed virus.",
+    "The hepatitis B vaccine uses one surface protein of the virus, grown in yeast.",
+    "Katalin Karikó, born in Hungary, worked for years on messenger RNA with little money or support. In 2005 she and Drew Weissman found how to stop the body from attacking the message itself. Their finding made the first messenger RNA vaccines possible in 2020, and they shared a Nobel prize in 2023."
+   ],
+   "perspectives": [],
+   "one_view": "The four kinds are all in use. Which kind works best differs from one disease to another and is found by trials.",
+   "art": "Four small boxes: a drowsy-looking weakened virus, a crossed-out killed virus, a single spike protein, and a strand of RNA inside a bubble of fat.",
+   "context": "This card lists the kinds of vaccine, ending with messenger RNA vaccines and the scientist who made them possible."
+  },
+  {
+   "concept": "A vaccinated group shields the people in it who cannot be vaccinated",
+   "status": "defined",
+   "definition": "Herd immunity, or community protection, is the protection of unvaccinated people that comes when enough of the people around them are immune, so that a germ cannot find a path from person to person.",
+   "description": "Some germs must keep passing from person to person to survive. When they meet an immune person, the chain stops there. If most people in a place are immune, the germ runs out of paths. Then the few who are not immune are protected too. This matters for newborn babies and for people whose illness or treatment means they cannot take a vaccine. The share needed depends on how easily the germ spreads. Measles spreads very easily. One person with measles can infect 12 to 18 others in a group with no protection. So about 95 people in every 100 must be immune to stop measles.",
+   "examples": [
+    "A baby too young for the measles vaccine is protected when the children and grown-ups around them have had theirs.",
+    "Where measles vaccination has dropped below that level, outbreaks have returned within a few years.",
+    "A germ who also lives in soil or in other animals, such as the tetanus germ, is not stopped in this way. For tetanus, each person's own vaccine is what protects them."
+   ],
+   "perspectives": [],
+   "one_view": "The arithmetic of community protection is well tested against real outbreaks.",
+   "art": "A grid of people in which most are coloured blue for immune, with a red germ blocked at every turn and one small uncoloured baby safe in the middle.",
+   "context": "This card shows that vaccination protects a community as well as each person."
+  },
+  {
+   "concept": "New vaccines are arriving for diseases that had none, and India makes many of them",
+   "status": "defined",
+   "definition": "Vaccines now in use or in trials aim at diseases that older methods could not prevent, including malaria and some cancers caused by viruses.",
+   "description": "For some diseases, making a vaccine took a century of failed tries. Malaria is one. Malaria is caused by a parasite carried by mosquitoes. The disease kills about 6 lakh people a year, most of them young children in Africa. The parasite changes form inside the body, which makes a vaccine very hard to design. In 2021 the World Health Organization recommended the first malaria vaccine. In 2023 it recommended a second, which is made in large amounts in Pune. Other vaccines prevent cancers that are caused by viruses. Scientists are also testing vaccines made for one patient, to train that person's immune system against their own cancer. Those are still in trials.",
+   "examples": [
+    "The second malaria vaccine, called R21, was designed at the University of Oxford and is manufactured by the Serum Institute of India.",
+    "Rotavac, a vaccine against a virus that causes dangerous diarrhoea in babies, was developed and tested in India. The doctor and scientist Gagandeep Kang, of Vellore, led much of the research on this virus.",
+    "A vaccine against the human papillomavirus prevents most cancers of the cervix. In Scotland, a study reported in 2024 found no cases of this cancer among women who had been fully vaccinated at age 12 or 13."
+   ],
+   "perspectives": [],
+   "one_view": "These vaccines are approved and in use. The personal cancer vaccines are marked in the card as still in trials.",
+   "art": "A mosquito in the foreground and, in the background, a line of small children in a village clinic with a health worker holding a vaccine box.",
+   "context": "This card describes vaccines that have arrived recently and others still being tested, with India's part in them."
+  },
+  {
+   "concept": "When a part is lost, a surgeon can rebuild it from the person's own tissue, as Sushruta described",
+   "status": "defined",
+   "definition": "Reconstructive surgery rebuilds a damaged or missing body part. A flap is a piece of a person's own skin moved to a new place while it stays attached at one end, so that its blood supply continues.",
+   "description": "Vaccines prevent harm. When a part of the body is already lost, medicine tries to rebuild it. One of the oldest written methods comes from India. The Sushruta Samhita describes rebuilding a nose that had been cut off. The surgeon measures the gap with a leaf and cuts a flap of skin of that shape from the cheek. The flap is turned onto the nose while one end stays attached, so that blood keeps flowing to it. A person's own tissue is not attacked by their immune system. So the flap lives. Surgeons still use the same idea today.",
+   "examples": [
+    "In 1793, near Pune, a man of the brick-makers' community rebuilt the nose of Cowasjee, a cart driver, using a flap from the forehead. Two British doctors watched. Their report was printed in London in 1794, and European surgeons learned the method from it.",
+    "A skin graft for a burn takes a thin sheet of skin from the person's own thigh or back and lays it on the wound.",
+    "In heart bypass surgery, a piece of the person's own vein or artery is moved to carry blood around a blocked artery."
+   ],
+   "perspectives": [
+    {
+     "who": "The Sushruta Samhita, Sutrasthana, chapter 16",
+     "explanation": "The text gives the steps of the nose repair and of mending torn ear lobes. Scholars date the core of the text to some centuries BCE, with later additions. The dates are argued."
+    },
+    {
+     "who": "Historians of surgery such as Guido Majno",
+     "explanation": "The written method and the 1793 operation differ, since one uses the cheek and the other the forehead. This suggests a living craft, passed down and improved among families of practitioners, and not only among the authors of books. Many of those practitioners' names were never written down."
+    }
+   ],
+   "art": "An old-style drawing of a face in profile with a leaf-shaped flap of forehead skin turned down onto the nose, and a real leaf of the same shape beside it.",
+   "context": "This card moves from preventing illness to rebuilding a lost part, using India's ancient nose repair as the example."
+  },
+  {
+   "concept": "Engineers build replacement parts, and the best ones are designed for the life the person leads",
+   "status": "defined",
+   "definition": "A prosthesis is a made part that replaces a missing body part. An implant is a made part placed inside the body.",
+   "description": "Where the body's own tissue cannot rebuild a part, people make one. The cloudy lens of an eye can be replaced with a clear plastic lens. A worn hip joint can be replaced with metal and plastic. A lost foot can be replaced with a prosthesis. Design matters as much as material. In 1968, in Jaipur, the craftsman Ram Chandra Sharma and the surgeon P. K. Sethi saw that imported artificial feet suited people who wore shoes and sat on chairs. Their Jaipur Foot is made of rubber and bends like a real foot. A person can squat, sit cross-legged and walk barefoot in a wet field in it.",
+   "examples": [
+    "In 1949 the English eye surgeon Harold Ridley implanted the first plastic lens. He had noticed that splinters of plastic from aircraft windows, lodged in pilots' eyes, caused no reaction.",
+    "Aravind Eye Hospital in Madurai, founded by Dr. G. Venkataswamy in 1976, set up a factory in 1992 to make lenses at a small fraction of the imported price. They are now used in many countries.",
+    "The dancer Sudha Chandran lost a leg after a road accident in 1981 and returned to the Bharatanatyam stage on a Jaipur Foot.",
+    "In 1943, in the Netherlands, Willem Kolff built the first working artificial kidney machine from sausage skins and tin cans."
+   ],
+   "perspectives": [],
+   "one_view": "These are working devices used by lakhs of people. The credit for the Jaipur Foot is shared here between the craftsman and the surgeon, as most accounts now give it.",
+   "art": "A rubber Jaipur Foot shown bending as a farmer squats in a paddy field, beside a small clear plastic lens held on a fingertip.",
+   "context": "This card shows parts made by engineers and craftspeople, with Indian examples that put the user's way of life first."
+  },
+  {
+   "concept": "A transplant moves a living organ from one person to another",
+   "status": "defined",
+   "definition": "A transplant is an operation that places a living organ or tissue from a donor into a person whose own organ has failed. An organ is a body part with a particular job, such as the heart, a kidney or the liver.",
+   "description": "No machine can yet do everything a kidney, liver or heart does for years on end. So surgeons learned to move a living organ from one person to another. The first transplant that lasted was a kidney, in Boston in 1954. Joseph Murray moved the kidney between identical twin brothers. A living person can give one of their two kidneys or part of their liver. Most other organs come from a person who has died and whose family agrees to the gift. One donor can give a heart, two lungs, a liver, two kidneys and other organs. Their corneas, the clear front windows of the eyes, can restore sight to two more people.",
+   "examples": [
+    "India's first successful heart transplant was done in 1994 at the All India Institute of Medical Sciences in Delhi by a team led by P. Venugopal.",
+    "In 2008 the parents of a teenage boy near Chennai, both doctors, donated his organs after an accident. The public response helped Tamil Nadu build one of India's most active programmes for sharing donated organs.",
+    "A transplanted heart is carried in a cold box and must usually be beating in its new body within about four hours."
+   ],
+   "perspectives": [],
+   "one_view": "Transplant surgery is established medicine. The questions it raises about fairness and about death come up in later cards.",
+   "art": "Two hospital beds side by side with a pair of gloved hands carrying a kidney-shaped organ between them.",
+   "context": "This card explains organ transplants: what is moved, who can give and how the practice began."
+  },
+  {
+   "concept": "The immune system attacks a new organ, and there are far fewer organs than people who need one",
+   "status": "defined",
+   "definition": "Rejection is the attack of a person's immune system on a transplanted organ, which the immune cells recognise as coming from another body.",
+   "description": "The first lasting transplant was between identical twins for a reason. Nearly every cell carries marker molecules on the outside, and each person's set is almost unique. The immune system checks these markers. An organ with different markers is treated as an invader and attacked. This is called rejection. Doctors match the markers of donor and patient as closely as they can. The patient then takes medicines that quieten the immune system, usually for life. Those medicines also make infections more likely. There is a second problem. In India and across the world, far more people need an organ than there are organs given.",
+   "examples": [
+    "In the 1940s Peter Medawar, in Britain, showed with skin grafts that rejection is the work of the immune system. A second graft from the same donor was rejected faster, which shows memory.",
+    "The medicine that made transplants succeed widely from the 1980s, cyclosporine, comes from a fungus found in a soil sample from Norway.",
+    "In India, lakhs of people need a kidney, and only some thousands of kidney transplants are done each year."
+   ],
+   "perspectives": [],
+   "one_view": "The cause of rejection is settled science. How to share scarce organs fairly is an ethical question that each country answers with its own rules.",
+   "art": "A kidney with small flag-shaped markers of one colour on its surface, approached by immune cells carrying flags of a different colour.",
+   "context": "This card explains rejection and the shortage of organs, the two limits on transplants."
+  },
+  {
+   "concept": "Can a pig's organ work in a person? It has been tried, and the questions are large",
+   "status": "debated",
+   "definition": "Xenotransplantation is the transplanting of an organ from one species into another. In current trials the donors are pigs whose genes have been edited so that human immune systems attack their organs less strongly.",
+   "description": "Because human organs are scarce, some scientists have turned to pigs, whose organs are close to ours in size. An ordinary pig's organ is destroyed by a human immune system within minutes. So companies have changed several genes in pigs to make the organs less foreign. In January 2022, surgeons in the United States gave a man a heart from such a pig. He lived for two months. In 2024 a pig kidney worked in a woman's body for about four months before the kidney had to be removed. Pigs are beings who feel, learn and form bonds. Raising them as a store of parts is a serious matter, and people disagree deeply about it.",
+   "examples": [
+    "In 1984, in California, a baby known as Baby Fae received a baboon's heart and lived for 21 days.",
+    "In 1997 the surgeon Dhaniram Baruah, in Assam, transplanted a pig's heart into a man, who died a week later. The surgeon was arrested, because the operation had not been approved.",
+    "Heart valves from pigs, treated so that no living cells remain, have been used in human hearts since the 1960s."
+   ],
+   "perspectives": [
+    {
+     "who": "Transplant surgeons such as Muhammad Mohiuddin and Robert Montgomery",
+     "explanation": "Thousands of people die each year waiting for an organ. If pig organs can be made to last, nobody need die waiting. The first patients were very ill and had no other choice, and each case taught doctors how to do better."
+    },
+    {
+     "who": "Philosophers of animal ethics such as Peter Singer and L. Syd Johnson",
+     "explanation": "A pig is aware, feels pain and wants to live. These pigs are kept indoors in sterile rooms for their whole lives and killed for their organs. They ask why efforts are not first put into more human donation, into preventing organ failure and into grown or built organs that harm no one."
+    },
+    {
+     "who": "Infection specialists",
+     "explanation": "Pig cells carry viruses in their DNA. A pig virus was found in the first heart patient. The risk of passing a new disease to people is thought to be small, but it is not zero, and it would affect people who never agreed to the trial."
+    }
+   ],
+   "art": "A pig standing in a clean, bare indoor pen looking towards the viewer, with a faint outline of a human heart drawn in the corner.",
+   "context": "This card describes the trials of pig organs in people and sets out the medical and ethical arguments."
+  },
+  {
+   "concept": "A stem cell is a cell who can still become other kinds of cell",
+   "status": "defined",
+   "definition": "A stem cell is a cell that can divide to make more stem cells and can also turn into one or more specialised kinds of cell, such as blood, skin or nerve cells.",
+   "description": "There is a third road: to grow new parts from cells. Most cells in your body are specialised. A muscle cell stays a muscle cell. But some cells keep their options open. They are called stem cells. A stem cell can divide to make more stem cells, and can also turn into specialised cells. The stem cells in your bone marrow make all your blood. You began as a single cell who could become every kind. In 2006, in Japan, Shinya Yamanaka found that adding just four genes to an ordinary skin cell turned that cell back into a stem cell. He received a Nobel prize in 2012.",
+   "examples": [
+    "In 1961 James Till and Ernest McCulloch, in Toronto, proved that blood stem cells exist by counting the clumps of new blood cells each one made in a mouse.",
+    "A bone marrow transplant is a stem cell treatment. It has been used since the late 1960s for some blood cancers and blood disorders.",
+    "In an onion, the cells who can still grow new roots and leaves sit in the flat base of the bulb and in the bud at the centre."
+   ],
+   "perspectives": [],
+   "one_view": "Stem cells and Yamanaka's method are established and have been repeated in thousands of laboratories.",
+   "art": "One round cell in the centre with arrows leading out to a red blood cell, a skin cell, a nerve cell and a muscle cell, and a curved arrow looping back to the same round cell.",
+   "context": "This card defines stem cells and tells how ordinary cells can be turned back into them."
+  },
+  {
+   "concept": "Skin and the surface of the eye can already be grown from a few of a person's own cells",
+   "status": "defined",
+   "definition": "Tissue engineering is growing living tissue outside the body, usually from a small sample of a person's own cells, to repair or replace a damaged part.",
+   "description": "Stem cells from a tiny sample can be grown in a dish into sheets of tissue. Skin was first. In the 1970s, in the United States, Howard Green and James Rheinwald learned to grow sheets of skin from a piece the size of a postage stamp. Since the 1980s such sheets have saved people with very large burns. The clear surface of the eye was next. If a chemical burn destroys the stem cells at the edge of the cornea, the eye goes cloudy and blind. Doctors can take a tiny piece from the edge of the other, healthy eye and grow a new surface from it. Because the cells are the person's own, there is no rejection.",
+   "examples": [
+    "At the L V Prasad Eye Institute in Hyderabad, the surgeon Virender Sangwan and the pathologist Geeta Vemuganti began this eye treatment in 2001. They have treated many hundreds of people. In 2012 Sangwan devised a simpler form that needs no laboratory, and surgeons in many countries now use it.",
+    "In 2015, in Germany, a seven-year-old boy with a rare condition had lost most of his outer skin. Doctors took a small piece of his skin, corrected the faulty gene in the cells, grew new sheets and replaced about four fifths of his skin. He went back to school."
+   ],
+   "perspectives": [],
+   "one_view": "These treatments are in regular use for the conditions described. Growing thicker tissues with their own blood vessels is harder and is still being worked on.",
+   "art": "A shallow laboratory dish holding a thin, glistening sheet of skin being lifted with tweezers, beside a close view of an eye with a clear cornea.",
+   "context": "This card gives two real uses of laboratory-grown tissue: skin for burns and a new surface for the eye."
+  },
+  {
+   "concept": "Tiny organ-like clumps and printed tissues exist, and a whole grown organ does not yet",
+   "status": "idea",
+   "definition": "An organoid is a tiny, simplified clump of tissue grown from stem cells that has some of the structure and working of an organ. Bioprinting lays down living cells in layers, the way a printer lays down ink.",
+   "description": "Skin and the eye's surface are thin sheets. A kidney or heart is thick, with many kinds of cell arranged in exact patterns. Can one be grown? Given the right signals, stem cells in a dish arrange themselves into tiny organ-like clumps called organoids, a few millimetres across. There are mini-guts, mini-kidneys and mini-brains. They are used to study diseases and test medicines. Engineers have also built printers that lay down living cells layer by layer. The great unsolved problem is blood supply. Any cell more than a hair's breadth from a blood vessel starves. So far nobody has grown or printed a full-size organ with working vessels. That goal remains an idea.",
+   "examples": [
+    "Hans Clevers and Toshiro Sato, in the Netherlands, grew the first mini-guts from single stem cells in 2009. In 2013 Madeline Lancaster, in Vienna, grew the first brain organoids.",
+    "Doctors have grown mini-guts from the cells of a person with the lung and gut disease cystic fibrosis. They tested medicines on the mini-guts to see which one would work for that person.",
+    "Between 1999 and 2001 Anthony Atala, in the United States, grew bladders from the cells of seven children on bladder-shaped moulds and implanted them. A bladder is a thin-walled bag, which is why this came first."
+   ],
+   "perspectives": [
+    {
+     "who": "Tissue engineers such as Anthony Atala and Jennifer Lewis",
+     "explanation": "Flat tissues came first, then tubes, then hollow organs. Solid organs are the last and hardest step, and printing fine blood vessels is advancing each year. They expect patches of heart or liver tissue before whole organs."
+    },
+    {
+     "who": "Scientists and ethicists concerned with brain organoids, such as Madeline Lancaster and Insoo Hyun",
+     "explanation": "Brain organoids show waves of electrical activity. Nobody knows whether such a clump could have any experience at all, because science has no agreed test for consciousness. Lancaster thinks present organoids are far too small and unconnected for that. Others ask that limits be agreed before the organoids grow more complex."
+    }
+   ],
+   "art": "A laboratory dish with several pale dots a few millimetres wide, one magnified to show folded tissue, and beside it a printer nozzle laying down a lattice of cells.",
+   "context": "This card separates what has been grown so far, tiny organoids and thin tissues, from the unreached goal of a whole organ."
+  },
+  {
+   "concept": "Some treatments now repair a person's own cells: mending a gene, or retraining immune cells",
+   "status": "defined",
+   "definition": "Gene therapy treats a disease by changing DNA inside a person's cells. In CAR-T therapy, a person's own immune cells are taken out, given a new gene that helps them recognise cancer cells, and put back.",
+   "description": "A further road is to repair the cells a person already has. Some diseases come from one faulty gene. In sickle cell disease, a change in one gene makes red blood cells stiff and curved, which blocks small blood vessels and causes great pain. In a treatment approved in 2023, doctors take out a person's blood stem cells, edit one gene with the tool called CRISPR and return the cells. The person's body then makes working red blood cells. In another treatment, immune cells called T cells are taken out and given a gene that lets them find a certain kind of cancer cell. Both treatments are very costly, and both are hard on the patient.",
+   "examples": [
+    "Victoria Gray, a woman from Mississippi in the United States, was the first person treated for sickle cell disease with CRISPR, in 2019.",
+    "Sickle cell disease is common in many Adivasi communities of central India, and in parts of Africa and the Middle East.",
+    "In 2012 Emily Whitehead, aged seven, became the first child treated with CAR-T cells, for a blood cancer. More than ten years later she remained free of the cancer.",
+    "In 2023 India approved its own CAR-T treatment, developed by scientists at IIT Bombay and Tata Memorial Hospital in Mumbai, at about a tenth of the price charged abroad."
+   ],
+   "perspectives": [],
+   "one_view": "These treatments are approved for particular conditions. Which patient should have which treatment is decided by that person and their doctors.",
+   "art": "A drip bag of cells flowing back into a patient's arm, with a magnified view of one T cell carrying a new hook-shaped receptor.",
+   "context": "This card describes treatments that repair or re-equip a person's own cells, with patients who went first."
+  },
+  {
+   "concept": "Viruses who hunt bacteria may help where antibiotics have stopped working",
+   "status": "debated",
+   "definition": "A bacteriophage, or phage, is a virus who infects and destroys bacteria. Phage therapy is the use of phages to treat a bacterial infection. Antibiotic resistance is the ability of bacteria to survive a medicine that once killed them.",
+   "description": "Repair also needs new weapons against germs. Antibiotics are medicines that kill bacteria. Many kinds of bacteria have become resistant, which means the medicines no longer kill them. An old idea is returning. Bacteriophages, called phages for short, are viruses who infect only bacteria. Each kind of phage attacks only certain bacteria and leaves human cells alone. Doctors in Georgia, a country near the Black Sea, have used phages as medicine for a hundred years. Elsewhere phages were set aside when antibiotics arrived in the 1940s. Now they are being tried again in patients for whom every antibiotic has failed. The results from proper trials are still mixed.",
+   "examples": [
+    "In 1896 the British scientist Ernest Hankin, working in Agra, reported that water from the Ganga and the Yamuna killed cholera bacteria. Something in the water passed through his finest filter. Many think he had met phages.",
+    "In 1917 Félix d'Hérelle, in Paris, named bacteriophages. In 1923 his colleague Giorgi Eliava founded a phage institute in Tbilisi, Georgia, which still works today.",
+    "In 2016, in California, the scientist Steffanie Strathdee searched the world's laboratories for phages to match a resistant infection that was killing her husband, Tom Patterson. He recovered after the phage treatment."
+   ],
+   "perspectives": [
+    {
+     "who": "Phage researchers such as Steffanie Strathdee and the doctors of the Eliava Institute",
+     "explanation": "Phages multiply where the bacteria are and stop when the bacteria are gone. They spare the body's helpful bacteria. With resistant infections killing more than ten lakh people a year, they argue that phages deserve the same effort that antibiotics once received."
+    },
+    {
+     "who": "Doctors who run clinical trials of infection treatments",
+     "explanation": "Each patient needs phages matched to their own bacteria, which is slow. Bacteria can become resistant to phages too. The few careful trials so far have shown small benefits or none. Single dramatic recoveries are encouraging, but they are not proof."
+    }
+   ],
+   "art": "A bacterium shaped like a rod with several phages, each like a tiny lunar lander with legs, standing on the bacterium's surface.",
+   "context": "This card introduces phages, viruses who attack bacteria, and the argument over using them as medicine."
+  },
+  {
+   "concept": "Machines can now be joined to nerves, to bring back some hearing and movement",
+   "status": "defined",
+   "definition": "A neural implant is a device that passes signals between a machine and the nervous system. Nerves carry signals as tiny electrical pulses, which a device can detect or produce.",
+   "description": "Nerves carry their signals as tiny electrical pulses. A machine can make such pulses too. A cochlear implant helps some people who are deaf to hear. A microphone picks up sound, and a wire threaded into the inner ear gives pulses to the hearing nerve. More than ten lakh people use one. Newer devices read signals from the brain. In 2023, in Switzerland, a team led by Grégoire Courtine and the surgeon Jocelyne Bloch treated a man who had been paralysed in a cycling accident. They linked sensors over his brain to a device on his spinal cord, across the injury. When he thinks of walking, his legs receive the signal, and he walks with crutches.",
+   "examples": [
+    "The Australian doctor Graeme Clark implanted the first cochlear implant with many channels in 1978.",
+    "A heart pacemaker gives a small electrical pulse to start each beat when the heart's own starter cells have become unreliable.",
+    "Many deaf people use sign language and belong to Deaf communities with their own culture. Some choose an implant, and some choose not to have one."
+   ],
+   "perspectives": [],
+   "one_view": "Cochlear implants and pacemakers are established. Brain-to-spine links have been shown in a few people and are still experimental.",
+   "art": "A cut-away view of an ear with a thin coiled wire inside the snail-shaped inner ear and a small device behind the ear.",
+   "context": "This card shows how devices are connected to nerves to restore some hearing or movement."
+  },
+  {
+   "concept": "Who will get tomorrow's medicine? A treatment helps only the people it reaches",
+   "status": "debated",
+   "definition": "A patent is a legal right that lets only the inventor make and sell an invention for a number of years. Access means whether the people who need a treatment can actually get it.",
+   "description": "One CRISPR treatment for sickle cell disease is priced at about 18 crore rupees for one person. Most people with the disease live in places where almost nobody could pay that. So a second question follows every discovery. Who will get it? Companies say that high prices pay for the years of research and the many failures. Others answer that a cure which cannot be reached cures no one. India has a special place in this argument. Indian factories make more than half of the world's vaccine doses, and Indian companies have made many medicines cheap enough for poorer countries to buy.",
+   "examples": [
+    "In 1955 a reporter asked Jonas Salk who owned the patent on his polio vaccine. He answered that the people did, and asked, 'Could you patent the Sun?'",
+    "In 2001 Yusuf Hamied, head of the Indian company Cipla, offered AIDS medicines to poor countries for less than one dollar a day. The price until then had been more than 10,000 dollars a year. Lakhs of lives were saved.",
+    "The Jaipur Foot is fitted free of charge, and the simpler eye-surface operation from Hyderabad was published for any surgeon to use."
+   ],
+   "perspectives": [
+    {
+     "who": "Companies that develop medicines, and economists who support patents",
+     "explanation": "Developing one new medicine can take ten years and thousands of crores of rupees, and most candidates fail. Without some years of protected sales, they argue, nobody would pay for the research, and the medicine would not exist at all."
+    },
+    {
+     "who": "Health campaigners such as Médecins Sans Frontières, and doctors such as Gagandeep Kang",
+     "explanation": "Much early research is paid for by the public through universities. Prices are set by what rich countries will pay, and not by the cost of making the medicine. They argue for shared patents, local manufacture and public funding, so that a discovery reaches everyone who needs it."
+    }
+   ],
+   "art": "A vaccine vial at the centre of a world map, with thick arrows going out from India to Africa, Asia and South America.",
+   "context": "This card asks who will be able to get new treatments, and gives the two sides of the argument over prices and patents."
+  },
+  {
+   "concept": "How far should repair go? Healing, improving, and where life ends are questions without agreed answers",
+   "status": "debated",
+   "definition": "Treatment restores health that was lost. Enhancement tries to make a healthy body do more than a human body usually can. The line between them, and the definitions of health and of death, are argued.",
+   "description": "Each new tool raises a question that science alone cannot settle. A plastic lens for a clouded eye is plainly healing. What about a lens that let a healthy person see in the dark? Some scientists want to treat ageing itself as a condition to be slowed. Others say ageing is part of what a life is. Even death needed a new definition. Once machines could keep a heart beating, doctors had to ask when a person has died. Since 1968 many countries, including India, have accepted that a person has died when the whole brain has permanently stopped working. Not everyone agrees. 'Life' and 'death' are words that science uses every day and has not finally defined.",
+   "examples": [
+    "A running blade lets a runner without lower legs race. Sports bodies have argued for years over whether blades give more spring than legs do.",
+    "A heart can be kept beating by machines for days after the brain has stopped for good. This is what makes heart donation possible. It is also why some families and traditions find brain death hard to accept.",
+    "Spectacles, vaccines and hearing aids were each once seen by some people as unnatural."
+   ],
+   "perspectives": [
+    {
+     "who": "Researchers who study ageing, such as Cynthia Kenyon",
+     "explanation": "In 1993 Kenyon found that changing one gene doubled the lifespan of a tiny worm. She and others argue that ageing is a process with causes, which can be slowed like any other, and that doing so would prevent many diseases at once."
+    },
+    {
+     "who": "S. Jay Olshansky, who studies human lifespans, and many doctors who care for old people",
+     "explanation": "What works in worms and mice has not been shown in people. A few more healthy years is a fair aim. Promising to defeat ageing misleads the public and draws money away from the care that old people need now."
+    },
+    {
+     "who": "A committee at Harvard Medical School in 1968, and India's Transplantation of Human Organs Act of 1994",
+     "explanation": "A person whose whole brain, or brain stem, has permanently stopped is dead, even while machines keep the heart and lungs going. Some doctors, and some Japanese, Jewish and other traditions, have held that death comes only when the heart and breath stop."
+    }
+   ],
+   "art": "A road that forks into three paths labelled 'heal', 'improve' and 'live longer', with a child standing at the fork holding a pair of spectacles.",
+   "context": "This card raises the questions that new medicine cannot answer by experiment: what counts as healing, and how life and death are defined."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Vaccines have saved more lives than almost any other medical invention.",
+   "evidence": "In 2024 a study led by the World Health Organization, published in The Lancet, estimated that vaccines against 14 diseases had saved about 15 crore lives in the 50 years since 1974. About 10 crore of those were babies under one year old, and the measles vaccine accounted for the largest share."
+  },
+  {
+   "text": "The human heart replaces its muscle cells, but very slowly.",
+   "evidence": "Nuclear bomb tests in the 1950s and 1960s put extra radioactive carbon into the air, and it entered the DNA of every cell made at the time. In 2009 Olaf Bergmann and Jonas Frisén in Sweden used this as a date stamp on heart cells from people who had died. They found that a young adult replaces about 1 heart muscle cell in every 100 each year, and an old person fewer."
+  },
+  {
+   "text": "A transplanted organ from an identical twin is not rejected.",
+   "evidence": "The 1954 kidney transplant between the identical Herrick twins worked without any medicine to quieten the immune system, and the brother who received the kidney lived for eight more years. Identical twins carry the same marker molecules on their cells. This confirmed that rejection depends on the markers and not on the surgery."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "The measles, mumps and rubella vaccine causes autism.",
+   "who": "Andrew Wakefield, a British doctor, in a paper in The Lancet in 1998 that described 12 children",
+   "for": "The first signs of autism are often noticed at about the age when this vaccine is given, so some parents saw one follow the other.",
+   "against": "The journalist Brian Deer found that the paper's data had been altered and that Wakefield had been paid by lawyers. The Lancet withdrew the paper in 2010, and he lost his licence to practise. Studies of lakhs of children, including one of about 6.5 lakh Danish children in 2019, found no link. Autism is a difference in how a brain develops and begins before birth.",
+   "status": "rejected",
+   "context": "A false claim that lowered vaccination in several countries and led to measles outbreaks. It shows how science checks and corrects its own record."
+  },
+  {
+   "claim": "Stem cell injections can already cure many conditions, from joint pain to paralysis.",
+   "who": "Private clinics in many countries, including India, that sell stem cell treatments directly to patients",
+   "for": "Stem cells do repair tissue in the body, and a few stem cell treatments, such as bone marrow transplants, truly work.",
+   "against": "For most conditions there are no trials showing benefit, and patients have been harmed. The Indian Council of Medical Research's guidelines say that, apart from transplants of blood-forming stem cells for certain blood conditions, stem cell treatment is still experimental and should be given only inside approved trials.",
+   "status": "rejected",
+   "context": "A warning about treatments sold ahead of the evidence. Real research is going on, and it is slower than the advertisements."
+  },
+  {
+   "claim": "Humans still carry the ability to regrow limbs, and the right signals could switch it on.",
+   "who": "Michael Levin and colleagues at Tufts University in the United States",
+   "for": "In 2022 his team sealed the leg stumps of adult frogs, who do not normally regrow legs, in a cap holding five medicines for one day. Over the next 18 months many of the frogs grew a leg-like limb that could feel and move.",
+   "against": "The new limbs were incomplete, and frogs are much closer to salamanders than humans are. Most biologists think that mammal wounds differ in too many ways for one day of signals to be enough. Tests in mice are only beginning.",
+   "status": "minority",
+   "context": "A bold idea with one striking experiment behind it. It is far from human use."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Most of the cells in your skin, gut and blood are younger than you are. In what sense is your body the same body you had as a baby?",
+   "kind": "deep",
+   "hint": "Think about what has stayed the same if most of the material has been replaced."
+  },
+  {
+   "q": "A person receives a heart from someone who has died. Is that heart now theirs in the same way their hand is?",
+   "kind": "deep",
+   "hint": "Ask what makes any part of your body 'yours': where it came from, or what it does now."
+  },
+  {
+   "q": "An axolotl regrows a leg, and a person cannot. Both began as one cell that built a whole body. What do you think is different?",
+   "kind": "deep",
+   "hint": "Think about what a cell would need to know, and to be allowed to do, in order to build a leg a second time."
+  },
+  {
+   "q": "A vaccinated crowd protects a baby who cannot be vaccinated. Is taking a vaccine something you do for yourself or for others?",
+   "kind": "big",
+   "hint": "Trace who is helped by one person's immunity, and who is put at risk without it."
+  },
+  {
+   "q": "Is it right to raise a pig so that one person can have a kidney? Would your answer change if the kidney were grown from cells in a dish?",
+   "kind": "big",
+   "hint": "Think about what the pig can feel and what the patient stands to lose, and whether there are other ways."
+  },
+  {
+   "q": "If a treatment exists and a child cannot get it because of the price, who is responsible?",
+   "kind": "big",
+   "hint": "List everyone involved: the inventor, the company, the government, people in other countries."
+  },
+  {
+   "q": "Spectacles correct weak sight. Would lenses that gave everyone eagle sight be medicine?",
+   "kind": "big",
+   "hint": "Try to say where 'mending' ends and 'adding' begins, and test your line on hearing aids, vaccines and running blades."
+  },
+  {
+   "q": "If more and more of a person's parts could be replaced, is there any part that could not be replaced without the person becoming someone else?",
+   "kind": "deep",
+   "hint": "Go through the parts one at a time and notice where you hesitate."
+  }
+ ],
+ "story": {
+  "title": "The Foot That Was Forgotten",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set at a limb-fitting camp in Coimbatore, Tamil Nadu, and on a farm near Erode. Kayal, Devaki and Rasathi are imagined. What is real: the Jaipur Foot was developed in Jaipur in 1968 by the craftsman Ram Chandra Sharma with the surgeon P. K. Sethi. It bends at the ankle and toes and lets the wearer squat, sit cross-legged and walk barefoot. It is fitted free of charge at camps across India. A banana plant fruits once, and a new shoot, called a sucker, grows from the underground stem.",
+  "text": [
+   "The school hall in Coimbatore smelt of rubber and plaster. Kayal, who was nine, had come with her aunt Devaki for the three days of the limb camp. Devaki fitted artificial legs. Kayal's job was to carry measuring tapes and to keep out of the way.",
+   "By the second morning she had stopped staring. Old men, small boys, a college student and a tailor waited on the benches. Each of them had lost a leg or part of one, and each of them, Devaki said, had a different life that the new leg would have to fit.",
+   "Then Rasathi came in. She was past sixty, thin and straight, a banana farmer from near Erode. She walked on one crutch, and under her other arm she carried a cloth bundle. She put it on Devaki's table and unwrapped it. Inside was an artificial leg. It was pink and smooth, with a shiny black shoe fixed to the end.",
+   "'A city hospital gave me this two years ago,' she said. 'I wore it for four days. You may have it back.'",
+   "'Did it hurt?' asked Devaki.",
+   "'It did not hurt. It wants a chair.' Rasathi tapped the stiff ankle. 'It does not bend. I cannot squat to plant. I cannot sit on my own floor to eat. And it wants a shoe. Who wears a shoe in a wet banana field? This leg was made for some other woman's life.'",
+   "Kayal waited for her aunt to argue. Devaki laughed instead. 'A man in Jaipur said exactly that, before I was born,' she said. 'Ram Chandra Sharma. He was a craftsman. He had never studied medicine. He saw people at the hospital taking home costly legs like this one and leaving them in a trunk. So he made a foot from rubber that bends where a foot bends. The surgeons had been building legs for patients. He built one for farmers.'",
+   "It took all day. Devaki wrapped the end of Rasathi's leg in wet plaster to take its shape. The workers shaped a pipe over it. At four o'clock Rasathi stood up between two bars on a brown rubber foot with five moulded toes.",
+   "She took six steps. Then, holding the bar, she lowered herself slowly into a squat. She stayed there, looking at the floor, for a long moment.",
+   "'Does it feel like your leg?' Kayal asked.",
+   "'No,' said Rasathi flatly. 'It feels like a tool. Like my sickle.' She stood up again. 'That is enough. A good tool is enough.'",
+   "Six weeks later Devaki drove out to Erode to check the fitting, and Kayal went along. They found Rasathi in the field, shin-deep in mud, cutting down a banana plant that had finished fruiting. She worked without once glancing at her feet.",
+   "'How is the leg?' Devaki called.",
+   "Rasathi looked down as if she had been asked about someone else. 'I had forgotten it,' she said. She sounded surprised. 'Since morning I have not thought of it once. I do not think about the other foot either.'",
+   "Kayal thought about this. 'So is it yours now? Is it you?'",
+   "Rasathi did not answer at once. She pointed her sickle at the cut stump of the banana plant. Beside it, out of the same wet ground, a new green shoot the height of Kayal's knee was already rising.",
+   "'That one mends herself,' she said. 'Cut her down, and she sends up a new stem from the root. She needs nobody. I am not made like that. What I lost did not come back. Somebody had to study my life and build this, and I had to learn it.' She pressed the rubber foot into the mud and pulled it out again. 'In the hall it was a thing I was wearing. Today I walked on it all morning without knowing. You tell me when it changed. I cannot.'",
+   "On the drive home Kayal held her own foot in her hands and looked at it. She had not made it. She had not chosen it. She never thought about it unless it hurt.",
+   "If forgetting a foot was what made it yours, she thought, then what exactly was the difference between Rasathi's left foot and her right?"
+  ],
+  "epiphany": "A replaced part begins as a tool and becomes part of the person when their life runs through it without their noticing. A repair works when it fits the life the person leads and not only the body. The story leaves open where a body ends.",
+  "ask": [
+   "Rasathi's first artificial leg was well made. Why did it fail her?",
+   "When do you think the rubber foot stopped being a tool and became part of Rasathi? Did it?",
+   "The banana plant regrows without help, and Rasathi needed other people's skill. What does each kind of repair depend on?"
+  ],
+  "art": [
+   "A school hall set up as a workshop, with people waiting on benches and a woman at a table measuring a plaster cast while a girl holds a tape.",
+   "An older woman in a sari lowering herself into a squat between two parallel bars, wearing a brown rubber foot with moulded toes.",
+   "The same woman standing shin-deep in a muddy banana field with a sickle, pointing at a new green shoot beside a cut stump."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For most of history people believed that diseases such as smallpox came from bad air or from an imbalance inside the body. It fitted what they saw: illness clustered in crowded, foul-smelling places. Yet in several lands, people had noticed that nobody caught smallpox twice. In China, in India, in parts of Africa and in the Ottoman lands, healers gave healthy people a tiny dose of matter from a mild case, through a scratch or the nose. Most had a light illness and were then safe, though about 1 or 2 in 100 died. In 1721 Lady Mary Wortley Montagu, who had seen the practice in Istanbul, had her daughter treated in London. In the same year in Boston, an enslaved African man named Onesimus described the method he knew from home, and it was tried there. In Bengal, the British surgeon J. Z. Holwell described in 1767 the travelling inoculators who did this work each year. A safer way came from the countryside in England. People who had caught cowpox, a mild disease of cattle, seemed not to get smallpox. A farmer, Benjamin Jesty, scratched cowpox into his family's arms in 1774. In 1796 the doctor Edward Jenner tested the idea and published it. The word vaccine comes from vacca, the Latin for cow. Nobody yet knew of germs or immune cells. Those were found a hundred years later.",
+  "who": "Inoculators of China, India, Africa and the Ottoman lands, Lady Mary Wortley Montagu, Onesimus, Benjamin Jesty, Edward Jenner",
+  "when": "About the 1500s to 1796",
+  "wrong_idea": "People believed that disease came from bad air and that putting matter from a sick person into a healthy one could only do harm. It was believable because nobody could see germs or the body's memory of them. The evidence that changed minds was counting: far fewer of the inoculated died."
+ },
+ "roots": {
+  "context": "You have watched one piece of an onion rebuild and learned how medicine prevents, replaces and regrows. Now we ask what this tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Which Piece Regrows Test, the onion base usually grew green leaves that were not there before. Those leaves were built from water, air and food stored in the base. Your own skin and blood are rebuilt in the same way, all the time. A person with a donated kidney or a plastic lens is still the same person. So a living being is a pattern that carries on while the material is changed.",
+   "habit": "We think of a body as a fixed set of parts that a person owns, like the pieces of a toy. That picture makes each repair or replacement look like a loss of the original. The test, and the body's own daily turnover, show that changing parts is what a living body does all the time.",
+   "evidence": "After about a week, the base slice usually has new white roots and green shoots that were not in the onion before, while the middle and top slices have none. The growing piece is recognisably the same onion, and much of the onion is new."
+  },
+  "three": {
+   "who_am_i": "Most of your skin, gut and blood cells are newer than your last birthday. You are still you. So 'I' cannot mean this exact set of cells. Whatever you are, you carry on through a body that keeps being rebuilt.",
+   "what_is_life": "A stone stays the same by not changing. A living being stays the same by changing all the time: taking in food, air and water, and rebuilding. Repair is not an emergency that sometimes happens to life. It is what being alive consists of.",
+   "what_is_this_world": "A vaccine works through a whole community. A kidney can live in a second body. A foot can be built by a craftsman who studied a farmer's life. The edges between one body and another, and between a body and the world, can be crossed. Bodies are more open to each other than they look."
+  },
+  "thread": "Medicine of every kind rests on one fact. A body is not a finished object. It is rebuilt every day, and so it can be helped to rebuild. Vaccines, transplants and grown tissues all join work that the body was already doing. If the parts can change and the being carries on, then the being was never the parts. Many traditions have asked what it is that carries on. Some say an unchanging self. Some say only the flow itself. Some say one consciousness in which every body arises. Science describes the pattern and its repair, and does not choose between these.",
+  "teachings": [
+   {
+    "source": "The Dhammapada, verse 277",
+    "teaching": "The Buddha says that all things that are put together are impermanent, and that one who sees this with understanding turns away from suffering.",
+    "link": "The lesson's science agrees with the first half as a fact about bodies: skin, blood and bone are put together and are replaced all the time. The Buddha draws from this a teaching about freedom from suffering, which is beyond what science measures."
+   },
+   {
+    "source": "Plutarch, 'Life of Theseus', chapter 23, written in Greece about 100 CE",
+    "teaching": "The people of Athens kept the ship of the hero Theseus for centuries, replacing each plank as it rotted. Philosophers argued over whether the ship with all its planks replaced was still the same ship.",
+    "link": "A body does to itself what the Athenians did to the ship, and medicine now adds planks from outside: a lens, a kidney, a grown sheet of skin. The puzzle Plutarch reports is the one raised by every transplant."
+   },
+   {
+    "source": "Heraclitus of Ephesus, about 500 BCE, as quoted by Plato in the Cratylus, 402a",
+    "teaching": "Heraclitus is reported to have said that everything flows and nothing stays, and that you cannot step twice into the same river.",
+    "link": "The river keeps its name and its course while the water changes. A body keeps its form while its cells change. The comparison is exact for skin and blood and less so for the brain, where most nerve cells last a lifetime."
+   }
+  ],
+  "science": [
+   {
+    "text": "Most tissues of the body replace their cells continually, at rates from days for the gut lining to many years for bone, while most nerve cells of the brain are kept for life.",
+    "status": "settled"
+   },
+   {
+    "text": "What makes a person the same person over time, when much of their material changes, is not a question science has answered.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "The Bhagavad Gita, chapter 2, verse 20, and the Vedanta teachers who follow it",
+   "view": "The self is never born and never dies. It is unchanging and is not destroyed when the body is destroyed. On this view the person is not a pattern in changing matter at all. The pattern belongs to the body, and the self is something else that the body's changes do not touch."
+  },
+  "practice": {
+   "title": "The body at work",
+   "mins": 3,
+   "say": "Find a small healed mark on your child's skin or your own: an old scratch, a scar or a faded mosquito bite. Look at it together quietly for a few breaths. Say: 'You did not have to tell your body to mend this. The mending was done while you played and slept.' Then sit still with eyes closed for one minute and say: 'Right now, new skin and new blood are being made in you.' Ask: 'Can you feel any of it?'",
+   "kid": "Find a small healed scratch or scar on your skin. Look at it for a few breaths. Your body mended it without being told. Now close your eyes for one minute. New skin and new blood are being made in you right now. Notice that you cannot feel it, and that it is happening all the same."
+  },
+  "ask": [
+   "If most of your cells have been replaced, what is it that has stayed?",
+   "A vaccine protects you through other people's bodies, and a transplant lets one body's part live in another. What does that tell you about how separate bodies are?",
+   "The onion base rebuilt a plant from water, air and stored food. Where does the onion end and the world begin?"
+  ],
+  "art": "A child looking at a small healed scar on her knee, with a faint stream of tiny new cells drawn flowing under the skin."
+ },
+ "open_questions": [
+  {
+   "q": "Why can an axolotl regrow a leg when a human cannot?",
+   "why_open": "Both have most of the same genes. Some scientists think that mammals have the ability switched off, and others that warm-blooded bodies lost it in exchange for fast scarring. Nobody has yet made a mammal regrow a limb."
+  },
+  {
+   "q": "Can a whole working organ, such as a kidney, be grown or printed?",
+   "why_open": "Thin tissues and tiny organoids exist. A full-size organ needs a complete network of blood vessels and many cell types in exact places. No laboratory has solved this, and it is not certain that it can be done outside a body."
+  },
+  {
+   "q": "Could a brain organoid ever have experiences?",
+   "why_open": "Science has no agreed definition of consciousness and no test for it. So there is no way at present to say when, if ever, a clump of brain cells in a dish would matter in the way an animal does."
+  },
+  {
+   "q": "Why does immune memory last a lifetime after some vaccines and fade after others?",
+   "why_open": "Measles protection usually lasts for life, while protection against whooping cough fades within years. The difference seems to lie in where the memory cells settle and how the germ behaves, but the details are not understood well enough to design every vaccine for lifelong memory."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: living beings, cells, viruses and RNA are never 'it', humans are animals, pigs and other non-human animals are beings and not resources, no false simplifying, many views, India first, underdogs credited, no assumed family shape"
+  ],
+  "science": [
+   "World Health Organization: smallpox eradication history; malaria vaccine recommendations (RTS,S, 2021; R21/Matrix-M, 2023); World Malaria Report",
+   "A. J. Shattock and others, 'Contribution of vaccination to improved survival and health', The Lancet, 2024",
+   "K. Karikó, D. Weissman and others, Immunity, 2005; Nobel Prize in Physiology or Medicine 2023",
+   "P. L. Panum, 'Observations made during the epidemic of measles on the Faroe Islands in the year 1846'",
+   "T. J. Palmer and others, Journal of the National Cancer Institute, 2024 (Scotland, HPV vaccine)",
+   "C. M. Illingworth, 'Trapped fingers and amputated finger tips in children', Journal of Pediatric Surgery, 1974; K. D. Poss and others, Science, 2002",
+   "Sushruta Samhita, Sutrasthana 16; 'B. L.', letter in The Gentleman's Magazine, London, October 1794",
+   "P. K. Sethi and others, accounts of the Jaipur Foot; Bhagwan Mahaveer Viklang Sahayata Samiti, Jaipur",
+   "Aravind Eye Care System and Aurolab, Madurai",
+   "J. E. Murray, Nobel lecture, 1990; All India Institute of Medical Sciences, account of the 1994 heart transplant; Transplantation of Human Organs Act, India, 1994",
+   "B. P. Griffith and others, 'Genetically modified porcine-to-human cardiac xenotransplantation', New England Journal of Medicine, 2022; reports on pig kidney transplants, 2024 and 2025",
+   "K. Takahashi and S. Yamanaka, Cell, 2006; J. E. Till and E. A. McCulloch, Radiation Research, 1961",
+   "H. Green and others on cultured skin, 1975 to 1984; T. Hirsch, M. De Luca and others, Nature, 2017",
+   "V. S. Sangwan, G. K. Vemuganti and others, L V Prasad Eye Institute, 2003 to 2012 papers on limbal stem cell transplantation",
+   "T. Sato, H. Clevers and others, Nature, 2009; M. A. Lancaster and others, Nature, 2013; A. Atala and others, The Lancet, 2006",
+   "H. Frangoul and others, New England Journal of Medicine, 2021 (CRISPR for sickle cell disease); S. A. Grupp and others, New England Journal of Medicine, 2013 (CAR-T); Central Drugs Standard Control Organisation, India, approval of NexCAR19, 2023",
+   "E. H. Hankin, Annales de l'Institut Pasteur, 1896; S. Strathdee and T. Patterson, 'The Perfect Predator', 2019; Antimicrobial Resistance Collaborators, The Lancet, 2022",
+   "H. Lorach and others, 'Walking naturally after spinal cord injury using a brain-spine interface', Nature, 2023",
+   "O. Bergmann and others, 'Evidence for cardiomyocyte renewal in humans', Science, 2009",
+   "A. Hviid and others, Annals of Internal Medicine, 2019; The Lancet, retraction notice, 2010",
+   "Indian Council of Medical Research, 'National Guidelines for Stem Cell Research', 2017",
+   "N. J. Murugan, M. Levin and others, Science Advances, 2022"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The investigation was planned on paper and has not been tried by a person. A grown-up does the cutting. Use two onions, so that one failure does not end the test. Stand each slice in about half a centimetre of water in a steel bowl, near a window but out of strong sun, and change the water every day so that the slices do not rot. Throw away any slice that smells or turns slimy, and record that as a result. In cool weather growth is slower, so allow up to 12 days. Onions that already show a green tip regrow most reliably. If an onion does nothing, the backup is the top 2 cm of a carrot stood in water, which usually grows new leaves within a week while the lower piece does not. The inner rings of the middle slice may push up a little in the first days. That is growth of leaves already there and not new growth, and the write-up should say so. The onion is a model: plants regrow from growing points, and animals from stem cells, and the two are alike only in outline. Do not eat the slices afterwards. Put them in compost. This lesson gives no medical advice. Where it mentions treatments, it describes them and says that patients decide with their doctors. The card on pig organs mentions the death of patients, and the last card discusses the definition of death. A parent may want to read those first.",
+  "main_investigation": "The Which Piece Regrows Test: a grown-up cuts each of two onions across into three slices: the base with the root plate (about 2 cm), a middle ring and the top. Stand each slice, cut side up, in half a centimetre of water in a labelled steel bowl. Guess which slices will grow, and say why. Each day for 8 days, change the water, look for roots and green shoots and measure the tallest shoot in millimetres. Record in a table with one row per day. About 15 minutes to set up and 3 minutes a day.",
+  "verify": [
+   "Turnover figures: outer skin about a month, gut lining a few days, about 20 lakh red blood cells a second, a child's arm bone knitting in about four to eight weeks, liver regrowth after donation in a few months",
+   "Axolotl, planarian and zebrafish regeneration. Poss 2002 (a fifth of the lower heart chamber, about two months). Illingworth 1974. The gecko's regrown tail having cartilage",
+   "The views given for Elly Tanaka and Alexandra Bely",
+   "Panum 1846, the 1781 epidemic and the 65 years",
+   "Smallpox: about 3 in 10 deaths, last natural case 1977, India's last case 1975. Polio: last Indian case January 2011 in Howrah, a two-year-old girl who recovered, India declared free in 2014",
+   "Vaccine types: the oral and injected polio vaccines, hepatitis B vaccine made in yeast. Karikó and Weissman 2005 and the 2023 Nobel prize. The statement that messenger RNA does not enter or change DNA",
+   "Measles: one case infecting 12 to 18 others, about 95 in 100 needed. Tetanus not being stopped by community protection",
+   "Malaria: about 6 lakh deaths a year, first vaccine recommended 2021, R21 in 2023, made by the Serum Institute of India. Rotavac and Gagandeep Kang's role. The Scotland HPV study of 2024",
+   "Sushruta Samhita Sutrasthana chapter 16 as the place of the nose repair, the cheek flap and the leaf measure. The 1793 Pune operation: Cowasjee, the operator's community, the forehead flap, the 1794 report. Guido Majno as a holder of the view given",
+   "Jaipur Foot 1968, Ram Chandra Sharma and P. K. Sethi. Ridley 1949 and the aircraft plastic. Aravind 1976 and the 1992 lens factory. Sudha Chandran 1981. Kolff 1943",
+   "Murray 1954 and the Herrick twins, and the eight years the recipient lived. India's 1994 heart transplant and P. Venugopal. The 2008 donation near Chennai and its effect in Tamil Nadu. The four-hour limit for a heart",
+   "Medawar's skin graft work in the 1940s. Cyclosporine from a Norwegian soil fungus. The kidney need and transplant numbers for India",
+   "Pig organs: January 2022 heart, two months. The 2024 kidney that worked for about four months in a woman before removal. Baby Fae 1984, 21 days. Dhaniram Baruah 1997. Pig heart valves since the 1960s. The pig virus found in the first heart patient. The named holders of each view",
+   "Till and McCulloch 1961. Yamanaka 2006, four genes, Nobel 2012. Bone marrow transplants since the late 1960s. Where an onion's growing cells sit",
+   "Green and Rheinwald in the 1970s. Sangwan and Vemuganti 2001 and the simpler 2012 method. The German case: boy of seven, 2015 treatment, about four fifths of his skin",
+   "Clevers and Sato 2009. Lancaster 2013. The cystic fibrosis mini-gut tests. Atala's seven bladders, 1999 to 2001. The views given for Lewis, Lancaster and Hyun",
+   "CRISPR sickle cell treatment approved 2023, Victoria Gray 2019, the price of about 18 crore rupees. Emily Whitehead 2012, aged seven. India's CAR-T approval in 2023, the developers and the price comparison. Sickle cell disease in Adivasi communities",
+   "Hankin 1896 in Agra. D'Hérelle 1917. Eliava Institute 1923. Strathdee and Patterson 2016. More than ten lakh deaths a year from resistant infections",
+   "Cochlear implants: Clark 1978, more than ten lakh users. Courtine and Bloch 2023",
+   "Salk's 1955 remark. Hamied and Cipla 2001 and the prices. India making more than half of the world's vaccine doses. Kang and Médecins Sans Frontières as holders of the view given",
+   "Kenyon 1993. Olshansky's position. Harvard committee 1968. India's 1994 Act and brain-stem death. The traditions said to have differed on brain death",
+   "Agreed: The Lancet 2024 figures (about 15 crore lives, about 10 crore babies, 14 diseases). Bergmann and Frisén 2009",
+   "Challenging: Wakefield 1998 (12 children), Brian Deer, the 2010 withdrawal, the 2019 Danish study of about 6.5 lakh children. The Indian Council of Medical Research stem cell guidelines. Levin's 2022 frog study (five medicines, one day, 18 months)",
+   "How we found out: early inoculation in China, India, Africa and the Ottoman lands, the 1 or 2 in 100 deaths, Montagu 1721, Onesimus 1721, Holwell 1767, Jesty 1774, Jenner 1796",
+   "Dhammapada 277, Plutarch's Life of Theseus chapter 23, Plato's Cratylus 402a and Bhagavad Gita 2.20 paraphrases",
+   "Story: the Jaipur Foot's materials and what it allows, free fitting camps, how a banana plant regrows from a sucker"
+  ],
+  "flashcard_words": [
+   "cell", "tissue", "repair", "bone marrow", "scar", "regeneration", "germ", "virus", "bacteria", "immune system", "memory cell", "vaccine", "smallpox", "protein", "messenger RNA", "DNA", "herd immunity", "parasite", "malaria", "trial", "reconstructive surgery", "flap", "skin graft", "prosthesis", "implant", "lens", "organ", "transplant", "donor", "cornea", "rejection", "marker molecule", "xenotransplantation", "gene", "stem cell", "tissue engineering", "organoid", "bioprinting", "blood vessel", "gene therapy", "CRISPR", "T cell", "antibiotic", "antibiotic resistance", "bacteriophage", "nerve", "neural implant", "cochlear implant", "patent", "access", "enhancement", "ageing", "consciousness", "life"
+  ]
+ }
+}

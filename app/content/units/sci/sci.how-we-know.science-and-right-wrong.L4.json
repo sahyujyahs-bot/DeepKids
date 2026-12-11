@@ -135,7 +135,7 @@
    "definition": "Mice, rats, fish, rabbits, dogs and monkeys have pain sensors and nerves like ours, and they change their faces and behaviour when hurt.",
    "description": "A mouse used in a test is someone, not a tool. Mice have pain sensors in the skin, nerves that carry the signal and a brain that receives it, as people do. In 2010 Dale Langford and Jeffrey Mogil's team in Canada showed that a mouse in pain changes their face. The eyes narrow, the nose and cheeks bulge, and the ears and whiskers pull back. Laboratories now use this 'mouse grimace scale' to notice pain and give relief. In 2012 a group of brain scientists signed the Cambridge Declaration on Consciousness. It says that mammals, birds and many other animals have the brain structures needed for conscious experience. What a mouse's pain is like from the inside, nobody can say.",
    "examples": [
-    "A rat will give up a favourite sweet treat to free another rat from a small trap, in tests by Inbal Ben-Ami Bartal's team in Chicago in 2011.",
+    "In tests by Inbal Ben-Ami Bartal's team in Chicago in 2011, a rat learned to open a small trap to free another rat, and often shared chocolate with the freed rat afterwards.",
     "A dog licks a hurt paw and holds it off the ground, much as you hold a twisted ankle.",
     "In 2024 a new statement, the New York Declaration on Animal Consciousness, said there is at least a real chance of experience in insects, crabs and octopuses too."
    ],
@@ -181,7 +181,7 @@
    "description": "The other side has three strong reasons. First, a human volunteer in a trial is told the risks and can say no. A mouse cannot be asked. Second, the pain is real and the animals are usually killed at the end so their organs can be studied. Third, the warning is weaker than it sounds. About nine in ten medicines that pass the animal tests still fail when tried in people. Some fail because they do not work, and some because they harm people in ways the animals did not show. So the animals' suffering buys less safety than most people assume. Critics say this money and effort should go into better methods.",
    "examples": [
     "Chocolate is safe for people and can poison a dog, because a dog's body clears one of its chemicals far more slowly.",
-    "The philosopher Tom Regan argued in The Case for Animal Rights, 1983, that an animal who has a life of their own should never be used only as a means to someone else's ends."
+    "The philosopher Tom Regan wrote The Case for Animal Rights in 1983. He argued that an animal who has a life of their own should never be used only as a means to someone else's ends."
    ],
    "perspectives": [
     {
@@ -257,7 +257,7 @@
    "concept": "Genetic modification moves one chosen gene directly, sometimes from a different kind of living being",
    "status": "defined",
    "definition": "A genetically modified (GM) crop is a plant that scientists have given a gene directly in a laboratory, often a gene taken from another species.",
-   "description": "Seed-choosing can only use genes already found in that crop or its close relatives. Since the 1980s scientists have been able to take one gene from any living being and place it in a plant. The plant is then called genetically modified, or GM. India's best-known example is Bt cotton. Bacillus thuringiensis is a bacterium who lives in soil and makes a protein that kills certain caterpillars. Scientists put the gene for that protein into cotton plants. Now the cotton plant makes the protein in their own leaves and bolls. A bollworm caterpillar who eats the plant dies. India allowed Bt cotton in 2002. Today more than nine in ten cotton fields in India grow it.",
+   "description": "Seed-choosing can only use genes already found in that crop or the crop's close relatives. Since the 1980s scientists have been able to take one gene from any living being and place that gene in a plant. The plant is then called genetically modified, or GM. India's best-known example is Bt cotton. Bacillus thuringiensis is a bacterium who lives in soil and makes a protein that kills certain caterpillars. Scientists put the gene for that protein into cotton plants. Now the cotton plant makes the protein in their own leaves and bolls. A bollworm caterpillar who eats the plant dies. India allowed Bt cotton in 2002. Today more than nine in ten cotton fields in India grow Bt cotton.",
    "examples": [
     "Insulin for people with diabetes is now made by bacteria and yeast who carry the human gene for insulin. Before the 1980s it was taken from the bodies of pigs and cattle.",
     "Papaya in Hawaii was given a gene from a virus that protects the trees from that virus."
@@ -269,10 +269,10 @@
     },
     {
      "who": "Critics such as Vandana Shiva, founder of the seed-saving group Navdanya",
-     "explanation": "A gene crossing from a bacterium to a plant in a laboratory is a new kind of act. The seed then becomes a company's property, and farmers who saved seed for thousands of years must buy it each season."
+     "explanation": "A gene crossing from a bacterium to a plant in a laboratory is a new kind of act. The seed then becomes a company's property, and farmers who saved seed for thousands of years must buy seed each season."
     }
    ],
-   "art": "A soil bacterium drawn as a small rod with one bright bead on its DNA thread, an arrow carrying the bead into the DNA thread of a cotton plant, and a caterpillar on a cotton boll.",
+   "art": "A soil bacterium drawn as a small rod with one bright bead on the bacterium's DNA thread, an arrow carrying the bead into the DNA thread of a cotton plant, and a caterpillar on a cotton boll.",
    "context": "This card says what genetic modification is, using Bt cotton, the GM crop grown most widely in India."
   },
   {
@@ -300,8 +300,8 @@
   {
    "concept": "The Bt brinjal hearings of 2010: a country talks before it decides",
    "status": "defined",
-   "definition": "In 2010 India's government held public meetings in seven cities about a GM brinjal, and then paused its release.",
-   "description": "Cotton is worn, not eaten. In 2009 India's expert committee cleared the first GM food crop, a Bt brinjal. Before allowing it, the environment minister held open meetings in seven cities in January and February 2010. About 8,000 people came: farmers, scientists, doctors, students and cooks. Some scientists said it would cut the heavy spraying that brinjal gets. Others said the safety tests were too short and were done by the seed company itself. Farmers asked what would happen to India's hundreds of local brinjals if pollen carried the gene to them. The minister then paused the release, and the pause still holds. Bangladesh made the other choice and has grown Bt brinjal since 2014.",
+   "definition": "In 2010 India's government held public meetings in seven cities about a GM brinjal, and then paused the release.",
+   "description": "Cotton is worn, not eaten. In 2009 India's expert committee cleared the first GM food crop, a Bt brinjal. Before allowing it, the environment minister held open meetings in seven cities in January and February 2010. About 8,000 people came: farmers, scientists, doctors, students and cooks. Some scientists said the new brinjal would cut the heavy spraying that brinjal gets. Others said the safety tests were too short and were done by the seed company itself. Farmers asked what would happen to India's hundreds of local brinjals if pollen carried the gene to them. The minister then paused the release, and the pause still holds. Bangladesh made the other choice and has grown Bt brinjal since 2014.",
    "examples": [
     "Two neighbouring countries looked at much the same evidence and chose differently.",
     "India is one of the places where brinjal was first grown, so wild and local brinjals that could receive pollen grow near the fields."
@@ -313,7 +313,7 @@
     },
     {
      "who": "Suman Sahai, a geneticist who founded the group Gene Campaign",
-     "explanation": "A food crop in its home region needs independent, long tests, open data and labels, because a gene that spreads to local varieties cannot be called back."
+     "explanation": "A food crop in the region where that crop first grew needs independent, long tests, open data and labels, because a gene that spreads to local varieties cannot be called back."
     }
    ],
    "art": "A crowded hall with a banner, a farmer woman at a microphone holding up a round green brinjal, and scientists and students listening.",
@@ -322,7 +322,7 @@
   {
    "concept": "For a GM crop, some questions belong to science and some do not",
    "status": "defined",
-   "definition": "Whether a GM food is safe to eat and whether its gene spreads are questions for tests. Who owns the seed and who decides are questions about values.",
+   "definition": "Whether a GM food is safe to eat and whether the added gene spreads are questions for tests. Who owns the seed and who decides are questions about values.",
    "description": "The hearings mixed two kinds of question, and it helps to sort them. Science can test these. Is the food safe to eat? In 2016 the national science academies of the United States reviewed about 900 studies and found no sound evidence that GM foods on sale are less safe to eat than other foods. Does the gene spread to wild relatives? Do insects become resistant? These differ for each crop and place, and must be measured each time. Science cannot settle these alone. Who should own a seed? Should a farmer be free to save it? Who carries the loss if things go wrong? In India a law of 2001 protects a farmer's right to save and share seed.",
    "examples": [
     "'Safe to eat' and 'good for small farmers' are different questions. A crop can pass one and fail the other.",

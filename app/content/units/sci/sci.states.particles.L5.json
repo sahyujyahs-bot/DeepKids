@@ -3,7 +3,7 @@
  "title": "Particles in motion: why heating speeds everything up, and how one picture explains melting, evaporating and dissolving",
  "level": 5,
  "summary": {
-  "text": "A drop of food colour falls into a tumbler of water that nobody stirs. The colour spreads anyway. What is doing the mixing? In this lesson you race a drop of colour through cold, room and warm water, and you meet the answer: everything is made of particles that never stop moving, and heating makes them move faster. That one idea explains melting, evaporating and dissolving, why idli batter rises slowly in the hills, and why scientists argued for a hundred years about particles nobody could see.",
+  "text": "A drop of food colour falls into a tumbler of water that nobody stirs, and the colour spreads anyway. What is doing the mixing? In this lesson you race a drop of colour through cold, room and warm water. You find that everything is made of particles that never stop moving, and that heating makes them move faster. That one idea explains melting, evaporating and dissolving, why idli batter rises slowly in the hills, and why scientists argued for a hundred years about particles nobody could see.",
   "art": "Three clear plastic tumblers of still water marked cold, room and warm, each with a cloud of red food colour spreading from one drop, the warm one spread the most."
  },
  "intro": {
@@ -67,7 +67,7 @@
    "concept": "Heating makes particles move faster, and temperature tells us about their average energy of movement",
    "status": "defined",
    "definition": "When a thing is heated, its particles move faster. The temperature of a thing is a measure of the average energy of movement of its particles.",
-   "description": "Brown's specks jiggle harder in warmer water. That is the clue. Heat given to a thing goes into the movement of its particles. In a hot dosa tawa the iron particles shake hard on the spot. In cold water the molecules slide slowly. In hot water they slide and tumble quickly. A thermometer does not count particles. It reports how energetic their movement is, on average. In the air of a room, the molecules fly at about 500 metres each second. That is about twice as fast as a passenger jet. Heat the air and they fly faster still.",
+   "description": "The specks that Robert Brown watched in 1827 jiggle harder in warmer water. That is the clue. Heat given to a thing goes into the movement of its particles. In a hot dosa tawa the iron particles shake hard on the spot. In cold water the molecules slide slowly. In hot water they slide and tumble quickly. A thermometer does not count particles. It reports how energetic their movement is, on average. In the air of a room, the molecules fly at about 500 metres each second. That is about twice as fast as a passenger jet. Heat the air and they fly faster still.",
    "examples": [
     "Air at 30 degrees Celsius in Chennai and air at 5 degrees in Shimla are made of the same kinds of molecules. The Chennai molecules are moving faster.",
     "A bicycle tyre left in the afternoon sun feels harder. The air molecules inside hit the tyre wall harder and more often.",
@@ -90,7 +90,7 @@
    "concept": "At one temperature, the particles have many different speeds",
    "status": "defined",
    "definition": "The particles of a thing do not all move at one speed. A few are slow, most are near the middle, and a few are very fast. Temperature tells us about the average.",
-   "description": "The word 'average' in the rule matters. Think of the vehicles on a busy road in Bengaluru. The average speed may be 20 kilometres per hour. Yet at any moment some are stopped, and one scooter is doing 50. Particles are like this. They collide all the time, and each collision passes energy from one to another. So a particle that is slow now may be fast a moment later. In 1860 James Clerk Maxwell worked out what share of the particles in a gas has each speed. Heating the gas moves the whole spread towards higher speeds. It also makes the very fast share much bigger.",
+   "description": "Temperature tells us about the average movement of particles, and the word 'average' matters. Think of the vehicles on a busy road in Bengaluru. The average speed may be 20 kilometres per hour. Yet at any moment some are stopped, and one scooter is doing 50. Particles are like this. They collide all the time, and each collision passes energy from one to another. So a particle that is slow now may be fast a moment later. In 1860 James Clerk Maxwell worked out what share of the particles in a gas has each speed. Heating the gas moves the whole spread towards higher speeds. It also makes the very fast share much bigger.",
    "examples": [
     "In water at room temperature, a small share of the molecules at any moment is moving fast enough to leave the liquid.",
     "A cup of hot tea has slow molecules in it too, and a tumbler of cold water has a few fast ones."
@@ -143,7 +143,7 @@
    "concept": "Melting with particles: the shaking grows until particles break out of their places",
    "status": "defined",
    "definition": "Melting happens when the particles of a solid shake so hard that they can no longer be held in fixed places. They begin to slide, and the solid becomes a liquid.",
-   "description": "Use the main rule on a solid. Heat a block of ice, and its molecules shake harder on the spot. At 0 degrees Celsius the shaking is strong enough to break the hold between neighbours. The molecules slide free, and that is liquid water. Every pure solid has its own melting point. The melting point depends on how strongly the particles hold on to each other. While a solid is melting, the heat goes into breaking those holds, and the temperature stays level. The Class 4 lesson on melting tests that level stretch.",
+   "description": "Heating makes particles move faster. Now apply that to a solid. Heat a block of ice, and its molecules shake harder on the spot. At 0 degrees Celsius the shaking is strong enough to break the hold between neighbours. The molecules slide free, and that is liquid water. Every pure solid has its own melting point. The melting point depends on how strongly the particles hold on to each other. While a solid is melting, the heat goes into breaking those holds, and the temperature stays level. The Class 4 lesson on melting tests that level stretch.",
    "examples": [
     "Coconut oil melts at about 24 to 26 degrees Celsius. So the same bottle is solid on a December morning in Delhi and liquid in a Kochi kitchen.",
     "Iron melts at 1,538 degrees Celsius, because iron atoms hold each other far more strongly than water molecules do.",
@@ -329,7 +329,7 @@
    "concept": "Today single atoms can be imaged and moved, one at a time",
    "status": "defined",
    "definition": "A scanning tunnelling microscope traces a surface with a needle whose tip is a few atoms wide, and builds a picture in which single atoms show as bumps.",
-   "description": "Mach's question now has an answer. In 1981 Gerd Binnig and Heinrich Rohrer in Switzerland built a new kind of microscope. It does not use light, because atoms are far smaller than a wave of light. A very sharp needle is moved across a surface, almost touching it. A tiny electric current flows between the tip and the surface, and it changes as the tip passes over each atom. A computer turns those changes into a picture. In 1989 Don Eigler and Erhard Schweizer used such a needle to drag 35 xenon atoms, one by one, into the letters I, B and M.",
+   "description": "The physicist Ernst Mach used to ask people if they had ever seen an atom. His question now has an answer. In 1981 Gerd Binnig and Heinrich Rohrer in Switzerland built a new kind of microscope. It does not use light, because atoms are far smaller than a wave of light. A very sharp needle is moved across a surface, almost touching it. A tiny electric current flows between the tip and the surface, and it changes as the tip passes over each atom. A computer turns those changes into a picture. In 1989 Don Eigler and Erhard Schweizer used such a needle to drag 35 xenon atoms, one by one, into the letters I, B and M.",
    "examples": [
     "The pictures show atoms on a metal surface in neat rows, as the particle model of a solid had long predicted.",
     "The surface had to be kept extremely cold. At room temperature the xenon atoms would have moved about too much to stay in place, which is the lesson's main rule at work."
@@ -512,8 +512,8 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For most of history, careful people held that matter was smooth all the way down. It fitted what they saw. Water pours without a grain in it, and no lens showed any smallest part. In 1808 John Dalton, a teacher in Manchester, showed that substances join in fixed amounts, as if they were made of countable atoms. Many chemists used atoms after that, and many still treated them as a handy fiction. The clue that settled it had been noticed in 1827. Robert Brown saw specks from pollen jiggling in water and showed that lifeless dust did the same. For decades nobody could explain it. In the 1860s a few scientists, among them the Jesuit teacher Joseph Delsaulx in Belgium, proposed that unseen molecules were hitting the specks. In 1905 Albert Einstein, then a patent clerk in Bern, worked out how far a speck should wander in a given time if molecules were real. Marian Smoluchowski reached the same result in 1906. In 1908 Jean Perrin and his students in Paris tracked specks of gum under a microscope, dot by dot, on squared paper. The wandering matched the sums, and Perrin could count the molecules. Smooth matter was given up.",
-  "who": "John Dalton, Robert Brown, Joseph Delsaulx, Albert Einstein, Marian Smoluchowski, Jean Perrin",
+  "story": "For most of history, careful people held that matter was smooth all the way down. It fitted what they saw. Water pours without a grain in it, and no lens showed any smallest part. In 1808 John Dalton showed that substances join in fixed amounts, as if they were made of countable atoms. Many chemists used atoms after that, and many still treated them as a handy fiction. The clue that settled it had been noticed in 1827. Robert Brown saw specks from pollen jiggling in water and showed that lifeless dust did the same. For decades nobody could explain it. From the 1860s a few scientists, among them Christian Wiener in Germany and Joseph Delsaulx in Belgium, proposed that unseen molecules were hitting the specks. In 1905 Albert Einstein worked out how far a speck should wander in a given time if molecules were real. Marian Smoluchowski reached the same result in 1906. In 1908 Jean Perrin and his students in Paris tracked specks of gum under a microscope, dot by dot, on squared paper. The wandering matched the sums, and Perrin could count the molecules. Smooth matter was given up.",
+  "who": "John Dalton, Robert Brown, Christian Wiener, Joseph Delsaulx, Albert Einstein, Marian Smoluchowski, Jean Perrin",
   "when": "1808 to 1908",
   "wrong_idea": "Matter is smooth and can be divided for ever, and atoms are at best a useful fiction. It was believable because nothing anyone could see or weigh showed a smallest part."
  },
@@ -526,10 +526,10 @@
   },
   "three": {
    "who_am_i": "Your body feels like one steady thing. Inside, every molecule of you is moving and meeting others, many times each second. Your thoughts, your heartbeat and your growing all depend on those meetings. So you are an activity that never pauses, more than you are an object.",
-   "what_is_life": "The bacteria in cold batter and in warm batter did the same work at different paces. Life needs moving molecules, and heat sets how fast they move. A living being is a pattern that keeps itself going by using that endless movement.",
+   "what_is_life": "The bacteria in cold batter and in warm batter did the same work at different paces. Life needs moving molecules, and heat sets how fast they move. A living being is a pattern who keeps going by using that endless movement.",
    "what_is_this_world": "The same restless particles make up the water, the steel tumbler, the air and you. Melting, drying, dissolving and the rising of batter are all the same movement, seen in different places. The world is one moving whole, and we give its parts separate names."
   },
-  "thread": "You began with a drop of colour that moved when nothing seemed to move it. The answer was that still water is never still. Its particles, and the particles of everything else, are always in motion, and heat is the name for how energetic that motion is. Your own body is part of the same motion. Consciousness is the ground from which the mover and the watcher both arise, so the child who watches the colour and the water who carries it are not two separate kinds of thing. Many scientists do not take that last step, and their view is given below.",
+  "thread": "You began with a drop of colour that moved when nothing seemed to move it. The answer was that still water is never still. Its particles, and the particles of everything else, are always in motion, and heat is the name for how energetic that motion is. Your own body is part of the same motion. Consciousness is the ground from which the mover and the watcher both arise, so the child who watches the colour and the water that carries the colour are not two separate kinds of thing. Many scientists do not take that last step, and their view is given below.",
   "teachings": [
    {
     "source": "Isha Upanishad, verse 1",
@@ -632,7 +632,7 @@
    "The seed vault at Chang La, Ladakh: storage at about minus 18 degrees Celsius.",
    "The Vaisheshika view called pilupaka and the Nyaya view called pitharapaka, and that Prashastapada gives the Vaisheshika account.",
    "Ernst Mach asking if anyone had seen an atom. Ostwald accepting atoms after Perrin. Mach not changing his mind.",
-   "Joseph Delsaulx and others proposing molecular hits as the cause of Brownian motion in the 1860s or 1870s.",
+   "Christian Wiener (1863) and Joseph Delsaulx (1870s) proposing molecular hits as the cause of Brownian motion.",
    "Smoluchowski 1906. Perrin 1908 and his count of molecules by more than ten methods.",
    "Binnig and Rohrer, 1981. Eigler and Schweizer moved 35 xenon atoms in 1989.",
    "Ian Hacking's argument from his 1983 book Representing and Intervening.",
