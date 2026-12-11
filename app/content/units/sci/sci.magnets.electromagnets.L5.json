@@ -1,0 +1,640 @@
+{
+ "id": "sci.magnets.electromagnets.L5",
+ "title": "Electricity makes magnets, and magnets push currents: the sideways force that turns every motor",
+ "level": 5,
+ "summary": {
+  "text": "Hang a loose strip of kitchen foil in a circuit with a bulb, and hold a magnet near it. The magnet ignores the foil until the current flows. Then the strip jumps. Does it jump towards the magnet, away from it, or some other way? In this lesson you find the direction of the force on a current in a magnetic field, and what reverses it. That one force, named after Hendrik Lorentz, turns fans, trains and mixer-grinders, bends particles into circles and lights the sky near the Earth's poles.",
+  "art": "A loose U-shaped strip of kitchen foil hanging between two pencils, joined by wires to two AA cells and a glowing torch bulb, with a ring magnet held just below the strip."
+ },
+ "intro": {
+  "hook": "A magnet does not attract kitchen foil. Try it: the foil hangs still. Now let a current run along the foil, and bring the same magnet near. The foil moves. What did the current change, when the foil is the same foil?",
+  "text": "An earlier lesson on electromagnets showed that a current in a wire makes a magnetic field, and that a coil round a nail becomes a magnet. This lesson turns the question round. If a current can push a magnet, can a magnet push a current? It can, and the push points in a direction that surprised everyone who first saw it. You will meet Hans Christian Ørsted and André-Marie Ampère, who found these effects within a few weeks of each other in 1820. Every test here uses AA cells with a torch bulb in the loop, so that no wire can overheat.",
+  "art": "A magnet held near a hanging strip of foil that stays still, beside the same strip leaning sideways with a small arrow showing current along it."
+ },
+ "outcomes": [
+  "I can say what Ørsted found in 1820, and use the right-hand grip rule to find which way the field goes round a wire.",
+  "I can show that a magnet pushes a current-carrying strip, and that the push is at right angles to both the current and the field.",
+  "I can predict what happens to the push when the current is reversed, when the magnet is turned over, and when both are done.",
+  "I can say in words what the size of the force depends on: the current, the strength of the field and the length of wire in the field.",
+  "I can explain that the force acts on each moving charge, and why it bends a moving charge's path into a circle.",
+  "I can say what Ampère found about two wires that carry currents.",
+  "I can explain how a loop of wire in a magnetic field turns, and why a motor must keep swapping its current.",
+  "I can name one question about magnetism and moving charge that scientists are still working on."
+ ],
+ "explanations": [
+  {
+   "concept": "Ørsted's surprise in 1820: a current turns a compass needle, and the needle sets itself across the wire",
+   "status": "defined",
+   "context": "This card recalls the first link found between electricity and magnetism, and says what was so strange about it.",
+   "definition": "An electric current in a wire deflects a nearby compass needle. The needle turns to lie at right angles to the wire, not along it and not pointing at it.",
+   "description": "In 1820 the Danish scientist Hans Christian Ørsted held a wire above a compass and let a current flow. The needle swung. That alone was news, because electricity and magnetism were thought to be unrelated. The direction was stranger still. Every force then known acted along the straight line between two things, as a pull towards or a push away. The needle did neither. It turned to lie across the wire. Placed under the wire, it turned the opposite way. Ørsted wrote that the effect seemed to go round the wire in circles. Scientists across Europe repeated his test within weeks, because it needed only a battery, a wire and a compass.",
+   "examples": [
+    "Lay a wire along a compass needle, north to south, in a circuit with cells and a bulb. When the bulb lights, the needle swings a little to one side.",
+    "Move the same wire from above the compass to below it. The needle swings to the other side.",
+    "Lay the wire east to west, across the needle. The needle hardly moves, because the wire's field already points the way the needle does."
+   ],
+   "perspectives": [],
+   "one_view": "Ørsted's result has been repeated countless times and is agreed. How he came to find it is told in the card on how we found out.",
+   "art": "A wire above a compass with the needle turned across the wire, and a second compass below the wire with its needle turned the opposite way."
+  },
+  {
+   "concept": "The field goes round the wire in circles, and the right-hand grip rule tells which way",
+   "status": "defined",
+   "context": "This card gives a rule for finding the direction of the magnetic field round any current.",
+   "definition": "The magnetic field of a straight current forms circles round the wire. Point the thumb of the right hand along the current, from plus to minus, and the curled fingers show the direction of the field.",
+   "description": "Why does a needle above the wire turn one way and a needle below turn the other? Because the field does not point towards the wire or away from it. It circles the wire. On top of the wire the circle runs one way across, and underneath it runs back the other way. To find which way, use your right hand. Imagine gripping the wire with your thumb pointing the way the current flows, from the plus end of the cell round to the minus end. Your fingers curl in the direction of the field. A compass needle's north end points the way your fingers point. Reverse the current, and your thumb turns round, so the circles run the other way.",
+   "examples": [
+    "A wire runs away from you with the current flowing away. Your right thumb points away, and your fingers curl clockwise. The field circles clockwise.",
+    "For a coil, curl the fingers of the right hand the way the current goes round. The thumb then points to the coil's north pole.",
+    "A coil on a nail, as built in the earlier lesson, is run from a small cell for a few seconds only, with a grown-up, because the wire heats."
+   ],
+   "perspectives": [],
+   "one_view": "The rule is a memory aid for a measured fact. The use of the right hand follows from how north, south, plus and minus were named.",
+   "art": "A right hand gripping a wire with the thumb along an arrow marked 'current' and the fingers curling along circular arrows marked 'field'."
+  },
+  {
+   "concept": "The field of a wire is weak: it grows with the current and fades with distance from the wire",
+   "status": "defined",
+   "context": "This card gives real numbers for the field of a current, which explain why the compass must be so close.",
+   "definition": "The strength of the magnetic field round a straight wire is in step with the current, and it halves each time the distance from the wire doubles.",
+   "description": "How strong is the field that Ørsted found? Magnetic field is measured in teslas, and a millionth of a tesla is a microtesla. One centimetre from a wire carrying 1 ampere, the field is 20 microteslas. The Earth's field over India is about 40 to 50 microteslas. So the wire's field at that distance is about half the Earth's. A torch-bulb circuit carries about 0.3 amperes, which gives only 6 microteslas at one centimetre. That is why the compass must almost touch the wire. Double the current, and the field doubles. Move twice as far away, and the field halves. Winding the wire into a coil of many turns adds the fields of all the turns together.",
+   "examples": [
+    "At 2 millimetres from a wire carrying 0.3 amperes the field is about 30 microteslas, enough to swing a compass needle well to one side.",
+    "At 10 centimetres from the same wire the field is under 1 microtesla, and the compass shows nothing.",
+    "A coil of 100 turns carrying 0.3 amperes has, at its centre, about a hundred times the field of one turn."
+   ],
+   "perspectives": [],
+   "one_view": "These values come from a rule found by Jean-Baptiste Biot and Félix Savart in 1820 and confirmed ever since.",
+   "art": "A wire with rings round it drawn dark close to the wire and paler farther out, labelled 30, 6 and 0.6 microteslas at 2 millimetres, 1 centimetre and 10 centimetres."
+  },
+  {
+   "concept": "If a current pushes a magnet, the magnet must push the current: the motor effect",
+   "status": "defined",
+   "context": "This card turns Ørsted's finding round and states the effect that the Jumping Foil Test looks for.",
+   "definition": "A wire that carries a current in a magnetic field feels a force. This is called the motor effect.",
+   "description": "Forces come in pairs. When the current in a wire turns a compass needle, the needle must act back on the wire with an equal force. We do not see the wire move, because it is heavy and the force is small. But make the wire very light and free to swing, and use a strong magnet in place of a compass needle. Then it is the wire that moves. A strip of kitchen foil is ideal. It is so light that a tiny force swings it. Aluminium is not a magnetic metal, so with no current a magnet does nothing to the strip. When the current flows, the strip is not being attracted as iron is. It is being pushed because charge is moving through it.",
+   "examples": [
+    "With the circuit open, a magnet held near the foil strip has no effect. With the bulb lit, the strip jumps.",
+    "Michael Faraday saw the same effect in 1821, when a hanging wire that dipped into liquid mercury circled round a magnet for as long as the current flowed.",
+    "A thick copper wire in the same circuit feels the same force as the foil. It hardly moves, because it weighs so much more."
+   ],
+   "perspectives": [],
+   "one_view": "The motor effect is the partner of Ørsted's effect and has been measured precisely for two centuries.",
+   "art": "Two pictures side by side: a wire making a compass needle turn, and a magnet making a light foil strip swing, with a matching pair of arrows in each."
+  },
+  {
+   "concept": "The push is sideways: at right angles to the current and at right angles to the field",
+   "status": "defined",
+   "context": "This card gives the direction of the force on a current, which is the surprising result of the Jumping Foil Test.",
+   "definition": "The force on a current in a magnetic field is at right angles to both the current and the field. Fleming's left-hand rule gives its direction.",
+   "description": "Most people guess that the foil strip will go towards the magnet or away from it. It does neither. Suppose the current runs from left to right along the strip, and the magnet's field points straight up through it. The strip is pushed towards you or away from you. That is the one direction that is neither along the current nor along the field. To find which, hold out your left hand. Point the first finger along the field, from north pole to south pole. Point the second finger along the current, from plus to minus. Stick the thumb out at right angles to both. The thumb shows the push. The English engineer John Ambrose Fleming taught this rule to his students in the 1880s.",
+   "examples": [
+    "Reverse the cells, and the second finger turns round. The thumb now points the opposite way, and the strip jumps the opposite way.",
+    "Turn the magnet over, and the first finger turns round. Again the strip jumps the opposite way.",
+    "Reverse the cells and turn the magnet over together, and the strip jumps the same way as at the start."
+   ],
+   "perspectives": [],
+   "one_view": "The direction of the force is measured and agreed. The hand rule is a memory aid and not a separate law.",
+   "art": "A left hand with the first finger pointing up labelled 'field', the second finger pointing right labelled 'current' and the thumb pointing out of the page labelled 'push'."
+  },
+  {
+   "concept": "The size of the push grows with the current, with the strength of the field and with the length of wire in the field",
+   "status": "defined",
+   "context": "This card says what makes the force on a current larger or smaller, with a worked example.",
+   "definition": "The force on a wire at right angles to a magnetic field equals the field strength multiplied by the current multiplied by the length of wire inside the field.",
+   "description": "Three things set the size of the push. More current means more moving charge to be pushed. A stronger field pushes each bit of charge harder. A longer piece of wire inside the field has more charge in the field at once. Multiply the three, and you have the force in newtons. Take a field of 0.03 teslas, which is about what a ferrite ring magnet gives a few millimetres from its face. Take a current of 0.3 amperes and 2 centimetres of foil in the field. The force is 0.03 × 0.3 × 0.02, which is about 0.0002 newtons. That is roughly the weight of one grain of rice. It is tiny, and it is enough to swing a strip of foil that weighs about as much.",
+   "examples": [
+    "Stack a second magnet on the first to strengthen the field, and the strip should jump farther.",
+    "Use a third cell, with a bulb made for it, and the larger current gives a larger push.",
+    "A motor's coil has hundreds of turns, so hundreds of lengths of wire sit in the field at once, and their pushes add."
+   ],
+   "perspectives": [],
+   "one_view": "This relation is measured and is the basis of all motor design.",
+   "art": "Three small pictures of the same foil strip: with more cells, with two stacked magnets, and with a longer part over the magnet, each with a longer push arrow."
+  },
+  {
+   "concept": "A wire that runs along the field feels no push at all, so the angle matters",
+   "status": "defined",
+   "context": "This card adds a condition that is easy to miss: the force depends on how the wire lies in the field.",
+   "definition": "The force on a current is greatest when the wire crosses the field at right angles. It falls as the wire is turned towards the field's direction, and it is zero when the wire runs along the field.",
+   "description": "Turn the foil strip so that the current runs straight towards the magnet's pole, along the field instead of across it. The push vanishes. The current is the same, and the magnet is just as close. Only the angle has changed. So the force needs the current to cut across the field. A current that runs along the field feels nothing. In between, the push is partly there. This matters to anyone who builds a motor. The wires of a motor's coil are laid so that the working lengths cross the field squarely. The end loops, which run along the field, add weight and no push.",
+   "examples": [
+    "Hold a bar magnet end-on, with its pole pointing along the foil strip. The strip stays almost still when the bulb lights.",
+    "Turn the same magnet so that its pole points up through the strip from below. The strip jumps.",
+    "Charged particles from the Sun that travel along the Earth's field lines are not pushed sideways. They slide along the lines towards the poles."
+   ],
+   "perspectives": [],
+   "one_view": "The dependence on angle follows from the same measured law as the size and direction of the force.",
+   "art": "A foil strip shown twice over a magnet: once crossing the field arrows squarely with a big push arrow, and once lying along the field arrows with no push arrow."
+  },
+  {
+   "concept": "The Lorentz force: the push is really on each moving charge, and a charge that is still feels nothing from a magnet",
+   "status": "defined",
+   "context": "This card looks inside the wire and names the force on a single moving charge.",
+   "definition": "The Lorentz force is the force on an electric charge moving through a magnetic field. It is at right angles to the charge's motion and to the field, and it is zero when the charge is not moving.",
+   "description": "A current is charge on the move. So when a magnet pushes a current-carrying strip, what is it pushing? Each moving electron. The electrons are shoved sideways, they press on the metal they are in, and the whole strip moves. A magnet has no effect on a charge that is standing still. That is why the foil hung quietly until the current flowed. The faster the charge moves across the field, the harder it is pushed. The force is named after the Dutch physicist Hendrik Lorentz, who put it at the centre of his theory of electrons in the 1890s. A charge also feels the ordinary electric force from other charges, moving or not. The full Lorentz force is the two together.",
+   "examples": [
+    "A charged comb held still beside a magnet feels no magnetic force. The same charge, moving in a wire, does.",
+    "In the 1890s J. J. Thomson bent a beam of electrons in a glass tube with a magnet and used the bend to measure the electron.",
+    "A beam of charged particles fired straight along a field line carries on in a straight line."
+   ],
+   "perspectives": [
+    {
+     "who": "Oliver Heaviside, a self-taught English telegraph worker, in 1889",
+     "explanation": "Heaviside worked out the magnetic force on a moving charge from James Clerk Maxwell's equations and published it six years before Lorentz's book. He had left school at 16 and held no university post, and the force does not carry his name."
+    },
+    {
+     "who": "Hendrik Lorentz, professor at Leiden, in 1895",
+     "explanation": "Lorentz made the force on a moving charge the starting point of a whole theory, in which all electric and magnetic effects in matter come from tiny charged particles. The electron was found two years later."
+    }
+   ],
+   "art": "A cut-away foil strip with small dots moving to the right, a field arrow pointing up and a small sideways arrow on each dot, all pointing the same way."
+  },
+  {
+   "concept": "A sideways push bends a moving charge's path into a circle, and it never speeds the charge up",
+   "status": "defined",
+   "context": "This card shows what the Lorentz force does to a charge that is free in space and not held in a wire.",
+   "definition": "A charged particle moving across a steady magnetic field travels in a circle. The magnetic force changes its direction and does not change its speed.",
+   "description": "Push a moving ball from the side, and it curves. Keep pushing at right angles to its path, whichever way it turns, and it goes round in a circle. That is what a magnetic field does to a moving charge. Because the push is never along the path, it cannot speed the charge up or slow it down. It only steers. Machines that study the smallest particles are built on this. A cyclotron uses a magnet to curl particles round and round, while an electric push at each turn adds speed. India's Variable Energy Cyclotron Centre in Kolkata has run one since 1977. At the Large Hadron Collider near Geneva, more than a thousand magnets of about 8 teslas bend protons round a ring 27 kilometres long.",
+   "examples": [
+    "Old glass-tube televisions steered a beam of electrons across the screen with coils. A magnet must never be brought near any screen, because it can damage it.",
+    "A faster particle of the same kind makes a bigger circle in the same field, because it is harder to turn.",
+    "A positive particle and a negative particle curl in opposite directions, which is how physicists tell them apart."
+   ],
+   "perspectives": [],
+   "one_view": "Circular motion of charges in magnetic fields is measured daily in laboratories and hospitals.",
+   "art": "A dot moving in a circle with a small arrow always pointing to the centre, beside a top view of a huge ring with small magnets round it."
+  },
+  {
+   "concept": "The Earth's field steers charged particles from the Sun towards the poles, where they make the aurora",
+   "status": "defined",
+   "context": "This card shows the Lorentz force working on the scale of a planet.",
+   "definition": "The aurora is light given off high in the air when charged particles, guided by the Earth's magnetic field, strike the gases of the upper atmosphere.",
+   "description": "The Sun throws out a steady wind of charged particles. When they meet the Earth's magnetic field, the Lorentz force turns those that try to cross the field. They cannot easily cross, and they can slide along the field lines. The lines come down to the ground near the two magnetic poles. So the particles are led there, and they strike the thin air a hundred kilometres up. The air glows green and red. Most of the wind is turned aside, and that shields the air and the living beings below. India is far from the poles, so the aurora is rarely seen here. In May 2024, during a very strong storm on the Sun, cameras at the Indian Astronomical Observatory at Hanle in Ladakh recorded a red glow in the northern sky.",
+   "examples": [
+    "People in northern Norway, Canada and Antarctica see the aurora on many winter nights.",
+    "In 1958 James Van Allen's instrument on the American satellite Explorer 1 found belts of charged particles trapped by the Earth's field.",
+    "Mars has no global magnetic field today, and the Sun's wind has stripped away much of its air."
+   ],
+   "perspectives": [
+    {
+     "who": "The Sámi people of northern Europe and the Inuit of the Arctic",
+     "explanation": "Many northern peoples hold that the lights are connected with the spirits of those who have died, and are to be treated with respect. These accounts are about what the lights mean to a people. The physics describes how the light is made."
+    },
+    {
+     "who": "Kristian Birkeland of Norway, from 1896 to 1913",
+     "explanation": "Birkeland proposed that particles from the Sun, guided by the Earth's field, cause the aurora. He showed it with a magnetised ball in a glass tank. Most scientists doubted him for fifty years, until satellites measured the currents."
+    }
+   ],
+   "art": "The Earth with curved field lines, small dots spiralling along the lines down to a ring of green and red light near the north pole, and a small observatory on a mountain in Ladakh under a faint red glow."
+  },
+  {
+   "concept": "Ampère's finding: two wires with currents attract or repel each other, with no magnet anywhere",
+   "status": "defined",
+   "context": "This card tells what André-Marie Ampère added within weeks of hearing Ørsted's news.",
+   "definition": "Two parallel wires that carry currents in the same direction attract each other. If the currents run in opposite directions, the wires repel.",
+   "description": "The French scientist André-Marie Ampère heard of Ørsted's result in Paris on 11 September 1820. A week later he was showing new experiments of his own. He reasoned like this. A current acts on a magnet. So a current behaves like a magnet. Then two currents should act on each other, with no magnet needed at all. He hung two wires side by side. With the currents running the same way, the wires drew together. With the currents opposed, they pushed apart. Each wire sits in the circling field of the other, and the left-hand rule gives the direction of the push. This looks like the opposite of the rule for poles, where likes repel. It is the same force.",
+   "examples": [
+    "Two wires 1 centimetre apart, each carrying 0.3 amperes, attract with a force far too small to see. Heavy cables in a power station must be clamped, because their huge currents push hard on each other.",
+    "The turns of a coil all carry current the same way, so they attract each other and the coil tries to shorten.",
+    "A bolt of lightning squeezes itself thinner, because its parallel streams of current attract one another."
+   ],
+   "perspectives": [],
+   "one_view": "The force between currents has been measured with great accuracy and is agreed.",
+   "art": "Two pairs of hanging wires: one pair with arrows pointing the same way, bowing towards each other, and one pair with opposite arrows, bowing apart."
+  },
+  {
+   "concept": "For about seventy years the ampere was defined by the force between two wires",
+   "status": "defined",
+   "context": "This card shows that Ampère's force was exact enough to become the world's measure of current.",
+   "definition": "From 1948 to 2019 one ampere was defined as the current which, flowing in each of two long parallel wires one metre apart, produces a force of two ten-millionths of a newton on each metre of wire.",
+   "description": "How do you say exactly how big one ampere is? Counting electrons was impossible for most of history. But a force can be weighed on a balance. So in 1948 the world's measurement body used Ampère's finding. Imagine two very long, thin wires, one metre apart, in empty space. If each metre of wire feels a force of 0.0000002 newtons, the current in each is one ampere. The force is small. It is about the weight of a speck of dust. Laboratories measured it with coils of many turns on very fine balances. In 2019 the definition changed. One ampere is now fixed by the charge of the electron, as a set number of electron charges passing each second.",
+   "examples": [
+    "The unit of current is named the ampere after Ampère. The unit of magnetic field was once named the oersted after Ørsted, and that unit is still used by some engineers.",
+    "Because the force goes up as both currents go up, two wires carrying 10 amperes each feel 100 times the force of two wires carrying 1 ampere each.",
+    "The National Physical Laboratory in New Delhi keeps India's standard for the ampere."
+   ],
+   "perspectives": [],
+   "one_view": "These are the agreed international definitions, before and after 2019.",
+   "art": "Two long straight wires one metre apart with equal arrows, a tiny balance weighing the pull between them, and a calendar showing 1948 and 2019."
+  },
+  {
+   "concept": "Ampère's bold guess: every magnet is made of tiny loops of current. He was partly right",
+   "status": "defined",
+   "context": "This card gives Ampère's idea about what a permanent magnet is, the argument it caused, and how it looks today.",
+   "definition": "Ampère proposed that the magnetism of a bar magnet comes from tiny electric currents circling inside its smallest particles, all in the same direction.",
+   "description": "If a loop of current acts as a magnet, could a bar magnet be full of tiny loops? Ampère said yes, in about 1821. Inside iron, he proposed, countless tiny currents circle for ever. In a magnet they are lined up, and their fields add. That would mean there is only one kind of magnetism, the kind made by moving charge. It was a daring idea, because nobody then knew of atoms with moving parts. Today we know that he was partly right. An electron moving round an atom's centre is a tiny loop of current. But most of iron's magnetism comes from something else. Each electron is a small magnet in its own right, a property called spin. Spin is not a real spinning of a little ball, and there is no everyday picture of it.",
+   "examples": [
+    "A coil of wire carrying a current and a bar magnet of the same shape have fields of the same pattern outside them.",
+    "Cut a bar magnet in half, and each half has two poles. This is what you would expect if the magnet were made of tiny loops.",
+    "Every electron ever measured has exactly the same strength of magnetism."
+   ],
+   "perspectives": [
+    {
+     "who": "Jean-Baptiste Biot in Paris, in the 1820s",
+     "explanation": "Biot argued the other way round. Magnetism is the basic thing, and a wire carrying a current becomes covered in tiny magnets. He thought Ampère's hidden currents were an invention with no evidence."
+    },
+    {
+     "who": "André-Marie Ampère, from about 1821",
+     "explanation": "Currents are the basic thing, and all magnets are made of them. He showed that coils could copy everything a bar magnet does. His view won, and Maxwell later called him the Newton of electricity."
+    },
+    {
+     "who": "Quantum physicists since the 1920s, following Samuel Goudsmit, George Uhlenbeck and Paul Dirac",
+     "explanation": "Moving charge does make magnetism, as Ampère said. But the electron's own magnetism is built into the particle, and Dirac showed in 1928 that it follows from joining quantum physics with relativity."
+    }
+   ],
+   "art": "A bar magnet cut open to show many tiny circling arrows all turning the same way, with a question mark over one small dot labelled 'electron'."
+  },
+  {
+   "concept": "A loop of wire in a magnetic field turns, because its two sides are pushed in opposite directions",
+   "status": "defined",
+   "context": "This card shows how a sideways push on a straight wire becomes the turning of a motor.",
+   "definition": "A loop of wire carrying a current in a magnetic field feels a turning effect. The current runs in opposite directions along the loop's two sides, so the forces on the two sides are opposite.",
+   "description": "Bend a wire into a rectangle and let a current run round it. Along one long side the current runs away from you. Along the other it comes back towards you. Put the loop between the poles of a magnet. By the left-hand rule, one side is pushed up and the other is pushed down. Two opposite pushes on opposite sides make the loop turn, as two hands turn a steering wheel. But the loop turns only a quarter of the way round. Then it stands upright, with one side at the top and one at the bottom. The pushes are still there. Now they only try to stretch the loop, and nothing turns it further. A loop left like this rocks to a stop.",
+   "examples": [
+    "A loop that starts flat between the poles feels the greatest turning effect. A loop standing upright between them feels none.",
+    "More turns of wire in the loop give more lengths of wire in the field, so the turning effect is stronger.",
+    "The needle of an old-style electric meter is fixed to a small coil between magnet poles. The coil turns against a hair spring, and a bigger current turns it farther."
+   ],
+   "perspectives": [],
+   "one_view": "The turning of a current loop in a field follows directly from the force on each side and is measured in every motor.",
+   "art": "A rectangular loop between a north and a south pole with an up arrow on one side and a down arrow on the other, and a second picture of the loop upright with arrows pointing outwards."
+  },
+  {
+   "concept": "A motor keeps turning because a split ring swaps the direction of the current every half turn",
+   "status": "defined",
+   "context": "This card explains the part that lets a loop turn round and round and not rock to a stop.",
+   "definition": "A commutator is a metal ring, split into two halves, fixed to the turning coil of a motor. It reverses the current in the coil each half turn, so that the turning effect always acts the same way round.",
+   "description": "The loop stops when it stands upright. If it coasts a little past that point, the same pushes now turn it backwards. How can it be made to carry on? Reverse the current at just that moment. Then the side that was being pushed up is pushed down, and the loop is driven on round. The reversing is done by the commutator. Each end of the coil is joined to one half of a split metal ring that turns with it. Two fixed contacts, called brushes, press on the ring and carry current from the cells. Every half turn, each brush slides from one half of the ring to the other. The current in the coil reverses, and the coil keeps going. A real motor has several coils at different angles, so some coil is always well placed.",
+   "examples": [
+    "A small toy motor has a commutator the size of a grain of rice at one end of its spinning part. Never run a toy motor from anything except the cells it was made for.",
+    "The brushes rub all the time. In an old mixer-grinder they wear down and make sparks, and a repairer replaces them.",
+    "Turn the cells round, and every push is reversed. The motor spins the other way."
+   ],
+   "perspectives": [],
+   "one_view": "How a commutator works is standard engineering.",
+   "art": "A coil between two magnet poles with a split ring at one end, two brushes touching it and wires to a cell, with a curved arrow showing steady rotation."
+  },
+  {
+   "concept": "Many modern motors have no rubbing contacts: electronics swap the current, in fans, trains and floating trains",
+   "status": "defined",
+   "context": "This card shows how the same force is used in the newer motors a child meets in India.",
+   "definition": "A brushless motor has its magnets on the turning part and its coils fixed. An electronic circuit senses where the magnets are and switches the current in the coils at the right moments.",
+   "description": "Brushes wear out and waste energy. So engineers turned the motor inside out. The magnets go on the part that spins. The coils sit still around them. A small sensor reads the position of the magnets, and an electronic circuit switches the current from coil to coil. The force is the same Lorentz force, and nothing rubs. A ceiling fan of this kind uses about 30 watts where an older fan uses about 75. Electric scooters, drones and computer fans use the same design. India's electric locomotives, built at Chittaranjan in West Bengal, use a related kind of motor to give more than 6,000 horsepower. A magnetic train goes one step further. Its motor is unrolled flat along the track, so the push drives the train forwards in a straight line.",
+   "examples": [
+    "A fan sold as 'BLDC' is a brushless motor. BLDC stands for brushless direct current.",
+    "Nikola Tesla's motor of 1888 also has no brushes. It uses current that swings back and forth to make a magnetic field that turns by itself.",
+    "A hard disk, a washing machine and the cooling fan of a laptop each hold a brushless motor."
+   ],
+   "perspectives": [],
+   "one_view": "These are working machines built on agreed physics.",
+   "art": "A ceiling fan cut open to show a ring of magnets on the spinning part and fixed coils in the middle, beside an electric locomotive and a floating train with a flat row of coils in the track."
+  },
+  {
+   "concept": "The same force makes sound: a loudspeaker is a coil pushed back and forth beside a magnet",
+   "status": "defined",
+   "context": "This card shows the motor effect used to move back and forth, in every speaker and earphone.",
+   "definition": "A loudspeaker has a coil of fine wire fixed to a light cone and placed in the field of a magnet. A changing current in the coil pushes the cone in and out, and the cone pushes the air.",
+   "description": "A motor turns. A loudspeaker uses the same push to go back and forth. At the back of a speaker is a ring magnet. A small coil of very fine wire sits in the magnet's field, and the coil is glued to a paper or plastic cone. The music arrives as a current that keeps changing in size and direction. When the current flows one way, the coil is pushed forwards. When it reverses, the coil is pushed back. The cone moves with the coil, hundreds or thousands of times a second, and presses the air into waves of sound. An earphone is the same thing made tiny, which is why each earphone has a strong little magnet inside.",
+   "examples": [
+    "Rest a fingertip lightly on the cone of a radio speaker playing softly. You can feel the cone shaking.",
+    "A phone's buzzer is a tiny motor with a lopsided weight, or a small weight driven back and forth by a coil.",
+    "A microphone of one common kind is a loudspeaker run backwards. Sound moves the coil, and the moving coil makes a current."
+   ],
+   "perspectives": [],
+   "one_view": "How a moving-coil loudspeaker works is standard engineering.",
+   "art": "A cut-away loudspeaker with a ring magnet at the back, a small coil in its gap fixed to a cone, and curved lines of sound leaving the cone."
+  },
+  {
+   "concept": "The rule needs a left hand only because of how we chose our names. This force has no favourite hand, though another force does",
+   "status": "defined",
+   "context": "This card asks if the left-hand rule means that nature tells left from right, and gives a surprising answer.",
+   "definition": "The electromagnetic force behaves the same in a mirror-image set-up as in the original. The use of a left or right hand in its rules comes from human choices of names.",
+   "description": "We use a left hand for the push and a right hand for the field. Does nature prefer one hand? Look at the choices we made. We named one pole north and the other south. We named one charge plus and the other minus. Had Benjamin Franklin named the charges the other way round, the left-hand rule would be a right-hand rule. So the hand is ours, not nature's. Build the Jumping Foil Test as a mirror image, and it works just as well. For a long time physicists assumed that every force is like this. In 1956 and 1957 Chien-Shiung Wu, a physicist in New York, tested another force, the one behind some kinds of radioactivity. She found that it does tell left from right. The idea had come from Tsung-Dao Lee and Chen-Ning Yang. They received a Nobel Prize in 1957, and Wu did not.",
+   "examples": [
+    "A motor and its mirror-image twin both run. One spins clockwise and the other anticlockwise.",
+    "Wu cooled radioactive cobalt in a magnetic field and counted the electrons that came out. More flew out against the field than along it, which a mirror-image world would reverse.",
+    "Many molecules of life come in only one of two mirror forms. Nobody knows for certain why."
+   ],
+   "perspectives": [
+    {
+     "who": "Most physicists before 1956, among them Wolfgang Pauli",
+     "explanation": "Nature cannot possibly prefer left or right. Pauli wrote to a friend that he was ready to bet a large sum that Wu's experiment would show perfect mirror symmetry."
+    },
+    {
+     "who": "Chien-Shiung Wu, with Tsung-Dao Lee and Chen-Ning Yang, in 1957",
+     "explanation": "The question had never been tested for this force. It must be decided by experiment and not by what seems reasonable. The experiment showed a clear preference."
+    }
+   ],
+   "art": "A foil-strip test and its mirror image side by side with a mirror between them, both working, and beside them a small portrait of a woman scientist at a cold flask."
+  },
+  {
+   "concept": "Do sharks use this force to find their way? A fish swimming through the Earth's field could sense the push on the charges in their own body",
+   "status": "idea",
+   "context": "This card looks at a possible use of the Lorentz force by living beings, which is not yet settled.",
+   "definition": "A conductor that moves through a magnetic field has its charges pushed sideways, which sets up a small voltage across it. Some scientists propose that sharks and rays sense this voltage as they swim.",
+   "description": "Sea water and a shark's body both conduct electricity. When a shark swims across the Earth's magnetic field, the Lorentz force pushes the charged atoms in and around the body sideways. A tiny voltage appears across the shark. Sharks and rays have rows of jelly-filled pores on the snout, which sense voltages so small that no human-made meter matched them for many years. In the 1970s and 1980s the Dutch-born scientist Adrianus Kalmijn proposed that sharks read their own heading this way. The voltage would change as the shark turns from north to east. Experiments show that sharks do respond to magnetic fields and can use them to find their way home. How they do it has not been shown. What it is like for a shark to sense a field is not known to anyone.",
+   "examples": [
+    "In 2021 Bryan Keller and his colleagues showed that young bonnethead sharks, placed in a tank with the magnetic field of a place far to the south, swam north as if to return home.",
+    "Rays buried in sand find hidden prey by sensing the tiny voltages made by the prey's muscles.",
+    "Engineers use the same effect to measure the flow of blood or water in a pipe without touching the liquid."
+   ],
+   "perspectives": [
+    {
+     "who": "Adrianus Kalmijn, working in the United States, from the 1970s",
+     "explanation": "The voltage-sensing pores are sensitive enough to detect the voltage made by swimming through the Earth's field. A shark needs no separate magnetic organ."
+    },
+    {
+     "who": "Other researchers, such as Michael Walker in New Zealand",
+     "explanation": "Fish may instead carry tiny crystals of a magnetic mineral in the head, which turn in the field like compass needles. Evidence for such crystals has been reported in trout. Both methods may exist, and neither has been proved in sharks."
+    }
+   ],
+   "art": "A shark swimming across curved field lines with small plus and minus signs on opposite sides of the body and dots marking sensing pores on the snout."
+  },
+  {
+   "concept": "The magnetism of a single particle is the most exactly measured thing in science, and one such measurement has been argued over for twenty years",
+   "status": "debated",
+   "context": "This card says where the science of magnets and moving charge reaches its edge today.",
+   "definition": "Every electron, and every heavier cousin of the electron called a muon, is a tiny magnet. Theory predicts the strength of that magnetism, and experiments measure it, to many decimal places.",
+   "description": "We can say exactly what a magnet does to a moving charge. We cannot say in everyday words what makes a single electron a magnet. Physics can only calculate how strong that magnetism should be. For the electron, theory and measurement agree to about twelve digits. That is the best agreement between any prediction and any measurement in science. For the muon, a particle like a heavy electron, there was a puzzle. Muons were sent round a ring magnet, first in New York and then near Chicago. From 2001 the measured magnetism seemed a tiny bit larger than predicted. Was an unknown particle nudging the muon? Or was the prediction slightly off? By 2025, newer ways of doing the calculation had brought theory much closer to the measurement. Physicists are still checking which way of calculating is right.",
+   "examples": [
+    "In the muon experiment the Lorentz force bends the muons round a ring 14 metres wide, while their own tiny magnets turn like tops.",
+    "The electron's magnetism was measured in 2023 with a single electron held in a magnetic trap for months, by Gerald Gabrielse's team.",
+    "The muon ring was moved from New York to Illinois in 2013, by barge and lorry, in one piece."
+   ],
+   "perspectives": [
+    {
+     "who": "Physicists who hoped for new particles, after the measurements of 2001 and 2021",
+     "explanation": "The gap between theory and experiment was real and pointed to particles or forces not yet known. It was the best hint of new physics in decades."
+    },
+    {
+     "who": "Teams who calculate with large computers, such as the group led by Zoltan Fodor, from 2021",
+     "explanation": "A different and more direct way of doing the calculation gives a prediction that nearly matches the measurement. On this view there was never a gap, only a hard sum."
+    }
+   ],
+   "art": "A large ring magnet with small dots circling inside it, each dot carrying a tiny arrow that slowly turns, and two number lines above it that almost meet."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The sideways push on the charges inside a wire piles them up on one edge of the wire, which makes a small voltage across it.",
+   "evidence": "Edwin Hall, a student in Baltimore in America, measured this in 1879 on a thin leaf of gold. The effect now carries his name. Tiny Hall sensors measure magnetic fields in phones, and they tell a brushless fan's circuit where its magnets are."
+  },
+  {
+   "text": "A magnetic and electric field carries a push of its own, so light presses on whatever it strikes.",
+   "evidence": "Pyotr Lebedev in Moscow measured the pressure of light on thin metal vanes in 1900, and Ernest Nichols and Gordon Hull did so in America in 1901. For two single charges moving past each other, the magnetic forces on the two need not be equal and opposite. The field carries the difference."
+  },
+  {
+   "text": "The Earth is surrounded by belts of charged particles that its magnetic field has trapped.",
+   "evidence": "James Van Allen's instrument on the satellite Explorer 1 found the belts in 1958. The particles spiral round the field lines and bounce back and forth between the north and the south, held by the Lorentz force. Spacecraft are built to cross the belts quickly."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "A sealed metal cone filled with microwaves can push itself along with nothing thrown out behind, a device called the EmDrive.",
+   "who": "Roger Shawyer, a British engineer, from 2001, and a NASA laboratory team that reported a tiny thrust in 2016",
+   "for": "Several laboratories measured a very small push when the device was switched on. If it were real, spacecraft would need no fuel.",
+   "against": "It would break the rule that every push has an equal and opposite push. In 2018 and 2021 Martin Tajmar's team in Dresden, Germany, traced the 'thrust' to ordinary causes. One was the Lorentz force between the device's power cables and the Earth's magnetic field. Another was the heating of the mount.",
+   "status": "rejected",
+   "context": "A claim that excited many people. The careful tests are a good example of the force in this lesson causing a false result, and of scientists finding the true cause."
+  },
+  {
+   "claim": "A current pushes along its own length as well as sideways, as Ampère's original formula said.",
+   "who": "Peter Graneau and a few other researchers, from the 1980s",
+   "for": "Ampère's own formula of the 1820s includes a push between parts of the same wire, end to end. Graneau reported that wires carrying huge pulses of current break into pieces as if pulled apart along their length.",
+   "against": "The formula used today, from Hermann Grassmann and Hendrik Lorentz, has no such push, and it gives the same total force on any complete circuit. Most physicists explain the broken wires by sudden heating and squeezing.",
+   "status": "minority",
+   "context": "An old disagreement about the exact form of the force between currents. It is here to show that even a law two centuries old still has people testing its edges."
+  },
+  {
+   "claim": "Any large spinning body, such as a planet or a star, makes a magnetic field simply because it spins.",
+   "who": "Patrick Blackett, a British physicist, in 1947",
+   "for": "The Earth, the Sun and one star then measured had magnetic fields roughly in step with how fast and how massive they are. A single simple rule seemed to fit all three.",
+   "against": "Blackett built a very sensitive instrument to look for the field of a heavy gold cylinder turning with the Earth. In 1952 he reported that he had found nothing, and he gave up the idea himself. The Earth's field is now explained by currents in its liquid iron core.",
+   "status": "rejected",
+   "context": "An idea from a Nobel Prize winner who tested his own proposal and showed it wrong. The instrument he built was later used to read the magnetism of old rocks."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The foil strip moved neither towards the magnet nor away from it. Can a force be called a pull or a push if it points at nothing?",
+   "kind": "deep",
+   "hint": "Think about what the words 'pull' and 'push' assume about direction."
+  },
+  {
+   "q": "A magnet does nothing to a charge that is still, and pushes one that moves. But 'still' and 'moving' depend on who is watching. So who decides if there is a force?",
+   "kind": "deep",
+   "hint": "Imagine running alongside the moving charge. What would you see the charge doing, and would the strip still jump?"
+  },
+  {
+   "q": "The left-hand rule would be a right-hand rule if people had named the charges the other way. How many 'laws of nature' contain choices that people made?",
+   "kind": "deep",
+   "hint": "Look for names, signs and directions in rules you know, and ask what would change if they were swapped."
+  },
+  {
+   "q": "Pauli was sure that nature could not tell left from right, and he was wrong. What do you believe about the world only because the opposite seems unreasonable?",
+   "kind": "big",
+   "hint": "Think of a belief you have never tested, and ask how it could be tested."
+  },
+  {
+   "q": "A magnetic force can steer a particle for ever and never speed it up. Is steering without pushing forwards a kind of doing, or not?",
+   "kind": "deep",
+   "hint": "Think of the banks of a river, or the rails under a train."
+  },
+  {
+   "q": "Heaviside left school at 16 and found the force first. Wu did the experiment and was left out of the prize. Why does the credit in science not always go to the person who did the work?",
+   "kind": "big",
+   "hint": "Think about who had a post, who was listened to, and who wrote the books afterwards."
+  },
+  {
+   "q": "If a shark senses the Earth's field through the push on the charges in their own body, is the shark sensing the Earth, the sea or themselves?",
+   "kind": "big",
+   "hint": "Ask where, in that chain, you would draw the line between the one who senses and the thing sensed."
+  },
+  {
+   "q": "A motor turns only because its current is reversed at the very moment it would come to rest. What else keeps going only because it is never allowed to arrive?",
+   "kind": "big",
+   "hint": "Think about walking, breathing, or a heart's beat."
+  }
+ ],
+ "story": {
+  "title": "The Loop That Was Not Allowed to Arrive",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in a motor repair shop in Guwahati, Assam. The people and the shop are imagined. The science is real: a current in a magnetic field is pushed sideways, a single loop turns a quarter of the way and stops, and a split ring that reverses the current keeps a motor turning. The demonstration loop in the story is a shop model. Families do not copy it at home, and the lesson's own test uses a foil strip with a bulb in the loop.",
+  "text": [
+   "In the week before Bihu, every mixer-grinder in Guwahati seemed to burn out at once. They came to Rima baideo's shop in a line: grinders, fans, a water pump with a bird's nest in it. Rima baideo rewound motors. She cut out the blackened copper and wound new wire, turn after turn, counting under her breath.",
+   "Junali, who was ten, came after school to sweep up the copper scraps and ask questions.",
+   "'Why does it turn?' she asked that Monday. She was holding the spinning part of a grinder motor, heavy as a coconut. 'I know there are magnets. But a magnet pulls a thing to itself, and then the thing sticks. It does not go round.'",
+   "'That is the right thing to be puzzled by,' said Rima baideo. 'A magnet that could only pull would make a door latch. It would never make a motor.'",
+   "Old Haren, who had rowed a boat on the Brahmaputra for most of his life, was waiting for his table fan. 'It is simple,' he said. 'Current is a flow. A river's current carries a boat along. The electric current carries the wheel along.'",
+   "'Which way does a river carry your boat?' said Rima baideo.",
+   "'The way the river goes.'",
+   "'Then watch.' From a drawer she took a model she kept for apprentices. It had a single loop of thick wire on a spindle, between two magnet blocks, with a small cell and a bulb. She laid a straw beside one side of the loop, pointing the way the current would run along the wire. Then she pressed the switch.",
+   "The bulb lit. The side of the loop did not move along the straw. It jumped upwards, at right angles to it. The other side of the loop dropped.",
+   "Haren leaned in. 'It went across.'",
+   "'It always goes across,' said Rima baideo. 'The current runs along the wire. The field runs from one magnet block to the other. The push goes the third way, across both. A river never did that to your boat.'",
+   "'It would be a strange river,' said Haren, 'that pushed my boat sideways up the bank.' He did not look convinced. But he kept looking at the loop.",
+   "Junali was watching something else. The loop had turned a quarter of the way and stopped. It stood upright and trembled. 'It is stuck,' she said. 'The bulb is still on. The current is still going. Why has it stopped?'",
+   "'Where are the pushes now?'",
+   "Junali thought. One side was being pushed up, and it was already at the top. The other was being pushed down, and it was already at the bottom. 'They are still pushing,' she said slowly. 'But there is nowhere left to go. It has arrived.'",
+   "'So a motor has one problem to solve,' said Rima baideo. 'It must never be allowed to arrive.' She turned the model round. At the end of the spindle sat a copper ring cut into two halves, with two springy strips pressing on it. 'Each end of the loop is joined to one half of this ring. Push the loop past the top with your finger.'",
+   "Junali nudged it. The halves of the ring slid under the strips and changed places. The loop leapt on round by itself, stopped at the top again, and trembled.",
+   "'What happened to the current when the ring swapped?'",
+   "'It went round the loop the other way,' said Junali. 'So the side that was being pushed up is now being pushed down. The place where it had arrived became the place it is pushed away from.'",
+   "'Now give it a spin.'",
+   "She flicked it. The loop whirred. Each time it came to the top, the ring swapped, and the push changed sides just in time. It did not stop until Rima baideo lifted her thumb from the switch.",
+   "Haren took his fan and paid. At the door he turned. 'On the river,' he said, 'when I wanted to go across, I did not point the boat across. I pointed it upstream a little, and the water and my oar together took me over. Neither one alone would do it.' He frowned. 'Maybe your current and your magnet are like my oar and my river. The crossing does not belong to either of them.'",
+   "'Maybe,' said Rima baideo. 'I had not thought of it that way.'",
+   "Junali swept the copper scraps into the tin. She was thinking about the loop at the top, trembling, with nowhere left to go. And about the little ring that would not let it rest. Was the motor being pushed towards somewhere, all that time? Or was it only ever being pushed away from where it was?"
+  ],
+  "epiphany": "A current in a magnetic field is pushed across both, in a direction that belongs to neither one alone. A single loop turns until its pushes have nowhere left to take it, and then it stops. A motor works because a split ring reverses the current at that very moment, so that the place of rest keeps becoming the place the loop is pushed away from.",
+  "ask": [
+   "Haren's river carries a boat the way the water goes. In what way is an electric current in a magnetic field different from that?",
+   "The loop stopped with the current still flowing. What does that tell you about the difference between a force and a movement?",
+   "Junali asked if the motor is pushed towards somewhere or away from where it is. What do you think, and how could you tell?"
+  ],
+  "art": [
+   "A small repair shop with fans and mixer-grinders in a line, a woman winding copper wire on a motor and a girl holding a heavy motor part.",
+   "A model with one wire loop on a spindle between two magnet blocks, a glowing bulb, and the loop standing upright and trembling.",
+   "An old man at the shop door holding a table fan, looking back, with the river visible at the end of the street."
+  ]
+ },
+ "how_we_found_out": {
+  "context": "How did people find that electricity and magnetism are linked? This card tells the story of the year 1820.",
+  "story": "Before 1820 most scientists held that electricity and magnetism were separate. It fitted what they saw. A charged comb does not turn a compass, and a magnet does not attract paper. There were hints. Sailors reported that lightning had reversed their compass needles. In 1802 the Italian scholar Gian Domenico Romagnosi reported in a newspaper that a battery had moved a magnetic needle. Few noticed, and historians still argue about what he saw. Hans Christian Ørsted, a professor in Copenhagen, believed for philosophical reasons that all the forces of nature must be linked. In April 1820, during an evening lecture, he saw a compass needle stir as he joined a wire to a battery. Some historians call it an accident. Ørsted said that he had planned the test. He published in July. In September André-Marie Ampère in Paris showed that two currents act on each other. In 1821 Michael Faraday in London made a wire circle a magnet, the first electric motor.",
+  "who": "Gian Domenico Romagnosi, Hans Christian Ørsted, André-Marie Ampère, Michael Faraday",
+  "when": "1802 to 1821",
+  "wrong_idea": "Scientists such as Charles-Augustin de Coulomb held that electricity and magnetism were two separate things that could not act on each other. It was believable because still charges and magnets do ignore each other. The link appears only when charge moves, and steady currents were not available until the battery was invented in 1800.",
+  "art": "A lecture room lit by candles, a man at a bench joining a wire to a tall stack of metal discs, and a compass needle on the bench turned aside."
+ },
+ "roots": {
+  "context": "You have found the sideways force that a magnet puts on a current. Now we ask what a push that belongs to neither the current nor the magnet tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Jumping Foil Test, the strip moved sideways. It did not go towards the magnet, and it did not go along the current. Turn the magnet over or reverse the cells, and it jumped the other way. Do both, and it jumped the first way again. So the direction of the push came from how the current and the field were set against each other, and from neither one alone.",
+   "habit": "We speak as if one thing does something to another: 'the magnet pushes the foil'. That way of speaking puts the cause inside one object. In the test, the magnet alone did nothing, the current alone did nothing, and the direction of the push could not be found in either.",
+   "evidence": "With no current the magnet did not move the foil. With no magnet the current did not move it. With both, the strip moved in a third direction, and that direction depended on the two together in all four cases tested."
+  },
+  "three": {
+   "who_am_i": "Every signal in your nerves is moving charge, and your body lies in the Earth's field. The same sideways force acts, very faintly, on you as you sit. You tested this force from inside it. What you call your action also comes from many things set against each other, and it cannot be found in any one of them.",
+   "what_is_life": "A motor turns because its current is reversed at the moment it would come to rest. A heart beats and lungs breathe by the same kind of timely reversal. A living being is something that keeps going by never quite arriving.",
+   "what_is_this_world": "For centuries electricity and magnetism were two subjects. The foil strip shows that they are two sides of one thing, and that what the one thing does depends on movement. The world is made less of separate objects with their own powers than of relations between them."
+  },
+  "thread": "The lesson began with a magnet that ignored a strip of foil. Then charge moved, and a force appeared that pointed in a direction neither the charge's path nor the field contained. That is a plain result. It suggests that some of what happens in the world is not owned by any single thing and exists only between things. Consciousness is the ground in which all such relations arise, and seen that way the separate things are how that one ground meets itself. That step goes beyond the experiment, and a careful scientist's objection is given below.",
+  "teachings": [
+   {
+    "source": "Samkhya Karika of Ishvarakrishna, verse 21, from India, about the 4th century CE",
+    "teaching": "The verse compares two principles to a lame person and a blind person who meet in a forest. One can see the way and cannot walk. The other can walk and cannot see. Together they travel, and from their joining the world unfolds.",
+    "link": "The verse is about awareness and nature, and not about circuits. The foil test has the same shape in a small way: the current alone and the field alone move nothing, and the movement comes only from the two together."
+   },
+   {
+    "source": "Milindapanha, 'The Questions of King Milinda', book 2, chapter 1, the simile of the chariot",
+    "teaching": "The monk Nagasena asks King Milinda if the chariot is the axle, or the wheels, or the pole. It is none of them, and it is not something apart from them either. 'Chariot' is a name for the parts when they are put together in a certain way.",
+    "link": "Ask where the sideways push is. It is not in the current and not in the magnet, and it is nothing apart from them. It is what we find when the two are arranged in a certain way."
+   },
+   {
+    "source": "Hans Christian Ørsted, 'The Soul in Nature' (Aanden i Naturen), 1850",
+    "teaching": "Ørsted wrote that the laws of nature are the thoughts of nature, and that all its forces are forms of one underlying activity. He said that this conviction, and not chance, set him looking for a link between electricity and magnetism.",
+    "link": "Here a philosophical belief in unity led to a testable experiment, and the experiment succeeded. That does not prove the philosophy. It shows that such a belief can be a fruitful place to start looking."
+   }
+  ],
+  "science": [
+   {
+    "text": "Electricity and magnetism are one force, and the magnetic part acts only on charge that is moving relative to the one who measures.",
+    "status": "settled"
+   },
+   {
+    "text": "Why an electron is a magnet at all has no everyday explanation. It follows from the mathematics of quantum physics joined with relativity.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalist scientists, and many working engineers",
+   "view": "Nothing mysterious arises between the current and the field. The direction and size of the force are fixed completely by a formula with two inputs. To say that the push 'belongs to neither' is only to say that a formula has more than one input. This is true of most formulas, and it tells us nothing about consciousness."
+  },
+  "practice": {
+   "title": "Three directions in one hand",
+   "mins": 3,
+   "say": "Sit with your child. Say: 'Hold out your left hand. Point your first finger straight up. Point your second finger to the right. Stick your thumb out towards me. Each one is at right angles to the other two. Close your eyes and feel all three at once. Take a slow breath for each finger: up, across, out. Now relax the first finger. Can the thumb's direction still be called the third? It needed the other two.' Rest the hand and sit quietly for half a minute.",
+   "kid": "Hold out your left hand. Point the first finger up, the second finger to the right and the thumb straight out. Shut your eyes and feel all three. Breathe once for each: up, across, out. Then let them go and sit still."
+  },
+  "ask": [
+   "The push belonged to neither the current nor the magnet. Can you think of something in your life that belongs to neither of two people, and exists only between them?",
+   "Ørsted looked for a link because he believed nature is one. Is it good science to start from a belief?",
+   "If a motor turns by never arriving, what would it mean for a living being to arrive?"
+  ],
+  "art": "A child's left hand with three fingers pointing in three directions, each with a faint coloured arrow, and a small foil strip leaning along the thumb's arrow."
+ },
+ "open_questions": [
+  {
+   "q": "Is the measured magnetism of the muon exactly what present theory predicts?",
+   "why_open": "The measurement is now very precise. Two ways of calculating the prediction have given slightly different answers, and physicists are still working out which is right. A true gap would mean that unknown particles exist."
+  },
+  {
+   "q": "How do sharks, rays and other sea animals sense the Earth's magnetic field?",
+   "why_open": "Experiments show that they respond to the field. Whether they do so through voltages set up by swimming, through magnetic crystals or in some other way has not been shown for any shark."
+  },
+  {
+   "q": "Why does one force of nature tell left from right while electromagnetism does not?",
+   "why_open": "Wu's experiment showed that it does, and the present theory of particles includes the fact. The theory does not explain why nature is built that way."
+  },
+  {
+   "q": "What does the Earth's liquid core do during the thousands of years when the planet's magnetic field weakens and reverses?",
+   "why_open": "The field comes from currents in moving liquid iron, and the Lorentz force acts back on that flow. The sums are too hard for present computers at the real conditions of the core, and nobody can yet predict a reversal."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "Curriculum outline for this lesson: current makes a magnetic field, motors turn because of it (Lorentz force), Ampère and Ørsted",
+   "The earlier electromagnets lesson at Class 4, which this lesson builds on without repeating"
+  ],
+  "science": [
+   "Ørsted, H. C. (1820), 'Experimenta circa effectum conflictus electrici in acum magneticam' (Experiments on the effect of a current of electricity on the magnetic needle)",
+   "Ampère, A.-M. (1820), memoirs presented to the Academy of Sciences, Paris, September to December 1820",
+   "Biot, J.-B. and Savart, F. (1820), note on the magnetism of Volta's pile",
+   "Faraday, M. (1821), 'On some new electro-magnetical motions, and on the theory of magnetism', Quarterly Journal of Science",
+   "Heaviside, O. (1889), 'On the electromagnetic effects due to the motion of electrification through a dielectric', Philosophical Magazine",
+   "Lorentz, H. A. (1895), Versuch einer Theorie der electrischen und optischen Erscheinungen in bewegten Körpern",
+   "Hall, E. H. (1879), 'On a new action of the magnet on electric currents', American Journal of Mathematics",
+   "Wu, C. S., Ambler, E., Hayward, R. W., Hoppes, D. D. and Hudson, R. P. (1957), 'Experimental test of parity conservation in beta decay', Physical Review",
+   "Kalmijn, A. J. (1982), 'Electric and magnetic field detection in elasmobranch fishes', Science; Keller, B. A. and others (2021), 'Map-like use of Earth's magnetic field in sharks', Current Biology",
+   "Muon g-2 Collaboration (2021, 2023, 2025), measurements of the positive muon anomalous magnetic moment, Physical Review Letters; Borsanyi, S. and others (2021), 'Leading hadronic contribution to the muon magnetic moment from lattice QCD', Nature",
+   "Fan, X., Myers, T. G., Sukra, B. A. D. and Gabrielse, G. (2023), 'Measurement of the electron magnetic moment', Physical Review Letters",
+   "Tajmar, M. and others (2018, 2021), tests of the EmDrive at the Technical University of Dresden",
+   "Blackett, P. M. S. (1952), 'A negative experiment relating to magnetism and the Earth's rotation', Philosophical Transactions of the Royal Society",
+   "Indian Institute of Astrophysics, reports of the red auroral glow recorded at Hanle, Ladakh, in May 2024"
+  ]
+ },
+ "playtest": {
+  "note": "Only the deep fields are written here. The Jumping Foil Test was checked on paper with the force rule. A family has not yet tried it for this lesson. It needs two AA cells in a holder, one torch bulb in a holder, wires, a paper-clip switch, kitchen foil, two pencils, tape and a ferrite ring or disc magnet (from a stationery shop or an old loudspeaker). The foil strip is about 15 centimetres long and 3 to 5 millimetres wide and hangs as a loose U. The expected push is about the weight of a grain of rice, which should swing so light a strip by several millimetres or more. If the strip does not move, cut it narrower, let it hang looser, bring the magnet closer without touching, stack a second magnet, check that the bulb is lit, or use three cells with a 3.8 volt bulb. Safety: the bulb is always in the loop, so the current stays at about 0.3 amperes and neither the foil nor the wires can heat. The foil must never join the two ends of a cell directly. The switch is pressed for about two seconds at a time. No wall supply, phone, charger or power bank is used. Any coil-on-a-nail electromagnet from the earlier lesson is run for a few seconds only, with a grown-up, because its wire heats. Magnets stay an arm's length from phones, cards with a dark stripe and anyone with a pacemaker, and are never brought near a screen. The single-loop motor model in the story is a shop model and is not a home activity.",
+  "main_investigation": "The Jumping Foil Test: hang a loose U of kitchen foil strip between two pencils, in a loop with two AA cells, a torch bulb and a paper-clip switch. Hold a magnet with one pole facing up just below the bottom of the U. First check that the magnet does nothing to the foil with the switch open. Guess which way the strip will move when the bulb lights, and say why. Then test four cases, three tries each: the start, the magnet turned over, the cells reversed, and both changed. Record 'towards me', 'away from me', 'towards the magnet', 'away from the magnet' or 'still'. The unknown result: the strip moves sideways, and changing both things brings back the first direction.",
+  "verify": [
+   "The Jumping Foil Test with real kitchen foil, a torch bulb and a ferrite magnet: that the jump is clearly visible, which foil width works best, and that the foil-to-wire joints carry the current reliably.",
+   "That a ferrite ring magnet gives about 0.03 teslas a few millimetres from its face.",
+   "Field of 20 microteslas at 1 centimetre from 1 ampere. Earth's field over India about 40 to 50 microteslas.",
+   "Ørsted: April 1820 lecture, publication in July 1820. Arago's demonstration in Paris on 11 September 1820 and Ampère's first presentation a week later.",
+   "Biot and Savart 1820. Fleming's left-hand rule dated to the 1880s.",
+   "Faraday's rotating wire, September 1821.",
+   "Heaviside 1889 and Lorentz 1895. Heaviside leaving school at 16.",
+   "Variable Energy Cyclotron Centre, Kolkata, first beam 1977. Large Hadron Collider: 27 kilometres, magnets of about 8 teslas, more than a thousand bending magnets.",
+   "Red auroral glow recorded at Hanle, Ladakh, in May 2024. Explorer 1 and Van Allen 1958. Birkeland's work from 1896 to 1913.",
+   "The Sámi and Inuit accounts of the aurora as described.",
+   "The 1948 to 2019 definition of the ampere and the 2019 change. The oersted as a unit.",
+   "Ampère's idea of molecular currents, about 1821. Biot's opposing view. Maxwell calling Ampère the Newton of electricity. Goudsmit and Uhlenbeck 1925, Dirac 1928.",
+   "Brushless ceiling fans at about 30 watts against about 75 watts. Chittaranjan Locomotive Works and locomotives of more than 6,000 horsepower.",
+   "Wu's 1956 to 1957 cobalt experiment, the direction of the electrons, the 1957 Nobel Prize to Lee and Yang, and Pauli's bet.",
+   "Kalmijn's proposal, Keller and others 2021 on bonnethead sharks, Walker's work on trout.",
+   "Muon measurements from 2001, 2021, 2023 and 2025, the 14 metre ring and its move in 2013, the 2021 computer calculation led by Zoltan Fodor, and the state of the comparison in 2025.",
+   "Gabrielse's team's 2023 electron measurement and agreement of theory and experiment to about twelve digits.",
+   "Hall 1879 on gold leaf. Lebedev 1900 and Nichols and Hull 1901.",
+   "Shawyer 2001, the 2016 NASA laboratory paper, and the Dresden findings of 2018 and 2021.",
+   "Graneau's claims from the 1980s. Blackett 1947 and his 1952 negative result.",
+   "Romagnosi 1802 and the historians' disagreement. Reports of lightning reversing ship compasses.",
+   "Samkhya Karika verse 21, the chariot simile in Milindapanha book 2 chapter 1, and Ørsted's 'The Soul in Nature' of 1850: check each paraphrase against the text.",
+   "'Baideo' as the Assamese word for an elder sister."
+  ],
+  "flashcard_words": [
+   "current", "magnetic field", "compass", "right angle", "right-hand grip rule", "microtesla", "tesla", "motor effect", "force", "left-hand rule", "newton", "ampere", "charge", "electron", "Lorentz force", "cyclotron", "proton", "aurora", "atmosphere", "parallel", "attract", "repel", "spin", "loop", "coil", "turning effect", "commutator", "brush", "motor", "brushless motor", "sensor", "loudspeaker", "cone", "mirror image", "radioactivity", "voltage", "muon", "conductor"
+  ]
+ }
+}

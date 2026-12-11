@@ -1,0 +1,645 @@
+{
+ "id": "sci.motion.swings-and-pendulums.L5",
+ "title": "Swings and pendulums: the four-times rule for length and time, how a pendulum clock works, and the patterns that swinging things make",
+ "level": 5,
+ "summary": {
+  "text": "A short thread swings quickly and a long thread swings slowly. So how much longer must a thread be to make each swing take exactly twice as long? Most people say 'twice as long', and the answer is a surprise. In this lesson you find the rule that joins a pendulum's length to its swing time, and you use the rule to predict a swing you have never timed. You look inside a pendulum clock, and at what heat, height and travel do to its beat. Then you follow swinging patterns into fireflies, tall towers, the turning Earth and motion that no one can predict.",
+  "art": "Three pendulums of thread and eraser hanging from a table edge, 15, 30 and 60 centimetres long, with a child holding a phone stopwatch."
+ },
+ "intro": {
+  "hook": "Hold one end of a shoelace and let a key ring hang from the other. Swing it gently and count aloud with the swings. Now pinch the lace halfway down and swing again. Did your counting speed up a little, or a lot?",
+  "text": "The shorter lace swings faster, but not twice as fast, though you made it half as long. The time of a swing and the length of the string are joined by a rule that is not a simple doubling. People used that rule to build the first clocks that kept time to within seconds. Today you will find the rule yourself with thread, an eraser and a stopwatch, and then test whether it can predict.",
+  "art": "A hand holding a shoelace with a key ring swinging from it, and a second hand pinching the lace at its middle."
+ },
+ "outcomes": [
+  "I can say what the period and the frequency of a pendulum are, and work out one from the other.",
+  "I can state the rule for length and swing time: four times the length gives twice the period.",
+  "I can use the rule, or a graph, to predict the period of a pendulum I have not tested, and then check it.",
+  "I can explain why a pendulum swings a little more slowly near the equator, on a mountain and on the Moon.",
+  "I can name the three parts of a pendulum clock and say what each one does.",
+  "I can explain why a pendulum clock runs slow in hot weather, and how clockmakers solved this.",
+  "I can describe patterns that swinging things make: a wave on moving paper, looped figures, and swings that fall into step.",
+  "I can explain what a Foucault pendulum shows about the Earth, and why a double pendulum cannot be predicted for long."
+ ],
+ "explanations": [
+  {
+   "concept": "The period is the time for one full swing, and the frequency is the number of swings in a second",
+   "status": "defined",
+   "definition": "The period of a pendulum is the time it takes to swing out, back and return to where it started. The frequency is the number of full swings in one second. Each is 1 divided by the other.",
+   "description": "A pendulum is a weight, called the bob, that hangs from a fixed point and can swing freely. Pull the bob to the left and let go. It swings to the right, and comes back to the left. That is one full swing. The time it takes is called the period. A pendulum with a thread 25 centimetres long has a period of about 1 second. We can also ask how many full swings fit into one second. That number is the frequency. It is measured in hertz, named after the physicist Heinrich Hertz. A period of half a second means 2 swings each second, which is 2 hertz. A period of 2 seconds means half a swing each second, which is 0.5 hertz.",
+   "examples": [
+    "A playground swing with chains 2.25 metres long has a period of about 3 seconds, so its frequency is about one-third of a hertz.",
+    "Ten full swings of a 60 centimetre thread take about 15.5 seconds, so the period is about 1.55 seconds.",
+    "The wings of a honeybee beat about 230 times each second, so their frequency is about 230 hertz. Swinging is one kind of back-and-forth motion among many."
+   ],
+   "perspectives": [],
+   "one_view": "Period and frequency are defined terms, used the same way everywhere.",
+   "art": "A pendulum with its path marked left, right and back to left, labelled 'one full swing = one period', beside a one-second clock face with two small swings drawn inside it.",
+   "context": "This card gives the two measures used for anything that swings: how long one swing takes, and how many fit in a second."
+  },
+  {
+   "concept": "The four-times rule: to double the period, make the pendulum four times as long",
+   "status": "defined",
+   "definition": "The period of a pendulum grows with the square root of its length. Four times the length gives twice the period, and nine times the length gives three times the period.",
+   "description": "Here are measured periods for four lengths. A pendulum 25 centimetres long has a period of about 1 second. One of 1 metre has about 2 seconds. One of 2.25 metres has about 3 seconds. One of 4 metres has about 4 seconds. Look at the lengths. To go from 1 second to 2 seconds, the length went from 25 centimetres to 100. That is four times as long. To reach 3 seconds, the length is nine times the first. To reach 4 seconds, it is sixteen times. Four is 2 times 2. Nine is 3 times 3. Sixteen is 4 times 4. So to multiply the period by a number, you must multiply the length by that number times itself. Doubling the length gives only about 1.4 times the period.",
+   "examples": [
+    "A thread of 15 centimetres has a period of about 0.78 seconds. One of 60 centimetres, four times as long, has about 1.55 seconds, which is twice as much.",
+    "A swing with ropes 9 metres long, hung from a tall tree, would take about 6 seconds for each full swing.",
+    "A pendulum 100 metres long would need about 20 seconds for one full swing."
+   ],
+   "perspectives": [],
+   "one_view": "The rule has been measured countless times since the 1600s. It is very close to exact for small swings, and it is refined for wide swings.",
+   "art": "Four pendulums of 25 centimetres, 1 metre, 2.25 metres and 4 metres drawn to scale, each labelled with its period of 1, 2, 3 and 4 seconds.",
+   "context": "This card states the main rule of the lesson with real numbers. The main test checks it."
+  },
+  {
+   "concept": "A graph turns the rule into a straight line, and a straight line lets you predict",
+   "status": "defined",
+   "definition": "If the period multiplied by itself is plotted against the length, the points fall on a straight line. With the length in metres and the period in seconds, the period times itself is about 4 times the length.",
+   "description": "Plot the four pendulums on a graph, with length along the bottom and period up the side. The points make a curve that rises quickly and then bends over. A curve is hard to extend by eye. So scientists try a trick. Multiply each period by itself and plot that number instead. The periods 1, 2, 3 and 4 become 1, 4, 9 and 16. Against the lengths 0.25, 1, 2.25 and 4 metres, these points lie on a straight line. A ruler can extend a straight line. The line says that the period times itself is about 4 times the length in metres. For a 9 metre pendulum, 4 times 9 is 36, and 36 is 6 times 6. So the period will be about 6 seconds, before anyone builds it.",
+   "examples": [
+    "For a thread of 0.5 metres, 4 times 0.5 is 2. The number that gives 2 when multiplied by itself is about 1.41, so the period is about 1.4 seconds.",
+    "Run it backwards: for a period of 10 seconds, 10 times 10 is 100, and 100 divided by 4 is 25. The pendulum must be about 25 metres long.",
+    "Scientists often search for a way of plotting that makes a curve straight, because a straight line shows a rule at a glance."
+   ],
+   "perspectives": [],
+   "one_view": "This is a matter of arithmetic and measurement. The number 4 comes from the strength of the Earth's gravity and holds only near the Earth's surface.",
+   "art": "Two graphs side by side: on the left a bending curve of period against length, on the right a straight line of 'period times period' against length, with a dotted extension to 9 metres.",
+   "context": "This card shows how a graph can make a hidden rule plain, and how the rule predicts a pendulum nobody has timed."
+  },
+  {
+   "concept": "The length that counts runs from the fixed point to the middle of the bob's mass",
+   "status": "defined",
+   "definition": "The length of a pendulum is measured from the point it hangs from to the centre of mass of the bob, which is the point around which the bob's material is evenly spread.",
+   "description": "Which length goes into the rule? It is not the length of the thread alone. Measure from the point where the thread is fixed, down to the middle of the bob. More exactly, measure to the bob's centre of mass, the point around which its material is evenly spread. For a round eraser this is its centre. This matters on a playground swing. Sit on the swing, and the centre of mass of you and the seat is near your waist. Stand up on the seat, and that point moves higher, nearer to the bar. The pendulum has become shorter, though the chains have not changed. So a standing child swings with a slightly shorter period than a sitting child.",
+   "examples": [
+    "A long, thin bob such as a pencil hung by its end swings as if it were a shorter pendulum, about two-thirds of the pencil's length.",
+    "Clockmakers fine-tune a pendulum clock by turning a small nut under the bob. Raising the bob by 1 millimetre makes a one-metre pendulum gain about 43 seconds a day.",
+    "If you tie a bigger bob onto a thread, measure again, because the middle of the bob is now lower."
+   ],
+   "perspectives": [],
+   "one_view": "Where to measure the length follows from the mechanics of swinging bodies and is agreed.",
+   "art": "A child sitting on a swing and the same child standing on it, with a dot at the centre of mass in each and a measuring line from the bar to the dot.",
+   "context": "This card says exactly what 'length' means for a pendulum, and why standing on a swing changes its period."
+  },
+  {
+   "concept": "The strength of gravity sets the period too, so one pendulum swings differently on the Moon",
+   "status": "defined",
+   "definition": "A pendulum swings because gravity pulls the bob back towards the lowest point. Where gravity is weaker, the bob is pulled back more gently and the period is longer.",
+   "description": "The rule so far has only length in it. A second thing is hidden in the number 4. Lift the bob to one side and let go. Gravity pulls it down along its curved path towards the lowest point. The bob overshoots, climbs the other side, and gravity pulls it back again. A pendulum is a kind of slowed-down falling, repeated over and over. So anything that changes falling changes the swing. On the Moon, gravity is about one-sixth as strong as on the Earth. A pendulum 1 metre long, with a period of 2 seconds here, would take about 4.9 seconds there. A heavier bob does not swing faster, for the same reason that heavy and light things fall together.",
+   "examples": [
+    "On Jupiter, where gravity at the cloud tops is about two and a half times the Earth's, the same 1 metre pendulum would have a period of about 1.3 seconds.",
+    "In a spacecraft in orbit, everything falls freely together, and a pendulum does not swing at all. The bob stays wherever it is put.",
+    "A pendulum's period can be used the other way round, to measure how strong gravity is at a place."
+   ],
+   "perspectives": [],
+   "one_view": "The part played by gravity is measured and agreed. What gravity finally is remains an open question in physics, and science has no final definition of it.",
+   "art": "The same pendulum drawn on the Earth and on the Moon, with a stopwatch showing 2 seconds beside the first and nearly 5 seconds beside the second.",
+   "context": "This card adds the second thing that sets a pendulum's period: the strength of gravity where it hangs."
+  },
+  {
+   "concept": "Gravity is not the same everywhere on the Earth, and pendulums were the first tools to show it",
+   "status": "defined",
+   "definition": "The Earth's gravity is slightly weaker near the equator and high on mountains than near the poles and at sea level. A pendulum swings slightly more slowly where gravity is weaker.",
+   "description": "In 1672 the French astronomer Jean Richer took a fine pendulum clock from Paris to Cayenne in South America, near the equator. The clock had kept good time in Paris. In Cayenne it lost about two and a half minutes every day. Richer had to shorten the pendulum by nearly 3 millimetres to correct it. Nothing was wrong with the clock. Gravity really is a little weaker near the equator. The Earth spins, and it bulges at its middle, so a person at the equator is farther from the Earth's centre. After this, a pendulum became a tool for weighing the Earth. In India, Captain James Basevi carried pendulums for the Survey of India from the southern tip to the high plains of Ladakh between 1865 and 1871. He died there of illness, at a camp about 5,000 metres up.",
+   "examples": [
+    "The Earth pulls each kilogram with about 9.78 newtons at the equator and about 9.83 newtons at the poles. A newton is the unit of force, about the weight of a small lemon.",
+    "A pendulum clock set right at sea level in Chennai would lose a few seconds a day if it were carried up to Ooty, more than 2,000 metres higher.",
+    "In the 1920s the Dutch scientist Felix Vening Meinesz took pendulums down in submarines, away from the waves, to measure gravity over the deep sea."
+   ],
+   "perspectives": [],
+   "one_view": "These differences in gravity are measured to many decimal places today by satellites, and the old pendulum results agree with them.",
+   "art": "A globe with a slight bulge at the equator, a pendulum clock in Paris and another near the equator, the second with a small '2 and a half minutes slow' label.",
+   "context": "This card tells how a clock that ran slow showed that the Earth's pull changes from place to place."
+  },
+  {
+   "concept": "The seconds pendulum is almost exactly one metre long, and that is no accident",
+   "status": "defined",
+   "definition": "A seconds pendulum takes one second to swing in each direction, so its period is 2 seconds. Its length is about 99.4 centimetres.",
+   "description": "A pendulum that takes exactly one second to swing each way is called a seconds pendulum. Its length is about 99.4 centimetres. Why is that so close to a metre? In 1790, when France set out to make new units for everyone, the first proposal was to define the unit of length as the length of a seconds pendulum. Anyone with a thread and the sky to count seconds by could then make the unit. The proposal was dropped for a reason you already know. A seconds pendulum is a slightly different length in different places, because gravity differs. In 1791 the metre was defined from the size of the Earth. The scientists chose a fraction of the Earth's size that kept the new unit close to the length of the seconds pendulum.",
+   "examples": [
+    "A tall grandfather clock is the height it is because its case must hold a pendulum about one metre long.",
+    "A seconds pendulum in Thiruvananthapuram, near the equator, must be about 3 millimetres shorter than one in northern Norway.",
+    "Hang a small weight on a thread so that it is 99.4 centimetres from the fixed point to the middle of the weight. Each swing one way takes one second, and you have a clock."
+   ],
+   "perspectives": [],
+   "one_view": "The history of the metre is documented, and the length of the seconds pendulum is measured.",
+   "art": "A tall clock case with a one-metre rule beside its pendulum, and a small old document labelled '1790: a unit of length from a pendulum?'.",
+   "context": "This card joins the pendulum to the metre, and shows why the first plan for the metre was given up."
+  },
+  {
+   "concept": "A pendulum clock has three parts: a beat-keeper, a counter and a supply of energy",
+   "status": "defined",
+   "definition": "In a pendulum clock the pendulum keeps a steady beat, a falling weight or a wound spring supplies energy, and a part called the escapement lets the wheels move on by one tooth at each swing.",
+   "description": "A pendulum left alone swings lower and lower and stops, and it cannot count its own swings. A clock solves both problems. First, a weight hangs on a cord wound round a drum, or a spring is wound tight. This is the energy supply, and it tries to spin a train of toothed wheels. Second, a rocking piece shaped like an anchor catches the last wheel and holds it. This is the escapement. At each swing the pendulum rocks the anchor, and one tooth 'escapes'. That is the tick. As the tooth slips by, it gives the anchor a tiny push, which keeps the pendulum swinging. Third, the wheels turn the hands, and the hands count the swings. Christiaan Huygens designed the first such clock in the Netherlands in 1656, and Salomon Coster built it. Clocks improved from errors of about 15 minutes a day to about 15 seconds.",
+   "examples": [
+    "The 'tick' and the 'tock' of a wall clock are the two arms of the anchor catching the wheel in turn.",
+    "Old clock towers in Indian cities, such as the Rajabai Tower in Mumbai, were built to house large pendulum clocks whose weights had to be wound up by hand.",
+    "If a pendulum clock's weight reaches the bottom, the pendulum keeps swinging for a few minutes and then stops, because nothing is replacing the energy lost to rubbing."
+   ],
+   "perspectives": [],
+   "one_view": "How a pendulum clock works is a matter of engineering and is agreed.",
+   "art": "A cut-away pendulum clock showing a hanging weight on a cord, a toothed wheel, an anchor-shaped piece rocking above the wheel, and the pendulum hanging from the anchor.",
+   "context": "This card opens up a pendulum clock and shows that the pendulum only keeps the beat, while other parts feed it and count it."
+  },
+  {
+   "concept": "Wide swings take slightly longer, and Huygens found a curve on which every swing takes the same time",
+   "status": "defined",
+   "definition": "On a circular path, a wide swing has a slightly longer period than a narrow one. On a curve called a cycloid, the period is the same for every width of swing.",
+   "description": "The four-times rule is for small swings. A pendulum pulled far to the side takes a little longer for each swing. Started at 45 degrees, its period is about 4 parts in 100 longer than for a tiny swing. For a clock this is a fault. As the spring runs down, the swings get narrower and the clock runs faster. Huygens wanted a path on which every swing, wide or narrow, takes the same time. In 1659 he proved that such a path exists. It is the cycloid, the curve traced by a spot on the rim of a rolling wheel. He made the pendulum's thread wrap against two curved metal cheeks near the top, which bent the bob's path into a cycloid.",
+   "examples": [
+    "Mark a spot of chalk on a cycle tyre and roll the cycle forward. The spot traces a row of arches. Each arch is a cycloid.",
+    "A bead sliding in a cycloid-shaped bowl reaches the bottom in the same time from any starting height.",
+    "Later clockmakers found it simpler to keep the swing very narrow, only 2 or 3 degrees to each side, where the error is too small to matter."
+   ],
+   "perspectives": [],
+   "one_view": "The effect of wide swings and the property of the cycloid are proved by mathematics and confirmed by experiment.",
+   "art": "A rolling wheel with a marked spot tracing arches, and below it a pendulum whose thread wraps against two curved cheeks so that the bob follows an upside-down arch.",
+   "context": "This card deals with the one thing the simple rule leaves out, the width of the swing, and with Huygens's answer to it."
+  },
+  {
+   "concept": "Heat makes a pendulum longer, so a pendulum clock runs slow in summer",
+   "status": "defined",
+   "definition": "Most materials grow slightly longer when they are heated. A longer pendulum has a longer period, so a pendulum clock loses time in hot weather unless it is built to correct for this.",
+   "description": "A steel rod grows when it is heated. The growth is tiny. A rod one metre long gets about 12 thousandths of a millimetre longer for each degree Celsius. But a clock counts 86,400 seconds in a day, so tiny errors add up. A steel pendulum loses about half a second a day for each degree of heat. Between a cool January night and a May afternoon in Nagpur, that is a difference of many seconds a day. In 1726 the English carpenter and clockmaker John Harrison built a pendulum from rods of steel and brass placed side by side. Brass grows more than steel. He arranged them so that the brass rods pushed the bob up by exactly as much as the steel rods let it down. It is called a gridiron pendulum.",
+   "examples": [
+    "In 1721 George Graham used a jar of mercury as the bob. When the rod grew longer in heat, the mercury rose in its jar and lifted the centre of mass back up.",
+    "In 1896 Charles Édouard Guillaume in France found a mixture of iron and nickel that hardly grows at all with heat. He named it invar, and it won him a Nobel Prize in 1920.",
+    "Railway tracks and bridges are built with small gaps for the same reason: steel grows in the heat of the day."
+   ],
+   "perspectives": [],
+   "one_view": "The growth of metals with heat is measured, and its effect on clocks is agreed.",
+   "art": "A pendulum made of alternating rods of two metals side by side, with small arrows showing some rods growing downward and others pushing upward.",
+   "context": "This card shows how heat spoils a pendulum's timekeeping, and how clockmakers used a second metal to cancel the error."
+  },
+  {
+   "concept": "Every clock is something that repeats, joined to something that counts",
+   "status": "defined",
+   "definition": "A clock is any steady repeating motion together with a way of counting the repeats. Pendulums, vibrating crystals and atoms are used as the repeating part.",
+   "description": "The pendulum clock shows the plan of every clock: a thing that repeats, and a counter. The repeating thing has changed over time. For many centuries in India, time was kept by a small copper bowl with a fine hole in its base, floating in a tub. Water crept in, and the bowl sank after a fixed time, called a ghatika, which is 24 minutes. A keeper struck a gong and floated the bowl again. Sixty ghatikas made a day and a night. In a quartz clock, a tiny crystal of quartz shakes 32,768 times a second, and a chip counts the shakes. In an atomic clock the repeating thing is a caesium atom, which beats 9,192,631,770 times in a second. A faster, steadier beat makes a better clock.",
+   "examples": [
+    "India's official time is kept by atomic clocks at the National Physical Laboratory in New Delhi.",
+    "A sand-glass, an oil lamp with marks on its side and a burning incense stick have all been used to measure time. Each depends on a steady flow, not a repeat.",
+    "The best pendulum clocks ever made, the Shortt clocks of the 1920s, were out by about one second in a year. A caesium clock is out by about one second in many millions of years."
+   ],
+   "perspectives": [
+    {
+     "who": "The Surya Siddhanta, an Indian text on astronomy, in its first chapter",
+     "explanation": "The text builds its units of time on the body. A prana is the time of one calm breath, about 4 seconds. Six pranas make a vinadi, sixty vinadis make a nadi of 24 minutes, and sixty nadis make a day and a night. Here the repeating thing is a person's own breathing."
+    },
+    {
+     "who": "Navigators of the 1700s, who needed a clock at sea",
+     "explanation": "A pendulum is useless on a rolling ship. John Harrison spent about 30 years building sea clocks that used springs and balance wheels instead, and finished the successful one in 1759. For sailors the best repeating thing was the one that ignored the ship's motion."
+    }
+   ],
+   "art": "A row of clocks: a copper bowl floating in a tub, a pendulum clock, a wristwatch with a tiny crystal shown inside, and a box labelled 'caesium atoms', each with a counter beside it.",
+   "context": "This card sets the pendulum among other clocks, from the sinking bowl of old India to atoms, and finds the same two parts in each."
+  },
+  {
+   "concept": "Drawn against time, a swing makes a smooth wave",
+   "status": "defined",
+   "definition": "If the position of a swinging bob is recorded as time passes, the record is a smooth, repeating wave. The height of the wave is called the amplitude, and the length of one repeat shows the period.",
+   "description": "Make a small paper cone with a pinhole at its tip, fill it with salt and hang it as a pendulum over a sheet of dark paper. Set it swinging, and it draws a straight line of salt. Now pull the paper slowly and steadily along the floor, at a right angle to the swing. The salt draws a smooth wave. The paper's movement has spread time out along the sheet. You can read the whole motion from this picture. The distance from the middle line to the top of a wave is called the amplitude. It shows how far the bob swung to the side. The distance from one wave top to the next shows the period. The bob moves fastest as it crosses the middle line, and it stops for an instant at each top.",
+   "examples": [
+    "As the salt pendulum loses energy, the waves on the paper get lower, but their tops stay the same distance apart. The amplitude shrinks and the period does not.",
+    "A weight bouncing on a spring, a plucked veena string and the tide in a harbour all draw the same kind of wave when recorded against time.",
+    "An earthquake recorder works in this way: a pen stays nearly still on a hanging weight while a paper drum turns beneath it."
+   ],
+   "perspectives": [],
+   "one_view": "The wave shape of a small swing is derived from the laws of motion and matches measurement.",
+   "art": "A paper cone trailing salt over a sheet of dark paper that a hand pulls sideways, leaving a smooth wave with its amplitude and its period marked.",
+   "context": "This card turns a swing into a picture, a wave on paper, and reads the amplitude and the period from it."
+  },
+  {
+   "concept": "Two swings at right angles draw looped figures, and the simplest figure needs lengths of four to one",
+   "status": "defined",
+   "definition": "A bob that swings in two directions at once with two different periods traces a looped figure. When the two periods are in a simple ratio such as 1 to 2, the figure closes and repeats.",
+   "description": "Tie a thread between two chair backs so that it sags in a V. From the bottom of the V, hang a second thread with the salt cone on it. This Y-shaped pendulum can swing in two ways. Forward and back, the whole Y swings, so the pendulum is long. Side to side, only the lower thread swings, so the pendulum is short. Push the cone off at a slant, and it does both at once. The salt draws loops. If the side-to-side period is exactly half the other, the figure is a neat figure of eight that repeats. Half the period needs a quarter of the length, by the four-times rule. In Scotland in 1844 Hugh Blackburn described this pendulum, and in France in 1857 Jules Lissajous studied the figures.",
+   "examples": [
+    "With periods in the ratio 2 to 3, the salt draws a figure with more loops, shaped like a pretzel.",
+    "If the two periods are not in a simple ratio, the figure never closes, and the salt slowly fills a whole rectangle.",
+    "Two musical notes whose frequencies are in the ratio 1 to 2 sound alike and are called an octave apart, like the lower Sa and the upper Sa. The simple ratios that make closed figures are the ones that sound pleasant together."
+   ],
+   "perspectives": [],
+   "one_view": "These figures follow from adding two wave motions and are the same for everyone who draws them.",
+   "art": "A Y-shaped thread pendulum between two chairs with a salt cone, and below it three salt figures: a figure of eight, a three-looped figure and a filled rectangle.",
+   "context": "This card combines two swings into one pattern, and uses the four-times rule to plan the figure."
+  },
+  {
+   "concept": "Swinging things that are joined can pass their motion back and forth, and can fall into step",
+   "status": "defined",
+   "definition": "Two pendulums joined by something that can move a little, such as a slack string or a shared beam, affect each other. They can hand their motion to and fro, and over time they can come to swing in step.",
+   "description": "Tie a string loosely between two chairs. Hang two equal pendulums from it, a hand's width apart. Start one swinging and leave the other still. Over the next half minute the first slows to a stop while the second swings wider and wider. Then the motion passes back. Each swing of one tugs the string a little, and the tugs arrive at just the other's own period. In 1665 Christiaan Huygens was ill in bed and watching two of his clocks, which hung from one wooden beam. However he started them, within half an hour the two pendulums were swinging in exactly opposite directions, and they stayed that way. He called it an odd kind of sympathy. The clocks were joined through tiny movements of the beam.",
+   "examples": [
+    "In some forests of the Western Ghats, and in mangroves of Southeast Asia, thousands of male fireflies flash in time with each other on summer nights. Each firefly adjusts their own flash a little on seeing a neighbour's.",
+    "About ten thousand cells in the wall of your heart each give a tiny electric pulse. They pull each other into step, and their shared beat sets your heartbeat.",
+    "An audience clapping after a concert often falls into one shared rhythm without anyone leading."
+   ],
+   "perspectives": [
+    {
+     "who": "Christiaan Huygens, in letters of 1665",
+     "explanation": "Huygens first suspected air currents between the clocks, and then decided that the cause was tiny movements of the beam that both clocks hung from."
+    },
+    {
+     "who": "Physicists at Georgia Tech in the United States in 2002, and Henrique Oliveira and Luís Melo in Portugal in 2015",
+     "explanation": "The first group rebuilt Huygens's set-up and confirmed that movement of the shared beam can explain it. The second group studied clocks fixed to a wall and found that sound pulses travelling through the wall at each tick did the joining. The details depend on how the clocks are mounted, and the subject is still studied."
+    },
+    {
+     "who": "Steven Strogatz and other mathematicians who study things that fall into step",
+     "explanation": "They show that the same mathematics describes clocks, fireflies, heart cells and crowds. Many beats that differ a little, and that each respond a little to the others, will fall into step once the link is strong enough."
+    }
+   ],
+   "art": "Two pendulum clocks hanging from one wooden beam with their pendulums swinging in opposite directions, and a tree at night covered in fireflies all lit at once.",
+   "context": "This card shows what happens when swinging things are joined: they trade their motion, and they can come to keep the same beat."
+  },
+  {
+   "concept": "Legs swing like pendulums, so the length of a leg sets a walker's natural pace",
+   "status": "defined",
+   "definition": "In walking, each leg swings forward from the hip in the manner of a pendulum. Longer legs swing with a longer period, so animals with longer legs take slower, longer steps.",
+   "description": "When you walk, the leg that is off the ground swings forward from your hip. If you let it swing at its own period, the step costs very little effort. That is your easy walking pace. A leg is a pendulum, so its period follows the length rule. A small child with legs half as long as a grown-up's takes about 1.4 steps for each step of the grown-up. This is why the child seems to trot beside the adult. An elephant's long legs swing slowly, and yet each step covers so much ground that she walks faster than you do. In 1976 the British scientist R. McNeill Alexander used this rule on fossil footprints. From the length of a dinosaur's stride and the leg length, he worked out how fast the dinosaur had been moving.",
+   "examples": [
+    "Try to walk with very quick, short steps, and then with very slow, long ones. Both feel tiring, because you are forcing your legs away from their own period.",
+    "A gibbon of the forests of Northeast India swings below the branches by the arms, the body acting as the bob of a pendulum.",
+    "On the Moon, where gravity is weak, the legs of the Apollo astronauts swung too slowly for walking, so they moved in hops and skips."
+   ],
+   "perspectives": [],
+   "one_view": "That walking uses pendulum-like leg swing is supported by many measurements of energy use. A real leg has muscles that also add and remove energy, so the pendulum is a first model.",
+   "art": "A grown-up and a small child walking side by side with the swinging leg of each drawn as a pendulum from the hip, and a row of dinosaur footprints with a stride length marked.",
+   "context": "This card finds the pendulum rule in walking bodies, and shows how the rule gave the speed of a dinosaur from footprints."
+  },
+  {
+   "concept": "A long pendulum left to swing all day slowly changes its line, because the Earth turns beneath it",
+   "status": "defined",
+   "definition": "A Foucault pendulum is a long, heavy pendulum free to swing in any direction. The line of its swing turns slowly compared with the floor, and the rate of turning depends on how far the place is from the equator.",
+   "description": "In 1851 the French physicist Léon Foucault hung a 28 kilogram ball on a wire 67 metres long, under the dome of the Panthéon in Paris. He set it swinging along a line marked on the floor. Hour by hour, the line of the swing crept round, clockwise. Nothing was pushing the ball sideways. The floor, the building and Paris were turning beneath it with the Earth. For the first time, people could watch the Earth turn without looking at the sky. At the North Pole the swing line would go round once in about a day. In Paris it takes about 32 hours. In Delhi it takes about 50 hours, and in Chennai about 106. On the equator the line would not turn at all. So the rate tells you how far from the equator you are.",
+   "examples": [
+    "A Foucault pendulum hangs in the new Parliament building in New Delhi, where visitors can see its line move during the day.",
+    "South of the equator, the swing line turns the other way, anticlockwise.",
+    "Storm systems turn for a related reason. Cyclones in the Bay of Bengal spin anticlockwise, and cyclones south of the equator spin clockwise."
+   ],
+   "perspectives": [],
+   "one_view": "Foucault's result has been repeated in hundreds of places and always gives the rate that the latitude predicts.",
+   "art": "A long pendulum swinging under a dome above a ring of small pegs on the floor, some pegs knocked over, with a curved arrow showing the floor turning beneath it.",
+   "context": "This card shows how a simple pendulum, left alone for a day, gives evidence that the Earth turns."
+  },
+  {
+   "concept": "Engineers hang pendulums to keep things still: in towers, and in detectors of the faintest tremors",
+   "status": "defined",
+   "definition": "A heavy pendulum hung inside a tall building swings against the building's sway and takes up its energy. A mirror hung as a pendulum stays nearly still while the ground beneath it shakes quickly.",
+   "description": "A pendulum can also be used to stop motion. Near the top of the Taipei 101 tower in Taiwan hangs a steel ball of 660 tonnes, on thick cables. Its period matches the tower's own slow sway. When a typhoon pushes the tower one way, the ball lags behind and pulls the other way, and pistons soak up its energy as heat. The tower sways much less. A pendulum also shields what hangs from it. Shake the top of a long pendulum quickly, and the bob hardly moves. The detectors that sense gravitational waves hang their mirrors as the last of four pendulums in a chain. Gravitational waves are tiny ripples in space from far-off collisions of black holes. A detector of this kind, LIGO-India, is being built at Aundha in Maharashtra.",
+   "examples": [
+    "In 132 CE the Chinese scholar Zhang Heng built a bronze vessel that dropped a ball from the mouth of one of eight dragons when a distant earthquake shook it. Many historians think a pendulum inside did the sensing, though the original is lost.",
+    "Hold a key on a long thread and jiggle your hand quickly from side to side. The key stays almost where it is.",
+    "Some footbridges have small hanging weights underneath, tuned to the pace of walking, to stop the bridge bouncing."
+   ],
+   "perspectives": [],
+   "one_view": "These are working engineering devices, and how they act is agreed.",
+   "art": "A cut-away of a tall tower with a huge ball hanging near the top, and beside it a mirror hanging from a chain of four small pendulums above a shaking ground.",
+   "context": "This card shows two modern uses of pendulums: to calm a swaying tower and to hold a mirror still enough to sense ripples in space."
+  },
+  {
+   "concept": "A pendulum hung from a pendulum follows exact rules and still cannot be predicted for long",
+   "status": "defined",
+   "definition": "A double pendulum is one pendulum hanging from the bob of another. Its motion is so sensitive to the starting position that two starts which look the same soon give completely different motions. This is called chaos.",
+   "description": "Everything so far has been regular. Now hang a second pendulum from the bob of the first, and release the pair from high up. The lower arm whirls, stalls, flips over and whirls again, with no rhythm at all. Start it a second time from what looks like the same position. For a moment it copies the first run. Then it does something entirely different. Nothing random is at work. The double pendulum obeys the same laws of motion as a single one. But the smallest difference at the start, far smaller than you can see, doubles and doubles again until it changes everything. Scientists call this kind of motion chaos. It sets a limit on prediction, and the limit holds even when the rules are known exactly.",
+   "examples": [
+    "Weather behaves in this way, which is why a forecast is good for a few days and poor for a month.",
+    "A single pendulum released twice from nearly the same place makes nearly the same swings. Its small differences stay small.",
+    "The tumbling of Hyperion, a moon of Saturn, is chaotic. Nobody can say which way it will be facing a few months from now."
+   ],
+   "perspectives": [
+    {
+     "who": "Pierre-Simon Laplace, in France, in 1814",
+     "explanation": "Laplace wrote that a mind which knew the position and motion of every particle at one instant could work out the whole future and the whole past. For him, exact laws meant a fully predictable world."
+    },
+    {
+     "who": "Henri Poincaré in about 1890, and Mary Cartwright with John Littlewood in the 1940s",
+     "explanation": "Poincaré found that three bodies pulling on each other by gravity can move in hopelessly tangled ways. Cartwright and Littlewood, studying radio circuits in Britain during the Second World War, proved that a simple driven swinging system can behave in this irregular way. Their work came decades before the word 'chaos' was used."
+    },
+    {
+     "who": "Edward Lorenz, a weather scientist in the United States, in 1963",
+     "explanation": "Lorenz found the same sensitivity in a small computer model of the air. Exact laws do not give a predictable future unless the starting point is known perfectly, and it never is."
+    }
+   ],
+   "art": "A double pendulum with two faint tangled trails of its lower bob, drawn in two colours, that start together and then go completely different ways.",
+   "context": "This card shows the limit of the lesson's main idea: some swinging systems follow exact rules and still defeat prediction."
+  },
+  {
+   "concept": "Is any beat perfectly regular? A clock can only be checked against another clock",
+   "status": "idea",
+   "definition": "No clock can be tested against time itself. It can only be compared with other repeating things. Science has no final definition of time, and measures it by agreeing on the steadiest repeating thing known.",
+   "description": "How do we know that a pendulum's swings are equal? We time them with a better clock. And how do we know that the better clock is regular? For centuries the final judge was the turning Earth, checked against the stars. In the 1930s, quartz clocks became steady enough to show that the Earth's turning is not perfectly even. The day gets longer and shorter by about a thousandth of a second through the year, as winds and ocean currents shift. So in 1967 the second was redefined by the beat of caesium atoms. There is no clock outside all clocks to check these against. We call a beat 'regular' when many different kinds of repeating thing agree with each other. What time is in itself, apart from things that repeat, science cannot yet say. What would you use to check the atoms?",
+   "examples": [
+    "Since 1972, extra 'leap seconds' have been added to clock time 27 times, to keep atomic time in step with the slightly uneven Earth.",
+    "Atomic clocks tick at slightly different rates at different heights, as Einstein's theory predicts. A clock raised by one metre runs faster by a tiny, measurable amount."
+   ],
+   "perspectives": [
+    {
+     "who": "Isaac Newton, in 1687",
+     "explanation": "True time flows evenly by itself, whatever happens in the world. Clocks are imperfect attempts to follow it."
+    },
+    {
+     "who": "Ernst Mach in 1883, and physicists such as Carlo Rovelli today",
+     "explanation": "We never observe time itself. We only ever compare one change with another. On this view 'time' is a short name for how the world's many motions keep step, and it may not be a basic part of nature."
+    }
+   ],
+   "art": "A pendulum, a spinning Earth, a quartz crystal and an atom arranged in a ring, each with an arrow pointing to the next as its 'checker'.",
+   "context": "This card asks what makes a clock 'right', and shows that science can compare clocks with each other and cannot yet say what time is."
+  },
+  {
+   "concept": "Is the four-times rule in the pendulum, or in our way of describing it?",
+   "status": "debated",
+   "definition": "Scientists and philosophers disagree about what a law of nature is. Some hold that mathematical patterns are part of the world. Others hold that they are simplified models that people make.",
+   "description": "You can find the four-times rule with thread and an eraser, and so could a child in any country, in any century. That makes the rule look like a part of the world. Yet we have also seen that the rule is not exactly true. Wide swings break it a little. A real thread stretches, and air drags on the bob. The exact rule holds only for a perfect pendulum that does not exist. So is the rule a fact about nature, or a tidy story that nature only roughly follows? This is one of the oldest arguments about science, and it has not ended.",
+   "examples": [
+    "The rule predicts a 1 metre pendulum to within about 1 part in 1,000 for small swings in still air. No real pendulum matches it to 1 part in a million without corrections.",
+    "The same rule, with the same square root, appears for a weight on a spring and for the electric current in a tuned radio circuit, which look nothing like a pendulum."
+   ],
+   "perspectives": [
+    {
+     "who": "Galileo Galilei, in 'The Assayer' of 1623, and the Pythagoreans of ancient Greece before him",
+     "explanation": "Galileo wrote that the book of nature is written in the language of mathematics. On this view the rule was there before anyone measured it, and we discovered it."
+    },
+    {
+     "who": "The Vedic idea of rita, in hymns of the Rig Veda",
+     "explanation": "The poets of the Rig Veda speak of rita, an order that the seasons, the dawn and the paths of the Sun and Moon keep to. On this view regular pattern is the deepest thing about the world, deeper than the things that follow it."
+    },
+    {
+     "who": "Nancy Cartwright, a philosopher of science, in 'How the Laws of Physics Lie', 1983",
+     "explanation": "Cartwright argues that the exact laws of physics are true only of the simplified models we build, such as a pendulum with a weightless thread and no air. The real world is messier, and the laws fit it only when we arrange things carefully."
+    }
+   ],
+   "art": "On the left a perfect pendulum drawn with ruler lines and a neat formula, on the right a real eraser on a fraying thread in moving air, and a question mark between them.",
+   "context": "This card asks what kind of thing a rule of nature is, using the lesson's own rule, and gives three serious answers."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The Earth's turning is slowing down, so days are very slowly getting longer.",
+   "evidence": "Records of eclipses kept in Babylon, China and elsewhere over about 2,700 years place those eclipses at times of day that fit only if the day has lengthened by about 2 thousandths of a second each century. The pull of the Moon on the tides is the main brake."
+  },
+  {
+   "text": "Living beings carry repeating cycles of about a day inside their cells, which run even in constant darkness.",
+   "evidence": "In 1729 Jean-Jacques d'Ortous de Mairan kept a plant of the touch-me-not family in a dark cupboard and saw the leaves still open and fold on a daily cycle. In people kept away from daylight and clocks, the cycle runs at a little over 24 hours. Jeffrey Hall, Michael Rosbash and Michael Young won a Nobel Prize in 2017 for finding the genes and proteins that keep this beat in fruit flies."
+  },
+  {
+   "text": "Careful measurements of the strength of gravity between masses in the laboratory still do not agree with each other.",
+   "evidence": "Many of these measurements use a rod hung from a fine wire that twists back and forth, a twisting pendulum. The best results from different laboratories differ by more than their stated errors, so this number is known less exactly than any other basic number in physics."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "A pendulum keeps its line of swing because of all the distant matter in the universe.",
+   "who": "Ernst Mach, in 1883",
+   "for": "At the North Pole, a Foucault pendulum's line stays fixed compared with the distant stars while the Earth turns under it. Mach argued that this cannot be an accident. A body's resistance to being turned or pushed, he suggested, comes from the rest of the matter in the universe.",
+   "against": "Newton held that the pendulum keeps its line compared with space itself. Einstein tried to build Mach's idea into his theory of gravity and only partly succeeded. No experiment has been able to test the idea, since the stars cannot be removed.",
+   "status": "debated",
+   "context": "A question about the simplest pendulum that reaches to the whole universe, and that physicists have not settled."
+  },
+  {
+   "claim": "A pendulum swings strangely during a total eclipse of the Sun.",
+   "who": "Maurice Allais, a French economist and physicist, from observations in 1954 and 1959",
+   "for": "Allais recorded sudden shifts in the swing line of a special pendulum during two eclipses. A few later teams reported small oddities too.",
+   "against": "Many careful repeats found nothing unusual. Changes in air temperature and pressure during an eclipse, and people moving about, can disturb a sensitive pendulum. Most physicists think the effect is not real.",
+   "status": "minority",
+   "context": "A claim that is still tested at some eclipses. It is here to show how hard it is to separate a real effect from a disturbed measurement."
+  },
+  {
+   "claim": "Time flows on by itself, evenly, whether or not anything changes.",
+   "who": "Isaac Newton, in 1687",
+   "for": "The laws of motion work beautifully if we assume one even time for everything. Good clocks of quite different kinds agree with each other very closely.",
+   "against": "Gottfried Leibniz argued that time is only the order of events. Einstein showed that clocks in motion or at different heights disagree, so there is no single time for all. Some physicists now suspect that time is not basic.",
+   "status": "debated",
+   "context": "The deepest question behind every clock. Newton's view is no longer accepted as he stated it, and no agreed view has replaced it."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The four-times rule let you predict a swing you had never timed. Where was that answer before you measured it?",
+   "kind": "deep",
+   "hint": "Ask if the answer was in the thread, in the Earth, in your sums, or in none of these alone."
+  },
+  {
+   "q": "A pendulum on the Moon and the same pendulum here swing at different rates. Does the period belong to the pendulum?",
+   "kind": "deep",
+   "hint": "List everything you would need to know to say what the period will be."
+  },
+  {
+   "q": "If every clock can only be checked against another clock, how could you ever discover that all the clocks in the universe were slowing down together?",
+   "kind": "deep",
+   "hint": "Think about what you would compare them with, and what 'slowing down' would even mean then."
+  },
+  {
+   "q": "Two clocks on one beam fall into step, and so do fireflies and heart cells. Nobody is in charge. Where does the shared beat come from?",
+   "kind": "big",
+   "hint": "Look at what each one does on noticing a neighbour, and then at what many small adjustments add up to."
+  },
+  {
+   "q": "The Surya Siddhanta measured time in breaths, and we measure it in the beats of atoms. What is gained and what is lost in that change?",
+   "kind": "big",
+   "hint": "Think about who can carry each clock, how well two people's clocks agree, and what each clock connects you to."
+  },
+  {
+   "q": "A double pendulum obeys exact rules, yet its future cannot be told. Does that make its future open, or only hidden?",
+   "kind": "deep",
+   "hint": "Ask if a perfect measurement of the start is possible even in principle, and what follows if it is not."
+  },
+  {
+   "q": "The rule for a pendulum is exact only for a perfect pendulum that does not exist. So what is the rule a rule about?",
+   "kind": "deep",
+   "hint": "Compare it with a perfect circle. No drawn circle is perfect, yet we know many true things about circles."
+  },
+  {
+   "q": "Your easy walking pace is set by the length of your legs and the pull of the Earth. How many of your 'own' rhythms were chosen by you?",
+   "kind": "big",
+   "hint": "Think about your step, your breath, your heartbeat and your sleep, and what sets each one."
+  }
+ ],
+ "story": {
+  "title": "The Pendulum That Would Not Turn",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in an imagined science centre in Madurai, Tamil Nadu. The people are imagined. What is real: a Foucault pendulum's line of swing turns compared with the floor, about 2.6 degrees each hour at Madurai and a full circle in nearly six days, about 50 hours in Delhi, about a day at the North Pole and not at all on the equator. Such pendulums are kept going by a ring of magnets near the top of the wire. Ernst Mach's question about the stars is real and is not settled.",
+  "text": [
+   "The science centre in Madurai had one hall with nothing in it but a brass ball. The ball hung on a wire from the top of the dome, twenty metres up, and it swung across the floor so slowly that Kayal, who was ten, could count nine seconds for every swing. On the floor was a ring of small wooden pegs. Four of them had been knocked flat.",
+   "That was at ten in the morning. The ball swung along a line from the door to the far window.",
+   "After lunch she came back. Six pegs lay flat now. The ball no longer swung towards the door. Its line had crept round and pointed at the red fire bucket.",
+   "'Who turned it?' she asked.",
+   "Stella akka, the guide, was eating a banana on the bench. 'Nobody touches it. There is a ring of magnets at the top that gives a tiny push along the wire so that it does not die down. They cannot push it sideways.'",
+   "'Then the wire twisted.'",
+   "'Look at the top with these.' She handed over binoculars. The wire ended in a joint that could turn freely in any direction. 'A twist cannot travel through that. Now find me anything that could push the ball sideways.'",
+   "Kayal looked for a long time. Gravity pulled straight down. The wire pulled straight up along itself. The air was still. 'Nothing,' she said.",
+   "'So a ball with nothing pushing it sideways keeps to its line. The ball has not turned. What does that leave?'",
+   "Kayal looked at the pegs, the floor, the door. 'The floor turned? The whole hall?'",
+   "'The hall, and Madurai, and you.'",
+   "'It did not.' This was Rahim thatha, the night watchman, who had come early for his shift and was leaning in the doorway with his steel tumbler of tea. 'Thirty years I have sat on that roof at night. The stars go round, child. I have watched them rise behind the hills and set behind the temple towers. The roof does not move. My tea has never once spilt.'",
+   "'You have seen what you say you have seen,' said Stella akka. 'From the roof, the stars go round. That is a true report. The question is which one is being carried.' She turned to Kayal. 'Your thatha's tea would not spill either way. Steady turning does not spill tea. So the tea cannot settle it. This can.' She nodded at the ball.",
+   "'How do I know it is not a trick?' said Kayal. 'A hidden motor could turn it.'",
+   "'Good. Here is how. At the North Pole a ball like this goes round once in a day. In Delhi it takes about fifty hours. Ours takes nearly six days. On the equator it would not turn at all. A motor would not know how far it was from the equator. The Earth does. At the pole the ground spins under you like a potter's wheel. At the equator the ground does not spin under you. It only carries you along, like the rim of the wheel. Madurai is near the equator, so we get a little of the spinning and a lot of the carrying.'",
+   "Rahim thatha drank his tea and thought. 'So my stars are not going round.'",
+   "'From your roof they are,' said Stella akka. 'I only say that the ball agrees with the stars more than with the floor.'",
+   "Kayal had gone very still. 'Akka. Turning compared with what? You said the ball keeps its line. Its line compared with what? If there were no stars, and nothing else at all, only the ball and the floor, how would the ball know which of them was turning?'",
+   "Stella akka put down the banana skin. 'Newton said: compared with space itself. A man named Mach said that could not be right, because nobody has ever seen space itself. He said the ball keeps its line compared with all the matter there is, the stars and everything beyond them. Somehow all that far-off matter settles what counts as not turning, here, in this hall.' She shrugged. 'Nobody has been able to test it. You cannot take the stars away and look.'",
+   "The ball swung out, paused and came back. A seventh peg trembled and fell.",
+   "'Then it is not only hanging from the roof,' said Kayal slowly."
+  ],
+  "epiphany": "The one thing in the hall that nobody was holding sideways was the only thing that showed the hall turning. What the ball keeps its line against may be the whole of the far universe, and nobody yet knows.",
+  "ask": [
+   "Rahim thatha and Stella akka both told the truth about what they saw. How can two true reports seem to disagree?",
+   "Kayal suspected a hidden motor. What made the guide's answer a good test, and can you think of another?",
+   "If there were only the ball and the floor in the whole universe, would the question 'which one is turning?' have an answer?"
+  ],
+  "art": [
+   "A large empty hall under a dome with a brass ball on a long wire swinging over a ring of small wooden pegs, a few of them knocked flat.",
+   "A girl looking up through binoculars at the top of the wire, and a guide sitting on a bench with a banana.",
+   "An old watchman in a doorway holding a steel tumbler of tea, with stars drawn faintly above the roof behind him.",
+   "The brass ball at the end of its swing above a falling peg, with the dome above opening onto a sky full of stars and far galaxies."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "In the 1660s and 1670s, the leading scientists of Europe believed that a pendulum of a given length would beat the same time anywhere on the Earth. It was a fair belief, since every pendulum they had tested, from Italy to England, agreed. Christiaan Huygens and others even proposed that the length of a seconds pendulum should be the unit of length for all nations. Then, in 1672, Jean Richer's clock lost about two and a half minutes a day at Cayenne, near the equator. Some astronomers in Paris suspected that Richer had been careless. Isaac Newton and Huygens took the result seriously. They worked out that a spinning Earth should bulge at the equator and pull more weakly there. To test this, the French Academy sent one expedition to Lapland in 1736 and another to Peru in 1735, to measure the shape of the Earth. The Earth was found to be flattened at the poles, as predicted. The slow clock had been right.",
+  "who": "Christiaan Huygens, Jean Richer, Isaac Newton, and the French expeditions led by Pierre-Louis Maupertuis and by Charles-Marie de La Condamine with Pierre Bouguer and Louis Godin",
+  "when": "From 1672 to about 1744",
+  "wrong_idea": "A pendulum of a given length keeps exactly the same time everywhere on the Earth."
+ },
+ "roots": {
+  "context": "You have found a rule that joins a pendulum's length to its time, and used it to predict. Now we ask what a rule like this is, and what it tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "You made the thread four times as long, and the swing time doubled. That rule is not written on the thread, the eraser or the floor. Yet it told you the time for a length you had not tried, and the test agreed. The same rule holds for a temple bell rope, a playground swing and a clock in another country. So a pattern is a real part of the world, though you cannot point to the place where it is.",
+   "habit": "We sort what exists into things we can touch, and we treat rules and patterns as ideas that live only in our heads. That habit makes the world look like a heap of separate objects, with the order added afterwards by us.",
+   "evidence": "Ten swings should take about 7.8 seconds at 15 centimetres, 11.0 at 30 and 15.5 at 60. From these alone the rule gives 23.3 seconds for ten swings at 135 centimetres, and the test of that length checks it."
+  },
+  "three": {
+   "who_am_i": "Your legs swing at a period set by their length and the Earth's pull. Your heart cells keep one beat by falling into step. You did not choose these rhythms. Finding the pendulum's rule shows you that the patterns of the world run through your own body.",
+   "what_is_life": "A firefly matching a neighbour's flash and a leaf opening on a daily cycle are both keeping time. Living beings do not only obey patterns as a stone does. They sense rhythms, keep their own, and adjust to each other's.",
+   "what_is_this_world": "One rule fits a thread in your home, a tower in Taiwan and a pendulum on the Moon. The world is not a different place in each spot. The same order shows up wherever you test it, and nobody knows why it should."
+  },
+  "thread": "The four-times rule cannot be found in any one object, and it is in every pendulum. That is a strange kind of thing to exist. It suggests that the world is held together by its patterns as much as by its materials. And you, a patterned body with a mind that can find patterns, could read this one with a thread and an eraser. Consciousness is the ground from which both the order of the world and the knowing of that order arise, which is why they fit each other. Many philosophers do not accept this, and one of their views is given below.",
+  "teachings": [
+   {
+    "source": "Rig Veda, book 10, hymn 190",
+    "teaching": "From heat that was kindled, order and truth were born. Then came night, and the ocean, and from the ocean the year, which arranges days and nights. The maker set the Sun and the Moon in their order, and the sky and the earth.",
+    "link": "The hymn puts order, called rita, at the very beginning, before the Sun, the Moon and the year, which are the great clocks. This lesson found a small piece of order in a swinging thread. The hymn does not explain the pendulum. It states the old intuition that pattern comes first."
+   },
+   {
+    "source": "Aristotle, 'Metaphysics', book 1, chapter 5, reporting the teaching of the Pythagoreans",
+    "teaching": "The Pythagoreans, who were the first to take up mathematics, came to think that the principles of numbers are the principles of all things. They held that the whole heaven is a harmony and a number.",
+    "link": "They had noticed that strings with lengths in simple ratios sound well together. The looped salt figures of this lesson close up for the same simple ratios. Aristotle himself thought the Pythagoreans went too far, and he says so in the same chapter."
+   },
+   {
+    "source": "Tao Te Ching, chapter 25",
+    "teaching": "People follow the Earth. The Earth follows heaven. Heaven follows the Way. The Way follows what is so of itself.",
+    "link": "Your walking pace follows the Earth's pull, and the Earth follows its own path round the Sun. Laozi ends the chain with something that follows nothing else. Science, too, reaches rules that it can state and cannot explain further."
+   }
+  ],
+  "science": [
+   {
+    "text": "The same mathematical rule describes small swings of pendulums, springs, strings and electric circuits.",
+    "status": "settled"
+   },
+   {
+    "text": "Why the world follows regular rules that mathematics can express is not known.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Nancy Cartwright, a philosopher of science, and others who see laws as models",
+   "view": "The exact rule is true only of an imagined pendulum with a weightless thread, a tiny swing and no air. Real pendulums follow it only roughly, and only when we set them up with care. On this view, patterns are tools that people build to handle a messy world. They do not show that order lies at the root of things, and they say nothing about consciousness."
+  },
+  "practice": {
+   "title": "Breathe with the swing",
+   "mins": 3,
+   "say": "Hang your longest pendulum and set it swinging gently. Sit where you can watch it without moving your head. Breathe in as it swings one way and out as it swings back. If your breath does not fit, do not force it. Change the thread until the swing fits your calm breath. Then close your eyes for ten breaths and keep the rhythm going without the pendulum. Notice that you are a clock too.",
+   "kid": "Set a long pendulum swinging gently. Breathe in as it goes one way and out as it comes back. Change the thread until it fits your calm breath. Close your eyes for ten breaths and keep the rhythm."
+  },
+  "ask": [
+   "Where is the four-times rule when no pendulum is swinging?",
+   "Your breath, your heartbeat and your steps each keep a beat. Which of them can you change, and which changes you?",
+   "If a child on another planet found the same rule with a different number in it, would that be the same rule or a different one?"
+  ],
+  "art": "A child sitting cross-legged watching a long pendulum, with a faint wave drawn from the pendulum to the child's chest to show breath and swing in step."
+ },
+ "open_questions": [
+  {
+   "q": "What does a pendulum keep its line of swing compared with?",
+   "why_open": "Newton said space itself, and Mach said the rest of the matter in the universe. Einstein's theory contains parts of both answers. No experiment can remove the distant stars to test the difference."
+  },
+  {
+   "q": "What is time?",
+   "why_open": "Clocks measure it to extraordinary precision, and its rate is known to depend on motion and on gravity. No agreed theory says what time is, or whether it is a basic part of nature."
+  },
+  {
+   "q": "What is the exact strength of gravity between two masses?",
+   "why_open": "Careful laboratory measurements, many made with twisting pendulums, disagree by more than their stated errors. Nobody has found the cause of the disagreement."
+  },
+  {
+   "q": "Why does nature follow rules that mathematics can describe?",
+   "why_open": "Science finds such rules and uses them. It has no explanation for why there are rules at all, and philosophers still argue about what kind of thing a law of nature is."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "The DeepKids philosophy: oneness, many views, India first, not human-centred, and saying where science runs out"
+  ],
+  "science": [
+   "Christiaan Huygens, 'Horologium Oscillatorium', 1673",
+   "Jean Richer, 'Observations astronomiques et physiques faites en l'isle de Caïenne', 1679",
+   "Isaac Newton, 'Principia', 1687, book 3, on the figure of the Earth",
+   "Léon Foucault, 'Démonstration physique du mouvement de rotation de la Terre au moyen du pendule', 1851",
+   "Records of the Great Trigonometrical Survey of India on the pendulum observations of James Basevi, 1865 to 1871",
+   "R. McNeill Alexander, 'Estimates of speeds of dinosaurs', Nature, 1976",
+   "Matthew Bennett and others, 'Huygens's clocks', Proceedings of the Royal Society A, 2002",
+   "Henrique Oliveira and Luís Melo, 'Huygens synchronization of two clocks', Scientific Reports, 2015",
+   "Steven Strogatz, 'Sync', 2003",
+   "Mary Cartwright and John Littlewood, 'On non-linear differential equations of the second order', Journal of the London Mathematical Society, 1945",
+   "Edward Lorenz, 'Deterministic nonperiodic flow', Journal of the Atmospheric Sciences, 1963",
+   "Richard Stephenson, Leslie Morrison and Catherine Hohenkerk, 'Measurement of the Earth's rotation: 720 BC to AD 2015', Proceedings of the Royal Society A, 2016",
+   "Surya Siddhanta, chapter 1, in the translation of Ebenezer Burgess",
+   "Nancy Cartwright, 'How the Laws of Physics Lie', 1983",
+   "Rig Veda 10.190. Aristotle, Metaphysics 1.5. Tao Te Ching, chapter 25"
+  ]
+ },
+ "playtest": {
+  "note": "Written from reading and working out on paper, not yet tried at home. The main investigation needs sewing thread, a soft light bob such as a rubber eraser or a small cloth pouch holding a spoon of rice, sticky tape, a ruler and a phone stopwatch. Tape the thread to the edge of a table so that the bob hangs clear. Use only a soft, light bob, start each swing gently by pulling the bob aside about a quarter of the thread's length, and keep faces and breakable things out of the bob's path. For the optional 135 centimetre thread, a grown-up tapes the thread to the top of a door frame. The child does not climb. The stopwatch error of a person is about a fifth of a second, which is why ten swings are timed and not one. If the tape slips, loop the thread round a pencil and tape the pencil down.",
+  "main_investigation": "The Four-Times test: how much longer must a thread be to double the swing time? The child times ten full swings, three times each, for pendulums 15 and 30 centimetres long, measured from the tape to the middle of the bob. The child sees that doubling the length does not double the time, and then guesses what length will. The child tests 60 centimetres. Expected times for ten swings are about 7.8, 11.0 and 15.5 seconds. The child then uses the rule to predict the time for 135 centimetres, nine times the first length, and tests it. The expected time is about 23.3 seconds for ten swings.",
+  "verify": [
+   "Periods from the standard formula with gravity of 9.8: 15 centimetres 0.78 seconds, 25 centimetres 1.00, 30 centimetres 1.10, 50 centimetres 1.42, 60 centimetres 1.55, 1 metre 2.01, 1.35 metres 2.33, 2.25 metres 3.01, 4 metres 4.01, 9 metres 6.02, 25 metres 10.0, 100 metres 20.1.",
+   "With hand timing of ten swings, a child should get within about 0.3 seconds of the expected totals. Check that a rubber eraser on sewing thread swings cleanly for at least ten swings at 15 centimetres.",
+   "A honeybee's wing beat of about 230 times a second.",
+   "A thin rod swung from its end behaves like a simple pendulum two-thirds of its length.",
+   "Raising the bob of a one-metre pendulum by 1 millimetre gains about 43 seconds a day.",
+   "Moon: gravity about one-sixth, 1 metre pendulum period about 4.9 seconds. Jupiter: about 2.5 times the Earth's gravity, period about 1.3 seconds.",
+   "Richer at Cayenne, 1672: about 2 and a half minutes a day lost, pendulum shortened by about 2.8 millimetres.",
+   "James Basevi's pendulum observations for the Survey of India, 1865 to 1871, and his death in Ladakh in 1871 at a camp about 5,000 metres up. Confirm the cause of death and the height.",
+   "Gravity of 9.78 at the equator and 9.83 at the poles. A clock carried from Chennai to Ooty (about 2,200 metres) losing a few seconds a day.",
+   "Felix Vening Meinesz's pendulum measurements in submarines in the 1920s.",
+   "Seconds pendulum length about 99.4 centimetres. The proposal of 1790 to define the unit of length by it, and the decision of 1791 to use the Earth's meridian. The difference of about 3 millimetres between the equator and northern Norway.",
+   "Huygens's design of 1656 and Salomon Coster's building of the first clock in 1657. The improvement from about 15 minutes to about 15 seconds a day.",
+   "The Rajabai Tower clock in Mumbai as a weight-driven pendulum clock.",
+   "A swing started at 45 degrees has a period about 4 parts in 100 longer than a small swing. Huygens's cycloid proof of 1659.",
+   "Steel grows by about 12 millionths of its length per degree Celsius. A steel pendulum loses about half a second a day per degree. Harrison's gridiron pendulum of 1726. Graham's mercury pendulum of 1721. Guillaume's invar, 1896, and Nobel Prize, 1920.",
+   "The ghatika of 24 minutes and the sinking copper bowl. Surya Siddhanta chapter 1 for prana, vinadi and nadi (usually cited as verses 11 and 12).",
+   "Quartz at 32,768 shakes per second. Caesium at 9,192,631,770. Shortt clocks about one second a year. The National Physical Laboratory in New Delhi.",
+   "Harrison's sea clocks: about 30 years of work, the fourth finished in 1759.",
+   "Hugh Blackburn's pendulum, 1844. Jules Lissajous, 1857. A Y-shaped pendulum gives a figure of eight when the lower part is a quarter of the whole length.",
+   "Huygens's observation of 1665. The 2002 Georgia Tech study and the 2015 study by Oliveira and Melo.",
+   "Fireflies that flash in step in forests of the Western Ghats (reports from the Anamalai Tiger Reserve in 2022) and in mangroves of Southeast Asia. That it is the males who flash in step.",
+   "About ten thousand pacemaker cells in the human heart.",
+   "A child with legs half as long takes about 1.4 steps for each adult step. Alexander's 1976 dinosaur speed estimates. Hoolock gibbons of Northeast India swinging by the arms. Apollo astronauts hopping on the Moon.",
+   "Foucault, 1851: a 28 kilogram ball on a 67 metre wire in the Panthéon. Times for a full turn: Paris about 32 hours, Delhi about 50 hours, Chennai about 106 hours, Madurai about 139 hours, which is 2.6 degrees an hour.",
+   "The Foucault pendulum in the new Parliament building in New Delhi.",
+   "Taipei 101's 660 tonne damper. LIGO mirrors hung in four pendulum stages. LIGO-India at Aundha, Hingoli district, Maharashtra. Zhang Heng's instrument of 132 CE.",
+   "Laplace, 1814. Poincaré, about 1890. Cartwright and Littlewood, 1940s. Lorenz, 1963. The chaotic tumbling of Saturn's moon Hyperion.",
+   "Quartz clocks of the 1930s showing seasonal changes in the Earth's rotation of about a thousandth of a second. The caesium second of 1967. 27 leap seconds since 1972.",
+   "Galileo, 'The Assayer', 1623. Rita in the Rig Veda. Nancy Cartwright, 1983.",
+   "Day lengthening by about 2 thousandths of a second per century from eclipse records. De Mairan, 1729. The human body cycle of a little over 24 hours. The 2017 Nobel Prize.",
+   "Laboratory measurements of the strength of gravity between masses disagreeing beyond their stated errors.",
+   "Mach, 1883. Maurice Allais's eclipse observations of 1954 and 1959.",
+   "Rig Veda 10.190. Aristotle, Metaphysics 1.5. Tao Te Ching chapter 25.",
+   "In the story: a 20 metre wire gives a period of about 9 seconds. A Foucault pendulum is kept going by a ring of magnets near the top."
+  ],
+  "flashcard_words": [
+   "pendulum", "bob", "thread", "fixed point", "full swing", "period", "frequency", "hertz", "length", "square root", "graph", "straight line", "predict", "centre of mass", "gravity", "newton", "equator", "pole", "seconds pendulum", "metre", "escapement", "anchor", "toothed wheel", "energy", "wide swing", "cycloid", "expand", "gridiron pendulum", "invar", "ghatika", "quartz crystal", "atomic clock", "wave", "amplitude", "ratio", "figure of eight", "in step", "pacemaker cell", "stride", "Foucault pendulum", "latitude", "damper", "gravitational wave", "double pendulum", "chaos", "leap second", "model", "law of nature"
+  ]
+ }
+}

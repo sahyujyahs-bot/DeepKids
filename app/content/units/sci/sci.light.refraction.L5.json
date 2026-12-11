@@ -1,0 +1,625 @@
+{
+ "id": "sci.light.refraction.L5",
+ "title": "Bending light: how the curve of a lens sets its power, in eyes, spectacles, microscopes and telescopes",
+ "level": 5,
+ "summary": {
+  "text": "A thin bottle of water and a fat bottle of water both bring a torch's light to a bright line. Which one makes its line closer to the bottle, and why? In this lesson you find the rule that links the curve of a lens to its strength, using bottles and drops of water. You use that rule to read the numbers on a spectacle prescription and to understand the living lens in your own eye. Then you follow lenses down to the smallest things a microscope can show and out to the faintest things a telescope can catch.",
+  "art": "A thin and a fat clear plastic bottle of water side by side in a dim room, a far torch shining through both, and a white card behind each showing a bright upright line at different distances."
+ },
+ "intro": {
+  "hook": "Put one small drop of water on a clear plastic sheet and hold the sheet just above a printed photograph in a newspaper. Look down through the drop. What is the photograph made of?",
+  "text": "Through the drop, the smooth grey of the photograph breaks into separate dots of ink. The dots were there before the drop. Your eye alone could not pick them out. Earlier lessons showed that light bends when it enters water or glass, and that a curved piece of glass, called a lens, can gather light to a point. This lesson asks how much. How strong is a lens, what decides its strength, and how far can lenses take our seeing? One safety rule holds for everything here. Never look at the Sun through a lens, and never leave a lens or a round bottle of water in direct sunlight, because it can gather the Sun's light into a hot spot.",
+  "art": "A child looking down through a water drop on a clear sheet held over a newspaper, with a zoom-in circle showing the photo broken into ink dots."
+ },
+ "outcomes": [
+  "I can show that a more sharply curved water lens brings light to a focus nearer to itself, and say what focal length means.",
+  "I can work out the power of a lens in dioptres from its focal length, and add the powers of two lenses.",
+  "I can explain why a magnifier makes things look bigger, and why a child's eye can focus closer than a grown-up's.",
+  "I can name the two lenses of the human eye and say which does most of the bending.",
+  "I can read a spectacle prescription such as -2.00 or +1.50 and say what it tells me.",
+  "I can explain why a very small lens can be a very strong magnifier, and what stops a light microscope at about 200 nanometres.",
+  "I can explain why the width of a telescope's front lens matters more than its magnification, and why the biggest telescopes use mirrors.",
+  "I can give one view and its evidence in the debate about why more children are becoming short-sighted."
+ ],
+ "explanations": [
+  {
+   "concept": "The more sharply a lens curves, the nearer it brings light to a focus",
+   "status": "defined",
+   "definition": "The focus of a lens is the place where it gathers light that arrives from far away. The focal length is the distance from the lens to its focus. A more sharply curved lens has a shorter focal length.",
+   "description": "Earlier lessons showed that light bends where it enters and leaves water or glass. On a curved surface each ray meets a different slope, so each is bent by a different amount, and the rays are steered towards one place. A round bottle of water is a lens of this kind. Shine a far torch through it and a bright upright line appears on a card behind it. A narrow bottle curves sharply, and its line forms close behind it. A wide bottle curves gently, and its line forms farther back. For a round bottle of water the line forms at roughly half the bottle's width behind it, or a little less.",
+   "examples": [
+    "A bottle 6 centimetres wide brings the torch's light to a line about 2 to 3 centimetres behind it. A bottle 10 centimetres wide does so at about 4 to 5 centimetres.",
+    "A tiny round water drop curves very sharply, so its focal length is only a millimetre or two.",
+    "A pane of window glass has flat sides. It bends each ray in and then back out by the same amount, so it has no focus."
+   ],
+   "perspectives": [],
+   "one_view": "The link between the curve of a lens and its focal length can be measured with a ruler, and it follows from the rule of bending that earlier lessons gave.",
+   "art": "A top view of a narrow and a wide round bottle with parallel rays entering each and crossing at a near point for the narrow one and a farther point for the wide one.",
+   "context": "This card gives the rule that the Water Lens test finds: sharper curve, shorter focal length."
+  },
+  {
+   "concept": "The power of a lens is measured in dioptres, and the powers of two lenses add",
+   "status": "defined",
+   "definition": "The power of a lens in dioptres is 1 divided by its focal length in metres. A lens that gathers light has a plus power. A lens that spreads light has a minus power.",
+   "description": "A short focal length means a strong lens, so opticians use a number that grows as the focal length shrinks. Divide 1 by the focal length in metres. A lens with a focal length of half a metre has a power of 2 dioptres. One with a focal length of a quarter of a metre has 4 dioptres. A lens that bulges in the middle gathers light and gets a plus sign. A lens that is thinner in the middle than at the edges spreads light out and gets a minus sign. Dioptres are handy because they add. Put a +2 lens against a +3 lens and together they act as a +5 lens.",
+   "examples": [
+    "Reading spectacles marked +1.50 have a focal length of about 67 centimetres.",
+    "A magnifying glass with a focal length of 10 centimetres is a +10 lens.",
+    "A +3 lens held against a -3 lens gives 0. Together they act like a flat window."
+   ],
+   "perspectives": [],
+   "one_view": "The dioptre is a unit of measurement agreed among opticians and physicists. The French eye doctor Ferdinand Monoyer proposed it in 1872.",
+   "art": "Three lenses in a row labelled +2, +4 and -2, each with rays and its focal length marked in centimetres.",
+   "context": "This card turns focal length into the number printed on every pair of spectacles."
+  },
+  {
+   "concept": "Where the object sits decides whether a lens shows it bigger and upright, or upside down",
+   "status": "defined",
+   "definition": "An object nearer to a gathering lens than its focal length is seen upright and enlarged. An object farther away than the focal length forms an upside-down picture on the far side.",
+   "description": "Hold a card with an arrow drawn on it right behind a bottle of water and look through. The arrow looks wider and points the same way. Move the card slowly back. At about the focal length the arrow smears out across the whole bottle. Farther back it comes clear again, pointing the other way. Inside the focal length, the lens cannot bring the arrow's light together, so your eye traces the rays back to a bigger arrow that is not there. Beyond the focal length the rays cross, and left becomes right. A magnifying glass is used the first way. A camera and your eye use the second.",
+   "examples": [
+    "A marble held just above print shows the letters large and upright. Lift it higher and the room behind appears in it upside down.",
+    "The lens of a film projector sits a little more than one focal length from the film, and throws a large upside-down picture on the screen. The film is loaded upside down to correct for this."
+   ],
+   "perspectives": [],
+   "one_view": "Both cases follow from tracing straight rays through the lens, and anyone can check them with a bottle and an arrow.",
+   "art": "Two panels: an arrow close behind a bottle seen enlarged and upright, and an arrow far behind the bottle seen flipped left to right.",
+   "context": "This card explains why one lens can act as a magnifier or as a picture-maker, depending on distance."
+  },
+  {
+   "concept": "A magnifier works by letting you bring a thing closer than your eye could focus by itself",
+   "status": "defined",
+   "definition": "How big a thing looks depends on the angle it fills at your eye. The nearer it is, the bigger the angle. A magnifier lets the eye see clearly something held very close.",
+   "description": "A thing looks bigger when it is nearer, because its light then spreads over more of the light-sensing cells at the back of your eye. So the easy way to see more detail is to bring the thing close. But every eye has a nearest distance at which it can still focus. For a grown-up of about 40 this is roughly 25 centimetres. Closer than that, things blur. A magnifier held near the eye does the extra bending, so the thing can sit only a few centimetres away and still be sharp. The strength of a magnifier is about 25 divided by its focal length in centimetres.",
+   "examples": [
+    "A lens with a focal length of 5 centimetres magnifies about 5 times.",
+    "A ten-year-old's eye can usually focus on something only 7 or 8 centimetres away. At that distance a thing looks about 3 times bigger than at 25 centimetres, with no lens at all.",
+    "A water drop with a focal length of 5 millimetres would magnify about 50 times, if the eye could be brought close enough to use it."
+   ],
+   "perspectives": [],
+   "one_view": "This is geometry, checked every time an optician tests a magnifier.",
+   "art": "An ant seen from 25 centimetres filling a small angle at the eye, and the same ant seen from 5 centimetres through a lens filling a wide angle.",
+   "context": "This card says what magnifying really is: a bigger picture on the back of the eye."
+  },
+  {
+   "concept": "Your eye has two lenses, and the clear front window does most of the bending",
+   "status": "defined",
+   "definition": "The cornea is the clear, curved front surface of the eye. Behind it sits the lens. Together they have a power of about 60 dioptres, and the cornea supplies about two-thirds of it.",
+   "description": "Light bends most where it passes from air into something much denser. In your eye that happens at the cornea, the clear dome over the coloured part. The cornea does about 40 of the eye's 60 dioptres. The lens behind it adds the rest, and its special job is to change. The lens is made of living cells laid down in layers, like an onion. To be clear, these cells break down most of their own inner parts and pack themselves with clear proteins. They are never replaced. The cells at the centre of your lens formed before you were born.",
+   "examples": [
+    "Under water the cornea loses almost all its power, because water and the cornea bend light nearly equally. That is why everything blurs when you open your eyes in a pool.",
+    "Swimming goggles put air back in front of the cornea, and sharp sight returns.",
+    "A fish's cornea does little bending, so a fish's lens is almost a perfect ball, the most sharply curved shape there is."
+   ],
+   "perspectives": [],
+   "one_view": "The powers of the cornea and the lens are measured in eye clinics every day.",
+   "art": "A side cutaway of a human eye with the cornea and lens labelled, rays bending strongly at the cornea and a little more at the lens, meeting on the retina.",
+   "context": "This card applies dioptres to the eye and shows that its lens is alive."
+  },
+  {
+   "concept": "The eye focuses by reshaping its lens, and the lens stiffens with age",
+   "status": "defined",
+   "definition": "A ring of muscle round the lens lets it bulge for near things and flatten for far things. The lens grows stiffer through life, so the nearest point of clear sight moves away.",
+   "description": "A glass lens has one focal length for ever. Your eye's lens is soft. For a far tree, the lens is held flat. For a near page, a ring of muscle tightens, the lens bulges, and its power rises. A ten-year-old's lens can add about 12 to 14 dioptres this way. That is enough to focus about 7 or 8 centimetres from the eye. The lens keeps adding layers all through life and slowly stiffens. By about 45 it can add only 3 or 4 dioptres, and by about 60 hardly any. Print held at a comfortable distance then blurs. Plus-powered reading spectacles supply the dioptres the lens can no longer add.",
+   "examples": [
+    "A grown-up who holds a phone at arm's length to read it is moving it out to where the stiffened lens can still focus.",
+    "Hold a finger close and look past it at a far wall, then back at the finger. You can feel the small effort as the muscle tightens."
+   ],
+   "perspectives": [],
+   "one_view": "The loss of focusing range with age has been measured in very many people and happens to nearly everyone.",
+   "art": "Two eyes in cutaway: a child's with a fat bulging lens focused on a near beetle, and an older person's with a flatter lens and reading spectacles in front.",
+   "context": "This card explains how the eye changes focus and why most older people need reading spectacles."
+  },
+  {
+   "concept": "What the numbers on a spectacle prescription mean",
+   "status": "defined",
+   "definition": "A minus number is for an eye that focuses far things in front of the retina. A plus number is for an eye that focuses behind it. The number is the power in dioptres of the lens that moves the focus onto the retina.",
+   "description": "The retina is the layer of light-sensing cells at the back of the eye. In a short-sighted eye the eyeball is a little too long for its lenses, so far things come to a focus in front of the retina and look blurred. A spreading lens with a minus power moves the focus back. The number tells you how far the eye can see clearly without help. Divide 1 by the number to get metres. An eye that needs -2.00 sees clearly out to half a metre. An eye that needs -4.00 sees clearly to 25 centimetres. A long-sighted eye is a little too short, and gets a plus lens. Earlier lessons explained short and long sight with drawings.",
+   "examples": [
+    "A person with -3.00 spectacles who takes them off can read a book easily at 30 centimetres and cannot read a shop sign across the road.",
+    "Spectacle makers grind lenses in steps of a quarter of a dioptre.",
+    "A contact lens does the same job while resting on the cornea."
+   ],
+   "perspectives": [],
+   "one_view": "The meaning of the numbers is a convention used by eye-care workers everywhere.",
+   "art": "A prescription slip reading -2.00, beside an eye in cutaway with the focus falling short of the retina, and the same eye with a thin-centred lens moving the focus onto the retina.",
+   "context": "This card lets a family read a spectacle prescription and know what it says about an eye."
+  },
+  {
+   "concept": "Why are more children becoming short-sighted? Scientists are still working it out",
+   "status": "debated",
+   "definition": "Short sight has become much more common among children in many countries within a few decades. Daylight, close work and inheritance all seem to play a part, and scientists disagree about how much each matters.",
+   "description": "In several cities of East Asia, most young people finishing school are now short-sighted. Two generations ago few were. Numbers are rising in Indian cities too. Genes cannot change that fast, so something in how children live must matter. In 2008 the Australian researcher Kathryn Rose and her team reported that children who spent more hours outdoors were less likely to become short-sighted, whatever their amount of reading. In a trial reported in 2015 in Guangzhou, China, some schools added a 40 minute outdoor class each day. After three years, fewer of those children had become short-sighted. Why daylight helps is not settled. Spectacles correct short sight fully, and wearing them does no harm.",
+   "examples": [
+    "Light outdoors on a cloudy day is still many times brighter than light in a well-lit room.",
+    "Some schools in Taiwan now send every child outside at break time, and the rise in short sight there has slowed."
+   ],
+   "perspectives": [
+    {
+     "who": "Kathryn Rose, Ian Morgan and other researchers who study children's eyes in Australia and East Asia",
+     "explanation": "Bright daylight is the main protection. The leading idea is that bright light makes the retina release a chemical signal that slows the eyeball's lengthening. Tests on chicks and monkeys support this, and the outdoor school trials fit."
+    },
+    {
+     "who": "Researchers who stress close work",
+     "explanation": "Long hours of reading and screens held near the face push the growing eye to lengthen. Children who do more close work are more often short-sighted in many studies, though the link is weaker than the link with time outdoors."
+    },
+    {
+     "who": "Researchers who study inheritance",
+     "explanation": "Children of short-sighted parents are more likely to be short-sighted, and many genes with small effects have been found. Genes may set how strongly an eye responds to the way a child lives."
+    }
+   ],
+   "art": "Two school scenes side by side: children reading indoors under a tube light, and children playing in a bright shaded courtyard, with a small sun-brightness scale beside each.",
+   "context": "This card gives a live question about children's eyes, with what is known and what is not."
+  },
+  {
+   "concept": "A clouded lens can be replaced: from Sushruta's needle to a plastic lens",
+   "status": "defined",
+   "definition": "A cataract is a clouding of the eye's lens, common in old age. Surgeons remove the cloudy lens and put a clear plastic lens of the right power in its place.",
+   "description": "The proteins in the eye's lens are never replaced, and over many decades they can clump and turn the lens cloudy. The Sushruta Samhita, an old Indian text on surgery, describes an operation in which the surgeon uses a fine needle to push the clouded lens out of the path of light. Light could enter again, though without a lens the sight stayed blurred. In 1949 the English surgeon Harold Ridley placed the first plastic lens inside an eye. In 1976 Dr Govindappa Venkataswamy started the Aravind eye hospital in Madurai with 11 beds. Its sister workshop, Aurolab, began making plastic eye lenses in 1992 at a small part of the earlier price. Millions of people have had their sight restored there.",
+   "examples": [
+    "The surgeon measures the eye's length and the cornea's curve, then works out the power of the new lens in dioptres, often about +20.",
+    "A plastic lens cannot change shape, so many people need reading spectacles afterwards."
+   ],
+   "perspectives": [],
+   "one_view": "Cataract surgery with a plastic lens is one of the most common and best-tested operations in the world.",
+   "art": "A cloudy eye lens beside a small clear plastic lens with two curved holding arms, and a hospital in Madurai drawn small behind.",
+   "context": "This card shows lens science restoring sight, with India's part in it across many centuries."
+  },
+  {
+   "concept": "Moken children learned to see clearly under water with their own eyes",
+   "status": "defined",
+   "definition": "Under water a human eye loses most of its focusing power. Children of the Moken people were found to see about twice as sharply under water as other children, by squeezing the lens harder and narrowing the pupil.",
+   "description": "The Moken are sea-going people of the islands off Thailand and Myanmar. Their children dive without goggles to gather shellfish from the sea floor. In 2003 the Swedish scientist Anna Gislen tested them. Under water they could tell apart patterns about twice as fine as visiting European children could. She found two causes. They narrowed the pupil, the dark opening of the eye, as far as it would go. A narrow opening sharpens a blurred picture. And they bulged the lens to its limit. Later she trained Swedish children in a pool, and within a month they could do it too. So this is a skill of the eye that any child can learn.",
+   "examples": [
+    "A pinhole in a card held close to the eye sharpens blurred print in the same way as a narrowed pupil.",
+    "Seals and penguins see well both in air and under water. Seals have a ball-shaped lens for water and narrow the pupil to a slit in air."
+   ],
+   "perspectives": [],
+   "one_view": "Gislen's measurements were repeated, and the two causes were seen directly with cameras under water.",
+   "art": "A child swimming near the sea floor reaching for a shell, with a zoom-in of the eye showing a very small pupil and a strongly bulged lens.",
+   "context": "This card shows that the living lens can be trained, and credits the people who showed it."
+  },
+  {
+   "concept": "A very small lens is a very strong magnifier: Leeuwenhoek's bead and the paper microscope",
+   "status": "defined",
+   "definition": "A smaller ball of glass curves more sharply, so its focal length is shorter and its magnifying power greater. A glass bead about 1 millimetre across can magnify more than 200 times.",
+   "description": "The water bottles showed that a sharper curve gives a shorter focal length. Take that to the limit. In the 1670s Antonie van Leeuwenhoek, a cloth seller in the town of Delft in the Netherlands, made tiny lenses not much bigger than a pinhead and fixed each in a small metal plate. Held almost touching the eye, his best ones magnified about 270 times. Through them he was the first person to see single-celled beings swimming in pond water, and later bacteria from his own teeth. In 2014 Manu Prakash, who grew up in India, and Jim Cybulski designed a microscope folded from paper. It has a tiny glass ball for its lens and costs less than a cup of tea to make.",
+   "examples": [
+    "A lens with a focal length of 1 millimetre magnifies about 250 times, since 25 centimetres divided by 1 millimetre is 250.",
+    "The paper microscope, called a Foldscope, magnifies about 140 times. Many schools and colleges in India have received them."
+   ],
+   "perspectives": [],
+   "one_view": "Leeuwenhoek's surviving lenses have been measured, and the rule that smaller means stronger is the same rule the bottles show.",
+   "art": "A small brass plate with a pinhead lens held close to an eye, beside a folded paper microscope, and a circle showing tiny swimming single-celled beings.",
+   "context": "This card follows the curve rule down to the smallest lenses, which opened up the world of microbes."
+  },
+  {
+   "concept": "Two lenses multiply their magnifications, but a light microscope cannot show detail finer than about 200 nanometres",
+   "status": "defined",
+   "definition": "In a microscope the first lens makes an enlarged picture and the second lens magnifies that picture. Because light is a wave, no lens can separate two points closer together than about half a wavelength of the light.",
+   "description": "Earlier lessons showed that a microscope uses two lenses in a row. Their strengths multiply. A first lens of 40 times with an eyepiece of 10 times gives 400 times. So why not use 1,000 times 1,000? In 1873 the German physicist Ernst Abbe found the reason. Light spreads a little when it passes any opening, so a lens turns each point into a small blur. Two points closer than about 200 nanometres give blurs that merge. A nanometre is one millionth of a millimetre. Magnifying further only makes a bigger blur. Bacteria are a few thousand nanometres long and show clearly. Most viruses are smaller than 200 nanometres and cannot be seen this way.",
+   "examples": [
+    "A red blood cell is about 7,500 nanometres across, easy for a school microscope.",
+    "Electron microscopes use electrons, which have far shorter waves, and can show single viruses.",
+    "In 2014 a Nobel Prize went to three scientists who found ways to get round Abbe's limit by making molecules glow one at a time."
+   ],
+   "perspectives": [],
+   "one_view": "Abbe's limit follows from the wave behaviour of light and is confirmed by every microscope built.",
+   "art": "A ladder of sizes from a hair to a red blood cell to a bacterium to a virus, with a dotted line marked '200 nanometres' between the bacterium and the virus.",
+   "context": "This card shows where magnifying with light stops, and why."
+  },
+  {
+   "concept": "For a telescope, the width of the front lens matters more than the magnification",
+   "status": "defined",
+   "definition": "A telescope's front lens gathers light from a wide area and passes it into the eye. A wider lens gathers more light and shows finer detail.",
+   "description": "In the dark, the pupil of your eye opens to about 7 millimetres. That small circle is all the starlight you can collect. A telescope's front lens is a much wider circle that funnels its light into your pupil. A lens 70 millimetres wide is 10 times wider than your pupil and has 100 times the area, so it gathers about 100 times the light. Stars far too faint for the eye appear. Width also sets the finest detail, by the same wave limit as in a microscope. Magnification is easy to change by swapping the eyepiece. Without enough width it only enlarges a dim blur. A telescope must never be pointed at the Sun.",
+   "examples": [
+    "In 1610 Galileo Galilei, with a lens only a few centimetres wide, saw four moons circling Jupiter.",
+    "Magnification is the focal length of the front lens divided by the focal length of the eyepiece. A front lens of 1,000 millimetres with an eyepiece of 25 millimetres gives 40 times."
+   ],
+   "perspectives": [],
+   "one_view": "Light gathering goes by area, which is simple geometry, and astronomers confirm it nightly.",
+   "art": "A small circle labelled 'your pupil, 7 mm' beside a large circle labelled 'lens, 70 mm' with 100 small circles packed inside it.",
+   "context": "This card corrects a common belief that a telescope is mainly about making things look bigger."
+  },
+  {
+   "concept": "A lens bends each colour by a different amount, which is why the biggest telescopes use mirrors",
+   "status": "defined",
+   "definition": "Glass bends blue light more than red, so a single lens brings each colour to a slightly different focus. The coloured edges this causes are called chromatic aberration.",
+   "description": "Every lens is also a weak prism. Blue light is bent a little more than red, so the blue focus lies nearer the lens. Bright things seen through a plain lens have coloured edges. Isaac Newton decided the fault could not be cured, and in 1668 he built a telescope with a curved mirror in place of the front lens. A mirror reflects all colours alike. In the 1700s the English lens makers Chester Moor Hall and John Dollond did find a cure. They joined two lenses of different kinds of glass, so one cancels the other's colour error. Still, the widest telescope lens ever used is only about 1 metre across. A bigger lens sags under its own weight.",
+   "examples": [
+    "India's largest optical telescope, at Devasthal near Nainital in Uttarakhand, has a mirror 3.6 metres across.",
+    "The Vainu Bappu Telescope at Kavalur in Tamil Nadu has a mirror 2.3 metres across.",
+    "Phone cameras stack five or more tiny plastic lenses, partly to cancel colour errors."
+   ],
+   "perspectives": [],
+   "one_view": "The colour error of lenses and its cures are measured and used by every lens maker.",
+   "art": "A single lens splitting white light so that blue focuses nearer than red, and below it a curved mirror bringing all colours to one point.",
+   "context": "This card shows a built-in fault of lenses and how engineers worked round it."
+  },
+  {
+   "concept": "Light bends because the bent path is the quickest one",
+   "status": "defined",
+   "definition": "Light travelling from one point to another through two materials follows the path that takes the least time. This is called Fermat's principle.",
+   "description": "A lifeguard on a beach sees a swimmer in trouble out to one side. She runs faster than she swims. The straight line is the shortest path and not the quickest. She does better to run farther along the sand and swim a shorter stretch. Light does the same. It travels faster in air than in water, and the bent path it takes is the one that gets it there soonest. The French mathematician Pierre de Fermat proposed this in 1662, and it gives the exact rule of bending. A lens is shaped so that every path from an object to its picture takes the same time. Why light should follow a least-time rule at all is a deeper question.",
+   "examples": [
+    "In 2013 Jan Oettler and his team in Germany let ants walk to food across a smooth surface and a rough one. The ants' trails bent at the border, close to the quickest path and away from the shortest.",
+    "An earlier lesson showed that mass bends the path of light in space. There too, light follows the path that takes the least time."
+   ],
+   "perspectives": [
+    {
+     "who": "Isaac Newton, in Opticks, 1704",
+     "explanation": "Light is made of particles that are pulled into the water and so speed up. This also gives the right angle of bending. It predicts that light is faster in water than in air."
+    },
+    {
+     "who": "Pierre de Fermat in 1662, and Christiaan Huygens with his wave picture",
+     "explanation": "Light is slower in water. In 1850 Leon Foucault in Paris measured it and found light slower in water, which decided against Newton on this point."
+    },
+    {
+     "who": "Richard Feynman, in his 1985 book on light",
+     "explanation": "Light does not pick a path in advance. In the sums of quantum physics every path counts, and the paths far from the quickest one cancel out. On this view least time is what is left over after the cancelling."
+    }
+   ],
+   "art": "A beach with a lifeguard's bent path across sand and water to a swimmer, and beside it a light ray bending at a water surface in the same shape.",
+   "context": "This card gives a deeper reason for bending, and a debate that a measurement settled."
+  },
+  {
+   "concept": "Cold air near the ground bends light downward, lifting far things into view",
+   "status": "defined",
+   "definition": "A superior mirage forms when cold, dense air lies under warmer air. Light curves downward along the Earth's surface, so things beyond the horizon appear above it.",
+   "description": "An earlier lesson explained the shimmering 'water' on a hot road, where hot air near the ground bends light upward. The opposite also happens. Over a cold sea or icy ground, the air near the surface is colder and denser than the air above. Light travels a little slower in the dense air, so rays curve downward, following the curve of the Earth. A ship that is hidden below the horizon can then be seen, sometimes floating in the sky or stretched into towers. In January 1597 a Dutch crew wintering on the Arctic island of Novaya Zemlya saw the Sun rise about two weeks before the date it should have returned. The light is real and a camera records it.",
+   "examples": [
+    "Sailors in the Strait of Messina in Italy named such towers in the sky Fata Morgana.",
+    "Sanskrit writers used the word gandharva-nagara, 'city of the sky beings', for a city seen in the sky.",
+    "On calm, cold mornings a far shore across a lake can look lifted and stretched."
+   ],
+   "perspectives": [],
+   "one_view": "Superior mirages have been photographed and match sums done with measured air temperatures.",
+   "art": "A cold sea with a ship below the horizon, curved rays bending down over the horizon to a watcher on shore, and the ship's image drawn floating in the sky.",
+   "context": "This card adds the second kind of mirage, in which the air acts as a lens that lifts far things."
+  },
+  {
+   "concept": "Is a mirage a mistake of the eye or of the judgement? Indian thinkers disagreed",
+   "status": "debated",
+   "definition": "In a mirage the eye receives real light that has travelled a bent path. Whether the error lies in the seeing or in the conclusion drawn from it is a question philosophers have argued over.",
+   "description": "The Sanskrit word for a mirage is mriga-trishna, 'the deer's thirst'. It comes from the picture of a deer running towards water that is never there. Indian philosophers used the mirage for more than a thousand years as a test case for a hard question. When we are wrong about what we see, what exactly went wrong? Today we can add what science has found. The light from a mirage is real. It comes from the sky and has been bent by hot air. The eye reports it faithfully, and a camera agrees with the eye. The step from 'bright shimmering patch' to 'water' is made afterwards.",
+   "examples": [
+    "A person who knows about mirages still sees the shimmer. Knowing changes the conclusion and leaves the seeing as it was.",
+    "The 'broken' pencil in a glass of water is the same kind of case."
+   ],
+   "perspectives": [
+    {
+     "who": "Philosophers of the Nyaya school",
+     "explanation": "The eye meets something real: the Sun's rays shimmering over hot ground. The mistake is in taking this real thing to be another real thing, water, which the person remembers from elsewhere. Seeing is sound, and judgement slipped."
+    },
+    {
+     "who": "Teachers of Advaita Vedanta, such as Shankara, about the 8th century CE",
+     "explanation": "The mirage water appears, is taken as real, and is later cancelled by better knowledge. It can be called neither real nor wholly unreal. They used it to ask whether the everyday world might stand to a deeper reality as the mirage stands to the sand."
+    },
+    {
+     "who": "Scientists who study seeing today",
+     "explanation": "The brain always goes beyond the light it receives and makes its best guess about what is out there. A mirage shows that guessing at work, in a case where the usual guess fails."
+    }
+   ],
+   "art": "A deer on hot sand looking towards a shimmering patch, with a dotted ray curving from the sky down near the ground and up to the deer's eye.",
+   "context": "This card shows how a mirage was used in India to ask how we know anything by seeing."
+  },
+  {
+   "concept": "A single bacterium can be a lens",
+   "status": "defined",
+   "definition": "The round, clear body of some light-using bacteria gathers light to a bright spot on the far side of the cell. The bacterium uses that spot to sense where the light is coming from.",
+   "description": "Lenses are older than eyes. Synechocystis are round, blue-green bacteria who live in fresh water and make food from light. Each one is about 3 thousandths of a millimetre across. In 2016 Nils Schuergers, Conrad Mullineaux, Annegret Wilde and their team showed that the whole cell works as a ball lens. Light coming from one side is gathered into a bright spot just inside the opposite wall. The bacterium senses the spot and moves away from it, which carries them towards the light. So a being of one cell gathers light with their own body and acts on what they sense. What this is like for the bacterium, nobody can say.",
+   "examples": [
+    "Many leaves have a clear, bulging top layer of cells. These act as small lenses that gather light onto the green layers below.",
+    "A dewdrop on a leaf is a ball lens too. It was probably the first magnifier any person looked through."
+   ],
+   "perspectives": [
+    {
+     "who": "The team that made the discovery",
+     "explanation": "The cell is the smallest and oldest kind of camera eye known. It forms a rough picture of its surroundings on its own inner wall."
+    },
+    {
+     "who": "Other biologists",
+     "explanation": "Calling it an eye goes too far, since nothing shows that the bacterium uses a picture. It needs only to tell the bright side from the dark side. Both groups agree on what the cell does."
+    }
+   ],
+   "art": "A round green bacterium with parallel rays entering one side and meeting at a bright spot on the opposite inner wall, and an arrow showing the bacterium moving towards the light.",
+   "context": "This card shows that gathering light with a curved body is something living beings did long before eyes or glass."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The centre of the eye's lens is as old as the person, and can be used to tell the year of birth.",
+   "evidence": "In 2008 Niels Lynnerup and his team in Denmark measured a form of carbon in lens proteins that had risen in the air after bomb tests in the 1950s and 1960s. The amount in a lens matched the year the person was born, showing the proteins had never been replaced."
+  },
+  {
+   "text": "A healthy human eye can separate two lines about 1 millimetre apart from about 3 metres away.",
+   "evidence": "This limit is the basis of the letter chart used in eye tests. It matches the spacing of the light-sensing cells at the centre of the retina and the spreading of light at the pupil."
+  },
+  {
+   "text": "Some extinct sea animals called trilobites had eye lenses made of the mineral calcite.",
+   "evidence": "Fossil trilobite eyes, hundreds of millions of years old, still hold their clear calcite lenses. Euan Clarkson and Riccardo Levi-Setti showed in 1975 that some were shaped to correct the blurring that a simple thick lens causes."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Too little daylight, more than too much reading, is the main reason short sight is rising among children.",
+   "who": "Kathryn Rose, Ian Morgan, He Mingguang and other researchers",
+   "for": "Children who spend more time outdoors become short-sighted less often, even if they read a lot. School trials that added outdoor time lowered the number of new cases.",
+   "against": "Other researchers point out that outdoor time and close work are hard to separate, and that the trials' effects were modest. Inheritance also matters. The way daylight protects is not yet proved in people.",
+   "status": "debated",
+   "context": "The evidence for daylight is growing and the full cause is not agreed."
+  },
+  {
+   "claim": "People made and used lenses nearly 3,000 years ago.",
+   "who": "Some historians, about the Nimrud lens, a polished piece of rock crystal from Assyria of about 750 BCE, now in the British Museum",
+   "for": "The piece is oval, slightly bulging, and does gather light to a rough focus about 12 centimetres away. Very fine carving from that time suggests craftspeople may have used magnifiers.",
+   "against": "Its surface is uneven and its focus poor. Many historians think it was a decoration set into furniture, and that any magnifying was an accident.",
+   "status": "debated",
+   "context": "A thing that can act as a lens today was not necessarily made to be one."
+  },
+  {
+   "claim": "European painters from about the 1420s secretly used lenses and curved mirrors to trace their pictures.",
+   "who": "The painter David Hockney and the physicist Charles Falco, in 2001",
+   "for": "Some paintings show sudden lifelike detail and small errors of focus and perspective that a lens would cause.",
+   "against": "Art historians answer that no workshop record mentions such tools, that lenses of the time were poor, and that skilled drawing explains the paintings.",
+   "status": "minority",
+   "context": "An argument in which a physicist and historians read the same evidence differently."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The ink dots in the photograph were always there. Before you used the drop, were they part of what you saw?",
+   "kind": "deep",
+   "hint": "Think about what 'see' means: light reaching your eye, or you being able to tell things apart."
+  },
+  {
+   "q": "A microscope stops at about 200 nanometres and the eye stops far sooner. Is there a smallest thing, or only a smallest thing we can see?",
+   "kind": "deep",
+   "hint": "List the tools that reach below the light microscope's limit, and ask what limits each of them."
+  },
+  {
+   "q": "The cells at the centre of your eye's lens have been with you since before you were born. Most other cells in your body have been replaced. Which of these is 'you'?",
+   "kind": "big",
+   "hint": "Think about a river, a school and a family, where the members change and the name stays."
+  },
+  {
+   "q": "Light takes the quickest path. Ants take nearly the quickest path. Is the same thing going on in both?",
+   "kind": "deep",
+   "hint": "Ask how an ant trail gets shorter over time, and whether a ray of light has 'over time'."
+  },
+  {
+   "q": "A bacterium gathers light with their own body and moves towards it. Where would you draw the line between that and seeing?",
+   "kind": "big",
+   "hint": "Try to write down what seeing needs. Then check your list against a person asleep, a camera and the bacterium."
+  },
+  {
+   "q": "Spectacles, plastic eye lenses and cheap microscopes change what a person can see. Who should have them?",
+   "kind": "big",
+   "hint": "Think about what Aravind and the paper microscope were built to do, and why price mattered."
+  },
+  {
+   "q": "Moken children see clearly under water and most others do not. Is that because their eyes are different, or because their days are?",
+   "kind": "big",
+   "hint": "Remember what happened when children from another country practised for a month."
+  },
+  {
+   "q": "A camera records the mirage exactly as you see it. So is the mirage an illusion?",
+   "kind": "deep",
+   "hint": "Separate three things: the light, the picture in the eye, and the word 'water'."
+  },
+  {
+   "q": "Every lens that was ever made showed something nobody had expected. What does that suggest about what we are missing now?",
+   "kind": "big",
+   "hint": "Think of Leeuwenhoek's pond water and Galileo's moons. Then think of what limits today's instruments."
+  }
+ ],
+ "story": {
+  "title": "The Kolam at Three Distances",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Madurai, Tamil Nadu. The people are imagined. What is real: a short-sighted eye sees near things clearly and far things blurred, a plastic lens put in after cataract surgery cannot change focus, and a folded paper microscope shows the grains in rice flour. What an ant sees of a kolam is not known to anyone.",
+  "text": [
+   "For two years Valliammai paati had not drawn the kolam. The lenses in her eyes had clouded, and the dots swam in a white mist. Then, in the month of Margazhi, the doctors at the eye hospital took out one cloudy lens and slipped a clear plastic one in its place. A week later she was up before sunrise with her tin of rice flour.",
+   "Poongodi, who was nine and lived across the lane, came to watch. She had got her first spectacles that same month. Minus two, the slip said. She kept taking them off to see what the world did.",
+   "Paati stood at the doorstep with her new eye and looked down the lane. 'I can count the tiles on Selvi's roof,' she said. 'I can see the crow on the transformer. I can see the crow's eye.' She laughed out loud.",
+   "Then she bent to lay the first dot, and stopped. She held the pinch of flour over the wet ground and frowned.",
+   "'What is it, paati?'",
+   "'The far things are sharp as a new blade. But my own hand is a blur. The doctor said this would be so. The new lens is hard. It cannot swell for near things as a young lens does.' She felt in her blouse for a pair of reading spectacles and put them on. 'Now. Now I have my hand back. And I have lost the crow.'",
+   "Poongodi took off her own spectacles and crouched by the wet ground. The far end of the lane melted into soft colours. But the ground in front of her was perfectly clear, clearer than it ever was with the spectacles on. She could see each grain of flour in paati's dots, and the tiny dark gaps between the grains.",
+   "'Paati, without my glasses I am the opposite of you. I can see the grains. I cannot see Selvi aunty's roof at all.'",
+   "'Then between us we have the whole lane,' said paati, and went on drawing. Loops ran round the dots, crossing and returning, until a lotus of eight petals lay on the ground.",
+   "Akila, a college student from the corner house, stopped her cycle to admire it. A flat thing made of printed card hung from a string round her neck.",
+   "'What is that?' asked Poongodi.",
+   "'A microscope. Folded from paper. The lens is a glass ball smaller than a mustard seed.' Akila pressed a strip of sticky tape on a spilt dot, slid the tape into the card, and held it to Poongodi's eye, facing the bright sky away from the Sun.",
+   "Poongodi gasped. The white dust was a heap of clear stones, each with flat faces and sharp corners, like sugar crystals but smaller than anything she had ever seen.",
+   "'Starch grains from the rice,' said Akila. 'Every dot of that kolam is thousands of them.'",
+   "'So that is what the kolam really is,' said Poongodi.",
+   "'Is it?' said paati, not looking up. 'Go and stand on Selvi's terrace and look down. You will see a lotus. You will not see one grain. Which is the kolam, kanna? The lotus or the stones?'",
+   "Poongodi looked at the ground. A line of small black ants had found the far petal and were carrying the flour away, grain by grain. Paati always said a kolam was drawn partly to feed them.",
+   "'And for them?' she said. 'They are standing on it. They cannot see the lotus. Maybe they cannot see it as white. For them it is breakfast.'",
+   "'Nobody knows what an ant sees,' said Akila. 'Their eyes are built differently from ours. Hundreds of tiny lenses, each looking one way.'",
+   "Poongodi put her spectacles back on. The grains vanished into smooth white lines, and Selvi aunty's roof came back, tile by tile. Paati took her reading spectacles off, and the crow came back for her.",
+   "'Every eye has one distance where things are sharp,' said Poongodi slowly. 'Mine is near. Paati's is far. Akila akka's paper one is nearer than near. A lens does not give you more world. It only moves your sharp place.'",
+   "'Then who sees the whole kolam?' asked Akila.",
+   "Nobody answered. The ants went on with their work, and the Sun came up over the transformer, and the three of them stood round the lotus, each seeing a different one."
+  ],
+  "epiphany": "Every eye and every lens has one distance at which the world is sharp. A lens moves that sharp place nearer or farther, and no single eye holds every distance at once.",
+  "ask": [
+   "Paati asked which is the kolam, the lotus or the stones. What would you answer?",
+   "Poongodi said a lens only moves your sharp place. Do you agree, or does a lens give you something more?",
+   "If nobody sees the whole kolam, is there a whole kolam?"
+  ],
+  "art": [
+   "An old woman at a doorstep at dawn holding a pinch of rice flour, looking down a lane with a crow on a transformer in the distance.",
+   "A girl crouching with her spectacles in her hand, the near ground drawn sharp with visible grains and the far lane drawn as soft blurs.",
+   "A lotus kolam seen from above with a line of ants carrying grains from one petal, and a zoom-in circle showing angular starch grains."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For about 1,400 years, doctors and scholars held that the clear lens in the middle of the eye was the part that sees. The Greek doctor Galen taught this in the 2nd century CE. It was believable. The lens sits at the centre and is as clear as crystal. Ibn al-Haytham, in Cairo about 1021 CE, showed that sight comes from light entering the eye, and he too took the lens to be the sensing part. In 1583 the Swiss doctor Felix Platter argued that the lens only gathers light, and that the retina behind it does the sensing. In 1604 Johannes Kepler worked out the rays and concluded that the lens must throw an upside-down picture onto the retina. Many could not accept that we see with an upside-down picture. Then Christoph Scheiner, about 1619, cut a small window in the back of an animal's eye and saw the little upside-down picture there. The lens was a lens after all, as plain as a glass bead.",
+  "who": "Galen, Ibn al-Haytham, Felix Platter, Johannes Kepler, Christoph Scheiner",
+  "when": "2nd century CE to about 1619",
+  "wrong_idea": "The lens of the eye is the part that senses light. It was believable because the lens is at the centre of the eye and looks like the most special part."
+ },
+ "roots": {
+  "context": "You have found the rule of the curve and followed lenses down to the limits of seeing. Now we ask what the edge of sight tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Water Lens test, a small drop of water showed the ink dots that a printed photograph is made of. The dots were on the paper before the drop. The drop added nothing to the paper. It spread the paper's light over more of the light-sensing cells in your eye. So 'too small to see' is a fact about an eye and its lens. Each stronger lens has shown detail, and living beings, that were present before anyone could look.",
+   "habit": "We treat what we can see as the whole of what is there, and call the rest 'nothing' or 'empty'. The edge of our sight feels like the edge of the world. The drop moves that edge with one bead of water.",
+   "evidence": "Seen through a small water drop, the smooth grey of a newspaper photograph became separate ink dots. A smaller, rounder drop showed them larger than a wide, flat drop did."
+  },
+  "three": {
+   "who_am_i": "Your lens was laid down before you were born and has been with you every day since. Your clear world runs from about a hand's width to the horizon, and from about a hair's width upward. Knowing where your own seeing stops is part of knowing yourself.",
+   "what_is_life": "A single bacterium gathers light with their round body. A fish, a Moken child and a grandmother with a plastic lens each bend light in a way that fits how they live. Life took up lenses long before people ground glass, and most of the living world is smaller than our eyes can show.",
+   "what_is_this_world": "The world does not thin out where our sight ends. A drop of pond water holds crowds of living beings. A patch of black sky the size of a mustard seed holds galaxies. Each better lens has found more, and no lens so far has found an edge."
+  },
+  "thread": "A lens shows nothing new. It rearranges light that was arriving all along, so that an eye can sort it. That means the dots, the microbes and the moons of Jupiter were part of your surroundings before any lens was made. What we call 'the world' in daily life is the slice that human eyes can separate. The rest is as real and as near. Consciousness is the ground in which the seen and the unseen arise alike, and the line between them is drawn by an eye. Many scientists would say only that instruments extend our senses, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Chandogya Upanishad 6.12",
+    "teaching": "Uddalaka asks his son Shvetaketu to break open a fruit of the banyan tree, and then to break one of the tiny seeds inside. 'What do you see?' 'Nothing, sir.' The father says that from this fine part which the son cannot see, the great banyan grows.",
+    "link": "The teacher points to something real at a size the eye cannot reach. The lesson's lenses make the same point in a small way: inside a banyan seed a microscope shows living cells, where the bare eye reports nothing."
+   },
+   {
+    "source": "Zhuangzi, chapter 17, 'Autumn Floods', about the 4th century BCE",
+    "teaching": "You cannot speak of the sea to a frog who lives in a well, because the frog is bounded by the well. You cannot speak of ice to an insect who lives only one summer, because the insect is bounded by the season.",
+    "link": "The Chinese text says that each being's world is limited by where and how they live. The lesson found a limit of the same kind in every eye: a nearest distance, a finest detail, a faintest light."
+   },
+   {
+    "source": "William Blake, 'Auguries of Innocence', written about 1803",
+    "teaching": "To see a world in a grain of sand, and a heaven in a wild flower.",
+    "link": "The English poet meant an act of imagination. The story's grain of rice flour, seen through a paper microscope, makes his line true in a plain sense as well."
+   }
+  ],
+  "science": [
+   {
+    "text": "Most living beings on Earth, counted one by one, are too small to see without a lens.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether there is a smallest size below which the idea of 'detail' stops making sense is not known. Physics has a guess, called the Planck length, and no way yet to test it.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalist scientists, and the Charvaka school of ancient India, which trusted only what the senses show",
+   "view": "A lens is a tool that extends the senses, and what it shows is more matter arranged in more ways. That there is always more to find is a fact about how large and detailed the material world is. Nothing in it calls for a ground of consciousness."
+  },
+  "practice": {
+   "title": "Finding your sharp place",
+   "mins": 3,
+   "say": "Hold one finger up at arm's length and look at the lines on its tip. Breathe slowly. Bring the finger towards your nose, as slowly as you can, keeping the lines sharp. Notice the small effort in your eye. Stop at the exact place where the lines begin to blur. That is the near edge of your clear world today. Hold the finger there for three breaths. Now look past it at the farthest thing you can see, and feel your eye let go.",
+   "kid": "Look at the lines on your fingertip at arm's length. Slowly bring your finger closer. Stop where the lines start to blur. Breathe three times. Then look at the farthest thing you can see and feel your eye relax."
+  },
+  "ask": [
+   "What is around you right now that is too small, too far or too faint for your eyes?",
+   "If a better lens always shows more, what does that say about what we call 'empty'?",
+   "Your lens was made before you were born. What else about you is that old?"
+  ],
+  "art": "A child holding a fingertip close to one eye, with small circles opening out from the fingertip showing skin ridges, then cells, then smaller dots."
+ },
+ "open_questions": [
+  {
+   "q": "Why is short sight rising so quickly among children?",
+   "why_open": "Daylight, close work and inheritance are each supported by evidence. How they combine, and exactly how bright light affects the growing eye, is still being studied."
+  },
+  {
+   "q": "Why does light follow the path of least time?",
+   "why_open": "Fermat's rule gives the right answers, and quantum physics explains it as the result of all other paths cancelling. Why nature should be built so that this happens is not known."
+  },
+  {
+   "q": "What does a bacterium who uses their body as a lens experience?",
+   "why_open": "Scientists can track where the cell gathers light and which way they move. No method is agreed for finding out whether there is any experience, or what it would be."
+  },
+  {
+   "q": "Is there a smallest size?",
+   "why_open": "Light microscopes stop at about 200 nanometres and other tools reach far smaller. Some theories say space itself has a smallest grain, and no experiment can yet reach that scale."
+  },
+  {
+   "q": "How do the lens cells of the eye stay clear and alive for a whole lifetime without being replaced?",
+   "why_open": "The cells have dismantled most of their own machinery, yet they last for decades. Researchers are still finding out how they are fed and protected, and why this fails in a cataract."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "The founder's principles for every lesson: oneness reached by the child's own thinking, many views, India first, living beings never 'it', and saying plainly where science runs out."
+  ],
+  "science": [
+   "Kathryn Rose and others, 'Outdoor activity reduces the prevalence of myopia in children', Ophthalmology (2008).",
+   "Mingguang He and others, 'Effect of time spent outdoors at school on the development of myopia among children in China', JAMA (2015).",
+   "Brien Holden and others, 'Global prevalence of myopia and high myopia and temporal trends from 2000 through 2050', Ophthalmology (2016).",
+   "Anna Gislen and others, 'Superior underwater vision in a human population of sea gypsies', Current Biology (2003), and the 2006 training study.",
+   "Sushruta Samhita, Uttara Tantra, on the operation for cataract.",
+   "Aravind Eye Care System and Aurolab, Madurai: published histories.",
+   "Clifford Dobell, Antony van Leeuwenhoek and his 'Little Animals' (1932).",
+   "James Cybulski, James Clements and Manu Prakash, 'Foldscope: origami-based paper microscope', PLoS ONE (2014).",
+   "Ernst Abbe's 1873 paper on the limits of the microscope.",
+   "Jan Oettler and others, 'Fermat's principle of least time predicts refraction of ant trails at substrate borders', PLoS ONE (2013).",
+   "Nils Schuergers and others, 'Cyanobacteria use micro-optics to sense light direction', eLife (2016).",
+   "Niels Lynnerup and others, 'Radiocarbon dating of the human eye lens crystallines reveal proteins without carbon turnover throughout life', PLoS ONE (2008).",
+   "Euan Clarkson and Riccardo Levi-Setti, 'Trilobite eyes and the optics of Des Cartes and Huygens', Nature (1975).",
+   "Johannes Kepler, Ad Vitellionem Paralipomena (1604).",
+   "Gerrit de Veer's account of the 1596 to 1597 voyage to Novaya Zemlya."
+  ]
+ },
+ "playtest": {
+  "note": "Written on paper only, not yet tried by a family. Use a battery torch or phone torch and plastic bottles, never glass. Never look at the Sun through any lens, bottle or drop, and do not leave a lens or a round bottle of water in direct sunlight, because it can gather the light into a hot spot. Empty the bottles when the test is done. Earlier refraction lessons already teach why light bends, the rule of the bend, the broken pencil, hot-road mirages, the Sun seen after sunset, short and long sight in drawings, two-lens telescopes and microscopes, archerfish and gravity's bending of light. This lesson points to them in a line and adds the numbers, the limits and the living lens. The card on short sight is written without blame or fear, and later parts must keep it so. No quiz item, joke or game should aim at a person who wears spectacles.",
+  "main_investigation": "The Water Lens Rule Test. In a dim room, stand a torch 3 metres or more away at table height. Fill three clear, smooth, round plastic bottles or jars of different widths with water, for example about 6, 8 and 10 centimetres wide. The child measures each width and predicts which will bring the light to a line nearest to itself. For each bottle, the child holds a white card just behind it and moves the card slowly back until the bright upright line is thinnest, then measures from the bottle's surface to the card. Three tries for each bottle. The child then looks for a pattern between width and distance, and uses it to predict the distance for a fourth container before testing it. The child does not know beforehand whether a fatter bottle focuses nearer or farther. Expected: the line forms at roughly a third to a half of the bottle's width behind it, nearer for the narrow bottle. Second part: put a large and a small drop of water on a clear plastic sheet held about a centimetre above a newspaper photograph and compare how big the ink dots look. The smaller, rounder drop magnifies more. Backup if the line is too fuzzy to judge: stick two strips of dark tape on the bottle, leaving a clear gap about 2 centimetres wide facing the torch, so that only the middle of the lens is used.",
+  "verify": [
+   "The Water Lens Rule Test: real focus distances for common Indian water bottles and jars, and whether 'a third to a half of the width' holds. Ribbed bottles will not work, so the test needs smooth-sided ones.",
+   "Water drop on a plastic sheet really shows newspaper photo dots, and the small drop magnifies more.",
+   "Dioptre proposed by Ferdinand Monoyer in 1872.",
+   "Eye: about 60 dioptres in all, cornea about 40. Lens cells never replaced, centre formed before birth.",
+   "Focusing range: about 12 to 14 dioptres at age ten (near point about 7 to 8 centimetres), 3 to 4 at about 45, hardly any by about 60. Grown-up near point of about 25 centimetres at about 40.",
+   "Short sight: Rose 2008, the Guangzhou trial reported in 2015 with 40 minutes outdoors, Taiwan's outdoor break policy, and the statement that numbers are rising in Indian cities.",
+   "Sushruta Samhita's cataract operation as described. Harold Ridley 1949. Aravind founded 1976 in Madurai with 11 beds. Aurolab from 1992. A typical replacement lens of about +20 dioptres.",
+   "Gislen 2003 and the later training study: twice as sharp, pupil narrowing, about a month of practice. How seals see in air and water.",
+   "Leeuwenhoek: lenses magnifying up to about 270 times, the 1670s, pond-water beings and bacteria from teeth. Foldscope 2014, about 140 times, its cost, and its use in Indian schools and colleges.",
+   "Abbe 1873 and the limit of about 200 nanometres. Sizes of a red blood cell, bacteria and viruses. The 2014 Nobel Prize.",
+   "Pupil about 7 millimetres in the dark. Galileo's 1610 sighting of Jupiter's moons.",
+   "Newton's mirror telescope 1668. Chester Moor Hall and John Dollond. Widest telescope lens about 1 metre. Devasthal 3.6 metres and Vainu Bappu 2.3 metres.",
+   "Fermat 1662. Foucault 1850. Oettler's 2013 ant study. Feynman's account of least time.",
+   "Novaya Zemlya, January 1597, the Sun seen about two weeks early. Fata Morgana. The Sanskrit words mriga-trishna and gandharva-nagara and their meanings.",
+   "The Nyaya and Advaita accounts of the mirage as worded here. No verse is cited.",
+   "Schuergers 2016: cell size of about 3 thousandths of a millimetre, the focused spot, and movement away from the spot. Leaf surface cells acting as lenses.",
+   "Lynnerup 2008. Clarkson and Levi-Setti 1975. The Nimrud lens: date, focus of about 12 centimetres, and the British Museum. Hockney and Falco 2001.",
+   "Galen, Ibn al-Haytham, Platter 1583, Kepler 1604, Scheiner about 1619.",
+   "Chandogya Upanishad 6.12. Zhuangzi chapter 17. Blake's 'Auguries of Innocence', written about 1803.",
+   "Story: rice starch grains look angular under a paper microscope. A standard plastic lens after cataract surgery gives clear far sight and needs reading spectacles for near."
+  ],
+  "flashcard_words": [
+   "refraction",
+   "lens",
+   "curve",
+   "focus",
+   "focal length",
+   "dioptre",
+   "power of a lens",
+   "magnifier",
+   "magnification",
+   "cornea",
+   "pupil",
+   "retina",
+   "protein",
+   "cell",
+   "short sight",
+   "long sight",
+   "prescription",
+   "cataract",
+   "microscope",
+   "bacteria",
+   "virus",
+   "nanometre",
+   "wavelength",
+   "telescope",
+   "eyepiece",
+   "chromatic aberration",
+   "mirror telescope",
+   "Fermat's principle",
+   "mirage",
+   "horizon",
+   "starch grain"
+  ]
+ }
+}
