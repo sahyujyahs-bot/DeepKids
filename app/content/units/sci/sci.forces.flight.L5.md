@@ -547,7 +547,7 @@ Dhanya looked back at the runway. The big silver plane was now a small dot in th
    Options: To handle the fast air near the speed of sound / To look better / To carry more passengers  
    **Answer:** To handle the fast air near the speed of sound. *Why:* Near the speed of sound, air flowing over a straight wing can form a shock wave. A swept wing delays this.
 5. (order) Put these in order of glide ratio, from the smallest to the biggest.  
-   **Answer:** ['A paper dart', 'A house sparrow', 'An airliner', 'A sailplane']. *Why:* A paper dart has about 4. An airliner about 17. A sailplane can have 40 or more.
+   **Answer:** ['A paper dart', 'An airliner', 'A wandering albatross', 'A sailplane']. *Why:* A paper dart has about 4, an airliner about 17 and an albatross about 20. A good sailplane can have 40 or more.
 6. (match) Match each thing with its job.  
    **Answer:** Flap → Makes the wing larger and with more curve for slow flight; Winglet → Cuts the swirl of air at a wing tip; Propeller → Pushes air backward; Camber → A gentle curve along a wing. *Why:* Each part changes how air flows over a wing.
 7. (sort) Sort each by whether it is held up mainly by wings or by upthrust.  

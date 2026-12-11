@@ -2139,11 +2139,11 @@
      "p": "Put these in order of glide ratio, from the smallest to the biggest.",
      "a": [
       "A paper dart",
-      "A house sparrow",
       "An airliner",
+      "A wandering albatross",
       "A sailplane"
      ],
-     "why": "A paper dart has about 4. An airliner about 17. A sailplane can have 40 or more.",
+     "why": "A paper dart has about 4, an airliner about 17 and an albatross about 20. A good sailplane can have 40 or more.",
      "outcome": 4
     },
     {

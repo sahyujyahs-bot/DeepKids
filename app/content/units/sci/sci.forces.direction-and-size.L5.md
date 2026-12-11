@@ -508,7 +508,7 @@ Mathi drew again. When the river's arrow was as long as the paddling arrow, the 
 6. (match) Match the angle between two equal 100 newton ropes with the total pull.  
    **Answer:** 0 degrees → 200 newtons; 90 degrees → close to 141 newtons; 120 degrees → 100 newtons; 180 degrees → 0 newtons. *Why:* The total falls as the ropes spread. At 120 degrees it equals one pull, and at 180 degrees it is zero.
 7. (order) Put these rope angles in order, from the biggest total pull to the smallest. Two friends pull equally.  
-   **Answer:** ['Ropes 150 degrees apart', 'Ropes 0 degrees apart', 'Ropes 90 degrees apart', 'Ropes 180 degrees apart']. *Why:* The total pull is biggest when the ropes pull the same way, and it falls to zero when they pull opposite ways.
+   **Answer:** ['Ropes 0 degrees apart', 'Ropes 90 degrees apart', 'Ropes 150 degrees apart', 'Ropes 180 degrees apart']. *Why:* The total pull is biggest when the ropes pull the same way, and it falls to zero when they pull opposite ways.
 8. (write) Why can pulls of 120 newtons and 50 newtons add up to 170 newtons only if the ropes pull the same way?  
    **Answer:** Pulls add as plain numbers only along the same line. At an angle part of each pull is wasted pulling sideways, so the total is smaller than 170.. *Why:* A strong answer says forces are arrows, and the total depends on the angle between them.
 9. (write) To send more of her push forward, should Rehana lift or lower a cart handle that slants down? Say why.  
@@ -538,7 +538,7 @@ Mathi drew again. When the river's arrow was as long as the paddling arrow, the 
    Options: About 7.2 newtons / 20 newtons / 10 newtons  
    **Answer:** About 7.2 newtons. *Why:* East parts: 6 − 2 = 4. North parts: 9 − 3 = 6. 16 + 36 = 52, and the square root of 52 is about 7.2 newtons. 20 adds all four sizes with no direction.
 5. (order) A 10 newton lamp hangs from two ropes. Order the slants by pull in each rope, smallest first. Slants:  
-   **Answer:** ['75 degrees from the flat', '15 degrees from the flat', '45 degrees from the flat']. *Why:* Each rope pulls with 10 ÷ (2 × the sine of its angle). The pulls are about 5.2, 7.1 and 19.3 newtons. The flatter the ropes, the bigger the pull.
+   **Answer:** ['75 degrees from the flat', '45 degrees from the flat', '15 degrees from the flat']. *Why:* Each rope pulls with 10 ÷ (2 × the sine of its angle). The pulls are about 5.2, 7.1 and 19.3 newtons. The flatter the ropes, the bigger the pull.
 6. (match) Match each pair of pulls at a right angle with their single pull.  
    **Answer:** 3 newtons and 4 newtons → 5 newtons; 6 newtons and 8 newtons → 10 newtons; 8 newtons and 15 newtons → 17 newtons; 5 newtons and 12 newtons → 13 newtons. *Why:* In each pair the two sides and the long side make a right triangle. The squares of the short sides add to the square of the long side.
 7. (sort) Sort each one by whether it is a vector.  
@@ -574,7 +574,7 @@ Mathi drew again. When the river's arrow was as long as the paddling arrow, the 
 5. (write) A boat goes 3 kilometres per hour. A river flows at 5. Can the boat ever land straight across? Say why.  
    **Answer:** No. To land straight across, the boat's upstream share must equal the river's 5, but the boat only goes 3 in all. Even pointing straight upstream, the river wins.. *Why:* A strong answer says the upstream share cannot be bigger than the whole speed of 3.
 6. (order) Put these in order from the smallest total force on a ring to the biggest. Each is two pulls of 100 newtons:  
-   **Answer:** ['At 120 degrees', 'At 60 degrees', 'At 90 degrees', 'At 150 degrees']. *Why:* The total is about 52, 100, 141 and 173 newtons for 150, 120, 90 and 60 degrees. The smaller the angle, the bigger the total.
+   **Answer:** ['At 150 degrees', 'At 120 degrees', 'At 90 degrees', 'At 60 degrees']. *Why:* The total is about 52, 100, 141 and 173 newtons for 150, 120, 90 and 60 degrees. The smaller the angle, the bigger the total.
 7. (match) Match each word with its meaning.  
    **Answer:** Displacement → The straight arrow from start to end; Scalar → A size with no direction; Resultant → The one force that replaces several; Triangle of forces → Three forces that keep a thing still. *Why:* These four words are the tools for adding arrows.
 8. (mcq) At what angle below the flat does a push along a handle give equal forward and downward shares?  

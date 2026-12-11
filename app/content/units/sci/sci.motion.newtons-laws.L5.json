@@ -790,7 +790,7 @@
   },
   {
    "term": "Energy",
-   "meaning": "The ability to make things happen, shown in heat, motion and more. Science has no final definition of energy, only working ones.",
+   "meaning": "The ability to make things happen, shown in heat, light and motion. Science has no final definition of energy, only working ones.",
    "example": "A rocket turns fuel energy into motion.",
    "art": "A rocket with a flame arrow."
   },
@@ -1470,7 +1470,7 @@
     {
      "id": "a3s1",
      "mins": 6,
-     "do": "Take a rocket of 100 tonnes. Its weight is close to 981,000 newtons. The gas leaves at 3,000 metres per second. The thrust is the mass of gas thrown out each second times its speed. For 600 kilograms each second, the thrust is 1,800,000 newtons.",
+     "do": "Take a rocket of 100 tonnes. Its weight is close to 981,000 newtons. The exhaust leaves at 3,000 metres per second. The thrust is the mass of exhaust thrown out each second times its speed. For 600 kilograms each second, the thrust is 1,800,000 newtons.",
      "say": "What is the thrust if the rocket uses 600 kilograms each second?",
      "kid": "Work out the thrust for 600 kilograms each second.",
      "adult": false,
@@ -1847,7 +1847,7 @@
        "b": "The water pushes the swimmer forward, with the same size."
       },
       {
-       "f": "When you walk, your foot pushes the floor backward. What pair does that force have?",
+       "f": "Going forward on foot, you press the floor back. What is the pair of that press?",
        "b": "The floor pushes your foot forward, with the same size. That push moves you."
       },
       {

@@ -2029,9 +2029,9 @@
      "t": "order",
      "p": "Put these rope angles in order, from the biggest total pull to the smallest. Two friends pull equally.",
      "a": [
-      "Ropes 150 degrees apart",
       "Ropes 0 degrees apart",
       "Ropes 90 degrees apart",
+      "Ropes 150 degrees apart",
       "Ropes 180 degrees apart"
      ],
      "why": "The total pull is biggest when the ropes pull the same way, and it falls to zero when they pull opposite ways.",
@@ -2167,8 +2167,8 @@
      "p": "A 10 newton lamp hangs from two ropes. Order the slants by pull in each rope, smallest first. Slants:",
      "a": [
       "75 degrees from the flat",
-      "15 degrees from the flat",
-      "45 degrees from the flat"
+      "45 degrees from the flat",
+      "15 degrees from the flat"
      ],
      "why": "Each rope pulls with 10 ÷ (2 × the sine of its angle). The pulls are about 5.2, 7.1 and 19.3 newtons. The flatter the ropes, the bigger the pull.",
      "outcome": 2
@@ -2368,10 +2368,10 @@
      "t": "order",
      "p": "Put these in order from the smallest total force on a ring to the biggest. Each is two pulls of 100 newtons:",
      "a": [
+      "At 150 degrees",
       "At 120 degrees",
-      "At 60 degrees",
       "At 90 degrees",
-      "At 150 degrees"
+      "At 60 degrees"
      ],
      "why": "The total is about 52, 100, 141 and 173 newtons for 150, 120, 90 and 60 degrees. The smaller the angle, the bigger the total.",
      "outcome": 2
