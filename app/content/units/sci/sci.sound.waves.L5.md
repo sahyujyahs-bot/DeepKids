@@ -55,7 +55,7 @@ The frequency is how many crests pass you each second, counted in hertz. The wav
 **Definition:** Frequency equals speed divided by wavelength. Wavelength equals speed divided by frequency. Speed equals frequency times wavelength.
 
 A low note from a drum has a frequency of 100 hertz. In air, sound goes 343 metres each second, so each wave is 343 ÷ 100, or 3.4 metres long. An FM radio station sends 100 million waves each second. Radio waves go at about 300 million metres each second, so each is 3 metres long. A swell at sea has crests 60 metres apart, and one crest passes every 6 seconds. So the swell's speed is 60 divided by 6, which is 10 metres each second, or 36 kilometres an hour. Orange light has waves 600 nanometres long. A nanometre is a millionth of a millimetre. Its frequency is 300 million divided by 0.0000006, about 500 million million hertz.
-- e.g. A bass note of 100 hertz has a wave 3.4 metres long, longer than a door and taller than a room.
+- e.g. A bass note of 100 hertz has a wave 3.4 metres long, longer than a door and about as long as a room is tall.
 - e.g. A swell with crests 60 metres apart and one crest every 6 seconds moves at 10 metres each second.
 - e.g. Orange light of 600 nanometres has a frequency of about 500 million million hertz.
 ### A tube open at both ends rings with a wave about twice as long as the tube · *defined*
@@ -78,7 +78,7 @@ Because speed is the same, each doubling of the frequency halves the wavelength.
 From 20 to 20,000 hertz is a factor of 1,000, which is about ten doublings of pitch. Musicians call each doubling an octave, so people hear about ten octaves. Visible light runs from wavelengths of roughly 700 nanometres, which is red, to roughly 400, which is violet. The ratio of 700 to 400 is only 1.75, so the eye sees less than a single octave of light. Other living beings sense different slices. Bees see ultraviolet light, with waves shorter than violet. Elephants make calls below 20 hertz that people cannot hear. So what a body can sense is only a window in the full range of waves.
 - e.g. A bee sees ultraviolet patterns on flowers that look plain to a person.
 - e.g. An elephant calls at a frequency below 20 hertz, which people hear only as a faint thump if at all.
-- e.g. A snake's pits sense infrared light, with waves longer than red.
+- e.g. The pits on a pit viper's face sense infrared heat, with waves longer than red.
 ### When a wave enters a new material, its frequency stays and its wavelength changes · *defined*
 **Definition:** A wave's frequency is set by its source and does not change at a border. Its speed and wavelength are set by the new material.
 
@@ -90,9 +90,9 @@ A 440-hertz note leaves a speaker in air and meets the surface of a pool. In air
 **Definition:** Light slows down in glass to about two-thirds of its speed in air. Its frequency stays the same, so its colour stays the same, and its wavelength gets shorter.
 
 Red light of wavelength 700 nanometres has a frequency of about 430 million million hertz. When it enters glass, it slows to about two-thirds of its speed. Its wavelength shortens to roughly 470 nanometres, which is 700 divided by 1.5. The frequency stays the same, so the colour does not change. This is why a red torch shone through a glass of water gives a red beam, not a blue one. The slowing is also the reason light bends at a border, and so why a lens works. The Class 4 lesson on how we see showed what lenses do.
-- e.g. A red laser pen or torch seen through a glass block is still red, though its waves are shorter inside.
+- e.g. A red torch beam seen through a glass block is still red, though its waves are shorter inside.
 - e.g. A spoon in a glass of water looks bent at the water's surface, because light slows and bends there.
-- e.g. Glass, water and clear plastic slow light to about 70 percent, 75 percent and 66 percent of its speed in air.
+- e.g. Water slows light to about 75 percent of its speed in air. Glass and clear plastic slow it to about 65 to 70 percent.
 ### We hear round a corner but cannot see round it, because a wave spreads when it passes a gap about as wide as itself · *defined*
 **Definition:** Diffraction is the spreading of a wave behind an edge or a gap. A wave spreads a lot when its wavelength is about the size of the gap or bigger. It hardly spreads when it is much smaller.
 
@@ -121,7 +121,7 @@ A bat calling at 50,000 hertz sends waves of 343 divided by 50,000, or 6.9 milli
 
 Sound in air has one speed for every note. Water waves are different. When a wave is very long compared with the water's depth, its speed grows with depth. A wave in 1 metre of water goes about 3 metres each second. In 10 metres it goes about 10. In 100 metres, about 31. In 4,000 metres, about 200 metres each second, which is 700 kilometres an hour. Notice the pattern: 100 times deeper makes it 10 times faster. In very deep water, depth no longer matters, but length does. A swell with crests 60 metres apart goes about 10 metres each second. One with crests 150 metres apart goes about 15.
 - e.g. A tsunami crossing the open Bay of Bengal, 4,000 metres deep, goes at about 200 metres each second, nearly as fast as a jet. The waves of 26 December 2004 reached the Tamil Nadu coast a few hours after the earthquake.
-- e.g. No ripple on water goes slower than about 23 centimetres each second, which is why small ripples cross a puddle at a slow walking pace.
+- e.g. No ripple on water goes slower than about 23 centimetres each second. So even the smallest ripples cross a puddle quickly.
 - e.g. In 1904 the engineer Hertha Ayrton became the first woman to read her own research paper to the Royal Society in London. It was about the ripples that water makes in sand.
 - **Hertha Ayrton, engineer and physicist in London in the 1900s:** She studied how ripple-marks form in sand under moving water, and showed that little whirls of water behind each ripple build the pattern. She did this with a long tank and careful drawings.
 - **Walter Munk and colleagues at the Scripps Institution of Oceanography, California, in the 1960s:** They recorded swell at stations from New Zealand to Alaska and showed that long waves from distant storms arrive before short ones.
@@ -151,7 +151,7 @@ Light bends round edges and makes bright and dark bands, like a wave. But when l
 - **Albert Einstein in 1905:** Light comes in packets of energy. The packet's energy depends on the light's frequency. This explained why blue light knocks electrons out of metal while very bright red light may not.
 - **Satyendra Nath Bose, in Dhaka in 1924:** Bose worked out the law for the light of a hot glow by counting packets of light as identical. He sent his paper to Einstein, who translated it and helped it to be published. Light packets are one of the families of particles named bosons, after him.
 - **Niels Bohr and the Copenhagen school:** Asking what light is between tests has no answer. Each kind of test shows one side of light, and the sums say which side to expect.
-- **David Bohm, in 1952:** Light and electrons may be real particles guided by a real wave, so that nothing is left unexplained. His sums give the same results as the usual ones.
+- **David Bohm, in 1952:** Electrons, and perhaps light, may be real particles guided by a real wave, so that nothing is left unexplained. His sums give the same results as the usual ones.
 ### Even an electron has a wavelength, and a cricket ball has one too small to ever notice · *defined*
 **Definition:** In 1924 Louis de Broglie suggested that anything that moves has a wavelength, equal to a fixed number divided by its mass times its speed. Electrons were shown to behave this way in 1927.
 
@@ -174,7 +174,7 @@ In heavy traffic on a long road, a stop-and-go ripple can travel backwards along
 ## Mostly agreed
 - Radio waves, microwaves and light are the same kind of wave, and radio waves can be bent, reflected and polarised like light. *How we know:* Between 1886 and 1888 at Karlsruhe, Heinrich Hertz made radio waves. He showed that they reflect from metal, bend and can be polarised. In Kolkata in 1895, Jagadish Chandra Bose showed that very short radio waves behave like light.
 - Gravitational waves and light travel at the same speed, to a very close match. *How we know:* On 17 August 2017 detectors recorded ripples in space from two neutron stars merging about 130 million light-years away. A flash of gamma rays reached telescopes about 1.7 seconds later. After 130 million years of travel, a gap of 1.7 seconds means the two speeds match very closely.
-- Light can be slowed to the speed of a bicycle. *How we know:* In 1999 Lene Hau and colleagues at Harvard University sent a pulse of light through a cloud of sodium atoms cooled to almost absolute zero. The pulse slowed to about 17 metres each second.
+- Light can be slowed to about 60 kilometres an hour. *How we know:* In 1999 Lene Hau and colleagues at Harvard University sent a pulse of light through a cloud of sodium atoms cooled to almost absolute zero. The pulse slowed to about 17 metres each second.
 
 ## How we found out
 **Isaac Newton, Thomas Young, Leon Foucault, 1704 to 1850.** For about a hundred years after Isaac Newton's Opticks of 1704, many scientists thought light was a stream of tiny particles. Light goes straight and makes sharp shadows, which fitted. In 1801 Thomas Young let light from one small hole fall on two narrow slits close together. A wave from each slit should add and cancel in places, and the screen showed bands of light and dark. Tiny particles would not do that. The argument ended in 1850, when Leon Foucault timed light in air and in water. The particle idea said that light goes faster in water. Foucault found it goes slower, as a wave does. The wave idea had won, though not for good, as the card on waves and packets shows.  
@@ -255,7 +255,7 @@ Nandana watched the next wave rise, curl and fall. 'Sixteen seconds here,' she s
 
 Sameer pointed at the long stone breakwater at the end of the beach. 'The waves go round that, even though it is in the way.'
 
-'They do,' said Nandana, remembering a page in her book. 'A wave spreads when it passes the end of something about as wide as itself. These waves are four hundred metres long, and the wall is much narrower, so they bend round it as if it were not there. A little ripple from a pebble would not.'
+'They do,' said Nandana, remembering a page in her book. 'A wave bends round the end of a wall, and a long wave bends round more than a short one. These waves are four hundred metres from crest to crest, so they curl round the end of that wall into the calm water behind it. A little ripple from a pebble would hardly bend at all.'
 
 Thresiamma nodded slowly. 'That is why the back of the harbour is never quite calm. It is why I tie the boat where I do.'
 
@@ -272,7 +272,7 @@ Nandana looked again at the shining water. It no longer looked flat. Under its b
 
 ## Games
 ### g1 · Wave Triples: a memory game of speed, frequency and wavelength (25 min)
-- **rules:** Mix all 24 cards and lay them face down in six rows of four. There are 8 speed cards, 8 frequency cards and 8 wavelength cards. They make 8 triples, and in every triple frequency times wavelength equals the speed.; On your turn, turn over two cards of different kinds, such as a speed card and a frequency card. If they are the same kind, turn them back and your turn ends.; Say aloud the third number that would make a triple, and the kind of card it is. For example, from a speed of 340 and a frequency of 200, you say 'a wavelength of 340 ÷ 200, which is 1.7 metres'.; Now turn over one more card. If it shows the number you said, keep all three cards and take another turn. If not, turn all three back and the next player takes a turn.; Take only triples where the sum is exact. Two speed cards may show the same number, such as 340 for sound in air twice. Either one counts.; A triple is worth 1 point. A sum said aloud correctly earns 1 bonus mark. You earn it before you turn the third card, even if that card turns out wrong.; If 20 minutes pass and some triples are still hidden, turn the remaining cards face up and take turns keeping any triple you can see.; The game ends when all 8 triples have been kept. The player with the most points wins, and tied players share the win.
+- **rules:** Mix all 24 cards and lay them face down in six rows of four. There are 8 speed cards, 8 frequency cards and 8 wavelength cards. They make 8 triples, and in every triple frequency times wavelength equals the speed.; On your turn, turn over two cards of different kinds, such as a speed card and a frequency card. If they are the same kind, turn them back and your turn ends.; Say aloud the third number that would make a triple, and the kind of card it is. For example, from a speed of 340 and a frequency of 200, you say 'a wavelength of 340 ÷ 200, which is 1.7 metres'.; Now turn over one more card. If it shows the number you said, keep all three cards and take another turn. If not, turn all three back and the next player takes a turn.; Take only triples where the sum is exact. Two speed cards may show the same number, such as 340 for sound in air, or 300 million for radio and light. Either one counts.; A triple is worth 1 point. A sum said aloud correctly earns 1 bonus mark. You earn it before you turn the third card, even if that card turns out wrong.; If 20 minutes pass and some triples are still hidden, turn the remaining cards face up and take turns keeping any triple you can see.; The game ends when all 8 triples have been kept. The player with the most points wins, and tied players share the win.
 - **Printable cards: 8 speed cards:** Speed of sound in air: 340 metres each second; Speed of sound in air: 340 metres each second; Speed of sound in water: 1,500 metres each second; Speed of a radio wave: 300 million metres each second; Speed of light in air: 300 million metres each second; Speed of a wave on a rope: 3 metres each second; Speed of a ripple in a tray: 0.3 metres each second; Speed of a sea swell: 10 metres each second
 - **Printable cards: 8 frequency cards:** Frequency: 200 hertz; Frequency: 1,000 hertz; Frequency: 300 hertz; Frequency: 100 million hertz; Frequency: 500 million million hertz; Frequency: 2.5 hertz; Frequency: 3 hertz; Frequency: 0.05 hertz
 - **Printable cards: 8 wavelength cards:** Wavelength: 1.7 metres; Wavelength: 34 centimetres; Wavelength: 5 metres; Wavelength: 3 metres; Wavelength: 0.0000006 metres; Wavelength: 1.2 metres; Wavelength: 10 centimetres; Wavelength: 200 metres
@@ -357,11 +357,11 @@ Nandana looked again at the shining water. It no longer looked flat. Under its b
   *Parent says:* Will the ripples spread out more behind a narrow gap or a wide one? Why do you think so?  
   *Child mode:* Guess which gap spreads the ripples more. Write your reason.
 - **e2s3 (8 min)**  
-  *Parent does:* Tap the water gently with one fingertip at one end of the tray, about twice each second. A line of ripples runs towards the gap. Watch the water behind the gap, and sketch what the ripples do. Try for about one minute, and repeat three times.  
-  *Parent says:* Tap gently, twice every second. Watch the ripples go through the gap.  
+  *Parent does:* Hold a ruler across one end of the tray, with its edge just touching the water. Tap the edge up and down gently, 6 to 8 times each second. A line of ripples runs towards the gap. Watch the water behind the gap, and sketch what the ripples do. Try for about one minute, and repeat three times.  
+  *Parent says:* Tap gently and steadily. Watch the ripples go through the gap.  
   *Child mode:* Tap the water gently. Watch behind the gap. Draw what you see.
   - Ask: What shape are the ripples behind the narrow gap? (good: They spread out in a half circle, as if the gap were a new small source.)
-  - Note: If the ripples are too small to see, tap with a flat spoon laid on the water. If they bounce back and mix, wait for the water to be still between tries. Expect crests about 1 centimetre apart.
+  - Note: If the ripples are too small to see, tap with a flat spoon laid on the water. If they bounce back and mix, wait for the water to be still between tries. Expect crests about 2 to 4 centimetres apart. If you tap too slowly, the crests are far apart and even the wide gap makes them spread.
 - **e2s4 (8 min)**  
   *Parent does:* Move the pencil boxes to make a gap of about 8 centimetres. Tap again in the same way, and sketch. Do three tries.  
   *Parent says:* Same ripples, same tapping. This time the gap is wide. What do you see?  
@@ -385,7 +385,7 @@ Nandana looked again at the shining water. It no longer looked flat. Under its b
   - Note: Use a tape measure for the first gap, and copy it with the length of a ruler or a string. A steady one clap each second is slow, like a walking pace.
 - **a1s2 (10 min)**  
   *Parent does:* Step from one mark to the next on every clap. Do four tries. Try 1: one clap each second, marks 50 centimetres apart. Try 2: two claps each second, same marks. Try 3: one clap each second, marks 100 centimetres apart. Try 4: two claps each second, marks 100 centimetres apart. Time each walk with a phone stopwatch over five marks and write the speed.  
-  *Parent says:* Beat and length together decide how fast you cross the floor. Which try is the fastest, and why?  
+  *Parent says:* Beat and length together decide how fast you cross the floor. Take big, calm steps, slow down if you wobble, and keep the floor clear and dry. Which try is the fastest, and why?  
   *Child mode:* Step on every clap. Do all four tries. Write how fast you went.
   - Ask: Which try was fastest? (good: Try 4, with fast claps and long gaps.)
   - Ask: What happens to your speed if the beat doubles? (good: It doubles, if the gap stays the same.)
@@ -460,10 +460,10 @@ Nandana looked again at the shining water. It no longer looked flat. Under its b
 - **problem:** Build a breakwater in a tray of water so that the water behind it stays as still as possible while ripples come from one end. Compare at least three designs. There is more than one good answer.
 - **your turn:** Design your own harbour in the tray. What did you change that made the water behind the wall calmer? Is any harbour ever perfectly calm?
 - **constraints:** The tray, the depth of water and the tapping rate stay the same for every design.; The wall must leave a gap wide enough for a toy boat, or an opening that you can show on your sketch.; Try at least three different designs and sketch each one.; Use only things from the list or from your home.
-- **general:** A straight wall across the tray, with a gap in the middle for boats.; A wall that is longer than the ripples are wide, so fewer ripples bend round the ends.; A sloping clay beach at the far end where ripples run up and lose strength.
-- **creative:** A curved wall that makes the gap narrow, so that the ripples spread out less strongly.; Two short walls placed one behind the other, with their gaps in different places.; A wall with a floating ring of foam behind it to soak up the last ripples.
+- **general:** A straight wall across the tray, with a gap in the middle for boats.; A wall many times longer than one ripple, so fewer ripples bend round its ends.; A sloping clay beach at the far end where ripples run up and lose strength.
+- **creative:** A curved wall that narrows the gap, so less water gets in. The ripples that do get in spread out wide behind it.; Two short walls placed one behind the other, with their gaps in different places.; A wall with a floating ring of foam behind it to soak up the last ripples.
 - **ch1s1 (8 min)**  
-  *Parent does:* Fill a baking tray with about 1 centimetre of water. Tap the water at one end about twice each second to make ripples. Place a ball of clay or a small block in the water at the other end as the 'harbour'. Sketch which parts of the water move most and which move least.  
+  *Parent does:* Fill a baking tray with about 1 centimetre of water. Tap the water at one end with the edge of a ruler, about 6 to 8 times each second, to make ripples. Place a ball of clay or a small block in the water at the other end as the 'harbour'. Sketch which parts of the water move most and which move least.  
   *Parent says:* The ripples will cross the whole tray. Where is the water calmest without any wall?  
   *Child mode:* Make ripples with no wall. Draw where the water is calm and where it is rough.
   - Note: Use modelling clay or plasticine for walls, or small blocks, a pencil box or a rolled kitchen cloth. Clay makes the best walls, as it sticks to the tray bottom.
@@ -674,18 +674,18 @@ Nandana looked again at the shining water. It no longer looked flat. Under its b
 
 ## Jokes
 - Why was the stadium wave so good at keeping a secret? *Because nobody left their seat to pass it on.*
-- Why did the teacher end the rope lesson with a wave? *She wanted to say goodbye, and the rope had waited all day to be shaken.*
+- Why did the teacher end the rope lesson with a wave? *She wanted to say goodbye, and the rope was already in her hand.*
 - Why are sea swells like very patient postal workers? *They deliver news of a storm from thousands of kilometres away, and they never lose a crest.*
 - How do bats read the smallest print? *With the shortest waves.*
-- Why did the low voice get into the next room before the high one? *It had longer waves, so it could get round the door.*
-- Why does a microwave oven door have a metal screen? *So you can watch the show while the radio waves stay home.*
+- Why did the low voice get round the door better than the high one? *Its longer waves spread round the corner more.*
+- Why does a microwave oven door have a metal screen? *So you can watch the show while the radio waves stay inside.*
 - Why was the traffic jam like a wave? *It moved backwards, and nobody in it went anywhere.*
 - Why does a tube always feel short? *The wave inside it is twice as long as it is.*
-- Why did the note climb to the top shelf? *It wanted a higher frequency.*
+- Why did the note end up on the top shelf? *Its frequency had gone up.*
 
 ## Connected maths
 - A tube is 40 centimetres long and 4.5 centimetres wide. Work out its wavelength using 2 times (length plus 0.6 times width). Then work out the note it should give if sound goes 343 metres each second. **About 0.85 metres, and roughly 400 hertz.**. The wave is 2 × (0.40 + 0.027) = 0.854 metres. The note is 343 ÷ 0.854 = 401.6, roughly 400 hertz. (queues `math.multiplication.multiplication-facts.L5`)
-- Ripples in a tray have crests 2 centimetres apart, and 8 crests reach the edge each second. What is their frequency and their speed? **8 hertz, and 16 centimetres each second.**. 8 crests each second is a frequency of 8 hertz. Speed is 8 × 2 = 16 centimetres each second. (queues `math.multiplication.multiplication-facts.L5`)
+- Ripples in a tray have crests 3 centimetres apart, and 8 crests reach the edge each second. What is their frequency and their speed? **8 hertz, and 24 centimetres each second.**. 8 crests each second is a frequency of 8 hertz. Speed is 8 × 3 = 24 centimetres each second. (queues `math.multiplication.multiplication-facts.L5`)
 - An orange wave of light is 600 nanometres long and travels 300 million metres each second. What is its frequency? Write the answer as a number of waves each second. **About 500 million million hertz.**. 600 nanometres is 0.0000006 metres. 300,000,000 ÷ 0.0000006 = 500,000,000,000,000, which is 500 million million. (queues `math.multiplication.multiplication-facts.L5`)
 
 ## Song

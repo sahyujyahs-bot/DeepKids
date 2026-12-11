@@ -41,7 +41,7 @@
    "definition": "Frequency equals speed divided by wavelength. Wavelength equals speed divided by frequency. Speed equals frequency times wavelength.",
    "description": "A low note from a drum has a frequency of 100 hertz. In air, sound goes 343 metres each second, so each wave is 343 ÷ 100, or 3.4 metres long. An FM radio station sends 100 million waves each second. Radio waves go at about 300 million metres each second, so each is 3 metres long. A swell at sea has crests 60 metres apart, and one crest passes every 6 seconds. So the swell's speed is 60 divided by 6, which is 10 metres each second, or 36 kilometres an hour. Orange light has waves 600 nanometres long. A nanometre is a millionth of a millimetre. Its frequency is 300 million divided by 0.0000006, about 500 million million hertz.",
    "examples": [
-    "A bass note of 100 hertz has a wave 3.4 metres long, longer than a door and taller than a room.",
+    "A bass note of 100 hertz has a wave 3.4 metres long, longer than a door and about as long as a room is tall.",
     "A swell with crests 60 metres apart and one crest every 6 seconds moves at 10 metres each second.",
     "Orange light of 600 nanometres has a frequency of about 500 million million hertz."
    ],
@@ -88,7 +88,7 @@
    "examples": [
     "A bee sees ultraviolet patterns on flowers that look plain to a person.",
     "An elephant calls at a frequency below 20 hertz, which people hear only as a faint thump if at all.",
-    "A snake's pits sense infrared light, with waves longer than red."
+    "The pits on a pit viper's face sense infrared heat, with waves longer than red."
    ],
    "perspectives": [],
    "one_view": "The ranges of hearing and sight are measured and agreed. What it is like for another animal to sense a wave we cannot is not known.",
@@ -116,9 +116,9 @@
    "definition": "Light slows down in glass to about two-thirds of its speed in air. Its frequency stays the same, so its colour stays the same, and its wavelength gets shorter.",
    "description": "Red light of wavelength 700 nanometres has a frequency of about 430 million million hertz. When it enters glass, it slows to about two-thirds of its speed. Its wavelength shortens to roughly 470 nanometres, which is 700 divided by 1.5. The frequency stays the same, so the colour does not change. This is why a red torch shone through a glass of water gives a red beam, not a blue one. The slowing is also the reason light bends at a border, and so why a lens works. The Class 4 lesson on how we see showed what lenses do.",
    "examples": [
-    "A red laser pen or torch seen through a glass block is still red, though its waves are shorter inside.",
+    "A red torch beam seen through a glass block is still red, though its waves are shorter inside.",
     "A spoon in a glass of water looks bent at the water's surface, because light slows and bends there.",
-    "Glass, water and clear plastic slow light to about 70 percent, 75 percent and 66 percent of its speed in air."
+    "Water slows light to about 75 percent of its speed in air. Glass and clear plastic slow it to about 65 to 70 percent."
    ],
    "perspectives": [],
    "one_view": "That light keeps its frequency and changes its speed in glass is measured. The old argument over whether light speeds up or slows down in glass is told in how we found out.",
@@ -185,7 +185,7 @@
    "description": "Sound in air has one speed for every note. Water waves are different. When a wave is very long compared with the water's depth, its speed grows with depth. A wave in 1 metre of water goes about 3 metres each second. In 10 metres it goes about 10. In 100 metres, about 31. In 4,000 metres, about 200 metres each second, which is 700 kilometres an hour. Notice the pattern: 100 times deeper makes it 10 times faster. In very deep water, depth no longer matters, but length does. A swell with crests 60 metres apart goes about 10 metres each second. One with crests 150 metres apart goes about 15.",
    "examples": [
     "A tsunami crossing the open Bay of Bengal, 4,000 metres deep, goes at about 200 metres each second, nearly as fast as a jet. The waves of 26 December 2004 reached the Tamil Nadu coast a few hours after the earthquake.",
-    "No ripple on water goes slower than about 23 centimetres each second, which is why small ripples cross a puddle at a slow walking pace.",
+    "No ripple on water goes slower than about 23 centimetres each second. So even the smallest ripples cross a puddle quickly.",
     "In 1904 the engineer Hertha Ayrton became the first woman to read her own research paper to the Royal Society in London. It was about the ripples that water makes in sand."
    ],
    "perspectives": [
@@ -264,7 +264,7 @@
     },
     {
      "who": "David Bohm, in 1952",
-     "explanation": "Light and electrons may be real particles guided by a real wave, so that nothing is left unexplained. His sums give the same results as the usual ones."
+     "explanation": "Electrons, and perhaps light, may be real particles guided by a real wave, so that nothing is left unexplained. His sums give the same results as the usual ones."
     }
    ],
    "art": "A beam of light reaching a screen as scattered dots that slowly build up bands of light and dark, with a wave drawn faintly behind.",
@@ -327,7 +327,7 @@
    "evidence": "On 17 August 2017 detectors recorded ripples in space from two neutron stars merging about 130 million light-years away. A flash of gamma rays reached telescopes about 1.7 seconds later. After 130 million years of travel, a gap of 1.7 seconds means the two speeds match very closely."
   },
   {
-   "text": "Light can be slowed to the speed of a bicycle.",
+   "text": "Light can be slowed to about 60 kilometres an hour.",
    "evidence": "In 1999 Lene Hau and colleagues at Harvard University sent a pulse of light through a cloud of sodium atoms cooled to almost absolute zero. The pulse slowed to about 17 metres each second."
   }
  ],
@@ -412,7 +412,7 @@
    "Nandana watched the next wave rise, curl and fall. 'Sixteen seconds here,' she said slowly. 'And sixteen seconds out there, where the storm made it?'",
    "'The same sixteen,' said Thresiamma. 'Out in the deep, the waves are long and fast. In the shallows they get short and steep and slow. But the beat does not change. If a ship far out had a watch, it would say sixteen too.'",
    "Sameer pointed at the long stone breakwater at the end of the beach. 'The waves go round that, even though it is in the way.'",
-   "'They do,' said Nandana, remembering a page in her book. 'A wave spreads when it passes the end of something about as wide as itself. These waves are four hundred metres long, and the wall is much narrower, so they bend round it as if it were not there. A little ripple from a pebble would not.'",
+   "'They do,' said Nandana, remembering a page in her book. 'A wave bends round the end of a wall, and a long wave bends round more than a short one. These waves are four hundred metres from crest to crest, so they curl round the end of that wall into the calm water behind it. A little ripple from a pebble would hardly bend at all.'",
    "Thresiamma nodded slowly. 'That is why the back of the harbour is never quite calm. It is why I tie the boat where I do.'",
    "Sameer frowned. 'How do you know all this? You have never studied the sums.'",
    "'My hands have counted this sea for forty years,' said Thresiamma. 'They gave the same answer as your pencil.' Her phone buzzed in her pocket. A warning had come from the ocean centre in Hyderabad, twenty minutes after she had moved the boat. She smiled. 'The phone is a good friend. But the sea told me first.'",
@@ -985,8 +985,8 @@
     {
      "id": "e2s3",
      "mins": 8,
-     "do": "Tap the water gently with one fingertip at one end of the tray, about twice each second. A line of ripples runs towards the gap. Watch the water behind the gap, and sketch what the ripples do. Try for about one minute, and repeat three times.",
-     "say": "Tap gently, twice every second. Watch the ripples go through the gap.",
+     "do": "Hold a ruler across one end of the tray, with its edge just touching the water. Tap the edge up and down gently, 6 to 8 times each second. A line of ripples runs towards the gap. Watch the water behind the gap, and sketch what the ripples do. Try for about one minute, and repeat three times.",
+     "say": "Tap gently and steadily. Watch the ripples go through the gap.",
      "kid": "Tap the water gently. Watch behind the gap. Draw what you see.",
      "adult": false,
      "ask": [
@@ -997,7 +997,7 @@
        ]
       }
      ],
-     "parent": "If the ripples are too small to see, tap with a flat spoon laid on the water. If they bounce back and mix, wait for the water to be still between tries. Expect crests about 1 centimetre apart."
+     "parent": "If the ripples are too small to see, tap with a flat spoon laid on the water. If they bounce back and mix, wait for the water to be still between tries. Expect crests about 2 to 4 centimetres apart. If you tap too slowly, the crests are far apart and even the wide gap makes them spread."
     },
     {
      "id": "e2s4",
@@ -1095,7 +1095,7 @@
      "id": "a1s2",
      "mins": 10,
      "do": "Step from one mark to the next on every clap. Do four tries. Try 1: one clap each second, marks 50 centimetres apart. Try 2: two claps each second, same marks. Try 3: one clap each second, marks 100 centimetres apart. Try 4: two claps each second, marks 100 centimetres apart. Time each walk with a phone stopwatch over five marks and write the speed.",
-     "say": "Beat and length together decide how fast you cross the floor. Which try is the fastest, and why?",
+     "say": "Beat and length together decide how fast you cross the floor. Take big, calm steps, slow down if you wobble, and keep the floor clear and dry. Which try is the fastest, and why?",
      "kid": "Step on every clap. Do all four tries. Write how fast you went.",
      "adult": false,
      "ask": [
@@ -1488,7 +1488,7 @@
     {
      "id": "ch1s1",
      "mins": 8,
-     "do": "Fill a baking tray with about 1 centimetre of water. Tap the water at one end about twice each second to make ripples. Place a ball of clay or a small block in the water at the other end as the 'harbour'. Sketch which parts of the water move most and which move least.",
+     "do": "Fill a baking tray with about 1 centimetre of water. Tap the water at one end with the edge of a ruler, about 6 to 8 times each second, to make ripples. Place a ball of clay or a small block in the water at the other end as the 'harbour'. Sketch which parts of the water move most and which move least.",
      "say": "The ripples will cross the whole tray. Where is the water calmest without any wall?",
      "kid": "Make ripples with no wall. Draw where the water is calm and where it is rough.",
      "adult": false,
@@ -1538,11 +1538,11 @@
    ],
    "general": [
     "A straight wall across the tray, with a gap in the middle for boats.",
-    "A wall that is longer than the ripples are wide, so fewer ripples bend round the ends.",
+    "A wall many times longer than one ripple, so fewer ripples bend round its ends.",
     "A sloping clay beach at the far end where ripples run up and lose strength."
    ],
    "creative": [
-    "A curved wall that makes the gap narrow, so that the ripples spread out less strongly.",
+    "A curved wall that narrows the gap, so less water gets in. The ripples that do get in spread out wide behind it.",
     "Two short walls placed one behind the other, with their gaps in different places.",
     "A wall with a floating ring of foam behind it to soak up the last ripples."
    ],
@@ -1626,7 +1626,7 @@
     "On your turn, turn over two cards of different kinds, such as a speed card and a frequency card. If they are the same kind, turn them back and your turn ends.",
     "Say aloud the third number that would make a triple, and the kind of card it is. For example, from a speed of 340 and a frequency of 200, you say 'a wavelength of 340 ÷ 200, which is 1.7 metres'.",
     "Now turn over one more card. If it shows the number you said, keep all three cards and take another turn. If not, turn all three back and the next player takes a turn.",
-    "Take only triples where the sum is exact. Two speed cards may show the same number, such as 340 for sound in air twice. Either one counts.",
+    "Take only triples where the sum is exact. Two speed cards may show the same number, such as 340 for sound in air, or 300 million for radio and light. Either one counts.",
     "A triple is worth 1 point. A sum said aloud correctly earns 1 bonus mark. You earn it before you turn the third card, even if that card turns out wrong.",
     "If 20 minutes pass and some triples are still hidden, turn the remaining cards face up and take turns keeping any triple you can see.",
     "The game ends when all 8 triples have been kept. The player with the most points wins, and tied players share the win."
@@ -2467,7 +2467,7 @@
   },
   {
    "j": "Why did the teacher end the rope lesson with a wave?",
-   "a": "She wanted to say goodbye, and the rope had waited all day to be shaken."
+   "a": "She wanted to say goodbye, and the rope was already in her hand."
   },
   {
    "j": "Why are sea swells like very patient postal workers?",
@@ -2478,12 +2478,12 @@
    "a": "With the shortest waves."
   },
   {
-   "j": "Why did the low voice get into the next room before the high one?",
-   "a": "It had longer waves, so it could get round the door."
+   "j": "Why did the low voice get round the door better than the high one?",
+   "a": "Its longer waves spread round the corner more."
   },
   {
    "j": "Why does a microwave oven door have a metal screen?",
-   "a": "So you can watch the show while the radio waves stay home."
+   "a": "So you can watch the show while the radio waves stay inside."
   },
   {
    "j": "Why was the traffic jam like a wave?",
@@ -2494,8 +2494,8 @@
    "a": "The wave inside it is twice as long as it is."
   },
   {
-   "j": "Why did the note climb to the top shelf?",
-   "a": "It wanted a higher frequency."
+   "j": "Why did the note end up on the top shelf?",
+   "a": "Its frequency had gone up."
   }
  ],
  "maths": [
@@ -2509,9 +2509,9 @@
    "why_maths": "The note and the wavelength are linked by speed equals frequency times wavelength, so one can be found from the other."
   },
   {
-   "problem": "Ripples in a tray have crests 2 centimetres apart, and 8 crests reach the edge each second. What is their frequency and their speed?",
-   "answer": "8 hertz, and 16 centimetres each second.",
-   "explain": "8 crests each second is a frequency of 8 hertz. Speed is 8 × 2 = 16 centimetres each second.",
+   "problem": "Ripples in a tray have crests 3 centimetres apart, and 8 crests reach the edge each second. What is their frequency and their speed?",
+   "answer": "8 hertz, and 24 centimetres each second.",
+   "explain": "8 crests each second is a frequency of 8 hertz. Speed is 8 × 3 = 24 centimetres each second.",
    "math_unit": "math.multiplication.multiplication-facts.L5",
    "how": "e1",
    "context": "This problem applies the wave rule to ripples in a tray.",

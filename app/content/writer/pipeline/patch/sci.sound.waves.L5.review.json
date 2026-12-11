@@ -1,0 +1,130 @@
+{
+ "unit": "sci.sound.waves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.examples.0",
+   "value": "A bass note of 100 hertz has a wave 3.4 metres long, longer than a door and about as long as a room is tall."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.2",
+   "value": "The pits on a pit viper's face sense infrared heat, with waves longer than red."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "A red torch beam seen through a glass block is still red, though its waves are shorter inside."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.2",
+   "value": "Water slows light to about 75 percent of its speed in air. Glass and clear plastic slow it to about 65 to 70 percent."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "No ripple on water goes slower than about 23 centimetres each second, which is why even the smallest ripples cross a puddle faster than a slow crawl."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.do",
+   "value": "Hold a ruler across one end of the tray with its edge just touching the water, and tap the edge up and down gently, about 6 to 8 times each second. A line of ripples runs towards the gap. Watch the water behind the gap, and sketch what the ripples do. Try for about one minute, and repeat three times."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.say",
+   "value": "Tap gently and steadily. Watch the ripples go through the gap."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.parent",
+   "value": "If the ripples are too small to see, tap with a flat spoon laid on the water. If they bounce back and mix, wait for the water to be still between tries. Expect crests about 2 to 4 centimetres apart. If you tap too slowly, the crests are far apart and even the wide gap makes them spread."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.do",
+   "value": "Fill a baking tray with about 1 centimetre of water. Tap the water at one end with the edge of a ruler, about 6 to 8 times each second, to make ripples. Place a ball of clay or a small block in the water at the other end as the 'harbour'. Sketch which parts of the water move most and which move least."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.0",
+   "value": "A curved wall that narrows the gap, so less water gets in. The ripples that do get in spread out wide behind it."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.1",
+   "value": "A wall many times longer than one ripple, so fewer ripples bend round its ends."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.text",
+   "value": "Light can be slowed to about 60 kilometres an hour."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.3.explanation",
+   "value": "Electrons, and perhaps light, may be real particles guided by a real wave, so that nothing is left unexplained. His sums give the same results as the usual ones."
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.a",
+   "value": "She wanted to say goodbye, and the rope was already in her hand."
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.j",
+   "value": "Why did the note end up on the top shelf?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.a",
+   "value": "Its frequency had gone up."
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.a",
+   "value": "So you can watch the show while the radio waves stay inside."
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.j",
+   "value": "Why did the low voice get round the door better than the high one?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.a",
+   "value": "Its longer waves spread round the corner more."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.problem",
+   "value": "Ripples in a tray have crests 3 centimetres apart, and 8 crests reach the edge each second. What is their frequency and their speed?"
+  },
+  {
+   "op": "set",
+   "path": "maths.1.answer",
+   "value": "8 hertz, and 24 centimetres each second."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.explain",
+   "value": "8 crests each second is a frequency of 8 hertz. Speed is 8 × 3 = 24 centimetres each second."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.4",
+   "value": "Take only triples where the sum is exact. Two speed cards may show the same number, such as 340 for sound in air, or 300 million for radio and light. Either one counts."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.say",
+   "value": "Beat and length together decide how fast you cross the floor. Take big, calm steps, slow down if you wobble, and keep the floor clear and dry. Which try is the fastest, and why?"
+  },
+  {
+   "op": "set",
+   "path": "story.text.15",
+   "value": "'They do,' said Nandana, remembering a page in her book. 'A wave bends round the end of a wall, and a long wave bends round more than a short one. These waves are four hundred metres from crest to crest, so they curl round the end of that wall into the calm water behind it. A little ripple from a pebble would hardly bend at all.'"
+  }
+ ]
+}
