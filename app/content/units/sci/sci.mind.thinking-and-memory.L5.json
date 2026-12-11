@@ -1,0 +1,750 @@
+{
+ "id": "sci.mind.thinking-and-memory.L5",
+ "title": "Memory is rebuilt each time: how remembering works, how it goes wrong, and how habits and sleep shape what we keep",
+ "level": 5,
+ "summary": {
+  "text": "Two people who were at the same wedding can each remember it clearly, and differently. Is one of them wrong? In this lesson you read a list of words to a grown-up and find out if they remember a word you never said. You learn that a memory is built again each time it is called up, from what was kept and what the person knows now. You also meet habits, which are memories that act without being called, and the ways people in India and elsewhere have kept long texts exact for thousands of years.",
+  "art": "Two people looking at the same old wedding photograph, each with a thought-cloud showing a slightly different scene."
+ },
+ "intro": {
+  "hook": "Think of your last birthday. Can you see it in your mind? Now look closely at the picture. Are you seeing it through your own eyes, or are you looking at yourself from outside, as a camera would?",
+  "text": "Many people find that they see themselves from outside. But you never saw your birthday from outside. You were inside your own head the whole time. So that picture cannot be a recording. Your brain built it. Today you will catch a brain in the act of building a memory, with nothing more than a list of words. Then you will learn why a brain that builds its memories may work better than one that records.",
+  "art": "A child at a birthday table, and above the child's head a thought-cloud showing the same scene drawn from across the room, with the child in it."
+ },
+ "outcomes": [
+  "I can name the three steps of remembering: taking in, keeping and bringing back.",
+  "I can tell apart working memory, memory for events, memory for facts and memory for skills.",
+  "I can explain, with an experiment, how we know a memory is rebuilt and not replayed.",
+  "I can explain why feeling sure about a memory does not prove the memory is right.",
+  "I can say what a habit is, and why a habit is tied to a place and a cue.",
+  "I can describe two things that make a memory last: spacing out practice and calling the memory up.",
+  "I can describe how memory can be kept outside one head, in recitation, writing and other people.",
+  "I can say what science does not yet know about where a memory is kept."
+ ],
+ "explanations": [
+  {
+   "concept": "Remembering has three steps: taking in, keeping and bringing back",
+   "status": "defined",
+   "definition": "Memory is the ability of a living being to be changed by something that happened and to use that change later. Scientists call the three steps encoding, storage and retrieval.",
+   "description": "For you to remember what you ate this morning, three things must happen. First your brain must take the meal in: the taste, the plate, who was there. This step is called encoding. Then some trace of it must be kept through the hours since. This is storage. Now, when asked, your brain must bring the meal back. This is retrieval. A memory can fail at any of the three. If you were reading while you ate, the meal was hardly taken in. If you ate idli every day this week, the traces blur together. If nobody asks in the right way, a memory that is kept may never be brought back.",
+   "examples": [
+    "You 'forget' a name and then it comes to you an hour later. The name was stored the whole time. Retrieval had failed.",
+    "You cannot remember where you put your pencil, because you were talking when you put it down. That was a failure of taking in, not of keeping.",
+    "A smell of rain on dry earth can bring back a day you had not thought of in years. The smell worked as a cue, a signal that helps retrieval."
+   ],
+   "perspectives": [],
+   "one_view": "The three steps are a way of sorting the work of memory that nearly all memory scientists use. The disagreements are about what happens inside each step, and they come in later cards.",
+   "art": "Three boxes in a row joined by arrows: an eye and ear taking in a breakfast scene, a small folded note being kept, and a child with a thought-cloud bringing the scene back.",
+   "context": "This card sets out the three things that must all work for you to remember anything."
+  },
+  {
+   "concept": "Working memory holds a few things for a few seconds",
+   "status": "defined",
+   "definition": "Working memory is the small amount of information you can hold in mind and use at this moment.",
+   "description": "Someone tells you a phone number, and you repeat it under your breath until you have typed it. Then it is gone. That holding place is working memory. It is small. In 1956 the American psychologist George Miller wrote that people can hold about seven items, give or take two. In 2001 Nelson Cowan looked at later experiments and argued that the true size is about four chunks. A chunk is a group that you treat as one thing. The ten digits 9840012345 are hard to hold as ten. As 98400 and 12345 they are two chunks, and easy. So you cannot make working memory bigger, but you can pack it better.",
+   "examples": [
+    "When you add 47 and 38 in your head, you hold the 15 from the ones while you add the tens. That holding is working memory at work.",
+    "A chess player sees a whole pattern of pieces as one chunk, where a beginner sees eight separate pieces.",
+    "If someone speaks to you while you are holding a number, the number is often lost. Working memory holds little and is easily pushed aside."
+   ],
+   "perspectives": [
+    {
+     "who": "George Miller, in 1956",
+     "explanation": "Miller found the number seven again and again in tests of how many digits, letters or tones people could repeat. He called it 'the magical number seven, plus or minus two'."
+    },
+    {
+     "who": "Nelson Cowan, in 2001",
+     "explanation": "When people are stopped from silently repeating and from grouping, they hold only about four chunks. Miller's seven was helped along by rehearsing."
+    },
+    {
+     "who": "Tetsuro Matsuzawa and Sana Inoue, at Kyoto University, in 2007",
+     "explanation": "A young chimpanzee named Ayumu saw the numbers 1 to 9 flashed on a screen for a fraction of a second and then touched where each had been, in order. He did better than university students. So a large working memory for a glimpse is not a human speciality."
+    }
+   ],
+   "art": "A small tray with four cups, each holding a group of digits, and a fifth group falling off the edge of the tray.",
+   "context": "This card looks at the smallest and shortest kind of memory, the one you are using to read this sentence."
+  },
+  {
+   "concept": "Long-lasting memory comes in different kinds, kept by different parts of the brain",
+   "status": "defined",
+   "definition": "Episodic memory is memory for events you lived through. Semantic memory is memory for facts and meanings. Procedural memory is memory for how to do things.",
+   "description": "Remembering your first day at a new school is episodic memory. Knowing that Chennai is on the coast is semantic memory, and you probably cannot say when you learned it. Riding a bicycle is procedural memory, and you cannot put most of it into words. The Canadian psychologist Endel Tulving named the first two in 1972. We know the kinds are separate because of one man. In 1953 Henry Molaison had an operation for severe fits that removed the hippocampus on both sides of his brain. The hippocampus is a curved part deep in the brain. Afterwards he could not form new memories of events or facts. He met the scientist Brenda Milner again and again, and each time he greeted her as a stranger.",
+   "examples": [
+    "In 1962 Brenda Milner asked Henry Molaison to trace a star while watching his hand only in a mirror. He got better every day for three days. Each day he said that he had never done the task before.",
+    "Milner's finding showed that skill memory does not need the hippocampus, and memory for events does.",
+    "Henry Molaison agreed to be studied for more than fifty years. Much of what is known about memory comes from his patience."
+   ],
+   "perspectives": [],
+   "one_view": "That these kinds of memory can be lost separately has been confirmed in many people after brain injuries. Scientists still discuss how sharply the kinds divide in a healthy brain.",
+   "art": "Three small pictures: a child on a first day at school labelled event, a map of the Indian coast labelled fact, a child cycling labelled skill, with a curved seahorse-shaped part of the brain drawn beside the first two.",
+   "context": "This card sorts lasting memories into three kinds and shows how scientists learned that they are separate."
+  },
+  {
+   "concept": "Forgetting is fast at first and then slow, and it is part of a working memory",
+   "status": "defined",
+   "definition": "The forgetting curve is the pattern in which most of what will be forgotten is lost soon after learning, and the rest fades much more slowly.",
+   "description": "In 1885 the German scientist Hermann Ebbinghaus tested his own memory. He learned lists of made-up syllables such as 'wid' and 'zof', so that meaning could not help him. Then he tested himself after different gaps. After 20 minutes he had lost about four parts in ten. After a day he had lost about two parts in three. After a month he had lost only a little more. Forgetting is not a fault in the machine. A brain that kept every bus number and every lunch would struggle to find what matters. Forgetting most details is how the brain keeps the pattern.",
+   "examples": [
+    "The Russian reporter Solomon Shereshevsky could repeat long lists of numbers years later. The scientist Alexander Luria studied him for about thirty years. Shereshevsky found it hard to follow the meaning of a story, because every detail stayed equally sharp.",
+    "You probably cannot recall what you ate on this date last month, yet you know well what kinds of food you like.",
+    "Meaningful things are forgotten far more slowly than Ebbinghaus's syllables. That is why he chose syllables."
+   ],
+   "perspectives": [
+    {
+     "who": "Hermann Ebbinghaus, in 1885",
+     "explanation": "A memory trace fades with time, as a mark in sand fades. He measured how fast."
+    },
+    {
+     "who": "Robert and Elizabeth Bjork, at the University of California, Los Angeles",
+     "explanation": "Most forgotten things are not erased. They are still stored but have become hard to bring back, and a good cue can return them. On this view forgetting is mostly a retrieval problem."
+    }
+   ],
+   "art": "A graph with a line that drops steeply in the first day and then runs almost flat for a month, with a few syllable cards fading along it.",
+   "context": "This card measures forgetting and asks if forgetting is a failure or a tool."
+  },
+  {
+   "concept": "A memory is rebuilt from what was kept and what the person already knows",
+   "status": "defined",
+   "definition": "Reconstruction means building a memory again at the time of remembering, by joining stored pieces with one's own knowledge and expectations.",
+   "description": "Until about a hundred years ago, most people pictured memory as a store of copies. In 1932 the British psychologist Frederic Bartlett tested this. He gave English students a story to read from the Chinook people of North America, called 'The War of the Ghosts'. The story had canoes, a seal hunt and ghosts, and it did not follow the order an English story follows. Bartlett asked the students to retell it after minutes, weeks and years. Each retelling was shorter. Canoes turned into boats. The seal hunt turned into fishing. The ghosts dropped out. The students were not careless. They kept the gist, which is the main meaning, and rebuilt the rest from what an English story should hold.",
+   "examples": [
+    "Draw the front of a ten-rupee coin from memory, and then look at one. Most people get the main shape and invent the details.",
+    "After a film, friends agree on the plot and disagree on who said which line.",
+    "The birthday picture seen from outside, in this lesson's opening, is a rebuilt scene."
+   ],
+   "perspectives": [
+    {
+     "who": "Plato, in his dialogue the Theaetetus, about 369 BCE",
+     "explanation": "Socrates suggests that memory is like a block of wax in the soul. Each experience stamps a mark in the wax, and we remember as long as the mark lasts. This picture of memory as a stored imprint lasted more than two thousand years."
+    },
+    {
+     "who": "Frederic Bartlett, in his book 'Remembering', 1932",
+     "explanation": "Remembering is an act of building. A person uses a framework of what they already know, which Bartlett called a schema, and fits the past into it."
+    },
+    {
+     "who": "Scholars who study how stories pass between peoples",
+     "explanation": "Bartlett's students lost the story's own logic because it was not theirs. A Chinook listener would have kept the ghosts. What counts as the 'gist' depends on the listener's culture."
+    }
+   ],
+   "art": "The same story drawn three times in a row, each shorter: a canoe with ghost figures, then a plain boat, then only two people fishing.",
+   "context": "This card gives the first experiment showing that people rebuild a memory and do not play it back."
+  },
+  {
+   "concept": "A question asked afterwards can change what a person remembers",
+   "status": "defined",
+   "definition": "The misinformation effect is a change in a person's memory of an event, caused by information that arrived after the event.",
+   "description": "If memories are rebuilt, can new pieces slip in during the rebuilding? In 1974 the American psychologist Elizabeth Loftus and her student John Palmer showed people short films of car accidents. Then they asked one question, and changed one word for different groups. 'About how fast were the cars going when they hit each other?' brought an average answer of about 34 miles per hour. 'When they smashed into each other?' brought about 41. A week later they asked everyone if they had seen broken glass. There was no glass in the film. Of those who had heard 'smashed', about one in three said yes. Of those who had heard 'hit', about one in seven did.",
+   "examples": [
+    "If a friend says 'remember how hard it was raining at the match?', you may later remember rain, though it only drizzled.",
+    "Family stories told at every gathering slowly settle on one version, and the tellers come to remember that version.",
+    "Looking at a photograph of an event many times can replace your memory of the event with a memory of the photograph."
+   ],
+   "perspectives": [],
+   "one_view": "The effect of later information on memory has been repeated in hundreds of experiments and is not disputed. How far it reaches is disputed, and a later card gives that argument.",
+   "art": "Two groups watching the same film of two cars touching, one group under the word 'hit' and one under the word 'smashed', and above the second group a thought-cloud with broken glass.",
+   "context": "This card shows that the words used after an event become part of the memory of it."
+  },
+  {
+   "concept": "A brain can remember a word that was never said, because it keeps the meaning",
+   "status": "defined",
+   "definition": "A false memory is a memory of something that did not happen, which feels the same to the person as a true memory.",
+   "description": "Read someone this list: bed, rest, tired, dream, pillow, night, blanket, yawn, snore, nap. Later, ask if the word 'sleep' was in it. Many people say yes, with confidence. 'Sleep' was never read. Every word on the list points to sleep, so the brain keeps 'this list was about sleep'. On rebuilding, the brain adds the word that fits best. James Deese found this in 1959. Henry Roediger and Kathleen McDermott brought it back in 1995, and it is now one of the most repeated findings about memory. Here is a twist. Young children are fooled by such lists less often than grown-ups. A grown-up's richer web of meanings makes their memory stronger, and also easier to mislead.",
+   "examples": [
+    "After a list of thread, pin, eye, sewing, sharp, point, thimble and prick, many people remember 'needle'.",
+    "People who are experts in a subject make more false memories of this kind for words from their subject.",
+    "A false tick on such a list is a sign of a brain that is good at meaning. It is not a sign of a poor memory."
+   ],
+   "perspectives": [
+    {
+     "who": "Charles Brainerd and Valerie Reyna, since the 1990s",
+     "explanation": "The brain stores two traces of every event. One is word-for-word and fades fast. The other is the gist and lasts. Children lean more on the first and adults more on the second, which explains why adults are fooled more often by these lists."
+    },
+    {
+     "who": "Daniel Schacter, at Harvard, in his 2001 book on memory's errors",
+     "explanation": "Errors like this are the price of a memory built to pull out meaning and to generalise. A memory that never made them would be far less useful."
+    }
+   ],
+   "art": "A list of ten sleep words on a card, and beside it a grown-up confidently ticking an eleventh word, 'sleep', that is drawn in dotted letters.",
+   "context": "This card explains the test at the heart of this lesson, and why grown-ups are fooled more than children."
+  },
+  {
+   "concept": "Feeling sure about a memory does not make the memory right",
+   "status": "defined",
+   "definition": "Confidence is how sure a person feels. Accuracy is how closely the memory matches what happened. The two can come apart.",
+   "description": "People trust a vivid memory. In January 1986 the space shuttle Challenger broke apart soon after launch, and the news shocked the United States. The next morning the psychologist Ulric Neisser asked his students to write down where they had been when they heard. Two and a half years later he and Nicole Harsch asked the same students again. About a quarter of them were wrong on every main point. Many others were wrong on some. Yet most rated their memory as very sure. Shown their own handwriting from the first morning, some said, 'That is my writing, but that is not what happened.'",
+   "examples": [
+    "Ask two grown-ups who watched the 2011 cricket World Cup final together where each of them sat. They may both be sure, and disagree.",
+    "After the attacks of 11 September 2001 in the United States, Jennifer Talarico and David Rubin found that memories of hearing the news faded as fast as ordinary memories. Only the feeling of certainty stayed high.",
+    "Strong feeling at the time of an event makes the centre of the memory stick, and often leaves the surrounding details weaker."
+   ],
+   "perspectives": [
+    {
+     "who": "Roger Brown and James Kulik, who named 'flashbulb memories' in 1977",
+     "explanation": "They proposed that a shocking event makes the brain take something like a photograph, fixed and exact."
+    },
+    {
+     "who": "Ulric Neisser, and most memory scientists since 1992",
+     "explanation": "Such memories are told and retold, and rebuilt each time. What is special about them is the vividness and the certainty, not the accuracy."
+    },
+    {
+     "who": "John Wixted and Gary Wells, in a 2017 review",
+     "explanation": "Confidence is not worthless. The first time a witness is asked, under fair conditions, high confidence does go with high accuracy. It is later, after retelling and suggestion, that confidence drifts free of the facts."
+    }
+   ],
+   "art": "Two handwritten notes by the same person dated two and a half years apart, describing the same moment differently, with a meter marked 'sure' pointing to full on both.",
+   "context": "This card tests the common belief that a vivid, certain memory must be a true one."
+  },
+  {
+   "concept": "Can a whole event be remembered that never happened? The evidence and its limits",
+   "status": "debated",
+   "definition": "A rich false memory is a detailed memory of a whole event that did not take place.",
+   "description": "A changed word is small. In 1995 Elizabeth Loftus and Jacqueline Pickrell tried something larger. They gave 24 adults four short stories from their childhood, supplied by a relative. Three were true. One was made up: being lost in a shopping mall at about age five. After two interviews, 6 of the 24 said they remembered being lost, and some added details. In 2023 a larger repeat of the study in Ireland found about one person in three doing so. This finding needs careful handling. It does not show that memories of real events are false. Most memories of important events are right in their main points. If something has happened that worries you, tell a grown-up you trust. Your memory matters and deserves to be heard.",
+   "examples": [
+    "Asking a person to imagine an event in detail, again and again, raises the chance that they later feel it happened.",
+    "Events that fit a person's life are planted far more easily than events that do not."
+   ],
+   "perspectives": [
+    {
+     "who": "Elizabeth Loftus",
+     "explanation": "With suggestion from a trusted person and some imagining, an ordinary adult can come to remember a whole event that never occurred. Courts and interviewers must therefore take great care not to suggest answers."
+    },
+    {
+     "who": "Kathy Pezdek, in studies from 1997",
+     "explanation": "A believable event such as being lost was planted in some people. An unlikely and upsetting one was planted in almost nobody. So the mall study cannot be stretched to every kind of memory."
+    },
+    {
+     "who": "Researchers who work with survivors of harm, such as Chris Brewin and Bernice Andrews",
+     "explanation": "The share of people who form a full false memory in these studies has been overstated. Using such studies to doubt people who report real harm does its own serious damage."
+    }
+   ],
+   "art": "A family photograph album with four pictures, three in full colour and one drawn in dotted outline, and a hand pausing over the dotted one.",
+   "context": "This card looks at how far false memory can go, where scientists disagree, and why care is needed on both sides."
+  },
+  {
+   "concept": "Each time a memory is called up it becomes changeable for a while, and is then saved again",
+   "status": "defined",
+   "definition": "Reconsolidation is the saving-again of a memory after it has been brought back, during which the memory can be strengthened or altered.",
+   "description": "Why should a memory be open to change at all? In 2000 Karim Nader, Glenn Schafe and Joseph LeDoux in New York studied rats who had learned that a certain sound was followed by a small shock. Days later the memory was firmly stored. The scientists played the sound once, which called the memory up. For the next few hours, a chemical that blocks the building of new proteins could weaken that memory. Without the reminder, the same chemical did nothing. So bringing a memory back makes it soft for a time, and it must be built into the brain again. Each recall is a small rewriting.",
+   "examples": [
+    "Donald Lewis's team reported a similar result in 1968, and it was largely set aside for thirty years because it did not fit the idea of a fixed store.",
+    "This may be why a story told many times drifts, and why a memory can be updated with new facts.",
+    "Doctors are studying if this can help people whose frightening memories keep returning. That is a matter for doctors, and the research is still going on."
+   ],
+   "perspectives": [],
+   "one_view": "Reconsolidation has been shown in rats, snails, crabs and people for some kinds of memory. Scientists are still finding which memories reopen and under what conditions.",
+   "art": "A clay tablet with marks on it shown in three stages: hard on a shelf, softened in a hand with one mark being changed, and set hard again on the shelf.",
+   "context": "This card explains the brain mechanism that lets a memory change when it is recalled."
+  },
+  {
+   "concept": "Memory may be built for imagining the future, and not for keeping records",
+   "status": "idea",
+   "definition": "The constructive view holds that the brain stores pieces of the past so that it can join them in new ways to picture what may happen next.",
+   "description": "Why would evolution keep a memory that changes? One idea turns the question round. A record of the past is useful only if it helps with what comes next, and the future is never an exact repeat. A memory made of loose pieces can be joined into scenes that have not happened yet. In 2007 Daniel Schacter and Donna Addis at Harvard found that remembering a past event and imagining a future one light up nearly the same network in the brain. In the same year Demis Hassabis and Eleanor Maguire in London asked people with a damaged hippocampus to imagine standing on a beach. They could name a few things but could not build a whole scene.",
+   "examples": [
+    "Before a first train journey alone, you picture the platform, the ticket and the seat. You build that scene from pieces of other journeys.",
+    "Western scrub jays, who are birds of the crow family, store food for the next morning in the place where they have learned that breakfast will be missing. Nicola Clayton's team at Cambridge reported this in 2007."
+   ],
+   "perspectives": [
+    {
+     "who": "Daniel Schacter and Donna Addis",
+     "explanation": "The flexibility that lets us imagine the future is the same flexibility that lets false details into the past. The errors and the usefulness come from one design."
+    },
+    {
+     "who": "Memory scientists who study accuracy, such as Henry Roediger",
+     "explanation": "Memory also serves the past directly. People need to know who helped them, what is theirs and what was promised. A brain needs both a faithful record and a flexible one, and has systems for each."
+    }
+   ],
+   "art": "A child's head with a row of loose picture tiles inside, and two arrows: one joining tiles into a past birthday scene, one joining the same tiles into a not-yet-taken train journey.",
+   "context": "This card offers one answer to why brains rebuild memories. It is a well-supported idea and not a settled fact."
+  },
+  {
+   "concept": "Where in the brain is a memory kept? Scientists have part of the answer",
+   "status": "debated",
+   "definition": "An engram is the physical change in a brain, or in a body, that holds a particular memory.",
+   "description": "Something must change in a brain when a memory forms. In the 1920s to 1940s the American scientist Karl Lashley taught rats a maze and then removed different parts of the outer brain. No single cut removed the memory. In 1949 the Canadian Donald Hebb proposed that a memory is held in the strengthened connections between neurons. A neuron is a nerve cell, and the connection between two neurons is called a synapse. In 1973 Terje Lømo and Tim Bliss in Norway measured synapses growing stronger after use. In 2012 Xu Liu and Steve Ramirez, in Susumu Tonegawa's laboratory, marked the neurons that were active while a mouse formed one memory. Switching those neurons on later, with light, brought the memory back.",
+   "examples": [
+    "In 2013 the same team switched on the marked neurons of a safe place while the mouse had an unpleasant experience somewhere else. The mouse then behaved as if the safe place had been the unpleasant one.",
+    "Flatworms called planaria can regrow a whole head. In 2013 Tal Shomrat and Michael Levin trained flatworms, cut off their heads, and found that the regrown animals relearned the task faster than untrained ones."
+   ],
+   "perspectives": [
+    {
+     "who": "Most neuroscientists, following Donald Hebb",
+     "explanation": "A memory is a pattern of strengthened synapses spread across many neurons. This fits a very large body of evidence."
+    },
+    {
+     "who": "David Glanzman, at the University of California, Los Angeles, in 2018",
+     "explanation": "His team took RNA, a molecule that carries genetic messages, from trained sea slugs and put the RNA into untrained ones. The untrained sea slugs then behaved somewhat like trained ones. He argues that part of a memory is held inside cells and not only at synapses. Many scientists doubt this and want it repeated."
+    },
+    {
+     "who": "Michael Levin, at Tufts University",
+     "explanation": "The flatworm result suggests that some memory can be held in the body outside the brain. If so, remembering is something cells in general can do, and neurons are specialists at it."
+    }
+   ],
+   "art": "A brain with a scattered pattern of a few dozen lit neurons joined by thick lines, and beside it a flatworm regrowing a head with a small question mark.",
+   "context": "This card follows the hundred-year search for the place where a memory lives, which is not over."
+  },
+  {
+   "concept": "A habit is a memory that acts without being called up, and it is tied to a cue",
+   "status": "defined",
+   "definition": "A habit is an action learned by repetition that a cue sets off without the person deciding to do it.",
+   "description": "Not all memory is for remembering. You reach for the light switch in your own home without thinking where it is. In a new house your hand goes to the wrong wall for days. That is a habit, and it is a kind of procedural memory. At the Massachusetts Institute of Technology, Ann Graybiel recorded neurons deep in the brains of rats learning a maze, in a region called the basal ganglia. At first the neurons were busy the whole way. After many runs they fired at the start and at the end, and were quiet in between. The brain had packed the whole run into one chunk, set off by the cue at the start. The lesson on habits and rewards goes further into why we repeat things.",
+   "examples": [
+    "In a diary study of 2002, Wendy Wood found that people were doing about four in every ten of their daily actions in the same place almost every day, often while thinking of something else.",
+    "People who move house often find old habits easier to change, because the old cues are gone.",
+    "A habit is kept by the place, the time and what came just before. It is not a measure of a person's character."
+   ],
+   "perspectives": [
+    {
+     "who": "Wendy Wood, at the University of Southern California",
+     "explanation": "Habits are mostly set off by surroundings, so changing the surroundings works better than trying harder. Putting the fruit bowl where the biscuit tin was does more than a promise."
+    },
+    {
+     "who": "The Yoga Sutra of Patanjali, sutras 1.12 to 1.14",
+     "explanation": "The text says that the movements of the mind are steadied by abhyasa, which is practice kept up for a long time without a break, and by letting go. It treats repeated practice as a way to build chosen patterns on purpose."
+    }
+   ],
+   "art": "A hand reaching for a light switch on the left wall of a new room while the switch is on the right wall, with a dotted outline of the old room behind.",
+   "context": "This card shows that some of what you remember never passes through remembering at all."
+  },
+  {
+   "concept": "Spacing practice out, and calling a memory up, make it last",
+   "status": "defined",
+   "definition": "The spacing effect is that learning spread over several days lasts longer than the same learning done in one sitting. The testing effect is that calling a memory up strengthens it more than reading the material again.",
+   "description": "If every recall rebuilds a memory, then recall should be good practice. It is. In 2006 Henry Roediger and Jeffrey Karpicke gave students a short passage to learn. One group read it four times. Another group read it once and then wrote down what they could remember three times, without looking. After five minutes the readers did a little better. After a week the group who had practised recalling remembered about 61 parts in 100. The readers remembered about 40. Ebbinghaus had already found in 1885 that practice spread over days beats the same practice in one day. Sleep between the sessions helps too, as the lesson on body clocks and sleep explains.",
+   "examples": [
+    "Telling someone at dinner what you learned today is a recall, and strengthens the memory.",
+    "Reading a page again feels easy and therefore feels like learning. Shutting the book and saying what was on the page feels harder and works better.",
+    "Bees taught a scent in three spaced lessons remember it for days. Bees given the same three lessons close together forget within a day or two."
+   ],
+   "perspectives": [],
+   "one_view": "The spacing and testing effects have been found for over a century, in many ages and subjects. No serious view disputes them, though schools still use them less than the evidence suggests.",
+   "art": "Two calendars: one with all the practice crammed into a single day, one with small practice marks on four separate days, and a bar chart showing the second lasting longer.",
+   "context": "This card turns the science of rebuilding into two practical findings about learning."
+  },
+  {
+   "concept": "People have built ways to keep a memory exact: the recitation methods of the Vedas",
+   "status": "defined",
+   "definition": "An oral tradition is knowledge kept and passed on by speaking and listening, without writing.",
+   "description": "If ordinary memory keeps the gist and loses the words, how did people keep long texts exact before writing was common? In India, reciters of the Vedas solved this with method. The Rig Veda has more than ten thousand verses. A student first learns the running text. Then the student learns the same text as separate words. Then in pairs: first and second word, second and third. Then in more complicated weaves, forwards and backwards, called jata and ghana. A slip in one pattern shows up against the others, as a wrong sum shows up when checked another way. The words were carried by their sound and order, and not by their gist. UNESCO placed the tradition of Vedic chanting on its list of the world's heritage in 2008.",
+   "examples": [
+    "For most of history this training was open only to boys of some castes. That was a rule of society and had no basis in anyone's ability to remember.",
+    "Aboriginal peoples of Australia carry stories of a time when the sea was lower and the coast lay farther out. In 2016 Patrick Nunn and Nicholas Reid matched 21 such stories to sea levels of more than 7,000 years ago.",
+    "Tamil villuppattu singers and Manipuri storytellers hold hours of verse with the help of rhythm, tune and a fixed order of scenes."
+   ],
+   "perspectives": [
+    {
+     "who": "Scholars of the Vedas such as Frits Staal",
+     "explanation": "The weaving patterns work like the checking codes used in computers today. Staal held that the tradition treated the text as pure sound to be preserved, apart from meaning."
+    },
+    {
+     "who": "Scholars of oral epics such as Albert Lord, in 1960",
+     "explanation": "Most oral traditions do not keep words exact. Singers of long epics rebuild the song each time from stock phrases and scenes, as Bartlett's students rebuilt a story. Word-for-word keeping, as in Vedic chanting, is rare and takes special method."
+    }
+   ],
+   "art": "A teacher and a student sitting face to face, and between them a line of word-blocks shown in three patterns: in a row, in overlapping pairs, and in a back-and-forth weave.",
+   "context": "This card shows how people engineered a memory that does not drift, using sound and pattern."
+  },
+  {
+   "concept": "Memory is also kept outside the head: in writing, in phones and in other people",
+   "status": "debated",
+   "definition": "External memory is information kept outside a brain, in marks, objects, machines or other people, that a person can call on.",
+   "description": "A shopping list remembers for you. So do a calendar, a knotted string, a phone and a friend who is good with names. Is that still your memory? In Plato's dialogue the Phaedrus, written about 370 BCE, Socrates tells of an Egyptian king who is offered the invention of writing. The king refuses the gift. He says that writing will plant forgetfulness in people, because they will stop using their own memory. People say the same of phones today. In 2011 Betsy Sparrow's team found that people remembered a fact less well when they expected a computer to save it. They remembered better where the fact was saved.",
+   "examples": [
+    "The Inca people of the Andes kept records of people, stores and taxes on knotted cords called khipu, without writing.",
+    "Couples and close friends often share memory: one remembers the dates and the other the faces. The psychologist Daniel Wegner studied this in 1985.",
+    "Some later studies did not find Sparrow's first result as strongly, so the size of the effect is still argued."
+   ],
+   "perspectives": [
+    {
+     "who": "Socrates, as written by Plato in the Phaedrus",
+     "explanation": "Writing gives the look of wisdom without the substance. A person who reads much and remembers little will seem to know a great deal and understand little."
+    },
+    {
+     "who": "The philosophers Andy Clark and David Chalmers, in 1998",
+     "explanation": "If a man with memory loss always carries a notebook and trusts it as others trust their memory, the notebook is part of his mind. They hold that minds have always spread into tools and other people."
+    },
+    {
+     "who": "Teachers and scientists who study learning, such as Daniel Willingham",
+     "explanation": "Looking a fact up does not replace knowing it. Thinking uses what is already in the head, and a person cannot notice a link between two facts when one of them is only in a phone."
+    }
+   ],
+   "art": "A child's head with dotted lines running out to a shopping list, a knotted cord, a phone and a friend, each holding one small picture tile.",
+   "context": "This card asks where a person's memory ends, a question that is 2,400 years old and newly sharp."
+  },
+  {
+   "concept": "Other animals remember events, places and each other, and how like ours their remembering is remains open",
+   "status": "debated",
+   "definition": "Episodic-like memory is the name scientists use when a non-human animal shows that they remember what happened, where and when.",
+   "description": "Endel Tulving, who named episodic memory, held for years that only people can travel back in mind to a past event. In 1998 Nicola Clayton and Anthony Dickinson tested western scrub jays. The birds hid wax worms, which they love but which spoil within days, and peanuts, which keep. Given a choice after four hours, the jays went to where they had hidden worms. After five days, they went to the peanuts. They remembered what they had hidden, where and how long ago. A Clark's nutcracker, a bird of North American mountains, buries tens of thousands of seeds in thousands of spots each autumn and finds most of them months later, under snow. Elephant families are led by the oldest female, and families with older leaders respond better to danger.",
+   "examples": [
+    "In 2001 Karen McComb's team in Kenya found that elephant families with older matriarchs were better at telling the calls of familiar elephants from those of strangers.",
+    "Honeybees remember the time of day at which a flower gives nectar, and return at that hour.",
+    "The lesson on thinking and memory for Class 3 describes memory in plants and in living beings without brains."
+   ],
+   "perspectives": [
+    {
+     "who": "Endel Tulving",
+     "explanation": "The jays show memory of what, where and when. That does not show that a jay re-lives the moment as a person does. Without language, he argued, we cannot know."
+    },
+    {
+     "who": "Nicola Clayton",
+     "explanation": "The same standard should be applied to all animals. We accept that a small child remembers events before the child can say so. The behaviour of the jays is the same kind of evidence."
+    }
+   ],
+   "art": "A blue-grey jay standing over two hiding places in a tray of sand, one marked with a worm and one with a peanut, and a small calendar showing five days passed.",
+   "context": "This card looks at remembering in other animals and at the limits of what experiments can tell us about it."
+  },
+  {
+   "concept": "Indian thinkers argued over whether memory is a source of knowledge",
+   "status": "idea",
+   "definition": "In Indian philosophy, smriti is the word for memory, and a pramana is a trusted way of coming to know something.",
+   "description": "Can you know something because you remember it? Indian thinkers took sides on this long ago. The Yoga Sutra of Patanjali, in sutra 1.11, defines memory as not letting slip an object once experienced. In sutra 1.6 it lists memory among five movements of the mind, beside right knowing, error, imagining and sleep. So this text places memory near imagining, and apart from right knowing. The Nyaya school went further. It held that memory is not a pramana, because memory only brings back what another source once gave. Jain thinkers disagreed. They counted memory as a valid way of knowing in its own right. The findings in this lesson give each side something.",
+   "examples": [
+    "A Nyaya thinker would point to the word nobody said: memory handed over something no source ever gave.",
+    "A Jain thinker would point out that without memory nobody could recognise a friend, follow an argument or learn at all.",
+    "Indian thinkers used the word samskara for the trace that an experience leaves, which later ripens into memory or habit. It is close to what scientists now call an engram."
+   ],
+   "perspectives": [
+    {
+     "who": "The Nyaya school, in the Nyaya Sutra tradition, from about 2,000 years ago",
+     "explanation": "Knowledge must be new and must match its object. Memory is second-hand and can drift, so it is not counted as a source of knowledge."
+    },
+    {
+     "who": "Jain philosophers such as Akalanka, in about the 8th century CE",
+     "explanation": "Memory, recognition and reasoning are valid indirect knowledge. A memory that matches what happened is true knowledge, whatever its origin."
+    }
+   ],
+   "art": "Two seated scholars facing each other with a palm-leaf book between them, one pointing back over the shoulder to a past scene, the other holding up a hand as if weighing it.",
+   "context": "This card shows that the question 'can memory be trusted?' was debated in India long before the experiments."
+  },
+  {
+   "concept": "Knowing how memory works has changed how witnesses are questioned",
+   "status": "defined",
+   "definition": "An eyewitness is a person who saw an event and later reports it, for example to the police or a court.",
+   "description": "For a long time courts treated a confident eyewitness as the best evidence there is. Then a new kind of evidence, DNA testing, made it possible to check old cases. In the United States, the Innocence Project has found that mistaken eyewitnesses played a part in about seven of every ten cases where DNA later cleared a person. The witnesses were mostly honest. Their memories had been rebuilt. So the methods changed. In 1984 Ronald Fisher and Edward Geiselman designed the cognitive interview. The interviewer asks the witness to describe everything freely first, and avoids questions that contain an answer. In a fair line-up, the officer running it does not know who the suspect is, and so cannot give a hint.",
+   "examples": [
+    "'What did you see?' is an open question. 'Was the scooter red?' is a leading question, because it puts 'red' into the memory.",
+    "A witness's level of confidence is now written down at the first identification, before anything can raise it.",
+    "Photographs, recordings and written notes made at the time are valued because they do not rebuild themselves."
+   ],
+   "perspectives": [],
+   "one_view": "Courts and police in many countries have adopted these methods on the strength of the research. They are uses of findings that are agreed.",
+   "art": "A row of similar-looking people behind glass, a witness looking carefully, and an officer standing with their back turned so that no hint can pass.",
+   "context": "This card shows one place where the science of rebuilt memory is used to treat people more fairly."
+  },
+  {
+   "concept": "Does memory make you who you are? Nobody has settled it",
+   "status": "idea",
+   "definition": "Personal identity is what makes a person the same person over time.",
+   "description": "If your memories are rebuilt each time, and your memories are what make you 'you', what are you? In 1694 the English philosopher John Locke wrote that a person is the same person as far back as their memory reaches. In 1785 the Scottish philosopher Thomas Reid found a hole in this. An old general remembers being a young officer. The young officer remembered being a boy. The general has forgotten the boy. So is the general the boy, or not? Real lives test the idea too. In 1985 an illness destroyed the hippocampus of the British musician Clive Wearing. He cannot keep a new memory for more than some seconds. He still knows and loves his wife Deborah, and he can still conduct a choir.",
+   "examples": [
+    "People living with dementia lose many memories. Those who care for them say that the person's ways of loving, joking and enjoying music often remain. They are still someone, and are owed the same respect.",
+    "In 2006 James McGaugh's team described a woman, Jill Price, who can recall almost every day of her life since her teens. A 2013 study found that people with this ability still form false memories like everyone else."
+   ],
+   "perspectives": [
+    {
+     "who": "John Locke, in his Essay Concerning Human Understanding, second edition, 1694",
+     "explanation": "Sameness of person lies in sameness of consciousness, reaching back through memory. What I cannot remember doing, in his view, was not done by this person."
+    },
+    {
+     "who": "The Buddha's teaching of anatta, as given in the Milindapanha, a Pali text of about 2,000 years ago",
+     "explanation": "The monk Nagasena tells King Milinda that a person is like a flame burning through the night. The flame of the last watch is neither the same as the flame of the first watch nor another one. There is a continuing stream, with no fixed self inside it."
+    },
+    {
+     "who": "Advaita Vedanta",
+     "explanation": "Memories come and go, so they cannot be what you are. What you are is the awareness to which every memory, true or false, appears."
+    }
+   ],
+   "art": "A lamp burning at dusk, at midnight and at dawn, with a child, an adult and an elder each sitting beside one of the three flames.",
+   "context": "This card follows the science of memory to the question of who is doing the remembering."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Electrically stimulating the brain does not play back stored recordings of the past.",
+   "evidence": "In the 1940s and 1950s the surgeon Wilder Penfield touched the brains of awake patients with a weak electric current during operations in Montreal, and some reported scenes. This was taken as proof of a permanent record. In 1980 Elizabeth and Geoffrey Loftus went through his reports and found that only a small share of patients reported anything like a memory, and most of those reports were dreamlike and could not be checked."
+  },
+  {
+   "text": "London taxi drivers who memorise the city's streets have a larger rear part of the hippocampus than other people.",
+   "evidence": "Eleanor Maguire's team scanned 16 drivers in 2000. The longer a driver had worked, the larger the region. A later study followed trainees and found the change only in those who passed the test, so the learning caused the growth."
+  },
+  {
+   "text": "Giving a scent again during deep sleep strengthens what was learned with that scent.",
+   "evidence": "In 2007 Björn Rasch's team had people learn card positions while smelling roses. With the smell given again in deep sleep, they recalled about 97 in 100 the next day, against about 86 without."
+  },
+  {
+   "text": "Even people who can recall nearly every day of their lives form false memories.",
+   "evidence": "In 2013 Lawrence Patihis tested 20 people with this rare ability on word lists and on altered accounts of events. They were fooled about as often as other people of their age."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Part of a memory is stored inside cells as molecules, and can be moved from one animal to another.",
+   "who": "David Glanzman's team, University of California, Los Angeles, in 2018",
+   "for": "RNA taken from sea slugs trained to pull in their gills for longer made untrained sea slugs do the same. RNA from untrained ones did not.",
+   "against": "The change moved was a simple, general readiness and not a specific memory. The result awaits repeating by other laboratories. Decades of evidence tie memory to synapses.",
+   "status": "minority",
+   "context": "Most scientists hold that memories live in the connections between neurons. This finding questions that and is not yet accepted."
+  },
+  {
+   "claim": "Relying on phones and search engines is weakening human memory.",
+   "who": "Betsy Sparrow and colleagues in 2011, and many writers since",
+   "for": "People remember a fact less well when they expect it to be saved. People who use a map on a phone learn a new town's layout less well than those who find their own way.",
+   "against": "Some repeats of Sparrow's study found weaker effects. People have always shared memory with books and with each other, and the freed attention can go to other thinking. The same alarm was raised about writing.",
+   "status": "debated",
+   "context": "This is a present-day argument with evidence on both sides, and it echoes one from ancient Greece."
+  },
+  {
+   "claim": "Only people have true memory of past events. Other animals only learn rules.",
+   "who": "Endel Tulving, for much of his career",
+   "for": "Re-living a past moment as 'mine' cannot be shown without language. What-where-when behaviour could come from a sense of how stale a memory is, without any re-living.",
+   "against": "Scrub jays, rats, apes and cuttlefish pass the tests that were set. Demanding language rules out every non-human animal before the test begins. Tulving himself softened his view late in life.",
+   "status": "debated",
+   "context": "The argument is about what evidence could ever show us another being's inner experience."
+  },
+  {
+   "claim": "Everything a person has ever experienced is permanently recorded in the brain, and could be recovered with the right method.",
+   "who": "Wilder Penfield in the 1950s, and a common belief since",
+   "for": "Penfield's patients reported vivid scenes when the brain was stimulated. Forgotten things do sometimes return with a strong cue.",
+   "against": "Penfield's reports were rare and dreamlike. Experiments since Bartlett show that people rebuild memories. No method has ever recovered a checkable complete record.",
+   "status": "rejected",
+   "context": "This once-popular idea is the 'recording' picture of memory, which this lesson's evidence overturns."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "If a true memory and a false memory feel exactly the same from inside, how can you ever know which one you have?",
+   "kind": "deep",
+   "hint": "Think about what you could check outside your own head, and what you would do where nothing can be checked."
+  },
+  {
+   "q": "Your memory of your fifth birthday has been rebuilt many times. Is it a memory of the birthday, or of the last time you remembered it?",
+   "kind": "deep",
+   "hint": "Follow one memory back through each telling, and ask where the pieces came from each time."
+  },
+  {
+   "q": "Two honest people remember the same event differently. Is there still one true thing that happened? How would anyone find it?",
+   "kind": "deep",
+   "hint": "List the kinds of trace an event leaves besides memories."
+  },
+  {
+   "q": "If you lost every memory of your life but still loved the same music and the same people, would you still be you?",
+   "kind": "big",
+   "hint": "Think about Clive Wearing, and what stayed. Locke, Nagasena and the Advaita thinkers each give a different answer."
+  },
+  {
+   "q": "Should a court ever send someone to prison on the word of one confident witness?",
+   "kind": "big",
+   "hint": "Weigh what happens if honest witnesses are ignored against what happens if rebuilt memories are trusted."
+  },
+  {
+   "q": "A notebook, a phone and a grandmother all hold things you would otherwise forget. Are they part of your memory? Are they part of your mind?",
+   "kind": "deep",
+   "hint": "Ask what makes the memory in your head 'yours', and see if the same test fits the notebook."
+  },
+  {
+   "q": "A scrub jay digs up the worms after four hours and the peanuts after five days. What more would you need to see before saying the jay remembers the day of hiding?",
+   "kind": "deep",
+   "hint": "Ask what evidence you have that another person re-lives a past moment."
+  },
+  {
+   "q": "Whole peoples remember their past through stories retold for generations. If each telling rebuilds the story, what is history?",
+   "kind": "big",
+   "hint": "Compare a tradition that keeps the gist with one that keeps the exact words. Think about what each is good for."
+  },
+  {
+   "q": "If forgetting helps a brain to find what matters, would you choose a memory that kept everything?",
+   "kind": "big",
+   "hint": "Think about Solomon Shereshevsky's difficulty with stories."
+  }
+ ],
+ "story": {
+  "title": "The Night of the Cyclone Had Three Endings",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in a village in Thanjavur district, Tamil Nadu. Thamarai, Selvi, Ravi, Vasantha and the goat are imagined. What is real: Cyclone Gaja crossed this coast in November 2018 and felled lakhs of coconut trees. Singers of Tamil hymns learn fixed tunes and words from a teacher. People's memories of one shared event do differ in the ways shown.",
+  "text": [
+   "Every year at Pongal the whole family slept at Vasantha paatti's house, and every year somebody told the story of the cyclone. This year Thamarai, who was ten, was old enough to notice a problem with it.",
+   "'The wind took the cowshed roof at midnight,' said her aunt Selvi, stirring the pot. 'I ran out in the rain and untied the goat. I carried her in on my shoulders.'",
+   "'You did not,' said Thamarai's uncle Ravi, laughing. 'I carried the goat. You were holding the door shut. I still have the mark where she kicked me.' He pulled up his sleeve. There was a mark.",
+   "'That mark is from the bicycle,' said Selvi.",
+   "Thamarai looked from one to the other. They were not joking. Each of them could see it. She had been two years old that night, and she remembered nothing, so she could not help.",
+   "'Paatti,' she said. 'Who carried the goat?'",
+   "Vasantha paatti was shelling groundnuts and did not look up. 'I did,' she said. 'They were both under the cot.'",
+   "Everyone shouted at once. When the noise died down, Thamarai said, 'But somebody is wrong. Two of you are wrong. How can you all be so sure?'",
+   "'Because we have each told it thirty times,' said Paatti. 'Every time you tell a thing, you make it again. A little of what happened, a little of what makes sense, a little of what you wish. Selvi is brave, so in her telling she is out in the rain. Ravi always comes away with a bruise, so in his there is a kick. And I am the grandmother, so naturally I saved everyone.' She shelled another nut. 'I do not say this to tease. I truly see myself carrying that goat. I also know that seeing it proves nothing.'",
+   "Ravi went to the steel cupboard and came back with an old phone. 'Wait. I took a video that night. I never looked at it again.' The screen was cracked, but it lit. The video was dark and full of wind. A torch swung. A door banged. Then, for two seconds, the torch found the goat. She was standing in the kitchen, dry, eating a banana leaf. Nobody was carrying her. The cowshed roof, behind her through the door, was still on.",
+   "'She walked in by herself,' said Thamarai. 'Before the roof even went.'",
+   "Nobody spoke. Selvi sat down. 'But I remember the weight of her,' she said quietly. 'On my shoulders.'",
+   "'I remember the kick,' said Ravi.",
+   "Thamarai felt a little dizzy. 'Then is everything like this? Is nothing we remember real?'",
+   "'Come here,' said Paatti. She began to sing. It was a hymn Thamarai had heard a hundred times, slow and winding. Then Selvi joined, and Ravi. All three voices turned at the same places and landed on the same words. 'I learned that from my teacher when I was eight,' said Paatti. 'Sixty-two years ago. She learned it from hers. Not one word has moved. Do you know why?'",
+   "Thamarai thought. 'Because of the tune. If you put in a wrong word, it would not fit.'",
+   "'The tune, the beat, the rhyme, and the three of us checking each other. That is a memory with a frame around it. The cyclone story had no frame. So it grew, like a creeper with no stick.'",
+   "'So we can keep words exactly, if we build a frame,' said Thamarai. 'And without one we keep only…' She stopped. 'What did you keep? All three of you got the goat wrong.'",
+   "Paatti put down the groundnuts. 'What do the three stories agree on?'",
+   "Thamarai counted on her fingers. 'There was a cyclone. It was night. Everyone was frightened. And each of you remembers saving somebody smaller than you.'",
+   "'That part I would stand by,' said Paatti. 'Not who carried whom. That in this house, on that night, everybody reached for somebody else.'",
+   "Outside, the new coconut palms planted after the cyclone were already taller than the roof. Thamarai looked at them and then at the cracked phone. 'Paatti,' she said, 'the video shows what the goat did. Does it show what the night was?'"
+  ],
+  "epiphany": "Each telling of a memory builds it again from what happened, what makes sense and who the teller is. A memory with a frame, such as a tune checked by other singers, can stay exact for generations. A memory without one keeps something else: what the event meant to the people in it.",
+  "ask": [
+   "Three people each clearly remembered carrying the goat. What might have made each memory grow the way it did?",
+   "Why had the hymn not changed in sixty-two years when the cyclone story changed in a few?",
+   "The video showed the goat walking in alone. Does that make the three memories worthless? What did they still hold?",
+   "Is there something you remember clearly that you could check against a photograph or another person?"
+  ],
+  "art": [
+   "A crowded kitchen at Pongal with a pot on the stove, an aunt and an uncle each pointing at themselves, and a girl looking from one to the other.",
+   "A grandmother shelling groundnuts without looking up, saying something that makes everyone turn.",
+   "A cracked phone screen showing a dark video in which a torch beam lights a goat calmly eating a banana leaf in a kitchen.",
+   "Three people of different ages singing together with the same open mouths, and young coconut palms taller than the roof outside the window."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For more than two thousand years, people pictured memory as a store of copies. Plato compared it to marks pressed in wax. The picture fitted daily life, because much of what we remember is close enough to pass. In 1885 Hermann Ebbinghaus began to measure memory, and he too treated it as a trace that fades. In 1932 Frederic Bartlett asked people to retell an unfamiliar story and found that they rebuilt it to fit what they knew. His work was little used for forty years, because it was hard to put in numbers. In the 1950s Wilder Penfield's reports of scenes called up by electric current seemed to prove a permanent record. Then, in 1974, Elizabeth Loftus showed with a single changed word that later information enters a memory. She went on to show how witnesses' memories shift, and she met strong opposition. In 1992 Ulric Neisser and Nicole Harsch showed that vivid, certain memories can be wrong. In 2000 Karim Nader's team found the mechanism in the brain: a recalled memory becomes soft and is built again.",
+  "who": "Hermann Ebbinghaus, Frederic Bartlett, Brenda Milner, Elizabeth Loftus, Ulric Neisser, Nicole Harsch, Karim Nader",
+  "when": "1885 to 2000",
+  "wrong_idea": "Memory is a recording, and remembering plays it back. It was believable because most everyday memories are close enough to the truth that nobody checks them."
+ },
+ "roots": {
+  "context": "We have been learning that a memory is built again each time it is called up. Now we ask what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Word Nobody Said Test, a grown-up may have ticked a word you never read out, and felt sure. Their brain had kept the meaning of the list and built the words again from it. The true words and the built word felt the same to them. So remembering is something a mind does now, with what was kept and what is known today.",
+   "habit": "We speak of 'my memories' as things we have, stored safely like photographs in a box. That label makes the past look finished and separate from the person who is remembering it today.",
+   "evidence": "The ticks on your sheet. Most grown-ups tick at least one of the four words that were never read, and many rate that tick 'very sure'. If your grown-up ticked none, that is a result too, and it does happen. Try a second person, or a longer wait before the ticking."
+  },
+  "three": {
+   "who_am_i": "The story of your life is not kept in one piece somewhere. You build it each time you tell it, from traces and from who you are now. So the one who remembers is always present, here and awake. You can ask who that one is.",
+   "what_is_life": "Every living being carries their past in their present form. A flatworm, a scrub jay and a reciter of verses are each changed by what happened and use the change later. Remembering is one of the things life does, in many kinds of bodies.",
+   "what_is_this_world": "Nobody can visit the past. It is known only through traces that exist now: a memory, a photograph, a tree ring, old light from a star. Each trace must be read by someone in the present. The world's past and the one who reads it cannot be pulled fully apart."
+  },
+  "thread": "The test showed a brain making a past that never happened, and feeling certain about it. The same building makes your true memories. So what you call the past always comes to you through a present act of mind. This does not mean nothing happened. It means the knower is part of everything known. Consciousness is the ground in which every memory, true or false, appears, and to look for the one who remembers is to turn towards that ground. Many scientists explain remembering without this step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Yoga Sutra of Patanjali, sutras 1.6 and 1.11",
+    "teaching": "Memory is one of five movements of the mind, listed with right knowing, error, imagining and sleep. Memory is defined as not letting slip an object once experienced. The text teaches that one who watches these movements is not any of them.",
+    "link": "Science now also places memory close to imagining, since nearly the same brain network does both. The sutra's further claim, that there is a watcher apart from the movements, is a teaching and not a finding."
+   },
+   {
+    "source": "Milindapanha, the dialogue of the monk Nagasena and King Milinda, in the questions on identity",
+    "teaching": "A lamp burns all night. Is the flame of the first watch the same as the flame of the last watch? Nagasena answers that it is neither the same nor another. So too a person continues, without a fixed thing that stays unchanged.",
+    "link": "A memory that is rebuilt at every recall is like that flame: continuous with what came before and never identical to it. The lesson's science describes the flame. The text draws a conclusion about the self."
+   },
+   {
+    "source": "Augustine of Hippo, Confessions, book 10, written about 400 CE in North Africa",
+    "teaching": "Augustine walks through what he calls the fields and wide palaces of memory, and is amazed. He says that the mind is too narrow to hold itself, and asks where the part that it cannot hold might be.",
+    "link": "Augustine pictured a storehouse, which the science has revised. His wonder still stands: the one who searches memory cannot find the searcher there."
+   }
+  ],
+  "science": [
+   {
+    "text": "Recalling a memory makes it changeable for some hours before it is saved again.",
+    "status": "settled"
+   },
+   {
+    "text": "Why there is an inner experience of remembering at all, and not only the brain activity, is not explained by any accepted theory.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "The Nyaya school of Indian philosophy, and most scientists who study memory",
+   "view": "The past happened in one definite way, whatever anyone remembers. Memories are physical traces in a brain, and they can be more or less accurate. With records, cross-checking and care, people can come close to the facts. That memory is rebuilt is a reason for careful method. It is not a reason to say that the past depends on a mind."
+  },
+  "practice": {
+   "title": "Watching a memory arrive",
+   "mins": 3,
+   "say": "Sit quietly and close your eyes. Take two slow breaths. Now let a memory from last week come, any ordinary one. Do not hold on to it. Just look. Is it a picture, a sound or a feeling? Are you seeing through your own eyes or from outside? Now notice one more thing. The memory is from last week, but the looking is happening now. Rest for a few breaths with the one who is looking. Then open your eyes.",
+   "kid": "Close your eyes and take two slow breaths. Let a memory from last week come. Is it a picture, a sound or a feeling? Now notice this: the memory is from last week, but you are looking at it right now. Stay for a few breaths with the one who is looking."
+  },
+  "ask": [
+   "A memory is from the past, but remembering happens now. So where is the past?",
+   "If your life story is rebuilt at each telling, who is the one telling it?",
+   "A hymn can be kept exact for centuries and a family story drifts in a few years. Which of them is 'memory'?"
+  ],
+  "art": "A child sitting with eyes closed, a small glowing scene of last week floating in front, and a soft light behind the child's head showing the one who looks."
+ },
+ "open_questions": [
+  {
+   "q": "Where exactly is a memory stored?",
+   "why_open": "Strengthened synapses are the leading answer and have strong evidence. Findings in sea slugs and flatworms suggest that something may also be kept inside cells or outside the brain. These findings are disputed and still being tested."
+  },
+  {
+   "q": "Do other animals re-live past events, or only use what they learned?",
+   "why_open": "Birds, apes and other animals pass tests of what, where and when. No test yet shows what remembering is like for them, and scientists do not agree on what evidence would."
+  },
+  {
+   "q": "Why do people remember almost nothing from before the age of about three?",
+   "why_open": "Babies plainly learn and remember for days and weeks. Ideas include a hippocampus still being built, fast growth of new neurons overwriting old traces, and the absence of language to frame events. None has been confirmed."
+  },
+  {
+   "q": "Is using phones and the internet changing human memory?",
+   "why_open": "Some studies find that people keep less of what they expect a machine to keep. Others find little effect. Long-term studies across a childhood have not yet been done."
+  },
+  {
+   "q": "Why is there an inner experience of remembering at all?",
+   "why_open": "Science can follow the neurons that fire when a memory returns. It has no accepted account of why this comes with a felt scene. This is part of the wider open problem of consciousness."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids philosophy and writer rules: consciousness as the ground, minds not only human, many views, say where science runs out"
+  ],
+  "science": [
+   "Bartlett, F. C. (1932). Remembering: A Study in Experimental and Social Psychology. Cambridge University Press.",
+   "Ebbinghaus, H. (1885). Über das Gedächtnis (Memory: A Contribution to Experimental Psychology).",
+   "Miller, G. A. (1956). The magical number seven, plus or minus two. Psychological Review. And Cowan, N. (2001). The magical number 4 in short-term memory. Behavioral and Brain Sciences.",
+   "Inoue, S. and Matsuzawa, T. (2007). Working memory of numerals in chimpanzees. Current Biology.",
+   "Milner, B. (1962). Les troubles de la mémoire accompagnant des lésions hippocampiques bilatérales. And Scoville, W. B. and Milner, B. (1957). Journal of Neurology, Neurosurgery and Psychiatry.",
+   "Loftus, E. F. and Palmer, J. C. (1974). Reconstruction of automobile destruction. Journal of Verbal Learning and Verbal Behavior.",
+   "Roediger, H. L. and McDermott, K. B. (1995). Creating false memories: remembering words not presented in lists. Journal of Experimental Psychology: Learning, Memory, and Cognition.",
+   "Brainerd, C. J., Reyna, V. F. and Ceci, S. J. (2008). Developmental reversals in false memory. Psychological Bulletin.",
+   "Neisser, U. and Harsch, N. (1992). Phantom flashbulbs. In Affect and Accuracy in Recall. Cambridge University Press.",
+   "Loftus, E. F. and Pickrell, J. E. (1995). The formation of false memories. Psychiatric Annals. And Murphy, G. and others (2023). Lost in the mall again. Memory.",
+   "Nader, K., Schafe, G. E. and LeDoux, J. E. (2000). Fear memories require protein synthesis in the amygdala for reconsolidation after retrieval. Nature.",
+   "Schacter, D. L. and Addis, D. R. (2007). The cognitive neuroscience of constructive memory. Philosophical Transactions of the Royal Society B.",
+   "Liu, X., Ramirez, S. and others (2012). Optogenetic stimulation of a hippocampal engram activates fear memory recall. Nature.",
+   "Shomrat, T. and Levin, M. (2013). An automated training paradigm reveals long-term memory in planarians and its persistence through head regeneration. Journal of Experimental Biology.",
+   "Wood, W., Quinn, J. M. and Kashy, D. A. (2002). Habits in everyday life. Journal of Personality and Social Psychology.",
+   "Roediger, H. L. and Karpicke, J. D. (2006). Test-enhanced learning. Psychological Science.",
+   "Clayton, N. S. and Dickinson, A. (1998). Episodic-like memory during cache recovery by scrub jays. Nature.",
+   "Sparrow, B., Liu, J. and Wegner, D. M. (2011). Google effects on memory. Science.",
+   "Nunn, P. D. and Reid, N. J. (2016). Aboriginal memories of inundation of the Australian coast. Australian Geographer.",
+   "Patihis, L. and others (2013). False memories in highly superior autobiographical memory individuals. Proceedings of the National Academy of Sciences.",
+   "Yoga Sutra 1.6, 1.11 to 1.14. Milindapanha. Plato, Theaetetus and Phaedrus. Augustine, Confessions, book 10. Locke, Essay Concerning Human Understanding, book 2, chapter 27."
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The routine parts are to be written from these cards. The main investigation makes the child the experimenter and a grown-up the one tested, so the child's own memory is never put under pressure. Every card that mentions errors says that they are how a healthy memory works. The card on rich false memories says plainly that most memories of important events are right in their main points and that a child who is worried about something should tell a trusted grown-up. Later helpers must keep that line. Memory loss and dementia are described kindly, with no advice. The lessons on habits (Class 4), on sleep (Class 5) and on thinking and memory (Class 3) are each pointed to once and not repeated.",
+  "main_investigation": "The Word Nobody Said Test. The child is the scientist. The child reads four lists of ten linked words aloud to a grown-up, one word every two seconds. Each list points to one word that is left out, for example sleep, sweet, rain and needle. After a two-minute chat about something else, the grown-up gets a sheet of 24 words: 12 that were read, 8 unrelated words that were not, and the 4 left-out words. The grown-up ticks each word they heard and marks how sure they are. The child predicts beforehand how many wrong ticks there will be and where. Then the child scores the sheet and, if they like, swaps roles with four new lists. It can be done over a phone call with a relative. Backup: if the grown-up ticks none of the four, lengthen the chat to ten minutes or try a second person.",
+  "verify": [
+   "The four custom word lists must be tried on several adults to confirm that they produce the left-out word often. The published lists are in American English, and the Indian ones are new.",
+   "Miller 1956 and Cowan 2001. Ayumu study 2007 and the comparison with students.",
+   "Henry Molaison: operation 1953, both hippocampi, Milner's mirror-drawing study 1962, three days, studied for more than fifty years.",
+   "Ebbinghaus 1885 figures: about four in ten lost at 20 minutes, about two in three at one day. Shereshevsky and Luria, about thirty years.",
+   "Bartlett 1932: 'The War of the Ghosts' as a Chinook story, and the changes reported.",
+   "Loftus and Palmer 1974: about 34 and 41 miles per hour, about one in three against one in seven for glass.",
+   "Deese 1959, Roediger and McDermott 1995. Developmental reversal: children fooled less often than adults on these lists.",
+   "Neisser and Harsch: next morning, two and a half years, about a quarter wrong on every main point. Talarico and Rubin. Wixted and Wells 2017. Brown and Kulik 1977.",
+   "Loftus and Pickrell 1995: 6 of 24. The 2023 Irish repeat: about one in three. Pezdek 1997. The views attributed to Brewin and Andrews.",
+   "Nader, Schafe and LeDoux 2000. The 1968 study by Lewis's team.",
+   "Schacter and Addis 2007. Hassabis and Maguire 2007 beach task. Clayton 2007 breakfast planning in scrub jays.",
+   "Lashley, Hebb 1949, Bliss and Lømo 1973, Liu and Ramirez 2012 and 2013, Shomrat and Levin 2013, Glanzman 2018.",
+   "Graybiel's rat maze recordings. Wood 2002: about four in ten daily actions.",
+   "Roediger and Karpicke 2006: about 61 against 40 after a week, four readings against one reading and three recalls. Bee spaced-learning finding.",
+   "Vedic recitation: more than ten thousand verses in the Rig Veda, the pada, krama, jata and ghana patterns, UNESCO 2008. Staal's and Lord's views.",
+   "Nunn and Reid 2016: 21 stories, more than 7,000 years.",
+   "Phaedrus passage and date. Sparrow 2011 and later repeats. Wegner 1985. Clark and Chalmers 1998. Khipu.",
+   "Clayton and Dickinson 1998: four hours and five days. Clark's nutcracker cache numbers. McComb 2001. Tulving's later softening of his view.",
+   "Yoga Sutra 1.6, 1.11 and 1.12 to 1.14. Nyaya on memory not being a pramana. Jain view and Akalanka's date. Samskara.",
+   "Innocence Project figure of about seven in ten. Fisher and Geiselman 1984.",
+   "Locke 1694 second edition. Reid 1785 officer example. Clive Wearing 1985. Jill Price 2006 and Patihis 2013 with 20 people. Milindapanha lamp passage.",
+   "Penfield and the 1980 review by Loftus and Loftus. Maguire 2000 with 16 drivers and the later trainee study. Rasch 2007.",
+   "Theaetetus wax passage and date. Augustine, Confessions book 10.",
+   "Story: Cyclone Gaja, November 2018, Thanjavur district, coconut trees."
+  ],
+  "flashcard_words": [
+   "memory", "encoding", "storage", "retrieval", "cue", "working memory", "chunk", "episodic memory", "semantic memory", "procedural memory", "hippocampus", "forgetting curve", "gist", "reconstruction", "schema", "misinformation effect", "false memory", "confidence", "accuracy", "reconsolidation", "neuron", "synapse", "engram", "RNA", "habit", "basal ganglia", "spacing effect", "testing effect", "oral tradition", "external memory", "eyewitness", "leading question", "smriti", "pramana", "samskara", "personal identity", "consciousness"
+  ]
+ }
+}

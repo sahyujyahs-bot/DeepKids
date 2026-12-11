@@ -1,0 +1,720 @@
+{
+ "id": "sci.states.crystals.L5",
+ "title": "Crystals: how atoms stack in repeating patterns, why glass is not a crystal, and how X-rays show the pattern",
+ "level": 5,
+ "summary": {
+  "text": "Crush a grain of rock salt and the pieces still have square corners. Crush a clear boiled sweet and the pieces are curved and sharp. Why? In this lesson you find out that the atoms of a crystal sit in a pattern that repeats, and that the atoms of glass do not. You also learn how Dorothy Hodgkin and others used X-rays to work out patterns far too small for any eye to see.",
+  "art": "A coarse grain of rock salt broken into small square-cornered pieces beside a clear boiled sweet broken into curved shards, with a hand lens between them."
+ },
+ "intro": {
+  "hook": "Look closely at one grain of table salt. It is a tiny box with square corners. Nobody cut it. So who made the corners square?",
+  "text": "A salt grain gets its corners from the way its atoms are stacked inside. That stacking is far too small to see, even with a strong microscope. Today you will break crystals and something that only looks like a crystal, and compare the pieces. Then you will follow the people who found a way to work out the stacking of atoms without ever seeing an atom.",
+  "art": "A child holding a hand lens over a few grains of salt on a dark plate, with one grain drawn large as a small cube."
+ },
+ "outcomes": [
+  "I can say what makes a solid a crystal: its atoms sit in a pattern that repeats in every direction.",
+  "I can explain why a salt grain has square corners by describing how its sodium and chlorine atoms take turns.",
+  "I can give an example of the same atoms stacked in two patterns, and say how the two materials differ.",
+  "I can explain why glass is a solid and is still not a crystal.",
+  "I can describe how a pattern of spots made by X-rays lets scientists work out a stacking they cannot see.",
+  "I can tell what Dorothy Hodgkin, Rosalind Franklin, Kathleen Lonsdale and G. N. Ramachandran each found with X-rays.",
+  "I can name one question about crystals or glass that scientists have not settled."
+ ],
+ "explanations": [
+  {
+   "concept": "A crystal is a solid whose atoms sit in a pattern that repeats in every direction",
+   "status": "defined",
+   "definition": "A crystal is a solid in which the atoms, or groups of atoms, are arranged in an ordered pattern. For most crystals the pattern repeats again and again in all three directions.",
+   "description": "Everything solid is made of atoms. An atom is one of the tiny pieces that all materials are built from, far too small to see. In most solids the atoms are not thrown together anyhow. They sit in rows, the rows sit in sheets, and the sheets sit in stacks. If you know where a few atoms are, you can say where all the others are. Such a solid is called a crystal. Salt, sugar, ice, sand grains, most rocks and all metals are crystals. The flat faces that some crystals show on the outside come from this order inside. The lesson on how salt and sugar grow their own flat faces shows crystals growing. This lesson looks inside them.",
+   "examples": [
+    "One grain of table salt, about 0.3 millimetres wide, is a single crystal.",
+    "A lump of kalkandu, the sugar candy used in many South Indian homes, is a few big sugar crystals grown together.",
+    "A steel spoon is made of many very small crystals pressed tightly together, which is why it shows no flat faces."
+   ],
+   "perspectives": [
+    {
+     "who": "Jewellers and gem traders",
+     "explanation": "In a shop, 'crystal' usually means a clear, sparkling stone with flat faces. By that meaning a steel spoon is not a crystal and a cut-glass bowl is."
+    },
+    {
+     "who": "Crystallographers, the scientists who study how atoms are arranged in solids",
+     "explanation": "What counts is the order of the atoms inside, and the outside look does not matter. By that meaning the steel spoon is a crystal and the cut-glass bowl is not."
+    }
+   ],
+   "art": "A zoom-in drawing: a salt grain, then a small part of it enlarged to show balls in neat rows going left, back and up.",
+   "context": "This card says what scientists mean by the word crystal, which is different from what the word means in a shop."
+  },
+  {
+   "concept": "The repeating pattern is called a lattice, and one small block of it builds the whole crystal",
+   "status": "defined",
+   "definition": "A crystal lattice is the regular arrangement of points at which the atoms of a crystal sit. The unit cell is the smallest block of the lattice that, repeated side by side, makes the whole crystal.",
+   "description": "Think of the dots laid out for a pulli kolam, the dot pattern drawn at many doorsteps in Tamil Nadu. The dots sit in even rows. Draw one small square between four dots. Slide that square one step along, again and again, and it covers the whole grid. A crystal is like this in three directions: left and right, front and back, up and down. The grid of places is called the lattice. The small block that repeats is called the unit cell. A unit cell holds only a few atoms. A salt grain holds about a million unit cells along each edge. So to understand the whole grain, you only need to understand one block.",
+   "examples": [
+    "A wall of bricks: one brick and the rule for laying it describe the whole wall.",
+    "A tray of laddus packed in rows and layers: every laddu inside touches its neighbours in the same way.",
+    "Printed cloth with a repeating motif: the printer's wooden block is the unit cell."
+   ],
+   "perspectives": [
+    {
+     "who": "René Just Haüy, a French priest and mineral scientist, in 1784",
+     "explanation": "He is said to have dropped a crystal of calcite and seen that every broken piece had the same slanted shape. He proposed that a crystal is built from tiny identical blocks stacked in rows. He did not know about atoms. His blocks were a guess that fitted the shapes."
+    },
+    {
+     "who": "Johannes Kepler, a German astronomer, in his 1611 booklet on the six-cornered snowflake",
+     "explanation": "He asked why every snowflake has six corners and never five or seven. He guessed that the flake is built of tiny balls of ice packed closely, as fruit sellers pack oranges. He ended by saying he could not prove it."
+    }
+   ],
+   "art": "A kolam dot grid with one small square shaded and arrows showing it sliding to cover the grid, beside a see-through cube of stacked small cubes.",
+   "context": "This card gives the two words used for the pattern inside a crystal: lattice and unit cell."
+  },
+  {
+   "concept": "In salt, sodium and chlorine take turns in all three directions, and that makes cubes",
+   "status": "defined",
+   "definition": "In a crystal of common salt, sodium ions and chloride ions alternate along every row. Each ion has six nearest neighbours of the other kind, and the unit cell is a cube.",
+   "description": "Common salt is made of two kinds of atom, sodium and chlorine. In salt each sodium atom has given up a tiny charged particle called an electron, and each chlorine atom has taken one. An atom that carries an electric charge like this is called an ion. Sodium ions and chloride ions attract each other. So they take turns: sodium, chloride, sodium, chloride, along every row, in every direction. Each ion ends up with six neighbours of the other kind: left, right, front, back, above and below. Six neighbours placed like that make square corners. The gap from one ion to the next is about 0.28 nanometres. A nanometre is one millionth of a millimetre.",
+   "examples": [
+    "Along one edge of a salt grain 0.3 millimetres wide there are about one million ions in a row.",
+    "The square corner you see on the grain is the same square corner that sits between its ions, repeated about a million times.",
+    "Potassium chloride, sold as low-sodium salt, stacks in the same way and also grows cubes."
+   ],
+   "perspectives": [
+    {
+     "who": "William Henry Bragg and his son William Lawrence Bragg, in England in 1913",
+     "explanation": "They worked out this arrangement from X-ray measurements. It showed that salt has no separate pairs of one sodium and one chlorine. The whole grain is one joined pattern."
+    },
+    {
+     "who": "Henry Armstrong, a senior British chemist, in a letter to the journal Nature in 1927",
+     "explanation": "Chemists had long pictured salt as made of small separate molecules. Armstrong wrote that the Braggs' chessboard of atoms offended common sense. Later measurements all agreed with the Braggs."
+    }
+   ],
+   "art": "A cube of alternating small and large balls in two colours, with one ball marked and lines to its six neighbours.",
+   "context": "This card shows how the atoms of salt are stacked, and why that stacking gives a grain its square corners."
+  },
+  {
+   "concept": "Many crystals split along flat sheets of the lattice",
+   "status": "defined",
+   "definition": "Cleavage is the splitting of a crystal along flat planes where the hold between layers of atoms is weakest.",
+   "description": "A lattice has layers. In some crystals the hold between two layers is weaker than the hold inside each layer. Press or tap such a crystal, and it parts between layers and leaves a flat, shiny face. This is called cleavage. Salt cleaves in three directions that meet at square corners, so crushed salt makes smaller boxes. Mica cleaves in one direction only, so it peels into thin clear sheets. Not every crystal does this. In quartz the hold is nearly equal in every direction, so quartz breaks with curved surfaces. A flat break is a strong clue that a solid is a crystal. A curved break does not prove that it is not one.",
+   "examples": [
+    "Mica from the mines of Jharkhand and Andhra Pradesh peels into sheets thinner than paper.",
+    "Diamond cutters in Surat study a rough diamond for days to find the planes along which the stone will split cleanly.",
+    "Slate roof tiles and the Kadapa stone slabs used for floors and shelves split flat for a related reason: their tiny crystals lie in layers."
+   ],
+   "perspectives": [],
+   "one_view": "Cleavage is measured the same way by every mineral scientist. The different ideas about crystals come with the cards on glass and on patterns that never repeat.",
+   "art": "Three breaks side by side: a salt cube splitting into smaller cubes, a book of mica peeling into sheets, and a piece of quartz with a curved shell-like break.",
+   "context": "This card explains why some crystals break into flat-faced pieces, which is what you test in the main investigation."
+  },
+  {
+   "concept": "The same atoms stacked in two different patterns make two different materials",
+   "status": "defined",
+   "definition": "Diamond and graphite are both pure carbon. They differ only in how the carbon atoms are arranged.",
+   "description": "The grey core of a pencil is mostly graphite. Graphite is made of carbon atoms and nothing else. A diamond is also made of carbon atoms and nothing else. In graphite the atoms join in flat sheets of six-sided rings, and the sheets lie loosely on each other. They slide off easily, which is how a pencil leaves a mark. In diamond each carbon atom holds four neighbours, pointing out in four directions, so no layer can slide. Diamond is the hardest natural material known. Graphite is soft, grey and carries electricity. Diamond is clear and does not. So you cannot say what a material will do from its atoms alone. You also need the pattern.",
+   "examples": [
+    "For many centuries nearly all the world's diamonds came from river gravels in the Golconda region of South India.",
+    "Chocolate fat can set in six different crystal patterns. Only one of them gives the shine and the clean snap of a good bar.",
+    "Deep in the Earth, heat and pressure turn graphite's pattern into diamond's. Factories in Surat now do the same in machines."
+   ],
+   "perspectives": [],
+   "one_view": "That diamond and graphite are both carbon has been shown by burning each one and finding only carbon dioxide, and by X-ray pictures of both lattices.",
+   "art": "Left: flat honeycomb sheets of balls with a pencil tip above. Right: balls each joined to four others in a rigid frame with a cut diamond above.",
+   "context": "This card shows that the pattern matters as much as the kind of atom: pencil graphite and diamond are the same carbon."
+  },
+  {
+   "concept": "No real crystal is perfect, and a few stray atoms can give a gem its colour",
+   "status": "defined",
+   "definition": "A crystal defect is a place where the pattern is broken: a missing atom, an extra atom, an atom of another kind, or a row out of step.",
+   "description": "A drawing of a lattice shows every atom in its place. A real crystal always has faults. Here an atom is missing. There an atom of another kind has taken a seat. These faults are called defects, and they change what a crystal does. Ruby and blue sapphire are the same crystal, made of aluminium and oxygen atoms. Pure, it is colourless. In a ruby about one aluminium atom in a hundred is replaced by a chromium atom, and the stone is red. In a blue sapphire a few atoms of iron and titanium do the work. So the colour that people pay for comes from the part of the crystal that is out of pattern.",
+   "examples": [
+    "Pure quartz is clear. A little iron and natural radiation in the rock turn quartz into purple amethyst.",
+    "The chips in a phone work because makers add a few atoms of another element on purpose to very pure silicon crystals.",
+    "A metal bends without snapping because rows of atoms that are out of step can move through the crystal one step at a time."
+   ],
+   "perspectives": [],
+   "one_view": "Defects can be counted and seen with modern microscopes, so scientists agree about them.",
+   "art": "A neat grid of pale balls with one red ball sitting in the place of a pale one and one empty place, beside a red ruby and a blue sapphire.",
+   "context": "This card corrects the tidy picture of a lattice: every real crystal has faults, and the faults matter."
+  },
+  {
+   "concept": "Metals are crystals too, made of many small grains",
+   "status": "defined",
+   "definition": "A piece of metal is usually polycrystalline: it is made of many small crystals, called grains, that meet at grain boundaries.",
+   "description": "A steel tumbler does not look like a crystal. It has no flat faces and it can be pressed into any shape. But its atoms are stacked in order. The order runs for only a short way, often less than the width of a hair. Then a new patch begins with its rows pointing another way. Each patch is one crystal, called a grain. You can see grains with your own eyes on a new galvanised iron bucket or roofing sheet. The feathery patches on its surface are single crystals of zinc, each a centimetre or more across. Metal workers change the size of the grains by heating, cooling and hammering. Small grains usually make a harder metal.",
+   "examples": [
+    "A blacksmith who heats a sickle and plunges it in water is changing its crystals, though the sickle keeps its shape.",
+    "More than 2,000 years ago, smiths in South India made a steel in small clay crucibles. Blades forged from it showed wavy lines made by bands of very hard tiny crystals. Traders far away called it wootz, from a South Indian word for steel.",
+    "Old brass door handles polished by many hands sometimes show their grains as a faint patchwork."
+   ],
+   "perspectives": [],
+   "one_view": "Grains in metals are seen directly under a microscope after the surface is polished and treated with acid.",
+   "art": "A galvanised bucket with large feathery patches, and a zoom-in showing three grains whose rows of atoms point in different directions.",
+   "context": "This card shows that everyday metal is crystal, in grains too small or too crowded to show flat faces."
+  },
+  {
+   "concept": "Glass is a solid whose atoms have no repeating pattern",
+   "status": "defined",
+   "definition": "Glass is an amorphous solid: its atoms are joined firmly, as in a crystal, but they are arranged without a pattern that repeats.",
+   "description": "Window glass is made mostly from sand. Sand grains are quartz, a crystal of silicon and oxygen atoms. In a furnace the sand melts and the pattern is lost. Molten glass is very thick, so its atoms move slowly. When it cools, it stiffens before the atoms can find their places in a lattice. They are held where they happen to be. Each silicon atom still holds its oxygen neighbours, so glass is hard. But there are no layers, so glass has no flat planes to split along. It breaks in curves. A solid like this is called amorphous, which means without form. A clear boiled sweet is made in the same way from sugar. It is a sugar glass, and kalkandu is a sugar crystal.",
+   "examples": [
+    "A glass bangle held in a flame by a bangle maker in Firozabad softens slowly over a range of heat. A crystal such as ice melts at one exact temperature.",
+    "Obsidian is a natural black glass made when lava cools quickly. People in many parts of the world chipped it into very sharp blades.",
+    "Shops sell heavy cut glass as 'crystal'. To a scientist it is glass, with no lattice at all."
+   ],
+   "perspectives": [
+    {
+     "who": "William Zachariasen, a Norwegian-American physicist, in 1932",
+     "explanation": "He proposed that glass is a network in which each atom has the right neighbours but the rings they form are of many sizes, with no repeat. His drawing is still used."
+    },
+    {
+     "who": "People who say old window glass has flowed",
+     "explanation": "Some old panes are thicker at the bottom, and many people take this as proof that glass is a slow liquid. Measurements show that glass at room temperature is far too stiff to flow that much in a few centuries. The panes were made uneven."
+    }
+   ],
+   "art": "Two drawings of the same balls: on the left joined in an even honeycomb, on the right joined in rings of many sizes with no repeat.",
+   "context": "This card explains why glass is hard like a crystal and still is not one."
+  },
+  {
+   "concept": "What glass really is remains an unsolved problem",
+   "status": "debated",
+   "definition": "The glass transition is the gradual change by which a cooling liquid becomes too stiff to flow, without forming a crystal. Physicists do not agree on how to explain it.",
+   "description": "A photograph of the atoms in glass looks like a photograph of the atoms in a liquid. Yet one holds its shape for thousands of years and the other pours. Nothing sudden happens between the two. As a glass-forming liquid cools, it becomes thicker and thicker, by a million million times or more, with almost no change in how its atoms are arranged. Nobody has a complete explanation for this. In 1995 the physicist Philip Anderson called it probably the deepest unsolved problem in the science of solids. It is still open. So here is a plain fact: you look through windows every day, and science cannot yet fully say what kind of thing a window is.",
+   "examples": [
+    "Honey that is cooled far below freezing becomes hard and brittle like glass, without forming crystals.",
+    "Some metals, cooled extremely fast, also freeze without a lattice. These metallic glasses are used in some transformer cores."
+   ],
+   "perspectives": [
+    {
+     "who": "Physicists who see glass as a liquid that ran out of time",
+     "explanation": "On this view glass is simply a liquid whose flow has become too slow to notice. Given long enough, it would rearrange. There is no new state of matter, only a very long wait."
+    },
+    {
+     "who": "Physicists who look for a true 'ideal glass' state",
+     "explanation": "On this view, if a liquid could be cooled slowly enough without forming crystals, it would reach a real, separate state with its own kind of hidden order. Experiments on very stable glasses grown one layer at a time are testing this."
+    }
+   ],
+   "art": "A thermometer falling beside a jar of liquid that grows thicker in four steps, the atoms inside drawn the same jumbled way in every step.",
+   "context": "This card says honestly where the science of glass runs out."
+  },
+  {
+   "concept": "Liquid crystals flow like a liquid and still keep some order",
+   "status": "defined",
+   "definition": "A liquid crystal is a state in which the molecules can move past each other, as in a liquid, but still point in a shared direction or sit in layers.",
+   "description": "Crystal and liquid are not the only choices. In 1888 Friedrich Reinitzer, a plant scientist in Prague, heated a substance made from carrots. It melted at about 145 degrees Celsius into a cloudy liquid. At about 178 degrees it suddenly turned clear. Between the two temperatures it flowed, and yet it bent light the way a crystal does. Its rod-shaped molecules had left their fixed places but still pointed the same way. Such a state is called a liquid crystal. A molecule is a group of atoms joined together. A small electric push can turn the molecules of a liquid crystal, and that changes how light passes. This is how the screen of a calculator and of many phones and televisions works.",
+   "examples": [
+    "In 1977 Sivaramakrishna Chandrasekhar and his team at the Raman Research Institute in Bengaluru found liquid crystals made of disc-shaped molecules stacked like piles of coins.",
+    "The thin wall around every living cell is in a liquid crystal state: its molecules stay in a sheet and still move about within it.",
+    "Press gently on an old calculator screen and dark patches spread, because the press disturbs the direction of the molecules."
+   ],
+   "perspectives": [],
+   "one_view": "Liquid crystals are measured and used in factories every day. Scientists agree on what they are.",
+   "art": "Three boxes of small rods: all in rows and all upright (crystal), scattered in place but all upright (liquid crystal), scattered and pointing every way (liquid).",
+   "context": "This card shows a state between crystal and liquid, which is inside most screens."
+  },
+  {
+   "concept": "Atoms are too small for light to show, because light waves are far longer than the gaps between atoms",
+   "status": "defined",
+   "definition": "A wave cannot show details much smaller than its own wavelength. Visible light has wavelengths of about 400 to 700 nanometres, and the gaps between atoms are about 0.1 to 0.3 nanometres.",
+   "description": "So how can anyone know where the atoms in a crystal sit? A stronger microscope seems the answer. It is not. Light travels as a wave. The length of one wave of visible light is about 500 nanometres. The gap between atoms in salt is about 0.28 nanometres. The wave is nearly two thousand times too long. It washes over the atoms as a sea wave washes over a pebble, and carries away no picture of them. To pick out atoms, a wave must be about as short as the gaps between them. In 1895 Wilhelm Röntgen in Germany found such waves. He did not know what they were, so he named them X-rays. They are light of a very short wavelength, about 0.1 nanometres.",
+   "examples": [
+    "A sea wave bends round a thin pole and carries on. The same wave is stopped and thrown back by a long jetty.",
+    "With an ordinary school microscope you can see a single cell, and you cannot see the molecules inside it.",
+    "X-rays pass through skin and are stopped more by bone, which is how an X-ray picture of a broken arm is made."
+   ],
+   "perspectives": [],
+   "one_view": "The limit set by wavelength is measured and agreed. Newer microscopes that use electrons or a fine moving needle get round it in other ways.",
+   "art": "A long wavy line passing over a row of tiny dots without noticing them, and below it a very short wavy line whose waves fit the gaps between the dots.",
+   "context": "This card explains why no ordinary microscope can show a lattice, and why X-rays were needed."
+  },
+  {
+   "concept": "A wave passing through a regular pattern comes out as a pattern of spots",
+   "status": "defined",
+   "definition": "Diffraction is the spreading and combining of waves after they pass through gaps or round obstacles. A regular array of gaps gives a regular array of bright spots.",
+   "description": "You can see this with a cloth. In a dark room, look at a small LED torch across the room through a piece of fine, tightly woven cloth, such as umbrella cloth. Never use the Sun or a laser pointer. You should see the light split into a cross of small spots. The light waves pass through hundreds of even gaps between the threads. Beyond the cloth the waves add up in some directions and cancel in others. This is called diffraction. Two things are worth noticing. A finer weave throws the spots farther apart. And a cloth with no regular weave, such as the pressed fabric of a cheap carry bag, gives only a soft glow with no spots. So the spots carry news of the pattern that made them.",
+   "examples": [
+    "The colours that move across a compact disc come from light meeting its thousands of even grooves.",
+    "A peacock's tail feather has no blue or green dye. Its colours come from tiny regular structures that act on light waves.",
+    "Seen through a fine net curtain at night, a distant street lamp wears a cross of light."
+   ],
+   "perspectives": [],
+   "one_view": "Diffraction has been measured since the early 1800s and is agreed. Francesco Maria Grimaldi in Italy first described it in a book printed in 1665.",
+   "art": "A child in a dark room holding a square of cloth before one eye, a small torch far away, and in a bubble the view: a cross of bright dots.",
+   "context": "This card shows, with cloth and a torch, the effect that X-ray scientists use on crystals."
+  },
+  {
+   "concept": "X-rays passed through a crystal make spots, and the spots tell how the atoms are stacked",
+   "status": "defined",
+   "definition": "X-ray crystallography is the method of finding the arrangement of atoms in a crystal from the directions and brightness of the X-ray beams that the crystal scatters.",
+   "description": "A crystal does to X-rays what the cloth does to torch light. In 1912 Max von Laue in Munich guessed this. Walter Friedrich and Paul Knipping tested it for him by sending X-rays through a blue crystal of copper sulphate onto a photographic plate. The plate showed a ring of sharp spots. That one picture proved two things: X-rays are waves, and crystals are lattices. Within a year, William Lawrence Bragg, aged 22, found a simple rule. It links the angle of each spot to the distance between sheets of atoms. With his father, he used the rule to work out the stacking in salt and in diamond. The spots do not look like the crystal. The stacking has to be worked out from them by calculation.",
+   "examples": [
+    "Widely spaced sheets of atoms give spots close together, and closely spaced sheets give spots far apart, just as with coarse and fine cloth.",
+    "Lawrence Bragg shared the Nobel Prize in Physics in 1915, aged 25. He is still the youngest person to win it.",
+    "A grain of salt gives a few dozen spots. A crystal of a protein can give hundreds of thousands."
+   ],
+   "perspectives": [
+    {
+     "who": "William Henry Bragg, the father, before 1912",
+     "explanation": "He had argued that X-rays were tiny particles, because they knock electrons out of atoms one at a time. The spots showed that they behave as waves. Physics later found that light of every kind shows both behaviours."
+    }
+   ],
+   "art": "An X-ray tube on the left, a small blue crystal in the middle, and a dark plate on the right with a ring of sharp white spots.",
+   "context": "This card tells how X-rays and crystals were first put together in 1912, and what the spots mean."
+  },
+  {
+   "concept": "Dorothy Hodgkin worked out the shapes of penicillin, vitamin B12 and insulin",
+   "status": "defined",
+   "definition": "Dorothy Crowfoot Hodgkin (1910 to 1994) was a British chemist who used X-ray crystallography to find the arrangement of atoms in large molecules made by living beings.",
+   "description": "Salt has two kinds of atom in a simple pattern. The molecules of living beings have hundreds or thousands of atoms. Most chemists thought X-rays could never untangle them. Dorothy Hodgkin did it, three times. In 1945 she found the arrangement of the atoms in penicillin, a medicine that kills bacteria. Knowing the shape helped chemists to make new medicines of the same family. In 1956 she published the structure of vitamin B12, which has about 90 atoms apart from hydrogen. She first photographed crystals of insulin, the body's sugar-controlling molecule, in 1934. She solved them in 1969, after 34 years. She won the Nobel Prize in Chemistry in 1964. From her twenties her hands were bent by a painful joint disease, and she went on mounting tiny crystals herself.",
+   "examples": [
+    "Each structure needed many thousands of sums. Hodgkin was among the first chemists to use early computers for them.",
+    "Insulin has nearly 800 atoms. People with diabetes who take insulin today use forms designed with the help of that structure.",
+    "As a girl she grew crystals at home, and at sixteen she was given a book for children by William Henry Bragg about atoms and crystals."
+   ],
+   "perspectives": [
+    {
+     "who": "Chemists who doubted her penicillin structure in the 1940s",
+     "explanation": "Her X-ray result showed a small, strained ring of four atoms that several leading chemists thought could not exist in such a molecule. They preferred another arrangement from their chemical tests. Later work agreed with the X-rays."
+    }
+   ],
+   "art": "A woman with bent hands at a desk covered in contour-map drawings, a wire-and-ball model beside her and a photographic plate of spots in her hand.",
+   "context": "This card tells what Dorothy Hodgkin found with X-rays and why it mattered for medicine."
+  },
+  {
+   "concept": "X-ray patterns showed the shapes of DNA, of the body's ropes and of the cell's protein makers",
+   "status": "defined",
+   "definition": "Many of the molecules that do life's work can be made to form crystals or ordered fibres, and X-ray patterns from these reveal their shapes.",
+   "description": "Hodgkin was one of many. In 1929 Kathleen Lonsdale, born in Ireland, showed with X-rays that the ring of six carbon atoms found in countless molecules is flat. In May 1952 Rosalind Franklin and her student Raymond Gosling in London took an X-ray picture of DNA, known as Photo 51. DNA are the long molecules that carry the instructions for building a living being. The X-shaped pattern showed that they are wound in a spiral. The picture was shown to James Watson without Franklin's knowledge, and it helped him and Francis Crick to build their famous model in 1953. In 1954 G. N. Ramachandran and Gopinath Kartha at the University of Madras worked out the shape of collagen, the rope-like molecules of skin and tendon. They found three strands twisted together.",
+   "examples": [
+    "Venkatraman Ramakrishnan, born in Chidambaram in Tamil Nadu, shared the Nobel Prize in Chemistry in 2009 with Ada Yonath and Thomas Steitz. They found the structure of the ribosomes, the workers in every cell who build proteins.",
+    "Rosalind Franklin died in 1958, aged 37. The Nobel Prize for the DNA spiral was given in 1962 to Watson, Crick and Maurice Wilkins.",
+    "Students of biology all over the world use a chart called the Ramachandran plot to check if a protein shape is possible."
+   ],
+   "perspectives": [
+    {
+     "who": "Historians who say Franklin was robbed",
+     "explanation": "Her data were used without her being asked, and she was not credited fairly while she lived. On this view she should be named with Watson and Crick as a finder of the structure."
+    },
+    {
+     "who": "Historians who have reread her notes and letters",
+     "explanation": "They agree she was treated unfairly. They add that she was not a victim who failed to understand her own picture. She was an equal contributor who was close to the answer herself, and she stayed on friendly terms with Crick afterwards."
+    }
+   ],
+   "art": "Four small framed pictures in a row: a flat six-sided ring, an X of dark smears labelled Photo 51, a three-strand rope and a knobbly ribosome, each with a name below.",
+   "context": "This card credits the people who used X-rays to find the shapes of life's molecules, including scientists in Madras."
+  },
+  {
+   "concept": "Viruses can be stacked into crystals, and that sharpened an old question about life",
+   "status": "debated",
+   "definition": "Many viruses, being identical particles, can pack into regular crystals. Whether a virus should be called living has no agreed answer.",
+   "description": "In 1935 the American chemist Wendell Stanley purified the viruses who cause a mottled disease in tobacco leaves. To his surprise they packed into fine needle-shaped crystals, like a salt. The crystals could be kept in a bottle. When he dissolved them and rubbed them on a healthy leaf, the viruses infected the plant and multiplied. Until then, most people held that only dead matter forms crystals. Here was something that could be stored like a mineral and could reproduce like a living being. Science has no agreed definition of life, and viruses sit on the edge of every definition that has been tried. Crystals of viruses also gave X-ray scientists a way to work out virus shapes.",
+   "examples": [
+    "X-ray work on crystals of the virus who causes polio, done in 1985, showed their coat of sixty repeated parts.",
+    "A virus outside a cell does nothing that can be measured. Inside a cell, the same virus takes over the cell's machinery and makes thousands of copies."
+   ],
+   "perspectives": [
+    {
+     "who": "Biologists who do not count viruses as living",
+     "explanation": "A virus has no cell, takes in no food and cannot copy themselves alone. On this view viruses are very complicated chemicals that living cells are tricked into copying."
+    },
+    {
+     "who": "Biologists who do count viruses as living",
+     "explanation": "Viruses carry genes, evolve and have family trees as cells do. Some giant viruses, found from 2003 onwards, have more genes than some bacteria. On this view a virus is alive when inside a cell and is like a seed when outside."
+    },
+    {
+     "who": "Scientists who say the question is about our word",
+     "explanation": "Nature has no sharp line here. 'Living' is a label people made, and viruses show where the label stops fitting."
+    }
+   ],
+   "art": "A bottle of fine needle crystals on a shelf, an arrow to a tobacco leaf with pale mottled patches, and a zoom-in of rod-shaped viruses packed in rows.",
+   "context": "This card tells what happened when a virus was first made into crystals, and the question that followed."
+  },
+  {
+   "concept": "Living beings build crystals of their own",
+   "status": "defined",
+   "definition": "Biomineralisation is the making of crystals by living beings, who control where each crystal starts, how large it grows and which way it points.",
+   "description": "Crystals are not only things that life is studied with. Living beings make them. About two-thirds of the weight of your dry bones is tiny plate-shaped crystals of a calcium mineral. Bone cells lay these crystals along ropes of collagen, so bone is both stiff and tough. A snail builds a shell from crystals of calcium carbonate, the same substance as chalk, glued in layers. Some bacteria who live in pond mud build a chain of magnetic iron crystals inside their one cell. The chain turns each bacterium like a compass needle along the Earth's magnetic field. Plants make crystals too. Colocasia, called seppankizhangu in Tamil and arbi in Hindi, holds bundles of needle-shaped crystals. These needles are a main cause of the itch when the raw plant touches skin or tongue.",
+   "examples": [
+    "The shiny inside of an oyster's shell is thousands of thin crystal tiles laid like bricks, which makes the shell far tougher than chalk.",
+    "Salvatore Bellini in Italy described the magnetic bacteria in 1963, and his reports were little read. Richard Blakemore in the United States found them again in 1975.",
+    "A kidney stone is a crystal that grew in a body where no crystal was wanted."
+   ],
+   "perspectives": [],
+   "one_view": "These crystals have been seen under microscopes and measured with X-rays. How exactly cells control their growth is still being worked out.",
+   "art": "Four panels: a bone with tiny plates along fibres, a snail with a layered shell, a rod-shaped bacterium with a chain of dark dots inside, and a colocasia leaf with a bundle of needles.",
+   "context": "This card shows crystals made by bodies, shells, bacteria and plants."
+  },
+  {
+   "concept": "A pattern can be ordered and still never repeat: quasicrystals",
+   "status": "defined",
+   "definition": "A quasicrystal is a solid whose atoms are arranged in an ordered pattern that never exactly repeats. Since 1992 the official definition of a crystal has included them.",
+   "description": "For most of the 1900s, every textbook said that a crystal's pattern must repeat. A repeating pattern can have turns of two, three, four or six, and never five. You can check this: square or six-sided tiles cover a floor, and five-sided tiles leave gaps. On 8 April 1982 Dan Shechtman, an Israeli scientist, looked at a fast-cooled metal mixture and saw sharp spots in rings of ten. Sharp spots meant order. Rings of ten meant a turn of five. He was told he was wrong, and he was asked to leave his research group. More such solids were found. In 1992 the world body of crystallographers changed its definition of a crystal. A crystal is now any solid that gives sharp spots. Shechtman won the Nobel Prize in Chemistry in 2011.",
+   "examples": [
+    "The tile pattern on the Darb-i Imam shrine in Isfahan, Iran, made in 1453 CE, is ordered and close to never repeating.",
+    "In 1974 the mathematician Roger Penrose found two tile shapes that cover a flat surface with five-fold order and never repeat.",
+    "In 2009 a team led by Luca Bindi and Paul Steinhardt reported a natural quasicrystal in a rock from far eastern Russia. The rock turned out to be part of a meteorite."
+   ],
+   "perspectives": [
+    {
+     "who": "Linus Pauling, an American chemist with two Nobel Prizes, during the 1980s",
+     "explanation": "He held that Shechtman's solid was many ordinary crystals grown together at angles, which can imitate a turn of five. He is said to have remarked that there are no quasicrystals, only quasi-scientists. Careful tests showed single grains with true five-fold order."
+    },
+    {
+     "who": "Crystallographers after 1992",
+     "explanation": "They accepted that order does not have to mean repetition. The old definition had described the crystals people knew, and nature had more."
+    }
+   ],
+   "art": "A photographic plate with ten bright spots in a ring, beside a floor of two kinds of diamond-shaped tiles making star shapes that never line up into a repeat.",
+   "context": "This card tells how one discovery in 1982 forced scientists to change the definition of a crystal."
+  },
+  {
+   "concept": "Engineers grow crystals to order for chips, watches, lamps and solar panels",
+   "status": "defined",
+   "definition": "A single crystal is a piece of material in which one unbroken lattice runs from end to end. Many devices need single crystals of very high purity.",
+   "description": "Once people understood lattices, they learned to grow them on purpose. The chip inside a phone is cut from one single crystal of silicon. Makers dip a small seed crystal into molten silicon and pull it up slowly while turning it. The silicon freezes onto the seed, layer by layer, in the seed's own pattern. The finished crystal can be 30 centimetres wide and as tall as a person. A watch keeps time with a small crystal of quartz. Quartz bends very slightly when electricity is put across it, and it gives out electricity when it is bent. The quartz in a watch is cut to shake 32,768 times each second, and a tiny circuit counts the shakes. LED lamps and solar panels also depend on grown crystals.",
+   "examples": [
+    "The brothers Pierre and Jacques Curie in France found in 1880 that squeezing quartz makes electricity.",
+    "A gas lighter with a click button squeezes a small crystal, and the crystal gives the spark.",
+    "A solar panel on a roof in Tumakuru or Jodhpur is made of slices of silicon crystal."
+   ],
+   "perspectives": [],
+   "one_view": "These are working factory methods, and every engineer describes them in the same way.",
+   "art": "A tall shiny cylinder of silicon being pulled up from a glowing pot by a thin rod, with a wristwatch and a small tuning-fork-shaped quartz crystal beside it.",
+   "context": "This card shows where grown crystals work in things a family uses every day."
+  },
+  {
+   "concept": "Long before atoms were known, people in India and elsewhere judged stones by their crystal shapes",
+   "status": "idea",
+   "definition": "Early gem sciences sorted and valued crystals by shape, hardness, colour, weight and clearness, without any knowledge of atoms.",
+   "description": "People studied crystals carefully for at least two thousand years before anyone could explain them. The Arthashastra, a book on running a kingdom linked to Kautilya, lists gems and the qualities of a good one in book 2, chapter 11. Varahamihira, writing in Ujjain in the 6th century CE, gave chapters of his Brihat Samhita to testing diamonds and other gems. Indian texts called the diamond vajra, and prized stones with sharp, even corners. In the 11th century CE, al-Biruni weighed gems in and out of water to tell one kind from another with great care. These scholars sorted by what they could see and measure. Their rules worked in the market. Their explanations were of another kind, and often linked a stone's shape to luck or to the planets.",
+   "examples": [
+    "A natural diamond crystal often has eight triangular faces, like two pyramids joined at the base.",
+    "Old gem testers used hardness as a test: a true diamond scratches every other stone."
+   ],
+   "perspectives": [
+    {
+     "who": "The gem-testing texts of India, such as the Brihat Samhita",
+     "explanation": "A flawless stone of the right shape brings good fortune to its wearer, and a flawed one brings harm. The careful description of shapes served this aim."
+    },
+    {
+     "who": "Modern mineral scientists",
+     "explanation": "The old descriptions of shape, hardness and weight are often accurate and useful. No test has found that a stone's shape changes its wearer's fortune."
+    }
+   ],
+   "art": "A palm-leaf page with drawings of gem shapes, a small balance with a stone in one pan, and an eight-faced diamond crystal.",
+   "context": "This card shows how carefully crystals were studied before atoms were known, and how the old aims differed from today's."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Most rocks are made of crystals, grown together with no room to show flat faces.",
+   "evidence": "A polished slab of granite shows them without a lens: glassy grey quartz, pink or white feldspar and black flakes of mica. Thin slices of rock under a microscope show interlocking crystals in nearly every rock that cooled from a melt. The great temple at Thanjavur, finished about 1010 CE, is built of such granite."
+  },
+  {
+   "text": "The Earth has a solid inner core, and its iron crystals seem to be lined up.",
+   "evidence": "In 1936 the Danish scientist Inge Lehmann found the inner core from the way earthquake waves bent inside the Earth. Later measurements showed that waves cross it a little faster from pole to pole than across the middle. Most earthquake scientists explain this by iron crystals that point mostly one way."
+  },
+  {
+   "text": "The same medicine molecule can pack into more than one crystal pattern, and the patterns can act differently in the body.",
+   "evidence": "Drug makers test every new medicine for its crystal forms, because one form may dissolve in the stomach much more slowly than another. Regulators ask for X-ray patterns as proof of which form is in the tablet."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Crystals held or worn can heal the body or carry special energy.",
+   "who": "Crystal healers and many sellers of gemstones, in India and around the world",
+   "for": "Many people report feeling calmer or warmer when they hold a crystal. Wearing chosen stones is an old practice in several cultures.",
+   "against": "In 2001 the psychologist Christopher French and colleagues in London gave 80 volunteers either real quartz or glass fakes to hold. People reported the same feelings with both, and more so if they had been told what to expect. No measurement has found an energy coming from a crystal at rest.",
+   "status": "rejected",
+   "context": "This is a common belief. It is here so that a child can see how a fair test of it was made, with no mocking of the people who hold it."
+  },
+  {
+   "claim": "Glass is a true state of matter of its own, and not only a liquid that has become too slow to flow.",
+   "who": "Physicists such as Giorgio Parisi and others who study disordered materials",
+   "for": "Very stable glasses can be grown that behave as if they had aged for thousands of years. Computer models of glass-forming liquids show signs of a hidden kind of order growing as they cool.",
+   "against": "Nobody has cooled a real liquid slowly enough to reach such a state, because it would take longer than any experiment. Other physicists explain the same results by slow movement alone.",
+   "status": "debated",
+   "context": "This is the open argument about what glass is. Both sides are working scientists with evidence."
+  },
+  {
+   "claim": "The first genes on Earth were crystals of clay, and life's molecules took over from them later.",
+   "who": "Graham Cairns-Smith, a Scottish chemist, from 1966 onwards",
+   "for": "Clay crystals grow, carry patterns of defects from layer to layer and can speed up chemical reactions on their surfaces. A growing crystal copies its pattern without any help.",
+   "against": "No experiment has shown clay crystals passing on useful information over many generations. Most scientists who study the beginning of life work on other ideas.",
+   "status": "minority",
+   "context": "Few scientists hold this view. It is here because it takes seriously how much a growing crystal has in common with a living being."
+  },
+  {
+   "claim": "Viruses are living beings.",
+   "who": "Some virus scientists, among them Patrick Forterre in France",
+   "for": "Viruses have genes, evolve, and when inside a cell they turn the cell into a factory with one aim. Giant viruses blur the line with small cells.",
+   "against": "A virus alone carries out no chemistry and can be stored as a crystal for years. Many biologists keep the word living for beings made of cells.",
+   "status": "debated",
+   "context": "The argument is partly about facts and partly about what the word 'living' should mean."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Nobody has ever looked at the lattice of salt with their eyes. It was worked out from spots. Do we know it as surely as we know things we see?",
+   "kind": "deep",
+   "hint": "Think about what your eyes do with light, and what the photographic plate did with X-rays."
+  },
+  {
+   "q": "A salt crystal builds copies of its own pattern from the water around it. A living being builds copies of themselves from food. What is the same, and what is different?",
+   "kind": "big",
+   "hint": "List what each one needs, and what each one can do when things around them change."
+  },
+  {
+   "q": "For eighty years the definition of a crystal said the pattern must repeat. Then it was changed. Was the old definition wrong, or was it right for its time?",
+   "kind": "deep",
+   "hint": "Ask what a definition is for, and who is allowed to change one."
+  },
+  {
+   "q": "A ruby's colour comes from the atoms that are out of place. Is a flaw always a fault?",
+   "kind": "big",
+   "hint": "Think of something about a person, a song or a piece of cloth that is out of pattern and is the best part."
+  },
+  {
+   "q": "Diamond and pencil graphite are the same atoms. If you were made of exactly the same atoms arranged another way, would that still be you?",
+   "kind": "big",
+   "hint": "Decide first what you think makes you you: the pieces, the arrangement, or something else."
+  },
+  {
+   "q": "Glass has no pattern and a crystal has one. Could you tell them apart with a hammer alone? What could fool you?",
+   "kind": "deep",
+   "hint": "Remember that quartz is a crystal and breaks in curves."
+  },
+  {
+   "q": "Rosalind Franklin's picture helped others to a famous answer, and she was not asked. When many people's work goes into one discovery, who found it?",
+   "kind": "big",
+   "hint": "Think about who took the picture, who understood it, and who told the world."
+  },
+  {
+   "q": "A virus can sit in a bottle as a crystal for years and then infect a leaf. During those years, were the viruses alive?",
+   "kind": "deep",
+   "hint": "Compare with a dry seed in a jar. Then ask if the comparison is fair."
+  },
+  {
+   "q": "Order appears by itself when salt water dries. Nobody arranges the atoms. Where does the order come from?",
+   "kind": "deep",
+   "hint": "Think about what each ion is attracted to, and what happens when a million of them each do the same small thing."
+  }
+ ],
+ "story": {
+  "title": "What the Silk Said to the Street Lamp",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Kanchipuram, Tamil Nadu. The people are imagined, and so is Thenmozhi's skill of judging a weave by its spots, though the spots are real and do spread wider for a finer weave. What is real: Dorothy Hodgkin worked on insulin from 1934 to 1969, and glass gives X-rays a blurred ring with no sharp spots. The cloth is a way to picture X-ray work. It is not the same in every detail.",
+  "text": [
+   "The power went out in the weavers' street in Kanchipuram just after dinner. One lamp still burned, far away at the corner where the street met the main road. It ran on its own small solar panel.",
+   "Ilango, who was nine, sat on the step of Thenmozhi akka's loom shed. Thenmozhi was the best weaver on the street, and three days a week she taught Ilango to wind bobbins. Tonight there was nothing to wind. She handed him a scrap of plain silk instead.",
+   "'Hold it close to one eye,' she said. 'Look at the lamp at the corner.'",
+   "Ilango looked. The lamp was no longer one point. A cross of tiny bright dots spread out from it, up and down and side to side, each dot edged with colour. He pulled the silk away. One lamp. He put it back. A cross of dots.",
+   "'The silk is making them,' he said.",
+   "'The silk and the light together,' said Thenmozhi. 'Now this.' She gave him a piece of thick cotton towel. Ilango held it up. The dots were still there, but they had crowded in close to the lamp, almost touching.",
+   "'Coarse threads, close dots,' said Thenmozhi. 'Fine threads, wide dots. Give me any cloth in the dark, and the lamp will tell me how fine the weave is. I do not need to see a single thread.'",
+   "Ilango thought this was a clever trick and not much use. 'But akka, in the morning you can just look at the threads. With your counting glass.'",
+   "'For cloth, yes,' said Thenmozhi. 'Now think of a weave a million times finer than this silk. No counting glass will ever show its threads. No morning will ever come for it. What would you do?'",
+   "Ilango had no answer.",
+   "'A woman called Dorothy Hodgkin had that problem,' said Thenmozhi. 'I read about her in my daughter's college book. She wanted to know how the atoms sit inside a medicine called insulin. She could not see them. Nobody can. So she shone X-rays through a crystal of it, which is light of a kind our eyes do not catch, and the crystal threw spots onto a plate. Thousands of spots. Then she sat down to work out what weave could have made them.'",
+   "'How long did it take?'",
+   "'Thirty-four years.'",
+   "Ilango looked at the silk in his hand. He tried to imagine working backwards from the dots to the threads, with no way of ever checking by eye. 'How did she know she was right?'",
+   "'Because a wrong weave gives wrong dots,' said Thenmozhi. 'She would guess an arrangement and calculate the spots it ought to make. If they did not match the plate, she changed the guess. In the end every spot matched.'",
+   "Just then Mumtaz came down the street with her basket. She sold glass bangles, and she was Ilango's friend, and she was eleven and missed nothing. She listened for a minute. Then she held one of her clear glass bangles up towards the lamp.",
+   "'What does mine say?' she asked.",
+   "'You cannot look through a bangle like cloth,' said Thenmozhi. 'But people have asked your question with X-rays. Glass gives no sharp spots. It gives one soft ring, like breath on a mirror.'",
+   "'So glass says nothing,' said Mumtaz, a little hurt.",
+   "'Glass says, I have no weave,' said Thenmozhi. 'Its atoms hold hands, but in no pattern. That is an answer too. Look.' She took the cheap pressed-fibre bag that Mumtaz carried her change in, and held it up for Ilango. Through it the lamp was only a pale glow. No cross. No dots.",
+   "Ilango looked from the bag to the silk and back. 'So the dots are not in the lamp,' he said slowly. 'And they are not really in the silk either. I cannot find them on the silk. They happen when the light goes through something that has an order.'",
+   "'And only then,' said Thenmozhi.",
+   "Mumtaz was still frowning at her bangle. 'Akka, the lady who worked for thirty-four years. She never saw the insulin weave. She only saw spots and sums. Did she really know it? Or did she know the spots?'",
+   "Thenmozhi wound a loose thread round her finger before she answered. 'When I judge a sari in the dark, I do not see the threads either. In the morning I am never wrong. But she had no morning.' She shrugged. 'People make medicines today from her answer, and the medicines work. Is that the same as seeing? You tell me.'",
+   "The lamp at the corner flickered once. Then the street's power came back, and every house lit up together, and the cross of dots was lost in the brightness."
+  ],
+  "epiphany": "Order that is too small to see still shows itself, because it changes any wave that passes through it. The spots are neither in the light nor in the cloth. They appear when the two meet.",
+  "ask": [
+   "Ilango said the dots are not in the lamp and not in the silk. Where are they, then?",
+   "Dorothy Hodgkin never saw the atoms of insulin. Do you think she knew where they were? What makes you say so?",
+   "Glass gave only a soft ring. Is 'no pattern' a kind of answer, or is it no answer?"
+  ],
+  "art": [
+   "A dark street of loom sheds with one lit lamp far at the corner, a boy on a step holding a scrap of silk to his eye.",
+   "The view through the silk: a cross of small coloured dots spreading from the lamp.",
+   "A girl with a basket of glass bangles holding one clear bangle up towards the lamp while a weaver watches.",
+   "The boy holding a pressed-fibre bag to his eye, the lamp showing only as a pale glow."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "The word crystal comes from the Greek word for ice. The Roman writer Pliny the Elder, in book 37 of his Natural History, written about 77 CE, explained that clear rock crystal is water frozen so hard in the high mountains that it can never melt. It was a sensible idea. Rock crystal is clear and cold to the touch, and people found it in the snowy Alps. But travellers also found the same stone in hot countries, and no fire would melt it into water. In 1784 René Just Haüy proposed that crystals are stacks of tiny blocks. That explained their shapes, and nobody could test it, because nobody could see the blocks. The test came in 1912 in Munich. Max von Laue suggested sending X-rays through a crystal. Walter Friedrich and Paul Knipping did it, and sharp spots appeared. Within a year William Lawrence Bragg and his father William Henry Bragg had turned the spots into a method. From 1929 onwards Kathleen Lonsdale, Dorothy Hodgkin, Rosalind Franklin and G. N. Ramachandran carried the method from simple salts to the molecules of living beings.",
+  "who": "Pliny the Elder, René Just Haüy, Max von Laue, Walter Friedrich, Paul Knipping, William Henry Bragg, William Lawrence Bragg, Kathleen Lonsdale, Dorothy Hodgkin, Rosalind Franklin, G. N. Ramachandran",
+  "when": "About 77 CE to 1969",
+  "wrong_idea": "Rock crystal is ice that has frozen too hard to melt. It was believable because the stone is clear and cold and was found in snowy mountains."
+ },
+ "roots": {
+  "context": "You have broken crystals and looked at the pieces. Now we ask what a pattern of atoms tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Smash and Look Test, the salt broke into smaller pieces that should still have square corners. The gap between two ions in salt is far too small for any eye. Yet the corner on the grain is that same corner between ions, repeated about a million times. So you have seen the arrangement of atoms with your own eyes. The world of atoms and the world you can hold are one world, at two sizes.",
+   "habit": "We speak of 'the invisible world of atoms' as if it were a second place, hidden behind the things we touch. That way of speaking makes atoms sound far away and makes a salt grain sound ordinary. The test shows that the grain's shape is the atoms' own pattern, grown large.",
+   "evidence": "Crushed rock salt kept square corners at every size the lens could show, while the boiled sweet, which has no lattice, broke in curves at every size."
+  },
+  "three": {
+   "who_am_i": "Your bones and teeth are full of crystals that your own cells laid down, one layer at a time. The same kind of order that makes a salt grain is at work in you. You are not a visitor looking at crystals from outside. Part of you is crystal.",
+   "what_is_life": "A crystal grows and copies its pattern, and still nobody calls it alive. A virus can be stored as a crystal and can also multiply. So the line between living and non-living is harder to find than it looks. Knowing this lets you ask what life is with real examples in your hand.",
+   "what_is_this_world": "Each ion in salt only goes to where its neighbours hold it best. From a million million such small moves a perfect cube appears. Nobody designs it. The world makes order out of itself, and you can watch it happen in a drying dish."
+  },
+  "thread": "A crystal shows what can come from one simple thing done again and again. One unit cell, repeated, is a grain of salt. One layer of carbon, repeated, is the graphite in a pencil. When you understand the small block, you understand the mountain made of it. Consciousness is the ground from which every pattern arises, and a lattice is one plain way that ground shows order. Many scientists do not take that last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Chandogya Upanishad 6.1.5",
+    "teaching": "The teacher Uddalaka tells his son Shvetaketu that by knowing one nugget of gold, everything made of gold is known. The different ornaments are names given in speech. The gold is what is real in all of them.",
+    "link": "A crystallographer works in a similar way with one unit cell: know the small block, and the whole crystal is known. The Upanishad is speaking of the ground of all things, which is a larger claim than any about salt."
+   },
+   {
+    "source": "Tattvartha Sutra of Umasvati, chapter 5, the sutras on how atoms join (5.33 in some editions)",
+    "teaching": "This Jain text says that the smallest particles join together because of their own qualities, described as smoothness and roughness. Joined particles make the bodies we see.",
+    "link": "Sodium and chloride ions join because of their opposite electric charges, and the joining builds the grain. The Jain thinkers had no experiments on charge. They had reasoned that visible bodies must come from the way tiny parts hold each other."
+   },
+   {
+    "source": "Erwin Schrödinger, What Is Life? (1944)",
+    "teaching": "The physicist guessed that the material of our genes must be a kind of crystal whose pattern does not simply repeat. A repeating pattern says one thing over and over. A pattern that varies can carry a message.",
+    "link": "Nine years later the X-ray picture of DNA showed ordered molecules whose inner sequence varies along their length. The lesson's quasicrystals also show order without repetition, in metal."
+   }
+  ],
+  "science": [
+   {
+    "text": "Order on the scale of atoms produces shapes on the scale of the hand, with no outside plan. This is seen whenever a crystal grows.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether there is a sharp line between a crystal that copies its pattern and a living being who copies their genes is not agreed.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Most physicists and chemists, and the Charvaka thinkers of old India",
+   "view": "A lattice forms because that arrangement has the lowest energy for those atoms. That is the whole story. The order needs no ground behind it and points to nothing beyond itself. Finding meaning in it is something people add."
+  },
+  "practice": {
+   "title": "One grain, one breath",
+   "mins": 3,
+   "say": "Put one grain of salt on your child's fingertip. Say: 'Look at the grain for the time of three slow breaths. Find one corner.' Wait. Then say: 'That corner goes all the way down, a million steps, to the atoms. Now press your teeth gently together. They are crystals too. Breathe once more and notice both.'",
+   "kid": "Put one grain of salt on your fingertip. Look at it for three slow breaths and find a corner. That corner goes all the way down to the atoms. Now press your teeth gently together. They are made of crystals too."
+  },
+  "ask": [
+   "If the corner you see is the corner between atoms, where does the 'small world' end and the 'big world' begin?",
+   "Your bones are partly crystal. Does that change how you think about stones?",
+   "Nobody arranges the ions in a salt grain. What else in the world gets into order without anyone arranging it?"
+  ],
+  "art": "A child's fingertip holding one salt cube, with a faint lattice of balls drawn inside the cube and the same lattice faintly drawn inside the child's smiling teeth."
+ },
+ "open_questions": [
+  {
+   "q": "What is glass: a very slow liquid, or a state of matter of its own?",
+   "why_open": "The stiffening of a cooling glass has no complete theory. Testing the main ideas would need cooling a liquid more slowly than any laboratory can wait."
+  },
+  {
+   "q": "Can we predict which crystal pattern a new molecule will choose?",
+   "why_open": "Chemists hold contests to predict crystal structures from the molecule alone. For flexible molecules the predictions still often fail, and new forms of old medicines keep turning up."
+  },
+  {
+   "q": "How do living cells make a crystal grow in exactly the shape they need?",
+   "why_open": "A sea urchin's spine and a snail's shell are made of the same mineral in very different shapes. Scientists can see the proteins involved and cannot yet say fully how they steer the growth."
+  },
+  {
+   "q": "Is a virus alive?",
+   "why_open": "There is no agreed definition of life to test a virus against. Each definition tried so far either lets in things nobody counts as living or leaves out things everybody does."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids founder's rules on depth, many views, living beings and oneness (restated 9 December 2026)."
+  ],
+  "science": [
+   "W. H. Bragg and W. L. Bragg, X Rays and Crystal Structure (1915), and W. L. Bragg, 'The structure of some crystals as indicated by their diffraction of X-rays', Proceedings of the Royal Society A (1913).",
+   "H. E. Armstrong, 'Poor Common Salt!', Nature (1927).",
+   "Georgina Ferry, Dorothy Hodgkin: A Life (1998).",
+   "Brenda Maddox, Rosalind Franklin: The Dark Lady of DNA (2002). M. Cobb and N. Comfort, 'What Rosalind Franklin truly contributed to the discovery of DNA's structure', Nature (2023).",
+   "G. N. Ramachandran and G. Kartha, 'Structure of collagen', Nature (1954).",
+   "W. H. Zachariasen, 'The atomic arrangement in glass', Journal of the American Chemical Society (1932). P. W. Anderson, 'Through the glass lightly', Science (1995).",
+   "D. Shechtman, I. Blech, D. Gratias and J. W. Cahn, Physical Review Letters (1984). International Union of Crystallography, report of the commission on aperiodic crystals (1992).",
+   "P. J. Lu and P. J. Steinhardt, 'Decagonal and quasi-crystalline tilings in medieval Islamic architecture', Science (2007).",
+   "W. M. Stanley, 'Isolation of a crystalline protein possessing the properties of tobacco-mosaic virus', Science (1935).",
+   "S. Chandrasekhar, B. K. Sadashiva and K. A. Suresh, 'Liquid crystals of disc-like molecules', Pramana (1977).",
+   "R. Blakemore, 'Magnetotactic bacteria', Science (1975).",
+   "Pliny the Elder, Natural History, book 37. Johannes Kepler, The Six-Cornered Snowflake (1611).",
+   "C. C. French and L. Williams, 'Crystal clear: paranormal powers, placebo or priming?', paper to the British Psychological Society conference (2001)."
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. Written on paper and not yet tried by a family. Main investigation: coarse rock salt (kal uppu), one clear boiled sweet and one lump of kalkandu, each folded inside a sheet of paper and then inside a cloth, and pressed hard with the back of a steel spoon or tapped once with a rolling pin by a grown-up. The cloth stops pieces flying towards eyes. The child opens the paper, looks at the pieces with a hand lens or a phone camera on zoom, draws three pieces of each and records square corners, flat faces and curved faces. Expected: salt pieces show flat faces and square corners at every size. The boiled sweet shows curved, shell-like faces and sharp edges. Kalkandu is a crystal and may show a mix of flat and curved faces. Record what is seen and do not force an answer. This is why the cards say a curved break does not prove a solid is not a crystal. Nothing from the test tray is tasted, because sharp sweet shards can cut a mouth and the tray has been on the table. Wrap the shards in the paper and bin them. Backup if no boiled sweet: any clear hard candy or a clear lollipop. In very humid weather the sweet turns sticky, so unwrap it only at the start. Second investigation for a later helper: the Cloth and Torch test in a dark room with a small LED torch about 3 to 4 metres away, never the Sun and never a laser pointer, comparing umbrella cloth or fine synthetic dupatta cloth, a cotton handkerchief and a pressed non-woven carry bag. The crystals lesson for Class 3 already grows salt, sugar and phitkari crystals, so this lesson does not repeat growing. No flame and no heat are used by the child. No family shape is assumed.",
+  "main_investigation": "The Smash and Look Test: do rock salt, kalkandu and a clear boiled sweet break into pieces with flat faces and square corners?",
+  "verify": [
+   "Try the Smash and Look Test: do crushed rock-salt pieces show square corners under a phone camera, and does a boiled sweet break in curves? Note what kalkandu does (sucrose has some cleavage).",
+   "Try the Cloth and Torch test: are separate spots visible through umbrella cloth with a phone torch at 3 to 4 metres, do they crowd closer for coarser cloth, and does a non-woven bag give only a glow?",
+   "Distance between sodium and chloride ions in salt: about 0.28 nanometres, so about one million ions along a 0.3 millimetre grain.",
+   "Haüy's dropped calcite crystal: usually told as a story about 1781, published 1784. Written as 'is said to have'.",
+   "Kepler's snowflake booklet, 1611. Pliny, Natural History book 37, on rock crystal as ice, and the date about 77 CE.",
+   "Henry Armstrong's 1927 letter in Nature against the Braggs' salt structure, and the wording 'offended common sense'.",
+   "Ruby: about 1 per cent chromium in place of aluminium. Blue sapphire: iron and titanium.",
+   "Wootz steel: made in South India more than 2,000 years ago, the word from a South Indian word for steel (ukku), and the wavy lines from bands of hard carbide crystals.",
+   "Golconda region as the source of nearly all diamonds for many centuries (until Brazil in the 1700s).",
+   "Reinitzer 1888 in Prague, the two temperatures (about 145 and 178 degrees Celsius), the substance from carrots.",
+   "S. Chandrasekhar's team, Raman Research Institute, disc-shaped liquid crystals, 1977.",
+   "Laue, Friedrich and Knipping 1912 with copper sulphate. Lawrence Bragg aged 22 when he found his rule and 25 at the 1915 Nobel Prize, still the youngest physics winner.",
+   "Hodgkin: penicillin 1945, vitamin B12 published 1956 with about 90 non-hydrogen atoms, first insulin photographs 1934, insulin solved 1969, Nobel 1964, joint disease from her twenties, the Bragg children's book at sixteen. Insulin 'nearly 800 atoms'.",
+   "The doubt of leading chemists about the four-atom ring in penicillin.",
+   "Lonsdale 1929, flat carbon ring. Photo 51 in May 1952 by Franklin and Gosling, shown to Watson without her knowledge. Franklin died 1958 aged 37. The two historians' views (Maddox 2002, Cobb and Comfort 2023).",
+   "Ramachandran and Kartha, University of Madras, collagen triple strand, 1954. Ramakrishnan born in Chidambaram, Nobel 2009 with Yonath and Steitz.",
+   "Stanley 1935 tobacco mosaic virus crystals. Polio virus structure 1985. Giant viruses from 2003.",
+   "Dry bone about two-thirds mineral by weight. Bellini 1963 and Blakemore 1975 on magnetic bacteria. Needle crystals in colocasia as a main cause of the itch.",
+   "Shechtman: 8 April 1982, asked to leave his group, Pauling's remark, 1992 change of definition, Nobel 2011. Natural quasicrystal reported 2009 from a meteorite found in far eastern Russia. Darb-i Imam shrine 1453 CE. Penrose 1974.",
+   "Silicon crystal 30 centimetres wide. Quartz at 32,768 shakes a second. Curie brothers 1880.",
+   "Arthashastra book 2, chapter 11 on gems. Brihat Samhita chapters on diamonds and gems (about chapter 80) and its 6th century CE date in Ujjain. Al-Biruni's weighing of gems in the 11th century CE.",
+   "Thanjavur temple finished about 1010 CE in granite. Inge Lehmann 1936. The pole-to-pole speed difference in the inner core.",
+   "Christopher French's 2001 test: 80 volunteers, real quartz against glass fakes.",
+   "Philip Anderson's 1995 remark on glass. Giorgio Parisi named as a physicist of disordered materials.",
+   "Chandogya Upanishad 6.1.5 (the nugget of gold). Tattvartha Sutra chapter 5, the sutra on joining by smoothness and roughness and its number. Schrödinger's 'aperiodic crystal' in What Is Life? (1944).",
+   "Glass softening over a range of heat, and the claim that old panes were made uneven and have not flowed.",
+   "Chocolate fat having six crystal forms."
+  ],
+  "flashcard_words": [
+   "atom",
+   "crystal",
+   "lattice",
+   "unit cell",
+   "ion",
+   "electron",
+   "nanometre",
+   "cleavage",
+   "mica",
+   "quartz",
+   "carbon",
+   "graphite",
+   "diamond",
+   "defect",
+   "grain (in a metal)",
+   "glass",
+   "amorphous",
+   "molecule",
+   "liquid crystal",
+   "wave",
+   "wavelength",
+   "X-ray",
+   "diffraction",
+   "crystallography",
+   "penicillin",
+   "insulin",
+   "vitamin",
+   "DNA",
+   "collagen",
+   "protein",
+   "ribosome",
+   "virus",
+   "bacterium",
+   "quasicrystal",
+   "single crystal",
+   "silicon",
+   "mineral",
+   "magnetic field"
+  ]
+ }
+}

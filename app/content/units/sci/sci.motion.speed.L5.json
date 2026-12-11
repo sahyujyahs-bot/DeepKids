@@ -1,0 +1,669 @@
+{
+ "id": "sci.motion.speed.L5",
+ "title": "Fast and slow: using speed to predict, relative speed on roads and rivers, and what limits the fastest animals and machines",
+ "level": 5,
+ "summary": {
+  "text": "Two people start walking towards each other from the two ends of a room. Can you put a piece of tape on the floor, before they take a step, at the place where they will meet? In this lesson you use speed, which is distance divided by time, to answer questions like this. You learn why two movers have a speed between them that neither of them has alone, and why a boat's speed depends on the river. Then you look at the fastest animals and machines, how their speeds are really measured, and what stops them going faster.",
+  "art": "A corridor seen from above with two walkers at opposite ends, a tape measure along the floor and a strip of tape at the predicted meeting place."
+ },
+ "intro": {
+  "hook": "Walk slowly across the room, and count the seconds. Now think: if a friend set off from the other wall at the same moment, twice as fast as you, where would you two pass each other? In the middle, or somewhere else?",
+  "text": "Most people say 'in the middle' at first. But your faster friend covers more floor than you do in the same time, so you meet nearer to your own wall. To say exactly where, you need each walker's speed. A speed is a small sum with a large use. It lets you say what will happen before it happens. Today you will make that kind of prediction and test it on your own floor.",
+  "art": "Two children at opposite walls of a room, one with a long stride and one with a short stride, and a question mark on the floor between them."
+ },
+ "outcomes": [
+  "I can use one rule three ways: to find a speed, a distance or a time.",
+  "I can change a speed from metres per second to kilometres per hour and back.",
+  "I can work out an average speed from the total distance and the total time, and explain why averaging two speeds gives the wrong answer.",
+  "I can find the relative speed of two movers and use it to predict when and where they meet.",
+  "I can work out the speed of a boat or a plane against the ground when the water or the air is moving too.",
+  "I can say how the speeds of fast animals are measured, and why some famous records are doubted.",
+  "I can give reasons why the largest animals are not the fastest, and why going faster costs a machine so much more fuel.",
+  "I can explain that every speed-measuring tool compares the mover with something else."
+ ],
+ "explanations": [
+  {
+   "concept": "One rule, three uses: speed, distance and time",
+   "status": "defined",
+   "definition": "Speed is distance divided by time. Turned round, the same rule gives distance as speed multiplied by time, and time as distance divided by speed.",
+   "description": "A train covers about 500 kilometres from Chennai to Mysuru in about 6 and a half hours. Divide the distance by the time, and you get its speed: about 77 kilometres in each hour. That is the first use of the rule. The second use runs it forward. A cyclist rides at 12 kilometres per hour for 3 hours. Multiply, and you know the distance: 36 kilometres. The third use finds a time. A school is 2 kilometres away and you walk at 4 kilometres per hour. Divide the distance by the speed, and the walk takes half an hour. The three uses are one rule. If you know any two of the three amounts, you can work out the third.",
+   "examples": [
+    "A snail crosses a 30 centimetre tile in 5 minutes. The snail's speed is 6 centimetres per minute.",
+    "Sound travels about 340 metres each second. Thunder that arrives 3 seconds after the flash has come about 1,020 metres, a little over a kilometre.",
+    "A bus at 40 kilometres per hour needs 2 and a half hours for a 100 kilometre trip."
+   ],
+   "perspectives": [],
+   "one_view": "The rule is how speed is defined, so there is nothing in it to dispute.",
+   "art": "Three small panels: a train with distance and time giving speed, a cyclist with speed and time giving distance, and a walker with distance and speed giving time.",
+   "context": "This card sets out the one rule the whole lesson uses, in its three forms."
+  },
+  {
+   "concept": "Two units for speed: metres per second and kilometres per hour",
+   "status": "defined",
+   "definition": "One metre per second is the same speed as 3.6 kilometres per hour. To change metres per second into kilometres per hour, multiply by 3.6. To change back, divide by 3.6.",
+   "description": "Scientists usually give speeds in metres per second. Road signs use kilometres per hour. They measure the same thing, so we can change one into the other. Walk at 1 metre every second. An hour has 3,600 seconds, so in an hour you cover 3,600 metres. That is 3.6 kilometres. So 1 metre per second is 3.6 kilometres per hour. A fast walk of 1.5 metres per second is 5.4 kilometres per hour. A car at 72 kilometres per hour covers 20 metres every second. That figure is worth picturing. In the one second that a driver glances at a phone, the car travels the length of two buses.",
+   "examples": [
+    "A good sprinter runs 100 metres in 10 seconds. That is 10 metres per second, or 36 kilometres per hour.",
+    "A cricket ball bowled at 144 kilometres per hour moves at 40 metres per second. It covers the 20 metres of the pitch in about half a second.",
+    "A cyclone moving at 5 metres per second travels 18 kilometres in an hour."
+   ],
+   "perspectives": [
+    {
+     "who": "Sailors and pilots, who use the knot",
+     "explanation": "A knot is one nautical mile per hour, which is 1.852 kilometres per hour. The name comes from an old way of measuring a ship's speed. Sailors let out a rope with knots tied at equal gaps behind the ship, and counted how many knots ran out while a sand-glass emptied."
+    },
+    {
+     "who": "Pilots of fast aircraft, who use the Mach number",
+     "explanation": "A Mach number compares a speed with the speed of sound in the air around the aircraft. Mach 2 means twice as fast as sound. It is named after the physicist Ernst Mach."
+    }
+   ],
+   "art": "A walker beside a 1 metre mark with a one-second clock, and the same walker beside a 3.6 kilometre road with a one-hour clock.",
+   "context": "This card shows how to change between the two common units of speed, and why the number is 3.6."
+  },
+  {
+   "concept": "Average speed is the total distance divided by the total time, and it is not the average of the speeds",
+   "status": "defined",
+   "definition": "The average speed of a trip is the whole distance divided by the whole time. If the speed changed during the trip, the average lies closer to the speed that was kept for the longer time.",
+   "description": "A girl cycles 6 kilometres downhill to school at 12 kilometres per hour. In the evening she pushes the cycle back up the same hill at 4 kilometres per hour. What is her average speed for the day? Many people add 12 and 4 and halve the total, to get 8. Check it with the rule. The ride down takes half an hour. The walk up takes an hour and a half. She covers 12 kilometres in 2 hours, so her average speed is 6 kilometres per hour, and not 8. The slow part of a trip lasts longer, so it counts for more. Every minute lost in the slow part costs more than a minute of fast riding can win back.",
+   "examples": [
+    "A bus crawls for 30 minutes through 5 kilometres of city traffic, then covers 45 kilometres of highway in the next 30 minutes. Its average is 50 kilometres in 1 hour.",
+    "If you drive half the distance of a trip at 30 kilometres per hour, you cannot average 60 for the whole trip, however fast you drive the second half. The time is already used up.",
+    "Usain Bolt's average speed in his 100 metre world record of 2009 was about 37.6 kilometres per hour, though his top speed in the middle of the race was about 44."
+   ],
+   "perspectives": [],
+   "one_view": "This follows directly from the definition of average speed.",
+   "art": "A hill with a girl cycling down in a short time bar and pushing her cycle up in a time bar three times as long, with the sum 12 kilometres divided by 2 hours.",
+   "context": "This card shows a common mistake with average speed and the reason behind the correct answer."
+  },
+  {
+   "concept": "A speed lets you say where a thing will be, before it gets there",
+   "status": "defined",
+   "definition": "If a thing keeps a steady speed in a known direction, its place at any later time can be worked out by multiplying the speed by the time. Sailors call this dead reckoning.",
+   "description": "The most powerful use of speed is to predict. A railway timetable is a list of predictions. It is made by dividing each distance by the train's planned speed. Before satellites, sailors crossing the Indian Ocean had no way to see where they were. They kept a record: this speed, in this direction, for this many hours. Speed multiplied by time gave the distance covered, and so their place on the chart. This method is called dead reckoning. A prediction of this kind holds only while the speed stays the same. If the wind drops or the train is held at a signal, the answer goes wrong. So navigators check against a landmark or a star whenever they can.",
+   "examples": [
+    "The traditional navigators of the Pacific islands judge their canoe's speed by watching the water slide past the hull, and keep a running picture of where they are.",
+    "A map app on a phone shows an arrival time. It divides the distance left by the speeds of traffic on the roads ahead, and changes its answer when the traffic changes.",
+    "Engineers at the Indian Space Research Organisation worked out, long before the day, where the Moon would be when Chandrayaan-3 arrived. They used the known speeds of the spacecraft and the Moon."
+   ],
+   "perspectives": [],
+   "one_view": "Predicting a place from a steady speed is plain arithmetic. How far ahead any real prediction can be trusted is a separate question, raised later in this lesson.",
+   "art": "A sailing ship on a chart with a row of dots marking its worked-out place every hour, and a navigator holding a sand-glass.",
+   "context": "This card shows what a speed is most used for: telling in advance where and when."
+  },
+  {
+   "concept": "Relative speed: how fast the gap between two movers changes",
+   "status": "defined",
+   "definition": "The relative speed of two movers is the speed at which the distance between them shrinks or grows. If they move towards each other, add their speeds. If they move in the same direction, subtract.",
+   "description": "Two trains run towards each other on neighbouring tracks. One goes at 60 kilometres per hour and the other at 40. In one hour the first covers 60 kilometres of the gap and the second covers 40. So the gap shrinks by 100 kilometres each hour. That figure is their relative speed. Neither train is going at 100. The figure belongs to the two together. Now let the same trains run in the same direction, with the faster one behind. In an hour the faster train gains only 20 kilometres on the slower. Their relative speed is 60 less 40, which is 20 kilometres per hour. That is why overtaking a lorry that is only a little slower takes a long time.",
+   "examples": [
+    "You walk at 5 kilometres per hour towards a friend who walks at 4. You close on each other at 9 kilometres per hour.",
+    "A car at 80 passes a bus going the same way at 70. Seen from the bus, the car creeps past at 10 kilometres per hour.",
+    "Two buses side by side at the same speed have a relative speed of zero. A passenger in one could pass a tiffin box across to the other, if windows were close enough."
+   ],
+   "perspectives": [],
+   "one_view": "For everyday speeds this adding and subtracting is exact enough for every purpose. Near the speed of light the rule changes, as the earlier lesson on speed explains.",
+   "art": "Two trains approaching head-on with a shrinking gap marked '100 kilometres per hour', and below them two trains going the same way with a gap marked '20 kilometres per hour'.",
+   "context": "This card introduces relative speed, the speed that belongs to a pair of movers."
+  },
+  {
+   "concept": "Meeting and catching up: divide the gap by the relative speed",
+   "status": "defined",
+   "definition": "The time two movers take to meet is the distance between them divided by their relative speed. Each mover's own speed multiplied by that time gives where they meet.",
+   "description": "Now the question from the start of the lesson can be answered. Two walkers stand 6 metres apart. One walks at 1 metre per second, and the other at half a metre per second. They close on each other at 1.5 metres per second. Divide the gap by this relative speed: 6 divided by 1.5 is 4. They meet after 4 seconds. Where? In 4 seconds the faster walker covers 4 metres and the slower covers 2. So they meet 4 metres from the faster walker's wall. They do not meet in the middle. The same sum tells a goalkeeper when a rolling ball will arrive, and tells a railway controller where two trains on a single line must pass.",
+   "examples": [
+    "A dog sets off after a ball that is 12 metres ahead and rolling away at 2 metres per second. The dog runs at 5 metres per second. The dog gains 3 metres each second and reaches the ball in 4 seconds.",
+    "Two cyclists 30 kilometres apart ride towards each other at 10 and 20 kilometres per hour. They meet after 1 hour, 10 kilometres from where the slower rider started.",
+    "A police jeep at 90 kilometres per hour chases a van 2 kilometres ahead doing 70. The gap closes at 20 kilometres per hour, so the chase takes 6 minutes."
+   ],
+   "perspectives": [],
+   "one_view": "This is the speed rule applied to the gap between two movers, and it has one answer.",
+   "art": "A 6 metre floor with two walkers, arrows of different lengths, and a strip of tape 4 metres from the faster walker's start.",
+   "context": "This card uses relative speed to predict the time and place of a meeting. The main test of this lesson checks such a prediction."
+  },
+  {
+   "concept": "A boat on a river has two speeds: one through the water and one past the bank",
+   "status": "defined",
+   "definition": "When a thing moves through water or air that is itself moving, its speed over the ground is its own speed through the water or air, plus or minus the speed of the flow.",
+   "description": "A ferry's engine can drive it through still water at 12 kilometres per hour. Put it on a river that flows at 4. Going downstream, the river carries the ferry along, so it passes the bank at 16 kilometres per hour. Going upstream, the river carries it back, and it passes the bank at only 8. The engine works just as hard both ways. Now take a trip 16 kilometres down and 16 back. Down takes 1 hour. Back takes 2 hours. That is 3 hours in all. On a still lake the same 32 kilometres would take 2 hours and 40 minutes. The current does not even out. The ferry spends longer in the slow half, as the cyclist on the hill did.",
+   "examples": [
+    "Aircraft flying east from Delhi to Kolkata often ride a fast high wind and arrive sooner than on the trip back west.",
+    "A person walking forward at 4 kilometres per hour on an airport walkway that moves at 3 passes the wall at 7.",
+    "A fish holding their place below a bridge swims upstream at exactly the speed of the water, so the fish's speed past the bank is zero."
+   ],
+   "perspectives": [],
+   "one_view": "Adding the speed of the flow is agreed and is used in every flight plan and ship's passage plan.",
+   "art": "A ferry going downstream with a long arrow past the bank and the same ferry going upstream with a short arrow, the river's own arrow drawn in the water each time.",
+   "context": "This card deals with moving on something that moves, and shows why a current always makes a round trip longer."
+  },
+  {
+   "concept": "Crossing a flow: the boat goes across and is carried along at the same time",
+   "status": "defined",
+   "definition": "A thing that moves across a flow has two motions at once, one across and one along. Each happens as if the other were not there.",
+   "description": "A swimmer sets out straight across a canal 30 metres wide. She swims at 1 metre per second. The water flows at half a metre per second. How long does she take? The flow does not slow her crossing. She still covers 1 metre of width each second, so she takes 30 seconds. But in those 30 seconds the water carries her 15 metres downstream. She lands well below the point she aimed at. A ferry pilot who must land at a jetty directly opposite points the bow upstream. Then part of the engine's push fights the current, and the boat goes sideways across the river like a crab. The crossing takes longer, and the boat arrives at the right place.",
+   "examples": [
+    "From a moving bus, rain that is falling straight down leaves slanting streaks on the side window, because the bus adds a sideways motion.",
+    "A kestrel or a pilot flying in a wind from the side must point partly into the wind to travel in a straight line over the ground.",
+    "A carrom coin flicked across a board that someone is sliding sideways would cross the board in the same time and end up off to one side."
+   ],
+   "perspectives": [],
+   "one_view": "That motions at right angles add without disturbing each other has been tested since Galileo's time and is used in all navigation.",
+   "art": "A canal from above with a swimmer's dotted straight aim, her real slanting path landing downstream, and a ferry pointed upstream travelling straight across.",
+   "context": "This card extends relative motion from one line to two directions at once."
+  },
+  {
+   "concept": "Which speed matters depends on the question you are asking",
+   "status": "defined",
+   "definition": "A mover has different speeds compared with different things. For a collision or a meeting, the speed that matters is the relative speed between the two things involved.",
+   "description": "On 16 January 2025, two Indian satellites of the SpaDeX mission joined together in orbit. Each was circling the Earth at about 28,000 kilometres per hour. That is about 8 kilometres every second. Yet they touched as gently as a hand closing a drawer. Compared with each other, they were moving at about 1 centimetre per second. Compared with the ground, both were faster than any bullet. Which figure is 'the' speed? It depends on the question. For how long an orbit takes, use the speed round the Earth. For how hard two things will bump, only their relative speed counts.",
+   "examples": [
+    "A bird flying at 40 kilometres per hour meets an aircraft taking off at 250. They close at up to 290 kilometres per hour, which is why even a small bird can damage an engine.",
+    "On a train at 100 kilometres per hour, a tea seller walks down the coach and pours tea without spilling. Compared with the cup, the tea is hardly moving.",
+    "A fielder running in the same direction as the ball catches it more softly than one running towards it, because the relative speed is smaller."
+   ],
+   "perspectives": [],
+   "one_view": "That collisions depend on relative speed is agreed and measured. Why no one speed is the 'true' one is discussed in the earlier lesson on speed.",
+   "art": "Two small satellites nearly touching above the curved Earth, with one long arrow each labelled '28,000 kilometres per hour' and a tiny arrow between them labelled '1 centimetre per second'.",
+   "context": "This card shows that choosing the right speed is part of solving any problem about motion."
+  },
+  {
+   "concept": "The fastest animals in air, on land and in water, and what the word 'fastest' leaves out",
+   "status": "defined",
+   "definition": "The highest measured speeds of animals are a peregrine falcon's dive at more than 300 kilometres per hour, and a cheetah's sprint at about 100 kilometres per hour. A record always depends on how, and over what distance, the speed was measured.",
+   "description": "The fastest animal known is a bird. A peregrine falcon folds their wings and dives on prey at more than 300 kilometres per hour. The shaheen, who nests on cliffs in India, is a kind of peregrine. But a dive is a fall with steering. In level flight, powered by wing beats alone, the fastest bird reliably measured is the common swift, at about 111 kilometres per hour. On land, a cheetah can reach about 100 kilometres per hour, for a few hundred metres. So 'fastest' needs more words. Fastest by diving or by the animal's own power? Fastest for five seconds or for five hours? A pronghorn of North America is slower than a cheetah at top speed, and can keep up about 65 kilometres per hour for several kilometres.",
+   "examples": [
+    "A blackbuck on the grasslands of Velavadar in Gujarat or Point Calimere in Tamil Nadu can run at about 80 kilometres per hour.",
+    "In 2022 a young bar-tailed godwit flew about 13,500 kilometres from Alaska to Tasmania without landing, in about 11 days. The bird's average speed was about 50 kilometres per hour, day and night.",
+    "The fastest human sprinters reach about 44 kilometres per hour for a second or two."
+   ],
+   "perspectives": [
+    {
+     "who": "Alan Wilson and his team, who fitted tracking collars to wild cheetahs in Botswana in 2013",
+     "explanation": "The collars recorded 367 hunts. The top speed was 93 kilometres per hour, but most hunts were run at about half of that. The cheetahs caught prey by speeding up, braking and turning harder than any other land animal measured. Top speed alone did not explain their hunting."
+    },
+    {
+     "who": "Biologists who compare animals by body lengths per second",
+     "explanation": "Measured in body lengths, small animals win. Some beetles and mites cover more than 100 of their own lengths each second, while a cheetah covers about 20. Which measure is fairer depends on what you want to know."
+    }
+   ],
+   "art": "A peregrine falcon in a steep dive, a swift in level flight and a cheetah at full stretch, each with its speed and a small label saying 'dive', 'level flight' or 'sprint'.",
+   "context": "This card gives the best-measured top speeds of animals and shows why 'fastest' always needs fine print."
+  },
+  {
+   "concept": "How fast is a sailfish? A famous record that newer measurements doubt",
+   "status": "debated",
+   "definition": "Books long gave the sailfish a top speed of about 110 kilometres per hour. Measurements with modern tools give much lower figures, and the true top speed is still argued.",
+   "description": "For many years the fastest fish in the books was the sailfish, at about 110 kilometres per hour. Where did the figure come from? In the 1940s, anglers timed how quickly a hooked sailfish pulled line off a reel. But a hooked fish leaps and thrashes, and line can run out for other reasons. Nobody could repeat the figure. From 2015 onward, scientists filmed sailfish hunting sardines with high-speed cameras and fitted small motion sensors to free fish. The fish rarely went faster than about 30 kilometres per hour. Other scientists measured how quickly sailfish muscle can twitch, and worked out that the tail could not beat fast enough for more than about 36 kilometres per hour.",
+   "examples": [
+    "Water is about 800 times as dense as air, so pushing through it at speed takes far more force.",
+    "At high speed in water, bubbles form and collapse on a fin's surface. This can damage the fin, and it may set a limit for any swimmer."
+   ],
+   "perspectives": [
+    {
+     "who": "Stefano Marras and colleagues in 2015, and Morten Svendsen and colleagues in 2016",
+     "explanation": "They measured free and hunting sailfish with cameras, sensors and muscle tests. Their figures put the top speed at roughly 30 to 36 kilometres per hour, about a third of the old record."
+    },
+    {
+     "who": "People who defend the older records",
+     "explanation": "They point out that a fish hunting small sardines has no need to swim flat out, and that sensors have been carried by only a few fish. A frightened or hooked fish might go faster for an instant than any fish yet measured."
+    }
+   ],
+   "art": "A sailfish with raised sail among sardines, with an old fishing reel on one side marked '110?' and an underwater camera on the other marked 'about 30 to 36'.",
+   "context": "This card uses one famous record to show how animal speeds are measured, and why a figure in a book can be wrong."
+  },
+  {
+   "concept": "Why are the biggest animals not the fastest? Leading explanations",
+   "status": "idea",
+   "definition": "Across animals that run, fly and swim, top speed rises with body size up to a medium size and then falls. The pattern is measured. Its cause is still being worked out.",
+   "description": "Longer legs take longer strides, so a bigger animal should be faster. Up to a point this is true. A mouse is slower than a hare, and a hare is slower than a cheetah. Then the pattern turns. An elephant, far bigger than a cheetah, reaches only about 25 kilometres per hour. In 2017 Myriam Hirt and her colleagues in Germany gathered the top speeds of 474 kinds of animal, from flies to whales. The fastest were always of medium size. Their explanation is about time. A big body takes longer to get up to speed. The muscles' store of quick fuel lasts only some seconds. A very large animal runs out of quick fuel before reaching the speed their legs could give. Other scientists think this is only part of the answer.",
+   "examples": [
+    "A cheetah of about 50 kilograms outruns a lion of about 190 kilograms and an elephant of about 4,000.",
+    "Among swimmers, marlins and tunas of medium size are faster than the far larger blue whale.",
+    "The pattern was used to estimate that a Tyrannosaurus could not have run as fast as films show."
+   ],
+   "perspectives": [
+    {
+     "who": "Myriam Hirt and colleagues, in the journal 'Nature Ecology and Evolution', 2017",
+     "explanation": "Speeding up takes time, and the fuel for the fastest muscle work runs out quickly. Large animals reach the limit of their fuel before the limit of their legs."
+    },
+    {
+     "who": "David Labonte and colleagues, in 2024",
+     "explanation": "They argue for two different limits. In small animals the muscles cannot shorten quickly enough. In large animals the muscles cannot do enough work in one stride to move so much mass. Medium-sized animals sit where neither limit bites hard."
+    },
+    {
+     "who": "Scientists who study bones and heat",
+     "explanation": "A large animal's bones would be at risk of breaking at high speed, and a large body has trouble getting rid of the heat that hard running makes. These limits may act together with the others."
+    }
+   ],
+   "art": "A hill-shaped curve of top speed against body size, with a mouse and a hare on the rising side, a cheetah at the top, and a lion and an elephant on the falling side.",
+   "context": "This card looks at a measured pattern in animal speeds and at scientists' different explanations for it."
+  },
+  {
+   "concept": "The fastest movements in living beings come from springs and latches, in plants, fungi and small animals",
+   "status": "defined",
+   "definition": "Some living beings store energy slowly in a stretched or bent part, hold it with a latch, and release it all at once. This gives movements far faster than muscle alone can make.",
+   "description": "The fastest movements made by living beings are not runs or dives. A white mulberry tree has flowers whose stalks are bent back and held like tiny catapults. When they are released, they fling pollen at more than half the speed of sound. That is faster than any animal moves. A mantis shrimp swings a club to crack snail shells at about 80 kilometres per hour, under water. The jaws of a Dracula ant snap past each other at about 320 kilometres per hour. None of these beings has muscle that can move so fast. Each one loads a spring slowly, locks it with a latch, and then lets go. An archer does the same with a bow.",
+   "examples": [
+    "A balsam plant has ripe seed pods that burst at a touch and throw their seeds a metre or more.",
+    "The hat-thrower fungus, who grows on dung, builds up water pressure in a stalk and shoots a packet of spores about 2 metres.",
+    "A flea, and a grasshopper too, jumps using a springy pad in the leg that is loaded before the jump."
+   ],
+   "perspectives": [
+    {
+     "who": "Sheila Patek, a biologist in the United States, who filmed mantis shrimps at thousands of frames per second in 2004",
+     "explanation": "Patek and her colleagues found the saddle-shaped spring in the shrimp's arm and measured the strike. She went on to study spring-and-latch movements across many kinds of living being."
+    },
+    {
+     "who": "Engineers who build small jumping robots",
+     "explanation": "They copy the same plan of slow loading, a latch and sudden release, because small motors are too slow to jump unaided, as small muscles are."
+    }
+   ],
+   "art": "A mulberry flower stalk flinging a puff of pollen, a mantis shrimp striking a shell and an ant with open jaws, each beside a small drawing of a bent spring and a catch.",
+   "context": "This card shows that the fastest movers of all are plants, fungi and small animals who use stored spring energy."
+  },
+  {
+   "concept": "The fastest machines, and what holds each kind back",
+   "status": "defined",
+   "definition": "The top speeds of machines differ hugely because each kind is held back by something different: the grip of wheels, the push of the air, or the amount of fuel a rocket can carry.",
+   "description": "Each kind of machine has a ceiling of its own. A train on steel wheels depends on the grip of wheel on rail. India's Vande Bharat trains run at up to 160 kilometres per hour. A train that floats on magnets and touches no rail reached 603 kilometres per hour in a test in Japan in 2015. A passenger jet cruises at about 900 kilometres per hour, high up where the air is thin. A car with jet engines reached 1,228 kilometres per hour in a desert in 1997. Rockets leave the air behind. A satellite in low orbit travels at about 28,000 kilometres per hour. The fastest machine yet is NASA's Parker Solar Probe. In December 2024, falling close past the Sun, it reached about 6.9 lakh kilometres per hour. The Sun's gravity gave it that speed. No engine could have done so.",
+   "examples": [
+    "The three astronauts of Apollo 10 hold the record for people: about 39,900 kilometres per hour on the way back from the Moon in 1969.",
+    "The high-speed line being built between Mumbai and Ahmedabad is designed for trains at 320 kilometres per hour.",
+    "At the Parker Solar Probe's top speed, a trip from Kanyakumari to Kashmir would take about 15 seconds."
+   ],
+   "perspectives": [],
+   "one_view": "These are measured records, and new ones will replace them.",
+   "art": "A ladder of machines from a train and a jet to a rocket and a small probe near the Sun, each rung marked with its speed in kilometres per hour.",
+   "context": "This card lists the fastest machines and names what limits each kind."
+  },
+  {
+   "concept": "Going twice as fast through air costs much more than twice as much",
+   "status": "defined",
+   "definition": "The push of the air against a fast mover grows about four times when the speed doubles. The power needed to keep going grows about eight times.",
+   "description": "Why do buses, trains and cyclists not simply go faster? Hold your hand out of the window of a slow auto, and then of a fast one. The air pushes far harder at the higher speed. At double the speed, you hit twice as much air each second, and each bit of air hits twice as hard. So the push of the air is about four times as great. The engine must also deliver this bigger push over twice the distance each second. So the power needed is about eight times as great. A cyclist who doubles her speed from 15 to 30 kilometres per hour must work about eight times as hard against the air. This steep cost is the main reason every vehicle has a sensible cruising speed.",
+   "examples": [
+    "A car uses much more fuel for each kilometre at 120 kilometres per hour than at 80.",
+    "Racing cyclists ride in a tight line so that all but the leader are sheltered from the air.",
+    "The engineer Eiji Nakatsu, a birdwatcher, shaped the nose of a Japanese bullet train of the 1990s like the beak of a kingfisher, who dives from air into water with hardly a splash. The train became quieter and used less electricity."
+   ],
+   "perspectives": [],
+   "one_view": "The four-times and eight-times rules are measured in wind tunnels. They are close approximations for cars, cycles and trains at ordinary speeds.",
+   "art": "A cyclist at 15 kilometres per hour with one small arrow of air against her, and the same cyclist at 30 with an arrow four times as long and a power meter showing eight bars.",
+   "context": "This card explains why speed is expensive, which is the main limit on everyday vehicles."
+  },
+  {
+   "concept": "Faster than sound: the Mach number, the sonic boom and the crack of a whip",
+   "status": "defined",
+   "definition": "Sound travels through air at about 1,235 kilometres per hour at 20 degrees Celsius. A thing moving faster than sound in the air around it is called supersonic, and it makes a shock wave heard as a boom.",
+   "description": "A moving thing pushes the air ahead of it, and that push spreads outward at the speed of sound. A slow aircraft's sound runs ahead and 'warns' the air to move aside. An aircraft flying faster than sound outruns its own sound. The air ahead gets no warning. It piles up into a thin, sharp wave called a shock wave. When that wave sweeps over you on the ground, you hear a sudden double bang, the sonic boom. The first person to fly faster than sound was Chuck Yeager in 1947. But people had been making supersonic motion for centuries without knowing. The crack of a whip is a small sonic boom. A loop travels down the tapering whip and speeds up until it passes the speed of sound.",
+   "examples": [
+    "Sound is slower in cold air. High up, where jets cruise, it travels at about 1,060 kilometres per hour.",
+    "A wet towel flicked hard can make a small crack for the same reason as a whip.",
+    "The speed of sound in water is about 5,300 kilometres per hour, more than four times its speed in air."
+   ],
+   "perspectives": [],
+   "one_view": "The speed of sound and the shock wave are measured and agreed.",
+   "art": "A jet with a cone-shaped shock wave trailing from its nose to the ground, and a small inset of a whip with a loop near its tip.",
+   "context": "This card compares speeds with the speed of sound, and explains the boom when a thing goes faster."
+  },
+  {
+   "concept": "Every tool that measures speed compares the mover with something else",
+   "status": "defined",
+   "definition": "A speedometer counts wheel turns against the road. A satellite receiver compares positions fixed from satellites. A radar gun bounces radio waves off the mover. Each gives the speed compared with a different thing.",
+   "description": "No tool can read a speed off a thing by looking at the thing alone. A cycle's speedometer counts turns of the wheel. Each turn rolls out one wheel's rim along the road, so the tool gives the speed against the road. A phone uses signals from satellites, including India's own NavIC satellites, to fix its position every second. It works out speed from how far the position has moved. A radar gun at a cricket ground sends radio waves at the ball. Waves that bounce off a moving ball come back squeezed together, and the amount of squeezing gives the speed against the gun. Each tool compares, and each compares with a different thing.",
+   "examples": [
+    "A boat's water-speed meter and its satellite receiver disagree in a current. The meter shows speed through the water, and the receiver shows speed over the ground.",
+    "A radar gun catches a cricket ball just after it leaves the hand. By the time the ball reaches the batter it has lost a tenth or more of that speed to the air and the bounce.",
+    "An aircraft has one dial for speed through the air and one for speed over the ground, and pilots need both."
+   ],
+   "perspectives": [],
+   "one_view": "How each instrument works is a matter of engineering and is agreed.",
+   "art": "Three panels: a cycle wheel with a counter, a phone with dotted lines to three satellites, and a radar gun sending waves at a cricket ball.",
+   "context": "This card looks inside three speed-measuring tools and finds that each one compares the mover with something."
+  },
+  {
+   "concept": "How living beings judge their own speed: by the way the world streams past",
+   "status": "defined",
+   "definition": "Many animals, including people, judge their speed from how quickly the scene moves across their eyes. Things nearby stream past quickly, and things far away hardly move.",
+   "description": "In an aircraft at 900 kilometres per hour you feel almost still. In a go-kart at 40, you feel very fast. Your body is not measuring kilometres per hour. Your eyes are watching how fast the scene streams across them. Near the ground everything rushes by. From 10 kilometres up, the land crawls. The scientist Mandyam Srinivasan, who was born in India, showed that honeybees judge by the same streaming. He trained bees to fly through narrow painted tunnels to reach sugar water. In a narrow tunnel the walls stream past quickly. The bees slowed down. Back at the hive, they danced to tell their sisters that the food was far away, though the tunnel was only a few metres long.",
+   "examples": [
+    "Road engineers paint stripes closer and closer together before a dangerous bend. Drivers feel that they are speeding up, and they slow down.",
+    "On a highway at night with nothing near the road, it is easy to drive too fast without noticing.",
+    "A bee flying through a gap between two leaves stays in the middle by keeping the streaming equal on the two eyes."
+   ],
+   "perspectives": [
+    {
+     "who": "Mandyam Srinivasan and colleagues, in the journal 'Science', 2000",
+     "explanation": "Bees who flew about 6 metres through a narrow patterned tunnel danced as if they had flown nearly 200 metres in the open. A bee's sense of distance and speed is built from the flow of the scene across the eyes."
+    },
+    {
+     "who": "Scientists who study the sense of balance",
+     "explanation": "The organs of balance in the inner ear report changes of speed, and not steady speed. So a body has no direct sense of steady speed at all. Eyes, ears and memory together make the feeling of 'how fast'."
+    }
+   ],
+   "art": "A honeybee flying through a narrow tunnel with a chequered pattern on its walls, and an aircraft window showing fields far below drifting slowly.",
+   "context": "This card asks how a body knows its speed, and finds that it judges by the streaming of the scene and not by any inner speedometer."
+  },
+  {
+   "concept": "Older ways of thinking about speed: Aryabhata's planets, Sayana's note and Oresme's pictures",
+   "status": "defined",
+   "definition": "Long before clocks could time short intervals, scholars in India and Europe reasoned about speed by comparing distances with times, and by drawing how speed changes.",
+   "description": "How did people think about speed before stopwatches? In 499 CE the astronomer Aryabhata, in the part of his Aryabhatiya on the reckoning of time, made a bold guess. He supposed that all the planets cover the same distance each day. The far ones take longer to go round, he said, only because their circles are bigger. The guess was wrong, yet it treated speed as distance in a time, and it could be checked. About 850 years later, in France, Nicole Oresme drew what may be the first graphs of motion. He drew time along a line and stood a bar on it for the speed at each moment. The area of his figure gave the distance covered.",
+   "examples": [
+    "We now know that the far planets are also slower. Saturn moves along its path at about a third of the Earth's speed.",
+    "A drawing of speed against time, like Oresme's, is still how engineers show the run of a train between two stations."
+   ],
+   "perspectives": [
+    {
+     "who": "Sayana, a scholar at the court of Vijayanagara in the 14th century CE, in his commentary on Rig Veda 1.50.4",
+     "explanation": "Sayana wrote that the Sun crosses 2,202 yojanas in half a nimesha. Some modern writers work this out, with chosen sizes for the two units, as close to the speed of light. Historians of science reply that the units had many different sizes, that the note is about the Sun's motion and not about light, and that the match is most likely chance. It does show that scholars stated speeds as a distance in a time."
+    },
+    {
+     "who": "The scholars of Merton College, Oxford, in the 14th century CE",
+     "explanation": "They proved that a thing speeding up steadily covers the same distance as a thing moving all the while at the average of the start and end speeds. Oresme's drawing shows why at a glance. This holds only for steady speeding up, and it is not the mistake of averaging two speeds over equal distances."
+    }
+   ],
+   "art": "A circle of planets on rings of different sizes all covering equal arcs, beside a medieval-style drawing of a triangle and a rectangle of equal area on a time line.",
+   "context": "This card gives three older views of speed, from India and from Europe, and says honestly what each got right."
+  },
+  {
+   "concept": "Distance and time are now defined through a speed, and nobody can say what they finally are",
+   "status": "idea",
+   "definition": "The metre is defined as the distance light travels in a fixed fraction of a second. Science uses distance and time with great precision and has no final account of what space and time are.",
+   "description": "We said that speed is distance divided by time, as if distance and time came first. Look at how the metre is defined today. Since 1983, one metre is the distance that light travels in one part in 299,792,458 of a second. So a distance is now defined by a speed and a time. And the second is defined by counting the beats of a kind of atom called caesium, which makes 9,192,631,770 of them in each second. So time is defined by a motion. The three ideas lean on each other in a ring. Scientists can measure all three with great exactness. What space and time are in themselves is not known. Science has working definitions and competing ideas. What would you choose as the starting point?",
+   "examples": [
+    "Before 1960 the metre was the length of one metal bar kept near Paris. Now anyone with a good clock and a beam of light can make a metre.",
+    "India's standard time is kept by atomic clocks at the National Physical Laboratory in New Delhi."
+   ],
+   "perspectives": [
+    {
+     "who": "Isaac Newton, in 1687",
+     "explanation": "Space is like a fixed, empty stage, and time flows on at the same rate everywhere, whatever happens. Speeds are measured against this stage."
+    },
+    {
+     "who": "Gottfried Leibniz, in letters written in 1715 and 1716",
+     "explanation": "Space is nothing more than the arrangement of things, and time is nothing more than the order of happenings. Take away all things, and no space or time is left over."
+    },
+    {
+     "who": "Physicists working on quantum gravity today, such as Carlo Rovelli",
+     "explanation": "Space and time may be built from something deeper, as the smooth surface of water is built from molecules. No experiment has yet shown this."
+    }
+   ],
+   "art": "Three words, 'distance', 'time' and 'speed', placed in a ring with an arrow from each to the next, and a light beam and an atom drawn inside the ring.",
+   "context": "This card shows that the three ideas in the speed rule are defined through one another, and says where science's knowledge stops."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "A sprinter's top speed is well above the average speed for the race, and the fastest part comes in the middle.",
+   "evidence": "Laser timing of the men's 100 metre final in Berlin in 2009 showed Usain Bolt reaching about 44.7 kilometres per hour between 60 and 80 metres. His average for the race was about 37.6. Dutee Chand's Indian record of 11.17 seconds, set in 2021, is an average of about 32 kilometres per hour."
+  },
+  {
+   "text": "Some birds keep up a steady speed for days without landing, feeding or drinking.",
+   "evidence": "In October 2022 a young bar-tailed godwit carrying a satellite tag flew from Alaska to Tasmania, about 13,500 kilometres, in about 11 days. The tag reported the bird's position throughout the flight."
+  },
+  {
+   "text": "Plants move at speeds that can be measured, though most are too slow for the eye.",
+   "evidence": "Some bamboos have been measured growing about 90 centimetres in a day, which is nearly 4 centimetres an hour. Time-lapse films show shoots, tendrils and roots moving steadily at their own speeds."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "A sailfish can swim at about 110 kilometres per hour.",
+   "who": "Angling records from the 1940s, repeated in many books",
+   "for": "A hooked sailfish was timed pulling about 90 metres of line off a reel in 3 seconds.",
+   "against": "The fish was leaping, and line can run out faster than the fish swims. Cameras, motion sensors and muscle tests since 2015 put the top speed at roughly 30 to 36 kilometres per hour.",
+   "status": "minority",
+   "context": "A record that was accepted for decades and is now doubted by most scientists who study fish, though a few hold that brief higher bursts are possible."
+  },
+  {
+   "claim": "A person could, in principle, run at more than 55 kilometres per hour.",
+   "who": "Peter Weyand and colleagues, in 2010",
+   "for": "They measured how hard a runner's legs can push on the ground. When hopping on one leg, legs pushed harder than they do in sprinting. So the force of the push is not what limits a sprinter. The limit is how quickly muscle can deliver that force while the foot is on the ground.",
+   "against": "No runner has come near this speed. Other scientists say that tendons, the swing of the legs and the risk of injury set lower limits.",
+   "status": "debated",
+   "context": "Scientists do not agree on what limits human sprinting, and so they do not agree on how fast a person could ever run."
+  },
+  {
+   "claim": "The largest animals are slower than medium-sized ones because their quick fuel runs out before they reach full speed.",
+   "who": "Myriam Hirt and colleagues, in 2017",
+   "for": "One simple rule based on the time needed to speed up fits the top speeds of 474 kinds of animal on land, in air and in water.",
+   "against": "David Labonte and colleagues argued in 2024 that the work a muscle can do in one stride is the real limit for large animals. Others point to bone strength and to heat. The data fit more than one explanation.",
+   "status": "debated",
+   "context": "The pattern is agreed. Which explanation is right, or how they combine, is still open."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Two trains approach at 60 and 40 kilometres per hour, and the gap closes at 100. Neither train is doing 100. So where is that speed?",
+   "kind": "deep",
+   "hint": "Ask what you would have to remove for the 100 to disappear."
+  },
+  {
+   "q": "A fish swims hard all day to stay under one bridge, and a coconut drifts to the sea without effort. Which of them is moving?",
+   "kind": "deep",
+   "hint": "Answer once for someone standing on the bridge and once for a water beetle riding on the current."
+  },
+  {
+   "q": "A speed measured this morning lets you say where a train will be this evening. What are you taking on trust when you make that prediction?",
+   "kind": "deep",
+   "hint": "List everything that must stay the same between the measuring and the arriving."
+  },
+  {
+   "q": "A mulberry flower, a cheetah and a godwit are each 'the fastest' in some way. Is there any fair way to choose one winner?",
+   "kind": "big",
+   "hint": "Try three different races and see who wins each. Then ask who chose the race."
+  },
+  {
+   "q": "The sailfish's record stood in books for about seventy years. How should you decide which numbers in a book to trust?",
+   "kind": "big",
+   "hint": "Ask how the number was measured, who repeated it and what would change your mind."
+  },
+  {
+   "q": "Going twice as fast costs about eight times the power. Who or what pays for a faster world?",
+   "kind": "big",
+   "hint": "Follow the fuel: where it comes from, what burning it does, and who gains the minutes saved."
+  },
+  {
+   "q": "On an aircraft you feel still, and on a go-kart you feel fast. If your feeling of speed can be so wrong, what is it a feeling of?",
+   "kind": "deep",
+   "hint": "Think about what your eyes and your ears can each detect, and what they cannot."
+  },
+  {
+   "q": "Speed is defined by distance and time, and the metre is defined by the speed of light. Does a ring of definitions like this explain anything?",
+   "kind": "deep",
+   "hint": "Think of a dictionary, where every word is explained by other words. Ask how anyone learns the first word."
+  }
+ ],
+ "story": {
+  "title": "The Coconut, the Fish and the Ferry",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set at a small ferry crossing on a river in central Kerala during the monsoon. The people and the crossing are imagined. What is real: a boat crossing a current must point upstream to travel straight across, small river fish hold their place by swimming against the flow, and a floating thing travels with the water. The speeds are round numbers chosen to make the sums easy.",
+  "text": [
+   "In June the river came down brown and quick, carrying leaves, foam and now and then a whole banana stem. The ferry at the crossing was a wooden boat with a small engine, and Shantha chechi had steered it for nineteen years. On the first Saturday of the rains she had two passengers under the tarpaulin: Ammu, who was nine, and her cousin Febin, who was seven.",
+   "The jetty on the far bank lay straight across, a hundred metres away. Shantha chechi pushed off and swung the bow far to the left, upstream, towards a clump of bamboo that nobody wanted to visit.",
+   "'Chechi, the jetty is there,' said Ammu, pointing.",
+   "'Watch the jetty,' said Shantha chechi, 'and do not watch my bow.'",
+   "Ammu watched. The bow went on pointing at the bamboo. The boat went sideways over the river like a crab, and the jetty came straight towards them.",
+   "Halfway over, a long log came riding down the middle. Shantha chechi turned the bow right into the current and eased the engine until it only grumbled. 'We will let the log go by.'",
+   "Febin looked at the big rain tree on the bank. It stood exactly where it had been a moment ago. 'We have stopped,' he said.",
+   "'Look down,' said Ammu.",
+   "Brown water was racing past the hull and curling white at the bow. The engine was pushing them through it at the pace of a brisk walk. A coconut came bobbing down in a raft of foam. It slid past the boat, past the rain tree, and away towards the sea.",
+   "'The coconut is going fast,' said Febin.",
+   "'Is it?' said Shantha chechi. 'Look at the foam round it.'",
+   "The coconut sat in the same patch of foam, with the same three leaves beside it, all the way down. It was not passing the water at all. The water was carrying it.",
+   "Then Ammu saw the fish. In the clear shallows below the jetty steps, a dozen small silver fish hung in a row with their noses upstream. Their tails beat without stopping. Each fish stayed above the same stone.",
+   "'They are swimming as hard as they can,' she said, 'and they are staying at home. The coconut is doing nothing and going to the sea.'",
+   "'So who is moving?' asked Shantha chechi.",
+   "'The coconut,' said Febin.",
+   "'The fish,' said Ammu. 'No. Wait.' She frowned. 'If I ask the bank, the coconut is moving and the fish are still. If I ask the water, the fish are moving and the coconut is still. And we are like the fish.'",
+   "'I ask both, every crossing,' said Shantha chechi. 'The water tells me how hard to run the engine. The bank tells me where I will land. A pilot who listens to only one of them ends up among the washing stones.' The log went by. She swung the bow back towards the bamboo, and the jetty came to meet them.",
+   "On the way home in the afternoon she said, 'Now you steer in your head, Ammu. This boat crosses still water at two metres every second. The river carries everything down at one metre every second. If I point straight at the home jetty, where do we land?'",
+   "Ammu shut her eyes. 'A hundred metres across, two metres each second. Fifty seconds. And all that time the river is taking us down, one metre each second.' She opened her eyes. 'Fifty metres below the jetty. At the washing stones.'",
+   "'Shall we try it?'",
+   "They tried it. Shantha chechi pointed the bow straight at the jetty and held it there. The jetty slid away to the left. The boat nosed in beside the washing stones, and a woman beating a bedsheet there looked up in surprise.",
+   "Ammu had said where they would be, before the boat had moved a metre. She looked back across the water at the far bank, where the fish were still holding above their stones. 'Chechi, I knew where we would land, and I got it from two speeds. But if the river had risen while we were crossing?'",
+   "'Then your fifty metres would be wrong,' said Shantha chechi, 'and we would both have learnt something about the river.'"
+  ],
+  "epiphany": "The same coconut and the same fish were moving or still depending on whether Ammu asked the bank or the water. With both answers together she could say where the boat would land before it set out, for as long as the river kept its pace.",
+  "ask": [
+   "Febin said the boat had stopped, and Ammu said 'look down'. What had each of them compared the boat with?",
+   "The fish work hard and stay in one place. What do you think 'staying still' costs a fish, and is anything in a river ever still for free?",
+   "Ammu's prediction came true. What would have made it fail, and would the sum have been wrong, or the river?"
+  ],
+  "art": [
+   "A wooden ferry with a tarpaulin crossing a brown monsoon river, its bow pointed upstream while it travels straight across.",
+   "A coconut floating in a patch of foam with three leaves, drifting past a rain tree on the bank.",
+   "A row of small silver fish in clear shallows, each holding above a stone with nose upstream.",
+   "The ferry arriving beside flat washing stones downstream of a jetty, a woman with a bedsheet looking up."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For most of history, nearly everyone was sure that the Earth stands still. The reasoning was about relative motion, and it seemed sound. If the ground were racing eastward, a stone dropped from a tower should be left behind and land to the west. Aristotle argued in this way in the 4th century BCE. When Aryabhata proposed in 499 CE that the Earth turns, the astronomer Varahamihira objected that birds would then be unable to find their way back to their nests. In 1632 Galileo answered with a thought experiment. Inside a ship that sails smoothly, he said, a dropped thing falls to the foot of the mast, because it shares the ship's forward motion. In 1640 the French priest and scientist Pierre Gassendi tried it. He had stones dropped from the mast of a galley rowed at full speed off Marseille. They landed at the foot of the mast every time. A thing that is let go keeps the speed of its carrier. So no dropped stone could show whether the Earth moves.",
+  "who": "Aristotle, Aryabhata, Varahamihira, Galileo Galilei, Pierre Gassendi",
+  "when": "From the 4th century BCE to 1640 CE",
+  "wrong_idea": "If the Earth were moving, things let go in the air would be left behind, so the Earth must be standing still."
+ },
+ "roots": {
+  "context": "You have used speeds to say where walkers, boats and satellites will be. Now we ask what it means that the world can be predicted in this way, and what that says about you.",
+  "deep_truth": {
+   "truth": "In the Meeting Point test you put tape on the floor before either walker took a step. You got that place from two walks made earlier. Then the walkers met close to the tape. So a speed is knowledge carried from the past into the future. It holds for as long as the walkers keep their pace, and it fails when one of them changes.",
+   "habit": "We treat a speed as a fact about this moment: 'how fast it is going now'. But the number was made from what already happened, and its whole use is for what has not happened yet. The habit hides how much we rely on the world to keep its patterns.",
+   "evidence": "Each walker's speed was timed alone, three times. From those numbers alone, the gap divided by the relative speed gave a time and a place. The test then checked the place. When a walker hurried or dawdled, the meeting moved away from the tape."
+  },
+  "three": {
+   "who_am_i": "You predict all day without sums. You reach to where a thrown ball will be. You cross a road by judging where a scooter will be in three seconds. You are a being who lives a little ahead of the present, using patterns learnt in the past.",
+   "what_is_life": "A dragonfly steers to the point where a mosquito will be. A sunflower bud turns east before the Sun has risen. Living beings of every kind act on what is about to happen. Knowing speeds shows you that anticipating is something all life does, each being in their own way.",
+   "what_is_this_world": "The world keeps its patterns well enough for a timetable, a ferry crossing and a Moon landing to work. Nobody knows why it does. Each time a prediction comes true, you are meeting that steadiness directly, on your own floor."
+  },
+  "thread": "A speed joins a past that was measured to a future that is expected. The join works because movers keep their pace, and because you can hold a pattern in mind and apply it. So in every prediction, the steadiness of the world and the attention of a living being fit together. Consciousness is the ground of both. The pattern in the river and the knowing in the pilot are one ground showing itself in two ways. Many philosophers and scientists do not accept this step, and one of their views is given below.",
+  "teachings": [
+   {
+    "source": "Nyaya Sutra of Gautama, book 1, chapter 1, sutra 5, with the commentary of Vatsyayana",
+    "teaching": "The Nyaya school lists inference as a sound way of knowing, alongside seeing. It names three kinds. One reasons from a cause to what will follow, as when rain is expected from gathering clouds. Another reasons from what is commonly seen. The commentary's example of this is knowing that the Sun moves, because the Sun is found in a different place later.",
+    "link": "The commentary's example is a statement about motion worked out from places and times, which is how this lesson finds a speed. Putting tape on the floor before the walk is inference from a cause to what will follow."
+   },
+   {
+    "source": "Aristotle, 'Physics', book 6, chapter 9, reporting the paradox of the arrow by Zeno of Elea, from the 5th century BCE",
+    "teaching": "Zeno argued that at any single instant a flying arrow occupies a space just its own size, and so is at rest in that instant. If the arrow is at rest at every instant, he asked, when does it move?",
+    "link": "This lesson found that a speed is made from at least two moments and is used for a third. Zeno's puzzle shows the same thing from the other side: one instant alone holds no speed."
+   },
+   {
+    "source": "Zhuangzi, chapter 33, 'The World', listing the sayings of Hui Shi and the debaters of ancient China",
+    "teaching": "Among the sayings are these: 'The shadow of a flying bird has never moved', and 'There are moments when a flying arrow is neither moving nor at rest'.",
+    "link": "Thinkers in China met the same puzzle as Zeno, far away and in their own words. Motion can be measured without difficulty. Saying what motion is, moment by moment, is much harder."
+   }
+  ],
+  "science": [
+   {
+    "text": "The motion of the planets can be predicted centuries ahead from their measured speeds and the law of gravity. Eclipses are forecast to the second.",
+    "status": "settled"
+   },
+   {
+    "text": "Why nature keeps regular patterns that mathematics can describe is not known. The physicist Eugene Wigner called this 'the unreasonable effectiveness of mathematics' in 1960.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "The Charvaka school of ancient India, and David Hume in Scotland in 1748",
+   "view": "The Charvakas, as later Indian writers report them, held that inference can never be certain, because nobody can check every case. Hume argued the same. That the walkers kept their pace before is no proof that they will keep it next time. On this view a prediction is a habit that has worked so far. It shows nothing about a ground shared by the world and the mind."
+  },
+  "practice": {
+   "title": "Meet the ball",
+   "mins": 3,
+   "say": "Sit on the floor facing each other, about two metres apart. I will roll a soft ball slowly past you, a little to one side. Do not chase it. Put your hand down where the ball is going to be, and wait. Let the ball come to your hand. We will do it five times, slower and faster. Each time, notice the moment when you know where the ball will be, before it gets there. Then close your eyes for three breaths, and notice that the next breath arrives when you expect it.",
+   "kid": "Roll a soft ball gently towards a wall so that it comes back. Put your hand where the ball will be and wait for it. Do this five times. Then close your eyes for three breaths and notice each breath arriving."
+  },
+  "ask": [
+   "When you put your hand where the ball will be, is your hand in the present or in the future?",
+   "What would it be like to live in a world where nothing kept its speed for even a second?",
+   "A fish, a dragonfly and you all act on what is about to happen. Do you think each of you is doing the same thing?"
+  ],
+  "art": "A child with one hand resting on the floor, a soft ball rolling towards the hand, and a faint dotted ball already drawn where the hand is."
+ },
+ "open_questions": [
+  {
+   "q": "What limits the top speed of a running animal, including a person?",
+   "why_open": "Fuel for the muscles, the work a muscle can do in one stride, the time a foot spends on the ground, bone strength and heat have each been put forward. The measurements so far fit more than one of these, and tests on large animals at full speed are very hard to do."
+  },
+  {
+   "q": "How fast can the fastest fish really swim?",
+   "why_open": "Only a few free-swimming sailfish and marlins have carried sensors, and none can be made to swim flat out on request. Old records are doubted, and new ones may still miss the rarest bursts."
+  },
+  {
+   "q": "Why does the world keep patterns steady enough to be predicted?",
+   "why_open": "Physics describes the regularities of nature with great precision and uses them to predict. It does not explain why there are regularities at all, or why mathematics fits them."
+  },
+  {
+   "q": "What are space and time, the two things a speed is made from?",
+   "why_open": "They are measured with extreme precision and defined through the speed of light and the beats of atoms. No tested theory says what they are, or whether something deeper lies beneath them."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "The DeepKids philosophy: oneness, many views, India first, not human-centred, and saying where science runs out"
+  ],
+  "science": [
+   "Alan Wilson and others, 'Locomotion dynamics of hunting in wild cheetahs', Nature, 2013",
+   "Per Henningsson and others, 'How swift are swifts Apus apus?', Journal of Avian Biology, 2010",
+   "Stefano Marras and others, 'Not so fast: swimming behavior of sailfish during predator-prey interactions', Integrative and Comparative Biology, 2015",
+   "Morten Svendsen and others, 'Maximum swimming speeds of sailfish and three other large marine predatory fish species', Biology Open, 2016",
+   "Myriam Hirt and others, 'A general scaling law reveals why the largest animals are not the fastest', Nature Ecology and Evolution, 2017",
+   "David Labonte and others, 'Dynamic similarity and the peculiar allometry of maximum running speed', Nature Communications, 2024",
+   "Philip Taylor and others, 'High-speed pollen release in the white mulberry tree', Sexual Plant Reproduction, 2006",
+   "Sheila Patek, Wyatt Korff and Roy Caldwell, 'Deadly strike mechanism of a mantis shrimp', Nature, 2004",
+   "Fredrick Larabee, Adrian Smith and Andrew Suarez, 'Snap-jaw morphology is specialized for high-speed power amplification in the Dracula ant', Royal Society Open Science, 2018",
+   "Mandyam Srinivasan and others, 'Honeybee navigation: nature and calibration of the odometer', Science, 2000",
+   "Peter Weyand and others, 'The biological limits to running speed are imposed from the ground up', Journal of Applied Physiology, 2010",
+   "John Hutchinson and others, 'Are fast-moving elephants really running?', Nature, 2003",
+   "Indian Space Research Organisation, SpaDeX mission docking report, January 2025",
+   "NASA, Parker Solar Probe closest approach, December 2024",
+   "Aryabhata, Aryabhatiya, 499 CE, in the translation of K. S. Shukla and K. V. Sarma",
+   "Pierre Gassendi, 'De motu impresso a motore translato', 1642",
+   "Nyaya Sutra 1.1.5 with Vatsyayana's commentary. Aristotle, Physics 6.9. Zhuangzi, chapter 33"
+  ]
+ },
+ "playtest": {
+  "note": "Written from reading and working out on paper, not yet tried at home. The main investigation needs a clear, straight stretch of floor 4 to 6 metres long, a measuring tape or a ruler, paper tape or chalk, and a phone stopwatch. It needs two walkers, for example the child and a grown-up or an older child. Walk, never run. The two walkers use two lanes side by side, about an arm's length apart, so that they pass and do not bump. Clear the floor of mats and toys first. If only 3 metres are free, both walkers walk heel to toe so that the times are long enough to measure. If a child is working alone, the second mover can be a ball rolled gently along the wall by the same child, though this is less steady.",
+  "main_investigation": "The Meeting Point test: can two speeds tell you where two walkers will meet? Each walker is timed alone over the measured floor three times at their own steady pace, and each speed is worked out in metres per second. The child guesses the meeting place and says why. The child then divides the length of the floor by the two speeds added together, multiplies by one walker's speed, and marks the predicted meeting place with tape. The two walkers start together from opposite ends, three times, and a watcher marks where they pass. Expected: they pass within about half a metre of the tape, and nearer to the slower walker's end.",
+  "verify": [
+   "Two people walking at a natural steady pace over 5 metres should repeat their own time within about a tenth. Check that the predicted and real meeting places agree within about half a metre. If they do not, lengthen the floor or slow the walk.",
+   "Chennai to Mysuru by Vande Bharat: about 500 kilometres in about 6 and a half hours.",
+   "A cricket pitch is 20.12 metres long. The lesson says 20 metres and 'about half a second' at 40 metres per second.",
+   "Usain Bolt, Berlin 2009: top speed about 44.7 kilometres per hour, average 37.6. Dutee Chand's national record of 11.17 seconds in 2021.",
+   "SpaDeX docking on 16 January 2025, orbital speed about 28,000 kilometres per hour, final approach about 1 centimetre per second.",
+   "Peregrine dive above 300 kilometres per hour. The shaheen as a kind of peregrine nesting in India. Common swift 111 kilometres per hour in level flight (Henningsson 2010).",
+   "Cheetah: about 100 kilometres per hour top speed. Wilson 2013: 367 hunts, top 93 kilometres per hour, typical hunts at about half that.",
+   "Pronghorn: about 65 kilometres per hour kept up for several kilometres. Blackbuck about 80 kilometres per hour, and present at Velavadar and Point Calimere.",
+   "Bar-tailed godwit, October 2022: about 13,500 kilometres in about 11 days.",
+   "Sailfish: the 1940s figure of about 90 metres of line in 3 seconds. Marras 2015 and Svendsen 2016 figures of roughly 30 to 36 kilometres per hour.",
+   "Water about 800 times as dense as air.",
+   "Hirt 2017: 474 species. Labonte 2024: two limits. Elephant top speed about 25 kilometres per hour (Hutchinson 2003).",
+   "Lion about 190 kilograms and cheetah about 50 kilograms as typical masses.",
+   "White mulberry pollen release above half the speed of sound (Taylor 2006). Mantis shrimp strike about 23 metres per second, which is about 83 kilometres per hour (Patek 2004). Dracula ant jaws about 90 metres per second, which is about 320 kilometres per hour (Larabee 2018). Hat-thrower fungus Pilobolus shooting about 2 metres.",
+   "Vande Bharat top running speed 160 kilometres per hour. Maglev test 603 kilometres per hour in 2015. ThrustSSC 1,228 kilometres per hour in 1997. Apollo 10 about 39,900 kilometres per hour. Parker Solar Probe about 6.9 lakh kilometres per hour on 24 December 2024. Mumbai to Ahmedabad line designed for 320 kilometres per hour.",
+   "Kanyakumari to Kashmir is about 2,900 kilometres in a straight line. At 6.9 lakh kilometres per hour that takes about 15 seconds.",
+   "Eiji Nakatsu and the kingfisher-shaped nose of the 500 Series Shinkansen.",
+   "Speed of sound: about 1,235 kilometres per hour at 20 degrees Celsius, about 1,060 at cruising height, about 5,300 in water. Chuck Yeager, 1947. The whip crack as a sonic boom.",
+   "A cricket ball loses a tenth or more of its release speed by the time it reaches the batter.",
+   "NavIC as India's satellite navigation system, and its use by phones.",
+   "Srinivasan 2000: bees flying about 6 metres in a narrow tunnel danced as for about 186 metres. Srinivasan was born in India.",
+   "Painted stripes at closing gaps used on roads to slow drivers.",
+   "Aryabhata's statement that the planets move equal distances in equal times, in the Kalakriya section of the Aryabhatiya (usually cited as verse 12). The lesson gives the section and no verse number.",
+   "Sayana's note on Rig Veda 1.50.4: 2,202 yojanas in half a nimesha, and his place at the Vijayanagara court in the 14th century CE.",
+   "Nicole Oresme's drawings of speed against time, about 1350 CE. The Merton College mean speed rule, 14th century CE.",
+   "Saturn's orbital speed about 9.7 kilometres per second against the Earth's 29.8.",
+   "The metre defined through light since 1983. The caesium second. The National Physical Laboratory in New Delhi keeping Indian Standard Time.",
+   "Varahamihira's objection about birds and their nests, usually cited from the Pancasiddhantika, chapter 13. Gassendi's galley test of 1640 off Marseille.",
+   "Peter Weyand 2010: one-legged hopping forces and the suggested limit above 55 kilometres per hour.",
+   "Some bamboos growing about 90 centimetres in a day.",
+   "Dragonflies steering to intercept prey (Mischiati and others, Nature, 2015). Young sunflowers facing east before dawn (Atamian and others, Science, 2016).",
+   "Nyaya Sutra 1.1.5 and Vatsyayana's example of the Sun's motion. Aristotle, Physics 6.9, for Zeno's arrow. Zhuangzi chapter 33 for the two sayings. Wigner, 1960. Hume, 1748. The Charvaka doubt about inference as reported by later writers.",
+   "Leibniz's letters to Samuel Clarke, 1715 and 1716.",
+   "In the story, a boat making 2 metres per second across a 100 metre river with a 1 metre per second current lands 50 metres downstream when pointed straight across."
+  ],
+  "flashcard_words": [
+   "speed", "distance", "time", "metres per second", "kilometres per hour", "knot", "Mach number", "average speed", "top speed", "steady speed", "predict", "dead reckoning", "timetable", "relative speed", "gap", "overtake", "current", "upstream", "downstream", "tailwind", "orbit", "satellite", "docking", "dive", "level flight", "sprint", "body length", "tracking collar", "motion sensor", "muscle", "quick fuel", "spring", "latch", "pollen", "spore", "maglev", "rocket", "air resistance", "power", "streamlined", "speed of sound", "supersonic", "shock wave", "sonic boom", "speedometer", "radar", "navigation satellite", "caesium", "atomic clock", "inference"
+  ]
+ }
+}

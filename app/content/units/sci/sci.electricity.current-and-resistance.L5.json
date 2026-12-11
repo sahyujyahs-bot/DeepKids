@@ -1,0 +1,622 @@
+{
+ "id": "sci.electricity.current-and-resistance.L5",
+ "title": "Current, voltage and resistance: how the push and the path decide the flow, and what happens where a circuit forks",
+ "level": 5,
+ "summary": {
+  "text": "One bulb sits before a fork in a circuit, and two bulbs sit in the two branches after it. Which bulb glows brightest? And what happens to the others when you unscrew one? In this lesson you build that forked circuit with cells and torch bulbs, and find the rule for current at a junction. You learn Ohm's law, which joins the push of the cells, the flow of charge and the narrowness of the path. Then you follow resistance from a pencil line to power lines across India, and to materials that have no resistance at all.",
+  "art": "Three small torch bulbs on a table joined to two AA cells: one bulb before a fork in the wires and one in each branch, with a child's hand about to unscrew a branch bulb."
+ },
+ "intro": {
+  "hook": "Blow through a wide straw. Now pinch the straw half shut and blow just as hard. Less air comes out. Now take a second straw and blow through both at once. More air comes out than through one. What decides how much air flows: your blowing, the straws, or both?",
+  "text": "A circuit has the same three things. The cells push, as your lungs do. Charge flows, as the air does. The wires and bulbs let the flow through easily or hold it back, as the straws do. Earlier lessons on circuits gave these three their names: voltage, current and resistance. This lesson finds the rules that tie them together. One rule, Ohm's law, says how much flows. Two more rules, found by a student called Gustav Kirchhoff, say what happens when the path forks and joins again. You use only AA cells and torch bulbs. A bulb stays in every loop, so that nothing can overheat.",
+  "art": "A child blowing through two straws at once, with small arrows showing air coming out of both."
+ },
+ "outcomes": [
+  "I can say what current, voltage and resistance are, each with its measure: amperes, volts and ohms.",
+  "I can say Ohm's law in words and use it to find the current when I know the voltage and the resistance.",
+  "I can name three things that change the resistance of a wire, and say why a metal resists more when it is hot.",
+  "I can predict how current splits at a junction and joins again, and test my prediction with three bulbs.",
+  "I can explain why adding a branch lets more current flow from the cells.",
+  "I can use Ohm's law to explain why a short circuit is dangerous, and why a cell must never be joined end to end with a wire or foil.",
+  "I can name one material that breaks Ohm's law and one question about resistance that scientists have not answered."
+ ],
+ "explanations": [
+  {
+   "concept": "Current is the flow of charge, counted in amperes: how much charge passes a point each second",
+   "status": "defined",
+   "context": "This card says exactly what is flowing in a circuit and how the flow is counted.",
+   "definition": "Electric current is the amount of electric charge that passes a point each second. It is measured in amperes. One ampere is about 6.24 million million million electrons passing each second.",
+   "description": "Stand by a road and count the vehicles that pass a lamp post each minute. That count is the traffic flow at that spot. Current is the same idea for charge in a wire. In a metal wire the moving charge is electrons, tiny particles that carry negative charge. Pick one spot on the wire and count the charge that passes each second. If about 6.24 million million million electrons pass each second, the current is 1 ampere. Current says nothing about how fast each electron moves. A wide, slow river and a narrow, fast stream can carry the same litres each second. In a wire the electrons drift slower than a snail, and there are so many of them that the flow is still large.",
+   "examples": [
+    "A small torch bulb carries about 0.3 amperes. A small LED lamp carries about 0.02 amperes.",
+    "A phone charger's cable carries 1 to 3 amperes. An electric kettle on the wall supply carries about 8.",
+    "A lightning flash carries about 30,000 amperes for a tiny part of a second."
+   ],
+   "perspectives": [],
+   "one_view": "Current as charge passing each second is a definition that all scientists and engineers share. Since 2019 the ampere has been fixed by counting electron charges.",
+   "art": "A wire cut open to show many small dots drifting one way, with a gate across the wire and a counter that reads 'charge each second'."
+  },
+  {
+   "concept": "Voltage is the push, and a push is always a difference between two points",
+   "status": "defined",
+   "context": "This card explains voltage as a difference, which is why it needs two places to be measured.",
+   "definition": "Voltage is how strongly charge is pushed from one point to another. It is measured in volts, and it is always stated between two points.",
+   "description": "Water in a pipe flows only when one end is pressed harder than the other. If the pressure is the same at both ends, nothing moves, however high the pressure is. Charge is like that. A cell keeps its two ends different: one end has charge crowded and the other has charge thinned. That difference is the voltage. An AA cell keeps a difference of 1.5 volts between its ends. So we never ask for the voltage at one point. We ask for the voltage between two points, such as the two ends of a bulb. If there is no difference between two points, no current flows between them.",
+   "examples": [
+    "A bird sits on one bare power line and is unharmed. Both of the bird's feet are on the same wire, so there is almost no voltage between them, and almost no current passes through the bird.",
+    "Two fresh AA cells in a row give 3 volts between the ends of the row. A small rectangular battery gives 9 volts.",
+    "A wall socket in India has 230 volts between its two slots. That is far too much to touch, and all tests in this lesson use cells only."
+   ],
+   "perspectives": [],
+   "one_view": "That voltage is a difference between two points is how the quantity is defined and measured everywhere.",
+   "art": "A bird on a single power line with both feet at the same level marked 'no difference', beside an AA cell with its two ends marked 'crowded' and 'thinned' and 1.5 volts between."
+  },
+  {
+   "concept": "Resistance is how much a path holds the current back: a long, thin wire resists more than a short, thick one",
+   "status": "defined",
+   "context": "This card says what resistance is and the three things about a wire that set it.",
+   "definition": "Resistance is how strongly a part of a circuit opposes the flow of charge. It is measured in ohms. It depends on the length, the thickness and the material of the path.",
+   "description": "A narrow pipe lets less water through than a wide one, for the same pressure. A long pipe lets less through than a short one. Wires behave the same way. Double the length of a wire, and its resistance doubles, because the charge must get through twice as much metal. Make the wire twice as thick in area, and its resistance halves, because there is twice as much room. The material matters most of all. Copper resists very little. Nichrome, the wire in heaters, resists about 60 times more than copper of the same size. The dark core of a pencil is a kind of carbon called graphite, mixed with clay. It resists far more than either metal, and it still conducts.",
+   "examples": [
+    "A torch bulb joined to cells through a long pencil lead glows dimmer than through a short piece of the same lead.",
+    "House wiring for an air conditioner is thicker than wiring for a lamp, so the larger current meets little resistance.",
+    "The filament in a torch bulb is a wire far thinner than a hair, so nearly all the resistance of the loop is inside the bulb."
+   ],
+   "perspectives": [],
+   "one_view": "How resistance depends on length, thickness and material is measured and agreed.",
+   "art": "Four pipes with water coming out: short and wide (most), long and wide, short and narrow, long and narrow (least), each beside a matching wire."
+  },
+  {
+   "concept": "Inside a metal, electrons are knocked off course by shaking atoms, and that turns their energy into heat",
+   "status": "defined",
+   "context": "This card looks inside a wire to see where resistance comes from and why resisting parts get hot.",
+   "definition": "In a metal, moving electrons are scattered by the vibrating atoms and by flaws in the metal. Each scattering passes energy to the atoms, which heats the metal.",
+   "description": "The atoms of a metal sit in neat rows and shake all the time. The hotter the metal, the harder they shake. Electrons pushed along by the cells are thrown off course again and again by the shaking atoms. Each time, an electron hands some energy to the atoms, and they shake harder still. We feel that as heat. This is why a part that resists the current gets hot. A hotter metal scatters electrons more, so its resistance goes up. The filament of a torch bulb resists about ten times more when it is glowing than when it is cold. In 1928 the physicist Felix Bloch showed something surprising. In a perfect, still row of atoms, electrons would not be scattered at all.",
+   "examples": [
+    "An electric iron, a toaster and an immersion heater all use wire that resists strongly, so the energy comes out as heat.",
+    "A torch bulb takes a larger current for the first instant after switching on, while its filament is still cold.",
+    "Copper wires in a circuit with a bulb stay cool, because copper scatters the electrons very little."
+   ],
+   "perspectives": [],
+   "one_view": "The scattering picture of resistance in metals has been tested for a century. Materials where it fails are described in the cards on Ohm's law and on superconductors.",
+   "art": "Rows of round atoms with small shake marks, and one electron zigzagging through them leaving small heat sparks behind."
+  },
+  {
+   "concept": "Ohm's law in words: twice the push gives twice the flow, and twice the resistance gives half the flow",
+   "status": "defined",
+   "context": "This card states the rule that joins voltage, current and resistance.",
+   "definition": "Ohm's law says that the current through a conductor equals the voltage across it divided by its resistance. Current in amperes = voltage in volts ÷ resistance in ohms.",
+   "description": "Take one path and one push. The current is the push divided by the resistance. Push 3 volts across 10 ohms, and 0.3 amperes flow, because 3 ÷ 10 = 0.3. Push twice as hard, with 6 volts, and the flow doubles to 0.6 amperes. Keep 6 volts and double the resistance to 20 ohms, and the flow halves to 0.3. So the current is never decided by the cells alone, and never by the wire alone. It is decided by the two together. The German teacher Georg Ohm published this rule in 1827, after measuring the current in wires of many different lengths.",
+   "examples": [
+    "9 volts across 30 ohms gives 9 ÷ 30 = 0.3 amperes.",
+    "1.5 volts across 5 ohms gives 0.3 amperes. 1.5 volts across 15 ohms gives 0.1 amperes.",
+    "Dry skin has a resistance of roughly 100,000 ohms. An AA cell held in the fingers pushes only about 1.5 ÷ 100,000 amperes through them, far too little to feel."
+   ],
+   "perspectives": [
+    {
+     "who": "Henry Cavendish in London, in 1781",
+     "explanation": "Cavendish found the same rule 46 years before Ohm. He had no meter, so he judged the current by how strong a shock he felt in his own arms. He never published it, and nobody knew until James Clerk Maxwell printed his notebooks in 1879."
+    },
+    {
+     "who": "Georg Ohm, the son of a locksmith, in his book of 1827",
+     "explanation": "Ohm used a steady source of electricity made from two joined metals, one end heated and one cooled. He showed that the current falls in a regular way as the wire is made longer. Other scientists in Germany received the book coldly, and he gave up his teaching post. The Royal Society in London honoured him fourteen years later."
+    }
+   ],
+   "art": "Three small circuits side by side: 3 volts and 10 ohms with one flow arrow, 6 volts and 10 ohms with two arrows, 6 volts and 20 ohms with one arrow."
+  },
+  {
+   "concept": "Ohm's law finds whichever of the three numbers is missing, and it tells us what one ohm is",
+   "status": "defined",
+   "context": "This card shows how the same rule is turned round to find a resistance or a voltage.",
+   "definition": "One ohm is the resistance through which a push of one volt drives a current of one ampere. Resistance = voltage ÷ current, and voltage = current × resistance.",
+   "description": "The rule has three faces. If you know the push and the resistance, you find the flow by dividing. If you know the push and the flow, you find the resistance: divide the volts by the amperes. A torch bulb marked 2.5 volts and 0.3 amperes has a resistance of about 2.5 ÷ 0.3, which is close to 8 ohms when it glows. If you know the flow and the resistance, you find the push needed: multiply them. To drive 0.5 amperes through 6 ohms takes 0.5 × 6 = 3 volts. Engineers use these three sums every day to choose wires, bulbs and cells that suit each other.",
+   "examples": [
+    "A heater coil on a 12 volt battery carries 4 amperes. Its resistance is 12 ÷ 4 = 3 ohms.",
+    "To send 0.02 amperes through an LED's protecting resistor of 100 ohms takes 0.02 × 100 = 2 volts across the resistor.",
+    "If a bulb's numbers say 3.8 volts and 0.3 amperes, its glowing resistance is about 13 ohms."
+   ],
+   "perspectives": [],
+   "one_view": "These are three ways of writing one relation, and the ohm is defined by it.",
+   "art": "A triangle with 'volts' at the top and 'amperes' and 'ohms' at the bottom, and a finger covering one corner at a time."
+  },
+  {
+   "concept": "Ohm's law is not obeyed by everything: a glowing filament, an LED and salty water each break it",
+   "status": "defined",
+   "context": "This card shows the limits of Ohm's law, so that the child does not take it for a rule that everything must follow.",
+   "definition": "A conductor is called ohmic if its current stays in step with the voltage. Many things are not ohmic: their resistance changes as the voltage or the current changes.",
+   "description": "Ohm's law says double the push, double the flow. That is true only if the resistance stays the same. In a torch bulb it does not. More current heats the filament, and a hotter filament resists more. So twice the voltage gives less than twice the current. An LED breaks the rule in another way. Below about 2 volts almost nothing flows. Just above that, a little more voltage gives a great deal more current. That is why an LED needs a resistor to protect it. So Ohm's law is a description of how many materials behave at a steady temperature. It is very useful. It is not a rule that nature must always follow.",
+   "examples": [
+    "A copper wire kept cool obeys Ohm's law very closely over a huge range of currents.",
+    "An LED lets current through in one direction only. Turn it round, and almost nothing flows, whatever the law would predict.",
+    "Salty water conducts by moving charged atoms, and its current does not rise evenly with the voltage."
+   ],
+   "perspectives": [
+    {
+     "who": "Georg Ohm and the physicists of the 1800s",
+     "explanation": "They called it a law because every metal wire they tested followed it, and they expected all conductors to do the same."
+    },
+    {
+     "who": "Electronics engineers today",
+     "explanation": "The most useful parts are the ones that break the law. Diodes, LEDs and transistors change their resistance by huge amounts, and every phone and computer is built from them. Ohm's law is kept as the simplest case."
+    }
+   ],
+   "art": "Three small graphs side by side: a straight sloping line marked 'copper wire', a line that bends over marked 'bulb', and a line flat then shooting up marked 'LED'."
+  },
+  {
+   "concept": "Round any loop, the pushes of the cells are exactly used up across the parts: Kirchhoff's loop rule",
+   "status": "defined",
+   "context": "This card gives the first of Kirchhoff's two rules, which is about voltage round a whole loop.",
+   "definition": "Kirchhoff's loop rule says that round any complete loop of a circuit, the voltages across the parts add up to the voltage of the cells in that loop.",
+   "description": "A volt is a measure of energy given to charge. A 3 volt battery gives every bit of charge that leaves it a fixed amount of energy. As the charge goes round the loop, it gives that energy up in the parts it passes through. By the time it is back at the battery it has given up all of it, no more and no less. So the voltages across the parts add up to the battery's voltage. Put two equal bulbs in one loop with 3 volts. Each bulb has 1.5 volts across it. Put a small resistance and a large one in the loop. The large one takes the larger share, because by Ohm's law the same current needs more push to get through it.",
+   "examples": [
+    "A 9 volt battery, a 10 ohm part and a 20 ohm part in one loop. The current is 9 ÷ 30 = 0.3 amperes. The shares are 3 volts and 6 volts, and 3 + 6 = 9.",
+    "Walk round a hill path and come back to where you started. Every climb is matched by a drop, and your height is the same as when you set off.",
+    "The copper wires in a bulb circuit take almost none of the voltage, because their resistance is so small."
+   ],
+   "perspectives": [],
+   "one_view": "The loop rule follows from the fact that energy is not lost or made in a circuit, and it has been confirmed in every circuit measured.",
+   "art": "A loop drawn as a hill path: a steep climb at the battery marked '+9', then two downward slopes marked '-3' and '-6' back to the start."
+  },
+  {
+   "concept": "At a junction the current splits, and what flows in equals what flows out: Kirchhoff's junction rule",
+   "status": "defined",
+   "context": "This card gives Kirchhoff's rule for a fork in a circuit, which the Fork Test checks with three bulbs.",
+   "definition": "A junction is a point where three or more wires meet. Kirchhoff's junction rule says that the total current flowing into a junction equals the total current flowing out of it.",
+   "description": "Charge does not pile up at a fork, and it does not vanish there. So whatever flows in must flow out. If 0.3 amperes arrive at a fork with two equal branches, 0.15 amperes go down each. Where the branches meet again, the two flows join, and 0.3 amperes go on. This is why, in the Fork Test, the bulb before the fork should glow brighter than the two bulbs in the branches. It carries all the current, and each of them carries half. Gustav Kirchhoff worked out this rule and the loop rule in 1845, in the city of Königsberg. He was 21 and still a student.",
+   "examples": [
+    "A junction with 0.5 amperes coming in and three wires going out might carry 0.2, 0.2 and 0.1 amperes. They add up to 0.5.",
+    "At a fork in a canal with no leaks, the litres each second in the main channel equal the litres in the two branches added together.",
+    "If a meter shows 0.4 amperes going into a junction and only 0.3 coming out along the wires you can see, there is another path you have not found."
+   ],
+   "perspectives": [],
+   "one_view": "The junction rule follows from the fact that charge is never created or destroyed, and it has no known exception.",
+   "art": "A wire that forks into two and joins again, with a thick arrow marked 0.3 before the fork, two thin arrows marked 0.15 in the branches and a thick arrow marked 0.3 after."
+  },
+  {
+   "concept": "When the branches are unequal, more current takes the easier branch, and some current takes every branch",
+   "status": "defined",
+   "context": "This card corrects a common saying, that electricity takes only the path of least resistance.",
+   "definition": "In parallel branches, each branch has the same voltage across it. The current in each branch is that voltage divided by the branch's own resistance.",
+   "description": "Both ends of every branch are joined to the same two junctions. So every branch has the same voltage across it. Ohm's law then gives each branch its own current. Suppose there are 6 volts across two branches, one of 10 ohms and one of 20 ohms. The first carries 6 ÷ 10 = 0.6 amperes. The second carries 6 ÷ 20 = 0.3 amperes. The easier branch gets twice the current, and the harder branch still gets its share. People often say that electricity takes the path of least resistance. That is only half true. It takes all the paths at once, in amounts that depend on each path's resistance.",
+   "examples": [
+    "A 5 ohm branch and a 50 ohm branch across the same voltage: the 5 ohm branch carries 10 times the current of the other.",
+    "On the roads into a city, most vehicles choose the wide highway, and a few still use the narrow lane.",
+    "This is why a person must never touch a live wire while thinking the current has an easier path elsewhere. Some current takes every path, and a body is one."
+   ],
+   "perspectives": [],
+   "one_view": "The sharing of current between branches follows directly from Ohm's law and the junction rule.",
+   "art": "A fork with one wide branch marked 10 ohms carrying a thick arrow 0.6 and one narrow branch marked 20 ohms carrying a thinner arrow 0.3."
+  },
+  {
+   "concept": "Adding a branch gives the current one more way through, so the total resistance goes down",
+   "status": "defined",
+   "context": "This card explains a result that surprises most people: adding a resisting part can lower the resistance of the whole circuit.",
+   "definition": "When resistances are joined in parallel, their total resistance is less than the smallest of them, because each adds another path for the current.",
+   "description": "Add a second counter at a ticket window, and the queue moves faster, though the second counter is no quicker than the first. A second branch in a circuit works the same way. Take a 10 ohm part across 6 volts. It carries 0.6 amperes. Add a second 10 ohm part beside it. It also carries 0.6 amperes. The cells now supply 1.2 amperes. To the cells, the pair behaves like one part of 6 ÷ 1.2 = 5 ohms. So two equal resistances side by side act as half of one. In the Fork Test, unscrewing one branch bulb takes a path away. The total resistance should rise, the total current should fall, and the bulb before the fork should dim.",
+   "examples": [
+    "Three equal 30 ohm parts side by side act as one part of 10 ohms.",
+    "Every appliance plugged into one extension board adds a branch. The current in the board's own cable grows with each one, which is why an overloaded board gets hot.",
+    "Cells run down faster with two bulbs side by side than with one, because they supply more current."
+   ],
+   "perspectives": [],
+   "one_view": "The fall in total resistance when branches are added is a direct result of the junction rule and Ohm's law.",
+   "art": "A ticket window with one counter and a long queue, then two counters with a short queue, beside one bulb and then two bulbs side by side joined to a cell."
+  },
+  {
+   "concept": "A short circuit is Ohm's law with almost no resistance: the current becomes huge, and the cell and wire heat up",
+   "status": "defined",
+   "context": "This card uses Ohm's law to explain a safety rule: never join the two ends of a cell with a wire, foil or anything metal.",
+   "definition": "A short circuit is a path of very low resistance from one end of a cell or supply straight to the other, with no bulb or other working part in it.",
+   "description": "Divide by a small number, and the answer is large. If only a short copper wire joins the two ends of an AA cell, the resistance of the loop is almost nothing. What limits the current then? The cell itself. The chemicals inside every cell resist a little, usually a fraction of an ohm. With 1.5 volts and about 0.2 ohms, the current is about 7 amperes, more than twenty times what a torch bulb takes. All of that energy turns to heat in the wire and inside the cell. The wire can burn fingers. The cell can leak or burst. So every circuit in this lesson has a bulb in it, and the lit bulb is the sign that the path is safe. Button cells are kept away from small children, because a swallowed cell causes serious burns inside the body.",
+   "examples": [
+    "A loose cell in a pocket or drawer with keys or foil can be shorted by accident, so spare cells are kept in their packet.",
+    "An old cell lights a bulb dimly. Its inside resistance has grown, so it takes a larger share of its own push.",
+    "A fuse is a thin wire placed in a circuit on purpose. In a short circuit it melts first and opens the loop."
+   ],
+   "perspectives": [],
+   "one_view": "This follows from Ohm's law and from the measured resistance inside cells, and battery safety rules everywhere are based on it.",
+   "art": "An AA cell with a wire joining its two ends, heat lines rising from both, and a large red cross over the picture. Beside it a safe loop with a glowing bulb and a green tick."
+  },
+  {
+   "concept": "Long power lines run at lakhs of volts so that the current, and the heat lost in the wire, can be small",
+   "status": "defined",
+   "context": "This card applies resistance to a real problem: carrying electricity across a country without wasting it.",
+   "definition": "The same power can be sent as a high voltage with a small current, or a low voltage with a large current. The heat lost in a wire depends on the current, so a high voltage loses less.",
+   "description": "A power line hundreds of kilometres long has resistance, however thick it is. Current through that resistance makes heat, and heat in the wire is energy that never reaches a home. The heat grows fast with current. Double the current, and the heat is four times as much. So engineers send the same power with as little current as they can, by raising the voltage very high. Ten times the voltage needs only a tenth of the current, and the heat lost falls to a hundredth. India's main lines run at 400,000 and 765,000 volts. A line from Raigarh in Chhattisgarh to Pugalur in Tamil Nadu runs at 800,000 volts for about 1,765 kilometres. Near homes, the voltage is lowered in steps to 230 volts.",
+   "examples": [
+    "The tall pylons that cross fields carry the highest voltages. The low poles in a street carry the last, lower step.",
+    "High-voltage lines hang on long stacks of ceramic or glass discs, which resist current so strongly that almost none leaks to the pylon.",
+    "A kite, a pole or a wet branch must never come near any power line. At these voltages, current can jump through the air."
+   ],
+   "perspectives": [],
+   "one_view": "Why high voltage loses less in the wire follows from Ohm's law and is the basis of every country's power grid.",
+   "art": "A map of India with a line drawn from Chhattisgarh to Tamil Nadu, tall pylons along it, and a small house at the southern end with steps down marked 800,000, 400,000 and 230 volts."
+  },
+  {
+   "concept": "To measure current the meter goes in the path, and to measure voltage the meter goes across a part",
+   "status": "defined",
+   "context": "This card shows how the two quantities are measured, and why the two meters are joined in different ways.",
+   "definition": "An ammeter measures current and is joined in line with the part, so that the same current passes through it. A voltmeter measures voltage and is joined across the part, from one end to the other.",
+   "description": "Current is a flow through a point. To count it, the meter must sit in the path, so that all the charge passes through the meter. This meter is called an ammeter. It is made with a very small resistance, so that it hardly changes the flow it measures. Voltage is a difference between two points. To measure it, the meter's two probes touch the two ends of a part. This meter is called a voltmeter. It is made with a very large resistance, so that almost no current is drawn off through it. A multimeter is one tool that can do both jobs. A family without a meter can use equal bulbs. A brighter bulb is carrying more current than a dimmer one of the same kind.",
+   "examples": [
+    "An electrician checks a cell by touching a multimeter's two probes to its two ends. A fresh AA cell reads a little above 1.5 volts.",
+    "The meter board outside a home counts the energy the whole home takes, using both the current and the voltage.",
+    "A doctor's ECG machine is a very sensitive voltmeter. It reads tiny voltages on the skin made by the beating heart."
+   ],
+   "perspectives": [],
+   "one_view": "How ammeters and voltmeters are connected follows from what current and voltage are, and is standard practice.",
+   "art": "One bulb circuit drawn twice: first with a round meter marked A cut into the loop, then with a round meter marked V bridging the two ends of the bulb."
+  },
+  {
+   "concept": "Some resistances change with light, heat or a turning knob, and that is how circuits sense and control",
+   "status": "defined",
+   "context": "This card shows how engineers use changing resistance in things a child sees every day.",
+   "definition": "A sensor is a part whose resistance changes when something outside it changes, such as light or temperature. A variable resistor is a part whose resistance a person changes by hand.",
+   "description": "Because current depends on resistance, a part with a changing resistance turns a change in the world into a change in current. A light-dependent resistor resists strongly in the dark and weakly in bright light. A street lamp uses one to switch itself on at dusk. A thermistor changes its resistance with temperature. A digital thermometer measures that resistance and shows it as degrees. A volume knob slides a contact along a strip of carbon, as you might slide a wire along a pencil lead. A longer path of carbon means more resistance and less current. Older fan regulators did the same with coils of wire, which is why they grew hot. Newer ones use electronic switches and waste much less.",
+   "examples": [
+    "A kitchen weighing scale holds a thin metal strip that stretches under the load. Stretching makes it longer and thinner, so its resistance rises a little, and the scale reads that.",
+    "A phone dims its screen in a dark room because a light sensor's current falls.",
+    "A pencil line drawn thick on paper is a resistor. A longer line has more resistance than a short one of the same width."
+   ],
+   "perspectives": [],
+   "one_view": "These devices are standard engineering, built directly on the rules of resistance.",
+   "art": "A street lamp at dusk with a small sensor on top, a digital thermometer and a round volume knob with a strip of carbon shown inside."
+  },
+  {
+   "concept": "Living cells run on the same rules: a nerve cell is a tiny circuit with a voltage, a current and changing resistance",
+   "status": "defined",
+   "context": "This card shows that current, voltage and resistance are at work in every living body, and tells of a famous argument about it.",
+   "definition": "Every living cell keeps a small voltage across its outer skin, called the membrane. Nerve cells send signals by letting charged atoms, called ions, flow through gates in the membrane.",
+   "description": "A nerve cell keeps a difference of about 0.07 volts between their inside and their outside. In the cell's skin sit tiny gates made of protein. A closed gate has a very high resistance. When a gate opens, the resistance at that spot drops, and ions flow through. That brief current is the signal, and it triggers the next gates along the cell. In 1952 Alan Hodgkin and Andrew Huxley in England described a nerve signal exactly, using a circuit diagram with a battery and resistances that change. They worked with the very thick nerve fibre of a squid. Plant cells, fungi and bacteria keep voltages across their membranes too, and use them to sense and to signal.",
+   "examples": [
+    "A thick nerve fibre has less resistance along its length than a thin one, so its signals travel faster. A squid's thickest fibre carries the signal for a fast escape.",
+    "A touch-me-not plant folds their leaves after a voltage signal travels along the stem.",
+    "The heart's beat is set by a wave of current that spreads through the heart muscle about once a second."
+   ],
+   "perspectives": [
+    {
+     "who": "Luigi Galvani of Bologna, who worked with his wife Lucia Galeazzi Galvani, in the 1780s",
+     "explanation": "A dead frog's leg twitched when two metals touched the nerve. The Galvanis concluded that non-human animals and people carry an electricity of their own inside their nerves and muscles."
+    },
+    {
+     "who": "Alessandro Volta of Pavia, in the 1790s",
+     "explanation": "The electricity came from the two different metals, and the frog's leg only detected it. To prove it, Volta stacked discs of two metals with wet card between and made the first battery, in 1800, with no frog at all."
+    },
+    {
+     "who": "Scientists who study nerves today",
+     "explanation": "Both were right. Two metals do make a voltage, as Volta said. And living cells do make their own voltages and currents, as the Galvanis said."
+    }
+   ],
+   "art": "A zoom-in on a nerve cell's skin with small gates, some shut and some open with dots passing through, and a tiny circuit diagram of a battery and a resistor drawn beside it."
+  },
+  {
+   "concept": "Superconductors have no resistance at all when very cold, and nobody knows if one can work at room temperature",
+   "status": "debated",
+   "context": "This card describes materials that break the picture of resistance completely, and an open race in science.",
+   "definition": "A superconductor is a material whose electrical resistance drops to exactly zero below a certain temperature. A current started in a ring of it keeps flowing with no cell.",
+   "description": "In 1911, in Leiden in the Netherlands, the team of Heike Kamerlingh Onnes cooled mercury to about 269 degrees below zero Celsius. Its resistance did not just fall. It vanished. The young physicist Gilles Holst made the measurement, and the paper carried only Kamerlingh Onnes's name. For 75 years every known superconductor needed that kind of cold. In 1986 Georg Bednorz and Alex Müller found a ceramic that works at a higher temperature. Within a year others reached 180 degrees below zero, which cheap liquid nitrogen can provide. The usual theory, from 1957, does not explain these ceramics. Nobody agrees yet on what does. Claims of a superconductor at room temperature were made in 2020 and 2023. Other laboratories could not repeat them, and the main papers were withdrawn.",
+   "examples": [
+    "The strong magnets in a hospital MRI scanner are coils of superconducting wire kept cold with liquid helium. Their current flows for years with no supply joined.",
+    "A superconducting power cable would lose nothing as heat, but keeping it cold costs energy too.",
+    "Under pressures more than a million times the air's, some materials rich in hydrogen superconduct at about 20 degrees below zero."
+   ],
+   "perspectives": [
+    {
+     "who": "John Bardeen, Leon Cooper and Robert Schrieffer, in 1957",
+     "explanation": "In a very cold metal, electrons join in pairs with the help of the atoms' vibrations. The pairs all move together as one wave, and nothing can scatter one pair alone. This explains the cold metals well."
+    },
+    {
+     "who": "Physicists who study the ceramic superconductors, such as Philip Anderson and, in India, T. V. Ramakrishnan",
+     "explanation": "In the ceramics the pairing seems to come from the electrons' own magnetism and their strong pushes on each other. Several rival theories exist, and none has won."
+    },
+    {
+     "who": "Researchers still searching for a room-temperature superconductor",
+     "explanation": "No law of physics is known to forbid one. Each failed claim has taught the field to demand that several laboratories repeat a result before believing it."
+    }
+   ],
+   "art": "A graph of resistance against temperature that slopes gently down and then drops straight to zero, beside a small magnet floating above a frosty black disc."
+  },
+  {
+   "concept": "Nature has its own exact step of resistance, about 25,813 ohms, and the ohm is now checked against it",
+   "status": "defined",
+   "context": "This card shows that resistance, which seems to depend on every detail of a wire, also has an exact natural value.",
+   "definition": "In a very thin, very cold layer of material in a strong magnetic field, one kind of resistance takes only exact values: 25,812.807 ohms divided by a whole number.",
+   "description": "The resistance of a wire depends on its length, its thickness, its material and its temperature. It seems that it could be any number at all. In 1980 the German physicist Klaus von Klitzing found a case where it cannot. He passed current through a very thin layer of silicon, held very cold in a strong magnetic field. He measured the resistance across the layer. It came out as 25,812.807 ohms, or exactly a half of that, or a third, and so on. The value did not depend on the size or shape of the sample. It is set by two constants of nature: the charge of the electron and a number from quantum physics called Planck's constant. Standards laboratories around the world now use this effect to check what one ohm is.",
+   "examples": [
+    "Two laboratories in different countries, using different samples, get the same resistance to better than one part in a thousand million.",
+    "The National Physical Laboratory in New Delhi keeps India's standards for the volt and the ohm.",
+    "Since 2019 the ampere has been defined by fixing the charge of one electron as an exact number."
+   ],
+   "perspectives": [],
+   "one_view": "The exact steps of this resistance have been measured many times and are the basis of the international standard for the ohm.",
+   "art": "A staircase graph with flat steps labelled 25,813, 12,906 and 8,604 ohms, and a tiny chip in a cold flask beside it."
+  },
+  {
+   "concept": "What is the push made of? A volt is energy for each bit of charge, and science cannot finally say what energy is",
+   "status": "idea",
+   "context": "This card says where the science of circuits runs out, and where the picture of water in pipes stops helping.",
+   "definition": "Voltage is defined as the energy given to each coulomb of charge. Energy itself has no final definition in science. It is a number that can be calculated and that stays the same when things change.",
+   "description": "We use the word voltage for the energy that a cell gives to each bit of charge. That lets engineers design every circuit ever built. But ask what energy is, and science has only a working answer. The physicist Richard Feynman wrote, in his Lectures on Physics, that in physics today we have no knowledge of what energy is. We know how to calculate a number that never changes in total. The water picture runs out too. Water has weight and falls. Charge in a wire is pushed by an electric field, and the energy reaches the bulb through the space around the wires. In the quantum picture an electron in a metal is spread out like a wave. No single picture covers everything. Which one do you find most useful, and where does yours fail?",
+   "examples": [
+    "Water spills from a cut pipe. Nothing pours from a cut wire, because the charge was never being pushed out, only round.",
+    "A cell does not hold charge the way a tank holds water. A used cell has as many electrons as a fresh one. It has less energy to give them.",
+    "Nobody has seen an electron moving in a wire. Everything in this lesson is worked out from what meters, bulbs and heat show."
+   ],
+   "perspectives": [
+    {
+     "who": "Engineers and school textbooks, using the picture of water in pipes",
+     "explanation": "Pressure stands for voltage, litres each second for current and narrow pipes for resistance. The picture gives the right answer for Ohm's law and both of Kirchhoff's rules."
+    },
+    {
+     "who": "Physicists following Michael Faraday and James Clerk Maxwell",
+     "explanation": "The fields in the space around the wires carry the energy, and the wires only guide it. This picture is needed to understand radio, light and why a signal crosses a long wire at nearly the speed of light."
+    }
+   ],
+   "art": "A cut pipe spilling water beside a cut wire with nothing coming out, and a large question mark over the word 'energy'."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "A signal in a wire travels at close to the speed of light, although the electrons themselves creep along.",
+   "evidence": "Telegraph engineers in the 1800s timed signals over long cables and found speeds of a large fraction of the speed of light. Measurements of the current and the number of free electrons in copper show that each electron drifts at a small part of a millimetre each second. The push is passed on through the field, not carried by any one electron."
+  },
+  {
+   "text": "Even with no cell joined, a resistor has a tiny, restless voltage across it that grows with temperature.",
+   "evidence": "In 1926 John Johnson at Bell Laboratories in America measured a faint electrical noise in every resistor. His colleague Harry Nyquist explained it in 1928 as the heat motion of the electrons. This noise sets a limit on how faint a signal any radio or telescope can pick up."
+  },
+  {
+   "text": "The resistance of pure water is very high, and it is the dissolved salts that make tap water and the human body conduct.",
+   "evidence": "Laboratories measure very pure water at many millions of ohms for a centimetre cube. A pinch of salt lowers this thousands of times, because salt splits into charged atoms that carry the current."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "A material can be a superconductor at room temperature and ordinary pressure.",
+   "who": "Sukbae Lee and Ji-Hoon Kim in South Korea, who announced a material called LK-99 in 2023, and earlier Ranga Dias in America in 2020 and 2023",
+   "for": "Nothing in the known laws of physics rules it out. The record temperature has climbed from 269 degrees below zero in 1911 to about 20 below zero, under huge pressure, by 2019.",
+   "against": "Laboratories in India, China, America and Europe made LK-99 and found no superconductivity. The odd behaviour came from an impurity. The Dias papers were withdrawn by the journal after other scientists found problems with the data.",
+   "status": "minority",
+   "context": "A claim that would change the world's power lines if true. So far every such claim has failed when others tried to repeat it. It shows why science insists on repeating results."
+  },
+  {
+   "claim": "Electrons in some metals flow like a thick liquid, such as honey, and not like separate particles that bump into atoms.",
+   "who": "Radii Gurzhi in Ukraine, who predicted it in 1963, and teams including Andre Geim's in Manchester, who reported signs of it in the very thin carbon sheet called graphene in 2016 and 2017",
+   "for": "In very clean graphene, the current near the edges of a channel moves slower than in the middle, as honey does in a tube. In some set-ups the current even swirls backwards in small whirlpools.",
+   "against": "The effect appears only in very clean materials within a narrow range of temperature. Some researchers argue that parts of the evidence can be explained by electrons bouncing off the edges, with no need for a liquid.",
+   "status": "debated",
+   "context": "The usual picture of resistance has single electrons scattered by atoms. This newer view says that electrons sometimes move together as a fluid. It is an active area of research."
+  },
+  {
+   "claim": "In some metals, called strange metals, resistance rises in a perfectly straight line with temperature, and the usual picture of scattered electrons cannot explain it.",
+   "who": "Physicists who study the ceramic superconductors, among them Subir Sachdev, who was born in New Delhi",
+   "for": "Measurements on many of these materials show the straight line holding from very cold up to very hot. The rate at which the electrons lose their energy seems to be set only by temperature and constants of nature.",
+   "against": "Other physicists think that the ordinary picture, with some added details for each material, can still explain the straight line. No single theory has been confirmed by experiment.",
+   "status": "debated",
+   "context": "A puzzle about resistance that sits beside the puzzle of superconductors. It shows that even a quantity as familiar as resistance is not fully understood."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The bulb glows only because it resists the current. If a path with no resistance gives no light and no heat, is resistance a loss or a gift?",
+   "kind": "deep",
+   "hint": "Think of a heater, a bulb and a long power line. Is the answer the same for all three?"
+  },
+  {
+   "q": "Unscrew one branch bulb, and a bulb you never touched changes its brightness. How does that bulb 'find out' what happened somewhere else in the circuit?",
+   "kind": "deep",
+   "hint": "Think about what links every part of the loop, even when no electron has yet travelled from one part to another."
+  },
+  {
+   "q": "Ohm's law works for copper wire and fails for an LED. Should it still be called a law?",
+   "kind": "deep",
+   "hint": "Ask what you want the word 'law' to mean: always true, or true within stated limits."
+  },
+  {
+   "q": "Voltage is always a difference between two points. Can you think of anything that flows, moves or changes without some difference to drive it?",
+   "kind": "big",
+   "hint": "Try heat, wind, a rolling ball and a rumour."
+  },
+  {
+   "q": "Cavendish found Ohm's law first and told nobody. Ohm published it and was treated badly for years. Does a discovery count if it stays in a notebook?",
+   "kind": "big",
+   "hint": "Think about what a finding needs before other people can build on it."
+  },
+  {
+   "q": "The Galvanis and Volta argued for years, and both turned out to be right. How can two people who disagree both be right?",
+   "kind": "big",
+   "hint": "Look at what each one was actually claiming, and what each one was denying."
+  },
+  {
+   "q": "A nerve cell and a torch circuit follow the same rules. Does that make a nerve cell a kind of machine, or a torch circuit a little bit alive, or neither?",
+   "kind": "big",
+   "hint": "Ask what you would look for, besides current and voltage, before calling something alive."
+  },
+  {
+   "q": "At a junction, the current divides without any plan, and every branch gets exactly the share its resistance allows. Is that fair?",
+   "kind": "big",
+   "hint": "Think about a canal that waters near fields and far fields. What would a person add to make the sharing fair?"
+  },
+  {
+   "q": "Nobody has watched an electron move through a wire. How much of what you learned today has anyone actually seen?",
+   "kind": "deep",
+   "hint": "List what you observed with your own eyes in the Fork Test, and what was worked out from it."
+  }
+ ],
+ "story": {
+  "title": "The Plank in the Channel",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in a village near Sivaganga in Tamil Nadu. The people are imagined. What is real: villages in this region have shared rain-fed tanks called kanmoi, with a sluice called a madai, and a person called the neerkatti who shares out the water. The post was traditionally held by men, and the neerkatti in this story is an imagined woman. The numbers of leaves are made up for the story.",
+  "text": [
+   "Thenmozhi was ten, and she had come from Chennai to stay with her aunt for the Pongal holidays. On the second morning she woke before the sun, because someone was calling outside. It was Pechiamma, the neerkatti. Thenmozhi's cousin Muthu, who was eight, was already at the door. 'She shares out the tank water,' he said. 'She lets me help. Come.'",
+   "The village tank, the kanmoi, was full after the rains. It lay behind a long bank of earth. Low in the bank was a stone sluice. Pechiamma drew out the wooden plug, and water shot into the main channel.",
+   "'It comes out so hard,' said Thenmozhi, 'because the tank has so much water.'",
+   "'Does it?' said Pechiamma. She pointed along the bank. There was a second sluice, higher up, with the water of the tank just above it. She opened that one too. A lazy trickle came out.",
+   "'Same tank,' said Pechiamma. 'Same water. What is different?'",
+   "Thenmozhi looked from one to the other. 'The low one has more water standing above it.'",
+   "'The push is that height. A tank as wide as the sea would push nothing through a hole at its surface. And a small tank pushes hard, if the hole is deep.' She shut the high sluice.",
+   "They walked beside the main channel. After a hundred steps it split into three. One branch was wide and short and ran to the near fields. One was narrow. One was long and wound far away, to the fields of a farmer called Raziya.",
+   "Muthu threw neem leaves into the main channel, one after another, and Thenmozhi counted the leaves that floated past a stick in one minute. Sixty. Then they counted at each branch. Thirty-five went down the wide one. Fifteen went down the narrow one. Ten set off down the long one.",
+   "'Thirty-five and fifteen and ten,' said Thenmozhi. 'Sixty. None lost.'",
+   "'Where would they go?' said Pechiamma. 'A channel is not a pot. What comes to the fork leaves the fork.'",
+   "'But the water is not sharing properly,' said Muthu. 'The wide one takes most. The water only likes the easy way.'",
+   "'If it only liked the easy way,' said Pechiamma, 'the long channel would be dry. Is it dry?' It was not. Ten leaves in a minute were on their way to Raziya. 'Water takes every way that is open. It takes more of the easy ways and less of the hard ones. It does not choose.'",
+   "At that moment Raziya herself came up the path, with mud to her knees. 'Neerkatti,' she said, 'my field is the last. By the time your water reaches me, the sun is high and half my turn is gone.'",
+   "Thenmozhi thought she knew what was needed. 'Dig her channel wider,' she said.",
+   "'That is one way, and it takes ten people ten days,' said Pechiamma. 'Here is another.' She took a plank from beside the fork and stood it across half the mouth of the wide channel. The water there backed up and slowed. At once the narrow channel and the long one ran faster.",
+   "They counted again. Twenty leaves down the wide one, twenty down the narrow, twenty down the long.",
+   "Thenmozhi stared at the plank. 'You did not add any water,' she said. 'You got in its way. And Raziya aunty got more.'",
+   "'That is the whole of my work,' said Pechiamma. 'I cannot make rain. I can only decide where to stand in the water's way. A channel with nothing in its way waters nobody. It only runs to the sea.'",
+   "That evening the lights came on in the house. Thenmozhi sat on the step and looked at the wire that ran along the wall to the bulb. In school she had drawn circuits with a battery and a lamp. Push, flow, a narrow place. Had she been drawing a kanmoi all along?",
+   "'It is the same,' she told Pechiamma, who had stopped for a tumbler of buttermilk. 'The battery is the tank. The wires are channels. The bulb is your plank.'",
+   "'Maybe,' said Pechiamma. 'I know water, not wires. But tell me. If I cut the bank of a channel, the water runs out on the ground. If the electrician cuts that wire, does light run out on the floor?'",
+   "Thenmozhi opened her mouth and shut it again. Nothing ran out of a cut wire. The lamp just went dark, everywhere at once.",
+   "'Then it is the same in some ways, and in some ways it is not,' said Pechiamma. 'Find out which. And tomorrow you can carry the plank.'"
+  ],
+  "epiphany": "The push that drives a flow is a difference, such as the height of water above a sluice, and not the amount stored. At a fork nothing is lost, and every open path carries its share. The plank in the channel showed something more: what stands in the way of a flow is also what directs it and puts it to use. A bulb, a resistor and a nerve cell's gate do the same work in a circuit.",
+  "ask": [
+   "The wide tank pushed only a trickle through the high sluice. What does that tell you about a big battery and a small battery marked with the same volts?",
+   "Pechiamma gave Raziya more water by blocking another channel. Where in a circuit might you add resistance to send more current somewhere else?",
+   "Water spills from a cut channel and nothing spills from a cut wire. What does that tell you about where the picture of water stops being true?"
+  ],
+  "art": [
+   "A full village tank behind an earth bank at dawn, with water shooting from a low stone sluice and a trickle from a high one.",
+   "A channel forking into three, a boy dropping neem leaves and a girl counting them past a stick.",
+   "A woman standing a plank across half of a wide channel while a farmer with muddy legs watches the far channel run faster."
+  ]
+ },
+ "how_we_found_out": {
+  "context": "How did people find the rule that joins the push, the flow and the resistance? This card tells the story of Georg Ohm and of the people before and after him.",
+  "story": "Before 1800 there was no steady current to study, only sparks. In 1800 Alessandro Volta in Italy built the first battery. Scientists then thought that the current depended mainly on the battery, and that the wire was only a channel. Georg Ohm, a school teacher in Cologne and the son of a locksmith, doubted this. Early batteries faded as they were used, so in 1826 he switched to a steadier source made by heating one joint of two metals. He joined wires of eight different lengths and read the current from how far a magnetic needle turned. The current fell in an exact pattern as the wire grew longer. His book of 1827 gave the rule. German scientists of the time preferred reasoning to measuring, and the book was coldly received. Ohm resigned his post. In 1841 the Royal Society in London gave him its Copley Medal. In 1845 the student Gustav Kirchhoff extended the rule to circuits that fork.",
+  "who": "Alessandro Volta, Georg Ohm, Gustav Kirchhoff, and earlier Henry Cavendish, who found the rule in 1781 and did not publish it",
+  "when": "1781 to 1845",
+  "wrong_idea": "Scientists thought the size of a current was set by the battery, and that a wire simply carried whatever the battery gave. It fitted what they saw, because early batteries were unsteady and nobody could measure current well. Ohm's steady source and his wires of different lengths showed that the path matters as much as the push.",
+  "art": "A man at a bench with wires of eight different lengths laid out, a magnetic needle hanging over one wire and a small flame heating a metal joint."
+ },
+ "roots": {
+  "context": "You have built a circuit that forks and found the rules for current, voltage and resistance. Now we ask what the holding back of a flow tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Fork Test, light appeared only in the bulbs. The copper wires carried the same charge and stayed dark and cool. The bulbs are the parts that resist the current most. So in these circuits, the holding back and the glowing are the same event. Take all the holding back away, and you have a short circuit, where no bulb lights at all.",
+   "habit": "We call it 'resistance', as if it were the enemy of the current and a thing to be removed. The name makes us see only what is lost. In the test, the resisting part is the only place where anything we wanted from the circuit took place.",
+   "evidence": "In the Fork Test every bulb that glowed was a place of high resistance, and the low-resistance wires between them showed nothing. Ohm's law says that a loop with almost no resistance carries a huge current that only heats the cell."
+  },
+  "three": {
+   "who_am_i": "Your nerve cells signal by opening and shutting tiny gates that resist the flow of charged atoms. If the gates stood open all the time, no signal could form. Every thought and feeling you have is shaped by places where a flow is held back. You are made of such places.",
+   "what_is_life": "A living cell keeps a voltage across their skin by holding charge apart. When that difference is gone, the cell has died. Life is a difference kept up, and the cell's skin is the resistance that keeps it. A root, a leaf and a heart all do their work at the places where flow meets something in its way.",
+   "what_is_this_world": "At every junction, what flows in flows out, and nothing is lost. The current in any one bulb depends on every other part of the loop. The world of the circuit is one connected thing, in which light appears where the flow is held back."
+  },
+  "thread": "A circuit shows three things plainly. Nothing flows without a difference. Nothing is lost at a fork. And the useful things happen where the flow is resisted. These are facts about cells and bulbs, and they are also true of rivers, of nerves and of breath. Consciousness is the ground from which all these flows arise, and seen that way a form is a place where the one flow is held and shaped for a while. Many scientists would stop before that last sentence, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Bhagavad Gita 2.16",
+    "teaching": "Krishna tells Arjuna that what is unreal never comes to be, and what is real never ceases to be. Those who see clearly have understood both.",
+    "link": "The verse speaks of the self and the body, and not of circuits. Kirchhoff's junction rule is a small, testable case with the same shape: at a fork, charge neither appears from nowhere nor disappears."
+   },
+   {
+    "source": "Marcus Aurelius, Meditations, book 5, section 20, written about 170 CE",
+    "teaching": "The Roman emperor wrote in his private notebook that the mind turns whatever blocks its action into a help for its action. What stands in the way becomes the way.",
+    "link": "He was writing about how to live with difficult people. The bulb gives the same thought a physical form. The filament stands in the way of the current, and that is exactly where the light is made."
+   },
+   {
+    "source": "Zhuangzi, chapter 3, the story of Cook Ding, from China, about the 4th century BCE",
+    "teaching": "Cook Ding carves an ox for a lord. He does not hack at bone. He slides the blade through the natural gaps, so his knife has stayed sharp for nineteen years. He says that he follows the way things are.",
+    "link": "At a junction the current divides by how open each path is, with no plan and no waste, and every path gets its share. The cook's blade is a picture of a flow that fits itself to the paths it meets."
+   }
+  ],
+  "science": [
+   {
+    "text": "Charge is conserved at every junction, and energy is conserved round every loop. No experiment has found an exception.",
+    "status": "settled"
+   },
+   {
+    "text": "Why some materials lose all resistance, and whether that can happen at room temperature, is not understood.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Many engineers and physicalist scientists",
+   "view": "Resistance is simply energy turned to heat, and whether that is useful depends only on what people want from the circuit. A power engineer rightly calls it loss. Finding a meaning for life in it is a human habit of telling stories, and the circuit has nothing to say about selves or about consciousness."
+  },
+  "practice": {
+   "title": "The narrow place",
+   "mins": 3,
+   "say": "Sit with your child. Say: 'Open your mouth wide and breathe out slowly. Listen. There is almost no sound. Now make your lips into a small round hole and breathe out just as slowly. Listen to the soft whistle or hiss. The sound is made at the narrow place. Do it three times. Each time, notice where you feel the air pressing.' Then both sit quietly and breathe normally for half a minute, noticing the nose as the narrow place of every breath.",
+   "kid": "Breathe out with your mouth wide open. It is nearly silent. Now breathe out through a tiny hole in your lips and listen. The sound is made where the air is held back. Do it three times, then sit still and feel your breath at your nose."
+  },
+  "ask": [
+   "Where in your day does something that holds you back also make something happen?",
+   "At a fork in a circuit nothing is lost. Is there anything in the world that truly disappears?",
+   "If a living cell is a difference that is kept up, what is keeping your differences up right now?"
+  ],
+  "art": "A child with lips pursed blowing gently, a small glowing bulb beside the child, and the narrow lips and the thin filament both marked with the same small star."
+ },
+ "open_questions": [
+  {
+   "q": "Can any material be a superconductor at room temperature and ordinary pressure?",
+   "why_open": "No known law forbids it, and no confirmed example exists. Every claim so far has failed when other laboratories tried to repeat it."
+  },
+  {
+   "q": "What makes the ceramic superconductors lose their resistance?",
+   "why_open": "The 1957 theory of paired electrons explains cold metals, and it does not give the right temperatures for the ceramics found since 1986. Several rival theories exist, and experiments have not yet chosen between them."
+  },
+  {
+   "q": "Why does the resistance of strange metals rise in a straight line with temperature?",
+   "why_open": "The ordinary picture of electrons scattered by shaking atoms predicts a different pattern at low temperatures. Physicists suspect that the electrons act together in a way no accepted theory yet describes."
+  },
+  {
+   "q": "What is energy, the thing that voltage measures out to each bit of charge?",
+   "why_open": "Physics can calculate energy and relies on its total never changing. It has no agreed account of what energy is, beyond the rules for calculating it."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "Curriculum outline for this lesson: current as a flow, voltage as a push, resistance as a narrow pipe, Ohm's law in words, current splitting and joining at junctions",
+   "The earlier circuits lessons at Class 4 and Class 5, which introduce current, voltage and resistance and which this lesson builds on without repeating"
+  ],
+  "science": [
+   "Ohm, G. S. (1827), Die galvanische Kette, mathematisch bearbeitet (The Galvanic Circuit Investigated Mathematically)",
+   "Kirchhoff, G. (1845), on the passage of an electric current through a plane, Annalen der Physik",
+   "Maxwell, J. C., editor (1879), The Electrical Researches of the Honourable Henry Cavendish",
+   "Hodgkin, A. L. and Huxley, A. F. (1952), 'A quantitative description of membrane current and its application to conduction and excitation in nerve', Journal of Physiology",
+   "Kamerlingh Onnes, H. (1911), communications from the Physical Laboratory of the University of Leiden on the resistance of mercury",
+   "Bednorz, J. G. and Müller, K. A. (1986), 'Possible high Tc superconductivity in the Ba-La-Cu-O system', Zeitschrift für Physik B",
+   "Bardeen, J., Cooper, L. N. and Schrieffer, J. R. (1957), 'Theory of superconductivity', Physical Review",
+   "von Klitzing, K., Dorda, G. and Pepper, M. (1980), 'New method for high-accuracy determination of the fine-structure constant based on quantized Hall resistance', Physical Review Letters",
+   "Johnson, J. B. (1928) and Nyquist, H. (1928), papers on thermal agitation of electricity in conductors, Physical Review",
+   "Bandurin, D. A. and others (2016), 'Negative local resistance caused by viscous electron backflow in graphene', Science",
+   "Feynman, R. P., Leighton, R. B. and Sands, M., The Feynman Lectures on Physics, volume 1, chapter 4",
+   "Power Grid Corporation of India: the Raigarh to Pugalur 800 kilovolt direct current line"
+  ]
+ },
+ "playtest": {
+  "note": "Only the deep fields are written here. The Fork Test was checked on paper with Ohm's law and typical torch bulbs. A family has not yet tried it for this lesson. It needs two or three AA cells in a holder, three torch bulbs of the same marking (2.5 volts or 3.8 volts, about 0.3 amperes) in holders, and wires. With two cells the branch bulbs may glow only dull orange or not visibly at all. The backup is a third cell, and never more than three. If the branch bulbs still stay dark, shade the bulbs with a cupped hand or do the test in a dim room. Safety: only AA cells are used, a bulb is always in the loop so that no wire can overheat, and the two ends of a cell are never joined by wire or foil alone. LEDs are not used as current meters because they do not follow Ohm's law. No test in this lesson touches the wall supply, a phone, a charger or a power bank. Button cells are not needed at all.",
+  "main_investigation": "The Fork Test: join two AA cells to one bulb (A), then to a fork with one bulb in each branch (B and C), and back to the cells. Guess which bulb is brightest and say why, then compare. Then unscrew bulb C and watch what A and B do, and screw it back. Repeat each step three times and record bright, medium, dim or dark for each bulb. The unknown results: A carries all the current and B and C half each, and removing C should make B brighter and A dimmer.",
+  "verify": [
+   "The Fork Test with real 2.5 volt and 3.8 volt torch bulbs on two and on three AA cells: that the brightness differences are visible, and that bulb A is not overdriven with three cells.",
+   "One ampere as about 6.24 million million million electrons a second.",
+   "Typical currents: torch bulb 0.3 amperes, LED 0.02, phone charger 1 to 3, kettle about 8, lightning about 30,000.",
+   "Nichrome resists about 60 times more than copper of the same size.",
+   "A torch bulb's filament resists about ten times more hot than cold.",
+   "Felix Bloch's 1928 result on electrons in a perfect crystal.",
+   "Dry skin resistance of roughly 100,000 ohms.",
+   "Cavendish 1781, unpublished until Maxwell's 1879 edition. Ohm's 1826 thermoelectric source, eight wire lengths, 1827 book, resignation at Cologne, Copley Medal 1841. Ohm's father was a locksmith.",
+   "Kirchhoff's rules in 1845 at Königsberg, at age 21.",
+   "Inside resistance of a fresh AA cell about 0.1 to 0.3 ohms, and short-circuit current of several amperes.",
+   "India's 400,000 and 765,000 volt lines. Raigarh to Pugalur at 800,000 volts and about 1,765 kilometres.",
+   "Nerve cell voltage of about 0.07 volts. Hodgkin and Huxley 1952 and the squid's giant fibre.",
+   "Lucia Galeazzi Galvani's part in the frog experiments.",
+   "Kamerlingh Onnes 1911, mercury at about 269 below zero Celsius, and Gilles Holst's role. Bednorz and Müller 1986. Liquid nitrogen superconductors by 1987. Hydrogen-rich materials at about 20 below zero under very high pressure in 2019.",
+   "The 2020 and 2023 room-temperature claims and their withdrawal. LK-99 in 2023 and the failed repeats, including in India.",
+   "T. V. Ramakrishnan's and Philip Anderson's work on theories of the ceramic superconductors.",
+   "Von Klitzing 1980 and the value 25,812.807 ohms. National Physical Laboratory, New Delhi, as keeper of India's electrical standards. The 2019 definition of the ampere.",
+   "Johnson 1926 to 1928 and Nyquist 1928 on noise in resistors.",
+   "Gurzhi 1963 and the graphene experiments of 2016 and 2017. Subir Sachdev's birthplace and his work on strange metals.",
+   "Feynman's sentence about energy in Lectures on Physics, volume 1, chapter 4.",
+   "Bhagavad Gita 2.16, Marcus Aurelius Meditations 5.20 and the Cook Ding story in Zhuangzi chapter 3: check each paraphrase against the text.",
+   "The kanmoi, the madai and the neerkatti as described in the story note."
+  ],
+  "flashcard_words": [
+   "current", "charge", "electron", "ampere", "voltage", "volt", "cell", "battery", "resistance", "ohm", "conductor", "graphite", "filament", "scatter", "Ohm's law", "ohmic", "LED", "resistor", "loop", "energy", "junction", "branch", "parallel", "series", "short circuit", "fuse", "power line", "pylon", "ammeter", "voltmeter", "multimeter", "sensor", "thermistor", "membrane", "ion", "nerve cell", "superconductor", "liquid nitrogen", "constant of nature", "model"
+  ]
+ }
+}

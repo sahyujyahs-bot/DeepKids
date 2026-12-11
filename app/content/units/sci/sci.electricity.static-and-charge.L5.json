@@ -1,0 +1,650 @@
+{
+ "id": "sci.electricity.static-and-charge.L5",
+ "title": "Charge and the electric field: two kinds of charge, the push and pull between them, and what Nikola Tesla really did",
+ "level": 5,
+ "summary": {
+  "text": "Pull two strips of sticky tape apart, and they swing towards each other. Make a second pair, and two of the four strips push each other away. Why are there exactly two kinds of electric charge, and never three? In this lesson you sort charged things with two tapes, and you learn the rule that says how strongly charges attract and repel. Then you follow charge out to sparks, radio waves and Nikola Tesla, and you sort what he really built from the legends told about him.",
+  "art": "Two strips of sticky tape hanging from a ruler laid across two plastic tumblers, the strips bending towards each other, with a plastic comb held nearby."
+ },
+ "intro": {
+  "hook": "Stick a strip of sticky tape on the table and pull it off quickly. Bring it near your arm. It bends towards you before it touches you. Nothing joined the tape to your arm. So what reached across the gap?",
+  "text": "Earlier lessons on static electricity showed that rubbing moves electrons from one material to another, and that materials can be put in order on a charge ladder. This lesson asks three new questions. How many kinds of charge are there? What rule sets the size of the push or pull? And what is in the space between two charged things? At the end you meet Nikola Tesla, who made sparks many metres long, and you test the stories about him the way a scientist tests any claim.",
+  "art": "A child holding a strip of sticky tape that curves towards the child's forearm across a small gap."
+ },
+ "outcomes": [
+  "I can show with two pairs of sticky tape that there are two kinds of charge, and explain why the test finds no third kind.",
+  "I can say the rule for charges: unlike charges attract, like charges repel, and each one acts on the other with equal force.",
+  "I can say in words how the force changes when the amount of charge or the distance changes.",
+  "I can explain what an electric field is and why a closed metal box keeps it out.",
+  "I can explain why a static spark of thousands of volts does little harm, and why the wall socket is far more dangerous.",
+  "I can tell what Nikola Tesla really built from the legends about him, by asking who saw it, what was written down and whether it has been repeated.",
+  "I can name one thing about charge that science cannot yet explain."
+ ],
+ "explanations": [
+  {
+   "concept": "Charge comes in two kinds, called positive and negative, and most things hold equal amounts of both",
+   "status": "defined",
+   "context": "This card says what electric charge is made of, so that the rest of the lesson has its words.",
+   "definition": "Electric charge is a property of the tiny particles inside atoms. Protons carry positive charge and electrons carry negative charge. A thing with equal amounts of both is called neutral.",
+   "description": "Everything you can touch is made of atoms. An atom has a small centre called the nucleus, and the nucleus holds particles called protons. Lighter particles called electrons move around the nucleus. A proton has positive charge. An electron has negative charge, of exactly the same size. A tape, a comb or your arm usually holds as many electrons as protons, so the two kinds balance. We call that neutral. When some electrons move from one thing to another, one thing has a few extra and is negatively charged. The other has a few missing and is positively charged.",
+   "examples": [
+    "A plastic comb pulled through dry hair usually takes electrons from the hair. The comb becomes negative and the hair becomes positive.",
+    "Peel one strip of sticky tape off another. One strip keeps a few extra electrons and the other is left a few short.",
+    "A steel tumbler on the shelf holds a vast amount of positive and negative charge. It shows none of it, because the two amounts are equal."
+   ],
+   "perspectives": [],
+   "one_view": "That atoms hold positive protons and negative electrons has been measured in many ways and is agreed. The older ways of thinking about the two kinds come in the next card.",
+   "art": "A zoom-in from a plastic comb to one atom, with a small centre marked plus and tiny dots marked minus around it."
+  },
+  {
+   "concept": "There are exactly two kinds of charge: every charged thing ever tested behaves like one tape or the other",
+   "status": "defined",
+   "context": "This card explains what the Two Tapes Test shows: two kinds of charge, and no third.",
+   "definition": "Every charged object repels one of the two charged tapes and attracts the other. No object has been found that repels both, so two kinds of charge are enough to explain everything seen.",
+   "description": "Stick two strips of tape on top of each other and pull them apart. Call them the top tape and the bottom tape. Two top tapes repel. Two bottom tapes repel. A top tape and a bottom tape attract. Now bring up any charged thing: a rubbed comb, a rubbed balloon, a rubbed plastic ruler. Each one repels one kind of tape and attracts the other. If a third kind of charge existed, some object would do something new, such as repel both tapes. In nearly 300 years of looking, nobody has found one. A neutral thing, such as your finger, attracts both tapes. So only a repelling push proves that a thing is charged.",
+   "examples": [
+    "A rubbed comb repels the top tape. So the comb and the top tape carry the same kind of charge.",
+    "The same comb attracts the bottom tape. So the bottom tape carries the other kind.",
+    "Your finger attracts both tapes. That shows your finger is neutral, not that it has a third kind of charge."
+   ],
+   "perspectives": [
+    {
+     "who": "Charles Du Fay, a French scientist, in 1733",
+     "explanation": "Du Fay rubbed glass, amber, silk and many other things. He found that they fell into two groups, and he said there are two electricities. He named them after glass and after resin, the sticky sap of trees."
+    },
+    {
+     "who": "Benjamin Franklin in America, about 1747",
+     "explanation": "Franklin said there is only one electric fluid. A thing with too much of it is 'plus' and a thing with too little is 'minus'. His names stayed. Today we know there really are two kinds of charged particle, so Du Fay and Franklin were each partly right."
+    }
+   ],
+   "art": "Four hanging tape strips marked T, T, B and B: the two T strips bend apart, and a T and a B strip bend together."
+  },
+  {
+   "concept": "Unlike charges attract, like charges repel, and each of the two feels the same size of force",
+   "status": "defined",
+   "context": "This card gives the rule of attraction and repulsion and adds a part that is easy to miss: the force always acts on both things.",
+   "definition": "Two charges of the same kind repel each other, and two of different kinds attract. The force on one is always equal to the force on the other, and it acts along the straight line between them.",
+   "description": "Hang a top tape and bring a bottom tape near. The hanging tape swings towards the one in your hand. But the tape in your hand is pulled too, just as hard. You do not notice, because your fingers hold it still. Hang both, and both swing. It is the same with repelling. Two top tapes hung side by side both lean outwards by the same amount. A big charge and a small charge still act on each other with equal force. The force is never something one charge does to the other. It is something the two do to each other.",
+   "examples": [
+    "Two same-sized top tapes hung 3 centimetres apart lean away from each other by equal amounts.",
+    "A rubbed balloon attracts a hanging tape. Hang the balloon by a thread instead, hold the tape, and the balloon swings.",
+    "Dry hair stands up after combing because each hair has the same kind of charge, so every hair repels its neighbours."
+   ],
+   "perspectives": [],
+   "one_view": "This rule has been tested since the 1700s with no exception found. It is one case of the general rule that forces come in equal pairs.",
+   "art": "Two tapes on threads swinging towards each other with two arrows of equal length, one on each tape."
+  },
+  {
+   "concept": "Charge comes in whole steps, and the step is the charge of one electron",
+   "status": "defined",
+   "context": "This card shows that charge cannot be any amount at all. It is counted, like coins, and not poured, like water.",
+   "definition": "The charge on any object is a whole number of electron charges. Charge is measured in coulombs, and one coulomb is the charge of about 6.24 million million million electrons.",
+   "description": "You can have 5 extra electrons or 6, but never five and a half. So charge goes up in steps. The step is tiny. To make one coulomb you would need about 6,240,000,000,000,000,000 electrons. A rubbed comb carries far less than a millionth of a coulomb, and even that is many thousands of millions of electrons. How do we know about the steps? Between 1909 and 1913, in Chicago, Robert Millikan and his student Harvey Fletcher watched tiny drops of oil float between two charged metal plates. Each drop's charge was always a whole number of one small amount. Fletcher did much of the work with the drops, and he was not named as an author on the main paper.",
+   "examples": [
+    "A drop might carry 3 steps of charge, or 4, or 11. No drop carried 3.5 steps.",
+    "About 6 million million million electrons pass through a small torch bulb every 3 seconds.",
+    "One electron's charge is so small that the steps cannot be noticed on a comb, just as you cannot see single grains in a beach from a hill."
+   ],
+   "perspectives": [
+    {
+     "who": "Particle physicists, following Murray Gell-Mann and George Zweig in 1964",
+     "explanation": "Protons are built of smaller particles called quarks, which carry one-third or two-thirds of the electron's charge. But a quark has never been found alone. Every particle that travels freely still carries a whole number of steps."
+    }
+   ],
+   "art": "A staircase with steps marked 1, 2, 3 electrons, and a small oil drop floating between two plates beside it."
+  },
+  {
+   "concept": "Coulomb's rule: more charge gives more force, and twice the distance gives a quarter of the force",
+   "status": "defined",
+   "context": "This card gives the rule for how strong the push or pull between two charges is.",
+   "definition": "The force between two charges grows in step with the amount of each charge. It falls with the square of the distance: at 2 times the distance the force is one-quarter, and at 3 times the distance it is one-ninth.",
+   "description": "Double the charge on one tape, and the force doubles. Double the charge on both, and the force is 4 times as big. Distance works the other way, and faster. Move two charges from 2 centimetres apart to 4 centimetres apart, and the force drops to a quarter. At 6 centimetres it is a ninth. This is why a charged tape swings hard when it is close and hardly moves from 20 centimetres. In 1785 the French engineer Charles-Augustin de Coulomb measured this with a light rod hung on a thin wire, which twisted as charged balls repelled. The English scientist Henry Cavendish had found the same rule about twelve years earlier and never published it.",
+   "examples": [
+    "If two charges 1 centimetre apart push with a force of 36, then at 2 centimetres the force is 9, at 3 centimetres it is 4, and at 6 centimetres it is 1.",
+    "Gravity follows the same shape of rule with distance. But gravity only attracts, and electric force can attract or repel.",
+    "Between one proton and one electron, the electric pull is more than a billion billion billion billion times stronger than the pull of their gravity."
+   ],
+   "perspectives": [],
+   "one_view": "Coulomb's rule has been checked from distances far smaller than an atom up to many kilometres, and it holds. What the force is carried by is taken up in the next card.",
+   "art": "Two charged balls shown at 1, 2 and 3 centimetres apart, with force arrows of length 36, 9 and 4."
+  },
+  {
+   "concept": "The electric field: a charge changes the space around it, and other charges answer the space where they are",
+   "status": "defined",
+   "context": "This card answers the question from the start of the lesson: what reaches across the gap between two charged things?",
+   "definition": "An electric field is the region around a charge in which another charge feels a force. The field is strong near the charge and weaker farther away.",
+   "description": "The tape bent towards your arm before anything touched it. Scientists explain this with a field. A charge changes the space all around it. A second charge, placed anywhere in that space, feels a force from the field at the spot where it sits. We draw the field with arrows that point the way a small positive charge would be pushed. The arrows point away from positive charge and towards negative charge. Where the arrows are crowded, the field is strong. The field is there even when no second charge is present to show it. You stand in one all day. In fine weather the air near the ground holds a field of about 100 volts for each metre of height.",
+   "examples": [
+    "Move a charged comb slowly towards a hanging tape. The tape starts to lean at about a hand's width, where the comb's field is already strong enough to move it.",
+    "Fine dust gathers on the blades of a ceiling fan. The moving blades get charged by the air, and their field draws the dust in.",
+    "When a charge is suddenly moved, a faraway charge does not feel the change at once. The change travels outwards through the field at the speed of light."
+   ],
+   "perspectives": [
+    {
+     "who": "Charles-Augustin de Coulomb and most scientists of the 1700s",
+     "explanation": "One charge acts on another straight across empty space, with nothing in between. The rule for the force is all there is to say. This is called action at a distance."
+    },
+    {
+     "who": "Michael Faraday in London, from the 1830s",
+     "explanation": "The space between is not empty of action. It is filled with lines of force, and the force is handed on from place to place. James Clerk Maxwell turned this picture into mathematics in the 1860s, and it predicted radio waves."
+    }
+   ],
+   "art": "A positive ball with arrows pointing outwards in every direction, crowded near the ball and spread out far from it, and a small tape leaning in the field."
+  },
+  {
+   "concept": "A charged thing held near a metal object rearranges the charge inside the metal without touching it",
+   "status": "defined",
+   "context": "This card shows what a field does to a neutral metal object, and how that can charge it with no rubbing and no contact.",
+   "definition": "Induction is the shifting of charge inside an object by the field of a charged thing nearby. The object can then be given a lasting charge by letting some of the shifted charge escape.",
+   "description": "In a metal, some electrons are free to move. Hold a negative comb near a steel spoon that rests on a dry plastic plate. The comb's field pushes the spoon's free electrons to the far end. The near end is left positive, and the comb and spoon attract. The spoon is still neutral overall. Now touch the far end of the spoon with a finger for a moment. Some of the crowded electrons escape into your body. Take the finger away, then the comb. The spoon is left with too few electrons, so it is positively charged. The comb lost nothing. In 1775 the Italian scientist Alessandro Volta built a tool that does this again and again, called the electrophorus.",
+   "examples": [
+    "A charged comb attracts a small ball of kitchen foil hung on a thread, because the foil's electrons shift away from the comb.",
+    "Under a storm cloud whose base is negative, the ground below becomes positive by induction.",
+    "A charged comb also attracts bits of paper, where electrons cannot travel far. Each tiny molecule is stretched a little, with its positive side nearer the comb."
+   ],
+   "perspectives": [],
+   "one_view": "Induction follows directly from the rule of attraction and repulsion and the fact that electrons move freely in metals. No other account is in use.",
+   "art": "A comb marked minus near one end of a spoon on a plastic plate, with plus signs at the near end of the spoon and minus signs at the far end."
+  },
+  {
+   "concept": "Inside a closed metal box the electric field is zero: the Faraday cage",
+   "status": "defined",
+   "context": "This card shows how a metal shell protects what is inside it from electric fields, sparks and radio waves.",
+   "definition": "A Faraday cage is a closed shell of metal or metal mesh. Charge on the shell moves until its own field cancels the outside field everywhere inside.",
+   "description": "Put a metal box in an electric field. The free electrons in the metal shift, as in induction. They keep shifting until, inside the box, their own field exactly cancels the field from outside. This takes far less than a second. After that, nothing inside the box feels the outside field. In 1836 Michael Faraday built a room, about as wide as three people lying end to end, covered in metal foil. He sat inside with his most sensitive instruments while big sparks struck the outside. The instruments showed nothing. A mesh works as well as a solid sheet, as long as the holes are small.",
+   "examples": [
+    "A small radio playing inside a closed steel dabba goes quiet, because radio waves are fields and the steel keeps them out.",
+    "People inside a car or an aeroplane struck by lightning are usually unhurt. The charge runs round the metal body, not through the cabin.",
+    "The door of a microwave oven has a metal mesh with small holes. Light gets out through the holes, and the longer microwaves do not."
+   ],
+   "perspectives": [],
+   "one_view": "The cancelling of the field inside a closed conductor is measured and agreed. Henry Cavendish and Coulomb both used it to test the rule of force.",
+   "art": "A person sitting calmly inside a mesh cage while a spark strikes the outside, with the charge shown running round the mesh."
+  },
+  {
+   "concept": "A static spark can be thousands of volts and still harmless, because the amount of charge is tiny",
+   "status": "defined",
+   "context": "This card explains the difference between how hard charge is pushed and how much charge there is, which matters for safety.",
+   "definition": "Voltage is how hard charge is pushed between two points, measured in volts. The harm electricity can do depends also on how much charge flows and for how long.",
+   "description": "Dry air does not let charge through until the push is very large. A spark 1 millimetre long needs about 3,000 volts. So the small spark from a door handle on a dry day means thousands of volts. Yet it only stings. The reason is that your body held a tiny amount of charge, far less than a millionth of a coulomb. It all crossed in less than a thousandth of a second, and then nothing was left. A wall socket has a much smaller push, 230 volts in India. But the power station behind it keeps sending charge for as long as the path stays joined. That is why the socket can kill and the door handle cannot. Never test this. Static tests use only combs, balloons, paper and tape.",
+   "examples": [
+    "Static shocks are common in the dry winter of Delhi or Ladakh, and rare in humid Chennai, where damp air lets charge leak away before it builds up.",
+    "A lightning flash has both: a push of many millions of volts and a large amount of charge. That is why lightning is deadly.",
+    "A fresh AA cell pushes with only 1.5 volts. It cannot make a spark jump through air at all."
+   ],
+   "perspectives": [],
+   "one_view": "These are measured facts about air, sparks and the human body, and safety rules everywhere are built on them.",
+   "art": "A tiny spark between a fingertip and a door handle marked 'thousands of volts, very little charge', beside a wall socket marked '230 volts, charge keeps coming' with a red warning cross."
+  },
+  {
+   "concept": "Charge can be stored on two metal sheets with a gap between them: the capacitor",
+   "status": "defined",
+   "context": "This card shows how separated charge is stored, and where a child meets stored charge every day.",
+   "definition": "A capacitor is two conductors set close together with an insulator between them. Positive charge on one and negative charge on the other attract across the gap, so a lot of charge can be held there.",
+   "description": "Put positive charge on one metal sheet and negative charge on another close to it. The two kinds attract each other across the gap, and that attraction holds them in place. So the pair stores more charge than either sheet could alone. The first such store was a glass jar with metal inside and outside, made in 1745 and 1746 by Ewald von Kleist in Pomerania and Pieter van Musschenbroek in Leiden. It gave a shock strong enough to frighten them. For that reason a family never builds one at home. Today tiny capacitors sit in every electronic device. The glass of a phone screen has a grid of them. Your finger is a conductor, so it changes the field at the spot you touch, and the phone reads where.",
+   "examples": [
+    "A touchscreen ignores a woollen glove, because wool is an insulator and hardly changes the field.",
+    "A camera flash fills a capacitor for a few seconds, then empties it into the lamp in about a thousandth of a second.",
+    "A storm cloud and the ground below act as the two plates of a huge capacitor, with air as the gap."
+   ],
+   "perspectives": [],
+   "one_view": "How a capacitor stores charge is agreed and used in every electronic device.",
+   "art": "Two metal plates with plus signs on one and minus signs on the other and field arrows across the gap, beside a fingertip touching a phone screen grid."
+  },
+  {
+   "concept": "A spark is charge on the move, so static electricity and the electricity from a cell are the same thing",
+   "status": "defined",
+   "context": "This card joins the electricity of rubbed combs to the electricity of cells and wires.",
+   "definition": "Static electricity is charge that stays in one place. Current electricity is charge that keeps moving. The charge is the same in both.",
+   "description": "For a long time people listed many electricities. There was the kind from rubbing, the kind from a cell, the kind from a magnet moved near a wire, and the kind made by electric fish. Were they different things? In 1833 Michael Faraday tested them side by side. Each one could do what the others did: turn a compass needle, split water into gases, and give a shock. He concluded that electricity is one thing, whatever its source. The only differences are how hard the charge is pushed and how much of it there is. Rubbing gives a big push and very little charge. A cell gives a small push and a steady supply.",
+   "examples": [
+    "The crackle when you pull off a synthetic shirt in a dry room is a row of tiny currents jumping through the air.",
+    "Lightning is a very large spark. Charge that sat in the cloud flows to the ground or to another cloud for a moment.",
+    "The signal that travels along a nerve cell in your arm is also moving charge, carried by charged atoms called ions."
+   ],
+   "perspectives": [
+    {
+     "who": "Many scientists before 1833, among them followers of Luigi Galvani in Bologna",
+     "explanation": "Galvani saw a dead frog's leg twitch when metals touched it, and held that living bodies have an electricity of their own, different from the kind made by rubbing. It was a fair guess, because the sources looked so unlike each other."
+    },
+    {
+     "who": "Michael Faraday, in his paper on the identity of electricities, 1833",
+     "explanation": "Every effect of one kind can be got from the others if the push and the amount are matched. So there is one electricity. Later work showed that a frog's nerves do make electricity, and that it is the ordinary kind."
+    }
+   ],
+   "art": "Five small pictures joined by lines to one word 'charge': a rubbed comb, a cell, a lightning flash, an electric fish and a nerve cell."
+  },
+  {
+   "concept": "A charge that is shaken sends a wave through the field, and that wave is radio or light",
+   "status": "defined",
+   "context": "This card shows how moving charge can act on other charge far away with no wire, which is needed to understand Tesla's work.",
+   "definition": "When a charge moves back and forth, the change in its field spreads outwards as an electromagnetic wave. Radio waves, microwaves and light are all waves of this kind.",
+   "description": "A still charge has a steady field. Shake the charge, and the field must change too. The change does not arrive everywhere at once. It spreads outwards like a ripple, at the speed of light. When the ripple reaches another conductor, it pushes the electrons there back and forth. That is how an aerial picks up a station. James Clerk Maxwell predicted these waves from Faraday's field idea in 1865. In 1887 and 1888 Heinrich Hertz in Germany made them with sparks and caught them across his room. In 1895 Jagadish Chandra Bose, in Kolkata, sent waves only about 5 millimetres long through walls. At a public showing they rang a bell and set off a small charge of gunpowder in another room.",
+   "examples": [
+    "An old radio crackles when lightning flashes far away. The flash is a huge movement of charge, and its wave reaches the radio's aerial.",
+    "A mobile phone tower moves charge up and down its aerial many millions of times each second.",
+    "Light from a torch is the same kind of wave, with ripples far shorter than a radio wave's."
+   ],
+   "perspectives": [],
+   "one_view": "Electromagnetic waves are measured and used every day. Who should be credited with radio is a real debate, and has its own card below.",
+   "art": "A charge moving up and down on a small aerial with ripples spreading out to a second aerial, where small dots move up and down in step."
+  },
+  {
+   "concept": "Nikola Tesla's real work: a motor and a system that run on current that swings back and forth",
+   "status": "defined",
+   "context": "This card says what Tesla truly built, before the lesson looks at the legends about him.",
+   "definition": "Alternating current, or AC, is current that changes direction many times each second. Direct current, or DC, flows one way. Tesla designed a motor and a supply system that use AC.",
+   "description": "Nikola Tesla was born in 1856 in a village that is now in Croatia, to a Serbian family. He moved to America in 1884. In 1888 he patented a motor that runs on alternating current and needs no rubbing contacts to pass current to its spinning part. The businessman George Westinghouse bought the patents. AC had one great advantage. A device called a transformer can raise its voltage for the long journey and lower it again for homes. At high voltage, far less energy is lost as heat in the wires. In 1895 and 1896 a power station at Niagara Falls began sending AC about 40 kilometres to the city of Buffalo. In India the current in every wall socket swings back and forth 50 times a second.",
+   "examples": [
+    "In 1902 a power station at Sivasamudram on the Kaveri in Karnataka began sending electricity about 147 kilometres to the Kolar Gold Fields. This was one of the longest power lines in the world at that time.",
+    "Many ceiling fans, mixer-grinders and water pumps use motors that descend from Tesla's design.",
+    "A cell gives direct current. So a torch runs on DC, and a wall socket gives AC."
+   ],
+   "perspectives": [
+    {
+     "who": "Thomas Edison and his company in the 1880s",
+     "explanation": "Edison had built his business on direct current at low voltage. He argued that high-voltage AC was too dangerous to bring near homes. High voltage is indeed dangerous. But DC at low voltage could not be sent more than a few kilometres without great loss."
+    },
+    {
+     "who": "Nikola Tesla and George Westinghouse",
+     "explanation": "Send the electricity at high voltage and lower it near the home. One large station can then serve a whole region. This is the system the world adopted."
+    },
+    {
+     "who": "Power engineers today",
+     "explanation": "For the very longest lines, high-voltage direct current now loses less than AC, because electronics can change DC voltage. India runs such lines for more than a thousand kilometres. So neither side was simply right for all time."
+    }
+   ],
+   "art": "A waterfall power station on the left, tall pylons crossing a long distance in the middle, and a house with a ceiling fan on the right, with a wavy line marked AC above the wires."
+  },
+  {
+   "concept": "The Tesla coil makes a very high voltage that changes direction very fast, and lights a tube with no wire joined to it",
+   "status": "defined",
+   "context": "This card explains Tesla's most famous machine using the ideas of field, voltage and waves.",
+   "definition": "A Tesla coil is a pair of wire coils that raises voltage to hundreds of thousands of volts or more, swinging back and forth many thousands of times each second.",
+   "description": "In 1891 Tesla built a coil that raised voltage far higher than any machine before. Its top carried so much push that the air around it broke down, and sparks branched out like small lightning. The field near the coil changed direction very fast. That changing field pushed the charges inside a glass tube of thin gas held nearby, and the tube glowed with no wire joined to it. Tesla showed this on stage to large audiences, and others repeated it. In 1899 he built a giant coil at Colorado Springs in America. He wrote of sparks tens of metres long. Tesla coils are built today for science museums. They are never a home project, because they need the wall supply and make dangerous voltages.",
+   "examples": [
+    "A tube light held by a trained demonstrator near a museum Tesla coil glows, and it goes dark a few steps away where the field is weak.",
+    "A famous photograph shows Tesla sitting calmly under huge sparks. The photographer took two pictures on one plate: the sparks first, and Tesla in the chair later with the coil off.",
+    "The measure of magnetic field strength was named the tesla in 1960."
+   ],
+   "perspectives": [],
+   "one_view": "What a Tesla coil does is well understood and repeated in museums. The disputed claims about what Tesla did with his coils are in the next two cards.",
+   "art": "A tall coil with a round top throwing branching sparks, and a demonstrator at a safe distance holding a glowing tube with no wire."
+  },
+  {
+   "concept": "The Tesla legends, and three questions that sort a legend from a finding",
+   "status": "defined",
+   "context": "This card looks at famous stories about Tesla and shows how to test any wonderful claim.",
+   "definition": "A finding is a claim that someone saw, recorded at the time and that others have repeated. A legend is a claim that fails one or more of those tests, even if it is told very often.",
+   "description": "Ask three questions of any claim. Who saw it? What was written down at the time? Has anyone done it again? Now try them on Tesla. It is often said that he lit 200 lamps from 26 miles away with no wires. The story first appears in a book about his life from 1944, after his death. His own daily notes from Colorado Springs do not record it, and nobody has repeated it. It is said that a small machine of his nearly shook down a building. The source is what Tesla told reporters in 1935, about 37 years after the event. It is said that he invented a ray to destroy aeroplanes. He announced one in 1934 and never showed it. His motor passes all three questions. These three stories pass none.",
+   "examples": [
+    "Lamps lit without wires close to a coil: seen by hundreds, written down, repeated in museums. That is a finding.",
+    "Lamps lit 26 miles away: no witness named, no note from the day, never repeated. That is a legend.",
+    "The same three questions work on a forwarded message, an advertisement or a rumour at school."
+   ],
+   "perspectives": [
+    {
+     "who": "Admirers who see Tesla as a forgotten genius",
+     "explanation": "Tesla died poor in a New York hotel in 1943, while others grew rich from electricity. His admirers argue that powerful people ignored or buried his best ideas, so missing records prove little."
+    },
+    {
+     "who": "Historians of science such as W. Bernard Carlson, who wrote a life of Tesla in 2013",
+     "explanation": "Tesla was a great inventor who also made claims he could not back up, more and more as he grew older. A missing record is not proof of a hidden success. Both his real work and his mistakes deserve to be told."
+    }
+   ],
+   "art": "A sorting table with two trays marked 'seen, written, repeated' and 'told but not tested', and cards showing a motor, a glowing tube, a row of far-off lamps and a ray."
+  },
+  {
+   "concept": "Could power be sent to the whole world without wires? Tesla's unfinished tower",
+   "status": "idea",
+   "context": "This card looks at Tesla's biggest dream, what stood in its way, and the small part of it that works today.",
+   "definition": "Wireless power is the sending of energy from one place to another through a field, with no wire between. It works well over short gaps, and nobody has made it work over long distances without large losses.",
+   "description": "In 1901 Tesla began a tower 57 metres tall at Wardenclyffe, near New York. He hoped to send messages, and later power, to the whole world. His plan was to use the Earth itself as the conductor. The banker J. P. Morgan paid for the start and then stopped. The tower was never finished, and was pulled down in 1917. Would it have worked? Most engineers think not. A field spreads out in all directions and thins quickly, as Coulomb's rule shows. Far from the tower, very little energy would reach any one lamp, and the rest would be lost. Over short gaps the idea works well. In 2007 a team at an American university, led by Marin Soljacic, lit a 60 watt bulb from 2 metres away. Less than half the energy arrived.",
+   "examples": [
+    "An electric toothbrush sits on its stand with plastic all around the metal. Energy crosses a few millimetres from a coil in the stand to a coil in the brush.",
+    "A metro travel card has no cell. The gate's field powers the card's tiny chip from a few centimetres away.",
+    "A wire wastes a few parts in a hundred over hundreds of kilometres. No wireless method comes close to that."
+   ],
+   "perspectives": [
+    {
+     "who": "Nikola Tesla, in articles from 1900 to 1908",
+     "explanation": "The Earth is a huge conductor. If it is set ringing electrically at the right rate, energy could be drawn out anywhere on its surface with a simple receiver."
+    },
+    {
+     "who": "Most electrical engineers since then",
+     "explanation": "Tesla never tested the plan at full size, and what is known about how fields spread says nearly all the energy would be wasted. Careful, focused beams might one day send power across space, but that is a different method."
+    }
+   ],
+   "art": "A tall tower with a mushroom-shaped top beside the sea, with faint rings spreading out and growing paler, and a tiny lamp far away."
+  },
+  {
+   "concept": "Who invented radio? Tesla, Marconi, Bose and others each have a claim",
+   "status": "debated",
+   "context": "This card shows a real argument about credit, in which an Indian scientist was left out for a long time.",
+   "definition": "Radio is the sending of messages by electromagnetic waves. Several people built parts of it in the 1890s, and historians still argue about how to share the credit.",
+   "description": "Radio was not one invention. It needed a way to make waves, a way to tune them and a way to detect them. Guglielmo Marconi of Italy sent a signal across the Atlantic Ocean in 1901 and shared a Nobel Prize in 1909. Tesla had patented tuned circuits before him. In 1943 the highest court of the United States cancelled a key Marconi patent, partly because of earlier work by Tesla, by the English scientist Oliver Lodge and by the American engineer John Stone Stone. Jagadish Chandra Bose had shown wireless signalling in Kolkata in 1895 and chose not to patent his early work. In 1998 the engineer Probir Bondyopadhyay argued that the detector in Marconi's 1901 receiver followed a design by Bose.",
+   "examples": [
+    "Alexander Popov in Russia showed a receiver for lightning signals in 1895, and Russia honours him as radio's inventor.",
+    "Bose used waves a few millimetres long. Waves of that length are used again today in fast mobile networks.",
+    "A court deciding who owns a patent answers a legal question. It does not settle who had an idea first."
+   ],
+   "perspectives": [
+    {
+     "who": "The Nobel committee of 1909 and many textbooks",
+     "explanation": "Marconi made radio work as a real service across oceans, which nobody else did. Making a thing useful is also inventing."
+    },
+    {
+     "who": "Supporters of Tesla",
+     "explanation": "The tuned circuits at the heart of every radio were Tesla's, and the 1943 court ruling recognised his earlier patents."
+    },
+    {
+     "who": "Probir Bondyopadhyay and other historians of Bose's work",
+     "explanation": "Bose showed wireless signalling early, with better detectors than anyone, and published openly. He was left out mainly because he worked in colonial India and did not patent."
+    }
+   ],
+   "art": "Four portraits in a row labelled Bose 1895, Popov 1895, Tesla 1897 and Marconi 1901, each holding a different part of a radio."
+  },
+  {
+   "concept": "The same attraction between plus and minus holds atoms, tables and bodies together",
+   "status": "defined",
+   "context": "This card shows that the force met in the tape test is not rare. It is the force that gives every solid thing its shape.",
+   "definition": "Atoms are held together, and held to each other, by the electric attraction between positive nuclei and negative electrons.",
+   "description": "In the tape test you saw the electric force only because the tapes were a little out of balance. But the force is at work inside balanced matter all the time. The electrons of an atom stay near its nucleus because unlike charges attract. Two atoms join when they share or pass electrons, and the attraction holds them as a molecule. A steel spoon keeps its shape for the same reason. So does a tamarind seed, and so does your hand. When you press a finger on a table, the outer electrons of the finger and of the table repel each other. That repelling is the hardness you feel. Glue, friction and the stickiness of tape are all electric forces between molecules.",
+   "examples": [
+    "Sticky tape holds to paper because molecules of the glue and molecules of the paper attract each other electrically.",
+    "A gecko walks up a wall because millions of tiny hairs on the gecko's toes come so close to the wall that their molecules and the wall's molecules attract.",
+    "Salt is hard because each positive sodium atom is surrounded by negative chlorine atoms that attract it."
+   ],
+   "perspectives": [],
+   "one_view": "That chemical bonds and the solidity of matter come from electric forces, working under the rules of quantum physics, is agreed among chemists and physicists.",
+   "art": "A zoom-in on a fingertip pressing a table, showing two layers of small minus signs facing each other across a tiny gap with arrows pushing apart."
+  },
+  {
+   "concept": "Why are there two kinds of charge, in whole steps, and exactly equal? Nobody knows",
+   "status": "idea",
+   "context": "This card says where the science of charge runs out, and invites the child to wonder about it.",
+   "definition": "Science can measure charge very exactly and predict what it does. It has no agreed explanation for why charge has the pattern it has.",
+   "description": "We use the word charge for whatever makes things attract and repel in this way. We can count it and predict its effects to many decimal places. But some plain questions have no answer yet. Why two kinds, and not one or three? Why does charge come only in whole steps? A proton is about 1,836 times as heavy as an electron and is built quite differently. Yet their charges match in size to better than one part in a million million million. If they differed by even a tiny amount, people, planets and stars would fly apart. Nobody knows why they match. In 1931 the physicist Paul Dirac showed that the steps would be explained if a magnet with only one pole exists somewhere. Nobody has found one. What would you test?",
+   "examples": [
+    "Experiments with large amounts of gas check that atoms are exactly neutral. No leftover charge has ever been found.",
+    "A particle called the positron has the same mass as the electron and the opposite charge. Carl Anderson found the first one in 1932.",
+    "Whenever a new electron is made from energy, a positron is made with it, so the total charge stays the same."
+   ],
+   "perspectives": [
+    {
+     "who": "Paul Dirac, in 1931",
+     "explanation": "If even one single-pole magnet exists anywhere in the universe, the mathematics of quantum physics forces all charge to come in whole steps. So the steps hint at something still unfound."
+    },
+    {
+     "who": "Physicists who work on unified theories, such as Howard Georgi and Sheldon Glashow in 1974",
+     "explanation": "The proton's and the electron's charges match because, at very high energies, the particles belong to one family. These theories predict that protons slowly fall apart, and no proton has yet been seen to do so."
+    }
+   ],
+   "art": "A balance scale with one heavy ball marked plus and one tiny ball marked minus, perfectly level, and a large question mark above."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Peeling sticky tape off its roll makes a faint glow of light.",
+   "evidence": "As the tape leaves the roll, positive and negative charges are pulled apart and jump back through the air, which glows blue. It can be seen in a fully dark room once the eyes have adjusted. In 2008 Carlos Camara, Juan Escobar, Jonathan Hird and Seth Putterman reported that tape peeled in a chamber with the air pumped out even gives off X-rays."
+  },
+  {
+   "text": "The Earth and the sky always have a difference of charge between them, even in fine weather.",
+   "evidence": "Instruments measure a field of roughly 100 volts for each metre of height in clear air near the ground. The ground carries negative charge and the upper air positive charge. Thunderstorms around the world are thought to keep this difference topped up. The air conducts so poorly that almost no current flows, so we feel nothing."
+  },
+  {
+   "text": "Charge is never created or destroyed alone. A new negative charge always appears together with an equal positive one.",
+   "evidence": "In particle experiments since the 1930s, energy has been seen to turn into pairs of particles, such as an electron and a positron. The total charge before and after is always the same. No exception has been recorded."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Electric power could be sent around the whole world through the Earth, with no wires.",
+   "who": "Nikola Tesla, from about 1900",
+   "for": "Tesla lit lamps without wires near his coils, and he measured electrical ringing in the ground at Colorado Springs in 1899. Short-range wireless power works today in toothbrushes and travel cards.",
+   "against": "A field spreads out and thins with distance, so a far receiver catches very little. Tesla never tested the full plan. No later experiment has sent useful power over long distances through the ground.",
+   "status": "minority",
+   "context": "Tesla's largest dream. Most engineers think it cannot work as he described, and it is here to show how a real effect can be stretched too far."
+  },
+  {
+   "claim": "Ball lightning, a glowing ball that floats for seconds during a storm, is a real kind of lightning.",
+   "who": "Thousands of eyewitnesses over centuries, and a team led by Jianyong Cen in China, who recorded one by chance in 2012",
+   "for": "Reports from many countries agree on the size, colour and lifetime. The 2012 recording caught the light of a glowing ball after a lightning strike, and the light showed elements found in soil.",
+   "against": "There is still only a handful of instrument records, and no laboratory has made a ball that matches the reports. Some sightings may be after-images in the eye. Scientists have more than ten competing explanations.",
+   "status": "debated",
+   "context": "A puzzle about charge in air that is still unsolved. It shows that eyewitness reports can be a starting point, and that they are not enough by themselves."
+  },
+  {
+   "claim": "Particles from space, called cosmic rays, help lightning to start.",
+   "who": "Alexander Gurevich and his colleagues in Russia, in 1992",
+   "for": "Fields measured inside storm clouds are several times too weak to break down air in the ordinary way. A fast particle from space could knock loose a growing crowd of electrons and start the spark. Storms do give off bursts of X-rays and gamma rays.",
+   "against": "Others, such as Joseph Dwyer, find that this process alone gives too few electrons. Many think sharp ice crystals in the cloud start the spark by crowding the field at their tips.",
+   "status": "debated",
+   "context": "Nobody yet knows exactly how a lightning flash begins. Two groups of scientists have different answers and both are still collecting evidence."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A neutral thing attracts both tapes, and so would a thing with a third kind of charge that attracted everything. How sure can we be that there is no third kind?",
+   "kind": "deep",
+   "hint": "Think about what a new kind of charge would have to do to another object of its own kind."
+  },
+  {
+   "q": "The field around a comb is there even when no tape is near to show it. Is a field a real thing, or a useful way of doing sums?",
+   "kind": "deep",
+   "hint": "Ask what happens in the gap during the short time after a charge moves and before a faraway charge feels the change."
+  },
+  {
+   "q": "Your finger never truly touches the table, because electrons repel across a tiny gap. So what do we mean when we say two things touch?",
+   "kind": "deep",
+   "hint": "Compare the gap between a comb and a tape with the gap between a finger and a table. Is the difference one of kind or of size?"
+  },
+  {
+   "q": "A story about Tesla has been repeated millions of times. Does being repeated make a claim more likely to be true?",
+   "kind": "big",
+   "hint": "Think about how many of the people repeating it had a way to check it."
+  },
+  {
+   "q": "Tesla was right about the motor and probably wrong about the tower. How should we treat the ideas of a person who has been both right and wrong?",
+   "kind": "big",
+   "hint": "Ask whether an idea should be judged by who said it or by how it stands up to a test."
+  },
+  {
+   "q": "Bose published his radio work freely and was left out of the story. Marconi patented his and became famous. Who gave more to the world?",
+   "kind": "big",
+   "hint": "Think about what each choice made possible for other people, at once and many years later."
+  },
+  {
+   "q": "A steel tumbler is full of charge and shows none. What other things around you might be full of something that balance keeps hidden?",
+   "kind": "big",
+   "hint": "Think about forces on a book lying still, or sounds in a quiet room."
+  },
+  {
+   "q": "If the proton's charge were a tiny bit bigger than the electron's, no solid thing could exist. Is it luck that they match, or is there a reason we have not found?",
+   "kind": "deep",
+   "hint": "Ask what kind of evidence could tell luck from a hidden reason."
+  }
+ ],
+ "story": {
+  "title": "Two Hundred Lamps and Twenty-Six Miles",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Bengaluru. The children and the teacher are imagined. What is real: Tesla's Colorado Springs notes were published as a book in 1978, the story of 200 lamps lit from 26 miles away first appears in a 1944 book about his life, sticky tape gives a faint glow when peeled in a dark room, and Bengaluru's streets had electric lights from 1905.",
+  "text": [
+   "The power went off at seven, in the middle of the video. The tablet still glowed in the dark flat. Anand, who was twelve, held it up so that his cousin Nilofer could see. She was ten and visiting for the January holidays.",
+   "'In 1899,' said the voice in the video, 'Nikola Tesla lit two hundred lamps from twenty-six miles away. No wires. Free electricity for everyone. Then rich men buried his invention.'",
+   "'We could be watching this with the lights on,' said Anand, 'if they had listened to him.'",
+   "Nilofer did not know what to think. Two floors up lived Shantha teacher, who had taught physics for thirty years. Now she talked to strangers in Japan and Kenya on a radio she had built herself. They climbed the stairs with the tablet as a torch.",
+   "Shantha teacher watched the whole video without a word. Then she said, 'I ask three questions of any wonderful story. Who saw it? What was written down that day? Has anyone done it again?'",
+   "She pulled a thick book from the shelf. 'These are Tesla's own notes from Colorado Springs. He wrote nearly every day for months. Coils, sparks, lamps glowing near his great coil. People have read every page. The twenty-six miles are not there.'",
+   "'Then where is the story from?' asked Nilofer.",
+   "'From a book about his life, written in 1944, after he died. The writer loved him. He named no witness.'",
+   "Anand put the tablet face down. 'So Tesla was a fraud.'",
+   "'Slow down,' said Shantha teacher. 'That is a second wonderful story. The same three questions, please.' She pointed at the still ceiling fan. 'The motor in that fan comes from his design. When the power returns, the current in this building will swing back and forth fifty times a second. He helped build that system. This city has had electric street lights since 1905 because of it. And he lit lamps without wires on a stage, in front of hundreds of people. Many saw it. It was written down. It is done again in science museums every week.'",
+   "'Lamps without wires are real?' said Nilofer.",
+   "'Come into the passage. It is darker there. Give your eyes a minute.' Shantha teacher held a roll of sticky tape. 'Watch the line where the tape leaves the roll.' She pulled, fast.",
+   "A thin blue line of light ran along the tape and was gone.",
+   "Nilofer took the roll and pulled. Blue again, faint as a firefly. 'There is no cell in this,' she said.",
+   "'None. When the tape tears away, it carries off one kind of charge and leaves the other kind behind. They attract each other. They jump back across the gap, and the air between them glows. That is light with no wire. It is the same thing Tesla did, a million times smaller.'",
+   "Nilofer pulled once more and watched the blue line. 'Then why not twenty-six miles?'",
+   "'How far away were you when you smelt the fish frying downstairs?'",
+   "'On the stairs.'",
+   "'And from the bus stop?'",
+   "'Nothing.'",
+   "'The pan does not send its smell to you. It sends it everywhere, and everywhere is very large. A charged coil changes the space all around it. Close by, the change is strong enough to push the charges inside a lamp. Twice as far away it is much weaker. Twenty-six miles away, almost nothing arrives at one lamp. Tesla knew this. His real plan was different. He hoped the whole Earth would carry the power for him. He ran out of money before he could test it. So for that plan, my three answers are nobody, nothing and not yet.'",
+   "Anand was quiet for a while. 'So he was right, and he was wrong.'",
+   "'Like every scientist I have known,' said Shantha teacher, 'and I include myself. The fan will not turn any better because people tell tall stories about its maker. It will not turn any worse because he was wrong about a tower.'",
+   "The lights came back. The fan began to move. Nilofer looked at the tablet in Anand's hand. Under the video a small number showed how many people had liked it. It was in lakhs.",
+   "'How many of them asked the three questions?' she said.",
+   "'How many did you ask, before the power went?' said Shantha teacher.",
+   "Nilofer thought about it honestly. None. She had believed the first half of the video because the voice sounded sure. Then, on the stairs, she had been ready to believe the opposite because Anand sounded cross.",
+   "That night she made a list in her head of things she was certain about. The Earth goes round the Sun. Germs cause colds. Her own name. She stopped at the first one. Who saw it? What was written down? Has anyone done it again? She found that she did not know, and that she wanted to."
+  ],
+  "epiphany": "A finding and a legend can grow from the same real experiment. The field of a charged coil is strong close by and thin far away, so lamps glow near the coil and not across a countryside. A claim is like that too: it is strong where someone saw it, wrote it down and repeated it, and it thins out the farther it travels from those three things.",
+  "ask": [
+   "Nilofer was ready to believe the video, and then ready to believe the opposite. What changed her mind each time, and was it evidence?",
+   "Think of one thing you are sure about. Who saw it, what was written down, and has anyone done it again?",
+   "The blue glow on the tape and the light of a lamp near a Tesla coil are the same kind of event at different sizes. What other small things at home might be tiny versions of something huge?"
+  ],
+  "art": [
+   "Two children on a dark staircase lit by a tablet screen, climbing towards a door with a radio aerial outside the window.",
+   "A dark passage with a woman pulling sticky tape from a roll and a thin blue line of light along the tape.",
+   "A ceiling fan starting to turn as the lights come on, with a girl looking at a tablet and thinking."
+  ]
+ },
+ "how_we_found_out": {
+  "context": "How did people find out that there are two kinds of charge? This card follows the idea from a piece of amber to the electron.",
+  "story": "People have known for at least 2,500 years that rubbed amber draws straw and dust. Later Greek writers say that Thales of Miletus, about 600 BCE, wondered at it. The Persian name for amber, kahruba, means straw-robber. For a long time amber was thought to be special, because few other things seemed to do this. In 1600 the English doctor William Gilbert rubbed many materials and found that glass, sulphur and wax did the same. He named them 'electrics', after elektron, the Greek word for amber. People then thought that electricity only attracted. In 1733 Charles Du Fay in Paris saw a rubbed glass rod repel a gold leaf that a rubbed lump of resin attracted. He concluded there are two electricities. Benjamin Franklin gave them the names plus and minus about 1747. In 1897 J. J. Thomson in Cambridge found the electron, the particle that carries the negative kind.",
+  "who": "Thales of Miletus, William Gilbert, Charles Du Fay, Benjamin Franklin, J. J. Thomson",
+  "when": "About 600 BCE to 1897",
+  "wrong_idea": "For about 2,000 years people held that the power to attract light things belonged to amber alone, and that it could only attract. It fitted what they saw, because amber shows the effect easily and repelling is harder to notice. Gilbert showed that many materials do it, and Du Fay showed that charged things also repel.",
+  "art": "A timeline with a lump of amber and straw, a man rubbing a glass rod in 1600, two hanging gold leaves in 1733 and a glass tube with a glowing beam in 1897."
+ },
+ "roots": {
+  "context": "You have sorted charged things with two tapes and tested stories about Tesla. Now we ask what one electricity behind many names tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Two Tapes Test, a comb, a balloon and a ruler each repelled one tape and attracted the other. They were made of different materials, yet each carried one of the same two charges. A spark, a current from a cell, lightning and a nerve signal are all that same charge, moving. People once counted many electricities. There is one.",
+   "habit": "We give a thing a new name each time it comes from a new source: static, current, lightning, animal electricity. The names make us think they are different things. The names describe where we met the charge, and the charge is the same in all of them.",
+   "evidence": "Every charged object in the Two Tapes Test fell into one of only two groups, whatever it was made of and however it was charged. Faraday's side-by-side tests of 1833 found the same for every source of electricity then known."
+  },
+  "three": {
+   "who_am_i": "The charge that bent the tape is the same charge that holds your atoms together and carries the signals in your nerves. You are not a watcher standing outside electricity. Your seeing of the tape and the tape's swinging are done by the same thing.",
+   "what_is_life": "A nerve cell, a root tip and a bacterium all move charged atoms across their skins to sense and to signal. Living beings did not invent a new force for this. Life uses the one electricity that is in amber and in storm clouds.",
+   "what_is_this_world": "From far off the world looks like many separate things: combs, clouds, coils, bodies. The tape test shows the same two charges in all of them, balanced so well that we mostly see nothing. Much of what looks like difference is the same thing arranged in different ways."
+  },
+  "thread": "Electricity was first met as amber's odd habit, then as a jar's shock, then as lightning, then as a twitch in a frog's leg. Each was given its own name, and each was thought to be its own thing. Careful tests showed one charge in two kinds behind all of them. Consciousness is the ground from which every form arises, and the one charge behind many electricities is a small, testable picture of one thing appearing as many. Many scientists do not take that further step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Rig Veda 1.164.46",
+    "teaching": "The hymn says that what is real is one, and that the wise speak of it in many ways, calling it by many names.",
+    "link": "The hymn speaks of the ground of all things, not of electricity. This lesson gives a small case with the same shape: one charge that people named static, current, lightning and animal electricity before they saw it was one."
+   },
+   {
+    "source": "Chandogya Upanishad 6.1.4",
+    "teaching": "A father tells his son Shvetaketu that by knowing one lump of clay, everything made of clay is known. The pot and the plate differ in name and shape. What they truly are is clay.",
+    "link": "In the tape test, the comb, the balloon and the ruler differ in name and shape. What made each of them push and pull was the same charge. Knowing the two tapes, you knew how every charged thing would behave."
+   },
+   {
+    "source": "Empedocles of Akragas, a Greek thinker of the 5th century BCE, fragment 17 in the Diels-Kranz numbering",
+    "teaching": "Empedocles taught that two powers work on everything. One, which he called Love, draws things together. The other, which he called Strife, drives them apart. All change comes from the two taking turns.",
+    "link": "He was not describing charge. Yet attraction and repulsion between two kinds of charge do build and break every solid, liquid and living body. His guess about two opposite powers was closer to what the tapes show than he could have tested."
+   }
+  ],
+  "science": [
+   {
+    "text": "Every kind of electricity tested, from rubbing, cells, magnets, lightning and living bodies, is the same electric charge.",
+    "status": "settled"
+   },
+   {
+    "text": "Why charge comes in two kinds and in equal whole steps is not explained by any tested theory.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalist scientists and philosophers, who hold that only physical things and their arrangements exist",
+   "view": "That one charge lies behind many electricities is a fact of physics and nothing more. It tells us that nature is economical. It says nothing about consciousness or about a oneness behind minds, and reading it that way adds something the evidence does not contain."
+  },
+  "practice": {
+   "title": "One thing, many names",
+   "mins": 3,
+   "say": "Sit still with your child. Say: 'Rub your palms together fast for ten seconds. Now hold them a finger-width apart and close your eyes. Feel the heat and the tingle. The feeling travels to you along your nerves as moving charge. Breathe in and out three times. Each time, think of one more place where the same charge is at work: in a cloud, in a cell, in a leaf.' Then sit quietly for half a minute.",
+   "kid": "Rub your palms fast for ten seconds. Hold them a finger-width apart and shut your eyes. Feel the tingle. Breathe three times, and each time think of one more place where the same charge is working."
+  },
+  "ask": [
+   "People once counted many electricities and later found one. What else do we count as many that might turn out to be one?",
+   "The charge in your nerves is the same charge as on the tape. Does that make you more like the tape than you thought, or not?",
+   "If two things have different names, how could you test whether they are really different?"
+  ],
+  "art": "A child with palms held slightly apart, eyes closed, and faint lines joining the hands to a small cloud, a cell, a leaf and a strip of tape."
+ },
+ "open_questions": [
+  {
+   "q": "Why do the proton and the electron have charges of exactly the same size?",
+   "why_open": "They are very different particles, and nothing in the tested laws of physics forces their charges to match. Theories that would explain the match predict that protons slowly decay, and no decay has been seen."
+  },
+  {
+   "q": "Why does charge come only in whole steps?",
+   "why_open": "Dirac showed in 1931 that a single-pole magnet would explain it. Searches in rocks, in cosmic rays and at particle colliders have found none. No other accepted explanation exists."
+  },
+  {
+   "q": "How exactly does a lightning flash start inside a cloud?",
+   "why_open": "The fields measured in clouds seem too weak to break down the air. Scientists argue about whether ice crystals, cosmic rays or both begin the spark, and measuring inside a storm is very hard."
+  },
+  {
+   "q": "What decides which of two materials takes electrons when they are rubbed or peeled apart?",
+   "why_open": "The charge ladder is found by experiment, and it can change with dampness, roughness and even how hard the things are pressed. Scientists still argue about whether electrons, charged atoms or tiny scraps of material carry most of the charge."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "Curriculum outline for this lesson: positive and negative charge, attraction and repulsion, Tesla's experiments and their legends",
+   "The earlier static electricity lessons at Class 3 and Class 4, which this lesson builds on without repeating"
+  ],
+  "science": [
+   "Chabay, R. and Sherwood, B., Matter and Interactions: the sticky tape experiments that show two kinds of charge",
+   "Coulomb, C.-A. de (1785), first memoir on electricity and magnetism",
+   "Faraday, M. (1833), 'Identity of electricities derived from different sources', Experimental Researches in Electricity, third series",
+   "Millikan, R. A. (1913), 'On the elementary electrical charge and the Avogadro constant', Physical Review; and Fletcher, H. (1982), 'My work with Millikan on the oil-drop experiment', Physics Today",
+   "Tesla, N., Colorado Springs Notes 1899 to 1900, edited by A. Marincic, Nolit, Belgrade, 1978",
+   "O'Neill, J. J. (1944), Prodigal Genius: The Life of Nikola Tesla (the source of the 26 miles story)",
+   "Carlson, W. B. (2013), Tesla: Inventor of the Electrical Age, Princeton University Press",
+   "Bondyopadhyay, P. K. (1998), 'Sir J. C. Bose's diode detector received Marconi's first transatlantic wireless signal of December 1901', Proceedings of the IEEE",
+   "Kurs, A., Karalis, A., Moffatt, R., Joannopoulos, J. D., Fisher, P. and Soljacic, M. (2007), 'Wireless power transfer via strongly coupled magnetic resonances', Science",
+   "Camara, C. G., Escobar, J. V., Hird, J. R. and Putterman, S. J. (2008), 'Correlation between nanosecond X-ray flashes and stick-slip friction in peeling tape', Nature",
+   "Cen, J., Yuan, P. and Xue, S. (2014), 'Observation of the optical and spectral characteristics of ball lightning', Physical Review Letters",
+   "Gurevich, A. V., Milikh, G. M. and Roussel-Dupre, R. (1992), 'Runaway electron mechanism of air breakdown and preconditioning during a thunderstorm', Physics Letters A"
+  ]
+ },
+ "playtest": {
+  "note": "Only the deep fields are written here. The Two Tapes Test was checked on paper against the well-known sticky tape experiments used in physics teaching. A family has not yet tried it for this lesson. It needs only sticky tape, a plastic comb, a balloon and a plastic ruler. Tape keeps its charge for a few minutes in dry air and for under a minute on a very damp day, so on monsoon days make fresh tapes for each test, keep hands dry and switch the fan off. Which tape is positive depends on the brand of tape, so the lesson never states it as a fact. Safety for the later parts: static tests use only combs, balloons, paper and tape. Nothing in this lesson is done with a television screen, a wall socket, a tester lamp, a Tesla coil or a home-made charge-storing jar. The spoon example for induction uses a dry plastic plate and a finger only.",
+  "main_investigation": "The Two Tapes Test: make two pairs of sticky tape strips (a top and a bottom strip peeled apart), hang them from a ruler laid across two plastic tumblers, and find which strips attract and which repel. Then bring up a rubbed comb, a rubbed balloon, a rubbed plastic ruler and a bare finger, three tries each, and sort every object by what it does to each tape. The unknown result: does any object repel both tapes?",
+  "verify": [
+   "The tape test gives clear attraction and repulsion with ordinary Indian clear tape and with brown packing tape, in dry and in humid weather, and how long the charge lasts.",
+   "A plastic comb pulled through dry hair usually becomes negative.",
+   "A rubbed comb's charge is far less than a millionth of a coulomb.",
+   "Millikan and Fletcher's oil-drop work ran from 1909 to 1913, and Fletcher was not an author on the main paper.",
+   "Cavendish found the inverse-square rule about twelve years before Coulomb's 1785 paper.",
+   "Fine-weather field near the ground is about 100 volts per metre.",
+   "Faraday's 1836 cage was a cube about 12 feet (3.7 metres) on a side covered in foil.",
+   "A spark in dry air needs about 3,000 volts per millimetre.",
+   "Kleist 1745 and Musschenbroek 1746 for the Leyden jar. Volta's electrophorus 1775.",
+   "Bose's 1895 Kolkata demonstration: waves of about 5 millimetres, a bell rung and gunpowder set off through walls.",
+   "Tesla: born 1856 at Smiljan, to America 1884, motor patents 1888, Tesla coil 1891, Colorado Springs 1899, Wardenclyffe begun 1901, tower 57 metres, pulled down 1917, died 1943. Niagara to Buffalo about 40 kilometres, 1895 to 1896.",
+   "The famous Colorado Springs photograph is a double exposure.",
+   "The 26 miles and 200 lamps story first appears in O'Neill's 1944 book and is absent from the Colorado Springs notes.",
+   "Tesla's account of the shaking machine was given to reporters in 1935. The 'Teleforce' ray was announced in 1934.",
+   "Sivasamudram 1902, about 147 kilometres to Kolar Gold Fields. Bengaluru street lights 1905.",
+   "The 1943 United States Supreme Court ruling on Marconi's patent and the names Lodge and John Stone Stone.",
+   "The 2007 experiment lit a 60 watt bulb at 2 metres with about 40 to 45 per cent of the energy arriving.",
+   "Proton to electron mass ratio about 1,836. Charge equality tested to about 1 part in a million million million.",
+   "Sticky tape glow is visible to dark-adapted eyes in ordinary room air.",
+   "Rig Veda 1.164.46, Chandogya Upanishad 6.1.4 and Empedocles fragment 17: check each paraphrase against the text.",
+   "Kahruba as the Persian word for amber meaning straw-robber.",
+   "Georgi and Glashow 1974 and Dirac 1931 as described.",
+   "The 2012 ball lightning recording by Jianyong Cen's team and the Gurevich 1992 proposal."
+  ],
+  "flashcard_words": [
+   "charge", "atom", "nucleus", "proton", "electron", "neutral", "positive charge", "negative charge", "attract", "repel", "coulomb", "force", "electric field", "conductor", "insulator", "induction", "Faraday cage", "volt", "voltage", "spark", "capacitor", "static electricity", "current", "ion", "electromagnetic wave", "radio wave", "alternating current", "direct current", "transformer", "Tesla coil", "patent", "legend", "finding", "wireless power", "molecule", "quark", "positron", "amber"
+  ]
+ }
+}

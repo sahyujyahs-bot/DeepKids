@@ -1,0 +1,729 @@
+{
+ "id": "sci.mind.brain-and-nerves.L5",
+ "title": "Inside the brain: neurons, the brain's three main parts, and how the brain rebuilds itself all through life",
+ "level": 5,
+ "summary": {
+  "text": "Try to write your name while watching your hand only in a mirror. Your hand goes the wrong way, though you know exactly what you want. Why can you not simply tell your hand what to do? In this lesson you practise a mirror drawing and measure your brain changing over two days. You meet neurons, the cells who carry signals, and the brain's three main parts and their jobs. You also learn how a brain keeps rebuilding itself, at eight years old and at ninety-six.",
+  "art": "A child tracing a star on paper while looking only into a small mirror, with a wobbly pencil line and a look of surprise."
+ },
+ "intro": {
+  "hook": "Put a finger on the top of your head. About one centimetre under your finger, behind hair, skin and bone, is the part of you that is reading these words. What do you think it looks like? What do you think it feels like to touch?",
+  "text": "A living brain is soft, about as soft as set curd. It is pinkish, and it weighs about as much as a small watermelon when fully grown. It holds about 86 billion cells called neurons. Today you will not look at a brain. You will do something better: change your own, on purpose, with a pencil and a mirror, and measure the change. Then you will learn what is inside the brain, what each part does, and what nobody yet understands about it.",
+  "art": "A child with one finger on the top of the head, and a cutaway showing hair, skin, skull bone and the pinkish folded brain beneath."
+ },
+ "outcomes": [
+  "I can explain how the skull, three coverings and a layer of fluid keep the soft brain safe, and why a living brain is pinkish.",
+  "I can describe a neuron and say how a signal travels along one neuron and across to the next.",
+  "I can name the brain's three main parts and what each mainly does.",
+  "I can say what 'the brain controls the body' leaves out.",
+  "I can explain how scientists found out which part of the brain does what.",
+  "I can explain, with evidence, how a brain changes when a person or another animal learns, at any age.",
+  "I can measure my own learning in a mirror-drawing test and read the result fairly.",
+  "I can say what science does not yet know about how brains and minds are linked."
+ ],
+ "explanations": [
+  {
+   "concept": "The brain is soft, and the skull, three coverings and a layer of fluid keep it safe",
+   "status": "defined",
+   "definition": "The brain is the organ inside the head that receives signals from the whole body and sends signals out. The skull is the case of bone around it.",
+   "description": "A grown person's brain weighs about 1.3 to 1.4 kilograms. It is very soft, because it is mostly water and fat. Something this soft needs protection. First comes the skull, a hard case of bone. Inside the skull are three thin coverings, one inside the other. Between the coverings is a clear liquid called cerebrospinal fluid, about 150 millilitres of it, which is a small tumblerful. The brain floats in this fluid. Floating makes the brain press down with the weight of only about 50 grams, so it does not flatten under its own weight. When the head is bumped, the fluid also works as a cushion.",
+   "examples": [
+    "A helmet adds one more layer to the same design: a hard shell outside and a soft lining inside that takes up the blow.",
+    "A woodpecker's skull has spongy bone and a tight fit round the brain. Scientists still argue about how woodpeckers avoid harm from hammering.",
+    "The Edwin Smith papyrus from Egypt, copied about 1600 BCE, describes head injuries and the wrinkled surface of the brain. It holds the oldest known written word for 'brain'."
+   ],
+   "perspectives": [],
+   "one_view": "The weight, softness and coverings of the brain are measured anatomy, on which there is one view.",
+   "art": "A cutaway of a head showing, from outside in, hair and skin, skull bone, three thin coverings, a layer of clear fluid, and the soft folded brain floating inside.",
+   "context": "This card starts with the brain as a physical thing: how soft it is and how it is protected."
+  },
+  {
+   "concept": "A living brain is pinkish because thin blood vessels bring the oxygen it needs",
+   "status": "defined",
+   "definition": "A blood vessel is a tube that carries blood. Oxygen is the gas from the air that cells use to get energy from food.",
+   "description": "In pictures the brain is often grey. A living brain is pinkish. The colour comes from a great many thin blood vessels that run over it and through it. Laid end to end, they would stretch for hundreds of kilometres. The brain needs them because it works all the time and stores almost no fuel. The brain is about 2 parts in 100 of the body's weight. At rest it uses about 20 parts in 100 of the body's oxygen. Each minute, about three-quarters of a litre of blood passes through it. A brain kept in a jar looks grey because the blood is gone.",
+   "examples": [
+    "A whole working brain runs on about 20 watts of power, about as much as a dim light bulb.",
+    "When you stand up fast and feel dizzy for a second, blood flow to the brain has dipped for a moment and your body is correcting it.",
+    "Brain scanners called fMRI machines do not see thinking. They track where extra blood flows, because busy neurons draw more blood."
+   ],
+   "perspectives": [],
+   "one_view": "The brain's blood supply and oxygen use have been measured many times, and scientists agree on them.",
+   "art": "A pinkish brain covered with a fine net of red and blue vessels, beside a grey preserved brain in a jar, with a small label showing '2 in 100 of weight, 20 in 100 of oxygen'.",
+   "context": "This card explains the brain's colour and what the colour tells us about how hard the brain works."
+  },
+  {
+   "concept": "The brain controls nearly every function of the body, and the body also informs and feeds the brain",
+   "status": "defined",
+   "definition": "To control here means to send the signals that start, stop or adjust what a part of the body does.",
+   "description": "Your board book says that the brain controls nearly every function of the body. That is right. Signals from the brain make your legs walk, your tongue speak and your heart speed up. Notice the word 'nearly'. The heart starts each beat by itself, from a patch of its own cells, and the brain only sets the pace. The gut has a nerve net of its own, with about 50 crore neurons, and can move food along without orders. A hand pulls back from a hot vessel on a signal from the spinal cord, before the brain has heard, as the Class 4 lesson on brain and nerves shows. Signals also run the other way. The stomach, the heart, the muscles and the blood report to the brain every second, and the brain changes what it does because of them.",
+   "examples": [
+    "A hungry body sends hormones, which are chemical messengers in the blood, to the brain. The brain then turns attention to food.",
+    "Astronauts' muscles weaken in space. The brain's commands are the same, but the muscles have nothing to push against.",
+    "The American scientist Michael Gershon named the gut's nerve net 'the second brain' in 1998."
+   ],
+   "perspectives": [
+    {
+     "who": "School textbooks and most doctors",
+     "explanation": "The brain is the control centre of the body. This is a useful summary, because nearly every function fails without the brain's signals."
+    },
+    {
+     "who": "Scientists who study the body's signals to the brain, such as Antonio Damasio and Sarah Garfinkel",
+     "explanation": "The brain is one part of a loop. It exists to keep the body alive, and it is steered at every moment by reports from the heart, gut and muscles. Feelings, they argue, are the brain's reading of the body."
+    }
+   ],
+   "art": "A figure with arrows running down from the brain to legs, heart and tongue, and an equal number of arrows running up from the gut, heart and hands to the brain.",
+   "context": "This card gives the board's statement about control and then shows the traffic in the other direction."
+  },
+  {
+   "concept": "A neuron is a cell who sends signals, and a human brain has about 86 billion of them",
+   "status": "defined",
+   "definition": "A neuron is a nerve cell. A neuron has a cell body, many short branches called dendrites that receive signals, and one long fibre called an axon that sends signals on.",
+   "description": "Like every part of you, the brain is made of cells. The cells who do its signalling are called neurons. A neuron has a cell body, as other cells do. From the body grow short branches, like the branches of a neem tree. These are dendrites, and they receive signals. One long, thin fibre also grows out. This is the axon, and it carries the neuron's own signal to other cells. Some axons are shorter than the width of a hair. The axon that runs from the base of your spine to your big toe is about a metre long, and it is part of one single cell. A human brain has about 86 billion neurons, which is 8,600 crore.",
+   "examples": [
+    "For decades, books said the brain had 100 billion neurons, though nobody had counted. In 2009 the Brazilian scientist Suzana Herculano-Houzel found a way. She dissolved brains into a liquid, counted the cell centres in a sample, and multiplied. Her count was 86 billion.",
+    "A nerve, such as the one that makes your elbow tingle when you bump it, is a bundle of many axons wrapped together.",
+    "Neurons come in hundreds of shapes. One kind in the cerebellum has a flat fan of branches like a pressed leaf."
+   ],
+   "perspectives": [],
+   "one_view": "The parts of a neuron can be seen under a microscope, and the count has been repeated. Scientists agree on both.",
+   "art": "One neuron drawn large: a cell body with tree-like branches labelled dendrites, one long fibre labelled axon ending in small buttons, and a tiny person beside it to show that the axon can be a metre long.",
+   "context": "This card introduces the cell that the rest of the lesson is built on."
+  },
+  {
+   "concept": "A neuron's signal is a brief electrical spike that is always the same size",
+   "status": "defined",
+   "definition": "A nerve impulse, also called a spike, is a brief electrical change that travels along an axon. An ion is an atom that carries an electric charge.",
+   "description": "How does a signal travel down an axon? The skin of a neuron has tiny gates. Charged atoms called ions, mainly sodium and potassium from the salts in your food, wait on either side. When a neuron receives enough signals, gates at the start of the axon open. Sodium ions rush in. That opens the next gates along, and the next. So a wave of electrical change runs down the axon, as a ripple runs along a line of falling dominoes. Each spike lasts about a thousandth of a second and is about a tenth of a volt. A spike is all or nothing. A neuron cannot send a bigger spike. To say 'more', a neuron sends spikes more often.",
+   "examples": [
+    "A light touch on your fingertip makes touch neurons send a few spikes each second. A firm press makes the same neurons send hundreds.",
+    "In 1952 the British scientists Alan Hodgkin and Andrew Huxley worked out the spike using the giant axon of a squid, which is about half a millimetre thick and can be seen without a microscope.",
+    "The Venus flytrap, a plant, closes on an insect using electrical spikes of a similar kind, carried by ordinary plant cells."
+   ],
+   "perspectives": [],
+   "one_view": "The spike and the ion gates behind it have been measured directly and are agreed. How long signals take to cross the body is covered in the Class 4 lesson on brain and nerves.",
+   "art": "A long axon with a row of small gates, the first few open with dots rushing in, and above it a line graph showing one sharp spike moving along.",
+   "context": "This card explains what a nerve signal is made of, using only salts and tiny gates."
+  },
+  {
+   "concept": "Neurons pass signals across a tiny gap using chemical messengers",
+   "status": "defined",
+   "definition": "A synapse is the junction where one neuron passes a signal to another cell. A neurotransmitter is a chemical released at a synapse that carries the signal across.",
+   "description": "The end of an axon does not quite touch the next neuron. There is a gap about a thousand times thinner than a hair. A spike cannot jump it. When the spike reaches the end of the axon, tiny packets there burst and release a chemical, called a neurotransmitter. The chemical drifts across the gap in less than a thousandth of a second and fits into matching places on the next neuron. Some neurotransmitters push the next neuron towards firing. Others hold that neuron back. Each neuron adds up thousands of pushes and holds, and fires only if the pushes win. One neuron can have several thousand synapses. A brain has more than 100 trillion in all, which is 1 followed by 14 zeros.",
+   "examples": [
+    "In 1921 the Austrian scientist Otto Loewi slowed a frog's heart by stimulating its nerve. He then moved the fluid around that heart to a second heart, which slowed too. Something in the fluid carried the signal. He said the plan for the experiment came to him in a dream.",
+    "Glutamate is the brain's main 'go' messenger and GABA its main 'hold' messenger. Dopamine and serotonin are others.",
+    "Many medicines, and caffeine in tea, act at synapses. Choosing any medicine is a doctor's work."
+   ],
+   "perspectives": [
+    {
+     "who": "Camillo Golgi, of Italy, in the late 1800s",
+     "explanation": "Golgi invented a stain that turned a few neurons black so that their whole shape could be seen. From what he saw, he held that the brain is one continuous net, with all the fibres joined."
+    },
+    {
+     "who": "Santiago Ramón y Cajal, of Spain, from 1888",
+     "explanation": "Using Golgi's own stain, Cajal drew thousands of neurons and argued that each is a separate cell, with a gap between one and the next. The two men shared a Nobel Prize in 1906 and disagreed in their prize lectures."
+    },
+    {
+     "who": "Neuroscientists since the 1950s",
+     "explanation": "Electron microscopes showed the gap, so Cajal was right. But some neurons are joined directly by tiny channels that let electricity pass straight through. So Golgi's net was not entirely wrong."
+    }
+   ],
+   "art": "A close view of the end of one axon and the surface of the next neuron, with a narrow gap between them, small packets releasing dots, and the dots fitting into shaped sockets on the far side.",
+   "context": "This card explains how a signal gets from one neuron to the next, and an old argument about whether there is a gap at all."
+  },
+  {
+   "concept": "About half the cells in the brain are not neurons, and they do essential work",
+   "status": "defined",
+   "definition": "Glia, or glial cells, are the brain's cells other than neurons. They feed, wrap, clean and help to shape the network of neurons.",
+   "description": "Neurons do not work alone. The brain has about as many other cells, called glia, as it has neurons. For a century glia were thought to be mere packing, and the name comes from the Greek word for glue. They are much more. Star-shaped glia called astrocytes pass food from the blood to neurons and mop up used neurotransmitters. Others wrap axons in a fatty coat called myelin, which makes signals travel many times faster. The smallest, called microglia, are the brain's own defence cells. They also trim away synapses that are little used. A brain is a community of cells, and its signalling depends on all of them.",
+   "examples": [
+    "In 2012 Beth Stevens and Dorothy Schafer in Boston showed microglia in young mice engulfing weak synapses, which helps to shape the growing brain.",
+    "The American scientist Ben Barres spent his career showing that astrocytes help synapses to form and to work, when few took glia seriously.",
+    "It was long said that glia outnumber neurons ten to one. Herculano-Houzel's counts showed the numbers are about equal."
+   ],
+   "perspectives": [
+    {
+     "who": "Most neuroscientists through the 1900s",
+     "explanation": "Thinking is done by neurons. Glia are the support staff who keep neurons fed and insulated."
+    },
+    {
+     "who": "Glia researchers such as Ben Barres, Beth Stevens and R. Douglas Fields",
+     "explanation": "Glia sense and answer the activity of neurons and change how strongly synapses work. A full account of learning and memory will have to include them."
+    }
+   ],
+   "art": "A neuron in the centre with a star-shaped cell touching both a blood vessel and a synapse, a second cell wrapping the axon in a coat, and a small branched cell nibbling at an unused synapse.",
+   "context": "This card adds the brain's other cells, who were overlooked for a hundred years."
+  },
+  {
+   "concept": "The brain has three main parts, and the largest, the cerebrum, does speaking, hearing, smelling, thinking and remembering",
+   "status": "defined",
+   "definition": "The cerebrum is the largest part of the brain, at the top and front. It takes in the senses, starts chosen movements, and does speaking, thinking and remembering.",
+   "description": "Looked at from the side, a human brain has three main parts. The cerebrum is the big wrinkled part on top. The cerebellum is the smaller part tucked under it at the back. The brain stem is the stalk at the bottom, which joins the spinal cord. The cerebrum is about 85 parts in 100 of the brain's weight. Its outer layer, the cortex, is only 2 to 4 millimetres thick. It is folded so that a sheet about the size of four pages of a notebook fits inside the skull. With the cerebrum you hear, see, smell, taste and feel touch. With it you speak, understand words, plan, imagine and remember. Chosen movements, such as picking up a pencil, also start here.",
+   "examples": [
+    "The cerebrum is in two halves, left and right, joined by a thick band of about 20 crore axons. The left half receives touch from, and moves, the right side of the body, and the other way round.",
+    "Each half has four regions called lobes. The lobe at the back handles sight. The lobe at the side handles hearing and much of word meaning. The top handles touch. The front handles planning, movement and speech.",
+    "The area that receives smell lies on the underside of the cerebrum, close to areas for memory. This may be why a smell brings back a memory so strongly."
+   ],
+   "perspectives": [],
+   "one_view": "The three-part division by position and main job is standard anatomy, and the board teaches it. The cards after this one show where the picture is too tidy.",
+   "art": "A side view of the brain in three colours: the large folded cerebrum on top with four lobes lightly marked, the smaller cerebellum at the back below it, and the brain stem running down to the spinal cord.",
+   "context": "This card gives the three main parts of the brain and the jobs of the largest one."
+  },
+  {
+   "concept": "The cerebellum makes the muscles work together, for walking, lifting and balance",
+   "status": "defined",
+   "definition": "The cerebellum is the part of the brain at the back, below the cerebrum, that times and smooths the work of the muscles.",
+   "description": "Your board book says that one part of the brain controls the muscles, for walking and lifting. That part is the cerebellum, a name that means 'little brain'. Here is the fuller picture. The order to move starts in a strip of the cerebrum. The cerebellum receives a copy of the order, along with reports from the muscles, eyes and balance organs. It compares what was ordered with what is happening and sends corrections, many times a second. So you can lift a full tumbler to your mouth without spilling. The cerebellum is only about a tenth of the brain's size. Yet it holds about 69 billion of the brain's 86 billion neurons, which is about four in every five.",
+   "examples": [
+    "Touch your nose with your eyes shut. Your cerebellum is steering the finger using reports from your arm alone.",
+    "Learning to cycle or to play the veena is largely the cerebellum learning the corrections, until the movement runs smoothly.",
+    "In 2014 doctors in China described a woman of 24 who had been born with no cerebellum. She walked late and a little unsteadily, and spoke with a slight slur, and she lived an ordinary life. The rest of her brain had taken up much of the work."
+   ],
+   "perspectives": [
+    {
+     "who": "Textbooks since the experiments of Pierre Flourens in the 1820s",
+     "explanation": "The cerebellum is the brain's organ for coordinating movement."
+    },
+    {
+     "who": "Jeremy Schmahmann, at Harvard, since 1998",
+     "explanation": "People with damage to the cerebellum often also have trouble with planning, with words and with steadying their feelings. He argues that the cerebellum smooths thought in the same way that it smooths movement."
+    }
+   ],
+   "art": "A child lifting a full tumbler, with an arrow from the cerebrum to the arm marked 'move', and looped arrows between the arm and the cerebellum marked 'check and correct'.",
+   "context": "This card gives the cerebellum's job as the board teaches it, and then the fuller account."
+  },
+  {
+   "concept": "The brain stem, the lowest part, runs heartbeat, breathing and other automatic actions",
+   "status": "defined",
+   "definition": "The brain stem is the stalk at the base of the brain that joins it to the spinal cord. It runs the body's automatic actions.",
+   "description": "The lowest part of the brain is the brain stem. It is about as long as your thumb. It runs the actions you never have to think about. It sets how fast the heart beats and how strongly. It triggers each breath by measuring the waste gas, carbon dioxide, in your blood. It manages swallowing, coughing, sneezing and blood pressure. It also helps to switch the whole brain between sleeping and waking. All of this goes on while you sleep. Every signal between the brain and the body below the neck also passes through this narrow stalk. That is why it is the most carefully protected part, deep at the base of the skull.",
+   "examples": [
+    "You can hold your breath for a while by choice, using the cerebrum. Then the brain stem overrides you and you breathe.",
+    "When you run, the brain stem raises your heartbeat and breathing before you have decided anything.",
+    "A baby is born with a fully working brain stem, which is why a newborn can breathe, suck and swallow on the first day."
+   ],
+   "perspectives": [],
+   "one_view": "The automatic jobs of the brain stem are well mapped, and scientists agree on them.",
+   "art": "The base of the brain with the thumb-sized brain stem highlighted, and four small symbols beside it: a heart, a pair of lungs, a throat swallowing and a sleeping face.",
+   "context": "This card completes the three parts with the one that keeps you alive without being asked."
+  },
+  {
+   "concept": "Injuries, careful mapping and scanners showed which part does what",
+   "status": "defined",
+   "definition": "Localisation is the finding that particular parts of the brain are especially important for particular jobs.",
+   "description": "How can anyone know what a part of the brain does? For a long time the only clue was what a person lost when a part was damaged. In 1861 the French doctor Paul Broca met a patient, Louis Leborgne, who understood speech but could say only one syllable. After the man died, Broca found damage in one spot at the front left of the cerebrum. In 1874 Carl Wernicke found a different spot whose damage left people speaking easily but without sense. From the 1930s the surgeon Wilder Penfield, operating in Montreal on awake patients, touched the brain's surface with a weak current. Patients reported a tingle in a thumb, or a twitch in the lips. From this he drew a map of the body on the brain.",
+   "examples": [
+    "On Penfield's map the hands and lips take up far more brain surface than the whole back, because they have far more touch sensors and finer control.",
+    "The brain itself has no pain sensors, which is why such operations can be done with the patient awake and helping.",
+    "In 1924 Hans Berger in Germany first recorded the brain's electrical waves through the scalp. In 1990 Seiji Ogawa in the United States found the blood signal that today's fMRI scanners use."
+   ],
+   "perspectives": [
+    {
+     "who": "Franz Joseph Gall, around 1800",
+     "explanation": "Gall held that each talent and trait has its own organ in the brain, and that bumps on the skull show their size. This practice, called phrenology, was wrong, and it was misused to rank people and peoples. His basic guess, that different parts do different jobs, proved partly right."
+    },
+    {
+     "who": "Karl Lashley, in the 1920s to 1940s",
+     "explanation": "Lashley removed parts of rats' brains and found that how much was removed mattered more than which part. He argued that the brain works as a whole."
+    },
+    {
+     "who": "Neuroscientists today",
+     "explanation": "Both were partly right. Simple jobs such as seeing an edge or moving a thumb have a home. Complex ones such as reading or deciding use networks of many areas working together."
+    }
+   ],
+   "art": "A side view of the brain with two marked spots at the front and side, and above it a strip of brain surface with a stretched little figure drawn along it whose hands and lips are far too large.",
+   "context": "This card shows how the brain's map was drawn, and how far a map of parts can be trusted."
+  },
+  {
+   "concept": "Two popular sayings about the brain are false: 'we use only 10 per cent' and 'left-brained or right-brained people'",
+   "status": "defined",
+   "definition": "A myth is a widely repeated statement that evidence does not support.",
+   "description": "Once people hear that parts of the brain have jobs, two sayings spread. The first is that we use only a tenth of our brains. Scans show activity all over the brain across a day, even in sleep. Damage to almost any part has some effect. A brain that uses a fifth of the body's oxygen would not keep nine idle parts in ten. The second saying is that logical people are 'left-brained' and creative people 'right-brained'. The two halves do differ. In most people, speech leans to the left. But in 2013 Jared Nielsen's team at the University of Utah scanned 1,011 people. Nobody used one half more than the other overall.",
+   "examples": [
+    "A person doing sums and a person painting both use both halves, which exchange signals across the joining band all the time.",
+    "In the 1960s Roger Sperry and Michael Gazzaniga studied people whose joining band had been cut to treat severe fits. Each half could then be tested alone, which is how the differences were first found.",
+    "Being left-handed or right-handed is a real difference. It says nothing about a person's talents."
+   ],
+   "perspectives": [],
+   "one_view": "Both sayings have been tested and found false. They are here because many children and grown-ups have heard them stated as fact.",
+   "art": "A brain scan lit in patches all over, beside a crossed-out picture of a brain with only a small corner lit, and a crossed-out brain split into a 'sums' half and a 'painting' half.",
+   "context": "This card clears away two things that many people think they know about the brain."
+  },
+  {
+   "concept": "Heart or head? People long disagreed about where thinking and feeling happen",
+   "status": "idea",
+   "definition": "The seat of the mind is the old phrase for the part of the body where thinking and feeling were held to take place.",
+   "description": "It is not obvious that thinking happens in the head. Thinking makes no feeling in the skull, and fear and love are felt in the chest. The Greek thinker Aristotle, in the 4th century BCE, held that the heart is the seat of thought and that the brain only cools the blood. Before him, Alcmaeon of Croton and the Hippocratic doctors had argued for the brain. In India, the Charaka Samhita calls the heart the seat of consciousness, in its Sutrasthana section, chapter 30. It also calls the head the seat of the senses, in chapter 17. Another old Ayurvedic text, the Bhela Samhita, is read by scholars as placing the mind in the head. Science can now say where the signals go. It cannot yet say where, or what, the mind is.",
+   "examples": [
+    "We still say 'learn by heart' and 'broken-hearted', in English and in many Indian languages.",
+    "In the 2nd century CE the doctor Galen, working in Rome, cut a nerve in the neck of a pig and the pig's voice stopped. He showed in public that the voice is controlled from the brain, through nerves.",
+    "The heart does send a stream of signals to the brain with every beat, and these change how strongly a person feels fear, as Sarah Garfinkel's experiments in England showed."
+   ],
+   "perspectives": [
+    {
+     "who": "Aristotle, in his work 'On the Parts of Animals', 4th century BCE",
+     "explanation": "The heart is warm, central and moves, and it is the first organ to form in a chick. The brain is cold and gives no sensation when touched. So the heart is where sensing and thinking happen."
+    },
+    {
+     "who": "The Hippocratic text 'On the Sacred Disease', about 400 BCE",
+     "explanation": "From the brain alone come our joys and sorrows, and through it we think, see and hear. The writer reasons from what happens to people when the brain is injured."
+    },
+    {
+     "who": "The Upanishads, for example the Katha Upanishad",
+     "explanation": "The Self is said to dwell in the 'cave of the heart'. Here the heart means the innermost centre of a being and not the pumping organ. The sages were not speaking of anatomy."
+    }
+   ],
+   "art": "Two old scholars, one pointing to the chest and one to the head, with a faint outline of a person between them and question marks over both places.",
+   "context": "This card looks at how people in India and Greece reasoned about where the mind is, before neurons were known."
+  },
+  {
+   "concept": "Learning changes the brain: synapses that are used grow stronger",
+   "status": "defined",
+   "definition": "Plasticity is the brain's ability to change its own connections as a result of what the being does and meets.",
+   "description": "Now comes the fact that the mirror test is about. The brain's wiring is not fixed. When two neurons are active together again and again, the synapse between them grows stronger, and new synapses can sprout. The Canadian scientist Donald Hebb proposed this in 1949. In 1964 Marian Diamond at the University of California showed it under the microscope. Rats who lived in large cages with companions and things to climb had a thicker cortex than rats who lived alone in bare cages. In 2004 Bogdan Draganski's team in Germany taught young adults to juggle three balls. After three months, scans showed growth in areas that track moving objects. Three months after they stopped practising, much of the growth had gone.",
+   "examples": [
+    "The phrase 'cells that fire together, wire together' was made by the American scientist Carla Shatz in 1992 to sum up Hebb's idea.",
+    "In 2000 Eleanor Maguire found that London taxi drivers, who learn thousands of streets, have a larger rear part of the hippocampus, a region used for finding one's way.",
+    "Violin and veena players have a larger area of touch cortex for the fingers of the left hand, which press the strings."
+   ],
+   "perspectives": [
+    {
+     "who": "Most scientists before the 1960s",
+     "explanation": "The adult brain was held to be fixed. Cajal himself wrote in 1913 that in the adult brain the nerve paths are fixed and nothing may be regenerated. Diamond's first results were met with open disbelief."
+    },
+    {
+     "who": "Marian Diamond, Michael Merzenich and others since",
+     "explanation": "The brain changes with use at every age. The changes are specific: what you practise is what changes. General 'brain training' games mostly improve the games."
+    }
+   ],
+   "art": "Two neurons shown twice: first joined by one thin link, then, after a row of practice marks, joined by a thick link and two new ones, with juggling balls in the background.",
+   "context": "This card gives the evidence that the brain is physically changed by what a being does."
+  },
+  {
+   "concept": "A child's brain has more synapses than a grown-up's, and use decides which are kept",
+   "status": "defined",
+   "definition": "Pruning is the removal of synapses that are little used, which leaves the well-used pathways stronger and faster.",
+   "description": "You might expect a brain to gain synapses steadily as a child grows. It does the opposite. In 1979 Peter Huttenlocher in Chicago counted synapses in brains of people who had died at different ages. A baby makes synapses at a huge rate. A small child has far more synapses than a grown-up, in some regions close to twice as many. Then, through childhood and the teenage years, the less-used synapses are trimmed away. At the same time the well-used axons are wrapped in myelin, which speeds their signals. The front of the cerebrum, used for planning ahead, is the last to finish, in a person's twenties. So a young brain is the most open kind of brain, ready for any language or skill it meets.",
+   "examples": [
+    "A baby can hear the differences between the sounds of every language. By about one year, the baby is keenest on the sounds of the languages spoken around them. Patricia Kuhl showed this in Seattle.",
+    "The brain reaches about nine-tenths of its grown size by about six years of age. The later change is mostly in the wiring.",
+    "A child who grows up with Tamil, Urdu and English keeps the pathways for all three."
+   ],
+   "perspectives": [],
+   "one_view": "The rise and fall in synapse numbers has been confirmed by later counts and scans. What is argued is how firmly the early years close off later learning, and the next card takes that up.",
+   "art": "Three small squares of brain wiring: sparse at birth, very dense at about age three, and less dense but with bold, thick pathways in an adult.",
+   "context": "This card explains how a growing brain is shaped by removing connections as well as by making them."
+  },
+  {
+   "concept": "Are there windows for learning that close? Children in Delhi who gained sight late showed the windows are wider than thought",
+   "status": "debated",
+   "definition": "A critical period is a stretch of early life in which a certain kind of experience shapes the brain especially strongly.",
+   "description": "In the 1960s David Hubel and Torsten Wiesel studied kittens who had one eye kept shut in their first months. That eye never came to see properly afterwards, though the eye itself was sound. The brain's wiring for it had not formed. From this, doctors concluded that a child born blind who was not treated in the first years could never learn to see. In 2005 the scientist Pawan Sinha began Project Prakash in Delhi. The project gave free eye operations to children and teenagers, aged about 8 to 17 and older, who had been blind from birth with treatable conditions. Most went on to see far better than the old view predicted. They learned to recognise faces and objects over the following months.",
+   "examples": [
+    "In 1688 the Irish thinker William Molyneux asked: if a person blind from birth, who knows a ball and a cube by touch, suddenly gained sight, could they tell which is which by looking? In 2011 the Project Prakash team tested this. Just after their operations, the children could not. Within days to weeks, they could.",
+    "Some things stayed hard for the children, such as seeing very fine detail. So early experience does matter, and does not decide everything.",
+    "Grown-ups can learn a new language well, though few lose their accent."
+   ],
+   "perspectives": [
+    {
+     "who": "David Hubel and Torsten Wiesel, and doctors who followed their work",
+     "explanation": "Certain wiring must form in a set early period or it does not form. This finding is real, and it is why babies' eye problems are now treated early."
+    },
+    {
+     "who": "Pawan Sinha and the Project Prakash team",
+     "explanation": "The brain keeps much more ability to learn to see than was thought. Declaring a ten-year-old too old to treat was a mistake that cost many children their sight."
+    },
+    {
+     "who": "Takao Hensch, at Harvard",
+     "explanation": "Critical periods are opened and closed by particular chemical brakes in the brain. In mice the brakes can be lifted and a window reopened. So the periods are real, and they are not permanent in principle."
+    }
+   ],
+   "art": "A girl of about twelve holding a ball in one hand and a cube in the other, looking at them with great concentration, in a clinic waiting room with a Delhi street outside.",
+   "context": "This card tests the idea that the brain can learn some things only in early childhood, using work done in India."
+  },
+  {
+   "concept": "The brain keeps changing in old age and after injury",
+   "status": "defined",
+   "definition": "Rewiring is the taking over of a job by a different set of connections after the usual ones are lost or are no longer used.",
+   "description": "Change does not stop when a person is grown. In 2018 Karthyayani Amma of Alappuzha district, Kerala, took the state's literacy examination at the age of 96 and scored 98 out of 100. In 2017 Michael Skeide's team worked with women in villages near Lucknow who were in their thirties and had never been to school. After six months of learning to read Hindi, scans showed changes deep in their brains, in regions that handle sight and attention. After a stroke, in which part of the brain is damaged, many people regain movement or speech over months of practice, as nearby areas take over. In people blind from early life, the area at the back of the brain that would handle sight becomes active when they read Braille with their fingertips.",
+   "examples": [
+    "V. S. Ramachandran, a scientist born in Tamil Nadu, studied people who had lost an arm and still felt it. In 1992 he found that a touch on the face could be felt in the missing hand. The face area of the brain's map, which lies next to the hand area, had spread into it.",
+    "The Braille finding was reported by Norihiro Sadato's team in 1996.",
+    "Children who have had a whole half of the cerebrum removed to treat severe fits usually walk, talk and go to school. The remaining half takes over."
+   ],
+   "perspectives": [
+    {
+     "who": "Elizabeth Gould, Fred Gage, Peter Eriksson and Maura Boldrini",
+     "explanation": "New neurons are born in the adult hippocampus. Joseph Altman reported this in rats in 1962 and was ignored. Eriksson's team reported it in people in 1998, and Boldrini's team found thousands of young neurons in adults up to age 79 in 2018."
+    },
+    {
+     "who": "Shawn Sorrells and Arturo Alvarez-Buylla, in 2018",
+     "explanation": "Using other methods on other samples, they found almost no new neurons in the human hippocampus after the early teens. The two sides disagree about how the tissue should be prepared. Whether adult people grow new neurons is not settled."
+    }
+   ],
+   "art": "An elderly woman in a white sari writing in an exercise book beside a much younger learner, with a faint glow drawn over the back of each one's head.",
+   "context": "This card shows that an old brain and an injured brain still rebuild themselves, and gives one question that is still open."
+  },
+  {
+   "concept": "Brains come in many designs, and sensing and deciding happen without brains too",
+   "status": "defined",
+   "definition": "A nervous system is the whole network of neurons in an animal. A brain is a large gathering of neurons, usually in the head.",
+   "description": "The human brain is one design among many. An octopus has about 50 crore neurons, and about two-thirds of them are in the eight arms. An arm can explore and grip on its own signals. A honeybee has about 10 lakh neurons in a brain smaller than a sesame seed. With them a bee learns colours, counts landmarks and, as Martin Giurfa's team showed in 2001, learns the ideas of 'same' and 'different'. An African elephant has about 257 billion neurons, three times as many as a person, nearly all in the cerebellum. Crows and parrots pack their neurons more tightly than monkeys do. Living beings with no neurons also sense, signal and choose. A plant root, a slime mould finding the shortest path through a maze, and a bacterium swimming towards food all do so.",
+   "examples": [
+    "In 2000 Toshiyuki Nakagaki in Japan put the slime mould Physarum in a maze with food at two ends. The slime mould pulled back from the dead ends and joined the two foods by the shortest path.",
+    "A jellyfish has a net of nerves and no brain in a head, and hunts, mates and sleeps.",
+    "Brain size alone predicts little. What matters more is how many neurons there are, where they are, and how they are joined."
+   ],
+   "perspectives": [
+    {
+     "who": "Scientists of 'basal cognition', such as Pamela Lyon and Michael Levin",
+     "explanation": "Thinking is a basic process of life: sensing, signalling with ions and chemicals, remembering and deciding. Neurons are fast specialists at a job that all cells do. Living beings think, and brains are one kind of equipment for it."
+    },
+    {
+     "who": "Many neuroscientists and plant scientists, such as Lincoln Taiz",
+     "explanation": "Words like 'think' and 'decide' should be kept for animals with nervous systems. They would describe a plant or a slime mould as responding to chemistry in a way that only looks like choice. They ask for evidence of more."
+    }
+   ],
+   "art": "A row of beings with their neurons shown as dots: an octopus with most dots in the arms, a honeybee with a tiny cluster, an elephant with a large cluster at the back of the head, a crow, and a slime mould and a root tip with a question mark.",
+   "context": "This card places the human brain among the many ways that living beings sense and decide."
+  },
+  {
+   "concept": "How do signals between neurons go with inner experience? Science does not know",
+   "status": "idea",
+   "definition": "Consciousness, in the sense used here, is inner experience: what it is like to see red, taste jaggery or feel glad. Science has no agreed definition of it and no agreed explanation.",
+   "description": "Everything in this lesson so far can be measured from outside: cells, spikes, chemicals, blood flow. But when you taste jaggery there is also a sweetness that only you have. How does one go with the other? In 1995 the Australian philosopher David Chalmers named this the hard problem. Scientists can trace which neurons fire when you taste sweetness. No one can yet say why that firing comes with an experience. There are competing theories. In 2023 two leading ones were tested against each other in a planned set of experiments. Neither passed all its own predictions. In 2012 and again in 2024, groups of scientists signed public declarations. They said that the evidence points to conscious experience in mammals and birds, and quite possibly in octopuses, fish and insects.",
+   "examples": [
+    "A person under full anaesthesia has a brain with busy neurons and, as far as anyone can tell, no experience. Why the difference arises is not understood.",
+    "Nobody can check from outside that your red looks like someone else's red."
+   ],
+   "perspectives": [
+    {
+     "who": "Physicalism, the view of most neuroscientists, for example Stanislas Dehaene and Anil Seth",
+     "explanation": "Experience is what certain kinds of brain activity are. In Dehaene's theory, a signal becomes conscious when it is broadcast across the whole brain. The mystery will shrink as the mechanisms are found."
+    },
+    {
+     "who": "Giulio Tononi and Christof Koch, with integrated information theory",
+     "explanation": "Consciousness belongs to any system whose parts are bound together in a certain way, in a measurable amount. On this theory even very small systems could have a little."
+    },
+    {
+     "who": "The Upanishads and Advaita Vedanta, and in a different way philosophers such as Galen Strawson",
+     "explanation": "Consciousness is not made by brains. It is the ground of everything, and a brain is a form through which it appears as one being's experience. Strawson and other panpsychists hold that experience is a basic feature of matter."
+    }
+   ],
+   "art": "A piece of jaggery on a tongue, an arrow to a cluster of firing neurons, and then a wide gap with a question mark before a soft glow labelled 'the taste'.",
+   "context": "This card marks the place where the science of the brain runs out, and gives the main views."
+  },
+  {
+   "concept": "Engineers copy the brain and connect to it",
+   "status": "defined",
+   "definition": "An artificial neural network is a computer program built from many small adding units joined by adjustable links, loosely modelled on neurons and synapses.",
+   "description": "What is known about neurons has been put to use. In 1943 Warren McCulloch and Walter Pitts in the United States described a neuron as a small adding machine that fires when its inputs pass a limit. In 1958 Frank Rosenblatt built a machine of such units that could learn. Today's programs that recognise speech and translate languages are artificial neural networks with crores of adjustable links. They learn as Hebb said a brain does, by strengthening the links that help. Engineers also connect devices to nerves. A cochlear implant turns sound into electrical pulses and feeds them to the hearing nerve. Electrodes on the scalp read brain waves, which helps doctors to study sleep and fits.",
+   "examples": [
+    "A program that recognises handwritten pin codes on letters is a small artificial neural network.",
+    "An artificial neuron is far plainer than a living one. A living neuron is a whole cell, who feeds, repairs and changes with thousands of chemical signals.",
+    "Some people who cannot move their arms have used sensors on or in the brain to move a cursor on a screen. This is still research, guided by doctors."
+   ],
+   "perspectives": [
+    {
+     "who": "Engineers of artificial neural networks, such as Geoffrey Hinton",
+     "explanation": "These networks show that learning by adjusting many links works, and they may teach us how brains learn."
+    },
+    {
+     "who": "Neuroscientists such as Eve Marder",
+     "explanation": "Real neurons and their chemistry are far richer than the units in these programs. A network that behaves like a brain in one task does not show that brains work the same way inside."
+    }
+   ],
+   "art": "A living neuron on the left with its branches, and on the right a diagram of circles joined by lines of different thickness, with a small ear implant drawn between them.",
+   "context": "This card shows two ways that knowledge of neurons is used: building learning machines and linking devices to nerves."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The speed of a nerve signal can be measured, and it is far slower than electricity in a wire.",
+   "evidence": "In 1850 the German scientist Hermann von Helmholtz timed a signal along a frog's leg nerve at about 27 metres per second. Many had held that nerve signals were too fast ever to be measured."
+  },
+  {
+   "text": "An elephant's brain has about three times as many neurons as a human brain, and nearly all of them are in the cerebellum.",
+   "evidence": "In 2014 Suzana Herculano-Houzel's team counted about 257 billion neurons in an African elephant's brain, with about 98 in every 100 in the cerebellum. The elephant's cortex held about a third as many neurons as a person's."
+  },
+  {
+   "text": "Learning to read changes the brain at any age.",
+   "evidence": "In 2010 Stanislas Dehaene's team scanned adults in Brazil and Portugal who had learned to read as grown-ups, and adults who never had. Reading had built a word-recognising area in the same place in both late and early readers. The 2017 study near Lucknow found changes after only six months."
+  },
+  {
+   "text": "When a skill is no longer practised, the brain changes made by learning it partly fade.",
+   "evidence": "In the 2004 juggling study, the regions that had grown after three months of practice had shrunk back most of the way three months after the learners stopped."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Adult human brains grow new neurons throughout life.",
+   "who": "Peter Eriksson and Fred Gage in 1998, and Maura Boldrini's team in 2018",
+   "for": "Markers of newly born cells were found in the hippocampus of adults, including people in their seventies. New neurons are well established in adult rats, mice and songbirds.",
+   "against": "In 2018 Shawn Sorrells and Arturo Alvarez-Buylla found almost none after the early teens, in a large set of samples. They argue that some markers used by others label cells that are not new neurons.",
+   "status": "debated",
+   "context": "Two careful teams published opposite results within weeks of each other. It shows how much an answer can depend on method."
+  },
+  {
+   "claim": "Plants, slime moulds and single cells think.",
+   "who": "Scientists of basal cognition such as Pamela Lyon, Michael Levin and Monica Gagliano",
+   "for": "These beings sense many signals, weigh them, keep traces of the past and act differently because of it. They use ions and chemical messengers of the same kinds that neurons use.",
+   "against": "Critics such as Lincoln Taiz answer that such responses can be explained step by step by chemistry, with no need for the word 'think'. They hold that a nervous system is needed for anything like a mind.",
+   "status": "debated",
+   "context": "This lesson states plainly that living beings think and that brains are one kind of equipment for it. Many scientists disagree, and their reasons are given here."
+  },
+  {
+   "claim": "Consciousness is made by the brain and by nothing else.",
+   "who": "Most neuroscientists, for example Francis Crick in his 1994 book 'The Astonishing Hypothesis'",
+   "for": "Changes to the brain, from injury, sleep or anaesthesia, change or remove experience in regular ways. No experience has been shown apart from a living nervous system.",
+   "against": "No theory explains why brain activity should come with experience at all. Philosophers such as David Chalmers and Galen Strawson, and the Advaita tradition, hold that consciousness is basic and not produced.",
+   "status": "debated",
+   "context": "This is the deepest open question about the brain. Both sides agree on the measurements and differ on what they mean."
+  },
+  {
+   "claim": "The shape of a person's skull shows their character and abilities.",
+   "who": "Franz Joseph Gall and the phrenologists, in the 1800s",
+   "for": "It seemed to follow from the true idea that parts of the brain have different jobs.",
+   "against": "The skull's shape does not follow the brain's surface. The 'organs' were invented from a few examples. Careful tests found no link, and the practice was used to justify treating some peoples as lesser.",
+   "status": "rejected",
+   "context": "A wrong idea that grew from a partly right one, and did real harm. It shows why claims about brains and people need strict testing."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "In the Mirror Star Test your hand got better by trying, and your brain changed because your hand moved. So did the brain teach the hand, or the hand teach the brain?",
+   "kind": "deep",
+   "hint": "Trace the signals round the loop: eye, brain, hand, pencil, eye. Look for a place where the loop begins."
+  },
+  {
+   "q": "No single neuron understands a word. Eighty-six billion together read this sentence. Where does the understanding come in?",
+   "kind": "deep",
+   "hint": "Think of other things that a group can do and no member can, such as a tune from single notes."
+  },
+  {
+   "q": "An octopus has most of their neurons in their arms. Is an octopus one mind, or nine?",
+   "kind": "deep",
+   "hint": "Ask what makes you count yourself as one, though your gut and your spinal cord act without asking."
+  },
+  {
+   "q": "If your brain today is wired differently from your brain last year, are you the same person?",
+   "kind": "big",
+   "hint": "List what has stayed the same across the year and what has not."
+  },
+  {
+   "q": "A slime mould solves a maze without a single neuron. What would you need to see before you would say that the slime mould thinks?",
+   "kind": "deep",
+   "hint": "Write your test first. Then check if a person would pass it for the same reasons."
+  },
+  {
+   "q": "Children who were blind until twelve were once told it was too late to treat them. Who decides what a brain can still learn, and on what evidence?",
+   "kind": "big",
+   "hint": "Think about what happens when an expert's belief is never tested."
+  },
+  {
+   "q": "Scientists can see which neurons fire when you taste jaggery. Why can they not see the sweetness?",
+   "kind": "deep",
+   "hint": "Ask what kind of thing a measurement can record, and what kind of thing a taste is."
+  },
+  {
+   "q": "If a machine built from artificial neurons one day behaved exactly like a person, would there be someone inside?",
+   "kind": "big",
+   "hint": "Think about how you know that there is someone inside another person, or a dog, or a bee."
+  },
+  {
+   "q": "People once placed the mind in the heart, and we now place it in the head. Could both be looking in the wrong kind of place?",
+   "kind": "deep",
+   "hint": "Think about the loop between brain and body, and about the view that consciousness is not produced by any organ."
+  }
+ ],
+ "story": {
+  "title": "Two Beginners at One Table",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in a village in Alappuzha district, Kerala. Meenakshi, her great-grandmother Devaki, Sathi teacher and the neighbour Joseph are imagined. What is real: Kerala's literacy mission holds classes and examinations for adults, and in 2018 Karthyayani Amma of this district passed with 98 marks out of 100 at the age of 96. Studies of adults learning to read have found changes in their brains within months. Mirror drawing is hard at first for nearly everyone and improves quickly with practice.",
+  "text": [
+   "The table on the verandah had two people at it every evening that monsoon, and both of them were cross.",
+   "At one end sat Meenakshi, who was nine. She had a paper star, a pocket mirror propped against the steel tumbler, and a school project called the Mirror Star Test. At the other end sat her great-grandmother, Devaki, who was eighty-seven. She had a slate, a piece of chalk and the first letter of the Malayalam alphabet.",
+   "'This hand has gone mad,' said Meenakshi. Her pencil was supposed to go left along the star. In the mirror it had to look as if it went left. Every time, her hand jerked the wrong way and the line shot off the paper. 'I know what to do. I tell it. It does not listen.'",
+   "'Mine also,' said Devaki muthassi. Her letter leaned over like a tired coconut palm. 'Eighty-seven years this hand has planted paddy, cut fish and tied thatch. One small round letter, and it shakes.'",
+   "Sathi teacher from the literacy class came by at six, as she did every day, with her umbrella dripping. She looked at the slate and then at the star, and she laughed, but kindly. 'Two beginners,' she said. 'Good. Do you know you are both doing the same thing?'",
+   "'I am doing science,' said Meenakshi. 'She is doing letters.'",
+   "'You are both building a road,' said Sathi teacher. 'Look at the paddy field there. See the path across it?' A narrow line of bare earth ran between the green, from the house to the canal. 'Who made that path?'",
+   "'Nobody made it,' said Meenakshi. 'People just walk there.'",
+   "'Just so. The first person pushed through wet grass and it was slow. The grass bent a little. The next walk was easier, so the feet chose the same line again. Now nobody could walk anywhere else if they tried. Inside your head there are cells called neurons, with tiny joining places between them. When a signal passes through a joining place, that place gets a little stronger, and the next signal passes more easily. You are both pushing through wet grass. It is supposed to be slow.'",
+   "Devaki muthassi wiped her slate. 'In a child, maybe. The grass in my field is eighty-seven years old.'",
+   "'A woman in this district sat the examination at ninety-six,' said Sathi teacher, 'and got ninety-eight out of a hundred. Scientists have looked inside the heads of grown women learning their first letters. The joining places change. It takes more walks than at nine. It still happens.'",
+   "Joseph, the neighbour's boy, who was twelve, had come to borrow a bucket and stayed to listen. 'But the brain is the boss,' he said. 'It says so in our book. The brain controls the muscles. So why can Meenakshi's brain not just tell her hand?'",
+   "Meenakshi had been wondering the same. She looked at her ruined star. 'Because my brain does not know yet,' she said slowly. 'It only finds out when my hand goes wrong and my eyes see it. Then it changes a little. My hand is teaching my brain.'",
+   "'And the brain steers the hand,' said Sathi teacher. 'Round and round.'",
+   "'Then who is the boss?' said Joseph.",
+   "Nobody answered. Devaki muthassi drew her letter again. It leaned less.",
+   "Ten days later the path was worn. Meenakshi traced the whole star in nineteen seconds with only two slips. On the first day it had taken her two minutes. Devaki muthassi wrote her own name on the slate, all four letters, and then sat looking at it for a long time.",
+   "'What is it, Muthassi?' asked Meenakshi.",
+   "'For eighty-seven years people have said this name to me,' said the old woman. 'Today I can see it.' She touched the chalk marks without smudging them. 'Tell me, child. I am the one who could not read. Now there is one here who can. Is it the same Devaki?'",
+   "Meenakshi looked at the path across the field, and at the two of them at the table. She did not know. She thought it was the best question anyone had asked her all year."
+  ],
+  "epiphany": "Learning is a physical change in the brain, made by doing, and it happens at nine and at eighty-seven. The brain steers the hand, and the hand's slips rebuild the brain, so neither is simply in charge. A person who has learned something is, in a small real way, built differently from before.",
+  "ask": [
+   "Meenakshi knew exactly what she wanted her hand to do. Why was knowing not enough?",
+   "Joseph asked who the boss is, the brain or the hand. What would you say to him?",
+   "Devaki asked if she was the same person after learning to read. What do you think, and why?",
+   "What is something you are a beginner at now? What would ten days of walking the path look like?"
+  ],
+  "art": [
+   "A verandah table in the rain with a girl at one end tracing a star while looking into a pocket mirror, and a very old woman at the other end with a slate and chalk.",
+   "A narrow bare path worn across a green paddy field, running from a house to a canal.",
+   "A teacher with a dripping umbrella leaning over the table, pointing from the slate to the star.",
+   "A slate with a name written in four careful Malayalam letters, and an old hand hovering just above the chalk marks."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time many learned people placed thinking in the heart. It fitted experience, because strong feelings are felt in the chest and the brain gives no feeling when it works. Doctors who treated head injuries knew otherwise, and in the 2nd century CE Galen showed that cutting a nerve from the brain silenced a pig's voice. What the brain is made of stayed unknown until the microscope. In 1873 Camillo Golgi found a stain that showed whole nerve cells. He held that they formed one joined net. From 1888 Santiago Ramón y Cajal used the same stain to show separate cells. In 1921 Otto Loewi showed that nerves signal with chemicals. In 1952 Alan Hodgkin and Andrew Huxley explained the electrical spike. Through all this, scientists held that the adult brain was fixed. In 1964 Marian Diamond showed that rats' brains grew thicker with a richer life, and at one meeting a man stood and shouted that the brain cannot change. In 2009 Suzana Herculano-Houzel at last counted the neurons: 86 billion.",
+  "who": "Galen, Camillo Golgi, Santiago Ramón y Cajal, Otto Loewi, Alan Hodgkin, Andrew Huxley, Marian Diamond, Suzana Herculano-Houzel",
+  "when": "2nd century CE to 2009",
+  "wrong_idea": "The grown brain is fixed and cannot change. It was believable because neurons, unlike skin or blood cells, are rarely replaced, and damage to the brain often leaves lasting effects."
+ },
+ "roots": {
+  "context": "We have been learning what the brain is made of, what its parts do and how it changes. Now we ask what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Mirror Star Test, your brain could not work out the mirror by thinking about it. It learned only when your hand moved and your eyes reported each slip. After several tries the line was quicker and cleaner, so connections in your brain had changed. Your hand and eyes changed your brain, while your brain steered your hand. Control in your body runs round a loop, and the loop has no single starting point.",
+   "habit": "We say 'the brain controls the body', as if the brain were a boss and the body a servant. The label is useful, and it hides that the brain is built, fed and taught by the body it steers.",
+   "evidence": "Your own times and slip counts. Most children take far longer and slip far more on the first try than on the last, and keep much of the gain the next day. Nothing about the star, the mirror or the pencil changed. If your times did not fall, try five more rounds, because some people need more before the drop comes."
+  },
+  "three": {
+   "who_am_i": "You are not a brain riding in a body. The brain steers the hand, the hand teaches the brain, and blood from the heart keeps both alive. What you call 'I' is the whole loop at work. And where the experience of being you comes from, nobody yet knows.",
+   "what_is_life": "A neuron is a living cell who senses, adds up and signals. So does a root tip, a slime mould and a bacterium. Brains are life's fast way of doing what all life does. Living beings shape themselves by what they do.",
+   "what_is_this_world": "Eighty-six billion cells, none of whom can read, together read this sentence. The world builds wholes that can do what no part can. A brain is one such whole, and it belongs to a larger one: a body, a family, a living planet."
+  },
+  "thread": "The lesson began with a board statement, that the brain controls the body, and found a circle where it expected a chain of command. Neurons signal each other, the body reports to the brain, and practice rebuilds the very organ that directs the practice. Look for the boss and you find a loop. Look for the place where signals turn into experience and science finds, so far, a gap. Consciousness is the ground in which the whole loop arises, and a brain is one form through which it knows itself as a particular being. Most neuroscientists hold a different view, given below.",
+  "teachings": [
+   {
+    "source": "Kena Upanishad, part 1, verses 1 and 2",
+    "teaching": "A student asks: by whom is the mind sent forth to its objects? Who directs the eye and the ear? The teacher answers that there is that which is the ear of the ear and the mind of the mind.",
+    "link": "The student's question is this lesson's question about control. Science follows the signals from neuron to neuron and does not find a final director. The Upanishad says the director is not one more part among the parts."
+   },
+   {
+    "source": "Zhuangzi, chapter 2, 'On Making Things Equal', China, about the 4th century BCE",
+    "teaching": "The hundred joints, the nine openings and the six organs all exist together in this body. Which of them should I hold dearest? Are they all servants? Do they take turns being ruler and servant? Is there a true ruler among them?",
+    "link": "Zhuangzi asked this without knowing of neurons. The Mirror Star Test gives a measured case of his suspicion: the hand and the brain take turns leading."
+   },
+   {
+    "source": "Katha Upanishad, part 1, chapter 3, verses 3 and 4",
+    "teaching": "Know the Self as the rider in a chariot and the body as the chariot. The intellect is the driver, the mind is the reins and the senses are the horses.",
+    "link": "This picture has a clear chain of command, and it parts from the loop this lesson found. It also agrees with the science at one point: the driver, reins and horses can each be studied, and the rider is not found among them."
+   }
+  ],
+  "science": [
+   {
+    "text": "Practice physically changes the connections between neurons, in children and in adults of any age.",
+    "status": "settled"
+   },
+   {
+    "text": "How the activity of neurons relates to inner experience is unexplained. The leading theories were tested against each other in 2023 and neither was confirmed.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalism, as stated by Francis Crick in 'The Astonishing Hypothesis', 1994",
+   "view": "You, your joys and sorrows, your memories and your sense of who you are, are the behaviour of a vast assembly of nerve cells and their molecules. There is nothing further behind them. The loop between brain and body is real, but it is all physical, and consciousness will be explained as one of the things that brains do."
+  },
+  "practice": {
+   "title": "Finding the loop",
+   "mins": 3,
+   "say": "Sit with one hand resting on your knee, palm up. Close your eyes. Very slowly, curl the fingers into a loose fist and open them again. Do it five times. Each time, try to catch the moment when the movement begins. Did you decide and then the hand moved? Or did the hand begin, and then you noticed? Now keep the hand still and just feel it. Notice that the hand is telling you something every moment, without being asked.",
+   "kid": "Rest one hand on your knee, palm up, and close your eyes. Very slowly curl your fingers and open them, five times. Try to catch the moment each movement starts. Did you decide first, or did you notice it after it began? Now keep still and feel what your hand is telling you."
+  },
+  "ask": [
+   "If control in your body runs round a loop, where in the loop are you?",
+   "No neuron can read, yet you can. What else in the world is like that?",
+   "Scientists can follow the signals of a taste and cannot find the taste. Where would you look?"
+  ],
+  "art": "A child with eyes closed and one hand open on the knee, with a soft looped line running from the head down the arm to the hand and back up again."
+ },
+ "open_questions": [
+  {
+   "q": "Why does activity in neurons come with inner experience?",
+   "why_open": "Science has no agreed definition of consciousness and no accepted theory of how it relates to the brain. Experiments in 2023 that set two leading theories against each other left both in doubt."
+  },
+  {
+   "q": "Do adult human brains make new neurons?",
+   "why_open": "Careful studies in 2018 gave opposite answers. The disagreement turns on how brain tissue is preserved and which chemical markers can be trusted."
+  },
+  {
+   "q": "What do glial cells contribute to learning and memory?",
+   "why_open": "Glia were ignored for a century. They are now known to shape synapses, but how much of what we call thinking depends on them has only begun to be measured."
+  },
+  {
+   "q": "How do 86 billion neurons work together to make one decision or one thought?",
+   "why_open": "Scientists can record a few thousand neurons at once, out of billions. The full wiring of even a mouse brain is not yet mapped. In 2024 the complete wiring of an adult fruit fly's brain, about 1.4 lakh neurons, was finished, and it is still being understood."
+  },
+  {
+   "q": "Do living beings without neurons, such as plants and slime moulds, have any inner experience?",
+   "why_open": "They sense, signal and act on what has happened to them. No measurement yet tells us if experience is present in any being other than oneself, so the question is open in both directions."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids philosophy and writer rules: thinking as a basic process of life, consciousness as the ground, minds not only human, say where science runs out"
+  ],
+  "science": [
+   "Azevedo, F. A. C., Herculano-Houzel, S. and others (2009). Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain. Journal of Comparative Neurology.",
+   "Herculano-Houzel, S. and others (2014). The elephant brain in numbers. Frontiers in Neuroanatomy.",
+   "Hodgkin, A. L. and Huxley, A. F. (1952). A quantitative description of membrane current and its application to conduction and excitation in nerve. Journal of Physiology.",
+   "Loewi, O. (1921). Über humorale Übertragbarkeit der Herznervenwirkung. Pflügers Archiv.",
+   "Schafer, D. P., Stevens, B. and others (2012). Microglia sculpt postnatal neural circuits in an activity and complement-dependent manner. Neuron.",
+   "Penfield, W. and Boldrey, E. (1937). Somatic motor and sensory representation in the cerebral cortex of man. Brain.",
+   "Schmahmann, J. D. and Sherman, J. C. (1998). The cerebellar cognitive affective syndrome. Brain.",
+   "Yu, F. and others (2015). A new case of complete primary cerebellar agenesis. Brain.",
+   "Nielsen, J. A. and others (2013). An evaluation of the left-brain vs. right-brain hypothesis with resting state functional connectivity MRI. PLoS ONE.",
+   "Diamond, M. C., Krech, D. and Rosenzweig, M. R. (1964). The effects of an enriched environment on the histology of the rat cerebral cortex. Journal of Comparative Neurology.",
+   "Draganski, B. and others (2004). Changes in grey matter induced by training. Nature.",
+   "Huttenlocher, P. R. (1979). Synaptic density in human frontal cortex. Brain Research.",
+   "Held, R., Sinha, P. and others (2011). The newly sighted fail to match seen with felt. Nature Neuroscience.",
+   "Skeide, M. A. and others (2017). Learning to read alters cortico-subcortical cross-talk in the visual system of illiterates. Science Advances.",
+   "Dehaene, S. and others (2010). How learning to read changes the cortical networks for vision and language. Science.",
+   "Ramachandran, V. S., Rogers-Ramachandran, D. and Stewart, M. (1992). Perceptual correlates of massive cortical reorganization. Science.",
+   "Sorrells, S. F. and others (2018). Human hippocampal neurogenesis drops sharply in children to undetectable levels in adults. Nature. And Boldrini, M. and others (2018). Human hippocampal neurogenesis persists throughout aging. Cell Stem Cell.",
+   "Giurfa, M. and others (2001). The concepts of 'sameness' and 'difference' in an insect. Nature.",
+   "Nakagaki, T., Yamada, H. and Tóth, Á. (2000). Maze-solving by an amoeboid organism. Nature.",
+   "Chalmers, D. J. (1995). Facing up to the problem of consciousness. Journal of Consciousness Studies.",
+   "The Cambridge Declaration on Consciousness (2012). The New York Declaration on Animal Consciousness (2024).",
+   "Kena Upanishad 1.1 to 1.2. Katha Upanishad 1.3.3 to 1.3.4. Zhuangzi, chapter 2. Charaka Samhita, Sutrasthana 17 and 30."
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The routine parts are to be written from these cards. Both board points are taught: card 1 (soft, safe in the skull), card 2 (pink from blood vessels and oxygen), card 3 (controls nearly every function) and cards 8, 9 and 10 (three parts by function). The board says one part 'controls the muscles'. Card 9 gives that statement and then the fuller picture, that movement starts in the cerebrum and the cerebellum coordinates it, so that nothing false is taught. Stroke, blindness, dementia and brain operations are described factually and kindly, with no advice. Medicines are left to doctors. The Class 4 lesson on message speed and reflexes is pointed to and not repeated. The main investigation is framed as watching the brain learn, and slips are expected and welcome.",
+  "main_investigation": "The Mirror Star Test. Draw a five-pointed star about 12 centimetres wide with a double outline, the two lines about half a centimetre apart. Make ten copies. Stand a small mirror upright behind the paper, leaning on books. Hold a notebook or a piece of card above the drawing hand, so that the child can see the star and hand only in the mirror. The child traces once round the star between the two lines. A grown-up times each round and counts each time the pencil crosses a line. Do six rounds on day 1 and four on day 2. The child first predicts how the times will change, and if the gain will still be there the next day. An optional last round uses the other hand. Usually the first round is slow with many slips, the times fall steeply by round six, and most of the gain is kept overnight. Backup: if the task is too hard to start, widen the gap between the lines to one centimetre. If the times do not fall, add five rounds.",
+  "verify": [
+   "Mirror Star Test: try with two or three children of about nine. Confirm typical first and last times and that a 12-centimetre star with a half-centimetre track is workable.",
+   "Brain weight, softness, 150 millilitres of fluid, effective floating weight of about 50 grams.",
+   "2 in 100 of weight and 20 in 100 of oxygen. About three-quarters of a litre of blood per minute. Total length of the brain's blood vessels (written as 'hundreds of kilometres'). About 20 watts.",
+   "Edwin Smith papyrus date and content. Woodpecker claim.",
+   "Gut nerve net of about 50 crore neurons. Gershon 1998. Views attributed to Damasio and Garfinkel.",
+   "Herculano-Houzel 2009: 86 billion neurons, about equal glia. Cerebellum about 69 billion. Elephant 2014: 257 billion, about 98 in 100 in the cerebellum.",
+   "Spike size and length. Hodgkin and Huxley 1952 and the squid axon width. Venus flytrap spikes.",
+   "Synapse gap size, more than 100 trillion synapses, Loewi 1921 and the dream. Golgi and Cajal, 1906 prize. Golgi's stain 1873.",
+   "Stevens and Schafer 2012. Barres. Fields.",
+   "Cerebrum about 85 in 100 of weight. Cortex 2 to 4 millimetres and about four notebook pages in area. Joining band of about 20 crore axons. Lobes and their jobs as simplified.",
+   "Schmahmann 1998. The 2014 case from China: age 24 and what she could do. Flourens in the 1820s.",
+   "Brain stem jobs and thumb length.",
+   "Broca 1861 and Louis Leborgne. Wernicke 1874. Penfield's maps from the 1930s. Berger 1924. Ogawa 1990. Gall and Lashley.",
+   "Nielsen 2013 with 1,011 people. Sperry and Gazzaniga.",
+   "Aristotle's view and the work it is in. Alcmaeon. 'On the Sacred Disease'. Galen's pig demonstration. Charaka Samhita Sutrasthana 30 (heart as seat of consciousness) and 17 (head as seat of the senses). Bhela Samhita on mind in the head. Katha Upanishad 'cave of the heart'.",
+   "Hebb 1949. Shatz 1992 phrase. Diamond 1964 and the story of the man who shouted at a meeting. Draganski 2004. Maguire 2000. Cajal's 1913 statement. String players' cortex finding.",
+   "Huttenlocher 1979 and 'close to twice as many'. Nine-tenths of size by about six. Kuhl's work on babies and speech sounds.",
+   "Hubel and Wiesel. Project Prakash: start year 2005, ages treated, Delhi. Held and Sinha 2011. Molyneux 1688. Hensch.",
+   "Karthyayani Amma: 2018, age 96, 98 out of 100, Alappuzha district. Skeide 2017: women near Lucknow, thirties, six months. Dehaene 2010. Sadato 1996. Ramachandran: birthplace, 1992 finding.",
+   "Altman 1962, Eriksson 1998, Boldrini 2018 (up to age 79), Sorrells 2018.",
+   "Octopus neuron count and share in the arms. Bee neuron count and Giurfa 2001. Crow and parrot neuron packing. Nakagaki 2000.",
+   "Chalmers 1995. The 2023 test of two theories of consciousness. The declarations of 2012 and 2024 and what they say.",
+   "McCulloch and Pitts 1943. Rosenblatt 1958. Cochlear implants.",
+   "Helmholtz 1850, about 27 metres per second. Fruit fly brain wiring completed in 2024 with about 1.4 lakh neurons.",
+   "Text places: Kena Upanishad 1.1 to 1.2, Katha Upanishad 1.3.3 to 1.3.4, Zhuangzi chapter 2 passage on the hundred joints. Crick 1994."
+  ],
+  "flashcard_words": [
+   "brain", "skull", "cerebrospinal fluid", "blood vessel", "oxygen", "cell", "neuron", "cell body", "dendrite", "axon", "nerve", "ion", "nerve impulse (spike)", "synapse", "neurotransmitter", "glia", "myelin", "cerebrum", "cortex", "lobe", "cerebellum", "brain stem", "spinal cord", "carbon dioxide", "hormone", "localisation", "myth", "plasticity", "pruning", "critical period", "stroke", "Braille", "hippocampus", "nervous system", "consciousness", "artificial neural network", "cochlear implant"
+  ]
+ }
+}

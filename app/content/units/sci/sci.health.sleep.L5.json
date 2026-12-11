@@ -1,0 +1,689 @@
+{
+ "id": "sci.health.sleep.L5",
+ "title": "Body clocks and sleep: how light sets the clock in your cells, and what sleep does to a memory",
+ "level": 5,
+ "summary": {
+  "text": "Some mornings you wake a minute before the alarm rings. Who was keeping the time while you slept? In this lesson you measure how your own body changes from morning to night, and you meet the clocks inside your cells that make the change. You find out how light sets those clocks, and what light at night does to people, turtles and trees. Then you follow a new memory through one night, and see what scientists know and still argue about.",
+  "art": "A child asleep under a window at dawn, with a small clock face drawn inside one enlarged body cell and a ray of morning light reaching the eye."
+ },
+ "intro": {
+  "hook": "Think of the last time you woke up before anyone called you. No alarm rang. Your eyes were shut. So how did your body know that morning had come?",
+  "text": "Your body keeps time even when you are fast asleep. The time is kept by clocks made of living chemistry, inside almost every cell you have. Today you will catch your own clock at work by doing one small task at four times of the day. Then you will learn what sets the clock, why the lamp and the phone matter to it, and what your brain does with the day's learning while you sleep.",
+  "art": "A sleeping child with a faint dial over the chest, the Sun just below the window sill, and an alarm clock that has not yet rung."
+ },
+ "outcomes": [
+  "I can say what a circadian rhythm is and name three things in my body that follow one.",
+  "I can explain how we know the body clock runs from inside, using the plant in the cupboard and the man in the cave.",
+  "I can describe how a gene and its protein make a clock inside one cell, and what the master clock in the brain does.",
+  "I can explain how light reaches the clock through the eye, and what light at night does to people and to other living beings.",
+  "I can tell apart the two things that make me sleepy: sleep pressure and the clock.",
+  "I can explain what sleep does to a new memory, and give two views scientists hold about how.",
+  "I can measure something about my own body at four times of day and read the pattern fairly.",
+  "I can say what science does not yet know about sleep."
+ ],
+ "explanations": [
+  {
+   "concept": "The Earth turns once in 24 hours, and almost every living being keeps time with the turn",
+   "status": "defined",
+   "definition": "A daily rhythm is a change in a living being that repeats once every day and night.",
+   "description": "The Earth turns once in about 24 hours. So every place gets a stretch of light and a stretch of dark. Light brings heat, food for plants and the chance of being seen. Dark brings cold, damp and cover. A living being who is ready for each change before it comes does better than one who only reacts. So living beings keep time. A hibiscus flower opens in the morning. A touch-me-not plant folds their leaves at dusk. A bat leaves the roost at sunset, and a crow wakes before sunrise. You grow sleepy at night and hungry at about the same hours each day.",
+   "examples": [
+    "Parijat, the night jasmine tree, opens flowers after dark and drops them by morning.",
+    "Tamarind and rain trees fold their leaflets every evening and open them after sunrise.",
+    "Mosquitoes of the kind that carry dengue bite mostly in the early morning and before dusk. The kind that carry malaria bite mostly at night.",
+    "Tiny sea animals called plankton swim up towards the surface each night and sink again by day. This is counted as the largest daily movement of animals on Earth."
+   ],
+   "perspectives": [],
+   "one_view": "Daily rhythms in plants, animals, fungi and many bacteria have been recorded for centuries, and nobody disputes that they exist. The disagreements are about how they are made, and those come in the next cards.",
+   "art": "A circle split into day and night, with a hibiscus and a crow on the day side and a bat, a parijat flower and a sleeping child on the night side.",
+   "context": "This card starts with something you can see from a window: living beings change with the hour."
+  },
+  {
+   "concept": "A circadian rhythm is a body change that repeats about every 24 hours",
+   "status": "defined",
+   "definition": "A circadian rhythm is a change inside a living being that repeats about once every 24 hours and keeps going without outside signals.",
+   "description": "Your body is not the same at 5 in the morning and 5 in the evening. Your body temperature is lowest in the last hours of the night, at about 4 or 5 o'clock. It is highest in the early evening. The difference is about half a degree Celsius, and sometimes a little more. Your alertness, your grip, your blood pressure and the juices in your stomach rise and fall each day in the same way. Each of these daily changes is called a circadian rhythm. The word was made in 1959 by the scientist Franz Halberg. It joins two Latin words, 'circa', which means about, and 'dies', which means a day.",
+   "examples": [
+    "Many athletics records are set in the late afternoon or evening, when body temperature and muscle strength are near their daily high.",
+    "Your kidneys make less urine at night, which is one reason most people can sleep for hours without getting up.",
+    "Skin cells divide most at night, so a small scrape does much of its mending while you sleep."
+   ],
+   "perspectives": [
+    {
+     "who": "Charaka Samhita, Sutrasthana, the chapters on daily and seasonal routine, compiled about 2,000 years ago",
+     "explanation": "This Ayurvedic text sets out a daily routine called dinacharya and a seasonal routine called ritucharya. The text holds that the body has different needs at different hours and seasons, and that living in step with them keeps a person well. The text explains this through three bodily principles called doshas, and not through cells or genes."
+    },
+    {
+     "who": "Traditional Chinese medicine, in the Huangdi Neijing, compiled about 2,000 years ago",
+     "explanation": "This text describes the body's energy, called qi, passing through the organs in a daily round. Modern science has not found qi. It has found that the liver, the gut and the lungs each have busy hours and quiet hours."
+    }
+   ],
+   "art": "A line graph of body temperature across 24 hours, dipping just before dawn and peaking in the early evening, with a small sleeping figure under the dip.",
+   "context": "This card gives the scientific name for the body's daily changes and puts numbers on one of them."
+  },
+  {
+   "concept": "The rhythm keeps running in the dark, so the clock is inside",
+   "status": "defined",
+   "definition": "A body clock is the working part inside a living being that keeps a rhythm of about 24 hours going, even when no outside signal tells the time.",
+   "description": "Is the rhythm only a reaction to the Sun? In 1729 the French astronomer Jean-Jacques de Mairan tested this. He put a touch-me-not plant in a dark cupboard. The plant still opened their leaves each morning and folded them each evening. In 1962 a young French cave explorer, Michel Siffre, lived for about two months deep in a cave with no clock and no daylight. He phoned his team each time he woke, ate and slept. His body kept a steady day, but each day ran a little longer than 24 hours. When he came out, he thought much less time had passed than really had.",
+   "examples": [
+    "In careful tests at Harvard, reported in 1999 by Charles Czeisler's team, the human clock ran at about 24 hours and 10 minutes on average.",
+    "Fruit flies kept in the dark for many generations still keep a rhythm close to 24 hours.",
+    "A hamster in constant dim light runs on the wheel at nearly the same hour each day, drifting by a few minutes daily."
+   ],
+   "perspectives": [
+    {
+     "who": "Jean-Jacques de Mairan himself, in 1729",
+     "explanation": "De Mairan did not claim that the plant has a clock. He suggested that the plant might sense the Sun without seeing it. He asked other scientists to test heat and other causes."
+    },
+    {
+     "who": "Frank Brown, an American biologist, from the 1950s to the 1970s",
+     "explanation": "Brown argued that living beings pick up a faint daily signal from the turning Earth, such as changes in magnetism, even in a sealed room. So the timing would come from outside."
+    },
+    {
+     "who": "Most biologists today",
+     "explanation": "In constant dark the rhythm drifts away from 24 hours, and each being drifts by their own amount. An outside signal from the Earth would hold everyone at exactly 24. So the clock is inside. Later work found the genes that build it."
+    }
+   ],
+   "art": "A touch-me-not plant in a dark cupboard with leaves open, a clock outside the cupboard showing 9 in the morning, and beside it a cave with a small tent far underground.",
+   "context": "This card shows how scientists tested if the daily rhythm comes from the Sun or from inside the living being."
+  },
+  {
+   "concept": "The clock is made by genes and proteins inside almost every cell",
+   "status": "defined",
+   "definition": "A cell clock is a loop in which a gene makes a protein, and the protein then switches that gene off for some hours, so the amount of protein rises and falls about once a day.",
+   "description": "A gene is a stretch of DNA that carries the instructions for building one protein. A protein is a molecule that does a job in a cell. In a cell clock, a clock gene is switched on in the morning. Through the day the cell builds more and more of the clock protein. By night there is so much protein that it switches the gene off. Then the protein slowly breaks down. By morning very little is left, so the gene switches on again. One full round takes about 24 hours. Your liver cells, skin cells and brain cells each run such a loop.",
+   "examples": [
+    "In 1971 Ronald Konopka and Seymour Benzer found fruit flies with a changed gene. Some had a 19-hour day, some a 28-hour day, and some had no rhythm. They named the gene 'period'.",
+    "In 1984 the teams of Jeffrey Hall and Michael Rosbash, and of Michael Young, read out the period gene. The three shared a Nobel Prize in 2017.",
+    "Cyanobacteria, who are among the oldest kinds of life on Earth, keep a 24-hour clock with only three proteins. In 2005 Takao Kondo's team in Japan showed that these three proteins keep time even in a test tube."
+   ],
+   "perspectives": [],
+   "one_view": "The loop of clock genes and proteins has been measured in flies, mice, plants, fungi and human cells, and scientists agree on it. What they still study is how the many clocks talk to each other.",
+   "art": "One cell with a gene in the centre and an arrow loop: gene on, protein piling up, protein switching the gene off, protein fading, with a Sun and Moon marking the halves of the loop.",
+   "context": "This card opens up one cell to show what the body clock is made of."
+  },
+  {
+   "concept": "A master clock in the brain keeps the body's millions of cell clocks together",
+   "status": "defined",
+   "definition": "The master clock is a small cluster of about 20,000 neurons in the brain, called the suprachiasmatic nucleus, that keeps the cell clocks of the body in step.",
+   "description": "A neuron is a nerve cell, a cell who sends signals. With a clock in nearly every cell, something must keep them together, as a conductor keeps a band together. That job belongs to two tiny clusters of neurons deep in the brain. Together they are smaller than a grain of rice. They sit just above the place where the nerves from the two eyes cross. Scientists call them the suprachiasmatic nucleus, or SCN. The SCN sends signals through nerves and through hormones, which are chemical messengers carried in the blood. In 1972 two teams in the United States found that rats with a damaged SCN lost their daily rhythm of drinking, running and sleeping.",
+   "examples": [
+    "In 1990 Martin Ralph's team moved the SCN from hamsters with a 20-hour day into hamsters whose own SCN was gone. The receiving hamsters took up a 20-hour day.",
+    "The liver's clocks also listen to mealtimes. In mice fed only at the wrong hours, the liver clock shifts to follow the food while the brain's clock stays with the light."
+   ],
+   "perspectives": [
+    {
+     "who": "Scientists who study the SCN, since 1972",
+     "explanation": "The SCN is the leader. Without the SCN the body's clocks drift apart and the daily pattern of sleep and activity breaks up."
+    },
+    {
+     "who": "Scientists who study the clocks of the liver, gut and muscles, since about 2000",
+     "explanation": "The body is more like a group of players who listen to each other than a band with one leader. Food, exercise and body temperature also set clocks. The SCN is the member who listens to light."
+    }
+   ],
+   "art": "A side view of a head with a rice-grain-sized dot above the crossing of the eye nerves, and thin lines running from the dot to the liver, heart, gut and skin, each with a tiny clock.",
+   "context": "This card explains how the clocks in all your cells are kept in step."
+  },
+  {
+   "concept": "Morning light resets the clock each day, through a light sensor in the eye that does not make pictures",
+   "status": "defined",
+   "definition": "Setting the clock means that a signal from outside, most of all light, shifts the body clock a little each day so that it stays matched to the real day.",
+   "description": "The human clock runs about 10 minutes slow each day. Left alone, it would be an hour out within a week. So the clock must be reset every day, and light does this. The retina is the layer at the back of the eye that catches light. It holds rods and cones, the cells you see with. It also holds a third kind of light-sensing cell, found only about 25 years ago. These cells are few. They do not help to make pictures. They measure how bright the world is, and they send that news straight to the SCN. They respond most strongly to blue light, the kind that fills the daytime sky. Light in the morning moves the clock earlier. Light late in the evening moves it later.",
+   "examples": [
+    "In 1960 Patricia DeCoursey showed this in flying squirrels kept in the dark. A short flash of light moved their clock earlier or later, or did nothing, depending on the hour when it came.",
+    "In 1991 Russell Foster found that mice with no working rods and cones still set their clocks by light. Few scientists accepted that the eye had a third sensor.",
+    "In 1998 Ignacio Provencio found the light-catching molecule, named melanopsin. In 2002 David Berson showed that the cells holding melanopsin answer to light by themselves.",
+    "Outdoors on a bright day the light is about 1 lakh lux, where lux is the measure of brightness. Under cloud it is still usually above 1,000 lux. A lit room is about 100 to 500 lux. So even a dull day outside gives the clock a far stronger signal than a room does."
+   ],
+   "perspectives": [],
+   "one_view": "That light sets the clock through melanopsin cells in the eye is measured and agreed. Some people who cannot see pictures at all still set their clock by light, because these cells still work.",
+   "art": "A cross-section of an eye with rods and cones in grey and a few highlighted cells sending a dotted line to a small clock in the brain, with blue sky light entering the eye.",
+   "context": "This card explains how a clock that runs slightly slow is corrected every day."
+  },
+  {
+   "concept": "Melatonin is the body's signal for darkness",
+   "status": "defined",
+   "definition": "Melatonin is a hormone made at night by the pineal gland, a pea-sized gland in the middle of the brain. Melatonin tells the cells of the body that it is night.",
+   "description": "How does the rest of the body learn what the SCN knows? One way is a hormone called melatonin. As evening comes, the SCN signals the pineal gland. About two hours before your usual bedtime, the pineal gland starts to release melatonin into the blood. The level stays high through the night and falls by morning. Bright light at night cuts melatonin down within minutes. Here is a surprise. Rats and owls are awake at night, and they also make melatonin at night. So melatonin does not mean 'sleep'. Melatonin means 'dark'. Each kind of animal does with that message what suits their life.",
+   "examples": [
+    "Melatonin was first separated out in 1958 by Aaron Lerner, a skin doctor at Yale University, from the pineal glands of cattle.",
+    "In 1980 Alfred Lewy's team showed that bright light at night lowers melatonin in people. Ordinary room light of that time had seemed too weak to do it.",
+    "In winter, when nights are long, sheep and deer make melatonin for more hours. Their bodies use this to tell the season."
+   ],
+   "perspectives": [],
+   "one_view": "The daily rise and fall of melatonin, and its fall under bright light, have been measured many times. Whether anyone should take melatonin as a medicine is a question for a doctor, and this lesson does not answer it.",
+   "art": "A night-time graph of melatonin rising after sunset and falling at dawn, with a small owl awake and a small child asleep under the same curve.",
+   "context": "This card explains how the news 'it is night' travels from the brain's clock to the whole body."
+  },
+  {
+   "concept": "Two things together decide when you feel sleepy: sleep pressure and the clock",
+   "status": "defined",
+   "definition": "Sleep pressure is the need for sleep that builds up the longer you stay awake and drains away while you sleep.",
+   "description": "The clock is only half of the story. The longer you are awake, the more a substance called adenosine collects in your brain. Adenosine is left over when cells use up their fuel. The more adenosine there is, the sleepier you feel. This is sleep pressure. Sleep clears adenosine away. Through the day your clock sends a stronger and stronger 'stay awake' signal that holds the growing pressure back. Late in the evening the clock's signal drops. Now the pressure wins, and you fall asleep. In 1982 the Swiss scientist Alexander Borbély put the two together and called it the two-process model.",
+   "examples": [
+    "After a night with little sleep, many people feel a little brighter at about 10 in the morning than at 4 in the night. The pressure is higher, but the clock's wake signal has come on.",
+    "Caffeine in tea and coffee fits into the places on neurons where adenosine should fit. The adenosine is still there, but the brain cannot count it, so the person feels less sleepy for some hours.",
+    "A long nap late in the afternoon drains sleep pressure. That is why sleep can be slow to come that night."
+   ],
+   "perspectives": [
+    {
+     "who": "Alexander Borbély, in 1982",
+     "explanation": "Two processes are enough to predict when people fall asleep and wake. One builds with time awake. The other follows the clock."
+    },
+    {
+     "who": "Sleep scientists who have tested the model since",
+     "explanation": "The model works well, but it is a simplification. Adenosine is one sleep substance among several. The two processes also change each other, and a noisy room, a worry or a heavy meal can override both."
+    }
+   ],
+   "art": "A graph with one line climbing through the day and falling at night, labelled sleep pressure, and one wave labelled clock, with the gap between them shaded and widest at bedtime.",
+   "context": "This card explains why you can be very tired and still wide awake, or sleepy at the same hour every night."
+  },
+  {
+   "concept": "People's clocks are set to different hours, and the setting changes through life",
+   "status": "defined",
+   "definition": "A chronotype is the time of day a person's body clock prefers for sleeping and waking.",
+   "description": "Some people wake early and bright. They are often called larks. Others are at their best late in the evening. They are called owls. Most people are in between. The difference comes partly from clock genes, and partly from age and light. Small children tend to be early. In the teenage years the clock moves later, and it moves back in the twenties. In 2004 Till Roenneberg's team in Germany measured this in about 25,000 people. So a teenager who cannot fall asleep at 9 at night is following a clock. An early or late clock is not laziness and not anyone's fault.",
+   "examples": [
+    "In 2017 David Samson's team tracked the sleep of 33 Hadza people in Tanzania, who live by hunting and gathering. Over 20 nights there were only 18 minutes when everyone was asleep at once.",
+    "Some families carry a change in a clock gene that makes them sleepy by 7 in the evening and awake by 3 or 4 in the morning."
+   ],
+   "perspectives": [
+    {
+     "who": "Frederick Snyder in 1966, and David Samson's team in 2017",
+     "explanation": "Mixed clocks may have kept groups safe. If the old wake early and the young stay up late, someone is nearly always awake to notice danger. This is called the sentinel idea. It fits the Hadza result, but it is hard to test for the distant past."
+    },
+    {
+     "who": "School and office timetables in most countries",
+     "explanation": "Timetables treat everyone as an early riser. Some researchers argue that later school starts would suit teenagers' clocks. Others answer that buses, work hours and family routines make this hard to change."
+    }
+   ],
+   "art": "A row of five people of different ages, each with a small clock over the head showing a different natural waking time, and a night camp where one person is always awake by the fire.",
+   "context": "This card explains why people in the same home can feel sleepy at different hours."
+  },
+  {
+   "concept": "When the clock and the day do not match, the body feels it",
+   "status": "defined",
+   "definition": "Jet lag is the tired, out-of-step feeling a person has when their body clock is still set to one time and the day around them runs at another.",
+   "description": "The clock can shift by only about one hour each day. Fly from Chennai to London, and the day there is four and a half or five and a half hours behind. For several days you are hungry at midnight and sleepy at lunch. The same mismatch happens without any flight. Nurses, drivers, security guards, bakers and factory workers often work through the night. Many homes are short of quiet, dark or cool. A street may be noisy until late. A family may share one room. A parent may come home from a shift at 2 in the morning. Sleep is shaped by all of these, and a child or a family is never to blame for them.",
+   "examples": [
+    "Pilots and train drivers in India have rules that fix how many hours they must rest between duties.",
+    "Many people sleep late on holidays and early on school days. Their clock is pulled back and forth each week. Till Roenneberg named this social jet lag in 2006.",
+    "Travelling east is usually harder than travelling west. The human clock runs a little long, so stretching the day comes easier than shortening it."
+   ],
+   "perspectives": [],
+   "one_view": "That the body clock shifts slowly, and that a mismatch brings tiredness, is well measured. How much long-term mismatch harms health is still being studied, and a doctor is the right person to ask about any one person's sleep.",
+   "art": "A child in an aeroplane seat with two clocks above: one marked Chennai showing night, one marked London showing evening, and a small body clock still pointing to Chennai time.",
+   "context": "This card looks at what happens when the body clock says one time and the world says another."
+  },
+  {
+   "concept": "Light at night tells the clock that it is still day. How much screens matter is argued",
+   "status": "debated",
+   "definition": "Light at night is light from lamps and screens that reaches the eyes after sunset.",
+   "description": "For nearly all of history, night meant firelight or dark. Today tube lights, LED bulbs, street lamps and screens shine for hours after sunset. Light in the evening lowers melatonin and moves the clock later. On that, scientists agree. They do not agree on how much a phone or tablet adds. In 2014 Anne-Marie Chang and Charles Czeisler asked 12 adults to read on a light-giving tablet for four hours before bed, for five evenings. Compared with evenings of reading a printed book, the readers took about 10 minutes longer to fall asleep. Their melatonin rose about an hour and a half later.",
+   "examples": [
+    "A phone held near the face gives the eye a few tens of lux. A bright ceiling light can give more.",
+    "In 2021 Chad Jensen's team at Brigham Young University compared phone users with the night-time colour setting on, with it off, and with no phone at all before bed. They found no clear difference in sleep among the three groups."
+   ],
+   "perspectives": [
+    {
+     "who": "Charles Czeisler and other clock scientists at Harvard",
+     "explanation": "Screens give out much blue light, which the clock's sensor catches best. Hours of screen light each evening move the clock later, and across a whole country that adds up to much lost sleep."
+    },
+    {
+     "who": "Researchers who have re-tested the effect, such as Michael Gradisar in Australia",
+     "explanation": "The measured delay from screen light is small, often only a few minutes. What is on the screen may matter more than its light. A game or a chat keeps the mind busy and pushes bedtime later."
+    },
+    {
+     "who": "Researchers who study daytime light, such as Mariana Figueiro in the United States",
+     "explanation": "The bigger change in modern life may be dim days, not bright nights. A person who gets strong daylight in the morning is less affected by light in the evening."
+    }
+   ],
+   "art": "A split picture: on one side a family around an oil lamp long ago, on the other a room with a tube light, a television and a phone, each with a small melatonin gauge.",
+   "context": "This card gives the evidence and the argument about lamps and screens after sunset."
+  },
+  {
+   "concept": "Light at night also misleads turtles, birds, insects and trees",
+   "status": "defined",
+   "definition": "Light pollution is light from lamps that spills into places and hours that used to be dark.",
+   "description": "People are not the only beings who read light. Olive ridley sea turtles nest on the coasts of Odisha and Tamil Nadu. The hatchlings come out of the sand at night. They head for the brightest part of their view, which for millions of years was the sea shining under the Moon and stars. Now street lamps behind the beach are brighter, and many hatchlings crawl the wrong way. In Chennai, volunteers of the Students' Sea Turtle Conservation Network have walked the beaches at night since 1988 to help them reach the water. Birds who migrate at night are drawn off course by lit towers. Moths circle lamps until they are worn out.",
+   "examples": [
+    "Trees beside street lamps often keep their leaves longer into the cool season and open buds earlier than trees of the same kind in the dark.",
+    "Some cities and beach towns now switch to dim, amber, downward-pointing lamps in the nesting and migrating seasons.",
+    "In India the village of Hanle in Ladakh became the centre of the country's first dark sky reserve in 2022, where lights are kept low so that the night sky and the night animals are left alone."
+   ],
+   "perspectives": [
+    {
+     "who": "City planners and people who walk home at night",
+     "explanation": "Street lighting helps people see the road and feel safer after dark. Many women's groups in Indian cities have asked for more and better street lights."
+    },
+    {
+     "who": "Ecologists who study light pollution, such as Travis Longcore and Catherine Rich",
+     "explanation": "Light where nobody needs it harms night-living animals and wastes electricity. Lamps that point down, are no brighter than needed, and dim late at night serve both people and other beings."
+    }
+   ],
+   "art": "A night beach with tiny turtle hatchlings, some heading to a moonlit sea and some turning towards a row of street lamps, with a volunteer holding a red-covered torch.",
+   "context": "This card shows that the lamps people use at night change the lives of other living beings too."
+  },
+  {
+   "concept": "A new memory lasts better if sleep follows the learning",
+   "status": "defined",
+   "definition": "Memory consolidation is the slow change that turns a fresh, easily lost memory into one that lasts.",
+   "description": "So far the lesson has asked when we sleep. Now it asks what sleep does. One answer is about memory. In 1924 John Jenkins and Karl Dallenbach at Cornell University asked two students to learn lists of made-up syllables such as 'zof' and 'kib'. The students were tested 1, 2, 4 or 8 hours later. Sometimes they slept in those hours. Sometimes they stayed awake. After 8 hours awake they remembered about one syllable in ten. After 8 hours asleep they remembered about five in ten. The same people learned the same kind of list. The only change was sleep. Many later studies with many more people have found the same direction.",
+   "examples": [
+    "Word pairs learned in the evening are usually remembered better the next morning than pairs learned in the morning and tested that evening.",
+    "A short daytime nap after learning has also been found to help, in children and in grown-ups."
+   ],
+   "perspectives": [
+    {
+     "who": "Jenkins and Dallenbach, in 1924",
+     "explanation": "They did not think sleep does anything active. In their view, a waking day brings new things that push the old out, and sleep simply protects the memory from that crowding."
+    },
+    {
+     "who": "Jan Born, Susanne Diekelmann and other sleep scientists, since the 1990s",
+     "explanation": "Sleep does more than protect. The sleeping brain works on the memory and makes it stronger. Their evidence is in the next card."
+    }
+   ],
+   "art": "Two rows of ten syllable cards: after a day awake only one card is still bright, after a night asleep five are bright, with a Sun over the first row and a Moon over the second.",
+   "context": "This card moves from the clock to the question of what sleep is for, starting with memory."
+  },
+  {
+   "concept": "During deep sleep the brain runs the day's patterns again",
+   "status": "defined",
+   "definition": "Replay is the firing again, during sleep, of the same neurons in the same order as during something the animal did while awake.",
+   "description": "How could a sleeping brain work on a memory? In 1994 Matthew Wilson and Bruce McNaughton recorded neurons in the brains of rats. The neurons were in the hippocampus, a curved part deep in the brain that is needed for making new memories of places and events. As a rat ran a track, some neurons fired at one spot and others at the next, in a set order. Later the rat slept. In deep sleep, the same neurons fired again in the same order, many times faster. This is called replay. In deep sleep, slow waves of activity sweep across the brain about once a second. Replay rides on these waves, and the pattern is passed to the outer brain, where long-lasting memories are kept.",
+   "examples": [
+    "In 2007 Björn Rasch's team in Germany let people learn the places of picture cards while smelling roses. When the rose smell came back during their deep sleep, they remembered about 97 cards in 100 the next day. Without the smell in sleep they remembered about 86.",
+    "People who learn a new route in a video game show the same hippocampus areas active in deep sleep that night."
+   ],
+   "perspectives": [],
+   "one_view": "Replay has been recorded many times in rats and mice, and signs of it are seen in people. What replay is for is still argued, and the next card gives the views.",
+   "art": "A rat on a curved track with three numbered spots lighting three neurons in turn, and below it the same rat asleep with the three neurons flashing in the same order, squeezed close together.",
+   "context": "This card shows what scientists saw when they listened to neurons in a sleeping brain."
+  },
+  {
+   "concept": "What is sleep doing to memories? Three views",
+   "status": "debated",
+   "definition": "Scientists agree that sleep helps memory. They hold different views on how.",
+   "description": "The findings so far fit more than one explanation. One view says that replay moves a memory from the hippocampus to the outer brain and strengthens the links there. A second view says nearly the opposite. Through a waking day, learning strengthens a huge number of links between neurons. Strong links cost energy and space. In sleep the brain turns all the links down a little. The weak ones fade, and the important ones stand out. A third view says that sleep's help for memory is real but modest, and that sleep exists mainly for other reasons. Each view has experiments behind it, and they may all be partly right.",
+   "examples": [
+    "In 2017 two teams looked at the links between neurons in mice with powerful microscopes. Most links were smaller after sleep than after waking, by nearly a fifth, while the largest links stayed the same.",
+    "People often wake with a problem solved or a tune untangled, which both the first and second view can explain."
+   ],
+   "perspectives": [
+    {
+     "who": "Jan Born and Susanne Diekelmann, in Germany",
+     "explanation": "Sleep actively strengthens chosen memories by replaying them. Bringing back a smell or a sound from the learning during deep sleep improves the memory, which protection alone cannot explain."
+    },
+    {
+     "who": "Giulio Tononi and Chiara Cirelli, at the University of Wisconsin, since 2003",
+     "explanation": "Sleep is the price a brain pays for learning. Waking strengthens links, and sleep scales them back down so the brain has room to learn again tomorrow."
+    },
+    {
+     "who": "Jerome Siegel, at the University of California, Los Angeles",
+     "explanation": "Animals differ hugely in how much they sleep, and the amount does not match how much they learn. So memory cannot be the main reason for sleep. Sleep may mainly save energy and keep an animal still and safe at the hours that suit them least."
+    }
+   ],
+   "art": "Three small panels: an arrow carrying a memory from the inner brain to the outer brain, a set of thick and thin lines all being dimmed with the thick ones still visible, and a sleeping bat and a sleeping elephant with very different sleep hours.",
+   "context": "This card sets out what scientists think sleep does to memories, and where they disagree."
+  },
+  {
+   "concept": "Skills also improve in sleep, in people and in songbirds",
+   "status": "defined",
+   "definition": "A skill memory is a memory of how to do something, such as tying a knot or playing a tune.",
+   "description": "The syllable lists were memories of facts. Skills also change overnight. In 2002 Matthew Walker's team at Harvard taught people to tap a short pattern of keys as fast as they could. Tested later the same day, with no more practice, they were no faster. Tested after a night of sleep, they were about 20 in 100 faster, with fewer mistakes. Young male zebra finches learn their song by listening to an adult. In 2000 Amish Dave and Daniel Margoliash at the University of Chicago recorded neurons in sleeping zebra finches. The neurons fired in the pattern of the bird's own song, though the bird made no sound.",
+   "examples": [
+    "A child learning to cycle or to play a new phrase on the mridangam often finds it comes more easily the next morning than at the end of the practice.",
+    "Honeybees who learn a scent hold the memory better if the scent is given again during their deep rest at night. Hanna Zwaka's team in Berlin reported this in 2015."
+   ],
+   "perspectives": [],
+   "one_view": "Overnight gains in simple finger and movement skills have been measured many times. How large the gain is depends on the task, and for some skills later studies found smaller gains than the first ones.",
+   "art": "A hand tapping a four-key pattern with a stopwatch reading slower in the evening and faster the next morning, and a sleeping zebra finch with a small line of musical marks inside the head.",
+   "context": "This card adds that practice done by day is finished by night, in more animals than people."
+  },
+  {
+   "concept": "Who sleeps? Science has no single agreed definition of sleep",
+   "status": "idea",
+   "definition": "Scientists use a working description of sleep: a state of stillness that comes at a regular time, that is easily reversed, in which the being responds less, and that must be made up if it is lost.",
+   "description": "People once thought only animals with large brains sleep. By the working description above, fruit flies sleep, as two teams showed in 2000. Honeybees sleep, and bees kept from sleep give less exact dances to guide their sisters to flowers. In 2017 three students at the California Institute of Technology showed that the upside-down jellyfish Cassiopea rests at night, responds slowly, and rests more after a disturbed night. This jellyfish has nerves in a net and no brain in a head. Plants fold their leaves at night. Whether that should be called sleep, nobody has settled. Science has no final definition of sleep and no agreed answer to why sleep began.",
+   "examples": [
+    "Octopuses pass through a quiet sleep and an active sleep in which their skin flashes with changing colours. Sidarta Ribeiro's team in Brazil described this in 2021.",
+    "Some migrating birds and some seals can sleep with one half of the brain at a time, which the lesson on sleep and dreams describes."
+   ],
+   "perspectives": [
+    {
+     "who": "Scientists who study sleep by brain waves, since Hans Berger first recorded human brain waves in the 1920s",
+     "explanation": "Sleep is a set of brain wave patterns. By this measure only animals with brains like ours, mainly mammals and birds, can be said to sleep."
+    },
+    {
+     "who": "Scientists who study sleep by behaviour, such as Irene Tobler in Switzerland",
+     "explanation": "Sleep is something a whole being does. If a cockroach or a jellyfish goes still at a set time, responds less and makes up for lost rest, that is sleep. By this measure sleep is hundreds of millions of years old, and older than brains."
+    },
+    {
+     "who": "Plant scientists such as Monica Gagliano and Stefano Mancuso",
+     "explanation": "Plants sense, signal and change their behaviour by day and night. They ask why the word sleep should stop at animals. Many other plant scientists reply that the same word hides real differences."
+    }
+   ],
+   "art": "A night scene with a sleeping child, a still honeybee with drooped antennae, an upside-down jellyfish pulsing slowly, and a rain tree with folded leaves, each marked with a small question mark.",
+   "context": "This card asks how far sleep reaches among living beings, and admits that the word has no settled edge."
+  },
+  {
+   "concept": "Old Indian thinkers asked what a person is in deep sleep",
+   "status": "idea",
+   "definition": "Deep dreamless sleep is sleep in which a person, on waking, reports no dream, no thought and no sense of time passing.",
+   "description": "Science can record the slow waves of deep sleep. It cannot yet say what, if anything, deep sleep is like from the inside. Indian thinkers took this question up long ago. The Mandukya Upanishad, in verses 3 to 7, names three states that everyone passes through: waking, dreaming and deep sleep. It then speaks of a fourth, called turiya, which is the awareness that is present through all three. The argument runs like this. After deep sleep you say 'I slept well and knew nothing'. Someone must have been there, the sages said, to report it. Others in India disagreed, and the question is still open in science today.",
+   "examples": [
+    "In the Chandogya Upanishad, chapter 8, sections 7 to 12, the student Indra objects that a person in deep sleep does not even know 'this is me', and asks the teacher Prajapati to take the question further.",
+    "The Charaka Samhita, Sutrasthana, chapter 21, says that happiness and sorrow, strength and weakness, and knowing and not knowing all depend on sleep."
+   ],
+   "perspectives": [
+    {
+     "who": "Advaita Vedanta, following the Mandukya Upanishad and its commentator Gaudapada, about the 6th century CE",
+     "explanation": "Awareness does not go out in deep sleep. Only the objects of awareness, such as sights, thoughts and the sense of 'me', are absent."
+    },
+    {
+     "who": "The Nyaya school of Indian philosophy",
+     "explanation": "In deep sleep there is no awareness at all. On waking, a person works out that they slept well from how rested the body feels."
+    },
+    {
+     "who": "Many brain scientists today, such as Giulio Tononi",
+     "explanation": "In the deepest sleep the parts of the brain stop exchanging signals in the rich way they do when awake, and experience fades or stops. People woken from deep sleep sometimes still report a faint experience, so even this is not settled."
+    }
+   ],
+   "art": "Three small pictures of the same person: awake with open eyes, dreaming with a thought-cloud, and in deep sleep with no cloud, with one soft ring drawn around all three.",
+   "context": "This card shows where the science of sleep runs out, and how Indian thinkers reasoned about the same puzzle."
+  },
+  {
+   "concept": "Engineers and planners now build with the body clock in mind",
+   "status": "defined",
+   "definition": "Clock-aware design means planning lights, timetables and tools so that they work with the body clock.",
+   "description": "Knowing how the clock works has changed how things are made. The International Space Station circles the Earth about 16 times each day, so the crew see about 16 sunrises. Since 2016 the station has had LED lamps that are bright and bluish for the working hours and dim and reddish before sleep. Some hospitals now dim the lights at night in rooms for newborn babies. Railway and airline timetables are written around rules for rest. Phones have a setting that makes the screen dimmer and more orange in the evening, though tests so far have not shown clearly that this improves sleep.",
+   "examples": [
+    "Turtle-friendly lamps on nesting beaches give dim, long-wave amber light and point down.",
+    "Doctors study if some medicines work better at a certain hour of the day. Deciding this for any person is a doctor's job.",
+    "Farmers use the clocks of plants. Lamps lit for a few hours at night in chrysanthemum fields, as growers in Tamil Nadu and Karnataka do, delay flowering until the market wants the flowers."
+   ],
+   "perspectives": [],
+   "one_view": "These are uses of agreed findings. Where a use is not yet proven, as with the evening colour setting on phones, the card says so.",
+   "art": "A cutaway of a space station cabin with a blue-white lamp marked 'work' and a dim orange lamp marked 'before sleep', and through the window the Sun rising over the Earth's edge.",
+   "context": "This card shows where the science of body clocks is used in the world."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Days on Earth used to be shorter, and living clocks have had to keep up.",
+   "evidence": "The Moon's pull slows the Earth's turning very gradually. In 1963 John Wells counted fine daily growth lines in fossil corals about 40 crore years old. He found about 400 daily lines in each yearly band, so a day then lasted about 22 hours."
+  },
+  {
+   "text": "Children of about 6 to 12 years usually need more sleep than grown-ups.",
+   "evidence": "In 2016 a panel of the American Academy of Sleep Medicine went through hundreds of studies and gave 9 to 12 hours in 24 as the usual range for this age, against 7 or more for adults. People differ within the range, and a doctor is the person to ask about any one child."
+  },
+  {
+   "text": "An animal's clock can loosen when the Sun gives no daily signal.",
+   "evidence": "In 2010 Andrew Loudon's team reported that reindeer in the far north of Norway show almost no daily rhythm of melatonin in the months of unbroken summer light or winter dark. The rhythm returns in spring and autumn."
+  },
+  {
+   "text": "The body clock can be shifted by a timetable only a little.",
+   "evidence": "In 1938 Nathaniel Kleitman and his student Bruce Richardson lived for 32 days in Mammoth Cave in the United States and tried to live a 28-hour day. Richardson's body temperature rhythm partly followed. Kleitman's stayed close to 24 hours."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Before electric light, people naturally slept in two parts, with a waking hour or two in the middle of the night.",
+   "who": "The historian Roger Ekirch, in a paper of 2001 and a book of 2005",
+   "for": "Ekirch found hundreds of mentions of a 'first sleep' and a 'second sleep' in European diaries, court records and stories from before about 1800. In a 1992 experiment by Thomas Wehr, people kept in 14 hours of darkness each night drifted into two blocks of sleep.",
+   "against": "In 2015 Jerome Siegel's team measured sleep in three groups who live without electricity: the Hadza of Tanzania, the San of Namibia and the Tsimane of Bolivia. They slept in one block of about 6 to 7 hours. Two-part sleep may belong to long winter nights far from the equator.",
+   "status": "debated",
+   "context": "A historian and a group of sleep scientists disagree about how people slept before lamps. It shows that 'natural sleep' may not be one thing."
+  },
+  {
+   "claim": "During sleep, fluid washes waste out of the brain much faster than during waking.",
+   "who": "Maiken Nedergaard's team at the University of Rochester, in 2013",
+   "for": "In sleeping mice, a dye put into the fluid around the brain spread between the brain cells much faster than in waking mice. The spaces between cells grew wider in sleep.",
+   "against": "In 2024 Nicholas Franks's team at Imperial College London measured the clearing of dye in a different way. They found that mice cleared less during sleep, not more. The two teams disagree about what each method measures.",
+   "status": "debated",
+   "context": "A well-known finding about sleep was challenged eleven years later. It is here to show that a result in science stays open to testing."
+  },
+  {
+   "claim": "Dream sleep, the stage with fast eye movements, is needed for memory.",
+   "who": "Many sleep scientists since the 1970s, with doubts raised by Robert Vertes and Jerome Siegel",
+   "for": "After learning, people and rats often spend more time in this stage. Waking people each time they enter this stage has harmed some kinds of learning in some studies.",
+   "against": "Some medicines remove nearly all of this stage for months, and the people taking them do not lose the ability to learn. A few people with injuries that ended this stage have gone on to study and work.",
+   "status": "debated",
+   "context": "Scientists agree that sleep as a whole helps memory. They disagree about which stage of sleep does what."
+  },
+  {
+   "claim": "All living rhythms are driven by faint outside signals from the turning Earth, and no being has a clock inside.",
+   "who": "Frank Brown, an American biologist, from the 1950s to the 1970s",
+   "for": "Brown recorded daily and tidal rhythms in oysters, crabs and potatoes kept in sealed rooms, and argued that something from outside still reached them.",
+   "against": "Rhythms in constant conditions drift away from exactly 24 hours, each being by their own amount. Changing one gene changes the length of a fly's day. Three clock proteins keep time in a test tube.",
+   "status": "rejected",
+   "context": "This older view lost the argument, and the reasons it lost are the same experiments this lesson teaches."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "If your body clock runs at about 24 hours and 10 minutes, and the Sun pulls it back every morning, is the clock yours, the Earth's, or both?",
+   "kind": "deep",
+   "hint": "Think about what would be left of the clock's timing if a person lived far from any sunrise for a year."
+  },
+  {
+   "q": "A touch-me-not plant in a dark cupboard opens their leaves at the hour of a sunrise they cannot sense. What would you need to find out before saying the plant 'knows' the time?",
+   "kind": "deep",
+   "hint": "List what a clock does, and what knowing adds to that, if anything."
+  },
+  {
+   "q": "Your brain replays the day while you sleep, and you know nothing of it. Who is doing the learning?",
+   "kind": "deep",
+   "hint": "Ask which parts of 'you' are busy at night, and which part is the one that says 'I'."
+  },
+  {
+   "q": "A street lamp makes a walk home safer for a person and sends a turtle hatchling the wrong way. How should a town decide how much light to use?",
+   "kind": "big",
+   "hint": "Think about who is affected, who is asked, and what kinds of lamp might serve more than one of them."
+  },
+  {
+   "q": "A jellyfish goes still at night and a rain tree folds their leaves. Where would you draw the edge of the word 'sleep', and what is your reason?",
+   "kind": "deep",
+   "hint": "Try the four-part working description from the lesson on each being, and see which part is hardest to check."
+  },
+  {
+   "q": "Schools start at one time for everyone, but body clocks are set to different hours. Is a single timetable fair?",
+   "kind": "big",
+   "hint": "Think about who gains and who loses from one start time, and from several."
+  },
+  {
+   "q": "After deep sleep you say 'I knew nothing'. Is that a memory of knowing nothing, or a guess made after waking?",
+   "kind": "deep",
+   "hint": "The Advaita and Nyaya thinkers answered differently. Think about what evidence each could point to."
+  },
+  {
+   "q": "Many people work through the night so that hospitals, trains and bakeries can run. What do the rest of us owe to them?",
+   "kind": "big",
+   "hint": "Think about what a night worker's clock goes through, and what a town could change."
+  },
+  {
+   "q": "If sleep is dangerous for an animal who could be caught while still, why has almost no animal given it up?",
+   "kind": "deep",
+   "hint": "Think about what must be worth that risk, and how you could test each idea."
+  }
+ ],
+ "story": {
+  "title": "The Brightest Side of the Beach",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set on a beach in Chennai, Tamil Nadu. Nilofer, Arul, Shanthi and Kala are imagined. What is real: olive ridley turtles nest on this coast, hatchlings head for the brightest part of their view, street lamps mislead them, and volunteers of the Students' Sea Turtle Conservation Network have walked Chennai's beaches at night since 1988. The dip in alertness in the last hours of the night is real. What a hatchling experiences is not known to anyone.",
+  "text": [
+   "At half past one in the night, Nilofer was more awake than she had ever been. She was nine, and she had never been outdoors at this hour. The sand of Besant Nagar beach was cool under her feet. Her cousin Arul, who was eleven, yawned beside her.",
+   "Shanthi akka led the turtle walk. She carried a torch with red plastic tied over the glass. 'Red light bothers the turtles least,' she said. 'Tonight a nest in our hatchery is due. When the hatchlings come up, we carry them near the water and let them walk the last part.'",
+   "They walked for an hour. By half past two Nilofer's legs were heavy. By three her eyes kept closing while she walked. 'I was fine at one o'clock,' she said. 'Why am I worse now? I have only been awake two more hours.'",
+   "'Because your body knows what time it is,' said Shanthi akka. 'It is not only counting how long you have been up. It also follows a clock, and the clock says this is the deepest part of the night. Your body temperature is close to its lowest now. Mine too. I have done this walk for six years, and three o'clock is still the hardest.'",
+   "Near the fishing hamlet a woman was already up, sorting nets by a small lamp. 'This is Kala akka,' said Shanthi akka. 'The boats go out at four.'",
+   "'Do you not get sleepy?' Arul asked her.",
+   "Kala laughed. 'I have woken at three since I was fifteen. My body is hungry at three now. On festival days when I can sleep late, I still wake at three and lie there looking at the roof. The body learns its hours and does not let go easily.'",
+   "At the hatchery, a square of sand fenced with netting, the ground was moving. Small dark heads pushed up through the sand, and then flippers. Nilofer forgot her legs. The volunteers counted ninety-four hatchlings into two baskets and carried them down the beach.",
+   "'Put them here,' said Shanthi akka, some way from the water. 'They must walk to the sea themselves.'",
+   "The hatchlings were set down. Most of them turned at once and began to row across the sand towards the waves. But seven turned the other way. They were heading up the beach, towards the road.",
+   "'They are going wrong!' said Arul.",
+   "'They are doing exactly what works,' said Shanthi akka. 'A hatchling heads for the brightest part of what they can see. For millions of years that was the sea, shining under the Moon and stars. The land behind was dark. Tonight the brightest thing is that.' She pointed. Above the road stood a tall lamp, white and hard.",
+   "Nilofer stared at the lamp, and then at the seven small turtles. 'The lamp is giving them a wrong message,' she said slowly. 'It is saying, the sea is here.'",
+   "'Yes,' said Shanthi akka. She and another volunteer stood in a line with a cloth held between them to shade the lamp. One by one the seven hatchlings slowed, turned, and went down to the water after the others.",
+   "Nilofer was quiet for a while. Then she said, 'At home I read on Amma's phone in bed. And then I cannot sleep. Is that the same? The phone is telling my eyes it is still daytime?'",
+   "'Something like that,' said Shanthi akka. 'Scientists argue about how much a small screen does. But your eyes have cells whose only work is to tell your clock how bright the world is. They cannot tell a lamp from a morning.'",
+   "'So the turtle is not being foolish,' said Nilofer. 'And I am not being naughty. We are both reading the light.'",
+   "'And Kala akka reads the alarm of her own body,' said Arul, 'which reads the boats.'",
+   "The first grey was showing over the water. The last hatchling reached the wet sand. A wave lifted them and they were gone. Nilofer felt, to her surprise, a little less sleepy than at three. Nothing had changed except the sky.",
+   "'Akka,' she said, 'the hatchlings follow the light, and so do I. Who decided that light should be the message?'",
+   "Shanthi akka looked at the sky getting paler. 'Nobody I know of,' she said. 'What do you think?'"
+  ],
+  "epiphany": "A lamp misleads a turtle and a screen may delay a child for the same reason: living bodies take light as news about the turning Earth. A being who reads the light is not making a mistake. The world around the being has changed what the light means.",
+  "ask": [
+   "Nilofer felt more awake as the sky grew pale, though she had been up even longer. What could explain that?",
+   "The seven hatchlings went towards the lamp. Were they wrong? What would you call what happened?",
+   "Kala wakes at three even on days when she could sleep. What does that tell you about where her timing comes from?",
+   "Who do you think 'decided' that light should be the message for living clocks?"
+  ],
+  "art": [
+   "A night beach with a small group walking behind a woman holding a red-covered torch, city lights along the road behind them.",
+   "A fenced square of sand with tiny turtle heads and flippers pushing up, and a girl crouching to look.",
+   "Seven hatchlings turning towards a tall white street lamp while the rest head for the moonlit waves, and two volunteers holding up a cloth as a shade.",
+   "The first grey light over the sea, one last hatchling at the edge of a wave, and a girl watching with her hand shading her eyes."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time people thought plants and animals simply react to the Sun. It fitted what they saw: leaves open in light and close in the dark. In 1729 Jean-Jacques de Mairan put a touch-me-not plant in a dark cupboard, and the leaves still opened by day. He left the puzzle to others. In 1938 Nathaniel Kleitman and Bruce Richardson lived for 32 days in Mammoth Cave, and found that a body resists a 28-hour day. In 1960 Patricia DeCoursey showed, with flying squirrels in the dark, that a flash of light shifts the clock by an amount that depends on the hour. In the 1960s Jürgen Aschoff built an underground room in Germany where volunteers lived for weeks without clocks, and their days ran a little long. Many biologists still doubted that a habit as complicated as a daily rhythm could rest on single genes. In 1971 Ronald Konopka and Seymour Benzer found fruit flies whose day was 19 or 28 hours long because of a change in one gene. In 1984 the gene was read out, and by the 1990s the loop of gene and protein was understood.",
+  "who": "Jean-Jacques de Mairan, Nathaniel Kleitman, Bruce Richardson, Patricia DeCoursey, Jürgen Aschoff, Ronald Konopka, Seymour Benzer, Jeffrey Hall, Michael Rosbash, Michael Young",
+  "when": "1729 to the 1990s",
+  "wrong_idea": "Living beings have no timing of their own and only react to light and dark. It was believable because rhythms and sunlight always came together, until someone separated them with a dark cupboard."
+ },
+ "roots": {
+  "context": "We have been learning how a clock in your cells follows the turning Earth, and what your brain does while you sleep. Now we ask what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Day Curve Test, the same hand made a different number of dots at different hours, and your sleepiness rose and fell. Nobody told your body the time. Clocks in your cells kept it, and daylight set them. Those clocks run close to 24 hours because the Earth takes 24 hours to turn. So the turning of the planet is copied inside your body.",
+   "habit": "We speak of 'the time' as something out there on a wall clock, and of 'my body' as a separate thing that stays the same all day. The label 'my body' hides that its hours were shaped by the planet's spin.",
+   "evidence": "Your own chart: for most children the dot count and the sleepiness score change with the hour in a pattern that repeats over three days. If your counts stayed level, your sleepiness scores usually still rose and fell. That is the same clock that kept a touch-me-not plant opening in a dark cupboard and Michel Siffre's days going in a cave."
+  },
+  "three": {
+   "who_am_i": "You are a being with a day built in. Your temperature, your hunger and your sleepiness follow a rhythm you did not choose and cannot see. When you ask who you are, part of the answer is a pattern that began long before you were born.",
+   "what_is_life": "Life keeps time. A cyanobacterium, a touch-me-not, a honeybee and you all carry a clock of about 24 hours, built in different ways. Living beings do not only sit on the Earth. Each one has taken the Earth's turning into their own working.",
+   "what_is_this_world": "The world is not a stage on which separate living things stand. A spinning planet, a star's light and the chemistry in a cell make one working whole. The same morning light sets the clock of a child in Kochi, a tamarind tree and a crow."
+  },
+  "thread": "A clock gene switches on and off about once in 24 hours because, for billions of years, that was the length of the day. Take away the turning Earth and there is no reason for that number. So the planet's motion and the chemistry of your cells explain each other. Consciousness is the ground from which the planet, the light and the living clock all arise, and in a body that keeps time with the sky that ground is meeting itself. Many scientists do not take this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Mandukya Upanishad, verses 3 to 7",
+    "teaching": "A person passes through waking, dreaming and deep sleep. The Upanishad says there is a fourth, called turiya, which is not a state among the three. It is the awareness in which the three come and go.",
+    "link": "Science can record the brain in each of the three states and cannot yet say what remains in deep sleep. The Upanishad's reasoning starts from the same daily fact that this lesson measures: one being passes through very different states every 24 hours."
+   },
+   {
+    "source": "Brihadaranyaka Upanishad, chapter 4, section 3",
+    "teaching": "The sage Yajnavalkya tells King Janaka that a person moves between waking and dream as a large fish swims between the two banks of a river, touching each and belonging to neither.",
+    "link": "The lesson found that the body crosses between waking and sleep on a timetable set by a clock and by light. Yajnavalkya asks who the one crossing is. The science describes the crossing and leaves that question open."
+   },
+   {
+    "source": "The Greek thinker Heraclitus, about 500 BCE, as quoted by Marcus Aurelius in his Meditations, book 6, section 42",
+    "teaching": "Even those who are asleep are workers, and share in the work of what goes on in the world.",
+    "link": "This was said long before anyone recorded a neuron. The lesson shows one plain sense in which it holds: a sleeping brain replays the day and settles its memories."
+   }
+  ],
+  "science": [
+   {
+    "text": "Clock genes of about 24 hours are found across animals, plants, fungi and cyanobacteria, and each matches the length of the Earth's day.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether any awareness continues through deep dreamless sleep is not known. People woken from deep sleep sometimes report a faint experience and sometimes nothing.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalism, the view of most brain scientists",
+   "view": "A body clock is chemistry that was kept by evolution because it helped living beings survive. It copies the day in the way a footprint copies a foot, and nothing more is being said by it. In deep sleep, awareness simply stops for a while because the brain's parts stop exchanging signals, and it starts again on waking."
+  },
+  "practice": {
+   "title": "First light",
+   "mins": 3,
+   "say": "Tomorrow, soon after you wake, go to a window or a doorway where you can see the sky. Do not look at the Sun. Stand or sit for two minutes. Notice the colour of the light and how it feels on your face. Notice how awake or sleepy your body is. Say quietly: this light is setting my clock, and the crow's, and the tree's.",
+   "kid": "Tomorrow morning, stand at a window and look at the sky, but never at the Sun. Stay for two minutes. Notice the light on your face. Notice how awake you feel. The same light is setting the clock of every crow and tree you can see."
+  },
+  "ask": [
+   "If a clock in your cells follows the Earth, where does the Earth end and where do you begin?",
+   "Your brain worked on your memories last night without asking you. What else might you be doing that you do not know about?",
+   "In deep sleep there is no 'me' that you remember. Were you there?"
+  ],
+  "art": "A child at a window at dawn with a faint clock dial drawn over the chest, a crow on the sill and a tree outside, all touched by the same band of early light."
+ },
+ "open_questions": [
+  {
+   "q": "Why did sleep begin at all?",
+   "why_open": "A still animal can be caught and cannot feed. Scientists have proposed saving energy, repairing cells, clearing waste and settling memories. No one reason explains the huge differences in how long different animals sleep."
+  },
+  {
+   "q": "Does any experience continue in deep dreamless sleep?",
+   "why_open": "Brain recordings show what the neurons do, but not what it is like, if it is like anything. Reports from people woken in deep sleep are mixed. Science has no way yet to measure experience directly."
+  },
+  {
+   "q": "How do the clocks in different organs keep in step, and what happens when they do not?",
+   "why_open": "The brain's clock follows light, and the liver's clock also follows food. Scientists are still working out how the clocks signal each other, and how much a long mismatch matters for health."
+  },
+  {
+   "q": "How much does light from a phone or tablet really change sleep?",
+   "why_open": "Laboratory studies find delays from about a few minutes to about ten minutes. Studies in homes are hard to run, because what people do on the screen and when they choose to stop also change."
+  },
+  {
+   "q": "Do plants sleep?",
+   "why_open": "Many plants fold leaves and slow their work at night under the control of clock genes. Scientists do not agree on a definition of sleep that would settle if this counts."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids philosophy and writer rules: oneness, consciousness as the ground, minds not only human, say where science runs out"
+  ],
+  "science": [
+   "de Mairan, J.-J. (1729). Observation botanique. Histoire de l'Académie Royale des Sciences.",
+   "Konopka, R. J. and Benzer, S. (1971). Clock mutants of Drosophila melanogaster. Proceedings of the National Academy of Sciences.",
+   "Czeisler, C. A. and others (1999). Stability, precision, and near-24-hour period of the human circadian pacemaker. Science.",
+   "DeCoursey, P. J. (1960). Daily light sensitivity rhythm in a rodent. Science.",
+   "Berson, D. M., Dunn, F. A. and Takao, M. (2002). Phototransduction by retinal ganglion cells that set the circadian clock. Science.",
+   "Borbély, A. A. (1982). A two process model of sleep regulation. Human Neurobiology.",
+   "Chang, A.-M. and others (2014). Evening use of light-emitting eReaders negatively affects sleep. Proceedings of the National Academy of Sciences.",
+   "Samson, D. R. and others (2017). Chronotype variation drives night-time sentinel-like behaviour in hunter-gatherers. Proceedings of the Royal Society B.",
+   "Jenkins, J. G. and Dallenbach, K. M. (1924). Obliviscence during sleep and waking. American Journal of Psychology.",
+   "Wilson, M. A. and McNaughton, B. L. (1994). Reactivation of hippocampal ensemble memories during sleep. Science.",
+   "Rasch, B. and others (2007). Odor cues during slow-wave sleep prompt declarative memory consolidation. Science.",
+   "Tononi, G. and Cirelli, C. (2003). Sleep and synaptic homeostasis: a hypothesis. Brain Research Bulletin.",
+   "Walker, M. P. and others (2002). Practice with sleep makes perfect. Neuron.",
+   "Dave, A. S. and Margoliash, D. (2000). Song replay during sleep and computational rules for sensorimotor vocal learning. Science.",
+   "Nath, R. D. and others (2017). The jellyfish Cassiopea exhibits a sleep-like state. Current Biology.",
+   "Xie, L. and others (2013). Sleep drives metabolite clearance from the adult brain. Science. And Miao, A. and others (2024). Brain clearance is reduced during sleep and anesthesia. Nature Neuroscience.",
+   "Yetish, G. and others (2015). Natural sleep and its seasonal variations in three pre-industrial societies. Current Biology.",
+   "Paruthi, S. and others (2016). Recommended amount of sleep for pediatric populations. Journal of Clinical Sleep Medicine.",
+   "Mandukya Upanishad, verses 3 to 7. Brihadaranyaka Upanishad 4.3. Chandogya Upanishad 8.7 to 8.12. Charaka Samhita, Sutrasthana 21."
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The routine parts (terms, quiz, worksheets, experiments, games and the rest) are to be written from these cards. No card gives treatment advice. Melatonin as a medicine and medicine timing are explicitly left to doctors. The cards on mismatch, chronotype and light at night say plainly that no child or family is to blame for how they sleep. The lesson 'Sleep and dreams' (Class 4) covers sleep stages, dreams and half-brain sleep, so this lesson points to it once and does not repeat it.",
+  "main_investigation": "The Day Curve Test. For three days, at four fixed times (soon after waking, about midday, late afternoon, just before bed), the child and a grown-up each do the same 20-second task: make as many pencil dots as possible in a row of drawn circles, one dot in each circle. They also mark a sleepiness score from 1 to 5. One practice day comes first, so that getting better with practice does not hide the pattern. The child predicts the best and worst hour beforehand and plots both curves. It is framed as measuring the clock, never the child. Backup: if the dot counts show no pattern, use the sleepiness scores, which usually show one. No pattern at all is also a result to discuss.",
+  "verify": [
+   "Day Curve Test: that dot-tapping counts in children show a visible time-of-day pattern after one practice day. The effect may be small, so the write-up must say 'usually' and use the sleepiness score as backup.",
+   "Body temperature low at about 4 to 5 in the morning and high in the early evening, differing by about half a degree Celsius.",
+   "Human clock about 24 hours 10 minutes (Czeisler 1999). Siffre 1962, about two months in a cave.",
+   "SCN: about 20,000 neurons, smaller than a grain of rice. SCN lesion studies 1972. Ralph 1990 hamster transplant.",
+   "Foster 1991, Provencio 1998, Berson 2002. Light levels in lux for sunlight, cloud, room and phone.",
+   "Melatonin begins about two hours before usual bedtime. Lerner 1958 (Yale, cattle pineal glands). Lewy 1980.",
+   "Roenneberg 2004 sample of about 25,000. Samson 2017 Hadza figures: 33 people, 20 nights, 18 minutes.",
+   "Chang and Czeisler 2014 figures: 12 adults, about 10 minutes, about 1.5 hours. The Brigham Young University 2021 phone study and its lead author. Gradisar and Figueiro views as summarised.",
+   "Students' Sea Turtle Conservation Network walking Chennai beaches since 1988. Hanle dark sky reserve 2022.",
+   "Jenkins and Dallenbach 1924: about one in ten against about five in ten after 8 hours.",
+   "Rasch 2007: about 97 against 86 in 100. Walker 2002: about 20 in 100 faster. 2017 mouse synapse studies: links nearly a fifth smaller after sleep.",
+   "Zwaka 2015 honeybee study. Medeiros and Ribeiro 2021 octopus sleep. Cassiopea 2017.",
+   "Wells 1963 coral count and the 22-hour day about 40 crore years ago. Reindeer study 2010 (Loudon). Kleitman and Richardson 1938.",
+   "International Space Station LED lighting change in 2016. Chrysanthemum night lighting by growers in Tamil Nadu and Karnataka.",
+   "Scripture places: Mandukya 3 to 7, Brihadaranyaka 4.3 (the fish between two banks), Chandogya 8.7 to 8.12, Charaka Sutrasthana 21 on sleep, Marcus Aurelius Meditations 6.42 quoting Heraclitus. Gaudapada's date. The Nyaya view of deep sleep as summarised.",
+   "Dengue and malaria mosquito biting hours. Parijat and rain tree behaviour."
+  ],
+  "flashcard_words": [
+   "rhythm", "circadian rhythm", "body clock", "cell", "gene", "DNA", "protein", "neuron", "suprachiasmatic nucleus (SCN)", "hormone", "retina", "rods and cones", "melanopsin", "lux", "melatonin", "pineal gland", "adenosine", "sleep pressure", "caffeine", "chronotype", "jet lag", "shift work", "light pollution", "hatchling", "migrate", "hippocampus", "memory consolidation", "replay", "slow waves", "skill memory", "cyanobacteria", "plankton", "consciousness", "turiya"
+  ]
+ }
+}

@@ -1,0 +1,631 @@
+{
+ "id": "sci.forces.balanced-forces.L5",
+ "title": "Many forces on one still thing: the resultant force, how supports share a load, and the forces hidden inside things at rest",
+ "level": 5,
+ "summary": {
+  "text": "A ruler hangs still from two rubber bands with a small bag on it. Slide the bag along, and the ruler is still again. Has anything changed? In this lesson you count the forces on still things, and you learn to replace many forces by one, called the resultant force. You find that 'still' only says the resultant is zero. It does not say how many forces there are, how big they are or how they are shared. Then you look for the forces hidden inside chains, arches, leaves, mountains and the air around you.",
+  "art": "A ruler hanging level from two rubber bands with a small cloth bag hung near one end, the band nearer the bag stretched longer than the other."
+ },
+ "intro": {
+  "hook": "Press your two palms together in front of your chest, as hard as you can. Your hands do not move. So is anything happening?",
+  "text": "Your arms are working hard, and your palms are squashed flat, yet nothing moves. Each hand pushes the other with the same force, so the two forces balance. A still thing can have large forces on it. Today you will learn to count those forces, to add them into one, and to find out how two rubber bands share a load between them.",
+  "art": "A child pressing two palms together, with two equal arrows pointing inward at the hands."
+ },
+ "outcomes": [
+  "I can count every force on a still thing and name the giver of each one.",
+  "I can find the resultant force of several forces along one line, and say which way it points.",
+  "I can treat up-and-down forces and sideways forces as two separate sums.",
+  "I can use the fact that a thing is still to work out a force that nobody measured.",
+  "I can explain that the resultant force decides how motion changes, and not which way a thing is already moving.",
+  "I can predict how two supports share a load when the load is moved, and test my prediction.",
+  "I can explain why a zero resultant is not enough for stillness, using two forces that turn a thing.",
+  "I can point to forces hidden inside still things: tension, compression and the push of the air."
+ ],
+ "explanations": [
+  {
+   "concept": "A thing that hangs or sits perfectly still can have many forces on it, and you can count them",
+   "status": "defined",
+   "definition": "Being still does not mean that no force acts. It means that all the forces on the thing, taken together, cancel.",
+   "description": "In many kitchens of South India a pot of curd hangs from a roof beam in a rope sling called an uri. The pot hangs still. How many forces act on it? The Earth pulls the pot down. That is one. The sling has three ropes, and each rope pulls the pot upward and a little inward. That makes four forces on a thing that does nothing at all. To count the forces on any still thing, count gravity once. Then count every rope, hand and surface that touches the thing. A surface can give two forces: its push, and its grip, which is called friction.",
+   "examples": [
+    "A framed picture hanging from one nail by a cord that runs to its two top corners: gravity and two pulls of the cord. Three forces.",
+    "A ladder leaning on a wall: gravity, the push and the grip of the floor, and the push of the wall. Four forces.",
+    "A person lying in a hammock: gravity, and the pull of the cloth all along the back. We usually draw the cloth's many pulls as two arrows, one towards each end."
+   ],
+   "perspectives": [],
+   "one_view": "Counting the forces on a body is a method that all physics and engineering share.",
+   "art": "A clay pot hanging in a three-rope sling from a beam, with one arrow down from the pot and three arrows up along the ropes.",
+   "context": "This card shows that a still thing can have several forces on it, and gives a way to count them."
+  },
+  {
+   "concept": "The resultant force is the one force that would do the same as all the forces together",
+   "status": "defined",
+   "definition": "The resultant force on a thing is the single force that has the same effect as all the forces on it acting together. It is also called the net force.",
+   "description": "Three children push a stalled scooter from behind. They push with 100 newtons, 80 newtons and 60 newtons. A newton is the unit of force, about the weight of a small lemon in your hand. The scooter moves exactly as if one strong person pushed it with 240 newtons. That one stand-in force is called the resultant force. 'Resultant' means 'what results'. Now suppose the brake is rubbing and drags backward with 40 newtons. The resultant is 240 forward less 40 backward, which is 200 newtons forward. The scooter cannot tell four forces from one force of 200 newtons. For its motion, only the resultant counts.",
+   "examples": [
+    "Two people carry a bucket between them, each lifting with 50 newtons straight up. The resultant of their two lifts is 100 newtons up.",
+    "A boat is rowed forward with 300 newtons while the water drags back with 300 newtons. The resultant is zero.",
+    "A bullock pulls a cart forward with 500 newtons and the road and axles drag back with 450. The resultant is 50 newtons forward."
+   ],
+   "perspectives": [],
+   "one_view": "The resultant is defined by a rule of adding, and it has been checked by measurement since the 1600s.",
+   "art": "A scooter with three small arrows behind it and one short arrow against it, and beside it the same scooter with a single arrow labelled '200 newtons, resultant'.",
+   "context": "This card says what a resultant force is: one force that can stand in for many."
+  },
+  {
+   "concept": "Up-and-down forces and sideways forces are two separate sums",
+   "status": "defined",
+   "definition": "Forces along the up-and-down line and forces along the sideways line can be added separately. The thing is balanced only if both sums come to zero.",
+   "description": "A trunk is dragged steadily across a floor. Four forces act on it. Gravity pulls down with 200 newtons, and the floor pushes up with 200. A rope pulls forward with 60 newtons, and friction drags backward with 60. Do not mix them into one sum. An upward push cannot cancel a forward pull, because they point along different lines. So make two sums. Up and down: 200 up less 200 down is zero. Forward and backward: 60 forward less 60 backward is zero. Both are zero, so the trunk's motion does not change. If the rope pulled with 80, the up-and-down sum would still be zero and the sideways sum would be 20 forward.",
+   "examples": [
+    "A kite hovering still in a steady wind: the up-and-down forces balance, and the forward-and-backward forces balance too.",
+    "A book lying on the seat of a bus that is speeding up: up and down it is balanced, and forward it is not, so the book speeds up with the bus.",
+    "A force that slants must first be split into an up-or-down part and a sideways part. Each part then goes into its own sum."
+   ],
+   "perspectives": [],
+   "one_view": "Adding forces line by line is standard practice. The rule for forces at a slant is taught in the lesson on the size and direction of forces.",
+   "art": "A trunk with four arrows, the up and down pair drawn in one colour and the forward and backward pair in another, with two small sums written beside it.",
+   "context": "This card teaches how to handle forces that point along two different lines: one sum for each line."
+  },
+  {
+   "concept": "Stillness is evidence: it lets you work out a force that nobody measured",
+   "status": "defined",
+   "definition": "A thing whose forces have a zero resultant is said to be in equilibrium. If a thing stays still, each of its sums is zero, so one unknown force in a sum can be found from the others.",
+   "description": "Scientists call the state of zero resultant 'equilibrium', from Latin words meaning 'equal balance'. It works like a clue in a detective story. A 2 kilogram lamp hangs still from a chain. The Earth pulls it down with about 20 newtons, because the Earth pulls each kilogram with about 10. The lamp is still, so the chain must pull up with 20 newtons. Nobody measured the chain. Now a child hangs a 5 newton toy from the lamp. It is still again. So the chain's pull must now be 25 newtons. Engineers find the forces in every part of a bridge this way, before the bridge exists.",
+   "examples": [
+    "A 30 kilogram child sits still on a swing with two chains. Gravity is 300 newtons, so each chain pulls up with 150.",
+    "A helium balloon tugs its string upward with 1 newton, and a clip on the string keeps it floating still. The clip's weight must be 1 newton.",
+    "A fish hangs still in a tank. The upward push of the water on the fish equals the fish's weight."
+   ],
+   "perspectives": [],
+   "one_view": "This is Newton's first law used backwards, and it is the basis of all weighing.",
+   "art": "A lamp on a chain with a toy hanging under it, with a known arrow down marked '20 + 5' and a question-marked arrow up along the chain.",
+   "context": "This card names equilibrium and shows how stillness lets you find an unknown force."
+  },
+  {
+   "concept": "The resultant shows how the motion will change, and not which way the thing is moving now",
+   "status": "defined",
+   "definition": "A resultant force that is not zero changes the motion of a thing in the direction of the resultant. A thing can be moving one way while the resultant on it points the other way.",
+   "description": "Throw a ball straight up. While it rises, which way does the resultant force on it point? Many people say 'up', because the ball is going up. Count the forces. Your hand no longer touches the ball. Only the Earth pulls it, downward. The resultant points down the whole time. That is why the rising ball slows, stops for an instant and comes back. A resultant does not show where a thing is going. It shows how the going will change: faster, slower or in a new direction. If the resultant is zero, the motion does not change at all. The thing stays still, or keeps moving at the same speed in a straight line.",
+   "examples": [
+    "A cycle rolling to a stop on a level road: it moves forward, and the resultant points backward.",
+    "A bus rounding a bend at a steady speed: the resultant points sideways, towards the inside of the bend.",
+    "A raindrop falling at a steady speed: gravity and the push of the air balance, the resultant is zero, and the drop keeps moving."
+   ],
+   "perspectives": [],
+   "one_view": "This is Newton's second law. It is taught with numbers in the lesson on Newton's second law.",
+   "art": "A ball at three points of an upward throw, each with a velocity arrow of different length and the same downward force arrow.",
+   "context": "This card corrects a common mix-up between the direction of motion and the direction of the resultant force."
+  },
+  {
+   "concept": "Two supports share a load, and the share depends on where the load sits",
+   "status": "defined",
+   "definition": "When two supports hold a thing, their two forces add up to the whole load. The support nearer to the load carries the larger share.",
+   "description": "Two people carry a long pole on their shoulders, with a heavy bundle hanging from it. If the bundle hangs in the middle, each person carries half. Slide the bundle towards the person in front, and that person carries more while the one behind carries less. With the bundle a quarter of the way along, the nearer person carries three-quarters and the farther person one quarter. Right above one shoulder, that person carries the whole bundle. Through all of this the pole stays level and still, and the two lifts always add up to the same total. The stillness looks the same each time. The sharing is different each time.",
+   "examples": [
+    "A lorry of 20 tonnes crosses a short bridge that rests on two piers. As the lorry rolls from one end to the other, the load on the first pier falls and the load on the second rises.",
+    "Two children sit on a bench. The legs of the bench nearer the heavier child press harder on the floor.",
+    "You hold a plate of food on one palm with your other hand steadying the rim. Move the food, and you feel the two hands change their shares."
+   ],
+   "perspectives": [],
+   "one_view": "The sharing rule follows from the balance of turning effects, which Archimedes proved for the lever in the 3rd century BCE.",
+   "art": "Two people carrying a pole on their shoulders in three panels, the bundle at the middle, at a quarter and above one shoulder, with arrows of changing length at each shoulder.",
+   "context": "This card explains how two supports divide a load. The main test of this lesson checks it with two rubber bands."
+  },
+  {
+   "concept": "A zero resultant is not enough for stillness: two equal and opposite forces can spin a thing",
+   "status": "defined",
+   "definition": "Two equal forces in opposite directions that do not lie along one line make a thing turn. For a thing to stay still, the resultant must be zero and the turning effects must cancel as well.",
+   "description": "Lay a ruler on a table. Push one end away from you with one finger. Pull the other end towards you with another finger, just as hard. The two forces are equal and opposite, so the resultant is zero. Yet the ruler does not stay still. It spins. The forces cancel as pushes on the whole ruler, so the ruler's middle does not travel anywhere. But they act at different places, and together they turn the ruler. So stillness has two conditions. The forces must add up to zero. And the turning effects, one way round and the other way round, must cancel too.",
+   "examples": [
+    "You turn a tap with a thumb and a finger pushing opposite ways on the two sides of the handle.",
+    "A driver turns a steering wheel by pulling down with one hand and pushing up with the other.",
+    "A spinning top or a bhambaram is set going by a string that pulls on one side of the body, away from the middle."
+   ],
+   "perspectives": [],
+   "one_view": "Both conditions for stillness are agreed. The rule for turning effects is taught in the lesson on levers.",
+   "art": "A ruler seen from above with one arrow pushing up at its left end and one pulling down at its right end, and a curved arrow showing it spin.",
+   "context": "This card adds the second condition for stillness: forces can cancel and still make a thing turn."
+  },
+  {
+   "concept": "The gravity arrow is already a resultant, and it acts at the centre of gravity",
+   "status": "defined",
+   "definition": "The Earth pulls on every part of a thing. The centre of gravity is the one point where the resultant of all those small pulls can be taken to act.",
+   "description": "We have been drawing gravity as one arrow. Really the Earth pulls on every grain of a thing. A banana has no single place where gravity grabs it. The one arrow is a resultant of countless small pulls. For the stand-in to work, it must be drawn at the right point, called the centre of gravity. You can find this point. Cut any shape from cardboard. Hang it loosely from a pin near its edge, and hang a thread with a small weight from the same pin. Draw along the thread. Hang the shape from another point and draw again. The two lines cross at the centre of gravity. Rest the shape on a fingertip at that point, and it should balance.",
+   "examples": [
+    "A ruler balances on your finger at its middle mark, because its centre of gravity is there.",
+    "A ring's centre of gravity is in the empty middle, where there is no material at all.",
+    "A hammer balances near its heavy head, far from the middle of its length."
+   ],
+   "perspectives": [],
+   "one_view": "The centre of gravity is a defined point, and its place can be measured for any object.",
+   "art": "An odd-shaped piece of cardboard hanging from a pin with a weighted thread, two pencil lines crossing on it, and a finger balancing it at the crossing point.",
+   "context": "This card shows that the single arrow of gravity is itself a resultant, and where it must be drawn."
+  },
+  {
+   "concept": "Every piece of a still thing is balanced too, so there are forces inside it: tension and compression",
+   "status": "defined",
+   "definition": "Tension is the force inside a thing that is being pulled apart. Compression is the force inside a thing that is being squeezed. Each part of a still thing is held in balance by these inner forces.",
+   "description": "Hang a chain of five links from a hook. The whole chain is still, so each link is still. Take the bottom link alone. Gravity pulls it down, so the link above must pull it up with its full weight. Take the bottom two links together. The third link must hold up both. Going up the chain, each link carries all the links below it. The top link carries the most. This pulling force inside a thing is called tension. Now stack five books. The bottom book is squeezed between the table and four books above. That squeezing force inside is called compression. To find an inner force, cut the thing in your mind and ask what each piece needs in order to stay still.",
+   "examples": [
+    "In a human pyramid at Dahi Handi in Maharashtra, the people in the bottom ring carry everyone above them, so the strongest stand there.",
+    "The trunk of a coconut palm is under more compression at the base than near the crown.",
+    "A rope holding a bucket in a well is under the most tension at the top, where it carries the bucket and the whole wet rope below."
+   ],
+   "perspectives": [
+    {
+     "who": "Sophie Germain, in Paris, who won a prize of the Academy of Sciences in 1816",
+     "explanation": "Germain worked out mathematics for how thin plates bend and shake, at a time when the Academy did not admit women as members. Her work is part of the theory of the forces inside solid things, which engineers use for floors, hulls and wings."
+    },
+    {
+     "who": "Builders and weavers, long before the mathematics",
+     "explanation": "A rope-maker knows that a rope breaks where it is thin, and a mason knows which stone in a wall carries the most. This knowledge of inner forces is older than any written rule."
+    }
+   ],
+   "art": "A hanging chain of five links with small arrows showing tension growing towards the top, beside a stack of five books with arrows showing compression growing towards the bottom.",
+   "context": "This card looks inside a still thing and finds two kinds of hidden force: pulling apart and squeezing together."
+  },
+  {
+   "concept": "The shape of a still thing can decide its inner forces: the hanging chain and the arch",
+   "status": "defined",
+   "definition": "A chain hanging freely takes a curve in which every part is in tension only. The same curve turned upside down gives an arch in which every part is in compression only.",
+   "description": "Hold a necklace by its two ends and let it hang. It takes a smooth curve by itself. A chain cannot push and cannot resist bending, so it settles into the one shape in which every link is only pulled. Now picture that curve frozen and turned upside down. Every pull becomes a push. The result is an arch in which every stone is only squeezed. Stone and brick are very strong when squeezed and weak when pulled, so this shape lets them span wide gaps. Robert Hooke stated this rule in 1675. The architect Antoni Gaudí planned a church near Barcelona by hanging strings loaded with small bags, and then reading the model upside down.",
+   "examples": [
+    "The dome of the Gol Gumbaz in Vijayapura, Karnataka, finished in 1656, is about 38 metres across inside and has no pillars under it.",
+    "The cables of the Howrah Bridge in Kolkata and of the Bandra-Worli Sea Link in Mumbai work in tension, and the towers they hang from work in compression.",
+    "A clothesline sags into a curve. It cannot be pulled perfectly straight, however tight you tie it, because a straight line could not hold up its own weight."
+   ],
+   "perspectives": [],
+   "one_view": "The link between hanging chains and arches is proved by mathematics and used in building.",
+   "art": "A hanging chain above and the same curve turned upside down below as a stone arch, with arrows pulling along the chain and pushing along the arch.",
+   "context": "This card shows how a shape can make every inner force a pull, or every inner force a push."
+  },
+  {
+   "concept": "Tensegrity: sticks that float in a net of pulls",
+   "status": "defined",
+   "definition": "A tensegrity structure is held in shape by a continuous net of parts in tension, with separate parts in compression that do not touch each other.",
+   "description": "Can a structure stand if its stiff parts never touch? In 1948 the art student Kenneth Snelson built a sculpture from sticks and wires. No stick touched another. Each stick was pushed inward from its two ends by the wires tied there, and the wires were all pulled tight. His teacher Buckminster Fuller later named the idea tensegrity, from 'tension' and 'integrity'. Every stick is still, with wire pulls that balance. Every wire is still, pulled equally at its two ends. Cut one wire, and the balance of the whole changes at once. A bicycle wheel works in this way. The hub hangs from the thin spokes at the top of the rim. It does not stand on the spokes below it.",
+   "examples": [
+    "A tent stands because the pole pushes up and the tight ropes pull down and outward.",
+    "A bicycle spoke is as thin as a matchstick, yet 36 of them in tension carry a rider.",
+    "The Kurilpa Bridge in Brisbane, Australia, opened in 2009, carries people on a deck held by masts and cables in this way."
+   ],
+   "perspectives": [
+    {
+     "who": "Donald Ingber, a cell biologist in the United States, since the 1980s",
+     "explanation": "Ingber argues that living cells hold their shape by tensegrity. Fine threads inside the cell pull inward, and stiffer rods and the surface outside resist. He points to experiments in which pulling one spot on a cell moves parts deep inside."
+    },
+    {
+     "who": "Cell biologists such as Steven Heidemann, who questioned this in the 1990s",
+     "explanation": "They reply that the inside of a cell is crowded, soft and always being rebuilt, more like a gel than a frame of rods and wires. On this view tensegrity is a helpful picture, and not a full account of a cell. The question is still argued."
+    }
+   ],
+   "art": "Three sticks floating at angles inside a web of tight strings, none of the sticks touching, beside a bicycle wheel with its top spokes marked as pulling.",
+   "context": "This card shows a kind of balance in which stiff parts are held apart by pulls alone."
+  },
+  {
+   "concept": "The wobbly table: sometimes the balance rules cannot say how a load is shared",
+   "status": "defined",
+   "definition": "With three supports, the balance rules fix the force in each support. With four or more, the sharing also depends on tiny differences in length and stiffness.",
+   "description": "A three-legged stool never wobbles, even on a rough floor. A four-legged table often does. Here is why. For a tabletop, the balance rules give three facts. The leg forces must add up to the weight. They must not tip the table left or right. They must not tip it forward or back. Three facts can fix three unknown forces, so three legs are fully decided. Four legs have four unknowns, and the three facts cannot fix them. What decides the fourth? Tiny things do: one leg a hair shorter, a floor tile a hair lower, wood that squashes a little. Engineers must then work out how much each part bends. Claude-Louis Navier gave a method for this in France in 1826.",
+   "examples": [
+    "A camera tripod and a milking stool have three legs, so they sit firmly on uneven ground.",
+    "A wobbling four-legged table rests on three legs at a time and rocks between two sets of three.",
+    "A long bridge resting on many piers must be designed with care, because if one pier sinks a little, the others take more load."
+   ],
+   "perspectives": [],
+   "one_view": "This limit of the balance rules is a mathematical fact, and engineers allow for it in every building.",
+   "art": "A three-legged stool sitting firmly on bumpy ground beside a four-legged table with one leg just off the floor.",
+   "context": "This card shows a limit of the balance rules: stillness does not always tell you how the forces are shared."
+  },
+  {
+   "concept": "The air pushes on every still thing with large forces that balance",
+   "status": "defined",
+   "definition": "Air pressure is the push of the air on every surface the air touches. At sea level it is about 10 newtons on each square centimetre, and it pushes from every side.",
+   "description": "A sheet of paper lies on a table. We counted two forces on a thing like this: gravity and the table's push. There is a far bigger pair. The air above us has weight, and it presses on everything. At sea level it pushes with about 10 newtons on each square centimetre. The top of a sheet of printer paper has about 620 square centimetres. So the air presses down on it with about 6,200 newtons, which is the weight of about 600 kilograms. Why is the paper not crushed onto the table? Air gets under the sheet and into its fibres, and pushes up just as hard. The two huge forces balance, so we never notice them.",
+   "examples": [
+    "A rubber suction hook holds on a tile because you squeeze the air out from behind it. The air in the room then pushes it on, with no air behind to push back.",
+    "In the 1650s Otto von Guericke of Magdeburg in Germany pumped the air out of two copper half-balls placed together. Two teams of horses could not pull them apart.",
+    "The air pushes on each square centimetre of your skin with about 10 newtons. The fluids and air inside your body push out equally, so you feel nothing."
+   ],
+   "perspectives": [],
+   "one_view": "Air pressure has been measured since Evangelista Torricelli made the first barometer in Italy in the 1640s.",
+   "art": "A sheet of paper on a table with a dense row of small arrows pressing down on it and an equal row pressing up from beneath.",
+   "context": "This card finds a very large pair of balanced forces that is on everything around us: the push of the air."
+  },
+  {
+   "concept": "Balanced forces still do something: they squeeze, stretch and store strain",
+   "status": "defined",
+   "definition": "Forces that balance cancel only for the motion of the whole thing. Inside, the thing is still squeezed or stretched, and it may bend, flatten or break.",
+   "description": "People often say that balanced forces 'cancel out', as if they were not there. Press a ball of dough between your palms. The two pushes are equal and opposite. The dough does not travel left or right. But it goes flat. The forces cancelled only for the motion of the dough as a whole. Inside, every part of the dough was squeezed. A rope in a tug of war with equal teams does not move, and it can still snap. So a zero resultant tells us that the middle of the thing will not speed up. It tells us nothing about the strain inside. A still thing may be relaxed, or it may be close to breaking.",
+   "examples": [
+    "A nut in a nutcracker has two equal pushes on it. It stays in place, and it cracks.",
+    "At a depth of 1 kilometre in the sea, the water pushes on every square centimetre with about 1,000 newtons, from all sides. A foam cup lowered there comes back shrunk.",
+    "A clear plastic ruler bent between your fingers shows coloured bands when you look at it through polarising sunglasses in front of a phone screen. The bands mark where the plastic is strained."
+   ],
+   "perspectives": [],
+   "one_view": "That balanced forces strain a body is measured in every strength test of a material.",
+   "art": "A ball of dough between two palms shown before and after, round and then flat, with equal arrows from each palm.",
+   "context": "This card corrects the idea that balanced forces do nothing: they do not move the whole thing, yet they strain it."
+  },
+  {
+   "concept": "Living beings hold still by balancing forces, in each cell and in the whole body",
+   "status": "defined",
+   "definition": "A plant cell is kept firm by water pressure pushing out against a cell wall that pulls in. A standing animal stays upright by many small muscle pulls that are corrected many times a second.",
+   "description": "A crisp leaf of spinach holds itself out flat. Each cell of the leaf is full of water, which pushes outward on the cell wall. This push is called turgor pressure, and it can be several times the pressure in a car tyre. The stretched wall pulls inward just as hard. The balance makes the cell firm, like a pumped football. When the plant loses water, the push drops, and the leaf wilts. Your own stillness is a balance too. Stand with your eyes shut. You sway about a centimetre, all the time. Sensors in your ankles, your soles and your inner ears detect each small tilt, and your muscles pull you back. You do not stay still like a brick. Your body keeps restoring its stillness, many times a second.",
+   "examples": [
+    "A touch-me-not folds their leaflets by quickly moving water out of the cells at the base of each leaflet, which drops the pressure on one side.",
+    "A flamingo stands on one leg for hours, with the joints arranged so that very little muscle pull is needed.",
+    "A hovering kingfisher over a Kerala backwater holds their head still in the air by beating wings whose lift balances the bird's weight."
+   ],
+   "perspectives": [
+    {
+     "who": "Plant scientists who study turgor pressure",
+     "explanation": "They measure the pressure in single cells with fine glass needles. They describe a plant as a being who controls stiffness by moving water, cell by cell."
+    },
+    {
+     "who": "Engineers who build walking robots",
+     "explanation": "They have found that standing still on two legs is one of the hardest tasks to build. It needs constant sensing and correcting. They call this active balance, and they call the stillness of a brick passive balance."
+    }
+   ],
+   "art": "A firm plant cell with arrows pushing out on its wall and the wall's arrows pulling in, beside a child standing with eyes shut and a small wobbly line showing sway above the head.",
+   "context": "This card finds balanced forces in living beings: the pressure that keeps a leaf firm, and the constant small corrections that keep a body upright."
+  },
+  {
+   "concept": "Mountains float: the Himalaya are held up by a balance deep in the Earth",
+   "status": "defined",
+   "definition": "Isostasy is the balance in which the Earth's outer crust floats on the hotter, denser rock below, so that high mountains have deep roots.",
+   "description": "What holds up the Himalaya? In the 1850s surveyors of the Great Trigonometrical Survey of India hung plumb lines near the mountains. A plumb line is a weight on a string, used to mark 'straight down'. The huge mass of the mountains should have pulled the weight a little towards them. It did so, but by only about a third as much as expected. In 1855 John Henry Pratt, a clergyman in Calcutta, and George Airy, an astronomer in England, each offered an explanation. Airy said the mountains have deep roots of light rock, like an iceberg that is mostly under water. Pratt said the rock under mountains is less dense. Later studies of earthquake waves found that the crust under the Himalaya is about 70 kilometres thick, twice the usual. The mountains are held up by a balance, as a boat is.",
+   "examples": [
+    "An iceberg floats with about nine-tenths of its ice below the water. A mountain range has a root of crust reaching far below it in a similar way.",
+    "As rain and rivers wear a mountain down, the root below slowly rises, as a boat rises when cargo is taken off."
+   ],
+   "perspectives": [
+    {
+     "who": "George Airy, in 1855",
+     "explanation": "All crust has about the same density. Higher mountains simply have deeper roots, as a thicker block of wood floats both higher and deeper than a thin one."
+    },
+    {
+     "who": "John Henry Pratt, in Calcutta, in 1855",
+     "explanation": "The crust reaches down to about the same depth everywhere. Where the land stands high, its rock is less dense. Measurements since then show that both effects are real, with Airy's roots more important under high mountain ranges."
+    }
+   ],
+   "art": "A cut-away of the Earth's crust with a tall mountain range above and a deep root of crust below it, beside an iceberg drawn the same way.",
+   "context": "This card takes balanced forces to the scale of a mountain range, using a discovery made in India."
+  },
+  {
+   "concept": "There are two ways to find a balance: add the force arrows, or look for the lowest place",
+   "status": "defined",
+   "definition": "A thing is in stable balance where the forces on it add to zero. That is also where its centre of gravity is as low as it can get.",
+   "description": "Drop a marble into a round-bottomed kadai. It rolls about and comes to rest at the lowest point. You can explain this with arrows. Only at the bottom does the push of the kadai point straight up, opposite to gravity, so only there do the forces balance. You can also explain it with no arrows at all. The marble ends where it is lowest, where it has no lower place to go. Both ways give the same answer. In 1717 Johann Bernoulli in Switzerland wrote the second way as a rule. Engineers use it when a structure has too many forces to draw.",
+   "examples": [
+    "A hanging chain takes the curve that puts its centre of gravity as low as possible.",
+    "Water in a tilted tumbler settles with a level top, the arrangement with the lowest centre of gravity.",
+    "A roly-poly doll, like the Thanjavur dancing doll, comes back upright because tipping the doll raises the heavy base."
+   ],
+   "perspectives": [
+    {
+     "who": "Isaac Newton's way, from 1687",
+     "explanation": "Name every force, draw each as an arrow, and add. Balance is where the arrows add to zero. This shows clearly who is pushing whom."
+    },
+    {
+     "who": "The way of Johann Bernoulli in 1717 and Joseph-Louis Lagrange in 1788",
+     "explanation": "Ignore the separate forces. Ask what happens to the heights and stretches if the thing moves a tiny bit. Balance is where a tiny move gains nothing. This handles huge structures with far fewer sums."
+    }
+   ],
+   "art": "A marble at the bottom of a round kadai with two arrows, and beside it the same kadai with a dotted marble higher up the side and a curved arrow rolling down.",
+   "context": "This card gives a second way of finding where a thing will rest, without drawing any forces."
+  },
+  {
+   "concept": "Is the sideways shove you feel in a turning bus a real force?",
+   "status": "debated",
+   "definition": "Forces that appear only when we describe things from inside a turning or speeding-up vehicle are called fictitious or inertial forces. Physicists agree on the sums and differ on what to call real.",
+   "description": "A bus swings to the left, and you feel thrown to the right. Is a force pushing you to the right? Try to name the giver. Nothing touches you from the left to shove you. Seen from the roadside, your body was simply going straight on while the bus turned under you. The seat and the side of the bus then pushed you to the left to bring you round the bend. Yet from inside the bus, the sums come out right only if you add a rightward force. Engineers who design the bus do add it. In 1743 Jean d'Alembert in France showed that any problem of motion can be treated as a balance by adding such forces.",
+   "examples": [
+    "In a lift that starts upward you feel heavier, as if an extra force pushed you down.",
+    "Weather forecasters at the India Meteorological Department add a sideways force, named after Gaspard Coriolis, to explain why cyclones in the Bay of Bengal spin. The force appears because the Earth turns under the moving air."
+   ],
+   "perspectives": [
+    {
+     "who": "Physicists who follow Newton's naming rule",
+     "explanation": "A real force has a giver. The shove in the bus has none, so it is not a force. It is your own body keeping its motion, which is called inertia."
+    },
+    {
+     "who": "Engineers and forecasters who work inside turning frames",
+     "explanation": "Inside the bus, or on the turning Earth, these forces can be measured with a spring scale and must be designed for. A force that can stretch a spring is real enough for them."
+    },
+    {
+     "who": "Albert Einstein, from 1907 onward",
+     "explanation": "Einstein noticed that gravity behaves exactly like one of these forces. It vanishes for anyone falling freely. He built his theory of gravity on this likeness, so in his picture the line between 'real' and 'fictitious' forces is not sharp."
+    }
+   ],
+   "art": "A bus turning left seen from above, with a standing passenger's straight dotted path, and beside it the view from inside with an arrow pushing the passenger to the right.",
+   "context": "This card looks at a force that seems to appear from nowhere when a vehicle turns, and at the argument over what to call it."
+  },
+  {
+   "concept": "An old Indian idea and a modern guess: the world as a balance that adds up to zero",
+   "status": "idea",
+   "definition": "The Samkhya school of India taught that nature, before it shows itself, is three tendencies in perfect balance. Some physicists today guess that the total energy of the universe is exactly zero. Neither claim has been tested and confirmed.",
+   "description": "You have seen that a still ruler can hide large forces that add up to zero. Could the whole world be like that? The Samkhya school, one of India's oldest schools of thought, said so in its own terms. In the Samkhya Karika of Ishvarakrishna, written about 1,600 years ago, nature has three tendencies: one towards light and clarity, one towards movement, one towards heaviness and rest. They hold each other in check. A later Samkhya text says that nature unshown is these three in balance, and that the world appears when the balance is disturbed. In 1973 the physicist Edward Tryon suggested something that sounds similar. The energy of all matter might be exactly cancelled by the energy of gravity, which counts as negative. Then the whole universe would add up to zero. This is a guess and has not been confirmed.",
+   "examples": [
+    "A tight tug-of-war rope and a slack rope both lie still. Only one of them holds stored strain that would be let loose if a puller let go.",
+    "In a classroom sum, 5,000 minus 5,000 and 5 minus 5 both give zero, and the two sums are not the same."
+   ],
+   "perspectives": [
+    {
+     "who": "The Samkhya Karika of Ishvarakrishna, verses 12 and 13",
+     "explanation": "The three tendencies hold each other down, support each other and act together. The text compares them to the wick, the oil and the flame of a lamp, which are unlike each other and yet work as one for a single purpose."
+    },
+    {
+     "who": "Edward Tryon, in the journal 'Nature' in 1973, and later cosmologists who took up the idea",
+     "explanation": "If the positive energy of matter and the negative energy of gravity cancel exactly, a universe could arise without breaking the rule that energy is never made from nothing. Critics answer that the 'total energy of the universe' may not be a well-defined amount in Einstein's theory."
+    },
+    {
+     "who": "Scientists who keep the two apart",
+     "explanation": "Samkhya speaks of qualities of experience and nature, and Tryon of a number in physics. A likeness between an old teaching and a new guess is interesting, and it is not evidence for either."
+    }
+   ],
+   "art": "A lamp with wick, oil and flame labelled as three that work together, beside a pair of scale pans holding a large plus and a large minus in level balance.",
+   "context": "This card sets a Samkhya teaching beside a modern guess in cosmology. Both picture the world as a balance, and neither has been confirmed."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Very small resultant forces can be measured by letting two forces come into balance on a twisting thread.",
+   "evidence": "In 1798 Henry Cavendish measured the pull of gravity between lead balls in a shed in London. The force was less than a millionth of a newton. He used a rod hung from a thin wire, which twisted until its springiness balanced the pull. The apparatus was designed and first built by the clergyman John Michell, who died before he could use it."
+  },
+  {
+   "text": "The air stays spread above the ground because, at every height, the push of the air below balances the weight of the air above.",
+   "evidence": "Measurements from mountains, balloons and aircraft show that air pressure falls by about half for every 5.5 kilometres climbed. On the top of Mount Everest it is about a third of the pressure at sea level."
+  },
+  {
+   "text": "There are points in space where the pulls of the Sun and the Earth, together with the motion round the Sun, leave a spacecraft in balance.",
+   "evidence": "India's solar observatory Aditya-L1 reached one of these points on 6 January 2024. The point is called L1 and lies about 15 lakh kilometres from the Earth towards the Sun. The project director was the engineer Nigar Shaji of Tamil Nadu. The balance there is unstable, so the spacecraft fires small thrusters from time to time to stay near it."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Living cells are tensegrity structures, held in shape by inner threads in tension and stiffer parts in compression.",
+   "who": "Donald Ingber, from the 1980s onward",
+   "for": "A pull on one spot of a cell's surface moves parts deep inside almost at once. Cells also change what they do when they are stretched or squashed, as if force were carried through a frame.",
+   "against": "The inside of a cell is soft, crowded and constantly rebuilt. Critics such as Steven Heidemann say that a gel explains many of the same findings, and that the rods and wires of the model are too tidy.",
+   "status": "debated",
+   "context": "Biologists agree that cells sense and carry forces. They disagree on how well this one picture of balance fits a living cell."
+  },
+  {
+   "claim": "The universe as a whole is held still by a balance between gravity pulling inward and a push that fills empty space.",
+   "who": "Albert Einstein, in 1917",
+   "for": "At the time nobody knew that galaxies are moving apart, and a still universe seemed obvious. Einstein added a push to his equations that could balance gravity exactly.",
+   "against": "In 1927 Georges Lemaître, and in 1929 Edwin Hubble, found that distant galaxies are moving away from us. In 1930 Arthur Eddington showed that Einstein's balance was unstable anyway: the slightest nudge would make it collapse or expand. A push that fills space is back in physics today under the name dark energy, and it is not in balance with gravity.",
+   "status": "rejected",
+   "context": "This is here because even Einstein assumed that a thing that looks still must be in balance, and the assumption turned out wrong for the universe."
+  },
+  {
+   "claim": "The total energy of the universe is exactly zero.",
+   "who": "Edward Tryon, in 1973",
+   "for": "The energy of gravity counts as negative, and rough estimates of it are close to the positive energy of all the matter there is.",
+   "against": "Many physicists say that Einstein's theory gives no clear way to add up the energy of a whole universe, so the claim may have no exact meaning. No measurement can yet test it.",
+   "status": "minority",
+   "context": "A guess that the largest balance of all might be an exact zero. It is taken seriously by some cosmologists and remains unconfirmed."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A relaxed rope and a rope stretched tight between two equal teams both lie still. Is there any way to tell them apart without touching them?",
+   "kind": "deep",
+   "hint": "Think about what you could look at, listen for or measure, and what would happen in the instant after one side let go."
+  },
+  {
+   "q": "If thousands of newtons can hide in a sheet of paper lying on a table, what does it mean to say that 'nothing is happening' somewhere?",
+   "kind": "big",
+   "hint": "Ask what you would have to check before you could honestly say it."
+  },
+  {
+   "q": "The resultant force is a stand-in that nobody is actually giving. Is a resultant real?",
+   "kind": "deep",
+   "hint": "The scooter moves exactly as the resultant says. Ask if a thing can be real without being a separate thing."
+  },
+  {
+   "q": "With four legs, the balance rules cannot say how a table shares its load. Yet the table 'knows': each leg carries a definite amount. Where is that answer kept?",
+   "kind": "deep",
+   "hint": "Think about what is different between two table legs that look the same."
+  },
+  {
+   "q": "You stay upright by swaying and correcting, many times a second. Is your stillness a state you are in, or something you do?",
+   "kind": "big",
+   "hint": "Compare yourself with a brick. Then compare yourself with a spinning top."
+  },
+  {
+   "q": "A zero made from 5 minus 5 and a zero made from 5,000 minus 5,000 look the same on paper. Are all zeros equal?",
+   "kind": "deep",
+   "hint": "Think about what each zero could turn into if one part were taken away."
+  },
+  {
+   "q": "A living root bridge, a dome and a tree all stand for centuries by balance. A bridge of steel must be repainted and repaired. What is the difference between a balance that is kept and a balance that is built once?",
+   "kind": "big",
+   "hint": "Ask what happens in each one when a small part weakens."
+  },
+  {
+   "q": "If the whole universe adds up to zero, as some physicists guess, is the universe something or nothing?",
+   "kind": "big",
+   "hint": "Go back to the paper on the table, and ask if 'adds up to zero' ever meant 'is not there'."
+  }
+ ],
+ "story": {
+  "title": "The Bridge That Was Busy Standing Still",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in the East Khasi Hills of Meghalaya. The people are imagined. What is real: Khasi and Jaintia villagers grow bridges from the living aerial roots of the rubber fig tree, guiding young roots across a stream through hollowed trunks of the areca palm or along bamboo. The roots thicken and join over many years, and the bridges last far longer than wood in this very wet place. 'Kong' is a respectful Khasi word for a woman. How strongly a root thickens where it is pulled has been studied only a little.",
+  "text": [
+   "It had rained for nine days in the hills below Sohra, and the stream under the root bridge ran brown and loud. Daphi, who was ten, sat at the near end of the bridge with her aunt, Kong Rimai, who looked after it. Two great rubber fig trees stood on the two banks. Their roots reached across the water and gripped each other like fingers, and flat stones lay along them for feet.",
+   "A man in a yellow raincoat came down the path with a tablet in a plastic bag. He was Mr Sundar, an engineer from Chennai, and he built bridges of steel. He had come to measure this one.",
+   "'How much can it carry?' he asked.",
+   "'Everyone who has ever needed to cross,' said Kong Rimai.",
+   "'I mean in numbers. Where is the drawing? Which member carries what?'",
+   "Kong Rimai smiled. 'Go to the middle and stand. Daphi will go with you.'",
+   "They walked out over the water. In the middle Mr Sundar stopped. Nothing moved. The bridge did not sway or creak. The mist hung in the trees. 'It is very solid,' he said. 'It is not doing anything at all.'",
+   "'Put your hand here,' said Daphi. She laid his palm on a root as thick as her wrist that ran along the side like a handrail. It was as tight as a drum string. She plucked a thinner root beside it, and it hummed.",
+   "'Tension,' said Mr Sundar, and his face changed. He pressed his boot on a fat root underfoot. 'And this one is in compression. It is being squeezed between the banks.' He began to draw on the tablet. Arrows went along the tight roots, pulling towards the two trees. Arrows went into the fat roots, pushing. An arrow pointed down for his own weight, and another for Daphi's. 'Every one of these is pulling or pushing, right now, with us standing here. They add up to nothing. That is the only reason we are not in the stream.'",
+   "'So it is doing something,' said Daphi.",
+   "'It is doing a great deal. It is doing exactly enough.' He frowned at the screen. 'But I cannot finish the sum. There are too many roots. If there were three, the balance rules would tell me the pull in each one. With three hundred, they cannot. The answer depends on how much each root stretches, and I do not know that.'",
+   "Kong Rimai had come out behind them without a sound. 'The tree knows,' she said. 'My grandmother's mother threaded these roots across through hollow areca trunks when they were thinner than string. Where a root is pulled hard, year after year, the tree grows that root thicker. Where a root does little, it stays thin. Nobody decided which root should carry what. They shared it out among themselves, and they are still sharing.'",
+   "'A steel bridge is strongest on the day it opens,' said Mr Sundar slowly. 'After that it only rusts.'",
+   "'This one was weakest on the day it opened,' said Kong Rimai.",
+   "Daphi walked to the far bank and back. She watched the handrail root as she went. She could not see it change. But when she stood near one tree, she felt that end of the bridge take her, firm under her feet. In the middle she felt held from both sides. 'When I move, the roots change who is carrying me,' she said. 'And the bridge looks the same the whole time.'",
+   "'From outside, still is always the same,' said Kong Rimai. 'Inside, it is never the same twice.'",
+   "Mr Sundar saved his drawing. It had forty arrows on it, and he knew it was not a tenth of them. 'Where does the bridge end?' he asked. 'I should mark the supports.'",
+   "Daphi looked. The roots ran into the trunks. The trunks ran down into the banks, and the banks were the hill. She could not find the place to put the mark."
+  ],
+  "epiphany": "The bridge that seemed to be doing nothing was pulling and pushing in every root at every moment. Its stillness was the sum of all that work, shared out afresh each time someone took a step.",
+  "ask": [
+   "Mr Sundar said the bridge was 'not doing anything', and then that it was 'doing a great deal'. What made him change his mind?",
+   "The engineer wanted a drawing with numbers. Kong Rimai said the tree knows. What does each kind of knowing give you that the other does not?",
+   "Daphi could not find where the bridge ends. Where would you put the mark, and why there?"
+  ],
+  "art": [
+   "A living root bridge over a brown, rushing stream between two large fig trees, in mist and rain.",
+   "A man in a yellow raincoat and a girl standing at the middle of the bridge, the girl placing his hand on a tight root.",
+   "A tablet screen showing a sketch of the bridge covered in arrows that pull along thin roots and push along thick ones.",
+   "The roots of the bridge running into the trunks, the trunks into the bank and the bank into the hill."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time, forces were thought to belong to motion. Aristotle, in the 4th century BCE, taught that a thing at rest in its proper place needs no explanation. This was believable, because a pot on a shelf shows no sign of effort. The first cracks came from weighing. In the 3rd century BCE, Archimedes of Syracuse proved the rule by which unequal weights balance on a beam. A still beam, he showed, obeys exact laws. In 1586 Simon Stevin worked out how slanting forces balance. In 1687 Pierre Varignon in France and Isaac Newton in England each published the rule for adding forces into one resultant. Stillness then became a special case of the same law that governs motion: the case where the resultant is zero. In 1816 Sophie Germain won a prize for the mathematics of bending plates, and others built on it to find the forces inside solid things. In the same years David Brewster found that strained glass shows coloured bands in polarised light, so that the hidden forces in a still thing could be seen.",
+  "who": "Aristotle, Archimedes, Simon Stevin, Pierre Varignon, Isaac Newton, Sophie Germain, David Brewster",
+  "when": "From the 4th century BCE to about 1816 CE",
+  "wrong_idea": "A thing at rest has no forces on it, and rest needs no explanation."
+ },
+ "roots": {
+  "context": "You have been counting the forces on still things and finding that they add up to zero. Now we ask what that kind of zero tells us about stillness, about life and about the world.",
+  "deep_truth": {
+   "truth": "In the Sharing Bands test the ruler hung still with the bag at every place you tried. From across the room it looked the same each time. Yet the two bands were different lengths each time, so the forces were different each time. Stillness told you only that the forces added up to zero. A zero that is a sum can be made in many ways, with small forces or with large ones.",
+   "habit": "When a thing is still we say that 'nothing is happening', and we treat zero as meaning 'nothing there'. That habit hides every force that takes part in a balance, and it makes rest look empty.",
+   "evidence": "With the bag in the middle, the two bands should be the same length. With the bag near one end, that band should be clearly longer and the other shorter, while the ruler is just as still. The sheet of paper on the table is the same finding with bigger numbers: about 6,200 newtons down, about 6,200 up, and no sign of either."
+  },
+  "three": {
+   "who_am_i": "When you stand still you are swaying and correcting, and the cells in every leaf of you, so to speak, are doing the same: your muscles pull against each other, and the air pushes on your skin while your body pushes back. Your calm is made of many forces that meet. Knowing this, you can ask what else in you looks like 'nothing' and is really a balance.",
+   "what_is_life": "A crisp leaf is water pushing out and a wall pulling in. A standing heron is muscles answering each small tilt. Living beings do not find balance once and keep it. They keep making it, and when they stop, they wilt or fall.",
+   "what_is_this_world": "Mountains float on deep roots, the air is held up by the air below, and a spacecraft can sit where two pulls and its own motion balance. Much of what looks fixed in the world is a balance. Some physicists guess that the whole universe adds up to zero, and nobody has yet been able to test this."
+  },
+  "thread": "A zero that comes from adding does not mean absence. The ruler, the paper and the bridge each showed a zero with a great deal inside it. So when something looks like nothing, it is fair to ask what is balanced there. Before anything, there is infinite potential that adds up to zero, a perfect balance, and this is consciousness, the ground from which the many things come. The science of this lesson cannot prove that. It does show that 'adds up to zero' and 'full of forces' can both be true of one sheet of paper. Many scientists stop at that point, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Tao Te Ching, chapter 42",
+    "teaching": "The ten thousand things carry yin on their backs and hold yang in their arms. By the blending of these two breaths they reach harmony.",
+    "link": "Laozi speaks of two opposite tendencies in everything, whose meeting is harmony. A still ruler gives a small picture that can be measured: two opposite pulls whose meeting is rest. The verse is about all of nature, and the ruler is one case."
+   },
+   {
+    "source": "Samkhya Karika of Ishvarakrishna, verses 12 and 13",
+    "teaching": "The three tendencies of nature hold each other down, support each other and act together. Like the wick, the oil and the flame of a lamp, they are unlike each other and work as one.",
+    "link": "In a tensegrity sculpture the wires pull and the sticks push, and neither could stand without the other. Samkhya says something of this shape about the whole of nature. The sculpture can be tested, and the teaching is a way of seeing."
+   },
+   {
+    "source": "Tirukkural of Thiruvalluvar, kural 118",
+    "teaching": "To stay even and not lean to one side, like a weighing balance that holds level and weighs truly, is the ornament of the wise.",
+    "link": "Thiruvalluvar uses the balance beam as a picture of a fair mind. A beam stands level only when it lets both pans pull with their full weight. It does not become level by ignoring one of them."
+   }
+  ],
+  "science": [
+   {
+    "text": "A body at rest can carry forces of any size, as long as their resultant and their turning effects are zero.",
+    "status": "settled"
+   },
+   {
+    "text": "The total energy of the universe may be exactly zero, with the energy of matter cancelled by the negative energy of gravity. This was suggested by Edward Tryon in 1973.",
+    "status": "idea"
+   }
+  ],
+  "other_view": {
+   "who": "The Charvaka school of ancient India, and many physicists today",
+   "view": "The Charvakas held that only what the senses show us exists, and that there is no hidden ground behind matter. Many physicists would agree in their own way. For them a zero resultant is arithmetic. It tells us how forces add, and it tells us nothing about consciousness or about where the universe came from."
+  },
+  "practice": {
+   "title": "Find the balance in standing",
+   "mins": 3,
+   "say": "Stand with your feet together near a wall or a chair you can touch. Look at one spot. Now close your eyes. Notice your body moving a little, forward, back, to the side. Do not stop it. Feel your ankles and toes answer each small lean. Stay for ten slow breaths. Open your eyes and notice how the swaying gets smaller. You were never simply still. You were balancing the whole time.",
+   "kid": "Stand with your feet together near a wall. Close your eyes and feel your body sway a little. Feel your ankles and toes answer each lean. Stay for ten slow breaths, then open your eyes."
+  },
+  "ask": [
+   "When you feel calm, is that because nothing is pushing on you, or because the pushes balance?",
+   "Think of something in your home that has not moved for years. What forces has it been carrying all that time?",
+   "If two zeros can be different inside, how would you find out what is inside one?"
+  ],
+  "art": "A child standing with eyes closed, drawn in outline, with pairs of small opposite arrows at the ankles, the knees and the skin, and a faint level balance beam behind."
+ },
+ "open_questions": [
+  {
+   "q": "Does the energy of the whole universe add up to zero?",
+   "why_open": "Rough estimates of the positive energy of matter and the negative energy of gravity are of similar size. Einstein's theory gives no agreed way to add up energy for a whole universe, so physicists cannot yet say if the question has an exact answer."
+  },
+  {
+   "q": "What is the push that is making the universe expand faster?",
+   "why_open": "In 1998 two teams of astronomers found that the expansion is speeding up. The cause is called dark energy. Nobody knows what it is, or why it is the strength that it is."
+  },
+  {
+   "q": "How do living cells sense the forces on them and set their own inner tension?",
+   "why_open": "Some of the sensor proteins are known, and cells clearly respond to stretch and squeeze. How a cell adds up many forces and decides to grow, divide or stiffen is only partly understood, and the tensegrity picture is still debated."
+  },
+  {
+   "q": "How much does a living root thicken in answer to the pull it carries?",
+   "why_open": "Trees are known to add wood where they are strained. For the aerial roots of living bridges this has been measured in only a few studies, and engineers cannot yet predict the strength of a growing bridge."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "The DeepKids philosophy: before anything there is infinite potential that adds up to zero, a perfect balance; many views; India first; saying where science runs out"
+  ],
+  "science": [
+   "Archimedes, 'On the Equilibrium of Planes', 3rd century BCE",
+   "Simon Stevin, 'De Beghinselen der Weeghconst', 1586",
+   "Pierre Varignon, 'Projet d'une nouvelle mécanique', 1687",
+   "Isaac Newton, 'Principia', 1687, corollaries to the laws of motion",
+   "Robert Hooke, 'A Description of Helioscopes', 1675, for the hanging chain and the arch",
+   "Johann Bernoulli, letter to Varignon on virtual work, 1717",
+   "Jean d'Alembert, 'Traité de dynamique', 1743",
+   "Claude-Louis Navier, lectures on the strength of structures, 1826",
+   "John Henry Pratt, 'On the attraction of the Himalaya Mountains', Philosophical Transactions, 1855, and George Airy's reply in the same year",
+   "Henry Cavendish, 'Experiments to determine the density of the Earth', Philosophical Transactions, 1798",
+   "Donald Ingber, 'Cellular tensegrity', Journal of Cell Science, 1993, and Steven Heidemann's critiques",
+   "Ferdinand Ludwig and others, 'Living bridges using aerial roots of Ficus elastica', Scientific Reports, 2019",
+   "Edward Tryon, 'Is the universe a vacuum fluctuation?', Nature, 1973",
+   "Indian Space Research Organisation, Aditya-L1 mission pages, 2024",
+   "Samkhya Karika of Ishvarakrishna, verses 12 and 13. Tao Te Ching, chapter 42. Tirukkural, kural 118"
+  ]
+ },
+ "playtest": {
+  "note": "Written from reading and working out on paper, not yet tried at home. The main investigation uses a 30 centimetre ruler, two rubber bands from the same packet, thread, a clothes hanger or a broom handle laid across two chair backs, a second ruler for measuring, and a small cloth pouch holding about ten coins or two spoons of rice. Hang everything low, about a hand-width above a folded towel, so that nothing can fall far. Keep the pouch light and tie the knots twice. Rubber bands are not perfect springs, so expect the pattern clearly and the sums only roughly. If the two bands are unequal, swap them and repeat. The backup, if no rubber bands are at hand, is two hair ties or two strips cut from one old balloon.",
+  "main_investigation": "The Sharing Bands test: when a ruler hangs still from two rubber bands, how do the bands share a load as the load is moved? The child hangs the ruler from two equal bands near its ends, hangs the pouch at the middle and measures each band's length. The child then guesses what will happen to each band when the pouch is moved to the quarter mark and to one end, and measures three times at each place. Expected: the band nearer the pouch gets longer, the other gets shorter, and the two lengths added together stay about the same.",
+  "verify": [
+   "With ordinary thin rubber bands and a pouch of about 60 to 70 grams, the change in band length between the middle and the end positions should be big enough to measure, a centimetre or more. Try it with two kinds of band and adjust the weight of the pouch if needed.",
+   "The sum of the two band lengths should stay the same within a few millimetres if the bands are alike and not stretched close to their limit.",
+   "A4 paper has an area of about 624 square centimetres. Air pressure at sea level is about 10.1 newtons per square centimetre. The lesson says about 6,200 newtons on one face.",
+   "Otto von Guericke's half-balls: the public demonstrations were in 1654 and 1657. The lesson says 'in the 1650s' and 'two teams of horses'.",
+   "Torricelli's barometer: 1643 or 1644. The lesson says 'in the 1640s'.",
+   "Turgor pressure in leaf cells is commonly about 4 to 8 times the pressure of the air, and a car tyre is pumped to about 2 times. The lesson says 'several times the pressure in a car tyre'.",
+   "A standing person with eyes shut sways by about a centimetre.",
+   "Flamingos stand on one leg with very little muscle effort (study by Young-Hui Chang and Lena Ting, 2017).",
+   "The touch-me-not folds by moving water out of cells at the base of each leaflet.",
+   "Plumb-line result near the Himalaya: observed deflection about a third of the expected value (5.2 against 15.9 seconds of arc at Kaliana). Pratt and Airy both published in 1855. Crust under the Himalaya about 70 kilometres thick.",
+   "Gol Gumbaz, Vijayapura: finished in 1656, inner diameter of the dome about 38 metres.",
+   "Hooke's rule of the hanging chain and the arch, 1675. Gaudí's hanging model for the church of the Colònia Güell.",
+   "Howrah Bridge: check that describing its hangers and suspended span as working in tension is fair, since it is a cantilever bridge with a suspended span and not a cable suspension bridge. If in doubt, keep only the Bandra-Worli Sea Link.",
+   "Kenneth Snelson's sculpture of 1948 and Buckminster Fuller's naming of tensegrity. Kurilpa Bridge, Brisbane, 2009.",
+   "Navier's method for structures with more supports than the balance rules can solve, 1826.",
+   "Johann Bernoulli, 1717. Jean d'Alembert, 1743. Varignon, 1687.",
+   "Sophie Germain's prize of the Paris Academy of Sciences, 1816, and the Academy not admitting women as members at the time.",
+   "David Brewster and coloured bands in strained glass, about 1815 to 1816. A bent clear plastic ruler seen through polarising sunglasses in front of a phone or laptop screen shows coloured bands.",
+   "Water pressure at 1 kilometre depth is about 100 times air pressure, about 1,000 newtons per square centimetre.",
+   "Cavendish, 1798, and John Michell's design of the apparatus. The force between the balls was less than a millionth of a newton.",
+   "Air pressure halves about every 5.5 kilometres, and is about a third of sea-level pressure on the summit of Everest.",
+   "Aditya-L1 reached its orbit round L1 on 6 January 2024, about 15 lakh kilometres from the Earth. Project director Nigar Shaji.",
+   "Einstein's static universe, 1917. Lemaître, 1927. Hubble, 1929. Eddington, 1930. Dark energy found in 1998.",
+   "Samkhya Karika verses 12 and 13 for the three tendencies and the lamp. Date of the Karika: about the 4th or 5th century CE. The definition of nature unshown as the balance of the three is usually cited from Samkhya Sutra 1.61, a later text. The lesson says only 'a later Samkhya text'.",
+   "Tao Te Ching chapter 42. Tirukkural kural 118.",
+   "The story's details of living root bridges: roots guided through hollowed areca trunks, bridges lasting many generations, and 'Kong' as a respectful Khasi word for a woman. The claim that a pulled root grows thicker is stated in the story by a character and marked as little studied in the note.",
+   "The India Meteorological Department's use of the Coriolis force in explaining cyclone spin."
+  ],
+  "flashcard_words": [
+   "force", "newton", "gravity", "weight", "friction", "resultant force", "net force", "balanced forces", "equilibrium", "support", "load", "share", "turning effect", "centre of gravity", "plumb line", "tension", "compression", "link", "arch", "dome", "cable", "tensegrity", "spoke", "air pressure", "square centimetre", "barometer", "strain", "turgor pressure", "cell wall", "wilt", "sway", "sensor", "crust", "isostasy", "density", "stable balance", "inertia", "fictitious force", "cyclone", "energy", "dark energy", "thruster"
+  ]
+ }
+}

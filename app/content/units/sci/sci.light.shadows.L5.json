@@ -1,0 +1,607 @@
+{
+ "id": "sci.light.shadows.L5",
+ "title": "Shadows: how a shadow's length gives the Sun's height, and how a tilted stick becomes a clock",
+ "level": 5,
+ "summary": {
+  "text": "A pencil and a temple tower stand in the same sunlight. Why is each shadow the same number of times longer than the thing that made it? In this lesson you draw a small picture that predicts a real shadow before the torch is switched on. You turn a shadow's length into the height of the Sun, measured as an angle. Then you find out why a good sundial needs a tilted stick, and why a sundial and a clock do not agree.",
+  "art": "A pencil standing in a lump of dough and a tall temple tower side by side, each with a shadow, and one dotted slanting line of sunlight touching the top of each."
+ },
+ "intro": {
+  "hook": "Stand a pencil and a tall bottle side by side in the light from a window or a far torch. The bottle's shadow is longer. Is it longer by the same number of times that the bottle is taller?",
+  "text": "Most people guess that a shadow is as long as it happens to be. In fact a shadow follows a strict rule, and you can work out its length with a ruler and a drawing before you make it. That rule let people read the height of the Sun without ever looking at the Sun. It also let them build clocks from stone and work out where on the Earth they stood. Today you test the rule yourself. Remember that we study the Sun only through shadows. Nobody looks at the Sun, because its light harms eyes.",
+  "art": "A child kneeling by a sheet of paper, measuring the shadow of a pencil with a ruler, with a torch far away on a stool."
+ },
+ "outcomes": [
+  "I can show that, in the same sunlight, every upright thing has a shadow the same number of times its own height.",
+  "I can turn a shadow's length into the Sun's height angle, using a scale drawing or a table.",
+  "I can predict the length of a shadow with a scale drawing before I make the shadow.",
+  "I can work out how high the noon Sun climbs in my town from the town's latitude.",
+  "I can explain why a sundial's stick is tilted, and why the tilt is different in Chennai and in Jaipur.",
+  "I can explain two reasons why a sundial and a clock show different times.",
+  "I can give one argument for and one against India having two clock times."
+ ],
+ "explanations": [
+  {
+   "concept": "In the same sunlight, every upright thing has a shadow the same number of times its own height",
+   "status": "defined",
+   "definition": "At one moment and in one place, the length of a shadow divided by the height of the upright thing that makes it gives the same number for every thing.",
+   "description": "Stand a 10 centimetre pencil and a 20 centimetre ruler upright in the same patch of sunlight. Suppose the pencil's shadow is 15 centimetres long. Then the ruler's shadow is 30 centimetres long. Each shadow is one and a half times the height of its maker. A lamp post, a coconut palm and you all have the same number at that moment. This happens because the Sun is very far away, so its rays reach your town side by side, all slanting at the same angle. An earlier lesson on shadows showed that sunlight arrives almost parallel. Here we use that fact to do sums.",
+   "examples": [
+    "At a moment when a 1 metre stick has a 50 centimetre shadow, a child 130 centimetres tall has a shadow of 65 centimetres.",
+    "If a gopuram's shadow is 30 metres long at the moment a 1 metre stick has a 60 centimetre shadow, the gopuram is 50 metres tall, because 30 divided by 0.6 is 50.",
+    "A nearby torch does not obey this rule exactly, because its rays spread out from one small lamp. The farther away the torch is, the closer it comes to the rule."
+   ],
+   "perspectives": [],
+   "one_view": "This is a measured fact about straight, nearly parallel rays, and every careful measurement agrees with it.",
+   "art": "Three upright things of different heights in a row with slanting parallel rays, and the label 'shadow = 1.5 x height' under each.",
+   "context": "This card gives the rule that the rest of the lesson uses: one number for every shadow in the same sunlight."
+  },
+  {
+   "concept": "That one number tells you the Sun's height, which is measured as an angle",
+   "status": "defined",
+   "definition": "The Sun's height angle, also called its altitude, is the angle between the flat ground and the direction the sunlight comes from. It is 0 degrees when the Sun is on the horizon and 90 degrees when the Sun is straight overhead.",
+   "description": "The Sun is about 15 crore kilometres away all day, so 'height' here cannot mean kilometres. It means how steeply the sunlight comes down. We measure that steepness as an angle. A full turn is 360 degrees, and a quarter turn, from flat ground to straight up, is 90 degrees. When the shadow is exactly as long as the stick, the sunlight comes down at 45 degrees, halfway between flat and straight up. A longer shadow means a lower Sun. A shorter shadow means a higher Sun. So a ruler laid along a shadow reads the Sun's height, and nobody has to look up.",
+   "examples": [
+    "Sun at 60 degrees: a 10 centimetre stick has a shadow of about 5.8 centimetres.",
+    "Sun at 45 degrees: the shadow is 10 centimetres, the same as the stick.",
+    "Sun at 30 degrees: the shadow is about 17.3 centimetres.",
+    "Sun at 15 degrees: the shadow is about 37 centimetres.",
+    "Sun at 5 degrees: the shadow is about 114 centimetres, more than eleven times the stick."
+   ],
+   "perspectives": [],
+   "one_view": "The link between a shadow's length and the angle of the light is geometry, and it gives the same answer to everyone who measures.",
+   "art": "A stick and its shadow forming a triangle with the slanting ray, the angle at the shadow's tip marked, and a small table of five angles and shadow lengths.",
+   "context": "This card turns the shadow number into an angle, so that a shadow can report how high the Sun is."
+  },
+  {
+   "concept": "A small scale drawing predicts a real shadow before the light is switched on",
+   "status": "defined",
+   "definition": "A scale drawing is a picture in which every length is made smaller by the same number of times. Its angles stay the same as the real ones, so a line drawn on it shows where real light will go.",
+   "description": "Draw the floor as a line. Draw the stick 1 centimetre tall for every 10 real centimetres. Mark where the torch's lamp will be, using the same scale. Now rule a straight line from the lamp through the top of the stick down to the floor line. The place where your line meets the floor is the tip of the shadow. Measure it, multiply by 10, and you have the real length. The drawing works because light travels in straight lines, and because making a triangle smaller does not change its angles. Two triangles with the same angles and different sizes are called similar triangles.",
+   "examples": [
+    "A torch lamp 50 centimetres above the floor and 80 centimetres from a 10 centimetre stick gives a shadow of 20 centimetres. On a drawing ten times smaller, the shadow line is 2 centimetres.",
+    "The sum for a lamp is: shadow = stick height x distance to lamp, divided by lamp height minus stick height. Here that is 10 x 80 divided by 40, which is 20.",
+    "Architects make the same kind of drawing to see where a new building's shadow will fall on its neighbours."
+   ],
+   "perspectives": [
+    {
+     "who": "Aryabhata, in the Aryabhatiya, Ganita section, written in 499 CE",
+     "explanation": "Aryabhata gives a rule in verse for the shadow that a lamp on a post throws from an upright stick. It is the same sum as the one on this card. Shadow sums were a regular part of Indian mathematics books for many centuries after him."
+    },
+    {
+     "who": "Greek writers, telling of Thales of Miletus, about 600 BCE",
+     "explanation": "Thales is said to have found the height of a pyramid in Egypt by measuring its shadow at the moment his own shadow was as long as he was tall. The story was written down long after his time, so nobody can be sure it happened that way."
+    }
+   ],
+   "art": "A sheet of squared paper with a small drawing of a lamp, a stick and a ruled line to the floor, beside the real set-up ten times larger.",
+   "context": "This card shows how to work out a shadow on paper first, which is the main test of this lesson."
+  },
+  {
+   "concept": "You can work out how high the noon Sun climbs in your town from the town's latitude",
+   "status": "defined",
+   "definition": "Latitude is how far north or south of the equator a place is, measured as an angle from 0 degrees at the equator to 90 degrees at a pole. On the two days of equal day and night, the noon Sun's height is 90 degrees minus the latitude.",
+   "description": "Chennai is at about 13 degrees north. On the days of equal day and night, in March and September, its noon Sun stands at 90 minus 13, which is 77 degrees. The Earth's axis, the line the Earth spins around, leans by about 23.4 degrees. Because of this lean, the noon Sun climbs 23.4 degrees higher in June and sinks 23.4 degrees lower in December. In Delhi, at about 28.6 degrees north, the June noon Sun reaches about 85 degrees and the December noon Sun only about 38 degrees. An earlier lesson showed that the noon shadow changes with the season. This sum says by how much.",
+   "examples": [
+    "Delhi in late December: a 1 metre stick has a noon shadow of about 1.28 metres.",
+    "Delhi in late June: the same stick has a noon shadow of about 9 centimetres.",
+    "Chennai in late June: the sum gives 90 minus 13 plus 23.4, which is more than 90. This means the noon Sun has passed overhead and stands a little to the north, so the shadow points south.",
+    "Thiruvananthapuram, at about 8.5 degrees north, has a December noon Sun at about 58 degrees, far higher than Delhi's."
+   ],
+   "perspectives": [],
+   "one_view": "The lean of the Earth's axis and the latitudes of towns are measured, and the sum is geometry.",
+   "art": "A globe with a tilted axis, three dots for Thiruvananthapuram, Chennai and Delhi, and beside each a small stick with its December and June noon shadows.",
+   "context": "This card gives the sum that links a town's place on the Earth to the height of its noon Sun."
+  },
+  {
+   "concept": "On a day of equal day and night, the noon shadow tells you your latitude",
+   "status": "defined",
+   "definition": "On the two days each year when day and night are equal, the angle between an upright stick and the sunlight at noon is the same as the latitude of the place.",
+   "description": "Turn the last sum around. If you measure the noon shadow in March or September, you can find your latitude without a map. Indian astronomers did exactly this. They used an upright stick 12 finger-widths tall. A finger-width was called an angula, and the stick was called a shanku. They named each town by the length of its noon shadow on the day of equal day and night. For a town near Ujjain the shadow was about 5 angulas. For a town near Chennai it would be under 3, and near Delhi about 6 and a half. A traveller who measured that shadow knew how far north the town was.",
+   "examples": [
+    "At the equator the noon shadow on that day has no length, because the Sun is overhead.",
+    "At Srinagar, about 34 degrees north, a 12 angula stick would have a noon shadow of about 8 angulas on that day.",
+    "Sailors later found latitude the same way, by measuring the noon Sun's height with an instrument that used a shadow or a mirror, so that nobody looked at the Sun."
+   ],
+   "perspectives": [
+    {
+     "who": "The Surya Siddhanta, an Indian astronomy text, in its chapter on direction, place and time",
+     "explanation": "The text teaches how to find east and west, the latitude of a place and the time of day from the shadow of a 12 angula stick. Scholars think the text reached its present form over several centuries, so it has no single date."
+    },
+    {
+     "who": "The Zhoubi Suanjing, a Chinese text on the shadow stick, compiled about 2,000 years ago",
+     "explanation": "Chinese astronomers used an upright stick 8 chi tall, about 2 metres, and measured its noon shadow on the longest and shortest days. They used the shadow to fix the calendar."
+    }
+   ],
+   "art": "A short upright stick marked in 12 finger-widths with a shadow measured in the same marks, and a map of India showing three towns with their shadow lengths.",
+   "context": "This card shows how one shadow, measured on the right day, tells a person how far north they are."
+  },
+  {
+   "concept": "A long line of shadow measurements showed that an old rule about the Earth was wrong",
+   "status": "defined",
+   "definition": "If the Earth were flat, the noon shadow would change by the same amount for every equal step north. It does not, and that is evidence that the ground is curved.",
+   "description": "An old Chinese rule said that the noon shadow of an 8 chi stick grows by 1 cun, about a thumb-width, for every 1,000 li you travel north. The rule assumed a flat Earth under a nearby Sun. It was trusted for centuries. In about 724 CE the Buddhist monk and astronomer Yi Xing, with the official Nangong Yue, sent teams to measure shadows at places along a north to south line, and to measure the ground between them. The shadows changed far faster than the rule said, and not by equal steps. The old rule was given up. An earlier lesson told how Eratosthenes used two shadows in Egypt to measure the whole Earth.",
+   "examples": [
+    "Two shadows cannot tell a curved Earth under a far Sun from a flat Earth under a near Sun. Both pictures can be made to fit two measurements.",
+    "Three or more places in a line can tell them apart, because a flat Earth and a round Earth predict different third shadows."
+   ],
+   "perspectives": [
+    {
+     "who": "The Zhoubi Suanjing and the astronomers who followed it",
+     "explanation": "The Earth is flat and the Sun circles above it at a height that can be worked out from shadows. This fitted the measurements they had, which were all from a small part of China."
+    },
+    {
+     "who": "Yi Xing's survey teams, about 724 CE",
+     "explanation": "Measured over a long distance, the shadows do not follow the rule. The teams trusted their measuring ropes and shadow sticks over the old book."
+    }
+   ],
+   "art": "A line of four shadow sticks on a curved ground, each with a different shadow, and a surveyor with a measuring rope between two of them.",
+   "context": "This card shows how careful shadow measuring overturned a trusted rule and pointed to a curved Earth."
+  },
+  {
+   "concept": "An upright stick makes an uneven clock",
+   "status": "defined",
+   "definition": "The shadow of an upright stick turns faster at some hours than at others, and it points in different directions at the same hour in different seasons.",
+   "description": "The Earth turns once in 24 hours. A full turn is 360 degrees, so the Earth turns 15 degrees every hour. You might expect a stick's shadow to turn 15 degrees every hour too. It does not. The shadow of an upright stick crawls round slowly in the morning and swings round fast near noon. In Chennai in April the swing near noon is very fast, because the Sun passes almost overhead. The direction for 'three o'clock' also moves between December and June. An upright stick still shows noon well. For the other hours you would need a different set of marks for every week of the year.",
+   "examples": [
+    "People in many lands did use upright sticks, and made separate hour marks for different months.",
+    "Your own body is an upright stick. Where your shadow points at 4 o'clock in December is not where it points at 4 o'clock in June."
+   ],
+   "perspectives": [],
+   "one_view": "The uneven turning of an upright stick's shadow can be measured by anyone on a sunny day, and it follows from the tilt of the Sun's path across the sky.",
+   "art": "A top view of an upright stick with hour shadows drawn as lines, bunched together in the morning and spread wide near noon.",
+   "context": "This card shows the problem that sundial makers had to solve: an upright stick does not keep even hours."
+  },
+  {
+   "concept": "A stick tilted to point along the Earth's axis keeps even hours, and the tilt equals your latitude",
+   "status": "defined",
+   "definition": "The shadow-casting part of a sundial is called the gnomon. When its edge is set parallel to the Earth's axis, its shadow turns evenly by 15 degrees each hour around that edge, on every day of the year.",
+   "description": "The sky seems to turn around one line, the Earth's axis. If the stick lies along that same line, the Sun circles the stick evenly, and the shadow marks even hours in every season. To set a stick along the axis, point it north and tilt it up from the flat ground by an angle equal to your latitude. In Chennai that is about 13 degrees, a gentle slope. In Jaipur it is about 27 degrees. At the North Pole the stick would stand straight up. So a sundial is made for one latitude, and one carried far north or south without changing its tilt shows the wrong time.",
+   "examples": [
+    "A tilted gnomon in India points to a spot in the northern night sky very near the Pole Star.",
+    "A dial plate fixed at right angles to the tilted stick has hour lines exactly 15 degrees apart. A flat dial on the ground needs lines worked out for its latitude.",
+    "At the equator the stick lies flat, pointing north."
+   ],
+   "perspectives": [
+    {
+     "who": "Ibn al-Shatir, timekeeper of the great mosque of Damascus, in about 1371 CE",
+     "explanation": "He built a large flat sundial whose gnomon was set along the Earth's axis. It is among the oldest known dials of this kind. Astronomers of the Islamic world had worked out the mathematics of such dials before him."
+    },
+    {
+     "who": "Makers of older sundials in Egypt, Greece, India and China",
+     "explanation": "They used upright sticks or bowls and divided the daylight into twelve parts, so an hour was long in summer and short in winter. For farm work and prayer times this suited people well, and it needed no sums."
+    }
+   ],
+   "art": "A globe with its axis drawn through it and a small sundial at Chennai and another at Jaipur, each gnomon parallel to the axis.",
+   "context": "This card explains the tilted stick of a sundial, and why the tilt is different in each town."
+  },
+  {
+   "concept": "A bigger sundial reads smaller pieces of time: the Samrat Yantra of Jaipur",
+   "status": "defined",
+   "definition": "On a sundial, the larger the instrument, the farther the shadow's edge moves each second, so smaller amounts of time can be read.",
+   "description": "On a sundial the size of your hand, the shadow creeps about a millimetre in several minutes. Sawai Jai Singh, the ruler of Jaipur, wanted to read seconds. Between about 1724 and 1735 he had five observatories built, at Delhi, Jaipur, Ujjain, Varanasi and Mathura. People call them Jantar Mantar. The largest sundial, the Samrat Yantra in Jaipur, has a gnomon wall about 27 metres high, tilted at Jaipur's latitude. Its shadow falls on curved marble scales and moves about 1 millimetre each second. A person can watch time move. Masons and astronomers whose names were mostly not recorded cut and set those scales.",
+   "examples": [
+    "The scales of the Samrat Yantra are marked to 2 seconds of time.",
+    "The shadow's edge is not perfectly sharp, because the Sun is a disc about half a degree wide and not a point. This fuzzy edge limits how exact any sundial can be, however large it is.",
+    "Observers there found a trick for the fuzzy edge: hold a thin thread or a straw near the scale and watch its small sharp shadow instead."
+   ],
+   "perspectives": [],
+   "one_view": "The size and markings of the instrument can be measured today, and the reason bigger dials read finer is plain geometry.",
+   "art": "The great triangular wall of the Samrat Yantra with its curved scales on both sides and a small figure reading the edge of the shadow.",
+   "context": "This card shows how engineers in India made a shadow clock exact, and what stops it from being more exact."
+  },
+  {
+   "concept": "A sundial runs up to about 16 minutes ahead of or behind a steady clock",
+   "status": "defined",
+   "definition": "The time from one Sun's noon to the next is not exactly the same all year. The difference between sundial time and steady clock time on any date is called the equation of time.",
+   "description": "A good clock ticks evenly. The Sun does not keep even days. Two things cause this. The Earth's path round the Sun is a slightly squashed circle, so the Earth moves faster in January than in July. And the Earth's axis leans. Together they make some days by the Sun about half a minute longer than 24 hours, and others about 20 seconds shorter. The small differences pile up. In early November a sundial is about 16 minutes ahead of a steady clock. In mid February it is about 14 minutes behind. Only four times a year do the two agree.",
+   "examples": [
+    "Sundial makers often carve a table or a curve on the dial, so the reader can add or take away the right number of minutes for the date.",
+    "Mark the tip of a stick's shadow at the same clock time once a week for a year. The marks make a tall, thin figure of eight. It is called an analemma."
+   ],
+   "perspectives": [],
+   "one_view": "The difference is measured every day by observatories and matches the Earth's known path and lean.",
+   "art": "A figure-of-eight of dots on a floor beside a stick, with months written beside the dots, and a small graph that wiggles above and below a middle line.",
+   "context": "This card gives the first reason a sundial and a clock disagree: the Sun's days are not all the same length."
+  },
+  {
+   "concept": "Clock time is an agreement: all of India uses the Sun's time of one line on the map",
+   "status": "defined",
+   "definition": "Longitude is how far east or west a place is, measured as an angle. The Sun's noon comes 4 minutes later for every degree of longitude you go west. Indian Standard Time is the steady clock time of the line at 82.5 degrees east.",
+   "description": "The Earth turns 360 degrees in 24 hours, which is 1 degree every 4 minutes. So the Sun's noon reaches Kolkata about an hour before it reaches Mumbai. Once, each big city kept its own time. Railways and the telegraph made that confusing, because a timetable needs one time. From 1906 the government used one time for the country, taken from a line that passes near Mirzapur in Uttar Pradesh. A watch in Dibrugarh in Assam and a watch in Dwarka in Gujarat now show the same time. Their sundials differ by nearly two hours. An earlier lesson showed that the Sun's noon is rarely at 12 on the clock. This is the second reason why.",
+   "examples": [
+    "Dibrugarh is about 12.4 degrees east of the line, so its Sun's noon comes about 50 minutes before 12 on the clock.",
+    "Kochi is about 6.2 degrees west of the line, so its Sun's noon comes about 25 minutes after 12 on the clock.",
+    "To check a sundial against a watch, a person makes two corrections: one for longitude and one for the date."
+   ],
+   "perspectives": [
+    {
+     "who": "Indian astronomers from about the 5th century CE, including the authors of the Surya Siddhanta",
+     "explanation": "They counted time from one north to south line passing through Ujjain, and gave rules for correcting it for towns to the east and west. This is the same idea as a standard line, used many centuries before railways."
+    },
+    {
+     "who": "People in Kolkata and Mumbai in the early 1900s",
+     "explanation": "Many did not want to give up their city's own time, which matched their own Sun. Both cities kept a local time for years after 1906."
+    }
+   ],
+   "art": "A map of India with the line at 82.5 degrees east drawn through it, and small sundials at Dibrugarh, Mirzapur, Kochi and Dwarka each showing a different shadow at the same clock time.",
+   "context": "This card gives the second reason a sundial and a clock disagree: the clock follows one line on the map, and the shadow follows the place."
+  },
+  {
+   "concept": "Should India have two clock times? Scientists and governments disagree",
+   "status": "debated",
+   "definition": "A time zone is a region that agrees to use one clock time. India uses one time zone. Some scientists argue for two.",
+   "description": "In the far north-east of India the Sun rises and sets much earlier than in the west. In June the sky in Dibrugarh is bright well before 5 in the morning by the clock, and dark by early evening. Offices and schools follow the clock, so many daylight hours pass before work begins, and lights burn in the evening. In 2018 scientists at the National Physical Laboratory in Delhi, which keeps India's official time, proposed two time zones one hour apart. The government has so far kept one. Both sides have real reasons.",
+   "examples": [
+    "Tea gardens in Assam have long used 'bagan time', which is one hour ahead of the clock, so that work fits the daylight.",
+    "Russia has eleven time zones. China is as wide as India and wider, and uses one."
+   ],
+   "perspectives": [
+    {
+     "who": "Scientists of the National Physical Laboratory, Delhi, in a paper of 2018",
+     "explanation": "A second time zone for the north-eastern states would match working hours to daylight, save electricity for lighting and suit people's sleep. They showed that the official clocks could keep two times without trouble."
+    },
+    {
+     "who": "The Government of India, in replies given in Parliament",
+     "explanation": "One time keeps trains, flights and offices across the country in step. A time border would mean resetting watches when crossing it, and a mistake on a railway could cause an accident."
+    },
+    {
+     "who": "Tea garden communities of Assam",
+     "explanation": "They did not wait for a law. They set work by the Sun and kept the official clock for trains and offices. Their answer is to use two times side by side."
+    }
+   ],
+   "art": "A map of India split by a dotted line in the east, with an early sunrise over tea bushes on one side and a later sunrise over a western shore on the other.",
+   "context": "This card shows that clock time is a choice people argue about, with evidence on each side."
+  },
+  {
+   "concept": "The shadow rule works on the Moon and on Mars",
+   "status": "defined",
+   "definition": "Sunlight travels in straight lines everywhere, so the length of a shadow and the height of the Sun give the height of a mountain or a crater wall on another world.",
+   "description": "In 1610 Galileo Galilei looked at the Moon through a small telescope and saw points of light in the dark part, close to the line between lunar day and night. He reasoned that they were mountain tops catching the Sun while their feet were still in shadow. From the lengths involved he worked out that some lunar mountains were several kilometres high. Today spacecraft measure craters the same way. Near the Moon's poles the Sun always stays very low, so the floors of some deep craters have been in shadow for a very long time. India's Chandrayaan-1 carried an instrument whose data showed water ice in such craters.",
+   "examples": [
+    "The Mars rovers Spirit and Opportunity, which landed in 2004, each carried a small sundial. Scientists used its shadow to set the cameras' colours, and children on Earth used it to follow the time on Mars.",
+    "A day on Mars lasts about 24 hours and 40 minutes, so a sundial there needs its own hour marks."
+   ],
+   "perspectives": [],
+   "one_view": "These heights have since been checked by spacecraft that measure distance with radar and laser, and the shadow method agrees with them.",
+   "art": "A crater on the Moon with a long shadow from its rim and a low Sun's rays drawn as slanting lines, and a small rover with a sundial on its deck.",
+   "context": "This card takes the shadow sums off the Earth, to show the rule holds wherever sunlight falls."
+  },
+  {
+   "concept": "Honeybees and young sunflowers keep track of where the Sun is",
+   "status": "defined",
+   "definition": "Many living beings sense the direction and height of the Sun and change what they do as it moves.",
+   "description": "A honeybee who finds flowers flies home and dances on the comb. The Austrian scientist Karl von Frisch found, over many years of tests, that the angle of her dance matches the angle between the Sun and the food. The Sun moves about 15 degrees each hour, and the bees allow for this. A bee who dances an hour later changes her angle, even inside a dark hive. Young sunflower plants turn their tops from east to west through the day and turn back at night. In 2016 a team led by Hagop Atamian showed that an inner daily rhythm guides this turning. What a bee or a sunflower experiences while doing this is not known.",
+   "examples": [
+    "Bees can find the Sun's direction on a cloudy day from patterns in the sky's light that our eyes do not notice.",
+    "Sunflower plants who were turned round in their pots, in Atamian's tests, grew less well than those left to follow the Sun."
+   ],
+   "perspectives": [
+    {
+     "who": "Karl von Frisch and most scientists who study bees today",
+     "explanation": "The dance carries information about direction and distance, and other bees use it. Tests with moved hives and with radar tracking of bees support this."
+    },
+    {
+     "who": "Adrian Wenner, an American biologist, from the 1960s",
+     "explanation": "He argued that bees find the food mainly by its smell and that the dance was not needed to explain the results. Later tests showed bees do use the dance, and also that smell matters more than von Frisch first thought."
+    }
+   ],
+   "art": "A honeybee dancing on a comb with a small arrow showing the dance angle, and outside the hive the same angle between a drawn Sun direction and a patch of flowers.",
+   "context": "This card shows that people are not the only animals who read the Sun's place in the sky."
+  },
+  {
+   "concept": "Solar panels are tilted and spaced by shadow sums",
+   "status": "defined",
+   "definition": "A solar panel makes the most electricity when sunlight meets it squarely. Engineers choose its tilt from the latitude and its spacing from the longest noon shadow of the year.",
+   "description": "A fixed solar panel in India faces south and is tilted up by an angle close to the latitude of the place. In Chennai that is about 13 degrees, and in Delhi about 28 degrees. The reason is the sum for the noon Sun. Averaged over the year, the noon Sun stands at 90 degrees minus the latitude, and a panel tilted by the latitude faces that direction squarely. Rows of panels must not shade one another. Engineers work out the shadow of one row at noon in late December, when the Sun is lowest, and place the next row beyond it.",
+   "examples": [
+    "A row of panels whose top edge is 1 metre high in Delhi throws a noon shadow of about 1.28 metres in late December, so the next row stands farther back than that.",
+    "Some large solar parks use panels on motors that follow the Sun from east to west through the day, as young sunflowers do.",
+    "The sunshade above a window, called a chajja, is sized the same way. It blocks the high Sun of summer and lets in the low Sun of winter."
+   ],
+   "perspectives": [],
+   "one_view": "These are engineering sums that are checked every day by how much electricity the panels produce.",
+   "art": "Two rows of tilted solar panels with the December noon shadow of the front row ending just before the back row, and the tilt angle marked.",
+   "context": "This card shows the shadow sums at work in the solar panels on roofs and fields."
+  },
+  {
+   "concept": "What a 'day' is has changed three times, and what time is has no final definition",
+   "status": "idea",
+   "definition": "A day was first one turn of the Sun's shadow, then an average of those turns, and is now 86,400 seconds counted by atoms. Science measures time very exactly and has not agreed on what time is.",
+   "description": "For most of history a day ran from one Sun's noon to the next, and a sundial was the true clock. When clocks became steadier than the Sun, people chose an average day and corrected their sundials. Since 1967 the second has been defined by a kind of atom called caesium, which vibrates 9,192,631,770 times in one second. The Earth's turning does not keep perfectly to that count, so now and then an extra second is added to clocks. Each time, people changed what they agreed to count. Science can count time to a billionth of a second. It has no final answer to what is being counted.",
+   "examples": [
+    "Isaac Newton treated time as flowing the same for everyone. Albert Einstein showed that clocks moving differently do not agree.",
+    "Augustine of Hippo wrote in his Confessions, book 11, about 400 CE, that he knew what time was until someone asked him to explain it."
+   ],
+   "perspectives": [
+    {
+     "who": "Physicists who follow Einstein",
+     "explanation": "Time is part of the structure of the world, joined with space, and it runs differently for different watchers. This has passed every test so far."
+    },
+    {
+     "who": "Carlo Rovelli and some other physicists who study gravity and the very small",
+     "explanation": "Time may not be basic. It may arise from something deeper, the way temperature arises from the movement of many molecules. No test has yet decided this."
+    }
+   ],
+   "art": "Three clocks in a row: a sundial, a pendulum clock and a box labelled 'caesium atoms', with a question mark above all three.",
+   "context": "This card says plainly where the science of clocks ends: we can count time, and nobody has finally said what time is."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The Earth's turning is slowing down very gradually, so days are getting longer.",
+   "evidence": "Records of eclipses kept in Babylon, China and elsewhere over more than 2,000 years show eclipses seen at places that do not fit a steady spin. The day has lengthened by roughly 2 thousandths of a second each century. The pull of the tides is the main cause."
+  },
+  {
+   "text": "The lean of the Earth's axis is not fixed. It changes slowly between about 22 and 24.5 degrees over about 41,000 years.",
+   "evidence": "Astronomers have measured the lean getting smaller for centuries, and the pulls of the Moon, the Sun and the planets account for the change."
+  },
+  {
+   "text": "The Sun is higher in the sky than its shadow says when it is very near the horizon, because the air bends its light.",
+   "evidence": "Astronomers measure this bending every day. At the horizon it lifts the Sun's image by about half a degree, and it is tiny when the Sun is high."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "India should use two time zones.",
+   "who": "Scientists of the National Physical Laboratory, Delhi, in 2018, and several researchers and leaders from the north-eastern states",
+   "for": "Daylight in the north-east starts and ends about two hours earlier than in western India. Matching the clock to the Sun there would save electricity and suit sleep and school hours.",
+   "against": "The government holds that one time avoids confusion and railway accidents at a time border. Some researchers suggest moving the whole country's clock forward by half an hour instead.",
+   "status": "debated",
+   "context": "This is a living argument in India about how far a clock should follow the Sun."
+  },
+  {
+   "claim": "Ancient monuments were built as exact sundials and calendars.",
+   "who": "Many guides and writers, about the wheels of the Sun Temple at Konark in Odisha, and about Stonehenge in England",
+   "for": "The Konark wheels have spokes and beads that divide a circle, and a finger held at the hub throws a shadow across them. Stonehenge lines up with sunrise on the longest day.",
+   "against": "Historians point out that no old record says the Konark wheels were used to tell time, and a wheel carved on a wall is not set along the Earth's axis. A building can line up with the Sun without being a clock.",
+   "status": "debated",
+   "context": "This shows the difference between a thing that can be used as a sundial today and a thing that was built to be one."
+  },
+  {
+   "claim": "The leap second should be dropped, and clocks should stop following the Earth's turning.",
+   "who": "Many timekeeping laboratories and computer engineers. The world's body for weights and measures voted in 2022 to stop adding leap seconds by 2035",
+   "for": "Extra seconds added at odd times have crashed computer systems. Atomic time is far steadier than the Earth.",
+   "against": "Some astronomers answer that clock noon would then drift slowly away from the Sun's noon, and the oldest meaning of a day would be lost.",
+   "status": "accepted",
+   "context": "This shows people today still deciding whether a clock should obey the Sun or the atom."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The clock in Dibrugarh and the clock in Dwarka show the same time while their sundials differ by nearly two hours. Which is telling the truth, the clock or the shadow?",
+   "kind": "deep",
+   "hint": "Ask what each one is measuring, and who decided what it should measure."
+  },
+  {
+   "q": "A scale drawing ten times smaller predicted a real shadow. Why should a pencil line on paper know anything about where light will go?",
+   "kind": "deep",
+   "hint": "Think about what stays the same when you shrink a triangle, and what light does between the lamp and the floor."
+  },
+  {
+   "q": "If the Earth had no tilt, what would be different about shadows, sundials, seasons and festivals?",
+   "kind": "deep",
+   "hint": "Use the sum for the noon Sun and take away the 23.4 degrees. Then think about harvests."
+  },
+  {
+   "q": "Yi Xing's teams trusted their ropes and sticks over a book that had been trusted for centuries. When should a person trust a measurement over a book, and when the book over a measurement?",
+   "kind": "big",
+   "hint": "Think about how a measurement can go wrong, and how a book can."
+  },
+  {
+   "q": "A bee allows for the Sun's movement while dancing in a dark hive. Is she doing a sum, as you do with the shadow table?",
+   "kind": "big",
+   "hint": "Ask what 'doing a sum' needs. Then ask whether you do sums when you catch a ball."
+  },
+  {
+   "q": "People once had hours that were long in summer and short in winter. Was anything lost when all hours were made equal?",
+   "kind": "big",
+   "hint": "Think about who an equal hour helps, and what a day's work looked like before clocks."
+  },
+  {
+   "q": "Should everyone in a big country wake and work by one clock, or should each place follow its own Sun?",
+   "kind": "big",
+   "hint": "List who gains and who loses in a tea garden in Assam and on a railway that crosses the country."
+  },
+  {
+   "q": "The second is now counted by atoms and no longer by the Earth's turning. Is a day still a real thing, or only a number we chose?",
+   "kind": "deep",
+   "hint": "Think of what a sunflower or a rooster follows, and what your phone follows."
+  }
+ ],
+ "story": {
+  "title": "The Sundial That Told the Wrong Time in Chennai",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story. The girls, the mason and the parcel are imagined. What is real: the Samrat Yantra in Jaipur, the latitudes of Jaipur and Chennai, and the fact that a flat sundial marked for one latitude shows the wrong afternoon hours at another. How far wrong it reads at each hour should be checked before this story is used for sums.",
+  "text": [
+   "Mehrunissa was ten and lived in Jaipur, in a lane behind the great stone instruments of Jantar Mantar. Her neighbour Kesar-bai was a mason who mended the old marble scales there. All winter Mehrunissa had sat beside her, asking questions, and at last she had made a sundial of her own from a square of plywood and a triangle of stiff card.",
+   "It kept good time. Every Sunday she checked the dial against the shadow of the great Samrat Yantra, and the two agreed. So in March she wrapped the dial in three layers of newspaper and posted it to her friend Nila in Chennai, with a note. 'Point the tall end of the triangle north. Then you will never need a watch.'",
+   "Nila was nine. She set the dial on the terrace wall, found north with the compass on her aunt's phone, and waited. When the Sun was highest, the shadow lay on the noon line, thin as a thread. 'It works!' she wrote.",
+   "By afternoon she was not so sure. Her aunt had drawn a plain shadow stick on the terrace floor years ago, with chalk marks for each hour by the Sun. When the old chalk marks said two hours past noon, Mehrunissa's dial said only about one. By evening it had fallen further behind. Nila sent a message. 'Your sundial is slow. It is losing time like an old scooter.'",
+   "Mehrunissa was hurt. 'It is not slow. It was right every Sunday for three months. Your Sun must be wrong.'",
+   "'The Sun cannot be wrong,' wrote Nila. 'There is only one.'",
+   "Mehrunissa took the phone to Kesar-bai, who was washing marble dust from her hands. Kesar-bai read the messages twice and laughed, but kindly. 'You are both right. Come.'",
+   "They stood at the foot of the Samrat Yantra. Its great sloping wall climbed away above them. 'Why does this wall slope?' asked Kesar-bai.",
+   "'To point at the Pole Star,' said Mehrunissa. 'You told me. It lies along the line the Earth turns around.'",
+   "'And how steep is that line in Jaipur?'",
+   "'Twenty-seven degrees.'",
+   "'In Jaipur. Now think of Nila. She has travelled far to the south, round the curve of the Earth. For her the same line in the sky lies much flatter. Only thirteen degrees. Your triangle is still pointing where Jaipur's sky turns. It is not pointing where Chennai's sky turns.'",
+   "Mehrunissa thought about it. 'So I did not post her a clock. I posted her a little piece of Jaipur.'",
+   "'A portrait of it,' said Kesar-bai. 'The slope of that triangle is how far north you live. The hour lines on the board are drawn for that slope. Every sundial is a small model of the place where it stands. Carry it away and it goes on describing the old place.'",
+   "'But a watch works in both cities.'",
+   "'A watch pays no attention to the Sun, child. That is why it travels so well. It also cannot tell you one thing about where you are.'",
+   "That night Mehrunissa wrote to Nila. 'Do not throw it away. Cut a new triangle with a slope of thirteen degrees. Then we must draw new hour lines. I will ask Kesar-bai for the sum.'",
+   "Nila did better than that. She did not wait for the sum. For three Sundays she sat on the terrace with her aunt's chalk marks and a pencil, and marked on the board where the new triangle's shadow fell at each hour by the Sun. The lines came out closer together than the Jaipur lines. She posted a photograph.",
+   "Mehrunissa held the picture next to her memory of her own dial. Two boards. Two triangles, one steep and one gentle. Two fans of lines, one wide and one narrow. They looked like different instruments. Yet each one was the same Sun and the same turning Earth, written down by a girl standing in a different place.",
+   "'If I made one for every town between us,' she wrote, 'and laid them in a row, the triangles would get flatter and flatter all the way to you.'",
+   "'And if you kept going south past me?' asked Nila.",
+   "Mehrunissa started to answer. Then she stopped, and went to find Kesar-bai."
+  ],
+  "epiphany": "A sundial is a small model of the place where it stands. The slope of its stick is the latitude of its town, so two correct sundials from two towns look different while reading the same Sun.",
+  "ask": [
+   "What do you think Mehrunissa would find if she kept making sundials for towns farther and farther south, past Chennai and past the equator?",
+   "Nila made her hour lines by watching, and Mehrunissa wanted a sum. Which way would you trust more, and why?",
+   "A watch works everywhere and a sundial works in one place. What does each one know that the other does not?"
+  ],
+  "art": [
+   "A girl in Jaipur wrapping a small plywood sundial in newspaper, with the tall sloping wall of the Samrat Yantra behind her.",
+   "A girl on a Chennai terrace comparing the small sundial with chalk hour marks on the floor.",
+   "Two sundials side by side, one with a steep triangle and wide lines, one with a gentle triangle and narrow lines, under one Sun drawn only as rays."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time, many learned people held that the ground was flat and the Sun was fairly near. It fitted what they saw. Shadows grew longer as a traveller went north, just as they would under a near lamp. In China this became a rule: one thumb-width of shadow for every thousand li. About 240 BCE in Egypt, Eratosthenes took the other view, of a round Earth under a far Sun, and used two shadows to work out the Earth's size. Two shadows could not show which view was right. In about 724 CE the monk Yi Xing and the official Nangong Yue had teams measure noon shadows, and the ground between, along a north to south line in China. The shadows did not keep the rule. In India, astronomers from about the 5th century CE already treated the Earth as a globe, and named each town's latitude by its shadow. By the 1300s CE, makers such as Ibn al-Shatir in Damascus tilted the sundial's stick along the Earth's axis. Jai Singh's masons built that idea in stone in the 1720s and 1730s.",
+  "who": "Eratosthenes, Yi Xing, Nangong Yue, Aryabhata, Ibn al-Shatir, Sawai Jai Singh and the masons of Jantar Mantar",
+  "when": "About 240 BCE to about 1735",
+  "wrong_idea": "The ground is flat and the Sun is near, so shadows change by equal steps as you travel north. It was believable because over short distances the shadows nearly do."
+ },
+ "roots": {
+  "context": "You have predicted shadows with a drawing and read the Sun's height from them. Now we ask what a shared shadow rule says about us and the world.",
+  "deep_truth": {
+   "truth": "In the Two Sticks test, the pencil and the ruler were different heights. Yet for each one, shadow divided by height gave the same number. At that moment every upright thing in your town shared that number: each tree, each tower, each child. The triangle on your paper and the triangle between a mountain and the Sun had the same angles. One shape was repeated at every size, from your floor to the sky.",
+   "habit": "We say 'my shadow' as if a shadow belonged to one body, and we treat the floor of a room and the sky as separate places with separate rules. The test shows one number shared by every standing thing, and one triangle that fits a pencil and a mountain alike.",
+   "evidence": "A 10 centimetre pencil and a 20 centimetre ruler, measured in the same sunlight in the same minute, gave the same shadow number. A drawing ten times smaller predicted the real torch shadow to within about a centimetre."
+  },
+  "three": {
+   "who_am_i": "Your body is one of the sticks. Your shadow obeys the same number as the neem tree's and the water tank's. When you measure it, you are finding your own place on a turning globe, with nothing but your height and a ruler.",
+   "what_is_life": "A bee and a young sunflower follow the same Sun's angle that your ruler read. Living beings of very different kinds keep time by one turning. Life on Earth has grown up inside this daily rhythm, and carries it within.",
+   "what_is_this_world": "The world is built so that a small triangle and a vast one can be the same shape. That is why a child with a stick could measure the Earth, and why a line on paper can say where light will fall. The near and the far follow one rule."
+  },
+  "thread": "A shadow looks like the most private and passing thing: a dark patch that follows only you. Measured, it turns out to be shared. Its number belongs to the whole town at once, and its triangle reaches from your feet to the Sun. Nothing in the sum separates the small world of your floor from the large world of the sky. Consciousness is the ground in which both arise, and the same order runs through both. Many scientists would say only that geometry holds everywhere, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Aitareya Brahmana 3.44",
+    "teaching": "The Sun never really sets or rises. When people think the Sun is setting, it has only reached the end of the day and turned, making night on this side and day on the other.",
+    "link": "This old Indian text says that sunrise and sunset are how things look from one place. The lesson's sundials say something close: each town's noon and each town's dial belong to where that town stands on the globe."
+   },
+   {
+    "source": "Zhuangzi, chapter 2, the talk between Penumbra and Shadow, about the 4th century BCE",
+    "teaching": "The faint edge of a shadow asks the shadow why it keeps moving and stopping, with no will of its own. The shadow answers that it may depend on something, and that thing may depend on something else, and it cannot say why it is as it is.",
+    "link": "In the lesson a shadow's length depended on the stick, the light's angle, the latitude and the date. Follow any shadow back and you arrive at the whole turning Earth."
+   },
+   {
+    "source": "Heraclitus of Ephesus, fragment 6 in the Diels-Kranz numbering, about 500 BCE",
+    "teaching": "The Sun is new each day.",
+    "link": "The Greek thinker may have meant many things by this. The lesson gives one plain sense in which it is true: no two days by the Sun are exactly the same length, and the noon shadow never falls twice in a year in quite the same way."
+   }
+  ],
+  "science": [
+   {
+    "text": "The same geometry of similar triangles that predicts a pencil's shadow gives correct heights for mountains on the Moon.",
+    "status": "settled"
+   },
+   {
+    "text": "Why mathematics worked out on paper fits the physical world so well is an open question. The physicist Eugene Wigner wrote about it in 1960 and called it unreasonable.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalist thinkers, and the Charvaka school of ancient India",
+   "view": "The shared number shows that light travels in straight lines and nothing more. There is no need to speak of consciousness or oneness. Matter obeying the same laws everywhere is enough to explain why a pencil and a mountain make similar triangles."
+  },
+  "practice": {
+   "title": "Standing in the shared shadow",
+   "mins": 3,
+   "say": "Stand where sunlight falls on the floor, with your back to the window so the Sun is behind you. Look only at your shadow. Take three slow breaths. Notice where your shadow's head is. Now think of every tree and building outside, each with a shadow lying in the same direction and the same number of times its height. Stay quiet for one minute. Look again. Has your shadow moved?",
+   "kid": "Stand in sunlight with the Sun behind you. Look at your shadow, never at the Sun. Breathe slowly three times. Think of all the other shadows outside pointing the same way as yours. Wait one quiet minute and see if your shadow has moved."
+  },
+  "ask": [
+   "If every shadow in your town shares one number, is your shadow yours?",
+   "A sundial describes the place where it stands. What else about you describes the place where you stand?",
+   "The drawing knew where the light would fall. Where do you think that knowledge was: in the paper, in the light, or in you?"
+  ],
+  "art": "A child seen from behind with a long shadow, and beyond the window many trees and buildings whose shadows all lie in the same direction."
+ },
+ "open_questions": [
+  {
+   "q": "What is time?",
+   "why_open": "Clocks count it to a billionth of a second, and physics has no agreed definition of what is being counted. Some physicists treat time as part of the structure of the world, and others suspect it arises from something deeper."
+  },
+  {
+   "q": "Why does mathematics done on paper predict what light and shadows do in the world?",
+   "why_open": "Some thinkers say mathematics is the language the world is written in. Others say people chose the mathematics that fits and forgot the rest. No experiment has been found that could decide between them."
+  },
+  {
+   "q": "How does a honeybee keep track of the Sun's movement inside a dark hive?",
+   "why_open": "Scientists know bees have an inner daily rhythm and learn the Sun's path over their first flights. How the bee's body joins the two into a dance angle is still being worked out, and what the bee experiences is not known."
+  },
+  {
+   "q": "Exactly how will the length of the day change in the coming centuries?",
+   "why_open": "The tides slow the Earth, while melting ice, earthquakes and movements deep inside the Earth speed it up or slow it by small amounts. These cannot yet be predicted well, which is why extra seconds were added without a fixed timetable."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "The founder's principles for every lesson: oneness reached by the child's own thinking, many views, India first, living beings never 'it', and saying plainly where science runs out."
+  ],
+  "science": [
+   "Aryabhata, Aryabhatiya (499 CE), Ganita section, the verses on the shadow of a gnomon and a lamp.",
+   "Surya Siddhanta, chapter 3, on direction, place and time.",
+   "Christopher Cullen, Astronomy and Mathematics in Ancient China: the Zhou Bi Suan Jing (1996).",
+   "Joseph Needham, Science and Civilisation in China, volume 3 (1959), on Yi Xing's meridian survey.",
+   "Virendra Nath Sharma, Sawai Jai Singh and His Astronomy (1995), on the Samrat Yantra.",
+   "Lakhi Sharma and others, 'Necessity of two time zones: IST-I and IST-II and their implementation', Current Science (2018).",
+   "Karl von Frisch, The Dance Language and Orientation of Bees (1967).",
+   "Hagop Atamian and others, 'Circadian regulation of sunflower heliotropism, floral orientation, and pollinator visits', Science (2016).",
+   "Galileo Galilei, Sidereus Nuncius (1610).",
+   "Shuai Li and others, 'Direct evidence of surface exposed water ice in the lunar polar regions', PNAS (2018), using Chandrayaan-1 data.",
+   "Eugene Wigner, 'The Unreasonable Effectiveness of Mathematics in the Natural Sciences' (1960)."
+  ]
+ },
+ "playtest": {
+  "note": "Written on paper only, not yet tried by a family. The Sun is studied only through shadows. No step asks anyone to look at the Sun, and the later parts must keep it so. The earlier Class 4 lesson on shadows already has a torch-height test, local noon, the equal-shadow way to find east and west, the zero-shadow day, tree heights and Eratosthenes. This lesson points to those in one line each and does not teach them again. The daylight part needs about ten minutes of direct sunlight on a floor, sill or doorstep. In a long cloudy spell, use the torch backup, which gives nearly the same number for both sticks and not exactly the same.",
+  "main_investigation": "Draw It First, then Two Sticks, One Number. Part 1 (any day, a dim room): a 10 centimetre pencil stands in a lump of atta dough on a sheet of paper on the floor. A small torch rests on a stack of books. For four set-ups, the family measures the lamp's height and its distance from the pencil, makes a scale drawing ten times smaller, rules the line from lamp through pencil top to floor, and predicts the shadow length. Only then is the torch switched on and the real shadow measured, three tries each. The child does not know beforehand how close a drawing can come. Part 2 (direct sunlight): a 10 centimetre pencil and a 20 centimetre ruler stand upright side by side. The child measures both shadows within one minute, divides each by the height, and compares the two numbers. Then the child draws the triangle and reads the Sun's height angle with a paper protractor. Backup for cloudy weeks: put the torch as far away as the longest room allows, at least 5 metres, about 1.5 metres high, and use a 5 centimetre and a 10 centimetre stick. The two numbers should come out within about one part in twenty of each other.",
+  "verify": [
+   "Aryabhatiya, Ganita section: that the lamp-and-gnomon shadow rule is there and matches the sum given (believed to be verse 15). No verse number is printed in the card.",
+   "Surya Siddhanta chapter 3 uses a 12 angula gnomon and names latitude by the equinox noon shadow.",
+   "Zhoubi Suanjing: 8 chi gnomon and the rule of 1 cun per 1,000 li. Yi Xing and Nangong Yue's survey, about 724 CE, and that it overturned the rule.",
+   "Ibn al-Shatir's sundial at Damascus, about 1371 CE, with a gnomon along the Earth's axis.",
+   "Samrat Yantra, Jaipur: gnomon about 27 metres high, shadow about 1 millimetre a second, scale marked to 2 seconds. The five observatories and the years about 1724 to 1735.",
+   "Indian Standard Time in use from 1906, and that Kolkata and Mumbai kept local times for years afterwards.",
+   "The 2018 National Physical Laboratory proposal for two time zones, and the government's stated reasons for keeping one.",
+   "Equation of time: about 16 minutes ahead in early November, about 14 minutes behind in mid February. Longest and shortest days by the Sun.",
+   "Noon Sun sums: Delhi about 85 and 38 degrees, shadow of a 1 metre stick about 9 centimetres and 1.28 metres. Shadow table for 60, 45, 30, 15 and 5 degrees.",
+   "Longitude offsets: Dibrugarh about 50 minutes before, Kochi about 25 minutes after, and 'nearly two hours' across India.",
+   "Galileo's lunar mountain estimate of several kilometres. Chandrayaan-1 data showing water ice in permanently shadowed craters (2018 paper).",
+   "Spirit and Opportunity each carried a sundial used for camera calibration. Length of a Mars day.",
+   "Von Frisch's finding that bees allow for the Sun's movement. Adrian Wenner's objection. Atamian 2016 on sunflowers.",
+   "The 2022 vote to stop adding leap seconds by 2035. The caesium number 9,192,631,770 and the year 1967.",
+   "Day lengthening by roughly 2 thousandths of a second a century. The lean of the axis changing between about 22 and 24.5 degrees over about 41,000 years.",
+   "Aitareya Brahmana 3.44: the wording and the place. Zhuangzi chapter 2, Penumbra and Shadow. Heraclitus fragment 6.",
+   "Story: how far a flat dial marked for 27 degrees lags when used at 13 degrees (worked out here as reading about one o'clock at two hours past noon). Jaipur's latitude is nearer 26.9 degrees.",
+   "Konark wheels: that no old record describes them as sundials."
+  ],
+  "flashcard_words": [
+   "shadow number (ratio)",
+   "angle",
+   "degree",
+   "height angle (altitude)",
+   "horizon",
+   "parallel rays",
+   "scale drawing",
+   "similar triangles",
+   "latitude",
+   "longitude",
+   "equator",
+   "axis",
+   "tilt",
+   "equal day and night (equinox)",
+   "shanku",
+   "angula",
+   "gnomon",
+   "sundial",
+   "Pole Star",
+   "Samrat Yantra",
+   "equation of time",
+   "analemma",
+   "Indian Standard Time",
+   "time zone",
+   "bagan time",
+   "crater",
+   "solar panel",
+   "chajja",
+   "caesium atom",
+   "leap second"
+  ]
+ }
+}

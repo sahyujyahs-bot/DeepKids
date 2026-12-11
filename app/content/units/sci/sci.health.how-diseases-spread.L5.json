@@ -1,0 +1,732 @@
+{
+ "id": "sci.health.how-diseases-spread.L5",
+ "title": "Epidemics and pandemics: how one case becomes many, how diseases cross between species, and how communities stop them",
+ "level": 5,
+ "summary": {
+  "text": "One person with a cold can pass it to two others, and each of them to two more. Why, then, does a disease not reach everyone on Earth? In this lesson you run an outbreak on paper slips and watch it grow, slow and stop. You learn how diseases cross between people and other animals, in both directions. You also meet the people who cut the chains: health workers, map-makers, mathematicians and scientists in safe laboratories.",
+  "art": "A branching chain of small figures, one becoming two becoming four, with some branches ending at a figure holding a notebook and a figure holding a vaccine box."
+ },
+ "intro": {
+  "hook": "Fold a sheet of paper in half. It is now two layers thick. Fold it again and it is four. How many folds before it is more than a thousand layers? Make a guess before you count.",
+  "text": "It takes only ten folds: 2, 4, 8, 16, 32, 64, 128, 256, 512, 1,024. A disease that passes from each person to two others grows in the same way. Yet real outbreaks slow down and end. Today you will find out why, with a bowl of paper slips. Then you will see where new diseases come from, and how whole communities have stopped them. No person, family or place is to blame for an illness, and this lesson shows why.",
+  "art": "A child folding a sheet of paper, with the numbers 2, 4, 8, 16 written on the folds, and beside it a bowl of paper slips."
+ },
+ "outcomes": [
+  "I can tell apart an outbreak, an epidemic, an endemic disease and a pandemic.",
+  "I can show with numbers how 'one infects two' grows, and explain why the growth slows and stops.",
+  "I can say what the R number is, and why keeping it below 1 ends an outbreak.",
+  "I can explain how protecting some people also protects others who are not protected.",
+  "I can describe how a disease crosses between people and other animals, in both directions, without blaming any being.",
+  "I can name four tools of public health and explain how each cuts a chain of spread.",
+  "I can explain how a safe laboratory keeps a germ inside while scientists study them.",
+  "I can say what a model leaves out, and name two questions about epidemics that are still open."
+ ],
+ "explanations": [
+  {
+   "concept": "Outbreak, epidemic, endemic and pandemic are four words for how far and how fast a disease is spreading",
+   "status": "defined",
+   "definition": "An outbreak is a sudden rise in cases in one place. An epidemic is a rise well above the usual over a wider area. An endemic disease stays in a place at a steady level. A pandemic is an epidemic that has spread across many countries.",
+   "description": "A germ is a tiny living being or a virus who can make a body ill. An infectious disease is an illness caused by germs that can pass from one being to another. Health workers count the cases of each disease, week by week. If twelve children in one school fall ill with the same stomach illness in three days, that is an outbreak. If cases across a whole district rise far above what is usual for that month, that is an epidemic. Dengue comes back to many Indian cities after every monsoon at a level people have learned to expect, so dengue is endemic there. When COVID-19 reached nearly every country in 2020, it was a pandemic.",
+   "examples": [
+    "The World Health Organization, the health agency of the United Nations, called COVID-19 a pandemic on 11 March 2020.",
+    "A disease can be endemic and still serious. Malaria is endemic in parts of Odisha, Chhattisgarh and the Northeast.",
+    "The same disease can be endemic in one country and cause an epidemic in another where people have never met those germs."
+   ],
+   "perspectives": [
+    {
+     "who": "The World Health Organization",
+     "explanation": "There is no fixed number of cases at which an epidemic becomes a pandemic. The words describe spread across places, not how severe the illness is."
+    },
+    {
+     "who": "Historians of medicine such as Mark Harrison",
+     "explanation": "Which outbreaks get called epidemics has often depended on whose illness was counted. Diseases among poor or colonised people were often left out of the records for a long time."
+    }
+   ],
+   "art": "Four small maps: one dot in one town, many dots across a district, a steady light shading over a region, and dots across a whole globe.",
+   "context": "This card gives the four words that health workers use for the size of a spread."
+  },
+  {
+   "concept": "If each sick person infects two others, the numbers double at every step",
+   "status": "defined",
+   "definition": "Doubling means multiplying by two at each step. Growth by repeated multiplying is called exponential growth.",
+   "description": "Suppose one person passes a germ to two people. Each of them passes the germ to two more. Count the new cases at each step: 1, 2, 4, 8, 16, 32. The start looks slow. But after 10 steps there are 1,024 new cases in that step alone. After 20 steps there are more than 10 lakh. This is why health workers hurry when the numbers are still small. Waiting one more step always costs as many new cases as all the steps before it added together.",
+   "examples": [
+    "An old Indian story tells of a king who agreed to pay the inventor of chess in rice: 1 grain on the first square, 2 on the second, 4 on the third, doubling to the 64th. The last square alone would need more rice than India grows in many years.",
+    "If a step takes 5 days, 10 steps take only 50 days.",
+    "Bacteria who divide in two every 20 minutes in warm milk can go from one to more than 10 lakh in under 7 hours, which is how milk turns to curd overnight."
+   ],
+   "perspectives": [],
+   "one_view": "This is arithmetic, and it has one answer. What real outbreaks do with this arithmetic is the subject of the next cards.",
+   "art": "A branching diagram of figures doubling over six rows, with the count 1, 2, 4, 8, 16, 32 written beside each row and a chessboard corner with rice grains doubling.",
+   "context": "This card works out what 'one infects two' leads to, step by step."
+  },
+  {
+   "concept": "The R number is the average number of people that one sick person infects",
+   "status": "defined",
+   "definition": "The basic reproduction number, written R0 and said 'R nought', is the average number of others that one sick person infects in a population where nobody is yet immune.",
+   "description": "Real germs do not all double. Scientists measure how many others each sick person infects, on average. That average is the R number. To be immune means that the body's defences already know a germ and stop them quickly. At the start, when nobody is immune, the number is called R0. If R is 2, cases double at each step. If R is 1, each case is replaced by one new case and the numbers stay level. If R is below 1, each step has fewer cases than the last, and the outbreak dies out. So the whole aim of stopping an epidemic can be said in one line: bring R below 1.",
+   "examples": [
+    "Measles has one of the highest R0 values known, about 12 to 18.",
+    "Seasonal flu has an R0 of a little more than 1.",
+    "The first form of the COVID-19 virus had an R0 of roughly 2 to 3.",
+    "R0 is not fixed inside the germ. The same virus has a higher R in a crowded hall with shut windows than in an open field."
+   ],
+   "perspectives": [
+    {
+     "who": "Mathematical epidemiologists such as Roy Anderson and Robert May, in their 1991 book on infectious diseases",
+     "explanation": "R0 is the single most useful number for an outbreak. It tells how fast the disease will grow and how many people must be protected to stop it."
+    },
+    {
+     "who": "Field epidemiologists, who count cases in real communities",
+     "explanation": "R0 is hard to measure, and published values for one disease can differ widely. It is an average over a place and a way of living, and one number can hide very different outbreaks."
+    }
+   ],
+   "art": "Three small chains side by side: one where each figure leads to two, one where each leads to one, and one where the chain thins out and stops, labelled R = 2, R = 1 and R below 1.",
+   "context": "This card names the number that says if an outbreak will grow, hold steady or shrink."
+  },
+  {
+   "concept": "An outbreak slows and ends because the germ runs out of people who can still catch it",
+   "status": "defined",
+   "definition": "A susceptible person is someone who can still catch a disease. A recovered person has had the disease and, for many diseases, is immune for some time afterwards.",
+   "description": "Doubling cannot go on for ever. Early in an outbreak, almost everyone a sick person meets is susceptible. Later, many of the people they meet have already had the disease and are immune. So each sick person infects fewer new people than before. The R number falls without anyone doing anything. When R drops below 1, new cases start to fall. Plot the new cases each week and you get a hill: a climb, a peak and a slope down. The outbreak ends while some people have still never caught the disease. In 1927 two Scottish scientists, William Kermack and Anderson McKendrick, wrote this down as mathematics.",
+   "examples": [
+    "Kermack and McKendrick tested their sums against the weekly deaths in the plague epidemic of Bombay, now Mumbai, from December 1905 to July 1906. The hill-shaped curve fitted.",
+    "McKendrick had worked as a doctor in the Indian Medical Service before he took up mathematics.",
+    "Their model sorts everyone into three groups: susceptible, infected and recovered. It is called the SIR model, after the first letters."
+   ],
+   "perspectives": [
+    {
+     "who": "Ronald Ross and Hilda Hudson, in papers of 1916 and 1917",
+     "explanation": "Ross found in Secunderabad in 1897 that mosquitoes carry malaria. He then built some of the first equations for epidemics. The mathematician Hilda Hudson worked out much of the mathematics with him. Kermack and McKendrick built on their work, and Hudson is often left out of the story."
+    },
+    {
+     "who": "William Farr, who kept Britain's health records, in 1840",
+     "explanation": "Farr noticed from the records alone that epidemics rise and fall in a regular hill shape. He could describe the shape but had no explanation for it, because germs were not yet known to cause disease."
+    }
+   ],
+   "art": "A hill-shaped curve of weekly cases with three bars under it showing susceptible people shrinking, infected people rising and falling, and recovered people growing.",
+   "context": "This card explains why real outbreaks rise, peak and fall instead of doubling without end."
+  },
+  {
+   "concept": "When enough people are immune, those who are not immune are protected as well",
+   "status": "defined",
+   "definition": "Herd immunity, also called community protection, is the protection that people who are not immune get because so many around them are immune that the germ cannot keep spreading.",
+   "description": "A vaccine is a safe preparation that teaches the body's defences to know a germ before meeting the real one. Suppose R0 is 2, and half the people are immune. A sick person who would have infected two now infects only one, on average, because the other meeting is with an immune person. R has fallen to 1. Any more protection, and the outbreak shrinks. The share that must be immune is 1 minus 1 divided by R0. For R0 of 2 that is one half. For measles, with R0 of about 15, it is about 93 or 94 people in every 100. This is why a few unprotected newborn babies, or people too ill to be vaccinated, can stay safe in a well-protected town.",
+   "examples": [
+    "Smallpox was ended without vaccinating everyone on Earth. From 1966 the American doctor William Foege, working in Nigeria, and health workers across India and Africa used ring vaccination. They found each case and vaccinated the ring of people around that person.",
+    "India's last case of smallpox was in 1975. The last natural case in the world was in Somalia in 1977.",
+    "India's last case of polio caused by the wild virus was found in Howrah, West Bengal, in January 2011."
+   ],
+   "perspectives": [
+    {
+     "who": "Public health scientists such as Gagandeep Kang, of Vellore",
+     "explanation": "Vaccination is something a person does for themselves and for others at once. The strongest protection for a baby too young for a vaccine is a ring of protected people."
+    },
+    {
+     "who": "Epidemiologists who studied COVID-19, such as Marc Lipsitch",
+     "explanation": "The simple formula assumes that immunity is complete and lasts. For germs who change quickly, or where protection fades, a community may never reach lasting herd immunity and needs other tools too."
+    }
+   ],
+   "art": "A crowd of figures where most hold a small shield, a few do not, and a chain of infection arrows stops at the shields before reaching the unshielded figures.",
+   "context": "This card shows how one person's protection lowers the risk for someone else."
+  },
+  {
+   "concept": "A model is a simplified picture, and real people do not mix evenly",
+   "status": "defined",
+   "definition": "A model is a simplified description of something real, written in numbers or rules, that is used to work out what may happen.",
+   "description": "The sums so far treat every person as the same. Real life is lumpier. Most sick people infect nobody, or one person. A few infect very many, often at one crowded indoor event. In 2005 James Lloyd-Smith's team looked at several diseases and found a rough pattern: about 20 people in every 100 cause about 80 in every 100 new infections. So an average R of 2 can hide a disease that mostly fizzles out and sometimes explodes. A model is still useful. It shows what to expect, and what would change if people changed something. But a model's answer is only as good as what was put in.",
+   "examples": [
+    "A village where people meet mostly within their own lane has a different outbreak from a city where lakhs of people share local trains.",
+    "During COVID-19, different teams' models for India gave very different peaks, because each team made different guesses about how people would behave.",
+    "Weather forecasts are models too. They are checked against what happens each day and improved."
+   ],
+   "perspectives": [
+    {
+     "who": "The statistician George Box, in about 1976",
+     "explanation": "All models are wrong, but some are useful. The question to ask of a model is not 'is it true?' but 'is it good enough to help with this decision?'"
+    },
+    {
+     "who": "Critics of pandemic modelling, such as John Ioannidis",
+     "explanation": "Models with poor data gave confident numbers that turned out far from what happened, and governments made large decisions on them. Models should state their uncertainty much more plainly."
+    }
+   ],
+   "art": "Two networks of dots joined by lines: one evenly joined like a net, and one with a few big hubs joined to many dots, with an infection spreading differently through each.",
+   "context": "This card asks what the simple sums leave out about real people."
+  },
+  {
+   "concept": "Many germs spread before the person feels ill, which is why contacts are traced and asked to stay apart",
+   "status": "defined",
+   "definition": "The incubation period is the time between catching a germ and first feeling ill. Quarantine is keeping apart, for a set time, someone who may have caught a disease but is not yet ill.",
+   "description": "If people passed on a germ only when they felt ill, staying in bed would stop most spread. Many germs do not work that way. With measles, flu and COVID-19, a person can pass the germ on a day or more before feeling ill. So health workers find the contacts of each sick person. A contact is someone who was close to the sick person in the days when the germ could pass. Contacts are asked to stay apart until the incubation period is over. This is contact tracing. It is detective work, and it cuts chains that nobody can see yet. Being asked to stay apart is never a punishment, and being a contact is nobody's fault.",
+   "examples": [
+    "The word quarantine comes from 'quaranta giorni', which is Italian for forty days. From 1377 CE the port of Ragusa, now Dubrovnik, made ships from plague areas wait for thirty days before landing. Venice later made it forty.",
+    "Incubation periods differ widely: about 2 days for flu, about 10 to 14 days for measles, and usually some weeks for rabies.",
+    "In the Nipah outbreak in Kozhikode, Kerala, in 2018, health workers listed more than two thousand contacts and checked on them daily."
+   ],
+   "perspectives": [],
+   "one_view": "That many germs spread before symptoms, and that tracing contacts shortens chains, is measured and agreed. How strict quarantine should be is a question of fairness, which a later card takes up.",
+   "art": "A timeline for one person with three marked stretches: caught the germ, can pass the germ on, feels ill, with the second stretch starting before the third.",
+   "context": "This card explains why stopping a disease means finding people who do not yet feel ill."
+  },
+  {
+   "concept": "Many human diseases began in other animals, and people pass diseases to other animals too",
+   "status": "defined",
+   "definition": "A zoonosis is a disease whose germs pass between non-human animals and people. When a germ crosses from one kind of animal to another for the first time, it is called a spillover.",
+   "description": "People are animals, and germs do not check which animal they are in. About 6 in every 10 known infectious diseases of people are shared with other animals. Of the diseases that have newly appeared in people, about 7 in 10 came from other animals. Rabies comes mostly through dog bites. Nipah virus lives in fruit bats. Bird flu lives in wild water birds. The crossing goes both ways. People have given COVID-19 to pet cats, to farmed mink and to lions in the zoo at Vandalur near Chennai in 2021. People have given tuberculosis to elephants who live near them. So 'animal disease' and 'human disease' are labels we add. To the germ there is one large world of bodies.",
+   "examples": [
+    "Measles is thought to have arisen long ago from a virus of cattle, after people began to live closely with herds.",
+    "Rabies can be prevented after a bite. Health workers everywhere ask the same two things: wash the wound with soap and running water for 15 minutes, and go to a doctor the same day.",
+    "The word zoonosis was coined in the 1800s by the German doctor Rudolf Virchow."
+   ],
+   "perspectives": [
+    {
+     "who": "Louise Taylor and colleagues in Edinburgh, in 2001, and Kate Jones and colleagues in London, in 2008",
+     "explanation": "They counted every known human germ and every newly appeared disease. Their counts gave the 6 in 10 and about 7 in 10 figures."
+    },
+    {
+     "who": "Wildlife veterinarians such as William Karesh",
+     "explanation": "The usual telling makes other animals the danger and people the victims. Yet it is mostly human actions, such as clearing forests, crowding farm animals and trading wild animals, that bring species close enough for germs to cross."
+    }
+   ],
+   "art": "A circle of animals including a person, a dog, a fruit bat, a duck, a cow and an elephant, joined by arrows that point both ways.",
+   "context": "This card explains where new diseases come from, and shows that the traffic runs in both directions."
+  },
+  {
+   "concept": "A spillover happens when lives overlap: the story of Nipah and the fruit bats",
+   "status": "defined",
+   "definition": "A reservoir host is a kind of animal in whom a germ lives over the long term, often without making that animal ill.",
+   "description": "Large fruit bats, called flying foxes, carry Nipah virus and usually stay well. They are the reservoir host. The virus leaves the bat in saliva and urine. A person may catch the virus from fruit or palm sap that a bat has fed on. Nipah was first identified in 1998 and 1999 in Malaysia, where it passed from bats to farmed pigs and then to pig farmers. In May 2018 it appeared in Kozhikode in Kerala. Doctors recognised the virus within days. Fewer than 25 people fell ill, and the outbreak was over in about a month. The bats are not at fault. They pollinate trees and spread seeds across whole forests.",
+   "examples": [
+    "Lini Puthussery, a nurse at Perambra, cared for the first patients in 2018, caught the virus and died. Kerala remembers her as one of those who stopped the outbreak.",
+    "In Australia, Raina Plowright and Peggy Eby studied a related bat virus for 25 years. They reported in 2022 that spillovers came after the bats' winter food trees were cleared. Hungry bats moved to farms and shed more virus.",
+    "Their work suggests that planting back the trees that flower in winter could prevent spillovers."
+   ],
+   "perspectives": [
+    {
+     "who": "Frightened neighbours during an outbreak, in many countries",
+     "explanation": "When a disease is traced to bats, people often want to drive the bats away or cut down their roost trees."
+    },
+    {
+     "who": "Bat ecologists such as Raina Plowright and Rohit Chakravarty",
+     "explanation": "Disturbing a roost stresses the bats and scatters them over a wider area. Stressed bats shed more virus. Leaving the roost alone, covering palm sap pots and not eating bitten fruit protect people better."
+    }
+   ],
+   "art": "A flying fox hanging in a fruit tree at dusk, a fallen fruit with a bite mark below, and in the distance a cleared patch of forest with stumps.",
+   "context": "This card follows one real spillover in India and asks what truly caused it."
+  },
+  {
+   "concept": "One Health: the health of people, other animals and the land rise and fall together",
+   "status": "defined",
+   "definition": "One Health is the approach that treats the health of people, of other animals and of the places they live in as one connected system.",
+   "description": "In 1957 monkeys began dying in the Kyasanur forest in Shivamogga district, Karnataka. Soon afterwards, people who went into the forest fell ill with fever. Villagers reported the dead monkeys. Scientists from the Virus Research Centre in Pune then found a new virus, carried by forest ticks who bite monkeys and people alike. The illness is called Kyasanur Forest Disease. The monkeys had fallen ill first, and their deaths were the warning. Doctors for people, doctors for other animals and forest scientists now try to work as one team. This way of working is called One Health.",
+   "examples": [
+    "In the 1990s, vultures across India died in crores after feeding on cattle who had been given a pain medicine called diclofenac. With few vultures left, dead cattle lay uneaten, and the number of street dogs grew. A 2008 study led by Anil Markandya estimated that this led to many thousands of extra human deaths from rabies.",
+    "India stopped the use of diclofenac for cattle in 2006.",
+    "The American veterinarian Calvin Schwabe argued for 'one medicine' for all species in 1964."
+   ],
+   "perspectives": [
+    {
+     "who": "Many Adivasi and forest-dwelling communities of India",
+     "explanation": "Long before the name One Health, many communities held that a forest's sickness and a village's sickness are linked. Sacred groves, where no tree is cut, are found across Kerala, Karnataka, Maharashtra and Meghalaya."
+    },
+    {
+     "who": "Health economists who must divide a fixed budget",
+     "explanation": "Money spent on watching wildlife and forests is money not spent on clinics and medicines today. They ask for evidence that One Health programmes prevent more illness for each rupee."
+    }
+   ],
+   "art": "Three linked rings labelled people, other animals and land, with a vulture, a cow, a dog, a monkey, a tick and a child placed where the rings overlap.",
+   "context": "This card shows, through two Indian examples, why a disease cannot be understood by looking at people alone."
+  },
+  {
+   "concept": "Pandemics have followed the roads people travel: ships, armies and trains",
+   "status": "defined",
+   "definition": "A route of travel is the way people and goods move between places. A germ who spreads between people travels along the same routes.",
+   "description": "A germ moves only as fast as their hosts. The plague called the Black Death crossed Asia and Europe between about 1346 and 1353 CE, at the speed of caravans and sailing ships. It killed perhaps a third or more of the people of Europe. Cholera spread out of the Bengal delta from 1817 along the routes of colonial armies and trading ships. The influenza pandemic of 1918 moved with troop ships and railways at the end of the First World War. It is estimated to have killed about 5 crore people worldwide. India lost more people than any other country, perhaps 1.2 to 2 crore. COVID-19 crossed the world in weeks, at the speed of aeroplanes.",
+   "examples": [
+    "The 1918 flu is often called the 'Spanish flu'. It did not begin in Spain. Spain was not at war, so its newspapers reported the illness freely while other countries hid theirs.",
+    "The Hindi poet Suryakant Tripathi 'Nirala' wrote that he lost much of his family in 1918 and saw the Ganga filled with the dead.",
+    "In 2015 the World Health Organization asked that new diseases no longer be named after places, peoples or animals, because such names bring blame and harm."
+   ],
+   "perspectives": [
+    {
+     "who": "Historians of India such as David Arnold",
+     "explanation": "India's huge toll in 1918 was not only the virus. That year the monsoon failed, food prices were high, grain was still being exported for the war, and there were few doctors for the poor. Hunger and rule from far away made the disease deadlier."
+    },
+    {
+     "who": "Virologists such as Jeffery Taubenberger, who rebuilt the 1918 virus's genes from preserved samples",
+     "explanation": "The 1918 virus was itself unusually deadly, and most deaths came from bacterial infections of the lungs that followed, at a time before antibiotics."
+    }
+   ],
+   "art": "A world map with four trails in different colours: a caravan and sailing ship, a steamship, a troop train, and an aeroplane, each trail reaching farther and faster than the last.",
+   "context": "This card looks back at earlier pandemics to see what carried them."
+  },
+  {
+   "concept": "Public health means protecting a whole community at once",
+   "status": "defined",
+   "definition": "Public health is the work of keeping a whole population well, by preventing disease before it starts and stopping its spread.",
+   "description": "A doctor looks after one patient at a time. Public health looks after everybody at once. Its tools are plain. Clean drinking water and covered drains keep germs out of mouths. Vaccines make bodies ready. Nets and the draining of still water cut down mosquitoes. Fresh air, masks and handwashing cut the routes between people, as the Class 4 lesson on how diseases spread shows. Counting cases shows where help is needed. Honest news tells people what to do. In India much of this work is done by about 10 lakh ASHA workers. ASHA stands for Accredited Social Health Activist. They are women chosen from their own villages and neighbourhoods, and they go from door to door.",
+   "examples": [
+    "In 2022 the World Health Organization gave India's ASHA workers its Global Health Leaders Award.",
+    "In smallpox 'search weeks' in the 1970s, more than a lakh Indian health workers visited homes across the country, carrying picture cards to help people recognise the disease.",
+    "Florence Nightingale's coloured charts of 1858 showed that most British soldiers in the Crimean War died of preventable disease, and not of wounds. Army hospitals were changed because of them."
+   ],
+   "perspectives": [
+    {
+     "who": "Health workers' unions in India",
+     "explanation": "ASHA workers are praised as the backbone of public health, yet they are paid small incentives and not a regular wage. Many have gone on strike to ask for fair pay."
+    },
+    {
+     "who": "Rudolf Virchow, a German doctor, in 1848",
+     "explanation": "Sent to study a typhus epidemic among poor weavers, Virchow reported that the cure was better food, housing, schooling and pay. He held that disease in a community is first a question of how fairly people live."
+    }
+   ],
+   "art": "A woman in a pink sari with a register and a vaccine carrier walking down a lane, with a hand pump, a covered drain, a mosquito net and an open window drawn along the lane.",
+   "context": "This card names the everyday tools that keep a whole community well, and the people who carry them."
+  },
+  {
+   "concept": "Finding the source is detective work with maps and counts",
+   "status": "defined",
+   "definition": "Epidemiology is the science of who falls ill, where and when, and what links them.",
+   "description": "To stop a disease, someone must find where it is coming from. In 1854, in the Soho area of London, more than 500 people died of cholera in about ten days. Doctors of the time held that disease came from bad-smelling air. A doctor named John Snow doubted it. He marked each death on a street map. The marks crowded round one water pump in Broad Street. Workers at a nearby brewery, who drank beer and not the pump's water, stayed well. Snow showed his map to the local council, and they took the handle off the pump. Today's detectives use the same method with newer tools.",
+   "examples": [
+    "Wastewater testing looks for the genetic material of germs in a city's sewage. Mumbai has tested sewage for poliovirus since 2001, and Bengaluru and Hyderabad tested it for the COVID-19 virus.",
+    "Reading the full genetic code of a germ from different patients shows who is linked to whom, because the code changes slightly with each passing on.",
+    "In 1959 Sambhu Nath De, working in Kolkata, found that cholera bacteria harm the gut by making a poison, called a toxin. His finding was little noticed for years and is now seen as a turning point."
+   ],
+   "perspectives": [],
+   "one_view": "The method of counting and mapping cases is used everywhere and is not disputed. The disputes are about what to do once the source is found.",
+   "art": "A hand-drawn street map with small black bars stacked along the streets, thickest around a water pump at the centre, and a magnifying glass over the pump.",
+   "context": "This card shows how the source of an outbreak is tracked down."
+  },
+  {
+   "concept": "Stopping an epidemic can clash with people's freedom and livelihood, and the balance is argued",
+   "status": "debated",
+   "definition": "A trade-off is a choice in which gaining one good thing means giving up some of another.",
+   "description": "Every strong tool against an epidemic costs something. Closing markets slows a virus and also stops daily wages. Keeping a person in quarantine protects others and takes away that person's freedom. In 1896 plague reached Bombay. The British government passed the Epidemic Diseases Act of 1897. Soldiers searched homes, burned belongings and took people away by force. Many people thought the searches were worse than the plague, and there were protests. In the same city the scientist Waldemar Haffkine made a plague vaccine and tested it first on himself in January 1897. In Pune, the teacher Savitribai Phule and her son Yashwantrao, a doctor, opened a clinic for plague patients. She caught the disease while carrying a sick child there, and died in March 1897.",
+   "examples": [
+    "Mary Mallon, a cook in New York, carried typhoid bacteria without ever feeling ill. She was held on an island for about 26 years in all. Many now ask if that was fair to her.",
+    "In the COVID-19 lockdown of March 2020 in India, lakhs of migrant workers lost their work in a day and walked hundreds of kilometres home.",
+    "Kerala, Taiwan and South Korea relied more on fast tracing and support for those staying apart."
+   ],
+   "perspectives": [
+    {
+     "who": "Epidemiologists who favour early strict measures, such as Devi Sridhar",
+     "explanation": "Because cases double, acting hard and early saves the most lives and ends restrictions soonest. A delay of one week can double the toll."
+    },
+    {
+     "who": "Economists and public health doctors such as Jean Drèze and Sunetra Gupta",
+     "explanation": "Strict lockdowns fall hardest on the poor, on daily-wage workers and on children out of school. Their harms must be counted as carefully as the deaths from the disease."
+    },
+    {
+     "who": "Historians of the Bombay plague, such as Rajnarayan Chandavarkar",
+     "explanation": "Measures forced on people without their trust drive the sick into hiding and make spread worse. People cooperate when they are asked, informed and supported."
+    }
+   ],
+   "art": "A balance scale with a shut market and a walking family with bundles on one pan, and a hospital ward on the other, with a teacher carrying a child to a clinic in the background.",
+   "context": "This card looks at the hard choices in an epidemic, where careful people disagree."
+  },
+  {
+   "concept": "Safe laboratories keep dangerous germs inside while scientists learn how to stop them",
+   "status": "defined",
+   "definition": "Biosafety levels are four grades of laboratory safety, from level 1 for harmless microbes to level 4 for the most dangerous germs with no cure.",
+   "description": "To make a test or a vaccine, scientists must grow the germ. A laboratory is graded by how dangerous the germs are. At level 1, washing hands and a lab coat are enough. At level 4, the laboratory is a sealed box inside a building. The air pressure inside is kept lower than outside, so air only ever flows inwards. Air going out passes through filters fine enough to catch viruses. Scientists wear a full suit with its own air supply and take a chemical shower on the way out. All waste is heated under pressure until nothing in it is alive. India's level 4 laboratory is at the National Institute of Virology in Pune.",
+   "examples": [
+    "In March 2020 scientists at the National Institute of Virology, led by Priya Abraham, grew the COVID-19 virus from patients' samples. India was among the first few countries to do so.",
+    "Pragya Yadav led the institute's level 4 team. The virus they grew was used to make one of India's vaccines.",
+    "Accidents have happened. In 1978, a year after the last natural case, the photographer Janet Parker in Birmingham, England, caught smallpox from a laboratory in her building and died. Rules were tightened afterwards."
+   ],
+   "perspectives": [],
+   "one_view": "The levels and their rules are agreed standards used around the world.",
+   "art": "A cutaway of a sealed laboratory with arrows showing air flowing inwards, a filter box on the roof, a scientist in a full air-fed suit, and a shower room at the exit.",
+   "context": "This card explains how scientists study dangerous germs without letting them out."
+  },
+  {
+   "concept": "Germs change as they spread, and they do not always become milder",
+   "status": "defined",
+   "definition": "A variant is a form of a germ whose genetic code has changed a little from the earlier form.",
+   "description": "Every time a virus copies their genetic code, small copying mistakes can happen. Most change nothing. A few help the virus spread better, and those forms become more common. Many people hold that germs always grow milder with time. The evidence is mixed. In 1950 a virus called myxoma was released among Australia's rabbits and at first killed more than 99 in every 100 infected rabbits. Within some years, milder forms of the virus were more common, because a rabbit who lives longer passes the virus to more mosquitoes. The rabbits changed too, and grew more resistant. But later studies found forms of the virus that were deadly again in new ways.",
+   "examples": [
+    "The flu vaccine is remade every year because flu viruses change every year.",
+    "The COVID-19 variant named Delta, first recorded in India in late 2020, spread more easily and caused more serious illness than the forms before it.",
+    "Science has no agreed answer to whether a virus is alive. Viruses carry genes and evolve, but they cannot copy themselves outside a living cell."
+   ],
+   "perspectives": [
+    {
+     "who": "Theobald Smith, an American scientist, in about 1904",
+     "explanation": "He proposed that germs and hosts always move towards living together peacefully, because a germ who kills the host loses their home. This idea was taught for most of a century."
+    },
+    {
+     "who": "Roy Anderson and Robert May in 1982, and Frank Fenner, who studied the rabbits",
+     "explanation": "A germ is favoured by whatever spreads them most. Sometimes that is a milder form and sometimes a harsher one. The rabbit virus settled at a middle level, still killing many rabbits, and did not become harmless."
+    }
+   ],
+   "art": "A row of slightly different virus particles like beads with small changes of colour, and a graph of a rabbit virus's deadliness falling from very high to a middle level and wobbling.",
+   "context": "This card looks at how germs change during an epidemic, and tests a popular belief."
+  },
+  {
+   "concept": "Ants, bees, lobsters and monkeys also fight epidemics as communities",
+   "status": "defined",
+   "definition": "Social immunity is the set of things a group of animals does together that protects the whole group from disease.",
+   "description": "People are not the only animals with public health. In 2018 Nathalie Stroeymeyt's team glued tiny tags to black garden ants and filmed whole colonies. When some foraging ants were exposed to a harmful fungus, the colony changed within a day. The exposed foragers spent more time outside the nest. The nurse ants moved the young deeper inside. Contacts between the two groups fell. Honeybee workers smell out sick young in the comb and carry them out of the hive. Caribbean spiny lobsters usually share dens, but healthy lobsters avoid a den where a lobster with a certain virus is living. Mandrills, who are large monkeys of Central Africa, groom group members who carry gut parasites less often.",
+   "examples": [
+    "The lobster finding was reported by Donald Behringer's team in 2006. The healthy lobsters kept away even before the sick lobster could pass the virus on.",
+    "Some ants collect tree resin, which slows the growth of fungi and bacteria, and place it through their nest.",
+    "What a nurse ant or a lobster experiences while doing this is not known."
+   ],
+   "perspectives": [
+    {
+     "who": "Sylvia Cremer, who named social immunity in 2007",
+     "explanation": "A colony of ants or bees acts like one body with a defence system of its own. Each member's actions make sense only as part of the whole colony."
+    },
+    {
+     "who": "Biologists who study behaviour gene by gene",
+     "explanation": "These are inherited behaviours kept by evolution because colonies that had them survived. They would say that no ant needs to understand disease for the behaviour to work. What ants do or do not understand has not been measured."
+    }
+   ],
+   "art": "A cutaway ant nest with forager ants near the entrance and nurse ants with young deep inside, and beside it two lobster dens, one shared and one avoided.",
+   "context": "This card shows that guarding a community against disease is far older than people."
+  },
+  {
+   "concept": "Old texts from India and elsewhere described epidemics and contagion long before germs were seen",
+   "status": "defined",
+   "definition": "Contagion is the passing of a disease from one being to another.",
+   "description": "Germs were first linked firmly to disease only in the 1800s. But careful watchers had noticed the patterns much earlier. The Charaka Samhita, an Ayurvedic text compiled about 2,000 years ago, has a chapter on epidemics in its Vimanasthana section, chapter 3. It asks why people of different bodies and habits fall ill at the same time. It answers that they share four things: air, water, place and season. When these are spoiled, many fall ill together. The Sushruta Samhita, in its Nidanasthana section, chapter 5, says that some diseases pass by touch, by breath, by eating together, and by sharing beds, clothes and garlands.",
+   "examples": [
+    "In the 1300s CE, during the Black Death, the scholar Ibn al-Khatib of Granada wrote that the plague passed from person to person. He gave as evidence that people who stayed apart remained well.",
+    "In the 1500s CE the Italian doctor Girolamo Fracastoro proposed that tiny 'seeds' of disease pass between people.",
+    "Antonie van Leeuwenhoek first saw bacteria in the 1670s, but nobody then linked them with disease."
+   ],
+   "perspectives": [
+    {
+     "who": "The Charaka Samhita, Vimanasthana, chapter 3",
+     "explanation": "The text also holds that epidemics follow when rulers and people act wrongly and neglect the land and water. Modern science does not accept a moral cause of disease. It does accept that neglect of water and land leads to epidemics."
+    },
+    {
+     "who": "Miasma thinkers in Europe and India, up to the late 1800s",
+     "explanation": "They held that disease arises from foul air given off by rotting matter. They were wrong about the cause. Yet their campaigns for drains and clean streets saved many lives, because germs often travel with filth."
+    }
+   ],
+   "art": "An open palm-leaf manuscript with four small pictures above it: wind, a water pot, a village and a seasonal Sun, and a shared garland and a shared plate below.",
+   "context": "This card shows what careful observers worked out about epidemics before anyone could see a germ."
+  },
+  {
+   "concept": "No person, family or community is to blame for an epidemic",
+   "status": "defined",
+   "definition": "Stigma is treating people as shameful or dangerous because of an illness or because of the group they belong to.",
+   "description": "In almost every epidemic, people have looked for someone to blame. In the Black Death, Jewish communities in Europe were attacked. In the Bombay plague, the poor were blamed. In COVID-19, people from India's Northeast, health workers and people of particular religions were shunned or attacked. The science in this lesson shows why blame is false. A germ spreads along contacts, not along faults. Who falls ill first is chance. Blame is also dangerous. People who fear being shamed hide their illness and avoid testing. Then chains go unseen and the outbreak grows.",
+   "examples": [
+    "In 2020 some doctors and nurses in Indian cities were asked by neighbours to leave their rented homes. The law was changed that year to protect health workers from attacks.",
+    "People who have recovered from tuberculosis or leprosy are sometimes still kept away, though after treatment they cannot pass the disease on.",
+    "Campaigns led by people living with HIV in the 1990s, in India and elsewhere, changed laws and brought medicines within reach."
+   ],
+   "perspectives": [],
+   "one_view": "Studies across many epidemics agree that stigma delays care and helps a disease spread. This is a finding, and it is also a matter of fairness.",
+   "art": "A lane where a neighbour hands a tiffin box across a doorstep to a family staying apart, with a health worker's pink sari visible down the lane.",
+   "context": "This card applies the science of spread to the old habit of blaming people for disease."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "A disease can be driven out of a whole country by finding every chain, and India has done so twice.",
+   "evidence": "India's last smallpox case was recorded in 1975 and the last wild polio case in January 2011. The World Health Organization certified India's region free of polio in March 2014, after three years with no case in spite of constant testing of sewage and of children with sudden weakness."
+  },
+  {
+   "text": "Official counts in an epidemic are lower than the true toll, and the gap can be measured.",
+   "evidence": "Scientists compare all deaths in a period with the number expected from earlier years. The extra is called excess deaths. For 2020 and 2021 the World Health Organization estimated about 1.5 crore excess deaths worldwide, nearly three times the number officially reported as COVID-19 deaths."
+  },
+  {
+   "text": "Healthy carriers exist: a person can carry and pass on a germ without ever feeling ill.",
+   "evidence": "Typhoid bacteria were grown again and again from samples given by Mary Mallon in New York between 1907 and her death in 1938, though she had no symptoms. The same has since been shown for polio, cholera and many other infections."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "The COVID-19 virus first reached people through a laboratory accident, and not from an animal at a market.",
+   "who": "Some scientists and several government agencies, with most virologists who have published on the question holding the other view",
+   "for": "The first known outbreak was in Wuhan, a city with a large laboratory that studies bat coronaviruses. The animal that passed the virus to people has not been found, and early records were not fully shared.",
+   "against": "The earliest known cases cluster around one market where live wild mammals were sold, and virus traces were found on stalls that held them. Related viruses live in wild bats, and earlier coronavirus outbreaks came through animals sold for food.",
+   "status": "debated",
+   "context": "Nobody has proved either account. It is here to show a question that science has not settled, and how each side reasons from evidence."
+  },
+  {
+   "claim": "India's deaths from COVID-19 in 2020 and 2021 were about ten times the official count.",
+   "who": "The World Health Organization in 2022, and a team led by Prabhat Jha in the same year",
+   "for": "The World Health Organization estimated about 47 lakh excess deaths in India over the two years, against about 4.8 lakh officially reported. Household surveys by Jha's team gave a similar range.",
+   "against": "The Government of India disputed the method. It argued that models built for countries with poor records should not be used for India, which registers most deaths, and that not every excess death was caused by the virus.",
+   "status": "debated",
+   "context": "Counting the dead in a pandemic is harder than it sounds. This dispute shows why the way a number is made matters as much as the number."
+  },
+  {
+   "claim": "Epidemics are caused by bad air rising from filth.",
+   "who": "Most doctors in Europe and India until the 1870s, including Florence Nightingale for much of her life",
+   "for": "Disease was worst where the smell was worst, and cleaning up drains and rubbish reduced it.",
+   "against": "John Snow's map of 1854 pointed to water, not air. In the 1860s to 1880s Louis Pasteur and Robert Koch showed particular microbes causing particular diseases.",
+   "status": "rejected",
+   "context": "This was the leading idea for centuries. It was wrong about the cause and partly right about the cure, which is why it lasted."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "In your paper slip outbreak, some slips never fell ill because the slips around them were protected. Whose protection was it?",
+   "kind": "deep",
+   "hint": "Ask what would have happened to those same slips with no protected slips in the bowl."
+  },
+  {
+   "q": "We call rabies an 'animal disease' and measles a 'human disease'. What do these labels describe: the germ, or the way we look at it?",
+   "kind": "deep",
+   "hint": "Think about where measles is thought to have come from, and what people have passed to lions and elephants."
+  },
+  {
+   "q": "A person who carries a germ without feeling ill has done nothing wrong, yet can pass the germ on. What is fair to ask of that person, and what do the rest of us owe them?",
+   "kind": "big",
+   "hint": "Think about Mary Mallon. List what was done to her and what could have been done differently."
+  },
+  {
+   "q": "A model said an outbreak would peak in May, and it peaked in July. Was the model useless?",
+   "kind": "deep",
+   "hint": "Ask what the model assumed about how people would act, and if people changed what they did after hearing the forecast."
+  },
+  {
+   "q": "When a forest is cleared and bats move closer to a village, who caused the spillover?",
+   "kind": "big",
+   "hint": "Trace the chain backwards as far as you can: the fruit, the bat, the trees, the people who cleared them, the people who buy what grows there."
+  },
+  {
+   "q": "Is a virus alive?",
+   "kind": "deep",
+   "hint": "List what living things do. Check each against a virus inside a cell and a virus outside one."
+  },
+  {
+   "q": "If closing a market saves some lives from a virus and costs other families their meals, how should a town decide?",
+   "kind": "big",
+   "hint": "Think about who should be asked, what could be done to support those who lose, and what is known and unknown at the moment of deciding."
+  },
+  {
+   "q": "An ant colony changes its pattern of contacts when a fungus arrives. Is the colony 'deciding', or are single ants each doing a small thing? Could both be true?",
+   "kind": "deep",
+   "hint": "Try the same question on a city during an epidemic."
+  }
+ ],
+ "story": {
+  "title": "The Circles on Kamala's Map",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in a village near Mysuru, Karnataka. Bhoomika, Imran and Kamala are imagined. What is real: in the 1970s more than a lakh Indian health workers went from house to house in smallpox search weeks, carrying a picture card, and vaccinated the ring of people around each case. India's last case was in 1975. Many families then understood smallpox as a visit of the goddess, known as Mariamma in the South and Sitala in the North. Smallpox no longer exists in nature anywhere.",
+  "text": [
+   "Bhoomika, who was nine, had a bowl of paper slips on the verandah and a problem. 'It stopped,' she said. 'I made every sick slip pick two more, and it still stopped. Eleven slips never got sick at all.'",
+   "Her friend Imran, who was ten, looked into the bowl. 'Maybe you counted wrong.'",
+   "'She did not count wrong,' said Kamala ajji from her cane chair. Kamala was Bhoomika's grandmother. Long ago she had been a health worker, and she still sat very straight. 'Bring me the tin box from the shelf. I will show you a real one.'",
+   "Inside the tin box was a folded paper, soft as cloth. It was a map of eleven villages, drawn by hand in blue ink. Some houses had a small red cross. Around each cross someone had drawn a circle in pencil.",
+   "'In 1974 I was twenty-two,' said Kamala ajji. 'There was a disease called smallpox. You will never meet it. Nobody will. I walked to every house on this map with a picture card of a child with the rash. I asked one question. Have you seen anyone who looks like this?'",
+   "'And people told you?' asked Imran.",
+   "'At first, no. Many families held that the illness was a visit from the goddess Mariamma. To send the sick person away, or to bring in strangers with needles, felt to them like an insult to her. Others were afraid of being blamed. So they kept quiet, and they hid the sick child in the back room.'",
+   "'That is wrong,' said Imran.",
+   "'It is not so plain,' said Kamala ajji. 'They were caring for their child in the way they knew. They cooled the room, gave soft food, and let nobody shout. Much of that was good nursing. I had to learn to respect it before anyone would open the door to me.'",
+   "Bhoomika was looking at the pencil circles. 'What are these?'",
+   "'That was the new idea,' said Kamala ajji. 'Before, we tried to vaccinate every person in the district. There were never enough of us. Then our team leader, a doctor named Sharada, taught us to stop asking who is sick. She taught us to ask who has been near the sick person. Who brought the family water? Who came to sit with the mother? Which aunt carried food from the next village? We vaccinated those people first, and the people near them. A circle around every cross.'",
+   "'Like my slips,' said Bhoomika slowly. 'The disease can only go to a slip that the sick slip picks. If those slips are already protected, it has nowhere to go.'",
+   "'Yes. We did not need to reach everyone. We needed to reach the right ones in time.'",
+   "Imran ran his finger from one red cross to another. 'These two houses are in different villages. How did it get across?'",
+   "'A wedding,' said Kamala ajji. 'I found that out by asking who cooked. Look at the map properly. Do you know what I was really drawing?' The children shook their heads. 'I was drawing who loves whom. Who visits. Who feeds whom. Who walks four kilometres to sit beside a sick sister. The disease did not travel along bad behaviour. It travelled along kindness, because kindness is how people touch.'",
+   "Bhoomika frowned. 'Then should people stop visiting each other?'",
+   "'For a few weeks, in the houses inside the circles, we asked them to. They hated it. But listen. The same lines carried us too. The aunt who had carried food carried our message. The women who met at the well told each other that the needle was safe. We stopped the disease by using the very same lines.'",
+   "She folded the map. 'The last cross on this map is from March 1975. After that I walked for two more years and never drew another.'",
+   "A line of black ants was crossing the verandah floor, each one touching feelers with the ants coming the other way. Bhoomika watched them for a while.",
+   "'Ajji,' she said, 'if you drew the map of who touches whom for the whole world, would there be anyone outside it?'",
+   "Kamala ajji put the tin box on her lap. 'I never found the edge of it,' she said. 'Did you find one in your bowl?'"
+  ],
+  "epiphany": "A disease that passes between people can only follow the links between them, and those links are mostly links of care: feeding, visiting, nursing. The same links carry help and news. So a map of an epidemic is also a map of how people belong to each other.",
+  "ask": [
+   "Kamala's team stopped trying to reach everyone and drew circles instead. Why could that work?",
+   "The families who hid a sick child were also caring for that child. How would you have spoken to them?",
+   "Kamala says the disease travelled along kindness. Is that a reason to be less kind? What else could it be a reason for?",
+   "If you drew who touches whom for the whole world, where would the map end?"
+  ],
+  "art": [
+   "A girl on a verandah with a bowl of paper slips, a boy peering in, and an elderly woman sitting very straight in a cane chair.",
+   "An old hand-drawn map in blue ink with small red crosses on some houses and a pencil circle around each cross.",
+   "A young health worker in the 1970s at a doorway, holding up a picture card, with a family half-hidden behind the door.",
+   "A line of ants crossing a verandah floor, touching feelers, with the folded map and tin box beside them."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For centuries most doctors in Europe and India held that epidemics came from bad air rising off filth. It fitted what they saw, because illness was worst in the dirtiest, most crowded lanes. In 1854 John Snow mapped the cholera deaths of one London neighbourhood and found them gathered round a single water pump. Few doctors accepted his reasoning in his lifetime. In the 1860s to 1880s Louis Pasteur and Robert Koch showed that particular microbes cause particular diseases. Then came the question of how a disease moves through a whole population. In 1897, in Secunderabad, Ronald Ross found the malaria parasite in a mosquito. Indian assistants, among them Kishori Mohan Bandyopadhyay, helped his later work in Kolkata. Ross went on to write equations for epidemics, and from 1916 the mathematician Hilda Hudson worked them out with him. In 1927 William Kermack and Anderson McKendrick showed why an outbreak ends before everyone has been ill, and tested their sums on the Bombay plague of 1905 and 1906. Epidemic models used today grow from theirs.",
+  "who": "John Snow, Louis Pasteur, Robert Koch, Ronald Ross, Kishori Mohan Bandyopadhyay, Hilda Hudson, William Kermack, Anderson McKendrick",
+  "when": "1854 to 1927",
+  "wrong_idea": "Epidemics come from bad air given off by filth. It was believable because disease and bad smells were found in the same places, and cleaning up did reduce illness."
+ },
+ "roots": {
+  "context": "We have been learning how a disease moves through a community and how communities stop it. Now we ask what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Paper Slip Outbreak, the disease stopped while some slips had never been sick. In the second run, half the slips were protected, and fewer of the unprotected slips fell sick. Nothing about those unprotected slips had changed. Their safety came from the slips around them. So a person's health is held partly by people they may never meet.",
+   "habit": "We say 'my health' as if health sat inside one body, like height. That label hides how much of a body's safety is made by the bodies around it.",
+   "evidence": "Your own two tallies. With no protected slips, most slips usually fell sick. With half protected, usually far fewer of the unprotected slips did, though they were drawn from the same bowl by the same rule. If your two runs came out close, run each twice more, because chance plays a large part in small outbreaks."
+  },
+  "three": {
+   "who_am_i": "You are a body, and you are also a meeting point in a web of contacts. The air you breathe, the water you drink and the hands that cook for you join you to others. To understand your own health, you have to look past your own skin.",
+   "what_is_life": "Living beings share germs across kinds: bats, pigs, cattle, lobsters, elephants and people. Life is not sorted into sealed boxes labelled human and animal. A forest's health, a herd's health and a child's health are parts of one condition.",
+   "what_is_this_world": "The world is linked so closely that a change in one place arrives in another: a felled forest, a hungry bat, a fever in a village. Seeing those links is how people ended smallpox. The same seeing shows that no place is truly far away."
+  },
+  "thread": "An outbreak cannot be described by describing one person. It exists only in the links between many. The cure works the same way, because a protected person shields someone else. So this lesson's science keeps pointing from the single body to the whole. Consciousness is the ground from which every body arises, and in the web of contacts we get a plain, countable picture of beings who are not separate. Many scientists read the same facts differently, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Charaka Samhita, Vimanasthana, chapter 3",
+    "teaching": "The physician Atreya is asked why people of different bodies, foods and habits fall ill together. He answers that they share air, water, place and season, and that when these are harmed, all are harmed together.",
+    "link": "The text explains causes differently from modern science and knew nothing of germs. It did see what the Paper Slip Outbreak shows: an epidemic is a fact about what many beings hold in common."
+   },
+   {
+    "source": "Isha Upanishad, verse 6",
+    "teaching": "One who sees all beings in the Self, and the Self in all beings, does not shrink away from anyone.",
+    "link": "In epidemics people have shrunk from the sick and blamed them. The science of this lesson gives a plain reason against that: illness follows contact and chance, not fault, and shunning people makes outbreaks worse."
+   },
+   {
+    "source": "John Donne, Devotions upon Emergent Occasions, Meditation 17, written in London in 1624 while he was himself gravely ill",
+    "teaching": "No person is an island, complete alone. Each is a piece of the continent. Any person's death makes me less, because I am part of humankind.",
+    "link": "Donne wrote as a poet in a city where epidemics came often. Herd immunity says something close in numbers: each person's protection or illness changes the risk for the rest. The science would widen his continent to include other animals."
+   }
+  ],
+  "science": [
+   {
+    "text": "When enough of a community is immune, a germ's chains die out and people who are not immune are protected too.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether treating human, animal and forest health as one system prevents more disease than treating each apart is supported by cases such as India's vultures, and is still being measured.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Many biologists and doctors",
+   "view": "Each body is a separate organism with its own defences, and a germ passing between two bodies does not make them one. The web of contacts is a fact about how germs travel. It says nothing more about what a person is. Health care must still treat each patient as one person with one body."
+  },
+  "practice": {
+   "title": "The chain that kept me well",
+   "mins": 3,
+   "say": "Sit comfortably and take three slow breaths. Now think of the glass of water you drank today. Think of the people who kept that water clean: someone at a pumping station, someone who laid a pipe, someone who washed the glass. Think of the food you ate, and count three people who handled it safely. Think of one vaccine you have had, and the health worker who gave it. You have never met most of these people. Say a quiet thank you to them.",
+   "kid": "Take three slow breaths. Think of the water you drank today. Who kept that water clean? Think of three people who handled your food safely. Think of a health worker who once gave you a vaccine. You have never met most of them. Say a quiet thank you."
+  },
+  "ask": [
+   "If part of your health is made by other people, is part of their health made by you?",
+   "Germs pass between people and other animals without noticing a border. Is there a border?",
+   "People once blamed each other for epidemics. What do you think they were afraid of?"
+  ],
+  "art": "A child drinking a glass of water, with faint lines running from the glass to a pump operator, a pipe layer, a cook and a health worker, each small and far away."
+ },
+ "open_questions": [
+  {
+   "q": "Where and when will the next new disease cross into people?",
+   "why_open": "Scientists know the conditions that raise the chance, such as cleared forests and crowded animal farms. They cannot predict which germ will cross, or where. Lakhs of viruses in wild mammals and birds have never been studied."
+  },
+  {
+   "q": "Is a virus alive?",
+   "why_open": "Science has no final definition of life. Viruses carry genes and evolve, but they cannot copy themselves outside a living cell. Biologists place them on either side of the line depending on the definition they use."
+  },
+  {
+   "q": "How did the COVID-19 virus first reach people?",
+   "why_open": "The evidence found so far has not convinced everyone of one account, and the earliest records are incomplete. It may never be fully settled."
+  },
+  {
+   "q": "Why do a few infected people pass a germ to very many, while most pass the germ to nobody?",
+   "why_open": "Part of the answer is where they happened to be: a crowded, closed room. Part may lie in their bodies, such as how much virus they breathe out. Scientists cannot yet tell beforehand who or where the next large spread will be."
+  },
+  {
+   "q": "What does an ant, a bee or a lobster sense when they keep away from a sick member of their group?",
+   "why_open": "Experiments show the behaviour and, in some cases, the chemical smell that triggers it. What the experience is like for the animal, if it is like anything, cannot yet be measured."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids philosophy and writer rules: oneness, not human-centred, underdogs credited, India first, no blame, say where science runs out"
+  ],
+  "science": [
+   "Kermack, W. O. and McKendrick, A. G. (1927). A contribution to the mathematical theory of epidemics. Proceedings of the Royal Society A.",
+   "Ross, R. and Hudson, H. P. (1917). An application of the theory of probabilities to the study of a priori pathometry, parts II and III. Proceedings of the Royal Society A.",
+   "Anderson, R. M. and May, R. M. (1991). Infectious Diseases of Humans. Oxford University Press.",
+   "Lloyd-Smith, J. O. and others (2005). Superspreading and the effect of individual variation on disease emergence. Nature.",
+   "Taylor, L. H., Latham, S. M. and Woolhouse, M. E. J. (2001). Risk factors for human disease emergence. Philosophical Transactions of the Royal Society B.",
+   "Jones, K. E. and others (2008). Global trends in emerging infectious diseases. Nature.",
+   "Eby, P., Plowright, R. K. and others (2023). Pathogen spillover driven by rapid changes in bat ecology. Nature.",
+   "Markandya, A. and others (2008). Counting the cost of vulture decline. Ecological Economics.",
+   "Stroeymeyt, N. and others (2018). Social network plasticity decreases disease transmission in a eusocial insect. Science.",
+   "Behringer, D. C., Butler, M. J. and Shields, J. D. (2006). Avoidance of disease by social lobsters. Nature.",
+   "Snow, J. (1855). On the Mode of Communication of Cholera, second edition.",
+   "World Health Organization (2022). Global excess deaths associated with COVID-19, January 2020 to December 2021.",
+   "World Health Organization (2015). Best practices for the naming of new human infectious diseases.",
+   "Fenner, F. and Fantini, B. (1999). Biological Control of Vertebrate Pests: The History of Myxomatosis.",
+   "Arnold, D. (2019). Death and the modern empire: the 1918 to 1919 influenza epidemic in India. Transactions of the Royal Historical Society.",
+   "Charaka Samhita, Vimanasthana 3. Sushruta Samhita, Nidanasthana 5. Isha Upanishad 6."
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The routine parts are to be written from these cards. No card gives diagnosis or treatment advice. The one first-aid line (wash an animal bite with soap and water for 15 minutes and see a doctor the same day) is standard public health guidance and sends the family to a doctor. A whole card says that no person, family or community is to blame for disease. Deaths in history are stated plainly and without frightening detail. The Class 4 lesson on routes, masks, hands and fresh air is pointed to once and not repeated. Laboratory safety is described only in general terms.",
+  "main_investigation": "The Paper Slip Outbreak. Write the numbers 1 to 30 on 30 small paper slips and put them in a bowl. Keep a tally sheet with three columns: well, sick now, recovered. Round 1: one slip is sick. Each round, for every sick slip, draw 2 slips from the bowl without looking, note their numbers and put them back. Any drawn slip that is still well becomes sick in the next round. Each sick slip recovers after one round and cannot fall sick again. Count the new cases each round until a round has none. The child first predicts how many of the 30 will ever fall sick, then plots new cases by round. Second run: mark 15 slips as protected before starting, predict again, and compare. Run each version three times, because chance matters. Usually the first version reaches most slips and gives a hill-shaped curve, and the second ends early with several unprotected slips never sick. Backup: if a run dies out in the first round by chance, that is a real result to record, and the run is repeated.",
+  "verify": [
+   "Paper Slip Outbreak: play both versions three times each and record typical totals, so the write-up can say what 'usually' happens. Check that 30 slips and 2 draws per sick slip finish within about 8 rounds.",
+   "R0 values: measles about 12 to 18, seasonal flu a little above 1, first COVID-19 form roughly 2 to 3. Herd immunity threshold arithmetic.",
+   "Kermack and McKendrick 1927 and the Bombay plague data of December 1905 to July 1906. McKendrick's Indian Medical Service years. Ross and Hudson 1916 to 1917. William Farr 1840.",
+   "Ross, Secunderabad 1897. Kishori Mohan Bandyopadhyay's role and where he worked with Ross.",
+   "Ring vaccination: William Foege, Nigeria, from 1966. India's last smallpox case 1975. Somalia 1977. Search weeks with more than a lakh workers and picture cards. Story detail: last cross dated March 1975 is imagined and should fit the real timeline.",
+   "Polio: Howrah, January 2011. Certification March 2014. Mumbai sewage testing since 2001.",
+   "Lloyd-Smith 2005 pattern of about 20 in 100 causing about 80 in 100.",
+   "Quarantine history: Ragusa 1377 CE, thirty days. Venice forty days. Incubation periods given for flu, measles, rabies.",
+   "Kozhikode 2018: fewer than 25 cases, about one month, more than two thousand contacts. Lini Puthussery, Perambra.",
+   "Zoonosis figures from Taylor 2001 and Jones 2008. Vandalur zoo lions 2021. Tuberculosis passing from people to elephants. Measles origin from a cattle virus. Virchow coining 'zoonosis'.",
+   "Plowright and Eby study: 25 years, published 2022 to 2023, winter food trees. Rohit Chakravarty's and William Karesh's views as summarised.",
+   "Kyasanur Forest Disease 1957: villagers' reports, Virus Research Centre Pune, ticks.",
+   "Vultures: diclofenac, 2006 ban, Markandya 2008 estimate.",
+   "Pandemic history: Black Death dates and toll, cholera 1817, 1918 flu tolls for the world and India, Nirala's account, origin of the name 'Spanish flu', David Arnold's and Jeffery Taubenberger's views.",
+   "WHO pandemic declaration 11 March 2020. WHO 2015 naming guidance. Excess deaths: 1.5 crore worldwide, 47 lakh for India against about 4.8 lakh reported. Prabhat Jha 2022 study. Government of India's objections.",
+   "ASHA: about 10 lakh workers, WHO award 2022, pay disputes. Nightingale 1858. Virchow 1848.",
+   "John Snow 1854: more than 500 deaths in about ten days, brewery workers, pump handle. S. N. De 1959.",
+   "Bombay plague 1896, Epidemic Diseases Act 1897, Haffkine's self-test January 1897, Savitribai Phule's clinic and death in March 1897. Mary Mallon: about 26 years.",
+   "Views attributed to Devi Sridhar, Jean Drèze, Sunetra Gupta, Rajnarayan Chandavarkar, Gagandeep Kang, Marc Lipsitch, John Ioannidis, George Box (about 1976).",
+   "National Institute of Virology, Pune: level 4 laboratory, Priya Abraham, Pragya Yadav, March 2020. Janet Parker 1978.",
+   "Myxoma virus in Australian rabbits from 1950: figures, Fenner. Theobald Smith about 1904. Anderson and May 1982. Delta variant first recorded in India in late 2020.",
+   "Ants (Stroeymeyt 2018, black garden ants), lobsters (Behringer 2006), mandrills, honeybee hygienic behaviour, ant resin use. Sylvia Cremer 2007.",
+   "Text places: Charaka Samhita Vimanasthana 3 (air, water, place, season, and Atreya as speaker). Sushruta Samhita Nidanasthana 5 on diseases that pass by touch and sharing. Isha Upanishad 6. Donne's Meditation 17, 1624. Ibn al-Khatib. Fracastoro. Leeuwenhoek 1670s.",
+   "Stigma examples from 2020 and the 2020 change in law protecting health workers.",
+   "Origin debate for COVID-19: check that both sides are stated as current evidence stands at review time."
+  ],
+  "flashcard_words": [
+   "germ",
+   "virus",
+   "bacteria",
+   "infectious disease",
+   "outbreak",
+   "epidemic",
+   "endemic",
+   "pandemic",
+   "doubling",
+   "exponential growth",
+   "R number",
+   "immune",
+   "susceptible",
+   "recovered",
+   "herd immunity",
+   "vaccine",
+   "ring vaccination",
+   "model",
+   "incubation period",
+   "contact",
+   "contact tracing",
+   "quarantine",
+   "zoonosis",
+   "spillover",
+   "reservoir host",
+   "One Health",
+   "public health",
+   "ASHA worker",
+   "epidemiology",
+   "wastewater testing",
+   "toxin",
+   "trade-off",
+   "biosafety level",
+   "variant",
+   "social immunity",
+   "contagion",
+   "stigma",
+   "excess deaths",
+   "healthy carrier"
+  ]
+ }
+}

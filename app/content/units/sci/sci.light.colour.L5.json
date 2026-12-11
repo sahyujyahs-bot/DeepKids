@@ -1,0 +1,694 @@
+{
+ "id": "sci.light.colour.L5",
+ "title": "Colour: one rule for lamps and paints, why the air makes the sky blue, and colours other animals see",
+ "level": 5,
+ "summary": {
+  "text": "Sunlight is white and air has no colour. So where does the blue of the sky come from, and where does it go at sunset? In this lesson you make a small sky in a bottle of water with a few drops of milk, and watch one torch beam turn blue from the side and orange from the end. You find one rule that explains both mixing lights and mixing paints. Then you meet birds, bees and shrimps whose eyes sort the same light into colours we cannot see.",
+  "art": "A clear plastic bottle of faintly milky water lit by a torch, glowing pale blue from the side, with an orange spot of light where the beam leaves the far end."
+ },
+ "intro": {
+  "hook": "On a clear day, hold a sheet of white paper in the shade of a wall, where no direct sunlight reaches it. The paper is still lit. What is lighting it, and what colour is that light?",
+  "text": "The paper in the shade is lit by the sky. Look closely and the shaded paper is a little bluer than paper in direct sunlight. So blue light is coming down from every part of the sky, and not only from the direction of the Sun. Something in the air is turning part of the sunlight aside and sending it to you. Today you find out what does that, why blue gets turned aside most, and what is left of the sunlight afterwards. We study the sky's colours by looking at paper, walls and the sky away from the Sun. Nobody looks at the Sun, even at sunset.",
+  "art": "A child holding white paper in the shadow of a wall under a blue sky, with small blue arrows coming down to the paper from all over the sky."
+ },
+ "outcomes": [
+  "I can explain mixing lights and mixing paints with one rule: the colour I see is the light that reaches my eye.",
+  "I can say why cyan, magenta and yellow inks are the opposites of red, green and blue lights.",
+  "I can explain scattering, and why air scatters blue light much more than red light.",
+  "I can explain why the sky is blue at noon and red near sunset, using the length of the light's path through the air.",
+  "I can explain why clouds are white though they are made of clear water.",
+  "I can give an example of a blue that has no blue pigment in it.",
+  "I can compare how many kinds of colour sensor a dog, a person, a bird and a mantis shrimp have, and say why more kinds does not simply mean more colours.",
+  "I can say what science cannot yet tell us about the colours another being experiences."
+ ],
+ "explanations": [
+  {
+   "concept": "One rule covers lamps and paints: the colour you see is the light that reaches your eye",
+   "status": "defined",
+   "definition": "A lamp adds its light to whatever light is already arriving. A paint or an ink removes part of the light that falls on it and sends back the rest. In both cases the eye receives what is left to arrive.",
+   "description": "Earlier lessons taught two rules that seem to fight. Mix red, green and blue lights and you get white. Mix red, green and blue paints and you get a dark muddy brown. Both follow from one rule. Your eye knows nothing about lamps or paints. It only receives light. Two lamps send more light than one, so mixing lights makes things brighter and nearer to white. A pigment is a material that absorbs some colours of light. Two pigments absorb more than one, so mixing paints makes things darker and nearer to black. To predict any mixture, ask one question: which light is left to reach the eye?",
+   "examples": [
+    "A phone screen showing white has its red, green and blue dots all switched on. Showing black, it has them all off.",
+    "A white page sends back nearly all the light that falls on it. Every ink printed on it can only take light away.",
+    "A red rose under a green lamp looks almost black. The petals absorb green, and no red light is arriving for them to send back."
+   ],
+   "perspectives": [],
+   "one_view": "Both kinds of mixing have been measured with instruments that count the light at each colour, and both follow this rule.",
+   "art": "Two panels: three torches overlapping into white on a wall, and three blobs of paint overlapping into dark brown, with an eye receiving arrows of light in each.",
+   "context": "This card joins two earlier rules about colour mixing into one rule that the rest of the lesson uses."
+  },
+  {
+   "concept": "The three ink colours are the opposites of the three light colours",
+   "status": "defined",
+   "definition": "Cyan is white light with the red removed. Magenta is white light with the green removed. Yellow is white light with the blue removed.",
+   "description": "A colour printer holds cyan, magenta and yellow inks, and black. Cyan is a blue-green. Magenta is a pinkish purple. Each ink has one job, which is to absorb one of the three light colours our eyes work with. Cyan ink absorbs red. Magenta ink absorbs green. Yellow ink absorbs blue. Print yellow over cyan and both blue and red are removed, so only green is left. That is why blue-ish and yellow paints make green. Print all three and nearly all light is removed. Real inks are not perfect, so the result is a dark brown, and printers add black ink to get a true black.",
+   "examples": [
+    "Magenta plus yellow ink removes green and blue. Red is left.",
+    "Cyan plus magenta ink removes red and green. Blue is left.",
+    "Look at a printed photo through a drop of water. You may see separate dots of cyan, magenta, yellow and black."
+   ],
+   "perspectives": [
+    {
+     "who": "Painters and many art teachers, who use red, yellow and blue",
+     "explanation": "Red, yellow and blue pigments have been easy to find for centuries, and a skilled painter mixes a wide range from them. They cannot make a bright magenta or cyan, so printers do not use them. As a working set for a paintbox they serve well."
+    },
+    {
+     "who": "Printers and ink makers, since colour printing became common in the 1800s and 1900s",
+     "explanation": "Cyan, magenta and yellow give the widest range of colours from three inks, because each removes just one of the three light colours."
+    },
+    {
+     "who": "Chandogya Upanishad 6.4, an Indian text from before about 500 BCE",
+     "explanation": "The teacher Uddalaka tells his son that in fire, the Sun, the Moon and lightning one can find three colours: the red of heat, the white of water and the black of earth. This is an idea about what things are made of, and not about ink or eyes. It shares with modern colour science only the thought that a few colours lie under the many."
+    }
+   ],
+   "art": "Three overlapping ink circles, cyan, magenta and yellow, with red, green and blue showing in the overlaps and near-black in the centre.",
+   "context": "This card explains the colours inside every printer and why blue and yellow paints make green."
+  },
+  {
+   "concept": "How does the eye turn three signals into colours? Two rival ideas were both partly right",
+   "status": "defined",
+   "definition": "The eye has three kinds of colour sensor, called cones. Nerve cells behind the cones then compare their signals in opposite pairs: red against green, and blue against yellow.",
+   "description": "In the 1800s scientists argued about this. Thomas Young in England, and later Hermann von Helmholtz in Germany, said the eye has three kinds of sensor. That explained why three lights can match any colour. Ewald Hering, also in Germany, answered in the 1870s that this could not be the whole story. Nobody ever sees a reddish green or a yellowish blue. He proposed that colours come in opposite pairs. For decades the two sides disagreed. In 1957 Dorothea Jameson and Leo Hurvich measured the opposite pairs in people. Soon afterwards others found nerve cells that do the comparing. Both ideas are true, at two different steps inside the eye.",
+   "examples": [
+    "You can imagine a bluish green or a reddish yellow, which is orange. Try to imagine a reddish green.",
+    "An earlier lesson showed that staring at red and then at white gives a blue-green afterimage. Opposite pairs explain why."
+   ],
+   "perspectives": [
+    {
+     "who": "Thomas Young in 1802 and Hermann von Helmholtz in the 1850s",
+     "explanation": "Three kinds of sensor, each answering best to a different part of the rainbow, are enough to explain colour matching. Later scientists found the three kinds of cone."
+    },
+    {
+     "who": "Ewald Hering in the 1870s, and Dorothea Jameson and Leo Hurvich in 1957",
+     "explanation": "Colour as we experience it is built from pairs of opposites. Jameson and Hurvich showed how much of one colour cancels its opposite, and their numbers fitted cells that compare the cones' signals."
+    }
+   ],
+   "art": "Three cone shapes labelled long, middle and short feeding into two see-saws, one labelled red and green, the other blue and yellow.",
+   "context": "This card tells how a long argument among scientists about colour ended with both sides being right."
+  },
+  {
+   "concept": "Scattering: very small things send light off in all directions",
+   "status": "defined",
+   "definition": "Scattering happens when light meets something very small and is sent off in new directions without being absorbed.",
+   "description": "Shine a torch through a bottle of clean water in a dark room. From the side you can hardly see the beam. Stir in a few drops of milk and the beam shows clearly, glowing faintly blue-white. Milk holds tiny drops of fat and specks of protein. Each one sends a little of the torch's light sideways, towards your eye. That is scattering. The light has not been used up. It has only changed direction. In 1869 the Irish scientist John Tyndall made the same thing happen with beams of light through fine mists in glass tubes. He noticed that the finest particles scattered a blue light, and he guessed that the sky worked the same way.",
+   "examples": [
+    "A beam of sunlight through a dusty room is seen from the side because the dust scatters it.",
+    "Smoke rising from the tip of an incense stick often looks bluish against a dark wall, because its particles are very small.",
+    "An earlier lesson showed that a torch beam in clean air cannot be seen from the side. With nothing to scatter it, no light reaches your eye."
+   ],
+   "perspectives": [],
+   "one_view": "Scattering by small particles is seen and measured directly, and this card only says what it is.",
+   "art": "A torch beam crossing a bottle of milky water, with small arrows leaving the beam sideways in every direction.",
+   "context": "This card names the process that takes light out of a beam and sends it sideways, which is what the bottle test shows."
+  },
+  {
+   "concept": "Air scatters violet and blue light many times more strongly than red light",
+   "status": "defined",
+   "definition": "Light travels as a wave, and the length of one wave is called the wavelength. Things much smaller than the wavelength scatter short waves far more strongly than long waves.",
+   "description": "Red light has a wavelength of about 700 nanometres. Violet light is about 400 nanometres. A nanometre is one millionth of a millimetre. In 1871 the English physicist John William Strutt, later called Lord Rayleigh, worked out the rule for scatterers much smaller than these waves. Halve the wavelength, and the scattering becomes 16 times stronger. By his rule, violet light of 400 nanometres is scattered about 9 times as strongly as red light of 700. So when white sunlight crosses the air, much of its blue and violet is sent sideways in every direction. Red and yellow mostly go straight on. Blue light then reaches your eye from all over the sky.",
+   "examples": [
+    "Blue light of 450 nanometres is scattered about 4 times as strongly as red light of 650.",
+    "On the Moon there is no air to scatter sunlight. The sky is black in the daytime, with the Sun shining in it.",
+    "From an aeroplane window the sky above looks a darker blue, because less air lies above you to scatter light."
+   ],
+   "perspectives": [
+    {
+     "who": "Al-Kindi, a scholar in Baghdad, in the 9th century CE",
+     "explanation": "He wrote that the sky's blue is not the colour of the sky itself. He said it comes from light, sent back by dust and vapour in the air, mixing with the darkness beyond. He had no rule for why the result is blue."
+    },
+    {
+     "who": "Lord Rayleigh, in 1871 and again in 1899",
+     "explanation": "The scattering rule gives blue without any special blue material. In 1899 he showed that dust is not needed, and that the molecules of the air are enough."
+    }
+   ],
+   "art": "White sunlight entering a layer of air, with many short blue arrows flying off sideways and a few long red arrows continuing straight.",
+   "context": "This card gives the rule and the numbers behind the blue of the sky."
+  },
+  {
+   "concept": "The blue sky is evidence that air is made of separate molecules",
+   "status": "defined",
+   "definition": "A perfectly smooth, even material would scatter no light sideways. Air scatters light because it is made of separate molecules that are never spread perfectly evenly.",
+   "description": "Tyndall thought dust and tiny water drops made the sky blue. But the sky is bluest after rain has washed the dust away. Rayleigh showed in 1899 that air molecules could do the scattering. Molecules are the smallest pieces of a gas such as nitrogen or oxygen. In 1910 Albert Einstein added a careful account. Air molecules move about all the time, so at any instant a tiny pocket of air holds a few more or a few fewer than its neighbours. Light scatters from this unevenness. Scientists then used the brightness of the blue sky to estimate how many molecules a litre of air holds. The answer matched other methods.",
+   "examples": [
+    "A litre of the air around you holds roughly 25,000 billion billion molecules.",
+    "In the late 1800s some respected scientists still doubted that atoms and molecules were real. The colour of the sky became one of several clues that they are."
+   ],
+   "perspectives": [
+    {
+     "who": "John Tyndall, in 1869",
+     "explanation": "Fine particles floating in the air scatter the blue. His mist experiments showed that small particles do this, and it was a fair guess for the sky."
+    },
+    {
+     "who": "Lord Rayleigh in 1899 and Albert Einstein in 1910",
+     "explanation": "The air's own molecules scatter the light, and no dust is needed. Measurements of clean mountain air agree with their sums."
+    }
+   ],
+   "art": "A zoom-in circle on clear air showing scattered dots, bunched in some places and sparse in others, with light bending off the bunches.",
+   "context": "This card shows that the sky's colour told scientists something about what air is made of."
+  },
+  {
+   "concept": "Why the sky is blue and not violet",
+   "status": "defined",
+   "definition": "Violet light is scattered even more than blue, but less violet arrives from the Sun, some is absorbed high in the air, and our eyes respond to it weakly.",
+   "description": "Rayleigh's rule says violet should win. Three things stop the sky from looking violet. First, sunlight holds less violet than blue to begin with. Second, gases high in the air absorb part of the violet before it gets down to us. Third, our colour sensors answer strongly to blue and only weakly to violet. The light that comes down from the sky is a mix of violet, blue, some green and a little of everything else. Our eyes and brain report that mix as a pale blue. A being with different sensors, looking at the same sky, need not get the same colour.",
+   "examples": [
+    "Bees and many birds have a sensor for ultraviolet light, which the sky scatters even more than violet. For them the sky is likely to be rich in a colour we cannot see.",
+    "A camera's sensor does not match the eye exactly, which is one reason sky photographs sometimes look more purple or more turquoise than you remember."
+   ],
+   "perspectives": [],
+   "one_view": "The amounts of each colour in sunlight and in skylight are measured, and so is the response of human cones. The three reasons together account for the blue.",
+   "art": "A bar chart of skylight with a tall violet and blue end, overlaid with a curve showing how strongly human eyes respond, peaking in blue and falling at violet.",
+   "context": "This card answers a question the scattering rule raises: if violet scatters most, why is the sky blue?"
+  },
+  {
+   "concept": "At sunset the light crosses far more air, so its blue has been scattered away",
+   "status": "defined",
+   "definition": "When the Sun is low, its light reaches you along a long slanting path through the air. Most of the blue is scattered out along the way, and the light left over is orange and red.",
+   "description": "At noon, sunlight comes almost straight down through the layer of air. Near sunset it skims in sideways. Its path through the air is then nearly 40 times as long. All along that path, air molecules scatter blue light out of the beam. What still arrives is mostly red, orange and yellow. So walls, clouds and faces turn golden. The blue has not been destroyed. It was sent sideways along the way, and it lights the sky for people who live to your west, where it is still afternoon. The bottle test shows both halves at once: blue from the side, orange from the end.",
+   "examples": [
+    "After a big volcanic eruption or during heavy smoke, sunsets are redder, because extra fine particles scatter more of the short waves away.",
+    "The Moon turns a dull red during a total eclipse of the Moon. The only sunlight reaching it has skimmed through the Earth's air, which removed the blue."
+   ],
+   "perspectives": [],
+   "one_view": "The path length through the air and the colour left in the beam have both been measured, and they match the scattering rule.",
+   "art": "A curved Earth with a thin layer of air, one short ray coming straight down to a noon town and one long ray skimming through the air to an evening town.",
+   "context": "This card explains the red of sunset with the same rule that explains the blue of noon."
+  },
+  {
+   "concept": "Bigger scatterers send all colours sideways alike, which is why clouds are white",
+   "status": "defined",
+   "definition": "Particles much smaller than light's wavelength scatter blue most. Particles as big as the wavelength or bigger scatter all colours about equally, and the mix looks white.",
+   "description": "A cloud is made of clear water drops. Each drop is about a hundredth of a millimetre across, which is about twenty wavelengths of light. Drops this size scatter red, green and blue almost equally, so a cloud sends back white light. The same is true of milk in a glass, mist, salt, sugar and snow. Each is made of clear pieces that scatter every colour. In the bottle test, a few drops of milk give a bluish beam, because only the smallest specks matter then. Add much more milk and the water turns white, like a cloud.",
+   "examples": [
+    "On Mars the air is thin and full of fine reddish dust. The daytime sky there is a yellowish brown, and the sky near the setting Sun is blue, the opposite of Earth.",
+    "Thick rain clouds look grey underneath because so much light is scattered back upward that little gets through to the bottom."
+   ],
+   "perspectives": [],
+   "one_view": "How scattering depends on particle size was worked out by Gustav Mie in 1908 and has been confirmed many times.",
+   "art": "Three panels: tiny dots scattering mostly blue arrows, large drops scattering arrows of all colours, and a white cloud above.",
+   "context": "This card shows that the size of the scatterer decides the colour, and explains white clouds and Mars's sky."
+  },
+  {
+   "concept": "Why the sea is blue: C. V. Raman disagreed with Rayleigh",
+   "status": "defined",
+   "definition": "Deep clean water is blue mainly because water absorbs red light and its molecules scatter the remaining blue light back up. The sea is not blue only because it reflects the sky.",
+   "description": "Lord Rayleigh had written that the deep blue of the sea is simply the blue sky reflected in it. In 1921 the physicist Chandrasekhara Venkata Raman sailed from India to England. On deck he looked at the Mediterranean through a small prism that cuts out reflected glare. The sea was still blue, and deeper blue than before. Back in Kolkata he showed that water molecules scatter light as air molecules do. Scientists now add a second cause: water absorbs red light. A few metres down, most red is gone. Raman kept studying how molecules scatter light. In 1928, with K. S. Krishnan, he found the effect now named after him.",
+   "examples": [
+    "Divers find that a red cloth looks dull brown about 10 metres down, because little red light reaches that depth.",
+    "A white bucket full of clean water looks faintly blue-green if the bucket is deep enough.",
+    "Coastal water that is rich in tiny green algae looks green, and muddy river water looks brown, because those materials absorb and scatter differently."
+   ],
+   "perspectives": [
+    {
+     "who": "Lord Rayleigh, in a lecture of 1910",
+     "explanation": "The sea's blue is the sky seen by reflection. It is true that a calm sea under a grey sky looks grey, so reflection does play a part in what you see from the shore."
+    },
+    {
+     "who": "C. V. Raman, in 1921 and 1922",
+     "explanation": "With the reflection removed, the sea is still blue, so the colour comes from within the water. Molecules of water scatter the light."
+    },
+    {
+     "who": "Scientists who measure sea water today",
+     "explanation": "Both absorption and scattering matter. Water absorbs red and orange, and scattering sends the remaining blue back to the eye. Raman had the right place for the colour, and absorption plays a larger part than he gave it."
+    }
+   ],
+   "art": "A ship's deck with a figure looking at the sea through a small prism, and a cutaway of the water showing red arrows fading with depth and blue arrows turning back up.",
+   "context": "This card tells how an Indian scientist questioned a famous answer by checking it at sea."
+  },
+  {
+   "concept": "Some blues have no blue pigment in them at all",
+   "status": "defined",
+   "definition": "Structural colour is colour made by very small structures that scatter or reflect some wavelengths more than others. No coloured material is needed.",
+   "description": "The sky holds no blue material, and yet it is blue. Some living colours are made in a similar way. The blue of a kingfisher's back comes from a sponge-like structure inside the feather. Its holes are a few hundred nanometres across and scatter blue light strongly. Grind the feather to powder and the blue is gone, leaving dull brown. A peacock's eye-spots are made by tiny rods of dark pigment stacked in neat rows. The spacing of the rows decides which colour is sent back. In the 1930s Raman, in Bengaluru, studied how bird feathers make such colours. Blue human eyes have no blue pigment either. Their blue comes from scattering in the front layer of the iris.",
+   "examples": [
+    "A soap bubble and a thin film of oil on a wet road show colours from the thickness of the film.",
+    "The shining wing-cases of a jewel beetle, used on some old Indian textiles, keep their colour for centuries because structure does not fade as dyes do.",
+    "Tilt a peacock feather and its colours shift. A pigment's colour does not change with the angle."
+   ],
+   "perspectives": [],
+   "one_view": "Electron microscopes show these structures directly, and their sizes match the colours they send back.",
+   "art": "A kingfisher feather with a zoom-in circle showing a spongy network of tiny holes, and blue arrows bouncing out of it.",
+   "context": "This card connects the blue sky to blue feathers: both are colour made by structure and not by pigment."
+  },
+  {
+   "concept": "One kind of sensor cannot see colour, which is why moonlit nights look grey to us",
+   "status": "defined",
+   "definition": "To tell colours apart, an eye must compare the answers of at least two kinds of light sensor. One kind alone can only report more light or less light.",
+   "description": "A single sensor gives one signal: strong or weak. A dim blue light and a bright red light could give it the very same signal. To separate colour from brightness, an eye must compare two or more kinds of sensor that answer best to different wavelengths. Our eyes have three kinds of cone for this, and they need fairly bright light. In very dim light our cones stop answering. A fourth kind of sensor, called a rod, takes over. All our rods are of one kind. With one kind working, we see shapes in shades of grey.",
+   "examples": [
+    "At dusk, red flowers such as hibiscus turn dark before blue or white ones do. Rods answer better to blue-green light than to red.",
+    "Under a full Moon you can walk about easily and still not tell a red shirt from a green one."
+   ],
+   "perspectives": [],
+   "one_view": "That colour vision needs a comparison between sensor kinds follows from how a sensor works, and tests on people and other animals confirm it.",
+   "art": "A garden shown twice, once in daylight in full colour and once by moonlight in greys, with three cones lit in the first and one rod lit in the second.",
+   "context": "This card explains what an eye needs in order to see colour at all, before we compare different animals."
+  },
+  {
+   "concept": "Different animals have different numbers of sensor kinds: two, three, four or more",
+   "status": "defined",
+   "definition": "Most mammals have two kinds of cone. Humans and some other primates have three. Most birds, and many fish and reptiles, have four.",
+   "description": "A dog has two kinds of cone, one for blue and one for yellowish light. A dog tells blue from yellow well, and red and green look much alike to them. Most people have three kinds. Most birds have four, and the fourth answers to violet or to ultraviolet light, which has shorter waves than violet. Bird cones also carry tiny coloured oil drops that sharpen each sensor's range. In 1998 scientists in Britain found that the blue caps of blue tits reflect ultraviolet. Male and female blue tits look alike to us and different to each other. Humans are animals with a middling set of sensors.",
+   "examples": [
+    "Honeybees have three kinds, set for ultraviolet, blue and green. An earlier lesson on invisible light shows what a flower looks like with ultraviolet marks.",
+    "Whales, dolphins and seals have only one kind of cone, so they probably see no colour as we know it.",
+    "A goldfish has four kinds, including one for ultraviolet."
+   ],
+   "perspectives": [],
+   "one_view": "The kinds of cone in these animals have been counted by measuring the light each one absorbs, and by training tests.",
+   "art": "A row of five animals, a dolphin, a dog, a child, a parrot and a bee, each with small coloured bars showing their kinds of sensor.",
+   "context": "This card counts colour sensors across animals, to show that human colour vision is one kind among many."
+  },
+  {
+   "concept": "Birds see mixtures of colour that no human language has a name for",
+   "status": "defined",
+   "definition": "A bird with four kinds of cone can tell apart mixtures, such as ultraviolet with green, that look the same as plain green to a human.",
+   "description": "With three kinds of cone we see one colour that is not in the rainbow at all. Purple, or magenta, is our eye's answer to red and blue light together with no green. A bird with four kinds has room for several such extra colours. In 2020 a team led by the biologist Mary Caswell Stoddard tested wild hummingbirds in the mountains of Colorado in the United States. They set out two feeders, one with sugar water and one with plain water. Each was marked by a lamp. One lamp gave green light, the other green mixed with ultraviolet. To us the lamps looked identical. The birds learned which was which and went to the sugar.",
+   "examples": [
+    "The team found that many feathers and flowers carry such mixed colours, which hummingbirds can tell apart and we cannot.",
+    "Many fruits and berries reflect ultraviolet when ripe, so a fruit-eating bird may spot them more easily than we do."
+   ],
+   "perspectives": [],
+   "one_view": "The birds' choices in the tests show they can tell the lamps apart. What the mixture looks like to a hummingbird is a separate question, taken up later in this lesson.",
+   "art": "A hummingbird hovering between two feeders, each lit by a lamp that looks the same green, with a faint violet halo drawn round one lamp.",
+   "context": "This card gives a test showing that birds separate colours our eyes cannot."
+  },
+  {
+   "concept": "More kinds of sensor does not simply mean more colours: the mantis shrimp",
+   "status": "debated",
+   "definition": "Mantis shrimps have twelve or more kinds of colour sensor, yet in tests they tell similar colours apart less well than people do.",
+   "description": "Mantis shrimps are sea animals who live on coral reefs, including reefs around India. Their eyes carry twelve or more kinds of colour sensor. People guessed they must see a world of colour far richer than ours. In 2014 Hanne Thoen and her team in Australia tested this. They trained mantis shrimps to go to one colour for food, then offered a slightly different colour beside it. People can tell colours apart when their wavelengths differ by a few nanometres. The mantis shrimps needed a difference of about 15 to 25. So how are they using all those sensors? Scientists do not agree.",
+   "examples": [
+    "A bluebottle butterfly, common in South India, has been found to have about fifteen kinds of light sensor in the eye."
+   ],
+   "perspectives": [
+    {
+     "who": "Hanne Thoen, Justin Marshall and their team, in 2014",
+     "explanation": "The mantis shrimp may not compare sensors as we do. Each kind may simply report 'my colour is here', like a row of labelled buttons. This would be fast and need little brain work, which suits a quick hunter."
+    },
+    {
+     "who": "Other vision scientists",
+     "explanation": "The tests used a few colours in a tank. In the reef, mantis shrimps may use their sensors in ways the tests did not catch, for example to read one another's body signals."
+    }
+   ],
+   "art": "A mantis shrimp with large stalked eyes facing two coloured tubes in a tank, with a row of twelve small coloured squares above the eyes.",
+   "context": "This card shows a surprise that stops us from ranking animals by how many colour sensors they have."
+  },
+  {
+   "concept": "Some animals see colour by moonlight, when we cannot",
+   "status": "defined",
+   "definition": "Some night-active animals have more than one kind of sensor that works in very dim light, so they can still tell colours apart at night.",
+   "description": "People lose colour at night because our dim-light sensors are all of one kind. Some other animals have solved this. In 2002 the Swedish scientist Almut Kelber and her team trained hawkmoths to find sugar water behind a blue or a yellow card. The moths still chose the right colour in light as dim as starlight, where the scientists themselves saw only grey. In 2004 Kelber and Lina Roth showed that a kind of gecko also sees colour at night. These geckos have three kinds of large, very sensitive cones and no rods. Frogs and toads have two kinds of rod, and tests suggest they too use colour in the dark.",
+   "examples": [
+    "The house geckos on Indian walls hunt at night near lamps. Their eyes are built on the same plan as the geckos Kelber and Roth tested, though that exact test was done on another kind.",
+    "Many flowers that open at night for moths are white or pale, and stand out even in grey vision."
+   ],
+   "perspectives": [],
+   "one_view": "The training tests gave clear results, and the animals' eye structures explain them.",
+   "art": "A hawkmoth hovering in front of a blue card and a yellow card under a starry sky, with the cards drawn in colour for the moth and in grey for a watching person.",
+   "context": "This card shows that the grey night is a fact about our eyes, and that a moth or a gecko at the same hour has colour."
+  },
+  {
+   "concept": "A few people may have four working kinds of cone",
+   "status": "debated",
+   "definition": "A person with four kinds of cone that the brain uses separately is called a tetrachromat. How common this is, and what it is like, is still being studied.",
+   "description": "People differ in their cones. About 1 in 12 men and about 1 in 200 women, in many groups that have been studied, have one kind of cone missing or shifted. This is called colour vision deficiency. They tell some colours apart less easily, and see well in every other way. The instructions for two of the cone kinds sit on the X chromosome. Women have two X chromosomes, so some women carry four slightly different cone kinds. Does the brain use the fourth? In 2010 Gabriele Jordan and her team in England tested 24 such women. One of them passed colour tests that people with three kinds of cone cannot pass.",
+   "examples": [
+    "John Dalton, the English chemist, described his own colour vision deficiency in 1794, one of the first careful accounts.",
+    "People with colour vision deficiency sometimes spot camouflaged things faster than others, because they rely more on shape and texture."
+   ],
+   "perspectives": [
+    {
+     "who": "Gabriele Jordan and John Mollon",
+     "explanation": "At least one woman they tested uses four kinds of cone. True tetrachromacy in people exists, and is rare."
+    },
+    {
+     "who": "Other vision scientists",
+     "explanation": "One clear case is not many. Most women with four cone kinds test the same as everyone else, perhaps because the fourth kind is too close to another one, or because the brain merges them. More testing is needed."
+    }
+   ],
+   "art": "Four overlapping curves of cone response, three solid and one dotted lying between two of the others, with a question mark over the dotted one.",
+   "context": "This card shows that even among people the number of colour sensors is not the same for everyone."
+  },
+  {
+   "concept": "What colours are like for another being is something science cannot yet tell us",
+   "status": "idea",
+   "definition": "Science can measure which wavelengths an eye can tell apart. It has no agreed way to find out what that being's experience of the colour is.",
+   "description": "We know a bee tells ultraviolet from blue. We do not know what ultraviolet is like for the bee, or even whether your red is like your friend's red. In 1974 the philosopher Thomas Nagel asked what it is like to be a bat, and argued that facts about the body cannot answer it. In 1982 Frank Jackson imagined a scientist who knows everything about colour and has lived in a black and white room. Does she learn something new on first seeing red? Thinkers disagree. The word 'consciousness' sounds settled, and it has no final definition in science. Every being who senses light has some point of view. What that view holds is an open question.",
+   "examples": [
+    "Two people can agree to call a mango 'yellow' all their lives without ever being able to compare the experience itself.",
+    "A hummingbird picks out a colour mix we cannot see. Nobody can say whether it is, for the bird, a colour as different as red is from green for us."
+   ],
+   "perspectives": [
+    {
+     "who": "Thomas Nagel and David Chalmers",
+     "explanation": "Measuring wavelengths and nerve signals leaves out the experience itself. Chalmers named this the hard problem in 1995. On this view, science needs new ideas to reach it."
+    },
+    {
+     "who": "Daniel Dennett and many brain scientists",
+     "explanation": "Once we fully explain what a brain does with colour signals, nothing extra will be left to explain. The feeling of a mystery comes from how brains describe themselves."
+    },
+    {
+     "who": "The Nyaya and Vaisheshika schools of Indian philosophy",
+     "explanation": "Colour is a real quality that belongs to things in the world, and a healthy eye meets it directly. On this view two beings looking at one mango meet the same yellow, though one may meet it less fully."
+    }
+   ],
+   "art": "A mango in the centre with a child, a bee and a parrot looking at it, each with an empty thought-bubble holding only a question mark.",
+   "context": "This card says plainly where the science of colour ends: at the experience of colour itself."
+  },
+  {
+   "concept": "Do the colour words of your language change the colours you see?",
+   "status": "debated",
+   "definition": "Languages divide colours in different ways. Scientists disagree about how much these words affect seeing.",
+   "description": "English has separate words for blue and green. Many languages use one word for both. Russian has two everyday words for blue, one for light blue and one for dark blue, and no single word covering both. In 2007 Jonathan Winawer and his team timed Russian and English speakers as they matched shades of blue. Russian speakers were a little faster when two shades fell on opposite sides of their word border. English speakers showed no such gain. So words seem to speed up telling colours apart, by a fraction of a second. Whether they change what is seen is still argued.",
+   "examples": [
+    "In Japanese the old word 'ao' covers blue and also the green of a traffic light.",
+    "The sky does not arrive divided into named colours. Each language draws its own borders across one smooth band of wavelengths."
+   ],
+   "perspectives": [
+    {
+     "who": "Brent Berlin and Paul Kay, in a study of many languages published in 1969",
+     "explanation": "Languages add colour words in a similar order, and people everywhere pick similar best examples of red or green. This points to shared eyes and brains shaping the words."
+    },
+    {
+     "who": "Debi Roberson, Jules Davidoff and their team, working with Himba speakers in Namibia in the 2000s",
+     "explanation": "People remember and sort colours along the borders of their own language's words, which differ from English borders. This points to words shaping how colours are grouped."
+    }
+   ],
+   "art": "One smooth band of colour from green to blue, cut by dotted lines in three different places for three languages, each with its words written above.",
+   "context": "This card gives a live debate about how much our language shapes the colours we notice."
+  },
+  {
+   "concept": "Satellites read the colour of the sea to find where fish are feeding",
+   "status": "defined",
+   "definition": "The exact colour of sea water shows how many tiny floating algae live in it. Satellites measure this colour, after removing the blue that the air adds.",
+   "description": "Tiny algae called phytoplankton float in the sea and hold the green pigment chlorophyll. Where many of them live, the water sends back more green and less blue. Fish gather where there is food. Since 1999 India's Oceansat satellites have carried an instrument that measures the sea's colour from space. The hard part is the air. Most of the light that reaches the satellite is blue light scattered by the air, so engineers must use the scattering rule to subtract it. A centre in Hyderabad, called INCOIS, uses the result to send advice to fishing communities along India's coast about where fish are likely to be.",
+   "examples": [
+    "The same scattering sums are used to measure dust and smoke in the air over Indian cities from space.",
+    "Screens, printers and paint shops all use the three-sensor description of human colour, so a colour chosen on a screen can be matched in ink."
+   ],
+   "perspectives": [],
+   "one_view": "These are working systems, checked against water samples collected from ships.",
+   "art": "A satellite over the Arabian Sea with a patch of greener water marked, a fishing boat heading towards it, and a thin blue haze of air drawn between sea and satellite.",
+   "context": "This card shows the science of scattering and colour at work for India's fishing communities."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The blue light of the sky is polarised, which means its waves shake mostly in one direction.",
+   "evidence": "The French scientist Francois Arago found this in 1809. Turn a pair of polarising sunglasses while looking at the blue sky well away from the Sun, and one part of the sky darkens and brightens. Bees and ants use this pattern to find their way."
+  },
+  {
+   "text": "The sky's blue changes with height, dust and moisture, and it can be measured with a colour card.",
+   "evidence": "In 1789 the Swiss scientist Horace-Benedict de Saussure made a ring of 52 shades of blue paper and carried it up mountains. He recorded a deeper blue the higher he climbed. Modern instruments confirm it."
+  },
+  {
+   "text": "Human rods answer best to blue-green light and cones to yellow-green light, so the brightest-looking colours shift at dusk.",
+   "evidence": "The Czech scientist Jan Purkinje described the shift in the early 1800s after noticing that his red flowers looked dark at dawn. Measurements of the pigments in rods and cones explain it."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Colour is not in things or in light at all. It exists only in the one who sees.",
+   "who": "Galileo Galilei in 1623, Isaac Newton in 1704, and many brain scientists today",
+   "for": "Light has wavelengths and no colour words written on it. Different eyes turn the same light into different colours, and one eye can be given the same colour by very different mixes of light.",
+   "against": "Philosophers of the Nyaya school, and some modern thinkers, answer that a ripe mango's surface really does treat light in a certain fixed way. That fixed way is its colour, whoever looks.",
+   "status": "debated",
+   "context": "This is one of the oldest arguments about colour, and each new finding about animal eyes is used by both sides."
+  },
+  {
+   "claim": "Colour arises where light meets darkness, and white light is not a mixture.",
+   "who": "Johann Wolfgang von Goethe, in his Theory of Colours, 1810",
+   "for": "Goethe described carefully what people see: coloured shadows, afterimages, and colours at the edges of dark and light seen through a prism. Painters and scientists of the eye learned from his observations.",
+   "against": "Experiments show that white light can be split into colours and joined again, as Newton said. Goethe's account of the physics is not accepted.",
+   "status": "rejected",
+   "context": "A rejected theory can still hold good observations. Goethe was wrong about light and helpful about seeing."
+  },
+  {
+   "claim": "Language shapes which colours people can tell apart.",
+   "who": "Debi Roberson and Jules Davidoff, against Brent Berlin and Paul Kay",
+   "for": "Speakers of different languages sort and remember colours along their own word borders, and Russian speakers are faster across their blue border.",
+   "against": "The effects are small, a fraction of a second, and best examples of colours are similar across the world.",
+   "status": "debated",
+   "context": "The evidence so far suggests both shared eyes and local words matter, and scientists argue about how much each."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The blue that left your sunset beam lit an afternoon sky somewhere to your west. Is that one sky or two?",
+   "kind": "deep",
+   "hint": "Follow one beam of sunlight and list everyone who receives a part of it."
+  },
+  {
+   "q": "A hummingbird sees a colour mix that you cannot. Is that colour in the flower, in the light, in the bird, or nowhere until the bird looks?",
+   "kind": "deep",
+   "hint": "Ask the same question about the purple you see, which is not in the rainbow."
+  },
+  {
+   "q": "If no one can check whether your red is the same as a friend's red, does it matter whether it is?",
+   "kind": "big",
+   "hint": "Think about what you and your friend can agree on, and what you can never compare."
+  },
+  {
+   "q": "The mantis shrimp has twelve kinds of sensor and tells colours apart less finely than you. What does that say about counting sensors to judge whose eyes are better?",
+   "kind": "deep",
+   "hint": "Ask what each animal needs colour for, and how fast they need the answer."
+  },
+  {
+   "q": "A kingfisher's blue and the sky's blue are made without any blue material. So what do we mean when we say a thing 'is' blue?",
+   "kind": "deep",
+   "hint": "Compare a blue shirt, a blue feather and the blue sky. What is doing the work in each?"
+  },
+  {
+   "q": "People with colour vision deficiency sometimes see through camouflage that fools others. Who decides which way of seeing is the normal one?",
+   "kind": "big",
+   "hint": "Think about who designs traffic lights, maps and school charts, and for whose eyes."
+  },
+  {
+   "q": "If your language had one word for blue and green, would the sky and a leaf look more alike to you?",
+   "kind": "big",
+   "hint": "Think about colours you learned a name for only recently. Did you notice them before?"
+  },
+  {
+   "q": "On the Moon the daytime sky is black. What would people's stories, songs and paintings be like if Earth's air scattered no light?",
+   "kind": "big",
+   "hint": "Think of how much light on Earth comes from the sky and not straight from the Sun."
+  },
+  {
+   "q": "Rayleigh was a famous scientist and Raman checked his answer with a small prism on a ship. What makes it possible to question someone famous?",
+   "kind": "big",
+   "hint": "Think about what Raman had that anyone could have had, and what he did with it."
+  }
+ ],
+ "story": {
+  "title": "The Dyer and the Evening Sky",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Machilipatnam, Andhra Pradesh, a town known for kalamkari cloth dyed with plant colours. The people are imagined. What is real: cloth lifted from an indigo vat is yellowish green and turns blue in the air, sunset comes some minutes later in towns to the west, and the blue scattered out of a sunset beam lights the sky over places to the west. What an egret experiences when looking at the sky is not known to anyone.",
+  "text": [
+   "The dye yard behind Ruksana aunty's house smelt of jaggery and wet earth. Long cloths hung on lines across it, some the red of pomegranate seeds, some a yellow like cooked dal. Sharvani, who was nine, came every evening after school to help carry them in.",
+   "This evening Ruksana aunty was working at the indigo vat, a deep clay pot sunk in the ground. She pushed a white cloth under the dark liquid with a stick, counted slowly to sixty, and lifted it out.",
+   "The cloth was yellowish green.",
+   "'It has gone wrong,' said Sharvani.",
+   "'Watch,' said Ruksana aunty.",
+   "As the wet cloth hung in the air, the green drained away. Blue spread through it, pale at first and then deep, as if the cloth were remembering something. In a minute it was the blue of the noon sky.",
+   "'The air does that,' said Ruksana aunty. 'The dye in the pot needs to meet the air before it will hold on to the cloth and show its blue.'",
+   "Sharvani looked up. The sky was losing its blue. Low in the west it had gone the colour of the yellow cloths, and the white wall of the house glowed orange. She took out her aunt's old phone and called Joel, her friend from the summer camp, who lived in Kurnool, far to the west.",
+   "'What colour is your sky?' she asked.",
+   "'Blue,' said Joel. 'A bit pale. Why?'",
+   "'Ours is turning orange. Our sunset is nearly here.'",
+   "'Ours is not for ten more minutes at least,' said Joel. 'You always get everything first.'",
+   "Sharvani put the phone on the wall with the speaker on. 'Aunty, how do you make a cloth red?'",
+   "'You know how. I never add red to white. White cloth sends every colour back to your eye. The red dye holds on to the green and the blue and keeps them. What is left to come back to you is red.'",
+   "'So red is what is left over.'",
+   "'Every colour in this yard is what is left over,' said Ruksana aunty.",
+   "Sharvani looked at the orange wall, and then at the phone, and then at the wall again.",
+   "'Joel,' she said slowly. 'The Sun's light is coming to me sideways now. It has to cross all the air over your head before it gets here. The air takes the blue out and throws it around. That is your blue sky. What is left over comes on to me. That is my orange wall.'",
+   "There was a pause on the phone. 'You are saying my sky is made of the blue that is missing from your sunset.'",
+   "'I am saying the air is a dyer,' said Sharvani. 'It dyes my evening orange by keeping back the blue. Only it does not keep it. It gives it to you.'",
+   "Ruksana aunty laughed. 'A dyer who gives away what she takes out. I would have no business.'",
+   "'And in ten minutes,' said Joel, 'my wall goes orange. Then who has my blue?'",
+   "'Somebody west of you. Somebody in Goa, on a beach. And after them, people on ships.'",
+   "'It never stops,' said Joel. 'There is always somebody having the sunset, and somebody just past them having the blue from it.'",
+   "Sharvani tried to hold that in her head. One sheet of sunlight, falling on the turning Earth. Noon for some, evening for others, and the air sorting it all the time, blue this way, red that way. Nothing thrown out.",
+   "An egret flew over the yard, heading for the trees by the canal, white wings gone gold underneath. Sharvani wondered what the sky looked like to the bird. Her teacher had said birds have a fourth kind of colour sensor. Perhaps the egret's evening had a colour in it that no dye in this yard could make, and no word in Telugu could name.",
+   "'Aunty,' she said. 'If the bird and I see different skies, which one of us is seeing the real one?'",
+   "Ruksana aunty lifted the indigo cloth down from the line. It was fully blue now. She folded it once.",
+   "'Ask me which is the real colour of this cloth,' she said. 'The green it was in the pot, or the blue it is in the air?'"
+  ],
+  "epiphany": "The air works on sunlight the way a dye works on white cloth. It holds back the blue from the sunset beam, and that same blue becomes the sky of the people farther west.",
+  "ask": [
+   "How would you answer Ruksana aunty's last question?",
+   "Sharvani said nothing is thrown out. Where do you think the red light of her sunset ends up?",
+   "If you could borrow an egret's eyes for one evening, what would you want to look at first, and why?"
+  ],
+  "art": [
+   "A dye yard with red and yellow cloths on lines and a woman lifting a yellowish-green cloth from a clay vat in the ground.",
+   "A girl beside an orange-lit white wall, holding a phone, with a pale blue sky drawn in a bubble at the other end of the call.",
+   "A curve of the Earth with one band of sunlight, a blue-skied town and an orange-skied town side by side, and a white egret flying over."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time, people held that the blue of the sky was a colour belonging to the sky itself, like the blue of a dyed cloth. Some thought of a blue dome. It fitted what everyone saw: the sky looks like a coloured surface. In the 9th century CE, al-Kindi in Baghdad argued that the blue comes from lit dust and vapour in the air seen against darkness. In 1869 John Tyndall made blue light in the laboratory by shining a beam through very fine mist. In 1871 Lord Rayleigh found the rule: the shorter the wave, the stronger the scattering. He showed in 1899 that air molecules alone would do, and Albert Einstein strengthened the case in 1910. Then Rayleigh carried the idea one step too far and said the sea was blue only by reflecting the sky. In 1921 C. V. Raman, on a ship, cut out the reflection with a prism and saw the sea stay blue. His work on scattering by molecules, done in Kolkata with K. S. Krishnan and other students, led in 1928 to the Raman effect.",
+  "who": "Al-Kindi, John Tyndall, Lord Rayleigh, Albert Einstein, C. V. Raman, K. S. Krishnan",
+  "when": "9th century CE to 1928",
+  "wrong_idea": "The sky is a blue thing, and the sea is blue only because it mirrors the sky. Both were believable because that is how they look from the ground and the shore."
+ },
+ "roots": {
+  "context": "You have watched one torch beam turn blue from the side and orange from the end. Now we ask what that says about colour, about us and about the world.",
+  "deep_truth": {
+   "truth": "In the Long Path Test, the same milky water looked blue from the side and orange from the end. The side view received the light that the milk had sent out of the beam. The end view received the light that was left. Adding light and taking light away were happening in one bottle at one moment. So the rule for lamps and the rule for paints are one rule, seen from two places.",
+   "habit": "We learn 'mixing light' and 'mixing paint' as two opposite laws, and we call the sky blue and the sunset red as if they were two different things with two colours. The bottle shows one beam shared out, with each watcher's colour set by where they stand.",
+   "evidence": "With the torch at one end of the bottle, the child saw a pale blue glow from the side and an orange-yellow lamp when looking back along the beam, and the orange grew stronger when the path through the water was longer."
+  },
+  "three": {
+   "who_am_i": "The colour you see depends on where you stand in the light and on the sensors in your eyes. You are part of how the colour comes about. Knowing this, you can ask of any colour what share of the light you are getting, and who is getting the rest.",
+   "what_is_life": "A bee, a hummingbird, a gecko and you sort the same sunlight in different ways. Each kind of life has grown eyes that fit how they live. No one of them has the whole of colour, and each has something the others lack.",
+   "what_is_this_world": "One sheet of sunlight falls on the Earth and the air shares it out, blue to one place and red to another, with nothing lost. The sky of your noon and the sunset of a town to your east are made from the same light. The world's colours are one light, divided."
+  },
+  "thread": "Colour looks like the surest fact about a thing: the sky is blue, the rose is red. This lesson's science shows that each colour is a share of a larger light, and that someone else is always holding the rest. Your blue sky and another town's red evening are two parts of one beam. A bird and a child hold two parts of what a flower sends out. Consciousness is the ground in which the light, the air and every seer arise, and colour is what happens where they meet. Many scientists would stop at saying that colour is a response of eyes and brains, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Shvetashvatara Upanishad 4.1",
+    "teaching": "The One, who is without colour, makes many colours through many kinds of power, for a purpose that is hidden. The verse asks that this One give us clear understanding.",
+    "link": "The sage speaks of the source of all things. The lesson gives a small picture with the same shape: white sunlight, which shows no colour of its own, becomes the blue of the sky and the red of evening when the air divides it."
+   },
+   {
+    "source": "Democritus of Abdera, fragment 125 in the Diels-Kranz numbering, about 400 BCE",
+    "teaching": "By custom there is colour, by custom sweet, by custom bitter. In truth there are atoms and empty space. In the same fragment the senses answer back: poor mind, you take your evidence from us and then try to overthrow us?",
+    "link": "The Greek thinker held that colour is not in things. The senses' reply is a fair warning. Everything this lesson found out about scattering was found by looking at colours."
+   },
+   {
+    "source": "Tao Te Ching, chapter 12",
+    "teaching": "The five colours blind the eye. The five notes deafen the ear.",
+    "link": "The Chinese text warns that fixed names can stop a person from seeing. The lesson found that languages cut the colours in different places, and that a bird sees mixes for which we have no names at all."
+   }
+  ],
+  "science": [
+   {
+    "text": "The blue of the sky and the red of sunset come from the same sunlight, separated by scattering in the air.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether the experience of a colour can be explained by what eyes and brains do is not agreed.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalist scientists and philosophers, such as Daniel Dennett",
+   "view": "Colour is the way brains label surfaces so that animals can find food and one another. Scattering explains the light, and nerve cells explain the seeing. There is no need for a ground of consciousness, and no hidden oneness in the fact that light gets divided."
+  },
+  "practice": {
+   "title": "Whose blue is this?",
+   "mins": 3,
+   "say": "Sit where you can see a piece of sky, well away from the Sun. Breathe slowly three times. Look at the blue, or the grey, or the orange. Say quietly: this light was taken out of a sunbeam that went on to someone else. Think of a place far to the east of you, where that beam is arriving as their evening. Now close your eyes and notice the colour that stays for a moment behind your eyelids.",
+   "kid": "Look at a piece of sky, never at the Sun. Breathe slowly three times. Think: this blue was taken out of a sunbeam that went on to someone far away. Close your eyes. What colour do you see now?"
+  },
+  "ask": [
+   "If every colour you see is a share of the light, who has the other shares right now?",
+   "A bird, a bee and you look at one flower. Is there one flower with three looks, or three flowers?",
+   "What would change in how you look at the evening sky, now that you know where its blue went?"
+  ],
+  "art": "A curved horizon at evening with an orange town on one side and a blue-skied town on the other, joined by one long beam of light through the air."
+ },
+ "open_questions": [
+  {
+   "q": "What is a colour like for a bird, a bee or a mantis shrimp?",
+   "why_open": "Tests show which lights an animal can tell apart. No method has been agreed for finding out what the experience is, and some thinkers doubt that any method could."
+  },
+  {
+   "q": "Why do mantis shrimps have twelve or more kinds of colour sensor?",
+   "why_open": "They tell similar colours apart less finely than people do, so the sensors are not used as ours are. Several ideas have been offered and none has been confirmed in animals living on a reef."
+  },
+  {
+   "q": "How many people use four kinds of cone, and what do they see?",
+   "why_open": "Many women carry a fourth kind. Only a very few have passed tests showing that their brain uses it, and the tests are hard to design because the testers have three kinds."
+  },
+  {
+   "q": "How much do the colour words of a language change what its speakers see?",
+   "why_open": "Timing tests find small effects of words on telling colours apart. Whether that is a change in seeing, in attention or only in naming speed is not settled."
+  },
+  {
+   "q": "Is colour a real feature of things, or only of the beings that see them?",
+   "why_open": "This has been argued for more than two thousand years in India, Greece and elsewhere. New facts about light and eyes have sharpened the question without closing it."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "The founder's principles for every lesson: oneness reached by the child's own thinking, many views, India first, living beings never 'it', and saying plainly where science runs out."
+  ],
+  "science": [
+   "John Tyndall, 'On the blue colour of the sky, the polarization of skylight, and on the polarization of light by cloudy matter generally' (1869).",
+   "Lord Rayleigh, 'On the light from the sky, its polarization and colour' (1871), and his paper of 1899 on the origin of the blue of the sky.",
+   "C. V. Raman, 'The colour of the sea', Nature (1921), and 'On the molecular scattering of light in water and the colour of the sea' (1922).",
+   "Leo Hurvich and Dorothea Jameson, 'An opponent-process theory of color vision', Psychological Review (1957).",
+   "Sarah Hunt and others, 'Blue tits are ultraviolet tits', Proceedings of the Royal Society B (1998).",
+   "Mary Caswell Stoddard and others, 'Wild hummingbirds discriminate nonspectral colors', PNAS (2020).",
+   "Hanne Thoen and others, 'A different form of color vision in mantis shrimp', Science (2014).",
+   "Almut Kelber and others, 'Scotopic colour vision in nocturnal hawkmoths', Nature (2002). Lina Roth and Almut Kelber, 'Nocturnal colour vision in geckos' (2004).",
+   "Gabriele Jordan and others, 'The dimensionality of color vision in carriers of anomalous trichromacy', Journal of Vision (2010).",
+   "Jonathan Winawer and others, 'Russian blues reveal effects of language on color discrimination', PNAS (2007).",
+   "Brent Berlin and Paul Kay, Basic Color Terms (1969). Debi Roberson and others, 'Color categories: evidence for the cultural relativity hypothesis' (2005).",
+   "Thomas Nagel, 'What is it like to be a bat?' (1974). Frank Jackson, 'Epiphenomenal qualia' (1982).",
+   "Indian National Centre for Ocean Information Services (INCOIS), Hyderabad: potential fishing zone advisories from ocean colour."
+  ]
+ },
+ "playtest": {
+  "note": "Written on paper only, not yet tried by a family. Earlier colour lessons already teach that the sky is blue and sunsets red, that light and paint mix differently, afterimages, filters and the three cones. This lesson goes underneath those and should not repeat their activities. If an earlier lesson already uses milk in water, keep this one as the measured version: counted drops and two path lengths. Nobody looks at the Sun, also not at sunset. The sky is studied on paper, walls and away from the Sun. Use a plastic bottle, not glass. Pour the milky water on a plant or down the sink afterwards. The section on colour vision deficiency is written kindly and factually. Later parts must not build a joke, a quiz item or a spotting game on a person's eyes.",
+  "main_investigation": "The Long Path Test. In a dark room, fill a clear, smooth-sided 1 litre plastic bottle with water and stand a small white torch against its base, shining up through the length of the bottle. The child predicts what colour the beam will look from the side, and what colour the torch will look when seen through the water. Add milk one drop at a time, shaking gently, and record both colours after 1, 2, 4 and 8 drops. Then compare two path lengths with the same water: look at the torch through the bottle's width (about 8 centimetres) and through its full length (about 25 centimetres). The child does not know beforehand which path gives the more orange lamp. Expected: a pale blue-white beam from the side, and a lamp that looks yellow to orange, more so along the long path. With too much milk everything turns white, which is the cloud case. Backup if no colour shows: the room is not dark enough or there is too much milk. Start again with fresh water and half a drop of milk on a spoon tip. A torch with a warm yellow light shows less blue. A phone torch usually works well.",
+  "verify": [
+   "The bottle test really shows blue from the side and orange along the length with an ordinary phone torch and Indian packet milk, and how many drops per litre work best.",
+   "Rayleigh's ratio: 400 against 700 nanometres gives about 9 times, 450 against 650 about 4 times.",
+   "Path through the air at sunset nearly 40 times the path at noon.",
+   "Al-Kindi's account of the blue of the sky (9th century CE).",
+   "Tyndall 1869, Rayleigh 1871 and 1899, Einstein 1910, Mie 1908.",
+   "Rayleigh's 1910 remark that the sea's blue is the reflected sky. Raman's 1921 voyage, his use of a prism to cut reflection, and the 1921 and 1922 papers. K. S. Krishnan's part in 1928.",
+   "Raman's work on the colours of bird feathers in the 1930s, in Bengaluru.",
+   "Kingfisher blue from a spongy feather structure. Peacock colours from ordered rods of dark pigment. Blue human eyes from scattering.",
+   "Dorothea Jameson and Leo Hurvich 1957. Dates given for Young, Helmholtz and Hering.",
+   "Dogs two kinds of cone. Whales, dolphins and seals one. Goldfish four. Blue tit ultraviolet caps (1998).",
+   "Stoddard 2020: the feeder and lamp design, and that it was done in Colorado.",
+   "Thoen 2014: mantis shrimps need about 15 to 25 nanometres. That mantis shrimps live on reefs around India. Bluebottle butterfly with about fifteen kinds of sensor, and that the kind is common in South India.",
+   "Kelber 2002 hawkmoths, Roth and Kelber 2004 geckos, and that frogs and toads have two kinds of rod. The line about Indian house geckos is worded as a likeness only.",
+   "Colour vision deficiency: about 1 in 12 men and 1 in 200 women, and figures for India. Jordan 2010: 24 women tested, one passed.",
+   "Winawer 2007, Berlin and Kay 1969, Roberson and Davidoff with Himba speakers.",
+   "Oceansat since 1999 and INCOIS fishing advisories.",
+   "Arago 1809 on polarised skylight. Saussure's cyanometer of 1789 with 52 shades. Purkinje's observation.",
+   "Chandogya Upanishad 6.4 on the three colours. Shvetashvatara Upanishad 4.1. Democritus fragment 125. Tao Te Ching 12. The description of the Nyaya and Vaisheshika view of colour.",
+   "Mars: yellowish-brown day sky and blue near the setting Sun.",
+   "Story: indigo cloth leaving the vat yellowish green and turning blue in air. Sunset in Kurnool about ten to twelve minutes after Machilipatnam. That the blue scattered from a sunset beam lights sky some hundreds of kilometres to the west."
+  ],
+  "flashcard_words": [
+   "pigment",
+   "absorb",
+   "cyan",
+   "magenta",
+   "primary colours",
+   "cone",
+   "rod",
+   "opposite colour pairs",
+   "scattering",
+   "wave",
+   "wavelength",
+   "nanometre",
+   "molecule",
+   "atom",
+   "ultraviolet",
+   "polarised light",
+   "structural colour",
+   "sensor",
+   "colour vision deficiency",
+   "chromosome",
+   "tetrachromat",
+   "mantis shrimp",
+   "hawkmoth",
+   "phytoplankton",
+   "algae",
+   "chlorophyll",
+   "satellite",
+   "consciousness",
+   "indigo",
+   "prism"
+  ]
+ }
+}

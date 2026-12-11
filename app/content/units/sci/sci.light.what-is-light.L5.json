@@ -1,0 +1,662 @@
+{
+ "id": "sci.light.what-is-light.L5",
+ "title": "What is light? The evidence that it is a wave, the evidence that it is particles, and what nobody knows",
+ "level": 5,
+ "summary": {
+  "text": "Look at a far torch through a thin cloth and you see a cross of extra bright spots that are not on the cloth and not on the torch. Where do they come from? In this lesson you test that puzzle and find that only a wave could make those spots. Then you meet experiments in which the same light arrives in separate packets, called photons, as only particles could. You follow how James Clerk Maxwell found what kind of wave light is, and why nothing travels faster. At the end you reach a place where science says plainly that nobody knows what light is.",
+  "art": "A child in a dark room looking through a stretched piece of thin cloth at a small far torch, with a cross-shaped pattern of bright spots drawn around the torch's light."
+ },
+ "intro": {
+  "hook": "Two torches shine across each other's beams in a dark room. Each beam lands on its own wall as if the other were not there. Two jets of water from two taps could never do that. So what is a beam of light made of?",
+  "text": "Earlier lessons said that light can act like a wave and also like tiny packets. This lesson asks how anyone found that out, and whether both can be true. You will weigh the evidence the way scientists did over three hundred years. One side said light is a stream of particles. The other said light is a wave. Each side had good reasons, and each side won for a while. All tests here use a small torch with batteries. Nobody uses sunlight for these tests, and nobody uses a laser pointer.",
+  "art": "Two torch beams crossing in a dark room, each landing as a clean circle on a different wall."
+ },
+ "outcomes": [
+  "I can say what a wave is and what a particle is, and name one thing each picture predicts for light.",
+  "I can describe a test that shows light bends round edges and adds up into bright and dark bands, and say why that points to a wave.",
+  "I can explain in plain words what James Clerk Maxwell found: light is a wave of electric and magnetic fields.",
+  "I can explain why nothing with mass, and no message, travels faster than light in empty space.",
+  "I can describe the test in which light knocks electrons out of metal, and say why that points to packets called photons.",
+  "I can describe what happens when light goes through two slits one photon at a time.",
+  "I can say what science does not know about light, and give two different views that scientists hold.",
+  "I can explain that 'observer' in physics means anything that measures, such as a detector."
+ ],
+ "explanations": [
+  {
+   "concept": "Two pictures for light: a stream of particles, or a wave",
+   "status": "idea",
+   "definition": "A particle is a small piece of something that is in one place at a time and can be counted. A wave is a moving pattern that spreads out and can be in many places at once.",
+   "description": "Light leaves a torch and arrives at a wall. What travels in between? People have used two pictures. In the first, the torch shoots out a stream of tiny particles, like grains of sand from a blower. In the second, the torch sets off a wave, like the ripples that spread when a stone drops into a tank. The two pictures predict different things. Particles travel straight, leave sharp shadows and arrive one by one. Waves bend round corners, pass through each other and add together. So the way to choose is to test what light does. This lesson follows those tests. The answer is stranger than either picture.",
+   "examples": [
+    "Sand thrown at a doorway goes straight through and makes a doorway-shaped patch. A sound made outside a doorway is heard all over the room, because sound waves bend round the edges.",
+    "Two streams of marbles rolled across each other collide. Two sets of ripples on a pond pass through each other and carry on."
+   ],
+   "perspectives": [
+    {
+     "who": "Thinkers who favoured particles, including Isaac Newton",
+     "explanation": "Light travels in straight lines and makes sharp shadows, as a stream of fast particles would."
+    },
+    {
+     "who": "Thinkers who favoured waves, including Christiaan Huygens",
+     "explanation": "Beams of light cross without disturbing each other, and light spreads from a source in all directions, as waves do."
+    }
+   ],
+   "art": "Two panels: a blower shooting grains in straight lines through a gap, and ripples spreading through a gap in a tank wall.",
+   "context": "This card sets up the question for the whole lesson and says what each answer would predict."
+  },
+  {
+   "concept": "The particle picture: why Newton and the Vaisheshika thinkers chose it",
+   "status": "idea",
+   "definition": "In the particle picture, light is made of very small, very fast pieces that fly in straight lines from a bright thing to the eye.",
+   "description": "In India, thinkers of the Vaisheshika school held that everything is built from tiny pieces too small to cut. They counted light and heat as one of the basic kinds of matter, which they called tejas. Later writers of that school described a ray of light as a stream of such pieces moving very fast. In England, Isaac Newton set out a similar picture in his book Opticks in 1704. It explained a lot. Particles moving straight give sharp shadows. Particles bouncing off a mirror, like a ball off a wall, give the rule of reflection. Newton was so respected that for about a hundred years most scientists in Europe followed him.",
+   "examples": [
+    "A mirror sends light back at the same angle at which it arrived. A rubber ball thrown at a smooth floor does the same.",
+    "Newton explained colours by saying that particles of different colours differ in size or mass. Nobody could test that."
+   ],
+   "perspectives": [
+    {
+     "who": "The Vaisheshika school of India, whose first text is the Vaisheshika Sutra of Kanada",
+     "explanation": "Light is a kind of matter made of the smallest pieces of tejas. These thinkers reached the idea by reasoning about what things must be made of. They did not have the experiments that came later."
+    },
+    {
+     "who": "Ibn al-Haytham, in his Book of Optics, written in Cairo about 1021 CE",
+     "explanation": "Light comes from every point of a bright thing, travels in straight lines and takes time to travel. He compared reflection to balls bouncing, and he tested his claims with dark rooms and small holes."
+    },
+    {
+     "who": "Isaac Newton, in Opticks, 1704",
+     "explanation": "Light is a stream of particles. Newton also noticed thin coloured rings that his picture explained poorly, and he wrote some of his thoughts as open questions at the end of the book."
+    }
+   ],
+   "art": "A lamp with tiny dots flying outward in straight lines, some bouncing off a mirror like balls.",
+   "context": "This card gives the particle side of the argument at its strongest."
+  },
+  {
+   "concept": "The wave picture: a pattern travels while the material stays where it is",
+   "status": "idea",
+   "definition": "A wave carries energy and a pattern from place to place. The distance from one crest to the next is the wavelength. The number of crests passing each second is the frequency.",
+   "description": "Float a leaf on a tank and drop in a pebble. Ripples spread outward, and the leaf only bobs up and down. The water does not travel across the tank. The pattern does. In 1678 the Dutch scientist Christiaan Huygens proposed that light is a wave of this kind. He showed how each point on a wave sends out new little waves, and how that explains reflection and the bending of light in water. His picture also explained why two beams can cross untouched. It had a weak point. Water waves and sound waves bend round corners easily. Light seemed not to, since shadows look sharp. Newton used that against him.",
+   "examples": [
+    "The waves of green light are about half a thousandth of a millimetre long. About 2,000 of them fit in one millimetre.",
+    "About 600 million million crests of green light pass a point each second."
+   ],
+   "perspectives": [
+    {
+     "who": "Christiaan Huygens, in his Treatise on Light, written in 1678 and printed in 1690",
+     "explanation": "Light is a wave spreading through a very fine material that fills all space. The wave idea was right in many ways. The material he imagined was later searched for and not found."
+    },
+    {
+     "who": "Aristotle, in Greece, in the 4th century BCE",
+     "explanation": "Light is not a thing that travels. It is a state of the clear material, such as air or water, between the eye and the object. This is far from the modern wave picture, and it shares the thought that light is not a stream of pieces."
+    }
+   ],
+   "art": "A tank of water seen from above with circular ripples, a floating leaf, and arrows marking one wavelength.",
+   "context": "This card says what a wave is and gives the wave side of the argument, with its weak point."
+  },
+  {
+   "concept": "Light added to light can make darkness, which only waves can do",
+   "status": "defined",
+   "definition": "When two waves meet, they add. Where crest meets crest they make a bigger wave. Where crest meets trough they cancel. This adding and cancelling is called interference.",
+   "description": "Around 1801 the English doctor Thomas Young let light from one source pass through two very narrow openings side by side, and fall on a screen. Particles would make two bright lines, one behind each opening. Young saw a row of many bright and dark bands. At the dark bands, light from one opening had met light from the other, and the result was no light. Particles cannot do that. Two grains of sand never add up to no sand. Waves do it all the time. Where the crest of one meets the trough of another, they cancel. From the spacing of the bands Young worked out the wavelength of light.",
+   "examples": [
+    "Drop two pebbles into a still tank at the same moment. Where the two sets of ripples cross, you can see lines of calm water between lines of rough water.",
+    "The colours on a soap bubble come from light reflected off the front of the thin film adding to and cancelling light from the back."
+   ],
+   "perspectives": [],
+   "one_view": "The bright and dark bands can be made and measured by anyone with the right slits, and every measurement since Young has agreed with his.",
+   "art": "A light source, a card with two narrow slits, and a screen with many bright and dark bands, with overlapping ripples drawn between the slits and the screen.",
+   "context": "This card gives the first strong evidence that light is a wave: two beams of light can cancel."
+  },
+  {
+   "concept": "Light does bend round edges, by a very small amount: the bright spot in the middle of a shadow",
+   "status": "defined",
+   "definition": "Diffraction is the spreading of a wave when it passes an edge or goes through a narrow gap. Light diffracts, and the effect is small because its waves are so short.",
+   "description": "Light's waves are about two thousand to the millimetre, so they bend only round very small things. That is why shadows look sharp. In 1818 the French engineer Augustin Fresnel entered a prize contest with a full wave theory of light. One judge, Simeon Poisson, favoured particles. He used Fresnel's own sums to show something that seemed absurd. In the exact centre of the shadow of a small round disc, there should be a bright spot. Another judge, Francois Arago, tried it. The spot was there. Fresnel won the prize. The Cloth and Torch Test shows diffraction at home. The gaps in the cloth are narrow, and the extra spots lie in directions that straight-line particles could not reach.",
+   "examples": [
+    "Look at a far street lamp through an umbrella's cloth or a fine curtain at night. The same cross of spots appears.",
+    "Tilt a compact disc under a torch. Its fine grooves send each colour off in a different direction, because each colour has a different wavelength."
+   ],
+   "perspectives": [],
+   "one_view": "Diffraction of light has been measured since Francesco Grimaldi described it in a book printed in 1665, and the wave sums predict it exactly.",
+   "art": "A round disc's dark shadow on a screen with one small bright dot exactly at its centre, and faint rings around the edge.",
+   "context": "This card answers the wave picture's weak point and explains what the cloth test shows."
+  },
+  {
+   "concept": "A wave of what? James Clerk Maxwell found that light is a wave of electric and magnetic fields",
+   "status": "defined",
+   "definition": "A field is the reach of a force through space. A magnet's field turns a compass needle without touching it. Light is a wave in which an electric field and a magnetic field keep changing and keep each other going. It is called an electromagnetic wave.",
+   "description": "Rub a balloon on dry hair and it lifts bits of paper without touching them. That is an electric field. A magnet has a magnetic field. By the 1830s Michael Faraday and others had found that a changing magnetic field makes an electric field. The Scottish physicist James Clerk Maxwell guessed that the reverse is also true. He wrote the rules as sums and found that the two fields could feed each other and travel away as a wave. He worked out that wave's speed, using only measurements made with coils, wires and magnets. It came to about 310,000 kilometres each second. The measured speed of light was almost the same. In 1865 he concluded that light is this wave.",
+   "examples": [
+    "Maxwell's speed came from two numbers measured on a laboratory bench, with no light involved at all.",
+    "Earlier lessons showed that radio waves, infrared and X-rays belong to one family with light. Maxwell's sums predicted that family before most of its members had been found."
+   ],
+   "perspectives": [],
+   "one_view": "Maxwell's rules have been tested for more than 150 years, from power stations to phones, and they describe every case where light acts as a wave.",
+   "art": "A wave drawn as two ribbons at right angles, one labelled electric and one labelled magnetic, moving together away from a wire.",
+   "context": "This card says what kind of wave light is, and how the answer came from the study of electricity and magnets."
+  },
+  {
+   "concept": "Heinrich Hertz and Jagadish Chandra Bose made Maxwell's waves and showed that they behave like light",
+   "status": "defined",
+   "definition": "Electromagnetic waves made with electric sparks reflect, bend and cancel in the same way as light. They differ from light only in wavelength.",
+   "description": "Maxwell died before anyone had made his waves on purpose. In 1887 and 1888 Heinrich Hertz in Germany made them with electric sparks. His waves were about as long as a room. In Kolkata in the 1890s, Jagadish Chandra Bose built equipment that made waves only about 5 millimetres long. With waves that short he could do the tests of a light laboratory on a table top. He reflected them from metal sheets. He bent them through prisms made of sulphur. He showed that a book could sort them by the direction in which they shake, as some crystals sort light. So these waves and light were the same kind of thing.",
+   "examples": [
+    "In a public showing in Kolkata in 1895, Bose's waves passed through walls and set off a bell in another room.",
+    "Bose chose not to patent most of his inventions. A detector he designed was close to the one used when the first radio signal crossed the Atlantic Ocean in 1901.",
+    "An earlier lesson on invisible light tells more about Bose's radio work."
+   ],
+   "perspectives": [],
+   "one_view": "Bose's and Hertz's results were repeated by many others, and all radio and phone engineering rests on them.",
+   "art": "A table with a small spark box, a sulphur prism and a metal sheet, with a short wavy beam bending through the prism to a detector.",
+   "context": "This card shows how Maxwell's idea was tested, and credits the work done in Kolkata."
+  },
+  {
+   "concept": "Light waves cross empty space, and nobody can say what a field is made of",
+   "status": "idea",
+   "definition": "Sound needs air and ripples need water. Light needs no material. Physics describes a field by what it does, and has no agreed account of what a field is.",
+   "description": "Every wave people knew had something to wave in. So scientists supposed that space was filled with a thin unseen material, and looked for signs of it. In 1887 Albert Michelson and Edward Morley made a very careful test and found none. An earlier lesson on speed tells that story. Physicists then accepted that the electric and magnetic fields need no material to carry them. Empty space itself has fields. This works perfectly in sums. It leaves a plain question that science has not answered. What is a field? We know what it does to a compass or a charged balloon. What it is, apart from what it does, nobody can say.",
+   "examples": [
+    "Sunlight crosses about 15 crore kilometres of nearly empty space to reach the Earth.",
+    "A bell ringing inside a jar with the air pumped out can be seen and not heard. Light crosses the empty jar and sound cannot."
+   ],
+   "perspectives": [
+    {
+     "who": "Most working physicists",
+     "explanation": "Fields are the basic material of the world, and particles are small disturbances in them. Asking what a field is 'made of' may have no answer, because nothing more basic is known."
+    },
+    {
+     "who": "Physicists who work on joining gravity with the physics of the very small",
+     "explanation": "Fields, and space itself, may arise from something deeper that we have not found. Several ideas exist, and no experiment has yet chosen among them."
+    }
+   ],
+   "art": "The Sun and the Earth with a wavy line crossing a black gap between them, and a small jar with a silent bell inside.",
+   "context": "This card says plainly that light's wave needs no material, and that what a field is remains unknown."
+  },
+  {
+   "concept": "Light's speed in empty space is the limit for every thing and every message",
+   "status": "defined",
+   "definition": "In empty space light travels at 299,792 kilometres each second. Nothing that has mass can be pushed to that speed, and no message can travel faster.",
+   "description": "Maxwell's sums gave one speed for light and did not say 'compared with what'. In 1905 Albert Einstein took that seriously. He proposed that everyone measures the same speed for light, however they are moving. From this it follows that a thing with mass needs more and more energy as it speeds up, and would need endless energy to reach light's speed. Mass is the amount of matter in a thing. Light has no mass, so it always travels at this speed in empty space. The limit has passed every test. In 2017 detectors caught ripples in space from two dead stars colliding about 13 crore light years away. The ripples and the light arrived within 2 seconds of each other.",
+   "examples": [
+    "If the Sun went dark this instant, we would go on seeing it for about 8 minutes and 20 seconds.",
+    "A message to a spacecraft at Mars takes between about 3 and 22 minutes to arrive, depending on where the two planets are.",
+    "In water light slows to about 225,000 kilometres each second, and in glass to about 200,000. The limit is light's speed in empty space."
+   ],
+   "perspectives": [
+    {
+     "who": "Sayana, a scholar of the Vijayanagara empire in South India, in his 14th century CE commentary on Rig Veda 1.50.4",
+     "explanation": "Sayana writes that the Sun travels 2,202 yojanas in half a nimesha. The physicist Subhash Kak pointed out in 1998 that, with common values for these old units, this comes close to the speed of light. Other scholars answer that the line is about the Sun and not about light, that the units had several values, and that the match may be chance."
+    },
+    {
+     "who": "Physicists following Albert Einstein",
+     "explanation": "The limit is built into how space and time are joined. It is not a property of light alone. Anything with no mass must travel at this one speed."
+    }
+   ],
+   "art": "A line of light leaving the Sun with a clock showing 8 minutes 20 seconds at the Earth, and a rocket far behind with a fuel gauge that never reaches the top.",
+   "context": "This card explains where the speed limit comes from and how well it has been tested."
+  },
+  {
+   "concept": "The test the wave picture fails: light knocking electrons out of metal",
+   "status": "defined",
+   "definition": "In the photoelectric effect, light falling on a metal knocks out electrons, the tiny charged particles that carry electric current. Whether any come out depends on the light's colour and not on its brightness.",
+   "description": "By 1900 the wave picture seemed complete. Then a small effect refused to fit. Light shining on clean metal can knock electrons out of it. If light is a wave, a brighter light is a bigger wave and should knock harder. In 1902 Philipp Lenard in Germany measured what happens. Dim violet light knocked electrons out at once. Bright red light knocked out none, however long it shone. Making the violet light brighter gave more electrons, and each one came out no faster. A wave could not explain this. It looked as though the light was arriving in separate blows, and that the size of each blow depended only on the colour.",
+   "examples": [
+    "Think of knocking mangoes off a tree. A thousand ping-pong balls thrown gently bring none down. One cricket ball brings one down. What matters is the energy in each throw.",
+    "An earlier lesson showed a glow-in-the-dark star that a blue screen can charge and a red screen cannot. That is the same rule."
+   ],
+   "perspectives": [],
+   "one_view": "Lenard's results were repeated many times and are not in doubt. The next card gives the explanation.",
+   "art": "A metal plate with violet light knocking out small dots and bright red light beside it knocking out none.",
+   "context": "This card brings the evidence that sent scientists back to the particle picture."
+  },
+  {
+   "concept": "The photon: light's energy comes in packets, and each packet's size is set by its colour",
+   "status": "defined",
+   "definition": "A photon is the smallest amount of light of a given colour. Light of that colour is given out and taken in only in whole photons. A violet photon carries nearly twice the energy of a red one.",
+   "description": "In 1905 Albert Einstein proposed that light's energy travels in packets. One packet knocks out one electron, if the packet is big enough. Violet packets are big enough for most metals. Red packets are not, and a million small packets cannot do what one large packet does. Most physicists found the idea hard to accept, because the wave evidence was so strong. The American physicist Robert Millikan spent about ten years testing Einstein's formula, expecting to prove it wrong. In 1916 he reported that it was right in every detail. In 1926 the chemist Gilbert Lewis gave the packet the name 'photon'. Energy is itself a word science uses and measures well without a final definition of what it is.",
+   "examples": [
+    "A solar panel works this way. Each photon with enough energy frees one electron, and the moving electrons are the electric current.",
+    "Ultraviolet photons from the Sun carry enough energy to damage skin, which is why shade and cloth matter at midday."
+   ],
+   "perspectives": [],
+   "one_view": "That light gives and takes energy in whole photons is confirmed by every detector that counts them. What a photon is between the lamp and the detector is a separate question, taken up later.",
+   "art": "A row of small red packets and a row of larger violet packets arriving at a metal plate, with only the violet ones knocking out dots.",
+   "context": "This card gives Einstein's answer to the metal puzzle and names the photon."
+  },
+  {
+   "concept": "A torch sends out about a billion billion photons each second, and your eye can catch a few",
+   "status": "defined",
+   "definition": "Each photon of visible light carries a very small energy, so ordinary lamps give out enormous numbers of them, and light seems smooth.",
+   "description": "A small torch gives out roughly a billion billion photons every second. With so many, the light looks like a smooth flow, just as a sack of rice pours like a liquid. To see the grains you need very dim light. In 1942 Selig Hecht, Simon Shlaer and Maurice Pirenne in New York sat people in complete darkness for half an hour and showed them very faint flashes. A person could notice a flash when only about 5 to 9 photons were caught by the light-sensing cells of the eye. Later work showed that a single cell responds to a single photon. A camera sensor in very dim light also records separate dots.",
+   "examples": [
+    "A night-sky photo taken with a phone looks grainy partly because so few photons reached each tiny square of the sensor.",
+    "A frog's or a toad's eye cells also answer to single photons. The first measurement of one cell catching one photon was made on a toad's eye cell in 1979."
+   ],
+   "perspectives": [],
+   "one_view": "Photon counts from lamps and the response of eye cells have been measured directly.",
+   "art": "A torch pouring out a dense spray of tiny dots, and beside it a dark room where a few separate dots drift towards an eye.",
+   "context": "This card gives the numbers that explain why light seems smooth although it arrives in packets."
+  },
+  {
+   "concept": "Satyendra Nath Bose showed that photons of one kind cannot be told apart",
+   "status": "defined",
+   "definition": "Two photons of the same colour, direction and kind are identical in every way. Swapping them changes nothing, so they must be counted differently from ordinary things.",
+   "description": "In 1924 Satyendra Nath Bose was teaching physics at the University of Dhaka. He wanted a clean way to work out the glow of a hot object from photons alone. Ordinary counting treats two coins as coin A and coin B. Bose counted photons as having no labels at all. With that one change the right formula came out. A British journal turned his paper down. He posted it to Einstein, who saw its worth, translated it into German himself and had it printed. Particles that follow Bose's way of counting are now called bosons, after him. Such particles can crowd into exactly the same state, and that is what makes a laser possible.",
+   "examples": [
+    "Toss two ordinary coins and there are four results: two heads, two tails, and two different ways to get one of each. For two photons with no labels there are only three.",
+    "An earlier lesson on lasers shows what light is like when its photons are all in step."
+   ],
+   "perspectives": [],
+   "one_view": "Bose's counting is confirmed by the glow of hot objects and by lasers. Bose never received a Nobel Prize, though several were given for work built on his.",
+   "art": "Two rows of coins: one row with coins marked A and B in four arrangements, one row with unmarked coins in three.",
+   "context": "This card credits the Indian physicist whose idea about photons is used across modern physics."
+  },
+  {
+   "concept": "Sent one photon at a time through two slits, light lands as dots that build up wave bands",
+   "status": "defined",
+   "definition": "In the two-slit test with very dim light, each photon arrives at one point, as a particle would. After many photons, the points form the bright and dark bands of a wave.",
+   "description": "Now put the two halves together. Do Young's two-slit test with light so dim that only one photon is in the equipment at a time. Record where each one lands. Each photon makes one dot at one place. The first dots look scattered at random. As thousands arrive, a pattern grows. The dots pile up in bands and stay out of the gaps between. These are the same bands Young saw. No two photons were ever present together, so no photon cancelled another. In 1909 Geoffrey Ingram Taylor in England did an early form of this with light so faint that one photograph took about three months. Later teams, such as Alain Aspect's in France in 1986, did it with single photons.",
+   "examples": [
+    "It is like a kolam made by dropping one pinch of rice flour at a time with eyes shut, where the pinches still fall into the lines of a pattern nobody drew.",
+    "Cover one slit, and the bands disappear. Each photon's landing place depends on both slits being open."
+   ],
+   "perspectives": [],
+   "one_view": "The dots and the bands are recorded by cameras and are not disputed. What they mean is disputed, and two cards from now give the views.",
+   "art": "Four pictures of a screen in a row: 10 dots, 100 dots, 1,000 dots and 100,000 dots, with stripes becoming clear only in the last two.",
+   "context": "This card shows the experiment in which light behaves as a particle and as a wave in the same test."
+  },
+  {
+   "concept": "If a detector records which slit each photon used, the bands disappear",
+   "status": "defined",
+   "definition": "When the equipment records the path each photon takes, the wave bands vanish and two plain patches appear. In physics, the 'observer' is whatever records the path, such as a detector.",
+   "description": "A natural next step is to find out which slit each photon goes through. Physicists have done this in many ways. Every time the path is recorded, the bands vanish. The dots form two plain patches, one behind each slit, as particles would. Remove the record and the bands return. People sometimes say that light 'knows it is being watched'. That is misleading. No person needs to look. A detector that leaves any trace of the path is enough, even if nobody ever reads the trace. In physics the word 'observer' means anything that measures. These experiments do not show that a mind changes the light.",
+   "examples": [
+    "In some versions the path record is made and then wiped out before it can be read. The bands come back.",
+    "The same loss of bands happens if stray air molecules bump into the particles and so carry away a trace of the path."
+   ],
+   "perspectives": [],
+   "one_view": "The result has been repeated with many kinds of equipment. This card gives only what is measured. The views on why it happens are on the next card.",
+   "art": "Two versions of the two-slit set-up: one with a small detector at the slits and two plain patches on the screen, one without a detector and striped bands on the screen.",
+   "context": "This card gives the strangest result in the lesson and clears up what 'observer' means."
+  },
+  {
+   "concept": "So what is light? Science has no agreed answer",
+   "status": "debated",
+   "definition": "Physics can predict exactly what light will do in any experiment. Physicists do not agree on what light is while nobody is measuring it.",
+   "description": "The sums of quantum physics, the physics of the very small, give the right answer for every test of light ever made. The sums speak only of chances: where a photon is likely to land. They do not say what travels. Is a photon a particle, a wave, both, or neither? Scientists who know the experiments equally well give different answers. Albert Einstein, who first proposed the packets, wrote to a friend in 1951 that fifty years of thinking had brought him no closer to knowing what light quanta are. The honest position today is that we know how light behaves, and we do not know what light is.",
+   "examples": [
+    "The American physicist Richard Feynman told a lecture audience in 1964 that he thought he could safely say nobody understands quantum physics."
+   ],
+   "perspectives": [
+    {
+     "who": "Niels Bohr and the 'Copenhagen' view, from 1927",
+     "explanation": "Wave and particle are two pictures from everyday life. Each fits some experiments and no experiment shows both at once. Together they give all we can say. Asking what light is between measurements goes beyond what physics can answer."
+    },
+    {
+     "who": "Louis de Broglie in 1927 and David Bohm in 1952",
+     "explanation": "There is a real particle and also a real wave. The wave passes through both slits and guides the particle, which passes through one. This gives the same predictions. Many physicists dislike that the guiding wave must act instantly across any distance."
+    },
+    {
+     "who": "Hugh Everett, in 1957",
+     "explanation": "The wave is all there is, and it never stops spreading. Every possible result happens, each in its own branch of the world. This keeps the sums simple and asks us to accept countless branches that cannot be seen."
+    },
+    {
+     "who": "Physicists who work with quantum fields, and Willis Lamb in an essay of 1995",
+     "explanation": "Light is a field. 'Photon' is a name for one step of energy in the field, and picturing a tiny ball leads people astray. Lamb, a Nobel prize winner, argued that the word photon should be used with great care."
+    }
+   ],
+   "art": "A lamp on the left and a detector on the right with a blank gap between them, and four small thought-bubbles above the gap showing a ball, a wave, a ball riding a wave, and a branching tree.",
+   "context": "This card says plainly where the science of light runs out, and gives the main views fairly."
+  },
+  {
+   "concept": "Electrons, atoms and large molecules also make wave bands",
+   "status": "defined",
+   "definition": "Things that we call particles of matter, such as electrons, also pass through pairs of slits as waves and land as single dots.",
+   "description": "In 1924 the French physicist Louis de Broglie made a bold guess. If light waves can act as particles, perhaps particles of matter can act as waves. In 1927 two teams sent electrons at crystals and found the bright and dark pattern of a wave. Since then the same has been shown for whole atoms and for molecules. In 1999 a team in Vienna did it with molecules of 60 carbon atoms each, shaped like footballs. In 2019 a team there did it with molecules of about 2,000 atoms. So the puzzle of light is a puzzle about everything, including the atoms of your own hand. Nobody has found a size at which it stops.",
+   "examples": [
+    "An electron microscope uses the wave nature of electrons to make pictures of things far smaller than light waves can show.",
+    "The heavier a thing is, the shorter its wavelength, which is why a cricket ball shows no wave bands that anyone could measure."
+   ],
+   "perspectives": [],
+   "one_view": "These patterns have been photographed and measured. Whether there is an upper size limit is an open question listed later in this lesson.",
+   "art": "A row of things of growing size, an electron, an atom, a football-shaped molecule, each above the same striped pattern.",
+   "context": "This card shows that the wave and particle puzzle is not special to light."
+  },
+  {
+   "concept": "Living cells catch light one photon at a time",
+   "status": "defined",
+   "definition": "In an eye or a leaf, one photon is absorbed by one molecule, which changes shape or passes on the energy. Seeing and photosynthesis both begin with single photons.",
+   "description": "In the light-sensing cells of your eye sits a small molecule called retinal, made from vitamin A. When one photon is absorbed, one retinal molecule snaps from a bent shape to a straight one. That change starts the signal to the brain. In a green leaf, a molecule of chlorophyll absorbs one photon, and the energy is passed along to where sugar is built. Photosynthesis is the making of food from light, water and air. A plant needs about 8 to 10 photons to release one molecule of oxygen. So a photon that left the Sun as part of a spreading wave ends its journey as one event in one molecule of a living cell.",
+   "examples": [
+    "A bacterium who lives by light, such as the blue-green ones in a pond, catches photons with the same kind of pigment molecules.",
+    "The human body makes vitamin D when ultraviolet photons strike a molecule in the skin."
+   ],
+   "perspectives": [],
+   "one_view": "The single-photon steps in eyes and leaves have been measured directly with very fast flashes of light.",
+   "art": "A zoom-in from a leaf to a single chlorophyll molecule with one small packet of light arriving, and beside it an eye with a bent molecule straightening.",
+   "context": "This card connects photons to living beings, whose seeing and feeding begin with one photon and one molecule."
+  },
+  {
+   "concept": "Engineers use the wave picture for some machines and the photon picture for others",
+   "status": "defined",
+   "definition": "Radio, lenses and glass fibres are designed with wave sums. Solar panels, camera sensors and light-emitting diodes are designed with photon sums.",
+   "description": "An engineer who designs a phone tower thinks of waves: their length, how they bend round buildings and how they add and cancel. An engineer who designs a solar panel thinks of photons: how much energy each carries and how many arrive each second. Both are using the same light. India's large solar parks, such as the one at Pavagada in Karnataka and the one at Bhadla in Rajasthan, turn photons into moving electrons across many square kilometres. The anti-glare coating on spectacles uses interference. A thin layer makes the reflected waves cancel. Neither picture alone could have built a phone, which has an aerial, a camera and a screen.",
+   "examples": [
+    "A light-emitting diode, or LED, runs the solar panel's process backwards. Each electron that drops into place gives out one photon.",
+    "The coloured sheen on a camera lens is a coating about a quarter of a wavelength thick."
+   ],
+   "perspectives": [],
+   "one_view": "These are working technologies. Engineers choose whichever set of sums fits the job, and both sets come from the same deeper theory.",
+   "art": "A split picture: a phone tower sending curved wave fronts over rooftops, and a field of solar panels with small packets of light landing on them.",
+   "context": "This card shows both pictures of light earning their keep in machines a family uses."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "X-ray photons bounce off electrons like one ball off another, losing a measured amount of energy.",
+   "evidence": "Arthur Compton in the United States measured this in 1923. The X-rays that bounced came away with a longer wavelength, by exactly the amount expected if each photon struck one electron."
+  },
+  {
+   "text": "A single atom never gives out two photons at the same instant.",
+   "evidence": "In 1977 Jeff Kimble, Mario Dagenais and Leonard Mandel in the United States watched the light from single atoms and found that the photons came out spaced apart in time. A wave picture without photons cannot explain this."
+  },
+  {
+   "text": "Two photons made together can stay linked across more than a thousand kilometres.",
+   "evidence": "In 2017 a team led by Pan Jianwei in China sent pairs of linked photons from a satellite to two ground stations about 1,200 kilometres apart, and measurements on the pairs still matched in the way quantum physics predicts. The link cannot be used to send a message faster than light."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "A photon is a real particle guided by a real wave.",
+   "who": "Louis de Broglie in 1927, David Bohm in 1952, and a small number of physicists today",
+   "for": "It gives a clear picture of what happens at the two slits, and all its predictions match experiment.",
+   "against": "The guiding wave must respond instantly to far-away changes, which sits badly with the speed limit, and the picture makes no new prediction that could be tested.",
+   "status": "minority",
+   "context": "This is one of several ways of reading the same sums. Experiments so far cannot choose between them."
+  },
+  {
+   "claim": "Every possible result of a measurement happens, each in a separate branch of the world.",
+   "who": "Hugh Everett in 1957, and physicists such as David Deutsch and Sean Carroll today",
+   "for": "It uses the wave sums as they stand and adds nothing extra. Some who study the universe as a whole find it the most natural reading.",
+   "against": "It asks us to accept an enormous number of unseen branches, and critics say it does not properly explain why we see the chances that we do.",
+   "status": "debated",
+   "context": "A serious view held by a fair number of physicists, with no experiment yet able to test it."
+  },
+  {
+   "claim": "A conscious mind is needed to turn the spread-out wave into one result.",
+   "who": "John von Neumann raised the possibility in 1932, and Eugene Wigner argued for it in 1961. Wigner later gave it up",
+   "for": "The sums do not say where the wave ends and a definite result begins, and a mind seemed to some a natural place to end the chain.",
+   "against": "Detectors with nobody watching give the same results. The bands also vanish when stray molecules carry off the path record. Most physicists hold that no mind is involved. Quantum physics does not prove anything about consciousness.",
+   "status": "minority",
+   "context": "This view is often repeated in popular books. It is given here fairly, with the reasons most physicists do not hold it."
+  },
+  {
+   "claim": "The word 'photon' misleads, and light should be described only as a field.",
+   "who": "Willis Lamb, in his 1995 essay 'Anti-photon'",
+   "for": "Most effects first credited to photons, including the photoelectric effect, can be worked out with a light wave and quantum matter. Picturing little balls leads students into mistakes.",
+   "against": "Experiments with single atoms show light arriving in separate units, so some idea of a photon is needed. Most physicists keep the word and use it carefully.",
+   "status": "minority",
+   "context": "A reminder that even the name of the thing is argued over by people who understand the sums fully."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A photon lands as one dot, yet where it lands follows a pattern that needs both slits. What, if anything, went through the slit it did not land behind?",
+   "kind": "deep",
+   "hint": "List what each of the four views says went through. Notice what each asks you to accept."
+  },
+  {
+   "q": "Physics can predict everything light does and cannot say what light is. Is knowing what a thing does the same as knowing what it is?",
+   "kind": "deep",
+   "hint": "Try the question on something familiar first, such as a friend or the number seven."
+  },
+  {
+   "q": "'Wave' and 'particle' are ideas we got from water and from pebbles. Why should the smallest things in the world fit ideas made from things the size of our hands?",
+   "kind": "deep",
+   "hint": "Think about how a being the size of an atom might have built different ideas."
+  },
+  {
+   "q": "Newton was so respected that few people questioned his particles for a hundred years. How can a great scientist's fame slow science down?",
+   "kind": "big",
+   "hint": "Think about who gets listened to in a classroom or a family, and why."
+  },
+  {
+   "q": "Poisson meant his bright spot as a joke against the wave theory, and it became the proof. What does that say about how to treat an idea you think is wrong?",
+   "kind": "big",
+   "hint": "Notice what Poisson did with the idea before he laughed at it."
+  },
+  {
+   "q": "If no message can travel faster than light, is there any such thing as 'right now' on Mars?",
+   "kind": "deep",
+   "hint": "Think about how you would find out what is happening there at this instant."
+  },
+  {
+   "q": "Your eye and a neem leaf both begin with one photon changing one molecule. Does that make seeing and feeding two forms of one act?",
+   "kind": "big",
+   "hint": "Compare what the eye does with the photon's energy and what the leaf does."
+  },
+  {
+   "q": "S. N. Bose's paper was turned down by a journal and then praised by Einstein. How should we decide whose ideas deserve a hearing?",
+   "kind": "big",
+   "hint": "Think about what the first readers may have missed, and what Bose did next."
+  },
+  {
+   "q": "When scientists say 'nobody knows what light is', is that a failure of science or one of its strengths?",
+   "kind": "big",
+   "hint": "Think about what would be lost if a textbook hid the gap."
+  }
+ ],
+ "story": {
+  "title": "The Alpona Made of Single Dots",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Kolkata. The people, the laboratory and the film are imagined. What is real: cameras that record single photons exist, and in a two-slit test with very dim light the dots build up into bands as described. An alpona is a floor pattern drawn with rice paste in Bengal. Nobody knows what, if anything, a photon is doing before it lands.",
+  "text": [
+   "The evening before the festival, Titir sat on the red floor of the landing with a bowl of rice paste. She was nine, and this year the alpona outside the door was hers to make. She dipped one finger and set down a dot. Then another. A curve of dots began to grow, the stem of a paddy plant.",
+   "Mahasweta-di from the flat upstairs came home with her laptop bag and stopped to look. She worked in a physics laboratory near the lake, and she always stopped to look at things.",
+   "'One dot at a time,' she said. 'You remind me of my camera.'",
+   "'Your camera draws alpona?'",
+   "'In a way. Come up when you finish that stem. Bring Rehan, if he is still pretending to do sums on the stairs.'",
+   "Rehan, who was ten, was. The two of them sat on Mahasweta-di's floor while she opened a film on the laptop. The screen was black.",
+   "'This is a screen in my laboratory,' she said. 'In front of it is a plate with two slits, each thinner than a hair. Behind the plate is a lamp turned down so low that it sends out one packet of light at a time. One photon. Then a wait. Then another. The camera marks where each one lands.'",
+   "A white dot appeared on the black. Then one far to the left. Then one near the top.",
+   "'They are landing anywhere,' said Rehan. 'It is just mess.'",
+   "'Keep watching.'",
+   "Fifty dots. A hundred. Still mess. Mahasweta-di made the film run faster. A thousand dots. Titir leaned forward. The mess was not even any more. There were places thick with dots and places where almost none had fallen.",
+   "Ten thousand. Now anyone could see it: bright upright bands with dark bands between, as neat as the bars of a window.",
+   "'Who drew the lines?' asked Titir.",
+   "'Nobody. Each photon came alone. When it left the lamp, the one before it had already landed.'",
+   "Rehan frowned. 'Then how does each dot know to stay out of the dark bands? It cannot see where the others went.'",
+   "'It does not need the others,' said Mahasweta-di. 'If light is a wave, a wave goes through both slits and makes exactly these bands. So each photon behaves as if a wave had gone through both slits before it. And then it lands in one place only, like a grain.'",
+   "'So which is it?' said Rehan. 'A wave or a grain? It has to be one.'",
+   "'Why does it have to?'",
+   "'Because everything is one or the other!'",
+   "Titir was looking at her own white fingertip. 'My alpona is not in any one dot,' she said slowly. 'If you look at one dot you cannot tell if I am drawing paddy or a fish. The pattern is only in all of them. But I never put down a dot that was not part of the pattern.'",
+   "'Because the pattern is in your head,' said Rehan. 'You know where the next dot goes.'",
+   "'Yes. So where is the pattern for the photons? There is no head.'",
+   "Mahasweta-di did not answer at once. From the flat below came the sound of Shobha-mashi's evening tabla class, the same sixteen beats going round and round.",
+   "'Listen,' said Mahasweta-di. 'Is that taal a thing, or a pattern? Each stroke is one stroke. You can count them. But the taal is not in any stroke. Some of the people I work with say the photon is like the stroke, and the wave is like the taal, and only the stroke is real. Some say only the wave is real. Some say both. And one man I know says we are asking the question in the wrong language, as if we asked whether a taal is heavy or light.'",
+   "'What do you say?' asked Titir.",
+   "'I say I can tell you where the next ten thousand dots will fall, to the width of a hair. And I cannot tell you what is travelling from the lamp to the screen. I have worked on it for eleven years.'",
+   "'Does that not make you cross?' said Rehan.",
+   "Mahasweta-di laughed. 'It makes me come to work.'",
+   "Titir went back down to the landing. The paste had begun to dry on her finger. She looked at the half-made stem, and set down the next dot, and wondered what it would be like to be the dot."
+  ],
+  "epiphany": "Each photon lands as one dot, and the wave shows only in where thousands of dots gather. The pattern is in no single arrival, and no arrival falls outside the pattern.",
+  "ask": [
+   "Titir asked where the pattern is kept when there is no head to hold it. What would you say?",
+   "Rehan said light has to be one or the other. Can you think of something in your own life that is two things at once, depending on how you ask?",
+   "Mahasweta-di has not found the answer in eleven years and still loves her work. Why might that be?"
+  ],
+  "art": [
+   "A girl on a red floor making a paddy-stem pattern from white dots of rice paste with one fingertip.",
+   "A laptop screen showing a black field with a few scattered white dots, two children leaning close.",
+   "The same screen filled with thousands of dots forming bright upright bands, and below the floor a small drawing of a tabla."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For about a hundred years after 1704, most scientists in Europe held that light was a stream of particles. Isaac Newton had said so, and it fitted what people saw: straight beams and sharp shadows. Christiaan Huygens's wave idea was mostly set aside. Around 1801 Thomas Young showed that two beams of light can cancel into dark bands. Many would not accept it, and Young was attacked in print. In 1818 Augustin Fresnel's wave sums predicted a bright spot in the middle of a round shadow. The judge Simeon Poisson thought this absurd, and Francois Arago tested it and found the spot. The wave side had won. In 1865 James Clerk Maxwell showed what the wave was made of. Then came the turn nobody expected. In 1902 Philipp Lenard found that light knocks electrons from metal in a way no wave could. In 1905 Albert Einstein explained it with packets of light. In 1924 Satyendra Nath Bose, in Dhaka, showed how to count those packets. Both old ideas had been right about something, and each alone was wrong.",
+  "who": "Isaac Newton, Christiaan Huygens, Thomas Young, Augustin Fresnel, Simeon Poisson, Francois Arago, James Clerk Maxwell, Philipp Lenard, Albert Einstein, Satyendra Nath Bose",
+  "when": "1678 to 1924",
+  "wrong_idea": "Light must be only particles, and later, light must be only a wave. Each was believable because it explained every experiment known at the time."
+ },
+ "roots": {
+  "context": "You have seen light make a pattern that only a wave could make, and learned that the same light arrives in single packets. Now we ask what it means that light fits neither picture, and what that says about us and the world.",
+  "deep_truth": {
+   "truth": "In the Cloth and Torch Test, light passed the gaps in the cloth and made bright spots where a straight path could not reach. That is what waves do. Yet your eye caught that same light one photon at a time, each in a single molecule. 'Wave' is a picture we took from water, and 'particle' is a picture we took from pebbles. Light fits each picture in part and neither in full, and nobody yet knows what light is.",
+   "habit": "We expect that a thing must be either one kind or the other: either spread out or in one place, either a wave or a particle. That either-or comes from things the size of our hands. Light does not keep to it.",
+   "evidence": "The cross of extra spots seen through the cloth lies in directions that straight-line particles cannot reach. The eye that saw those spots works by single photons changing single molecules."
+  },
+  "three": {
+   "who_am_i": "Every sight you have ever had began with single photons, each changing one molecule in your eye. The atoms of your body make wave bands too when tested. You are made of the same puzzle that you are looking at.",
+   "what_is_life": "A leaf, a pond bacterium and your eye all take in light one packet at a time and turn it into food or signal. Life on Earth runs on catching photons. Living beings have been working with light's grain-like side for billions of years, long before anyone named it.",
+   "what_is_this_world": "The world at its smallest does not sort itself into our two boxes. Light, electrons and atoms all spread like waves and arrive like grains. Our everyday words are tools made for everyday sizes, and the world is larger than the words."
+  },
+  "thread": "For three hundred years people asked whether light is a wave or a particle, and the experiments kept answering yes to both. The trouble was in the question. It assumed the world must fit one of two pictures that we had made from ponds and pebbles. Light, and matter too, turned out to be one thing that shows a spread-out side or a single-place side depending on how it is met. Consciousness is the ground from which light, matter and every measurer arise, and the split into two pictures is ours. The experiments do not prove this. In physics an observer is any detector, and most physicists read the results without any appeal to consciousness. Their view is given below.",
+  "teachings": [
+   {
+    "source": "Rig Veda 10.129, the Hymn of Creation, verses 6 and 7",
+    "teaching": "Who really knows, and who can say here, where this world came from? The one who looks over it from the highest place may know. Or perhaps even that one does not know.",
+    "link": "One of the oldest Indian hymns ends with an honest 'perhaps nobody knows'. The lesson ends its account of light in the same spirit: the behaviour is known exactly, and what light is has not been found."
+   },
+   {
+    "source": "Nagarjuna, Mulamadhyamakakarika, chapter 24, verses 8 to 10, about the 2nd century CE",
+    "teaching": "Nagarjuna, a Buddhist philosopher of South India, says the teaching rests on two truths: the truth of everyday use, and the truth of how things finally are. The second cannot be taught without relying on the first.",
+    "link": "'Wave' and 'particle' are truths of everyday use. Each lets engineers build real machines. The lesson found that neither is the final account of light, and that we still cannot speak of light without them."
+   },
+   {
+    "source": "Tao Te Ching, chapter 2",
+    "teaching": "Being and non-being give rise to each other. Long and short shape each other. Before and after follow each other.",
+    "link": "The Chinese text says that opposites depend on each other. Niels Bohr, who called wave and particle a matched pair, chose the Chinese yin and yang sign for his coat of arms in 1947, with a Latin motto meaning 'opposites complete each other'. He meant a likeness, and not a proof."
+   }
+  ],
+  "science": [
+   {
+    "text": "Light, electrons, atoms and large molecules all show wave bands and arrive as single units.",
+    "status": "settled"
+   },
+   {
+    "text": "What light or matter is between one measurement and the next has several competing accounts, and no experiment has yet decided among them.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Many working physicists, in a view sometimes summed up by David Mermin's phrase 'shut up and calculate'",
+   "view": "The sums predict every result, and that is all a science needs to do. Asking what light 'really is' adds nothing that can be tested. Quantum physics says nothing about consciousness, and old texts that speak of light or of not knowing were written about other matters."
+  },
+  "practice": {
+   "title": "One light, two questions",
+   "mins": 3,
+   "say": "Sit in a dim room with a small torch pointing at the far wall. Breathe slowly three times. Look at the patch of light on the wall, not at the torch. First think of the light as a wave, filling the whole space between the torch and the wall. Hold that for three breaths. Now think of it as a rain of tiny packets, each landing in one place. Hold that for three breaths. Now let both pictures go, and only look at the light for one quiet minute.",
+   "kid": "Shine a small torch at a far wall. Look at the wall, not the torch. For three breaths, think of the light as a wave filling the room. For three breaths, think of it as tiny packets landing one by one. Then drop both ideas and just look."
+  },
+  "ask": [
+   "If light does not fit our two pictures, what else might not fit the pictures we have of it?",
+   "The same photons that puzzle the physicists are what you see with. Does that change how the puzzle feels to you?",
+   "Is 'we do not know' a comfortable place to stand? What makes it easier or harder?"
+  ],
+  "art": "A patch of torchlight on a wall, drawn half as smooth ripples and half as scattered dots, with a child sitting quietly in front of it."
+ },
+ "open_questions": [
+  {
+   "q": "What is a photon doing between the lamp and the detector?",
+   "why_open": "The sums give only the chance of where it will be detected. Several accounts of what happens in between give identical predictions, so no experiment done so far can choose among them."
+  },
+  {
+   "q": "Is there a size above which things stop behaving as waves?",
+   "why_open": "Wave bands have been seen with molecules of about 2,000 atoms. Some theories say a limit exists at larger sizes, and others say there is none and that large things only lose their wave behaviour by bumping into their surroundings. Experiments with bigger objects are under way."
+  },
+  {
+   "q": "What is a field?",
+   "why_open": "Physics defines electric and magnetic fields by the forces they cause. Whether fields are the basic material of the world or arise from something deeper is not known."
+  },
+  {
+   "q": "Why does light in empty space have the speed it has?",
+   "why_open": "The speed can be measured and is built into the laws of electricity and magnetism. No accepted theory explains why it has this value."
+  },
+  {
+   "q": "Why does a measurement give one definite result?",
+   "why_open": "The wave sums describe many possible results at once, and a detector shows one. Physicists call this the measurement problem. They disagree about whether it is a real gap in the theory or only a gap in our picture of it."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "The founder's principles for every lesson: oneness reached by the child's own thinking, many views, India first, never bending quantum physics into a proof of consciousness, and saying plainly where science runs out."
+  ],
+  "science": [
+   "Isaac Newton, Opticks (1704). Christiaan Huygens, Treatise on Light (1690).",
+   "Thomas Young, Bakerian Lectures on light and colours (1801 to 1803).",
+   "Augustin Fresnel's prize memoir on diffraction (1818) and Francois Arago's report on the bright spot.",
+   "James Clerk Maxwell, 'A Dynamical Theory of the Electromagnetic Field' (1865).",
+   "J. C. Bose, Collected Physical Papers (1927). D. T. Emerson, 'The work of Jagadis Chandra Bose: 100 years of millimetre-wave research' (1997).",
+   "Albert Einstein, 'On a heuristic point of view concerning the production and transformation of light' (1905). Robert Millikan, 'A direct photoelectric determination of Planck's h' (1916).",
+   "S. N. Bose, 'Planck's law and the hypothesis of light quanta', Zeitschrift fur Physik (1924).",
+   "G. I. Taylor, 'Interference fringes with feeble light' (1909). Philippe Grangier, Gerard Roger and Alain Aspect, single-photon interference (1986).",
+   "Selig Hecht, Simon Shlaer and Maurice Pirenne, 'Energy, quanta, and vision' (1942). Denis Baylor, Trevor Lamb and King-Wai Yau on single-photon responses of toad rods (1979).",
+   "Markus Arndt and others, 'Wave-particle duality of C60 molecules', Nature (1999). Yaakov Fein and others, 'Quantum superposition of molecules beyond 25 kDa', Nature Physics (2019).",
+   "LIGO and Virgo collaborations, observation of the neutron star merger GW170817 (2017).",
+   "Willis Lamb, 'Anti-photon', Applied Physics B (1995).",
+   "Richard Feynman, The Character of Physical Law (1965). Feynman, QED: The Strange Theory of Light and Matter (1985).",
+   "Subhash Kak, 'The speed of light and Puranic cosmology' (1998), with the criticisms noted in the lesson."
+  ]
+ },
+ "playtest": {
+  "note": "Written on paper only, not yet tried by a family. Use a small battery torch or a phone torch only. No sunlight and no laser pointer in any part of this lesson. Earlier lessons already say that light acts as a wave and as packets, give its speed, the family of invisible light, light's push and J. C. Bose's radio work. This lesson points to them in a line and gives the evidence and the debate instead. The cards on what light is are marked as debated or as ideas on purpose. Later parts must not turn any of the four views into a right answer in a quiz. They must also keep the line that an 'observer' in physics is a detector.",
+  "main_investigation": "The Cloth and Torch Test. In a dark room, cover a small torch with kitchen foil and prick one pinhole in the foil, so the torch becomes a small point of light. Stand it 3 to 5 metres away. The child predicts what the light will look like through a cloth: dimmer, blurred, or something else. Then the child holds, close to one eye, a stretched piece of each of three or four cloths in turn: a thin cotton handkerchief, a fine dupatta or sari border, umbrella cloth, and a tea strainer's mesh. For each cloth the child draws the pattern seen, counts the spots along one arm of the cross, and notes how far apart they are. Then the child stretches one cloth sideways and turns it, and records what the pattern does. The child does not know beforehand that extra spots will appear or which cloth spreads them widest. Expected: a cross or grid of bright spots around the torch, wider apart for finer cloth, with faint colour at the edges of the spots, turning as the cloth turns. Backup if no spots show: move the torch farther away, make the pinhole smaller, or try a finer cloth such as a thin synthetic dupatta. A coarse mesh such as a tea strainer may show nothing, which is a useful result to record.",
+  "verify": [
+   "The Cloth and Torch Test really shows a clear cross of spots with common Indian cloths and a phone torch behind a pinhole at 3 to 5 metres, and which cloths work best.",
+   "Vaisheshika view of light as tejas made of smallest pieces, and that later writers of the school described rays as fast-moving streams. No verse number is given.",
+   "Ibn al-Haytham's views as described. Aristotle's view of light as a state of the transparent.",
+   "Newton's Opticks 1704. Huygens 1678 and 1690. Young about 1801. Grimaldi 1665. Fresnel, Poisson and Arago 1818.",
+   "Maxwell's calculated speed of about 310,000 kilometres each second, and the year 1865.",
+   "Hertz 1887 to 1888. J. C. Bose: wavelength of about 5 millimetres, sulphur prisms, the book used as a polariser, the 1895 Kolkata demonstration, his attitude to patents, and the link between his detector and the 1901 transatlantic signal.",
+   "Lenard 1902. Einstein 1905. Millikan's report of 1916 and his expectation of disproving Einstein. Gilbert Lewis and the word 'photon', 1926.",
+   "Photon numbers: about 600 million million crests each second for green light, about 2,000 waves to the millimetre, roughly a billion billion photons a second from a small torch.",
+   "Hecht, Shlaer and Pirenne 1942: about 5 to 9 photons. The 1979 toad rod measurement.",
+   "S. N. Bose 1924: the journal's rejection, Einstein's translation, and the origin of the word 'boson'.",
+   "G. I. Taylor 1909 and the exposure of about three months. Aspect's team 1986.",
+   "Einstein's 1951 letter to Michele Besso about light quanta. Feynman's 1964 remark.",
+   "Bohr 1927, de Broglie 1927, Bohm 1952, Everett 1957, Lamb 1995, von Neumann 1932, Wigner 1961 and his later change of mind. Mermin and the phrase 'shut up and calculate'.",
+   "Molecules of 60 carbon atoms in 1999 and of about 2,000 atoms in 2019, both in Vienna.",
+   "The 2017 neutron star merger: about 13 crore light years, arrival within about 2 seconds.",
+   "Sayana's commentary on Rig Veda 1.50.4, the figure 2,202 yojanas in half a nimesha, Subhash Kak's 1998 paper and the criticisms.",
+   "Mars signal times of about 3 to 22 minutes. Light's speed in water and glass.",
+   "About 8 to 10 photons for each oxygen molecule in photosynthesis. Retinal's change of shape on absorbing one photon.",
+   "Compton 1923. Kimble, Dagenais and Mandel 1977. The 2017 satellite test over about 1,200 kilometres.",
+   "Rig Veda 10.129 verses 6 and 7. Mulamadhyamakakarika 24.8 to 24.10. Tao Te Ching 2. Bohr's coat of arms, 1947.",
+   "Pavagada and Bhadla solar parks."
+  ],
+  "flashcard_words": [
+   "particle",
+   "wave",
+   "crest",
+   "trough",
+   "wavelength",
+   "frequency",
+   "interference",
+   "diffraction",
+   "slit",
+   "field",
+   "electric field",
+   "magnetic field",
+   "electromagnetic wave",
+   "mass",
+   "energy",
+   "electron",
+   "photoelectric effect",
+   "photon",
+   "boson",
+   "detector",
+   "observer (in physics)",
+   "quantum physics",
+   "atom",
+   "molecule",
+   "retinal",
+   "chlorophyll",
+   "photosynthesis",
+   "solar panel",
+   "light-emitting diode (LED)",
+   "light year",
+   "consciousness"
+  ]
+ }
+}
