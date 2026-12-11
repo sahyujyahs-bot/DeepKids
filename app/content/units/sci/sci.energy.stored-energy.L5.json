@@ -3,12 +3,12 @@
  "title": "Stored energy: the forces behind it, why only the height counts and not the road, and why a store waits behind a hill",
  "level": 5,
  "summary": {
-  "text": "Swing a ball on a thread and catch the thread on a pencil. The ball climbs back to nearly the height it started from, whichever way you catch it. Why does the road not matter? In this lesson you find out which forces can store energy and which cannot, learn the sums for a lifted weight and a stretched spring, and meet the energy hills that make a rock, a diamond and a spoon of sugar wait. You also follow the stored energy of springs, chemicals and cells back to the electric forces between atoms.",
+  "text": "Swing a ball on a thread and catch the thread on a pencil. The ball climbs back to nearly the height it started from, whichever way you catch it. Why does the road not matter? In this lesson you find out which forces can store energy and which cannot, and learn the sums for a lifted weight and a stretched spring. You also meet the energy hills that make a rock, a diamond and a spoon of sugar wait.",
   "art": "A small steel bob swinging on a thread from a doorframe, with a pencil held out to catch the thread and a ruler taped to the wall to mark the height."
  },
  "intro": {
   "hook": "Hang a small weight on a thread. Lift it to the height of your chin and let go. Now catch the thread halfway with a pencil. How high will the weight climb on the other side?",
-  "text": "Most people guess lower, because the thread is shorter. Try it and see. The weight rises to nearly the same height as before. This tells us something about stored energy. A weight held up high has energy stored by the pull of the Earth. In this lesson you find out what forces can store energy, how to count the energy stored by a height and by a spring, and why a store can wait for years behind a small hill.",
+  "text": "Most people guess lower, because the thread is shorter. Try it and see. The weight rises to nearly the same height as before. This tells us something about stored energy. A weight held up high has energy stored by the pull of the Earth. In this lesson you find out which forces can store energy. You count the energy stored by a height and by a spring. You also see why a store can wait for years behind a small hill.",
   "art": "A child lifting a bob on a thread to chin height beside a wall ruler, with a pencil held out horizontally lower down."
  },
  "outcomes": [
@@ -66,7 +66,7 @@
    "definition": "The number for a store depends on where we choose to count from. What nature fixes is the change in the store when a thing moves from one place to another.",
    "description": "A 2-kilogram book sits on a desk 0.8 metre above the floor. Count from the floor, and its stored energy is 10 times 2 times 0.8, which is 16 joules. The floor is 3 metres above the ground outside. Count from the ground, and the same book holds 10 times 2 times 3.8, which is 76 joules. Count from the sea, and it is another number again. The book is the same in all three. If it falls to the floor, it gives out 16 joules, whatever zero you chose. So physicists give a number for a store only with its zero, or give only the change. The change is what shows up as movement, sound and heat.",
    "examples": [
-    "A bag held 1 metre over a table and held 1 metre over a floor 1 metre lower: from the table it stores 10 joules for a 1-kilogram bag and from the floor 20. The store beyond the table is only real if the bag is able to fall there.",
+    "A bag held 1 metre above a table stores 10 joules for each kilogram, counting from the table. If the table had a hole in it and the bag could fall 1 metre more, counting from the floor would give 20.",
     "A temperature of zero is also a choice in the Celsius scale, where only differences of temperature are measured directly.",
     "The height of the sea is itself a choice. Mountains are measured above the mean sea level, which is a number that survey offices agree on."
    ],
@@ -110,7 +110,7 @@
    "examples": [
     "Pushing a trolley up a ramp stores energy in its height, and also heats the wheels. Only the first can be got back.",
     "A pendulum slowly settles, since air rubbing on the bob takes a little energy each swing and gives none back.",
-    "Water pushing against the walls of a pipe also rubs, which is why tap water that has run through a long pipe comes out slower than a gentle fall would give."
+    "Air rubbing on a falling feather takes energy and gives none back, so a feather falls slowly and a stone does not."
    ],
    "perspectives": [],
    "one_view": "The difference between forces with stores and forces without is measured and agreed. Physicists now trace friction to the jostling of very many particles, which is the subject of the lesson on the laws of energy.",
@@ -130,7 +130,7 @@
    "perspectives": [
     {
      "who": "Robert Hooke, in England, in 1676 and 1678",
-     "explanation": "Hooke published the rule that a spring stretches in proportion to the force, first as a hidden puzzle of letters in 1676, and in plain Latin two years later: as the stretch, so the force. He kept it secret at first so that he could claim it as his own."
+     "explanation": "Hooke published the rule that a spring stretches in proportion to the force. He first hid it as a puzzle of letters in 1676, and gave the plain Latin two years later: as the stretch, so the force. He kept it secret at first so that he could claim it as his own."
     }
    ],
    "art": "A graph with stretch along the bottom and force up the side, a straight sloping line, and a shaded triangle under it labelled stored energy.",
@@ -182,7 +182,7 @@
    "examples": [
     "A 1-tonne car on a 10-metre hill stores about 100,000 joules, and about 2 grams of petrol holds as much.",
     "A dam such as Mettur on the Cauvery river holds enormous energy only because it holds very many tonnes of water high up.",
-    "A cell phone battery of 15 watt-hours holds 54,000 joules and weighs about 50 grams, which is about 1 million joules for each kilogram."
+    "A phone battery of 15 watt-hours holds 54,000 joules and weighs about 70 grams, which is about 0.8 million joules for each kilogram."
    ],
    "perspectives": [],
    "one_view": "The numbers for each store are measured and agreed. Which store suits which job is a question of engineering and cost.",
@@ -297,7 +297,7 @@
    "definition": "Because stores of different kinds can be swapped, engineers move energy from one store to another to save work. Counterweights, regenerative brakes and pumped storage are examples.",
    "description": "A lift in a block of flats has a heavy block on the other end of its cable, called a counterweight, about as heavy as the empty car plus about half its load. When the car goes up, the counterweight goes down. The motor needs to lift only the difference, so it can be small. A bow stores energy slowly as the string is drawn, and gives it back fast to an arrow. An old catapult called a trebuchet drops a heavy block to throw a stone. On electric trains, when the driver brakes, the motors act as generators and send current back to the line. Delhi Metro says that such braking saves about a third of its electricity. Water is pumped uphill at night and let down again by day, as at Kadamparai in the hills of Tamil Nadu.",
    "examples": [
-    "A balanced door in a lift hall, or a window with a hidden weight, lets a small push do a big job.",
+    "An old sash window has a hidden weight on a cord, so a light push opens it and it stays where it is put.",
     "A cycle that coasts down a slope turns height into speed, and a rider who pedals up the next hill turns speed into height.",
     "A trebuchet swings a stone as the weight falls, and the range depends on how high the weight is lifted."
    ],
@@ -414,42 +414,42 @@
   "read_aloud": true,
   "note": "A made-up story set at Mahabalipuram. The people and the carver's workshop are imagined. What is real: Krishna's Butter Ball is a huge round boulder on a sloping rock, said to weigh about 250 tonnes, and it has not moved for as long as anyone can tell. A pendulum climbs to nearly the same height whatever the road, as Galileo showed in 1638.",
   "text": [
-    "The bus from Chennai let the Class 5 children out in the hot sun at Mahabalipuram, and they ran straight to the great round boulder on the hillside. It sat on a slope of bare rock, as round as a ball, and it looked as if a puff of wind would send it down. Ishita, who was ten and had come from Kolkata, stood back and held her cap. 'It will fall,' she said.",
-    "'It has been saying that for a very long time,' said a woman beside her. She was small, with chisel dust in her hair. Her name was Kamala, and she carved stone in the workshop across the road. 'Do not stand under it. But come and tell me what you think is going on.'",
-    "Karthik, who was nine and from Madurai, was already working it out. 'If it fell, it would let out a lot of energy,' he said. 'The higher it is, the more it can give.'",
-    "'Higher than what?' said Kamala.",
-    "Karthik stopped. 'The bottom of the hill?'",
-    "'Or the road? Or the sea? Each gives a different number. But look. If it rolled to the road, it would drop the same distance, whichever number you start from. That is the part that is real.'",
-    "She took them to her workshop. On a beam hung a plumb bob, a small brass cone on a thread, which she used to check that her stone was straight. 'Lift it to your chin,' she said to Ishita. 'Let it go. See where it rises on the other side.' It rose to nearly the same height. Kamala held a chisel out sideways, so that the thread would catch on it. The bob swung in a tighter curve and still climbed to about her chin.",
-    "'Same height, shorter thread,' said Karthik. 'Try again.' She moved the chisel lower. Same height again.",
-    "'So the road does not matter,' said Ishita slowly. 'Only the height.'",
-    "'For things that fall freely, yes. Now push this block along the floor.' Kamala slid a lump of granite across her workshop floor, once straight and once in a curve. It was much harder the second time. 'Here the road matters. The longer road costs more, and the extra goes into heat and into the floor. It can never be got back.'",
-    "'That is friction,' said Karthik.",
-    "'And it is also what keeps the boulder,' said Kamala. 'The boulder is not at the lowest place. It sits in a small dip on a slope. Friction and the shape where it touches the rock hold it. There is a low hill all round the dip, and the boulder is not high enough to climb it. So it waits.'",
-    "Ishita looked out of the door at the round shape against the sky. 'But the energy is still in it.'",
-    "'In it and the Earth together,' said Kamala. 'A boulder in space far from any Earth would hold none. The energy is in the pair, the stone and what pulls it. And a different thing sits there too. Seeds wait in the same way. A banyan seed lies in a tray of grain, and one day water comes and the seed climbs over its own small hill, and then there is a tree.'",
-    "Karthik laughed. 'A seed is a boulder in a dip.'",
-    "'Everything that waits is,' said Kamala. 'Your lunch waits in your bag. A match waits in its box.'",
-    "'And a stone waits in a hill,' said Ishita, 'for a very long time. Does the stone know?'",
-    "Kamala smiled. 'I carve stone for a living, and I cannot tell you what a stone knows. I can tell you what it does. It rests in a dip, behind a hill, and the world pushes on it a little every day. One day a push will be enough, and then it will go. You and I may not see it.'",
-    "The children went back to look at the great ball once more. It had not changed. But Ishita noticed that she no longer wanted it to fall. She wanted to know how high the hill around it was."
+   "The bus from Chennai let the Class 5 children out in the hot sun at Mahabalipuram, and they ran straight to the great round boulder on the hillside. It sat on a slope of bare rock, as round as a ball, and it looked as if a puff of wind would send it down. Ishita, who was ten and had come from Kolkata, stood back and held her cap. 'It will fall,' she said.",
+   "'It has been saying that for a very long time,' said a woman beside her. She was small, with chisel dust in her hair. Her name was Kamala, and she carved stone in the workshop across the road. 'Do not stand under it. But come and tell me what you think is going on.'",
+   "Karthik, who was nine and from Madurai, was already working it out. 'If it fell, it would let out a lot of energy,' he said. 'The higher it is, the more it can give.'",
+   "'Higher than what?' said Kamala.",
+   "Karthik stopped. 'The bottom of the hill?'",
+   "'Or the road? Or the sea? Each gives a different number. But look. If it rolled to the road, it would drop the same distance, whichever number you start from. That is the part that is real.'",
+   "She took them to her workshop. On a beam hung a plumb bob, a small brass cone on a thread, which she used to check that her stone was straight. 'Lift it to your chin,' she said to Ishita. 'Let it go. See where it rises on the other side.' It rose to nearly the same height. Kamala held a chisel out sideways, so that the thread would catch on it. The bob swung in a tighter curve and still climbed to about her chin.",
+   "'Same height, shorter thread,' said Karthik. 'Try again.' She moved the chisel lower. Same height again.",
+   "'So the road does not matter,' said Ishita slowly. 'Only the height.'",
+   "'For things that fall freely, yes. Now push this block along the floor.' Kamala slid a lump of granite across her workshop floor, once straight and once in a curve. It was much harder the second time. 'Here the road matters. The longer road costs more, and the extra goes into heat and into the floor. It can never be got back.'",
+   "'That is friction,' said Karthik.",
+   "'And it is also what keeps the boulder,' said Kamala. 'The boulder is not at the lowest place. It sits in a small dip on a slope. Friction and the shape where it touches the rock hold it. There is a low hill all round the dip, and the boulder is not high enough to climb it. So it waits.'",
+   "Ishita looked out of the door at the round shape against the sky. 'But the energy is still in it.'",
+   "'In it and the Earth together,' said Kamala. 'A boulder in space far from any Earth would hold none. The energy is in the pair, the stone and what pulls it. And a different thing sits there too. Seeds wait in the same way. A banyan seed lies in a tray of grain, and one day water comes and the seed climbs over its own small hill, and then there is a tree.'",
+   "Karthik laughed. 'A seed is a boulder in a dip.'",
+   "'Everything that waits is,' said Kamala. 'Your lunch waits in your bag. A match waits in its box.'",
+   "'And a stone waits in a hill,' said Ishita, 'for a very long time. Does the stone know?'",
+   "Kamala smiled. 'I carve stone for a living, and I cannot tell you what a stone knows. I can tell you what it does. It rests in a dip, behind a hill, and the world pushes on it a little every day. One day a push will be enough, and then it will go. You and I may not see it.'",
+   "The children went back to look at the great ball once more. It had not changed. But Ishita noticed that she no longer wanted it to fall. She wanted to know how high the hill around it was."
   ],
   "epiphany": "The boulder was holding energy with the Earth and not alone, and it was held not by the height but by the shape of a small dip. Only the change would show, the same by any road.",
   "ask": [
-    "If the hill around the boulder's dip were a little lower, what would change and what would stay the same?",
-    "Kamala's bob rose to the same height whichever way the thread caught. What would you see if the thread rubbed hard on the chisel?",
-    "A seed waits and a boulder waits. What is the same about the two, and what is different?"
+   "If the hill around the boulder's dip were a little lower, what would change and what would stay the same?",
+   "Kamala's bob rose to the same height whichever way the thread caught. What would you see if the thread rubbed hard on the chisel?",
+   "A seed waits and a boulder waits. What is the same about the two, and what is different?"
   ],
   "art": [
-    "A round boulder on a sloping rock at Mahabalipuram under a bright sky, with small figures in school uniform standing well back.",
-    "A woman carver in a workshop holding a chisel out sideways so that a brass plumb bob on a thread catches on it, with two children watching."
+   "A round boulder on a sloping rock at Mahabalipuram under a bright sky, with small figures in school uniform standing well back.",
+   "A woman carver in a workshop holding a chisel out sideways so that a brass plumb bob on a thread catches on it, with two children watching."
   ]
  },
  "how_we_found_out": {
-  "story": "In the 1600s, thinkers such as Gottfried Leibniz saw that a weight lifted high has a power to act that a weight on the ground does not. He called it a dead force and thought it was lost when the weight fell and struck the ground. It was believable, because a fallen weight seems to have given up everything it had. In 1842 the German doctor Julius Robert Mayer argued that forces change into one another and are never lost. He was ignored for years and was badly upset by the neglect. In 1847 the young physician Hermann von Helmholtz wrote the idea out in a long paper, with sums, showing that a falling weight gains movement as it loses height. In 1853 William Rankine in Glasgow gave the stored part the name potential energy. Long before, in 1828, a miller from Nottingham, George Green, had invented the word potential for a mathematical tool of the same kind, in a book he paid to print himself. Lord Kelvin found it in 1845 and made it known.",
+  "story": "In the 1700s, many thinkers saw that a moving thing seems to lose its power when it hits the ground and stops. Gottfried Leibniz had called the power of a held-up weight a dead force and that of a moving thing a living force. It was believable that the living force simply vanished in a crash, since nothing seemed to remain. In 1842 the German doctor Julius Robert Mayer argued that such forces change into one another and are never lost. He was ignored for years and was badly affected by the neglect. In 1847 the young physician Hermann von Helmholtz wrote the idea out in a long paper, with sums. In 1853 William Rankine in Glasgow named the stored part potential energy. In 1828, a miller from Nottingham, George Green, had already used the word potential for a mathematical tool, in a book he paid to print himself. The young William Thomson, later Lord Kelvin, found it in 1845 and made it known.",
   "who": "Gottfried Leibniz, Julius Robert Mayer, Hermann von Helmholtz, William Rankine, George Green, Lord Kelvin",
   "when": "About 1690 CE to 1853 CE",
-  "wrong_idea": "That a lifted weight's power to act is a dead force that is lost when the weight falls."
+  "wrong_idea": "That the power of a lifted or moving thing is used up and gone when it lands."
  },
  "roots": {
   "context": "You have counted the stores of height and stretch and followed them to the forces behind. Now we ask what a store that depends on a place and not a road tells us about ourselves and the world.",
@@ -581,7 +581,26 @@
    "The 1998 discovery of the accelerating universe."
   ],
   "flashcard_words": [
-   "potential energy", "stored energy", "force", "joule", "newton", "stiffness", "spring", "friction", "energy landscape", "stable", "unstable", "trigger", "enzyme", "activation energy", "escape speed", "capacitor", "ATP", "counterweight", "pendulum", "bob"
+   "potential energy",
+   "stored energy",
+   "force",
+   "joule",
+   "newton",
+   "stiffness",
+   "spring",
+   "friction",
+   "energy landscape",
+   "stable",
+   "unstable",
+   "trigger",
+   "enzyme",
+   "activation energy",
+   "escape speed",
+   "capacitor",
+   "ATP",
+   "counterweight",
+   "pendulum",
+   "bob"
   ]
  }
 }

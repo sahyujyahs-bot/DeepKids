@@ -782,6 +782,60 @@
    "meaning": "A way to show direction: one direction counts as plus and the opposite counts as minus.",
    "example": "Rightward momentum is plus 6 and leftward momentum is minus 6, so together they make 0.",
    "art": "A simple labelled drawing for this word: Rightward momentum is plus 6 and leftward momentum is minus 6, so together they make 0."
+  },
+  {
+   "term": "Galaxy",
+   "meaning": "A huge family of stars, gas and dust held together by gravity. Our Sun is one star in the Milky Way galaxy.",
+   "example": "On a dark night away from city lights, a pale band of the Milky Way crosses the sky.",
+   "art": "A simple labelled drawing for this word: On a dark night away from city lights, a pale band of the Milky Way crosses the sky."
+  },
+  {
+   "term": "Eclipse",
+   "meaning": "The time when one thing in the sky moves in front of another and hides it. A solar eclipse is when the Moon hides the Sun.",
+   "example": "During a lunar eclipse the Earth's shadow falls on the Moon.",
+   "art": "A simple labelled drawing for this word: During a lunar eclipse the Earth's shadow falls on the Moon."
+  },
+  {
+   "term": "Spectrum",
+   "meaning": "The spread of colours when light is split, as a prism or a rainbow does. Each kind of atom adds its own pattern of lines.",
+   "example": "A prism turns a beam of sunlight into a band of colours from red to violet.",
+   "art": "A simple labelled drawing for this word: A prism turns a beam of sunlight into a band of colours from red to violet."
+  },
+  {
+   "term": "Fossil",
+   "meaning": "The remains or marks of a living being from long ago, kept in rock.",
+   "example": "A coral fossil can show growth lines, one for each day, in the rock.",
+   "art": "A simple labelled drawing for this word: A coral fossil can show growth lines, one for each day, in the rock."
+  },
+  {
+   "term": "Atom",
+   "meaning": "A very small piece of matter. Everything we touch is made of atoms, and each kind of atom is a different element.",
+   "example": "A drop of water holds more atoms than there are grains of sand on a beach.",
+   "art": "A simple labelled drawing for this word: A drop of water holds more atoms than there are grains of sand on a beach."
+  },
+  {
+   "term": "Inertia",
+   "meaning": "The way a thing keeps going as it is, standing still or moving in a straight line, until something pushes it.",
+   "example": "A passenger lurches forward when a bus brakes, because her body keeps moving.",
+   "art": "A simple labelled drawing for this word: A passenger lurches forward when a bus brakes, because her body keeps moving."
+  },
+  {
+   "term": "Particle",
+   "meaning": "A very small piece of something, such as an atom or a smaller part of an atom.",
+   "example": "Dust in a sunbeam is made of tiny particles.",
+   "art": "A simple labelled drawing for this word: Dust in a sunbeam is made of tiny particles."
+  },
+  {
+   "term": "Relativity",
+   "meaning": "A theory by Albert Einstein about space, time and how things move, and how they look to different watchers.",
+   "example": "Relativity says that moving clocks tick more slowly as seen by a watcher who is not moving along with them.",
+   "art": "A simple labelled drawing for this word: Relativity says that moving clocks tick more slowly as seen by a watcher who is not moving along with them."
+  },
+  {
+   "term": "Time",
+   "meaning": "We use the word to mean how long something lasts or when it happens, and we measure it with clocks. Science has no final definition of time, and nobody yet knows whether time is basic or comes from something deeper. What do you think time is?",
+   "example": "A pendulum clock counts seconds, yet nobody can say what a second is made of.",
+   "art": "A simple labelled drawing for this word: A pendulum clock counts seconds, yet nobody can say what a second is made of."
   }
  ],
  "experiments": [
@@ -840,7 +894,7 @@
      "qty": 1
     }
    ],
-   "safety": "Coins, bottle caps and rubber bands are small parts: keep them away from children under 5. Stretch a band only along the floor, never towards a face.",
+   "safety": "Coins, bottle caps and rubber bands are small parts. Keep them away from children under 5. Stretch a band only along the floor, never towards a face.",
    "record": "Fill in the table for the equal cars and then for the heavy car, three runs each. Circle the middle value. Then write three sentences: what you think, what you saw, and why.",
    "context": "In this experiment you let two toy cars on a stretched band go from rest and find where they meet. You find out how the weight of each car decides the meeting place, which is the momentum ledger at work.",
    "setup": [
@@ -869,7 +923,7 @@
      "say": "Two cars, one band, and a 30 centimetre gap. Before we start: where will they meet?",
      "kid": "Tape two lines 30 centimetres apart. Join the cars with the band and put each front at a line.",
      "adult": false,
-     "parent": "Use two cars that are the same kind. If a wheel rubs or the band is too weak to move them, use thicker bands, a gap of 40 centimetres, or make two cardboard trolleys with bottle-cap wheels on straw axles. Keep coins and caps away from children under 5."
+     "parent": "Use two cars of the same kind. If a wheel rubs or the band is too weak to move them, use thicker bands, a gap of 40 centimetres, or make two cardboard trolleys with bottle-cap wheels on straw axles. Keep the coins and caps away from children under 5."
     },
     {
      "id": "s2",
@@ -900,7 +954,7 @@
     {
      "id": "s4",
      "mins": 6,
-     "do": "Tape coins or a lump of clay on top of one car, away from its wheels, until it weighs about twice as much. Check on a kitchen scale if you have one. If not, make the extra weight the same as the car by comparing in your hands. Then guess again where the cars will meet.",
+     "do": "Tape coins or a lump of clay on top of one car, away from its wheels. Add until it weighs about twice as much, checking on a kitchen scale if you have one. Then guess again where the cars will meet.",
      "say": "One car now weighs about double. Where will they meet this time? Is it nearer the heavy car or the light car? Why?",
      "kid": "Tape coins on one car until it is about twice as heavy. Guess again where they meet.",
      "adult": false,
@@ -1189,7 +1243,7 @@
     {
      "id": "a2s1",
      "mins": 8,
-     "do": "Seat the child on the swivel chair with feet off the floor and arms stretched out, with a water bottle in each hand. The grown-up gives a gentle push to start a slow turn. Count the turns in 5 seconds with a clock. Do this three times.",
+     "do": "Seat the child on the swivel chair with feet off the floor and arms out, a water bottle in each hand. The grown-up gives a gentle push to start a slow turn. Count the turns in 5 seconds. Do this three times.",
      "say": "Arms out, bottles out. A slow turn. Count turns in 5 seconds.",
      "kid": "Sit still with feet up and arms out. A grown-up pushes gently. Count turns in 5 seconds.",
      "adult": true,
@@ -1301,9 +1355,9 @@
     {
      "id": "a3s3",
      "mins": 3,
-     "do": "Say that physicists test whether the laws of nature stay the same if you do an experiment in a different place, on a different day or facing another way. Ask which changes you would try with the Meeting Point test.",
+     "do": "Say that physicists test whether the laws of nature stay the same in another place, on another day or facing another way. Ask which of these changes you would try with the Meeting Point test.",
      "say": "A kolam is the same after some changes. Is the Meeting Point test the same if you do it in another room, tomorrow or facing another wall?",
-     "kid": "Think of three changes you could make to the Meeting Point test that should leave it the same.",
+     "kid": "Think of three changes to the test that leave the result the same.",
      "adult": false,
      "think": "If a test changed when you turned to face another way, what would that tell you about the world?"
     }
@@ -1332,7 +1386,7 @@
      "qty": 1
     }
    ],
-   "safety": "Coins, bottle caps and rubber bands are small parts: keep them away from children under 5. Stretch a band only along the floor, never towards a face.",
+   "safety": "Use the same care as in the Meeting Point test with coins and bands.",
    "schedule": [
     {
      "day": 1,
@@ -1378,7 +1432,7 @@
     {
      "id": "p1s2",
      "mins": 20,
-     "do": "On day 2, take the test to a different room or floor. Turn the cars so the line from one car to the other points a different way, for example across the room instead of along it. Do three runs and write the result.",
+     "do": "On day 2, take the test to a different room or floor. Turn the cars so the line between them points a different way. Do three runs and write the result.",
      "say": "Same cars, same band, same gap. A different room and a different direction. Do you think the result will change?",
      "kid": "Repeat the test in another room, facing another way. Write the middle distance.",
      "adult": false,
@@ -1494,7 +1548,7 @@
     {
      "id": "ch1s3",
      "mins": 12,
-     "do": "Now try a surprise. Put a rough surface under the passenger, such as a piece of sandpaper-like cloth or a strip of rubber band, or put a small rim round the roof. Test the new design three times. Compare with your best bumper.",
+     "do": "Now try a surprise. Make the roof rough with cloth or a strip of rubber, or add a small rim round the roof. Test the new design three times. Compare with your best bumper.",
      "say": "Is there another way to keep the passenger on that does not touch the bumper at all?",
      "kid": "Try a rougher roof or a small rim. Test three times. Which design is best?",
      "adult": false,
@@ -1616,7 +1670,7 @@
      "say": "Each card is a collision. Before we turn it over, what does the ledger say?",
      "kid": "Cut out the cards. Shuffle them. Read the rules.",
      "adult": false,
-     "parent": "Cutting is for the grown-up if the child is under 8. Keep coins and clay away from children under 5."
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep small parts away from children under 5."
     },
     {
      "id": "g1s2",
@@ -1649,7 +1703,7 @@
  "quiz": [
   {
    "t": "mcq",
-   "p": "A 2 kg trolley at 4 metres per second hits a 2 kg trolley at rest. They stick. How fast is the pair?",
+   "p": "A 2 kg trolley at 4 metres per second sticks to a 2 kg trolley at rest. How fast is the pair?",
    "why": "Momentum before is 2 × 4 = 8. The pair has mass 4, so the speed is 8 ÷ 4 = 2. If you chose 4, you forgot the new mass joins the count.",
    "outcome": 0,
    "opts": [
@@ -1721,7 +1775,7 @@
   },
   {
    "t": "mcq",
-   "p": "A ball bounces straight back off a wall at the speed it arrived. Compared with a clay ball that sticks, the wall gets...",
+   "p": "A ball bounces straight back from a wall at its arrival speed. Compared with a clay ball that sticks, the wall gets...",
    "why": "Sticking changes the ball's momentum from p to 0. Bouncing back changes it from p to minus p, which is a change of 2p. So the wall gains twice as much.",
    "outcome": 2,
    "opts": [
@@ -1745,7 +1799,7 @@
   },
   {
    "t": "mcq",
-   "p": "Two skaters of equal weight stand still on smooth ice. They hold the ends of a rope and one pulls. Where do they meet?",
+   "p": "Two equal skaters stand still on smooth ice, holding a rope between them. One pulls. Where do they meet?",
    "why": "The pull is shared between both. Each gets equal momentum in opposite directions, and equal masses meet halfway. If you chose the puller's start, you left the second skater out of the account.",
    "outcome": 3,
    "opts": [
@@ -1797,7 +1851,7 @@
    "why": "Noether's theorem pairs sameness through time with the energy ledger. A real pendulum loses a little to air, but that goes to another pocket.",
    "outcome": 6,
    "opts": [
-    "The laws are the same at the top and bottom of a swing",
+    "The laws are the same at both ends of the swing",
     "Nothing slows the pendulum at all",
     "The laws of nature are the same today as tomorrow"
    ],
@@ -1809,7 +1863,7 @@
    "why": "Sameness from place to place gives momentum, which is kept sideways. Up and down is not the same everywhere, because the Earth is below, so vertical momentum is not kept.",
    "outcome": 6,
    "opts": [
-    "Sideways, one place is like any other, but up and down has the Earth below",
+    "Sideways places are alike, but up and down has Earth below",
     "Air pushes only upwards",
     "Gravity pulls sideways too"
    ],
@@ -1826,7 +1880,7 @@
    "items": [
     {
      "t": "mcq",
-     "p": "A 3 kg trolley at 2 metres per second hits a 1 kg trolley at rest. They stick. How fast is the pair?",
+     "p": "A 3 kg trolley at 2 metres per second sticks to a 1 kg trolley at rest. How fast is the pair?",
      "why": "Momentum before is 3 × 2 = 6. The pair has mass 4, so 6 ÷ 4 = 1.5. Choosing 2 forgets that the second trolley now has to be carried along.",
      "outcome": 0,
      "opts": [
@@ -1838,11 +1892,11 @@
     },
     {
      "t": "fill",
-     "p": "A 2 kg trolley goes at 5 metres per second and a 3 kg trolley is at rest. The total momentum before they meet is ____ kilogram metres per second.",
+     "p": "A 2 kg trolley moves at 5 metres per second towards a 3 kg trolley at rest. Total momentum: ____",
      "a": [
       "10"
      ],
-     "why": "Only the moving trolley adds momentum: 2 × 5 = 10. The still trolley adds 3 × 0 = 0.",
+     "why": "Only the moving trolley adds momentum: 2 × 5 = 10 kilogram metres per second. The still trolley adds 3 × 0 = 0.",
      "outcome": 0
     },
     {
@@ -1866,7 +1920,7 @@
     },
     {
      "t": "count",
-     "p": "A 4 kg trolley at 2 metres per second sticks to a 4 kg trolley at rest. How many joules of movement energy go into heat and sound?",
+     "p": "Two 4 kg trolleys stick, one at 2 metres per second and one at rest. How many joules turn into heat?",
      "a": "4",
      "why": "Before: half of 4 × 2 × 2 = 8 joules. After: the pair at 1 metre per second has half of 8 × 1 × 1 = 4 joules. So 4 joules were lost.",
      "outcome": 1
@@ -1956,7 +2010,7 @@
     },
     {
      "t": "mcq",
-     "p": "One car is twice as heavy as the other, and they start 30 centimetres apart. How far does the heavy car travel before they meet?",
+     "p": "One car is twice as heavy as the other. They start 30 centimetres apart. How far does the heavy car go?",
      "why": "The heavy car goes half as fast, so half as far as the light car. The light car goes 20 and the heavy car goes 10, which add to 30.",
      "outcome": 3,
      "opts": [
@@ -1976,7 +2030,7 @@
     },
     {
      "t": "draw",
-     "p": "Draw the Meeting Point test with the left car twice as heavy as the right. Show the start lines, the band and an X where they meet.",
+     "p": "Draw the test with the left car twice as heavy. Mark the start lines, the band and where they meet.",
      "a": "Two start lines 30 centimetres apart, a band between two cars, and an X about 10 centimetres from the heavy left car's line and 20 from the right car's line.",
      "why": "The X is nearer the heavy car, because it travels the shorter distance.",
      "outcome": 3
@@ -2008,7 +2062,7 @@
     },
     {
      "t": "fill",
-     "p": "A ball hits the floor at 4 metres per second and its bounciness number is 0.5. It leaves at ____ metres per second.",
+     "p": "A ball hits the floor at 4 metres per second. Its bounciness number is 0.5. It leaves at ____ metres per second.",
      "a": [
       "2"
      ],
@@ -2026,7 +2080,7 @@
    "items": [
     {
      "t": "mcq",
-     "p": "A 2 kg trolley at 3 metres per second hits a 1 kg trolley at rest in a perfect bounce. What are the speeds afterwards?",
+     "p": "A 2 kg trolley at 3 metres per second bounces perfectly off a 1 kg trolley at rest. Find both speeds.",
      "why": "Check both ledgers. Momentum: 2 × 1 + 1 × 4 = 6, as before. Movement energy: 1 + 8 = 9, as before. The other pairs fail one of the checks.",
      "outcome": 2,
      "opts": [
@@ -2038,7 +2092,7 @@
     },
     {
      "t": "mcq",
-     "p": "A 1 kg car and a 3 kg car start 40 centimetres apart, joined by a stretched band. How far from the light car's start do they meet?",
+     "p": "A 1 kg and a 3 kg car, joined by a band, start 40 centimetres apart. Light car's distance?",
      "why": "The light car goes three times as far as the heavy car. The distances share 40 in the ratio 3 to 1, so the light car goes 30 and the heavy one 10.",
      "outcome": 3,
      "opts": [
@@ -2066,7 +2120,7 @@
     },
     {
      "t": "count",
-     "p": "Two weights go round once each second at 0.6 metres from the middle. They are pulled in to 0.3 metres. How many turns each second do they make now?",
+     "p": "Two weights turn once a second, 0.6 metres from the middle. They are pulled in to 0.3 metres. Turns each second now?",
      "a": "4",
      "why": "The distance halved, and the turning amount depends on the distance times itself, so it needs 2 × 2 = 4 times the spin.",
      "outcome": 4
@@ -2118,8 +2172,8 @@
      "outcome": 5,
      "opts": [
       "Energy is a fluid that flows between things",
-      "We can calculate it and its total is kept in a closed account, but there is no agreed answer to what it is",
-      "Energy is the ability to do work, so there is nothing more to ask"
+      "We can count it, but nobody agrees what it is underneath",
+      "Energy is the ability to do work, and that is all"
      ],
      "a": 1
     },
@@ -2145,7 +2199,7 @@
     },
     {
      "t": "draw",
-     "p": "Draw a before and after picture for a 3 kg trolley hitting a 1 kg trolley at rest in a perfect bounce, with arrows for speeds.",
+     "p": "Draw before and after: a 3 kg trolley at 2 metres per second bounces perfectly off a 1 kg trolley at rest.",
      "a": "Before: a 3 kg trolley with an arrow labelled 2 and a still 1 kg trolley. After: the 3 kg trolley with an arrow labelled 1 and the 1 kg trolley with an arrow labelled 3.",
      "why": "The long arrow after is for the light trolley. The total momentum is 6 in both pictures.",
      "outcome": 2
@@ -2198,7 +2252,7 @@
    "items": [
     {
      "t": "mcq",
-     "p": "A student says that a 3 kg trolley at 2 metres per second that sticks to a 3 kg trolley at rest goes on at 2. What is wrong?",
+     "p": "A moving 3 kg trolley sticks to a still 3 kg trolley. Why can the pair not keep the first speed?",
      "why": "The speed halves because the mass doubles and momentum stays the same. If you thought nothing was wrong, you forgot that the pair is heavier.",
      "outcome": 1,
      "opts": [
@@ -2222,7 +2276,7 @@
     },
     {
      "t": "fill",
-     "p": "A 2 kg trolley at 4 metres per second sticks to a 2 kg trolley at rest. The movement energy lost is ____ joules.",
+     "p": "A 2 kg trolley at 4 metres per second sticks to a 2 kg trolley at rest. Energy lost: ____ joules.",
      "a": [
       "8"
      ],
@@ -2292,7 +2346,7 @@
     },
     {
      "t": "mcq",
-     "p": "A ball of 0.16 kg arrives at a wall at 10 metres per second and bounces back at 5 metres per second. How much momentum does the wall gain?",
+     "p": "A 0.16 kg ball hits a wall at 10 metres per second and bounces back at 5. Momentum gained by the wall?",
      "why": "The ball's momentum goes from +1.6 to −0.8. The change is 2.4, and the wall gains exactly that.",
      "outcome": 2,
      "opts": [
@@ -2304,7 +2358,7 @@
     },
     {
      "t": "count",
-     "p": "A 1 kg trolley goes right at 2 metres per second. A 3 kg trolley goes left at 2 metres per second. They stick. How fast is the pair, in metres per second?",
+     "p": "A 1 kg trolley goes right and a 3 kg one goes left, both at 2 metres per second. They stick. Speed?",
      "a": "1",
      "why": "Right is plus: +2 and −6 make −4. The pair has mass 4, so 4 ÷ 4 = 1 metre per second, to the left.",
      "outcome": 0
@@ -2438,9 +2492,9 @@
  ],
  "maths": [
   {
-   "problem": "A 3 kg trolley at 4 metres per second hits a 5 kg trolley at rest and they stick. Find the speed of the pair, and then find how many joules of movement energy go into heat and sound.",
-   "answer": "1.5 metres per second, and 18 − 9 = 9 joules.",
-   "explain": "Momentum before: 3 × 4 = 12. The pair has mass 8, so 12 ÷ 8 = 1.5. Movement energy before: half of 3 × 4 × 4 = 24 joules. After: half of 8 × 1.5 × 1.5 = 9 joules. So 15 joules are lost.",
+   "problem": "A 2 kg cart at 6 metres per second runs into a 4 kg cart standing still, and the two lock together. Find the speed of the pair, then the joules of movement energy that turn into heat and sound.",
+   "answer": "2 metres per second, and 36 − 12 = 24 joules.",
+   "explain": "Momentum before: 2 × 6 = 12. The pair has mass 6, so 12 ÷ 6 = 2. Movement energy before: half of 2 × 6 × 6 = 36 joules. After: half of 6 × 2 × 2 = 12 joules. So 24 joules are lost to heat and sound.",
    "math_unit": "math.division.division-facts.L5",
    "how": "e1",
    "context": "This problem uses the momentum ledger and the energy ledger on one collision.",
@@ -2468,7 +2522,7 @@
   "Water-wheel cups in a hill power station, such as a Pelton wheel, turn the jet of water round so that it leaves backwards. Look at a picture of one and notice the double cup. The turned-round jet hands over close to twice the push of a jet that only stops.",
   "Crash investigators use the momentum ledger with the length of skid marks to find how fast cars were going. Next time you pass a speed breaker or a toll gate, ask what a driver loses by stopping suddenly.",
   "A Kathak dancer, a diver and a skater all change their shape to change their spin. Watch a chakkar online and find the moment when the arms come in.",
-  "A cricket ball hit by a bat leaves faster than the bat was swinging, because the bat is much heavier. Notice how a batter swings through the ball and does not just tap it."
+  "Newton's cradle on a desk shows momentum passing along a row of steel balls. Lift one ball and let go, and one ball at the far end swings away. Look at how the middle balls hardly move."
  ],
  "spotted": [
   {
@@ -2520,7 +2574,7 @@
  "buy": [
   {
    "id": "b-toy-cars",
-   "item": "Two small toy cars of the same kind that roll freely",
+   "item": "A pair of small toy cars, any free-rolling kind",
    "kind": "material",
    "why": "For the Meeting Point test and the bumper challenge. Any cheap pair of free-rolling toy cars costs about ₹100 to ₹250.",
    "url": "https://www.amazon.in/s?k=small+toy+cars+pack",

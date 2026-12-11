@@ -3,7 +3,7 @@
  "title": "Engines and fridges: how a cycle turns heat into movement, why every engine throws heat away, and how a fridge runs the cycle backwards",
  "level": 5,
  "summary": {
-  "text": "A bottle with a balloon on its neck sags in ice water and rises again in the room. Can that rise lift something, and what would stop it lifting everything? In this lesson you draw an engine's cycle as a loop and find that the loop's area is the work, see why a cold place is needed to bring the piston back, and count how much heat different machines can use. You also build a small engine that runs on ice and room-warm water, and find out why a fridge can move about three units of heat for each unit of electricity.",
+  "text": "A bottle with a balloon on its neck sags in ice water and rises again in the room. Can that rise lift something, and what would stop it lifting everything? In this lesson you draw an engine's cycle as a loop and find that the loop's area is the work. You see why a cold place is needed to bring the piston back, and you build a small engine that runs on ice and room-warm water. You also find out why a fridge can move about three times as much heat as the electricity it uses.",
   "art": "A plastic bottle with a balloon on its neck standing in a bowl of ice water beside a ruler and a small coin on a card."
  },
  "intro": {
@@ -59,7 +59,7 @@
   {
    "concept": "The best possible engine does four steps, and its share of heat is one minus the cold temperature over the hot, in kelvin",
    "status": "defined",
-   "definition": "The Carnot cycle is the best possible engine. A gas takes in heat while expanding at the hot temperature, cools by expanding with no heat flow, gives out heat while squeezed at the cold temperature, and warms by squeezing with no heat flow. The share it turns into work is one minus the cold kelvin temperature divided by the hot.",
+   "definition": "The Carnot cycle is the best possible engine. A gas takes in heat while expanding at the hot temperature, then cools by expanding with no heat flow. It gives out heat while squeezed at the cold temperature, then warms by squeezing with no heat flow. The share it turns into work is one minus the cold kelvin temperature divided by the hot.",
    "description": "In the first step, the gas expands while touching the hot side, and it takes in heat at that temperature. In the second step, the gas is cut off from the hot side and expands more, and it cools to the cold temperature. In the third step, the gas touches the cold side and is squeezed, and it gives out heat. In the fourth step, the gas is cut off again and squeezed more, until it is back to the hot temperature. Heat never crosses a gap in any step, so nothing is wasted by that. Take a boiler at 540 degrees Celsius, which is 813 kelvin, and cooling water at 40 degrees, which is 313 kelvin. The best share is 1 minus 313 divided by 813, which is about 0.615. So at most 61 of every 100 units of heat can become work.",
    "examples": [
     "A hotter boiler or a colder cooling place raises the best share. A boiler at 640 degrees, which is 913 kelvin, with the same cooling water gives 1 minus 313 over 913, which is about 0.66.",
@@ -144,9 +144,9 @@
    "concept": "A ladder of engines from the first steam pump to a power station that stacks two engines: each uses a bigger share of its heat",
    "status": "defined",
    "definition": "The share of fuel heat that each engine turns into work has risen in steps over about three hundred years, and every engine stays below the limit for its own two temperatures.",
-   "description": "Newcomen's steam pump of 1712 turned about 1 per cent of the coal's heat into work. Watt's engines of the late 1700s used about a few per cent. A steam locomotive turned about 6 to 8 per cent. A petrol car turns about 25 to 30 per cent on the road, and a diesel truck about 35 to 40. The largest ship's diesel reaches about 50 per cent. A modern coal power station gives about 35 to 45 per cent. A power station that burns gas in a turbine and then uses the hot exhaust to make steam for a second engine reaches about 55 to 60 per cent. Each step used a hotter hot side, a colder cold side or fewer gaps and leaks.",
+   "description": "Newcomen's steam pump of 1712 turned about 1 per cent of the coal's heat into work. Watt's engines of the late 1700s turned about 2 to 4 per cent. A steam locomotive turned about 6 to 8 per cent. A petrol car turns about 25 to 30 per cent on the road, and a diesel truck about 35 to 40. The largest ship's diesel reaches about 50 per cent. A modern coal power station gives about 35 to 45 per cent. A power station that burns gas in a turbine and then uses the hot exhaust to make steam for a second engine reaches about 55 to 60 per cent. Each step used a hotter hot side, a colder cold side or fewer gaps and leaks.",
    "examples": [
-    "The Fairy Queen, built in Leeds in 1855, is still run for tourists from Delhi, and a steam locomotive like it used about 6 to 8 per cent of the coal's heat.",
+    "The Fairy Queen, built in Leeds in 1855, is still run for tourists from Delhi. A steam locomotive like it turned only about 6 to 8 per cent of the coal's heat into work.",
     "The Nilgiri Mountain Railway, opened in 1899, climbs by rack and pinion with Swiss-designed steam locomotives, and is a World Heritage railway.",
     "A fuel-cell car turns the fuel's chemical store into electricity without heat, so Carnot's limit does not apply to it, though it has limits of its own."
    ],
@@ -225,7 +225,7 @@
    "perspectives": [
     {
      "who": "Jacques-Arsene d'Arsonval, in France, in 1881, and Georges Claude, in 1930",
-     "explanation": "D'Arsonval proposed making power from the warmth of the tropical sea. Claude built a plant in Cuba in 1930 that made about 22 kilowatts for a short time before the sea damaged its pipe. Other plants have been built since, and the idea is still tried."
+     "explanation": "D'Arsonval proposed making power from the heat of the tropical sea. Claude built a plant in Cuba in 1930 that made about 22 kilowatts for a short time before the sea damaged its pipe. Other plants have been built since, and the idea is still tried."
     }
    ],
    "art": "A cross-section of the sea with warm water at the top, a long pipe down to cold water and a small plant on the shore with a turbine and a drinking-water tank.",
@@ -237,9 +237,9 @@
    "definition": "The score of a fridge is the heat it moves out of the cold box divided by the electricity it uses. The best possible score is the cold kelvin temperature divided by the difference between the hot and cold temperatures.",
    "description": "Run the engine's loop backwards, and work goes in and heat is carried from the cold place to the hot place. This is a fridge. Take a box at 4 degrees Celsius, which is 277 kelvin, in a kitchen at 30 degrees, which is 303 kelvin. The gap is 26. The best score is 277 divided by 26, about 10.7. So at best, each unit of electricity could carry about 10 units of heat. A freezer at minus 18 degrees, which is 255 kelvin, has a gap of 48, and its best score is 255 divided by 48, about 5.3. Real home fridges score about 2 to 4, well below the limit, for the same reasons that real engines fall short. The wider the gap, the lower the best score, and the more electricity each unit of heat costs.",
    "examples": [
-    "A fridge in a hot kitchen at 38 degrees, with a gap of 34 for a box at 4 degrees, has a best score of 277 over 34, which is about 8.1, lower than the 10.7 of a 30-degree kitchen.",
+    "A fridge in a hot kitchen at 38 degrees has a gap of 34 for a box at 4 degrees. Its best score is 277 over 34, which is about 8.1. That is lower than the 10.7 of a 30-degree kitchen.",
     "A fridge with its back against a wall, or next to the cooker, has to work harder, because its hot side is warmer.",
-    "The lesson on engines and fridges at the earlier level shows the rubber-band heat pump and the four parts of a fridge's loop."
+    "The Class 4 lesson on engines and fridges shows the rubber-band heat pump and the four parts of a fridge's loop."
    ],
    "perspectives": [],
    "one_view": "The best score for a fridge is the same sum as for an engine, run the other way. Real scores are measured on test benches and labelled on appliances.",
@@ -250,7 +250,7 @@
    "concept": "A heat pump uses a fridge's trick to warm things: three or four units of heat for each unit of electricity",
    "status": "defined",
    "definition": "A heat pump is a fridge facing the other way. It takes heat from a cold place, such as outside air, water or the ground, and gives it to a place to be warmed. It delivers more heat than the electricity it uses.",
-   "description": "An electric heater turns each unit of electricity into one unit of heat. A heat pump uses the same unit of electricity to move heat, and it delivers about three or four units into the room or the water, with the extra two or three taken from the cold air, water or ground outside. No law is broken, because the heat was already there. The outside gets a little colder to pay for it. The score falls as the outside gets colder, since the gap grows. William Thomson, later Lord Kelvin, proposed the idea in 1852. Peter von Rittinger built the first one in 1856, to evaporate salt water in an Austrian salt works. Reversible air conditioners in northern India warm rooms in winter the same way, and heat-pump water heaters are made for hotels and hospitals.",
+   "description": "An electric heater turns each unit of electricity into one unit of heat. A heat pump uses the same unit of electricity to move heat. It delivers about three or four units into the room or the water. The extra two or three are taken from the cold air, water or ground outside. No law is broken, because the heat was already there. The outside gets a little colder to pay for it. The score falls as the outside gets colder, since the gap grows. William Thomson, later Lord Kelvin, proposed the idea in 1852. Peter von Rittinger built the first one in 1856, to evaporate salt water in an Austrian salt works. Reversible air conditioners in northern India warm rooms in winter the same way, and heat-pump water heaters are made for hotels and hospitals.",
    "examples": [
     "A hot water geyser of 2,000 watts that runs an hour uses 2 units of electricity and gives 2 units of heat. A heat pump water heater giving the same heat uses about 0.6 units.",
     "An air conditioner in a hot room is a heat pump that moves heat from inside to the street.",
@@ -272,7 +272,7 @@
    "description": "Take an outside temperature of 38 degrees Celsius. A room cooled to 24 degrees, which is 297 kelvin, has a gap of 14. The best score is 297 divided by 14, which is about 21. A room cooled to 26 degrees, which is 299 kelvin, has a gap of 12, and the best score is about 25. That is a rise of about 17 per cent for two degrees. In real machines, each degree warmer on the dial saves about 6 per cent of the electricity. India's Bureau of Energy Efficiency labels air conditioners with stars, using a number called the seasonal efficiency ratio. In 2020, India's Ministry of Power advised a default setting of 24 degrees. A ceiling fan on top lets people feel cooler at a higher dial setting.",
    "examples": [
     "A room kept at 22 degrees on a day of 38 has a gap of 16 and a best score of 295 over 16, about 18.",
-    "Shade on the outside unit, and a clean filter inside, help the machine as much as a better dial setting.",
+    "The Class 4 lesson on engines and fridges shows that an air conditioner must heat the street, and this card shows how much electricity that takes.",
     "The lesson on engines and fridges at the earlier level shows that an air conditioner must heat the street, and this card shows how much electricity it takes."
    ],
    "perspectives": [
@@ -434,43 +434,43 @@
   "read_aloud": true,
   "note": "A made-up story set in Kochi. The people are imagined. The science is real: a ferry's diesel engine gives out warm cooling water and hot exhaust into the harbour, an ice plant carries heat out of brine into the air, and a real engine turns well under half of its fuel's heat into movement.",
   "text": [
-    "At seven in the morning, the ferry from Ernakulam to Fort Kochi was loud with engine and gulls. Anagha, who was ten, sat on the lower deck with a small cloth bag of tamarind seeds in her lap. Her teacher, Beena miss, had counted out one hundred of them and given her three rules. 'Each seed is one unit of heat from the diesel. Seeds may only move from the engine pile to the harbour pile. And the engine child may keep seeds in her tin, as work, for as long as she likes.'",
-    "'How many can I keep?' asked Anagha.",
-    "'That is what we are going to find out,' said Beena miss.",
-    "Salim, who was ten and sat beside her, grabbed the bag. 'All of them! It is easy.' He put one hundred seeds in the tin and shook it. 'See? The ferry is a perfect engine.'",
-    "'Is it?' said Beena miss. She pointed to the side of the boat. Where the hull met the water, a pipe was pouring a stream of warm water into the harbour, and a thin haze of exhaust went up above the stern. 'Tell me where that came from.'",
-    "Salim frowned. 'From the engine.'",
-    "'And where is it going?'",
-    "'Into the harbour.' He looked at the tin. 'But that is not in my tin.'",
-    "'No,' said Beena miss. 'The piston has to come back after every push. To come back cheaply, the gas must be cooled, and the heat from cooling has to go somewhere. The harbour takes it. So some seeds must always go to the harbour pile, however clever the engine.'",
-    "Anagha counted. 'How many?'",
-    "'It depends on two temperatures,' said Beena miss. 'The inside of the engine is hot, say six hundred kelvin. The sea is about three hundred. The best any engine can do is one minus three hundred over six hundred, which is half. So fifty seeds at most in the tin.'",
-    "'But the ferry's engine does not keep fifty,' said Salim, who had been looking at the fuel gauge. 'My uncle says it keeps about thirty-five.'",
-    "'Why do you think so?'",
-    "Anagha thought of the stream of warm water, and of the way the engine shook. 'Because it hurries?'",
-    "'Because it hurries,' said Beena miss. 'If the engine went more slowly, it would keep more of the seeds each time. But the ferry has to run on time.'",
-    "At Fort Kochi they walked along the harbour wall to the fish stalls. Mercy chechi, who sold ice and fish, was breaking blocks of ice with a mallet. 'You are the children with the seeds,' she said. 'Your teacher told me. Come and look at my ice.'",
-    "She took them to the back of the ice plant next door. A row of big grey pipes ran along the roof, and the air above them wobbled with heat. 'There is a fridge inside this plant as big as a bus,' said Mercy chechi. 'Salt water is cooled in tanks until it freezes into blocks. All the heat from the salt water goes up through those pipes into the air.'",
-    "Salim held his hand over the roof of the plant. 'It is hotter here than on the street.'",
-    "'Because the plant carries heat out of the ice and into the harbour,' said Beena miss. 'The ferry's engine lets heat fall from hot to cold and keeps a share. The ice plant pays to move it back up the hill. It takes a lot of electricity, because the gap is big.'",
-    "Mercy chechi laughed. 'The ferryman keeps a fare,' she said. 'He cannot keep the passenger. The passenger always crosses to the far bank.'",
-    "Anagha looked at her tin of thirty-five seeds and the large pile of sixty-five at the harbour end. 'So the engine takes only a fare,' she said. 'The ice plant pays one.'",
-    "'And where does the harbour's heat finally go?' asked Beena miss.",
-    "Nobody knew. They looked up at the sky, which was wide and clear and cold, and which they could not see the end of."
+   "At seven in the morning, the ferry from Ernakulam to Fort Kochi was loud with engine and gulls. Anagha, who was ten, sat on the lower deck with a small cloth bag of tamarind seeds in her lap. Her teacher, Beena miss, had counted out one hundred of them and given her three rules. 'Each seed is one unit of heat from the diesel. Seeds may only move from the engine pile to the harbour pile. And the engine child may keep seeds in her tin, as work, for as long as she likes.'",
+   "'How many can I keep?' asked Anagha.",
+   "'That is what we are going to find out,' said Beena miss.",
+   "Salim, who was ten and sat beside her, grabbed the bag. 'All of them! It is easy.' He put one hundred seeds in the tin and shook it. 'See? The ferry is a perfect engine.'",
+   "'Is it?' said Beena miss. She pointed to the side of the boat. Where the hull met the water, a pipe was pouring a stream of warm water into the harbour, and a thin haze of exhaust went up above the stern. 'Tell me where that came from.'",
+   "Salim frowned. 'From the engine.'",
+   "'And where is it going?'",
+   "'Into the harbour.' He looked at the tin. 'But that is not in my tin.'",
+   "'No,' said Beena miss. 'The piston has to come back after every push. To come back cheaply, the gas must be cooled, and the heat from cooling has to go somewhere. The harbour takes it. So some seeds must always go to the harbour pile, however clever the engine.'",
+   "Anagha counted. 'How many?'",
+   "'It depends on two temperatures,' said Beena miss. 'The inside of the engine is hot, say six hundred kelvin. The sea is about three hundred. The best any engine can do is one minus three hundred over six hundred, which is half. So fifty seeds at most in the tin.'",
+   "'But the ferry's engine does not keep fifty,' said Salim, who had been looking at the fuel gauge. 'The ferry's engineer says it keeps about thirty-five.'",
+   "'Why do you think so?'",
+   "Anagha thought of the stream of warm water, and of the way the engine shook. 'Because it hurries?'",
+   "'Because it hurries,' said Beena miss. 'If the engine went more slowly, it would keep more of the seeds each time. But the ferry has to run on time.'",
+   "At Fort Kochi they walked along the harbour wall to the fish stalls. Mercy chechi, who sold ice and fish, was breaking blocks of ice with a mallet. 'You are the children with the seeds,' she said. 'Your teacher told me. Come and look at my ice.'",
+   "She took them to the back of the ice plant next door. A row of big grey pipes ran along the roof, and the air above them wobbled with heat. 'There is a fridge inside this plant as big as a bus,' said Mercy chechi. 'Salt water is cooled in tanks until it freezes into blocks. All the heat from the salt water goes up through those pipes into the air.'",
+   "Salim held his hand over the roof of the plant. 'It is hotter here than on the street.'",
+   "'Because the plant carries heat out of the ice and into the harbour,' said Beena miss. 'The ferry's engine lets heat fall from hot to cold and keeps a share. The ice plant pays to move it back up the hill. It takes a lot of electricity, because the gap is big.'",
+   "Mercy chechi laughed. 'The ferryman keeps a fare,' she said. 'He cannot keep the passenger. The passenger always crosses to the far bank.'",
+   "Anagha looked at her tin of thirty-five seeds and the large pile of sixty-five at the harbour end. 'So the engine takes only a fare,' she said. 'The ice plant pays one.'",
+   "'And where does the harbour's heat finally go?' asked Beena miss.",
+   "Nobody knew. They looked up at the sky, which was wide and clear and cold, and which they could not see the end of."
   ],
   "epiphany": "No machine can keep the heat that passes through it. An engine takes a share of the fall, a fridge pays for a climb, and the harbour and the sky take everything that remains.",
   "ask": [
-    "If the sea were as hot as the engine, how many seeds could the engine keep?",
-    "The ice plant's pipes made the air above them wobble. What was happening to the air there?",
-    "Where do you think the harbour's heat finally goes, and what would have to be true for it to keep going there?"
+   "If the sea were as hot as the engine, how many seeds could the engine keep?",
+   "The ice plant's pipes made the air above them wobble. What was happening to the air there?",
+   "Where do you think the harbour's heat finally goes, and what would have to be true for it to keep going there?"
   ],
   "art": [
-    "A small ferry on a harbour with a pipe in its hull sending a stream of warm water out and two children on the lower deck with a cloth bag of seeds.",
-    "A fish and ice stall at a harbour with a row of grey pipes on the roof of an ice plant behind it, and the air above the pipes wavy with heat."
+   "A small ferry on a harbour with a pipe in its hull sending a stream of warm water out and two children on the lower deck with a cloth bag of seeds.",
+   "A fish and ice stall at a harbour with a row of grey pipes on the roof of an ice plant behind it, and the air above the pipes wavy with heat."
   ]
  },
  "how_we_found_out": {
-  "story": "For about a hundred and fifty years after Carnot, engineers used his limit as the target for a power station. A good station, they said, should come as close to the best share as it can. But real stations always fell far short, even the best ones. The reason was not poor design alone. Carnot's engine runs at no speed at all. In 1957, Igor Novikov in the Soviet Union, and Pierre Chambadal in France, each worked on nuclear power stations and asked a new question: what share can an engine give while it still delivers power? Each found that it was one minus the square root of the temperature ratio. Few people noticed. In 1975, Frank Curzon and Biray Ahlborn in Canada found the same result again, and compared it with real power stations. At a coal station near London, the best share was 64 per cent, the new share 40 and the real figure 36. The new share was far closer, and the idea spread.",
+  "story": "For about a hundred and fifty years after Carnot, engineers used his limit as the target for a power station. A good station, they said, should come as close to the best share as it can. But real stations always fell far short, even the best ones. The reason was not poor design alone. Carnot's engine runs at no speed at all. In 1957, Igor Novikov in the Soviet Union, and Pierre Chambadal in France, each worked on nuclear power stations. Each asked a new question: what share can an engine give while it still delivers power? Each found that it was one minus the square root of the temperature ratio. Few people noticed. In 1975, Frank Curzon and Biray Ahlborn in Canada found the same result again, and compared it with real power stations. At a coal station near London, the best share was 64 per cent, the new share 40 and the real figure 36. The new share was far closer, and the idea spread.",
   "who": "Sadi Carnot, Igor Novikov, Pierre Chambadal, Frank Curzon, Biray Ahlborn",
   "when": "1824 CE to 1975 CE",
   "wrong_idea": "That the best share is the number a real engine should come close to."
@@ -610,7 +610,26 @@
    "The wording of Bhagavad Gita 3.14 to 3.16, Ecclesiastes 1:7 and Tao Te Ching chapter 77, against good translations."
   ],
   "flashcard_words": [
-   "engine", "cycle", "piston", "work", "pressure", "volume", "kelvin", "efficiency", "cold side", "hot side", "heat pump", "refrigerator", "coefficient of performance", "combined cycle", "cogeneration", "exergy", "condenser", "bagasse", "compressor", "absorption"
+   "engine",
+   "cycle",
+   "piston",
+   "work",
+   "pressure",
+   "volume",
+   "kelvin",
+   "efficiency",
+   "cold side",
+   "hot side",
+   "heat pump",
+   "refrigerator",
+   "coefficient of performance",
+   "combined cycle",
+   "cogeneration",
+   "exergy",
+   "condenser",
+   "bagasse",
+   "compressor",
+   "absorption"
   ]
  }
 }

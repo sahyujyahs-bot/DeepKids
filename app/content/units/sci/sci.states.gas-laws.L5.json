@@ -3,7 +3,7 @@
  "title": "Squeezing and heating gases: why a squeezed gas pushes back, why a warm balloon grows, and how air shares out its push",
  "level": 5,
  "summary": {
-  "text": "Block the end of a syringe with a finger and push the plunger in. The gas inside pushes back, and the harder you squeeze, the harder it pushes. Why does half the room give about twice the push, and why does a warm balloon grow? In this lesson you press a syringe against a kitchen scale, watch a drop of water slide along a straw as air warms and cools, and find out why a packet of crisps swells on the way up a hill and why mountain air is hard to breathe even though it is still one fifth oxygen.",
+  "text": "Block the end of a syringe with a finger and push the plunger in. The gas inside pushes back, and the harder you squeeze, the harder it pushes. Why does half the room give about twice the push, and why does a warm balloon grow? In this lesson you press a syringe against a kitchen scale and watch a drop of water slide along a straw as air warms and cools. You also find out why a packet of crisps swells on a hill, and why mountain air is hard to breathe though it is still one fifth oxygen.",
   "art": "A child pressing a clay-sealed syringe down onto a kitchen scale, with a ruler and a notebook of readings beside it."
  },
  "intro": {
@@ -188,9 +188,9 @@
    "definition": "For a fixed amount of gas, pressure times volume divided by temperature in kelvin is a fixed number. If you know three of the four numbers, you can find the fourth.",
    "description": "A packet of crisps is sealed in Coimbatore, about 400 metres above sea level. The air pressure there is about 97 kilopascals, and the temperature is 30 degrees Celsius, which is 303 kelvin. The packet holds 200 millilitres of air. Now it is driven up to Doddabetta, 2,637 metres high. The pressure there is about 73 kilopascals, and the air is about 17 degrees Celsius, which is 290 kelvin. The new volume is 200 times 97 divided by 73, times 290 divided by 303. That is about 254 millilitres, which is more than a quarter bigger. The packet swells because less air pushes on the outside.",
    "examples": [
-    "A weather balloon about 2 metres wide at launch is about 8 metres wide when it bursts, some 30 kilometres up, where the air pressure is less than one eightieth of the pressure at the ground.",
+    "A weather balloon about 2 metres wide at launch is about 8 metres wide when it bursts, some 30 kilometres up. There the air pressure is less than one eightieth of the pressure at the ground.",
     "India's weather department sends balloons carrying instruments up from many stations every day, and the balloons grow as they climb.",
-    "A sealed bottle of water carried up a hill dents or swells depending on whether it was sealed up high or down low."
+    "A bottle sealed in Chennai and opened at Ooty gives a small hiss, as the air inside, pushing at about 101 kilopascals, escapes towards the 77 outside."
    ],
    "perspectives": [],
    "one_view": "The combined rule is measured and agreed for gases at everyday conditions. The cards that follow show where it needs correcting.",
@@ -198,7 +198,7 @@
    "context": "This card joins the first three rules into one sum, and uses it on a packet that really swells on a hill."
   },
   {
-   "concept": "The fourth number is the count: more particles in the same room push harder, and one atom of 'more' is a pump stroke",
+   "concept": "More gas means more push: the fourth number is the count of particles, and each stroke of a pump adds some",
    "status": "defined",
    "definition": "For a gas at a fixed temperature and room, the pressure is proportional to the number of particles. Twice as many particles push twice as hard.",
    "description": "Until now the amount of gas stayed fixed. Now change it. Put twice as many particles into the same room at the same temperature, and they hit the walls twice as often, so the push doubles. Each stroke of a bicycle pump adds a small amount of air. A stroke of 0.2 litre, pushed into a space of 2 litres, adds about 10 kilopascals. Twenty strokes add about 200 kilopascals. The tyre's room hardly changes, so the pressure rises with every stroke. The whole story fits in one line: pressure times volume equals the number of particles times a small constant times the kelvin temperature.",
@@ -672,7 +672,28 @@
    "Cooking gas liquid takes about 250 times less room than the gas, and helium turns liquid near minus 269 degrees Celsius."
   ],
   "flashcard_words": [
-   "pressure", "pascal", "kilopascal", "atmosphere", "volume", "particle", "newton", "plunger", "syringe", "kelvin", "partial pressure", "ideal gas", "vapour", "vacuum", "suction", "compress", "expand", "dissolve", "barometer", "acclimatise", "kinetic theory", "mixture"
+   "pressure",
+   "pascal",
+   "kilopascal",
+   "atmosphere",
+   "volume",
+   "particle",
+   "newton",
+   "plunger",
+   "syringe",
+   "kelvin",
+   "partial pressure",
+   "ideal gas",
+   "vapour",
+   "vacuum",
+   "suction",
+   "compress",
+   "expand",
+   "dissolve",
+   "barometer",
+   "acclimatise",
+   "kinetic theory",
+   "mixture"
   ]
  }
 }

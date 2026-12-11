@@ -3,7 +3,7 @@
  "title": "Phase maps: when water is ice, water or steam, and why the answer depends on both heat and pressure",
  "level": 5,
  "summary": {
-  "text": "In Chennai, water boils at 100 degrees Celsius. In Leh it boils at about 88, and on the top of Mount Everest at about 70. Why does one liquid have so many boiling points? In this lesson you draw a map of water with temperature across and pressure up, pull on a syringe of cold water to see what happens when the pressure falls, and find the one spot where ice, water and vapour sit together. You also see why ice can vanish without melting, and why a liquid can turn to gas without ever boiling.",
+  "text": "In Chennai, water boils at 100 degrees Celsius. In Leh it boils at about 88, and on the top of Mount Everest at about 70. Why does one liquid have so many boiling points? In this lesson you draw a map of water with temperature across and pressure up, and pull on a syringe of cold water to see what happens when the pressure falls. You find the one spot where ice, water and vapour sit together, see why ice can vanish without melting, and see why a liquid can turn to gas without ever boiling.",
   "art": "A hand-drawn map with temperature along the bottom and pressure up the side, three coloured regions for ice, water and vapour, and a dot where the three meet."
  },
  "intro": {
@@ -96,7 +96,7 @@
    "definition": "On the map, boiling can be reached by moving right, which is heating, or by moving down, which is lowering the pressure. Both end on the boiling line.",
    "description": "At 30 degrees Celsius, water's own push is about 4.2 kilopascals. So if the push around the water falls below that, the water boils at 30 degrees. Put cold water in a syringe, seal the tip and pull the plunger. Bubbles appear at once. But some of those bubbles are air that was dissolved in the water, and only some may be vapour. A test that makes bubbles cannot tell the two apart. Water that boils in this way is not hot. It cools, because the fastest particles leave as vapour and carry heat away, as in the lesson on evaporation and condensation. In a pumped-down jar, a cup of room-temperature water can bubble and then start to freeze.",
    "examples": [
-    "Sugar mills in Tamil Nadu and Maharashtra boil cane juice under a partial vacuum at about 60 to 70 degrees, so the sugar does not turn brown or burn.",
+    "Fruit juice and milk are thickened in factories at low pressure and about 50 degrees, so that their taste and vitamins are not cooked away.",
     "Cold water in a syringe, with the tip sealed, gives bubbles when you pull the plunger. Water that has stood open in a glass for a day gives far fewer, because most of its dissolved air has left.",
     "A laboratory pump can make water at 20 degrees boil until it turns to ice, which is the same trip across the map done in two ways at once."
    ],
@@ -181,7 +181,7 @@
    "examples": [
     "Dry ice shipped with ice cream in a box gives cold with no wet mess, since it leaves as gas.",
     "Naphthalene balls in a cupboard in a Mumbai home grow smaller over weeks and leave a smell, though they never melt.",
-    "The lesson on the laws of gases says how a gas can be turned to liquid by squeezing. For carbon dioxide at room temperature that needs more than about 57 times the air's pressure."
+    "The lesson on squeezing and heating gases says how a gas can be turned to liquid by squeezing. For carbon dioxide at room temperature that needs more than about 57 times the air's pressure."
    ],
    "perspectives": [],
    "one_view": "The map of carbon dioxide is measured and agreed. The point of this card is only that each substance has its own.",
@@ -253,7 +253,7 @@
    "examples": [
     "The Golconda region of Telangana and Andhra Pradesh was famous for its diamonds, and the Kohinoor is traditionally said to have come from a mine there.",
     "Glass, a stretched rubber band at rest and a diamond are all things the map does not call steady. They stay as they are because the way to change is very slow.",
-    "Panna in Madhya Pradesh has India's one working diamond mine of note."
+    "Panna in Madhya Pradesh is still where India's diamonds are mined."
    ],
    "perspectives": [],
    "one_view": "Carbon's map and diamond's slow change are measured and agreed. The word metastable describes any state that lasts only because the way out is blocked.",
@@ -268,7 +268,7 @@
    "examples": [
     "Liquid helium is used to cool the strong magnets of hospital scanners.",
     "Superfluid helium can creep up the walls of a dish and over its rim.",
-    "At the other end, the lesson on the Sun and stars, in the lesson on plasma, shows that the hottest part of the map is not liquid or gas but a fourth state."
+    "At the hot end of the map, the lesson on plasma shows a fourth state, where a gas is torn into charged pieces."
    ],
    "perspectives": [],
    "one_view": "Helium's map is measured and agreed. The reason, that atoms keep moving even at the lowest temperatures, comes from quantum physics and is accepted by physicists.",
@@ -332,7 +332,7 @@
    "concept": "Is there a real boundary between liquid and gas above the critical point? Scientists still argue",
    "status": "debated",
    "definition": "Above the critical point, the boiling line ends. Some scientists think a faint line continues, called the Widom line. Others see only a smooth change with no line at all.",
-   "description": "Measure a supercritical fluid as the temperature or pressure changes, and some of its properties change quickly in a narrow band, such as how easily it is squeezed and how much heat it takes to warm it. Where those changes are sharpest, the band forms a line that seems to continue the boiling line past its end. Some scientists call it the Widom line and think the fluid behaves a little like a liquid on one side and a little like a gas on the other. Others reply that a smooth change has no sides, and that such a line depends on which property is chosen. It is still being tested in careful experiments. The question is whether the difference between liquid and gas is a real difference, or only a label.",
+   "description": "Measure a supercritical fluid as the temperature or pressure changes. Some of its properties change quickly in a narrow band, such as how easily it is squeezed and how much heat it takes to warm it. Where those changes are sharpest, the band forms a line that seems to continue the boiling line past its end. Some scientists call it the Widom line and think the fluid behaves a little like a liquid on one side and a little like a gas on the other. Others reply that a smooth change has no sides, and that such a line depends on which property is chosen. It is still being tested in careful experiments. The question is whether the difference between liquid and gas is a real difference, or only a label.",
    "examples": [
     "A supercritical fluid can pour through the smallest gaps like a gas and still dissolve things like a liquid.",
     "Some physicists, such as H. Eugene Stanley's group, have reported experiments that point to a change across the line in supercritical fluids. Other groups have not found the change they expect."
@@ -466,35 +466,37 @@
   "read_aloud": true,
   "note": "A made-up story. The people and the planetarium visit are imagined. The science is real: water at room temperature boils and then freezes in a pumped-down jar, Leh's boiling point is about 88 degrees, and Mars's air pressure is about 0.6 kilopascals.",
   "text": [
-    "The planetarium in Bengaluru was cool and dim, and smelt of old carpet. Hamsa, who was ten, had come from Chennai with her class for a day about Mars. Beside her sat Zubair, who had read three books about Mars and wanted everyone to know. On her other side sat Tsering, a girl from Leh who was visiting their school for a week.",
-    "At the front, the science officer, Ms Nirmala, stood beside a glass bell jar. Under the jar sat a small steel cup of water. A tube ran from the jar to a humming pump. 'This water is at room temperature,' she said. 'About twenty-seven degrees. Nobody has heated it. Watch.'",
-    "She switched on the pump. For a minute, nothing happened. Then tiny bubbles crept up the side of the cup. Then more. Soon the water was bubbling as hard as a pan on a stove. 'It is boiling!' said Zubair.",
-    "'Wait,' said Ms Nirmala. A thin white skin spread over the water. The bubbles slowed. 'And now it is freezing.'",
-    "'It cannot do both,' said Hamsa.",
-    "'In this jar it can,' said Ms Nirmala. She went to the board and drew a map. Across the bottom she wrote temperature, and up the side she wrote pressure. 'Here is Chennai, where Hamsa lives.' She made a dot. 'The air pushes with about one hundred and one kilopascals, and water boils at one hundred degrees. Here is Leh, where the air pushes with about sixty-six. Water boils at about eighty-eight.' She made a second dot, lower and to the left. 'Join them, and you get the boiling line. Everywhere on that line, water boils.'",
-    "She tapped a dot far down the line. 'In this jar the air pushes with about three kilopascals. At twenty-seven degrees, our water is on the boiling line. So it boils.'",
-    "'But why does it freeze?' asked Hamsa.",
-    "'Boiling takes the fastest particles away as vapour, and they carry their heat with them. The pump keeps removing the vapour, so the water that is left grows colder, and colder, until it is ice.'",
-    "Zubair's hand shot up. 'On Mars, the air pushes with about six tenths of a kilopascal. A cup of water would do this in the open!'",
-    "'Very nearly,' said Ms Nirmala. 'It is close to a special spot on the map called the triple point. On Mars, water can be ice or vapour. Liquid water is almost never there, and when it is, it does not last.'",
-    "Hamsa looked at the dot for Chennai. 'My teacher told us that water boils at a hundred degrees,' she said slowly. 'Was she wrong?'",
-    "'No,' said Ms Nirmala. 'She gave you the number for one place. The number for the seashore.'",
-    "Tsering laughed, quietly. 'At home, my kettle boils at eighty-eight,' she said. 'Everybody uses a pressure cooker for dal, and nobody thinks it strange. I thought it was just a Leh thing, like the cold. I did not know the same water was sitting on a different part of a map.'",
-    "'Different part, same water,' said Ms Nirmala. 'Ice, liquid and vapour are three answers to one question, asked at three places.'",
-    "Hamsa was staring at the board. 'So a hundred was never a number about water alone,' she said. 'It was a number about water and the seashore, together.'",
-    "Ms Nirmala smiled and let the air back into the jar. The ice crackled and the bubbles stopped. She lifted the cup and passed it to the children. It was cold and wet, and small crystals still clung to the rim.",
-    "Zubair, for once, said nothing. Then he said, 'If you wanted to find where you are on the map right now, what would you have to measure?'",
-    "'Two things,' said Tsering and Hamsa together. They looked at each other and began to laugh."
+   "The planetarium in Bengaluru was cool and dim, and smelt of old carpet. Hamsa, who was ten, had come from Chennai with her class for a day about Mars. Beside her sat Zubair, who had read three books about Mars and wanted everyone to know. On her other side sat Tsering, a girl from Leh who was visiting their school for a week.",
+   "At the front, the science officer, Ms Nirmala, stood beside a glass bell jar. Under the jar sat a small steel cup of water. A tube ran from the jar to a humming pump. 'This water is at room temperature,' she said. 'About twenty-seven degrees. Nobody has heated it. Watch.'",
+   "She switched on the pump. For a minute, nothing happened. Then tiny bubbles crept up the side of the cup. Then more. Soon the water was bubbling as hard as a pan on a stove. 'It is boiling!' said Zubair.",
+   "'Wait,' said Ms Nirmala. A thin white skin spread over the water. The bubbles slowed. 'And now it is freezing.'",
+   "'It cannot do both,' said Hamsa.",
+   "'In this jar it can,' said Ms Nirmala. She went to the board and drew a map. Across the bottom she wrote temperature, and up the side she wrote pressure. 'Here is Chennai, where Hamsa lives.' She made a dot. 'The air pushes with about one hundred and one kilopascals, and water boils at one hundred degrees. Here is Leh, where the air pushes with about sixty-six. Water boils at about eighty-eight.' She made a second dot, lower and to the left. 'Join them, and you get the boiling line. Everywhere on that line, water boils.'",
+   "She tapped a dot far down the line. 'In this jar the air pushes with about three kilopascals. At twenty-seven degrees, our water is on the boiling line. So it boils.'",
+   "'But why does it freeze?' asked Hamsa.",
+   "'Boiling takes the fastest particles away as vapour, and they carry their heat with them. The pump keeps removing the vapour, so the water that is left grows colder, and colder, until it is ice.'",
+   "Zubair's hand shot up. 'On Mars, the air pushes with about six tenths of a kilopascal. A cup of water would do this in the open!'",
+   "'Very nearly,' said Ms Nirmala. 'It is close to a special spot on the map called the triple point. On Mars, water can be ice or vapour. Liquid water is almost never there, and when it is, it does not last.'",
+   "'India's own Mars Orbiter went round Mars in 2014,' she added. 'It could not land, but it studied the thin air from above, and everything it found fits the map.'",
+   "Zubair looked as if he wished he had said that himself.",
+   "Hamsa looked at the dot for Chennai. 'My teacher told us that water boils at a hundred degrees,' she said slowly. 'Was she wrong?'",
+   "'No,' said Ms Nirmala. 'She gave you the number for one place. The number for the seashore.'",
+   "Tsering laughed, quietly. 'At home, my kettle boils at eighty-eight,' she said. 'Everybody uses a pressure cooker for dal, and nobody thinks it strange. I thought it was just a Leh thing, like the cold. I did not know the same water was sitting on a different part of a map.'",
+   "'Different part, same water,' said Ms Nirmala. 'Ice, liquid and vapour are three answers to one question, asked at three places.'",
+   "Hamsa was staring at the board. 'So a hundred was never a number about water alone,' she said. 'It was a number about water and the seashore, together.'",
+   "Ms Nirmala smiled and let the air back into the jar. The ice crackled and the bubbles stopped. She lifted the cup and passed it to the children. It was cold and wet, and small crystals still clung to the rim.",
+   "Zubair, for once, said nothing. Then he said, 'If you wanted to find where you are on the map right now, what would you have to measure?'",
+   "'Two things,' said Tsering and Hamsa together. They looked at each other and began to laugh."
   ],
   "epiphany": "A boiling point belongs to the water and the air around it together. The number 100 was never water's alone. It was water's number at the seashore.",
   "ask": [
-    "If the pump ran for an hour and the jar stayed closed, what would be in the cup?",
-    "Where on the map would a puddle on Mars sit on a warm afternoon, and what would happen to it?",
-    "What would Tsering's kettle do on the top of Everest, and what would it do in a sealed pot?"
+   "If the pump ran for an hour and the jar stayed closed, what would be in the cup?",
+   "Where on the map would a puddle on Mars sit on a warm afternoon, and what would happen to it?",
+   "What would Tsering's kettle do on the top of Everest, and what would it do in a sealed pot?"
   ],
   "art": [
-    "A girl, a boy and a girl in school uniform around a table, looking at a bell jar holding a small cup of boiling and freezing water.",
-    "A chalk map on a board with two dots joined by a sloping line and the words Chennai and Leh beside them."
+   "A girl, a boy and a girl in school uniform around a table, looking at a bell jar holding a small cup of boiling and freezing water.",
+   "A chalk map on a board with two dots joined by a sloping line and the words Chennai and Leh beside them."
   ]
  },
  "how_we_found_out": {
@@ -638,7 +640,22 @@
    "The Andean chuno process and the peoples who made it."
   ],
   "flashcard_words": [
-   "phase", "phase map", "vapour", "vapour pressure", "boiling point", "melting line", "triple point", "critical point", "supercritical", "sublimation", "deposition", "kilopascal", "atmosphere", "pressure", "metastable", "superfluid"
+   "phase",
+   "phase map",
+   "vapour",
+   "vapour pressure",
+   "boiling point",
+   "melting line",
+   "triple point",
+   "critical point",
+   "supercritical",
+   "sublimation",
+   "deposition",
+   "kilopascal",
+   "atmosphere",
+   "pressure",
+   "metastable",
+   "superfluid"
   ]
  }
 }
