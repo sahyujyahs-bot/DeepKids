@@ -1,0 +1,55 @@
+{
+ "unit": "sci.animal-behaviour.animal-societies.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.7.opts",
+   "value": [
+    "Display",
+    "Territory",
+    "Reciprocity",
+    "Kin"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts",
+   "value": [
+    "Always the highest-ranking baboon",
+    "The troop followed when several baboons pulled the same way",
+    "Always the oldest female",
+    "Chance"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts",
+   "value": [
+    "Had one strong ruler",
+    "Never shared",
+    "Shared food and teased those who boasted",
+    "Had no rules"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Animals who live together settle who gives way to whom. Scientists call this a rank order, and most quarrels end with a look instead of a fight. Rank comes from age, relatives, allies and sometimes size, and in many societies it passes from mothers to daughters. Mothers, grandmothers and groups of females lead elephants, resident orcas, hyenas and bonobos. A game called hawk and dove shows why most contests are bluff. Hamilton's rule shows when helping a relative pays."
+  }
+ ]
+}

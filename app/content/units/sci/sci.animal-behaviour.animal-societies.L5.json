@@ -4,12 +4,12 @@
  "level": 5,
  "cards_mins": 15,
  "summary": {
-  "text": "Animals who live together settle who gives way to whom. Scientists call this a rank order. Rank comes from age, relatives and allies, and sometimes size. Rank often passes from mothers to daughters, and females lead elephants, resident orcas, hyenas and bonobos. A game called hawk and dove shows why most contests are bluff. Hamilton's rule shows when helping a relative pays. Helping is not only for relatives, and how animals trade help is still being studied.",
+  "text": "Animals who live together settle who gives way to whom. Scientists call this a rank order, and most quarrels end with a look instead of a fight. Rank comes from age, relatives, allies and sometimes size, and in many societies it passes from mothers to daughters. Mothers, grandmothers and groups of females lead elephants, resident orcas, hyenas and bonobos. A game called hawk and dove shows why most contests are bluff, and Hamilton's rule shows when helping a relative pays.",
   "art": "A troop of bonnet macaques on temple steps, a small young female sitting confidently on the top step with her mother and aunts behind her, and a bigger young male stepping aside."
  },
  "intro": {
   "hook": "In your class, who decides who sits where, who goes first in a line, or who gets the window seat on the bus? Is it the biggest child, the oldest, or someone else?",
-  "text": "Animals who live in groups face the same questions every day. Who eats first at a good spot? Who gets the shady branch? Who helps whom? Who leads the way to water? In this lesson you will find the patterns many animal societies use to answer these questions, and meet the mothers and grandmothers who lead some of them. You will watch birds at a place where they already feed and play a game that shows why most fights are only bluff. You will also meet a baboon troop that changed its whole way of life. Elephants, ants and wolves were met in Class 3, and bees and mole-rats in Class 4: this lesson goes further.",
+  "text": "Animals who live in groups face the same questions every day. Who eats first at a good spot? Who gets the shady branch? Who helps whom? Who leads the way to water? In this lesson you will find the patterns animal societies use to answer these questions. You will also meet mothers and grandmothers who lead some of them. You will watch birds at a place where they already feed and play a game that shows why most fights are only bluff. You will also meet a baboon troop that changed its whole way of life. Elephants, ants and wolves were met in Class 3, and bees and mole-rats in Class 4: this lesson goes further.",
   "art": "A child scattering rice on a terrace wall, with crows, mynas and pigeons arriving, some giving way to others."
  },
  "outcomes": [
@@ -1666,14 +1666,14 @@
     },
     {
      "t": "mcq",
-     "p": "Vervet monkeys answered an unrelated monkey's call for help more often if she had groomed them recently. This is called...",
+     "p": "Which pair of events shows reciprocity?",
      "opts": [
-      "Reciprocity",
-      "Display",
-      "Territory"
+      "Unrelated monkeys groom each other, then answer each other's calls",
+      "A mother feeds her own chick",
+      "A stag roars at a rival"
      ],
      "a": 0,
-     "why": "Trading help over time is reciprocity.",
+     "why": "Reciprocity is trading help over time, between animals who meet again.",
      "outcome": 7
     }
    ]
@@ -1988,9 +1988,9 @@
    "t": "mcq",
    "p": "Vervet monkeys answered an unrelated monkey's call for help more often if she had recently groomed them. What is trading help over time called?",
    "opts": [
+    "Display",
     "Territory",
     "Reciprocity",
-    "Display",
     "Kin"
    ],
    "a": 2,
@@ -2027,8 +2027,8 @@
    "t": "mcq",
    "p": "Baboon troops were tracked with GPS in Kenya. What decided where the troop went?",
    "opts": [
-    "The troop followed when several baboons pulled the same way",
     "Always the highest-ranking baboon",
+    "The troop followed when several baboons pulled the same way",
     "Always the oldest female",
     "Chance"
    ],
@@ -2040,9 +2040,9 @@
    "t": "mcq",
    "p": "Christopher Boehm found that many hunter-gatherer bands...",
    "opts": [
+    "Had one strong ruler",
     "Never shared",
     "Shared food and teased those who boasted",
-    "Had one strong ruler",
     "Had no rules"
    ],
    "a": 2,

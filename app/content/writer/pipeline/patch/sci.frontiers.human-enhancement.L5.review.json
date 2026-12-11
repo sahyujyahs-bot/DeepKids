@@ -2019,8 +2019,7 @@
      ],
      "a": 1,
      "why": "No human eye can see in the dark like that.",
-     "outcome": 0,
-     "options": null
+     "outcome": 0
     },
     {
      "t": "mcq",
@@ -2032,8 +2031,7 @@
      ],
      "a": 0,
      "why": "A vaccine prepares a healthy body, so it sits in between.",
-     "outcome": 0,
-     "options": null
+     "outcome": 0
     },
     {
      "t": "mcq",
@@ -2045,8 +2043,7 @@
      ],
      "a": 2,
      "why": "It takes over the timing when the heart's own signal fails.",
-     "outcome": 1,
-     "options": null
+     "outcome": 1
     },
     {
      "t": "mcq",
@@ -2058,8 +2055,7 @@
      ],
      "a": 1,
      "why": "He lived 43 years with 26 pacemakers.",
-     "outcome": 1,
-     "options": null
+     "outcome": 1
     },
     {
      "t": "mcq",
@@ -2071,8 +2067,7 @@
      ],
      "a": 2,
      "why": "Practice can make a slow tool fast.",
-     "outcome": 2,
-     "options": null
+     "outcome": 2
     },
     {
      "t": "mcq",
@@ -2084,8 +2079,7 @@
      ],
      "a": 0,
      "why": "She became world para archery champion in 2025.",
-     "outcome": 2,
-     "options": null
+     "outcome": 2
     },
     {
      "t": "mcq",
@@ -2097,8 +2091,7 @@
      ],
      "a": 2,
      "why": "It did the same job as memory does for Inga.",
-     "outcome": 3,
-     "options": null
+     "outcome": 3
     },
     {
      "t": "mcq",
@@ -2110,8 +2103,7 @@
      ],
      "a": 1,
      "why": "So the paper's wider ideas need more testing.",
-     "outcome": 3,
-     "options": null
+     "outcome": 3
     },
     {
      "t": "mcq",
@@ -2123,8 +2115,7 @@
      ],
      "a": 0,
      "why": "More red blood cells carry more oxygen.",
-     "outcome": 4,
-     "options": null
+     "outcome": 4
     },
     {
      "t": "mcq",
@@ -2136,8 +2127,7 @@
      ],
      "a": 1,
      "why": "Later research found a slower run-up but a different, more effective take-off.",
-     "outcome": 4,
-     "options": null
+     "outcome": 4
     },
     {
      "t": "mcq",
@@ -2149,8 +2139,7 @@
      ],
      "a": 2,
      "why": "He argues for accepting talents as gifts.",
-     "outcome": 5,
-     "options": null
+     "outcome": 5
     },
     {
      "t": "mcq",
@@ -2162,8 +2151,7 @@
      ],
      "a": 0,
      "why": "Not everyone who is different wants to be changed, and a language from birth matters.",
-     "outcome": 5,
-     "options": null
+     "outcome": 5
     },
     {
      "t": "mcq",
@@ -2175,8 +2163,7 @@
      ],
      "a": 2,
      "why": "Its makers designed it around how people really live.",
-     "outcome": 5,
-     "options": null
+     "outcome": 5
     }
    ]
   },
@@ -2404,7 +2391,7 @@
      "Sparrow, B., Liu, J. and Wegner, D. M. (2011). Google effects on memory. Science 333: 776-778.",
      "Camerer, C. F. and others (2018). Evaluating the replicability of social science experiments in Nature and Science between 2010 and 2015. Nature Human Behaviour 2: 637-644.",
      "de la Chapelle, A., Traskelin, A.-L. and Juvonen, E. (1993). Truncated erythropoietin receptor causes dominantly inherited benign human erythrocytosis. PNAS 90: 4495-4499.",
-     "World Anti-Doping Agency, decision on hypoxic tents, September 2006, and the 2004 Prohibited List removing caffeine.",
+     "World Anti-Doping Agency, 2004 Prohibited List removing caffeine.",
      "Savulescu, J., Foddy, B. and Clayton, M. (2004). Why we should allow performance enhancing drugs in sport. British Journal of Sports Medicine 38: 666-670.",
      "Sandel, M. J. (2007). The Case Against Perfection. Harvard University Press.",
      "Harris, J. (2007). Enhancing Evolution: The Ethical Case for Making Better People. Princeton University Press.",
@@ -2425,7 +2412,7 @@
    "op": "set",
    "path": "playtest",
    "value": {
-    "note": "Written in a Duet session and reviewed on 11 Dec 2026. Checked against sources: 41 claims (33 fine, 3 corrected: Mantyranta's red blood cells, Rehm's study date and findings, and which test the 2018 repeat covered; 3 softened: the second pacemaker's life, the 2006 tent statement, the Harbisson committee's reasons; 2 removed: the 3 to 4 centimetre claim and the 2006 statement). Added cards on cochlear implants, the Jaipur Foot and the social model of disability. Not yet tried at home.",
+    "note": "Written in a Duet session and reviewed on 11 Dec 2026. Checked against sources: 40 claims (33 fine; 3 corrected: Mantyranta's red blood cells, Rehm's study date and findings, and which test the 2018 repeat covered; 2 softened: the second pacemaker's working life and the Harbisson committee's reasons; 2 removed: the 3 to 4 centimetre blade claim and the 2006 tent statement). Added cards on cochlear implants, the Jaipur Foot and the social model of disability. Not yet tried at home.",
     "main_investigation": "e1",
     "verify": [
      "Pea Race: check that 20 peas take between 20 and 90 seconds with each tool, so the times are easy to compare.",

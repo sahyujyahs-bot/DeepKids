@@ -1,0 +1,26 @@
+{
+ "unit": "sci.animal-behaviour.animal-societies.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Animals who live together settle who gives way to whom. Scientists call this a rank order, and most quarrels end with a look instead of a fight. Rank comes from age, relatives, allies and sometimes size, and in many societies it passes from mothers to daughters. Mothers, grandmothers and groups of females lead elephants, resident orcas, hyenas and bonobos. A game called hawk and dove shows why most contests are bluff, and Hamilton's rule shows when helping a relative pays."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.16",
+   "value": {
+    "t": "mcq",
+    "p": "Which pair of events shows reciprocity?",
+    "opts": [
+     "Two unrelated monkeys groom each other, and later each answers the other's call for help",
+     "A mother feeds her own chick",
+     "A stag roars at a rival"
+    ],
+    "a": 0,
+    "why": "Reciprocity is trading help over time, between animals who meet again.",
+    "outcome": 7
+   }
+  }
+ ]
+}

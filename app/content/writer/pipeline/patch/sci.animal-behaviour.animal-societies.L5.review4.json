@@ -1,0 +1,15 @@
+{
+ "unit": "sci.animal-behaviour.animal-societies.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Animals who live together settle who gives way to whom. Scientists call this a rank order, and most quarrels end with a look instead of a fight. Rank comes from age, relatives, allies and sometimes size, and in many societies it passes from mothers to daughters. Mothers, grandmothers and groups of females lead elephants, resident orcas, hyenas and bonobos. A game called hawk and dove shows why most contests are bluff, Hamilton's rule shows when helping a relative pays, and trading help with non-relatives is still being studied."
+  },
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "Animals who live in groups face the same questions every day. Who eats first at a good spot? Who gets the shady branch? Who helps whom? Who leads the way to water? In this lesson you will find the patterns animal societies use to answer these questions. You will also meet mothers and grandmothers who lead some of them. You will watch birds at a place where they already feed and play a game that shows why most fights are only bluff. You will also meet a baboon troop that changed its whole way of life. Elephants, ants and wolves were met in Class 3, and bees and mole-rats in Class 4: this lesson goes further."
+  }
+ ]
+}
