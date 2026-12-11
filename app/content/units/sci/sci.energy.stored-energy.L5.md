@@ -100,7 +100,7 @@ A spring that pulls back with 100 newtons for each metre of stretch has a stiffn
 - e.g. A stiffer spring of 200 newtons per metre stretched by 0.1 metre stores 1 joule, twice the energy of the softer spring for the same stretch.
 - e.g. The rule holds only up to a limit. A spring pulled too far stays stretched or breaks, and its force no longer grows in step.
 - e.g. A stretched rubber band stores energy differently, as the lesson on engines and fridges shows by its heating, so the rule does not suit it well.
-- **Robert Hooke, in England, in 1676 and 1678:** Hooke published the rule that a spring stretches in proportion to the force. He first hid it as a puzzle of letters in 1676, and gave the plain Latin two years later: as the stretch, so the force. He kept it secret at first so that he could claim it as his own.
+- **Robert Hooke, in England, in 1676 and 1678:** Hooke published the rule that a spring stretches in proportion to the force. He first hid it as a puzzle of letters in 1676, and gave the plain Latin two years later: as the stretch, so the force. He kept it secret at first, most likely to protect his claim to it.
 ### A spring stores energy because pulling its atoms apart works against the electric forces that hold them, and living springs use the same forces · *defined*
 **Definition:** Atoms in a solid sit at fixed spacings, held by electric forces between their charges. Stretching or squeezing the spacings stores energy, and letting go returns it.
 

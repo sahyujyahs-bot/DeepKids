@@ -147,7 +147,7 @@
    "description": "Newcomen's steam pump of 1712 turned about 1 per cent of the coal's heat into work. Watt's engines of the late 1700s turned about 2 to 4 per cent. A steam locomotive turned about 6 to 8 per cent. A petrol car turns about 25 to 30 per cent on the road, and a diesel truck about 35 to 40. The largest ship's diesel reaches about 50 per cent. A modern coal power station gives about 35 to 45 per cent. A power station that burns gas in a turbine and then uses the hot exhaust to make steam for a second engine reaches about 55 to 60 per cent. Each step used a hotter hot side, a colder cold side or fewer gaps and leaks.",
    "examples": [
     "The Fairy Queen, built in Leeds in 1855, is still run for tourists from Delhi. A steam locomotive like it turned only about 6 to 8 per cent of the coal's heat into work.",
-    "The Nilgiri Mountain Railway, opened in 1899, climbs by rack and pinion with Swiss-designed steam locomotives, and is a World Heritage railway.",
+    "The Nilgiri Mountain Railway, opened in stages from 1899 to 1908, climbs by rack and pinion with Swiss-designed steam locomotives, and is a World Heritage railway.",
     "A fuel-cell car turns the fuel's chemical store into electricity without heat, so Carnot's limit does not apply to it, though it has limits of its own."
    ],
    "perspectives": [],
@@ -172,7 +172,7 @@
     },
     {
      "who": "Bertha Benz, in Germany, in 1888",
-     "explanation": "Bertha Benz was a partner in her husband's work and had paid for part of it. She made the first long road journey in a motor car and found two faults to correct on the way. She asked a shoemaker to add leather to the brake blocks, which is one of the first brake linings."
+     "explanation": "Bertha Benz was a partner in her husband's work and had paid for part of it. She made the first long road journey in a motor car and found two faults to correct on the way. A shoemaker on the way added leather to the brake blocks, which is one of the first brake linings."
     }
    ],
    "art": "Three small drawings: a Stirling engine with a hot end and a cold end, a four-stroke cylinder with the four strokes, and a car with a woman at the wheel on a country road.",
@@ -269,7 +269,7 @@
    "concept": "An air conditioner's score rises as the gap shrinks: each degree warmer on the dial saves about 6 per cent, and India's star label scores it",
    "status": "defined",
    "definition": "An air conditioner is a heat pump that moves heat from a room to the outside air. The smaller the gap between the room and the outside, the less electricity each unit of heat costs.",
-   "description": "Take an outside temperature of 38 degrees Celsius. A room cooled to 24 degrees, which is 297 kelvin, has a gap of 14. The best score is 297 divided by 14, which is about 21. A room cooled to 26 degrees, which is 299 kelvin, has a gap of 12, and the best score is about 25. That is a rise of about 17 per cent for two degrees. In real machines, each degree warmer on the dial saves about 6 per cent of the electricity. India's Bureau of Energy Efficiency labels air conditioners with stars, using a number called the seasonal efficiency ratio. In 2020, India's Ministry of Power advised a default setting of 24 degrees. A ceiling fan on top lets people feel cooler at a higher dial setting.",
+   "description": "Take an outside temperature of 38 degrees Celsius. A room cooled to 24 degrees, which is 297 kelvin, has a gap of 14. The best score is 297 divided by 14, which is about 21. A room cooled to 26 degrees, which is 299 kelvin, has a gap of 12, and the best score is about 25. That is a rise of about 17 per cent for two degrees. In real machines, each degree warmer on the dial saves about 6 per cent of the electricity. India's Bureau of Energy Efficiency labels air conditioners with stars, using a number called the seasonal efficiency ratio. From 1 January 2020, star-labelled room air conditioners in India must come with a default setting of 24 degrees. A ceiling fan on top lets people feel cooler at a higher dial setting.",
    "examples": [
     "A room kept at 22 degrees on a day of 38 has a gap of 16 and a best score of 295 over 16, about 18.",
     "An air conditioner's outdoor unit blows out warm air, which is the heat from the room plus the work the electricity did.",
@@ -572,17 +572,14 @@
   ]
  },
  "playtest": {
-  "note": "All sums were checked by calculation. No home test has been run by a family yet. The Ice-Water Engine uses only ice water, room-temperature water and the heat of hands. A balloon pre-stretched by being blown up once is needed, and a bottle that floats must be held down with a plate or a heavy weight. Never seal the bottle and warm it. The balloon is the safety valve. Hot water, flames and mains electricity are never used. Hot springs, power stations and fridge coils are described and never to be touched. Review and fact check 11 Dec 2026: answer keys rechecked by hand and by program, quiz positions respread by hand, numbers recomputed; claims that could not be confirmed were softened or removed.",
+  "note": "All sums were checked by calculation. No home test has been run by a family yet. The Ice-Water Engine uses only ice water, room-temperature water and the heat of hands. A balloon pre-stretched by being blown up once is needed, and a bottle that floats must be held down with a plate or a heavy weight. Never seal the bottle and warm it. The balloon is the safety valve. Hot water, flames and mains electricity are never used. Hot springs, power stations and fridge coils are described and never to be touched. Review and fact check 11 Dec 2026: answer keys rechecked by hand and by program, quiz positions respread by hand, numbers recomputed; claims that could not be confirmed were softened or removed. Second fact check (11 Dec 2026): 12 confirmed, 0 corrected, 3 softened, 5 left.",
   "main_investigation": "The Ice-Water Engine: a 500-millilitre plastic bottle with its cap off has a balloon, already stretched by being blown up once and let down, stretched over its neck. It stands in a deep bowl of ice and water for 1, 3 and 5 minutes, held down so it stays upright. The balloon should sag or be pulled inwards as the air cools. The bottle is then lifted out and set on the table, or held in both hands, and the balloon should rise over the next minute. A light card carrying one or two coins on the balloon's top shows the lift, which is measured against a ruler. The child records the lift for each wait, works out the lift for each minute, and compares a bath of room-temperature water with the ice bath, which should lift nothing. If a bottle has a stiff neck or a balloon that will not lift, measure the string around the balloon instead and use the same reasoning. In a cool room, use the heat of both hands as the warm side.",
   "verify": [
    "Home trial of the Ice-Water Engine: the lift of 5 to 15 millimetres, and the 63, 95 and 99 per cent cooling model, which is a design and not a measurement.",
-   "Share figures for Newcomen, Watt, locomotives and ships (about values).",
-   "Bertha Benz details: distance about 100 kilometres, chemist's shop, hatpin, garter, shoemaker's leather.",
-   "Fairy Queen use today and Nilgiri Mountain Railway details.",
-   "Claude's plant output of about 22 kilowatts, and NIOT plants on Kavaratti and other Lakshadweep islands.",
-   "The 2020 default air-conditioner setting of 24 degrees and the Bureau of Energy Efficiency label details.",
-   "Einstein and Szilard fridge story, and James Harrison's dates.",
-   "Wording of Bhagavad Gita 3.14 to 3.16, Ecclesiastes 1:7 and Tao Te Ching 77."
+   "Share figures for Newcomen, Watt, locomotives and ships (about values): not re-sourced.",
+   "Sipat supercritical units and NIOT plants on Kavaratti and other Lakshadweep islands: Kavaratti not re-fetched; kept as 'such as'.",
+   "Einstein and Szilard patent year (1930), Harrison's dates (1851 machine, 1855 patent), von Platen and Munters 1922, Peltier 1834: standard history, not re-fetched.",
+   "Wording of Bhagavad Gita 3.14 to 3.16, Ecclesiastes 1:7 and Tao Te Ching 77: needs a reader of the text."
   ],
   "flashcard_words": [
    "engine",

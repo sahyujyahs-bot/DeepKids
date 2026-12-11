@@ -1,0 +1,23 @@
+{
+ "unit": "sci.magnets.electricity-from-magnets.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Faraday's exact dates (iron ring August 1831, magnet and coil October 1831, copper disc 28 October 1831) and Henry's 1830 work published after Faraday: 'Faraday first to publish' confirmed; Henry's year of first observation and publication date not confirmed in sources read.",
+    "Einstein's 1905 opening; Noether 1918 and the Hilbert remark (paraphrase): standard history, not fetched.",
+    "Roughly three-quarters of India's electricity from coal: CEA figures were not read directly this pass; steam plants about 35 per cent efficient, large generators about 98 per cent, hydro above 90 per cent are standard values.",
+    "Lines at 400,000 and 765,000 volts in India: 765 kV Raichur-Sholapur confirmed; 400 kV standard.",
+    "Tattvartha Sutra 5.21, Tao Te Ching 42 and Bhagavad Gita chapter 3: paraphrase, no quoted wording: needs a reader of the text.",
+    "Transcranial magnetic stimulation described only in general terms",
+    "Home trial still needed: coast times in the Push-Back Test, whether the LED glows or only flashes, and whether motor B turns in the two-motor test"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. The investigation has been planned on paper and has not been tried. It uses no battery and no mains. A toy motor spun by hand with its terminals joined is not a short circuit of a battery, so it is safe. Do not use a motor from any mains appliance, a power bank or a battery. Keep weak magnets away from phones, cards, hearing aids and pacemakers. No neodymium magnets for children. The falling-magnet demonstration in a copper pipe is mentioned only as a school demonstration with strong magnets, and the lesson says it is not for children. The lesson never asks anyone to touch a mains wire, a socket or a fan that is on. The induction cooktop is mentioned only for adults to use. Fact check 11 Dec 2026: 15 items. Confirmed by sources: Shivanasamudra station of 1902 with a line of about 140 km to the Kolar Gold Fields (Kolar Gold Fields page, a centenary report in The Hindu); Raigarh to Pugalur plus or minus 800 kV link of about 1,800 km (Hitachi Energy, Ministry of Power); Joseph Henry taught at the Albany Academy (American Physical Society). Corrected: Henry's school was not a school for girls; Jane Marcet is described as a writer of science books; 'India's longest' direct-current line softened to 'one of the longest'; game rules fixed so the grid can only collapse at the end of a round (simulation: about 67 per cent wins with 2 players, 90 per cent with 3, 97 per cent with 4). Remaining items rest on standard references and are listed for a person to check. Second fact check (11 Dec 2026): 9 confirmed, 0 corrected, 0 softened, 7 left."
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "unit": "sci.energy.engines-and-fridges.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.1.explanation",
+   "value": "Bertha Benz was a partner in her husband's work and had paid for part of it. She made the first long road journey in a motor car and found two faults to correct on the way. A shoemaker on the way added leather to the brake blocks, which is one of the first brake linings."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.1",
+   "value": "The Nilgiri Mountain Railway, opened in stages from 1899 to 1908, climbs by rack and pinion with Swiss-designed steam locomotives, and is a World Heritage railway."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Take an outside temperature of 38 degrees Celsius. A room cooled to 24 degrees, which is 297 kelvin, has a gap of 14. The best score is 297 divided by 14, which is about 21. A room cooled to 26 degrees, which is 299 kelvin, has a gap of 12, and the best score is about 25. That is a rise of about 17 per cent for two degrees. In real machines, each degree warmer on the dial saves about 6 per cent of the electricity. India's Bureau of Energy Efficiency labels air conditioners with stars, using a number called the seasonal efficiency ratio. From 1 January 2020, star-labelled room air conditioners in India must come with a default setting of 24 degrees. A ceiling fan on top lets people feel cooler at a higher dial setting."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trial of the Ice-Water Engine: the lift of 5 to 15 millimetres, and the 63, 95 and 99 per cent cooling model, which is a design and not a measurement.",
+    "Share figures for Newcomen, Watt, locomotives and ships (about values): not re-sourced.",
+    "Sipat supercritical units and NIOT plants on Kavaratti and other Lakshadweep islands: Kavaratti not re-fetched; kept as 'such as'.",
+    "Einstein and Szilard patent year (1930), Harrison's dates (1851 machine, 1855 patent), von Platen and Munters 1922, Peltier 1834: standard history, not re-fetched.",
+    "Wording of Bhagavad Gita 3.14 to 3.16, Ecclesiastes 1:7 and Tao Te Ching 77: needs a reader of the text."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "All sums were checked by calculation. No home test has been run by a family yet. The Ice-Water Engine uses only ice water, room-temperature water and the heat of hands. A balloon pre-stretched by being blown up once is needed, and a bottle that floats must be held down with a plate or a heavy weight. Never seal the bottle and warm it. The balloon is the safety valve. Hot water, flames and mains electricity are never used. Hot springs, power stations and fridge coils are described and never to be touched. Review and fact check 11 Dec 2026: answer keys rechecked by hand and by program, quiz positions respread by hand, numbers recomputed; claims that could not be confirmed were softened or removed. Second fact check (11 Dec 2026): 12 confirmed, 0 corrected, 3 softened, 5 left."
+  }
+ ]
+}

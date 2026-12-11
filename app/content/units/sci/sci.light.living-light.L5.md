@@ -710,7 +710,7 @@ Follow the Light (sci.light.L5): Topic-level song
 - Oliveira and others, 'Circadian control sheds light on fungal bioluminescence', Current Biology, 2015
 - Kotlobay and others, 'Genetically encodable bioluminescent system from fungi', PNAS, 2018
 - Miller and others, 'Honing in on bioluminescent milky seas from space', Scientific Reports, 2021
-- Rees and others, 'The origin of marine bioluminescence: turning oxygen defence mechanisms into deep-sea communication tools', Journal of Experimental Biology, 1998
+- Rees and others, 'The origins of marine bioluminescence: turning oxygen defence mechanisms into deep-sea communication tools', Journal of Experimental Biology, 1998
 - Haddock, Moline and Case, 'Bioluminescence in the sea', Annual Review of Marine Science, 2010
 - Radium Girls accounts: Kate Moore, 'The Radium Girls', 2016, and United States court records of 1927 and 1928
 - Central Marine Fisheries Research Institute, Kochi, pages on plankton and sea sparkle
