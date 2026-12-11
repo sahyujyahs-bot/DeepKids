@@ -51,7 +51,7 @@
 ### Plates move about as fast as a fingernail grows, and over millions of years that is very far · *defined*
 **Definition:** Plate motion is measured in centimetres a year. Over millions of years a few centimetres a year add up to thousands of kilometres.
 
-Satellite navigation receivers fixed to the ground show that India moves north-east by about 5 centimetres every year. A fingernail grows about 3 to 4 centimetres in a year, so the plate moves about as fast as a nail. Your body does not notice it. But the time is very long. In 1,000 years the plate moves 50 metres. In a million years it moves 50 kilometres. In 50 million years it moves 2,500 kilometres. This is the sum: 5 centimetres times 50 million years. It is about the distance from Chennai to the Himalaya, and then some. Slow things, added up for long enough, can move a whole land.
+Satellite navigation receivers fixed to the ground show that India moves north-east by about 4 to 5 centimetres every year. A fingernail grows about 3 to 4 centimetres in a year, so the plate moves about as fast as a nail. Your body does not notice it. But the time is very long. In 1,000 years the plate moves 50 metres. In a million years it moves 50 kilometres. In 50 million years it moves 2,500 kilometres. This is the sum: 5 centimetres times 50 million years. That is more than the distance from Chennai to the Himalaya, which is about 1,900 kilometres in a straight line. Slow things, added up for long enough, can move a whole land.
 - e.g. In your own life of about 80 years, India moves about 4 metres.
 - e.g. Different plates move at different speeds, from about 1 centimetre a year to about 10.
 - e.g. Satellite measurements began in the 1980s CE, and they match what rocks say about the past.
@@ -72,12 +72,12 @@ Down the middle of the Atlantic Ocean runs a ridge of undersea mountains, about 
 - e.g. The Red Sea began as a rift, and is slowly widening.
 - e.g. Parts of the ridge have been explored by small submarines, and seen to be hot springs with strange animals around them.
 ### The ocean floor is young, which shows that it is made and destroyed · *defined*
-**Definition:** The rocks of the sea floor are nowhere older than about 200 million years, while the oldest rocks on land are billions of years old.
+**Definition:** The rocks of the open sea floor are almost nowhere older than about 200 million years. The oldest rocks on land are billions of years old.
 
 Scientists have drilled and dated the sea floor all over the world. The youngest rock is at the ridges, just made. The farther from the ridge, the older the rock, up to roughly 180 to 200 million years. Almost no sea floor is older. Yet some rocks on land are 4,000 million years old. If the sea floor had always been there, it would be as old as the Earth. It is not. This means that new floor is made at the ridges and old floor is destroyed somewhere. The ocean floor is like a conveyor belt that carries rock from where it is made to where it goes back into the Earth. The land, being lighter, stays on top.
 - e.g. A map of sea-floor ages looks like a coloured ribbon along each ridge.
 - e.g. If a rock is 200 million years old, it could have been carried more than 5,000 kilometres from the ridge.
-- e.g. The oldest sea floor lies in the western Pacific and the eastern Mediterranean.
+- e.g. The oldest open-ocean sea floor lies in the western Pacific.
 ### Magnetic stripes on the sea floor are a tape recording of the spreading · *defined*
 **Definition:** Rocks that cool from lava hold a record of the Earth's magnetic direction at that time. The Earth's field flips every so often, so the sea floor has stripes of alternating direction.
 
@@ -182,7 +182,7 @@ The oldest rocks and tiny crystals of zircon are over 4,000 million years old. S
 ### Did India carry living beings across the ocean, like a boat? · *debated*
 **Definition:** The 'out of India' idea says some groups of animals and plants began on the Indian plate while it was an island. They spread to Asia after it collided.
 
-For tens of millions of years India was an island continent. Living beings on it changed in their own way. When India met Asia, some could spread into Asia, and some Asian beings could spread into India. The purple frog of the Western Ghats, found by S. D. Biju and Franky Bossuyt in 2003 CE, is the one surviving member of an old family. Their closest relatives live today in the Seychelles islands, once a part of India's land. The idea is that the family was carried north on the Indian plate, and survived. Some scientists use this to explain other groups, and call India a 'biotic ferry'. Others find that some groups reached India much later and by other routes.
+For tens of millions of years India was an island continent. Living beings on it changed in their own way. When India met Asia, some could spread into Asia, and some Asian beings could spread into India. The purple frog of the Western Ghats, described to science by S. D. Biju and Franky Bossuyt in 2003 CE, is the one surviving member of an old family. Their closest relatives live today in the Seychelles islands, once a part of India's land. The idea is that the family was carried north on the Indian plate, and survived. Some scientists use this to explain other groups, and call India a 'biotic ferry'. Others find that some groups reached India much later and by other routes.
 - e.g. The purple frog lives underground most of the year, and comes up only in the monsoon.
 - e.g. Some groups of freshwater fish, frogs and snails are studied this way.
 - e.g. Research of K. Praveen Karanth and others on Indian lizards, frogs and plants has tested the idea.
@@ -246,7 +246,7 @@ The plates show that the ground of every country is one connected shell, and not
 - *deep:* The sea floor is made and destroyed all the time, yet the Atlantic looks just as it did for people long ago. Is the Atlantic a thing or a happening? (hint: Think of a river, a flame and a whirlpool in a bath, and ask what stays the same.)
 - *big:* India was an island continent for a very long stretch. Does a place have one history, or a different history in each age? (hint: Think of where the rocks under your home were at different times.)
 - *big:* Wegener was right about moving continents and wrong about how. Is it fair to say he was right? (hint: Separate the evidence he gave from the cause he guessed, and ask which matters more.)
-- *big:* Some old people of the Himalaya call the spiral fossil stones sacred, and geologists call them sea animals from 150 million years ago. Must one of them be wrong? (hint: Ask what question each is answering.)
+- *big:* Many Hindus honour spiral stones called shaligram, found in a Himalayan river, as sacred. Geologists call them ammonites, sea animals from about 150 million years ago. Must one of them be wrong? (hint: Ask what question each is answering.)
 - *big:* The Earth is the only world we know with moving plates, and the only one we know with life. Are the two connected, or is that a coincidence? (hint: Think of what plates do with water, carbon and heat.)
 - *deep:* If the continents are going to gather again in 200 million years, who will be there to look, and how would they know? (hint: Think of what rocks and fossils will say to a future observer.)
 
@@ -319,7 +319,7 @@ Dolma took the dough strip home in a cloth. She pushed the ends towards each oth
 - **record:** After each run, draw the strip from the side with its layers. Write the thickness in the middle in millimetres and the length of the strip. Compare with the thickness you would get if the dough spread out evenly: about 12 millimetres after the push, and about 9 millimetres after the pull.
 - **results table:** Run | Pushed or pulled | Thickness in the middle (mm) | What the layers did | Strip length after (cm)
 - **s1 (10 min)**  
-  *Parent does:* Mix three lots of dough. Use 130 grams of atta and about 65 millilitres of water for each. Keep one plain. Add the turmeric to the second. Use beetroot juice in place of water in the third. Rest each lot under a cloth for 10 minutes.  
+  *Parent does:* Mix three lots of dough. Use 130 grams of atta and about 65 millilitres of water for each. Keep one plain. Add the turmeric to the second. Use beetroot juice in place of water in the third, topped up with a little water to make 65 millilitres. Rest each lot under a cloth for 10 minutes.  
   *Parent says:* We will make a small copy of how the Earth's rock behaves when it is pushed or pulled. Why do you think we use three colours?  
   *Child mode:* Make three lots of dough, in three colours. Let them rest.
   - Note: Each lot makes 200 grams of dough or so. The colours are to show the layers when you look from the side. If the dough sticks, dust it with a little dry flour. If it tears too easily, add a few drops of water and rest it again. The colouring can stain, so use a board.
@@ -340,25 +340,25 @@ Dolma took the dough strip home in a cloth. She pushed the ends towards each oth
   *Parent says:* Push slowly. What do the layers do? How thick is the middle now? Is the strip longer or shorter?  
   *Child mode:* Push a strip 5 centimetres towards the book. Measure and draw. Do it 3 times.
   - Ask: What happened to the layers? (good: They bent and folded into a ridge.; The pink layer from the bottom was lifted up in the fold.)
-  - Note: The strip should buckle into a ridge, much taller than 12 millimetres, perhaps 20 to 30 millimetres. If the strip slides instead, press the end of it more firmly against the book and dust the board with a little flour.
+  - Note: The strip should buckle into a ridge. Our estimate, not a measured result, is a ridge of perhaps 15 to 30 millimetres, taller than the 12 millimetres of an even spread. If the strip slides instead, press the end of it more firmly against the book and dust the board with a little flour.
 - **s5 (7 min)**  
   *Parent does:* Pull test. Press each end of a fresh strip firmly on to a card square. Pull the two cards 5 centimetres apart, slowly, in about 10 seconds. Measure the thinnest place and the length. Draw the layers. Do this with 3 strips.  
   *Parent says:* Pull slowly. What do the layers do? Where is the strip thinnest? Does it split?  
   *Child mode:* Pull a strip 5 centimetres. Measure the thinnest place. Do it 3 times.
   - Ask: What happened to the strip? (good: It got thinner in one place, like a neck.; The layers were stretched thin, and the strip may have split.)
-  - Note: The strip should thin into a neck, with the thinnest place perhaps 3 to 6 millimetres, which is thinner than 9 millimetres. It may split. A strip that is too dry splits too early, and one too wet sags. If the ends slip off the cards, press harder or use a little water.
+  - Note: The strip should thin into a neck. Our estimate, not a measured result, is a thinnest place of perhaps 3 to 7 millimetres, thinner than the 9 millimetres of an even spread. Your dough may differ. It may split. A strip that is too dry splits too early, and one too wet sags. If the ends slip off the cards, press harder or use a little water.
 - **s6 (4 min)**  
   *Parent does:* Fill in the table. Compare your thickness with what an even spread would give: 12 millimetres for the pushed strip and 9 for the pulled strip. Ask your child to write what they thought, what they saw and why.  
   *Parent says:* Nothing was added or taken away. Why did the same dough make a ridge when pushed and a thin neck when pulled?  
   *Child mode:* Write what you thought, what you saw and why.
-  - Note: The finding is that the direction of the force decided the shape. Dough is only a model: real rock folds because it is hot and under great pressure, over millions of years. It cannot show the heat or the time. A strip that did not fold is still worth a talk about why.
+  - Note: The finding is that the direction of the force decided the shape. Dough is only a model: real rock folds because it is hot and under great pressure, over millions of years. It cannot show the heat or the time. A strip that did not fold is still worth a talk about why. If the dough keeps sticking, or a child should not handle wheat, use soft modelling clay in three colours.
   - Think: Real rock is hot and under great pressure when it folds. What would you add to make a better model?
 
 ## Activities
 ### a1 · A sea-floor tape recorder: make magnetic stripes with paper strips (25 min)
 - **record:** Draw the card from above after each pull, with the stripes on the left and the right. Write which side shows the oldest stripes and which shows the newest.
 - **a1s1 (10 min) · grown-up needed**  
-  *Parent does:* Draw the same stripes on both strips, starting 5 centimetres from the end you will hold. Make the stripes 1 centimetre black, 2 white, 1 black, 3 white, 2 black and 1 white. A grown-up cuts a slit 5 centimetres long in the middle of the card.  
+  *Parent does:* Draw the same stripes on both strips, starting 5 centimetres from the end you will pull. Make the stripes 1 centimetre black, 2 white, 1 black, 3 white, 2 black and 1 white. A grown-up cuts a slit 5 centimetres long in the middle of the card.  
   *Parent says:* Black stripes are rock that cooled while the Earth's magnetic field pointed one way. White stripes cooled while it pointed the other way. Why must both strips have the same stripes?  
   *Child mode:* Draw the same stripes on both strips. Check they match.
   - Note: A grown-up cuts the slit with scissors. The stripes should be drawn clearly, so they show when the strip emerges. The black and white stripes stand for rock that records one direction of the Earth's magnetic field or the other.
@@ -383,9 +383,9 @@ Dolma took the dough strip home in a cloth. She pushed the ends towards each oth
   - Note: 5 centimetres times 1,000,000 years is 5,000,000 centimetres, which is 50 kilometres. So 1 million years is half a centimetre on the strip. This is a model of the speed, and real plates move at different speeds.
 - **a2s2 (8 min)**  
   *Parent does:* Work out the distance for 10, 20, 30, 40 and 50 million years. Mark each on the strip with the number of million years. Lay the strip on a map. Find where the 50 million year mark ends.  
-  *Parent says:* At the 50 million year mark, how far has India gone? Is it about the distance from Chennai to the Himalaya?  
+  *Parent says:* At the 50 million year mark, how far has India gone? Is it more than the distance from Chennai to the Himalaya, about 1,900 kilometres?  
   *Child mode:* Mark 10, 20, 30, 40 and 50 million years on the strip. Lay it on the map.
-  - Ask: How far is 50 million years on the strip? (good: 25 centimetres, which stands for 2,500 kilometres.; About the distance from Chennai to the Himalaya, and a little more.)
+  - Ask: How far is 50 million years on the strip? (good: 25 centimetres, which stands for 2,500 kilometres.; Farther than Chennai is from the Himalaya.)
 - **a2s3 (6 min)**  
   *Parent does:* Work out how far India has moved while you have been alive. Multiply your age in years by 5 centimetres. Compare it with something you can show with your arms. Then ask what would change if the plate moved twice as fast.  
   *Parent says:* In your life, how far has the ground under India moved? Could you feel it? What does that tell you about slow things?  
@@ -444,7 +444,7 @@ Dolma took the dough strip home in a cloth. She pushed the ends towards each oth
   *Parent does:* Now try a creative idea. Make a zigzag of straws that can straighten or fold as the board slips. Or fix the pipe to the boards only at points far from the gap. Or make a design of your own. Slide the board and blow through the pipe.  
   *Parent says:* What if the pipe were made to bend where the ground moves? How could you make it zigzag?  
   *Child mode:* Try a zigzag. Slide and blow. Does it still work?
-  - Note: Some real pipelines are laid in a zigzag on slides, so that a fault can move without breaking them. This is a design idea, and a model only. Real pipelines are tested with much more care.
+  - Note: Some real pipelines are laid in a zigzag on slides, so that a fault can move without breaking them. The Trans-Alaska pipeline crosses the Denali Fault this way. This is a design idea, and a model only. Real pipelines are tested with much more care.
 - **ch1s4 (3 min)**  
   *Parent does:* Pick your best design. Write why it worked, and what could still make it fail, such as a slip of 10 centimetres. Then invent one more idea.  
   *Parent says:* Which design would you trust, and why? What if the slip were bigger?  
@@ -489,7 +489,7 @@ Dolma took the dough strip home in a cloth. She pushed the ends towards each oth
 15. (write) A friend says that a few centimetres a year is too slow to matter. Answer with a sum.  
    **Answer:** A good answer multiplies the speed by a long time, for example 5 centimetres times 50 million years is 2,500 kilometres. Small steps add up.. *Why:* A sum shows that a slow speed carries a land far if it lasts a long time.
 ### Evidence from rocks and waves (stretch) (stretch, 15 questions)
-1. (mcq) Sea floor is nowhere older than about 200 million years, yet some land rock is billions of years old. Why?  
+1. (mcq) Open-ocean floor is almost nowhere older than 200 million years, yet some land rock is billions of years old. Why?  
    Options: The oceans were made last / The sea floor is made and destroyed / Land rock is younger / The Earth is only 200 million years old  
    **Answer:** The sea floor is made and destroyed. *Why:* If the sea floor had always been there, it would be as old as the Earth. It is made at ridges and destroyed at trenches.
 2. (count) A gap opens at 4 centimetres each year. How many kilometres wide is it after 50 million years?  
@@ -579,33 +579,33 @@ Dolma took the dough strip home in a cloth. She pushed the ends towards each oth
    Options: They move much faster than we measure / Small steps add up over millions of years / Mountains grow in one big jump / Only earthquakes build mountains  
    **Answer:** Small steps add up over millions of years. *Why:* A few centimetres a year is tiny, but over 50 million years it is thousands of kilometres.
 5. (mcq) Sea-floor rock is youngest at a ridge and older farther away. What does this show?  
-   Options: The sea floor is as old as the Earth / The ridge is sinking into the Earth / New floor is made at the ridge and carried away / Old floor is made at the ridge  
+   Options: New floor is made at the ridge and carried away / The ridge is sinking into the Earth / The sea floor is as old as the Earth / Old floor is made at the ridge  
    **Answer:** New floor is made at the ridge and carried away. *Why:* Rock gets older with distance because it formed at the ridge and was carried away from it.
 6. (mcq) Why are magnetic stripes on the sea floor mirror images on each side of a ridge?  
-   Options: New rock forms in the middle and moves out both ways / The Earth's magnet changes at every ridge / Ships made the same stripes / Both sides were made at different times  
+   Options: Ships made the same stripes / The Earth's magnet changes at every ridge / New rock forms in the middle and moves out both ways / Both sides were made at different times  
    **Answer:** New rock forms in the middle and moves out both ways. *Why:* Rock that cools at the ridge records the magnetic field and then moves out in both directions, so each side holds the same record.
 7. (mcq) Cold, heavy sea floor meets another plate. What happens?  
-   Options: It rises into a ridge / It melts at once on the surface / It stops and nothing happens / It bends down and sinks, making a trench  
+   Options: It rises into a ridge / It bends down and sinks, making a trench / It stops and nothing happens / It melts at once on the surface  
    **Answer:** It bends down and sinks, making a trench. *Why:* Old sea floor is dense, so it slides under the other plate and bends down. The bend makes a deep trench.
 8. (mcq) Two continents collide and neither sinks. Why?  
-   Options: Continents are made of iron / Continental rock is too light and thick to sink easily / Continents are always fixed / The sea floor holds them up  
+   Options: Continents are made of iron / The sea floor holds them up / Continents are always fixed / Continental rock is too light and thick to sink easily  
    **Answer:** Continental rock is too light and thick to sink easily. *Why:* Sea floor sinks because it is dense. Continents are lighter, so they crumple and fold into mountains.
 9. (mcq) A fossil of a freshwater reptile is found in both Brazil and South Africa. What is the best explanation?  
-   Options: The reptile swam across the sea / A storm carried it across / The two lands were once joined / The reptile lived on the Moon  
+   Options: The two lands were once joined / A storm carried it across / The reptile swam across the sea / The reptile lived on the Moon  
    **Answer:** The two lands were once joined. *Why:* A freshwater animal could not cross the salt sea. Matching fossils on both sides suggest the lands were once joined.
 10. (mcq) What does the magnetic direction frozen in an old Indian rock tell us?  
-   Options: The latitude where the rock cooled / The exact date it was made / How far east or west it moved / The depth of the sea above it  
+   Options: The exact date it was made / The latitude where the rock cooled / How far east or west it moved / The depth of the sea above it  
    **Answer:** The latitude where the rock cooled. *Why:* The angle of the frozen grains depends on latitude. It cannot say how far east or west the rock has moved.
 11. (truefalse) Alfred Wegener was proved wrong because he could not say what moved the continents.  
    **Answer:** False. *Why:* False. His evidence of matching fossils, rocks and coasts stood up. The cause came later, from sea-floor spreading.
 12. (mcq) How can scientists find a sunken plate without drilling?  
-   Options: By digging a very deep well / By looking at it with a telescope / By measuring the air above it / By timing earthquake waves from many earthquakes  
+   Options: By digging a very deep well / By looking at it with a telescope / By timing earthquake waves from many earthquakes / By measuring the air above it  
    **Answer:** By timing earthquake waves from many earthquakes. *Why:* Waves travel faster through cold rock, so a cold sunken sheet shows up in the times of waves from thousands of earthquakes.
 13. (mcq) Why does a tiny speck between two diamonds help to study the deep Earth?  
-   Options: It cuts the rock into pieces / It reaches the huge pressure and heat found deep inside / It shows the speck's colour / It stops the rock from changing  
+   Options: It cuts the rock into pieces / It stops the rock from changing / It shows the speck's colour / It reaches the huge pressure and heat found deep inside  
    **Answer:** It reaches the huge pressure and heat found deep inside. *Why:* A small push on a very small area makes a huge pressure. Scientists can then see how the rock behaves and how waves go through it.
 14. (mcq) A trench, a line of volcanoes and slanting earthquakes appear together. What is happening?  
-   Options: Two plates are sliding past / New sea floor is being made / One plate is sinking under another / A continent is growing bigger  
+   Options: One plate is sinking under another / New sea floor is being made / Two plates are sliding past / A continent is growing bigger  
    **Answer:** One plate is sinking under another. *Why:* These three signs come together at a subduction zone, where one plate bends down and sinks into the mantle.
 
 ## Applications
@@ -641,10 +641,10 @@ Dolma took the dough strip home in a cloth. She pushed the ends towards each oth
 - Why did the dough strip get a ridge? *It was under pressure.*
 - Why are geologists bad at keeping secrets? *It all comes out in the strata.*
 - What kind of plate can you never put on the table? *A tectonic one. It will not stay still.*
-- What is a plate's favourite kind of music? *Rift and roll.*
+- What music do geologists play at a ridge party? *Rift and roll.*
 - How does Iceland keep fit? *A little ridge-ercise, pulling apart a few centimetres each year.*
-- Why did the two plates need a counsellor? *They had too many pressure points and kept sliding past each other.*
-- Why did the Himalaya apply for a job at a bakery? *They are still rising.*
+- Why did the geologist keep her bicycle away from the fault? *She did not want it to slip.*
+- Why did the geologist ask for a job at a bakery? *Because the Himalaya are still rising.*
 - Why can you never trust a fault? *It is always breaking up.*
 
 ## Connected maths

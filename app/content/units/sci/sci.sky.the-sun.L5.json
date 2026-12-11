@@ -3,12 +3,12 @@
  "title": "Our Sun: inside the core, sunspots, flares and the 11-year cycle",
  "level": 5,
  "summary": {
-  "text": "The Sun looks like a steady yellow ball, yet its middle is hotter than anything on Earth and its outside boils, spots over and flares. We can never look at the Sun, and nobody can go inside it, so how do we know any of this? In this lesson you find out how a ball of gas makes light, why that light needs about 100,000 years to climb out, and how a spinning, twisting magnetic field gives us spots, flares and an 11-year rhythm. You do it all with coins, shadows, sums and spacecraft pictures, and you never look at the Sun.",
+  "text": "The Sun looks like a steady yellow ball, yet its middle is hotter than anything on Earth and its outside boils, spots over and flares. We can never look at the Sun, and nobody can go inside it, so how do we know any of this? In this lesson you find out how a ball of gas makes light, and why that light needs about 100,000 years to climb out. A twisting magnetic field then gives us spots, flares and an 11-year rhythm. You do it all with coins, shadows, sums and spacecraft pictures, and you never look at the Sun.",
   "art": "A cut-open drawing of the Sun with a bright core, a thick middle layer and a boiling outer layer, beside a child's shadow on a wall."
  },
  "intro": {
   "hook": "Light takes about 8 minutes to reach you from the Sun. Yet the heat in the light on your hands today was probably made in the Sun's core long before there was a single city on Earth. How can the same sunlight be 8 minutes old and about 100,000 years old?",
-  "text": "That puzzle has an answer, and it is the way into the whole Sun. In this lesson you go inside a star that you can never look at. You find out where its light is made, why that light is so slow to leave, and how the Sun's spinning gas builds a magnetic field that gives us spots, flares and an 11-year rhythm. You never need to look at the Sun. Pictures from spacecraft, shadows, coins and sums do the work.",
+  "text": "That puzzle has an answer, and it is the way into the whole Sun. In this lesson you go inside a star that you can never look at. You find out where its light is made and why that light is so slow to leave. Then you see how the Sun's spinning gas builds a magnetic field. That field gives us spots, flares and an 11-year rhythm. You never need to look at the Sun. Pictures from spacecraft, shadows, coins and sums do the work.",
   "art": "A child in a room, with a patch of sunlight on the floor and her shadow on the wall, holding a drawing of the Sun cut open."
  },
  "outcomes": [
@@ -26,7 +26,7 @@
    "concept": "We learn about the Sun's inside without looking at the Sun and without going there",
    "status": "defined",
    "definition": "The Sun is too bright and too far to look at, and nobody can go inside it. Astronomers learn about it from spacecraft pictures, shadows, sums, tiny particles called neutrinos and the Sun's own sound waves.",
-   "description": "Never look at the Sun. Not for a moment, and not through sunglasses, binoculars, a phone or a camera. The light is strong enough to harm the eye, and the harm may not hurt at first. Everything in this lesson comes from a safe place. Spacecraft take pictures. Shadows show where the Sun is. Sums link what we can measure to what we cannot reach. Neutrinos fly out of the core and reach the Earth. Sound waves running through the Sun make its surface rise and fall, and that shows what is inside. Each clue is only part of the story, and the Sun's inside is known by putting the clues together.",
+   "description": "Never look at the Sun. Not for a moment. Not through sunglasses, binoculars, a telescope, a phone or a camera. And do not catch its image on paper or a wall to look at it. The light is strong enough to harm the eye, and the harm may not hurt at first. Everything in this lesson comes from a safe place. Spacecraft take pictures. Shadows show where the Sun is. Sums link what we can measure to what we cannot reach. Neutrinos fly out of the core and reach the Earth. Sound waves running through the Sun make its surface rise and fall, and that shows what is inside. Each clue is only part of the story, and the Sun's inside is known by putting the clues together.",
    "examples": [
     "A spacecraft picture taken in ultraviolet light shows loops and spots that no eye could see through the glare.",
     "A stick standing in sunlight casts a shadow that turns round the stick through the day. It tells you where the Sun is without your looking up.",
@@ -53,14 +53,14 @@
    "context": "This card puts numbers on the Sun's size and mass, and shows a puzzle about its density."
   },
   {
-   "concept": "At the centre, the weight of the layers above squeezes the gas to 150 times the density of water and heats it to about 15 million degrees Celsius",
+   "concept": "At the centre, the weight of the layers above squeezes the gas to 150 times water's density and heats it to about 15 million degrees Celsius",
    "status": "defined",
    "definition": "Plasma is a gas so hot that its atoms are split into bare nuclei and loose electrons. The Sun is made of plasma.",
-   "description": "Each layer of the Sun is pulled down by gravity and pressed by all the layers above it. At the centre that press is huge, about 250 billion times the air pressure at the ground. The gas there is squeezed to about 150 times the density of water. Squeezing also heats it, to about 15 million degrees Celsius. At that heat, atoms break into bare nuclei and loose electrons. A hot gas of split atoms is called plasma. Plasma is found in lightning, in a tube light and in the glow of an aurora. In the Sun it is nearly all there is. The core, the inner quarter of the Sun by width, holds about a third of its mass.",
+   "description": "Each layer of the Sun is pulled down by gravity and pressed by all the layers above it. At the centre that press is huge, about 250 billion times the air pressure at the ground. The gas there is squeezed to about 150 times the density of water. Squeezing also heats it, to about 15 million degrees Celsius. At that heat, atoms break into bare nuclei and loose electrons. A hot gas of split atoms is called plasma. Plasma is found in lightning, in a tube light and in the glow of an aurora. In the Sun it is nearly all there is. The core reaches about a fifth of the way from the centre to the surface. So it is about one fifth as wide as the whole Sun. It holds about a third of the Sun's mass.",
    "examples": [
     "The core is about 150 times as dense as water, and denser than lead, yet it is still a gas.",
     "A tube light holds a thin plasma that glows when current passes through it.",
-    "The core fills only about 1.5 percent of the Sun's space, yet it holds about a third of its mass."
+    "The core fills only about 1 percent of the Sun's space, yet it holds about a third of its mass."
    ],
    "perspectives": [],
    "one_view": "The numbers come from computer models of the Sun matched to its size, its light, its neutrinos and its sound waves. They are best estimates and agree within a small margin. Nobody can say yet what gravity finally is. Newton could say how it acts and wrote that he made no hypothesis about its cause. Einstein described it as the bending of space and time, and a theory that joins gravity with quantum physics does not yet exist.",
@@ -104,7 +104,7 @@
    "description": "Each time four protons become helium, two neutrinos are made. A neutrino almost never touches anything, so it leaves the core in about two seconds and reaches the Earth about eight minutes later. About 65 billion solar neutrinos pass through every square centimetre of you each second, and you feel nothing. They are very hard to catch. In 1968 Raymond Davis Jr. counted them in a huge tank of cleaning fluid deep in a mine in South Dakota, in the United States. He caught only about a third of what John Bahcall's sums predicted. This was the missing neutrino puzzle, and it lasted about 30 years. The answer was that neutrinos change from one kind into another on the way, and his tank caught only one kind.",
    "examples": [
     "Neutrinos from the Sun pass through the whole Earth at night as easily as through air. Detectors catch a few by being huge and deep underground.",
-    "India has a place in this story. In 1965, deep in the Kolar Gold Fields mine in Karnataka, physicists from the Tata Institute of Fundamental Research and other countries detected neutrinos made by cosmic rays in the air. These were among the first of their kind ever seen.",
+    "India has a place in this story. In 1965, deep in the Kolar Gold Fields mine in Karnataka, physicists detected neutrinos made by cosmic rays in the air. The team included the Tata Institute of Fundamental Research and groups from other countries. These were among the first of their kind ever seen.",
     "Davis and Masatoshi Koshiba shared the 2002 Nobel Prize for neutrinos. Takaaki Kajita and Arthur McDonald shared the 2015 prize for showing that neutrinos change kinds."
    ],
    "perspectives": [
@@ -126,7 +126,7 @@
    "definition": "A random walk is a path of many short steps, each in a random direction. It takes you far less far from the start than a straight path of the same steps.",
    "description": "Light moves fast, but not in a straight line inside the Sun. The gas there is so thick that light travels only a tiny distance, about a centimetre or less. Then it is soaked up and sent out again in a new, random direction. This happens over and over, more times than any number you know. A straight run from the core to the surface, about 700,000 kilometres, would take light about 2 seconds. The random path takes somewhere between 10,000 and 170,000 years. Many books say 100,000. Double the radius of a random walk, and it takes about four times as many steps. Then the outer part of the Sun boils, and rising gas carries the heat the last stretch. Light crosses to us in 8 minutes.",
    "examples": [
-    "In a dense crowd at a temple festival, you can see a gate 50 metres away and still take a very long time to reach it, if every nudge sends you in a random direction.",
+    "Picture a dense crowd at a temple festival. You can see a gate 50 metres away. But if every nudge sends you in a random direction, you take a very long time to reach it.",
     "Light now on a window left the Sun's surface 8 minutes ago, but the heat in it was made in the core thousands of years before.",
     "Light shows what the core did long ago. Neutrinos show what it does now. The two agree closely, so the Sun's core has been steady over that long span."
    ],
@@ -142,7 +142,7 @@
    "description": "The boiling gas of the Sun's outer layers makes sound waves that bounce about inside it, as a drum or a bell rings. The Sun's surface rises and falls, in rhythm, about once every five minutes. Robert Leighton and his colleagues found this in 1960. The pattern is made of millions of waves at once. How fast each wave travels depends on how hot and dense the gas is where it passes. So reading the pattern shows what is inside, as a doctor reads a scan. It showed that the boiling layer starts about 70 percent of the way out from the centre. It also showed that below that layer the Sun turns almost like one solid ball.",
    "examples": [
     "Tapping a watermelon and listening to judge if it is ripe works the same way. The sound tells you about the inside.",
-    "The Global Oscillation Network Group has six stations round the world, so that one is always in daylight. One is at the Udaipur Solar Observatory in Rajasthan, which stands on an island in Lake Fatehsagar.",
+    "Six stations of the Global Oscillation Network Group watch the Sun from round the world, so one is always in daylight. One station is the Udaipur Solar Observatory in Rajasthan, on an island in Lake Fatehsagar.",
     "Earthquakes do the same job for the Earth: waves from a quake show the layers below our feet."
    ],
    "perspectives": [],
@@ -196,7 +196,7 @@
    "concept": "The sunspot count rises and falls about every 11 years",
    "status": "defined",
    "definition": "The sunspot cycle is the rise and fall in the number of sunspots. It takes about 11 years, but single cycles run from about 9 to 14.",
-   "description": "In 1826 Heinrich Schwabe, a pharmacist in the town of Dessau in Germany, began to count sunspots on every clear day. He hoped to catch a planet crossing the Sun inside the orbit of Mercury. He found no planet. After 17 years, he found a rhythm instead. The number of spots rose and fell about every ten years. In the 1840s and 1850s, Rudolf Wolf in Switzerland made a daily number from the counts and traced it back to the first telescope records. Cycles are numbered from the one that began in 1755. Cycle 25 began in December 2019, and its busiest years were around 2024 and 2025. Some peaks have been below 100 in the smoothed count, and one reached about 280.",
+   "description": "In 1826 Heinrich Schwabe, a pharmacist in the town of Dessau in Germany, began to count sunspots on every clear day. He hoped to catch a planet crossing the Sun inside the orbit of Mercury. He found no planet. After 17 years, he found a rhythm instead. The number of spots rose and fell about every ten years. In the 1840s and 1850s, Rudolf Wolf in Switzerland made a daily number from the counts and traced it back to the first telescope records. Cycles are numbered from the one that began in 1755. Cycle 25 began in December 2019, and its busiest years were around 2024 and 2025. Some peaks have been below 100 in the smoothed count, and one reached about 270.",
    "examples": [
     "The Wolf number is 10 times the number of spot groups plus the number of single spots. A day with 3 groups and 8 spots gives 10 times 3 plus 8, which is 38.",
     "In 2019 there were many days with no spots at all. Near the peak, in 2024, there were days with dozens.",
@@ -237,7 +237,7 @@
   {
    "concept": "A Sun with more spots shines slightly brighter, and the Sun's changes cannot explain today's warming",
    "status": "defined",
-   "definition": "Total solar irradiance is the amount of the Sun's light and heat that arrives at the top of the Earth's air, about 1,361 watts on each square metre.",
+   "definition": "Total solar irradiance is the Sun's light and heat that arrives at the top of the Earth's air. It is about 1,361 watts on each square metre.",
    "description": "Sunspots are dark, so you might expect a spotty Sun to shine less. Satellites have measured the Sun's total light since 1978. The Sun shines about 0.1 percent brighter at the busy peak of the cycle than at the quiet low. The spots take a little light away, but bright patches round them, called faculae, add more. The change is about 1 watt on each square metre, out of about 1,361. It is far too small to explain the warming of the Earth since the 1800s. Since the 1980s, the Sun's output has gone slightly down while the Earth has warmed. Climate scientists find that the cause is the extra carbon dioxide and other gases that people have released.",
    "examples": [
     "The Earth is nearer to the Sun in January than in July, and gets about 7 percent more sunlight in January. That swing is about 70 times larger than the change across the Sun's cycle.",
@@ -278,7 +278,7 @@
     },
     {
      "who": "Researchers who study the Sun's ultraviolet light",
-     "explanation": "A quiet Sun gives less ultraviolet light, which may have changed winds in the high air and made some European winters colder, without much change in the world's average."
+     "explanation": "A quiet Sun gives less ultraviolet light. That may have changed winds in the high air and made some European winters colder, with little change in the world's average."
     }
    ],
    "art": "A strip of 300 years with sunspot numbers going down to almost nothing between 1645 and 1715, and a cold winter scene beside it.",
@@ -287,7 +287,7 @@
   {
    "concept": "A flare is what twisted magnetic loops have stored, let go in minutes",
    "status": "defined",
-   "definition": "A solar flare is a sudden burst of light from the Sun, lasting minutes to an hour, made when twisted magnetic loops snap and join again in a new shape.",
+   "definition": "A solar flare is a sudden burst of light from the Sun. It lasts minutes to an hour. It is made when twisted magnetic loops snap and join again in a new shape.",
    "description": "Winding stores energy in the Sun's magnetic loops, as a twisted rubber band stores it. Sometimes two loops that point in opposite directions are pushed together. They break and join again in a new shape, a process called magnetic reconnection. The stored energy is let go in minutes, as light, heat and fast particles. Flares are ranked by the X-rays that satellites measure. The classes are A, B, C, M and X, and each is 10 times the one before. So an X1 flare is 10 times an M1 flare, and an X2 flare is twice an X1.",
    "examples": [
     "A big flare lets go about as much energy as the sunlight that reaches the whole Earth in some months. Yet it adds less than one fortieth of a second of the Sun's normal output.",
@@ -303,11 +303,11 @@
    "concept": "A storm leaves the Sun in three parts that reach the Earth at three different speeds",
    "status": "defined",
    "definition": "A coronal mass ejection, or CME, is a huge cloud of plasma and magnetic field thrown off the Sun. It often comes with a flare, but a flare and a CME are different things.",
-   "description": "Light and X-rays from a flare reach the Earth in about 8 minutes. On the sunlit side they can block some radio signals. Fast charged particles follow within minutes to hours, and are a danger to satellites and astronauts. The cloud itself, the CME, travels more slowly. A fast one takes about 15 to 20 hours to reach the Earth, and a slow one takes three or four days. If a CME hits the Earth's magnetic field and its own field points the right way, it drives a magnetic storm and bright aurora. Spacecraft that watch the Sun, such as India's Aditya-L1, can spot a CME leaving and give hours to days of warning.",
+   "description": "Light and X-rays from a flare reach the Earth in about 8 minutes. On the sunlit side they can block some radio signals. Fast charged particles follow within minutes to hours, and are a danger to satellites and astronauts. The cloud itself, the CME, travels more slowly. The very fastest take about 15 to 20 hours to reach the Earth, and a slow one takes three or four days. If a CME hits the Earth's magnetic field and its own field points the right way, it drives a magnetic storm and bright aurora. Spacecraft that watch the Sun, such as India's Aditya-L1, can spot a CME leaving and give hours to days of warning.",
    "examples": [
     "A storm is like a distant firework. You see the flash first, then feel the bang, then smell the smoke.",
     "In May 2024 a strong storm made red aurora over Ladakh, which astronomers at the Hanle observatory recorded.",
-    "Airlines can send planes on lower routes when a particle storm is coming, to keep radio contact on polar flights."
+    "Airlines can steer planes away from the poles when a particle storm is coming, to keep radio contact."
    ],
    "perspectives": [],
    "one_view": "The timetable is measured on many storms. How well the size of a storm on the Earth can be forecast from what is seen at the Sun is still far from certain.",
@@ -318,7 +318,7 @@
    "concept": "The Carrington storm of 1859 shows what the Sun can do to a world full of wires",
    "status": "defined",
    "definition": "A Carrington-class storm is the strongest kind of space storm on record, named after the storm of September 1859.",
-   "description": "On 1 September 1859, two English astronomers, Richard Carrington and Richard Hodgson, each saw a huge sunspot group flare up. A patch of it shone in white light for a few minutes. About 17 hours later, a great storm hit the Earth. Aurora were seen as far south as the Caribbean. Telegraph lines failed in Europe and North America, and some operators felt shocks. A few lines even worked for a while with their batteries switched off, on current from the sky alone. Today we depend on satellites, long power lines and radio, so a storm like that could do serious harm. Nobody can say when the next will come.",
+   "description": "On 1 September 1859, two English astronomers, Richard Carrington and Richard Hodgson, each saw a huge sunspot group flare up. A patch of it shone in white light for a few minutes. About 17 hours later, a great storm hit the Earth. Aurora were seen as far south as the Caribbean. Telegraph lines failed in Europe and North America, and some operators felt shocks. A few lines even worked for a while with their batteries switched off, on current from the sky alone. Today we depend on satellites, long power lines and radio, so a storm like that could do serious harm. It is rare, but it can happen again.",
    "examples": [
     "In July 2012 a cloud as strong as the 1859 one crossed the Earth's orbit, but the Earth had passed that spot about a week earlier.",
     "Magnetometers at Colaba Observatory in Bombay, now Mumbai, recorded great storms in the 1800s, and the records are still studied.",
@@ -333,7 +333,7 @@
    "concept": "Sun-like stars sometimes have flares far bigger than any seen on the Sun, and tree rings may show that the Sun did too",
    "status": "debated",
    "definition": "A superflare is a flare thousands of times stronger than the biggest flares seen on the Sun in modern times.",
-   "description": "The Kepler space telescope watched about 100,000 Sun-like stars for years and found superflares on some of them. Early work said a star like the Sun might have one every few hundred years. Later studies gave much longer waits, of several thousand years. Has the Sun had one? In 2012 Fusa Miyake, a Japanese physicist, studied rings of Japanese cedar trees. The rings from the year 774 or 775 CE held a sudden jump in carbon-14. It was as if a huge burst of radiation had struck the Earth in a single year. Other jumps have been found since. What caused them? A giant solar flare is one idea, and there are others.",
+   "description": "The Kepler space telescope watched tens of thousands of Sun-like stars for years and found superflares on some of them. Early work said a star like the Sun might have one every several hundred years. Later studies gave much longer waits, of several thousand years. Has the Sun had one? In 2012 Fusa Miyake, a Japanese physicist, studied rings of Japanese cedar trees. The rings from the year 774 or 775 CE held a sudden jump in carbon-14. It was as if a huge burst of radiation had struck the Earth in a single year. Other jumps have been found since. What caused them? A giant solar flare is one idea, and there are others.",
    "examples": [
     "Carbon-14 is made when fast particles from space hit the air, and trees take it in as they grow. A jump in one ring is a record of a burst that year.",
     "The jump of 774 to 775 CE was about 20 times bigger than the normal rise and fall from the cycle.",
@@ -342,7 +342,7 @@
    "perspectives": [
     {
      "who": "Researchers such as Fusa Miyake and Ilya Usoskin, who read the spikes as giant solar particle storms",
-     "explanation": "Solar storms are the only known source of enough fast particles, and tree rings, polar ice and the Moon's rocks agree on the date of the jump."
+     "explanation": "Solar storms are the only known source of enough fast particles. Also, tree rings and polar ice agree on the date of the jump."
     },
     {
      "who": "Researchers who think a different source made the jump, such as a gamma-ray burst from far away",
@@ -360,7 +360,7 @@
    "concept": "What is the Sun made of? Two careful ways give different amounts of heavy atoms",
    "status": "debated",
    "definition": "Astronomers measure what the Sun is made of by splitting its light and by using sound waves. The two methods disagree about the share of atoms heavier than helium.",
-   "description": "The Sun is about 73 percent hydrogen and 25 percent helium by mass. All other atoms, such as carbon, oxygen and iron, make up the last one or two percent. We read this from the dark lines in the Sun's light. But how much of those atoms there are changes the sums for how fast sound waves travel inside. In 2009 a team led by Martin Asplund found a lower share of heavy atoms, about 1.3 percent, using better models of the Sun's boiling surface. But sound waves, which run through the whole Sun, fit the older, higher value of about 1.8 percent. The mismatch is called the solar abundance problem, and it is not solved.",
+   "description": "The Sun is about 73 percent hydrogen and 25 percent helium by mass. All other atoms, such as carbon, oxygen and iron, make up the last one or two percent. We read this from the dark lines in the Sun's light. But how much of those atoms there are changes the sums for how fast sound waves travel inside. In 2009 a team led by Martin Asplund found a lower share of heavy atoms, about 1.3 percent, using better models of the Sun's boiling surface. But sound waves, which run through the whole Sun, fit the older, higher value of about 1.7 percent. The mismatch is called the solar abundance problem, and it is not solved.",
    "examples": [
     "A small change in the share of heavy atoms changes how clear the Sun's gas is, and so the depth at which the boiling starts.",
     "The Sun's heavy atoms are the same kinds we find in the Earth and in meteorites, and the shares are close but not equal.",
@@ -372,7 +372,7 @@
      "explanation": "Using three-dimensional models of the boiling surface, their readings of the Sun's light give less carbon, nitrogen and oxygen than the old estimates."
     },
     {
-     "who": "Helioseismologists such as Sarbani Basu, who was born in India and works at Yale University, and H. M. Antia of the Tata Institute of Fundamental Research in Mumbai",
+     "who": "Helioseismologists such as Sarbani Basu, who studied in India and works at Yale University, and H. M. Antia of the Tata Institute of Fundamental Research in Mumbai",
      "explanation": "They compared the new composition with the speed of sound waves inside the Sun, and found that the older composition fits the waves better."
     },
     {
@@ -395,8 +395,8 @@
    ],
    "perspectives": [
     {
-     "who": "Indian scientists such as H. N. Bhalme, at the Indian Institute of Tropical Meteorology in Pune, who in the 1980s found links between droughts and the sunspot cycle",
-     "explanation": "They found that droughts in India seemed to be more likely at certain phases of the cycle. They said the pattern was worth testing further."
+     "who": "Indian scientists such as H. N. Bhalme, at the Indian Institute of Tropical Meteorology in Pune, who around 1980, with D. A. Mooley, found a rhythm of about 22 years in Indian floods that matched the double sunspot cycle",
+     "explanation": "They found that big floods and droughts in India seemed to follow the 22-year rhythm. They said the pattern was worth testing further."
     },
     {
      "who": "Most monsoon researchers today",
@@ -409,7 +409,7 @@
  ],
  "agreed": [
   {
-   "text": "About 99 percent of the Sun's light comes from one chain of fusion steps in the core, and about 1 percent from another, called the CNO cycle.",
+   "text": "The Sun's fusion runs mainly on one chain of steps in the core. A small share runs on another chain, called the CNO cycle. About 99 percent of the light comes from the main chain.",
    "evidence": "In 2020 the Borexino detector, deep under the Gran Sasso mountain in Italy, caught neutrinos made by the CNO cycle for the first time. The count matched what models said."
   },
   {
@@ -422,7 +422,7 @@
   },
   {
    "text": "A spacecraft has flown through the Sun's outer atmosphere and survived.",
-   "evidence": "NASA's Parker Solar Probe first entered the corona in 2021. In December 2024 it came within about 6 million kilometres of the surface, at about 690,000 kilometres each hour, protected by a heat shield."
+   "evidence": "NASA's Parker Solar Probe first entered the corona in 2021. In December 2024 it came within about 6 million kilometres of the surface. It moved at about 690,000 kilometres each hour, and a heat shield protected it."
   }
  ],
  "challenging": [
@@ -453,7 +453,7 @@
  ],
  "big_questions": [
   {
-   "q": "Sunlight on your hands is 8 minutes old if you count the last trip, and about 100,000 years old if you count from when its heat was made. How old is it really, and what are we counting when we say how old something is?",
+   "q": "Sunlight on your hands can be called 8 minutes old, or about 100,000 years old. How old is it really, and what are we counting when we say how old something is?",
    "kind": "deep",
    "hint": "Think of a letter, a seed and a bottle of water, and ask if you count from when it was made or from when it arrived."
   },
@@ -518,7 +518,7 @@
    "'Nobody in the crowd knew how far the note had come,' said Kavitha. 'Each person saw only the hand in front.'",
    "'And each step looked quick, though the whole trip was slow,' said Dr. Sarala. 'That is the thing to remember.'",
    "The lamps were lit along the temple wall. Kavitha folded the note into her pocket. 'Which one is the Sun right now?' she asked. 'The one that comes in eight minutes, or the one that warms my hands?'",
-   "Dr. Sarala thought. 'That is a good question,' she said, 'and I do not think it has only one answer.'"
+   "Dr. Sarala thought. 'That is a good question,' she said, 'and I think it has more than one answer.'"
   ],
   "epiphany": "Light made in the Sun's core wanders for about 100,000 years before it leaves, so sunlight is 8 minutes old and also about 100,000 years old, depending on what you count. Neutrinos bring news of now, and the two kinds of news agree.",
   "ask": [
@@ -572,7 +572,7 @@
   ],
   "science": [
    {
-    "text": "About 99 percent of the Sun's light comes from one chain of fusion steps in the core, and about 1 percent from the CNO cycle, which neutrinos showed in 2020.",
+    "text": "Fusion in the core makes the Sun's light, and detectors have caught neutrinos from both of its fusion chains.",
     "status": "settled"
    },
    {
@@ -600,11 +600,11 @@
  "open_questions": [
   {
    "q": "Why does the Sun's cycle differ in size and length from one cycle to the next, and can we forecast it?",
-   "why_open": "Models based on the Babcock-Leighton idea, on a layer at the base of the boiling zone and on turbulence give different answers. Forecasts of the strength of Cycle 25 differed widely, and the real cycle was stronger than many expected."
+   "why_open": "Three kinds of model give different answers. They rest on the Babcock-Leighton idea, on a layer at the base of the boiling zone, or on turbulence. Forecasts of the strength of Cycle 25 differed widely, and the real cycle was stronger than many expected."
   },
   {
    "q": "What caused the Maunder Minimum, and could another quiet stretch happen?",
-   "why_open": "Records show how few spots there were but not why. Tree rings suggest the Sun has had a dozen such stretches in 10,000 years. Nobody can say when the next will come."
+   "why_open": "Records show how few spots there were but not why. Tree rings suggest the Sun has had many such stretches in the last 11,000 years. Nobody can say when the next quiet stretch will start."
   },
   {
    "q": "How much heavy matter is there in the Sun?",
@@ -644,66 +644,18 @@
   ]
  },
  "playtest": {
-  "note": "Not tried at home. The main investigation uses only coins, paper and a pencil. There is no flame, no mains electricity and no looking at the Sun, even by projection. The shadow activity uses only a pencil and the shadow it casts, with a torch backup for a cloudy day. By program, the exact mean number of steps to leave the red box (3 squares from the middle) is about 10.4 and for the blue box (6 squares) about 42.2. A single try varies a lot, from about 3 to 24 steps for the red box and 12 to 100 for the blue box, so each box needs 5 tries averaged. The 5-try average of the blue box is usually 3 to 5.5 times the red box's, and below 2 only about once in 20. The tumbler test gives a chance of 1 in 216 for three right rankings. Videos are still to be found.",
+  "note": "Not tried at home. The main investigation uses only coins, paper and a pencil. There is no flame, no mains electricity and no looking at the Sun, even by projection. The shadow activity uses only a pencil and the shadow it casts, with a torch backup for a cloudy day. By program, the exact mean number of steps to leave the red box (3 squares from the middle) is about 10.4 and for the blue box (6 squares) about 42.2. A single try varies a lot, from about 3 to 24 steps for the red box and 12 to 100 for the blue box, so each box needs 5 tries averaged. The 5-try average of the blue box is usually 3 to 5.5 times the red box's, and below 2 only about once in 20. The tumbler test gives a chance of 1 in 216 for three right rankings. Videos are still to be found. Fact check 11 Dec 2026: 8 groups of claims checked against reference pages; the core size was corrected to a fifth of the way out (the poster core is now 14 centimetres), CME times softened to 'the fastest', the Kepler star count and grand-minima count softened, the older abundance value changed to 1.7 percent, the Moon rocks claim removed, and the rocket and cyclist journey times corrected.",
   "main_investigation": "The Coin Walk: on a grid of squares on paper, a counter starts in the middle. Two coin flips choose each step (two heads north, head then tail east, tail then head south, two tails west). Count the steps until the counter reaches the edge of a box 3 squares from the middle, five tries, then the same for a box 6 squares from the middle. First predict whether doubling the width doubles the steps or does more. The average should be about 4 times larger. Backup: roll a die, with 1 north, 2 east, 3 south, 4 west, and roll again on 5 or 6.",
   "verify": [
-   "Core values: about 15 million degrees Celsius, about 150 times the density of water and about 250 billion times the air pressure at sea level.",
-   "The core is the inner quarter of the Sun by width and holds about a third of its mass.",
-   "A proton in the core waits about 10 billion years on average for the first fusion step.",
-   "The Sun's output of about 380 trillion trillion watts, a mass loss of about 4 million tonnes a second and about 600 million tonnes of hydrogen fused each second.",
-   "About 100 Earth masses converted over 4.6 billion years, which is about 3 parts in 10,000 of the Sun's mass.",
-   "The mean free path of about a centimetre or less, and the delay range of 10,000 to 170,000 years.",
-   "About 65 billion solar neutrinos each second through each square centimetre of the Earth.",
-   "Raymond Davis Jr.'s 1968 result of about one third of the predicted rate, and the SNO papers of 2001 and 2002.",
-   "The Kolar Gold Fields neutrino detections of 1965 and who took part.",
-   "Leighton's discovery of the five-minute oscillations in 1960, and the base of the boiling zone at about 70 percent of the way out.",
-   "GONG stations: six in all, including Udaipur Solar Observatory on an island in Lake Fatehsagar.",
-   "Rotation periods of about 25 days at the equator and about 35 days at the poles.",
-   "Hale's 1908 and 1919 results and the field strength in spots. John Evershed at Kodaikanal in 1909. Ruby Payne-Scott's work in 1945 and 1946, and the loss of her post in 1951.",
-   "Schwabe's start in 1826 and his publication in 1843. Wolf's numbering from 1755. Cycle 25 starting in December 2019 and its peak around 2024 and 2025.",
-   "The highest smoothed sunspot count of about 280 and the lowest peaks below 100.",
-   "The 2019 forecast of a weak Cycle 25 and the actual result. Choudhuri's 2007 forecast of a weak Cycle 24. The polar field flips in about 2013 and about 2023 to 2024. Rudolf Wolf's 1859 idea about Jupiter.",
-   "Total solar irradiance of about 1,361 watts per square metre, a change of about 0.1 percent over the cycle and the satellite record since 1978.",
-   "The Maunder Minimum dates of about 1645 to 1715, the Dalton and Spörer minima dates, and the role of volcanoes and ocean changes.",
-   "Flare classes, each 10 times the one before. The energy of a large flare relative to sunlight on the Earth.",
-   "CME travel times of about 15 to 20 hours for fast ones and three to four days for slow ones. The May 2024 aurora over Hanle in Ladakh.",
-   "Carrington and Hodgson on 1 September 1859, the 17-hour gap, the telegraph effects, the July 2012 near miss and the Colaba records.",
-   "The Miyake event of 774 to 775 CE, its size relative to normal changes and the competing explanations.",
-   "The 2009 Asplund result of about 1.3 percent and the older value of about 1.8 percent. The work of Basu and Antia.",
-   "The claim that the Sun is almost a perfect sphere, with a difference of about 10 kilometres.",
-   "The Parker Solar Probe distance of about 6 million kilometres and speed of about 690,000 km an hour in December 2024.",
-   "Verse wording and numbers: Rig Veda 3.62.10, Bhagavad Gita 15.12 and the Great Hymn to the Aten, and its date.",
-   "The history of sunspot and monsoon studies, including the work of H. N. Bhalme and the famines of the 1870s.",
-   "The journey-time card values in Journey Times: all were computed from 150 million kilometres and the stated speeds. Check the Parker Solar Probe speed (690,000 kilometres an hour) and the 17-hour and 3.5-day storm times.",
-   "The quarter-Sun poster: the core about a quarter of the way out (17 centimetres) and the boiling layer starting 70 percent of the way out (49 centimetres), at 1 centimetre for 10,000 kilometres.",
-   "Steel tumblers usually ring lower with more water. Check with the tumblers at home.",
-   "Detectors for the Sun's neutrinos are deep underground to block other particles.",
-   "The tube light holds a thin plasma (mercury vapour), and the idea that a rubber band twisted between two fingers snaps back in a flick.",
-   "A 30-step random walk ends about 5 or 6 squares from the start on average.",
-   "The journey-time card values in Journey Times: all were computed from 150 million kilometres and the stated speeds. Check the Parker Solar Probe speed (690,000 kilometres an hour) and the 17-hour and 3.5-day storm times.",
-   "The quarter-Sun poster: the core about a quarter of the way out (17 centimetres) and the boiling layer starting 70 percent of the way out (49 centimetres), at 1 centimetre for 10,000 kilometres.",
-   "Steel tumblers usually ring lower with more water. Check with the tumblers at home.",
-   "Detectors for the Sun's neutrinos are deep underground to block other particles.",
-   "The tube light holds a thin plasma (mercury vapour), and the idea that a rubber band twisted between two fingers snaps back in a flick.",
-   "A 30-step random walk ends about 5 or 6 squares from the start on average.",
-   "The journey-time card values in Journey Times: all were computed from 150 million kilometres and the stated speeds. Check the Parker Solar Probe speed (690,000 kilometres an hour) and the 17-hour and 3.5-day storm times.",
-   "The quarter-Sun poster: the core about a quarter of the way out (17 centimetres) and the boiling layer starting 70 percent of the way out (49 centimetres), at 1 centimetre for 10,000 kilometres.",
-   "Steel tumblers usually ring lower with more water. Check with the tumblers at home.",
-   "Detectors for the Sun's neutrinos are deep underground to block other particles.",
-   "The tube light holds a thin plasma (mercury vapour), and the idea that a rubber band twisted between two fingers snaps back in a flick.",
-   "A 30-step random walk ends about 5 or 6 squares from the start on average.",
-   "The journey-time card values in Journey Times: all were computed from 150 million kilometres and the stated speeds. Check the Parker Solar Probe speed (690,000 kilometres an hour) and the 17-hour and 3.5-day storm times.",
-   "The quarter-Sun poster: the core about a quarter of the way out (17 centimetres) and the boiling layer starting 70 percent of the way out (49 centimetres), at 1 centimetre for 10,000 kilometres.",
-   "Steel tumblers usually ring lower with more water. Check with the tumblers at home.",
-   "Detectors for the Sun's neutrinos are deep underground to block other particles.",
-   "The tube light holds a thin plasma (mercury vapour), and the idea that a rubber band twisted between two fingers snaps back in a flick.",
-   "A 30-step random walk ends about 5 or 6 squares from the start on average.",
-   "The journey-time card values in Journey Times: all were computed from 150 million kilometres and the stated speeds. Check the Parker Solar Probe speed (690,000 kilometres an hour) and the 17-hour and 3.5-day storm times.",
-   "The quarter-Sun poster: the core about a quarter of the way out (17 centimetres) and the boiling layer starting 70 percent of the way out (49 centimetres), at 1 centimetre for 10,000 kilometres.",
-   "Steel tumblers usually ring lower with more water. Check with the tumblers at home.",
-   "Detectors for the Sun's neutrinos are deep underground to block other particles.",
-   "The tube light holds a thin plasma (mercury vapour), and the idea that a rubber band twisted between two fingers snaps back in a flick.",
-   "A 30-step random walk ends about 5 or 6 squares from the start on average."
+   "Checked on 11 Dec 2026 against reference pages: core out to about 0.2 of the radius and about 34 percent of the mass; the Sun converts about 4.26 million tonnes a second and fuses about 600 million tonnes of hydrogen a second; the Sun is flattened by about 8 parts per million; fast CMEs can arrive in 15 to 18 hours; Kolar Gold Fields 1965 atmospheric neutrinos by the TIFR, Osaka and Durham team; Choudhuri, Chatterjee and Jiang 2007 predicted a cycle 24 about 35 percent weaker than cycle 23; Evershed 1909 at Kodaikanal.",
+   "STILL TO CHECK (written from memory, not found in a source this pass): the core's central temperature, density and pressure values; a proton waiting about 10 billion years; the 10,000 to 170,000 year range for light; Davis 1968 about one third of the predicted rate and the SNO papers.",
+   "STILL TO CHECK: Leighton 1960 five-minute oscillations; GONG's six stations and Udaipur on an island in Lake Fatehsagar; Hale 1908 and 1919; Ruby Payne-Scott 1945 to 1946 and the loss of her post in 1951; Schwabe 1826 and 1843; cycle 25 starting December 2019 and its peak around 2024 to 2025; the highest smoothed count of about 270.",
+   "STILL TO CHECK: the 2019 panel forecast of a weak Cycle 25; polar field flips about 2013 and 2023 to 2024; Wolf's 1859 idea about Jupiter; irradiance of 1,361 watts per square metre and a 0.1 percent cycle change; Maunder, Dalton and Spörer dates; the size of a large flare compared with sunlight on the Earth.",
+   "STILL TO CHECK: the May 2024 aurora over Hanle; Carrington and Hodgson on 1 September 1859 and the telegraph effects; the July 2012 near miss; Colaba records; the Miyake event of 774 to 775 CE and its size; Kepler superflare rates; Asplund 2009 about 1.3 percent and the older value of about 1.7 percent; Basu and Antia; Bhalme and Mooley's 22-year rhythm in Indian floods.",
+   "STILL TO CHECK: Parker Solar Probe about 6 million kilometres and about 690,000 kilometres an hour in December 2024; Borexino 2020 CNO neutrinos; RHESSI flattening; the Mount Wilson star survey since 1966.",
+   "STILL TO CHECK: verse wording and numbers for Rig Veda 3.62.10, Bhagavad Gita 15.12 and the Great Hymn to the Aten, and its date of about 1340 BCE.",
+   "Journey Times cards were recomputed by program from 150 million kilometres and the stated speeds (rocket 158 days, cyclist 856 years). The poster scale uses 1 centimetre for 10,000 kilometres: surface 70 cm, boiling layer 49 cm, core 14 cm.",
+   "Home trials still needed: steel tumblers usually ring lower with more water; a 30-step random walk usually ends about 5 or 6 squares from the start."
   ],
   "flashcard_words": [
    "core",
@@ -741,7 +693,7 @@
  "terms": [
   {
    "term": "Core",
-   "meaning": "The middle of the Sun, about a quarter of the way out, where fusion makes the Sun's light and heat.",
+   "meaning": "The middle of the Sun, out to a fifth of the way to the surface. Fusion there makes the Sun's light and heat.",
    "example": "The core is about 15 million degrees Celsius.",
    "art": "A cut-open Sun with a bright white middle marked core."
   },
@@ -934,7 +886,7 @@
   {
    "term": "Coronal mass ejection",
    "meaning": "A huge cloud of plasma and magnetic field thrown off the Sun, often with a flare. Also called a CME.",
-   "example": "A fast CME reaches the Earth in about 15 to 20 hours.",
+   "example": "The fastest CMEs reach the Earth in about 15 to 20 hours.",
    "art": "A bubble of plasma leaving the Sun towards the Earth."
   },
   {
@@ -1130,7 +1082,7 @@
        "q": "How many times bigger was the big box's average?",
        "good": [
         "Usually between 3 and 5, and about 4 is expected. This is more than the 2 of a straight walk.",
-        "A random walk takes about the square of the size in steps."
+        "Doubling the size makes about 4 times the steps."
        ]
       },
       {
@@ -1150,7 +1102,7 @@
    "title": "Tap and listen: can sound show what is inside a tumbler?",
    "mins": 25,
    "days": 1,
-   "question": "Can you tell how full a closed-off tumbler is from the sound alone? The Sun's insides are read the same way, from waves that ring through it.",
+   "question": "Can you tell how full a steel tumbler is from the sound alone? The Sun's insides are read the same way, from waves that ring through it.",
    "predict": "Guess whether a tumbler with more water rings with a higher note, a lower note or the same note as an empty one. Say why you think so.",
    "fair_test": "The same three steel tumblers, the same spoon, the same tap on the middle of the side and the same strength are used each time. Only the amount of water changes: empty, about one third, and about two thirds. A helper shuffles the tumblers while you shut your eyes, so you cannot see the levels. You rank them three times, because one lucky guess is possible. Luck alone would rank all three right three times running only about once in 216 tries.",
    "results_table": [
@@ -1537,9 +1489,9 @@
     {
      "id": "p1s1",
      "mins": 25,
-     "do": "Tape the sheet down. Pin one end of the string at a corner of the sheet. Tie a pencil at 70 centimetres and draw a quarter circle. That is the Sun's surface, because 1 centimetre stands for 10,000 kilometres. Draw a second quarter circle at 49 centimetres for the start of the layer where hot plasma rises and cool plasma sinks. Draw a third at 17 centimetres for the core.",
+     "do": "Tape the sheet down. Pin one end of the string at a corner of the sheet. Tie a pencil at 70 centimetres and draw a quarter circle. That is the Sun's surface, because 1 centimetre stands for 10,000 kilometres. Draw a second quarter circle at 49 centimetres for the start of the layer where hot plasma rises and cool plasma sinks. Draw a third at 14 centimetres for the core.",
      "say": "The Sun is about 1.39 million kilometres wide. At this scale a whole Sun would be 139 centimetres across, so we draw a quarter of it.",
-     "kid": "Draw three quarter circles with the string: 70, 49 and 17 centimetres.",
+     "kid": "Draw three quarter circles with the string: 70, 49 and 14 centimetres.",
      "adult": false,
      "ask": [
       {
@@ -1550,7 +1502,7 @@
        ]
       }
      ],
-     "parent": "The Sun's radius is about 696,000 kilometres, which is 69.6 centimetres at this scale. The layer where gas rises and sinks starts about 70 percent of the way out, which is about 49 centimetres. The core is about a quarter of the way out, which is about 17 centimetres.",
+     "parent": "The Sun's radius is about 696,000 kilometres, which is 69.6 centimetres at this scale. The layer where gas rises and sinks starts about 70 percent of the way out, which is about 49 centimetres. The core reaches out about a fifth of the way, which is about 14 centimetres.",
      "wait": "Do this on day 1"
     },
     {
@@ -1564,7 +1516,7 @@
       {
        "q": "How wide is the core on your poster?",
        "good": [
-        "About 35 centimetres, which is twice 17 centimetres.",
+        "About 28 centimetres, which is twice 14 centimetres.",
         "The core is small but dense and hot."
        ]
       }
@@ -1640,7 +1592,7 @@
      "buy": "b-tape"
     }
    ],
-   "safety": "A rubber band can snap. Hold it away from your face. Aim only at an open space, and never at a person or another animal.",
+   "safety": "A rubber band can snap. Hold it away from your face. Aim only at an open space, never at a person or another animal, and keep your face and eyes back from the band.",
    "setup": [
     {
      "art": "Two pencils taped upright to a box with a rubber band stretched across them and a plastic spoon through the middle of the band.",
@@ -1772,7 +1724,7 @@
        "b": "It would take about 8 minutes."
       },
       {
-       "f": "Journey card. A fast storm cloud from the Sun, travelling to the Earth.",
+       "f": "Journey card. A very fast storm cloud from the Sun, travelling to the Earth.",
        "b": "It would take about 17 hours."
       },
       {
@@ -1785,7 +1737,7 @@
       },
       {
        "f": "Journey card. A rocket leaving at 11 kilometres each second, flying from the Earth to the Sun.",
-       "b": "It would take about 155 days."
+       "b": "It would take about 158 days."
       },
       {
        "f": "Journey card. Sound, if it could cross empty space at about 1,235 kilometres each hour, going from the Sun to the Earth.",
@@ -1801,7 +1753,7 @@
       },
       {
        "f": "Journey card. A cyclist at 20 kilometres each hour, riding from the Earth to the Sun.",
-       "b": "It would take about 853 years."
+       "b": "It would take about 856 years."
       },
       {
        "f": "Journey card. A person walking at 5 kilometres each hour, going from the Earth to the Sun.",
@@ -1973,7 +1925,7 @@
   },
   {
    "t": "mcq",
-   "p": "A counter takes about 10 steps to leave a box 3 squares wide. About how many steps for a box 6 squares wide?",
+   "p": "A counter takes about 10 steps to leave a box 3 squares wide. How many steps for a box 6 squares wide?",
    "opts": [
     "About 20",
     "About 25",
@@ -2108,9 +2060,9 @@
     },
     {
      "t": "truefalse",
-     "p": "Fusion happens all through the Sun, and not only in the core.",
-     "a": false,
-     "why": "False. Only the core is hot and squeezed enough. Outside the core it is too cool for fusion.",
+     "p": "Fusion happens only in the core, and not in the outer layers.",
+     "a": true,
+     "why": "True. Only the core is hot and squeezed enough. Outside the core it is too cool for fusion.",
      "outcome": 1
     },
     {
@@ -2245,8 +2197,8 @@
      "p": "Does the sunspot cycle change India's monsoon?",
      "views": [
       {
-       "who": "H. N. Bhalme and colleagues, in the 1980s",
-       "says": "They found that droughts in India seemed more likely at some phases of the cycle. They said the pattern was worth testing further."
+       "who": "H. N. Bhalme and D. A. Mooley, around 1980",
+       "says": "They found that floods and droughts in India seemed to follow a rhythm of about 22 years. They said the pattern was worth testing further."
       },
       {
        "who": "Most monsoon researchers today",
@@ -2379,7 +2331,7 @@
       "A fast cloud of plasma",
       "A slow cloud of plasma"
      ],
-     "why": "Light takes 8 minutes. Fast particles follow in minutes to hours. A fast cloud takes 15 to 20 hours and a slow cloud takes three to four days.",
+     "why": "Light takes 8 minutes. Fast particles follow in minutes to hours. The fastest cloud takes about 15 to 20 hours and a slow cloud takes three to four days.",
      "outcome": 5
     },
     {
@@ -2432,9 +2384,9 @@
     },
     {
      "t": "truefalse",
-     "p": "Tree rings prove that the Sun made a giant flare in 774 or 775 CE.",
-     "a": false,
-     "why": "False. The jump is real, but a giant flare is one idea and a burst from far away is another.",
+     "p": "Tree rings show a sudden jump in carbon-14 in the years 774 and 775 CE.",
+     "a": true,
+     "why": "True. The jump is real. What caused it is still argued: a giant flare is one idea and a burst from far away is another.",
      "outcome": 7
     },
     {
@@ -2638,7 +2590,7 @@
       "They only move at night"
      ],
      "a": 2,
-     "why": "A neutrino is tiny and does not feel the forces that make atoms bump. So detectors must be huge and deep underground to catch a few.",
+     "why": "A neutrino is tiny and is not pushed or pulled by the forces that make atoms bump. So detectors must be huge and deep underground to catch a few.",
      "outcome": 2
     },
     {
@@ -2835,10 +2787,10 @@
  ],
  "applications": [
   "India's spacecraft Aditya-L1 watches the Sun from space. It can spot a cloud thrown off the Sun, so satellite makers and power companies get hours to days of warning.",
-  "Rooftop solar panels in cities such as Chennai and Pune turn sunlight into electricity. Their output rises and falls with clouds and seasons, but hardly at all with the Sun's 11-year cycle, which changes its light by only about 0.1 percent.",
+  "Rooftop solar panels in cities such as Chennai and Pune turn sunlight into electricity. Their output rises and falls with clouds and seasons. It hardly changes with the Sun's 11-year cycle, which alters the Sun's light by only about 0.1 percent.",
   "Kodaikanal Observatory in Tamil Nadu has kept sunspot records for more than a hundred years. Researchers use such long records to study the 11-year cycle.",
   "Doctors use sound waves to scan the inside of a body. Astronomers use the Sun's own sound waves to scan its inside. Both read the inside from how waves change.",
-  "A flare blocks some radio signals on the sunlit side of the Earth. Airlines can send planes on lower routes when a particle storm is coming, to keep radio contact on polar flights.",
+  "A flare blocks some radio signals on the sunlit side of the Earth. Space-weather warnings help airlines and power companies plan ahead.",
   "Random walks help scientists work out how a smell spreads in a room. They also explain a drop of ink spreading in water. All of these are crowds of tiny things taking random steps.",
   "Tree rings hold carbon-14, a record of bursts of particles from space. Scientists read rings to learn about the Sun's past, much farther back than telescopes."
  ],
@@ -2887,7 +2839,7 @@
   {
    "problem": "A day shows 5 spot groups and 19 spots in all. What is the Wolf number? Another day has 3 groups and a Wolf number of 52. How many spots did it have?",
    "answer": "69 for the first day, and 22 spots on the second.",
-   "explain": "The Wolf number is 10 times the groups plus the spots. 10 times 5 is 50, and 50 plus 19 is 69. For the second day, 10 times 3 is 30, and 52 minus 30 is 22.",
+   "explain": "Count 10 for each group, then add the spots. 10 times 5 is 50, and 50 plus 19 is 69. For the second day, 10 times 3 is 30, and 52 minus 30 is 22.",
    "math_unit": "math.number-sense.big-numbers.L5",
    "how": "a1",
    "context": "This problem uses the Wolf number from Count the spots.",
@@ -2913,7 +2865,7 @@
   {
    "problem": "A straight run out of the Sun takes light about 2.3 seconds. The walk is about 696 billion times longer, if each step is 1 millimetre. How many years is that? A year has about 31.6 million seconds.",
    "answer": "About 51,000 years. With steps of half a millimetre it would be about 100,000 years.",
-   "explain": "2.3 seconds times 696 billion is about 1,600 billion seconds. 1,600 billion divided by 31.6 million is about 51,000 years. Half the step means twice the number of steps, so twice the time.",
+   "explain": "2.3 seconds times 696 billion is about 1,600 billion seconds. 1,600 billion divided by 31.6 million is about 51,000 years. With steps half as long there are 4 times as many steps, and each is half as long, so the time doubles.",
    "math_unit": "math.number-sense.big-numbers.L5",
    "how": "e1",
    "context": "This problem uses the Coin Walk's lesson to estimate how long light needs to leave the Sun.",
@@ -3005,9 +2957,9 @@
     "The core is about 15 million degrees Celsius. The surface is about 5,500."
    ],
    [
-    "Light takes about 8 minutes to reach the Earth from the Sun.",
-    true,
-    "The Earth is about 150 million kilometres away."
+    "The light made in the Sun's core leaves the Sun in about 2 seconds.",
+    false,
+    "Light zigzags for thousands of years. Neutrinos are the ones that leave in about 2 seconds."
    ],
    [
     "Looking at the Sun through sunglasses is safe.",

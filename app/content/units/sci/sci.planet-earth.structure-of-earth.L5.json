@@ -24,7 +24,7 @@
    "concept": "Plates move about as fast as a fingernail grows, and over millions of years that is very far",
    "status": "defined",
    "definition": "Plate motion is measured in centimetres a year. Over millions of years a few centimetres a year add up to thousands of kilometres.",
-   "description": "Satellite navigation receivers fixed to the ground show that India moves north-east by about 5 centimetres every year. A fingernail grows about 3 to 4 centimetres in a year, so the plate moves about as fast as a nail. Your body does not notice it. But the time is very long. In 1,000 years the plate moves 50 metres. In a million years it moves 50 kilometres. In 50 million years it moves 2,500 kilometres. This is the sum: 5 centimetres times 50 million years. It is about the distance from Chennai to the Himalaya, and then some. Slow things, added up for long enough, can move a whole land.",
+   "description": "Satellite navigation receivers fixed to the ground show that India moves north-east by about 4 to 5 centimetres every year. A fingernail grows about 3 to 4 centimetres in a year, so the plate moves about as fast as a nail. Your body does not notice it. But the time is very long. In 1,000 years the plate moves 50 metres. In a million years it moves 50 kilometres. In 50 million years it moves 2,500 kilometres. This is the sum: 5 centimetres times 50 million years. That is more than the distance from Chennai to the Himalaya, which is about 1,900 kilometres in a straight line. Slow things, added up for long enough, can move a whole land.",
    "examples": [
     "In your own life of about 80 years, India moves about 4 metres.",
     "Different plates move at different speeds, from about 1 centimetre a year to about 10.",
@@ -76,12 +76,12 @@
   {
    "concept": "The ocean floor is young, which shows that it is made and destroyed",
    "status": "defined",
-   "definition": "The rocks of the sea floor are nowhere older than about 200 million years, while the oldest rocks on land are billions of years old.",
+   "definition": "The rocks of the open sea floor are almost nowhere older than about 200 million years. The oldest rocks on land are billions of years old.",
    "description": "Scientists have drilled and dated the sea floor all over the world. The youngest rock is at the ridges, just made. The farther from the ridge, the older the rock, up to roughly 180 to 200 million years. Almost no sea floor is older. Yet some rocks on land are 4,000 million years old. If the sea floor had always been there, it would be as old as the Earth. It is not. This means that new floor is made at the ridges and old floor is destroyed somewhere. The ocean floor is like a conveyor belt that carries rock from where it is made to where it goes back into the Earth. The land, being lighter, stays on top.",
    "examples": [
     "A map of sea-floor ages looks like a coloured ribbon along each ridge.",
     "If a rock is 200 million years old, it could have been carried more than 5,000 kilometres from the ridge.",
-    "The oldest sea floor lies in the western Pacific and the eastern Mediterranean."
+    "The oldest open-ocean sea floor lies in the western Pacific."
    ],
    "perspectives": [],
    "one_view": "The ages of sea-floor rock come from measurement of many samples and are agreed.",
@@ -327,7 +327,7 @@
    "concept": "Did India carry living beings across the ocean, like a boat?",
    "status": "debated",
    "definition": "The 'out of India' idea says some groups of animals and plants began on the Indian plate while it was an island. They spread to Asia after it collided.",
-   "description": "For tens of millions of years India was an island continent. Living beings on it changed in their own way. When India met Asia, some could spread into Asia, and some Asian beings could spread into India. The purple frog of the Western Ghats, found by S. D. Biju and Franky Bossuyt in 2003 CE, is the one surviving member of an old family. Their closest relatives live today in the Seychelles islands, once a part of India's land. The idea is that the family was carried north on the Indian plate, and survived. Some scientists use this to explain other groups, and call India a 'biotic ferry'. Others find that some groups reached India much later and by other routes.",
+   "description": "For tens of millions of years India was an island continent. Living beings on it changed in their own way. When India met Asia, some could spread into Asia, and some Asian beings could spread into India. The purple frog of the Western Ghats, described to science by S. D. Biju and Franky Bossuyt in 2003 CE, is the one surviving member of an old family. Their closest relatives live today in the Seychelles islands, once a part of India's land. The idea is that the family was carried north on the Indian plate, and survived. Some scientists use this to explain other groups, and call India a 'biotic ferry'. Others find that some groups reached India much later and by other routes.",
    "examples": [
     "The purple frog lives underground most of the year, and comes up only in the monsoon.",
     "Some groups of freshwater fish, frogs and snails are studied this way.",
@@ -429,7 +429,7 @@
    "hint": "Separate the evidence he gave from the cause he guessed, and ask which matters more."
   },
   {
-   "q": "Some old people of the Himalaya call the spiral fossil stones sacred, and geologists call them sea animals from 150 million years ago. Must one of them be wrong?",
+   "q": "Many Hindus honour spiral stones called shaligram, found in a Himalayan river, as sacred. Geologists call them ammonites, sea animals from about 150 million years ago. Must one of them be wrong?",
    "kind": "big",
    "hint": "Ask what question each is answering."
   },
@@ -1014,7 +1014,7 @@
     {
      "id": "s1",
      "mins": 10,
-     "do": "Mix three lots of dough. Use 130 grams of atta and about 65 millilitres of water for each. Keep one plain. Add the turmeric to the second. Use beetroot juice in place of water in the third. Rest each lot under a cloth for 10 minutes.",
+     "do": "Mix three lots of dough. Use 130 grams of atta and about 65 millilitres of water for each. Keep one plain. Add the turmeric to the second. Use beetroot juice in place of water in the third, topped up with a little water to make 65 millilitres. Rest each lot under a cloth for 10 minutes.",
      "say": "We will make a small copy of how the Earth's rock behaves when it is pushed or pulled. Why do you think we use three colours?",
      "kid": "Make three lots of dough, in three colours. Let them rest.",
      "adult": false,
@@ -1070,7 +1070,7 @@
        ]
       }
      ],
-     "parent": "The strip should buckle into a ridge, much taller than 12 millimetres, perhaps 20 to 30 millimetres. If the strip slides instead, press the end of it more firmly against the book and dust the board with a little flour."
+     "parent": "The strip should buckle into a ridge. Our estimate, not a measured result, is a ridge of perhaps 15 to 30 millimetres, taller than the 12 millimetres of an even spread. If the strip slides instead, press the end of it more firmly against the book and dust the board with a little flour."
     },
     {
      "id": "s5",
@@ -1088,7 +1088,7 @@
        ]
       }
      ],
-     "parent": "The strip should thin into a neck, with the thinnest place perhaps 3 to 6 millimetres, which is thinner than 9 millimetres. It may split. A strip that is too dry splits too early, and one too wet sags. If the ends slip off the cards, press harder or use a little water."
+     "parent": "The strip should thin into a neck. Our estimate, not a measured result, is a thinnest place of perhaps 3 to 7 millimetres, thinner than the 9 millimetres of an even spread. Your dough may differ. It may split. A strip that is too dry splits too early, and one too wet sags. If the ends slip off the cards, press harder or use a little water."
     },
     {
      "id": "s6",
@@ -1097,7 +1097,7 @@
      "say": "Nothing was added or taken away. Why did the same dough make a ridge when pushed and a thin neck when pulled?",
      "kid": "Write what you thought, what you saw and why.",
      "adult": false,
-     "parent": "The finding is that the direction of the force decided the shape. Dough is only a model: real rock folds because it is hot and under great pressure, over millions of years. It cannot show the heat or the time. A strip that did not fold is still worth a talk about why.",
+     "parent": "The finding is that the direction of the force decided the shape. Dough is only a model: real rock folds because it is hot and under great pressure, over millions of years. It cannot show the heat or the time. A strip that did not fold is still worth a talk about why. If the dough keeps sticking, or a child should not handle wheat, use soft modelling clay in three colours.",
      "think": "Real rock is hot and under great pressure when it folds. What would you add to make a better model?"
     }
    ]
@@ -1135,7 +1135,7 @@
    "setup": [
     {
      "art": "Two long paper strips laid side by side with the same black and white stripes drawn on them.",
-     "caption": "1. Draw the same stripes on both strips, starting 5 centimetres from the end you will hold. Use 1 black, 2 white, 1 black, 3 white, 2 black and 1 white, in centimetres."
+     "caption": "1. Draw the same stripes on both strips, starting 5 centimetres from the end you will pull. Use 1 black, 2 white, 1 black, 3 white, 2 black and 1 white, in centimetres."
     },
     {
      "art": "A card held up on two books, with a slit in the middle and the strips running up through it.",
@@ -1150,7 +1150,7 @@
     {
      "id": "a1s1",
      "mins": 10,
-     "do": "Draw the same stripes on both strips, starting 5 centimetres from the end you will hold. Make the stripes 1 centimetre black, 2 white, 1 black, 3 white, 2 black and 1 white. A grown-up cuts a slit 5 centimetres long in the middle of the card.",
+     "do": "Draw the same stripes on both strips, starting 5 centimetres from the end you will pull. Make the stripes 1 centimetre black, 2 white, 1 black, 3 white, 2 black and 1 white. A grown-up cuts a slit 5 centimetres long in the middle of the card.",
      "say": "Black stripes are rock that cooled while the Earth's magnetic field pointed one way. White stripes cooled while it pointed the other way. Why must both strips have the same stripes?",
      "kid": "Draw the same stripes on both strips. Check they match.",
      "adult": true,
@@ -1238,7 +1238,7 @@
      "id": "a2s2",
      "mins": 8,
      "do": "Work out the distance for 10, 20, 30, 40 and 50 million years. Mark each on the strip with the number of million years. Lay the strip on a map. Find where the 50 million year mark ends.",
-     "say": "At the 50 million year mark, how far has India gone? Is it about the distance from Chennai to the Himalaya?",
+     "say": "At the 50 million year mark, how far has India gone? Is it more than the distance from Chennai to the Himalaya, about 1,900 kilometres?",
      "kid": "Mark 10, 20, 30, 40 and 50 million years on the strip. Lay it on the map.",
      "adult": false,
      "ask": [
@@ -1246,7 +1246,7 @@
        "q": "How far is 50 million years on the strip?",
        "good": [
         "25 centimetres, which stands for 2,500 kilometres.",
-        "About the distance from Chennai to the Himalaya, and a little more."
+        "Farther than Chennai is from the Himalaya."
        ]
       }
      ]
@@ -1271,7 +1271,7 @@
    "title": "A sprout against a plate: which one moves faster?",
    "days": 6,
    "mins": 49,
-   "context": "In this project you grow sprouts for four days and measure how far the longest one grows each day. You then compare the sprout's speed with the speed of India's plate, and find which is faster and by how much.",
+   "context": "In this project you grow sprouts for about five days and measure how far the longest one grows each day. You then compare the sprout's speed with the speed of India's plate, and find which is faster and by how much.",
    "materials": [
     {
      "item": "2 tablespoons of whole green moong, a steel bowl or glass, a clean wet cloth or a tea strainer",
@@ -1396,10 +1396,25 @@
     "Pass the test if a strip of tissue at the far end flutters when you blow in the near end."
    ],
    "materials": [
-    "2 pieces of thick card, each about 15 by 25 centimetres, laid on a towel with their long edges together",
-    "5 plain drinking straws and 2 bendy straws, and a roll of tape",
-    "a small ball of clay to hold each pipe end to its board",
-    "a strip of tissue paper, a ruler, and scissors for a grown-up to use"
+    {
+     "item": "2 pieces of thick card, each about 15 by 25 centimetres, laid on a towel with their long edges together",
+     "qty": 2,
+     "buy": "b-card"
+    },
+    {
+     "item": "5 plain drinking straws and 2 bendy straws, and a roll of tape",
+     "qty": 1,
+     "buy": "b-straws"
+    },
+    {
+     "item": "a small ball of clay to hold each pipe end to its board",
+     "qty": 1,
+     "buy": "b-clay"
+    },
+    {
+     "item": "a strip of tissue paper, a ruler, and scissors for a grown-up to use",
+     "qty": 1
+    }
    ],
    "setup": [
     {
@@ -1450,7 +1465,7 @@
      "say": "What if the pipe were made to bend where the ground moves? How could you make it zigzag?",
      "kid": "Try a zigzag. Slide and blow. Does it still work?",
      "adult": false,
-     "parent": "Some real pipelines are laid in a zigzag on slides, so that a fault can move without breaking them. This is a design idea, and a model only. Real pipelines are tested with much more care."
+     "parent": "Some real pipelines are laid in a zigzag on slides, so that a fault can move without breaking them. The Trans-Alaska pipeline crosses the Denali Fault this way. This is a design idea, and a model only. Real pipelines are tested with much more care."
     },
     {
      "id": "ch1s4",
@@ -1664,7 +1679,7 @@
    "items": [
     {
      "t": "mcq",
-     "p": "Sea floor is nowhere older than about 200 million years, yet some land rock is billions of years old. Why?",
+     "p": "Open-ocean floor is almost nowhere older than 200 million years, yet some land rock is billions of years old. Why?",
      "opts": [
       "The oceans were made last",
       "The sea floor is made and destroyed",
@@ -2112,12 +2127,12 @@
    "t": "mcq",
    "p": "Sea-floor rock is youngest at a ridge and older farther away. What does this show?",
    "opts": [
-    "The sea floor is as old as the Earth",
-    "The ridge is sinking into the Earth",
     "New floor is made at the ridge and carried away",
+    "The ridge is sinking into the Earth",
+    "The sea floor is as old as the Earth",
     "Old floor is made at the ridge"
    ],
-   "a": 2,
+   "a": 0,
    "why": "Rock gets older with distance because it formed at the ridge and was carried away from it.",
    "outcome": 2
   },
@@ -2125,12 +2140,12 @@
    "t": "mcq",
    "p": "Why are magnetic stripes on the sea floor mirror images on each side of a ridge?",
    "opts": [
-    "New rock forms in the middle and moves out both ways",
-    "The Earth's magnet changes at every ridge",
     "Ships made the same stripes",
+    "The Earth's magnet changes at every ridge",
+    "New rock forms in the middle and moves out both ways",
     "Both sides were made at different times"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Rock that cools at the ridge records the magnetic field and then moves out in both directions, so each side holds the same record.",
    "outcome": 2
   },
@@ -2139,11 +2154,11 @@
    "p": "Cold, heavy sea floor meets another plate. What happens?",
    "opts": [
     "It rises into a ridge",
-    "It melts at once on the surface",
+    "It bends down and sinks, making a trench",
     "It stops and nothing happens",
-    "It bends down and sinks, making a trench"
+    "It melts at once on the surface"
    ],
-   "a": 3,
+   "a": 1,
    "why": "Old sea floor is dense, so it slides under the other plate and bends down. The bend makes a deep trench.",
    "outcome": 3
   },
@@ -2152,11 +2167,11 @@
    "p": "Two continents collide and neither sinks. Why?",
    "opts": [
     "Continents are made of iron",
-    "Continental rock is too light and thick to sink easily",
+    "The sea floor holds them up",
     "Continents are always fixed",
-    "The sea floor holds them up"
+    "Continental rock is too light and thick to sink easily"
    ],
-   "a": 1,
+   "a": 3,
    "why": "Sea floor sinks because it is dense. Continents are lighter, so they crumple and fold into mountains.",
    "outcome": 3
   },
@@ -2164,12 +2179,12 @@
    "t": "mcq",
    "p": "A fossil of a freshwater reptile is found in both Brazil and South Africa. What is the best explanation?",
    "opts": [
-    "The reptile swam across the sea",
-    "A storm carried it across",
     "The two lands were once joined",
+    "A storm carried it across",
+    "The reptile swam across the sea",
     "The reptile lived on the Moon"
    ],
-   "a": 2,
+   "a": 0,
    "why": "A freshwater animal could not cross the salt sea. Matching fossils on both sides suggest the lands were once joined.",
    "outcome": 4
   },
@@ -2177,12 +2192,12 @@
    "t": "mcq",
    "p": "What does the magnetic direction frozen in an old Indian rock tell us?",
    "opts": [
-    "The latitude where the rock cooled",
     "The exact date it was made",
+    "The latitude where the rock cooled",
     "How far east or west it moved",
     "The depth of the sea above it"
    ],
-   "a": 0,
+   "a": 1,
    "why": "The angle of the frozen grains depends on latitude. It cannot say how far east or west the rock has moved.",
    "outcome": 4
   },
@@ -2199,10 +2214,10 @@
    "opts": [
     "By digging a very deep well",
     "By looking at it with a telescope",
-    "By measuring the air above it",
-    "By timing earthquake waves from many earthquakes"
+    "By timing earthquake waves from many earthquakes",
+    "By measuring the air above it"
    ],
-   "a": 3,
+   "a": 2,
    "why": "Waves travel faster through cold rock, so a cold sunken sheet shows up in the times of waves from thousands of earthquakes.",
    "outcome": 5
   },
@@ -2211,11 +2226,11 @@
    "p": "Why does a tiny speck between two diamonds help to study the deep Earth?",
    "opts": [
     "It cuts the rock into pieces",
-    "It reaches the huge pressure and heat found deep inside",
+    "It stops the rock from changing",
     "It shows the speck's colour",
-    "It stops the rock from changing"
+    "It reaches the huge pressure and heat found deep inside"
    ],
-   "a": 1,
+   "a": 3,
    "why": "A small push on a very small area makes a huge pressure. Scientists can then see how the rock behaves and how waves go through it.",
    "outcome": 5
   },
@@ -2223,12 +2238,12 @@
    "t": "mcq",
    "p": "A trench, a line of volcanoes and slanting earthquakes appear together. What is happening?",
    "opts": [
-    "Two plates are sliding past",
-    "New sea floor is being made",
     "One plate is sinking under another",
+    "New sea floor is being made",
+    "Two plates are sliding past",
     "A continent is growing bigger"
    ],
-   "a": 2,
+   "a": 0,
    "why": "These three signs come together at a subduction zone, where one plate bends down and sinks into the mantle.",
    "outcome": 3
   }
@@ -2291,7 +2306,7 @@
    "a": "A tectonic one. It will not stay still."
   },
   {
-   "j": "What is a plate's favourite kind of music?",
+   "j": "What music do geologists play at a ridge party?",
    "a": "Rift and roll."
   },
   {
@@ -2299,12 +2314,12 @@
    "a": "A little ridge-ercise, pulling apart a few centimetres each year."
   },
   {
-   "j": "Why did the two plates need a counsellor?",
-   "a": "They had too many pressure points and kept sliding past each other."
+   "j": "Why did the geologist keep her bicycle away from the fault?",
+   "a": "She did not want it to slip."
   },
   {
-   "j": "Why did the Himalaya apply for a job at a bakery?",
-   "a": "They are still rising."
+   "j": "Why did the geologist ask for a job at a bakery?",
+   "a": "Because the Himalaya are still rising."
   },
   {
    "j": "Why can you never trust a fault?",

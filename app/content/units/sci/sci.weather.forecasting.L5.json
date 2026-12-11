@@ -58,7 +58,7 @@
    "examples": [
     "At 5 metres each second, a balloon takes about 100 minutes to climb 30 kilometres.",
     "Boxes that land in fields are sometimes found by farmers. The box is small, light and cheap to replace.",
-    "Before balloons, people sent up kites carrying instruments. In 1902 CE, Léon Teisserenc de Bort in France and Richard Assmann in Germany used balloons with instruments. They found that the air stops getting colder above about 11 kilometres."
+    "Before balloons, people sent up kites carrying instruments. In 1902 CE, Léon Teisserenc de Bort in France and Richard Assmann in Germany used balloons with instruments. They found that over Europe the air stops getting colder above about 11 kilometres. Near the Equator, over India, that height is higher, at about 16 kilometres."
    ],
    "perspectives": [],
    "one_view": "How a weather balloon works is measured and settled, and no one disputes it.",
@@ -69,9 +69,9 @@
    "concept": "Satellites look at the whole sky at once, from two kinds of orbit",
    "status": "defined",
    "definition": "A weather satellite is a spacecraft that photographs clouds and measures heat from space. A geostationary satellite stays above one spot of the Equator. A polar satellite goes over the poles.",
-   "description": "A geostationary satellite sits about 36,000 kilometres above the Equator. At that height it goes round exactly as fast as the Earth turns, so it stays over one place. It sees one side of the world all the time, and sends a new picture every 15 to 30 minutes. A polar satellite flies much lower, at about 800 kilometres, and goes over both poles. The Earth turns beneath it, so in a day it sees every place. It sees more closely, but each place only a few times a day. Satellites see clouds with sunlight, and at night they sense heat. A very cold cloud top means a very tall cloud, and tall clouds bring heavy rain.",
+   "description": "A geostationary satellite sits about 36,000 kilometres above the Equator. At that height it goes round exactly as fast as the Earth turns, so it stays over one place. It sees one side of the world all the time, and sends a new picture every 15 to 30 minutes. A polar satellite flies much lower, at about 800 kilometres, and goes over both poles. The Earth turns beneath it, so in a day it sees every place. It sees more closely, but each place only a few times a day. By day satellites see clouds with sunlight. By day and night they also sense heat. A very cold cloud top means a very tall cloud, and tall clouds bring heavy rain.",
    "examples": [
-    "India's INSAT satellites watch the Indian Ocean. In 2002 CE India launched Kalpana-1, its first satellite built only for weather, named after the astronaut Kalpana Chawla.",
+    "India's INSAT satellites watch the Indian Ocean. In 2002 CE India launched its first satellite built only for weather. It was renamed Kalpana-1 in 2003 CE, after the astronaut Kalpana Chawla.",
     "The first weather satellite, TIROS-1 of the United States, sent its first cloud pictures in April 1960 CE.",
     "Satellites can follow cloud shapes from one picture to the next and work out the wind."
    ],
@@ -131,7 +131,7 @@
    "definition": "Data assimilation is the step that blends new readings with the model's own last forecast, to give the best starting picture of the air.",
    "description": "Readings come from different places, at slightly different times, from different instruments. Some are a little wrong. Gaps are guessed. If all this is put straight into a model, the boxes do not fit each other. Wind blowing into a box with no way out makes nonsense. That was Richardson's trouble. So forecasters do a step before each forecast. They take the model's own forecast for this time, which has no gaps. They nudge it towards the new readings, and weigh each reading by how much they trust it. The result is the best picture of the air now, and it is a blend, never a pure measurement. A very large part of a forecaster's work is in this step.",
    "examples": [
-    "Satellites give about a million readings a day for a large model. Each is weighed by how far to trust it.",
+    "A large weather centre receives hundreds of millions of readings a day and uses tens of millions of them, most from satellites. Each is weighed by how far to trust it.",
     "A reading from a station that has been faulty for a week is trusted less.",
     "The step is a little like fitting a map together from many people's different descriptions of one street."
    ],
@@ -144,7 +144,7 @@
    "concept": "Tiny differences at the start grow into big differences later",
    "status": "defined",
    "definition": "Chaos in weather means that two starts which differ by a very small amount can lead to forecasts that, after some days, look nothing alike.",
-   "description": "In 1961 CE the American scientist Edward Lorenz ran a simple weather model on his computer. To save time he restarted a run from the middle, typing in a number rounded from 0.506127 to 0.506. The difference was less than one part in a thousand. For a short while the two runs matched. Then they drifted apart, and after about two months of model time they looked like two different weathers. In 1963 CE he wrote up the idea with a very small model of three equations. His helper, the programmer Ellen Fetter, ran many of the sums. If an error doubled every day, a 1 degree mistake would become 2, 4, 8 and 16 degrees in four days. That is only an example. In real air the growth is different in different places.",
+   "description": "In 1961 CE the American scientist Edward Lorenz ran a simple weather model on his computer. To save time he restarted a run from the middle, typing in a number rounded from 0.506127 to 0.506. The difference was less than one part in a thousand. For a short while the two runs matched. Then they drifted apart, and after a few months of model time they looked like two different weathers. In 1963 CE he wrote up the idea with a very small model of three equations. His helper, the programmer Ellen Fetter, ran many of the sums. If an error doubled every day, a 1 degree mistake would become 2, 4, 8 and 16 degrees in four days. That is only an example. In real air the growth is different in different places.",
    "examples": [
     "In 1972 CE Lorenz gave a talk with the title: does the flap of a butterfly's wings in Brazil set off a tornado in Texas? It made the 'butterfly effect' a famous phrase.",
     "The model has no chance in it at all. The same start always gives the same forecast.",
@@ -182,10 +182,10 @@
    "concept": "Forecasters run the model many times with tiny changes, to see how sure to be",
    "status": "defined",
    "definition": "An ensemble is a set of forecasts, all made by one model, each from a slightly different start. If the forecasts agree, forecasters are surer. If they spread out, they are less sure.",
-   "description": "Since no start is exact, forecasters make not one forecast but about 50. Each run begins from the best picture, with tiny changes of the size of the measuring errors. Then they look at the bunch. When all 50 runs send a cyclone to the same coast, the forecast is trusted. When the runs fan out, some to Odisha and some to Bangladesh, forecasters say so, and the warning area is wide. A forecast of rain with a chance of 70 in 100 usually means that about 70 of 100 runs showed rain. So the answer 'it depends' has become a number. The spread is as useful as the forecast itself.",
+   "description": "Since no start is exact, forecasters make not one forecast but about 50. Each run begins from the best picture, with tiny changes of the size of the measuring errors. Then they look at the bunch. When all 50 runs send a cyclone to the same coast, the forecast is trusted. When the runs fan out, some to Odisha and some to Bangladesh, forecasters say so, and the warning area is wide. A forecast of rain with a chance of 70 out of 100 usually means that about 35 of 50 runs showed rain. So the answer 'it depends' has become a number. The spread is as useful as the forecast itself.",
    "examples": [
     "Cyclone track maps show a 'cone'. It is wider far from today, because the runs spread out.",
-    "Cyclone Fani in 2019 CE was forecast days before she crossed the Odisha coast, and about a million people were moved to shelters.",
+    "Cyclone Fani in 2019 CE was forecast days before she crossed the Odisha coast, and over a million people were moved to shelters.",
     "The ensemble was a way to use chaos instead of fighting it."
    ],
    "perspectives": [],
@@ -212,15 +212,15 @@
    "concept": "A forecast is judged by many days, not by one",
    "status": "defined",
    "definition": "A probability forecast is reliable when, among all the days that got the same chance, the event happened about that share of times.",
-   "description": "Suppose a forecaster says 30 in 100 for rain on a day, and it stays dry. Was the forecast wrong? No single day can tell. To judge, collect all the days she said 30 in 100. If it rained on about 3 of every 10 of them, she was reliable. If it rained on 8 of 10, her numbers were too low, and if on none, too high. A forecaster who said 0 or 100 every time would be wrong sometimes and could never be fully right in a trustworthy way. The honest forecaster says how sure they are, and then is scored over a long run. This is how weather offices check their models, month after month.",
+   "description": "Suppose a forecaster says 30 out of 100 for rain on a day, and it stays dry. Was the forecast wrong? No single day can tell. To judge, collect all the days she said 30 out of 100. If it rained on about 3 of every 10 of them, she was reliable. If it rained on 8 of 10, her numbers were too low, and if on none, too high. A forecaster who said 0 or 100 every time would be wrong sometimes and could never be fully right in a trustworthy way. The honest forecaster says how sure they are, and then is scored over a long run. This is how weather offices check their models, month after month.",
    "examples": [
-    "Ten days each with a 20 in 100 chance should have about 2 rainy days. Zero or 5 rainy days would be a warning that the forecast is off.",
+    "Ten days each with a 20 out of 100 chance should have about 2 rainy days. Zero or 5 rainy days would be a warning that the forecast is off.",
     "A coin flipped ten times does not give exactly 5 heads. Ten days do not settle a forecast either.",
     "A forecast of 'it will rain' for a whole season is nearly useless. A forecast of how likely rain is on each day is worth far more."
    ],
    "perspectives": [],
    "one_view": "The way to score probability forecasts over many cases is agreed in statistics.",
-   "art": "A chart with ten sun-and-cloud icons under the label 30 in 100, three of them rainy.",
+   "art": "A chart with ten sun-and-cloud icons under the label 30 out of 100, three of them rainy.",
    "context": "This card shows how we can say a forecast is good when any single day can disagree."
   },
   {
@@ -242,7 +242,7 @@
    "concept": "Computer programs that learn from old weather are now forecasting too",
    "status": "debated",
    "definition": "An AI weather model is a computer program that finds patterns in decades of past weather. It uses them to forecast, without working out the laws of physics step by step.",
-   "description": "Since 2022 CE, several research teams have built programs trained on about 40 years of past weather maps. Examples include Pangu-Weather, FourCastNet and GraphCast. Once trained, they make a 10-day forecast in about a minute on one machine, where the physics models need a supercomputer for an hour. In tests, some beat the old models on many measures. But these programs have no physics inside them. Some forecasters worry that they may fail in rare events such as a record cyclone, because the program has not seen anything like it. So weather offices test them carefully, and some now run them next to the old models.",
+   "description": "Since 2022 CE, several research teams have built programs trained on about 40 years of past weather maps. Examples include Pangu-Weather, FourCastNet and GraphCast. Once trained, they make a 10-day forecast in about a minute on one machine, where the physics models need a supercomputer for hours. In tests, some beat the old models on many measures. But these programs have no physics inside them. Some forecasters worry that they may fail in rare events such as a record cyclone, because the program has not seen anything like it. So weather offices test them carefully, and some now run them next to the old models.",
    "examples": [
     "A physics model and an AI model may be used together, and when they agree the forecast is trusted more.",
     "An AI model learns from the physics models' own past results, so it depends on them.",
@@ -299,12 +299,12 @@
    "evidence": "The European Centre for Medium-Range Weather Forecasts and other offices keep scores of their forecasts every day for decades. The skill of the 5-day forecast has risen steadily."
   },
   {
-   "text": "Weather balloons rise to about 30 kilometres and show that the air stops getting colder above about 11 kilometres.",
+   "text": "Weather balloons rise to about 30 kilometres. They show that the air stops getting colder above a certain height, about 11 kilometres over Europe and about 16 over India.",
    "evidence": "Instruments sent up since 1902 CE have found the same layered pattern over every part of the world."
   },
   {
    "text": "Warnings of cyclones, based on satellite and model tracks, saved many lives in Odisha in 2019.",
-   "evidence": "About a million people were moved to shelters before Cyclone Fani crossed the coast, and far fewer died than in earlier cyclones of the same strength."
+   "evidence": "More than a million people were moved to shelters before Cyclone Fani crossed the coast. About 64 people died, against more than 10,000 in the super cyclone of 1999."
   }
  ],
  "challenging": [
@@ -340,7 +340,7 @@
    "hint": "Separate 'decided' from 'knowable', and ask what each word needs."
   },
   {
-   "q": "She said rain was likely, 70 in 100, and the day stayed dry. Was she wrong, or truthful about a day that happened to be dry?",
+   "q": "She said rain was likely, 70 out of 100, and the day stayed dry. Was she wrong, or truthful about a day that happened to be dry?",
    "kind": "deep",
    "hint": "Think about what you would have to count to find out, and how many days."
   },
@@ -379,11 +379,11 @@
   "title": "The Box in the Millet Field",
   "mins": 9,
   "read_aloud": true,
-  "note": "A made-up story set near Madurai, Tamil Nadu. Deepa, Ponnuthai and Dr. Revathi are imagined. What is real: weather balloons carry instrument boxes that can land in fields, and forecasters run a model about 50 times with tiny changes. What it is like to be a field or a cloud is not known to anyone.",
+  "note": "A made-up story set in inland Tamil Nadu. Deepa, Ponnuthai and Dr. Revathi are imagined. What is real: weather balloons carry instrument boxes that can land in fields, and forecasters run a model about 50 times with tiny changes. What it is like to be a field or a cloud is not known to anyone.",
   "text": [
    "The box landed in the millet field on a bright Tuesday morning, and Deepa, who was nine, found it before the birds did. It was light as a dried gourd, with a torn red balloon on a string and a small white parachute caught in the stalks.",
    "'Do not open it,' said Ponnuthai, who farmed the next plot. She turned the box over. A label in Tamil and English said that this was a weather instrument, and gave a number to call.",
-   "Deepa called. A woman answered from the weather office in Chennai. Her name was Dr. Revathi. 'Where did it land?' she asked, and laughed when Deepa said the millet field. 'It went up from our roof two days ago. It climbed about thirty kilometres, past the highest clouds. It sent us the temperature, the damp and the wind all the way up. Then the balloon burst, and your field caught it.'",
+   "Deepa called. A woman answered from the weather office in Chennai. Her name was Dr. Revathi. 'Where did it land?' she asked, and laughed when Deepa said the millet field. 'It went up from our station two days ago, and the wind carried it far to the west. It climbed about thirty kilometres, past the highest clouds. It sent us the temperature, the damp and the wind all the way up. Then the balloon burst, and your field caught it.'",
    "Deepa held the phone so that Ponnuthai could hear too. 'Thirty kilometres?' said Ponnuthai. 'My bullocks have not gone that far in their lives. Does the box know when it will rain?'",
    "'The box does not know,' said Dr. Revathi. 'But we give its numbers to a computer, along with thousands of others, from stations, ships and satellites. The computer cuts the sky above India into boxes, and works out what each box does in the next few minutes. Then it does it again, thousands of times.'",
    "'Then you can tell me if the rain will come on Thursday,' said Ponnuthai. 'I want to put in the groundnut seed.'",
@@ -410,17 +410,17 @@
   ]
  },
  "how_we_found_out": {
-  "story": "By 1890 CE people could tell the air gets colder as you climb a mountain. Many thought it kept getting colder all the way up, to the edge of the sky. It fitted what they felt on every hill. But nobody had been high enough to test it. Kites and balloons with a person in them could not go far, and the people died from cold and thin air. Around 1900 CE, Léon Teisserenc de Bort in France and Richard Assmann in Germany sent up light balloons. They carried a small recording instrument and no passenger. The balloons rose far higher than any person, then burst and fell, and the instruments were picked up and read. Teisserenc de Bort sent up hundreds. In 1902 CE both men reported that above about 11 kilometres the air stopped getting colder. It stayed the same, or even warmed. The shock was great, and so was the way it was found: by a cheap thing that went where no person could. In 1930 CE the Russian scientist Pyotr Molchanov sent up a balloon with a radio, so the readings came down at once. In 1960 CE the first weather satellite looked down from above.",
-  "who": "Léon Teisserenc de Bort, Richard Assmann, Pyotr Molchanov, and the team of the first weather satellite, TIROS-1",
+  "story": "By 1890 CE people could tell the air gets colder as you climb a mountain. Many thought it kept getting colder all the way up, to the edge of the sky. It fitted what they felt on every hill. But nobody had been high enough to test it. Kites and balloons with a person in them could not go far, and some of the people died from cold and thin air. Around 1900 CE, Léon Teisserenc de Bort in France and Richard Assmann in Germany sent up light balloons. They carried a small recording instrument and no passenger. The balloons rose far higher than any person, then burst and fell, and the instruments were picked up and read. Teisserenc de Bort sent up hundreds. In 1902 CE both men reported that above about 11 kilometres, over Europe, the air stopped getting colder. It stayed the same, or even warmed. The shock was great, and so was the way it was found: by a cheap thing that went where no person could. In 1930 CE the Russian scientist Pavel Molchanov sent up a balloon with a radio, so the readings came down at once. In 1960 CE the first weather satellite looked down from above.",
+  "who": "Léon Teisserenc de Bort, Richard Assmann, Pavel Molchanov, and the team of the first weather satellite, TIROS-1",
   "when": "About 1900 CE to 1960 CE",
   "wrong_idea": "That the air gets colder with height all the way up, because it does on every mountain a person can climb."
  },
  "roots": {
   "context": "We have followed a forecast from its readings to its limits. Now we ask what knowing and not knowing the future tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "In the Forks Test, two marbles started a finger-width apart should end in the same place after one fork. After three forks they should end in different places. Nothing was added to either roll, and the small gap simply grew at each fork. So a forecast that goes wrong need not come from a wrong rule or a careless forecaster. The weather can follow exact rules and still be impossible to see far ahead.",
+   "truth": "In the Forks Test, two marbles started a finger-width apart usually end in the same bin, or a bin next to it, after one block. After three blocks they usually end in different bins. If your tray does not do this, an honest 'no' is still a result. Nothing was added to either roll, and the small gap simply grew at each fork. So a forecast that goes wrong need not come from a wrong rule or a careless forecaster. The weather can follow exact rules and still be impossible to see far ahead.",
    "habit": "We think that if something follows exact rules, then we ought to be able to predict it, and that a wrong prediction means a mistake. The test separates 'exact' from 'predictable'.",
-   "evidence": "The marble followed the same tray and the same rules every time, and the ends still spread out as the forks increased."
+   "evidence": "The marble followed the same tray and the same rules every time, and the ends usually spread out as the forks increased."
   },
   "three": {
    "who_am_i": "You make small forecasts all day: where a ball will land, whether the bus will come. Many neuroscientists think the brain works by guessing ahead and then correcting itself. You do not need to be sure to act well, and you can learn from the days when you were wrong.",
@@ -441,7 +441,7 @@
    },
    {
     "source": "Tao Te Ching, chapter 64",
-    "teaching": "A tree that fills a man's arms grows from a tiny shoot, and a journey of a thousand miles starts beneath one's feet.",
+    "teaching": "A tree that fills a person's arms grows from a tiny shoot, and a journey of a thousand miles starts beneath one's feet.",
     "link": "Small beginnings become large endings. The marbles and the weather show this with numbers."
    }
   ],
@@ -554,7 +554,7 @@
    "term": "Snapshot",
    "meaning": "A set of readings taken at many places at the same moment.",
    "example": "India's weather office reads its stations at fixed hours, so Chennai and Delhi describe the same moment.",
-   "art": "A simple labelled drawing of this scene: india's weather office reads its stations at fixed hours, so Chennai and Delhi describe the same moment."
+   "art": "A simple labelled drawing of this scene: India's weather office reads its stations at fixed hours, so Chennai and Delhi describe the same moment."
   },
   {
    "term": "Weather station",
@@ -594,7 +594,7 @@
   },
   {
    "term": "Stratosphere",
-   "meaning": "The layer of air above about 11 kilometres, where the air stops getting colder as you climb.",
+   "meaning": "The layer of air above about 11 kilometres over Europe and about 16 over India, where the air stops getting colder as you climb.",
    "example": "Weather balloons burst high in the stratosphere.",
    "art": "A simple labelled drawing of this scene: weather balloons burst high in the stratosphere."
   },
@@ -602,7 +602,7 @@
    "term": "Satellite",
    "meaning": "A spacecraft that goes round the Earth.",
    "example": "INSAT satellites send cloud pictures of the Indian Ocean.",
-   "art": "A simple labelled drawing of this scene: iNSAT satellites send cloud pictures of the Indian Ocean."
+   "art": "A simple labelled drawing of this scene: INSAT satellites send cloud pictures of the Indian Ocean."
   },
   {
    "term": "Orbit",
@@ -613,8 +613,8 @@
   {
    "term": "Geostationary satellite",
    "meaning": "A satellite high above the Equator that goes round as fast as the Earth turns, so it stays over one place.",
-   "example": "It sends a new cloud picture of the same half of the world every 15 to 30 minutes.",
-   "art": "A simple labelled drawing of this scene: it sends a new cloud picture of the same half of the world every 15 to 30 minutes."
+   "example": "It sends a new cloud picture of the same large part of the world every 15 to 30 minutes.",
+   "art": "A simple labelled drawing of this scene: it sends a new cloud picture of the same large part of the world every 15 to 30 minutes."
   },
   {
    "term": "Polar orbit",
@@ -679,14 +679,14 @@
   {
    "term": "Probability",
    "meaning": "A number that says how likely something is.",
-   "example": "A chance of 70 in 100 means rain is likely, and not certain.",
-   "art": "A simple labelled drawing of this scene: a chance of 70 in 100 means rain is likely, and not certain."
+   "example": "A chance of 70 out of 100 means rain is likely, and not certain.",
+   "art": "A simple labelled drawing of this scene: a chance of 70 out of 100 means rain is likely, and not certain."
   },
   {
    "term": "Reliable forecast",
    "meaning": "A forecast whose chances come true about as often as it says, over many days.",
-   "example": "On days given 30 in 100, it should rain on about 3 days in every 10.",
-   "art": "A simple labelled drawing of this scene: on days given 30 in 100, it should rain on about 3 days in every 10."
+   "example": "On days given 30 out of 100, it should rain on about 3 days in every 10.",
+   "art": "A simple labelled drawing of this scene: on days given 30 out of 100, it should rain on about 3 days in every 10."
   },
   {
    "term": "Cyclone",
@@ -698,7 +698,7 @@
    "term": "Seasonal forecast",
    "meaning": "A forecast of whether a coming season will be wetter, drier, hotter or cooler than usual.",
    "example": "India's weather office gives a first monsoon forecast in April.",
-   "art": "A simple labelled drawing of this scene: india's weather office gives a first monsoon forecast in April."
+   "art": "A simple labelled drawing of this scene: India's weather office gives a first monsoon forecast in April."
   },
   {
    "term": "Quantum physics",
@@ -752,12 +752,12 @@
        "b": "The start, with gaps and faulty readings. The model, with boxes that are too wide. And errors that grow, which is chaos."
       },
       {
-       "f": "A forecaster said 50 in 100 for rain on 40 days. It rained on 38 of them. Was she reliable?",
+       "f": "A forecaster said 50 out of 100 for rain on 40 days. It rained on 38 of them. Was she reliable?",
        "b": "No. About 20 wet days were expected, and 38 is far more. Her chances were too low."
       },
       {
-       "f": "A forecaster always says 100 in 100 for rain. It rains on 60 of 100 days. Is she reliable?",
-       "b": "No. A chance of 100 in 100 must come true every time. She was wrong on 40 days."
+       "f": "A forecaster always says 100 out of 100 for rain. It rains on 60 of 100 days. Is she reliable?",
+       "b": "No. A chance of 100 out of 100 must come true every time. She was wrong on 40 days."
       },
       {
        "f": "A cyclone forms far out in the Bay of Bengal, 500 kilometres from any land station. Which tools can still see it?",
@@ -884,7 +884,7 @@
      "qty": 3
     },
     {
-     "item": "masking tape or strips of paper, to mark the start line and 8 bins of 3.5 centimetres each along the bottom edge",
+     "item": "masking tape or strips of paper, to mark the start line and 8 bins of 3 centimetres each along the bottom edge",
      "qty": 1,
      "buy": "b-tape"
     },
@@ -902,7 +902,7 @@
     },
     {
      "art": "The bottom edge of the tray with 8 numbered paper bins of equal width.",
-     "caption": "2. Along the bottom edge, tape 8 strips of paper, each 3.5 centimetres wide, and number them 1 to 8."
+     "caption": "2. Along the bottom edge, tape 8 strips of paper, each 3 centimetres wide, and number them 1 to 8."
     },
     {
      "art": "One round block stuck in the middle of the tray below the start marks.",
@@ -921,7 +921,7 @@
      "say": "We will roll a marble from two starts that are only a finger-width apart. Do you think the marble will end in the same place from both?",
      "kid": "Prop up the tray. Mark A and B a finger-width apart. Tape and number 8 bins.",
      "adult": false,
-     "parent": "A finger-width is about 1.5 centimetres. Test the tilt with one roll. The marble should reach the bottom in about 2 seconds. If it is slower, add a book. Keep marbles away from children under 5, who may put them in their mouths. Pick up any marble that rolls off the table."
+     "parent": "A finger-width is about 1.5 centimetres. Test the tilt with one roll. The marble should reach the bottom in about 1 to 2 seconds. If it is slower, add a book. Keep marbles away from children under 5, who may put them in their mouths. Pick up any marble that rolls off the table."
     },
     {
      "id": "s2",
@@ -1328,10 +1328,28 @@
     "Stand the gauge on a towel, indoors, and pour over a tray. Do not test it in a storm."
    ],
    "materials": [
-    "a straight-sided clear plastic bottle about 8 centimetres wide, with the top cut off by a grown-up",
-    "a small funnel, or the top part of the cut bottle turned upside down",
-    "a narrow clear jar or tube about 2 centimetres wide, such as a spice jar or a vial",
-    "a ruler, tape, a measuring jug marked in millilitres, a tumbler, a tray and a towel"
+    {
+     "item": "a straight-sided clear plastic bottle about 8 centimetres wide, with the top cut off by a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "a small funnel, or the top part of the cut bottle turned upside down",
+     "qty": 1,
+     "buy": "b-funnel"
+    },
+    {
+     "item": "a narrow clear jar or tube about 2 centimetres wide, such as a spice jar or a vial",
+     "qty": 1
+    },
+    {
+     "item": "a ruler, tape, a tumbler, a tray and a towel",
+     "qty": 1
+    },
+    {
+     "item": "a measuring jug marked in millilitres",
+     "qty": 1,
+     "buy": "b-jug"
+    }
    ],
    "setup": [
     {
@@ -1534,9 +1552,9 @@
     },
     {
      "t": "truefalse",
-     "p": "A forecaster who says 'rain, 100 in 100' on every day can never be called reliable unless it rains every day.",
+     "p": "A forecaster who says 'rain, 100 out of 100' on every day can never be called reliable unless it rains every day.",
      "a": true,
-     "why": "True. A reliable forecaster's chances come true as often as she says. A forecast of 100 in 100 must be right every time to be reliable.",
+     "why": "True. A reliable forecaster's chances come true as often as she says. A forecast of 100 out of 100 must be right every time to be reliable.",
      "outcome": 4
     },
     {
@@ -1569,12 +1587,12 @@
       },
       {
        "who": "A forecaster (an imagined view)",
-       "says": "I said 70 in 100. A dry day is one of the 30. My numbers are judged over many days, and not by one."
+       "says": "I said 70 out of 100. A dry day is one of the 30. My numbers are judged over many days, and not by one."
       }
      ],
      "ask": "Which view fits how forecasts are judged, and what would you count to decide?",
-     "a": "Answers vary. A strong answer prefers the forecaster's view, because a chance forecast is judged over many similar days. It says it would count the rainy days among all the 70 in 100 days.",
-     "why": "Both views are honest, but a single dry day cannot show that a 70 in 100 forecast was wrong.",
+     "a": "Answers vary. A strong answer prefers the forecaster's view, because a chance forecast is judged over many similar days. It says it would count the rainy days among all the 70 out of 100 days.",
+     "why": "Both views are honest, but a single dry day cannot show that a 70 out of 100 forecast was wrong.",
      "outcome": 4
     },
     {
@@ -1655,13 +1673,13 @@
      "t": "mcq",
      "p": "In 50 runs, 35 show rain. What chance would the forecaster most likely quote?",
      "opts": [
-      "70 in 100",
-      "35 in 100",
-      "50 in 100",
-      "85 in 100"
+      "70 out of 100",
+      "35 out of 100",
+      "50 out of 100",
+      "85 out of 100"
      ],
      "a": 0,
-     "why": "35 out of 50 is 35 divided by 50, which is 0.7, or 70 in 100.",
+     "why": "35 out of 50 is 35 divided by 50, which is 0.7, or 70 out of 100.",
      "outcome": 3
     },
     {
@@ -1695,7 +1713,7 @@
     },
     {
      "t": "mcq",
-     "p": "A forecaster gave 30 in 100 on 20 days, and it rained on 6 days. What does it show?",
+     "p": "A forecaster gave 30 out of 100 on 20 days, and it rained on 6 days. What does it show?",
      "opts": [
       "She gave chances that were too low",
       "Her chances look reliable, since 30 per cent of 20 is 6",
@@ -1708,15 +1726,15 @@
     },
     {
      "t": "mcq",
-     "p": "A forecaster gives a 20 in 100 chance on each of 5 days. It rains on none. What does that tell us?",
+     "p": "Five days each had a 20 out of 100 rain chance. It rained on none. What does that show?",
      "opts": [
       "Her chances were certainly too high",
       "Her chances were certainly too low",
       "Forecasts can never be checked",
-      "Too few days to judge: this happens a third of the time"
+      "Too few days: this happens a third of the time"
      ],
      "a": 3,
-     "why": "The chance of 5 dry days, each at 80 in 100, is 0.8 multiplied 5 times, about 0.33. That is not rare.",
+     "why": "The chance of 5 dry days, each at 80 out of 100, is 0.8 multiplied 5 times, about 0.33. That is not rare.",
      "outcome": 4
     },
     {
@@ -1794,15 +1812,15 @@
    "items": [
     {
      "t": "mcq",
-     "p": "Ten days each had a '10 in 100' rain chance. It rained on 4 of the ten. What is the best reading?",
+     "p": "Ten days each had a '10 out of 100' rain chance. It rained on 4 days. What is the best reading?",
      "opts": [
       "The chances were exactly right",
-      "Probably too low: 4 wet days is rare at 10 in 100",
+      "Probably too low: 4 wet days is rare",
       "Ten days can never tell us anything",
       "She must have been told the answer"
      ],
      "a": 1,
-     "why": "At 10 in 100, about 1 wet day in 10 is expected. Four or more happens about 1 time in 80 (about 1.3 per cent), so the chances were probably too low.",
+     "why": "At 10 out of 100, about 1 wet day in 10 is expected. Four or more happens about 1 time in 80 (about 1.3 per cent), so the chances were probably too low.",
      "outcome": 4
     },
     {
@@ -1876,7 +1894,7 @@
     },
     {
      "t": "fill",
-     "p": "Among all the days given a 70 in 100 chance, rain should fall on about ____ in every 100.",
+     "p": "Among all the days given a 70 out of 100 chance, rain should fall on about ____ in every 100.",
      "a": [
       "70",
       "seventy"
@@ -1925,7 +1943,7 @@
      "t": "draw",
      "p": "Draw a graph: quoted chance across, how often it happened up. Draw the line for a reliable forecaster.",
      "a": "A graph whose axes both run from 0 to 100, with a straight line from the bottom left corner to the top right corner.",
-     "why": "For a reliable forecaster, 30 in 100 comes true about 30 times in 100 and 80 about 80 times, so the points lie on a diagonal.",
+     "why": "For a reliable forecaster, the 30 out of 100 days are wet about 30 times, and the 80 out of 100 days about 80 times. So the points lie on a diagonal.",
      "outcome": 4
     },
     {
@@ -2035,10 +2053,10 @@
    "opts": [
     "Each step is a different weather office",
     "Computers can only count to a few minutes",
-    "Each step covers a few minutes, and the next starts from it",
-    "Ten days is too short for a model"
+    "Ten days is too short for a model",
+    "Each step covers a few minutes, and the next starts from it"
    ],
-   "a": 2,
+   "a": 3,
    "why": "The laws of motion and heat are used to move every box ahead a few minutes. The result of each step becomes the start of the next.",
    "outcome": 1
   },
@@ -2061,10 +2079,10 @@
    "opts": [
     "Real chance decided the weather",
     "The computer made a mistake in one run",
-    "Rounding always gives wrong answers",
-    "The rules are exact, and a small difference grows step by step"
+    "The rules are exact, and a small difference grows step by step",
+    "Rounding always gives wrong answers"
    ],
-   "a": 3,
+   "a": 2,
    "why": "This is chaos. The same start would give the same forecast every time, but a tiny difference at the start can grow into a big one.",
    "outcome": 2
   },
@@ -2092,12 +2110,12 @@
    "t": "mcq",
    "p": "Out of 40 runs of one model, 36 send a cyclone to the same coast. What can the forecaster say?",
    "opts": [
-    "She can warn that coast with good confidence",
+    "The 4 runs are the true ones",
     "She must wait until all 40 agree",
     "She should warn the other coast instead",
-    "The 4 runs are the true ones"
+    "She can warn that coast with good confidence"
    ],
-   "a": 0,
+   "a": 3,
    "why": "Most runs agree, so small errors did not change the track much. A few runs elsewhere still show some doubt, so she keeps watching.",
    "outcome": 3
   },
@@ -2116,28 +2134,28 @@
   },
   {
    "t": "mcq",
-   "p": "A forecaster gave '20 in 100' for rain on 50 days. It rained on 10 of them. What does this suggest?",
+   "p": "A forecaster gave '20 out of 100' for rain on 50 days. It rained on 10 of them. What does this suggest?",
    "opts": [
     "Her chances were too high",
-    "Her chances were too low",
+    "Reliable: 20 out of 100 of 50 days is 10",
     "One day tells us nothing, so no judgement is possible",
-    "Reliable: 20 in 100 of 50 days is 10"
+    "Her chances were too low"
    ],
-   "a": 3,
+   "a": 1,
    "why": "20 per cent of 50 is 10, and 10 days were wet. A reliable forecaster is judged over many days of the same chance.",
    "outcome": 4
   },
   {
    "t": "mcq",
-   "p": "A forecaster said '90 in 100' for rain. It stayed dry. Was she surely wrong?",
+   "p": "A forecaster said '90 out of 100' for rain. It stayed dry. Was she surely wrong?",
    "opts": [
     "Yes, because dry means wrong",
-    "No. One day cannot tell. Check all her 90 in 100 days",
+    "No, because forecasts are never checked",
     "Yes, because she should have said 100",
-    "No, because forecasts are never checked"
+    "No. One day cannot tell. Check all her 90 out of 100 days"
    ],
-   "a": 1,
-   "why": "A forecast of 90 in 100 is expected to be dry about 1 day in 10. Only many such days show whether her numbers are honest.",
+   "a": 3,
+   "why": "A forecast of 90 out of 100 is expected to be dry about 1 day in 10. Only many such days show whether her numbers are honest.",
    "outcome": 4
   },
   {
@@ -2193,7 +2211,7 @@
    "art": "A news map showing a cyclone track with a widening cone."
   },
   {
-   "text": "On a clear night, look at the sky and try to count how many of the lights are planes. Satellites, planes and stars look different. Notice how a moving light crosses the sky without blinking.",
+   "text": "On a clear night, look at the sky and try to count how many of the lights are planes. Satellites, planes and stars look different. Notice how a moving light crosses the sky without blinking. Do this from a terrace or window with a grown-up.",
    "art": "A child on a terrace looking at a night sky with a few moving lights."
   },
   {
@@ -2203,14 +2221,14 @@
  ],
  "ask_kids": [
   "What would you forecast for the sky at 5 this evening, and how sure are you out of 10?",
-  "If the forecast says 70 in 100 for rain, would you carry an umbrella? What would make you change your mind?",
+  "If the forecast says 70 out of 100 for rain, would you carry an umbrella? What would make you change your mind?",
   "Who do you know who reads the sky or the wind to plan their day? What do they look for?",
   "If you could know the weather three weeks ahead, who would want to know it first, and why?"
  ],
  "jokes": [
   {
    "j": "Why did the forecaster carry both a sunhat and an umbrella?",
-   "a": "She said 50 in 100, and she believes in both."
+   "a": "She said 50 out of 100, and she believes in both."
   },
   {
    "j": "What is a forecaster's favourite number?",
@@ -2221,7 +2239,7 @@
    "a": "To get a higher education."
   },
   {
-   "j": "What do you call a forecast of 100 in 100 rain in Cherrapunji?",
+   "j": "What do you call a forecast of 100 out of 100 rain in Cherrapunji?",
    "a": "A good guess."
   },
   {
@@ -2233,8 +2251,8 @@
    "a": "With a chance of change."
   },
   {
-   "j": "Why did the butterfly in Madurai get a letter from the weather office?",
-   "a": "It was told to stop flapping near the forecast."
+   "j": "Who did the weather office blame for the surprise shower in Madurai?",
+   "a": "Nobody. Too many butterflies were flapping to pick just one."
   },
   {
    "j": "What does a forecaster answer when you ask about the weather next month?",
@@ -2256,9 +2274,9 @@
    "why_maths": "Doubling is how a small error grows into a large one, and it shows why forecasts lose their detail so quickly."
   },
   {
-   "problem": "A model has boxes 10 kilometres wide. The Earth's surface is about 510 million square kilometres. How many boxes cover one layer, and how many in 100 layers?",
-   "answer": "5.1 million boxes in one layer, and 510 million in 100 layers.",
-   "explain": "One box covers 10 times 10, which is 100 square kilometres. 510 million divided by 100 is 5.1 million. Times 100 layers is 510 million.",
+   "problem": "A model has boxes 10 kilometres wide. The Earth's surface is about 510 million square kilometres. How many boxes cover one layer, and how many across 100 layers?",
+   "answer": "5.1 million boxes in one layer, and 510 million across 100 layers.",
+   "explain": "One box covers 10 times 10, which is 100 square kilometres. So 510 million square kilometres hold 5.1 million boxes. Times 100 layers is 510 million.",
    "math_unit": "math.number-sense.place-value.L5",
    "how": "a2",
    "context": "This problem counts the boxes of a whole weather model.",
@@ -2435,7 +2453,7 @@
     "It is made of thousands of small steps, each a few minutes long."
    ],
    [
-    "A forecast of 70 in 100 can be right even on a dry day.",
+    "A forecast of 70 out of 100 can be right even on a dry day.",
     true,
     "It says rain is likely, not certain."
    ],

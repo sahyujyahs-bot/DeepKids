@@ -131,7 +131,7 @@ South of the plains lies a huge triangle of high land, the Peninsular Plateau. I
 ### The Deccan was made by huge floods of lava about 66 million years ago · *defined*
 **Definition:** The Deccan Traps are thick layers of black volcanic rock called basalt, formed when lava poured out over a vast area. The name 'trap' comes from a Swedish word for stairs.
 
-About 66 million years ago, cracks opened in the ground of western India, and runny lava poured out. It came not once but again and again, for many thousands of years. Each flow cooled into a flat sheet of basalt, and the next flow covered it. The layers make steps on the hillsides, and the name 'traps' comes from the word for stairs. The lava covered a very large area. About half a million square kilometres remain, which is larger than the state of Maharashtra, and in places the lava is about two kilometres thick. This lava makes up much of the Deccan Plateau. The lava was fed by the hot source that now lies beneath Réunion island, as the Indian plate passed over it.
+About 66 million years ago, cracks opened in the ground of western India, and runny lava poured out. It came not once but again and again, over some hundreds of thousands of years. Each flow cooled into a flat sheet of basalt, and the next flow covered it. The layers make steps on the hillsides, and the name 'traps' comes from the word for stairs. The lava covered a very large area. About half a million square kilometres remain, which is larger than the state of Maharashtra, and in places the lava is about two kilometres thick. This lava makes up much of the Deccan Plateau. The lava was fed by the hot source that now lies beneath Réunion island, as the Indian plate passed over it.
 - e.g. The caves of Ellora and Ajanta are cut into Deccan basalt.
 - e.g. The steps in the hillsides near Mahabaleshwar and Pune are the edges of old lava flows.
 - e.g. Few living beings could have survived close to such eruptions, and gases from them changed the air.
@@ -145,11 +145,11 @@ When basalt is broken down by rain, heat and plant roots over thousands of years
 ### The same lava may have helped end the age of the dinosaurs, and scientists argue about it · *debated*
 **Definition:** A mass extinction is a time when a large share of all living kinds died out within a short span of geological time.
 
-About 66 million years ago, three out of every four kinds of living beings died out, including the big dinosaurs. This was also the time of the Deccan eruptions. It was also the time when a huge rock from space, about 10 kilometres wide, struck what is now Mexico, at a place called Chicxulub. In 1980 CE, Luis and Walter Alvarez and colleagues showed that a layer of clay of this age holds a rare metal, iridium. This metal is common in space rocks. Most scientists say the impact was the main cause. Others, such as Gerta Keller and, more recently, researchers using precise dating of the lava, say that the volcanoes harmed the world's climate before the impact. They may have been a major cause. Many scientists now think that both mattered.
+About 66 million years ago, three out of every four kinds of living beings died out, including the big dinosaurs. This was also the time of the Deccan eruptions. It was also the time when a huge rock from space, about 10 kilometres wide, struck what is now Mexico, at a place called Chicxulub. In 1980 CE, Luis Alvarez, Walter Alvarez, Frank Asaro and Helen Michel showed that a layer of clay of this age holds a rare metal, iridium. This metal is common in space rocks. Most scientists say the impact was the main cause. Others, such as Gerta Keller and, more recently, researchers using precise dating of the lava, say that the volcanoes harmed the world's climate before the impact. They may have been a major cause. Many scientists now think that both mattered.
 - e.g. Gases from huge eruptions can cool the Earth for a time and then warm it for much longer.
 - e.g. Not all living beings died. Birds, who are the living kin of some dinosaurs, survived.
 - e.g. Some dinosaur fossils and eggs are found in the lava country of central India.
-- **Luis and Walter Alvarez and colleagues, 1980 CE:** A rock from space struck the Earth, and the dust and fires caused the extinction.
+- **Luis Alvarez, Walter Alvarez, Frank Asaro and Helen Michel, 1980 CE:** A rock from space struck the Earth, and the dust and fires caused the extinction.
 - **Gerta Keller and others:** The Deccan eruptions changed the climate over thousands of years, and caused or helped cause the extinction.
 - **Many scientists today:** The eruptions weakened life first, and the impact finished the job, so both played a part.
 ### The Western and Eastern Ghats frame the plateau, and the Palakkad Gap breaks the west wall · *defined*
@@ -162,7 +162,7 @@ The Western Ghats run for about 1,600 kilometres from Gujarat to Kanyakumari, cl
 ### Most rivers of the plateau flow east to the Bay of Bengal, though they begin near the west coast · *defined*
 **Definition:** A river's course follows the slope of the land. The plateau slopes down from west to east, so rivers that begin high in the Western Ghats cross the whole peninsula.
 
-The Godavari starts near Nashik, and the Krishna near Mahabaleshwar. The Kaveri starts in the hills of Kodagu in Karnataka. All three begin within about 100 kilometres of the Arabian Sea, yet they flow east for 800 to 1,500 kilometres to the Bay of Bengal. They cross the plateau because it is tilted, high in the west and low in the east. On the way they cut through the Eastern Ghats and build large deltas at the coast. The Kaveri delta is the rice bowl of Tamil Nadu. The Narmada and the Tapi are exceptions. They flow west in long valleys, and enter the Arabian Sea in wide mouths and not deltas. Rivers of the plateau are rain-fed, so they swell in the monsoon and shrink in the dry season.
+The Godavari starts near Nashik, and the Krishna near Mahabaleshwar. The Kaveri starts in the hills of Kodagu in Karnataka. All three begin within about 150 kilometres of the Arabian Sea, yet they flow east for 800 to 1,500 kilometres to the Bay of Bengal. They cross the plateau because it is tilted, high in the west and low in the east. On the way they cut through the Eastern Ghats and build large deltas at the coast. The Kaveri delta is the rice bowl of Tamil Nadu. The Narmada and the Tapi are exceptions. They flow west in long valleys, and enter the Arabian Sea in wide mouths and not deltas. Rivers of the plateau are rain-fed, so they swell in the monsoon and shrink in the dry season.
 - e.g. The Kallanai, or Grand Anicut, is a stone dam on the Kaveri built about 2,000 years ago. It is still in use and spreads the river's water into the delta.
 - e.g. The Godavari delta and the Krishna delta in Andhra Pradesh are among India's best rice lands.
 - e.g. A short river on the west coast tumbles down the Ghats in a few days of travel.
@@ -201,7 +201,7 @@ The Himalaya blocks the cold, dry winds of Central Asia, so northern India's win
 
 Where there is much rain and heat, as in the Western Ghats, Kerala, the north-east and the Andaman Islands, tall, thick tropical rainforests grow. Where rain falls only in one season, as in much of central India, trees such as teak and sal drop their leaves in the dry months. Where rain is scant, as in the Thar and the dry Deccan, thorny scrub and grasses grow. On the coasts and deltas, mangrove forests, such as the Sundarbans, Bhitarkanika in Odisha and Pichavaram in Tamil Nadu, grow in salty mud. On the Himalaya, forests change with height, from oak and rhododendron, to pine and deodar, and above them grass meadows and bare rock and snow. A change in height can be like a journey to a cooler country.
 - e.g. A walk up a Himalayan slope of 3,000 metres passes through forests like those found over thousands of kilometres of latitude.
-- e.g. Wet forests of Agumbe in Karnataka get about 7,000 millimetres of rain.
+- e.g. Wet forests of Agumbe in Karnataka get more than 7,000 millimetres of rain.
 - e.g. The Sundarbans is the only mangrove forest known to be home to tigers.
 ### Each landform holds different resources, and different crops grow on each · *defined*
 **Definition:** A natural resource is something from nature that people use, such as soil, water, minerals, forests and wind.
@@ -230,13 +230,13 @@ The Western Ghats are a World Heritage Site and hold many living beings found no
 - The Kosi river has shifted its course many tens of kilometres across the plain within a few centuries. *How we know:* Old maps and satellite pictures show the river's old beds and the places it flooded after changing course.
 
 ## How we found out
-**William Lambton, George Everest, Radhanath Sikdar and the many Indian surveyors of the Great Trigonometrical Survey, 1802 CE to 1865 CE.** By the early 1800s CE the British Survey of India set out to measure the whole country. It used a chain of triangles from Kanyakumari to the Himalaya, called the Great Trigonometrical Survey. Its teams carried heavy brass instruments across forests and rivers for decades. In 1802 CE William Lambton started from Madras and measured the first base line. After him George Everest led the work. In 1852 CE Radhanath Sikdar, a mathematician of Bengal on the survey team, calculated that a peak then called Peak XV was higher than any other. He found it to be about 8,840 metres high. Before that, many people had thought that Kangchenjunga was the highest mountain. The wrong idea was believable, since from the Indian side Kangchenjunga looks highest. The peak was later named Everest in 1865 CE, though local peoples already had names for it, Chomolungma in Tibetan and Sagarmatha in Nepali. The land of India was mapped by hand, step by step, and often by people whose names were left out.  
+**William Lambton, George Everest, Radhanath Sikdar and the many Indian surveyors of the Great Trigonometrical Survey, 1802 CE to 1865 CE.** By the early 1800s CE the British Survey of India set out to measure the whole country. It used a chain of triangles from Kanyakumari to the Himalaya, called the Great Trigonometrical Survey. Its teams carried heavy brass instruments across forests and rivers for decades. In 1802 CE William Lambton started from Madras and measured the first base line. After him George Everest led the work. In 1852 CE Radhanath Sikdar, a mathematician of Bengal on the survey team, is credited with a finding. He worked out that a peak then called Peak XV was higher than any other. The survey later gave its height as about 8,840 metres. Before that, many people had thought that Kangchenjunga was the highest mountain. The wrong idea was believable, since from the Indian side Kangchenjunga looks highest. The peak was later named Everest in 1865 CE, though local peoples already had names for it, Chomolungma in Tibetan and Sagarmatha in Nepali. The land of India was mapped by hand, step by step, and often by people whose names were left out.  
 *What people believed before:* That Kangchenjunga was the world's highest mountain, since from the Indian side it looked highest.
 
 ## Challenging perspectives
 - **The dry bed of the Ghaggar-Hakra was the Vedic river Saraswati.** (Many Indian archaeologists and some geologists; *debated*)  
   For: The old bed is a large river channel, and many Harappan sites lie along it. Satellite pictures show buried river beds.  
-  Against: Other scholars say that the river Saraswati of the Rig Veda may be another river. They add that the Ghaggar-Hakra was already weak when the Vedic texts were composed.
+  Against: Other scholars say that the river Saraswati of the Rig Veda may be another river. Some add that the Ghaggar-Hakra was already weak when the Vedic texts were composed.
 - **The whole Western Ghats should be treated as an ecologically sensitive area.** (The Gadgil panel of 2011 CE, against the Kasturirangan committee of 2013 CE; *debated*)  
   For: The whole range is connected through its rivers and forests, and damage in one part harms others.  
   Against: A strict rule over such a wide area is hard to enforce and may harm livelihoods, so a smaller, stricter area is wiser.
@@ -287,7 +287,7 @@ The first morning was Tamil Nadu, with red earth and coconut palms and the Easte
 
 'Lava!' said Meenakshi. 'Where is the volcano?'
 
-'Gone,' said Aunty Janaki. 'Long gone. Sixty-six million years ago the ground cracked open, and lava poured out over half of western India. The soil is what the rock became. It holds water like a sponge, so cotton grows even when the rain stops.'
+'Gone,' said Aunty Janaki. 'Long gone. Sixty-six million years ago the ground cracked open, and lava poured out a huge part of western and central India. The soil is what the rock became. It holds water like a sponge, so cotton grows even when the rain stops.'
 
 Across the aisle a young woman looked up from her book. She was Bidisha, from Assam, going back to her research on tea. 'It also swells and cracks, so houses on it crack too,' she said. 'A gift with a cost.' Meenakshi wrote that down.
 
@@ -301,7 +301,7 @@ In the morning, the land was flat as a table, and green. A man in a bright turba
 
 The land flattened further. Villages grew closer together. Aunty Janaki said that thousands of years ago, cities with straight lanes and brick drains had stood somewhere on these plains, along rivers, because the soil was rich and the water was near. Meenakshi wrote 'flat as a table' and then crossed it out. The fields only looked flat, Gurpreet said. Water poured here would run slowly towards the sea.
 
-On the second evening, the sky cleared after a day of haze, and far to the north there was something white on the horizon, above the clouds. It was not a cloud. Meenakshi pressed her face to the window. 'The Himalaya,' said Gurpreet. 'You do not see it often from here. The dust and the haze hide it.'
+On the second evening, the sky cleared after a day of haze, and far to the north there was something white on the horizon, above the clouds. It was not a cloud. Meenakshi pressed her face to the window. 'The Himalaya,' said Gurpreet. 'You do not see it often from here. The dust and the haze hide it, and after rain washes the air people sometimes catch a glimpse.'
 
 'How far is it?' she asked. 'Let us say two hundred kilometres,' said Bidisha, 'though from a moving train I am only guessing.' 'And it is more than six kilometres high.'
 
@@ -362,19 +362,19 @@ In Delhi, her cousin's family met them on the platform. Meenakshi hugged them, a
   *Parent says:* Watch the water as it runs. Where does it vanish? Does any water reach the end?  
   *Child mode:* Pour the water on dry sand. Measure how far it ran. Do this 3 times.
   - Ask: Where did the water go? (good: Into the sand. It sank down through the gaps.; It did not reach the end of the groove.)
-  - Note: On dry sand the water usually vanishes within about 5 to 15 centimetres. If it runs much farther, your sand may be damp or packed. Dry it on a tray for a day.
+  - Note: On dry sand we estimate that the water vanishes within about 5 to 15 centimetres. This is a guess, not a measured result. If it runs much farther, your sand may be damp or packed. Dry it on a tray for a day.
 - **s4 (9 min)**  
   *Parent does:* Packed soil test. Empty the sand into a bowl. Fill the trough with packed damp soil, and press it down with the back of a spoon. Draw the same groove. Pour 100 millilitres over 10 seconds. Mark and measure how far the water runs. Smooth the groove and do this 3 times.  
   *Parent says:* Is the water running farther on soil? Why do you think it does not sink as fast?  
   *Child mode:* Pack the soil. Pour the water. Measure how far it ran. Do this 3 times.
   - Ask: How far did the water run on soil? (good: Much farther than on sand, almost to the end of the groove.; Soil has very small gaps and holds the water on top.)
-  - Note: On packed damp soil the water should usually run 25 to 40 centimetres, most of the groove, and may pool at the end. If the soil swallows the water, press it down harder or use soil with more clay. If it is dry, dampen it with a few spoons of water.
+  - Note: On packed damp soil we estimate that the water runs 25 to 40 centimetres, most of the groove, and may pool at the end. These distances are guesses, so write down what you really see. If the soil swallows the water, press it down harder or use soil with more clay. If it is dry, dampen it with a few spoons of water.
 - **s5 (8 min)**  
   *Parent does:* Soaked sand test. Put the sand back in the trough. Pour about 600 millilitres of water slowly over the whole trough, until the sand looks dark and shiny. Wait 2 minutes. Spoon out any pool at the low end. Draw the groove again and pour 100 millilitres over 10 seconds. Mark and measure how far it runs. Do this 3 times.  
   *Parent says:* The sand is already full of water. Do you think the new water will run farther or vanish sooner?  
   *Child mode:* Soak the sand. Pour the water. Measure how far it ran. Do this 3 times.
   - Ask: Did the water run farther on soaked sand than on dry sand? (good: Yes, much farther.; The gaps in the sand were already full, so the water stayed on top.)
-  - Note: Soaked sand usually carries the water 20 to 40 centimetres, much farther than dry sand. If the groove collapses, draw it gently and a little wider.
+  - Note: We estimate that soaked sand carries the water 20 to 40 centimetres, much farther than dry sand. Your numbers may differ. If the groove collapses, draw it gently and a little wider.
 - **s6 (4 min)**  
   *Parent does:* Fill in the table. Compare the three grounds. Ask your child to write what they thought, what they saw and why. Then put the sand and soil back in a pot or a bag, and wipe the tray.  
   *Parent says:* The water was the same each time. So what made it vanish on one ground and run on another?  
@@ -471,7 +471,7 @@ In Delhi, her cousin's family met them on the platform. Meenakshi hugged them, a
   *Parent does:* Smooth dry sand in the trough, 4 centimetres deep. Draw a finger-wide groove 40 centimetres long. Prop the top end up by about 3 centimetres. Pour 100 millilitres over 10 seconds, and measure how far the water runs. Do this 3 times, with fresh sand each time.  
   *Parent says:* How far does the water get on plain dry sand? Why does it not reach the end?  
   *Child mode:* Make a plain sand groove. Pour 100 millilitres. Measure how far it runs.
-  - Note: On dry sand the water usually stops within 5 to 15 centimetres. This is the problem to solve. Real canals across sandy land lose water in the same way.
+  - Note: On dry sand we estimate that the water stops within 5 to 15 centimetres. Write what you really see. This is the problem to solve. Real canals across sandy land lose water in the same way.
 - **ch1s2 (14 min) · grown-up needed**  
   *Parent does:* Try the usual fixes one at a time. Line the groove with a plastic strip. Line it with kitchen foil. Press a layer of clay about 1 centimetre thick into the groove. Pour 100 millilitres each time and measure how far the water runs. Do each 3 times.  
   *Parent says:* Which lining carries the water farthest? Why does a lining help?  
@@ -580,7 +580,7 @@ In Delhi, her cousin's family met them on the platform. Meenakshi hugged them, a
    **Answer:** ['rock', 'rocks']. *Why:* Rock decides the soil, the minerals and how water moves.
 8. (sort) Sort each statement as known or still debated.  
    **Answer:** Rivers build plains from mountain soil → Known; The Ghaggar-Hakra was the Saraswati of the Vedas → Still debated; Sand lets water through in minutes → Known; How best to protect the Western Ghats → Still debated; India should have two time zones → Still debated. *Why:* The first kinds come from measurement. The others are argued by people with different aims.
-9. (mcq) Gurpreet and Meenakshi say that the ground decides what grows. Is that fully true?  
+9. (mcq) Gurpreet says that the ground decides what grows. Is that fully true?  
    Options: Yes. Nothing else matters / Partly. Water, heat and people's choices also decide / No. The ground decides nothing / It is only true in deserts  
    **Answer:** Partly. Water, heat and people's choices also decide. *Why:* Ground matters a great deal, but canals, wells, seeds and markets also change what grows.
 10. (draw) Draw a map of India with arrows for three snow-fed rivers and three plateau rivers. Show the way each flows.  
@@ -616,25 +616,25 @@ In Delhi, her cousin's family met them on the platform. Meenakshi hugged them, a
    Options: About 15 minutes / About 15 hours / About 1 hour / About 4 hours  
    **Answer:** About 1 hour. *Why:* The Sun moves 15 degrees of longitude each hour, so 15 degrees means about 1 hour.
 5. (mcq) Which order lists the Himalayan ranges from south to north?  
-   Options: Himadri, Himachal, Shiwalik / Shiwalik, Himachal, Himadri / Himachal, Shiwalik, Himadri / Shiwalik, Himadri, Himachal  
+   Options: Shiwalik, Himachal, Himadri / Himadri, Himachal, Shiwalik / Himachal, Shiwalik, Himadri / Shiwalik, Himadri, Himachal  
    **Answer:** Shiwalik, Himachal, Himadri. *Why:* The low Shiwalik hills lie at the south edge, the Himachal is in the middle, and the high Himadri is in the north.
 6. (mcq) Why do the Indus, Ganga and Brahmaputra flow all year?  
-   Options: They have no sources / Rain falls every day in the mountains / The sea pushes water up them / Melting snow and ice add water in the dry season  
+   Options: They have no sources / Melting snow and ice add water in the dry season / The sea pushes water up them / Rain falls every day in the mountains  
    **Answer:** Melting snow and ice add water in the dry season. *Why:* These rivers begin in snow and ice in or near the Himalaya, so they have water when rain-fed rivers are low.
 7. (mcq) Why are mountain passes important?  
-   Options: They are low gaps where people can cross a range / They are the tops of the highest peaks / They are deep lakes / They are rivers of snow  
+   Options: They are rivers of snow / They are the tops of the highest peaks / They are deep lakes / They are low gaps where people can cross a range  
    **Answer:** They are low gaps where people can cross a range. *Why:* A mountain is hard to cross, but a pass gives a way through. Traders, travellers and roads use them.
 8. (mcq) Why are the northern plains so fertile?  
    Options: Volcanoes burst out there / The sea left salt on them / Rivers laid down fine soil carried from the mountains / No one ever ploughs them  
    **Answer:** Rivers laid down fine soil carried from the mountains. *Why:* Alluvium is fine, deep and rich in plant food. Each flood adds a new thin layer.
 9. (mcq) A river slows down on flat land. What does it do with the soil it carries?  
-   Options: It drops it, and slowly builds up a plain / It carries it back up the mountain / It turns it into rock at once / It keeps it forever  
+   Options: It carries it back up the mountain / It drops it, and slowly builds up a plain / It turns it into rock at once / It keeps it forever  
    **Answer:** It drops it, and slowly builds up a plain. *Why:* A slow river cannot carry as much, so the load settles. Over millions of years the dropped soil builds a plain.
 10. (mcq) What is the Deccan's black soil made from?  
-   Options: Wind-blown desert sand / Soil carried by the Ganga / Burnt forest / Lava rock that has broken down  
+   Options: Lava rock that has broken down / Soil carried by the Ganga / Burnt forest / Wind-blown desert sand  
    **Answer:** Lava rock that has broken down. *Why:* The Deccan was made by floods of lava. Rain, heat and roots break the basalt into dark, clay-rich soil.
 11. (mcq) Why does black soil suit cotton?  
-   Options: It never gets wet / It holds water for months after the rain / It is made of sand / It has no clay  
+   Options: It never gets wet / It has no clay / It is made of sand / It holds water for months after the rain  
    **Answer:** It holds water for months after the rain. *Why:* Black soil is clay-rich and holds water, so a crop can grow after the rain has stopped.
 12. (mcq) Why do the Godavari, Krishna and Kaveri flow east?  
    Options: The sea pushes them east / They begin in the Eastern Ghats / The plateau tilts down from west to east / The wind blows them east  
@@ -643,10 +643,10 @@ In Delhi, her cousin's family met them on the platform. Meenakshi hugged them, a
    Options: Sand is full of gaps, and the hot air dries the water / Rain never reaches the Thar / The river turns into a lake / It is blocked by a dam  
    **Answer:** Sand is full of gaps, and the hot air dries the water. *Why:* Water sinks through the gaps of sand and also evaporates in the heat, so the river runs out of water.
 14. (mcq) Why is the land behind the Western Ghats drier than the coast?  
-   Options: The Ghats make rain at every point / The Ghats lift the wind, which drops its rain on the coast / Wind never blows east / The sea is salty  
+   Options: The Ghats make rain at every point / The sea is salty / Wind never blows east / The Ghats lift the wind, which drops its rain on the coast  
    **Answer:** The Ghats lift the wind, which drops its rain on the coast. *Why:* Wind that is forced up the hills cools and drops its rain on the coast side. The air that crosses the top is dry.
 15. (mcq) Which pairing of land and crop is right?  
-   Options: Pearl millet on the Himalaya and cotton in the Thar / Rice in the Thar and cotton on snow / Wheat on lava and pearl millet on the plains / Cotton on black soil and pearl millet in the Thar  
+   Options: Pearl millet on the Himalaya and cotton in the Thar / Cotton on black soil and pearl millet in the Thar / Wheat on lava and pearl millet on the plains / Rice in the Thar and cotton on snow  
    **Answer:** Cotton on black soil and pearl millet in the Thar. *Why:* Each place offers a ground, water and climate. Cotton likes water-holding black soil, and pearl millet suits dry sandy land.
 
 ## Applications
@@ -679,11 +679,11 @@ In Delhi, her cousin's family met them on the platform. Meenakshi hugged them, a
 
 ## Jokes
 - Why did the geography teacher bring a ladder to class? *To reach the high plateau.*
-- Why does Everest never get tired? *It is always at rest.*
+- Why do geologists never say the Himalaya is finished? *Because it is still on the rise.*
 - What is the one clock in the Thar that never needs a battery? *A sand clock, because the sand keeps running.*
 - Why are mountain passes so popular? *Everyone wants to go through them.*
 - Why is a delta like a maths lesson? *It is triangular and it is all about change.*
-- Why do the plains always win the quiz? *They are very well grounded.*
+- Why did the farmer from the plains win the quiz? *She was very well grounded.*
 - Why was the surveyor never lonely? *She always had a good triangle of friends.*
 - What do you call a river that flows only in July? *A seasonal worker.*
 - Why did the farmer choose cotton for the black soil? *It was good ground for the job.*
@@ -700,7 +700,7 @@ The Ground Under My Feet (sci.planet-earth.L5): Topic-level song
 ## Links
 
 ## Things to buy
-- [Clean dry sand, about 5 kilograms](https://www.amazon.in/s?k=play+sand+5+kg) (material): For the Vanishing River Test and the challenge. Fine builder's sand or play sand costs about ₹100 to ₹250. Used in e1, ch1. Instead, use dry rava or rice, or sand from a toy shop. Dry any damp sand on a tray for a day.
+- [Clean dry sand, about 4 kilograms](https://www.amazon.in/s?k=play+sand+5+kg) (material): For the Vanishing River Test and the challenge. Fine builder's sand or play sand costs about ₹100 to ₹250. Used in e1, ch1. Instead, use dry rava or rice, or sand from a toy shop. Dry any damp sand on a tray for a day.
 - [A long narrow plastic box or trough, about 45 centimetres long](https://www.amazon.in/s?k=long+narrow+plastic+storage+box+45+cm) (material): To hold the sand and soil in the Vanishing River Test. Costs about ₹100 to ₹300. Used in e1, ch1. Instead, line a long cardboard box with a plastic bag, or use a baking tray with a rim.
 - [A measuring cup or dosing cup marked in millilitres](https://www.amazon.in/s?k=measuring+cup+ml+small) (material): To pour 100 millilitres each time. Costs about ₹50 to ₹150. Used in e1, ch1. Instead, mark a tumbler at 100 millilitres once with tape after measuring with a syringe or a cup of known size.
 - [A children's atlas of India or a wall map of India's physical features](https://www.amazon.in/s?k=school+atlas+india+physical+map) (book): For the map tracing and the passport project. A school atlas costs about ₹100 to ₹400. Used in a1, a2, p1. Instead, use a phone map in terrain view, or a map page from an old school book.
