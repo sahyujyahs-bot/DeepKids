@@ -297,12 +297,12 @@
     }
    ],
    "art": "A cut-away head with a tiny square sensor on the top of the brain and a cable leading to a robot arm.",
-   "context": "People still argue whether surprising is the same as creative. They also ask whether the program did the creating, or the people and games behind it."
+   "context": "Brain-computer interfaces are still in research trials with a small number of people, not yet everyday medicine."
   },
   {
    "concept": "Can a machine be creative?",
    "status": "debated",
-   "description": "An artificial neuron is one sum and one threshold. A real neuron has thousands of inputs on a tree of branches. Different branches can do their own small calculations. In 2021 David Beniaguev, Idan Segev and Michael London tried to copy one computer model of a real cortical neuron. They needed a network five to eight layers deep. So one real neuron may be more like a whole small network than like one artificial neuron.",
+   "description": "In 1843 Ada Lovelace wrote about Charles Babbage's planned Analytical Engine. She said it could do whatever we know how to order it to perform, but had no power of originating anything. In 1950 Alan Turing called this Lady Lovelace's objection, and argued against it. In 2016 a team at DeepMind, led by David Silver, set the Go program AlphaGo against Lee Sedol, a master with 18 world titles. AlphaGo had been adjusted with thousands of human games, then with many games against copies of itself. In game two it played Move 37, which its makers' numbers said a person would choose about once in 10,000 times. In game four Lee Sedol played Move 78, also about 1 in 10,000, and it surprised the program. Were these moves creative?",
    "examples": [
     "Move 37 surprised the world's best players.",
     "Lee Sedol's own Move 78 in game four surprised the AlphaGo program."
@@ -326,12 +326,12 @@
     }
    ],
    "art": "A Go board with one white stone glowing on the right side, and an old paper page of Lovelace's notes beside it.",
-   "context": "People still argue whether surprising is the same as creative, and whether the creating was done by the program or by the people and games behind it."
+   "context": "People still argue whether surprising is the same as creative. They also ask whether the program did the creating, or the people and games behind it."
   },
   {
    "concept": "Is a real neuron like an artificial one?",
    "status": "debated",
-   "description": "An artificial neuron is one sum and one threshold. A real neuron has thousands of inputs on a tree of branches. Different branches can do their own small calculations. In 2021 David Beniaguev, Idan Segev and Michael London asked how big an artificial network must be to copy one computer model of a real cortical neuron. They needed a network five to eight layers deep. So one real neuron may be more like a whole small network than like one artificial neuron.",
+   "description": "An artificial neuron is one sum and one threshold. A real neuron has thousands of inputs on a tree of branches. Different branches can do their own small calculations. In 2021 David Beniaguev, Idan Segev and Michael London tried to copy one computer model of a real cortical neuron. They needed a network five to eight layers deep. So one real neuron may be more like a small network than like one artificial neuron.",
    "examples": [
     "One artificial neuron: one sum.",
     "One real neuron: like a network of several layers."
@@ -1798,7 +1798,7 @@
       "Lovelace's notes",
       "Rosenblatt's perceptron",
       "Fukushima's neocognitron",
-      "AlphaGo beats Lee Sedol"
+      "AlphaGo plays Lee Sedol"
      ],
      "why": "1843, 1958, 1980 and 2016.",
      "outcome": 5

@@ -170,7 +170,7 @@ The babblers behind Anjali's kitchen and the whales off Dominica do one thing in
 - Science (idea): Japanese tits respond to call order, and understand new combinations.
 - Science (debated): Whether any animal combination is the same as human grammar is argued.
 - Science (open): What sperm whale codas mean is not known.
-- Other view, Linguists who hold that grammar is uniquely human: To them, animal combinations are interesting, but the endless nesting of sentences inside sentences is what makes language, and no other animal has been shown to do it.
+- Other view, Linguists who hold that grammar is uniquely human: They see animal combinations as interesting. For them, language needs endless sentences inside sentences, and no other animal has been shown to do that.
 - Practice, Listen for a conversation (3 min): Sit near a window and close your eyes. Breathe slowly three times. Now listen for two birds calling back and forth. Do not name them. Just notice when one calls and another calls after.
 - Ask: If a bird understands a combination she has never heard, what might be happening inside her? What can science say, and what can it not say?
 - Ask: What is a meaning you have shared with someone without using words?
@@ -401,7 +401,7 @@ Ammamma looked out at the seven brown birds, turning over leaves and chattering.
    **Answer:** ['the hidden speaker: plays the recorded call', 'the tit flying in: the listener responding', 'the watcher: records what the listener does']. *Why:* Every playback test has a sound source, a listener and a recorder.
 13. (perspective) Do Japanese tits have grammar?  
    **Answer:** Answers vary. A strong answer picks a side and names a test, such as trying longer combinations.. *Why:* Both sides use the same facts but disagree about what grammar needs.
-14. (write) Name one feature of language that marmosets seem to share with humans.  
+14. (write) Name one feature of language that marmosets seem to share with people.  
    **Answer:** They use name-like calls for each other, which they learn from their family.. *Why:* Learned labels for individuals are one feature of language.
 15. (truefalse) Scientists have found patterns in sperm whale codas, but not yet what the codas mean.  
    **Answer:** True. *Why:* True. They have found patterns, such as rubato and ornament, but not meanings.
@@ -544,12 +544,12 @@ Ammamma looked out at the seven brown birds, turning over leaves and chattering.
 - Have you ever understood something new that nobody taught you? How did you work it out?
 
 ## Jokes
-- Why did the scientist toss a coin before every playback? *So the order was left to luck, and the only thing flipping was the coin.*
+- Why did the scientist toss a coin before every playback? *So that luck, not hope, picked the order.*
 - What do you call a long story about whales? *A tale with a tail.*
 - What did the child write on page one of her babbler dictionary? *'Kek'. Page two was a bit longer.*
 - What did the researcher say after the tits ignored the backwards call? *Well, that's the wrong order of things.*
 - What did the sound recordist say as she left the whale research boat? *Click you later!*
-- Why did the linguist love the tit study? *It had order, it had rules, and it had no commas.*
+- Why did the linguist love the Japanese bird study? *Order mattered, and so did the rules.*
 - Why did the bird scientist bring a stopwatch to the playback? *Because in this test, timing was everything.*
 - What does a whale scientist call a very good ending? *A coda.*
 

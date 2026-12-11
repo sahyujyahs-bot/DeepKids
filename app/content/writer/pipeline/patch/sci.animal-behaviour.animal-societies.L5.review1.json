@@ -169,18 +169,13 @@
     {
      "concept": "A rank order means fewer fights",
      "status": "idea",
-     "description": "When animals live together, they keep meeting at the same food and the same shade. If every meeting were a fight, they would all be hurt. In many groups the same animals meet again and again, and each learns who gives way to whom. Scientists call this pattern a rank order, or dominance hierarchy. It is a record of who steps back, not a ruler giving orders. Once it is settled, most quarrels end with a look or a step back. Thorleif Schjelderup-Ebbe, a Norwegian scientist, first described it in hens about a hundred years ago. Rank orders are found in fish, birds, insects and mammals. Animals lower in rank still get food: they wait or eat second. Rank is also not the same as leading. Who wins at a fruit tree and who chooses where the group travels can be different animals.",
+     "description": "When animals live together, they keep meeting at the same food and the same shade. If every meeting were a fight, they would all be hurt. In many groups the same animals meet again and again, and each learns who gives way to whom. Scientists call this pattern a rank order, or dominance hierarchy. It records who steps back. It is not a ruler giving orders. Once it is settled, most quarrels end with a look or a step back. A Norwegian scientist, Thorleif Schjelderup-Ebbe, first described it in hens about a hundred years ago. Rank orders are found in fish, birds, insects and mammals. Animals lower in rank still get food: they wait or eat second. Rank is not the same as leading, because who wins at a fruit tree and who picks the way can be different animals.",
      "examples": [
       "Hens peck less once the pecking order is settled.",
       "A crow lower in rank waits until a higher-ranking crow has eaten, then eats.",
-      "Mothers who start a paper wasp nest together settle which of them lays the eggs in a few short clashes, then live peacefully.",
-      "Wild baboon troops with GPS collars moved off when several baboons pulled the same way, not only when the highest-ranking one did."
+      "Mothers who start a paper wasp nest together settle which of them lays the eggs in a few short clashes, then live peacefully."
      ],
      "perspectives": [
-      {
-       "who": "Strandburg-Peshkin and colleagues, 2015",
-       "explanation": "In wild baboons, the troop followed when several initiators agreed, so leading was shared and was not just the job of the highest-ranking animal."
-      },
       {
        "who": "Researchers who study dominance, such as Eli Strauss and Daizaburo Shizuka",
        "explanation": "A rank order is a useful summary of many meetings, but ranks change with age, health and who is nearby, so it should not be read as a fixed ladder."
@@ -251,7 +246,7 @@
       },
       {
        "who": "Careful bonobo researchers",
-       "explanation": "Female strength is clear in some wild groups. It varies between groups, and more studies are needed."
+       "explanation": "Female strength is clear in some wild groups. It differs between groups, so more studies are needed."
       }
      ],
      "art": "A hyena clan with a female and her cub in front, a group of bonobo females facing a male, and meerkats on lookout.",
@@ -459,11 +454,11 @@
     },
     {
      "text": "Rank is not the same as leading.",
-     "evidence": "Wild baboons tracked with GPS moved when several initiators agreed, not just the highest-ranking animal (Strandburg-Peshkin and colleagues, 2015)."
+     "evidence": "Wild baboons tracked with GPS collars moved when several baboons pulled the same way, not only when the highest-ranking one did (Strandburg-Peshkin and colleagues, 2015)."
     },
     {
      "text": "In many species, females and their relatives form the steady core of the group.",
-     "evidence": "Elephant families, spotted hyena clans and resident orca groups are built around related females, and older orca females lead in hard salmon years (Brent and colleagues, 2015)."
+     "evidence": "DNA from herds, decades of whale records and long clan studies all find steady cores of related females."
     }
    ]
   },
@@ -655,7 +650,7 @@
        "id": "s1",
        "mins": 5,
        "context": "This is the first step of the Give-Way Table. You choose the spot and make your guess.",
-       "do": "Choose a spot where birds already feed or gather, such as a tree in fruit, a puddle, or a corner where a neighbour already scatters grain. Put nothing out. Write your guessed order from top bird to bottom bird, with a reason.",
+       "do": "Choose a spot where birds already feed, such as a tree in fruit or a puddle. Put nothing out. Write your guessed order from top bird to bottom bird, with a reason.",
        "say": "We are looking for who gives way, not who is biggest.",
        "kid": "Write your guessed order and why.",
        "ask": [
@@ -711,7 +706,7 @@
        ]
       }
      ],
-     "backup": "If you see fewer than 10 clear give-ways in total, watch a third session, or choose a busier place such as a fruiting tree, a puddle after rain, a market corner or a tea stall where birds already gather."
+     "backup": "If you see fewer than 10 give-ways, watch a third time. Or pick a busier place, such as a fruiting tree or a tea stall."
     },
     {
      "id": "e2",
@@ -767,7 +762,7 @@
        "mins": 5,
        "context": "This is the first step of the Hawk or Dove test. You learn the rules and make your guess.",
        "do": "Write the rules on a card. Hawk meets dove: hawk gets 4 points, dove gets 0. Dove meets dove: each gets 2. Hawk meets hawk: each scores minus 3. Write your guess and reason.",
-       "say": "The prize is 4 points. A hawk fight costs 10 points of injury, shared by two hawks, so each averages 4 minus 10, divided by 2, which is minus 3.",
+       "say": "The prize is 4 points and a fight costs 10. Two hawks share that: 4 minus 10 is minus 6, and half of it is minus 3 each.",
        "kid": "Write the rules and your guess."
       },
       {
@@ -907,7 +902,7 @@
       }
      ],
      "safety": "Watch from a window, balcony or path. Keep at least 5 metres away, never approach a nest, and put out no food.",
-     "backup": "If you cannot find a singing bird, choose any bird who returns to the same perch, such as a crow, a myna or a koel, and map the perches she uses and the birds she chases."
+     "backup": "If you find no singing bird, pick any bird who returns to one perch, such as a crow or a myna."
     }
    ]
   },
@@ -927,7 +922,7 @@
      "context": "This is a card game about Hamilton's rule. Each card describes an animal who could help a relative at a cost. Players work out whether helping pays, using relatedness times benefit compared with cost.",
      "setup": [
       {
-       "caption": "1. Print or write out the 16 cards, and a relatedness chart: mother and child one half, sister or brother one half, half-sister one quarter, grandchild one quarter, aunt and niece one quarter, cousin one eighth.",
+       "caption": "1. Write out the 16 cards and a chart: parent, child or sibling one half; half-sibling, grandchild, aunt or nephew one quarter; cousin one eighth.",
        "art": "Sixteen cards and a small chart of family fractions."
       },
       {
@@ -1107,7 +1102,7 @@
       "Draw your design as a map before you try it."
      ],
      "your_turn": "Draw your food design. Test it with a helper placing the crow. Write how many of the 6 small birds could eat, and which rule of territory your design used.",
-     "context": "This is a design challenge about territory. Food in one heap is easy to guard. Food spread out is not worth guarding, because one animal cannot guard it all.",
+     "context": "This is a design challenge about territory. Food in one heap is easy to guard. Food spread out is not worth guarding, because one animal cannot guard so many places.",
      "setup": [
       {
        "caption": "1. The problem: one paper crow guards a single heap of food on a model terrace.",
@@ -1167,7 +1162,7 @@
      "title": "The Ant Trail Diary: five days at one crack in the wall",
      "days": 5,
      "mins": 80,
-     "context": "The ants in a colony share out the work with nobody giving orders. In this project you find one ant trail near your home and watch it at the same time for five days. You count ants at two marks, draw the trail, and notice how the colony shares its work. You only watch: you put no food out. Class 3 tested sugar with ants.",
+     "context": "The ants in a colony share out the work with nobody giving orders. In this project you find one ant trail near your home and watch that trail at the same time for five days. You count ants at two marks, draw the trail, and notice how the colony shares its work. You only watch: you put no food out. Class 3 tested sugar with ants.",
      "materials": [
       {
        "item": "a notebook and a pencil",
@@ -1297,7 +1292,7 @@
         {
          "q": "The queen is the mother of the colony and lays the eggs. Does she steer the trail?",
          "good": [
-          "No. No single ant steers it.",
+          "No. No single ant steers the line.",
           "Each ant follows a smell left by others, and together that makes the line."
          ]
         }
@@ -1636,7 +1631,7 @@
       },
       {
        "t": "count",
-       "p": "In a bag of 1 hawk and 9 doves, a hawk token meets a dove token. How many points does the hawk get?",
+       "p": "One hawk token meets a dove token. How many points does the hawk get?",
        "a": "4",
        "why": "Hawk meets dove: the hawk plan takes the whole prize of 4.",
        "outcome": 3
@@ -2009,7 +2004,7 @@
      "p": "A magpie robin chases other magpie robins from a garden with plenty of food, but lets birds pass in a garden with almost none. Which idea fits?",
      "opts": [
       "A bird always defends wherever she sits",
-      "A bird defends a space when what it gives is worth the effort",
+      "A bird defends a space when the space is worth the effort",
       "A bird defends only against bigger birds",
       "A bird defends at random"
      ],
@@ -2219,6 +2214,14 @@
     {
      "j": "Why does the hawk and dove game use a bag?",
      "a": "So nobody can peek at who is drawn next."
+    },
+    {
+     "j": "What do you call a rank order drawn in a notebook?",
+     "a": "A ladder with no climbing."
+    },
+    {
+     "j": "Why do ant trail counters bring a timer?",
+     "a": "Because one minute is the same length for everyone."
     }
    ]
   },
@@ -2392,13 +2395,6 @@
      "why": "To see a meerkat group where members share the care of the pups."
     },
     {
-     "title": "New study finds female bonobos join forces to fend off males",
-     "channel": "DW Africa",
-     "mins": 2,
-     "youtube": "lut2EdDji40",
-     "why": "To see how female bonobos in the wild act together, from a news report on a study."
-    },
-    {
      "title": "A Feast For Baboons",
      "channel": "Radiolab",
      "mins": 5,
@@ -2415,7 +2411,7 @@
     "deep_truth": {
      "truth": "A society is not run only by the strongest. It is held up by who stands behind whom, often by mothers and grandmothers, and its way of life can change.",
      "habit": "We think the biggest or toughest always ends up on top, in animals and in people.",
-     "evidence": "Tiny macaque daughters outrank big monkeys because their families back them, older female orcas lead in hard years, and the Forest Troop stayed calm for ten years after every original male had gone."
+     "evidence": "Small macaque daughters outrank big monkeys because their families back them. Older female orcas lead in hard years. The Forest Troop stayed calm for ten years."
     },
     "three": {
      "who_am_i": "You are held up by the people who stand behind you, as Pori was held up by her mother and aunts.",
@@ -2443,11 +2439,6 @@
       "source": "Ubuntu, a teaching of southern Africa",
       "teaching": "A person is a person through other people.",
       "link": "No animal in a society stands alone. Rank, safety and help all come from the others around you."
-     },
-     {
-      "source": "Khasi tradition, Meghalaya",
-      "teaching": "In Khasi families, descent and the family home pass through the mother's line.",
-      "link": "Societies of people, like those of elephants and hyenas, can be built around mothers and their relatives."
      }
     ],
     "science": [

@@ -1379,7 +1379,7 @@
     },
     {
      "t": "write",
-     "p": "Name one feature of language that marmosets seem to share with humans.",
+     "p": "Name one feature of language that marmosets seem to share with people.",
      "lines": 2,
      "a": "They use name-like calls for each other, which they learn from their family.",
      "why": "Learned labels for individuals are one feature of language.",
@@ -2018,7 +2018,7 @@
  "jokes": [
   {
    "j": "Why did the scientist toss a coin before every playback?",
-   "a": "So the order was left to luck, and the only thing flipping was the coin."
+   "a": "So that luck, not hope, picked the order."
   },
   {
    "j": "What do you call a long story about whales?",
@@ -2037,8 +2037,8 @@
    "a": "Click you later!"
   },
   {
-   "j": "Why did the linguist love the tit study?",
-   "a": "It had order, it had rules, and it had no commas."
+   "j": "Why did the linguist love the Japanese bird study?",
+   "a": "Order mattered, and so did the rules."
   },
   {
    "j": "Why did the bird scientist bring a stopwatch to the playback?",
@@ -2311,7 +2311,7 @@
   ],
   "other_view": {
    "who": "Linguists who hold that grammar is uniquely human",
-   "view": "To them, animal combinations are interesting, but the endless nesting of sentences inside sentences is what makes language, and no other animal has been shown to do it."
+   "view": "They see animal combinations as interesting. For them, language needs endless sentences inside sentences, and no other animal has been shown to do that."
   },
   "practice": {
    "title": "Listen for a conversation",

@@ -87,7 +87,7 @@ When you plan to move your hand, neurons in your motor cortex fire in patterns. 
 - **Pat Bennett, who took part in a speech trial:** She wrote that the technology could help people who cannot speak stay connected to the wider world.
 - **Many doctors and ethics experts:** Brain implants need surgery and careful long-term care, so their risks must be weighed for each person, and brain signals must stay private.
 ### Can a machine be creative? · *debated*
-An artificial neuron is one sum and one threshold. A real neuron has thousands of inputs on a tree of branches. Different branches can do their own small calculations. In 2021 David Beniaguev, Idan Segev and Michael London tried to copy one computer model of a real cortical neuron. They needed a network five to eight layers deep. So one real neuron may be more like a whole small network than like one artificial neuron.
+In 1843 Ada Lovelace wrote about Charles Babbage's planned Analytical Engine. She said it could do whatever we know how to order it to perform, but had no power of originating anything. In 1950 Alan Turing called this Lady Lovelace's objection, and argued against it. In 2016 a team at DeepMind, led by David Silver, set the Go program AlphaGo against Lee Sedol, a master with 18 world titles. AlphaGo had been adjusted with thousands of human games, then with many games against copies of itself. In game two it played Move 37, which its makers' numbers said a person would choose about once in 10,000 times. In game four Lee Sedol played Move 78, also about 1 in 10,000, and it surprised the program. Were these moves creative?
 - e.g. Move 37 surprised the world's best players.
 - e.g. Lee Sedol's own Move 78 in game four surprised the AlphaGo program.
 - **Ada Lovelace:** A machine follows the steps we give it. Anything new comes from the people who set it up.
@@ -95,7 +95,7 @@ An artificial neuron is one sum and one threshold. A real neuron has thousands o
 - **Lee Sedol:** After seeing Move 37 he said he changed his mind and now thought the program was creative.
 - **Margaret Boden, who studies creativity:** An idea is creative if it is new, surprising and valuable. By that test Move 37 might count, but people still disagree about what that says about a program.
 ### Is a real neuron like an artificial one? · *debated*
-An artificial neuron is one sum and one threshold. A real neuron has thousands of inputs on a tree of branches. Different branches can do their own small calculations. In 2021 David Beniaguev, Idan Segev and Michael London asked how big an artificial network must be to copy one computer model of a real cortical neuron. They needed a network five to eight layers deep. So one real neuron may be more like a whole small network than like one artificial neuron.
+An artificial neuron is one sum and one threshold. A real neuron has thousands of inputs on a tree of branches. Different branches can do their own small calculations. In 2021 David Beniaguev, Idan Segev and Michael London tried to copy one computer model of a real cortical neuron. They needed a network five to eight layers deep. So one real neuron may be more like a small network than like one artificial neuron.
 - e.g. One artificial neuron: one sum.
 - e.g. One real neuron: like a network of several layers.
 - **David Beniaguev, Idan Segev and Michael London:** Single neurons in the cortex are far more powerful than the simple units used in artificial networks.
@@ -478,7 +478,7 @@ Kavya grinned and wrote in her notebook: The beans settled on a rule by fixing m
 7. (sort) Sort each as a feature of the number 8 or not.  
    **Answer:** a loop at the top → Feature of 8; a loop at the bottom → Feature of 8; a straight tail → Not a feature of 8; the two loops touching → Feature of 8. *Why:* Networks learn features like these in their middle layers.
 8. (order) Put these in the order they happened.  
-   **Answer:** ["Lovelace's notes", "Rosenblatt's perceptron", "Fukushima's neocognitron", 'AlphaGo beats Lee Sedol']. *Why:* 1843, 1958, 1980 and 2016.
+   **Answer:** ["Lovelace's notes", "Rosenblatt's perceptron", "Fukushima's neocognitron", 'AlphaGo plays Lee Sedol']. *Why:* 1843, 1958, 1980 and 2016.
 9. (count) With weights 1 and 2 and threshold 6, what smell score makes a mango with softness 0 ripe?  
    **Answer:** 3. *Why:* 0 plus 3 times 2 is 6, which reaches the threshold.
 10. (draw) Draw a blink board grid for the letters A to Z, with the most common letters first.  

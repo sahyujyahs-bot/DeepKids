@@ -1,0 +1,35 @@
+{
+ "unit": "sci.mind.brains-and-computers.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "In 1843 Ada Lovelace wrote about Charles Babbage's planned Analytical Engine. She said it could do whatever we know how to order it to perform, but had no power of originating anything. In 1950 Alan Turing called this Lady Lovelace's objection, and argued against it. In 2016 a team at DeepMind, led by David Silver, set the Go program AlphaGo against Lee Sedol, a master with 18 world titles. AlphaGo had been adjusted with thousands of human games, then with many games against copies of itself. In game two it played Move 37, which its makers' numbers said a person would choose about once in 10,000 times. In game four Lee Sedol played Move 78, also about 1 in 10,000, and it surprised the program. Were these moves creative?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.context",
+   "value": "People still argue whether surprising is the same as creative. They also ask whether the program did the creating, or the people and games behind it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.context",
+   "value": "Brain-computer interfaces are still in research trials with a small number of people, not yet everyday medicine."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "An artificial neuron is one sum and one threshold. A real neuron has thousands of inputs on a tree of branches. Different branches can do their own small calculations. In 2021 David Beniaguev, Idan Segev and Michael London tried to copy one computer model of a real cortical neuron. They needed a network five to eight layers deep. So one real neuron may be more like a small network than like one artificial neuron."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.a",
+   "value": [
+    "Lovelace's notes",
+    "Rosenblatt's perceptron",
+    "Fukushima's neocognitron",
+    "AlphaGo plays Lee Sedol"
+   ]
+  }
+ ]
+}
