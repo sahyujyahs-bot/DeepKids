@@ -796,24 +796,24 @@
      "title": "12 sea and rain cards (front is the question, back is the answer and the reason)",
      "items": [
       {
-       "f": "It is an El Niño year. The trade winds ease. Where does the warm water go?",
-       "b": "East, along the Equator towards Peru. It is no longer held in the west."
+       "f": "The thermocline lies deeper in the west than in the east. What does that say about the warm layer?",
+       "b": "The warm layer is thick in the west and thin in the east, so a small change in the wind acts fast in the east."
       },
       {
        "f": "It is an El Niño year. Peru's coast has floods. What happens to Indonesia's rain?",
        "b": "Indonesia is drier. The rain moved east with the warm water."
       },
       {
-       "f": "The warm patch moves east in an El Niño. What often happens to India's June to September rain?",
-       "b": "It is often weaker. The rising air has moved east, and some air sinks over India."
+       "f": "What carries a change from the Pacific across the world to India?",
+       "b": "The air. Great loops of rising and sinking air link the places."
       },
       {
-       "f": "In an El Niño year, which season brings most of Tamil Nadu's rain: June to September, or October to December?",
-       "b": "October to December, the northeast monsoon. It is a different season with different winds."
+       "f": "What is a neutral year?",
+       "b": "A year that is neither El Niño nor La Niña. The warm water sits in the west and the winds blow as usual."
       },
       {
-       "f": "It is a La Niña year. The trade winds are stronger. What happens to the warm water?",
-       "b": "More of it is heaped in the west, near Indonesia."
+       "f": "Name two tools that watch the Pacific for an El Niño.",
+       "b": "Buoys anchored along the Equator, and satellites."
       },
       {
        "f": "In a La Niña year, what happens off Peru to the cold, food-rich water?",
@@ -824,16 +824,16 @@
        "b": "An El Niño. Warm water spread east and cold water stopped rising."
       },
       {
-       "f": "Which comes first, weaker wind or warm water moving east?",
-       "b": "Neither alone. Each pushes the other, in a feedback. A burst of wind far to the west can start it."
+       "f": "A burst of wind far in the west pushes warm water east beneath the surface. What carries it?",
+       "b": "A Kelvin wave, a slow wave under the sea."
       },
       {
-       "f": "Why can forecasters see an El Niño coming months ahead?",
-       "b": "A slow wave under the sea carries the warm water east. There is time to see it with buoys and satellites."
+       "f": "Name one cause of a weak monsoon that is not El Niño.",
+       "b": "A late start, long breaks in the rain, or the Indian Ocean's own swing."
       },
       {
-       "f": "India's summer monsoon fails, but there is no El Niño. Is that possible?",
-       "b": "Yes. A late start, long breaks and the Indian Ocean's own swing also matter."
+       "f": "The Indian Ocean has its own see-saw of sea temperature. What is it called?",
+       "b": "The Indian Ocean Dipole. It can add to or cancel the effect of an El Niño."
       },
       {
        "f": "A friend says dry fields at home and floods far away are only chance. What would you check?",
@@ -1443,13 +1443,11 @@
     },
     {
      "t": "fill",
-     "p": "In a usual year the Pacific is warm in the ____ and cooler in the east.",
+     "p": "The layer where warm sea water meets cold deep water is called the ____.",
      "a": [
-      "west",
-      "western part",
-      "western Pacific"
+      "thermocline"
      ],
-     "why": "Wind pushes the warm water west, where it is heaped near Indonesia.",
+     "why": "The thermocline lies deeper in the west and shallower in the east.",
      "outcome": 0
     },
     {
@@ -1479,9 +1477,9 @@
     },
     {
      "t": "truefalse",
-     "p": "In an El Niño the trade winds get stronger than usual.",
+     "p": "During an El Niño, cold water rises strongly off Peru.",
      "a": false,
-     "why": "False. In an El Niño the trade winds weaken, and the warm water is no longer held in the west.",
+     "why": "False. The thermocline flattens, so cold water no longer rises easily off Peru, and the fish catch can drop.",
      "outcome": 1
     },
     {
@@ -2395,8 +2393,8 @@
  ],
  "warmup": [
   {
-   "q": "Which way do the trade winds blow along the Pacific Equator?",
-   "a": "From east to west."
+   "q": "Which ocean's warm water spreads east in an El Niño?",
+   "a": "The Pacific Ocean's."
   },
   {
    "q": "What is upwelling?",
@@ -2407,12 +2405,12 @@
    "a": "The boy. It was named by fishers who saw warm water at Christmas."
   },
   {
-   "q": "Which season brings most of Tamil Nadu's yearly rain?",
-   "a": "The northeast monsoon, October to December."
+   "q": "Who named El Niño, and why?",
+   "a": "Fishers of Peru, who saw warm water arrive around Christmas."
   },
   {
-   "q": "What is a feedback?",
-   "a": "A push that comes back and changes the thing that made it."
+   "q": "What is the Walker circulation?",
+   "a": "A great loop of air over the Pacific, rising over the warm west and sinking over the cool east."
   },
   {
    "q": "How many states does the Pacific have in the usual scoring?",

@@ -128,7 +128,7 @@ A rat gets food for every lever press. Then the food stops. The rat tries a few 
 ### Teaching with rewards works, and teaching with fear has costs · *defined*
 **Definition:** Reward-based training gives something wanted when an animal does the right thing. Aversive training uses fear or pain to stop the wrong thing. The evidence favours reward-based training for many animals.
 
-Many trainers use rewards. Some use pain, loud noises or fear. In 2020 CE a team led by Ana Catarina Vieira de Castro in Portugal studied dogs in training schools. Dogs trained with fear showed more signs of stress during training, such as lip-licking and a lowered body. They were also more pessimistic in a test than dogs trained with rewards. Veterinary behaviour groups now advise reward-based training. Some trainers argue that mild corrections work too. Wildlife and zoo keepers also use rewards, because a frightened animal is harder to treat. In India, welfare groups ask that elephants and other working animals be trained and kept without harsh tools.
+Many trainers use rewards. Some use pain, loud noises or fear. In 2020 CE a team led by Ana Catarina Vieira de Castro in Portugal studied dogs in training schools. Dogs trained with fear showed more signs of stress during training, such as lip-licking and a lowered body. They were also more pessimistic in a test than dogs trained with rewards. Veterinary behaviour groups now advise reward-based training. Some trainers argue that mild corrections work too. Wildlife and zoo keepers also use rewards, because a frightened animal is harder to treat. Some animal welfare groups in India ask that elephants and other working animals be trained and kept without harsh tools.
 - e.g. A dog who is rewarded for coming back to a call learns to come back gladly.
 - e.g. A dog who is shouted at for running off may learn to hide from the shouting person, and not to stay.
 - e.g. A zoo keeper trains an animal to put out a foot for a check-up with rewards, with no force.
@@ -146,7 +146,7 @@ In 1948 CE, B. F. Skinner put hungry pigeons in boxes and gave them food every 1
 ### Do animals learn only when rewarded? Rats learned a maze for no reward · *debated*
 **Definition:** Latent learning is learning that does not show until there is a reason to use it. A cognitive map is a picture of a place kept in the animal's brain.
 
-In 1930 CE, Edward Tolman and Charles Honzik at Berkeley put rats into a maze with many turns. One group always found food at the end. A second group never found food and wandered. A third group found no food for ten days, then found food on day 11. The first group improved steadily. The second did not. But the third group, after their first food, quickly ran the maze as well as the first group within a day or two. So these rats had learned the maze all along, and showed it only when it paid. Tolman called it a cognitive map. In 1971 CE John O'Keefe found brain cells in rats that fire at particular places.
+In 1930 CE, Edward Tolman and Charles Honzik at Berkeley put rats into a maze with many turns. One group always found food at the end. A second group never found food and wandered. A third group found no food for ten days, then found food on day 11. The first group improved steadily. The second improved only a little. But the third group, after their first food, quickly ran the maze as well as the first group within a day or two. So these rats had learned the maze all along, and showed it only when it paid. Tolman called it a cognitive map. In 1971 CE John O'Keefe found brain cells in rats that fire at particular places.
 - e.g. Rats that wandered a maze for ten days with no food ran it well within two days of food appearing.
 - e.g. You know the way to the shop from walking past it, though nothing rewarded you for it.
 - e.g. A crow who has flown over a town many times can fly straight to a new food source.
@@ -156,7 +156,7 @@ In 1930 CE, Edward Tolman and Charles Honzik at Berkeley put rats into a maze wi
 ### A being's own habits can beat the reward: instinctive drift · *defined*
 **Definition:** Instinctive drift is a trained animal's return to her own natural habits, even when they cost her the reward.
 
-Marian and Keller Breland trained raccoons to put coins into a small box for food. A raccoon who held two coins began to rub them together and dip them, instead of dropping them in, though this delayed her food. The Brelands reported this in 1961 CE and called it instinctive drift. Raccoons rub and dip food while feeding, and the coins had become like food in her behaviour. They found similar drift in pigs, who rooted the coins. So rewards do not write on a blank body. The body brings its own habits, and they pull. John Garcia's taste links, described in an earlier lesson, are a second case of what a body is ready to learn.
+Marian and Keller Breland trained raccoons to put coins into a small box for food. A raccoon who held two coins began to rub them together and dip them, instead of dropping them in, though this delayed her food. The Brelands reported this in 1961 CE and called it instinctive drift. Raccoons rub and dip food while feeding, and the coins had become like food in her behaviour. They found similar drift in pigs, who rooted the coins. So rewards do not write on a blank body. The body brings its own habits, and they pull. A body also seems ready to link a taste with later sickness, as the ice cream study under 'Mostly agreed' shows. That is a second case of what a body is ready to learn.
 - e.g. A raccoon rubs coins together instead of dropping them into the box.
 - e.g. A pig roots a wooden coin along the ground instead of carrying it to a piggy bank.
 - e.g. A dog trained to fetch may still shake the toy as if she had caught prey.
@@ -196,7 +196,7 @@ In 2009 CE, Julian Finn, Tom Tregenza and Mark Norman reported on veined octopus
 - e.g. A veined octopus carried a coconut shell far across the sea floor to use later as a shelter.
 - e.g. Kandula the elephant rolled a box under hanging fruit and stood on it to reach.
 - e.g. Most of an octopus's nerve cells are in her arms, so each arm tastes and touches on its own.
-- **Julian Finn and colleagues, in 2009 CE:** The octopus carried a shell for later use, which looks like planning for a future need. It is one of the first signs of tool use in a creature without a backbone.
+- **Julian Finn and colleagues, in 2009 CE:** The octopus carried a shell for later use, which looks like planning for a future need. The researchers called it tool use in an animal without a backbone, and other scientists debate whether that name fits.
 - **Scientists who urge caution:** A shell used as a shelter may be an extension of what an octopus does with any object that can hide her. Having a plan in mind is a bigger claim than the video shows.
 ### How to read an animal's mind fairly: the rule of caution, and its critics · *debated*
 **Definition:** Morgan's canon says to explain an action by the simplest mental process that fits. Anthropodenial is a name for refusing to see the minds that animals may have.
@@ -207,7 +207,7 @@ In 1894 CE, the British psychologist Conwy Lloyd Morgan wrote a rule. Do not exp
 - e.g. A bee who learns a route may be keeping a picture of the land, or small links. Tests can try to tell.
 - **Conwy Lloyd Morgan, in 1894 CE:** Explain an action by the simplest mental process that fits. Do not give an animal a clever thought when a simple link will do.
 - **Frans de Waal, in 1999 CE:** Refusing every sign of thought in animals is a bias of its own. Humans are animals too, and the same kinds of mind may be shared.
-- **Jain teaching in the Tattvartha Sutra, chapter 2:** Living beings are sorted by how many kinds of sense they have. Some of those with the most kinds also have a mind. Every being counts, and minds come in degrees.
+- **Jain teaching in the Tattvartha Sutra, chapter 2:** Living beings are sorted by how many kinds of sense they have. Some of those with the most kinds also have a mind. Every being counts.
 ### A reward is not one thing: wanting, liking and learning may be separate · *idea*
 **Definition:** Researchers such as Kent Berridge argue that three things are different. They are the wish for something, the pleasure in having it, and the learning of what to do next. They seem to use different parts of the brain.
 
@@ -226,8 +226,8 @@ Reward learning does not need a trainer. A macaque who snatches a bag and finds 
 - e.g. A stray dog who is fed by one person every day waits in the same spot every day.
 
 ## Mostly agreed
-- A body can learn to avoid a food that made it ill, even if the illness came hours later. This can happen even when the person knows the food was not the cause. *How we know:* In 1978 CE, Ilene Bernstein found that children having chemotherapy, which can cause sickness, later avoided a new-flavoured ice cream they had eaten before treatment. The children knew the ice cream had not made them ill. The link formed anyway.
-- Fish can learn a route by following others, and the route can last across generations of the group. *How we know:* In 1997 CE, Kevin Laland and Kerry Williams trained small groups of guppies to swim one of two routes to food. When new guppies joined, the group kept using the trained route, even when it was longer.
+- A body can learn to avoid a food that came before illness, even if the illness came hours later. *How we know:* In 1978 CE, Ilene Bernstein worked with children having chemotherapy. This treatment can cause sickness. Before it, the children were offered an unusual ice cream. Those who felt sick afterwards were later less likely to choose that ice cream.
+- Fish can learn a route by following others, and the route can stay in a group as its members change. *How we know:* In 1997 CE, Kevin Laland and Kerry Williams trained some guppies to swim one of two equally good routes to food. They then swapped trained fish for untrained ones, a few at a time. The new fish learned to follow the route, and the small group kept to it.
 - Even fruit flies learn to avoid a smell linked to a mild shock. *How we know:* In 1985 CE, Tim Tully and William Quinn trained fruit flies in a tube with one smell paired with shocks and another not. The flies later avoided the shocked smell. Flies with changed genes learned less well, which began a long line of work on how learning is built.
 
 ## How we found out
@@ -250,7 +250,7 @@ You played the Clap Game, and you followed the study of signals, rewards and pro
 
 **Deep truth.** In the Clap Game, the learner did not only listen to the claps. The teacher's eyes also pointed to the answer, and the teacher learned to clap sooner when the learner's feet turned. So who taught whom? Each one changed the other. Learning is a loop between a being and her world. She acts, the world answers, she changes, and the world changes with what she then does.  
 *Habit it breaks:* We picture teaching as a line, with one who gives and one who takes. The Clap Game shows that the teacher was also a learner, and the learner was also a teacher.  
-*Evidence:* With the teacher looking where she liked, the learner usually found the action faster. With the teacher's eyes on the floor, it usually took longer. In both rounds the teacher said she clapped sooner when the learner's feet turned.
+*Evidence:* With the teacher looking where she liked, the learner usually found the action faster. With the teacher's eyes on the floor, it usually took longer. Teachers often say they clapped sooner when the learner's feet turned.
 
 - *who am i:* You are made of loops. Everyone who smiled when you spoke, and every sound that came before something, has shaped you. And you have shaped them back.
 - *what is life:* A pigeon, a rat, a crow and an octopus all learn by acting and being answered. Living means being part of a loop of acting and being answered.
@@ -336,7 +336,8 @@ The neem tree dropped a few leaves on the quiet courtyard, one by one. Meera loo
 
 ## Games
 ### g1 · The Hot-and-Cold Grid: a 25-square board and 24 target cards (25 min)
-- **rules:** Place the board between the players, with the bean on Start (C3). Shuffle the target cards and stack them face down.; Each player is the learner twice, so with n players the game has 2 times n rounds. The teacher for each round is the player on the learner's left. With 2 players, the two players swap roles each round.; The teacher draws a target card and keeps it hidden. The teacher may not speak or point. The only help is one knock on the table.; The learner moves the bean one square at a time, up, down, left or right, never along a diagonal. After each move, the teacher knocks once if the bean is now closer to the target, and does nothing if it is farther.; When the learner thinks the bean is on the target, she says 'here'. If she is right, the round ends and her score is the number of moves she made. If she is wrong, it counts as a move and 2 more are added.; A round ends after 12 moves at most, with a score of 12. Then the teacher shows the card.; After each round, the learner says honestly what helped her besides the taps. The teacher says whether she gave any other sign without meaning to.; After all rounds, the player with the fewest total moves wins. If two players tie, they share the win.
+- **safety:** Keep the bean away from children under 5, who may put it in their mouths.
+- **rules:** Place the board between the players, with the bean on Start (C3). At the start of every round the bean goes back to C3. Shuffle the target cards and stack them face down.; Each player is the learner twice, so with n players the game has 2 times n rounds. The teacher for each round is the player on the learner's left. With 2 players, the two players swap roles each round.; The teacher draws a target card and keeps it hidden. The teacher may not speak or point. The only help is one knock on the table.; The learner moves the bean one square at a time, up, down, left or right, never along a diagonal. After each move, the teacher knocks once if the bean is now closer to the target, and does nothing if it is farther.; When the learner thinks the bean is on the target, she says 'here'. If she is right, the round ends and her score is the number of moves she made. If she is wrong, it counts as a move and 2 more are added.; A round ends after 12 moves at most, with a score of 12. Then the teacher shows the card.; After each round, the learner says honestly what helped her besides the taps. The teacher says whether she gave any other sign without meaning to.; After all rounds, the player with the fewest total moves wins. If two players tie, they share the win.
 - **Printable board: A 5 by 5 board: 25 squares, from A1 to E5, with C3 marked Start:** A1; A2; A3; A4; A5; B1; B2; B3; B4; B5; C1; C2; C3 (Start); C4; C5; D1; D2; D3; D4; D5; E1; E2; E3; E4; E5
 - **Printable cards: 24 target cards, one for every square except the Start:** A1; A2; A3; A4; A5; B1; B2; B3; B4; B5; C1; C2; C4; C5; D1; D2; D3; D4; D5; E1; E2; E3; E4; E5
 - **Printable tokens: 1 bean or button as the learner's counter:** Counter
@@ -359,12 +360,12 @@ The neem tree dropped a few leaves on the quiet courtyard, one by one. Meera loo
 ### e1 · The Clap Game: how much does a learner use besides the claps? (35 min)
 - **question:** How much does a learner use besides the claps, and does the teacher's gaze change how fast the secret action is found?
 - **predict:** Before you start, guess which round will be faster. Choose between the round where the teacher may look anywhere and the round where her eyes stay on the floor. Say why you think so.
-- **fair test:** Use the same room and the same rule in every round: one clap each time the learner moves closer, and no speaking or pointing. Only the teacher's eyes change between Round A and Round B. Use a different target each round. Stop each round at 5 minutes. Swap roles so that each person is the learner once, and so that one learner does Round A first and the other does Round B first.
+- **fair test:** Use the same room and the same rule in every round: one clap each time the learner moves closer, and no speaking or pointing. Only the teacher's eyes change between Round A and Round B. Use a different target each round. Stop each round at 5 minutes. Two different people are the learner, one doing Round A first and the other doing Round B first.
 - **safety:** Keep the room clear of anything that could trip a person. Nobody climbs, runs or wears a blindfold. Targets are only things on the floor or at hand height.
 - **record:** Fill one row for each round. Then write which round was faster for each learner. Write what each learner said she used besides claps, and what the teacher said she did without meaning to.
 - **results table:** Round | Learner | Teacher's eyes (A free, B on a floor mark) | Target | Time to find it (minutes and seconds, or 'not found in 5 minutes') | What the learner used besides claps
 - **s1 (6 min)**  
-  *Parent does:* Choose four safe targets in the room and write each on a slip of paper. Place a floor mark about 2 steps from the teacher's chair. Agree on the rules: the teacher may only clap once each time the learner moves closer, and must not speak or point. Everyone writes a guess for which round will be faster, and why.  
+  *Parent does:* Choose five safe targets in the room and write each on a slip of paper. Place a floor mark about 2 steps from the teacher's chair. Agree on the rules: the teacher may only clap once each time the learner moves closer, and must not speak or point. Everyone writes a guess for which round will be faster, and why.  
   *Parent says:* A clap is the only help. If the learner steps farther away, there is no clap.  
   *Child mode:* Write your guess and your reason.
 - **s2 (10 min)**  
@@ -407,7 +408,7 @@ The neem tree dropped a few leaves on the quiet courtyard, one by one. Meera loo
   - Ask: Which volunteer stopped sooner? (good: Usually the one who got a star every time, who notices the change quickly.)
 - **s4 (6 min)**  
   *Parent does:* Compare the extra taps for the two volunteers. Draw the bars. Write what you saw, and what you think it means.  
-  *Parent says:* A small test like this can come out either way. Run it again with more volunteers or on another day, to see whether the result repeats.  
+  *Parent says:* A small test like this can come out either way. Run it again with more volunteers or on another day, to see whether the result repeats. Tell both volunteers the rule afterwards.  
   *Child mode:* Say what you think and why.
   - Ask: What does this have to do with phone pings or slot machines? (good: Rewards that come now and then and cannot be predicted keep habits going longest.)
   - Ask: What can this test not tell us? (good: Whether the same would happen with other volunteers, because one test with two people is only a small look.)
@@ -480,6 +481,7 @@ The neem tree dropped a few leaves on the quiet courtyard, one by one. Meera loo
 ## Challenges
 ### c1 · The Crow's Tube: raise a floating bit of foam without touching it (40 min)
 - **problem:** A thirsty crow in an old story drops stones into a pot until the water rises to her beak. Your tumbler has a bit of foam floating 3 centimetres below the rim. Using only objects you drop in, raise the foam to the rim with the fewest objects. No pouring, no tipping and no touching the foam.
+- **safety:** Keep marbles and pebbles away from children under 5. Mop spills straight away.
 - **your turn:** Choose your own container and objects. Predict how many it will take, test it, and write what you found. Explain in a sentence why some objects raise the water and others do not.
 - **constraints:** Use a tall clear tumbler or jar about 5 to 6 centimetres wide, filled with water to 3 centimetres below the rim.; The floating bit of foam may be touched only by the water.; You may drop in at most 20 objects from the list.; Drop objects only. No pouring, tipping or pressing down.; Mop spills with a towel straight away.
 - **general:** Test one pebble. Mark the water level before and after and measure how much it rises.; Test one floating thing. Watch whether the water level changes.; Use bigger sinking objects first, since each raises the water more.; Count how many objects it takes to reach the rim.
@@ -625,34 +627,34 @@ The neem tree dropped a few leaves on the quiet courtyard, one by one. Meera loo
    Options: Cats cannot smell new things / She is too full to learn / The smell adds no news after the tin / Smells cannot be signals  
    **Answer:** The smell adds no news after the tin. *Why:* Learning follows surprise. If another cue already predicts the result, a second cue is mostly ignored.
 5. (mcq) How would you teach a young dog to spin in a circle?  
-   Options: Wait until she spins by chance / Reward each small turn that goes the right way / Reward her only for a full circle / Scold her until she spins  
+   Options: Wait until she spins by chance / Scold her until she spins / Reward her only for a full circle / Reward each small turn that goes the right way  
    **Answer:** Reward each small turn that goes the right way. *Why:* Shaping builds a new action from small rewarded steps. Waiting may take forever, and fear has costs.
 6. (mcq) Child A gets a sweet for every press, child B only now and then. The sweets stop. Who presses longer?  
-   Options: The one who got a sweet every press / Both stop at the same time / Neither, because the button is broken / The one who got sweets now and then  
+   Options: The one who got a sweet every press / The one who got sweets now and then / Neither, because the button is broken / Both stop at the same time  
    **Answer:** The one who got sweets now and then. *Why:* A reward that comes now and then, at times that cannot be predicted, keeps a habit going the longest. The child who always got a sweet notices the change at once.
 7. (mcq) A dog is rewarded for carrying a toy to a box, but keeps shaking it as if she had caught prey. What does this show?  
-   Options: A body's own habits can pull against a reward / Dogs cannot learn from rewards / The reward was too big / She is bored of the toy  
+   Options: The reward was too big / Dogs cannot learn from rewards / A body's own habits can pull against a reward / She is bored of the toy  
    **Answer:** A body's own habits can pull against a reward. *Why:* Rewards do not write on a blank body. A trained animal may return to her natural habits.
 8. (mcq) Mice wander a maze 10 days with no food. Once food appears, they soon match mice fed from day 1. What does this suggest?  
-   Options: They learned the maze only on day 12 / Food makes mice smarter at once / They had learned the maze before food appeared / They ran by luck  
+   Options: They had learned the maze before food appeared / Food makes mice smarter at once / They learned the maze only on day 12 / They ran by luck  
    **Answer:** They had learned the maze before food appeared. *Why:* Learning can happen without a reward and show up when it pays. This is called latent learning.
 9. (mcq) A crow lands at a bin where others feed, then finds her own way in. Which kind of copying is this?  
-   Options: Copying the move / Going where others go / Copying the result / Not copying at all  
+   Options: Copying the move / Not copying at all / Copying the result / Going where others go  
    **Answer:** Going where others go. *Why:* She was drawn to the place. She then found her own method, so she did not copy the move.
 10. (mcq) A child sees a cousin tap a lock three times and turn the knob, and copies each step. Which copying is this?  
-   Options: Going where others go / Copying only the result / Insight / Copying the move  
+   Options: Going where others go / Copying the move / Insight / Copying only the result  
    **Answer:** Copying the move. *Why:* Imitation means copying the move itself, step by step.
 11. (mcq) A crow raises a worm by dropping stones, then keeps dropping stones in a trick tube where they do nothing. Why do scientists still argue about her understanding?  
    Options: She may follow a rule that works, without seeing why / She plainly understands everything / Crows cannot learn anything / The worm was too heavy  
    **Answer:** She may follow a rule that works, without seeing why. *Why:* A rule that works in many cases looks like understanding. The trick tube tests the difference.
 12. (mcq) In a Clap Game, the learner always walks to where the teacher is looking. What should the teacher change?  
-   Options: Clap more loudly / Look at the learner's feet only / Keep her eyes on one mark on the floor / Talk quietly  
+   Options: Clap more loudly / Look at the learner's feet only / Talk quietly / Keep her eyes on one mark on the floor  
    **Answer:** Keep her eyes on one mark on the floor. *Why:* Eyes are a signal the teacher gives without meaning to. A fixed gaze takes that signal away.
 13. (mcq) In a Clap Game, the teacher notices she claps sooner when the learner's feet turn. What does this show?  
-   Options: The teacher is cheating / The teacher is learning too, so each changes the other / Only the learner learns / Claps cannot teach  
+   Options: The teacher is cheating / Only the learner learns / The teacher is learning too, so each changes the other / Claps cannot teach  
    **Answer:** The teacher is learning too, so each changes the other. *Why:* Teaching and learning form a loop. The learner's moves shape the teacher's claps, and the claps shape the learner's moves.
 14. (mcq) A visitor tosses biscuits to wild monkeys from a car. What does a monkey learn from this?  
-   Options: Nothing, because she is wild / That biscuits are bad for her / That visitors want her to stay away / That cars may bring food, so she waits near roads  
+   Options: That cars may bring food, so she waits near roads / That biscuits are bad for her / That visitors want her to stay away / Nothing, because she is wild  
    **Answer:** That cars may bring food, so she waits near roads. *Why:* Any food after an action rewards the action. Monkeys who wait beside roads can be hurt.
 
 ## Applications
@@ -660,7 +662,7 @@ The neem tree dropped a few leaves on the quiet courtyard, one by one. Meera loo
 - Teachers who praise effort now and then, and not for every answer, are using the idea that rewards that come sometimes keep habits going.
 - Wildlife officers in many places ask people not to feed monkeys, deer or stray animals, because food teaches them to wait near roads.
 - App designers use rewards that come sometimes, such as a new message or a star. Families can turn off pings to break the habit.
-- Doctors help people with a fear of an object by showing the object many times with no harm, which uses extinction.
+- Therapists help people with a strong fear by step-by-step safe meetings with what they fear, which uses extinction.
 
 ## Spotted around us
 - Listen to the sound just before a meal, such as a cooker whistle or a tadka sizzle. Notice what your body does before the food arrives, such as your mouth watering.
@@ -673,7 +675,7 @@ The neem tree dropped a few leaves on the quiet courtyard, one by one. Meera loo
 - **Do animals who solve problems understand why their solutions work?** Tests that change the problem give mixed results, and fast trial and error can look like insight. A test that cleanly separates the two has not yet been found.
 - **What does a reward feel like inside a rat, a bee or a crow?** Scientists can measure actions and brain cells, and see signs of liking and wanting. Nobody can yet say what, if anything, it is like for the animal.
 - **How does a brain decide which links are worth keeping?** Surprise seems to matter, and dopamine is involved. How the many signals are combined, and what stops a brain from keeping everything, is not known.
-- **Why do some links form in one try, and others never form?** A taste link forms after one bad meal, and a sound link to illness does not form at all. Why bodies are ready for some links more than others is explained only in part.
+- **Why do some links form in one try, and others never form?** A taste link can form after one bad meal, while a sound or a light linked to illness forms much less easily. Why bodies are ready for some links more than others is explained only in part.
 
 ## Questions to ask kids
 - What sound or smell makes you feel hungry before any food arrives? How do you think you learned it?
@@ -682,9 +684,9 @@ The neem tree dropped a few leaves on the quiet courtyard, one by one. Meera loo
 - If you were the teacher in the Clap Game, what would you do to give nothing away?
 
 ## Jokes
-- Why did the dog sit down for the scientist? *Because she was trying to bell-ong.*
+- What do you call a dog who drools whenever a bell rings? *Well trained, and a little damp.*
 - What did the trainer say to the dog who spun in a circle? *That went well, but let's not go round and round about it.*
-- Why did the crow drop pebbles in the pot? *She was trying to raise her spirits and the water too.*
+- Why is the thirsty crow story so uplifting? *Because every pebble makes the water rise.*
 - Why was the teacher so quiet in the Clap Game? *She was all clap and no talk.*
 - What do you call a rat who always presses the lever? *A press agent.*
 - Why is it hard to stop checking a phone? *Because the next ping might be the one.*

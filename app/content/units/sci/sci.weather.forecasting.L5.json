@@ -740,24 +740,24 @@
      "title": "12 forecast cards (front is the situation, back is the call and the reason)",
      "items": [
       {
-       "f": "Of 50 runs of a model, all 50 send a cyclone to the same coast. How sure is the warning?",
-       "b": "Very sure. All the runs agree, so small errors at the start did not change the track. Warn that coast."
+       "f": "Why do forecasters use many runs with tiny changes, and not just one?",
+       "b": "No start is exact. The spread of the runs shows how sure to be."
       },
       {
-       "f": "Of 50 runs, 25 send a cyclone to Odisha and 25 to Andhra Pradesh. What should the warning say?",
-       "b": "Warn both coasts and say the track is not sure. The runs fan out because small errors grew."
+       "f": "Of 50 runs, 47 send a cyclone to Odisha and 3 send it far north. What do you do with the 3?",
+       "b": "Mention them. The forecast is still sure, but a small chance of another track should be told."
       },
       {
-       "f": "A model has boxes 10 kilometres wide. Which is easier for it to see: a whole cyclone, or one thunderstorm 3 kilometres wide?",
-       "b": "The cyclone. It is far wider than one box. The thunderstorm is smaller than a box, so the model must guess."
+       "f": "Name the three causes of a wrong forecast.",
+       "b": "The start, with gaps and faulty readings. The model, with boxes that are too wide. And errors that grow, which is chaos."
       },
       {
-       "f": "A forecaster said 20 in 100 for rain on 100 days. It rained on 21 of them. Was she reliable?",
-       "b": "Yes. 21 is close to 20. Her chances were honest."
+       "f": "A forecaster said 50 in 100 for rain on 40 days. It rained on 38 of them. Was she reliable?",
+       "b": "No. About 20 wet days were expected, and 38 is far more. Her chances were too low."
       },
       {
-       "f": "A forecaster said 90 in 100 for rain on one day, and it stayed dry. Was she wrong?",
-       "b": "One day cannot tell. Look at all her 90 in 100 days. About 10 of every 100 of them should be dry."
+       "f": "A forecaster always says 100 in 100 for rain. It rains on 60 of 100 days. Is she reliable?",
+       "b": "No. A chance of 100 in 100 must come true every time. She was wrong on 40 days."
       },
       {
        "f": "A cyclone forms far out in the Bay of Bengal, 500 kilometres from any land station. Which tools can still see it?",
@@ -772,12 +772,12 @@
        "b": "Errors grow, and nobody can measure every last decimal. This is chaos, the third cause."
       },
       {
-       "f": "A forecaster wants to say how wet the monsoon will be, 3 months ahead. What does she watch?",
-       "b": "The oceans, because they hold heat for months and change slowly."
+       "f": "A farmer asks if it will rain at noon on 14 July, months ahead. Should the forecaster say yes or no?",
+       "b": "Neither. Only a chance is honest, and the detail of one day is lost far ahead."
       },
       {
-       "f": "Two runs start with a difference of one part in a thousand. After two weeks they look nothing alike. Is there chance in the model?",
-       "b": "No. The model has no chance in it. Exact rules make a small difference grow."
+       "f": "Why can better satellites not remove the two-week limit?",
+       "b": "They improve the start, but errors still grow. Nothing removes that third cause."
       },
       {
        "f": "Which can be forecast further ahead: a cyclone crossing Odisha, or rain on your street at 3 pm?",

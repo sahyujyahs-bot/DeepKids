@@ -292,7 +292,7 @@ Dolma took the dough strip home in a cloth. She pushed the ends towards each oth
 ## Games
 ### g1 · Plate Detectives: a clue card game with 12 cards (25 min)
 - **rules:** Shuffle the 12 cards. Put them in one pile with the clue side up.; Players take turns to be the guesser. The player on the guesser's left is the reader. In a game for two, the other player is the reader.; The reader turns the top card, reads the clue aloud and keeps the back hidden.; The guesser says what the clue shows and gives a reason. They may talk it over for 10 seconds.; The reader reads the back. A good answer earns 1 point. A good reason that matches the idea on the back earns 1 point.; If the answer is wrong, the guesser can still earn the point for a reason that matches. Then the card goes to the discard pile.; The game ends when all 12 cards are used. With 2, 3 or 4 players, each player is the guesser 6, 4 or 3 times.; The player with the most points wins. A tie is a shared win. Then talk about which clue was hardest.
-- **Printable cards: 12 clue cards (front is the clue, back is the answer and the reason):** Two plates move apart under the Atlantic and hot rock rises into the gap. What forms? (back: A mid-ocean ridge, where new sea floor is made.); Old, cold sea floor meets another plate and bends down. What forms at the bend? (back: A deep trench. This is called subduction.); Two continents meet and neither sinks. What forms? (back: Mountains. The land is squeezed and folds up, like a rug pushed across a floor.); Two plates slide past each other, stick for years, then slip all at once. What happens? (back: An earthquake along a transform fault.); The same fern fossil is found in India, Africa and South America. What does it suggest? (back: The lands were once joined, in the great southern land called Gondwana.); Sea-floor rock is youngest at a ridge and older far away. What does this show? (back: New floor is made at the ridge and carried away from it.); The magnetic stripes of the sea floor are mirror images on the two sides of a ridge. What do they record? (back: The spreading. New rock records the Earth's magnetic field and then moves away on both sides.); Earthquake waves travel fast through a cold sheet deep underground. What could it be? (back: A sunken plate. This is how seismic tomography finds it.); A chain of islands is older towards one end, and only the youngest island is a volcano. What explains it? (back: A plate moving over a hotspot.); Old sea-floor rocks are found high on land in Ladakh. What are they called? (back: Ophiolites. They show where the sea between India and Asia closed.); A plate moves 4 centimetres each year. How far does it go in 1 million years? (back: 40 kilometres. 4 centimetres times 1,000,000 is 4,000,000 centimetres.); Scientists squeeze a speck of rock between two diamonds and heat it. What are they copying? (back: The pressure and heat deep inside the Earth.)
+- **Printable cards: 12 clue cards (front is the clue, back is the answer and the reason):** Two plates move apart under the Atlantic and hot rock rises into the gap. What forms? (back: A mid-ocean ridge, where new sea floor is made.); Earthquakes get deeper in a slanting zone under a trench. What does that show? (back: A plate is sinking at a slant, down to about 700 kilometres.); Name the three layers inside the Earth, from the outside in. (back: The crust, the mantle and the core.); Which two plates slide past each other at the San Andreas Fault? (back: The Pacific plate and the North American plate.); The same fern fossil is found in India, Africa and South America. What does it suggest? (back: The lands were once joined, in the great southern land called Gondwana.); A ship tows an instrument across the Atlantic and records stripes in the rock. What does it measure? (back: The magnetic direction frozen in the sea-floor rock.); A stripe on one side of a ridge is 3 kilometres wide, and its mirror stripe on the other side is 3 kilometres wide. What does that suggest? (back: Both sides spread at the same speed.); Why is a tomography picture of the deep Earth blurred? (back: The waves are few and spread out, like a photograph taken from far away. Only big features show.); A chain of islands is older towards one end, and only the youngest island is a volcano. What explains it? (back: A plate moving over a hotspot.); Old sea-floor rocks are found high on land in Ladakh. What are they called? (back: Ophiolites. They show where the sea between India and Asia closed.); A plate moves 2 centimetres each year. How far does it go in 10 million years? (back: 200 kilometres. 2 centimetres times 10,000,000 is 20,000,000 centimetres.); What is a xenolith? (back: A piece of deep rock brought up to the surface by a volcano.)
 - **Printable score sheet: Score sheet, to copy by hand: one column for each player and 12 rows, one for each card:** For each card, write a tick for a good answer and a tick for a good reason.; At the end, add up each column. The player with the most points wins. A tie is a shared win.
 - **g1s1 (5 min)**  
   *Parent does:* Cut out the 12 cards from the printed sheet and shuffle them. Make sure each card has the clue on the front and the answer on the back.  
@@ -413,7 +413,7 @@ Dolma took the dough strip home in a cloth. She pushed the ends towards each oth
   *Parent says:* How many millimetres did the sprout grow today? Was it the same as yesterday?  
   *Child mode:* Measure the longest sprout. Write the growth since yesterday.
   - Ask: How much did the sprout grow in one day? (good: Several millimetres, often 5 to 20.; More each day, as the sprouts are growing well.)
-  - Note: Daily growth varies with warmth. Expect a few millimetres to a centimetre or more each day. Use the same sprout, or the longest one each day, and say which you chose.
+  - Note: Daily growth varies with the heat of the room. Expect a few millimetres to a centimetre or more each day. Use the same sprout, or the longest one each day, and say which you chose.
 - **p1s4 (15 min)**  
   *Parent does:* Day 6. Work out the average growth each day. Multiply it by the number of days in a year, 365, to find centimetres each year. Compare it with 5 centimetres each year, and write how many times faster the sprout grows. Then plant the sprouts in a pot, or ask a grown-up to cook them.  
   *Parent says:* Which is faster, the sprout or the plate of India? How many times faster? How long would India take to move as far as the sprout grew in one day?  
@@ -453,9 +453,9 @@ Dolma took the dough strip home in a cloth. She pushed the ends towards each oth
 
 ## Worksheets
 ### Plates, edges and clues (core) (core, 15 questions)
-1. (mcq) What is a plate?  
-   Options: A slab of the Earth's stiff outer shell / A whole continent only / A flat sea / A hole in the ground  
-   **Answer:** A slab of the Earth's stiff outer shell. *Why:* A plate carries continents and sea floor together. Little happens in the middle of a plate, and most action is at the edges.
+1. (mcq) India's plate holds India and part of the Indian Ocean floor. What does this show?  
+   Options: A plate is not the same as a continent / Plates are always in the sea / India is not on a plate / A plate is one mountain  
+   **Answer:** A plate is not the same as a continent. *Why:* A plate carries continents and sea floor together. Little happens in the middle of a plate, and most action is at the edges.
 2. (match) Match each way plates meet with what happens.  
    **Answer:** pulling apart → new sea floor is made; pushing together → trenches or mountains form; sliding past → long cracks and earthquakes. *Why:* Each edge makes different land and different quakes.
 3. (fill) A plate moving 3 centimetres each year moves ____ kilometres in 1 million years.  
@@ -464,26 +464,26 @@ Dolma took the dough strip home in a cloth. She pushed the ends towards each oth
    **Answer:** 6. *Why:* 6 centimetres times 100 is 600 centimetres, which is 6 metres.
 5. (truefalse) The oldest sea floor is as old as the oldest rocks on land.  
    **Answer:** False. *Why:* False. The sea floor is made and destroyed, so it is much younger than the oldest land rocks.
-6. (mcq) Why are the magnetic stripes the same on both sides of a ridge?  
-   Options: The sea floor is flat / Ships drew them / The Moon pulls both sides / New rock forms in the middle and moves apart both ways  
-   **Answer:** New rock forms in the middle and moves apart both ways. *Why:* Each side records the same changes in the Earth's magnetic field, because both sides were made together.
+6. (mcq) In the paper tape recorder, what do the black and white stripes stand for?  
+   Options: The colours of the sea / Ships crossing the ocean / The days of the year / Rock that cooled while the field pointed one way or the other  
+   **Answer:** Rock that cooled while the field pointed one way or the other. *Why:* Each stripe is rock that froze the Earth's magnetic direction at the time it cooled, and then moved away.
 7. (order) Put these steps of how a trench forms in order.  
    **Answer:** ['Two plates push together', 'The older sea floor bends down', 'A deep trench forms at the bend', 'Melted rock rises to make a line of volcanoes']. *Why:* The push comes first. The bend makes the trench, and the sinking plate helps the rock above to melt.
 8. (mcq) When two continents meet, why do mountains form and not a trench?  
    Options: Continents are heavier than sea floor / Continental rock is too light to sink, so it piles up / Mountains are made by wind / Trenches are only in deserts  
    **Answer:** Continental rock is too light to sink, so it piles up. *Why:* A plate that is too light to sink is squeezed and folded upward.
-9. (mcq) Which clue shows two continents were once joined?  
-   Options: Both have mountains / Both have deserts / The same fossil plant is found on both / Both are in the same time zone  
-   **Answer:** The same fossil plant is found on both. *Why:* A plant with heavy seeds could not cross an ocean. Matching fossils point to joined land.
+9. (mcq) Which clue about coasts suggests the continents once fitted together?  
+   Options: They are the same colour on a map / Both have the same name / They fit best at the edge of the continental shelf / Both have beaches  
+   **Answer:** They fit best at the edge of the continental shelf. *Why:* The best fit is at the edge of the shelf, not at the shoreline. This suggests the lands were once joined.
 10. (write) Explain why a freshwater reptile fossil in Brazil and South Africa points to joined lands.  
    **Answer:** A good answer says that a freshwater reptile could not cross the salty South Atlantic. Finding the same fossil in both places suggests that the lands were once joined.. *Why:* Fossils that cannot travel far are a good clue about where lands were.
 11. (draw) Draw a side view of an ocean plate sinking under a continent. Label the trench and the volcanoes.  
    **Answer:** A sea on one side and a continent on the other. The ocean plate bends down under the continent, with a deep trench at the bend. A line of volcanoes on the continent above the sinking plate.. *Why:* The drawing shows how sinking, a trench and volcanoes belong to one process.
 12. (odd) Which is the odd one out, and why? Subduction, trench, line of volcanoes, ridge.  
    **Answer:** The ridge. It forms where plates pull apart. The other three belong to a plate sinking.. *Why:* A ridge is made where new floor forms. The others are all signs of a plate sinking.
-13. (mcq) How can scientists see a sunken plate?  
-   Options: Using earthquake waves from many earthquakes / With a deep camera / By digging a mine / By measuring the sea's colour  
-   **Answer:** Using earthquake waves from many earthquakes. *Why:* Waves travel faster through cold rock. A computer uses the times to build a picture.
+13. (mcq) What does a CT scan have in common with seismic tomography?  
+   Options: Both build a picture of the inside from many measurements / Both cut the body open / Both use diamonds / Both need a deep hole  
+   **Answer:** Both build a picture of the inside from many measurements. *Why:* Each uses many readings from outside to make a picture of the inside without cutting or drilling.
 14. (perspective) Before the 1960s, how did the same animals come to live on two lands far apart?  
    **Answer:** Answers vary. A strong answer prefers drifting continents, since rocks and ice scratches cannot cross a sunken bridge, and says that land bridges cannot explain them.. *Why:* Both views tried to explain the animals. Only one explains rocks and ice as well.
 15. (write) A friend says that a few centimetres a year is too slow to matter. Answer with a sum.  
@@ -503,14 +503,14 @@ Dolma took the dough strip home in a cloth. She pushed the ends towards each oth
    **Answer:** The Red Sea rift → Pull apart; The Himalaya → Push together; The San Andreas Fault → Slide past; The middle of the Atlantic → Pull apart; The Mariana Trench → Push together. *Why:* At a trench or a collision, plates push together. At a rift or ridge they pull apart. At a transform fault they slide.
 6. (fill) Where two continents collide, neither sinks, so the rock is squeezed upward and ____.  
    **Answer:** ['folds', 'fold', 'crumples', 'piles up']. *Why:* The squeezed rock folds like a rug pushed across a floor.
-7. (mcq) Which thing can palaeomagnetism NOT tell us about an old rock?  
-   Options: The latitude where it cooled / That it cooled from lava / How far east or west it moved / The direction of the field then  
-   **Answer:** How far east or west it moved. *Why:* Frozen magnetic grains show the latitude, but not the longitude.
+7. (mcq) A rock from India shows it cooled near the South Pole. What can we say?  
+   Options: India has always been where it is / The rock is from the Moon / India's land has travelled north since then / The pole moved to India  
+   **Answer:** India's land has travelled north since then. *Why:* The frozen magnetic grains show the latitude where the rock formed, so the land must have moved north.
 8. (match) Match each clue with what it shows.  
    **Answer:** the same fern fossil on five lands → the lands were once joined; coasts that fit along the shelf edge → the continents once fitted together; matching mountain chains on two sides of the Atlantic → the chains were once one. *Why:* Each clue is about the same lands in different ways. Together they are strong evidence.
-9. (mcq) What is a diamond-anvil cell used for?  
-   Options: Cutting diamonds / Copying deep-Earth pressure and heat on a tiny speck / Measuring earthquakes / Making maps of the sea floor  
-   **Answer:** Copying deep-Earth pressure and heat on a tiny speck. *Why:* A tiny speck squeezed between two diamonds reaches the huge pressures deep inside the Earth.
+9. (mcq) What does a xenolith show?  
+   Options: A map of the sea floor / A piece of deep rock brought up by a volcano / The age of the Moon / A frozen river  
+   **Answer:** A piece of deep rock brought up by a volcano. *Why:* A volcano can carry a piece of the deep mantle up to the surface, so people can hold it.
 10. (mcq) Why can earthquake waves tell us about hot and cold rock?  
    Options: They are made by cold rock / They stop in hot rock / They travel at one speed everywhere / They travel faster through cold rock than through hot rock  
    **Answer:** They travel faster through cold rock than through hot rock. *Why:* Because speeds differ, a computer can find where the waves ran fast and slow and build a picture.
@@ -666,12 +666,12 @@ The Ground Under My Feet (sci.planet-earth.L5): Topic-level song
 - [Printing the game cards (about 2 pages, ₹3 to ₹10 a page at any print shop)]() (print): Game g1 needs 12 cards and a score sheet. The backs hold the answers, so print them two-sided or write them by hand. Used in g1. Instead, copy the clues by hand on 12 slips of paper and write the answer on the back of each.
 
 ## Warm-up
-- What is a plate? → A slab of the Earth's stiff outer shell that carries land and sea floor together.
+- What is the Earth's stiff outer shell called, the part that is broken into plates? → The lithosphere.
 - Name the three ways plates meet. → They pull apart, push together or slide past each other.
 - What forms where an ocean plate sinks under another plate? → A deep trench, with earthquakes and a line of volcanoes.
-- Which can sink into the mantle, sea floor or continents? → Sea floor. Continents are too light and thick to sink easily.
+- What is the Earth's thick layer of hot, slowly flowing rock under the crust? → The mantle.
 - What do magnetic stripes on the sea floor record? → The Earth's magnetic field at the time the rock cooled, as new floor moved away from the ridge.
-- Name one way to look inside the Earth without drilling. → Earthquake waves, used in seismic tomography.
+- What is a fossil? → The remains or marks of a living being from long ago, kept in rock.
 - What was Gondwana? → A great southern land that held South America, Africa, India, Australia and Antarctica together.
 
 ## Plan

@@ -844,32 +844,32 @@
        "b": "A mid-ocean ridge, where new sea floor is made."
       },
       {
-       "f": "Old, cold sea floor meets another plate and bends down. What forms at the bend?",
-       "b": "A deep trench. This is called subduction."
+       "f": "Earthquakes get deeper in a slanting zone under a trench. What does that show?",
+       "b": "A plate is sinking at a slant, down to about 700 kilometres."
       },
       {
-       "f": "Two continents meet and neither sinks. What forms?",
-       "b": "Mountains. The land is squeezed and folds up, like a rug pushed across a floor."
+       "f": "Name the three layers inside the Earth, from the outside in.",
+       "b": "The crust, the mantle and the core."
       },
       {
-       "f": "Two plates slide past each other, stick for years, then slip all at once. What happens?",
-       "b": "An earthquake along a transform fault."
+       "f": "Which two plates slide past each other at the San Andreas Fault?",
+       "b": "The Pacific plate and the North American plate."
       },
       {
        "f": "The same fern fossil is found in India, Africa and South America. What does it suggest?",
        "b": "The lands were once joined, in the great southern land called Gondwana."
       },
       {
-       "f": "Sea-floor rock is youngest at a ridge and older far away. What does this show?",
-       "b": "New floor is made at the ridge and carried away from it."
+       "f": "A ship tows an instrument across the Atlantic and records stripes in the rock. What does it measure?",
+       "b": "The magnetic direction frozen in the sea-floor rock."
       },
       {
-       "f": "The magnetic stripes of the sea floor are mirror images on the two sides of a ridge. What do they record?",
-       "b": "The spreading. New rock records the Earth's magnetic field and then moves away on both sides."
+       "f": "A stripe on one side of a ridge is 3 kilometres wide, and its mirror stripe on the other side is 3 kilometres wide. What does that suggest?",
+       "b": "Both sides spread at the same speed."
       },
       {
-       "f": "Earthquake waves travel fast through a cold sheet deep underground. What could it be?",
-       "b": "A sunken plate. This is how seismic tomography finds it."
+       "f": "Why is a tomography picture of the deep Earth blurred?",
+       "b": "The waves are few and spread out, like a photograph taken from far away. Only big features show."
       },
       {
        "f": "A chain of islands is older towards one end, and only the youngest island is a volcano. What explains it?",
@@ -880,12 +880,12 @@
        "b": "Ophiolites. They show where the sea between India and Asia closed."
       },
       {
-       "f": "A plate moves 4 centimetres each year. How far does it go in 1 million years?",
-       "b": "40 kilometres. 4 centimetres times 1,000,000 is 4,000,000 centimetres."
+       "f": "A plate moves 2 centimetres each year. How far does it go in 10 million years?",
+       "b": "200 kilometres. 2 centimetres times 10,000,000 is 20,000,000 centimetres."
       },
       {
-       "f": "Scientists squeeze a speck of rock between two diamonds and heat it. What are they copying?",
-       "b": "The pressure and heat deep inside the Earth."
+       "f": "What is a xenolith?",
+       "b": "A piece of deep rock brought up to the surface by a volcano."
       }
      ]
     },
@@ -1365,7 +1365,7 @@
        ]
       }
      ],
-     "parent": "Daily growth varies with warmth. Expect a few millimetres to a centimetre or more each day. Use the same sprout, or the longest one each day, and say which you chose."
+     "parent": "Daily growth varies with the heat of the room. Expect a few millimetres to a centimetre or more each day. Use the same sprout, or the longest one each day, and say which you chose."
     },
     {
      "id": "p1s4",
@@ -1486,12 +1486,12 @@
    "items": [
     {
      "t": "mcq",
-     "p": "What is a plate?",
+     "p": "India's plate holds India and part of the Indian Ocean floor. What does this show?",
      "opts": [
-      "A slab of the Earth's stiff outer shell",
-      "A whole continent only",
-      "A flat sea",
-      "A hole in the ground"
+      "A plate is not the same as a continent",
+      "Plates are always in the sea",
+      "India is not on a plate",
+      "A plate is one mountain"
      ],
      "a": 0,
      "why": "A plate carries continents and sea floor together. Little happens in the middle of a plate, and most action is at the edges.",
@@ -1543,15 +1543,15 @@
     },
     {
      "t": "mcq",
-     "p": "Why are the magnetic stripes the same on both sides of a ridge?",
+     "p": "In the paper tape recorder, what do the black and white stripes stand for?",
      "opts": [
-      "The sea floor is flat",
-      "Ships drew them",
-      "The Moon pulls both sides",
-      "New rock forms in the middle and moves apart both ways"
+      "The colours of the sea",
+      "Ships crossing the ocean",
+      "The days of the year",
+      "Rock that cooled while the field pointed one way or the other"
      ],
      "a": 3,
-     "why": "Each side records the same changes in the Earth's magnetic field, because both sides were made together.",
+     "why": "Each stripe is rock that froze the Earth's magnetic direction at the time it cooled, and then moved away.",
      "outcome": 2
     },
     {
@@ -1581,15 +1581,15 @@
     },
     {
      "t": "mcq",
-     "p": "Which clue shows two continents were once joined?",
+     "p": "Which clue about coasts suggests the continents once fitted together?",
      "opts": [
-      "Both have mountains",
-      "Both have deserts",
-      "The same fossil plant is found on both",
-      "Both are in the same time zone"
+      "They are the same colour on a map",
+      "Both have the same name",
+      "They fit best at the edge of the continental shelf",
+      "Both have beaches"
      ],
      "a": 2,
-     "why": "A plant with heavy seeds could not cross an ocean. Matching fossils point to joined land.",
+     "why": "The best fit is at the edge of the shelf, not at the shoreline. This suggests the lands were once joined.",
      "outcome": 4
     },
     {
@@ -1616,15 +1616,15 @@
     },
     {
      "t": "mcq",
-     "p": "How can scientists see a sunken plate?",
+     "p": "What does a CT scan have in common with seismic tomography?",
      "opts": [
-      "Using earthquake waves from many earthquakes",
-      "With a deep camera",
-      "By digging a mine",
-      "By measuring the sea's colour"
+      "Both build a picture of the inside from many measurements",
+      "Both cut the body open",
+      "Both use diamonds",
+      "Both need a deep hole"
      ],
      "a": 0,
-     "why": "Waves travel faster through cold rock. A computer uses the times to build a picture.",
+     "why": "Each uses many readings from outside to make a picture of the inside without cutting or drilling.",
      "outcome": 5
     },
     {
@@ -1750,15 +1750,15 @@
     },
     {
      "t": "mcq",
-     "p": "Which thing can palaeomagnetism NOT tell us about an old rock?",
+     "p": "A rock from India shows it cooled near the South Pole. What can we say?",
      "opts": [
-      "The latitude where it cooled",
-      "That it cooled from lava",
-      "How far east or west it moved",
-      "The direction of the field then"
+      "India has always been where it is",
+      "The rock is from the Moon",
+      "India's land has travelled north since then",
+      "The pole moved to India"
      ],
      "a": 2,
-     "why": "Frozen magnetic grains show the latitude, but not the longitude.",
+     "why": "The frozen magnetic grains show the latitude where the rock formed, so the land must have moved north.",
      "outcome": 4
     },
     {
@@ -1784,15 +1784,15 @@
     },
     {
      "t": "mcq",
-     "p": "What is a diamond-anvil cell used for?",
+     "p": "What does a xenolith show?",
      "opts": [
-      "Cutting diamonds",
-      "Copying deep-Earth pressure and heat on a tiny speck",
-      "Measuring earthquakes",
-      "Making maps of the sea floor"
+      "A map of the sea floor",
+      "A piece of deep rock brought up by a volcano",
+      "The age of the Moon",
+      "A frozen river"
      ],
      "a": 1,
-     "why": "A tiny speck squeezed between two diamonds reaches the huge pressures deep inside the Earth.",
+     "why": "A volcano can carry a piece of the deep mantle up to the surface, so people can hold it.",
      "outcome": 5
     },
     {
@@ -2444,8 +2444,8 @@
  ],
  "warmup": [
   {
-   "q": "What is a plate?",
-   "a": "A slab of the Earth's stiff outer shell that carries land and sea floor together."
+   "q": "What is the Earth's stiff outer shell called, the part that is broken into plates?",
+   "a": "The lithosphere."
   },
   {
    "q": "Name the three ways plates meet.",
@@ -2456,16 +2456,16 @@
    "a": "A deep trench, with earthquakes and a line of volcanoes."
   },
   {
-   "q": "Which can sink into the mantle, sea floor or continents?",
-   "a": "Sea floor. Continents are too light and thick to sink easily."
+   "q": "What is the Earth's thick layer of hot, slowly flowing rock under the crust?",
+   "a": "The mantle."
   },
   {
    "q": "What do magnetic stripes on the sea floor record?",
    "a": "The Earth's magnetic field at the time the rock cooled, as new floor moved away from the ridge."
   },
   {
-   "q": "Name one way to look inside the Earth without drilling.",
-   "a": "Earthquake waves, used in seismic tomography."
+   "q": "What is a fossil?",
+   "a": "The remains or marks of a living being from long ago, kept in rock."
   },
   {
    "q": "What was Gondwana?",

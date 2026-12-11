@@ -51,10 +51,10 @@ Watch a worker hammering on a roof 100 metres away. You see the hammer land firs
 ### Counting the gap between a flash and its bang gives the distance of a storm · *defined*
 **Definition:** Distance equals speed times time. For sound in air, every 3 seconds of delay means about 1 kilometre.
 
-Lightning is a good timer. Its flash reaches you almost at once, because light covers 1 kilometre in about 3 millionths of a second. The thunder takes its time. Count the seconds from the flash to the bang, then multiply by 343 metres each second. A count of 3 seconds is about 1 kilometre. A count of 9 seconds means a storm about 3 kilometres away. If the count gets shorter flash after flash, the storm is coming closer. Use this only for one clear flash, so that you know which bang belongs to which flash.
+Lightning is a good timer. Its flash reaches you almost at once, because light covers 1 kilometre in about 3 millionths of a second. The thunder takes its time. Count the seconds from the flash to the bang, then multiply by 343 metres each second. A count of 3 seconds is about 1 kilometre. A count of 9 seconds means a storm about 3 kilometres away. If the count gets shorter flash after flash, the storm is coming closer. Use this only for one clear flash, so that you know which bang belongs to which flash. Count from indoors or a doorway, never from under a tree or open ground.
 - e.g. A gap of 6 seconds gives 6 times 343, which is 2,058 metres. The storm is about 2 kilometres away.
 - e.g. In the monsoon at Kochi, a storm 5 kilometres out over the sea sends its thunder about 15 seconds after the flash.
-- e.g. A storm 10 kilometres away takes about 29 seconds. Thunder is usually heard only from storms within roughly that distance.
+- e.g. A storm 10 kilometres away takes about 29 seconds. Thunder is usually heard only from storms within roughly that distance. If the bang comes within 30 seconds, go indoors and stay in until 30 minutes after the last thunder.
 ### Far-off players cannot keep time by listening, because the beat reaches them late · *defined*
 **Definition:** A sound that has travelled 100 metres is about 0.3 seconds old when it arrives. That is longer than the gap between quick drum beats.
 
@@ -116,7 +116,7 @@ A car's reversing sensor sends out a very short burst of ultrasound, at around 4
 ### Cave swiftlets and some blind people find their way by listening to echoes · *defined*
 **Definition:** Echolocation is finding where things are by sending out sound and listening to what comes back.
 
-Some birds use echoes. Cave swiftlets are small, fast birds that nest in dark caves. They give short clicks that we can hear, and find their way by the echoes. The Indian swiftlet nests in caves of the Western Ghats. People can learn this too. Some people who are blind click their tongue and listen for the echo, and so tell where walls, poles and parked vehicles are. In 2011 researchers such as Lore Thaler scanned the brains of two expert clickers. The part of the brain that handles sight became active when they listened to echoes. So echo listening is a skill that any ears can learn with practice.
+Some birds use echoes. Cave swiftlets are small, fast birds that nest in dark caves. They give short clicks that we can hear, and find their way by the echoes. The Indian swiftlet nests in caves of the Western Ghats. People can learn this too. Some people who are blind click their tongue and listen for the echo, and so tell where walls, poles and parked vehicles are. In 2011 researchers such as Lore Thaler scanned the brains of two expert clickers. The part of the brain that handles sight became active when they listened to echoes. So echo listening is a skill that many people can learn with practice.
 - e.g. A person clicks once at a doorway and hears the sound change as the door opens or closes.
 - e.g. A swiftlet's clicks echo back differently from a cave wall at 2 metres and a wall at 5 metres.
 - e.g. A walker who clicks along a lane can tell a hedge from a gap. A hedge returns a soft echo, and a gap returns none.
@@ -154,7 +154,7 @@ Space agencies publish recordings that seem to be the sound of a black hole or o
 ### Sound does exist in space where there is enough gas: the Sun rings and a galaxy cluster hums · *defined*
 **Definition:** Sound waves travel wherever a gas is thick enough to pass a push on, even in space. They have been found inside the Sun and in the hot gas between galaxies.
 
-The Sun is a ball of gas, thick enough to carry sound. Sound waves bounce around inside it, and the whole surface rises and falls a little about every 5 minutes, like a ringing bell. Astronomers measure this ringing and use it to study the Sun's inside, as a doctor uses sound to study the inside of a body. In 2003, astronomers using the Chandra X-ray telescope found ripples in the hot gas around a group of galaxies called the Perseus cluster. They are sound waves. Each wave takes millions of years to pass, so the pitch is about 57 octaves below the notes of a piano. An octave is a doubling of pitch, from sa to upper sa. No ear could hear it.
+The Sun is a ball of gas, thick enough to carry sound. Sound waves bounce around inside it, and the whole surface rises and falls a little about every 5 minutes, like a ringing bell. Astronomers measure this ringing and use it to study the Sun's inside, as a doctor uses sound to study the inside of a body. In 2003, astronomers using the Chandra X-ray telescope found ripples in the hot gas around a group of galaxies called the Perseus cluster. They are sound waves. Each wave takes millions of years to pass, so the pitch is about 57 octaves below middle C on a piano. An octave is a doubling of pitch, from sa to upper sa. No ear could hear it.
 - e.g. A network of telescopes called GONG watches the Sun without a break. One of its stations is at the Udaipur Solar Observatory in Rajasthan.
 - e.g. The Sun's ringing shows that its inside turns at different speeds at different depths.
 - e.g. A doctor presses an ultrasound probe on a body and learns what is inside from echoes. Astronomers do the same with the Sun, using its own ringing.
@@ -163,12 +163,12 @@ The Sun is a ball of gas, thick enough to carry sound. Sound waves bounce around
 
 In its first 380,000 years the universe was packed with a hot gas that glowed. Pushes passed through that gas as sound waves, at a speed about 58 percent of light's. Then the gas cooled, and the waves stopped where they were. We can still see their pattern in the oldest light we can detect, and in how galaxies are spread across the sky. Galaxies are slightly more likely to be about 500 million light-years apart, the distance that the earliest sound waves had managed to travel. A light-year is the distance light travels in a year, about 9.5 million million kilometres. Measuring this gap helps astronomers work out how the universe has grown.
 - e.g. The pattern is found in surveys of hundreds of thousands of galaxies, such as the Sloan Digital Sky Survey, reported in 2005.
-- e.g. In 1964 two engineers in America, Arno Penzias and Robert Wilson, found a steady hiss in a radio antenna. They could not get rid of it. It was the oldest light, and a first clue to the hot young universe.
+- e.g. In 1964 two radio astronomers at Bell Labs in America, Arno Penzias and Robert Wilson, found a steady hiss in a radio antenna. They could not get rid of it. It was the oldest light, and a first clue to the hot young universe.
 ### Old Indian thinkers asked what carries sound, and their answers differ from physics · *debated*
 **Definition:** Several Indian schools asked what sound is and what carries it. Their answers differ from each other, and from the answer that modern physics gives.
 
 The Vaisheshika school said that sound is the mark of akasha, the all-pervading space that holds everything. The Nyaya school agreed that sound belongs to akasha, and added that a sound is made at one moment and ends. The Mimamsa school held that sound, especially the sounds of words, is already there and is only revealed by the speaker. Their question was what must be true for sound to exist. Modern physics answers that sound is the motion of matter, and fades when matter is taken away. Scholars today read 'akasha' in different ways, so physics and these schools may not be answering the same question.
-- e.g. The jar test of Robert Boyle in 1660 CE rings a bell in a jar and pumps out the air. The sound fades while the bell can still be seen shaking.
+- e.g. In 1660 CE Robert Boyle hung a ticking watch by a thread inside a glass jar and pumped out the air. The ticking faded away while the watch could still be seen going.
 - e.g. A recording of a temple bell is not the bell, and yet the pattern is heard again. The Mimamsa view asks what exactly comes again.
 - e.g. Sound in the Perseus cluster and in the Sun is carried by matter. So physics finds sound in places where there is matter, and nowhere else.
 - **Vaisheshika school, whose founding text, the Vaisheshika Sutra, is credited to Kanada:** Sound is the distinguishing mark of akasha. Akasha is everywhere, so sound is not bound to air. Read as a theory of physical sound, this was not borne out by the jar test.
@@ -203,7 +203,7 @@ We have timed a clap against its echo and followed sound as far as the gas of th
 *Evidence:* At 60 metres the clap and its echo were about 0.35 seconds apart. At 90 metres the gap was about 0.52 seconds. The gap grew in step with the distance.
 
 - *who am i:* Your ears put you in the middle of a ring of reports, each from a different distance and so a different age. The crow beside you is fresh, and the thunder is nearly twenty seconds old. What you call 'now' is a mix of times. You are the place where all the delays meet.
-- *what is life:* Every living being acts on news that has already travelled. A swiftlet waits a few thousandths of a second for an echo. A fisherwoman waits seconds for thunder. A forest waits years for rain. To be alive is to act on old news and guess what has happened since.
+- *what is life:* Every living being acts on news that has already travelled. A swiftlet waits a few thousandths of a second for an echo. A fisherwoman waits seconds for thunder. A seed can lie in dry soil for months, and the rain decides when the seed sprouts. To be alive is to act on old news and guess what has happened since.
 - *what is this world:* The world is not one instant seen all at once. Light, sound and every other message take time. What we call the present is the edge where all the arriving messages meet, and nobody stands in a place that sees it all together.
 
 Every result in this lesson has had the same shape. The flash came before the bang, the clap came before its echo, and the Sun's light is eight minutes old on arrival. Whatever we sense has already happened, and the gap depends on how far it has come. That is a plain fact about waves and speeds. It also loosens the picture of a listener standing in one clear moment, with the world laid out around them. Consciousness is the ground from which the sound, the delay and the hearing all arise. Many scientists accept the physics and not this last step, and their view is given below.
@@ -263,7 +263,7 @@ Far below, the clouds lit up again. This time Ilakkiya counted only fourteen. 'I
 
 Aziz nodded. 'But it was coming closer nineteen seconds ago, when we heard the first one. We are always late.'
 
-'Always,' said Dr. Revathi. 'The thunder, your voice from the ridge, the light of the Sun, which is a little over eight minutes old when it reaches this wall. Each one is news, and the farther it has come, the older it is.' She lifted her tripod. 'Come inside before the rain.'
+'Always,' said Dr. Revathi. 'The thunder, your voice from the ridge, the light of the Sun, which is a little over eight minutes old when it reaches this wall. Each one is news, and the farther it has come, the older it is.' She lifted her tripod. 'Come inside now, before the rain and the lightning reach us. A storm this near is not for sitting out in.'
 
 At the door Ilakkiya looked back once more at the ridge. Somewhere out there her own 'hello' was still travelling, thinner and thinner, into the mist. She said it again, very softly, and counted. One. Two. Three. Four. Five. Six.
 
@@ -309,7 +309,7 @@ At the door Ilakkiya looked back once more at the ridge. Somewhere out there her
   *Parent says:* We need a wall far enough that the echo comes back after a clear gap. Why do you think a wall 5 metres away would not work?  
   *Child mode:* Find a wall at least 40 metres away. Measure the distance and write it down.
   - Ask: Why would a wall 5 metres away give a poor answer? (good: The echo comes back so fast it joins the clap.; A stopwatch cannot time such a short gap.)
-  - Note: Stay near if the ground is by a road. If the only wall is nearer than 40 metres, use the backup in step 5. Hot-weather midday traffic can hide the echo, so early morning or evening is best.
+  - Note: Stay near if the ground is by a road. If no wall is 40 metres away, the clap beat is too quick to keep. Look for a longer wall, such as a stadium stand or a school boundary. Or do the pretend-storm activity and the Late News game instead. Hot-weather midday traffic can hide the echo, so early morning or evening is best.
 - **s2 (4 min)**  
   *Parent does:* Hold two wooden spoons at arm's length and clap them together once. Listen for the echo. Then clap again exactly when the echo arrives. Keep that beat going for about ten claps to find the rhythm.  
   *Parent says:* Clap, listen, clap as it comes back. Try to make a steady beat with the echo.  
@@ -634,7 +634,7 @@ At the door Ilakkiya looked back once more at the ridge. Somewhere out there her
 4. (mcq) A teacher claps in a classroom and hears no clear echo. What is the best reason?  
    Options: Walls inside a room make no echo / Echoes come back so soon they blur with the clap / Sound cannot bounce off a wall indoors / The clap is too quiet to bounce  
    **Answer:** Echoes come back so soon they blur with the clap. *Why:* A wall 4 metres away returns the clap in about 0.02 seconds. The ear cannot separate a sound from an echo that close. Walls do bounce sound inside rooms.
-5. (mcq) A friend times one clap and its echo over 10 metres with a phone stopwatch. Why is her speed poor?  
+5. (mcq) A friend times one clap and its echo from a wall 10 metres away with a phone stopwatch. Why is her speed poor?  
    Options: Sound slows down in small rooms / Stopwatches cannot time sound / Ten metres is too far for an echo / Her finger's delay is far bigger than 0.06 seconds  
    **Answer:** Her finger's delay is far bigger than 0.06 seconds. *Why:* The trip takes about 0.06 seconds and a finger is late by about 0.2 seconds. A long track and many claps make the error small beside the time.
 6. (mcq) In a test, 20 claps take 7 seconds at a wall 60 metres away. Which working gives the speed of sound?  
@@ -666,7 +666,7 @@ At the door Ilakkiya looked back once more at the ridge. Somewhere out there her
    **Answer:** About 700 metres. *Why:* The sound goes across and back, so the trip is 4 × 343 = 1,372 metres, and the valley is half of that. If you chose 1,400, you forgot the trip back.
 
 ## Applications
-- Weather offices and farmers use the count between a flash and the thunder to judge how near a storm is. Every 3 seconds is about 1 kilometre, and a shrinking count means the storm is coming.
+- Many families and farmers count the gap between a flash and the thunder to judge how near a storm is. Storm-safety advice rests on the same idea. Every 3 seconds is about 1 kilometre, and a shrinking count means the storm is coming.
 - A car's reversing sensor times an echo of ultrasound and halves the answer to find the distance behind. The beeps come faster as the gap shrinks.
 - Fishing boats along the Tamil Nadu and Kerala coasts use echo sounders. These send sound down and time the echo from the sea bed or a shoal of fish. The sound goes down and back, so the depth is half the distance.
 - Doctors use ultrasound to see a baby or an organ. A probe sends out short pulses and times the echoes from the different layers of the body.
@@ -675,7 +675,7 @@ At the door Ilakkiya looked back once more at the ridge. Somewhere out there her
 - Space missions talk by radio, which crosses empty space, and use sound only inside the spacecraft. The control room in Bengaluru, for example, sends signals to spacecraft by radio waves.
 
 ## Spotted around us
-- When there is a storm in the monsoon, count the seconds between a flash and the thunder. Notice that the count gets shorter as the storm comes nearer. Every 3 seconds is about 1 kilometre.
+- When there is a storm in the monsoon, stay indoors and count the seconds between a flash and the thunder from a window. Notice that the count gets shorter as the storm comes nearer. Every 3 seconds is about 1 kilometre.
 - Stand at one side of a big school ground, near a long wall, and clap once. Notice if a clap comes back, and how long you wait. A far wall gives a clear echo, and a near one only a ring.
 - Watch a procession with drums moving down a street, from a long way off. Notice that the beat you hear is behind the hands you see. Notice that the gap grows if you stand farther back.
 - Sing in a tiled bathroom and then in a bedroom with a bed and curtains. Notice which room makes your voice ring and which makes it flat. Notice what the soft things do.
@@ -703,12 +703,12 @@ At the door Ilakkiya looked back once more at the ridge. Somewhere out there her
 - Why did the cricket fan at the far boundary always cheer late? *She was waiting for the crack of the bat to arrive.*
 - Why does everyone sing in a tiled bathroom? *Every singer gets a free backing choir, made of echoes.*
 - What did the astronaut say about the space band? *'Great show, but I could not hear a note.'*
-- Why did Ilakkiya stop counting at nineteen and run indoors? *Thunder was nearly there, and the flash was already old news.*
+- Why did Ilakkiya stop counting at nineteen and run indoors? *The thunder had just arrived, and the flash was already old news.*
 - What is the quietest way to travel from star to star? *By light, and by radio. Sound would not even get out of the house.*
 - Why did the drummer at the back of the hall play a little early? *She wanted her beat to arrive on time, since sound was running late.*
 - Why did the teacher ask the class to clap in the playground? *She said they would get a better response from the far wall.*
 - Why was the swiftlet never lost in the dark cave? *She only had to listen for the walls to answer her clicks.*
-- What does a hill never get tired of doing? *Sending your shout back to you, a little late.*
+- What does a hill do best? *Sending your shout back to you, a little late.*
 
 ## Connected maths
 - In a clap-echo test, 20 claps take 8.8 seconds at a wall 75 metres away. Find the speed of sound. **About 341 metres each second.**. One clap and echo takes 8.8 ÷ 20 = 0.44 seconds. The sound goes 2 × 75 = 150 metres in that time. 150 ÷ 0.44 = 340.9, about 341 metres each second. (queues `math.time.duration.L5`)
