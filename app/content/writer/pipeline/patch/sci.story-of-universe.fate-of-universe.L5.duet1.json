@@ -298,6 +298,7 @@
     {
      "concept": "Stars run out of fuel and change",
      "status": "defined",
+     "definition": "A star changes when the fuel in its middle runs low, and what it becomes depends on its size.",
      "description": "A star shines because deep inside it joins light atoms into heavier ones, which gives out heat and light. When the fuel in the middle runs low, the star changes, and which way depends on its size. A star the size of our Sun swells, sheds its outer layers and leaves a small glowing core called a white dwarf. A much heavier star ends in a supernova flash and leaves a very dense core or a black hole. People say a star dies. That is a figure of speech: a star is not alive, and what happens is a change of kind.",
      "examples": [
       "The Sun is too light to end in a supernova, so it is expected to leave a white dwarf.",
@@ -368,8 +369,8 @@
     },
     {
      "concept": "Some say the universe has no beginning and no end",
-     "status": "minority",
-     "description": "In 1948 Fred Hoyle, Hermann Bondi and Thomas Gold put forward the steady state idea. The universe keeps growing, but new stuff keeps appearing in the gaps, so it looks the same at every time and has no first day and no last. Jayant Narlikar, born in Kolhapur and later the founding director of the Inter-University Centre for Astronomy and Astrophysics (IUCAA) in Pune, worked with Hoyle and went on developing a changed form of it, the quasi-steady state, until his death in 2025. Most cosmologists set the idea aside after the faint glow left from the start was found in 1965, but it is part of how people have asked about endings. Cycles that return are another old idea, told in the Roots part.",
+     "status": "debated",
+     "description": "In 1948 Fred Hoyle, Hermann Bondi and Thomas Gold put forward the steady state idea. The universe keeps growing, but new stuff keeps appearing in the gaps, so it looks the same at every time and has no first day and no last. Jayant Narlikar, born in Kolhapur, worked with Hoyle on it. He later founded IUCAA, a university centre for astronomy in Pune. He kept developing a changed form, the quasi-steady state, until he died in 2025. Most cosmologists set the idea aside after the faint glow from the start was found in 1965. Cycles that return are another old idea, told in the Roots part.",
      "examples": [
       "The steady state idea predicts a universe that looks the same at every time.",
       "Narlikar's changed form is still a minority view, studied by a few researchers.",
@@ -377,8 +378,12 @@
      ],
      "perspectives": [
       {
+       "who": "Ecclesiastes, in the King James Bible of 1611",
+       "explanation": "One generation passes and another comes, but the earth stays for ever. This sees the earth as lasting, while Kelvin argued from heat that a world wears out, and neither is placed above the other."
+      },
+      {
        "who": "Jayant Narlikar, who worked in India from 1972",
-       "explanation": "A universe could have a long history of local starts and ends without one first day or one last day, and he thought the evidence did not rule that out."
+       "explanation": "He thought the evidence did not rule out a universe with no first day and no last day."
       },
       {
        "who": "Most cosmologists today",
@@ -405,6 +410,10 @@
       {
        "who": "Physicists who study what is testable in principle",
        "explanation": "A claim about ten thousand million years from now cannot be checked, so it stays a reasoned guess."
+      },
+      {
+       "who": "Zhuangzi, in the Autumn Floods chapter, about the fourth century BCE",
+       "explanation": "A river spirit boasts of his size until he reaches the sea, which tells him that his own knowledge is just as small. Knowing how small your view is counts as knowledge."
       }
      ],
      "art": "A circle labelled what we can see, drawn inside a much larger faint circle with no edge drawn.",
@@ -432,7 +441,9 @@
     {
      "concept": "People in India who study the sky",
      "status": "defined",
-     "description": "Many scientists in India belong to this story. Amal Kumar Raychaudhuri in Kolkata published an equation in 1955 showing how gravity pulls falling matter together, a step later used in arguments about a crunch or a start. Vainu Bappu led astronomy at Kodaikanal, and the observatory at Kavalur in Tamil Nadu carries his name. The Ooty Radio Telescope in the Nilgiris, built under Govind Swarup, began in 1970, and Swarup later led the Giant Metrewave Radio Telescope near Pune, which collects radio waves from distant galaxies. IUCAA in Pune opened in 1988 to help university teachers and students do astronomy. Annapurni Subramaniam, now director of the Indian Institute of Astrophysics in Bengaluru, was the calibration scientist for the ultraviolet telescope on India's AstroSat.",
+     "definition": "Indian scientists and instruments take part in asking how the universe grows and changes.",
+     "one_view": "This card names people and places, not a disputed claim, so there is only one view to give.",
+     "description": "Many scientists in India belong to this story. In 1955 Amal Kumar Raychaudhuri in Kolkata published an equation on how gravity pulls falling matter together. It was later used in arguments about a crunch or a start. Vainu Bappu led astronomy at Kodaikanal, and the observatory at Kavalur in Tamil Nadu carries his name. Govind Swarup built the Ooty Radio Telescope in the Nilgiris, and later led the Giant Metrewave Radio Telescope near Pune. IUCAA in Pune opened in 1988 to help university teachers and students do astronomy. Annapurni Subramaniam, director of the Indian Institute of Astrophysics in Bengaluru, was the calibration scientist for the ultraviolet telescope on India's AstroSat.",
      "examples": [
       "Chandrasekhar, born in Lahore, shared the Nobel Prize in Physics in 1983.",
       "The Ooty and Pune radio telescopes watch distant galaxies without any light from the Sun.",
@@ -589,8 +600,8 @@
    "op": "set",
    "path": "how_we_found_out",
    "value": {
-    "story": "William Thomson, later Lord Kelvin, worked in Glasgow on the engines of his century. In 1852 he published a short paper on the tendency of nature to waste useful movement. He saw that heat always spreads out, and never gathers back by itself, and that the same rule might hold for stars. That gave the first ending, long before anybody could measure the universe. Around 1912 Henrietta Leavitt, a measurer at Harvard College Observatory, found that a kind of star that brightens and dims in a steady beat reveals its own true brightness, which gave astronomers a yardstick for distance. Georges Lemaitre worked out in 1927 that the universe was growing, and in 1929 Edwin Hubble, at Mount Wilson in California, used the yardstick to show that distant galaxies are all moving away, the further ones faster. Everybody then expected gravity to be slowing that drift down. In 1998 two separate teams measured more than 50 distant supernovae between them and found the opposite. The drift is speeding up. Saul Perlmutter led one team, the Supernova Cosmology Project, and Brian Schmidt led the other, with Adam Riess as lead author of its paper. Both teams were dozens of people, among them Isobel Hook, Susana Deustua and Pilar Ruiz-Lapuente on Perlmutter's team. Perlmutter, Schmidt and Riess shared the Nobel Prize in Physics in 2011. The push behind the speeding up was named dark energy, and nobody has explained it since.",
-    "who": "William Thomson in Glasgow, Henrietta Leavitt at Harvard, Edwin Hubble at Mount Wilson, and two supernova teams led by Saul Perlmutter and Brian Schmidt, with Adam Riess, Isobel Hook, Susana Deustua and Pilar Ruiz-Lapuente among their members",
+    "story": "William Thomson, later Lord Kelvin, worked in Glasgow on the engines of his century. In 1852 he published a short paper on how nature wastes useful movement. He saw that heat always spreads out and never gathers back by itself, and that the same might hold for stars. That gave the first ending, long before anybody could measure the universe. Around 1912 Henrietta Leavitt at Harvard found that one kind of star shows its true brightness by its steady beat of dimming and brightening. That gave astronomers a yardstick for distance. In 1929 Edwin Hubble used it to show that distant galaxies move away, the further ones faster. Everybody then expected gravity to be slowing that drift. In 1998 two separate teams measured more than 50 distant supernovae between them and found the opposite. The drift is speeding up. Perlmutter, Schmidt and Riess shared the Nobel Prize in Physics in 2011. The push was named dark energy, and nobody has explained it since.",
+    "who": "William Thomson, Henrietta Leavitt, Edwin Hubble, and two supernova teams led by Saul Perlmutter and Brian Schmidt",
     "when": "Kelvin's paper in 1852, Leavitt's yardstick around 1912, Hubble's measurement in 1929, the two supernova results in 1998, and the Nobel Prize in 2011",
     "wrong_idea": "That gravity must be slowing the drift down, which nearly everybody believed until 1998.",
     "context": "Two of the three endings came out of measurements nobody made on purpose."
@@ -1348,7 +1359,7 @@
        "p": "Some distant supernovae looked dimmer than expected. What did that tell the teams?",
        "opts": [
         "Those galaxies were closer than expected",
-        "Those galaxies were further away than expected, so the drift had sped up",
+        "They were further away, so the drift had sped up",
         "The telescopes were out of focus",
         "The supernovae were older than the universe"
        ],
@@ -1459,7 +1470,7 @@
        "p": "A friend says it is proved that dark energy is weakening. Which reply is fairest?",
        "opts": [
         "It is certainly proved",
-        "It is a hint reaching 2.8 to 4.2 sigma, below the five sigma mark",
+        "A hint at 2.8 to 4.2 sigma, below five",
         "It is certainly wrong",
         "Nobody has measured anything"
        ],
@@ -1506,16 +1517,16 @@
       },
       {
        "t": "count",
-       "p": "The Sun has shone for about 4.6 thousand million years and swells in 6 more. How old then?",
-       "a": "10.6 thousand million years",
-       "why": "Add 6 to 4.6.",
-       "outcome": 1
-      },
-      {
-       "t": "count",
        "p": "The Sun has shone for about 4.6 thousand million years and swells in about 5 more. How old is it then?",
        "a": "9.6 thousand million years",
        "why": "Add 5 to 4.6.",
+       "outcome": 1
+      },
+      {
+       "t": "draw",
+       "p": "Draw the three endings as three small pictures in a row, with a label under each.",
+       "a": "Any three pictures showing cold and empty, torn to threads, and crowded together.",
+       "why": "Labels matter more than the drawing here.",
        "outcome": 1
       }
      ]
@@ -1895,7 +1906,7 @@
      "t": "mcq",
      "p": "A reporter says scientists have found what dark energy is made of. What is wrong with that?",
      "opts": [
-      "Nobody knows what causes the speeding up; dark energy is only its name",
+      "Nobody knows the cause; dark energy is only a name",
       "Dark energy was shown to be dust in 2011",
       "Reporters cannot write about space",
       "Dark energy was shown not to exist"
@@ -1963,7 +1974,7 @@
       "Andromeda is too small to notice",
       "Dark energy pushes them together",
       "Light from Andromeda is stretched",
-      "They are held together by their own pull, so they take no part in the growing gaps"
+      "Their own pull holds them together"
      ],
      "a": 3,
      "why": "A bound group stays together while the gaps between groups grow.",
@@ -1974,7 +1985,7 @@
      "p": "A cup of tea cools in a room and never heats up again by itself. What did Kelvin make of this in 1852?",
      "opts": [
       "Tea cools because it is made of atoms",
-      "Heat spreads out and is not seen gathering back, so a world running on heat wears out",
+      "Heat spreads out and never gathers back, so the world wears out",
       "Hot things always grow bigger",
       "Cups are poor at keeping heat"
      ],
@@ -1999,7 +2010,7 @@
      "t": "mcq",
      "p": "A survey reports a hint at 3 sigma. What is the careful thing to say?",
      "opts": [
-      "It is a hint, and more data is needed before calling it a discovery",
+      "It is a hint, not yet a discovery",
       "It is a discovery",
       "It is certainly false",
       "It counts the same as five sigma"
@@ -2026,7 +2037,7 @@
      "p": "A child asks whether scientists will surely tell us how the universe ends. What is a careful answer?",
      "opts": [
       "Yes, any telescope will do",
-      "Maybe not, since we see only part of it and the endings differ after thousands of millions of years",
+      "Maybe not, as we see only part of it",
       "No, because nobody works on it",
       "Yes, in ten years"
      ],
@@ -2275,39 +2286,14 @@
       "link": "It treats not knowing as an honest place to stand, which is the stance of this lesson."
      },
      {
-      "source": "Puranic traditions of yugas and kalpas",
-      "teaching": "Time runs in great ages, four of which make a mahayuga. A thousand mahayugas make a kalpa, in the usual count about 4,320 million years, and at its end the worlds dissolve and are made again.",
-      "link": "The size of the numbers is the only thing this shares with the endings in the lesson. One is a story of return, the other a set of measurements, and neither is placed above the other."
-     },
-     {
-      "source": "Jain teaching on time",
-      "teaching": "The universe has no beginning and no maker. Time turns like a wheel, with a rising half and a falling half, over and over.",
-      "link": "A universe that never has a last ending is also what the steady state idea gave, by a different road."
-     },
-     {
-      "source": "Buddhist teaching on world ages",
-      "teaching": "Worlds form, last for a while, break up, and are followed by empty periods, with no first world and no last.",
-      "link": "Here an ending is one stage in a pattern, not a last page."
-     },
-     {
-      "source": "Aryabhata, Aryabhatiya, Gitikapada, compiled in 499 CE",
-      "teaching": "Aryabhata set out the great age, the mahayuga, as four million three hundred and twenty thousand years, and worked within a tradition of ages that repeat.",
-      "link": "He put a number on a stretch of time nobody could live through, which is what the three endings also ask you to do."
+      "source": "Indian traditions of repeating ages: Puranic, Jain and Buddhist, and Aryabhata, Aryabhatiya, Gitikapada, 499 CE",
+      "teaching": "In Puranic accounts a thousand mahayugas make a kalpa, in the usual count about 4,320 million years, and at its end the worlds dissolve and are made again. Jain teaching has time turning like a wheel with no beginning and no maker. Buddhist teaching has worlds that form, last, break up and are followed by empty periods. Aryabhata gave the mahayuga as four million three hundred and twenty thousand years.",
+      "link": "These share only the size of their numbers with the endings in this lesson. One is a story of return and the other a set of measurements, and neither is placed above the other."
      },
      {
       "source": "The Paripadal, a Sangam-age collection of Tamil poems",
       "teaching": "One poem tells of the universe taking shape in stages over long ages, with fire, wind, water and earth coming one after another out of darkness.",
-      "link": "Tamil poets were asking how the universe began and changed more than a thousand years ago, as this lesson asks how it may change."
-     },
-     {
-      "source": "Zhuangzi, the Autumn Floods chapter, about the fourth century BCE",
-      "teaching": "The river spirit boasts of his size until he reaches the sea. The sea tells him that within the four seas he is like a small stone in a great marsh. His own knowledge, says the sea, is just as small.",
-      "link": "Knowing how small your view is counts as knowledge, and it is the part a headline leaves out."
-     },
-     {
-      "source": "Ecclesiastes 1:4, King James Bible, 1611",
-      "teaching": "One generation passeth away, and another generation cometh, but the earth abideth for ever.",
-      "link": "This sees the earth as lasting, while Kelvin's 1852 paper argued from heat that a world wears out. Two answers to the same wonder, neither above the other."
+      "link": "Tamil poets were asking how the universe began and changed long ago, as this lesson asks how it may change."
      }
     ],
     "science": [

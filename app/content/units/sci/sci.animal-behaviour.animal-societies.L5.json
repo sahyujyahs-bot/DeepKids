@@ -4,7 +4,7 @@
  "level": 5,
  "cards_mins": 15,
  "summary": {
-  "text": "Animals who live together settle who gives way to whom, so most quarrels end with a look instead of a fight; scientists call this a rank order. Rank comes from age, relatives and allies, and sometimes size, and in many societies it passes from mothers to daughters. Mothers, grandmothers and groups of females lead elephants, resident orcas, spotted hyenas and bonobos. A simple game called hawk and dove shows why most contests are bluff, and Hamilton's rule shows when helping a relative pays. Helping is not only for relatives, and scientists are still working out how animals trade help.",
+  "text": "Animals who live together settle who gives way to whom. Scientists call this a rank order. Rank comes from age, relatives and allies, and sometimes size. Rank often passes from mothers to daughters, and females lead elephants, resident orcas, hyenas and bonobos. A game called hawk and dove shows why most contests are bluff. Hamilton's rule shows when helping a relative pays. Helping is not only for relatives, and how animals trade help is still being studied.",
   "art": "A troop of bonnet macaques on temple steps, a small young female sitting confidently on the top step with her mother and aunts behind her, and a bigger young male stepping aside."
  },
  "intro": {
@@ -151,7 +151,7 @@
    "perspectives": [
     {
      "who": "Researchers who study dominance, such as Eli Strauss and Daizaburo Shizuka",
-     "explanation": "A rank order is a useful summary of many meetings, but ranks change with age, health and who is nearby, so it should not be read as a fixed ladder."
+     "explanation": "A rank order sums up many meetings. Ranks change with age, health and company, so it is not a fixed ladder."
     }
    ],
    "art": "Hens around a feed tray, one eating in the centre and others waiting calmly at the edges.",
@@ -161,7 +161,7 @@
   {
    "concept": "Rank can come from your family, not your size",
    "status": "idea",
-   "description": "In some societies size and age decide who gives way. In others, rank is held up by relatives. In many macaque monkeys, in baboon females and in spotted hyenas, females stay with their mothers all their lives, and a daughter takes a rank just below her mother's. A small young female from a high-ranking family can make a much bigger young monkey from a lower family step aside, because her mother and aunts will rush in to help her. Scientists call this a nepotistic hierarchy, meaning rank that runs in families. Males usually leave the group they were born in and have to find their place in a new one. In southern India, bonnet macaques are a well-studied example; Anindya Sinha and others have studied how they learn from each other.",
+   "description": "In some societies size and age decide who gives way. In others, rank is held up by relatives. In many macaques, in female baboons and in spotted hyenas, females stay with their mothers all their lives. A daughter takes a rank just below her mother's. A small young female from a high-ranking family can make a much bigger young monkey step aside. Her mother and aunts will rush in to help her. Scientists call this a nepotistic hierarchy, meaning rank that runs in families. Males usually leave the group they were born in and have to find their place in a new one. In southern India, bonnet macaques are a well-studied example; Anindya Sinha and others have studied how they learn from each other.",
    "examples": [
     "Japanese macaque daughters rank just below their mothers.",
     "Spotted hyena cubs of a high-ranking mother rank above adult females from lower families, because the family backs them.",
@@ -183,7 +183,7 @@
   {
    "concept": "Elephants and orcas: groups guided by older females",
    "status": "idea",
-   "description": "In African elephants, a family is a group of related females and their young, guided by the oldest female, called the matriarch. Karen McComb and colleagues played recorded calls to elephant families in Kenya. Groups guided by older females recognised more of the calls of other elephants, so an older female carries knowledge the whole family uses. In resident killer whales, Lauren Brent and colleagues found that females who have stopped having calves lead the group towards salmon, most of all in years when salmon are scarce. In southern India, T. N. C. Vidya and Raman Sukumar used DNA from dung to show that Asian elephant herds are made of closely related females. Class 3 meets the elephant matriarch.",
+   "description": "In African elephants, a family is a group of related females and their young, guided by the oldest female, called the matriarch. Karen McComb and colleagues played recorded calls to elephant families in Kenya. Groups guided by older females recognised more calls of other elephants. So an older female carries knowledge the whole family uses. Lauren Brent and colleagues studied resident killer whales. Females who had stopped having calves led the group towards salmon, most of all in years when salmon were scarce. In southern India, T. N. C. Vidya and Raman Sukumar used DNA from dung to show that Asian elephant herds are made of closely related females. Class 3 meets the elephant matriarch.",
    "examples": [
     "African elephant groups with an older female recognise more voices.",
     "Resident orca females past calving age lead the way to salmon in poor years.",
@@ -206,7 +206,7 @@
   {
    "concept": "Hyenas, bonobos and meerkats: females at the centre",
    "status": "idea",
-   "description": "In spotted hyena clans, females are larger than males and hold higher rank. Cubs take a rank just below their mother's, because she and her relatives back them. Kay Holekamp and her team have followed clans in Kenya for more than 30 years. In wild bonobos, groups of females often join together against a male's aggression, and a study by Martin Surbeck and colleagues found that males with a mother living in the group fathered more young. In meerkats, the older breeding female is mother of most pups in a group, and the other members, males and females, guard and feed them. In honeybees and naked mole-rats, a queen is the mother of the colony, not its ruler. Class 4 shows how.",
+   "description": "In spotted hyena clans, females are larger than males and hold higher rank. Cubs take a rank just below their mother's, because she and her relatives back them. Kay Holekamp and her team have followed clans in Kenya for more than 30 years. In wild bonobos, females often join together against a male's aggression. Martin Surbeck and colleagues found that males fathered more young when their mother lived in the group. In meerkats, an older breeding female is mother of most pups. Other members, males and females, guard and feed them. In honeybees and naked mole-rats, a queen is the mother of the colony, not its ruler. Class 4 shows how.",
    "examples": [
     "Spotted hyena clans are held together by lines of related females.",
     "Wild bonobo females join together against a male's aggression.",
@@ -251,7 +251,7 @@
   {
    "concept": "The Forest Troop: a society that changed its ways",
    "status": "idea",
-   "description": "In the early 1980s, some males from a baboon troop in Kenya called the Forest Troop went each morning to a tourist lodge's rubbish pit. These were the most aggressive males, because they had to compete with another troop for scraps. In 1983 meat in the pit carried tuberculosis, and all the males who ate there died. The troop was left with calmer males and twice as many females per male. Fights became rarer and grooming more common. Ten years later, every male was new, yet the troop was still calm. The new males had learned the troop's ways.",
+   "description": "In the early 1980s, some males of the Forest Troop, a baboon troop in Kenya, went each morning to a tourist lodge's rubbish pit. These were the most aggressive males, because they had to compete with another troop for scraps. In 1983 meat in the pit carried tuberculosis, and all the males who ate there died. The troop was left with calmer males and twice as many females per male. Fights became rarer and grooming more common. Ten years later, every male was new, yet the troop was still calm. The new males had learned the troop's ways.",
    "examples": [
     "Fewer attacks on females and on low-ranking males.",
     "Much more grooming, even between males.",
@@ -286,7 +286,7 @@
    "perspectives": [
     {
      "who": "Some ecologists",
-     "explanation": "Territories can pay in ways that are hard to measure, such as a safe nest or a place to find mates, so cost and gain can be hard to count."
+     "explanation": "Territories can pay in ways that are hard to count, such as a safe nest or a place to find mates."
     },
     {
      "who": "Jerram Brown, 1964",
@@ -339,13 +339,13 @@
      "explanation": "Real animals use more than two strategies and change with size, hunger and ownership, so the game is only a start."
     }
    ],
-   "art": "A game board with hawk and dove counters meeting in pairs, and beans piled beside the winners.",
-   "context": "This idea uses maths to explain behaviour. You will play it with beans in the second experiment."
+   "art": "A game board with hawk and dove tokens meeting in pairs, and a score table beside them.",
+   "context": "This idea uses maths to explain behaviour. You will play it with paper tokens in the second experiment."
   },
   {
    "concept": "Hamilton's rule: when helping a relative pays",
    "status": "defined",
-   "description": "Some animals help others at a cost to themselves. In 1964 the British biologist William Hamilton found a rule. Relatives share genes. On average, full sisters share half their genes, and cousins share one eighth. Helping pays when relatedness times the benefit to the relative is bigger than the cost to the helper. The scientist J. B. S. Haldane, who later lived in India, is said to have joked that he would give his life for two brothers or eight cousins, though nobody can be sure he said it. The rule turns that joke into a test.",
+   "description": "Some animals help others at a cost to themselves. In 1964 the British biologist William Hamilton found a rule. Relatives share genes. On average, full sisters share half their genes, and cousins share one eighth. Helping pays when relatedness times the benefit to the relative is bigger than the cost to the helper. The scientist J. B. S. Haldane, who later lived in India, is said to have joked that he would give his life for two brothers or eight cousins. Nobody can be sure he said it. The rule turns that joke into a test.",
    "examples": [
     "Sister: relatedness one half.",
     "Grandchild or half-sister: one quarter.",
@@ -369,7 +369,7 @@
   {
    "concept": "Cooperation and trust: helping who are not relatives",
    "status": "idea",
-   "description": "Not all helping is between relatives. In field experiments on wild vervet monkeys, Robert Seyfarth and Dorothy Cheney found that a monkey was more likely to answer a call for help from an unrelated monkey who had groomed her recently. For close relatives, recent grooming made no difference. Scientists call this reciprocity: trading help over time. It can work when animals meet again and again and can tell who helped. Vampire bats sharing blood meals are in the Class 4 lesson. What scientists measure is behaviour: who grooms, who answers. Whether the animals feel anything like trust is not known.",
+   "description": "Not all helping is between relatives. Robert Seyfarth and Dorothy Cheney ran field experiments on wild vervet monkeys. A monkey was more likely to answer a call for help from an unrelated monkey who had groomed her recently. For close relatives, recent grooming made no difference. Scientists call this reciprocity: trading help over time. It can work when animals meet again and again and can tell who helped. Vampire bats sharing blood meals are in the Class 4 lesson. What scientists measure is behaviour: who grooms, who answers. Whether the animals feel anything like trust is not known.",
    "examples": [
     "Grooming between unrelated vervet monkeys makes a later answer to a call more likely.",
     "Female baboons who lost a close relative groomed more partners afterwards, and their stress hormone fell.",
@@ -414,19 +414,19 @@
  ],
  "agreed": [
   {
-   "text": "Rank orders are found in many kinds of animals, from fish to apes.",
+   "text": "From fish to apes, animals who meet daily settle who gives way.",
    "evidence": "Studies of cichlid fish, chickens, crayfish, wasps and monkeys all find stable orders where most contests are settled quickly."
   },
   {
-   "text": "Grooming and friendships help social mammals cope with stress.",
+   "text": "Close friends ease the strain on a body in many social mammals.",
    "evidence": "In Botswana, female baboons who lost a close relative had more stress hormone. They then groomed more partners, and their levels soon fell back, as Anne Engh's team found in 2006."
   },
   {
-   "text": "Rank is not the same as leading.",
+   "text": "Several animals can pull a baboon troop along together.",
    "evidence": "Wild baboons tracked with GPS collars moved when several baboons pulled the same way, not only when the highest-ranking one did (Strandburg-Peshkin and colleagues, 2015)."
   },
   {
-   "text": "In many species, females and their relatives form the steady core of the group.",
+   "text": "DNA, whale records and clan studies all find lasting cores of related females.",
    "evidence": "DNA from herds, decades of whale records and long clan studies all find steady cores of related females."
   }
  ],
@@ -462,6 +462,14 @@
    "against": "In unstable troops, and in species where top animals fight a lot, high-ranking animals are the most stressed.",
    "status": "debated",
    "context": "Comparisons across many species show that it depends on the society, not on rank alone."
+  },
+  {
+   "claim": "Asian elephant herds are led by one matriarch, as African herds are.",
+   "who": "Early accounts that copied the African pattern.",
+   "for": "Studies in southern India show herds are female families of close relatives, with older females guiding them.",
+   "against": "A 2016 study in Sri Lanka found looser herds with no one clear matriarch.",
+   "status": "debated",
+   "context": "Scientists are still working out whether leading in Asian elephants is shared or held by one female."
   }
  ],
  "big_questions": [
@@ -553,7 +561,7 @@
    "days": 1,
    "context": "In this experiment, you watch a place where birds already feed and record every time one bird gives way to another. You put your records in a table and look for a rank order among the kinds of birds. You put out no food and do not go near the birds.",
    "question": "At a shared feeding spot, does one kind of bird usually make another kind give way, and is the order a straight line?",
-   "predict": "Before you start, write the kinds of birds you expect to see, from the one who will make others give way most to the one who will give way most. Write the reason for your order.",
+   "predict": "Before you start, write the kinds of birds you expect to see, in order from most give-ways won to fewest. Say why.",
    "fair_test": "Use the same spot each time. Watch for the same length of time, in two sessions at the same time of day. Count only clear give-ways, where one bird moves away as another comes close or threatens.",
    "results_table": [
     "Time",
@@ -863,7 +871,7 @@
    "context": "This is a card game about Hamilton's rule. Each card describes an animal who could help a relative at a cost. Players work out whether helping pays, using relatedness times benefit compared with cost.",
    "setup": [
     {
-     "caption": "1. Write out the 16 cards and a chart: parent, child or sibling one half; half-sibling, grandchild, aunt or nephew one quarter; cousin one eighth.",
+     "caption": "1. Write out the 16 cards and this chart: parent, child or sibling one half; grandchild, aunt or nephew one quarter; cousin one eighth.",
      "art": "Sixteen cards and a small chart of family fractions."
     },
     {
@@ -1027,7 +1035,7 @@
     }
    ],
    "general": [
-    "Put all 12 food items in one heap. Place the crow on it. How many of the 6 small birds can eat?",
+    "Put all 12 food items in one heap. Place the crow on the heap. How many of the 6 small birds can eat?",
     "Remember the rule: food is defended when it sits in one place and is worth the chase.",
     "Split the food into several spots far apart. Ask a helper to place the crow where she guards the most. Count the small birds who can eat from a spot she does not guard (each unguarded food item feeds one bird).",
     "Try a different layout and compare."
@@ -1147,7 +1155,7 @@
      "what": "Draw the trail again beside your first map and write what you found."
     }
    ],
-   "record": "A table with a row for each day. Write the time, the number of ants that passed mark A in one minute (and mark B on day 3), the weather, and how many carried something on day 4. Keep the two maps side by side, the first day and the last. On the last day write one line about how the colony shared out its work.",
+   "record": "A table with a row for each day. Write the time, the ants that passed mark A in one minute, and the weather. On day 3 add mark B. On day 4 add how many carried something. Keep the first and last maps side by side. On day 5 write one line on how the colony shared its work.",
    "setup": [
     {
      "caption": "1. Day 1: mark one spot on the trail and count the ants that pass it in a minute.",
@@ -1627,7 +1635,7 @@
       "relatedness",
       "benefit"
      ],
-     "art": "A balance scale with one pan labelled with a little helper animal and the other pan with a fraction and a pile of beans.",
+     "art": "A balance scale with one pan labelled with a little helper animal and the other pan with a fraction and a pile of tokens.",
      "a": [
       "cost: what the helper loses",
       "relatedness: the shared-gene fraction",
@@ -1650,7 +1658,7 @@
     },
     {
      "t": "write",
-     "p": "Older female orcas who no longer have calves lead the group to salmon in hard years. Say one thing scientists know and one thing they do not.",
+     "p": "Older female orcas lead to salmon in hard years. Name one thing known and one not known.",
      "lines": 3,
      "a": "They know that these females lead more in years when salmon are scarce. They do not know what the females know, intend or feel.",
      "why": "A strong answer separates what was measured from what is not known.",
@@ -1973,7 +1981,7 @@
     "Nobody measured anything"
    ],
    "a": 1,
-   "why": "One troop, and more females per male, are other possible reasons.",
+   "why": "One troop, with extra females per male, gives other possible reasons.",
    "outcome": 5
   },
   {
@@ -2043,11 +2051,11 @@
   }
  ],
  "applications": [
-  "Farmers who keep hens know that mixing new hens into a flock causes fighting until a new pecking order settles, so they introduce new birds slowly.",
+  "Farmers know that adding new hens to a flock causes fighting until a new pecking order settles, so they add new birds slowly.",
   "Many zoos keep wolves and monkeys in family groups where possible, because groups of strangers fight more.",
   "People who watch birds often spread out food and water in several places, because one bird cannot guard them all.",
   "Schools try to build a culture where newcomers learn kind ways, much as new males who joined the Forest Troop learned its calm ways.",
-  "Wildlife managers who protect elephants and orcas know that losing the oldest females can harm a whole group, which is why older females are watched over in conservation."
+  "Wildlife managers know that losing the oldest females can harm a whole elephant or orca group, so older females are protected."
  ],
  "spotted": [
   {
@@ -2132,7 +2140,7 @@
  "maths": [
   {
    "problem": "In a bag of 7 hawks and 3 doves, hawks scored these points in 5 contests: minus 3, minus 3, 4, minus 3, 4. What was the hawks' average?",
-   "answer": "Minus 0.2 beans",
+   "answer": "Minus 0.2 points",
    "explain": "Minus 3 three times is minus 9. Plus 4 twice is plus 8. Total minus 1. Minus 1 divided by 5 is minus 0.2.",
    "math_unit": "math.data.averages.L5",
    "how": "e2",

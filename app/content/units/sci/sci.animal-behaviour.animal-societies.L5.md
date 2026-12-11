@@ -1,7 +1,7 @@
 # Rank, relatives and rivals: how animal societies hold together
 `sci.animal-behaviour.animal-societies.L5`
 
-**Summary.** Animals who live together settle who gives way to whom, so most quarrels end with a look instead of a fight; scientists call this a rank order. Rank comes from age, relatives and allies, and sometimes size, and in many societies it passes from mothers to daughters. Mothers, grandmothers and groups of females lead elephants, resident orcas, spotted hyenas and bonobos. A simple game called hawk and dove shows why most contests are bluff, and Hamilton's rule shows when helping a relative pays. Helping is not only for relatives, and scientists are still working out how animals trade help.
+**Summary.** Animals who live together settle who gives way to whom. Scientists call this a rank order, and most quarrels end with a look. Rank comes from age, relatives and allies, and sometimes size. In many societies it passes from mothers to daughters, and females lead elephants, resident orcas, hyenas and bonobos. A simple game called hawk and dove shows why most contests are bluff, and Hamilton's rule shows when helping a relative pays. Helping is not only for relatives, and scientists are still working out how animals trade help
 
 **Intro.** *In your class, who decides who sits where, who goes first in a line, or who gets the window seat on the bus? Is it the biggest child, the oldest, or someone else?* Animals who live in groups face the same questions every day. Who eats first at a good spot? Who gets the shady branch? Who helps whom? Who leads the way to water? In this lesson you will find the patterns many animal societies use to answer these questions, and meet the mothers and grandmothers who lead some of them. You will watch birds at a place where they already feed and play a game that shows why most fights are only bluff. You will also meet a baboon troop that changed its whole way of life. Elephants, ants and wolves were met in Class 3, and bees and mole-rats in Class 4: this lesson goes further.
 
@@ -42,9 +42,9 @@ When animals live together, they keep meeting at the same food and the same shad
 - e.g. Hens peck less once the pecking order is settled.
 - e.g. A crow lower in rank waits until a higher-ranking crow has eaten, then eats.
 - e.g. Mothers who start a paper wasp nest together settle which of them lays the eggs in a few short clashes, then live peacefully.
-- **Researchers who study dominance, such as Eli Strauss and Daizaburo Shizuka:** A rank order is a useful summary of many meetings, but ranks change with age, health and who is nearby, so it should not be read as a fixed ladder.
+- **Researchers who study dominance, such as Eli Strauss and Daizaburo Shizuka:** A rank order sums up many meetings. Ranks change with age, health and company, so it is not a fixed ladder.
 ### Rank can come from your family, not your size · *idea*
-In some societies size and age decide who gives way. In others, rank is held up by relatives. In many macaque monkeys, in baboon females and in spotted hyenas, females stay with their mothers all their lives, and a daughter takes a rank just below her mother's. A small young female from a high-ranking family can make a much bigger young monkey from a lower family step aside, because her mother and aunts will rush in to help her. Scientists call this a nepotistic hierarchy, meaning rank that runs in families. Males usually leave the group they were born in and have to find their place in a new one. In southern India, bonnet macaques are a well-studied example; Anindya Sinha and others have studied how they learn from each other.
+In some societies size and age decide who gives way. In others, rank is held up by relatives. In many macaque monkeys, in baboon females and in spotted hyenas, females stay with their mothers all their lives, and a daughter takes a rank just below her mother's. A small young female from a high-ranking family can make a much bigger young monkey step aside. Her mother and aunts will rush in to help her. Scientists call this a nepotistic hierarchy, meaning rank that runs in families. Males usually leave the group they were born in and have to find their place in a new one. In southern India, bonnet macaques are a well-studied example; Anindya Sinha and others have studied how they learn from each other.
 - e.g. Japanese macaque daughters rank just below their mothers.
 - e.g. Spotted hyena cubs of a high-ranking mother rank above adult females from lower families, because the family backs them.
 - e.g. Among male baboons, rank shifts with age, strength and friends.
@@ -58,7 +58,7 @@ In African elephants, a family is a group of related females and their young, gu
 - **Vidya and Sukumar, 2005, and many elephant researchers:** Asian elephant herds are female families, so mothers and grandmothers shape the group.
 - **A 2016 study in Sri Lanka:** Asian elephant herds may be looser than African ones, with no one clear matriarch, so leadership may be shared.
 ### Hyenas, bonobos and meerkats: females at the centre · *idea*
-In spotted hyena clans, females are larger than males and hold higher rank. Cubs take a rank just below their mother's, because she and her relatives back them. Kay Holekamp and her team have followed clans in Kenya for more than 30 years. In wild bonobos, groups of females often join together against a male's aggression, and a study by Martin Surbeck and colleagues found that males with a mother living in the group fathered more young. In meerkats, the older breeding female is mother of most pups in a group, and the other members, males and females, guard and feed them. In honeybees and naked mole-rats, a queen is the mother of the colony, not its ruler. Class 4 shows how.
+In spotted hyena clans, females are larger than males and hold higher rank. Cubs take a rank just below their mother's, because she and her relatives back them. Kay Holekamp and her team have followed clans in Kenya for more than 30 years. In wild bonobos, females often join together against a male's aggression. Martin Surbeck and colleagues found that males fathered more young when their mother lived in the group. In meerkats, the older breeding female is mother of most pups in a group, and the other members, males and females, guard and feed them. In honeybees and naked mole-rats, a queen is the mother of the colony, not its ruler. Class 4 shows how.
 - e.g. Spotted hyena clans are held together by lines of related females.
 - e.g. Wild bonobo females join together against a male's aggression.
 - e.g. Meerkat group members take turns on lookout and feed the pups.
@@ -86,7 +86,7 @@ Holding a territory costs effort. The owner must patrol, call and chase intruder
 - e.g. Too little food: not worth the chase.
 - e.g. A middle amount: worth defending.
 - e.g. Too much food or too many intruders: not worth the chase either.
-- **Some ecologists:** Territories can pay in ways that are hard to measure, such as a safe nest or a place to find mates, so cost and gain can be hard to count.
+- **Some ecologists:** Territories can pay in ways that are hard to count, such as a safe nest or a place to find mates, so cost and gain can be hard to count.
 - **Jerram Brown, 1964:** A space is worth defending only when what it gives is worth more than the effort of keeping others out.
 ### Most contests are bluff, and the loser often walks away · *idea*
 Real fights are dangerous. Up to 6 percent of red deer stags are badly injured each year in the mating season. So most contests start with displays. Two stags roar at each other, and the one who roars faster and longer often wins without a fight. If they are close, they walk side by side and size each other up. Only well-matched stags lock antlers. In speckled wood butterflies, the owner of a sunny patch nearly always wins. Intruders give up at once, even if the owner arrived only seconds before.
@@ -112,7 +112,7 @@ Some animals help others at a cost to themselves. In 1964 the British biologist 
 - **William Hamilton and many biologists:** Helping relatives pays when relatedness times benefit is bigger than cost, so family helping can be tested.
 - **Martin Nowak, Corina Tarnita and E. O. Wilson, 2010:** They argued that relatedness is not needed to explain insect colonies. Many biologists replied that the rule still works.
 ### Cooperation and trust: helping who are not relatives · *idea*
-Not all helping is between relatives. In field experiments on wild vervet monkeys, Robert Seyfarth and Dorothy Cheney found that a monkey was more likely to answer a call for help from an unrelated monkey who had groomed her recently. For close relatives, recent grooming made no difference. Scientists call this reciprocity: trading help over time. It can work when animals meet again and again and can tell who helped. Vampire bats sharing blood meals are in the Class 4 lesson. What scientists measure is behaviour: who grooms, who answers. Whether the animals feel anything like trust is not known.
+Not all helping is between relatives. Robert Seyfarth and Dorothy Cheney ran field experiments on wild vervet monkeys. A monkey was more likely to answer a call for help from an unrelated monkey who had groomed her recently. For close relatives, recent grooming made no difference. Scientists call this reciprocity: trading help over time. It can work when animals meet again and again and can tell who helped. Vampire bats sharing blood meals are in the Class 4 lesson. What scientists measure is behaviour: who grooms, who answers. Whether the animals feel anything like trust is not known.
 - e.g. Grooming between unrelated vervet monkeys makes a later answer to a call more likely.
 - e.g. Female baboons who lost a close relative groomed more partners afterwards, and their stress hormone fell.
 - e.g. Bonnet macaques and many other monkeys groom the same partners again and again.
@@ -127,10 +127,10 @@ Humans are animals who live in groups, and rank shows up in schools, offices and
 - **Some psychologists:** The urge for rank is strong in every human group, even when people try to hide it.
 
 ## Mostly agreed
-- Rank orders are found in many kinds of animals, from fish to apes. *How we know:* Studies of cichlid fish, chickens, crayfish, wasps and monkeys all find stable orders where most contests are settled quickly.
-- Grooming and friendships help social mammals cope with stress. *How we know:* In Botswana, female baboons who lost a close relative had more stress hormone. They then groomed more partners, and their levels soon fell back, as Anne Engh's team found in 2006.
-- Rank is not the same as leading. *How we know:* Wild baboons tracked with GPS collars moved when several baboons pulled the same way, not only when the highest-ranking one did (Strandburg-Peshkin and colleagues, 2015).
-- In many species, females and their relatives form the steady core of the group. *How we know:* DNA from herds, decades of whale records and long clan studies all find steady cores of related females.
+- From fish to apes, animals who meet daily settle who gives way. *How we know:* Studies of cichlid fish, chickens, crayfish, wasps and monkeys all find stable orders where most contests are settled quickly.
+- Close friends ease the strain on a body in many social mammals. *How we know:* In Botswana, female baboons who lost a close relative had more stress hormone. They then groomed more partners, and their levels soon fell back, as Anne Engh's team found in 2006.
+- Several animals can pull a baboon troop along together. *How we know:* Wild baboons tracked with GPS collars moved when several baboons pulled the same way, not only when the highest-ranking one did (Strandburg-Peshkin and colleagues, 2015).
+- DNA, whale records and clan studies all find lasting cores of related females. *How we know:* DNA from herds, decades of whale records and long clan studies all find steady cores of related females.
 
 ## How we found out
 **Paul Sherman, an American biologist, 1974 to 1977.** Belding's ground squirrels live in mountain meadows in California. When a weasel or a coyote comes near, some squirrels stand up and give a loud alarm call, and everyone runs. Calling is risky, because predators stalk the callers. For a long time people said animals do this 'for the good of the species'. In the 1970s Paul Sherman spent several summers watching these squirrels. His team marked many of them so they knew every mother, daughter and sister. Females stay near where they were born, so they live among relatives. Males move away. Sherman found that females called more than males, and called most when relatives were nearby. Males, living among strangers, rarely called. The calls followed family, as Hamilton's rule predicted.  
@@ -149,6 +149,9 @@ Humans are animals who live in groups, and rank shows up in schools, offices and
 - **Low rank always means more stress.** (A popular idea in books about stress.; *debated*)  
   For: Sapolsky's blood samples from a harsh troop showed the bottom males under the most strain.  
   Against: In unstable troops, and in species where top animals fight a lot, high-ranking animals are the most stressed.
+- **Asian elephant herds are led by one matriarch, as African herds are.** (Early accounts that copied the African pattern.; *debated*)  
+  For: Studies in southern India show herds are female families of close relatives, with older females guiding them.  
+  Against: A 2016 study in Sri Lanka found looser herds with no one clear matriarch.
 
 ## Roots
 This lesson asked how animals who live together decide who goes first, who helps whom, and when a quarrel is worth it.
@@ -333,7 +336,7 @@ Kavya looked. Near the bottom of the steps, an old female with no family left wa
 ## Projects
 ### p1 · The Ant Trail Diary: five days at one crack in the wall (80 min, 5 days)
 - **safety:** Watch the ants and leave them be. Do not touch them, block them, put food out or pour anything on them. Some ants bite or sting, so keep your hands back. Wash your hands when you have finished.
-- **record:** A table with a row for each day. Write the time, the number of ants that passed mark A in one minute (and mark B on day 3), the weather, and how many carried something on day 4. Keep the two maps side by side, the first day and the last. On the last day write one line about how the colony shared out its work.
+- **record:** A table with a row for each day. Write the time, the ants that passed mark A in one minute, and the weather. On day 3 add mark B. On day 4 add how many carried something. Keep the first and last maps side by side. On day 5 write one line on how the colony shared its work.
 - **schedule:** day 1: Find a trail, mark spot A, count the ants that pass in one minute, and draw the trail on paper. (20 min); day 2: Count again at spot A at the same time and note any change in the path. (10 min); day 3: Mark spot B one ruler along the trail. Count at A and at B for one minute each and compare. (20 min); day 4: Count at A for one minute, and also count how many ants carry something. (10 min); day 5: Draw the trail again beside your first map and write what you found. (20 min)
 - **p1s1 (20 min)**  
   *Parent does:* 1. Look along the bottom of walls, around a bin or near a tap until you find a line of ants. 2. Make a small pencil mark on the floor beside the trail, or put a sticky note near it. 3. Count how many ants pass your mark in one minute. 4. Draw the trail on paper, showing where it starts and where it goes.  
@@ -365,7 +368,7 @@ Kavya looked. Near the bottom of the steps, an old female with no family left wa
 - **problem:** A paper crow guards a heap of food on a model terrace. She can guard any food inside a circle round her. You have 6 small-bird tokens who also need food. Using what you know about territories, can you place the food so more small birds eat, with the crow still guarding as well as she can?
 - **your turn:** Draw your food design. Test it with a helper placing the crow. Write how many of the 6 small birds could eat, and which rule of territory your design used.
 - **constraints:** Use only things you have at home.; Use exactly 12 beans or small paper balls as food, and every spot must have at least 1.; A spot is guarded if its centre is inside the crow's circle (trace a small bowl, about 8 cm across).; The crow is placed last, by a helper, wherever she can guard the most spots.; This is a paper model: put out no real food for real birds.
-- **general:** Put all 12 food items in one heap. Place the crow on it. How many of the 6 small birds can eat?; Remember the rule: food is defended when it sits in one place and is worth the chase.; Split the food into several spots far apart. Ask a helper to place the crow where she guards the most. Count the small birds who can eat from a spot she does not guard (each unguarded food item feeds one bird).; Try a different layout and compare.
+- **general:** Put all 12 food items in one heap. Place the crow on the heap. How many of the 6 small birds can eat?; Remember the rule: food is defended when it sits in one place and is worth the chase.; Split the food into several spots far apart. Ask a helper to place the crow where she guards the most. Count the small birds who can eat from a spot she does not guard (each unguarded food item feeds one bird).; Try a different layout and compare.
 - **creative:** Put spots at the corners of the sheet.; Use two big spots and several small ones.; Try 4 spots, then 6, then 12, and say which count works best.; Draw your design as a map before you try it.
 - **s1 (8 min)**  
   *Parent does:* Put all 12 food items in one heap. Trace the crow's circle round her on the heap. Count how many small birds can reach unguarded food.  
@@ -451,7 +454,7 @@ Kavya looked. Near the bottom of the steps, an old female with no family left wa
 15. (mcq) What is a matriline?  
    Options: A group of animals who all have the same size / A line of female relatives: a mother, her daughters and her sisters / A fight between two females  
    **Answer:** A line of female relatives: a mother, her daughters and her sisters. *Why:* Matrilines are the families that spotted hyena and macaque societies are built around.
-16. (write) Older female orcas who no longer have calves lead the group to salmon in hard years. Say one thing scientists know and one thing they do not.  
+16. (write) Older female orcas lead to salmon in hard years. Name one thing known and one not known.  
    **Answer:** They know that these females lead more in years when salmon are scarce. They do not know what the females know, intend or feel.. *Why:* A strong answer separates what was measured from what is not known.
 17. (mcq) Vervet monkeys answered an unrelated monkey's call for help more often if she had groomed them recently. This is called...  
    Options: Reciprocity / Display / Territory  
@@ -518,7 +521,7 @@ Kavya looked. Near the bottom of the steps, an old female with no family left wa
    **Answer:** Yes, because 5 is more than 3. *Why:* One quarter of 20 is 5, which is more than 3.
 7. (mcq) Why do scientists say the Forest Troop's calm may not prove culture?  
    Options: Baboons cannot learn / It was one troop, and the extra females could also explain the calm / The troop lived in a zoo / Nobody measured anything  
-   **Answer:** It was one troop, and the extra females could also explain the calm. *Why:* One troop, and more females per male, are other possible reasons.
+   **Answer:** It was one troop, and the extra females could also explain the calm. *Why:* One troop, with extra females per male, gives other possible reasons.
 8. (mcq) Vervet monkeys answered an unrelated monkey's call for help more often if she had recently groomed them. What is trading help over time called?  
    Options: Territory / Reciprocity / Display / Kin  
    **Answer:** Display. *Why:* Reciprocity means help now, help later.
