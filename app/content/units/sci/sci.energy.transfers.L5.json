@@ -376,7 +376,7 @@
  "challenging": [
   {
    "claim": "Wasted energy is energy that has been destroyed.",
-   "who": "Everyday speech, and many advertisements",
+   "who": "Advertisers and ordinary speakers, who say that energy is 'used up'",
    "for": "After a machine has run, the fuel is gone, and nothing useful is left to show for the wasted part.",
    "against": "Whenever the heat, sound and other outputs have been measured, they add up to the energy that went in. The wasted part exists as heat in the surroundings.",
    "status": "rejected",
@@ -628,7 +628,2087 @@
    "The whole Marble Relay: the size of the climb for a lone marble and the drop for each added marble."
   ],
   "flashcard_words": [
-   "energy", "transfer", "conservation of energy", "energy chain", "joule", "kilowatt-hour", "kilocalorie", "watt", "collision", "efficiency", "per cent", "useful energy", "wasted energy", "Sankey diagram", "friction", "surroundings", "cogeneration", "bagasse", "turbine", "regenerative braking", "generator", "heat exchanger", "star label", "LED", "filament", "chulha", "induction stove", "muscle", "food chain", "photosynthesis", "luciferin", "enzyme", "rebound effect", "theorem", "momentum", "expanding universe", "cause and effect"
+   "energy",
+   "transfer",
+   "conservation of energy",
+   "energy chain",
+   "joule",
+   "kilowatt-hour",
+   "kilocalorie",
+   "watt",
+   "collision",
+   "efficiency",
+   "per cent",
+   "useful energy",
+   "wasted energy",
+   "Sankey diagram",
+   "friction",
+   "surroundings",
+   "cogeneration",
+   "bagasse",
+   "turbine",
+   "regenerative braking",
+   "generator",
+   "heat exchanger",
+   "star label",
+   "LED",
+   "filament",
+   "chulha",
+   "induction stove",
+   "muscle",
+   "food chain",
+   "photosynthesis",
+   "luciferin",
+   "enzyme",
+   "rebound effect",
+   "theorem",
+   "momentum",
+   "expanding universe",
+   "cause and effect"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Energy",
+   "meaning": "What makes things move, heat up or change. Science has no final definition of energy, only working ones that let us count it, and nobody can say what energy finally is.",
+   "example": "A rolling marble has energy because it can push another marble.",
+   "art": "A simple drawing: A rolling marble has energy because it can push another marble."
+  },
+  {
+   "term": "Energy transfer",
+   "meaning": "Energy passed from one thing to another.",
+   "example": "A rolling marble passes energy to the marble it hits.",
+   "art": "A simple drawing: A rolling marble passes energy to the marble it hits."
+  },
+  {
+   "term": "Energy chain",
+   "meaning": "A line of changes in which energy is passed on or changed in form, link by link.",
+   "example": "Sunlight, a leaf, a deer and a tiger make an energy chain.",
+   "art": "A simple drawing: Sunlight, a leaf, a deer and a tiger make an energy chain."
+  },
+  {
+   "term": "Joule",
+   "meaning": "The unit for counting energy. One joule is about the energy needed to lift a 100 gram tomato by one metre.",
+   "example": "Lifting a tomato from the floor to a table takes about one joule.",
+   "art": "A simple drawing: Lifting a tomato from the floor to a table takes about one joule."
+  },
+  {
+   "term": "Watt",
+   "meaning": "A unit of power: how much energy goes each second. One watt is one joule each second.",
+   "example": "A ceiling fan marked 75 watts takes 75 joules of electrical energy every second.",
+   "art": "A simple drawing: A ceiling fan marked 75 watts takes 75 joules of electrical energy every second."
+  },
+  {
+   "term": "Kilowatt-hour",
+   "meaning": "The unit on an electricity bill. One kilowatt-hour is 36 lakh joules.",
+   "example": "A 1000 watt iron used for one hour uses one kilowatt-hour.",
+   "art": "A simple drawing: A 1000 watt iron used for one hour uses one kilowatt-hour."
+  },
+  {
+   "term": "Kilocalorie",
+   "meaning": "A unit for the energy in food. One kilocalorie is about 4,200 joules.",
+   "example": "A food packet may say 'energy 500 kilocalories' for the whole pack.",
+   "art": "A simple drawing: A food packet may say 'energy 500 kilocalories' for the whole pack."
+  },
+  {
+   "term": "Efficiency",
+   "meaning": "The useful energy that comes out, divided by the total energy that went in. It is usually written as a per cent.",
+   "example": "A motor that takes in 100 joules and gives out 80 joules of movement has an efficiency of 80 per cent.",
+   "art": "A simple drawing: A motor that takes in 100 joules and gives out 80 joules of movement has an efficiency of 80 per cent."
+  },
+  {
+   "term": "Per cent",
+   "meaning": "Out of every hundred.",
+   "example": "50 per cent means 50 out of every 100, which is a half.",
+   "art": "A simple drawing: 50 per cent means 50 out of every 100, which is a half."
+  },
+  {
+   "term": "Useful energy",
+   "meaning": "The part of the energy that does the job we wanted.",
+   "example": "In a fan, the energy that moves the air is the useful energy.",
+   "art": "A simple drawing: In a fan, the energy that moves the air is the useful energy."
+  },
+  {
+   "term": "Wasted energy",
+   "meaning": "Energy that goes to a place or a form we did not want, usually as low-temperature heat. It is not destroyed.",
+   "example": "The heat in a phone's back during a long call is wasted energy.",
+   "art": "A simple drawing: The heat in a phone's back during a long call is wasted energy."
+  },
+  {
+   "term": "Heat",
+   "meaning": "Energy that moves from a hotter thing to a cooler thing because of the movement of particles.",
+   "example": "The heat of a stove passes into the pot.",
+   "art": "A simple drawing: The heat of a stove passes into the pot."
+  },
+  {
+   "term": "Conservation of energy",
+   "meaning": "The rule that the total amount of energy stays the same. Energy is passed on or changed in form and never made or destroyed.",
+   "example": "A ball that stops bouncing has made the floor and the air very slightly hotter, and the total is unchanged.",
+   "art": "A simple drawing: A ball that stops bouncing has made the floor and the air very slightly hotter, and the total is unchanged."
+  },
+  {
+   "term": "Collision",
+   "meaning": "A knock between two moving things.",
+   "example": "Two marbles collide, click and part.",
+   "art": "A simple drawing: Two marbles collide, click and part."
+  },
+  {
+   "term": "Friction",
+   "meaning": "The rubbing between two things that touch, which slows them down and warms them.",
+   "example": "A rolling marble slows on a card channel because of friction.",
+   "art": "A simple drawing: A rolling marble slows on a card channel because of friction."
+  },
+  {
+   "term": "Sound",
+   "meaning": "A shaking that travels through air or another material. It carries a little energy.",
+   "example": "The click of two marbles is sound.",
+   "art": "A simple drawing: The click of two marbles is sound."
+  },
+  {
+   "term": "Chemical energy",
+   "meaning": "Energy stored in the way atoms are joined in food, fuel or a battery.",
+   "example": "A torch cell holds chemical energy.",
+   "art": "A simple drawing: A torch cell holds chemical energy."
+  },
+  {
+   "term": "Electrical energy",
+   "meaning": "Energy carried by a flow of electricity along wires.",
+   "example": "A wire from the power station brings electrical energy to a home.",
+   "art": "A simple drawing: A wire from the power station brings electrical energy to a home."
+  },
+  {
+   "term": "Sankey diagram",
+   "meaning": "A picture of a flow in which the width of each arrow shows the amount flowing.",
+   "example": "A broad arrow enters a machine and narrower arrows peel off for heat and sound.",
+   "art": "A simple drawing: A broad arrow enters a machine and narrower arrows peel off for heat and sound."
+  },
+  {
+   "term": "Power station",
+   "meaning": "A place that turns the energy of fuel, water or wind into electrical energy.",
+   "example": "A coal power station burns coal to make steam that turns a turbine.",
+   "art": "A simple drawing: A coal power station burns coal to make steam that turns a turbine."
+  },
+  {
+   "term": "Transformer",
+   "meaning": "A device that changes the voltage of electricity on a power line and passes on most of the energy.",
+   "example": "A transformer on a street pole steps the voltage down for homes.",
+   "art": "A simple drawing: A transformer on a street pole steps the voltage down for homes."
+  },
+  {
+   "term": "LED",
+   "meaning": "A kind of lamp that turns electrical energy into light with little heat.",
+   "example": "An LED bulb gives the light of an old bulb with much less electricity.",
+   "art": "A simple drawing: An LED bulb gives the light of an old bulb with much less electricity."
+  },
+  {
+   "term": "Filament bulb",
+   "meaning": "An old kind of bulb with a thin wire that glows because it gets very hot. Most of its energy leaves as heat.",
+   "example": "A filament bulb feels hot to a hand held near it.",
+   "art": "A simple drawing: A filament bulb feels hot to a hand held near it."
+  },
+  {
+   "term": "Regenerative braking",
+   "meaning": "Braking that turns a vehicle's movement back into electrical energy instead of heat.",
+   "example": "The Delhi Metro uses it to send energy back to the line.",
+   "art": "A simple drawing: The Delhi Metro uses it to send energy back to the line."
+  },
+  {
+   "term": "Heat exchanger",
+   "meaning": "A device that passes heat from one fluid to another without mixing them.",
+   "example": "In a dairy, hot milk warms incoming cold milk through thin plates.",
+   "art": "A simple drawing: In a dairy, hot milk warms incoming cold milk through thin plates."
+  },
+  {
+   "term": "Cogeneration",
+   "meaning": "Using the same fuel to make electricity and also heat for another job.",
+   "example": "A sugar mill burns cane waste to make electricity and heat for boiling juice.",
+   "art": "A simple drawing: A sugar mill burns cane waste to make electricity and heat for boiling juice."
+  },
+  {
+   "term": "Star label",
+   "meaning": "A label from the Bureau of Energy Efficiency that shows how much electricity an appliance needs, from one star to five.",
+   "example": "A five-star fridge needs less electricity than a two-star one for the same cooling.",
+   "art": "A simple drawing: A five-star fridge needs less electricity than a two-star one for the same cooling."
+  },
+  {
+   "term": "Rebound effect",
+   "meaning": "The increase in use of something after it becomes cheaper to run, which takes back part of the saving.",
+   "example": "People light more rooms when lights cost less to run.",
+   "art": "A simple drawing: People light more rooms when lights cost less to run."
+  },
+  {
+   "term": "Momentum",
+   "meaning": "How much movement a thing has: its mass times its speed. Like energy, it stays the same in a collision.",
+   "example": "A heavy truck has much more momentum than a bicycle at the same speed.",
+   "art": "A simple drawing: A heavy truck has much more momentum than a bicycle at the same speed."
+  },
+  {
+   "term": "Law of nature",
+   "meaning": "A rule that has held in every test, and that describes how the world behaves.",
+   "example": "The rule that energy is conserved is a law of nature.",
+   "art": "A simple drawing: The rule that energy is conserved is a law of nature."
+  },
+  {
+   "term": "Universe",
+   "meaning": "Everything that exists: space, time, matter and energy.",
+   "example": "The Sun, the Earth and every star are in the universe.",
+   "art": "A simple drawing: The Sun, the Earth and every star are in the universe."
+  },
+  {
+   "term": "Muscle",
+   "meaning": "A body part that tightens to make movement, using energy from food.",
+   "example": "Your leg muscles turn food energy into movement and heat.",
+   "art": "A simple drawing: Your leg muscles turn food energy into movement and heat."
+  },
+  {
+   "term": "Food chain",
+   "meaning": "A line of living beings in which each one eats the one before.",
+   "example": "Grass, a deer and a tiger make a food chain.",
+   "art": "A simple drawing: Grass, a deer and a tiger make a food chain."
+  },
+  {
+   "term": "Enzyme",
+   "meaning": "A large molecule in a living cell that speeds up one particular change.",
+   "example": "A firefly's light needs an enzyme.",
+   "art": "A simple drawing: A firefly's light needs an enzyme."
+  },
+  {
+   "term": "Cold light",
+   "meaning": "Light made with very little heat, as in a firefly.",
+   "example": "A firefly's light organ stays cool.",
+   "art": "A simple drawing: A firefly's light organ stays cool."
+  },
+  {
+   "term": "Solar panel",
+   "meaning": "A flat sheet that turns sunlight into electrical energy.",
+   "example": "A solar panel on a roof charges a battery.",
+   "art": "A simple drawing: A solar panel on a roof charges a battery."
+  },
+  {
+   "term": "Turbine",
+   "meaning": "A wheel with blades that is turned by moving steam, water or wind.",
+   "example": "A wind turbine turns in the wind and drives a generator.",
+   "art": "A simple drawing: A wind turbine turns in the wind and drives a generator."
+  },
+  {
+   "term": "Generator",
+   "meaning": "A machine that turns movement into electrical energy.",
+   "example": "A bicycle dynamo lights a lamp when the wheel turns.",
+   "art": "A simple drawing: A bicycle dynamo lights a lamp when the wheel turns."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard something pushes on each bit of a surface.",
+   "example": "Air pressure inside a bicycle tyre pushes outward on the rubber.",
+   "art": "A simple drawing: Air pressure inside a bicycle tyre pushes outward on the rubber."
+  },
+  {
+   "term": "Microwave",
+   "meaning": "A kind of invisible ray, used in microwave ovens and in phone signals.",
+   "example": "A microwave oven heats food with microwaves.",
+   "art": "A simple drawing: A microwave oven heats food with microwaves."
+  },
+  {
+   "term": "Ecosystem",
+   "meaning": "A community of living beings and the place they live in, with the energy and materials that pass between them.",
+   "example": "A pond, with its fish, plants, frogs and insects, is an ecosystem.",
+   "art": "A simple drawing: A pond, with its fish, plants, frogs and insects, is an ecosystem."
+  },
+  {
+   "term": "Vibration",
+   "meaning": "A quick back-and-forth shaking.",
+   "example": "A guitar string vibrates when plucked.",
+   "art": "A simple drawing: A guitar string vibrates when plucked."
+  },
+  {
+   "term": "Atom",
+   "meaning": "A tiny piece of matter, mostly empty space, with a tiny centre and electrons around it.",
+   "example": "A steel marble is made of iron atoms packed in rows.",
+   "art": "A simple drawing: A steel marble is made of iron atoms packed in rows."
+  },
+  {
+   "term": "Expanding universe",
+   "meaning": "The discovery that space itself is stretching, so galaxies move apart.",
+   "example": "Light that crosses billions of years of expanding space is stretched along with it.",
+   "art": "A simple drawing: Light that crosses billions of years of expanding space is stretched along with it."
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A toy runs until its battery goes flat. A child says the energy is used up. What is the best reply?",
+   "opts": [
+    "It has gone out of the world",
+    "It has moved on, mostly as heat in and around the toy",
+    "It is hiding inside the wheels",
+    "It turned into more battery"
+   ],
+   "a": 1,
+   "why": "Energy is never used up. It passes on or changes form, and the total stays the same. 'Used up' means that it has gone to a place where it no longer helps us.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Link 1 takes in 100 joules, passes on 80. Link 2 passes on 50 of those. How many joules does link 2 waste?",
+   "opts": [
+    "20 joules",
+    "50 joules",
+    "80 joules",
+    "30 joules"
+   ],
+   "a": 3,
+   "why": "Link 2 takes in 80 and passes on 50, so 80 − 50 = 30 joules go elsewhere. The 20 joules are the waste of link 1.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "In the Marble Relay, the last of five marbles climbs less than a lone marble. Where does the missing energy go?",
+   "opts": [
+    "Into sound, heat and the spin left in the first marbles",
+    "It vanishes",
+    "It goes back into the card",
+    "It makes the marbles heavier"
+   ],
+   "a": 0,
+   "why": "Each collision clicks, which is sound, and warms the glass a tiny bit. Rolling marbles also keep some energy in their spin. Nothing is destroyed.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A machine takes in 200 joules and gives out 50 joules of useful energy. What is its efficiency?",
+   "opts": [
+    "75 per cent",
+    "150 per cent",
+    "25 per cent",
+    "4 per cent"
+   ],
+   "a": 2,
+   "why": "Efficiency is the useful energy out divided by the total energy in. 50 ÷ 200 = 0.25, which is 25 per cent.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Two links each pass on 80 out of every 100 joules. What share gets through both?",
+   "opts": [
+    "160 out of every 100",
+    "80 out of every 100",
+    "60 out of every 100",
+    "64 out of every 100"
+   ],
+   "a": 3,
+   "why": "The efficiencies multiply. 80 per cent of 100 is 80, and 80 per cent of 80 is 64.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A filament bulb makes mostly heat. In which place is that heat a good thing?",
+   "opts": [
+    "A hot kitchen at noon",
+    "A cold shed where eggs must stay warm",
+    "A fridge",
+    "A bright office"
+   ],
+   "a": 1,
+   "why": "Useful and wasted are labels, not kinds of energy. The same heat is wasted in a lamp and useful when warming is the job.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A family swaps five old bulbs for LEDs, then lights the balcony and stairs too. What has happened to the saving?",
+   "opts": [
+    "It has doubled",
+    "It has been destroyed",
+    "Some of it is taken back by the extra use",
+    "Nothing has changed"
+   ],
+   "a": 2,
+   "why": "This is the rebound effect. Efficient lights cost less to run, so people use more of them. The extra light may also be useful, so it is not simply a failure.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Emmy Noether linked the conservation of energy to what?",
+   "opts": [
+    "The laws of nature being the same from one moment to the next",
+    "The Moon's pull",
+    "How hot the Sun is",
+    "A machine's size"
+   ],
+   "a": 0,
+   "why": "If the laws gave different results at different moments, you could gain energy by timing your actions. Noether proved that same laws in time means conserved energy.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "Why can no machine have an efficiency above 100 per cent?",
+   "opts": [
+    "Machines are never perfect",
+    "It would give out more energy than it took in",
+    "Percentages stop at 100",
+    "Energy cannot be measured"
+   ],
+   "a": 1,
+   "why": "Above 100 per cent would mean making energy from nothing. Nobody has ever built such a machine.",
+   "outcome": 3
+  },
+  {
+   "t": "truefalse",
+   "p": "A ball of dough in the relay stops the last marble because the dough destroys energy.",
+   "a": false,
+   "why": "False. The dough squashes and warms a tiny bit, so the energy goes into heat and sound there.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Three links pass on 50, 80 and 50 per cent. About what share of the energy gets through?",
+   "opts": [
+    "60 per cent",
+    "50 per cent",
+    "20 per cent",
+    "180 per cent"
+   ],
+   "a": 2,
+   "why": "Multiply: 50 per cent of 100 is 50, 80 per cent of 50 is 40 and 50 per cent of 40 is 20.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A chulha puts only a small share of the wood's energy into the pot. Where does most of the rest go?",
+   "opts": [
+    "Into hot air and smoke around the pot",
+    "Into the pot's shine",
+    "Back into the wood",
+    "It is destroyed"
+   ],
+   "a": 0,
+   "why": "The energy heats the air and the surroundings, and leaves with the smoke. It is all still there, spread out.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A sugar mill uses steam to make electricity and then to heat cane juice. Why is that clever?",
+   "opts": [
+    "Steam is free",
+    "It makes more energy than the fire gave",
+    "It stops the juice from boiling",
+    "The same heat does two jobs before it spreads out"
+   ],
+   "a": 3,
+   "why": "Catching energy before it spreads lets one fire do two jobs. No extra energy is made.",
+   "outcome": 5
+  },
+  {
+   "t": "truefalse",
+   "p": "Scientists agree on exactly how to count energy for the whole expanding universe.",
+   "a": false,
+   "why": "False. Noether's reason does not apply simply when space itself is stretching, and physicists give different answers.",
+   "outcome": 7
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Where does the energy go? (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can follow energy through a chain, count its share and explain waste.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A ball stops bouncing. Where has its energy gone?",
+     "opts": [
+      "It has gone out of the world",
+      "Back into the Sun",
+      "Into a little heat and sound in the ball, floor and air",
+      "Into the ball's colour"
+     ],
+     "a": 2,
+     "why": "Each bounce passes some energy to the floor and air as heat and sound. The total is the same.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Efficiency is the useful energy out divided by the ____ energy in.",
+     "a": [
+      "total"
+     ],
+     "why": "The share of what went in that does the job we wanted.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Energy that is used up is gone for ever.",
+     "a": false,
+     "why": "False. 'Used up' means it has spread to a place where it is no longer useful to us.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one by whether its heat is the useful part or the wasted part.",
+     "cats": [
+      "Useful heat",
+      "Wasted heat"
+     ],
+     "items": [
+      [
+       "an electric room heater on a cold night",
+       "Useful heat"
+      ],
+      [
+       "a phone hot after a long call",
+       "Wasted heat"
+      ],
+      [
+       "a stove heating dal in a pot",
+       "Useful heat"
+      ],
+      [
+       "the hot coils at the back of a fridge",
+       "Wasted heat"
+      ],
+      [
+       "a lamp keeping a box of chicks warm",
+       "Useful heat"
+      ]
+     ],
+     "a": "as given",
+     "why": "Useful and wasted depend on what we wanted. The same heat can be either one.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each one to the change of energy it makes.",
+     "pairs": [
+      [
+       "a battery lighting a torch",
+       "chemical to light and heat"
+      ],
+      [
+       "a ceiling fan",
+       "electrical to movement and heat"
+      ],
+      [
+       "a leaf in sunlight",
+       "light to chemical"
+      ],
+      [
+       "a bicycle braking",
+       "movement to heat"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each is one link in an energy chain, with a form going in and forms coming out.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these links of a solar fan's energy chain in order, from the start.",
+     "a": [
+      "Sunlight",
+      "A solar panel",
+      "A wire",
+      "A motor",
+      "Moving air"
+     ],
+     "why": "An energy chain follows the energy from where it starts to where it does the job.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "In the Marble Relay the last marble climbs less than the first one fell. Name two places where the missing energy went.",
+     "a": "A good answer names two places. These are sound at the collisions, heat in the glass, heat from friction on the card, and spin left in the marbles.",
+     "why": "Nothing is destroyed. The missing share has gone to places that we cannot easily use again.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "A fan takes in 50 joules each second and gives out 30 of moving air. What is its efficiency, in per cent?",
+     "a": "60",
+     "why": "Efficiency is useful out ÷ total in = 30 ÷ 50 = 0.6, which is 60 per cent.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw an energy chain for a ceiling fan, from the power station to the moving air. Label each link.",
+     "a": "Coal or another fuel, a power station, wires, the fan motor and moving air, with arrows between and a note of heat leaving at each link.",
+     "why": "At every link a share goes on and a share goes elsewhere.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Is the heat from a bulb waste?",
+     "views": [
+      {
+       "who": "A school electrician (an imagined view)",
+       "says": "It is waste. An LED gives the same light with less heat, so I will change all the bulbs."
+      },
+      {
+       "who": "A farmer with newly hatched chicks (an imagined view)",
+       "says": "It is the useful part. The heat keeps my chicks alive on a cold night."
+      }
+     ],
+     "ask": "Who is right?",
+     "a": "Answers vary. Both are right for their purpose. A strong answer says that waste is a label that depends on what we want, and not a kind of energy.",
+     "why": "The physics is the same. Only the purpose changes.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Each of three links passes on half of the energy it receives. How much gets through all three?",
+     "opts": [
+      "One eighth",
+      "One half",
+      "Three halves",
+      "One third"
+     ],
+     "a": 0,
+     "why": "A half of a half of a half is 1/2 × 1/2 × 1/2 = 1/8. Long chains deliver little.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A machine that gives out more energy than it takes in has never been built.",
+     "a": true,
+     "why": "True. Patent offices no longer look at such claims without a working model.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A family prefers a chulha to a gas stove. What best explains it?",
+     "opts": [
+      "They do not know about efficiency",
+      "Chulhas make energy",
+      "Gas does not work",
+      "They weigh cost, fuel, taste and smoke for themselves"
+     ],
+     "a": 3,
+     "why": "Efficiency is one thing a family weighs. Cost, the fuel they can gather, the food and the smoke matter too.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Sound, heat, light, joule.",
+     "a": "Joule, because it is a unit for counting energy. The other three are forms in which energy can be found.",
+     "why": "A unit is not a form of energy.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "A dosa that has been eaten is not gone. Say where its energy is.",
+     "a": "A good answer says that the food energy is in the eater's movement, growth and body heat, and finally spread as heat to the air around.",
+     "why": "Energy is passed on and changed, never used up.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Chains, shares and Sankey diagrams (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet takes the counting further: chains with many links, Sankey diagrams, catching energy before it spreads and the arguments about efficiency.",
+   "items": [
+    {
+     "t": "count",
+     "p": "A chain has links of 90, 80 and 50 per cent. What per cent of the energy gets through all three?",
+     "a": "36",
+     "why": "90 per cent of 100 is 90. 80 per cent of 90 is 72. 50 per cent of 72 is 36.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A motor takes in 500 joules and gives out 400 joules of movement. What is wasted, and what is the efficiency?",
+     "opts": [
+      "400 joules wasted, 20 per cent",
+      "100 joules wasted, 80 per cent",
+      "100 joules wasted, 20 per cent",
+      "0 joules wasted, 80 per cent"
+     ],
+     "a": 1,
+     "why": "500 − 400 = 100 joules go elsewhere. 400 ÷ 500 = 0.8, which is 80 per cent.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Wasted energy is destroyed energy.",
+     "a": false,
+     "why": "False. It has gone to the surroundings, mostly as heat, where it is too spread out to use again.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these machines in order of efficiency, from lowest to highest.",
+     "a": [
+      "Machine P: 100 joules in, 20 useful out",
+      "Machine Q: 200 joules in, 50 useful out",
+      "Machine R: 50 joules in, 30 useful out",
+      "Machine S: 10 joules in, 9 useful out"
+     ],
+     "why": "P is 20 per cent, Q is 25 per cent, R is 60 per cent and S is 90 per cent.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each by whether it catches energy for reuse or lets it spread.",
+     "cats": [
+      "Catches energy for reuse",
+      "Lets energy spread"
+     ],
+     "items": [
+      [
+       "regenerative braking on a metro train",
+       "Catches energy for reuse"
+      ],
+      [
+       "an ordinary brake block heating up",
+       "Lets energy spread"
+      ],
+      [
+       "a sugar mill using its steam twice",
+       "Catches energy for reuse"
+      ],
+      [
+       "a chimney sending hot air into the sky",
+       "Lets energy spread"
+      ],
+      [
+       "thin plates passing heat from hot milk to cold milk",
+       "Catches energy for reuse"
+      ]
+     ],
+     "a": "as given",
+     "why": "Engineers catch energy before it spreads and send it back into the chain.",
+     "outcome": 6
+    },
+    {
+     "t": "match",
+     "p": "Match each way of saving to what it does.",
+     "pairs": [
+      [
+       "a lid on a pot",
+       "keeps in heat that would leave with the steam"
+      ],
+      [
+       "soaking dal before cooking",
+       "shortens the energy chain"
+      ],
+      [
+       "a five-star fridge",
+       "needs less electricity for the same cooling"
+      ],
+      [
+       "an LED bulb",
+       "gives the same light for less energy"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each saves energy by wasting less on the way.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Why do long energy chains deliver little? Use numbers.",
+     "a": "A good answer says that each link keeps only a share and the shares multiply. For example, five links of 80 per cent each pass on about a third. That is 0.8 multiplied by itself five times, which is about 0.33.",
+     "why": "Every link takes its share from what the one before delivered.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Suppose gravity were weaker every Tuesday. What would that let you do?",
+     "opts": [
+      "Lift a stone cheaply, then let it fall on a stronger day",
+      "Nothing, as energy cannot change",
+      "Make the stone heavier",
+      "Slow the Moon"
+     ],
+     "a": 0,
+     "why": "That would make free energy. Noether showed that energy is conserved because the laws of nature are the same at every moment.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw a Sankey diagram: 100 joules in, 30 useful, 60 heat, 10 sound. Make each width match its amount.",
+     "a": "A broad arrow of width 100 units entering from the left, splitting into arrows of widths 30, 60 and 10 units, labelled useful, heat and sound.",
+     "why": "Widths in proportion show at a glance where the big losses are.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Does better efficiency always save energy?",
+     "views": [
+      {
+       "who": "An energy-saving campaigner in India (an imagined view)",
+       "says": "Efficient lamps and fans cut the electricity a home uses, so efficiency saves energy."
+      },
+      {
+       "who": "William Stanley Jevons, an English economist, in 1865",
+       "says": "Efficient engines made steam power cheap, so people found many new uses and burned more coal."
+      }
+     ],
+     "ask": "What would you want to measure before deciding?",
+     "a": "No side is marked right. A strong answer asks whether people use more once it costs less, and who gains from the extra use.",
+     "why": "Better efficiency can bring a rebound. Whether the extra use matters depends on who is using it, and for what.",
+     "outcome": 6
+    },
+    {
+     "t": "fill",
+     "p": "A ceiling fan marked 75 watts takes ____ joules of electrical energy every second.",
+     "a": [
+      "75"
+     ],
+     "why": "One watt is one joule each second.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A friend says the relay proves energy is destroyed, since the last marble climbs less. What is the best reply?",
+     "opts": [
+      "Right, some is lost for ever",
+      "The marbles got lighter",
+      "Energy only counts when marbles roll",
+      "The missing energy went to sound and heat, so none was destroyed"
+     ],
+     "a": 3,
+     "why": "The click is sound and the glass warms a tiny bit. The energy has moved to places we did not want.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "A 40 watt fan runs for 5 seconds. How many joules of electrical energy does it take?",
+     "a": "200",
+     "why": "40 watts is 40 joules each second. 40 × 5 = 200 joules.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Explain in two sentences why 'energy is conserved' depends on 'the laws of nature are the same at every moment'.",
+     "a": "A good answer says this. If the laws changed from one moment to the next, you could do something at a cheap moment and undo it at a rich one. You would gain energy. Noether proved that same laws in time mean conserved energy.",
+     "why": "This link was proved by Emmy Noether in 1918.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "A family swaps five bulbs for LEDs, then lights the stairs and balcony too. Has energy been saved? Has anything good happened?",
+     "a": "A good answer says that some saving is taken back by the extra use, so the total may be little changed. The extra light may be useful, for example safer stairs, so something good has also happened.",
+     "why": "Saving and benefit are not the same thing.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Hard cases and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet takes the counting into harder cases: purposes, long chains, who decides what counts as better and what physicists still argue about.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "An electric room heater is called 100 per cent efficient. Why is that fair?",
+     "opts": [
+      "It makes extra energy",
+      "It wastes nothing in the power station",
+      "It never gets warm",
+      "Heat is what it is for"
+     ],
+     "a": 3,
+     "why": "All the electrical energy ends as heat, and heat is the job. Energy lost at the power station is another matter.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A chain has 10 links, each passing on 90 per cent. About what per cent gets through all of them?",
+     "a": "35",
+     "why": "0.9 multiplied by itself 10 times is about 0.35. So about 35 per cent gets through.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Give one example of the same heat being waste in one place and useful in another.",
+     "a": "A good answer names two settings for the same heat. One example is a bulb's heat, which is waste in a lamp and useful in a box of chicks. Another is heat from a computer room, which is waste there and useful for warming homes.",
+     "why": "Waste is a label that depends on purpose.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Joule, watt, kilowatt-hour, kilocalorie.",
+     "a": "Watt, because it measures the rate of energy use, in joules each second. The other three count an amount of energy.",
+     "why": "A unit of energy and a unit of power are different things.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "The Marble Relay cannot tell how the lost share divides between sound, heat and friction. Why not? What would you need?",
+     "a": "A good answer says that the heating is far too tiny for any home instrument and that the sound is hard to measure against the rest. You would need a very sensitive thermometer and a sound meter in a lab.",
+     "why": "Some real divisions cannot be measured with home things, and saying so is honest science.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Who should decide which stove is better, an expert or the family who cooks?",
+     "views": [
+      {
+       "who": "A researcher on kitchen smoke and health (an imagined view)",
+       "says": "Smoke from open fires harms the lungs of the person who cooks, so a cleaner stove is better whatever the fuel costs."
+      },
+      {
+       "who": "A family that cooks on a chulha (an imagined view)",
+       "says": "The chulha uses wood we gather and it suits our food. A gas cylinder costs money each month."
+      }
+     ],
+     "ask": "What would you want to know before choosing?",
+     "a": "No side is marked right. A strong answer weighs health, cost, fuel supply, taste and who has the power to choose.",
+     "why": "Efficiency is only one of the things that make a stove better.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A train's brakes turn its movement back into electricity. What is gained?",
+     "opts": [
+      "More energy than the train had",
+      "Energy is caught before it spreads as heat",
+      "The brakes last for ever",
+      "The train needs no track"
+     ],
+     "a": 1,
+     "why": "This is regenerative braking. The energy goes back to the line and is used again, not made new.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a Sankey diagram for a fan: 100 joules in, 60 moving air, 30 heat, 10 sound.",
+     "a": "A band of width 100 units on the left splitting into three arrows of widths 60, 30 and 10, labelled air, heat and sound.",
+     "why": "The widths show where the energy goes.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A firefly's light organ stays cool because little of the reaction's energy leaves as heat.",
+     "a": true,
+     "why": "True. A firefly's light comes from a chemical reaction that gives out much of its energy as light. A filament bulb gets very hot.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Machine A is 80 per cent efficient and B is 40. Both do the same job. How does B's energy use compare?",
+     "opts": [
+      "B takes in half as much",
+      "Both take in the same",
+      "B takes in twice as much energy",
+      "B takes in four times as much"
+     ],
+     "a": 2,
+     "why": "The same useful energy is needed. B delivers 40 per cent and so must take in 100 ÷ 40 as much, which is twice A's 100 ÷ 80.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "'Used up' is a common phrase. Say what it means in energy terms.",
+     "a": "A good answer says that the energy is not gone. It has moved to a place or form where it can no longer do the job we wanted, usually as spread-out heat.",
+     "why": "Used up means no longer useful to us.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "In a Sankey diagram, the width of each arrow is in ____ to the amount flowing.",
+     "a": [
+      "proportion"
+     ],
+     "why": "A band twice as wide carries twice as much.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "What do physicists still argue about, in the story of energy?",
+     "opts": [
+      "Whether energy is conserved for the whole expanding universe",
+      "Whether energy exists in a battery",
+      "Whether heat is energy",
+      "Whether joules can be counted"
+     ],
+     "a": 0,
+     "why": "Noether's reason works for any experiment on Earth. For the universe as a whole, with space itself stretching, physicists give different answers.",
+     "outcome": 7
+    },
+    {
+     "t": "count",
+     "p": "Power station 40 per cent, lines 80, heater 100. How many of 100 joules reach the room?",
+     "a": "32",
+     "why": "40 per cent of 100 is 40. 80 per cent of 40 is 32. 100 per cent of 32 is 32.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Energy has been counted and has always stayed the same. How do we know that the laws will stay the same tomorrow?",
+     "a": "A good answer says that we do not know it for certain. We trust it because it has held in every test so far, and we keep testing. It is a reasoned expectation, and not a proof.",
+     "why": "A law of nature is the best explanation that has survived every test.",
+     "outcome": 7
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Marble Relay: how much of the energy gets through a row?",
+   "days": 1,
+   "question": "A marble rolls down a card channel into a row of still marbles, and the last marble climbs the other side. What share of the energy gets through a row of 1, 3 and 5 marbles? What happens when one is swapped for dough?",
+   "predict": "Guess how high the last marble will climb for a row of 1, 3 and 5 marbles, and for the dough. Say why you think so.",
+   "fair_test": "The channel, the marbles, the release mark and the floor stay the same. Only the number of marbles in the row, and then whether one is dough, changes. The marble is let go and never pushed. Each setup is tried three times, because one try can be a fluke, and the middle value is used.",
+   "results_table": [
+    "Setup",
+    "Highest mark, try 1",
+    "Highest mark, try 2",
+    "Highest mark, try 3",
+    "Middle value",
+    "Share (middle value ÷ 20)"
+   ],
+   "materials": [
+    {
+     "item": "a strip of corrugated card about 1 metre long and 8 centimetres wide, cut from a carton",
+     "qty": 1
+    },
+    {
+     "item": "two piles of books about 10 centimetres high",
+     "qty": 1
+    },
+    {
+     "item": "ten identical glass marbles, or five and some dough",
+     "qty": 10,
+     "buy": "b-marbles"
+    },
+    {
+     "item": "a ball of atta dough the size of a marble",
+     "qty": 1
+    },
+    {
+     "item": "a ruler and a marker pen for the marks",
+     "qty": 1
+    },
+    {
+     "item": "masking tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table. For each setup write the middle value and the share, as a per cent. Then write one sentence each for what you think, what you saw and why.",
+   "context": "In this investigation you roll a marble into a row of marbles and measure how high the last one climbs. You find what share of the energy gets through, and where the rest goes.",
+   "setup": [
+    {
+     "art": "A V-shaped card channel resting on two piles of books with a smooth sag in the middle.",
+     "caption": "1. Fold the card strip lengthwise into a V. Rest both ends on piles of books so that the middle sags to the table."
+    },
+    {
+     "art": "A card channel with ruler marks every centimetre up both slopes.",
+     "caption": "2. Mark every centimetre along both slopes, starting at 0 at the bottom."
+    },
+    {
+     "art": "A marble rolling down towards a row of three marbles at the bottom, with the last marble climbing the other slope.",
+     "caption": "3. Release one marble from the 20 centimetre mark into a row of marbles that touch at the bottom, and see where the last marble reaches."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 10,
+     "do": "A grown-up cuts a strip of corrugated card about 1 metre long and 8 centimetres wide. Fold it lengthwise into a V, pressing the crease with a ruler. Rest each end on a pile of books about 10 centimetres high. The middle should sag to the table in a smooth curve. Mark each centimetre along both slopes from the bottom.",
+     "say": "Why do we mark from the bottom? What do the marks stand for?",
+     "kid": "Make the V-shaped channel. Rest it on books. Mark every centimetre.",
+     "adult": true,
+     "parent": "The marks are distance along the slope and stand in for height, since the two slopes are alike. If the card kinks at the middle, tape a second strip inside, or use a smoother card. Backup with nothing to build: on a carrom board, flick the striker gently and squarely at a row of 1, 3 and 5 coins that touch. Measure how far the last coin slides. A second backup is five identical coins in the groove between two rulers taped to a table."
+    },
+    {
+     "id": "s2",
+     "mins": 4,
+     "do": "Release one marble from the 20 centimetre mark, with no push. Watch how far up the far slope it goes. Practise until it rolls straight, with no wobble. Check that all the marbles are the same size.",
+     "say": "Does it reach the 20 centimetre mark on the other side? If not, where does it stop?",
+     "kid": "Let one marble go from the 20 mark. Watch where it stops.",
+     "adult": false,
+     "parent": "A wobble means the channel is too wide or kinked. A lone marble usually climbs to somewhere between half and three quarters of the release mark."
+    },
+    {
+     "id": "s3",
+     "mins": 3,
+     "do": "Ask for the guess. How high will the last marble go for a row of 1, 3 and 5 marbles, and with the dough? Write it down with the reason.",
+     "say": "Will a longer row of marbles pass on more energy, less, or the same? Why do you think so?",
+     "kid": "Guess how high the last marble goes. Say why.",
+     "adult": false,
+     "parent": "Do not correct the guess."
+    },
+    {
+     "id": "s4",
+     "mins": 6,
+     "do": "With nothing at the bottom, release one marble from the 20 centimetre mark three times. Write the highest mark it reaches each time. Then put one marble at the bottom, touching nothing else, and release a marble into it. Write the highest mark the far marble reaches, three times.",
+     "say": "The lone marble and the marble from a row of one: which climbs higher?",
+     "kid": "Do a lone marble three times. Then a row of one, three times.",
+     "adult": false,
+     "parent": "The marbles in a row must touch at the bottom. In a smooth sag, gravity pushes them together. The last marble usually climbs less than the lone one did."
+    },
+    {
+     "id": "s5",
+     "mins": 10,
+     "do": "Make a row of three marbles touching at the bottom. Release a marble from the 20 centimetre mark three times and write the highest mark the last marble reaches. Do the same with a row of five.",
+     "say": "What happens to the climb as the row gets longer?",
+     "kid": "Do a row of three, then a row of five. Three tries each.",
+     "adult": false,
+     "parent": "Usually each added marble lowers the last marble's climb a little. The differences can be small, one or two centimetres. Use the middle value of the three tries."
+    },
+    {
+     "id": "s6",
+     "mins": 4,
+     "do": "Take the row of three. Swap the middle marble for a ball of dough the same size. Release a marble from the 20 centimetre mark and write what the last marble does.",
+     "say": "What do you think the dough does with the energy? Does it vanish?",
+     "kid": "Swap the middle marble for dough. Release a marble. What happens?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where did the energy go when the dough stopped the marbles?",
+       "good": [
+        "Into squashing and warming the dough, as heat.",
+        "Into sound and heat, not nowhere."
+       ]
+      }
+     ],
+     "parent": "The last marble should hardly move. The dough squashes and warms a tiny bit, so the energy goes into heat there. It is not destroyed."
+    },
+    {
+     "id": "s7",
+     "mins": 6,
+     "do": "Work out the share for each setup: the middle value divided by 20, as a per cent. Then ask what this test cannot tell us.",
+     "say": "Which setup passed on the most energy? Which the least? What do the numbers tell us?",
+     "kid": "Work out each share. What can this test not tell us?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What could you change to find where the energy goes?",
+       "good": [
+        "Use a microphone to compare the clicks.",
+        "Use a very sensitive thermometer on the marbles."
+       ]
+      }
+     ],
+     "parent": "The share is the climb divided by the release mark, because both slopes are alike. The test cannot tell us how the lost share divides between sound, heat in the glass, rolling friction and spin left in the marbles. No home instrument can measure that tiny heating.",
+     "check": {
+      "t": "mcq",
+      "q": "What does the relay show about energy?",
+      "options": [
+       "Part of the energy goes elsewhere at every link, and none is destroyed",
+       "Energy is used up by marbles",
+       "A longer row passes on more energy"
+      ],
+      "a": 0,
+      "why": "The last marble climbs less, so a share went to sound and heat. The total energy stayed the same. A longer row usually passes on less, because every collision takes a share."
+     }
+    }
+   ],
+   "mins": 43
+  },
+  {
+   "id": "e2",
+   "title": "The Bounce Share: how much of the energy comes back?",
+   "days": 1,
+   "question": "A ball dropped from 100 centimetres bounces back to some height. What share of its energy comes back, and is the second bounce what the first share predicts?",
+   "predict": "Guess how high the ball will bounce on a tile floor and on a folded towel. Say why you think so.",
+   "fair_test": "The ball, the drop height and the person who watches stay the same. Only the floor changes. The ball is let go and never thrown. Each floor is tried five times, because one try can be a fluke, and the middle value is used.",
+   "results_table": [
+    "Floor",
+    "Height of the first bounce (centimetres)",
+    "Height of the second bounce (centimetres)",
+    "Share of the first bounce (height ÷ 100)",
+    "Share of the second bounce"
+   ],
+   "materials": [
+    {
+     "item": "a rubber or tennis ball",
+     "qty": 1,
+     "buy": "b-ball"
+    },
+    {
+     "item": "a strip of paper taped to a wall with marks every 10 centimetres up to 100",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a tiled or hard floor and a thick folded towel",
+     "qty": 1
+    },
+    {
+     "item": "a phone for slow-motion video, if you have one",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table. Work out each share as a per cent. Then write what you think, what you saw and why.",
+   "context": "In this investigation you measure how much of a ball's energy comes back after each bounce. You find a share, and see that the shares multiply from one bounce to the next.",
+   "setup": [
+    {
+     "art": "A paper strip marked from 0 to 100 on a wall above a tiled floor.",
+     "caption": "1. Tape a paper strip marked in centimetres on a wall, with the 100 mark at the height of a table top or your chin."
+    },
+    {
+     "art": "A ball falling from the 100 mark, and a marker showing the first bounce height.",
+     "caption": "2. Drop the ball from the 100 mark, with no push, and note how high it bounces."
+    },
+    {
+     "art": "A ball being dropped onto a folded towel in the same place.",
+     "caption": "3. Repeat on a folded towel."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 5,
+     "do": "Tape a paper strip up a wall with marks every 10 centimetres from 0 at the floor to 100. Put the tiled floor under it. Let the ball go from the 100 mark, with no push. Practise watching the top of the bounce at eye level.",
+     "say": "Why do we let it go and not throw it? What would a throw add?",
+     "kid": "Make the wall strip. Practise dropping the ball from the 100 mark.",
+     "adult": false
+    },
+    {
+     "id": "e2s2",
+     "mins": 3,
+     "do": "Ask for the guess about the bounce on tile and on towel. Write it down with the reason.",
+     "say": "How high will the ball bounce on the tile? On the towel? Why do you think so?",
+     "kid": "Guess how high it bounces on each floor. Say why.",
+     "adult": false,
+     "parent": "Do not correct the guess."
+    },
+    {
+     "id": "e2s3",
+     "mins": 12,
+     "do": "Drop the ball five times on the tile. Write the height of the first bounce and the height of the second bounce each time. Then do the same five times on a folded towel.",
+     "say": "Does the second bounce go as high as the first? What do you notice about the two heights?",
+     "kid": "Drop five times on tile. Write both bounces. Then on the towel.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is the second bounce lower than the first?",
+       "good": [
+        "A share of the energy goes elsewhere at every bounce.",
+        "The ball loses some at each hit."
+       ]
+      }
+     ],
+     "parent": "Usually the ball bounces to about half to three quarters of the drop height on tile and much lower on the towel. The second bounce is lower again. Your numbers will differ with your ball."
+    },
+    {
+     "id": "e2s4",
+     "mins": 5,
+     "do": "Work out the share of the first bounce as the height divided by 100. Then work out the second bounce share. Check: is the second bounce height about the first share multiplied by the first bounce height?",
+     "say": "If the first share is 0.6, how high do you expect the second bounce to be?",
+     "kid": "Work out the shares. Does the second bounce fit?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where did the energy go that did not come back?",
+       "good": [
+        "Into squashing the ball and heating it a little.",
+        "Into sound and heat in the floor."
+       ]
+      }
+     ],
+     "parent": "If 60 per cent comes back each time, the second bounce is 60 per cent of the first, which is 36 per cent of the drop. The shares multiply. The test cannot tell us where the rest goes, since squashing, sound and heat all take a part."
+    }
+   ],
+   "mins": 25
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "How many joules in your snack? Read the label",
+   "days": 1,
+   "context": "In this activity you read an energy number on a food packet and turn it into joules. You find how big a joule is, and how much energy is in what you eat.",
+   "materials": [
+    {
+     "item": "three food packets with an energy label, such as biscuits, a packet of chana or peanuts",
+     "qty": 1
+    },
+    {
+     "item": "a calculator or paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "record": "Write a table with each packet's name, the energy on its label, and your answer in joules.",
+   "setup": [
+    {
+     "art": "A child reading the label on a biscuit packet.",
+     "caption": "1. Find the energy number on three packets. It may be in kilocalories or in kilojoules."
+    },
+    {
+     "art": "A page with three packet names and three big numbers of joules.",
+     "caption": "2. Turn each number into joules and compare the three."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Find three food packets with an energy label. Write the energy for one serving of each, with its unit.",
+     "say": "Which one do you think has the most energy for one serving? Why?",
+     "kid": "Find three packets. Write the energy for one serving.",
+     "adult": false,
+     "parent": "Some labels give kilocalories and some give kilojoules. Some give a number for 100 grams. Use the number for one serving if there is one."
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "Turn each number into joules. One kilocalorie is about 4,200 joules. One kilojoule is 1,000 joules. Write the three answers and say which has the most.",
+     "say": "How many tomatoes could you lift one metre with all that energy? One joule lifts one tomato about one metre.",
+     "kid": "Turn each number into joules. Which packet has the most?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where does the energy in the food go once you have eaten it?",
+       "good": [
+        "Into movement, growth and body heat.",
+        "It is changed, and none is destroyed."
+       ]
+      }
+     ],
+     "parent": "If a serving is 150 kilocalories, that is 150 × 4,200 = 630,000 joules. That is a lot of tomatoes. Your body spends the energy as movement, growth and heat."
+    }
+   ],
+   "mins": 14
+  },
+  {
+   "id": "a2",
+   "title": "The paper Sankey: tear strips to show where energy goes",
+   "days": 1,
+   "context": "In this activity you tear paper strips to show where the energy of a machine goes, with widths in proportion to the amounts. You see at a glance where the big losses are.",
+   "materials": [
+    {
+     "item": "sheets of newspaper or plain paper",
+     "qty": 1
+    },
+    {
+     "item": "a ruler and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "glue or tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "paper to stick the strips on",
+     "qty": 1
+    }
+   ],
+   "record": "Stick the strips on a page and label each one. Write the number of joules beside it.",
+   "setup": [
+    {
+     "art": "A broad strip of paper labelled 100 joules in.",
+     "caption": "1. Cut a strip 10 centimetres wide to stand for 100 joules going in."
+    },
+    {
+     "art": "Three strips of different widths peeling off the broad strip.",
+     "caption": "2. Tear narrower strips for each exit: 6 centimetres for useful, 3 for heat and 1 for sound."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 6,
+     "do": "A grown-up cuts a strip of paper 10 centimetres wide and about 30 centimetres long. This is 100 joules going into a ceiling fan. Stick it at the left of a page.",
+     "say": "What does one centimetre of width stand for? Why must the widths match the amounts?",
+     "kid": "Stick a 10 cm strip on the left. It stands for 100 joules.",
+     "adult": true,
+     "parent": "In this game, 1 centimetre stands for 10 joules. A grown-up should do the cutting with scissors."
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "Make three narrower strips from paper: 6 centimetres wide for moving air, 3 centimetres for heat and 1 centimetre for sound. Stick them leaving the broad strip, with each strip going out to the right. Label each with its joules.",
+     "say": "Which exit is the widest? Where is most of the energy wasted?",
+     "kid": "Make three strips. Stick them to the right. Label each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which arrow shows the useful energy, and which the waste?",
+       "good": [
+        "The 6 cm strip is useful, the others are waste.",
+        "Heat is the biggest waste here."
+       ]
+      }
+     ],
+     "parent": "The widths should add up to the 10 centimetres. These numbers are imagined, and a real fan may differ. A Sankey diagram shows the biggest loss at once."
+    }
+   ],
+   "mins": 14
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Home energy detective: how much energy does your home use in a day?",
+   "days": 4,
+   "context": "In this project you read the labels on appliances, estimate how long each runs and work out the energy used in a day. You find where the largest share goes and plan one saving.",
+   "materials": [
+    {
+     "item": "a list of six appliances at home, such as a fan, a light, a TV, a fridge, a mixer and a phone charger",
+     "qty": 1
+    },
+    {
+     "item": "a calculator or paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a grown-up to help read the labels",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "List six appliances and read the watts on each label with a grown-up. Do not open or move any."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Estimate how many hours each runs in a day. Write your guess."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Multiply watts by hours to get watt-hours. Add up for the day and find which appliance uses the most."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Plan one saving. Work out how much it would save in a year, and say what could take some of it back."
+    }
+   ],
+   "record": "Make a table with the appliance, its watts, the hours a day, and the watt-hours a day. Add up the column. Write your saving plan.",
+   "setup": [
+    {
+     "art": "A grown-up and a child reading a label on the back of a fan.",
+     "caption": "1. Read the watts printed on each appliance's label."
+    },
+    {
+     "art": "A table with appliance names and hours.",
+     "caption": "2. Write the hours each appliance runs in a day."
+    },
+    {
+     "art": "A page with a multiplication sum and a bar chart of the six appliances.",
+     "caption": "3. Multiply the watts by the hours to find the energy used."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "With a grown-up, find the label on six appliances and write the watts. Do not open or move anything. A fridge label may give kilowatt-hours a year, so write that too.",
+     "say": "Which appliance do you think uses the most energy in a day? Why?",
+     "kid": "Read the watts on six labels, with a grown-up. Write them.",
+     "adult": false,
+     "parent": "Labels are on the back or the base. A grown-up should read any that are high up or behind furniture. Never open an appliance or touch the wires."
+    },
+    {
+     "id": "p1s2",
+     "mins": 10,
+     "do": "Estimate how many hours each appliance runs in a day. Write your guess. A fan may run 10 hours and a phone charger 3 hours.",
+     "say": "Which appliance runs for the most hours? Is it the one with the most watts?",
+     "kid": "Guess the hours each runs in a day. Write them.",
+     "adult": false,
+     "parent": "These are estimates. An estimate is good enough to find the order."
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "For each appliance, multiply watts by hours to get watt-hours. Add them up. Find which uses the most in a day. Draw a bar chart.",
+     "say": "Is the appliance with the most watts also the one that uses the most in a day?",
+     "kid": "Multiply watts by hours. Add them up. Draw a bar chart.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which uses the most in a day, and why?",
+       "good": [
+        "The one with a high number of watts and many hours.",
+        "A small one that runs all day can beat a big one that runs briefly."
+       ]
+      }
+     ],
+     "parent": "A fan at 75 watts for 10 hours uses 750 watt-hours. A 1000 watt iron used for 0.2 hours uses 200. Small things that run all day can beat big things that run briefly. A fridge runs only part of each hour."
+    },
+    {
+     "id": "p1s4",
+     "mins": 15,
+     "do": "Choose one saving, such as an LED bulb for a filament bulb. Work out the watt-hours it would save in a day and in a year. Then say what could take some saving back.",
+     "say": "If we save energy on one lamp, what might we do with the money saved? Could that take some of it back?",
+     "kid": "Plan one saving. Work out the saving in a year. What might take it back?",
+     "adult": false,
+     "parent": "This is the rebound effect. A saving is real, and extra use may take back part of it. That is not always a failure."
+    }
+   ],
+   "mins": 60
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "The best track: make the last marble climb as high as you can",
+   "days": 1,
+   "context": "This is a design problem. You use what you know about energy lost at every link to build a track that passes on more of the energy.",
+   "problem": "Using the Marble Relay set-up, make the last marble climb higher from the 20 centimetre mark, with the same marbles and row of three. There is more than one good answer.",
+   "constraints": [
+    "Use the same marbles and the same release mark of 20 centimetres.",
+    "Change one thing at a time and write down the climb each time.",
+    "Try each change three times and use the middle value.",
+    "Compare with the plain card channel."
+   ],
+   "materials": [
+    "the marble relay card channel and marbles",
+    "a second card strip, a ruler with a groove, a plastic gutter or a steel tray",
+    "masking tape",
+    "clean cloth for wiping the marbles",
+    "paper and a pencil"
+   ],
+   "setup": [
+    {
+     "art": "A card channel with a row of three marbles and a ruler beside it.",
+     "caption": "1. Measure the plain channel first and write its middle value."
+    },
+    {
+     "art": "A card channel with a second strip taped inside as a lining.",
+     "caption": "2. Make one change, such as a smoother lining, and measure again."
+    },
+    {
+     "art": "Two sets of marks on a ruler, one higher than the other.",
+     "caption": "3. Compare the two."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 6,
+     "do": "Measure the plain channel with a row of three marbles. Release from the 20 centimetre mark three times. Write the middle value of the highest marks.",
+     "say": "Where might energy leak out of this track? List three places.",
+     "kid": "Measure the plain channel first. Write the middle value.",
+     "adult": false
+    },
+    {
+     "id": "ch1s2",
+     "mins": 15,
+     "do": "Change one thing at a time to cut the loss. You could smooth the channel, wipe the marbles, narrow the track or add a lining. Measure each change three times.",
+     "say": "What does each change do? Does it reduce friction, wobble or a kink?",
+     "kid": "Change one thing. Measure it three times. Write each.",
+     "adult": false,
+     "parent": "A smoother, narrower track with no kinks usually helps. A stiff groove such as a ruler's groove or a plastic gutter often works better than card."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 6,
+     "do": "Compare your best track with the plain channel. Write how much higher the last marble went and which change did the most.",
+     "say": "Why can you never reach the full 20 centimetres?",
+     "kid": "Compare your best with the plain channel. What did the most?",
+     "adult": false
+    }
+   ],
+   "general": [
+    "Make the channel smoother with a stiff liner, so that rolling friction is smaller.",
+    "Remove kinks and wobbles, so that the marbles do not waste energy shaking sideways.",
+    "Clean the marbles and the track, so that dust does not slow them."
+   ],
+   "creative": [
+    "Use the groove of a long ruler or a plastic gutter as the track, so the marble rolls in a straight line.",
+    "Use a single heavy marble as the released marble and see whether it passes on more.",
+    "Tilt the track very slightly so that the row stays together and does not drift apart."
+   ],
+   "your_turn": "Design the best track you can. What changes helped, and how close to the full 20 centimetres did you get? Why can you never reach it?",
+   "mins": 27
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Chain Pick: which route delivers the most?",
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a card game. Every round gives a goal and three routes to reach it, each made of links that pass on a share. Players rank the routes before working out the answer.",
+   "setup": [
+    {
+     "art": "Twelve round cards in a pile with a goal on the front of each.",
+     "caption": "1. Cut out the 12 round cards and put them in a pile, front side up."
+    },
+    {
+     "art": "Paper strips with three letters written on each.",
+     "caption": "2. The reader reads a goal and three routes aloud. Everyone writes a ranking from best to worst."
+    },
+    {
+     "art": "A page with three chains of numbers going down from 100.",
+     "caption": "3. Work out each route with 100 joules, then turn the card to check."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "12 round cards",
+     "items": [
+      {
+       "f": "Round 1. Goal: light a room. Route A: coal to power station 40 per cent, wires 80 per cent, LED bulb 40 per cent. Route B: coal to power station 40, wires 80, filament bulb 5. Route C: sunlight to solar panel 20, battery 90, LED bulb 40.",
+       "b": "Start each route with 100 joules. A: 100, 40, 32, 12.8. B: 100, 40, 32, 1.6. C: 100, 20, 18, 7.2. Best order: A, C, B."
+      },
+      {
+       "f": "Round 2. Goal: cook a pot of rice, counting from the fuel. Route A: wood to mud chulha 10 per cent. Route B: gas cylinder to gas stove 50 per cent. Route C: coal to power station 40, wires 80, induction stove 80.",
+       "b": "A: 10. B: 50. C: 100, 40, 32, 25.6. Best order: B, C, A. Counting from a different start could change the order, so say where you start."
+      },
+      {
+       "f": "Round 3. Goal: move one person 5 kilometres. Route A: petrol to scooter engine 25 per cent, drive 80. Route B: food to muscles 25, bicycle chain 95. Route C: coal to power station 40, wires 80, charger 80, battery and motor 80.",
+       "b": "A: 100, 25, 20. B: 100, 25, 23.75. C: 100, 40, 32, 25.6, 20.48. Best order: B, C, A."
+      },
+      {
+       "f": "Round 4. Goal: run a ceiling fan. Route A: coal to power station 40, wires 80, fan motor 60. Route B: sunlight to solar panel 20, wires 95, fan motor 60. Route C: wind to turbine 40, wires 90, fan motor 60.",
+       "b": "A: 100, 40, 32, 19.2. B: 100, 20, 19, 11.4. C: 100, 40, 36, 21.6. Best order: C, A, B. The game counts only the share that gets through, and not what the fuel costs or harms."
+      },
+      {
+       "f": "Round 5. Goal: heat a bucket of bath water. Route A: coal to power station 40, wires 80, immersion heater 95. Route B: wood fire under a drum 20. Route C: sunlight to a solar water heater 50.",
+       "b": "A: 100, 40, 32, 30.4. B: 20. C: 50. Best order: C, A, B."
+      },
+      {
+       "f": "Round 6. Goal: light a lamp. Route A: food to hand 25 per cent, hand crank 60, small generator 70, LED bulb 40. Route B: battery charge to electricity 90, LED bulb 40. Route C: battery charge to electricity 90, filament bulb 5.",
+       "b": "A: 100, 25, 15, 10.5, 4.2. B: 100, 90, 36. C: 100, 90, 4.5. Best order: B, C, A. Routes C and A are close."
+      },
+      {
+       "f": "Round 7. Goal: pump water from a well. Route A: diesel to engine 30 per cent, belt 90, pump 60. Route B: coal to power station 40, wires 80, motor 90, pump 60. Route C: food to muscles 25, hand pump lever 90.",
+       "b": "A: 100, 30, 27, 16.2. B: 100, 40, 32, 28.8, 17.28. C: 100, 25, 22.5. Best order: C, B, A."
+      },
+      {
+       "f": "Round 8. Goal: get food energy from the Sun. Route A: eat grain, with 1 per cent of sunlight stored. Route B: drink milk from a cow who eats grass, with 1 per cent stored and 10 per cent passed on. Route C: eat the meat of a hunting animal who ate a grass-eater, with 1, 10 and 10 per cent.",
+       "b": "Start with 100 joules of sunlight. A: 100, 1. B: 100, 1, 0.1. C: 100, 1, 0.1, 0.01. Best order: A, B, C. Every step along a food chain takes a share."
+      },
+      {
+       "f": "Round 9. Goal: charge a phone for a call. Route A: coal to power station 40, wires 80, charger 80, battery 90. Route B: sunlight to solar panel 20, battery 90. Route C: food to hand 25, crank 60, generator 70, battery 90.",
+       "b": "A: 100, 40, 32, 25.6, 23.04. B: 100, 20, 18. C: 100, 25, 15, 10.5, 9.45. Best order: A, B, C."
+      },
+      {
+       "f": "Round 10. Goal: grind chutney. Route A: coal to power station 40, wires 80, mixer motor 70. Route B: food to muscles 25, arm to stone 80. Route C: diesel to engine 30, belt 90.",
+       "b": "A: 100, 40, 32, 22.4. B: 100, 25, 20. C: 100, 30, 27. Best order: C, A, B."
+      },
+      {
+       "f": "Round 11. A tricky one: does a longer chain always lose? Route A: three links of 90 per cent. Route B: one link of 70 per cent. Route C: five links of 95 per cent.",
+       "b": "A: 100, 90, 81, 72.9. B: 70. C: 100, 95, 90.25, 85.7, 81.5, 77.4. Best order: C, A, B. A long chain of good links can beat a short chain of a poor link."
+      },
+      {
+       "f": "Round 12. A tricky one: warm a box of chicks. Heat is the goal. Route A: coal to power station 40 per cent, wires 80, filament bulb 95 into heat. Route B: coal to power station 40, wires 80, LED bulb 60 into heat. Route C: coal to power station 40, wires 80, heater coil 100 into heat.",
+       "b": "A: 100, 40, 32, 30.4. B: 100, 40, 32, 19.2. C: 100, 40, 32, 32. Best order: C, A, B. When heat is the goal, a filament bulb is nearly as good as a heater."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a row for each of 12 rounds and a column for each player",
+     "items": [
+      "Round 1 to Round 12. Write each player's points after each round.",
+      "Total points for each player."
+     ]
+    }
+   ],
+   "rules": [
+    "These are round numbers for playing, and not exact measurements. Put the 12 round cards in a pile, front side up.",
+    "The player on the left of the last reader reads the next card aloud, front only.",
+    "Everyone, including the reader, writes a ranking of the three routes from best to worst, such as 'BCA', before working out anything. Do not show anyone.",
+    "Everyone then starts each route with 100 joules and works out how much gets through each link, using paper.",
+    "The reader turns the card over and reads the back. Score 3 points for the whole ranking right. Score 1 point if only the best route was right. Otherwise score 0.",
+    "The game ends after 12 cards. The player with the most points wins. Players who tie are joint winners. With 2, 3 or 4 players each reads 6, 4 or 3 cards.",
+    "Alone: read each card, write your ranking, work it out, check the back and score yourself."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 12 cards. Read round 1 together. Write a ranking, then work out each route from 100 joules.",
+     "say": "Which route do you think is best? Which has the longest chain? Now work it out.",
+     "kid": "Cut out the cards. Try round 1 together.",
+     "adult": false
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play all 12 rounds. Each time, rank first and then work it out. Keep the score sheet.",
+     "say": "Which route surprised you? Did the longest chain always lose?",
+     "kid": "Play 12 rounds. Rank first, then work it out.",
+     "adult": false,
+     "parent": "On the tricky cards, talk about why the answer is surprising. Counting is by hand, so a calculator is allowed."
+    },
+    {
+     "id": "g1s3",
+     "mins": 3,
+     "do": "Add up the scores. Ask which round taught each player the most.",
+     "say": "Which round changed your mind? Why?",
+     "kid": "Add up your scores. Which round surprised you?",
+     "adult": false
+    }
+   ],
+   "mins": 23
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Look at the back of a phone after a long call or video. Notice that it is warm. That heat is part of the battery's energy that did not become light, sound or signal.",
+   "art": "A phone held in a hand with wavy heat lines rising from its back."
+  },
+  {
+   "text": "Touch a mixer-grinder jar right after it has run. Notice that the jar is warm. The motor's energy has ended as heat in the food and the jar.",
+   "art": "A hand on a steel mixer jar with wavy lines."
+  },
+  {
+   "text": "Watch a bouncing ball over a few bounces. Notice that each bounce is lower than the one before, and that the last ones are tiny.",
+   "art": "A ball's bounces drawn as shrinking arcs on a tiled floor."
+  },
+  {
+   "text": "Look at the coils at the back of a fridge, or the grille at its base. Notice that they are warm. The fridge is moving heat out of the food into the room.",
+   "art": "The back of a fridge with dark coils and a hand held near them."
+  },
+  {
+   "text": "Look at the label on a fridge or a fan. Notice the stars and the watts. A five-star label means less electricity for the same job.",
+   "art": "A fridge with a star label showing five stars."
+  },
+  {
+   "text": "Look at brake drums or a bicycle's brake blocks after a long downhill ride, with a grown-up. Notice that they are warm. The movement of the bike has turned into heat.",
+   "art": "A bicycle's brake block with a hand held just near it."
+  }
+ ],
+ "applications": [
+  "The Delhi Metro's trains slow down using their motors as generators, and send some of the energy back to the line. Another train can use it.",
+  "A dairy cools hot milk and warms cold milk in thin plates that pass the heat between them, so that little fuel is needed.",
+  "India's Bureau of Energy Efficiency star labels help a buyer to compare fridges, fans and air conditioners for the electricity they will use in a year.",
+  "Sugar mills in Maharashtra, Karnataka, Tamil Nadu and Uttar Pradesh burn cane waste to make steam. The steam turns a turbine for electricity and then heats the juice.",
+  "A good cyclist's body turns food into movement with an efficiency like a petrol engine's. The way to travel well is to waste less of the movement, and a bicycle does that.",
+  "The firefly's enzyme is used in laboratories to light up cells, because it makes light with very little heat."
+ ],
+ "ask_kids": [
+  "When a ball stops bouncing, where do you think its energy has gone?",
+  "If energy is never used up, why do we need to eat again and again?",
+  "What is the best way to carry a heavy bag home with the least wasted effort?",
+  "Why do you think we rank the routes before we work them out?",
+  "When is heat the thing you want, and when is it a waste?",
+  "If every link in a chain loses a little, what would make a chain shorter?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the marble feel so tired at the end of the row?",
+   "a": "It gave a bit of itself at every click and did not get a day off."
+  },
+  {
+   "j": "What did the dough ball say to the marble?",
+   "a": "'Stop right there. I will take that.'"
+  },
+  {
+   "j": "Why did the filament bulb go to work in a hatchery?",
+   "a": "It was tired of being told it was wasting heat."
+  },
+  {
+   "j": "What is the most honest thing in physics?",
+   "a": "Energy. It never leaves, and it never tells where it went."
+  },
+  {
+   "j": "Why was the phone warm after the video call?",
+   "a": "It had been taking everything to heart."
+  },
+  {
+   "j": "What did the chain say to the weakest link?",
+   "a": "'You are lowering our average.'"
+  },
+  {
+   "j": "Why did the cyclist beat the jet plane in the efficiency race?",
+   "a": "She had a very good pair of legs and no luggage fees."
+  },
+  {
+   "j": "Why does a Sankey diagram never get lost?",
+   "a": "It always follows its arrows."
+  },
+  {
+   "j": "What did the firefly say to the filament bulb?",
+   "a": "'You are working far too hard to be this bright.'"
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A marble is let go from the 20 centimetre mark. The last marble in a row climbs to 14 centimetres. What share of the energy got through, as a per cent? If each of three collisions passes on 9 parts in 10, what share gets through all three?",
+   "answer": "70 per cent. About 73 per cent, since 0.9 × 0.9 × 0.9 is 0.729.",
+   "explain": "14 ÷ 20 = 0.7, which is 70 per cent. Three collisions of 90 per cent: 100 × 0.9 = 90, 90 × 0.9 = 81 and 81 × 0.9 = 72.9.",
+   "math_unit": "math.fractions.decimals-and-percentages.L5",
+   "how": "e1",
+   "context": "This problem uses numbers like those from the Marble Relay.",
+   "why_maths": "A share is a part divided by a whole, and the shares multiply from link to link, which is why long chains deliver little."
+  },
+  {
+   "problem": "In Chain Pick round 1, Route A passes on 40, 80 and 40 per cent. Starting with 100 joules, how many joules reach the end? Route B passes on 40, 80 and 5 per cent. How many times as much does A deliver as B?",
+   "answer": "12.8 joules for A. 1.6 joules for B. A delivers 8 times as much as B.",
+   "explain": "A: 100 × 0.4 = 40, 40 × 0.8 = 32 and 32 × 0.4 = 12.8. B: 32 × 0.05 = 1.6. 12.8 ÷ 1.6 = 8.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "how": "g1",
+   "context": "This problem compares two routes in the game with a ratio.",
+   "why_maths": "A ratio of the two results shows how much one weak link, a filament bulb here, costs the whole chain."
+  },
+  {
+   "problem": "A family swaps one 60 watt bulb used 5 hours a day for a 9 watt LED. How many kilowatt-hours does it save in a year of 365 days?",
+   "answer": "About 93 kilowatt-hours.",
+   "explain": "The saving is 60 − 9 = 51 watts. 51 × 5 hours = 255 watt-hours a day. 255 × 365 = 93,075 watt-hours, which is about 93 kilowatt-hours, since 1,000 watt-hours make one kilowatt-hour.",
+   "math_unit": "math.multiplication.multi-digit.L4",
+   "how": "p1",
+   "context": "This problem works out how much energy a small change can save over a year.",
+   "why_maths": "Small savings repeated every day add up, and watts times hours is how the electricity bill counts."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "True or false: energy can be used up.",
+   "a": "False. It passes on or changes form, and the total stays the same."
+  },
+  {
+   "q": "What is efficiency?",
+   "a": "The useful energy out divided by the total energy in."
+  },
+  {
+   "q": "A machine takes in 100 joules and gives out 40 joules of useful energy. What is its efficiency?",
+   "a": "40 per cent."
+  },
+  {
+   "q": "Where does most wasted energy end up?",
+   "a": "As heat in the surroundings."
+  },
+  {
+   "q": "True or false: the same heat can be useful in one place and waste in another.",
+   "a": "True. Useful and wasted depend on what we want."
+  },
+  {
+   "q": "What does a Sankey diagram show?",
+   "a": "Where the energy goes, with arrows as wide as the amounts."
+  },
+  {
+   "q": "What is the unit for counting energy?",
+   "a": "The joule."
+  }
+ ],
+ "warm": {
+  "words": [
+   "JOULE",
+   "CHAIN",
+   "HEAT",
+   "WASTE",
+   "SHARE"
+  ],
+  "quiz": [
+   [
+    "Energy can be used up.",
+    false,
+    "It only moves on or changes form."
+   ],
+   [
+    "Efficiency is useful energy out divided by total energy in.",
+    true,
+    "It is the share that does the job."
+   ],
+   [
+    "Heat is always wasted energy.",
+    false,
+    "A heater wants heat."
+   ],
+   [
+    "A long chain passes on less than a short one of the same links.",
+    true,
+    "Every link takes a share."
+   ],
+   [
+    "Dough in the relay destroys energy.",
+    false,
+    "It turns it into heat."
+   ],
+   [
+    "A machine can have an efficiency above 100 per cent.",
+    false,
+    "That would make energy from nothing."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Joule",
+     "Watt",
+     "Kilowatt-hour",
+     "Kilocalorie"
+    ],
+    "Watt",
+    "The others count an amount of energy."
+   ],
+   [
+    [
+     "Sound",
+     "Heat",
+     "Light",
+     "Joule"
+    ],
+    "Joule",
+    "The others are forms of energy."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "song": {
+  "topic_level": "sci.energy.L5",
+  "title": "Where Did It Come From?",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Energy transfers and Sankey diagrams",
+   "channel": "to be found",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how arrows as wide as the amounts show where the energy goes in a machine.",
+   "check": "No video id yet. Search for this idea and preview before use."
+  },
+  {
+   "title": "Emmy Noether and why energy is conserved",
+   "channel": "to be found",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To meet the mathematician who explained one of the deepest laws of physics.",
+   "check": "No video id yet. Search for this idea and preview before use."
+  },
+  {
+   "title": "How fireflies make light without heat",
+   "channel": "to be found",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see cold light, and how it differs from a filament bulb.",
+   "check": "No video id yet. Search for this idea and preview before use."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-marbles",
+   "item": "Glass marbles, a bag of 20 of the same size",
+   "kind": "material",
+   "why": "The Marble Relay needs identical round marbles. About ₹40 to ₹80 for a bag.",
+   "url": "https://www.amazon.in/s?k=glass+marbles+bag+16mm",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Five identical coins in the groove between two rulers, or a carrom board and its coins, also work."
+  },
+  {
+   "id": "b-ball",
+   "item": "A rubber or tennis ball",
+   "kind": "material",
+   "why": "For the Bounce Share. About ₹20 to ₹60.",
+   "url": "https://www.amazon.in/s?k=rubber+ball+tennis+small",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Any ball that bounces. A cricket ball or a football works too, though the numbers differ."
+  },
+  {
+   "id": "b-tape",
+   "item": "Paper masking tape",
+   "kind": "material",
+   "why": "Fixes the wall strip and the paper strips and marks the channel. About ₹30 to ₹60 a roll.",
+   "url": "https://www.amazon.in/s?k=paper+masking+tape+1+inch",
+   "used_in": [
+    "e1",
+    "e2",
+    "a2",
+    "ch1"
+   ],
+   "plan": "Ordinary sticky tape or a bit of flour paste also works."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler with a groove",
+   "kind": "tool",
+   "why": "Makes a straight track for the design challenge. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=ruler+30cm+plastic",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "A strip of folded card or a plastic gutter works too."
+  },
+  {
+   "id": "b-card",
+   "item": "Corrugated card, from a carton",
+   "kind": "material",
+   "why": "The channel of the Marble Relay. Free from any shop that has cartons.",
+   "url": "https://www.amazon.in/s?k=corrugated+cardboard+sheet",
+   "used_in": [
+    "e1",
+    "ch1",
+    "a2"
+   ],
+   "plan": "Any stiff cardboard from a box or a notebook back works."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the round cards and the score sheet",
+   "kind": "printing",
+   "why": "The game needs 12 cards and a score sheet. A few pages at a print shop cost about ₹5 to ₹10 a page.",
+   "url": "https://www.amazon.in/s?k=a4+paper+pack",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the cards by hand onto 12 pieces of paper."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "a1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "g1",
+   "ch1",
+   "p1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }
