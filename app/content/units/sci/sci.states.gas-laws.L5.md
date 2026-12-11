@@ -203,7 +203,7 @@ In India, the Vaisheshika school, whose sutras are attributed to Kanada, held th
 ### Does a single particle have a pressure or a temperature? Physicists say no, and the point where a crowd begins is still being studied · *idea*
 **Definition:** Pressure and temperature are properties of crowds of particles. How few particles are enough to call it a crowd is a question that scientists are still exploring.
 
-Earlier cards said that no single particle has a pressure. The same goes for temperature. One particle has a speed and an energy, and that is all. Temperature is a measure of the average energy of many. With a very big crowd, the average is steady. With a handful of particles, the push on a wall jumps about from moment to moment, and a thermometer would never settle. Experiments with a few atoms held in laser traps now explore exactly this. Where is the line? Nobody can yet say for sure, and the answer may depend on what you want the word to do.
+No single particle has a pressure. The same goes for temperature. One particle has a speed and an energy, and that is all. Temperature is a measure of the average energy of many. With a very big crowd, the average is steady. With a handful of particles, the push on a wall jumps about from moment to moment, and a thermometer would never settle. Experiments with a few atoms held in laser traps now explore exactly this. Where is the line? Nobody can yet say for sure, and the answer may depend on what you want the word to do.
 - e.g. A kitchen scale under sand: with a thin trickle of grains, the reading jumps. With a heavy stream, the reading is steady.
 - e.g. A handful of dust grains in a sunbeam jiggle, and a bucket of them would not. This is the Brownian motion seen by Einstein and Perrin.
 - e.g. Tiny machines inside cells work among a few thousand particles at a time, so their pushes are always jumping about.
@@ -234,9 +234,9 @@ Earlier cards said that no single particle has a pressure. The same goes for tem
 ## Roots
 You have squeezed and warmed a gas and followed its push. Now we ask what a push that no single particle makes tells us about ourselves and the world.
 
-**Deep truth.** At 10 millilitres the sealed syringe sat on the scale and the scale read zero. The air inside was still pushing on the plunger with about 18 newtons, the weight of nearly two kilograms. The air outside pushed back with the same 18 newtons. The scale showed only the difference between two pushes. So a scale, a tyre gauge and your own skin report a difference, and never a push alone.  
-*Habit it breaks:* We say 'the pressure is 200' as if the number were the push itself. A flat tyre reads zero on its gauge, and is full of air at one atmosphere. The test shows that what any gauge reads is the difference between two pushes.  
-*Evidence:* In Squeeze and Scale, the reading at 10 millilitres was zero. At 5 millilitres it was about 1.8 kilograms, which is the extra push over the outside air that doubling the pressure needs. If your numbers differ, write them down as they are.
+**Deep truth.** At 10 millilitres the sealed syringe sits on the scale and the scale should read about zero. The air inside is still pushing on the plunger with about 18 newtons, the weight of nearly two kilograms. The air outside pushes back with the same 18 newtons. The scale showed only the difference between two pushes. So a scale, a tyre gauge and your own skin report a difference, and never a push alone.  
+*Habit it breaks:* We say 'the pressure is 200' as if the number were the push itself. A flat tyre reads zero on its gauge, and is full of air at one atmosphere. The test should show that what any gauge reads is the difference between two pushes.  
+*Evidence:* In Squeeze and Scale, the reading at 10 millilitres should be about zero. At 5 millilitres it should be about 1.8 kilograms, which is the extra push over the outside air that doubling the pressure needs. If your numbers differ, write them down as they are.
 
 - *who am i:* Your next breath starts when your chest grows roomier. The push inside falls below the push outside, and the whole sky above you pushes air in. Every breath is a difference between you and the world, and the world fills you up. What you call yourself is always traded across a boundary.
 - *what is life:* A living being keeps a balance between an inside push and an outside push. A leaf stays firm because water inside its cells pushes outward on their walls. When the push drops, the leaf droops. A lung, a gill and a leaf all hold and give by differences.
@@ -553,7 +553,7 @@ Gowri thought about this all the way up to the top. The same push that had made 
    **Answer:** Countless tiny particles hit the walls, and the hits feel like one steady push. *Why:* A gas is made of countless fast particles. Each gives a wall a tiny tap, and the many taps feel like one steady push. A picture of leaning or sticking leaves out the motion.
 2. (fill) A sealed syringe holds 10 millilitres. You slowly push it to 5 millilitres. The push becomes about ____ times as big.  
    **Answer:** ['2', 'two']. *Why:* Half the room gives about twice the push, because pressure times volume stays the same.
-3. (truefalse) Pull a sealed syringe's plunger from 5 millilitres out to 10 millilitres. The air inside then pushes about twice as hard as before.  
+3. (truefalse) Pull a sealed syringe's plunger from 5 to 10 millilitres. The air inside then pushes about twice as hard.  
    **Answer:** False. *Why:* False. The air has twice the room, so it pushes about half as hard.
 4. (sort) Sort each change by what it does to the push of the trapped gas.  
    **Answer:** Heating a sealed tin → Push goes up; Cooling a sealed tin → Push goes down; Pushing a plunger in → Push goes up; Pulling a plunger out → Push goes down; Pumping more air into a tyre → Push goes up; Letting a little air out of a tyre → Push goes down. *Why:* Warmer particles hit harder, so warming raises the push and cooling lowers it. Less room or more particles raises it, and extra room or fewer particles lowers it.
@@ -561,7 +561,7 @@ Gowri thought about this all the way up to the top. The same push that had made 
    **Answer:** a bicycle pump → squeezes air to a higher pressure; a vacuum cleaner → lowers the pressure so outside air pushes dust in; a syringe drawing up medicine → lowers the pressure so outside air pushes the liquid in; a train brake pipe → holds air at pressure to keep brakes off. *Why:* Each machine changes the pressure of a gas. A pump raises it, and the others lower it so outside air does the work or hold it so a drop can carry a signal.
 6. (order) Put these in order of the push they would make in a closed tin, from smallest to largest.  
    **Answer:** ['The tin at 250 kelvin', 'The tin at 300 kelvin', 'The tin at 350 kelvin', 'The tin at 400 kelvin']. *Why:* For a gas in a closed tin, the push goes up in step with the kelvin temperature.
-7. (write) A friend says a gas pushes only downwards, since it has weight. What could you notice to show the push goes every way?  
+7. (write) A friend says a gas pushes only downwards. What could you notice to show it pushes every way?  
    **Answer:** A good answer gives one test, such as a balloon that stays round on every side, a syringe pushed in with a thumb, or a ball that pushes out all over.. *Why:* The push of a gas is the same in every direction, so a balloon stays round and a syringe's push can be felt along the plunger.
 8. (write) Why is pushing a sealed syringe from 10 to 5 millilitres much easier than pushing it from 10 to 2.5?  
    **Answer:** Half the room needs about 1.8 kilograms of push. A quarter of the room needs about 5.4. The push grows faster than the room shrinks.. *Why:* Halving the room adds 1 atmosphere of extra push. A quarter of the room makes the pressure 4 atmospheres, which is 3 more than the outside air.
@@ -569,7 +569,7 @@ Gowri thought about this all the way up to the top. The same push that had made 
    **Answer:** Two syringes, the second with the same dots in half the room, with more arrows or hits on the walls of the second one.. *Why:* The same particles in less room hit the walls more often, so the picture shows more hits.
 10. (perspective) Why does squeezing a gas to half its room double its push?  
    **Answer:** Answers vary. A strong answer says that in half the room the same particles hit the walls twice as often, so the push doubles. Boyle's spring picture gives the same doubling, but only the particle picture also explains what heat does.. *Why:* Both pictures predicted the squeeze rule. Only the flying-particle picture also explains what heat does.
-11. (mcq) A pump barrel holds 100 millilitres of air at 100 kilopascals. Its outlet is blocked and the plunger is pushed slowly to 25 millilitres. The pressure is about  
+11. (mcq) A blocked pump holds 100 millilitres of air at 100 kilopascals. The plunger is pushed slowly to 25 millilitres. The pressure is about  
    Options: 400 kilopascals / 25 kilopascals / 125 kilopascals / 200 kilopascals  
    **Answer:** 400 kilopascals. *Why:* 100 ÷ 25 = 4, so the push is 4 times as big. Choosing 25 divides the wrong way round.
 12. (count) A sealed 20-millilitre syringe at 100 kilopascals is squeezed slowly to 8 millilitres. What is the pressure, in kilopascals?  
@@ -582,14 +582,14 @@ Gowri thought about this all the way up to the top. The same push that had made 
    Options: Pressure plus volume stays the same / Pressure times volume stays the same / Pressure divided by volume stays the same / Pressure and volume rise together  
    **Answer:** Pressure times volume stays the same. *Why:* When the room halves, the push doubles. A plus or a divide would not keep the same answer.
 ### Kelvin, heat, mixtures and height (stretch) (stretch, 15 questions)
-1. (mcq) A tyre has air at 300 kilopascals at 27 degrees Celsius. On a hot road it warms to 57 degrees Celsius. The pressure, with the room unchanged, is about  
+1. (mcq) A tyre holds air at 300 kilopascals and 27 degrees Celsius. It warms to 57 degrees Celsius. The pressure is about  
    Options: 300 kilopascals / 330 kilopascals / 357 kilopascals / 630 kilopascals  
    **Answer:** 330 kilopascals. *Why:* 27 degrees Celsius is 300 kelvin and 57 is 330. 300 × 330 ÷ 300 = 330. Using Celsius numbers gives a wrong answer.
 2. (fill) 17 degrees Celsius is ____ kelvin.  
    **Answer:** ['290']. *Why:* Add 273 and round: 17 + 273 = 290.
 3. (truefalse) A very fast squeeze of a gas gives a push a bit higher than Boyle's rule says, at the first moment.  
    **Answer:** True. *Why:* True. The gas heats up before the heat can leave, and the hotter gas pushes harder.
-4. (mcq) A balloon holds 6 litres at 100 kilopascals. It rises to where the push is 25 kilopascals, at the same temperature. Its volume is about  
+4. (mcq) A balloon holds 6 litres at 100 kilopascals. It rises to 25 kilopascals at the same temperature. Its volume is about  
    Options: 1.5 litres / 6 litres / 18 litres / 24 litres  
    **Answer:** 24 litres. *Why:* 100 × 6 ÷ 25 = 24. Choosing 1.5 turns the sum upside down.
 5. (order) Put these places in order of oxygen's push, from smallest to largest.  
@@ -602,34 +602,34 @@ Gowri thought about this all the way up to the top. The same push that had made 
    **Answer:** Zero degrees Celsius is 273 kelvin, not 'no heat'. 100 degrees Celsius is 373 kelvin, so the push of a gas rises by about 37 per cent, not from zero to something.. *Why:* The push of a gas follows the kelvin number, which starts from the lowest temperature there is. Celsius starts from freezing water.
 9. (write) The oxygen share at Leh is about 14 kilopascals. Does that mean the air at Leh is 14 per cent oxygen? Explain.  
    **Answer:** No. It is still about 21 per cent. 14 is a pressure. The total push at Leh is about 66 kilopascals and 21 per cent of 66 is about 14.. *Why:* A share of the push is a pressure in kilopascals. A per cent is a share of the particles.
-10. (draw) Sketch a graph with volume across and pressure up, for a gas squeezed at one steady temperature, with points at 10, 5 and 2.5 millilitres.  
+10. (draw) Sketch pressure against volume for a squeezed gas at one steady temperature. Use points at 10, 5 and 2.5 millilitres.  
    **Answer:** A curve that drops steeply at first and flattens, with points at (10, 100), (5, 200) and (2.5, 400). It is not a straight line.. *Why:* Halving the volume doubles the pressure, so the points make a curve that never touches the axes.
 11. (perspective) Should climbers use bottled oxygen on Mount Everest?  
    **Answer:** Answers vary. A strong answer sees that the oxygen cylinder gives safety and costs effort and weight, and going without gives a test of the body at a higher risk.. *Why:* Both views are about the same fact, the low push of oxygen up high. They differ in what they value.
-12. (count) A tyre holds 2,000 millilitres of air at 100 kilopascals. Each pump stroke adds 100 millilitres of air at 100 kilopascals. After 5 strokes, what is the pressure in kilopascals?  
+12. (count) A tyre holds 2,000 millilitres of air at 100 kilopascals. Each pump stroke adds 100 millilitres at 100. After 5 strokes, what is the pressure, in kilopascals?  
    **Answer:** 125. *Why:* Each stroke adds 100 ÷ 2,000 = 0.05 of the starting push, which is 5 kilopascals. Five strokes add 25, so the pressure is 100 + 25 = 125.
 13. (mcq) Why does a very fast squeeze of a gas give a push higher than Boyle's rule says?  
    Options: The gas heats up before the heat can escape / A fast squeeze adds new particles / A fast squeeze makes the particles bigger / Boyle's rule only works for slow gases  
    **Answer:** The gas heats up before the heat can escape. *Why:* Squeezing puts energy into the gas. A slow squeeze lets the heat leak away, and a fast one does not.
-14. (truefalse) At the top of a high mountain, the air has a much smaller share of oxygen, in per cent, than at sea level.  
+14. (truefalse) On a high mountain, the air has a much smaller per cent of oxygen than at sea level.  
    **Answer:** False. *Why:* False. The air is still about 21 per cent oxygen. It is the total push that falls.
 15. (mcq) On Indian trains, a pipe held at pressure keeps the brakes off. Why is this safe when the pipe breaks?  
    Options: The pressure rises and locks the wheels / Nothing happens until the driver notices / The pressure falls and the brakes come on by themselves / Air rushes in and frees the brakes  
    **Answer:** The pressure falls and the brakes come on by themselves. *Why:* A fall in pressure is the signal. The brakes are held off by the push and come on when it is lost.
 ### Faulty sums and open questions (challenge) (challenge, 15 questions)
-1. (mcq) Ria says: 'Halving the room doubles the push, so squeezing a syringe from 10 to 5 and then to 2.5 millilitres gives 3 times the push.' What is wrong?  
+1. (mcq) Ria says: 'Each halving doubles the push, so 10 to 5 to 2.5 millilitres gives 3 times the push.' What is wrong?  
    Options: Nothing is wrong / Halving twice makes the push 4 times as big, not 3 / The push should be 5 times as big / The second halving does not change the push  
    **Answer:** Halving twice makes the push 4 times as big, not 3. *Why:* Each halving doubles the push, so 2 × 2 = 4. Adding the doublings instead of multiplying them gives 3.
 2. (truefalse) A sealed bottle of air cooled from 27 degrees Celsius to minus 3 degrees Celsius loses about a tenth of its push.  
    **Answer:** True. *Why:* 27 degrees Celsius is 300 kelvin and minus 3 is 270. 270 ÷ 300 = 0.9, so the push falls by a tenth.
-3. (fill) Air at 100 kilopascals and 300 kelvin fills 6 litres. It is warmed to 360 kelvin at the same push. It now fills ____ litres.  
+3. (fill) Air at 300 kelvin fills 6 litres. It is warmed to 360 kelvin at the same push. It now fills ____ litres.  
    **Answer:** ['7.2']. *Why:* Volume follows kelvin at a fixed push. 6 × 360 ÷ 300 = 7.2.
 4. (mcq) On a humid day, water vapour pushes with 3 of the 101 kilopascals. How much do the other gases push together?  
    Options: 3 kilopascals / 101 kilopascals / 98 kilopascals / 104 kilopascals  
    **Answer:** 98 kilopascals. *Why:* The shares add up to the total, so the others push with 101 − 3 = 98.
 5. (write) Damp air is lighter than dry air in the same room at the same push and heat. Explain with particles.  
    **Answer:** Water vapour particles are lighter than nitrogen and oxygen particles. At the same push, the same number of particles fill a room, so swapping some heavier for lighter ones makes the air lighter.. *Why:* The count of particles is fixed by the push and the heat. Their weight sets the total weight.
-6. (odd) Which of these does not make a trapped gas push harder? Warming a sealed tin, squeezing it, adding air, or letting it grow into twice the room.  
+6. (odd) Which does not make a trapped gas push harder? Warming it, squeezing it, adding air, or giving it twice the room.  
    **Answer:** Letting it grow into twice the room, because that lowers the push. *Why:* The first three raise the push by faster hits, more frequent hits or more particles. More room lowers it.
 7. (mcq) Doddabetta's air pushes with about 73 kilopascals. About what is oxygen's push there?  
    Options: 15 kilopascals / 21 kilopascals / 73 kilopascals / 9 kilopascals  
@@ -642,9 +642,9 @@ Gowri thought about this all the way up to the top. The same push that had made 
    **Answer:** room halved, same gas and heat → the push doubles; room cannot grow, kelvin temperature doubles → the push doubles; free to grow, kelvin temperature goes up a tenth → the room grows by a tenth; twice as many particles, same room and heat → the push doubles. *Why:* Boyle's, heating and adding gas each give a doubling, for different reasons. Free growth with heat gives more room.
 11. (perspective) What did early thinkers say air is?  
    **Answer:** Answers vary. A strong answer says the atom idea is closer to particles, and Anaximenes saw that squeezing changes air, but neither measured the push or the room.. *Why:* Both views are old ideas that were not tested with a scale and a syringe. Neither can be called wrong in every part.
-12. (write) A syringe sealed at 10 millilitres is squeezed to 5 millilitres on a cold day. Is the extra push less, the same or more than on a warm day? Explain.  
+12. (write) A syringe is squeezed from 10 to 5 millilitres on a cold day. Is the extra push less, the same or more than on a warm day? Explain.  
    **Answer:** Almost the same. At a steady temperature, halving the room doubles the pressure whatever the temperature is. Cold air starts out at the same push as the air outside.. *Why:* Boyle's rule gives the ratio of pushes, and the ratio is the same at any steady temperature.
-13. (draw) Draw a graph with kelvin across and pressure up for a closed tin of air, from 250 to 350 kelvin, starting at 100 kilopascals at 250 kelvin.  
+13. (draw) Graph pressure against kelvin temperature for a closed tin of air from 250 to 350 kelvin. It starts at 100 kilopascals at 250.  
    **Answer:** A straight line rising from (250, 100) through (300, 120) to (350, 140).. *Why:* In a closed tin, pressure divided by kelvin stays the same, so the line is straight.
 14. (truefalse) In a mixture of gases, each gas pushes as if the others were not there.  
    **Answer:** True. *Why:* True. This is Dalton's rule, and the shares add up to the total.
@@ -678,7 +678,7 @@ Gowri thought about this all the way up to the top. The same push that had made 
 7. (mcq) Air at 100 kilopascals in 6 litres is squeezed to 2 litres, at one temperature. Which sum gives the new pressure?  
    Options: 100 × 2 ÷ 6 / 100 + (6 − 2) / 100 × 6 × 2 / 100 × 6 ÷ 2  
    **Answer:** 100 × 6 ÷ 2. *Why:* Pressure times volume stays the same, so the new pressure is 100 × 6 ÷ 2 = 300. The first wrong sum shrinks the push when the room has shrunk.
-8. (mcq) A sealed packet has 150 millilitres of air at 100 kilopascals. It goes to a place with 75 kilopascals, at the same temperature. The air takes about  
+8. (mcq) A sealed packet holds 150 millilitres of air at 100 kilopascals. At the same temperature, it goes to 75 kilopascals. The air takes about  
    Options: 113 millilitres / 200 millilitres / 150 millilitres / 250 millilitres  
    **Answer:** 200 millilitres. *Why:* 100 × 150 ÷ 75 = 200. With less push outside, the air grows. Choosing 113 turns the sum upside down.
 9. (mcq) Why do spray cans warn against leaving them in a hot car?  

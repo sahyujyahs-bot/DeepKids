@@ -1,0 +1,20 @@
+{
+ "unit": "sci.energy.stored-energy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "To lift a kilogram 100 metres costs about 1,000 joules, since 10 times 1 times 100 is 1,000. But the Earth's pull weakens with distance, so the rule of 10 times height fails far up. To go all the way out and never return, each kilogram needs about 62.6 million joules. That is about 62,000 times the cost of a lift of 100 metres. A thing given that much movement energy at the surface is going at 11.2 kilometres each second, which is the escape speed. In this choice of zero, a bound thing has a negative number, and a free thing zero. India's Chandrayaan-3 spacecraft landed near the Moon's south pole on 23 August 2023, after long burns that climbed out of the Earth's store step by step."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Nail Pendulum test, the bob should swing down, meet a pencil that shortens its thread, and climb to nearly the same height as it started. The road changed, and the climb did not. So the stored energy of height belongs to a place, and not to the road the thing took to get there. A dragged book is different, because a longer road costs more and the extra cannot be got back."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In the Nail Pendulum test, the bob should rise to about the same height with the pencil in two or three different places. If your bob fell a little short each time, that is the air and the thread taking a small share."
+  }
+ ]
+}

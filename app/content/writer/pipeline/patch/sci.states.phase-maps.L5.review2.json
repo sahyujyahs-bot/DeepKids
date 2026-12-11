@@ -1,0 +1,15 @@
+{
+ "unit": "sci.states.phase-maps.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Cold Boil Test, cold water should bubble when you pull the plunger, though no heat is added. In this lesson's numbers, water boils at 100 in Chennai, at 88 in Leh and at about 70 on Everest. So water has not one boiling point but a whole line of them, one for each pressure. The number 100 belongs to water and the air of the seashore together."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In the Cold Boil Test, water at room temperature should give bubbles when the pressure on it is lowered. Some of the bubbles may be air. If your bubbles were different, write down what you saw and count them."
+  }
+ ]
+}

@@ -61,7 +61,7 @@
 ### The spectrum is a ladder of wavelengths from radio to gamma rays, and each rung tells a different story · *defined*
 **Definition:** The electromagnetic spectrum is the whole family of light, ordered by wavelength. Radio waves are the longest, then microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays.
 
-Wavelength is the distance from one wave crest to the next. A radio wave of the kind used to look at hydrogen gas is about 21 centimetres long. A microwave is about a millimetre to a few centimetres. Infrared is about a thousandth of a millimetre long, and visible light is about half that, from 0.4 to 0.7 thousandths of a millimetre. Ultraviolet is shorter, X-rays are about the size of an atom, and gamma rays are smaller still. Different things send out different waves. Cool gas and dust give out radio waves and infrared. Stars give out visible and ultraviolet light. Gas heated to millions of degrees gives out X-rays. The most violent events give out gamma rays. A telescope that reads one rung hears one part of the story.
+Wavelength is the distance from one wave crest to the next. A radio wave of the kind used to look at hydrogen gas is about 21 centimetres long. A microwave is about a millimetre to a few centimetres. Infrared is about a thousandth of a millimetre long, and visible light is about half that, from 0.4 to 0.7 thousandths of a millimetre. Ultraviolet is shorter, X-rays are about the size of an atom, and gamma rays are smaller still. Different things send out different waves. Cool gas and dust give out radio waves and infrared. Stars give out visible and ultraviolet light. Gas heated to millions of degrees gives out X-rays. The most violent events give out gamma rays. A telescope that reads one rung shows one part of the story.
 - e.g. A hydrogen gas cloud in space that no eye could ever see sends out radio waves 21 centimetres long.
 - e.g. A baby star hidden in dust glows in infrared.
 - e.g. The gas around a black hole, heated to millions of degrees, glows in X-rays.
@@ -75,7 +75,7 @@ A wave spreads out a little as it passes through any opening. The narrower the o
 ### Radio astronomy began with a hiss, and a backyard dish, and a woman who was forced to resign · *defined*
 **Definition:** Radio astronomy is the study of the sky by the radio waves it sends out. It began in the 1930s with accidental and amateur work.
 
-In 1932, Karl Jansky, an engineer at Bell Laboratories in the United States, was hunting for the source of static that spoiled radio calls. He found a faint hiss that rose and fell every day, and he traced it to the direction of the centre of the Milky Way. In 1937, the engineer Grote Reber built a dish 9 metres wide in his own backyard. He used it to make the first maps of the radio sky. In Australia, the physicist Ruby Payne-Scott studied radio waves from the Sun. She was forced to resign from her job in 1951 because she had married, as the rules of her time required of married women. Her work is only now being widely credited.
+In 1932, Karl Jansky, an engineer at Bell Laboratories in the United States, was hunting for the source of static that spoiled radio calls. He found a faint hiss that rose and fell every day, and he traced it to the direction of the centre of the Milky Way. In 1937, the engineer Grote Reber built a dish 9 metres wide in his own backyard. He used it to make the first maps of the radio sky. In Australia, the physicist Ruby Payne-Scott studied radio waves from the Sun. In 1951 she had to leave her permanent job, because the rules of her time did not let married women keep one. Her work is only now being widely credited.
 - e.g. A radio dish and an old TV aerial work the same way. A wave pushes electrons to and fro in metal, and the tiny current is amplified.
 - e.g. Radio waves pass through clouds and through dust, so radio telescopes work in the day, at night and in rain.
 - e.g. The early radio dishes were often built from war-surplus radar equipment, after the Second World War.
@@ -87,11 +87,11 @@ In 1932, Karl Jansky, an engineer at Bell Laboratories in the United States, was
 A radio wave is a pair of changing electric and magnetic fields. When it passes over a piece of metal, the changing field pushes the electrons in the metal back and forth. This is induction, the same effect that makes a current in a coil when a magnet moves. The current is very small, perhaps a million million million times smaller than the power of a torch, so it needs to be amplified. A curved dish gathers all the waves that fall on it and bounces them to one spot. The bigger the dish, the more it collects. Because the waves are long, a dish can be made of wire mesh, as long as the holes are much smaller than the wave. The mesh is light, and the wind goes through it.
 - e.g. A mesh dish for 21 centimetre waves can have holes of a couple of centimetres and still act like a solid mirror.
 - e.g. A satellite TV dish on a roof is a small version, collecting waves from a satellite that is about 36,000 kilometres above the Earth.
-- e.g. All the radio telescopes in the world, in their whole history, have collected so little power that it would barely warm a spoonful of water.
+- e.g. Radio waves from space carry very little power, so dishes need a wide area and very sensitive amplifiers.
 ### Radio waves show cold hydrogen gas, which gives out a faint signal 21 centimetres long · *defined*
 **Definition:** A hydrogen atom can flip a tiny magnetic property of its electron, and when it does so it gives out a radio wave 21 centimetres long. Radio telescopes use this to map the gas.
 
-Hydrogen is the commonest atom in the universe, and most of it is cold and dark. It does not shine in visible light. But in 1944, Hendrik van de Hulst, a Dutch student, worked out that hydrogen atoms should give out a radio wave 21 centimetres long. Each atom does so only once in about ten million years. But there are so many atoms in space that the whole sky glows faintly. In 1951, researchers in the United States and in the Netherlands found the signal. Radio telescopes then mapped the spiral arms of our own galaxy, which cannot be seen from inside in visible light because dust blocks the view. The same wavelength is used to study the gas in distant galaxies, and to look back to a time before the first stars.
+Hydrogen is the commonest atom in the universe, and most of it is cold and dark. It does not shine in visible light. But in 1944, Hendrik van de Hulst, a Dutch student, worked out that hydrogen atoms should give out a radio wave 21 centimetres long. Each atom does so only once in about ten million years. But there are so many atoms in space that the whole sky glows faintly. In 1951, researchers in the United States, the Netherlands and Australia found the signal. Radio telescopes then mapped the spiral arms of our own galaxy, which cannot be seen from inside in visible light because dust blocks the view. The same wavelength is used to study the gas in distant galaxies, and to look back to a time before the first stars.
 - e.g. A galaxy that looks small in a photograph can have a cloud of hydrogen gas many times wider, which only radio shows.
 - e.g. The 21 centimetre line has a slightly different wavelength if the gas is moving towards us or away, and so it shows how galaxies spin.
 - e.g. Teams in India and elsewhere try to catch the faint 21 centimetre glow from before the first stars. The universe was then only a few hundred million years old.
@@ -110,7 +110,7 @@ In 1967, Jocelyn Bell, a graduate student at Cambridge, was checking miles of pa
 
 The Ooty Radio Telescope, in the Nilgiri hills of Tamil Nadu, began work in 1970. It is a long curved trough 530 metres long and 30 metres wide, laid up a hill. Ooty lies about 11 degrees north of the equator. The hillside is tilted to match, so the trough points along the Earth's axis and can follow a source across the sky by turning slowly. The GMRT, near Pune in Maharashtra, has thirty dishes, each 45 metres wide, made of wire mesh. Some stand near the centre and others along three arms, so that the farthest are about 25 kilometres apart. It began observing in the 1990s and works at wavelengths from about 21 centimetres up to several metres. Both were designed and built largely in India.
 - e.g. The GMRT dishes are made from stretched wire rope and mesh, which is lighter and cheaper than a solid dish, and the wind blows through.
-- e.g. The Ooty telescope helped to find that radio sources twinkle, because of gas blowing out from the Sun.
+- e.g. The Ooty telescope has been used to study how radio sources twinkle as gas blowing out from the Sun passes in front of them.
 - e.g. In 2023 an international team used several radio telescopes, including the GMRT. They reported a faint hum in the signals of pulsars. It may come from gravitational waves.
 ### Dishes far apart can work together as one huge telescope, a method called interferometry · *defined*
 **Definition:** In interferometry, the signals from several dishes are timed and added together. The result acts as a single dish as wide as the distance between the farthest ones.
@@ -118,7 +118,7 @@ The Ooty Radio Telescope, in the Nilgiri hills of Tamil Nadu, began work in 1970
 A wave from a distant source reaches one dish a tiny moment before it reaches another. A computer records the time exactly and then adds the signals with the delay taken out. The sum is much sharper than any single dish could give. This is why the GMRT's dishes are spread over 25 kilometres. At 21 centimetres, its finest detail is about 2 seconds of arc, which is about thirty times finer than the human eye. That is also 600 times finer than one dish alone, roughly. Interferometry has no gaps to fill with metal, so telescopes can be as wide as a continent. In 2019, the Event Horizon Telescope joined dishes on several continents to make the first picture of a black hole's shadow, in a galaxy called M87. The Earth itself was the size of the telescope.
 - e.g. Two dishes 25 kilometres apart in a line see detail in a stripe across the sky, and a third dish adds a second stripe. Thirty dishes fill in the picture.
 - e.g. The M87 picture needed a computer to join recordings from eight observatories, each stored on hard drives that were flown to a central place.
-- e.g. A small group of dishes in India and South Africa joins the Square Kilometre Array project, which is building thousands of dishes.
+- e.g. The Square Kilometre Array is being built in South Africa and Australia, with thousands of dishes and antennas. India takes part in the project.
 ### Infrared telescopes see through dust and must be kept very cold, because warm things glow in infrared · *defined*
 **Definition:** Infrared light passes through clouds of dust that block visible light. Because every warm thing gives out infrared, an infrared telescope has to be cooled so that its own glow does not drown the faint signal.
 
@@ -129,7 +129,7 @@ Stars are born inside thick clouds of dust. In visible light, such a cloud looks
 ### AstroSat is India's own space observatory, and it reads visible light, ultraviolet and X-rays together · *defined*
 **Definition:** AstroSat is a satellite launched by the Indian Space Research Organisation on 28 September 2015. Its five instruments watch the same object in several kinds of light at the same time.
 
-The air blocks ultraviolet light, so ultraviolet telescopes must fly in space. Very hot young stars give out a lot of it. AstroSat's Ultra Violet Imaging Telescope looks at galaxies in ultraviolet, and its X-ray instruments watch black holes and neutron stars. Because they look at once, a flare in X-rays can be matched with a change in ultraviolet and visible light at the same moment. In 2020, a team led by Kanak Saha, of the Inter-University Centre for Astronomy and Astrophysics in Pune, reported ultraviolet light from a galaxy called AUDFs01. It is about 9.3 billion light-years away, one of the farthest seen in this way. On 1 January 2024, India launched XPoSat, a satellite to study the way X-rays from black holes and neutron stars are polarised.
+The air blocks ultraviolet light, so ultraviolet telescopes must fly in space. Very hot young stars give out a lot of it. AstroSat's Ultra Violet Imaging Telescope looks at galaxies in ultraviolet. Its X-ray instruments watch black holes and neutron stars. All of them look at the same time. So a flare in X-rays can be matched with a change in ultraviolet and visible light at the same moment. In 2020, a team led by Kanak Saha reported extreme ultraviolet light from a galaxy called AUDFs01. The team works at the Inter-University Centre for Astronomy and Astrophysics in Pune. The light left it about 9.3 billion years ago, so it is one of the farthest galaxies seen in this way. On 1 January 2024, India launched XPoSat. It studies how the X-rays from black holes and neutron stars are polarised.
 - e.g. The Sun's UV light is blocked by the ozone layer high in the air, and the same layer shields us from the ultraviolet of the stars.
 - e.g. A single hot star can give out most of its light in ultraviolet, and look quite faint in visible light.
 - e.g. A black hole eating gas in a companion star flickers in X-rays in a fraction of a second.
@@ -150,7 +150,7 @@ In the 1960s, the United States launched satellites called Vela to watch for gam
 ### Some telescopes sit on high dry mountains and some are in space, because the air lets only some light through · *defined*
 **Definition:** Air and water vapour block most of the infrared, ultraviolet, X-rays and gamma rays, and blur visible light. Telescopes go up mountains or into space to get above them.
 
-The lesson before this one explained that the air lets only some light through. Now think of what that means for building a telescope. Radio waves of most lengths and visible light come through, and so radio dishes and optical telescopes can stand on the ground. For infrared, water vapour in the air is the problem, so infrared telescopes go to places that are high and dry. India's Indian Astronomical Observatory at Hanle in Ladakh stands at about 4,500 metres. For ultraviolet, X-rays and gamma rays, the air is a wall, so only space will do. A telescope on the ground also fights twinkling, which is the air's motion, and radio dishes must avoid mobile phones and TV towers. A good radio site is a place where few people live.
+Now think of what the air means for building a telescope. Radio waves of most lengths and visible light come through, and so radio dishes and optical telescopes can stand on the ground. For infrared, water vapour in the air is the problem, so infrared telescopes go to places that are high and dry. India's Indian Astronomical Observatory at Hanle in Ladakh stands at about 4,500 metres. For ultraviolet, X-rays and gamma rays, the air is a wall, so only space will do. A telescope on the ground also fights twinkling, which is the air's motion, and radio dishes must avoid mobile phones and TV towers. A good radio site is a place where few people live.
 - e.g. The Kodaikanal Solar Observatory in Tamil Nadu, on a hill about 2,300 metres high, has recorded the Sun for more than a hundred years.
 - e.g. Hanle in Ladakh was declared a dark sky reserve in 2022, with rules to limit lights at night.
 - e.g. A mobile phone used near a radio dish can drown out a signal from a galaxy, so the GMRT keeps a quiet zone.
@@ -182,7 +182,7 @@ The oldest light in the universe is a faint glow of microwaves, left from when t
 ### Old views of light and heat: Kanada put them together, and the infrared proved partly right · *idea*
 **Definition:** Many old thinkers treated light and heat as related. In the Vaisheshika school of India, both belong to tejas, the element of fire.
 
-The Vaisheshika tradition, which goes back to Kanada, taught that light and heat belong to a single element called tejas. Fire gives both, and the Sun gives both. Modern physics found that the Sun's warmth reaches us as infrared light, a close cousin of visible light. In 1800 CE William Herschel put a thermometer past the red end of a sunbeam's colours. It grew warm. The old view was not a theory of waves. It was a careful way to sort what the senses show: what lights the world also warms it. Other traditions told it differently. Ibn al-Haytham, writing in Cairo about 1021 CE, argued that light travels from objects into the eye. In China, the Mohist writers of the 4th and 3rd centuries BCE described light travelling in straight lines.
+The Vaisheshika tradition, which goes back to Kanada, taught that light and heat belong to a single element called tejas. Fire gives both, and the Sun gives both. Modern physics found that the Sun's heat reaches us as infrared light, a close cousin of visible light. In 1800 CE William Herschel put a thermometer past the red end of a sunbeam's colours. It grew warm. The old view was not a theory of waves. It was a careful way to sort what the senses show: what lights the world also warms it. Other traditions told it differently. Ibn al-Haytham, writing in Cairo about 1021 CE, argued that light travels from objects into the eye. In China, the Mohist writers of the 4th and 3rd centuries BCE described light travelling in straight lines.
 - e.g. A hand held near a lit lamp, without touching, feels warm, because it takes in the infrared from the lamp.
 - e.g. The Sun gives out most of its energy as visible and infrared light.
 - **Kanada and the Vaisheshika school, India, the writings dating from perhaps about the 2nd century BCE to the 2nd century CE:** Light and heat are two forms of one element, tejas. A teaching of this kind rests on the fact that fire gives both.
@@ -191,7 +191,7 @@ The Vaisheshika tradition, which goes back to Kanada, taught that light and heat
 ### Who is the sky for? A giant telescope on a mountain that people hold sacred has divided many · *debated*
 **Definition:** Some of the best sites for telescopes are on land that is sacred to local people. Whether and how to build there is argued by scientists and by the communities.
 
-Mauna Kea is a volcano on the island of Hawaii. It is one of the best places on Earth to put a telescope, because it is high, dark and dry. It is also sacred to many Native Hawaiians. About a dozen observatories already stand on the summit. A plan to build another, the Thirty Meter Telescope, went ahead in 2015 and 2019. Many people sat on the road to stop the work, and called themselves protectors. Some scientists, including some Hawaiians, supported the plan. The telescope has not yet been built. The question is not only a matter of science. It asks who decides what is done with a place, and how the gains and costs are shared. India is a partner in the project.
+Mauna Kea is a volcano on the island of Hawaii. It is one of the best places on Earth to put a telescope, because it is high, dark and dry. It is also sacred to many Native Hawaiians. About a dozen observatories already stand on the summit. A plan to build another, the Thirty Meter Telescope, was due to start work in 2015 and again in 2019. Each time, many people sat on the road to stop the work, and called themselves protectors. Some scientists, including some Hawaiians, supported the plan. The telescope has not yet been built. The question is not only a matter of science. It asks who decides what is done with a place, and how the gains and costs are shared. India is a partner in the project.
 - e.g. A telescope site may also have been a place where local people have lived and prayed for many generations.
 - e.g. Some observatories now work with local communities, and employ local people and share the benefits.
 - **Native Hawaiian protectors of Mauna Kea:** The mountain is sacred, and its summit has already been crowded by buildings. They say the telescope would add to harm that has not been repaired, and that the people of the land have a right to decide.
@@ -203,7 +203,7 @@ Mauna Kea is a volcano on the island of Hawaii. It is one of the best places on 
 - Hidden baby stars shine in infrared pictures of clouds that look dark in visible light. *How we know:* Teams in different countries compared both kinds of picture of the same clouds. They found young stars inside.
 
 ## How we found out
-**William Herschel, Karl Jansky, Grote Reber, Ruby Payne-Scott, Jocelyn Bell, Riccardo Giacconi, Govind Swarup, 1800 CE to the 1990s CE.** For most of history, people thought the sky was only what the eye saw. In 1800 CE, William Herschel put a thermometer beyond the red end of a prism's colours and found it grew warm. So there was light we could not see. In 1932 CE, Karl Jansky found radio waves coming from the Milky Way. In 1937 CE, Grote Reber built a dish in his own backyard and made the first radio maps of the sky. Ruby Payne-Scott, in Australia, helped to show that the Sun gives out radio bursts. Then had to leave her post in 1951 because she was married. In 1967 CE, Jocelyn Bell found the first pulsar in a long paper chart. In 1962, Riccardo Giacconi's rocket found the first X-ray source beyond the Sun. India built the Ooty telescope in 1970, and the GMRT in the 1990s, led by Govind Swarup. Each step came from a person who looked at an odd signal and would not wave it away.  
+**William Herschel, Karl Jansky, Grote Reber, Ruby Payne-Scott, Jocelyn Bell, Riccardo Giacconi, Govind Swarup, 1800 CE to the 1990s CE.** For most of history, people thought the sky was only what the eye saw. In 1800 CE, William Herschel put a thermometer beyond the red end of a prism's colours and found it grew warm. So there was light we could not see. In 1932 CE, Karl Jansky found radio waves coming from the Milky Way. In 1937 CE, Grote Reber built a dish in his own backyard and made the first radio maps of the sky. Ruby Payne-Scott, in Australia, helped to show that the Sun gives out radio bursts. A rule against married women in permanent jobs ended her post in 1951. In 1967 CE, Jocelyn Bell found the first pulsar in a long paper chart. In 1962, Riccardo Giacconi's rocket found the first X-ray source beyond the Sun. India built the Ooty telescope in 1970, and the GMRT in the 1990s, led by Govind Swarup. Each step came from a person who looked at an odd signal and would not wave it away.  
 *What people believed before:* That the sky is all that can be seen with the eye, and that anything that cannot be seen is not part of astronomy.
 
 ## Challenging perspectives
@@ -268,7 +268,7 @@ Thenmozhi frowned. 'But it is raining. We cannot see anything.'
 
 'So it is a different kind of light.'
 
-'The same kind, a longer kind. The star we are hearing was the first of its sort anyone noticed. A student found it, long ago, in miles of paper. She saw a small scruff that kept returning, and she did not let it go.'
+'The same kind, a longer kind. Stars like this one were first noticed by a student, long ago, in miles of paper. She saw a small scruff that kept returning, and she did not let it go.'
 
 Thenmozhi watched the needle on a dial jump with each tick. 'But why is the telescope so big? The Moon is small and my eye can see its craters. This is as long as a street.'
 
@@ -276,11 +276,11 @@ Mariamma took a pencil and drew two dots on the clipboard. 'Your eye is only a f
 
 'As one,' said Thenmozhi. 'Even though they are apart?'
 
-'Each hears the same wave a moment apart. A computer lines up the moments. It is like many people clapping in a field, and you work out where the clap began from the order in which they hear it.'
+'Each dish catches the same wave a moment apart. A computer lines up the moments. It is like many people clapping in a field, and you work out where the clap began from the order in which they hear it.'
 
-The rain stopped. A shaft of light came through the window and fell on the dial. Thenmozhi looked up. 'Does it hear everything?'
+The rain stopped. A shaft of light came through the window and fell on the dial. Thenmozhi looked up. 'Does it pick up everything?'
 
-'Never,' said Mariamma. 'Every telescope is deaf to something. Ours is deaf to the far end of the spectrum, and to anything that is faint and small. A telescope in space hears the X-rays that never reach us. Another reads the heat from cold dust. Each shows part of the Crab, the cloud this star lives in. In one picture the cloud is a ball of fire, in another a smooth glow, in another a thread of gas. Not one is the cloud. Together they tell you more.'
+'Never,' said Mariamma. 'Every telescope misses something. Ours misses the far end of the spectrum, and anything that is faint and small. A telescope in space catches the X-rays that never reach us. Another reads the heat from cold dust. Each shows part of the Crab, the cloud this star lives in. In one picture the cloud is a ball of fire, in another a smooth glow, in another a thread of gas. Not one is the cloud. Together they tell you more.'
 
 'Maybe nothing is the whole thing,' said Thenmozhi slowly. 'Maybe only the parts we can read.'
 
@@ -298,7 +298,7 @@ They went out into the damp. The cloud had thinned, and the green hill steamed. 
 
 **For the parent:** Each opening and each kind of light gives a part of the sky. A longer wave needs a wider opening, and separate dishes can act as one, and no one picture is the whole.
 
-- Ask: If every telescope is deaf to something, what might the sky be telling us that no one has built a telescope to hear?
+- Ask: If every telescope misses something, what might the sky be showing us that no one has built a telescope to catch?
 - Ask: When you put many pictures together, do you get the thing, or a bigger picture of it?
 
 ## Games
@@ -357,11 +357,11 @@ They went out into the damp. The cloud had thinned, and the green hill steamed. 
   *Child mode:* Work out the smallest gap for each hole. Compare with what you saw.
   - Ask: How does this test explain why radio dishes are so wide? (good: Radio waves are far longer than light, so a dish must be far wider to see equally fine detail.)
   - Note: The rule is smallest angle = 1.22 × wavelength ÷ width of the opening. Light is about 0.00055 millimetres long. At 3 metres, an angle of one arcminute is about 0.87 millimetres. The eye cannot do better than that with any hole wider than about 3 millimetres.
-### e2 · The Walking-Back Test: how far away can two dots still be told apart? (30 min)
-- **question:** How far can you walk back from two dots before they run together, and does the answer follow the gap between them?
-- **predict:** Guess before you walk back. If you double the gap between two dots, will you be able to stand twice as far away, or the same distance? Say why you think so.
-- **fair test:** The same eye, the same light and the same pair of dots are used for each distance. Only the distance changes. Each pair is tried three times, walking back and forth, and the middle value is used.
-- **safety:** Look only at the paper chart, and walk backwards only with a helper watching behind you, or turn and walk forwards to the chart each time.
+### e2 · The Distance Test: how far away can two dots still be told apart? (30 min)
+- **question:** How far away can you stand before two dots run together, and does the answer follow the gap between them?
+- **predict:** Guess before you start. If you double the gap between two dots, will you be able to stand twice as far away, or the same distance? Say why you think so.
+- **fair test:** The same eye, the same light and the same pair of dots are used for each distance. Only the distance changes. Each pair is tried three times, and the middle value is used.
+- **safety:** Look only at the paper chart. Always walk forwards towards the chart, never backwards. Keep the floor clear of bags and chairs.
 - **record:** Fill in the table. Draw a graph of the gap across and the farthest distance up. Then write what you thought, what you saw and why.
 - **results table:** Gap between the dots (millimetres) | Try 1: farthest distance (metres) | Try 2 | Try 3 | Middle value
 - **e2s1 (8 min)**  
@@ -375,11 +375,11 @@ They went out into the damp. The cloud had thinned, and the green hill steamed. 
   *Child mode:* Guess how the distance changes when the gap doubles. Write your guess and your reason.
   - Note: Do not say who is right.
 - **e2s3 (14 min)**  
-  *Parent does:* Stand close, where each pair looks like two dots. Then step back one metre at a time until the pair looks like one. Write the last distance at which it still looked like two. Do each pair three times. If you cannot stand far enough, write 'more than' and the distance you reached.  
-  *Parent says:* At which distance did each pair merge? Is the distance in step with the gap?  
-  *Child mode:* Walk back from each pair until the dots merge. Write the last distance at which you saw two.
+  *Parent does:* Stand far from the chart, where the pair looks like one dot. Face the chart and walk slowly towards it, one metre at a time, until the pair first looks like two. Write that distance. Do each pair three times. If the pair still looks like one from the farthest spot you can reach, write 'less than' and that distance.  
+  *Parent says:* At which distance did each pair split in two? Is the distance in step with the gap?  
+  *Child mode:* Walk towards each pair until the dots split in two. Write the distance.
   - Ask: What happens to the farthest distance when the gap doubles? (good: It about doubles, since the eye is limited by an angle, which is the gap divided by the distance.)
-  - Note: A normal eye should manage about 3 metres for a 1 millimetre gap, about 7 metres for 2 millimetres and about 10 metres for 3 millimetres. Eyes and light differ, and glasses are worn as usual.
+  - Note: A normal eye should manage about 3 metres for a 1 millimetre gap, about 7 metres for 2 millimetres and about 10 metres for 3 millimetres. Eyes and light differ, and glasses are worn as usual. The pair can look like one at a distance and split in two just before it. Stop at the first distance where you see two.
 - **e2s4 (5 min)**  
   *Parent does:* Draw a graph with the gap across and the farthest distance up. Join your points. Say whether they lie close to a straight line through the starting corner.  
   *Parent says:* What does a straight line mean for the angle?  
@@ -472,7 +472,7 @@ They went out into the damp. The cloud had thinned, and the green hill steamed. 
 ## Worksheets
 ### The ladder of light and the size of the window (core) (core, 15 questions)
 1. (mcq) Which kind of light has the longest wavelength?  
-   Options: Gamma rays / Radio waves / Visible light  
+   Options: Gamma rays / Visible light / Radio waves  
    **Answer:** Radio waves. *Why:* Radio waves are the longest, then microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays.
 2. (truefalse) Our eyes can see every kind of light.  
    **Answer:** False. *Why:* False. Our eyes use only a small slice of the spectrum, between about 0.4 and 0.7 thousandths of a millimetre.
@@ -481,24 +481,24 @@ They went out into the damp. The cloud had thinned, and the green hill steamed. 
 4. (fill) Two dots look like one blur when the hole you look through is too ____.  
    **Answer:** ['small', 'narrow', 'tiny']. *Why:* A wave spreads out more the smaller the opening is, which blurs a point into a blob.
 5. (mcq) Mira looks at two dots through a pinhole and sees one blur. What will help her see two?  
-   Options: A smaller hole / A dimmer light / A wider hole  
+   Options: A wider hole / A dimmer light / A smaller hole  
    **Answer:** A wider hole. *Why:* A wider opening spreads the waves less. A smaller hole blurs more.
-6. (truefalse) A telescope with a mirror 10 times wider sees detail 10 times finer, using the same colour of light.  
-   **Answer:** True. *Why:* True. The finest detail goes with the wavelength divided by the width, so 10 times the width gives 10 times finer detail.
+6. (truefalse) A telescope that uses waves twice as long, with the same mirror, sees finer detail.  
+   **Answer:** False. *Why:* False. The finest detail goes with the wavelength divided by the width, so longer waves give coarser detail.
 7. (count) A mirror is 2 metres wide. A bigger mirror is 6 metres wide. How many times finer is its detail?  
    **Answer:** 3. *Why:* The finest detail goes with the width, and 6 ÷ 2 = 3 times.
-8. (write) Why must a radio dish be far wider than a mirror for light to see equally sharp detail?  
-   **Answer:** Radio waves are hundreds of thousands of times longer than light waves. The finest detail goes with the wavelength divided by the width. So a much longer wave needs a much wider opening.. *Why:* The rule is the same for all light.
-9. (mcq) Why can dishes 25 kilometres apart act as one wide telescope?  
-   Options: Their signals are timed and added together / They are joined by a wire / They point at the Sun  
-   **Answer:** Their signals are timed and added together. *Why:* A computer adds the signals with the tiny delays taken out. The result is as sharp as one dish as wide as the spread.
+8. (write) Why does a 1-metre radio dish give a blurrier picture than a 1-metre mirror telescope?  
+   **Answer:** Radio waves are far longer than light waves. Detail goes with the wavelength divided by the width, so the same width gives much coarser detail for radio.. *Why:* The rule is the same for all light.
+9. (mcq) The GMRT has thirty dishes spread over 25 kilometres. How sharp is the whole group?  
+   Options: As sharp as one dish 45 metres wide / As sharp as one dish 25 kilometres wide / As sharp as thirty dishes piled up  
+   **Answer:** As sharp as one dish 25 kilometres wide. *Why:* A computer adds the signals with exact delays, so the group is as sharp as one dish as wide as the spread.
 10. (order) Put these in order of wavelength, longest first.  
    **Answer:** ['Radio wave', 'Infrared', 'Visible light', 'X-ray']. *Why:* The spectrum runs from the longest waves to the shortest in this order.
 11. (sort) Sort each telescope by where it must be built.  
    **Answer:** a radio dish → On the ground; an X-ray telescope → In space; an ultraviolet telescope → In space; a dish for 21 centimetre waves → On the ground; a gamma-ray flash catcher on a mountain → On the ground. *Why:* The air lets radio and visible light through. It blocks X-rays and ultraviolet, so those telescopes go to space.
 12. (mcq) Why must an infrared telescope be kept very cold?  
-   Options: The cold makes the mirror bigger / Its own warmth would glow in infrared and drown out faint stars / Cold light travels faster  
-   **Answer:** Its own warmth would glow in infrared and drown out faint stars. *Why:* Everything warm gives out infrared. A warm telescope would swamp the faint light it is looking for.
+   Options: The cold makes the mirror bigger / Cold light travels faster / Its own heat would glow in infrared and drown out faint stars  
+   **Answer:** Its own heat would glow in infrared and drown out faint stars. *Why:* Everything warm gives out infrared. A warm telescope would swamp the faint light it is looking for.
 13. (perspective) Should a telescope be built on a mountain that local people hold sacred?  
    **Answer:** Answers vary. A strong answer names who decides, who gains and who loses, and says that the question is not only about science.. *Why:* Both views have real reasons, and the question is about who decides how a place is used.
 14. (draw) Draw a radio dish with waves coming in and one arrow to the antenna at the focus.  
@@ -511,7 +511,7 @@ They went out into the damp. The cloud had thinned, and the green hill steamed. 
 2. (fill) The finest detail a telescope can see goes with the wavelength divided by the ____ of its opening.  
    **Answer:** ['width', 'size', 'diameter']. *Why:* A wider opening spreads the wave less, so it sees finer detail.
 3. (mcq) A radio wave is 380,000 times longer than light. What does that mean for a dish as sharp as the eye?  
-   Options: It must be as wide as an eye / It must be hundreds of metres wide / It needs no width at all  
+   Options: It must be hundreds of metres wide / It must be as wide as an eye / It needs no width at all  
    **Answer:** It must be hundreds of metres wide. *Why:* The width must grow with the wavelength, and 380,000 times a few millimetres is about a kilometre.
 4. (sort) Sort each into 'Helps a telescope see finer detail' or 'Does not'.  
    **Answer:** a wider mirror → Helps; a longer wavelength → Does not help; joining dishes far apart → Helps; a colder mirror → Does not help; a shorter wavelength → Helps. *Why:* Finer detail needs a wider opening or a shorter wavelength. Cooling the mirror helps with infrared glow, not with detail.
@@ -521,10 +521,10 @@ They went out into the damp. The cloud had thinned, and the green hill steamed. 
 6. (write) Why is a wire mesh dish good for 21 centimetre waves but useless for light?  
    **Answer:** The holes of a mesh dish are much smaller than a 21 centimetre wave, so it acts as a solid mirror. Light waves are far smaller than the holes, so they pass straight through.. *Why:* A mesh works as a mirror only when its holes are much smaller than the wave.
 7. (mcq) The Crab Nebula looks different in five kinds of light. What should we conclude?  
-   Options: Each kind of light shows a different part of the same thing / Only the visible picture is true / The pictures are mistakes  
+   Options: Only the visible picture is true / Each kind of light shows a different part of the same thing / The pictures are mistakes  
    **Answer:** Each kind of light shows a different part of the same thing. *Why:* Each telescope sees a different part. None is the whole truth, and all together are a better view.
-8. (truefalse) Radio telescopes can work in the day, at night and in rain.  
-   **Answer:** True. *Why:* True. Radio waves pass through clouds and are not drowned by sunlight.
+8. (truefalse) The 21 centimetre signal of hydrogen can be seen by eye through a big enough telescope.  
+   **Answer:** False. *Why:* False. It is a radio wave, and no eye can see it. A radio telescope turns it into a map.
 9. (match) Match each to what it did.  
    **Answer:** Karl Jansky → found a radio hiss from the Milky Way; Jocelyn Bell → noticed the first pulsar; Ruby Payne-Scott → studied radio bursts from the Sun; Govind Swarup → led the building of Indian radio telescopes. *Why:* Each helped open the sky in radio waves. Some were not credited at the time.
 10. (perspective) Should Jocelyn Bell have shared the 1974 Nobel Prize for the pulsar?  
@@ -534,7 +534,7 @@ They went out into the damp. The cloud had thinned, and the green hill steamed. 
 12. (write) Why does an infrared telescope see baby stars that a visible-light telescope cannot?  
    **Answer:** The baby stars are inside clouds of dust. Dust blocks visible light but infrared passes through it.. *Why:* Different kinds of light are blocked by different things.
 13. (mcq) Why does a wide dish need a quiet place, away from mobile phones and TV towers?  
-   Options: They make the dish heavier / Their radio waves drown out the faint signals from space / They make the dish turn  
+   Options: Their radio waves drown out the faint signals from space / They make the dish heavier / They make the dish turn  
    **Answer:** Their radio waves drown out the faint signals from space. *Why:* A galaxy's signal is far weaker than a phone's. Even a small nearby sender can swamp it.
 14. (draw) Draw three dishes in a line, 25 kilometres apart, all pointing at one galaxy. Show a computer joining their signals.  
    **Answer:** Three dishes pointing at the same source with wires or arrows to a computer in the middle.. *Why:* Interferometry joins signals from separate dishes, so the group acts as one wide telescope.
@@ -551,9 +551,9 @@ They went out into the damp. The cloud had thinned, and the green hill steamed. 
    **Answer:** Different things give out different kinds of light, so each telescope picks out different parts of the same sky. Dust, hot gas, cold gas and stars each show best in a different kind.. *Why:* The sky has more going on than our eyes show.
 5. (perspective) Should India spend on a giant telescope in space or on small telescopes in many schools?  
    **Answer:** Answers vary. A strong answer weighs the cost, who benefits and how each helps the other.. *Why:* Both give real gains, and money has to be shared.
-6. (mcq) Two careful ways to measure how fast the universe stretches give different answers. What should scientists do?  
-   Options: Choose the one they like / Check both methods and keep the question open / Take the middle and stop  
-   **Answer:** Check both methods and keep the question open. *Why:* The two numbers differ by more than the errors allow, so something is wrong with a method or with the model. Taking the middle hides the puzzle.
+6. (mcq) A radio astronomer sees a signal that repeats every 1.3 seconds in one telescope only. What should she do first?  
+   Options: Delete it as noise / Announce a new discovery at once / Check whether another telescope sees it too  
+   **Answer:** Check whether another telescope sees it too. *Why:* A signal seen in one instrument could be a fault. A second telescope shows whether it comes from the sky.
 7. (truefalse) A pinhole camera gives a sharper picture the smaller the hole, however small it is.  
    **Answer:** False. *Why:* False. A hole that is too small makes light spread out by diffraction, which blurs the picture.
 8. (write) A telescope can be as wide as the Earth by joining dishes. What is still the limit?  
@@ -561,14 +561,14 @@ They went out into the damp. The cloud had thinned, and the green hill steamed. 
 9. (fill) Light that left a galaxy 9.3 billion years ago has travelled ____ billion light-years.  
    **Answer:** ['9.3']. *Why:* A light-year is a distance, and light that has travelled for 9.3 billion years has gone 9.3 billion light-years.
 10. (mcq) The Event Horizon Telescope used dishes on several continents. How wide was it?  
-   Options: As wide as one dish / As wide as the Moon / As wide as the Earth  
+   Options: As wide as the Earth / As wide as the Moon / As wide as one dish  
    **Answer:** As wide as the Earth. *Why:* The dishes were spread over the Earth, so the telescope acted as one as wide as the distance between them.
 11. (sort) Sort each into 'Needs a telescope in space' or 'Can work on the ground'.  
    **Answer:** ultraviolet from a star → Space; radio from a hydrogen cloud → Ground; X-rays from a black hole → Space; visible light on a clear mountain → Ground; infrared from a baby star, on a high dry peak → Ground. *Why:* The air blocks ultraviolet and X-rays. Radio and visible light pass, and infrared can be caught from very dry high places.
 12. (write) A mountain is sacred to local people and is also a good telescope site. Describe how the people deciding might act fairly.  
    **Answer:** They would listen to the local people, share what is gained, consider other sites, and let those who live there say yes or no.. *Why:* Fair decisions name who decides and who benefits.
 13. (mcq) A new telescope sees a blur where two sources are close. Which change gives finer detail with the same dish?  
-   Options: Use a shorter wavelength / Use a longer wavelength / Use a smaller dish  
+   Options: Use a longer wavelength / Use a shorter wavelength / Use a smaller dish  
    **Answer:** Use a shorter wavelength. *Why:* The finest detail is the wavelength divided by the width, so a shorter wavelength or a wider dish helps.
 14. (draw) Draw a pinhole, two dots and the blur on the far side, and say why a wider hole helps.  
    **Answer:** A card with a small hole, two dots on one side and a merged blur on the other, with an arrow for spreading waves.. *Why:* A small opening spreads the wave, merging close points.
@@ -582,28 +582,28 @@ They went out into the damp. The cloud had thinned, and the green hill steamed. 
 
 ## Quiz
 1. (mcq) A baby star is hidden inside a thick dust cloud. Which kind of light is best for seeing it?  
-   Options: Infrared / Visible light / Ultraviolet  
+   Options: Visible light / Infrared / Ultraviolet  
    **Answer:** Infrared. *Why:* Dust blocks visible light but infrared passes through it, so the baby star shows.
 2. (mcq) Which pair has the shorter wavelength first?  
-   Options: Radio wave, then X-ray / X-ray, then radio wave / Visible light, then radio wave  
+   Options: X-ray, then radio wave / Radio wave, then X-ray / Radio wave, then visible light  
    **Answer:** X-ray, then radio wave. *Why:* X-rays are about the size of an atom and radio waves are centimetres or more.
 3. (mcq) A telescope's mirror is made 10 times wider, with the same colour of light. What happens to the finest detail?  
    Options: It does not change / It is 10 times coarser / It is 10 times finer  
    **Answer:** It is 10 times finer. *Why:* The finest detail goes with the wavelength divided by the width, so more width gives finer detail.
 4. (mcq) Why must a radio dish be far wider than a mirror to see equally sharp detail?  
-   Options: Radio waves are far longer than light waves / Radio waves are faster / Radio waves are brighter  
+   Options: Radio waves are faster / Radio waves are far longer than light waves / Radio waves are brighter  
    **Answer:** Radio waves are far longer than light waves. *Why:* The finest detail depends on the wavelength divided by the width, so a much longer wave needs a much wider dish.
 5. (mcq) Dishes 25 kilometres apart act as one telescope. What makes this work?  
-   Options: They share one mirror / Their signals are timed and added together / They are all pointed at the Sun  
+   Options: They share one mirror / They are all pointed at the Sun / Their signals are timed and added together  
    **Answer:** Their signals are timed and added together. *Why:* A computer adds the signals with exact delays, so the dishes together are as sharp as one dish as wide as the spread.
 6. (mcq) Why must an X-ray telescope be in space?  
-   Options: X-rays need a dark room / X-rays are too slow / The air blocks X-rays  
+   Options: The air blocks X-rays / X-rays are too slow / X-rays need a dark room  
    **Answer:** The air blocks X-rays. *Why:* The air absorbs X-rays, so only a telescope above the air can catch them.
 7. (mcq) Why are infrared telescopes often put on high, dry mountains?  
-   Options: Water vapour in the air soaks up infrared / Mountains are warmer / Infrared is faster there  
+   Options: Mountains are warmer / Water vapour in the air soaks up infrared / Infrared is faster there  
    **Answer:** Water vapour in the air soaks up infrared. *Why:* Water vapour absorbs infrared, and a high dry site has little of it above.
 8. (mcq) A star's radio pulse repeats every 1.3 seconds, exactly. After all checks, what is the best explanation?  
-   Options: A signal from a ship / A spinning neutron star whose beam sweeps past / A mistake in the paper  
+   Options: A spinning neutron star whose beam sweeps past / A signal from a ship / A mistake in the paper  
    **Answer:** A spinning neutron star whose beam sweeps past. *Why:* The regularity is that of a spinning body. Jocelyn Bell's pulsar was such a star.
 9. (mcq) Why does the Crab Nebula look different in radio and in X-rays?  
    Options: The nebula changes colour each day / The pictures are faked / Each kind of light shows different material in it  
@@ -630,7 +630,7 @@ They went out into the damp. The cloud had thinned, and the green hill steamed. 
 - Look at a satellite television dish on a roof. Notice that it is a curved surface that points to one place in the sky, and that it is a small relative of a radio telescope.
 - Look at two headlights far down a straight road at night. Notice that they merge into one light and split into two as the vehicle comes closer.
 - Look at the front end of a TV remote through a phone camera. Notice the purple flicker that your eyes cannot see.
-- Hold a steel tumbler of hot water near a hand without touching it. Notice the warmth, which is infrared reaching your skin.
+- Hold the back of your hand near a wall that the afternoon Sun has warmed, without touching it. Notice the heat, which is infrared reaching your skin. Never look at the Sun.
 - Look at a pole or tower with many small dishes and aerials. Notice that the wide ones face the sky and the thin ones are for phones.
 
 ## Open questions
@@ -650,13 +650,13 @@ They went out into the damp. The cloud had thinned, and the green hill steamed. 
 
 ## Jokes
 - Why did the astronomer take a ladder to the radio telescope? *She wanted to reach the long waves.*
-- Why did the girl go to the observatory with a pinhole in her pocket? *She said she wanted to see the small print on the sky.*
+- What do you call a telescope made from a pinhole? *A very small window on a very big sky.*
 - What did the telescope maker say to the pinhole? *Nothing. She just widened her view.*
-- Why did the radio astronomer move her dish away from the town? *She said the mobile phones were too loud for the galaxies to get a word in.*
+- Why did the radio astronomer move her dish away from the town? *The mobile phones were drowning out the galaxies.*
 - How do you tell a pulsar from a clock? *A pulsar never needs winding, and it has not been late for a million years.*
-- Why did the infrared astronomer put on a thick coat before observing? *She wanted the telescope to feel cool, but the telescope kept warm with her.*
+- What did the infrared astronomer say about her cold telescope? *'It works best when it is the coolest thing in the room.'*
 - What did the student say about the long queue for the telescope? *'It is a wide window, but the line is still very narrow!'*
-- Why did the astronomer keep her sandwiches in the fridge, far from her X-ray telescope? *She said the fridge was cold enough for infrared and warm enough for lunch.*
+- Why did the astronomer bring a ruler to the radio telescope? *To measure the long waves, all 21 centimetres of them.*
 
 ## Connected maths
 - Light has a wavelength of 0.00055 millimetres. A hole is 0.5 millimetres wide. The smallest gap seen at 3 metres is 3,000 × 1.22 × 0.00055 ÷ 0.5 millimetres. What is it, and what is it for a 3 millimetre hole? **About 4.0 millimetres for the 0.5 millimetre hole, and about 0.7 millimetres for the 3 millimetre hole.**. 3,000 × 1.22 = 3,660. 3,660 × 0.00055 = 2.013. 2.013 ÷ 0.5 = 4.03. 2.013 ÷ 3 = 0.67. (queues `math.multiplication.multi-digit.L5`)
@@ -671,7 +671,7 @@ Follow the Light (sci.light.L5): Topic-level song
 ## Links
 
 ## Things to buy
-- [A fine pen and a ruler with millimetres](https://www.amazon.in/s?k=fine+tip+pen+0.3+mm) (tool): For the dot chart in the Wide Window Test and the Walking-Back Test. About ₹20 to ₹60. Used in e1, e2. Use a sharp pencil and a school ruler.
+- [A fine pen and a ruler with millimetres](https://www.amazon.in/s?k=fine+tip+pen+0.3+mm) (tool): For the dot chart in the Wide Window Test and the Distance Test. About ₹20 to ₹60. Used in e1, e2. Use a sharp pencil and a school ruler.
 - [Stiff card, pins and kitchen foil](https://www.amazon.in/s?k=aluminium+foil+kitchen+roll) (material): For the three holes in the Wide Window Test, and for the foil dish. About ₹30 to ₹60 in all. Used in e1, ch1. A cereal-box card and a sewing needle, and foil from a food packet.
 - [A tape measure of 3 metres and paper tape](https://www.amazon.in/s?k=measuring+tape+3+metre) (tool): To mark 3 metres from the chart, and the floor marks. About ₹30 to ₹100. Used in e1, e2, p1, ch1. A string marked every 10 centimetres from a school ruler.
 - [Printing for the game cards](https://www.amazon.in/s?k=printer+paper+a4) (printing): One copy of the 28 rung cards. About ₹10 to ₹20 per page at a print shop. Used in g1. Cut 28 pieces of paper and write the cards by hand.

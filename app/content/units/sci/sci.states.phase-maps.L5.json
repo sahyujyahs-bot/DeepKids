@@ -509,9 +509,9 @@
  "roots": {
   "context": "You have drawn a map of water and watched cold water bubble. Now we ask what a map of states tells us about things, ourselves and the world.",
   "deep_truth": {
-   "truth": "In the Cold Boil Test, cold water bubbled when you pulled the plunger, though no heat was added. In this lesson's numbers, water boils at 100 in Chennai, at 88 in Leh and at about 70 on Everest. So water has not one boiling point but a whole line of them, one for each pressure. The number 100 belongs to water and the air of the seashore together.",
+   "truth": "In the Cold Boil Test, cold water should bubble when you pull the plunger, though no heat is added. In this lesson's numbers, water boils at 100 in Chennai, at 88 in Leh and at about 70 on Everest. So water has not one boiling point but a whole line of them, one for each pressure. The number 100 belongs to water and the air of the seashore together.",
    "habit": "We say 'the boiling point of water' as if it were a fixed fact about water, like its colour. That hides the other half of the pair, which is the air around it. The words melting point and freezing point hide it too.",
-   "evidence": "In the Cold Boil Test, water at room temperature gave bubbles when the pressure on it was lowered. Some of the bubbles may have been air. If your bubbles were different, write down what you saw and count them."
+   "evidence": "In the Cold Boil Test, water at room temperature should give bubbles when the pressure on it is lowered. Some of the bubbles may be air. If your bubbles were different, write down what you saw and count them."
   },
   "three": {
    "who_am_i": "Your own body is a spot on the map. The water in you stays liquid only because you live at a certain pressure and heat. About 19 kilometres up, the water in your mouth would begin to boil. So you are not apart from the air and the heat around you. You are what water and air make together at this spot.",
@@ -600,45 +600,17 @@
   ]
  },
  "playtest": {
-  "note": "The map numbers were checked against standard steam tables and a standard model of the atmosphere. No home test has been run by a family yet. The Cold Boil Test uses a needle-free syringe with the plunger pulled, which can snap back, so it is to be done over a sink or tray. Do not use hot water at any step, and do not seal a syringe and push on the plunger hard enough for the seal to fly out. Dry ice, hot springs and pressure cookers are described and never to be tried by a child.",
+  "note": "The map numbers were checked against standard steam tables and a standard model of the atmosphere. No home test has been run by a family yet. The Cold Boil Test uses a needle-free syringe with the plunger pulled, which can snap back, so it is to be done over a sink or tray. Do not use hot water at any step, and do not seal a syringe and push on the plunger hard enough for the seal to fly out. Dry ice, hot springs and pressure cookers are described and never to be tried by a child. Review and fact check 11 Dec 2026: answer keys rechecked by hand and by program, quiz positions respread by hand, numbers recomputed; claims that could not be confirmed were softened or removed.",
   "main_investigation": "The Cold Boil Test: a 20-millilitre needle-free syringe holds about 5 millilitres of cold tap water, with the air pushed out and the tip sealed by a fingertip or soft clay. Pull the plunger out to the end as fast as you can, over a sink. Bubbles should appear along the wall and rise, and the water may look as if it fizzes. Repeat with fridge-cold water, and with water that has stood open in a glass for a day. Count or compare the bubbles in each. At room temperature, some bubbles will be air that was dissolved in the water, and with a good seal and a little air, some may be vapour. The test cannot tell these two apart by eye, and the lesson asks the child what more could be tested. If no bubbles form, the seal is probably leaking or the plunger is moving too slowly. Backup: use soft clay on the tip and pull again.",
   "verify": [
-   "Vapour pressure of water at 20, 40, 60, 80 and 100 degrees: about 2.3, 7.4, 19.9, 47.4 and 101.3 kilopascals.",
-   "Boiling points at Bengaluru (about 97), Ooty (about 93), Leh (about 88) and the top of Everest (about 70), from heights of about 920, 2,240, 3,500 and 8,849 metres.",
-   "Boiling points under pressure: about 120 at 200 kilopascals, about 198 at 1,500, about 264 at 5,000, about 311 at 10,000 and 374 at about 22,000.",
-   "The triple point of water: 0.01 degrees Celsius and 611.657 pascals, and the reason for the 0.01.",
-   "That the kelvin was defined by the triple point from 1954 until 2019.",
-   "Melting point of ice under pressure: about minus 0.75 at 100 atmospheres, about minus 9 at 1,000 and about minus 22 at about 2,000.",
-   "Ice takes about 9 per cent more room than water.",
-   "Ice's own vapour push at minus 18 degrees, about 0.12 kilopascals.",
-   "Carbon dioxide's triple point of minus 56.6 degrees and 5.1 atmospheres, sublimation at minus 78.5 degrees and its critical point near 31 degrees and 73 atmospheres.",
-   "The air pressure of Mars, about 0.6 kilopascals on average, and its range.",
-   "That India's Mars Orbiter Mission was launched in 2013 and reached orbit in September 2014, and that it studied the planet's thin outer air.",
-   "Water's critical point of 374 degrees and about 22,000 kilopascals.",
-   "Venus's surface pressure of about 92 times that of the Earth.",
-   "Nain Singh Rawat's use of a boiling-point thermometer to find the height of Lhasa, and his home in the Johar valley of Uttarakhand.",
-   "Cagniard de la Tour's 1822 test, Mendeleev's 1860 note and Andrews's 1869 work.",
-   "James Thomson in 1849 and William Thomson in 1850 on the lowering of the melting point of ice.",
-   "Gibbs's papers of 1875 to 1878, Maxwell's plaster model of 1874 and the translations by Ostwald in 1892 and Le Chatelier in 1899.",
-   "Where the plaster model of Gibbs's water surface is kept (said to be at Cambridge).",
-   "The Papin digester of 1679.",
-   "Robert Boyle and Robert Hooke seeing warm water bubble in a pumped-out vessel, about 1660.",
-   "Diamond is the steady form of carbon above about 45,000 atmospheres, in rock about 150 kilometres down, and graphite is the steady form at the surface.",
-   "India as the only known source of diamonds until the 1720s, the Kohinoor's traditional origin in a Golconda mine, Surat's share of cutting and polishing, and Panna's mine.",
-   "Tracy Hall at General Electric in 1954 making the first diamonds in a press.",
-   "Helium: liquid near minus 269, solid only above about 25 atmospheres, superfluid below about minus 271, and Kamerlingh Onnes in 1908.",
-   "The Armstrong limit of about 6.3 kilopascals, reached about 19 kilometres up.",
-   "Microbes growing at about 122 degrees, the researchers named, and the tardigrade test of 2007.",
-   "Hospital steam sterilisers at about 121 degrees, with about twice the air's pressure, for 15 to 20 minutes.",
-   "Vacuum pans in sugar mills boiling at about 60 to 70 degrees.",
-   "Power station units of 660 megawatts or more running above the critical point, and the Sipat station in Chhattisgarh.",
-   "The black smokers found in 1979 by the submersible Alvin at about 2,500 metres on the East Pacific Rise.",
-   "Lake Vostok drilled in 2012 at about 3,770 metres.",
-   "National Physical Laboratory in New Delhi and its triple-point cells.",
-   "Alfred McEwen's team on the Mars streaks, Lujendra Ojha's part, and the 2017 dry-flow study.",
-   "The Widom line claims of 2010 and the groups named.",
-   "The wording of the Chandogya Upanishad 6.1.4, the Tao Te Ching chapter 78 and the Dhammapada 277, against a good translation, and the account of Aristotle's four elements and of the Chinese five phases.",
-   "The Andean chuno process and the peoples who made it."
+   "Home trial of the Cold Boil Test and the Drying Cloth: bubbles seen, and gram losses, depend on the syringe seal and the freezer.",
+   "Mars pressure range (under 0.1 on the highest volcano to about 1.2 in the deepest basin).",
+   "Whether the plaster cast of Maxwell's model is shown at Yale and where other casts are kept; Maxwell's date for the model.",
+   "Largest drawn-from-memory dates: Cagniard de la Tour 1822, Mendeleev 1860, Andrews 1869, James and William Thomson 1849 and 1850, Papin 1679.",
+   "The Kohinoor origin, Surat's share of diamond cutting, and Panna's mine.",
+   "Microbe records of about 122 degrees, and the 2007 tardigrade test.",
+   "Wording of Chandogya Upanishad 6.1.4, Tao Te Ching 78 and Dhammapada 277, and the accounts of Aristotle's elements and the five phases.",
+   "National Physical Laboratory triple-point cells, and Lake Vostok drilling in 2012."
   ],
   "flashcard_words": [
    "phase",
@@ -2012,7 +1984,7 @@
    "items": [
     {
      "t": "mcq",
-     "p": "At 30 degrees Celsius, water's own push is about 4.2 kilopascals. The push on a little water falls to 3 kilopascals. What happens?",
+     "p": "At 30 degrees Celsius, water's own push is about 4.2 kilopascals. The push on the water falls to 3. What happens?",
      "opts": [
       "Nothing, because 30 degrees is far below 100",
       "It freezes, because the pressure is low",
@@ -2141,7 +2113,7 @@
     },
     {
      "t": "draw",
-     "p": "Draw a graph with temperature across and boiling pressure up. Points: 20 degrees at 2.3, 60 at 19.9, 100 at 101.3 and 120 at 198.5 kilopascals.",
+     "p": "Graph boiling pressure against temperature. Points: 20 degrees at 2.3, 60 at 19.9, 100 at 101.3 and 120 at 198.5 kilopascals.",
      "a": "A curve that starts low and flat and bends upward, rising faster and faster to the right.",
      "why": "Water's own push grows quickly as it warms, so each 20 degrees adds more than the last.",
      "outcome": 2
@@ -2235,7 +2207,7 @@
     },
     {
      "t": "fill",
-     "p": "Water boils about 1 degree lower for each 300 metres. For Leh at 3,500 metres, the rule gives about ____ degrees Celsius, to the nearest whole number.",
+     "p": "Water boils about 1 degree lower for each 300 metres. At Leh, 3,500 metres up, it boils at about ____ degrees Celsius.",
      "a": [
       "88"
      ],
@@ -2244,7 +2216,7 @@
     },
     {
      "t": "mcq",
-     "p": "Water at 5 degrees Celsius sits under a push of 0.5 kilopascals. Water's own push at 5 degrees is about 0.87. What is the water?",
+     "p": "Water at 5 degrees Celsius has 0.5 kilopascals pushing on it. Its own push is about 0.87. What is the water?",
      "opts": [
       "Liquid, because 5 degrees is cold",
       "Ice, because the pressure is low",
@@ -2265,7 +2237,7 @@
     },
     {
      "t": "odd",
-     "p": "Which does not lead water to boil? Heating the pot, pulling a syringe plunger, taking the pot up a mountain, squeezing the water harder.",
+     "p": "Which does not lead water to boil? Heating it, pulling a syringe plunger, going up a mountain, or squeezing it harder.",
      "a": "Squeezing the water harder, because more pressure raises the boiling point",
      "why": "The first three move the water right or down on the map towards boiling. More pressure moves it up, away from boiling.",
      "outcome": 2
@@ -2343,7 +2315,7 @@
     },
     {
      "t": "write",
-     "p": "Why do some scientists say there is no sharp line between liquid and gas past the critical point, while others say there is a faint one?",
+     "p": "Why do some scientists see no line between liquid and gas past the critical point, and others a faint one?",
      "lines": 3,
      "a": "Past the critical point there is no sudden jump, so some say the change is smooth. Others find a narrow band where properties change fastest and call it the Widom line. The answer depends on what you choose to measure.",
      "why": "Scientists still argue about this, and both views have evidence.",

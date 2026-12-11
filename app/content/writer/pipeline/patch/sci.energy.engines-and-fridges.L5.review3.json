@@ -1,0 +1,70 @@
+{
+ "unit": "sci.energy.engines-and-fridges.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.p",
+   "value": "Draw an engine's loop with volume across and pressure up. Mark the push out and the push back, and shade the work."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.p",
+   "value": "A cold place is at 300 kelvin. Which gives more work: 100 joules of heat held at 600 kelvin, or 100 joules held at 330?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.p",
+   "value": "A heat pump gives 3 units of heat for each unit of electricity. Why is no rule broken?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.p",
+   "value": "Draw the loop of an engine that pushes out at 300 kilopascals and back at 100. Draw it again with the push back at 200. Which gives more work?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.p",
+   "value": "On a day of 38 degrees Celsius, one air conditioner holds a room at 22 and another at 26. Which needs less electricity for the same heat moved?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.p",
+   "value": "Rani works out a best share of 1 − 27 ÷ 127, or 79 per cent, for a hot side of 127 and a cold side of 27 degrees Celsius. What is wrong?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1.p",
+   "value": "A hot side of 900 kelvin and a cold side of 300 give a best share of ____ per cent, to the nearest whole number."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.p",
+   "value": "A friend says: 'I will make the cold side as hot as the hot side, so I keep all the heat.' What happens?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6.p",
+   "value": "A combined-cycle station gets about 38 per cent from one engine and about 20 more from a second. Why can the second run at all?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.p",
+   "value": "Draw a fridge's loop on a pressure and volume graph. Say which way round it goes and what the area means."
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.p",
+   "value": "An engine's loop is drawn twice as tall, with the same width. What does that mean for the work of each turn?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.p",
+   "value": "A gas pushes a piston out at 200 kilopascals over 0.4 litre. It is pushed back at 80 kilopascals over the same 0.4 litre. What is the net work?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.p",
+   "value": "A fridge box at 5 degrees Celsius in a 33 degree kitchen has a best score of about 10. In a hotter kitchen the best score is"
+  }
+ ]
+}

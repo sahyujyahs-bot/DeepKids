@@ -1,0 +1,35 @@
+{
+ "unit": "sci.energy.stored-energy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.p",
+   "value": "Draw a pendulum with a pencil below its pivot. Mark the release height and where the bob reaches on the far side."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.p",
+   "value": "A 4-kilogram pot is on a shelf 1.5 metres above a table. The table is 0.5 metre above the floor. Counted from the floor, the pot stores ____ joules."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.p",
+   "value": "You pull a book 1 metre straight, then 2 metres along a wiggly path, with the same pull. Which costs more? Can any be got back?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.p",
+   "value": "1 kilogram of sugar holds about 17 million joules. A kilogram lifted 100 metres holds 1,000. How many times bigger is the sugar's store?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.p",
+   "value": "Draw the landscape for sugar and oxygen: their valley, a hill, and a lower valley of carbon dioxide and water. Mark the trigger."
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.p",
+   "value": "Two children count the energy of one stone on a roof. One gets 100 joules, the other 30. Both are right. How?"
+  }
+ ]
+}

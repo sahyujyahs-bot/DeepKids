@@ -1,0 +1,25 @@
+{
+ "unit": "sci.states.gas-laws.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "No single particle has a pressure. The same goes for temperature. One particle has a speed and an energy, and that is all. Temperature is a measure of the average energy of many. With a very big crowd, the average is steady. With a handful of particles, the push on a wall jumps about from moment to moment, and a thermometer would never settle. Experiments with a few atoms held in laser traps now explore exactly this. Where is the line? Nobody can yet say for sure, and the answer may depend on what you want the word to do."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "At 10 millilitres the sealed syringe sits on the scale and the scale should read about zero. The air inside is still pushing on the plunger with about 18 newtons, the weight of nearly two kilograms. The air outside pushes back with the same 18 newtons. The scale showed only the difference between two pushes. So a scale, a tyre gauge and your own skin report a difference, and never a push alone."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We say 'the pressure is 200' as if the number were the push itself. A flat tyre reads zero on its gauge, and is full of air at one atmosphere. The test should show that what any gauge reads is the difference between two pushes."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In Squeeze and Scale, the reading at 10 millilitres should be about zero. At 5 millilitres it should be about 1.8 kilograms, which is the extra push over the outside air that doubling the pressure needs. If your numbers differ, write them down as they are."
+  }
+ ]
+}

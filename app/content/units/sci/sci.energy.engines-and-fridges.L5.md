@@ -47,7 +47,7 @@
 - **Molecular motor**: A tiny machine inside a living cell, made of a protein, that moves things along a track. *e.g.* Kinesin walks along tracks in a nerve cell carrying loads.
 - **Energy**: What makes things move, change or heat up. Science has no final definition of it, only ways of measuring it and rules about how it changes form. *e.g.* A hot gas holds energy that a piston can turn into movement.
 - **Quantum**: The word for the very small pieces and rules of the tiny world of atoms, where things behave differently from everyday objects. *e.g.* A single atom held in a trap is studied with quantum rules.
-- **Electromagnetic wave**: A wave of electric and magnetic pushes that travels through space. Light, radio waves and heat radiation are all kinds. *e.g.* The Sun's warmth reaches Earth by electromagnetic waves.
+- **Electromagnetic wave**: A wave of electric and magnetic pushes that travels through space. Light, radio waves and heat radiation are all kinds. *e.g.* The Sun's heat reaches Earth by electromagnetic waves.
 - **Evaporation**: Water turning into vapour at its surface, without boiling. *e.g.* A wet cloth on a line dries as its water evaporates into the air.
 - **Mass**: How much matter something holds. We measure it in kilograms. *e.g.* A coin has a mass of about 5 grams.
 - **Molecule**: A tiny group of atoms joined together. *e.g.* A water molecule is one oxygen atom joined to two hydrogen atoms.
@@ -65,7 +65,7 @@ A gas in a cylinder pushes a piston out. Say it pushes with 300 kilopascals whil
 ### The return stroke is the catch: a gas that stays hot pushes back as hard as it pushed out, so the engine must cool it first · *defined*
 **Definition:** An engine does net work only if the gas pushes harder on the way out than the piston must push on the way back. That needs the gas to be cooler on the return, so the engine must give heat to a cold place.
 
-In the last card, the gas pushed out at 300 kilopascals and was pushed back at 100. Why was it lower on the way back? Because the gas was cooled. A gas in a fixed room pushes in proportion to its kelvin temperature, as the lesson on gases showed. Cool a gas from 900 kelvin to 300 and its push falls to a third. If the gas stayed hot, the return would need 300 kilopascals, the same as the push out. Then the work in would equal the work out, and the net work would be nothing. So an engine needs two places. A hot place makes the gas push hard. A cold place makes the return cheap. The heat that goes to the cold place is the heat the engine cannot turn into work.
+Take a gas that pushes out at 300 kilopascals and is pushed back at 100. Why was it lower on the way back? Because the gas was cooled. A gas in a fixed room pushes in proportion to its kelvin temperature, as the lesson on gases showed. Cool a gas from 900 kelvin to 300 and its push falls to a third. If the gas stayed hot, the return would need 300 kilopascals, the same as the push out. Then the work in would equal the work out, and the net work would be nothing. So an engine needs two places. A hot place makes the gas push hard. A cold place makes the return cheap. The heat that goes to the cold place is the heat the engine cannot turn into work.
 - e.g. A steam engine's cold place is a chamber where the used steam is cooled to water. Watt's separate cold chamber of 1765 made his engines use far less coal.
 - e.g. A car engine's cold place is the air that cools its radiator and its exhaust.
 - e.g. Many power stations on the coast take in sea water as their cold place and send the warmed water back.
@@ -90,7 +90,7 @@ A piston that moves out is a heap of particles all moving the same way. That is 
 ### A real engine falls below the best share for three reasons: heat leaks, parts rub, and heat takes time to flow · *defined*
 **Definition:** Real engines lose part of their heat through their walls, lose part of their work to rubbing, and cannot keep every part of the gas at one temperature while running at speed. So each real engine stays below the limit for its two temperatures.
 
-The best engine in the last cards was perfect. Heat entered it with no gap in temperature, and left it the same way. But heat only flows across a gap in temperature. For heat to flow into the gas at a useful rate, the gas must be a little colder than the hot side. For heat to flow out, the gas must be a little hotter than the cold side. These gaps waste part of the fall. In a car engine, about a third of the fuel's energy leaves with the cooling water, about a third with the hot exhaust and about a quarter or less moves the car. Some is lost to rubbing in the bearings and pistons. A perfect engine would have to run with no gaps, which means running infinitely slowly.
+Think of the perfect engine. Heat entered it with no gap in temperature, and left it the same way. But heat only flows across a gap in temperature. For heat to flow into the gas at a useful rate, the gas must be a little colder than the hot side. For heat to flow out, the gas must be a little hotter than the cold side. These gaps waste part of the fall. In a car engine, about a third of the fuel's energy leaves with the cooling water, about a third with the hot exhaust and about a quarter or less moves the car. Some is lost to rubbing in the bearings and pistons. A perfect engine would have to run with no gaps, which means running infinitely slowly.
 - e.g. The hot cylinder wall of a petrol engine gives heat to the cooling water all the time, as the radiator shows.
 - e.g. Oil in an engine cuts the rubbing, but never to nothing.
 - e.g. A thick coat on a steam pipe cuts the heat leaking from it, which is why old steam pipes are wrapped.
@@ -101,7 +101,7 @@ A perfect engine would run so slowly that it did no work in any time. Real engin
 - e.g. A car engine is most thrifty at a moderate speed and most powerful at a higher one. A driver can use a gear to keep the engine in the thrifty range.
 - e.g. A cyclist uses gears for the same reason, so that the legs work at the pace where the muscles do best.
 - e.g. A heart beats faster in a hurry and spends more fuel for each beat of work.
-- **Igor Novikov, in the Soviet Union, and Pierre Chambadal, in France, both in 1957:** Each worked out the share at greatest power for a nuclear power station, one on his own in Moscow and the other in Paris. Their papers were not widely read outside their own countries.
+- **Igor Novikov, in the Soviet Union, and Pierre Chambadal, in France, both in 1957:** Each worked out the share at greatest power for a nuclear power station, one in the Soviet Union and the other in France. Their papers were not widely read outside their own countries.
 - **Frank Curzon and Biray Ahlborn, in Canada, in 1975:** They found the same result again and compared it with real power stations. The model fitted closely, and the result is now often called the Curzon-Ahlborn share. Some physicists think it is a fair guide, and others think it fits only certain machines.
 ### A ladder of engines from the first steam pump to a power station that stacks two engines: each uses a bigger share of its heat · *defined*
 **Definition:** The share of fuel heat that each engine turns into work has risen in steps over about three hundred years, and every engine stays below the limit for its own two temperatures.
@@ -162,8 +162,8 @@ An electric heater turns each unit of electricity into one unit of heat. A heat 
 
 Take an outside temperature of 38 degrees Celsius. A room cooled to 24 degrees, which is 297 kelvin, has a gap of 14. The best score is 297 divided by 14, which is about 21. A room cooled to 26 degrees, which is 299 kelvin, has a gap of 12, and the best score is about 25. That is a rise of about 17 per cent for two degrees. In real machines, each degree warmer on the dial saves about 6 per cent of the electricity. India's Bureau of Energy Efficiency labels air conditioners with stars, using a number called the seasonal efficiency ratio. In 2020, India's Ministry of Power advised a default setting of 24 degrees. A ceiling fan on top lets people feel cooler at a higher dial setting.
 - e.g. A room kept at 22 degrees on a day of 38 has a gap of 16 and a best score of 295 over 16, about 18.
-- e.g. The Class 4 lesson on engines and fridges shows that an air conditioner must heat the street, and this card shows how much electricity that takes.
-- e.g. The lesson on engines and fridges at the earlier level shows that an air conditioner must heat the street, and this card shows how much electricity it takes.
+- e.g. An air conditioner's outdoor unit blows out warm air, which is the heat from the room plus the work the electricity did.
+- e.g. An open door or window lets heat flow back in, so the machine must move it again and the electricity bill rises.
 - **India's Bureau of Energy Efficiency:** The bureau runs the star label that compares appliances on a scale of 1 to 5. It aims to cut the electricity used by cooling, which is among the fastest growing uses of power in India.
 ### Fridges with no moving parts: a small flame, a current through two metals, and a fridge Einstein co-invented · *defined*
 **Definition:** A fridge needs a way to take in work and move heat. The moving compressor is one way. Others use a small heat source, or an electric current, to do the same job.
@@ -213,9 +213,9 @@ In 2016, a team at the University of Mainz in Germany used a single calcium ion,
 ## Roots
 You have built an engine that runs on a gap, and counted what it keeps and what it must give away. Now we ask what an engine that must hurry and must give away says about ourselves and the world.
 
-**Deep truth.** In the Ice-Water Engine, leaving the bottle in the ice for five minutes gave a bigger lift than leaving it for one minute. But the one-minute rounds gave more lift each minute. So an engine that waits until everything has settled does the most in each round and the least in each hour. To get work quickly, an engine must waste some of its heat. Carnot's best share belongs to an engine that never hurries.  
-*Habit it breaks:* We speak of 'the efficiency of an engine' as one fixed number, like its weight. The test shows that the number changes with how fast the engine is run.  
-*Evidence:* In the Ice-Water Engine, a short wait gave a smaller lift in each round but more lift in each minute. If your numbers differ, write them down as they are.
+**Deep truth.** In the Ice-Water Engine, leaving the bottle in the ice for five minutes should give a bigger lift than leaving it for one minute. But the one-minute rounds should give more lift each minute. So an engine that waits until everything has settled does the most in each round and the least in each hour. To get work quickly, an engine must waste some of its heat. Carnot's best share belongs to an engine that never hurries.  
+*Habit it breaks:* We speak of 'the efficiency of an engine' as one fixed number, like its weight. The test should show that the number changes with how fast the engine is run.  
+*Evidence:* In the Ice-Water Engine, a short wait should give a smaller lift in each round but more lift in each minute. If your numbers differ, write them down as they are.
 
 - *who am i:* Your body gives off about 100 watts of heat all day, like a bright lamp. It is not a heat engine, but it trades speed for thrift all the same. A long walk can go on for hours, and a sprint cannot. You live by choosing a pace.
 - *what is life:* A tortoise and a sparrow keep different paces, and each pace has a different bill. Fast living costs more fuel each day. Slow living costs more time. No living being gets both for free.
@@ -327,7 +327,7 @@ They stayed at the rail until the ferry bumped the pier. Anagha counted her seed
 - **question:** A bottle with a balloon on its neck is cooled in ice water and then warms up in the room. Can the warming air lift a coin? Does leaving the bottle in the ice for longer give a bigger lift in each round? Does it give a bigger lift in each minute?
 - **predict:** Before you start, guess how the lift changes when the bottle spends 1, 3 and 5 minutes in the ice water. Will 5 minutes give 5 times the lift of 1 minute? Say why you think so.
 - **fair test:** The bottle, the balloon, the card, the coin, the ice water and the 2-minute warming time stay the same. Only the time in the ice water changes, to 1, 3 and 5 minutes. Let the bottle sit on the table for 3 minutes between rounds, and repeat each round twice, because one try can be a fluke.
-- **safety:** Use only ice water, room-temperature water and the warmth of your hands. Use no hot water. Never put the cap on the bottle and warm it, because the balloon must stay as the only lid. The bottle floats, so hold it down with a plate or a second person. Keep the coin away from children under 5.
+- **safety:** Use only ice water, room-temperature water and the heat of your hands. Use no hot water. Never put the cap on the bottle and warm it, because the balloon must stay as the only lid. The bottle floats, so hold it down with a plate or a second person. Keep the coin away from children under 5.
 - **record:** Fill in the table. Work out the whole round as the time in the ice plus 2 minutes of warming, and the lift for each minute as the middle lift divided by the whole round.
 - **results table:** Time in ice water (minutes) | Lift, try 1 (millimetres) | Lift, try 2 (millimetres) | Middle lift (millimetres) | Time for the whole round (minutes) | Lift for each minute (millimetres)
 - **s1 (8 min)**  
@@ -368,7 +368,7 @@ They stayed at the rail until the ferry bumped the pier. Anagha counted her seed
 - **question:** The Ice-Water Engine runs on a gap between the cold bath and the warm room. If the cold bath is only a little colder than the room, does the engine lift less? What if there is no gap at all?
 - **predict:** Before you start, guess which of three baths will lift the most: room-temperature water, fridge-cold water, or ice water. Which will lift nothing? Say why you think so.
 - **fair test:** The bottle, the balloon, the card and the coin stay the same, and every round is 3 minutes in the bath and 2 minutes of warming. Only the bath changes. Try each bath twice, because one try can be a fluke.
-- **safety:** Use only room-temperature water, fridge-cold water, ice water and the warmth of your hands. Use no hot water. Never put the cap on the bottle. The bottle floats, so hold it down.
+- **safety:** Use only room-temperature water, fridge-cold water, ice water and the heat of your hands. Use no hot water. Never put the cap on the bottle. The bottle floats, so hold it down.
 - **record:** Fill in the table. Write which bath lifted the most, and whether the room-temperature bath lifted anything. Work out each lift as a share of the ice-water lift.
 - **results table:** Bath | Lift, try 1 (millimetres) | Lift, try 2 (millimetres) | Middle lift (millimetres)
 - **e2s1 (5 min)**  
@@ -445,9 +445,9 @@ They stayed at the rail until the ferry bumped the pier. Anagha counted her seed
   *Child mode:* Run rounds of 2 and 4 minutes in the ice water. Write the lifts.
   - Ask: Does a 2-minute round lift more than a 1-minute round? (good: Yes, but not twice as much, because the air cools fast at first.; A bit more.)
 - **p1s2 (25 min)**  
-  *Parent does:* On day 2, run rounds of 1 and 6 minutes. Write the lifts. If the room is warmer or cooler than on day 1, write that down, because the room's warmth changes the gap.  
+  *Parent does:* On day 2, run rounds of 1 and 6 minutes. Write the lifts. If the room is warmer or cooler than on day 1, write that down, because the room's temperature changes the gap.  
   *Parent says:* A very long round gives only a little more than a 5-minute round. Why?  
-  *Child mode:* Run rounds of 1 and 6 minutes. Write the lifts and the room's warmth.
+  *Child mode:* Run rounds of 1 and 6 minutes. Write the lifts and the room's temperature.
   - Ask: Why does a 6-minute round give little more than a 4-minute one? (good: The air has already nearly reached the ice water's temperature, so more time cools it very little more.; The gap is used up.)
   - Wait: Do day 2 on another day
 - **p1s3 (20 min)**  
@@ -455,16 +455,16 @@ They stayed at the rail until the ferry bumped the pier. Anagha counted her seed
   *Parent says:* The lift for each round keeps growing. The lift for each minute reaches a peak and falls. Which would you choose, and why?  
   *Child mode:* Draw both graphs. Say which round time lifts most in an hour.
   - Ask: Which round time lifts the most in an hour? (good: A short one, about 1 or 2 minutes of ice, since the lift for each minute is biggest there.; The quick round, because waiting for the last bit of cooling costs too much time.)
-  - Note: A time constant of 1 minute predicts the lift for each minute as 0.21, 0.20, 0.19, 0.17, 0.14 and 0.12 of the full lift for rounds of 1 to 6 minutes. Your numbers will be noisier. The shape, falling after a short round, should still show.
+  - Note: A time constant of 1 minute predicts the lift for each minute as 0.21, 0.22, 0.19, 0.16, 0.14 and 0.12 of the full lift for rounds of 1 to 6 minutes. Your numbers will be noisier. The shape, falling after a short round, should still show.
   - Think: Is the best round the one that uses the gap fully, or the one that is quick?
 
 ## Challenges
 ### ch1 · Lift the Most With One Dip: improve the ice-water engine (30 min)
 - **problem:** Make one 3-minute dip in ice water lift as large a weight as possible, as high as possible, with the cap off and no heat except the room and your hands.
 - **your turn:** Choose a different thing to lift, such as a small cork or a stack of coins. Redesign the engine for it. What did you change, and which change helped most?
-- **constraints:** The only cold is ice water, the only warm is the room or your hands.; The bottle must never be sealed with a cap. The balloon or a syringe is the only lid.; Lift a coin or coins on a light card, and measure the lift in millimetres.; Change one thing at a time and record each change.
+- **constraints:** The only cold is ice water, the only warm is the room or your hands.; The bottle must never be sealed with a cap. The balloon or a syringe is the only lid.; Lift a coin or coins on a light card, and measure the lift in millimetres.; Change one thing at a time and record each change. Keep coins and small parts away from children under 5.
 - **general:** Use a bigger bottle, because it holds more air, so cooling changes its volume by more.; Use a thin, soft, pre-stretched balloon, so that little of the push goes into stretching it.; Use a lighter card and put the coins in the middle, so that the card rises level.
-- **creative:** Use a plain syringe as a piston, laid flat, so it rubs less than a balloon and lifts a card on its plunger.; Join two bottles with a tube, one in ice and one in the room, so that the gap runs the engine all the time.; Wrap the bottle in a damp cloth in the room to let the water cool it, then dip it in ice water.
+- **creative:** Use a plain syringe as a piston, laid flat, so it rubs less than a balloon and lifts a card on its plunger.; Join two bottles with a tube, one in ice and one in the room, so that the gap runs the engine all the time. Put the balloon on one of the bottles, so the pair is never sealed.; Wrap the bottle in a damp cloth in the room to let the water cool it, then dip it in ice water.
 - **ch1s1 (8 min)**  
   *Parent does:* Do a base run: your usual bottle, one coin, a 3-minute dip, and a 2-minute warm-up. Write the lift. This is the number to beat.  
   *Parent says:* What could you change so that the same dip lifts more? What do you think each change will do?  
@@ -505,7 +505,7 @@ They stayed at the rail until the ferry bumped the pier. Anagha counted her seed
    **Answer:** A gas that stays hot pushes back as hard as it pushed out, so there would be no net work. Cooling lowers its push, so the return costs less than the push out gave.. *Why:* The net work is the push out minus the push back, so the push back must be smaller.
 8. (write) A friend says, 'A perfect engine would be the best one to buy.' What is wrong with that?  
    **Answer:** A perfect engine would run infinitely slowly, so it would give no power in any time. Real engines must run at a pace, which wastes some of the heat.. *Why:* The best share belongs to an engine that never hurries, and that gives no work in an hour.
-9. (draw) Draw an engine's loop on a graph with volume across and pressure up. Mark the push out, the push back and shade the work.  
+9. (draw) Draw an engine's loop with volume across and pressure up. Mark the push out and the push back, and shade the work.  
    **Answer:** A rectangle with a high line going right and a low line going back left, with arrows going round clockwise, and the inside shaded.. *Why:* The area inside the loop is the work of one turn.
 10. (perspective) Why can no engine turn all its heat into work?  
    **Answer:** Answers vary. A strong answer sees that both say the same thing from different sides, and that the cold place receives the leftover jumble.. *Why:* The two views agree. One speaks of a fall, the other of order and jumble.
@@ -518,7 +518,7 @@ They stayed at the rail until the ferry bumped the pier. Anagha counted her seed
    **Answer:** A steam engine, because it turns heat into work and the others use work to move heat. *Why:* A fridge, an air conditioner and a heat pump all run backwards, using work to carry heat from cold to hot.
 14. (truefalse) The same fridge in a hotter kitchen has to work harder to keep its box at the same temperature.  
    **Answer:** True. *Why:* True. A bigger gap between the box and the kitchen means each unit of heat costs more electricity.
-15. (mcq) 100 joules of heat held at 600 kelvin and 100 joules held at 330 kelvin, with a cold place at 300 kelvin. Which can give more work?  
+15. (mcq) A cold place is at 300 kelvin. Which gives more work: 100 joules of heat held at 600 kelvin, or 100 joules held at 330?  
    Options: The 100 joules at 330 kelvin / They give the same work / Neither can give work / The 100 joules at 600 kelvin  
    **Answer:** The 100 joules at 600 kelvin. *Why:* At 600 kelvin up to 50 joules can become work. At 330 kelvin only about 9. Hotter heat is worth more.
 ### Best shares, scores and the quality of heat (stretch) (stretch, 15 questions)
@@ -538,17 +538,17 @@ They stayed at the rail until the ferry bumped the pier. Anagha counted her seed
    **Answer:** a steam engine → turns heat into work; a fridge → uses work to carry heat out of a cold box; a heat pump → uses work to carry heat into a warm place from outside; an air conditioner → uses work to carry heat out of a room. *Why:* An engine turns heat to work. The other three run backwards, using work to move heat from cold to hot.
 7. (sort) Sort each by the quality of its heat for running an engine.  
    **Answer:** Heat in a boiler at 640 degrees Celsius → High quality; Heat in a bucket of water at 28 degrees → Low quality; Heat in the exhaust of a gas turbine at 600 degrees → High quality; Heat in a river at air temperature → Low quality. *Why:* Heat at a high temperature can give a big share as work. Heat at the same temperature as the surroundings can give none.
-8. (write) A heat pump gives 3 units of heat for each unit of electricity. Why does this not break the rule that energy cannot be made?  
+8. (write) A heat pump gives 3 units of heat for each unit of electricity. Why is no rule broken?  
    **Answer:** Only one unit comes from the electricity. The other two are carried in from the cold air or ground outside. The pump moves heat, and does not make it.. *Why:* A heat pump moves heat from a cold place to a warm one, and the electricity pays for the moving.
 9. (write) A fridge next to a hot cooker works harder. Explain using the gap and the best score.  
    **Answer:** The kitchen near the cooker is hotter, so the gap between the box and the room is bigger. The best score is the cold kelvin over the gap, so it is smaller, and each unit of heat costs more electricity.. *Why:* A bigger gap means a lower score, so more electricity for the same cooling.
-10. (draw) Draw the loop of an engine that pushes out at 300 kilopascals and back at 100, and then the loop if the push back is 200. Say which gives more work.  
+10. (draw) Draw the loop of an engine that pushes out at 300 kilopascals and back at 100. Draw it again with the push back at 200. Which gives more work?  
    **Answer:** Two rectangles of the same width, the first 200 kilopascals tall and the second 100 tall. The first gives twice the work of the second.. *Why:* A bigger gap between the push out and the push back gives a bigger loop and more work.
 11. (perspective) Should power stations aim for the best share, or for the share at greatest power?  
    **Answer:** Answers vary. A strong answer says the second target is nearer to what real stations do, and the limit still shows the ceiling.. *Why:* Both targets are useful. The limit tells what is impossible, and the greatest-power share tells what to expect at speed.
 12. (count) A fridge box at 5 degrees Celsius sits in a kitchen at 33. What is its best score? Give one decimal place.  
    **Answer:** 9.9. *Why:* In kelvin they are 278 and 306. The gap is 28. 278 ÷ 28 = 9.93.
-13. (mcq) An air conditioner holds a room at 22 degrees Celsius on a day of 38. Another holds it at 26. Which needs less electricity for the same heat moved?  
+13. (mcq) On a day of 38 degrees Celsius, one air conditioner holds a room at 22 and another at 26. Which needs less electricity for the same heat moved?  
    Options: The one at 22, because it is colder / They need the same / The one at 26, because it is hotter / The one at 26, because its gap is smaller  
    **Answer:** The one at 26, because its gap is smaller. *Why:* The gap is 16 for 22 and 12 for 26. A smaller gap gives a higher score, so less electricity.
 14. (truefalse) 100 joules of heat at a high temperature can do more work than 100 joules of heat at a low temperature.  
@@ -557,21 +557,21 @@ They stayed at the rail until the ferry bumped the pier. Anagha counted her seed
    Options: Cold air is heavier / A cold place is needed to keep the engine safe / Heat flows only from hot to cold, and the engine runs on that fall / The engine would be too loud  
    **Answer:** Heat flows only from hot to cold, and the engine runs on that fall. *Why:* An engine uses heat as it passes from hot to cold. With no fall, nothing can be turned into work.
 ### Faulty sums and open questions (challenge) (challenge, 15 questions)
-1. (mcq) Rani says: 'My engine has a hot side of 127 degrees Celsius and a cold side of 27, so its best share is 1 − 27 ÷ 127, which is 79 per cent.' What is wrong?  
+1. (mcq) Rani works out a best share of 1 − 27 ÷ 127, or 79 per cent, for a hot side of 127 and a cold side of 27 degrees Celsius. What is wrong?  
    Options: Nothing is wrong / She must use kelvin, which gives 1 − 300 ÷ 400, or 25 per cent / She should use 27 + 127 / She should add 100  
    **Answer:** She must use kelvin, which gives 1 − 300 ÷ 400, or 25 per cent. *Why:* Gas and heat sums use kelvin, which starts at the lowest possible temperature. The Celsius numbers give a share far too big.
-2. (fill) A hot side of 900 kelvin and a cold side of 300 kelvin give a best share of ____ per cent, to the nearest whole number.  
+2. (fill) A hot side of 900 kelvin and a cold side of 300 give a best share of ____ per cent, to the nearest whole number.  
    **Answer:** ['67']. *Why:* 1 − 300 ÷ 900 = 0.667, which is 67 per cent.
 3. (truefalse) An engine run for its greatest power gives a share that is lower than the best possible share.  
    **Answer:** True. *Why:* To work quickly, an engine needs gaps in temperature, and gaps waste some of the fall.
 4. (mcq) Why can no engine be both perfect and useful?  
    Options: A perfect engine would need too much fuel / A perfect engine would be too heavy / A perfect engine would be too noisy / A perfect engine would run infinitely slowly and give no power  
    **Answer:** A perfect engine would run infinitely slowly and give no power. *Why:* The best share belongs to an engine that never hurries, so it does no work in any time.
-5. (write) A friend says, 'I will make the cold side exactly as hot as the hot side, so I keep all the heat.' What happens?  
+5. (write) A friend says: 'I will make the cold side as hot as the hot side, so I keep all the heat.' What happens?  
    **Answer:** With no gap, the best share is 1 − 1 = 0. The engine gives no work, so nothing is gained.. *Why:* An engine runs on a fall in temperature, and with no fall there is no work.
 6. (odd) Which does not save electricity in an air conditioner? Setting a warmer dial, closing doors, shading windows, setting a colder dial.  
    **Answer:** Setting a colder dial, because it makes the gap bigger. *Why:* The first three reduce the heat to move or the gap. A colder dial makes the machine work harder.
-7. (mcq) A combined-cycle station gets about 38 per cent from its first engine and about 20 more from a second. Why can the second engine run at all?  
+7. (mcq) A combined-cycle station gets about 38 per cent from one engine and about 20 more from a second. Why can the second run at all?  
    Options: It uses new fuel / It uses the cold of the first engine / It uses the hot exhaust of the first, which is still much hotter than the air / It runs backwards on the first engine's work  
    **Answer:** It uses the hot exhaust of the first, which is still much hotter than the air. *Why:* The exhaust is still at about 600 degrees Celsius, far above the air, so it makes steam for a second engine.
 8. (write) Why is a cup of tea less useful for running an engine than a boiler, though both hold heat?  
@@ -584,7 +584,7 @@ They stayed at the rail until the ferry bumped the pier. Anagha counted her seed
    **Answer:** Answers vary. A strong answer says both counts are correct, and the second answers the question that matters, which is the heat delivered for each unit of electricity paid for.. *Why:* Both counts are right, but they ask different questions.
 12. (write) Give two reasons a real engine falls below its best share, and one fix for each.  
    **Answer:** Heat leaks through the walls, which a thick lagging can reduce. Parts rub, which oil can reduce. Heat takes time to flow, which a bigger heat-flow area can speed. None of the fixes removes the loss.. *Why:* Real engines lose heat and work in several ways, and engineers can cut each loss but never remove it.
-13. (draw) Draw the loop of a fridge on a graph of pressure against volume. Say which way round it goes and what the area means.  
+13. (draw) Draw a fridge's loop on a pressure and volume graph. Say which way round it goes and what the area means.  
    **Answer:** A loop going round the other way, anticlockwise, with the shaded area marked as the work put in by the electricity.. *Why:* Running the loop backwards puts work in and carries heat from cold to hot.
 14. (truefalse) 100 joules of heat at 300 kelvin, in a room at 300 kelvin, can do no work.  
    **Answer:** True. *Why:* The best share is 1 − 300 ÷ 300 = 0, so none of it can become work.
@@ -597,10 +597,10 @@ They stayed at the rail until the ferry bumped the pier. Anagha counted her seed
 - **The Carnot limit explained** (to be chosen, 6 min) id `to find`: To see why no engine can use all of its heat, with the best share worked out in kelvin. *Check:* Check that the formula is one minus the cold kelvin over the hot kelvin.
 
 ## Quiz
-1. (mcq) A loop on a pressure and volume graph is drawn twice as tall, with the same width. What does that mean for the work of each turn?  
+1. (mcq) An engine's loop is drawn twice as tall, with the same width. What does that mean for the work of each turn?  
    Options: It is half as big / It is twice as big / It is the same, since the width is the same / It is four times as big  
    **Answer:** It is twice as big. *Why:* The area of the loop is the work. The same width and twice the height gives twice the area.
-2. (mcq) A gas pushes a piston out with 200 kilopascals while its volume grows 0.4 litre. It is pushed back at 80 kilopascals over the same 0.4 litre. What is the net work of the turn?  
+2. (mcq) A gas pushes a piston out at 200 kilopascals over 0.4 litre. It is pushed back at 80 kilopascals over the same 0.4 litre. What is the net work?  
    Options: 80 joules / 32 joules / 120 joules / 48 joules  
    **Answer:** 48 joules. *Why:* The push out does 200 × 0.4 = 80 joules. The push back costs 80 × 0.4 = 32 joules. The net is 80 − 32 = 48.
 3. (mcq) A gas that stays hot pushes the piston back as hard as it pushed it out. What does this mean for the engine?  
@@ -621,8 +621,8 @@ They stayed at the rail until the ferry bumped the pier. Anagha counted her seed
 8. (mcq) A fridge uses 100 joules of electricity to carry 300 joules of heat out of its box. How much heat goes into the kitchen?  
    Options: 300 joules / 100 joules / 200 joules / 400 joules  
    **Answer:** 400 joules. *Why:* The fridge gives the kitchen the heat it took from the box plus the work put in. 300 + 100 = 400.
-9. (mcq) A fridge box at 5 degrees Celsius in a 33 degree kitchen has a best score of about 10. If the kitchen is hotter, the best score is  
-   Options: lower, since the gap is bigger / higher, since the kitchen is hotter / the same, since the box is at the same temperature / zero  
+9. (mcq) A fridge box at 5 degrees Celsius in a 33 degree kitchen has a best score of about 10. In a hotter kitchen the best score is  
+   Options: higher, since the kitchen is hotter / the same, since the box is at the same temperature / lower, since the gap is bigger / zero  
    **Answer:** lower, since the gap is bigger. *Why:* The best score is the cold kelvin divided by the gap. A bigger gap divides by more, so each unit of heat costs more electricity.
 10. (mcq) A heat pump gives 3 units of heat for each unit of electricity. Does this break any law?  
    Options: Yes, because it makes energy from nothing / No. Most of the heat is carried from the cold outside, not made from electricity / Yes, but only in winter / No, because the electricity is multiplied by 3  

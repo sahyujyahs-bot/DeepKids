@@ -388,7 +388,7 @@
    "concept": "Does a single particle have a pressure or a temperature? Physicists say no, and the point where a crowd begins is still being studied",
    "status": "idea",
    "definition": "Pressure and temperature are properties of crowds of particles. How few particles are enough to call it a crowd is a question that scientists are still exploring.",
-   "description": "Earlier cards said that no single particle has a pressure. The same goes for temperature. One particle has a speed and an energy, and that is all. Temperature is a measure of the average energy of many. With a very big crowd, the average is steady. With a handful of particles, the push on a wall jumps about from moment to moment, and a thermometer would never settle. Experiments with a few atoms held in laser traps now explore exactly this. Where is the line? Nobody can yet say for sure, and the answer may depend on what you want the word to do.",
+   "description": "No single particle has a pressure. The same goes for temperature. One particle has a speed and an energy, and that is all. Temperature is a measure of the average energy of many. With a very big crowd, the average is steady. With a handful of particles, the push on a wall jumps about from moment to moment, and a thermometer would never settle. Experiments with a few atoms held in laser traps now explore exactly this. Where is the line? Nobody can yet say for sure, and the answer may depend on what you want the word to do.",
    "examples": [
     "A kitchen scale under sand: with a thin trickle of grains, the reading jumps. With a heavy stream, the reading is steady.",
     "A handful of dust grains in a sunbeam jiggle, and a bucket of them would not. This is the Brownian motion seen by Einstein and Perrin.",
@@ -547,9 +547,9 @@
  "roots": {
   "context": "You have squeezed and warmed a gas and followed its push. Now we ask what a push that no single particle makes tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "At 10 millilitres the sealed syringe sat on the scale and the scale read zero. The air inside was still pushing on the plunger with about 18 newtons, the weight of nearly two kilograms. The air outside pushed back with the same 18 newtons. The scale showed only the difference between two pushes. So a scale, a tyre gauge and your own skin report a difference, and never a push alone.",
-   "habit": "We say 'the pressure is 200' as if the number were the push itself. A flat tyre reads zero on its gauge, and is full of air at one atmosphere. The test shows that what any gauge reads is the difference between two pushes.",
-   "evidence": "In Squeeze and Scale, the reading at 10 millilitres was zero. At 5 millilitres it was about 1.8 kilograms, which is the extra push over the outside air that doubling the pressure needs. If your numbers differ, write them down as they are."
+   "truth": "At 10 millilitres the sealed syringe sits on the scale and the scale should read about zero. The air inside is still pushing on the plunger with about 18 newtons, the weight of nearly two kilograms. The air outside pushes back with the same 18 newtons. The scale showed only the difference between two pushes. So a scale, a tyre gauge and your own skin report a difference, and never a push alone.",
+   "habit": "We say 'the pressure is 200' as if the number were the push itself. A flat tyre reads zero on its gauge, and is full of air at one atmosphere. The test should show that what any gauge reads is the difference between two pushes.",
+   "evidence": "In Squeeze and Scale, the reading at 10 millilitres should be about zero. At 5 millilitres it should be about 1.8 kilograms, which is the extra push over the outside air that doubling the pressure needs. If your numbers differ, write them down as they are."
   },
   "three": {
    "who_am_i": "Your next breath starts when your chest grows roomier. The push inside falls below the push outside, and the whole sky above you pushes air in. Every breath is a difference between you and the world, and the world fills you up. What you call yourself is always traded across a boundary.",
@@ -638,39 +638,15 @@
   ]
  },
  "playtest": {
-  "note": "Every explanation and every number was reasoned through on paper. Pressure and volume sums were checked by calculation. No home test has been run by a family yet. A syringe must be a plain needle-free one from a chemist, and the clay seal can leak, so the steps need to say what to do when the plunger drifts back. A parent must keep needles away from the child. Do not squeeze a sealed syringe hard enough for the clay to pop out. Do not seal a bottle and warm it above the heat of a hand.",
+  "note": "Every explanation and every number was reasoned through on paper. Pressure and volume sums were checked by calculation. No home test has been run by a family yet. A syringe must be a plain needle-free one from a chemist, and the clay seal can leak, so the steps need to say what to do when the plunger drifts back. A parent must keep needles away from the child. Do not squeeze a sealed syringe hard enough for the clay to pop out. Do not seal a bottle and warm it above the heat of a hand. Review and fact check 11 Dec 2026: answer keys rechecked by hand and by program, quiz positions respread by hand, numbers recomputed; claims that could not be confirmed were softened or removed.",
   "main_investigation": "Squeeze and Scale: a 10-millilitre needle-free syringe is sealed at the tip with soft clay and pressed, plunger down, on a kitchen or bathroom scale. At the 10, 8, 6, 5 and 4 millilitre marks the push is read from the scale. Pressure times volume should stay near the same number. At 5 millilitres the push should read about 1.8 kilograms, because it is the extra push over the outside air. A plunger with a lot of rubbing, a clay leak or a syringe tip with dead space may give readings 10 to 20 per cent off. If no scale is at home, press the sealed syringe on a small plank over a hand and compare the push at 10, 5 and 2.5 millilitres by feel.",
   "verify": [
-   "Air pressure at sea level is about 101.3 kilopascals, about 10 newtons on each square centimetre.",
-   "A 10-millilitre syringe has an inside diameter near 15 millimetres, so its plunger face is about 1.77 square centimetres, and the extra push at half volume is about 18 newtons.",
-   "Air particle speed of about 480 metres each second at room temperature, about 70 nanometres between collisions, and about 3 times 10 to the power 23 hits on each square centimetre each second.",
-   "Air at sea level by particle count: about 78 per cent nitrogen, about 21 per cent oxygen, about 0.9 per cent argon and about 0.04 per cent carbon dioxide.",
-   "Boiling-point style numbers are in another lesson. Here, check air pressure at Bengaluru (about 91 kilopascals), Ooty (about 77), Doddabetta (about 73), Leh (about 66) and the top of Everest (about one third of sea level), and the matching oxygen shares.",
-   "The crisp packet sum: 200 times 97 divided by 73 times 290 divided by 303 is about 254 millilitres. Coimbatore is about 400 metres above sea level and Doddabetta is about 2,637 metres.",
-   "Weather balloon 2 metres wide at launch and about 8 metres wide at bursting about 30 kilometres up.",
-   "That India's weather department sends instrument balloons up each day from many stations.",
-   "That Indian Railways passenger trains use a pipe held at pressure to keep the brakes off, and that pulling the alarm chain lets the pressure out.",
-   "Newton's 1687 speed of sound of about 298 metres each second and Laplace's 1816 correction.",
-   "Amontons about 1702 and his guess about a lowest temperature.",
-   "Charles about 1787 unpublished and Gay-Lussac 1802.",
-   "Avogadro 1811 and Cannizzaro at Karlsruhe in 1860.",
-   "Van der Waals 1873, his schooling and teaching career, and his Nobel Prize in 1910.",
-   "Waterston's career, his work as an instructor in Bombay and the rejection by the Royal Society, with the dates 1845, 1891 and 1892.",
-   "Katherine Maxwell's part in the 1866 viscosity experiments.",
-   "Mach and Ostwald's doubts, and Boltzmann's death in 1906.",
-   "Einstein 1905 and Perrin 1908 on the jiggling of tiny grains.",
-   "The Viviani and Perier tests in 1643 and 1648, and the drop of about 8 centimetres on the Puy de Dome.",
-   "That Henry Power and Richard Townley found the squeeze rule before Boyle, and that Boyle's rule is sometimes called Boyle's or Boyle and Townley's.",
-   "Franciscus Linus and his invisible thread.",
-   "Everest firsts: Tenzing and Hillary 1953 with bottled oxygen, Messner and Habeler 1978 without it, Junko Tabei 1975, Bachendri Pal 1984.",
-   "Emilia Huerta-Sanchez and the Denisovan link for the Tibetan gene variant.",
-   "Posts above 5,000 metres on the Siachen Glacier.",
-   "The Vaisheshika view of air known by touch and made of atoms, Prashastapada's wave picture of sound and its date, and the Vaisheshika view that sound belongs to space.",
-   "Brihadaranyaka Upanishad 3.7 (air as the thread), Majjhima Nikaya 28 (the air element inside and outside) and Tao Te Ching 5 (the bellows). Check the wording of each against a good translation before use.",
-   "Anaximenes on air and its changes, and Hero of Alexandria on gaps in air, and Ctesibius's force pump.",
-   "Henry's rule date 1803, the diver at 30 metres meeting about 4 times the air's pressure, and fish in warm ponds.",
-   "Sound at about 343 metres each second at 20 degrees Celsius, and the 0.02 pascal figure for ordinary speech.",
-   "Cooking gas liquid takes about 250 times less room than the gas, and helium turns liquid near minus 269 degrees Celsius."
+   "Home trial of Squeeze and Scale: the 1.8 kilogram reading at 5 millilitres and the 0.45, 1.2 and 2.7 readings at 8, 6 and 4 millilitres, which depend on the real plunger area.",
+   "The Straw Slide numbers (slide of about 3 to 15 centimetres in 60 seconds) and whether the drop can be placed near the clay by squeezing and letting go.",
+   "Waterston's career dates and the claim that his paper was found by Rayleigh in 1891; Katherine Maxwell's part in the 1866 experiments.",
+   "Wording of Brihadaranyaka Upanishad 3.7, Majjhima Nikaya 28 and Tao Te Ching 5, and Prashastapada's date, against good translations.",
+   "That India's weather department sends instrument balloons every day, and that Indian Railways passenger trains use the air-pressure brake pipe described.",
+   "The Linus details (English Jesuit at Liege) and the wording of the Henry Power and Richard Townley claim."
   ],
   "flashcard_words": [
    "pressure",
@@ -2032,7 +2008,7 @@
     },
     {
      "t": "truefalse",
-     "p": "Pull a sealed syringe's plunger from 5 millilitres out to 10 millilitres. The air inside then pushes about twice as hard as before.",
+     "p": "Pull a sealed syringe's plunger from 5 to 10 millilitres. The air inside then pushes about twice as hard.",
      "a": false,
      "why": "False. The air has twice the room, so it pushes about half as hard.",
      "outcome": 1
@@ -2113,7 +2089,7 @@
     },
     {
      "t": "write",
-     "p": "A friend says a gas pushes only downwards, since it has weight. What could you notice to show the push goes every way?",
+     "p": "A friend says a gas pushes only downwards. What could you notice to show it pushes every way?",
      "lines": 2,
      "a": "A good answer gives one test, such as a balloon that stays round on every side, a syringe pushed in with a thumb, or a ball that pushes out all over.",
      "why": "The push of a gas is the same in every direction, so a balloon stays round and a syringe's push can be felt along the plunger.",
@@ -2154,7 +2130,7 @@
     },
     {
      "t": "mcq",
-     "p": "A pump barrel holds 100 millilitres of air at 100 kilopascals. Its outlet is blocked and the plunger is pushed slowly to 25 millilitres. The pressure is about",
+     "p": "A blocked pump holds 100 millilitres of air at 100 kilopascals. The plunger is pushed slowly to 25 millilitres. The pressure is about",
      "opts": [
       "400 kilopascals",
       "25 kilopascals",
@@ -2210,7 +2186,7 @@
    "items": [
     {
      "t": "mcq",
-     "p": "A tyre has air at 300 kilopascals at 27 degrees Celsius. On a hot road it warms to 57 degrees Celsius. The pressure, with the room unchanged, is about",
+     "p": "A tyre holds air at 300 kilopascals and 27 degrees Celsius. It warms to 57 degrees Celsius. The pressure is about",
      "opts": [
       "300 kilopascals",
       "330 kilopascals",
@@ -2239,7 +2215,7 @@
     },
     {
      "t": "mcq",
-     "p": "A balloon holds 6 litres at 100 kilopascals. It rises to where the push is 25 kilopascals, at the same temperature. Its volume is about",
+     "p": "A balloon holds 6 litres at 100 kilopascals. It rises to 25 kilopascals at the same temperature. Its volume is about",
      "opts": [
       "1.5 litres",
       "6 litres",
@@ -2335,7 +2311,7 @@
     },
     {
      "t": "draw",
-     "p": "Sketch a graph with volume across and pressure up, for a gas squeezed at one steady temperature, with points at 10, 5 and 2.5 millilitres.",
+     "p": "Sketch pressure against volume for a squeezed gas at one steady temperature. Use points at 10, 5 and 2.5 millilitres.",
      "a": "A curve that drops steeply at first and flattens, with points at (10, 100), (5, 200) and (2.5, 400). It is not a straight line.",
      "why": "Halving the volume doubles the pressure, so the points make a curve that never touches the axes.",
      "outcome": 3
@@ -2360,7 +2336,7 @@
     },
     {
      "t": "count",
-     "p": "A tyre holds 2,000 millilitres of air at 100 kilopascals. Each pump stroke adds 100 millilitres of air at 100 kilopascals. After 5 strokes, what is the pressure in kilopascals?",
+     "p": "A tyre holds 2,000 millilitres of air at 100 kilopascals. Each pump stroke adds 100 millilitres at 100. After 5 strokes, what is the pressure, in kilopascals?",
      "a": "125",
      "why": "Each stroke adds 100 ÷ 2,000 = 0.05 of the starting push, which is 5 kilopascals. Five strokes add 25, so the pressure is 100 + 25 = 125.",
      "outcome": 3
@@ -2380,7 +2356,7 @@
     },
     {
      "t": "truefalse",
-     "p": "At the top of a high mountain, the air has a much smaller share of oxygen, in per cent, than at sea level.",
+     "p": "On a high mountain, the air has a much smaller per cent of oxygen than at sea level.",
      "a": false,
      "why": "False. The air is still about 21 per cent oxygen. It is the total push that falls.",
      "outcome": 6
@@ -2409,7 +2385,7 @@
    "items": [
     {
      "t": "mcq",
-     "p": "Ria says: 'Halving the room doubles the push, so squeezing a syringe from 10 to 5 and then to 2.5 millilitres gives 3 times the push.' What is wrong?",
+     "p": "Ria says: 'Each halving doubles the push, so 10 to 5 to 2.5 millilitres gives 3 times the push.' What is wrong?",
      "opts": [
       "Nothing is wrong",
       "Halving twice makes the push 4 times as big, not 3",
@@ -2429,7 +2405,7 @@
     },
     {
      "t": "fill",
-     "p": "Air at 100 kilopascals and 300 kelvin fills 6 litres. It is warmed to 360 kelvin at the same push. It now fills ____ litres.",
+     "p": "Air at 300 kelvin fills 6 litres. It is warmed to 360 kelvin at the same push. It now fills ____ litres.",
      "a": [
       "7.2"
      ],
@@ -2459,7 +2435,7 @@
     },
     {
      "t": "odd",
-     "p": "Which of these does not make a trapped gas push harder? Warming a sealed tin, squeezing it, adding air, or letting it grow into twice the room.",
+     "p": "Which does not make a trapped gas push harder? Warming it, squeezing it, adding air, or giving it twice the room.",
      "a": "Letting it grow into twice the room, because that lowers the push",
      "why": "The first three raise the push by faster hits, more frequent hits or more particles. More room lowers it.",
      "outcome": 3
@@ -2537,7 +2513,7 @@
     },
     {
      "t": "write",
-     "p": "A syringe sealed at 10 millilitres is squeezed to 5 millilitres on a cold day. Is the extra push less, the same or more than on a warm day? Explain.",
+     "p": "A syringe is squeezed from 10 to 5 millilitres on a cold day. Is the extra push less, the same or more than on a warm day? Explain.",
      "lines": 3,
      "a": "Almost the same. At a steady temperature, halving the room doubles the pressure whatever the temperature is. Cold air starts out at the same push as the air outside.",
      "why": "Boyle's rule gives the ratio of pushes, and the ratio is the same at any steady temperature.",
@@ -2545,7 +2521,7 @@
     },
     {
      "t": "draw",
-     "p": "Draw a graph with kelvin across and pressure up for a closed tin of air, from 250 to 350 kelvin, starting at 100 kilopascals at 250 kelvin.",
+     "p": "Graph pressure against kelvin temperature for a closed tin of air from 250 to 350 kelvin. It starts at 100 kilopascals at 250.",
      "a": "A straight line rising from (250, 100) through (300, 120) to (350, 140).",
      "why": "In a closed tin, pressure divided by kelvin stays the same, so the line is straight.",
      "outcome": 2
@@ -2662,7 +2638,7 @@
   },
   {
    "t": "mcq",
-   "p": "A sealed packet has 150 millilitres of air at 100 kilopascals. It goes to a place with 75 kilopascals, at the same temperature. The air takes about",
+   "p": "A sealed packet holds 150 millilitres of air at 100 kilopascals. At the same temperature, it goes to 75 kilopascals. The air takes about",
    "opts": [
     "113 millilitres",
     "200 millilitres",

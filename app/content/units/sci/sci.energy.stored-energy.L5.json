@@ -242,7 +242,7 @@
    "concept": "A bound thing has less stored energy than a free one, and leaving the Earth costs about 62 million joules for each kilogram",
    "status": "defined",
    "definition": "If we count the zero of gravity's store at an infinite distance, every thing held by the Earth has a negative store. The energy needed to escape is the energy to climb back up to zero.",
-   "description": "To lift a kilogram 100 metres costs about 1,000 joules, as the first sum showed. But the Earth's pull weakens with distance, so the rule of 10 times height fails far up. To go all the way out and never return, each kilogram needs about 62.6 million joules. That is about 62,000 times the cost of a lift of 100 metres. A thing given that much movement energy at the surface is going at 11.2 kilometres each second, which is the escape speed. In this choice of zero, a bound thing has a negative number, and a free thing zero. India's Chandrayaan-3 spacecraft landed near the Moon's south pole on 23 August 2023, after long burns that climbed out of the Earth's store step by step.",
+   "description": "To lift a kilogram 100 metres costs about 1,000 joules, since 10 times 1 times 100 is 1,000. But the Earth's pull weakens with distance, so the rule of 10 times height fails far up. To go all the way out and never return, each kilogram needs about 62.6 million joules. That is about 62,000 times the cost of a lift of 100 metres. A thing given that much movement energy at the surface is going at 11.2 kilometres each second, which is the escape speed. In this choice of zero, a bound thing has a negative number, and a free thing zero. India's Chandrayaan-3 spacecraft landed near the Moon's south pole on 23 August 2023, after long burns that climbed out of the Earth's store step by step.",
    "examples": [
     "A satellite in orbit is bound, so its total store is negative. Giving it more energy lifts it to a higher orbit.",
     "Aditya-L1, India's mission to study the Sun, launched on 2 September 2023, with Nigar Shaji of Tamil Nadu as its project director.",
@@ -455,9 +455,9 @@
  "roots": {
   "context": "You have counted the stores of height and stretch and followed them to the forces behind. Now we ask what a store that depends on a place and not a road tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "In the Nail Pendulum test, the bob swung down, met a pencil that shortened its thread, and climbed to nearly the same height as it started. The road changed, and the climb did not. So the stored energy of height belongs to a place, and not to the road the thing took to get there. A dragged book is different, because a longer road costs more and the extra cannot be got back.",
+   "truth": "In the Nail Pendulum test, the bob should swing down, meet a pencil that shortens its thread, and climb to nearly the same height as it started. The road changed, and the climb did not. So the stored energy of height belongs to a place, and not to the road the thing took to get there. A dragged book is different, because a longer road costs more and the extra cannot be got back.",
    "habit": "We say a thing 'has' so much energy, as if it were a bag the thing picked up along its journey. The test shows that the stored energy of height depends only on where the thing now is.",
-   "evidence": "In the Nail Pendulum test, the bob rose to about the same height with the pencil in two or three different places. If your bob fell a little short each time, that is the air and the thread taking a small share."
+   "evidence": "In the Nail Pendulum test, the bob should rise to about the same height with the pencil in two or three different places. If your bob fell a little short each time, that is the air and the thread taking a small share."
   },
   "three": {
    "who_am_i": "Some of what you hold, such as the height you stand at, depends only on where you are now. Some depends on the road you took, as heat does after a long rub. Both are in you, and neither tells the whole story of who you are.",
@@ -546,40 +546,17 @@
   ]
  },
  "playtest": {
-  "note": "All sums were checked by calculation. No home test has been run by a family yet. The Nail Pendulum needs a thread about 50 centimetres long, a small heavy bob, and a pencil held out sideways, with a ruler taped on the wall for the height. Never use a real nail or any sharp thing. Keep the pencil's place no more than about 28 centimetres under the pivot, because a shorter thread than the release height makes the thread go slack. Boulders, hills, flasks of fuel and any real lightning are described, never tried.",
+  "note": "All sums were checked by calculation. No home test has been run by a family yet. The Nail Pendulum needs a thread about 50 centimetres long, a small heavy bob, and a pencil held out sideways, with a ruler taped on the wall for the height. Never use a real nail or any sharp thing. Keep the pencil's place no more than about 28 centimetres under the pivot, because a shorter thread than the release height makes the thread go slack. Boulders, hills, flasks of fuel and any real lightning are described, never tried. Review and fact check 11 Dec 2026: answer keys rechecked by hand and by program, quiz positions respread by hand, numbers recomputed; claims that could not be confirmed were softened or removed.",
   "main_investigation": "The Nail Pendulum: a bob of three steel nuts or a small steel washer stack hangs from a doorframe or the edge of a shelf on 50 centimetres of thread. A strip of tape on the wall marks a release height 15 centimetres above the lowest point. The bob is let go, and a pencil held out sideways, either 15 or 25 centimetres below the pivot, catches the thread. The bob should rise to within about 1 to 3 centimetres of the release height on the other side, whichever pencil place is used. As a contrast, the child drags a book along a straight and a wiggly path with a rubber band or a newton scale and compares the pull. If the bob falls well short, the thread may be rubbing, or the bob may be too light. A heavier bob and a thinner thread are the backup.",
   "verify": [
-   "Rankine named potential energy in 1853, and used the words actual and potential.",
-   "The sums for lifted mass: 10 joules for each kilogram and metre, the 100-joule bag, the 1,500-joule climb, the million-joule tank and about a quarter of a unit of electricity.",
-   "Hooke's 1676 puzzle of letters and 1678 plain statement, and the reason he gave for the delay.",
-   "Galileo's description of a pendulum with a nail, in the first day of the book on two new sciences, 1638.",
-   "About 40 hairpin bends on the road to Valparai, and about 70 on the road to Kolli Hills.",
-   "The spring sums: 100 newtons per metre, 0.5, 2 and 4.5 joules.",
-   "That atoms in steel are about 0.25 nanometres apart.",
-   "That a flea's jump energy is released in about a thousandth of a second, Miriam Rothschild's part, and Torkel Weis-Fogh's finding of resilin in 1960.",
-   "The Vaisheshika list of sthitisthapaka, vega and other impressions, and Prashastapada's date.",
-   "Energy per gram: raw rice about 15 kilojoules, sugar about 17, ghee and coconut oil about 37, petrol about 46.",
-   "The 5-gram spoon of sugar and the 170-metre lift, and the quarter share that a body turns into work.",
-   "Phone and car battery energy of about 0.5 to 0.9 million joules for each kilogram, and the 15 watt-hour phone battery.",
-   "The Mettur dam on the Cauvery river.",
-   "Krishna's Butter Ball: its weight of about 250 tonnes, its size, and its being a natural boulder.",
-   "Arrhenius 1889 on heat and reaction rates, and Buchner's 1897 experiment and 1907 Nobel Prize.",
-   "That catalase can break down tens of millions of hydrogen peroxide molecules each second, and the range of speed-ups by enzymes.",
-   "The escape energy of about 62.6 million joules for each kilogram, and the escape speed of 11.2 kilometres each second.",
-   "Chandrayaan-3 landing on 23 August 2023, Aditya-L1 launching on 2 September 2023, and Nigar Shaji as project director.",
-   "The weather satellite height of about 36,000 kilometres.",
-   "About a billion joules in a lightning flash, and the claim about a typical Indian home's use in a couple of months.",
-   "That a person recycles about their own body weight of ATP each day.",
-   "Jagendorf and Uribe's 1966 experiment, Peter Mitchell's 1961 idea, his private laboratory in Cornwall and his 1978 Nobel Prize.",
-   "The 1997 observation of ATP synthase turning by Noji, Kinosita and colleagues, and its rate of about 100 turns each second.",
-   "Delhi Metro's claim that regenerative braking saves about a third of its electricity.",
-   "Kadamparai pumped-storage station in Tamil Nadu.",
-   "Leibniz's living and dead forces, and the dates 1690s for them.",
-   "Mayer 1842, Helmholtz 1847, Green 1828 and Kelvin's finding of Green's book in 1845.",
-   "The wording of Chandogya Upanishad 6.12, Heraclitus fragment 51 and Tao Te Ching chapter 40, against good translations.",
-   "Aristotle's idea of natural place.",
-   "The claim that rubber's pull comes mostly from the chains' preference for tangled shapes.",
-   "The 1998 discovery of the accelerating universe."
+   "Home trial of the Nail Pendulum (rise within about 1 to 3 centimetres of the release height) and the marble ramps.",
+   "Valparai (about 40) and Kolli Hills (about 70) hairpin bend counts.",
+   "Krishna's Butter Ball weight, said to be about 250 tonnes.",
+   "Delhi Metro's own figure for braking savings (about a quarter to a third); Kadamparai and Mettur details.",
+   "Hooke's reason for the delay, Mayer's later illness, and Leibniz's dates.",
+   "Wording of Chandogya Upanishad 6.12, Heraclitus fragment 51 and Tao Te Ching 40.",
+   "Catalase speed (tens of millions each second) and the range of enzyme speed-ups.",
+   "The lightning figure of about a billion joules and its comparison with a home's electricity use."
   ],
   "flashcard_words": [
    "potential energy",
@@ -1894,7 +1871,7 @@
     },
     {
      "t": "draw",
-     "p": "Draw a pendulum released from a high mark with a pencil below its pivot. Mark the release height and where the bob reaches on the other side.",
+     "p": "Draw a pendulum with a pencil below its pivot. Mark the release height and where the bob reaches on the far side.",
      "a": "A thread from a pivot, a lower pencil on the line below it, a bob at the release height on one side, and a bob at about the same height on the other, with a dotted line joining the two heights.",
      "why": "The bob returns to nearly the same height whatever the pencil's place.",
      "outcome": 3
@@ -1988,7 +1965,7 @@
     },
     {
      "t": "fill",
-     "p": "A 4-kilogram pot sits on a shelf 1.5 metres above a table, and the table is 0.5 metre above the floor. Counted from the floor, the pot's store is ____ joules.",
+     "p": "A 4-kilogram pot is on a shelf 1.5 metres above a table. The table is 0.5 metre above the floor. Counted from the floor, the pot stores ____ joules.",
      "a": [
       "80"
      ],
@@ -2219,7 +2196,7 @@
     },
     {
      "t": "write",
-     "p": "You pull a book 1 metre straight, then along a wiggly path of 2 metres, with the same pull. Which costs more, and can any be got back?",
+     "p": "You pull a book 1 metre straight, then 2 metres along a wiggly path, with the same pull. Which costs more? Can any be got back?",
      "lines": 3,
      "a": "The wiggly path costs about twice as much. None can be got back, because the work goes into rubbing and heat.",
      "why": "Work against friction depends on the road and is not returned.",
@@ -2255,7 +2232,7 @@
     },
     {
      "t": "count",
-     "p": "1 kilogram of sugar holds about 17 million joules. About how many times the 1,000 joules of 1 kilogram lifted 100 metres is that?",
+     "p": "1 kilogram of sugar holds about 17 million joules. A kilogram lifted 100 metres holds 1,000. How many times bigger is the sugar's store?",
      "a": "17000",
      "why": "17,000,000 ÷ 1,000 = 17,000.",
      "outcome": 7
@@ -2313,7 +2290,7 @@
     },
     {
      "t": "draw",
-     "p": "Draw the landscape for sugar and oxygen: a valley they sit in, a hill, and a lower valley of carbon dioxide and water. Mark the trigger.",
+     "p": "Draw the landscape for sugar and oxygen: their valley, a hill, and a lower valley of carbon dioxide and water. Mark the trigger.",
      "a": "A high valley on the left with sugar and oxygen, a hill in the middle, and a lower valley on the right with carbon dioxide and water, with an arrow marking a small push up the hill.",
      "why": "The trigger helps only to climb the hill, and the drop to the lower valley gives out the energy.",
      "outcome": 6
@@ -2365,7 +2342,7 @@
   },
   {
    "t": "mcq",
-   "p": "Two children count the energy of the same stone on a roof. One gets 100 joules and the other 30. Both counted correctly. How?",
+   "p": "Two children count the energy of one stone on a roof. One gets 100 joules, the other 30. Both are right. How?",
    "opts": [
     "One of them made an arithmetic slip",
     "Energy numbers change every second",

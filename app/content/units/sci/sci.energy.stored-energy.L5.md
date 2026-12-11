@@ -149,7 +149,7 @@ Sugar and oxygen sit together in a kitchen for years and do not react. There is 
 ### A bound thing has less stored energy than a free one, and leaving the Earth costs about 62 million joules for each kilogram · *defined*
 **Definition:** If we count the zero of gravity's store at an infinite distance, every thing held by the Earth has a negative store. The energy needed to escape is the energy to climb back up to zero.
 
-To lift a kilogram 100 metres costs about 1,000 joules, as the first sum showed. But the Earth's pull weakens with distance, so the rule of 10 times height fails far up. To go all the way out and never return, each kilogram needs about 62.6 million joules. That is about 62,000 times the cost of a lift of 100 metres. A thing given that much movement energy at the surface is going at 11.2 kilometres each second, which is the escape speed. In this choice of zero, a bound thing has a negative number, and a free thing zero. India's Chandrayaan-3 spacecraft landed near the Moon's south pole on 23 August 2023, after long burns that climbed out of the Earth's store step by step.
+To lift a kilogram 100 metres costs about 1,000 joules, since 10 times 1 times 100 is 1,000. But the Earth's pull weakens with distance, so the rule of 10 times height fails far up. To go all the way out and never return, each kilogram needs about 62.6 million joules. That is about 62,000 times the cost of a lift of 100 metres. A thing given that much movement energy at the surface is going at 11.2 kilometres each second, which is the escape speed. In this choice of zero, a bound thing has a negative number, and a free thing zero. India's Chandrayaan-3 spacecraft landed near the Moon's south pole on 23 August 2023, after long burns that climbed out of the Earth's store step by step.
 - e.g. A satellite in orbit is bound, so its total store is negative. Giving it more energy lifts it to a higher orbit.
 - e.g. Aditya-L1, India's mission to study the Sun, launched on 2 September 2023, with Nigar Shaji of Tamil Nadu as its project director.
 - e.g. Moving a kilogram to a high orbit of about 36,000 kilometres, where weather satellites sit, takes much more energy than a low orbit.
@@ -207,9 +207,9 @@ The Vaisheshika thinkers of India listed three kinds of impressions left in a bo
 ## Roots
 You have counted the stores of height and stretch and followed them to the forces behind. Now we ask what a store that depends on a place and not a road tells us about ourselves and the world.
 
-**Deep truth.** In the Nail Pendulum test, the bob swung down, met a pencil that shortened its thread, and climbed to nearly the same height as it started. The road changed, and the climb did not. So the stored energy of height belongs to a place, and not to the road the thing took to get there. A dragged book is different, because a longer road costs more and the extra cannot be got back.  
+**Deep truth.** In the Nail Pendulum test, the bob should swing down, meet a pencil that shortens its thread, and climb to nearly the same height as it started. The road changed, and the climb did not. So the stored energy of height belongs to a place, and not to the road the thing took to get there. A dragged book is different, because a longer road costs more and the extra cannot be got back.  
 *Habit it breaks:* We say a thing 'has' so much energy, as if it were a bag the thing picked up along its journey. The test shows that the stored energy of height depends only on where the thing now is.  
-*Evidence:* In the Nail Pendulum test, the bob rose to about the same height with the pencil in two or three different places. If your bob fell a little short each time, that is the air and the thread taking a small share.
+*Evidence:* In the Nail Pendulum test, the bob should rise to about the same height with the pencil in two or three different places. If your bob fell a little short each time, that is the air and the thread taking a small share.
 
 - *who am i:* Some of what you hold, such as the height you stand at, depends only on where you are now. Some depends on the road you took, as heat does after a long rub. Both are in you, and neither tells the whole story of who you are.
 - *what is life:* A living being holds stores of height, stretch, food and charge, and keeps them charged from outside, as a cell charges its dam of protons. Life is a way of keeping stores topped up and letting them fall slowly, by steps, behind small hills that enzymes can lower.
@@ -498,7 +498,7 @@ Ishita wrote a note in her book on the bus home. The energy was in the place, sh
    **Answer:** The stored energy of height depends only on the height. The bob gave up its store as it fell and got it back as it rose, and the shorter thread only changed the road. A little is lost to the air and thread.. *Why:* A force that gives back the work whatever the road lets a store depend only on place.
 8. (write) A friend says, 'This stone has exactly 300 joules of energy.' What is missing from what she says?  
    **Answer:** Where she counts the height from. The zero of stored energy is a choice, and only the change in energy, when the stone moves, is fixed.. *Why:* The number depends on the zero chosen, so a number needs a starting place.
-9. (draw) Draw a pendulum released from a high mark with a pencil below its pivot. Mark the release height and where the bob reaches on the other side.  
+9. (draw) Draw a pendulum with a pencil below its pivot. Mark the release height and where the bob reaches on the far side.  
    **Answer:** A thread from a pivot, a lower pencil on the line below it, a bob at the release height on one side, and a bob at about the same height on the other, with a dotted line joining the two heights.. *Why:* The bob returns to nearly the same height whatever the pencil's place.
 10. (perspective) Where is the energy of a lifted stone held?  
    **Answer:** Answers vary. A strong answer says that the first wording is short but hides the Earth, and the second is longer but says what changes if either one moves.. *Why:* Both agree on the sums. They differ in what they say the energy belongs to.
@@ -518,7 +518,7 @@ Ishita wrote a note in her book on the bus home. The energy was in the place, sh
 1. (mcq) A 50-kilogram student climbs 3 floors of 3 metres each. About how much energy is stored in her height?  
    Options: 450 joules / 1,500 joules / 4,500 joules / 150 joules  
    **Answer:** 4,500 joules. *Why:* The height is 9 metres. 10 × 50 × 9 = 4,500.
-2. (fill) A 4-kilogram pot sits on a shelf 1.5 metres above a table, and the table is 0.5 metre above the floor. Counted from the floor, the pot's store is ____ joules.  
+2. (fill) A 4-kilogram pot is on a shelf 1.5 metres above a table. The table is 0.5 metre above the floor. Counted from the floor, the pot stores ____ joules.  
    **Answer:** ['80']. *Why:* The height is 2 metres. 10 × 4 × 2 = 80.
 3. (truefalse) A bob that comes back a little lower each swing has lost energy to the air and thread, which cannot give it back.  
    **Answer:** True. *Why:* True. Rubbing takes energy and does not return it.
@@ -560,7 +560,7 @@ Ishita wrote a note in her book on the bus home. The energy was in the place, sh
 4. (mcq) Rohan counts a stone's energy from the floor and Salma from the table. They will agree on  
    Options: its stored energy on the table / its stored energy on the floor / its stored energy on the roof / the energy given out when it falls from the table to the floor  
    **Answer:** the energy given out when it falls from the table to the floor. *Why:* Each counts from a different zero, so their numbers for the stored energy differ. The change is the same.
-5. (write) You pull a book 1 metre straight, then along a wiggly path of 2 metres, with the same pull. Which costs more, and can any be got back?  
+5. (write) You pull a book 1 metre straight, then 2 metres along a wiggly path, with the same pull. Which costs more? Can any be got back?  
    **Answer:** The wiggly path costs about twice as much. None can be got back, because the work goes into rubbing and heat.. *Why:* Work against friction depends on the road and is not returned.
 6. (odd) Which is the odd one out? Stretched spring, lifted bucket, magnets held apart, rubbing hands.  
    **Answer:** Rubbing hands, because friction cannot store energy and the others can. *Why:* Springs, lifted buckets and magnets have forces that give the work back. Rubbing turns it into heat.
@@ -569,7 +569,7 @@ Ishita wrote a note in her book on the bus home. The energy was in the place, sh
    **Answer:** It rolls down to the valley, giving out its stored energy. *Why:* The dip held it only against small pushes. Once over the hump, it moves down.
 8. (write) Why does a diamond last for ever, though graphite is the steadier form at the surface?  
    **Answer:** A very high hill lies between diamond and graphite, so the change is far too slow to see. Diamond is metastable.. *Why:* A store can last for ever behind a hill that is high enough.
-9. (count) 1 kilogram of sugar holds about 17 million joules. About how many times the 1,000 joules of 1 kilogram lifted 100 metres is that?  
+9. (count) 1 kilogram of sugar holds about 17 million joules. A kilogram lifted 100 metres holds 1,000. How many times bigger is the sugar's store?  
    **Answer:** 17000. *Why:* 17,000,000 ÷ 1,000 = 17,000.
 10. (match) Match each change to its effect on a spring's stored energy.  
    **Answer:** stretch doubled → energy four times as big; stiffness doubled, same stretch → energy twice as big; stretch halved → energy a quarter as big; stretch tripled → energy nine times as big. *Why:* Energy goes with the stretch squared and with the stiffness.
@@ -577,7 +577,7 @@ Ishita wrote a note in her book on the bus home. The energy was in the place, sh
    **Answer:** Answers vary. A strong answer sees that everyday talk is useful and short, and the careful way avoids a wrong picture.. *Why:* Both give the same numbers. They differ in how they picture what the energy belongs to.
 12. (write) A friend says a thundercloud, a sweet and a bent bamboo store energy in completely different ways. Argue that they share something.  
    **Answer:** Each is an arrangement held by a force that resists a change. The cloud holds charges apart, the sweet holds atoms joined, and the bamboo holds atoms stretched. When released, each gives the energy back.. *Why:* One idea, a force holding an arrangement, covers all three.
-13. (draw) Draw the landscape for sugar and oxygen: a valley they sit in, a hill, and a lower valley of carbon dioxide and water. Mark the trigger.  
+13. (draw) Draw the landscape for sugar and oxygen: their valley, a hill, and a lower valley of carbon dioxide and water. Mark the trigger.  
    **Answer:** A high valley on the left with sugar and oxygen, a hill in the middle, and a lower valley on the right with carbon dioxide and water, with an arrow marking a small push up the hill.. *Why:* The trigger helps only to climb the hill, and the drop to the lower valley gives out the energy.
 14. (truefalse) A match gives the energy that a burning spoon of sugar releases.  
    **Answer:** False. *Why:* False. The match gives only the small push over the hill. The sugar's own store is released.
@@ -596,7 +596,7 @@ Ishita wrote a note in her book on the bus home. The energy was in the place, sh
 2. (mcq) A 4-kilogram pot is lifted onto a shelf 1.5 metres high. About how much energy does it store?  
    Options: 60 joules / 6 joules / 5.5 joules / 15 joules  
    **Answer:** 60 joules. *Why:* 10 × 4 × 1.5 = 60. Choosing 6 leaves out the 10 joules for each kilogram and metre, and 15 leaves out the mass.
-3. (mcq) Two children count the energy of the same stone on a roof. One gets 100 joules and the other 30. Both counted correctly. How?  
+3. (mcq) Two children count the energy of one stone on a roof. One gets 100 joules, the other 30. Both are right. How?  
    Options: One of them made an arithmetic slip / Energy numbers change every second / Stones have different energy in different cities / They counted height from different zeros, and only the change is fixed  
    **Answer:** They counted height from different zeros, and only the change is fixed. *Why:* The zero of stored energy is a choice. What nature fixes is the change when the stone moves, which is the same for both.
 4. (mcq) A book falls from a desk to the floor. Which number does not depend on where you count the zero?  

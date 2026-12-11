@@ -1,0 +1,585 @@
+{
+ "unit": "sci.light.invisible-light.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.1.title",
+   "value": "The Distance Test: how far away can two dots still be told apart?"
+  },
+  {
+   "op": "set",
+   "path": "buy.0.why",
+   "value": "For the dot chart in the Wide Window Test and the Distance Test. About ₹20 to ₹60."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "Wavelength is the distance from one wave crest to the next. A radio wave of the kind used to look at hydrogen gas is about 21 centimetres long. A microwave is about a millimetre to a few centimetres. Infrared is about a thousandth of a millimetre long, and visible light is about half that, from 0.4 to 0.7 thousandths of a millimetre. Ultraviolet is shorter, X-rays are about the size of an atom, and gamma rays are smaller still. Different things send out different waves. Cool gas and dust give out radio waves and infrared. Stars give out visible and ultraviolet light. Gas heated to millions of degrees gives out X-rays. The most violent events give out gamma rays. A telescope that reads one rung shows one part of the story."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.one_view",
+   "value": "The order and sizes of the spectrum are measured and agreed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "In 1932, Karl Jansky, an engineer at Bell Laboratories in the United States, was hunting for the source of static that spoiled radio calls. He found a faint hiss that rose and fell every day, and he traced it to the direction of the centre of the Milky Way. In 1937, the engineer Grote Reber built a dish 9 metres wide in his own backyard. He used it to make the first maps of the radio sky. In Australia, the physicist Ruby Payne-Scott studied radio waves from the Sun. In 1951 she had to leave her permanent job, because the rules of her time did not let married women keep one. Her work is only now being widely credited."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.2",
+   "value": "Radio waves from space carry very little power, so dishes need a wide area and very sensitive amplifiers."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Hydrogen is the commonest atom in the universe, and most of it is cold and dark. It does not shine in visible light. But in 1944, Hendrik van de Hulst, a Dutch student, worked out that hydrogen atoms should give out a radio wave 21 centimetres long. Each atom does so only once in about ten million years. But there are so many atoms in space that the whole sky glows faintly. In 1951, researchers in the United States, the Netherlands and Australia found the signal. Radio telescopes then mapped the spiral arms of our own galaxy, which cannot be seen from inside in visible light because dust blocks the view. The same wavelength is used to study the gas in distant galaxies, and to look back to a time before the first stars."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.1",
+   "value": "The Ooty telescope has been used to study how radio sources twinkle as gas blowing out from the Sun passes in front of them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.2",
+   "value": "The Square Kilometre Array is being built in South Africa and Australia, with thousands of dishes and antennas. India takes part in the project."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "The air blocks ultraviolet light, so ultraviolet telescopes must fly in space. Very hot young stars give out a lot of it. AstroSat's Ultra Violet Imaging Telescope looks at galaxies in ultraviolet. Its X-ray instruments watch black holes and neutron stars. All of them look at the same time. So a flare in X-rays can be matched with a change in ultraviolet and visible light at the same moment. In 2020, a team led by Kanak Saha, of the Inter-University Centre for Astronomy and Astrophysics in Pune, reported extreme ultraviolet light from a galaxy called AUDFs01. The light left it about 9.3 billion years ago, so it is one of the farthest galaxies seen in this way. On 1 January 2024, India launched XPoSat. It studies how the X-rays from black holes and neutron stars are polarised."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Now think of what the air means for building a telescope. Radio waves of most lengths and visible light come through, and so radio dishes and optical telescopes can stand on the ground. For infrared, water vapour in the air is the problem, so infrared telescopes go to places that are high and dry. India's Indian Astronomical Observatory at Hanle in Ladakh stands at about 4,500 metres. For ultraviolet, X-rays and gamma rays, the air is a wall, so only space will do. A telescope on the ground also fights twinkling, which is the air's motion, and radio dishes must avoid mobile phones and TV towers. A good radio site is a place where few people live."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "The Vaisheshika tradition, which goes back to Kanada, taught that light and heat belong to a single element called tejas. Fire gives both, and the Sun gives both. Modern physics found that the Sun's heat reaches us as infrared light, a close cousin of visible light. In 1800 CE William Herschel put a thermometer past the red end of a sunbeam's colours. It grew warm. The old view was not a theory of waves. It was a careful way to sort what the senses show: what lights the world also warms it. Other traditions told it differently. Ibn al-Haytham, writing in Cairo about 1021 CE, argued that light travels from objects into the eye. In China, the Mohist writers of the 4th and 3rd centuries BCE described light travelling in straight lines."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Mauna Kea is a volcano on the island of Hawaii. It is one of the best places on Earth to put a telescope, because it is high, dark and dry. It is also sacred to many Native Hawaiians. About a dozen observatories already stand on the summit. A plan to build another, the Thirty Meter Telescope, was due to start work in 2015 and again in 2019. Each time, many people sat on the road to stop the work, and called themselves protectors. Some scientists, including some Hawaiians, supported the plan. The telescope has not yet been built. The question is not only a matter of science. It asks who decides what is done with a place, and how the gains and costs are shared. India is a partner in the project."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of history, people thought the sky was only what the eye saw. In 1800 CE, William Herschel put a thermometer beyond the red end of a prism's colours and found it grew warm. So there was light we could not see. In 1932 CE, Karl Jansky found radio waves coming from the Milky Way. In 1937 CE, Grote Reber built a dish in his own backyard and made the first radio maps of the sky. Ruby Payne-Scott, in Australia, helped to show that the Sun gives out radio bursts. She had to leave her post in 1951, because the rules of her time did not let married women keep one. In 1967 CE, Jocelyn Bell found the first pulsar in a long paper chart. In 1962, Riccardo Giacconi's rocket found the first X-ray source beyond the Sun. India built the Ooty telescope in 1970, and the GMRT in the 1990s, led by Govind Swarup. Each step came from a person who looked at an odd signal and would not wave it away."
+  },
+  {
+   "op": "set",
+   "path": "story.text.7",
+   "value": "'The same kind, a longer kind. Stars like this one were first noticed by a student, long ago, in miles of paper. She saw a small scruff that kept returning, and she did not let it go.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.11",
+   "value": "'Each dish catches the same wave a moment apart. A computer lines up the moments. It is like many people clapping in a field, and you work out where the clap began from the order in which they hear it.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.12",
+   "value": "The rain stopped. A shaft of light came through the window and fell on the dial. Thenmozhi looked up. 'Does it pick up everything?'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.13",
+   "value": "'Never,' said Mariamma. 'Every telescope misses something. Ours misses the far end of the spectrum, and anything that is faint and small. A telescope in space catches the X-rays that never reach us. Another reads the heat from cold dust. Each shows part of the Crab, the cloud this star lives in. In one picture the cloud is a ball of fire, in another a smooth glow, in another a thread of gas. Not one is the cloud. Together they tell you more.'"
+  },
+  {
+   "op": "set",
+   "path": "story.ask.0",
+   "value": "If every telescope misses something, what might the sky be showing us that no one has built a telescope to catch?"
+  },
+  {
+   "op": "set",
+   "path": "spotted.3.text",
+   "value": "Hold the back of your hand near a wall that the afternoon Sun has warmed, without touching it. Notice the heat, which is infrared reaching your skin. Never look at the Sun."
+  },
+  {
+   "op": "set",
+   "path": "jokes.1",
+   "value": {
+    "j": "What do you call a telescope made from a pinhole?",
+    "a": "A very small window on a very big sky."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.3",
+   "value": {
+    "j": "Why did the radio astronomer move her dish away from the town?",
+    "a": "The mobile phones were drowning out the galaxies."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.5",
+   "value": {
+    "j": "What did the infrared astronomer say about her cold telescope?",
+    "a": "'It works best when it is the coolest thing in the room.'"
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.7",
+   "value": {
+    "j": "Why did the astronomer bring a ruler to the radio telescope?",
+    "a": "To measure the long waves, all 21 centimetres of them."
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.title",
+   "value": "The Distance Test: how far away can two dots still be told apart?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.question",
+   "value": "How far away can you stand before two dots run together, and does the answer follow the gap between them?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.predict",
+   "value": "Guess before you start. If you double the gap between two dots, will you be able to stand twice as far away, or the same distance? Say why you think so."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.fair_test",
+   "value": "The same eye, the same light and the same pair of dots are used for each distance. Only the distance changes. Each pair is tried three times, and the middle value is used."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.safety",
+   "value": "Look only at the paper chart. Always walk forwards towards the chart, never backwards. Keep the floor clear of bags and chairs."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.context",
+   "value": "In this test you start far from pairs of dots and walk towards them until they split in two. You find that the distance grows in step with the gap, which shows that the eye is limited by an angle."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.do",
+   "value": "Stand far from the chart, where the pair looks like one dot. Face the chart and walk slowly towards it, one metre at a time, until the pair first looks like two. Write that distance. Do each pair three times. If the pair still looks like one from the farthest spot you can reach, write 'less than' and that distance."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.say",
+   "value": "At which distance did each pair split in two? Is the distance in step with the gap?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.kid",
+   "value": "Walk towards each pair until the dots split in two. Write the distance."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.parent",
+   "value": "A normal eye should manage about 3 metres for a 1 millimetre gap, about 7 metres for 2 millimetres and about 10 metres for 3 millimetres. Eyes and light differ, and glasses are worn as usual. The pair can look like one at a distance and split in two just before it. Stop at the first distance where you see two."
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.opts.2",
+   "value": "Radio wave, then visible light"
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.opts",
+   "value": [
+    "Visible light",
+    "Infrared",
+    "Ultraviolet"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.opts",
+   "value": [
+    "X-ray, then radio wave",
+    "Radio wave, then X-ray",
+    "Radio wave, then visible light"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.opts",
+   "value": [
+    "It does not change",
+    "It is 10 times coarser",
+    "It is 10 times finer"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.opts",
+   "value": [
+    "Radio waves are faster",
+    "Radio waves are far longer than light waves",
+    "Radio waves are brighter"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts",
+   "value": [
+    "They share one mirror",
+    "They are all pointed at the Sun",
+    "Their signals are timed and added together"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.opts",
+   "value": [
+    "The air blocks X-rays",
+    "X-rays are too slow",
+    "X-rays need a dark room"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "Mountains are warmer",
+    "Water vapour in the air soaks up infrared",
+    "Infrared is faster there"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts",
+   "value": [
+    "A spinning neutron star whose beam sweeps past",
+    "A signal from a ship",
+    "A mistake in the paper"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts",
+   "value": [
+    "The nebula changes colour each day",
+    "The pictures are faked",
+    "Each kind of light shows different material in it"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "The holes are much smaller than the waves",
+    "Mesh is shiny",
+    "Waves cannot pass through metal"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts",
+   "value": [
+    "Radio telescopes only work in the dark",
+    "Radio telescopes work in the day and at night",
+    "Radio telescopes need clear skies"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts",
+   "value": [
+    "Both are wrong",
+    "The first method is right",
+    "It is still not known why"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11.opts.1",
+   "value": "Its own heat would glow in infrared and drown out faint stars"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5",
+   "value": {
+    "t": "truefalse",
+    "p": "A telescope that uses waves twice as long, with the same mirror, sees finer detail.",
+    "a": "False",
+    "why": "False. The finest detail goes with the wavelength divided by the width, so longer waves give coarser detail.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7",
+   "value": {
+    "t": "write",
+    "p": "Why does a 1-metre radio dish give a blurrier picture than a 1-metre mirror telescope?",
+    "lines": 3,
+    "a": "Radio waves are far longer than light waves. Detail goes with the wavelength divided by the width, so the same width gives much coarser detail for radio.",
+    "why": "The rule is the same for all light.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8",
+   "value": {
+    "t": "mcq",
+    "p": "The GMRT has thirty dishes spread over 25 kilometres. How sharp is the whole group?",
+    "opts": [
+     "As sharp as one dish 45 metres wide",
+     "As sharp as one dish 25 kilometres wide",
+     "As sharp as thirty dishes piled up"
+    ],
+    "a": 1,
+    "why": "A computer adds the signals with exact delays, so the group is as sharp as one dish as wide as the spread.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7",
+   "value": {
+    "t": "truefalse",
+    "p": "The 21 centimetre signal of hydrogen can be seen by eye through a big enough telescope.",
+    "a": "False",
+    "why": "False. It is a radio wave, and no eye can see it. A radio telescope turns it into a map.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5",
+   "value": {
+    "t": "mcq",
+    "p": "A radio astronomer sees a signal that repeats every 1.3 seconds in one telescope only. What should she do first?",
+    "opts": [
+     "Delete it as noise",
+     "Announce a new discovery at once",
+     "Check whether another telescope sees it too"
+    ],
+    "a": 2,
+    "why": "A signal seen in one instrument could be a fault. A second telescope shows whether it comes from the sky.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0.opts",
+   "value": [
+    "Gamma rays",
+    "Visible light",
+    "Radio waves"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4.opts",
+   "value": [
+    "A wider hole",
+    "A dimmer light",
+    "A smaller hole"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.opts",
+   "value": [
+    "As sharp as one dish 45 metres wide",
+    "As sharp as one dish 25 kilometres wide",
+    "As sharp as thirty dishes piled up"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11.opts",
+   "value": [
+    "The cold makes the mirror bigger",
+    "Cold light travels faster",
+    "Its own heat would glow in infrared and drown out faint stars"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.opts",
+   "value": [
+    "It must be hundreds of metres wide",
+    "It must be as wide as an eye",
+    "It needs no width at all"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.4.opts",
+   "value": [
+    "The air makes X-rays bend",
+    "X-rays are too faint",
+    "X-rays that reached the ground would harm living cells"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.4.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.6.opts",
+   "value": [
+    "Only the visible picture is true",
+    "Each kind of light shows a different part of the same thing",
+    "The pictures are mistakes"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.6.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.opts",
+   "value": [
+    "Their radio waves drown out the faint signals from space",
+    "They make the dish heavier",
+    "They make the dish turn"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.opts",
+   "value": [
+    "Delete it as noise",
+    "Announce a new discovery at once",
+    "Check whether another telescope sees it too"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.opts",
+   "value": [
+    "As wide as the Earth",
+    "As wide as the Moon",
+    "As wide as one dish"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.opts",
+   "value": [
+    "Use a longer wavelength",
+    "Use a shorter wavelength",
+    "Use a smaller dish"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.a",
+   "value": 1
+  }
+ ]
+}

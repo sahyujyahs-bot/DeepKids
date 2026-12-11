@@ -230,9 +230,9 @@ In India, the idea of five great elements, called the pancha mahabhuta, names ea
 ## Roots
 You have drawn a map of water and watched cold water bubble. Now we ask what a map of states tells us about things, ourselves and the world.
 
-**Deep truth.** In the Cold Boil Test, cold water bubbled when you pulled the plunger, though no heat was added. In this lesson's numbers, water boils at 100 in Chennai, at 88 in Leh and at about 70 on Everest. So water has not one boiling point but a whole line of them, one for each pressure. The number 100 belongs to water and the air of the seashore together.  
+**Deep truth.** In the Cold Boil Test, cold water should bubble when you pull the plunger, though no heat is added. In this lesson's numbers, water boils at 100 in Chennai, at 88 in Leh and at about 70 on Everest. So water has not one boiling point but a whole line of them, one for each pressure. The number 100 belongs to water and the air of the seashore together.  
 *Habit it breaks:* We say 'the boiling point of water' as if it were a fixed fact about water, like its colour. That hides the other half of the pair, which is the air around it. The words melting point and freezing point hide it too.  
-*Evidence:* In the Cold Boil Test, water at room temperature gave bubbles when the pressure on it was lowered. Some of the bubbles may have been air. If your bubbles were different, write down what you saw and count them.
+*Evidence:* In the Cold Boil Test, water at room temperature should give bubbles when the pressure on it is lowered. Some of the bubbles may be air. If your bubbles were different, write down what you saw and count them.
 
 - *who am i:* Your own body is a spot on the map. The water in you stays liquid only because you live at a certain pressure and heat. About 19 kilometres up, the water in your mouth would begin to boil. So you are not apart from the air and the heat around you. You are what water and air make together at this spot.
 - *what is life:* Every living being we know has water inside that must stay liquid. A microbe at a hot vent, a fish under a cold lake and a leaf on a tree each live on their own part of the map. Life is found on many parts of the map, held in place by effort.
@@ -534,7 +534,7 @@ On the bus home Hamsa drew the map again on the back of her ticket. She marked t
 15. (truefalse) Above the critical point, water boils in the usual way.  
    **Answer:** False. *Why:* False. Above the critical point there is no boiling, only one smooth fluid.
 ### Pushes, points and uses (stretch) (stretch, 15 questions)
-1. (mcq) At 30 degrees Celsius, water's own push is about 4.2 kilopascals. The push on a little water falls to 3 kilopascals. What happens?  
+1. (mcq) At 30 degrees Celsius, water's own push is about 4.2 kilopascals. The push on the water falls to 3. What happens?  
    Options: Nothing, because 30 degrees is far below 100 / It freezes, because the pressure is low / It boils, because its own push is bigger than the push around it / It boils only if it is heated too  
    **Answer:** It boils, because its own push is bigger than the push around it. *Why:* Boiling needs the water's own push to be at least the push around it. At 3 kilopascals around, 4.2 is more than enough.
 2. (fill) Water at 200 kilopascals boils at about ____ degrees Celsius.  
@@ -554,7 +554,7 @@ On the bus home Hamsa drew the map again on the back of her ticket. She marked t
    **Answer:** At twice the push, water boils at about 120 degrees, hotter than the 100 of an open pot. Germs die faster in hotter steam.. *Why:* Raising the pressure raises the boiling point, so the steam is hotter.
 9. (write) Why does squeezing ice make it melt a little colder, while squeezing candle wax makes it melt hotter?  
    **Answer:** Ice takes more room than the same water, so squeezing helps the water form. Wax takes less room as a solid, so squeezing helps the solid and the wax needs more heat to melt.. *Why:* Squeezing favours whichever state takes less room.
-10. (draw) Draw a graph with temperature across and boiling pressure up. Points: 20 degrees at 2.3, 60 at 19.9, 100 at 101.3 and 120 at 198.5 kilopascals.  
+10. (draw) Graph boiling pressure against temperature. Points: 20 degrees at 2.3, 60 at 19.9, 100 at 101.3 and 120 at 198.5 kilopascals.  
    **Answer:** A curve that starts low and flat and bends upward, rising faster and faster to the right.. *Why:* Water's own push grows quickly as it warms, so each 20 degrees adds more than the last.
 11. (perspective) Is there a real boundary between liquid and gas above the critical point?  
    **Answer:** Answers vary. No view is marked right. A strong answer names a property that could jump or change quickly along the line.. *Why:* Scientists still argue about this, and the answer may depend on what you choose to measure.
@@ -574,14 +574,14 @@ On the bus home Hamsa drew the map again on the back of her ticket. She marked t
    **Answer:** Boiling needs the water's own push to match the push around it, and pulling the plunger lowers that. *Why:* Boiling depends on both pushes. Pulling the plunger takes the push on the water down to meet the water's own push.
 2. (truefalse) A cup of tea made with water boiling at about 70 degrees on Everest is weaker than a cup made at sea level.  
    **Answer:** True. *Why:* Tea needs water hotter than 70 degrees to give its full taste, and water on Everest cannot be hotter than its boiling point there.
-3. (fill) Water boils about 1 degree lower for each 300 metres. For Leh at 3,500 metres, the rule gives about ____ degrees Celsius, to the nearest whole number.  
+3. (fill) Water boils about 1 degree lower for each 300 metres. At Leh, 3,500 metres up, it boils at about ____ degrees Celsius.  
    **Answer:** ['88']. *Why:* 3,500 ÷ 300 = 11.7, and 100 − 11.7 = 88.3, which rounds to 88.
-4. (mcq) Water at 5 degrees Celsius sits under a push of 0.5 kilopascals. Water's own push at 5 degrees is about 0.87. What is the water?  
+4. (mcq) Water at 5 degrees Celsius has 0.5 kilopascals pushing on it. Its own push is about 0.87. What is the water?  
    Options: Liquid, because 5 degrees is cold / Ice, because the pressure is low / Vapour, because the push around it is less than its own push / On the triple point  
    **Answer:** Vapour, because the push around it is less than its own push. *Why:* When the push around is less than water's own push at that temperature, water boils away to vapour.
 5. (write) Camphor tablets shrink in an open box, but there is never a puddle. Explain with the map.  
    **Answer:** At room temperature camphor is a solid, and its particles slowly leave as vapour that the open air carries away. The tablet shrinks and never becomes liquid, which would need much more heat.. *Why:* A solid that is far below its melting point can still lose vapour slowly, and the air carries it off.
-6. (odd) Which does not lead water to boil? Heating the pot, pulling a syringe plunger, taking the pot up a mountain, squeezing the water harder.  
+6. (odd) Which does not lead water to boil? Heating it, pulling a syringe plunger, going up a mountain, or squeezing it harder.  
    **Answer:** Squeezing the water harder, because more pressure raises the boiling point. *Why:* The first three move the water right or down on the map towards boiling. More pressure moves it up, away from boiling.
 7. (mcq) Which is true about the melting line of water?  
    Options: It leans the opposite way to most substances, so squeezed ice melts a little colder / It leans the same way as most substances / It is perfectly flat / It stops at the triple point  
@@ -594,7 +594,7 @@ On the bus home Hamsa drew the map again on the back of her ticket. She marked t
    **Answer:** the triple point of water → 0.01 degrees and about 0.6 kilopascals; the critical point of water → 374 degrees and about 22,000 kilopascals; carbon dioxide's triple point → about minus 57 degrees and 5 times the air's push; helium at the air's pressure → stays liquid down to the coldest temperatures. *Why:* Each substance has its own map and its own special points. Helium never freezes at the air's pressure.
 11. (perspective) What did early thinkers say about how matter changes?  
    **Answer:** Answers vary. A strong answer says neither used numbers for temperature and pressure. The atom view is nearer to the idea of particles, and Aristotle's swapping of qualities is like moving on a map.. *Why:* Both were first attempts. The phase map adds measured numbers that old views lacked.
-12. (write) Why do some scientists say there is no sharp line between liquid and gas past the critical point, while others say there is a faint one?  
+12. (write) Why do some scientists see no line between liquid and gas past the critical point, and others a faint one?  
    **Answer:** Past the critical point there is no sudden jump, so some say the change is smooth. Others find a narrow band where properties change fastest and call it the Widom line. The answer depends on what you choose to measure.. *Why:* Scientists still argue about this, and both views have evidence.
 13. (draw) Draw the map for a substance whose triple-point pressure is above the air's pressure. Mark the air's pressure with a line.  
    **Answer:** A map with the triple point high above a horizontal line for air's pressure. Along the air's line, the solid region sits next to the vapour region, with no liquid between.. *Why:* Below the triple-point pressure there is no liquid region, so a solid goes straight to vapour.

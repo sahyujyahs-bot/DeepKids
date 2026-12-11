@@ -1,0 +1,35 @@
+{
+ "unit": "sci.states.phase-maps.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.p",
+   "value": "At 30 degrees Celsius, water's own push is about 4.2 kilopascals. The push on the water falls to 3. What happens?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.p",
+   "value": "Graph boiling pressure against temperature. Points: 20 degrees at 2.3, 60 at 19.9, 100 at 101.3 and 120 at 198.5 kilopascals."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.p",
+   "value": "Water boils about 1 degree lower for each 300 metres. At Leh, 3,500 metres up, it boils at about ____ degrees Celsius."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.p",
+   "value": "Water at 5 degrees Celsius has 0.5 kilopascals pushing on it. Its own push is about 0.87. What is the water?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.p",
+   "value": "Which does not lead water to boil? Heating it, pulling a syringe plunger, going up a mountain, or squeezing it harder."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.p",
+   "value": "Why do some scientists see no line between liquid and gas past the critical point, and others a faint one?"
+  }
+ ]
+}

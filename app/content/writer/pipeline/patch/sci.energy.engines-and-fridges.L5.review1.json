@@ -1,0 +1,95 @@
+{
+ "unit": "sci.energy.engines-and-fridges.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Take a gas that pushes out at 300 kilopascals and is pushed back at 100. Why was it lower on the way back? Because the gas was cooled. A gas in a fixed room pushes in proportion to its kelvin temperature, as the lesson on gases showed. Cool a gas from 900 kelvin to 300 and its push falls to a third. If the gas stayed hot, the return would need 300 kilopascals, the same as the push out. Then the work in would equal the work out, and the net work would be nothing. So an engine needs two places. A hot place makes the gas push hard. A cold place makes the return cheap. The heat that goes to the cold place is the heat the engine cannot turn into work."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Think of the perfect engine. Heat entered it with no gap in temperature, and left it the same way. But heat only flows across a gap in temperature. For heat to flow into the gas at a useful rate, the gas must be a little colder than the hot side. For heat to flow out, the gas must be a little hotter than the cold side. These gaps waste part of the fall. In a car engine, about a third of the fuel's energy leaves with the cooling water, about a third with the hot exhaust and about a quarter or less moves the car. Some is lost to rubbing in the bearings and pistons. A perfect engine would have to run with no gaps, which means running infinitely slowly."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.perspectives.0.explanation",
+   "value": "Each worked out the share at greatest power for a nuclear power station, one in the Soviet Union and the other in France. Their papers were not widely read outside their own countries."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "An air conditioner's outdoor unit blows out warm air, which is the heat from the room plus the work the electricity did."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.2",
+   "value": "An open door or window lets heat flow back in, so the machine must move it again and the electricity bill rises."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Ice-Water Engine, leaving the bottle in the ice for five minutes should give a bigger lift than leaving it for one minute. But the one-minute rounds should give more lift each minute. So an engine that waits until everything has settled does the most in each round and the least in each hour. To get work quickly, an engine must waste some of its heat. Carnot's best share belongs to an engine that never hurries."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We speak of 'the efficiency of an engine' as one fixed number, like its weight. The test should show that the number changes with how fast the engine is run."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In the Ice-Water Engine, a short wait should give a smaller lift in each round but more lift in each minute. If your numbers differ, write them down as they are."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "Use only ice water, room-temperature water and the heat of your hands. Use no hot water. Never put the cap on the bottle and warm it, because the balloon must stay as the only lid. The bottle floats, so hold it down with a plate or a second person. Keep the coin away from children under 5."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.safety",
+   "value": "Use only room-temperature water, fridge-cold water, ice water and the heat of your hands. Use no hot water. Never put the cap on the bottle. The bottle floats, so hold it down."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.do",
+   "value": "On day 2, run rounds of 1 and 6 minutes. Write the lifts. If the room is warmer or cooler than on day 1, write that down, because the room's temperature changes the gap."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.kid",
+   "value": "Run rounds of 1 and 6 minutes. Write the lifts and the room's temperature."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.2.parent",
+   "value": "A time constant of 1 minute predicts the lift for each minute as 0.21, 0.22, 0.19, 0.16, 0.14 and 0.12 of the full lift for rounds of 1 to 6 minutes. Your numbers will be noisier. The shape, falling after a short round, should still show."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.constraints.3",
+   "value": "Change one thing at a time and record each change. Keep coins and small parts away from children under 5."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.1",
+   "value": "Join two bottles with a tube, one in ice and one in the room, so that the gap runs the engine all the time. Put the balloon on one of the bottles, so the pair is never sealed."
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts",
+   "value": [
+    "higher, since the kitchen is hotter",
+    "the same, since the box is at the same temperature",
+    "lower, since the gap is bigger",
+    "zero"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.a",
+   "value": 2
+  }
+ ]
+}
