@@ -68,14 +68,14 @@ In the early 1950s CE, the German scientist Gustav Kramer studied starlings kept
 ### The Sun moves across the sky, so a Sun compass needs a clock · *defined*
 **Definition:** The Sun appears to move about 15 degrees each hour on average. A traveller who uses the Sun must allow for this movement with an inner clock.
 
-The Earth turns once in 24 hours, which is 360 degrees. So the Sun appears to move 360 divided by 24, which is 15 degrees, each hour on average. Suppose a bird flies with the Sun on her left at 8 in the morning. Six hours later the Sun has moved about 90 degrees round. If she kept the same angle to the Sun all day, she would curve round in a great circle. She has to allow for the Sun's movement. In the 1950s CE, Klaus Schmidt-Koenig shifted homing pigeons' inner clocks by six hours with artificial light and dark. The pigeons then set off in a direction wrong by about 90 degrees. Their clocks had been fooled.
+The Earth turns once in 24 hours, which is 360 degrees. So the Sun appears to move 360 divided by 24, which is 15 degrees, each hour on average. Suppose a bird flies with the Sun on her left at 8 in the morning. Six hours later the Sun has moved about 90 degrees round. If she kept the same angle to the Sun all day, she would curve round in a big circle. She has to allow for the Sun's movement. In the 1950s CE, Klaus Schmidt-Koenig shifted homing pigeons' inner clocks by six hours with artificial light and dark. The pigeons then set off in a direction wrong by about 90 degrees. Their clocks had been fooled.
 - e.g. The Sun moves about 15 degrees in an hour, about 45 degrees in three hours and about 90 degrees in six hours.
 - e.g. Pigeons whose inner clocks had been shifted by 6 hours set off about 90 degrees from the right direction.
-- e.g. Your own shadow stick can show it: its shadow turns round about 15 degrees each hour on a sunny day. Never look at the Sun to check.
+- e.g. Your own shadow stick shows the shadow turning round the stick the same way all day. Over a whole day the average is 15 degrees an hour, but the turning is faster at some hours and slower at others. Never look at the Sun to check.
 ### Monarch butterflies keep their Sun compass clock in their antennae · *defined*
 **Definition:** A circadian clock is a body's own timer that runs on a cycle of about a day. Monarch butterflies have one in their antennae, and it is needed for steering by the Sun.
 
-Each autumn, monarch butterflies in North America fly south to Mexico, a journey of thousands of kilometres. In 2009 CE, Christine Merlin, Rachel Gegear and Steven Reppert found that the clock genes that time a monarch's day were active in her antennae. When the antennae were painted black so that the clock could not be set by daylight, the butterflies lost their direction. So the Sun compass needs two things: eyes to see where the Sun is, and a clock in the antennae to tell what time it is. Honeybees also keep time as they fly, as Martin Lindauer showed in the 1950s CE. Indian naturalists have long recorded flights of butterflies such as Blue Tigers and Common Crows between the Western Ghats and the plains. How these butterflies steer is not well studied.
+Each autumn, monarch butterflies in North America fly south to Mexico, a journey of thousands of kilometres. In 2009 CE, Christine Merlin, Rachel Gegear and Steven Reppert found that the clock genes that time a monarch's day were active in her antennae. When the antennae were painted black so that daylight could not reach them, the butterflies lost their direction. So the Sun compass needs two things: eyes to see where the Sun is, and a clock in the antennae to tell what time it is. Honeybees also keep time as they fly, as Martin Lindauer showed in the 1950s CE. Indian naturalists have long recorded flights of butterflies such as Blue Tigers and Common Crows between the Western Ghats and the plains. How these butterflies steer is not well studied.
 - e.g. Monarchs with black-painted antennae lost the right direction.
 - e.g. A honeybee returning from a flower allows for how far the Sun has moved since she left the hive.
 - e.g. Blue Tigers and Common Crow butterflies move in large numbers in southern India at certain times of year.
@@ -99,7 +99,7 @@ In the 1960s CE, the American biologist Stephen Emlen studied indigo buntings, s
 ### The Pole Star sits almost at the centre of the turning sky, and its height above the horizon matches your latitude · *defined*
 **Definition:** The Pole Star, also called Dhruva or Polaris, is within about one degree of the point around which the northern sky turns. Its height above the north horizon, in degrees, is about equal to your latitude.
 
-Stars near the centre of the turning sky make small circles, and the Pole Star hardly seems to move. From Kanyakumari, at latitude about 8 degrees north, the Pole Star is about 8 degrees above the northern horizon. From Chennai, at about 13 degrees north, it is about 13 degrees up. From Delhi, at about 29 degrees north, about 29 degrees up. So a traveller who can measure the Pole Star's height can tell how far north she is. In India the star has long been known as Dhruva, the steady one. In many Hindu weddings the couple is shown it as a sign of steadiness. It cannot be seen from the Southern Hemisphere.
+Stars near the centre of the turning sky make small circles, and the Pole Star hardly seems to move. From Kanyakumari, at latitude about 8 degrees north, the Pole Star is about 8 degrees above the northern horizon. From Chennai, at about 13 degrees north, it is about 13 degrees up. From Delhi, at about 29 degrees north, about 29 degrees up. So a traveller who can measure the Pole Star's height can tell how far north she is. In India the star has long been known as Dhruva, the steady one. In many Hindu weddings the couple is shown it as a sign of steadiness. It cannot be seen from most of the Southern Hemisphere.
 - e.g. From Chennai the Pole Star sits low in the north, about 13 degrees above the horizon.
 - e.g. From Delhi it is about 29 degrees up.
 - e.g. Stars near it make small circles in a night, and stars far from it make big ones.
@@ -117,17 +117,17 @@ In 2013 CE, Marie Dacke and her team at Lund University in Sweden studied dung b
 ### The Earth is a giant magnet whose strength and tilt change from place to place · *defined*
 **Definition:** The Earth has a magnetic field that reaches through the air, the ground and every body. Its strength is about 25 to 65 microtesla. Its tilt into the ground, called inclination, runs from level at the magnetic equator to straight down at the magnetic poles.
 
-A compass needle lines up with the Earth's field. The field is weak. A fridge magnet's field at its surface is roughly a hundred times stronger. The field is stronger near the poles, about 60 microtesla, and weaker near the equator, about 25 to 35. The field's lines also tilt into the ground. At the magnetic equator they run level. Near a magnetic pole they dive straight down. In between, they tilt at an angle that changes steadily with latitude. So strength and tilt together can say roughly where you are. The magnetic equator passes close to Thiruvananthapuram. India's first rocket was launched in 1963 CE from Thumba, near there, partly for that reason.
+A compass needle lines up with the Earth's field. The field is weak. A fridge magnet's field at its surface is roughly a hundred times stronger. The field is stronger near the poles, about 60 microtesla, and weaker near the equator, about 25 to 35. The field's lines also tilt into the ground. At the magnetic equator they run level. Near a magnetic pole they dive straight down. In between, they tilt at an angle that changes steadily with latitude. So strength and tilt together can say roughly where you are. The magnetic equator runs across southern India, close to Thiruvananthapuram, and it drifts slowly over the years. India's first rocket was launched in 1963 CE from Thumba, near there, partly for that reason.
 - e.g. A compass needle floating on water turns to line up with the field.
 - e.g. At Thumba, near Thiruvananthapuram, the field lines run almost level.
 - e.g. In northern Europe the field lines dive steeply into the ground, and the field is stronger.
 ### European robins can find their direction from the Earth's magnetic field alone · *defined*
 **Definition:** A magnetic compass lets an animal find direction from the Earth's field, with no sight of the sky. Robins read how steeply the field lines tilt, not which end is north.
 
-In the 1960s CE, Wolfgang Wiltschko and Roswitha Wiltschko, in Frankfurt, put European robins in funnel cages in a closed room. With no sky to see, the birds hopped in the right migration direction. When coils around the cage turned the field, the birds turned too. Then the team reversed only the field's tilt, up or down, and the birds turned round. Reversing the north-south direction alone did nothing. So the robins seemed to read how the lines tilt into the ground. The robins also failed if the field was much stronger or weaker than the local field. This is called an inclination compass, and it works in all weathers.
+In the 1960s CE, Wolfgang Wiltschko and Roswitha Wiltschko, in Frankfurt, put European robins in funnel cages in a closed room. With no sky to see, the birds hopped in the right migration direction. When coils around the cage turned the field, the birds turned too. Then the team reversed only the up-down part of the field, and the birds turned round. Reversing the whole field, both parts together, did nothing. So the robins seemed to read how the lines tilt into the ground. The robins also failed if the field was much stronger or weaker than the local field. This is called an inclination compass, and it works in all weathers.
 - e.g. Robins in a closed room with no sky still hopped in the right migratory direction.
 - e.g. Turning the coils turned the robins' direction by the same amount.
-- e.g. Reversing the tilt of the field turned robins round. Reversing only north and south did not.
+- e.g. Reversing the up-down part of the field turned robins round. Reversing the whole field did not.
 - **Wolfgang and Roswitha Wiltschko, from the 1960s CE:** Birds have a compass that reads the tilt of the Earth's field. It works for them in all weather, and they can use it day or night.
 ### How does a body sense a magnetic field? Three ideas, and none is settled · *debated*
 **Definition:** Scientists agree that some animals sense the Earth's field. They do not agree on how. The main ideas are a light-sensitive protein in the eye, tiny iron crystals, and electricity made by moving through a field.
@@ -142,7 +142,7 @@ One idea is that a protein called cryptochrome in a bird's eye changes with the 
 ### Sea turtles may read a magnetic map as well as a compass · *defined*
 **Definition:** A map tells where you are, and not only which way to face. If the field's strength and tilt differ from place to place, an animal that senses them could tell where she is.
 
-Kenneth Lohmann and Catherine Lohmann, at the University of North Carolina, studied loggerhead sea turtle hatchlings. Hatchlings from Florida swim out to the open Atlantic and travel round it. In 2001 CE, the team put hatchlings in a tank with coils and set the field to match different places on the route. At a field like the Atlantic off Portugal, they swam south-west, which would keep them in the safe warm current. At a field off the north of the route, they swam east. So the field of each place seemed to say 'turn this way here'. Lohmann and his team also suggest that adult turtles find the beach where they hatched by remembering its magnetic signature.
+Kenneth Lohmann and Catherine Lohmann, at the University of North Carolina, studied loggerhead sea turtle hatchlings. Hatchlings from Florida swim out to the open Atlantic and travel round it. In 2001 CE, the team put hatchlings in a tank with coils and set the field to match different places on the route. In three widely separated regions, the hatchlings swam in directions that would help keep them in the currents of the North Atlantic gyre. So the field of each place seemed to say 'turn this way here'. Lohmann and his team also suggest that adult turtles find the beach where they hatched by remembering its magnetic signature.
 - e.g. Hatchlings in a tank swam in different directions when the field was set to match different places on their route.
 - e.g. A turtle's trip round the Atlantic follows a ring of ocean currents.
 - e.g. The field at a beach changes slowly over years, and nesting places shift a little as it does.
@@ -160,23 +160,23 @@ In the 1960s CE and 1970s CE, Arthur Hasler and Allan Scholz studied young coho 
 ### Pigeons learn the land and follow roads · *defined*
 **Definition:** A landmark map is a picture of the land that an animal learns from flying over the land. It works only where she has been.
 
-Homing pigeons carry tiny GPS tags in some studies. In 2004 CE, a team led by Tim Guilford at Oxford studied pigeons let go in the English countryside. The pigeons often followed roads and turned at junctions, as if reading a road map. Over time, birds that flew together came to share the same favourite route, even when it was longer than the straight one. So a pigeon at home in a town has a map of the land, learned from many flights. A pigeon let go in a place she has never been must use a compass and her other clues first. She keeps going until she meets something she knows.
+Homing pigeons carry tiny GPS tags in some studies. In 2004 CE, Hans-Peter Lipp and colleagues fitted pigeons near Rome with GPS recorders. The pigeons were often drawn to highways and railways that ran towards home. Many followed a highway to a junction, even when this made the trip longer. In the same year, Dora Biro, Tim Guilford and colleagues at Oxford found that pigeons settle on their own favourite route and keep to it, even when it is not the shortest. So a pigeon at home in a town has a map of the land, learned from many flights. A pigeon let go in a place she has never been must use a compass and her other clues first. She keeps going until she meets something she knows.
 - e.g. GPS tags showed pigeons following a main road and turning at a junction.
 - e.g. A pigeon let go in a strange place flies in a general direction first and corrects when she sees known land.
 - e.g. People too learn routes by landmarks: a petrol station, a temple tower, a bridge.
 ### When clues disagree, which compass comes first? Scientists argue · *debated*
 **Definition:** A migrant has several compasses. Scientists disagree about which comes first. Some think the magnetic compass is the main one and the others check it. Others think the Sun and stars are the main ones and set the magnetic compass.
 
-In 2004 CE, Bill Cochran, Henrik Mouritsen and Martin Wikelski caught thrushes in the United States and exposed them to a turned magnetic field around sunset. The birds were fitted with tiny radio tags and followed from a small plane. The birds that had been exposed to the turned field flew off in a wrong direction on the first night. After a few nights, many corrected themselves. The scientists suggested that the birds reset their magnetic compass each day from the pattern of light at sunrise and sunset. The Wiltschkos' group holds that the magnetic compass is the basic one, and that the Sun and stars teach it. Both agree that birds check one clue against another.
-- e.g. Thrushes exposed to a turned field flew off in the wrong direction on the first night.
-- e.g. After a few nights, many of them corrected their direction.
+In 2004 CE, Bill Cochran, Henrik Mouritsen and Martin Wikelski caught thrushes in the United States and exposed them to a turned magnetic field around sunset. The birds were fitted with tiny radio tags and followed from a small plane. The birds that had been exposed to the turned field flew west on the first night, instead of north. On later nights the same birds flew north again. The scientists suggested that the birds reset their magnetic compass each day from the pattern of light at sunrise and sunset. The Wiltschkos' group holds that the magnetic compass is the basic one, and that the Sun and stars teach it. Both agree that birds check one clue against another.
+- e.g. Thrushes exposed to a turned field flew west on the first night, instead of north.
+- e.g. On later nights the same birds flew north again.
 - e.g. A bird on a cloudy night, with no stars, can use the magnetic compass alone.
 - **Bill Cochran, Henrik Mouritsen, Martin Wikelski, and Rachel Muheim and colleagues:** The sky at sunrise and sunset sets the magnetic compass each day. Birds check the magnet against the sky, as you would reset a watch against a clock.
 - **Wolfgang and Roswitha Wiltschko and colleagues:** The magnetic compass is the basic one, and the stars and the Sun are set against it, especially in young birds. The magnetic compass is the master.
 ### People found their way across oceans without instruments, and Indian sailors rode the monsoon · *defined*
 **Definition:** Before modern instruments, sailors found their way by stars, swells, winds, birds and memory. Their skill was handed from teacher to learner, and often not written down.
 
-In 1976 CE, the double-hulled canoe Hōkūle‘a sailed from Hawai‘i to Tahiti, about 4,000 kilometres, in about a month. Mau Piailug, a navigator from the island of Satawal in Micronesia, led the voyage with no instrument. He held the star paths in his memory. He later taught Nainoa Thompson, who became a navigator. In the Indian Ocean, sailors for many centuries rode the monsoon winds to cross between India, Arabia and East Africa. These winds blow one way for half the year and the other way for the rest. A text called the Yukti Kalpataru, usually dated to about the 11th century CE, describes a fish-shaped magnetic iron floating in oil. Indian sailors used it as a compass.
+In 1976 CE, the double-hulled canoe Hōkūle‘a sailed from Hawai‘i to Tahiti, about 4,000 kilometres, in about a month. Mau Piailug, a navigator from the island of Satawal in Micronesia, led the voyage with no instrument. He held the star paths in his memory. He later taught Nainoa Thompson, who became a navigator. In the Indian Ocean, sailors for many centuries rode the monsoon winds to cross between India, Arabia and East Africa. These winds blow one way for half the year and the other way for the rest. A text called the Yukti Kalpataru, usually dated to about the 11th century CE, describes a fish-shaped magnetic iron floating in oil. Indian sailors are said to have used it as a compass.
 - e.g. Mau Piailug navigated Hōkūle‘a from Hawai‘i to Tahiti in 1976 CE, using the stars and the sea alone.
 - e.g. Sailors crossed the Indian Ocean on the monsoon winds, going one way in one season and returning in another.
 - e.g. A fish-shaped floating compass described in the Yukti Kalpataru was made of magnetic iron.
@@ -216,7 +216,7 @@ A bird has a Sun compass, a star compass, a magnetic compass and a map of smells
 - Desert ants measure how far they have walked by counting their steps. *How we know:* In 2006 CE, Matthias Wittlinger, Rüdiger Wehner and Harald Wolf let ants walk to food. Then they changed the length of the ants' legs by gluing on stilts or cutting off the ends. Ants on stilts overshot the nest on the way home. Ants on stumps stopped short.
 
 ## How we found out
-**Alexander von Middendorff, Gustav Kramer, Stephen Emlen, Wolfgang and Roswitha Wiltschko, Marie Dacke, 1855 CE to 2013 CE.** For a long time most people thought that birds found their way by following leaders and landmarks. They thought birds could not steer in the open sea or in the dark. In 1855 CE, the Russian scientist Alexander von Middendorff suggested that birds might sense the Earth's magnetism. Most scientists doubted it, because no one knew of a body part that could do it. In the early 1950s CE, Gustav Kramer showed that starlings use the Sun. In the 1960s CE, Stephen Emlen showed that indigo buntings read the turning night sky in a planetarium. At the same time in Frankfurt, Wolfgang Wiltschko and Roswitha Wiltschko put robins in a closed room with no sky. The birds still found their direction until the field was turned. In 2013 CE, Marie Dacke showed that dung beetles use the Milky Way. Each finding took away a reason for doubt, and added a new puzzle: how a body senses what it senses.  
+**Alexander von Middendorff, Gustav Kramer, Stephen Emlen, Wolfgang and Roswitha Wiltschko, Marie Dacke, 1855 CE to 2013 CE.** For a long time most people thought that birds found their way by following leaders and landmarks. They thought birds could not steer in the open sea or in the dark. In 1855 CE, the Baltic German scientist Alexander von Middendorff, who worked in Russia suggested that birds might sense the Earth's magnetism. Most scientists doubted it, because no one knew of a body part that could do it. In the early 1950s CE, Gustav Kramer showed that starlings use the Sun. In the 1960s CE, Stephen Emlen showed that indigo buntings read the turning night sky in a planetarium. At the same time in Frankfurt, Wolfgang Wiltschko and Roswitha Wiltschko put robins in a closed room with no sky. The birds still found their direction until the field was turned. In 2013 CE, Marie Dacke showed that dung beetles use the Milky Way. Each finding took away a reason for doubt, and added a new puzzle: how a body senses what it senses.  
 *What people believed before:* That animals cannot find a direction in the open sea or in the dark. Also, that a magnetic sense is impossible because nobody had found an organ for it.
 
 ## Challenging perspectives
@@ -228,14 +228,14 @@ A bird has a Sun compass, a star compass, a magnetic compass and a map of smells
   Against: The group was small, the effect was seen for only one direction of turn, and earlier claims of a human magnetic sense could not be repeated. No test has shown that a person can use a field to find north.
 - **Migration is only instinct, and migrants learn nothing along the way.** (Older textbooks and many popular accounts; *rejected*)  
   For: Young cuckoos and many other birds fly to the right region alone, with no one to follow.  
-  Against: In 2013 CE, Thomas Mueller and colleagues found that whooping cranes who followed older birds improved their route each year. Older birds also corrected a wrong start. Learning and instinct both play a part.
+  Against: In 2013 CE, Thomas Mueller and colleagues found that whooping cranes who followed older birds improved their route each year. The cranes' routes got better with age, and groups did better than lone birds. Learning and instinct both play a part.
 
 ## Roots
 You made a compass from a floating needle and followed how animals read the sky and the Earth's field. Now we ask what this says about who we are and what the world is.
 
-**Deep truth.** In the Floating Needle Test, a needle you had stroked with a magnet turned and settled to point north, with nothing touching it. The push came from the whole Earth, which acts like one giant magnet. Its field passes through your room and through your body all day, and you feel none of it. Some animals read the same field, and we read it with a needle. So the Earth is not only the ground under a body. Its reach goes into every body that stands on it.  
+**Deep truth.** In the Floating Needle Test, a needle you had stroked with a magnet should turn and settle to point roughly north, with nothing touching it. The push came from the whole Earth, which acts like one giant magnet. Its field passes through your room and through your body all day, and you feel none of it. Some animals read the same field, and we read it with a needle. So the Earth is not only the ground under a body. Its reach goes into every body that stands on it.  
 *Habit it breaks:* We think of the air around us as empty, and of ourselves as ending at our skin. The needle shows that the room is full of the Earth's field, and that it passes through us.  
-*Evidence:* The needle swung and settled in nearly the same direction three times, and a steel spoon brought near it pulled it away. When the spoon was taken away, it swung back.
+*Evidence:* The needle should settle in nearly the same direction each time. An iron nail or a magnet brought near should pull it away, and it should swing back when the nail is taken away.
 
 - *who am i:* You are standing in a field that reaches through your body from the Earth's core. Your body does not feel it, though a robin's may. So what you are aware of is only a small part of what is touching you.
 - *what is life:* A turtle hatchling who has never seen the sea swims the right way, and a beetle the size of a thumb steers by the Milky Way. Life is a way of listening to many clues that are there to be found.
@@ -300,7 +300,7 @@ Out in the dark, the last hatchling reached the water. A wave lifted her, turned
 
 Kanniyamma tied off the last knot of her net. 'The sea has roads,' she said. 'You have to know how to read them. Some can read them without being taught, and some are taught by watching.'
 
-Nila looked up, past the rope and the silent shore. The Pole Star was low over the sea, just above the horizon, as it always was from Chennai. She counted the height with her fist held out at arm's length, as she had once been shown. It was one fist and a little more, which was about right for 13 degrees.
+Nila looked up, past the rope and the silent shore. Nila turned round, away from the sea, and looked over the dark rooftops behind the beach. The Pole Star was low in the north, just above the roofs, as it always was from Chennai. She counted the height with her fist held out at arm's length, as she had once been shown. It was one fist and a little more, which was about right for 13 degrees.
 
 Years from now, said Radha akka, some of those small ones might come back to nest, perhaps to a beach not far from this one. Scientists think part of how they would find it is by remembering the beach's magnetic signature, as you remember the smell of a kitchen. 'Though that,' she said, 'is still an idea.'
 
@@ -314,7 +314,7 @@ Nila stayed a long time, looking at the dark water and the faint line where it m
 ## Games
 ### g1 · Which Compass? 16 situation cards and 24 clue tokens (25 min)
 - **rules:** Shuffle the situation cards and stack them with the front up. With 3 players, set one card aside so 15 cards go round evenly. With 2 or 4 players, use all 16.; The reader reads the front aloud. The other players each put one clue token face down, and turn them over together. With 2 players, the reader keeps the back hidden and the other player answers.; The reader turns the card over and reads the best clue and the reason. A player who chose the best clue scores 2 points. A player who chose a clue named as 'also works' scores 1 point.; A player whose clue is not named may give a reason. If the other players agree her reason is good, she scores 1 point.; The reader changes after every card, in turn round the table. With 2 players the two swap each card. Play all the cards, so every player reads the same number of times.; At the end, the player with the most points wins. If two or more players tie, they share the win and each picks the card they found hardest to decide.
-- **Printable cards: 16 two-sided situation cards: a traveller on the front, the best clue and why on the back:** A starling flies by day under a clear sky. Which clue works best? (back: Best: SUN, with an inner clock. Also works: SKY LIGHT, the pattern in the blue sky. The stars are not visible by day.); A thrush flies at night over the sea, under thick cloud. Which clue works best? (back: Best: MAGNET, the Earth's field, which works under cloud. The Sun and stars are hidden, and there is no land to see.); A dung beetle rolls her ball on a clear night with no Moon. Which clue works best? (back: Best: STARS, the glow of the Milky Way. The Sun is down, and there is no pattern in the sky by day.); A young salmon swims from the sea up a river towards the stream where she hatched. Which clue works best? (back: Best: SMELL, the scent of her home stream. Also works: LAND, the banks. The Sun and stars do not tell her which river.); A pigeon is let go over her own town on a clear day. Which clue works best? (back: Best: LAND, roads and rivers she knows. Also works: SUN, which gives a general direction.); A pigeon is let go far from home in a place she has never been, on a clear day. Which clue works best? (back: Best: SUN, with an inner clock, because she does not know the land. Also works: MAGNET.); A robin is in a closed room with no windows and no sky. Which clue works best? (back: Best: MAGNET, the Earth's field. She cannot see the Sun or stars, and has no land to see.); A desert ant walks on a bright sunny day on bare sand, with no landmarks. Which clue works best? (back: Best: SKY LIGHT, the pattern of polarised light in the blue sky. Also works: SUN.); A monarch butterfly flies on a sunny day. Which clue works best? (back: Best: SUN, with a clock in her antennae. Also works: SKY LIGHT.); A seabird is 800 kilometres out over open water and the wind is steady. Which clue works best? (back: Best: SMELL, smells carried on the wind. Also works: MAGNET. There is no land to see.); A baby sea turtle swims in the open ocean on a cloudy day. Which clue works best? (back: Best: MAGNET, the field of the place. The Sun is hidden, and there is no land.); A migrating songbird at sunrise wants to check her magnetic compass against another clue. Which clue works best? (back: Best: SKY LIGHT, the sunrise pattern in the sky. Also works: SUN. Scientists think songbirds use this to set their compass.); A night migrant flies over a city on a clear night with lit towers. Which clue is still reliable? (back: Best: MAGNET, if the radio noise is not strong. Also works: STARS, if the lights are not too bright. Lights can mislead her.); A navigator in the Pacific, with no instruments, sails on a clear night. Which clue works best? (back: Best: STARS, the star paths she holds in memory. Also works: MAGNET, if she had a compass.); A pigeon crosses a stretch of desert with no roads, on a clear day. Which clue works best? (back: Best: SUN. Also works: MAGNET. There is no road for LAND.); A migrating bird is on a cloudy day over a forest she knows well. Which clue works best? (back: Best: LAND, the hills and rivers she knows. Also works: MAGNET.)
+- **Printable cards: 16 two-sided situation cards: a traveller on the front, the best clue and why on the back:** A starling flies by day under a clear sky. Which clue works best? (back: Best: SUN, with an inner clock. Also works: SKY LIGHT, the pattern in the blue sky. The stars are not visible by day.); A thrush flies at night over the sea, under thick cloud. Which clue works best? (back: Best: MAGNET, the Earth's field, which works under cloud. The Sun and stars are hidden, and there is no land to see.); A dung beetle rolls her ball on a clear night with no Moon. Which clue works best? (back: Best: STARS, the glow of the Milky Way. The Sun is down, and there is no pattern in the sky by day.); A young salmon swims from the sea up a river towards the stream where she hatched. Which clue works best? (back: Best: SMELL, the scent of her home stream. Also works: LAND, the banks. The Sun and stars do not tell her which river.); A pigeon is let go over her own town on a clear day. Which clue works best? (back: Best: LAND, roads and rivers she knows. Also works: SUN, which gives a general direction.); A pigeon is let go far from home in a place she has never been, on a clear day. Which clue works best? (back: Best: SUN, with an inner clock, because she does not know the land. Also works: MAGNET.); A robin is in a closed room with no windows and no sky. Which clue works best? (back: Best: MAGNET, the Earth's field. She cannot see the Sun or stars, and has no land to see.); A desert ant walks on a bright sunny day on bare sand, with no landmarks. Which clue works best? (back: Best: SKY LIGHT, the pattern of polarised light in the blue sky. Also works: SUN.); A monarch butterfly flies on a sunny day. Which clue works best? (back: Best: SUN, with a clock in her antennae. Also works: SKY LIGHT.); A seabird is 800 kilometres out over open water under thick cloud, and the wind is steady. Which clue works best? (back: Best: SMELL, smells carried on the wind. Also works: MAGNET. There is no land to see.); A baby sea turtle swims in the open ocean on a cloudy day. Which clue works best? (back: Best: MAGNET, the field of the place. The Sun is hidden, and there is no land.); A migrating songbird at sunrise wants to check her magnetic compass against another clue. Which clue works best? (back: Best: SKY LIGHT, the sunrise pattern in the sky. Also works: SUN. Scientists think songbirds use this to set their compass.); A night migrant flies over a city on a clear night with lit towers. Which clue is still reliable? (back: Best: MAGNET, if the radio noise is not strong. Also works: STARS, if the lights are not too bright. Lights can mislead her.); A navigator in the Pacific, with no instruments, sails on a clear night. Which clue works best? (back: Best: STARS, the star paths she holds in memory. Also works: MAGNET, if she had a compass.); A pigeon crosses a stretch of desert with no roads, on a clear day. Which clue works best? (back: Best: SUN. Also works: MAGNET. There is no road for LAND.); A migrating bird is on a cloudy day over a forest she knows well. Which clue works best? (back: Best: LAND, the hills and rivers she knows. Also works: MAGNET.)
 - **Printable tokens: 24 clue tokens: 4 sets of 6, for up to 4 players:** SUN; STARS; SKY LIGHT; MAGNET; SMELL; LAND; SUN; STARS; SKY LIGHT; MAGNET; SMELL; LAND; SUN; STARS; SKY LIGHT; MAGNET; SMELL; LAND; SUN; STARS; SKY LIGHT; MAGNET; SMELL; LAND
 - **s1 (4 min)**  
   *Parent does:* Read the six tokens together. SUN means the Sun with an inner clock. STARS means the stars. SKY LIGHT means the pattern in the blue sky. MAGNET means the Earth's field. SMELL and LAND are for known places.  
@@ -348,8 +348,8 @@ Nila stayed a long time, looking at the dark water and the faint line where it m
   *Parent says:* Lifting the magnet away stops the return swing from undoing the work. Count the needles before and after.  
   *Child mode:* Count the strokes aloud.
   - Check: Why do we lift the magnet away at the end of each stroke? → **So the return swing does not undo the magnetising**
-- **s3 (8 min)**  
-  *Parent does:* Fill the bowl with water and put it on the table. Float the foam on the water and lay the needle on top, lengthways. Wait up to 30 seconds. Watch the needle swing and settle. Put a small dot of marker on the foam at the end that points north.  
+- **s3 (8 min) · grown-up needed**  
+  *Parent does:* Fill the bowl with water and put it on the table. Float the foam on the water. A grown-up lays the needle on the foam, lengthways, holding it by the eye end. Wait up to 30 seconds. Watch the needle swing and settle. Put a small dot of marker on the foam at the end that points north.  
   *Parent says:* Nothing is touching the needle but the foam. What is turning it?  
   *Child mode:* Watch the needle swing and settle.
   - Ask: What is turning the needle? (good: The Earth's magnetic field. The Earth works like a giant magnet.)
@@ -363,8 +363,8 @@ Nila stayed a long time, looking at the dark water and the faint line where it m
   *Parent says:* Steel and magnets have fields of their own. Near the bowl, they can beat the Earth's weak field.  
   *Child mode:* See what the needle does as you bring things near.
   - Ask: How close did the steel and the magnet have to be before the needle turned? (good: Answers vary. The magnet usually has to come close, and the steel only a little way, because a magnet's field fades quickly with distance.)
-- **s6 (4 min)**  
-  *Parent does:* Check your direction against a phone compass held at least a metre away from the bowl. Write how close they were. Write what you saw, and what you think it means.  
+- **s6 (4 min) · grown-up needed**  
+  *Parent does:* Check your direction against a phone compass held at least a metre away from the bowl. Write how close they were. Write what you saw, and what you think it means. Last, a grown-up lifts the needle out, dries it and pushes it into a cork. Count the needles again.  
   *Parent says:* If the needle and the phone disagree by a lot, steel in the room is the likely cause.  
   *Child mode:* Say what you think and why.
   - Ask: What can this test not tell us? (good: How an animal senses the field. A needle only shows that the field is there.)
@@ -386,7 +386,7 @@ Nila stayed a long time, looking at the dark water and the faint line where it m
   *Child mode:* Bring each thing in slowly and read the mark.
   - Check: Why test a plastic spoon as well? → **It shows what happens when nothing magnetic comes near**
 - **s3 (8 min)**  
-  *Parent does:* Do the same with the steel tiffin or katori, then with the phone, screen off. Write each result. Wait for the needle to settle between tests.  
+  *Parent does:* Do the same with the steel tiffin or katori, then with the phone, screen off. Write each result. Wait for the needle to settle between tests. Many steel dishes are not magnetic, so a tiffin may do nothing. Check it with the fridge magnet first. That is a real result.  
   *Parent says:* Phones have small magnets inside, for the speaker.  
   *Child mode:* Bring each thing in slowly and read the mark.
 - **s4 (5 min)**  
@@ -407,18 +407,18 @@ Nila stayed a long time, looking at the dark water and the faint line where it m
 - **record:** On the paper, a dot for each shadow tip, with its time written beside it, and a line from the stick's base to each dot. Write the angle between the first and the last line, and divide by the hours between them.
 - **s1 (8 min)**  
   *Parent does:* Fix the stick upright in clay at the middle of the paper, and tape the paper down so that it cannot move. Mark the tip of the shadow with a dot and write the time. Draw a line from the base of the stick to the dot.  
-  *Parent says:* Do not move the paper or the stick for the next hour. If you do, start again.  
+  *Parent says:* Do not move the paper or the stick for the next hour. If you do, start again. Try this before 10 am or after 3 pm if you can, when the shadow is long and easy to measure.  
   *Child mode:* Mark the shadow tip and write the time.
 - **s2 (12 min)**  
   *Parent does:* Every 30 minutes, mark the tip of the shadow with a dot, write the time and draw a line from the base. Do this for at least 1 hour, which gives three marks. A longer wait gives better results.  
   *Parent says:* Remember, the shadow turns because the Earth turns. The Sun is not moving.  
   *Child mode:* Mark the shadow every 30 minutes.
-  - Check: Which way does the shadow tip move during the day? → **It turns round the stick, about 15 degrees every hour**
+  - Check: Which way does the shadow tip move during the day? → **It turns round the stick the same way all day, about 15 degrees an hour on average**
 - **s3 (10 min)**  
   *Parent does:* Use a protractor to measure the angle between the first and last lines. Divide by the number of hours between them. Compare with 15 degrees an hour.  
-  *Parent says:* Small errors add up in a short test. Your answer may be a little more or less than 15.  
+  *Parent says:* Your answer will probably not be exactly 15. A stick standing straight up gives a shadow that turns faster at some hours than at others, especially near noon. The 15 degrees an hour is the average over a whole day.  
   *Child mode:* Measure the angle and divide.
-  - Ask: How close was your answer to 15 degrees an hour? (good: Answers vary, often within 5 degrees of 15 an hour. Short tests are rough.)
+  - Ask: How close was your answer to 15 degrees an hour? (good: Answers vary, and may be well away from 15. Only the average over a whole day is 15 degrees an hour.)
   - Ask: Why does a Sun compass need a clock? (good: The Sun moves across the sky, so the same angle means different directions at different hours.)
   - Think: If a bird flew with the Sun on her left all day, what would happen to her path?
 ### a2 · The Pole Star Fist: how high is Dhruva where you live? (20 min)
@@ -438,7 +438,7 @@ Nila stayed a long time, looking at the dark water and the faint line where it m
 
 ## Projects
 ### p1 · The Home Compass Map: which spots in your home fool a compass? (90 min, 5 days)
-- **safety:** A grown-up handles the needle. Count the needles before and after. Keep needles and magnets away from children under 5.
+- **safety:** A grown-up handles the needle, and at the end of each day lifts it out, dries it and pushes it into a cork. Count the needles before and after. Keep needles and magnets away from children under 5.
 - **record:** A plan of your home with five spots marked. For each spot, draw an arrow for the average direction of the needle over three trials. Colour the spot green if the needle was within 20 degrees of the phone compass, yellow if within 45 degrees, and red if more. Add a note.
 - **schedule:** day 1: A grown-up strokes the needle 50 times. Test spot 1, by a window, with three trials. Draw the plan of your home. (25 min); day 2: Test spots 2 and 3, such as the kitchen and a bedroom, three trials each. (20 min); day 3: Test spots 4 and 5, such as near the fridge and on a balcony, three trials each. (20 min); day 4: Test spot 1 again, to check that the needle has kept its magnetism. (15 min); day 5: Fill in the plan with arrows and colours, and write which spots are good for a compass and why. (10 min)
 - **p1s1 (25 min) · grown-up needed**  
@@ -470,7 +470,7 @@ Nila stayed a long time, looking at the dark water and the faint line where it m
 - **problem:** A beach town wants lights along the road behind its beach, so that people feel safe at night. But newly hatched sea turtles crawl towards the brightest horizon, and bright lights behind the beach can lead them away from the sea. Design a lighting plan on a model beach. From the sand, the sea side must look brighter than the town side, and the road must still be lit.
 - **safety:** Use battery tealights or a phone torch. Use no real candle or flame.
 - **your turn:** Draw your own plan. Test it by lying with your eyes at the paper turtle's level and looking both ways. Write which side looks brighter and what you changed to get there.
-- **constraints:** Use a tray or a large sheet of card as the beach. Put blue paper at one end for the sea, brown paper for sand, and a strip at the other end for the road.; Use no more than 4 battery tealights or phone torches as lights. Use no real flame.; The road must have at least 2 lights shining on it.; A paper turtle sits on the sand. From her eye level, the sea side must look brighter than the road side.; Everything must be made of things you have at home.
+- **constraints:** Use a tray or a large sheet of card as the beach. Put blue paper at one end for the sea, brown paper for sand, and a strip at the other end for the road.; Use no more than 4 battery tealights or phone torches as lights. Up to 2 of them may glow behind the blue paper, like moonlight on the sea. Use no real flame.; The road must have at least 2 lights shining on it.; A paper turtle sits on the sand. From her eye level, the sea side must look brighter than the road side.; Everything must be made of things you have at home.
 - **general:** Put the road lights on low poles and point them downwards, so that they light the road and not the sky.; Add a card hood over each road light, open towards the road.; Move the lights away from the beach, as far back as the road allows.; Switch off the lights that face the sea during the nesting season.
 - **creative:** Put a card wall or a row of paper shrubs between the road and the beach, to block the glow.; Use a dim warm light for the road, and a brighter one over the sea, as a model of a moon or a horizon glow.; Plan a path with low lights near the ground, where people walk.; Add a timer idea: lights dim late at night, when fewer people walk.
 - **s1 (12 min)**  
@@ -558,7 +558,7 @@ Nila stayed a long time, looking at the dark water and the faint line where it m
    **Answer:** Steel or a magnet is bending the field. *Why:* A fridge has steel and magnets in it. Move the bowl away from it.
 14. (truefalse) A bird with several compasses may check one against another.  
    **Answer:** True. *Why:* True. Birds use several clues and seem to check them against each other.
-15. (draw) Draw the Sun's path from 8 am to 5 pm with arrows. Mark how far it moved from 8 am to 2 pm.  
+15. (draw) Draw the Sun's path from 8 am to 5 pm. Mark how far it moved by 2 pm.  
    **Answer:** An arc across the sky with four arrows. The Sun moved about 90 degrees from 8 am to 2 pm.. *Why:* Six hours × 15 degrees an hour = 90 degrees.
 ### Faulty claims and open questions (challenge) (challenge, 15 questions)
 1. (mcq) A newspaper says, 'Scientists have found the organ that lets birds feel magnets.' What is a better reading?  
@@ -614,42 +614,42 @@ Nila stayed a long time, looking at the dark water and the faint line where it m
    Options: It stays straight / It curves round in a big circle / It zigzags / She stops moving  
    **Answer:** It curves round in a big circle. *Why:* The Sun moves across the sky. A traveller who does not allow for it will turn with it.
 5. (mcq) A bird's inner clock is wrong by 2 hours. How wrong will her Sun direction be?  
-   Options: About 2 degrees / About 15 degrees / About 30 degrees / About 60 degrees  
+   Options: About 2 degrees / About 15 degrees / About 60 degrees / About 30 degrees  
    **Answer:** About 30 degrees. *Why:* The Sun moves 15 degrees an hour. A 2 hour error gives 2 × 15 = 30 degrees.
 6. (mcq) A night bird is tested in a planetarium. Which result shows she uses the turning sky as a compass?  
-   Options: She hops a new way when the sky turns / She hops the same way whatever the sky does / She stops moving when the lights dim / She hops towards the brightest star  
+   Options: She stops moving when the lights dim / She hops the same way whatever the sky does / She hops a new way when the sky turns / She hops towards the brightest star  
    **Answer:** She hops a new way when the sky turns. *Why:* If the compass is the turning of the sky, turning the sky round a new point should turn her direction too.
 7. (mcq) Why is a planetarium good for testing a star compass?  
-   Options: It makes birds fly faster / It always has clouds / It lets birds read maps / Only the sky changes, nothing else  
+   Options: Only the sky changes, nothing else / It always has clouds / It lets birds read maps / It makes birds fly faster  
    **Answer:** Only the sky changes, nothing else. *Why:* A fair test changes one thing. A planetarium lets the sky change while the room, the bird and the time stay the same.
 8. (mcq) Strength and tilt of the Earth's field differ by place. Why could that work as a map?  
    Options: Every place has the same mix / Each place has its own mix / Only the strength matters / Maps are never made of fields  
    **Answer:** Each place has its own mix. *Why:* Two things that vary give more information than one. Together they point to a place.
-9. (mcq) A turtle remembers the magnetic signature of her beach. The field drifts slowly over years. What may happen?  
-   Options: Her memory improves / The beach moves to the sea / The field she remembers slowly goes out of date / Nothing can ever change  
+9. (mcq) Suppose a turtle remembers the magnetic signature of her beach. The field drifts slowly over years. What may happen?  
+   Options: Her memory improves / The beach moves to the sea / Nothing can ever change / The field she remembers slowly goes out of date  
    **Answer:** The field she remembers slowly goes out of date. *Why:* The field at a place changes slowly. A memory of it may drift away from the real beach.
 10. (mcq) Scientists agree some animals sense the Earth's field. Which statement is fair?  
    Options: Three ideas exist for how, and none is settled / Scientists know exactly how / No animal senses the field / Only birds can sense it  
    **Answer:** Three ideas exist for how, and none is settled. *Why:* The three main ideas are a light-sensitive protein, iron crystals, and electricity made by moving. None is settled.
 11. (mcq) A scientist says, 'Robins see the field as a pattern laid over what they see.' What is a fair reply?  
-   Options: That is proven / It is an idea, and nobody can ask the robin / Robins feel nothing / It is the only possible idea  
+   Options: That is proven / Robins feel nothing / It is an idea, and nobody can ask the robin / It is the only possible idea  
    **Answer:** It is an idea, and nobody can ask the robin. *Why:* We can say what she does and what her body responds to. What it is like for her is not known.
 12. (mcq) Your floating needle always settles pointing at the steel cupboard. What is the best next step?  
-   Options: Say the Earth has changed / Stroke the needle only 5 times / Put the cupboard closer / Move the bowl away from the steel and test again  
+   Options: Say the Earth has changed / Move the bowl away from the steel and test again / Put the cupboard closer / Stroke the needle only 5 times  
    **Answer:** Move the bowl away from the steel and test again. *Why:* Steel has a field of its own, which can beat the Earth's. Moving away tests the needle fairly.
 13. (mcq) Why do we stroke the needle in one direction only?  
-   Options: It makes the needle shiny / Strokes in both directions would undo each other / It is how needles are polished / It keeps the needle sharp  
+   Options: It makes the needle shiny / It keeps the needle sharp / It is how needles are polished / Strokes in both directions would undo each other  
    **Answer:** Strokes in both directions would undo each other. *Why:* Each stroke in one direction lines up tiny magnets in the needle. A stroke back would unwind them.
 14. (mcq) A hatchling crawls towards a shop signboard. Why?  
-   Options: She wants to buy something / She cannot see the sea / Her rule says go to the brightest horizon / Signboards smell like the sea  
+   Options: Her rule says go to the brightest horizon / She cannot see the sea / She wants to buy something / Signboards smell like the sea  
    **Answer:** Her rule says go to the brightest horizon. *Why:* For millions of years the brightest horizon was the open sky over the sea. A bright sign can fool the rule.
 15. (mcq) A visitor at a turtle beach wants a flash photo of the hatchlings. What is right?  
-   Options: No flash, no touching, and stay behind the line / A short flash is fine / Hold a hatchling for a photo / Switch on a torch to guide them  
+   Options: Hold a hatchling for a photo / A short flash is fine / No flash, no touching, and stay behind the line / Switch on a torch to guide them  
    **Answer:** No flash, no touching, and stay behind the line. *Why:* Bright light can lead hatchlings astray, and touching can harm them. Only trained volunteers go near the nests.
 
 ## Applications
 - Sailors, hikers and pilots use compasses to find direction, and they know steel and magnets nearby can pull the needle off true.
-- Towns near turtle beaches in India and elsewhere use hooded, low or amber lights and switch off lights facing the sea in the nesting season.
+- Some towns near turtle beaches, in India and elsewhere, use hooded, low or amber lights and switch off lights facing the sea in the nesting season.
 - Cities with many migrating birds switch off tall building lights on busy nights, and put patterns on glass so birds can see it.
 - Mobile phones have a compass that works because a tiny sensor reads the Earth's field. A magnet in a phone cover can fool it.
 - Wildlife watchers use binoculars and quiet hides, stay behind lines and use no flash, so that migrants are not disturbed.
@@ -674,13 +674,13 @@ Nila stayed a long time, looking at the dark water and the faint line where it m
 - What would you want to ask a turtle about her journey, and how could you find out?
 
 ## Jokes
-- Why did the needle float on the foam? *Because it wanted to point out the way.*
+- Why did the student's floating needle keep pointing at the kitchen? *Because of the magnets on the fridge. The student's stomach was pointing there too.*
 - Why is the Sun such a good compass? *It is always up at the right time, as long as you have a watch.*
-- What did the compass say to the magnet? *You are a bit of a distraction.*
-- How does the Pole Star stay so calm? *Everything else goes round it.*
-- Why did the dung beetle take a night off from rolling? *It was a moonless night and she needed the Milky Way's company.*
+- What is the difference between a stroked needle and a hungry child at home? *The needle points north. The child points at the fridge.*
+- Which star is best at standing still? *The Pole Star. The whole sky turns round it and it hardly moves.*
+- What is a moonless night to a dung beetle? *A good night for rolling, with the Milky Way for a streetlamp.*
 - What does a scientist put under a bird to test her star compass? *A dome, and not a pillow.*
-- Why did the turtle look both ways before leaving the beach? *Because the brightest side was not always the sea.*
+- Why should a beach town switch off a bright signboard in turtle season? *So the brightest thing for the hatchlings to follow is the sea.*
 - How many steel cupboards does it take to confuse a compass? *Just one, if it is close enough.*
 
 ## Connected maths
@@ -710,7 +710,7 @@ Every Creature Has a Way (sci.animal-behaviour.L5): Topic-level song
 - How many degrees are in a full turn? → 360 degrees.
 - What turns a compass needle? → The Earth's magnetic field.
 - Why do we not use a magnet to test a compass near the fridge? → The fridge has steel and magnets in it, which pull the needle.
-- Why should we not touch hatchlings? → We could harm them, and their journey to the sea is part of how they learn their way.
+- Why should we not touch hatchlings? → We could harm them, and their first crawl to the sea may be part of how they learn their way.
 
 ## Plan
 - Start options: e1, g1, e2, story, big_questions, cards

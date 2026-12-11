@@ -316,7 +316,7 @@
     },
     {
      "who": "Bharata's Natya Shastra, written between about 200 BCE and 200 CE",
-     "explanation": "Art, including music, moves people through nine lasting moods called rasas, such as love, wonder and calm. The pleasure comes from the mood and not from guessing."
+     "explanation": "Art, including music, moves people through lasting moods called rasas, such as love and wonder. The text names eight, and later writers added a ninth, shanta, which is calm. The pleasure comes from the mood and not from guessing."
     },
     {
      "who": "Steven Pinker, in his book How the Mind Works of 1997",
@@ -388,7 +388,7 @@
   },
   {
    "text": "Music from around the world has features in common, such as a small set of pitches and a regular beat.",
-   "evidence": "In 2015 researchers such as Patrick Savage studied 304 recordings from many parts of the world and reported features found in nearly all of them."
+   "evidence": "In 2015 researchers such as Patrick Savage studied 304 recordings from many parts of the world and reported features found in most of them."
   },
   {
    "text": "People can tell some kinds of song from far-off cultures, such as a lullaby from a dance song, better than chance.",
@@ -517,7 +517,7 @@
   "deep_truth": {
    "truth": "In the Halve the Ruler test, halving a string made the note one octave higher. Halving the ruler's free end made it two octaves higher, though the cut was the same. 'Half the length, double the pitch' was never a law of music. It is a fact about strings, and everything else that rings has a rule of its own. To know the rule, you must test the thing.",
    "habit": "We learn a rule from the first example and carry it to everything, as if the rule belonged to music. The test shows that it belongs to the string.",
-   "evidence": "A steel ruler with 20, 10 and 5 centimetres free rang at about 10, 40 and 160 times each second. Each halving multiplied the pitch by 4. A halved string gave 2."
+   "evidence": "A thin steel ruler with 20, 10 and 5 centimetres free should ring at about 10, 40 and 160 times each second. Each halving should multiply the pitch by 4. A halved string should give 2."
   },
   "three": {
    "who_am_i": "Your voice is made by two folds in your throat, a little like a string. They are short in a child and longer in a grown-up, which is part of why voices are pitched differently. You are an instrument with a rule of your own, and it changed as you grew.",
@@ -958,7 +958,7 @@
    ],
    "question": "When the free length of a ruler is halved, does its pitch double, as it does for a string?",
    "predict": "Guess what happens to the pitch when the free length goes from 4 to 2 centimetres. Say why you think so.",
-   "fair_test": "The same ruler, the same pin, the same flick and the same tuner. Only the free length changes, from 4 to 2 centimetres. Each length is flicked five times, because a short note is hard to read, and the middle reading is used.",
+   "fair_test": "The same ruler, the same book, the same flick and the same tuner. Only the free length changes, from 4 to 2 centimetres. Each length is flicked five times, because a short note is hard to read, and the middle reading is used.",
    "results_table": [
     "Free length (centimetres)",
     "Reading 1 to 5 (hertz)",
@@ -1026,7 +1026,7 @@
        ]
       }
      ],
-     "parent": "Keep every sound quiet and short, and never make a loud sound close to anyone's ear. A balloon should only be rubbed gently. Include at least two that you expect to be unpleasant to some people. No sound should be one that frightens a family member or reminds them of something sad."
+     "parent": "Keep every sound quiet and short, and never make a loud sound close to anyone's ear. A balloon should only be rubbed gently by a grown-up or under a grown-up's eye, and never popped or put in the mouth. Include at least two that you expect to be unpleasant to some people. No sound should be one that frightens a family member or reminds them of something sad."
     },
     {
      "id": "e2s2",
@@ -1578,7 +1578,7 @@
    "context": "This is a design problem. You cut straws to the right lengths to play a five-note scale, and test the notes. There is more than one good way to do it.",
    "materials": [
     {
-     "item": "six wide drinking straws, all the same width",
+     "item": "six plain drinking straws about 0.6 centimetres wide, all the same width",
      "qty": 6,
      "buy": "b-straws"
     },
@@ -1619,7 +1619,7 @@
     {
      "id": "ch1s1",
      "mins": 10,
-     "do": "Take six wide drinking straws, such as bubble-tea straws, all with the same width. A grown-up cuts them a little long, about 3 millimetres over these lengths: 20.0, 17.8, 15.8, 13.3, 11.8 and 9.9 centimetres. These make the five notes of sa, ri, ga, pa, dha and the upper sa. Cover one end of each with a thumb or a piece of tape.",
+     "do": "Take six plain drinking straws about 0.6 centimetres wide, all the same width. A grown-up cuts them a little long, about 3 millimetres over these lengths: 20.0, 17.8, 15.8, 13.3, 11.8 and 9.9 centimetres. These make the five notes of sa, ri, ga, pa, dha and the upper sa. Cover one end of each with a thumb or a piece of tape.",
      "say": "A shorter straw makes a higher note. By how much? The table comes from the twelve equal steps.",
      "kid": "Cut six straws to the lengths in the table. Close one end of each.",
      "adult": true,
@@ -1765,7 +1765,7 @@
     "Race to lay one phrase card and one rest card side by side that make the sum equal the cycle. Say the sum aloud, for example '3 times 4, plus 2 times 2, is 16'.",
     "The first player with a correct pair scores 2 points. Any other player who finds a different correct pair before the round ends scores 1 point.",
     "If you lay a pair and the sum is wrong, you sit out the rest of that round. If nobody finds a pair after one minute, the round has no winner.",
-    "A rest of 0 beats is allowed, and means the phrases follow each other with no gap.",
+    "A rest of 0 beats is allowed, and means the phrases follow each other with no gap. The cards for 12 and for 15 beats each have two correct pairs. Every other cycle card has exactly one.",
     "Play 8 rounds. The player with the most points wins. If points are tied, the tied players share the win."
    ],
    "flow": [
@@ -2449,15 +2449,15 @@
   },
   {
    "t": "mcq",
-   "p": "A cycle has 10 beats. A phrase of 2 beats is played 3 times with equal rests. How long is each rest?",
+   "p": "A cycle has 14 beats. A phrase of 2 beats is played 3 times with equal rests. How long is each rest?",
    "opts": [
     "1 beat",
     "3 beats",
-    "4 beats",
-    "2 beats"
+    "2 beats",
+    "4 beats"
    ],
    "a": 3,
-   "why": "Three phrases take 6 beats. The two rests must share the other 4 beats, so each is 2.",
+   "why": "Three phrases take 6 beats. The two rests must share the other 8 beats, so each is 4.",
    "outcome": 3
   },
   {
@@ -2554,7 +2554,7 @@
  ],
  "applications": [
   "A harmonium's scale changer lets a singer move a whole song up or down, and the song keeps its tune. This works because every note is multiplied by the same number.",
-  "Instrument makers set the frets of a veena or guitar by shortening the string by the same fraction at each step. Twelve steps end exactly at half the string.",
+  "Instrument makers set the frets of a guitar by shortening the string by the same fraction at each step. Twelve steps end exactly at half the string. Veena makers start from the same sums and then move the wax frets by ear.",
   "Alarm designers make smoke alarms, ambulance sirens and cooker whistles rough and piercing on purpose, so that they are hard to ignore.",
   "Film sound designers choose sounds by what they do. A steady, low hum can feel calm, and a jagged scrape can warn that danger is near.",
   "Drummers and dancers in Indian music use counted cycles and tihais. Every performer knows where the cycle ends, and the audience feels the landing.",
@@ -2574,7 +2574,7 @@
  "jokes": [
   {
    "j": "How did the ruler win the high jump?",
-   "a": "It went up two octaves when it was cut in half."
+   "a": "Its free end was halved, and it went up two octaves."
   },
   {
    "j": "Why did the drummer carry a calculator to the concert?",
@@ -2585,8 +2585,8 @@
    "a": "An octave, and a happy singer."
   },
   {
-   "j": "Why was the xylophone bar nervous?",
-   "a": "Everyone kept hitting on it."
+   "j": "Why does the xylophone bar always get asked to the party?",
+   "a": "It always brings the right note."
   },
   {
    "j": "Why did the school bell get a five at half past three and a one at eight?",
@@ -2728,7 +2728,7 @@
   },
   {
    "id": "b-straws",
-   "item": "Wide drinking straws, such as bubble-tea straws",
+   "item": "Plain drinking straws about 6 millimetres wide",
    "kind": "material",
    "why": "For the five-note straw pipe. A pack costs about ₹30 to ₹100.",
    "url": "https://www.amazon.in/s?k=bubble+tea+straws",

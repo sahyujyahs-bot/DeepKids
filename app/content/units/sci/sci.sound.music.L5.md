@@ -178,7 +178,7 @@ A rhythm that returns lets the brain guess the next beat. When the guess is righ
 - e.g. A drummer who plays slightly off the beat on purpose, and then returns, can make a crowd smile.
 - e.g. A joke works in a similar way: you guess an ending, and the ending is something else.
 - **Leonard Meyer in 1956 and David Huron in 2006:** Music pleases when the brain's guesses are met or neatly broken. Huron's book is called Sweet Anticipation.
-- **Bharata's Natya Shastra, written between about 200 BCE and 200 CE:** Art, including music, moves people through nine lasting moods called rasas, such as love, wonder and calm. The pleasure comes from the mood and not from guessing.
+- **Bharata's Natya Shastra, written between about 200 BCE and 200 CE:** Art, including music, moves people through lasting moods called rasas, such as love and wonder. The text names eight, and later writers added a ninth, shanta, which is calm. The pleasure comes from the mood and not from guessing.
 - **Steven Pinker, in his book How the Mind Works of 1997:** Music may be a by-product, an 'auditory cheesecake' that tickles abilities that evolved for speech and other jobs, with no purpose of its own.
 - **Charles Darwin, in The Descent of Man of 1871:** Musical sounds may have started as calls used in courtship, as with birds, and later grew into songs.
 ### Bodies keep a beat: newborn babies notice a missing beat, and a cockatoo moves in time · *idea*
@@ -203,7 +203,7 @@ Is a bird's song music? Is rain music? Is a drum beat without a tune? Scientists
 
 ## Mostly agreed
 - A bar rings at a pitch that falls with the square of its length, so halving it multiplies the pitch by four. *How we know:* Daniel Bernoulli and Leonhard Euler worked out the sums for the vibration of a bending bar in the 1700s. Makers of bells, tuning forks and xylophones have used them since, and a ruler on a table edge shows the same.
-- Music from around the world has features in common, such as a small set of pitches and a regular beat. *How we know:* In 2015 researchers such as Patrick Savage studied 304 recordings from many parts of the world and reported features found in nearly all of them.
+- Music from around the world has features in common, such as a small set of pitches and a regular beat. *How we know:* In 2015 researchers such as Patrick Savage studied 304 recordings from many parts of the world and reported features found in most of them.
 - People can tell some kinds of song from far-off cultures, such as a lullaby from a dance song, better than chance. *How we know:* In 2019 researchers such as Samuel Mehr reported on listeners from many countries. They heard songs in languages they did not know, and could often tell lullabies from dance songs.
 
 ## How we found out
@@ -226,7 +226,7 @@ We have halved a string and a ruler, counted beats and sorted sounds. Now we ask
 
 **Deep truth.** In the Halve the Ruler test, halving a string made the note one octave higher. Halving the ruler's free end made it two octaves higher, though the cut was the same. 'Half the length, double the pitch' was never a law of music. It is a fact about strings, and everything else that rings has a rule of its own. To know the rule, you must test the thing.  
 *Habit it breaks:* We learn a rule from the first example and carry it to everything, as if the rule belonged to music. The test shows that it belongs to the string.  
-*Evidence:* A steel ruler with 20, 10 and 5 centimetres free rang at about 10, 40 and 160 times each second. Each halving multiplied the pitch by 4. A halved string gave 2.
+*Evidence:* A thin steel ruler with 20, 10 and 5 centimetres free should ring at about 10, 40 and 160 times each second. Each halving should multiply the pitch by 4. A halved string should give 2.
 
 - *who am i:* Your voice is made by two folds in your throat, a little like a string. They are short in a child and longer in a grown-up, which is part of why voices are pitched differently. You are an instrument with a rule of your own, and it changed as you grew.
 - *what is life:* Every living being sounds in its own way: a koel, a frog, a cricket, a whale. Each uses its own shaking part, with its own rule for how size sets pitch. Life is not one instrument, and a rule from one does not carry over to the next.
@@ -306,7 +306,7 @@ Amudha thought. 'We test it on the thing. And then we listen.'
 
 ## Games
 ### g1 · Land on Sam: a race to fit a phrase to a cycle (25 min)
-- **rules:** Lay the 4 phrase cards and the 4 rest cards face up in the middle. Shuffle the 13 cycle cards and put them face down in a pile.; A round begins when the top cycle card is turned over. Everyone looks at the length of the cycle.; A phrase is played three times, with a rest after the first and after the second. So the total is 3 times the phrase, plus 2 times the rest. This must equal the cycle length.; Race to lay one phrase card and one rest card side by side that make the sum equal the cycle. Say the sum aloud, for example '3 times 4, plus 2 times 2, is 16'.; The first player with a correct pair scores 2 points. Any other player who finds a different correct pair before the round ends scores 1 point.; If you lay a pair and the sum is wrong, you sit out the rest of that round. If nobody finds a pair after one minute, the round has no winner.; A rest of 0 beats is allowed, and means the phrases follow each other with no gap.; Play 8 rounds. The player with the most points wins. If points are tied, the tied players share the win.
+- **rules:** Lay the 4 phrase cards and the 4 rest cards face up in the middle. Shuffle the 13 cycle cards and put them face down in a pile.; A round begins when the top cycle card is turned over. Everyone looks at the length of the cycle.; A phrase is played three times, with a rest after the first and after the second. So the total is 3 times the phrase, plus 2 times the rest. This must equal the cycle length.; Race to lay one phrase card and one rest card side by side that make the sum equal the cycle. Say the sum aloud, for example '3 times 4, plus 2 times 2, is 16'.; The first player with a correct pair scores 2 points. Any other player who finds a different correct pair before the round ends scores 1 point.; If you lay a pair and the sum is wrong, you sit out the rest of that round. If nobody finds a pair after one minute, the round has no winner.; A rest of 0 beats is allowed, and means the phrases follow each other with no gap. The cards for 12 and for 15 beats each have two correct pairs. Every other cycle card has exactly one.; Play 8 rounds. The player with the most points wins. If points are tied, the tied players share the win.
 - **Printable cards: 13 cycle cards:** Cycle of 8 beats. Land on sam.; Cycle of 9 beats. Land on sam.; Cycle of 10 beats. Land on sam.; Cycle of 11 beats. Land on sam.; Cycle of 12 beats. Land on sam.; Cycle of 13 beats. Land on sam.; Cycle of 14 beats. Land on sam.; Cycle of 15 beats. Land on sam.; Cycle of 16 beats. Land on sam.; Cycle of 17 beats. Land on sam.; Cycle of 18 beats. Land on sam.; Cycle of 19 beats. Land on sam.; Cycle of 21 beats. Land on sam.
 - **Printable cards: 4 phrase cards:** Phrase of 2 beats.; Phrase of 3 beats.; Phrase of 4 beats.; Phrase of 5 beats.
 - **Printable cards: 4 rest cards:** Rest of 0 beats.; Rest of 1 beats.; Rest of 2 beats.; Rest of 3 beats.
@@ -331,7 +331,7 @@ Amudha thought. 'We test it on the thing. And then we listen.'
 ### e1 · Halve the Ruler: does half the length double the note? (40 min)
 - **question:** When the free length of a ruler is halved, does its pitch double, as it does for a string?
 - **predict:** Guess what happens to the pitch when the free length goes from 4 to 2 centimetres. Say why you think so.
-- **fair test:** The same ruler, the same pin, the same flick and the same tuner. Only the free length changes, from 4 to 2 centimetres. Each length is flicked five times, because a short note is hard to read, and the middle reading is used.
+- **fair test:** The same ruler, the same book, the same flick and the same tuner. Only the free length changes, from 4 to 2 centimetres. Each length is flicked five times, because a short note is hard to read, and the middle reading is used.
 - **safety:** Keep your face away from the ruler when it is flicked. Do not bend a plastic ruler far, because it can snap.
 - **record:** Fill in the table for 4 and 2 centimetres, and for 8 if the tuner can read it. Then write what you think, what you saw and why.
 - **results table:** Free length (centimetres) | Reading 1 to 5 (hertz) | Middle reading (hertz) | How many times higher than the one before?
@@ -379,7 +379,7 @@ Amudha thought. 'We test it on the thing. And then we listen.'
   *Parent says:* Which sounds do you think the whole family will like, and which will divide us?  
   *Child mode:* Choose eight quiet sounds. Write each on a card and number the cards.
   - Ask: Which sound do you think most people will rate lowest, and why? (good: A jagged or rough one, such as a scrape or a squeaking balloon.)
-  - Note: Keep every sound quiet and short, and never make a loud sound close to anyone's ear. A balloon should only be rubbed gently. Include at least two that you expect to be unpleasant to some people. No sound should be one that frightens a family member or reminds them of something sad.
+  - Note: Keep every sound quiet and short, and never make a loud sound close to anyone's ear. A balloon should only be rubbed gently by a grown-up or under a grown-up's eye, and never popped or put in the mouth. Include at least two that you expect to be unpleasant to some people. No sound should be one that frightens a family member or reminds them of something sad.
 - **e2s2 (5 min)**  
   *Parent does:* Ask each person to guess which sound will be rated highest and which lowest. Write the guesses on paper and fold them.  
   *Parent says:* Which sound will win, and which will lose? Why do you think so?  
@@ -518,7 +518,7 @@ Amudha thought. 'We test it on the thing. And then we listen.'
 - **general:** Cut straws to the lengths in the table and close one end of each.; Use a tuner app to check each note, and trim a little at a time.; Tape the pipes in order, from longest to shortest.
 - **creative:** Use identical bottles with different amounts of water, and blow across the top of each. The shorter the air above the water, the higher the note.; Use a single long straw with a sliding plug, like a slide whistle, and mark where the notes are.; Make the pipes from bamboo or steel tubes, and check that the same lengths work.
 - **ch1s1 (10 min) · grown-up needed**  
-  *Parent does:* Take six wide drinking straws, such as bubble-tea straws, all with the same width. A grown-up cuts them a little long, about 3 millimetres over these lengths: 20.0, 17.8, 15.8, 13.3, 11.8 and 9.9 centimetres. These make the five notes of sa, ri, ga, pa, dha and the upper sa. Cover one end of each with a thumb or a piece of tape.  
+  *Parent does:* Take six plain drinking straws about 0.6 centimetres wide, all the same width. A grown-up cuts them a little long, about 3 millimetres over these lengths: 20.0, 17.8, 15.8, 13.3, 11.8 and 9.9 centimetres. These make the five notes of sa, ri, ga, pa, dha and the upper sa. Cover one end of each with a thumb or a piece of tape.  
   *Parent says:* A shorter straw makes a higher note. By how much? The table comes from the twelve equal steps.  
   *Child mode:* Cut six straws to the lengths in the table. Close one end of each.
   - Ask: Why does the shortest straw give the highest note? (good: A shorter air column holds a shorter wave, so its note is higher.)
@@ -677,9 +677,9 @@ Amudha thought. 'We test it on the thing. And then we listen.'
 8. (mcq) A 12-beat cycle has a 4-beat phrase played 3 times with no rest. Where does the last phrase end?  
    Options: Two beats after the first beat / Exactly on the first beat / In the middle of the cycle / It does not end  
    **Answer:** Exactly on the first beat. *Why:* Three phrases of 4 beats make 12 beats, which is the whole cycle. So the third ends exactly where the cycle began.
-9. (mcq) A cycle has 10 beats. A phrase of 2 beats is played 3 times with equal rests. How long is each rest?  
-   Options: 1 beat / 3 beats / 4 beats / 2 beats  
-   **Answer:** 2 beats. *Why:* Three phrases take 6 beats. The two rests must share the other 4 beats, so each is 2.
+9. (mcq) A cycle has 14 beats. A phrase of 2 beats is played 3 times with equal rests. How long is each rest?  
+   Options: 1 beat / 3 beats / 2 beats / 4 beats  
+   **Answer:** 4 beats. *Why:* Three phrases take 6 beats. The two rests must share the other 8 beats, so each is 4.
 10. (mcq) Six beats are counted 3 plus 3, and then 2 plus 2 plus 2, at the same speed. What is true?  
    Options: They fill the same time but feel different / The second is faster / The first has more beats / One of them is out of time  
    **Answer:** They fill the same time but feel different. *Why:* Both have 6 beats at the same speed. The grouping gives the feel, so 3 plus 3 rocks and 2 plus 2 plus 2 marches.
@@ -698,7 +698,7 @@ Amudha thought. 'We test it on the thing. And then we listen.'
 
 ## Applications
 - A harmonium's scale changer lets a singer move a whole song up or down, and the song keeps its tune. This works because every note is multiplied by the same number.
-- Instrument makers set the frets of a veena or guitar by shortening the string by the same fraction at each step. Twelve steps end exactly at half the string.
+- Instrument makers set the frets of a guitar by shortening the string by the same fraction at each step. Twelve steps end exactly at half the string. Veena makers start from the same sums and then move the wax frets by ear.
 - Alarm designers make smoke alarms, ambulance sirens and cooker whistles rough and piercing on purpose, so that they are hard to ignore.
 - Film sound designers choose sounds by what they do. A steady, low hum can feel calm, and a jagged scrape can warn that danger is near.
 - Drummers and dancers in Indian music use counted cycles and tihais. Every performer knows where the cycle ends, and the audience feels the landing.
@@ -730,10 +730,10 @@ Amudha thought. 'We test it on the thing. And then we listen.'
 - If music has no agreed definition, what would you call the sound of rain on a tin roof, and why?
 
 ## Jokes
-- How did the ruler win the high jump? *It went up two octaves when it was cut in half.*
+- How did the ruler win the high jump? *Its free end was halved, and it went up two octaves.*
 - Why did the drummer carry a calculator to the concert? *To check that her last phrase would land on sam.*
 - What do you get if you multiply a note by two? *An octave, and a happy singer.*
-- Why was the xylophone bar nervous? *Everyone kept hitting on it.*
+- Why does the xylophone bar always get asked to the party? *It always brings the right note.*
 - Why did the school bell get a five at half past three and a one at eight? *It was the same bell. The listener had changed.*
 - Why did the music teacher say that halved rulers do not follow the rules? *A halved string doubles its pitch, but a halved ruler quadruples it.*
 - What is a tabla player's favourite sum? *Three phrases plus two rests equals sam.*
@@ -757,7 +757,7 @@ Back and Forth, Again and Again (sci.sound.L5): Topic-level song
 ## Things to buy
 - [A thin steel ruler or a stiff plastic ruler of 30 centimetres with millimetres](https://www.amazon.in/s?k=steel+ruler+30+cm) (tool): For the Halve the Ruler test, the paper string and the straw lengths. About ₹20 to ₹80. Used in e1, a2, ch1. Use a school ruler. A thin steel one gives clearer notes.
 - [A roll of masking tape](https://www.amazon.in/s?k=masking+tape) (material): For the paper string and for taping the straws. About ₹20 to ₹60. Used in a2, ch1. Use thin strips of paper and a little flour paste.
-- [Wide drinking straws, such as bubble-tea straws](https://www.amazon.in/s?k=bubble+tea+straws) (material): For the five-note straw pipe. A pack costs about ₹30 to ₹100. Used in ch1. Roll stiff paper into thin tubes and tape one end shut.
+- [Plain drinking straws about 6 millimetres wide](https://www.amazon.in/s?k=bubble+tea+straws) (material): For the five-note straw pipe. A pack costs about ₹30 to ₹100. Used in ch1. Roll stiff paper into thin tubes and tape one end shut.
 - [A small pack of balloons](https://www.amazon.in/s?k=balloons+pack) (material): For one sound in the sound sort. About ₹20 to ₹50. Used in e2. Leave the balloon out and pick another quiet sound.
 - [A small toy keyboard or a phone piano app](https://www.amazon.in/s?k=toy+piano+keyboard) (toy): An optional way to play the black-key scale. A toy keyboard costs about ₹500 to ₹1,500, and a phone app is free. Used in a3. Use a free piano app on a phone.
 - [Printing for the game cards and worksheets](https://www.amazon.in/s?k=printing+paper+A4) (print): For the 21 cards of Land on Sam and the three worksheets. About ₹10 to ₹30 at a print shop. Used in g1. Copy the cards by hand onto paper squares.

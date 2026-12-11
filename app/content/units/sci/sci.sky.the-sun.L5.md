@@ -592,8 +592,8 @@ Dr. Sarala thought. 'That is a good question,' she said, 'and I do not think it 
    **Answer:** Its speed is the same, but the path is long and zigzag. *Why:* Between steps, light moves at full speed. The delay comes from the huge number of random steps, as with the coin walk.
 2. (count) How many billion millimetres are in 696,000 kilometres? (1 kilometre is 1 million millimetres.)  
    **Answer:** 696. *Why:* 696,000 kilometres is 696 billion millimetres. So the walk is about 696 billion times longer, which turns 2 seconds into tens of thousands of years.
-3. (truefalse) Helioseismology works by looking at the Sun through a very dark filter.  
-   **Answer:** False. *Why:* False. It measures the tiny up-and-down movements of the surface that sound waves make. Instruments do this, and nobody needs to look at the Sun.
+3. (truefalse) Helioseismology works by listening to the Sun with a microphone in space.  
+   **Answer:** False. *Why:* False. Sound does not cross empty space. Instruments measure the tiny up-and-down movements of the Sun's surface that its sound waves make.
 4. (mcq) Why do the two spots of a sunspot pair have opposite poles?  
    Options: They are the two ends of one magnetic loop / Each spot is a separate magnet / The Sun has two poles only / One spot is hot and one is cold  
    **Answer:** They are the two ends of one magnetic loop. *Why:* A loop of field comes out of the surface at one spot and goes back in at the other, as the ends of a horseshoe magnet.
@@ -653,8 +653,8 @@ Dr. Sarala thought. 'That is a good question,' she said, 'and I do not think it 
    Options: Each step goes in a new random direction / Light moves slowly inside the Sun / The Sun's gas stops light for good / Light waits for the Sun to turn  
    **Answer:** Each step goes in a new random direction. *Why:* Light always moves at its top speed between steps. But it is soaked up and sent out again in a random direction, so the path zigzags and is very long.
 9. (mcq) How do scientists learn what is inside the Sun?  
-   Options: By sending a spacecraft into the core / From sound waves that shake its surface and from neutrinos / By looking at it through a very dark filter / By cutting off a sample of the Sun  
-   **Answer:** From sound waves that shake its surface and from neutrinos. *Why:* Nobody can go inside the Sun, and nobody should look at it, even through a filter. Waves, particles and sums give the clues.
+   Options: By sending a spacecraft into the core / From sound waves that shake its surface and from neutrinos / By listening with a microphone in space / By cutting off a sample of the Sun  
+   **Answer:** From sound waves that shake its surface and from neutrinos. *Why:* Nobody can go inside the Sun or cut off a sample, and sound does not cross empty space to a microphone. Waves, particles and sums give the clues.
 10. (mcq) Why do sunspots come in pairs?  
    Options: Each spot needs a partner to stay cool / Spots are planets crossing in pairs / The Sun spins in pairs / A magnetic loop leaves the surface at one end and returns at the other  
    **Answer:** A magnetic loop leaves the surface at one end and returns at the other. *Why:* A rising loop of field slows the boiling where it passes through the surface, at both ends. The two spots have opposite poles, like the ends of a horseshoe magnet.

@@ -500,7 +500,7 @@
    "'Cold air is heavy,' said Valliammal. 'At night it rolls down the hill like water and settles in the bottom of the valley. There it gets cold enough for dew to freeze. A little way up, it never does. So the line is the place where cold enough begins.' She smiled. 'Everyone on this estate knows where the white edge lies.'",
    "At eight o'clock the sun reached the hill. The line began to move. It crept down the slope as the light warmed the bushes, and by nine the frost on the lowest bushes was gone. 'It was never fixed,' said Valliammal. 'Tomorrow it will sit a little higher or lower. And in July there is no white edge at all.'",
    "Valliammal liked to quote the old Tamil grammar, the Tolkappiyam. 'It says the first things of any poem are two,' she said. 'Land and time. A frost is both. It is a place and an hour. Neither is enough without the other.'",
-   "That afternoon, a visitor came to the estate bungalow. Dr. Ruksana studied planets, and she had come to measure the temperature of the valley floor. She had a small thermometer on a long cord, and before dawn she had hung it in the air at three places on the slope: below the white edge, at the edge and above it. Below, the numbers had been under zero. At the edge, they were close to zero. Above, they were a few degrees warm. At tea, Thenmozhi told her about the white edge. 'The edge is only where the number crosses zero,' said Dr. Ruksana. She put down her cup. 'There was a white edge in the sky too,' she said.",
+   "That afternoon, a visitor came to the estate bungalow. Dr. Ruksana studied planets, and she had come to measure the temperature of the valley floor. Before dawn she had hung a small thermometer at three places on the slope. Below the white edge it read under zero. At the edge it read close to zero. Above, it read a few degrees warm. At tea, Thenmozhi told her about the white edge. 'The edge is only where the number crosses zero,' said Dr. Ruksana. She put down her cup. 'There was a white edge in the sky too,' she said.",
    "'Before the planets, a cloud of gas and dust spun round the young Sun. Near the Sun it was too warm for ice. Far from it, it was cold. And in between, about three times as far from the Sun as the Earth is now, there was an edge. Inside it, only rock and metal could be solid. Outside it, ice could be solid too.'",
    "'Did the edge move?' asked Thenmozhi.",
    "'Yes. It crept in as the cloud cooled, and out when the Sun grew brighter. So what a grain of dust became depended on where it was, and also on when it was. Land and time.' She smiled at Valliammal. 'Your old grammar got that right.'",
@@ -612,24 +612,29 @@
    "why_open": "Mars may be a leftover embryo, or may have been starved of material by Jupiter's early movements. Both ideas fit parts of the evidence."
   }
  ],
- "sources": [
-  "Pollack, J. B. and others, 'Formation of the giant planets by concurrent accretion of solids and gas', Icarus 124, 1996. Boss, A. P., 'Giant planet formation by gravitational instability', Science 276, 1997.",
-  "Stevenson, D. J. and Lunine, J. I., 'Rapid formation of Jupiter by diffusive redistribution of water vapor in the solar nebula', Icarus 75, 1988.",
-  "Weidenschilling, S. J., 'Aerodynamics of solid bodies in the solar nebula', Monthly Notices of the Royal Astronomical Society 180, 1977.",
-  "Lynden-Bell, D. and Pringle, J. E., 'The evolution of viscous discs and the origin of the nebular variables', Monthly Notices of the Royal Astronomical Society 168, 1974.",
-  "Kruijer, T. S. and others, 'Age of Jupiter inferred from the distinct genetics and formation times of meteorites', Proceedings of the National Academy of Sciences 114, 2017. Brasser, R. and Mojzsis, S. J., Nature Astronomy 4, 2020.",
-  "Dauphas, N. and Pourmand, A., 'Hf-W-Th evidence for rapid growth of Mars', Nature 473, 2011.",
-  "Qi, C. and others, 'Imaging of the CO snow line in a solar nebula analog', Science 341, 2013.",
-  "Keppler, M. and others, 'Discovery of a planetary-mass companion within the gap of the transition disk around PDS 70', Astronomy and Astrophysics 617, 2018.",
-  "Fischer, D. A. and Valenti, J., 'The planet-metallicity correlation', The Astrophysical Journal 622, 2005. Lambrechts, M. and Johansen, A., Astronomy and Astrophysics 544, 2012.",
-  "Mayor, M. and Queloz, D., 'A Jupiter-mass companion to a solar-type star', Nature 378, 1995. Lin, D. N. C., Bodenheimer, P. and Richardson, D. C., Nature 380, 1996. Batygin, K., Bodenheimer, P. H. and Laughlin, G. P., The Astrophysical Journal 829, 2016.",
-  "Canup, R. M. and Ward, W. R., 'Formation of the Galilean satellites', The Astronomical Journal 124, 2002.",
-  "Wahl, S. M. and others, 'Comparing Jupiter interior structure models to Juno gravity measurements', Geophysical Research Letters 44, 2017. Liu, S.-F. and others, 'Formation of Jupiter's diluted core by a giant impact', Nature 572, 2019.",
-  "Martin, R. G. and Livio, M., 'On the evolution of the snow line in protoplanetary discs', Monthly Notices of the Royal Astronomical Society 425, 2012.",
-  "Founder material: the Class 4 unit on the birth of the solar system was built on and not repeated. The cards on the nebula, the collapse, the spinning and flattening, the growth of dust into planets, the blowing away of the gas, asteroids, comets, the Moon's crash, meteorite ages, other solar systems being born, whether planets moved, the Earth's water and origin stories are pointed to and not told again."
- ],
+ "sources": {
+  "founder": [
+   "the Class 4 unit on the birth of the solar system was built on and not repeated. The cards on the nebula, the collapse, the spinning and flattening, the growth of dust into planets, the blowing away of the gas, asteroids, comets, the Moon's crash, meteorite ages, other solar systems being born, whether planets moved, the Earth's water and origin stories are pointed to and not told again.",
+   "DeepKids principles: many views, India first, underdogs credited, say where science runs out."
+  ],
+  "science": [
+   "Pollack, J. B. and others, 'Formation of the giant planets by concurrent accretion of solids and gas', Icarus 124, 1996. Boss, A. P., 'Giant planet formation by gravitational instability', Science 276, 1997.",
+   "Stevenson, D. J. and Lunine, J. I., 'Rapid formation of Jupiter by diffusive redistribution of water vapor in the solar nebula', Icarus 75, 1988.",
+   "Weidenschilling, S. J., 'Aerodynamics of solid bodies in the solar nebula', Monthly Notices of the Royal Astronomical Society 180, 1977.",
+   "Lynden-Bell, D. and Pringle, J. E., 'The evolution of viscous discs and the origin of the nebular variables', Monthly Notices of the Royal Astronomical Society 168, 1974.",
+   "Kruijer, T. S. and others, 'Age of Jupiter inferred from the distinct genetics and formation times of meteorites', Proceedings of the National Academy of Sciences 114, 2017. Brasser, R. and Mojzsis, S. J., Nature Astronomy 4, 2020.",
+   "Dauphas, N. and Pourmand, A., 'Hf-W-Th evidence for rapid growth of Mars', Nature 473, 2011.",
+   "Qi, C. and others, 'Imaging of the CO snow line in a solar nebula analog', Science 341, 2013.",
+   "Keppler, M. and others, 'Discovery of a planetary-mass companion within the gap of the transition disk around PDS 70', Astronomy and Astrophysics 617, 2018.",
+   "Fischer, D. A. and Valenti, J., 'The planet-metallicity correlation', The Astrophysical Journal 622, 2005. Lambrechts, M. and Johansen, A., Astronomy and Astrophysics 544, 2012.",
+   "Mayor, M. and Queloz, D., 'A Jupiter-mass companion to a solar-type star', Nature 378, 1995. Lin, D. N. C., Bodenheimer, P. and Richardson, D. C., Nature 380, 1996. Batygin, K., Bodenheimer, P. H. and Laughlin, G. P., The Astrophysical Journal 829, 2016.",
+   "Canup, R. M. and Ward, W. R., 'Formation of the Galilean satellites', The Astronomical Journal 124, 2002.",
+   "Wahl, S. M. and others, 'Comparing Jupiter interior structure models to Juno gravity measurements', Geophysical Research Letters 44, 2017. Liu, S.-F. and others, 'Formation of Jupiter's diluted core by a giant impact', Nature 572, 2019.",
+   "Martin, R. G. and Livio, M., 'On the evolution of the snow line in protoplanetary discs', Monthly Notices of the Royal Astronomical Society 425, 2012."
+  ]
+ },
  "playtest": {
-  "note": "Not tried at home. The main investigation uses only a steel ruler, a bowl of ice water and the child's breath, and needs no flame, no mains electricity and no hot water. Ice water only. The line is easiest to see when the room is warm and humid, and may not show in a dry cold room, so a backup is given. The sums for the table of planets have been computed by program: the four rocky planets weigh about 1.98 Earth masses and the four giants about 444.6, a ratio of about 225. Videos are still to be found. A second activity a helper could write is the Spin Trade, in which a child turns on the spot with a water bottle in each hand, with arms out and then in, to feel the spin speed up.",
+  "note": "Not tried at home. The Cold Ruler Line uses only a steel ruler, ice water and the child's breath, with no flame, no mains electricity and no hot water. It usually shows thick fog near the ice that thins out over a few centimetres. The line may be unclear in a very cold or dry room, so a parent should say 'usually' and use the backup: a steel plate or katori from the freezer fogs at once and clears from the edge as it warms, or the planet table puzzle finds the line in the numbers. The planet table sums were computed by program (near four 1.98 Earths, far four 444.7 Earths, ratio about 225). The game Race for a Core was simulated with 2, 3 and 4 players: it always ends after 8 rounds, and the Beyond zone wins on average but loses when crowded. The spin trade depends on a free-turning chair and is safe only with a grown-up near. Videos are still to be found.",
   "main_investigation": "The Cold Ruler Line: lay a steel ruler (or a long steel strip or spoon) across a table with one end in a bowl of ice and water and the other in the room. Gently breathe a slow, long breath across the ruler from the warm end. Fog should appear on the cold part with a sharp end line. Mark it with a pencil dot on a strip of masking tape. Add more ice, then drain a little ice and add tap water at room temperature, and watch the line move. Predict first which way the line will go. Backup: a steel plate or katori taken from the freezer fogs at once and the fog edge moves as it warms, or sort the planet table by density and distance on paper to find the line in the numbers.",
   "verify": [
    "The seven clues, especially the tilt limit of about 7 degrees and the ages of 4.4 to 4.57 billion years.",
@@ -658,7 +663,25 @@
    "51 Pegasi b in 1995, the Kepler findings, TRAPPIST-1 and Kepler-90 details, and more than 5,000 known planets.",
    "PDS 70 b in 2018 and PDS 70 c in 2019, the Sun's tilt of about 7 degrees and Carrington's 1863 measurement, MESSENGER's findings on Mercury and the 2017 and 2019 interstellar visitors.",
    "The Nemesis claim of 1984 and the 2014 WISE results, and the Juno findings on Jupiter's core and Liu et al 2019.",
-   "Whether the Munnar frost line sits where the story says, and that many tea workers there come from Tamil-speaking families."
+   "Whether the Munnar frost line sits where the story says, and that many tea workers there come from Tamil-speaking families.",
+   "The ruler fog line: that the line usually lies about 2 to 6 centimetres beyond the water and moves with the ruler when it is pushed deeper. This was estimated, and must be tried.",
+   "The spin trade: that the half-turn count usually rises by a half to a whole as much again with 1-litre bottles on a swivel chair.",
+   "The Chandrayaan-1 water finding in 2009 and the Mount Abu planet discovery in 2018.",
+   "The orbit time rule: years equal distance in AU times its square root, which gives 8, 27 and 64 years at 4, 9 and 16 AU.",
+   "The game numbers in Race for a Core, where 3 blocks stand for about 1 Earth, are imagined and chosen to show the idea.",
+   "Munnar and Ooty frost in the early morning of cold months, and that cold air settles in low places.",
+   "The ruler fog line: that the line usually lies about 2 to 6 centimetres beyond the water and moves with the ruler when it is pushed deeper. This was estimated, and must be tried.",
+   "The spin trade: that the half-turn count usually rises by a half to a whole as much again with 1-litre bottles on a swivel chair.",
+   "The Chandrayaan-1 water finding in 2009 and the Mount Abu planet discovery in 2018.",
+   "The orbit time rule: years equal distance in AU times its square root, which gives 8, 27 and 64 years at 4, 9 and 16 AU.",
+   "The game numbers in Race for a Core, where 3 blocks stand for about 1 Earth, are imagined and chosen to show the idea.",
+   "Munnar and Ooty frost in the early morning of cold months, and that cold air settles in low places.",
+   "The ruler fog line: that the line usually lies about 2 to 6 centimetres beyond the water and moves with the ruler when it is pushed deeper. This was estimated, and must be tried.",
+   "The spin trade: that the half-turn count usually rises by a half to a whole as much again with 1-litre bottles on a swivel chair.",
+   "The Chandrayaan-1 water finding in 2009 and the Mount Abu planet discovery in 2018.",
+   "The orbit time rule: years equal distance in AU times its square root, which gives 8, 27 and 64 years at 4, 9 and 16 AU.",
+   "The game numbers in Race for a Core, where 3 blocks stand for about 1 Earth, are imagined and chosen to show the idea.",
+   "Munnar and Ooty frost in the early morning of cold months, and that cold air settles in low places."
   ],
   "flashcard_words": [
    "nebula",
@@ -692,5 +715,2156 @@
    "hypothesis",
    "radioactive clock"
   ]
- }
+ },
+ "terms": [
+  {
+   "term": "Nebula",
+   "meaning": "A cloud of gas and dust in space. The Sun and planets formed from one.",
+   "example": "The Orion Nebula is a cloud where stars are being born.",
+   "art": "A glowing cloud with bright dots inside."
+  },
+  {
+   "term": "Disc",
+   "meaning": "A flat, spinning ring of gas and dust round a young star, where planets form.",
+   "example": "Telescopes see discs round many young stars.",
+   "art": "A flat disc round a bright young star seen from the side."
+  },
+  {
+   "term": "Frost line",
+   "meaning": "The distance from a young star beyond which water is frozen into ice grains. Also called the snow line.",
+   "example": "In our young cloud the frost line lay at about 3 AU.",
+   "art": "A dotted circle round a young Sun with ice grains outside it."
+  },
+  {
+   "term": "Vapour",
+   "meaning": "A material as an invisible gas, such as the water vapour in your breath.",
+   "example": "Water vapour in your breath turns to fog on a cold steel ruler.",
+   "art": "Wavy lines rising from a cup."
+  },
+  {
+   "term": "Ice grain",
+   "meaning": "A tiny speck of frozen water, ammonia or another ice, in space.",
+   "example": "Beyond the frost line, grains of rock were coated in ice.",
+   "art": "A rock grain with a white coat."
+  },
+  {
+   "term": "Condensation",
+   "meaning": "Turning from a vapour to a liquid or a solid as a material cools.",
+   "example": "Drops that form on a cold glass of water are condensation.",
+   "art": "Drops on the outside of a cold glass."
+  },
+  {
+   "term": "Density",
+   "meaning": "How much mass is packed into a space. Water is 1 gram in each cubic centimetre.",
+   "example": "Rocky planets are dense, and giants are not.",
+   "art": "Two boxes of the same size, one with many dots and one with few."
+  },
+  {
+   "term": "Astronomical unit",
+   "meaning": "A ruler for space: the average distance from the Earth to the Sun, about 150 million kilometres. Written AU.",
+   "example": "Jupiter is 5.2 AU from the Sun.",
+   "art": "A line from the Earth to the Sun marked 1 AU."
+  },
+  {
+   "term": "Angular momentum",
+   "meaning": "The amount of spin a system has. It cannot just vanish, but it can move from one place to another.",
+   "example": "A skater spins faster when she pulls in her arms.",
+   "art": "A skater with arms out and then in."
+  },
+  {
+   "term": "Magnetic field",
+   "meaning": "The region around a magnet where it pushes and pulls. A young star's field can carry spin away.",
+   "example": "A fridge magnet has a small magnetic field.",
+   "art": "A bar magnet with curved lines from one end to the other."
+  },
+  {
+   "term": "Pebble",
+   "meaning": "A small solid body from a few millimetres to a few centimetres wide, in a young disc.",
+   "example": "Pebbles drift inward on a headwind of gas.",
+   "art": "A few small stones in a stream of gas."
+  },
+  {
+   "term": "Boulder",
+   "meaning": "A solid body about a metre wide, in a young disc.",
+   "example": "A boulder drifts inward fastest.",
+   "art": "A large rock in a disc with a headwind arrow."
+  },
+  {
+   "term": "Core",
+   "meaning": "The solid middle of a planet. A giant planet starts as a heavy core.",
+   "example": "A giant core of about 10 Earth masses can hold a thick atmosphere.",
+   "art": "A planet cut open with a small hard ball in the middle."
+  },
+  {
+   "term": "Gas giant",
+   "meaning": "A huge planet made mostly of hydrogen and helium. Jupiter and Saturn are gas giants.",
+   "example": "Jupiter has about 318 times the Earth's mass.",
+   "art": "A large banded planet with a small Earth beside it."
+  },
+  {
+   "term": "Ice giant",
+   "meaning": "A planet made mostly of water, ammonia and methane ices and rock, with a thin layer of gas. Uranus and Neptune are ice giants.",
+   "example": "Only Voyager 2 has visited Uranus and Neptune.",
+   "art": "A blue planet cut open with a thin gas layer and thick middle."
+  },
+  {
+   "term": "Rocky planet",
+   "meaning": "A small planet made mostly of rock and metal. Mercury, Venus, Earth and Mars are rocky planets.",
+   "example": "The Earth is the densest rocky planet.",
+   "art": "Four small planets near a Sun."
+  },
+  {
+   "term": "Embryo",
+   "meaning": "A body about the size of the Moon or Mars that formed early and then collided and merged with others.",
+   "example": "Mars may be an embryo that never grew up.",
+   "art": "A small round body in a disc beside a larger one."
+  },
+  {
+   "term": "Isotope",
+   "meaning": "One of several kinds of the same atom that differ a little in weight.",
+   "example": "Oxygen has isotopes of weight 16, 17 and 18.",
+   "art": "Three balls of the same kind with slightly different sizes."
+  },
+  {
+   "term": "Meteorite",
+   "meaning": "A rock from space that has fallen to the ground.",
+   "example": "Meteorites keep a record of the early solar system.",
+   "art": "A rock with a burnt skin."
+  },
+  {
+   "term": "Orbit",
+   "meaning": "The path an object takes as it goes round another, held by gravity.",
+   "example": "Jupiter takes about 12 years for one orbit.",
+   "art": "A ring round a Sun with a planet on it."
+  },
+  {
+   "term": "Exoplanet",
+   "meaning": "A planet that goes round a star other than the Sun.",
+   "example": "More than 5,000 exoplanets are known.",
+   "art": "A star with a small planet crossing in front of it."
+  },
+  {
+   "term": "Hot Jupiter",
+   "meaning": "A giant planet that goes round its star very close in, in a few days.",
+   "example": "51 Pegasi b goes round its star every 4 days.",
+   "art": "A large planet very close to a bright star."
+  },
+  {
+   "term": "Migration",
+   "meaning": "The movement of a planet inward or outward from where it formed.",
+   "example": "Some hot Jupiters formed far out and moved inward.",
+   "art": "A planet with an arrow showing it moving towards its star."
+  },
+  {
+   "term": "Collision",
+   "meaning": "The crash of one body into another.",
+   "example": "A collision tipped Uranus on its side, many scientists think.",
+   "art": "Two bodies about to crash with arrows."
+  },
+  {
+   "term": "Accretion",
+   "meaning": "Growing by collecting more material, a grain at a time.",
+   "example": "A core grows by accretion of pebbles.",
+   "art": "A core with small grains falling onto it."
+  },
+  {
+   "term": "Asteroid belt",
+   "meaning": "The ring of rocky bodies between Mars and Jupiter.",
+   "example": "Ceres is the biggest body in the asteroid belt.",
+   "art": "A ring of small rocks between two orbits."
+  },
+  {
+   "term": "Comet",
+   "meaning": "A lump of ice and rock that grows a tail when the Sun warms it.",
+   "example": "A comet's tail begins when the Sun turns its ice to gas.",
+   "art": "A small bright head with a long tail."
+  },
+  {
+   "term": "Theory",
+   "meaning": "An explanation that has been tested many times against evidence.",
+   "example": "The cloud theory explains seven clues about the planets.",
+   "art": "A line of clues leading to one explanation."
+  },
+  {
+   "term": "Hypothesis",
+   "meaning": "A first, testable idea about how something works, before it has been tested.",
+   "example": "A passing star pulling out the planets was once a hypothesis.",
+   "art": "A question mark above a notebook."
+  },
+  {
+   "term": "Radioactive clock",
+   "meaning": "A way to date a rock by measuring how much of an unstable atom has turned into another kind.",
+   "example": "Radioactive clocks show that Mars formed in a few million years.",
+   "art": "A clock face drawn inside a rock."
+  },
+  {
+   "term": "Spin",
+   "meaning": "Turning round a middle line, as a top does. A planet or a star can spin.",
+   "example": "The Sun spins once in about 25 days.",
+   "art": "A top with a curved arrow round it."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull that every object with mass has on every other. It makes a cloud shrink.",
+   "example": "Gravity pulls the old cloud inward.",
+   "art": "Arrows pointing towards a centre."
+  },
+  {
+   "term": "Mass",
+   "meaning": "How much matter an object holds. We use it to say how heavy a planet is.",
+   "example": "The Earth's mass is the unit used for other planets.",
+   "art": "A balance with a small ball and a large ball."
+  },
+  {
+   "term": "Atom",
+   "meaning": "The tiny building block of all matter. Rock, ice and gas are made of atoms.",
+   "example": "Hydrogen and oxygen atoms make water.",
+   "art": "A small ball with a hazy cloud round a dark centre."
+  },
+  {
+   "term": "Friction",
+   "meaning": "The drag between two things that rub or move past each other, which slows them and makes heat.",
+   "example": "A pebble feels friction from the gas it moves through.",
+   "art": "Two surfaces rubbing with small arrows against the motion."
+  },
+  {
+   "term": "Fossil",
+   "meaning": "The preserved trace of a living being from long ago, such as a shell or a footprint in rock.",
+   "example": "Some scientists once thought a Mars meteorite held tiny fossils.",
+   "art": "A shell shape in a grey rock."
+  },
+  {
+   "term": "Mineral",
+   "meaning": "A solid, non-living material that makes up rocks, such as quartz or salt.",
+   "example": "Meteorites hold minerals that tell how old they are.",
+   "art": "A grey rock cut open to show small crystals."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard something pushes on each bit of a surface. Gas in a disc is held up partly by its pressure.",
+   "example": "Air pressure pushes on the sides of a balloon.",
+   "art": "Arrows pushing outward on the walls of a balloon."
+  },
+  {
+   "term": "Solid",
+   "meaning": "A material that keeps its own shape, such as rock and ice.",
+   "example": "Ice is the solid form of water.",
+   "art": "A block of ice."
+  },
+  {
+   "term": "Gas",
+   "meaning": "A material with no fixed shape that spreads to fill any space. Hydrogen and helium are gases.",
+   "example": "The air is a mixture of gases.",
+   "art": "A balloon with dots spreading out inside."
+  },
+  {
+   "term": "Planet",
+   "meaning": "A large body that goes round a star and has cleared its path.",
+   "example": "The Earth is a planet.",
+   "art": "A round ball going round a star."
+  },
+  {
+   "term": "Moon",
+   "meaning": "A natural body that goes round a planet.",
+   "example": "Jupiter has four large moons.",
+   "art": "A planet with a small ball going round it."
+  },
+  {
+   "term": "Telescope",
+   "meaning": "An instrument that collects light or radio waves to show faraway things.",
+   "example": "The ALMA telescope in Chile photographed discs round young stars.",
+   "art": "A large dish or tube pointed at the sky."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Cold Ruler Line: where does your breath turn to fog?",
+   "mins": 35,
+   "days": 1,
+   "question": "If one end of a steel ruler is in ice water, where along the ruler does your breath turn to fog? Does the line stay put, or does it move when the ice moves?",
+   "predict": "Before you breathe, guess. Will the whole ruler fog, none of it, or only part? Draw where the fog will end. Say why you think so.",
+   "fair_test": "The same ruler, the same bowl, the same breath and the same distance are used each time. Each breath is slow, for 3 seconds, from 10 centimetres above the ruler, as if you were fogging a mirror. Only one thing changes at a time. First the ruler is pushed 3 centimetres deeper into the ice water. Then the ice water is replaced by room-temperature water. You wipe the ruler dry between tries, and try three breaths for each set-up, because one breath can be a fluke.",
+   "results_table": [
+    "Set-up",
+    "Breath 1: where the fog ends, in centimetres from the water",
+    "Breath 2",
+    "Breath 3",
+    "Middle value"
+   ],
+   "materials": [
+    {
+     "item": "a steel ruler of 30 centimetres, or a long steel strip",
+     "qty": 1
+    },
+    {
+     "item": "a steel or plastic bowl big enough for the ruler's end",
+     "qty": 1
+    },
+    {
+     "item": "ice cubes, about 10, and cold water",
+     "qty": 1
+    },
+    {
+     "item": "a stack of books to hold up the far end of the ruler",
+     "qty": 1
+    },
+    {
+     "item": "masking tape for a marking strip, and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a dry cloth or paper towel",
+     "qty": 1
+    }
+   ],
+   "safety": "Use ice water only, and no hot water. Wipe up spills so that nobody slips.",
+   "record": "Fill in the table. Write how far the fog line was from the water each time, and how far the line moved when the ruler went deeper. Write what you think, what you saw and why. Last, write what this test cannot tell you. The fog is tiny drops of water, not ice, and the ruler is one flat line. The young solar system was a huge cloud in three dimensions, and it was far colder, so vapour turned straight to ice. The test shows that a line appears where a surface becomes cold enough, and that it moves when the cold moves.",
+   "context": "In this investigation you breathe along a steel ruler that is cold at one end and watch where your breath turns to fog. You find out how a line appears between a warm side and a cold side. The old cloud round the young Sun had such a line.",
+   "setup": [
+    {
+     "art": "A steel ruler with one end in a bowl of ice water and the other end on a stack of books, with a strip of masking tape beside it.",
+     "caption": "1. Rest the ruler with one end in the ice water and the other on books. Tape a strip beside it."
+    },
+    {
+     "art": "A child breathing slowly along the ruler from about ten centimetres above it, with a patch of fog on the cold end.",
+     "caption": "2. Breathe slowly along the ruler, as if you were fogging a mirror."
+    },
+    {
+     "art": "A pencil dot on the tape strip at the point where the fog ends, and a ruler measuring from the water.",
+     "caption": "3. Mark where the fog ends with a pencil dot on the tape."
+    },
+    {
+     "art": "The ruler pushed deeper into the water and a new dot on the tape three centimetres along.",
+     "caption": "4. Push the ruler 3 centimetres deeper. Breathe again and mark the new line."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 6,
+     "do": "Put the bowl on a table. Fill it with about 10 ice cubes and cold water. Rest the steel ruler across the rim. Put about 5 centimetres of one end in the water. Put the other end on a stack of books at the same height. Wipe the ruler dry. Stick a strip of tape on the table beside the ruler.",
+     "say": "The ice water is the cold end of the cloud. The far end of the ruler is the warm end. We want to find where the cold ends.",
+     "kid": "Set up the ruler with one end in ice water. Tape a strip.",
+     "adult": false,
+     "parent": "Work in a warm room or a kitchen with the window closed. A steel ruler works best. If the fog does not show anywhere, use the backup at the end of this card."
+    },
+    {
+     "id": "e1s2",
+     "mins": 3,
+     "do": "Before you breathe, guess. Will the whole ruler fog, none of it or only part? Draw where you think the fog will stop. Say why.",
+     "say": "Where will your breath fog the ruler? All of it, none or part? Why?",
+     "kid": "Guess where the fog will stop. Draw it.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Will the whole ruler fog, or only part of it?",
+       "good": [
+        "Any guess with a reason is fine. A good reason is that only the cold part makes the breath turn to drops."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1s3",
+     "mins": 7,
+     "do": "Breathe out slowly along the ruler for 3 seconds from about 10 centimetres above it, as if you were fogging a mirror. At once, make a pencil dot on the tape strip level with the place where the fog ends. Wipe the ruler dry. Do this three times.",
+     "say": "Look quickly. The fog fades in a few seconds. Mark the end of the fog straight away.",
+     "kid": "Breathe along the ruler. Mark where the fog ends. Do it three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which part of the ruler fogged, and where did the fog end?",
+       "good": [
+        "The cold part near the ice water fogged, and the fog ended at a line a few centimetres away from the water.",
+        "Only the cold part turns the breath to drops."
+       ]
+      }
+     ],
+     "parent": "Usually the fog is thick near the water and thins out over a few centimetres. The line is where it fades. Measure from the water to your three dots and use the middle one. If the fog thins slowly with no clear end, mark where it is half as thick."
+    },
+    {
+     "id": "e1s4",
+     "mins": 7,
+     "do": "Push the ruler 3 centimetres deeper into the ice water. Guess first: where will the line go? Then breathe three times, make a dot each time and measure how far the line moved.",
+     "say": "The ruler is colder further along now. Which way will the line move, and by how much?",
+     "kid": "Push the ruler in 3 centimetres. Guess. Breathe. Mark.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "When the cold part moved, what happened to the line?",
+       "good": [
+        "The line moved along with it, by about the same distance.",
+        "A line shows where cold begins, and it moves when the cold moves."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1s5",
+     "mins": 6,
+     "do": "Pour the ice water away and fill the bowl with tap water at room temperature. Put the ruler back with 5 centimetres in the water. Guess first: what will your breath do? Then breathe three times and note what you see.",
+     "say": "The water is no longer cold. What will happen to the line?",
+     "kid": "Use room-temperature water. Guess. Breathe three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happened to the line when the water was not cold?",
+       "good": [
+        "It faded or went away. With no cold end there was no line.",
+        "The line needs a cold side and a warm side."
+       ]
+      }
+     ],
+     "parent": "With water as warm as the room, the whole ruler is at room temperature. You usually see no clear fog line, or a faint fog all along. Never use hot water."
+    },
+    {
+     "id": "e1s6",
+     "mins": 6,
+     "do": "Fill in the results table. Say what the water end of the ruler stands for in the old cloud, and what the fog line stands for. Then say what is different between the ruler and the cloud.",
+     "say": "The cold end is the far part of the cloud, and the line is the frost line. What is different in the real cloud?",
+     "kid": "Say what the ruler and the line stand for.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does the fog line stand for in the old cloud?",
+       "good": [
+        "The frost line, the place beyond which water turned to ice.",
+        "The ruler is a small picture of the cloud, and the real line was far colder and moved over time."
+       ]
+      }
+     ],
+     "think": "If the line moved when the cold moved, how might the frost line in the old cloud have moved when the Sun grew brighter?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The spin trade: what happens to the spin when you pull in your arms?",
+   "mins": 25,
+   "days": 1,
+   "question": "When a cloud shrinks, it spins faster. Does a person spin faster when she pulls her arms in?",
+   "predict": "You will spin with a full water bottle in each hand, with your arms out. Guess what will happen to your spin when you pull the bottles in to your chest. Say why you think so.",
+   "fair_test": "The same person, the same two bottles and the same chair are used each time. A friend gives the same gentle push to start the spin. Only your arms change, out and then in. A friend counts half-turns for 5 seconds just before you pull in your arms, and for 5 seconds just after. You try three times, and use the middle result.",
+   "results_table": [
+    "Try",
+    "Half-turns in 5 seconds, arms out",
+    "Half-turns in 5 seconds, arms in",
+    "How many times faster?"
+   ],
+   "materials": [
+    {
+     "item": "a swivel chair that turns freely, or a smooth floor and socks",
+     "qty": 1
+    },
+    {
+     "item": "two sealed 1-litre plastic bottles full of water",
+     "qty": 2
+    },
+    {
+     "item": "a friend to push and to count",
+     "qty": 1
+    },
+    {
+     "item": "a clock or phone timer",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the results table",
+     "qty": 1
+    }
+   ],
+   "safety": "Stop at once if you feel dizzy, and sit still. Keep the floor around the chair clear. Never run or stand up while spinning. A grown-up stays near. Keep the bottles sealed.",
+   "record": "Fill in the table. Work out how many times faster the spin was with the arms in. Write what you think, what you saw and why. Last, write what this test cannot tell you. A person is not a cloud. But the same rule holds for any spinning thing: when mass moves towards the middle, the spin speeds up. A real cloud also loses spin to its disc, which a person does not.",
+   "context": "In this experiment you spin on a chair with your arms out and then in. You find out why a shrinking cloud spins faster, and why the Sun, which holds almost all the mass, holds almost none of the spin.",
+   "setup": [
+    {
+     "art": "A child sitting on a swivel chair with a full bottle in each hand and arms stretched out.",
+     "caption": "1. Sit on the chair and hold a bottle in each hand with your arms out."
+    },
+    {
+     "art": "A friend giving a gentle push to the chair while the child's arms stay out.",
+     "caption": "2. A friend gives one gentle push to start the spin."
+    },
+    {
+     "art": "A friend counting half-turns with a timer, and the child pulling the bottles to her chest.",
+     "caption": "3. Pull the bottles in to your chest. The friend counts half-turns before and after."
+    },
+    {
+     "art": "A table with three tries and a column showing how many times faster.",
+     "caption": "4. Fill in the results table."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 4,
+     "do": "Clear the floor round the chair. Sit on the chair and hold a full bottle in each hand. Stretch your arms out to the sides. Check that the chair turns freely.",
+     "say": "We will try a spinning chair. Keep your arms out to start. Stay seated.",
+     "kid": "Sit on the chair. Hold a bottle in each hand. Arms out.",
+     "adult": true,
+     "parent": "Keep the room clear and stay close. A grown-up does the pushing for children under 8. If there is no swivel chair, stand on a smooth floor in socks and turn slowly on the spot."
+    },
+    {
+     "id": "e2s2",
+     "mins": 3,
+     "do": "Before you spin, guess. When you pull the bottles in, will the spin speed up, slow down or stay the same? Say why.",
+     "say": "What will pulling in the bottles do? Why?",
+     "kid": "Guess what pulling in will do. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "When you pull your arms in, will you spin faster, slower or the same?",
+       "good": [
+        "Any guess with a reason is fine. Most people think the same, or slower, and are surprised."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s3",
+     "mins": 8,
+     "do": "A friend gives the chair one gentle push. Spin with your arms out. Your friend counts half-turns for 5 seconds. Then pull the bottles in to your chest. The friend counts half-turns for the next 5 seconds. Write both counts.",
+     "say": "Keep your arms out until your friend says now. Then pull the bottles to your chest.",
+     "kid": "Spin with arms out. Pull the bottles in. Friend counts.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happened to the spin when you pulled the bottles in?",
+       "good": [
+        "It got faster.",
+        "Pulling mass in towards the middle makes the spin faster."
+       ]
+      }
+     ],
+     "parent": "Usually the count goes up when the arms come in, often by a half to a whole as much again. Friction slows the chair, so a small rise can be hidden. If you see no change, use heavier bottles, or push a little harder."
+    },
+    {
+     "id": "e2s4",
+     "mins": 6,
+     "do": "Do the spin two more times. Each time, count half-turns for 5 seconds with arms out and 5 seconds with arms in. Write the counts. Work out how many times faster the spin was each time.",
+     "say": "Same push, same bottles, same chair. Do you get the same result?",
+     "kid": "Spin two more times. Count each time.",
+     "adult": false,
+     "wait": "Rest between spins"
+    },
+    {
+     "id": "e2s5",
+     "mins": 4,
+     "do": "Look at the table. Say how many times faster you spun with the arms in. Then say what this means for a shrinking cloud. Then say what it means for the Sun, which holds almost none of the spin.",
+     "say": "What does the cloud do as it shrinks? And where did its spin go?",
+     "kid": "Say what happened. Link it to a shrinking cloud.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a shrinking cloud spin faster?",
+       "good": [
+        "Its mass moves towards the middle, so the spin speeds up, as yours did.",
+        "The Sun does not spin that fast, so the spin must have gone out into the disc."
+       ]
+      }
+     ],
+     "think": "If the spin cannot disappear, where might the young Sun's extra spin have gone?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "The planet table puzzle: find the line in the numbers",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you sort the eight planets by distance and density and find where the numbers change sharply. You find out that the frost line left its mark in the planets themselves.",
+   "materials": [
+    {
+     "item": "eight small pieces of paper for planet cards",
+     "qty": 8
+    },
+    {
+     "item": "a pencil and a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a sheet of paper for a strip of distance",
+     "qty": 1
+    }
+   ],
+   "record": "Write where on the strip the density changes sharply. Write the total mass of the four near planets and of the four far planets. Write how many times heavier the far four are.",
+   "setup": [
+    {
+     "art": "Eight paper cards, each with a planet's distance, density and mass written on it, but no name.",
+     "caption": "1. Make eight cards from the table, with no names."
+    },
+    {
+     "art": "The cards in a row from the nearest to the farthest from the Sun.",
+     "caption": "2. Put the cards in order of distance."
+    },
+    {
+     "art": "A line drawn between the fourth and fifth card where the densities drop.",
+     "caption": "3. Draw a line where the density changes sharply."
+    },
+    {
+     "art": "Two sums written beside the groups.",
+     "caption": "4. Add the masses of the near four and the far four."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Make eight cards. Write on each card the distance in AU, the density in grams for each cubic centimetre, and the mass in Earths. Do not write names. The cards are: 0.39, 5.43, 0.055. Then 0.72, 5.24, 0.815. Then 1.00, 5.51, 1.00. Then 1.52, 3.93, 0.107. Then 5.20, 1.33, 317.8. Then 9.58, 0.69, 95.2. Then 19.2, 1.27, 14.5. Then 30.05, 1.64, 17.1.",
+     "say": "Each card is a planet with no name. The numbers tell us what each is made of.",
+     "kid": "Make eight cards with distance, density and mass.",
+     "adult": false,
+     "parent": "The planets, in order, are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. Let the child guess which planet each card is, using the sizes."
+    },
+    {
+     "id": "a1s2",
+     "mins": 5,
+     "do": "Put the cards in a row from the smallest distance to the largest. Look at the density on each card. Where does the density change sharply? Draw a line there.",
+     "say": "The density is how much is packed into each space. Where do the numbers drop?",
+     "kid": "Order the cards by distance. Draw a line where density drops.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where does the density change sharply?",
+       "good": [
+        "Between the fourth and fifth cards, that is between Mars and Jupiter.",
+        "The near planets are dense rock and metal, and the far ones are mostly light gas and ice."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 6,
+     "do": "Add up the masses of the first four cards, and then of the last four. Divide the larger by the smaller. Write both totals and the answer.",
+     "say": "The masses are in Earths. How many Earths do the near four make? And the far four?",
+     "kid": "Add the masses of the near four and the far four. Divide.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many times heavier are the far four planets?",
+       "good": [
+        "About 225 times heavier.",
+        "The frost line left much more material to build the far planets."
+       ]
+      }
+     ],
+     "parent": "The near four total about 2 Earths. The far four total about 445 Earths. 445 divided by 2 is about 225, so the far four are about 225 times heavier."
+    },
+    {
+     "id": "a1s4",
+     "mins": 3,
+     "do": "Look at where your line falls. The frost line was at about 3 AU. Is your line near it? Say what could have made the planets different on the two sides.",
+     "say": "The asteroid belt is between 2.2 and 3.3 AU. Is it where your line falls?",
+     "kid": "Is your line near 3 AU? Say why the sides differ.",
+     "adult": false,
+     "think": "If the line had been at 1 AU, which planets would be different?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The planet strip: 1 centimetre for every astronomical unit",
+   "days": 3,
+   "mins": 75,
+   "context": "In this project you lay out the eight planets on a strip, with 1 centimetre for every AU. You mark the frost line, the asteroid belt and a second line far out. You find out how bunched the near planets are and how spread out the far ones are.",
+   "materials": [
+    {
+     "item": "a long strip of paper about 35 centimetres long, or a long sheet of chart paper",
+     "qty": 1,
+     "buy": "b-paper"
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "coloured pencils",
+     "qty": 6
+    },
+    {
+     "item": "a small piece of paper and a pencil for the density bars",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Mark the Sun and the eight planets on the strip at 1 centimetre for each AU."
+    },
+    {
+     "day": 2,
+     "mins": 25,
+     "what": "Mark the asteroid belt and the frost line, and add a bar for each planet's density."
+    },
+    {
+     "day": 3,
+     "mins": 25,
+     "what": "Draw the range where the frost line may have moved. Add the far line at 30 AU. Write the story of the line."
+    }
+   ],
+   "record": "Keep the strip. Write on it the scale. Write how far the frost line is from the Sun on your strip. Write one sentence on how crowded the near planets are, and one on what the density bars show.",
+   "setup": [
+    {
+     "art": "A long paper strip with a Sun at the left end and tick marks every centimetre labelled in AU.",
+     "caption": "1. Day 1: draw the strip, with a tick for each AU and the Sun at the left."
+    },
+    {
+     "art": "Eight small circles placed along the strip at the right distances, four close together on the left.",
+     "caption": "2. Day 1: mark each planet at its distance."
+    },
+    {
+     "art": "A shaded band for the asteroid belt and a line at 3 centimetres labelled frost line.",
+     "caption": "3. Day 2: add the asteroid belt and the frost line."
+    },
+    {
+     "art": "A wide pale band from 2 to 5 centimetres and a dotted line at 30 centimetres.",
+     "caption": "4. Day 3: add the range for the moving frost line and the far line."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 25,
+     "do": "Draw a line along the middle of the strip. Put the Sun at the left end. Put tick marks every centimetre, and write the distance in AU under every fifth tick. Mark each planet with a small circle at its distance. Mercury is 0.4, Venus 0.7, Earth 1 and Mars 1.5. Jupiter is 5.2, Saturn 9.6, Uranus 19.2 and Neptune 30.",
+     "say": "One centimetre is one AU, the distance from the Earth to the Sun. Where does each planet go?",
+     "kid": "Draw the strip. Put each planet at its distance.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How far from the Sun is Jupiter on your strip?",
+       "good": [
+        "5.2 centimetres, because 1 centimetre stands for 1 AU.",
+        "The four near planets are close together, and the far ones are spread out."
+       ]
+      }
+     ],
+     "parent": "At this scale Neptune is 30 centimetres from the Sun, and the four near planets all sit in the first 1.5 centimetres. Use a long strip, or tape two sheets together.",
+     "wait": "Do this on day 1"
+    },
+    {
+     "id": "p1s2",
+     "mins": 25,
+     "do": "Shade a band from 2.2 to 3.3 centimetres for the asteroid belt. Draw a bold line at 3 centimetres and label it frost line. Under each planet, draw a bar as tall as its density in grams. Use 1 centimetre for 1 gram. Mercury is 5.4, Venus 5.2, Earth 5.5 and Mars 3.9. Jupiter is 1.3, Saturn 0.7, Uranus 1.3 and Neptune 1.6.",
+     "say": "The frost line is at about 3 AU. What do the bars look like on each side of it?",
+     "kid": "Mark the belt and the frost line. Draw the density bars.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do the density bars show on each side of the frost line?",
+       "good": [
+        "The bars are tall inside the line and short outside it.",
+        "Inside the line, planets are dense rock and metal. Outside, they are mostly light ice and gas."
+       ]
+      }
+     ],
+     "wait": "Do this on day 2"
+    },
+    {
+     "id": "p1s3",
+     "mins": 25,
+     "do": "Colour a pale band from 2 to 5 centimetres to show where the frost line may have been as the cloud changed. Mark a dotted line at 30 centimetres for carbon monoxide, which froze only far out. Write a short story of the line on the back of the strip, in three sentences.",
+     "say": "The line was not fixed. It moved as the cloud cooled and as the Sun grew brighter.",
+     "kid": "Colour the range for the moving line. Mark the far line.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why did you colour a band and not draw one line?",
+       "good": [
+        "The line moved, so it was in a range of places at different times.",
+        "A single value does not fit all times."
+       ]
+      }
+     ],
+     "parent": "The best estimates put the water line between 2 and 5 AU at different times. The carbon monoxide line was seen at about 30 AU in the disc of a young star called TW Hydrae. That is about as far as Neptune is from the Sun.",
+     "think": "If the frost line had stayed at 5 AU, which planet's place would have changed sides?",
+     "wait": "Do this on day 3"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "The drift trap: stop as many drifting pebbles as you can",
+   "mins": 35,
+   "context": "This is a design problem. You build a small ridge on a tilted tray to catch pebbles that slide towards the bottom. You find out how drifting pebbles in a young disc could pile up at a bump, and how a planet core could start there.",
+   "problem": "Rice, dal and semolina slide down a tilted tray, as pebbles of different sizes drifted inward in the old disc. Build a trap from paper, card and tape. It must hold as many as possible in one place, and let as few as possible slip past. There is more than one good way.",
+   "constraints": [
+    "Use only things you can find at home. Use no glue that cannot be washed and no flame. Pour over a big sheet of paper, so the grains can be swept up.",
+    "Tilt the tray with a stack of books so it slopes by about 15 degrees. Pour 3 spoons of the mix from the top in one go.",
+    "The trap may be made from paper, card, tape and cloth only. It must be fixed to the tray before you pour.",
+    "Try at least three traps. Write how many spoons of the mix were caught and how many slipped past."
+   ],
+   "materials": [
+    {
+     "item": "a plastic or steel tray with a rim, or a big plastic lid",
+     "qty": 1
+    },
+    {
+     "item": "a stack of books to tilt the tray",
+     "qty": 1
+    },
+    {
+     "item": "uncooked rice, dal and semolina, about 1 spoon of each",
+     "qty": 3
+    },
+    {
+     "item": "thin card, paper, masking tape and a piece of cloth",
+     "qty": 1
+    },
+    {
+     "item": "a big sheet of paper to work on, and a small bowl to catch what slips past",
+     "qty": 1
+    },
+    {
+     "item": "a spoon",
+     "qty": 1
+    }
+   ],
+   "safety": "Keep the grains out of the mouth of any child under 5. Sweep up spilled grains, so that nobody slips.",
+   "setup": [
+    {
+     "art": "A tray tilted on books with a plain ridge of folded card near the bottom and a bowl below it.",
+     "caption": "1. Tilt the tray on books. Fix a ridge of folded card across the bottom."
+    },
+    {
+     "art": "A spoon pouring mixed rice, dal and semolina from the top of the tray.",
+     "caption": "2. Pour 3 spoons of the mix from the top in one go."
+    },
+    {
+     "art": "A pile of grains caught behind the ridge and a few grains in the bowl below.",
+     "caption": "3. See what is caught behind the ridge and what slipped past."
+    },
+    {
+     "art": "A new trap with a cloth edge and a lip, with a bigger pile behind it.",
+     "caption": "4. Improve the trap and try again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Tilt the tray on a stack of books so it slopes down towards a bowl. Put the tray on the big sheet of paper. Mix 1 spoon each of rice, dal and semolina. Pour the 3 spoons from the top in one go. See how the grains slide and where each kind goes.",
+     "say": "This is the drift in the old disc. Pebbles slid inwards, and big and small ones moved at different speeds.",
+     "kid": "Tilt the tray. Pour the mix. Watch each kind of grain.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which grains slide fastest, and which slowest?",
+       "good": [
+        "Usually the rice and dal slide faster, and the fine semolina may stick and move slowly.",
+        "Different sizes drift at different speeds, as pebbles in the disc did."
+       ]
+      }
+     ],
+     "parent": "With no trap, almost all the grains reach the bottom. Note that the semolina may stick and go slowly, and the rice and dal usually go fast."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Make a ridge from folded card across the bottom of the tray and tape it fixed. Pour the mix again. Look at how many spoons were caught behind the ridge and how many slipped into the bowl. Write the numbers.",
+     "say": "A ridge is like a bump in the old disc. Does it catch the grains?",
+     "kid": "Fix a card ridge. Pour again. Count caught and slipped.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did the ridge catch, and what got past?",
+       "good": [
+        "It caught most of the rice and dal. The fine semolina got through the gaps.",
+        "A bump can catch big pebbles, but fine dust can still slip."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try surprising fixes. Add a cloth strip to the foot of the ridge to block gaps. Make a lip that curls back up the slope. Try a second ridge below the first. Pour the mix again after each change, and write what each did.",
+     "say": "Change one thing at a time. Which change caught the most?",
+     "kid": "Try a cloth edge, a lip or a second ridge. Pour again each time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which change caught the most of the grains?",
+       "good": [
+        "Blocking the gaps with cloth caught the fine grains. A lip stopped bouncing grains.",
+        "Two ridges can catch what slipped past the first."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s4",
+     "mins": 7,
+     "do": "Choose your best trap. Draw it and write how many spoons it caught. Say how a bump or a cold trap in the old disc could do the same job. Then say what would be different.",
+     "say": "What in the disc could pile up pebbles, as your trap did?",
+     "kid": "Draw your best trap. Say what could trap pebbles in a disc.",
+     "adult": false,
+     "think": "If a trap works only for some sizes of grain, which sizes of pebble might pile up at a bump in a disc?"
+    }
+   ],
+   "general": [
+    "Fix a ridge of folded card across the foot of the tray.",
+    "Tape the ridge down so the grains cannot push it.",
+    "Pour the same amount from the same place each time."
+   ],
+   "creative": [
+    "Use a cloth edge to block the small gaps that fine grains slip through.",
+    "Make a lip that curls back up the slope so that bouncing grains drop behind it.",
+    "Build a second ridge below the first so that anything that slips past is caught."
+   ],
+   "your_turn": "Design a trap that catches all three kinds of grain, and test it five times. Write the average number of spoons caught and say what you would change."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Race for a Core: a dice game of rival planet cores before the disc fades",
+   "mins": 25,
+   "players": "1 to 4 players. A parent and a child are enough. One child can also play alone against two imagined rivals.",
+   "context": "In this dice game each player grows a planet core in one zone of the old disc. The supply of material and the clock decide who becomes a giant. You find out why more could be built beyond the frost line, and why being far out is slow.",
+   "setup": [
+    {
+     "art": "Three zone cards on a table: Inside, Beyond and Far, each with a supply number written beside it.",
+     "caption": "1. Lay the three zone cards on the table. Write the supply beside each one."
+    },
+    {
+     "art": "Each player placing a face-down zone card in front of them and holding a die.",
+     "caption": "2. Each player secretly picks a zone, then all show together."
+    },
+    {
+     "art": "A player rolling a die and writing the blocks she collected on a score sheet.",
+     "caption": "3. Each round, every player rolls once and collects blocks from the supply."
+    },
+    {
+     "art": "A score sheet with eight rounds and a bonus box for cores that reach 30 blocks.",
+     "caption": "4. After 8 rounds, add up the blocks. A core of 30 or more gets a bonus."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "3 zone cards, with the real planets they stand for on the back",
+     "items": [
+      {
+       "f": "Zone Inside. Rock and metal only. Supply: 20 blocks. Collect the number you roll in every round.",
+       "b": "Like Mars and Earth: only rock and metal could be solid, so there was little to build with."
+      },
+      {
+       "f": "Zone Beyond. Rock, metal and ice just beyond the frost line. Supply: 60 blocks. Collect 3 times the number you roll in every round.",
+       "b": "Like Jupiter and Saturn: the ice gave about three times more building material."
+      },
+      {
+       "f": "Zone Far. Rock, metal and ice a long way out. Supply: 40 blocks. Roll only in rounds 2, 4, 6 and 8. Collect 3 times the number you roll.",
+       "b": "Like Uranus and Neptune: far out, everything takes longer, so the core grows slowly."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a row for each player and a column for each of the 8 rounds",
+     "items": [
+      "Player 1. Zone. Blocks in rounds 1 to 8. Total. Bonus. Score.",
+      "Player 2. Zone. Blocks in rounds 1 to 8. Total. Bonus. Score.",
+      "Player 3. Zone. Blocks in rounds 1 to 8. Total. Bonus. Score.",
+      "Player 4. Zone. Blocks in rounds 1 to 8. Total. Bonus. Score."
+     ]
+    },
+    {
+     "kind": "board",
+     "title": "Supply sheet, to copy by hand: 3 lines",
+     "items": [
+      "Inside supply: start 20. Cross out blocks taken.",
+      "Beyond supply: start 60. Cross out blocks taken.",
+      "Far supply: start 40. Cross out blocks taken."
+     ]
+    }
+   ],
+   "rules": [
+    "Each player is a planet core in the old disc. Three blocks stand for about one Earth, so a core of 30 blocks has about 10 Earths, enough to catch a thick layer of gas.",
+    "Lay the three zone cards on the table and read them. Copy the supply sheet, with 20 blocks for Inside, 60 for Beyond and 40 for Far. Several players may pick the same zone, and then they share its supply.",
+    "Each player secretly picks one zone card and puts it face down. When everyone is ready, all turn them over together.",
+    "The game has 8 rounds, which stand for a few million years before the disc fades. In round 1 the youngest player rolls first. In each later round, the first roller moves one place to the left.",
+    "In each round, each player rolls the die once, in order. Inside players collect the number they roll. Beyond players collect 3 times the number. Far players roll only in rounds 2, 4, 6 and 8, and collect 3 times the number.",
+    "A player takes the blocks from the supply of her zone, and the supply goes down by that number. If a zone has fewer blocks left than she would collect, she takes what is left. When the supply is empty, her core stops growing.",
+    "After round 8 the game ends. Each player adds her blocks. A core with 30 blocks or more catches gas and scores 20 extra points. The score is blocks plus any bonus.",
+    "The player with the highest score wins. If players tie, they all win.",
+    "Playing alone, play three games, once in each zone. In each game, also roll for two imagined rivals, one in Beyond and one in Far. See which zone scores best, and then ask whether it would still be best if more players chose it."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Copy the supply sheet and the score sheet. Lay the three zone cards on the table and read the back of each. Each player takes a die.",
+     "say": "Each zone has a different supply, and the far zone is slow. Which zone will you pick?",
+     "kid": "Copy the sheets. Read the zone cards. Pick a zone.",
+     "adult": false,
+     "parent": "Use one die each, bigger than a child under 5 can swallow, or one die to share. The blocks are tally marks, so nothing small is needed."
+    },
+    {
+     "id": "g1s2",
+     "mins": 14,
+     "do": "Play rounds 1 to 4. Each player rolls and writes the blocks collected, then crosses out the supply. Watch which zones are running low.",
+     "say": "Roll once. Collect your blocks. Cross out the supply. How is your zone doing?",
+     "kid": "Roll and collect blocks. Cross out the supply.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A player in Beyond rolls a 4. How many blocks does she collect?",
+       "good": [
+        "12 blocks, because Beyond gives 3 times the roll.",
+        "Beyond has more material to build with, so the same roll gains more."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 6,
+     "do": "Play rounds 5 to 8. Then add up the blocks and the bonus. Talk about which zone did best and why. Would you pick the same zone again?",
+     "say": "Why did crowding a zone matter? Which zone would you pick next time?",
+     "kid": "Play the last rounds. Add up the score.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why did sharing a zone matter?",
+       "good": [
+        "When two cores shared one supply, it ran out and neither grew big.",
+        "There is only so much material to build with."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A story about the planets fits only three of seven clues. How should scientists treat it?",
+   "opts": [
+    "As true, because three is enough",
+    "As true, because it is old",
+    "As weak, since a strong story must fit all the clues",
+    "As false only if nobody likes it"
+   ],
+   "a": 2,
+   "why": "A story that explains only some clues leaves the rest unexplained, so it is weak. A theory earns trust by fitting all the clues, as seven witnesses must agree.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "The eight planets go round the Sun the same way in nearly one flat plane. What does that suggest?",
+   "opts": [
+    "They formed from one flat spinning disc",
+    "They were caught one by one",
+    "The Sun pulls them flat",
+    "It is only chance"
+   ],
+   "a": 0,
+   "why": "A flat, same-way pattern is what a spinning disc would make. Captured planets would come from every direction, as comets do.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "The Sun holds nearly all the mass but little of the spin. Why did this trouble the cloud idea?",
+   "opts": [
+    "The Sun has no spin at all",
+    "The planets weigh more than the Sun",
+    "The cloud was too cold to spin",
+    "A shrinking cloud should spin faster, so the Sun should spin far faster"
+   ],
+   "a": 3,
+   "why": "A skater spins faster when she pulls in her arms, and a cloud should too. The Sun spins slowly, so spin must have been carried out into the disc.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Buffon said a comet hit the Sun and flung out the planets. Why was this idea set aside?",
+   "opts": [
+    "Comets are too small to exist",
+    "It would make planet families very rare, and the hot matter would not clump",
+    "Planets cannot be flat",
+    "The Sun is too cold"
+   ],
+   "a": 1,
+   "why": "Calculations showed that hot gas torn from the Sun would spread out and not clump. The cloud idea needs only what clouds do all the time.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A planet 0.8 AU from the Sun has a density of 5. What is it likely to be?",
+   "opts": [
+    "A gas giant",
+    "An ice giant",
+    "A comet",
+    "A rocky planet"
+   ],
+   "a": 3,
+   "why": "Near the Sun, planets are dense rock and metal. Gas giants and ice giants lie far out and have densities near 1.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Jupiter has about 318 Earth masses. The four rocky planets together have about 2. About how many times more is Jupiter?",
+   "opts": [
+    "About 160 times",
+    "About 16 times",
+    "About 640 times",
+    "About 1,600 times"
+   ],
+   "a": 0,
+   "why": "318 divided by 2 is 159, which is about 160. Jupiter alone outweighs the four rocky planets by far.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A cold glass gathers drops in a humid kitchen. What does this show?",
+   "opts": [
+    "Water seeps through the glass",
+    "Cold glass makes water",
+    "Water vapour in the air turns to liquid on a cold surface",
+    "The glass is leaking"
+   ],
+   "a": 2,
+   "why": "Vapour that touches a surface cold enough turns back to a liquid. In the old cloud, vapour turned to ice beyond the frost line in the same way.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Carbon monoxide freezes at a far lower temperature than water. Where was its line in the old cloud?",
+   "opts": [
+    "In the same place as the water line",
+    "Much farther from the Sun than the water line",
+    "Closer to the Sun than the water line",
+    "There was no line for it"
+   ],
+   "a": 1,
+   "why": "A material freezes only where it is cold enough, and carbon monoxide needs far lower temperatures. So its line lay much farther out.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Sunlight is 25 times weaker at 5 AU than at 1 AU. What happens to a dark rock at 5 AU?",
+   "opts": [
+    "It makes the rock hotter",
+    "It makes no difference",
+    "It makes the rock glow",
+    "It makes the rock much colder"
+   ],
+   "a": 3,
+   "why": "Less sunlight means less heating, so a rock settles at a much lower temperature. This is why the old cloud was cold far from the Sun.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "The young Sun slowly grew brighter. What would that do to the frost line?",
+   "opts": [
+    "Move it outwards, since heat reaches farther",
+    "Move it inwards",
+    "Leave it where it was",
+    "Split it in two"
+   ],
+   "a": 0,
+   "why": "More heat reaches farther out, so ice survives only at greater distances. The frost line moved outward as the Sun brightened.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A core of 3 Earths forms, and then the disc's gas is gone. What is it likely to become?",
+   "opts": [
+    "A gas giant like Jupiter",
+    "A new star",
+    "A small rocky or icy planet with little gas",
+    "A comet"
+   ],
+   "a": 2,
+   "why": "A giant needs a core of about 10 Earths while there is still gas to catch. A core that is too small or too late stays small.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Why must a giant's core grow quickly?",
+   "opts": [
+    "The core will melt if it waits",
+    "The disc's gas lasts only a few million years",
+    "Cores stop when the Sun spins",
+    "A core can grow only on the first day"
+   ],
+   "a": 1,
+   "why": "The gas fades, so a core must be heavy enough to catch it before it goes. A giant is the winner of a race with the fading disc.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which finding favours core accretion for giant planets?",
+   "opts": [
+    "Giants are found only near their stars",
+    "Giants never have heavy elements",
+    "Giants form only far out",
+    "Giants are more common round stars rich in heavy elements"
+   ],
+   "a": 3,
+   "why": "Heavy elements make cores. If stars richer in them have more giants, it suggests that cores are the start of giants.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Many other families have a giant very close to its star. What does this suggest about our rule?",
+   "opts": [
+    "The rule may fit only one example, or giants may move in",
+    "The rule is proved for all stars",
+    "Other stars have no planets",
+    "Those giants are not real"
+   ],
+   "a": 0,
+   "why": "Our family looked like a rule until we saw others. A giant close to its star may have formed far out and moved in, or the rule may not hold.",
+   "outcome": 7
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "The clues, the planet table and the frost line (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks the clues for the solar system's birth, the pattern of the planets and what the frost line did.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which is one clue that any story of the solar system's birth must explain?",
+     "opts": [
+      "All the planets are the same size",
+      "All the planets have moons",
+      "All eight planets go round the Sun the same way",
+      "All the planets are rocky"
+     ],
+     "a": 2,
+     "why": "The same-way, flat pattern of the orbits is a clue. The planets differ in size, moons and make-up.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "One astronomical unit is the average distance from the Earth to the ____.",
+     "a": [
+      "Sun"
+     ],
+     "why": "An AU is about 150 million kilometres. Planets are measured against it.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Jupiter is nearer to the Sun than Mars is.",
+     "a": false,
+     "why": "False. Mars is at about 1.5 AU and Jupiter at about 5.2 AU.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each planet into its family.",
+     "cats": [
+      "Small rocky planets",
+      "Giant planets"
+     ],
+     "items": [
+      [
+       "Earth",
+       "Small rocky planets"
+      ],
+      [
+       "Mars",
+       "Small rocky planets"
+      ],
+      [
+       "Saturn",
+       "Giant planets"
+      ],
+      [
+       "Neptune",
+       "Giant planets"
+      ]
+     ],
+     "a": "as given",
+     "why": "The four near planets are small and rocky. The four far ones are giants.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each word to what it means.",
+     "pairs": [
+      [
+       "Frost line",
+       "Where water turned to ice grains in the old cloud"
+      ],
+      [
+       "Vapour",
+       "Water as an invisible gas"
+      ],
+      [
+       "Ice grain",
+       "A speck of frozen water in space"
+      ]
+     ],
+     "a": "as given",
+     "why": "The frost line is the distance beyond which water froze. Vapour is the invisible form, and ice grains were the frozen form.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why was the old cloud cold far from the Sun?",
+     "opts": [
+      "Sunlight gets weaker with distance",
+      "The Sun was off at the edge",
+      "Space far away makes cold",
+      "Ice made it cold from the start"
+     ],
+     "a": 0,
+     "why": "Sunlight spreads out and weakens with distance, so the farther from the Sun, the colder. This is why Mercury is baked and Neptune is frozen.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put the growth of a giant planet in order.",
+     "a": [
+      "Dust grains stick together",
+      "Pebbles and boulders grow",
+      "A core of about 10 Earths forms",
+      "The core catches a thick layer of gas",
+      "A giant planet"
+     ],
+     "why": "A giant starts from dust and grows by collecting material until the core is heavy enough to catch gas.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "Sunlight at 3 AU is how many times weaker than at 1 AU?",
+     "a": 9,
+     "why": "Sunlight gets weaker as the square of the distance. 3 times 3 is 9.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Why does your breath fog a cold steel spoon but not a warm one?",
+     "lines": 3,
+     "a": "Answers vary. Breath holds water vapour. When it touches a cold surface, the vapour cools and turns to tiny drops. On a warm spoon it stays as vapour.",
+     "why": "Vapour turns to a liquid or a solid on a surface cold enough. The frost line works the same way for ice.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw the young Sun with a dotted frost line. Show bare rock grains inside it and ice-coated grains outside it.",
+     "a": "A Sun with a dotted circle. Inside the circle are plain grains and outside are grains with white coats.",
+     "why": "Inside the line only rock and metal could be solid. Outside, ice also froze onto the grains.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why did Uranus and Neptune catch only a little gas?",
+     "opts": [
+      "They are made of solid iron",
+      "They are too hot",
+      "They formed before the Sun",
+      "Their cores grew slowly far out, and the gas was nearly gone"
+     ],
+     "a": 3,
+     "why": "Far from the Sun, everything takes longer. By the time their cores were heavy enough, most of the gas had gone.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Laplace's idea, that the Sun left rings of gas that became planets, had no problems.",
+     "a": false,
+     "why": "False. A ring of gas would not clump into one planet, and the Sun spins too slowly for the idea.",
+     "outcome": 1
+    },
+    {
+     "t": "label",
+     "p": "Draw the eight planets in a line from the Sun. Label the rocky four, the giants and the belt.",
+     "a": "A line with the Sun at one end. Four small planets are marked rocky, a band between Mars and Jupiter is marked asteroid belt, and four large planets are marked giants.",
+     "why": "The belt lies where the frost line once stood, between the rocky and the giant planets.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "How do giant planets form?",
+     "views": [
+      {
+       "who": "James Pollack and colleagues, in 1996",
+       "says": "A core grows first and then catches gas. This fits giants round stars rich in heavy elements."
+      },
+      {
+       "who": "Alan Boss, in 1997",
+       "says": "A cool, heavy disc breaks into clumps, and each clump shrinks into a giant. This can be fast and far out."
+      }
+     ],
+     "ask": "Which would you want to test first, and how?",
+     "a": "Answers vary. A good answer asks for data such as how many stars with few heavy elements have giants, or giants found very far out.",
+     "why": "Scientists still argue, and each side has real evidence.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Mercury, Venus, Earth, Jupiter.",
+     "a": "Jupiter",
+     "why": "Mercury, Venus and Earth are small rocky planets. Jupiter is a giant.",
+     "outcome": 2
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Numbers, lines and the ideas about giants (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet uses numbers for sunlight and mass, and sets out the ideas for how giant planets form.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A dark rock is 4 times as far from the Sun as the Earth. How much sunlight does it get?",
+     "opts": [
+      "One quarter",
+      "One sixteenth",
+      "One eighth",
+      "One half"
+     ],
+     "a": 1,
+     "why": "Sunlight weakens as the square of the distance. 4 times 4 is 16, so it gets one sixteenth.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "Light takes 8.3 minutes to cross 1 AU. Jupiter is 5.2 AU away. About how many minutes to reach it?",
+     "a": 43,
+     "why": "5.2 times 8.3 is about 43 minutes.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "A core needs about ____ times the Earth's mass to hold a thick layer of gas.",
+     "a": [
+      "10",
+      "ten"
+     ],
+     "why": "At about 10 Earths, a core's gravity can hold a thick atmosphere, and the gas then piles on.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Water and carbon monoxide froze at the same distance from the Sun.",
+     "a": false,
+     "why": "False. Carbon monoxide needs far lower temperatures, so its line lay much farther out.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each idea to its main step.",
+     "pairs": [
+      [
+       "Core accretion",
+       "A solid core grows and then catches gas"
+      ],
+      [
+       "Disc instability",
+       "A clump of gas in the disc collapses at once"
+      ],
+      [
+       "Pebble accretion",
+       "A core sweeps up pebbles that drift past"
+      ]
+     ],
+     "a": "as given",
+     "why": "These are three ways that giant planets may form. Scientists still argue about which one did.",
+     "outcome": 6
+    },
+    {
+     "t": "sort",
+     "p": "Sort each statement by whether scientists agree on it.",
+     "cats": [
+      "Settled",
+      "Still open"
+     ],
+     "items": [
+      [
+       "All eight planets go round the Sun the same way",
+       "Settled"
+      ],
+      [
+       "Hot Jupiters exist round other stars",
+       "Settled"
+      ],
+      [
+       "Giants form by core accretion alone",
+       "Still open"
+      ],
+      [
+       "Our family of planets is typical",
+       "Still open"
+      ]
+     ],
+     "a": "as given",
+     "why": "The first two are seen directly. The last two are still argued.",
+     "outcome": 7
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from the nearest to the farthest line from the Sun.",
+     "a": [
+      "Water freezes",
+      "Carbon dioxide freezes",
+      "Carbon monoxide freezes"
+     ],
+     "why": "A material freezes where it is cold enough. Water freezes at the highest temperature, so its line is nearest, and carbon monoxide needs the lowest, so its line is farthest.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why did the cloud need a way to lose spin?",
+     "opts": [
+      "Shrinking makes it spin faster, but the Sun spins slowly",
+      "The cloud was too heavy to turn",
+      "Spin makes a cloud cold",
+      "The planets needed to stop"
+     ],
+     "a": 0,
+     "why": "If the Sun had kept the cloud's spin, it would spin so fast it would break apart. So the spin was carried outward.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "The far four weigh 444.6 Earths and the near four 1.98. About how many times heavier are the far four?",
+     "a": 225,
+     "why": "444.6 divided by 1.98 is about 225.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Mars is small. Give two ideas for why.",
+     "lines": 3,
+     "a": "Answers vary. Mars may be an early embryo that never merged into something bigger. Or Jupiter's early movements may have cleared material from the region of Mars.",
+     "why": "Both ideas fit parts of the evidence, and the question is still open.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a bar from hot near the Sun to cold far away. Mark the Earth, Jupiter and Neptune.",
+     "a": "A bar from red on the left to blue on the right. Marks for the Earth, Jupiter and Neptune in order of distance, each cooler than the one before.",
+     "why": "Sunlight weakens with distance, so the old cloud was hot near the Sun and cold far away.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A giant planet circles its star every 4 days. What is one idea for how it got so close?",
+     "opts": [
+      "It formed in 4 days",
+      "It was captured from a far star",
+      "It formed far out and moved inward",
+      "It is a moon"
+     ],
+     "a": 2,
+     "why": "Many scientists think hot Jupiters formed far out, beyond the frost line, and moved in by pulling on the disc. Others think some formed close in.",
+     "outcome": 7
+    },
+    {
+     "t": "truefalse",
+     "p": "Because many close-in planets have been found, they must be the most common kind.",
+     "a": false,
+     "why": "False. The methods used find close-in planets first, so they look more common than they may be.",
+     "outcome": 7
+    },
+    {
+     "t": "perspective",
+     "p": "Did hot Jupiters form far out and move in, or close to their stars?",
+     "views": [
+      {
+       "who": "Douglas Lin and colleagues, in 1996",
+       "says": "They formed far out beyond the frost line and moved inward. This keeps the rule that giants form far out."
+      },
+      {
+       "who": "Konstantin Batygin and colleagues, in 2016",
+       "says": "Some formed close in, because a close-in core can grow fast in a rich disc. This challenges the rule."
+      }
+     ],
+     "ask": "What would you look for to decide?",
+     "a": "Answers vary. A good answer asks for the ages and motions of the planets, and for planets seen forming close in.",
+     "why": "Both sides fit some of the evidence, and the question is open.",
+     "outcome": 7
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Core accretion, disc instability, pebble accretion, nebular hypothesis.",
+     "a": "Nebular hypothesis",
+     "why": "The first three are ideas for how giant planets form. The nebular hypothesis is about the whole solar system.",
+     "outcome": 1
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty reasoning, moving lines and other planet families (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks you to find flaws, order the steps of a drifting pebble and weigh ideas about other families of planets.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A student says the Sun should spin fast because it holds most of the mass. What is wrong?",
+     "opts": [
+      "The Sun has no mass",
+      "The Sun spins faster than the planets",
+      "Mass cancels spin",
+      "Spin was carried out into the disc, so mass does not set spin"
+     ],
+     "a": 3,
+     "why": "The Sun holds almost all the mass but little of the spin. Magnetic fields and the disc carried spin outward.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "Rock and metal were 0.5 percent of the cloud. With ices, solids were 1.5 percent. How many times more solid was there beyond the line?",
+     "a": 3,
+     "why": "1.5 divided by 0.5 is 3.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A giant planet's core that finishes too late finds the gas gone, and stays small.",
+     "a": true,
+     "why": "True. The disc's gas lasts only a few million years, so a core must be heavy enough before it fades.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "What moved the frost line outward over time?",
+     "opts": [
+      "The cloud grew colder",
+      "The young Sun grew brighter",
+      "The planets pulled it",
+      "Nothing moved it"
+     ],
+     "a": 1,
+     "why": "More light means more heat farther out, so ice survived only at greater distances. The line moved with the Sun's brightness and the cloud's changes.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Why was the frost line not at one fixed distance in the old cloud?",
+     "lines": 4,
+     "a": "Answers vary. The cloud cooled and the Sun brightened, so the place where water could freeze changed over time.",
+     "why": "A line made by temperature moves when the temperature moves, as the white edge on the hill moved through the morning.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these steps in order for a pebble near the frost line.",
+     "a": [
+      "A pebble forms beyond the line",
+      "The headwind makes it drift inward",
+      "At the line its ice turns to vapour",
+      "The vapour spreads outward",
+      "The vapour freezes again and ice piles up"
+     ],
+     "why": "The drifting pebble loses ice at the line. The vapour spreads out and refreezes, so ice piles up just beyond the line.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each finding to what it shows.",
+     "pairs": [
+      [
+       "A giant that circles its star in 4 days",
+       "Giants can sit very close to a star"
+      ],
+      [
+       "Seven Earth-sized planets close to a dim star",
+       "Other families can be packed tight"
+      ],
+      [
+       "Planets found by dips in starlight",
+       "Close-in planets are easiest to find"
+      ]
+     ],
+     "a": "as given",
+     "why": "Other planet families look very different from ours, and the way we search shapes what we find.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these would show that a planet is mostly ice and gas, and not rock?",
+     "opts": [
+      "A low density, near 1 gram in each cubic centimetre",
+      "A high density near 5 grams",
+      "A tilt of 7 degrees",
+      "A short orbit"
+     ],
+     "a": 0,
+     "why": "Rock and metal are dense. Ices and gases are light, so a planet of mostly ice and gas has a low density.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each clue by which giant-planet idea it supports.",
+     "cats": [
+      "Core accretion",
+      "Disc instability"
+     ],
+     "items": [
+      [
+       "Giants are common round stars rich in heavy elements",
+       "Core accretion"
+      ],
+      [
+       "Giants circle very far out, where cores would take too long",
+       "Disc instability"
+      ],
+      [
+       "Jupiter and Saturn hold a lot of heavy elements",
+       "Core accretion"
+      ],
+      [
+       "A heavy disc can break into clumps in computer models",
+       "Disc instability"
+      ]
+     ],
+     "a": "as given",
+     "why": "Heavy elements and cores point to core accretion. Far-out giants and clumping discs point to disc instability.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Was Laplace's cloud idea better than Buffon's comet idea?",
+     "views": [
+      {
+       "who": "Immanuel Kant and Pierre-Simon Laplace",
+       "says": "Nature may form worlds by its own laws, from a spinning cloud that shrinks and flattens. This needs nothing rare."
+      },
+      {
+       "who": "Buffon, and later Chamberlin and Moulton",
+       "says": "Planets came from a rare accident, a comet or a passing star pulling matter from the Sun. This fits the flat pattern too."
+      }
+     ],
+     "ask": "What evidence would you use to choose?",
+     "a": "Answers vary. A good answer says that discs have been seen round young stars, and that matter torn from the Sun would not clump.",
+     "why": "The cloud idea explains more and needs nothing rare. It had its own problem with spin, which later work solved.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Why might the rule 'rocky near, giants far' not hold for other stars? Give one reason.",
+     "lines": 4,
+     "a": "Answers vary. The rule came from one family. Other families have giants close in, and the ways we search favour close-in planets, so we may be misjudging.",
+     "why": "A rule built from one example may fail when more examples are found.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw a core growing and then catching gas, with a clock running down beside it.",
+     "a": "A small core, then a bigger core, then a core with a thick cloud of gas round it. A clock beside it shows the time running out.",
+     "why": "A giant is the winner of a race between a growing core and a fading disc.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Pebble accretion tries to fix which problem of core accretion?",
+     "opts": [
+      "Cores are too hot",
+      "The Sun spins too slowly",
+      "Cores take too long to grow far out",
+      "Gas never fades"
+     ],
+     "a": 2,
+     "why": "Sweeping up drifting pebbles lets cores grow quickly, even far out, before the gas goes.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "Neptune's orbit takes 165 years and Jupiter's 11.9. About how many times as long is Neptune's?",
+     "a": 14,
+     "why": "165 divided by 11.9 is about 14. Far out, everything takes longer.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Water, carbon dioxide, carbon monoxide, rock.",
+     "a": "Rock",
+     "why": "Water, carbon dioxide and carbon monoxide each froze at a different distance. Rock was solid everywhere in the disc.",
+     "outcome": 3
+    }
+   ]
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-ruler",
+   "item": "A steel ruler of 30 centimetres",
+   "kind": "tool",
+   "why": "For the Cold Ruler Line, the planet table puzzle and the planet strip. A steel ruler costs about Rs 20 to 60.",
+   "url": "https://www.amazon.in/s?k=steel+ruler+30+cm",
+   "used_in": [
+    "e1",
+    "a1",
+    "p1"
+   ],
+   "plan": "A long steel strip, a steel spoon or a steel knife-back held by a grown-up will do for the fog test. Use any ruler for the paper work."
+  },
+  {
+   "id": "b-tape",
+   "item": "Masking tape",
+   "kind": "material",
+   "why": "For the strip beside the ruler and for fixing the drift trap. A roll costs about Rs 20 to 40.",
+   "url": "https://www.amazon.in/s?k=masking+tape",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Use a strip of paper stuck down with a little flour paste."
+  },
+  {
+   "id": "b-bottles",
+   "item": "Two 1-litre plastic water bottles",
+   "kind": "material",
+   "why": "For the spin trade. A bottle costs about Rs 15 to 20, and most homes have some.",
+   "url": "https://www.amazon.in/s?k=1+litre+water+bottle+plastic",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Use two bags of rice, or two full 1-litre milk packets."
+  },
+  {
+   "id": "b-tray",
+   "item": "A plastic tray with a rim, or a big plastic lid",
+   "kind": "material",
+   "why": "For the drift trap. A tray costs about Rs 50 to 150.",
+   "url": "https://www.amazon.in/s?k=plastic+tray",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Use a steel thali with a rim, or a firm cardboard box lid."
+  },
+  {
+   "id": "b-paper",
+   "item": "A long strip of chart paper",
+   "kind": "material",
+   "why": "For the planet strip. A sheet costs about Rs 10 to 20.",
+   "url": "https://www.amazon.in/s?k=chart+paper",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Tape two sheets of newspaper end to end."
+  },
+  {
+   "id": "b-die",
+   "item": "A die",
+   "kind": "tool",
+   "why": "For Race for a Core. A die costs about Rs 5 to 20. Use one bigger than a child under 5 can swallow.",
+   "url": "https://www.amazon.in/s?k=dice+large",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Use numbered slips of paper drawn from a bowl."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the Race for a Core sheets",
+   "kind": "printing",
+   "why": "For the card game. Two pages cost about Rs 5 to 20 at a print shop.",
+   "url": "https://www.amazon.in/s?k=index+cards",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the zone cards and the sheets by hand onto plain paper."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "a1",
+   "g1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "a1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "spotted": [
+  {
+   "text": "Fill a steel tumbler with cold water on a humid day and watch drops gather on the outside. Water vapour in the air has turned to liquid on the cold steel. Beyond the frost line, the same thing turned vapour to ice.",
+   "art": "A steel tumbler of cold water with drops on its outside."
+  },
+  {
+   "text": "On a cool morning in Ooty, Delhi or the hills, breathe out and watch a small cloud form. Warm, damp breath meets cold air, and the vapour turns to tiny drops. Where does the cloud begin and end?",
+   "art": "A child breathing out a white cloud on a cool morning."
+  },
+  {
+   "text": "On a hillside in Munnar or Ooty, look at where frost or mist stops on the slope in the early morning. The edge is where cold begins, and it moves as the day warms.",
+   "art": "A hillside of tea bushes with a clear line where frost ends."
+  },
+  {
+   "text": "Watch a Kathak dancer's spins or a figure skater on a video. As the arms come in, the spin quickens. A shrinking cloud does the same.",
+   "art": "A dancer spinning with arms out, and again with arms pulled in."
+  },
+  {
+   "text": "Lift a steel spoon and a plastic spoon of the same size. The steel one feels heavier, because steel is denser. Rocky planets are dense in the same way, and giants are not.",
+   "art": "A steel spoon and a plastic spoon in two hands."
+  },
+  {
+   "text": "Look at where sunlight meets shade on a floor or a wall, and put one hand on each side without looking at the Sun. The edge between warm and cool moves through the day, as the frost line did through time.",
+   "art": "A hand in a patch of sunlight and a hand in shade on a floor."
+  }
+ ],
+ "applications": [
+  "Tea growers in Munnar and Ooty know where cold air settles on a hillside. They plant and protect the bushes with that in mind, since frost forms in the low places where the cold air pools.",
+  "Weather forecasters work out when moist air will cool enough to make fog. Airports in Delhi and other cities depend on such forecasts, because fog turns vapour into drops that hide a runway.",
+  "The Chandrayaan-1 spacecraft carried an American instrument that found signs of water on the Moon in 2009 CE. Knowing where ice can survive helps people choose where to look for water on other worlds.",
+  "Scientists measure isotopes in rock and water to trace where they came from. The same idea sorts meteorites into two families and tells river researchers where a spring's water began.",
+  "Radioactive clocks date old rocks and fossils. The same method shows that the oldest solid grains in meteorites are about 4.57 billion years old.",
+  "Scientists in Ahmedabad found a planet round another star in 2018 CE. They used a spectrograph at Mount Abu."
+ ],
+ "ask_kids": [
+  "If you drew the frost line on a map of your own neighbourhood, where would you put it? What would it separate?",
+  "A pebble drifts in on a headwind. What in daily life gets pushed back by a wind and ends up in a different place?",
+  "What would you want to measure to find out where the white edge on a hill will be tomorrow?",
+  "If a rule comes from only one example, what might go wrong? Name one example from your own life.",
+  "If spin cannot vanish, where do you think the extra spin of a shrinking cloud went?"
+ ],
+ "jokes": [
+  {
+   "j": "Which planet is also a chocolate bar?",
+   "a": "Mars. The real one has no caramel."
+  },
+  {
+   "j": "What do you call a breath that turned to fog?",
+   "a": "A condensed version."
+  },
+  {
+   "j": "Why do the rocky planets never have ice cream?",
+   "a": "They were born inside the frost line."
+  },
+  {
+   "j": "Why was the skater good at science?",
+   "a": "She knew when to pull things in."
+  },
+  {
+   "j": "How do astronomers keep cool?",
+   "a": "They stay beyond the frost line."
+  },
+  {
+   "j": "What do you call a trip round the Sun?",
+   "a": "A round trip."
+  },
+  {
+   "j": "Why does a pebble in a disc never win a race?",
+   "a": "It always runs into a headwind."
+  },
+  {
+   "j": "What do you call a planet made of ice and gas?",
+   "a": "A very cool giant."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "Sunlight gets weaker as the square of the distance from the Sun. How many times weaker is it at Jupiter, 5.2 AU away, than at the Earth? Use 5.2 times 5.2.",
+   "answer": "About 27 times weaker.",
+   "explain": "5.2 times 5.2 is 27.04, so sunlight at Jupiter is about one twenty-seventh as strong as at the Earth.",
+   "math_unit": "math.multiplication.scaling.L4",
+   "how": "e1",
+   "context": "This problem uses the idea from the Cold Ruler Line that the farther from the Sun, the colder.",
+   "why_maths": "Squaring the distance shows why the far part of the cloud was so much colder, which sorted the planets."
+  },
+  {
+   "problem": "A body at a distance of a AU takes a times the square root of a years to go round the Sun. How many years does a body take at 4 AU, at 9 AU and at 16 AU?",
+   "answer": "8 years at 4 AU, 27 years at 9 AU and 64 years at 16 AU.",
+   "explain": "At 4 AU the square root is 2, so 4 times 2 is 8. At 9 AU it is 3, so 9 times 3 is 27. At 16 AU it is 4, so 16 times 4 is 64.",
+   "math_unit": "math.multiplication.scaling.L4",
+   "context": "This problem uses a pattern linking a planet's distance to the length of its year.",
+   "why_maths": "The year grows faster than the distance. This is why a core far out takes so long to meet new material."
+  },
+  {
+   "problem": "The other seven planets together weigh about 128.9 Earths. Jupiter weighs 317.8 Earths. About how many times does Jupiter outweigh all the others together?",
+   "answer": "About 2.5 times.",
+   "explain": "317.8 divided by 128.9 is about 2.47, which is about 2.5.",
+   "math_unit": "math.number-sense.big-numbers.L5",
+   "how": "a1",
+   "context": "This problem uses the planet table puzzle, which showed that the far planets hold nearly all the mass.",
+   "why_maths": "Dividing one mass by another shows how one planet can dominate the whole family."
+  },
+  {
+   "problem": "The frost line may have been between 2 AU and 5 AU from the Sun. One AU is about 150 million kilometres. How many million kilometres is each end of the range? Light takes about 8.3 minutes to cross 1 AU. How long does it take to reach 3 AU?",
+   "answer": "300 million to 750 million kilometres. About 25 minutes to reach 3 AU.",
+   "explain": "2 times 150 is 300 million. 5 times 150 is 750 million. 3 times 8.3 is about 25 minutes.",
+   "math_unit": "math.number-sense.big-numbers.L5",
+   "how": "p1",
+   "context": "This problem changes the planet strip's AU into kilometres and minutes.",
+   "why_maths": "One ruler, the AU, turns each distance in the solar system into a number that can be compared and converted."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.sky.L5",
+  "title": "Star, Planet, Moon",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "A short film on how planets form from a disc of gas and dust",
+   "channel": "NASA or TED-Ed",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a spinning cloud flatten into a disc and the planets grow in it.",
+   "check": "Find a short animated video, preview it, and check the title and description."
+  },
+  {
+   "title": "A short film on the ALMA picture of the rings in a young star's disc",
+   "channel": "ESO or NRAO",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the sharp rings and gaps in the disc round the young star HL Tau.",
+   "check": "Find a short film from the official channel and preview it."
+  },
+  {
+   "title": "A short film on planets round other stars, hot Jupiters and how they are found",
+   "channel": "NASA or TED-Ed",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see why planet families round other stars differ from ours.",
+   "check": "Find a short video, preview it and avoid talks above age 10."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What is a planet?",
+   "a": "A large round body that goes round a star and has cleared its path."
+  },
+  {
+   "q": "Name the four rocky planets.",
+   "a": "Mercury, Venus, Earth and Mars."
+  },
+  {
+   "q": "Why is it colder far from the Sun?",
+   "a": "Sunlight gets weaker with distance."
+  },
+  {
+   "q": "What is gravity?",
+   "a": "The pull that every object with mass has on every other."
+  },
+  {
+   "q": "What is a nebula?",
+   "a": "A cloud of gas and dust in space."
+  },
+  {
+   "q": "What happens to water vapour on a cold surface?",
+   "a": "It turns to liquid drops, or to ice if it is cold enough."
+  },
+  {
+   "q": "Why must you never look at the Sun?",
+   "a": "Its light can damage the eye in seconds without any pain, even through a telescope, glasses or a phone."
+  }
+ ],
+ "warm": {
+  "words": [
+   "PLANET",
+   "COLD",
+   "DISCS",
+   "CORES",
+   "FROST"
+  ],
+  "quiz": [
+   [
+    "The planets formed from one spinning cloud of gas and dust.",
+    true,
+    "The cloud idea explains the flat, same-way pattern."
+   ],
+   [
+    "The frost line stayed at one distance for ever.",
+    false,
+    "It moved as the cloud cooled and as the Sun brightened."
+   ],
+   [
+    "The four giant planets weigh much more than the four rocky planets together.",
+    true,
+    "The giants are about 225 times heavier."
+   ],
+   [
+    "Water and carbon monoxide froze at the same distance.",
+    false,
+    "Carbon monoxide needs a far lower temperature."
+   ],
+   [
+    "A shrinking cloud spins faster.",
+    true,
+    "Mass moves towards the middle, as a skater's arms do."
+   ],
+   [
+    "All planets round other stars look like ours.",
+    false,
+    "Many families have giants close to their star."
+   ],
+   [
+    "A core of 3 Earths can catch a thick layer of gas.",
+    false,
+    "About 10 Earths is needed."
+   ],
+   [
+    "Jupiter formed at the same moment as the Earth finished growing.",
+    false,
+    "Jupiter's core formed far earlier than the Earth was finished."
+   ],
+   [
+    "Ice could survive beyond the frost line.",
+    true,
+    "It was cold enough there for ice."
+   ],
+   [
+    "Scientists agree on how giant planets begin.",
+    false,
+    "Core accretion, disc instability and pebble accretion are all argued."
+   ]
+  ]
+ },
+ "cards_mins": 20
 }

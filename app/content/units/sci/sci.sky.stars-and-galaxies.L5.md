@@ -399,14 +399,14 @@ Akhila looked at the band for a long time. She was thinking of the baby stars in
 ### e2 · The squeezed air: does squeezing alone make a gas hot? (25 min)
 - **question:** Does air get warmer when it is squeezed into a smaller space? A new star starts as gas squeezed by its own gravity.
 - **predict:** Pumping air into a firm tyre squeezes the air. Pumping with the outlet open does not squeeze it much. Which will warm the pump barrel more, and why do you think so?
-- **fair test:** The same pump is used, with 30 strokes at one stroke each second, and the barrel starts at room warmth each time. Only one thing changes: the outlet is joined to a firm tyre (the air is squeezed), or left open (the air flows out freely). The rubbing of the pump rod is the same in both. You do each round twice, in the order open, tyre, tyre, open, because one try can be a fluke.
+- **fair test:** The same pump is used, with 30 strokes at one stroke each second, and the barrel starts at room temperature each time. Only one thing changes: the outlet is joined to a firm tyre (the air is squeezed), or left open (the air flows out freely). The rubbing of the pump rod is the same in both. You do each round twice, in the order open, tyre, tyre, open, because one try can be a fluke.
 - **safety:** The pump barrel and hose end can get warm. Touch them lightly with one finger, and stop pumping if the barrel feels too warm. Keep fingers clear of the moving handle. A grown-up checks the tyre.
-- **record:** Fill in the table. Write what happened to the warmth of the barrel when the air was squeezed and when it was not. Then write what you think, what you saw and why. Last, write what this test cannot tell you. The pump shows that squeezing air warms it. It cannot show how hot a star's core gets. That number comes from calculations.
-- **results table:** Round | Outlet: open or joined to the tyre | Strokes | Warmth of the barrel near the outlet (0 no change, 1 slightly warm, 2 clearly warm)
+- **record:** Fill in the table. Write how warm the barrel felt when the air was squeezed and when it was not. Then write what you think, what you saw and why. Last, write what this test cannot tell you. The pump shows that squeezing air warms it. It cannot show how hot a star's core gets. That number comes from calculations.
+- **results table:** Round | Outlet: open or joined to the tyre | Strokes | How warm the barrel feels near the outlet (0 no change, 1 slightly warm, 2 clearly warm)
 - **e2s1 (3 min)**  
-  *Parent does:* Join the pump to a firm tyre and check that it works. Touch the lower end of the barrel lightly with one finger to feel the starting warmth.  
-  *Parent says:* The barrel is at room warmth now. We will feel it again after pumping.  
-  *Child mode:* Touch the barrel lightly. Feel its warmth now.
+  *Parent does:* Join the pump to a firm tyre and check that it works. Touch the lower end of the barrel lightly with one finger to feel how warm it is to start with.  
+  *Parent says:* The barrel is at room temperature now. We will feel it again after pumping.  
+  *Child mode:* Touch the barrel lightly. Feel how warm it is now.
   - Note: A grown-up checks that the tyre is firm. Children under 8 can hold the pump while a grown-up pumps, or take turns pumping.
 - **e2s2 (2 min)**  
   *Parent does:* Guess which round will warm the barrel more, the open outlet or the tyre, and say why.  
@@ -424,7 +424,7 @@ Akhila looked at the band for a long time. She was thinking of the baby stars in
   *Child mode:* Join the tyre. Pump 30 strokes. Touch the barrel.
   - Note: Usually the tyre round feels clearly warmer, a score of 1 or 2, while the open round stays near 0 or 1. A firm tyre squeezes the air most.
 - **e2s5 (4 min)**  
-  *Parent does:* Rest for 4 minutes while the barrel cools to room warmth. Draw the air in the pump as a few dots. Draw it when the handle is up and when it is pushed down.  
+  *Parent does:* Rest for 4 minutes while the barrel cools to room temperature. Draw the air in the pump as a few dots. Draw it when the handle is up and when it is pushed down.  
   *Parent says:* While the barrel cools, draw the air in the pump as dots, before and after the push.  
   *Child mode:* Rest. Draw the air as dots before and after a push.
   - Ask: When the handle is pushed down, what happens to the dots? (good: They are pushed closer together and move about more.; The squeezed air gains heat.)
@@ -433,12 +433,12 @@ Akhila looked at the band for a long time. She was thinking of the baby stars in
   *Parent does:* Do the rounds again in the order tyre, then open. Pump 30 strokes each time and score the barrel after each round. Rest 4 minutes between them if the barrel still feels warm.  
   *Parent says:* Same pump, same pace. Do the tyre round first this time.  
   *Child mode:* Do tyre, then open. Score each round.
-  - Note: If you feel no difference, pump 50 strokes with the tyre joined and touch the barrel with the back of your hand. The rod's rubbing adds some warmth to both rounds, which is why we compare.
+  - Note: If you feel no difference, pump 50 strokes with the tyre joined and touch the barrel with the back of your hand. The rod's rubbing adds some heat to both rounds, which is why we compare.
 - **e2s7 (2 min)**  
   *Parent does:* Talk through the table. Say which round warmed the barrel more and what stayed the same in both.  
   *Parent says:* What stayed the same in both rounds, and what changed?  
   *Child mode:* Say what stayed the same and what changed.
-  - Ask: Why did we pump with the outlet open as well? (good: To show how much warmth comes from rubbing alone.; Only the squeezing was different.)
+  - Ask: Why did we pump with the outlet open as well? (good: To show how much heat comes from rubbing alone.; Only the squeezing was different.)
   - Think: In a star, gravity does the squeezing. What might happen to a cloud that keeps being squeezed?
 
 ## Activities

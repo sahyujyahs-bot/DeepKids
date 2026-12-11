@@ -662,8 +662,8 @@ On the far side of the lake, across the water, a rocket stood on its pad at Srih
    **Answer:** It stays for years and can watch changes. *Why:* A flyby sees a world for a few hours. An orbiter keeps going round, so it can map everything and see weather and seasons change.
 10. (mcq) Quake waves that cannot cross liquid stop arriving on the far side of a planet. What does that suggest?  
    Options: Part of the middle is liquid / The planet is hollow / Quake waves only travel on the near side / The planet is too cold  
-   **Answer:** Part of the middle is liquid. *Why:* One kind of wave, the S wave, cannot travel through liquid. In 1906 Richard Oldham used this to show the Earth has a liquid part in the middle.
-11. (mcq) A rock that fell in Bihar was said to come from Mars. What shows this?  
+   **Answer:** Part of the middle is liquid. *Why:* One kind of wave, the S wave, cannot travel through liquid. Scientists used this to show that the Earth has a liquid part in the middle.
+11. (mcq) A rock that fell from the sky is said to come from Mars. What would show this?  
    Options: It is round and red / It fell on a hot day / Gas trapped inside it matches the air of Mars / It is heavier than other rocks  
    **Answer:** Gas trapped inside it matches the air of Mars. *Why:* Tiny bubbles of gas in some meteorites match the air that landers measured on Mars. Colour and weight do not show where a rock came from.
 12. (mcq) Why does a rover on Mars drive itself between messages?  

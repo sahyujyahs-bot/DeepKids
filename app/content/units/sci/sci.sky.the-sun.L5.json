@@ -697,6 +697,12 @@
    "Steel tumblers usually ring lower with more water. Check with the tumblers at home.",
    "Detectors for the Sun's neutrinos are deep underground to block other particles.",
    "The tube light holds a thin plasma (mercury vapour), and the idea that a rubber band twisted between two fingers snaps back in a flick.",
+   "A 30-step random walk ends about 5 or 6 squares from the start on average.",
+   "The journey-time card values in Journey Times: all were computed from 150 million kilometres and the stated speeds. Check the Parker Solar Probe speed (690,000 kilometres an hour) and the 17-hour and 3.5-day storm times.",
+   "The quarter-Sun poster: the core about a quarter of the way out (17 centimetres) and the boiling layer starting 70 percent of the way out (49 centimetres), at 1 centimetre for 10,000 kilometres.",
+   "Steel tumblers usually ring lower with more water. Check with the tumblers at home.",
+   "Detectors for the Sun's neutrinos are deep underground to block other particles.",
+   "The tube light holds a thin plasma (mercury vapour), and the idea that a rubber band twisted between two fingers snaps back in a flick.",
    "A 30-step random walk ends about 5 or 6 squares from the start on average."
   ],
   "flashcard_words": [
@@ -1997,11 +2003,11 @@
    "opts": [
     "By sending a spacecraft into the core",
     "From sound waves that shake its surface and from neutrinos",
-    "By looking at it through a very dark filter",
+    "By listening with a microphone in space",
     "By cutting off a sample of the Sun"
    ],
    "a": 1,
-   "why": "Nobody can go inside the Sun, and nobody should look at it, even through a filter. Waves, particles and sums give the clues.",
+   "why": "Nobody can go inside the Sun or cut off a sample, and sound does not cross empty space to a microphone. Waves, particles and sums give the clues.",
    "outcome": 4
   },
   {
@@ -2487,9 +2493,9 @@
     },
     {
      "t": "truefalse",
-     "p": "Helioseismology works by looking at the Sun through a very dark filter.",
+     "p": "Helioseismology works by listening to the Sun with a microphone in space.",
      "a": false,
-     "why": "False. It measures the tiny up-and-down movements of the surface that sound waves make. Instruments do this, and nobody needs to look at the Sun.",
+     "why": "False. Sound does not cross empty space. Instruments measure the tiny up-and-down movements of the Sun's surface that its sound waves make.",
      "outcome": 4
     },
     {

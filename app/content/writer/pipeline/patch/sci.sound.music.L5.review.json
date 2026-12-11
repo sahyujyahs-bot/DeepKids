@@ -1,0 +1,100 @@
+{
+ "unit": "sci.sound.music.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.1.explanation",
+   "value": "Art, including music, moves people through lasting moods called rasas, such as love and wonder. The text names eight, and later writers added a ninth, shanta, which is calm. The pleasure comes from the mood and not from guessing."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In 2015 researchers such as Patrick Savage studied 304 recordings from many parts of the world and reported features found in most of them."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "A thin steel ruler with 20, 10 and 5 centimetres free should ring at about 10, 40 and 160 times each second. Each halving should multiply the pitch by 4. A halved string should give 2."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.fair_test",
+   "value": "The same ruler, the same book, the same flick and the same tuner. Only the free length changes, from 4 to 2 centimetres. Each length is flicked five times, because a short note is hard to read, and the middle reading is used."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.do",
+   "value": "Take six plain drinking straws about 0.6 centimetres wide, all the same width. A grown-up cuts them a little long, about 3 millimetres over these lengths: 20.0, 17.8, 15.8, 13.3, 11.8 and 9.9 centimetres. These make the five notes of sa, ri, ga, pa, dha and the upper sa. Cover one end of each with a thumb or a piece of tape."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials.0.item",
+   "value": "six plain drinking straws about 0.6 centimetres wide, all the same width"
+  },
+  {
+   "op": "set",
+   "path": "buy.2.item",
+   "value": "Plain drinking straws about 6 millimetres wide"
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.j",
+   "value": "Why does the xylophone bar always get asked to the party?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.a",
+   "value": "It always brings the right note."
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.a",
+   "value": "Its free end was halved, and it went up two octaves."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "Instrument makers set the frets of a guitar by shortening the string by the same fraction at each step. Twelve steps end exactly at half the string. Veena makers start from the same sums and then move the wax frets by ear."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.6",
+   "value": "A rest of 0 beats is allowed, and means the phrases follow each other with no gap. The cards for 12 and for 15 beats each have two correct pairs. Every other cycle card has exactly one."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.parent",
+   "value": "Keep every sound quiet and short, and never make a loud sound close to anyone's ear. A balloon should only be rubbed gently by a grown-up or under a grown-up's eye, and never popped or put in the mouth. Include at least two that you expect to be unpleasant to some people. No sound should be one that frightens a family member or reminds them of something sad."
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.p",
+   "value": "A cycle has 14 beats. A phrase of 2 beats is played 3 times with equal rests. How long is each rest?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts",
+   "value": [
+    "1 beat",
+    "3 beats",
+    "2 beats",
+    "4 beats"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.why",
+   "value": "Three phrases take 6 beats. The two rests must share the other 8 beats, so each is 4."
+  }
+ ]
+}

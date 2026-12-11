@@ -743,6 +743,15 @@
    "The 20-Sun life of about 6 million years and the other lifetimes in the game use life = 10 billion years divided by mass to the power 2.5, which is rough for the heaviest and lightest stars.",
    "Hanle in Ladakh as India's first dark sky reserve, and the Indian pulsar timing work that uses the GMRT and the Ooty telescope.",
    "The Sun's lap of the galaxy from 220 km a second and 26,000 light-years gives about 222 million years, close to the 230 million quoted.",
+   "A bicycle pump barrel usually warms clearly after 30 strokes into a firm tyre, and less with an open outlet.",
+   "The star table values (surface temperatures and brightness in Suns) for the 16 stars, rounded: Canopus at about 10,700 Suns and 7,000 K, Betelgeuse at about 100,000 Suns (published estimates vary), Rigel at about 120,000 Suns and 12,100 K.",
+   "Canopus is the star Agastya, Arcturus is Swati, Aldebaran is Rohini and Betelgeuse is Ardra in the Indian star lists.",
+   "Karthigai Deepam is linked to the Krittika (Pleiades) month in Tamil Nadu.",
+   "The Sun's width at 1 millimetre to a light-year is about 0.15 nanometres, about the width of one atom.",
+   "Sodium and chlorine are made in heavy stars and thrown out by explosions.",
+   "The 20-Sun life of about 6 million years and the other lifetimes in the game use life = 10 billion years divided by mass to the power 2.5, which is rough for the heaviest and lightest stars.",
+   "Hanle in Ladakh as India's first dark sky reserve, and the Indian pulsar timing work that uses the GMRT and the Ooty telescope.",
+   "The Sun's lap of the galaxy from 220 km a second and 26,000 light-years gives about 222 million years, close to the 230 million quoted.",
    "A bicycle pump barrel usually warms clearly after 30 strokes into a firm tyre, and less with an open outlet."
   ],
   "flashcard_words": [
@@ -1191,12 +1200,12 @@
    "days": 1,
    "question": "Does air get warmer when it is squeezed into a smaller space? A new star starts as gas squeezed by its own gravity.",
    "predict": "Pumping air into a firm tyre squeezes the air. Pumping with the outlet open does not squeeze it much. Which will warm the pump barrel more, and why do you think so?",
-   "fair_test": "The same pump is used, with 30 strokes at one stroke each second, and the barrel starts at room warmth each time. Only one thing changes: the outlet is joined to a firm tyre (the air is squeezed), or left open (the air flows out freely). The rubbing of the pump rod is the same in both. You do each round twice, in the order open, tyre, tyre, open, because one try can be a fluke.",
+   "fair_test": "The same pump is used, with 30 strokes at one stroke each second, and the barrel starts at room temperature each time. Only one thing changes: the outlet is joined to a firm tyre (the air is squeezed), or left open (the air flows out freely). The rubbing of the pump rod is the same in both. You do each round twice, in the order open, tyre, tyre, open, because one try can be a fluke.",
    "results_table": [
     "Round",
     "Outlet: open or joined to the tyre",
     "Strokes",
-    "Warmth of the barrel near the outlet (0 no change, 1 slightly warm, 2 clearly warm)"
+    "How warm the barrel feels near the outlet (0 no change, 1 slightly warm, 2 clearly warm)"
    ],
    "materials": [
     {
@@ -1217,12 +1226,12 @@
     }
    ],
    "safety": "The pump barrel and hose end can get warm. Touch them lightly with one finger, and stop pumping if the barrel feels too warm. Keep fingers clear of the moving handle. A grown-up checks the tyre.",
-   "record": "Fill in the table. Write what happened to the warmth of the barrel when the air was squeezed and when it was not. Then write what you think, what you saw and why. Last, write what this test cannot tell you. The pump shows that squeezing air warms it. It cannot show how hot a star's core gets. That number comes from calculations.",
+   "record": "Fill in the table. Write how warm the barrel felt when the air was squeezed and when it was not. Then write what you think, what you saw and why. Last, write what this test cannot tell you. The pump shows that squeezing air warms it. It cannot show how hot a star's core gets. That number comes from calculations.",
    "context": "In this experiment you pump air into a tyre and feel the pump warm up. You find out why gas that is squeezed by gravity into a clump can glow before it is a star.",
    "setup": [
     {
      "art": "A bicycle pump joined to a tyre valve, with a child's finger lightly touching the lower end of the pump barrel.",
-     "caption": "1. Join the pump to the tyre. Touch the lower end of the barrel lightly to feel its warmth."
+     "caption": "1. Join the pump to the tyre. Touch the lower end of the barrel lightly to feel how warm it is."
     },
     {
      "art": "The same pump with the hose end held in open air and a child pumping.",
@@ -1233,7 +1242,7 @@
      "caption": "3. Rest 4 minutes. Join the tyre and pump 30 strokes, then touch the barrel."
     },
     {
-     "art": "A table with four rows marked open, tyre, tyre, open and a warmth score in each.",
+     "art": "A table with four rows marked open, tyre, tyre, open and a score for how warm in each.",
      "caption": "4. Repeat in the order tyre, open. Fill in the results table."
     }
    ],
@@ -1241,9 +1250,9 @@
     {
      "id": "e2s1",
      "mins": 3,
-     "do": "Join the pump to a firm tyre and check that it works. Touch the lower end of the barrel lightly with one finger to feel the starting warmth.",
-     "say": "The barrel is at room warmth now. We will feel it again after pumping.",
-     "kid": "Touch the barrel lightly. Feel its warmth now.",
+     "do": "Join the pump to a firm tyre and check that it works. Touch the lower end of the barrel lightly with one finger to feel how warm it is to start with.",
+     "say": "The barrel is at room temperature now. We will feel it again after pumping.",
+     "kid": "Touch the barrel lightly. Feel how warm it is now.",
      "adult": false,
      "parent": "A grown-up checks that the tyre is firm. Children under 8 can hold the pump while a grown-up pumps, or take turns pumping."
     },
@@ -1284,7 +1293,7 @@
     {
      "id": "e2s5",
      "mins": 4,
-     "do": "Rest for 4 minutes while the barrel cools to room warmth. Draw the air in the pump as a few dots. Draw it when the handle is up and when it is pushed down.",
+     "do": "Rest for 4 minutes while the barrel cools to room temperature. Draw the air in the pump as a few dots. Draw it when the handle is up and when it is pushed down.",
      "say": "While the barrel cools, draw the air in the pump as dots, before and after the push.",
      "kid": "Rest. Draw the air as dots before and after a push.",
      "adult": false,
@@ -1306,7 +1315,7 @@
      "say": "Same pump, same pace. Do the tyre round first this time.",
      "kid": "Do tyre, then open. Score each round.",
      "adult": false,
-     "parent": "If you feel no difference, pump 50 strokes with the tyre joined and touch the barrel with the back of your hand. The rod's rubbing adds some warmth to both rounds, which is why we compare."
+     "parent": "If you feel no difference, pump 50 strokes with the tyre joined and touch the barrel with the back of your hand. The rod's rubbing adds some heat to both rounds, which is why we compare."
     },
     {
      "id": "e2s7",
@@ -1319,7 +1328,7 @@
       {
        "q": "Why did we pump with the outlet open as well?",
        "good": [
-        "To show how much warmth comes from rubbing alone.",
+        "To show how much heat comes from rubbing alone.",
         "Only the squeezing was different."
        ]
       }

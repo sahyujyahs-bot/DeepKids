@@ -647,6 +647,14 @@
    "QR codes and CDs use error-correcting codes of the kind used in deep space.",
    "Jupiter's mass of about 318 Earth masses.",
    "The Mars Climate Orbiter loss in 1999 from a units mix-up.",
+   "The whirled moon times and a pen barrel as the tube.",
+   "The orbit heights, laps and weights in Which Orbit? and the orbit ladder: space station about 400 km and about 92 minutes, navigation about 20,200 km and about 12 hours, high ring about 35,786 km and 1 day. NavIC's mix of geostationary and geosynchronous satellites.",
+   "That GRACE flew low and over the poles, and that NISAR flies in a low polar orbit and scans the land about every 12 days.",
+   "Mars radio delay of about 3 to 22 minutes, Moon laser round trip of about 2.6 seconds and Voyager 1 delay of more than 20 hours.",
+   "Swell periods of more than 10 seconds usually come from distant storms.",
+   "QR codes and CDs use error-correcting codes of the kind used in deep space.",
+   "Jupiter's mass of about 318 Earth masses.",
+   "The Mars Climate Orbiter loss in 1999 from a units mix-up.",
    "The whirled moon times and a pen barrel as the tube."
   ],
   "flashcard_words": [
@@ -2007,12 +2015,12 @@
     "The planet is too cold"
    ],
    "a": 0,
-   "why": "One kind of wave, the S wave, cannot travel through liquid. In 1906 Richard Oldham used this to show the Earth has a liquid part in the middle.",
+   "why": "One kind of wave, the S wave, cannot travel through liquid. Scientists used this to show that the Earth has a liquid part in the middle.",
    "outcome": 5
   },
   {
    "t": "mcq",
-   "p": "A rock that fell in Bihar was said to come from Mars. What shows this?",
+   "p": "A rock that fell from the sky is said to come from Mars. What would show this?",
    "opts": [
     "It is round and red",
     "It fell on a hot day",
@@ -2998,7 +3006,7 @@
    [
     "Rocks from Mars have fallen on the Earth.",
     true,
-    "Shergotty fell in Bihar in 1865."
+    "Hundreds of Mars meteorites are known."
    ],
    [
     "Satellites in space are always free of any cost to people.",
