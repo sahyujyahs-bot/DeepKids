@@ -1,0 +1,604 @@
+{
+  "id": "sci.motion.physics-of-sport.L5",
+  "title": "Physics of sport and play: the best angle to throw, spin on a cricket ball and grip in running shoes",
+  "level": 5,
+  "summary": {
+    "text": "A sum says that a ball thrown at 45 degrees goes farthest, yet javelin throwers release much lower. A cricket ball can curve in the air before it bounces, and then turn again after it lands. Runners, kho-kho players and carrom players all depend on grip, and carrom players want less of it. In this lesson you test the best angle for a throw yourself, take apart the three ways a cricket ball bends, and follow grip from a sprinter's shoe to a carrom board and a kite string. Along the way you meet the women and men from many Indian sports who found the best answers with their bodies.",
+    "art": "A girl throwing a paper ball along a corridor with three chalk marks on the floor, and a javelin thrower and a carrom board in the background."
+  },
+  "intro": {
+    "hook": "You can throw a ball at any angle you like. Throw it too flat and it hits the ground soon. Throw it too high and it goes up and comes down close by. Somewhere in between is the angle that goes farthest. Where is it?",
+    "text": "There is a sum that gives the answer, and the answer is 45 degrees. But a javelin thrower releases the javelin at a much lower angle. Why? Today you will test the best angle with paper balls, then see what the sum leaves out. You will take apart three different ways a cricket ball can bend. And you will look at friction, the grip that lets a sprinter start and a kho-kho player turn, and which a carrom player carefully removes from the board. Earlier lessons covered how a thrown ball curves, how a spinning ball bends and how friction works, and this lesson builds on them.",
+    "art": "Three paper balls on a corridor floor with chalk marks at different distances, a protractor and a notebook."
+  },
+  "outcomes": [
+    "I can split a throw into a steady forward motion and an up-and-down motion, and use both to say where the ball lands.",
+    "I can explain why two throws at angles that add up to 90 degrees land at the same place when no air slows the ball.",
+    "I can say why real throwers release below 45 degrees, and what the sum leaves out.",
+    "I can tell swing, drift and turn apart for a cricket ball, and say what causes each.",
+    "I can work out the least grip a runner needs to start and to turn, and say why shoes, bare feet and carrom powder all use friction in their own ways.",
+    "I can explain, with a kite, how three forces balance on a string.",
+    "I can say why no one body type is best across sports, and name Indian athletes of different bodies and sports."
+  ],
+  "explanations": [
+    {
+      "concept": "A throw is two movements at once: a steady one forward and a changing one up and down",
+      "status": "defined",
+      "definition": "When a ball flies, we can split its motion into a forward part and an up-and-down part. With no air slowing it, the forward part stays steady and gravity changes only the up-and-down part.",
+      "description": "Throw a ball at 20 metres per second at an angle of 45 degrees. Split the speed into two. The forward speed is about 14 metres per second, and the upward speed is also about 14. Gravity slows the upward speed by about 9.8 metres per second each second. So the ball stops rising after about 1.4 seconds, and falls for the same time. It is in the air for about 2.9 seconds. The forward speed does not change, so the ball covers about 14 times 2.9, which is about 41 metres. The two movements do not disturb each other. The ball falls just as fast as a ball dropped from the same height. Earlier lessons covered why a thrown ball curves, and this card adds the numbers.",
+      "examples": [
+        "A ball rolled off a table and a ball dropped from the table's edge land at the same moment.",
+        "A cricket ball hit high over the boundary keeps its forward speed while it rises and falls.",
+        "A water jet from a hose curves down under gravity while it moves steadily forward.",
+        "A child jumping from a step carries on forward while falling."
+      ],
+      "perspectives": [],
+      "one_view": "Galileo showed in 1638 that a ball thrown with no air slowing it follows a smooth curve. The split into two independent motions is measured and agreed.",
+      "art": "A ball's path drawn as a curve with a forward arrow that stays the same length and an up-and-down arrow that shrinks, stops and grows, with 14 metres per second on each.",
+      "context": "This card splits a throw into two simple movements and gives the numbers that the angle cards use."
+    },
+    {
+      "concept": "With no air, the best angle is 45 degrees, and two angles that add to 90 go equally far",
+      "status": "defined",
+      "definition": "The distance a ball goes is the speed multiplied by itself, times a number that depends on the angle, divided by the strength of gravity. The number is biggest at 45 degrees, and it is the same for two angles that add up to 90 degrees.",
+      "description": "Keep the throw speed at 20 metres per second and change only the angle. At 45 degrees the ball goes about 41 metres. At 30 degrees it goes about 35 metres, and at 60 degrees it also goes about 35 metres. At 15 degrees and at 75 degrees it goes only about 20 metres each. Why does it work out like this? A high throw stays in the air for a long time but moves slowly forward. A flat throw moves quickly forward but is in the air for a short time. Time in the air and forward speed pull in opposite directions. At 45 degrees they balance, and the product is greatest. The same trade-off explains why two angles on either side give the same distance.",
+      "examples": [
+        "A flat throw from a boundary fielder reaches the stumps quickly but only if the stumps are close.",
+        "A high lob over a wall goes up and drops, and does not travel far.",
+        "A garden hose at 30 degrees and at 60 degrees reaches the same place.",
+        "A ball thrown straight up lands back in your hand, and one thrown flat lands soon."
+      ],
+      "perspectives": [],
+      "one_view": "This is a result of the sums for a ball with no air and a thrower who throws equally hard at every angle. The next cards say what changes in real throws.",
+      "art": "Five paths from the same spot, at 15, 30, 45, 60 and 75 degrees, with the 30 and 60 degree paths ending at the same mark.",
+      "context": "This card gives the best angle from the sums and the trade-off that explains it."
+    },
+    {
+      "concept": "Real throwers release below 45 degrees, because of the height of the hand and the strength of the body",
+      "status": "defined",
+      "definition": "When the ball leaves the hand above the ground, the best angle is a little less than 45 degrees. Real throwers can also throw faster at lower angles, which pulls the best angle lower still.",
+      "description": "A ball released from a hand 2 metres above the ground at 12 metres per second has the best angle of about 42 degrees. The extra height gives the ball more time to travel before it lands, and a flatter throw uses that time well. Real bodies lower the angle more. A thrower can push harder at a low angle than at a steep angle, because the arm and the legs are better placed for a low push. So javelin throwers usually release at about 30 to 40 degrees, and shot-putters at about 35 to 40 degrees. In kicking sports, a long goal kick in football or a long hit in hockey also tends to leave at a lower angle than 45 degrees. In India, Annu Rani of Uttar Pradesh won the javelin gold at the Asian Games in 2022 CE with a throw of about 63 metres, and Neeraj Chopra's throws have passed 89 metres.",
+      "examples": [
+        "A javelin thrower releases the spear at about 30 to 40 degrees.",
+        "A shot-putter pushes the heavy ball up and out at about 35 to 40 degrees.",
+        "A goalkeeper's long kick in football leaves low and fast, much lower than 45 degrees.",
+        "A hockey player hits a long aerial ball, with the stick, at a low angle."
+      ],
+      "perspectives": [],
+      "one_view": "That real best angles are below 45 degrees is measured and agreed. The exact angle depends on the thrower and the object.",
+      "art": "A javelin thrower and a shot-putter, each with a protractor showing their release angle, and a dotted 45 degree line above them.",
+      "context": "This card says what the sum leaves out: the height of the hand and the limits of a real arm."
+    },
+    {
+      "concept": "Air slows a light ball a lot, so a shuttlecock falls steeply while a heavy ball keeps most of its path",
+      "status": "defined",
+      "definition": "Air resistance slows things that are light for their size, and slows them more at higher speeds. It shortens throws and makes the path steeper at the end.",
+      "description": "A shuttlecock has a cork head and a skirt of feathers or plastic. Struck hard, it leaves the racket at more than 400 kilometres per hour. The skirt drags on the air so strongly that the shuttle slows quickly, and it falls steeply near the end. A cricket ball is heavy for its size and loses less speed. A crumpled sheet of newspaper is light and loses a lot. With air, a hit ball goes less far than the sums say, and the best angle drops below 45 degrees. Satwiksairaj Rankireddy, from Andhra Pradesh, set a record for the fastest badminton smash in 2023 CE, of about 565 kilometres per hour. P. V. Sindhu and Saina Nehwal have won Olympic medals in the same game.",
+      "examples": [
+        "A badminton smash starts very fast and the shuttle slows quickly.",
+        "A table tennis ball is light and the air slows it, so it curves with spin.",
+        "A crumpled newspaper ball flies less far than a stone of the same size.",
+        "A rain drop falls at a steady speed because air resistance matches its weight, as an earlier lesson on air resistance showed."
+      ],
+      "perspectives": [],
+      "one_view": "That air resistance shortens throws and flattens the best angle is measured. How much depends on the ball, and each sport's ball is designed with this in mind.",
+      "art": "A shuttlecock leaving a racket as a long streak that falls steeply, and a cricket ball's path shown beside it with a flatter fall.",
+      "context": "This card adds the air to the throw and shows why light balls behave differently from heavy ones."
+    },
+    {
+      "concept": "A jumper is a projectile too, and a long jumper takes off at about 20 degrees",
+      "status": "defined",
+      "definition": "Once a jumper leaves the ground, the balance point of the body follows the same kind of curve as a thrown ball. The jumper's take-off speed and angle decide how far the jump goes.",
+      "description": "A long jumper runs up at about 10 metres per second. At take-off she must turn some of that forward speed into upward speed. If she pointed the jump at 45 degrees, she would lose too much forward speed. Elite long jumpers take off at about 18 to 22 degrees. Put 10 metres per second at 20 degrees into the sum, and the balance point travels about 6.6 metres. Real jumps differ, because the balance point starts higher than it lands and the arms and legs help. Anju Bobby George, from Kerala, won bronze at the World Championships in Paris in 2003 CE with a jump of 6.70 metres. M. Sreeshankar, from Palakkad, won silver at the Commonwealth Games in 2022 CE with 8.08 metres. Jumping from a height is not for trying at home.",
+      "examples": [
+        "A long jumper in a sandpit takes off from a board at the end of a run.",
+        "A child hopping over a puddle takes off at a low angle.",
+        "A frog leaps at a steep angle because she starts from rest and has no run-up.",
+        "A kabaddi raider leaps over a line at a low angle to keep her speed."
+      ],
+      "perspectives": [],
+      "one_view": "The take-off angles of long jumpers have been measured many times and fall in a narrow range, so there is one account.",
+      "art": "A long jumper in mid-air with a dotted curve from her balance point, a take-off angle of 20 degrees marked, and a sand pit below.",
+      "context": "This card shows that the throw rules also apply to a jumping body, and why the best angle depends on the run-up."
+    },
+    {
+      "concept": "A gilli tumbles through the air, yet its balance point draws a smooth curve",
+      "status": "defined",
+      "definition": "However a stick turns in the air, the balance point of the stick follows the curve of a thrown ball.",
+      "description": "In gilli-danda, a player taps one end of the small pointed stick, the gilli, so that it jumps up, and hits it with the long stick, the danda. The gilli then spins end over end as it flies. The ends loop and swing. One point near the middle moves along a smooth curve like a ball's. That point is the balance point. The farther the gilli goes depends on the speed and angle at which it left the danda, just as for a ball. The game is played in lanes and village grounds across India, under names such as gilli-danda in the north, chinni-dandu in Kannada and kuttiyum kolum in Malayalam. In England the same game was called tip-cat.",
+      "examples": [
+        "A tossed ladle spins end over end while its middle moves in a smooth arc.",
+        "A baton twirled by a majorette in a parade follows the same rule.",
+        "A kabaddi player who somersaults over a line has her balance point moving in a smooth curve.",
+        "A hockey stick flung into the air tumbles and its middle follows a curve."
+      ],
+      "perspectives": [],
+      "one_view": "The balance point of any tumbling thing follows a smooth path when only gravity acts. The rule has no competing explanation.",
+      "art": "A gilli drawn at six moments in a spinning flight with a smooth dotted arc through its middle, and a danda beside it.",
+      "context": "This card shows an Indian game where the ball-throw rules appear for a tumbling stick."
+    },
+    {
+      "concept": "A cricket ball can bend in three different ways: swing, drift and turn",
+      "status": "defined",
+      "definition": "Swing is a sideways bend in the air caused by the seam and the shine of the ball. Drift is a sideways bend in the air caused by spin. Turn is a sideways change of direction at the bounce, caused by the grip of the ball on the pitch.",
+      "description": "Fast bowlers and spin bowlers use different bends. A fast bowler's ball swings in the air because one side of the ball is shiny and smooth, and the other is rough, with a raised seam. A spinner's ball drifts in the air, because the spin pushes the air to one side, as the lesson on spinning balls explained. After the ball hits the pitch, a ball with spin grips the surface and changes direction. That is turn. A ball bowled with no air would still turn but could not swing or drift. The ball weighs between about 156 and 163 grams, and the pitch is 22 yards, about 20 metres, long. A fast ball at 140 kilometres per hour covers it in about half a second.",
+      "examples": [
+        "An outswinger moves away from a right-handed batter in the air, because of the seam angle and shine.",
+        "A leg-spinner's ball drifts in the air, then turns the other way when it lands.",
+        "A new red ball swings more than an old one that is scuffed on both sides.",
+        "A ball on a damp pitch turns less because the surface does not grip."
+      ],
+      "perspectives": [],
+      "one_view": "The three bends are measured and named, and bowlers and scientists use the same three words.",
+      "art": "A pitch from above with three paths from the bowler's end, one bending in the air from swing, one from drift and one changing direction at the bounce from turn.",
+      "context": "This card sorts the bends of a cricket ball by cause, so the next cards can explain each one."
+    },
+    {
+      "concept": "Swing happens when the seam makes the air on one side of the ball cling longer",
+      "status": "defined",
+      "definition": "A thin layer of air clings to the ball as it flies. A rough or tripped layer clings longer than a smooth one, so the air leaves the ball later on that side, and the ball is pushed the other way.",
+      "description": "Hold the ball so that the seam points a little to the left and the shiny side faces right. As the ball flies, the air flows over both sides. On the seam side, the seam trips the thin layer of air into a rough, swirling state. This rough layer sticks to the ball farther round, and leaves it later. On the shiny side the smooth layer lets go earlier. The air is pushed off the ball to one side, and the ball is pushed the other way. A conventional swing works best below about 130 kilometres per hour. Bowlers keep one side shiny by polishing it. The laws of cricket allow polishing and do not allow scratching the ball or picking the seam.",
+      "examples": [
+        "A bowler rubs one side of the ball on her trousers to keep it shiny.",
+        "A golf ball has dimples that trip the air so that the ball goes farther.",
+        "A fast bowler's wrist holds the seam upright and slightly angled.",
+        "A ball that has been used for many overs is rough on both sides and swings less in the usual way."
+      ],
+      "perspectives": [],
+      "one_view": "The way a seam trips the layer of air and makes a ball swing was measured in wind tunnels and is agreed. The details of how it changes with speed are still studied.",
+      "art": "A ball in flight with air streams over its two sides, a rough layer on the seam side clinging farther round and a smooth layer on the shiny side leaving early.",
+      "context": "This card explains swing, the bend of a fast bowler's ball, from the cause."
+    },
+    {
+      "concept": "Does cloud and humidity help the ball swing? Bowlers say yes, and wind-tunnel scientists doubt it",
+      "status": "debated",
+      "definition": "Many bowlers believe the ball swings more on a cloudy, humid day. Scientists who study the air flow have found it hard to show that weather alone makes the difference.",
+      "description": "Bowlers have said for a long time that an overcast, humid day helps the ball to swing. Some scientists have looked for a reason, and have not found a clear one. Rabindra Mehta, a fluid scientist who worked for NASA, wrote in 2005 CE that the effect of the weather was not clear, and that the state of the ball and the way it is bowled seemed to matter more. Reverse swing is another puzzle. An old, rough ball bowled very fast can swing in the opposite direction to the one a new ball would take. The Pakistani bowler Sarfraz Nawaz is often credited as an early user of it in the 1970s, and Imran Khan, Wasim Akram and Waqar Younis made it famous. Among women, Jhulan Goswami, from West Bengal, took more than 250 wickets in one-day internationals.",
+      "examples": [
+        "A fast bowler in the morning on a grassy pitch sees the ball swing more.",
+        "A ball bowled at 140 kilometres per hour can swing the other way because of the rough, worn side.",
+        "A bowler checks the sky before choosing whether to bowl first.",
+        "A batter waits for the ball to straighten up in the air before playing."
+      ],
+      "perspectives": [
+        {
+          "who": "Bowlers and coaches, including those who played in England and Pakistan",
+          "explanation": "On cloudy, humid days the ball swings more. They have seen this on many pitches and it affects whether a captain bowls first."
+        },
+        {
+          "who": "Rabindra Mehta, aerodynamicist, 2005",
+          "explanation": "The weather's effect on swing is not clear in the evidence, while the roughness of the ball and the speed of delivery matter clearly. Several things change on a cloudy day at once, so it is hard to point to one cause."
+        }
+      ],
+      "art": "A grey sky over a pitch with a bowler running in, and a small question mark beside a cloud, a ball and a thermometer.",
+      "context": "This card says honestly that a belief held by many players has not been proved by tests."
+    },
+    {
+      "concept": "A spinning ball drifts in the air and then turns where it lands, and spin bowling has Indian traditions of its own",
+      "status": "defined",
+      "definition": "A bowler spins the ball with the fingers or the wrist as it leaves the hand. The spin makes the ball drift in the air. When the spinning ball lands, it grips the pitch and changes direction.",
+      "description": "Good spinners turn the ball at about 25 to 30 turns each second. In the air, the spin bends the path a little, which batters call drift. When the ball lands, its spinning face grips the pitch. The grip acts sideways on the ball and changes its direction. That is turn. A rough, dry pitch gives more grip. A wet or very smooth one gives less. India has a long line of spin bowlers. Bishan Singh Bedi, Erapalli Prasanna and B. S. Chandrasekhar, from Amritsar and Bengaluru, bowled in the 1960s and 1970s, and Chandrasekhar did so with a right arm weakened by polio in childhood. Poonam Yadav, Rajeshwari Gayakwad and Deepti Sharma bowl for India's women. The 'carrom ball' is a delivery named after the finger flick of a carrom player.",
+      "examples": [
+        "An off-spinner and a leg-spinner turn the ball in opposite directions.",
+        "A carrom player flicks the coin with a finger, and a spinner flicks the ball with the same finger action.",
+        "A tennis ball with topspin dips quickly and bounces high.",
+        "A kabaddi raider turns on her toes to spin away from a defender."
+      ],
+      "perspectives": [],
+      "one_view": "That a spinning ball drifts, and that it grips and turns at the pitch, is measured. The size of the drift for a given spin is still studied with high-speed cameras.",
+      "art": "A spinner's hand flicking a ball with a curved arrow for spin, a path that drifts and a bounce that turns the other way, with a carrom striker beside it.",
+      "context": "This card explains drift and turn together, and ends with Indian spin bowlers of different bodies."
+    },
+    {
+      "concept": "The ground's friction is the only forward push on a runner, so how well the shoe grips limits how fast she can start",
+      "status": "defined",
+      "definition": "A runner pushes backward on the ground with the shoe. By friction, the ground pushes the runner forward. The most forward push the ground can give is the grip number of the shoe and the ground, times the weight on the shoe.",
+      "description": "Suppose all of a runner's weight is pressing on one shoe. If the grip number between the shoe and the track is 0.9, the most the ground can push is 0.9 times her weight. That gives the greatest speeding up of about 0.9 times 9.8, which is about 8.8 metres per second each second. If the shoe is on a wet track and the grip number is 0.5, the limit is about 4.9. A runner who wants to speed up by 4 each second needs a grip number of at least about 0.4. Spikes dig into the track and raise the grip. In 1984 CE at the Los Angeles Olympic Games, P. T. Usha, from Payyoli in Kerala, was fourth in the 400 metres hurdles by one hundredth of a second. Dutee Chand, from Odisha, is a national record holder in the 100 metres. Earlier lessons showed how friction works.",
+      "examples": [
+        "A sprinter's spikes dig into the track at the start.",
+        "A runner slips at the start on a wet floor, because the grip number falls.",
+        "A kabaddi player runs on a mat with bare feet that grip well.",
+        "A cyclist on a wet road has to start slowly."
+      ],
+      "perspectives": [],
+      "one_view": "That friction limits how fast a runner can accelerate follows from the friction law. The real push is more complicated, since a runner pushes harder than her weight.",
+      "art": "A sprinter at the start with a backward arrow on the shoe and a forward arrow on the runner, and a grip number marked on the track.",
+      "context": "This card shows friction as the force that starts a runner, with numbers."
+    },
+    {
+      "concept": "Turning needs sideways grip, and the tightest turn depends on speed and grip",
+      "status": "defined",
+      "definition": "To go round a bend, a runner needs a sideways push from the ground. The tightest bend she can take without slipping has a radius equal to the speed multiplied by itself, divided by the grip number times 9.8.",
+      "description": "A runner at 6 metres per second on a surface with grip number 0.8 can go round a bend of radius about 4.6 metres. If she slows to 3 metres per second, the tightest bend is about 1.15 metres. A small drop in speed makes a big difference in how tightly she can turn. This is why a player slows before a sharp cut. In kho-kho, a chaser may not turn back along her path, except by touching the pole in the middle of the lane. The pole gives the sideways pull that her feet could not give at speed. In January 2025 CE, India's men and women both won the first Kho Kho World Cup, held in Delhi. A footballer's studs dig into grass and give extra sideways grip.",
+      "examples": [
+        "A kho-kho chaser swings round the pole to turn at speed.",
+        "A footballer slows and plants a foot before cutting past a defender.",
+        "A hockey player on artificial turf wears shoes with small studs for grip.",
+        "A cycle slips sideways on a wet bend at speed."
+      ],
+      "perspectives": [],
+      "one_view": "The turning rule follows from friction and is measured on tracks and on fields. The way kho-kho uses the pole is part of its rules.",
+      "art": "A runner on a curved path with a sideways arrow from the ground, and a kho-kho chaser swinging round a pole in the middle of a lane.",
+      "context": "This card shows that grip is also needed to turn, and gives the number for the tightest bend."
+    },
+    {
+      "concept": "Players tune grip up and down: studs, bare feet and mats add grip, and carrom powder removes it",
+      "status": "defined",
+      "definition": "The grip between two surfaces depends on the surfaces and how hard they press together. Sports choose the surfaces to give the grip they need.",
+      "description": "A sprinter wants a lot of grip, so she wears spikes. A footballer wears studs for grass. A kabaddi player and a kho-kho player often play barefoot on a mat or earth, where bare feet grip well and she feels the ground. A yoga mat adds grip so that a hand or a foot does not slide during a pose. A carrom player wants almost none. A fine powder on the board lets the coins and striker slide far. A hockey player dragging the ball in a drag-flick keeps the ball against the stick for a longer time, to give it more speed. Gurjit Kaur and Rani Rampal have played for India's women's team, and Harmanpreet Singh for the men's. Earlier lessons covered friction's rules.",
+      "examples": [
+        "Chalk on the hands of a gymnast adds grip.",
+        "Powder on a carrom board lets a coin slide.",
+        "A yoga mat stops a hand from sliding in a downward dog.",
+        "Rubber studs on a football boot bite into wet grass."
+      ],
+      "perspectives": [],
+      "one_view": "That sports tune grip to their needs is agreed, and the friction rule behind it is the same in every sport.",
+      "art": "A row of surfaces and players: spiked shoes on a track, bare feet on a kabaddi mat, a yoga mat and a powdered carrom board, with a grip bar for each.",
+      "context": "This card shows that the same friction is wanted high in one sport and low in another."
+    },
+    {
+      "concept": "Modern running shoes add spring as well as grip, and whether they are fair is debated",
+      "status": "debated",
+      "definition": "Since 2016 CE, thick foam soles with a stiff plate inside have been shown to save runners some effort. Athletics rules now limit how thick a road shoe can be.",
+      "description": "Grip is one job of a running shoe. Springiness is another. A shoe with thick, springy foam and a carbon plate returns part of the energy of each step. In 2018 CE, a team led by Wouter Hoogkamer found that one such shoe saved runners about 4 percent of the effort needed to run at a steady pace. World Athletics, the sport's ruling body, now limits the sole of road shoes to 40 millimetres. Some people say the shoes are a fair use of better materials. Others say they change the contest. Some researchers, such as Daniel Lieberman, have asked whether going barefoot, as many Indian kabaddi and kho-kho players do, changes how the foot lands and the stress on the body, though the evidence is mixed.",
+      "examples": [
+        "A road racer on a thick-soled shoe feels the foam spring back.",
+        "A child running barefoot on a smooth ground lands on the front of the foot.",
+        "A hurdler in spikes on a track has less spring and more grip.",
+        "A marathon runner in India wears shoes chosen for the road."
+      ],
+      "perspectives": [
+        {
+          "who": "Shoe makers and many runners",
+          "explanation": "New materials are part of sport's history, like better poles in the pole vault. Shoes that return energy let everyone run faster, and everyone can buy them."
+        },
+        {
+          "who": "Some athletes and coaches who want a limit",
+          "explanation": "If a shoe does part of the work, the result partly measures the shoe. Costly shoes also make the contest less equal for runners who cannot buy them."
+        },
+        {
+          "who": "Daniel Lieberman, Harvard, 2010",
+          "explanation": "People who run barefoot land on the ball of the foot and meet a smaller sudden force at each step. Whether this protects against injury is not settled."
+        }
+      ],
+      "art": "A thick-soled road shoe cut open to show foam and a plate, beside a bare foot and a spiked track shoe.",
+      "context": "This card shows grip is only one job of a shoe, and says the fairness question is still open."
+    },
+    {
+      "concept": "A kite stays up because three forces balance, and the string's angle and pull can be worked out",
+      "status": "defined",
+      "definition": "A flying kite is pulled by the wind's lift, the wind's push along the ground, its own weight and the string. When the kite is steady, these forces cancel.",
+      "description": "Suppose the wind lifts the kite with a force of 2 newtons and pushes it along with a force of 1.5 newtons. The kite weighs 0.5 newtons. For the kite to stay still, the string must pull back along the ground with 1.5 newtons, and pull down with 1.5 newtons, since 2 minus 0.5 is 1.5. The string is then at 45 degrees. Its pull is about 2.1 newtons, which is about the weight of a large mug. A stronger wind pulls harder, and a flier feels it in the hand. Kite flying is a joy in Gujarat at Uttarayan on Makar Sankranti, and in Delhi on 15 August. Use only plain cotton thread. Never use glass-coated or nylon manja, which cuts birds and people. Fly away from roads, power lines and roof edges.",
+      "examples": [
+        "A kite with a long tail flies steadily because the tail adds drag at the back.",
+        "A flier feels the string pull harder when a gust arrives.",
+        "A kite in no wind falls, because the wind's lift is gone.",
+        "A kite on a short string stays at a steeper angle than a kite on a long one."
+      ],
+      "perspectives": [],
+      "one_view": "The balance of forces on a kite follows from the same rules as other balanced forces, and the example uses made-up round numbers. In 2017 CE, the National Green Tribunal in India banned synthetic nylon manja because of the harm it does.",
+      "art": "A kite with arrows for lift, wind push, weight and string, and a child at the end of a plain thread, with a bird flying clear.",
+      "context": "This card shows balanced forces in a game that many Indian families play, and says how to play it safely."
+    },
+    {
+      "concept": "Steadiness comes from a low, wide stance in kabaddi and from small, constant corrections in yoga",
+      "status": "defined",
+      "definition": "A body is steady when its balance point sits above its base. A low, wide stance makes the base large and the balance point low. In a one-foot pose, the body makes tiny corrections all the time.",
+      "description": "A kabaddi defender bends her knees and spreads her feet wide when a raider charges. The base is large and the balance point is low, so it takes a big push to tip her over. A yoga pose on one foot has a small base. The balance point is above that one foot, and it drifts. The body adjusts all the time, using the eyes, the ear's balance organs and the sensors in the foot. The Yoga Sutra of Patanjali says that a pose should be sthira and sukha, steady and at ease. A pose that is held by clenching is not at ease. As the lesson on balanced forces showed, a still body is full of forces that balance.",
+      "examples": [
+        "A kabaddi chain of defenders stands low and wide before a raid.",
+        "A person in tree pose sways a little and corrects, and does not stand rigid.",
+        "A cricket wicketkeeper crouches low and wide.",
+        "A child on a narrow beam holds both arms out to widen the balance."
+      ],
+      "perspectives": [],
+      "one_view": "The base-and-balance-point rule is mechanics, with no competing view. The Yoga Sutra gives a way of living the same idea, not a physics claim.",
+      "art": "A kabaddi defender in a low wide stance beside a person in tree pose, each with a plumb line from the balance point to the base.",
+      "context": "This card links balance to two Indian traditions of movement: a contact sport and yoga."
+    },
+    {
+      "concept": "Different sports reward different bodies, so no one body type is the right one",
+      "status": "defined",
+      "definition": "A body's shape and size change how it moves, and each sport rewards a different mix. No body is best at all of them.",
+      "description": "Long arms give a high speed at the end of a throw. Short, strong levers give force, which suits weightlifting. A small body is relatively strong for its weight, which is why many gymnasts are small. A taller person has a longer stride. Sports give weight classes so that people of similar size compete. Mary Kom, from Manipur, won six world boxing titles in a light weight class and an Olympic bronze in 2012 CE. India's women's kabaddi team won the Asian Games gold in 2010 and 2014 CE. Devendra Jhajharia, from Rajasthan, who throws the javelin with his right arm, won Paralympic gold in 2004 and 2016 CE. Each of them found a way of moving that suited their body.",
+      "examples": [
+        "A tall basketball player and a small jockey are both champions of different sports.",
+        "A long-armed javelin thrower and a short, quick kabaddi raider.",
+        "A para athlete who throws from a seated frame.",
+        "A swimmer, a wrestler and a gymnast, each with a different shape."
+      ],
+      "perspectives": [],
+      "one_view": "That different sports reward different body shapes is measured. Training, coaching and chance also matter, and no one shape guarantees success.",
+      "art": "Five athletes in different sports of different heights and shapes, a boxer, a gymnast, a kabaddi player, a javelin thrower and a seated thrower, side by side.",
+      "context": "This card says plainly that the physics of sport does not point to one right body."
+    },
+    {
+      "concept": "Players found the best methods by trying, and the sums came later, so practice and physics lead each other",
+      "status": "idea",
+      "definition": "Many of the best ways of moving were found by athletes through practice. Physics later explained why they work, and sometimes then suggested new ones.",
+      "description": "In 1968 CE, Dick Fosbury won the Olympic high jump in Mexico City by going over the bar backwards and head first, curving his back. Coaches had said it was wrong. It worked because his balance point could pass under the bar while his body went over it. The sums came afterwards. Kalaripayattu in Kerala and the akharas of north India passed on ways of moving from teacher to student for many generations, and each tradition holds knowledge about the body that has been tested by use. Physics can now check them, and sometimes explain them. A coach who knows the sums can also suggest a change that a player would not have tried.",
+      "examples": [
+        "Fosbury's flop was found by trying, and explained later.",
+        "A village wrestler learns a grip from an elder and a physicist later measures why it works.",
+        "A bowler is told by a coach to change the seam angle after a sum shows what it does.",
+        "A weaver learns a pattern by hand and a mathematician later describes it."
+      ],
+      "perspectives": [
+        {
+          "who": "Coaches and teachers in traditions such as kalaripayattu",
+          "explanation": "Movement is learned by doing it again and again under a teacher. The knowledge lives in the body, and words and sums come second."
+        },
+        {
+          "who": "Sports scientists who measure and model movement",
+          "explanation": "Measuring and calculating can find mistakes a coach cannot see and suggest new ideas, and they can protect athletes from injury."
+        },
+        {
+          "who": "Patanjali, Yoga Sutra 2.46",
+          "explanation": "A pose should be steady and at ease. This is a test the practitioner can feel for herself, and it also describes what a balance calculation shows."
+        }
+      ],
+      "art": "A coach and a physicist standing on either side of an athlete mid-jump, one holding a stopwatch and one a notebook with a curve.",
+      "context": "This card ends the lesson by asking which comes first, the doing or the sum, and says that each helps the other."
+    }
+  ],
+  "agreed": [
+    {
+      "text": "A thrown ball with no air to slow it follows a smooth curve of a particular shape, called a parabola.",
+      "evidence": "Galileo reported in his Two New Sciences of 1638 CE that a ball rolled off a table follows a parabola, and his notebooks from about 1608 CE show he had measured it by rolling an ink-dipped ball down a ramp and off a table."
+    },
+    {
+      "text": "A javelin's flight depends on air as well as gravity, and in 1986 CE the rules changed the javelin because throws were getting dangerously long.",
+      "evidence": "In 1984 CE, Uwe Hohn of East Germany threw 104.80 metres. In 1986 CE, the men's javelin was redesigned with its balance point moved forward, so that it tips down sooner and lands shorter. The world record since then has been 98.48 metres, set by Jan Zelezny in 1996 CE."
+    }
+  ],
+  "challenging": [
+    {
+      "claim": "A bowler's arm may bend by no more than 15 degrees when she delivers the ball, and this limit is fair.",
+      "who": "The International Cricket Council, from 2005 CE, after studies by researchers in Australia that included the testing of Muttiah Muralitharan",
+      "for": "Studies showed that most bowlers' arms straighten a little during delivery, so a small amount of bend cannot be avoided. A fixed limit is a clear rule that can be checked.",
+      "against": "Some people say the number is arbitrary, and that a bend of a bit more or less would hardly change the spin. Others say the rule does not fit every kind of bowling arm.",
+      "status": "debated",
+      "context": "This is a rule built from physics and measured on bodies, and the debate is about fairness as much as science."
+    },
+    {
+      "claim": "Running barefoot, or in very thin shoes, lowers the sudden force on the body and so reduces injuries.",
+      "who": "Daniel Lieberman and colleagues at Harvard, in a paper in Nature in 2010 CE",
+      "for": "People who grew up running barefoot land on the front of the foot and meet a smaller sudden force at each step than people in thick-soled shoes who land on the heel.",
+      "against": "Studies that follow runners over months have not clearly shown fewer injuries, and a runner who changes suddenly may hurt the calf or the foot.",
+      "status": "debated",
+      "context": "This claim bears on kabaddi and kho-kho, which are often played barefoot, and the evidence is mixed."
+    }
+  ],
+  "big_questions": [
+    {
+      "q": "The sums say 30 and 60 degrees go equally far. In real throws they do not. What is the sum leaving out, and is the sum then wrong?",
+      "kind": "deep",
+      "hint": "Think about the thrower's arm, the air and the height of the hand, and ask what question the sum was written to answer."
+    },
+    {
+      "q": "Is the best angle a property of the ball, the thrower, the air or all three together?",
+      "kind": "deep",
+      "hint": "Imagine the same ball thrown by two different people, and the same person throwing two different balls."
+    },
+    {
+      "q": "Swing, drift and turn all bend a cricket ball's path. If you took away the air, which of the three would be left?",
+      "kind": "deep",
+      "hint": "Ask which of the three needs the air to act on the ball and which needs only the pitch."
+    },
+    {
+      "q": "A sprinter's start is a push on the ground. When she speeds up, does the Earth move backward, and why can nobody see it?",
+      "kind": "deep",
+      "hint": "Use what you know about equal and opposite pushes, and compare the mass of the Earth with the mass of a runner."
+    },
+    {
+      "q": "A shoe wants grip and a carrom board wants none. How can the same thing be a friend in one game and an enemy in another?",
+      "kind": "big",
+      "hint": "List what each game is trying to do with the object that moves."
+    },
+    {
+      "q": "Springy shoes let runners go faster. Where should the line be between a better shoe and an unfair advantage?",
+      "kind": "big",
+      "hint": "Think of other changes in sport, such as better bats, poles and swimsuits, and ask who can use them."
+    },
+    {
+      "q": "Practice found the Fosbury flop before the sums explained it. Which should come first, the doing or the explaining?",
+      "kind": "big",
+      "hint": "Think of a time you learned to ride a cycle, and what explaining would have added."
+    },
+    {
+      "q": "No body is best at every sport. What would a sport look like if it were fair to every kind of body?",
+      "kind": "big",
+      "hint": "Think of weight classes, para sports and games where size does not matter, and ask what each one changes."
+    },
+    {
+      "q": "When a game puts others at risk, like kite thread that cuts a bird or a person, who should decide its rules?",
+      "kind": "big",
+      "hint": "Separate those who play from those who might be hurt without playing, and ask whose voice should count."
+    }
+  ],
+  "story": {
+    "title": "The Best Angle on Marina Beach",
+    "mins": 9,
+    "read_aloud": true,
+    "note": "A made-up story set on Marina Beach in Chennai, Tamil Nadu. Kamala aunty, Karan and Jaya are imagined. What is real: the sums give 45 degrees for a ball with no air, real throwers release lower, and people throw from many body positions, including seated frames in para sports. The numbers in the story are made up to show the idea.",
+    "text": [
+      "On the sand at Marina Beach, just before sunset, Karan was holding his maths book open on his knee. He was nine, and he was sure of something. 'The best angle to throw is 45 degrees. It says so here.'",
+      "Kamala aunty was selling roasted corn from a cart near the steps. Long ago she had thrown the javelin for Tamil Nadu, and children from the lane still came to her with questions. She wiped her hands. 'A book is a good friend,' she said. 'Show me.'",
+      "Jaya, who was also nine, rolled her wheelchair up beside them. She had a paper ball in each hand. 'I will throw too.'",
+      "They made three balls from crumpled newspaper. Kamala aunty drew a line in the sand with her toe and stood to one side. 'Nobody throws towards the cart. Nobody throws towards the steps. Throw out to sea, and I will mark where it lands.'",
+      "Karan went first. He held his arm at what he thought was 45 degrees, and threw. The ball went up in a fat arch and came down on the sand. Kamala aunty scratched a mark. 'Six metres.'",
+      "He tried a flat throw, about 30 degrees. It went straight and fast. 'Seven metres.' Then a high one, 60 degrees. It rose very high and came down close. 'Five.'",
+      "'So 30 beat 45,' said Karan, frowning. 'Is the book wrong?'",
+      "'The book answers a smaller question,' said Kamala aunty. 'It asks: if the ball has no air to fight, and your arm throws just as hard at any angle, which angle goes farthest? The answer is 45. But your arm is not a machine. It is much easier to throw hard at 30 than at 60. And you let go of the ball above the sand, not on it.'",
+      "'Jaya,' she said, 'show him.'",
+      "Jaya sat back in her chair and threw. Her arm went forward and the ball went out in a low, quick arc. 'Eight metres,' said Kamala aunty. Jaya tried higher, and the ball dropped sooner. 'Six. So for you, flatter is better.'",
+      "'Why is hers farther than mine?' asked Karan. 'Because she throws from a seated position, with a strong shoulder and a flat push. Everyone has a different best angle. I found mine by throwing the javelin a thousand times. The book gave me the reason many years later. It did not give me the throw.'",
+      "'Then the sum is useless,' said Karan. 'No,' said Kamala aunty. 'Look at your three throws. The high one and the flat one both fell short. A high throw stays in the air a long time but goes slowly forward. A flat throw goes quickly forward but lands soon. The best throw balances the two. The book told you that. The sand told you where your balance was.'",
+      "A kite drifted over the beach, on a plain cotton string held by a girl in a red frock. Kamala aunty watched it. 'Plain thread only,' she said, to nobody. 'Anything that cuts is no game.'",
+      "Karan picked up the third paper ball. He threw it at 35 degrees. 'Seven and a half,' said Kamala aunty. Karan looked at the mark and then at his maths book. 'Both,' he said slowly. 'You need the sum and the sand.'",
+      "'Both,' said Kamala aunty, and gave each of them a hot cob of corn."
+    ],
+    "epiphany": "The best throw is the balance of two things that pull in opposite directions, the time in the air and the speed along the ground. The balance point belongs to the thrower, the ball and the air all together, so each person has to find their own.",
+    "ask": [
+      "Karan trusted the book and Kamala aunty trusted the sand. What did each of them see, and what did each leave out?",
+      "Why was Jaya's best angle different from Karan's, and what would you have to measure to find out?",
+      "Kamala aunty said anything that cuts is no game. What does she mean, and do you agree?"
+    ],
+    "art": [
+      "A boy with an open book on his knee and a girl in a wheelchair, each holding a paper ball on a sandy beach at sunset.",
+      "An older woman making chalk-like marks in the sand where paper balls landed, with corn roasting on a cart behind her.",
+      "A kite on a plain string over the sea with a girl in a red frock holding the reel."
+    ]
+  },
+  "how_we_found_out": {
+    "story": "Aristotle, in the 300s BCE, taught that a thrown object travels in a straight line until its push runs out, and then falls straight down. It looked right, because a thrown stone seems to hang and then drop. In the 1500s CE, the cannon-maker's mathematician Niccolo Tartaglia drew the path as a straight line, a curve and a straight drop, and told gunners that 45 degrees gave the greatest range. In 1638 CE, Galileo Galilei argued in Two New Sciences that the two movements, forward and downward, do not disturb each other, and so a thrown object follows one smooth curve. He tested it by rolling balls off a table and measuring where they landed. Later, with air in the picture, gunners and sports scientists found that real paths are shorter and steeper at the end than Galileo's curve. For sport, the best angle is found for each thrower by measuring, and the sum gives the reason. Women scientists have measured athletes' bodies and shoes in more recent decades.",
+    "who": "Aristotle, Niccolo Tartaglia, Galileo Galilei, and later sports scientists",
+    "when": "300s BCE to 1638 CE, and the research of recent decades",
+    "wrong_idea": "A thrown object travels straight until its push runs out and then drops straight down. It was believable because a thrown stone seems to hang before falling, and it was shown wrong when Galileo measured the smooth curve."
+  },
+  "roots": {
+    "context": "You have thrown balls, watched a ball bend and felt grip under your feet. Now we ask what these tell us about ourselves and the world.",
+    "deep_truth": {
+      "truth": "In the Throw Test, a very high throw hung in the air a long time but went little sideways. A very flat throw went fast sideways but landed soon. The longest throws were between the two. The best throw was a balance of two opposite things, and not the most of either.",
+      "habit": "We say 'the best throw' as if more height or more speed were always better. The test shows that pushing one thing to its limit shortens the throw.",
+      "evidence": "The throws at the middle angle went farther than the throws at the highest and the lowest angle. The 30 and 60 degree pair from the sums land in the same place, on either side of the best."
+    },
+    "three": {
+      "who_am_i": "You are a thrower, a runner and a balancer. Your body finds a balance of opposite pulls every time you stand or throw. Your best way of doing something is something you find, and it is yours.",
+      "what_is_life": "Every living being keeps a balance of opposites: take in and give out, move and rest, grip and let go. Life stays alive by finding a balance, not by pushing one thing to its limit.",
+      "what_is_this_world": "A thrown ball, a kite on a string and a runner on a track all show opposite pulls in balance. The world holds together by balance of many kinds, more than by one force winning."
+    },
+    "thread": "The best throw, the steady pose and the kite on its string all come from two opposite things that settle at a balance. The balance was not chosen by any one of them. It came from how they meet. Old teachers pointed to the same thing in how to live, and called it a middle way. Consciousness is the ground from which every pull and every balance arises, and the balance is that ground meeting itself. Many scientists do not take this last step, and their view is given below.",
+    "teachings": [
+      {
+        "source": "The Buddha's first sermon, the Dhammacakkappavattana Sutta",
+        "teaching": "The Buddha taught a middle way, which avoids the two extremes of chasing pleasure and of harsh self-denial.",
+        "link": "The best throw avoids both the highest and the flattest angle. The lesson's test finds a middle by trying, and the sutta says to find a middle in a life."
+      },
+      {
+        "source": "Bhagavad Gita 6.16 and 6.17",
+        "teaching": "Yoga is not for one who eats too much or too little, nor for one who sleeps too much or too little. It is for one whose eating, rest, work and effort are measured.",
+        "link": "A runner who tries too hard slips, and a runner who tries too little is slow. The verses name the same trade-off for a whole life."
+      },
+      {
+        "source": "Yoga Sutra of Patanjali 2.46",
+        "teaching": "A posture should be sthira and sukha, steady and at ease.",
+        "link": "A body on one foot makes tiny corrections between too stiff and too loose. The sutra describes what the balance feels like from inside."
+      }
+    ],
+    "science": [
+      {
+        "text": "A ball with no air thrown at a given speed goes farthest at 45 degrees, and two angles that add to 90 degrees go equally far. This is settled mechanics.",
+        "status": "settled"
+      },
+      {
+        "text": "Why cloud and humidity might affect the swing of a cricket ball, and whether they do, is not settled.",
+        "status": "debated"
+      }
+    ],
+    "other_view": {
+      "who": "The Olympic motto 'Faster, Higher, Stronger', adopted in 1894 CE, and many athletes who follow it",
+      "view": "Sport is about pushing a limit as far as it goes. A balance may describe a single throw, but athletes train to go past what looks like the middle, and records fall when someone does."
+    },
+    "practice": {
+      "title": "Steady and at Ease",
+      "mins": 3,
+      "say": "Sit up tall on a chair or on the floor. Notice where your body is stiff and where it is slack. Make the stiff part a little softer and the slack part a little firmer, until you are steady and at ease. Take three slow breaths in this middle. Notice how it feels to be neither too tight nor too loose.",
+      "kid": "Sit up tall. Find a place that is too stiff and soften it. Find a place that is too loose and firm it up a little. Breathe three times."
+    },
+    "ask": [
+      "In what part of your own day do you push one thing as far as it goes, and what happens?",
+      "Is the middle always the best place, or is it only the best place for a throw?",
+      "Who decides the balance in a team game, the rules, the players or the ball?"
+    ],
+    "art": "A ball in flight with a high path and a low path drawn faintly, and a bright middle path between them, over a runner and a kite."
+  },
+  "open_questions": [
+    {
+      "q": "Does cloud or humidity change how much a cricket ball swings?",
+      "why_open": "Many bowlers say it does, and wind-tunnel results are unclear. The state of the ball, the speed and the bowler's action all change on the same days, so it is hard to separate the causes."
+    },
+    {
+      "q": "How much do modern running shoes help, and for whom?",
+      "why_open": "Studies found a saving of about 4 percent for one shoe in one group of runners. Different bodies, paces and shoes give different results, and not enough has been tested across many kinds of runner."
+    },
+    {
+      "q": "What is the best way to learn a movement: by words and sums, or by doing it many times?",
+      "why_open": "Coaches, teachers in traditional arts and sports scientists give different answers, and studies of learning find that both can help. Nobody has shown which mix is best for a given person."
+    },
+    {
+      "q": "Is there a limit to how far a human can throw or how fast a human can run?",
+      "why_open": "Records keep improving, with better training and equipment, and nobody knows whether the body has a fixed limit. Estimates from muscle and bone strength give numbers that have often been passed."
+    }
+  ],
+  "sources": {
+    "founder": [
+      "The DeepKids philosophy and writing rules, applied throughout",
+      "The existing lesson sci.motion.physics-of-sport.L3 was used as the boundary, to avoid repeating its cards"
+    ],
+    "science": [
+      "Galileo Galilei, Discourses and Mathematical Demonstrations Concerning Two New Sciences, 1638, Fourth Day",
+      "Niccolo Tartaglia, Nova Scientia, 1537",
+      "Rabindra Mehta, 'Cricket ball aerodynamics: myth versus science', 2005",
+      "Wouter Hoogkamer et al., 'A comparison of the energetic cost of running in marathon racing shoes', Sports Medicine, 2018",
+      "Daniel Lieberman et al., 'Foot strike patterns and collision forces in habitually barefoot versus shod runners', Nature, 2010",
+      "World Athletics rules on shoes, 2020 onward",
+      "Records and rule history of the javelin, including the 1986 redesign and the records of Uwe Hohn and Jan Zelezny",
+      "The International Cricket Council rule on bowling arm extension, 2005",
+      "Patanjali, Yoga Sutra 2.46, Bhagavad Gita 6.16 to 6.17, and the Dhammacakkappavattana Sutta"
+    ]
+  },
+  "playtest": {
+    "note": "Only the deep fields are written here. The Throw Test is described on paper and has not been tried, so results are hedged. Throw only a soft paper ball, in one direction, with nobody in front of the thrower and nobody throwing at people or animals. No unsafe jumping is described or asked for. Kites use plain thread only, never manja, and are flown away from roads, power lines and roof edges. In an emergency call 112. Many names, records and dates are written from memory and are listed for checking.",
+    "main_investigation": "The Throw Test: which angle goes farthest? Crumple a sheet of newspaper into a ball about the size of a tennis ball and tape it. Use a long corridor, a terrace or a park, with a clear line of about 10 metres and nobody in front. Mark a throwing line with tape. A helper holds a card with three angle lines drawn at 30, 45 and 60 degrees with a protractor, standing to the side of the thrower and never in front. The thrower throws five balls at each angle, as hard as feels comfortable and about the same effort each time, aiming along the angle line. Mark each landing with chalk or tape, measure from the throwing line, and write the five distances in a table. Find the middle value for each angle. The middle angle should usually go farthest, and the 60 degree throws should land shorter than the 30 degree throws, unlike the sums. Write down why you think this happens. If there is no room, squeeze a bottle gently from a balcony or a bathroom and mark where the water stream lands at the three angles. Works in a city flat or building, in any season.",
+    "verify": [
+      "The projectile numbers: 20 metres per second at 45 degrees gives forward and upward speeds of about 14.1, a flight time of about 2.9 seconds and a range of about 41 metres. At 30 and 60 degrees the range is about 35 metres, and at 15 and 75 degrees about 20 metres, recomputed by program.",
+      "The best angle of about 42 degrees for a 12 metre per second throw released from 2 metres, recomputed by program (about 41.5 degrees).",
+      "The long jump sum: 10 metres per second at 20 degrees gives about 6.6 metres, recomputed by program.",
+      "The grip numbers: 0.9 times 9.8 is about 8.8, 0.5 times 9.8 is about 4.9, and 4 divided by 9.8 is about 0.41, recomputed by program.",
+      "The turning radius: 6 metres per second with grip 0.8 gives about 4.6 metres, and 3 metres per second gives about 1.15 metres, recomputed by program.",
+      "The kite numbers: lift 2, push 1.5, weight 0.5 newtons gives a string pull of about 2.1 newtons at 45 degrees, recomputed by program.",
+      "Typical release angles: javelin about 30 to 40 degrees, shot put about 35 to 40 degrees and long jump about 18 to 22 degrees.",
+      "Annu Rani's Asian Games javelin gold in 2022 CE and her throw of about 63 metres, and Neeraj Chopra's throws beyond 89 metres.",
+      "Satwiksairaj Rankireddy's smash of about 565 kilometres per hour in 2023 CE and that he is from Andhra Pradesh.",
+      "P. V. Sindhu's and Saina Nehwal's Olympic medals.",
+      "Anju Bobby George's bronze with 6.70 metres in Paris in 2003 CE, and M. Sreeshankar's silver with 8.08 metres in 2022 CE.",
+      "Names of gilli-danda in Kannada and Malayalam, and tip-cat in England.",
+      "The weight range of a cricket ball (about 156 to 163 grams), the pitch length of 22 yards, and the time of about half a second at 140 kilometres per hour.",
+      "The conditions for conventional swing below about 130 kilometres per hour, and what the laws allow in polishing and not scratching.",
+      "Rabindra Mehta's 2005 paper and his work for NASA, and the credit to Sarfraz Nawaz for early reverse swing in the 1970s.",
+      "Jhulan Goswami from West Bengal with more than 250 one-day wickets.",
+      "Spin rates of about 25 to 30 turns each second, and the careers of Bishan Singh Bedi, Erapalli Prasanna, B. S. Chandrasekhar (including his arm weakened by polio), Poonam Yadav, Rajeshwari Gayakwad and Deepti Sharma.",
+      "That the carrom ball is named after the carrom flick.",
+      "P. T. Usha's fourth place in the 400 metres hurdles at the 1984 Games by one hundredth of a second, and Dutee Chand as a national record holder.",
+      "The kho-kho rule about turning only by the pole, and India's wins in the first Kho Kho World Cup in January 2025 CE.",
+      "Gurjit Kaur, Rani Rampal and Harmanpreet Singh as players of Indian hockey, and the drag-flick description.",
+      "Hoogkamer's 2018 result of about 4 percent, the World Athletics limit of 40 millimetres for road shoes, and Lieberman's 2010 paper.",
+      "Uttarayan and Makar Sankranti kite flying in Gujarat, kite flying in Delhi on 15 August, and the 2017 National Green Tribunal ban on synthetic manja.",
+      "Mary Kom's six world titles and Olympic bronze in 2012 CE, India's women's kabaddi golds in 2010 and 2014 CE, and Devendra Jhajharia's Paralympic golds in 2004 and 2016 CE.",
+      "Dick Fosbury's flop at the 1968 Games, the 1986 javelin redesign, Uwe Hohn's 104.80 metres in 1984, and Jan Zelezny's 98.48 metres in 1996.",
+      "The ICC 15 degree rule from 2005 and the testing of Muttiah Muralitharan.",
+      "Tartaglia's claim about 45 degrees in the 1500s, and Galileo's ink-dipped ball notes of about 1608 CE.",
+      "Verses: Yoga Sutra 2.46, Bhagavad Gita 6.16 to 6.17 and the Buddha's first sermon, and the date 1894 for the Olympic motto."
+    ],
+    "flashcard_words": [
+      "projectile",
+      "range",
+      "release angle",
+      "air resistance",
+      "balance point",
+      "swing",
+      "drift",
+      "turn",
+      "seam",
+      "spin",
+      "grip number",
+      "friction",
+      "spikes",
+      "kite lift",
+      "stance",
+      "parabola"
+    ]
+  }
+}

@@ -1,0 +1,644 @@
+{
+ "id": "sci.states.phase-maps.L5",
+ "title": "Phase maps: when water is ice, water or steam, and why the answer depends on both heat and pressure",
+ "level": 5,
+ "summary": {
+  "text": "In Chennai, water boils at 100 degrees Celsius. In Leh it boils at about 88, and on the top of Mount Everest at about 70. Why does one liquid have so many boiling points? In this lesson you draw a map of water with temperature across and pressure up, pull on a syringe of cold water to see what happens when the pressure falls, and find the one spot where ice, water and vapour sit together. You also see why ice can vanish without melting, and why a liquid can turn to gas without ever boiling.",
+  "art": "A hand-drawn map with temperature along the bottom and pressure up the side, three coloured regions for ice, water and vapour, and a dot where the three meet."
+ },
+ "intro": {
+  "hook": "A pan of water boils at 100 degrees Celsius in Chennai. In Leh, the same pan of water boils at about 88. Is the water in Leh still boiling, if it is not as hot?",
+  "text": "Yes, it is boiling. Boiling is not one fixed temperature. It happens when the water's own push becomes as strong as the push of the air on it. In Leh the air pushes less, so the water gets there at a lower temperature. Water has a different boiling point for every pressure. In this lesson you draw them all on one map. Then you use the map to find out when water is ice, liquid or vapour, and where all three can be found at once.",
+  "art": "Two pans on two stoves, one labelled Chennai with a thermometer at 100 and one labelled Leh with a thermometer at 88, both with bubbles."
+ },
+ "outcomes": [
+  "I can read a map with temperature across and pressure up, and say whether water is ice, liquid or vapour at a spot on it.",
+  "I can explain boiling as a contest between the water's own push and the push of everything around it.",
+  "I can explain why water boils at a lower temperature on a mountain and at a higher temperature under pressure.",
+  "I can say what the triple point is, and where it lies for water.",
+  "I can explain why ice can turn straight into vapour, and why dry ice never melts at everyday pressure.",
+  "I can say why water's melting line leans the opposite way to the melting lines of most substances.",
+  "I can say what a critical point is, and why a liquid can reach gas without boiling.",
+  "I can name two uses of the map, such as sterilising with steam under pressure and freeze-drying."
+ ],
+ "explanations": [
+  {
+   "concept": "A fact such as 'water boils at 100 degrees' is one spot on a map with two directions: temperature and pressure",
+   "status": "defined",
+   "definition": "A phase map shows, for every pair of temperature and pressure, which state a pure substance prefers: solid, liquid or gas. Phase is another word for state.",
+   "description": "Is water a liquid? One number cannot answer that. At 25 degrees Celsius in a room, water is a liquid. At 25 degrees in a space with almost no air, it boils away. At minus 5 degrees under the open sky, it is ice. So the state depends on two numbers, the temperature and the pressure. Draw the temperature along a page and the pressure up the page. Every spot on the page is one pair of numbers, and each spot gets one answer: solid, liquid or gas. That page is a phase map. 'Water boils at 100 degrees' is one single spot on it, where the pressure is that of the air at sea level.",
+   "examples": [
+    "A cup of tea cooling in Madurai moves along the map from right to left as it loses heat, while the pressure of the air stays the same.",
+    "The lesson on the properties of water gave the 0 and 100 marks of the Celsius scale. This lesson shows that both marks hold only at the pressure of sea-level air.",
+    "A map like this can be drawn for any pure substance, such as carbon dioxide, iodine or iron."
+   ],
+   "perspectives": [],
+   "one_view": "The idea of a phase map is agreed and the maps are measured. The cards that follow take the map apart one piece at a time.",
+   "art": "A blank square with temperature written along the bottom and pressure up the side, and a single red dot labelled water boils at 100 degrees at sea level.",
+   "context": "This card introduces the map, so that every later card can say where on it something happens."
+  },
+  {
+   "concept": "The map has three regions, and the lines between them are where two states sit side by side",
+   "status": "defined",
+   "definition": "On the map for water, the cold high-pressure part is ice, the hot low-pressure part is vapour and the middle is liquid. On a line between two regions, both states exist together in balance.",
+   "description": "Vapour is the gas form of water, and we cannot see it. The white cloud over a kettle is not vapour but tiny drops of liquid. On the map, a line separates each pair of regions. The melting line separates ice from liquid. The boiling line separates liquid from vapour. A third line separates ice from vapour at low pressure. At 101 kilopascals, the push of air at sea level, the melting line is crossed at 0 degrees Celsius and the boiling line at 100. On a line, the two states neither win nor lose. They sit together for as long as you hold the temperature and pressure steady. All three lines meet at one spot, called the triple point.",
+   "examples": [
+    "A glass of iced water stays near 0 degrees while ice remains in it. It is sitting on the melting line.",
+    "The cold glass of a drink in Chennai grows drops on the outside, because the vapour in the air meets a cold surface.",
+    "A line is the place where a change of state can happen with the temperature standing still, as in the lesson on melting and solidifying."
+   ],
+   "perspectives": [],
+   "one_view": "The regions and lines of water's map are measured and agreed to many decimal places.",
+   "art": "The map with three tinted regions labelled ice, liquid and vapour, three lines labelled melting, boiling and ice to vapour, and a dot where they meet.",
+   "context": "This card names the parts of the map, so that the later cards can say which line or region they are about."
+  },
+  {
+   "concept": "Boiling is a contest: it happens when the water's own push becomes as strong as the push of everything around it",
+   "status": "defined",
+   "definition": "The vapour pressure of a liquid is the push of its own vapour when the liquid and its vapour sit together in balance. A liquid boils when its vapour pressure equals the pressure around it.",
+   "description": "Every liquid sends particles into the air above it, and those particles push like any gas. Warmer water sends more, so its vapour pressure rises quickly. At 20 degrees it is about 2.3 kilopascals. At 40 it is about 7.4, at 60 about 20, at 80 about 47 and at 100 about 101. A bubble of vapour can form and grow inside water only when the vapour's push can match the push on the bubble from outside. At sea level the outside push is about 101 kilopascals, so this first happens at 100 degrees. The boiling line on the map is this list of numbers drawn as a curve.",
+   "examples": [
+    "From 80 to 100 degrees, the water's own push more than doubles, from about 47 to about 101 kilopascals. The curve climbs faster as it goes.",
+    "The small bubbles on the side of a pan long before it boils are mostly air that was dissolved in the water. Real boiling bubbles are full of vapour and grow as they rise.",
+    "A puddle dries at 30 degrees, where the water's own push is only about 4.2 kilopascals. Drying needs no match with the air, and the lesson on evaporation shows how boiling and drying differ."
+   ],
+   "perspectives": [],
+   "one_view": "Vapour pressure is measured, tabulated and agreed. The careful tables made by Henri Victor Regnault in France in the 1840s were the base for later ones.",
+   "art": "A curve of vapour pressure against temperature with five dots at 20, 40, 60, 80 and 100 degrees, and a horizontal dotted line at 101 kilopascals touching the last dot.",
+   "context": "This card explains what the boiling line is, as a contest of two pushes, and gives the numbers that draw it."
+  },
+  {
+   "concept": "Move down the map and boiling comes sooner: water boils about 1 degree lower for every 300 metres of climb",
+   "status": "defined",
+   "definition": "The higher the place, the less air above it and the lower the air's push. So the water's own push needs a lower temperature to match it, and the boiling point falls.",
+   "description": "Climb a hill and the air above you is less, so the air pushes on the pan less. The water needs less push to boil, which it reaches at a lower temperature. Bengaluru, about 920 metres up, has a boiling point of about 97 degrees. Ooty, about 2,240 metres up, has about 93. Leh, about 3,500 metres up, has about 88. The top of Everest, about 8,849 metres up, has about 70. Food cooks in water at the temperature of the water, so dal takes longer in Leh than in Chennai. That is why many homes in Leh use a pressure cooker, as the lesson on the properties of water explains.",
+   "examples": [
+    "Tea made with water boiling at 70 degrees on Everest is pale and weak, because tea needs hotter water to give up its taste.",
+    "A thermometer in boiling water reads about 88 in Leh. The 100 mark on a Celsius thermometer is true only at the pressure of sea level.",
+    "A pot boiling in Chennai is at 100 degrees. In Leh, the pot boils at 88, and the water is 12 degrees cooler while it bubbles just as hard."
+   ],
+   "perspectives": [
+    {
+     "who": "Nain Singh Rawat, from the Johar valley of Uttarakhand, who surveyed Tibet for the Survey of India in the 1860s",
+     "explanation": "Nain Singh and the other surveyors known as pundits walked across Tibet in disguise, counting their steps on a string of beads. They carried a thermometer made to read the boiling point of water, and worked out the height of places such as Lhasa from it. Their work is a real use of this map, and for a long time they received little credit."
+    },
+    {
+     "who": "Cooks and pressure-cooker makers in hill towns",
+     "explanation": "Cooks in hill towns long ago learnt that beans and dal stay hard in a pot that boils at a low temperature. A sealed pot that raises the pressure lifts the boiling point back up and is their answer."
+    }
+   ],
+   "art": "A line of five mountains with a pot on each: Chennai, Bengaluru, Ooty, Leh and Everest, each labelled with its height and its boiling point.",
+   "context": "This card follows the boiling line down the map, from the seashore to the top of the world."
+  },
+  {
+   "concept": "Two routes lead to the same boiling: heat the water, or lower the pressure, and cold water can boil",
+   "status": "defined",
+   "definition": "On the map, boiling can be reached by moving right, which is heating, or by moving down, which is lowering the pressure. Both end on the boiling line.",
+   "description": "At 30 degrees Celsius, water's own push is about 4.2 kilopascals. So if the push around the water falls below that, the water boils at 30 degrees. Put cold water in a syringe, seal the tip and pull the plunger. Bubbles appear at once. But some of those bubbles are air that was dissolved in the water, and only some may be vapour. A test that makes bubbles cannot tell the two apart. Water that boils in this way is not hot. It cools, because the fastest particles leave as vapour and carry heat away, as in the lesson on evaporation and condensation. In a pumped-down jar, a cup of room-temperature water can bubble and then start to freeze.",
+   "examples": [
+    "Sugar mills in Tamil Nadu and Maharashtra boil cane juice under a partial vacuum at about 60 to 70 degrees, so the sugar does not turn brown or burn.",
+    "Cold water in a syringe, with the tip sealed, gives bubbles when you pull the plunger. Water that has stood open in a glass for a day gives far fewer, because most of its dissolved air has left.",
+    "A laboratory pump can make water at 20 degrees boil until it turns to ice, which is the same trip across the map done in two ways at once."
+   ],
+   "perspectives": [
+    {
+     "who": "Robert Boyle, in England, about 1660, with the air pump built by Robert Hooke",
+     "explanation": "Boyle and Hooke noticed that warm water in a glass vessel would bubble like boiling water when the air was pumped out of the vessel. This was one of the first signs that the boiling point depends on the pressure."
+    }
+   ],
+   "art": "The map with two arrows from the same dot to the boiling line: one pointing right and labelled heat it, and one pointing down and labelled lower the pressure.",
+   "context": "This card shows that heat is only one of two ways to boil water, which is why a map with two directions is needed."
+  },
+  {
+   "concept": "Move up the map and the boiling line goes up with you: under pressure, water stays liquid far above 100 degrees",
+   "status": "defined",
+   "definition": "A higher pressure on a liquid needs a higher vapour pressure to match it, and so a higher temperature. The boiling point rises with pressure.",
+   "description": "At 200 kilopascals, about twice the pressure of sea-level air, water boils at about 120 degrees. At 1,500 kilopascals it boils at about 198 degrees. At 5,000 it boils at about 264, at 10,000 about 311 and at about 22,000 about 374. A steam steriliser in a hospital works at about twice the air's pressure, where water is hotter than 100 degrees, and it kills germs far faster than boiling in the open. In the sea, every 10 metres of depth adds about one atmosphere. On the sea floor, vents release water at about 350 to 400 degrees. The great pressure of the deep keeps this water from boiling as it would in the air.",
+   "examples": [
+    "A pressure cooker in a kitchen in Kochi cooks rice faster because the water in it is hotter than 100 degrees.",
+    "Water in a sealed vessel with no safety valve is dangerous when heated, because there is no limit to how high the pressure climbs. Cookers and boilers have valves that open before the pressure becomes too high.",
+    "The lesson on the properties of water first told how a pressure cooker raises the boiling point. Here the same idea is read straight off the map."
+   ],
+   "perspectives": [],
+   "one_view": "The boiling line up to its end is measured and agreed. Steam tables used by engineers around the world list it point by point.",
+   "art": "The boiling line drawn from 100 degrees at 101 kilopascals up to 374 degrees at 22,000, with a pressure cooker at the 120 degree point and a sea-floor vent near the top.",
+   "context": "This card follows the boiling line up the map, and shows the other side of the story told by mountains."
+  },
+  {
+   "concept": "The melting line stands almost straight up, and water's leans the other way from most substances",
+   "status": "defined",
+   "definition": "The melting line shows the temperature at which a solid and its liquid sit together at each pressure. For ice it leans to the left: more pressure, slightly lower melting point.",
+   "description": "For nearly every substance, squeezing makes it harder to melt, because the solid takes less room than the liquid. So their melting line leans to the right. Ice is odd. Ice takes up about 9 per cent more room than the same water, so squeezing helps the water. The melting point of ice falls as the pressure grows, but very slowly. At 100 times the air's pressure it is about minus 0.75 degrees. At 1,000 times it is about minus 9. At about 2,000 times it is about minus 22, which is the lowest point of the line. Beyond that the line turns back up, to other kinds of ice. At ordinary pressures the line is almost upright, so ice melts at about 0 degrees whatever the pressure.",
+   "examples": [
+    "Under 1,000 metres of glacier ice, the pressure is about 90 times the air's, so the ice there melts at about 0.7 degrees below zero.",
+    "A few other substances behave like water, such as gallium, silicon and bismuth. Their solids are lighter than their liquids.",
+    "A skater's blade presses hard, but the lowering of the melting point is less than half a degree. The lesson on the properties of water says why slippery ice is still argued about."
+   ],
+   "perspectives": [],
+   "one_view": "The slope of ice's melting line is measured and agreed. Why it leans that way follows from the open, six-sided structure of ice shown in the lesson on the properties of water.",
+   "art": "The melting line as a near-vertical line leaning slightly left for water, and a second dotted line leaning right labelled most other substances.",
+   "context": "This card follows the melting line, and shows how water's odd habit of growing when it freezes shows up on the map."
+  },
+  {
+   "concept": "The triple point is the one spot where ice, water and vapour sit together, at 0.01 degrees and about 0.6 kilopascals",
+   "status": "defined",
+   "definition": "The triple point of water is the one temperature and pressure at which ice, liquid water and water vapour can all exist together in balance: 0.01 degrees Celsius and 611.657 pascals.",
+   "description": "At the triple point, the three lines of the map meet. The pressure there is only about 0.6 kilopascals, about 165 times less than the air's pressure at sea level. Ice, water and vapour sit together, and none grows at the expense of the others. If you change the temperature or the pressure even a little, one of the three goes. Laboratories seal very pure water in glass cells and let the three states settle together. From 1954 until 2019, the kelvin was defined as 1 part in 273.16 of the temperature of this spot. Why 0.01 and not 0? Ice melts at 0 only at air pressure, and dissolved air lowers it a little. The pressure effect and the dissolved air together account for the 0.01.",
+   "examples": [
+    "A triple-point cell is a sealed glass tube with pure water in it. When it is cooled until a mantle of ice forms, the three states sit together at 0.01 degrees to a thousandth of a degree.",
+    "Holding a triple-point cell in your hand melts the ice next to your skin a little. The three states are still together, and the temperature stays put until the ice is gone.",
+    "The lesson on expanding with heat tells how the kelvin is now defined in a different way, and this was the last use of the triple point as a definition."
+   ],
+   "perspectives": [],
+   "one_view": "The triple point of water is measured and agreed. Many national laboratories keep triple-point cells, and they agree to a fraction of a thousandth of a degree.",
+   "art": "A sealed glass cell on a stand with ice at the bottom, a little water on top of the ice and vapour above, with a tiny thermometer reading 0.01.",
+   "context": "This card names the one spot where all three states meet, and shows why it was once used to define the kelvin."
+  },
+  {
+   "concept": "Below the triple-point pressure of the water's own vapour there is no liquid, and ice turns straight into vapour",
+   "status": "defined",
+   "definition": "Sublimation is a solid turning directly to vapour. Deposition is vapour turning directly to a solid. Both happen where the push of the substance's own vapour is below its triple-point pressure.",
+   "description": "Below about 0.6 kilopascals, heating ice never gives water. The ice turns directly to vapour. What counts here is the push of water's own vapour. In a freezer the air is dry, so the water vapour in it pushes with far less than 0.6 kilopascals. Ice at minus 18 degrees has its own push of about 0.12. So ice slowly turns to vapour. An ice cube left uncovered in a frost-free freezer shrinks and rounds over weeks, and the vapour freezes as frost on the coldest surface it finds. Wet clothes left on a line in freezing weather also dry, because ice in them turns to vapour.",
+   "examples": [
+    "Frost on the coil of a direct-cool fridge is vapour turned straight to ice.",
+    "Snow on a cold, dry mountain slope slowly vanishes without melting when a dry wind blows over it.",
+    "Chuno, the dried potato of the Andes, is made by leaving potatoes outside on freezing nights, then letting them dry in the thin air by day, for several days."
+   ],
+   "perspectives": [
+    {
+     "who": "Quechua and Aymara farmers of the high Andes, for many centuries",
+     "explanation": "Farmers in Peru and Bolivia made chuno, a potato that keeps for years. Freezing, trampling out the water and drying in thin cold air is a skilled use of sublimation that they developed long before the science had a name for it."
+    }
+   ],
+   "art": "An ice cube drawn at three times in a freezer, smaller each time, with frost forming on the freezer wall and arrows of vapour between them.",
+   "context": "This card shows what happens below the triple-point pressure, and why a freezer slowly dries what is in it."
+  },
+  {
+   "concept": "Every pure substance has its own map: carbon dioxide's triple point is above the air's pressure, so dry ice never melts",
+   "status": "defined",
+   "definition": "The shape of a phase map is different for every substance. Where the triple-point pressure is above the pressure of the air, the solid goes straight to gas.",
+   "description": "Carbon dioxide's triple point is at minus 56.6 degrees Celsius and 5.1 times the air's pressure. At 1 atmosphere, which is below that, solid carbon dioxide cannot melt. It turns straight to gas at minus 78.5 degrees, which is why it is called dry ice. To get liquid carbon dioxide you need more than 5.1 atmospheres. Naphthalene balls and camphor tablets shrink in an open box for a different reason, as ice does in a freezer. Their vapour is carried off by the air, so they slowly turn to vapour at room temperature. Dry ice is far colder than a freezer and can burn skin. Never seal dry ice in a container, because the gas it makes can burst the container.",
+   "examples": [
+    "Dry ice shipped with ice cream in a box gives cold with no wet mess, since it leaves as gas.",
+    "Naphthalene balls in a cupboard in a Mumbai home grow smaller over weeks and leave a smell, though they never melt.",
+    "The lesson on the laws of gases says how a gas can be turned to liquid by squeezing. For carbon dioxide at room temperature that needs more than about 57 times the air's pressure."
+   ],
+   "perspectives": [],
+   "one_view": "The map of carbon dioxide is measured and agreed. The point of this card is only that each substance has its own.",
+   "art": "Two small maps side by side: water, with the triple point far below the line of the air's pressure, and carbon dioxide, with the triple point above that line.",
+   "context": "This card shows that the map belongs to the substance, so dry ice and ordinary ice behave differently in the same kitchen."
+  },
+  {
+   "concept": "On Mars the air pushes about 170 times less than on Earth, close to water's triple point, so liquid water cannot last",
+   "status": "defined",
+   "definition": "The air of Mars has an average pressure of about 0.6 kilopascals, which is near water's triple pressure. At such a pressure, water can be ice or vapour, and liquid only for a brief moment.",
+   "description": "The average air pressure on Mars is about 0.6 kilopascals, with a range from about 0.3 to 1.2 across the planet. Its average temperature is about minus 60 degrees. On the map, that is far inside the ice region. Where the temperature climbs above 0, the pressure is so close to the triple point that open water would boil and freeze at the same time. Evaporation cools the water until it turns to ice, as in the pumped-down jar. Mars has ice at its poles and under its soil. India's Mars Orbiter Mission, launched in 2013, reached orbit around Mars in September 2014, and studied the thin outer air of the planet.",
+   "examples": [
+    "A cup of water set out on the plain of Mars at midday would bubble and freeze within minutes, or turn to ice from the top.",
+    "Salty water freezes at a much lower temperature than fresh water, as the lesson on melting and solidifying shows. Some scientists think salty water could stay liquid for a while on Mars.",
+    "On Venus the air pressure is about 92 times that of the Earth, and the map for carbon dioxide puts the surface above its critical point."
+   ],
+   "perspectives": [],
+   "one_view": "Mars's air pressure is measured by landers and orbiters and agreed. The question of salty liquid water is on a later card, because scientists still argue over it.",
+   "art": "The map with a band for the Earth's sea-level pressure and a band for Mars's pressure just above the triple point, and a cup of ice on a red plain.",
+   "context": "This card puts a whole planet on the map, and shows why the air's pressure decides whether a world can have seas."
+  },
+  {
+   "concept": "Go far enough up the map and the boiling line stops: at the critical point a liquid can become a gas without boiling",
+   "status": "defined",
+   "definition": "The critical point is the end of the boiling line. For water it is at 374 degrees Celsius and about 22,000 kilopascals. Above it, there is one smooth fluid, called a supercritical fluid.",
+   "description": "As the boiling line climbs, the liquid gets less dense and its vapour gets denser. At the top of the line, at 374 degrees and about 218 times the air's pressure, the two have the same density and cannot be told apart. The line ends. Above the critical point there is no boiling. A route that starts at a cold liquid, goes to a high pressure, then heats to a high temperature, then lets the pressure down, goes from liquid to gas without ever crossing the line. Supercritical carbon dioxide, which only needs 31 degrees and about 73 times the air's pressure, is used to take caffeine out of coffee beans without leaving a taste. Large power stations in India and elsewhere use steam above water's critical point.",
+   "examples": [
+    "A route round the end of the line on the map: liquid, then high pressure, then heat, then low pressure, then gas, with no boiling at any step.",
+    "Venus's surface air, at about 92 times Earth's pressure and 460 degrees, is carbon dioxide above its critical point.",
+    "Supercritical carbon dioxide is also used to dry delicate plant material and to extract oils and scents, because it leaves no liquid behind."
+   ],
+   "perspectives": [
+    {
+     "who": "Charles Cagniard de la Tour, in France, in 1822",
+     "explanation": "He heated liquids sealed in a strong metal barrel with a flint ball inside. The sound of the rolling ball changed at one heat, which showed that something happened to the liquid. He found the first sign of a critical point."
+    },
+    {
+     "who": "Thomas Andrews, in Belfast, Ireland, in 1869",
+     "explanation": "Andrews showed that carbon dioxide cannot be turned to liquid by any amount of squeezing above 31 degrees. He named the critical point and showed that liquid and gas are two ends of one smooth change."
+    }
+   ],
+   "art": "The map with the boiling line ending in a dot labelled critical point, and a looping arrow that starts in the liquid region and ends in the vapour region without crossing the line.",
+   "context": "This card shows that the line between liquid and gas has an end, and that around the end the difference between them fades away."
+  },
+  {
+   "concept": "Lines and points are about ties: in a region one state wins, on a line two tie, and at the triple point three tie",
+   "status": "defined",
+   "definition": "The number of dials you can turn freely and keep the same states is 2 in a region, 1 on a line and 0 at the triple point. This count is the phase rule worked out by Josiah Willard Gibbs.",
+   "description": "Particles pull on each other, which favours the tidy solid. Heat and low pressure give them more room and more ways to move, which favours the gas. Which wins depends on the temperature and the pressure. In a region, one state wins, and you can turn both dials a little and the state stays. On a line, two states tie. Now only one dial is free, because if you change the temperature, the pressure must change with it to stay on the line. That is why the boiling point follows the pressure. At the triple point, three states tie, and no dial is free. The idea of states tying like this goes with the lesson on the laws of energy, where the chances of different arrangements decide which state wins.",
+   "examples": [
+    "Region: a cup of water at 25 degrees can be warmed or cooled a little, or have its pressure changed a little, and it stays liquid. Two dials are free.",
+    "Line: water and ice at 0 degrees, with the pressure fixed by the air. Raise the pressure and the temperature of the balance falls with it. One dial is free.",
+    "Point: ice, water and vapour in a sealed cell. Neither number can change without losing one of the three. No dial is free."
+   ],
+   "perspectives": [
+    {
+     "who": "Josiah Willard Gibbs, at Yale, USA, from 1875 to 1878, and James Clerk Maxwell",
+     "explanation": "Gibbs published his work in a small journal of the Connecticut Academy, and few people read it at first. Maxwell understood it at once and, in 1874, made a plaster model of one of Gibbs's surfaces and sent it to him. Wilhelm Ostwald translated Gibbs into German in 1892 and Henry Le Chatelier into French in 1899, so that the world could read him."
+    }
+   ],
+   "art": "Three small panels: a coloured region with two sliders, a line with one slider and a dot with none.",
+   "context": "This card explains why the map has regions, lines and a point, and counts how much freedom each one gives."
+  },
+  {
+   "concept": "Diamond is not the steady form of carbon at the surface, and lasts anyway: the map says what is steady, not how fast",
+   "status": "defined",
+   "definition": "A phase map shows the form a substance would settle into. A form that sits where the map does not favour it, but changes extremely slowly, is called metastable.",
+   "description": "Carbon has a map too. Diamond is the steady form only at very high pressure, above about 45,000 times the air's pressure, such as in rock about 150 kilometres deep. At the surface, graphite, the grey stuff in a pencil, is the steady form. A diamond should slowly turn to graphite, but the change is so slow that it does not happen in any human lifetime. Diamond is metastable, like a stone resting in a small dip on a hillside. India was the only known source of diamonds for centuries, until diamonds were found in Brazil in the 1720s. Today Surat cuts and polishes most of the world's diamonds. In 1954 at the General Electric company in the USA, Tracy Hall made the first diamonds in a press at high pressure.",
+   "examples": [
+    "The Golconda region of Telangana and Andhra Pradesh was famous for its diamonds, and the Kohinoor is traditionally said to have come from a mine there.",
+    "Glass, a stretched rubber band at rest and a diamond are all things the map does not call steady. They stay as they are because the way to change is very slow.",
+    "Panna in Madhya Pradesh has India's one working diamond mine of note."
+   ],
+   "perspectives": [],
+   "one_view": "Carbon's map and diamond's slow change are measured and agreed. The word metastable describes any state that lasts only because the way out is blocked.",
+   "art": "A small map of carbon with a graphite region on the left, a diamond region on the right at high pressure, and a diamond ring drawn in the graphite region with a dotted arrow towards graphite.",
+   "context": "This card shows that the map tells what is steady and not how quickly a change happens, using the diamond as an example."
+  },
+  {
+   "concept": "Helium has no triple point: at the coldest temperatures it stays liquid unless squeezed hard",
+   "status": "defined",
+   "definition": "Helium is the one substance that stays liquid down to absolute zero at the pressure of air. It turns solid only above about 25 times the air's pressure.",
+   "description": "Cool most gases and each turns to liquid and then to solid. Helium turns to liquid at about minus 269 degrees Celsius, and no further, at ordinary pressure. Its atoms are so light, and pull on each other so weakly, that even at the coldest temperatures they keep moving too much to settle into a solid. Only above about 25 times the air's pressure does helium freeze. So the map for helium has no triple point where solid, liquid and gas meet. Below about minus 271 degrees, liquid helium also becomes a superfluid, which flows with no rubbing at all. Heike Kamerlingh Onnes, in the Netherlands, first made liquid helium in 1908.",
+   "examples": [
+    "Liquid helium is used to cool the strong magnets of hospital scanners.",
+    "Superfluid helium can creep up the walls of a dish and over its rim.",
+    "At the other end, the lesson on the Sun and stars, in the lesson on plasma, shows that the hottest part of the map is not liquid or gas but a fourth state."
+   ],
+   "perspectives": [],
+   "one_view": "Helium's map is measured and agreed. The reason, that atoms keep moving even at the lowest temperatures, comes from quantum physics and is accepted by physicists.",
+   "art": "A map for helium with only a gas region, a liquid region and a solid region far to the left and up, and no point where all three meet.",
+   "context": "This card gives a map with a missing piece, which shows that the triple point is not a law of nature for every substance."
+  },
+  {
+   "concept": "Living beings stay on the liquid part of the map, and a few live near its edges",
+   "status": "defined",
+   "definition": "Every living being we know has water inside that must stay liquid. Each lives where the temperature and pressure keep it so, and some live near the edges of that region.",
+   "description": "A body, a leaf or a fish is mostly water that must stay liquid. At 37 degrees Celsius, water boils when the pressure around it falls to about 6.3 kilopascals, about 6 per cent of sea-level pressure. This is the Armstrong limit, reached about 19 kilometres above the ground. A person above it, without a pressure suit, would find the water in the mouth and eyes beginning to boil. Pressure suits and sealed cabins keep the pressure above this limit. Some small living beings cross the map's lines. Some microbes grow in deep-sea water above 100 degrees, held liquid by the pressure, with a record of about 122 degrees. Tardigrades, dried into a tiny tun, have survived days in open space in a test in 2007.",
+   "examples": [
+    "A fish in a Himalayan lake lives just above the melting line, and the lake's water is densest at 4 degrees, as the lesson on the properties of water explains.",
+    "Astronauts' pressure suits are made so that the pressure inside never falls below the point where the water in their bodies would boil.",
+    "Plants lift water in their tubes under tension, where the pressure in the water can fall below that of a vacuum without boiling, as the lesson on gases mentions."
+   ],
+   "perspectives": [
+    {
+     "who": "Researchers who study life in extreme places, such as Kazem Kashefi and Derek Lovley, in 2003, and Ken Takai and colleagues, in 2008",
+     "explanation": "Both groups reported microbes that grew at temperatures above boiling in water at high pressure, in the hot water near deep-sea vents. The microbes divide and feed at those heats, which shows that life can live on the hot edge of the liquid region."
+    }
+   ],
+   "art": "The liquid part of the map shaded in blue, with small pictures at its edges: a microbe at a hot vent, a fish near the cold edge and a high-altitude person in a suit near the low-pressure edge.",
+   "context": "This card shows that living beings live on a particular part of the map, and a few push to its edges."
+  },
+  {
+   "concept": "Engineers use the map in steam sterilisers, freeze-dryers, vacuum pans and power stations",
+   "status": "defined",
+   "definition": "Each part of the map has a use. High pressure makes hotter liquid water, low pressure makes cold boiling, and freeze-drying uses ice turning to vapour without melting.",
+   "description": "A hospital steriliser holds steam at about twice the air's pressure and 121 degrees for 15 to 20 minutes, which kills germs that boiling would not. A freeze-dryer freezes food or medicine, then lowers the pressure, so that the ice turns straight to vapour and leaves the dried material whole. Vaccines and instant coffee are made in this way. A vacuum pan boils cane juice at a low temperature so the sugar does not burn, as sugar mills in Tamil Nadu, Maharashtra and Uttar Pradesh do. Large power stations use steam above water's critical point, so that they can use hotter steam and waste less. The lesson on engines and fridges shows why hotter steam helps.",
+   "examples": [
+    "A freeze-dried vaccine can be kept without a fridge for longer and reached with water when needed.",
+    "Milk powder, saffron and many ready meals are made by drying at low pressure and low temperature.",
+    "India's large coal-fired power stations include units of 660 megawatts or more that run on steam above the critical point, such as some units at Sipat in Chhattisgarh."
+   ],
+   "perspectives": [],
+   "one_view": "These uses are standard engineering. They differ only in which part of the map each one uses.",
+   "art": "Four small icons in a row: a hospital steriliser, a freeze-dryer with ice turning to vapour, a vacuum pan in a sugar mill and a power station stack.",
+   "context": "This card connects the map to machines that run on it every day."
+  },
+  {
+   "concept": "How the map was drawn: tables, a guess from pure thinking, a lucky gun barrel and a plaster model",
+   "status": "defined",
+   "definition": "Phase maps were built up over about a century by measurement and by reasoning, and by many people in many countries.",
+   "description": "Henri Victor Regnault measured the vapour pressures of water and other liquids in the 1840s. In 1849, James Thomson in Belfast reasoned from the work of Sadi Carnot that, because ice is lighter than water, pressure should lower its melting point. His brother William Thomson, later Lord Kelvin, tested it in 1850 and found the lowering. Cagniard de la Tour found a first sign of the critical point in 1822. Dmitri Mendeleev wrote about an absolute boiling temperature in 1860, and Thomas Andrews showed it clearly for carbon dioxide in 1869. Gibbs joined all of it in a few rules, and Maxwell made a plaster model of his surface.",
+   "examples": [
+    "James Thomson's guess came from pure reasoning, and it was tested by his brother within a year.",
+    "Mendeleev, better known for the table of the elements, wrote about the critical temperature in 1860, nine years before Andrews named it.",
+    "The plaster model of Gibbs's water surface that Maxwell made is kept at the University of Cambridge."
+   ],
+   "perspectives": [
+    {
+     "who": "Dmitri Mendeleev, in Russia, in 1860",
+     "explanation": "Mendeleev saw that every liquid has a temperature above which it cannot stay liquid, however much it is squeezed. He called it the absolute boiling point. Andrews's later, wider work is more often cited, and Mendeleev's earlier step is often left out."
+    }
+   ],
+   "art": "A timeline from 1822 to 1878 with small portraits of Cagniard de la Tour, Regnault, the Thomson brothers, Mendeleev, Andrews, Maxwell's plaster model and Gibbs.",
+   "context": "This card tells who drew the map, and shows how guesses, measurements and rules each added a part."
+  },
+  {
+   "concept": "Is there a real boundary between liquid and gas above the critical point? Scientists still argue",
+   "status": "debated",
+   "definition": "Above the critical point, the boiling line ends. Some scientists think a faint line continues, called the Widom line. Others see only a smooth change with no line at all.",
+   "description": "Measure a supercritical fluid as the temperature or pressure changes, and some of its properties change quickly in a narrow band, such as how easily it is squeezed and how much heat it takes to warm it. Where those changes are sharpest, the band forms a line that seems to continue the boiling line past its end. Some scientists call it the Widom line and think the fluid behaves a little like a liquid on one side and a little like a gas on the other. Others reply that a smooth change has no sides, and that such a line depends on which property is chosen. It is still being tested in careful experiments. The question is whether the difference between liquid and gas is a real difference, or only a label.",
+   "examples": [
+    "A supercritical fluid can pour through the smallest gaps like a gas and still dissolve things like a liquid.",
+    "Some physicists, such as H. Eugene Stanley's group, have reported experiments that point to a change across the line in supercritical fluids. Other groups have not found the change they expect."
+   ],
+   "perspectives": [
+    {
+     "who": "Scientists who accept a Widom line, such as researchers around H. Eugene Stanley and the team that reported a crossover in supercritical argon in 2010",
+     "explanation": "They hold that measurements show a faint, real line, along which many properties peak, that goes on from the end of the boiling line. They see it as a leftover trace of the difference between liquid and gas."
+    },
+    {
+     "who": "Scientists who see only a smooth change",
+     "explanation": "They point out that the peaks fall at different places for different properties, so there is no single line. They say the words liquid-like and gas-like are descriptions and not a sign of a hidden boundary."
+    }
+   ],
+   "art": "The map's top end with the boiling line stopping at the critical point and a faint dotted line carrying on, with a question mark over it.",
+   "context": "This card gives a question about the map that is still open, and shows how scientists test a line that cannot be seen."
+  },
+  {
+   "concept": "Old maps of change: five elements in India, four in Greece and five phases in China",
+   "status": "idea",
+   "definition": "Before phase maps, thinkers in India, Greece and China had their own ways of describing how matter changes from one form to another. They are views of the world, not measurements.",
+   "description": "In India, the idea of five great elements, called the pancha mahabhuta, names earth, water, fire, air and space. Texts of the Vaisheshika school treat the first four as kinds of matter made of atoms. In Greece, Aristotle taught that each element has two of four qualities, hot or cold and wet or dry. He said an element changes into another when one quality is swapped, so water, cold and wet, becomes air, hot and wet, when it is heated. That is a change that looks like boiling. In China, the idea of five phases, called wuxing, a word that means going or moving, saw things pass from phase to phase in a cycle. None of these used pressure.",
+   "examples": [
+    "The Chandogya Upanishad, in chapter 6, teaches that fire, water and food are the three forms from which all things are made, and that they pass into one another.",
+    "A potter in Tamil Nadu moulding wet clay, drying it and firing it moves the clay through states very like the ones in these old maps.",
+    "Aristotle's swap of one quality for another gives a rough map of heating water: add heat and the wet cold becomes wet hot."
+   ],
+   "perspectives": [
+    {
+     "who": "The Vaisheshika school of India",
+     "explanation": "Earth, water, fire and air are four kinds of matter made of atoms, and each has its own qualities, such as smell for earth and touch for air. Heat and other causes combine and separate the atoms. The five elements are kinds of matter, and they are not states of matter."
+    },
+    {
+     "who": "Aristotle, in Greece, in the 4th century BCE, in his book On Generation and Corruption",
+     "explanation": "The four elements are four pairings of hot or cold with wet or dry. Heat or cold can swap a quality, and so one element turns into another. This idea ruled Europe for about two thousand years."
+    },
+    {
+     "who": "Thinkers of the five-phases school in China, from about the 3rd century BCE",
+     "explanation": "Wood, fire, earth, metal and water are phases of change that follow each other, as the seasons do. They are not fixed things, but stages of a cycle."
+    }
+   ],
+   "art": "Three panels in the style of old manuscripts: five elements in a ring for India, four elements on a square of qualities for Greece, and five phases on a cycle for China.",
+   "context": "This card shows how people before measured maps described change in matter, so that the child can compare their views with ours."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "At the same triple-point temperature, 0.01 degrees Celsius, sealed cells of pure water from laboratories all over the world show ice, water and vapour in balance.",
+   "evidence": "National measurement laboratories, including India's National Physical Laboratory in New Delhi, keep such cells and compare them. They agree to within a small fraction of a thousandth of a degree, which is why the triple point was trusted to define the kelvin from 1954 to 2019."
+  },
+  {
+   "text": "Deep under the sea, hot water at about 350 degrees Celsius flows out of vents and stays liquid because of the pressure of the water above.",
+   "evidence": "In 1979 scientists in the submersible Alvin, working on the East Pacific Rise at a depth of about 2,500 metres, found chimneys pouring out black water at about 350 degrees. Later crews measured the same kind of heat at vents in several oceans."
+  },
+  {
+   "text": "Large lakes of liquid water lie beneath the thick ice of Antarctica, kept liquid in part because the weight of the ice lowers the melting point.",
+   "evidence": "Radar flights from the 1960s and 1970s showed a flat reflection under the ice, and later surveys found hundreds of such lakes. In 2012, Russian drillers reached Lake Vostok at about 3,770 metres down and took water samples."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Water always boils at 100 degrees Celsius.",
+   "who": "Many school books, thermometer makers and everyday speech.",
+   "for": "It holds in every laboratory at sea level, and it was the fixed point that made the Celsius scale possible.",
+   "against": "Water boils at about 88 in Leh and about 70 on Everest, and above 100 in a pressure cooker. The number is true only at the pressure of air at sea level.",
+   "status": "rejected",
+   "context": "The statement is a good one for everyday life in Chennai or Mumbai, and a wrong one for a hill station."
+  },
+  {
+   "claim": "Water in tiny gaps, such as the pores of soil or the inside of a plant cell, freezes at 0 degrees like water in a glass.",
+   "who": "School diagrams, which draw one freezing point for all water.",
+   "for": "A glass of water, a pond and a drop of dew all freeze at about 0 degrees at the air's pressure.",
+   "against": "Experiments find that water in pores a few nanometres wide freezes at a lower temperature, sometimes by many degrees. This is why wet soil can have unfrozen water below 0 degrees, and why frost does not always kill a plant.",
+   "status": "rejected",
+   "context": "The map in this lesson is for a large amount of pure water, and the lines shift for water in very small spaces."
+  },
+  {
+   "claim": "Liquid, salty water flows on the surface of Mars today.",
+   "who": "A team led by Alfred McEwen reported dark streaks that darken in warm seasons. A 2015 report with Lujendra Ojha, a Nepali student who first spotted the streaks in 2010, found signs of salts.",
+   "for": "Salty water can stay liquid at far below 0 degrees. The streaks appear on warm slopes and fade in cold seasons, and the salts found match what such water leaves behind.",
+   "against": "A study in 2017 found that the streaks may be made by dry sand and dust sliding down steep slopes. No one has seen liquid water directly, and the pressure on Mars is close to the pressure where liquid water cannot last.",
+   "status": "debated",
+   "context": "Scientists still argue over whether the streaks on Mars are made by salty water or by dry sliding sand."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Is water a liquid? Why does that question have no answer until you say where on the map you are?",
+   "kind": "deep",
+   "hint": "Find two spots on the map where water is not a liquid, and say what is different about the air or the heat there."
+  },
+  {
+   "q": "A thermometer in boiling water reads 100 in Chennai and 88 in Leh. If the reading in boiling water can change, what is the thermometer really measuring?",
+   "kind": "deep",
+   "hint": "Think about what stays the same in each place, and what the 100 mark was chosen to mean."
+  },
+  {
+   "q": "You can go from liquid to gas without ever boiling, by walking round the end of the boiling line. So is there a real difference between a liquid and a gas?",
+   "kind": "deep",
+   "hint": "Find a path on the map that never crosses a line, and ask where the change happened along it."
+  },
+  {
+   "q": "We think of the air pressure at sea level as normal. Is a place where water boils at 70 degrees abnormal, or are we the ones in one special place?",
+   "kind": "big",
+   "hint": "Think about all the places in the universe with air, and what pressure most of them have."
+  },
+  {
+   "q": "Diamond is not the steady form of carbon at the surface, yet lasts for ever. What does it mean for something to be steady?",
+   "kind": "deep",
+   "hint": "Think of a stone in a dip on a hillside. Is it at the bottom? Will it stay for ever?"
+  },
+  {
+   "q": "A body keeps its water liquid by staying in a narrow part of the map and by constant effort. Is life a thing that lives on the map, or something that keeps itself on the right part of it?",
+   "kind": "big",
+   "hint": "Think of a microbe at a hot vent, a fish under a frozen lake and a person who must keep 37 degrees."
+  },
+  {
+   "q": "Gibbs worked out the map's rules by thinking, and measurements later agreed. If a rule worked out by thinking and a measurement ever disagree, which do you trust?",
+   "kind": "big",
+   "hint": "Think of James Thomson's guess about ice, and of what Kelvin did to test it."
+  },
+  {
+   "q": "On Mars the air pushes about 170 times less than on Earth. If a living being needed liquid water, which part of the map would it have to live on, and where on Mars might that be?",
+   "kind": "big",
+   "hint": "Think of salty water, of ice under the soil, and of what the map says about the air's pressure."
+  }
+ ],
+ "story": {
+  "title": "The Cup on the Red Plain",
+  "mins": 10,
+  "read_aloud": true,
+  "note": "A made-up story. The people and the planetarium visit are imagined. The science is real: water at room temperature boils and then freezes in a pumped-down jar, Leh's boiling point is about 88 degrees, and Mars's air pressure is about 0.6 kilopascals.",
+  "text": [
+    "The planetarium in Bengaluru was cool and dim, and smelt of old carpet. Hamsa, who was ten, had come from Chennai with her class for a day about Mars. Beside her sat Zubair, who had read three books about Mars and wanted everyone to know. On her other side sat Tsering, a girl from Leh who was visiting their school for a week.",
+    "At the front, the science officer, Ms Nirmala, stood beside a glass bell jar. Under the jar sat a small steel cup of water. A tube ran from the jar to a humming pump. 'This water is at room temperature,' she said. 'About twenty-seven degrees. Nobody has heated it. Watch.'",
+    "She switched on the pump. For a minute, nothing happened. Then tiny bubbles crept up the side of the cup. Then more. Soon the water was bubbling as hard as a pan on a stove. 'It is boiling!' said Zubair.",
+    "'Wait,' said Ms Nirmala. A thin white skin spread over the water. The bubbles slowed. 'And now it is freezing.'",
+    "'It cannot do both,' said Hamsa.",
+    "'In this jar it can,' said Ms Nirmala. She went to the board and drew a map. Across the bottom she wrote temperature, and up the side she wrote pressure. 'Here is Chennai, where Hamsa lives.' She made a dot. 'The air pushes with about one hundred and one kilopascals, and water boils at one hundred degrees. Here is Leh, where the air pushes with about sixty-six. Water boils at about eighty-eight.' She made a second dot, lower and to the left. 'Join them, and you get the boiling line. Everywhere on that line, water boils.'",
+    "She tapped a dot far down the line. 'In this jar the air pushes with about three kilopascals. At twenty-seven degrees, our water is on the boiling line. So it boils.'",
+    "'But why does it freeze?' asked Hamsa.",
+    "'Boiling takes the fastest particles away as vapour, and they carry their heat with them. The pump keeps removing the vapour, so the water that is left grows colder, and colder, until it is ice.'",
+    "Zubair's hand shot up. 'On Mars, the air pushes with about six tenths of a kilopascal. A cup of water would do this in the open!'",
+    "'Very nearly,' said Ms Nirmala. 'It is close to a special spot on the map called the triple point. On Mars, water can be ice or vapour. Liquid water is almost never there, and when it is, it does not last.'",
+    "Hamsa looked at the dot for Chennai. 'My teacher told us that water boils at a hundred degrees,' she said slowly. 'Was she wrong?'",
+    "'No,' said Ms Nirmala. 'She gave you the number for one place. The number for the seashore.'",
+    "Tsering laughed, quietly. 'At home, my kettle boils at eighty-eight,' she said. 'Everybody uses a pressure cooker for dal, and nobody thinks it strange. I thought it was just a Leh thing, like the cold. I did not know the same water was sitting on a different part of a map.'",
+    "'Different part, same water,' said Ms Nirmala. 'Ice, liquid and vapour are three answers to one question, asked at three places.'",
+    "Hamsa was staring at the board. 'So a hundred was never a number about water alone,' she said. 'It was a number about water and the seashore, together.'",
+    "Ms Nirmala smiled and let the air back into the jar. The ice crackled and the bubbles stopped. She lifted the cup and passed it to the children. It was cold and wet, and small crystals still clung to the rim.",
+    "Zubair, for once, said nothing. Then he said, 'If you wanted to find where you are on the map right now, what would you have to measure?'",
+    "'Two things,' said Tsering and Hamsa together. They looked at each other and began to laugh."
+  ],
+  "epiphany": "A boiling point belongs to the water and the air around it together. The number 100 was never water's alone. It was water's number at the seashore.",
+  "ask": [
+    "If the pump ran for an hour and the jar stayed closed, what would be in the cup?",
+    "Where on the map would a puddle on Mars sit on a warm afternoon, and what would happen to it?",
+    "What would Tsering's kettle do on the top of Everest, and what would it do in a sealed pot?"
+  ],
+  "art": [
+    "A girl, a boy and a girl in school uniform around a table, looking at a bell jar holding a small cup of boiling and freezing water.",
+    "A chalk map on a board with two dots joined by a sloping line and the words Chennai and Leh beside them."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "Early thermometer makers set the top mark where water boils, and they trusted the mark because it was the same in every laboratory at sea level. Then people noticed odd things. In about 1660 Robert Boyle and Robert Hooke saw warm water bubble when the air was pumped out of a glass vessel. In 1679 Denis Papin showed that water in a sealed pot with a safety valve gets much hotter than 100 degrees before it boils. Climbers and surveyors found that the boiling mark falls with height. In the 1860s, Indian pundit surveyors such as Nain Singh Rawat used it to find the height of Lhasa. In 1822 Charles Cagniard de la Tour heated liquids in a sealed metal barrel and heard a rolling ball change its sound at a certain heat. In 1869 Thomas Andrews showed that carbon dioxide cannot be turned to liquid by any squeeze above 31 degrees. From 1875 to 1878 Josiah Willard Gibbs worked out the rules that join all of these. The single boiling point was replaced by a map.",
+  "who": "Robert Boyle, Robert Hooke, Denis Papin, Nain Singh Rawat, Charles Cagniard de la Tour, Thomas Andrews, Josiah Willard Gibbs",
+  "when": "About 1660 CE to 1878 CE",
+  "wrong_idea": "That each substance has one fixed boiling point, whatever the pressure."
+ },
+ "roots": {
+  "context": "You have drawn a map of water and watched cold water bubble. Now we ask what a map of states tells us about things, ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Cold Boil Test, cold water bubbled when you pulled the plunger, though no heat was added. In this lesson's numbers, water boils at 100 in Chennai, at 88 in Leh and at about 70 on Everest. So water has not one boiling point but a whole line of them, one for each pressure. The number 100 belongs to water and the air of the seashore together.",
+   "habit": "We say 'the boiling point of water' as if it were a fixed fact about water, like its colour. That hides the other half of the pair, which is the air around it. The words melting point and freezing point hide it too.",
+   "evidence": "In the Cold Boil Test, water at room temperature gave bubbles when the pressure on it was lowered. Some of the bubbles may have been air. If your bubbles were different, write down what you saw and count them."
+  },
+  "three": {
+   "who_am_i": "Your own body is a spot on the map. The water in you stays liquid only because you live at a certain pressure and heat. About 19 kilometres up, the water in your mouth would begin to boil. So you are not apart from the air and the heat around you. You are what water and air make together at this spot.",
+   "what_is_life": "Every living being we know has water inside that must stay liquid. A microbe at a hot vent, a fish under a cold lake and a leaf on a tree each live on their own part of the map. Life is found on many parts of the map, held in place by effort.",
+   "what_is_this_world": "A thing's state is not only the thing. It is the thing and its surroundings together. The same water is ice, liquid or vapour as the world around it changes."
+  },
+  "thread": "The map shows that ice, liquid and vapour are not three kinds of water but three answers to one question, asked in different places. A fact about water turns out to be a fact about water and its surroundings together. That is a plain finding about measuring, and it points somewhere. A thing cannot be fully described without describing what it sits in. Many sages taught that a being cannot be separated from its surroundings. Some scientists treat this as a lesson about measuring only. Both views are given below.",
+  "teachings": [
+   {
+    "source": "Chandogya Upanishad 6.1.4",
+    "teaching": "By knowing one lump of clay, everything made of clay is known. The changes are only names. The truth is that it is clay.",
+    "link": "Ice, water and vapour are three names for the same water in three places on the map. The lesson shows how the same stuff takes each name as the pressure and heat change."
+   },
+   {
+    "source": "Tao Te Ching, chapter 78",
+    "teaching": "Nothing in the world is softer or weaker than water, and yet nothing is better at wearing down the hard and strong.",
+    "link": "Water is liquid in only part of the map, and it takes the shape of ice, which splits rock, and of steam, which drives engines. The softest form can become the strongest."
+   },
+   {
+    "source": "Dhammapada 277",
+    "teaching": "All made things pass away. When a person sees this with understanding, the suffering of clinging grows less.",
+    "link": "Each spot on the map is a balance and not a fixed thing. Change a number a little and a state can be lost, as when the pressure falls and water boils."
+   }
+  ],
+  "science": [
+   {
+    "text": "Whether water is ice, liquid or vapour depends on temperature and pressure together, and its map has been measured to great precision.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether there is a real dividing line between liquid and gas beyond the critical point is still argued.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Philosophers who say that things have fixed natures",
+   "view": "Water has one nature, and ice, liquid and vapour are only how that nature shows itself in different conditions. The map describes the conditions and says nothing new about the water. On this view a thing stays itself whatever surrounds it."
+  },
+  "practice": {
+   "title": "One water, three places",
+   "mins": 3,
+   "say": "Hold a cold, clean glass of water with both hands. Look at the outside of the glass. If drops have formed, they are vapour from the air that turned to liquid on the cold glass. Now breathe out slowly onto a cold steel spoon, if you have one, and watch a mist form and fade. Say to yourself: the same water in three places.",
+   "kid": "Hold a cold glass of water in both hands. Look at the outside. If you see drops, the water in the air has turned to liquid on the cold glass. Breathe on a cold spoon and see the mist fade. The same water, in three places."
+  },
+  "ask": [
+   "If the boiling point depends on the air around it, what else you call a fixed fact might depend on surroundings?",
+   "Where do you stop and the air around you begin?",
+   "Is a state like ice or steam a thing, or a place?"
+  ],
+  "art": "A child holding a cold glass with drops on its sides, with a faint map behind them showing the dot for where they stand."
+ },
+ "open_questions": [
+  {
+   "q": "Is there a real line between liquid and gas beyond the critical point?",
+   "why_open": "Some experiments find a faint line where many properties peak. Others find only a smooth change, and the peaks fall in different places for different properties. Better experiments are still being made."
+  },
+  {
+   "q": "Does liquid water flow on Mars today?",
+   "why_open": "Dark streaks on Martian slopes may be salty water, and may be dry sliding sand. No spacecraft has yet seen liquid water directly, and the thin air of Mars makes it hard for liquid water to last."
+  },
+  {
+   "q": "What does water do deep inside planets, at pressures and heats far beyond any laboratory?",
+   "why_open": "Researchers using powerful lasers reported a state called superionic ice in 2018, and think such ice could lie inside planets such as Uranus and Neptune. The results are still being checked, and the map of water at those pressures is only partly drawn."
+  },
+  {
+   "q": "Is there a map for things that are not at rest, such as a living cell?",
+   "why_open": "The map works for things that have settled into a steady state. A living cell is never settled, because it takes in and gives out matter and energy all the time. Physicists are still looking for rules that fit this case."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "Packet brief for this lesson: a map of temperature and pressure for water, why water boils at a lower temperature on mountains, the triple point.",
+   "The founder's rules of 9 December 2026 on teaching flow, living beings and the wording of heat."
+  ],
+  "science": [
+   "H. V. Regnault, tables of the vapour pressure of water and other liquids from the 1840s.",
+   "J. Thomson, 'Theoretical considerations on the effect of pressure in lowering the freezing point of water' (1849), and W. Thomson's test of it in 1850.",
+   "T. Andrews, 'On the continuity of the gaseous and liquid states of matter', the Bakerian Lecture (1869).",
+   "C. Cagniard de la Tour, papers on the heating of liquids in closed vessels (1822).",
+   "J. W. Gibbs, 'On the equilibrium of heterogeneous substances', Transactions of the Connecticut Academy (1875 to 1878).",
+   "International Bureau of Weights and Measures, the 2019 definition of the kelvin and the earlier definition by the triple point of water.",
+   "Wagner and Pruss, the International Association for the Properties of Water and Steam formulation of water's properties (2002), for the vapour pressures and the critical point.",
+   "L. Ojha and co-workers, 'Spectral evidence for hydrated salts in recurring slope lineae on Mars', Nature Geoscience (2015), and C. Dundas and co-workers on the dry-flow explanation (2017).",
+   "G. G. Simeoni and co-workers, on the Widom line in supercritical argon, Nature Physics (2010).",
+   "Survey of India records of the pundit explorers, including the journeys of Nain Singh Rawat in Tibet in the 1860s."
+  ]
+ },
+ "playtest": {
+  "note": "The map numbers were checked against standard steam tables and a standard model of the atmosphere. No home test has been run by a family yet. The Cold Boil Test uses a needle-free syringe with the plunger pulled, which can snap back, so it is to be done over a sink or tray. Do not use hot water at any step, and do not seal a syringe and push on the plunger hard enough for the seal to fly out. Dry ice, hot springs and pressure cookers are described and never to be tried by a child.",
+  "main_investigation": "The Cold Boil Test: a 20-millilitre needle-free syringe holds about 5 millilitres of cold tap water, with the air pushed out and the tip sealed by a fingertip or soft clay. Pull the plunger out to the end as fast as you can, over a sink. Bubbles should appear along the wall and rise, and the water may look as if it fizzes. Repeat with fridge-cold water, and with water that has stood open in a glass for a day. Count or compare the bubbles in each. At room temperature, some bubbles will be air that was dissolved in the water, and with a good seal and a little air, some may be vapour. The test cannot tell these two apart by eye, and the lesson asks the child what more could be tested. If no bubbles form, the seal is probably leaking or the plunger is moving too slowly. Backup: use soft clay on the tip and pull again.",
+  "verify": [
+   "Vapour pressure of water at 20, 40, 60, 80 and 100 degrees: about 2.3, 7.4, 19.9, 47.4 and 101.3 kilopascals.",
+   "Boiling points at Bengaluru (about 97), Ooty (about 93), Leh (about 88) and the top of Everest (about 70), from heights of about 920, 2,240, 3,500 and 8,849 metres.",
+   "Boiling points under pressure: about 120 at 200 kilopascals, about 198 at 1,500, about 264 at 5,000, about 311 at 10,000 and 374 at about 22,000.",
+   "The triple point of water: 0.01 degrees Celsius and 611.657 pascals, and the reason for the 0.01.",
+   "That the kelvin was defined by the triple point from 1954 until 2019.",
+   "Melting point of ice under pressure: about minus 0.75 at 100 atmospheres, about minus 9 at 1,000 and about minus 22 at about 2,000.",
+   "Ice takes about 9 per cent more room than water.",
+   "Ice's own vapour push at minus 18 degrees, about 0.12 kilopascals.",
+   "Carbon dioxide's triple point of minus 56.6 degrees and 5.1 atmospheres, sublimation at minus 78.5 degrees and its critical point near 31 degrees and 73 atmospheres.",
+   "The air pressure of Mars, about 0.6 kilopascals on average, and its range.",
+   "That India's Mars Orbiter Mission was launched in 2013 and reached orbit in September 2014, and that it studied the planet's thin outer air.",
+   "Water's critical point of 374 degrees and about 22,000 kilopascals.",
+   "Venus's surface pressure of about 92 times that of the Earth.",
+   "Nain Singh Rawat's use of a boiling-point thermometer to find the height of Lhasa, and his home in the Johar valley of Uttarakhand.",
+   "Cagniard de la Tour's 1822 test, Mendeleev's 1860 note and Andrews's 1869 work.",
+   "James Thomson in 1849 and William Thomson in 1850 on the lowering of the melting point of ice.",
+   "Gibbs's papers of 1875 to 1878, Maxwell's plaster model of 1874 and the translations by Ostwald in 1892 and Le Chatelier in 1899.",
+   "Where the plaster model of Gibbs's water surface is kept (said to be at Cambridge).",
+   "The Papin digester of 1679.",
+   "Robert Boyle and Robert Hooke seeing warm water bubble in a pumped-out vessel, about 1660.",
+   "Diamond is the steady form of carbon above about 45,000 atmospheres, in rock about 150 kilometres down, and graphite is the steady form at the surface.",
+   "India as the only known source of diamonds until the 1720s, the Kohinoor's traditional origin in a Golconda mine, Surat's share of cutting and polishing, and Panna's mine.",
+   "Tracy Hall at General Electric in 1954 making the first diamonds in a press.",
+   "Helium: liquid near minus 269, solid only above about 25 atmospheres, superfluid below about minus 271, and Kamerlingh Onnes in 1908.",
+   "The Armstrong limit of about 6.3 kilopascals, reached about 19 kilometres up.",
+   "Microbes growing at about 122 degrees, the researchers named, and the tardigrade test of 2007.",
+   "Hospital steam sterilisers at about 121 degrees, with about twice the air's pressure, for 15 to 20 minutes.",
+   "Vacuum pans in sugar mills boiling at about 60 to 70 degrees.",
+   "Power station units of 660 megawatts or more running above the critical point, and the Sipat station in Chhattisgarh.",
+   "The black smokers found in 1979 by the submersible Alvin at about 2,500 metres on the East Pacific Rise.",
+   "Lake Vostok drilled in 2012 at about 3,770 metres.",
+   "National Physical Laboratory in New Delhi and its triple-point cells.",
+   "Alfred McEwen's team on the Mars streaks, Lujendra Ojha's part, and the 2017 dry-flow study.",
+   "The Widom line claims of 2010 and the groups named.",
+   "The wording of the Chandogya Upanishad 6.1.4, the Tao Te Ching chapter 78 and the Dhammapada 277, against a good translation, and the account of Aristotle's four elements and of the Chinese five phases.",
+   "The Andean chuno process and the peoples who made it."
+  ],
+  "flashcard_words": [
+   "phase", "phase map", "vapour", "vapour pressure", "boiling point", "melting line", "triple point", "critical point", "supercritical", "sublimation", "deposition", "kilopascal", "atmosphere", "pressure", "metastable", "superfluid"
+  ]
+ }
+}
