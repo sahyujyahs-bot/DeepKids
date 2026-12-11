@@ -1,0 +1,45 @@
+{
+ "unit": "sci.magnets.compass-and-earth.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "A steel ship is built in one place, with her bow pointing one way. She is riveted and hammered for months, and her steel picks up magnetism from the Earth. A compass on board reads the Earth's field plus the ship's field. Which way the ship's head points changes the sum. Compass adjusters therefore turn a ship in a slow circle and note the error at each heading. They fix it with small magnets placed near the compass, and they write a table of what is left. In the Second World War, navies feared mines set off by a ship's field. Coils round the hull carried a current that cancelled the ship's magnetism, and this was called degaussing. An electromagnet was used for a job that a magnet could not do, because the current could be turned up, down or off."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Sometimes the Sun throws out a huge cloud of charged particles. When it hits, the Earth's field is shaken. A compass needle can wander by a degree or more for hours. In 1859, a storm called the Carrington event set telegraph wires sparking in some places. A changing field makes a current in any long wire. In March 1989, a storm shut down the power grid in Quebec in Canada for about nine hours. In May 2024, a strong storm made a faint red glow called an aurora. It was seen from Hanle in Ladakh, high in the Himalayas, far from the poles. India's Aditya-L1 spacecraft was launched in September 2023. It watches the Sun from a spot about 1.5 million kilometres from the Earth, towards the Sun, and can help give early warning of storms."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "In the late 1960s and the 1970s, Wolfgang Wiltschko and Roswitha Wiltschko, a married pair of scientists in Germany, tested European robins. The birds were in cages, in the dark. In the autumn and spring, the birds hopped towards the direction they would fly. When the researchers turned the field's horizontal part round, the robins turned too. But when they reversed the field's up and down tilt, the robins reversed, even though the horizontal direction had not changed. So the robins cared about the tilt, not about which pole was north. This is called an inclination compass. It would be useless on the magnetic equator, where the lines lie flat. How a bird crosses the equator is still a puzzle, and researchers think the bird may use other cues there, such as the Sun and stars."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "By estimate, a coil of 20 turns with a bulb and one AA cell makes perhaps 10 to 20 microtesla at the compass. The needle should turn roughly 15 to 30 degrees. Your numbers will differ. If the bulb does not glow, check the joins. If the needle hardly moves, add turns or bring the tube closer. Stop at once if any wire feels warm. Backup: if you cannot make the coil, use a phone's field-sensor app. Compare the readings next to a steel almirah, a speaker and the middle of the room. Never bring a magnet near the phone."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.1",
+   "value": "Take two readings with the compass turned half a circle, and use the average. Errors that belong to the compass itself turn round with it and cancel."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.1",
+   "value": "Take two readings with the compass turned half a circle, and use the average. Errors that belong to the compass itself turn round with it, so they cancel."
+  },
+  {
+   "op": "set",
+   "path": "maths.4.problem",
+   "value": "A rock formed 3.4 billion years ago still holds a record of a field. Without the dynamo, the field would fade in tens of thousands of years. Say 30,000. How many times longer is the 3.4-billion-year record?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0.p",
+   "value": "A compass lies near a speaker with a magnet inside, and the needle leans away from north. What does it show?"
+  }
+ ]
+}

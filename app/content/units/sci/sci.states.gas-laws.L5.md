@@ -82,7 +82,7 @@ Seal a 10-millilitre syringe with soft clay, then push the plunger in to the 5-m
 - e.g. A bubble of air rising from the bottom of a 10-metre-deep pond is twice as big at the top, because the pressure there is half.
 - e.g. If the gas starts at 100 kilopascals in 12 millilitres, squeezing to 4 millilitres gives 100 times 12 divided by 4, which is 300 kilopascals.
 - **Robert Boyle, in 1662, with Robert Hooke, who built his air pump, and Richard Townley, who is sometimes named beside him:** Boyle published the rule after trapping air in a bent glass tube and adding mercury to squeeze it. Hooke, who made the pump and apparatus, was hired as Boyle's assistant and seldom received credit. Two friends, Henry Power and Richard Townley, had found the same pattern a little earlier.
-- **Franciscus Linus, a Jesuit teacher in England, who disagreed with Boyle:** Linus held that an invisible thread inside the tube held the mercury up, so air was not pushing at all. Boyle answered with the bent-tube test, which a thread could not explain. Many people accepted Boyle's answer because the numbers fitted a simple rule.
+- **Franciscus Linus, an English Jesuit teacher at Liège, who disagreed with Boyle:** Linus held that an invisible thread inside the tube held the mercury up, so air was not pushing at all. Boyle answered with the bent-tube test, which a thread could not explain. Many people accepted Boyle's answer because the numbers fitted a simple rule.
 ### Pulling a plunger out makes the gas push half as hard, and nothing is sucking: the air outside does the pushing · *defined*
 **Definition:** A gas given twice the room pushes half as hard. A difference in pressure makes a push from the high side to the low side. The word suction names the push of the outside air.
 
@@ -98,7 +98,7 @@ Seal the syringe at 5 millilitres, then pull the plunger out to 10 millilitres. 
 Squeezing a gas puts energy into its particles, so the gas heats up. When you push the plunger slowly, this heat leaks through the syringe walls into the air, and the gas stays at room temperature. Boyle's rule then fits. When you push very fast, the heat stays in the gas for a moment. The gas is hotter than the rule assumes, so it pushes harder. Pump up a tyre for a minute and the barrel of the pump becomes warm. Some of that heat is rubbing and some is the squeezed air. The lesson on engines and fridges shows how a diesel engine uses this heat to light its fuel.
 - e.g. Push a syringe to the 5-millilitre mark in one second and hold it. The push you need eases a little over the next few seconds, as the gas gives its extra heat to the walls.
 - e.g. A bicycle pump barrel feels warm after many strokes.
-- e.g. Newton worked out the speed of sound in 1687 by assuming the squeezes in a sound wave keep the temperature steady. His answer, about 298 metres each second, was about 15 per cent too low.
+- e.g. Newton worked out the speed of sound in 1687 by assuming the squeezes in a sound wave keep the temperature steady. His answer, about 298 metres each second, was about 13 per cent too low.
 - **Isaac Newton in 1687 and Pierre-Simon Laplace in 1816:** Newton used Boyle's rule for the squeezes in a sound wave. Laplace saw that the squeezes are so quick that the heat cannot escape, so the air pushes back harder and sound moves faster. His answer matched the measured speed.
 ### Heat a gas that cannot grow and its push rises, by about 1 part in 300 for each degree · *defined*
 **Definition:** For a fixed amount of gas in a fixed volume, the pressure divided by the temperature in kelvin stays the same. A hotter gas pushes harder.
@@ -171,7 +171,7 @@ When someone speaks, the air next to their mouth is squeezed and stretched many 
 - e.g. Sound is slower at the top of a cold mountain than in a warm valley.
 - e.g. A hand drum makes sound when its skin pushes the nearest air, which pushes the next air, one layer after another.
 - **Prashastapada, a philosopher of the Vaisheshika school, writing in India about 1,500 years ago:** Vaisheshika thinkers said sound spreads from its source like ripples on a pond, one after another. This is a wave picture of sound, set out long before the idea was written in terms of air pressure. Their texts held that sound belongs to space rather than air, which is a different view from ours.
-- **Isaac Newton and Pierre-Simon Laplace:** Newton calculated sound's speed by treating the squeezes as slow, and got a number about 15 per cent too low. Laplace said the squeezes are too quick for heat to escape, and his number agreed with measurement.
+- **Isaac Newton and Pierre-Simon Laplace:** Newton calculated sound's speed by treating the squeezes as slow, and got a number about 13 per cent too low. Laplace said the squeezes are too quick for heat to escape, and his number agreed with measurement.
 ### Engineers use the gas rules in syringes, vacuum cleaners, tyre pumps, train brakes and weather balloons · *defined*
 **Definition:** A machine that squeezes a gas, lowers its pressure or lets it grow is using the gas rules. A fall in pressure can carry a signal, and the outside air can do the work.
 
@@ -184,12 +184,12 @@ Each rule gives engineers a tool. Halving the room doubles the push, and a pump 
 **Definition:** Today the flying-particle picture of a gas is accepted, because it explains the gas rules and many measurements. It took about 170 years from Bernoulli's first writing to the proof.
 
 Bernoulli wrote down the flying-particle picture in 1738, yet very few people took it up. Many scientists thought that heat was a fluid that flowed in and out of things, and that gases were made of something smooth. In 1845 John James Waterston sent a paper on particles to the Royal Society in London. A referee dismissed it as nonsense and it was not printed. It was found again in 1891 by Lord Rayleigh and published in 1892, years after Waterston's death. James Clerk Maxwell in 1860 worked out how fast the particles move, and Ludwig Boltzmann carried the idea on. Proof of the particles came in 1905 and 1908.
-- e.g. In 1866, Maxwell, helped by his wife Katherine, measured how air slows a spinning disc. Their result matched the particle picture, and was surprising: the slowing did not depend on how much air was there.
+- e.g. In 1866, Maxwell, helped by his wife Katherine, measured how air slows swinging discs. Their result matched the particle picture, and was surprising: the slowing did not depend on how much air was there.
 - e.g. In 1905 Albert Einstein worked out how tiny grains in water should jiggle if water is made of moving particles. In 1908 Jean Perrin measured the jiggle and it matched.
 - e.g. The lesson on particles in motion tells how, for about a hundred years, many leading scientists doubted that particles were real.
 - **Ernst Mach and Wilhelm Ostwald, around 1900:** These respected scientists held that science should only describe what can be measured, and that nobody had seen a particle. They saw the particle picture as a helpful story, not a fact.
 - **Ludwig Boltzmann, in Austria, from the 1870s:** Boltzmann argued that particles are real and that gas rules follow from their motion. He met strong opposition. Many people think the opposition weighed on him, and he died in 1906 before the proof was accepted.
-- **John James Waterston, a Scottish engineer who worked in India, then at Bombay (now Mumbai):** Waterston served as a naval instructor in the East India Company's service in Bombay, and wrote his paper there. The Royal Society kept the manuscript, and it was found 46 years later.
+- **John James Waterston, a Scottish engineer who worked in India, then at Bombay (now Mumbai):** Waterston worked as a naval instructor in the East India Company's service in Bombay, and later sent his 1845 paper to the Royal Society. The Royal Society kept the manuscript, and it was found 46 years later.
 ### Old Indian and Greek writers on air: something felt but not seen, which can be squeezed · *idea*
 **Definition:** Before gas laws, thinkers in India, Greece and elsewhere asked what air is. Their answers are views, and they tested some of them by squeezing and heating air.
 
@@ -207,7 +207,7 @@ Earlier cards said that no single particle has a pressure. The same goes for tem
 - e.g. A kitchen scale under sand: with a thin trickle of grains, the reading jumps. With a heavy stream, the reading is steady.
 - e.g. A handful of dust grains in a sunbeam jiggle, and a bucket of them would not. This is the Brownian motion seen by Einstein and Perrin.
 - e.g. Tiny machines inside cells work among a few thousand particles at a time, so their pushes are always jumping about.
-- **Rudolf Clausius and Lord Kelvin, in the 1850s:** They defined temperature and pressure for whole bodies, with no particles in the definition. On their view, a single particle has no temperature and the question has no point.
+- **Thermodynamics, as set out by Lord Kelvin and others in the 1850s:** It defines temperature and pressure for whole bodies, with no particles in the definition. On that view, a single particle has no temperature and the question has no point.
 - **Ludwig Boltzmann and later statistical physicists:** Temperature and pressure are averages over many particles. For small crowds the average jumps about, and the same words must be used with care. Where to stop using them is a choice.
 
 ## Mostly agreed
@@ -295,23 +295,23 @@ Selvi akka had come to listen. 'The air up here is thin,' she said. 'Everybody s
 
 Imran thought. 'Up here the air has fewer particles in each cupful. So it pushes on the packet less.'
 
-'Yes. Down in Coimbatore, the air outside pushed on the packet with about 97 kilopascals. Up here, about 73. Inside the packet, the air still pushes at about 97. So the inside pushes harder than the outside, and the packet grows until the two pushes meet. The packet has become a pressure meter. It reads the air outside, and it does not need a number.'
+'Yes. Down in Coimbatore, the air outside pushed on the packet with about 97 kilopascals. Up here, about 73. Inside the packet, the air at first still pushed at about 97. So the inside pushed harder than the outside, and the packet grew until the two pushes nearly met. The packet has become a pressure meter. Its size shows the push of the air outside, with no number needed.'
 
 Gowri looked at the packet. Then she looked at the mountains. 'So the packet is like me,' she said. 'I breathe a bit faster up here too.'
 
-Selvi akka said, very quietly, 'My own breath has been trying to tell me that for fifteen years.'
+Selvi akka said, very quietly, 'I have felt that in my breath for fifteen years.'
 
-Rohini miss nodded. 'Your breath and the packet are reading the same air. The packet answers with its skin, and you answer with your lungs. The air is still about one fifth oxygen, here and in Coimbatore. But oxygen's share of the push is less here, so each breath carries a bit less in.'
+Rohini miss nodded. 'The packet and your breath both change because of the same air. The packet stretches its skin, and you breathe faster. The air is still about one fifth oxygen, here and in Coimbatore. But oxygen's share of the push is less here, so each breath carries a bit less in.'
 
 Gowri held the packet up to the wide misty sky. 'If I open it now,' she said, 'what will happen?'
 
-Nobody answered at once. Everybody pictured the air inside, pushing at ninety-seven, and the air outside, pushing at seventy-three. Then Imran laughed. 'It will go pfft,' he said.
+Nobody answered at once. Everybody pictured the air inside, pushing only a little harder than the air outside, because the stretched skin squeezes it. Then Imran laughed. 'It will go pfft,' he said. 'A very small one.'
 
 Selvi akka put away her pin. 'And then you can eat the crisps,' she said.
 
 Gowri thought about this all the way up to the top. The same push that had made her packet swell was pushing on her chest with every breath, and it was smaller here. She took a long slow breath and counted the hills below.
 
-**For the parent:** The same air that swelled the packet was telling Gowri's lungs something too. A sealed packet and a breathing child can both read how hard the air outside is pushing, one with its skin and one with its breath.
+**For the parent:** The same thin air that swelled the packet made Gowri breathe faster too. A sealed packet and a breathing child both change with the push of the air outside, one in the stretch of its skin and one in her breath.
 
 - Ask: If Gowri opens the packet at the top, which way does the air move, and when does it stop?
 - Ask: Suppose the bus comes back down to Coimbatore with the packet still sealed. What do you think the packet will look like, and why?
@@ -396,13 +396,13 @@ Gowri thought about this all the way up to the top. The same push that had made 
   - Ask: Why must no air leak around the clay? (good: Air getting past the clay would let the gas escape without moving the drop.; The drop only moves if all the extra room goes into the straw.)
   - Note: If you can blow gently into the straw and hear no hiss around the clay, the seal is good. A leak makes the drop stay put. Press the clay on again if needed.
 - **s2 (7 min)**  
-  *Parent does:* Squeeze the bottle gently. Touch the free end of the straw to the coloured water. Let the bottle go slowly, so that a drop of water about 1 centimetre long is drawn into the straw. Lift the straw out of the water. Squeeze the bottle gently again so the drop moves in to about 3 centimetres from the straw's open end. Leave the bottle on the table for 2 minutes, with no hands on it, so the air inside settles to room temperature. Mark where the drop is.  
+  *Parent does:* Squeeze the bottle gently and hold it squeezed. Touch the free end of the straw to the coloured water. Ease the squeeze a little, so that a drop of water about 1 centimetre long is drawn into the straw. Lift the straw out of the water. Now let go of the rest of the squeeze slowly. The outside air pushes the drop in towards the bottle. You want it to stop about 3 centimetres from the clay. If it stops further out, squeeze a little harder next time. If it runs right in, start again. Leave the bottle on the table for 2 minutes, with no hands on it, so the air inside settles to room temperature. Mark where the drop is.  
   *Parent says:* Before we touch the bottle, where is the drop? If it stays still, what does that tell us about the air in the bottle?  
   *Child mode:* Draw in a short drop of coloured water. Put the bottle down for 2 minutes. Mark where the drop sits.
   - Ask: Why do we wait 2 minutes with no hands on the bottle? (good: So the air inside is at room temperature before we start.; Our fingers would warm it. We want a starting place that does not move.)
   - Note: If the drop creeps on its own, the room is changing temperature or the seal leaks. A fan or a window draught can make it creep, so work in a still place. If the drop breaks into two, start again.
 - **s3 (12 min)**  
-  *Parent does:* Wrap both hands around the bottle's body. Do not touch the straw. Hold for 15 seconds, read where the drop is, and record how far it moved from its mark. Put the bottle down for 2 minutes to settle. Then hold for 30 seconds, 60 seconds, and 120 seconds, resting 2 minutes in between. Do each time twice. A good result is a slide of about 5 to 15 centimetres in 60 seconds. If the drop moves less than 2 centimetres, press your hands harder against the bottle or use a bigger straw.  
+  *Parent does:* Wrap both hands around the bottle's body. Do not touch the straw. Hold for 15 seconds, read where the drop is, and record how far it moved from its mark. Put the bottle down for 2 minutes to settle. Then hold for 30 seconds, 60 seconds, and 120 seconds, resting 2 minutes in between. Do each time twice. A slide of about 3 to 15 centimetres in 60 seconds is common. If the drop moves less than 2 centimetres, wrap your hands round more of the bottle, or use a narrower straw.  
   *Parent says:* We are holding the bottle for a longer time each round. Will the drop go twice as far when we hold for twice as long? Why do you think so? Let's see.  
   *Child mode:* Hold the bottle for 15, 30, 60 and 120 seconds with a rest between. Write how far the drop slides.
   - Ask: Does twice the holding time give twice the slide? (good: No. The slide grows more slowly each time, because the air nearly reaches the temperature of the hands.; Not quite. The first seconds warm the air most.)
@@ -412,7 +412,7 @@ Gowri thought about this all the way up to the top. The same push that had made 
   *Parent says:* The drop moved 10 centimetres. What does that tell you about how much the air warmed? Is it warmer or cooler when the drop slides in?  
   *Child mode:* Work out how many kelvin the air warmed. Then wrap a cold damp cloth round the bottle. Watch which way the drop goes.
   - Ask: The drop slid 10 centimetres out. About how many kelvin did the air warm? (good: About 3 kelvin, which is 3 degrees Celsius.; A few degrees, found by 2 millilitres ÷ 200 millilitres × 300.)
-  - Note: The sum uses Charles's rule, extra room divided by room is warming divided by temperature. The temperature of the room in kelvin is about 300. The cold cloth warms the bottle less than it cools it, so the slide inward is small and slow.
+  - Note: The sum uses Charles's rule, extra room divided by room is warming divided by temperature. The temperature of the room in kelvin is about 300. The cold damp cloth cools the air in the bottle, so the drop should slide in towards it. The slide is usually small and slow.
 - **s5 (2 min)**  
   *Parent does:* Say what this test cannot tell us. It cannot give the true air temperature, only a change. A change in the weather's air pressure, a draught or a leak in the clay also moves the drop. Ask what else the child would test.  
   *Parent says:* What could make the drop move even when no hands touch the bottle? How could we tell a real warming from a draught?  
@@ -564,11 +564,11 @@ Gowri thought about this all the way up to the top. The same push that had made 
 7. (write) A friend says a gas pushes only downwards, since it has weight. What could you notice to show the push goes every way?  
    **Answer:** A good answer gives one test, such as a balloon that stays round on every side, a syringe pushed in with a thumb, or a ball that pushes out all over.. *Why:* The push of a gas is the same in every direction, so a balloon stays round and a syringe's push can be felt along the plunger.
 8. (write) Why is pushing a sealed syringe from 10 to 5 millilitres much easier than pushing it from 10 to 2.5?  
-   **Answer:** Half the room needs about 1.8 kilograms of push. A quarter of the room needs about 5.4. The push grows faster than the room shrinks.. *Why:* The push is 1 atmosphere more for each doubling, and squeezing to a quarter makes it four times as big.
+   **Answer:** Half the room needs about 1.8 kilograms of push. A quarter of the room needs about 5.4. The push grows faster than the room shrinks.. *Why:* Halving the room adds 1 atmosphere of extra push. A quarter of the room makes the pressure 4 atmospheres, which is 3 more than the outside air.
 9. (draw) Draw a sealed syringe at 10 millilitres and again at 5 millilitres. Show the air particles and where they hit.  
    **Answer:** Two syringes, the second with the same dots in half the room, with more arrows or hits on the walls of the second one.. *Why:* The same particles in less room hit the walls more often, so the picture shows more hits.
 10. (perspective) Why does squeezing a gas to half its room double its push?  
-   **Answer:** Answers vary. A strong answer says that the flying-particle picture explains warming, since faster particles hit harder, while the spring picture does not say anything about heat.. *Why:* Both pictures predicted the squeeze rule. Only the flying-particle picture also explains what heat does.
+   **Answer:** Answers vary. A strong answer says that in half the room the same particles hit the walls twice as often, so the push doubles. Boyle's spring picture gives the same doubling, but only the particle picture also explains what heat does.. *Why:* Both pictures predicted the squeeze rule. Only the flying-particle picture also explains what heat does.
 11. (mcq) A pump barrel holds 100 millilitres of air at 100 kilopascals. Its outlet is blocked and the plunger is pushed slowly to 25 millilitres. The pressure is about  
    Options: 400 kilopascals / 25 kilopascals / 125 kilopascals / 200 kilopascals  
    **Answer:** 400 kilopascals. *Why:* 100 ÷ 25 = 4, so the push is 4 times as big. Choosing 25 divides the wrong way round.
@@ -670,16 +670,16 @@ Gowri thought about this all the way up to the top. The same push that had made 
    Options: The particles get bigger when squeezed / Squeezing adds new particles to the syringe / The same particles hit the walls more often in less room / The particles get heavier when squeezed  
    **Answer:** The same particles hit the walls more often in less room. *Why:* The number of particles does not change. They have less room, so they meet the walls more often. Each extra hit adds to the push.
 5. (mcq) A rigid sealed bottle of air at 300 kelvin is cooled to 150 kelvin. The push on its walls  
-   Options: stays the same, since the bottle is the same size / falls to half / doubles / falls to nothing  
+   Options: falls to half / stays the same, since the bottle is the same size / doubles / falls to nothing  
    **Answer:** falls to half. *Why:* Pressure in a closed bottle follows the kelvin temperature. Half the kelvin means half the push. Choosing 'the same' forgets that slower particles hit softly and less often.
 6. (mcq) A rigid sealed bottle of air is warmed from 20 degrees Celsius to 40. Does the push inside double?  
-   Options: Yes, because 40 is twice 20 / No, warming a closed bottle changes nothing / Yes, warm air always pushes twice as hard / No. In kelvin it is 293 to 313, about 7 per cent more  
+   Options: Yes, because 40 is twice 20 / No, warming a closed bottle changes nothing / No. In kelvin it is 293 to 313, about 7 per cent more / Yes, warm air always pushes twice as hard  
    **Answer:** No. In kelvin it is 293 to 313, about 7 per cent more. *Why:* Kelvin is the scale for gas sums. Doubling the Celsius number does not double the kelvin number. 313 divided by 293 is about 1.07.
 7. (mcq) Air at 100 kilopascals in 6 litres is squeezed to 2 litres, at one temperature. Which sum gives the new pressure?  
-   Options: 100 × 6 ÷ 2 / 100 × 2 ÷ 6 / 100 + (6 − 2) / 100 × 6 × 2  
+   Options: 100 × 2 ÷ 6 / 100 + (6 − 2) / 100 × 6 × 2 / 100 × 6 ÷ 2  
    **Answer:** 100 × 6 ÷ 2. *Why:* Pressure times volume stays the same, so the new pressure is 100 × 6 ÷ 2 = 300. The first wrong sum shrinks the push when the room has shrunk.
 8. (mcq) A sealed packet has 150 millilitres of air at 100 kilopascals. It goes to a place with 75 kilopascals, at the same temperature. The air takes about  
-   Options: 113 millilitres / 150 millilitres / 200 millilitres / 250 millilitres  
+   Options: 113 millilitres / 200 millilitres / 150 millilitres / 250 millilitres  
    **Answer:** 200 millilitres. *Why:* 100 × 150 ÷ 75 = 200. With less push outside, the air grows. Choosing 113 turns the sum upside down.
 9. (mcq) Why do spray cans warn against leaving them in a hot car?  
    Options: Hot air is heavier, so it breaks the can / Heat adds more gas into the can / The Sun's light squeezes the can / Hotter gas pushes harder on the walls and the can may burst  
@@ -712,7 +712,7 @@ Gowri thought about this all the way up to the top. The same push that had made 
 
 ## Open questions
 - **How few particles does it take before a gas has a pressure and a temperature?** Both words are averages over many particles. Experiments on a few trapped atoms show the averages jumping about. Physicists do not yet agree on where the words should stop being used.
-- **How far can a liquid be pulled before it breaks?** Careful experiments find that clean water can hold a pull of tens to over a hundred times the pressure of the air. The results differ from experiment to experiment, and no simple theory fits all of them. Whether the water in tall trees uses this pulling is still discussed.
+- **How far can a liquid be pulled before it breaks?** Careful experiments find that clean water can hold a pull of hundreds of times the pressure of the air, and in some experiments over a thousand times. The results differ from experiment to experiment, and no simple theory fits all of them. Whether the water in tall trees uses this pulling is still discussed.
 - **What happens to the gas rules when a gas is cooled until its particles nearly stop?** Close to absolute zero, quantum effects take over. Gases such as helium follow rules of their own, and physicists study the point where one set of rules gives way to the other.
 - **Do the gas rules work for a huge cloud of gas held together by its own gravity, such as a star?** Such a cloud can grow hotter when it loses energy, which is the reverse of an ordinary gas. Physicists use special rules for it, and still debate how to describe its heat and temperature in full.
 
