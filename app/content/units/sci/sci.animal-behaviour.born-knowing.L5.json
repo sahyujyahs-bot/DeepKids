@@ -539,24 +539,23 @@
   "read_aloud": true,
   "note": "A made-up story set on a college campus in Chennai. The people are imagined. The science is real: researchers have found that birds in cities often let people come closer than birds of the same kind in quiet places, and that getting used to people and inherited differences may both play a part. Nobody in the story feeds, chases or touches a wild bird.",
   "text": [
-   "Ilakkiya was nine, and on Saturdays she went with her aunt to a college in Chennai. Aunt Revathi studied birds. She wore a floppy cloth hat, carried a notebook, and had one rule. 'We watch,' she said. 'We never chase, never feed and never touch.'",
+   "Ilakkiya was nine, and on Saturdays she went with her aunt to a college in Chennai. Aunt Revathi studied birds. She carried a notebook and had one rule. 'We watch,' she said. 'We never chase, never feed and never touch.'",
    "That morning they sat on a bench near the canteen gate. A common mynah walked across the paving, between the feet of students, as if the students were furniture. A crow tugged at a dropped puri. Nobody flinched, not the students and not the birds.",
    "'They are so calm,' whispered Ilakkiya.",
    "'Why?' asked Aunt Revathi. She opened her notebook.",
    "Ilakkiya thought. 'They have got used to people. Like I got used to my school bag straps. At first the straps hurt, and now I do not feel them.' Her aunt wrote: Guess one. Got used to people.",
-   "After a samosa lunch they walked to the far lake, where the paths were empty. They sat on another bench. A mynah of the same kind was on the path. A gardener appeared at the far end, about as far away as a cricket pitch is long. The mynah lifted off at once and was gone over the trees.",
+   "After lunch they walked to the far lake, where the paths were empty. They sat on another bench. A mynah of the same kind was on the path. A gardener appeared at the far end, about as far away as a cricket pitch is long. The mynah lifted off at once and was gone over the trees.",
    "'Same kind of bird,' said Ilakkiya. 'So the canteen ones learned. Easy.'",
    "'Maybe,' said her aunt. 'Here is a second guess. The canteen birds' mothers and grandmothers may have lived here too. Perhaps the calmer birds raised more young in a busy place, and calm runs in the family.'",
    "'How would you tell?'",
    "'Some scientists have raised young birds from city nests and country nests in exactly the same way, with special permission. They found that part of the difference stayed. But I would never take a wild bird from her nest, and I will not do it now. I will have to find a gentler test.'",
-   "Selvi akka, who ran the canteen, came over with two cups of tea. She had heard everything. 'Let me give you a third guess,' she said. 'My shutter makes a big rattle at six o'clock. Every morning the crows are waiting before it is half up. That is not in their blood. That is my shutter.'",
+   "Selvi akka, who ran the canteen, came over. She had heard everything. 'Let me give you a third guess,' she said. 'My shutter makes a big rattle at six o'clock. Every morning the crows are waiting before it is half up. That is not in their blood. That is my shutter.'",
    "Aunt Revathi laughed and wrote: Guess three. Learned what a sound means.",
    "Ilakkiya looked at the list. 'So it is three guesses,' she said. 'One, they got used to people. Two, they were born a bit calmer. Three, they learned what sounds mean.' She frowned. 'Which one is true?'",
-   "Aunt Revathi tapped her pen on the page. 'There is a fourth voice, and it belongs to the bird. We do not know what the mynah notices, or what a footstep means to her. We can only look at what she does. If we forget that, we start telling stories about her, and the stories are really about us.'",
+   "'There is a fourth voice, and it belongs to the bird. We do not know what the mynah notices, or what a footstep means to her. We can only look at what she does. If we forget that, we start telling stories about her, and the stories are really about us.'",
    "Ilakkiya thought of her school bag strap again. 'My strap did not stop touching me,' she said. 'I just stopped feeling it. But when I switched shoulders, I felt it at once.' 'That is the same test,' said her aunt. 'Get used to something, change it a little, and see whether the old reaction comes back. A bird who has learned that footsteps are harmless should still react to a sound she has never heard.'",
-   "'Perhaps all three,' said her aunt. 'Then they are not three guesses. They are one story with three chapters.'",
    "That afternoon they planned a watching test. They would sit on the canteen bench each morning for two weeks, quiet and still, and write down how near the birds came. If guess one is right, the birds should come a little nearer as the days pass. They would also sit by the lake and see whether the birds there changed. For guess three, they would note which sounds the birds answered, and which they ignored. Not once would they move towards a bird.",
-   "Back on the bench, Ilakkiya watched the mynah by her sandal. The bird tilted her head, picked at something and walked on. 'If I were a bird,' Ilakkiya began, and stopped. 'No. I cannot know what it is like to be her. I only know what she does.'",
+   "Ilakkiya watched the mynah by her sandal. The bird tilted her head, picked at something and walked on. 'If I were a bird,' Ilakkiya began, and stopped. 'No. I cannot know what it is like to be her. I only know what she does.'",
    "Aunt Revathi smiled. 'That,' she said, 'is the first thing a bird scientist learns.'",
    "The mynah took off over the canteen roof. Ilakkiya wondered which of her three guesses had just flown over her head, and whether it could be separated from the other two at all."
   ],
@@ -720,6 +719,1984 @@
    "selective breeding",
    "population",
    "stimulus"
+  ]
+ },
+ "cards_mins": 15,
+ "terms": [
+  {
+   "term": "Behaviour",
+   "meaning": "Anything a living being does, such as walking, singing, hiding or getting used to a sound.",
+   "example": "A crow ducking when a stone is thrown is a behaviour.",
+   "art": "A crow ducking low as a small stone flies past."
+  },
+  {
+   "term": "Innate",
+   "meaning": "Describes a behaviour that shows up without any particular lesson. Another word is inborn.",
+   "example": "A newborn baby gripping a finger put in her palm.",
+   "art": "A newborn's hand closed round an adult's finger."
+  },
+  {
+   "term": "Learned",
+   "meaning": "Describes a behaviour that needed experience to appear or to grow.",
+   "example": "A crow waiting for the canteen shutter to rattle at breakfast time.",
+   "art": "Crows lined up on a wall below a half-raised shutter."
+  },
+  {
+   "term": "Reflex",
+   "meaning": "A quick movement that the body makes by itself, with no thinking, when something sets it off.",
+   "example": "Your eyes blink when a puff of air touches them.",
+   "art": "A close view of an eye closing as a puff of air arrives."
+  },
+  {
+   "term": "Gene",
+   "meaning": "A short stretch of DNA, the instructions kept inside cells, that helps build a body and how it works.",
+   "example": "Genes help decide how a baby's eyes are built.",
+   "art": "A strand of DNA with one stretch shaded in colour."
+  },
+  {
+   "term": "Inherited",
+   "meaning": "Passed from parents to their young through genes.",
+   "example": "Many dogs inherit a thick coat from their parents.",
+   "art": "A thick-coated dog and her puppies with the same coats."
+  },
+  {
+   "term": "Generation",
+   "meaning": "All the young born to one set of parents, then the next young born to them, and so on. Each step from parents to young is one generation.",
+   "example": "Grandparents, parents and children are three generations.",
+   "art": "Three rows of animals, each row the young of the row above."
+  },
+  {
+   "term": "Ancestor",
+   "meaning": "A parent, grandparent or earlier relative far back in a family line.",
+   "example": "Your great-great-grandparents are ancestors of yours.",
+   "art": "A family line drawn as a tree with the oldest at the bottom."
+  },
+  {
+   "term": "Newborn",
+   "meaning": "A baby, or a young animal, in her first hours or days of life.",
+   "example": "A calf that stands within hours of being born is a newborn.",
+   "art": "A calf on shaky legs beside her mother."
+  },
+  {
+   "term": "Experience",
+   "meaning": "What a being has seen, heard, tried or felt in her own life so far.",
+   "example": "A child who has touched a hot tava once has that experience.",
+   "art": "A child pulling her hand back from a tava on a stove."
+  },
+  {
+   "term": "Starting guess",
+   "meaning": "A lean towards some things over others that is there before experience, and that experience can change.",
+   "example": "A bee who has never visited a flower goes more readily to violet or blue.",
+   "art": "A honeybee approaching violet and yellow flowers."
+  },
+  {
+   "term": "Habituation",
+   "meaning": "A lasting drop in how strongly a being reacts to something that keeps happening and does no harm.",
+   "example": "You stop noticing the hum of a fridge after a few minutes.",
+   "art": "A child sitting reading while a fridge hums in the background."
+  },
+  {
+   "term": "Stimulus",
+   "meaning": "Anything that a body can sense and react to, such as a sound, a touch or a light.",
+   "example": "A tap on a steel plate is a stimulus for your ears.",
+   "art": "A spoon tapping a steel plate with sound lines around it."
+  },
+  {
+   "term": "Sensitive period",
+   "meaning": "A stretch of early life when the body is especially ready to be shaped by experience.",
+   "example": "The first years of a child's life are a sensitive period for the wiring of the eyes.",
+   "art": "A timeline of early life with one stretch shaded."
+  },
+  {
+   "term": "Amblyopia",
+   "meaning": "Also called lazy eye. The brain gives less attention to one eye because it sent a poor picture early in life.",
+   "example": "A child with amblyopia may wear glasses or a patch over the stronger eye.",
+   "art": "A child wearing a patch over one eye, drawing."
+  },
+  {
+   "term": "Domestication",
+   "meaning": "The slow change of a kind of animal over many generations of living with people who choose which animals have young.",
+   "example": "Over many generations, dogs became tame partners of people.",
+   "art": "A wolf-like animal on the left and a friendly village dog on the right."
+  },
+  {
+   "term": "Selective breeding",
+   "meaning": "Choosing which animals will have young, so that the young are more likely to show a trait that people want.",
+   "example": "A farmer who keeps only the calmest hens for breeding is doing selective breeding.",
+   "art": "Two hens in a pen and a hand holding a gate open for only one."
+  },
+  {
+   "term": "Population",
+   "meaning": "All the beings of one kind who live in one place.",
+   "example": "All the crows of one city make a population.",
+   "art": "Many crows on rooftops of a city."
+  },
+  {
+   "term": "Flight distance",
+   "meaning": "How close a person can come to a wild animal before she moves away.",
+   "example": "A pigeon at a bus stop may have a flight distance of one step, and a heron in a lake a long way more.",
+   "art": "A person at one end of a path and a bird lifting off at the other end."
+  },
+  {
+   "term": "Species",
+   "meaning": "A kind of living being, whose members can have young together.",
+   "example": "Common mynah is one species and house crow is another.",
+   "art": "A mynah and a crow side by side."
+  },
+  {
+   "term": "Hatchling",
+   "meaning": "A young animal who has just come out of an egg.",
+   "example": "A turtle hatchling crawling down the beach to the sea.",
+   "art": "A tiny turtle crawling on sand towards waves."
+  },
+  {
+   "term": "Imprinting",
+   "meaning": "A kind of learning in a short window of early life, in which a young bird follows the first moving thing she sees.",
+   "example": "A duckling follows the first moving thing she sees after hatching.",
+   "art": "A row of ducklings following a larger shape."
+  },
+  {
+   "term": "Control",
+   "meaning": "The part of a test where nothing is changed, so you can see what would have happened anyway.",
+   "example": "In the Wristband Test, one volunteer keeps her band in the same place as the control.",
+   "art": "Two children rating bands, one moving her band and the other leaving hers."
+  },
+  {
+   "term": "Melody",
+   "meaning": "The rise and fall of a voice or a tune as it moves from high to low notes.",
+   "example": "A question in speech often has a rising melody at the end.",
+   "art": "A wavy line going up and down like a tune."
+  },
+  {
+   "term": "Womb",
+   "meaning": "The place inside a mother's body where a baby grows before birth.",
+   "example": "A baby in the womb can hear voices from the world outside.",
+   "art": "A baby curled inside her mother's body, with sound lines coming in."
+  },
+  {
+   "term": "Nectar",
+   "meaning": "The sweet liquid inside many flowers that bees and other animals drink.",
+   "example": "A honeybee drinks nectar from a flower.",
+   "art": "A honeybee on a flower with a drop of nectar."
+  },
+  {
+   "term": "Pitch",
+   "meaning": "How high or low a sound is.",
+   "example": "A whistle has a higher pitch than a drum.",
+   "art": "A high note drawn as a thin line and a low note as a thick line."
+  },
+  {
+   "term": "Sign language",
+   "meaning": "A language made with the hands, face and body, and seen rather than heard.",
+   "example": "Deaf children in many countries use sign languages that grew up among them.",
+   "art": "Two children signing to each other with their hands."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Born, Learned or Both? 16 cards and 12 answer slips",
+   "mins": 20,
+   "players": [
+    "with a parent",
+    "with friends",
+    "with the family"
+   ],
+   "context": "This is a card game about sorting what a body is born ready to do from what it learns. Many cards have two answers worth defending, so the best part is the argument. You score by choosing well and by explaining.",
+   "setup": [
+    {
+     "caption": "1. Cut out the 16 cards and the answer slips. Each player has three slips: BORN, LEARNED and BOTH.",
+     "art": "Sixteen cards in a pile and three slips in front of each player."
+    },
+    {
+     "caption": "2. The reader reads a card aloud. Everyone else puts one slip face down, then turns it over at the same time.",
+     "art": "Three hands each putting down a slip face down on a table."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "16 two-sided cards: a behaviour on the front, the best answer and why on the back",
+     "items": [
+      {
+       "f": "A newborn baby grips a finger placed in her palm on her first day.",
+       "b": "Best answer: born. This is a reflex that works from birth. Practice does not seem to be needed."
+      },
+      {
+       "f": "A crow waits on a wall each morning for the canteen shutter to rattle.",
+       "b": "Best answer: learned. She learned what the sound means. Her body was ready to notice sounds, but the meaning came from experience."
+      },
+      {
+       "f": "A child in Madurai speaks Tamil and a child in Kolkata speaks Bangla.",
+       "b": "Best answer: both. Every baby is ready to learn a language, and which one she learns comes from the voices she hears."
+      },
+      {
+       "f": "A kitten pounces on a rolling ball the first time she sees one.",
+       "b": "Best answer: both. The pounce is a lean the kitten has from the start, and play makes it better. Born or learned are both worth defending."
+      },
+      {
+       "f": "A child learns to ride a bicycle after a week of wobbles.",
+       "b": "Best answer: learned. Her sense of balance is inborn, but riding needs practice."
+      },
+      {
+       "f": "A young spider who has never met another spider builds a web of her kind's pattern.",
+       "b": "Best answer: born. Webs of a kind have a typical pattern without a teacher. Practice may make them neater, so both is defensible."
+      },
+      {
+       "f": "A dog sits when the grown-up says 'sit' and holds out a hand.",
+       "b": "Best answer: learned. She learned what the word and hand mean through practice."
+      },
+      {
+       "f": "A baby turns her head and opens her mouth when something touches her cheek.",
+       "b": "Best answer: born. This is a reflex that helps a baby find milk."
+      },
+      {
+       "f": "A city mynah walks calmly between people's feet, while a mynah in a quiet field flies off from far away.",
+       "b": "Best answer: both. She may have got used to people, and calm may also run in the family. Scientists think both play a part."
+      },
+      {
+       "f": "A honeybee who has never visited a flower goes towards blue and violet first, then follows whichever colour gives nectar.",
+       "b": "Best answer: both. She starts with a lean, and learning then changes it."
+      },
+      {
+       "f": "You stop feeling your wristband after a few minutes.",
+       "b": "Best answer: learned. This is the simplest kind of learning, getting used to something that stays the same."
+      },
+      {
+       "f": "A newborn baby cries with a melody that is a little like her family's language.",
+       "b": "Best answer: both. Babies hear voices before birth, so the melody has been shaped by what she heard."
+      },
+      {
+       "f": "A sparrow chick opens her beak wide when a parent lands on the nest.",
+       "b": "Best answer: born. Chicks do this without being taught. They get better at telling a parent from other things."
+      },
+      {
+       "f": "A girl blinks when a ball flies towards her face.",
+       "b": "Best answer: born. This is a reflex that protects the eyes. With practice, people can learn to blink less when a ball is not close."
+      },
+      {
+       "f": "A child keeps her hand away from a hot tava after a grown-up warns her.",
+       "b": "Best answer: learned. She learned from the warning. The body's feeling of heat helps her learn it quickly."
+      },
+      {
+       "f": "A baby turtle just out of the egg crawls towards the open, bright sea.",
+       "b": "Best answer: born. Hatchlings usually crawl towards the brightest horizon. No one teaches them."
+      }
+     ]
+    },
+    {
+     "kind": "tokens",
+     "title": "12 answer slips: for 4 players, three slips each",
+     "items": [
+      "BORN",
+      "LEARNED",
+      "BOTH",
+      "BORN",
+      "LEARNED",
+      "BOTH",
+      "BORN",
+      "LEARNED",
+      "BOTH",
+      "BORN",
+      "LEARNED",
+      "BOTH"
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the cards and stack them with the front up. With 3 players, set one card aside so that 15 cards go round evenly. With 2, 4 or 8 players, use all 16.",
+    "The reader reads the front aloud. The other players each put one slip face down, then turn them over together. With 2 players, the reader keeps the back hidden and the other player answers.",
+    "The reader turns the card over and reads the best answer and the reason. A player whose slip matches the best answer scores 2 points. A player who chose BOTH when the best answer was BORN or LEARNED scores 1 point, because mixed answers are usually partly right.",
+    "A player whose slip does not match may give a reason. If the other players agree her reason is good, she scores 1 point.",
+    "The reader changes after every card, in turn round the table. With 2 players the two swap each card. Play all the cards, so every player reads the same number of times.",
+    "At the end, the player with the most points wins. If two or more tie, they share the win and each picks the card they found hardest to decide."
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 4,
+     "context": "This is the first step of the game. Everyone learns the three answers.",
+     "do": "Read the three slips together. Say: BORN means the body does it without a lesson. LEARNED means experience was needed. BOTH means a starting lean and learning work together.",
+     "say": "Many behaviours need both a body and a world, so BOTH will often be a good answer.",
+     "kid": "Practise with the first card."
+    },
+    {
+     "id": "s2",
+     "mins": 14,
+     "context": "Now you play through the cards.",
+     "do": "Take turns reading a card. Put down your slips together, then read the back. Give reasons. Count points on paper.",
+     "say": "Keep the pace. If two answers are both worth defending, say so, and let the best argument win.",
+     "kid": "Read, choose, reveal and argue.",
+     "check": {
+      "t": "mcq",
+      "q": "A kitten pounces on a ball she has never seen. Which answer is hardest to rule out?",
+      "options": [
+       "BOTH, because a lean and practice can work together",
+       "LEARNED only, because she is not a cat yet",
+       "BORN only, because practice never matters"
+      ],
+      "a": 0,
+      "why": "A pounce has a starting lean, and play makes it better."
+     }
+    },
+    {
+     "id": "s3",
+     "mins": 2,
+     "context": "This is the end of the game. You think back.",
+     "do": "Count the points. Ask which card was the hardest to decide, and why.",
+     "say": "Nobody is wrong for choosing BOTH. The real question is how much of each.",
+     "kid": "Pick the card that made you think most."
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Wristband Test: do you stop feeling a band that stays the same?",
+   "mins": 30,
+   "days": 1,
+   "context": "In this experiment you wear a soft band on your wrist and rate, every minute, how much you feel it. You find out whether your body stops noticing something that does not change, and what brings the feeling back. You need two volunteers, so that one can have a change and one can be the control.",
+   "question": "Does a body stop feeling a band that stays the same, and what brings the feeling back?",
+   "predict": "Before you start, write the rating you expect at minute 1 and at minute 10, from 0 (not at all) to 3 (strongly). Say why you think so. Also guess what will happen when the band moves to a new spot.",
+   "fair_test": "Use the same kind of band for everyone, tied in the same way, on the same wrist. Everyone sits quietly and reads or draws for the same ten minutes. Everyone rates at the same moment, silently, on their own paper. Only one thing differs after minute 10: Volunteer 1 moves the band to a new spot, and Volunteer 2 leaves hers as she is, which makes her the control.",
+   "results_table": [
+    "Minute",
+    "Volunteer 1 rating (0 to 3)",
+    "Volunteer 2 rating (0 to 3)",
+    "What was happening"
+   ],
+   "materials": [
+    {
+     "item": "a soft cotton strip about 2 centimetres wide, or a loose cotton hair band, for each volunteer",
+     "qty": 2
+    },
+    {
+     "item": "a clock or phone timer",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for each person",
+     "qty": 3,
+     "buy": "b-notebook"
+    },
+    {
+     "item": "a small bead or a piece of thread to tie a knot, for the extra step",
+     "qty": 1
+    }
+   ],
+   "safety": "Tie each band loosely, so that a finger slides under it. Take it off at once if it hurts or leaves a deep mark. Keep bands and thread away from children under 5, who may chew them.",
+   "record": "Fill the table, one row for each minute from 1 to 10. Then add row 11 for the minute after the change. Draw a graph with minutes across and ratings up, one line for each volunteer.",
+   "setup": [
+    {
+     "caption": "1. Tie a soft strip loosely on each volunteer's left wrist, so a finger slides under it.",
+     "art": "A child tying a soft cloth strip loosely on another child's wrist."
+    },
+    {
+     "caption": "2. Sit and read or draw for ten minutes. Each minute, rate how much you feel the band, from 0 to 3.",
+     "art": "Two children reading, each with a clock between them and a small paper chart."
+    },
+    {
+     "caption": "3. At minute 10 change one volunteer's band to a new spot and leave the other's alone. Rate again.",
+     "art": "One strip being moved to the other wrist while the second child's strip stays put."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "context": "This is the first step of the Wristband Test. You tie the bands and make your guesses.",
+     "do": "Tie a band loosely on the left wrist of each volunteer. Each volunteer writes a guess for minute 1 and for minute 10, and a reason. Draw the results table on paper.",
+     "say": "Notice that the question we ask is about your body, not about the band. The band will not change.",
+     "kid": "Write your guess and your reason. Do not look at the band.",
+     "ask": [
+      {
+       "q": "What do you think you will feel at minute 10?",
+       "good": [
+        "Less than at minute 1, because the body gets used to something that stays the same.",
+        "The same, because the band is still there. Any reason is fine if it is given."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "mins": 12,
+     "context": "This is the main part of the test. You sit quietly for ten minutes and rate the band each minute.",
+     "do": "Start the timer. Everyone reads or draws. At the end of each minute, say 'rate' in a quiet voice. Each person writes 0, 1, 2 or 3 right away, without staring at the band or touching it.",
+     "say": "Do not talk about your numbers until the end, so that nobody copies anybody.",
+     "kid": "Rate quietly each minute, and then go back to your book.",
+     "check": {
+      "t": "mcq",
+      "q": "Why do we avoid staring at the band between ratings?",
+      "options": [
+       "Looking at it would make us notice it more and spoil the test",
+       "Looking at it would tighten it",
+       "The band hides when it is looked at"
+      ],
+      "a": 0,
+      "why": "Attention can bring a feeling back. We want to know what the body does by itself, so everyone keeps their attention on reading or drawing."
+     }
+    },
+    {
+     "id": "s3",
+     "mins": 5,
+     "context": "This is the change step. You find out what brings the feeling back, and you run the control.",
+     "do": "At minute 10, after the rating, Volunteer 1 moves her band to the other wrist, then rates at minute 11. Volunteer 2 leaves her band exactly as it is and rates at minute 11 too. Then Volunteer 2 ties a small knot or a bead in her band, puts it back in the same spot and rates at minute 12.",
+     "say": "Volunteer 2's first rating shows what happens when nothing changes. If it jumps up anyway, being asked may be raising the rating.",
+     "kid": "Rate once more after the change.",
+     "ask": [
+      {
+       "q": "Why does one volunteer keep her band exactly the same at minute 11?",
+       "good": [
+        "So we can see what a rating looks like when nothing changes, and compare.",
+        "She is the control."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "mins": 8,
+     "context": "This is the end of the test. You compare, draw and say what you think.",
+     "do": "Draw the two lines on a graph. Look for the fall over the first minutes and for what happened at minute 11 and 12. Each person writes: what I thought, what I saw, why.",
+     "say": "Be honest if your numbers are messy. People differ and the ratings are only reports.",
+     "kid": "Draw your line. Say what you think brought the feeling back.",
+     "ask": [
+      {
+       "q": "What did the band do, and what did your body do?",
+       "good": [
+        "The band stayed the same. The body noticed it less and less, then more again when something changed."
+       ]
+      },
+      {
+       "q": "What can this test not tell us?",
+       "good": [
+        "What the feeling is like for another person.",
+        "Whether being asked affects the rating, which is why we had a control."
+       ]
+      }
+     ],
+     "think": "Your body stopped sending the news of the band. Where do you think the feeling went?"
+    }
+   ],
+   "backup": "If a band stays at 3 the whole time, use a softer cloth. If a band is never felt, use a slightly rougher cloth, still loose. If one volunteer says they feel nothing different, write that down. It is a real result. Never tie a band tight."
+  },
+  {
+   "id": "e2",
+   "title": "The Repeat-and-Change Test: can a listener tell two sounds apart?",
+   "mins": 25,
+   "days": 1,
+   "context": "In this experiment you ask a volunteer a question without using words. You repeat one sound until she stops noticing it, then you change the sound and see whether her notice returns. Scientists use the same idea to ask babies and animals what they can tell apart. A second round with no change shows what would have happened anyway.",
+   "question": "If a sound repeats until a listener stops noticing it, does a different sound bring her notice back, more than the same sound does?",
+   "predict": "Before you start, guess what the rating will do over 12 taps of the same sound. Then guess what it will do when the sound changes to a different bowl, and what it will do when it does not change.",
+   "fair_test": "Use the same spoon and the same tapping force in every round. Tap once every 2 seconds, counting 'one-and-two' in your head. In Round A, change to a different tone after 12 taps. In Round B, do not change the tone. The listener keeps her eyes closed, and does not know which round it is.",
+   "results_table": [
+    "Taps",
+    "Round A rating (change)",
+    "Round B rating (no change)"
+   ],
+   "materials": [
+    {
+     "item": "a steel plate or thali",
+     "qty": 1
+    },
+    {
+     "item": "a steel bowl or a steel glass with a different tone",
+     "qty": 1
+    },
+    {
+     "item": "a steel spoon",
+     "qty": 1
+    },
+    {
+     "item": "a clock or phone timer",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 2,
+     "buy": "b-notebook"
+    },
+    {
+     "item": "two volunteers, one as the listener and one as the tapper",
+     "qty": 2
+    }
+   ],
+   "safety": "Tap softly so that the plate does not slip or fall. Keep the plate on a table, not on the edge.",
+   "record": "Record the rating after taps 3, 6, 9 and 12, then after taps 13 to 15, for each round. Mark where the change happened in Round A.",
+   "setup": [
+    {
+     "caption": "1. The listener sits with her eyes closed. The tapper sits across the table with a plate and a spoon.",
+     "art": "A child with closed eyes and another child holding a steel spoon above a plate."
+    },
+    {
+     "caption": "2. Tap the plate once every 2 seconds. After every third tap the listener whispers a number from 0 to 3.",
+     "art": "The tapper tapping and the listener whispering a number, with a small chart beside them."
+    },
+    {
+     "caption": "3. After 12 taps, tap a different bowl for 3 taps in Round A, and the same plate in Round B.",
+     "art": "A spoon moving from the plate to a steel bowl."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "context": "This is the first step of the test. You get ready and make your guess.",
+     "do": "Choose who will tap and who will listen. Check that the plate and the bowl sound different. Draw the results table and write your guesses.",
+     "say": "The listener says a number each time, with no other words. 0 means she hardly notices the sound, and 3 means she notices it strongly.",
+     "kid": "Write what you think will happen.",
+     "ask": [
+      {
+       "q": "What will the number do as the same sound repeats?",
+       "good": [
+        "It should go down, because the body gets used to a sound that repeats and does no harm."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "mins": 8,
+     "context": "This is Round A, the change round.",
+     "do": "The listener closes her eyes. Tap the plate softly every 2 seconds. After taps 3, 6, 9 and 12, the listener whispers a number. Write each number. After tap 12, switch to the bowl and tap 3 times. Ask for the number after tap 15.",
+     "say": "Do not say when the change will come.",
+     "kid": "Close your eyes and say a number when asked.",
+     "check": {
+      "t": "mcq",
+      "q": "Why does the listener keep her eyes closed?",
+      "options": [
+       "She cannot see which sound is coming, so only her ears give the answer",
+       "It makes the plate louder",
+       "She should not see the spoon move because it might fall"
+      ],
+      "a": 0,
+      "why": "If she could see the change, her answer would come from her eyes. With eyes closed, her number tells us only about what she hears."
+     }
+    },
+    {
+     "id": "s3",
+     "mins": 7,
+     "context": "This is Round B, the control, with no change in the sound.",
+     "do": "Rest for a couple of minutes. Then run the same round but tap the plate all the way, 15 taps. Ask for a number after taps 3, 6, 9, 12 and 15. If you can, use a different listener who does not know the plan.",
+     "say": "A listener who knows what to expect may pay more attention. A new listener is better.",
+     "kid": "Listen again with your eyes closed.",
+     "ask": [
+      {
+       "q": "What does Round B tell us?",
+       "good": [
+        "What the rating does when nothing changes, so we can tell whether the change in Round A mattered."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "mins": 5,
+     "context": "This is the end of the test. You compare and think.",
+     "do": "Compare the two lines. Did Round A rise at the change while Round B stayed low? Write what you saw and what you think it means.",
+     "say": "If both rose, ask whether the listener was waiting for something. If neither rose, ask whether the two sounds were too alike.",
+     "kid": "Say what you think and why.",
+     "ask": [
+      {
+       "q": "If the rating rose at the change in Round A, what can we say?",
+       "good": [
+        "The listener could tell the new sound from the old one."
+       ]
+      },
+      {
+       "q": "If it did not rise, what can we say?",
+       "good": [
+        "Either she could not tell them apart or she did not care. The test alone cannot tell which."
+       ]
+      }
+     ],
+     "think": "A baby cannot answer in words. How could you use this idea to ask her a question?"
+    }
+   ],
+   "backup": "If the sounds are too alike, tap a very different object, such as a wooden spoon on a table. If the listener's numbers jump about, tap a little longer between ratings. If a listener is bored, count to 6 between taps instead of 2."
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Four questions about one behaviour: watch a pigeon or a crow",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you watch one ordinary behaviour of one bird near your home, and then ask four different questions about it. You see that each question has a different kind of answer, and that 'inborn or learned?' answers only one of them. You watch from a distance and put out no food.",
+   "materials": [
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1,
+     "buy": "b-notebook"
+    },
+    {
+     "item": "a timer or phone clock",
+     "qty": 1
+    },
+    {
+     "item": "small binoculars, optional",
+     "qty": 1,
+     "buy": "b-binoculars"
+    }
+   ],
+   "record": "Four boxes on one page, headed 'What sets it off and how does her body do it?', 'How did it grow in her life?', 'What is it for?' and 'How did her kind come to have it?'. Write your best answer in each, and mark each one 'known' or 'my guess'.",
+   "setup": [
+    {
+     "caption": "1. Find one bird doing something you can see, such as pecking, ducking, or walking away from a person.",
+     "art": "A child at a window looking at a pigeon on a ledge."
+    },
+    {
+     "caption": "2. Write what she does. Then fill four boxes, one for each question.",
+     "art": "A page with four boxes, each with a question at the top."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 10,
+     "context": "This is the first step. You watch one behaviour closely.",
+     "do": "Sit by a window, on a balcony or on a bench at least 5 metres from the bird. Put out no food. Watch for 10 minutes, then write in one sentence one thing she does again and again.",
+     "say": "We are choosing a behaviour we can see, such as ducking away when someone walks by.",
+     "kid": "Write what she does in one sentence."
+    },
+    {
+     "id": "s2",
+     "mins": 15,
+     "context": "Now you ask the four questions of this one behaviour.",
+     "do": "Fill the four boxes. Write 'known' if you or a book can say it, and 'my guess' if you cannot. A guess is fine. A mixed page is the real answer.",
+     "say": "Do not mix the boxes. 'Her mother taught her' answers question two. 'It keeps her safe' answers question three.",
+     "kid": "Answer each question once, in its own box.",
+     "ask": [
+      {
+       "q": "Which of the four boxes could you fill from watching alone?",
+       "good": [
+        "The first one, what sets it off and how the body does it. The others need much longer watching or other studies."
+       ]
+      }
+     ],
+     "think": "Which box was hardest to fill, and what would you need to fill it?"
+    }
+   ],
+   "safety": "Watch from at least 5 metres. Put out no food, and never touch, chase or follow a wild or stray animal.",
+   "backup": "If no bird is near, watch a squirrel or a lizard on a wall from a distance. If nothing shows up, use your own yawn or hiccup. A yawn also has a trigger, a growth, a use and a history."
+  },
+  {
+   "id": "a2",
+   "title": "The Field Fold: why length and width cannot share out an area",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you cut paper fields and find the area, then change one side at a time. You see that area comes from length and width together, so neither can claim a share of it. The same is true of genes and surroundings when they build a behaviour.",
+   "materials": [
+    {
+     "item": "squared paper with 1 centimetre squares",
+     "qty": 2,
+     "buy": "b-squared"
+    },
+    {
+     "item": "a pencil and a ruler",
+     "qty": 1
+    },
+    {
+     "item": "scissors, used by a grown-up or with a grown-up nearby",
+     "qty": 1
+    }
+   ],
+   "record": "A table with columns 'Length', 'Width' and 'Area', and about six rows.",
+   "setup": [
+    {
+     "caption": "1. Draw a field 10 squares long and 6 wide. Count the squares.",
+     "art": "A rectangle on squared paper, with squares shaded."
+    },
+    {
+     "caption": "2. Draw the same field with the width 3. Then width 0. Fill in the table.",
+     "art": "Three rectangles side by side: wide, thin and a line."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 8,
+     "context": "This is the first step. You make a field and find its area.",
+     "do": "Draw a rectangle 10 squares long and 6 wide on squared paper. Count the squares or multiply 10 by 6. Write the area in the table.",
+     "say": "The area is the number of squares inside the field.",
+     "kid": "Count the squares. Write the number."
+    },
+    {
+     "id": "s2",
+     "mins": 12,
+     "context": "Now you change one side at a time and look for a share.",
+     "do": "Make the width 3, then 1, then 0, and then go back to width 6 and make the length 5, then 1, then 0. Fill in the area each time. Try to say how much of the area comes from the length. Then say what happens when length is zero.",
+     "say": "Try the sentence 'half the area came from the length'. See whether it makes sense.",
+     "kid": "Fill in the table and see what happens to the area.",
+     "ask": [
+      {
+       "q": "Can you say how much of the area came from the length alone?",
+       "good": [
+        "No. Change either side to zero and the area is zero, so neither side works alone."
+       ]
+      },
+      {
+       "q": "How is this like a behaviour, a body and a world?",
+       "good": [
+        "With no genes there is no body to behave, and with no surroundings no body can grow, so neither can claim a share of the whole."
+       ]
+      }
+     ],
+     "think": "Is there anything else in your life that needs two things at once, like a field needs length and width?"
+    }
+   ],
+   "backup": "If the squared paper is not at hand, mark a grid on plain paper with a ruler, every centimetre. Use a thick pen, so the squares are easy to count."
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The Tick Diary: five days of getting used to a sound",
+   "days": 5,
+   "mins": 75,
+   "context": "In this project you add a steady, gentle tick to one room at the same time each day. You rate how much you notice it at three moments and find out whether the drop in noticing lasts from one day to the next. On day 5 you change the tick, and see whether noticing returns.",
+   "materials": [
+    {
+     "item": "a kitchen timer or clock that ticks, or a phone metronome with the screen off",
+     "qty": 1,
+     "buy": "b-timer"
+    },
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1,
+     "buy": "b-notebook"
+    },
+    {
+     "item": "a table and a chair in a quiet room",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Start the tick at the same time, for 10 minutes. Rate it at minutes 1, 5 and 10."
+    },
+    {
+     "day": 2,
+     "mins": 15,
+     "what": "Same time, same room, same tick. Rate at minutes 1, 5 and 10."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Same again. Rate at minutes 1, 5 and 10."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Same again. Rate at minutes 1, 5 and 10. Look at the numbers for the first time."
+    },
+    {
+     "day": 5,
+     "mins": 15,
+     "what": "Rate at minutes 1 and 5 with the old tick. At minute 6 change the tick, faster or slower. Rate at minute 7 and 10."
+    }
+   ],
+   "record": "A table with a row for each day and columns for minutes 1, 5 and 10. On day 5 add minutes 7. Draw one graph with 'days' across and the minute-1 rating up. Write whether the drop lasted from day to day.",
+   "setup": [
+    {
+     "caption": "1. Choose a quiet room and a time you can keep every day, such as just after school.",
+     "art": "A child at a small table with a clock that ticks."
+    },
+    {
+     "caption": "2. Rate the tick at minutes 1, 5 and 10 each day, from 0 (not at all) to 3 (strongly).",
+     "art": "A table with five rows for the days and three columns for the minutes."
+    },
+    {
+     "caption": "3. On day 5, change the tick halfway and rate again.",
+     "art": "A hand turning a dial to change the speed of a tick."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "context": "Day 1. You set up and take your first ratings.",
+     "do": "Set the ticking timer on a table in a quiet room. Sit and read or draw. At minutes 1, 5 and 10 write a rating from 0 to 3 without staring at the timer. Switch it off at minute 10.",
+     "say": "Do not change anything over the five days. Same room, same time of day, same tick, same loudness.",
+     "kid": "Rate and write the numbers."
+    },
+    {
+     "id": "p1s2",
+     "mins": 15,
+     "context": "Day 2. You repeat the test, to see whether any getting used to carried over from yesterday.",
+     "do": "Do exactly what you did on day 1. Write your ratings.",
+     "say": "If the minute-1 rating is lower than yesterday, some getting used to has lasted overnight.",
+     "kid": "Rate and write the numbers."
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "context": "Day 3. You repeat again.",
+     "do": "Do exactly the same. Write the ratings.",
+     "say": "Keep the same chair. Keep the same time.",
+     "kid": "Rate and write the numbers."
+    },
+    {
+     "id": "p1s4",
+     "mins": 15,
+     "context": "Day 4. You repeat again, and you look at the numbers.",
+     "do": "Do the same. Then look at the whole table for the first time, and draw the graph of the minute-1 ratings.",
+     "say": "A lasting drop from one day to the next is the proper meaning of habituation.",
+     "kid": "Draw the graph of your first ratings.",
+     "ask": [
+      {
+       "q": "Did the minute-1 rating go down from day to day?",
+       "good": [
+        "If yes, getting used to lasted overnight. If no, it did not, and that is a real finding."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s5",
+     "mins": 15,
+     "context": "Day 5. You change the tick and see whether noticing returns.",
+     "do": "Start the old tick and rate at minutes 1 and 5. At minute 6, change the tick to faster or slower. Rate at minute 7 and 10. Write what you think happened.",
+     "say": "If the rating rose at minute 7, your body had told the new tick from the old one.",
+     "kid": "Rate and write the numbers.",
+     "ask": [
+      {
+       "q": "What does a rise at the change tell us?",
+       "good": [
+        "That the body had got used to the old tick and noticed that the new one was different."
+       ]
+      }
+     ],
+     "think": "What else in your day has stopped being news to you?"
+    }
+   ],
+   "backup": "If you cannot hear the tick, move closer or use a louder timer. If the tick is annoying, make it quieter and shorter, 6 minutes instead of 10. If you miss a day, start again from day 1, because the days must follow each other."
+  }
+ ],
+ "challenges": [
+  {
+   "id": "c1",
+   "title": "The Watching Post: a model for watching birds without changing them",
+   "mins": 40,
+   "problem": "A housing society has a tree where many birds feed, and the children want to watch them. The society also wants nobody to feed the birds, and nobody to come close enough to change how the birds behave. Design a watching post on a paper model that lets 6 children watch the tree.",
+   "constraints": [
+    "Use a scale of 1 centimetre on the paper for 1 metre on the ground.",
+    "The nearest seat must be at least 5 metres from the tree. On the model, that is at least 5 centimetres.",
+    "No food may be put out, and the paths must keep the children away from the tree.",
+    "There must be seats for 6 children and one place for an adult.",
+    "Use only things you have at home, and make a paper model."
+   ],
+   "materials": [
+    {
+     "item": "an A4 sheet of paper as the ground",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "thin card or paper to cut into seats and screens",
+     "qty": 2,
+     "buy": "b-cards"
+    },
+    {
+     "item": "tape or glue",
+     "qty": 1
+    },
+    {
+     "item": "a notebook",
+     "qty": 1,
+     "buy": "b-notebook"
+    }
+   ],
+   "general": [
+    "Draw the tree on the sheet. Mark a circle with a 5 centimetre radius round it, which is the 5 metre zone.",
+    "Put the seats in a row outside the circle, in a place where the sun does not fall in the children's eyes.",
+    "Add a low screen between the seats and the tree, so that the children's movement is hidden from the birds.",
+    "Draw one path that leads to the seats and does not cross the circle."
+   ],
+   "creative": [
+    "Make a curved row of seats with the adult in the middle.",
+    "Make a seat row behind a hedge or a wall, with slits to look through.",
+    "Plan a quiet corner with a clipboard and a pencil for each child.",
+    "Add a rule board: 'Watch. No food. No chasing. No touching.'"
+   ],
+   "your_turn": "Draw your own watching post. Check that every seat is at least 5 centimetres from the tree on your model. Write one reason a bird might behave differently if people sat closer.",
+   "context": "This is a design challenge about watching wild animals safely. Getting used to people can help a bird stay calm, but it can also bring her too close to harm. A good watching post keeps the bird's behaviour her own.",
+   "setup": [
+    {
+     "caption": "1. The problem: a tree with birds, six children and a rule about distance.",
+     "art": "A tree with birds in a courtyard and six children waiting at the edge."
+    },
+    {
+     "caption": "2. Draw a circle of 5 centimetres round the tree on the model, and place the seats outside it.",
+     "art": "A top view of a tree, a drawn circle and seats outside the circle."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 10,
+     "context": "This is the first step. You draw the ground and the tree.",
+     "do": "Draw the tree in the middle of the sheet. Use the ruler and a pencil to draw a circle with a radius of 5 centimetres round it. Everything must stay outside the circle.",
+     "say": "On this scale, 5 centimetres is 5 metres. Why 5 metres? It is a distance that keeps most birds from being disturbed.",
+     "kid": "Draw the tree and the circle."
+    },
+    {
+     "id": "s2",
+     "mins": 20,
+     "context": "Now you design your watching post.",
+     "do": "Cut 6 small paper seats and one larger seat for the adult. Place them outside the circle. Add a screen, a path and a rule board. Move things about until you like it.",
+     "say": "There is more than one good design. Try two.",
+     "kid": "Place your seats and screen.",
+     "check": {
+      "t": "mcq",
+      "q": "A seat is 3 centimetres from the tree on your model. What is wrong?",
+      "options": [
+       "It is only 3 metres from the tree, closer than the 5 metre rule",
+       "It is 30 metres from the tree",
+       "Nothing, because 3 is a small number"
+      ],
+      "a": 0,
+      "why": "On a scale of 1 centimetre for 1 metre, 3 centimetres is 3 metres. The rule needs at least 5 metres."
+     }
+    },
+    {
+     "id": "s3",
+     "mins": 10,
+     "context": "Now you test your post and say what you would change.",
+     "do": "Check each seat with the ruler. Show your design to a friend and ask what they would change. Write what you would change.",
+     "say": "A test is not a failure if it shows something to fix.",
+     "kid": "Test and say one change.",
+     "ask": [
+      {
+       "q": "Why is food not allowed at the watching post?",
+       "good": [
+        "Food would make birds wait for people and bring them closer to harm."
+       ]
+      }
+     ],
+     "think": "What would your watching post look like in a park near you?"
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Four questions and getting used to things (core)",
+   "tier": "core",
+   "mins": 25,
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A monkey cracks a nut on a rock. Which answer says how she learned in her own life?",
+     "opts": [
+      "Her hands grip the nut",
+      "She watched others and practised for months",
+      "It gets her food",
+      "Her ancestors who cracked nuts raised more young"
+     ],
+     "a": 1,
+     "why": "How it grew in one life is about experience, such as watching and practising. The others answer how the body does it, what it is for and what happened over generations.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Scientists ask ____ different questions about one behaviour.",
+     "a": [
+      "four",
+      "4"
+     ],
+     "why": "The four are what sets it off and how the body does it, how it grew in one life, what it is for, and how the kind came to have it.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "You can say that 60 square metres of a 100 square metre field came from its length.",
+     "a": false,
+     "why": "False. Area comes from length and width together, so you cannot give a share to either.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A field is 12 metres long and 5 metres wide. What is its area?",
+     "opts": [
+      "17 square metres",
+      "34 square metres",
+      "120 square metres",
+      "60 square metres"
+     ],
+     "a": 3,
+     "why": "12 × 5 = 60. Adding the sides gives 17, and adding the sides twice gives 34, which is the distance round the edge.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each word to its meaning.",
+     "pairs": [
+      [
+       "Innate",
+       "shows up without a particular lesson"
+      ],
+      [
+       "Learned",
+       "needed experience to appear or to grow"
+      ],
+      [
+       "Habituation",
+       "a lasting drop in reaction to a harmless repeat"
+      ],
+      [
+       "Generation",
+       "the step from parents to their young"
+      ]
+     ],
+     "a": "pairs as given",
+     "why": "These words appear throughout the lesson.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each study idea by the kind of evidence it gives.",
+     "cats": [
+      "Breeding",
+      "Comparing places",
+      "Testing newborns"
+     ],
+     "items": [
+      [
+       "Keep only the calmest hens and breed them each time",
+       "Breeding"
+      ],
+      [
+       "Compare hatchlings of one kind from a wet island and a dry island",
+       "Comparing places"
+      ],
+      [
+       "Test chicks on the day they hatch, before they have seen anything",
+       "Testing newborns"
+      ],
+      [
+       "Keep two lines of mice, one from the boldest and one from the shyest",
+       "Breeding"
+      ]
+     ],
+     "a": "as given",
+     "why": "Breeding gives evidence over generations. Comparing places shows differences from region to region. Testing newborns shows what is there before experience.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of the Wristband Test in order.",
+     "a": [
+      "The band feels strong at minute 1",
+      "Ratings fall over the minutes",
+      "You move the band to a new spot",
+      "The feeling comes back"
+     ],
+     "why": "The feeling is strong at first, then fades as the body gets used to the band, and comes back with a change.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "In the Wristband Test, the band did not change. What did?",
+     "lines": 2,
+     "a": "How much my body noticed the band. It got used to the band, then noticed again at a new spot.",
+     "why": "The change was in the body's reaction, not in the band.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw a graph for the Wristband Test: minutes across, rating up. Show a rating that falls, then rises when the band is moved.",
+     "a": "A line that starts high, falls over about ten minutes, then jumps up after the move.",
+     "why": "A fall shows getting used to the band, and a rise shows that a change brought the feeling back.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Is a city mynah calm because she got used to people, or because her parents were calm?",
+     "views": [
+      {
+       "who": "One view",
+       "says": "She learned over weeks that footsteps do no harm, so she stopped reacting."
+      },
+      {
+       "who": "Another view",
+       "says": "Calmer birds raised more young in busy places, so calm became common over generations."
+      }
+     ],
+     "ask": "Which do you think matters more, and what would you need to test it?",
+     "a": "Answers vary. A good answer says that both may play a part and says what a test would need, such as watching one bird over time and comparing places.",
+     "why": "Both explanations can be true together, and a fair test would try to tell them apart.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A wild monkey who takes food from visitors is safe because she is used to people.",
+     "a": false,
+     "why": "False. Being used to people can bring her closer to vehicles and bags, and that can hurt her.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A baby looks at the same picture ten times and looks shorter each time. What does this tell us?",
+     "opts": [
+      "The picture is broken",
+      "She is tired of all pictures",
+      "She has got used to the picture",
+      "She cannot see the picture"
+     ],
+     "a": 2,
+     "why": "A drop in looking time for a repeated picture is getting used to it.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "A bed is 9 metres by 4 metres. Cut the length to half. What is the new area in square metres?",
+     "a": "18",
+     "why": "Half of 9 is 4.5. 4.5 × 4 = 18 square metres.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Write two rules for watching wild animals safely.",
+     "lines": 2,
+     "a": "Stay far away and do not touch. Put out no food. Do not follow or chase.",
+     "why": "Food, following and closeness change what the animal does and may put her in danger.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Blinking when a ball comes near, gripping a finger, sucking milk, riding a bicycle.",
+     "a": "Riding a bicycle, because it has to be learned. The others work from birth.",
+     "why": "Blinking, gripping and sucking are reflexes that work from the start.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Breeding, places and newborns (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Pigeon keepers pair only the best tumblers. After many generations, chicks tumble more, even in new lofts. What does this suggest?",
+     "opts": [
+      "Genes help shape tumbling",
+      "Tumbling is learned only",
+      "Lofts do not matter at all",
+      "Pigeons change their minds"
+     ],
+     "a": 0,
+     "why": "A change over generations, in new surroundings, points to genes. It does not show that learning plays no part.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Two lines of mice are bred, one from bold parents and one from shy parents. Which must be the same in a fair test?",
+     "opts": [
+      "Their parents",
+      "Their behaviour at the start",
+      "How many young they have",
+      "Their care, food and surroundings"
+     ],
+     "a": 3,
+     "why": "If the care differs, we cannot tell whether genes or care made the difference.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Raising two lines in the same surroundings proves the behaviour is entirely inborn.",
+     "a": false,
+     "why": "False. It shows genes matter. The behaviour may still change with experience.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "A breeder chooses calm dogs. Puppies also turn out with floppy ears. Why might this happen?",
+     "lines": 2,
+     "a": "Genes affect many traits at once, so choosing one behaviour can change others too.",
+     "why": "One gene can affect more than one thing in a body, so a change in one trait can come with another.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each by whether its parts can be shared out.",
+     "cats": [
+      "Cannot be split into shares",
+      "Can be split into shares"
+     ],
+     "items": [
+      [
+       "The area of a rectangle from length and width",
+       "Cannot be split into shares"
+      ],
+      [
+       "500 pupils: boys plus girls",
+       "Can be split into shares"
+      ],
+      [
+       "A seed's growth that needs seed and soil together",
+       "Cannot be split into shares"
+      ],
+      [
+       "Total marks from test one plus test two",
+       "Can be split into shares"
+      ]
+     ],
+     "a": "as given",
+     "why": "When parts add up, each can have a share. When they work together, as length and width do, no share can be named.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each word to a scene.",
+     "pairs": [
+      [
+       "Stimulus",
+       "a tap of a spoon on a plate"
+      ],
+      [
+       "Habituation",
+       "you stop hearing the fan"
+      ],
+      [
+       "Control",
+       "a volunteer whose band is not changed"
+      ],
+      [
+       "Sensitive period",
+       "a stretch of early life when experience shapes the brain strongly"
+      ]
+     ],
+     "a": "pairs as given",
+     "why": "Each word names a part of what you did or read about.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Which would most likely bring back a feeling you had stopped noticing?",
+     "opts": [
+      "Staring at the band for a long time",
+      "Moving the band to a new spot",
+      "Waiting for another ten minutes",
+      "Tying it even looser"
+     ],
+     "a": 1,
+     "why": "A change brings the feeling back. Waiting longer makes getting used to it stronger.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put a getting-used-to test on a baby in order.",
+     "a": [
+      "Show the same picture many times",
+      "Looking time falls",
+      "Show a new picture",
+      "Looking time rises, so she tells them apart"
+     ],
+     "why": "First the baby gets used to the old picture. Then a new picture brings her interest back.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Why can getting-used-to tests work with babies and animals who cannot talk?",
+     "lines": 2,
+     "a": "They show it by what they do, such as sucking or looking. No words are needed.",
+     "why": "A change in sucking or looking time shows what a body can tell apart.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Should people feed friendly wild monkeys at a temple?",
+     "views": [
+      {
+       "who": "Some visitors",
+       "says": "Giving food is a kindness, and it is what many people at the temple have always done."
+      },
+      {
+       "who": "Forest and wildlife officers",
+       "says": "Fed monkeys lose fear of vehicles and bags, and may be hurt. It is better to watch and give nothing."
+      }
+     ],
+     "ask": "What could a visitor do instead, and why?",
+     "a": "Answers vary. A good answer weighs kindness against harm and suggests watching from a distance.",
+     "why": "Both views come from caring. The question is which choice protects the monkeys.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "Neither the length nor the width of a field owns part of its ____.",
+     "a": [
+      "area"
+     ],
+     "why": "Area is made by length and width together.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "You are watching a langur from a roadside and she walks towards you. What is the best step?",
+     "opts": [
+      "Keep any food in a closed bag and step back calmly",
+      "Hold out food to calm her",
+      "Stare at her to stop her",
+      "Run away fast"
+     ],
+     "a": 0,
+     "why": "Food draws her closer. Calmly stepping back keeps both of you safe.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "In a made-up test, 14 of 40 pups come to a hand in generation 6. What percent is that?",
+     "a": "35",
+     "why": "14 ÷ 40 = 0.35, which is 35 percent.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "If a behaviour is inborn, it cannot change with experience.",
+     "a": false,
+     "why": "False. A starting lean can be changed by learning, as with a bee who leans to violet and then follows what pays.",
+     "outcome": 0
+    },
+    {
+     "t": "draw",
+     "p": "Draw a kitten pouncing with four labels: what sets it off, how it grew, what it is for, and how the kind came to have it.",
+     "a": "A kitten pouncing at a string with four labels, one for each question.",
+     "why": "Each of the four questions has its own answer, and all four can be true together.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty claims and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A newspaper says, 'Scientists find the gene for shyness in mice.' What is wrong with this?",
+     "opts": [
+      "Mice cannot be shy",
+      "Genes never affect behaviour",
+      "Most behaviours involve many genes, each with a small effect",
+      "Behaviour is always learned"
+     ],
+     "a": 2,
+     "why": "A single gene seldom decides a whole behaviour. Many genes each add a small push.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "In a study, 40 percent of the difference in reading scores among 1,000 children goes with genes. So 40 percent of each child's reading comes from her genes.",
+     "a": false,
+     "why": "False. The 40 percent is about differences across a group. It cannot be applied to one child.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Why can't we split a field's area between length and width, yet we can split a school's pupils between boys and girls?",
+     "opts": [
+      "Area comes from multiplying, and pupils come from adding",
+      "Fields are bigger than schools",
+      "Area is not a number",
+      "Pupils are living"
+     ],
+     "a": 0,
+     "why": "Parts that add up have shares. Parts that multiply, or work together, do not.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "The fridge hum stops being noticed, yet a sudden silence is noticed at once. Why?",
+     "lines": 2,
+     "a": "A change brings attention back. The silence is a change from the hum.",
+     "why": "Getting used to a steady sound makes us notice change, not the sound itself.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out as a way of asking a baby a question? Sucking rate, looking time, heart rate, pointing to the answer.",
+     "a": "Pointing to the answer, because a young baby cannot do it. The others are things she can do.",
+     "why": "Getting-used-to tests use what a baby can already do.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "In the Wristband Test, both volunteers' ratings fell. At minute 11, Volunteer 1's band was moved and Volunteer 2's stayed. Both ratings rose by the same amount. What should you conclude?",
+     "opts": [
+      "The move made all the difference",
+      "The band was lighter",
+      "Volunteer 2 moved her band too",
+      "Being asked may raise ratings, so the move may not have mattered"
+     ],
+     "a": 3,
+     "why": "The control rose as much as the changed band, so being asked is a likely cause.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A city bird is calm. Describe one way to find out whether her calm is learned or inherited, without touching a wild bird.",
+     "lines": 3,
+     "a": "Watch the same bird over many weeks to see if she gets calmer, and compare birds in busy and quiet places. A stronger test would raise young the same way, but that needs special permission.",
+     "why": "Watching over time tests learning. Raising young alike tests inheritance.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "If breeding can make a fox tamer, is tameness about the fox or about people's choices?",
+     "views": [
+      {
+       "who": "One view",
+       "says": "It is about the fox, because her genes changed over generations."
+      },
+      {
+       "who": "Another view",
+       "says": "It is about both. People chose the foxes, and the foxes' genes did the rest."
+      }
+     ],
+     "ask": "Which do you agree with more, and why?",
+     "a": "Answers vary. A good answer says that choices and genes work together.",
+     "why": "People's choices changed which genes were passed on, so both views carry some truth.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "A hall is 20 metres by 15 metres. A rug is 3 metres by 2 metres. How many rugs would cover the hall, with no gaps?",
+     "a": "50",
+     "why": "20 × 15 = 300. 3 × 2 = 6. 300 ÷ 6 = 50.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "To ask a baby a question, show her the same thing until she stops ____.",
+     "a": [
+      "reacting",
+      "looking",
+      "responding"
+     ],
+     "why": "Then show something new to see whether she reacts again.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each study idea to the question it can answer.",
+     "pairs": [
+      [
+       "Breeding two lines",
+       "Do genes help shape it?"
+      ],
+      [
+       "Raising young the same way",
+       "Does the difference stay when care is equal?"
+      ],
+      [
+       "Testing newborns before experience",
+       "Is there a lean before learning?"
+      ],
+      [
+       "A getting-used-to test",
+       "Can she tell these two things apart?"
+      ]
+     ],
+     "a": "pairs as given",
+     "why": "Each design is built to answer one kind of question.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why might a very calm wild animal be at more risk?",
+     "opts": [
+      "Calm animals cannot run",
+      "She may go closer to roads and people",
+      "Calm animals live longer",
+      "Calm animals are always ill"
+     ],
+     "a": 1,
+     "why": "Losing fear of people can bring an animal to places where she may be hurt.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A being who has stopped reacting to a sound has stopped hearing it.",
+     "a": false,
+     "why": "False. She may still hear it. What dropped was her reaction, which comes back when the sound changes.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put the field argument in order.",
+     "a": [
+      "Write area = length × width",
+      "Make the width zero and see the area is zero",
+      "Make the length zero and see the area is zero",
+      "Say that neither side owns a share of the area"
+     ],
+     "why": "Each step shows that neither side works alone, so no share can be named.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw a safe watching spot. Show where you sit, where the bird is, the distance between you and what is not there.",
+     "a": "A seat far from a tree with a bird, a labelled distance of at least 5 metres, and no food.",
+     "why": "A safe spot keeps the bird's behaviour her own.",
+     "outcome": 5
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A crow ducks when a stone is thrown. Which answer says what her ducking is for?",
+   "opts": [
+    "Her eyes pick up the motion",
+    "A scare when she was young shaped it",
+    "It keeps her from being hit",
+    "Crows whose ancestors ducked left more young"
+   ],
+   "a": 2,
+   "why": "What is it for? The crow stays safe. The other options answer how the body does it, how it grew in her life and how the kind came to have it.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Meena says, 'Once we call a behaviour inborn, we know all about it.' What is missing?",
+   "opts": [
+    "Its trigger, its use and its history in the kind",
+    "Nothing, inborn explains it all",
+    "Only how many genes it has",
+    "Only the animal's name"
+   ],
+   "a": 0,
+   "why": "Inborn or learned answers only how it grows in one life. A behaviour still has a trigger, a use and a history over many generations.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A field is 8 metres long and 5 wide. Why can't we say how much of its area the length made?",
+   "opts": [
+    "Make either side zero and the area is zero, so both work together",
+    "The length is bigger so it made more",
+    "Area comes only from the width",
+    "Only fields larger than 10 metres have shares"
+   ],
+   "a": 0,
+   "why": "Area is length times width. Neither works alone. Behaviour is like this too, with genes and surroundings building it together.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Which question can scientists study sensibly?",
+   "opts": [
+    "How much of the difference in speed among 100 children goes with genes?",
+    "How much of Asha's own speed comes from her genes?",
+    "Which half of Asha is gene and which half is world?",
+    "How many genes make one run?"
+   ],
+   "a": 0,
+   "why": "Scientists can compare differences across a group. They cannot cut one child's speed into a gene part and a world part.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "On a made-up farm, a breeder chooses only the calmest hens for breeding. After 8 generations, chicks raised in the same way are calmer than the first ones. What does this show?",
+   "opts": [
+    "Genes helped shape calmness",
+    "Calmness is entirely inborn and never learned",
+    "The chicks learned from their mothers",
+    "Smaller flocks are calmer"
+   ],
+   "a": 0,
+   "why": "If the care was the same, a change over generations points to genes. It does not say that calmness is wholly inborn.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Newborn tadpoles are tested on the day they hatch, before eating. Those from a pond rich in mosquito larvae react more to larva scent. What is the best reading?",
+   "opts": [
+    "They learned the scent from eating larvae",
+    "All tadpoles must react the same",
+    "A lean to react may be inherited and may differ between ponds",
+    "Pond water teaches them in seconds"
+   ],
+   "a": 2,
+   "why": "They had no chance to learn it by eating. So the difference points to an inherited lean. More tests would still be needed.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Dev stops hearing a new wall clock's tick after three days. Today the tick is a little faster and he notices it at once. What does this show?",
+   "opts": [
+    "His ears are damaged",
+    "He got used to the old tick and his body can tell the new one from the old",
+    "Clocks cannot be heard after three days",
+    "He is not paying attention to anything"
+   ],
+   "a": 1,
+   "why": "He got used to the old tick, a drop in reaction. The change brought noticing back, so he can tell the two apart.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "In the Wristband Test, one volunteer kept her band unchanged and still rated at minute 11. Why?",
+   "opts": [
+    "To make her feel the band less",
+    "To keep the band warm",
+    "To make the other volunteer feel more",
+    "To see whether being asked raises ratings even when nothing changes"
+   ],
+   "a": 3,
+   "why": "A control shows what happens anyway. If her rating rose without a change, being asked may explain part of the other volunteer's rise.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A scientist wants to know whether a three-month-old baby can tell a bell from a flute. The baby cannot talk. What could she do?",
+   "opts": [
+    "Ask the baby's carer what the baby thinks",
+    "Play the flute once and watch",
+    "Play the bell until the baby loses interest, then play the flute",
+    "Play both together and hope"
+   ],
+   "a": 2,
+   "why": "A drop in interest, then a rise at the new sound, shows that the baby can tell the two apart. Playing once tells us nothing about getting used to something.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A baby looks less and less at a red circle. A red square gets little more attention. A green circle gets a long look. What does this suggest?",
+   "opts": [
+    "She tells green from red but treats circle and square as alike",
+    "She cannot see colour",
+    "She likes circles more than squares",
+    "She tells circle from square but not colour"
+   ],
+   "a": 0,
+   "why": "A long look returns for the green circle, so colour matters to her. The square brought little, so she treated the shape as much the same.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Which is the safest way to watch a wild animal?",
+   "opts": [
+    "Hold out a little food so she stays still",
+    "Follow her a little to see where she goes",
+    "Go close for a photo if she seems calm",
+    "From a distance, quietly, with no food and no touching"
+   ],
+   "a": 3,
+   "why": "Food, following and closeness change what the animal does. Watching from far away keeps her behaviour her own.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A langur has grown used to people and sits calmly near a busy road. A visitor says this means she is safe. What is a better view?",
+   "opts": [
+    "Calm animals are never hurt by traffic",
+    "Her calm may bring her closer to vehicles and to harm",
+    "Langurs cannot be hurt by cars",
+    "She is safe because people are kind"
+   ],
+   "a": 1,
+   "why": "Losing fear of people can take an animal near roads, bags and food, and that can hurt her.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A volunteer's ratings go 3, 3, 2, 1, 1, 0 over six minutes while the band stays the same. What was changing?",
+   "opts": [
+    "How much her body noticed the band",
+    "The band got looser by itself",
+    "The band got lighter",
+    "The room got colder"
+   ],
+   "a": 0,
+   "why": "The band stayed the same, and her body noticed it less. That is getting used to something.",
+   "outcome": 3
+  }
+ ],
+ "applications": [
+  "Doctors treat a lazy eye early in childhood with glasses or a patch, because the brain's wiring for sight is still being shaped then.",
+  "Researchers use getting-used-to tests, with looking time or sucking, to study what babies who cannot speak are able to tell apart.",
+  "Forest and wildlife officers in many places ask visitors not to feed wild monkeys or deer, because fed animals lose their fear of vehicles and people.",
+  "Schools that train guide dogs choose calm, steady dogs for breeding and then train the puppies, which uses both an inherited part and a learned part.",
+  "Planners of classrooms and hospitals know that people stop noticing steady background noise but are disturbed by sudden changes, so they avoid sudden loud sounds."
+ ],
+ "spotted": [
+  {
+   "text": "Watch pigeons or crows at a busy bus stop. Notice how close a bird lets people pass before she hops or flies, and compare with a bird in a quiet lane. Keep your distance and put out no food.",
+   "art": "A pigeon at a bus stop between feet, and a pigeon in a quiet lane lifting off."
+  },
+  {
+   "text": "At home, notice the fan, the fridge or a clock tick. When did you last hear it? Switch the fan off for a moment and notice how fast the silence reaches you.",
+   "art": "A child at a table looking up as a fan stops."
+  },
+  {
+   "text": "When you walk into a kitchen from outside, notice the smell of mustard seeds in hot oil. By the end of the meal, notice that you no longer smell it.",
+   "art": "A child walking into a kitchen and breathing in as a pan sizzles."
+  },
+  {
+   "text": "Watch a street dog or a cat on a wall meet a new thing, such as a plastic bag blown by the wind. Notice whether she looks, steps back or returns later. Keep a distance and do not call or feed.",
+   "art": "A cat on a wall watching a plastic bag move along the road."
+  },
+  {
+   "text": "Notice a new school bag strap, a new pair of slippers or a new watch. They feel strong on day one and are forgotten by week two. Move the strap to the other shoulder and feel it again.",
+   "art": "A child shifting a bag strap from one shoulder to the other."
+  }
+ ],
+ "ask_kids": [
+  "Which sound at home have you stopped hearing? What would bring it back?",
+  "When you try a new food, how do you decide whether you like it? Does your answer change after a few tries?",
+  "If you could ask a young bird one question, what would it be? How could you find out without words?",
+  "Which of your skills did you learn by watching someone, and which did you just do the first time?"
+ ],
+ "jokes": [
+  {
+   "j": "Why is the same joke less funny the third time?",
+   "a": "Because by the third time you have got used to it."
+  },
+  {
+   "j": "Why do scientists ask four questions about a kitten's pounce?",
+   "a": "Because one question can't catch a kitten."
+  },
+  {
+   "j": "Why did the baby not need a lesson to grip a finger?",
+   "a": "She was born with a good hold on things."
+  },
+  {
+   "j": "What is a pigeon's favourite lesson at school?",
+   "a": "Habit-you-ation, where she gets used to you."
+  },
+  {
+   "j": "Why did the scientist tie a knot in the wristband?",
+   "a": "To give her skin some news."
+  },
+  {
+   "j": "Why can't you ask which ingredient made the dosa batter rise?",
+   "a": "Because they all rose to the occasion."
+  },
+  {
+   "j": "What do you call a canteen shutter that crows always wait for?",
+   "a": "A breakfast bell that nobody bought."
+  },
+  {
+   "j": "Why did the bird scientist sit so far from the bird?",
+   "a": "The best seat for watching is the one that changes nothing."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A field is 10 metres long and 6 wide. A second field is the same length but 3 metres wide. How many times bigger is the first field's area?",
+   "answer": "2 times",
+   "explain": "10 × 6 = 60 and 10 × 3 = 30. 60 ÷ 30 = 2. Doubling one side doubles the area.",
+   "math_unit": "math.geometry.area.L5",
+   "how": "a2",
+   "context": "In the Field Fold you changed one side at a time.",
+   "why_maths": "A product changes in a pattern when one side changes. This is why no side can claim a share."
+  },
+  {
+   "problem": "Here are made-up Wristband Test ratings for minutes 1 to 10: 3, 3, 2, 2, 2, 1, 1, 1, 1, 1. Find the average for minutes 1 to 3 and for minutes 8 to 10. By how much did the average drop?",
+   "answer": "From about 2.7 to 1, a drop of about 1.7",
+   "explain": "Minutes 1 to 3: 3 + 3 + 2 = 8, and 8 ÷ 3 is about 2.7. Minutes 8 to 10: 1 + 1 + 1 = 3, and 3 ÷ 3 = 1. 2.7 − 1 = 1.7.",
+   "math_unit": "math.data.averages.L5",
+   "how": "e1",
+   "context": "In the Wristband Test you rated the band each minute.",
+   "why_maths": "Averages of a few minutes smooth out one odd rating, so we can see whether getting used to the band is real."
+  },
+  {
+   "problem": "In a made-up test, 2 of 40 pups came to a hand in generation 1 and 14 of 40 in generation 6. What percent came in each, and by how many percentage points did it rise?",
+   "answer": "5 percent and 35 percent, a rise of 30 percentage points",
+   "explain": "2 ÷ 40 = 0.05, which is 5 percent. 14 ÷ 40 = 0.35, which is 35 percent. 35 − 5 = 30.",
+   "math_unit": "math.fractions.percentages.L5",
+   "how": "e1",
+   "context": "Breeding studies track the share of young who show a trait in each generation.",
+   "why_maths": "A percent lets you compare groups of the same size or different sizes fairly."
+  },
+  {
+   "problem": "A watching post must be at least 5 metres from a tree. On a model with 1 centimetre for 1 metre, what is the least distance between the tree and a seat? On a model with 1 centimetre for 2 metres, what is it?",
+   "answer": "5 centimetres, then 2.5 centimetres",
+   "explain": "At 1 centimetre for 1 metre, 5 metres is 5 centimetres. At 1 centimetre for 2 metres, 5 metres is 5 ÷ 2 = 2.5 centimetres.",
+   "math_unit": "math.ratio.scale.L5",
+   "how": "c1",
+   "context": "In the Watching Post challenge you drew a scale model.",
+   "why_maths": "A scale lets a small drawing stand for a real distance, so the rule can be checked on paper."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.animal-behaviour.L5",
+  "title": "Every Creature Has a Way",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "The farm-fox experiment on tameness",
+   "channel": "to be chosen: BBC, NOVA or TED-Ed",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how foxes bred for tameness changed over generations.",
+   "check": "Find a short clip and check the title and the description. Avoid fan edits and any 'alpha' framing."
+  },
+  {
+   "title": "How babies' senses develop before birth",
+   "channel": "to be chosen: TED-Ed or BBC",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To hear how a baby's ears work before she is born.",
+   "check": "Find a short clip suitable for children, and check the title and description."
+  },
+  {
+   "title": "City birds and getting used to people",
+   "channel": "to be chosen: BBC or Indian wildlife channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To watch birds near people and think about calm and distance.",
+   "check": "Check that nobody feeds, chases or touches a wild bird in the film."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-notebook",
+   "item": "A small notebook and a pencil, about ₹40.",
+   "kind": "stationery",
+   "why": "For the ratings tables, the bird watch and the Tick Diary.",
+   "url": "https://www.amazon.in/s?k=pocket+notebook",
+   "used_in": [
+    "e1",
+    "e2",
+    "a1",
+    "p1",
+    "c1"
+   ]
+  },
+  {
+   "id": "b-squared",
+   "item": "Squared paper, about ₹30 for a small pad.",
+   "kind": "stationery",
+   "why": "For the Field Fold. A ruler and plain paper also work.",
+   "url": "https://www.amazon.in/s?k=graph+paper+pad",
+   "used_in": [
+    "a2"
+   ]
+  },
+  {
+   "id": "b-cards",
+   "item": "Card sheets or thick paper for printing, about ₹50 for 10 sheets.",
+   "kind": "stationery",
+   "why": "For the 16 cards and 12 slips of the game, and the model for the Watching Post.",
+   "url": "https://www.amazon.in/s?k=a4+card+sheets",
+   "used_in": [
+    "g1",
+    "c1"
+   ]
+  },
+  {
+   "id": "b-timer",
+   "item": "A ticking kitchen timer, about ₹150 to ₹300.",
+   "kind": "tool",
+   "why": "For the Tick Diary. A phone metronome with the screen off or an old wind-up clock also works.",
+   "url": "https://www.amazon.in/s?k=kitchen+timer+mechanical",
+   "used_in": [
+    "p1"
+   ]
+  },
+  {
+   "id": "b-binoculars",
+   "item": "Small binoculars, about ₹600 to ₹1,200, optional.",
+   "kind": "tool",
+   "why": "For watching birds from far enough away not to disturb them.",
+   "url": "https://www.amazon.in/s?k=kids+binoculars",
+   "used_in": [
+    "a1"
+   ]
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Name one thing a newborn baby can do without being taught.",
+   "a": "Cry, suck, grip or turn towards a touch on her cheek."
+  },
+  {
+   "q": "Name one thing you did today that you had to learn.",
+   "a": "Answers vary, for example reading, tying shoelaces or riding a bicycle."
+  },
+  {
+   "q": "What happens to a smell if you stay in a room for a long time?",
+   "a": "You stop noticing it."
+  },
+  {
+   "q": "Why can't we ask a baby bird what she is thinking?",
+   "a": "She cannot talk, so we watch what she does."
+  },
+  {
+   "q": "A field is 6 metres long and 4 metres wide. What is its area?",
+   "a": "24 square metres."
+  },
+  {
+   "q": "Why should we keep away from wild animals even when they look calm?",
+   "a": "They may be startled or hurt, and we may change what they do."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "g1",
+   "e2",
+   "story",
+   "big_questions",
+   "cards"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz",
+   "story",
+   "summary",
+   "terms",
+   "how_we_found_out",
+   "e2",
+   "ws-core",
+   "g1",
+   "a1",
+   "a2",
+   "agreed",
+   "challenging",
+   "videos",
+   "ws-stretch",
+   "c1",
+   "p1",
+   "big_questions",
+   "ws-challenge",
+   "open_questions"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1",
+   "ws-core"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

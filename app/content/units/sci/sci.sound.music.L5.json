@@ -73,7 +73,7 @@
    "examples": [
     "Sa in the three octaves of a singer might be 110, 220 and 440 hertz. Each is a doubling, and each sounds like the same step.",
     "A tune sung higher or lower still sounds like the same tune, because every ratio between the notes is kept.",
-    "A ladder of loudness works the same way. A sound 10 times as strong is heard as much louder, and 100 times as strong is heard as only about twice again as loud as that."
+    "A ladder of loudness works the same way. Loudness works in ratios too. A sound with 10 times the power is heard as about twice as loud. That is a rule of thumb, and not an exact law."
    ],
    "perspectives": [],
    "one_view": "That hearing follows ratios is measured in many listeners. Why ears are built this way is not settled.",
@@ -87,7 +87,7 @@
    "description": "Take the note A at 440 hertz. Multiply by 1.0595 and you get 466.2 hertz. Multiply again and you get 493.9. Again, and you get 523.3, a note called C. Twelve such steps bring you to 880, exactly double. The number 1.0595 is the one that gives 2 when it is multiplied by itself twelve times. A harmonium or a piano is tuned in these twelve equal steps. A harmonium with a scale changer moves every note up by the same ratio, which is why a song keeps its tune. The Class 4 lesson told how this tuning was worked out in 1584 CE.",
    "examples": [
     "Starting from A at 440 hertz, the next notes are 466.2, 493.9 and 523.3. Each is the one before times 1.0595.",
-    "A harmonium's scale changer lets a singer move the whole scale up a few steps, so that the song keeps its shape but sits where the voice is comfortable.",
+    "A harmonium's scale changer lets a singer move the whole scale up a few steps. The song keeps its shape and sits where the voice is comfortable.",
     "Singing sa re ga from any starting note keeps the same ratios."
    ],
    "perspectives": [],
@@ -98,10 +98,10 @@
   {
    "concept": "The octave holds twelve positions, and Indian music names them with seven main notes and five variants",
    "status": "defined",
-   "definition": "The seven main notes sa, re, ga, ma, pa, dha and ni, with the lowered forms of re, ga, dha and ni and the raised ma, give twelve positions in each octave.",
+   "definition": "Seven main notes, four lowered forms and one raised form together give twelve positions in each octave.",
    "description": "Count the steps from one sa to the next sa. There are twelve. Indian music names them using seven main notes and variants. Re, ga, dha and ni each have a lowered form, called komal. Ma has a raised form, called tivra. Sa and pa have no variants. That makes seven plus four plus one, which is twelve. In Carnatic music the names are ri, ga, dha and ni, each in more than one form, and two forms of ma. Some forms share the same position, so the count of positions is still twelve. A raga uses some of these twelve notes, and not others.",
    "examples": [
-    "If sa is C on a harmonium, the seven white keys are sa re ga ma pa dha ni, and the five black keys are the komal re, komal ga, tivra ma, komal dha and komal ni.",
+    "If sa is C on a harmonium, the seven white keys are sa re ga ma pa dha ni. The five black keys are komal re, komal ga, tivra ma, komal dha and komal ni.",
     "The raga Bhairav uses komal re and komal dha. The raga Yaman uses tivra ma.",
     "A singer who moves sa to another key keeps the same pattern of steps."
    ],
@@ -129,7 +129,7 @@
    "concept": "Five-note scales appear in many places, and one has the same steps as Mohanam and Bhoopali",
    "status": "defined",
    "definition": "A pentatonic scale has five notes in an octave. The step pattern 2, 2, 3, 2, 3 adds to 12.",
-   "description": "Play only the five black keys of a piano, in order, and you hear a five-note scale. Its steps are 2, 3, 2, 2, 3, which is the pattern 2, 2, 3, 2, 3 started at a different note. Carnatic music calls this pattern Mohanam, and Hindustani music calls it Bhoopali. It has no steps of 1, so any notes played together sound smooth. Scales of five notes appear in the music of many places, for example in China, in Scottish and West African tunes, and in songs of many other peoples. They do not appear everywhere. Many cultures use scales of six, seven or more notes, or steps smaller than a piano's.",
+   "description": "Play only the five black keys of a piano, in order, and you hear a five-note scale. Its steps are 2, 3, 2, 2, 3, which is the pattern 2, 2, 3, 2, 3 started at a different note. Carnatic music calls this pattern Mohanam, and Hindustani music calls it Bhoopali. It has no steps of 1, so any notes played together sound smooth. Scales of five notes appear in music from many places, such as China, Scotland and West Africa. They do not appear everywhere. Many cultures use scales of six, seven or more notes, or steps smaller than a piano's.",
    "examples": [
     "A tune made only from the black keys of a piano will never sound wrong.",
     "The Mohanam notes are sa, ri, ga, pa and dha. The Bhoopali notes are the same in the Hindustani names.",
@@ -174,15 +174,15 @@
   {
    "concept": "Rhythm is a pattern of counted beats that repeats, and Indian music names each cycle",
    "status": "defined",
-   "definition": "A tala is a repeating cycle of beats. The Hindustani teental has 16 beats, in four groups of 4.",
+   "definition": "A tala is a repeating cycle of beats, with names for its claps and waves.",
    "description": "A rhythm cycle is a count that goes round and round. The Hindustani teental has 16 beats in four groups of 4. The first beat is called sam. Players clap on beats 1, 5 and 13 and wave an open hand on beat 9, marking an empty beat. In Carnatic music, Adi tala has 8 beats, counted as 4 plus 2 plus 2. The first group has a clap and three finger counts. The next two groups each have a clap and a wave. Counting lets singers and players know where they are in the cycle. After the last beat, the cycle begins again.",
    "examples": [
-    "A drum phrase for teental is spoken as Dha Dhin Dhin Dha, Dha Dhin Dhin Dha, Dha Tin Tin Ta, Ta Dhin Dhin Dha, which is 16 syllables.",
+    "A drum phrase for teental is spoken as Dha Dhin Dhin Dha, Dha Dhin Dhin Dha, Dha Tin Tin Ta, Ta Dhin Dhin Dha. That is 16 syllables.",
     "Dadra has 6 beats in two groups of 3. Jhaptal has 10 beats, 2 plus 3 plus 2 plus 3. Ektal has 12 beats in groups of 2.",
     "In Adi tala, the count is clap, little finger, ring finger, middle finger, then clap and wave, clap and wave."
    ],
    "perspectives": [],
-   "one_view": "That a tala is a counted repeating cycle is agreed by musicians in all Indian traditions. The names and details of each tala differ between traditions.",
+   "one_view": "That a tala is a counted repeating cycle is agreed by musicians in all Indian traditions. The names and details of each tala differ between traditions. Science has no final definition of time. Music keeps time by counting beats.",
    "art": "A circle of 16 beats with claps marked on 1, 5 and 13 and a wave on 9, and below it a drummer's syllables in four groups.",
    "context": "This card names the cycles that organise rhythm in Indian music."
   },
@@ -190,7 +190,7 @@
    "concept": "The same number of beats can be grouped in different ways, and each grouping feels different",
    "status": "defined",
    "definition": "A grouping splits the beats of a cycle into pieces, such as 6 as 3 plus 3 or as 2 plus 2 plus 2.",
-   "description": "Six beats can be counted 3 plus 3, as in the Hindustani dadra tala, or 2 plus 2 plus 2. Both fill the same time, yet they feel different. The first rocks like a swing. The second marches. Seven beats can be 3 plus 2 plus 2, as in the Carnatic misra chapu and the Hindustani rupak, or 2 plus 2 plus 3 in some songs. Ten beats in jhaptal are 2 plus 3 plus 2 plus 3. Notice that groups of 2 and 3 are the building blocks. A 5 can be 2 plus 3, and a 7 can be 2 plus 2 plus 3. The pattern of the groups, and not only the total, gives a rhythm its feel.",
+   "description": "Six beats can be counted 3 plus 3, as in the Hindustani dadra tala, or 2 plus 2 plus 2. Both fill the same time, yet they feel different. The first rocks like a swing. The second marches. Seven beats can be 3 plus 2 plus 2, as in the Carnatic misra chapu and the Hindustani rupak. In some songs they are 2 plus 2 plus 3. Ten beats in jhaptal are 2 plus 3 plus 2 plus 3. Notice that groups of 2 and 3 are the building blocks. A 5 can be 2 plus 3, and a 7 can be 2 plus 2 plus 3. The pattern of the groups, and not only the total, gives a rhythm its feel.",
    "examples": [
     "Clap 3 plus 3 and then 2 plus 2 plus 2, at the same speed. They feel different even though both have 6 claps.",
     "A waltz is counted in 3, a march in 2, and a train's rhythm can be heard as either.",
@@ -205,14 +205,14 @@
    "concept": "Inside each beat the pulse can be split into 3, 4, 5, 7 or 9, and these splits have names",
    "status": "defined",
    "definition": "In Carnatic music the way a beat is split is called gati. Tisra gives 3 parts, chatusra 4, khanda 5, misra 7 and sankirna 9.",
-   "description": "A drummer can fill a single beat with different numbers of strokes. Four equal strokes in a beat is chatusra, spoken 'ta ka di mi'. Three is tisra, 'ta ki ta'. Five is khanda, 'ta ka ta ki ta'. Seven is misra, and nine is sankirna. These syllables are used for speaking drum patterns aloud, a practice called konnakol. The same beat feels very different at 3 and at 4. A tune that moves from 4 strokes in a beat to 3 and then to 5 gives a feeling of speeding up and slowing down, though the beat itself does not change at all.",
+   "description": "A drummer can fill a single beat with different numbers of strokes. Four equal strokes in a beat is chatusra, spoken 'ta ka di mi'. Three is tisra, 'ta ki ta'. Five is khanda, 'ta ka ta ki ta'. Seven is misra, and nine is sankirna. These syllables are used for speaking drum patterns aloud, a practice called konnakol. The same beat feels very different at 3 and at 4. A tune that moves from 4 strokes in a beat to 3 and then to 5 feels as if it speeds up and slows down. The beat itself does not change at all.",
    "examples": [
     "Say 'ta ka di mi' four times, then 'ta ki ta' four times, while tapping the same steady beat gently on your knee. The beat does not move, but the speech does.",
     "A tabla player speaks syllables such as dha, dhin and na, which stand for particular strokes.",
     "A beat split into 5 should feel a little uneven at first, because 5 does not divide into two equal halves."
    ],
    "perspectives": [],
-   "one_view": "That a beat can be split into 3, 4, 5, 7 or 9 is part of Carnatic practice and used by drummers in other traditions too. The names differ between traditions.",
+   "one_view": "Splitting a beat into 3, 4, 5, 7 or 9 is part of Carnatic practice. Drummers in other traditions do it too, and the names differ.",
    "art": "One beat shown as a bar, then the same bar divided into 3, 4, 5, 7 and 9 equal parts, with syllables written below.",
    "context": "This card shows how a single beat can be divided, and the names Carnatic music gives these divisions."
   },
@@ -220,7 +220,7 @@
    "concept": "A tihai repeats a phrase three times to land exactly on the first beat of the cycle",
    "status": "defined",
    "definition": "In a tihai, a phrase of P beats is played three times with a gap of g beats between. It lands on the first beat when 3 times P plus 2 times g equals the length of the cycle.",
-   "description": "A tihai is a drum or singing pattern that closes a phrase. The player plays a phrase, rests, plays it again, rests, and plays it a third time. The last beat lands exactly on sam, the first beat of the cycle. This is arithmetic. In teental, with 16 beats, a phrase of 4 beats and gaps of 2 beats works, because 3 times 4 plus 2 times 2 equals 16. In jhaptal, with 10 beats, a phrase of 2 beats and gaps of 2 works, because 3 times 2 plus 2 times 2 equals 10. In an 8-beat cycle, a phrase of 2 beats and gaps of 1 works, because 6 plus 2 is 8.",
+   "description": "A tihai is a drum or singing pattern that closes a phrase. The player plays a phrase, rests, plays it again, rests, and plays it a third time. The last beat lands exactly on sam, the first beat of the cycle. This is arithmetic. In teental, with 16 beats, a phrase of 4 beats and gaps of 2 beats works. That is because 3 times 4 plus 2 times 2 equals 16. In jhaptal, with 10 beats, a phrase of 2 beats and gaps of 2 works, because 3 times 2 plus 2 times 2 equals 10. In an 8-beat cycle, a phrase of 2 beats and gaps of 1 works, because 6 plus 2 is 8.",
    "examples": [
     "For a 12-beat cycle, a phrase of 4 beats with no gaps fits. So does a phrase of 3 beats with gaps of 1 and a half beats.",
     "Players find these fits by counting long before they write them down.",
@@ -234,8 +234,8 @@
   {
    "concept": "Songs repeat a returning part, and that pattern of returns is a shape we remember",
    "status": "defined",
-   "definition": "Many songs have a part that returns after every other part, such as the pallavi of a Carnatic kriti or the chorus of a popular song.",
-   "description": "A Carnatic kriti usually has three parts: the pallavi, the anupallavi and the charanam. After each part the singer returns to the pallavi. This gives the song a shape you can find your way around, as a courtyard gives a house a centre. Many songs elsewhere do the same with verses and a chorus. A shape that returns is easy to remember and easy to join in. It is also easy to vary, because the returning part can be sung with a new ornament each time. Annamacharya of Tallapaka, who lived from 1408 to 1503 CE, set thousands of songs in Telugu in a form with a returning pallavi and several charanams.",
+   "definition": "Many songs have a part that returns after each other part. Examples are the pallavi of a Carnatic kriti and the chorus of a popular song.",
+   "description": "A Carnatic kriti usually has three parts: the pallavi, the anupallavi and the charanam. After each part the singer returns to the pallavi. This gives the song a shape you can find your way around, as a courtyard gives a house a centre. Many songs elsewhere do the same with verses and a chorus. A shape that returns is easy to remember and easy to join in. It is also easy to vary, because the returning part can be sung with a new ornament each time. Annamacharya of Tallapaka lived from 1408 to 1503 CE. He set thousands of songs in Telugu in a form with a returning pallavi and several charanams.",
    "examples": [
     "A folk song with a chorus that everyone joins is built the same way.",
     "A call-and-response song, where a leader sings one line and the group answers, is a shape too.",
@@ -244,7 +244,7 @@
    "perspectives": [
     {
      "who": "Annamacharya, a composer of Tallapaka in what is now Andhra Pradesh, 1408 to 1503 CE",
-     "explanation": "He set thousands of songs in Telugu in a plan of a returning pallavi and several charanams. People still sing them."
+     "explanation": "His songs are still sung today, and many follow a plan of a returning pallavi with several charanams."
     },
     {
      "who": "Bangalore Nagarathnamma, a singer and scholar of 1878 to 1952 CE",
@@ -272,7 +272,7 @@
   {
    "concept": "Rough and scratchy sounds sit where the ear is most sensitive and their loudness shakes very fast",
    "status": "defined",
-   "definition": "A sound is rough when its loudness shakes about 30 to 150 times a second. The ear is most sensitive to pitches between about 2,000 and 5,000 hertz.",
+   "definition": "A rough sound has loudness that shakes about 30 to 150 times a second. Many scratchy sounds also sit where the ear is most sensitive.",
    "description": "The ear is most sensitive to pitches of about 2,000 to 5,000 hertz. That is where a screech, a scrape and a knife on a plate have much of their energy. Many people find them hard to bear. Some sounds are rough in another way, with their loudness shaking quickly, about 30 to 150 times a second. Researchers who studied human screams found that they have this kind of roughness. They think it grabs attention. So alarms are often made rough, because their job is to be hard to ignore. A siren or a cooker's whistle is meant to be hard to ignore. An unpleasant sound can be a sound doing its job. The Class 5 lesson on noise looks at how warning sounds are made.",
    "examples": [
     "A fork scraped on a plate has much of its sound in the 2,000 to 5,000 hertz range.",
@@ -288,9 +288,9 @@
    "concept": "Whether a sound is pleasant also depends on the listener, the moment and whether they chose it",
    "status": "defined",
    "definition": "The same sound can be pleasant or unpleasant. Context, memory and a sense of control change how we hear it.",
-   "description": "A school bell is a joy at half past three and a nuisance at eight. A song that is lovely from your own speaker is a trouble when someone plays it loudly at two in the morning. A pressure cooker's whistle can mean that dinner is nearly ready. A drip from a tap in a quiet night can seem as loud as a drum. Researchers such as David Glass and Jerome Singer found in the 1970s that people who believed they could switch a noise off were bothered less, even if they never did. So pleasantness is partly in the sound, and partly in the listener and the moment.",
+   "description": "A school bell is a joy at half past three and a nuisance at eight. A song that is lovely from your own speaker is a trouble when someone plays it loudly at two in the morning. A pressure cooker's whistle can mean that dinner is nearly ready. A drip from a tap in a quiet night can seem as loud as a drum. Researchers such as David Glass and Jerome Singer found in the 1970s that some people believed they could switch a noise off. Those people were bothered less, even if they never did. So pleasantness is partly in the sound, and partly in the listener and the moment.",
    "examples": [
-    "The first call of a koel in the season is welcome to many listeners, and the same call at 4 in the morning may not be.",
+    "The first call of a koel in the season is welcome to many listeners. The same call at 4 in the morning may not be.",
     "Hammering from a workshop is annoying to a neighbour. To the person making something, it can mean work is going well.",
     "A song you chose to play can feel better than the same song played by someone else."
    ],
@@ -392,7 +392,7 @@
   },
   {
    "text": "People can tell some kinds of song from far-off cultures, such as a lullaby from a dance song, better than chance.",
-   "evidence": "In 2019 researchers such as Samuel Mehr reported that listeners from many countries, hearing songs in languages they did not know, could often tell lullabies from dance songs."
+   "evidence": "In 2019 researchers such as Samuel Mehr reported on listeners from many countries. They heard songs in languages they did not know, and could often tell lullabies from dance songs."
   }
  ],
  "challenging": [
@@ -408,7 +408,7 @@
    "claim": "Chords sound sweet because their notes have simple frequency ratios.",
    "who": "Followers of Pythagoras, and Leonhard Euler in 1739",
    "for": "The most settled pairs of notes, such as the octave and the fifth, have the simplest ratios, 2 to 1 and 3 to 2.",
-   "against": "In 1965 Reinier Plomp and Willem Levelt found that for pure tones the roughness depends on how close the two pitches are, and not on their ratio. Listeners in some communities do not prefer simple-ratio chords.",
+   "against": "In 1965 Reinier Plomp and Willem Levelt found that for pure tones, roughness depends on how close the two pitches are. It does not depend on their ratio. Listeners in some communities do not prefer simple-ratio chords.",
    "status": "debated",
    "context": "Ratios may matter for the notes of real instruments, which carry overtones. Roughness explains a good part, and learning probably explains the rest."
   },
@@ -485,6 +485,9 @@
    "'The ruler does not cheat,' said Savitri. 'It follows its own rule. A string stays as tight when you make it shorter. A bar gets very much stiffer when you make it shorter. Half the length is eight times stiffer and half as heavy, and so it rings four times as fast. The rule you learned belongs to strings. If you want to know a rule, test the thing itself. Never trust a rule that only worked on something else.'",
    "Behind the shed a hammer rang on a chisel, bang, bang, bang. Faisal winced. 'That makes my teeth ache.'",
    "Savitri smiled and shook her head. 'To me it is the best sound in the world. It means a veena is being born. The sound is the same. What you hear in it is not.'",
+   "'Then how do I know which sounds are pleasant?' asked Amudha.",
+   "'Ask the sound four questions,' said Savitri. 'Is it steady or jagged? Is it smooth or rough? Is it soft or piercing? Is it clear or muddy? Then ask yourself one more. Did I choose it? A steady, smooth, clear sound is pleasant to most people. A jagged, piercing one is not. But you will find holes in the rule, and the holes are where you live.' She laughed. 'The hammer is jagged. But I chose it a long time ago.'",
+   "Faisal wrote the four questions in the dust on the bench with his finger.",
    "Then she began tapping the bench. 'Clap on one, three fingers. Clap and wave. Clap and wave. Eight beats, and it comes round again. You know Adi tala.' They joined in. After the third round she held up a hand. 'Now a tihai. A phrase of two beats, then a rest of one beat. The phrase again, and another rest. Then the phrase a third time. Count what that makes.'",
    "Faisal counted on his fingers. 'Two, one, two, one, two. That is eight!'",
    "'And the last stroke lands on one,' said Savitri. 'That is why it feels like arriving home. The sum is exact, and the ear is glad.'",
@@ -512,7 +515,7 @@
  "roots": {
   "context": "We have halved a string and a ruler, counted beats and sorted sounds. Now we ask what these patterns tell us about ourselves and the world.",
   "deep_truth": {
-   "truth": "In the Halve the Ruler test, halving a string made the note one octave higher. Halving the ruler's free end made it two octaves higher. The cut was the same and the answer was different. 'Half the length, double the pitch' was never a law of music. It is a fact about strings, and everything else that rings has a rule of its own. To know the rule, you must test the thing.",
+   "truth": "In the Halve the Ruler test, halving a string made the note one octave higher. Halving the ruler's free end made it two octaves higher, though the cut was the same. 'Half the length, double the pitch' was never a law of music. It is a fact about strings, and everything else that rings has a rule of its own. To know the rule, you must test the thing.",
    "habit": "We learn a rule from the first example and carry it to everything, as if the rule belonged to music. The test shows that it belongs to the string.",
    "evidence": "A steel ruler with 20, 10 and 5 centimetres free rang at about 10, 40 and 160 times each second. Each halving multiplied the pitch by 4. A halved string gave 2."
   },
@@ -525,12 +528,12 @@
   "teachings": [
    {
     "source": "Tirukkural 66",
-    "teaching": "The verse says that the flute and the lute are sweet only to those who have not yet heard the first words of a child they care for.",
+    "teaching": "The verse says that some people call the flute and the lute sweet. They have not yet heard the first words of a child they care for.",
     "link": "The lesson found that pleasantness is partly in the sound and partly in the listener. The verse says the sweetest sound is the one that belongs to your own life."
    },
    {
     "source": "Taittiriya Upanishad 1.2",
-    "teaching": "The text lists the parts of sound that a student must learn: the letter-sound, its pitch, its length of time, its stress, its evenness and its joining.",
+    "teaching": "The text lists the parts of sound that a student must learn. They are the letter-sound, its pitch, its length of time, its stress, its evenness and its joining.",
     "link": "The old list names pitch and time as two of the parts of sound. The lesson works on exactly these two: steps of pitch and counts of time."
    },
    {
@@ -551,7 +554,7 @@
   ],
   "other_view": {
    "who": "The Charvaka school of ancient India",
-   "view": "Only what the senses report is real, and pleasure is good in itself. On this view a pleasant sound needs no more explanation than the ear and the moment, and the idea of a ground behind them is an extra."
+   "view": "Only what the senses report is real, and pleasure is good in itself. On this view a pleasant sound needs no more explanation than the ear and the moment. The idea of a ground behind them is an extra."
   },
   "practice": {
    "title": "Clap an eight",
@@ -560,7 +563,7 @@
    "kid": "Clap on 1 and count 2, 3, 4 on your fingers. Clap and wave on 5 and 6. Clap and wave on 7 and 8. Go round three times. Now try 3 plus 3 plus 2. Does it feel different?"
   },
   "ask": [
-   "If a rule can belong to one thing and fail for another, how do you know when a rule has gone as far as it can?",
+   "A rule can belong to one thing and fail for another. How do you know when a rule has gone as far as it can?",
    "A sound can be pleasant to you and not to the person next to you. Which of you is right?",
    "What pattern in your day would you have to test before trusting?"
   ],
@@ -573,7 +576,7 @@
   },
   {
    "q": "Why do some people get chills from music, and a few people with good hearing enjoy no music at all?",
-   "why_open": "Some studies suggest that about 1 in 20 people enjoy no music, though they hear well. Why the pleasure circuit works for sound in some people and not in them is not known."
+   "why_open": "Some studies suggest that about 1 in 20 people enjoy no music, though they hear well. Why the brain's reward system works for sound in some people and not in them is not known."
   },
   {
    "q": "Could there be beats or scales that no culture has yet used and the ear could love?",
