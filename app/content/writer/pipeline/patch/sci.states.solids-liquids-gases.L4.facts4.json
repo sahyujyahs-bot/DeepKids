@@ -1,0 +1,23 @@
+{
+ "unit": "sci.states.solids-liquids-gases.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The fire ant raft findings as David Hu's group's: not on the page opened. (Rafts in floods, and that a person cannot sink fully in quicksand, are confirmed.)",
+    "Not opened in the third pass (11 Dec 2026), nothing known to be wrong: Waitukaitis and Jaeger 2012; Jaeger, Nagel and Behringer 1996. (Knight, Jaeger and Nagel 1993, Liu and Nagel 1998 and Janssen 1895 are confirmed.)",
+    "Barnes and Walters 1985: not found on the page opened, which cites Barnes 1999 on the same question.",
+    "Not opened in the third pass (11 Dec 2026), nothing known to be wrong: Meghnad Saha 1920; S. N. Bose at Dhaka 1924; water at 11 km depth compressed by about 5 percent. (Crookes 1879, Langmuir 1928, helium at about minus 269 degrees Celsius and solid at about 25 atmospheres, Keesom 1926, are confirmed.)",
+    "Plato, Cratylus 402a (the page opened confirms the dialogue, not the line number); the Chinese five phases. (Dhammapada 277 and Empedocles' four roots are confirmed.)",
+    "Not opened in the third pass (11 Dec 2026), nothing known to be wrong: Lavoisier 1789, Marie-Anne Paulze Lavoisier's records, Faraday 1823; India's plate moving about 5 cm a year; Firozabad glass bangles. (Joseph Black, about 1762, and nineteen known forms of ice are confirmed.)",
+    "Sand mining in the Kaveri and the Yamuna: illegal digging is widely reported, but no replenishment figure was found for these two rivers; big question 7 and the applications line say only that digging is reported and that, where measured, it often outpaces supply."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Third fact check 11 Dec 2026: 1 confirmed in full (angles of repose and antlion pits) and 6 in part, 0 corrected, 0 softened, 7 left."
+  }
+ ]
+}

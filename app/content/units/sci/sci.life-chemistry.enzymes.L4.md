@@ -117,7 +117,7 @@ In the Katori Test, half a spoon of saliva thins a whole katori of porridge. Tha
 ### Heat speeds an enzyme up, until too much heat unfolds the enzyme and the work stops · *defined*
 **Definition:** As the temperature rises, molecules move faster and an enzyme works faster. Above a certain temperature the enzyme's folded shape comes apart, and the enzyme stops working. Each enzyme has a temperature at which they work best.
 
-An enzyme works by shape, so anything that changes the shape changes the work. In the cold, molecules move slowly, and substrate bumps into enzyme less often. This is one reason food keeps longer in a fridge: the enzymes of the food and of microbes are slowed. As things get hotter, molecules move faster and the enzyme works faster. Your amylase works best near the temperature inside your body, about 37 degrees Celsius. Go on heating, and at about 60 degrees the folded chain of amylase shakes loose and tangles, as egg white does in a hot pan. The pocket is gone. Cooling does not bring the shape back. That is why the porridge in the Katori Test must cool fully before the saliva goes in.
+An enzyme works by shape, so anything that changes the shape changes the work. In the cold, molecules move slowly, and substrate bumps into enzyme less often. This is one reason food keeps longer in a fridge: the enzymes of the food and of microbes are slowed. As things get hotter, molecules move faster and the enzyme works faster. Your amylase works best near the temperature inside your body, about 37 degrees Celsius. Go on heating, and from about 60 degrees upward the folded chain of amylase shakes loose and tangles, as egg white does in a hot pan. The pocket is gone. Cooling does not bring the shape back. That is why the porridge in the Katori Test must cool fully before the saliva goes in.
 - e.g. In 1966 Thomas Brock and his student Hudson Freeze found bacteria living in hot springs in the United States at about 70 degrees Celsius. The enzymes of these bacteria keep their shape in that heat.
 - e.g. An enzyme from those hot-spring bacteria is used in the PCR test, which copies DNA and was used around the world to test for COVID-19.
 - e.g. Fishes of icy seas have enzymes that work well near 0 degrees Celsius.
@@ -232,7 +232,7 @@ People asked how food becomes body long before enzymes were known. The Charaka S
 *What people believed before:* Digestion is cooking and grinding: the body's heat softens food and the stomach mashes it. It fitted the feeling of a hot, churning stomach, and was shown wrong when food sealed in tubes dissolved without being ground.
 
 ## Challenging perspectives
-- **Eating raw foods is healthier because the enzymes in raw food help to digest it in your gut.** (Edward Howell, an American doctor, in the 1940s, and many raw-food writers since; *minority*)  
+- **Eating raw foods is healthier because the enzymes in raw food help to digest it in your gut.** (Edward Howell, an American doctor, in the 1900s, and many raw-food writers since; *minority*)  
   For: Raw fruits and sprouts do contain working enzymes, and cooking destroys them.  
   Against: Most food enzymes are themselves proteins. Stomach acid unfolds them and proteases cut them up like any other protein. Careful studies have not shown that they add to the body's own digestion. Cooking also makes starch and protein easier for your own enzymes to reach.
 - **The extra copies of the amylase instruction spread among people because of farming.** (George Perry and colleagues in 2007; *debated*)  

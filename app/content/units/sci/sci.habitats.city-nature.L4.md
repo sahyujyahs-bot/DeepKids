@@ -165,7 +165,7 @@ The arguments so far may suggest that city and nature have always pulled against
 **Definition:** Transpiration is the release of water vapour from the leaves of a plant. Water vapour is water as an invisible gas in the air.
 
 Now to design. Start with the first problem, heat. A tree cools in two ways. The canopy blocks sunlight, so the ground beneath never takes in that heat. A shaded road surface can be 10 degrees Celsius or more cooler than the same road in full sun. The tree also draws water up from the soil and releases it from the leaves as vapour. Turning liquid water into vapour uses up heat, as sweat does on skin. A large tree moves many litres of water this way on a hot day. So a street with old trees is cooler than a bare one, by day and by night.
-- e.g. Roofs painted white reflect sunlight and keep the rooms below cooler. This has been tried on thousands of low-cost homes in Ahmedabad and Hyderabad.
+- e.g. Roofs painted white reflect sunlight and keep the rooms below cooler. This has been tried on thousands of low-cost homes in Ahmedabad, and on a few in Hyderabad.
 - e.g. Roof gardens and creepers on walls shade the building and cool by transpiration.
 ### A sponge city lets rain soak in where it falls and gives water room on low ground · *defined*
 **Definition:** A sponge city is a city designed so that most rain soaks into the ground or is stored, and little runs off. Rainwater harvesting is collecting rain from roofs and ground and leading it into storage or into the soil.

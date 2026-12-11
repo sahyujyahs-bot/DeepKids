@@ -1,0 +1,22 @@
+{
+ "unit": "sci.energy.heat.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Thermocol more than 95% air (not looked up; every conductivity ratio and diamond are confirmed).",
+    "Chandogya Upanishad 6.2.3, the line about sweat: needs a reader of the text (Being, heat and then water in 6.2 are confirmed, as are Locke 2.8.21, Bhagavad Gita 2.14 and Heraclitus 126).",
+    "Tarka-sangraha: three kinds of touch, cold in water, hot in tejas: needs a reader of the text.",
+    "Electron 1897; Fourier 1822; Newton 1701; Rumford 1798; Joule 1840s; Prevost 1791 (not looked up or not on the page fetched; Wiedemann and Franz 1853, Drude 1900, Pictet 1790 and Ingenhousz with Franklin are confirmed).",
+    "Chandrayaan-3 gold-coloured insulation (not looked up; Dewar and aerogel are confirmed).",
+    "Emperor penguin huddles of thousands (one source says ten to several hundred birds; larger huddles are reported elsewhere but were not looked up); Laurie Baker's rat-trap bond (lookup failed); Hassan Fathy in the 1940s (New Gourna confirmed, the decade not on the page). Vaccines at 2 to 8 degrees and the vanadium dioxide result are confirmed."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Third fact check 11 Dec 2026: 1 confirmed in full (the heat sensor, capsaicin, birds and the 2021 Nobel Prize), 0 corrected, 0 softened, 6 left, each confirmed in part."
+  }
+ ]
+}

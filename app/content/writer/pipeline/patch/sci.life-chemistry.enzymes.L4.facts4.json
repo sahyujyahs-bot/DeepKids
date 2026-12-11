@@ -1,0 +1,29 @@
+{
+ "unit": "sci.life-chemistry.enzymes.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "An enzyme works by shape, so anything that changes the shape changes the work. In the cold, molecules move slowly, and substrate bumps into enzyme less often. This is one reason food keeps longer in a fridge: the enzymes of the food and of microbes are slowed. As things get hotter, molecules move faster and the enzyme works faster. Your amylase works best near the temperature inside your body, about 37 degrees Celsius. Go on heating, and from about 60 degrees upward the folded chain of amylase shakes loose and tangles, as egg white does in a hot pan. The pocket is gone. Cooling does not bring the shape back. That is why the porridge in the Katori Test must cool fully before the saliva goes in."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.who",
+   "value": "Edward Howell, an American doctor, in the 1900s, and many raw-food writers since"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Katori Test itself: thinning time with half a teaspoon of saliva in 2 tablespoons of cooled rice-flour or ragi porridge at Indian room temperatures, and the second thinning. Play-test in a cool room as well. (A play-test for a person, not a web fact.)",
+    "Salivary amylase losing shape from about 60 degrees Celsius: a 2013 study measured the loss between 60 and 80 degrees, and no source gives one exact figure, so the text now says 'from about 60 degrees upward'.",
+    "Edward Howell's dates: three lookups found his 1985 book and 'more than fifty years' of work but no date for the claim, so the text now says 'in the 1900s'."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Third fact check 11 Dec 2026: 3 confirmed (women making the rice-beer starters, cats making no salivary amylase, babies making little amylase in the first months), 0 corrected, 2 softened (amylase loses shape from about 60 degrees upward; Howell is dated to the 1900s), 3 left."
+  }
+ ]
+}

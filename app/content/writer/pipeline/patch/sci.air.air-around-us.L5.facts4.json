@@ -1,0 +1,19 @@
+{
+ "unit": "sci.air.air-around-us.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Not opened in the third pass (11 Dec 2026), nothing known to be wrong: the boiling point of nitrogen; Linde and Hampson 1895; the 'nearly half' estimate for Haber and Bosch; oxygen from the sea and breathed-out air; Lovelock, Margulis and Doolittle; molecule speed and numbers; Bernoulli 1738; Beall; cabin pressure; Solomon's expeditions; Venus, Mars and Mangalyaan. John Mayow's work is dated 1668 by one source and 1674 by others. (Confirmed: the shares of dry air and carbon dioxide near 425 parts per million; boiling points of oxygen and argon; the first Haber plant in 1913; the great oxidation and banded iron formations; Scheele, Priestley and Lavoisier; Cavendish 1785, Rayleigh and Ramsay 1894 and the half-percent difference; Foote 1856; Keeling 1958 and about 280 parts per million before; Einstein 1905 and Perrin 1908; layer heights and temperatures; Teisserenc de Bort 1902; Molina and Rowland 1974, Farman 1985, Montreal 1987; the space station's height; Thumba, 21 November 1963; McDowell 2018; Baliukin 2019.)",
+    "Tolkappiyam Porulathikaram (the world as a blend of five) and the Prashna Upanishad's third question: needs a reader of the text. The unit paraphrases them without verse numbers. (Empedocles and the water vessel is confirmed.)",
+    "Birk and Lawson 1999: their paper confirms that the flame dies before the oxygen is used up and that the water rises because heated air escapes. The exact share of oxygen left was not found, so the figure was taken out."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Third fact check 11 Dec 2026: 0 confirmed in full and 2 in part (most of the standard figures and dates in the first item), 0 corrected, 0 softened, 3 left."
+  }
+ ]
+}

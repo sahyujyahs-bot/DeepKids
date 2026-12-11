@@ -179,7 +179,7 @@ Every idea so far shows in the boats people have built along India's coasts and 
 **Definition:** The Earth's outer layer of rock, the crust, is less dense than the hot rock beneath it and rests on it in balance. Where the crust is thicker and stands higher, it also reaches deeper.
 
 The rule for floating reaches under your feet. The outer layer of the Earth is called the crust. Its rock has a density of about 2.7. Below it lies hotter rock with a density of about 3.3, which creeps like a very thick liquid over millions of years. The lighter crust rests on the denser rock below, in balance, as a block of wood rests in water. A thick block of wood stands higher and also reaches deeper. The crust does the same. Under most of India it is about 35 to 40 kilometres thick. Under the Himalaya it is about 70 kilometres thick. The mountains have roots, like the hidden part of an iceberg.
-- e.g. During the last ice age, Scandinavia was pressed down by ice kilometres thick. The ice melted about 10,000 years ago, and the land there is still rising, by up to about 9 millimetres a year.
+- e.g. During the last ice age, Scandinavia was pressed down by ice kilometres thick. The ice melted about 10,000 years ago, and the land there is still rising, by up to about 1 centimetre a year.
 - e.g. As rivers wear mountains down and carry the rock away, the crust beneath rises slowly, like a boat being unloaded.
 - **George Airy, an English astronomer, in 1855:** Surveyors in north India had found that a hanging weight was pulled towards the Himalaya much less than the size of the mountains predicted. Airy explained it by roots. The mountains are light crust floating deep in denser rock, so much of the expected extra mass is missing below them.
 - **John Henry Pratt, a mathematician living in Calcutta, in 1855:** Pratt had made the calculation that exposed the puzzle. He explained it differently: all blocks of crust reach the same depth, and the high ones are made of less dense rock. Later measurements showed that both ideas are partly right in different places.
@@ -218,7 +218,7 @@ Every card has used the word mass as if we knew what it meant. We know how to me
 - **A sperm whale dives and rises by cooling and heating the oil in their head to change its density.** (The British biologist Malcolm Clarke, in the 1970s; *debated*)  
   For: The whale's head holds a great volume of an oil that becomes denser as it cools and turns partly solid. Cooling the oil could help the whale sink, and heating the oil could help the whale rise.  
   Against: Other biologists calculate that the change in density is too small to matter and that whales have no quick way to cool so much oil. They think the oil is mainly used for making and focusing sound.
-- **The large brick basin at Lothal in Gujarat, about 4,400 years old, was a dock for ships.** (The archaeologist S. R. Rao, who excavated Lothal in the 1950s and 1960s; *debated*)  
+- **The large brick basin at Lothal in Gujarat, more than 4,000 years old, was a dock for ships.** (The archaeologist S. R. Rao, who excavated Lothal in the 1950s and 1960s; *debated*)  
   For: The basin is carefully built and lies beside an old river channel. It has an inlet and a spillway that could keep the water level steady for floating boats.  
   Against: Other archaeologists argue that the entrance is awkward for ships and that the basin was a tank for drinking water or irrigation.
 

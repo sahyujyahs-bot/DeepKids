@@ -1,0 +1,17 @@
+{
+ "unit": "sci.forces.air-water-resistance.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "A grape sinks in plain water and floats in strongly salted water (test once at home; the steps already name a small tomato as backup)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Third fact check 11 Dec 2026: 2 confirmed (a ball at about 0.47 and a streamlined shape at about 0.045, so about ten times less; Stokes 1851), 0 corrected, 0 softened, 1 left."
+  }
+ ]
+}

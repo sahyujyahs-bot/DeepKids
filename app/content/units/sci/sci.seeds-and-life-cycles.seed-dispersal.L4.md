@@ -158,7 +158,7 @@ The smallest carriers are among the most numerous. Thousands of kinds of plants 
 ### Animals who store seeds also plant the ones they do not come back for · *defined*
 **Definition:** Scatter-hoarding is the habit of hiding food in many small stores spread over a wide area.
 
-Ants throw the seed away. Some larger animals bury seeds on purpose, to eat later. Squirrels, rats and birds of the crow family hide nuts and large seeds one by one in soil or under leaves. One Eurasian jay may hide several thousand acorns in an autumn. The animal returns for most of them. Some are never collected. Those seeds are already buried at a good depth, away from the parent. So the same animal is an eater of seeds and a planter of seeds. Which one the animal is for a given tree depends on how many buried seeds are left.
+Ants throw the seed away. Some larger animals bury seeds on purpose, to eat later. Squirrels, rats and birds of the crow family hide nuts and large seeds one by one in soil or under leaves. One Eurasian jay may hide more than a thousand acorns in a year. The animal returns for most of them. Some are never collected. Those seeds are already buried at a good depth, away from the parent. So the same animal is an eater of seeds and a planter of seeds. Which one the animal is for a given tree depends on how many buried seeds are left.
 - e.g. Oak forests in Europe spread uphill and into open fields largely through acorns buried by jays.
 - e.g. In Indian forests, rats and squirrels carry off and bury large seeds that fall under the parent tree.
 - **Foresters of earlier times:** They counted squirrels and jays as enemies of trees, because these animals eat a large share of the seed crop.

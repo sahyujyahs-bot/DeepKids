@@ -1,0 +1,25 @@
+{
+ "unit": "sci.changes.chemical-reactions.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Now slow the reaction right down. Iron left in damp air joins with oxygen and water and becomes rust. This is the same kind of change as burning, because a substance is joining with oxygen. Chemists call every such change oxidation. Rusting even gives out heat. It is so slow that the heat drifts away before anyone can feel it. Speed it up, and the heat shows. Hand-warmer packets sold in cold countries hold iron powder, salt and a little water. Open one to the air, and the iron rusts fast enough to reach 50 degrees Celsius or more. Very fine steel wool can even burn with sparks. So a rusting gate and a burning match differ mostly in speed."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "A candle goes out at about 15 or 16% oxygen: checked on one teaching-lab source in the first pass and not searched again; the exact value depends on the candle and the jar.",
+    "Not opened in the third pass (11 Dec 2026), nothing known to be wrong: dry wood igniting at about 300 degrees Celsius. (Paper 218 to 246, butane 405 and white phosphorus 34 are confirmed.)",
+    "Fire tetrahedron adopted from about the 1960s: the page opened gives no date; the card already says 'about'.",
+    "Charvaka fermentation analogy as reported in the Sarvadarshanasamgraha: needs a reader of the text (two pages tried). (Bhagavad Gita 15.14, Majjhima Nikaya 72 and Heraclitus fragment 30 are confirmed against translations.)"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Third fact check 11 Dec 2026: 2 confirmed in full (the WHO figure, 2.9 million deaths in 2021; Keeling, Foote, Miller and Urey, Darwin 1871) and 2 in part, 1 corrected (hand-warmers reach 50 degrees Celsius or more, up to about 74), 0 softened, 4 left."
+  }
+ ]
+}
