@@ -1,0 +1,656 @@
+{
+ "id": "sci.sky.exploring-space.L5",
+ "title": "Exploring space: natural and man-made satellites, and how we learn about places we cannot visit",
+ "level": 5,
+ "summary": {
+  "text": "The Moon goes round the Earth, and so does the International Space Station. Nature made one and thousands of people made the other, yet they follow the same rule. This lesson asks what satellites are, what they do for people in India and everywhere, and how we find out about places no one can reach, from the middle of the Earth to the surface of Venus. You will see how sound, weight, radio and light each give one clue, and you will practise on a sealed jar, as a space agency practises on a sealed world.",
+  "art": "A sealed jar on a table with a child listening to it, and above it a drawing of the Moon, a satellite and a radio dish joined by dotted lines."
+ },
+ "intro": {
+  "hook": "You are holding a sealed jar. You may not open it, look inside or taste what is in it. Can you find out what is in the jar? What would you try first?",
+  "text": "Space scientists face a sealed jar every day. Nobody can stand in the middle of the Earth, or on the surface of Venus, where the ground is hot enough to melt lead. Yet we know a great deal about both. In this lesson you learn how satellites, natural and man-made, work and help us. Then you learn how people find out about faraway places from the messages that come back: light, sound, weight and radio.",
+  "art": "A girl holding a closed jar to her ear, with a Moon and a small satellite drawn in the window behind her."
+ },
+ "outcomes": [
+  "I can say what a satellite is, and give one natural and one man-made example.",
+  "I can explain why different jobs need different orbits, including the high ring where a roof dish stays pointed.",
+  "I can describe three ways satellites help people in India: weather, position and a view of the land.",
+  "I can use a moon's lap to weigh a planet, and do the sum.",
+  "I can name four ways of visiting a world and say what each can and cannot tell us.",
+  "I can explain how listening, weighing, radio and rock samples teach us about places we cannot stand on.",
+  "I can say how people stay in touch with spacecraft millions of kilometres away.",
+  "I can give two sides of the argument about thousands of new satellites."
+ ],
+ "explanations": [
+  {
+   "concept": "Anything that goes round something bigger because of its pull is a satellite, natural or man-made",
+   "status": "defined",
+   "definition": "A satellite is a body that goes round a bigger body because of the bigger body's pull. A natural satellite, or moon, was not made by people. An artificial satellite was built by people.",
+   "description": "The Moon is a satellite of the Earth. The Earth is a satellite of the Sun. Even the Sun is a satellite, because it goes round the middle of the Milky Way. The International Space Station is a satellite of the Earth too. All of them follow one rule. Each is falling towards the bigger body, and because of its sideways speed it keeps missing it. A man-made satellite follows exactly the same rule as the Moon. Only the way it got there differs. A moon was made by nature, and a satellite was lifted by a rocket and then pushed sideways. More than 10,000 working satellites circle the Earth today, and one Moon.",
+   "examples": [
+    "The Earth goes round the Sun at about 30 kilometres each second.",
+    "Jupiter has more than 90 known moons and Saturn has more than 270. The numbers keep growing as telescopes get better.",
+    "In late 2024 a small rock called 2024 PT5 circled the Earth for about two months, like a visiting moon, and then moved on."
+   ],
+   "perspectives": [],
+   "one_view": "That satellites follow the pull of the body they circle is measured and agreed. What space itself is, science cannot yet say. Newton treated it as an empty stage, Leibniz as only the relations between things, and Einstein as something that can bend. In this lesson, space means the places beyond the air, where the Moon and the satellites go.",
+   "art": "The Earth with the Moon and the space station on their orbits, the Earth on an orbit round the Sun, and the Sun on a wider orbit round the Milky Way.",
+   "context": "This card says what a satellite is, and shows that the Moon and a man-made satellite follow one rule."
+  },
+  {
+   "concept": "The Moon is a big satellite for its planet, and mirrors left there let us measure it to a few millimetres",
+   "status": "defined",
+   "definition": "The Moon is the Earth's one natural satellite. It is about a quarter of the Earth's width and about 384,400 kilometres away.",
+   "description": "The Moon is 3,474 kilometres wide, about a quarter of the Earth's width. It weighs about one eighty-first of the Earth. That is large for a moon, so the Earth and Moon really circle a point between them. The point lies about 4,700 kilometres from the Earth's centre, still inside the Earth. Between 1969 and 1973, Apollo astronauts and Soviet robots left mirrors on the Moon. Observatories fire laser pulses at them and time how long each takes to come back, about 2.5 seconds. This gives the distance to a few millimetres. It showed that the Moon is moving away from the Earth by about 3.8 centimetres each year.",
+   "examples": [
+    "Laser ranging works like timing an echo. Half the trip time multiplied by the speed of light is the distance.",
+    "India's Chandrayaan-3 lander, Vikram, carried a small mirror array from NASA, and in December 2023 an American orbiter's laser found it.",
+    "The Moon drifts away about as fast as a fingernail grows."
+   ],
+   "perspectives": [],
+   "one_view": "The distance and the drift are measured by laser to a few millimetres. How the Moon came to be there is a different question, and astronomers are still working on it.",
+   "art": "A laser beam from a telescope to a small mirror on the Moon, with the return path marked, and a pair of balls circling a point inside the larger one.",
+   "context": "This card gives the numbers of our one natural satellite and shows how its distance is measured."
+  },
+  {
+   "concept": "Moons are worlds, and a planet's pull can heat them from the inside",
+   "status": "defined",
+   "definition": "Tidal heating is the warming of a moon by the changing pull of its planet. The pull squeezes and stretches the moon a little on each lap, and the squeezing makes heat.",
+   "description": "Many moons are far from dead rocks. Io, a moon of Jupiter, has more active volcanoes than any other place known. Its orbit is slightly oval, so on each lap Jupiter's pull on it rises and falls. The ground flexes up and down by many metres, and the flexing heats Io inside. In 1979 Linda Morabito, an engineer checking star positions in a Voyager 1 picture, noticed a plume rising from the edge of Io. It was the first active volcano seen beyond the Earth. The same kind of heating may keep oceans of liquid water under the ice of Europa and Enceladus, moons of Jupiter and Saturn.",
+   "examples": [
+    "Ganymede, a moon of Jupiter, is wider than the planet Mercury, and has its own magnetic field.",
+    "Titan, a moon of Saturn, has air thicker than the Earth's and lakes of liquid methane. The Huygens probe landed on it in 2005.",
+    "Enceladus sprays jets of water from cracks at its south pole. The Cassini spacecraft flew through them."
+   ],
+   "perspectives": [],
+   "one_view": "That tides heat these moons is well supported by measurements. Whether the oceans under their ice could hold living beings is an open question.",
+   "art": "Jupiter with the moon Io close beside it, a plume rising from Io's edge, and arrows showing Jupiter's pull stretching Io.",
+   "context": "This card shows that moons can be active worlds, and that the pull of the planet is the cause."
+  },
+  {
+   "concept": "Moons let us weigh planets: the faster a moon goes round, the heavier its planet",
+   "status": "defined",
+   "definition": "A moon's orbit shows how strongly its planet pulls. From the moon's distance and the length of one lap, we can work out the planet's mass.",
+   "description": "A planet's pull decides how fast a moon must go to stay in orbit. A heavier planet pulls harder, so its moon must go faster. This gives a sum. The Moon's orbit has a radius of 384,400 kilometres, and one lap takes 27.3 days. Put those numbers into Newton's sum and out comes the Earth's mass, about 6 followed by 24 zeros, in kilograms. Do the same with Io, a moon of Jupiter. Its orbit has a radius of 421,700 kilometres, and one lap takes 1.77 days. Out comes Jupiter's mass, about 1.9 followed by 27 zeros, in kilograms. Nobody had to stand on the Earth or on Jupiter to weigh them.",
+   "examples": [
+    "The sum in words: the planet's mass equals 4 times pi squared times the distance cubed, divided by G times the lap time squared. G is a fixed number in Newton's law.",
+    "Pluto's mass was guessed too high until its moon Charon was found in 1978 by James Christy. Once Charon's lap was timed, Pluto turned out to weigh only about one sixth as much as our Moon.",
+    "Mercury and Venus have no moons. They were weighed by the way they tugged passing spacecraft."
+   ],
+   "perspectives": [],
+   "one_view": "Newton's law gives the same mass from every moon of a planet, and passing spacecraft confirm it. That agreement is why the method is trusted.",
+   "art": "A planet with a moon on a circular orbit and a labelled distance and lap time, and a second planet with a faster moon, drawn heavier.",
+   "context": "This card shows how a moon's lap weighs a planet, which is the first example of learning about a place without going there."
+  },
+  {
+   "concept": "The first man-made satellites ran from a beeping ball to Aryabhata",
+   "status": "defined",
+   "definition": "Sputnik 1, launched on 4 October 1957, was the first artificial satellite. Aryabhata, launched on 19 April 1975, was India's first.",
+   "description": "Sputnik 1 was a metal ball 58 centimetres wide that beeped a radio signal. The Soviet Union launched it. In January 1958, the American satellite Explorer 1 found that a belt of fast particles circles the Earth. It is called the Van Allen belt. India's first satellite, Aryabhata, was named after the astronomer from about 500 CE. It was built by ISRO under U. R. Rao and launched from the Soviet Union in April 1975. It weighed 360 kilograms. India's own rocket first put a satellite in orbit in July 1980, when SLV-3 carried Rohini from Sriharikota.",
+   "examples": [
+    "A photograph of the experimental satellite APPLE being carried on a bullock cart in 1981 became famous as a sign of how India built its space programme with simple means.",
+    "Aryabhata appeared on the back of the two-rupee note from 1976.",
+    "Today India builds satellites at several centres and launches them from Sriharikota in Andhra Pradesh."
+   ],
+   "perspectives": [],
+   "one_view": "Dates and names here are recorded history, so there is one honest view. What each satellite found, and what it cost, is told in the cards that follow.",
+   "art": "A round Sputnik with four antennas, the faceted Aryabhata with solar cells, and a rocket on a pad at Sriharikota.",
+   "context": "This card gives the start of the satellite age and India's place in it."
+  },
+  {
+   "concept": "Where a satellite flies decides what it can do",
+   "status": "defined",
+   "definition": "An orbit is the path of a satellite. Low orbits give close, sharp views and short laps. High orbits give wide views and slow laps.",
+   "description": "A low Earth orbit is a few hundred kilometres up. The International Space Station flies at about 400 kilometres and goes round in about 92 minutes. Low orbits suit close pictures of the ground. A polar orbit passes over both poles, so as the Earth turns below, the satellite sees every place. A Sun-synchronous orbit is a polar orbit tilted so that the satellite crosses each place at the same local time of day, which makes pictures easy to compare. A medium orbit, about 20,000 kilometres up, suits navigation satellites. Their lap takes about 12 hours. A high orbit, about 36,000 kilometres up, has a lap of a whole day.",
+   "examples": [
+    "India's Cartosat satellites fly low and take sharp pictures of the land.",
+    "The space station crosses the sky in about 5 minutes as a bright, steady dot that does not blink, brighter than any star. NASA's Spot the Station page tells when to look.",
+    "The ladder of laps: 92 minutes at 400 kilometres, 12 hours at 20,200 kilometres, 24 hours at 35,786 kilometres, and 27 days for the Moon."
+   ],
+   "perspectives": [],
+   "one_view": "Orbit heights and laps follow from Newton's law and are measured. Which orbit is best for a job is an engineering choice, which the next cards show.",
+   "art": "A ladder of orbit rings round the Earth labelled low, polar, navigation and high, each with its lap time.",
+   "context": "This card shows that the height of an orbit sets how fast a satellite goes and what it can see."
+  },
+  {
+   "concept": "A satellite on the high ring can stay over one spot, so a dish on a roof never moves",
+   "status": "defined",
+   "definition": "A geostationary satellite orbits above the equator at about 35,786 kilometres. Its lap takes one day, so it stays over one place on the Earth.",
+   "description": "At about 35,786 kilometres above the equator, a satellite goes round in about one day, which is how long the Earth takes to turn. So it stays over one spot. A dish on a roof in Chennai or Kolkata points at a fixed place in the sky and never needs to move. Arthur C. Clarke described this idea in 1945. The satellite moves at about 3 kilometres each second, far slower than the space station. It is also so far away that a signal takes about a quarter of a second to go up and down. That is why a call over a satellite has a small pause.",
+   "examples": [
+    "In 1975 and 1976, India's Satellite Instructional Television Experiment, SITE, used an American satellite to send lessons to about 2,400 villages in six states.",
+    "India's INSAT satellites carry television, radio, telephone and weather signals.",
+    "All the satellites on the high ring share one circle above the equator, so countries agree on their places through the International Telecommunication Union."
+   ],
+   "perspectives": [],
+   "one_view": "The ring and its numbers follow from Newton's law, so the facts are agreed. How to share the limited places on it is decided by countries, as the card on new satellites says.",
+   "art": "A satellite high above the equator joined by a dotted line to a rooftop dish, with the Earth turning below it.",
+   "context": "This card shows why one particular height gives a satellite that seems to hang still in the sky."
+  },
+  {
+   "concept": "Weather from above: the cyclone seen before it arrives",
+   "status": "defined",
+   "definition": "A weather satellite takes pictures of clouds and measures heat and moisture from above, over a whole sea at once.",
+   "description": "A ship or a coastal town sees only a small part of the sky. A satellite 36,000 kilometres up sees nearly half the Earth at once, and sends new pictures every half hour or so. India's INSAT-3D and INSAT-3DR watch the Bay of Bengal and the Arabian Sea. A cyclone shows up as a great spiral of cloud days before it reaches land. The size of its eye and the cold of its cloud tops show how strong it is. In October 2013, forecasts from satellites and radars helped officials in Odisha move about a million people before Cyclone Phailin struck. Fewer than 50 people died. A cyclone in the same state in 1999 killed about 10,000.",
+   "examples": [
+    "The India Meteorological Department uses satellite pictures together with ships, buoys and radars to issue warnings.",
+    "Warnings to fishing villages go by phone messages, radio and sirens.",
+    "A satellite can also see a smoke haze, a flood in Assam and snow on the Himalaya."
+   ],
+   "perspectives": [
+    {
+     "who": "Fishing communities along the Tamil Nadu and Andhra coasts, whose knowledge of the sea is many generations old",
+     "explanation": "They read long, slow swell and the colour of the sky. Waves from a distant storm run faster than the storm and arrive first, so swell can warn them days ahead."
+    },
+    {
+     "who": "Meteorologists who use satellites",
+     "explanation": "A satellite sees the whole storm, its size, its eye and its path. It cannot feel the swell at one particular beach. The two kinds of knowledge show different parts of the same storm."
+    }
+   ],
+   "art": "A spiral of cloud over the Bay of Bengal seen from a satellite, and a fishing boat on the shore with long waves coming in.",
+   "context": "This card shows how satellites turn a view from far above into a warning for a village on a coast."
+  },
+  {
+   "concept": "Position from clocks in the sky: how GPS and NavIC find where you are",
+   "status": "defined",
+   "definition": "A navigation satellite broadcasts the time it sent its signal. A receiver measures how long the signal took to arrive, and so how far away the satellite is.",
+   "description": "Each GPS satellite carries a very exact clock and sends out the time. A signal from a satellite 20,200 kilometres up takes about 0.07 seconds to reach you. Your phone multiplies the delay by the speed of light, and finds the distance to that satellite. With three distances it can fix a spot on the Earth. A fourth distance corrects the phone's own cheap clock. A clock error of one billionth of a second would mean a mistake of 30 centimetres, so the satellites' clocks must be extremely exact. Because the satellites are fast and high, Einstein's theory says their clocks run a little differently, about 38 millionths of a second each day. Engineers correct for this. India's own system is NavIC, with satellites over the Indian region.",
+   "examples": [
+    "Without the clock correction, GPS positions would drift by about 10 kilometres each day.",
+    "Knowing your distance from Chennai, Bengaluru and Hyderabad fixes one spot on the map, because three circles meet at one point.",
+    "NavIC can send storm warnings and fishing zone messages to boats out at sea."
+   ],
+   "perspectives": [],
+   "one_view": "How navigation satellites work is settled engineering, and the clock corrections have been checked in daily use. Which system to depend on is a choice for countries and users, and many phones use more than one.",
+   "art": "Three satellites with circles drawn round each, meeting at a phone on a map, and a clock face on each satellite.",
+   "context": "This card shows how a phone finds its place from the times that signals take to arrive."
+  },
+  {
+   "concept": "Two satellites chasing each other weighed the water under north India",
+   "status": "defined",
+   "definition": "GRACE was a pair of satellites that followed each other round the Earth. Changes in the gap between them showed where the Earth's pull was stronger or weaker.",
+   "description": "A heavy place on the Earth pulls a passing satellite a little more. GRACE had two satellites about 220 kilometres apart. When the first passed over a heavier patch, it sped up slightly, and the gap changed. A very exact measure of the gap, to a fraction of the width of a hair, gave a map of the Earth's pull each month. Since water is heavy, the map showed where water gathers and where it leaves. In 2009 Matthew Rodell, Isabella Velicogna and James Famiglietti used GRACE to show that groundwater under Rajasthan, Punjab and Haryana was falling by about 18 cubic kilometres each year.",
+   "examples": [
+    "18 cubic kilometres is about 18 trillion litres of water a year.",
+    "The same pair of satellites measured ice melting in Greenland and Antarctica.",
+    "Farmers pump water from wells, and each well record is one local clue. GRACE gave the total over a whole region, which no single well record could."
+   ],
+   "perspectives": [],
+   "one_view": "Satellite results and well records agree on the direction, falling water under north-west India. How large the fall is differs a little between studies.",
+   "art": "Two satellites in a line above a map of north-west India, with a heavy patch below that tugs the first one ahead.",
+   "context": "This card shows the weighing idea from the Moon's lap used on the Earth's own water."
+  },
+  {
+   "concept": "Thousands of new satellites bring the internet to far places, and raise the question of who gets the sky",
+   "status": "debated",
+   "definition": "A satellite constellation is a large group of satellites that work together. In the 2020s, companies began launching thousands of small satellites in low orbits.",
+   "description": "In the 2020s companies began to launch thousands of small satellites in low orbits, to send the internet to any place. By 2025 most working satellites belonged to one company's group. For a village without a cable or a tower, this can bring a school or a clinic online. But astronomers see streaks of light across their photographs, and radio astronomers worry about noise. More satellites mean more chances of collisions and more broken pieces. Low satellites fall back and burn up within a few years, which adds metal dust to the high air. People disagree about how many is too many, and who should decide.",
+   "examples": [
+    "On a clear evening, new satellites can appear as a straight line of lights crossing the sky.",
+    "Low satellites fall back in a few years, so they clear themselves. Higher ones stay for decades.",
+    "After astronomers complained, some companies shaded or darkened their satellites to make them less bright."
+   ],
+   "perspectives": [
+    {
+     "who": "Companies that run the constellations, and communities in remote places that use them",
+     "explanation": "The internet reaches places where cables are too costly. A school in a hill village or a fishing village can reach teachers and doctors far away."
+    },
+    {
+     "who": "Astronomers who watch the whole sky with big telescopes",
+     "explanation": "Streaks spoil long photographs and radio noise hides faint signals. They want fewer, darker satellites and a say in the rules."
+    },
+    {
+     "who": "Governments and lawyers, under the Outer Space Treaty of 1967 and the International Telecommunication Union",
+     "explanation": "Each country is responsible for its satellites. India set up IN-SPACe in 2020 to approve private space work. The rules are still catching up with the numbers."
+    }
+   ],
+   "art": "A night sky with a row of small dots crossing a long photograph as straight streaks, beside a village school with a dish on its roof.",
+   "context": "This card shows an argument about a good that also has a cost, with real people on each side."
+  },
+  {
+   "concept": "Radar and radio see through cloud and dark, on the Earth, on Venus and on Titan",
+   "status": "defined",
+   "definition": "Radar sends out radio waves and listens for the echo. Cloud and darkness do not stop radio waves, so radar can map a surface that eyes cannot see.",
+   "description": "Venus is wrapped in thick cloud, so no camera in orbit can see its ground. From 1990 to 1994 the American Magellan spacecraft mapped nearly all of Venus with radar. It showed volcanoes, lava plains and huge cracks. The Cassini spacecraft used radar to map the surface of Titan, a moon of Saturn, through its orange haze, and found lakes of liquid methane. On the Earth, radar sees through monsoon cloud. NISAR, a satellite made by NASA and ISRO and launched from Sriharikota in 2025, scans almost all the Earth's land and ice about every 12 days. It can show a field of rice growing, a slope that is slipping or a glacier that is moving.",
+   "examples": [
+    "On a monsoon day in Kerala, a camera satellite sees only cloud, while radar sees the ground.",
+    "Radar can also measure how much land has sunk or risen by a centimetre or less between two visits.",
+    "Radar echoes show the roughness of a surface, so a smooth lake and a rough lava field look different."
+   ],
+   "perspectives": [],
+   "one_view": "Radar mapping is a measured technique used on the Earth and other worlds. What a particular radar picture means is checked against other clues, as the last card in this lesson says.",
+   "art": "A satellite sending radio waves down through clouds to a field and receiving echoes, and the same on a hazy world with lakes.",
+   "context": "This card shows how a world hidden by cloud can still be mapped, by echoes."
+  },
+  {
+   "concept": "Four ways to visit a world: fly past, orbit, land and bring a piece back",
+   "status": "defined",
+   "definition": "A flyby passes a world once. An orbiter circles it. A lander sets down on it. A sample return brings a piece of it to the Earth.",
+   "description": "Each step costs more and tells more. A flyby, such as Voyager 2 passing Uranus in 1986 and Neptune in 1989, gets a few hours of pictures. An orbiter, such as Cassini, which circled Saturn for 13 years, can map and watch change. A lander, such as the Huygens probe on Titan or Venera 13 on Venus, can touch the ground. Venera 13 worked for 127 minutes in heat of about 460 degrees Celsius. A sample return gives rocks to study in a laboratory. The Apollo missions brought back about 382 kilograms of Moon rock. Spacecraft have also returned grains of the asteroids Ryugu in 2020 and Bennu in 2023.",
+   "examples": [
+    "Mangalyaan, India's Mars Orbiter Mission, entered orbit round Mars on 24 September 2014, on its first try.",
+    "Chandrayaan-3's lander Vikram touched down near the Moon's south pole on 23 August 2023, and its rover Pragyan drove about 100 metres.",
+    "Only one spacecraft, Voyager 2, has ever passed Uranus or Neptune, so most of what we know of them comes from a few hours of 1986 and 1989."
+   ],
+   "perspectives": [],
+   "one_view": "Each kind of visit is a recorded method, so there is no disagreement about what it does. The argument is about which kind a particular question deserves, since each costs more than the one before.",
+   "art": "Four panels of one planet: a spacecraft flying past, circling, standing on the surface and carrying a small box of rock home.",
+   "context": "This card gives the four ways that spacecraft visit other worlds and what each can teach."
+  },
+  {
+   "concept": "Listening: waves from quakes show what is inside the Earth, the Moon and Mars",
+   "status": "defined",
+   "definition": "Seismology is the study of waves from quakes. The waves change speed and bend as they cross different layers, so they show what is inside a world.",
+   "description": "When a quake shakes the ground, waves run through the whole planet. One kind, the S wave, cannot cross liquid. In 1906 Richard Oldham noticed that S waves seemed to vanish on the far side of the Earth, so part of the middle must be liquid. In 1936 Inge Lehmann, a Danish scientist, studied faint waves that did not fit and saw that a solid ball sits inside the liquid core. This is the inner core. The same method works on other worlds. Apollo astronauts left seismometers on the Moon, and the Moon rang like a bell for an hour after a hit. In 2021, NASA's InSight lander on Mars showed that the core of Mars is liquid, with a radius of about 1,800 kilometres.",
+   "examples": [
+    "An ultrasound scan of a baby uses sound waves in the same way, to look inside without opening.",
+    "Chandrayaan-3's lander carried a seismometer, ILSA, which in August 2023 recorded a small shake that ISRO said looked like a natural one.",
+    "Before seismometers, nobody could be sure that the Earth had a metal core."
+   ],
+   "perspectives": [
+    {
+     "who": "Richard Oldham, in 1906",
+     "explanation": "He saw that some waves arrive late or not at all on the far side, and said the Earth has a distinct core."
+    },
+    {
+     "who": "Inge Lehmann, in 1936",
+     "explanation": "She used faint waves that others had written off as errors, and found that the core has a solid centre. Her idea was later confirmed."
+    }
+   ],
+   "art": "A cut-away of the Earth with wave paths bending through the layers, and a second picture of Mars with a lander on top.",
+   "context": "This card shows how listening to waves lets us see into a world we cannot dig."
+  },
+  {
+   "concept": "Free samples fall from the sky: pieces of the Moon and Mars lie on the Earth",
+   "status": "defined",
+   "definition": "A meteorite is a rock from space that has fallen to the ground. Some come from the Moon and from Mars, thrown out when an asteroid hit them hard.",
+   "description": "When an asteroid hits Mars hard, a few rocks are blasted out fast enough to leave Mars altogether. A few of these later fall to the Earth. Hundreds of meteorites are known to come from Mars, and hundreds from the Moon. We know this because tiny bubbles of gas trapped in some of them match the air of Mars that the Viking landers measured in the 1970s. A meteorite called Shergotty fell in 1865 near Sherghati in Bihar. It gave its name to a whole family of Mars rocks, the shergottites. Meteorites tell us what a world's rocks are made of and how old they are, long before a lander brings any home.",
+   "examples": [
+    "Mars meteorites have been found in Antarctica and in hot deserts of Africa and Oman, and they have fallen in India.",
+    "A Mars meteorite called ALH 84001 was found in Antarctica in 1984. In 1996 a team said it held shapes like tiny fossils.",
+    "Moon meteorites let scientists study the rocks of the Moon's far side without a spacecraft."
+   ],
+   "perspectives": [
+    {
+     "who": "David McKay and colleagues, in 1996",
+     "explanation": "They said that tiny shapes and minerals in ALH 84001 could be traces of ancient life on Mars."
+    },
+    {
+     "who": "Most researchers since",
+     "explanation": "They found that non-living processes can make the same shapes and minerals. Most now do not think the rock holds fossils, though the question of life on early Mars stays open."
+    }
+   ],
+   "art": "A crash on Mars sending rocks upward, a rock falling on a field in Bihar and a shiny cut piece in a laboratory.",
+   "context": "This card shows how pieces of other worlds arrive without a spacecraft."
+  },
+  {
+   "concept": "A whisper across space: how a 23-watt radio on Voyager is heard 24 billion kilometres away",
+   "status": "defined",
+   "definition": "The Deep Space Network is a set of huge radio dishes round the world that talk to spacecraft far from the Earth. India has its own deep space dishes near Bengaluru.",
+   "description": "Voyager 1 is more than 24 billion kilometres from the Earth, farther than any other made thing. Its radio has a power of about 23 watts, about that of a fridge light. By the time the signal reaches the Earth, it is almost unimaginably faint. To catch it, people use dishes as wide as 70 metres. They also send each bit of a message slowly, repeat it and add extra bits, so that the real message can be pulled out of the noise. India's Deep Space Network has a 32-metre dish and an 18-metre dish at Byalalu near Bengaluru. They have been used for Chandrayaan and Mangalyaan.",
+   "examples": [
+    "Voyager's message takes more than 23 hours to arrive, so a question and its answer take about two days.",
+    "A message from Mars takes between about 3 and 22 minutes, depending on where the two planets are. So rovers drive themselves between messages.",
+    "Voyager's computer has less memory than one photo from a phone."
+   ],
+   "perspectives": [],
+   "one_view": "How the dishes and codes work is settled engineering. Whether it is worth sending ever more distant machines is an argument about money and curiosity, not about the radio.",
+   "art": "A large dish on a hill, a thin line to a tiny spacecraft, and a far smaller dish with a fridge-light bulb marked 23 watts.",
+   "context": "This card shows how messages cross huge distances when they are very faint."
+  },
+  {
+   "concept": "Far from the Sun, spacecraft need another source of power",
+   "status": "defined",
+   "definition": "A radioisotope thermoelectric generator, or RTG, turns the heat of slowly decaying plutonium into electricity. It works where sunlight is too weak for solar panels.",
+   "description": "Sunlight weakens with the square of the distance. At Jupiter, 5 times farther from the Sun than the Earth, sunlight is only one twenty-seventh as strong. The Juno spacecraft at Jupiter carries huge solar panels. Farther out, panels are not enough. Voyager 1 and 2, launched in 1977, are powered by RTGs. Their power falls by about 4 watts each year, so engineers have switched off instruments one by one to keep the rest alive. The two Voyagers still speak nearly fifty years after launch.",
+   "examples": [
+    "The Perseverance rover on Mars also uses an RTG, because dust storms and winter would starve solar panels.",
+    "India's Chandrayaan-3 rover Pragyan ran on solar panels and slept through the Moon's long, cold night, which lasts about 14 Earth days.",
+    "The same fall in sunlight with distance makes the outer planets cold."
+   ],
+   "perspectives": [
+    {
+     "who": "Space agencies that build RTGs",
+     "explanation": "The plutonium is sealed in strong cases designed to survive a rocket explosion. Without RTGs, the Voyagers and several missions to the outer planets would not have been possible."
+    },
+    {
+     "who": "Campaigners such as the Global Network Against Weapons and Nuclear Power in Space",
+     "explanation": "They worry about accidents at launch or on return to the Earth, and about spreading radioactive material. They ask for more use of solar power where possible."
+    }
+   ],
+   "art": "A spacecraft with a long arm holding a canister, and a graph showing sunlight getting weaker with distance from the Sun.",
+   "context": "This card shows how a spacecraft far from the Sun gets its power."
+  },
+  {
+   "concept": "Practise on the Earth first: a test Moon in Karnataka made from rock of Tamil Nadu",
+   "status": "defined",
+   "definition": "A test site is a place on the Earth made to look like another world, so that machines and people can practise before the real trip.",
+   "description": "A rover that fails on the Moon cannot be mended. So engineers test it on the Earth first. For Chandrayaan-2 and Chandrayaan-3, ISRO built a test Moon at Challakere in the Chitradurga district of Karnataka, with craters dug into the ground. Real Moon soil is very rare. Scientists found that anorthosite, a rock from near Salem and Namakkal in Tamil Nadu, is much like the rock of the Moon's highlands. It was crushed to make the test soil. Rovers have to drive on it, under lights, over slopes. In many countries, astronauts also practise in deserts, and under water.",
+   "examples": [
+    "Astronauts practise spacewalks in a huge pool, where the water holds them up so that they feel almost no weight.",
+    "Teams test Mars equipment in dry places such as the Atacama desert in Chile.",
+    "In 2024 a small test habitat for the Moon was tried in the cold dry land of Ladakh."
+   ],
+   "perspectives": [],
+   "one_view": "Testing on the Earth is standard practice, so there is one honest view. It can never match every condition, which is why landers still sometimes fail.",
+   "art": "A pit with craters and grey soil in a hot field, and a small rover testing a slope while engineers watch.",
+   "context": "This card shows why machines are tested on a model of a world before they go there."
+  },
+  {
+   "concept": "Different messages are joined, and a mismatch is a clue",
+   "status": "defined",
+   "definition": "A place can be known only through messages from it: light, sound, weight and radio. Each message is partial. A picture we trust is built when independent messages agree.",
+   "description": "No one message tells all. A sound from a jar tells that something rattles. A weight tells how heavy it is. Space scientists work the same way. Titan's tides are one case. In 2012 the Cassini spacecraft's pull measurements showed that Titan flexes by about 10 metres on each lap round Saturn. A solid ball would not flex so much. So there must be liquid under its crust. Two independent clues agreed. When clues disagree, that is also useful, since it points to an error or to something not yet understood. In 1999 the Mars Climate Orbiter was lost because one team used pounds-force and another newtons.",
+   "examples": [
+    "The Earth's mass from Cavendish's lead balls, from the Moon's lap and from satellites all agree, to within a small fraction of a percent.",
+    "If a spacecraft's radio signal and its camera show different heights for a mountain, scientists check each before trusting either.",
+    "In the Sealed Jar Survey, shaking, weighing and rolling each gave one clue, and only together did they give a good guess."
+   ],
+   "perspectives": [
+    {
+     "who": "William Whewell, an English philosopher, in 1840",
+     "explanation": "He called this agreement of independent clues consilience. A theory that explains several different kinds of fact is stronger than one that explains only one."
+    },
+    {
+     "who": "Jain thinkers, in the teaching of anekantavada, many-sidedness",
+     "explanation": "Reality has many sides, and each report is true from one point of view. Jain teachers used the story of blind men and an elephant, in which each touches one part. A full picture needs all the reports."
+    }
+   ],
+   "art": "Three arrows from a sealed jar, one labelled sound, one weight and one roll, joining at a single guess drawn above, with a question mark.",
+   "context": "This card gathers the lesson's idea: we know faraway places by joining several partial messages."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The sea is not the same height everywhere. South of India it is about 100 metres lower than a smooth, ball-like reference shape of the Earth.",
+   "evidence": "Satellites that measure the Earth's pull found a hollow in gravity in the Indian Ocean, where there is a little less mass underground. The sea surface follows the pull, so water is drawn into a shallow dip there."
+  },
+  {
+   "text": "The International Space Station sinks about 2 kilometres each month and has to be given a small push to stay up.",
+   "evidence": "Even at 400 kilometres there is a trace of air. It drags on the station and slows it. Engineers fire rockets every few weeks to lift the station back up."
+  },
+  {
+   "text": "Voyager 1 and Voyager 2 have left the bubble of the Sun's wind and are in the space between the stars.",
+   "evidence": "Voyager 1 crossed the edge in August 2012 and Voyager 2 in November 2018. Each saw a sudden jump in the density of the surrounding gas, as the Sun's wind gave way to the gas between the stars."
+  },
+  {
+   "text": "The Moon's pull is slowing the Earth's spin, so each day gets longer by about 2 thousandths of a second every hundred years.",
+   "evidence": "Ancient Babylonian and Chinese records of eclipses give the places where an eclipse was seen. They do not match a steady spin, but they match one that has been slowing. Fossil corals that record days in a year agree."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Living beings could have travelled between planets in rocks, so life on Earth may have started elsewhere.",
+   "who": "Hermann von Helmholtz and Lord Kelvin in 1871, Svante Arrhenius in 1903 and some researchers today",
+   "for": "Rocks do move between Mars and the Earth, and some microbes survive for years in space in tests on the space station.",
+   "against": "Few microbes would survive the blast of leaving, the long trip and the fall. And it would not explain how life began in the first place, only where.",
+   "status": "debated",
+   "context": "No one has found a living thing from another world, and the idea is hard to test, but it is a real question and not a joke."
+  },
+  {
+   "claim": "Spacecraft should be cleaned so well that no microbe from the Earth reaches Mars.",
+   "who": "The international committee COSPAR, which sets planetary protection rules, and critics of the cost",
+   "for": "If life exists on Mars, an Earth microbe might harm it or confuse a search. Once spoiled, a world cannot be made new.",
+   "against": "Perfect cleaning is impossible, costs a great deal, and would slow missions. Some scientists think Earth microbes could not survive on Mars anyway.",
+   "status": "debated",
+   "context": "There is no easy answer, and both sides care about science and about other worlds."
+  },
+  {
+   "claim": "Only big space agencies and rich companies can build a satellite.",
+   "who": "People who think of space as a place for giants",
+   "for": "Rockets and launches cost huge sums.",
+   "against": "Students at SRM University in Chennai built a small satellite that was launched in 2011. In 2017 Rifath Shaarook, an 18-year-old from Pallapatti in Tamil Nadu, built KalamSAT, a satellite weighing only 64 grams, which NASA flew on a small rocket. Many university and school teams now build and launch tiny satellites.",
+   "status": "rejected",
+   "context": "A small machine can still teach a lot, and the costs of small satellites keep falling."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "We never stood on Jupiter, yet we know its mass to many digits from a moon's lap. What does it take for a sum to count as knowing something?",
+   "kind": "deep",
+   "hint": "Think about what you assume when you do the sum, and how you could check it another way."
+  },
+  {
+   "q": "A sealed jar can be weighed, shaken and rolled, and each test gives one clue. When two clues disagree, which should you trust, and what might the disagreement tell you?",
+   "kind": "deep",
+   "hint": "Think of two clocks that show different times, and ask how you would decide which is right."
+  },
+  {
+   "q": "A satellite sees the whole cyclone from above, and a fishing family feels its swell from below. If they seem to disagree, whose knowledge should a village trust?",
+   "kind": "big",
+   "hint": "Ask what each one can see and cannot see, and what would happen if the village trusted only one."
+  },
+  {
+   "q": "Thousands of satellites bring the internet to far villages and also fill the sky with streaks. Who should decide how many are too many?",
+   "kind": "big",
+   "hint": "Think of a hill village that needs the internet, an astronomer and a country that has no space programme."
+  },
+  {
+   "q": "The sea south of India is about 100 metres lower than a smooth reference shape of the Earth, because the pull there is weaker. If sea level is not the same everywhere, what does level mean?",
+   "kind": "deep",
+   "hint": "Think of what a water level tool shows, and what it is really measuring."
+  },
+  {
+   "q": "Mars rocks lie in India and in Antarctica, thrown out by crashes long ago. If life was ever on Mars, could it have reached the Earth in a rock? Should we clean our spacecraft to avoid carrying life the other way?",
+   "kind": "big",
+   "hint": "Ask what life would need to survive a trip, and who has the right to decide about a world that may have its own life."
+  },
+  {
+   "q": "Voyager's radio is as faint as a whisper and still gets through. What does it take for a faint message to be heard across a huge distance, and what do we lose when a message is thin?",
+   "kind": "deep",
+   "hint": "Think of a friend calling you across a noisy fair, and what you do to be sure you caught the words."
+  },
+  {
+   "q": "GPS needs Einstein's theory to correct its clocks, so a theory about the universe works inside a farmer's phone. What does this say about ideas that seem far from daily life?",
+   "kind": "big",
+   "hint": "Think about who first used the idea, and who uses it now without knowing it."
+  },
+  {
+   "q": "Even an astronaut standing on the Moon knows it only through light, sound and touch. Is being in a place really different from receiving messages from it, or is it also messages?",
+   "kind": "deep",
+   "hint": "Think about a dream, a photograph and a place you are standing in, and what each one gives your senses."
+  }
+ ],
+ "story": {
+  "title": "What the Sea Said First",
+  "mins": 8,
+  "read_aloud": true,
+  "note": "Made up. Kuppamma, Menaka and Ayesha madam are invented, and so is the storm. Pulicat Lake and the island of Sriharikota across it are real, and so is the way long swell from a distant cyclone arrives before the storm and can give days of warning.",
+  "text": [
+   "In November, before the sun was up, the boats along the Pulicat shore lay tied in a long dark row. Kuppamma stood at the water's edge with her feet in the foam. She was sixty, and she had been going out to sea since she was twelve. Menaka, who was nine and lived next door, stood beside her with two cups of tea.",
+   "The wind was almost nothing, and the sky was clear. But the sea was moving in a slow, heavy way, in long humps rolling in from the east, one after another, as if the whole Bay of Bengal were breathing. Kuppamma counted under her breath. 'Fifteen,' she said. 'Fifteen counts between one hump and the next. That is not our wind.'",
+   "'Whose is it?' asked Menaka.",
+   "'A storm's. Far away. A storm shoves the sea, and the push runs out in every direction as long, slow waves. Those waves run faster than the storm itself, so the sea tells us first.' She did not take her eyes off the water. 'Tell the others to bring the boats in.'",
+   "'But there is not a cloud,' said Menaka.",
+   "Old Hasan, who owned the next boat, folded his arms. 'The sky is blue,' he said. 'Last month the weather office said rain, and we lost a day's fish for nothing.' Kuppamma did not argue. 'Count with me,' she said. He counted, slowly, with his lips moving, and after a while his arms came unfolded.",
+   "Her phone buzzed. It was a message from the weather office in Chennai. A deep depression had formed in the Bay of Bengal, about eight hundred kilometres east, and was growing. It was expected to cross the coast in two days. Fishing boats must not go to sea. Menaka read it out loud. Kuppamma nodded, the way you nod when two clocks show the same time.",
+   "That afternoon, a young woman from the fishing cooperative came to the shore with a tablet. Her name was Ayesha, and the boats' owners called her madam. She held up a picture taken from a satellite. It showed a white spiral, wide as a state, with a dark round hole in the middle. 'This is the thing that pushed your sea, Kuppamma,' she said.",
+   "Kuppamma studied the picture for a long time, with her chin on her fist. Then she looked at the water and back at the picture. 'I never saw its face before,' she said. 'And you have never felt its push.'",
+   "Ayesha laughed. 'That is true. The satellite sees the whole of it from far above, but only the top. It cannot tell me what the water is doing here at Pulicat.'",
+   "'The sea cannot tell me how wide the storm is, or where its eye will go,' said Kuppamma. 'Alone, I know it is coming. Alone, you know its shape. Together, we know when.'",
+   "'And if one of us were wrong,' said Ayesha, 'the other would notice.'",
+   "Menaka looked from one to the other. 'The sea sent its message by waves. The satellite sent its message by light, and the weather office by radio. Which came first?'",
+   "'The light came first,' said Ayesha. 'It crossed from space in a flash. The radio came second. The wave came last, and it still came before the storm.'",
+   "'And each one told us only a part,' said Menaka slowly.",
+   "That night the boats were hauled up the beach and tied to the palmyra posts. The swell grew until the surf could be heard from the village. On the second day the wind rose, the rain came sideways and the lake turned grey. On the third morning the sky was washed and the storm had passed to the north. No boat was lost.",
+   "On the far side of the lake, across the water, a rocket stood on its pad at Sriharikota, waiting for another day. Menaka stood at the shore once more, with her notebook. She counted the waves for a long time. 'Seventeen,' she wrote. And under it she wrote: today the news came by three roads, light and radio and sea, and not one road told it all."
+  ],
+  "epiphany": "A storm sends its news by different messengers that travel at different speeds, and each messenger tells only part. The fisherwoman's swell and the satellite's picture together say more than either alone.",
+  "ask": [
+   "Why did the swell reach Pulicat before the storm did?",
+   "What could the satellite picture show that the swell could not, and what could the swell show that the picture could not?",
+   "If the satellite and the swell had seemed to disagree, what would you have done?",
+   "What other news do you get from two kinds of messengers that you could join together?"
+  ],
+  "art": [
+   "A dark shoreline at dawn with a row of tied fishing boats, an older woman and a girl holding two cups.",
+   "A satellite picture of a white spiral of cloud over a blue sea.",
+   "Two women and a girl on a beach looking at a tablet, with long waves coming in behind them.",
+   "A rocket on a pad across a lake at dusk, and a girl with a notebook at the shore."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time people thought the Earth was solid rock all through. In 1774 Nevil Maskelyne in Scotland measured how much a mountain pulled a hanging weight sideways, and from this estimated the Earth's weight. In 1798 Henry Cavendish, using an apparatus John Michell had designed, measured the tiny pull between lead balls and gave the Earth's density as about 5.4 times that of water. But rock at the surface is only about 2.7 times as dense as water. So the inside must hold something much heavier, probably metal. In 1906 Richard Oldham saw that waves from quakes behave as if the middle is liquid. In 1914 Beno Gutenberg found how deep that core begins, about 2,900 kilometres down. In 1936 Inge Lehmann found faint waves that showed a solid ball inside the liquid. A weighing and a listening agreed on a hidden core, though no one has ever been there.",
+  "who": "Nevil Maskelyne, Henry Cavendish, John Michell, Richard Oldham, Beno Gutenberg, Inge Lehmann",
+  "when": "1774 CE to 1936 CE",
+  "wrong_idea": "That the Earth is solid rock all the way through. It was believable because rock is all anyone could see, and nobody could dig more than a few kilometres."
+ },
+ "roots": {
+  "context": "We have learned how satellites fall and fly, and how we know places we cannot visit. Now we ask what this tells us about who we are, what life is and what this world is.",
+  "deep_truth": {
+   "truth": "In the Sealed Jar Survey, no single test told what was in the jar. The shake gave a sound, the scale gave a weight and the roll gave a pattern. Only the three together gave a good guess, and opening the jar then checked it. Every place in space is known the same way, from several partial messages that agree.",
+   "habit": "We think of knowing a place as being there, as if standing in it gave us the thing itself. But standing in a place is also receiving messages, through eyes, ears and skin. The Moon, Mars and our own street are all known by messages.",
+   "evidence": "In the Sealed Jar Survey, the child never touched the contents, and still made a good guess from the messages that came out. An astronaut on the Moon also knows the Moon only by light, sound and touch."
+  },
+  "three": {
+   "who_am_i": "You are a receiver. Your eyes catch light, your ears catch waves in the air and your skin feels touch. Everything you know has come to you as messages, and you join them into one picture, as a space agency does.",
+   "what_is_life": "Every living being reads messages from the world. A plant bends to light, a bee sees patterns in ultraviolet, a dung beetle uses the Milky Way as a compass and a fisherwoman feels a swell. Each reads a different set of messages, so each builds a different picture of the same sea.",
+   "what_is_this_world": "The world is joined by messages that travel at different speeds, such as a storm's swell, a radio signal and light. A place is never known all at once. It is known by the messages that reach us from it, and by comparing them."
+  },
+  "thread": "Nobody has touched Mars with their own hand, yet we know its core, its air and its rocks. We know it by joining light, sound, weight and radio. A fisherwoman knows a storm by its swell, and a satellite knows it by light. Each message is partial, and what we call knowing is putting them together. Consciousness is the ground from which all knowing arises, and the sender, the message and the receiver are that one ground. Many scientists do not accept this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Rig Veda 1.164.46",
+    "teaching": "The truth is one, and the wise speak of it in many ways.",
+    "link": "The lesson found one Earth, weighed three ways and heard through quakes, and found the same core each time. Many methods, one world."
+   },
+   {
+    "source": "Thirukkural 423, by Thiruvalluvar",
+    "teaching": "Whatever the thing is, and whoever says it, wisdom is finding the true meaning in it.",
+    "link": "The fisherwoman's swell and the satellite's picture are two different speakers. The Kural asks us to look for what is true in each, and not to ask who is speaking."
+   },
+   {
+    "source": "The Udana, 6.4, a text of the Pali Buddhist canon",
+    "teaching": "Blind men touch different parts of an elephant. Each is sure it is a pillar, a rope or a wall, and they argue.",
+    "link": "Each tool in the Sealed Jar Survey touches only one part. The story shows why a single clue can mislead and why the clues must be joined."
+   }
+  ],
+  "science": [
+   {
+    "text": "Weighing the Earth with lead balls, with the Moon's lap and with satellites gives the same answer, about 6 followed by 24 zeros, in kilograms.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether Mars ever held life, and whether rocks can carry life between worlds, is not known.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Direct realists among philosophers, and many scientists",
+   "view": "Standing on a planet is different from receiving a signal from it. A person or a robot on the surface touches the thing itself, and the messages are only a way to describe it. They say that calling everything a message risks forgetting that something real sends it."
+  },
+  "practice": {
+   "title": "Five messages from a room",
+   "mins": 3,
+   "say": "Sit still and close your eyes for one minute. In your head, list five messages that reach you from the room: a sound, the touch of the chair, a smell, the warmth on your skin and the light through your eyelids. Then open your eyes and notice how many more messages arrive at once. Which message told you most about the room?",
+   "kid": "Sit still and close your eyes for one minute. Find five messages from the room: a sound, a touch, a smell, warmth and the light through your eyelids. Then open your eyes. Which message told you most?"
+  },
+  "ask": [
+   "If every place is known by messages, what is different about a place you have never visited and one you live in?",
+   "When two messages from the same place disagree, how do you decide what is true?",
+   "What would you want to know about your own street that you can only learn from far above?"
+  ],
+  "art": "A girl in a room with five small arrows reaching her from a window, a plant, a sound, a chair and a warm patch of sunlight."
+ },
+ "open_questions": [
+  {
+   "q": "Did life ever begin on Mars?",
+   "why_open": "Rovers have found old riverbeds and rocks that formed in water. No rover has found a clear sign of life, and the best test would need samples brought to laboratories on the Earth."
+  },
+  {
+   "q": "What is under the ice of Europa and Enceladus, and could living beings be there?",
+   "why_open": "Both moons seem to have salty oceans. Spacecraft will visit Europa in the 2030s, but nobody has yet tasted the water or seen the sea floor."
+  },
+  {
+   "q": "What are Uranus and Neptune made of inside?",
+   "why_open": "Only one spacecraft has ever passed them, in 1986 and 1989. Their deep layers of water, ammonia and methane may be strange forms of matter that no laboratory has yet made."
+  },
+  {
+   "q": "How many satellites can the sky hold safely?",
+   "why_open": "The number depends on how often satellites collide, how bright they are and how quickly they fall back. Studies disagree, and the rules are still being written."
+  },
+  {
+   "q": "Why do the Moon's near side and far side look so different?",
+   "why_open": "The far side has thicker crust and far fewer dark plains. Ideas include a huge early crash and the heat of the young Earth. No idea has been proved."
+  }
+ ],
+ "sources": [
+  "Rodell, M., Velicogna, I. and Famiglietti, J. S., 'Satellite-based estimates of groundwater depletion in India', Nature 460, 2009.",
+  "Lehmann, I., 'P prime', Publications du Bureau Central Séismologique International, 1936. Oldham, R. D., 'The constitution of the interior of the Earth, as revealed by earthquakes', Quarterly Journal of the Geological Society 62, 1906.",
+  "Stähler, S. C. and others, 'Seismic detection of the Martian core', Science 373, 2021.",
+  "Morabito, L. A., Synnott, S. P., Kupferman, P. N. and Collins, S. A., 'Discovery of currently active extraterrestrial volcanism', Science 204, 1979.",
+  "Iess, L. and others, 'The tides of Titan', Science 337, 2012.",
+  "Cavendish, H., 'Experiments to determine the density of the Earth', Philosophical Transactions of the Royal Society 88, 1798.",
+  "Bogard, D. D. and Johnson, P., 'Martian gases in an Antarctic meteorite?', Science 221, 1983.",
+  "Ashby, N., 'Relativity in the Global Positioning System', Living Reviews in Relativity 6, 2003.",
+  "Christy, J. W. and Harrington, R. S., 'The satellite of Pluto', The Astronomical Journal 83, 1978.",
+  "ISRO and NASA mission pages for Chandrayaan-3, Mangalyaan, NISAR and the GRACE missions; the National Aeronautics and Space Administration page on Cassini and Voyager.",
+  "Founder material: the Class 3 and Class 4 units on exploring space were built on and not repeated. The ideas of falling sideways, climbing to the Moon in small steps, telescopes, light delay, space junk and who owns the Moon are pointed to and not told again."
+ ],
+ "playtest": {
+  "note": "Not tried at home. The main investigation is done on a table, with sealed containers, and needs no flame, no mains electricity and no looking at the Sun. A grown-up prepares the jars out of the child's sight. Use plastic or steel containers, never glass. Marbles, nuts and other small parts are a choking risk for under-5s, so use larger items such as a steel spoon or a wooden spoon for any family with a younger child. The orbit and weighing sums have been computed by program: the Earth's mass from the Moon comes out at 6.03 followed by 24 zeros kilograms, and Jupiter's from Io at 1.90 followed by 27 zeros. Videos are still to be found.",
+  "main_investigation": "The Sealed Jar Survey: a grown-up seals three opaque containers, each holding a different mystery (for example, water and a spoon, dry rice and a steel nut, and a ball of foil in air). The child acts as a space agency and may use only four missions. Flyby: look and lift once. Orbiter: roll it on the floor and tilt it. Lander: shake it and listen with an ear against a cup. Weigh: compare weights on a kitchen scale or a hand balance. After each mission the child writes one clue and a guess. Then they open the jar to check. They see that no single mission gave the answer, and that the clues together did. Backup: if the grown-up has few containers, use two, and repeat with different contents on another day.",
+  "verify": [
+   "Counts of moons for Jupiter and Saturn change often. Check the latest count and keep the words 'more than'.",
+   "2024 PT5 circled the Earth for about two months in late 2024.",
+   "Moon figures: 3,474 km wide, one eighty-first of the Earth's mass, the centre of the pair about 4,700 km from the Earth's centre, the drift of 3.8 cm a year and the laser return of about 2.5 seconds.",
+   "Mirrors left between 1969 and 1973 (Apollo 11, 14 and 15, and Lunokhod 1 and 2).",
+   "The NASA retroreflector on Vikram and the December 2023 detection by an American orbiter.",
+   "Linda Morabito's discovery of Io's volcano in 1979.",
+   "The Newton sum for the Earth, Io and Jupiter. Pluto's mass compared with the Moon, and James Christy's 1978 discovery of Charon.",
+   "Sputnik 1's width of 58 cm, the 1958 Explorer 1 result, Aryabhata's mass of 360 kg and its launch date of 19 April 1975, the July 1980 SLV-3 launch of Rohini and the photograph of APPLE on a bullock cart.",
+   "Aryabhata on the two-rupee note from 1976.",
+   "The ISS height of about 400 km and its lap of 92 minutes. The GPS height of 20,200 km and its 12-hour lap. The geostationary height of 35,786 km.",
+   "SITE of 1975 and 1976 reaching about 2,400 villages in six states.",
+   "Cyclone Phailin in October 2013, the number moved and the number of deaths. The 1999 Odisha cyclone deaths.",
+   "That swell from a distant cyclone travels faster than the storm itself and arrives first.",
+   "The GPS clock correction of about 38 millionths of a second a day, and about 10 km a day of drift without it.",
+   "The GRACE separation of about 220 km, the result of the 2009 paper (about 18 cubic kilometres a year) and the names of the authors.",
+   "The Magellan radar mapping dates of 1990 to 1994, the Venera 13 survival of 127 minutes at about 460 degrees Celsius and the Apollo mass of about 382 kg.",
+   "The date of NISAR's launch in 2025 and its repeat time of about 12 days.",
+   "Oldham's date of 1906, Gutenberg's of 1914, Lehmann's of 1936 and the InSight core radius of about 1,800 km.",
+   "The ILSA reading of August 2023 on Chandrayaan-3.",
+   "Shergotty's fall in 1865 near Sherghati in Bihar, and the numbers of Mars and Moon meteorites.",
+   "The 1996 claim about ALH 84001 and the later views.",
+   "Voyager 1's distance of over 24 billion km, its 23-watt transmitter and the delay of over 23 hours. The Indian Deep Space Network dish sizes at Byalalu.",
+   "RTG power loss of about 4 watts a year on the Voyagers, and Juno's solar panels at Jupiter.",
+   "The test Moon at Challakere and the origin of the anorthosite near Salem and Namakkal. The 2024 habitat test in Ladakh.",
+   "The claims about the number of working satellites, the share held by one company and IN-SPACe's start in 2020.",
+   "The geoid low south of India of about 100 metres, the ISS loss of about 2 km a month, the Voyager crossings of 2012 and 2018, and the lengthening of the day by about 2 thousandths of a second a century.",
+   "The details of SRM University's 2011 satellite and of KalamSAT in 2017, and that it flew on a small rocket.",
+   "The wording of Rig Veda 1.164.46, Thirukkural 423 and Udana 6.4."
+  ],
+  "flashcard_words": [
+   "satellite",
+   "natural satellite",
+   "artificial satellite",
+   "orbit",
+   "moon",
+   "tidal heating",
+   "equator",
+   "low Earth orbit",
+   "polar orbit",
+   "Sun-synchronous orbit",
+   "geostationary",
+   "weather satellite",
+   "cyclone",
+   "GPS",
+   "NavIC",
+   "radar",
+   "flyby",
+   "orbiter",
+   "lander",
+   "rover",
+   "sample return",
+   "seismometer",
+   "core",
+   "meteorite",
+   "Deep Space Network",
+   "antenna",
+   "RTG",
+   "constellation",
+   "radio waves",
+   "swell"
+  ]
+ }
+}
