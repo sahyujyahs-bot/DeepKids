@@ -2264,12 +2264,12 @@
      "t": "mcq",
      "p": "A tadpole's tail slowly goes as her legs grow. Which process is this like?",
      "opts": [
-      "Damage from sunlight",
-      "A cell that stops dividing and stays",
       "Planned cell death, where cells die on purpose",
+      "A cell that stops dividing and stays",
+      "Damage from sunlight",
       "A cell making more cells"
      ],
-     "a": 2,
+     "a": 0,
      "why": "The tail cells die on purpose when signals tell them to. That is apoptosis, a tidy part of how a body is built.",
      "outcome": 1
     },
@@ -2307,12 +2307,12 @@
      "t": "mcq",
      "p": "Someone tells an older woman, 'Leave that to the young ones.' What is the best first thing to do?",
      "opts": [
-      "Ask her whether she would like help",
-      "Do it for her at once",
       "Tell her she is too slow",
+      "Do it for her at once",
+      "Ask her whether she would like help",
       "Take away her tools"
      ],
-     "a": 0,
+     "a": 2,
      "why": "Good care leaves the person in charge of what she can do. Asking respects her. Doing it at once takes away her choice.",
      "outcome": 5
     }
@@ -2329,12 +2329,12 @@
      "t": "mcq",
      "p": "On a safe island with no hunters, more animals reach old age. What should happen to harm that shows late?",
      "opts": [
-      "It is weeded out more strongly",
-      "It is weeded out less",
       "It becomes harmless at once",
+      "It is weeded out less",
+      "It is weeded out more strongly",
       "It becomes more common"
      ],
-     "a": 0,
+     "a": 2,
      "why": "With no hunters, more animals reach old age, so harm that shows late is tested more often and removed more. Where few live long, such harm is rarely tested.",
      "outcome": 2
     },
@@ -2482,12 +2482,12 @@
      "t": "mcq",
      "p": "A teak log from a dry region has mostly thin rings. What is the best guess about her years?",
      "opts": [
-      "She was a very young tree",
-      "Her years were all wet",
       "Many years were dry",
+      "Her years were all wet",
+      "She was a very young tree",
       "She grew very fast"
      ],
-     "a": 2,
+     "a": 0,
      "why": "Thin rings follow poor rain. Many thin rings suggest many dry years, though other things such as cold or damage can also thin a ring.",
      "outcome": 3
     },
@@ -2525,12 +2525,12 @@
      "t": "mcq",
      "p": "A study of one kind of animal on one island supports an idea. Why is it not proof?",
      "opts": [
-      "One place and one animal, so more tests are needed",
+      "One study is always wrong",
       "Islands cannot be studied",
       "Animals do not age on islands",
-      "One study is always wrong"
+      "One place and one animal, so more tests are needed"
      ],
-     "a": 0,
+     "a": 3,
      "why": "A single test supports an idea and does not prove it. Scientists look for tests in other places and with other animals.",
      "outcome": 2
     },
@@ -2538,12 +2538,12 @@
      "t": "mcq",
      "p": "Two careful studies of the same idea give different answers. What is the best next step?",
      "opts": [
-      "Pick the one you like",
       "Check what differed between them and test again",
+      "Pick the one you like",
       "Ignore both",
       "Say science is useless"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Differences in the animals, the food or the control groups can explain different answers. Checking what differed is how scientists make progress.",
      "outcome": 2
     },
@@ -2685,12 +2685,12 @@
    "t": "mcq",
    "p": "A mouse is old at two years and a tortoise is young at fifty. What does this show about 'old'?",
    "opts": [
-    "It depends on the kind of being",
     "It means the same number of years for everyone",
+    "It depends on the kind of being",
     "It only applies to people",
     "It means being ill"
    ],
-   "a": 0,
+   "a": 1,
    "why": "A kind's lifespan sets what counts as old. Choosing the same number of years for everyone ignores that.",
    "outcome": 0
   },
@@ -2724,12 +2724,12 @@
    "t": "mcq",
    "p": "Why can a cell that stops dividing be useful to a body?",
    "opts": [
-    "It cannot pass on a mistake or grow out of control",
-    "It makes the body stronger",
     "It repairs other cells at once",
+    "It makes the body stronger",
+    "It cannot pass on a mistake or grow out of control",
     "It is always harmless"
    ],
-   "a": 0,
+   "a": 2,
    "why": "A stopped cell cannot copy a fault. But many such cells left behind may upset those near them, so they are not always harmless.",
    "outcome": 1
   },
@@ -2739,10 +2739,10 @@
    "opts": [
     "Recycling causes all ageing",
     "Recycling has nothing to do with ageing",
-    "Cell recycling helps keep a body in good repair",
-    "Only nerve cells recycle"
+    "Only nerve cells recycle",
+    "Cell recycling helps keep a body in good repair"
    ],
-   "a": 2,
+   "a": 3,
    "why": "Weak recycling goes with faster ageing, which suggests that it helps repair. It is one part, not the whole story.",
    "outcome": 1
   },
@@ -2750,12 +2750,12 @@
    "t": "mcq",
    "p": "Most wild birds of one kind die in their first winter. Why is harm at age ten weeded out weakly?",
    "opts": [
-    "Old birds have many chicks",
     "Hardly any birds live to age ten to be tested",
+    "Old birds have many chicks",
     "Harm at ten is always mended",
     "Ten-year-old birds are stronger"
    ],
-   "a": 1,
+   "a": 0,
    "why": "A trait that rarely gets tested is weakly weeded out. So harm that arrives late can stay.",
    "outcome": 2
   },
@@ -2764,11 +2764,11 @@
    "p": "A fish in a dangerous river puts more energy into young and less into repair. Why might this pay off?",
    "opts": [
     "Hunters make repair stronger",
-    "Young fish repair themselves",
     "Few live long, so repair for old age would rarely be used",
+    "Young fish repair themselves",
     "Repair costs nothing"
    ],
-   "a": 2,
+   "a": 1,
    "why": "Energy spent on repair for a long life is wasted if most do not live long. Energy spent on young is used at once.",
    "outcome": 2
   },
@@ -2790,11 +2790,11 @@
    "p": "Many small bats outlive dogs much larger than they. What does this show about the pattern that bigger animals live longer?",
    "opts": [
     "The pattern is always true",
-    "It is a rule of thumb with exceptions",
+    "Dogs live longest",
     "Bats never age",
-    "Dogs live longest"
+    "It is a rule of thumb with exceptions"
    ],
-   "a": 1,
+   "a": 3,
    "why": "A rule of thumb is often true but has exceptions. Bats and birds break the pattern.",
    "outcome": 3
   },
@@ -2802,12 +2802,12 @@
    "t": "mcq",
    "p": "A teak slice has 40 rings and ring number 25 is very thin. What might the thin ring say?",
    "opts": [
-    "The tree was ill",
-    "That year had a lot of rain",
     "The rains were poor in that year",
+    "That year had a lot of rain",
+    "The tree was ill",
     "The tree was cut then"
    ],
-   "a": 2,
+   "a": 0,
    "why": "A thin ring follows poor rain. Other causes are possible, such as cold or damage, but rain is the usual first guess.",
    "outcome": 3
   },
@@ -2815,12 +2815,12 @@
    "t": "mcq",
    "p": "A person's speed at brand-new puzzles slows through middle age while her knowledge keeps growing. What does this show?",
    "opts": [
-    "Some things slow while others improve with age",
-    "Everything slows at once",
     "Knowledge fades first",
+    "Everything slows at once",
+    "Some things slow while others improve with age",
     "Older people cannot learn"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Studies find both patterns. Saying everything slows is a stereotype, and the evidence does not support it.",
    "outcome": 4
   },
@@ -2829,11 +2829,11 @@
    "p": "A shopkeeper says to a worker, 'You are too old for the new till,' without asking her. Why is this ageism?",
    "opts": [
     "It is based on a test of her skill",
-    "It judges ability by age alone, with no evidence about her",
+    "It is the law",
     "It is a polite way to help",
-    "It is the law"
+    "It judges ability by age alone, with no evidence about her"
    ],
-   "a": 1,
+   "a": 3,
    "why": "Ageism judges people by age and not by what they can do. A fair way is to ask her and give her time to learn.",
    "outcome": 5
   },
@@ -2841,12 +2841,12 @@
    "t": "mcq",
    "p": "A neighbour can still button her own coat but moves slowly. Which is the better help?",
    "opts": [
-    "Do it for her at once",
-    "Tell her she is too slow",
     "Wait, and offer help only if she asks",
+    "Tell her she is too slow",
+    "Do it for her at once",
     "Hurry her along"
    ],
-   "a": 2,
+   "a": 0,
    "why": "Good care leaves her in charge of what she can do. Doing it for her takes away her choice.",
    "outcome": 6
   }

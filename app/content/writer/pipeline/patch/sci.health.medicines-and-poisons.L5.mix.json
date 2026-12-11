@@ -1,0 +1,245 @@
+{
+ "unit": "sci.health.medicines-and-poisons.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.0.opts",
+   "value": [
+    "Each test removes ones that do nothing or do harm",
+    "It keeps the price high",
+    "It wastes everyone's time",
+    "It makes the rest stronger"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.opts",
+   "value": [
+    "Animals are the same as people",
+    "Cells are cheaper to feed",
+    "People do not matter",
+    "To remove harmful ones before anyone is at risk"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.opts",
+   "value": [
+    "Natural things can be poisons, and only tests show",
+    "Natural means safe",
+    "Everything natural is a medicine",
+    "Only factory things are safe"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.opts",
+   "value": [
+    "Factory medicine is always worse",
+    "The same substance can come from a plant or from a factory",
+    "Willow bark is always safe",
+    "They are different substances"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts",
+   "value": [
+    "They grow stronger by being hit",
+    "The medicine feeds them",
+    "The others die, leaving food and room for them to copy themselves",
+    "The medicine teaches them to resist"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts",
+   "value": [
+    "Viruses are too big",
+    "Antibiotics are too slow",
+    "The cold is too mild",
+    "Antibiotics act on bacteria and not on viruses"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts",
+   "value": [
+    "Venoms are all safe",
+    "A venom holds protein tools, and some become medicines",
+    "A venom can be eaten",
+    "Snails are medicines"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "Only snakes need it",
+    "They share one ancestor with venom",
+    "Venom is a mistake",
+    "Venom is a useful tool that evolved many times"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts",
+   "value": [
+    "Give salt water",
+    "Wait to see if they get sick",
+    "Tell a grown-up at once and call 112 or the helpline",
+    "Hope it was a mild one"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.opts",
+   "value": [
+    "Cutting the bite or tying it tightly",
+    "Going to hospital",
+    "Keeping the person calm",
+    "Keeping the person still"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0.opts",
+   "value": [
+    "To make one medicine",
+    "To test many candidates against one question quickly",
+    "To mix them all",
+    "To keep them safe"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.opts",
+   "value": [
+    "Tell a grown-up, call 112 or the helpline and take the container",
+    "Make them vomit",
+    "Give them milk",
+    "Wait and watch"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.opts",
+   "value": [
+    "The leaf is a poison",
+    "It slowed seeds here, and people are not tested",
+    "The leaf is safe for people",
+    "All leaves slow seeds"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.opts",
+   "value": [
+    "Venom of one kind can differ from place to place",
+    "Antivenom is always weak",
+    "Snakes forget their venom",
+    "Venom is the same everywhere"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.opts",
+   "value": [
+    "A bigger bottle",
+    "Nothing, one test is enough",
+    "A good advertisement",
+    "Tests on animals and then on people, step by step"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1.opts",
+   "value": [
+    "Resistance genes can pass between bacteria through water, soil and guts",
+    "Rivers make germs resistant",
+    "The patient caused the river's germs",
+    "It is only luck"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1.a",
+   "value": 0
+  }
+ ]
+}

@@ -1,0 +1,355 @@
+{
+ "unit": "sci.mind.brain-habits.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "Most people find that their mind was somewhere else, with a game, a friend, tomorrow or yesterday. That is not a fault. It is what a brain does. Today you test it. You copy words you know by heart, and then copy words in a new way, while a grown-up checks where your mind is. Then you meet a network of the brain that scientists found by accident. You ask who tells the story about you, and how to notice what you do without thinking."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.6",
+   "value": "I can say what scientists know and still argue about. I know that anyone who finds attention or worry hard should tell a trusted grown-up and not diagnose themselves."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.definition",
+   "value": "A brain network is a group of brain areas, joined by nerve fibres, that tend to be active together. For example, the areas that light up when you read a hard sentence form one network."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "The default network becomes active in four kinds of task. People recall their own past, picture a future event, guess what another person is thinking, or judge whether a word describes them. These jobs have one thing in common. Each takes you out of the present moment, into another time, another place or another mind. Researchers such as Randy Buckner, Jessica Andrews-Hanna and Daniel Schacter have argued that the network builds scenes and stories out of memory. That fits with daydreaming. But it is a summary of many experiments, and scientists do not yet agree on exactly what the network does."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "In 2010, Matthew Killingsworth and Daniel Gilbert at Harvard made a phone app. It beeped at random moments and asked people what they were doing, what they were thinking about, and how they felt. About 2,250 adults answered. At nearly half of the beeps, about 47 in every 100, people's minds were on something other than what they were doing. This was true in nearly every activity. It was least in exercise and lively talk. People reported feeling less happy when their minds wandered to unpleasant or neutral things. When the thoughts were pleasant, people were about as happy as when they stayed on task. Nobody should be blamed for wandering. Nearly everyone does it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.2",
+   "value": "In the Beep and Check test, a sentence you know by heart should leave more room for the mind to leave. A sentence you copy a new way should leave less."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.perspectives.1.explanation",
+   "value": "They note that mind-wandering also occurs during demanding tasks. It can then cost something, for example when you read a page and do not take it in."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.0.explanation",
+   "value": "They argued that some middle areas of the brain help us think about ourselves. This is one of the jobs of the network."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.1.explanation",
+   "value": "In 1991 they argued that in many cultures people describe themselves mostly through their relationships. For example, they say 'a daughter', 'a neighbour' or 'a friend', and not a list of traits. Some brain studies since then suggest that the self-picture differs between cultures."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "The philosopher Daniel Dennett argued that the self is like a centre of gravity. You cannot find it as a thing inside an object, yet it is a useful way of speaking about the whole. He called it a centre of narrative gravity, a story that a brain tells about itself. Galen Strawson answered that some people do not live their lives as a story at all, and that this is a normal way to live. The Buddha taught anatta, no fixed self. He said that what we call 'I' is a flow of body, feelings, perceptions, habits and awareness, with no owner behind it. Advaita Vedanta says that the self is real, and is awareness itself. Science cannot settle this yet."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.1.explanation",
+   "value": "He argued that many people experience life as a series of moments with no story running through it. A good life, he said, needs no such story."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.2.explanation",
+   "value": "He taught that no fixed self can be found when one looks closely at body, feelings, perceptions, habits and awareness. He taught that clinging to a fixed self brings suffering."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "A habit has a cue, an action and a reward. The action can be a thought. A cue such as a test paper, a message or a quiet moment can set off a thought such as 'I will do badly'. A small feeling follows. If this repeats, the thought may come faster and faster. Nearly everyone has thoughts that loop. The psychologist Susan Nolen-Hoeksema studied thoughts that go round and round on the same worry. She called this rumination. She found that it is common and can make a low mood last longer. This is not a fault of character. If a worry weighs heavy or will not leave, the right step is to tell a trusted grown-up. Doctors and counsellors help many people with this."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "She found that people who dwell on the same worry, such as a test they fear, tend to stay low for longer. Doing something absorbing helps for a time."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "You cannot change what you cannot see. Psychologists teach three simple tools. First, a diary of the cue, the action and the reward. For three days, whenever you notice a habit, write what was happening just before, what you did, and how you felt after. Second, a pause. When you catch yourself, stop for one breath before going on. Third, a kind helper. Ask someone you trust to tell you, gently, when they see it. Studies find that simply keeping track of a behaviour can change it a little. A treatment called habit reversal, made by Nathan Azrin and Robert Nunn in 1973, begins with awareness. Therapists use it for some habits that trouble a person, and it is done with a trained person."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "A child who taps her pencil notes in a diary that it happens most while she waits for a lesson to begin."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.0.explanation",
+   "value": "In 1973 they described a method. Awareness of a habit, followed by learning a different action, helped people stop habits that they found troubling."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "In 2007, Matthew Lieberman and colleagues showed people pictures of faces with strong feelings. When people put a name to the feeling, activity in the amygdala was lower than when they only looked. The amygdala is a part of the brain tied to alarm. Other studies find that saying 'I am nervous' can make the nervous feeling a little weaker. The effects are small and not found in every study. It does not mean that a feeling is wrong. It means that putting a name to a feeling is a first step in noticing it, and noticing is the start of choosing what to do. A simple way to try is to say, 'I notice I feel ...' and name it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "A child who says 'I feel cross because I was left out' may find it easier to talk about the feeling. A child who only slams a door may find it harder."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Mindfulness comes from Buddhist practice. Jon Kabat-Zinn made it into a clinic programme in 1979. In 2011, Judson Brewer and colleagues found that experienced meditators showed less activity in the default network during meditation than beginners. Reviews of many studies find modest benefits for worry and low mood in adults. In 2022, a large trial in English schools called MYRIAD followed about 8,000 teenagers. Teaching mindfulness did no better than usual lessons on the main measures of well-being. Scientists still argue about who it helps, how much, and how best to teach it. Many families find a minute of quiet breathing pleasant, and that is reason enough to try. It is not a cure."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Some people's minds wander more than others', and the same person wanders more when tired, hungry, worried or bored. Some people find it much harder than others to keep attention where they want it. This can have many causes, such as too little sleep, worry, trouble seeing or hearing, or a difference in how a brain works. Doctors use the name attention-deficit hyperactivity disorder, ADHD, for a lasting pattern of difficulty with attention and activity. Only a doctor or psychologist can decide, after talking with the person and their family. Never decide for yourself, or for a friend, that something is wrong. If you find it hard to stay with things and it troubles you, tell a trusted grown-up, who can arrange help. Needing help is common and is no failure."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.2",
+   "value": "Many children who find attention hard do well when family, school and doctors work together."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.0.explanation",
+   "value": "They describe it as a difference in how a brain develops, which has many forms. They say help can include routines, changes in teaching and support from a doctor."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.1.explanation",
+   "value": "They say that sleep, hunger, noise, boredom and the way a lesson is taught change how well any child pays attention. These should be looked at first."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "In 2012, Hanbing Lu, Yihong Yang and colleagues found a network in the brains of rats. Its plan is like that of the default network in people. Researchers have since reported similar networks in monkeys and in dogs. This shows that an always-active brain is old. It does not show that a rat or a dog daydreams. Matthew Wilson and Bruce McNaughton found in 1994 that sleeping rats fire cells in the order that they did when running a maze by day. David Redish and Adam Johnson found in 2007 that rats stopped at a choice point seem to run through the paths ahead. These are findings about nerve cells. What it is like for the animal, if anything, is not known."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "Some scientists say that 'default' is a poor name. The network is also active during many tasks, such as remembering and thinking about other people. It is never really at rest. Raichle himself noted that the name only says the network was found when people were not given a task. Others argue that the network is better seen as a set of smaller networks. Scans show blood flow, which is only an indirect sign of what nerve cells do, and different scanning methods do not always agree. Russell Poldrack warned in 2006 against reasoning from a scan to a thought. None of this makes the findings useless. It means today's map of the brain is a first draft."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.1.explanation",
+   "value": "They found that the network splits into smaller parts that do different jobs, such as thinking about the self and thinking about others. They say that one name hides this."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "In the Bhagavad Gita, chapter 6, verses 34 and 35, Arjuna says that the mind is restless, strong and hard to hold, like the wind. His teacher answers that it can be held by practice, called abhyasa, and by letting go. In the Yoga Sutras, chapter 1, Patanjali begins by describing yoga as the quieting of the movements of the mind. Early Buddhist teaching, in the Dhammapada verses 33 and 34, says that the mind is flighty and hard to guard. A wise person makes it straight, as a maker of arrows straightens a shaft. Each saw wandering as part of the mind, and none called it a sin. Some studies find that attention can be trained a little, but the effects are small."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.1.explanation",
+   "value": "He teaches that the mind's movements can be quieted by practice and by letting go. When they are quiet, he says, the one who watches stands clear."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "A resting scan needs no task. So it can be done with babies sleeping in a scanner, with people who cannot follow instructions, and with people who are very ill. Researchers can compare how networks are wired in different groups and at different ages. Hospitals and institutes in India, such as NIMHANS in Bengaluru, use brain imaging for research and care. Scans are also used to plan operations. But a scan tells us far more about groups of people than about one person. A doctor does not decide what is wrong with someone from a resting scan alone, and no scan can read a person's thoughts."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.0.explanation",
+   "value": "They say that resting scans give a way to study the brain in people who cannot do tasks. They also help to follow how brains change as children grow."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.explanation",
+   "value": "They say that colourful pictures can seem more certain than they are. Stories such as 'a scan can read your mind' go far beyond the evidence."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Jonathan Schooler and colleagues, from 2002, asked people to read and press a key whenever they noticed their mind drift. They also sounded random checks. Many checks caught a mind that had wandered without the person noticing it. This is why the Beep and Check test uses a tap and not only the child's own notice."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "In four experiments published in 2014, Marily Oppezzo and Daniel Schwartz at Stanford compared walking with sitting. People walking, indoors or outdoors, thought of more new uses for everyday objects. The effect was strongest soon after the walk and was still found in a later test of the same people."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.3.q",
+   "value": "The brain builds a story of 'me' each time it is asked. Which version is the real one: the one you tell, the one friends tell, or the one a diary shows?"
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "A made-up story set on the ferry between Vypin and Fort Kochi, Kerala. Anjali, Imran, Saraswathi and the old man are imagined. What is real is this. The Chinese fishing nets of Fort Kochi exist. The brain uses about a fifth of the body's fuel at rest. In one study, people's minds were away from what they were doing at nearly half of random checks."
+  },
+  {
+   "op": "set",
+   "path": "story.text.18",
+   "value": "Anjali thought. 'To last year's festival. And then to what to draw in art class. A fish, with the nets all around.'"
+  },
+  {
+   "op": "set",
+   "path": "story.art.0",
+   "value": "A small ferry crosses a wide backwater at morning. Chinese fishing nets stand on the shore and gulls fly overhead. A girl and boy stand beside a woman at the wheel."
+  },
+  {
+   "op": "set",
+   "path": "story.art.2",
+   "value": "A woman's hand turns a ferry wheel as a small boat shoots across the water ahead. In front, a boy's hands tie a new knot in a rope."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time, many scientists pictured the resting brain as quiet, switching on only when given a job, like a machine waiting for a signal. In 1924, Hans Berger, a German psychiatrist, recorded electrical waves from a person's head. In 1929 he published that they went on even when the person did nothing. Many doubted him for years. In the 1990s, brain scans showed more. In 1995, Nancy Andreasen's team described the random streams of memory and thought in people at rest. Bharat Biswal showed that distant areas of a resting brain rise and fall together. In 1997, Gordon Shulman and colleagues saw that some areas used more fuel at rest than during tasks. In 2001, Marcus Raichle and Debra Gusnard named it the default mode. Much about what the network does is still argued."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Beep and Check test, your mind is often away more when you copy words you know by heart than when you copy them in a new way. Nobody sent it away. Part of you was copying, and another part was making thoughts of its own. So some of your thoughts arrive without being chosen, and you only find them by noticing."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In the Beep and Check test, a grown-up tapped the table at six surprise moments in each round. Each time, you said whether your mind had been on the writing or somewhere else. Usually there were more 'elsewhere' answers during the practised writing than during the new one. If your counts were equal, that is a result too. It may mean that the new task was not very new."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "The resting brain keeps telling stories about the past, the future and 'me', and a part of it can notice the stories. Consciousness is the ground from which every such process arises. The one who tells, the one who notices and the story are that one ground at different levels. Many scientists do not accept this last step. They say that noticing is another brain process, with no extra ground behind it. Their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.2",
+   "value": "On your turn, draw one card from the draw pile. Then, if you hold all three cards of one loop, lay them down. Say the loop aloud as a sentence, such as 'When the alarm rings, I stretch, and I feel bright.'"
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.3",
+   "value": "If you laid down a loop, draw 2 cards so that you hold 4 again. If you did not, put one card face up in a discard pile. You always end your turn holding 4 cards."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.4",
+   "value": "You may take the top card of the discard pile instead of drawing. You may not take back a card you just discarded. If every player takes from the discard pile in a row, the next player must draw."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.7.parent",
+   "value": "Wandering is normal and is no fault. Nobody should name a difficulty in themselves or a friend from a test like this. If attention troubles the child, tell a trusted grown-up."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.2.ask.1.good.0",
+   "value": "More people and other objects."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.context",
+   "value": "In this project you pick one harmless habit, such as which shoe goes on first. You write down the cue, the action and the reward for three days. You find out that noticing comes before changing, and that nobody has to be blamed for a habit."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.problem",
+   "value": "Design a gentle tool, with no screen and no alarm. It should help a person notice when their mind has wandered during a 5-minute reading, and come back kindly."
+  },
+  {
+   "op": "set",
+   "path": "terms.16.example",
+   "value": "A child notes in a diary that pencil-tapping happens most while waiting for a lesson to begin."
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "Teachers and school counsellors use what scientists have learned about mind-wandering. They give children short breaks and new tasks, because a practised task leaves room for the mind to leave."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "Doctors and psychologists use brain scans, such as at NIMHANS in Bengaluru, for research and for planning operations. They work out what is wrong from much more than a scan."
+  },
+  {
+   "op": "set",
+   "path": "applications.3",
+   "value": "Habit reversal, a method that begins with noticing, is used by trained therapists to help with habits that trouble a person."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.context",
+   "value": "This sheet asks you to judge claims about the brain. You see what studies do and do not show. You think about caring for yourself and others without blame."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.a",
+   "value": "Memory of past thoughts is poor. Random checks catch the mind at the time, so the answers are not shaped by what people remember or expect."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.p",
+   "value": "An imagined organ is 4 percent of body weight and uses 12 percent of the body's fuel. How many times more fuel per part than the average?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.a",
+   "value": "3"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.why",
+   "value": "12 ÷ 4 = 3. Each part of this organ uses three times as much fuel as the average part."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.p",
+   "value": "A child riding a familiar cycle path thinks about lunch, but on a new path thinks only about the cycle. Why?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.opts.1",
+   "value": "The familiar path is harder"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.opts.2",
+   "value": "New paths are always longer"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.opts.3",
+   "value": "She likes the familiar path less"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.opts.2",
+   "value": "Deciding whether a lasting attention difficulty has a name"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.p",
+   "value": "Odd one out: reading a hard sentence, learning a new knot, copying words a new way, or tying shoelaces you have tied for years."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.a",
+   "value": "Tying shoelaces you have tied for years, because it is practised and the others are new tasks."
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.p",
+   "value": "A friend finds it hard to focus and says, 'I must have something wrong with my brain.' What is the kindest reply?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.j",
+   "value": "Why is mind-wandering the cheapest holiday?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.a",
+   "value": "No ticket, no luggage, and you are back before the bell."
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Written as a deep part only. Brain facts are given as findings from named studies, and the limits of each are stated. Wandering is treated as normal and useful, with no blame. The card on attention names ADHD once, only as something a doctor or psychologist decides, says that no one should diagnose themselves or a friend, and points to a trusted grown-up. Card on thought loops points to a trusted grown-up for heavy worries. No treatment is advised for children except naming feelings and breathing."
+  }
+ ]
+}

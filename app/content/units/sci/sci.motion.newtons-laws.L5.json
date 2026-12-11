@@ -728,8 +728,8 @@
   {
    "term": "Squid",
    "meaning": "A sea animal who moves by squirting water out and being pushed the other way.",
-   "example": "A squid shoots water out of her body and zips backward.",
-   "art": "A squid and a jet of water."
+   "example": "A squid shoots water out of their body and zips backward.",
+   "art": "A squid with a jet of water."
   },
   {
    "term": "Streamer",
@@ -954,6 +954,823 @@
    "a": 2,
    "why": "Newton's laws work very well for everyday things and for rockets. They fail a little for very high speeds, very small things and very strong gravity.",
    "outcome": 6
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Balloon Track: does a balloon move because the air pushes back?",
+   "mins": 50,
+   "days": 1,
+   "question": "A balloon taped to a straw on a taut thread is blown up and held shut. When the nozzle is freed, does the balloon move, and which way does the air go? How do a bigger balloon and a load change it?",
+   "predict": "Before you let go, guess. Will the balloon move forward when the peg is on? What will it do when the peg is off? Say why you think so.",
+   "fair_test": "The balloon, the straw, the thread and the start place stay the same. Only one thing changes in each test: the peg on or off, the size of the balloon, or two coins added. The size of the balloon is measured with a piece of string around it. Each test is done three times, because one try can be a fluke, and the middle value is used.",
+   "results_table": [
+    "Test",
+    "Distance travelled, try 1 (centimetres)",
+    "Try 2 (centimetres)",
+    "Try 3 (centimetres)",
+    "Middle value (centimetres)"
+   ],
+   "materials": [
+    {
+     "item": "2 balloons of the same kind",
+     "qty": 2,
+     "buy": "b-balloons"
+    },
+    {
+     "item": "about 5 metres of smooth thread or thin fishing line",
+     "qty": 1
+    },
+    {
+     "item": "a drinking straw",
+     "qty": 1
+    },
+    {
+     "item": "paper tape",
+     "qty": 1
+    },
+    {
+     "item": "a clothes peg",
+     "qty": 1
+    },
+    {
+     "item": "two heavy chairs",
+     "qty": 1
+    },
+    {
+     "item": "a strip of tissue paper 10 centimetres long",
+     "qty": 1
+    },
+    {
+     "item": "two coins (an adult keeps count)",
+     "qty": 1
+    },
+    {
+     "item": "a piece of string and a ruler, to measure round the balloon",
+     "qty": 1
+    },
+    {
+     "item": "a tape measure",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table. Circle the middle value for each test. Write what you thought, what you saw and why. Draw the balloon with arrows for the air and for the balloon.",
+   "context": "In this experiment a balloon on a thread track is released with its nozzle shut and then open, and then blown up bigger and loaded with coins. You find how the balloon's motion is made by the air that goes out the back, and you test third-law pairs.",
+   "setup": [
+    {
+     "art": "A thread tied tight between two heavy chairs at chest height with a straw on it.",
+     "caption": "1. Tie a thread between two heavy chairs. Thread a straw on it before the second end is tied."
+    },
+    {
+     "art": "A balloon taped along the straw with a clothes peg on its nozzle and a tissue strip hanging behind.",
+     "caption": "2. Tape a blown-up balloon along the straw with the nozzle pointing back. Close the nozzle with a peg. Hang a tissue streamer behind it."
+    },
+    {
+     "art": "The balloon shooting along the thread with the streamer blown backward.",
+     "caption": "3. Take the peg off. Watch the balloon go and the streamer blow backward."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "do": "Tie about 5 metres of thread tight between two heavy chairs at chest height. Slide a straw on to the thread before you tie the second end. Check that nothing is in the way of the thread.",
+     "say": "Today a balloon will move along a thread. First we make the track.",
+     "kid": "Tie a thread between two chairs. Put a straw on it. Check the line is clear.",
+     "adult": true,
+     "parent": "Read the safety note first. If the straw sticks, pull the thread tighter or use a thinner thread. Heavy chairs only. Keep the thread clear of faces."
+    },
+    {
+     "id": "s2",
+     "mins": 8,
+     "do": "Blow up a balloon, and hold the nozzle shut with a clothes peg. Tape the balloon along the straw with the nozzle pointing backward. Hang a tissue streamer from a short thread just behind the nozzle. Slide the balloon to one end of the track.",
+     "say": "Guess first. If we let go with the peg on, what will the balloon do? And with the peg off?",
+     "kid": "Blow up the balloon. Close it with a peg. Tape it to the straw. Hang a streamer behind.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think the balloon will do with the peg on, and what with the peg off? Why?",
+       "good": [
+        "Guesses are fine. A good one gives a reason, such as the air pushing out the back."
+       ]
+      }
+     ],
+     "parent": "Do not correct the guess. The test will answer it. If the balloon wobbles and flies sideways, tape it more firmly along the straw."
+    },
+    {
+     "id": "s3",
+     "mins": 6,
+     "do": "Test A. With the peg still on, let go and watch. Do this three times. Then write what happened.",
+     "say": "What does the closed balloon do?",
+     "kid": "Test A. Let go with the peg on. Watch it three times.",
+     "adult": false,
+     "parent": "A closed balloon should not move. If it creeps, the thread is not level."
+    },
+    {
+     "id": "s4",
+     "mins": 10,
+     "do": "Test B. Take the peg off. Hold your face away. Watch the balloon and the streamer. Measure how far the balloon goes. Do it three times, blowing up the balloon to the same size each time.",
+     "say": "Which way does the streamer blow? Which way does the balloon go?",
+     "kid": "Test B. Take the peg off. Watch the balloon and the streamer. Measure the distance.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which way does the air go, and which way does the balloon go? What does that tell you?",
+       "good": [
+        "A good answer says the air goes backward and the balloon goes forward, so each pushes the other."
+       ]
+      }
+     ],
+     "parent": "The streamer should blow backward. Measure to the front of the balloon from the start line. Re-blow to the same size each time."
+    },
+    {
+     "id": "s5",
+     "mins": 8,
+     "do": "Test C. Blow the balloon up bigger, and measure around it with a piece of string before you let go. Do it three times. Write the distance for each.",
+     "say": "Does a bigger balloon go farther?",
+     "kid": "Test C. Blow up the balloon bigger. Measure round it. Let go. Measure the distance.",
+     "adult": false,
+     "parent": "The bigger balloon should have more air to push out for longer, and goes farther in most tries. Round the middle value."
+    },
+    {
+     "id": "s6",
+     "mins": 8,
+     "do": "Test D. Tape two coins to the straw under the balloon. Blow the balloon up to the first size and let go. Do it three times. Write the distances.",
+     "say": "What happens when the balloon carries two coins?",
+     "kid": "Test D. Tape two coins to the straw. Let go. Measure the distance.",
+     "adult": false,
+     "parent": "A balloon with two coins usually goes a shorter distance, because the same push moves more mass. Count the coins back afterwards."
+    },
+    {
+     "id": "s7",
+     "mins": 4,
+     "do": "Write three sentences: what you thought, what you saw and why. Draw the balloon with an arrow for the air and an arrow for the balloon. Write one thing the test cannot tell you.",
+     "say": "What did you think? What did you see? Why?",
+     "kid": "Write what you thought, what you saw and why. Draw the arrows.",
+     "adult": false,
+     "parent": "A good answer names the third law: the balloon pushes the air backward and the air pushes the balloon forward. The test cannot tell how the balloon would move without a thread."
+    }
+   ],
+   "safety": "Check first that nobody at home has a latex allergy, and use a non-latex balloon if they do. A burst balloon and small coins are choking risks, so an adult picks up every piece at once and keeps them from children under 8. Keep your face away from the nozzle when you let go, walk round the track and not through it, and never aim a balloon at anyone. The thread must run along a clear line, and the chairs must be heavy."
+  },
+  {
+   "id": "e2",
+   "title": "Two cars, one band: equal pull, unequal change",
+   "mins": 25,
+   "days": 1,
+   "question": "Two toy cars, one light and one heavy, are joined by a stretched band and let go together. Where do they meet?",
+   "predict": "Guess where the two cars will meet: halfway, nearer the light car or nearer the heavy car. Say why you think so.",
+   "fair_test": "The band, the starting gap and the floor stay the same. Only the mass of one car is changed. Do each run three times, because one try can be a fluke, and use the middle value.",
+   "results_table": [
+    "Run",
+    "Distance moved by the light car (centimetres)",
+    "Distance moved by the heavy car (centimetres)",
+    "Total gap (centimetres)"
+   ],
+   "materials": [
+    {
+     "item": "two toy cars that roll freely",
+     "qty": 1
+    },
+    {
+     "item": "a ball of clay or 6 coins taped to one car (an adult counts the coins)",
+     "qty": 1
+    },
+    {
+     "item": "two thin rubber bands, chained",
+     "qty": 2,
+     "buy": "b-bands"
+    },
+    {
+     "item": "a smooth floor or table",
+     "qty": 1
+    },
+    {
+     "item": "paper tape",
+     "qty": 1
+    },
+    {
+     "item": "a ruler or a tape measure",
+     "qty": 1
+    }
+   ],
+   "record": "Write the distances for each run. Say which car moved farther and by how many times. Write what you thought, what you saw and why.",
+   "context": "In this experiment two cars with a stretched band between them are released together. The band pulls both with the same force, but the cars move different distances. It tests the idea that equal forces can give unequal changes.",
+   "setup": [
+    {
+     "art": "Two toy cars on a table joined by a stretched chain of bands, with a ruler beside them.",
+     "caption": "1. Join the two cars with a chain of two bands. Pull them 30 centimetres apart."
+    },
+    {
+     "art": "A lump of clay on top of one car.",
+     "caption": "2. Add clay to one car to make it heavier."
+    },
+    {
+     "art": "The cars meeting, with marks showing the distances.",
+     "caption": "3. Let go together. Mark where they meet and measure."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 6,
+     "do": "Tape a chain of two bands between two toy cars, tied to their rear ends so the bands lie between them. Check that each car rolls freely.",
+     "say": "The band pulls both cars with the same force. Do you think they will move the same distance?",
+     "kid": "Join two cars with two bands. Check that they roll.",
+     "adult": true,
+     "parent": "Use thin bands, stretched no more than double. Keep faces to the side. Pick up all pieces if a band snaps."
+    },
+    {
+     "id": "e2s2",
+     "mins": 7,
+     "do": "Put the cars on a smooth floor 30 centimetres apart, with the band stretched between them. Hold both cars still. Let go at the same moment. Mark where they meet. Do it three times and measure each car's distance.",
+     "say": "Where will the cars meet, halfway or not? Why?",
+     "kid": "Hold both cars 30 centimetres apart. Let go together. Mark where they meet.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Will the cars meet halfway? Why do you think so?",
+       "good": [
+        "A good answer says yes if they have equal mass, because the pulls are equal. The pull is the same on both."
+       ]
+      }
+     ],
+     "parent": "Two equal cars should meet near halfway. If not, the floor or the wheels are uneven."
+    },
+    {
+     "id": "e2s3",
+     "mins": 7,
+     "do": "Add clay or coins to one car so that it is about three times heavier. Do the same test again, three times. Measure how far each car moves.",
+     "say": "Now one car is heavier. Where will they meet?",
+     "kid": "Make one car heavier. Let go again. Measure each car's distance.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The band pulls both cars with the same force. Which car moves farther? Why?",
+       "good": [
+        "A good answer says the light car, because the same force gives a bigger change to a smaller mass."
+       ]
+      }
+     ],
+     "parent": "If the heavy car is three times heavier, the light car should move about three-quarters of the gap, about 22 centimetres of 30. Friction makes the numbers rough."
+    },
+    {
+     "id": "e2s4",
+     "mins": 5,
+     "do": "Write the distances in the table. Find how many times farther the light car went. Say how it compares with how many times heavier the other car is.",
+     "say": "How many times farther did the light car go?",
+     "kid": "Find how many times farther the light car went. Compare with the mass.",
+     "adult": false,
+     "parent": "The ratio of distances is about the inverse of the ratio of masses."
+    }
+   ],
+   "safety": "Use thin bands, stretched no more than double their relaxed length. Keep faces away and pick up any burst band at once. Check for a latex allergy first. Keep coins and clay away from children under 5."
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Say both sentences: name the pair",
+   "mins": 20,
+   "days": 1,
+   "context": "This activity trains you to name a third-law pair by saying two short sentences. It also helps you spot things that look like pairs but are not.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "things around the room, such as a wall, a door and a book on a table",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Find six pairs in the room and write both sentences for each."
+    }
+   ],
+   "record": "Write six pairs. Put a tick by each real pair and a cross by a trap.",
+   "setup": [
+    {
+     "art": "A child pushing a wall with a hand.",
+     "caption": "1. Push the wall gently with your hand. Feel the push back."
+    },
+    {
+     "art": "A page with six boxes each with two sentences.",
+     "caption": "2. Write both sentences for six things you try."
+    },
+    {
+     "art": "A tick and a cross beside the pairs.",
+     "caption": "3. Mark each pair with a tick or a cross."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Push a wall gently with your hand. Say two sentences: My hand pushes the wall. The wall pushes my hand. Feel the push back.",
+     "say": "Can you feel the wall push you back?",
+     "kid": "Push the wall. Say the two sentences. Feel the push back.",
+     "adult": false,
+     "parent": "A gentle push is enough. The sentence swaps the two things and keeps the same verb."
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "Try five more: your foot on the floor, your hand on a door, a book resting on a table, a ball bouncing off a wall and a bucket on a rope. For each, write both sentences.",
+     "say": "What are the two things for each one? Write both sentences.",
+     "kid": "Try five more. Write both sentences for each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A book rests on a table. Is the Earth pulling the book and the table pushing the book a pair?",
+       "good": [
+        "A good answer says no, because both forces act on the book. The pair of the table pushing the book is the book pushing the table."
+       ]
+      }
+     ],
+     "parent": "The book on the table is the trap. The Earth's pull on the book pairs with the book's pull on the Earth."
+    },
+    {
+     "id": "a1s3",
+     "mins": 6,
+     "do": "Put a tick by each pair that names the same two things swapped over. Put a cross by any that does not. Explain the cross.",
+     "say": "Which was the hardest to name?",
+     "kid": "Mark each pair with a tick or a cross. Explain the cross.",
+     "adult": false,
+     "think": "What would the pair be for the Earth pulling a falling apple?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "A toy boat and a paddle: push the water back",
+   "mins": 25,
+   "days": 1,
+   "context": "This activity uses a floating tray as a boat in a tub of water. You push water backward with a paddle and watch the boat go forward, as a rower does.",
+   "materials": [
+    {
+     "item": "a large tub or a bucket of water",
+     "qty": 1
+    },
+    {
+     "item": "a light plastic tray or box lid to float",
+     "qty": 1
+    },
+    {
+     "item": "a card paddle or spoon",
+     "qty": 1
+    },
+    {
+     "item": "a towel",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Paddle a toy boat backward and forward and see which way it goes."
+    }
+   ],
+   "record": "Draw the boat, the paddle and arrows for the push on the water and the push on the boat.",
+   "setup": [
+    {
+     "art": "A plastic tray floating in a tub of water with a card paddle beside it.",
+     "caption": "1. Float a plastic tray in a tub of water."
+    },
+    {
+     "art": "A hand pushing the paddle backward through the water.",
+     "caption": "2. Push the paddle backward through the water. Watch the boat."
+    },
+    {
+     "art": "A drawing of the boat with arrows.",
+     "caption": "3. Draw the boat with arrows for the paddle push and the water push."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "Put a tub of water on the floor on a towel. Float a plastic tray in it. Hold a paddle in the water at the back of the tray.",
+     "say": "Guess first. If you push the paddle backward, which way will the tray go?",
+     "kid": "Float the tray. Hold the paddle at the back.",
+     "adult": true,
+     "parent": "Use a shallow tub. Wipe up spills at once, because a wet floor is slippery. Never leave a small child alone near water."
+    },
+    {
+     "id": "a2s2",
+     "mins": 10,
+     "do": "Push the paddle backward through the water. Watch the tray. Then push the water forward and watch again.",
+     "say": "Which way does the tray move when you push the water backward?",
+     "kid": "Push the water backward. Watch the tray. Push forward. Watch the tray.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which way does the water push the tray when you push the water backward?",
+       "good": [
+        "A good answer says forward, because the water pushes back on the paddle and so on the tray."
+       ]
+      }
+     ],
+     "parent": "The tray moves forward when the paddle pushes the water back and backward when the paddle pushes forward."
+    },
+    {
+     "id": "a2s3",
+     "mins": 10,
+     "do": "Draw the tray and the paddle from above. Draw an arrow for the paddle's push on the water and an arrow for the water's push on the paddle. Label each with two sentences.",
+     "say": "Which arrow is the pair of which?",
+     "kid": "Draw the arrows. Write two sentences for each.",
+     "adult": false,
+     "think": "How does a squid move through water? Does she use the same idea?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Can this rocket leave the ground? Thrust and weight on paper",
+   "mins": 20,
+   "days": 1,
+   "context": "This activity works out the thrust of a rocket for different fuel burn rates and compares it with the rocket's weight, to see when it can lift off.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a calculator, if you have one",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Make a table of thrust against fuel burn rate and find which rockets can lift off."
+    }
+   ],
+   "record": "Fill in a table of thrust, weight and net force for five burn rates. Mark which rockets lift off.",
+   "setup": [
+    {
+     "art": "A rocket on a launch pad with an arrow of thrust up and weight down.",
+     "caption": "1. Draw a rocket with an arrow up for thrust and an arrow down for weight."
+    },
+    {
+     "art": "A table of burn rates and thrust.",
+     "caption": "2. Make a table with columns for burn rate, thrust, weight and net force."
+    },
+    {
+     "art": "A rocket with a tick or a cross beside each burn rate.",
+     "caption": "3. Mark which rockets lift off."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 6,
+     "do": "Take a rocket of 100 tonnes. Its weight is about 981,000 newtons. The gas leaves at 3,000 metres per second. The thrust is the mass of gas thrown out each second times its speed. For 600 kilograms each second, the thrust is 1,800,000 newtons.",
+     "say": "What is the thrust if the rocket burns 600 kilograms each second?",
+     "kid": "Work out the thrust for 600 kilograms each second.",
+     "adult": false,
+     "parent": "600 × 3,000 = 1,800,000 newtons. The weight is 100,000 kilograms × 9.8, which is about 981,000 newtons."
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "Make a table for burn rates of 300, 400, 500, 600 and 800 kilograms each second. Work out the thrust, take away the weight, and mark each as lifts off or stays.",
+     "say": "Which burn rates lift the rocket? Which do not?",
+     "kid": "Fill in the table for five burn rates. Mark which lift off.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "At what burn rate does the rocket first lift off?",
+       "good": [
+        "A good answer says between 300 and 400 kilograms each second, since 300 gives 900,000 newtons, less than the weight, and 400 gives 1,200,000 newtons."
+       ]
+      }
+     ],
+     "parent": "Thrust: 900,000, 1,200,000, 1,500,000, 1,800,000 and 2,400,000 newtons. Net force: minus 81,000, then 219,000, 519,000, 819,000 and 1,419,000 newtons. Only 300 stays on the ground."
+    },
+    {
+     "id": "a3s3",
+     "mins": 6,
+     "do": "Work out the starting acceleration at 600 kilograms each second: the net force divided by the mass, 819,000 ÷ 100,000. Say what it feels like.",
+     "say": "How fast does it speed up at the start?",
+     "kid": "Divide the net force by the mass. Say what it means.",
+     "adult": false,
+     "parent": "The answer is about 8.2 metres per second each second at the very start. It grows as fuel is used up and the mass falls.",
+     "think": "Where does the gas push, and what does it push on?"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "A marble on a tray: the first law from two viewpoints",
+   "mins": 20,
+   "days": 1,
+   "context": "This activity uses a marble on a tray that is moved suddenly. You see that the marble stays or keeps moving as the tray changes, which shows the first law and why viewpoint matters.",
+   "materials": [
+    {
+     "item": "a marble or a small ball",
+     "qty": 1
+    },
+    {
+     "item": "a tray or a stiff book",
+     "qty": 1
+    },
+    {
+     "item": "a smooth table",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Move a tray suddenly with a marble on it and watch the marble from the side and from above."
+    }
+   ],
+   "record": "Draw what you saw from above and from the tray's edge. Say what you would say as a passenger on the tray.",
+   "setup": [
+    {
+     "art": "A marble on a tray on a table.",
+     "caption": "1. Put a marble in the middle of a tray."
+    },
+    {
+     "art": "The tray being pulled forward and the marble staying behind.",
+     "caption": "2. Pull the tray forward suddenly. Watch the marble."
+    },
+    {
+     "art": "The tray stopped suddenly and the marble rolling on.",
+     "caption": "3. Stop the tray suddenly. Watch the marble."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1b",
+     "mins": 6,
+     "do": "Put a marble in the middle of a flat tray on a smooth table. Pull the tray forward suddenly. Watch the marble.",
+     "say": "Guess first. What will the marble do when the tray moves forward?",
+     "kid": "Put a marble on the tray. Pull the tray forward suddenly.",
+     "adult": false,
+     "parent": "Catch the marble if it rolls off, and keep marbles from children under 5."
+    },
+    {
+     "id": "a1c",
+     "mins": 7,
+     "do": "Move the tray forward steadily and stop it suddenly. Watch the marble roll on. Say why it does.",
+     "say": "What does the marble do when the tray stops?",
+     "kid": "Move the tray steadily. Stop it suddenly. Watch the marble.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "From above, does anything push the marble forward? What does the first law say?",
+       "good": [
+        "A good answer says nothing pushes it. It keeps moving as it was, and the tray stopped under it."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1d",
+     "mins": 7,
+     "do": "Say what a tiny passenger on the tray would say. Then say what the table would say. Draw both.",
+     "say": "What would a passenger on the tray say? What would a person at the table say?",
+     "kid": "Say the two stories. Draw both.",
+     "adult": false,
+     "parent": "From the tray it looks like a push. From the table, no push is needed.",
+     "think": "Both stories fit what happens. Which one needs a push?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Pairs in my day: a five-day diary",
+   "days": 5,
+   "mins": 55,
+   "context": "In this project you find and write down force pairs in your own day for five days. By the end you can spot the pair in anything, and the things that look like a pair but are not.",
+   "materials": [
+    {
+     "item": "a notebook",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Write three pairs from your morning."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Write three pairs from school or play."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Write three pairs from the kitchen or the street."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Write three pairs that involve water, wind or air."
+    },
+    {
+     "day": 5,
+     "mins": 10,
+     "what": "Pick your favourite pair. Draw it and explain it to someone."
+    }
+   ],
+   "record": "For each day, write three pairs, with both sentences. Mark any that were traps.",
+   "setup": [
+    {
+     "art": "A page with a heading Day 1 and three boxes.",
+     "caption": "1. Make a page for each day with three boxes."
+    },
+    {
+     "art": "Two sentences in a box with arrows.",
+     "caption": "2. Write both sentences in each box."
+    },
+    {
+     "art": "A drawing of the favourite pair with arrows.",
+     "caption": "3. On day 5, draw your favourite."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "On day 1, find three pairs in your morning, such as your feet on the floor, your hand on a tap and your teeth on a brush. For each, write both sentences.",
+     "say": "What did you push this morning? What pushed you back?",
+     "kid": "Find three pairs. Write both sentences for each.",
+     "adult": false,
+     "wait": "Do the next day tomorrow"
+    },
+    {
+     "id": "p1s2",
+     "mins": 10,
+     "do": "On day 2, find three pairs from school or play. For each, write both sentences.",
+     "say": "Which pair surprised you?",
+     "kid": "Find three pairs. Write both sentences.",
+     "adult": false,
+     "wait": "Do the next day tomorrow"
+    },
+    {
+     "id": "p1s3",
+     "mins": 10,
+     "do": "On day 3, find three pairs in the kitchen or on the street.",
+     "say": "What pair can you find when you cook or walk?",
+     "kid": "Find three pairs. Write both sentences.",
+     "adult": false,
+     "wait": "Do the next day tomorrow"
+    },
+    {
+     "id": "p1s4",
+     "mins": 10,
+     "do": "On day 4, find three pairs that involve water, wind or air, such as a swimmer, a fan or a kite.",
+     "say": "What pushes back when you push the air or water?",
+     "kid": "Find three pairs with water, wind or air.",
+     "adult": false,
+     "wait": "Do the last day tomorrow"
+    },
+    {
+     "id": "p1s5",
+     "mins": 10,
+     "do": "On day 5, pick your favourite pair. Draw it with arrows. Explain it to a friend or a grown-up.",
+     "say": "Why is this your favourite pair?",
+     "kid": "Pick one pair. Draw it. Explain it.",
+     "adult": false,
+     "parent": "Every push has a pair. The hard ones are the pulls of gravity, which pair with the pull of the thing on the Earth.",
+     "think": "Is there a pair that is hard to find? Is there a force with no pair?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Balloon track: the farthest ride with a load",
+   "mins": 40,
+   "context": "This is a design problem. A balloon rocket must carry a load along a thread as far as possible. There is more than one good answer.",
+   "problem": "Make a balloon rocket that carries two coins along a 4 metre thread track as far as possible, using only one balloon, one straw, tape and string.",
+   "constraints": [
+    "One balloon of the same kind, one straw, tape and string.",
+    "The thread must run along a clear line and the chairs must be heavy.",
+    "Tape the coins firmly, and an adult counts them back.",
+    "Test each design three times and use the middle value."
+   ],
+   "materials": [
+    {
+     "item": "balloons of the same kind",
+     "qty": 3,
+     "buy": "b-balloons"
+    },
+    {
+     "item": "a drinking straw",
+     "qty": 1
+    },
+    {
+     "item": "paper tape",
+     "qty": 1
+    },
+    {
+     "item": "thread, 5 metres",
+     "qty": 1
+    },
+    {
+     "item": "two coins (an adult counts them)",
+     "qty": 1
+    },
+    {
+     "item": "a tape measure",
+     "qty": 1
+    },
+    {
+     "item": "a piece of string",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A balloon with two coins taped on a straw on a thread.",
+     "caption": "1. Tape a balloon and two coins to a straw on the thread."
+    },
+    {
+     "art": "A longer nozzle and a smaller nozzle drawn side by side.",
+     "caption": "2. Try changing the nozzle or the size of the balloon."
+    },
+    {
+     "art": "A tape measure beside the thread with the finish marked.",
+     "caption": "3. Measure how far each design goes."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Make the track and build a first balloon rocket with two coins taped under the straw. Run it three times and write the distances.",
+     "say": "How far does a loaded balloon go?",
+     "kid": "Build the track and a first balloon. Run it. Write the distances.",
+     "adult": true,
+     "parent": "Read the safety note of the Balloon Track. An adult counts the coins."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 14,
+     "do": "Try the usual ways. Blow the balloon up bigger. Tape the coins closer to the front. Use a shorter straw. Test each change three times.",
+     "say": "Which change helps the most?",
+     "kid": "Blow up the balloon bigger. Move the coins. Use a shorter straw. Test each.",
+     "adult": false,
+     "parent": "Change one thing at a time so you know which change worked."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 12,
+     "do": "Try a creative way. Tape a second balloon behind the first, so it can be let go when the first is empty. Or shape the nozzle with a short tube of paper. Test it.",
+     "say": "What could carry the balloon farther?",
+     "kid": "Try a two-stage balloon or a paper nozzle tube.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why might a second balloon help the first one go farther?",
+       "good": [
+        "A good answer says the second push comes when the first one has finished, so the balloon keeps speeding up."
+       ]
+      }
+     ],
+     "parent": "Adults help with the two-stage balloon, which is tricky to tape."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 6,
+     "do": "Write your best design and the distance. Say what you would change next.",
+     "say": "What would you change next?",
+     "kid": "Write your best design and the distance.",
+     "adult": false,
+     "think": "Is there only one best design?"
+    }
+   ],
+   "general": [
+    "Blow up the balloon as big as is safe, so more air pushes out.",
+    "Tape the coins low and in the middle, so the balloon does not twist.",
+    "Use a smooth thread and a straw that slides well."
+   ],
+   "creative": [
+    "Add a second balloon that is let go when the first is empty.",
+    "Make a paper tube to guide the air out straight.",
+    "Tape the straw along the balloon's side, not under it."
+   ],
+   "your_turn": "Design your own balloon rocket to go farthest with two coins. Draw it, test it three times and write the middle distance."
   }
  ]
 }

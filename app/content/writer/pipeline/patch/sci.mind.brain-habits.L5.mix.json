@@ -1,0 +1,200 @@
+{
+ "unit": "sci.mind.brain-habits.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.1.opts",
+   "value": [
+    "They were looking for it",
+    "A child told them",
+    "It was seen in a dream",
+    "Researchers noticed some areas used more fuel at rest than during tasks"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.opts",
+   "value": [
+    "Each takes the mind out of the present moment",
+    "Each needs a pencil",
+    "Each uses only eyes",
+    "Each is a habit"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.opts",
+   "value": [
+    "Love has no cause",
+    "The same area can be active in many different things",
+    "Scans show only bones",
+    "The headline is too long"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts",
+   "value": [
+    "The puzzle changed",
+    "Walking is magic",
+    "The child forgot the puzzle",
+    "Incubation: the mind keeps working while wandering"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "A weather chart",
+    "Advaita Vedanta",
+    "A brain scan",
+    "The Buddha's teaching of anatta"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts",
+   "value": [
+    "Ignore it",
+    "Yes, you must",
+    "Tell a trusted grown-up, since only a doctor or psychologist can decide",
+    "Say she is lazy"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.opts",
+   "value": [
+    "Today's map of the brain is a first draft with open questions",
+    "Scientists know nothing",
+    "The network is not real",
+    "Brain research has stopped"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.opts",
+   "value": [
+    "Wandering is normal, and 'useless' is only a story",
+    "Just stop thinking",
+    "You are right, you are useless",
+    "Do not tell anyone"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.opts",
+   "value": [
+    "New paths are always longer",
+    "The familiar path is harder",
+    "Practice makes steps automatic, and a new task needs attention",
+    "She likes the familiar path less"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.opts",
+   "value": [
+    "Tasks stop the brain",
+    "The brain turns off at rest",
+    "The brain has activity of its own at rest",
+    "Scans are always wrong"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.opts",
+   "value": [
+    "Deciding whether a lasting attention difficulty has a name",
+    "Noticing the mind wandered",
+    "Deciding to take a break",
+    "Counting breaths"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.opts",
+   "value": [
+    "The study was too long",
+    "Wandering always makes people happy",
+    "Happiness has no cause",
+    "Unhappy people may wander to bad thoughts, so the cause may run the other way"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1.opts",
+   "value": [
+    "That she dreams in pictures as a person does",
+    "That her nerve cells fire in order",
+    "That her brain is active in sleep",
+    "That researchers measured it"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1.a",
+   "value": 0
+  }
+ ]
+}

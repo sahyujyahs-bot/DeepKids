@@ -2096,12 +2096,12 @@
      "t": "mcq",
      "p": "Which describes a sensor best?",
      "opts": [
-      "A part that senses one kind of change",
       "A part of the brain that thinks",
+      "A part that senses one kind of change",
       "Any part of the body that moves",
       "A kind of nerve signal"
      ],
-     "a": 0,
+     "a": 1,
      "why": "A sensor is the gate that opens for one kind of change, such as light or heat. It is not the brain and not the signal.",
      "outcome": 0
     },
@@ -2228,12 +2228,12 @@
      "t": "mcq",
      "p": "A compass sense tells an animal which way to head. What does a map sense add?",
      "opts": [
-      "How fast she is moving",
       "Where she is",
+      "How fast she is moving",
       "What time it is",
       "How far the Sun is"
      ],
-     "a": 1,
+     "a": 0,
      "why": "A compass gives a direction. A map sense says where she is. Turtles may use the field in the sea as a rough map.",
      "outcome": 2
     },
@@ -2293,12 +2293,12 @@
      "t": "mcq",
      "p": "An electric eel makes a strong shock to stun prey and weak pulses to sense. Why are the two different?",
      "opts": [
-      "Stunning needs a big shock, and sensing needs only a weak signal",
-      "Weak pulses stun prey better",
       "Strong shocks are easier to read",
+      "Weak pulses stun prey better",
+      "Stunning needs a big shock, and sensing needs only a weak signal",
       "Both use the same strength"
      ],
-     "a": 0,
+     "a": 2,
      "why": "Stunning needs a large pulse. Sensing needs only a small pulse, whose change is read when something bends the field.",
      "outcome": 1
     },
@@ -2446,12 +2446,12 @@
      "t": "mcq",
      "p": "A blurred picture and your touch both tell you the size of a bar. Which does your brain give more weight to?",
      "opts": [
-      "The picture, because sight always wins",
-      "Neither, it ignores both",
       "Touch, because the blurred picture is less reliable",
+      "Neither, it ignores both",
+      "The picture, because sight always wins",
       "The louder signal"
      ],
-     "a": 2,
+     "a": 0,
      "why": "The brain gives more weight to the more exact signal. When a picture is blurred, touch gets more weight.",
      "outcome": 4
     },
@@ -2489,12 +2489,12 @@
      "t": "mcq",
      "p": "Iron-rich cells in a pigeon's beak looked like sensors. Later work showed they were immune cells. What does this show?",
      "opts": [
-      "Early evidence can mislead, so tests must be checked and repeated",
+      "A guess is always wrong",
       "Pigeons have no senses",
       "Scientists should stop testing",
-      "A guess is always wrong"
+      "Early evidence can mislead, so tests must be checked and repeated"
      ],
-     "a": 0,
+     "a": 3,
      "why": "A promising result can turn out to have another explanation. Checking and repeating is how science corrects itself.",
      "outcome": 2
     },
@@ -2502,12 +2502,12 @@
      "t": "mcq",
      "p": "Robins lose their compass near radio noise like that in cities. What is a careful reading?",
      "opts": [
-      "Radio noise is a magnet",
       "The noise may disturb the sense, but how it works is unknown",
+      "Radio noise is a magnet",
       "Robins hear the noise",
       "The sense is proven"
      ],
-     "a": 1,
+     "a": 0,
      "why": "The result fits one guess about the sensor, but it does not prove it. More tests are needed.",
      "outcome": 5
     },
@@ -2662,12 +2662,12 @@
    "t": "mcq",
    "p": "A dog's nose has many more smell sensors than yours. What does this suggest about her world?",
    "opts": [
-    "Smell gives her more detail than it gives you",
-    "Smell is all she senses",
     "She cannot see",
+    "Smell is all she senses",
+    "Smell gives her more detail than it gives you",
     "Her world is smaller"
    ],
-   "a": 0,
+   "a": 2,
    "why": "More sensors for smell mean more detail from smell. Her world is shaped by the senses her kind has.",
    "outcome": 0
   },
@@ -2676,11 +2676,11 @@
    "p": "A fish makes a weak electric field and senses how objects bend it. Why is this useful in muddy water?",
    "opts": [
     "Mud makes the field stronger",
-    "She can see further in mud",
     "Sight is poor there, but the field still bends round things",
+    "She can see further in mud",
     "Fish like mud"
    ],
-   "a": 2,
+   "a": 1,
    "why": "In murky water light does not travel far, but an electric field still bends around a rock or a plant.",
    "outcome": 1
   },
@@ -2689,11 +2689,11 @@
    "p": "A balloon rubbed on hair lifts a paper strip without touching it. What does this show?",
    "opts": [
     "Paper is alive",
-    "A field can push on things across a gap",
     "Hair is magnetic",
+    "A field can push on things across a gap",
     "Air carries the push"
    ],
-   "a": 1,
+   "a": 2,
    "why": "An electric field reaches out from a charged thing and pushes on others without touching them.",
    "outcome": 1
   },
@@ -2701,12 +2701,12 @@
    "t": "mcq",
    "p": "A lab reports that cows face north. A second lab repeats the study and finds nothing. What should we conclude?",
    "opts": [
-    "The claim is unsettled until more labs test it",
+    "Cows face south",
     "The first lab was lying",
     "Cows face north",
-    "Cows face south"
+    "The claim is unsettled until more labs test it"
    ],
-   "a": 0,
+   "a": 3,
    "why": "Two studies that disagree leave the question open. Scientists test again and check what differed.",
    "outcome": 2
   },
@@ -2714,12 +2714,12 @@
    "t": "mcq",
    "p": "What is the difference between a compass sense and a map sense?",
    "opts": [
-    "A compass tells where she is",
-    "They mean the same",
     "A compass gives a direction, and a map gives her place",
+    "They mean the same",
+    "A compass tells where she is",
     "A map tells which way is north"
    ],
-   "a": 2,
+   "a": 0,
    "why": "A compass gives a direction. A map sense gives a position.",
    "outcome": 2
   },
@@ -2740,12 +2740,12 @@
    "t": "mcq",
    "p": "A puppeteer speaks while the puppet's mouth moves, and the voice seems to come from the puppet. Why?",
    "opts": [
-    "The puppet has a speaker",
-    "The ears are fooled by magic",
     "The brain trusts eyes more than ears about where things are",
+    "The ears are fooled by magic",
+    "The puppet has a speaker",
     "The sound really moves"
    ],
-   "a": 2,
+   "a": 0,
    "why": "The eyes tell where something is more exactly. So the brain puts the voice where the moving mouth is.",
    "outcome": 4
   },
@@ -2753,12 +2753,12 @@
    "t": "mcq",
    "p": "Most people match 'kiki' to a spiky shape, though the word means nothing. What does this suggest?",
    "opts": [
-    "A link between sound and shape may begin before words are learned",
+    "People just guess the same way",
     "Everyone is taught it at school",
     "The word means spiky in every language",
-    "People just guess the same way"
+    "A link between sound and shape may begin before words are learned"
    ],
-   "a": 0,
+   "a": 3,
    "why": "The words are made up, so the match cannot come from meaning. The senses seem to be joined early.",
    "outcome": 4
   },
@@ -2766,12 +2766,12 @@
    "t": "mcq",
    "p": "In thick fog you turn towards a horn more than towards a blurred light. Why?",
    "opts": [
-    "Horns are always louder",
     "The brain gives more weight to the clearer signal",
+    "Horns are always louder",
     "Light cannot travel in fog",
     "Ears are better than eyes"
    ],
-   "a": 1,
+   "a": 0,
    "why": "The brain weighs each signal by how reliable it is. In fog the sound is clearer than the light.",
    "outcome": 4
   },
@@ -2779,12 +2779,12 @@
    "t": "mcq",
    "p": "Researchers show that a shark's nerve cells respond to a faint field. Which question is still open?",
    "opts": [
-    "What the sensing is like for the shark",
-    "Whether the shark has nerve cells",
     "Whether the field exists",
+    "Whether the shark has nerve cells",
+    "What the sensing is like for the shark",
     "Whether the shark can move"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Nerve responses and behaviour can be measured. What it is like, if anything, to the shark cannot yet be.",
    "outcome": 5
   },
@@ -2794,10 +2794,10 @@
    "opts": [
     "Turtles do not turn",
     "Fields cannot be turned",
-    "Behaviour shows a response but not what it feels like",
-    "A compass needle is not magnetic"
+    "A compass needle is not magnetic",
+    "Behaviour shows a response but not what it feels like"
    ],
-   "a": 2,
+   "a": 3,
    "why": "The turn shows the turtle responds to the field. What it is like for her is a guess.",
    "outcome": 5
   },
@@ -2805,12 +2805,12 @@
    "t": "mcq",
    "p": "A phone shows north as a number on its screen. What does this tell us about tools for signals we cannot sense?",
    "opts": [
-    "The tool gives us a new sense in the body",
     "The tool turns a signal we cannot sense into one we can",
+    "The tool gives us a new sense in the body",
     "North is in the screen",
     "The tool senses for us in our sleep"
    ],
-   "a": 1,
+   "a": 0,
    "why": "A tool turns a signal into a number, a sound or a picture that one of our own senses can read.",
    "outcome": 6
   }

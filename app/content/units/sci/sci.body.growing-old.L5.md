@@ -557,7 +557,7 @@ The old woman thought for a moment. 'I think both,' she said. 'The edge keeps gr
 9. (perspective) Two ways to decide how old a being is.  
    **Answer:** Answers vary. A strong answer says that years are easy to measure. A body's working may differ for two beings of the same age, so the two views can disagree.. *Why:* There is no single agreed definition of old. Each view measures something real.
 10. (mcq) A tadpole's tail slowly goes as her legs grow. Which process is this like?  
-   Options: Damage from sunlight / A cell that stops dividing and stays / Planned cell death, where cells die on purpose / A cell making more cells  
+   Options: Planned cell death, where cells die on purpose / A cell that stops dividing and stays / Damage from sunlight / A cell making more cells  
    **Answer:** Planned cell death, where cells die on purpose. *Why:* The tail cells die on purpose when signals tell them to. That is apoptosis, a tidy part of how a body is built.
 11. (truefalse) Growing old is the same thing as being ill.  
    **Answer:** False. *Why:* False. Ageing is a slow change in repair and many older people are well. Being ill is a separate problem, and young people can be ill too.
@@ -568,11 +568,11 @@ The old woman thought for a moment. 'I think both,' she said. 'The edge keeps gr
 14. (odd) Which is the odd one out? Years lived, how well the body works, chemical signs in cells, shoe size.  
    **Answer:** Shoe size, because it says nothing about repair or years.. *Why:* The other three say something real about age or repair. Shoe size does not.
 15. (mcq) Someone tells an older woman, 'Leave that to the young ones.' What is the best first thing to do?  
-   Options: Ask her whether she would like help / Do it for her at once / Tell her she is too slow / Take away her tools  
+   Options: Tell her she is too slow / Do it for her at once / Ask her whether she would like help / Take away her tools  
    **Answer:** Ask her whether she would like help. *Why:* Good care leaves the person in charge of what she can do. Asking respects her. Doing it at once takes away her choice.
 ### Why bodies age and how long beings live (stretch) (stretch, 15 questions)
 1. (mcq) On a safe island with no hunters, more animals reach old age. What should happen to harm that shows late?  
-   Options: It is weeded out more strongly / It is weeded out less / It becomes harmless at once / It becomes more common  
+   Options: It becomes harmless at once / It is weeded out less / It is weeded out more strongly / It becomes more common  
    **Answer:** It is weeded out more strongly. *Why:* With no hunters, more animals reach old age, so harm that shows late is tested more often and removed more. Where few live long, such harm is rarely tested.
 2. (mcq) A queen honey bee lays eggs for years while workers live weeks. Why does this fit the trade-off idea only partly?  
    Options: Queens never lay eggs / More eggs does not always mean a shorter life / Workers are older than queens / Trade-offs only apply to humans  
@@ -596,7 +596,7 @@ The old woman thought for a moment. 'I think both,' she said. 'The edge keeps gr
 11. (perspective) Should medicine aim at more years of life or more good years?  
    **Answer:** Answers vary. A strong answer weighs good years against years alone, and may name older people themselves as missing.. *Why:* Scientists disagree about the aim. No view is marked right here.
 12. (mcq) A teak log from a dry region has mostly thin rings. What is the best guess about her years?  
-   Options: She was a very young tree / Her years were all wet / Many years were dry / She grew very fast  
+   Options: Many years were dry / Her years were all wet / She was a very young tree / She grew very fast  
    **Answer:** Many years were dry. *Why:* Thin rings follow poor rain. Many thin rings suggest many dry years, though other things such as cold or damage can also thin a ring.
 13. (truefalse) A longer lifespan always means a bigger body.  
    **Answer:** False. *Why:* False. Many bats are tiny and outlive larger animals, so size is only part of the answer.
@@ -606,10 +606,10 @@ The old woman thought for a moment. 'I think both,' she said. 'The edge keeps gr
    **Answer:** Leaving an elder out of decisions, because it takes away a voice. The others help older people stay safe and independent.. *Why:* Good care keeps people safe and in charge of what they can do. Leaving someone out of decisions does the opposite.
 ### Evidence, doubt and care (challenge) (challenge, 15 questions)
 1. (mcq) A study of one kind of animal on one island supports an idea. Why is it not proof?  
-   Options: One place and one animal, so more tests are needed / Islands cannot be studied / Animals do not age on islands / One study is always wrong  
+   Options: One study is always wrong / Islands cannot be studied / Animals do not age on islands / One place and one animal, so more tests are needed  
    **Answer:** One place and one animal, so more tests are needed. *Why:* A single test supports an idea and does not prove it. Scientists look for tests in other places and with other animals.
 2. (mcq) Two careful studies of the same idea give different answers. What is the best next step?  
-   Options: Pick the one you like / Check what differed between them and test again / Ignore both / Say science is useless  
+   Options: Check what differed between them and test again / Pick the one you like / Ignore both / Say science is useless  
    **Answer:** Check what differed between them and test again. *Why:* Differences in the animals, the food or the control groups can explain different answers. Checking what differed is how scientists make progress.
 3. (truefalse) If people who think kindly about ageing live longer in one study, this proves that kind thoughts cause long life.  
    **Answer:** False. *Why:* False. Healthier people may also think more kindly about ageing, so the study cannot show cause and effect on its own.
@@ -648,7 +648,7 @@ The old woman thought for a moment. 'I think both,' she said. 'The edge keeps gr
 
 ## Quiz
 1. (mcq) A mouse is old at two years and a tortoise is young at fifty. What does this show about 'old'?  
-   Options: It depends on the kind of being / It means the same number of years for everyone / It only applies to people / It means being ill  
+   Options: It means the same number of years for everyone / It depends on the kind of being / It only applies to people / It means being ill  
    **Answer:** It depends on the kind of being. *Why:* A kind's lifespan sets what counts as old. Choosing the same number of years for everyone ignores that.
 2. (mcq) Which is the best fair test of whether seed age changes sprouting?  
    Options: Sprout one old seed in sun and one fresh seed in the dark / Look at the seeds and guess / Sprout 20 old and 20 fresh seeds the same way and compare / Ask someone who has a garden  
@@ -657,34 +657,34 @@ The old woman thought for a moment. 'I think both,' she said. 'The edge keeps gr
    Options: The damage is too small to count / Repair mends nearly all the damage / Cells cannot be damaged / Damage is always completely mended  
    **Answer:** Repair mends nearly all the damage. *Why:* Repair mends nearly all of it, and the few missed hits slowly build up. Saying all is mended ignores the slow build-up.
 4. (mcq) Why can a cell that stops dividing be useful to a body?  
-   Options: It cannot pass on a mistake or grow out of control / It makes the body stronger / It repairs other cells at once / It is always harmless  
+   Options: It repairs other cells at once / It makes the body stronger / It cannot pass on a mistake or grow out of control / It is always harmless  
    **Answer:** It cannot pass on a mistake or grow out of control. *Why:* A stopped cell cannot copy a fault. But many such cells left behind may upset those near them, so they are not always harmless.
 5. (mcq) Mice with weaker recycling inside their cells often age faster. What does this suggest?  
-   Options: Recycling causes all ageing / Recycling has nothing to do with ageing / Cell recycling helps keep a body in good repair / Only nerve cells recycle  
+   Options: Recycling causes all ageing / Recycling has nothing to do with ageing / Only nerve cells recycle / Cell recycling helps keep a body in good repair  
    **Answer:** Cell recycling helps keep a body in good repair. *Why:* Weak recycling goes with faster ageing, which suggests that it helps repair. It is one part, not the whole story.
 6. (mcq) Most wild birds of one kind die in their first winter. Why is harm at age ten weeded out weakly?  
-   Options: Old birds have many chicks / Hardly any birds live to age ten to be tested / Harm at ten is always mended / Ten-year-old birds are stronger  
+   Options: Hardly any birds live to age ten to be tested / Old birds have many chicks / Harm at ten is always mended / Ten-year-old birds are stronger  
    **Answer:** Hardly any birds live to age ten to be tested. *Why:* A trait that rarely gets tested is weakly weeded out. So harm that arrives late can stay.
 7. (mcq) A fish in a dangerous river puts more energy into young and less into repair. Why might this pay off?  
-   Options: Hunters make repair stronger / Young fish repair themselves / Few live long, so repair for old age would rarely be used / Repair costs nothing  
+   Options: Hunters make repair stronger / Few live long, so repair for old age would rarely be used / Young fish repair themselves / Repair costs nothing  
    **Answer:** Few live long, so repair for old age would rarely be used. *Why:* Energy spent on repair for a long life is wasted if most do not live long. Energy spent on young is used at once.
 8. (mcq) A farmer says her tortoise is 300 years old, but no early records exist. How should a scientist treat this?  
    Options: As an unproven estimate until records or tests support it / As a fact / As a lie / As proof that tortoises live 300 years  
    **Answer:** As an unproven estimate until records or tests support it. *Why:* A verified age needs a record made at the time. A claim without records is an estimate to be checked.
 9. (mcq) Many small bats outlive dogs much larger than they. What does this show about the pattern that bigger animals live longer?  
-   Options: The pattern is always true / It is a rule of thumb with exceptions / Bats never age / Dogs live longest  
+   Options: The pattern is always true / Dogs live longest / Bats never age / It is a rule of thumb with exceptions  
    **Answer:** It is a rule of thumb with exceptions. *Why:* A rule of thumb is often true but has exceptions. Bats and birds break the pattern.
 10. (mcq) A teak slice has 40 rings and ring number 25 is very thin. What might the thin ring say?  
-   Options: The tree was ill / That year had a lot of rain / The rains were poor in that year / The tree was cut then  
+   Options: The rains were poor in that year / That year had a lot of rain / The tree was ill / The tree was cut then  
    **Answer:** The rains were poor in that year. *Why:* A thin ring follows poor rain. Other causes are possible, such as cold or damage, but rain is the usual first guess.
 11. (mcq) A person's speed at brand-new puzzles slows through middle age while her knowledge keeps growing. What does this show?  
-   Options: Some things slow while others improve with age / Everything slows at once / Knowledge fades first / Older people cannot learn  
+   Options: Knowledge fades first / Everything slows at once / Some things slow while others improve with age / Older people cannot learn  
    **Answer:** Some things slow while others improve with age. *Why:* Studies find both patterns. Saying everything slows is a stereotype, and the evidence does not support it.
 12. (mcq) A shopkeeper says to a worker, 'You are too old for the new till,' without asking her. Why is this ageism?  
-   Options: It is based on a test of her skill / It judges ability by age alone, with no evidence about her / It is a polite way to help / It is the law  
+   Options: It is based on a test of her skill / It is the law / It is a polite way to help / It judges ability by age alone, with no evidence about her  
    **Answer:** It judges ability by age alone, with no evidence about her. *Why:* Ageism judges people by age and not by what they can do. A fair way is to ask her and give her time to learn.
 13. (mcq) A neighbour can still button her own coat but moves slowly. Which is the better help?  
-   Options: Do it for her at once / Tell her she is too slow / Wait, and offer help only if she asks / Hurry her along  
+   Options: Wait, and offer help only if she asks / Tell her she is too slow / Do it for her at once / Hurry her along  
    **Answer:** Wait, and offer help only if she asks. *Why:* Good care leaves her in charge of what she can do. Doing it for her takes away her choice.
 
 ## Applications

@@ -522,7 +522,7 @@ The red lamps burned low as the tide came in. The volunteers stood quietly for a
 ## Worksheets
 ### Senses, signals and how the brain joins them (core) (core, 15 questions)
 1. (mcq) Which describes a sensor best?  
-   Options: A part that senses one kind of change / A part of the brain that thinks / Any part of the body that moves / A kind of nerve signal  
+   Options: A part of the brain that thinks / A part that senses one kind of change / Any part of the body that moves / A kind of nerve signal  
    **Answer:** A part that senses one kind of change. *Why:* A sensor is the gate that opens for one kind of change, such as light or heat. It is not the brain and not the signal.
 2. (fill) Sharks, rays and the platypus sense the weak ____ fields made by living bodies.  
    **Answer:** ['electric']. *Why:* Living muscles and nerves make weak electric fields, and these animals have sensors for them.
@@ -541,7 +541,7 @@ The red lamps burned low as the tide came in. The volunteers stood quietly for a
 9. (perspective) Can we ever know what a shark's electric sense is like?  
    **Answer:** Answers vary. A strong answer says that science can measure signals and behaviour but not experience directly, and gives a reason.. *Why:* Scientists and philosophers disagree. No view is marked right here.
 10. (mcq) A compass sense tells an animal which way to head. What does a map sense add?  
-   Options: How fast she is moving / Where she is / What time it is / How far the Sun is  
+   Options: Where she is / How fast she is moving / What time it is / How far the Sun is  
    **Answer:** Where she is. *Why:* A compass gives a direction. A map sense says where she is. Turtles may use the field in the sea as a rough map.
 11. (truefalse) A puppet seems to talk because the sound really comes from the puppet's mouth.  
    **Answer:** False. *Why:* False. The sound comes from a hidden helper. The brain trusts the eyes more than the ears about where a sound comes from, so it seems to come from the moving mouth.
@@ -556,7 +556,7 @@ The red lamps burned low as the tide came in. The volunteers stood quietly for a
    **Answer:** How she behaves when the field changes. *Why:* Science can measure signals, nerve responses and behaviour. It cannot yet measure what the sense is like for her.
 ### Electric, magnetic and heat senses, and what we still do not know (stretch) (stretch, 15 questions)
 1. (mcq) An electric eel makes a strong shock to stun prey and weak pulses to sense. Why are the two different?  
-   Options: Stunning needs a big shock, and sensing needs only a weak signal / Weak pulses stun prey better / Strong shocks are easier to read / Both use the same strength  
+   Options: Strong shocks are easier to read / Weak pulses stun prey better / Stunning needs a big shock, and sensing needs only a weak signal / Both use the same strength  
    **Answer:** Stunning needs a big shock, and sensing needs only a weak signal. *Why:* Stunning needs a large pulse. Sensing needs only a small pulse, whose change is read when something bends the field.
 2. (mcq) Migrating birds in a cage turn when the magnetic field is turned. What is the best reading?  
    Options: They can see the field / They use the field, but we do not know how / The cage is magnetic / They are guessing  
@@ -580,7 +580,7 @@ The red lamps burned low as the tide came in. The volunteers stood quietly for a
 11. (perspective) Which guess for the magnetic sensor do you find more likely?  
    **Answer:** Answers vary. A strong answer picks one and says what evidence would help, such as finding the sensor cells or seeing if radio noise upsets the compass.. *Why:* Both guesses have supporters and neither is proven.
 12. (mcq) A blurred picture and your touch both tell you the size of a bar. Which does your brain give more weight to?  
-   Options: The picture, because sight always wins / Neither, it ignores both / Touch, because the blurred picture is less reliable / The louder signal  
+   Options: Touch, because the blurred picture is less reliable / Neither, it ignores both / The picture, because sight always wins / The louder signal  
    **Answer:** Touch, because the blurred picture is less reliable. *Why:* The brain gives more weight to the more exact signal. When a picture is blurred, touch gets more weight.
 13. (truefalse) A thermal camera lets people feel infrared on their skin.  
    **Answer:** False. *Why:* False. The camera turns infrared into a picture that we see. We do not sense the signal itself.
@@ -590,10 +590,10 @@ The red lamps burned low as the tide came in. The volunteers stood quietly for a
    **Answer:** What a field feels like to a shark, because the other three can be measured.. *Why:* Science can measure behaviour and nerve responses. It cannot yet measure what the sensing is like.
 ### Evidence, doubt and the hard questions (challenge) (challenge, 15 questions)
 1. (mcq) Iron-rich cells in a pigeon's beak looked like sensors. Later work showed they were immune cells. What does this show?  
-   Options: Early evidence can mislead, so tests must be checked and repeated / Pigeons have no senses / Scientists should stop testing / A guess is always wrong  
+   Options: A guess is always wrong / Pigeons have no senses / Scientists should stop testing / Early evidence can mislead, so tests must be checked and repeated  
    **Answer:** Early evidence can mislead, so tests must be checked and repeated. *Why:* A promising result can turn out to have another explanation. Checking and repeating is how science corrects itself.
 2. (mcq) Robins lose their compass near radio noise like that in cities. What is a careful reading?  
-   Options: Radio noise is a magnet / The noise may disturb the sense, but how it works is unknown / Robins hear the noise / The sense is proven  
+   Options: The noise may disturb the sense, but how it works is unknown / Radio noise is a magnet / Robins hear the noise / The sense is proven  
    **Answer:** The noise may disturb the sense, but how it works is unknown. *Why:* The result fits one guess about the sensor, but it does not prove it. More tests are needed.
 3. (truefalse) If two labs find cattle line up north to south and a third finds nothing, the question is settled.  
    **Answer:** False. *Why:* False. Mixed results mean the claim is still unsettled and needs more careful tests.
@@ -635,40 +635,40 @@ The red lamps burned low as the tide came in. The volunteers stood quietly for a
    Options: Eye signals are stronger / The brain tells them apart by the nerve that brings them / Ear signals are slower / The pulses look different  
    **Answer:** The brain tells them apart by the nerve that brings them. *Why:* All nerve signals look alike. The brain separates them by which nerve brings the signal and where it ends.
 2. (mcq) A dog's nose has many more smell sensors than yours. What does this suggest about her world?  
-   Options: Smell gives her more detail than it gives you / Smell is all she senses / She cannot see / Her world is smaller  
+   Options: She cannot see / Smell is all she senses / Smell gives her more detail than it gives you / Her world is smaller  
    **Answer:** Smell gives her more detail than it gives you. *Why:* More sensors for smell mean more detail from smell. Her world is shaped by the senses her kind has.
 3. (mcq) A fish makes a weak electric field and senses how objects bend it. Why is this useful in muddy water?  
-   Options: Mud makes the field stronger / She can see further in mud / Sight is poor there, but the field still bends round things / Fish like mud  
+   Options: Mud makes the field stronger / Sight is poor there, but the field still bends round things / She can see further in mud / Fish like mud  
    **Answer:** Sight is poor there, but the field still bends round things. *Why:* In murky water light does not travel far, but an electric field still bends around a rock or a plant.
 4. (mcq) A balloon rubbed on hair lifts a paper strip without touching it. What does this show?  
-   Options: Paper is alive / A field can push on things across a gap / Hair is magnetic / Air carries the push  
+   Options: Paper is alive / Hair is magnetic / A field can push on things across a gap / Air carries the push  
    **Answer:** A field can push on things across a gap. *Why:* An electric field reaches out from a charged thing and pushes on others without touching them.
 5. (mcq) A lab reports that cows face north. A second lab repeats the study and finds nothing. What should we conclude?  
-   Options: The claim is unsettled until more labs test it / The first lab was lying / Cows face north / Cows face south  
+   Options: Cows face south / The first lab was lying / Cows face north / The claim is unsettled until more labs test it  
    **Answer:** The claim is unsettled until more labs test it. *Why:* Two studies that disagree leave the question open. Scientists test again and check what differed.
 6. (mcq) What is the difference between a compass sense and a map sense?  
-   Options: A compass tells where she is / They mean the same / A compass gives a direction, and a map gives her place / A map tells which way is north  
+   Options: A compass gives a direction, and a map gives her place / They mean the same / A compass tells where she is / A map tells which way is north  
    **Answer:** A compass gives a direction, and a map gives her place. *Why:* A compass gives a direction. A map sense gives a position.
 7. (mcq) A thermal camera shows a hidden mouse in the dark. What does the camera sense?  
    Options: Sound from the mouse / Infrared light given off by the mouse's warm body / The smell of the mouse / Visible light only  
    **Answer:** Infrared light given off by the mouse's warm body. *Why:* Warm things give off infrared. The camera turns it into a picture that we can see.
 8. (mcq) A puppeteer speaks while the puppet's mouth moves, and the voice seems to come from the puppet. Why?  
-   Options: The puppet has a speaker / The ears are fooled by magic / The brain trusts eyes more than ears about where things are / The sound really moves  
+   Options: The brain trusts eyes more than ears about where things are / The ears are fooled by magic / The puppet has a speaker / The sound really moves  
    **Answer:** The brain trusts eyes more than ears about where things are. *Why:* The eyes tell where something is more exactly. So the brain puts the voice where the moving mouth is.
 9. (mcq) Most people match 'kiki' to a spiky shape, though the word means nothing. What does this suggest?  
-   Options: A link between sound and shape may begin before words are learned / Everyone is taught it at school / The word means spiky in every language / People just guess the same way  
+   Options: People just guess the same way / Everyone is taught it at school / The word means spiky in every language / A link between sound and shape may begin before words are learned  
    **Answer:** A link between sound and shape may begin before words are learned. *Why:* The words are made up, so the match cannot come from meaning. The senses seem to be joined early.
 10. (mcq) In thick fog you turn towards a horn more than towards a blurred light. Why?  
-   Options: Horns are always louder / The brain gives more weight to the clearer signal / Light cannot travel in fog / Ears are better than eyes  
+   Options: The brain gives more weight to the clearer signal / Horns are always louder / Light cannot travel in fog / Ears are better than eyes  
    **Answer:** The brain gives more weight to the clearer signal. *Why:* The brain weighs each signal by how reliable it is. In fog the sound is clearer than the light.
 11. (mcq) Researchers show that a shark's nerve cells respond to a faint field. Which question is still open?  
-   Options: What the sensing is like for the shark / Whether the shark has nerve cells / Whether the field exists / Whether the shark can move  
+   Options: Whether the field exists / Whether the shark has nerve cells / What the sensing is like for the shark / Whether the shark can move  
    **Answer:** What the sensing is like for the shark. *Why:* Nerve responses and behaviour can be measured. What it is like, if anything, to the shark cannot yet be.
 12. (mcq) A friend says, 'The turtle turned with the field, so she feels it like a compass needle.' What is the faulty step?  
-   Options: Turtles do not turn / Fields cannot be turned / Behaviour shows a response but not what it feels like / A compass needle is not magnetic  
+   Options: Turtles do not turn / Fields cannot be turned / A compass needle is not magnetic / Behaviour shows a response but not what it feels like  
    **Answer:** Behaviour shows a response but not what it feels like. *Why:* The turn shows the turtle responds to the field. What it is like for her is a guess.
 13. (mcq) A phone shows north as a number on its screen. What does this tell us about tools for signals we cannot sense?  
-   Options: The tool gives us a new sense in the body / The tool turns a signal we cannot sense into one we can / North is in the screen / The tool senses for us in our sleep  
+   Options: The tool turns a signal we cannot sense into one we can / The tool gives us a new sense in the body / North is in the screen / The tool senses for us in our sleep  
    **Answer:** The tool turns a signal we cannot sense into one we can. *Why:* A tool turns a signal into a number, a sound or a picture that one of our own senses can read.
 
 ## Applications

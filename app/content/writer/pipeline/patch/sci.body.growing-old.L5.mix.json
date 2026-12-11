@@ -1,0 +1,245 @@
+{
+ "unit": "sci.body.growing-old.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.0.opts",
+   "value": [
+    "It means the same number of years for everyone",
+    "It depends on the kind of being",
+    "It only applies to people",
+    "It means being ill"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.opts",
+   "value": [
+    "It repairs other cells at once",
+    "It makes the body stronger",
+    "It cannot pass on a mistake or grow out of control",
+    "It is always harmless"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts",
+   "value": [
+    "Recycling causes all ageing",
+    "Recycling has nothing to do with ageing",
+    "Only nerve cells recycle",
+    "Cell recycling helps keep a body in good repair"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.opts",
+   "value": [
+    "Hardly any birds live to age ten to be tested",
+    "Old birds have many chicks",
+    "Harm at ten is always mended",
+    "Ten-year-old birds are stronger"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "Hunters make repair stronger",
+    "Few live long, so repair for old age would rarely be used",
+    "Young fish repair themselves",
+    "Repair costs nothing"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts",
+   "value": [
+    "The pattern is always true",
+    "Dogs live longest",
+    "Bats never age",
+    "It is a rule of thumb with exceptions"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "The rains were poor in that year",
+    "That year had a lot of rain",
+    "The tree was ill",
+    "The tree was cut then"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts",
+   "value": [
+    "Knowledge fades first",
+    "Everything slows at once",
+    "Some things slow while others improve with age",
+    "Older people cannot learn"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts",
+   "value": [
+    "It is based on a test of her skill",
+    "It is the law",
+    "It is a polite way to help",
+    "It judges ability by age alone, with no evidence about her"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts",
+   "value": [
+    "Wait, and offer help only if she asks",
+    "Tell her she is too slow",
+    "Do it for her at once",
+    "Hurry her along"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.opts",
+   "value": [
+    "Planned cell death, where cells die on purpose",
+    "A cell that stops dividing and stays",
+    "Damage from sunlight",
+    "A cell making more cells"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.opts",
+   "value": [
+    "Tell her she is too slow",
+    "Do it for her at once",
+    "Ask her whether she would like help",
+    "Take away her tools"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.opts",
+   "value": [
+    "It becomes harmless at once",
+    "It is weeded out less",
+    "It is weeded out more strongly",
+    "It becomes more common"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.opts",
+   "value": [
+    "Many years were dry",
+    "Her years were all wet",
+    "She was a very young tree",
+    "She grew very fast"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.opts",
+   "value": [
+    "One study is always wrong",
+    "Islands cannot be studied",
+    "Animals do not age on islands",
+    "One place and one animal, so more tests are needed"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1.opts",
+   "value": [
+    "Check what differed between them and test again",
+    "Pick the one you like",
+    "Ignore both",
+    "Say science is useless"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1.a",
+   "value": 0
+  }
+ ]
+}

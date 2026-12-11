@@ -550,7 +550,7 @@ A boat horn sounded out on the backwater. Nirmala wiped her hands on her cloth a
 ## Worksheets
 ### Medicines, poisons and resistance (core) (core, 15 questions)
 1. (mcq) A scientist tests 96 substances at once on a plate with 96 small wells. Why?  
-   Options: To test many candidates against one question quickly / To make one medicine / To mix them all / To keep them safe  
+   Options: To make one medicine / To test many candidates against one question quickly / To mix them all / To keep them safe  
    **Answer:** To test many candidates against one question quickly. *Why:* Screening tests many substances against one question, and most drop out. A plate of wells makes it fast.
 2. (fill) Water is a ____, because every substance is one.  
    **Answer:** ['chemical']. *Why:* Every substance, from water to venom, is a chemical. Natural and safe are different ideas.
@@ -569,7 +569,7 @@ A boat horn sounded out on the backwater. Nirmala wiped her hands on her cloth a
 9. (perspective) Who should gain when a healer's plant becomes a medicine?  
    **Answer:** Answers vary. A strong answer weighs more than one view and gives a reason. Scientists, communities and companies still argue about this.. *Why:* No view is marked right, because people still disagree.
 10. (mcq) Someone may have swallowed a cleaning liquid. What is the best first step?  
-   Options: Make them vomit / Tell a grown-up, call 112 or the helpline and take the container / Give them milk / Wait and watch  
+   Options: Tell a grown-up, call 112 or the helpline and take the container / Make them vomit / Give them milk / Wait and watch  
    **Answer:** Tell a grown-up, call 112 or the helpline and take the container. *Why:* Treatment is given by a doctor. Making a person vomit or giving a drink can do harm.
 11. (truefalse) Most snakes in India are harmful to people.  
    **Answer:** False. *Why:* False. India has about 300 kinds of snakes and most are harmless to people. A few cause most serious bites.
@@ -586,7 +586,7 @@ A boat horn sounded out on the backwater. Nirmala wiped her hands on her cloth a
 1. (count) A lab tests 5,000 substances. Only one in every hundred passes the first test. How many go on to the next test?  
    **Answer:** 50. *Why:* 5,000 ÷ 100 = 50. Most substances drop out at the first step.
 2. (mcq) A leaf water slows moong seeds in your test. What is the best thing to say?  
-   Options: It slowed seeds here, and people are not tested / The leaf is a poison / The leaf is safe for people / All leaves slow seeds  
+   Options: The leaf is a poison / It slowed seeds here, and people are not tested / The leaf is safe for people / All leaves slow seeds  
    **Answer:** It slowed seeds here, and people are not tested. *Why:* A test shows what happened to the test beings. Seeds are not people, so the result does not tell us about safety for people.
 3. (truefalse) Resistance is made by the medicine.  
    **Answer:** False. *Why:* False. A few resistant germs are already there by chance. The medicine removes the rest and the survivors multiply.
@@ -607,7 +607,7 @@ A boat horn sounded out on the backwater. Nirmala wiped her hands on her cloth a
 11. (perspective) DDT harmed birds and also saved lives from malaria. What should be done?  
    **Answer:** Answers vary. A strong answer notes both the harm and the benefit and asks what else could be used.. *Why:* The debate continues. Both sides have evidence.
 12. (mcq) Why might antivenom made from snakes in one region work less well in another?  
-   Options: Snakes forget their venom / Antivenom is always weak / Venom of one kind can differ from place to place / Venom is the same everywhere  
+   Options: Venom of one kind can differ from place to place / Antivenom is always weak / Snakes forget their venom / Venom is the same everywhere  
    **Answer:** Venom of one kind can differ from place to place. *Why:* Researchers have found that Russell's viper venom varies across India, so antivenom is still being improved.
 13. (truefalse) A snakebite that looks small can be treated at home with herbs or a stone placed on it.  
    **Answer:** False. *Why:* False. Herbs and stones do not remove venom, and venom can act later. Keep the person calm and still and go to hospital at once.
@@ -617,10 +617,10 @@ A boat horn sounded out on the backwater. Nirmala wiped her hands on her cloth a
    **Answer:** Tasting it raw to check, because the other three remove the poison and this one risks it.. *Why:* Nobody tastes to check. A poison does not have to taste bad.
 ### Evidence, doubt and who decides (challenge) (challenge, 15 questions)
 1. (mcq) A company says its plant extract passed one test on cells, so it is a proven medicine. What is missing?  
-   Options: Tests on animals and then on people, step by step / Nothing, one test is enough / A good advertisement / A bigger bottle  
+   Options: A bigger bottle / Nothing, one test is enough / A good advertisement / Tests on animals and then on people, step by step  
    **Answer:** Tests on animals and then on people, step by step. *Why:* A medicine passes many rounds of tests. A single test on cells is only the first step.
 2. (mcq) The same resistant germ is found in a river and in a patient. What may have happened?  
-   Options: Rivers make germs resistant / Resistance genes can pass between bacteria through water, soil and guts / The patient caused the river's germs / It is only luck  
+   Options: Resistance genes can pass between bacteria through water, soil and guts / Rivers make germs resistant / The patient caused the river's germs / It is only luck  
    **Answer:** Resistance genes can pass between bacteria through water, soil and guts. *Why:* Bacteria can hand each other resistance genes. Water and guts help them travel.
 3. (truefalse) Giving antibiotics to farm animals to make them grow faster is proven harmless to people.  
    **Answer:** False. *Why:* False. Many public health scientists say it may help resistance spread, and some farm groups disagree. It is still debated.
@@ -659,19 +659,19 @@ A boat horn sounded out on the backwater. Nirmala wiped her hands on her cloth a
 
 ## Quiz
 1. (mcq) Most substances tested for a medicine drop out along the way. Why is this useful?  
-   Options: It wastes everyone's time / It keeps the price high / Each test removes ones that do nothing or do harm / It makes the rest stronger  
+   Options: Each test removes ones that do nothing or do harm / It keeps the price high / It wastes everyone's time / It makes the rest stronger  
    **Answer:** Each test removes ones that do nothing or do harm. *Why:* Tests protect people by removing the useless and the harmful ones before a medicine is sold.
 2. (mcq) Why are substances tested on cells and animals before people?  
-   Options: To remove harmful ones before anyone is at risk / Cells are cheaper to feed / People do not matter / Animals are the same as people  
+   Options: Animals are the same as people / Cells are cheaper to feed / People do not matter / To remove harmful ones before anyone is at risk  
    **Answer:** To remove harmful ones before anyone is at risk. *Why:* Early tests remove the substances that do harm. Each step is done before the next, with doctors watching closely.
 3. (mcq) A shopkeeper says a leaf juice is safe because it is natural. What is the best reply?  
-   Options: Natural means safe / Natural things can be poisons, and only tests show / Everything natural is a medicine / Only factory things are safe  
+   Options: Natural things can be poisons, and only tests show / Natural means safe / Everything natural is a medicine / Only factory things are safe  
    **Answer:** Natural things can be poisons, and only tests show. *Why:* Natural does not mean safe. Some of the most poisonous substances are natural.
 4. (mcq) Aspirin began in willow bark, and tablets are made in factories. What does this show?  
-   Options: Factory medicine is always worse / Willow bark is always safe / The same substance can come from a plant or from a factory / They are different substances  
+   Options: Factory medicine is always worse / The same substance can come from a plant or from a factory / Willow bark is always safe / They are different substances  
    **Answer:** The same substance can come from a plant or from a factory. *Why:* What matters is what a substance does in a body, not where it comes from.
 5. (mcq) A few bacteria in a million survive an antibiotic. Why do they become many?  
-   Options: The others die, leaving food and room for them to copy themselves / The medicine feeds them / They grow stronger by being hit / The medicine teaches them to resist  
+   Options: They grow stronger by being hit / The medicine feeds them / The others die, leaving food and room for them to copy themselves / The medicine teaches them to resist  
    **Answer:** The others die, leaving food and room for them to copy themselves. *Why:* The medicine removes rivals, and the survivors copy themselves with the change. Nothing teaches them.
 6. (mcq) Does an antibiotic teach bacteria to resist it?  
    Options: Yes, they learn the medicine / No, a few were resistant already, and the medicine picks them out / Yes, they get used to it / No, because resistance is a myth  
@@ -680,13 +680,13 @@ A boat horn sounded out on the backwater. Nirmala wiped her hands on her cloth a
    Options: Use antibiotics only when a doctor says, and prevent infections / Taking antibiotics for every cold / Keeping leftovers for next time / Using more each time  
    **Answer:** Use antibiotics only when a doctor says, and prevent infections. *Why:* Every use gives resistant germs a chance, so fewer uses and fewer infections help.
 8. (mcq) A cold is caused by a virus. Why will an antibiotic not help?  
-   Options: Viruses are too big / Antibiotics act on bacteria and not on viruses / The cold is too mild / Antibiotics are too slow  
+   Options: Viruses are too big / Antibiotics are too slow / The cold is too mild / Antibiotics act on bacteria and not on viruses  
    **Answer:** Antibiotics act on bacteria and not on viruses. *Why:* A virus is a different kind of germ, so an antibiotic does nothing to it.
 9. (mcq) A cone snail's venom gave a medicine for severe pain. What does this show about venoms?  
-   Options: Venoms are all safe / A venom can be eaten / A venom holds protein tools, and some become medicines / Snails are medicines  
+   Options: Venoms are all safe / A venom holds protein tools, and some become medicines / A venom can be eaten / Snails are medicines  
    **Answer:** A venom holds protein tools, and some become medicines. *Why:* Each protein in a venom is fitted to one job. Some of those jobs help in medicine.
 10. (mcq) Venom evolved separately in snakes, spiders and snails. What does this suggest?  
-   Options: Venom is a useful tool that evolved many times / They share one ancestor with venom / Venom is a mistake / Only snakes need it  
+   Options: Only snakes need it / They share one ancestor with venom / Venom is a mistake / Venom is a useful tool that evolved many times  
    **Answer:** Venom is a useful tool that evolved many times. *Why:* Different kinds of beings arrived at the same kind of tool by different routes.
 11. (mcq) A poison sprayed on a pond is found most in the heron at the top. Why?  
    Options: Herons make the poison / Herons are bigger so they collect it / Each animal carries what she ate, so the amount builds up / The poison sinks to the bottom  
@@ -695,10 +695,10 @@ A boat horn sounded out on the backwater. Nirmala wiped her hands on her cloth a
    Options: Wells are always unsafe / A good aim can bring unforeseen harm, so test the water / Water from rivers is safer / Tasting water is a good test  
    **Answer:** A good aim can bring unforeseen harm, so test the water. *Why:* Arsenic has no colour, smell or taste, so only a test shows it. Testing and checking is how harm is found.
 13. (mcq) Someone has swallowed a tablet by mistake and looks well. What should happen?  
-   Options: Tell a grown-up at once and call 112 or the helpline / Wait to see if they get sick / Give salt water / Hope it was a mild one  
+   Options: Give salt water / Wait to see if they get sick / Tell a grown-up at once and call 112 or the helpline / Hope it was a mild one  
    **Answer:** Tell a grown-up at once and call 112 or the helpline. *Why:* A person can look well for hours and still need a doctor. Making a person vomit can do harm.
 14. (mcq) Which step should never be done after a snakebite?  
-   Options: Keeping the person calm / Going to hospital / Cutting the bite or tying it tightly / Keeping the person still  
+   Options: Cutting the bite or tying it tightly / Going to hospital / Keeping the person calm / Keeping the person still  
    **Answer:** Cutting the bite or tying it tightly. *Why:* Cutting, sucking and tying do harm and do not take out the venom. Calm, still and hospital is right.
 
 ## Applications
