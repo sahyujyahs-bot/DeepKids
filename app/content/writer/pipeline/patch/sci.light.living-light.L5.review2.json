@@ -1,0 +1,40 @@
+{
+ "unit": "sci.light.living-light.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "Suhrawardi taught that all things are lights of different strengths. Each is lit by a brighter light. The whole chain leads back to a first light that is lit by nothing."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.1.why",
+   "value": "A glowing mushroom glows by chemistry in the living fungus, with no lamp. A highlighter needs a lamp now, and a glow star needed one earlier."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "In the early 2000s, a small fish called a zebrafish went on sale in the United States as a pet. She had a gene for a glowing protein. It is allowed in some countries and not in others. A team from Russia and several other countries found that a fungus that glows makes their light from a chemical, caffeic acid, which plants also make. So in 2020 they put the fungus's genes into tobacco plants, and the plants glowed faintly, all the time. By 2024, a petunia that glows was reported on sale in the United States. Supporters say these are harmless, and fund research. Others ask whether a living being should be changed just for decoration, and what happens if the plant or fish escapes. The same technique is also used for medicines, and the debate is about uses."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.constraints.2",
+   "value": "Judge by looking at the highlighter line under a blue screen. Give each design a score from 0 to 3 for how clear the glow looks."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.do",
+   "value": "Try the usual fixes. Line the box with black paper. Cover gaps with tape. Put a dark cloth loosely over the box and your head, with a grown-up beside you."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.p",
+   "value": "A scientist joins the GFP gene to a nerve protein gene in a zebrafish. What does she see under blue light?"
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "A highlighter, a glow star and a firefly can all give a soft green light. You cannot tell which is which by looking. Switch off what feeds each one. The highlighter goes dark at once, the star fades slowly, and the firefly goes on. So what a glow is depends on what it is joined to, and not on the thing alone."
+  }
+ ]
+}

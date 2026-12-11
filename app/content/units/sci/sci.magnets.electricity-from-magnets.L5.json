@@ -179,7 +179,7 @@
    "description": "Power is voltage times current. To send the same power at ten times the voltage, you need only one-tenth of the current. The heat lost grows with the square of the current. So one-tenth of the current gives one-hundredth of the loss. That is why power stations raise the voltage with a transformer before sending it out, and why lines carry 400,000 or even 765,000 volts. Near a town, other transformers bring the voltage down, step by step, to the 230 volts of a home. A transformer works by induction. A changing current in one coil makes a changing field in an iron core, and that makes a push in a second coil. It works only with a changing current, which is one reason the grid uses alternating current.",
    "examples": [
     "A line that carries 1,000 amperes at 100,000 volts carries the same power at 100 amperes and 1,000,000 volts. The heat lost in the wire falls to a hundredth.",
-    "India's longest direct-current line runs between Raigarh in Chhattisgarh and Pugalur in Tamil Nadu. It is about 1,800 kilometres long and carries power from the coal fields to the South.",
+    "One of India's longest direct-current lines runs between Raigarh in Chhattisgarh and Pugalur in Tamil Nadu. It is about 1,800 kilometres long and carries power from the coal fields to the South.",
     "The humming sound from a pole transformer comes from the iron core shaking slightly 100 times each second."
    ],
    "perspectives": [],
@@ -526,24 +526,17 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The investigation has been planned on paper and has not been tried. It uses no battery and no mains. A toy motor spun by hand with its terminals joined is not a short circuit of a battery, so it is safe. Do not use a motor from any mains appliance, a power bank or a battery. Keep weak magnets away from phones, cards, hearing aids and pacemakers. No neodymium magnets for children. The falling-magnet demonstration in a copper pipe is mentioned only as a school demonstration with strong magnets, and the lesson says it is not for children. The lesson never asks anyone to touch a mains wire, a socket or a fan that is on. The induction cooktop is mentioned only for adults to use.",
+  "note": "Deep fields only. The investigation has been planned on paper and has not been tried. It uses no battery and no mains. A toy motor spun by hand with its terminals joined is not a short circuit of a battery, so it is safe. Do not use a motor from any mains appliance, a power bank or a battery. Keep weak magnets away from phones, cards, hearing aids and pacemakers. No neodymium magnets for children. The falling-magnet demonstration in a copper pipe is mentioned only as a school demonstration with strong magnets, and the lesson says it is not for children. The lesson never asks anyone to touch a mains wire, a socket or a fan that is on. The induction cooktop is mentioned only for adults to use. Fact check 11 Dec 2026: 15 items. Confirmed by sources: Shivanasamudra station of 1902 with a line of about 140 km to the Kolar Gold Fields (Kolar Gold Fields page, a centenary report in The Hindu); Raigarh to Pugalur plus or minus 800 kV link of about 1,800 km (Hitachi Energy, Ministry of Power); Joseph Henry taught at the Albany Academy (American Physical Society). Corrected: Henry's school was not a school for girls; Jane Marcet is described as a writer of science books; 'India's longest' direct-current line softened to 'one of the longest'; game rules fixed so the grid can only collapse at the end of a round (simulation: about 67 per cent wins with 2 players, 90 per cent with 3, 97 per cent with 4). Remaining items rest on standard references and are listed for a person to check.",
   "main_investigation": "The Push-Back Test: the child takes a small toy DC motor with two wires on its terminals, ideally from a toy car or a battery-powered fan, wraps a thread round its shaft, and pulls the thread to set it spinning at about the same speed each time. They time how long the shaft coasts with the two wires apart, then with the wires joined by a short bit of wire, then with an LED across them, three tries each, and then say which gives the longest and shortest coast and why. They also feel the stiffness when turning the shaft slowly by hand in each case. A second part joins two identical toy motors by their wires: turning one shaft by hand should make the other turn a little. Backup: a hand-crank torch with an LED, or a bicycle with a dynamo lamp, turning the wheel by hand with the lamp lit and with it off, and noting the difference in effort. Expected: the joined motor coasts for a much shorter time than the open one.",
   "verify": [
-   "Faraday's dates: iron ring in August 1831, magnet and coil in October 1831, copper disc on 28 October 1831",
-   "Joseph Henry's 1830 work in Albany, and the claim that he published after Faraday",
-   "Lenz's law dated 1834, and that Lenz worked in St Petersburg",
-   "Jane Marcet's 1769 to 1858 dates and her role in Faraday's learning",
-   "Einstein's 1905 paper opening with the magnet and conductor example",
-   "Noether's theorem 1918, the claim about Hilbert and her paid post, and the statement about energy in an expanding universe",
-   "Roughly three-quarters of India's electricity from coal in recent years; steam plants about a third to two-fifths efficient; large generators about 98 to 99 per cent",
-   "Kudankulam, Mettur, Idukki and Muppandal as named",
-   "Shivanasamudra 1902, one of the first hydroelectric stations in Asia, and power sent about 140 kilometres to the Kolar Gold Fields",
-   "The Raigarh to Pugalur direct-current line, about 1,800 kilometres",
-   "Southern grid joined to the national synchronous grid at the end of 2013",
+   "Faraday's dates (iron ring August 1831, magnet and coil October 1831, copper disc 28 October 1831) and Henry's 1830 work published after Faraday: standard histories, not fetched",
+   "Lenz's law 1834 in St Petersburg; Jane Marcet 1769 to 1858 and her role in Faraday's learning; Einstein's 1905 opening; Noether 1918 and the Hilbert remark (paraphrase)",
+   "Roughly three-quarters of India's electricity from coal; steam plants about 35 per cent efficient; large generators about 98 per cent; hydro above 90 per cent: standard values, check against a Central Electricity Authority release",
+   "Southern grid joined to the national synchronous grid at the end of 2013: one government milestones page prints December 2014 in both its 2013 and 2014 rows, so check the date",
    "Lines at 400,000 and 765,000 volts in India",
-   "Tattvartha Sutra 5.21, Tao Te Ching 42 and Bhagavad Gita chapter 3 given as paraphrase, with no quoted wording",
+   "Tattvartha Sutra 5.21, Tao Te Ching 42 and Bhagavad Gita chapter 3: paraphrase, no quoted wording",
    "Transcranial magnetic stimulation described only in general terms",
-   "Faraday's quote about Marcet's book from his own account: not quoted in the lesson"
+   "Home trial still needed: coast times in the Push-Back Test, whether the LED glows or only flashes, and whether motor B turns in the two-motor test"
   ],
   "flashcard_words": [
    "flux",

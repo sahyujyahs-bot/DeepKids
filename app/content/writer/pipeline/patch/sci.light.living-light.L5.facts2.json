@@ -1,0 +1,10 @@
+{
+ "unit": "sci.light.living-light.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "challenges.0.problem",
+   "value": "Build a box from things at home. A highlighter line and a glow sticker must be lit by a phone screen inside it. They must look as clear in a bright room as they do in a dark room. There is more than one good answer."
+  }
+ ]
+}

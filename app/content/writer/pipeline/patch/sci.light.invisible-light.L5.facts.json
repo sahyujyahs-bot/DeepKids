@@ -1,0 +1,45 @@
+{
+ "unit": "sci.light.invisible-light.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "big_questions.5.q",
+   "value": "A bee sees ultraviolet and a snake feels infrared. A radio telescope picks up things neither can. If every being and every machine reads a different slice of the same light, is there such a thing as the whole picture?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "In 1932, Karl Jansky, an engineer at Bell Laboratories in the United States, was hunting for the source of static that spoiled radio calls. He found a faint hiss that rose and fell every day, and he traced it to the direction of the centre of the Milky Way. In 1937, the engineer Grote Reber built a dish 9 metres wide in his own backyard. He used it to make the first maps of the radio sky. In Australia, the physicist Ruby Payne-Scott studied radio waves from the Sun. When her employer learned in 1950 that she was married, she lost her permanent post under the rules of the time. In 1951, expecting a child, she had to leave, because there was no leave for mothers. Her work is only now being widely credited."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of history, people thought the sky was only what the eye saw. In 1800 CE, William Herschel put a thermometer beyond the red end of a prism's colours and found it grew warm. So there was light we could not see. In 1932 CE, Karl Jansky found radio waves coming from the Milky Way. In 1937 CE, Grote Reber built a dish in his own backyard and made the first radio maps of the sky. Ruby Payne-Scott, in Australia, helped to show that the Sun gives out radio bursts. The rules of her time cost her the permanent post, and she left in 1951. In 1967 CE, Jocelyn Bell found the first pulsar in a long paper chart. In 1962, Riccardo Giacconi's rocket found the first X-ray source beyond the Sun. India built the Ooty telescope in 1970, and the GMRT in the 1990s, led by Govind Swarup. Each step came from a person who looked at an odd signal and would not wave it away."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Recomputed by program, not tried: smallest gap at 3 m is 4.0, 1.3 and 0.7 mm for holes of 0.5, 1.5 and 3 mm; normal eye about 0.87 mm; 21 cm dish for eye-sharp detail about 880 m; 45 m dish about 20 arcminutes; GMRT at 25 km about 2 arcseconds",
+    "Home trial still needed: the Wide Window Test (pin-prick holes vary in size) and the Distance Test (expected about 3, 7 and 10 m for gaps of 1, 2 and 3 mm)",
+    "21 cm hydrogen line predicted by van de Hulst 1944, found 1951; Jansky 1932; Reber 1937 with a 9 m dish",
+    "Pulsar discovery 1967, period about 1.3 seconds; Nobel Prize 1974 to Hewish and Ryle; Hoyle's criticism; Bell Burnell's prize gift",
+    "Ooty Radio Telescope from 1970, 530 by 30 m; GMRT 30 dishes of 45 m up to about 25 km; Govind Swarup's role; the 2023 pulsar-timing hum",
+    "Event Horizon Telescope 2019 and eight observatories; James Webb Space Telescope figures; AstroSat 28 September 2015 and XPoSat 1 January 2024; Kanak Saha team 2020, AUDFs01 about 9.3 billion light-years",
+    "Chandra 1999, Chandrasekhar's Madras studies and 1983 prize, Giacconi 2002; Vela satellites 1967 and 1973; GRB 221009A; MACE at Hanle",
+    "Hanle height about 4,500 m and dark sky reserve 2022; Kodaikanal Solar Observatory about 2,300 m",
+    "LIGO first detection 2015, neutron star merger 2017; LIGO-India planned at Aundha, Hingoli (not yet built)",
+    "Hubble tension about 67 and about 73 km per second per megaparsec; Freedman's values around 70",
+    "Mauna Kea: Thirty Meter Telescope dates 2015 and 2019, India as a partner, number of summit observatories",
+    "Herschel 1800; Kanada and tejas (date range); Ibn al-Haytham about 1021 CE; Mohist optics",
+    "Isha Upanishad 15, Zhuangzi chapter 17 and Plato's Republic book 7: paraphrase",
+    "The 2018 cosmic dawn 21 cm detection claim is not confirmed"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Fact check 11 Dec 2026: 18 items. Confirmed by sources: Ruby Payne-Scott (Australian Dictionary of Biography, National Archives of Australia, CSIROpedia): she lost her permanent post in 1950 when her marriage became known and left in 1951 expecting a child. Recomputed by program: the diffraction figures. Corrected: Crab pulsar was not the first pulsar (story); Ooty and radio twinkling claim softened; the 'spoonful of water' claim and a vague Square Kilometre Array line removed; 1951 discovery of the 21 cm line now names Australia too; the walking-back test now has the child walk forwards. Remaining items rest on standard references and are listed for a person to check."
+  }
+ ]
+}

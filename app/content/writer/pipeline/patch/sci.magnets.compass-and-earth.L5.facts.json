@@ -1,0 +1,32 @@
+{
+ "unit": "sci.magnets.compass-and-earth.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "A steel ship is built with her bow pointing one way, and hammered for months. Her steel picks up magnetism from the Earth. A compass on board reads the Earth's field plus the ship's field. Which way the ship's head points changes the sum. Compass adjusters therefore turn a ship in a slow circle and note the error at each heading. They fix it with small magnets placed near the compass, and they write a table of what is left. In the Second World War, navies feared mines set off by a ship's field. Coils round the hull carried a current that cancelled the ship's magnetism, and this was called degaussing. An electromagnet was used for a job that a magnet could not do, because the current could be turned up, down or off."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Standard values recomputed, not fetched this pass: Earth's field 25 to 65 microtesla, fridge magnet about 5 millitesla, outer core about 2,260 km thick under about 2,900 km of rock, core 4,000 to 6,000 degrees, Curie point of iron about 770 degrees Celsius",
+    "Age of the inner core (estimates from about 0.5 to over 1 billion years) and rock evidence of a field about 3.4 billion years ago",
+    "Glatzmaier and Roberts 1995; Riga and Karlsruhe sodium dynamos 2000; Van Allen belts 1958; Quebec 1989 blackout about nine hours; Carrington 1859; Aditya-L1 launched September 2023; magnetosphere about ten Earth radii; solar wind about 400 km per second",
+    "North Magnetic Pole speed about 50 km a year in the early 2000s; World Magnetic Model updated about every five years",
+    "Alibag Observatory recording for more than a hundred years",
+    "Wiltschko robin results (late 1960s and 1970s), Lohmann loggerhead results, Bogong moth 2018, Begall 2008, Wang 2019, Treiber 2012: named as findings, papers not re-read",
+    "Yuktikalpataru and the iron fish in oil: date, author and reading are disputed; the lesson says only 'is said to describe'",
+    "Kanada (Vaisheshika Sutra) magnet remark and Thales as reported by Aristotle: paraphrase; Kanada's date given as a scholars' range",
+    "Chandogya Upanishad 6, Nagarjuna chapter 1 and Zhuangzi chapter 2: paraphrase, no quoted wording",
+    "Students' Sea Turtle Conservation Network in Chennai: still active and walks still held",
+    "Home trial still needed: the 20-turn coil with bulb and one AA cell is estimated at 10 to 20 microtesla, so the needle should turn roughly 15 to 30 degrees; this is calculated, not measured"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Fact check 11 Dec 2026: 16 items. Confirmed by sources: first Thumba rocket on 21 November 1963 and the magnetic equator moving south (VSSC page and Indian geomagnetism papers); the red aurora seen from Hanle on 10 to 11 May 2024 (Nature India, The Hindu). Corrected: outer core thickness 2,200 to about 2,260 km; Wiltschko dates; the car error table claim and the bicycle and cart claim; ships built 'on their side'; coil field estimate lowered. Softened: Yuktikalpataru, Kanada's date, Aditya-L1 warning claim, Chennai dip, the claim about power companies using Aditya-L1. Nine items rest on standard references and are listed for a person to check."
+  }
+ ]
+}
