@@ -1,0 +1,180 @@
+{
+ "unit": "sci.me-and-others.human-nature.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.1.explanation",
+   "value": "By 18 months a child has had many months of being thanked, smiled at and included in daily tasks. So early helping may be learned in the first year of life, and not present from birth. The two causes are hard to pull apart."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "How does a child in a society learn what counts as fair there? Mostly by watching and copying. Copying is one of the main ways humans learn. In 2005 Victoria Horner and Andrew Whiten showed children and young chimpanzees how to get a treat from a box. Some of the steps were useless, such as poking a stick into a hole that led nowhere. When the box was made of clear plastic, the uselessness could be seen. The chimpanzees then skipped those steps and went straight for the treat. The children of three and four still copied every step."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "We copy skills. Do we also copy opinions? In 1951 Solomon Asch, in the United States, showed groups of students a line on a card. They had to say which of three other lines matched it in length. The task was easy. But everyone in the group except one was secretly an actor, and the actors all gave the same wrong answer. The real student answered last or nearly last. About one answer in three went along with the wrong group. Three students in four gave in at least once. One in four never did. And when just one actor gave the right answer, giving in fell sharply."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "Male humpback whales in one region of the ocean all sing the same song. Ellen Garland showed in 2011 that new songs spread from Australia eastwards across the Pacific from one group of whales to the next."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.1",
+   "value": "Idli batter is ground, salted and left overnight. Cooks settled these steps over many generations, long before anyone knew of the microbes who ferment the batter."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.1.who",
+   "value": "Some field researchers, for example Toshitaka Suzuki and Dorothy Cheney"
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.1.explanation",
+   "value": "Meaning, reference to things that are absent and simple word order have each been found in other animals. Language is a bundle of abilities, and other animals have parts of the bundle. Where to draw a line that only people cross is a choice about words as much as a fact about animals."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.1.explanation",
+   "value": "The measured effects are small and show up mostly in tasks that involve words. Any idea can be said in any language, though it may take more words. They argue that people can think a thing before they have a word for it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Rituals, languages and customs mark who 'we' are. That also marks who 'they' are. How little does it take to make an 'us'? In 1970 Henri Tajfel, in Britain, showed schoolboys paintings by two artists, Klee and Kandinsky. He told each boy privately that he was in the group who preferred one artist. In fact the groups were made at random. Each boy then shared out points between two other boys, known only by group. Most gave more to their own group. Many even chose to give their own group less, as long as the other group got less still."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.1.who",
+   "value": "Joan Miller, a psychologist, in a 1984 study of Indian and American adults and children"
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.1.explanation",
+   "value": "She asked adults and children to explain things that people they knew had done. Older American adults and children named character more. Older Hindu adults and children in India named the situation and the person's duties to others more. At the age of eight the two groups were closer. So the 'error' is partly a habit learned from one's culture."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "Douglas Fry and Brian Ferguson, anthropologists, argue that clear signs of war are rare in remains older than about 10,000 years. Many small societies of hunters have fights but no wars. Bonobos have not been seen to raid and kill neighbours."
+  },
+  {
+   "op": "set",
+   "path": "story.epiphany",
+   "value": "Thangam never learned her game from a rulebook. She copied it from older children, who copied it from others, and the same chain of copying had carried the game to a lane more than a thousand kilometres away with small changes at each step. Each child is sure their rule is the real one, and each child is a link who can also change it."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Test the shown group one by one. Say: Watch how I get the paper out. Tap the lid three times with the spoon, turn the box round once, then open it. Close the box, leave the spoon beside it, and say: Now you get the paper out. Tick on the sheet whether the person tapped and whether they turned the box. Do not laugh or correct anyone."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "Now test the group who are shown nothing. Hand each person the closed box, with the spoon lying beside it as before, and say: Please get the paper out of this box. Tick whether they tapped or turned the box. Then tell every person, shown or not, what the test was about, and thank them."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.6.do",
+   "value": "Say what this test cannot tell you. Four people cannot show what all people do, and your people are not a fair sample of all people. Think of one more test to try, such as testing more people or people of other ages."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.problem",
+   "value": "In the sharing game, a person has 10 points and offers 2. Nine players are asked about this offer, and 6 say no. What fraction of the players refused? What is the point total that the proposer lost by being refused?"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.constraints.2",
+   "value": "Use a timer, five cups as pots and five people to act it out. No real water is needed. One minute on the timer stands for 5 minutes at the tap."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.do",
+   "value": "Try the usual rules. First come, first served. Turns decided by a draw of slips. A fixed order that rotates each day. Act out each rule with the timer, one minute for each household's 5, and see if all fill their pots."
+  },
+  {
+   "op": "set",
+   "path": "jokes.1",
+   "value": {
+    "j": "Why does a honeybee need no phone to give directions?",
+    "a": "She has a dance floor and the Sun."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.3",
+   "value": {
+    "j": "Why are the rules at the village tap so long?",
+    "a": "Because every household has a good reason to be first."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.4",
+   "value": {
+    "j": "What did the children of the red house and the blue house agree on after the match?",
+    "a": "'The cake is for both of us.'"
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.7",
+   "value": {
+    "j": "Why is the vervet alarm system easy to learn?",
+    "a": "It has only three calls: leopard, eagle and snake."
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.4",
+   "value": {
+    "q": "What is a language, in one line?",
+    "a": "Shared sounds or signs, with rules, that a group has agreed on."
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12",
+   "value": {
+    "t": "mcq",
+    "p": "A baby born in Madurai grows up from the first week among people who speak Norwegian. Which language will she most likely speak first?",
+    "opts": [
+     "Norwegian, because she learns language from the people around her",
+     "Tamil, because the place of birth sets the language",
+     "Neither, because babies cannot learn language"
+    ],
+    "a": 0,
+    "why": "Language is culture. It is learned from the people around a child, and not passed on through DNA or fixed by the place of birth.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.2.items.3",
+   "value": [
+    "a vampire bat feeds a roost-mate who fed her before",
+    "Returning a favour"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.3.why",
+   "value": "Imitation is copying. It is one of the main ways that people learn from one another."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13",
+   "value": {
+    "t": "odd",
+    "p": "Which is not usually a social animal: honeybees, ants, wolves, a tiger?",
+    "a": "A tiger",
+    "why": "Honeybees, ants and wolves live together and depend on one another. Tigers mostly live alone, though they meet to mate and mothers raise their cubs.",
+    "outcome": 0
+   }
+  }
+ ]
+}

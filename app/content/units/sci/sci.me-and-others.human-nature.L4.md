@@ -93,7 +93,7 @@ If helping were only learned from rules and rewards, very young children would n
 - e.g. A small child who sees someone crying often brings their own toy or blanket to that person.
 - e.g. In the same study, three young chimpanzees raised by people also handed over things a person was reaching for.
 - **Michael Tomasello, Max Planck Institute for Evolutionary Anthropology:** Helping comes before teaching. Children begin as helpers by nature, and culture later shapes whom and when they help. In his tests, giving a reward for helping made children help less afterwards.
-- **Researchers who study family life in different societies, such as Audun Dahl:** By 18 months a child has already been thanked, smiled at and included in chores hundreds of times. So early helping may be learned in the first year of life, and not present from birth. The two causes are hard to pull apart.
+- **Researchers who study family life in different societies, such as Audun Dahl:** By 18 months a child has had many months of being thanked, smiled at and included in daily tasks. So early helping may be learned in the first year of life, and not present from birth. The two causes are hard to pull apart.
 ### People care about fairness enough to pay for it, and what counts as fair changes with the society · *defined*
 **Definition:** Fairness is the sense that shares and treatment should follow a rule that all sides can accept. It can be tested with sharing games.
 
@@ -106,7 +106,7 @@ Helpers need a way to avoid being used. One protection is a sense of fairness. I
 ### We learn mostly by copying, and children copy even the steps that do nothing · *defined*
 **Definition:** Imitation is doing what you have seen another do. Over-imitation is copying every step, including steps that plainly are not needed.
 
-How does a child in a society learn what counts as fair there? Mostly by watching and copying. Copying is the main way humans learn. In 2005 Victoria Horner and Andrew Whiten showed children and young chimpanzees how to get a treat from a box. Some of the steps were useless, such as poking a stick into a hole that led nowhere. When the box was made of clear plastic, the uselessness could be seen. The chimpanzees then skipped those steps and went straight for the treat. The children of three and four still copied every step.
+How does a child in a society learn what counts as fair there? Mostly by watching and copying. Copying is one of the main ways humans learn. In 2005 Victoria Horner and Andrew Whiten showed children and young chimpanzees how to get a treat from a box. Some of the steps were useless, such as poking a stick into a hole that led nowhere. When the box was made of clear plastic, the uselessness could be seen. The chimpanzees then skipped those steps and went straight for the treat. The children of three and four still copied every step.
 - e.g. You probably hold a pencil, tie a knot and peel a banana in the way you first saw someone do it.
 - e.g. Adults over-imitate even more than children do in such tests.
 - e.g. A recipe often keeps steps whose reason nobody remembers, and the cook follows them all the same.
@@ -115,7 +115,7 @@ How does a child in a society learn what counts as fair there? Mostly by watchin
 ### People also copy the crowd, even against their own eyes, and one ally breaks the pull · *defined*
 **Definition:** Conformity is changing what you say or do to match the group around you.
 
-We copy skills. Do we also copy opinions? In 1951 Solomon Asch, in the United States, showed groups of students a line on a card. They had to say which of three other lines matched it in length. The task was easy. But everyone in the group except one was secretly an actor, and the actors all gave the same wrong answer. The real student answered last. About one answer in three went along with the wrong group. Three students in four gave in at least once. One in four never did. And when just one actor gave the right answer, giving in fell sharply.
+We copy skills. Do we also copy opinions? In 1951 Solomon Asch, in the United States, showed groups of students a line on a card. They had to say which of three other lines matched it in length. The task was easy. But everyone in the group except one was secretly an actor, and the actors all gave the same wrong answer. The real student answered last or nearly last. About one answer in three went along with the wrong group. Three students in four gave in at least once. One in four never did. And when just one actor gave the right answer, giving in fell sharply.
 - e.g. When everyone at a function claps, you clap, often before you know why.
 - e.g. If one child says 'I think the answer is different', others who doubted quietly often speak up too.
 - e.g. Fashions in haircuts, school bags and phrases spread through a class in days.
@@ -126,7 +126,7 @@ We copy skills. Do we also copy opinions? In 1951 Solomon Asch, in the United St
 
 Add up all the copying in a group over many years and you get culture. Culture is everything members of a group learn from one another and pass on. It includes how to cook, greet, build, sing and behave. Culture is passed on by learning, and not through DNA. For a long time people said that only humans have culture. Then, in 1953, on Koshima island in Japan, a young female macaque washed a sandy sweet potato in a stream. The researchers called her Imo. Her playmates and her mother copied her. Within some years most of the troop washed their sweet potatoes, and their young learned the habit from them.
 - e.g. In 1999 Andrew Whiten, Jane Goodall and others compared chimpanzee communities across Africa. They listed 39 habits, such as cracking nuts with stones, that some communities had and others lacked for no reason of forest or food.
-- e.g. Male humpback whales in one ocean all sing the same song. Ellen Garland showed in 2011 that new songs spread from Australia eastwards across the Pacific from one group of whales to the next.
+- e.g. Male humpback whales in one region of the ocean all sing the same song. Ellen Garland showed in 2011 that new songs spread from Australia eastwards across the Pacific from one group of whales to the next.
 - e.g. Eating with the hand, with chopsticks or with a fork is culture. Being able to chew is not.
 - **Primatologists such as Kinji Imanishi, who proposed animal culture in Japan in 1952, and Andrew Whiten:** If a habit is learned from others, lasts across generations and differs between groups, that is culture, whoever has it. By this test chimpanzees, macaques, whales and some birds have cultures.
 - **Anthropologists who study human societies, such as Alfred Kroeber and Clyde Kluckhohn:** In 1952 these two collected more than 150 different definitions of culture. Many anthropologists hold that human culture is also about shared meanings and symbols, and that learned habits alone are a thinner thing. So the answer to 'do other animals have culture?' depends on the definition, and no definition is final.
@@ -135,7 +135,7 @@ Add up all the copying in a group over many years and you get culture. Culture i
 
 Imo's troop kept one new habit. Human groups keep thousands and keep adding to them. Each generation learns what the last one knew and then improves a little. This is called cumulative culture. Nobody invented the bicycle, the dosa or the alphabet in one step. Because of this, a group can know things that no member could work out alone in a lifetime. This is also why faithful copying, even of steps that seem useless, pays off. The reason for a step may have been found by someone long dead.
 - e.g. Tapioca, called kappa in Kerala, holds a natural poison in the raw root. The custom of boiling the pieces and throwing away the water removes most of the poison. Cooks follow the custom whether or not they know the chemistry.
-- e.g. Idli batter is ground, salted and left overnight. Each step was added by cooks over centuries, long before anyone knew of the microbes who ferment the batter.
+- e.g. Idli batter is ground, salted and left overnight. Cooks settled these steps over many generations, long before anyone knew of the microbes who ferment the batter.
 - e.g. A Class 4 child today can do sums with zero and place value. These ideas took mathematicians in India many centuries to work out.
 - **Michael Tomasello, who called this the 'ratchet effect' in 1999:** A ratchet is a wheel that turns one way and cannot slip back. Human children copy so exactly that an improvement, once made, is not lost. He argued that this is the main difference between human culture and that of other apes.
 - **Researchers of animal behaviour such as Takao Sasaki and Dora Biro, 2017:** They flew homing pigeons in pairs and kept swapping in new partners. The routes home became steadily more efficient over generations of pairs. They argue that simple cumulative culture is found outside humans too.
@@ -154,7 +154,7 @@ If language is a shared set of signals with rules, then people may not be the on
 - e.g. Robert Seyfarth, Dorothy Cheney and Peter Marler recorded vervet alarm calls and played them back from a hidden speaker in 1980. The monkeys responded to each call in the matching way, with no predator in sight.
 - e.g. In 2016 Toshitaka Suzuki, in Japan, found that birds called Japanese tits respond to two calls joined in one order and ignore the same calls in the reverse order.
 - **Noam Chomsky, with Marc Hauser and Tecumseh Fitch, 2002:** The heart of human language is that a few rules can build an endless number of new sentences, one placed inside another. No other animal's signals have been shown to do this. So language, in the full sense, is human only.
-- **Field researchers such as Toshitaka Suzuki and Dorothy Cheney:** Meaning, reference to things that are absent and simple word order have each been found in other animals. Language is a bundle of abilities, and other animals have parts of the bundle. Drawing a line that only humans cross may tell us more about the line than about the animals.
+- **Some field researchers, for example Toshitaka Suzuki and Dorothy Cheney:** Meaning, reference to things that are absent and simple word order have each been found in other animals. Language is a bundle of abilities, and other animals have parts of the bundle. Where to draw a line that only people cross is a choice about words as much as a fact about animals.
 ### Does your language shape how you think? A little, in some tasks, and the size is argued · *debated*
 **Definition:** Linguistic relativity is the idea that the language a person speaks affects how that person notices, remembers or thinks about the world.
 
@@ -162,7 +162,7 @@ If each group has its own words, do the words change the speaker's thinking? The
 - e.g. Asked to lay picture cards in order of time, Kuuk Thaayorre speakers laid them from east to west, whichever way they sat. English speakers laid them from left to right.
 - e.g. Tamil has separate words for a mother's brother (maama) and a father's younger brother (chithappa). English uses 'uncle' for both. Speakers of each language can still understand the difference.
 - **Lera Boroditsky, a cognitive scientist born in Belarus and working in the United States:** Languages differ in what they force a speaker to notice: direction, number, time, or who saw an event. Years of such noticing leave measurable differences in memory and attention.
-- **Steven Pinker and John McWhorter, linguists in the United States:** The measured effects are small and show up mostly in tasks that involve words. Any idea can be said in any language, though it may take more words. People think first and find words afterwards.
+- **Steven Pinker and John McWhorter, linguists in the United States:** The measured effects are small and show up mostly in tasks that involve words. Any idea can be said in any language, though it may take more words. They argue that people can think a thing before they have a word for it.
 ### A ritual is an action done the same way each time, with a meaning the group shares · *defined*
 **Definition:** A ritual is a set of actions done in a fixed way at certain times, which carry a meaning for the people who do them beyond any practical use.
 
@@ -175,7 +175,7 @@ Words are one kind of agreed sign. Actions can be agreed signs too. A ritual is 
 ### People form 'us' and 'them' very easily, even over nothing · *defined*
 **Definition:** An in-group is a group a person feels they belong to. People tend to favour their in-group over others, even when the groups were formed for no real reason.
 
-Rituals, languages and customs mark who 'we' are. That also marks who 'they' are. How little does it take to make an 'us'? In 1970 Henri Tajfel, in Britain, showed schoolboys paintings by two artists, Klee and Kandinsky. He told each boy privately that he was in the group who preferred one artist. In fact the groups were made at random. Each boy then shared out money between two other boys, known only by group. Most gave more to their own group. Many even chose to give their own group less, as long as the other group got less still.
+Rituals, languages and customs mark who 'we' are. That also marks who 'they' are. How little does it take to make an 'us'? In 1970 Henri Tajfel, in Britain, showed schoolboys paintings by two artists, Klee and Kandinsky. He told each boy privately that he was in the group who preferred one artist. In fact the groups were made at random. Each boy then shared out points between two other boys, known only by group. Most gave more to their own group. Many even chose to give their own group less, as long as the other group got less still.
 - e.g. Split a class into a red house and a blue house for sports day, and by afternoon children are cheering against friends in the other house.
 - e.g. Supporters of two cricket teams can feel strongly divided, though the teams were chosen by where a person happens to live.
 - **Henri Tajfel, who had survived the Second World War as a Jewish prisoner of war, and John Turner:** People get part of their sense of who they are from their groups. So they want their group to compare well with others, and this alone is enough to produce favouring, with no quarrel and no competition needed.
@@ -205,7 +205,7 @@ The camp boys were not bad boys. Their situation changed, and their behaviour ch
 - e.g. You probably explain your own mistake by the situation ('the floor was wet') and another person's mistake by their character ('he is clumsy').
 - e.g. Even so, people in the same situation choose differently. One in ten of the hurried students did stop.
 - **Lee Ross, a psychologist in the United States, who named the fundamental attribution error in 1977:** People everywhere see the actor and miss the stage. We give too much weight to character and too little to the situation when we explain what others do.
-- **Joan Miller, a psychologist, in a 1984 study of people in Mysuru and in Chicago:** She asked adults and children to explain things that people they knew had done. Adults in Chicago mostly named character. Adults in Mysuru mostly named the situation and the person's duties to others. Young children in both cities answered alike. So the 'error' is partly a habit learned from one's culture.
+- **Joan Miller, a psychologist, in a 1984 study of Indian and American adults and children:** She asked adults and children to explain things that people they knew had done. Older American adults and children named character more. Older Hindu adults and children in India named the situation and the person's duties to others more. At the age of eight the two groups were closer. So the 'error' is partly a habit learned from one's culture.
 ### People design rules so that shared things are not ruined, and villages often do it best · *defined*
 **Definition:** A commons is something many people share and anyone could overuse, such as a pasture, a forest, a fishing ground or a tank. Institutions are the agreed rules a group makes to manage such things.
 
@@ -251,7 +251,7 @@ After all these studies, what are people like underneath? Thinkers have argued t
   Against: In 2018 the French researcher Thibault Le Texier studied the recordings and notes. The guards had been coached to be harsh, and some later said they were acting. A similar study by Alex Haslam and Stephen Reicher in Britain in 2002 did not produce cruel guards.
 - **War is part of human nature and has always been with us.** (Richard Wrangham, a primatologist, in 'Demonic Males', 1996; *debated*)  
   For: Jane Goodall recorded one chimpanzee community at Gombe destroying a neighbouring one between 1974 and 1978. Some very old human skeletons show wounds from weapons.  
-  Against: Douglas Fry and Brian Ferguson, anthropologists, argue that clear signs of war are rare in remains older than about 10,000 years. Many small societies of hunters have fights but no wars. Bonobos do not raid at all.
+  Against: Douglas Fry and Brian Ferguson, anthropologists, argue that clear signs of war are rare in remains older than about 10,000 years. Many small societies of hunters have fights but no wars. Bonobos have not been seen to raid and kill neighbours.
 - **A person can keep up friendly relations with only about 150 others.** (Robin Dunbar, a British anthropologist, 1992; *minority*)  
   For: Across monkeys and apes, species with a larger outer brain live in larger groups. Extending the line to the human brain gives about 150, and many villages and army units are near that size.  
   Against: In 2021 Patrik Lindenfors and colleagues in Sweden redid the sums with newer data and methods. Their estimates ranged from very few to several hundred, so no single number could be supported.
@@ -334,7 +334,7 @@ Later, climbing the stairs, Thangam counted what she had carried up with her. Sh
 
 She stopped on the landing. She had played a whole game, argued, and made a new rule with children who shared no language with her. So what was it that they did share?
 
-**For the parent:** Thangam never learned her game from a rulebook. She copied it from older children, who copied it from others, and the same chain of copying had carried the game to a lane a thousand kilometres away with small changes at each step. Each child is sure their rule is the real one, and each child is a link who can also change it.
+**For the parent:** Thangam never learned her game from a rulebook. She copied it from older children, who copied it from others, and the same chain of copying had carried the game to a lane more than a thousand kilometres away with small changes at each step. Each child is sure their rule is the real one, and each child is a link who can also change it.
 
 - Ask: Was there ever one 'real' rule for the seven stones game? Who would have the right to decide?
 - Ask: The two girls made a new rule without sharing a language. What did they share that made this possible?
@@ -383,13 +383,13 @@ She stopped on the landing. She had played a whole game, argued, and made a new 
   - Ask: Why must each person be tested alone? (good: Someone who sees another person do it will copy them, and that would spoil the test.; Each person needs to meet the box fresh.)
   - Note: They can be neighbours, relatives, friends or people on a video call, of any age. On a video call, the other person needs their own box with a slip inside, set out by a grown-up at their end. Do not ask a child to name who is in their family.
 - **s3 (10 min)**  
-  *Parent does:* Test the shown group one by one. Say: Watch how I get the paper out. Tap the lid three times with the spoon, turn the box round once, then open it. Close the box and say: Now you get the paper out. Tick on the sheet whether the person tapped and whether they turned the box. Do not laugh or correct anyone.  
+  *Parent does:* Test the shown group one by one. Say: Watch how I get the paper out. Tap the lid three times with the spoon, turn the box round once, then open it. Close the box, leave the spoon beside it, and say: Now you get the paper out. Tick on the sheet whether the person tapped and whether they turned the box. Do not laugh or correct anyone.  
   *Parent says:* What did the person do first? Did they copy the taps?  
   *Child mode:* Show one person at a time. Tick what each person does.
   - Note: Be kind and say nothing about what the person did. Both copying and not copying are fine answers. A child may find that nobody copies. This is possible with only four people, and it is a result worth writing down.
   - Wait: Do the rest on day 2 if there is no time
 - **s4 (4 min)**  
-  *Parent does:* Now test the group who are shown nothing. Hand each person the closed box and say: Please get the paper out of this box. Tick whether they tapped or turned the box. Then tell every person, shown or not, what the test was about, and thank them.  
+  *Parent does:* Now test the group who are shown nothing. Hand each person the closed box, with the spoon lying beside it as before, and say: Please get the paper out of this box. Tick whether they tapped or turned the box. Then tell every person, shown or not, what the test was about, and thank them.  
   *Parent says:* What do you think they will do with the box?  
   *Child mode:* Give the box. Say: Please get the paper out. Tick what they do.
   - Note: Always tell every person afterwards what the test was about. Say that there was no right or wrong way.
@@ -404,7 +404,7 @@ She stopped on the landing. She had played a whole game, argued, and made a new 
   *Child mode:* Write what you think, what you saw and why.
   - Ask: If nobody copied, what could be the reason? (good: With few people, the result can be zero by chance.; A person might have seen that the steps did nothing.)
 - **s7 (3 min)**  
-  *Parent does:* Say what this test cannot tell you. Four people cannot show what all people do, and your people are not a fair sample of all humanity. Think of one more test to try, such as testing more people or people of other ages.  
+  *Parent does:* Say what this test cannot tell you. Four people cannot show what all people do, and your people are not a fair sample of all people. Think of one more test to try, such as testing more people or people of other ages.  
   *Parent says:* What would you change to test more? Who else would you ask?  
   *Child mode:* Think of one more test.
   - Note: Scientists have found over-imitation in many children and adults. They still discuss why. One idea is that people assume a step is there for a reason.
@@ -520,7 +520,7 @@ She stopped on the landing. She had played a whole game, argued, and made a new 
 ### ch1 · One tap, five households: design a fair rule (35 min)
 - **problem:** Five households share one tap for 30 minutes each morning. Each household fills one pot, which takes 5 minutes, and one household needs two pots. Design a rule so that everyone fills their pots, nobody feels the rule is unfair and no water is wasted. There is more than one good answer.
 - **your turn:** Design your own rule for something shared at home or school, such as the swing, the last seat or the cricket bat. Test it. Who made the rule? Does that change whether people follow it?
-- **constraints:** Everyone must fill their pots within the 30 minutes.; No rule may let one household always go first.; Use a timer, five cups as pots and five people to act it out. No real water is needed.; Test your rule twice and note any quarrel that starts.
+- **constraints:** Everyone must fill their pots within the 30 minutes.; No rule may let one household always go first.; Use a timer, five cups as pots and five people to act it out. No real water is needed. One minute on the timer stands for 5 minutes at the tap.; Test your rule twice and note any quarrel that starts.
 - **general:** First come, first served, with a timer so no one takes more than 5 minutes.; Draw slips from a bowl each morning to set the order.; A fixed order that moves along one place each day, so that everyone goes first in turn.
 - **creative:** Pass a token from one household to the next, and the token holder fills first.; The household that went last yesterday goes first today.; The households meet, agree on the rule and write it on a board by the tap.
 - **ch1s1 (8 min)**  
@@ -529,7 +529,7 @@ She stopped on the landing. She had played a whole game, argued, and made a new 
   *Child mode:* Write the problem. List what could go wrong.
   - Note: The tap is pretend. Do not use real water.
 - **ch1s2 (10 min)**  
-  *Parent does:* Try the usual rules. First come, first served. Turns decided by a draw of slips. A fixed order that rotates each day. Act out each rule with the timer and see if all fill their pots.  
+  *Parent does:* Try the usual rules. First come, first served. Turns decided by a draw of slips. A fixed order that rotates each day. Act out each rule with the timer, one minute for each household's 5, and see if all fill their pots.  
   *Parent says:* Which rule leaves no one out? Which rule feels fair?  
   *Child mode:* Act out each rule. Note who was left out.
   - Ask: Which rule gave all households a fair turn? (good: The rotating order, since each household goes first sometimes.; The draw, since nobody can plan to go first.)
@@ -552,9 +552,9 @@ She stopped on the landing. She had played a whole game, argued, and made a new 
 2. (truefalse) Only people cooperate with each other.  
    **Answer:** False. *Why:* False. Honeybees build one hive, wolves hunt as a pack, and cleaner fish and their clients help each other. People are not the only ones.
 3. (sort) Sort each into the reason it shows for helping.  
-   **Answer:** a bird feeds her sister's chicks → Helping a relative; you lend a pencil to someone who lent you one → Returning a favour; a girl carries bags at a fair where many people can see her → Earning a good name; a crow shares food with a crow who shared before → Returning a favour; an aunt takes care of a young niece → Helping a relative. *Why:* Biologists give three main reasons for helping: relatives share genes, helpers get help back, and a good name makes others trust you.
+   **Answer:** a bird feeds her sister's chicks → Helping a relative; you lend a pencil to someone who lent you one → Returning a favour; a girl carries bags at a fair where many people can see her → Earning a good name; a vampire bat feeds a roost-mate who fed her before → Returning a favour; an aunt takes care of a young niece → Helping a relative. *Why:* Biologists give three main reasons for helping: relatives share genes, helpers get help back, and a good name makes others trust you.
 4. (fill) Doing what you have seen another person do is called ____.  
-   **Answer:** ['imitation']. *Why:* Imitation is copying. It is the main way that people learn from one another.
+   **Answer:** ['imitation']. *Why:* Imitation is copying. It is one of the main ways that people learn from one another.
 5. (mcq) Why does a sense of fairness help people who help others?  
    Options: It makes everyone give more / It stops all helping / It protects them from being used  
    **Answer:** It protects them from being used. *Why:* A person who helps with no fairness check could be used again and again. A sense of fairness helps people say no to a very unequal share.
@@ -572,9 +572,9 @@ She stopped on the landing. She had played a whole game, argued, and made a new 
    **Answer:** Four figures joined by arrows, with a label such as 'a new rule added' between two of them.. *Why:* Copying carries a habit along, and small changes creep in as it passes from person to person.
 12. (count) A child teaches 3 others. Each of those 3 teaches 3 new children. How many know the game in all?  
    **Answer:** 13. *Why:* The first child is 1. The first round gives 3, so 4 in all. The second round gives 3 × 3 = 9 more. 1 + 3 + 9 = 13.
-13. (mcq) Which of these is learned from a group and not passed on through DNA?  
-   Options: How to make idli batter / The colour of your eyes / The shape of your nose  
-   **Answer:** How to make idli batter. *Why:* Culture is learned from other people. Eye colour and nose shape depend on instructions in DNA.
+13. (mcq) A baby born in Madurai grows up from the first week among people who speak Norwegian. Which language will she most likely speak first?  
+   Options: Norwegian, because she learns language from the people around her / Tamil, because the place of birth sets the language / Neither, because babies cannot learn language  
+   **Answer:** Norwegian, because she learns language from the people around her. *Why:* Language is culture. It is learned from the people around a child, and not passed on through DNA or fixed by the place of birth.
 14. (odd) Which is the odd one out: a recipe, a greeting, a game rule, a sneeze?  
    **Answer:** A sneeze. *Why:* A recipe, a greeting and a game rule are learned from other people, so they are culture. A sneeze is a reflex of the body.
 15. (fill) A group gets a result that no one in it could get alone. This is called ____.  
@@ -645,8 +645,8 @@ She stopped on the landing. She had played a whole game, argued, and made a new 
 13. (mcq) Why do some scientists doubt we can separate 'human nature' from culture?  
    Options: People have no nature / Every person grows up inside a culture / Culture is the same everywhere  
    **Answer:** Every person grows up inside a culture. *Why:* We cannot raise a person outside any culture to see what is left, so what is 'natural' and what is learned are tangled together.
-14. (odd) Which is not a social animal: honeybees, ants, wolves, a lone crow asleep?  
-   **Answer:** A lone crow asleep. *Why:* Honeybees, ants and wolves live together and depend on one another. A single crow asleep is one being alone, though crows are social animals in other ways.
+14. (odd) Which is not usually a social animal: honeybees, ants, wolves, a tiger?  
+   **Answer:** A tiger. *Why:* Honeybees, ants and wolves live together and depend on one another. Tigers mostly live alone, though they meet to mate and mothers raise their cubs.
 15. (truefalse) A fair rule in one village must be the same in every village.  
    **Answer:** False. *Why:* False. In tests, different societies make different offers and accept different shares, so ideas of fair shares can differ between places.
 
@@ -727,18 +727,18 @@ She stopped on the landing. She had played a whole game, argued, and made a new 
 
 ## Jokes
 - Why did Meena say no to an offer of one chit out of ten? *She did the sums: one tenth of the chits and nine tenths of the unfairness.*
-- Why did the honeybee win the map-reading prize? *She needed no phone, only a dance floor and the Sun.*
+- Why does a honeybee need no phone to give directions? *She has a dance floor and the Sun.*
 - Why did the child tap the box three times before opening it? *Because the grown-up did, and nobody wanted to be the first to find out what the taps were for.*
-- Why are rules at the village tap so long? *Because every pot has its own idea of who is first.*
-- What did the red house say to the blue house? *'We can agree on one thing: the cake is for both of us.'*
+- Why are the rules at the village tap so long? *Because every household has a good reason to be first.*
+- What did the children of the red house and the blue house agree on after the match? *'The cake is for both of us.'*
 - Why do two lanes play the same game with different rules? *Each lane is sure its rule is the real one, and nobody has ever checked with the stones.*
 - What is the quickest language to learn? *A smile. It needs no grammar and has no exam.*
-- Why did the vervet alarm call win a prize? *It came in three flavours: leopard, eagle and snake.*
+- Why is the vervet alarm system easy to learn? *It has only three calls: leopard, eagle and snake.*
 - Why did the kolam never get lost? *Because everyone who saw it drew it again tomorrow.*
 
 ## Connected maths
 - In the Extra Tap Test, 3 of the 4 shown people tapped the lid and 0 of the 2 asked people tapped. Write each as a fraction and a percentage of its group. How many more out of 100 would tap in the shown group, if the pattern held? **3 out of 4 is 75 percent. 0 out of 2 is 0 percent. If the pattern held, 75 more out of every 100 in the shown group.**. 3 ÷ 4 = 0.75, which is 75 out of 100. 0 ÷ 2 = 0. The difference is 75 − 0 = 75 out of 100. With so few people this is only a hint. (queues `math.fractions.decimals-and-percentages.L4`)
-- In the sharing game, a person has 10 points and offers 2. Nine of 10 players are asked about this offer, and 6 say no. What fraction of the players refused? What is the point total that the proposer lost by being refused? **6 out of 9 refused, which is two thirds. The proposer lost the 8 points that the proposer would have kept.**. 6 ÷ 9 = 2/3. The proposer offered 2 and kept 8. If the offer is refused, both get nothing, so the proposer loses the 8 points. (queues `math.fractions.ratio-and-proportion.L4`)
+- In the sharing game, a person has 10 points and offers 2. Nine players are asked about this offer, and 6 say no. What fraction of the players refused? What is the point total that the proposer lost by being refused? **6 out of 9 refused, which is two thirds. The proposer lost the 8 points that the proposer would have kept.**. 6 ÷ 9 = 2/3. The proposer offered 2 and kept 8. If the offer is refused, both get nothing, so the proposer loses the 8 points. (queues `math.fractions.ratio-and-proportion.L4`)
 - A tap runs for 30 minutes. Each pot takes 5 minutes to fill. One household needs 2 pots and 4 others need 1 pot each. How many minutes of tap time are needed, and how many are left over? **30 minutes are needed and none are left over.**. Pots needed: 2 + 4 = 6. Time: 6 × 5 = 30 minutes. 30 − 30 = 0 minutes left, so every minute is used and a quarrel could start with any delay. (queues `math.multiplication.multi-digit.L4`)
 
 ## Song
@@ -759,7 +759,7 @@ We Learned It From Each Other (sci.me-and-others.L4): Topic-level song
 - Name one non-human animal who cooperates. → A honeybee, a wolf, an ant or a cleaner fish. Many others do.
 - What is copying a step that does nothing called? → Over-imitation.
 - True or false: a ritual is any action done the same way with a shared meaning. → True. A kolam at the doorstep is an example.
-- Which is culture: a game rule or the colour of your eyes? → A game rule. Culture is learned from others, not passed on through DNA.
+- What is a language, in one line? → Shared sounds or signs, with rules, that a group has agreed on.
 - What is a sample in a study? → The set of people actually tested.
 - What does a sense of fairness protect a helper from? → Being used again and again.
 

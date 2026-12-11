@@ -71,7 +71,7 @@ How can you tell if a contest is zero-sum? Add up. The two friends began with 10
 
 Now try the adding test on a swap. Anjali has two erasers and no sharpener. Ravi has two sharpeners and no eraser. They swap one for one. Count the objects: still two erasers and two sharpeners. But now each child can both rub out and sharpen. Both are better off, and nobody is worse off. This is called a win-win. It works because the two children valued the same things differently. Anjali's second eraser was nearly useless to her and very useful to Ravi. A swap moves each thing to where it matters more. So the total that grew was the usefulness, and the number of objects stayed the same.
 - e.g. A buyer pays ₹40 for a coconut she would have paid ₹60 for. The seller would have accepted ₹25. Both walk away pleased.
-- e.g. For about 2,000 years, pepper from the Malabar coast of Kerala was traded by sea for gold and silver coins from Rome. Each side sent what it had plenty of.
+- e.g. About 2,000 years ago, pepper from the Malabar coast of Kerala was traded by sea for gold and silver coins from Rome. Each side sent what it had plenty of.
 - **Adam Smith, in The Wealth of Nations, 1776, and David Ricardo in 1817:** Trade is not a fight over a fixed heap. When each side makes what it makes best and swaps, both end with more than they could have made alone.
 - **Pliny the Elder, a Roman writer of the 1st century CE:** Pliny complained that India drained Rome of gold every year in exchange for pepper and other luxuries. He saw the trade as Rome's loss, though Romans kept choosing to buy.
 ### Working together can make something that nobody could make alone · *defined*
@@ -84,7 +84,7 @@ A swap moves things around. Working together can go further and make something n
 ### Some games are lose-lose: the total shrinks and everyone ends with less · *defined*
 **Definition:** A negative-sum game is one where the players' gains and losses add up to less than zero, so that the players together end with less than they began with.
 
-If a total can grow, a total can also shrink. Two children pull at one toy until it snaps. Each wanted the whole toy, and now each has a broken half. Add up: before, there was one working toy. After, there is none. This is a lose-lose, or negative-sum, game. On a jammed road, every driver edges forward to block the others, and the whole crossing locks. Each driver tried to gain a few seconds, and all of them lost twenty minutes. Wars are the largest lose-lose games. Even the side that is said to win has lost lives, homes and years.
+If a total can grow, a total can also shrink. Two children pull at one toy until it snaps. Each wanted the whole toy, and now each has a broken half. Add up: before, there was one working toy. After, there is none. This is a lose-lose, or negative-sum, game. On a jammed road, every driver edges forward to block the others, and the whole crossing locks. Each driver tried to gain a few seconds, and all of them lost twenty minutes. Wars are often the largest lose-lose games. Even the side that is said to win has lost lives, homes and years.
 - e.g. Two shops opposite each other keep cutting prices below their costs to take each other's customers. Both may have to close.
 - e.g. Two children each tell tales about the other to the teacher, and both lose their break.
 ### The same event can be zero-sum in one count and win-win in another · *defined*
@@ -116,15 +116,15 @@ The dilemma above was played once. Life is rarely like that. You meet the same n
 ### Other animals also share with partners who share back · *defined*
 **Definition:** Reciprocity is helping another who has helped you, or who is likely to help you later. It has been measured in several non-human animals.
 
-Tit for Tat was a computer program. Do living beings behave this way? Vampire bats in Central America drink the blood of large animals at night. A bat who fails to feed for about three nights in a row will starve. In 1984 Gerald Wilkinson reported that a bat who has fed well will bring up some blood for a hungry roost-mate. Bats share most with those who shared with them before. The meal costs the giver a little and saves the receiver's life, so over many nights both gain. On coral reefs, including those of Lakshadweep, small fish called cleaner wrasses eat the parasites off bigger fish. The big fish gets cleaned, and the cleaner gets fed.
+Tit for Tat was a computer program. Do living beings behave this way? Vampire bats in Central and South America drink the blood of large animals at night. A bat who fails to feed for about three nights in a row will starve. In 1984 Gerald Wilkinson reported that a bat who has fed well will bring up some blood for a hungry roost-mate. Bats share most with those who shared with them before. The meal costs the giver a little and saves the receiver's life, so over many nights both gain. On coral reefs, including those of Lakshadweep, small fish called cleaner wrasses eat the parasites off bigger fish. The big fish gets cleaned, and the cleaner gets fed.
 - e.g. A big fish who is bitten by a cleaner wrasse swims away and may not return. Redouan Bshary found that cleaners bite less when other waiting fish are watching.
-- e.g. Two crows may take turns, one keeping watch while the other feeds.
+- e.g. Jungle babblers, the 'seven sisters' of Indian gardens, often take turns: one sits high and keeps watch while the others feed.
 - **Gerald Wilkinson and Gerald Carter, who study vampire bats:** Bats keep track of who has helped them and build these ties slowly, starting with small favours such as grooming before they share food.
 - **Biologists who are cautious about the word reciprocity:** Much sharing in animals goes to relatives, who carry the same genes. Helping a relative needs no keeping of accounts, so some sharing that looks like give-and-take may have another explanation.
 ### Mutualism: two different kinds of living beings who both gain from living together · *defined*
 **Definition:** A mutualism is a lasting partnership between two different species in which each gets something from the other.
 
-Bats share with other bats. Some of the oldest win-wins are between completely different kinds of beings. Biologists call such a partnership a mutualism. Most land plants have fungi living on and in their roots. The fungus's fine threads reach far into the soil and bring back water and minerals. The plant makes sugar in the leaves and passes some down to the fungus. Dal plants such as tur and moong house bacteria called rhizobia in small lumps on their roots. The bacteria take nitrogen from the air and turn it into a form the plant can use. The plant feeds them sugar. Each fig tree, including the banyan and the peepal, depends on their own kind of tiny wasp for pollination. The wasps' young can grow nowhere but inside that fig.
+Bats share with other bats. Some of the oldest win-wins are between completely different kinds of beings. Biologists call such a partnership a mutualism. Most land plants have fungi living on and in their roots. The fungus's fine threads reach far into the soil and bring back water and minerals. The plant makes sugar in the leaves and passes some down to the fungus. Dal plants such as tur and moong house bacteria called rhizobia in small lumps on their roots. The bacteria take nitrogen from the air and turn it into a form the plant can use. The plant feeds them sugar. Most fig trees, including the banyan and the peepal, depend on their own kind of tiny wasp for pollination. The wasps' young can grow nowhere but inside that fig.
 - e.g. About eight in ten kinds of land plant have root fungi as partners.
 - e.g. Farmers across India grow dal in rotation with other crops. The rhizobia leave the soil richer in nitrogen for the next crop.
 - e.g. Bacteria in your gut break down parts of food you cannot, and make some vitamins. You give them a home and a steady supply of food.
@@ -140,7 +140,7 @@ A mutualism sounds peaceful. Looked at closely, many are closer to hard bargaini
 ### Lynn Margulis showed that your own cells began as a partnership · *defined*
 **Definition:** The cells of animals, plants and fungi contain small parts, called mitochondria, that are descended from free-living bacteria who came to live inside a larger cell about two billion years ago.
 
-The deepest partnership of all is inside you. Almost every cell in your body holds hundreds of tiny bean-shaped parts called mitochondria. They release the energy from your food. In 1967 the American biologist Lynn Margulis argued that mitochondria were once free bacteria. Long ago, a larger cell took such bacteria in, and neither destroyed the other. The bacteria got shelter and food. The host got far more energy. Over time neither could live alone. About fifteen journals turned her paper down before one printed it, and many biologists dismissed the idea. Later, mitochondria were found to carry their own small loop of DNA, much like that of bacteria. Margulis was right. The green parts of plant cells joined in the same way.
+The deepest partnership of all is inside you. Almost every cell in your body holds hundreds of tiny bean-shaped parts called mitochondria. They release the energy from your food. In 1967 the American biologist Lynn Margulis argued that mitochondria were once free bacteria. Long ago, a larger cell took such bacteria in, and neither destroyed the other. The bacteria got shelter and food. The host got far more energy. Over time neither could live alone. More than a dozen journals turned her paper down before one printed it, and many biologists dismissed the idea. Later, mitochondria were found to carry their own small loop of DNA, much like that of bacteria. Margulis was right about mitochondria. The green parts of plant cells joined in the same way.
 - e.g. Mitochondria divide by themselves inside your cells, as bacteria do.
 - e.g. The chloroplasts that make a leaf green are descended from bacteria who could use sunlight.
 ### Hunter and hunted: zero-sum for the two of them, something else for the forest · *defined*
@@ -154,7 +154,7 @@ Not all of nature is partnership. A tigress chases a chital deer. If she catches
 
 The rise and fall of tigers and deer looks like a balance. For thousands of years people believed nature keeps one. The Rig Veda speaks of rta, the order that the world keeps. The Greek writer Herodotus, in the 5th century BCE, noted that hunted animals have many young and hunters few. But in 1930 the English ecologist Charles Elton wrote that the balance of nature does not exist and perhaps never has. Counts of real animals swing widely, crash and sometimes never recover. Forests burn, rivers shift, and species arrive and vanish. Ecologists today speak of change without a fixed resting point. What nature has is feedback, which often pulls numbers back from extremes. That is a different thing from a guaranteed balance.
 - e.g. Bamboo in the hills of Mizoram flowers all together about every 48 years. Rats feed on the seeds and multiply hugely, and then the food runs out. People there call the famine that follows mautam.
-- e.g. Locust numbers can stay low for years and then rise more than a thousand times in a few months.
+- e.g. Locust numbers can stay low for years and then rise very many times over in a few months.
 - **Charles Elton in 1930, and Daniel Botkin in Discordant Harmonies, 1990:** Nature has no steady state to return to. Change is the normal condition, and plans to protect nature must expect it.
 - **James Lovelock and Lynn Margulis, with the Gaia idea, in the 1970s:** Life as a whole has kept the Earth's air and temperature fit for life for billions of years, through feedback between living beings and their surroundings. Critics such as Ford Doolittle and Richard Dawkins answer that nothing selects a whole planet to behave this way.
 - **Many forest-dwelling and farming communities, in India and elsewhere:** Take only what grows back, and the forest goes on giving. This is a rule for people's own conduct, learnt from long watching, and it does not claim that nature balances by itself.
@@ -164,14 +164,14 @@ The rise and fall of tigers and deer looks like a balance. For thousands of year
 Animal numbers do not balance. But some accounts in nature balance exactly, every time. The best known is energy. Energy is a number that physicists calculate for moving things, hot things, food, sunlight and fuel. When a ball falls, energy of height becomes energy of motion, then heat and sound as it lands. Add up before and after, and the total has not changed. Nobody has ever found energy made from nothing or lost to nothing. In 1918 the German mathematician Emmy Noether proved why. The total stays fixed because the laws of physics are the same today as yesterday. What energy is, science cannot say. The physicist Richard Feynman wrote that we have no knowledge of what energy is. We only know how to count it.
 - e.g. The energy in your breakfast becomes your movement and your body heat, to the last unit.
 - e.g. Electric charge is also conserved. Rub a balloon on your hair: the balloon gains exactly the charge your hair loses.
-- **Émilie du Châtelet, a French physicist, in 1740:** She argued from experiments with balls dropped into soft clay that a moving thing carries a quantity that grows with the square of its speed and is never lost. This was a step towards the idea of energy.
+- **Émilie du Châtelet, a French physicist, in 1740:** She argued from experiments with balls dropped into soft clay, done by Willem 's Gravesande, which she used, that a moving thing carries a quantity that grows with the square of its speed and is never lost. This was a step towards the idea of energy.
 - **Richard Feynman, in his Lectures on Physics, volume 1, chapter 4:** Energy is not a stuff we can point to. It is a number that comes out the same before and after any change, and nobody knows why nature works by such a number.
 ### How win-win is possible when energy is a fixed total · *defined*
 **Definition:** Living partnerships do not create energy. They gain by passing energy and materials to where they are of more use, on a planet that receives a steady flow of energy from the Sun.
 
 If the energy account is zero-sum, how can anyone have a win-win? There are two reasons. First, the Earth is not a closed box. Sunlight pours in every second and heat flows out to space. Plants catch a small part of that flow, and all the Earth's food begins there. Second, a win is not measured in energy alone. When a tree passes sugar to a fungus and receives minerals, no energy is created. The sugar was worth little to a tree with plenty and a great deal to the fungus, like Anjali's second eraser. Win-win lives in the arranging and exchanging. The strict accounts of physics are obeyed the whole time, and some energy turns to waste heat at every step.
 - e.g. A solar cooker box set out by a grown-up creates no energy. It collects sunlight that would have heated the terrace floor.
-- e.g. Two families who share one auto to school burn less fuel than two autos would. The saving is real, and no law of physics is bent.
+- e.g. Two groups of schoolchildren who share one auto burn less fuel than two autos would. The saving is real, and no law of physics is bent.
 ### Could the whole universe add up to zero? An idea some physicists take seriously · *idea*
 **Definition:** The zero-energy universe is a proposal that the positive energy of all matter and light is exactly cancelled by the negative energy of gravity.
 
@@ -192,22 +192,22 @@ People have long argued about which kind of game the world mostly is. In 1888 th
 ### Zero-sum thinking: people often see a fixed pie where there is none · *defined*
 **Definition:** Zero-sum thinking is the habit of assuming that one person's gain must be another's loss, even when the total can grow.
 
-Huxley's picture of a fight is a natural one for human minds. Psychologists find that people often assume a pie is fixed without checking. In 2010 Daniel Meegan in Canada showed students some marks given to others. Seeing many high marks already given, they expected fewer high marks to come, though no limit had been set. He called this zero-sum bias. It appears in many places. Children think a friend's new friend means less friendship for them. Grown-ups think a job for a newcomer must mean a job lost by someone else. Sometimes the pie really is fixed. Often it is not. Knowledge is the clearest case: when you teach a friend to fold a paper boat, you both can fold one.
+Huxley's picture of a fight is a natural one for human minds. Psychologists find that people often assume a pie is fixed without checking. In 2010 Daniel Meegan reported experiments in which people, shown that many of something had already been given out, expected fewer to be left, though no limit had been set. He called this zero-sum bias. It appears in many places. Children think a friend's new friend means less friendship for them. Grown-ups think a job for a newcomer must mean a job lost by someone else. Sometimes the pie really is fixed. Often it is not. Knowledge is the clearest case: when you teach a friend to fold a paper boat, you both can fold one.
 - e.g. A candle can light a hundred other lamps and burn no shorter for it.
 - e.g. The economist Paul Romer received the Nobel Prize in 2018 for showing how ideas, which are not used up by sharing, keep economies growing.
 ### People can redesign a game so that more players win · *defined*
 **Definition:** Mechanism design is the engineering of rules so that people acting for themselves produce a result that is good for all.
 
-If a game's total depends on its rules, the rules can be rebuilt. A person whose kidneys have failed needs a kidney from a donor whose blood matches. A wife may wish to give a kidney to her husband and not match. Another couple may be stuck the same way. The economist Alvin Roth and his colleagues designed a swap: each donor gives to the other couple's patient. Both patients live. Chains of such swaps now join many families at once, and Indian hospitals do them too. Roth shared the Nobel Prize in 2012. Cooperatives rebuild games as well. In Kerala the Kudumbashree network, begun in 1998, joins lakhs of women in small neighbourhood groups that save, lend and run businesses together.
+If a game's total depends on its rules, the rules can be rebuilt. A person whose kidneys have failed needs a kidney from a donor whose blood matches. A person may wish to give a kidney to a relative or friend and not match. Another pair may be stuck the same way. The economist Alvin Roth and his colleagues designed a swap: each donor gives to the other pair's patient. Both patients can get a kidney. Chains of such swaps now join many families at once, and Indian hospitals do them too. Roth shared the Nobel Prize in 2012. Cooperatives rebuild games as well. In Kerala the Kudumbashree network, begun in 1998, joins lakhs of women in small neighbourhood groups that save, lend and run businesses together.
 - e.g. Milk farmers in Anand, Gujarat, formed a cooperative in 1946 so that they could sell together. It grew into Amul.
 - e.g. A roundabout turns a crossing where drivers block each other into one where each driver's turn helps the traffic flow.
 
 ## Mostly agreed
-- Three-year-old children share a prize equally after working together for it, far more often than when the prize simply falls to them. *How we know:* In 2011 Katharina Hamann, Felix Warneken and Michael Tomasello's team in Germany had pairs of children pull a board together to reach marbles. When one child ended with more, that child usually handed marbles over to make the shares equal. Without the joint work, they did so much less often.
+- Three-year-old children share a prize equally after working together for it, far more often than when the prize simply falls to them. *How we know:* In 2011 Katharina Hamann, Felix Warneken and Michael Tomasello's team in Germany had pairs of children pull a board together to reach marbles. When one child ended with more, that child often handed marbles over to make the shares equal. Without the joint work, they did so much less often.
 - Corals are a partnership between a small animal and tiny algae living inside the animal's body, and the partnership breaks when the sea gets too hot. *How we know:* The algae make sugar from sunlight and pass most of it to the coral animal, who gives them shelter and the gases they need. When the water stays about 1 degree Celsius above the usual summer peak for some weeks, corals push the algae out and turn white. This bleaching has been recorded on Lakshadweep's reefs in 1998, 2010 and 2016.
 
 ## How we found out
-**Pliny the Elder, Adam Smith, David Ricardo, Peter Kropotkin, John von Neumann, Merrill Flood, Melvin Dresher, Lynn Margulis, Robert Axelrod, 1st century CE to the 1980s.** For centuries, rulers and merchants in Europe held that the world's wealth was a fixed heap of gold and silver. A country could grow rich only by making others poorer. This view, later called mercantilism, fitted what people saw: a coin in one purse is not in another. As early as the 1st century CE the Roman writer Pliny had grumbled that India was draining Rome's gold in return for pepper. In 1776 Adam Smith argued that wealth is what people make and exchange, so both sides of a trade can gain. In 1817 David Ricardo showed with a worked example that even a country worse at making everything gains by trading. In biology, Peter Kropotkin argued in 1902 that mutual help is as real as struggle, and in 1967 Lynn Margulis showed cooperation inside the cell itself. In 1928 John von Neumann gave zero-sum games their mathematics. In 1950 Merrill Flood and Melvin Dresher found the prisoner's dilemma, and in the 1980s Robert Axelrod's contests showed how cooperation can last.  
+**Pliny the Elder, Adam Smith, David Ricardo, Peter Kropotkin, John von Neumann, Merrill Flood, Melvin Dresher, Lynn Margulis, Robert Axelrod, 1st century CE to the 1980s.** For centuries, rulers and merchants in Europe held that the world's wealth was a fixed heap of gold and silver. A country could grow rich only by making others poorer. This view, later called mercantilism, fitted what people saw: a coin in one purse is not in another. As early as the 1st century CE the Roman writer Pliny had grumbled that India was draining Rome's gold in return for pepper and other luxuries. In 1776 Adam Smith argued that wealth is what people make and exchange, so both sides of a trade can gain. In 1817 David Ricardo showed with a worked example that even a country worse at making everything gains by trading. In biology, Peter Kropotkin argued in 1902 that mutual help is as real as struggle, and in 1967 Lynn Margulis showed cooperation inside the cell itself. In 1928 John von Neumann gave zero-sum games their mathematics. In 1950 Merrill Flood and Melvin Dresher found the prisoner's dilemma, and in the 1980s Robert Axelrod's contests showed how cooperation can last.  
 *What people believed before:* The world's wealth is a fixed heap, so one side can gain only what another side loses.
 
 ## Challenging perspectives
@@ -232,7 +232,7 @@ You have added up totals in two games and looked for fixed pies and growing pies
 - *what is life:* Living beings compete, and they also trade, shelter each other and merge. The largest steps in life's history, such as the first cells like ours, were mergers. Life grew by finding games in which the total could rise.
 - *what is this world:* The world keeps some accounts exactly, such as energy. Inside those fixed accounts, it leaves the totals that matter to living beings open. Whether a meeting ends as a loss, a draw or a gain for all is partly decided by those who meet.
 
-The adding test is small, and it reaches a long way. It shows that an opponent is someone a rule has placed against you. Change the rule or widen the count, and the same person is a partner. Your own body proves that this has happened before: bacteria who might have been eaten or might have killed their host became the power supply of every cell. If two can become one in a cell, the line between self and other is less fixed than it looks. Consciousness is the one ground from which all the players arise, and from there, what looks like many players is one whole meeting itself. Many scientists do not take that last step, and one such view is given below.
+The adding test is small, and it reaches a long way. It shows that an opponent is someone a rule has placed against you. Change the rule or widen the count, and the same person is a partner. Your own body proves that this has happened before: bacteria who might have been eaten or might have killed their host became the power supply of nearly every animal, plant and fungus cell. If two can become one in a cell, the line between self and other is less fixed than it looks. Consciousness is the one ground from which all the players arise, and from there, what looks like many players is one whole meeting itself. Many scientists do not take that last step, and one such view is given below.
 
 - **Brihadaranyaka Upanishad 5.1.1, also recited at the opening of the Isha Upanishad:** That is full. This is full. From fullness, fullness comes. When fullness is taken from fullness, fullness is what remains. (The verse speaks of the ground of everything, and not of chana. The lesson gives a small everyday likeness: a song or a skill given away is still wholly kept. That is a likeness and not a proof.)
 - **Tirukkural, couplet 215, in chapter 22, Oppuravu:** The wealth of a wise person who loves the world is like the village tank filled with water. (A tank filled for one is filled for all who draw from it. Valluvar picks an example where one person's holding is everyone's gain, which is the opposite of a fixed pie.)
@@ -263,7 +263,7 @@ Every Sunday in May, Kaveri helped Nagamma at the mango stall. Kaveri was nine. 
 
 This Sunday, Kaveri had a new word from school, and she was using it on everything. The word was zero-sum.
 
-Farooq uncle came at ten, as always. He picked up a mango, sniffed the stalk end and put it down as if it had insulted him. 'How much?'
+Farooq uncle came at ten, as always. He picked up a mango, sniffed the stalk end and put it down with a sigh. 'How much?'
 
 'One twenty a kilo,' said Nagamma.
 
@@ -307,7 +307,7 @@ Kaveri ate down to the stone and held it up, stringy and yellow. 'What does the 
 
 'Behind our house.'
 
-'Two kilometres from the mother tree. A stone that falls under her own branches has no light and no room. For lakhs of years bats, monkeys and elephants have eaten mangoes and dropped the stones somewhere else. Nobody planned it. The trees with the sweetest fruit had their stones carried furthest, and left the most young.'
+'Two kilometres from the mother tree. A stone that falls under her own branches has no light and no room. For lakhs of years bats, monkeys and elephants have eaten mangoes and dropped the stones somewhere else. Nobody planned it. Trees whose fruit animals liked to eat had their stones carried furthest, and probably left the most young.'
 
 'So the sweet part is the tree's bus fare,' said Kaveri.
 
@@ -327,7 +327,7 @@ Kaveri looked at the stone in her hand. The price had been a fight. The sale had
 
 ## Games
 ### g1 · The Swap Market: a card game with 12 cards where both players can win (20 min)
-- **rules:** Cut out the 12 cards. Each player takes one role card. The sweet-lover takes the five cards marked sweet-lover on the back. The tangy-lover takes the other five.; Each fruit card shows two scores. You score each of your cards with the number for your role. The sweet-lover reads the first number, and the tangy-lover reads the second.; Add up each player's score and then both scores added. Write them in the before row.; Take turns to offer a swap: one of your cards for one of theirs. A swap happens only if both players agree and neither player's own score goes down.; Keep swapping until nobody can offer a swap that both agree to.; Add up each player's score again, and both scores added. Write them in the after row.; The shared goal is to make both scores added as big as possible. Compare the two totals. The number of fruit cards has not changed, but the total has.; Swap the roles and play again to see that the same cards give the same result for the other player.
+- **rules:** Cut out the 12 cards. Each player takes one role card. The sweet-lover takes the five cards marked sweet-lover on the back. The tangy-lover takes the other five.; Each fruit card shows two scores. You score each of your cards with the number for your role. The sweet-lover reads the first number, and the tangy-lover reads the second.; Add up each player's score and then both scores added. Write them in the before row.; Take turns to offer a swap: one of your cards for one of theirs. A swap happens only if both players agree, neither player's own score goes down, and at least one score goes up.; Keep swapping until nobody can offer a swap that both agree to.; Add up each player's score again, and both scores added. Write them in the after row.; The shared goal is to make both scores added as big as possible. Compare the two totals. The number of fruit cards has not changed, but the total has.; Swap the roles and play again to see that the same cards give the same result for the other player.
 - **Printable cards: 12 cards: 10 fruit cards and 2 role cards (front and back):** Mango. Sweet-lover scores 4. Tangy-lover scores 1. (back: Starts in the sweet-lover's hand.); Banana. Sweet-lover scores 3. Tangy-lover scores 1. (back: Starts in the tangy-lover's hand.); Sapota. Sweet-lover scores 4. Tangy-lover scores 2. (back: Starts in the tangy-lover's hand.); Jackfruit. Sweet-lover scores 3. Tangy-lover scores 1. (back: Starts in the tangy-lover's hand.); Custard apple. Sweet-lover scores 4. Tangy-lover scores 1. (back: Starts in the tangy-lover's hand.); Lemon. Sweet-lover scores 1. Tangy-lover scores 4. (back: Starts in the sweet-lover's hand.); Tamarind. Sweet-lover scores 1. Tangy-lover scores 4. (back: Starts in the sweet-lover's hand.); Raw mango. Sweet-lover scores 2. Tangy-lover scores 4. (back: Starts in the sweet-lover's hand.); Amla. Sweet-lover scores 1. Tangy-lover scores 3. (back: Starts in the sweet-lover's hand.); Pineapple. Sweet-lover scores 2. Tangy-lover scores 3. (back: Starts in the tangy-lover's hand.); Role card: the sweet-lover. You score each fruit by the first number. (back: Your start hand is the five cards marked sweet-lover on the back: mango, lemon, tamarind, raw mango and amla.); Role card: the tangy-lover. You score each fruit by the second number. (back: Your start hand is the five cards marked tangy-lover on the back: banana, sapota, jackfruit, custard apple and pineapple.)
 - **Printable score sheet: Score sheet, to copy by hand: a row for before the swaps, a row for after the swaps, and columns for the sweet-lover's score, the tangy-lover's score and both added:** Before the swaps. Sweet-lover score, tangy-lover score, both added.; After the swaps. Sweet-lover score, tangy-lover score, both added.; Round 2, with the roles swapped. Before and after.
 - **g1s1 (5 min)**  
@@ -336,7 +336,7 @@ Kaveri looked at the stone in her hand. The price had been a fight. The sale had
   *Child mode:* Cut out the cards. Add up each score. Write the before row.
   - Note: A grown-up cuts for a child under 8. The before total is 17, from 9 for the sweet-lover and 8 for the tangy-lover.
 - **g1s2 (10 min)**  
-  *Parent does:* Take turns to offer a swap, one card for one card. A swap happens only if both agree and neither score goes down. Keep going until nobody can make a new offer.  
+  *Parent does:* Take turns to offer a swap, one card for one card. A swap happens only if both agree, neither score goes down and at least one goes up. Keep going until nobody can make a new offer.  
   *Parent says:* Offer a swap. It works only if neither of you loses points.  
   *Child mode:* Offer a swap. Both must agree.
   - Ask: Why does a swap help both of you? (good: Each card is worth more to the player who receives it than to the player who gave it up.)
@@ -353,14 +353,14 @@ Kaveri looked at the stone in her hand. The price had been a fight. The sale had
 - **question:** In each game, does the total of both players' piles stay the same, grow or shrink as the rounds go on?
 - **predict:** Before you play, guess. In Odd or Even, will both piles added stay the same, grow or shrink? And in Share or Keep? Say why you think so.
 - **fair test:** The same two players, the same chana and the same ten rounds are used in both games. Only the rules change. Hands are shown on the count of three, so that nobody can copy. A banker who is not playing holds the bank and writes the sheet. The rounds are counted by the banker, and the players are not told which round is the last, so that players do not change what they choose near the end.
-- **safety:** Chana and beans are a choking risk for children under 5. Keep them off the floor and away from little ones, and never put them in your mouth. Count them back into the tin when you are done. Do not use groundnuts if anyone in the family has an allergy.
+- **safety:** Chana and beans are a choking risk for children under 5. Keep them off the floor and away from little ones, and never put them in your mouth. Count them back into the tin when you are done. Do not use groundnuts if anyone at home has an allergy.
 - **record:** Fill in the two tables. Keep the column headed Both piles added, because the lesson uses it again. Then write three sentences: what I think, what I saw, why.
 - **results table:** Round | Player A pile | Player B pile | Both piles added
 - **s1 (5 min)**  
   *Parent does:* Choose a banker who is not playing. Count out 20 chana for Game A, 10 for each player. Put 60 chana in a katori as the bank for Game B. The banker draws two score sheets with four columns each: Round, Player A pile, Player B pile, and Both piles added.  
   *Parent says:* Set up the mat. Count 10 chana for each player. Put 60 in the bank.  
   *Child mode:* Count 10 chana for each player. Put 60 in the bank. Set up the sheets.
-  - Note: Chana are a choking risk under 5. If you have only two people, the child is the banker and the grown-up plays against another family member or friend, even by phone. If you cannot, the grown-up writes the sheet and stops after round 10 without saying so.
+  - Note: Chana are a choking risk under 5. With only two people, both play. One of you writes the sheet and keeps count, and stops after round 10 without saying so beforehand.
 - **s2 (3 min)**  
   *Parent does:* Ask the question. In each game, will both piles added stay the same, grow or shrink? Write the guesses and the reasons. Do not correct a guess.  
   *Parent says:* Will both piles added stay the same, grow or shrink? Why?  
@@ -399,7 +399,7 @@ Kaveri looked at the stone in her hand. The price had been a fight. The sale had
 ### a1 · Add it up: sorting ten situations (15 min)
 - **record:** Glue or write each strip in its column, and write the before total and the after total beside it.
 - **a1s1 (5 min)**  
-  *Parent does:* Write each of these on its own strip. One: two children share one dosa, and one gets a bigger half. Two: two shopkeepers cut prices until neither makes a profit. Three: a child swaps a spare eraser for a spare sharpener. Four: two teams play kabaddi, and one gets more points. Five: two children carry a bench together. Six: two drivers both edge forward and block a crossing. Seven: a child teaches a friend a song. Eight: two friends pull at a toy until it tears. Nine: two classes share a hall, and one gets more minutes. Ten: two farmers share a tank, and each uses a little less so both crops live.  
+  *Parent does:* Write each of these on its own strip. One: two children share one dosa, and one gets a bigger half. Two: two shopkeepers cut prices until neither makes a profit. Three: a child swaps a spare eraser for a spare sharpener. Four: two teams play a kabaddi match, and one team wins and the other loses. Five: two children carry a bench together. Six: two drivers both edge forward and block a crossing. Seven: a child teaches a friend a song. Eight: two friends pull at a toy until it tears. Nine: two classes share a hall, and one gets more minutes. Ten: two farmers share a tank, and each uses a little less so both crops live.  
   *Parent says:* Write the ten situations on ten strips.  
   *Child mode:* Write the ten situations on ten strips.
   - Note: Answers: 1, 4 and 9 are zero-sum in that count. 3, 5, 7 and 10 are win-win. 2, 6 and 8 are lose-lose. Number 4 is also win-win if you count fitness and fun, which is the next step.
@@ -432,7 +432,7 @@ Kaveri looked at the stone in her hand. The price had been a fight. The sale had
 ### a3 · Change a rule so more players win (15 min)
 - **record:** Draw two small tables: before the rule change and after, with each person's result and the total.
 - **a3s1 (5 min)**  
-  *Parent does:* Pick a game or a situation where one person wins and others wait. For example, one swing for four children, or one remote for a family. Write how long or how much each person gets. Write the total.  
+  *Parent does:* Pick a game or a situation where one person wins and others wait. For example, one swing for four children, or one remote for everyone at home. Write how long or how much each person gets. Write the total.  
   *Parent says:* Pick a situation where one wins and the others wait. Write each person's share and the total.  
   *Child mode:* Pick a situation. Write each person's share.
 - **a3s2 (6 min)**  
@@ -562,7 +562,7 @@ Kaveri looked at the stone in her hand. The price had been a fight. The sale had
    **Answer:** For example: If she gets the place, I lose mine. The test question: Is the number of places fixed, or could the school add more?. *Why:* Checking if the total is fixed turns a belief into a question.
 12. (draw) Draw a before and after chart for two children swapping a pencil and an eraser. Give each child a usefulness score from 1 to 5.  
    **Answer:** Two rows, before and after, with scores such as 1 and 4 before, and 4 and 4 after for each child, and a total column that rises.. *Why:* The number of things stays the same, and the total usefulness grows.
-13. (mcq) Two players meet only once and cannot punish each other. What is a likely result in Share or Keep?  
+13. (mcq) Two players who care only about their own chana meet once and cannot punish each other. What does the arithmetic of Share or Keep favour?  
    Options: Both always share / One player wins for ever / Both keep, and both do worse than if both shared  
    **Answer:** Both keep, and both do worse than if both shared. *Why:* Without a tomorrow to protect, each player gains more by keeping. This is the prisoner's dilemma.
 14. (odd) Which is the odd one out, and why? Dividing a dosa, splitting bus seats, sharing a song, dividing 20 minutes.  
@@ -661,7 +661,7 @@ Kaveri looked at the stone in her hand. The price had been a fight. The sale had
 - Seed-swapping groups let farmers trade local seeds, so each gains seeds that they did not have. The seeds themselves are not used up.
 - Engineers design rules for sharing a limited thing, such as the water in a tank or seats in a class, so that no one loses more than needed.
 - Scientists studying coral reefs, such as those off Lakshadweep, look at a partnership between a coral and tiny algae. When the sea gets too warm, the partnership can break.
-- Game theory is used to plan how to share a river or a power grid between neighbouring states, so that each state sees a gain in joining the plan.
+- Game theory is used to study how to share a river or a power grid between neighbouring states, so that each state sees a gain in joining the plan.
 
 ## Spotted around us
 - At a shop, look at a price board. Notice that a lower price for you means less money for the shopkeeper in that sale, but a sale that happens helps them both.
@@ -690,13 +690,13 @@ Kaveri looked at the stone in her hand. The price had been a fight. The sale had
 ## Jokes
 - Why did the baker stop fighting over the last slice? *She baked a bigger pie.*
 - What do you call two shopkeepers who both lower the price until nobody earns anything? *Very good friends of the customer.*
-- Why did the fungus buy the tree a gift? *It was a root-ine partnership.*
-- What did the lichen say to the alga on their anniversary? *You complete my rock.*
+- Why do mycorrhizal fungi make good business partners? *Their deals are all in the roots.*
+- What is a lichen, in one line? *A fungus and an alga sharing one rock and one body.*
 - Why was the kabaddi coach calm when her team lost? *She said, in points we lost, but in fun and fitness, both teams won.*
 - Why did the chana pile never get bigger in Odd or Even? *Because every chana gained was a chana lost.*
-- What did the chana say to the other chana in Share or Keep? *If you share, I will too. If not, I am keeping you.*
-- What did the tiger say about the pie chart of the forest? *It looks fixed from one meal, but look at the whole year.*
-- Why did the bat share her dinner? *She knew the bat next door would remember.*
+- Why did a Share or Keep game between two chana lovers end with both piles so small? *Both reasoned that keeping pays, and both did. The total did not grow.*
+- Why is one tiger's meal a poor way to judge a forest? *One meal looks zero-sum, but the forest takes a whole year to add up.*
+- Why do vampire bats that share a meal tend to be fed back later? *Sharing today is a good way to be fed tomorrow.*
 
 ## Connected maths
 - Two players start with 10 chana each. In Odd or Even, player A wins 7 of the 10 rounds and B wins 3. Each win takes 1 chana. How many chana does each player have at the end, and what is the total? **A has 14 and B has 6. The total is 20.**. A wins 7 and loses 3, so A gains 7 - 3 = 4, and 10 + 4 = 14. B loses 4, so 10 - 4 = 6. And 14 + 6 = 20. (queues `math.logic.problem-solving.L4`)
@@ -711,7 +711,7 @@ Spread Out, Mix Up (sci.order-chaos.L4): Topic-level song
 
 ## Things to buy
 - [A packet of chana, dry beans or cheap counters](https://www.amazon.in/s?k=kala+chana+500g) (material): About 80 counters for the two chana games. About Rs 20 to Rs 60. Paper squares also work. Used in e1. Cut 80 squares of paper. Keep counters away from children under 5.
-- [Two small steel katoris or bowls](https://www.amazon.in/s?k=steel+katori+small) (tool): For the banks in the two chana games. Most homes have them. About Rs 40 if you need more. Used in e1. Use any two small bowls.
+- [Two small steel katoris or bowls](https://www.amazon.in/s?k=steel+katori+small) (tool): One for the Game B bank and one for spare chana. Most homes have them. About Rs 40 if you need more. Used in e1. Use any two small bowls.
 - [Index cards or thick paper for the Swap Market cards](https://www.amazon.in/s?k=index+cards+plain) (material): To print and cut out 12 game cards and 10 strips. About Rs 50 to Rs 120. Used in g1, a1, a3. Use used paper cut to size.
 - [A kitchen timer (optional)](https://www.amazon.in/s?k=kitchen+timer) (tool): For the school computer challenge and the swing activity. About Rs 80 to Rs 200. A phone clock does the same. Used in ch1, a3. Use the phone clock.
 - [A notebook for the swap week](https://www.amazon.in/s?k=notebook+single+line) (material): One place for five days of notes. About Rs 30 to Rs 60. Used in p1, a2. Staple five sheets.

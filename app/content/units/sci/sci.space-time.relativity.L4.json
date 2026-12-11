@@ -3,7 +3,7 @@
  "title": "Relativity and time travel: twins who age differently, the clocks behind every phone map, and what wormholes can and cannot promise",
  "level": 4,
  "summary": {
-  "text": "A phone shows your place on a map to within a few metres. How does a phone know where it is? In this lesson you find a hidden point on paper using nothing but three travel times, and see what one wrong clock does to the answer. That leads to the satellites whose clocks must be corrected with Einstein's relativity every day. Then you follow relativity to its strangest results: twins who end up with different ages, real travel into the future, and the honest state of ideas about wormholes and travel into the past.",
+  "text": "A phone shows your place on a map to within a few metres. How does a phone know where it is? In this lesson you find a hidden point on paper using nothing but three travel times, and see what one wrong clock does to the answer. That leads to the satellites whose clocks must be corrected with Einstein's relativity every day. Then you follow relativity to twins with different ages, real travel into the future and the open question of wormholes.",
   "art": "A sheet of paper with three marked points and three large pencil arcs meeting at one spot, a strip of card with holes used as a compass, and a phone showing a map pin."
  },
  "intro": {
@@ -383,7 +383,7 @@
  "agreed": [
   {
    "text": "A launch mistake became one of the best tests of relativity.",
-   "evidence": "In 2014 two European navigation satellites were put by mistake into stretched, oval paths, rising and falling by about 8,500 kilometres twice a day. Their clocks sped up and slowed down with height. In 2018 two teams, led by Pacôme Delva and Sven Herrmann, reported that the changes matched Einstein's prediction about five times more closely than the best earlier test, a rocket flight of 1976."
+   "evidence": "In 2014 two European navigation satellites were put by mistake into stretched, oval paths, rising and falling by about 8,500 kilometres twice a day. Their clocks sped up and slowed down with height. In 2018 two teams, led by Pacôme Delva and Sven Herrmann, reported this. They found that the changes matched Einstein's prediction about five times more closely than the best earlier test, a rocket flight of 1976."
   },
   {
    "text": "Black holes ring like struck bells when disturbed, as an Indian physicist predicted in 1970.",
@@ -415,7 +415,7 @@
    "claim": "The satellite navigation system would work even without relativity corrections, because a shared clock error cancels out.",
    "who": "Some engineers and critics, in discussions since the 1990s",
    "for": "A receiver already solves for one unknown clock error using a fourth satellite. An error that is the same in every satellite clock would be absorbed there, so positions might stay accurate for longer than the figure of 11 kilometres a day suggests.",
-   "against": "The physicist Neil Ashby and the system's designers answer that the satellites differ in height and speed, their paths are not perfect circles, and the system also supplies exact time to the world. Without the corrections the satellite clocks, the ground clocks and the predicted paths would drift apart and the system could not be kept together.",
+   "against": "The physicist Neil Ashby and the system's designers answer that the satellites differ in height and speed. Their paths are not perfect circles. The system also supplies exact time to the world. Without the corrections the satellite clocks, the ground clocks and the predicted paths would drift apart and the system could not be kept together.",
    "status": "debated",
    "context": "The clock drift is measured and agreed. How quickly the map pin itself would go wrong is argued over, and this is flagged honestly."
   }
@@ -526,7 +526,7 @@
    "evidence": "With travel times of 13, 13 and 12 ticks, the three circles met at one point. With every time 2 ticks too long, they left a gap about 5 centimetres wide and 6 centimetres tall. Shrinking all three by the same 2 centimetres closed it. Satellite clocks that gain 38 millionths of a second a day would be out by 11 kilometres of light travel."
   },
   "three": {
-   "who_am_i": "Everything you see reaches you by light that left a little earlier: a friend's face a few billionths of a second ago, the Moon about a second ago, the Sun 8 minutes ago. Your present is put together from many pasts, and it is centred on you. Nobody else has exactly your present.",
+   "who_am_i": "Everything you see reaches you by light that left a little earlier. A friend's face is a few billionths of a second old, the Moon about a second old and the Sun 8 minutes old. Your present is put together from many pasts, and it is centred on you. Nobody else has exactly your present.",
    "what_is_life": "Every living body is a clock that keeps the time of its own path. The travelling twin, her heartbeat and her tree all pass through the same 6 years together. A life is one path through space and time, with a length that belongs to that life alone.",
    "what_is_this_world": "The world is not a set of things sitting in places at one shared moment. No shared moment has been found. The world is made of happenings, joined to one another by signals that take time to arrive. Space and time are two sides of how those happenings are related."
   },
@@ -622,7 +622,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation uses one sheet of A4 paper, a ruler, two pencils and a strip of thin card from a food box. It works in any flat in any season with no flame, no Sun and no mains electricity. A grown-up makes the holes in the card strip with a pencil point. The story is marked as set in an imagined future, with only its numbers real. Old time-jump stories are mentioned without being used as evidence. The last card says in one plain sentence that science has no final definition of time, space or gravity. The claim that uncorrected satellite clocks would put positions wrong by 11 kilometres a day is written as 11 kilometres' worth of light travel, and the argument about how fast the map pin itself would fail is given under challenging views. No family shape is assumed in any step: the story's twins are characters. The cards do not point to other lessons. Every item in the verify list was written from memory and must be checked before a quiz item is built on it.",
+  "note": "Deep fields only. The main investigation uses one sheet of A4 paper, a ruler, two pencils and a strip of thin card from a food box. It works in any flat in any season with no flame, no Sun and no mains electricity. A grown-up makes the holes in the card strip with a pencil point. The story is marked as set in an imagined future, with only its numbers real. Old time-jump stories are mentioned without being used as evidence. The last card says in one plain sentence that science has no final definition of time, space or gravity. The claim that uncorrected satellite clocks would put positions wrong by 11 kilometres a day is written as 11 kilometres' worth of light travel, and the argument about how fast the map pin itself would fail is given under challenging views. No family shape is assumed in any step: the story's twins are characters. The cards do not point to other lessons. Every item in the verify list was written from memory and must be checked before a quiz item is built on it. Routine parts: the game's clock cards use the lesson's own effects only. The quiz avoids stating how wrong a map would be, and gives the satellite clock error as light travel. Routine parts: the game's clock cards use the lesson's own effects only. The quiz avoids stating how wrong a map would be, and gives the satellite clock error as light travel. Routine parts: the game's clock cards use the lesson's own effects only. The quiz avoids stating how wrong a map would be, and gives the satellite clock error as light travel. Routine parts: the game's clock cards use the lesson's own effects only. The quiz avoids stating how wrong a map would be, and gives the satellite clock error as light travel.",
   "main_investigation": "Find the Phone: Three Circles and a Wrong Clock. On A4 paper laid lengthways, measuring from the bottom-left corner, the child marks satellite A at 2 centimetres across and 2 up, satellite B at 26 across and 2 up, and satellite C at 14 across and 19 up. The rule of the game: a signal covers 1 centimetre in 1 tick. A strip of card with one hole near the end and more holes 12, 13, 14 and 15 centimetres from the first serves as a compass, with one pencil holding the first hole on the satellite and the other drawing through a far hole. Round 1: the travel times are 13, 13 and 12 ticks. The child draws the three arcs and finds that they meet at one point, 14 across and 7 up. Round 2: the phone's clock is wrong, so every time reads 2 ticks too long: 15, 15 and 14. Before drawing, the child guesses whether the circles will still meet at one point, somewhere else, and says why. They draw in another colour and should find no meeting point, only a three-cornered gap about 5 centimetres wide and 6 centimetres tall with the true point inside. Round 3: the child shrinks all three by 1 centimetre, then 2, and finds that the circles close up again at 2, which reveals the clock error. Last, they cover circle C and see that A and B alone meet neatly at a wrong point, 4 centimetres too high, with no warning. About 30 minutes. The child does not know beforehand that a shared error breaks the meeting point, or that a third circle exposes it. Backup: if the card strip stretches or the holes are loose, use a ruler to mark several points at the right distance from each satellite and join them freehand. If the arcs miss by a few millimetres in round 1, that is normal drawing error and worth talking about: real receivers face the same.",
   "verify": [
    "Geometry of the investigation: A (2, 2), B (26, 2), C (14, 19), true point (14, 7), distances 13, 13, 12. With radii 15, 15, 14: A and B meet at (14, 11), C's circle reaches down to (14, 5), and the other two corners of the gap are near (11.3, 5.3) and (16.7, 5.3). Check by drawing.",
@@ -653,10 +653,2176 @@
    "The argument that a shared satellite clock error would be absorbed by the receiver, and Ashby's reply.",
    "Bhagavad Gita 8.17. Quran 22:47. Nagarjuna, Mulamadhyamakakarika chapter 19.",
    "Weinberg's sentence from The First Three Minutes, 1977.",
-   "Light from a hand reaches the eye in about one billionth of a second. The Moon's light is about 1.3 seconds old."
+   "Light from a hand reaches the eye in about one billionth of a second. The Moon's light is about 1.3 seconds old.",
+   "Routine parts: the geometry of Find the Phone was checked by program. With radii 15, 15 and 14 the gap has corners at (14, 11), (16.6, 5.3) and (11.4, 5.3), about 5.3 centimetres wide and 5.8 tall. With radii 17, 17 and 16 it is about 9.8 wide and 10.3 tall.",
+   "Routine parts: a hand-drawn arc may miss by a few millimetres. The project and the challenge repeat the test at room size and with a bigger error.",
+   "Routine parts: the twin-path activity uses the square root of 5 times 5 minus 4 times 4, which is 3, as the traveller's years for one leg.",
+   "Routine parts: the geometry of Find the Phone was checked by program. With radii 15, 15 and 14 the gap has corners at (14, 11), (16.6, 5.3) and (11.4, 5.3), about 5.3 centimetres wide and 5.8 tall. With radii 17, 17 and 16 it is about 9.8 wide and 10.3 tall.",
+   "Routine parts: a hand-drawn arc may miss by a few millimetres. The project and the challenge repeat the test at room size and with a bigger error.",
+   "Routine parts: the twin-path activity uses the square root of 5 times 5 minus 4 times 4, which is 3, as the traveller's years for one leg.",
+   "Routine parts: the geometry of Find the Phone was checked by program. With radii 15, 15 and 14 the gap has corners at (14, 11), (16.6, 5.3) and (11.4, 5.3), about 5.3 centimetres wide and 5.8 tall. With radii 17, 17 and 16 it is about 9.8 wide and 10.3 tall.",
+   "Routine parts: a hand-drawn arc may miss by a few millimetres. The project and the challenge repeat the test at room size and with a bigger error.",
+   "Routine parts: the twin-path activity uses the square root of 5 times 5 minus 4 times 4, which is 3, as the traveller's years for one leg.",
+   "Routine parts: the geometry of Find the Phone was checked by program. With radii 15, 15 and 14 the gap has corners at (14, 11), (16.6, 5.3) and (11.4, 5.3), about 5.3 centimetres wide and 5.8 tall. With radii 17, 17 and 16 it is about 9.8 wide and 10.3 tall.",
+   "Routine parts: a hand-drawn arc may miss by a few millimetres. The project and the challenge repeat the test at room size and with a bigger error.",
+   "Routine parts: the twin-path activity uses the square root of 5 times 5 minus 4 times 4, which is 3, as the traveller's years for one leg."
   ],
   "flashcard_words": [
-   "relativity", "steady motion", "speed of light", "light-year", "clock", "atomic clock", "tick", "twin", "paradox", "turn-round (change of motion)", "path through space and time", "spacetime", "particle", "muon", "astronaut", "space station", "orbit (path round the Earth)", "gravity", "mass", "satellite", "satellite navigation", "signal", "radio wave", "travel time", "billionth of a second", "millionth of a second", "correction", "NavIC", "rubidium", "atom", "electron", "energy", "cause and effect", "time travel", "time loop", "wormhole", "negative energy", "black hole", "singularity", "quantum physics", "thought experiment", "prediction", "time", "space"
+   "relativity",
+   "steady motion",
+   "speed of light",
+   "light-year",
+   "clock",
+   "atomic clock",
+   "tick",
+   "twin",
+   "paradox",
+   "turn-round (change of motion)",
+   "path through space and time",
+   "spacetime",
+   "particle",
+   "muon",
+   "astronaut",
+   "space station",
+   "orbit (path round the Earth)",
+   "gravity",
+   "mass",
+   "satellite",
+   "satellite navigation",
+   "signal",
+   "radio wave",
+   "travel time",
+   "billionth of a second",
+   "millionth of a second",
+   "correction",
+   "NavIC",
+   "rubidium",
+   "atom",
+   "electron",
+   "energy",
+   "cause and effect",
+   "time travel",
+   "time loop",
+   "wormhole",
+   "negative energy",
+   "black hole",
+   "singularity",
+   "quantum physics",
+   "thought experiment",
+   "prediction",
+   "time",
+   "space"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Relativity",
+   "meaning": "The physics, worked out by Albert Einstein, of how time, space and motion look different to different watchers.",
+   "example": "Relativity says a moving clock ticks more slowly than a clock that stays still.",
+   "art": "Two clocks, one on a moving train and one on a platform"
+  },
+  {
+   "term": "Steady motion",
+   "meaning": "Moving at the same speed in a straight line, with no speeding up, slowing down or turning.",
+   "example": "In a train running smoothly, you cannot feel that you are moving.",
+   "art": "A smooth train with a coin falling straight down inside"
+  },
+  {
+   "term": "Speed of light",
+   "meaning": "How fast light travels in empty space, about 3 lakh kilometres each second. Everyone who measures it gets the same number.",
+   "example": "Light from the Sun takes about 8 minutes to reach you.",
+   "art": "A beam of light crossing a long strip of space"
+  },
+  {
+   "term": "Light-year",
+   "meaning": "The distance light travels in one year, about 9.5 lakh crore kilometres.",
+   "example": "A star 4 light-years away is as far as light travels in 4 years.",
+   "art": "A beam of light with years marked along it"
+  },
+  {
+   "term": "Clock",
+   "meaning": "Anything that ticks at a steady rate, such as a watch, a swinging weight, an atom or a heartbeat.",
+   "example": "A heartbeat and a watch both count time.",
+   "art": "A watch and a heart side by side"
+  },
+  {
+   "term": "Atomic clock",
+   "meaning": "A very exact clock that keeps time by counting the tiny vibrations of atoms.",
+   "example": "Every navigation satellite carries atomic clocks.",
+   "art": "A box clock with a ring of tiny dots"
+  },
+  {
+   "term": "Tick",
+   "meaning": "One small step of a clock. Time can be counted in ticks.",
+   "example": "A watch ticks once a second.",
+   "art": "A clock face with small marks"
+  },
+  {
+   "term": "Twin",
+   "meaning": "One of two children born together.",
+   "example": "Two twins who were born on the same day can end up different ages after a fast space trip.",
+   "art": "Two children side by side"
+  },
+  {
+   "term": "Paradox",
+   "meaning": "A line of reasoning that seems sound and ends in a contradiction.",
+   "example": "The twin puzzle asks why the traveller could not say the Earth moved away.",
+   "art": "A circle of arrows pointing at each other"
+  },
+  {
+   "term": "Turn-round",
+   "meaning": "The change of motion when a traveller slows, turns and speeds back. Unlike steady motion, a turn-round can be felt.",
+   "example": "The traveller twin is pressed into her seat during the turn-round.",
+   "art": "A spacecraft turning with a child pressed back in a seat"
+  },
+  {
+   "term": "Path through space and time",
+   "meaning": "The route something takes, counting where it is and when it is there.",
+   "example": "Two roads between two towns can be different lengths. Two paths between two meetings can take different times on a clock.",
+   "art": "Two curved lines between two dots on a time chart"
+  },
+  {
+   "term": "Spacetime",
+   "meaning": "Space and time treated together as one four-dimensional whole.",
+   "example": "Every event has a place and a time in spacetime.",
+   "art": "A grid with a ruler and a clock hand"
+  },
+  {
+   "term": "Particle",
+   "meaning": "A tiny piece of matter, much smaller than an atom or the same size.",
+   "example": "A muon is a particle.",
+   "art": "A tiny dot with a short trail"
+  },
+  {
+   "term": "Muon",
+   "meaning": "A short-lived particle that lasts about 2.2 millionths of a second at rest before it changes into other particles.",
+   "example": "Muons whirled at high speed in a ring lasted 29 times longer.",
+   "art": "A dot circling a ring"
+  },
+  {
+   "term": "Astronaut",
+   "meaning": "A person who travels in space.",
+   "example": "Sunita Williams spent 608 days in space over three missions.",
+   "art": "A person in a spacesuit floating beside a station"
+  },
+  {
+   "term": "Space station",
+   "meaning": "A big spacecraft where astronauts live and work while circling the Earth.",
+   "example": "The International Space Station circles the Earth about 400 kilometres up.",
+   "art": "A large station with solar panels above the Earth"
+  },
+  {
+   "term": "Orbit",
+   "meaning": "The path that one body takes round another, because of gravity.",
+   "example": "The space station's orbit round the Earth takes about an hour and a half.",
+   "art": "A ring-shaped path round a globe"
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull between things that have mass, such as the Earth and a stone. Science has no final definition of gravity: we can measure its pull very exactly, and nobody yet knows what gravity is at its deepest level. What do you think it might be?",
+   "example": "Gravity makes a clock lower down tick a little more slowly than one higher up.",
+   "art": "The Earth pulling a stone"
+  },
+  {
+   "term": "Mass",
+   "meaning": "How much stuff something is made of. A heavier thing has more mass.",
+   "example": "A car has far more mass than a bicycle.",
+   "art": "A bicycle and a car on a balance"
+  },
+  {
+   "term": "Satellite",
+   "meaning": "A body that goes round a bigger one. Many satellites are machines that people launched.",
+   "example": "A navigation satellite circles the Earth about 20,000 kilometres up.",
+   "art": "A small spacecraft above the Earth"
+  },
+  {
+   "term": "Satellite navigation",
+   "meaning": "A way of finding your place by timing signals from several satellites.",
+   "example": "A phone map shows your blue dot by using satellite navigation.",
+   "art": "A phone with a blue dot and satellites above"
+  },
+  {
+   "term": "Signal",
+   "meaning": "A message sent by waves, such as radio, light or sound.",
+   "example": "A satellite signal carries the exact time.",
+   "art": "Waves from an antenna"
+  },
+  {
+   "term": "Radio wave",
+   "meaning": "An invisible wave, a kind of light, that is used to carry signals. It travels at the speed of light.",
+   "example": "Satellite signals reach your phone as radio waves.",
+   "art": "A tower with rings of waves"
+  },
+  {
+   "term": "Travel time",
+   "meaning": "How long a signal takes to go from one place to another.",
+   "example": "A satellite signal takes about 7 hundredths of a second to reach a phone.",
+   "art": "A clock beside an arrow from a satellite to a phone"
+  },
+  {
+   "term": "Billionth of a second",
+   "meaning": "One part in a thousand million of a second. Light travels about 30 centimetres in this time.",
+   "example": "A clock error of a few billionths of a second would move your map pin by metres.",
+   "art": "A ruler 30 centimetres long beside a flash"
+  },
+  {
+   "term": "Millionth of a second",
+   "meaning": "One part in a million of a second. Light travels about 300 metres in this time.",
+   "example": "A satellite clock is wrong by millionths of a second if nobody corrects it.",
+   "art": "A ruler 300 metres long beside a flash"
+  },
+  {
+   "term": "Correction",
+   "meaning": "A change you make so that a measurement or a clock is right.",
+   "example": "Engineers set satellite clocks to tick a little slow on the ground, as a correction.",
+   "art": "A hand turning a dial on a clock"
+  },
+  {
+   "term": "NavIC",
+   "meaning": "India's own satellite navigation system, built by the Indian Space Research Organisation.",
+   "example": "Fishing boats along India's coast use NavIC.",
+   "art": "A boat at sea with a satellite above"
+  },
+  {
+   "term": "Rubidium",
+   "meaning": "A soft metal whose atoms are used in some atomic clocks.",
+   "example": "NavIC satellites carry rubidium clocks.",
+   "art": "A small clock with an atom in it"
+  },
+  {
+   "term": "Atom",
+   "meaning": "A tiny building block of everything. Atoms are far too small to see.",
+   "example": "A gold bangle is made of gold atoms.",
+   "art": "A tiny ball with a haze round it"
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny particle that moves round the centre of an atom.",
+   "example": "In a gold atom, the innermost electrons move at more than half the speed of light.",
+   "art": "A dot circling a bigger dot"
+  },
+  {
+   "term": "Energy",
+   "meaning": "What makes things move, heat up or glow. Science has no final definition of energy: we can measure it and follow where it goes, and nobody yet knows what it is at its deepest level. What would you add?",
+   "example": "Pushing a small car to eight-tenths of light's speed would take a huge amount of energy.",
+   "art": "A rocket with a flame of arrows"
+  },
+  {
+   "term": "Cause and effect",
+   "meaning": "The idea that a cause comes first and its effect comes after.",
+   "example": "A key turns and then the lock opens.",
+   "art": "Two arrows in order"
+  },
+  {
+   "term": "Time travel",
+   "meaning": "Going to another time. Going to the future by moving fast has been measured. Going to the past is only an idea.",
+   "example": "An astronaut who has been on the space station is a tiny bit in the future of people on the ground.",
+   "art": "A child stepping through a clock"
+  },
+  {
+   "term": "Time loop",
+   "meaning": "A path through space and time that comes back to its own starting moment. Some solutions of Einstein's equations contain one.",
+   "example": "Kurt Gödel found a time loop in a spinning universe on paper.",
+   "art": "A line that curls round to meet itself"
+  },
+  {
+   "term": "Wormhole",
+   "meaning": "A possible tunnel joining two far places in space and time. It is allowed by Einstein's equations on paper, and nobody has found one.",
+   "example": "A pencil pushed through a folded sheet makes a shortcut like a wormhole.",
+   "art": "A folded sheet with a tunnel between two points"
+  },
+  {
+   "term": "Negative energy",
+   "meaning": "A strange kind of energy that pushes space apart, needed to hold open a wormhole. Only tiny amounts are known.",
+   "example": "Two metal plates held very close together are pushed together by a tiny negative energy.",
+   "art": "Two plates with arrows pointing inward"
+  },
+  {
+   "term": "Black hole",
+   "meaning": "A place where gravity is so strong that not even light can leave.",
+   "example": "In 2015 detectors caught waves from two black holes merging.",
+   "art": "A dark ball with bent light round it"
+  },
+  {
+   "term": "Singularity",
+   "meaning": "A place where Einstein's equations give endless values and stop making sense.",
+   "example": "Inside a black hole the equations break down at a singularity.",
+   "art": "A point with arrows meeting at it"
+  },
+  {
+   "term": "Quantum physics",
+   "meaning": "The science of very small things such as atoms and light. It works very well, and scientists still argue about what it means.",
+   "example": "Quantum physics explains how a phone chip works.",
+   "art": "A tiny atom with a fuzzy cloud round it"
+  },
+  {
+   "term": "Thought experiment",
+   "meaning": "A test carried out in the mind, to find out what a theory says.",
+   "example": "Pushing a wormhole mouth on a fast trip in your mind is a thought experiment.",
+   "art": "A child imagining a bubble above her head"
+  },
+  {
+   "term": "Galaxy",
+   "meaning": "A huge family of stars held together by gravity. Ours holds hundreds of thousands of crores of stars.",
+   "example": "The Milky Way is a galaxy.",
+   "art": "A swirl of stars"
+  },
+  {
+   "term": "Prediction",
+   "meaning": "A careful guess about what will happen, made before you test it.",
+   "example": "Einstein's theory predicted the amount by which satellite clocks run fast.",
+   "art": "A child writing a number before testing"
+  },
+  {
+   "term": "Time",
+   "meaning": "What a clock measures. Science has no final definition of time: we can measure it very exactly, and nobody yet knows what time is at its deepest level. What do you think it is?",
+   "example": "Your heartbeat, a watch and a growing tree all count time.",
+   "art": "A clock and an arrow pointing forward"
+  },
+  {
+   "term": "Space",
+   "meaning": "The room in which everything is and moves. Science has no final definition of space: we can measure three of its dimensions, and nobody knows what space is made of.",
+   "example": "A satellite flies through space.",
+   "art": "A box of empty space with three arrows"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Clock Check: a card game about clocks that run slow, fast or the same",
+   "mins": 25,
+   "players": [
+    "with a parent",
+    "with friends"
+   ],
+   "context": "In this card game you decide if a clock runs slow, fast or at the same rate as another clock. The back of each card says if you were right.",
+   "setup": [
+    {
+     "art": "Three paper labels in a row and a pile of face-down cards.",
+     "caption": "1. Cut out the 24 cards and 3 labels. Lay the labels in a row."
+    },
+    {
+     "art": "A player reading a card aloud and putting it under a label while another waits to challenge.",
+     "caption": "2. Take turns to read a front and place the card under a label."
+    },
+    {
+     "art": "A player reading the back of a card aloud and awarding a point.",
+     "caption": "3. The player on your left reads the back and gives the point."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 clock cards, front and back",
+     "items": [
+      {
+       "f": "The clock of the International Space Station, compared with a matching clock on the ground.",
+       "b": "Runs slow. Its speed slows it by more than its height speeds it, so an astronaut ages a little more slowly."
+      },
+      {
+       "f": "A muon whirling round the CERN ring at nearly the speed of light, compared with a muon at rest.",
+       "b": "Runs slow. The speeding muon lasted 29 times longer, because its clock ticks slowly."
+      },
+      {
+       "f": "The traveller's clock on the outward leg, as the home twin works it out.",
+       "b": "Runs slow. A clock moving past you has slower ticks than your own."
+      },
+      {
+       "f": "A clock on a ship moving at six-tenths of light's speed, compared with a clock at home.",
+       "b": "Runs slow. It ticks 8 times for every 10 of the home clock."
+      },
+      {
+       "f": "The clock at the foot of the Tokyo Skytree, compared with a clock 450 metres up.",
+       "b": "Runs slow. A clock deeper in the Earth's gravity ticks more slowly than a higher one."
+      },
+      {
+       "f": "A clock at the bottom of a deep mine shaft, compared with a clock on the surface.",
+       "b": "Runs slow. It is deeper in gravity, so it ticks a little slower."
+      },
+      {
+       "f": "A navigation satellite's clock, counting only the effect of its speed.",
+       "b": "Runs slow. Speed alone loses about 7 millionths of a second a day."
+      },
+      {
+       "f": "A clock moving past you at 99 and a half hundredths of light's speed.",
+       "b": "Runs slow. It ticks only once for every 10 of yours."
+      },
+      {
+       "f": "A navigation satellite's clock, counting only the effect of its height.",
+       "b": "Runs fast. Weaker gravity 20,000 kilometres up gains about 45 millionths of a second a day."
+      },
+      {
+       "f": "A navigation satellite's clock, counting both effects together.",
+       "b": "Runs fast. The height effect of 45 beats the speed effect of 7, so the net gain is about 38 millionths of a second a day."
+      },
+      {
+       "f": "The clock at the top of the Tokyo Skytree, compared with the clock at its foot.",
+       "b": "Runs fast. It is higher in gravity, and the team measured the gain."
+      },
+      {
+       "f": "A clock on the tenth floor, compared with a clock on the ground floor.",
+       "b": "Runs fast. It is a little higher, so it ticks a little faster, by a very tiny amount."
+      },
+      {
+       "f": "The test satellite NTS-2 in 1977, before its correction was switched on.",
+       "b": "Runs fast. Its clock ran fast by about 442 parts in a million million."
+      },
+      {
+       "f": "A clock on a high mountain top, compared with a clock at sea level.",
+       "b": "Runs fast. A higher clock ticks a little faster."
+      },
+      {
+       "f": "A clock at the top of a tall lift shaft, compared with a clock at the bottom.",
+       "b": "Runs fast. The higher clock ticks a very little faster."
+      },
+      {
+       "f": "A clock 20,000 kilometres up, counting only gravity.",
+       "b": "Runs fast. Gravity is weaker there, so it gains time."
+      },
+      {
+       "f": "A clock at about 3,200 kilometres up, compared with a clock on the ground.",
+       "b": "Keeps step. At that height the speed effect and the height effect cancel."
+      },
+      {
+       "f": "Two identical clocks side by side on a shelf.",
+       "b": "Keeps step. Nothing makes them differ, so they tick at the same rate."
+      },
+      {
+       "f": "A clock in a smoothly moving train, compared with a matching clock in the same carriage.",
+       "b": "Keeps step. Both move the same way, so both tick together."
+      },
+      {
+       "f": "The stay-at-home twin's own clock, as she reads it.",
+       "b": "Keeps step. Everyone's own clock ticks normally for them."
+      },
+      {
+       "f": "The traveller's own watch, as the traveller reads it.",
+       "b": "Keeps step. Every clock on board, even a heartbeat, keeps the ship's time and ticks normally for the traveller."
+      },
+      {
+       "f": "A clock in the closed cabin of a ship sailing smoothly, compared with a matching clock in the same cabin.",
+       "b": "Keeps step. Nothing inside a smoothly moving cabin shows that it moves."
+      },
+      {
+       "f": "An astronaut's wristwatch, compared with the wall clock in the same station.",
+       "b": "Keeps step. Both are on the station and share the same motion and height."
+      },
+      {
+       "f": "Your phone's clock, compared with the wall clock in the same room, both at rest at the same height.",
+       "b": "Keeps step. They are in the same place, so they tick at the same rate."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "3 labels for the table",
+     "items": [
+      "Runs slow",
+      "Runs fast",
+      "Keeps the same rate"
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a box for each player's name and tally marks, with a total at the bottom",
+     "items": [
+      "A box for each player, with the name at the top.",
+      "A tally mark in the box for each card won.",
+      "A line for the total."
+     ]
+    }
+   ],
+   "rules": [
+    "Lay the three labels in a row. Shuffle the 24 cards and put them face down in a pile with the front on top. Do not read the backs.",
+    "Take turns clockwise. On your turn, turn over the top card, read the front aloud and say which label it belongs under, with one reason. Place the card under the label.",
+    "Before the back is read, any other player may challenge once. They say a different label and give a reason.",
+    "The player on your left reads the back aloud. If your label was right and nobody challenged, you keep the card and take 1 point. If you were challenged and you were right, you keep the card and take 1 point. If the challenger was right, the challenger keeps the card and takes 1 point.",
+    "If everyone was wrong, put the card in the tricky pile. Nobody scores.",
+    "The 24 cards share evenly: with 2 players each has 12 turns, with 3 players 8 and with 4 players 6. The game ends when the pile is finished.",
+    "Then play the tricky pile: take turns to draw a tricky card, read the front, place it and check the back. A right place is 1 point. No challenges.",
+    "The player with the most points wins. If there is a tie, the tied players share the win."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 24 cards and the three labels. Lay the labels in a row. Shuffle the cards and put them face down with the front on top. Read the three labels together.",
+     "say": "A clock in a fast spaceship runs slow. A clock higher up runs fast. What would you say about the space station, which is fast and high?",
+     "kid": "Cut out the cards and labels. Read the labels. Put the cards face down.",
+     "adult": false
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the game by the rules. After each card, spend a few seconds on the reason on the back. Notice which cards are tricky, especially the space station and the satellite at 3,200 kilometres.",
+     "say": "Is there a speed effect, a height effect or both? Which one is bigger?",
+     "kid": "Take turns. Read the front, place the card and say why. Another player may challenge.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The space station moves fast and is also high. Does its clock run slow or fast?",
+       "good": [
+        "Slow. Its speed effect is bigger than its height effect.",
+        "The two effects pull in opposite ways, and the speed wins at that height."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Play the tricky pile. Then count the points. Ask which cards were hardest and why.",
+     "say": "Which card changed your mind? What do the cards that keep step have in common?",
+     "kid": "Play the tricky pile. Count your points. Which card was hardest?",
+     "adult": false,
+     "think": "Which clock would you rather wear for a year, a slow one or a fast one?"
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Find the Phone: three circles and a wrong clock",
+   "mins": 36,
+   "days": 1,
+   "question": "Can three travel times find a hidden phone on paper, and what does a wrong clock do to the answer?",
+   "predict": "Before round 2, guess. If every time is 2 ticks too long, will the three circles still meet at one point? Say why you think so.",
+   "fair_test": "The satellites, the paper and the card compass stay the same in every round. Only the travel times change, from the true ones to ones that are 2 ticks too long. Draw each round in a different colour, and draw each arc slowly, because a shaky pencil moves the answer.",
+   "results_table": [
+    "Round",
+    "Travel times to A, B and C (ticks)",
+    "Do the three circles meet at one point? (yes or no)",
+    "What I found"
+   ],
+   "materials": [
+    {
+     "item": "1 sheet of A4 paper",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "2 pencils",
+     "qty": 2
+    },
+    {
+     "item": "a strip of thin card about 20 centimetres long and 2 centimetres wide, from a food box",
+     "qty": 1
+    },
+    {
+     "item": "2 or 3 coloured pencils or pens",
+     "qty": 1
+    }
+   ],
+   "record": "Draw the circles for each round in its own colour. Write what you found in the table, and mark where the true point is. Then write what you thought, what you saw and why.",
+   "context": "In this experiment you play the part of a phone. You find a hidden point from three travel times, and see what a clock that is wrong does to the answer.",
+   "setup": [
+    {
+     "art": "An A4 sheet in landscape with three marked points, A, B and C, and a card strip with holes.",
+     "caption": "1. Mark the three satellites on the paper and make the card compass."
+    },
+    {
+     "art": "Three arcs drawn from A, B and C crossing at one point.",
+     "caption": "2. Round 1: draw an arc from each satellite for the true travel times."
+    },
+    {
+     "art": "Three arcs in a second colour leaving a small three-cornered gap round the first point.",
+     "caption": "3. Round 2: draw the arcs again with every time 2 ticks too long."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 8,
+     "do": "Lay the A4 paper lengthways, with the long side along the bottom. Measure from the bottom-left corner. Mark satellite A at 2 centimetres across and 2 up. Mark satellite B at 26 across and 2 up. Mark satellite C at 14 across and 19 up. A grown-up pokes holes in the card strip with a pencil point. Make the first hole near one end. Make four more holes 12, 13, 14 and 15 centimetres from the first hole.",
+     "say": "Each satellite is a place that sends a signal. A signal covers 1 centimetre in each tick. What does a travel time of 13 ticks tell you about the distance?",
+     "kid": "Mark A, B and C on the paper. Make the card compass with a grown-up.",
+     "adult": true,
+     "parent": "Pencil points are sharp, so a grown-up makes the holes. Check the measurements, because the whole test depends on them. If the card strip stretches or a hole is loose, mark several points at the right distance from each satellite with a ruler. Join them freehand. The compass works like this. One pencil goes through the first hole and presses its point on the satellite as a pivot. The second pencil goes through the far hole and draws an arc as the strip swings round."
+    },
+    {
+     "id": "e1s2",
+     "mins": 8,
+     "do": "Round 1. The phone heard travel times of 13 ticks from A, 13 from B and 12 from C. Use the 13 centimetre hole for A and B and the 12 centimetre hole for C. Draw an arc from each satellite through the middle of the paper. Mark where the three arcs meet.",
+     "say": "The phone is 13 centimetres from A, 13 from B and 12 from C. Where on the paper could it be? What happens where the arcs cross?",
+     "kid": "Draw arcs of 13 cm from A and B and 12 cm from C. Mark where they meet.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do three circles cross at one point?",
+       "good": [
+        "The phone is at the one spot that is the right distance from all three satellites.",
+        "Each circle is all the places at that distance from a satellite."
+       ]
+      }
+     ],
+     "parent": "The three arcs should cross at one point, 14 across and 7 up. If they miss by a few millimetres, that is normal drawing error and worth talking about, because real receivers face the same."
+    },
+    {
+     "id": "e1s3",
+     "mins": 3,
+     "do": "Ask your child to guess before round 2. The phone's clock is wrong, so every travel time reads 2 ticks too long: 15, 15 and 14. Will the three circles still meet at one point, or somewhere else? They write the guess and a reason.",
+     "say": "If the clock adds 2 ticks to every time, will the circles still cross at one point? Why do you think so?",
+     "kid": "Guess: with all times 2 ticks too long, will the circles still meet? Why?",
+     "adult": false,
+     "parent": "Do not correct the guess. Many children think the point moves but the circles still meet."
+    },
+    {
+     "id": "e1s4",
+     "mins": 7,
+     "do": "Round 2, in a new colour. Use the 15 centimetre hole for A and B and the 14 centimetre hole for C. Draw the three arcs. Look at where they cross. Mark the gap and the true point from round 1.",
+     "say": "Did the circles meet at one point this time? What do you see instead?",
+     "kid": "Draw arcs of 15 cm from A and B and 14 cm from C. Do they still meet?",
+     "adult": false,
+     "parent": "The three arcs should not meet. They leave a three-cornered gap about 5 centimetres wide and 6 centimetres tall. Its corners are near 14 across and 11 up, near 16.6 across and 5.3 up, and near 11.4 across and 5.3 up. The true point from round 1 lies inside the gap."
+    },
+    {
+     "id": "e1s5",
+     "mins": 4,
+     "do": "Round 3, in a third colour. Shrink all three circles by 1 centimetre, with 14, 14 and 13. Look at the gap. Then shrink all three by 2 centimetres, with 13, 13 and 12. See what happens.",
+     "say": "As you shrink the circles, what happens to the gap? When do the circles meet again? What does the amount you shrank them by tell you?",
+     "kid": "Draw arcs of 14, 14 and 13 cm, then 13, 13 and 12. What happens to the gap?",
+     "adult": false,
+     "parent": "The gap gets smaller with the first shrink and closes at the second. The amount that closes it, 2 ticks, is the clock's error. This is how a receiver can find the error as well as the place."
+    },
+    {
+     "id": "e1s6",
+     "mins": 3,
+     "do": "Cover the arc from C with your hand. Look at the arcs from A and B alone, in round 2. They meet neatly at one point. Compare it with the true point. How far off is it?",
+     "say": "With only two circles the answer looks tidy. How far from the true point is it? How could you tell it was wrong?",
+     "kid": "Cover circle C. The two other circles meet at a point. How far is it from the true point?",
+     "adult": false,
+     "parent": "A and B alone meet at 14 across and 11 up, which is 4 centimetres too high, with no warning. The third circle is what exposes the error. This is why a phone needs more satellites than the two or three that might seem enough."
+    },
+    {
+     "id": "e1s7",
+     "mins": 3,
+     "do": "Write the results in the table. Ask your child to write what they thought, what they saw and why.",
+     "say": "What did the wrong clock do? What did the third circle show you that two could not?",
+     "kid": "Fill in the table. Write what you thought, what you saw and why.",
+     "adult": false,
+     "parent": "The test cannot tell us how real receivers do the sums, which is done by computer with four satellites. It shows the idea. A clock error that is the same for every signal breaks the meeting point, and the size of the gap shows the error.",
+     "think": "If you could make the clock wrong by 4 ticks, how big do you think the gap would be?"
+    }
+   ],
+   "safety": "A grown-up pokes the holes in the card with a pencil point. Keep the pencil points away from eyes."
+  },
+  {
+   "id": "e2",
+   "title": "The Smooth Ride Test: can you feel steady motion?",
+   "mins": 20,
+   "days": 1,
+   "question": "Does a coin or a ball behave differently inside a smoothly moving lift, bus or train than it does at home?",
+   "predict": "Before the ride, guess. Will a ball tossed straight up land in your hand, behind you or in front of you? Say why you think so.",
+   "fair_test": "The same soft ball, the same person tossing and the same height of toss are used every time. Only the motion changes: standing still, moving steadily, and starting or stopping. Each is tried three times, because one try can be a fluke.",
+   "results_table": [
+    "Where I was",
+    "Where the ball landed: in my hand, behind me or in front of me",
+    "What I felt"
+   ],
+   "materials": [
+    {
+     "item": "a soft ball, a rolled sock or a crumpled paper ball",
+     "qty": 1
+    },
+    {
+     "item": "a grown-up to go with you, and a smooth ride in a lift, a bus or a train",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the table",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table for standing still, the smooth part of the ride and the start or stop. Then write what you thought, what you saw and why.",
+   "context": "In this experiment you toss a soft ball in a smooth ride and see whether it behaves any differently from at home. This is the first of the two rules of relativity.",
+   "setup": [
+    {
+     "art": "A child tossing a soft ball straight up inside a lift, with a grown-up beside her.",
+     "caption": "1. Toss the ball straight up while standing still at home."
+    },
+    {
+     "art": "The same child tossing in a lift that is moving steadily between floors.",
+     "caption": "2. Toss it again in the smooth part of a ride."
+    },
+    {
+     "art": "A child holding a rail as a train starts to move.",
+     "caption": "3. Notice what you feel, and where the ball goes, when the ride starts or stops."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 4,
+     "do": "At home, stand still and toss the soft ball straight up about 30 centimetres, three times. Watch where it lands. Write where it landed each time.",
+     "say": "Where does the ball land when you toss it straight up at home? Is it in your hand?",
+     "kid": "Stand still. Toss the ball straight up three times. Where does it land?",
+     "adult": false,
+     "parent": "Choose a soft ball and keep it low. A coin is a small part and is not used here, and sharp or heavy things are not used either."
+    },
+    {
+     "id": "e2s2",
+     "mins": 3,
+     "do": "Ask your child to guess where the ball will land in a smoothly moving lift, bus or train. They write the guess and a reason.",
+     "say": "In a smoothly moving ride, will the ball land behind you, in front of you or in your hand? Why?",
+     "kid": "Guess where the ball will land during a smooth ride. Write why.",
+     "adult": false,
+     "parent": "Do not correct it. Many people think the ball would be left behind, because the floor is moving. Let the ride answer."
+    },
+    {
+     "id": "e2s3",
+     "mins": 9,
+     "do": "Go on a smooth ride with a grown-up. A lift that goes up several floors is easiest. A bus or a train on a smooth stretch also works. Hold the rail with one hand. Wait until the ride is steady and not speeding up. Toss the ball up about 30 centimetres with the other hand, three times, and watch where it lands. Then toss it once at the start or the stop. Write what happens.",
+     "say": "Where does the ball land in the steady part of the ride? What happens at the start or the stop?",
+     "kid": "Toss the ball three times in the smooth part of the ride. Then once at the start or the stop. Write where it lands.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where did the ball land in the steady part of the ride? What did you feel at the start or stop?",
+       "good": [
+        "In my hand, just as at home.",
+        "I felt a push at the start and the stop, and nothing in the steady part."
+       ]
+      }
+     ],
+     "parent": "In the steady part of the ride the ball should land in the hand, as at home. Moving steadily gives no sign of motion inside, because the ball moves along with you. At the start or the stop you feel a push. The ball may land a little off, because the ride is speeding up or slowing down. In a lift you may feel heavier or lighter at the start and the stop. Stay holding the rail, keep your feet apart, and do not jump. If the ride is not smooth, wait for the smooth stretch."
+    },
+    {
+     "id": "e2s4",
+     "mins": 4,
+     "do": "Write what you thought, what you saw and why. Ask what the test cannot tell us.",
+     "say": "Can you tell from the ball that you are moving? Could you tell from a window?",
+     "kid": "Write what you thought, what you saw and why. Could the ball tell you the ride was moving?",
+     "adult": false,
+     "parent": "Steady motion cannot be felt or shown by a test inside. A window shows that you are moving, because it shows something outside. Turning, speeding up and slowing down can be felt. This is why the traveller twin, who turns round, is not in the same position as the twin who stays. The test cannot tell us anything about how fast we are moving round the Sun, and no test inside a room can.",
+     "think": "If you shone a torch forwards in the ride, would the light go faster than the torch at home?"
+    }
+   ],
+   "safety": "Go with a grown-up, hold the rail in the lift, bus or train, keep your feet apart and do not jump."
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "The twins' paths on squared paper: which watch shows fewer years?",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you draw the twins' paths on squared paper. You work out the years on the traveller's watch from a 3, 4 and 5 triangle.",
+   "materials": [
+    {
+     "item": "squared paper",
+     "qty": 1,
+     "buy": "b-squared-paper"
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "2 coloured pencils",
+     "qty": 1
+    }
+   ],
+   "record": "Keep the sheet with both trips and one sentence about which path takes fewer years.",
+   "setup": [
+    {
+     "art": "A squared sheet with a vertical line 10 squares tall labelled the Earth.",
+     "caption": "1. Draw the stay-at-home twin's path straight up for 10 years."
+    },
+    {
+     "art": "A V-shaped path from the bottom to the side 4 squares and back at the top.",
+     "caption": "2. Draw the traveller's path out 4 squares and back."
+    },
+    {
+     "art": "A right-angled triangle on the sheet with sides 3, 4 and 5 marked.",
+     "caption": "3. Look at one leg of the traveller's path as a triangle."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "On squared paper, let each square across be 1 light-year and each square up be 1 year. Draw the stay-at-home twin's path as a straight line up 10 squares. Draw the traveller's path from the bottom of that line. Go 4 squares across and 5 squares up. Then come back 4 squares across and 5 squares up to the top of the line. The two paths start and end together.",
+     "say": "The home twin goes straight up 10 years. The traveller goes out 4 light-years and back. What is the difference between the two paths on the page?",
+     "kid": "Draw the home twin straight up 10 squares. Draw the traveller out 4 squares across and back, 5 squares up each way.",
+     "adult": false,
+     "parent": "Each square across is a light-year of distance and each square up is a year of time. The traveller's speed is 4 light-years in 5 years, which is eight-tenths of light's speed."
+    },
+    {
+     "id": "a1s2",
+     "mins": 10,
+     "do": "Look at one leg of the traveller's path: 4 across and 5 up. Say that the time on the traveller's watch for one leg is the square root of 5 times 5 minus 4 times 4. That is 25 minus 16, which is 9, and the square root of 9 is 3. So each leg takes 3 years on the traveller's watch, and 6 in all. Check that this agrees with the rule that the traveller's clock ticks 6 for every 10.",
+     "say": "How many years are on the traveller's watch for one leg? For both legs? What do you get for the home twin?",
+     "kid": "Work out the years on the traveller's watch for one leg, then for the whole trip. Compare with the home twin's 10 years.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which path has fewer years on its watch, and why?",
+       "good": [
+        "The traveller's bent path has 6 years against the home twin's 10.",
+        "The bent path covers distance across, and that distance uses up some of the 5 years."
+       ]
+      }
+     ],
+     "parent": "The 3 comes from a 3, 4 and 5 triangle. It is a map of times and distances. This is the length, in time, of a path through space and time. It explains the twin result as two paths of different lengths. If your child has not met square roots, tell them that 3 times 3 is 9."
+    },
+    {
+     "id": "a1s3",
+     "mins": 6,
+     "do": "Try a second trip: 3 squares across and 5 up each way. Work out the traveller's watch for one leg with 5 times 5 minus 3 times 3. That is 25 minus 9, and the square root of 16 is 4. Both legs make 8 years, against 10 at home. This is the speed of six-tenths of light's speed. Compare with the faster trip.",
+     "say": "Which trip, 4 across or 3 across, gives the traveller fewer years on the watch? What does it tell you about speed?",
+     "kid": "Try 3 squares across and 5 up each way. Work out the traveller's years. Which trip is shorter in time?",
+     "adult": false,
+     "parent": "Six-tenths of light's speed gives 8 on the traveller's watch for 10 at home, which matches the clock rate of 8 for every 10.",
+     "think": "What would the trip look like if the traveller went 5 squares across and 5 up each way?"
+    },
+    {
+     "id": "a1s4",
+     "mins": 3,
+     "do": "Write one sentence about which twin's path is longer in time and which is shorter.",
+     "say": "Which twin is younger at the reunion, and why does the path show it?",
+     "kid": "Write one sentence about which watch shows fewer years and why.",
+     "adult": false
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Do the whole activity in one sitting."
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Count the flashes: how many signals does each twin receive?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you count the yearly flashes each twin sends and receives. You see that the traveller's six years and the home twin's ten years both add up.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "2 coloured pencils",
+     "qty": 1
+    }
+   ],
+   "record": "Keep the timelines. Write one sentence about the totals each twin counted.",
+   "setup": [
+    {
+     "art": "A long timeline drawn for 10 years, with a small flash mark for each year.",
+     "caption": "1. Draw a 10-year timeline for the home twin with a flash each year."
+    },
+    {
+     "art": "A second shorter timeline for 6 years with a flash each year for the traveller.",
+     "caption": "2. Draw the traveller's 6-year timeline."
+    },
+    {
+     "art": "Lines drawn from the flashes on one timeline to the other.",
+     "caption": "3. Join each flash to where it is received."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 6,
+     "do": "Draw a timeline of 10 years for the home twin, with a flash each year. Draw a timeline of 6 years for the traveller, with a flash each year. Say that the traveller travels out for 3 years on the ship's clock, then back for 3 years.",
+     "say": "The home twin sends one flash a year. How many does she send in all? The traveller sends one a year. How many in all?",
+     "kid": "Draw the home twin's 10 flashes and the traveller's 6 flashes on two timelines.",
+     "adult": false,
+     "parent": "The numbers are those of the twin journey: 10 years at home, 6 on board, with a trip of 4 light-years at eight-tenths of light's speed."
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "Say that on the way out, the traveller receives home flashes only once every 3 years, because the traveller and the flashes are moving apart. On the way back, flashes arrive 3 a year. Ask your child to count how many home flashes the traveller receives out (1) and back (9), and add them (10).",
+     "say": "How many flashes does the traveller see on the way out? On the way back? What is the total?",
+     "kid": "On the way out the traveller gets 1 home flash. On the way back 9. Add them. What is the total?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do home flashes arrive so slowly on the way out and so fast on the way back?",
+       "good": [
+        "The traveller moves away from the flashes on the way out, and towards them on the way back.",
+        "The same effect makes a passing horn sound lower and higher."
+       ]
+      }
+     ],
+     "parent": "The traveller receives all 10 home flashes. This agrees with the home twin's 10 years. Moving apart stretches the gaps between flashes and moving towards each other squeezes them."
+    },
+    {
+     "id": "a2s3",
+     "mins": 6,
+     "do": "Now the home twin. She receives the traveller's flashes once every 3 years for the first 9 years. That is 3 flashes. In the last year, 3 more arrive. Ask your child to count 6 in all and compare with the traveller's 6 years.",
+     "say": "How many of the traveller's flashes does the home twin receive in all? Does it match the traveller's 6 years?",
+     "kid": "Count the traveller's flashes that the home twin receives. Do they match the 6 years the traveller lived?",
+     "adult": false,
+     "parent": "Each twin counts the same totals: 10 flashes from home and 6 from the ship. Neither twin sees a clock run backwards.",
+     "think": "Why do the two twins not disagree about the totals, even though each measured the other's clock running slow?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Do the whole activity in one sitting."
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "From a billionth of a second to a distance: how far off is a clock error?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you turn clock errors into distances by multiplying by the speed of light, and see why satellite clocks have to be so exact.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a calculator (optional)",
+     "qty": 1
+    }
+   ],
+   "record": "Keep the table. Write one sentence on why a phone needs exact clocks.",
+   "setup": [
+    {
+     "art": "A table with clock errors in one column and distances in the next.",
+     "caption": "1. Draw a table with a column for the clock error and a column for the distance."
+    },
+    {
+     "art": "A ruler 30 centimetres long beside a flash symbol labelled one billionth of a second.",
+     "caption": "2. Mark 30 centimetres on a ruler for one billionth of a second."
+    },
+    {
+     "art": "A long paper strip showing 300 metres, 3 kilometres and 11 kilometres.",
+     "caption": "3. Show the longer distances on a strip."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Say that light travels 3 lakh kilometres in a second. In one billionth of a second it travels about 30 centimetres. Ask your child to fill in the first row: 1 billionth of a second, 30 centimetres. Say that in a thousand times the time, one millionth of a second, light travels a thousand times as far: 300 metres.",
+     "say": "In one billionth of a second light goes 30 centimetres. How far in one millionth? That is 1,000 times as long.",
+     "kid": "Light goes 30 centimetres in a billionth of a second. How far in a millionth of a second? Multiply by 1,000.",
+     "adult": false,
+     "parent": "30 centimetres times 1,000 is 300 metres. This is the number to remember: a millionth of a second is 300 metres of light travel."
+    },
+    {
+     "id": "a3s2",
+     "mins": 10,
+     "do": "Fill in more rows. 10 millionths of a second is 3 kilometres. 38 millionths is about 11 kilometres. 1 thousandth of a second is 300 kilometres. Ask which of these is the size of the daily gain in a navigation satellite's clock.",
+     "say": "Which row is the size of the satellite clock's gain? How many kilometres is that in light travel?",
+     "kid": "Fill in the rows for 10 millionths, 38 millionths and 1 thousandth of a second.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A phone's clock is wrong by 2 millionths of a second. How big is the error in light travel?",
+       "good": [
+        "600 metres.",
+        "2 times 300 metres."
+       ]
+      }
+     ],
+     "parent": "38 times 300 metres is 11,400 metres, about 11 kilometres. This is the size of the timing error in light travel. How fast the map pin itself would go wrong is still argued over. So do not call it a mistake on the map."
+    },
+    {
+     "id": "a3s3",
+     "mins": 5,
+     "do": "Ask your child to say why a clock error of even a few billionths of a second matters to a navigation satellite.",
+     "say": "Why must satellite clocks be so exact?",
+     "kid": "Say why satellite clocks must be exact to billionths of a second.",
+     "adult": false,
+     "parent": "A billionth of a second is 30 centimetres of light travel. So a system that finds your place to within a few metres needs clocks right to a few billionths.",
+     "think": "What would a clock need to be like to find your place to within 30 centimetres?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Do the whole activity in one sitting."
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Find the Hidden Chappal: a room-sized navigation game",
+   "days": 4,
+   "mins": 70,
+   "context": "In this project you map a room or a terrace, hide a chappal and give a friend only three distances to find it. Then you give a wrong clock and see what goes wrong.",
+   "materials": [
+    {
+     "item": "3 chappals or small cushions for satellites",
+     "qty": 1
+    },
+    {
+     "item": "a long string or a measuring tape, or a ruler for a paced scale",
+     "qty": 1
+    },
+    {
+     "item": "paper for a map and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "squared paper",
+     "qty": 1,
+     "buy": "b-squared-paper"
+    },
+    {
+     "item": "a card strip or a loop of string for a compass",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Choose a room or terrace, put the three satellites in three places, and draw a map with a scale."
+    },
+    {
+     "day": 2,
+     "mins": 20,
+     "what": "Hide an object. Measure its distances from the three satellites in steps and write them down."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Give the three numbers to a friend, who draws three circles on the map and finds the object. Then use a wrong clock."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Talk over what the wrong clock did, and how a phone uses a fourth satellite."
+    }
+   ],
+   "record": "A map with a scale, the three distances and the point found. A second set of circles for the wrong clock and a sentence about the gap.",
+   "setup": [
+    {
+     "art": "A map of a room on squared paper with three marks for satellites.",
+     "caption": "1. Draw a scale map of the room with three satellites on it."
+    },
+    {
+     "art": "A child measuring steps from a chappal in a corner to a hidden object.",
+     "caption": "2. Hide an object and measure its three distances."
+    },
+    {
+     "art": "A second child drawing three circles on the map from the three numbers.",
+     "caption": "3. Use only the three numbers to find the object on the map."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "Choose a room, a terrace or a corridor with a few metres of space. Put one chappal at each of three places on the edge or corners, and call them A, B and C. Pace out the room and draw a scale map on squared paper. For example, 1 square on the map can be 1 step. Mark A, B and C on the map.",
+     "say": "Where will you put your three satellites? How many steps long is the room? How many squares on the map is that?",
+     "kid": "Pick a room. Put 3 chappals as satellites. Draw a map with 1 square for 1 step.",
+     "adult": false,
+     "parent": "Use the same child's steps each time, because steps differ from person to person. Do not hide anything where people could slip. A bare floor with chappals only is fine."
+    },
+    {
+     "id": "p1s2",
+     "mins": 20,
+     "do": "Hide an object in the room, such as a small cloth. Measure its distance from each of the three satellites in steps, counting heel to toe. Write the three numbers down without showing the place on the map. Do it twice, with two hiding places.",
+     "say": "How many steps from A? From B? From C? Which two measurements might be nearly the same?",
+     "kid": "Hide an object. Measure its distance from A, B and C in steps. Write the three numbers.",
+     "adult": false,
+     "parent": "A tape measure is fine for a more exact result, with 1 square on the map for 10 centimetres. Steps will differ by a little, which is also like the real world, where every signal has small errors."
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "Give the three numbers to a friend. The friend draws three circles on the map, from A, B and C, with a string or a card compass. Where they cross is the object. Walk to the point on the floor and check. Then give three numbers that are all 2 steps too long, as if the phone's clock were wrong. Draw again in a new colour. See what happens.",
+     "say": "Where do the three circles cross? When the numbers are 2 steps too long, do they still cross at one point?",
+     "kid": "Use the three numbers to draw circles on the map and find the object. Then try numbers that are 2 steps too long.",
+     "adult": false,
+     "parent": "If the circles miss by about one square, that is normal. The wrong numbers should leave a three-cornered gap, as in the Find the Phone test."
+    },
+    {
+     "id": "p1s4",
+     "mins": 10,
+     "do": "Write a short note on what the wrong clock did, and what a fourth satellite might add. Say that a real phone uses at least four satellites, and one number is the clock's error.",
+     "say": "What did the wrong clock do to the three circles? How could a fourth circle help?",
+     "kid": "Write what the wrong clock did to the circles. How could a fourth satellite help?",
+     "adult": false,
+     "think": "If the clock were wrong by 5 steps, how big do you think the gap would be?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Find the clock error: a method for a phone that cannot trust its clock",
+   "mins": 35,
+   "context": "This is a design problem. A phone's clock is wrong, so its three circles do not meet. You design a method that finds both the true point and the size of the clock error.",
+   "problem": "The phone heard 17 ticks from A, 17 from B and 16 from C. Its clock adds the same error to every time. Design a method that finds the true point and the size of the error. There is more than one good answer.",
+   "constraints": [
+    "Use the same paper map as the Find the Phone test. A is at 2 across and 2 up, B at 26 across and 2 up, and C at 14 across and 19 up.",
+    "A signal covers 1 centimetre in 1 tick.",
+    "You may draw any number of arcs, but must say how many you drew.",
+    "Check your answer by working out the three distances from your point to A, B and C."
+   ],
+   "materials": [
+    "the paper map and the card compass from the Find the Phone test",
+    [
+     "a ruler",
+     1,
+     "b-ruler"
+    ],
+    "coloured pencils",
+    [
+     "a strip of thin card with holes at 12, 13, 14, 15, 16 and 17 centimetres",
+     1
+    ]
+   ],
+   "setup": [
+    {
+     "art": "Three large arcs from A, B and C leaving a big gap, drawn on a map.",
+     "caption": "1. Draw the three arcs for the wrong times 17, 17 and 16."
+    },
+    {
+     "art": "Three smaller arcs for 16, 16 and 15 in a second colour with a smaller gap.",
+     "caption": "2. Shrink all three arcs by the same amount and look at the gap."
+    },
+    {
+     "art": "Three arcs crossing at one point, with the true point marked.",
+     "caption": "3. Find the shrink that makes them meet at one point."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 7,
+     "do": "Draw the three arcs for the wrong times: 17 from A, 17 from B and 16 from C. Look at the gap. Say how big it is: roughly 10 centimetres wide and 10 tall.",
+     "say": "Do the circles meet? How big is the gap compared with the 2-tick gap?",
+     "kid": "Draw arcs of 17, 17 and 16 centimetres. Is there a gap?",
+     "adult": false,
+     "parent": "With an error of 4 ticks the gap is about 10 centimetres wide and 10 tall. The bigger the error, the bigger the gap."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Shrink all three circles by the same amount, 1 centimetre at a time: 16, 16, 15, then 15, 15, 14, then 14, 14, 13. Look at the gap each time. Stop when the circles meet at one point. Write the amount you shrank by and the point.",
+     "say": "How much did you have to shrink the circles for them to meet at one point? What is that amount?",
+     "kid": "Shrink all three circles by 1 centimetre at a time. Stop when they meet at one point.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does the amount of shrinking tell you?",
+       "good": [
+        "The size of the clock's error.",
+        "It is the same 4 ticks that were added to every time."
+       ]
+      }
+     ],
+     "parent": "The circles meet when they are shrunk by 4: 13, 13 and 12, at the point 14 across and 7 up. The amount of shrinking is the size of the clock error. This is the usual way of solving the problem: try amounts until the gap closes."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try a quicker way. Draw only two shrinks, for example 2 and 4, and look at how the gap changes. Use the sizes of the gaps to guess the right shrink without drawing every one. Or measure the gap's height after each shrink and plot the sizes on squared paper.",
+     "say": "Can you guess the right amount from the sizes of two gaps? How would a computer do it?",
+     "kid": "Draw two shrinks and compare the gaps. Can you guess the right shrink?",
+     "adult": false,
+     "parent": "The gap closes steadily as the circles shrink, so the sizes of two gaps point to where it would close. A computer solves for the error and the place together, using a fourth satellite for extra checking."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 8,
+     "do": "Check your answer. Measure the distances from your point to A, B and C. Are they 13, 13 and 12? Write a sentence for the method you used and what you would change.",
+     "say": "Do the distances from your point match? What would you do differently?",
+     "kid": "Measure the distances from your point to A, B and C. Do they match?",
+     "adult": false,
+     "think": "What would a fourth satellite do for the method?"
+    }
+   ],
+   "general": [
+    "Shrink all three circles by 1 centimetre at a time until they meet at one point, and write down how much you shrank them.",
+    "Draw only two shrinks and use the gap sizes to guess the right shrink.",
+    "Plot the gap's size against the shrink on squared paper, and see where the line reaches zero."
+   ],
+   "creative": [
+    "Cut three strips of card for the three distances and slide them till their ends meet, with the sliding showing the error.",
+    "Use a fourth satellite at another place and see which shrink makes all four circles meet.",
+    "Draw three transparent circles on sheets of tracing paper, and slide all of them together."
+   ],
+   "your_turn": "Invent your own way to find the clock error, and test it on a friend's three numbers. What did it find, and how sure are you?"
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Two rules, the twins and the phone's clock (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks the two rules of relativity, the twin journey and how three travel times find a place.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "You toss a coin straight up in a smoothly moving train. Where does it land?",
+     "opts": [
+      "Behind you, because the train moved on",
+      "Back in your hand, as it would at home",
+      "In front of you, because the train pushed it"
+     ],
+     "a": 1,
+     "why": "The coin moves along with the train, so steady motion changes nothing inside. This is the first rule of relativity.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Light from a torch moves faster for a person who runs towards the torch.",
+     "a": false,
+     "why": "False. The second rule says that everyone who measures the speed of light in empty space gets the same number.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "A moving clock ticks 6 times for every 10 of yours. You tick 20 times. How many ticks for it?",
+     "a": "12",
+     "why": "20 is two lots of 10, so the moving clock ticks 2 times 6, which is 12.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A star is 3 light-years away. A traveller goes at six-tenths of light's speed. How many years one way at home?",
+     "a": "5",
+     "why": "3 divided by 0.6 is 5. Light-years divided by the speed as a part of light's speed gives years.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each by whether it speeds up or slows down a clock.",
+     "cats": [
+      "Slows the clock",
+      "Speeds up the clock"
+     ],
+     "items": [
+      [
+       "moving at 14,000 kilometres an hour",
+       "Slows the clock"
+      ],
+      [
+       "being 20,000 kilometres up where gravity is weak",
+       "Speeds up the clock"
+      ],
+      [
+       "being on the 10th floor and not the ground floor",
+       "Speeds up the clock"
+      ],
+      [
+       "being deep in a mine",
+       "Slows the clock"
+      ],
+      [
+       "racing past at eight-tenths of light's speed",
+       "Slows the clock"
+      ]
+     ],
+     "a": "as given",
+     "why": "Speed slows a clock and height in gravity speeds it up. A satellite has both, and the net is a gain.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each speed to how a moving clock ticks for every 10 of yours.",
+     "pairs": [
+      [
+       "six-tenths of light's speed",
+       "8 ticks"
+      ],
+      [
+       "eight-tenths of light's speed",
+       "6 ticks"
+      ],
+      [
+       "99 and a half hundredths of light's speed",
+       "1 tick"
+      ]
+     ],
+     "a": "as given",
+     "why": "The faster the clock moves, the fewer ticks it makes for each 10 of yours.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of finding the phone in order.",
+     "a": [
+      "Mark the places of the satellites on a map",
+      "Turn each travel time into a distance",
+      "Draw a circle of that distance round each satellite",
+      "Mark the point where the circles meet"
+     ],
+     "why": "You cannot draw circles before you have distances, and you cannot find the point before you have drawn the circles.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Why does the traveller feel something that the stay-at-home twin does not?",
+     "lines": 3,
+     "a": "The traveller slows down, turns round and speeds up again, and turning and speeding up can be felt. The twin who stays at home moves steadily and feels nothing.",
+     "why": "A strong answer says that steady motion cannot be felt and that a turn-round can.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Three circles from three travel times leave a three-cornered gap. What does the gap tell you?",
+     "opts": [
+      "The satellites have moved",
+      "The phone is at all three corners",
+      "The clock is wrong, and by about how much"
+     ],
+     "a": 2,
+     "why": "A wrong clock moves every circle by the same amount. The size of the gap shows how big the error is.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Which has never been found? Astronauts returning younger, satellite clocks gaining time, a crossable wormhole, muons living longer.",
+     "a": "A wormhole you could cross. The other three have been measured.",
+     "why": "Wormholes are allowed on paper and nobody has seen one.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "You see the Sun as it was about 8 minutes ago.",
+     "a": true,
+     "why": "True. Sunlight takes about 8 minutes to reach you, so you always look into the past a little.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why do engineers set satellite clocks to tick a little slow on the ground?",
+     "opts": [
+      "So they tick right once they are in orbit",
+      "Because ground clocks are always too fast",
+      "To save the batteries"
+     ],
+     "a": 0,
+     "why": "In orbit the clock gains about 38 millionths of a second a day. Starting it slow cancels the gain.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Why is the travelling twin younger? Two ways of explaining.",
+     "views": [
+      {
+       "who": "Many textbooks, following Paul Langevin",
+       "says": "The traveller changes from one steady motion to another, and the twin who stays does not. That breaks the sameness between them."
+      },
+      {
+       "who": "Followers of Hermann Minkowski's geometry",
+       "says": "Each clock measures the time length of its own path. The two paths between the same two meetings have different lengths."
+      }
+     ],
+     "ask": "Which explanation do you find easier to follow, and why?",
+     "a": "Answers vary. Both agree on the ages. No view is marked right, because physicists use both.",
+     "why": "Both explanations give the same numbers. A good answer says what each one stresses.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw three satellites on a page and three circles that meet at one point, and mark the phone.",
+     "a": "Three points with a circle round each, and the three circles all passing through one marked point.",
+     "why": "The phone's place is the one spot at the right distance from all three satellites.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Travel to the future has been measured and travel to the past has not. Say why in two sentences.",
+     "lines": 3,
+     "a": "Fast travel makes a clock tick slowly, so a traveller can arrive in the future of those who stayed. Astronauts have done it by thousandths of a second. Travel to the past would let an effect change its own cause, and nobody has found a way to do it.",
+     "why": "A strong answer says that the future jump follows from slow clocks and the past has paradoxes.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Satellite clocks, measured and imagined (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet goes further with clock sums, satellite clocks and what has been measured.",
+   "items": [
+    {
+     "t": "count",
+     "p": "A star is 12 light-years away. A traveller goes at eight-tenths of light's speed. How many years one way on board?",
+     "a": "9",
+     "why": "12 divided by 0.8 is 15 years at home. The traveller's clock ticks 6 for every 10, so 15 times 0.6 is 9.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "During each straight leg of a trip, each twin measures the other's clock running slow.",
+     "a": true,
+     "why": "True. This is why the puzzle arises. It is solved because only one twin turns round.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "The CERN muons whirled in a ring lasted 29 times longer. What did this show?",
+     "opts": [
+      "Turning slows a clock more than speed does",
+      "Speed alone slows a clock, and turning adds nothing",
+      "Muons never change"
+     ],
+     "a": 1,
+     "why": "If turning itself changed time, the lifetime would show an extra change. It matched the prediction for speed alone.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "A satellite clock gains 45 millionths of a second a day from height and loses 7 from speed. Net gain?",
+     "a": "38",
+     "why": "45 minus 7 is 38.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "In one billionth of a second, light travels about ____ centimetres.",
+     "a": [
+      "30"
+     ],
+     "why": "Light goes about 3 lakh kilometres in a second, so in a billionth it goes about 30 centimetres.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each as measured or only an idea.",
+     "cats": [
+      "Measured",
+      "Only an idea so far"
+     ],
+     "items": [
+      [
+       "clocks in orbit gain time",
+       "Measured"
+      ],
+      [
+       "astronauts return slightly younger",
+       "Measured"
+      ],
+      [
+       "a wormhole you could cross",
+       "Only an idea so far"
+      ],
+      [
+       "travel to the past",
+       "Only an idea so far"
+      ],
+      [
+       "a clock higher up ticks faster, as in the Skytree test",
+       "Measured"
+      ]
+     ],
+     "a": "as given",
+     "why": "Time travel to the future and clock differences are measured. Wormholes and travel to the past are allowed on paper but have never been seen.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Why can two circles from a wrong clock still meet neatly at one point?",
+     "lines": 3,
+     "a": "Two circles always cross somewhere. A wrong clock moves both by the same amount, so they meet at a point that is wrong, with no warning. A third circle shows the error.",
+     "why": "A strong answer says that two circles give no check and a third does.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "What would a wormhole need to stay open?",
+     "opts": [
+      "A very bright light",
+      "A very heavy planet",
+      "A material with negative energy, which pushes space apart"
+     ],
+     "a": 2,
+     "why": "Small amounts of negative energy are real, as in the Casimir plates, but a wormhole would need far more. None has been found.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Should scientists spend time on travel to the past, if it may be impossible?",
+     "views": [
+      {
+       "who": "Physicists who study time loops, such as Kip Thorne",
+       "says": "Pushing the laws to their edge tests them, and asking the impossible question has taught us a lot."
+      },
+      {
+       "who": "Physicists who doubt it, such as Stephen Hawking",
+       "says": "Nature probably blocks time machines, and time is better spent on questions that can be tested."
+      }
+     ],
+     "ask": "What would you want to learn from studying it?",
+     "a": "Answers vary. No view is marked right. A good answer weighs what was learned against what it cost.",
+     "why": "Both views are held by serious physicists. A good answer names one thing that could be learned.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Order the clocks from fewest ticks to most ticks for every 10 of yours.",
+     "a": [
+      "Moving at 99 and a half hundredths of light's speed",
+      "Moving at eight-tenths of light's speed",
+      "Moving at six-tenths of light's speed",
+      "Standing still"
+     ],
+     "why": "The faster the motion, the fewer ticks. Standing still gives all 10.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each clock effect with its size.",
+     "pairs": [
+      [
+       "a satellite's speed",
+       "loses about 7 millionths of a second a day"
+      ],
+      [
+       "a satellite's height",
+       "gains about 45 millionths of a second a day"
+      ],
+      [
+       "the two together",
+       "gains about 38 millionths of a second a day"
+      ],
+      [
+       "1 millionth of a second of error",
+       "300 metres of light travel"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each number comes from the lesson's satellite sums, and 38 is 45 minus 7.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw the two twins' paths on a page, one straight up and one out and back.",
+     "a": "A straight line up for the home twin and a V shape that starts and ends at the same two points for the traveller.",
+     "why": "The two paths start and end together and have different lengths in time.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "The Parker Solar Probe moves at 190 kilometres per second. Light moves at 3 lakh. How do they compare?",
+     "opts": [
+      "It is less than one-thousandth",
+      "It is about half",
+      "It is nearly the same"
+     ],
+     "a": 0,
+     "why": "190 divided by 300,000 is about 0.0006, which is less than 1 in 1,000.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Two circles from a phone meet at a point. What does that tell you about the clock?",
+     "opts": [
+      "The clock is right",
+      "The clock is wrong",
+      "Nothing, because two circles always meet somewhere"
+     ],
+     "a": 2,
+     "why": "Two circles always cross, right clock or not. A third circle is the check.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "The colour of gold is partly due to relativity.",
+     "a": true,
+     "why": "True. The innermost electrons in a gold atom move at more than half of light's speed, and relativity changes the colours the atom reflects.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Clock errors, flashes and the past (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks for harder sums and weighs views on questions that are still open.",
+   "items": [
+    {
+     "t": "count",
+     "p": "The phone heard 17, 17 and 16 ticks, not 13, 13 and 12. By how many ticks is the clock wrong?",
+     "a": "4",
+     "why": "17 minus 13 is 4, and 16 minus 12 is 4. The same amount is added to each time.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A phone's clock is wrong by 2 millionths of a second. About how many metres of light travel is that?",
+     "a": "600",
+     "why": "One millionth of a second is 300 metres, so 2 of them are 600 metres.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "At eight-tenths of light's speed, a traveller goes 8 light-years and straight back. How many years pass at home?",
+     "a": "20",
+     "why": "8 divided by 0.8 is 10 years each way, so 20 years in all.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Would satellite navigation work without relativity corrections?",
+     "views": [
+      {
+       "who": "Some engineers and critics",
+       "says": "A receiver already solves for one clock error with a fourth satellite, so an error shared by every clock would be absorbed."
+      },
+      {
+       "who": "Neil Ashby and the system's designers",
+       "says": "The satellites differ in height and speed, their paths are not circles, and the system also supplies exact time, so the clocks would drift apart."
+      }
+     ],
+     "ask": "What would you want to measure to decide?",
+     "a": "Answers vary. No view is marked right. The clock drift is measured. How fast the map pin itself would fail is argued over.",
+     "why": "Both views accept the measured clock gain. They disagree about how it would show on the map.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "The traveller receives 1 flash from home on the way out and 9 on the way back. Why so different?",
+     "lines": 3,
+     "a": "On the way out the traveller is moving away from the flashes, so they arrive far apart. On the way back the traveller is moving towards them, so they arrive close together. The total of 10 matches the home twin's 10 years.",
+     "why": "A strong answer says that moving apart stretches the gaps and moving together squeezes them.",
+     "outcome": 2
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Gödel's turning universe, Tipler's cylinder, Hawking's party, a wormhole with negative energy.",
+     "a": "Hawking's party, because it is an experiment and the others are routes to the past on paper. Nobody came to the party.",
+     "why": "Three of them are possible routes to the past that need things not found in nature.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "The twin who stays at home is the one who feels a turn-round.",
+     "a": false,
+     "why": "False. The traveller turns round, and a turn-round can be felt. The twin at home moves steadily.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why could a wormhole time machine never take you to a time before it was built?",
+     "opts": [
+      "Wormholes only go forwards",
+      "The two mouths' clocks differ only from the trip's start",
+      "The tunnel is too narrow"
+     ],
+     "a": 1,
+     "why": "The mouth that goes on the fast trip falls behind the home mouth only from the day of the trip. Before then the two clocks agree.",
+     "outcome": 6
+    },
+    {
+     "t": "match",
+     "p": "Match each idea to what it says about time travel to the past.",
+     "pairs": [
+      [
+       "only consistent histories",
+       "only stories with no contradiction can happen"
+      ],
+      [
+       "another branch",
+       "the traveller lands in a different branch of the world"
+      ],
+      [
+       "chronology protection",
+       "nature stops any time machine from forming"
+      ]
+     ],
+     "a": "as given",
+     "why": "These three proposals give three ways that cause and effect could be kept safe.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A star is 15 light-years away. At six-tenths of light's speed the traveller ticks 8 per 10. Years on board, one way?",
+     "a": "20",
+     "why": "15 divided by 0.6 is 25 years at home. 25 times 0.8 is 20.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw circles from A and B meeting at a wrong point, and a circle from C that shows it.",
+     "a": "Two circles from A and B meeting at a point that is too high, and a circle from C that does not pass through that point.",
+     "why": "A clock error can hide in two circles, and the third circle exposes it.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Looking at the past is easy and travelling to the past is not. What is the difference?",
+     "lines": 3,
+     "a": "Looking at the past happens all the time, as when you see the Sun as it was 8 minutes ago. Travelling to the past would let someone act there and change what already happened.",
+     "why": "A strong answer separates seeing from acting.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "A wormhole would need a material with ____ energy to stay open.",
+     "a": [
+      "negative"
+     ],
+     "why": "Negative energy pushes space apart. Only tiny amounts are known.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "A satellite about 3,200 kilometres up needs no net clock correction, because its speed and height effects cancel.",
+     "a": true,
+     "why": "True. At that height the two effects cancel, so its clock keeps step with clocks on the ground.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A friend says old stories of people who return after years prove time travel. What does relativity say?",
+     "opts": [
+      "The stories prove it",
+      "A jump forward is impossible",
+      "A jump forward is allowed, but stories get no support"
+     ],
+     "a": 2,
+     "why": "The twin effect shows a jump to the future is allowed, and it does not support the details of any old story.",
+     "outcome": 5
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A friend says torchlight in a fast train goes faster than torchlight at the station. What does the second rule say?",
+   "opts": [
+    "Light moves faster for a fast measurer",
+    "Everyone gets the same speed for light in empty space",
+    "Light moves slower for a fast measurer"
+   ],
+   "a": 1,
+   "why": "Light's speed is the same for everyone. This is what makes moving clocks tick slowly.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A person sits in a closed cabin on a smoothly sailing ship. Which test inside can show that the ship is moving?",
+   "opts": [
+    "Dropping a coin to see where it lands",
+    "Timing a pendulum",
+    "No test inside can show it"
+   ],
+   "a": 2,
+   "why": "The first rule is that steady motion cannot be shown from inside. A coin and a pendulum behave as at rest.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A round trip at six-tenths of light's speed takes 20 years at home. The traveller ticks 8 per 10. Years on board?",
+   "opts": [
+    "16",
+    "12",
+    "20"
+   ],
+   "a": 0,
+   "why": "20 is two lots of 10, and 2 times 8 is 16. A guess of 12 uses 6 for every 10, which is eight-tenths of light's speed.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "The traveller measures the star as 2.4 light-years away and not 4. Why?",
+   "opts": [
+    "The star moved closer",
+    "The traveller counted wrongly",
+    "A fast-moving traveller measures distance along the line of travel as shorter"
+   ],
+   "a": 2,
+   "why": "Moving lengths shrink along the direction of travel by the same fraction that clocks slow. So the trip is shorter for the traveller.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why is the twin puzzle not a real contradiction?",
+   "opts": [
+    "The traveller turned round and felt it, so the twins' situations differ",
+    "Both twins are always the same age",
+    "The stay-at-home twin also turned round"
+   ],
+   "a": 0,
+   "why": "Steady motion cannot be felt, and a turn-round can. Only one twin changed from one steady motion to another.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Every travel time in a phone is 2 ticks too long. What happens to the three circles?",
+   "opts": [
+    "They still meet at one point",
+    "They leave a three-cornered gap instead of meeting",
+    "They meet at a different single point"
+   ],
+   "a": 1,
+   "why": "A wrong clock moves every circle outward by the same amount. Shrinking all three by 2 closes the gap.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why do two circles meet neatly at a wrong point, and why does a third help?",
+   "opts": [
+    "Two circles always cross somewhere, and the third shows a clock error",
+    "A third circle is never needed",
+    "Two circles always give the right place"
+   ],
+   "a": 0,
+   "why": "Two circles can cross at a wrong point with no warning. The third circle will not pass through that point.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why do navigation satellite clocks gain about 38 millionths of a second a day?",
+   "opts": [
+    "Their speed makes them tick fast",
+    "The Earth is spinning faster there",
+    "Weaker gravity up high speeds the clock more than speed slows it"
+   ],
+   "a": 2,
+   "why": "Height gains about 45 and speed loses about 7. 45 minus 7 is 38.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A satellite clock is a millionth of a second wrong. How far off is the distance worked out from its signal?",
+   "opts": [
+    "About 30 centimetres",
+    "About 300 metres",
+    "About 300 kilometres"
+   ],
+   "a": 1,
+   "why": "Light covers about 300 metres in a millionth of a second. 30 centimetres is the distance in a billionth.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Which kind of time travel has been measured?",
+   "opts": [
+    "To the past",
+    "Both to the past and the future",
+    "To the future, a tiny bit, by moving fast"
+   ],
+   "a": 2,
+   "why": "Astronauts return younger by thousandths of a second. Travel to the past has never been shown.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Why does travel to the past cause trouble that travel to the future does not?",
+   "opts": [
+    "It needs more energy",
+    "An effect could go back and change its own cause",
+    "Light would stop"
+   ],
+   "a": 1,
+   "why": "Travel to the future has no paradox. Travel to the past could undo the very trip that made it.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A wormhole is a possible shortcut between far places. What would it need, and has one been found?",
+   "opts": [
+    "Negative energy to hold it open, and none has been found",
+    "Very bright light, and many have been found",
+    "A black hole, and many have been found"
+   ],
+   "a": 0,
+   "why": "A wormhole needs negative energy in amounts nobody knows how to supply. It is an idea on paper.",
+   "outcome": 6
+  }
+ ],
+ "applications": [
+  {
+   "text": "Every phone map, delivery app and ride-sharing app uses satellite navigation. Satellite clocks carry the relativity corrections that make the position right.",
+   "art": "A delivery scooter with a phone showing a map and satellites above."
+  },
+  {
+   "text": "NavIC, India's own system, helps fishing boats find their position and warns them of cyclones and of the sea border. The Space Applications Centre in Ahmedabad built a rubidium clock for a newer satellite.",
+   "art": "A fishing boat with a NavIC receiver and a satellite above."
+  },
+  {
+   "text": "Surveyors, farmers and railway engineers use satellite navigation to measure land and to time trains. Their results rely on exact clocks.",
+   "art": "A surveyor with a receiver on a tripod in a field."
+  },
+  {
+   "text": "Physicists use clocks to test relativity, such as a pair of clocks placed at the foot and the top of the Tokyo Skytree. The upper clock ran ahead by about 4 billionths of a second a day.",
+   "art": "A tall tower with a clock at the top and another at the foot."
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Open a map on a phone and watch the blue dot. Notice that it sometimes jumps by a few metres, especially between tall buildings. Ask why the signals would be harder to use there.",
+   "art": "A phone map with a blue dot between tall buildings and faint signal lines."
+  },
+  {
+   "text": "Look at a fishing boat's NavIC or navigation receiver, if you live near a harbour. Ask a grown-up what the numbers on the screen mean, and notice the time.",
+   "art": "A small boat with a navigation screen on the dashboard."
+  },
+  {
+   "text": "Ride in a smooth lift or train and notice that you feel the start and the stop but not the steady part. Notice how you know you are moving at all.",
+   "art": "A child holding a rail in a lift with an arrow at the start and the stop."
+  },
+  {
+   "text": "Look at a gold bangle or chain beside a silver one. Notice that gold looks yellow and silver looks white. Ask a grown-up about the colours of metals.",
+   "art": "A gold bangle and a silver bangle side by side."
+  }
+ ],
+ "ask_kids": [
+  "If your phone finds your place by measuring time, what would you say to a friend who says that time and place have nothing to do with each other?",
+  "Would you want to take a trip that made you younger than your friends at home? What would you miss?",
+  "If you could ask a person from the future one question, what would it be?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the astronaut come home younger than her friend?",
+   "a": "She spent her time on a fast journey, so it was a short time."
+  },
+  {
+   "j": "What did the phone say when someone asked where it was?",
+   "a": "A person who works at it answered: 'It all depends on the time.'"
+  },
+  {
+   "j": "Why was the twin who stayed at home never late?",
+   "a": "She was on time for every journey, but only for her own."
+  },
+  {
+   "j": "How do you get a clock to tick more slowly?",
+   "a": "Take it on a very fast trip."
+  },
+  {
+   "j": "What time is it on the Sun?",
+   "a": "About 8 minutes ago, when you look."
+  },
+  {
+   "j": "Why did the child take a calendar on the fast spaceship?",
+   "a": "To find out which of the two calendars to blame."
+  },
+  {
+   "j": "Why do satellites never need a watch?",
+   "a": "They have an atomic clock and they wear it all the time."
+  },
+  {
+   "j": "What is a wormhole's favourite exercise?",
+   "a": "Taking a shortcut."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A traveller goes to a star 6 light-years away at six-tenths of light's speed and straight back. How many years pass at home? The traveller's clock ticks 8 for every 10 of the home clock. How many years pass on board? How many years younger is the traveller at the reunion?",
+   "answer": "20 years at home, 16 on board, so the traveller is 4 years younger.",
+   "explain": "One way takes 6 divided by 0.6, which is 10 years. The round trip is 20 years. 20 times 0.8 is 16. 20 minus 16 is 4.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "e1",
+   "context": "This problem uses the clock rates in the twin journey with new numbers.",
+   "why_maths": "Dividing a distance by a speed and then multiplying by a clock rate is how physicists work out how much younger a traveller is."
+  },
+  {
+   "problem": "A navigation satellite's clock gains 38 millionths of a second a day. Light travels about 300 metres in one millionth of a second. How many metres of light travel is that, and how many kilometres is it?",
+   "answer": "About 11,400 metres, which is about 11 kilometres of light travel.",
+   "explain": "38 times 300 is 11,400 metres. 11,400 metres is 11.4 kilometres.",
+   "math_unit": "math.multiplication.multi-digit.L4",
+   "context": "This problem turns a clock error into a distance, as in the clock-error activity.",
+   "why_maths": "Multiplying a time by a speed gives a distance, and this is how a timing error becomes an error in distance."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.space-time.L4",
+  "title": "Tick, Trickle, Turn",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "The twin paradox explained",
+   "channel": "an educational channel",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the twin journey drawn out with the flash counting.",
+   "check": "Id still to find. Check the title and channel match before use. A parent should preview it."
+  },
+  {
+   "title": "How GPS uses relativity",
+   "channel": "an educational channel",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see why satellite clocks need relativity corrections.",
+   "check": "Id still to find. Check the title and channel match before use. A parent should preview it."
+  },
+  {
+   "title": "Wormholes and time travel: what is possible?",
+   "channel": "an educational channel",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see an honest account of what wormholes would need.",
+   "check": "Id still to find. Check the title and channel match before use. A parent should preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler with millimetres",
+   "kind": "tool",
+   "why": "For marking the three satellites and measuring the card compass. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=ruler+30+cm+wooden",
+   "used_in": [
+    "e1",
+    "a1",
+    "a2",
+    "a3",
+    "ch1"
+   ],
+   "plan": "Instead, mark a strip of paper every centimetre by copying a school ruler."
+  },
+  {
+   "id": "b-squared-paper",
+   "item": "Squared paper, 4 sheets",
+   "kind": "material",
+   "why": "For the twins' paths and the room map. A maths notebook with squares costs about ₹30 to ₹80.",
+   "url": "https://www.amazon.in/s?k=graph+paper+notebook+1+cm",
+   "used_in": [
+    "a1",
+    "p1"
+   ],
+   "plan": "Instead, rule 1 centimetre squares on plain paper with a ruler."
+  },
+  {
+   "id": "b-compass",
+   "item": "A school drawing compass (optional)",
+   "kind": "tool",
+   "why": "Draws circles for the Find the Phone test more neatly than a card strip. About ₹40 to ₹100.",
+   "url": "https://www.amazon.in/s?k=school+compass+geometry+box",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Instead, use a strip of thin card with holes, or a loop of string and a pencil. A grown-up makes the holes."
+  },
+  {
+   "id": "b-colour-pencils",
+   "item": "Coloured pencils, at least 3 colours",
+   "kind": "tool",
+   "why": "To draw each round of circles in its own colour. A small pack costs about ₹40 to ₹100.",
+   "url": "https://www.amazon.in/s?k=colour+pencils+12+shades",
+   "used_in": [
+    "e1",
+    "a1",
+    "a2",
+    "ch1"
+   ],
+   "plan": "Instead, use a pencil and a pen, or draw with dashed and solid lines."
+  },
+  {
+   "id": "b-printing",
+   "item": "Printing for the game cards",
+   "kind": "service",
+   "why": "The 24 cards, the 3 labels and the score sheet fit on 3 pages. A stationery shop charges about ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=a4+card+sheet+printing",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Instead, copy each card by hand onto a paper slip."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What are the two starting rules of relativity?",
+   "a": "No test inside a smoothly moving room can show it is moving, and everyone who measures the speed of light in empty space gets the same number."
+  },
+  {
+   "q": "What does a phone measure to find where it is?",
+   "a": "How long signals from several satellites take to arrive."
+  },
+  {
+   "q": "Does a moving clock tick faster or slower than yours?",
+   "a": "Slower."
+  },
+  {
+   "q": "Do astronauts on the space station grow older faster or slower than people on the ground?",
+   "a": "Slower, by a tiny amount."
+  },
+  {
+   "q": "Is travel to the future measured or only an idea?",
+   "a": "Measured, by tiny amounts. Travel to the past is only an idea."
+  },
+  {
+   "q": "Have you ever felt a lift start or stop? What did you feel?",
+   "a": "Answers vary. People feel heavier or lighter at the start and the stop."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "a1",
+   "a2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "a3",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

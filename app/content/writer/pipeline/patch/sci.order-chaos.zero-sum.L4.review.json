@@ -1,0 +1,195 @@
+{
+ "unit": "sci.order-chaos.zero-sum.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "story.text.2",
+   "value": "Farooq uncle came at ten, as always. He picked up a mango, sniffed the stalk end and put it down with a sigh. 'How much?'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.24",
+   "value": "'Two kilometres from the mother tree. A stone that falls under her own branches has no light and no room. For lakhs of years bats, monkeys and elephants have eaten mangoes and dropped the stones somewhere else. Nobody planned it. Trees whose fruit animals liked to eat had their stones carried furthest, and probably left the most young.'"
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "In 2011 Katharina Hamann, Felix Warneken and Michael Tomasello's team in Germany had pairs of children pull a board together to reach marbles. When one child ended with more, that child often handed marbles over to make the shares equal. Without the joint work, they did so much less often."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For centuries, rulers and merchants in Europe held that the world's wealth was a fixed heap of gold and silver. A country could grow rich only by making others poorer. This view, later called mercantilism, fitted what people saw: a coin in one purse is not in another. As early as the 1st century CE the Roman writer Pliny had grumbled that India was draining Rome's gold in return for pepper and other luxuries. In 1776 Adam Smith argued that wealth is what people make and exchange, so both sides of a trade can gain. In 1817 David Ricardo showed with a worked example that even a country worse at making everything gains by trading. In biology, Peter Kropotkin argued in 1902 that mutual help is as real as struggle, and in 1967 Lynn Margulis showed cooperation inside the cell itself. In 1928 John von Neumann gave zero-sum games their mathematics. In 1950 Merrill Flood and Melvin Dresher found the prisoner's dilemma, and in the 1980s Robert Axelrod's contests showed how cooperation can last."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "The adding test is small, and it reaches a long way. It shows that an opponent is someone a rule has placed against you. Change the rule or widen the count, and the same person is a partner. Your own body proves that this has happened before: bacteria who might have been eaten or might have killed their host became the power supply of nearly every animal, plant and fungus cell. If two can become one in a cell, the line between self and other is less fixed than it looks. Consciousness is the one ground from which all the players arise, and from there, what looks like many players is one whole meeting itself. Many scientists do not take that last step, and one such view is given below."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.1.item",
+   "value": "2 small steel katoris or bowls, one for the Game B bank and one for spare chana"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.4.item",
+   "value": "a banker who is not playing: a grown-up, an older child or a friend (with two people only, both play and one writes the sheet)"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "Chana and beans are a choking risk for children under 5. Keep them off the floor and away from little ones, and never put them in your mouth. Count them back into the tin when you are done. Do not use groundnuts if anyone at home has an allergy."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "Chana are a choking risk under 5. With only two people, both play. One of you writes the sheet and keeps count, and stops after round 10 without saying so beforehand."
+  },
+  {
+   "op": "set",
+   "path": "buy.1.why",
+   "value": "One for the Game B bank and one for spare chana. Most homes have them. About Rs 40 if you need more."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.3",
+   "value": "Take turns to offer a swap: one of your cards for one of theirs. A swap happens only if both players agree, neither player's own score goes down, and at least one score goes up."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.do",
+   "value": "Take turns to offer a swap, one card for one card. A swap happens only if both agree, neither score goes down and at least one goes up. Keep going until nobody can make a new offer."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.do",
+   "value": "Write each of these on its own strip. One: two children share one dosa, and one gets a bigger half. Two: two shopkeepers cut prices until neither makes a profit. Three: a child swaps a spare eraser for a spare sharpener. Four: two teams play a kabaddi match, and one team wins and the other loses. Five: two children carry a bench together. Six: two drivers both edge forward and block a crossing. Seven: a child teaches a friend a song. Eight: two friends pull at a toy until it tears. Nine: two classes share a hall, and one gets more minutes. Ten: two farmers share a tank, and each uses a little less so both crops live."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.do",
+   "value": "Pick a game or a situation where one person wins and others wait. For example, one swing for four children, or one remote for everyone at home. Write how long or how much each person gets. Write the total."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.1",
+   "value": "About 2,000 years ago, pepper from the Malabar coast of Kerala was traded by sea for gold and silver coins from Rome. Each side sent what it had plenty of."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "If a total can grow, a total can also shrink. Two children pull at one toy until it snaps. Each wanted the whole toy, and now each has a broken half. Add up: before, there was one working toy. After, there is none. This is a lose-lose, or negative-sum, game. On a jammed road, every driver edges forward to block the others, and the whole crossing locks. Each driver tried to gain a few seconds, and all of them lost twenty minutes. Wars are often the largest lose-lose games. Even the side that is said to win has lost lives, homes and years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Tit for Tat was a computer program. Do living beings behave this way? Vampire bats in Central and South America drink the blood of large animals at night. A bat who fails to feed for about three nights in a row will starve. In 1984 Gerald Wilkinson reported that a bat who has fed well will bring up some blood for a hungry roost-mate. Bats share most with those who shared with them before. The meal costs the giver a little and saves the receiver's life, so over many nights both gain. On coral reefs, including those of Lakshadweep, small fish called cleaner wrasses eat the parasites off bigger fish. The big fish gets cleaned, and the cleaner gets fed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.1",
+   "value": "Jungle babblers, the 'seven sisters' of Indian gardens, often take turns: one sits high and keeps watch while the others feed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Bats share with other bats. Some of the oldest win-wins are between completely different kinds of beings. Biologists call such a partnership a mutualism. Most land plants have fungi living on and in their roots. The fungus's fine threads reach far into the soil and bring back water and minerals. The plant makes sugar in the leaves and passes some down to the fungus. Dal plants such as tur and moong house bacteria called rhizobia in small lumps on their roots. The bacteria take nitrogen from the air and turn it into a form the plant can use. The plant feeds them sugar. Most fig trees, including the banyan and the peepal, depend on their own kind of tiny wasp for pollination. The wasps' young can grow nowhere but inside that fig."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "The deepest partnership of all is inside you. Almost every cell in your body holds hundreds of tiny bean-shaped parts called mitochondria. They release the energy from your food. In 1967 the American biologist Lynn Margulis argued that mitochondria were once free bacteria. Long ago, a larger cell took such bacteria in, and neither destroyed the other. The bacteria got shelter and food. The host got far more energy. Over time neither could live alone. More than a dozen journals turned her paper down before one printed it, and many biologists dismissed the idea. Later, mitochondria were found to carry their own small loop of DNA, much like that of bacteria. Margulis was right. The green parts of plant cells joined in the same way."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "The deepest partnership of all is inside you. Almost every cell in your body holds hundreds of tiny bean-shaped parts called mitochondria. They release the energy from your food. In 1967 the American biologist Lynn Margulis argued that mitochondria were once free bacteria. Long ago, a larger cell took such bacteria in, and neither destroyed the other. The bacteria got shelter and food. The host got far more energy. Over time neither could live alone. More than a dozen journals turned her paper down before one printed it, and many biologists dismissed the idea. Later, mitochondria were found to carry their own small loop of DNA, much like that of bacteria. Margulis was right about mitochondria. The green parts of plant cells joined in the same way."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "Locust numbers can stay low for years and then rise very many times over in a few months."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.0.explanation",
+   "value": "She argued from experiments with balls dropped into soft clay, done by Willem 's Gravesande, which she used, that a moving thing carries a quantity that grows with the square of its speed and is never lost. This was a step towards the idea of energy."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "Two groups of schoolchildren who share one auto burn less fuel than two autos would. The saving is real, and no law of physics is bent."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "Huxley's picture of a fight is a natural one for human minds. Psychologists find that people often assume a pie is fixed without checking. In 2010 Daniel Meegan reported experiments in which people, shown that many of something had already been given out, expected fewer to be left, though no limit had been set. He called this zero-sum bias. It appears in many places. Children think a friend's new friend means less friendship for them. Grown-ups think a job for a newcomer must mean a job lost by someone else. Sometimes the pie really is fixed. Often it is not. Knowledge is the clearest case: when you teach a friend to fold a paper boat, you both can fold one."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "If a game's total depends on its rules, the rules can be rebuilt. A person whose kidneys have failed needs a kidney from a donor whose blood matches. A person may wish to give a kidney to a relative or friend and not match. Another pair may be stuck the same way. The economist Alvin Roth and his colleagues designed a swap: each donor gives to the other pair's patient. Both patients can get a kidney. Chains of such swaps now join many families at once, and Indian hospitals do them too. Roth shared the Nobel Prize in 2012. Cooperatives rebuild games as well. In Kerala the Kudumbashree network, begun in 1998, joins lakhs of women in small neighbourhood groups that save, lend and run businesses together."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.p",
+   "value": "Two players who care only about their own chana meet once and cannot punish each other. What does the arithmetic of Share or Keep favour?"
+  },
+  {
+   "op": "set",
+   "path": "applications.6",
+   "value": "Game theory is used to study how to share a river or a power grid between neighbouring states, so that each state sees a gain in joining the plan."
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.j",
+   "value": "Why do mycorrhizal fungi make good business partners?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.a",
+   "value": "Their deals are all in the roots."
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.j",
+   "value": "What is a lichen, in one line?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.a",
+   "value": "A fungus and an alga sharing one rock and one body."
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.j",
+   "value": "Why did a Share or Keep game between two chana lovers end with both piles so small?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.a",
+   "value": "Both reasoned that keeping pays, and both did. The total did not grow."
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.j",
+   "value": "Why is one tiger's meal a poor way to judge a forest?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "One meal looks zero-sum, but the forest takes a whole year to add up."
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.j",
+   "value": "Why do vampire bats that share a meal tend to be fed back later?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.a",
+   "value": "Sharing today is a good way to be fed tomorrow."
+  }
+ ]
+}
