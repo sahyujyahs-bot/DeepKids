@@ -84,14 +84,14 @@ Common salt is made of two kinds of atom, sodium and chlorine. In salt each sodi
 - e.g. The square corner you see on the grain is the same square corner that sits between its ions, repeated about a million times.
 - e.g. Potassium chloride, sold as low-sodium salt, stacks in the same way and also grows cubes.
 - **William Henry Bragg and his son William Lawrence Bragg, in England in 1913:** They worked out this arrangement from X-ray measurements. It showed that salt has no separate pairs of one sodium and one chlorine. The whole grain is one joined pattern.
-- **Henry Armstrong, a senior British chemist, in a letter to the journal Nature in 1927:** Chemists had long pictured salt as made of small separate molecules. Armstrong wrote that the Braggs' chessboard of atoms offended common sense. Later measurements all agreed with the Braggs.
+- **Henry Armstrong, a senior British chemist, in a letter to the journal Nature in 1927:** Chemists had long pictured salt as made of small separate molecules. Armstrong wrote against the Braggs' chessboard of atoms, which went against the chemistry he knew. Later measurements all agreed with the Braggs.
 ### Many crystals split along flat sheets of the lattice · *defined*
 **Definition:** Cleavage is the splitting of a crystal along flat planes where the hold between layers of atoms is weakest.
 
 A lattice has layers. In some crystals the hold between two layers is weaker than the hold inside each layer. Press or tap such a crystal, and it parts between layers and leaves a flat, shiny face. This is called cleavage. Salt cleaves in three directions that meet at square corners, so crushed salt makes smaller boxes. Mica cleaves in one direction only, so it peels into thin clear sheets. Not every crystal does this. In quartz the hold is nearly equal in every direction, so quartz breaks with curved surfaces. A flat break is a strong clue that a solid is a crystal. A curved break does not prove that it is not one.
 - e.g. Mica from the mines of Jharkhand and Andhra Pradesh peels into sheets thinner than paper.
 - e.g. Diamond cutters in Surat study a rough diamond for days to find the planes along which the stone will split cleanly.
-- e.g. Slate roof tiles and the Kadapa stone slabs used for floors and shelves split flat for a related reason: their tiny crystals lie in layers.
+- e.g. Slate roof tiles split flat because their tiny mica flakes lie in layers. Kadapa stone slabs, used for floors and shelves, also split into flat slabs along their layers.
 ### The same atoms stacked in two different patterns make two different materials · *defined*
 **Definition:** Diamond and graphite are both pure carbon. They differ only in how the carbon atoms are arranged.
 
@@ -102,14 +102,14 @@ The grey core of a pencil is mostly graphite. Graphite is made of carbon atoms a
 ### No real crystal is perfect, and a few stray atoms can give a gem its colour · *defined*
 **Definition:** A crystal defect is a place where the pattern is broken: a missing atom, an extra atom, an atom of another kind, or a row out of step.
 
-A drawing of a lattice shows every atom in its place. A real crystal always has faults. Here an atom is missing. There an atom of another kind has taken a seat. These faults are called defects, and they change what a crystal does. Ruby and blue sapphire are the same crystal, made of aluminium and oxygen atoms. Pure, it is colourless. In a ruby about one aluminium atom in a hundred is replaced by a chromium atom, and the stone is red. In a blue sapphire a few atoms of iron and titanium do the work. So the colour that people pay for comes from the part of the crystal that is out of pattern.
+A drawing of a lattice shows every atom in its place. A real crystal always has faults. Here an atom is missing. There an atom of another kind has taken a seat. These faults are called defects, and they change what a crystal does. Ruby and blue sapphire are the same crystal, made of aluminium and oxygen atoms. Pure, it is colourless. In a ruby roughly one aluminium atom in a hundred, or fewer, is replaced by a chromium atom, and the stone is red. In a blue sapphire a few atoms of iron and titanium do the work. So the colour that people pay for comes from the part of the crystal that is out of pattern.
 - e.g. Pure quartz is clear. A little iron and natural radiation in the rock turn quartz into purple amethyst.
 - e.g. The chips in a phone work because makers add a few atoms of another element on purpose to very pure silicon crystals.
 - e.g. A metal bends without snapping because rows of atoms that are out of step can move through the crystal one step at a time.
 ### Metals are crystals too, made of many small grains · *defined*
 **Definition:** A piece of metal is usually polycrystalline: it is made of many small crystals, called grains, that meet at grain boundaries.
 
-A steel tumbler does not look like a crystal. It has no flat faces and it can be pressed into any shape. But its atoms are stacked in order. The order runs for only a short way, often less than the width of a hair. Then a new patch begins with its rows pointing another way. Each patch is one crystal, called a grain. You can see grains with your own eyes on a new galvanised iron bucket or roofing sheet. The feathery patches on its surface are single crystals of zinc, each a centimetre or more across. Metal workers change the size of the grains by heating, cooling and hammering. Small grains usually make a harder metal.
+A steel tumbler does not look like a crystal. It has no flat faces and it can be pressed into any shape. But its atoms are stacked in order. The order runs for only a short way, often less than the width of a hair. Then a new patch begins with its rows pointing another way. Each patch is one crystal, called a grain. You can sometimes see grains with your own eyes on a new galvanised iron bucket or roofing sheet. The feathery patches on its surface are single crystals of zinc, each a centimetre or more across. Metal workers change the size of the grains by heating, cooling and hammering. Small grains usually make a harder metal.
 - e.g. A blacksmith who heats a sickle and plunges it in water is changing its crystals, though the sickle keeps its shape.
 - e.g. More than 2,000 years ago, smiths in South India made a steel in small clay crucibles. Blades forged from it showed wavy lines made by bands of very hard tiny crystals. Traders far away called it wootz, from a South Indian word for steel.
 - e.g. Old brass door handles polished by many hands sometimes show their grains as a faint patchwork.
@@ -125,7 +125,7 @@ Window glass is made mostly from sand. Sand grains are quartz, a crystal of sili
 ### What glass really is remains an unsolved problem · *debated*
 **Definition:** The glass transition is the gradual change by which a cooling liquid becomes too stiff to flow, without forming a crystal. Physicists do not agree on how to explain it.
 
-A photograph of the atoms in glass looks like a photograph of the atoms in a liquid. Yet one holds its shape for thousands of years and the other pours. Nothing sudden happens between the two. As a glass-forming liquid cools, it becomes thicker and thicker, by a million million times or more, with almost no change in how its atoms are arranged. Nobody has a complete explanation for this. In 1995 the physicist Philip Anderson called it probably the deepest unsolved problem in the science of solids. It is still open. So here is a plain fact: you look through windows every day, and science cannot yet fully say what kind of thing a window is.
+A photograph of the atoms in glass looks like a photograph of the atoms in a liquid. Yet one holds its shape for thousands of years and the other pours. Nothing sudden happens between the two. As a glass-forming liquid cools, it becomes thicker and thicker, by a million million times or more, with almost no change in how its atoms are arranged. Nobody has a complete explanation for this. In 1995 the physicist Philip Anderson wrote that it may be the deepest and most interesting unsolved problem in the theory of solids. It is still open. So here is a plain fact: you look through windows every day, and science cannot yet fully say what kind of thing a window is.
 - e.g. Honey that is cooled far below freezing becomes hard and brittle like glass, without forming crystals.
 - e.g. Some metals, cooled extremely fast, also freeze without a lattice. These metallic glasses are used in some transformer cores.
 - **Physicists who see glass as a liquid that ran out of time:** On this view glass is simply a liquid whose flow has become too slow to notice. Given long enough, it would rearrange. There is no new state of matter, only a very long wait.
@@ -157,16 +157,16 @@ You can see this with a cloth. In a dark room, look at a small LED torch across 
 A crystal does to X-rays what the cloth does to torch light. In 1912 Max von Laue in Munich guessed this. Walter Friedrich and Paul Knipping tested it for him by sending X-rays through a blue crystal of copper sulphate onto a photographic plate. The plate showed a ring of sharp spots. That one picture proved two things: X-rays are waves, and crystals are lattices. Within a year, William Lawrence Bragg, aged 22, found a simple rule. It links the angle of each spot to the distance between sheets of atoms. With his father, he used the rule to work out the stacking in salt and in diamond. The spots do not look like the crystal. The stacking has to be worked out from them by calculation.
 - e.g. Widely spaced sheets of atoms give spots close together, and closely spaced sheets give spots far apart, just as with coarse and fine cloth.
 - e.g. Lawrence Bragg shared the Nobel Prize in Physics in 1915, aged 25. He is still the youngest person to win it.
-- e.g. A grain of salt gives a few dozen spots. A crystal of a protein can give hundreds of thousands.
+- e.g. A simple crystal such as salt gives a small, neat set of spots. A crystal of a large protein can give tens of thousands.
 - **William Henry Bragg, the father, before 1912:** He had argued that X-rays were tiny particles, because they knock electrons out of atoms one at a time. The spots showed that they behave as waves. Physics later found that light of every kind shows both behaviours.
 ### Dorothy Hodgkin worked out the shapes of penicillin, vitamin B12 and insulin · *defined*
 **Definition:** Dorothy Crowfoot Hodgkin (1910 to 1994) was a British chemist who used X-ray crystallography to find the arrangement of atoms in large molecules made by living beings.
 
 Salt has two kinds of atom in a simple pattern. The molecules of living beings have hundreds or thousands of atoms. Most chemists thought X-rays could never untangle them. Dorothy Hodgkin did it, three times. In 1945 she found the arrangement of the atoms in penicillin, a medicine that kills bacteria. Knowing the shape helped chemists to make new medicines of the same family. In 1956 she published the structure of vitamin B12, which has about 90 atoms apart from hydrogen. She first photographed crystals of insulin, the body's sugar-controlling molecule, in 1934. She solved them in 1969, after 34 years. She won the Nobel Prize in Chemistry in 1964. From her twenties her hands were bent by a painful joint disease, and she went on mounting tiny crystals herself.
 - e.g. Each structure needed many thousands of sums. Hodgkin was among the first chemists to use early computers for them.
-- e.g. Insulin has nearly 800 atoms. People with diabetes who take insulin today use forms designed with the help of that structure.
-- e.g. As a girl she grew crystals at home, and at sixteen she was given a book for children by William Henry Bragg about atoms and crystals.
-- **Chemists who doubted her penicillin structure in the 1940s:** Her X-ray result showed a small, strained ring of four atoms that several leading chemists thought could not exist in such a molecule. They preferred another arrangement from their chemical tests. Later work agreed with the X-rays.
+- e.g. Insulin has nearly 800 atoms, counting hydrogen. Some of the insulins that people with diabetes take today were designed with help from that structure.
+- e.g. As a girl she grew crystals at home, and as a teenager she was given a book by William Henry Bragg about atoms and crystals.
+- **Chemists who doubted her penicillin structure in the 1940s:** Her X-ray result showed a small, strained ring of four atoms that several leading chemists thought could not exist in such a molecule. They preferred another arrangement from their chemical tests, and Hodgkin's team had to show their X-ray result was right. Later work agreed with the X-rays.
 ### X-ray patterns showed the shapes of DNA, of the body's ropes and of the cell's protein makers · *defined*
 **Definition:** Many of the molecules that do life's work can be made to form crystals or ordered fibres, and X-ray patterns from these reveal their shapes.
 
@@ -182,14 +182,14 @@ Hodgkin was one of many. In 1929 Kathleen Lonsdale, born in Ireland, showed with
 In 1935 the American chemist Wendell Stanley purified the viruses who cause a mottled disease in tobacco leaves. To his surprise they packed into fine needle-shaped crystals, like a salt. The crystals could be kept in a bottle. When he dissolved them and rubbed them on a healthy leaf, the viruses infected the plant and multiplied. Until then, most people held that only dead matter forms crystals. Here was something that could be stored like a mineral and could reproduce like a living being. Science has no agreed definition of life, and viruses sit on the edge of every definition that has been tried. Crystals of viruses also gave X-ray scientists a way to work out virus shapes.
 - e.g. X-ray work on crystals of the virus who causes polio, done in 1985, showed their coat of sixty repeated parts.
 - e.g. A virus outside a cell does nothing that can be measured. Inside a cell, the same virus takes over the cell's machinery and makes thousands of copies.
-- **Biologists who do not count viruses as living:** Viruses have no cells, take in no food and cannot copy themselves alone. On this view viruses are very complicated chemicals that living cells are tricked into copying.
+- **Biologists who do not count viruses as living:** Viruses have no cells, take in no food and cannot copy themselves alone. On this view viruses are very complicated chemicals that living cells end up copying.
 - **Biologists who do count viruses as living:** Viruses carry genes, evolve and have family trees as cells do. Some giant viruses, found from 2003 onwards, have more genes than some bacteria. On this view a virus is alive when inside a cell and is like a seed when outside.
 - **Scientists who say the question is about our word:** Nature has no sharp line here. 'Living' is a label people made, and viruses show where the label stops fitting.
 ### Living beings build crystals of their own · *defined*
 **Definition:** Biomineralisation is the making of crystals by living beings, who control where each crystal starts, how large it grows and which way it points.
 
-Crystals are not only things that life is studied with. Living beings make them. About two-thirds of the weight of your dry bones is tiny plate-shaped crystals of a calcium mineral. Bone cells lay these crystals along ropes of collagen, so bone is both stiff and tough. A snail builds a shell from crystals of calcium carbonate, the same substance as chalk, glued in layers. Some bacteria who live in pond mud build a chain of magnetic iron crystals inside their one cell. The chain turns each bacterium like a compass needle along the Earth's magnetic field. Plants make crystals too. Colocasia, called seppankizhangu in Tamil and arbi in Hindi, holds bundles of needle-shaped crystals. These needles are a main cause of the itch when the raw plant touches skin or tongue.
-- e.g. The shiny inside of an oyster's shell is thousands of thin crystal tiles laid like bricks, which makes the shell far tougher than chalk.
+Crystals are not only things that life is studied with. Living beings make them. About two-thirds of the weight of your dry bones is tiny plate-shaped crystals of a calcium mineral. Bone cells lay these crystals along ropes of collagen, so bone is both stiff and tough. A snail builds a shell from crystals of calcium carbonate, the same substance as chalk, glued in layers. Some bacteria who live in pond mud build a chain of magnetic iron crystals inside their one cell. The chain turns each bacterium like a compass needle along the Earth's magnetic field. Plants make crystals too. Colocasia, called seppankizhangu in Tamil and arbi in Hindi, holds bundles of needle-shaped crystals. These needles are one cause of the itch when the raw plant touches skin or tongue.
+- e.g. The shiny inside of a pearl oyster's shell is thousands of thin crystal tiles laid like bricks, which makes the shell far tougher than chalk.
 - e.g. Salvatore Bellini in Italy described the magnetic bacteria in 1963, and his reports were little read. Richard Blakemore in the United States found them again in 1975.
 - e.g. A kidney stone is a crystal that grew in a body where no crystal was wanted.
 ### A pattern can be ordered and still never repeat: quasicrystals · *defined*
@@ -302,7 +302,7 @@ Ilango had no answer.
 
 'How long did it take?'
 
-'Thirty-four years.'
+'On and off, thirty-four years.'
 
 Ilango looked at the silk in his hand. He tried to imagine working backwards from the dots to the threads, with no way of ever checking by eye. 'How did she know she was right?'
 
@@ -314,15 +314,15 @@ Just then Mumtaz came down the street with her basket. She sold glass bangles, a
 
 'You cannot look through a bangle like cloth,' said Thenmozhi. 'But people have asked your question with X-rays. Glass gives no sharp spots. It gives one soft ring, like breath on a mirror.'
 
-'So glass says nothing,' said Mumtaz, a little hurt.
+'So glass shows nothing,' said Mumtaz, a little hurt.
 
-'Glass says, I have no weave,' said Thenmozhi. 'Its atoms hold hands, but in no pattern. That is an answer too. Look.' She took the cheap pressed-fibre bag that Mumtaz carried her change in, and held it up for Ilango. Through it the lamp was only a pale glow. No cross. No dots.
+'Glass shows that it has no weave,' said Thenmozhi. 'Its atoms are joined firmly, but in no pattern. That is an answer too. Look.' She took the cheap pressed-fibre bag that Mumtaz carried her change in, and held it up for Ilango. Through it the lamp was only a pale glow. No cross. No dots.
 
 Ilango looked from the bag to the silk and back. 'So the dots are not in the lamp,' he said slowly. 'And they are not really in the silk either. I cannot find them on the silk. They happen when the light goes through something that has an order.'
 
 'And only then,' said Thenmozhi.
 
-Mumtaz was still frowning at her bangle. 'Akka, the lady who worked for thirty-four years. She never saw the insulin weave. She only saw spots and sums. Did she really know it? Or did she know the spots?'
+Mumtaz was still frowning at her bangle. 'Akka, the lady who spent thirty-four years on it. She never saw the insulin weave. She only saw spots and sums. Did she really know it? Or did she know the spots?'
 
 Thenmozhi wound a loose thread round her finger before she answered. 'When I judge a sari in the dark, I do not see the threads either. In the morning I am never wrong. But she had no morning.' She shrugged. 'People make medicines today from her answer, and the medicines work. Is that the same as seeing? You tell me.'
 
@@ -337,7 +337,7 @@ The lamp at the corner flickered once. Then the street's power came back, and ev
 ## Games
 ### g1 · Pattern Detectives: a card game about crystals and glass (25 min)
 - **rules:** A starred card (★) has two fair answers. The back says which. A guess counts if it matches either answer.; Each player reads 6 cards in turn. With 2 players, use 12 cards. With 3 players, use 18. With 4 players, use all 24. Take the cards from the top of the shuffled pile.; The reader reads the front of a card aloud and does not look at the back until the guessers have chosen. The reader does not guess.; Each guesser puts one slip face down: A, B or C. When everyone has chosen, all turn their slips over together.; The reader turns the card over and reads the back aloud. Each guesser with a right slip takes 1 point.; If you think the back is wrong, say why. The table may agree to give you the point if your reason is good. This is how science works, too.; After everyone has read 6 cards, add up the points. The player with the most wins. If players tie, they share the win.
-- **Printable cards: 24 pattern cards, with the thing on the front and the answer on the back:** One grain of table salt, as small as a speck. (back: A: One crystal. All its sodium and chloride ions share one lattice.); A steel spoon. (back: B: Many small crystals. Its grains are far too small to see.); A window pane. (back: C: No repeating pattern. Glass is a solid with no lattice.); ★ A lump of kalkandu. (back: A or B. Either answer counts. Kalkandu is a few big sugar crystals grown together, so some people count one and some count several.); A clear boiled sweet. (back: C: No repeating pattern. A boiled sweet is sugar cooled quickly into a glass.); The grey core of a pencil. (back: B: Many tiny crystals of graphite, made of flat carbon sheets that slide.); A diamond ring's stone. (back: A: One crystal. All its carbon atoms hold four neighbours in one stack.); A sheet of mica that peels into thin layers. (back: A: One crystal. It peels because the lattice has weak layers.); Obsidian, the black volcanic stone that chips into sharp blades. (back: C: No repeating pattern. It is natural glass, made when lava cooled quickly.); A clear quartz stone from a riverbed. (back: A: One crystal of silicon and oxygen.); ★ A grain of beach sand. (back: A or B. Either answer counts. Many grains are one piece of quartz, and some are several crystals joined.); A granite slab in a kitchen or a temple floor. (back: B: Many crystals of several kinds of mineral grown together.); Honey cooled far below freezing until it is brittle. (back: C: No repeating pattern. It gets hard like glass without making a lattice.); A stick of white chalk. (back: B: Many tiny crystals of calcium carbonate pressed together.); A gold bangle. (back: B: Many small crystals of gold, called grains.); A crystal of phitkari (alum), the clear lump used in some homes. (back: A: One crystal with flat faces.); ★ A lump of rock salt as big as a walnut. (back: A or B. Either answer counts. A chunk can be one big crystal, or several cubes grown together.); A glass bangle. (back: C: No repeating pattern. Glass softens over a range of heat instead of melting at one point.); Dry bone. (back: B: Tiny crystals of a calcium mineral, laid along ropes of collagen.); A phone's silicon chip, before it is cut. (back: A: One large crystal, grown on purpose from a seed crystal.); A shell on the beach, such as a snail's shell. (back: B: Many tiny crystals of calcium carbonate laid in layers by the snail.); A solid block of ice from a home freezer tray. (back: B: Usually many small ice crystals frozen together.); A steel tumbler. (back: B: Many small crystals, called grains, pressed together.); Quartz sand left behind in a dry riverbed after a flood, glittering when it moves in the sun. (back: B: Many crystals. Each glint is a flat face of a tiny crystal of quartz catching the light.)
+- **Printable cards: 24 pattern cards, with the thing on the front and the answer on the back:** One grain of table salt, as small as a speck. (back: A: One crystal. All its sodium and chloride ions share one lattice.); A steel spoon. (back: B: Many small crystals. Its grains are far too small to see.); A window pane. (back: C: No repeating pattern. Glass is a solid with no lattice.); ★ A lump of kalkandu. (back: A or B. Either answer counts. Kalkandu is a few big sugar crystals grown together, so some people count one and some count several.); A clear boiled sweet. (back: C: No repeating pattern. A boiled sweet is sugar cooled quickly into a glass.); The grey core of a pencil. (back: B: Many tiny crystals of graphite, made of flat carbon sheets that slide.); A diamond ring's stone. (back: A: One crystal. All its carbon atoms hold four neighbours in one stack.); A sheet of mica that peels into thin layers. (back: A: One crystal. It peels because the lattice has weak layers.); Obsidian, the black volcanic stone that chips into sharp blades. (back: C: No repeating pattern. It is natural glass, made when lava cooled quickly.); A clear quartz stone from a riverbed. (back: A: One crystal of silicon and oxygen.); ★ A grain of beach sand. (back: A or B. Either answer counts. Many grains are one piece of quartz, and some are several crystals joined.); A granite slab in a kitchen or a temple floor. (back: B: Many crystals of several kinds of mineral grown together.); Honey cooled far below freezing until it is brittle. (back: C: No repeating pattern. It gets hard like glass without making a lattice.); A stick of white chalk. (back: B: Many tiny crystals of calcium carbonate pressed together.); A gold bangle. (back: B: Many small crystals of gold, called grains.); A crystal of phitkari (alum), the clear lump used in some homes. (back: A: One crystal with flat faces.); ★ A lump of rock salt as big as a walnut. (back: A or B. Either answer counts. A chunk can be one big crystal, or several cubes grown together.); A glass bangle. (back: C: No repeating pattern. Glass softens over a range of heat instead of melting at one point.); Dry bone. (back: B: Tiny crystals of a calcium mineral, laid along ropes of collagen.); A phone's silicon chip, before it is cut. (back: A: One large crystal, grown on purpose from a seed crystal.); A shell on the beach, such as a snail's shell. (back: B: Many tiny crystals of calcium carbonate laid in layers by the snail.); A solid block of ice from a home freezer tray. (back: B: Usually many small ice crystals frozen together.); A steel tumbler. (back: B: Many small crystals, called grains, pressed together.); Quartz sand left behind in a dry riverbed after a flood, glittering in the sun. (back: B: Many crystals. Each grain is a tiny bit of quartz, and the glints are light bouncing off their small faces.)
 - **Printable cards: 3 answer slips for each player, to cut out:** A. One crystal.; B. Many small crystals joined together.; C. No repeating pattern.
 - **Printable score sheet: Score sheet, to copy by hand: one row for each player and one column for each card they guessed:** Name of each player.; Points for every card they guessed.; Total points.
 - **g1s1 (5 min)**  
@@ -569,7 +569,7 @@ The lamp at the corner flickered once. Then the street's power came back, and ev
 12. (count) The gap between two ions is about 0.28 nanometres. About how many gaps fit in 2.8 nanometres?  
    **Answer:** 10. *Why:* 2.8 ÷ 0.28 = 10 gaps.
 13. (odd) Which is the odd one out? A window pane, a boiled sweet, obsidian, rock salt.  
-   **Answer:** Rock salt, because it is a crystal. The other three are glass, with no repeating pattern.. *Why:* Three of them cooled so fast, or so thick, that no lattice formed. Rock salt has a lattice.
+   **Answer:** Rock salt, because it is a crystal. The other three are glass, with no repeating pattern.. *Why:* Three of them cooled too fast for a lattice to form. Rock salt has a lattice.
 14. (truefalse) A steel spoon has its atoms in order, in many tiny patches.  
    **Answer:** True. *Why:* Steel is made of many tiny crystals called grains. Each grain is ordered, though the whole spoon shows no flat faces.
 15. (mcq) Spots made by X-rays on a plate are far apart. What does this tell a scientist about the sheets of atoms?  
@@ -636,8 +636,8 @@ The lamp at the corner flickered once. Then the street's power came back, and ev
    **Answer:** A grid of dots with one dot missing and an arrow labelled defect.. *Why:* The rest of the grid should still be in rows, which shows that the pattern survives a defect.
 11. (truefalse) In salt, two sodium ions sit side by side along a row.  
    **Answer:** False. *Why:* Sodium ions all carry the same charge and push each other apart. They sit with chloride ions between them.
-12. (mcq) Glass and quartz are both silicon and oxygen. What is different?  
-   Options: Quartz has a lattice and glass has none / Glass has no silicon / Quartz is a liquid  
+12. (mcq) Quartz and pure silica glass are both silicon and oxygen. What is different?  
+   Options: Glass has no silicon / Quartz has a lattice and glass has none / Quartz is a liquid  
    **Answer:** Quartz has a lattice and glass has none. *Why:* The same atoms can be stacked in a lattice or left in a jumble. A lattice gives quartz its flat faces, and glass has none.
 13. (write) Give one example of the same atoms making two different materials. Say what differs.  
    **Answer:** Diamond and graphite are both pure carbon. Diamond is very hard and clear, and graphite is soft and grey, because their atoms are stacked in different patterns.. *Why:* A strong answer names two materials, says they have the same atoms, and says that the stacking differs.
@@ -656,7 +656,7 @@ The lamp at the corner flickered once. Then the street's power came back, and ev
 1. (mcq) A solid has no flat faces at all. What can you say for sure?  
    Options: It is glass / It may still be many tiny crystals / It is not a crystal  
    **Answer:** It may still be many tiny crystals. *Why:* A steel tumbler has no flat faces and is made of many tiny crystals. If you chose 'not a crystal', you took flat faces as the only sign. Order in the atoms is what counts.
-2. (mcq) You know where four neighbouring atoms of a crystal sit. What follows?  
+2. (mcq) You know where the atoms of one small block of a crystal sit. What follows?  
    Options: Nothing about the other atoms / Only the surface atoms are known / The rest can be placed, since the pattern repeats  
    **Answer:** The rest can be placed, since the pattern repeats. *Why:* In a crystal the pattern repeats, so a few places tell you all the others. If you chose 'nothing', you treated a crystal like a jumble.
 3. (mcq) In a salt crystal, what sits next to each sodium ion along a row?  
@@ -716,7 +716,7 @@ The lamp at the corner flickered once. Then the street's power came back, and ev
 ## Open questions
 - **What is glass: a very slow liquid, or a state of matter of its own?** The stiffening of a cooling glass has no complete theory. Testing the main ideas would need cooling a liquid more slowly than any laboratory can wait.
 - **Can we predict which crystal pattern a new molecule will choose?** Chemists hold contests to predict crystal structures from the molecule alone. For flexible molecules the predictions still often fail, and new forms of old medicines keep turning up.
-- **How do living cells make a crystal grow in exactly the shape they need?** A sea urchin's spine and a snail's shell are made of the same mineral in very different shapes. Scientists can see the proteins involved and cannot yet say fully how they steer the growth.
+- **How do living cells make a crystal grow in exactly the shape they need?** A sea urchin's spine and a snail's shell are both made mostly of calcium carbonate, in very different shapes. Scientists can see the proteins involved and cannot yet say fully how they steer the growth.
 - **Is a virus alive?** There is no agreed definition of life to test a virus against. Each definition tried so far either lets in things nobody counts as living or leaves out things everybody does.
 
 ## Questions to ask kids
@@ -849,9 +849,9 @@ The lamp at the corner flickered once. Then the street's power came back, and ev
 - Why can a crystal never tell a lie? *Its story keeps repeating, so anyone can check it.*
 - Why did the glass bangle fail the crystal test? *It had no pattern to show.*
 - What do you call the smallest block of a lattice that loves puns? *A pun-it cell.*
-- Why did the scientist put her insulin crystal in the X-ray beam and her pencil in her pocket? *The beam gave her thousands of spots. The pencil only gave her a headache when she did the sums.*
+- Why did the scientist put her insulin crystal in the X-ray beam and not a pebble? *A crystal gives thousands of spots to work from. A pebble heap gives a blur, and nobody can do sums on a blur.*
 - Why does a pencil lead leave a mark but a diamond does not? *One has layers that slide, and the other has no time for sliding.*
-- What did the pulli kolam say to the salt crystal? *Nothing. Both just kept repeating themselves.*
+- What do a pulli kolam and a salt crystal have in common? *Both are dots in neat rows, repeated until the doorstep or the grain is full.*
 - Why are quasicrystals so hard to put in a box? *They are ordered, but they never repeat, so nobody can say where the box ends.*
 
 ## Connected maths

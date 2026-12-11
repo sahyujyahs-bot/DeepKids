@@ -1,0 +1,154 @@
+{
+ "unit": "sci.states.crystals.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.examples.2",
+   "value": "Slate roof tiles split flat because their tiny mica flakes lie in layers. Kadapa stone slabs, used for floors and shelves, also split into flat slabs along their layers."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "A drawing of a lattice shows every atom in its place. A real crystal always has faults. Here an atom is missing. There an atom of another kind has taken a seat. These faults are called defects, and they change what a crystal does. Ruby and blue sapphire are the same crystal, made of aluminium and oxygen atoms. Pure, it is colourless. In a ruby roughly one aluminium atom in a hundred, or fewer, is replaced by a chromium atom, and the stone is red. In a blue sapphire a few atoms of iron and titanium do the work. So the colour that people pay for comes from the part of the crystal that is out of pattern."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "A steel tumbler does not look like a crystal. It has no flat faces and it can be pressed into any shape. But its atoms are stacked in order. The order runs for only a short way, often less than the width of a hair. Then a new patch begins with its rows pointing another way. Each patch is one crystal, called a grain. You can sometimes see grains with your own eyes on a new galvanised iron bucket or roofing sheet. The feathery patches on its surface are single crystals of zinc, each a centimetre or more across. Metal workers change the size of the grains by heating, cooling and hammering. Small grains usually make a harder metal."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "A photograph of the atoms in glass looks like a photograph of the atoms in a liquid. Yet one holds its shape for thousands of years and the other pours. Nothing sudden happens between the two. As a glass-forming liquid cools, it becomes thicker and thicker, by a million million times or more, with almost no change in how its atoms are arranged. Nobody has a complete explanation for this. In 1995 the physicist Philip Anderson wrote that it may be the deepest and most interesting unsolved problem in the theory of solids. It is still open. So here is a plain fact: you look through windows every day, and science cannot yet fully say what kind of thing a window is."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.1.explanation",
+   "value": "Chemists had long pictured salt as made of small separate molecules. Armstrong wrote against the Braggs' chessboard of atoms, which went against the chemistry he knew. Later measurements all agreed with the Braggs."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.2",
+   "value": "A simple crystal such as salt gives a small, neat set of spots. A crystal of a large protein can give tens of thousands."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.2",
+   "value": "As a girl she grew crystals at home, and as a teenager she was given a book by William Henry Bragg about atoms and crystals."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "Insulin has nearly 800 atoms, counting hydrogen. Some of the insulins that people with diabetes take today were designed with help from that structure."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.0.explanation",
+   "value": "Her X-ray result showed a small, strained ring of four atoms that several leading chemists thought could not exist in such a molecule. They preferred another arrangement from their chemical tests, and Hodgkin's team had to show their X-ray result was right. Later work agreed with the X-rays."
+  },
+  {
+   "op": "set",
+   "path": "story.text.18",
+   "value": "'So glass shows nothing,' said Mumtaz, a little hurt."
+  },
+  {
+   "op": "set",
+   "path": "story.text.19",
+   "value": "'Glass shows that it has no weave,' said Thenmozhi. 'Its atoms are joined firmly, but in no pattern. That is an answer too. Look.' She took the cheap pressed-fibre bag that Mumtaz carried her change in, and held it up for Ilango. Through it the lamp was only a pale glow. No cross. No dots."
+  },
+  {
+   "op": "set",
+   "path": "story.text.22",
+   "value": "Mumtaz was still frowning at her bangle. 'Akka, the lady who spent thirty-four years on it. She never saw the insulin weave. She only saw spots and sums. Did she really know it? Or did she know the spots?'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.12",
+   "value": "'On and off, thirty-four years.'"
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "A sea urchin's spine and a snail's shell are both made mostly of calcium carbonate, in very different shapes. Scientists can see the proteins involved and cannot yet say fully how they steer the growth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.1.explanation",
+   "value": "Viruses carry genes, evolve and have family trees as cells do. Some giant viruses, found from 2003 onwards, have more genes than some bacteria. On this view a virus is alive when inside a cell and is like a seed when outside."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.0.explanation",
+   "value": "Viruses have no cells, take in no food and cannot copy themselves alone. On this view viruses are very complicated chemicals that living cells end up copying."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "Crystals are not only things that life is studied with. Living beings make them. About two-thirds of the weight of your dry bones is tiny plate-shaped crystals of a calcium mineral. Bone cells lay these crystals along ropes of collagen, so bone is both stiff and tough. A snail builds a shell from crystals of calcium carbonate, the same substance as chalk, glued in layers. Some bacteria who live in pond mud build a chain of magnetic iron crystals inside their one cell. The chain turns each bacterium like a compass needle along the Earth's magnetic field. Plants make crystals too. Colocasia, called seppankizhangu in Tamil and arbi in Hindi, holds bundles of needle-shaped crystals. These needles are one cause of the itch when the raw plant touches skin or tongue."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "The shiny inside of a pearl oyster's shell is thousands of thin crystal tiles laid like bricks, which makes the shell far tougher than chalk."
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.j",
+   "value": "What do a pulli kolam and a salt crystal have in common?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "Both are dots in neat rows, repeated until the doorstep or the grain is full."
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.j",
+   "value": "Why did the scientist put her insulin crystal in the X-ray beam and not a pebble?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.a",
+   "value": "A crystal gives thousands of spots to work from. A pebble heap gives a blur, and nobody can do sums on a blur."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.23.f",
+   "value": "Quartz sand left behind in a dry riverbed after a flood, glittering in the sun."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.23.b",
+   "value": "B: Many crystals. Each grain is a tiny bit of quartz, and the glints are light bouncing off their small faces."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.why",
+   "value": "Three of them cooled too fast for a lattice to form. Rock salt has a lattice."
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.p",
+   "value": "You know where the atoms of one small block of a crystal sit. What follows?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.p",
+   "value": "Quartz and pure silica glass are both silicon and oxygen. What is different?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.opts",
+   "value": [
+    "Glass has no silicon",
+    "Quartz has a lattice and glass has none",
+    "Quartz is a liquid"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.a",
+   "value": 1
+  }
+ ]
+}

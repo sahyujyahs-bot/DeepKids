@@ -624,7 +624,7 @@
   ]
  },
  "playtest": {
-  "note": "Written from reading and working out on paper, not yet tried at home. The main investigation needs a clear, straight stretch of floor 4 to 6 metres long, a measuring tape or a ruler, paper tape or chalk, and a phone stopwatch. It needs two walkers, for example the child and a grown-up or an older child. Walk, never run. The two walkers use two lanes side by side, about an arm's length apart, so that they pass and do not bump. Clear the floor of mats and toys first. If only 3 metres are free, both walkers walk heel to toe so that the times are long enough to measure. If a child is working alone, the second mover can be a ball rolled gently along the wall by the same child, though this is less steady.",
+  "note": "Written from reading and working out on paper, not yet tried at home. The main investigation needs a clear, straight stretch of floor 4 to 6 metres long, a measuring tape or a ruler, paper tape or chalk, and a phone stopwatch. It needs two walkers, for example the child and a grown-up or an older child. Walk, never run. The two walkers use two lanes side by side, about an arm's length apart, so that they pass and do not bump. Clear the floor of mats and toys first. If only 3 metres are free, both walkers walk heel to toe so that the times are long enough to measure. If a child is working alone, the second mover can be a ball rolled gently along the wall by the same child, though this is less steady. In the routine parts the Meeting Point worked example uses a 5 metre floor, walkers at 1.0 and 1.25 metres per second, and a meeting 2.22 metres from the slower walker's end. These were worked out by program and not yet walked at home. The slow walk of the two-speed experiment is one step every two seconds.",
   "main_investigation": "The Meeting Point test: can two speeds tell you where two walkers will meet? Each walker is timed alone over the measured floor three times at their own steady pace, and each speed is worked out in metres per second. The child guesses the meeting place and says why. The child then divides the length of the floor by the two speeds added together, multiplies by one walker's speed, and marks the predicted meeting place with tape. The two walkers start together from opposite ends, three times, and a watcher marks where they pass. Expected: they pass within about half a metre of the tape, and nearer to the slower walker's end.",
   "verify": [
    "Two people walking at a natural steady pace over 5 metres should repeat their own time within about a tenth. Check that the predicted and real meeting places agree within about half a metre. If they do not, lengthen the floor or slow the walk.",
@@ -660,7 +660,9 @@
    "Dragonflies steering to intercept prey (Mischiati and others, Nature, 2015). Young sunflowers facing east before dawn (Atamian and others, Science, 2016).",
    "Nyaya Sutra 1.1.5 and Vatsyayana's example of the Sun's motion. Aristotle, Physics 6.9, for Zeno's arrow. Zhuangzi chapter 33 for the two sayings. Wigner, 1960. Hume, 1748. The Charvaka doubt about inference as reported by later writers.",
    "Leibniz's letters to Samuel Clarke, 1715 and 1716.",
-   "In the story, a boat making 2 metres per second across a 100 metre river with a 1 metre per second current lands 50 metres downstream when pointed straight across."
+   "In the story, a boat making 2 metres per second across a 100 metre river with a 1 metre per second current lands 50 metres downstream when pointed straight across.",
+   "The slow walk of one step every two seconds, with steps about half a metre long, is about 0.25 metres per second.",
+   "The Speed Showdown cards use the speeds in the lesson's text. The mantis shrimp strike of about 23 metres per second and the swift at 111 kilometres per hour are still to be confirmed."
   ],
   "flashcard_words": [
    "speed",

@@ -3,7 +3,7 @@
  "title": "Swings and pendulums: the four-times rule for length and time, how a pendulum clock works, and the patterns that swinging things make",
  "level": 5,
  "summary": {
-  "text": "A short thread swings quickly and a long thread swings slowly. So how much longer must a thread be to make each swing take exactly twice as long? Most people say 'twice as long', and the answer is a surprise. In this lesson you find the rule that joins a pendulum's length to its swing time, and you use the rule to predict a swing you have never timed. You look inside a pendulum clock, and at what heat, height and travel do to its beat. Then you follow swinging patterns into fireflies, tall towers, the turning Earth and motion that no one can predict.",
+  "text": "A short thread swings quickly and a long thread swings slowly, so how much longer must a thread be to make each swing take exactly twice as long? Most people say 'twice as long', and the answer is a surprise. In this lesson you find the rule that joins a pendulum's length to its swing time, and you use it to predict a swing you have never timed. You look inside a pendulum clock, and at what heat, height and travel do to its beat. Then you follow swinging patterns into fireflies, tall towers, the turning Earth and motion that no one can predict.",
   "art": "Three pendulums of thread and eraser hanging from a table edge, 15, 30 and 60 centimetres long, with a child holding a phone stopwatch."
  },
  "intro": {
@@ -600,7 +600,7 @@
   ]
  },
  "playtest": {
-  "note": "Written from reading and working out on paper, not yet tried at home. The main investigation needs sewing thread, a soft light bob such as a rubber eraser or a small cloth pouch holding a spoon of rice, sticky tape, a ruler and a phone stopwatch. Tape the thread to the edge of a table so that the bob hangs clear. Use only a soft, light bob, start each swing gently by pulling the bob aside about a quarter of the thread's length, and keep faces and breakable things out of the bob's path. For the optional 135 centimetre thread, a grown-up tapes the thread to the top of a door frame. The child does not climb. The stopwatch error of a person is about a fifth of a second, which is why ten swings are timed and not one. If the tape slips, loop the thread round a pencil and tape the pencil down.",
+  "note": "Written from reading and working out on paper, not yet tried at home. The main investigation needs sewing thread, a soft light bob such as a rubber eraser or a small cloth pouch holding a spoon of rice, sticky tape, a ruler and a phone stopwatch. Tape the thread to the edge of a table so that the bob hangs clear. Use only a soft, light bob, start each swing gently by pulling the bob aside about a quarter of the thread's length, and keep faces and breakable things out of the bob's path. For the optional 135 centimetre thread, a grown-up tapes the thread to the top of a door frame. The child does not climb. The stopwatch error of a person is about a fifth of a second, which is why ten swings are timed and not one. If the tape slips, loop the thread round a pencil and tape the pencil down. In the routine parts the 15 centimetre thread is timed over 20 swings and the result is halved, because a hand-timing error of about a fifth of a second is large against 7.8 seconds. The expected times for 10 swings of 7.8, 11.0, 15.5 and 23.3 seconds were worked out by program from the period formula with gravity of 9.8, and the Foucault turning times and fractions were checked by program from the sine of the latitude. A pendulum timed over 20 swings at 20 centimetres is expected to take about 18.0 seconds.",
   "main_investigation": "The Four-Times test: how much longer must a thread be to double the swing time? The child times ten full swings, three times each, for pendulums 15 and 30 centimetres long, measured from the tape to the middle of the bob. The child sees that doubling the length does not double the time, and then guesses what length will. The child tests 60 centimetres. Expected times for ten swings are about 7.8, 11.0 and 15.5 seconds. The child then uses the rule to predict the time for 135 centimetres, nine times the first length, and tests it. The expected time is about 23.3 seconds for ten swings.",
   "verify": [
    "Periods from the standard formula with gravity of 9.8: 15 centimetres 0.78 seconds, 25 centimetres 1.00, 30 centimetres 1.10, 50 centimetres 1.42, 60 centimetres 1.55, 1 metre 2.01, 1.35 metres 2.33, 2.25 metres 3.01, 4 metres 4.01, 9 metres 6.02, 25 metres 10.0, 100 metres 20.1.",
@@ -636,10 +636,2466 @@
    "Laboratory measurements of the strength of gravity between masses disagreeing beyond their stated errors.",
    "Mach, 1883. Maurice Allais's eclipse observations of 1954 and 1959.",
    "Rig Veda 10.190. Aristotle, Metaphysics 1.5. Tao Te Ching chapter 25.",
-   "In the story: a 20 metre wire gives a period of about 9 seconds. A Foucault pendulum is kept going by a ring of magnets near the top."
+   "In the story: a 20 metre wire gives a period of about 9 seconds. A Foucault pendulum is kept going by a ring of magnets near the top.",
+   "Delhi (latitude about 28.6 degrees) and Chennai (about 13.1) give swing-line turning rates of about 0.48 and 0.23 of the pole's rate, which is a full turn in about 50 and 106 hours.",
+   "A steel katori or thin plastic cup with a pinhole sinks in about 1 to 10 minutes, steadily, when floated in a bucket."
   ],
   "flashcard_words": [
-   "pendulum", "bob", "thread", "fixed point", "full swing", "period", "frequency", "hertz", "length", "square root", "graph", "straight line", "predict", "centre of mass", "gravity", "newton", "equator", "pole", "seconds pendulum", "metre", "escapement", "anchor", "toothed wheel", "energy", "wide swing", "cycloid", "expand", "gridiron pendulum", "invar", "ghatika", "quartz crystal", "atomic clock", "wave", "amplitude", "ratio", "figure of eight", "in step", "pacemaker cell", "stride", "Foucault pendulum", "latitude", "damper", "gravitational wave", "double pendulum", "chaos", "leap second", "model", "law of nature"
+   "pendulum",
+   "bob",
+   "thread",
+   "fixed point",
+   "full swing",
+   "period",
+   "frequency",
+   "hertz",
+   "length",
+   "square root",
+   "graph",
+   "straight line",
+   "predict",
+   "centre of mass",
+   "gravity",
+   "newton",
+   "equator",
+   "pole",
+   "seconds pendulum",
+   "metre",
+   "escapement",
+   "anchor",
+   "toothed wheel",
+   "energy",
+   "wide swing",
+   "cycloid",
+   "expand",
+   "gridiron pendulum",
+   "invar",
+   "ghatika",
+   "quartz crystal",
+   "atomic clock",
+   "wave",
+   "amplitude",
+   "ratio",
+   "figure of eight",
+   "in step",
+   "pacemaker cell",
+   "stride",
+   "Foucault pendulum",
+   "latitude",
+   "damper",
+   "gravitational wave",
+   "double pendulum",
+   "chaos",
+   "leap second",
+   "model",
+   "law of nature"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Pendulum",
+   "meaning": "A weight that hangs from a fixed point and swings freely back and forth.",
+   "example": "A key on a thread, swinging from your hand, is a pendulum.",
+   "art": "A key hanging from a thread, with a curved arrow of swing."
+  },
+  {
+   "term": "Bob",
+   "meaning": "The weight at the end of a pendulum.",
+   "example": "The bob of a pendulum made from an eraser is the eraser.",
+   "art": "An eraser tied at the end of a thread."
+  },
+  {
+   "term": "Thread",
+   "meaning": "A thin string of cotton, used here to hang the bob.",
+   "example": "A sewing thread holds the eraser bob.",
+   "art": "A thread hanging from a table edge."
+  },
+  {
+   "term": "Fixed point",
+   "meaning": "The place where the pendulum is held, and does not move.",
+   "example": "A tape on a table edge is the fixed point of a thread pendulum.",
+   "art": "A piece of tape on a table edge with a thread."
+  },
+  {
+   "term": "Full swing",
+   "meaning": "One swing out and one swing back, until the bob is where it started.",
+   "example": "Pull the bob left and let go. One full swing is right, then back to the left.",
+   "art": "A bob with arrows left, right, left."
+  },
+  {
+   "term": "Period",
+   "meaning": "The time that one full swing takes.",
+   "example": "A pendulum with a period of 2 seconds takes 2 seconds for each full swing.",
+   "art": "A pendulum with a clock showing 2 seconds."
+  },
+  {
+   "term": "Frequency",
+   "meaning": "The number of full swings in one second.",
+   "example": "A pendulum with a period of half a second has a frequency of 2 swings each second.",
+   "art": "A pendulum with two swings drawn inside one second."
+  },
+  {
+   "term": "Hertz",
+   "meaning": "The unit of frequency. One hertz is one full swing each second.",
+   "example": "A bee's wings beat about 230 times each second, which is 230 hertz.",
+   "art": "A bee with a label of 230 hertz."
+  },
+  {
+   "term": "Length",
+   "meaning": "For a pendulum, the distance from the fixed point to the middle of the bob.",
+   "example": "A thread pendulum with a length of 60 centimetres has its bob's middle 60 centimetres below the tape.",
+   "art": "A pendulum with a ruler showing the length to the bob's middle."
+  },
+  {
+   "term": "Square root",
+   "meaning": "A number that gives the first number when it is multiplied by itself. The square root of 9 is 3.",
+   "example": "The square root of 4 is 2, because 2 × 2 = 4.",
+   "art": "A square with a side of 3 and an area of 9."
+  },
+  {
+   "term": "Graph",
+   "meaning": "A drawing that shows how two quantities go together, with points on a grid.",
+   "example": "A graph can show how the swing time changes with the length.",
+   "art": "A grid with a line of dots."
+  },
+  {
+   "term": "Straight line",
+   "meaning": "A line with no bend. If points on a graph make a straight line, we can use a ruler to find more points.",
+   "example": "When you plot the period times itself against length, the points lie on a straight line.",
+   "art": "A ruler along a line of dots."
+  },
+  {
+   "term": "Predict",
+   "meaning": "To say what will happen before it happens, using a rule.",
+   "example": "With the four-times rule you predict the period of a pendulum you have not tested.",
+   "art": "A child pointing at a graph and a question mark."
+  },
+  {
+   "term": "Centre of mass",
+   "meaning": "The point around which a thing's material is evenly spread. For a round eraser it is the middle.",
+   "example": "The centre of mass of a pencil hung by its end is about halfway along.",
+   "art": "A pencil with a dot in its middle."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull of the Earth on every thing near it. It pulls the bob back towards the lowest point. Nobody has a final account of what gravity is.",
+   "example": "Gravity pulls a pendulum bob back each time it swings out.",
+   "art": "A bob with an arrow pointing down."
+  },
+  {
+   "term": "Newton",
+   "meaning": "The unit we use to measure force. One newton is about the weight of a small lemon.",
+   "example": "The Earth pulls each kilogram with about 9.8 newtons.",
+   "art": "A small lemon on a hand."
+  },
+  {
+   "term": "Equator",
+   "meaning": "An imaginary circle round the middle of the Earth, halfway between the poles.",
+   "example": "Cayenne in South America is close to the equator.",
+   "art": "A globe with a line round its middle."
+  },
+  {
+   "term": "Pole",
+   "meaning": "One of the two points where the Earth's turning axis comes out, in the far north and far south.",
+   "example": "At the North Pole, a Foucault pendulum's line goes round once a day.",
+   "art": "A globe with a dot at the top."
+  },
+  {
+   "term": "Seconds pendulum",
+   "meaning": "A pendulum that takes one second to swing each way, so its period is 2 seconds. It is about 99.4 centimetres long.",
+   "example": "A seconds pendulum hung in a doorway ticks once every second.",
+   "art": "A one-metre pendulum beside a clock."
+  },
+  {
+   "term": "Metre",
+   "meaning": "The unit of length. A metre is a bit more than a big stride.",
+   "example": "A door is about 2 metres high.",
+   "art": "A ruler of one metre beside a child."
+  },
+  {
+   "term": "Escapement",
+   "meaning": "The part of a clock that lets a toothed wheel move on by one tooth at each swing of the pendulum.",
+   "example": "The ticking of a wall clock is the sound of the escapement.",
+   "art": "An anchor-shaped piece rocking over a toothed wheel."
+  },
+  {
+   "term": "Anchor",
+   "meaning": "The rocking piece in a pendulum clock that catches the toothed wheel. It is shaped like a ship's anchor.",
+   "example": "The anchor rocks with each swing of the pendulum.",
+   "art": "An anchor shaped piece with two arms over a wheel."
+  },
+  {
+   "term": "Toothed wheel",
+   "meaning": "A wheel with small teeth round its edge, which can be caught and released one tooth at a time.",
+   "example": "A clock has a train of toothed wheels.",
+   "art": "A wheel with teeth."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A word for what a moving, heated or stretched thing can pass on to others. Nobody has a final answer for what energy is.",
+   "example": "A wound-up clock weight has energy to keep the pendulum swinging.",
+   "art": "A weight hanging high from a cord."
+  },
+  {
+   "term": "Wide swing",
+   "meaning": "A swing that goes far to the side of the lowest point.",
+   "example": "A pendulum pulled to 45 degrees makes a wide swing.",
+   "art": "A pendulum pulled far to the side."
+  },
+  {
+   "term": "Cycloid",
+   "meaning": "The curve drawn by a spot on the rim of a rolling wheel.",
+   "example": "A chalk mark on a cycle tyre draws a row of cycloids as the cycle rolls.",
+   "art": "A row of arches drawn by a spot on a rolling wheel."
+  },
+  {
+   "term": "Expand",
+   "meaning": "To grow bigger, or longer, as a thing gets hotter.",
+   "example": "A steel rod expands a tiny amount when it is heated.",
+   "art": "A rod and a longer rod, one hot and one cool."
+  },
+  {
+   "term": "Gridiron pendulum",
+   "meaning": "A pendulum made of rods of two different metals, arranged so that their growing cancels out when the weather is hot.",
+   "example": "John Harrison made a gridiron pendulum in 1726.",
+   "art": "A pendulum with several parallel rods."
+  },
+  {
+   "term": "Invar",
+   "meaning": "A mixture of iron and nickel that hardly grows when it is heated.",
+   "example": "Clockmakers use invar for pendulum rods.",
+   "art": "A thin rod with a label of invar."
+  },
+  {
+   "term": "Ghatika",
+   "meaning": "A unit of time used in India, of 24 minutes. Sixty ghatikas make one day and night.",
+   "example": "A copper bowl with a tiny hole sank in a tub after one ghatika.",
+   "art": "A small copper bowl sinking in a tub of water."
+  },
+  {
+   "term": "Quartz crystal",
+   "meaning": "A small crystal that shakes at a very steady rate when it is given electricity.",
+   "example": "The crystal in a wristwatch shakes 32,768 times each second.",
+   "art": "A tiny crystal inside a watch."
+  },
+  {
+   "term": "Atomic clock",
+   "meaning": "A very exact clock that counts the beats of atoms.",
+   "example": "India's standard time is kept by atomic clocks in New Delhi.",
+   "art": "A clock cabinet in a laboratory."
+  },
+  {
+   "term": "Wave",
+   "meaning": "A smooth up-and-down pattern that repeats.",
+   "example": "A swinging bob over moving paper draws a wave.",
+   "art": "A wave line on a strip of paper."
+  },
+  {
+   "term": "Amplitude",
+   "meaning": "The height of a wave from its middle line, or how far a swing goes to the side.",
+   "example": "A swing that goes 10 centimetres to the side has an amplitude of 10 centimetres.",
+   "art": "A wave with its height marked."
+  },
+  {
+   "term": "Ratio",
+   "meaning": "A way of comparing two numbers by dividing one by the other.",
+   "example": "The ratio of 4 metres to 1 metre is 4 to 1.",
+   "art": "Two lines, one four times as long as the other."
+  },
+  {
+   "term": "Figure of eight",
+   "meaning": "A looped shape like the number 8, drawn when two swings at right angles have periods in the ratio of 1 to 2.",
+   "example": "A Y-shaped pendulum with a short lower part can draw a figure of eight.",
+   "art": "A figure of eight drawn in salt."
+  },
+  {
+   "term": "In step",
+   "meaning": "Doing the same thing at the same time, such as swinging together.",
+   "example": "Two pendulums on one beam swing in step.",
+   "art": "Two pendulums swinging together."
+  },
+  {
+   "term": "Pacemaker cell",
+   "meaning": "A cell in the heart that gives out a tiny electric pulse at a steady beat. About ten thousand of them set the beat of the whole heart.",
+   "example": "Pacemaker cells pull each other into one shared beat.",
+   "art": "A heart with a patch of small cells glowing."
+  },
+  {
+   "term": "Stride",
+   "meaning": "The distance of one step in walking or running.",
+   "example": "A child's stride is shorter than a grown-up's.",
+   "art": "A pair of footprints with a measure between."
+  },
+  {
+   "term": "Foucault pendulum",
+   "meaning": "A long, heavy pendulum that can swing in any direction. Its line of swing turns slowly compared with the floor, because the Earth turns beneath it.",
+   "example": "A Foucault pendulum hangs in the Parliament building in New Delhi.",
+   "art": "A heavy ball on a long wire over a floor marked with pegs."
+  },
+  {
+   "term": "Latitude",
+   "meaning": "How far north or south of the equator a place is, measured in degrees.",
+   "example": "Chennai is at a latitude of about 13 degrees north.",
+   "art": "A globe with a line showing the latitude of Chennai."
+  },
+  {
+   "term": "Damper",
+   "meaning": "A device that takes the energy out of a motion, so that the motion dies down.",
+   "example": "A huge hanging ball in a tall tower is a damper that reduces its sway.",
+   "art": "A tower with a ball hanging inside its top."
+  },
+  {
+   "term": "Gravitational wave",
+   "meaning": "A tiny ripple in space made by faraway collisions of very heavy things such as black holes.",
+   "example": "LIGO detectors hang their mirrors as pendulums to sense gravitational waves.",
+   "art": "A wave spreading from two black holes."
+  },
+  {
+   "term": "Double pendulum",
+   "meaning": "A pendulum hanging from the bob of another pendulum.",
+   "example": "A double pendulum whirls and flips in a way that is never the same twice.",
+   "art": "Two pendulums joined end to end."
+  },
+  {
+   "term": "Chaos",
+   "meaning": "Motion that follows exact rules but cannot be predicted for long, because tiny differences at the start grow bigger and bigger.",
+   "example": "The weather is chaotic, so a forecast is good for a few days.",
+   "art": "Two nearly equal paths that split apart."
+  },
+  {
+   "term": "Leap second",
+   "meaning": "An extra second added to clock time now and then, to keep it in step with the turning Earth.",
+   "example": "Since 1972, 27 leap seconds have been added.",
+   "art": "A clock face with an extra second."
+  },
+  {
+   "term": "Model",
+   "meaning": "A simplified picture or rule that we use to understand something and to make predictions.",
+   "example": "The four-times rule is a model of a pendulum.",
+   "art": "A simple drawing of a pendulum beside a real one."
+  },
+  {
+   "term": "Law of nature",
+   "meaning": "A rule that nature seems to follow. Scientists and thinkers still argue whether laws are part of the world or are our simplified descriptions of it.",
+   "example": "The rule for the swing time of a pendulum is often called a law.",
+   "art": "A pendulum beside a written rule."
+  },
+  {
+   "term": "Orbit",
+   "meaning": "The curved path of one thing round another in space, held by gravity.",
+   "example": "The Moon is in orbit round the Earth.",
+   "art": "The Moon on a circle round the Earth."
+  },
+  {
+   "term": "Eclipse",
+   "meaning": "A time when one body in the sky moves in front of another and hides it, or into its shadow.",
+   "example": "In a solar eclipse the Moon hides the Sun for a few minutes. Never look at the Sun, even in an eclipse.",
+   "art": "The Moon crossing in front of the Sun, drawn with a safe viewing note."
+  },
+  {
+   "term": "Fossil",
+   "meaning": "The shape or print of a living being that died very long ago, kept in rock.",
+   "example": "A dinosaur's footprint in rock is a fossil, and it can show how long her stride was.",
+   "art": "A footprint in stone."
+  },
+  {
+   "term": "Circuit",
+   "meaning": "A closed path round which an electric current can flow.",
+   "example": "A radio has a circuit that can be tuned to a station.",
+   "art": "A battery, a wire and a small radio in a loop."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How crowded a push is: the force divided by the area it is spread over.",
+   "example": "A pencil point presses harder on a page than the flat end, with the same push.",
+   "art": "A pencil point and a flat end pressing on paper."
+  },
+  {
+   "term": "Particle",
+   "meaning": "A very small piece of matter, much smaller than a grain of sand.",
+   "example": "A speck of dust is made of countless particles.",
+   "art": "A speck of dust shown with tiny dots inside."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Four-Times test: how much longer must a thread be to double the swing time?",
+   "mins": 35,
+   "days": 1,
+   "question": "A pendulum has a thread 15 centimetres long. How much longer must the thread be for each swing to take twice as long?",
+   "predict": "Before you time anything, guess. How long must the thread be to make each swing take twice as long as a 15 centimetre thread? Twice as long, three times as long or four times as long? Say why you think so.",
+   "fair_test": "The thread, the bob, the place of the tape and the way of starting the swing stay the same. Only the length changes, and it is measured from the tape to the middle of the bob. Each swing starts by pulling the bob aside by about a quarter of the thread's length and letting go, with no push. Ten full swings are timed, because a stopwatch press is late or early by about a fifth of a second. For the short thread, twenty swings are timed and the result is halved. Each length is timed three times and the middle time is used.",
+   "results_table": [
+    "Length (centimetres)",
+    "Time 1 (seconds)",
+    "Time 2 (seconds)",
+    "Time 3 (seconds)",
+    "Middle time for 10 swings (seconds)",
+    "Period (seconds)"
+   ],
+   "materials": [
+    {
+     "item": "sewing thread, about 2 metres",
+     "qty": 1,
+     "buy": "b-thread"
+    },
+    {
+     "item": "a soft, light bob such as a rubber eraser, or a small cloth pouch holding a spoon of rice",
+     "qty": 1
+    },
+    {
+     "item": "masking tape or sticky tape",
+     "qty": 1,
+     "buy": "b-masking-tape"
+    },
+    {
+     "item": "a ruler of 30 centimetres, and a measuring tape for the long thread",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a phone with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "a table edge for the short threads, and a door frame for the 135 centimetre thread",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "Use only a soft, light bob. Keep faces and breakable things out of the bob's path. A grown-up tapes the long thread to the top of the door frame, and the child does not climb.",
+   "record": "Fill in the table. Circle the middle time at each length. Divide each time for 10 swings by 10 to get the period. Write the ratio of each period to the period of 15 centimetres. Then write one sentence each for what you think, what you saw and why.",
+   "context": "In this investigation you find the rule that joins the length of a pendulum to the time of its swing. Then you use it to predict a swing you have not timed. The earlier lesson on pendulums showed that a longer thread swings more slowly. Here you find how much more slowly.",
+   "setup": [
+    {
+     "art": "A thread taped to a table edge with an eraser hanging from it and a ruler measuring from the tape to the middle of the eraser.",
+     "caption": "1. Tape a thread to the table edge. Measure from the tape to the middle of the bob."
+    },
+    {
+     "art": "A hand pulling the bob aside by a quarter of the thread's length, and a phone stopwatch beside it.",
+     "caption": "2. Pull the bob aside a little, let go, and time 10 full swings."
+    },
+    {
+     "art": "A longer thread taped to the top of a door frame, with the bob hanging in the doorway and people standing to the side.",
+     "caption": "3. For the longest thread, a grown-up tapes it to the top of a door frame."
+    },
+    {
+     "art": "A table with four lengths and times written in a row.",
+     "caption": "4. Fill in the table and compare the times."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Cut four threads, about 30, 50, 80 and 160 centimetres long. Tie the soft bob to the end of the first thread. Tape the other end to the edge of a table, so that the bob hangs clear. Adjust the thread so that the tape-to-middle-of-bob length is 15 centimetres. Check that nothing is in the bob's path.",
+     "say": "We are going to find how the swing time depends on the length of the thread. First we hang the bob at 15 centimetres.",
+     "kid": "Tie the bob to the thread and tape it to the table edge. Measure 15 centimetres to the middle of the bob.",
+     "adult": true,
+     "parent": "If the tape slips, loop the thread round a pencil and tape the pencil down. Check that a rubber eraser on sewing thread swings cleanly for at least ten swings at 15 centimetres. A short pendulum is hard to time by hand, which is why we time 20 swings for it. Keep faces out of the path of the bob."
+    },
+    {
+     "id": "s2",
+     "mins": 6,
+     "do": "Pull the bob aside by about 4 centimetres, so that the thread makes a small angle, and let go without pushing. Count out loud the full swings as the bob returns to your hand's side. Press Start as you let go and Stop at the twentieth full swing. Do this three times. Halve each result, to get the time for 10 swings.",
+     "say": "Count each time the bob comes back to where it started. Twenty counts. Is the time about 15 seconds?",
+     "kid": "Let the bob go and count 20 full swings. Time it three times. Halve the time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do we time many swings and not one?",
+       "good": [
+        "A finger on a stopwatch is never exact, so the error is a smaller part of a longer time.",
+        "One swing is too quick to time well, and a small mistake would be a big part of it."
+       ]
+      }
+     ],
+     "parent": "On paper, 20 swings of a 15 centimetre thread take about 15.6 seconds, so 10 swings take about 7.8 seconds. A person's stopwatch is late or early by about a fifth of a second, so the three times may differ by a few tenths."
+    },
+    {
+     "id": "s3",
+     "mins": 5,
+     "do": "Change the thread to 30 centimetres, double the length. Time 10 full swings three times. Work out the ratio of the middle time to the 15 centimetre time. Then ask for the guess before the next test.",
+     "say": "We doubled the length. Did the time double? What do you think the length must be to double the time?",
+     "kid": "Test 30 centimetres. Is the time twice as long? Guess what length doubles the time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The length doubled but the time did not. Which length do you think will double the time?",
+       "good": [
+        "Any honest guess with a reason, such as 'three times' or 'four times'.",
+        "A length bigger than double."
+       ]
+      }
+     ],
+     "parent": "On paper, 10 swings take about 11.0 seconds at 30 centimetres, which is about 1.41 times as long as at 15 centimetres. A thread twice as long takes only about 1.4 times as long for each swing. Do not say the answer yet. Let the child choose a length to test."
+    },
+    {
+     "id": "s4",
+     "mins": 5,
+     "do": "Test the child's guess if it is easy to hang, otherwise test 60 centimetres. Time 10 swings three times. Work out the ratio to the 15 centimetre time. Compare with the 30 centimetre ratio.",
+     "say": "Four times as long as 15 centimetres. Is the time twice as long?",
+     "kid": "Test 60 centimetres. Time 10 swings three times. Is the time twice the 15 centimetre time?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What length gave twice the time?",
+       "good": [
+        "60 centimetres, which is four times the length of the first thread.",
+        "Four times as long."
+       ]
+      }
+     ],
+     "parent": "On paper, 10 swings of a 60 centimetre thread take about 15.5 seconds, which is twice the 7.8 seconds of the 15 centimetre thread. This is the four-times rule: four times the length gives twice the time."
+    },
+    {
+     "id": "s5",
+     "mins": 8,
+     "do": "Now use the rule. The next length is 135 centimetres, which is nine times 15 centimetres. Ask the child to predict the time for 10 swings before hanging it. A grown-up tapes a 135 centimetre thread to the top of a door frame, and measures from the tape to the middle of the bob. Time 10 swings three times, from the side, with everyone's face out of the path.",
+     "say": "Nine is three times three. If four times the length gives twice the time, what will nine times the length give?",
+     "kid": "Predict the time for 135 centimetres. Then test it. Time 10 swings three times.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "What time do you predict for 135 centimetres, and how did you work it out?",
+       "good": [
+        "About 23 seconds, three times the 15 centimetre time of about 7.8 seconds.",
+        "Nine times the length gives three times the time."
+       ]
+      }
+     ],
+     "parent": "The rule says that nine times the length gives three times the period, so 10 swings should take about three times 7.8, which is 23.3 seconds. Stand to the side, because the bob swings across the doorway. Keep the swing small, with the bob pulled aside by about 30 centimetres. If the thread twists, let it settle."
+    },
+    {
+     "id": "s6",
+     "mins": 4,
+     "do": "Compare the prediction with the measured time. Say by how many seconds they differ. Write what the test cannot tell you, such as what happens with a very wide swing, a heavy bob or another planet.",
+     "say": "How close was the prediction? What did we not test?",
+     "kid": "Compare the prediction and the real time. Write one thing the test cannot tell you.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The real time was a little different from the prediction. What could be the reasons?",
+       "good": [
+        "The stopwatch has a small error, and the thread and air slow the bob a little.",
+        "Hand timing is not exact, and a real pendulum is not a perfect one."
+       ]
+      }
+     ],
+     "think": "If you took the same threads to the Moon, would the numbers be the same?",
+     "check": {
+      "t": "mcq",
+      "q": "A thread of 20 centimetres has a period of about 0.9 seconds. What is the period of a thread of 80 centimetres?",
+      "options": [
+       "About 1.8 seconds",
+       "About 3.6 seconds",
+       "About 0.45 seconds"
+      ],
+      "a": 0,
+      "why": "80 is four times 20, so the period is twice as long, about 1.8 seconds."
+     }
+    },
+    {
+     "id": "s7",
+     "mins": 2,
+     "do": "Say the rule in your own words: 'To make the swing take twice as long, make the thread...'",
+     "say": "Finish the sentence. What length gives three times the time?",
+     "kid": "Write the rule in your own words.",
+     "adult": false,
+     "think": "What length would give a period of 4 seconds? Check it against the rule."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Weight, width and length: what changes the swing time, and what does not?",
+   "mins": 25,
+   "days": 1,
+   "question": "A pendulum has a thread 60 centimetres long. Does a heavier bob change the swing time? Does a wider swing change it?",
+   "predict": "Guess. Will a heavier bob make the swings quicker, slower or the same? Will a wider swing make them quicker, slower or the same? Say why you think so.",
+   "fair_test": "Only one thing changes at a time. The thread stays 60 centimetres, measured from the tape to the middle of the bob. For the weight test, the swing is the same small size and only the bob is heavier. For the width test, the bob is the same and only the starting width changes. Twenty full swings are timed three times each, and the middle time is used.",
+   "results_table": [
+    "What changed",
+    "Time 1 (seconds)",
+    "Time 2 (seconds)",
+    "Time 3 (seconds)",
+    "Middle time for 20 swings (seconds)"
+   ],
+   "materials": [
+    {
+     "item": "the thread, tape and eraser from the Four-Times test",
+     "qty": 1,
+     "buy": "b-thread"
+    },
+    {
+     "item": "a lump of clay or a few coins to make the bob heavier",
+     "qty": 1,
+     "buy": "b-masking-tape"
+    },
+    {
+     "item": "a phone with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "Use only a soft, light bob, and keep faces out of its path.",
+   "record": "Write the three times for each case. Work out the difference between the middle times and say whether it is bigger than the stopwatch error of about 0.3 seconds.",
+   "context": "In this experiment you test two things that people often think change the swing time: how heavy the bob is, and how wide the swing is. You find out which ones matter and how much.",
+   "setup": [
+    {
+     "art": "A pendulum with a light eraser bob and a heavier bob made with clay beside it.",
+     "caption": "1. Make a light bob and a heavy bob."
+    },
+    {
+     "art": "A pendulum pulled aside by a small distance and another pulled aside by a wide distance.",
+     "caption": "2. Make a small swing and a wide swing."
+    },
+    {
+     "art": "A table with columns of times for each case.",
+     "caption": "3. Fill in the table."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Hang the eraser from a 60 centimetre thread taped to a table edge. Measure from the tape to the middle of the bob. Practise a small swing, with the bob pulled aside by about 10 centimetres.",
+     "say": "We will change the weight of the bob and then the width of the swing. Which do you think matters?",
+     "kid": "Hang the eraser on 60 centimetres. Practise a small swing.",
+     "adult": true,
+     "parent": "Use the same thread for both tests. Keep the bob's path clear of faces."
+    },
+    {
+     "id": "s2",
+     "mins": 7,
+     "do": "Time 20 full swings of the light bob with a small swing, three times. Then add clay or coins to the bob so that it is about three times as heavy. Measure again from the tape to the middle of the heavier bob, and make the length 60 centimetres again. Time 20 swings three times.",
+     "say": "Is the heavier bob quicker or slower?",
+     "kid": "Time 20 swings with the light bob and with the heavy bob. Three times each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do heavy and light things fall together, and swing together?",
+       "good": [
+        "Gravity pulls a heavier thing harder, but a heavier thing is also harder to move, so the two cancel.",
+        "The heavier bob is pulled harder and also needs more push to move, and the two effects balance."
+       ]
+      }
+     ],
+     "parent": "On paper, 20 swings of a 60 centimetre pendulum take about 31.1 seconds with either bob. A difference of less than half a second is the stopwatch error."
+    },
+    {
+     "id": "s3",
+     "mins": 7,
+     "do": "Go back to the light bob. Time 20 swings from a wide start, with the bob pulled aside by about 30 centimetres, three times. Compare with the small swing.",
+     "say": "Is the wide swing slower, quicker or the same?",
+     "kid": "Time 20 swings from a wide start. Compare with the small swing.",
+     "adult": false,
+     "parent": "A swing of 45 degrees takes about 4 parts in 100 longer than a small swing. So the time for 20 swings should be about a second longer. A hand-timed difference of this size is close to the stopwatch error, so the result may be unclear. If it is, say so honestly. That is a result too."
+    },
+    {
+     "id": "s4",
+     "mins": 6,
+     "do": "Compare the middle times. Say which change made a difference larger than the stopwatch error, and which did not.",
+     "say": "Which of the three things changes the swing time: the weight, the width or the length?",
+     "kid": "Compare the times. Which change matters most?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which is the only thing that clearly changes the time?",
+       "good": [
+        "The length of the thread.",
+        "How long the pendulum is."
+       ]
+      }
+     ],
+     "think": "Why do you think a swing in a playground takes the same time whether a small child or a big child sits in it?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "The ghatika bowl: a water clock from a steel katori",
+   "mins": 25,
+   "days": 1,
+   "context": "This is an old Indian way of keeping time. A small bowl with a tiny hole sinks in a tub of water after a steady time, and each sinking is one tick of a clock.",
+   "materials": [
+    {
+     "item": "a small steel katori or a thin plastic cup",
+     "qty": 1
+    },
+    {
+     "item": "a bucket or large bowl of water, deeper than the katori",
+     "qty": 1
+    },
+    {
+     "item": "a pin or a needle, used by a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "a phone with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "a towel",
+     "qty": 1
+    }
+   ],
+   "safety": "A grown-up makes the hole in the bowl. Use a plastic cup if a steel katori is too hard to pierce.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "A grown-up makes a tiny hole. Float the bowl, time how long it takes to sink, and repeat five times."
+    }
+   ],
+   "record": "Write the five sinking times. Work out the longest minus the shortest, and say how steady your clock is.",
+   "setup": [
+    {
+     "art": "A grown-up piercing the bottom of a small plastic cup with a pin over a folded towel.",
+     "caption": "1. A grown-up makes a tiny hole in the bottom of the cup."
+    },
+    {
+     "art": "A small cup floating on water in a bucket, with a little water coming in through the hole.",
+     "caption": "2. Float the cup on the water."
+    },
+    {
+     "art": "A cup sunk under the water in a bucket and a phone stopwatch showing a time.",
+     "caption": "3. Time how long it takes to sink."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "A grown-up makes one tiny hole in the bottom of the cup or katori, with a pin on a folded towel. Fill the bucket with water. Float the cup on the water so that it is upright.",
+     "say": "A cup with a tiny hole in it floats. What do you think will happen after a while? How long will it take?",
+     "kid": "Float the cup in the bucket. Watch the water come in.",
+     "adult": true,
+     "parent": "A steel katori needs a stout needle and care. A thin plastic cup is easier. The hole should be so small that you can hardly see it. If the cup sinks in less than a minute, put a tiny piece of tape over part of the hole. If it takes more than 10 minutes, make the hole a little larger."
+    },
+    {
+     "id": "a1s2",
+     "mins": 12,
+     "do": "Press Start as you put the cup on the water. Press Stop when it has sunk. Lift it out, empty it and float it again. Do this five times. Write each time.",
+     "say": "How long does it take to sink? Is it the same each time?",
+     "kid": "Time five sinkings. Write the five times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is your clock steady? How could you tell?",
+       "good": [
+        "Yes, if the five times are close together.",
+        "The shorter the gap between the longest and shortest, the steadier the clock."
+       ]
+      }
+     ],
+     "parent": "The times should agree within about a tenth of their size. If they do not, make sure that the cup is emptied fully each time and floated upright."
+    },
+    {
+     "id": "a1s3",
+     "mins": 7,
+     "do": "Think about the two parts of every clock: a thing that repeats and a counter. The sinking bowl is the repeat. Count how many sinkings fit into a task, such as folding a pile of clothes, and use them to say how long the task takes.",
+     "say": "The bowl sinks every few minutes. How many sinkings does it take to fold a pile of clothes?",
+     "kid": "Use your bowl clock to time a small task. Count the sinkings.",
+     "adult": false,
+     "think": "What would make a better water clock: a larger hole or a smaller one?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "A seconds pendulum: a thread that ticks once each second",
+   "mins": 15,
+   "days": 1,
+   "context": "This activity uses the rule you found to make a pendulum that takes one second for each swing in one direction. The length you need is nearly one metre.",
+   "materials": [
+    {
+     "item": "sewing thread and a soft light bob",
+     "qty": 1,
+     "buy": "b-thread"
+    },
+    {
+     "item": "a measuring tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "masking tape",
+     "qty": 1,
+     "buy": "b-masking-tape"
+    },
+    {
+     "item": "a phone with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "a door frame",
+     "qty": 1
+    }
+   ],
+   "safety": "A grown-up tapes the thread to the top of a door frame. Stand to the side, away from the bob's path.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Hang a pendulum 99.4 centimetres long and check that it ticks once each second."
+    }
+   ],
+   "record": "Write the time for 30 swings in one direction, and say how far from 30 seconds it was.",
+   "setup": [
+    {
+     "art": "A thread taped to the top of a door frame, with a bob hanging in the doorway.",
+     "caption": "1. A grown-up tapes the thread to the top of a door frame."
+    },
+    {
+     "art": "A tape measure from the tape to the middle of the bob, reading 99.4 centimetres.",
+     "caption": "2. Adjust the thread so that the length is 99.4 centimetres."
+    },
+    {
+     "art": "A child at the side of the doorway counting ticks while a stopwatch runs.",
+     "caption": "3. Count 30 swings in one direction. Check the time."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 6,
+     "do": "A grown-up tapes the thread to the top of the door frame. Measure from the tape to the middle of the bob and adjust the thread until it is 99.4 centimetres.",
+     "say": "The four-times rule says that a length of about one metre gives a period of 2 seconds. Each swing in one direction takes 1 second.",
+     "kid": "Hang the pendulum. Measure 99.4 centimetres from the tape to the middle of the bob.",
+     "adult": true,
+     "parent": "Do not climb. Use a step stool only if you hold on, and let the grown-up do it. The pendulum swings across the doorway, so stand to the side."
+    },
+    {
+     "id": "a2s2",
+     "mins": 6,
+     "do": "Pull the bob aside by about 20 centimetres and let go. Press Start as you let go. Count each swing from one side to the other, 'one, two, three' each time the bob reaches an end. Press Stop on the thirtieth count. Do it three times.",
+     "say": "Each count is one swing from one side to the other. Should it be 30 seconds?",
+     "kid": "Count 30 swings from one side to the other. Time it. Do it three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The pendulum took 31 seconds for 30 counts. What would you change?",
+       "good": [
+        "Make the thread a little shorter, to speed up the swing.",
+        "Shorten it by about a centimetre, because a shorter thread swings faster."
+       ]
+      }
+     ],
+     "parent": "The time should be close to 30 seconds. If you start the count at the first end, count 'zero' at release and 'one' at the other end. A difference of up to half a second is the stopwatch error."
+    },
+    {
+     "id": "a2s3",
+     "mins": 3,
+     "do": "Use the pendulum as a clock. Count 10 ticks and see how long a task takes, such as saying a rhyme.",
+     "say": "How many ticks does your favourite rhyme take?",
+     "kid": "Use the pendulum as a clock for a rhyme.",
+     "adult": false,
+     "think": "Why would a clock on a mountain, with this same pendulum, be a little slow?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Legs as pendulums: your easy walking pace",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you find that a leg swings like a pendulum. Your own easy pace is the pace at which your leg wants to swing.",
+   "materials": [
+    {
+     "item": "a clear floor of about 5 metres",
+     "qty": 1
+    },
+    {
+     "item": "a phone with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "a measuring tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "Walk, never run. Keep the floor clear.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Count your steps in 10 seconds at an easy pace, then with quick short steps and slow long steps."
+    }
+   ],
+   "record": "Write the number of steps in 10 seconds for three ways of walking, and say which felt easiest.",
+   "setup": [
+    {
+     "art": "A child walking down a clear floor at an easy pace with a grown-up timing.",
+     "caption": "1. Walk at your easy pace for 10 seconds."
+    },
+    {
+     "art": "A child walking with very quick short steps.",
+     "caption": "2. Walk with quick, short steps for 10 seconds."
+    },
+    {
+     "art": "A child walking with slow, long steps.",
+     "caption": "3. Walk with slow, long steps for 10 seconds."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Walk at your easy pace for 10 seconds while a helper counts your steps. Write the number. Then measure the length of one of your legs from the hip bone to the floor.",
+     "say": "Walk as you would walk when you are not in a hurry. How many steps in 10 seconds?",
+     "kid": "Walk easily for 10 seconds. Your helper counts the steps.",
+     "adult": false,
+     "parent": "Count each foot landing as one step."
+    },
+    {
+     "id": "a3s2",
+     "mins": 6,
+     "do": "Walk with very quick, short steps for 10 seconds, and then with very slow, long steps for 10 seconds. Ask how each felt. Write the number of steps each time.",
+     "say": "Which way feels easiest? Which feels hardest?",
+     "kid": "Walk quickly with short steps. Then slowly with long steps. Which is tiring?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the easy pace feel easiest?",
+       "good": [
+        "The leg swings best at its own period, like a pendulum.",
+        "The leg swings with little effort at the pace set by its length."
+       ]
+      }
+     ],
+     "parent": "Quick short steps and slow long steps both force the legs away from their own rhythm, and both feel tiring."
+    },
+    {
+     "id": "a3s3",
+     "mins": 4,
+     "do": "Compare your steps in 10 seconds with a grown-up's easy pace. The longer legs should take fewer, longer steps. A leg half as long swings about 1.4 times as quickly.",
+     "say": "Who takes more steps in 10 seconds? Why?",
+     "kid": "Compare your easy pace with a grown-up's.",
+     "adult": false,
+     "think": "Why do a child and a grown-up have trouble walking side by side?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Graph the rule: five lengths, one straight line and a prediction",
+   "days": 3,
+   "mins": 85,
+   "context": "In this project you time five pendulum lengths and plot the period times itself against the length. You find that the points lie on a straight line, and you use the line to predict a new pendulum.",
+   "materials": [
+    {
+     "item": "sewing thread, a soft light bob and masking tape",
+     "qty": 1,
+     "buy": "b-thread"
+    },
+    {
+     "item": "a measuring tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a phone with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "squared paper or a notebook with a ruler",
+     "qty": 1,
+     "buy": "b-squared-paper"
+    },
+    {
+     "item": "a calculator",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 35,
+     "what": "Time 20 swings for five lengths: 20, 40, 60, 80 and 100 centimetres. Do each three times."
+    },
+    {
+     "day": 2,
+     "mins": 30,
+     "what": "Work out each period, multiply each by itself and plot the five points. Draw the straight line through them."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Use the line to predict the period of a new length, test it, and compare."
+    }
+   ],
+   "record": "Make a table of the length, the middle time for 20 swings, the period, and the period times itself. Draw the graph. Write the prediction and the real time for the new length.",
+   "setup": [
+    {
+     "art": "A pendulum hung at 20 centimetres from a table edge and a pendulum hung at 100 centimetres from a door frame.",
+     "caption": "1. Hang pendulums of five lengths, one at a time."
+    },
+    {
+     "art": "A table with five lengths and five times written down.",
+     "caption": "2. Time 20 swings for each length. Do it three times."
+    },
+    {
+     "art": "A graph on squared paper with five points and a ruler along a straight line.",
+     "caption": "3. Plot the period times itself against the length. Draw the line."
+    },
+    {
+     "art": "A finger on the line at a new length and a stopwatch.",
+     "caption": "4. Use the line to predict a new length, then test it."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 35,
+     "do": "Hang the bob at five lengths in turn: 20, 40, 60, 80 and 100 centimetres, measured from the tape to the middle of the bob. Use a table edge for the short ones and a door frame, taped by a grown-up, for the long ones. At each length pull the bob aside by about a quarter of the length, and time 20 full swings, three times. Write the middle time.",
+     "say": "We will find the rule with five lengths. Which length do you think takes the longest?",
+     "kid": "Time 20 swings at five lengths. Do each length three times.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "When you double the length from 20 to 40, does the time double?",
+       "good": [
+        "No. It grows by about one and a half times.",
+        "It grows, but by less than double."
+       ]
+      }
+     ],
+     "parent": "On paper, the times for 20 swings are about 18.0, 25.4, 31.1, 35.9 and 40.1 seconds. Stand to the side of the doorway and keep faces out of the path."
+    },
+    {
+     "id": "p1s2",
+     "mins": 30,
+     "do": "Divide each time by 20 to get the period. Multiply each period by itself. Plot the five points on squared paper, with the length in metres along the bottom and the period times itself up the side. Lay a ruler along the points and draw the straight line.",
+     "say": "Look at the points. Do they lie near one straight line? What is the line saying?",
+     "kid": "Work out each period and multiply it by itself. Plot the points. Draw a straight line.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do we plot the period times itself, and not the period?",
+       "good": [
+        "The period against length makes a curve. The period times itself makes a straight line, which a ruler can extend.",
+        "A straight line is easier to use for a prediction."
+       ]
+      }
+     ],
+     "parent": "The period times itself should be about 4 times the length in metres. That is 0.8 for 20 centimetres and 4 for 1 metre. A few points may sit a little off the line. That is the stopwatch error, and the line is still the best guide."
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "Choose a new length not yet timed, such as 50 centimetres. Read the period times itself from the line, find the period, and predict the time for 20 swings. Then time 20 swings three times. Compare.",
+     "say": "Find the length on the bottom, go up to the line, and read across. What is the period? What is the time for 20 swings?",
+     "kid": "Pick a new length. Use the line to predict. Test it with 20 swings.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How close was your prediction?",
+       "good": [
+        "Within about half a second, if the line is good.",
+        "Close, with a small error from the stopwatch."
+       ]
+      }
+     ],
+     "think": "Could you use the line to find the length for a period of 3 seconds? What would it be?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A pendulum timer that tells thirty seconds",
+   "mins": 35,
+   "context": "This is a design problem. You use the four-times rule to design a pendulum that counts out thirty seconds, then test how exact it is.",
+   "problem": "Build a pendulum timer that tells 30 seconds, as exactly as you can, using only thread, a bob and tape. There is more than one good answer.",
+   "constraints": [
+    "Use thread, a soft light bob, tape and a ruler, and no clock to set it.",
+    "Use the rule to choose the length before you hang it.",
+    "Test it three times against a phone stopwatch and write the results.",
+    "The timer must be easy for someone else to use."
+   ],
+   "materials": [
+    {
+     "item": "sewing thread and a soft light bob",
+     "qty": 1,
+     "buy": "b-thread"
+    },
+    {
+     "item": "masking tape",
+     "qty": 1,
+     "buy": "b-masking-tape"
+    },
+    {
+     "item": "a measuring tape or ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a phone with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A pendulum hanging from a table edge with a short thread and a note of 20 swings.",
+     "caption": "1. Choose a count of swings, for example 20."
+    },
+    {
+     "art": "A calculation on paper turning 30 seconds into a period and then a length.",
+     "caption": "2. Work out the period and then the length from the rule."
+    },
+    {
+     "art": "The timer hanging with a paper flag and a phone stopwatch showing 30 seconds.",
+     "caption": "3. Hang the timer. Check it against a stopwatch."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Decide how many swings the timer will count, for example 20. Work out the period: 30 divided by the number of swings. For 20 swings it is 1.5 seconds. Then use the rule that the period times itself is about 4 times the length in metres, to find the length.",
+     "say": "If 20 swings must take 30 seconds, how long must each swing take? Then how long must the thread be?",
+     "kid": "Choose a number of swings. Work out the period and the length.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How do you turn a period into a length?",
+       "good": [
+        "Multiply the period by itself, then divide by 4, and the answer is in metres.",
+        "Period times period, divided by 4."
+       ]
+      }
+     ],
+     "parent": "For 20 swings, the period is 1.5 seconds. 1.5 × 1.5 = 2.25, and 2.25 ÷ 4 = 0.56 metres, about 56 centimetres. For 40 swings the period is 0.75 seconds, and the length is about 14 centimetres. A short thread is harder to time by hand."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 12,
+     "do": "Hang the pendulum at the length you worked out. Pull the bob aside a little and let go. Count full swings and stop at your number. Time it against the phone stopwatch. Do it three times and write each time.",
+     "say": "Does the timer tell 30 seconds? How far off is it?",
+     "kid": "Hang the pendulum. Count your swings. Check against the stopwatch three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "If the timer takes 32 seconds, what would you change?",
+       "good": [
+        "Make the thread a little shorter.",
+        "Shorten the thread, because a shorter pendulum swings faster."
+       ]
+      }
+     ],
+     "parent": "If the swings are slightly wide, the timer runs a little slow. Start with a small swing each time."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try a surprising solution. Count only the swings in one direction, and use a length for a period of 3 seconds. Or hang a small paper flag so that the bob knocks it at the end of the swing, to count the swings for you. Test each one three times.",
+     "say": "Can you make the timer easier for someone else to use? How?",
+     "kid": "Try a different count or a flag that counts for you. Test it three times.",
+     "adult": false,
+     "parent": "A longer pendulum with fewer swings is easier to time, but it needs more space. The flag takes the work of counting away, as the escapement does in a clock."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Write which design was nearest 30 seconds. Say what made it not exact, and what you would change.",
+     "say": "Which timer was best? Why was it not exact?",
+     "kid": "Write which timer was best and one reason it was not exact.",
+     "adult": false,
+     "think": "Is a timer that is exact on a table also exact on a mountain?"
+    }
+   ],
+   "general": [
+    "Count 20 swings of a pendulum about 56 centimetres long, and say 'now' at the twentieth.",
+    "Count 40 swings of a short pendulum of about 14 centimetres, using a steady chant.",
+    "Use a long pendulum of about 2.25 metres and count 10 swings of 3 seconds each."
+   ],
+   "creative": [
+    "Hang a paper flag where the bob knocks it, so that the flag counts the swings.",
+    "Use a tied loop of thread that unwinds and drops a coin into a cup after the right number of swings.",
+    "Make two pendulums of different lengths and use the time when they swing in step again as the signal."
+   ],
+   "your_turn": "Design your own timer. Test it three times against a stopwatch. What did you change that made it more exact? What would it take to make it exact to 0.1 seconds?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Pendulum Pairs: a matching game for lengths and swing times",
+   "mins": 25,
+   "players": "2 to 4 players. One child can play alone against a count of turns.",
+   "context": "This is a memory game. Each length card has a matching period card. You find the pairs by remembering, and by using the four-times rule to guess where a match may be.",
+   "setup": [
+    {
+     "art": "Twenty-four cards, 12 length cards and 12 period cards, laid face down in rows on a table.",
+     "caption": "1. Cut out the 24 cards. Mix them and lay them face down in four rows of six."
+    },
+    {
+     "art": "A player turning over a length card and a period card, and the others watching.",
+     "caption": "2. On your turn, turn over two cards."
+    },
+    {
+     "art": "A pair of matching cards taken away and set beside a player.",
+     "caption": "3. If the cards match, keep them. If not, turn them back."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 cards to cut out (12 length cards and 12 period cards, each with a note on the back about its match)",
+     "items": [
+      {
+       "f": "Pendulum length: about 9 centimetres",
+       "b": "Matches the card 'Period: about 0.6 seconds'."
+      },
+      {
+       "f": "Pendulum length: about 16 centimetres",
+       "b": "Matches the card 'Period: about 0.8 seconds'."
+      },
+      {
+       "f": "Pendulum length: about 25 centimetres",
+       "b": "Matches the card 'Period: about 1 second'."
+      },
+      {
+       "f": "Pendulum length: about 36 centimetres",
+       "b": "Matches the card 'Period: about 1.2 seconds'."
+      },
+      {
+       "f": "Pendulum length: about 49 centimetres",
+       "b": "Matches the card 'Period: about 1.4 seconds'."
+      },
+      {
+       "f": "Pendulum length: about 64 centimetres",
+       "b": "Matches the card 'Period: about 1.6 seconds'."
+      },
+      {
+       "f": "Pendulum length: about 1 metre",
+       "b": "Matches the card 'Period: about 2 seconds'."
+      },
+      {
+       "f": "Pendulum length: about 1.44 metres",
+       "b": "Matches the card 'Period: about 2.4 seconds'."
+      },
+      {
+       "f": "Pendulum length: about 2.25 metres",
+       "b": "Matches the card 'Period: about 3 seconds'."
+      },
+      {
+       "f": "Pendulum length: about 4 metres",
+       "b": "Matches the card 'Period: about 4 seconds'."
+      },
+      {
+       "f": "Pendulum length: about 9 metres",
+       "b": "Matches the card 'Period: about 6 seconds'."
+      },
+      {
+       "f": "Pendulum length: about 25 metres",
+       "b": "Matches the card 'Period: about 10 seconds'."
+      },
+      {
+       "f": "Period: about 0.6 seconds",
+       "b": "Matches the card 'Pendulum length: about 9 centimetres'."
+      },
+      {
+       "f": "Period: about 0.8 seconds",
+       "b": "Matches the card 'Pendulum length: about 16 centimetres'."
+      },
+      {
+       "f": "Period: about 1 second",
+       "b": "Matches the card 'Pendulum length: about 25 centimetres'."
+      },
+      {
+       "f": "Period: about 1.2 seconds",
+       "b": "Matches the card 'Pendulum length: about 36 centimetres'."
+      },
+      {
+       "f": "Period: about 1.4 seconds",
+       "b": "Matches the card 'Pendulum length: about 49 centimetres'."
+      },
+      {
+       "f": "Period: about 1.6 seconds",
+       "b": "Matches the card 'Pendulum length: about 64 centimetres'."
+      },
+      {
+       "f": "Period: about 2 seconds",
+       "b": "Matches the card 'Pendulum length: about 1 metre'."
+      },
+      {
+       "f": "Period: about 2.4 seconds",
+       "b": "Matches the card 'Pendulum length: about 1.44 metres'."
+      },
+      {
+       "f": "Period: about 3 seconds",
+       "b": "Matches the card 'Pendulum length: about 2.25 metres'."
+      },
+      {
+       "f": "Period: about 4 seconds",
+       "b": "Matches the card 'Pendulum length: about 4 metres'."
+      },
+      {
+       "f": "Period: about 6 seconds",
+       "b": "Matches the card 'Pendulum length: about 9 metres'."
+      },
+      {
+       "f": "Period: about 10 seconds",
+       "b": "Matches the card 'Pendulum length: about 25 metres'."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one column for each player and one row for each pair found, with a last row for total points",
+     "items": [
+      "Each row: 1 point for a pair, and 1 extra point for saying the rule that links the pair to another pair.",
+      "Total points for each player."
+     ]
+    }
+   ],
+   "rules": [
+    "Cut out the 24 cards and mix them well. Lay them face down in four rows of six.",
+    "A pair is a length card and the period card that goes with it. Two length cards, or two period cards, never make a pair.",
+    "On your turn, turn over two cards so that everyone can see them. If they are a pair, keep them and take another turn. If they are not a pair, turn them back and the next player goes.",
+    "Use the four-times rule to guess. If you turn over a length card of 25 centimetres, you can work out the period of a length four times as long.",
+    "For a bonus point, when you make a pair say how it is linked to another pair that you or anyone has seen. For example: 'This length is four times as long, so its period is twice as long.'",
+    "The game ends when all 12 pairs have been found. The player with the most points wins. If two players tie, they share the win.",
+    "To play alone, count the turns it takes to find all 12 pairs. Try to beat your own count next time."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 24 cards. Mix them and lay them face down in four rows of six. Read the rules together. Say the four-times rule aloud before you start.",
+     "say": "Each length has a period. We find the pairs by remembering, and by using the rule. Four times the length gives twice the period.",
+     "kid": "Cut out the cards and lay them face down. Say the four-times rule.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope after the game."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the game. After each pair, say how it follows from the rule. Keep the score sheet.",
+     "say": "If a 1 metre card has a period of 2 seconds, which card must go with a 4 metre pendulum?",
+     "kid": "Take turns to find pairs. Use the rule to guess.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "You see a length card of 36 centimetres. What period card will you look for?",
+       "good": [
+        "A card of about 1.2 seconds, because 36 is nine times 4 and the period is a little more than 1.",
+        "Look for a period a bit over a second. A length of 25 centimetres gives 1 second."
+       ]
+      }
+     ],
+     "think": "Which pair was hardest to remember? Did the rule help?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Count the pairs. Look at the cards for 25 centimetres, 100 centimetres and 400 centimetres. Say how the lengths and the periods are linked.",
+     "say": "How many times longer is 400 centimetres than 100? How many times longer is its period?",
+     "kid": "Count your pairs. Find three cards that are linked by the rule.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which pair of lengths in the game has a ratio of 4 and which pair of periods has a ratio of 2?",
+       "good": [
+        "Any two lengths where one is four times the other, such as 25 and 100 centimetres.",
+        "The lengths of 25 and 100, with periods 1 and 2 seconds."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A pendulum makes 4 full swings in 8 seconds. What are its period and frequency?",
+   "why": "The period is the time for one full swing, 8 ÷ 4 = 2 seconds. The frequency is the swings each second, 4 ÷ 8 = 0.5. If you swapped them, you mixed up the two.",
+   "outcome": 0,
+   "opts": [
+    "Period 0.5 seconds, frequency 2 hertz",
+    "Period 2 seconds, frequency 0.5 hertz",
+    "Period 4 seconds, frequency 4 hertz"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A pendulum has a frequency of 5 hertz. What is its period?",
+   "why": "The period and the frequency are each 1 divided by the other. 1 ÷ 5 = 0.2 seconds.",
+   "outcome": 0,
+   "opts": [
+    "5 seconds",
+    "0.5 seconds",
+    "0.2 seconds"
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A 20 centimetre pendulum has a period of about 0.9 seconds. About what is the period of an 80 centimetre pendulum?",
+   "why": "80 is four times 20, and four times the length gives twice the period. 0.9 × 2 = 1.8. If you chose 3.6, you multiplied by four.",
+   "outcome": 1,
+   "opts": [
+    "About 1.8 seconds",
+    "About 3.6 seconds",
+    "About 1.2 seconds"
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A playground swing's chains are made 9 times longer. What happens to the time of each swing?",
+   "why": "The period grows with the square root of the length. The square root of 9 is 3.",
+   "outcome": 1,
+   "opts": [
+    "It becomes 9 times as long",
+    "It becomes 4.5 times as long",
+    "It becomes 3 times as long"
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "The period times itself is about 4 times the length in metres. What is the period of a 16 metre pendulum?",
+   "why": "4 × 16 = 64. The number that gives 64 when multiplied by itself is 8. If you chose 64, you stopped one step early.",
+   "outcome": 2,
+   "opts": [
+    "About 8 seconds",
+    "About 64 seconds",
+    "About 4 seconds"
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A pendulum clock is carried up a high mountain. What does it do?",
+   "why": "Where gravity is weaker, the bob is pulled back more gently and each swing takes longer. So the clock falls behind.",
+   "outcome": 3,
+   "opts": [
+    "It gains time, because the air is thinner",
+    "It loses time, because gravity is a little weaker there",
+    "It keeps the same time"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "The Moon's gravity is about one-sixth of the Earth's. A pendulum is taken there. What happens to its swings?",
+   "why": "Weaker gravity pulls the bob back more gently, so each swing takes more time.",
+   "outcome": 3,
+   "opts": [
+    "They take longer",
+    "They take less time",
+    "They take the same time"
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which part of a pendulum clock lets one tooth of the wheel go by at each swing?",
+   "why": "The weight supplies energy, the escapement lets the wheel move on one tooth at a time, and the hands count. The escapement is what makes the tick.",
+   "outcome": 4,
+   "opts": [
+    "The falling weight",
+    "The escapement",
+    "The hands"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A clock with a steel pendulum rod runs slow in a hot afternoon. Why?",
+   "why": "Heat makes steel expand. A longer pendulum has a longer period. The bob's weight does not affect the period.",
+   "outcome": 5,
+   "opts": [
+    "The bob gets lighter in the heat",
+    "Gravity is weaker in the heat",
+    "The rod gets slightly longer, so each swing takes longer"
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Two equal pendulums hang from a slack string between two chairs. One is set swinging. What happens over a minute?",
+   "why": "Each swing of one tugs the string a little, and the tugs arrive at just the right time to start the other. The motion passes to and fro.",
+   "outcome": 6,
+   "opts": [
+    "Nothing happens to the second one",
+    "The swinging passes to the other and back again",
+    "Both stop at once"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A bob swings over a paper strip that is pulled steadily. What does the line on the strip look like?",
+   "why": "The paper's movement spreads time out along the strip. The swing, drawn against time, makes a smooth repeating wave.",
+   "outcome": 6,
+   "opts": [
+    "A straight line",
+    "A set of separate dots",
+    "A smooth wave"
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A Foucault pendulum hangs in Delhi and another in Chennai. Which swing line turns faster?",
+   "why": "The line turns faster the farther the place is from the equator. At the equator it does not turn at all.",
+   "outcome": 7,
+   "opts": [
+    "Delhi's, because Delhi is farther from the equator",
+    "Chennai's, because it is warmer",
+    "They turn at the same rate"
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A double pendulum is started twice from what looks like the same place. What happens?",
+   "why": "A double pendulum follows exact rules, but a tiny difference at the start grows bigger and bigger. This is called chaos.",
+   "outcome": 7,
+   "opts": [
+    "The two motions stay the same",
+    "The pendulum stops at once",
+    "The two motions soon become completely different"
+   ],
+   "a": 2
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Period, frequency and the four-times rule (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can find a period and a frequency, use the four-times rule and say what changes a pendulum's swing.",
+   "items": [
+    {
+     "t": "fill",
+     "p": "A pendulum makes 10 full swings in 20 seconds. Its period is ____ seconds.",
+     "a": [
+      "2"
+     ],
+     "why": "The period is the time for one full swing, 20 ÷ 10 = 2 seconds.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "A pendulum has a period of 0.25 seconds. How many full swings does it make each second?",
+     "a": "4",
+     "why": "The frequency is 1 divided by the period. 1 ÷ 0.25 = 4 swings each second, or 4 hertz.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these is one full swing of a pendulum?",
+     "why": "A full swing returns the bob to where it started. Going from one side to the other is half a swing.",
+     "outcome": 0,
+     "opts": [
+      "Out to one side only",
+      "Out, back, out to the other side and back",
+      "From one side to the other side"
+     ],
+     "a": 1
+    },
+    {
+     "t": "fill",
+     "p": "A pendulum makes 30 full swings in a minute. Its frequency is ____ hertz.",
+     "a": [
+      "0.5"
+     ],
+     "why": "30 swings in 60 seconds is 0.5 swings each second, which is 0.5 hertz.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "To make each swing take twice as long, the thread must be",
+     "why": "The period grows with the square root of the length. To double the period you need four times the length.",
+     "outcome": 1,
+     "opts": [
+      "twice as long",
+      "eight times as long",
+      "four times as long"
+     ],
+     "a": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "If you double the length of a pendulum, the swing time doubles.",
+     "a": false,
+     "why": "False. Doubling the length gives only about 1.4 times the period. You need four times the length to double the period.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each period with the length of a pendulum that gives it.",
+     "pairs": [
+      [
+       "0.5 seconds",
+       "about 6 centimetres"
+      ],
+      [
+       "0.9 seconds",
+       "about 20 centimetres"
+      ],
+      [
+       "1.5 seconds",
+       "about 56 centimetres"
+      ],
+      [
+       "2.5 seconds",
+       "about 155 centimetres"
+      ]
+     ],
+     "a": "as given",
+     "why": "Use the rule that the period times itself is about 4 times the length in metres. For 1.5 seconds, 2.25 ÷ 4 = 0.56 metres.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put these pendulums in order of the swing time, shortest first.",
+     "a": [
+      "a pendulum of 20 centimetres",
+      "a pendulum of 1 metre",
+      "a pendulum of 4 metres",
+      "a pendulum of 25 metres"
+     ],
+     "why": "A longer pendulum has a longer period. The periods are about 0.9, 2, 4 and 10 seconds.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Does each change the swing time of a pendulum?",
+     "cats": [
+      "Changes the swing time",
+      "Does not change it"
+     ],
+     "items": [
+      [
+       "making the thread longer",
+       "Changes the swing time"
+      ],
+      [
+       "making the bob heavier",
+       "Does not change it"
+      ],
+      [
+       "taking it to the Moon",
+       "Changes the swing time"
+      ],
+      [
+       "painting the bob a different colour",
+       "Does not change it"
+      ],
+      [
+       "hanging it on a high mountain",
+       "Changes the swing time"
+      ]
+     ],
+     "a": "as given",
+     "why": "The length and the strength of gravity set the swing time. The weight and the colour of the bob do not.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Meera says that a heavier bob will swing faster. How could you test her idea fairly?",
+     "lines": 3,
+     "a": "Use the same thread length and the same small swing. Change only the bob, from light to heavy. Time 20 swings three times for each bob and compare the middle times.",
+     "why": "A strong answer changes one thing, keeps the rest the same and times many swings, more than once.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw a pendulum. Label the fixed point, the thread, the bob and the length. Show one full swing with an arrow.",
+     "a": "A thread from a fixed point at the top and a bob at the bottom. A bracket from the fixed point to the middle of the bob, labelled length. Curved arrows for one full swing: out, back, out to the other side and back.",
+     "why": "The length is measured from the fixed point to the middle of the bob. A full swing returns to the start.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "Should time be kept by the turning Earth or by atoms?",
+     "views": [
+      {
+       "who": "An astronomer (an imagined view)",
+       "says": "The turning Earth is natural. Day and night are what people live by."
+      },
+      {
+       "who": "A clock scientist (an imagined view)",
+       "says": "Atoms beat more steadily than the Earth turns. A clock should be steady."
+      }
+     ],
+     "ask": "Which would you choose to define the second, and what does each leave out?",
+     "a": "Answers vary. A strong answer says the Earth's turning is not perfectly even, so atoms are steadier. Days matter to people, so leap seconds join the two.",
+     "why": "Both are real clocks. The question is what to count as regular.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A girl times 10 swings as 15.0 seconds. Why does she time 10 swings and not one?",
+     "why": "A finger on a stopwatch is off by about a fifth of a second. That is a big part of 1.5 seconds but a small part of 15 seconds.",
+     "outcome": 2,
+     "opts": [
+      "A stopwatch error is a small part of a longer time",
+      "One swing cannot be timed",
+      "The swings vary a lot in length"
+     ],
+     "a": 0
+    },
+    {
+     "t": "count",
+     "p": "A pendulum makes 20 swings in 31 seconds. What is its period in seconds?",
+     "a": "1.55",
+     "why": "31 ÷ 20 = 1.55 seconds for each full swing.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A pendulum clock that is driven by a weight needs the weight wound up now and then.",
+     "a": true,
+     "why": "True. The falling weight supplies the energy. When it reaches the bottom, the clock slowly stops.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Predicting, gravity and clocks (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet checks that you can use the rule and a graph to predict. It also checks that you can say what gravity and heat do to a pendulum and name the parts of a clock.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A pendulum is made 16 times longer. By how much is its period multiplied?",
+     "why": "The period grows with the square root of the length. The square root of 16 is 4.",
+     "outcome": 1,
+     "opts": [
+      "16",
+      "8",
+      "4"
+     ],
+     "a": 2
+    },
+    {
+     "t": "count",
+     "p": "The period times itself is about 4 times the length in metres. What length gives a period of 5 seconds?",
+     "a": "6.25",
+     "why": "5 × 5 = 25, and 25 ÷ 4 = 6.25 metres.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why do scientists plot the period times itself against the length?",
+     "why": "A straight line can be extended with a ruler to predict new cases. A curve is hard to extend by eye.",
+     "outcome": 2,
+     "opts": [
+      "The points make a straight line, which is easy to extend",
+      "The points make a curve, which is easy to see",
+      "It makes the numbers bigger"
+     ],
+     "a": 0
+    },
+    {
+     "t": "fill",
+     "p": "A pendulum has a frequency of 1.25 hertz. Its period is ____ seconds.",
+     "a": [
+      "0.8"
+     ],
+     "why": "1 ÷ 1.25 = 0.8 seconds.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Will a 1 metre pendulum swing faster, slower or at the same rate on the Moon? Explain using gravity.",
+     "lines": 3,
+     "a": "Slower. Gravity on the Moon is weaker, so the bob is pulled back more gently and each swing takes longer.",
+     "why": "A strong answer links the weaker pull of gravity to a longer period.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A heavier bob on the same thread swings faster.",
+     "a": false,
+     "why": "False. The pull on a heavier bob is bigger, but it is harder to move too, and the two cancel. Heavy and light bobs swing together.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of the length of a pendulum with the swing time shown, shortest first.",
+     "a": [
+      "a pendulum of period 1 second",
+      "a pendulum of period 2 seconds",
+      "a pendulum of period 3 seconds",
+      "a pendulum of period 4 seconds"
+     ],
+     "why": "The longer the period, the longer the pendulum. The lengths are about 25 centimetres, 1 metre, 2.25 metres and 4 metres.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each part of a pendulum clock to its job.",
+     "pairs": [
+      [
+       "a falling weight or a wound spring",
+       "supplies energy"
+      ],
+      [
+       "the pendulum",
+       "keeps a steady beat"
+      ],
+      [
+       "the escapement",
+       "lets one tooth go by at each swing"
+      ],
+      [
+       "the wheels and hands",
+       "count the swings"
+      ]
+     ],
+     "a": "as given",
+     "why": "A clock needs something that repeats and a counter. The weight keeps it going, and the escapement links the two.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Does each change make a steel pendulum clock run slow, run fast or make no difference?",
+     "cats": [
+      "Runs slow",
+      "Runs fast",
+      "No difference"
+     ],
+     "items": [
+      [
+       "a very hot afternoon",
+       "Runs slow"
+      ],
+      [
+       "a cold night",
+       "Runs fast"
+      ],
+      [
+       "raising the bob a little",
+       "Runs fast"
+      ],
+      [
+       "lowering the bob a little",
+       "Runs slow"
+      ],
+      [
+       "painting the clock case",
+       "No difference"
+      ]
+     ],
+     "a": "as given",
+     "why": "Heat lengthens the rod and slows the clock. Cold shortens it. A higher bob makes a shorter pendulum, so the clock runs fast.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw the wave that a swinging bob makes on a strip of paper pulled steadily. Mark the amplitude and the period.",
+     "a": "A smooth wave along the strip. A vertical bracket from the middle line to the top of one wave, labelled amplitude. A horizontal bracket from one top to the next top, labelled period.",
+     "why": "The height of the wave shows how far the bob swings to the side. The distance between tops shows the time for one swing.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "A pendulum clock is taken from the coast to a hill station and keeps worse time. Will it gain or lose? Why?",
+     "lines": 3,
+     "a": "It will lose. Gravity is a little weaker higher up, so the pendulum swings more slowly and the clock falls behind.",
+     "why": "A strong answer says that weaker gravity gives a longer period.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Is the four-times rule part of the pendulum, or only a way of describing it?",
+     "views": [
+      {
+       "who": "A scientist who sees laws in nature (an imagined view)",
+       "says": "Anyone anywhere finds the same rule, so it is part of the world."
+      },
+      {
+       "who": "A scientist who sees laws as models (an imagined view)",
+       "says": "A real pendulum does not follow the rule exactly. The rule is a tidy story that nature follows roughly."
+      }
+     ],
+     "ask": "Which view do you find more convincing, and what would you test?",
+     "a": "Answers vary. A strong answer says the rule is very close to exact for small swings. The argument is about whether a rule belongs to the world or to our descriptions.",
+     "why": "Scientists and philosophers still argue about this. Both views fit the evidence.",
+     "outcome": 7
+    },
+    {
+     "t": "count",
+     "p": "A steel pendulum loses about half a second a day for each degree of heat. It is 10 degrees hotter. How many seconds does it lose in a day?",
+     "a": "5",
+     "why": "0.5 × 10 = 5 seconds each day.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these places has the slowest-turning Foucault pendulum line: Paris, Delhi, Chennai or Madurai?",
+     "why": "The line turns more slowly the closer a place is to the equator. Madurai is the nearest of these to the equator.",
+     "outcome": 7,
+     "opts": [
+      "Paris",
+      "Delhi",
+      "Madurai"
+     ],
+     "a": 2
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out: a second hand, a playground swing, a veena string or a ball rolling to a stop?",
+     "a": "The ball rolling to a stop. The other three repeat their motion again and again. The ball does not repeat.",
+     "why": "A clock needs something that repeats. A rolling ball does not repeat.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "The turning Earth, patterns and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "context": "This sheet checks that you can use swinging ideas in harder places, and that you know what is still open about time and law.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A pendulum clock gains one minute each day. What should the clockmaker do?",
+     "why": "The clock runs too fast, so the pendulum is too short. A longer pendulum swings more slowly and the clock will slow down.",
+     "outcome": 5,
+     "opts": [
+      "Lower the bob a little, so the pendulum is slightly longer",
+      "Raise the bob a little",
+      "Add weight to the bob"
+     ],
+     "a": 0
+    },
+    {
+     "t": "fill",
+     "p": "A 1 metre pendulum is taken to a planet where gravity is 4 times as strong. Its period becomes about ____ seconds.",
+     "a": [
+      "1"
+     ],
+     "why": "On the Earth the period is about 2 seconds. Four times the gravity halves the period, to about 1 second.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "In Chennai a Foucault line turns about 3.4 degrees each hour. How many hours does a full turn of 360 degrees take?",
+     "a": "106",
+     "why": "360 ÷ 3.4 is about 106 hours.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A Foucault line turns 15 degrees an hour at the North Pole, and 7.2 in Delhi. What fraction of the pole's rate is this?",
+     "why": "7.2 ÷ 15 is about 0.48. The farther a place is from the pole, the slower the turn, and at the equator it does not turn.",
+     "outcome": 7,
+     "opts": [
+      "About a fifth",
+      "About the same",
+      "About half"
+     ],
+     "a": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "At the equator a Foucault pendulum's line turns once in about 12 hours.",
+     "a": false,
+     "why": "False. At the equator the swing line does not turn at all.",
+     "outcome": 7
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of how fast the swing line of a Foucault pendulum turns, fastest first.",
+     "a": [
+      "Paris",
+      "Delhi",
+      "Chennai",
+      "Madurai"
+     ],
+     "why": "The line turns faster the farther the place is from the equator. A full turn takes about 32, 50, 106 and 139 hours.",
+     "outcome": 7
+    },
+    {
+     "t": "match",
+     "p": "Match each pattern to what makes it.",
+     "pairs": [
+      [
+       "a smooth wave on moving paper",
+       "a swing drawn against time"
+      ],
+      [
+       "a figure of eight",
+       "two swings at right angles with periods in the ratio 1 to 2"
+      ],
+      [
+       "two clocks swinging in step",
+       "tiny movements of the beam joining them"
+      ],
+      [
+       "a Foucault line that turns",
+       "the Earth turning under the pendulum"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each pattern has a cause that can be found. Swings drawn against time make waves, and swings at right angles make looped figures.",
+     "outcome": 6
+    },
+    {
+     "t": "sort",
+     "p": "Can the motion of each be predicted well for a long time?",
+     "cats": [
+      "Can be predicted for a long time",
+      "Cannot be predicted for long"
+     ],
+     "items": [
+      [
+       "a single pendulum with a small swing",
+       "Can be predicted for a long time"
+      ],
+      [
+       "a double pendulum",
+       "Cannot be predicted for long"
+      ],
+      [
+       "the beat of a quartz clock",
+       "Can be predicted for a long time"
+      ],
+      [
+       "the weather a month from now",
+       "Cannot be predicted for long"
+      ],
+      [
+       "a swing on a long chain with a small push",
+       "Can be predicted for a long time"
+      ]
+     ],
+     "a": "as given",
+     "why": "A single pendulum has small differences that stay small. A chaotic motion has small differences that grow bigger and bigger.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Explain why a Foucault pendulum's swing line turns compared with the floor.",
+     "lines": 3,
+     "a": "The ball keeps swinging along its own line because nothing pushes it sideways. The floor, the building and the town are carried round by the turning Earth, so the line seems to turn compared with the floor.",
+     "why": "A strong answer says that the pendulum keeps its line and the Earth turns beneath it.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw the figure from two swings at right angles with periods in the ratio 1 to 2. Compare the two lengths.",
+     "a": "A figure of eight. The pendulum with the shorter period has a quarter of the length of the other.",
+     "why": "Half the period needs a quarter of the length, by the four-times rule.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Does a clock measure time, or does a clock make it?",
+     "views": [
+      {
+       "who": "A follower of Newton's view (an imagined view)",
+       "says": "Time flows evenly by itself. A clock is a way to read it."
+      },
+      {
+       "who": "A follower of the view that time is change (an imagined view)",
+       "says": "Time is only the way things change. A clock is a change that we agree to count."
+      }
+     ],
+     "ask": "Which view do you prefer, and how could you try to test it?",
+     "a": "Answers vary. A strong answer says that nobody can check a clock against time itself, only against another clock, and so the question has not been settled.",
+     "why": "Science has no final definition of time. Both views are held by serious thinkers.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Why does the four-times rule hold only for small swings?",
+     "why": "For a wide swing the period is a little longer. A swing of 45 degrees takes about 4 parts in 100 longer.",
+     "outcome": 2,
+     "opts": [
+      "Wide swings take slightly longer than narrow ones",
+      "Wide swings need a heavier bob",
+      "Narrow swings are not affected by gravity"
+     ],
+     "a": 0
+    },
+    {
+     "t": "fill",
+     "p": "To make the swing take three times as long, the thread must be ____ times as long.",
+     "a": [
+      "9"
+     ],
+     "why": "The period grows with the square root of the length. 3 × 3 = 9.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Two clocks on one beam fall into step because someone is in charge of their beat.",
+     "a": false,
+     "why": "False. The two clocks are joined by tiny movements of the beam, and each affects the other until they swing together. Nobody is in charge.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A pendulum 4 metres long has a period of about 4 seconds. How many full swings does it make in one minute?",
+     "a": "15",
+     "why": "60 ÷ 4 = 15 full swings in a minute.",
+     "outcome": 0
+    }
+   ]
+  }
+ ],
+ "maths": [
+  {
+   "problem": "The period of a pendulum is about twice the square root of its length in metres. Find the period for lengths of 0.25, 1, 2.25 and 4 metres. Then find the length for a period of 5 seconds.",
+   "answer": "The periods are 1, 2, 3 and 4 seconds. A period of 5 seconds needs a length of 6.25 metres.",
+   "explain": "The square roots of 0.25, 1, 2.25 and 4 are 0.5, 1, 1.5 and 2. Twice each gives 1, 2, 3 and 4. For 5 seconds, the square root of the length is 2.5, and 2.5 × 2.5 = 6.25.",
+   "math_unit": "math.patterns.number-patterns.L5",
+   "how": "e1",
+   "context": "This problem uses the rule that links length and period, forwards and backwards.",
+   "why_maths": "The rule is a square root. Running it backwards needs a square, which shows how the two operations undo each other."
+  },
+  {
+   "problem": "At the North Pole a Foucault pendulum's line turns 15 degrees each hour. At a place with latitude 28.6 degrees, as in Delhi, the line turns 15 × 0.48 degrees each hour. At 13.1 degrees, as in Chennai, it turns 15 × 0.23. Find each rate and how long a full turn of 360 degrees takes.",
+   "answer": "Delhi turns about 7.2 degrees each hour, so a full turn takes about 50 hours. Chennai turns about 3.4 degrees each hour, so a full turn takes about 106 hours.",
+   "explain": "15 × 0.48 = 7.2, and 360 ÷ 7.2 = 50. 15 × 0.23 = 3.45, and 360 ÷ 3.45 is about 104, close to 106. The numbers 0.48 and 0.23 are the sine of the latitude, which grows from zero at the equator to 1 at the pole.",
+   "math_unit": "math.division.division-facts.L5",
+   "context": "This problem works out how fast a Foucault pendulum's line turns in two Indian cities.",
+   "why_maths": "The rate is a fraction of the pole's rate. The fraction gets smaller towards the equator, which shows that the turning of the line depends on where you are."
+  },
+  {
+   "problem": "A honeybee's wings beat about 230 times each second. Find the period of one beat. Then say how many beats there are in 10 seconds.",
+   "answer": "The period is about 0.0043 seconds, and there are about 2,300 beats in 10 seconds.",
+   "explain": "1 ÷ 230 = 0.00435 seconds. 230 × 10 = 2,300 beats.",
+   "math_unit": "math.time.duration.L5",
+   "context": "This problem changes a very high frequency into a period.",
+   "why_maths": "The period and the frequency are each 1 over the other, so a large frequency means a tiny period."
+  },
+  {
+   "problem": "A pendulum of 25 metres has a period of about 10 seconds. How many full swings does it make in one minute? How long would a pendulum need to be for 12 full swings in a minute?",
+   "answer": "6 full swings in a minute. For 12 swings in a minute, the period is 5 seconds and the length is 6.25 metres.",
+   "explain": "60 ÷ 10 = 6. For 12 swings in 60 seconds, the period is 5 seconds. 5 × 5 = 25, and 25 ÷ 4 = 6.25 metres.",
+   "math_unit": "math.time.duration.L5",
+   "context": "This problem moves between swings in a minute, period and length.",
+   "why_maths": "Going from a count to a period to a length takes two divisions and a square. It is how a clockmaker plans a pendulum."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What do we call the weight at the end of a pendulum?",
+   "a": "The bob."
+  },
+  {
+   "q": "A pendulum takes 2 seconds for a full swing. What is its frequency?",
+   "a": "0.5 hertz, half a swing each second."
+  },
+  {
+   "q": "To double the period, how much longer must the pendulum be?",
+   "a": "Four times as long."
+  },
+  {
+   "q": "Does a heavier bob make the pendulum swing faster?",
+   "a": "No. Heavy and light bobs swing together."
+  },
+  {
+   "q": "What are the three parts of a pendulum clock?",
+   "a": "A pendulum for the beat, a weight or spring for the energy, and wheels and hands that count."
+  },
+  {
+   "q": "Does a pendulum know how long it is?",
+   "a": "No. Nothing knows. The pull of gravity and the length of the thread together set the time of each swing."
+  }
+ ],
+ "ask_kids": [
+  "Hold a key on a thread and swing it. Pinch the thread halfway down and swing it again. What changes?",
+  "Look at a ceiling fan switched off with a loose cord. Does the cord swing like a pendulum when the door slams?",
+  "Why do you think a small child takes more steps than a grown-up on the same walk?",
+  "If you shortened a playground swing's chains, would the swing go faster or slower? Why?",
+  "What do you think the first people did to measure the length of a day and a night before there were clocks?"
+ ],
+ "spotted": [
+  {
+   "text": "Look at a playground swing with a child on it. Count the time for ten swings. Notice that the time hardly changes whether the swing is wide or narrow, or whether a taller child sits on it.",
+   "art": "A child on a playground swing with a grown-up counting on her fingers."
+  },
+  {
+   "text": "Look at an old wall clock or a grandfather clock with a pendulum. Listen to the tick and the tock. Notice the brass bob and the nut under it, which is turned to speed up or slow down the clock.",
+   "art": "A wall clock with a long pendulum swinging in its case."
+  },
+  {
+   "text": "On a hanging lamp or a long chain at a temple, notice how it sways slowly when someone bumps it. Count the swings in 20 seconds, and notice that it keeps the same pace for a long time.",
+   "art": "A hanging brass lamp swinging slightly in a temple hall."
+  },
+  {
+   "text": "Walk behind a small child and a grown-up. Notice how many more steps the child takes. Notice that both take steps at their own natural pace.",
+   "art": "A child and a grown-up walking together, with the child's footprints closer together."
+  },
+  {
+   "text": "In the monsoon, watch a leafy branch sway in the wind after a gust. Notice that it keeps a steady rhythm as it settles.",
+   "art": "A leafy branch swaying after a gust."
+  }
+ ],
+ "applications": [
+  "Clock towers in Indian cities, such as the Rajabai Tower in Mumbai, were built to house big pendulum clocks. A clockmaker adjusts the time of such a clock by turning a small nut under the bob.",
+  "Tall buildings such as the Taipei 101 tower hang a huge steel ball inside the top. The ball swings against the building's sway and takes up its energy, so the building moves less in a storm.",
+  "Detectors of gravitational waves, such as LIGO, hang their mirrors as pendulums. A hanging mirror hardly moves when the ground shakes quickly, so the detectors can feel very faint tremors. LIGO-India is being built at Aundha in Maharashtra.",
+  "Geologists once used pendulums to measure the strength of gravity at different places. Small changes in the swing time show what lies under the ground.",
+  "Foucault pendulums in science museums, such as the one in the new Parliament building in New Delhi, let visitors watch the Earth turn in a day.",
+  "Footbridges and walkways sometimes have hanging weights under them, tuned to the beat of walking, so that the bridge does not bounce."
+ ],
+ "jokes": [
+  {
+   "j": "What did the physics teacher say to the child who wanted a pendulum that swings twice as slowly?",
+   "a": "'Quadruple your thread.'"
+  },
+  {
+   "j": "Why does a clockmaker like the cold weather?",
+   "a": "Her pendulums shrink, and she has a little extra time on her hands."
+  },
+  {
+   "j": "Why do clockmakers always win arguments?",
+   "a": "They keep coming back to the point."
+  },
+  {
+   "j": "Why did the child carry a pendulum to school?",
+   "a": "She wanted to swing by on time."
+  },
+  {
+   "j": "Why did the weather forecaster keep a double pendulum on her desk?",
+   "a": "To remind her that a tiny change can bring a big surprise."
+  },
+  {
+   "j": "A child says that a double pendulum is easy to predict. What does her teacher say?",
+   "a": "'Let us see how long you keep saying that.'"
+  },
+  {
+   "j": "Why can nobody win a race on a swing?",
+   "a": "You always end up where you started."
+  },
+  {
+   "j": "What do you say to a friend whose pendulum clock runs slow in summer?",
+   "a": "'It is time to cool off.'"
+  }
+ ],
+ "videos": [
+  {
+   "title": "Pendulum period and length",
+   "channel": "to be found",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a pendulum being timed at different lengths and the square root rule.",
+   "check": "No video id has been found yet. A parent should search for a short video on pendulum period and length and preview it."
+  },
+  {
+   "title": "How a pendulum clock works",
+   "channel": "to be found",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the escapement and anchor of a pendulum clock in action.",
+   "check": "No video id has been found yet. A parent should search for a short video on the escapement of a pendulum clock and preview it."
+  },
+  {
+   "title": "The Foucault pendulum and the turning Earth",
+   "channel": "to be found",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a Foucault pendulum knocking down pegs as the Earth turns.",
+   "check": "No video id has been found yet. A parent should search for a short video on the Foucault pendulum and preview it for accuracy."
+  }
+ ],
+ "links": [],
+ "buy": [
+  {
+   "id": "b-thread",
+   "item": "Sewing thread, one reel",
+   "kind": "material",
+   "why": "For every pendulum in the lesson. About ₹10 to ₹20.",
+   "url": "https://www.amazon.in/s?k=sewing+thread",
+   "used_in": [
+    "e1",
+    "e2",
+    "a2",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Use thin string, or a thread pulled from an old cloth."
+  },
+  {
+   "id": "b-masking-tape",
+   "item": "Masking tape, one roll",
+   "kind": "tool",
+   "why": "To fix the thread to a table edge or door frame. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=masking+tape",
+   "used_in": [
+    "e1",
+    "e2",
+    "a2",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Use any sticky tape, or loop the thread round a pencil held down with a book."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler",
+   "kind": "tool",
+   "why": "To measure the short threads. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=30+cm+ruler",
+   "used_in": [
+    "e1",
+    "e2",
+    "ch1"
+   ],
+   "plan": "Mark a paper strip in centimetres."
+  },
+  {
+   "id": "b-tape",
+   "item": "A measuring tape of 3 metres",
+   "kind": "tool",
+   "why": "To measure the long threads. About ₹30 to ₹100.",
+   "url": "https://www.amazon.in/s?k=measuring+tape+3+metre",
+   "used_in": [
+    "a2",
+    "a3",
+    "p1"
+   ],
+   "plan": "Use a string marked against a ruler."
+  },
+  {
+   "id": "b-squared-paper",
+   "item": "Squared paper",
+   "kind": "material",
+   "why": "To plot the graph in the project. About ₹30 to ₹60 for a pad.",
+   "url": "https://www.amazon.in/s?k=graph+paper+1+cm",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Draw a grid on plain paper with a ruler."
+  },
+  {
+   "id": "b-bob",
+   "item": "A rubber eraser, or a small cloth pouch of rice",
+   "kind": "material",
+   "why": "A soft, light bob. About ₹5 to ₹10.",
+   "url": "https://www.amazon.in/s?k=rubber+eraser",
+   "used_in": [
+    "e1",
+    "e2",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Tie a spoon of rice in a small cloth, or use a lump of clay."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game cards and the three worksheets",
+   "kind": "printing",
+   "why": "The game needs 24 cards, and each worksheet is a page or two. About ₹20 to ₹60 at a print shop.",
+   "url": "https://www.amazon.in/s?k=printer+paper+a4",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the cards by hand onto cut paper and write answers in a notebook."
+  },
+  {
+   "id": "b-katori",
+   "item": "A small steel katori or a thin plastic cup",
+   "kind": "material",
+   "why": "For the ghatika bowl water clock. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=steel+katori",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Use any thin plastic cup from the kitchen."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.motion.L5",
+  "title": "How Fast, How Far, How Long?",
+  "note": "Topic-level song"
+ },
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "a1",
+   "a2",
+   "a3",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

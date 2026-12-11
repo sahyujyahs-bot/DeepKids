@@ -593,7 +593,7 @@
   ]
  },
  "playtest": {
-  "note": "Written from reading and working out on paper, not yet tried at home. The main investigation uses a 30 centimetre ruler, two rubber bands from the same packet, thread, a clothes hanger or a broom handle laid across two chair backs, a second ruler for measuring, and a small cloth pouch holding about ten coins or two spoons of rice. Hang everything low, about a hand-width above a folded towel, so that nothing can fall far. Keep the pouch light and tie the knots twice. Rubber bands are not perfect springs, so expect the pattern clearly and the sums only roughly. If the two bands are unequal, swap them and repeat. The backup, if no rubber bands are at hand, is two hair ties or two strips cut from one old balloon.",
+  "note": "Written from reading and working out on paper, not yet tried at home. The main investigation uses a 30 centimetre ruler, two rubber bands from the same packet, thread, a clothes hanger or a broom handle laid across two chair backs, a second ruler for measuring, and a small cloth pouch holding about ten coins or two spoons of rice. Hang everything low, about a hand-width above a folded towel, so that nothing can fall far. Keep the pouch light and tie the knots twice. Rubber bands are not perfect springs, so expect the pattern clearly and the sums only roughly. If the two bands are unequal, swap them and repeat. The backup, if no rubber bands are at hand, is two hair ties or two strips cut from one old balloon. The pouch weight can be checked on a kitchen scale. Without a scale, nine ten-rupee coins are expected to weigh about 70 grams, which has not been checked against the coin in use. The worked example of band stretch uses an assumed stiffness and is not a measured result.",
   "main_investigation": "The Sharing Bands test: when a ruler hangs still from two rubber bands, how do the bands share a load as the load is moved? The child hangs the ruler from two equal bands near its ends, hangs the pouch at the middle and measures each band's length. The child then guesses what will happen to each band when the pouch is moved to the quarter mark and to one end, and measures three times at each place. Expected: the band nearer the pouch gets longer, the other gets shorter, and the two lengths added together stay about the same.",
   "verify": [
    "With ordinary thin rubber bands and a pouch of about 60 to 70 grams, the change in band length between the middle and the end positions should be big enough to measure, a centimetre or more. Try it with two kinds of band and adjust the weight of the pouch if needed.",
@@ -621,7 +621,9 @@
    "Samkhya Karika verses 12 and 13 for the three tendencies and the lamp. Date of the Karika: about the 4th or 5th century CE. The definition of nature unshown as the balance of the three is usually cited from Samkhya Sutra 1.61, a later text. The lesson says only 'a later Samkhya text'.",
    "Tao Te Ching chapter 42. Tirukkural kural 118.",
    "The story's details of living root bridges: roots guided through hollowed areca trunks, bridges lasting many generations, and 'Kong' as a respectful Khasi word for a woman. The claim that a pulled root grows thicker is stated in the story by a character and marked as little studied in the note.",
-   "The India Meteorological Department's use of the Coriolis force in explaining cyclone spin."
+   "The India Meteorological Department's use of the Coriolis force in explaining cyclone spin.",
+   "Nine ten-rupee coins weigh about 70 grams.",
+   "Two rubber bands from one packet stretch by about the same amount for the same load, and the pouch of 60 to 70 grams gives a change of a centimetre or more between the middle and the end positions."
   ],
   "flashcard_words": [
    "force",
