@@ -1,0 +1,35 @@
+{
+ "unit": "sci.community.transport-and-communication.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "In 2009 a company in South Africa raced a pigeon carrying a memory card against the company's own internet line, over less than 100 kilometres, as the company reported. The pigeon's data arrived first."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "The Earth bears people who speak many different languages and follow many different customs, each as suits the place where they live."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.link",
+   "value": "The poet saw peoples who could not understand each other, and saw that one ground carried them all. Roads, ships and cables have since joined those peoples in ways the poet could not have known."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Runner and Knock Test in a real home: loop time, seconds per letter, and that the crossing falls between 2 and 20 letters.",
+    "ICCT 2021 life-cycle figures for India and the present counts of electric buses in Bengaluru, Delhi and Pune: not re-checked (the unit says 'hundreds').",
+    "The ubuntu proverb and Hind Swaraj chapter 9 paraphrase: needs a reader of the text. Zahavi, Marchetti and Mokhtarian are summarised from memory.",
+    "Story: post by boat in Kuttanad and parcel times from Qatar."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 9 lines confirmed, 2 corrected (pigeon race distance, reported as about 60 to 80 km; Atharva Veda 12.1.45 reads 'as suits their dwelling-places', not 'one household'), 0 softened, 4 left."
+  }
+ ]
+}

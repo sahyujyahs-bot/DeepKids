@@ -92,7 +92,7 @@ Waves do something that balls and grains never do. Tap the water in a wide tray 
 **Definition:** Waves are in step when their crests line up and stay lined up. Light whose waves are in step is called coherent light.
 
 Think of a crowd walking out of a railway station. Every person walks at a different pace and starts at a different moment. That is torchlight. Countless tiny waves leave the lamp, each with its own wavelength, its own direction and its own starting moment. Now think of a marching band on Republic Day. Everyone has the same length of step and puts the left foot down at the same instant. That is coherent light. All its waves have the same wavelength, and their crests rise together. Such waves add up fully instead of partly cancelling. They can also be made to cancel fully, which jumbled light cannot.
-- e.g. At the Thrissur Pooram in Kerala, more than two hundred drummers play in step, and the beat can be felt in the chest from far away.
+- e.g. At the Thrissur Pooram in Kerala, more than two hundred players of drums, cymbals and horns play in step, and the beat can be felt in the chest from far away.
 - e.g. In 1665 Christiaan Huygens hung two pendulum clocks from one beam and found that after a while they always swung exactly in step.
 ### Atoms give out light in small bursts when they drop from a higher energy to a lower one · *defined*
 **Definition:** An atom is one of the tiny particles that everything is made of. An atom that has taken in extra energy is called excited. When the atom drops back, it gives out the extra energy as a small burst of light.

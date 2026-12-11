@@ -1,0 +1,36 @@
+{
+ "unit": "sci.sky.other-worlds.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.1.explanation",
+   "value": "With better measurements of how water vapour and carbon dioxide trap heat, they moved the band outward, from 0.99 to about 1.7. That puts Mars inside and the Earth very near the hot edge."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.0",
+   "value": "About 1200 CE the Persian scholar Fakhr al-Din al-Razi argued that God could make a thousand thousand worlds beyond this one."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "In 2019 a star about 340 light-years away was named Bibha, after the physicist Bibha Chowdhuri. She studied particles from space from 1939, and her work was little credited in her lifetime. Its planet was named Santamasa, a Sanskrit word for clouded."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "K2-18b dispute is fast-moving (as of 2026 the life claim is not accepted); check the latest replies before the lesson is used. Exoplanet count keeps rising.",
+    "Nicholas of Cusa book 2 chapters 11 and 12, Aristotle On the Heavens book 1 and Monod 1970 paraphrases: needs a reader of the text.",
+    "Kaltenegger and Faherty 2021 figures (about 1,700 stars, 325 light-years) and Cassan 2012 are from memory of the papers.",
+    "Vainu Bappu Observatory visitor evenings: ask the observatory (public visits are usually on Saturdays).",
+    "Game worlds and beings are invented (compatibility checked by hand); balance experiment needs identical coins or washers."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 4 lines confirmed, 3 corrected (Kopparapu outer edge, later revised to 1.67, now 'about 1.7'; al-Razi's place removed; Bibha Chowdhuri began in 1939), 0 softened, 5 left."
+  }
+ ]
+}

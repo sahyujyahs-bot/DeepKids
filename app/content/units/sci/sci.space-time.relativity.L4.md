@@ -136,7 +136,7 @@ A navigation satellite moves at about 14,000 kilometres per hour, so its clock t
 
 When the first test satellite for satellite navigation was being built, some engineers doubted that Einstein's effects would matter. So a switch was added. The satellite, called NTS-2, was launched in June 1977 with its clock uncorrected. For some weeks the team compared it with clocks on the ground. The satellite clock ran fast by about 442 parts in a million million. Relativity had predicted about 445. The switch was turned on. The system also needs to know the Earth's exact shape, which is slightly squashed and lumpy. The mathematician Gladys West, working for the United States Navy, built the computer models of that shape.
 - e.g. The measured rate and the predicted rate agreed to within about 1 part in 100.
-- e.g. Gladys West's part went almost unknown until 2018, when she was honoured for it at the age of 87.
+- e.g. Gladys West's part went almost unknown until 2018, when she was honoured for it at the age of 88.
 ### NavIC: India's own navigation satellites, and why their clocks are their heart · *defined*
 **Definition:** NavIC is India's satellite navigation system, built by the Indian Space Research Organisation. It covers India and about 1,500 kilometres around.
 

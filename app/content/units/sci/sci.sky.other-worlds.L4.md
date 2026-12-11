@@ -68,7 +68,7 @@ The Sun is a star, and the stars are suns. They look like dots only because they
 **Definition:** Whether other worlds exist was a question for argument alone until instruments could test it, in the 1990s.
 
 Long before telescopes, thinkers asked whether our world is the only one. Early Buddhist texts speak of thousands of world-systems, each with its own sun and moon. In Greece about 300 BCE, Epicurus wrote that there are endless worlds, some like ours and some unlike. Aristotle, a little earlier, had argued the opposite: there can be only one world, with the Earth at its centre. His view was taught in Europe for many centuries. None of them could test the idea. A planet beside a far star was beyond every instrument until about thirty years ago.
-- e.g. About 1200 CE the scholar Fakhr al-Din al-Razi, writing in Persia, argued that God could make a thousand thousand worlds beyond this one.
+- e.g. About 1200 CE the Persian scholar Fakhr al-Din al-Razi argued that God could make a thousand thousand worlds beyond this one.
 - e.g. In 1584 the Italian thinker Giordano Bruno wrote that the stars are suns with their own worlds.
 - **The Anguttara Nikaya, an early Buddhist collection, in discourse 3.80, the Culanika Sutta, on world-systems:** As far as suns and moons revolve and light up the directions, there are a thousand worlds, with a thousand suns and a thousand moons. Larger world-systems hold thousands of these.
 - **Epicurus of Greece, in his Letter to Herodotus, about 300 BCE:** Atoms are endless in number and space has no edge, so there must be endless worlds, both like and unlike ours.
@@ -111,7 +111,7 @@ Each method gives one fact. The dip gives how wide the planet is. The wobble giv
 **Definition:** PARAS is an instrument at Mount Abu in Rajasthan, built by the Physical Research Laboratory in Ahmedabad, that measures the wobble of stars.
 
 The wobble method needs an instrument that splits starlight into its colours very finely and stays steady for years. The Physical Research Laboratory in Ahmedabad built one, called PARAS, and fixed it to a telescope at Mount Abu. In 2018 a team led by Abhijit Chakraborty used it to weigh a planet now called K2-236b, about 600 light-years away. The planet is about 27 times as heavy as the Earth and about 6 times as wide. It goes round its star in about 19 and a half days. This was reported as India's first discovery of a planet round another star with an instrument built in India.
-- e.g. In 2019 a star about 340 light-years away was named Bibha, after the physicist Bibha Chowdhuri. She studied particles from space from the 1940s, and her work was little credited in her lifetime. Its planet was named Santamasa, a Sanskrit word for clouded.
+- e.g. In 2019 a star about 340 light-years away was named Bibha, after the physicist Bibha Chowdhuri. She studied particles from space from 1939, and her work was little credited in her lifetime. Its planet was named Santamasa, a Sanskrit word for clouded.
 - e.g. The names Bibha and Santamasa were chosen through a public contest in India.
 ### The first surprise: giant planets right beside their stars · *defined*
 **Definition:** A hot Jupiter is a gas giant planet that goes round very close to its star, in a few days.
@@ -152,7 +152,7 @@ Close to a star a planet gets so much heat that its water boils away. Far from a
 - e.g. Venus is at 0.7 times the Earth's distance, on the hot side, outside the zone.
 - e.g. The Earth is close to the hot edge. By one estimate, moving it 1 part in 100 nearer the Sun would put it outside.
 - **James Kasting and colleagues, in 1993:** Their careful estimate for the Sun ran from 0.95 to 1.37 times the Earth's distance, which leaves Mars outside.
-- **Ravi Kumar Kopparapu and colleagues, in 2013:** With better measurements of how water vapour and carbon dioxide trap heat, they moved the band outward, from 0.99 to 1.70. That puts Mars inside and the Earth very near the hot edge.
+- **Ravi Kumar Kopparapu and colleagues, in 2013:** With better measurements of how water vapour and carbon dioxide trap heat, they moved the band outward, from 0.99 to about 1.7. That puts Mars inside and the Earth very near the hot edge.
 ### A dim star's zone is close in, and a bright star's zone is far out · *defined*
 **Definition:** The distance of the habitable zone depends on how much light and heat the star gives out.
 

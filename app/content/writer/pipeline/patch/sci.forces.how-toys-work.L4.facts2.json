@@ -1,0 +1,19 @@
+{
+ "unit": "sci.forces.how-toys-work.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Every home trial: bottle race (water vs packed bottle vs empty, ribbed bottles), half-filled sand bottle, tumbler vs dough ball, hard and raw egg spins, needle on tissue with and without soap, pen-cap diver tuning, raisins in a fresh fizzy drink, paper helicopter and frog.",
+    "Not found in a source (searched Wikipedia 'Channapatna toys', 'Play (activity)'): women's self-run artisan groups in Channapatna; young elephants sliding down mud banks in Kerala and Assam (the unit says 'have been reported'). Sharpe's meerkat papers (2003 to 2005) and Sosa 2016 are from memory of the papers.",
+    "Samkhya Karika and Chandogya 6.1.4 paraphrases: needs a reader of the text (Brahma Sutra 2.1.33, Heraclitus fragment 52 and the Wigner line were confirmed)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 6 lines confirmed, 0 corrected, 0 softened, 3 left."
+  }
+ ]
+}

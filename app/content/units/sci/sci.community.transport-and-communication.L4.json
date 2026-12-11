@@ -313,7 +313,7 @@
    "description": "Suppose you send a message by knocking on a wall, with a code for each letter. The first knock arrives at once, so the delay is almost nothing. But each letter takes several seconds, so the rate is low. Now suppose a runner carries the message on paper round the building. Nothing arrives for a minute. Then every letter arrives together, however long the message is. For two letters the knocks win. For a whole page the runner wins easily. This is true of modern networks as well. When a company must move a very large store of data between cities, it is sometimes quicker to load the disks onto a lorry than to send the data down a cable.",
    "examples": [
     "A film downloads slowly on a weak phone signal, though each small piece arrives in a fraction of a second.",
-    "In 2009 a company in South Africa raced a pigeon carrying a memory card against the company's own internet line, over about 80 kilometres, as the company reported. The pigeon's data arrived first."
+    "In 2009 a company in South Africa raced a pigeon carrying a memory card against the company's own internet line, over less than 100 kilometres, as the company reported. The pigeon's data arrived first."
    ],
    "perspectives": [],
    "one_view": "Delay and rate are measured quantities, and engineers plan every network with both.",
@@ -539,8 +539,8 @@
   "teachings": [
    {
     "source": "Atharva Veda 12.1, the hymn to the Earth, verse 45",
-    "teaching": "The Earth bears people who speak many different languages and follow many different customs, as if they were of one household.",
-    "link": "The poet saw peoples who could not understand each other and still called them one household, because one ground carried them all. Roads, ships and cables have since joined those peoples in ways the poet could not have known."
+    "teaching": "The Earth bears people who speak many different languages and follow many different customs, each as suits the place where they live.",
+    "link": "The poet saw peoples who could not understand each other, and saw that one ground carried them all. Roads, ships and cables have since joined those peoples in ways the poet could not have known."
    },
    {
     "source": "A proverb of the Zulu and Xhosa peoples of southern Africa, the root of the idea called ubuntu",
@@ -620,21 +620,12 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. Nothing here has been tried by hand: the later writer must describe every result with 'should' or 'usually'. The hands-on parts need only paper, a pencil, a clock or phone stopwatch and a table or wall to knock on. No flame, no mains electricity, no hot water. The runner walks and does not run indoors, and nobody walks backwards or with eyes shut. Road, rail and water safety are described only: no activity sends a child onto a road, a platform, a boat or near open water. Never assume a family shape: the investigation needs two people of any age, and nobody is asked about their own family's travel or relatives living far away. If anyone is hurt, call 112. Fact check 11 Dec 2026: 7 claims checked online or by arithmetic (APPLE bullock cart, Seebchunder Nandy, Bose 1895 Town Hall, Voyager 1 distance in late 2026, Chennai to Delhi times, knock-test timings). Corrected or softened 12: APPLE reason, Nandy's role, Gandhi's paraphrase, car energy 'ten times' now 'several times', Mars delay 3 to 22 minutes, Voyager dated to late 2026, Velankar 'scholar', glass storage, post-2020 travel, and others. The knock test now uses a different message every time so the receiver cannot know it.",
+  "note": "Deep fields only. Nothing here has been tried by hand: the later writer must describe every result with 'should' or 'usually'. The hands-on parts need only paper, a pencil, a clock or phone stopwatch and a table or wall to knock on. No flame, no mains electricity, no hot water. The runner walks and does not run indoors, and nobody walks backwards or with eyes shut. Road, rail and water safety are described only: no activity sends a child onto a road, a platform, a boat or near open water. Never assume a family shape: the investigation needs two people of any age, and nobody is asked about their own family's travel or relatives living far away. If anyone is hurt, call 112. Fact check 11 Dec 2026: 7 claims checked online or by arithmetic (APPLE bullock cart, Seebchunder Nandy, Bose 1895 Town Hall, Voyager 1 distance in late 2026, Chennai to Delhi times, knock-test timings). Corrected or softened 12: APPLE reason, Nandy's role, Gandhi's paraphrase, car energy 'ten times' now 'several times', Mars delay 3 to 22 minutes, Voyager dated to late 2026, Velankar 'scholar', glass storage, post-2020 travel, and others. The knock test now uses a different message every time so the receiver cannot know it. Second fact check (11 Dec 2026): 9 lines confirmed, 2 corrected (pigeon race distance, reported as about 60 to 80 km; Atharva Veda 12.1.45 reads 'as suits their dwelling-places', not 'one household'), 0 softened, 4 left.",
   "main_investigation": "The Runner and the Knock Test. Two people sit where they cannot see each other's paper, in two rooms or at the two ends of one room with backs turned. They agree a knock code: the alphabet without K is written in a grid of five rows and five columns, and each letter is sent as knocks for its row, a short pause, then knocks for its column. Three messages are prepared, of 2, 6 and 20 letters. The child guesses, for each message, which way will be quicker and which will have more mistakes, and says why. Way one, the runner: the sender writes the message on a chit and walks it twice round a fixed loop of the home before handing it over. Way two, the knock code: the sender knocks the message on a table or the wall and the receiver writes it down. Each message is sent three times each way, timed from 'go' until the receiver has the whole message, and the wrong letters are counted. The knock code should win for 2 letters, the runner for 20, and the 6-letter message should be close. About 30 minutes. Backup if the knock code always wins: make the long message 30 letters. Backup if the runner always wins: walk the loop three times, or shorten the pause between knocks.",
   "verify": [
    "Runner and Knock Test in a real home: loop time, seconds per letter, and that the crossing falls between 2 and 20 letters.",
-   "Relay post speeds of 150 to 300 km a day; Ibn Battuta's foot post and date; Inca chasquis; Waterloo news in three days; Pliny's forty days to Muziris.",
-   "Powers of person, bullock and horse; horse pulling one tonne by road and thirty by canal; ships carrying more than four-fifths of traded goods.",
-   "Lothal basin and the 2024 IIT Gandhinagar study; Kattumaram and kettuvallam details.",
-   "Compass at sea about 1100 CE; Mau Piailug 1976; Andrew Sharp 1956; Finney and Lewis.",
-   "Train of 16 April 1853; goods locomotive 9,000 kW; one goods train equals more than 200 lorries; steel wheel resistance.",
-   "Hind Swaraj chapter 9 paraphrase and Naoroji on guaranteed returns; Project Unigauge 1992; first container voyage 1956; IST 1906.",
-   "Wilson 1973; Zahavi and Marchetti; Mokhtarian; Chappe towers; Yoruba drum; Kongthong tunes; O'Shaughnessy 1839 and 1851; Bombay to London cable 1870; last telegram 2013.",
-   "Hertz 1888; Marconi 1901 and the 1909 Nobel Prize; Bondyopadhyay 1998; All India Radio 1936; Delhi television 1959; PIN code 1972 and Velankar; Baran, Davies, Perlman.",
-   "South African pigeon race 2009; Ashoka's edicts and Prinsep 1837; U. V. Swaminatha Iyer; Vint Cerf 2015; nerve speeds; Simard 1997; Karst 2023.",
-   "One car in three electric in the US about 1900; electric buses in Bengaluru, Delhi, Pune; ICCT 2021 for India; Vosoughi 2018; Musk 2013, Medhurst 1799, IIT Madras tube.",
-   "Atharva Veda 12.1.45, the ubuntu proverb and Donne Meditation 17: check each paraphrase.",
+   "ICCT 2021 life-cycle figures for India and the present counts of electric buses in Bengaluru, Delhi and Pune: not re-checked (the unit says 'hundreds').",
+   "The ubuntu proverb and Hind Swaraj chapter 9 paraphrase: needs a reader of the text. Zahavi, Marchetti and Mokhtarian are summarised from memory.",
    "Story: post by boat in Kuttanad and parcel times from Qatar."
   ],
   "flashcard_words": [

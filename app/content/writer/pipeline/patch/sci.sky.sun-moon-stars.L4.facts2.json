@@ -1,0 +1,24 @@
+{
+ "unit": "sci.sky.sun-moon-stars.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.1.f",
+   "value": "Vishu in Kerala was on 14 April, 14 April, 15 April, 15 April in four years."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Vishu dates (card now reads 14, 14, 15, 15 April, as in 2020 to 2023) and the Eid months for 2005 to 2025 were checked from memory of calendars, not from a printed panchang.",
+    "Overlap: the Two Calendars Test in festivals.L4 and the Moon count here should each stay a one-line pointer to the other.",
+    "Njattuvela start date and pepper planting; Kamilaroi emu season; Chennai tide of about 1 metre: not found on a reference page this pass."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 7 lines confirmed (Rig Veda 1.25.8 and 1.164.48 in Griffith, Quran 10:5, Carlson's 28 astrologers, Jantar Mantar 27 m), 1 corrected (Vishu card dates), 0 softened, 3 left."
+  }
+ ]
+}
