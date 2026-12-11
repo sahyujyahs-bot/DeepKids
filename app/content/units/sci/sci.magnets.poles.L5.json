@@ -247,7 +247,7 @@
    "description": "A push needs a hand. A pull needs a rope. Yet a lodestone draws iron with neither. People in many places tried to explain this. Their answers were different, and each fitted what could be seen at the time. Some said the stone has something like life. Some said an unseen cause is at work. Some gave the pull a name taken from love. Later, some said the stone spreads an invisible power round itself. None of them could measure the pull, so none could be tested against the others. Isaac Newton, who gave the rule for gravity acting across space, wrote to a friend in 1693 that action across empty space with nothing in between seemed to him absurd.",
    "examples": [
     "The Sanskrit name for the lodestone is ayaskanta, which means 'beloved of iron'. An old Chinese name is ci shi, 'the loving stone'.",
-    "Some translations of the Sushruta Samhita, an old Indian book of surgery, are said to mention using a magnet to draw a loose iron point out of a wound.",
+    "The Sushruta Samhita, an old Indian book of surgery, describes using a magnet to draw a loose arrow with no barbs out of a wound.",
     "A Chinese book of about 239 BCE, the Lüshi Chunqiu, says that the lodestone calls iron to itself."
    ],
    "perspectives": [
@@ -580,20 +580,14 @@
   ]
  },
  "playtest": {
-  "note": "Only the deep fields are written here. The Fair Strength Test was checked on paper. A family has not yet tried it for this lesson. It needs three different magnets (for example a bar magnet, a ferrite ring or disc and a bendy fridge magnet), a box of steel paper clips of one size, a ruler, smooth paper and a notebook. The three methods may or may not rank a family's magnets differently, and the lesson does not promise that they will. The result is unknown until tried, and both outcomes are worth discussing. Typical numbers given are estimates. Iron filings cost about 50 rupees. They stay on top of paper or sealed in a clear zip bag, never touch the magnet, and are kept from eyes and from children under five. Staples are the home backup. Safety: magnets stay an arm's length from phones, cards with a dark stripe, hard disks, hearing aids and anyone with a pacemaker. The lesson can be done fully without neodymium magnets. If a family uses one, a grown-up handles it, because of pinching and the danger if swallowed. The kitchen scale method keeps the magnet away from the scale's body. The routine parts add a filings test sealed in a bag, a compass map, a magnet storage box, a home magnet survey, a pick-up tool challenge and the Magnet Market card game. All are written on paper and need a family trial. No neodymium magnets are used. Review 11 Dec 2026: safety audit passed (filings only on paper or sealed in a bag, magnets away from phones, cards, hearing aids and pacemakers, no neodymium magnets in any activity); the story's third child no longer carries a small strong silver disc, and now has an old horseshoe magnet; paper clip quantity for the Fair Strength Test raised to 80; all maths and answer keys recomputed; the Sushruta line is softened to 'said to mention'. Second fact check (11 Dec 2026): 17 confirmed, 2 corrected (Peregrinus is called a scholar, since his being a soldier rests on one manuscript note; Gilbert is no longer said to have repeated the garlic test), 0 softened, 11 left (eight home trials, two sets of text paraphrases and the Sushruta chapter). The 2007 pain review was confirmed in PubMed (doi 10.1503/cmaj.061344).",
+  "note": "Only the deep fields are written here. The Fair Strength Test was checked on paper. A family has not yet tried it for this lesson. It needs three different magnets (for example a bar magnet, a ferrite ring or disc and a bendy fridge magnet), a box of steel paper clips of one size, a ruler, smooth paper and a notebook. The three methods may or may not rank a family's magnets differently, and the lesson does not promise that they will. The result is unknown until tried, and both outcomes are worth discussing. Typical numbers given are estimates. Iron filings cost about 50 rupees. They stay on top of paper or sealed in a clear zip bag, never touch the magnet, and are kept from eyes and from children under five. Staples are the home backup. Safety: magnets stay an arm's length from phones, cards with a dark stripe, hard disks, hearing aids and anyone with a pacemaker. The lesson can be done fully without neodymium magnets. If a family uses one, a grown-up handles it, because of pinching and the danger if swallowed. The kitchen scale method keeps the magnet away from the scale's body. The routine parts add a filings test sealed in a bag, a compass map, a magnet storage box, a home magnet survey, a pick-up tool challenge and the Magnet Market card game. All are written on paper and need a family trial. No neodymium magnets are used. Review 11 Dec 2026: safety audit passed (filings only on paper or sealed in a bag, magnets away from phones, cards, hearing aids and pacemakers, no neodymium magnets in any activity); the story's third child no longer carries a small strong silver disc, and now has an old horseshoe magnet; paper clip quantity for the Fair Strength Test raised to 80; all maths and answer keys recomputed; the Sushruta line is softened to 'said to mention'. Second fact check (11 Dec 2026): 17 confirmed, 2 corrected (Peregrinus is called a scholar, since his being a soldier rests on one manuscript note; Gilbert is no longer said to have repeated the garlic test), 0 softened, 11 left (eight home trials, two sets of text paraphrases and the Sushruta chapter). The 2007 pain review was confirmed in PubMed (doi 10.1503/cmaj.061344). Fourth fact check 11 Dec 2026: 8 confirmed, 3 corrected, 0 softened, 0 still open, 5 need a home trial.",
   "main_investigation": "The Fair Strength Test: compare three different magnets by three methods, three tries each. Method one counts the clips in a hanging chain. Method two reads the distance at which a clip on smooth paper first jumps. Method three counts the notebook pages through which the magnet still holds one clip. Change only the magnet each time, and use a fresh clip for each magnet. The unknown result: do the three methods put the magnets in the same order?",
   "verify": [
-   "The three methods with real Indian school bar magnets, ferrite rings and bendy fridge magnets: typical chain lengths, reaches and page counts, and whether rankings differ.",
-   "That a clip magnetised by a strong magnet changes later readings enough to need a fresh clip.",
-   "The kitchen scale method: that an ordinary digital scale is not upset by a magnet held 10 centimetres or more from its body, and typical drops in reading.",
-   "That staples show a visible field pattern as a backup for filings.",
-   "Vaisheshika Sutra 5.1.15 and the meaning of adrishta: needs a reader of the text. Aristotle on Thales is confirmed.",
-   "Chandogya Upanishad 3.14.1, the Huayan image of Indra's net, Faraday's 1844 paper and Prashastapada's view of contact: needs a reader of the text.",
-   "Sushruta Samhita and the magnet: reference pages repeat that the text describes drawing out an arrow with a lodestone, but without a chapter, so the unit says only 'said to mention'. Needs a reader of the Sanskrit text before a chapter number is given.",
-   "Fair Strength Test steps: stacks of 1, 2, 4, 8, 16, 32 and 64 sheets of paper, a clip hung under the stack by the magnet; typical limits for a fridge magnet (about 4 to 8 sheets) and a school bar magnet (16 or more).",
-   "Some stainless steel vessels hold a magnet and some do not.",
-   "A clip held under paper, cloth, a plastic lid and foil hangs from a magnet; a steel plate in the gap weakens or stops the hold.",
-   "Magnet Market job cards: good picks given on the back are suggestions and agree with the lesson's cards on grip and reach. That Gilbert himself tested garlic was not found in two attempts, so the text now says only that he called the belief false."
+   "Fourth check 11 Dec 2026: home trial with real Indian school bar magnets, ferrite rings and bendy fridge magnets: chain lengths, reaches, page counts, and whether the rankings differ.",
+   "Fourth check 11 Dec 2026: home trial: does a clip magnetised by a strong magnet change later readings enough to need a fresh clip?",
+   "Fourth check 11 Dec 2026: home trial of the kitchen scale method: is an ordinary digital scale undisturbed by a magnet 10 centimetres or more from its body, and what drops in reading are typical?",
+   "Fourth check 11 Dec 2026: home trial: do about 50 staples show a visible field pattern as a backup for filings?",
+   "Fourth check 11 Dec 2026: home trial of the Fair Strength Test stacks (1 to 64 sheets): typical limits for a fridge magnet (about 4 to 8) and a school bar magnet (16 or more)."
   ],
   "flashcard_words": [
    "magnet",
@@ -1167,7 +1161,7 @@
      "qty": 1
     },
     {
-     "item": "a thin steel plate or a steel tava, for the last test",
+     "item": "a thin steel plate or a steel tava that a magnet sticks to, for the last test",
      "qty": 1
     }
    ],
@@ -1220,7 +1214,7 @@
      "say": "Steel is a different kind of gap. What did it do to the clip?",
      "kid": "Put steel between the magnet and the clip. What happens?",
      "adult": false,
-     "parent": "Steel is magnetic, so it draws the field into itself, and leaves less for the clip. The clip may fall, or hold only weakly. This is different from paper, which does nothing to the field.",
+     "parent": "Steel that a magnet sticks to draws the field into itself, and leaves less for the clip. Some stainless steel plates do not hold a magnet, and these let the pull through, so test the plate first. The clip may fall, or hold only weakly. This is different from paper, which does nothing to the field.",
      "think": "If paper does nothing to the magnet's pull, how would you tell the difference between paper and no gap at all?"
     }
    ]
@@ -1660,7 +1654,7 @@
       },
       {
        "f": "Job 7. Show a class the pattern of a magnet's field with iron filings.",
-       "b": "Good picks: 2 or 3. Long poles far apart give a wide, clear pattern."
+       "b": "Good picks: 2 or 3. A bar's poles far apart give a wide, clear pattern, and a ring shows the filings standing up from its face."
       },
       {
        "f": "Job 8. Float a passenger train above its track.",
@@ -1680,7 +1674,7 @@
       },
       {
        "f": "Job 12. Keep a steel spoon on a strip fixed to a kitchen wall.",
-       "b": "Good picks: 1, 4 or 6. A medium grip at the surface is enough, and the strip must be flat."
+       "b": "Good picks: 1 or 6. A medium grip at the surface is enough, and the strip must be flat."
       }
      ]
     },

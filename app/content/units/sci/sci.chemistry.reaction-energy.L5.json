@@ -640,10 +640,10 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. Nothing here has been tried by hand: the main investigation is described on paper and the later writer must hedge results ('should feel colder'). Safety for whoever writes the hands-on parts: kitchen materials only (baking soda, vinegar, citric acid or lemon, salt, water, ice), no flame, no chuna, no cleaners, no tasting, keep faces back from fizzing liquid and wear spectacles or other eye cover, a grown-up for any hot tap water and never boiling water. Matchsticks, chuna, rail welding and cold-pack contents are described only. If anyone is hurt, call 112. The heat-taking effect is small, so use steel tumblers, a control tumbler and bare fingers or a room thermometer.",
+  "note": "Deep fields only. Nothing here has been tried by hand: the main investigation is described on paper and the later writer must hedge results ('should feel colder'). Safety for whoever writes the hands-on parts: kitchen materials only (baking soda, vinegar, citric acid or lemon, salt, water, ice), no flame, no chuna, no cleaners, no tasting, keep faces back from fizzing liquid and wear spectacles or other eye cover, a grown-up for any hot tap water and never boiling water. Matchsticks, chuna, rail welding and cold-pack contents are described only. If anyone is hurt, call 112. The heat-taking effect is small, so use steel tumblers, a control tumbler and bare fingers or a room thermometer. Fourth fact check 11 Dec 2026: 0 confirmed, 0 corrected, 0 softened, 1 still open, 0 need a home trial.",
   "main_investigation": "The Tumbler That Turns Cold: two steel tumblers of room-temperature vinegar, baking soda stirred into one and nothing into the other, compared by touch and with a room thermometer if the home has one. Backup if no difference is felt: use more baking soda with citric acid crystals in a little water.",
   "verify": [
-   "Checked 2026-12-03: unverified after repeated searches, that fermenting idli batter is warmer than the room (no measurement found; general fermentation heat is accepted but not measured for batter; text says 'may be a little warmer')."
+   "Fourth check 11 Dec 2026: Whether fermenting idli batter is warmer than the room: no measurement found; needs a thermometer in the batter and one in the air overnight."
   ],
   "flashcard_words": [
    "chemical reaction",

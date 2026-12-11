@@ -187,7 +187,7 @@ A big bank is not the only way to save. For a long time many poor families, and 
 **Definition:** An ATM, or Automated Teller Machine, is a machine linked to bank records. A person with a bank card and a secret number called a PIN can take cash out of their account at any time of day.
 
 A teller is the bank worker who hands out cash at the counter. An ATM is a machine that does this job. A person puts in their bank card and types a secret number, called a PIN, usually of four digits. The machine asks the bank's computer if the PIN is right and if the account holds enough money. If so, it counts out the notes, and the bank lowers the record of that account by the same amount. This takes under a minute and works day and night, as long as the machine has cash, power and a link to the bank. Banks set a limit on how much can be taken out in a day.
-- e.g. By the usual account, the first cash machine opened at a bank in London in 1967. India's first ATM is usually dated to 1987, in Mumbai.
+- e.g. In 1967 one of the world's first cash machines opened at a bank in London. India's first ATM opened in 1987, in Mumbai.
 - e.g. India now has more than two lakh ATMs.
 - e.g. A person can use the ATM of another bank, because the banks' computers are linked. After a few free uses each month, a small fee may be charged.
 - e.g. At some machines a person can now take out cash by scanning a code with a phone app, with no card.
@@ -235,7 +235,7 @@ Money measures value. But it measures only what is bought and sold. Think of the
 ## Mostly agreed
 - Small clay tokens used for counting goods came long before writing, and writing grew out of them. *How we know:* The archaeologist Denise Schmandt-Besserat studied thousands of small clay shapes from sites across West Asia, some about 10,000 years old. She showed that they stood for measures of grain, oil and animals. Later they were pressed into clay envelopes, and the pressed marks became the first written signs. Her main book on this was published in 1992.
 - People will pay a cost to share fairly with a stranger, even when nobody would know if they did not. *How we know:* In a test called the ultimatum game, one person is given money and offers a share to a stranger. The stranger may refuse it so that both get nothing. Joseph Henrich and others ran it in 15 small societies around the world. In 2001 they reported that people nearly everywhere offered a real share, and many refused unfair offers. How much they offered differed from society to society.
-- A community with strong ties between neighbours comes through a disaster better. *How we know:* After the tsunami of December 2004, the researcher Daniel Aldrich compared villages on the coast of Tamil Nadu. Villages with well-connected people got help sooner and rebuilt faster. People left out of local councils, such as many women and Dalit families, were often left out of the help too.
+- A community with strong ties between neighbours comes through a disaster better. *How we know:* After the tsunami of December 2004, the researcher Daniel Aldrich compared villages on the coast of Tamil Nadu. Well-connected people were linked to aid groups sooner and recovered faster. People left out of local councils, such as many women and Dalit families, were often left out of the help too.
 
 ## How we found out
 **Adam Smith, Alfred Mitchell-Innes, Denise Schmandt-Besserat, Caroline Humphrey, 1776 to 1992.** In 1776 Adam Smith wrote that early people bartered, found it awkward and settled on money. It was believable. Barter really is awkward, and nobody then had dug up the first cities. Later, clay tablets from Sumer, in today's Iraq, were found and read. Many turned out to be accounts: lists of barley and silver owed, about 5,000 years old and far older than any coin. In 1913 the British diplomat Alfred Mitchell-Innes argued from such evidence that money began as a record of debt. Few listened. From the 1970s the archaeologist Denise Schmandt-Besserat showed that small clay counting tokens, thousands of years older still, led step by step to writing. In 1985 the anthropologist Caroline Humphrey reviewed the reports from societies around the world and found none that lived by pure barter. Economists still value Smith's account as an explanation of what money is for. As history, it is now widely doubted.  
@@ -499,8 +499,8 @@ That night Ammu lay on the shop floor between two sacks of rice. She counted thr
   - Note: Real accounts and rates vary, so say plainly that these numbers are made up.
 - **a3s2 (10 min)**  
   *Parent does:* The borrower asks the bank for a loan of 8 slips to buy seed or cloth. The bank lends 8 slips and writes the loan page. After one 'year', the borrower pays back 10 slips: the 8 and 2 extra. The 2 extra slips are the interest. The bank gives the family 1 of them as a share and writes it on the family's page. The bank keeps the other slip for its own work.  
-  *Parent says:* The borrower borrows 8 slips and pays back 9. Where did the extra one come from? Who gets it?  
-  *Child mode:* The borrower takes a loan of 8 slips. Pay back 9 later. The extra is interest.
+  *Parent says:* The borrower borrows 8 slips and pays back 10. Where did the 2 extra slips come from? Who gets them?  
+  *Child mode:* The borrower takes a loan of 8 slips. Pay back 10 later. The extra is interest.
   - Ask: What did the bank do with the family's money? (good: It lent most of it to the borrower, who used it to make something.)
   - Ask: Why does the bank ask for interest? (good: It pays for the bank's work and risk, and gives a share to the family.)
   - Note: Real interest rates change over time, so say that these are made up. Check current rates with a bank.

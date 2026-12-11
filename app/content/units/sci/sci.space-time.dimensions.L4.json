@@ -241,7 +241,7 @@
     },
     {
      "who": "Physicists and careful sceptics",
-     "explanation": "In the 1870s some people claimed that spirits lived in a fourth dimension and could untie knots from there. Tests found trickery. A mathematical possibility is not a report of something seen."
+     "explanation": "In the 1870s some people claimed that spirits lived in a fourth dimension and could tie knots in a sealed loop of string from there. Careful critics found that the tests left easy room for tricks. A mathematical possibility is not a report of something seen."
     }
    ],
    "art": "A room where a small glowing ball appears in mid-air, drawn at three sizes to show it growing, and a left glove on a table beside a faint turned-over copy that is a right glove.",
@@ -640,13 +640,13 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation uses thin sticks, such as pieces of coconut-leaf broomstick or toothpicks, and balls of stiff atta dough. It works in any flat in any season with no flame, no Sun and no mains electricity. A grown-up cuts or snaps the sticks to length, and sharp stick ends are kept away from eyes and from children under five. The shadow test in the cards uses a battery torch. The one-eye pencil test is done sitting down with blunt pencil ends. The cards on time and on 'why three' say in one plain sentence that science has no final definition of time or of space. The story includes a child who is blind, written as the one who knows the puppet best by touch. No family shape is assumed. The cards do not point to other lessons. Every item in the verify list was written from memory and must be checked before a quiz item is built on it. Routine parts: the cube-in-cube lengths were checked by program (the connector length is about 3.46 centimetres). The one-eye test is seated with blunt pencils. Routine parts: the cube-in-cube lengths were checked by program (the connector length is about 3.46 centimetres). The one-eye test is seated with blunt pencils. Routine parts: the cube-in-cube lengths were checked by program (the connector length is about 3.46 centimetres). The one-eye test is seated with blunt pencils. Review and fact check 11 Dec 2026: about 50 claims checked. Fine: tesseract and 5-cube counts, rule 2x+y (by hand), 11 of 35 cube nets, UW 2020 test, Koch dimension, lung and DNA figures, Wallis 1685 wording, India coastline revision (official figures 7,516.6 to 11,098.81 km), Tholpavakoothu details. Corrected: Klein size (was wrong by many orders), Ashoke Sen's place (Harish-Chandra Research Institute, Allahabad), Stott's schooling reason removed and Hinton link softened, soap film thickness, cube-inside-a-cube build order (inside out, so it does not sag), middle-ball stick length in the frame challenge, a puppet that 'heard' something, a one-eye joke, repeated light-fading item. Softened: Minkowski paraphrase, touch claim, Abbott line. Second fact check (11 Dec 2026): 4 lines confirmed (Alicia Boole Stott in full, Schläfli, Minkowski, Kaluza and Klein), 0 corrected, 0 softened, 4 left.",
+  "note": "Deep fields only. The main investigation uses thin sticks, such as pieces of coconut-leaf broomstick or toothpicks, and balls of stiff atta dough. It works in any flat in any season with no flame, no Sun and no mains electricity. A grown-up cuts or snaps the sticks to length, and sharp stick ends are kept away from eyes and from children under five. The shadow test in the cards uses a battery torch. The one-eye pencil test is done sitting down with blunt pencil ends. The cards on time and on 'why three' say in one plain sentence that science has no final definition of time or of space. The story includes a child who is blind, written as the one who knows the puppet best by touch. No family shape is assumed. The cards do not point to other lessons. Every item in the verify list was written from memory and must be checked before a quiz item is built on it. Routine parts: the cube-in-cube lengths were checked by program (the connector length is about 3.46 centimetres). The one-eye test is seated with blunt pencils. Routine parts: the cube-in-cube lengths were checked by program (the connector length is about 3.46 centimetres). The one-eye test is seated with blunt pencils. Routine parts: the cube-in-cube lengths were checked by program (the connector length is about 3.46 centimetres). The one-eye test is seated with blunt pencils. Review and fact check 11 Dec 2026: about 50 claims checked. Fine: tesseract and 5-cube counts, rule 2x+y (by hand), 11 of 35 cube nets, UW 2020 test, Koch dimension, lung and DNA figures, Wallis 1685 wording, India coastline revision (official figures 7,516.6 to 11,098.81 km), Tholpavakoothu details. Corrected: Klein size (was wrong by many orders), Ashoke Sen's place (Harish-Chandra Research Institute, Allahabad), Stott's schooling reason removed and Hinton link softened, soap film thickness, cube-inside-a-cube build order (inside out, so it does not sag), middle-ball stick length in the frame challenge, a puppet that 'heard' something, a one-eye joke, repeated light-fading item. Softened: Minkowski paraphrase, touch claim, Abbott line. Second fact check (11 Dec 2026): 4 lines confirmed (Alicia Boole Stott in full, Schläfli, Minkowski, Kaluza and Klein), 0 corrected, 0 softened, 4 left. Fourth fact check 11 Dec 2026: 5 confirmed, 1 corrected, 0 softened, 5 still open, 2 need a home trial.",
   "main_investigation": "Grow a Shape, Count, Predict, Build. With sticks and small balls of stiff dough the child builds a point (1 ball), a line (2 balls, 1 stick), a square and a cube, each time by copying the last shape and joining matching corners. They record corners and edges in a table: 1 and 0, 2 and 1, 4 and 4, 8 and 12. Before building further, the child guesses how many corners and edges the next shape will have, and says why. They work out the rule and predict 16 corners and 32 edges. Then they build the shadow of that shape: a small cube from 12 sticks of 4 centimetres, eight sticks of about 3.5 centimetres pointing outward from its corners, and a large cube of 12 sticks of 8 centimetres built round it and pressed onto those eight sticks. They count balls and sticks and compare with the prediction, then hunt for the 8 cubes in the model. About 35 minutes. The child does not know beforehand whether the count will match. Backup if the model sags: make the dough stiffer with more atta, halve all stick lengths, or draw it instead: draw a cube as two overlapping squares with corners joined, draw a second cube shifted to one side, join the 8 matching corners and count the lines. Leftover dough goes in the bin, not back into food.",
   "verify": [
-   "Chandogya Upanishad 8.1.3, Plato Republic book 7, Zhuangzi chapter 17 wordings (paraphrases): needs a reader of the text.",
-   "Hawking's food-tube point, Ptolemy's reported proof, the 1870s spirit tests, and the positions of Markopoulou, Rovelli, Gödel, Penrose and Hersh are summarised from memory, not re-fetched.",
-   "Cube-in-cube model uses 3.5 cm sticks for 4 cm and 8 cm cubes (2 times the square root of 3 is about 3.46, sum checked); dough joints sag, so test once.",
-   "Frame challenge: 6 extra sticks is the counting minimum for pin joints; dough joints may need fewer."
+   "Fourth check 11 Dec 2026: Zhuangzi chapter 17 wording (frog in a well, summer insect) still needs a reader of a translation.",
+   "Fourth check 11 Dec 2026: Hawking's food-tube point, Ptolemy's reported proof, the views of Loll, Rovelli and Markopoulou, and Gödel's and Penrose's Platonism were not read first-hand; the search budget ran out.",
+   "Fourth check 11 Dec 2026: build the cube-in-cube model once to see whether dough joints sag.",
+   "Fourth check 11 Dec 2026: try the frame challenge once with dough joints and count the extra sticks."
   ],
   "flashcard_words": [
    "dimension",
@@ -2437,14 +2437,14 @@
     },
     {
      "t": "mcq",
-     "p": "Some people said in the 1870s that spirits in a fourth dimension untie knots. What did tests find?",
+     "p": "Some people said in the 1870s that spirits in a fourth dimension tie knots in sealed string. What did careful critics find?",
      "opts": [
       "The spirits were confirmed",
       "Knots cannot be untied",
-      "Trickery. A possibility in mathematics is not something seen"
+      "Room for tricks. A possibility in mathematics is not something seen"
      ],
      "a": 2,
-     "why": "Tests found tricks. A shape that fits in mathematics does not show that a real fourth direction exists.",
+     "why": "The tests left easy room for tricks. A shape that fits in mathematics does not show that a real fourth direction exists.",
      "outcome": 6
     }
    ]

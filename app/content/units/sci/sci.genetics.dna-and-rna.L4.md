@@ -200,7 +200,7 @@ In Cambridge, James Watson and Francis Crick were trying to build a model of DNA
 - e.g. Raymond Gosling, the student who took the photograph, is left out of most tellings.
 - **The view made widely known by Anne Sayre's 1975 biography of Franklin:** Franklin's data were used without her knowledge or consent and without proper credit. She worked in a place where women scientists were not treated as equals. She was denied recognition that was hers.
 - **The historians Matthew Cobb and Nathaniel Comfort, writing in 2023 after studying old letters and a draft news article:** They argue Franklin was not a victim who failed to understand her own photograph. She was an equal contributor, close to the answer herself, and the four were seen at the time as two teams reaching one result. They say this honours her more.
-- **James Watson and Francis Crick in later years:** Both are reported to have said later that her data were important to their model. Crick is reported to have said that she was only two steps from the structure herself.
+- **James Watson and Francis Crick in later years:** Both are reported to have said later that her data were important to their model. Aaron Klug, who worked with Franklin and later studied her notebooks, said that she was only two steps from the structure herself.
 ### RNA can do work as well as carry information, which may be a clue to how life began · *idea*
 **Definition:** The RNA world is the idea that early life used RNA both to store information and to speed up chemical changes. DNA and proteins took over those jobs later.
 

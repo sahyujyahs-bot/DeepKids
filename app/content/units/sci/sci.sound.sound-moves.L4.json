@@ -94,7 +94,7 @@
   {
    "concept": "Through a solid: steel carries sound about fifteen times faster than air",
    "status": "defined",
-   "definition": "Sound travels through steel at more than 5,000 metres each second, and through wood along its grain at about 3,000 to 4,000.",
+   "definition": "Sound travels through steel at more than 5,000 metres each second, and through wood along its grain at about 3,300 to 5,000.",
    "description": "The scratch on the table showed that solids carry sound well. They also carry it fast. In 1808 the French scientist Jean-Baptiste Biot used an empty iron water pipe in Paris, nearly a kilometre long. A helper struck one end with a hammer. Biot, listening at the other end, heard each blow twice. The first sound came through the iron. The second came through the air inside the pipe, more than two seconds later. In steel, sound travels at more than 5,000 metres each second. That is about fifteen times its speed in air. Never test this on a railway line. Rails are dangerous places, and the idea can be tried on a long railing or a table.",
    "examples": [
     "Knock on one end of a long metal stair railing while a friend listens with an ear on the other end. The knock through the metal is sharp and immediate.",
@@ -213,7 +213,7 @@
    "perspectives": [
     {
      "who": "Makers of the veena, the mridangam and the violin",
-     "explanation": "Instrument makers choose wood because it damps, and choose which wood by how much. Jackwood is used for a veena or a mridangam, and spruce for a violin. These woods carry sound fast along the grain. They lose just enough to give a full tone that fades and does not ring like a bell."
+     "explanation": "Instrument makers choose wood because it damps, and choose which wood by how much. Jackwood is used for a veena or a mridangam, and spruce for the top of a violin. These woods carry sound fast along the grain. They lose just enough to give a full tone that fades and does not ring like a bell."
     }
    ],
    "art": "A knuckle knocking a steel tumbler with many long ripples around it, and the same knuckle knocking a wooden rolling pin with two short ripples.",
@@ -301,7 +301,7 @@
    "description": "Sound bends towards the layer where it travels more slowly, as it did over the cool lake. The ocean has such a layer. Near the surface the water is warm, and sound is fast. Deeper down the water is cold, and sound slows. Deeper still, the enormous weight of water above makes the water stiffer, and sound speeds up again. So at about one kilometre down there is a layer where sound is slowest. Sound that starts in this layer and drifts up or down is bent back in. It cannot spread upward or downward, only sideways, so it loses little. Low sounds made there have been picked up thousands of kilometres away.",
    "examples": [
     "Fin whales and blue whales make very low, loud calls. Their calls have been recorded by underwater microphones hundreds to thousands of kilometres from the whale.",
-    "The engines and propellers of large ships fill the same waters with low sound, which is far louder now than a century ago."
+    "The engines and propellers of large ships fill the same waters with low sound, which has grown far louder since the 1960s."
    ],
    "perspectives": [
     {
@@ -385,7 +385,7 @@
     },
     {
      "who": "The Nyaya school of Indian philosophy",
-     "explanation": "Nyaya thinkers hold that sound is a real quality out in the world, which the ear grasps. On this view a sound exists whether or not anyone is there to hear it."
+     "explanation": "Nyaya thinkers hold that sound is a real quality out in the world, which the ear grasps. On one reading of this view, a sound exists whether or not anyone is there to hear it."
     },
     {
      "who": "George Berkeley, an Irish philosopher, in 1710",
@@ -533,7 +533,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "Ancient thinkers in India, Greece and Rome had reasoned that sound spreads through a medium like ripples. But was a medium truly needed? In 1650 the scholar Athanasius Kircher tested it in Rome. He fixed a bell inside a glass tube, removed the air with a column of mercury, and struck the bell with a magnet from outside. He heard it ring. He concluded that sound does not need air, and for a time this was believed, since the test seemed fair. In 1660 Robert Boyle and Robert Hooke, with a much better air pump, hung a ticking watch inside a jar by a thread. As the air went out, the tick faded almost to nothing. Kircher had probably been misled by his own apparatus. His vacuum was poor, and the sound may have reached him through the solid. In 1808 Jean-Baptiste Biot heard one hammer blow twice through a long iron pipe. In 1826 Daniel Colladon and Charles Sturm timed sound across Lake Geneva. Sound needed matter, and travelled fastest through the stiffest.",
+  "story": "Ancient thinkers in India, Greece and Rome had reasoned that sound spreads through a medium like ripples. But was a medium truly needed? In a book printed in Rome in 1650, the scholar Athanasius Kircher described a test of it. He fixed a bell inside a glass tube, removed the air with a column of mercury, and struck the bell with a magnet from outside. He heard it ring. He concluded that sound does not need air, and for a time this was believed, since the test seemed fair. In 1660 Robert Boyle and Robert Hooke, with a much better air pump, hung a ticking watch inside a jar by a thread. As the air went out, the tick faded almost to nothing. Kircher had probably been misled by his own apparatus. His vacuum was poor, and the sound may have reached him through the solid. In 1808 Jean-Baptiste Biot heard one hammer blow twice through a long iron pipe. In 1826 Daniel Colladon and Charles Sturm timed sound across Lake Geneva. Sound needed matter, and travelled fastest through the stiffest.",
   "who": "Athanasius Kircher, Robert Boyle, Robert Hooke, Jean-Baptiste Biot, Daniel Colladon, Charles Sturm",
   "when": "1650 to 1826",
   "wrong_idea": "That sound can cross a space with no air in it. It was believable because Kircher really did hear his bell. The sound had probably reached him through the solid parts of the apparatus, a path he had not thought to block. Hanging the source by a thread removed that path, and the sound faded with the air."
@@ -632,20 +632,9 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation needs two paper cups or disposable tumblers, cotton string (kite string or thick sewing thread doubled), a pin or pencil point to make the holes (a grown-up makes the holes), and for the comparison wool, nylon fishing line or dental floss, and a strip of cloth. Use about 4 to 8 metres of string. A hallway or two rooms in a line is enough. The speaker whispers a list of ten everyday words, and the listener writes down what is heard. The score is the number of words out of ten. Do each condition three times with different word lists, because one try can be a fluke. Conditions: tight string, slack string, tight string pinched in the middle, tight string touching a door frame, then different string materials all pulled equally tight. Expected: tight cotton string scores high, slack and pinched score near zero, touching a wall scores low, wool scores lower than cotton, and nylon line or floss scores high with a slightly ringing tone. The listener's other ear should be covered, and the speaker should whisper and not speak aloud, or the voice will arrive through the air and spoil the test. As a check, the speaker whispers the same way with no telephone at all. Cups with thin, stiff bottoms work best, and thick foam cups work poorly. No part of this lesson uses a railway line, and the card on steel says so. Nobody should breathe in helium. The roots deep truth depends on the tight, slack and pinched results.\n\nFact check 9 Dec 2026: 36 items checked: 5 confirmed by search (Biot 1808 with a pipe of 951 metres, Prashastapada's wave comparison, Samyutta Nikaya 35.246, Ewing and Worzel 1944, Vitthala granite pillars), 0 corrected, 4 softened (Kircher and Boyle wording, the Gol Gumbaz date and echo count, the Auenbrugger barrel story, the Vitthala pillars), 0 removed, 27 well-known figures not searched this pass and left on the list. Second fact check 10 Dec 2026: 3 confirmed (Colladon and Sturm 1826, the Perseverance speeds, Krakatoa heard at Rodrigues), 0 corrected, 0 softened, 32 left, 1 of them confirmed in part. The items still listed were not searched, because the web search limit was reached, and their text was left as it is. Third fact check 11 Dec 2026: 21 confirmed, 0 corrected, 1 softened (the power of a voice), 10 left, 6 of them confirmed in part.",
+  "note": "Deep fields only. The main investigation needs two paper cups or disposable tumblers, cotton string (kite string or thick sewing thread doubled), a pin or pencil point to make the holes (a grown-up makes the holes), and for the comparison wool, nylon fishing line or dental floss, and a strip of cloth. Use about 4 to 8 metres of string. A hallway or two rooms in a line is enough. The speaker whispers a list of ten everyday words, and the listener writes down what is heard. The score is the number of words out of ten. Do each condition three times with different word lists, because one try can be a fluke. Conditions: tight string, slack string, tight string pinched in the middle, tight string touching a door frame, then different string materials all pulled equally tight. Expected: tight cotton string scores high, slack and pinched score near zero, touching a wall scores low, wool scores lower than cotton, and nylon line or floss scores high with a slightly ringing tone. The listener's other ear should be covered, and the speaker should whisper and not speak aloud, or the voice will arrive through the air and spoil the test. As a check, the speaker whispers the same way with no telephone at all. Cups with thin, stiff bottoms work best, and thick foam cups work poorly. No part of this lesson uses a railway line, and the card on steel says so. Nobody should breathe in helium. The roots deep truth depends on the tight, slack and pinched results.\n\nFact check 9 Dec 2026: 36 items checked: 5 confirmed by search (Biot 1808 with a pipe of 951 metres, Prashastapada's wave comparison, Samyutta Nikaya 35.246, Ewing and Worzel 1944, Vitthala granite pillars), 0 corrected, 4 softened (Kircher and Boyle wording, the Gol Gumbaz date and echo count, the Auenbrugger barrel story, the Vitthala pillars), 0 removed, 27 well-known figures not searched this pass and left on the list. Second fact check 10 Dec 2026: 3 confirmed (Colladon and Sturm 1826, the Perseverance speeds, Krakatoa heard at Rodrigues), 0 corrected, 0 softened, 32 left, 1 of them confirmed in part. The items still listed were not searched, because the web search limit was reached, and their text was left as it is. Third fact check 11 Dec 2026: 21 confirmed, 0 corrected, 1 softened (the power of a voice), 10 left, 6 of them confirmed in part. Fourth fact check 11 Dec 2026: 15 confirmed, 2 corrected, 3 softened, 0 still open, 0 need a home trial.",
   "main_investigation": "The String Telephone Trials: two cups joined by a string are tested with a whispered list of ten words while the string is tight, slack, pinched and touching a wall, and then with strings of cotton, wool and nylon. The score each time is the number of words heard correctly.",
-  "verify": [
-   "Not opened in the third pass (11 Dec 2026), nothing known to be wrong: speed of sound in wood along the grain about 3,000 to 4,000 m/s, and in carbon dioxide about 270 m/s. (Steel about 5,900, helium 965 to 1,007, lead 1,260 to 2,160 and diamond 12,000 m/s are confirmed.)",
-   "Not opened in the third pass (11 Dec 2026), nothing known to be wrong: steel more than a million times harder to squash than air. (About 6,500 times denser is confirmed from the two densities.)",
-   "The year 1816 for Laplace's correction was not on the pages opened. (Newton's 979 feet per second, about 15 percent low, is confirmed.)",
-   "The power of a speaking voice: reference tables differ (from about a millionth to a hundred-thousandth of a watt), so the card now says roughly a hundred-thousandth of a watt or less.",
-   "Not opened in the third pass (11 Dec 2026), nothing known to be wrong: about one part in a thousand of sound energy passes from air into water.",
-   "Not opened in the third pass (11 Dec 2026), nothing known to be wrong: jackwood for the mridangam and spruce for violin tops. (Jackwood for the veena is confirmed.)",
-   "Aristotle, On the Soul, book 2, chapter 8, and the chapter number in Vitruvius: needs a reader of the text. (Vitruvius's wave comparison in book 5 is confirmed.)",
-   "George Berkeley 1710 and the Nyaya view of sound as a quality grasped by the ear: needs a reader of the text. (The Acoustical Society's two definitions are confirmed.)",
-   "Ship noise in the ocean far louder than a century ago: one page searched, which gave no figure.",
-   "Boyle and Hooke 1660 and Kircher 1650: not found on the pages opened (Hooke, Kircher); the wording was softened in the first pass."
-  ],
+  "verify": [],
   "flashcard_words": [
    "sound",
    "vibration",

@@ -145,7 +145,7 @@ The fastest animal known is a bird. A peregrine falcon folds their wings and div
 - e.g. A blackbuck on the grasslands of Velavadar in Gujarat or Point Calimere in Tamil Nadu can run at about 80 kilometres per hour.
 - e.g. In 2022 a young bar-tailed godwit flew about 13,500 kilometres from Alaska to Tasmania without landing, in about 11 days. The bird's average speed was about 50 kilometres per hour, day and night.
 - e.g. The fastest human sprinters reach about 44 kilometres per hour for a second or two.
-- **Alan Wilson and his team, who fitted tracking collars to wild cheetahs in Botswana in 2013:** The collars recorded 367 hunts. The top speed was 93 kilometres per hour, but most hunts were run at about half of that. The cheetahs caught prey by speeding up, braking and turning harder than the land animals measured before. Top speed alone did not explain their hunting.
+- **Alan Wilson and his team, who fitted tracking collars to wild cheetahs in Botswana in 2013:** The collars recorded 367 runs, most of them hunts. The top speed was 93 kilometres per hour, but most hunts were run at about half of that. The cheetahs caught prey by speeding up, braking and turning harder than the land animals measured before. Top speed alone did not explain their hunting.
 - **Biologists who compare animals by body lengths per second:** Measured in body lengths, small animals win. Some beetles and mites cover more than 100 of their own lengths each second, while a cheetah covers about 20. Which measure is fairer depends on what you want to know.
 ### How fast is a sailfish? A famous record that newer measurements doubt · *debated*
 **Definition:** Books long gave the sailfish a top speed of about 110 kilometres per hour. Measurements with modern tools give much lower figures, and the true top speed is still argued.
@@ -422,7 +422,7 @@ Ammu had said where they would be, before the boat had moved a metre. She looked
   *Parent does:* Press Start as the walker leaves the first line. Press Lap as the walker crosses the middle line. Press Stop at the end line. The walker walks the first half very slowly and the second half briskly. Do it three times and write the times.  
   *Parent says:* Slow for the first half, quick for the second. How long does each half take?  
   *Child mode:* Walk three times. Write the time for each half and the total.
-  - Note: Most walks give about 8 seconds for the slow half and about 1.5 seconds for the brisk half.
+  - Note: Most walks give about 8 seconds for the slow half and about 1.3 seconds for the brisk half.
 - **s3 (5 min)**  
   *Parent does:* For each half, divide 2 by its time, to get its speed. Add the two speeds and halve the total. Then divide 4 by the total time. Compare the two answers.  
   *Parent says:* What is the number halfway between the two speeds? What is the true average? Are they the same?  

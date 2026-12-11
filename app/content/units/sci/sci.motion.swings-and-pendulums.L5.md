@@ -178,7 +178,7 @@ Tie a string loosely between two chairs. Hang two equal pendulums from it, a han
 ### Legs swing like pendulums, so the length of a leg sets a walker's natural pace · *defined*
 **Definition:** In walking, each leg swings forward from the hip in the manner of a pendulum. Longer legs swing with a longer period, so animals with longer legs take slower, longer steps.
 
-When you walk, the leg that is off the ground swings forward from your hip. If you let it swing at its own period, the step costs very little effort. That is your easy walking pace. A leg is a pendulum, so its period follows the length rule. A small child with legs half as long as a grown-up's takes about 1.4 steps for each step of the grown-up. This is why the child seems to trot beside the adult. An elephant's long legs swing slowly, and yet each step covers so much ground that she walks faster than you do. In 1976 the British scientist R. McNeill Alexander used this rule on fossil footprints. From the length of a dinosaur's stride and the leg length, he worked out how fast the dinosaur had been moving.
+When you walk, the leg that is off the ground swings forward from your hip. If you let it swing at its own period, the step costs very little effort. That is your easy walking pace. A leg is a pendulum, so its period follows the length rule. A small child with legs half as long as a grown-up's takes about 1.4 steps for each step of the grown-up. This is why the child seems to trot beside the adult. An elephant's long legs swing slowly, and yet each step covers so much ground that she walks faster than you do. In 1976 the British scientist R. McNeill Alexander used a related rule, built on leg length and gravity, on fossil footprints. From the length of a dinosaur's stride and the leg length, he worked out how fast the dinosaur had been moving.
 - e.g. Try to walk with very quick, short steps, and then with very slow, long ones. Both feel tiring, because you are forcing your legs away from their own period.
 - e.g. A gibbon of the forests of Northeast India swings below the branches by the arms, the body acting as the bob of a pendulum.
 - e.g. On the Moon, where gravity is weak, the legs of the Apollo astronauts swung too slowly for walking, so they moved in hops and skips.
@@ -697,7 +697,7 @@ The ball swung out, paused and came back. A seventh peg trembled and fell.
 - Tall buildings such as the Taipei 101 tower hang a huge steel ball inside the top. The ball swings against the building's sway and takes up its energy, so the building moves less in a storm.
 - Detectors of gravitational waves, such as LIGO, hang their mirrors as pendulums. A hanging mirror hardly moves when the ground shakes quickly, so the detectors can feel very faint tremors. LIGO-India is being built at Aundha in Maharashtra.
 - Geologists once used pendulums to measure the strength of gravity at different places. Small changes in the swing time show what lies under the ground.
-- Foucault pendulums in science museums, such as the one in the new Parliament building in New Delhi, let visitors watch the Earth turn in a day.
+- Foucault pendulums, such as the one in the new Parliament building in New Delhi, let visitors watch the Earth turn in a day.
 - Footbridges and walkways sometimes have hanging weights under them, tuned to the beat of walking, so that the bridge does not bounce.
 
 ## Spotted around us

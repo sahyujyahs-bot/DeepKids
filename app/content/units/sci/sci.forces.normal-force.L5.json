@@ -110,7 +110,7 @@
      "explanation": "Engineers say that the thing is 'freed' from its surroundings. Every neighbour that touched it is rubbed out and replaced by the force that neighbour gave. They draw one for each beam of a bridge before any steel is ordered."
     },
     {
-     "who": "Physics teachers who study how children learn, such as John Clement in the United States in 1982",
+     "who": "Physics teachers who study how students learn, such as John Clement in the United States in 1982",
      "explanation": "They found that many learners first draw an arrow in the direction a thing is moving, even when nothing pushes that way. They see the diagram as a tool for catching this mistake, because every arrow must have a giver."
     }
    ],
@@ -225,7 +225,7 @@
    "definition": "The pull of gravity on a thing on a slope can be split into a part pressing into the slope and a part pointing down along the slope. The normal force balances the first part. Friction, or a hand, must balance the second.",
    "description": "If the tray pushes less, what else holds the packet? Think of gravity's pull as doing two jobs at once. One part presses the packet into the tray. The normal force balances that part exactly. The other part pulls the packet down along the tray. On the flat this part is zero. At 30 degrees it is half the weight, and at 45 degrees it is about 71 parts in 100. Something must balance it, or the packet slides. On a rough tray, friction balances it. So the force diagram of a packet resting on a slope has three arrows: gravity straight down, the normal force straight out of the slope, and friction pointing up along the slope.",
    "examples": [
-    "A ramp for wheelchairs in India is built to rise no more than 1 metre in every 12 metres of length. On so gentle a slope the part of gravity pulling a wheelchair backward is about 8 parts in 100 of its weight.",
+    "By India's accessibility guidelines, a ramp for wheelchairs should rise no more than 1 metre in every 12 metres of length. On so gentle a slope the part of gravity pulling a wheelchair backward is about 8 parts in 100 of its weight.",
     "A playground slide is steep and smooth, so friction cannot balance the pull along the slide, and you go down.",
     "Terraced rice fields in Nagaland turn one steep slope into many level steps, so soil and water are not pulled downhill."
    ],
@@ -296,7 +296,7 @@
    "examples": [
     "The bones of the arm that holds the racket grow thicker in people who play tennis for years.",
     "A climbing root that meets a stone senses the push of the stone and grows round it.",
-    "Astronauts on the International Space Station exercise about two hours a day against springs and straps, so that their bones are pushed as a floor would push them."
+    "Astronauts on the International Space Station exercise about two hours a day with machines and elastic straps, so that their bones are pushed as a floor would push them."
    ],
    "perspectives": [
     {
@@ -608,15 +608,12 @@
   ]
  },
  "playtest": {
-  "note": "Written from reading and working out on paper, not yet tried at home. The main investigation needs a digital kitchen scale, a tray or chopping board, a non-slip mat or a damp cloth, a sealed 500 gram packet and a ruler. Keep the packet light, tilt slowly over a folded towel, and have a grown-up steady the scale's base at the steepest tilt so that nothing slides off. If the home has no kitchen scale, the backup is a thick kitchen sponge under the packet on the tray: measure with a ruler how far the sponge is squashed on the flat and at each tilt. The sponge backup shows the direction of the change and not exact numbers. The scale is set to zero while empty at every tilt, so that the weight of the scale's own top is not counted. Trying the test on two different scales was not possible here, so the numbers have been worked out by program from the geometry and not yet checked on any scale. A family with a second scale should compare them. Fact check 11 Dec 2026: 21 items were checked. 2 were confirmed against web sources (Vaisheshika Sutra 5.1.7; Piezo1 and Piezo2 in Science, 2010) and 6 were checked by arithmetic and program. 4 were corrected or softened (the date of the Vaisheshika Sutra, the astronaut bone figure, Newton's remark on gravity placed in a later edition, Hooke's springs). 1 claim was removed (tea gardens of Munnar as terraces). The rest come from reference knowledge and are listed above for a person to check. Second fact check (11 Dec 2026): 27 confirmed, 1 corrected, 0 softened, 6 left.",
+  "note": "Written from reading and working out on paper, not yet tried at home. The main investigation needs a digital kitchen scale, a tray or chopping board, a non-slip mat or a damp cloth, a sealed 500 gram packet and a ruler. Keep the packet light, tilt slowly over a folded towel, and have a grown-up steady the scale's base at the steepest tilt so that nothing slides off. If the home has no kitchen scale, the backup is a thick kitchen sponge under the packet on the tray: measure with a ruler how far the sponge is squashed on the flat and at each tilt. The sponge backup shows the direction of the change and not exact numbers. The scale is set to zero while empty at every tilt, so that the weight of the scale's own top is not counted. Trying the test on two different scales was not possible here, so the numbers have been worked out by program from the geometry and not yet checked on any scale. A family with a second scale should compare them. Fact check 11 Dec 2026: 21 items were checked. 2 were confirmed against web sources (Vaisheshika Sutra 5.1.7; Piezo1 and Piezo2 in Science, 2010) and 6 were checked by arithmetic and program. 4 were corrected or softened (the date of the Vaisheshika Sutra, the astronaut bone figure, Newton's remark on gravity placed in a later edition, Hooke's springs). 1 claim was removed (tea gardens of Munnar as terraces). The rest come from reference knowledge and are listed above for a person to check. Second fact check (11 Dec 2026): 27 confirmed, 1 corrected, 0 softened, 6 left. Fourth fact check 11 Dec 2026: 7 confirmed, 2 corrected, 1 softened, 1 still open, 2 need a home trial.",
   "main_investigation": "The Tilting Scale test: does a slope push on a packet as hard as flat ground does? A 500 gram packet sits on a kitchen scale on a tray. The child guesses, then raises one end of the tray until its height is a quarter, a half and three-quarters of the tray's length, and reads the scale three times at each height. Expected readings are about 97, 87 and 66 parts in 100 of the flat reading. The child then draws the three-arrow force diagram for each tilt.",
   "verify": [
-   "A home trial of the Tilting Scale test: a digital kitchen scale tilted to about 14.5, 30 and 48.6 degrees should read about 97, 87 and 66 parts in 100 of its flat reading (arithmetic checked by program; check on two scales, because some load cells behave badly when tilted), and the packet should stay put on a non-slip mat.",
-   "The tipping-box activity: a 6 by 12 centimetre box should start to tip at about 27 degrees, a raised end of about 18 centimetres on a 40 centimetre tray, and lower with coins on top (worked out on paper only).",
-   "The Indian accessibility guideline of a ramp slope of no more than 1 in 12: the usual figure of the Harmonised Guidelines and the National Building Code, but the page was not fetched in the second check.",
-   "The pressure figures (a nine-year-old's soles about 200 square centimetres, toes of one foot about 20, an Asian elephant's foot about 1,250 square centimetres): rough estimates, worded as 'about'. The sums were re-run by program; no measured source was found.",
-   "John Clement 1982 and Janet Braam 1990: the citations are standard but the papers were not fetched. Astronauts exercising about 2 hours a day: NASA's usual figure, page not fetched.",
-   "Brihadaranyaka Upanishad 3.8 and Aristotle's Categories: paraphrases, needs a reader of the text (3.6, Udana 1.1 and Marcus Aurelius 7.9 were checked against translations)."
+   "Fourth check 11 Dec 2026: Tilting Scale test still needs a home trial on two digital kitchen scales at about 14.5, 30 and 48.6 degrees.",
+   "Fourth check 11 Dec 2026: tipping-box activity (about 27 degrees, about 18 centimetres on a 40 centimetre tray, lower with coins) still needs a home trial.",
+   "Fourth check 11 Dec 2026: the toe and elephant comparison is still open. Measured child data give about 14 square centimetres for the toes alone and about 50 with the ball of the foot; the comparison holds only for toes alone. A measured tiptoe contact area for a child would settle it."
   ],
   "flashcard_words": [
    "force",
@@ -2876,11 +2873,11 @@
   }
  ],
  "applications": [
-  "Ramps for wheelchairs, prams and trolleys in India are built to rise no more than about 1 metre in 12. On so gentle a slope the surface still holds up nearly all of the weight, and friction needs to hold very little.",
+  "Ramps for wheelchairs, prams and trolleys in India should rise no more than about 1 metre in 12. On so gentle a slope the surface still holds up nearly all of the weight, and friction needs to hold very little.",
   "A sharp knife, a needle and a drawing pin all put a push on a very small area, so the pressure is large. A cook in a kitchen sharpens a knife so that the same hand pressure cuts more easily.",
   "Buildings stand on wide footings of concrete under every wall. The footings spread the weight of the building over a bigger area of soil, so the pressure on the soil is low.",
   "Weighbridges for lorries in India use load cells under a platform. Each load cell measures the push of the ground that holds the lorry up, and the total gives the lorry's weight.",
-  "Astronauts on the International Space Station exercise about two hours a day with springs and straps. This gives their bones and muscles a push like the push of a floor.",
+  "Astronauts on the International Space Station exercise about two hours a day with machines and elastic straps. This gives their bones and muscles a push like the push of a floor.",
   "Hill farmers terrace steep slopes into flat steps, as in the rice fields of Nagaland. Soil and water are then held by the ground and not pulled downhill."
  ],
  "jokes": [

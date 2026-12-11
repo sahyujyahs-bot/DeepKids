@@ -95,7 +95,7 @@
    "perspectives": [
     {
      "who": "Émilie du Châtelet, a French scientist, in an essay on fire written in the 1730s",
-     "explanation": "More than sixty years before Herschel, historians report, she reasoned that different colours of light carry different amounts of heat. She also suggested that there may be rays we cannot see. Her guess is often left out of the story."
+     "explanation": "More than sixty years before Herschel, historians report, she suggested that different colours of light may carry different amounts of heat. She also suggested that the light of other suns may hold colours that are not found in our sunlight. Her guess is often left out of the story."
     },
     {
      "who": "Physicists of the early 1800s, and the Italian physicist Macedonio Melloni in the 1830s",
@@ -224,7 +224,7 @@
    "definition": "Ionising radiation is light with enough energy in each photon to knock electrons out of atoms. X-rays, gamma rays and the shortest ultraviolet are ionising. Ionising radiation can damage the DNA in living cells.",
    "description": "An X-ray photon carries thousands of times the energy of a visible one. It can knock an electron right out of an atom. Light that can do this is called ionising. In a living cell, that can break DNA. The cell repairs most breaks, but not always correctly. So X-rays are used with care. A medical X-ray uses a very small dose for a fraction of a second. The radiographer, who takes many each day, stands behind a screen. Parts of your body that are not being pictured may be covered with a heavy apron. A doctor asks for an X-ray only when the picture is worth the small risk. Nobody makes X-rays at home, and there is no safe way to try. The early workers did not know the danger, and some were badly hurt.",
    "examples": [
-    "Clarence Dally, who tested X-ray tubes for the inventor Thomas Edison, was burned by years of exposure and died in 1904. Edison is said to have stopped his X-ray work after that.",
+    "Clarence Dally, who tested X-ray tubes for the inventor Thomas Edison, was burned by years of exposure and died in 1904. Edison is said to have stopped his X-ray work because of what happened to Dally.",
     "During the First World War, Marie Curie fitted cars with X-ray machines and drove them to field hospitals. Her daughter Irène helped her. Surgeons used the pictures to find bullets.",
     "A single chest X-ray gives a dose similar to a few days of the natural radiation everyone receives from rocks, food and space."
    ],
@@ -668,12 +668,9 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The investigation was planned on paper and has not been tried. Many phone rear cameras filter out infrared, so the steps must say to try the front camera first, and to test with a remote before starting. The steel box test depends on the box and the signal strength, so wrapping the phone fully in kitchen foil is the surer backup. No mains electricity is used: the remote and phone run on their own cells. The lesson never asks the child to look at the Sun, to handle an ultraviolet lamp or to go near an X-ray source. The card on the palm near a hot tava needs an adult and the hand held to the side.",
+  "note": "Deep fields only. The investigation was planned on paper and has not been tried. Many phone rear cameras filter out infrared, so the steps must say to try the front camera first, and to test with a remote before starting. The steel box test depends on the box and the signal strength, so wrapping the phone fully in kitchen foil is the surer backup. No mains electricity is used: the remote and phone run on their own cells. The lesson never asks the child to look at the Sun, to handle an ultraviolet lamp or to go near an X-ray source. The card on the palm near a hot tava needs an adult and the hand held to the side. Fourth fact check 11 Dec 2026: 0 confirmed, 0 corrected, 3 softened, 0 still open, 0 need a home trial.",
   "main_investigation": "What Stops the Light You Cannot See?: the child points a TV or set-top box remote at a phone's front camera in a dim room and should see the remote's infrared lamp flash on the screen. The child predicts and then tests which things let the infrared through: a sheet of paper, a dark plastic carry bag, a plastic tumbler of water, a hand, a steel plate. Then a second phone is called while the first lies in a cardboard box, a plastic box and a closed steel box or a full wrap of kitchen foil, to find what stops radio waves. The child compares the two lists with what stops visible light. Backup if no remote is at home: do only the radio wave part.",
-  "verify": [
-   "Checked 2026-12-03: unverified after two searches, Emilie du Chatelet's essay on fire (entered for the 1738 prize, 1737 writing) is real; the claim that she linked different colours to different heat, and so to unseen rays, appears only in secondary accounts (a company blog and a university blog); the unit says 'historians report'.",
-   "Checked 2026-12-03: unverified after two searches, Edison stopping X-ray work after Dally's death: sources conflict on timing (before 1902, by 1902, or just after 1904); the unit says 'is said to'."
-  ],
+  "verify": [],
   "flashcard_words": [
    "wave",
    "wavelength",

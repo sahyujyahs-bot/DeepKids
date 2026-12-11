@@ -172,7 +172,7 @@
    "concept": "A fleshy fruit is food for an animal, and the animal carries the seeds away inside",
    "status": "defined",
    "definition": "A frugivore is an animal who eats fruit. Many frugivores swallow seeds and later drop them elsewhere, unharmed.",
-   "description": "Wind and water go where they go. An animal goes to particular places, and can carry a large seed a long way. Many plants wrap their seeds in sweet or oily flesh. A bulbul, barbet, bat, civet or monkey eats the fruit. The flesh is digested. The seeds, in their hard coats, pass through or are coughed up, often in an hour or so and somewhere else. The animal gets a meal. The plant gets a journey for the seeds. Hornbills swallow large forest fruits whole and fly kilometres between feeding trees. The scientist Aparajita Datta has studied hornbills in Arunachal Pradesh since the 1990s. She has shown how many large-seeded trees there depend on them.",
+   "description": "Wind and water go where they go. An animal goes to particular places, and can carry a large seed a long way. Many plants wrap their seeds in sweet or oily flesh. A bulbul, barbet, bat, civet or monkey eats the fruit. The flesh is digested. The seeds, in their hard coats, pass through or are coughed up, often within an hour or a few hours, and somewhere else. The animal gets a meal. The plant gets a journey for the seeds. Hornbills swallow large forest fruits whole and fly kilometres between feeding trees. The scientist Aparajita Datta has studied hornbills in Arunachal Pradesh since the 1990s. She has shown how many large-seeded trees there depend on them.",
    "examples": [
     "Neem and peepal seedlings come up under electric wires and along compound walls, where birds perch after feeding.",
     "Fruit bats carry figs and other fruits to a feeding perch and drop the seeds there, and they pass small seeds while flying.",
@@ -248,7 +248,7 @@
    "description": "Ants throw the seed away. Some larger animals bury seeds on purpose, to eat later. Squirrels, rats and birds of the crow family hide nuts and large seeds one by one in soil or under leaves. One Eurasian jay may hide more than a thousand acorns in a year. The animal returns for most of them. Some are never collected. Those seeds are already buried at a good depth, away from the parent. So the same animal is an eater of seeds and a planter of seeds. Which one the animal is for a given tree depends on how many buried seeds are left.",
    "examples": [
     "Oak forests in Europe spread uphill and into open fields largely through acorns buried by jays.",
-    "In Indian forests, rats and squirrels carry off and bury large seeds that fall under the parent tree."
+    "In Indian forests, rats and squirrels carry off and bury some of the seeds that fall under the parent tree."
    ],
    "perspectives": [
     {
@@ -530,7 +530,7 @@
    },
    {
     "source": "Tao Te Ching, chapter 64",
-    "teaching": "A tree too wide to put your arms round grows from a tiny shoot. A tower of nine storeys rises from a heap of earth. A journey of a thousand li begins beneath the feet.",
+    "teaching": "A tree as thick as your arms can just reach round grows from a tiny shoot. A tower of nine storeys rises from a heap of earth. A journey of a thousand li begins beneath the feet.",
     "link": "Laozi notices that great things have small and easily missed beginnings. The lesson adds a detail he did not have: the beginning that mattered was often the rare seed, far from where anyone was looking."
    },
    {
@@ -609,25 +609,12 @@
   ]
  },
  "playtest": {
-  "note": "Deep part only. The main investigation needs thirty dry rajma or chana seeds, chalk or thread, and a clear patch of hard floor about two metres across. It works in any season. Seeds dropped one at a time from shoulder height on to a hard floor bounce and roll, so most stop near the mark and a few go far. On a bedsheet they hardly move, which makes a useful second round: a fruit that drops with no bounce and no carrier. The crowding rule (remove every seed that has another seed within one hand-width) is applied after all thirty have landed. Results vary from home to home, so the lesson's claims say 'most'. If a run gives a flat pattern, repeat it and add the tallies together. Seeds on a floor are a slipping risk, and small parts are unsafe for children under five: pick up every seed afterwards and count to thirty. The crowding rule uses one hand-span because a closer rule may take away too few seeds. Fact check 8 Dec 2026: 25 items listed, 5 checked this pass. 2 corrected (the coconut drift test is 110 days from one 1941 test, and the Tamil name of the cracker pod is pattasu kai), 3 softened (the Nyishi nest programme date, Reid's oak figure removed, sandbox tree throw distance), 0 removed. The rest were not re-checked and stay in the verify list. Second fact check 10 Dec 2026: 2 confirmed (Surtsey, Cheptou 2008), 0 corrected, 0 softened, 23 left, 3 of them confirmed in part. The items still listed were not searched, because the web search limit was reached, and their text was left as it is. Third fact check 11 Dec 2026: 7 confirmed, 0 corrected, 1 softened, 16 left, most of them confirmed in part. Confirmed in full: groundnut pegs, orchid seeds and vanilla, elaiosomes, the dodo tree story, Reid 1899 and Clark 1998, the plant mind debate and the touch-me-not test, and Darwin's 82 plants from mud on a partridge's leg. Softened: a jay is now said to hide more than a thousand acorns in a year.",
+  "note": "Deep part only. The main investigation needs thirty dry rajma or chana seeds, chalk or thread, and a clear patch of hard floor about two metres across. It works in any season. Seeds dropped one at a time from shoulder height on to a hard floor bounce and roll, so most stop near the mark and a few go far. On a bedsheet they hardly move, which makes a useful second round: a fruit that drops with no bounce and no carrier. The crowding rule (remove every seed that has another seed within one hand-width) is applied after all thirty have landed. Results vary from home to home, so the lesson's claims say 'most'. If a run gives a flat pattern, repeat it and add the tallies together. Seeds on a floor are a slipping risk, and small parts are unsafe for children under five: pick up every seed afterwards and count to thirty. The crowding rule uses one hand-span because a closer rule may take away too few seeds. Fact check 8 Dec 2026: 25 items listed, 5 checked this pass. 2 corrected (the coconut drift test is 110 days from one 1941 test, and the Tamil name of the cracker pod is pattasu kai), 3 softened (the Nyishi nest programme date, Reid's oak figure removed, sandbox tree throw distance), 0 removed. The rest were not re-checked and stay in the verify list. Second fact check 10 Dec 2026: 2 confirmed (Surtsey, Cheptou 2008), 0 corrected, 0 softened, 23 left, 3 of them confirmed in part. The items still listed were not searched, because the web search limit was reached, and their text was left as it is. Third fact check 11 Dec 2026: 7 confirmed, 0 corrected, 1 softened, 16 left, most of them confirmed in part. Confirmed in full: groundnut pegs, orchid seeds and vanilla, elaiosomes, the dodo tree story, Reid 1899 and Clark 1998, the plant mind debate and the touch-me-not test, and Darwin's 82 plants from mud on a partridge's leg. Softened: a jay is now said to hide more than a thousand acorns in a year. Fourth fact check 11 Dec 2026: 35 confirmed, 1 corrected, 2 softened, 0 still open, 3 need a home trial.",
   "main_investigation": "The Seed Shadow Test. The child marks a 'tree' with a chalk cross on a hard floor and draws two rings round it, at two and at five hand-spans. The child predicts where seeds will land, then drops thirty seeds one at a time from shoulder height over the cross and tallies how many rest in the inner ring, the middle ring and beyond. Then comes the seed-eater's turn: every seed with another seed within one hand-span is removed, and the survivors are tallied by ring. The child compares the two tallies, then repeats the drop on to a folded bedsheet. About 35 minutes.",
   "verify": [
-   "Stephen Hubbell's own words on how much the Janzen-Connell effect explains (his 2001 neutral theory, which puts chance first, is confirmed; one lookup found nothing on this effect).",
-   "Tridax, erukku and silk cotton seeds carried on hairs (not looked up; the dandelion study of 2018 and the tufts closing in damp air are confirmed).",
-   "Splash-cup plants (one lookup found nothing). Rhizophora, the two coconut groups and the 1941 coconut test are confirmed.",
-   "Seeds passing through birds in about an hour (not looked up; hornbills ranging over kilometres, Datta's work and the Nyishi nest protectors since 2011 are confirmed).",
-   "Henry Howe as a critic of Janzen and Martin: one search found only that Howe challenged ideas of fruit and animal co-evolution in 1984. Elephants eating chalta is confirmed.",
-   "Nayuruvi and cocklebur burs (not looked up).",
-   "A Eurasian jay's acorns: one source says more than a thousand a year, and the text now says so. Rats and squirrels burying seeds in Indian forests, and Stephen Vander Wall's findings, were not looked up.",
-   "Rubber, green gram, black gram, sesame and Ruellia pods (balsam and castor are confirmed).",
-   "Pine cone scales and wild oat bristles moving with dampness, and building vents that copy them (one lookup failed).",
-   "Tomato, cashew, guava and papaya reaching India after 1498 CE (chilli and potato with the Portuguese are confirmed, as are Parthenium first seen at Pune in 1955, Fuller's one to two thousand years, and Pollan 2001).",
-   "Fruit colour patterns for bird and mammal dispersal (not looked up; the assisted migration debate since 2007 is confirmed).",
-   "Chandogya Upanishad 6.12 and Tao Te Ching 64: needs a reader of the text (Matthew 13:3 to 8 is confirmed). Dawkins 1976 was not looked up.",
-   "Story: the male bringing many fruits in one visit, seedlings under nests, Kadar nest watchers near Valparai, and DNA matching of seedlings (the sealed nest and the diet of figs and wild nutmeg are confirmed).",
-   "Home trial: paper helicopter fall time about twice that of a crumpled ball of the same weight from reach height.",
-   "Home trial: crowded moong seedlings growing thinner, paler and leaning compared with spaced seedlings within six days.",
-   "Home trial: coconut husk and dry coconut floating, and dry rajma and chana sinking."
+   "Fourth check 11 Dec 2026: Home trial: does a paper helicopter take about twice as long to fall from reach height as a crumpled ball of the same weight?",
+   "Fourth check 11 Dec 2026: Home trial: do crowded moong seedlings grow thinner, paler and leaning, compared with spaced seedlings, within six days?",
+   "Fourth check 11 Dec 2026: Home trial: do coconut husk and dry coconut float while dry rajma and chana sink?"
   ],
   "flashcard_words": [
    "seed",
