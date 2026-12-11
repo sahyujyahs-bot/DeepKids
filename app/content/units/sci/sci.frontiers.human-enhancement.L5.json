@@ -4,7 +4,7 @@
  "level": 5,
  "cards_mins": 15,
  "summary": {
-  "text": "People have changed their bodies and minds with tools for a very long time. Reading glasses and machines that keep a heart beating are two examples. Some changes give back what was lost, and others add something new, and the line between them keeps moving. Sport shows the problem most sharply, because rules must decide which kinds of help are fair. Notebooks and phones may even hold part of our memory for us. In this lesson you test tools and memory for yourself. You also weigh what different people say, including disabled and Deaf people, who know these helpers best.",
+  "text": "People have changed their bodies and minds with tools for a very long time, from reading glasses to machines that keep a heart beating. Some changes give back what was lost, and others add something new, and the line between them keeps moving. Sport shows the problem most sharply, because rules must decide which kinds of help are fair. Notebooks and phones may even hold part of our memory. In this lesson you test tools and memory, and weigh what different people say, including disabled and Deaf people.",
   "art": "A row of everyday helpers on a wooden table: a pair of glasses, a notebook, a walking stick, a running blade, a phone and a small pacemaker, with a girl looking along the row."
  },
  "intro": {
@@ -218,7 +218,7 @@
   {
    "concept": "A device can add a sense the body never had",
    "status": "idea",
-   "description": "Neil Harbisson was born with achromatopsia, so he sees only shades of grey. Since 2004 he has worn an antenna that curves over his head from the back of his skull. A sensor at its tip reads the colour in front of him. It turns the colour into a vibration that he hears through the bone of his skull. He says he now hears colours, and the antenna can also pick up infrared and ultraviolet light, which no human eye sees. A bioethics committee refused to approve the operation, so a doctor did it without giving a name. Harbisson has said that he had weeks of headaches and months of learning to use the antenna.",
+   "description": "Neil Harbisson was born with achromatopsia, so he sees only shades of grey. Since 2004 he has worn an antenna that curves over his head from the back of his skull. A sensor at its tip reads the colour in front of him. It turns the colour into a buzz that he hears through the bone of his skull. He says he now hears colours, and the antenna can also pick up infrared and ultraviolet light, which no human eye sees. A bioethics committee refused to approve the operation, so a doctor did it without giving a name. Harbisson has said that he had weeks of headaches and months of learning to use the antenna.",
    "examples": [
     "A red tomato sounds to Harbisson like one musical note, and a blue sky like another.",
     "A thermal camera shows differences in heat that no eye can see."
@@ -230,7 +230,7 @@
     },
     {
      "who": "The bioethics committee that Harbisson asked, as he and the BBC tell it",
-     "explanation": "He says they refused because an antenna does not repair an existing sense and goes beyond the usual human range. Operations on healthy bodies carry risks, which is why careful doctors and rules matter."
+     "explanation": "He says the committee refused because the antenna does not repair a sense and goes beyond the usual human range. Operations on healthy bodies carry risks."
     }
    ],
    "art": "A young man with a thin antenna curving over his head, looking at a red tomato, with musical notes drifting from the antenna.",
@@ -349,7 +349,7 @@
   {
    "concept": "Should a runner on a blade jump against everyone?",
    "status": "debated",
-   "description": "Markus Rehm lost his right leg below the knee in a wakeboarding accident as a teenager. He is now also a prosthetist. In 2014 he won the German long jump title against non-disabled jumpers, with 8.24 metres. The German federation then did not pick him for the European Championships, saying the blade gave him an advantage. Researchers from Cologne, Colorado and Japan, who worked with Rehm, studied jumpers with a blade. In a paper of 2017 they found that these jumpers run up more slowly. But they take off in a different and more effective way. They suggested that the two groups should likely compete in separate categories.",
+   "description": "Markus Rehm lost his right leg below the knee in a wakeboarding accident as a teenager. He is now also a prosthetist. In 2014 he won the German long jump title against non-disabled jumpers, with 8.24 metres. The German federation then did not pick him for the European Championships, saying the blade gave him an advantage. Researchers from Cologne, Colorado and Japan, who worked with Rehm, studied jumpers with a blade. In a paper of 2017 they found that these jumpers run up more slowly. But they take off in a different, more effective way. They suggested that the two groups should likely compete in separate categories.",
    "examples": [
     "In Paralympic class T64, runners and jumpers with one leg affected below the knee compete together.",
     "Rehm set a world record of 8.72 metres for his class in 2023."
@@ -374,15 +374,16 @@
   {
    "concept": "Is the problem in the body, or in the world built around it?",
    "status": "debated",
-   "description": "Disabled people and disability scholars ask a different question from the line between fixing and boosting. Disabled activists in Britain in the 1970s, and the disabled scholar Mike Oliver in 1983, described a 'social model'. A person is disabled less by their body than by steps with no ramp, signs nobody can read, classrooms with no sign language, and rules made for one kind of body. In India, the Rights of Persons with Disabilities Act of 2016 recognises 21 kinds of disability. It says people should have equal chances. Pencils, books, Braille, sign language and screen readers are all learning aids, and the question is who gets them. A slogan of the disability rights movement says, 'Nothing about us without us.' India won 29 medals at the 2024 Paralympics, its best ever. Mariyappan Thangavelu of Tamil Nadu won the high jump gold in 2016.",
+   "description": "Disabled people and scholars ask a different question. Disabled activists in Britain in the 1970s, and the disabled scholar Mike Oliver in 1983, described a 'social model'. People are disabled less by their bodies than by the world around them. Steps with no ramp, signs nobody can read, and classrooms with no sign language are examples. In India, the Rights of Persons with Disabilities Act of 2016 recognises 21 kinds of disability and says people should have equal chances. Pencils, books, Braille, sign language and screen readers are all learning aids, and the question is who gets them. A slogan of the disability rights movement says, 'Nothing about us without us.' India won 29 medals at the 2024 Paralympics, its best ever.",
    "examples": [
     "A ramp lets a wheelchair user, a pram and a person with a heavy trolley use the same door.",
-    "A classroom where the teacher signs, or uses large print, lets more children learn without anyone being fixed."
+    "A classroom where the teacher signs, or uses large print, lets more children learn without anyone being fixed.",
+    "Mariyappan Thangavelu of Tamil Nadu won the high jump gold at the 2016 Paralympics."
    ],
    "perspectives": [
     {
      "who": "Mike Oliver, a disabled British scholar, 1983",
-     "explanation": "Impairment is a fact about a body. Disability is what happens when society leaves people out."
+     "explanation": "A body has an impairment. Disability is what happens when society leaves people out."
     },
     {
      "who": "Occupational therapists and rehabilitation doctors",
@@ -993,7 +994,7 @@
       },
       {
        "f": "Sleeping in a tent with thin air to raise red blood cells.",
-       "b": "Allowed. The World Anti-Doping Agency does not ban such tents, though some people say they go against the spirit of sport."
+       "b": "Allowed. Anti-doping rules do not ban these tents."
       },
       {
        "f": "A cup of coffee before a race.",
@@ -1741,7 +1742,7 @@
      "p": "Why did a bioethics committee refuse Harbisson's operation?",
      "opts": [
       "It was too cheap",
-      "An antenna does not repair a lost sense, and the operation carries risks",
+      "It does not repair a lost sense, and it carries risks",
       "He was too young"
      ],
      "a": 1,
@@ -1766,7 +1767,7 @@
     },
     {
      "t": "write",
-     "p": "Give one reason a family might choose a cochlear implant for a deaf child. Give one reason a family might choose not to.",
+     "p": "Name one reason a family might choose a cochlear implant for a deaf child, and one reason not to.",
      "lines": 3,
      "a": "For: early sound can help with spoken language and school. Against: the family may use sign language and see Deaf life as a way of life, or may worry about surgery. Both are real choices.",
      "why": "Families, doctors and Deaf people weigh this in different ways.",
@@ -1796,7 +1797,7 @@
      "opts": [
       "Only machines can help",
       "Practice does not matter",
-      "A new way of doing the job, built with practice and coaches, can work better than a device"
+      "A new way of working, found with practice and coaches"
      ],
      "a": 2,
      "why": "Prosthetic arms did not work for her, and she and her coaches found another way.",
@@ -1868,7 +1869,7 @@
     },
     {
      "t": "draw",
-     "p": "Design and draw a helper that people could use, such as a tool, a ramp or a learning aid. Mark whether it fixes or boosts.",
+     "p": "Design and draw a helper, such as a tool, a ramp or a learning aid. Mark whether it fixes or boosts.",
      "a": "Any clear drawing with a label for fixing or boosting and a reason.",
      "why": "Thinking about a design helps you see why people choose differently.",
      "outcome": 0
@@ -2080,7 +2081,7 @@
    "t": "mcq",
    "p": "Why do Deaf organisations ask that every deaf child can learn a sign language, with or without an implant?",
    "opts": [
-    "They see sign language as a first language and Deaf life as a culture",
+    "Sign language is a first language, and Deaf life is a culture",
     "Implants are never allowed",
     "Sign language is only for hearing people"
    ],

@@ -1,0 +1,23 @@
+{
+ "unit": "sci.frontiers.human-enhancement.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3",
+   "value": {
+    "t": "mcq",
+    "p": "What does Sheetal Devi's story show about helping a body do a job?",
+    "opts": [
+     "Only machines can help",
+     "Practice does not matter",
+     "A new way of working, found with practice and coaches"
+    ],
+    "a": 2,
+    "why": "Prosthetic arms did not work for her, and she and her coaches found another way.",
+    "outcome": 2
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}
