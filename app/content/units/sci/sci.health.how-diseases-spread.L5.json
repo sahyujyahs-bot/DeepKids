@@ -2745,31 +2745,25 @@
  "links": [],
  "videos": [
   {
-   "title": "The story of John Snow and the Broad Street pump",
-   "channel": "",
+   "title": "John Snow and the 1854 Broad Street cholera outbreak",
+   "channel": "Harvard Online",
    "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a map found the source of a cholera outbreak.",
-   "check": "Find a short, clear film about John Snow. Preview it first."
+   "youtube": "lNjrAXGRda4",
+   "why": "John Snow's map of cholera deaths traced the outbreak to one water pump."
   },
   {
-   "title": "How the smallpox eradication programme worked in India",
-   "channel": "",
-   "mins": 10,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see ring vaccination and search weeks in the story of ending smallpox.",
-   "check": "Find a short documentary on smallpox in India. Preview it first."
+   "title": "Learning from smallpox: How to eradicate a disease - Julie Garon and Walter A. Orenstein",
+   "channel": "TED-Ed",
+   "mins": 5,
+   "youtube": "oBSandHijDc",
+   "why": "Ring vaccination and searching for cases helped end smallpox, which shows how knowing spread helps."
   },
   {
-   "title": "How a biosafety level 4 laboratory works",
-   "channel": "",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how air flows and suits keep germs inside.",
-   "check": "Find a short explainer. Preview it first."
+   "title": "Understanding Biosafety Levels",
+   "channel": "Microbiology Mantra",
+   "mins": 3,
+   "youtube": "xNYASNEdgg8",
+   "why": "The four biosafety levels are explained, with the highest level used for the most dangerous germs."
   }
  ],
  "buy": [

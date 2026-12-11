@@ -648,9 +648,9 @@ Shanthi akka looked at the sky getting paler. 'Nobody I know of,' she said. 'Wha
    **Answer:** It would drift about 5 hours later. *Why:* 30 × 10 minutes = 300 minutes, or 5 hours later. Light resets the clock each day, so in normal life this drift does not build up.
 
 ## Videos
-- **Michel Siffre and the cave experiments** (, 10 min) id `to find`: To see the story of the man who lived without clocks and what his body did. *Check:* Find a short documentary or talk about Michel Siffre. Preview it first.
-- **How the body clock works** (, 10 min) id `to find`: To see the gene and protein loop and the Nobel Prize work on clocks explained. *Check:* Find a short, clear animation about the circadian clock genes. Preview it first.
-- **Why hatchlings need dark beaches** (, 8 min) id `to find`: To see how light pollution affects turtles on Indian coasts. *Check:* Find a short film about olive ridley turtles and beach lighting. Preview it first.
+- **The Cave Isolation Experiment | Michel Siffre (1962)** (Psychology Exposed, 4 min) id `nsRGPs8t7_c`: A French scientist lived for weeks in a cave with no clocks, and his body kept its own time. *Check:* 
+- **How does your body know what time it is? - Marco A. Sotomayor** (TED-Ed, 5 min) id `Y8ZXOfWUbms`: The body's clock is shown as a loop of genes and proteins that repeats each day. *Check:* 
+- **Darker Beaches, Brighter Futures for Sea Turtles** (Sea Turtle Conservancy, 4 min) id `wijgIlxFITA`: Bright lights on beaches confuse baby sea turtles, which need dark sand to find the sea. *Check:* 
 
 ## Quiz
 1. (mcq) A tamarind tree folds her leaflets at dusk and opens them after sunrise. Which words fit best?  

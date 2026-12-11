@@ -2483,22 +2483,18 @@
  "links": [],
  "videos": [
   {
-   "title": "How the eye focuses: the cornea, the lens and the muscle",
-   "channel": "to be found",
-   "status": "find-id",
-   "mins": 6,
-   "youtube": "",
-   "why": "To see how the cornea does most of the bending and the lens changes shape to focus on near and far things.",
-   "check": "Not yet found. Find one, watch it, and check that it says the cornea does about two thirds of the bending."
+   "title": "The Visual System: How Your Eyes Work",
+   "channel": "National Eye Institute, NIH",
+   "mins": 2,
+   "youtube": "TY1giZgddAs",
+   "why": "The eye bends light at its clear front and its lens, and the lens changes shape to focus."
   },
   {
-   "title": "The Foldscope: a microscope folded from paper",
-   "channel": "to be found",
-   "status": "find-id",
-   "mins": 6,
-   "youtube": "",
-   "why": "To see how a tiny glass ball makes a strong magnifier at a very low cost, as in the water-drop microscope.",
-   "check": "Not yet found. Find one, watch it, and check that the magnification quoted is about 140 times."
+   "title": "How to assemble your Foldscope",
+   "channel": "Foldscope Instruments",
+   "mins": 11,
+   "youtube": "L-tFJRGQBIo",
+   "why": "A paper microscope gets its strong magnification from one tiny glass ball, set into the folds."
   },
   {
    "title": "Aravind Eye Hospital in Madurai: how cheap lenses restore sight",

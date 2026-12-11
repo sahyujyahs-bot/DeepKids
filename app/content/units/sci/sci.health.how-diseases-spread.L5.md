@@ -636,9 +636,9 @@ Kamala ajji put the tin box on her lap. 'I never found the edge of it,' she said
    **Answer:** Examples: where did a certain virus first come from, or do germs always grow milder? A start is to collect more evidence and compare it.. *Why:* A strong answer names a real open question and a first step.
 
 ## Videos
-- **The story of John Snow and the Broad Street pump** (, 8 min) id `to find`: To see how a map found the source of a cholera outbreak. *Check:* Find a short, clear film about John Snow. Preview it first.
-- **How the smallpox eradication programme worked in India** (, 10 min) id `to find`: To see ring vaccination and search weeks in the story of ending smallpox. *Check:* Find a short documentary on smallpox in India. Preview it first.
-- **How a biosafety level 4 laboratory works** (, 8 min) id `to find`: To see how air flows and suits keep germs inside. *Check:* Find a short explainer. Preview it first.
+- **John Snow and the 1854 Broad Street cholera outbreak** (Harvard Online, 8 min) id `lNjrAXGRda4`: John Snow's map of cholera deaths traced the outbreak to one water pump. *Check:* 
+- **Learning from smallpox: How to eradicate a disease - Julie Garon and Walter A. Orenstein** (TED-Ed, 5 min) id `oBSandHijDc`: Ring vaccination and searching for cases helped end smallpox, which shows how knowing spread helps. *Check:* 
+- **Understanding Biosafety Levels** (Microbiology Mantra, 3 min) id `xNYASNEdgg8`: The four biosafety levels are explained, with the highest level used for the most dangerous germs. *Check:* 
 
 ## Quiz
 1. (mcq) Dengue comes back to a city each monsoon at about the usual level. Which word fits?  

@@ -667,9 +667,9 @@ That night she made a list in her head of things she was certain about. The Eart
    **Answer:** For example: why the charges of a proton and an electron match so closely. Someone might measure them more exactly, or look for a particle with a different charge.. *Why:* A good answer is a real open question with an idea for a test.
 
 ## Videos
-- **Sticky tape electrostatics: two kinds of charge** (to be found, 6 min) id `to find`: To see the sticky tape experiment done by another teacher, with the two tapes pushing and pulling. *Check:* Search for a short demonstration of the two-tapes experiment. Confirm that it does not state which tape is positive as a fact, and add the video id.
-- **How a Faraday cage works** (to be found, 8 min) id `to find`: To see a closed metal cage keep out a charge, and to see the charge move on the outside of the metal. *Check:* Find a clear demonstration of a Faraday cage with an explanation of the charge moving on the metal. Preview it for safety, as some videos use big sparks.
-- **Jagadish Chandra Bose and the first radio waves** (to be found, 10 min) id `to find`: To hear about Bose's millimetre waves in Kolkata, and to learn about someone whose work was shared freely. *Check:* Find a documentary or explainer that agrees with the lesson on Bose and radio. Check every date against the lesson's facts.
+- **Using scotch tape to demonstrate the two polarities of electric charge** (Michael Masuda, 2 min) id `ewDOJ91y7O0`: Two pieces of sticky tape push and pull each other, which shows there are two kinds of charge. *Check:* 
+- **What is a Faraday Cage and How Do You Make One?** (Rhett Allain, 2 min) id `8hQ4vksLaz4`: A metal cage keeps a charge out, and this short video shows how the charge sits on the metal. *Check:* 
+- **J C Bose - Real inventor of RADIO | Father of wireless communication | Abhi and Niyu** (Abhi and Niyu, 5 min) id `jEVKdiMQC6w`: J. C. Bose's millimetre radio waves in Kolkata are described, and his work is credited. *Check:* 
 
 ## Quiz
 1. (mcq) A rubbed ruler repels tape A and attracts tape B. Your finger attracts both tapes. What does this suggest?  

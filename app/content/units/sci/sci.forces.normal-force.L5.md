@@ -644,9 +644,9 @@ In the evening the lane grew quiet, and the mist came down over the tea. Nilofer
    **Answer:** True. *Why:* True. A hand pressing down or a lift speeding up makes the floor's push larger than the weight.
 
 ## Videos
-- **Normal force explained with force diagrams** (to be found, 8 min) id `to find`: To see free-body force diagrams drawn for a box on a table and on a slope. *Check:* No video id has been found yet. A parent should search for a short video on free-body diagrams and the normal force, and preview it first.
-- **Why astronauts' bones get weaker in space** (to be found, 6 min) id `to find`: To see how the push of a floor, and the lack of it, changes bones. *Check:* No video id has been found yet. A parent should search for a short video on bone loss in space and preview it for accuracy.
-- **Einstein's picture of gravity and free fall** (to be found, 10 min) id `to find`: To see the idea that a freely falling person feels no weight. *Check:* No video id has been found yet. A parent should search for a short explainer on the equivalence of free fall and weightlessness and preview it first.
+- **Normal force || Visual Explanation || Types of forces || PART 3 ||  Physics ||** (Visual Learning, 2 min) id `Ui0YZv58DPc`: Normal force is the push a surface gives at a right angle, and this short visual shows it in a force diagram. *Check:* 
+- **How Space Exploration Affects Astronauts' Bones** (NASA Video, 2 min) id `NMZDhJiKw3k`: NASA explains how astronauts lose bone strength when the floor stops pushing up on their bodies. *Check:* 
+- **Einstein's Gravity** (ScienceClic English, 3 min) id `Avhs78WjhVY`: Einstein's idea of gravity is shown in simple terms, including why a falling person feels weightless. *Check:* 
 
 ## Quiz
 1. (mcq) Which is the full name of a force?  

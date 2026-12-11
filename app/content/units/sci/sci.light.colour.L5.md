@@ -630,9 +630,9 @@ Ruksana aunty lifted the indigo cloth down from the line. It was fully blue now.
    **Answer:** 56. *Why:* After 1 metre 75 is left, and after 2 metres 75 × 0.75 = 56.25, which is about 56.
 
 ## Videos
-- **Why the sky is blue and sunsets are red, with a bottle and a torch** (to be found, 6 min) id `to find`: To see the blue from the side and the orange from the end shown with milky water, as in the Long Path Test. *Check:* Not yet found. Find one, watch it, and check that it says blue is scattered most and that nobody looks at the Sun.
-- **C. V. Raman and the colour of the sea** (to be found, 6 min) id `to find`: To hear how a voyage home from England to India led Raman to question a famous scientist's explanation of the sea's colour. *Check:* Not yet found. Find one, watch it, and check that it says water absorbs red light and scatters blue, and not only that the sea reflects the sky.
-- **How animals see colour: bees, birds and the mantis shrimp** (to be found, 6 min) id `to find`: To see how different animals have different numbers of colour sensors and how scientists test what they can tell apart. *Check:* Not yet found. Find one, watch it, and check that it does not say that the mantis shrimp sees the most colours as a settled fact.
+- **Why Is The Sky Blue? Easy At-Home Experiment** (The Action Lab, 3 min) id `-Xx7sPPTu3Y`: A home experiment with a torch and water shows why the sky looks blue and the sunset looks red. *Check:* 
+- **C. V. Raman: The Light That Changed Colour | Why Is the Sea Blue? | Raman Jayanti** (Orbitra.in_English, 8 min) id `G_Dhtr7TfSk`: C. V. Raman, on a voyage home from England, questioned the old answer for the colour of the sea. *Check:* 
+- **The Most Amazing Animal Eyes | The Peacock Mantis Shrimp | Love Nature** (Love Nature, 3 min) id `eGuZifKr0h4`: The mantis shrimp's many colour sensors are shown, with the animal's eyes described on their own terms. *Check:* 
 
 ## Quiz
 1. (mcq) A white shirt is lit only by a blue lamp. What colour does the shirt look?  

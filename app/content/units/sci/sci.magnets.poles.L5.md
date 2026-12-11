@@ -642,8 +642,8 @@ Nobody in the yard could tell him.
    **Answer:** For example: is the magnetic field a real thing, or only a way of keeping accounts? Someone might look for an experiment where the two views predict different things.. *Why:* A good answer is a real open question with an idea for a test.
 
 ## Videos
-- **Iron filings and the magnetic field** (to be found, 6 min) id `to find`: To watch filings gather into curved chains around a magnet, and to hear what the pattern shows and leaves out. *Check:* Find a short demonstration that seals the filings or places them on paper. Check that it does not put filings straight on a magnet or use neodymium magnets near children.
-- **How magnetic force acts across a gap** (to be found, 8 min) id `to find`: To see magnets act through paper and water, and to hear the idea of a field explained simply. *Check:* Find an explainer that treats the field as an idea scientists still discuss, and not as a settled thing. Preview for safety.
+- **EpicScience - Magnetic Fields with Iron Filings** (EpicScience, 5 min) id `2oUTI2pPuzY`: Iron filings gather into curved lines around a magnet, showing the shape of its field. *Check:* 
+- **Magnetic Fields – Observing Magnetic Force** (Next Generation Science, 3 min) id `bXrV1w6W5_k`: Magnets act on each other across a gap, with paper or water between them. *Check:* 
 - **The Shanghai magnetic train** (to be found, 8 min) id `to find`: To see a train held above its track by magnets, and to think about why it needs sensors to stay steady. *Check:* Find a documentary clip about the Shanghai maglev. Check every speed and gap against the lesson.
 
 ## Quiz

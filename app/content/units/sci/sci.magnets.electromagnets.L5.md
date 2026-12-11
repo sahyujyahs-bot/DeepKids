@@ -655,9 +655,9 @@ Junali swept the copper scraps into the tin. She was thinking about the loop at 
    **Answer:** For example, the ceiling fan, because it runs many hours a day, and its motor uses the sideways push on the current in its coils.. *Why:* A good answer names a machine and gives a reason.
 
 ## Videos
-- **Ørsted's experiment and the field round a wire** (to be found, 6 min) id `to find`: To see a compass needle turn near a wire carrying current, and to see the field circle the wire. *Check:* Find a short demonstration with a cell, a wire and a compass. Check that a bulb or resistance is in the loop, and that it does not use mains power.
-- **How a simple electric motor works** (to be found, 8 min) id `to find`: To see a loop of wire turn in a magnetic field, and to see the commutator swap the current. *Check:* Find a clear explanation that shows the forces on the two sides of the loop. Do not choose a video that asks children to short a cell across a magnet.
-- **The Lorentz force and a magnet bending a beam** (to be found, 8 min) id `to find`: To see a magnet bend a beam of charged particles into a curve. *Check:* Find an explainer that agrees with the lesson's account of the sideways push. Check the claims and dates against the lesson.
+- **What Oersted Discovered with his Compass** (National MagLab, 3 min) id `RwilgsQ9xaM`: A compass needle turns near a wire carrying current, which shows a magnetic field round the wire. *Check:* 
+- **How does an Electric Motor work? (DC Motor)** (The Engineering Mindset, 4 min) id `1AaUK6pT_cE`: A coil of wire turns in a magnetic field, and the commutator swaps the current to keep it going. *Check:* 
+- **The Lorentz Force** (National MagLab, 2 min) id `nRDVm5rn_2A`: A magnetic field bends a beam of charged particles into a curve. *Check:* 
 
 ## Quiz
 1. (mcq) A wire carries current from left to right, and a compass above it turns. What is true of the wire's field?  

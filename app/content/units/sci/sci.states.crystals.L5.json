@@ -2683,31 +2683,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How X-ray crystallography works",
-   "channel": "Search for a short explainer from a science museum or a university",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see crystals making a pattern of spots and how scientists read the spots.",
-   "check": "Not yet chosen. A parent should preview any video for accuracy against this lesson before use."
+   "title": "What is X-Ray Crystallography?",
+   "channel": "Science Museum",
+   "mins": 3,
+   "youtube": "M4Wf_JT60rI",
+   "why": "A crystal scatters X-rays into a pattern of spots, and scientists read the pattern to find the shape."
   },
   {
-   "title": "Dorothy Hodgkin and the shapes of penicillin and insulin",
-   "channel": "Search for a short biography from a science museum or a national science society",
+   "title": "The exceptional life of Dorothy Crowfoot Hodgkin | BBC Ideas",
+   "channel": "BBC Ideas",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To meet the scientist behind the X-ray pictures of medicines.",
-   "check": "Not yet chosen. A parent should preview it."
+   "youtube": "VtDU2eVvb6o",
+   "why": "Dorothy Crowfoot Hodgkin used X-ray pictures of crystals to work out the shapes of medicines."
   },
   {
-   "title": "What is glass, and why is it not a crystal?",
-   "channel": "Search for a short explainer from a science museum or a university",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see glass-making and a comparison with crystals.",
-   "check": "Not yet chosen. A parent should preview it."
+   "title": "Is Glass a Liquid?",
+   "channel": "Veritasium",
+   "mins": 7,
+   "youtube": "c6wuh0NRG1s",
+   "why": "Glass is not a true crystal, because its atoms are jumbled, and this video explains why."
   }
  ],
  "buy": [

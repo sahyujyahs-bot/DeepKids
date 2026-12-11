@@ -2725,31 +2725,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Chemical changes and physical changes",
-   "channel": "Search for a short explainer from a science museum or a university",
+   "title": "Physical and Chemical Changes: Chemistry for Kids - FreeSchool",
+   "channel": "Free School",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see examples of changes that make new materials and changes that do not.",
-   "check": "Not yet chosen. A parent should preview any video for accuracy against this lesson before use."
+   "youtube": "x49BtB5dOwg",
+   "why": "Changes that make a new material, like rust, are compared with changes that only alter shape, like melting."
   },
   {
-   "title": "How iron is made from ore in a blast furnace",
-   "channel": "Search for a short explainer from a steelmaker or a science museum",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how rust-like ore is turned back into iron.",
-   "check": "Not yet chosen. A parent should preview it."
+   "title": "How iron is made animation | Karthi Explains",
+   "channel": "Karthi Explains",
+   "mins": 3,
+   "youtube": "k6vut9m-5xU",
+   "why": "Iron ore is turned into iron in a blast furnace, where the ore gives up its oxygen."
   },
   {
-   "title": "Why does time run only one way?",
-   "channel": "Search for a short talk from a science museum or a university",
+   "title": "Brian Cox explains why time travels in one direction - BBC",
+   "channel": "BBC",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To meet the puzzle of why scattered things do not un-scatter.",
-   "check": "Not yet chosen. A parent should preview it."
+   "youtube": "uQSoaiubuA0",
+   "why": "Brian Cox explains why scattered things do not un-scatter, the idea behind time's one direction."
   }
  ],
  "buy": [

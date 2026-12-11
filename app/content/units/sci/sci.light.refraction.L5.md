@@ -587,8 +587,8 @@ Nobody answered. The ants went on with their work, and the Sun came up over the 
    **Answer:** She runs faster than she swims. A path that runs farther on the sand and swims less takes less total time, though it is longer. Light bends at water in the same way.. *Why:* A strong answer says the bent path takes the least time because the speeds differ.
 
 ## Videos
-- **How the eye focuses: the cornea, the lens and the muscle** (to be found, 6 min) id `to find`: To see how the cornea does most of the bending and the lens changes shape to focus on near and far things. *Check:* Not yet found. Find one, watch it, and check that it says the cornea does about two thirds of the bending.
-- **The Foldscope: a microscope folded from paper** (to be found, 6 min) id `to find`: To see how a tiny glass ball makes a strong magnifier at a very low cost, as in the water-drop microscope. *Check:* Not yet found. Find one, watch it, and check that the magnification quoted is about 140 times.
+- **The Visual System: How Your Eyes Work** (National Eye Institute, NIH, 2 min) id `TY1giZgddAs`: The eye bends light at its clear front and its lens, and the lens changes shape to focus. *Check:* 
+- **How to assemble your Foldscope** (Foldscope Instruments, 11 min) id `L-tFJRGQBIo`: A paper microscope gets its strong magnification from one tiny glass ball, set into the folds. *Check:* 
 - **Aravind Eye Hospital in Madurai: how cheap lenses restore sight** (to be found, 6 min) id `to find`: To hear how a hospital that began with 11 beds built a workshop for plastic eye lenses. *Check:* Not yet found. Find one, watch it, and check that it treats Dr Venkataswamy and the hospital's history accurately.
 
 ## Quiz

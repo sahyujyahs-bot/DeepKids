@@ -655,9 +655,9 @@ Ammu had said where they would be, before the boat had moved a metre. She looked
    **Answer:** Zero compared with what?. *Why:* A thing at rest compared with the ground may be moving compared with the Sun. A speed is always compared with something.
 
 ## Videos
-- **Relative speed and meeting problems** (to be found, 8 min) id `to find`: To see two movers closing a gap and the sum for the meeting place. *Check:* No video id has been found yet. A parent should search for a short video on relative speed and preview it.
-- **How fast animals really are** (to be found, 8 min) id `to find`: To see how animal speeds are measured with cameras and tracking collars. *Check:* No video id has been found yet. A parent should search for a short video on measuring animal speeds and preview the video for accuracy.
-- **Why is there a speed limit on a bend? Sound barrier and shock waves** (to be found, 8 min) id `to find`: To see the shock wave and sonic boom made by a thing faster than sound. *Check:* No video id has been found yet. A parent should search for a short explainer on shock waves and preview it first.
+- **Introduction to Relative motion!** (Sabins, 2 min) id `oKvscIVhelo`: Two things moving towards each other are added together to find when and where they meet. *Check:* 
+- **The Science of a Cheetah's Speed | National Geographic** (National Geographic, 3 min) id `icFMTB0Pi0g`: National Geographic shows how a cheetah's speed is measured and what it is built for. *Check:* 
+- **The sonic boom problem - Katerina Kaouri** (TED-Ed, 5 min) id `JO4_VHM69oI`: TED-Ed explains how something faster than sound pushes air into a shock wave and a sonic boom. *Check:* 
 
 ## Quiz
 1. (mcq) A cyclist rides at 15 kilometres per hour. How long does a 10 kilometre ride take?  

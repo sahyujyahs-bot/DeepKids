@@ -2922,22 +2922,18 @@
  ],
  "videos": [
   {
-   "title": "Free-body diagrams and net force",
-   "channel": "to be found",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see several forces on one still thing, added into a net force.",
-   "check": "No video id has been found yet. A parent should search for a short video on net force and free-body diagrams and preview it."
+   "title": "Force and Net Force",
+   "channel": "Likeable Science",
+   "mins": 2,
+   "youtube": "wnVL34Ck-Bw",
+   "why": "A short lesson adds several pushes and pulls on one object into a single net force."
   },
   {
-   "title": "Tensegrity structures",
-   "channel": "to be found",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see sticks that float in a net of tight wires.",
-   "check": "No video id has been found yet. A parent should search for a short video on tensegrity and preview it."
+   "title": "Tensegrity Explained",
+   "channel": "Steve Mould",
+   "mins": 11,
+   "youtube": "0onncd0_0-o",
+   "why": "Steve Mould shows how sticks can float in a net of tight cables, held by balanced pulls and pushes."
   },
   {
    "title": "The living root bridges of Meghalaya",

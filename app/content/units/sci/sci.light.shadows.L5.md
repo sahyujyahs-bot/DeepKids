@@ -607,9 +607,9 @@ Mehrunissa started to answer. Then she stopped, and went to find Kesar-bai.
    **Answer:** The lamp is not a single point, so the shadow's edge is fuzzy. The measuring may be off a little. The lamp may not be at exactly the height written down.. *Why:* A strong answer names a real source of error and does not blame the method.
 
 ## Videos
-- **Reading the Samrat Yantra at the Jantar Mantar in Jaipur** (to be found, 5 min) id `to find`: To see how large a sundial reads time to a few seconds and how the shadow moves along its marble scale. *Check:* Not yet found. Find one, watch it, and check that it gives the gnomon as about 27 metres and the scale marked to about 2 seconds, or does not give numbers.
-- **How a shadow stick shows the Sun's height and your latitude** (to be found, 6 min) id `to find`: To see a stick's noon shadow used to work out the Sun's height and a place's latitude. *Check:* Not yet found. Find one, watch it, and check that it never asks anyone to look at the Sun.
-- **Why India has one time zone and what two time zones would mean** (to be found, 6 min) id `to find`: To hear both sides of the argument about one clock time for the whole country. *Check:* Not yet found. Find one, watch it, and check that it presents both the argument for and the argument against two time zones fairly.
+- **SAMRAT YANTRA (SUNDIAL)** (Govt. Jiwaji Observatory Ujjain, M.P., 2 min) id `17JYpCQiNIU`: A government observatory shows the Samrat Yantra, a large Indian sundial that reads the time from its shadow. *Check:* 
+- **Calculating Noon Sun Angle** (Marcos Luna, 7 min) id `5wa2R4z1fss`: A noon shadow is used to work out how high the Sun is, and from that a place's latitude. *Check:* 
+- **Why India Needs More Than One Time Zone | Explained** (Pulse, 8 min) id `etJHgPNUz1M`: The case for and against one clock time for the whole of India is set out. *Check:* 
 
 ## Quiz
 1. (mcq) A 2 metre pole has a 3 metre shadow. A 6 metre tree stands beside the pole. How long is the tree's shadow?  

@@ -648,9 +648,9 @@ The lamp at the corner flickered once. Then the street's power came back, and ev
    **Answer:** Their atoms are ordered but never exactly repeat. *Why:* A quasicrystal is ordered and does not repeat, and it gives sharp X-ray spots. The official meaning of crystal was widened for them in 1992.
 
 ## Videos
-- **How X-ray crystallography works** (Search for a short explainer from a science museum or a university, 5 min) id `to find`: To see crystals making a pattern of spots and how scientists read the spots. *Check:* Not yet chosen. A parent should preview any video for accuracy against this lesson before use.
-- **Dorothy Hodgkin and the shapes of penicillin and insulin** (Search for a short biography from a science museum or a national science society, 5 min) id `to find`: To meet the scientist behind the X-ray pictures of medicines. *Check:* Not yet chosen. A parent should preview it.
-- **What is glass, and why is it not a crystal?** (Search for a short explainer from a science museum or a university, 5 min) id `to find`: To see glass-making and a comparison with crystals. *Check:* Not yet chosen. A parent should preview it.
+- **What is X-Ray Crystallography?** (Science Museum, 3 min) id `M4Wf_JT60rI`: A crystal scatters X-rays into a pattern of spots, and scientists read the pattern to find the shape. *Check:* 
+- **The exceptional life of Dorothy Crowfoot Hodgkin | BBC Ideas** (BBC Ideas, 5 min) id `VtDU2eVvb6o`: Dorothy Crowfoot Hodgkin used X-ray pictures of crystals to work out the shapes of medicines. *Check:* 
+- **Is Glass a Liquid?** (Veritasium, 7 min) id `c6wuh0NRG1s`: Glass is not a true crystal, because its atoms are jumbled, and this video explains why. *Check:* 
 
 ## Quiz
 1. (mcq) A solid has no flat faces at all. What can you say for sure?  

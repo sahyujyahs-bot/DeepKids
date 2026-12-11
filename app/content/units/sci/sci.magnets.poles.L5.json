@@ -2663,22 +2663,18 @@
  "links": [],
  "videos": [
   {
-   "title": "Iron filings and the magnetic field",
-   "channel": "to be found",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To watch filings gather into curved chains around a magnet, and to hear what the pattern shows and leaves out.",
-   "check": "Find a short demonstration that seals the filings or places them on paper. Check that it does not put filings straight on a magnet or use neodymium magnets near children."
+   "title": "EpicScience - Magnetic Fields with Iron Filings",
+   "channel": "EpicScience",
+   "mins": 5,
+   "youtube": "2oUTI2pPuzY",
+   "why": "Iron filings gather into curved lines around a magnet, showing the shape of its field."
   },
   {
-   "title": "How magnetic force acts across a gap",
-   "channel": "to be found",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see magnets act through paper and water, and to hear the idea of a field explained simply.",
-   "check": "Find an explainer that treats the field as an idea scientists still discuss, and not as a settled thing. Preview for safety."
+   "title": "Magnetic Fields – Observing Magnetic Force",
+   "channel": "Next Generation Science",
+   "mins": 3,
+   "youtube": "bXrV1w6W5_k",
+   "why": "Magnets act on each other across a gap, with paper or water between them."
   },
   {
    "title": "The Shanghai magnetic train",

@@ -637,9 +637,9 @@ Outside, the new coconut palms planted after the cyclone were already taller tha
    **Answer:** It can join pieces into pictures of what may happen next, and it can keep the pattern while forgetting details that do not matter.. *Why:* A strong answer gives one clear benefit with an example.
 
 ## Videos
-- **The Henry Molaison story and what it taught about memory** (, 9 min) id `to find`: To see how one man's operation helped scientists learn the kinds of memory. *Check:* Find a short documentary or talk on Henry Molaison. Preview it first.
-- **How Vedic chanting keeps a text exact** (, 7 min) id `to find`: To hear Vedic recitation and see the pada, krama and jata patterns. *Check:* Find a short, respectful film on Vedic chanting. Preview it first.
-- **How memory is rebuilt** (, 8 min) id `to find`: To see the studies of Elizabeth Loftus and others explained simply. *Check:* Find a short explainer on false memories. Preview it first.
+- **What happens when you remove the hippocampus? - Sam Kean** (TED-Ed, 5 min) id `KkaXNvzE4pk`: One man's brain surgery showed scientists that the hippocampus is needed to make new memories. *Check:* 
+- **Suresha Paddhati 3/11 | Krama Jata Ghana Vedic Recitation methods explained | Gayatri Mantra** (The Ghanapati, 8 min) id `bd8d_tmQoW0`: Vedic chanting patterns (pada, krama and jata) are shown, the way a text is kept exact. *Check:* 
+- **False Memories and the Misinformation Effect** (Bite-Sized Psychology, 2 min) id `epXmFjTqWeU`: Questions can change what people remember, as shown in Elizabeth Loftus's studies. *Check:* 
 
 ## Quiz
 1. (mcq) Rani knew a name all along but could not say it until an hour later. Which step failed?  

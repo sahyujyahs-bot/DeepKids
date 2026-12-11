@@ -640,8 +640,8 @@ Daphi looked. The roots ran into the trunks. The trunks ran down into the banks,
    **Answer:** False. *Why:* False. The resultant is zero in both, but in the second there are huge forces and strain inside. A zero tells us the motion will not change, and nothing more.
 
 ## Videos
-- **Free-body diagrams and net force** (to be found, 8 min) id `to find`: To see several forces on one still thing, added into a net force. *Check:* No video id has been found yet. A parent should search for a short video on net force and free-body diagrams and preview it.
-- **Tensegrity structures** (to be found, 6 min) id `to find`: To see sticks that float in a net of tight wires. *Check:* No video id has been found yet. A parent should search for a short video on tensegrity and preview it.
+- **Force and Net Force** (Likeable Science, 2 min) id `wnVL34Ck-Bw`: A short lesson adds several pushes and pulls on one object into a single net force. *Check:* 
+- **Tensegrity Explained** (Steve Mould, 11 min) id `0onncd0_0-o`: Steve Mould shows how sticks can float in a net of tight cables, held by balanced pulls and pushes. *Check:* 
 - **The living root bridges of Meghalaya** (to be found, 8 min) id `to find`: To see living bridges held by balanced tension and compression. *Check:* No video id has been found yet. A parent should search for a short film on the root bridges of Meghalaya and preview it first.
 
 ## Quiz

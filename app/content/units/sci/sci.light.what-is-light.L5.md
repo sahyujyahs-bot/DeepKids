@@ -609,9 +609,9 @@ Titir went back down to the landing. The paste had begun to dry on her finger. S
    **Answer:** Answers vary. One view is that it is a strength, because it shows where the questions are and stops us from claiming more than we know. Another is that it is a weakness only if science stops trying to find out.. *Why:* A strong answer takes a side and gives a reason.
 
 ## Videos
-- **Young's two-slit test, and the same test with one photon at a time** (to be found, 6 min) id `to find`: To see bands build up from single dots, as in the one-photon test. *Check:* Not yet found. Find one, watch it, and check that it says that a detector, not a person, is the observer, and that it does not claim that a mind changes the light.
-- **J. C. Bose and the first short radio waves in Kolkata** (to be found, 6 min) id `to find`: To hear how Bose made waves 5 millimetres long and used them to test reflection and bending. *Check:* Not yet found. Find one, watch it, and check that it gives the 1890s and the Kolkata setting, and treats the questions of credit fairly.
-- **The photoelectric effect, explained for young learners** (to be found, 6 min) id `to find`: To see why dim violet light frees electrons from a metal when bright red light does not. *Check:* Not yet found. Find one, watch it, and check that it gives the result that depends on colour and not on brightness, without saying what a photon is as a settled fact.
+- **Single Photon Interference** (Veritasium, 6 min) id `GzbKb59my3U`: Single particles of light build up the bands of a double-slit pattern, one dot at a time. *Check:* 
+- **Sir Jagadish Chandra Bose: A pioneer in wireless communication** (DD India, 3 min) id `Y0QQKjokKIU`: Doordarshan explains how J. C. Bose made and tested short radio waves in India. *Check:* 
+- **Photoelectric Effect Explained in Simple Words for Beginners** (Science ABC, 4 min) id `H-FyOpURPXI`: Bright red light does not free electrons from a metal, but dim violet light does, and this explains why. *Check:* 
 
 ## Quiz
 1. (mcq) Marbles and ripples both go through a doorway. What is different just beyond the doorway?  

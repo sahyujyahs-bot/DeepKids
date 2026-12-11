@@ -2807,22 +2807,18 @@
  "links": [],
  "videos": [
   {
-   "title": "How a neuron sends a signal",
-   "channel": "",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a spike run down an axon and a chemical cross a synapse.",
-   "check": "Find a short animation of a neuron firing. Preview it first."
+   "title": "Action Potential",
+   "channel": "Amoeba Sisters",
+   "mins": 11,
+   "youtube": "-uty1gne6zs",
+   "why": "A nerve signal travels down a neuron as a spike of electric charge, and the animation shows how."
   },
   {
-   "title": "Project Prakash: children who gained sight late",
-   "channel": "",
-   "mins": 10,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how children in Delhi learned to see after operations.",
-   "check": "Find a short documentary on Pawan Sinha and Project Prakash. Preview it first."
+   "title": "Prof. Pawan Sinha and Project Prakash",
+   "channel": "WBUR",
+   "mins": 3,
+   "youtube": "H_M8yK7m5Ts",
+   "why": "Prof. Pawan Sinha explains Project Prakash, where children in India gained sight after operations."
   },
   {
    "title": "How the brain changes with learning",

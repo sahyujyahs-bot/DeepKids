@@ -644,9 +644,9 @@ Harini tied the cloth over the last jar. She was quiet, which was unusual. Last 
    **Answer:** Keep spiced and plain chapati pieces the same way, sealed and never opened, and compare. *Why:* A fair test changes only the spices and keeps everything else the same. Never open or taste a bag that holds mould, and ask a grown-up to help with such a test.
 
 ## Videos
-- **Why does food go off, and how do we keep it?** (Search for a short explainer from a science museum or a university, 5 min) id `to find`: To see microbes at work on food and the old ways of keeping it. *Check:* Not yet chosen. A parent should preview any video for accuracy against this lesson before use.
-- **The Maillard reaction and caramelisation** (Search for a short explainer from a food science lab or a university, 5 min) id `to find`: To see the two kinds of browning side by side. *Check:* Not yet chosen. A parent should preview it.
-- **How taste and smell work together** (Search for a short explainer from a science museum or a university, 5 min) id `to find`: To see how the nose and the tongue share flavour. *Check:* Not yet chosen. A parent should preview it.
+- **Why Do We Eat Spoiled Food?** (MinuteEarth, 3 min) id `9yswzITbAbA`: Microbes make food go off, and this video explains why people sometimes eat food that has changed. *Check:* 
+- **Science of browning reactions** (Harvard Online, 7 min) id `oWCrmVMjeds`: The two kinds of browning, the Maillard reaction and caramelisation, are compared side by side. *Check:* 
+- **Taste \u0026 Smell: Crash Course Anatomy \u0026 Physiology #16** (CrashCourse, 10 min) id `mFm3yA1nslE`: The nose and tongue work together to give flavour, and this video shows how. *Check:* 
 
 ## Quiz
 1. (mcq) Potatoes boiled in water stay pale, but fried ones turn golden. Why?  

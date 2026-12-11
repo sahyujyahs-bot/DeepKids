@@ -640,9 +640,9 @@ Kathir took the cube.
    **Answer:** Liquid particles slip free, gas particles carry speed across layers. *Why:* In a liquid, heat frees particles from their neighbours. In a gas, faster particles carry more speed between layers.
 
 ## Videos
-- **Surface tension and why drops are round** (Search for a short explainer from a science museum or a university, 5 min) id `to find`: To see drops, bubbles and a water strider at work. *Check:* Not yet chosen. A parent should preview any video for accuracy against this lesson before use.
-- **Soap bubbles and the angles of films** (Search for a short explainer from a science museum or a university, 5 min) id `to find`: To see films meeting in threes in froth and in frames dipped in soap. *Check:* Not yet chosen. A parent should preview it.
-- **Viscosity: why honey is slow and water is fast** (Search for a short explainer from a science museum or a university, 5 min) id `to find`: To see layers of liquid sliding and a comparison of flows. *Check:* Not yet chosen. A parent should preview it.
+- **What is Surface Tension? | Richard Hammond's Invisible Worlds | Earth Science** (BBC Earth Science, 3 min) id `5NCOnr3VSAY`: Surface tension pulls a drop into a round shape, and this BBC film shows it at work. *Check:* 
+- **Plateau's Law of Soap Films Explained** (Explified Labs, 2 min) id `9z39D_xl_Wg`: Soap films meet in threes at angles of about 120 degrees, as the Plateau law describes. *Check:* 
+- **VISCOSITY RACES  investigating the flow of liquids experiment** (Kids Fun Science (Kids Fun Science), 3 min) id `ubGxkWWWiIg`: Liquids are raced down a slope to show that thicker liquids, like honey, flow more slowly. *Check:* 
 
 ## Quiz
 1. (mcq) Why is a particle at a liquid's surface held less well than one inside?  

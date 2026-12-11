@@ -2662,31 +2662,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Ohm's law: voltage, current and resistance",
-   "channel": "to be found",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see Ohm's law explained with a water model and a simple circuit, and to see where the model works.",
-   "check": "Find a short explainer that agrees with the lesson's wording and does not use mains electricity. Check that the model is not presented as the truth."
+   "title": "Voltage vs Current Made Easy | Simple Water Analogy",
+   "channel": "Bolt \\u0026 Volt",
+   "mins": 5,
+   "youtube": "xKBKXzJtE9E",
+   "why": "Voltage, current and resistance are compared with water flowing through pipes."
   },
   {
-   "title": "Series and parallel circuits with bulbs",
-   "channel": "to be found",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To watch bulbs in a row and in branches, and to see what happens when one bulb is unscrewed.",
-   "check": "Find a clear demonstration with cells and torch bulbs only. Check it does not use mains power."
+   "title": "Series and Parallel Circuits | Electricity | Physics | FuseSchool",
+   "channel": "FuseSchool - Global Education",
+   "mins": 4,
+   "youtube": "8Z0jhQeYDUE",
+   "why": "Bulbs in a row and bulbs in branches are compared, and the brightness of each bulb is explained."
   },
   {
-   "title": "What is a superconductor?",
-   "channel": "to be found",
-   "mins": 10,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a superconductor lose all its resistance when cold, and to hear what scientists still do not know.",
-   "check": "Find an explainer that says clearly that room-temperature superconductors have not been confirmed. Check every claim and date against the lesson."
+   "title": "Superconductivity Explained in Simple Words",
+   "channel": "Science ABC",
+   "mins": 4,
+   "youtube": "681nX33wfLI",
+   "why": "A superconductor loses all its electrical resistance when cold, and the video says what is still not known."
   }
  ],
  "buy": [

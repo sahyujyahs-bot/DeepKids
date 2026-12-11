@@ -642,9 +642,9 @@ Thenmozhi opened her mouth and shut it again. Nothing ran out of a cut wire. The
    **Answer:** No. A used cell has as many electrons as a fresh one. It has less energy to give them. The chemicals have changed, so the cell cannot keep up the difference of voltage.. *Why:* A strong answer says the cell holds energy, not a tank of charge.
 
 ## Videos
-- **Ohm's law: voltage, current and resistance** (to be found, 8 min) id `to find`: To see Ohm's law explained with a water model and a simple circuit, and to see where the model works. *Check:* Find a short explainer that agrees with the lesson's wording and does not use mains electricity. Check that the model is not presented as the truth.
-- **Series and parallel circuits with bulbs** (to be found, 8 min) id `to find`: To watch bulbs in a row and in branches, and to see what happens when one bulb is unscrewed. *Check:* Find a clear demonstration with cells and torch bulbs only. Check it does not use mains power.
-- **What is a superconductor?** (to be found, 10 min) id `to find`: To see a superconductor lose all its resistance when cold, and to hear what scientists still do not know. *Check:* Find an explainer that says clearly that room-temperature superconductors have not been confirmed. Check every claim and date against the lesson.
+- **Voltage vs Current Made Easy | Simple Water Analogy** (Bolt \u0026 Volt, 5 min) id `xKBKXzJtE9E`: Voltage, current and resistance are compared with water flowing through pipes. *Check:* 
+- **Series and Parallel Circuits | Electricity | Physics | FuseSchool** (FuseSchool - Global Education, 4 min) id `8Z0jhQeYDUE`: Bulbs in a row and bulbs in branches are compared, and the brightness of each bulb is explained. *Check:* 
+- **Superconductivity Explained in Simple Words** (Science ABC, 4 min) id `681nX33wfLI`: A superconductor loses all its electrical resistance when cold, and the video says what is still not known. *Check:* 
 
 ## Quiz
 1. (mcq) Which of these tells you how much charge passes a spot in a wire each second?  

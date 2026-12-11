@@ -2811,31 +2811,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Why does food go off, and how do we keep it?",
-   "channel": "Search for a short explainer from a science museum or a university",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see microbes at work on food and the old ways of keeping it.",
-   "check": "Not yet chosen. A parent should preview any video for accuracy against this lesson before use."
+   "title": "Why Do We Eat Spoiled Food?",
+   "channel": "MinuteEarth",
+   "mins": 3,
+   "youtube": "9yswzITbAbA",
+   "why": "Microbes make food go off, and this video explains why people sometimes eat food that has changed."
   },
   {
-   "title": "The Maillard reaction and caramelisation",
-   "channel": "Search for a short explainer from a food science lab or a university",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the two kinds of browning side by side.",
-   "check": "Not yet chosen. A parent should preview it."
+   "title": "Science of browning reactions",
+   "channel": "Harvard Online",
+   "mins": 7,
+   "youtube": "oWCrmVMjeds",
+   "why": "The two kinds of browning, the Maillard reaction and caramelisation, are compared side by side."
   },
   {
-   "title": "How taste and smell work together",
-   "channel": "Search for a short explainer from a science museum or a university",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how the nose and the tongue share flavour.",
-   "check": "Not yet chosen. A parent should preview it."
+   "title": "Taste \\u0026 Smell: Crash Course Anatomy \\u0026 Physiology #16",
+   "channel": "CrashCourse",
+   "mins": 10,
+   "youtube": "mFm3yA1nslE",
+   "why": "The nose and tongue work together to give flavour, and this video shows how."
   }
  ],
  "buy": [

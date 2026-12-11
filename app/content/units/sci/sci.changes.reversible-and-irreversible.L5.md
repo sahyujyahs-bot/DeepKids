@@ -659,9 +659,9 @@ Aadhavan watched the wheel turn. The red specks went round and round in the grey
    **Answer:** It may only mean that nobody has found a way back yet. *Why:* Growing up looked one-way until a way back was found in cells. Many one-way changes may be one-way because we have not yet found how.
 
 ## Videos
-- **Chemical changes and physical changes** (Search for a short explainer from a science museum or a university, 5 min) id `to find`: To see examples of changes that make new materials and changes that do not. *Check:* Not yet chosen. A parent should preview any video for accuracy against this lesson before use.
-- **How iron is made from ore in a blast furnace** (Search for a short explainer from a steelmaker or a science museum, 5 min) id `to find`: To see how rust-like ore is turned back into iron. *Check:* Not yet chosen. A parent should preview it.
-- **Why does time run only one way?** (Search for a short talk from a science museum or a university, 5 min) id `to find`: To meet the puzzle of why scattered things do not un-scatter. *Check:* Not yet chosen. A parent should preview it.
+- **Physical and Chemical Changes: Chemistry for Kids - FreeSchool** (Free School, 5 min) id `x49BtB5dOwg`: Changes that make a new material, like rust, are compared with changes that only alter shape, like melting. *Check:* 
+- **How iron is made animation | Karthi Explains** (Karthi Explains, 3 min) id `k6vut9m-5xU`: Iron ore is turned into iron in a blast furnace, where the ore gives up its oxygen. *Check:* 
+- **Brian Cox explains why time travels in one direction - BBC** (BBC, 5 min) id `uQSoaiubuA0`: Brian Cox explains why scattered things do not un-scatter, the idea behind time's one direction. *Check:* 
 
 ## Quiz
 1. (mcq) A friend says: 'A change that makes a new material can never be undone.' Is she right?  

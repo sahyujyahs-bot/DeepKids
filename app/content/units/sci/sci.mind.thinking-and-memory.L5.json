@@ -2677,31 +2677,25 @@
  "links": [],
  "videos": [
   {
-   "title": "The Henry Molaison story and what it taught about memory",
-   "channel": "",
-   "mins": 9,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how one man's operation helped scientists learn the kinds of memory.",
-   "check": "Find a short documentary or talk on Henry Molaison. Preview it first."
+   "title": "What happens when you remove the hippocampus? - Sam Kean",
+   "channel": "TED-Ed",
+   "mins": 5,
+   "youtube": "KkaXNvzE4pk",
+   "why": "One man's brain surgery showed scientists that the hippocampus is needed to make new memories."
   },
   {
-   "title": "How Vedic chanting keeps a text exact",
-   "channel": "",
-   "mins": 7,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To hear Vedic recitation and see the pada, krama and jata patterns.",
-   "check": "Find a short, respectful film on Vedic chanting. Preview it first."
-  },
-  {
-   "title": "How memory is rebuilt",
-   "channel": "",
+   "title": "Suresha Paddhati 3/11 | Krama Jata Ghana Vedic Recitation methods explained | Gayatri Mantra",
+   "channel": "The Ghanapati",
    "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the studies of Elizabeth Loftus and others explained simply.",
-   "check": "Find a short explainer on false memories. Preview it first."
+   "youtube": "bd8d_tmQoW0",
+   "why": "Vedic chanting patterns (pada, krama and jata) are shown, the way a text is kept exact."
+  },
+  {
+   "title": "False Memories and the Misinformation Effect",
+   "channel": "Bite-Sized Psychology",
+   "mins": 2,
+   "youtube": "epXmFjTqWeU",
+   "why": "Questions can change what people remember, as shown in Elizabeth Loftus's studies."
   }
  ],
  "buy": [

@@ -2588,31 +2588,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Young's two-slit test, and the same test with one photon at a time",
-   "channel": "to be found",
-   "status": "find-id",
+   "title": "Single Photon Interference",
+   "channel": "Veritasium",
    "mins": 6,
-   "youtube": "",
-   "why": "To see bands build up from single dots, as in the one-photon test.",
-   "check": "Not yet found. Find one, watch it, and check that it says that a detector, not a person, is the observer, and that it does not claim that a mind changes the light."
+   "youtube": "GzbKb59my3U",
+   "why": "Single particles of light build up the bands of a double-slit pattern, one dot at a time."
   },
   {
-   "title": "J. C. Bose and the first short radio waves in Kolkata",
-   "channel": "to be found",
-   "status": "find-id",
-   "mins": 6,
-   "youtube": "",
-   "why": "To hear how Bose made waves 5 millimetres long and used them to test reflection and bending.",
-   "check": "Not yet found. Find one, watch it, and check that it gives the 1890s and the Kolkata setting, and treats the questions of credit fairly."
+   "title": "Sir Jagadish Chandra Bose: A pioneer in wireless communication",
+   "channel": "DD India",
+   "mins": 3,
+   "youtube": "Y0QQKjokKIU",
+   "why": "Doordarshan explains how J. C. Bose made and tested short radio waves in India."
   },
   {
-   "title": "The photoelectric effect, explained for young learners",
-   "channel": "to be found",
-   "status": "find-id",
-   "mins": 6,
-   "youtube": "",
-   "why": "To see why dim violet light frees electrons from a metal when bright red light does not.",
-   "check": "Not yet found. Find one, watch it, and check that it gives the result that depends on colour and not on brightness, without saying what a photon is as a settled fact."
+   "title": "Photoelectric Effect Explained in Simple Words for Beginners",
+   "channel": "Science ABC",
+   "mins": 4,
+   "youtube": "H-FyOpURPXI",
+   "why": "Bright red light does not free electrons from a metal, but dim violet light does, and this explains why."
   }
  ],
  "buy": [

@@ -2608,31 +2608,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Surface tension and why drops are round",
-   "channel": "Search for a short explainer from a science museum or a university",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see drops, bubbles and a water strider at work.",
-   "check": "Not yet chosen. A parent should preview any video for accuracy against this lesson before use."
+   "title": "What is Surface Tension? | Richard Hammond's Invisible Worlds | Earth Science",
+   "channel": "BBC Earth Science",
+   "mins": 3,
+   "youtube": "5NCOnr3VSAY",
+   "why": "Surface tension pulls a drop into a round shape, and this BBC film shows it at work."
   },
   {
-   "title": "Soap bubbles and the angles of films",
-   "channel": "Search for a short explainer from a science museum or a university",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see films meeting in threes in froth and in frames dipped in soap.",
-   "check": "Not yet chosen. A parent should preview it."
+   "title": "Plateau's Law of Soap Films Explained",
+   "channel": "Explified Labs",
+   "mins": 2,
+   "youtube": "9z39D_xl_Wg",
+   "why": "Soap films meet in threes at angles of about 120 degrees, as the Plateau law describes."
   },
   {
-   "title": "Viscosity: why honey is slow and water is fast",
-   "channel": "Search for a short explainer from a science museum or a university",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see layers of liquid sliding and a comparison of flows.",
-   "check": "Not yet chosen. A parent should preview it."
+   "title": "VISCOSITY RACES  investigating the flow of liquids experiment",
+   "channel": "Kids Fun Science (Kids Fun Science)",
+   "mins": 3,
+   "youtube": "ubGxkWWWiIg",
+   "why": "Liquids are raced down a slope to show that thicker liquids, like honey, flow more slowly."
   }
  ],
  "buy": [

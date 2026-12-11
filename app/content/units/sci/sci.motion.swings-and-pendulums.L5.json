@@ -2888,31 +2888,25 @@
  ],
  "videos": [
   {
-   "title": "Pendulum period and length",
-   "channel": "to be found",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a pendulum being timed at different lengths and the square root rule.",
-   "check": "No video id has been found yet. A parent should search for a short video on pendulum period and length and preview it."
+   "title": "Simple Pendulum",
+   "channel": "Manocha Academy",
+   "mins": 4,
+   "youtube": "fnvGVsxPuLs",
+   "why": "A pendulum's time for one swing is worked out from its length, and the square-root rule is shown."
   },
   {
-   "title": "How a pendulum clock works",
-   "channel": "to be found",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the escapement and anchor of a pendulum clock in action.",
-   "check": "No video id has been found yet. A parent should search for a short video on the escapement of a pendulum clock and preview it."
+   "title": "How clocks work (in 5 easy steps) with Oliver Cooke I Curator's Corner S3 Ep3 #CuratorsCorner",
+   "channel": "The British Museum",
+   "mins": 7,
+   "youtube": "biDxyjwC88I",
+   "why": "The British Museum shows how a clock's anchor and escapement keep a pendulum swinging."
   },
   {
-   "title": "The Foucault pendulum and the turning Earth",
-   "channel": "to be found",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a Foucault pendulum knocking down pegs as the Earth turns.",
-   "check": "No video id has been found yet. A parent should search for a short video on the Foucault pendulum and preview it for accuracy."
+   "title": "How We Proved Earth Rotates Using a Giant Swinging Ball",
+   "channel": "SciShow",
+   "mins": 5,
+   "youtube": "65nosFGJ1lo",
+   "why": "SciShow explains how a giant swinging pendulum shows that the Earth turns."
   }
  ],
  "links": [],

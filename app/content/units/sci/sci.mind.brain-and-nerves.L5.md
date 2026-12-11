@@ -637,8 +637,8 @@ Meenakshi looked at the path across the field, and at the two of them at the tab
    **Answer:** A side view with the cerebrum on top, the cerebellum at the back below it and the brain stem below, each labelled with one job.. *Why:* The three parts work together, and each has a main job.
 
 ## Videos
-- **How a neuron sends a signal** (, 8 min) id `to find`: To see a spike run down an axon and a chemical cross a synapse. *Check:* Find a short animation of a neuron firing. Preview it first.
-- **Project Prakash: children who gained sight late** (, 10 min) id `to find`: To see how children in Delhi learned to see after operations. *Check:* Find a short documentary on Pawan Sinha and Project Prakash. Preview it first.
+- **Action Potential** (Amoeba Sisters, 11 min) id `-uty1gne6zs`: A nerve signal travels down a neuron as a spike of electric charge, and the animation shows how. *Check:* 
+- **Prof. Pawan Sinha and Project Prakash** (WBUR, 3 min) id `H_M8yK7m5Ts`: Prof. Pawan Sinha explains Project Prakash, where children in India gained sight after operations. *Check:* 
 - **How the brain changes with learning** (, 8 min) id `to find`: To see plasticity and the juggling and taxi driver findings explained. *Check:* Find a short explainer on brain plasticity. Preview it first.
 
 ## Quiz

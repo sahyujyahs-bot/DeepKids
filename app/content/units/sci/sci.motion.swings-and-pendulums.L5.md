@@ -647,9 +647,9 @@ The ball swung out, paused and came back. A seventh peg trembled and fell.
    **Answer:** 15. *Why:* 60 ÷ 4 = 15 full swings in a minute.
 
 ## Videos
-- **Pendulum period and length** (to be found, 8 min) id `to find`: To see a pendulum being timed at different lengths and the square root rule. *Check:* No video id has been found yet. A parent should search for a short video on pendulum period and length and preview it.
-- **How a pendulum clock works** (to be found, 6 min) id `to find`: To see the escapement and anchor of a pendulum clock in action. *Check:* No video id has been found yet. A parent should search for a short video on the escapement of a pendulum clock and preview it.
-- **The Foucault pendulum and the turning Earth** (to be found, 8 min) id `to find`: To see a Foucault pendulum knocking down pegs as the Earth turns. *Check:* No video id has been found yet. A parent should search for a short video on the Foucault pendulum and preview it for accuracy.
+- **Simple Pendulum** (Manocha Academy, 4 min) id `fnvGVsxPuLs`: A pendulum's time for one swing is worked out from its length, and the square-root rule is shown. *Check:* 
+- **How clocks work (in 5 easy steps) with Oliver Cooke I Curator's Corner S3 Ep3 #CuratorsCorner** (The British Museum, 7 min) id `biDxyjwC88I`: The British Museum shows how a clock's anchor and escapement keep a pendulum swinging. *Check:* 
+- **How We Proved Earth Rotates Using a Giant Swinging Ball** (SciShow, 5 min) id `65nosFGJ1lo`: SciShow explains how a giant swinging pendulum shows that the Earth turns. *Check:* 
 
 ## Quiz
 1. (mcq) A pendulum makes 4 full swings in 8 seconds. What are its period and frequency?  

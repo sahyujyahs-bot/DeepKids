@@ -2729,31 +2729,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Ørsted's experiment and the field round a wire",
-   "channel": "to be found",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a compass needle turn near a wire carrying current, and to see the field circle the wire.",
-   "check": "Find a short demonstration with a cell, a wire and a compass. Check that a bulb or resistance is in the loop, and that it does not use mains power."
+   "title": "What Oersted Discovered with his Compass",
+   "channel": "National MagLab",
+   "mins": 3,
+   "youtube": "RwilgsQ9xaM",
+   "why": "A compass needle turns near a wire carrying current, which shows a magnetic field round the wire."
   },
   {
-   "title": "How a simple electric motor works",
-   "channel": "to be found",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a loop of wire turn in a magnetic field, and to see the commutator swap the current.",
-   "check": "Find a clear explanation that shows the forces on the two sides of the loop. Do not choose a video that asks children to short a cell across a magnet."
+   "title": "How does an Electric Motor work? (DC Motor)",
+   "channel": "The Engineering Mindset",
+   "mins": 4,
+   "youtube": "1AaUK6pT_cE",
+   "why": "A coil of wire turns in a magnetic field, and the commutator swaps the current to keep it going."
   },
   {
-   "title": "The Lorentz force and a magnet bending a beam",
-   "channel": "to be found",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a magnet bend a beam of charged particles into a curve.",
-   "check": "Find an explainer that agrees with the lesson's account of the sideways push. Check the claims and dates against the lesson."
+   "title": "The Lorentz Force",
+   "channel": "National MagLab",
+   "mins": 2,
+   "youtube": "nRDVm5rn_2A",
+   "why": "A magnetic field bends a beam of charged particles into a curve."
   }
  ],
  "buy": [
