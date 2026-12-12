@@ -209,7 +209,7 @@
   function installGuest(){Object.assign(caps,{db:null,user:null,sample:null,assets:null,request:null,chats:null,downloads});
     window.claude=Object.freeze({use:async name=>caps[name]||null});
     try{if(sessionStorage.getItem("dk-gs")){sessionStorage.removeItem("dk-gs");window.gtag&&gtag("event","guest_start")}}catch(e){}
-    window.DK_PLATFORM={name:"web",guest:true,edits:{list:async()=>[],canEdit:async()=>false},signOut:async()=>{try{localStorage.removeItem("dk-guest")}catch(e){}location.reload()},user:()=>null,plus:()=>({on:false}),guestLeft}}
+    window.DK_PLATFORM={name:"web",guest:true,edits:{list:async()=>[],canEdit:async()=>false},signOut:async()=>{try{localStorage.removeItem("dk-guest")}catch(e){}location.reload()},plans:()=>fetch(C.supabaseUrl+"/functions/v1/plus",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+(C.supabaseAnonKey||""),apikey:C.supabaseAnonKey||""},body:JSON.stringify({action:"plans"})}).then(r=>r.json()),signIn:async()=>{try{await sb.auth.signInWithOAuth({provider:"google",options:{redirectTo:location.origin+location.pathname}})}catch(e){location.reload()}},user:()=>null,plus:()=>({on:false}),guestLeft}}
 
   /* ---------- DeepKids Plus: status and Razorpay checkout ---------- */
   async function plusStatus(){try{const j=await Promise.race([fn("plus",{action:"status"}),new Promise((_,rej)=>setTimeout(()=>rej(err("timeout")),6000))]);plus={until:j.valid_until||null,trial:j.trial_ends||null,credits:j.credits||0,prices:j.prices||[],packs:j.packs||[],payments:!!j.payments,subscription:j.subscription||null,history:j.history||[],loaded:true}}catch(e){console.warn("plus status",e)}}

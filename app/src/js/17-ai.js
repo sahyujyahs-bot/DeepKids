@@ -15,6 +15,26 @@ const dayOf = (t) => fmt(iso(new Date(t)));
 const planName = (months) => (months === 1 ? "Monthly" : months === 12 ? "Yearly" : months + " months");
 // what a subscription costs, in a few words: "₹299 a month"
 const priceSay = (sub) => (sub.inr ? `${rupees(sub.inr * 100)} ${sub.months === 12 ? "a year" : "a month"}` : "");
+// one plan and its price, as a line: "Yearly · ₹1,999 (₹167 a month)"
+const planLine = (p) =>
+  `<span class="sm"><b>${planName(p.months)}</b> · ${rupees(p.inr * 100)}${p.months > 1 ? ` <span class="xs muted">(${rupees(Math.round((p.inr * 100) / p.months))} a month)</span>` : ""}</span>`;
+// someone trying the app has no account: the plans and prices come from the server's public list, once, and the page is drawn again
+function guestPlans() {
+  if (ui.plans === undefined && window.DK_PLATFORM?.plans) {
+    ui.plans = null;
+    window.DK_PLATFORM.plans().then(
+      (j) => {
+        ui.plans = j && Array.isArray(j.prices) ? j : false;
+        if (ui.sheet?.mode === "profile") renderSheet();
+      },
+      () => (ui.plans = false),
+    );
+  }
+  const J = ui.plans;
+  return J?.prices?.length
+    ? `<div class="col" style="gap:8px">${J.prices.map((p) => `<div class="row" style="justify-content:space-between">${planLine(p)}</div>`).join("")}</div><p class="xs muted">${J.trial_days ? `The first ${J.trial_days} days are free. ` : ""}Nothing is charged until the free week ends.</p>`
+    : "";
+}
 // the family's plan in a line: the free week, a subscription that renews, one that ends, or none
 function planSay(P) {
   const sub = P.subscription,
@@ -37,7 +57,7 @@ function billingCard() {
   const P = window.DK_PLATFORM?.plus?.();
   // someone trying it out has no plan yet: say what comes next, and where the plans and prices appear
   if (window.DK_PLATFORM?.guest)
-    return `<section class="card col"><b class="h5">Membership</b><p class="sm muted">Signing in starts a free week. After it you choose a monthly or yearly plan that renews by itself, and you can cancel any time. The plans and prices show here once you are signed in.</p><button class="btn sm self-start" data-act="logout">Sign in with Google</button></section>`;
+    return `<section class="card col"><b class="h5">Membership</b><p class="sm muted">Signing in starts a free week. After it you choose a monthly or yearly plan that renews by itself, and you can cancel any time.</p>${guestPlans()}<button class="btn sm self-start" data-act="signin">Sign in with Google</button></section>`;
   if (!P?.loaded) return "";
   return `<section class="card"><div class="sech"><span><span class="eyebrow">Plan and subscription</span><br><b class="h5">${esc(planSay(P))}</b></span><button class="btn soft sm" data-act="billing">Open</button></div></section>`;
 }
@@ -50,7 +70,7 @@ function billingView() {
     ending = live && sub.cancel_at_period_end,
     busy = ui.bill?.busy,
     planRow = (p, act, label) =>
-      `<div class="row" style="justify-content:space-between"><span class="sm"><b>${planName(p.months)}</b> · ${rupees(p.inr * 100)}${p.months > 1 ? ` <span class="xs muted">(${rupees(Math.round((p.inr * 100) / p.months))} a month)</span>` : ""}</span><button class="btn sm" data-act="${act}" data-m="${p.months}" ${busy ? "disabled" : ""}>${label}</button></div>`,
+      `<div class="row" style="justify-content:space-between">${planLine(p)}<button class="btn sm" data-act="${act}" data-m="${p.months}" ${busy ? "disabled" : ""}>${label}</button></div>`,
     plans = P.prices.map((p) => planRow(p, "subscribe", ending ? "Resume" : "Subscribe")).join(""),
     longer = live && !ending ? P.prices.filter((p) => p.months > sub.months) : [],
     switches = longer.map((p) => planRow(p, "switchplan", `Switch to ${planName(p.months).toLowerCase()}`)).join(""),

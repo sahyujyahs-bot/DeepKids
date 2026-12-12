@@ -36,7 +36,7 @@ function accountCard() {
   const d = ui.saved;
   if (window.DK_PLATFORM?.guest)
     return `<section class="card col"><b class="h5">Sign in to keep your plan safe</b>
-   <p class="sm muted">Your plan is only on this device. If it is lost or cleared, the plan goes with it. Signing in keeps it and brings it to any device. Your try-out has ${window.DK_PLATFORM.guestLeft?.() ?? 3} day${window.DK_PLATFORM.guestLeft?.() === 1 ? "" : "s"} left; signing in starts your free week.</p><button class="btn sm self-start" data-act="logout">Sign in with Google</button></section>`;
+   <p class="sm muted">Your plan is only on this device. If it is lost or cleared, the plan goes with it. Signing in keeps it and brings it to any device. Your try-out has ${window.DK_PLATFORM.guestLeft?.() ?? 3} day${window.DK_PLATFORM.guestLeft?.() === 1 ? "" : "s"} left; signing in starts your free week.</p><button class="btn sm self-start" data-act="signin">Sign in with Google</button></section>`;
   return `<section class="card col"><span class="eyebrow">Logged in</span><b class="h5">${esc(ph)}</b><button class="btn soft sm self-start" data-act="logout">Log out</button>
    <button class="btn line sm self-start" data-act="checksaved">${ui.savedBusy ? "Reading…" : "Check what's saved"}</button>
    ${
@@ -515,6 +515,9 @@ Object.assign(ACT, {
   },
   logout(b, e, a, k) {
     logOutNow();
+  },
+  signin() {
+    signInHere();
   },
   checksaved(b, e, a, k) {
     if (!store) {

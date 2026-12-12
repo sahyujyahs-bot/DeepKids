@@ -25,6 +25,30 @@ function playItem(it, toExperiment) {
 }
 // logging out: on the website it signs out of Google; in the app it forgets the log-in on this device. The family's
 // plan stays with its account
+// a family trying the app signs in right where they are: Google opens at once, and they come back to the same screen
+function signInHere() {
+  try {
+    localStorage.setItem(
+      "dk-return",
+      JSON.stringify({ tab, sheet: ui.sheet ? { mode: ui.sheet.mode, p: ui.sheet.p } : null }),
+    );
+  } catch (e) {}
+  sfx("tap");
+  if (window.DK_PLATFORM?.signIn) window.DK_PLATFORM.signIn();
+  else window.DK_PLATFORM?.signOut?.(); // no direct sign-in here: the welcome screen has it
+}
+// back from Google, signed in: the screen they were on is shown again
+function signInReturn() {
+  let r = null;
+  try {
+    r = JSON.parse(localStorage.getItem("dk-return") || "null");
+    localStorage.removeItem("dk-return");
+  } catch (e) {}
+  if (!r || window.DK_PLATFORM?.guest || !S.setup) return;
+  if (r.tab) tab = r.tab;
+  if (r.sheet?.mode) openSheet(r.sheet);
+  else render();
+}
 function logOutNow() {
   sheet.close();
   if (window.DK_PLATFORM?.signOut) {

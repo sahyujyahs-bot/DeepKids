@@ -175,6 +175,10 @@ Deno.serve(async (req) => {
     return reply(req, 200, { ok: true });
   }
 
+  // what a plan costs is public: a family trying the app sees it before signing in (no user, no data)
+  const peek = await req.clone().json().catch(() => ({}));
+  if (peek?.action === "plans") return reply(req, 200, { prices: prices(), packs: packs(), trial_days: TRIAL_DAYS });
+
   const jwt = (req.headers.get("authorization") ?? "").replace(/^Bearer\s+/i, "");
   const { data: who } = await admin.auth.getUser(jwt);
   const user = who?.user;
