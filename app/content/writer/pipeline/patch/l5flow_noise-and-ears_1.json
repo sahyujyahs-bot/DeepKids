@@ -1,0 +1,1874 @@
+{
+ "unit": "sci.sound.noise-and-ears.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations",
+   "value": [
+    {
+     "concept": "Noise is sound that the listener does not want, so no instrument can measure it",
+     "status": "defined",
+     "definition": "Noise is unwanted sound. Whether a sound is noise depends on who is listening, when, and why.",
+     "description": "A sound is a vibration travelling through the air. That part is physics, and it is the same for everyone. Noise is a judgement about a sound. The mixer-grinder at seven in the morning is a useful sound to the person making chutney. It is noise to the person asleep in the next room. The vibration is the same in both rooms. So a meter can tell you how strong a sound is. No meter can tell you that a sound is noise. For that you have to ask the listeners, and they will not all agree. This is why arguments about noise are so hard to settle.",
+     "examples": [
+      "A film song you love, played by a neighbour at midnight, becomes noise.",
+      "A dripping tap is very quiet, and it can still be noise to someone trying to sleep.",
+      "A mridangam is music in a concert and noise during an examination next door."
+     ],
+     "perspectives": [
+      {
+       "who": "Sound engineers and radio engineers",
+       "explanation": "Noise is anything that gets in the way of the signal you are trying to receive. The hiss under a phone call is noise because it carries no message. On this view, noise depends on what you are listening for."
+      },
+      {
+       "who": "R. Murray Schafer, a Canadian composer, in his book 'The Soundscape' in 1977",
+       "explanation": "Noises are the sounds we have learned to ignore. He asked people to listen to their surroundings as carefully as to a piece of music, and to decide which sounds they wish to keep."
+      },
+      {
+       "who": "The law of India, since the Air Act was changed in 1987",
+       "explanation": "Noise is counted as a pollutant of the air, in the same law as smoke. So the law treats it as something put into shared air that can harm others, whatever the maker thinks of it."
+      }
+     ],
+     "art": "One mixer-grinder with a wavy sound line going to two rooms: in one a smiling cook, in the other a person with a pillow over their head.",
+     "context": "This card separates sound, which can be measured, from noise, which is a listener's judgement."
+    },
+    {
+     "concept": "Sound strength is counted in decibels: a whisper is about 30 and a mixer-grinder about 90",
+     "status": "defined",
+     "definition": "The decibel, written dB, is the unit for how strong a sound is. Zero is the faintest sound a young, healthy ear can just hear, and a bigger number means a stronger sound.",
+     "description": "The last card said that a meter can tell you how strong a sound is. The number it shows is in decibels, written dB. Zero is the faintest sound a young, healthy ear can just hear. Rustling leaves are about 20. A whisper is about 30, and talk at arm's length is about 60. A mixer-grinder at arm's length is around 90, and a bus horn close by is about 100. Above about 85, hours of listening can harm the ear. A firecracker can reach 125 at 4 metres. The numbers climb in an unusual way, which the next card explains.",
+     "examples": [
+      "The sounds in one home sit on a ladder of numbers: a fan about 50, talk about 60, a mixer-grinder about 90.",
+      "The exact number depends on how far you stand and on the make of the thing. A meter or a phone app gives the number for the place where it is held."
+     ],
+     "perspectives": [],
+     "one_view": "The decibel scale is an agreed standard, so there is one honest view. The numbers for everyday sounds are rough and vary with distance and make.",
+     "art": "A ladder of sounds from a rustling leaf at the bottom to a firecracker at the top, each rung with its decibel number.",
+     "context": "This card says what a decibel number means before the next card shows how decibels add."
+    },
+    {
+     "concept": "Decibels do not add like ordinary numbers: two horns are 3 decibels more than one",
+     "status": "defined",
+     "definition": "The decibel is the unit for how strong a sound is. Every 10 decibels more means 10 times the sound energy, and doubling the energy adds about 3 decibels.",
+     "description": "Decibel numbers behave in an odd way. The scale is built so that each rise of 10 decibels means 10 times as much sound energy reaching the ear. That gives the scale an odd arithmetic. Suppose one auto horn measures 90 decibels where you stand. Two such horns together do not make 180. They make about 93. Ten horns make 100, and a hundred horns make 110. This has a hopeful side and a hard side. The hard side is that removing half the vehicles from a road lowers the level by only 3 decibels. The hopeful side is that every 3 decibels you do remove halves the energy reaching the ear.",
+     "examples": [
+      "A whisper is about 30 decibels and ordinary talk about 60. Talk carries about 1,000 times the sound energy of a whisper.",
+      "A mixer-grinder at arm's length is often 85 to 95 decibels.",
+      "If a classroom of 40 children measures 80 decibels, 20 children talking the same way would measure about 77."
+     ],
+     "perspectives": [],
+     "one_view": "This is how the decibel scale is defined, so there is only one honest view.",
+     "art": "One horn labelled 90 dB, two horns labelled 93 dB, ten horns labelled 100 dB, drawn as growing piles of small energy blocks.",
+     "context": "This card shows the special arithmetic of decibels, which is needed to read every number later in the lesson."
+    },
+    {
+     "concept": "A sound-level meter listens the way a human ear does, and a phone can be one",
+     "status": "defined",
+     "definition": "A sound-level meter is a microphone joined to a display that shows decibels. Most readings are 'A-weighted', written dB(A), which means the meter counts each pitch about as strongly as a human ear hears it.",
+     "description": "Pitch means how high or low a sound is. A mosquito's whine has a high pitch, and a truck's rumble has a low one. A human ear does not hear every pitch equally well. We hear the pitches of speech best, and very low rumbles poorly. So most sound-level meters are set to copy this. Such a reading is called A-weighted and is written dB(A). India's noise rules use it. A phone has a microphone, and free apps turn a phone into a rough meter. In 2014 two scientists at the safety institute of the United States, Chucri Kardous and Peter Shaw, tested many such apps. A few read within about 2 decibels of a proper meter, and many were far off. So a phone is good for comparing one place with another, and poor for proving that a law was broken.",
+     "examples": [
+      "Hold the phone at arm's length, with the microphone end towards the sound, and read the average over 30 seconds, not the jumping number.",
+      "A dog hears much higher pitches than we do, so a meter set for human ears leaves out sounds that matter to a dog."
+     ],
+     "perspectives": [],
+     "one_view": "How meters are built and weighted is an agreed standard. That the standard is built round human ears alone is taken up in the card on other animals.",
+     "art": "A phone held at arm's length showing '72 dB(A)', with a small graph beside it of how well a human ear hears low, middle and high pitches.",
+     "context": "This card explains what a decibel reading on a meter or a phone really measures."
+    },
+    {
+     "concept": "Deep in the ear, about 15,000 hair cells turn vibration into nerve signals",
+     "status": "defined",
+     "definition": "Hair cells are sensing cells in the cochlea, the coiled part of the inner ear. Each carries a tuft of tiny stiff hairs. When sound bends the tuft, the cell sends a signal to the brain.",
+     "description": "Sound goes into the ear canal and shakes the eardrum, a thin skin like the skin of a drum. Three tiny bones pass the shaking on to the cochlea. This is a coiled tube about the size of a pea, filled with liquid, and the sound's journey ends there. Along the inside stand rows of hair cells, about 15,000 in each ear. They are named for the tuft of very fine, stiff hairs on top of each cell. A sound makes the liquid move, the movement bends the tufts, and each bent cell sends a signal along a nerve. A quiet sound bends the tufts a little. A loud sound bends them a lot. A very loud sound bends them too far. Tufts go limp, break or fuse together. With enough loud sound, over minutes or over years, the hair cells themselves die.",
+     "examples": [
+      "The hair cells nearest the cochlea's entrance sense high pitches, and loud sound usually harms them first. People with noise damage often first lose the hearing of pitches around 4,000 hertz. Hertz counts how many times the air shakes in one second, so 4,000 hertz is a very high whistle.",
+      "Under a powerful microscope, healthy tufts stand in neat rows like combs, and noise-damaged ones lie flat or tangled."
+     ],
+     "perspectives": [],
+     "one_view": "The structure of the cochlea and the damage loud sound does to hair cells have been seen directly under microscopes since the 1800s. Scientists do not disagree about it.",
+     "art": "A cut-open cochlea with a zoom circle showing two rows of hair cells: one row with upright tufts, one with bent and broken tufts.",
+     "context": "This card goes inside the ear to show the cells that loud sound harms, and how."
+    },
+    {
+     "concept": "In people, dead hair cells are not replaced. In birds and fishes, they are",
+     "status": "defined",
+     "definition": "Humans and other mammals are born with all the cochlear hair cells they will ever have. Birds, fishes and frogs can grow new ones.",
+     "description": "Skin heals, and bone heals. The hair cells of the human cochlea do not. You are born with about 15,000 in each ear. When one dies, a scar forms in their place. This is why hearing lost to loud sound never comes back. For a long time scientists thought that was true of all animals. In 1987 and 1988, researchers in the United States deafened young chickens and adult quail with loud sound and looked again days later. New hair cells had grown, and the birds could hear again. The work was done by Douglas Cotanche and Jeffrey Corwin, and by Brenda Ryals and Edwin Rubel. Fishes and frogs can do this too. Why mammals cannot is still being worked out.",
+     "examples": [
+      "A hearing aid makes sounds louder for the hair cells that remain. A cochlear implant sends electrical signals straight to the hearing nerve.",
+      "A zebrafish, a small striped fish from India's rivers, regrows hair cells within days, and laboratories around the world study them to learn how."
+     ],
+     "perspectives": [
+      {
+       "who": "Researchers trying to regrow human hair cells",
+       "explanation": "The cells beside each hair cell in a bird's ear can turn into new hair cells. Mammals have the same neighbour cells, and they stay as they are. If the switch can be found, hearing loss might one day be reversed. Trials in people have not yet restored hearing."
+      },
+      {
+       "who": "Many Deaf people who use Indian Sign Language and other sign languages",
+       "explanation": "Being Deaf is a way of living with a full language and a community of its own. On this view deafness is not always something broken that waits to be fixed. They ask that hearing people do not assume every Deaf person wants to hear."
+      }
+     ],
+     "art": "Two rows of hair cells after loud sound: a human row with gaps and scars, and a chicken's row with small new cells growing in the gaps.",
+     "context": "This card explains why noise damage is permanent in people, and tells how birds showed that it need not be so in every animal."
+    },
+    {
+     "concept": "Muffled hearing and ringing after loud sound are the ear's report of overwork",
+     "status": "defined",
+     "definition": "After loud sound, hearing may be dulled for hours, and a ringing or buzzing may be heard that has no outside source. The ringing is called tinnitus.",
+     "description": "After a loud wedding band or a night of crackers, the world can sound as if wrapped in cotton. Quiet sounds go missing. This is called a temporary shift in hearing. The overworked hair cells respond weakly for some hours or a day, and then most recover. Often there is also a ringing, hissing or buzzing that nobody else can hear. That is tinnitus. Both are signs that the sound was more than the ear could take. If they happen again and again, the muffling stops going away. Scientists do not fully know where tinnitus is made. The leading idea is that the brain, getting less signal from the ear, turns up its own sensitivity and begins to hear its own activity.",
+     "examples": [
+      "If you must shout to be heard by someone an arm's length away, the sound around you is strong enough to cause this.",
+      "For some people tinnitus never stops. There is no cure yet, though there are ways to make it easier to live with."
+     ],
+     "perspectives": [
+      {
+       "who": "Sushruta Samhita, Uttara Tantra, chapter 20, an Indian medical text whose oldest parts are more than 2,000 years old",
+       "explanation": "The chapter lists 28 diseases of the ear. Two of them are karnanada, a sound heard in the ear such as a ringing or a drum, and badhirya, deafness. The text explains them by a disturbance of vata, the moving principle of the body, in the channels of hearing."
+      },
+      {
+       "who": "Hearing scientists today",
+       "explanation": "Most place the start of tinnitus in damage to the ear and its continuing in the brain. They agree that the details are not settled, and that different people's tinnitus may have different causes."
+      }
+     ],
+     "art": "A child leaving a loud function with a cotton-wool cloud drawn round her head and a thin wavy line in one ear labelled 'ringing'.",
+     "context": "This card explains the two warning signs that follow loud sound, and says honestly what is not yet known about the ringing."
+    },
+    {
+     "concept": "Hearing can come back after loud sound while hidden damage stays",
+     "status": "debated",
+     "definition": "Hidden hearing loss is the idea that loud sound can destroy the connections between hair cells and the hearing nerve. A normal hearing test can still show full recovery.",
+     "description": "If your hearing returns the next day, was any harm done? For a long time the answer given was no. In 2009 Sharon Kujawa and Charles Liberman, at a hospital in Boston in the United States, tested this in mice. They gave the mice loud sound for two hours, enough to dull their hearing for a while. Within two weeks the mice passed a hearing test again. Their hair cells were alive. But under the microscope, up to half of the connections joining those hair cells to the nerve were gone, and they did not grow back. A standard hearing test, which uses quiet beeps in a silent room, cannot detect this. It might show up instead as trouble following speech in a noisy place.",
+     "examples": [
+      "A person may pass a hearing test and still say, 'I can hear you, but in a crowd I cannot make out the words.'"
+     ],
+     "perspectives": [
+      {
+       "who": "Sharon Kujawa, Charles Liberman and others who study animals' ears",
+       "explanation": "The same loss of connections has been found in guinea pigs and monkeys, and in the ears of older people examined after death. So 'my hearing came back' may not mean 'no harm was done'."
+      },
+      {
+       "who": "Garreth Prendergast and colleagues in Manchester, Britain, in 2017, and other groups testing living people",
+       "explanation": "They compared young adults who had heard a lot of loud noise with young adults who had heard little. They found no clear difference in the nerve signals or in understanding speech in noise. Human ears may be tougher than mouse ears, or the tests may be too blunt to show the loss."
+      }
+     ],
+     "art": "A hair cell joined to a nerve by several small links, shown before and after loud sound, with half the links missing afterwards though the cell looks the same.",
+     "context": "This card presents a live debate: does loud sound do lasting harm even when hearing seems to recover?"
+    },
+    {
+     "concept": "The ear has its own guard, and a sudden bang is too quick for it",
+     "status": "defined",
+     "definition": "The acoustic reflex is the automatic tightening of a tiny muscle in the middle ear when a loud sound arrives. It lowers the sound passed to the inner ear, but it needs about a tenth of a second to act.",
+     "description": "Behind the eardrum sit three very small bones that pass vibration inwards. A tiny muscle is attached to the last of them. When a sound louder than about 80 decibels arrives, this muscle tightens, without your choosing, and stiffens the chain of bones. Less vibration gets through, mostly of low pitches. This is the acoustic reflex. It has two weaknesses. It tires during long loud sound. And it takes about a tenth of a second to work. The bang of a cracker reaches full strength in less than a thousandth of a second. So the loudest and most sudden sounds arrive before the guard is up.",
+     "examples": [
+      "The same muscle tightens just before you speak, which helps to stop your own voice from deafening you.",
+      "A single very loud bang close to the ear can cause lasting loss in one moment. Doctors call this acoustic trauma."
+     ],
+     "perspectives": [],
+     "one_view": "The reflex and its timing have been measured many times in clinics, so there is only one honest view.",
+     "art": "Three tiny ear bones with a small muscle pulling the last one, and a timeline below showing a cracker's bang arriving long before the muscle tightens.",
+     "context": "This card describes the ear's built-in protection and shows exactly why it fails against crackers and other bangs."
+    },
+    {
+     "concept": "Crackers and other bangs: the law sets a limit of 125 decibels at 4 metres",
+     "status": "defined",
+     "definition": "India's rules forbid making or selling a firecracker that produces more than 125 decibels of impulse sound measured 4 metres from where it bursts.",
+     "description": "A bang is a single sharp jump in air pressure. Because it is over so fast, people often think it is harmless. The ear disagrees, as the last card showed. India has had a rule about this since 1999. A cracker must not make more than 125 decibels, measured in a special way for bangs, at 4 metres from the bursting point. Now think about where people stand. A child lighting a cracker is often 1 metre away or less, where the sound is far stronger than at 4 metres. A cracker that reads 125 decibels at 4 metres would sound about 12 decibels stronger at 1 metre. In 2018 the Supreme Court of India limited the bursting of crackers on Diwali to two hours, from 8 to 10 in the evening. It also allowed only lower-smoke 'green' crackers.",
+     "examples": [
+      "Crackers are burst at Diwali, at weddings, at Vishu in Kerala, at Christmas and New Year, at cricket wins and at election results. The ear responds the same way at each.",
+      "A burst balloon close to the ear and a cap gun fired beside the head are bangs too.",
+      "People who make crackers, many of them in and around Sivakasi in Tamil Nadu, face the greatest risks of all, from explosions at work."
+     ],
+     "perspectives": [
+      {
+       "who": "Families and communities for whom crackers are part of celebration",
+       "explanation": "The sound is the joy. A festival without it feels smaller, and many people's living depends on making and selling crackers. They ask why a few nights a year should be singled out when traffic is loud every day."
+      },
+      {
+       "who": "Ear doctors, and people who care for babies, the old, the sick and animals",
+       "explanation": "One night is enough to cause a loss that lasts for life. Babies cannot cover their ears or move away. Dogs, cats, cattle and roosting birds show signs of fear, and have no way of being told that it will end. They ask for light without the bang, or for one shared display at a distance."
+      }
+     ],
+     "art": "A cracker with circles spreading from it, a mark at 4 metres labelled '125 dB limit', and a child standing much closer at 1 metre.",
+     "context": "This card gives India's rule for crackers and shows why the place where you stand matters more than the label on the box."
+    },
+    {
+     "concept": "Noise harms more than the ears: sleep, the heart and the body's alarm system",
+     "status": "defined",
+     "definition": "Long-lasting noise, even at levels too low to damage hearing, raises the body's stress responses, breaks up sleep, and is linked with heart disease.",
+     "description": "Hearing never switches off, not even in sleep. That served our ancestors well, because a sound in the night could mean danger. So when a lorry passes at night, your heart beats faster and your blood pressure rises, though you may not wake or remember it. If this happens night after night for years, the body pays. In 2018 the World Health Organization reviewed the studies for Europe. It advised that road traffic noise outside homes should average below 53 decibels over the day and below 45 at night. It judged that the evidence was strong that road noise raises the risk of heart disease. India's national noise rules, which a later card sets out, allow 55 decibels by day and 45 by night outside a home. That is not far from these values, though the two are measured in different ways.",
+     "examples": [
+      "You can 'get used to' the trains passing your house and stop noticing them. Measurements show the sleeping body still responds to each one.",
+      "In 1859 Florence Nightingale wrote in 'Notes on Nursing' that unnecessary noise is the cruellest absence of care. She said it harms the sick and the well alike."
+     ],
+     "perspectives": [
+      {
+       "who": "The World Health Organization's expert group, in 2018",
+       "explanation": "The link between road noise and heart disease is strong enough to act on. The link with some other illnesses is weaker, and they said so."
+      },
+      {
+       "who": "Scientists who urge caution about these studies",
+       "explanation": "Homes on noisy roads also have dirtier air, and the families in them are often poorer. Separating the effect of noise from the effects of smoke and of poverty is hard. Most agree that noise does harm, and disagree about how much."
+      }
+     ],
+     "art": "A sleeping child with a small heart-rate line above the bed that jumps each time a lorry passes outside the window.",
+     "context": "This card shows that noise acts on the whole body, even at levels that are safe for the ears."
+    },
+    {
+     "concept": "Noise slows learning: the school beside the railway",
+     "status": "defined",
+     "definition": "Children taught in steadily noisy rooms often read worse than children in quiet rooms. In one New York school the gap was up to 11 months, and it closed when the noise was cut.",
+     "description": "In the 1970s, a school in New York stood beside a raised railway line. A train went past the classrooms on one side about every four and a half minutes. It measured about 89 decibels, and teachers had to stop speaking each time. The psychologist Arline Bronzaft compared the children on the railway side with the children on the quiet side of the same school. By the sixth class, the railway-side children were up to 11 months behind in reading. The city then fitted rubber pads to the track and sound-absorbing ceilings to the rooms. When Bronzaft tested again, the two sides of the school read equally well. So the cause had been the noise, and the harm could be undone.",
+     "examples": [
+      "A teacher who must stop for every passing train or horn loses many minutes of each lesson.",
+      "A child trying to read while a television plays must work harder to hold each sentence in mind."
+     ],
+     "perspectives": [],
+     "one_view": "The finding has been repeated near airports and roads in several countries, including a study of three European airports in 2005. Researchers differ only on the size of the effect.",
+     "art": "A school cut in half: on one side a train passing the window and a teacher waiting with her mouth closed, on the other side a quiet class reading.",
+     "context": "This card tells of a real test showing that noise harms learning, and that the harm stopped when the noise stopped."
+    },
+    {
+     "concept": "Other animals live inside our noise, and some change their voices because of it",
+     "status": "defined",
+     "definition": "Human-made noise changes how other animals communicate, find food, and cope with stress, on land and in the sea.",
+     "description": "Most animals depend on sound more than we do. A bird's song tells other birds that a patch is taken, and calls a mate. A whale's call keeps a group together across many kilometres of dark water. Our noise covers these sounds. In 2003 Hans Slabbekoorn and Margriet Peet reported something surprising in the journal Nature. Great tits, small songbirds, sing at a higher pitch in the noisy parts of a Dutch city. Traffic rumble is low, so a higher song gets through. In the sea, a team led by Rosalind Rolland was collecting dung from right whales near Canada in September 2001. Ship traffic dropped for some days, and the water became quieter. The stress chemicals in the whales' dung fell.",
+     "examples": [
+      "In many Indian cities, magpie-robins, koels and other birds sing well before dawn, when the roads are quiet.",
+      "Street dogs and pet dogs hide, shake and run during cracker nights, and many are lost.",
+      "In 2014 Heidi Appel and Reginald Cocroft played thale cress plants the vibrations of a chewing caterpillar. The plants then made more of their defence chemicals, which make leaves harder for caterpillars to eat. So plants respond to vibration, and very little is known about what our noise does to them."
+     ],
+     "perspectives": [
+      {
+       "who": "Biologists who study animals in cities",
+       "explanation": "Some beings adjust: they sing higher, louder or at different hours. Others simply leave. A quieter-looking city park may have lost the birds who could not adjust."
+      },
+      {
+       "who": "The usual way noise rules are written",
+       "explanation": "Limits are set in dB(A), which is shaped to the human ear, and are measured where people live. They take no account of the pitches other animals hear, or of forests and seas."
+      }
+     ],
+     "art": "A small bird singing on a wire above heavy traffic with her song drawn as a high thin line above a thick low band of traffic rumble, and a whale below a ship in a corner.",
+     "context": "This card looks at noise from the side of birds, whales, dogs and plants."
+    },
+    {
+     "concept": "India's noise rules: four kinds of area, day and night limits, and quiet from 10 at night to 6 in the morning",
+     "status": "defined",
+     "definition": "The Noise Pollution (Regulation and Control) Rules, 2000, set limits in dB(A) for four kinds of area and forbid loudspeakers at night.",
+     "description": "India has had national noise rules since the year 2000. They sort every place into four kinds of area and give each a day limit and a night limit, in dB(A). Industrial areas: 75 by day and 70 by night. Commercial areas, such as markets: 65 and 55. Residential areas, where people live: 55 and 45. Silence zones: 50 and 40. A silence zone is the area within 100 metres of a hospital, a school or a court. Day means 6 in the morning to 10 at night. A loudspeaker needs written permission, and may not be used between 10 at night and 6 in the morning except inside a closed hall. States may relax the night hours to midnight on up to 15 days a year for festivals.",
+     "examples": [
+      "A home is meant to have no more than 55 dB(A) outside the window by day. Ordinary talk at one metre is about 60.",
+      "Blowing a horn in a silence zone is an offence, which is why some roads near hospitals carry 'No Horn' boards."
+     ],
+     "perspectives": [],
+     "one_view": "These are the limits as written in the rules. How well they work, and whose sound they stop, is a real argument and is the subject of the next card.",
+     "art": "A simple town map coloured in four zones, factory, market, homes and a ring around a hospital, each with its day and night numbers.",
+     "context": "This card states India's noise limits so the child can compare them with their own measurements."
+    },
+    {
+     "concept": "Why rules alone have not made India quiet: whose sound counts?",
+     "status": "debated",
+     "definition": "Noise limits are widely exceeded in Indian cities. People disagree about why, and about whose sounds should give way.",
+     "description": "Measure a busy junction in almost any Indian city and you will often read about 80 decibels or more, well above every limit in the rules. Why? Horns are one reason, and they are a habit, not a need. Another reason is that the rules depend on someone complaining about a neighbour, a wedding, a place of worship or a political meeting. Few people want to. In Mumbai, Sumaira Abdulali began measuring noise with a meter in the early 2000s and took her numbers to the Bombay High Court. The court ordered silence zones to be marked and enforced. In 2020 the Mumbai police tried a traffic signal that stayed red for longer whenever honking at the junction went above 85 decibels.",
+     "examples": [
+      "Think of a wedding band, a festival loudspeaker, a call from a place of worship and an election rally. Each is precious to some people and a burden to others nearby.",
+      "A night-shift nurse who sleeps by day has no 'quiet hours' in the rules at all."
+     ],
+     "perspectives": [
+      {
+       "who": "Campaigners such as Sumaira Abdulali and the Awaaz Foundation",
+       "explanation": "The limits protect health, so they should apply to every source equally, whoever is making the sound and for whatever reason. A number on a meter treats everyone the same."
+      },
+      {
+       "who": "People who defend loud celebration and worship",
+       "explanation": "Sound in public is how a community shows that it is there. Rules, they say, are often used against the poor, street vendors and smaller communities. Traffic and construction are louder and last longer, yet they go on unchecked."
+      },
+      {
+       "who": "Traffic researchers",
+       "explanation": "Fines for honking change little. Road design, signal timing and quieter horns change more. They point out that drivers honk because roads are shared by walkers, cycles, carts and lorries with no separate space."
+      }
+     ],
+     "art": "A busy junction with a traffic signal whose display shows a decibel number, and around it a band, a loudspeaker and many horns, each with its own sound line.",
+     "context": "This card asks why noise stays high in India in spite of clear rules, and gives three different answers."
+    },
+    {
+     "concept": "Three ways to protect ears: make less sound, get farther or put something between, and stay for less time",
+     "status": "defined",
+     "definition": "The dose of sound an ear receives depends on the level at the source, the distance and barriers in the path, and the length of time. Lowering any one protects the ear.",
+     "description": "Every plan to protect hearing uses one of three levers. The first is the source: turn it down, or choose a quieter one. The second is the path between the source and you: move away, shut a door, or wear ear protection. The third is time: stay for a shorter while, and give your ears quiet hours afterwards. Here 'time' only means how long, counted on a clock. What time itself is, nobody knows for certain, and that is a question for another day.",
+     "examples": [
+      "At a loud function, sitting at the back and far from the speakers changes the level more than anything else you can do.",
+      "People who work with loud machines, such as road drills and factory looms, should be given ear protection by their employer.",
+      "A baby cannot move away or say that they are hurt, so the family must carry the baby away from the sound."
+     ],
+     "perspectives": [],
+     "one_view": "Source, path and time are the three parts of every hearing-protection plan used by health agencies, so there is only one honest view.",
+     "art": "Three panels: a hand turning a volume knob down, a child walking away from a loudspeaker and putting in earplugs, and a clock with a short slice shaded.",
+     "context": "This card gives the three levers that protect hearing, with real numbers for earplugs and cotton wool."
+    },
+    {
+     "concept": "Ear protection in numbers: foam earplugs and ear muffs cut a lot, and cotton wool cuts very little",
+     "status": "defined",
+     "definition": "A well-fitted foam earplug or a pair of ear muffs lowers sound by about 15 to 30 decibels. Dry cotton wool lowers it by only about 5 to 7.",
+     "description": "Ear protection is worth knowing in numbers. Soft foam earplugs, rolled thin and pushed gently into the ear canal, cut sound by about 15 to 30 decibels when they fit well. Ear muffs that cover the whole ear cut about as much. A ball of dry cotton wool cuts only about 5 to 7 decibels. That is why cotton in the ears on a cracker night helps so little. Take 25 decibels off, and the sound energy that reaches your ear falls to roughly one three-hundredth. Take 6 off, as cotton does, and it falls to about one quarter.",
+     "examples": [
+      "A foam earplug that sits loosely cuts far less than one that fits snugly, so the fit matters as much as the kind.",
+      "Earplugs do not make a friend's voice vanish. They make everything softer, so you can still follow talk beside you."
+     ],
+     "perspectives": [],
+     "one_view": "Health agencies give these numbers as rough guides, and they agree on them, so there is only one honest view.",
+     "art": "Three ears side by side: one with a foam plug, one with ear muffs and one with a puff of cotton wool, each with a bar showing how many decibels it cuts.",
+     "context": "This card gives real numbers for earplugs, ear muffs and cotton wool, so that a family can choose well."
+    },
+    {
+     "concept": "Earphones put the source inside the ear, so volume and hours both count",
+     "status": "defined",
+     "definition": "Earphones deliver sound straight into the ear canal with no distance to weaken it. Safe listening depends on both the level and the total hours each week.",
+     "description": "With earphones, two of the three levers disappear. There is no distance and no barrier. Only the volume and the time are left. Some phones at full volume can send more than 100 decibels into the ear. The World Health Organization gives a simple weekly allowance. For an adult it is 80 decibels for up to 40 hours a week. For a child it is 75 decibels for up to 40 hours. Every 3 decibels above that halves the safe hours. The World Health Organization estimates that more than one billion young people in the world are at risk of hearing loss from unsafe listening. A practical rule is to keep the volume at or below 60 per cent. You should also be able to hear someone speaking to you at arm's length.",
+     "examples": [
+      "In a noisy bus people turn the volume up to beat the engine, so earphones in traffic are riskier than the same earphones at home.",
+      "Many phones can show your listening level for the week, and can be set to limit the maximum."
+     ],
+     "perspectives": [],
+     "one_view": "The weekly allowance comes from the same measured relation between sound dose and damage used for workplaces. The debate on hidden damage, in an earlier card, could one day lower these numbers.",
+     "art": "A child wearing earphones with a volume bar at 60 per cent and a weekly calendar partly shaded to show listening hours.",
+     "context": "This card applies the rules of sound dose to earphones, which many children now use every day."
+    },
+    {
+     "concept": "Engineering quiet: block it, soak it up, or cancel it with its own mirror image",
+     "status": "defined",
+     "definition": "Engineers reduce noise in three ways. Barriers reflect sound, soft materials absorb it, and active cancelling uses a speaker that plays the opposite of the incoming sound wave.",
+     "description": "A wall beside a flyover reflects traffic sound back. A heavy, solid barrier that hides the road from view can lower the level behind it by 5 to 10 decibels. Soft, porous things such as thick curtains, mats and foam soak sound up. Their many small air spaces turn the vibration into a tiny amount of heat. The cleverest method adds sound to remove sound. A sound wave is a pattern of air squeezed and stretched. If a speaker plays the exact opposite pattern, stretched where the noise is squeezed, the two cancel. The German physicist Paul Lueg patented the idea in the 1930s. In 1978 the engineer Amar Bose, whose father had come to the United States from Bengal, sketched a headphone using it during a flight. His company sold the first such headsets to pilots in 1989.",
+     "examples": [
+      "Cancelling works best on steady, low sounds such as an aeroplane's engine drone. It works poorly on sudden or high sounds such as a horn.",
+      "A room with bare walls and floor echoes. The same room with mattresses, curtains and people in it sounds much quieter.",
+      "A belt of trees hides a road well, but it must be thick and dense to lower the measured level by much."
+     ],
+     "perspectives": [],
+     "one_view": "These three methods are standard engineering, and how well each works has been measured.",
+     "art": "Three small diagrams: a wall bouncing sound back, a thick curtain with sound fading inside it, and two opposite waves adding up to a flat line.",
+     "context": "This card shows the three ways engineers make things quieter, including how noise-cancelling headphones work."
+    },
+    {
+     "concept": "Some sounds are loud on purpose: what makes a good warning",
+     "status": "defined",
+     "definition": "A warning sound is made to be noticed over everything else, to show where it comes from, and to carry a meaning that listeners have learned.",
+     "description": "Sound is the best carrier for a warning. It travels round corners, works in the dark, and reaches people who are looking the other way or asleep. A good warning does three things. It stands out: engineers aim for a warning about 15 decibels above the background sound. It can be located: a siren that sweeps up and down in pitch is easier for two ears to place than one steady note. And it has a meaning people have been taught. A pressure cooker's whistle says the steam inside has reached full pressure. A train's horn says keep off the track. An ambulance siren says move aside. A sound with no agreed meaning warns nobody.",
+     "examples": [
+      "In coastal villages of Odisha and Tamil Nadu, sirens on towers warn of cyclones, and some also warn of tsunamis.",
+      "A smoke alarm is made shrill and unpleasant on purpose, so that nobody can sleep through it.",
+      "Deaf people are warned by other means: flashing lights, or a pad under the pillow that shakes."
+     ],
+     "perspectives": [],
+     "one_view": "What makes a warning effective has been tested for decades in factories, hospitals and vehicles, and the three needs are agreed.",
+     "art": "A pressure cooker, a train, an ambulance and a coastal siren tower in a row, each with its sound pattern and its meaning written beneath.",
+     "context": "This card turns to the sounds we need to be loud, and explains what makes a warning work."
+    },
+    {
+     "concept": "Other animals give warnings too, and scientists argue about what their calls mean",
+     "status": "debated",
+     "definition": "Many animals give alarm calls when they detect danger. Some species use different calls for different dangers, and listeners respond differently to each.",
+     "description": "In an Indian forest, a langur high in a tree sees a tiger and gives a harsh bark. The chital deer grazing below cannot see the tiger. They run at once. The deer have learned the monkeys' alarm, and the monkeys in turn heed the deer's. In Kenya in 1980, Robert Seyfarth, Dorothy Cheney and Peter Marler studied vervet monkeys. These monkeys give one call for a leopard, another for an eagle and another for a snake. The scientists hid a loudspeaker and played recorded calls when no danger was near. At the leopard call the monkeys ran up trees. At the eagle call they looked up and dived into bushes. At the snake call they stood up and searched the grass.",
+     "examples": [
+      "Forest guides in tiger reserves such as Bandipur, Kanha and Periyar find a tiger by listening for the alarm calls of deer, langurs and peafowl.",
+      "A babbler's alarm sends a whole mixed flock of different bird species into cover."
+     ],
+     "perspectives": [
+      {
+       "who": "Seyfarth, Cheney and Marler, in the journal Science in 1980",
+       "explanation": "The calls work like words. Each one stands for a particular kind of danger, and a listener who has seen nothing knows what to do from the call alone."
+      },
+      {
+       "who": "Michael Owren and Drew Rendall, in the 1990s and 2000s",
+       "explanation": "A call may work by startling and stirring up the listener, as a scream does, and not by naming anything. The different responses could be learned links between a sound and an escape, without any meaning being passed."
+      },
+      {
+       "who": "Toshitaka Suzuki, a Japanese biologist, in 2016",
+       "explanation": "Japanese tits join two calls in a fixed order, and listening tits respond properly only to that order. He argues that this is a simple grammar, which goes beyond a mere startle."
+      }
+     ],
+     "art": "A langur barking from a branch, chital deer below with heads up and beginning to run, and a tiger half-hidden in the grass.",
+     "context": "This card shows that warning by sound is shared across animals, and presents the debate about what an alarm call means."
+    },
+    {
+     "concept": "Too many warnings become noise, and a vehicle with no sound is a danger too",
+     "status": "defined",
+     "definition": "Alarm fatigue is the dulled response of people who hear warnings too often. A warning protects only if it is rare enough to be believed and present when it is needed.",
+     "description": "A warning that sounds all the time stops being a warning. In hospital wards, machines beside each bed beep whenever a number crosses a line. Studies find that most of these alarms need no action. Nurses, hearing hundreds in a shift, begin to tune them out, and now and then a real one is missed. This is called alarm fatigue. The horn on an Indian road has gone the same way. It is used so often that it tells nobody anything. The opposite problem also exists. Electric cars and scooters are nearly silent at low speed, and people who are blind, and anyone stepping off a kerb, rely on hearing a vehicle. So since 2019 the European Union has required new kinds of electric cars to make an artificial sound at low speeds.",
+     "examples": [
+      "The reversing beep of a lorry is heard streets away by people it does not concern. Deborah Withington at the University of Leeds in Britain helped develop a 'shh-shh' reversing alarm. It is easy to find when you are near and fades quickly with distance.",
+      "A car alarm that goes off every time a lorry passes is soon ignored by the whole street."
+     ],
+     "perspectives": [],
+     "one_view": "Alarm fatigue has been measured in hospitals and control rooms, and the need for quiet vehicles to be heard is accepted by regulators. The designs for solving both are still being improved.",
+     "art": "A nurse's station ringed with many small beeping symbols and one real alarm lost among them, beside a silent electric scooter approaching a child at a kerb.",
+     "context": "This card shows the two ways a warning system fails: by crying out too often, and by not sounding at all."
+    },
+    {
+     "concept": "Is there such a thing as silence?",
+     "status": "idea",
+     "definition": "Silence is usually taken to mean no sound. In practice, a hearing person has never been found to experience a complete absence of sound.",
+     "description": "The opposite of noise seems to be silence. But try to find it. In 1951 the American composer John Cage went into a special room at Harvard University. Its walls had deep foam wedges, so that no sound came in and nothing echoed. He expected to hear nothing. He heard two sounds, one high and one low. The engineer told him that the low one was his blood moving and the high one was his nervous system. Some hearing scientists think the high sound was more likely a faint tinnitus, which many people have. Cage concluded that silence does not exist for a living listener. Indian thinkers had examined the same inner sound long before, as something to attend to and not as a fault.",
+     "examples": [
+      "Press your palms gently over your ears in a quiet room. You will hear a low rumble, made partly by the tiny shaking of the muscles in your own hands, arms and head.",
+      "The quietest rooms ever built measure below zero decibels. Zero on the scale is only the faintest sound a young human ear can hear, not the absence of sound."
+     ],
+     "perspectives": [
+      {
+       "who": "John Cage, whose piece 4'33\" was first performed in 1952",
+       "explanation": "In the piece the performer plays nothing for 4 minutes and 33 seconds. The music is whatever the audience hears in that time: rain, coughs, their own breath. For Cage, what we call silence is only the sounds we did not intend."
+      },
+      {
+       "who": "Chandogya Upanishad, chapter 3, section 13, verse 8",
+       "explanation": "When a person covers the ears, they hear a sound like the rumbling of a blazing fire. The text takes this as a sign of the light and warmth that is within the body and beyond the sky alike."
+      },
+      {
+       "who": "Svatmarama, in the Hatha Yoga Pradipika, chapter 4, about the 15th century CE",
+       "explanation": "The chapter teaches nada, attention to inner sound. The listener closes the ears and attends to finer and finer sounds within, until the mind becomes still. Here, quiet is reached by listening more closely, not by having nothing to hear."
+      },
+      {
+       "who": "Physicists",
+       "explanation": "Sound needs a material to travel in. In the near-emptiness of space between the planets there is almost nothing to carry it, so there is no sound there in the ordinary sense. Wherever there is air and anything moving, there is some sound."
+      }
+     ],
+     "art": "A person sitting alone in a room lined with deep foam wedges, with two small sound lines, one high and one low, coming from inside their own body.",
+     "context": "This card asks what the opposite of noise is, and finds that science and old Indian texts both doubt that full silence can be heard."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "outcomes",
+   "value": [
+    "You will be able to say why 'noise' depends on the listener and 'loudness' can be measured.",
+    "You will be able to measure sound levels around your home in decibels and compare them with safe limits.",
+    "You will be able to explain what loud sound does to the hair cells in the ear, and why the damage stays.",
+    "You will be able to name harms of noise beyond the ear, for people and for other animals.",
+    "You will be able to state India's main rules on noise from loudspeakers, crackers and horns.",
+    "You will be able to protect your ears in three ways: a quieter source, more distance or a barrier, and less time.",
+    "You will be able to say what makes a good warning sound, and why too many warnings stop working."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz",
+   "value": [
+    {
+     "t": "mcq",
+     "p": "Two neighbours hear the same drumbeat. One calls it music and the other calls it noise. What does this show?",
+     "opts": [
+      "The meter must be broken",
+      "Noise depends on the listener",
+      "Music is always quieter than noise"
+     ],
+     "a": 1,
+     "why": "A meter reads the same for both, so the difference is in the listeners. Noise is a judgement, which is why people disagree about it.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "One auto horn reads 90 decibels at your window. About what do two such horns read together?",
+     "opts": [
+      "93 decibels",
+      "180 decibels",
+      "100 decibels"
+     ],
+     "a": 0,
+     "why": "Twice the sound energy adds about 3 decibels. Choosing 180 adds the numbers like ordinary numbers, which decibels do not do.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A phone reads 80 decibels at 1 metre from a steady sound in the open. About what at 4 metres?",
+     "opts": [
+      "About 76 decibels",
+      "About 40 decibels",
+      "About 68 decibels"
+     ],
+     "a": 2,
+     "why": "4 metres is two doublings of distance, and each takes off about 6 decibels, so 80 − 12 = 68.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Why does hearing lost to loud sound not come back in people?",
+     "opts": [
+      "The nerve to the brain is cut",
+      "Hair cells that die are not replaced",
+      "The eardrum wears out"
+     ],
+     "a": 1,
+     "why": "Humans are born with all the hair cells they will ever have. Birds and fishes can grow new ones, and people cannot.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A cracker bang can harm the ear even though the ear has a guard muscle. Why?",
+     "opts": [
+      "The guard works only when asleep",
+      "The muscle needs a tenth of a second, and the bang is quicker",
+      "Crackers are quieter than horns"
+     ],
+     "a": 1,
+     "why": "The acoustic reflex takes about a tenth of a second to tighten. A bang reaches full strength in less than a thousandth of a second.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "After a loud wedding your hearing returns by morning. What may still be true?",
+     "opts": [
+      "All the hair cells have grown back",
+      "The ear's guard has been mended",
+      "Some links to the hearing nerve may be lost"
+     ],
+     "a": 2,
+     "why": "In mice, loud sound can destroy up to half of the nerve links while hearing tests pass. Whether this happens in people is still debated.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A lorry passes at night and you sleep on. Is your body affected?",
+     "opts": [
+      "No, nothing happens unless you wake",
+      "Yes, heartbeat and blood pressure can rise",
+      "Only if the lorry is very loud"
+     ],
+     "a": 1,
+     "why": "Hearing never switches off in sleep. The body can react to each passing noise, and years of this are linked with heart disease.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Great tits sing at a higher pitch in noisy cities. Why does that help?",
+     "opts": [
+      "Traffic rumble is low, so a higher song is heard above it",
+      "High songs are quieter",
+      "It makes them look bigger"
+     ],
+     "a": 0,
+     "why": "Low rumble covers low songs. A higher song sits above the rumble and carries better.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "In India's 2000 noise rules, loudspeakers may not be used in the open when?",
+     "opts": [
+      "Between 6 and 10 in the morning",
+      "Between 10 at night and 6 in the morning, unless allowed",
+      "At any time of the day"
+     ],
+     "a": 1,
+     "why": "The quiet hours are 10 at night to 6 in the morning. A state may relax them to midnight on up to 15 days in a year.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A cracker reads 120 decibels at 4 metres. A child fires it at 1 metre. What level reaches the child?",
+     "opts": [
+      "Roughly 120 decibels",
+      "Roughly 132 decibels",
+      "Roughly 100 decibels"
+     ],
+     "a": 1,
+     "why": "Each halving of distance adds about 6 decibels, and 4 metres to 1 metre is two halvings. So the child gets about 12 more.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Which best protects your ears at a loud function?",
+     "opts": [
+      "Cotton wool, near the speaker",
+      "Foam earplugs and sitting far from the speakers",
+      "Sitting beside the speaker and enjoying it"
+     ],
+     "a": 1,
+     "why": "Cotton wool cuts only 5 to 7 decibels. Earplugs cut 15 to 30, and distance cuts it more. Close to the speaker the sound is strongest, and enjoying it does not protect hair cells.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "With earphones, which of the three levers are left to you?",
+     "opts": [
+      "Distance and barrier",
+      "Only volume and time",
+      "All three, as usual"
+     ],
+     "a": 1,
+     "why": "The earphone sits inside the ear, so there is no distance or barrier. Volume and hours are what you can change.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A child's weekly allowance is 40 hours at 75 decibels. What is the safe time at 84 decibels?",
+     "opts": [
+      "20 hours",
+      "13 hours",
+      "5 hours"
+     ],
+     "a": 2,
+     "why": "84 is 9 decibels above 75, which is three lots of 3. The time halves three times: 40 → 20 → 10 → 5.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "What makes a warning sound work?",
+     "opts": [
+      "It stands out, can be located and has a meaning people have learned",
+      "It is the highest pitch possible",
+      "It lasts as long as it can"
+     ],
+     "a": 0,
+     "why": "A warning is noticed because it stands out, found because it can be located, and acted on because people know what it means.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A hospital ward's machines beep all shift, and most beeps need no action. Why is that a danger?",
+     "opts": [
+      "Beeps harm patients' ears",
+      "Staff may stop responding, even to real alarms",
+      "The machines wear out sooner"
+     ],
+     "a": 1,
+     "why": "A warning that sounds too often is tuned out. That is alarm fatigue.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets",
+   "value": [
+    {
+     "id": "ws-core",
+     "title": "Decibels, the ear and India's rules (core)",
+     "tier": "core",
+     "mins": 30,
+     "context": "This sheet checks that you can read decibel numbers, name the parts of the ear, and say what India's rules and the three levers do.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "Which of these can a sound-level meter measure?",
+       "opts": [
+        "Whether a sound is noise",
+        "How strong a sound is",
+        "Who wants the sound"
+       ],
+       "a": 1,
+       "why": "A meter measures strength in decibels. Whether a sound is noise is a judgement by the listener, so no meter can say it.",
+       "outcome": 0
+      },
+      {
+       "t": "fill",
+       "p": "A whisper is about 30 decibels and ordinary talk about 60. Talk carries about ____ times the sound energy of a whisper.",
+       "a": [
+        "1000",
+        "1,000"
+       ],
+       "why": "The gap is 30 decibels. Every 10 decibels is 10 times the energy, so 30 decibels is 10 × 10 × 10 = 1,000.",
+       "outcome": 1
+      },
+      {
+       "t": "truefalse",
+       "p": "Ten horns of 90 decibels each, sounding together, make roughly 100 decibels.",
+       "a": true,
+       "why": "True. Ten times the energy adds 10 decibels. Doubling adds only about 3, so decibels do not add like ordinary numbers.",
+       "outcome": 1
+      },
+      {
+       "t": "match",
+       "p": "Match each part of the ear to what it does.",
+       "pairs": [
+        [
+         "eardrum",
+         "Shakes when sound reaches it"
+        ],
+        [
+         "three tiny bones",
+         "Pass the shaking inwards"
+        ],
+        [
+         "cochlea",
+         "Holds the hair cells in liquid"
+        ],
+        [
+         "hair cells",
+         "Send a signal when their tufts bend"
+        ]
+       ],
+       "a": "as given",
+       "why": "Sound is passed inwards from the eardrum, along the bones, into the liquid of the cochlea, and the hair cells turn the movement into signals.",
+       "outcome": 2
+      },
+      {
+       "t": "order",
+       "p": "Put the journey of a sound into the ear in order, first to last.",
+       "a": [
+        "The air shakes",
+        "The eardrum shakes",
+        "Three tiny bones pass the shaking on",
+        "The liquid in the cochlea moves",
+        "Hair cell tufts bend",
+        "A nerve signal goes to the brain"
+       ],
+       "why": "Each step hands the shaking to the next, and the hair cells are the last place where shaking becomes a signal.",
+       "outcome": 2
+      },
+      {
+       "t": "sort",
+       "p": "Sort each harm by where it happens.",
+       "cats": [
+        "Harm to the ear",
+        "Harm beyond the ear"
+       ],
+       "items": [
+        [
+         "a ringing heard after a loud wedding",
+         "Harm to the ear"
+        ],
+        [
+         "a raised heartbeat while asleep as a lorry passes",
+         "Harm beyond the ear"
+        ],
+        [
+         "losing high pitches around 4,000 hertz",
+         "Harm to the ear"
+        ],
+        [
+         "falling behind in reading beside a noisy railway",
+         "Harm beyond the ear"
+        ],
+        [
+         "higher stress chemicals in whales",
+         "Harm beyond the ear"
+        ]
+       ],
+       "a": "as given",
+       "why": "Noise reaches the ear first, but it also raises the body's stress, breaks sleep and slows learning, and it affects other animals too.",
+       "outcome": 3
+      },
+      {
+       "t": "mcq",
+       "p": "Which kind of area has the lowest noise limits in India's rules?",
+       "opts": [
+        "Industrial area",
+        "Commercial area",
+        "Silence zone"
+       ],
+       "a": 2,
+       "why": "A silence zone, the area within 100 metres of a hospital, school or court, has 50 decibels by day and 40 at night. Industrial areas are allowed the most.",
+       "outcome": 4
+      },
+      {
+       "t": "count",
+       "p": "A residential area's limit is 55 decibels by day and 45 at night. How many decibels lower is the night limit?",
+       "a": "10",
+       "why": "55 − 45 = 10. Ten decibels means one tenth of the sound energy, so the night limit is much stricter than it looks.",
+       "outcome": 4
+      },
+      {
+       "t": "truefalse",
+       "p": "A ball of cotton wool in the ear cuts sound as much as a well-fitted foam earplug.",
+       "a": false,
+       "why": "False. Cotton wool cuts about 5 to 7 decibels. A well-fitted foam earplug cuts about 15 to 30.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "Which of these protects the ear by changing the time?",
+       "opts": [
+        "Leaving the function after an hour",
+        "Walking away from the speaker",
+        "Turning the volume down"
+       ],
+       "a": 0,
+       "why": "Staying for less time lowers the dose. Walking away changes the path, and turning the volume down changes the source.",
+       "outcome": 5
+      },
+      {
+       "t": "write",
+       "p": "Your hearing feels normal the morning after a loud function. Does that prove no harm was done? Explain.",
+       "lines": 3,
+       "a": "Not proven. In 2009, mice that passed hearing tests had lost up to half the links between hair cells and nerve. Whether this happens in people is still being debated, so a normal test does not prove there was no harm.",
+       "why": "A strong answer says that a normal test and no harm are different things, and that scientists still argue about hidden hearing loss in people.",
+       "outcome": 2
+      },
+      {
+       "t": "mcq",
+       "p": "Why is a smoke alarm made shrill and unpleasant on purpose?",
+       "opts": [
+        "It costs less to make",
+        "Loud sounds use less battery",
+        "So nobody can sleep through it"
+       ],
+       "a": 2,
+       "why": "A warning has to be noticed over everything, even in sleep. A pleasant sound is easier to ignore.",
+       "outcome": 6
+      },
+      {
+       "t": "odd",
+       "p": "Which is the odd one out and why? Broken sleep, raised blood pressure, tinnitus, stress chemicals in whales.",
+       "a": "Tinnitus, because it is a harm to the ear. The other three are harms beyond the ear.",
+       "why": "Noise acts on the whole body, and on other animals, as well as on the ear.",
+       "outcome": 3
+      },
+      {
+       "t": "write",
+       "p": "A friend reads 82 decibels on a phone and says, 'My neighbour is breaking the law.' What do you say?",
+       "lines": 3,
+       "a": "Ask where and when it was measured, for how long, and which kind of area it is. Phone apps can be off by several decibels. The limits apply outside homes, and the zone and the time of day change the limit.",
+       "why": "A good answer treats the number as a pointer, not proof, and asks about the place, the time and the kind of area.",
+       "outcome": 1
+      },
+      {
+       "t": "perspective",
+       "p": "A band with a loudspeaker marches past a hospital at noon.",
+       "views": [
+        {
+         "who": "A doctor at the hospital (an imagined view)",
+         "says": "The area near a hospital is a silence zone for a reason. Sick people and new babies need quiet, and noise can harm them."
+        },
+        {
+         "who": "A member of the wedding procession (an imagined view)",
+         "says": "A wedding comes once in a life. The band passes in a few minutes, and the road is public for everyone."
+        }
+       ],
+       "ask": "What would you try before choosing a side?",
+       "a": "Answers vary. A strong answer looks for a way that works for both, such as a different road, a quieter band near the hospital, or a shorter time.",
+       "why": "Both views are real. The rules and the doctor protect people who cannot move away. The procession shows that a rule must also respect what people value.",
+       "outcome": 4
+      },
+      {
+       "t": "draw",
+       "p": "Draw a hair cell before and after very loud sound. Show the tuft of hairs.",
+       "a": "Two drawings of a cell with a tuft. The first has a neat, upright tuft. The second has a bent, flattened or broken tuft, or no cell at all.",
+       "why": "Loud sound bends the tuft too far, and with enough sound the cell dies and is not replaced.",
+       "outcome": 2
+      }
+     ]
+    },
+    {
+     "id": "ws-stretch",
+     "title": "Distance, dose and other animals (stretch)",
+     "tier": "stretch",
+     "mins": 30,
+     "context": "This sheet asks you to work out how sound changes with distance and time, and to think about animals and warnings.",
+     "items": [
+      {
+       "t": "count",
+       "p": "A steady sound reads 96 decibels at 1 metre in the open. What does it read at 8 metres?",
+       "a": "78",
+       "why": "From 1 metre to 8 metres is three doublings (1, 2, 4, 8). Each doubling takes off about 6 decibels, so 96 − 18 = 78.",
+       "outcome": 1
+      },
+      {
+       "t": "fill",
+       "p": "A child's safe listening is 40 hours a week at 75 decibels. At 81 decibels the safe time is ____ hours.",
+       "a": [
+        "10"
+       ],
+       "why": "81 is 6 decibels above 75, which is two lots of 3. Each extra 3 decibels halves the time, so 40 → 20 → 10.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "A hall of 40 children talking reads 80 decibels. What would 20 children talking the same way read?",
+       "opts": [
+        "About 77 decibels",
+        "40 decibels",
+        "60 decibels"
+       ],
+       "a": 0,
+       "why": "Halving the number of equal sources takes off about 3 decibels, not half the number.",
+       "outcome": 1
+      },
+      {
+       "t": "truefalse",
+       "p": "Noise-cancelling headphones work best on a sudden sharp horn.",
+       "a": false,
+       "why": "False. They work best on steady, low sounds, such as an aeroplane's engine drone. A sudden or high sound changes too fast to cancel.",
+       "outcome": 5
+      },
+      {
+       "t": "match",
+       "p": "Match each living being to what scientists found.",
+       "pairs": [
+        [
+         "great tit",
+         "Sings at a higher pitch in noisy cities"
+        ],
+        [
+         "right whale",
+         "Had fewer stress chemicals when ship noise fell"
+        ],
+        [
+         "thale cress plant",
+         "Made more defence chemicals after chewing vibrations were played"
+        ],
+        [
+         "street dog",
+         "Hides and shakes on cracker nights"
+        ]
+       ],
+       "a": "as given",
+       "why": "Noise reaches many kinds of living beings, and each responds in a way that fits the body and the life.",
+       "outcome": 3
+      },
+      {
+       "t": "sort",
+       "p": "Sort each way of protecting the ears by the lever it uses.",
+       "cats": [
+        "The source",
+        "The path",
+        "The time"
+       ],
+       "items": [
+        [
+         "choosing a quieter mixer-grinder",
+         "The source"
+        ],
+        [
+         "sitting at the back of the hall",
+         "The path"
+        ],
+        [
+         "leaving after one hour",
+         "The time"
+        ],
+        [
+         "shutting the window",
+         "The path"
+        ],
+        [
+         "turning the volume down",
+         "The source"
+        ],
+        [
+         "taking a quiet break after loud sound",
+         "The time"
+        ]
+       ],
+       "a": "as given",
+       "why": "Source is where the sound is made, path is what lies between, and time is how long you stay. Each lowers the dose.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "After a loud night you hear a faint ringing. What does this most likely show?",
+       "opts": [
+        "The sound was more than the ear could take",
+        "The ear is now cleaner",
+        "Hearing has improved"
+       ],
+       "a": 0,
+       "why": "Ringing and muffled hearing are signs that the sound was too much. If they come again and again, the loss may stay.",
+       "outcome": 2
+      },
+      {
+       "t": "order",
+       "p": "Put the parts of a fair noise test in order.",
+       "a": [
+        "Write a guess for each place",
+        "Play the same steady sound at the same volume",
+        "Hold the phone at the same height and distance",
+        "Read the 30-second average twice",
+        "Compare the readings"
+       ],
+       "why": "The guess comes first, so the test can surprise you. Only one thing changes at a time, and each reading is repeated because one try can be a fluke.",
+       "outcome": 1
+      },
+      {
+       "t": "write",
+       "p": "Plants may respond to the vibration of a chewing caterpillar. What do we still not know about plants and our noise?",
+       "lines": 3,
+       "a": "Appel and Cocroft found in 2014 that plants responded to vibrations of chewing. Very few studies have looked at what human noise does to plants, so it is an open question.",
+       "why": "A strong answer names the finding and says that almost all noise research has been on people, birds and sea mammals.",
+       "outcome": 3
+      },
+      {
+       "t": "mcq",
+       "p": "Which is true of the 15 days in India's noise rules?",
+       "opts": [
+        "A state may relax night quiet hours to midnight",
+        "Loudspeakers may be used all night on them",
+        "Crackers have no limit on them"
+       ],
+       "a": 0,
+       "why": "A state may allow loudspeakers until midnight on up to 15 days in a year, for festivals. The rest of the rules still apply.",
+       "outcome": 4
+      },
+      {
+       "t": "odd",
+       "p": "Which is the odd one out: smoke alarm, train horn, ambulance siren, ticking clock?",
+       "a": "The ticking clock, because it is not made to warn.",
+       "why": "The others are made loud on purpose, to stand out and to carry a meaning that people have learned.",
+       "outcome": 6
+      },
+      {
+       "t": "draw",
+       "p": "Draw two opposite waves and the line they make when added together.",
+       "a": "One wave that rises and falls, another that falls where the first rises, and a flat line for their sum.",
+       "why": "Noise-cancelling headphones play the opposite of the incoming sound, so that squeezing and stretching of the air add to nothing.",
+       "outcome": 5
+      },
+      {
+       "t": "perspective",
+       "p": "Noise limits are set for human ears and measured where people live.",
+       "views": [
+        {
+         "who": "Campaigners such as the Awaaz Foundation",
+         "says": "The limits protect health, so they should apply equally to every source and every maker of the sound."
+        },
+        {
+         "who": "Biologists who study animals in cities (an imagined view)",
+         "says": "Other beings hear different pitches, and a rule shaped to human ears leaves out what birds, dogs and whales need."
+        }
+       ],
+       "ask": "Should a rule about noise count what a bird or a dog hears?",
+       "a": "Answers vary. A strong answer says that the human limits are a start. Animals could be added by measuring the pitches they hear and the places they live. This is not done yet.",
+       "why": "Both views are real. Neither is wrong, and the first has been the way rules have been written so far.",
+       "outcome": 3
+      },
+      {
+       "t": "truefalse",
+       "p": "A chicken's ear can grow new hair cells after loud sound, and a person's ear cannot.",
+       "a": true,
+       "why": "True. Researchers found this in birds in 1987 and 1988. Why mammals cannot is still being worked out.",
+       "outcome": 2
+      },
+      {
+       "t": "fill",
+       "p": "A sound with 100 times the energy of another is ____ decibels higher.",
+       "a": [
+        "20"
+       ],
+       "why": "Every factor of 10 in energy is 10 decibels. 100 is 10 × 10, so it is 20 decibels.",
+       "outcome": 1
+      },
+      {
+       "t": "mcq",
+       "p": "Why can a silent electric scooter be a danger?",
+       "opts": [
+        "People who cannot see it rely on hearing it",
+        "It uses more power",
+        "It runs slower than other scooters"
+       ],
+       "a": 0,
+       "why": "People who are blind, and anyone stepping off a kerb, use hearing to know a vehicle is near. The European Union has required new electric cars to make a sound at low speeds since 2019.",
+       "outcome": 6
+      }
+     ]
+    },
+    {
+     "id": "ws-challenge",
+     "title": "Reasoning with decibels and evidence (challenge)",
+     "tier": "challenge",
+     "mins": 30,
+     "context": "This sheet asks you to reason about energy, evidence and fair rules, and to argue both sides of questions that scientists and neighbours still disagree about.",
+     "items": [
+      {
+       "t": "count",
+       "p": "A cracker reads 125 decibels at 4 metres. In the open, how many decibels would it read at 2 metres?",
+       "a": "131",
+       "why": "Halving the distance adds about 6 decibels, so 125 + 6 = 131. At 1 metre it would be close to 137.",
+       "outcome": 4
+      },
+      {
+       "t": "mcq",
+       "p": "A road reads 70 decibels. Half of the cars are taken off. What is the new level?",
+       "opts": [
+        "About 35 decibels",
+        "About 60 decibels",
+        "About 67 decibels"
+       ],
+       "a": 2,
+       "why": "Half the sources takes off only about 3 decibels. The lower numbers come only when most of the cars are gone.",
+       "outcome": 1
+      },
+      {
+       "t": "truefalse",
+       "p": "A sound too quiet to hurt the ear cannot harm health, even if it goes on night after night.",
+       "a": false,
+       "why": "False. In 2018 the World Health Organization found strong evidence that long-lasting road noise at night raises the risk of heart disease. This happens at levels far below those that damage hearing.",
+       "outcome": 3
+      },
+      {
+       "t": "mcq",
+       "p": "Cotton wool cuts about 6 decibels. About how many times less sound energy reaches the ear?",
+       "opts": [
+        "2 times",
+        "6 times",
+        "About 4 times"
+       ],
+       "a": 2,
+       "why": "3 decibels is half the energy and 6 decibels is half again, so about one quarter, which is 4 times less.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "A foam earplug cuts about 25 decibels. About how many times less energy reaches the ear?",
+       "opts": [
+        "Roughly 300 times",
+        "25 times",
+        "2,500 times"
+       ],
+       "a": 0,
+       "why": "Every 10 decibels is 10 times less, so 20 decibels is 100 times less and 5 more decibels is about 3 times again. That makes close to 300.",
+       "outcome": 5
+      },
+      {
+       "t": "write",
+       "p": "Scientists still disagree about hidden hearing loss in people. What evidence would you try to collect to settle it?",
+       "lines": 3,
+       "a": "A test that can see the links between hair cells and nerve in living people. Or a large study of young people with a lot of noise in their past and with little, using careful tests of hearing speech in noise.",
+       "why": "A strong answer says that the evidence in mice is clear, and that people need a test that can detect what a normal test misses.",
+       "outcome": 2
+      },
+      {
+       "t": "sort",
+       "p": "Sort each statement by whether India's noise rules contain it.",
+       "cats": [
+        "It is in the rules",
+        "It is not in the rules"
+       ],
+       "items": [
+        [
+         "Loudspeakers need written permission",
+         "It is in the rules"
+        ],
+        [
+         "A night-shift worker has quiet hours by day",
+         "It is not in the rules"
+        ],
+        [
+         "A silence zone is within 100 metres of a hospital, school or court",
+         "It is in the rules"
+        ],
+        [
+         "The limits take account of what dogs and birds hear",
+         "It is not in the rules"
+        ],
+        [
+         "Limits are given in dB(A)",
+         "It is in the rules"
+        ]
+       ],
+       "a": "as given",
+       "why": "The rules set limits for areas and times and set conditions for loudspeakers. They do not cover shift workers by day or the hearing of other animals, which is part of the debate about whose sound counts.",
+       "outcome": 4
+      },
+      {
+       "t": "mcq",
+       "p": "Which result best shows that noise, and not something else, slowed the reading of children beside a railway?",
+       "opts": [
+        "The lag ended when the noise was cut",
+        "Teachers said so",
+        "One school showed a lag"
+       ],
+       "a": 0,
+       "why": "If removing the noise removes the lag, noise was the cause. A single school or a teacher's opinion cannot rule out other causes.",
+       "outcome": 3
+      },
+      {
+       "t": "write",
+       "p": "A friend says, 'I am used to the trains, so they cannot harm me.' Give two reasons this is wrong.",
+       "lines": 3,
+       "a": "Hair cells may be lost, which makes the noise seem less. Also the body's stress response and the heart rate during sleep still respond to each train, though you may not wake.",
+       "why": "A good answer gives the hair-cell reason and the sleeping-body reason.",
+       "outcome": 3
+      },
+      {
+       "t": "perspective",
+       "p": "A festival loudspeaker plays until midnight on the last night.",
+       "views": [
+        {
+         "who": "A festival organiser (an imagined view)",
+         "says": "This is one of the few nights a year when the community celebrates together, and the state allows it."
+        },
+        {
+         "who": "A mother whose baby is ill (an imagined view)",
+         "says": "A baby cannot move away from the sound or sleep through the noise, and the quiet hours protect those who are already weak."
+        }
+       ],
+       "ask": "What would you try before banning it or allowing it?",
+       "a": "Answers vary. A strong answer looks for a middle way, such as turning the speakers away from homes, lowering the volume, ending earlier or moving the stage.",
+       "why": "Both are real. The rules allow a few relaxed days, and the child's health and the community's joy are both worth protecting.",
+       "outcome": 4
+      },
+      {
+       "t": "mcq",
+       "p": "A hospital ward has many alarms, and most do not need action. What is the best fix?",
+       "opts": [
+        "Make every alarm louder",
+        "Rank alarms so only the urgent ones sound loudly",
+        "Remove all alarms"
+       ],
+       "a": 1,
+       "why": "A warning that sounds too often is ignored. Ranking keeps the urgent ones rare enough to be believed.",
+       "outcome": 6
+      },
+      {
+       "t": "fill",
+       "p": "A classroom reads 78 decibels by day. A silence zone's limit by day is 50. The gap is ____ decibels.",
+       "a": [
+        "28"
+       ],
+       "why": "78 − 50 = 28. That is a very big gap, since every 10 decibels is 10 times the energy.",
+       "outcome": 1
+      },
+      {
+       "t": "match",
+       "p": "Match each warning to what it tells us.",
+       "pairs": [
+        [
+         "pressure cooker whistle",
+         "The steam has reached full pressure"
+        ],
+        [
+         "train horn",
+         "Keep off the track"
+        ],
+        [
+         "ambulance siren",
+         "Move aside"
+        ],
+        [
+         "coastal siren tower",
+         "A cyclone or a tsunami is coming"
+        ]
+       ],
+       "a": "as given",
+       "why": "A warning works because people have learned what it means. A sound with no agreed meaning warns nobody.",
+       "outcome": 6
+      },
+      {
+       "t": "write",
+       "p": "The sound of your own heartbeat in a quiet room: is it noise? Argue it in two sentences for each side.",
+       "lines": 3,
+       "a": "Noise: it is unwanted when you are trying to sleep. Not noise: it is your own body and a sign of life, and you did not choose to hear it but it is yours.",
+       "why": "A strong answer sees that noise is about the listener, and a meter would give a single number for both views.",
+       "outcome": 0
+      },
+      {
+       "t": "truefalse",
+       "p": "Plants have no ears, so noise and vibration cannot matter to them.",
+       "a": false,
+       "why": "False. In 2014 Appel and Cocroft showed that plants made more defence chemicals when played the vibrations of a caterpillar chewing. They sense vibration through their leaves.",
+       "outcome": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "maths",
+   "value": [
+    {
+     "problem": "One auto horn measures 90 decibels at your window. Every doubling of the number of horns adds about 3 decibels, and every ten times as many horns adds 10. Find the level for 2 horns, 10 horns and 100 horns. A friend says 2 horns make 180. Say what is wrong.",
+     "answer": "2 horns: about 93. 10 horns: 100. 100 horns: 110. The friend added the numbers, but decibels count how many times the energy has grown.",
+     "explain": "Two horns carry 2 times the energy, so 90 + 3 = 93. Ten horns carry 10 times the energy, so 90 + 10 = 100. A hundred carry 100 times, so 90 + 20 = 110. Energy adds. Decibels count the tens of times it has grown, so they do not add like ordinary numbers.",
+     "math_unit": "math.fractions.ratio-and-proportion.L5",
+     "how": "e1",
+     "context": "This problem uses a horn at your window to show how decibels combine when sources are added.",
+     "why_maths": "The decibel scale counts multiplications of energy. Reading it correctly needs this ratio sum, or a street of horns would seem twice as loud as it is."
+    },
+    {
+     "problem": "A mixer-grinder reads 90 decibels and ordinary talk reads 60. How many times more sound energy does the mixer-grinder carry? What roughly 104 decibels against 74?",
+     "answer": "1,000 times in both cases.",
+     "explain": "Both gaps are 30 decibels. Each 10 decibels is 10 times the energy, so 30 decibels is 10 × 10 × 10 = 1,000. The same gap gives the same ratio wherever the two numbers sit on the scale.",
+     "math_unit": "math.multiplication.multi-digit.L4",
+     "how": "e1",
+     "context": "This problem asks how much more energy a loud sound carries than a quiet one.",
+     "why_maths": "The decibel scale is a ratio scale. A gap of the same size means the same multiplying factor, which is why one number can describe sounds from a whisper to a cracker."
+    },
+    {
+     "problem": "A steady source reads 100 decibels at 1 metre in the open. Each doubling of distance takes off about 6 decibels. Find the level at 2, 4, 8 and 16 metres. At about what distance does it fall to 64 decibels?",
+     "answer": "94, 88, 82 and 76 decibels. It falls to 64 at 64 metres.",
+     "explain": "Each doubling takes off 6: 100 → 94 → 88 → 82 → 76. To reach 64 we must take off 36, which is 6 doublings. Doubling 6 times from 1 metre gives 2 × 2 × 2 × 2 × 2 × 2 = 64 metres.",
+     "math_unit": "math.fractions.ratio-and-proportion.L5",
+     "how": "e1",
+     "context": "This problem uses the distance pattern from the third part of the noise map, with a louder source.",
+     "why_maths": "Distance makes sound fall in a repeating pattern, a fixed drop for each doubling. Spotting a pattern like this predicts a reading you never measured."
+    },
+    {
+     "problem": "A child's safe weekly listening is 40 hours at 75 decibels, and every 3 decibels more halves the time. Fill in the safe hours for 75, 78, 81, 84, 87 and 90 decibels. Then say how long is safe at 100 decibels, which many phones can reach at full volume.",
+     "answer": "40, 20, 10, 5, 2.5 and 1.25 hours. At 100 decibels, only about 7 minutes in a week.",
+     "explain": "Each extra 3 decibels halves the time. From 75 to 100 is 25 decibels, about 8 lots of 3 and a bit more. Halving 8 times gives 40 ÷ 256, about 0.16 hours. The extra third of a lot makes it about 0.12 hours, or about 7 minutes.",
+     "math_unit": "math.division.division-facts.L4",
+     "how": "p1",
+     "context": "This problem works out the weekly allowance for earphones at several volumes.",
+     "why_maths": "Repeated halving shows how quickly safe time collapses as the volume rises. A graph of the hours bends sharply, which is the reason the allowance is given as a pair of numbers."
+    },
+    {
+     "problem": "A foam earplug cuts 25 decibels and cotton wool cuts 6 decibels. About how many times less sound energy does each let through? How many times better is the earplug?",
+     "answer": "Earplug roughly 300 times less. Cotton wool about 4 times less. The earplug is about 80 times better.",
+     "explain": "6 decibels is two halvings of the energy, which is 4 times less. 25 decibels is 20 decibels, which is 100 times, and 5 more, which is about 3 times, so roughly 300 times. 300 ÷ 4 is about 75, so about 80 times better.",
+     "math_unit": "math.fractions.ratio-and-proportion.L5",
+     "how": "p1",
+     "context": "This problem compares two ways of protecting the ear using the energy ratio of each cut.",
+     "why_maths": "A difference of a few decibels sounds small, but the ratio of energies is large. This sum shows why cotton wool gives so little protection."
+    },
+    {
+     "problem": "A class of 40 children talking reads 80 decibels. Each time you halve the number of equal talkers, about 3 decibels come off. Find the level for 20, 10, 5 and 1 children. Why does one child alone not read 40?",
+     "answer": "77, 74, 71 and about 64 decibels. One child carries one fortieth of the energy, which is only about 16 decibels less, not 40.",
+     "explain": "Halving 40 children to 20 gives 77, halving to 10 gives 74, and halving to 5 gives 71. From 40 children to 1 child is about 5.3 halvings, so 80 − 16 = 64, close to the 60 of ordinary talk. A level of 40 would be 40 decibels below 80, which is only one ten-thousandth of the energy. One child is one fortieth of it.",
+     "math_unit": "math.division.division-facts.L4",
+     "how": "e1",
+     "context": "This problem asks why removing talkers from a class only lowers the level a little.",
+     "why_maths": "Taking away half of the sources gives a fixed drop, not half the number. This is why very large cuts in traffic are needed to make a street feel much quieter."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "projects",
+   "value": [
+    {
+     "id": "p1",
+     "title": "My week of listening: how many hours, how loud?",
+     "days": 7,
+     "mins": 60,
+     "context": "In this project you log a week of your own listening, through earphones and speakers. You work out whether it fits the World Health Organization's weekly allowance for a child. It shows that the dose for the ear depends on both how loud it is and for how long.",
+     "materials": [
+      {
+       "item": "a sheet of squared paper for a weekly chart",
+       "qty": 1
+      },
+      {
+       "item": "a pencil",
+       "qty": 1
+      },
+      {
+       "item": "a phone or earphones, if you use them",
+       "qty": 1
+      },
+      {
+       "item": "a clock or the phone's own screen-time or listening record",
+       "qty": 1
+      }
+     ],
+     "schedule": [
+      {
+       "day": 1,
+       "mins": 10,
+       "what": "Draw the weekly chart and write a guess for the week's total."
+      },
+      {
+       "day": 2,
+       "mins": 5,
+       "what": "Log yesterday's listening hours and the volume check."
+      },
+      {
+       "day": 3,
+       "mins": 5,
+       "what": "Log the listening hours and the volume check."
+      },
+      {
+       "day": 4,
+       "mins": 5,
+       "what": "Log the listening hours and the volume check."
+      },
+      {
+       "day": 5,
+       "mins": 5,
+       "what": "Log the listening hours and the volume check."
+      },
+      {
+       "day": 6,
+       "mins": 5,
+       "what": "Log the listening hours and the volume check."
+      },
+      {
+       "day": 7,
+       "mins": 25,
+       "what": "Add up, compare with the allowance and make a family plan."
+      }
+     ],
+     "record": "Keep a chart with a column for each day. For each day write the hours of listening through earphones and the hours through a speaker. Add a tick if you could hear someone speaking to you at arm's length. At the end, write the weekly total and one change you will make.",
+     "setup": [
+      {
+       "art": "A weekly chart with seven columns, one for each day, and rows for earphone hours, speaker hours and an arm's-length check.",
+       "caption": "1. Draw the chart and guess the week's total."
+      },
+      {
+       "art": "A child wearing earphones with a parent speaking to her at arm's length, the child looking puzzled.",
+       "caption": "2. Do the arm's-length check: can you hear someone speaking to you?"
+      },
+      {
+       "art": "A bar chart of the days with a line across it marked 40 hours.",
+       "caption": "3. Add up the week and compare with the allowance."
+      }
+     ],
+     "flow": [
+      {
+       "id": "p1s1",
+       "mins": 10,
+       "do": "Draw a chart with seven columns for the week. Make one row for the hours of listening with earphones. Make a second row for hours with a speaker or television. Make a third row for the arm's-length check. Write your guess for the total for the week.",
+       "say": "How many hours do you think you listen through earphones in a week? Write a guess and do not change it.",
+       "kid": "Draw the weekly chart. Write a guess for the week's total.",
+       "adult": false,
+       "parent": "Younger children can use coloured blocks for each half hour. If the child does not use earphones, count the hours of television, music or class sound instead, and note that this is the one to compare."
+      },
+      {
+       "id": "p1s2",
+       "mins": 25,
+       "do": "On each of days 2 to 6, spend 5 minutes in the evening. Fill in the hours of the day before from memory or from the phone's own record. Do the arm's-length check: wear the earphones at the usual volume and ask someone to speak to you from an arm's length away. Tick if you can hear them clearly. If you cannot, turn the volume down until you can.",
+       "say": "When did you wear earphones yesterday? For how long? At the usual volume, could you hear me at arm's length?",
+       "kid": "Each evening, fill in your listening hours. Do the arm's-length check.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "Could you hear someone speaking at arm's length, and if not, what does that tell you?",
+         "good": [
+          "The sound was louder than the voice, so the earphones were too loud.",
+          "Any honest answer, with the turning down noted."
+         ]
+        }
+       ],
+       "wait": "Do this each evening for five days",
+       "parent": "Many phones show listening levels in their health or settings pages. Look at them together if they are available. Phone volume is not a true decibel number, so the arm's-length check is a practical test, not a measurement."
+      },
+      {
+       "id": "p1s3",
+       "mins": 25,
+       "do": "On the last day, add up the week's hours. Compare with the allowance. For a child it is up to 40 hours a week at 75 decibels. Every 3 decibels louder halves the safe time. Work out, if your earphones were at 81 decibels, how many hours would be safe (40 halved twice is 10). Write a plan for your family with one thing you will keep and one you will change. If your family goes to loud functions, add foam earplugs to the plan.",
+       "say": "The World Health Organization says 75 decibels for up to 40 hours is the weekly allowance for a child. If the sound is 3 decibels louder, what happens to the hours?",
+       "kid": "Add up the week. Work out the safe hours at 81 decibels. Write one change.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "What is the safe time at 81 decibels, and how did you work it out?",
+         "good": [
+          "10 hours. 81 is 6 decibels more than 75, which is two lots of 3, so 40 halved twice is 10.",
+          "Any answer that halves the time for each 3 decibels."
+         ]
+        }
+       ],
+       "think": "Which is easier to change for your ears, the volume or the hours?",
+       "parent": "The weekly allowance is a guide for safe listening. Because the real decibel level depends on the earphones, treat the hours as a rough guide and the arm's-length check as the daily rule."
+      }
+     ],
+     "safety": "Never turn the volume up for the arm's-length check. If someone at arm's length cannot be heard clearly, turn the volume down, and take the earphones out if the sound is ever painful."
+    },
+    {
+     "id": "p2",
+     "title": "A street noise report: measure it, ask the neighbours, suggest a fix",
+     "days": 5,
+     "mins": 85,
+     "context": "In this project you study one noise on your own street. You measure it by day and by night, ask three neighbours how it affects them, and suggest fixes. It shows that noise is both a measurement and a matter of people with different needs.",
+     "materials": [
+      {
+       "item": "a phone with a sound-meter app",
+       "qty": 1
+      },
+      {
+       "item": "paper, a pencil and a clipboard or hard book",
+       "qty": 1
+      },
+      {
+       "item": "a grown-up to go with you",
+       "qty": 1
+      }
+     ],
+     "safety": "Stay on the pavement or at your gate and go with a grown-up. Do not go near traffic.",
+     "schedule": [
+      {
+       "day": 1,
+       "mins": 15,
+       "what": "Choose the noise and write what you expect."
+      },
+      {
+       "day": 2,
+       "mins": 20,
+       "what": "Measure by day, at two times."
+      },
+      {
+       "day": 3,
+       "mins": 15,
+       "what": "A grown-up measures it at night."
+      },
+      {
+       "day": 4,
+       "mins": 20,
+       "what": "Ask three neighbours, including one who sees it differently."
+      },
+      {
+       "day": 5,
+       "mins": 15,
+       "what": "Write the report and three fixes."
+      }
+     ],
+     "record": "Make a one-page report. Put in the noise's name, the readings by day and by night, and what three neighbours said. Then give three fixes, one for the source, one for the path or distance and one for the time.",
+     "setup": [
+      {
+       "art": "A child on a pavement with a grown-up, holding a phone towards a street scene with a loudspeaker on a pole.",
+       "caption": "1. Choose one noise on your street and measure it."
+      },
+      {
+       "art": "A child talking to a woman at a doorway with a notebook in her hands.",
+       "caption": "2. Ask three neighbours what they think of it."
+      },
+      {
+       "art": "A single page headed Street noise report with a table of readings and three fixes listed.",
+       "caption": "3. Write the report and the three fixes."
+      }
+     ],
+     "flow": [
+      {
+       "id": "p2s1",
+       "mins": 15,
+       "do": "Choose one noise on your street that bothers people, such as horns at a junction, a loudspeaker, a generator or building work. Write what you expect to find: how loud it is by day and by night, and who minds it most.",
+       "say": "Which noise on our street do people talk about? Who do you think minds it most, and who minds it least?",
+       "kid": "Choose one noise. Write what you expect.",
+       "adult": false,
+       "parent": "Pick a noise that is regular so it can be measured again. Avoid choosing a single neighbour's private matter, which could cause a quarrel. A road, a junction, a generator or a building site is better."
+      },
+      {
+       "id": "p2s2",
+       "mins": 20,
+       "do": "Stand at the same place on the pavement or at your gate, with a grown-up, at two times in the day. Take the 30-second average twice at each time. Write the numbers and what you could hear.",
+       "say": "Is it louder at one time of the day? What makes the number go up?",
+       "kid": "Measure twice at two times of day. Write the numbers.",
+       "adult": true
+      },
+      {
+       "id": "p2s3",
+       "mins": 15,
+       "do": "A grown-up measures the same noise from the same place after 10 at night, if it is there then. Write the numbers. If the noise is not there at night, write that and the quiet reading.",
+       "say": "At night, the limit for homes is lower. How does your number compare?",
+       "kid": "A grown-up measures at night. Write the number.",
+       "adult": true,
+       "parent": "Compare with 55 by day and 45 at night for residential areas, or 50 and 40 within 100 metres of a school, hospital or court. Remember the phone's reading is a guide, not proof."
+      },
+      {
+       "id": "p2s4",
+       "mins": 20,
+       "do": "With a grown-up, ask three neighbours: how does this noise affect you, when is it worst, and what would help? Include at least one person with a different view. This could be a night-shift worker, a street vendor, a shopkeeper or a person who runs the noise. Write the answers in their own words.",
+       "say": "Listen first. You are not trying to win an argument. What does each person say they need?",
+       "kid": "Ask three neighbours the same three questions. Write what they say.",
+       "adult": true,
+       "ask": [
+        {
+         "q": "Did all three give the same answer? Why or why not?",
+         "good": [
+          "No. Different people need different things at different times.",
+          "An answer that notices a sleeping baby and a shop owner may want opposite things."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "p2s5",
+       "mins": 15,
+       "do": "Write the report on one page. Include the noise, the numbers and what the neighbours said. Then add three fixes, one for each lever. Make it quieter at the source, put distance or a barrier in its path, and change the time. Check that each fix would work for the people you asked.",
+       "say": "A good fix helps the person who is hurt and does not unfairly hurt the person who makes the sound. Can yours do both?",
+       "kid": "Write the page. Add three fixes, one for each lever.",
+       "adult": false,
+       "think": "Whose job is it to fix a noise that belongs to everybody?",
+       "parent": "If the child would like, help them to share the report with the building's residents' association or the local ward office. Only share names with permission."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "games",
+   "value": [
+    {
+     "id": "g1",
+     "title": "Quiet Street: a team card game about bringing a street's sound down",
+     "mins": 25,
+     "players": [
+      "alone",
+      "with a parent",
+      "with friends"
+     ],
+     "context": "In this team card game, sounds arrive on a street one by one. The players use fix cards to bring the street's total level under a limit. It shows how decibels combine, and why a quieter source, more distance or a barrier each help.",
+     "setup": [
+      {
+       "art": "A table with a street sheet drawn as a road with five boxes along it, and a zone card above it.",
+       "caption": "1. Draw the street with 5 boxes. Choose a zone card and put it above the street."
+      },
+      {
+       "art": "Two piles of cards, sounds and fixes, with a hand of four fix cards held by each player.",
+       "caption": "2. Shuffle the sound cards and the fix cards into two piles. Deal four fix cards to each player."
+      },
+      {
+       "art": "A street with three sound cards laid out and a fix card placed under one of them.",
+       "caption": "3. Each round, a sound card joins the street. Players then play fix cards on the sounds."
+      }
+     ],
+     "printables": [
+      {
+       "kind": "cards",
+       "title": "12 sound cards",
+       "items": [
+        "A bus horn at the junction, 88 decibels.",
+        "An auto horn in the lane, 85 decibels.",
+        "A lorry rumbling past, 78 decibels.",
+        "A neighbour's television, 60 decibels.",
+        "A wedding band with a loudspeaker, 90 decibels.",
+        "A street dog barking, 68 decibels.",
+        "A generator on a shop roof, 80 decibels.",
+        "A hammering workshop, 84 decibels.",
+        "A vendor calling out, 72 decibels.",
+        "A group of cyclists ringing bells, 62 decibels.",
+        "A festival loudspeaker, 92 decibels.",
+        "Children playing cricket, 66 decibels."
+       ]
+      },
+      {
+       "kind": "cards",
+       "title": "20 fix cards",
+       "items": [
+        "Turn it down. Take 6 decibels off one sound.",
+        "Turn it down. Take 6 decibels off one sound.",
+        "Turn it down. Take 6 decibels off one sound.",
+        "Turn it down. Take 6 decibels off one sound.",
+        "Turn it down. Take 6 decibels off one sound.",
+        "Turn it down. Take 6 decibels off one sound.",
+        "Move it farther away, double the distance. Take 6 decibels off one sound.",
+        "Move it farther away, double the distance. Take 6 decibels off one sound.",
+        "Move it farther away, double the distance. Take 6 decibels off one sound.",
+        "Move it farther away, double the distance. Take 6 decibels off one sound.",
+        "Put a heavy barrier in the way. Take 8 decibels off one sound.",
+        "Put a heavy barrier in the way. Take 8 decibels off one sound.",
+        "Put a heavy barrier in the way. Take 8 decibels off one sound.",
+        "Put a heavy barrier in the way. Take 8 decibels off one sound.",
+        "Change it for a quieter machine. Take 10 decibels off one sound.",
+        "Change it for a quieter machine. Take 10 decibels off one sound.",
+        "Change it for a quieter machine. Take 10 decibels off one sound.",
+        "Stop it for now. Take one sound out of the street.",
+        "Stop it for now. Take one sound out of the street.",
+        "Stop it for now. Take one sound out of the street."
+       ]
+      },
+      {
+       "kind": "cards",
+       "title": "4 zone cards",
+       "items": [
+        "Silence zone. The street may be no louder than 50 decibels. Very hard.",
+        "Residential area. The street may be no louder than 55 decibels. Hard.",
+        "Commercial area. The street may be no louder than 65 decibels. Medium.",
+        "Industrial area. The street may be no louder than 75 decibels. Easy."
+       ]
+      },
+      {
+       "kind": "cards",
+       "title": "1 adding table card",
+       "items": [
+        "Adding two sounds. Take the louder level and add this much. If the two levels are the same, add 3. If they differ by 1, 2 or 3, add 2. If they differ by 4 to 9, add 1. If they differ by 10 or more, add 0. Start with the loudest sound and add the others one at a time, from the next loudest to the quietest. These are rounded, so the answers are close and not exact."
+       ]
+      }
+     ],
+     "rules": [
+      "This is a team game. All the players win together or lose together. You can play alone, with a parent or with friends.",
+      "Choose a zone card and put it above the street. For one or two players, choose Commercial. For three or four, choose Residential. Use an easier zone if the street keeps winning against you and a harder one if you win every time.",
+      "Shuffle the 12 sound cards and put them in a pile. Shuffle the 20 fix cards and deal four to each player. Put the rest in a pile for drawing.",
+      "Each round has two parts. First, turn the top sound card over and put it in the next empty box on the street. Second, the players take turns. Each plays one fix card from their hand on any sound in the street and puts it under that card. Then each draws a new card to bring their hand back to four. A player playing alone may play two fix cards on their turn. Then the next round starts.",
+      "A fix card changes the level of the sound it is placed under: take that many decibels off. A 'Stop it for now' card takes the sound out of the street altogether. Several fix cards can go on one sound. You can also choose not to play a card.",
+      "After the fifth sound has joined the street and the players have played their cards for that round, the game ends. Work out the street's level with the adding table card. Start with the loudest sound after its fixes and add each next one, loudest to quietest.",
+      "If the street's level is the same as or lower than the zone card's number, the team wins. If not, the street is too loud and the team loses. Talk about which fix cards would have helped.",
+      "If the fix pile runs out, nobody draws any more, and the players use the cards in their hands.",
+      "Say aloud after the game: which fix did we use most, and which could a real street use?"
+     ],
+     "flow": [
+      {
+       "id": "g1s1",
+       "mins": 5,
+       "do": "Cut out the cards or write each on a slip of paper. Draw a long street on a big sheet of paper with 5 boxes along it for the sounds. Shuffle the sound cards and the fix cards separately.",
+       "say": "This is a street with a limit. Sounds will come, and we will fix them together.",
+       "kid": "Cut out the cards. Draw the street with 5 boxes. Shuffle.",
+       "adult": false,
+       "parent": "Print the cards from this lesson. Cutting is for a grown-up if the child is under 8. Keep the cards in an envelope. The decibel numbers are made up, but realistic."
+      },
+      {
+       "id": "g1s2",
+       "mins": 5,
+       "do": "Choose a zone card and put it over the street. Deal four fix cards to each player. Read the adding table card together and try one sum: one sound of 80 and one of 80 make 83. One of 80 and one of 75 make 81.",
+       "say": "Two horns together are not double. Let us try adding 80 and 80. What do you think the answer is?",
+       "kid": "Read the adding table. Try 80 and 80.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "Two sounds of 80 decibels together make how many decibels?",
+         "good": [
+          "83. Twice the energy is 3 decibels more, and does not double the number.",
+          "About 83, not 160."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "g1s3",
+       "mins": 12,
+       "do": "Play five rounds. Each round, turn over a sound card and put it in the next box. Then each player plays one fix card under a sound and draws a card. Talk with your team about which sounds to fix first and why.",
+       "say": "Which sound should we fix first? Why is the loudest one the one that matters most?",
+       "kid": "Play the rounds. Talk about which sound to fix.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "Why is it better to fix the loudest sound than the quietest one?",
+         "good": [
+          "Because the loudest sound sets the street's level, and a quiet one adds almost nothing to it.",
+          "Because adding a 60 to a 90 changes almost nothing."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "g1s4",
+       "mins": 3,
+       "do": "After the fifth round, work out the street's level with the adding table. Check it against the zone card. Talk about the result.",
+       "say": "Is the street under the limit? What did the team do that worked best?",
+       "kid": "Work out the street's level. Check it against the zone.",
+       "adult": false,
+       "think": "Which fix would be easy for a real street, and which would be hard?"
+      }
+     ]
+    },
+    {
+     "id": "g2",
+     "title": "Higher or lower: the decibel ladder",
+     "mins": 20,
+     "players": [
+      "alone",
+      "with a parent",
+      "with friends"
+     ],
+     "context": "In this card game you guess whether the next sound is louder or quieter than the one before. You learn where everyday sounds sit on the decibel ladder. It shows the real sizes of sounds, from rustling leaves to a cracker.",
+     "setup": [
+      {
+       "art": "A deck of 14 cards face down, with one card turned up showing a sound name, and a player pointing.",
+       "caption": "1. Shuffle the 14 cards and put them face down in a pile. Turn the top card face up."
+      },
+      {
+       "art": "A hand turning a card over to reveal 'About 60 decibels' on the back.",
+       "caption": "2. Say 'higher' or 'lower'. Turn the new card over to check."
+      }
+     ],
+     "printables": [
+      {
+       "kind": "cards",
+       "title": "14 sound cards, with the decibel number on the back",
+       "items": [
+        {
+         "f": "Rustling leaves",
+         "b": "Roughly 20 decibels."
+        },
+        {
+         "f": "A whisper",
+         "b": "Roughly 30 decibels."
+        },
+        {
+         "f": "A quiet bedroom at night",
+         "b": "Roughly 35 decibels."
+        },
+        {
+         "f": "A humming fridge",
+         "b": "Roughly 40 decibels."
+        },
+        {
+         "f": "A ceiling fan on medium",
+         "b": "Roughly 50 decibels."
+        },
+        {
+         "f": "Ordinary talk",
+         "b": "Roughly 60 decibels."
+        },
+        {
+         "f": "A washing machine spinning",
+         "b": "Roughly 75 decibels."
+        },
+        {
+         "f": "A classroom of 40 talking children",
+         "b": "Roughly 80 decibels."
+        },
+        {
+         "f": "A busy road, seen from the pavement",
+         "b": "Roughly 80 decibels."
+        },
+        {
+         "f": "An auto horn from 2 metres away",
+         "b": "Roughly 90 decibels."
+        },
+        {
+         "f": "A mixer-grinder at arm's length",
+         "b": "Roughly 90 decibels."
+        },
+        {
+         "f": "A road drill from 2 metres away",
+         "b": "Roughly 100 decibels."
+        },
+        {
+         "f": "A cracker at the legal limit, 4 metres away",
+         "b": "Roughly 125 decibels."
+        },
+        {
+         "f": "A cracker bursting 1 metre away",
+         "b": "Roughly 137 decibels."
+        }
+       ]
+      },
+      {
+       "kind": "score sheet",
+       "title": "Score sheet, to copy by hand",
+       "items": [
+        "One row for each player. In each row, put a mark for every right guess."
+       ]
+      }
+     ],
+     "rules": [
+      "Shuffle the 14 cards and put them face down. Turn the top card over, face up, and read its name. Do not read the back yet.",
+      "The first player says whether the next card's sound is louder or quieter than the one showing, 'higher' or 'lower'. Then the card is turned over and the back is read out.",
+      "If the guess is right, the player earns one mark. If the two cards show the same number, any guess is right.",
+      "A player may also earn a bonus mark when the two cards are 10 or 20 decibels apart. The player says how many times more sound energy the louder card carries. For 10 decibels it is 10 times, and for 20 decibels it is 100 times.",
+      "The new card is now the one showing. Pass the turn to the next player.",
+      "When the pile is finished, count the marks. The player with the most marks wins. Players alone try to beat their last score.",
+      "Shuffle the cards and play again. A second time, try to remember where each sound goes on the ladder."
+     ],
+     "flow": [
+      {
+       "id": "g2s1",
+       "mins": 4,
+       "do": "Cut out the 14 cards and write each sound on the front and its number on the back. Shuffle and put them face down in a pile. Turn the top card up.",
+       "say": "Where would a whisper go on a ladder of sounds? Which of these do you think is the loudest?",
+       "kid": "Cut out the cards. Shuffle. Turn one up.",
+       "adult": false,
+       "parent": "The numbers are rounded and different meters show different readings. The cracker at 1 metre is worked out from the legal limit of 125 decibels at 4 metres. Every halving of distance adds about 6 decibels, so two halvings make about 12 more, or 137."
+      },
+      {
+       "id": "g2s2",
+       "mins": 12,
+       "do": "Play the pile through. Each player says 'higher' or 'lower', the next card is turned over, and the back is read out. Give a bonus mark for saying how many times more sound energy the louder card has. This is for cards that are 10 or 20 decibels apart.",
+       "say": "Is the next sound louder or quieter? Why do you think so?",
+       "kid": "Say higher or lower. Turn over the card.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "A card is 20 decibels louder than another. How many times more sound energy does it carry?",
+         "good": [
+          "100 times. Every 10 decibels is 10 times, and 20 is 10 times 10.",
+          "Roughly 100 times."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "g2s3",
+       "mins": 4,
+       "do": "Count the marks and talk about it. Which sounds surprised you? Where do the crackers sit compared with everyday sounds?",
+       "say": "Which sound was higher than you thought?",
+       "kid": "Count your marks. Which sound surprised you?",
+       "adult": false,
+       "think": "The ladder goes from 20 to 137. Why can one number do the work of so many?"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

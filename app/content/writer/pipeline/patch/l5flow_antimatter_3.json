@@ -1,0 +1,12 @@
+{
+ "unit": "sci.the-very-small.antimatter.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.21.description",
+   "value": "The Tao Te Ching is a Chinese text of about the 4th century BCE. Chapter 2 says that being and non-being give rise to each other, as long and short measure each other. In chapter 42 it says that the ten thousand things carry yin on their backs and hold yang in their arms. Does this mean ancient China knew about antimatter? No. The authors were writing about how to see the world and how to act in it. They knew nothing of electric charge, and they predicted no positron. What we can say honestly is narrower. People in many places and times found that a thing and its opposite are best understood together. Pair creation is one measured case where a thing and its opposite must also be made together."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

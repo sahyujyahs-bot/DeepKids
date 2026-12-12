@@ -12,21 +12,35 @@
   "art": "A child on a line of floor tiles with footprints going forward and back, and one footprint left over ahead of the start."
  },
  "outcomes": [
-  "I can say what an antiparticle is: a twin with the same mass and the opposite electric charge.",
-  "I can describe what happens when a particle meets its twin: both vanish and their mass becomes the energy of light.",
-  "I can explain that light with enough energy can turn into a particle and its twin, and that the total charge stays the same.",
-  "I can tell how the positron was predicted by Paul Dirac and found by Carl Anderson.",
-  "I can explain how a PET scan in a hospital uses positrons.",
-  "I can say what experiments at CERN have measured about antihydrogen, including that it falls downward.",
-  "I can state the open puzzle: the universe has far more matter than antimatter, and nobody knows why.",
-  "I can separate what is true about antimatter from film stories about bombs and anti-gravity."
+  "You will be able to say what an antiparticle is: a twin with the same mass and the opposite electric charge.",
+  "You will be able to describe what happens when a particle meets its twin: both vanish and their mass becomes the energy of light.",
+  "You will be able to explain that light with enough energy can turn into a particle and its twin, and that the total charge stays the same.",
+  "You will be able to tell how the positron was predicted by Paul Dirac and found by Carl Anderson.",
+  "You will be able to explain how a PET scan in a hospital uses positrons.",
+  "You will be able to say what experiments at CERN have measured about antihydrogen, including that it falls downward.",
+  "You will be able to state the open puzzle: the universe has far more matter than antimatter, and nobody knows why.",
+  "You will be able to separate what is true about antimatter from film stories about bombs and anti-gravity."
  ],
  "explanations": [
+  {
+   "concept": "Everything is made of atoms, and atoms are made of smaller particles that carry electric charge",
+   "status": "defined",
+   "definition": "An atom has a tiny heavy centre of protons and neutrons, with much lighter electrons around it. Electrons and protons carry electric charge of two opposite kinds.",
+   "description": "A grain of rice, a steel tumbler and your thumb are made of atoms, far too small to see. In the middle of an atom is a tiny heavy centre. It holds particles called protons and neutrons. Around the centre move much lighter particles called electrons. Mass is how much stuff something is made of. A proton has about 1,836 times the mass of an electron. Particles also have electric charge. You have seen it when a balloon rubbed on dry hair pulls the hair towards it. Charge comes in two kinds, positive and negative. Opposite kinds pull each other, and the same kind push each other away. The electron has a charge of minus 1 and the proton has plus 1. The neutron has no charge.",
+   "examples": [
+    "A hydrogen atom, the simplest atom, has one proton in its centre and one electron around it. Plus 1 and minus 1 add to zero, so the atom as a whole has no charge.",
+    "A helium atom has two protons and two neutrons in its centre, and two electrons around it."
+   ],
+   "perspectives": [],
+   "one_view": "That atoms hold protons, neutrons and electrons, and that charge comes in two kinds, is measured and agreed.",
+   "art": "An atom drawn as a small centre of plus-marked and plain balls with minus-marked dots circling it, beside a balloon lifting strands of hair.",
+   "context": "This card explains atoms, electrons, protons and electric charge, which the next cards build on."
+  },
   {
    "concept": "Every kind of particle has an opposite twin with the same mass and the opposite charge",
    "status": "defined",
    "definition": "An antiparticle is a particle with the same mass as its partner and the opposite electric charge. Matter made of antiparticles is called antimatter.",
-   "description": "Rub a balloon on dry hair and it pulls the hair towards it. That pull comes from electric charge, a property of the tiny particles in every material. Charge comes in two kinds, called positive and negative. The electron, a light particle found in every atom, has a charge of minus 1. In 1932 a particle was found with exactly the electron's mass and a charge of plus 1. It is called the positron. The positron is the electron's antiparticle. The proton, a heavy particle in the centre of every atom, has a charge of plus 1. Its twin, the antiproton, has the same mass and a charge of minus 1. Every kind of particle that has been checked has such a twin.",
+   "description": "The last card said that the electron has a charge of minus 1 and the proton plus 1. Now comes the surprise. In 1932 a particle was found with exactly the electron's mass and a charge of plus 1. It is called the positron. The positron is the electron's antiparticle. The proton also has a twin, the antiproton, with the same mass and a charge of minus 1. Every kind of particle that has been checked has such a twin. Matter made of such twins is called antimatter.",
    "examples": [
     "Electron: charge minus 1. Positron: charge plus 1. Their masses are equal as closely as anyone can measure.",
     "Proton: charge plus 1. Antiproton: charge minus 1. An experiment at CERN called BASE has compared the two and found them matched to a few parts in a hundred billion.",
@@ -40,7 +54,7 @@
   {
    "concept": "What is flipped in the twin and what stays the same",
    "status": "defined",
-   "definition": "An antiparticle has the same mass and lifetime as its particle. Its electric charge and a few other number-labels have the opposite sign.",
+   "definition": "An antiparticle has the same mass and lifetime as its particle. Its electric charge and a few other labels have the opposite sign.",
    "description": "The twin is not a ghost and not a shadow. A positron is as real and as solid as an electron. Its mass is the same. If the particle lasts a certain time before breaking up, the twin lasts the same time. What is flipped is the sign of the charge, and the signs of a few other labels that physicists use to keep count of particles. So what about a particle with no charge? The neutron has zero charge, and it still has a twin. A neutron is made of three smaller particles called quarks, which do have charges. The antineutron is made of the three opposite quarks. A photon, the packet of light, has nothing to flip. A photon is its own twin.",
    "examples": [
     "A neutron holds quarks with charges of plus two-thirds, minus one-third and minus one-third, which add to zero. An antineutron holds minus two-thirds, plus one-third and plus one-third, which also add to zero.",
@@ -55,7 +69,7 @@
    "concept": "Antimatter was first found on paper: Paul Dirac's equation had one answer too many",
    "status": "defined",
    "definition": "In 1928 Paul Dirac wrote an equation for the electron that also had a second solution, describing a particle of the same mass and opposite charge.",
-   "description": "What number, multiplied by itself, makes 4? Two is one answer. Minus two is another. The sum has two answers, and you cannot throw one away just because you did not expect it. In 1928 the English physicist Paul Dirac wrote an equation to describe an electron moving at very high speed. It matched every measurement. It also had a second solution, like the minus two. The second solution described something with the electron's mass and a positive charge. At first Dirac guessed this might be the proton. Others showed that it could not be, because the proton is about 1,836 times heavier. In 1931 Dirac wrote that the solution must be a new particle that nobody had seen, an 'anti-electron'.",
+   "description": "What number, multiplied by itself, makes 4? Two is one answer. Minus two is another. A sum like this can have two answers, and you cannot throw one away just because you did not expect it. Physicists write the rules for particles as equations, which are sentences of mathematics. In 1928 the English physicist Paul Dirac wrote an equation for an electron moving at very high speed. It matched every measurement. It also had a second solution, like the minus two. The second solution described something with the electron's mass and a positive charge. At first Dirac guessed this might be the proton. Others showed that it could not be, because the proton is about 1,836 times heavier. In 1931 Dirac wrote that the solution must be a new particle that nobody had seen, an 'anti-electron'.",
    "examples": [
     "Dirac was a very quiet man who trusted the beauty of an equation as a guide. He shared the Nobel Prize in Physics in 1933.",
     "The same equation also explained why the electron acts as a tiny magnet, which nobody had been able to explain before."
@@ -99,7 +113,7 @@
    "concept": "When a particle meets its twin, both vanish and light flies out",
    "status": "defined",
    "definition": "Annihilation is the meeting of a particle and its antiparticle, in which both disappear and their mass becomes energy, mostly carried away by photons.",
-   "description": "A positron let loose in ordinary material slows down within about a millimetre and meets an electron. Then both are gone. In their place, two photons fly off in exactly opposite directions. A photon is a packet of light. These two are gamma rays, a kind of light with far more energy than the light we see. Each one carries more than 2 lakh times the energy of a photon of green light. Nothing has been destroyed in the sense of lost. The electric charges, plus 1 and minus 1, added up to zero before, and light has zero charge. The energy stored in the two masses is now the energy of the two photons. This meeting is called annihilation, from a Latin word for 'nothing'.",
+   "description": "A positron let loose in ordinary material slows down within about a millimetre and meets an electron. Then both are gone. In their place, two photons fly off in exactly opposite directions. A photon is a packet of light. These two are gamma rays, a kind of light with far more energy than the light we see. Each one carries more than 2 lakh times the energy of a photon of green light. Nothing has been destroyed in the sense of lost. The electric charges, plus 1 and minus 1, added up to zero before, and light has zero charge. The energy stored in the two masses is now the energy of the two photons. (Mass is stored energy. The next card explains this.) This meeting is called annihilation, from a Latin word for 'nothing'.",
    "examples": [
     "For a tiny moment before they vanish, an electron and a positron can circle each other like a small atom, called positronium. It lasts less than a millionth of a second.",
     "A proton meeting an antiproton makes a spray of lighter particles, which soon break up and end as light and other light particles."
@@ -113,23 +127,37 @@
    "concept": "The flash obeys Einstein's rule that mass is stored energy",
    "status": "defined",
    "definition": "Einstein's rule says the energy stored in a mass equals the mass multiplied by the speed of light, multiplied by the speed of light again. In annihilation, all of that stored energy is released.",
-   "description": "In 1905 Albert Einstein showed that mass is a very dense store of energy. The amount is the mass multiplied by the speed of light, and then by the speed of light again. Light travels at about 30 crore metres per second, so the answer is huge. Burning coal releases less than a billionth of the energy stored in its mass. Annihilation releases all of it. If 1 gram of antimatter met 1 gram of matter, the energy would be about what 40,000 homes use in a year, if each used 100 units of electricity a month. Science has no final account of what energy is. The physicist Richard Feynman wrote that we have no knowledge of what energy is. We know only that a number we calculate stays the same through every change.",
+   "description": "In 1905 Albert Einstein showed that mass is a very dense store of energy. The amount is the mass multiplied by the speed of light, and then by the speed of light again. Light travels at about 30 crore metres per second, so the answer is huge. Burning coal releases less than a billionth of the energy stored in its mass. Annihilation releases all of it. If 1 gram of antimatter met 1 gram of matter, a huge amount of energy would come out. It is about what 40,000 homes use in a year, if each used 100 units of electricity a month.",
    "examples": [
     "The Sun turns about 40 lakh tonnes of its mass into light every second by joining small nuclei, and it has done so for about 460 crore years.",
     "A paper clip weighs about 1 gram. The energy stored in that mass, if it could all be released, would match what a large power station makes in a day. No known process on Earth releases it, because there is no paper clip of antimatter to meet it."
    ],
+   "perspectives": [],
+   "art": "A balance with one gram of matter and one gram of antimatter on the pans, and beside it a small town of 40,000 lit houses under a calendar showing one year.",
+   "context": "This card connects the flash of annihilation to the rule that mass is stored energy.",
+   "one_view": "That mass is stored energy, and how much, has been measured in nuclear reactions and in annihilation, and physicists agree on it."
+  },
+  {
+   "concept": "Science can measure energy exactly, and still has no final answer to what energy is",
+   "status": "idea",
+   "definition": "Energy is a number that physicists calculate and that stays the same through every change. Science has no final account of what energy is.",
+   "description": "The last card used the word energy again and again. So what is it? You have met it in a moving cricket ball, a hot tawa and a bright lamp. For each, physicists calculate a number. They find that the total of all the numbers stays the same through every change. A ball's energy of motion turns into heat in the ground, and the total does not change. This is very useful. But it does not say what energy is made of. The physicist Richard Feynman wrote that we have no knowledge of what energy is. We know only that a number we calculate stays the same.",
+   "examples": [
+    "A cricket ball, a hot tawa and a lit lamp hold energy in three different forms. In every change, the total of all the forms stays the same.",
+    "The question 'what is energy?' is like the question 'what is space?'. We can measure both and use both, and nobody has a final account of either."
+   ],
    "perspectives": [
     {
      "who": "Richard Feynman, in his Lectures on Physics, volume 1, chapter 4",
-     "explanation": "Energy is a number that does not change when nature goes through its changes. Feynman stressed that this is an abstract rule about a number and that physics does not say what energy is made of."
+     "explanation": "Energy is a number that does not change when nature goes through its changes. Feynman stressed that this is an abstract rule about a number, and that physics does not say what energy is made of."
     },
     {
      "who": "Engineers who build reactors and scanners",
      "explanation": "For practical work, energy is whatever can be made to heat, move or light something, and the amount can be measured to many decimal places. They need no deeper account to use it."
     }
    ],
-   "art": "A balance with one gram of matter and one gram of antimatter on the pans, and beside it a small town of 40,000 lit houses under a calendar showing one year.",
-   "context": "This card connects the flash of annihilation to the rule that mass is stored energy, and says where science has no final definition."
+   "art": "A cricket ball in flight, a hot tawa and a lit lamp, each with a number beside it, and a total at the bottom that stays the same.",
+   "context": "This card says plainly where science has no final definition: what energy is."
   },
   {
    "concept": "The reverse also happens: light can turn into a particle and its twin",
@@ -148,7 +176,7 @@
    ],
    "art": "A wavy arrow arriving near a small nucleus and splitting into two spiral tracks curling in opposite directions, one marked minus and one marked plus.",
    "context": "This card shows that light and matter can turn into each other in both directions, always keeping the charge count.",
-   "one_view": "That light with enough energy makes a particle and its twin together has been measured in cloud chambers and in laboratories, and physicists agree on it. What a particle is, in the pictures on a later card, is argued."
+   "one_view": "Light with enough energy makes a particle and its twin together. This is measured, and physicists agree. What a particle really is, is argued, as a later card shows."
   },
   {
    "concept": "Antimatter is around you: in bananas, in thunderstorms and in rays from space",
@@ -229,6 +257,20 @@
    "context": "This card answers the question of whether gravity acts on antimatter in the usual direction."
   },
   {
+   "concept": "Antimatter bombs and antimatter engines belong to films, and the numbers show why",
+   "status": "defined",
+   "definition": "Antimatter cannot serve as a fuel or a weapon. Making it takes far more energy than it gives back, and only tiny amounts can be made or stored.",
+   "description": "In films, a small jar of antimatter can destroy a city or drive a starship. The sums for the energy are right. Everything else is wrong. Antimatter is not dug up. It must be made, and making it costs far more energy than it returns. For each antiproton CERN catches, about a million protons are fired. All the antimatter CERN has ever made, if it met matter at once, would light one electric bulb for a few minutes. To collect a single gram at today's rate would take longer than the age of the Earth. And there is nowhere to keep it. The traps hold a few atoms, in a magnet the size of a room. So antimatter is a tool for asking questions about nature, and for scanning patients.",
+   "examples": [
+    "Engineers have studied antimatter rockets on paper, because no fuel packs more energy into a gram. The studies all end at the same wall: there is no way to make the fuel.",
+    "In 2024, CERN tested moving trapped particles in a lorry across its own site, as a first move towards carrying antiprotons to other laboratories."
+   ],
+   "perspectives": [],
+   "one_view": "The amounts made and the energy costs are published by CERN, and no physicist disputes them.",
+   "art": "A film poster of a glowing jar on one side, and on the other a room-sized magnet with an arrow pointing to an empty-looking spot labelled 'a few atoms'.",
+   "context": "This card sets the film stories about antimatter beside the real amounts."
+  },
+  {
    "concept": "The great puzzle: the universe should have made equal amounts, and almost nothing should be left",
    "status": "idea",
    "definition": "The matter-antimatter puzzle is the unexplained fact that the universe contains matter and almost no antimatter, although every known way of making particles makes both in equal numbers.",
@@ -240,11 +282,11 @@
    "perspectives": [
     {
      "who": "Andrei Sakharov, in Moscow in 1967",
-     "explanation": "The universe began with equal amounts, and some process in the first moments tipped the balance. He listed three things such a process would need. This is the most widely held approach."
+     "explanation": "The universe began with equal amounts, and some process in the first moments tipped the balance. He listed three things such a process would need. First, a way to change the count of matter particles. Second, a difference between matter and antimatter. Third, a universe cooling too fast for things to even out again. This is the most widely held approach."
     },
     {
      "who": "A smaller group of cosmologists",
-     "explanation": "Perhaps the universe simply began with a little more matter, and there is nothing to explain. Most physicists find this unsatisfying, because a very fast early stretching of space, which the evidence supports, would have thinned any starting excess to nothing."
+     "explanation": "Perhaps the universe simply began with a little more matter, and there is nothing to explain. Most physicists find this unsatisfying, because the evidence says that space stretched extremely fast in the first moments. That would have spread any starting extra so thin that nothing was left."
     }
    ],
    "art": "A huge crowd of paired dots, black with white, fading into a glow, and one single dot left standing with a small galaxy drawn inside it.",
@@ -276,7 +318,7 @@
    "concept": "A first clue: Chien-Shiung Wu showed that nature can tell left from right",
    "status": "defined",
    "definition": "In 1957 Chien-Shiung Wu's experiment showed that one of nature's forces, the weak force, acts differently on a process and on its mirror image.",
-   "description": "Physicists had long believed that nature's laws have no preference between a thing and its mirror image. It seemed too obvious to test. In 1956 two theorists, Tsung-Dao Lee and Chen-Ning Yang, pointed out that for one force nobody had checked. This force, called the weak force, makes some unstable atoms change into others. Chien-Shiung Wu, a physicist at Columbia University, did the test. With a team in Washington she cooled atoms of cobalt-60 to within a hundredth of a degree of the lowest possible temperature, and lined up their centres with a magnet. If mirror images were equal, electrons would fly out equally both ways. They did not. More flew out one way. Lee and Yang received the Nobel Prize in 1957. Wu, who had done the experiment, did not.",
+   "description": "Hold your right hand up to a mirror. The mirror shows a left hand. Physicists had long believed that nature's laws work the same in a mirror: build any experiment as its mirror image, and you should get the mirror-image result. It seemed too obvious to test. In 1956 two theorists, Tsung-Dao Lee and Chen-Ning Yang, pointed out that for one force nobody had checked. This force, called the weak force, makes some unstable atoms change into others. Chien-Shiung Wu, a physicist at Columbia University, did the test. With a team in Washington she cooled atoms of cobalt-60 to within a hundredth of a degree of the lowest possible temperature, and lined up their centres with a magnet. If mirror images were equal, electrons would fly out equally both ways. They did not. More flew out one way. Lee and Yang received the Nobel Prize in 1957. Wu, who had done the experiment, did not. Why does this matter for antimatter? It was the first proof that nature does not treat everything evenly. The next card shows the same lesson for matter and antimatter.",
    "examples": [
     "The mirror rule that Wu's test broke is called parity. The result was confirmed within days by a second team at Columbia.",
     "Wu received the first Wolf Prize in Physics in 1978. Many physicists have said she should have shared the Nobel Prize."
@@ -298,9 +340,9 @@
    "concept": "A second clue: matter and antimatter do not behave quite alike, though the difference found is far too small",
    "status": "idea",
    "definition": "CP violation is a small measured difference between the behaviour of some particles and that of their antiparticles. The known amount is much too small to explain the leftover matter.",
-   "description": "After Wu's result, physicists hoped a deeper balance still held. Swap left for right and also swap matter for antimatter, and nature's laws should look the same. In 1964 James Cronin and Val Fitch tested this with particles called kaons. About two times in a thousand, the kaons did something the balance forbids. So nature does treat matter and antimatter a little differently. Physicists call this CP violation. In 1973 Makoto Kobayashi and Toshihide Maskawa showed how it could arise if there were three families of quarks, and all three were later found. But when the sums are done, this known difference could leave over far less matter than we see. It falls short by a factor of many crores. Some other difference must exist, and it has not been found.",
+   "description": "After Wu's result, physicists hoped a deeper balance still held. Swap left for right and also swap matter for antimatter, and nature's laws should look the same. In 1964 James Cronin and Val Fitch tested this with particles called kaons. About two times in a thousand, the kaons did something the balance forbids. So nature does treat matter and antimatter a little differently. Physicists call this CP violation. In 1973 Makoto Kobayashi and Toshihide Maskawa showed how it could arise if quarks came in six kinds, grouped as three pairs. Only three kinds were known then. The other three were found by 1995. But when the sums are done, this known difference could leave over far less matter than we see. It falls short by a factor of many crores. Some other difference must exist, and it has not been found.",
    "examples": [
-    "Sakharov's three needs were these. First, a process that can change the count of matter particles. Second, a difference between matter and antimatter. Third, a universe cooling too fast to even things out again.",
+    "Andrei Sakharov's second need was a difference between matter and antimatter. CP violation is such a difference, but the amount found so far is far too small.",
     "Experiments in Japan and the United States fire beams of neutrinos and antineutrinos through the Earth. They test whether these very light particles behave differently from their twins."
    ],
    "perspectives": [
@@ -339,24 +381,10 @@
    "context": "This card asks if every particle of matter must have a separate twin, which is not yet known."
   },
   {
-   "concept": "Antimatter bombs and antimatter engines belong to films, and the numbers show why",
-   "status": "defined",
-   "definition": "Antimatter cannot serve as a fuel or a weapon. Making it takes far more energy than it gives back, and only tiny amounts can be made or stored.",
-   "description": "In films, a small jar of antimatter can destroy a city or drive a starship. The sums for the energy are right. Everything else is wrong. Antimatter is not dug up. It must be made, and making it costs far more energy than it returns. For each antiproton CERN catches, about a million protons are fired. All the antimatter CERN has ever made, if it met matter at once, would light one electric bulb for a few minutes. To collect a single gram at today's rate would take longer than the age of the Earth. And there is nowhere to keep it. The traps hold a few atoms, in a magnet the size of a room. So antimatter is a tool for asking questions about nature, and for scanning patients.",
-   "examples": [
-    "Engineers have studied antimatter rockets on paper, because no fuel packs more energy into a gram. The studies all end at the same wall: there is no way to make the fuel.",
-    "In 2024, CERN tested moving trapped particles in a lorry across its own site, as a step towards carrying antiprotons to other laboratories."
-   ],
-   "perspectives": [],
-   "one_view": "The amounts made and the energy costs are published by CERN, and no physicist disputes them.",
-   "art": "A film poster of a glowing jar on one side, and on the other a room-sized magnet with an arrow pointing to an empty-looking spot labelled 'a few atoms'.",
-   "context": "This card sets the film stories about antimatter beside the real amounts."
-  },
-  {
    "concept": "What is an antiparticle? Three pictures that give the same answers",
    "status": "debated",
    "definition": "Physicists have described the antiparticle as a hole in a sea of hidden electrons, as a particle running backward in time, and as an opposite ripple in a field. All three give the same predictions.",
-   "description": "The measurements are settled. The picture behind them is not. Dirac first imagined that empty space is a full sea of hidden electrons, and that a positron is a missing electron, a hole. A bubble in water is such a hole, and a bubble moves as if it were a thing. Later Ernst Stueckelberg and Richard Feynman showed that the sums treat a positron exactly like an electron travelling backward in time. Today most physicists use a third picture. Space is filled with fields, and a particle is a small ripple in a field. The electron and the positron are the two kinds of ripple that the same field can carry. Each picture gives the same numbers. Science cannot yet say what a particle is, or which picture, if any, is how things are.",
+   "description": "The measurements are settled. The picture behind them is not. Dirac first imagined that empty space is a full sea of hidden electrons, and that a positron is a missing electron, a hole. A bubble in water is such a hole, and a bubble moves as if it were a thing. Later Ernst Stueckelberg and Richard Feynman showed that the maths treats a positron exactly like an electron travelling backward in time. Today most physicists use a third picture. Space is filled with fields, and a particle is a small ripple in a field. The electron and the positron are the two kinds of ripple that the same field can carry. Each picture gives the same numbers. Science cannot yet say what a particle is, or which picture, if any, is how things are.",
    "examples": [
     "When a seat in a full cinema row is empty and people shift along one by one, the empty seat seems to travel the other way.",
     "The lesson on the particle zoo explains the picture of fields and ripples.",
@@ -383,7 +411,7 @@
    "concept": "Opposites that arise together: an old idea, and how it differs from antimatter",
    "status": "idea",
    "definition": "Several old traditions taught that opposites come into being together and depend on each other. These teachings are about how we think and live, and they did not describe particles.",
-   "description": "The Tao Te Ching, a Chinese text of about the 4th century BCE, says in chapter 2 that being and non-being give rise to each other, as long and short measure each other. In chapter 42 it says that the ten thousand things carry yin on their backs and hold yang in their arms. Does this mean ancient China knew about antimatter? No. The authors were writing about how to see the world and how to act in it. They knew nothing of electric charge, and they predicted no positron. What we can say honestly is narrower. People in many places and times found that a thing and its opposite are best understood together. Pair creation is one measured case where a thing and its opposite must also be made together.",
+   "description": "The Tao Te Ching is a Chinese text of about the 4th century BCE. Chapter 2 says that being and non-being give rise to each other, as long and short measure each other. In chapter 42 it says that the ten thousand things carry yin on their backs and hold yang in their arms. Does this mean ancient China knew about antimatter? No. The authors were writing about how to see the world and how to act in it. They knew nothing of electric charge, and they predicted no positron. What we can say honestly is narrower. People in many places and times found that a thing and its opposite are best understood together. Pair creation is one measured case where a thing and its opposite must also be made together.",
    "examples": [
     "Yin and yang are not enemies in the Chinese texts. Each holds the seed of the other, and a healthy whole needs both.",
     "A matter particle and its twin are not enemies either. They are two forms that one packet of energy can take."
@@ -725,6 +753,12 @@
   ]
  },
  "terms": [
+  {
+   "term": "Atom",
+   "meaning": "The tiny building block of ordinary things, with a heavy centre and light electrons around it.",
+   "example": "A steel tumbler is made of crores of crores of crores of atoms.",
+   "art": "A tumbler with a zoom-in circle showing a small atom."
+  },
   {
    "term": "Electric charge",
    "meaning": "A property of tiny particles that makes some push and some pull. It comes in two kinds, positive and negative.",

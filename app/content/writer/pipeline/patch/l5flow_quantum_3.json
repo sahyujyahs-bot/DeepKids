@@ -1,0 +1,12 @@
+{
+ "unit": "sci.the-very-small.quantum.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.parent",
+   "value": "On a ramp, the eraser can rest at almost any height. On the staircase, it can rest only on a step. This is a comparison with the energy of an electron in an atom, which can sit only at certain energy levels."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

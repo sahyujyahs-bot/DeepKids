@@ -6,20 +6,20 @@
 **Intro.** *Toss a coin in Chennai. A friend tosses a coin in Shillong. Could your two coins agree more often than chance allows, with no phone call and no trick inside the coins?* For coins, the answer is no. If two coins agree more than chance allows, somebody fixed them beforehand or somebody passed a signal. For pairs of photons made in a certain way, the answer measured in labs is yes, and no fixing and no signal explains it. This is one of several findings about very small things that do not fit our everyday picture. Physicists agree on the measurements and on the maths. They do not agree on what the maths says the world is like. Today you meet the findings first, and then the argument.
 
 ## Learning outcomes
-0. I can say what 'quantum' means: energy and some other amounts come in counted steps, and I can say why we never notice the steps.
-1. I can describe what is actually measured when light is tested: single arrivals that build up a wave-like pattern.
-2. I can explain that quantum rules give exact chances for many events and no certainty about one event.
-3. I can say what entanglement is: two particles whose results are linked, though each result alone is random.
-4. I can use the three-in-four game to explain what John Bell's test checks, and what the experiments found.
-5. I can explain why entanglement cannot carry a message.
-6. I can name four views of what quantum theory means, and say that experiments have not chosen between them.
-7. I can tell apart what quantum physics shows from claims that it proves thoughts create the world.
+0. You will be able to say what 'quantum' means: energy and some other amounts come in whole counted packets, and say why we never notice the packets.
+1. You will be able to describe what is actually measured when light is tested: single arrivals that build up a wave-like pattern.
+2. You will be able to explain that quantum rules give exact chances for many events and no certainty about one event.
+3. You will be able to say what entanglement is: two particles whose results are linked, though each result alone is random.
+4. You will be able to use the three-in-four game to explain what John Bell's test checks, and what the experiments found.
+5. You will be able to explain why entanglement cannot carry a message.
+6. You will be able to name four views of what quantum theory means, and say that experiments have not chosen between them.
+7. You will be able to tell apart what quantum physics shows from claims that it proves thoughts create the world.
 
 ## Terms
-- **Quantum**: A counted step. Something is quantum when it can change only in whole steps and never in a part of a step. *e.g.* Rice is counted in grains. You can have 100 grains or 101, and never 100 and a half grains.
+- **Quantum**: A smallest counted amount. Something is quantum when it can change only in whole packets and never in a part of a packet. *e.g.* Rice is counted in grains. You can have 100 grains or 101, and never 100 and a half grains.
 - **Photon**: One packet of light. Light of one colour hands over its energy in whole photons. *e.g.* A camera in a very dark room records single speckles, and each speckle is one photon arriving.
-- **Joule**: A unit of energy. One joule is about the energy needed to lift a small apple one metre. *e.g.* A photon of green light carries about 4 × 10⁻¹⁹ joules, which is a joule divided by ten 19 times.
-- **Planck's constant**: The number that sets the size of the quantum steps. It is about 6.6 × 10⁻³⁴ joule-seconds, which is very tiny. *e.g.* It is so small that a swinging playground swing seems to take any energy at all, with no steps that you can feel.
+- **Joule**: A unit of energy. One joule is about the energy needed to lift a small apple one metre. *e.g.* A photon of green light carries about 4 × 10⁻¹⁹ joules, which is four ten-millionths of a millionth of a millionth of a joule.
+- **Planck's constant**: The number that sets the size of the smallest quantum amounts. It is about 6.6 × 10⁻³⁴ joule-seconds, which is very tiny. *e.g.* It is so small that a playground swing seems to take any energy at all, with no jumps that you can feel.
 - **Electron**: A very small particle of matter with mass and a negative electric charge. Electrons live around the centre of every atom. *e.g.* In an electron microscope, fast electrons show a single virus.
 - **Wavelength**: The distance from one crest of a wave to the next crest. *e.g.* Ripples in a steel plate of water can have a wavelength of about one centimetre.
 - **Polarising lens**: A lens that lets through light vibrating in one direction only. Some sunglasses are polarising. *e.g.* Hold two polarising sunglasses one behind the other and turn one. The view goes bright, then dark.
@@ -39,7 +39,7 @@
 - **Qubit**: The working part of a quantum computer, held in a mix of 0 and 1. *e.g.* An ordinary computer bit is a switch that is 0 or 1, and a qubit can be in a mix of both.
 - **Quantum computer**: A machine that calculates with qubits held in superposition and entangled with each other. *e.g.* Present machines are small and make many errors, and how useful they will become is argued.
 - **Laser**: A device that gives a beam of light in which all the photons are of exactly the same kind. *e.g.* A supermarket barcode reader uses a laser, and so does the fibre that brings internet to a home.
-- **Atomic clock**: A clock that counts the quantum steps of atoms such as caesium, and keeps time more exactly than any other clock. *e.g.* India's official time is kept this way at the National Physical Laboratory in New Delhi.
+- **Atomic clock**: A clock that counts the very regular waves given off by atoms such as caesium, and keeps time more exactly than any other clock. *e.g.* India's official time is kept this way at the National Physical Laboratory in New Delhi.
 - **Enzyme**: A protein inside a living cell that speeds up one chemical reaction. *e.g.* An enzyme in your spit starts to break down the starch in a piece of roti.
 - **Tunnelling**: The passing of a particle through a barrier where the older physics says it has too little energy. *e.g.* In some enzymes, a hydrogen nucleus crosses a barrier by tunnelling.
 - **Cryptochrome**: A protein in the eyes of some birds that may help them sense the Earth's magnetic field. *e.g.* European robins are tested for it, and the full chain is still being worked out.
@@ -58,25 +58,25 @@
 
 ## Explanations
 ### 'Quantum' means a counted amount: light gives its energy in whole packets · *defined*
-**Definition:** A quantum is the smallest step in which something can change. Light of one colour gives up its energy in whole packets called photons, never in a part of a packet.
+**Definition:** A quantum is the smallest amount in which something can change. Light of one colour gives up its energy in whole packets called photons, never in a part of a packet.
 
-Rice can be counted in grains. You can have 100 grains or 101, and never 100 and a half that is still a whole grain. In 1900 the German physicist Max Planck found that the energy of light behaves the same way. Light of one colour hands over its energy in equal packets. One packet is called a photon. One photon of green light carries about 4 × 10⁻¹⁹ joules. A joule is the energy needed to lift a small apple about one metre. So a photon's energy is that amount divided by ten 19 times. The word for one such step is a quantum. The plural is quanta.
+Rice can be counted in grains. You can have 100 grains or 101, and never 100 and a half that is still a whole grain. In 1900 the German physicist Max Planck found that the energy of light behaves the same way. Light of one colour hands over its energy in equal packets. One packet is called a photon. One photon of green light carries about 4 × 10⁻¹⁹ joules. A joule is the energy needed to lift a small apple about one metre. So one photon of green light carries about four ten-millionths of a millionth of a millionth of a joule. The word for one such smallest amount is a quantum. The plural is quanta.
 - e.g. A small torch bulb that sends out 1 watt of green light sends out about 3 million million million photons every second.
 - e.g. A photon of blue light carries more energy than a photon of red light. A photon of ultraviolet light carries more still, which is why ultraviolet light can burn skin and red light cannot.
-- e.g. The electrons in an atom can hold only certain amounts of energy, like the steps of a ladder with nothing between the rungs.
+- e.g. The electrons in an atom, which are tiny light particles found in every atom, can hold only certain amounts of energy. These are called energy levels, like the rungs of a ladder with nothing between the rungs.
 - **Max Planck, in Berlin in 1900:** Planck brought in the packets to make his sums match the glow of hot objects. He called it an act of desperation. For years he hoped the packets were only a trick of the sums and not a fact about light.
 - **Albert Einstein, in 1905:** Einstein took the packets as real. He said light itself travels as packets, and he used that to explain why light can knock electrons out of metal. The lesson 'Light comes in packets' tells this story.
-### The steps are far too small to notice, which is why the everyday world looks smooth · *defined*
-**Definition:** Planck's constant sets the size of quantum steps. It is about 6.6 × 10⁻³⁴ joule-seconds, so the steps only show up for things about the size of atoms.
+### The smallest amounts are far too small to notice, which is why the everyday world looks smooth · *defined*
+**Definition:** Planck's constant sets the size of quantum amounts. It is about 6.6 × 10⁻³⁴ joule-seconds, so the amounts only show up for things about the size of atoms.
 
-From a bus window, a sand dune in the Thar desert looks smooth. Up close, it is grains. The quantum steps of nature are like the grains, and they are much finer. Their size is set by one number, called Planck's constant. It is about 6.6 × 10⁻³⁴ joule-seconds. Written out, that is a decimal point, then 33 zeros, then 66. When you push a swing, the energy you add is trillions of trillions of steps at once. You cannot feel single steps, just as you cannot feel single grains when you lift a sack of sand. For an atom, one step is a big change. That is why quantum rules matter most for atoms and things smaller than atoms.
+From a bus window, a sand dune in the Thar desert looks smooth. Up close, it is grains. The smallest amounts of nature are like the grains, and they are much finer. Their size is set by one number, called Planck's constant. It is about 6.6 × 10⁻³⁴ joule-seconds. Written out, that is a decimal point, then 33 zeros, then 66. When you push a swing, the energy you add is trillions of trillions of quanta at once. You cannot feel a single quantum, just as you cannot feel single grains when you lift a sack of sand. For an atom, one quantum is a big change. That is why quantum rules matter most for atoms and things smaller than atoms.
 - e.g. A photo on a phone looks smooth, and a drop of water on the screen shows the separate dots it is made of.
 - e.g. A cricket ball can roll at any speed you like, as far as anyone can measure. An electron in an atom can only jump between set energies.
-- e.g. An atom is about a ten-millionth of a millimetre across. Quantum steps are plain to see at that size.
+- e.g. An atom is about a ten-millionth of a millimetre across. Quantum amounts are plain to see at that size.
 ### Light spreads out like a wave and arrives as single packets · *defined*
 **Definition:** When light is sent through two narrow slits, it lands on a screen one photon at a time. The landings build up a striped pattern of the kind waves make.
 
-Here is what is measured. Send very dim light through two narrow slits towards a screen that records each arrival. The light arrives as single dots, one photon at a time. Nobody can say where the next dot will land. After many thousands of dots, a pattern of bright and dark stripes appears. Stripes like these are what waves make when two sets of ripples cross. So the arrivals are counted, like particles, and the pattern is spread out, like a wave. 'Wave' and 'particle' are words from the everyday world. Light does what it does, and each word fits only part of it. What a photon is between the lamp and the screen, science cannot yet say. The lessons 'Light comes in packets' and 'Particles that behave like waves' go through these tests step by step.
+Here is what is measured. Send very dim light through two narrow slits towards a screen that records each arrival. The light arrives as single dots, one photon at a time. Nobody can say where the next dot will land. After many thousands of dots, a pattern of bright and dark stripes appears. Stripes like these are what waves make when two sets of ripples cross. So the arrivals are counted, like particles, and the pattern is spread out, like a wave. 'Wave' and 'particle' are words from the everyday world. Light does what it does, and each word fits only part of it. What a photon is between the lamp and the screen, science cannot yet say. The lessons 'Light comes in packets' and 'Particles that behave like waves' go through these tests one by one.
 - e.g. In 1928 in Kolkata, C. V. Raman and K. S. Krishnan found that a little of the light passing through a liquid comes out with a changed colour. Each photon had given a fixed amount of energy to one molecule, which fits light arriving as packets.
 - e.g. A camera sensor in a dark room shows speckles. Each speckle marks single photons arriving.
 - **Isaac Newton, in his book 'Opticks' of 1704:** Newton pictured light as a stream of tiny particles. Sharp shadows seemed to fit that.
@@ -169,8 +169,8 @@ If atoms follow quantum rules, and a cricket ball is made of atoms, why does a b
 ### Quantum rules at work: lasers, phone chips, hospital scanners and secret keys · *defined*
 **Definition:** Many everyday machines work only because of quantum rules, and newer machines use superposition and entanglement directly.
 
-Quantum theory is not only a puzzle. It is the most used theory in engineering. The chip in a phone works because engineers know the energy steps of electrons in silicon. A laser works because photons like to join others of exactly the same kind. A hospital MRI scanner reads a quantum property, called spin, of the hydrogen nuclei in the body's water. Atomic clocks count the steps of caesium atoms, and India's official time is kept this way at the National Physical Laboratory in New Delhi. Newer tools use entanglement itself. Two people who share entangled photons can make a secret key, and anyone listening in disturbs the link and is found out. In 2023 India began a National Quantum Mission, with about ₹6,000 crore, to build such tools.
-- e.g. An LED bulb gives light when electrons drop down an energy step and each gives out one photon.
+Quantum theory is not only a puzzle. It is the most used theory in engineering. The chip in a phone works because engineers know the energy levels of electrons in silicon. A laser works because photons tend to join others of exactly the same kind. A hospital MRI scanner reads a quantum property, called spin, of the hydrogen nuclei in the body's water. Atomic clocks keep time by counting the very regular waves that caesium atoms give off. India's official time is kept this way at the National Physical Laboratory in New Delhi. Newer tools use entanglement itself. Two people who share entangled photons can make a secret key, and anyone listening in disturbs the link and is found out. In 2023 India began a National Quantum Mission, with about ₹6,000 crore, to build such tools.
+- e.g. An LED bulb gives light when electrons drop from a higher energy level to a lower one and each gives out one photon.
 - e.g. Test links that share secret keys with single photons have been built in several countries.
 - e.g. A quantum computer is a machine that calculates with qubits held in superposition and entangled with each other. Present machines are small and make many errors.
 ### Living beings and quantum rules: some findings, and some claims still argued · *idea*
@@ -184,13 +184,13 @@ Every living cell runs on chemistry, and chemistry is quantum rules at work. A h
 ### Antimatter came out of joining quantum theory with Einstein's rules for fast motion · *defined*
 **Definition:** Antimatter is matter made of particles that have the same mass as ordinary particles and the opposite electric charge. Quantum theory predicted it before it was seen.
 
-In 1928 the English physicist Paul Dirac wrote an equation for the electron. It obeyed quantum theory and also Einstein's rules for things moving close to the speed of light. The equation had an extra solution nobody had asked for. It described a particle with the electron's mass and the opposite charge. In 1932, Carl Anderson in California photographed the track of exactly such a particle. It was named the positron. Every kind of particle has such a twin, though a few, such as the photon, are their own twin. When a particle meets its twin, both turn into light or other particles. Your body gives off a few thousand positrons each day from the potassium in your food. The lesson on antimatter tells how hospitals use positrons, and why the universe holds so little antimatter.
+Quantum theory made one more prediction before anyone saw it. In 1928 the English physicist Paul Dirac wrote an equation for the electron. It obeyed quantum theory and also Einstein's rules for things moving close to the speed of light. The equation had an extra solution nobody had asked for. It described a particle with the electron's mass and the opposite charge. In 1932, Carl Anderson in California photographed the track of exactly such a particle. It was named the positron. Every kind of particle has such a twin, though a few, such as the photon, are their own twin. When a particle meets its twin, both turn into light or other particles. Your body gives off a few thousand positrons each day from the potassium in your food. The lesson on antimatter tells how hospitals use positrons, and why the universe holds so little antimatter.
 - e.g. A PET scanner in a hospital maps where positrons meet electrons inside the body.
 - e.g. At CERN, physicists make whole atoms of antihydrogen and hold them in magnetic traps.
 ### String theory: an untested idea that every particle is a tiny vibrating string · *idea*
 **Definition:** String theory is a mathematical proposal that the basic things of nature are tiny strings whose different vibrations appear as different particles. It has no experimental test so far.
 
-Quantum theory describes three of the four known forces very well. It has not been joined with the fourth, gravity. One attempt is string theory. It proposes that an electron or a photon is a tiny loop or thread. Different ways of vibrating would show up as different particles, as one veena string gives different notes. The strings would be about 10⁻³⁵ metres long. That is a metre divided by ten 35 times, far smaller than any machine can probe. The maths works only if space has more directions than the three we move in. After more than 50 years of work, the theory has made no prediction that an experiment has checked. So string theory is an idea, and not established science. The lesson on unfinished theories gives the case for and against.
+The last card showed quantum theory joined with Einstein's rules for fast motion. Nature has four basic forces: gravity, the electromagnetic force, and the strong and weak forces inside atoms. Quantum theory describes three of them very well. It has not been joined with the fourth, gravity. One attempt is string theory. It proposes that an electron or a photon is a tiny loop or thread. Different ways of vibrating would show up as different particles, as one veena string gives different notes. The strings would be about 10⁻³⁵ metres long. That is a metre divided by ten 35 times, far smaller than any machine can probe. The maths works only if space has more directions than the three we move in. After more than 50 years of work, the theory has made no prediction that an experiment has checked. So string theory is an idea, and not established science. The lesson on unfinished theories gives the case for and against.
 - e.g. Ashoke Sen, who was born in Kolkata, is one of the leading thinkers in string theory.
 - e.g. Other attempts to join gravity with quantum theory exist, such as loop quantum gravity, and none has a test yet.
 - **String theorists such as Edward Witten and Ashoke Sen:** The theory includes gravity without being forced to, and its mathematics has solved problems in other parts of physics. They see it as the most promising lead.
@@ -215,8 +215,8 @@ Quantum theory has never failed a test. One of its predictions, about how strong
 - **Physicists who follow Niels Bohr:** Physics is about what we can say about nature from experiments. The theory already does that fully, so nothing is missing.
 
 ## Mostly agreed
-- The second is defined by counting the quantum steps of caesium atoms. *How we know:* A caesium atom switching between two of its energy steps gives off waves that repeat exactly 9,192,631,770 times in one second. Clocks built on this would drift by less than a second in crores of years, and satellite navigation depends on them.
-- Photons prefer to join other photons of exactly the same kind, and a laser is built on this. *How we know:* Einstein worked out this rule in 1917, using Planck's packets. The first laser was built by Theodore Maiman in 1960. Every barcode reader and optical fibre link uses the effect.
+- The second is defined using the energy levels of caesium atoms. *How we know:* A caesium atom switching between two of its energy levels gives off waves that repeat exactly 9,192,631,770 times in one second. Clocks built on this would drift by less than a second in crores of years, and satellite navigation depends on them.
+- Photons tend to join other photons of exactly the same kind, and a laser is built on this. *How we know:* Einstein worked out this rule in 1917, using Planck's packets. The first laser was built by Theodore Maiman in 1960. Every barcode reader and optical fibre link uses the effect.
 - The exact state of one particle can be moved onto another far away, if an ordinary message is sent as well. *How we know:* This is called quantum teleportation. It was proposed in 1993 and first carried out in 1997 by teams in Innsbruck and Rome. No matter travels, and the original state is destroyed in the process.
 - An unknown quantum state cannot be copied exactly. *How we know:* William Wootters and Wojciech Zurek, and separately Dennis Dieks, proved this in 1982. It is the reason a spy cannot secretly copy the photons of a quantum key.
 
@@ -412,13 +412,13 @@ Nilofer watched it. If she took the sari apart to look for the green, she though
   *Parent says:* Where does the eraser stay on the ramp? Where does it stay on the stairs? What happens if you put it between two steps?  
   *Child mode:* Place the eraser at different heights. On which one does it stay? Try putting it between two steps.
   - Ask: Between two steps, where does the eraser end up? (good: It rests on a step and never in between.; It rests on the nearest step below.)
-  - Note: On a ramp, the eraser can rest at almost any height. On the staircase, it can rest only on a step. This is a comparison with the energy of an electron in an atom, which can sit only on certain steps.
+  - Note: On a ramp, the eraser can rest at almost any height. On the staircase, it can rest only on a step. This is a comparison with the energy of an electron in an atom, which can sit only at certain energy levels.
 - **a1s3 (3 min)**  
   *Parent does:* Draw both and mark the rest heights with dots. Ask where the comparison breaks down.  
   *Parent says:* On the ramp, can you count the heights? On the stairs, how many? Where do you think this comparison is not right for an electron?  
   *Child mode:* Draw the ramp and the stairs. Dot each height where the eraser can rest.
-  - Note: The comparison breaks down because a step on a staircase is a place you can see, and an energy step is only a number. The steps are also far smaller than any we could feel. A swing, pushed once, gets trillions of trillions of them.
-  - Think: A real electron cannot be handed half a step. Why do we not feel steps when we push a swing?
+  - Note: The comparison breaks down because a step on a staircase is a place you can see, and an energy level is only a number. The smallest amounts are also far smaller than any we could feel. A swing, pushed once, gets trillions of trillions of them.
+  - Think: A real electron cannot be handed half a quantum. Why do we not feel single quanta when we push a swing?
 ### a2 · Many tosses, one chance: exact chances and an open single toss (20 min)
 - **record:** Make a table with the rounds across and the number of heads for each round. Work out the share of heads so far after each round, as heads out of tosses. Draw a small line graph of the share.
 - **a2s1 (4 min)**  
@@ -532,14 +532,14 @@ Nilofer watched it. If she took the sari apart to look for the green, she though
   - Think: A coin has a cause for every toss, if you knew everything about the throw. What would a method with no cause at all be like?
 
 ## Worksheets
-### Steps, dots and chances (core) (core, 15 questions)
+### Packets, dots and chances (core) (core, 15 questions)
 1. (mcq) Which picture fits the word 'quantum' best?  
    Options: A staircase, with no place to stand between steps / A smooth ramp / A heap of sand that you can remove a little of  
-   **Answer:** A staircase, with no place to stand between steps. *Why:* A quantum is a counted step. You can rest on a step and never between two steps, as the staircase shows. A ramp has no steps.
+   **Answer:** A staircase, with no place to stand between steps. *Why:* A quantum is a counted amount. You can rest on a step and never between two steps, as the staircase shows. A ramp has no steps.
 2. (fill) A photon of ultraviolet light carries ____ energy than a photon of red light.  
    **Answer:** ['more']. *Why:* Ultraviolet photons carry more energy than red ones, which is why ultraviolet light can burn skin and red light cannot.
-3. (truefalse) We do not notice quantum steps when we push a swing because the steps are far too small.  
-   **Answer:** True. *Why:* True. A push adds trillions of trillions of steps at once, so a single step is lost, like one grain in a sack of sand.
+3. (truefalse) We do not notice quanta when we push a swing because each quantum is far too small.  
+   **Answer:** True. *Why:* True. A push adds trillions of trillions of quanta at once, so a single one is lost, like one grain in a sack of sand.
 4. (sort) Sort each one by whether it is a single arrival or a pattern built up.  
    **Answer:** a speck on a camera sensor → Single arrival; bright and dark stripes after many dots → Pattern built up; one click of a detector → Single arrival; stripes getting clearer as dots are added → Pattern built up. *Why:* One photon lands as one dot, in a place nobody can predict. The stripes belong to many dots together.
 5. (mcq) Dim light goes through two slits. After 100,000 dots, what do you see?  
@@ -576,12 +576,12 @@ Nilofer watched it. If she took the sari apart to look for the green, she though
 3. (mcq) Why is checking all 16 pairs of plans better than playing a thousand rounds?  
    Options: A thousand rounds is too few / Plans cannot be played, only listed / It covers every case, with no luck  
    **Answer:** It covers every case, with no luck. *Why:* A list leaves nothing to chance. Rounds only give an estimate, and they tell you about the plans you tried.
-4. (order) Put these steps of the three-in-four game in order.  
+4. (order) Put these actions of the three-in-four game in order.  
    **Answer:** ['Agree on a plan for heads and tails', 'Toss your own coin and look only at it', 'Say red or blue at the same moment', 'Compare the words and score the round']. *Why:* The plan must come first, the coin is private, the words are said together, and only then do the words meet.
 5. (match) Match each view to its picture of an entangled pair.  
    **Answer:** Hidden answers (Einstein) → Each photon carries fixed results from the start; Pilot wave (de Broglie and Bohm) → A real wave joins the pair across any distance; Many-worlds (Everett) → Every result happens in its own branch; Relational (Rovelli) → A result exists only for whoever met the particle. *Why:* Each view is a way to tell the story of the same numbers. The tests have ruled out the first for fixed local answers, and not the others.
 6. (sort) Sort each statement by whether quantum physics shows it.  
-   **Answer:** Energy comes in counted steps → Quantum physics shows this; Thoughts change how water freezes → A claim or comparison, with no experiment behind it; Many dots build a striped pattern → Quantum physics shows this; The Upanishads predicted quantum physics → A claim or comparison, with no experiment behind it; Entangled pairs beat the limit of fixed answers → Quantum physics shows this; A quantum bracelet balances the body → A claim or comparison, with no experiment behind it. *Why:* The first column items are measured. A comparison with an old text can help a person think and proves nothing about nature, and a bracelet or water claim has no measurement.
+   **Answer:** Energy comes in counted packets → Quantum physics shows this; Thoughts change how water freezes → A claim or comparison, with no experiment behind it; Many dots build a striped pattern → Quantum physics shows this; The Upanishads predicted quantum physics → A claim or comparison, with no experiment behind it; Entangled pairs beat the limit of fixed answers → Quantum physics shows this; A quantum bracelet balances the body → A claim or comparison, with no experiment behind it. *Why:* The first column items are measured. A comparison with an old text can help a person think and proves nothing about nature, and a bracelet or water claim has no measurement.
 7. (write) In two sentences, explain why Fathima and Tenzin cannot use entangled photons to send a message.  
    **Answer:** Each person's results are random, however the other tests. The match shows only when they compare lists, and that needs an ordinary message at the speed of light or slower.. *Why:* A strong answer says that one side's list alone shows nothing, and that comparing lists needs an ordinary message.
 8. (draw) Draw a graph with photons sent along the bottom and photons that pass up the side, for a lens with a 1 in 2 chance.  
@@ -644,9 +644,9 @@ Nilofer watched it. If she took the sari apart to look for the green, she though
 - **Quantum Computers Explained: How Quantum Computing Works** (Science ABC, 6 min) id `B3U1NDUiwSA`: A plain introduction to what quantum computers do, with the idea that they use quantum rules and are not magic. *Check:* 
 
 ## Quiz
-1. (mcq) Why do we not notice quantum steps when we push a swing?  
-   Options: Swings are too heavy to follow quantum rules / Each step is far too small to feel / Steps happen only in light and never in motion  
-   **Answer:** Each step is far too small to feel. *Why:* The push adds so many tiny steps at once that no single step can be felt, like single grains in a sack of sand. If you chose the first one, the rules still apply to a swing, and they simply cannot be seen. If you chose the last one, steps appear in light and in the energy of atoms.
+1. (mcq) Why do we not notice quantum amounts when we push a swing?  
+   Options: Swings are too heavy to follow quantum rules / Each quantum is far too small to feel / Quantum amounts show up only in light and never in motion  
+   **Answer:** Each quantum is far too small to feel. *Why:* The push adds so many tiny quanta at once that no single one can be felt, like single grains in a sack of sand. If you chose the first one, the rules still apply to a swing, and they simply cannot be seen. If you chose the last one, quanta appear in light and in the energy of atoms.
 2. (mcq) A photon of blue light and a photon of red light arrive. Which carries more energy?  
    Options: The red photon, because red light is brighter / They carry the same, since both are light / The blue photon  
    **Answer:** The blue photon. *Why:* Blue photons carry more energy than red ones, and ultraviolet photons carry more still. That is why ultraviolet light can burn skin and red light cannot. Brightness is about how many photons arrive, not how much each one carries.
@@ -685,9 +685,9 @@ Nilofer watched it. If she took the sari apart to look for the green, she though
    **Answer:** A speck of dust hit by air molecules. *Why:* An observer is anything that records a result. Dust, film and detectors all do it, and the theory works the same with no person present.
 
 ## Applications
-- An LED torch or a phone light gives one pure colour. Each electron drops down one energy step and gives out one photon of that step's size. Look at a red LED and a blue LED on a charger. The blue one needs a bigger step, so each blue photon carries more energy.
+- An LED torch or a phone light gives one pure colour. Each electron drops from a higher energy level to a lower one and gives out one photon. Look at a red LED and a blue LED on a charger. The blue one has a bigger drop, so each blue photon carries more energy.
 - An MRI scanner in a hospital uses spin, a quantum property of the hydrogen nuclei in the body's water. If a family member has a scan, ask the technician how the scanner knows where the water is.
-- India's official time comes from atomic clocks at the National Physical Laboratory in New Delhi. These clocks count the energy steps of caesium atoms. Phone networks and satellite navigation need time that exact.
+- India's official time comes from atomic clocks at the National Physical Laboratory in New Delhi. These clocks count the very regular waves given off by caesium atoms. Phone networks and satellite navigation need time that exact.
 - The red line at a supermarket billing counter that reads a barcode is a laser. A laser works because photons like to join other photons of exactly the same kind, a rule Einstein worked out in 1917.
 - Some banks and phone makers can use chips that make random numbers from single quantum events, because nobody has found a pattern in them. A secret key made this way cannot be guessed.
 - ISRO's Space Applications Centre in Ahmedabad reported in 2021 that it sent a quantum-secured message across 300 metres of open air. Anyone listening in would disturb the photons and be found out.

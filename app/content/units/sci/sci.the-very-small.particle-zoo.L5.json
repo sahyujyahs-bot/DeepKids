@@ -12,14 +12,14 @@
   "art": "A child's open palm with faint straight lines passing down through it from a starry sky above."
  },
  "outcomes": [
-  "I can name the three kinds of particle that all everyday matter is built from: up quarks, down quarks and electrons.",
-  "I can add the charges of quarks to build a proton and a neutron.",
-  "I can explain that most of a proton's mass comes from energy inside it, and only about one hundredth from the quarks' own mass.",
-  "I can say what neutrinos and muons are, and why we do not notice them.",
-  "I can name the force-carrying particles and say which force each one carries.",
-  "I can explain what the Higgs field does and how the Higgs boson was found.",
-  "I can describe how a collider makes new particles and how a detector records them.",
-  "I can explain what physicists mean when they say a particle is a ripple in a field, and name three things the Standard Model does not explain."
+  "You will be able to name the three kinds of particle that all everyday matter is built from: up quarks, down quarks and electrons.",
+  "You will be able to add the charges of quarks to build a proton and a neutron.",
+  "You will be able to explain that most of a proton's mass comes from energy inside it, and only about one hundredth from the quarks' own mass.",
+  "You will be able to say what neutrinos and muons are, and why we do not notice them.",
+  "You will be able to name the force-carrying particles and say which force each one carries.",
+  "You will be able to explain what the Higgs field does and how the Higgs boson was found.",
+  "You will be able to describe how a collider makes new particles and how a detector records them.",
+  "You will be able to explain what physicists mean when they say a particle is a ripple in a field, and name three things the Standard Model does not explain."
  ],
  "explanations": [
   {
@@ -40,19 +40,19 @@
    "concept": "Quarks carry fractions of electric charge, and the fractions add up to whole numbers",
    "status": "defined",
    "definition": "An up quark has a charge of plus two-thirds and a down quark has a charge of minus one-third. In every particle found, the quark charges add up to a whole number.",
-   "description": "Electric charge is the property that makes a rubbed comb pick up bits of paper. The electron's charge is called minus 1 and the proton's is plus 1. Quarks have charges that are fractions of these. An up quark has plus two-thirds. A down quark has minus one-third. Now add. Two ups and a down give two-thirds plus two-thirds minus one-third, which is plus 1. That is the proton. One up and two downs give two-thirds minus one-third minus one-third, which is zero. That is the neutron. In 1964 Murray Gell-Mann in California and George Zweig at CERN each proposed quarks, working separately. Many physicists found the fractions hard to accept, since nobody had ever measured a fraction of a charge.",
+   "description": "Electric charge is the property that makes a rubbed comb pick up bits of paper. It comes in two kinds, positive and negative. The electron's charge is called minus 1 and the proton's is plus 1. Quarks have charges that are fractions of these. An up quark has plus two-thirds. A down quark has minus one-third. Now add. Two ups and a down give two-thirds plus two-thirds minus one-third, which is plus 1. That is the proton. One up and two downs give two-thirds minus one-third minus one-third, which is zero. That is the neutron. Many physicists found the fractions hard to accept, since nobody had ever measured a fraction of a charge.",
    "examples": [
     "Three up quarks together give a charge of plus 2. Such a particle exists. It is called the Delta-plus-plus and lasts a very short time.",
     "Gell-Mann took the word 'quark' from a line in a novel by the Irish writer James Joyce. Zweig called them 'aces'. Zweig's paper was never accepted by a journal."
    ],
    "perspectives": [
     {
-     "who": "Murray Gell-Mann, in 1964",
-     "explanation": "At first Gell-Mann wrote of quarks as a mathematical device for sorting particles, and avoided saying they were real objects."
+     "who": "Murray Gell-Mann, in California in 1964",
+     "explanation": "Gell-Mann proposed quarks in 1964. At first he wrote of them as a mathematical device for sorting particles, and avoided saying they were real objects."
     },
     {
-     "who": "George Zweig, in 1964",
-     "explanation": "Zweig held from the start that they were real particles inside the proton. Some senior physicists told him this was nonsense. Experiments four years later supported him."
+     "who": "George Zweig, at CERN in 1964",
+     "explanation": "Working separately in 1964, Zweig proposed the same particles. He held from the start that they were real and inside the proton. Some senior physicists told him this was nonsense. Experiments four years later supported him."
     }
    ],
    "art": "Three quark cards laid in a row, two marked '+2/3' and one marked '-1/3', with a sum underneath equal to +1 and the word 'proton'.",
@@ -62,7 +62,7 @@
    "concept": "Quarks are never found alone, because the force that holds them does not weaken with distance",
    "status": "defined",
    "definition": "The strong force holds quarks together by means of particles called gluons. Its pull stays about the same however far apart the quarks are drawn, so a single quark cannot be pulled free.",
-   "description": "Pull two magnets apart and the pull fades quickly. The force between quarks behaves differently. Physicists call it the strong force. It is carried by particles named gluons, because they glue. As two quarks move apart, the pull between them does not fade. It stays about as strong as the weight of a loaded lorry, acting on a thing far smaller than an atom. Try to drag one quark out of a proton, and the energy you put in keeps growing. Before the quark comes free, that energy turns into a new quark and its opposite twin. You end up with two complete particles and still no lone quark. A stick behaves in a similar way. Snap a stick and you get two sticks, each with two ends. You never get one end alone.",
+   "description": "Nature has four basic forces, and a later card lists them all. The one that holds quarks together is called the strong force. Pull two magnets apart and the pull fades quickly. The force between quarks behaves differently. It is carried by particles named gluons, because they glue. As two quarks move apart, the pull between them does not fade. It stays about as strong as the weight of a loaded lorry, acting on a thing far smaller than an atom. Try to drag one quark out of a proton, and the energy you put in keeps growing. Before the quark comes free, that energy turns into a new quark and an antiquark. An antiquark is the quark's opposite twin, with the same mass and the opposite charge. You end up with two complete particles and still no lone quark. A stick behaves in a similar way. Snap a stick and you get two sticks, each with two ends. You never get one end alone.",
    "examples": [
     "In 1968, at the Stanford accelerator in California, electrons fired into protons bounced as if off three small hard points inside. This was the first direct sign of quarks.",
     "In 1979, at a laboratory in Hamburg, collisions showed three sprays of particles where two were expected. The third spray was the mark of a gluon. The Chinese-born physicist Sau Lan Wu was one of the leaders of that work."
@@ -76,7 +76,7 @@
    "concept": "The three quarks give only about one hundredth of a proton's mass",
    "status": "defined",
    "definition": "About 99 parts in 100 of the mass of a proton come from the energy of the moving quarks and the gluons that bind them. Only about 1 part in 100 comes from the quarks' own masses.",
-   "description": "Physicists weigh particles in a tiny unit called the MeV. A proton weighs about 938 MeV. An up quark weighs about 2 MeV and a down quark about 5 MeV. Two ups and a down come to about 9 MeV. That is roughly 1 part in 100 of the proton. So where is the rest? Inside the proton, the quarks rush about at nearly the speed of light, and the gluon force between them holds a great deal of energy. In 1905 Einstein showed that energy held in a place adds to the mass of that place. The proton's mass is mostly that trapped energy. The same holds for the neutron. So when you stand on a weighing scale, nearly all of the number you read comes from energy moving inside protons and neutrons.",
+   "description": "Mass is how much stuff something holds. It is what a weighing scale reads. Physicists weigh particles in a tiny unit called the MeV. A proton weighs about 938 MeV. An up quark weighs about 2 MeV and a down quark about 5 MeV. Two ups and a down come to about 9 MeV. That is roughly 1 part in 100 of the proton. So where is the rest? Inside the proton, the quarks rush about at nearly the speed of light, and the gluon force between them holds a great deal of energy. In 1905 Einstein showed that energy held in a place adds to the mass of that place. The proton's mass is mostly that trapped energy. The same holds for the neutron. So when you stand on a weighing scale, nearly all of the number you read comes from energy moving inside protons and neutrons.",
    "examples": [
     "A child who weighs 30 kilograms has about 300 grams of quark and electron mass. The other 29.7 kilograms come from energy held inside protons and neutrons.",
     "In 2008 a team led by Stephan Dürr and Zoltán Fodor calculated the proton's mass on supercomputers from the theory of the strong force alone. They came within a few parts in 100 of the measured value."
@@ -99,27 +99,40 @@
    "context": "This card answers the puzzle in the summary: where the proton's mass comes from."
   },
   {
-   "concept": "The neutrino: a particle so shy that trillions pass through you unnoticed",
+   "concept": "The neutrino: a particle that hardly ever bumps into anything, so trillions pass through you unnoticed",
    "status": "defined",
    "definition": "A neutrino is a particle with no electric charge and a very small mass that hardly ever interacts with other matter.",
-   "description": "There is a fourth particle in the first family, and it builds nothing. The neutrino has no electric charge and almost no mass. It ignores the strong force. So neutrinos pass through nearly everything. The Sun makes them in huge numbers. About 100 trillion pass through your body every second, by day from above and by night from below, after crossing the whole Earth. In 1930 the Austrian physicist Wolfgang Pauli proposed the neutrino to explain energy that seemed to go missing when some atoms change. He feared he had invented a particle nobody could ever detect. In 1956 Clyde Cowan and Frederick Reines caught a few, beside a nuclear reactor. In 1965 a team working 2.3 kilometres down in the Kolar Gold Fields of Karnataka was among the first to detect neutrinos made by cosmic rays in the air.",
+   "description": "Along with the up quark, the down quark and the electron, nature has a fourth light particle, and it builds nothing. The neutrino has no electric charge and almost no mass. It ignores the strong force. So neutrinos pass through nearly everything. The Sun makes them in huge numbers. About 100 trillion pass through your body every second, by day from above and by night from below, after crossing the whole Earth.",
    "examples": [
-    "A neutrino could pass through lead as thick as the distance light travels in a year. It would still have about an even chance of coming out the other side.",
-    "The Kolar team came from the Tata Institute of Fundamental Research in Mumbai, with partners from Osaka in Japan and Durham in England. It included M. G. K. Menon and B. V. Sreekantan."
+    "A neutrino could pass through lead as thick as the distance light travels in a year. It would still have about an even chance of coming out the other side."
    ],
    "perspectives": [],
-   "one_view": "The existence and shyness of neutrinos are measured. What their exact masses are is an open question listed later.",
+   "one_view": "The existence of neutrinos and how seldom they interact are measured. What their exact masses are is an open question listed later.",
    "art": "The Sun on one side, the Earth in the middle with a tiny person on it, and many thin straight lines passing through both the Earth and the person without bending.",
-   "context": "This card introduces the neutrino and India's early part in detecting it."
+   "context": "This card introduces the neutrino and why it passes through everything."
+  },
+  {
+   "concept": "How the neutrino was found: a guess in 1930, a catch in 1956, and a deep mine in Karnataka",
+   "status": "defined",
+   "definition": "Wolfgang Pauli proposed the neutrino in 1930 to explain missing energy. Clyde Cowan and Frederick Reines caught neutrinos in 1956. A team in the Kolar Gold Fields detected neutrinos made in the air in 1965.",
+   "description": "In 1930 the Austrian physicist Wolfgang Pauli faced a puzzle. When some atoms change, a little energy seemed to go missing. He proposed that a very light particle with no charge carries it away. He feared he had invented a particle nobody could ever detect. In 1956 Clyde Cowan and Frederick Reines caught a few neutrinos beside a nuclear reactor, where they are made in great numbers. In 1965 a team worked 2.3 kilometres down in the Kolar Gold Fields of Karnataka. They were among the first to detect neutrinos made in the air. These neutrinos come from cosmic rays, which are fast particles from space that strike the air. The deep rock above them blocked most other particles from space.",
+   "examples": [
+    "The Kolar team came from the Tata Institute of Fundamental Research in Mumbai, with partners from Osaka in Japan and Durham in England. It included M. G. K. Menon and B. V. Sreekantan.",
+    "Reines received the Nobel Prize in 1995. Cowan had died in 1974."
+   ],
+   "perspectives": [],
+   "one_view": "These catches are well documented, and the detections of neutrinos are agreed.",
+   "art": "A deep mine shaft with a detector at the bottom, and one thin straight line coming down from the sky through the rock.",
+   "context": "This card tells how the neutrino was guessed and caught, including India's early part."
   },
   {
    "concept": "Nature made two heavier copies of each matter particle, and nobody knows why",
    "status": "defined",
    "definition": "The matter particles come in three families. The second and third families are heavier copies of the first, and they break up quickly into first-family particles.",
-   "description": "The up quark, the down quark, the electron and one neutrino make the first family. They are enough to build every atom. Yet nature has two more families. The second holds the charm quark, the strange quark, the muon and a second neutrino. The third holds the top quark, the bottom quark, the tau and a third neutrino. Each is a copy of its first-family partner, with the same charge and a bigger mass. The muon is an electron about 207 times heavier. The top quark is nearly as heavy as a whole atom of gold. The heavy copies do not last. A muon breaks up in about two millionths of a second. That makes 12 matter particles in all. When the muon was identified in the 1930s, the physicist Isidor Rabi asked, 'Who ordered that?' Nobody has answered him.",
+   "description": "Physicists group the matter particles in sets of four, called families. The up quark, the down quark, the electron and one neutrino make the first family. They are enough to build every atom. Yet nature has two more families. The second holds the charm quark, the strange quark, the muon and a second neutrino. The third holds the top quark, the bottom quark, the tau and a third neutrino. Each is a copy of its first-family partner, with the same charge and a bigger mass. The muon is an electron about 207 times heavier. The top quark is nearly as heavy as a whole atom of gold. The heavy copies do not last. A muon breaks up in about two millionths of a second. That makes 12 matter particles in all. When the muon was identified in the 1930s, the physicist Isidor Rabi asked, 'Who ordered that?' Nobody has answered him.",
    "examples": [
     "The top quark was the last quark found, in 1995 at Fermilab near Chicago.",
-    "In 1973 Makoto Kobayashi and Toshihide Maskawa showed that a third family would allow matter and antimatter to behave slightly differently. The third family was found afterwards."
+    "In 1973 Makoto Kobayashi and Toshihide Maskawa showed something about a third family. It would let particles and their antiparticles, their opposite twins, behave slightly differently. The third family was found afterwards."
    ],
    "perspectives": [
     {
@@ -138,7 +151,7 @@
    "concept": "Before big machines, particles were found in rays from space, and Bibha Chowdhuri caught some on photographic plates",
    "status": "defined",
    "definition": "Cosmic rays are fast particles from space. When they strike the air they make showers of other particles, including muons, which reach the ground.",
-   "description": "Space is full of fast protons and nuclei called cosmic rays. When one hits the air high above us, the crash makes a shower of new particles. Many are muons, and these reach the ground. In the 1930s and 1940s, cosmic rays were the only way to find new particles. A particle passing through a photographic plate leaves a thin dark track that can be studied under a microscope. From about 1938, Bibha Chowdhuri and Debendra Mohan Bose of Kolkata left such plates for months on mountains around Darjeeling. They found tracks of particles heavier than electrons and lighter than protons, and published the results in the journal Nature. Wartime shortages kept them from getting the finer plates they needed. In 1947 Cecil Powell's team in England used those finer plates and found a new particle, the pion.",
+   "description": "Where did people first find particles heavier than the electron, such as the muon? In rays from space. Space is full of fast protons and other atom centres, called cosmic rays. When one hits the air high above us, the crash makes a shower of new particles. Many are muons, and these reach the ground. In the 1930s and 1940s, cosmic rays were the only way to find new particles. A particle passing through a photographic plate leaves a thin dark track that can be studied under a microscope. From about 1938, Bibha Chowdhuri and Debendra Mohan Bose of Kolkata left such plates for months on mountains around Darjeeling. They found tracks of particles heavier than electrons and lighter than protons, and published the results in the journal Nature. Wartime shortages kept them from getting the finer plates they needed. In 1947 Cecil Powell's team in England used those finer plates and found a new particle, the pion.",
    "examples": [
     "Powell received the Nobel Prize in 1950. His team used the method that Chowdhuri and Bose had begun, and they received no share.",
     "A muon should break up after travelling less than a kilometre. Muons reach the ground from about 15 kilometres up because, for anything moving near the speed of light, time runs slowly.",
@@ -152,8 +165,8 @@
   {
    "concept": "Forces are carried by particles too: the photon, the gluon, and the W and Z",
    "status": "defined",
-   "definition": "In the Standard Model, three of nature's four known forces each act by the exchange of carrier particles. Photons carry the electromagnetic force, gluons the strong force, and W and Z particles the weak force.",
-   "description": "Physicists know four basic forces. Gravity holds you to the floor. The electromagnetic force holds atoms together and stops your hand passing through the table. The strong force holds quarks together. The weak force changes one kind of particle into another. How does a force reach across empty space? In the modern account, two particles affect each other by passing a third particle between them. For the electromagnetic force, that carrier is the photon, the packet of light. For the strong force, the carrier is the gluon. For the weak force, there are three carriers, called W-plus, W-minus and Z. Gravity is the odd one out. No carrier of gravity has been found, and gravity is not part of the table of particles.",
+   "definition": "Nature has four basic forces. For three of them, the best current theory says they act by passing carrier particles. Photons carry the electromagnetic force, gluons the strong force, and W and Z particles the weak force.",
+   "description": "Physicists know four basic forces. Gravity holds you to the floor. The electromagnetic force holds atoms together and stops your hand passing through the table. The strong force holds quarks together. The weak force changes one kind of particle into another. How does a force reach across empty space? In the modern account, two particles affect each other by passing a third particle between them. For the electromagnetic force, that carrier is the photon, the packet of light. For the strong force, the carrier is the gluon. For the weak force, there are three carriers, called W-plus, W-minus and Z. Gravity is the odd one out. No carrier of gravity has been found, and gravity is not part of the theory of particles set out in a later card.",
    "examples": [
     "When two magnets push apart, the push is carried by photons passing between them. These photons cannot be seen as light.",
     "Picture two skaters on ice throwing a heavy ball back and forth. Each throw and each catch pushes them apart. This picture is a simplification, because it cannot show how carriers also make things attract."
@@ -175,7 +188,7 @@
    "concept": "All particles belong to one of two clans: bosons, named after Satyendra Nath Bose, and fermions",
    "status": "defined",
    "definition": "Fermions are particles that cannot share the same state, and all matter particles are fermions. Bosons are particles that can gather in the same state, and all force carriers are bosons.",
-   "description": "The 12 matter particles all share one habit. Two of the same kind will not sit in exactly the same state. This is why electrons in an atom stack up in layers and why matter takes up room. Such particles are called fermions, after the Italian physicist Enrico Fermi. The force carriers have the opposite habit. Any number of them can pile into the same state. A laser beam is a huge crowd of photons doing exactly this. These particles are called bosons, after Satyendra Nath Bose. In 1924 Bose, then teaching in Dhaka, worked out the right way to count photons. A British journal turned his paper down. He posted it to Albert Einstein, who translated it into German and had it published. The lesson 'Light comes in packets' tells what Bose found.",
+   "description": "The 12 matter particles all share one habit. Two of the same kind will not sit in exactly the same state. A state says where a particle is and how it moves, a little like a numbered seat in a cinema. This is why electrons in an atom stack up in layers and why matter takes up room. Such particles are called fermions, after the Italian physicist Enrico Fermi. The force carriers have the opposite habit. Any number of them can pile into the same state. A laser beam is a huge crowd of photons doing exactly this. These particles are called bosons, after Satyendra Nath Bose. In 1924 Bose, then teaching in Dhaka, worked out the right way to count photons. A British journal turned his paper down. He posted it to Albert Einstein, who translated it into German and had it published. The lesson 'Light comes in packets' tells what Bose found.",
    "examples": [
     "The name 'boson' was coined by Paul Dirac. Bose never received a Nobel Prize, though several were given for work that built on his.",
     "A neutron star is held up against its own gravity by the refusal of neutrons, which are fermions, to share a state."
@@ -189,7 +202,7 @@
    "concept": "The weak force changes one particle into another, and it is why the Sun shines",
    "status": "defined",
    "definition": "The weak force can turn a down quark into an up quark, or the reverse. It is carried by the heavy W and Z particles and acts only over very short distances.",
-   "description": "The other forces push and pull. The weak force also transforms. It can turn a down quark into an up quark, which turns a neutron into a proton. Without this, the Sun could not shine, because the first step in the Sun's fuel-burning needs a proton to become a neutron. The weak force is weak because its carriers are very heavy. A W particle weighs as much as about 86 protons, so it can be passed only across a tiny distance. In 1957 E. C. George Sudarshan, born in Kerala, and his teacher Robert Marshak found the correct form of the weak force. In the 1960s Sheldon Glashow, Abdus Salam and Steven Weinberg showed that the weak force and the electromagnetic force are two sides of one force. The W and Z were found at CERN in 1983.",
+   "description": "The other forces push and pull. The weak force also transforms. It can turn a down quark into an up quark, which turns a neutron into a proton. Without this, the Sun could not shine, because the first stage of the Sun's fuel-burning needs a proton to become a neutron. The weak force is weak because its carriers are very heavy. A W particle weighs as much as about 86 protons, so it can be passed only across a tiny distance. In 1957 E. C. George Sudarshan, born in Kerala, and his teacher Robert Marshak found the correct form of the weak force. In the 1960s Sheldon Glashow, Abdus Salam and Steven Weinberg showed that the weak force and the electromagnetic force are two sides of one force. The W and Z were found at CERN in 1983.",
    "examples": [
     "Abdus Salam was born in 1926 in Jhang, in the Punjab of undivided India. He shared the Nobel Prize in 1979.",
     "Carbon dating of old wood and bone works because the weak force slowly turns carbon-14 into nitrogen."
@@ -215,7 +228,7 @@
    "examples": [
     "Pluck a veena string and it carries a wave. The wave is not a separate object riding on the string. It is the string moving.",
     "When a particle and its opposite twin meet and vanish, no thing has left the universe. Two ripples have flattened and passed their energy to another field.",
-    "The simplification here is that these fields ripple only in whole steps, one particle, two particles, and never one and a half.",
+    "A simplification: a field ripples in whole numbers of particles, one particle, two particles, and never one and a half.",
     "The word 'space' has no final definition. We use it for where things are and how far apart they lie, and nobody knows what space itself is."
    ],
    "perspectives": [
@@ -272,21 +285,6 @@
    "context": "This card explains what the Higgs field is and what share of mass it accounts for."
   },
   {
-   "concept": "The Higgs boson was found at CERN in 2012, with Indian teams in the experiments",
-   "status": "defined",
-   "definition": "The Higgs boson is a ripple in the Higgs field. Two experiments at CERN announced its discovery on 4 July 2012, with a mass of about 125 GeV, or about 133 times the mass of a proton.",
-   "description": "If the Higgs field is real, a hard enough knock should make it ripple, and the ripple would be a new particle. Finding it took 48 years. On 4 July 2012, two separate teams at CERN, called ATLAS and CMS, each announced a new particle. It had about 133 times the mass of a proton. It matched what the theory expected of the Higgs boson. Each team had about 3,000 members from dozens of countries. Indian groups had helped to build parts of the CMS detector and to study its data. They came from the Tata Institute of Fundamental Research, the Bhabha Atomic Research Centre, Panjab University, Delhi University and other places. Peter Higgs and François Englert shared the Nobel Prize in 2013.",
-   "examples": [
-    "ATLAS was led at the time by the Italian physicist Fabiola Gianotti. In 2016 she became the first woman to head CERN.",
-    "The Raja Ramanna Centre for Advanced Technology in Indore supplied parts for the collider's magnets and precise supports.",
-    "India became an associate member of CERN in 2017. A statue of Nataraja given by India stands on the CERN grounds."
-   ],
-   "perspectives": [],
-   "one_view": "The discovery has been confirmed by both experiments many times over with far more data.",
-   "art": "A large hall with a huge barrel-shaped detector several storeys tall and small human figures beside it, and a screen showing a graph with one small bump circled.",
-   "context": "This card tells how the Higgs boson was found and names India's part."
-  },
-  {
    "concept": "A collider makes new particles by turning the energy of motion into mass",
    "status": "defined",
    "definition": "A particle collider speeds up particles to nearly the speed of light and crashes them together. The energy of the crash can turn into new particles that were not there before.",
@@ -312,7 +310,7 @@
    "concept": "To see smaller things you need more energy, which is why the machines are so big",
    "status": "defined",
    "definition": "The smaller the detail to be studied, the shorter the wavelength needed, and a shorter wavelength needs a higher energy.",
-   "description": "You cannot feel the shape of a grain of sand with a cricket bat. To learn about a small shape, you must probe it with something smaller. Every particle also behaves as a wave, and a wave cannot show details much smaller than its own wavelength. Visible light has a wavelength of about half a thousandth of a millimetre, so a light microscope cannot show an atom. A fast particle has a shorter wavelength, and the faster it goes, the shorter the wavelength gets. So seeing smaller things needs higher energies. Higher energies need longer tunnels and stronger magnets. The Large Hadron Collider can show details down to about 10⁻¹⁹ metres. That is a metre divided by ten 19 times, or about one ten-thousandth of the width of a proton.",
+   "description": "You cannot feel the shape of a grain of sand with a cricket bat. To learn about a small shape, you must probe it with something smaller. Every particle also behaves like a wave. A wave has a wavelength, the distance from one crest to the next, and it cannot show details much smaller than that. Visible light has a wavelength of about half a thousandth of a millimetre, so a light microscope cannot show an atom. A fast particle has a shorter wavelength, and the faster it goes, the shorter the wavelength gets. So seeing smaller things needs higher energies. Higher energies need longer tunnels and stronger magnets. The Large Hadron Collider can show details down to about 10⁻¹⁹ metres. That is a metre divided by ten 19 times, or about one ten-thousandth of the width of a proton.",
    "examples": [
     "A light microscope shows a cell. An electron microscope, with shorter waves, shows a virus. A collider shows the inside of a proton.",
     "Ernest Lawrence's first particle accelerator, built in 1931, fitted in the palm of a hand."
@@ -343,6 +341,21 @@
    ],
    "art": "A cross-section of a round detector in rings, with curved tracks spreading from the centre and two straight green bars pointing outward, beside a graph with a small bump.",
    "context": "This card explains how a particle that lasts almost no time can be said to be found."
+  },
+  {
+   "concept": "The Higgs boson was found at CERN in 2012, with Indian teams in the experiments",
+   "status": "defined",
+   "definition": "The Higgs boson is a ripple in the Higgs field. Two experiments at CERN announced its discovery on 4 July 2012, with a mass of about 125 GeV, or about 133 times the mass of a proton.",
+   "description": "The last cards showed how a collider makes heavy particles and how a detector records their pieces. Now for the search these machines were built for. If the Higgs field is real, a hard enough knock should make it ripple, and the ripple would be a new particle. Finding it took 48 years. On 4 July 2012, two separate teams at CERN, called ATLAS and CMS, each announced a new particle. Its mass is written as 125 GeV. One GeV is 1,000 MeV, so this is about 133 times the mass of a proton. It matched what the theory expected of the Higgs boson. Each team had about 3,000 members from dozens of countries. Indian groups had helped to build parts of the CMS detector and to study its data. They came from the Tata Institute of Fundamental Research, the Bhabha Atomic Research Centre, Panjab University, Delhi University and other places. Peter Higgs and François Englert shared the Nobel Prize in 2013.",
+   "examples": [
+    "ATLAS was led at the time by the Italian physicist Fabiola Gianotti. In 2016 she became the first woman to head CERN.",
+    "The Raja Ramanna Centre for Advanced Technology in Indore supplied parts for the collider's magnets and precise supports.",
+    "India became an associate member of CERN in 2017. A statue of Nataraja given by India stands on the CERN grounds."
+   ],
+   "perspectives": [],
+   "one_view": "The discovery has been confirmed by both experiments many times over with far more data.",
+   "art": "A large hall with a huge barrel-shaped detector several storeys tall and small human figures beside it, and a screen showing a graph with one small bump circled.",
+   "context": "This card tells how the Higgs boson was found and names India's part."
   },
   {
    "concept": "What the Standard Model leaves out: gravity, dark matter, neutrino masses and the missing antimatter",
@@ -399,7 +412,7 @@
    "evidence": "David Gross, Frank Wilczek and David Politzer worked this out in 1973, and collider measurements at many energies confirm it. Inside a proton the quarks move almost freely when close and are held hard when they move apart. The three shared the Nobel Prize in 2004."
   },
   {
-   "text": "The Higgs boson interacts more strongly with heavier particles, in step with their mass.",
+   "text": "The Higgs boson interacts more strongly with heavier particles, in proportion to their mass.",
    "evidence": "Since 2012 the ATLAS and CMS teams have measured how often the Higgs boson breaks up into each kind of particle. The rates rise with the mass of the particle, as the theory requires, for every case measured so far."
   },
   {
@@ -972,6 +985,12 @@
    "meaning": "A word for the room in which things sit and move, and also for the emptiness between stars. Science has no final account of what space is, and some physicists think it can bend.",
    "example": "Between the Earth and the Sun is space that light crosses in about eight minutes.",
    "art": "The Earth and the Sun with a long gap between them and a question mark."
+  },
+  {
+   "term": "Antiparticle",
+   "meaning": "The opposite twin of a particle, with the same mass and the opposite electric charge.",
+   "example": "An antiquark is the opposite twin of a quark.",
+   "art": "An electron and a positron drawn as a mirror pair with opposite signs."
   }
  ],
  "games": [
@@ -1484,7 +1503,7 @@
      "say": "Is the ripple a separate thing on the rope, or is it the rope moving? How many ropes are there?",
      "kid": "Draw the rope with one ripple and with two. Is the ripple a thing, or the rope moving?",
      "adult": false,
-     "parent": "The comparison fails because a rope ripple can be any size, and a field's ripples come in whole steps: one particle, two particles, never one and a half. Science has no answer yet on what a field is made of.",
+     "parent": "The comparison fails because a rope ripple can be any size, and a field's ripples come in whole numbers: one particle, two particles, never one and a half. Science has no answer yet on what a field is made of.",
      "think": "All electrons are ripples of one field. In what way are there many electrons, and in what way only one field?"
     }
    ]
@@ -1561,7 +1580,7 @@
      "say": "There are six quarks, in three families. Each family has one quark with plus two-thirds and one with minus one-third. Which family holds the two that build you?",
      "kid": "Draw the frame. Write the 6 quarks and their charges. Circle the two that build a proton.",
      "adult": false,
-     "parent": "The heavier quarks break up quickly into up and down quarks. Only up and down are in everyday matter. If a day is missed, do that day's step on the next day. The poster does not spoil."
+     "parent": "The heavier quarks break up quickly into up and down quarks. Only up and down are in everyday matter. If a day is missed, do that day's work on the next day. The poster does not spoil."
     },
     {
      "id": "p1s2",
@@ -2440,7 +2459,7 @@
   "Hospital scanners, such as the PET scanner, use ways of catching single particles that were first worked out in physics laboratories. A scan in a city hospital rests on the same kind of detector idea as the layers at CERN.",
   "Cancer centres in several countries, including India, use proton beams to treat certain tumours. The beams come from machines that grew out of physics laboratories. Ask a doctor, or look at a hospital's website, to find the nearest such centre.",
   "Carbon dating of old wood and bone works because the weak force slowly turns carbon-14 into nitrogen. A museum label that says an object is 2,000 years old may rest on this, so ask how the age was found.",
-  "The Sun shines because the weak force turns protons into neutrons in the first step of its fuel-burning. Every sunny day on a terrace in Chennai or Delhi is a use of the weak force.",
+  "The Sun shines because the weak force turns protons into neutrons in the first stage of its fuel-burning. Every sunny day on a terrace in Chennai or Delhi is a use of the weak force.",
   "Indian groups helped to build and study the CMS detector at CERN. They include the Tata Institute of Fundamental Research, the Bhabha Atomic Research Centre, Panjab University and Delhi University. The Raja Ramanna Centre for Advanced Technology in Indore supplied parts for the collider's magnets and precise supports.",
   "Neutrinos made by cosmic rays in the air were detected 2.3 kilometres down in the Kolar Gold Fields of Karnataka in 1965. The rock above the detector shielded it from other particles.",
   "Supercomputers can calculate the mass of a proton from the theory of the strong force alone. In 2008 a team came within a few parts in 100 of the measured value, which shows the theory works."
