@@ -401,8 +401,15 @@ function profChild() {
    ${planFold("Interests", `${intSt().length} added. They choose the lessons, things to make and trivia.`, profInterests(), true)}
    ${planFold("Classes", `${C.length} added: tuitions, activity classes, online school`, `${C.length ? C.map(evRow).join("") : `<p class="note">None yet. Add a tuition, a swimming or music class, or an online school, with its days and times.</p>`}<button class="btn soft sm self-start" data-act="toplan">+ Add a class</button>`)}`;
 }
+// Plan settings, in the order a family thinks about it: the track, the subjects, the day's rhythm, and when it begins
 function profPlan() {
-  return `${planPart("tell")}<div class="card"><div class="field"><label for="sStart">Plan starts on</label><input class="inp" id="sStart" type="date" value="${S.start}"></div><button class="btn sm self-start" data-act="saveset">Save</button></div>${planFold("Interests", `${intSt().length} added`, profInterests(), true)}`;
+  const head = (t, about) => `<div class="planhead"><h3 class="fs5">${t}</h3><p class="sm muted">${about}</p></div>`;
+  return `<div class="planstack">
+   <section class="sec">${trackCard()}${dayFitNote()}</section>
+   <section class="sec">${subjCard()}</section>
+   <section class="sec">${head("Daily rhythm", "When lessons happen and how long each takes.")}${planFold("Daily timetable", "Morning prep, when lessons start, lunch, and which days are free", dayTimesCard())}${planFold("Hours and days for each subject", "How long each subject takes a day, and on which days", plPart("pace"))}${rfTiming()}</section>
+   <section class="sec">${head("First day of the plan", "Lessons are planned from this day on. Leave it as it is to begin right away, or pick a later day, for example after a holiday. Nothing is planned before it.")}<div class="card"><div class="field"><label for="sStart">First day</label><input class="inp" id="sStart" type="date" value="${S.start}"></div><button class="btn sm self-start" data-act="saveset">Save</button></div></section>
+   ${acctLine()}</div>`;
 }
 // one row of the Profile menu: the hub on a phone, the left menu on a wide screen
 const profRow = ([p, [name, sub]], now) =>

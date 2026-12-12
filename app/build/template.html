@@ -9257,6 +9257,16 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 }
 
 /* Profile on a wide screen: the menu stays on the left, the part you chose opens on the right */
+.planstack {
+  display: grid;
+  gap: 28px;
+  max-width: 760px;
+}
+.planhead {
+  display: grid;
+  gap: 2px;
+  margin-bottom: 4px;
+}
 .profsplit {
   display: grid;
   grid-template-columns: 280px minmax(0, 1fr);
@@ -27130,8 +27140,15 @@ function profChild() {
    ${planFold("Interests", `${intSt().length} added. They choose the lessons, things to make and trivia.`, profInterests(), true)}
    ${planFold("Classes", `${C.length} added: tuitions, activity classes, online school`, `${C.length ? C.map(evRow).join("") : `<p class="note">None yet. Add a tuition, a swimming or music class, or an online school, with its days and times.</p>`}<button class="btn soft sm self-start" data-act="toplan">+ Add a class</button>`)}`;
 }
+// Plan settings, in the order a family thinks about it: the track, the subjects, the day's rhythm, and when it begins
 function profPlan() {
-  return `${planPart("tell")}<div class="card"><div class="field"><label for="sStart">Plan starts on</label><input class="inp" id="sStart" type="date" value="${S.start}"></div><button class="btn sm self-start" data-act="saveset">Save</button></div>${planFold("Interests", `${intSt().length} added`, profInterests(), true)}`;
+  const head = (t, about) => `<div class="planhead"><h3 class="fs5">${t}</h3><p class="sm muted">${about}</p></div>`;
+  return `<div class="planstack">
+   <section class="sec">${trackCard()}${dayFitNote()}</section>
+   <section class="sec">${subjCard()}</section>
+   <section class="sec">${head("Daily rhythm", "When lessons happen and how long each takes.")}${planFold("Daily timetable", "Morning prep, when lessons start, lunch, and which days are free", dayTimesCard())}${planFold("Hours and days for each subject", "How long each subject takes a day, and on which days", plPart("pace"))}${rfTiming()}</section>
+   <section class="sec">${head("First day of the plan", "Lessons are planned from this day on. Leave it as it is to begin right away, or pick a later day, for example after a holiday. Nothing is planned before it.")}<div class="card"><div class="field"><label for="sStart">First day</label><input class="inp" id="sStart" type="date" value="${S.start}"></div><button class="btn sm self-start" data-act="saveset">Save</button></div></section>
+   ${acctLine()}</div>`;
 }
 // one row of the Profile menu: the hub on a phone, the left menu on a wide screen
 const profRow = ([p, [name, sub]], now) =>
@@ -30206,6 +30223,9 @@ function planSay(P) {
 // the first card in Settings: the plan in a line, and the way into the whole page
 function billingCard() {
   const P = window.DK_PLATFORM?.plus?.();
+  // someone trying it out has no plan yet: say what comes next, and where the plans and prices appear
+  if (window.DK_PLATFORM?.guest)
+    return `<section class="card col"><b class="h5">Membership</b><p class="sm muted">Signing in starts a free week. After it you choose a monthly or yearly plan that renews by itself, and you can cancel any time. The plans and prices show here once you are signed in.</p><button class="btn sm self-start" data-act="logout">Sign in with Google</button></section>`;
   if (!P?.loaded) return "";
   return `<section class="card"><div class="sech"><span><span class="eyebrow">Plan and subscription</span><br><b class="h5">${esc(planSay(P))}</b></span><button class="btn soft sm" data-act="billing">Open</button></div></section>`;
 }

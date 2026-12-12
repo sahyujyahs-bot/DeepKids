@@ -9248,6 +9248,16 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 }
 
 /* Profile on a wide screen: the menu stays on the left, the part you chose opens on the right */
+.planstack {
+  display: grid;
+  gap: 28px;
+  max-width: 760px;
+}
+.planhead {
+  display: grid;
+  gap: 2px;
+  margin-bottom: 4px;
+}
 .profsplit {
   display: grid;
   grid-template-columns: 280px minmax(0, 1fr);

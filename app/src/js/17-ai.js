@@ -35,6 +35,9 @@ function planSay(P) {
 // the first card in Settings: the plan in a line, and the way into the whole page
 function billingCard() {
   const P = window.DK_PLATFORM?.plus?.();
+  // someone trying it out has no plan yet: say what comes next, and where the plans and prices appear
+  if (window.DK_PLATFORM?.guest)
+    return `<section class="card col"><b class="h5">Membership</b><p class="sm muted">Signing in starts a free week. After it you choose a monthly or yearly plan that renews by itself, and you can cancel any time. The plans and prices show here once you are signed in.</p><button class="btn sm self-start" data-act="logout">Sign in with Google</button></section>`;
   if (!P?.loaded) return "";
   return `<section class="card"><div class="sech"><span><span class="eyebrow">Plan and subscription</span><br><b class="h5">${esc(planSay(P))}</b></span><button class="btn soft sm" data-act="billing">Open</button></div></section>`;
 }
