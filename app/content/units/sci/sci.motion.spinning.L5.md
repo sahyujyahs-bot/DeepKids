@@ -101,7 +101,7 @@ Two children of different weights can balance on a see-saw. The heavier one sits
 - e.g. Some scrap dealers use a rod balance with one pan and a sliding weight. Moving the weight farther along the rod lets one small weight match a large load.
 - e.g. A crane on a building site carries heavy concrete blocks on its short arm to balance the load on its long arm.
 - **Archimedes of Syracuse, a Greek mathematician, in his book 'On the Equilibrium of Planes', about 250 BCE:** He gave the first known proof of the rule. Starting from the idea that equal weights at equal distances balance, he reasoned step by step that unequal weights balance at distances in the opposite proportion.
-- **The Mohist Canon, a Chinese text written by followers of the thinker Mozi, about 300 BCE:** It describes a balance beam. It notes that when the two arms are unequal, a weight on the longer arm goes down even if the weights are the same. It also describes sliding a weight along the beam. So the idea was written down in China at about the same time, or earlier.
+- **The Mohist Canon, a Chinese text written by followers of the thinker Mozi in the centuries after him, around the 4th and 3rd centuries BCE:** It describes a balance beam. It notes that when the two arms are unequal, a weight on the longer arm goes down even if the weights are the same. It also describes sliding a weight along the beam. So the idea was written down in China at about the same time, or earlier.
 ### A long lever makes the force smaller but the path longer, so nothing is got for free · *defined*
 **Definition:** A lever is a stiff bar that turns on a pivot. Work is force multiplied by the distance moved along the force. A lever can make the force smaller, but the work done by the hand is at least as much as the work done on the load.
 
@@ -132,7 +132,7 @@ Your forearm is a lever, and your elbow is its pivot. But here the lever is used
 So far the force came from a hand. But weight is a force as well, and it can turn things. Every object has one point where its whole weight can be treated as pulling straight down. It is called the centre of mass. Stand a matchbox on its end and tilt it slowly. The edge on the table is the pivot. While the centre of mass is still above the base, the weight turns the box back upright. Once the centre of mass passes outside the edge, the weight turns the box the other way, and it falls. A low, wide thing has to be tilted a long way before that happens. A tall, narrow thing topples with a small tilt.
 - e.g. A bus is built with its heavy engine and frame low down. A lorry piled high with hay is easier to tip on a sharp bend.
 - e.g. A kabaddi player crouches low with feet wide apart. The centre of mass is low and the base is wide, so a push has to tilt the player a long way.
-- e.g. Stand with your heels and back flat against a wall and try to touch your toes. You tip forward, because your centre of mass moves out past your toes and you cannot shift your hips back.
+- e.g. Stand with your heels and back flat against a wall, on a soft rug with a grown-up beside you, and try to touch your toes. You tip forward, because your centre of mass moves out past your toes and you cannot shift your hips back.
 ### A spinning thing keeps spinning at the same rate unless a turning force acts on it · *defined*
 **Definition:** A turning thing keeps turning at a steady rate. A thing that is not turning stays that way. This holds unless a turning force from outside acts on it.
 
@@ -189,7 +189,7 @@ The Sun spins. Every planet spins. Why? The lesson on how the solar system was b
 - e.g. Uranus is tilted by about 98 degrees, so each pole has about 42 years of daylight followed by about 42 years of night.
 - e.g. The Sun turns about once in 25 days at its equator. It turns more slowly near its poles, since it is a ball of gas and not a solid.
 - **Planet scientists who favour giant collisions:** In the young solar system, bodies the size of planets sometimes crashed together. One such crash could have knocked Uranus onto its side. A crash between the young Earth and a body about the size of Mars is thought to have made the Moon. It may also have set the Earth's first fast spin.
-- **Alexandre Correia and Jacques Laskar, in a study of 2001:** They calculated that Venus needs no collision. The Sun's pull on Venus's very thick air could have slowed the spin and then reversed it. The tides the Sun raises in the planet's body would add to this. Which account is right for Venus is not settled.
+- **Researchers such as Alexandre Correia and Jacques Laskar, in a study of 2001:** They calculated that Venus needs no collision. The Sun's pull on Venus's very thick air could have slowed the spin and then reversed it. The tides the Sun raises in the planet's body would add to this. Which account is right for Venus is not settled.
 ### The Earth's spin makes it bulge at the Equator by about 21 kilometres · *defined*
 **Definition:** The Earth is not a perfect ball. Its radius, the distance from centre to surface, is about 6,378 kilometres at the Equator and about 6,357 kilometres at the poles.
 
@@ -268,16 +268,16 @@ Follow spin down to the smallest things. An electron is one of the tiny particle
 - **Water draining from a sink or a bucket turns one way north of the Equator and the other way south of it.** (A popular belief, often shown to tourists at the Equator; *rejected*)  
   For: The Coriolis effect is real, and it does set the direction of cyclones, which are hundreds of kilometres wide.  
   Against: Over the width of a sink the effect is many thousands of times weaker than the swirl left from filling the basin. Only very careful experiments, with water left still for a day in a wide tank, have detected it.
-- **The Earth's spin and the Moon both came from one giant collision.** (William Hartmann and Donald Davis in 1975, and most planet scientists since; *accepted*)  
+- **The Earth's spin and the Moon both came from one giant collision.** (Researchers such as William Hartmann and Donald Davis in 1975, and most planet scientists since; *accepted*)  
   For: Moon rocks are very like the Earth's outer rock and have little iron. A glancing collision explains that, and the large amount of spin the Earth and Moon share.  
   Against: Moon rock and Earth rock are almost too alike. In the simplest models the Moon should be made mostly of the body that struck. Newer versions of the idea try to fix this, and they do not agree with each other.
 
 ## Roots
 You have found the rule for turning with a hanger and pegs, and followed spin from a skater to a star. Now we ask what turning tells us about ourselves, about life and about the world.
 
-**Deep truth.** On the hanger, one peg held up two pegs. That peg weighed the same at every mark on the bar. Far out it balanced two, and close in it could not balance one. Nothing about the peg had changed, only where it was. So what a force does is decided by the force and its place together, and cannot be found by looking at the force alone.  
+**Deep truth.** On the hanger, one peg far out should balance two pegs. That peg weighs the same at every mark on the bar. Far out it should balance two, and close in it should not balance even one. Nothing about the peg changes, only where it is. So what a force does is decided by the force and its place together, and cannot be found by looking at the force alone.  
 *Habit it breaks:* We speak of a 'strong' or a 'weak' push as if the strength were all inside the push. That habit makes us judge a thing by itself, cut off from where it stands. The balance shows that the same thing has a different effect in a different place.  
-*Evidence:* One peg at 16 centimetres balanced two pegs at 8 and four pegs at 4. Moved in to 4 centimetres, the same single peg was outweighed by one peg at 8.
+*Evidence:* One peg at 16 centimetres should balance two pegs at 8 and four pegs at 4. Moved in to 4 centimetres, the same single peg should be outweighed by one peg at 8.
 
 - *who am i:* Your arms and legs are levers, and your muscles pull many times harder than the loads you lift. You stand on a planet that carries you eastward faster than an aeroplane. Each step you take pushes that planet back a little. You are inside the turning, and you add to it.
 - *what is life:* Bacteria swim with spinning motors of protein, and a spinning enzyme makes the fuel for almost every living cell. Life did not wait for people to invent the wheel. Turning is built into living beings at their smallest scale.
@@ -374,7 +374,7 @@ Kani thought of the wheel and the ground, and then of the Earth and the Moon. No
 
 Chellamma paatti looked at the Moon for a while. 'That,' she said, 'my mother did not tell me.'
 
-**For the parent:** Nothing begins to turn by itself. To spin the wheel one way, Kani had to push the Earth the other way, and when the wheel slowed, its turning went back into the ground. Turning is only ever handed from one thing to another, and where the first turning came from is not known.
+**For the parent:** Nothing begins to turn without something else turning the other way. To spin the wheel one way, Kani had to push the Earth the other way, and when the wheel slowed, its turning went back into the ground. Turning is only ever handed from one thing to another, and where the first turning came from is not known.
 
 - Ask: Arul said the motion turned into heat, and Chellamma paatti said the wheel paid its turn back to the ground. What was each of them counting?
 - Ask: When you start to run in a circle in a playground, what are you pushing the other way?
@@ -472,7 +472,7 @@ Chellamma paatti looked at the Moon for a while. 'That,' she said, 'my mother di
   - Note: A heavy rim keeps the wheel turning smoothly between pushes. A long pole turns slowly, and so gives the walker time to correct a tilt.
   - Think: Where would you put coins on a ruler to make it as easy as possible to twist?
 ### a2 · The swivel-chair spin: pull your arms in and speed up (25 min)
-- **safety:** Stop at once if anyone feels dizzy. Do only one gentle spin at a time and rest for two minutes between spins. Keep the floor clear, and do not stand on the chair.
+- **safety:** Stop at once if anyone feels dizzy. Do only one gentle spin at a time and rest for two minutes between spins. Keep the floor clear, and do not stand on the chair. Use a stable swivel stool or a chair with a wide base, away from stairs and furniture.
 - **record:** Write how many seconds one turn took with the bottles out, and with them pulled in.
 - **a2s1 (7 min) · grown-up needed**  
   *Parent does:* Clear the floor round the chair. Sit on the chair with both feet off the floor. Hold a full bottle in each hand with the arms stretched out wide. Ask a helper to give you one gentle push so that you turn slowly. Ask the helper to count the seconds for one turn.  
@@ -496,23 +496,23 @@ Chellamma paatti looked at the Moon for a while. 'That,' she said, 'my mother di
 - **a3s1 (8 min) · grown-up needed**  
   *Parent does:* Go to a large open space. Tie the soft sock-ball to the end of a 1.2 metre string. Hold the other end and whirl the ball slowly round in a flat circle at waist height, away from other people. Count the turns of the ball in 10 seconds. Ask the child to guess what a shorter string will do.  
   *Parent says:* A long string makes a big circle. What will a short string do to how fast the ball goes round?  
-  *Child mode:* Whirl the ball slowly. Count the turns in 10 seconds.
+  *Child mode:* Count the turns in 10 seconds while a grown-up whirls the ball slowly.
   - Note: An adult whirls while the child counts. Only the soft sock-ball is used. If the ball is released, it should land harmlessly. Clear the area first. Stop if there is any risk.
 - **a3s2 (8 min) · grown-up needed**  
   *Parent does:* Hold the string shorter, about 40 centimetres, and whirl again with the same effort. Count the turns in 10 seconds. The ball should go round more times with the shorter string.  
   *Parent says:* Is the ball going round more times or fewer? How many turns now?  
-  *Child mode:* Whirl with a short string. Count the turns in 10 seconds.
+  *Child mode:* Ask the grown-up to whirl with a short string. Count the turns in 10 seconds.
 - **a3s3 (9 min) · grown-up needed**  
   *Parent does:* Pass the string through the pen tube and hold the tube. Whirl the ball with a long string below. Slowly pull the string down through the tube while the ball is turning. The ball should speed up as its circle shrinks. Talk about the skater who pulls her arms in.  
   *Parent says:* The circle gets smaller. What happens to the ball? What does this remind you of?  
-  *Child mode:* Whirl the ball. Pull the string down through the tube. What happens?
+  *Child mode:* Watch while the grown-up whirls the ball and pulls the string down through the tube. What happens?
   - Note: Keep the pulling slow and steady. Stop at once if the ball swings wildly. The speed-up is the same effect as the skater's. Do not try it with a hard object.
   - Think: Why does the circle's size change the speed, when nobody pushes the ball?
 
 ## Projects
 ### p1 · Five days of levers: find the pivot in things you use (75 min, 5 days)
 - **record:** A table with four columns. The columns are the thing, the pivot and the distance from the pivot to your hand. The last says whether the force gets smaller or the movement bigger.
-- **schedule:** day 1: Choose three things at home with a handle or an arm, such as a tap, a door, a ladle. For each, find the pivot, measure where the hand goes and write one sentence. (15 min); day 2: Choose three more things, such as a bottle opener, a nail clipper, tongs. (15 min); day 3: Choose three more, including one on a cycle or a vehicle, such as the pedal, the brake lever or the door. (15 min); day 4: Choose three things in your body or in an animal, such as the elbow, the jaw or a crab's claw. (15 min); day 5: Sort the fifteen things and pick the best and worst designed. Draw one of them. (15 min)
+- **schedule:** day 1: Choose three things at home with a handle or an arm, such as a tap, a door, a ladle. For each, find the pivot, measure where the hand goes and write one sentence. (15 min); day 2: Choose three more things, such as a bottle opener, a nail clipper, tongs. (15 min); day 3: Choose three more, including one on a cycle or a vehicle, such as the pedal, the brake lever or the gear lever. (15 min); day 4: Choose three things in your body or in an animal, such as the elbow, the jaw or a crab's claw. (15 min); day 5: Sort the fifteen things and pick the best and worst designed. Draw one of them. (15 min)
 - **p1s1 (15 min)**  
   *Parent does:* Choose three things at home with a handle or an arm, such as a tap, a door and a ladle. For each, find the pivot. Measure from the pivot to where the hand pushes. Write if the lever makes the force smaller or the movement bigger.  
   *Parent says:* Where is the pivot? How far from the pivot does your hand push? Is it easier to push far from the pivot or near it?  
@@ -520,7 +520,7 @@ Chellamma paatti looked at the Moon for a while. 'That,' she said, 'my mother di
   - Ask: What do you notice about where handles are placed? (good: They are usually far from the pivot, so a small push has a large turning effect.)
   - Note: Use only safe things. Scissors are for a grown-up to hold open. A door has its pivot at the hinges and a tap has its pivot at the middle of its spindle.
 - **p1s2 (45 min)**  
-  *Parent does:* Over the next four days, find three more things each day. Day 2: a bottle opener, tongs and a nail clipper. Day 3: a cycle pedal, a brake lever or a door. Day 4: the elbow, the jaw or a crab's claw. Each time, find the pivot and measure.  
+  *Parent does:* Over the next four days, find three more things each day. Day 2: a bottle opener, tongs and a nail clipper. Day 3: a cycle pedal, a brake lever or a gear lever. Day 4: the elbow, the jaw or a crab's claw. Each time, find the pivot and measure.  
   *Parent says:* Is this thing like a spanner, which makes force smaller, or like your arm, which makes movement bigger?  
   *Child mode:* Find three things each day. Find the pivot. Measure the distance. Write the kind.
   - Wait: Do this on days 2, 3 and 4
@@ -535,7 +535,7 @@ Chellamma paatti looked at the Moon for a while. 'That,' she said, 'my mother di
 ### ch1 · A coin balance from a ruler: weigh a tomato in coins (40 min)
 - **problem:** Build a balance that can tell which of two small fruits is heavier, and by about how many coins, using a ruler, a pivot and coins.
 - **your turn:** Design your own balance that can weigh something to the nearest coin. There is more than one good design, and yours may use things I did not think of.
-- **constraints:** Use only things from home. No electricity.; Use plastic or wooden things, and no sharp edges near children.; The result must be a number of coins, and it must be the same on three tries.; A kitchen scale may be used only afterwards to check, never to build the balance.; Try the balance with two different fruits.
+- **constraints:** Use only things from home. No electricity.; Use plastic or wooden things, and no sharp edges near children. Keep coins and small parts away from children under 5.; The result must be a number of coins, and it must be the same on three tries.; A kitchen scale may be used only afterwards to check, never to build the balance.; Try the balance with two different fruits.
 - **general:** Use an equal-arm balance with the fruit and the coins at the same distance, and count the coins.; Keep the pivot fixed and level, and always read the ruler at the same place.; Weigh each fruit three times and use the middle value.
 - **creative:** Make a sliding-weight balance like a scrap dealer's rod balance. Fix the fruit near the pivot and slide a coin stack along the ruler to read the weight.; Mark the ruler in coin-weights, so that the position of one coin shows the weight directly.; Hang the ruler from a thread and use a clothes peg as the sliding weight.
 - **ch1s1 (10 min)**  
@@ -562,9 +562,9 @@ Chellamma paatti looked at the Moon for a while. 'That,' she said, 'my mother di
 
 ## Worksheets
 ### Pegs, handles and turning effects (core) (core, 15 questions)
-1. (mcq) Where should the handle of a door be fixed to make opening it easiest?  
-   Options: At the edge farthest from the hinges / Close to the hinges / In the middle of the door / Right on the hinge line  
-   **Answer:** At the edge farthest from the hinges. *Why:* The farther from the pivot you push, the more the same force turns. That is why handles sit at the far edge.
+1. (mcq) Which of these pushes has the greatest turning effect?  
+   Options: A 4 newton push at 0.7 metres from the pivot / A 10 newton push at 0.2 metres from the pivot / A 5 newton push at 0.5 metres from the pivot / A 2 newton push at 1 metre from the pivot  
+   **Answer:** A 4 newton push at 0.7 metres from the pivot. *Why:* Multiply force by distance for each: 2.8, 2, 2.5 and 2 newton-metres. The 4 newton push at 0.7 metres has the biggest turning effect, even though it is not the biggest force or the longest distance.
 2. (fill) One peg at 12 centimetres balances two pegs at ____ centimetres.  
    **Answer:** ['6']. *Why:* 1 × 12 = 12 and 2 × 6 = 12.
 3. (truefalse) A push aimed straight at the pivot turns a door if the push is hard enough.  
@@ -573,7 +573,7 @@ Chellamma paatti looked at the Moon for a while. 'That,' she said, 'my mother di
    Options: Long spanners are made stronger / The nut becomes lighter / The hand is farther out, so the same force turns more / Friction goes away  
    **Answer:** The hand is farther out, so the same force turns more. *Why:* The turning effect is the force times the distance. A longer handle gives a larger distance.
 5. (sort) Sort each one by what it gives you.  
-   **Answer:** a long spanner → Needs less force; your forearm lifting a book → Moves the hand farther and faster; a door handle far from the hinges → Needs less force; a frog's long hind legs → Moves the hand farther and faster; a fat screwdriver handle → Needs less force. *Why:* Handles far from the pivot make the force smaller. Body levers give reach and speed in return for a bigger muscle force.
+   **Answer:** a long spanner → Needs less force; your forearm lifting a book → Moves the end farther and faster; a door handle far from the hinges → Needs less force; a frog's long hind legs → Moves the end farther and faster; a fat screwdriver handle → Needs less force. *Why:* Handles far from the pivot make the force smaller. Body levers give reach and speed in return for a bigger muscle force.
 6. (match) Match each effect to its cause.  
    **Answer:** The Equator bulge → the Earth's spin; A Foucault pendulum's line turning → the Earth turning beneath it; Cyclones turning anticlockwise in the north → the Coriolis effect; A slightly longer day each century → tidal braking by the Moon. *Why:* Each of these follows from the Earth's spin, in a different way.
 7. (order) Put these in order of turning effect, smallest first.  
@@ -626,15 +626,15 @@ Chellamma paatti looked at the Moon for a while. 'That,' she said, 'my mother di
    **Answer:** 38. *Why:* 3.8 × 1,000 = 3,800 centimetres, which is 38 metres.
 13. (truefalse) Scientists agree on one simple rule that makes a moving bicycle stay upright.  
    **Answer:** False. *Why:* False. A 2011 bicycle with neither spinning-wheel effect nor a trailing front wheel still balanced, so several things can each do the job.
-14. (mcq) A 25 kilogram child sits 1.2 metres from the middle of a see-saw. Where does a 50 kilogram friend sit to balance?  
-   Options: 1.2 metres from the middle / 0.6 metres from the middle / 2.4 metres from the middle / 0.3 metres from the middle  
-   **Answer:** 0.6 metres from the middle. *Why:* 25 × 1.2 = 30, and 50 × 0.6 = 30. The heavier friend sits nearer the middle.
+14. (mcq) A crane has a 4,000 kilogram block 5 metres from its tower on the short arm. How heavy a load, hung 20 metres out on the long arm, balances it?  
+   Options: 4,000 kilograms / 1,000 kilograms / 250 kilograms / 16,000 kilograms  
+   **Answer:** 1,000 kilograms. *Why:* 4,000 × 5 = 20,000, and 1,000 × 20 = 20,000. The load on the long arm is lighter because it is farther out.
 15. (write) A Foucault pendulum was never pushed sideways. Why does its line of swing turn?  
    **Answer:** A pendulum keeps its line of swing, as a top keeps its axis. So the floor and the hall must be turning beneath it, because the Earth turns.. *Why:* A strong answer says that the swing line stays fixed while the Earth turns underneath.
 ### Hard cases and unsolved puzzles (challenge) (challenge, 15 questions)
-1. (mcq) Which push on a door has no turning effect?  
-   Options: A push at the handle / A push aimed along the door at the hinges / A push in the middle of the door / A push at the top corner  
-   **Answer:** A push aimed along the door at the hinges. *Why:* A force aimed through the pivot has no turning effect. A push at the handle, the middle or the corner is aimed across the door.
+1. (mcq) A cyclist pushes straight down on a pedal that is at the very bottom of its turn. What does that push do to the turning of the crank?  
+   Options: It turns the crank fastest / Nothing, because the push is aimed straight through the pivot / It turns the crank backwards / It turns it as much as a push at the front  
+   **Answer:** Nothing, because the push is aimed straight through the pivot. *Why:* A force aimed through the pivot has no turning effect, whatever its size. The same push on a pedal out in front turns the crank well.
 2. (truefalse) A bar with 3 pegs at 8 centimetres on the left and 4 pegs at 6 centimetres on the right is balanced.  
    **Answer:** True. *Why:* 3 × 8 = 24 and 4 × 6 = 24. The two turning effects are equal.
 3. (mcq) A 30 kilogram child sits 2 metres left of the middle, a 50 kilogram child 1.5 metres right. What happens?  
@@ -746,13 +746,13 @@ Chellamma paatti looked at the Moon for a while. 'That,' she said, 'my mother di
 
 ## Jokes
 - Why did the child bring pegs to the maths class? *To hang on to the rule: pegs times distance.*
-- Why do heavy children make the best friends on a see-saw? *They stay close to the middle of things.*
+- What is the fairest game in the playground? *See-saw, because both sides must be equal to win.*
 - Why do potters never get bored? *Their work keeps going round, and it comes out well-rounded.*
 - What do you call a skater who loves explaining how she spins? *A spin doctor.*
 - Why do doors have handles at the far edge? *Because pushing at the hinges is a bit of a hinge-drance.*
 - Why did the mechanic carry the long spanner everywhere? *It gave her plenty of leverage with the nut.*
 - What do astronomers use as a clock in the sky? *A pulsar, because it never misses a beat.*
-- Why did the bicycle fall over? *It was two-tyred.*
+- What do you call a bicycle with no rider that stays up by itself? *A mystery on two wheels.*
 
 ## Connected maths
 - One peg at 12 centimetres is on the left. How many pegs at 6, at 4 and at 3 centimetres balance it on the right? What happens if you use 5 pegs at 3 centimetres? **2 pegs at 6, 3 pegs at 4 and 4 pegs at 3. Five pegs at 3 centimetres give 15, which is more than 12, so the right side goes down.**. The turning effect on the left is 1 × 12 = 12. 12 ÷ 6 = 2, 12 ÷ 4 = 3 and 12 ÷ 3 = 4. 5 × 3 = 15 is bigger than 12. (queues `math.division.division-facts.L5`)
@@ -777,7 +777,7 @@ How Fast, How Far, How Long? (sci.motion.L5): Topic-level song
 ## Warm-up
 - What is a pivot? → The point or line that a thing turns round.
 - What are the units of turning effect? → Newton-metres.
-- Which handle needs less force: one near the hinges or one far from them? → The one far from the hinges.
+- Which part of a long spanner do you hold to turn a tight nut most easily: near the nut or at the far end? → At the far end of the handle.
 - What does a long lever give up for a smaller force? → A longer path for the hand.
 - What does a skater do to spin faster? → Pulls her arms in.
 - What makes a bicycle with no rider stay up? → Several things help, such as steering that catches a lean.
