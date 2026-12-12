@@ -36,7 +36,6 @@ const { chromium } = require("playwright");
     S.guide = { on: false };
     ui.guide = null;
     document.getElementById("guide")?.remove();
-    S.wk1 = { off: true };
   });
   await p.click('#nav button:has-text("Progress")');
   await p.waitForTimeout(400);

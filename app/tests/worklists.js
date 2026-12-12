@@ -48,7 +48,6 @@ const { chromium } = require("playwright");
     S.guide = { on: false };
     ui.guide = null;
     document.getElementById("guide")?.remove();
-    S.wk1 = { off: true };
   });
   const kinds = ["proj", "exp", "act", "ws", "qz"];
   for (const k of kinds) {

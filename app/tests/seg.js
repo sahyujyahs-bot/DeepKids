@@ -37,7 +37,6 @@ const { chromium } = require("playwright");
       S.guide = { on: false };
       ui.guide = null;
       document.getElementById("guide")?.remove();
-      S.wk1 = { off: true };
     });
     for (const t of ["Plan", "Library", "Progress"]) {
       await p.click(`#nav button:has-text("${t}")`);

@@ -36,7 +36,6 @@ const { chromium } = require("playwright");
     S.guide = { on: false };
     ui.guide = null;
     document.getElementById("guide")?.remove();
-    S.wk1 = { off: true };
   });
   await p.fill("#fq", "volcano");
   await p.press("#fq", "Enter");

@@ -36,7 +36,6 @@ const { chromium } = require("playwright");
     S.guide = { on: false };
     ui.guide = null;
     document.getElementById("guide")?.remove();
-    S.wk1 = { off: true };
   });
   const n0 = await p.evaluate(() => (S.todos || []).length);
   await p.click('[data-act="quick"]');
