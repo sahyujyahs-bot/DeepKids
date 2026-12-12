@@ -2022,9 +2022,9 @@ const lessonPic = (u) => {
 };
 const firstSentence = (t) => String(t || "").split(/(?<=[.?!])\s/)[0];
 // one card for a unit or lesson in the Library: its picture, title and first line, its board chapter as a small tag,
-// a line of short facts (html), a button on the side (side) and a line under it (foot)
-const unitCard = ({ act, pic, title, gist, tag, facts, side = "", foot = "", locked }) =>
-  `<div class="fxucard${locked ? " locked" : ""}"><button class="fxopenbtn" ${act}><img src="${esc(pic)}" alt="" loading="lazy"><span class="fxuc"><b>${esc(title)}</b>${locked ? ' <span class="lk">🔒</span>' : ""}${gist ? `<span class="fxgist">${esc(gist)}</span>` : ""}${tag ? `<span class="fxtag">${esc(tag)}</span>` : ""}${facts.some(Boolean) ? `<span class="fxfacts">${facts.filter(Boolean).join(" · ")}</span>` : ""}</span></button>${side}${foot ? `<div class="fxfoot xs">${foot}</div>` : ""}</div>`;
+// a line of short facts (html), a button on the side (side) and a line under it (foot); `like` is the key its heart is for
+const unitCard = ({ act, pic, title, gist, tag, facts, side = "", foot = "", locked, like = "" }) =>
+  `<div class="fxucard${locked ? " locked" : ""}">${like ? likeBtn(like, title) : ""}<button class="fxopenbtn" ${act}><img src="${esc(pic)}" alt="" loading="lazy"><span class="fxuc"><b>${esc(title)}</b>${locked ? ' <span class="lk">🔒</span>' : ""}${gist ? `<span class="fxgist">${esc(gist)}</span>` : ""}${tag ? `<span class="fxtag">${esc(tag)}</span>` : ""}${facts.some(Boolean) ? `<span class="fxfacts">${facts.filter(Boolean).join(" · ")}</span>` : ""}</span></button>${side}${foot ? `<div class="fxfoot xs">${foot}</div>` : ""}</div>`;
 // the first board chapter of a list ([{b, ref}]) in a few words ("NCERT Class 3 Ch 7"), the family's own board first
 const shortRef = (refs) => {
   const r = refs.find((x) => boardsOn().includes(x.b)) || refs[0];
@@ -2060,6 +2060,7 @@ const fxUnitBtns = (L) => {
       inPlan = (S.extra?.[s] || []).includes(k) || !!planned[s]?.has(k),
       q = `data-act="fxq" data-s="${s}" data-k="${esc(k)}"`;
     return unitCard({
+      like: k,
       act: `data-act="fxopen" data-u="${esc(x.id)}"`,
       pic: unitPic(x.id),
       title: x.title,

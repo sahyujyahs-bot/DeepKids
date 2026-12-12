@@ -23,7 +23,11 @@ document.addEventListener("change", (e) => {
   }
 });
 document.addEventListener("change", (e) => {
-  if (e.target.dataset?.invpic && e.target.files[0]) invPicture(e.target.dataset.invpic, e.target.files[0]);
+  if (e.target.dataset?.invpic && e.target.files[0]) {
+    const files = [...e.target.files];
+    e.target.value = "";
+    invPicture(e.target.dataset.invpic, files);
+  }
   if (e.target.dataset?.selfpic && e.target.files[0]) setPhoto(e.target.files[0]);
   if (e.target.id === "wsPhoto") {
     aiCheckPhoto(e.target.dataset.k, [...e.target.files].slice(0, 4));

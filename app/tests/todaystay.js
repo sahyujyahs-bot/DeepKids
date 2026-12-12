@@ -153,6 +153,19 @@ const { chromium } = require("playwright");
       bad.push("a turned-down unit is still offered");
     await p.close();
   }
+  // 5. the lesson lists in the Library show each unit's heart, so liked ones can be seen while scrolling
+  {
+    const p = await open({ ...base, unschool: true });
+    await p.evaluate("tab = 'library'; ui.lt = 'topics'; render()");
+    const n = await p.evaluate("document.querySelectorAll('.fxucard .likebtn').length");
+    if (!n) bad.push("the Library lesson list has no hearts");
+    else {
+      await p.evaluate("document.querySelector('.fxucard .likebtn').click()");
+      if (!(await p.evaluate("document.querySelectorAll('.fxucard .likebtn[aria-pressed=true]').length === 1")))
+        bad.push("a liked unit is not shown as liked in the list");
+    }
+    await p.close();
+  }
   await b.close();
   console.log(bad.length ? "todaystay FAIL\n" + bad.join("\n") : "todaystay ok");
   process.exit(bad.length ? 1 : 0);

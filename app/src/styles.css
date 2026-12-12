@@ -6954,6 +6954,7 @@ header.top #backTop {
   box-shadow: var(--shadow);
 }
 .fxucard {
+  position: relative;
   display: grid;
   grid-template-columns: 1fr auto;
   align-items: center;
@@ -6963,6 +6964,17 @@ header.top #backTop {
   border-radius: var(--r-card);
   background: var(--surface);
   box-shadow: var(--shadow);
+}
+.fxucard .likebtn {
+  top: 12px;
+  left: 12px;
+  right: auto;
+  width: 34px;
+  height: 34px;
+}
+.fxucard .likebtn svg {
+  width: 24px;
+  height: 24px;
 }
 .fxucard.locked {
   opacity: 0.7;
@@ -9385,4 +9397,39 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
     grid-column: 1;
     grid-row: 3 / span 40;
   }
+}
+
+/* the photos of one thing on the home shelf: a row of small pictures, each with a way to take it off */
+.thingpics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+.thingph {
+  position: relative;
+  width: 44px;
+  height: 44px;
+}
+.thingph img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.thingph button {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  display: grid;
+  place-items: center;
+}
+.thingph button svg {
+  width: 12px;
+  height: 12px;
 }

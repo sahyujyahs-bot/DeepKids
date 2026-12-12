@@ -38,6 +38,7 @@ function combinedCard(e) {
     nu = (e.units || []).length,
     n = u.c?.p?.days?.length;
   return unitCard({
+    like: u.k,
     act: `data-act="chapter" data-k="${esc(u.k)}"`,
     pic: unitPic((e.units || []).find((x) => DATA.units?.[x.id]?.pic)?.id || u.subj),
     title: u.title,
@@ -273,8 +274,8 @@ const shelfFor = (u) =>
       (DATA.units?.[u.k.slice(5)]?.games || []).some((g) => shelfNorm(g.t.split(":")[0]) === shelfNorm(i.name)) ||
       (i.chapters || []).includes(u.k) ||
       (i.concepts || []).some((c) => (RCON[c]?.chapters || []).includes(u.k)) ||
-      (!i.chapters?.length &&
-        !i.concepts?.length &&
+      // a thing whose box was read keeps matching by its name as well as by what the box said
+      ((i.photoRead || (!i.chapters?.length && !i.concepts?.length)) &&
         [...shelfWords(i.name)].some((w) => !SHELF_SKIP.has(w) && shelfWords(u.title).has(w))),
   );
 function invCard() {
@@ -333,6 +334,19 @@ function invLocal(text) {
       keep: true,
     }));
 }
+// what the AI said about a thing the family owns, cut down to what we keep: its details, and the lessons and ideas it goes with
+function invClean(x) {
+  const valid = new Set([...allUnits(), ...everyUnit()].map((u) => u.k));
+  return {
+    name: String(x.name || "").slice(0, 80),
+    by: String(x.by || "").slice(0, 60),
+    kind: String(x.kind || "").slice(0, 40),
+    ages: String(x.ages || "").slice(0, 10),
+    note: String(x.note || "").slice(0, 160),
+    chapters: (x.chapters || []).filter((k) => valid.has(k)).slice(0, 4),
+    concepts: (x.concepts || []).filter((c) => RCON[c]).slice(0, 3),
+  };
+}
 async function runInvSort() {
   const ta = document.getElementById("invText"),
     text = (ta?.value || "").trim(),
@@ -368,21 +382,10 @@ Message:
   try {
     const opt = { modelTier: "quick", cache: false };
     if (D_.files?.length) opt.images = D_.files;
-    const r = await SAMPLE.json(prompt, opt),
-      valid = new Set([...allUnits(), ...everyUnit()].map((u) => u.k));
+    const r = await SAMPLE.json(prompt, opt);
     D_.items = (Array.isArray(r?.items) ? r.items : [])
       .filter((x) => x && x.name)
-      .map((x) => ({
-        name: String(x.name).slice(0, 80),
-        cat: CATS[x.cat] ? x.cat : "other",
-        by: String(x.by || "").slice(0, 60),
-        kind: String(x.kind || "").slice(0, 40),
-        ages: String(x.ages || "").slice(0, 10),
-        note: String(x.note || "").slice(0, 160),
-        chapters: (x.chapters || []).filter((k) => valid.has(k)).slice(0, 4),
-        concepts: (x.concepts || []).filter((c) => RCON[c]).slice(0, 3),
-        keep: true,
-      }));
+      .map((x) => ({ ...invClean(x), cat: CATS[x.cat] ? x.cat : "other", keep: true }));
     if (!D_.items.length) D_.err = "We couldn't find anything in that. Try listing titles.";
     sfx(D_.items.length ? "ok" : "no");
   } catch (e) {
@@ -411,10 +414,14 @@ function thingCover(i) {
 }
 function shelfThing(i, use) {
   const L = (use[i.id] || []).slice().sort((x, y) => chapterInPlan(y) - chapterInPlan(x)),
-    pic = i.img ? "Change picture" : "Add a picture",
+    pic = i.imgs?.length ? "Add more photos" : "Add photos",
     meta = [CATS[i.cat], i.by, i.kind].filter(Boolean).join(" · ");
-  return `<div class="thing"><div class="thinghead"><div class="thingpic">${thingCover(i)}<label class="thingbtn pointer" title="${pic}" aria-label="${pic}: ${esc(i.name)}">${icon("plus")}<input type="file" accept="image/*" data-invpic="${esc(i.id)}" hidden></label></div>
-    <div class="thingm"><b class="h4">${esc(i.name)}</b><span class="xs muted">${esc(meta)}</span>${i.note ? `<p class="xs muted">${esc(i.note)}</p>` : ""}</div>
+  return `<div class="thing"><div class="thinghead"><div class="thingpic">${thingCover(i)}<label class="thingbtn pointer" title="${pic}" aria-label="${pic}: ${esc(i.name)}">${icon("plus")}<input type="file" accept="image/*" multiple data-invpic="${esc(i.id)}" hidden></label></div>
+    <div class="thingm"><b class="h4">${esc(i.name)}</b><span class="xs muted">${esc(meta)}</span>${i.note ? `<p class="xs muted">${esc(i.note)}</p>` : ""}${ui.readingBox?.[i.id] ? `<p class="xs muted">Reading the box…</p>` : ""}${
+      (i.imgs?.length || 0) > 1
+        ? `<span class="thingpics">${i.imgs.map((m, n) => `<span class="thingph"><img src="${esc(m)}" alt=""><button class="plain" data-act="invpicdel" data-i="${esc(i.id)}" data-n="${n}" aria-label="Remove photo ${n + 1} of ${esc(i.name)}">${icon("close")}</button></span>`).join("")}</span>`
+        : ""
+    }</div>
     <button class="iconbtn sm" title="Remove" aria-label="Remove ${esc(i.name)}" data-act="invdel" data-i="${esc(i.id)}">${icon("close")}</button></div>
     <details class="thingl"><summary class="link pointer">Lessons that use it · ${L.length}</summary>${
       L.length
@@ -483,12 +490,52 @@ async function shrinkPhoto(file, max) {
   c.getContext("2d").drawImage(b, 0, 0, c.width, c.height);
   return c.toDataURL("image/jpeg", 0.7);
 }
-// the family's own photo of a thing, kept with it
-async function invPicture(id, file) {
-  const img = await shrinkPhoto(file, 320),
+// the family's own photos of a thing (the box from several sides), kept small with it. When AI is on, the photos are read
+// at once, for what the thing is, who it is for, what it teaches and which lessons it goes with
+async function invPicture(id, files) {
+  const F = [...files].slice(0, 6),
+    thumbs = await Promise.all(F.map((f) => shrinkPhoto(f, 320))),
     i = (S.inv || []).find((x) => x.id === id);
   if (!i) return;
-  i.img = img;
+  i.imgs = [...(i.imgs || []), ...thumbs].slice(0, 6);
+  i.img = i.imgs[0];
+  commit();
+  if (SAMPLE && IMGOK) invReadBox(id, F);
+  else toast("Photos saved. Reading them to match more lessons uses AI credits");
+}
+async function invReadBox(id, files) {
+  const find = () => (S.inv || []).find((x) => x.id === id);
+  if (!find()) return;
+  (ui.readingBox = ui.readingBox || {})[id] = 1;
+  render();
+  const prompt = `You help a parent in India who homeschools ${S.child || "their child"} (age ${S.age}). The photos show one thing they own, from different sides (a box, a book cover, a kit). Read everything printed on it.
+Give: "name" (the real title or product name, as printed), "by" (maker, publisher or author, else ""), "kind" (e.g. board game, science kit, picture book), "ages" (the age on the box, like "8+", else ""), "note" (one plain sentence: what it is, how many play, what a child learns from it), "chapters" (keys of up to 4 lessons it truly helps with, from the list) and "concepts" (up to 3 ideas, only if they truly fit).
+Never invent what you can't read; if unsure leave a field "".
+Chapters (key = label):
+${invContext()}
+Reply with only JSON: {"name":"","by":"","kind":"","ages":"","note":"","chapters":[],"concepts":[]}`;
+  try {
+    const r = await SAMPLE.json(prompt, { modelTier: "quick", cache: false, images: files }),
+      x = invClean(r || {}),
+      i = find();
+    if (i) {
+      i.by = i.by || x.by;
+      i.kind = i.kind || x.kind;
+      i.ages = i.ages || x.ages;
+      i.note = x.note || i.note;
+      i.photoRead = 1;
+      i.chapters = [...new Set([...(i.chapters || []), ...x.chapters])];
+      i.concepts = [...new Set([...(i.concepts || []), ...x.concepts])];
+      toast(
+        x.chapters.length
+          ? `Read the box: it goes with ${x.chapters.length} more lesson${x.chapters.length > 1 ? "s" : ""}`
+          : "Read the box",
+      );
+    }
+  } catch (e) {
+    toast(aiError(e), 4500);
+  }
+  delete ui.readingBox[id];
   commit();
 }
 const RTYPE = {
@@ -1393,6 +1440,14 @@ Object.assign(ACT, {
     ui.invCat = b.dataset.c;
     sfx("tap");
     render();
+  },
+  invpicdel(b, e, a, k) {
+    const i = (S.inv || []).find((x) => x.id === b.dataset.i);
+    if (!i?.imgs) return;
+    i.imgs = i.imgs.filter((m, n) => n !== +b.dataset.n);
+    i.img = i.imgs[0] || "";
+    sfx("flip");
+    commit();
   },
   invdel(b, e, a, k) {
     S.inv = (S.inv || []).filter((i) => i.id !== b.dataset.i);
