@@ -4,21 +4,23 @@
  "level": 5,
  "cards_mins": 15,
  "summary": {
-  "text": "An artificial neuron is a tiny sum inside a computer. It adds its weighted inputs and fires when the total is big enough. Its weights can be nudged after each mistake, so it makes fewer mistakes. Real neurons are slow but work all at once. Brains of crows, octopuses and bees do hard jobs in very different ways, and nobody agrees whether any computer could have experience.",
-  "art": "A girl and her grandmother at a kitchen table sorting mangoes into two baskets, with a pile of beans on two saucers and a notebook of tally marks."
+  "text": "Two saucers of beans and one simple rule can end up sorting ripe mangoes from hard ones, though nobody tells the beans the answer. Is that what your brain does when you learn? In this lesson you find out how living neurons pass signals, and how engineers turned one idea from neurons into small sums in a computer. You act out such a sum with beans, and meet people whose brain signals move robot arms and write their words. Then you weigh two open questions: is a brain a kind of computer, and could a computer ever have experience?",
+  "art": "A girl and her grandmother at a kitchen table sorting mangoes into two baskets, with beans on two saucers and a notebook of tally marks."
  },
  "intro": {
-  "hook": "Can a pile of beans and a simple rule sort ripe mangoes from hard ones? And is that the same as learning the way you do?",
-  "text": "In the last lesson on the brain and nerves, you met neurons and heard that engineers copied some of their ideas. This lesson goes inside that copy. You will act out what one artificial neuron does, sorting mango cards with beans as your weights. You will test how fast you can pick up a new shape from one example. You will try to fool a scoring rule with paper cards. And you will meet people whose brain signals move robot arms and write their words. Everything works with paper, cards and beans, with no app. If you ever use an AI helper, do it with a grown-up nearby, and read the safety card first.",
-  "art": "A child at a table with two saucers of beans labelled softness and smell, and a row of picture cards of mangoes."
+  "hook": "Press a mango gently near the stem and smell it. How do you decide whether the mango is ripe? Could you write your way of deciding as a rule with numbers, so that a friend who has never eaten a mango could follow it?",
+  "text": "You decided in a second, and you probably cannot say exactly how. About 8,600 crore tiny cells in your brain, called neurons, did the work together. Engineers borrowed one idea from neurons and built programs from it. Phones use such programs to read handwriting, and chat helpers use them to produce sentences. This lesson goes inside the borrowed idea using only paper, cards and beans. No app is needed. You will also see where living brains differ from these programs, in people, crows, bees and octopuses. If you ever use an AI helper, do so with a grown-up beside you. The last card gives the safety rules.",
+  "art": "A child at a table with two saucers of beans labelled 'softness' and 'smell', and a row of hand-drawn mango cards."
  },
  "outcomes": [
-  "Explain how an artificial neuron adds weighted inputs and fires when the total passes a threshold.",
-  "Describe how a perceptron learns by nudging its weights after each mistake.",
-  "Compare brains and computers in speed, working all at once and learning from few examples.",
-  "Explain how layers of artificial neurons find small features first and bigger patterns later.",
-  "Explain how a brain-computer interface turns movement signals into actions or words.",
-  "Discuss whether machines can be creative or fooled, using Lovelace, AlphaGo and the panda picture."
+  "You will be able to describe how a neuron receives signals, adds them up and passes a signal on across a synapse.",
+  "You will be able to explain how an artificial neuron multiplies inputs by weights, adds them and compares the total with a threshold.",
+  "You will find out how a perceptron's weights are nudged after each mistake, by doing it yourself with beans.",
+  "You will be able to explain how layers of artificial neurons pick out small features first and bigger patterns later.",
+  "You will be able to give four ways in which living brains differ from today's programs.",
+  "You will be able to explain how a brain-computer interface turns signals for movement or speech into actions or words, and why privacy matters.",
+  "You will be able to give several views on whether a computer could have experience, and say what nobody yet knows.",
+  "You will be able to state the safety rules for using an AI helper."
  ],
  "terms": [
   {
@@ -144,394 +146,560 @@
  ],
  "explanations": [
   {
-   "concept": "An artificial neuron adds and compares",
+   "concept": "A neuron is a living cell who receives signals and passes them on",
    "status": "defined",
-   "description": "An artificial neuron takes in a few numbers. It multiplies each one by its weight, which says how much that input counts. Then it adds the results. If the total reaches the threshold, the neuron fires and says yes. If not, it says no. In the mango game, softness had a weight and smell had a weight. A mango scoring 3 for smell with a smell weight of 2 added 6 to the total. That is all one artificial neuron does. Real neurons do far more, as you will see.",
+   "definition": "A neuron is a cell of the brain and nerves. Neurons take in signals on many short branches and send signals out along one long fibre.",
+   "description": "Your brain is made of living cells. The cells that carry signals are called neurons. The Brazilian scientist Suzana Herculano-Houzel counted them in 2009. A human brain has about 8,600 crore. Each neuron looks like a tiny tree. Short branches at one end receive signals from other neurons. One long fibre at the other end carries the neuron's own signal away. That signal is a quick electrical pulse, called a spike, which lasts about a thousandth of a second. A spike is all or nothing, like a doorbell. The bell rings or stays silent. A harder press does not make it ring louder. A neuron says more by firing more often, up to a few hundred spikes each second.",
    "examples": [
-    "A total of 7 with a threshold of 6 means fire.",
-    "Doubling a weight makes that input count twice as much."
+    "When a mosquito lands on your arm, neurons in the skin fire and the spikes reach your brain in a fraction of a second.",
+    "A neuron in your eye fires faster in bright light and slower in dim light.",
+    "Neurons are alive: they use food and oxygen, repair themselves and can live as long as you do."
    ],
    "perspectives": [],
-   "art": "A circle with two arrows coming in, each labelled with a number of beans, and a dashed threshold line inside.",
-   "context": "This is the building block of every artificial network, from the perceptron to the programs in phones.",
-   "definition": "An artificial neuron multiplies each input by a weight, adds them up, and fires if the total reaches a threshold.",
-   "one_view": "Computer scientists agree this is how a basic artificial neuron works."
+   "one_view": "How a neuron fires has been measured since the 1950s and is agreed. The Class 5 lesson on the brain and nerves shows how it was found.",
+   "art": "One neuron drawn like a tree: short branches on the left labelled 'signals in', a round cell body, and one long fibre to the right labelled 'spike out', with a small doorbell beside it.",
+   "context": "This card gives the first foundation: what a living neuron is and what a spike is."
   },
   {
-   "concept": "A perceptron learns by nudging its weights",
+   "concept": "Neurons add up the signals they receive, and their connections change with use",
    "status": "defined",
-   "description": "Frank Rosenblatt's perceptron of 1958 had its weights nudged after mistakes. When it said yes but the answer was no, the weights of the inputs that were switched on were made a little smaller. When it said no but the answer was yes, they were made a little bigger. When it was right, nothing changed. After many rounds, the weights settle where the mistakes stop. Here 'learning' means only this: the numbers change so that mistakes become fewer. You did this with beans. Nobody told you the rule. The beans ended up with smell counting more than softness.",
+   "definition": "A synapse is the tiny gap where one neuron passes a signal to the next, using chemicals. A neuron fires when the signals arriving close together add up to enough.",
+   "description": "Neurons do not quite touch. Between one neuron's fibre and the next neuron's branch is a tiny gap called a synapse. When a spike arrives, the fibre releases chemicals into the gap. They nudge the next neuron. Some synapses nudge towards firing, and others hold back. One neuron may have several thousand synapses on its branches. The neuron fires only when the nudges arriving together add up to enough. One nudge alone is too little. Synapses are not fixed. A synapse that is used often when the next neuron fires grows stronger, and its nudge counts for more. The Canadian scientist Donald Hebb proposed this in 1949. This strengthening is one of the main ways a brain changes when you learn.",
    "examples": [
-    "Wrong yes: take a bean away from each input that was on.",
-    "Wrong no: add a bean to each input that was on."
+    "The first time you ride a bicycle you wobble. After many rides the synapses used for balancing have grown stronger.",
+    "A smell from a kitchen can bring back a whole afternoon, because those neurons were strengthened together.",
+    "One neuron may receive signals from several thousand others."
    ],
    "perspectives": [],
-   "art": "A child moving one bean from a saucer back to a pile, beside a mango card marked with a red cross.",
-   "context": "Learning from mistakes in small steps is still at the heart of how artificial networks are trained today.",
-   "definition": "A perceptron changes its weights a little after each wrong answer, until it makes as few mistakes as it can.",
-   "one_view": "This learning rule is agreed by computer scientists. One perceptron can only learn simple rules, which is why layers were added later."
+   "one_view": "That synapses change strength with use is well measured. How lakhs of such changes add up to one new idea is still an open question.",
+   "art": "A close-up of the gap between two neurons, with small dots crossing the gap, and a second panel where the same gap is drawn with more dots and labelled 'stronger after use'.",
+   "context": "This card gives the second foundation: neurons add up signals, and learning changes the strength of their connections."
   },
   {
-   "concept": "Layers find small features, then bigger patterns",
-   "status": "idea",
-   "description": "In 1980 Kunihiko Fukushima in Japan built a network called the neocognitron. He copied the layers that Hubel and Wiesel had found in the visual brain of cats. The first layer picked out tiny edges. The next joined edges into curves and corners. Later layers joined those into whole shapes. In 1989 Yann LeCun and his team trained a layered network to read handwritten postcode digits from the United States Postal Service. In 2009 Li Fei-Fei and her team built ImageNet, millions of pictures labelled by many online workers, which later networks used for practice.",
+   "concept": "An artificial neuron is a small sum: multiply, add, compare",
+   "status": "defined",
+   "definition": "An artificial neuron is a calculation in a computer. It multiplies each input number by a weight, adds the results, and gives 'yes' if the total reaches a set number called the threshold.",
+   "description": "In 1943 Warren McCulloch and Walter Pitts in the United States borrowed two ideas from neurons. These were adding up, and firing only when the total is enough. They wrote both as arithmetic. The result is called an artificial neuron. Nothing in it is a cell, and nothing in it is alive. The name means only a sum. Here is one. Score a mango 0 to 3 for softness and 0 to 3 for smell. These scores are the inputs. Give softness a weight of 3 and smell a weight of 1. A weight says how much an input counts. A mango scoring 3 and 3 gives 3 times 3, plus 3 times 1, which makes 12. The threshold is 6. Twelve is more, so the answer is 'ripe'.",
    "examples": [
-    "Edges, then curves, then a whole number 8.",
-    "Lines, then eyes and a nose, then a face."
+    "A hard mango with a strong smell scores 0 and 3. The total is 0 plus 3, which is under 6, so the answer is 'not ripe'.",
+    "Double the smell weight to 2 and the same mango totals 6, so the answer changes to 'ripe'.",
+    "In the Mango Machine you are the artificial neuron, and the beans on each saucer are the weights."
+   ],
+   "perspectives": [],
+   "one_view": "This is the standard meaning of an artificial neuron in computer science. Whether such a sum resembles a real neuron is taken up in a later card.",
+   "art": "A circle with two arrows coming in, labelled 'softness × 3 beans' and 'smell × 1 bean', a plus sign inside the circle, and a dashed line marked 'threshold 6'.",
+   "context": "This card explains the borrowed idea at the centre of the lesson, and shows that an artificial neuron is arithmetic."
+  },
+  {
+   "concept": "A perceptron's weights are nudged after each mistake",
+   "status": "defined",
+   "definition": "A perceptron is an artificial neuron with a rule for changing its own weights. After a wrong answer the weights are moved a little. After a right answer nothing changes.",
+   "description": "Who chooses the weights? In 1958 the American scientist Frank Rosenblatt gave a rule that lets examples choose them. Start with any weights. Show an example and work out the answer. If the answer is right, change nothing. If the answer was 'yes' and should have been 'no', make the weights of the inputs that were present a little smaller. If the answer was 'no' and should have been 'yes', make them a little bigger. Repeat with many examples. The mistakes become fewer, and the weights settle. Engineers call this 'learning' or 'training'. Here the word means only that numbers were changed until mistakes became few. You do this with beans in the Mango Machine. The beans should settle with smell counting more than softness.",
+   "examples": [
+    "A wrong 'no': add one bean to each saucer whose score was above zero.",
+    "A wrong 'yes': take one bean from each saucer whose score was above zero.",
+    "Rosenblatt's first machine had 400 light sensors, and its weights were set by small motors turning knobs."
    ],
    "perspectives": [
     {
-     "who": "Kunihiko Fukushima",
-     "explanation": "Copying the brain's layers let a machine recognise a shape even when it moved or changed a little."
+     "who": "Frank Rosenblatt, 1958",
+     "explanation": "A machine that adjusts itself from examples could do jobs for which nobody can write the rules, such as telling one shape from another."
     },
     {
-     "who": "Yann LeCun",
-     "explanation": "Layers that learn their own features from many examples work better than features chosen by hand."
+     "who": "Marvin Minsky and Seymour Papert, in their book of 1969",
+     "explanation": "One perceptron can separate only cases that a single straight line can divide. Many simple patterns are beyond it, so many people gave up on the idea for years."
     }
    ],
-   "art": "Three rows of small squares: the first showing short lines, the second curves, the third whole digits.",
-   "context": "Most picture-reading programs today still use layers like this, though with many more of them."
+   "art": "A child lifting one bean off a saucer, beside a mango card marked with a red cross, and a small chart of mistakes falling over three rounds: 3, 2, 0.",
+   "context": "This card explains the rule you act out in the Mango Machine, and what 'learning' means for a machine."
   },
   {
-   "concept": "Brains are slow but work all at once",
-   "status": "idea",
-   "description": "The fastest nerve signals travel at up to about 120 metres a second. A computer chip sends signals far faster and takes billions of steps each second. A neuron can fire only a few hundred times a second. Yet you can recognise a friend's face in under a second. In 1982 Jerome Feldman and Dana Ballard pointed out that this leaves room for only roughly 100 steps one after another. So the brain cannot work step by step. Billions of neurons must work in parallel.",
+   "concept": "Layers of artificial neurons pick out small features first, then bigger patterns",
+   "status": "defined",
+   "definition": "A layer is a row of artificial neurons that all take their inputs from the row before. A network with several layers is called a neural network.",
+   "description": "One perceptron can do very little. The answer was to stack many, in rows called layers, so that each layer's outputs become the next layer's inputs. This idea too came from brains. In the 1960s David Hubel and Torsten Wiesel found layers of neurons in the seeing part of a cat's brain. Neurons in the first layer fired for short edges at one angle. Neurons further in fired for corners and shapes. In 1980 Kunihiko Fukushima in Japan built a network on the same plan. Its first layer picks out tiny edges in a picture. The next joins edges into curves. Later layers join curves into whole shapes. In 1989 Yann LeCun's team trained a layered network to read handwritten numbers on letters for the American post office.",
    "examples": [
-    "A chip takes billions of steps a second, one after another.",
-    "Billions of neurons each do a little, all at the same moment."
+    "For a handwritten 8: short strokes first, then two loops, then the whole numeral.",
+    "For a face: edges, then an eye and a nose, then the face.",
+    "A network that reads cheques or number plates today works in the same layered way, with many more layers."
    ],
    "perspectives": [
     {
-     "who": "Jerome Feldman and Dana Ballard",
-     "explanation": "Because neurons are slow, the brain must spread each job across a huge number of neurons working together."
+     "who": "Kunihiko Fukushima, 1980",
+     "explanation": "Copying the layered plan of the seeing brain lets a machine recognise a shape even when the shape has shifted or changed a little."
     },
     {
-     "who": "Designers of modern computer chips",
-     "explanation": "Chips for artificial networks now also do thousands of small sums at once, borrowing the brain's trick."
+     "who": "Yann LeCun and his team, 1989",
+     "explanation": "The layers should not be set by hand. Let the mistake-nudging rule set every weight in every layer from many examples."
     }
    ],
-   "art": "On the left a single runner on a long track. On the right a crowd of people each passing a ball one step.",
-   "context": "This is why scientists call the brain a parallel machine, and why new chips for artificial networks copy that idea."
+   "art": "Three rows of small squares: the first showing short lines at different angles, the second curves and corners, the third whole numerals.",
+   "context": "This card shows how single sums are stacked into networks, and that the layered plan was also borrowed from brains."
   },
   {
-   "concept": "Brains come in many designs",
-   "status": "idea",
-   "description": "Brains are not all built like ours, and many do hard jobs. A honeybee has about a million neurons, yet bees can learn ideas such as 'same' and 'different', and tell other bees where flowers are by dancing. New Caledonian crows trim twigs and leaves into hooks to pull insects from holes. In a laboratory, a crow called Betty bent a straight piece of wire into a hook. An octopus has about 500 million neurons, and about two thirds of them are in her arms, so each arm can work partly by itself. None of these brains works like a computer chip, and they do not work like ours either. So 'the brain' is not one thing.",
+   "concept": "Brains are slow at each step, and do a vast number of steps at the same moment",
+   "status": "defined",
+   "definition": "Working in parallel means many parts each doing a small job at the same time. Working in series means one step after another.",
+   "description": "Now compare the living original with the computer. A nerve signal travels at most about 120 metres in a second. A signal in a computer chip moves lakhs of times faster. A neuron fires a few hundred times a second at most, and a chip does crores of sums in that time. Yet you recognise a friend's face in less than half a second. In 1982 Jerome Feldman and Dana Ballard did the arithmetic. In half a second there is time for only about a hundred neuron steps in a row. No program of that time could find a face in so few steps. So the brain cannot be working one step after another. Crores of neurons each do a little, all together.",
    "examples": [
-    "A bee with a million neurons learns 'same' and 'different'.",
-    "An octopus with most of her neurons in her arms."
+    "One fast worker carrying bricks one at a time, compared with a thousand slow workers each passing one brick along.",
+    "Your whole brain runs on about 20 watts, the power of a dim bulb. A large computer centre running a big network needs as much power as a town.",
+    "Chips made for neural networks now also do thousands of small sums at once."
    ],
-   "perspectives": [
-    {
-     "who": "Martin Giurfa and colleagues",
-     "explanation": "Small brains can learn ideas such as same and different, so a big brain is not always needed."
-    },
-    {
-     "who": "Binyamin Hochner",
-     "explanation": "An octopus's body and brain work as one design, with much of the control in the arms."
-    }
-   ],
-   "art": "A bee, a crow holding a hooked twig and an octopus, each beside a small drawing of her brain.",
-   "context": "For more on crows, octopuses and bees, see the lesson on animal minds (sci.animals.animal-minds.L5)."
+   "perspectives": [],
+   "one_view": "The speeds are measured, and the '100 steps' argument is simple arithmetic that few dispute. It tells us the brain is parallel. It does not tell us what the parallel work is.",
+   "art": "On the left one runner sprinting down a long track. On the right a wide crowd, each person passing a ball one step forward at the same instant.",
+   "context": "This card gives the first big difference between brains and ordinary computers: slow parts, working all together."
   },
   {
-   "concept": "Children learn from a few examples",
+   "concept": "One real neuron does far more than one artificial neuron",
    "status": "debated",
-   "description": "Show a child one picture of a strange new animal, and they can often spot others. Many picture programs need thousands of labelled pictures before they sort one new kind of thing well. In 2015 Brenden Lake and his team showed that people can learn a new handwritten letter from a single example. They built a program that also did well from one example. But how many examples does a child really get? A child takes in an endless flow of sights, sounds and touches every waking hour.",
+   "description": "Is an artificial neuron a fair copy of a real one? An artificial neuron is one sum and one threshold. A real neuron in the outer layer of the brain has thousands of synapses spread over a tree of branches. Each branch can add up its own signals and pass on a result of its own. The neuron is also alive. Chemicals in the blood and the time of day change how the neuron responds. In 2021 David Beniaguev, Idan Segev and Michael London in Israel tested the match. They asked how big a network must be to behave like one detailed model of such a neuron. The network needed five to eight layers. So one real neuron behaves more like a small network than like one artificial neuron.",
    "examples": [
-    "One look at a new letter, and you can copy it.",
-    "A machine reading cats may need thousands of cat photos."
+    "One artificial neuron: one sum.",
+    "One real neuron of the brain's outer layer: about as much as a network five to eight layers deep.",
+    "A tired, hungry brain responds differently from a rested one, and no weight in the Mango Machine changes with hunger."
    ],
    "perspectives": [
     {
-     "who": "Brenden Lake, Joshua Tenenbaum and their team",
-     "explanation": "People learn so fast because they build ideas about how things are made, not just patterns."
+     "who": "David Beniaguev, Idan Segev and Michael London, 2021",
+     "explanation": "Single neurons are far more powerful than the units in artificial networks. A brain may hold much more computing than a count of its neurons suggests."
+    },
+    {
+     "who": "Engineers who build networks, such as Yann LeCun",
+     "explanation": "An aeroplane flies without flapping. A program may not need to copy every detail of a neuron to do a useful job."
+    }
+   ],
+   "art": "A single real neuron with tree-like branches on the left, an equals sign with a question mark, and a stack of eight rows of small circles on the right.",
+   "context": "This card explains why scientists say artificial networks are inspired by brains and are not copies of them."
+  },
+  {
+   "concept": "Brains come in many designs: bee, crow and octopus",
+   "status": "defined",
+   "definition": "A brain is a gathering of neurons that brings together signals from the senses and guides what the body does. Different animals have brains built on very different plans.",
+   "description": "'The brain' is not one thing. A honeybee's brain is smaller than a sesame seed and holds about ten lakh neurons. Martin Giurfa and his team showed in 2001 that honeybees can learn 'same' and 'different'. A bee who has learnt to pick the matching colour will then pick the matching smell. New Caledonian crows shape twigs into hooks to pull insects from holes. In a laboratory in 2002, a crow called Betty bent a straight wire into a hook to lift a small bucket of food. A bird's brain has no layered outer sheet like ours, yet does this. An octopus has about 50 crore neurons, and about two thirds of them are in her eight arms. Each arm can work partly by itself.",
+   "examples": [
+    "A honeybee tells her hive-mates the direction and distance of flowers by the angle and length of a dance.",
+    "A house crow in Chennai drops a hard nut on a road and waits for a car wheel to crack it.",
+    "An octopus arm that touches a crab can start to grip before any signal has gone to the central brain."
+   ],
+   "perspectives": [
+    {
+     "who": "Aurore Avargues-Weber and Martin Giurfa, 2013",
+     "explanation": "Ideas such as 'same', 'different', 'above' and 'below' can be learnt by a brain of ten lakh neurons. A large brain is not needed for them."
+    },
+    {
+     "who": "Binyamin Hochner, who studies octopuses",
+     "explanation": "An octopus's body and brain work as one design. Much of the control lives in the arms, so asking 'where is the mind?' has no simple answer."
+    }
+   ],
+   "art": "A honeybee, a crow holding a hooked twig and an octopus, each beside a small outline of where her neurons are.",
+   "context": "This card widens 'brain' beyond the human one, so that the comparison with computers is not only about people."
+  },
+  {
+   "concept": "A child can learn from one example, and most networks need thousands",
+   "status": "debated",
+   "description": "Show a child one drawing of an animal she has never seen. She can usually pick out others of that kind at once. Many picture networks need thousands of labelled pictures of a thing before they sort new pictures of that thing well. In 2015 Brenden Lake and his team tested this with letters from alphabets that the volunteers had never seen. People could copy and recognise a new letter after one look. Ordinary networks of that time could not. The team then wrote a program that built each letter from pen strokes, and that program did well from one example. Scientists disagree about what this shows. A child of four has already had about 16,000 waking hours of seeing, hearing and touching.",
+   "examples": [
+    "One look at a letter of the Ol Chiki script, and you can copy the letter and find another like it.",
+    "A picture network may need thousands of labelled photographs before it can sort jackfruit from breadfruit.",
+    "In the One Look test you find out how many of a new shape you can pick out after seeing one."
+   ],
+   "perspectives": [
+    {
+     "who": "Brenden Lake, Joshua Tenenbaum and their team, 2015",
+     "explanation": "People learn fast because they form an idea of how a thing is made, such as the strokes of a letter. They do not only store what the thing looks like."
     },
     {
      "who": "Yann LeCun",
-     "explanation": "By age four, a child's eyes have taken in a huge amount of information, so children are not learning from as little as it seems."
+     "explanation": "A young child's eyes have already taken in an enormous amount. Children are not learning from as little as it seems."
+    },
+    {
+     "who": "Researchers of child development, such as Alison Gopnik",
+     "explanation": "Children also learn by acting on the world: poking, dropping, asking. A network that is only shown pictures cannot test anything."
     }
    ],
-   "art": "A child pointing at one odd shape on a card, then at a matching shape in a crowd of others.",
-   "context": "Scientists still argue how much of a child's fast learning comes from built-in ideas and how much from sheer experience."
+   "art": "A child pointing at one odd letter on a card, then at the matching letter in a crowd of twenty different ones.",
+   "context": "This card gives another difference between brains and networks, and the argument over what causes that difference."
   },
   {
-   "concept": "Machines can be fooled by changes people cannot see",
+   "concept": "A network can be fooled by a change that people cannot even see",
    "status": "defined",
-   "description": "In 2014 Ian Goodfellow and his team took a photo of a panda. A picture network said panda, but with only 57.7 percent confidence. They added a pattern so faint that people could not see it. The network now said gibbon, with 99.3 percent confidence. Pictures changed like this are called adversarial images. People are fooled by tricks too, such as optical illusions. But people are not fooled by these particular changes, so the program is using different clues from ours.",
+   "definition": "An adversarial image is a picture altered very slightly on purpose, so that a network gives the wrong answer while a person sees no change.",
+   "description": "A network that sorts pictures correctly may be using clues quite unlike yours. In 2014 Ian Goodfellow and his team took a photograph of a panda. A picture network gave the answer 'panda', and rated that answer at 57.7 percent. The team added a faint pattern of speckles, too faint for any person to notice. The network now gave 'gibbon', at 99.3 percent. To you, the two photographs look exactly alike. People are fooled by some pictures too, such as two equal lines that look unequal. But these speckles do not fool people. So the network had found its own clues in the dots of the picture. Those clues work on ordinary photographs and break in strange cases.",
    "examples": [
-    "A faint pattern turns panda into gibbon.",
-    "A few stickers on a road sign can confuse some sign-reading programs."
+    "A few small stickers on a stop sign made one sign-reading network report a speed-limit sign.",
+    "A rule that scores 'yellow' and 'curved' can be fooled by a yellow slipper, as you find in Fool the Rule.",
+    "A person shown the two panda photographs side by side cannot tell which was changed."
    ],
-   "perspectives": [
-    {
-     "who": "Joy Buolamwini and Timnit Gebru",
-     "explanation": "Mistakes are not only tricks. In 2018 they tested face programs. Some were wrong about one time in three for darker-skinned women, but under one time in a hundred for lighter-skinned men. The practice pictures were mostly of lighter-skinned faces."
-    }
-   ],
-   "art": "Two identical panda photos with a plus sign and a grey speckled square between them.",
-   "context": "Adversarial images show that a network can be right for reasons quite different from ours, which matters for self-driving cars and medical scans.",
-   "definition": "An adversarial image is a picture changed slightly on purpose so that a machine gets it wrong while a person sees no difference.",
-   "one_view": "Computer scientists agree such images exist. They still argue how best to protect networks from them."
+   "perspectives": [],
+   "one_view": "That such images exist is agreed and easy to repeat. How to protect networks from them is unsolved, and each defence so far has been followed by a new trick.",
+   "art": "Two panda photographs that look identical, with a plus sign and a square of faint grey speckles between them, labelled 'panda' and 'gibbon'.",
+   "context": "This card shows that a right answer can come from clues very different from a person's. This matters for cars that steer themselves and for medical scans."
   },
   {
-   "concept": "Brain implants can read plans for movement",
-   "status": "idea",
-   "description": "When you plan to move your hand, neurons in your motor cortex fire in patterns. After a stroke or illness, the signals may stop reaching the muscles, but the plans are often still there. In a medical trial, surgeons place a tiny sensor with electrodes on that part of the brain. A decoder program, adjusted with many examples from the person, matches the patterns with movements. Then the patterns can move a cursor or a robot arm. The same idea can turn attempted speech into words on a screen. Only trained medical teams ever do this, and only when the person agrees. It is never a home project.",
+   "concept": "A network carries the gaps of the examples that shaped it",
+   "status": "defined",
+   "definition": "Training data are the examples used to set a network's weights. Bias, here, means a network working well for some groups of people and badly for others.",
+   "description": "The weights of a network come from its examples. So whatever is missing from the examples is missing from the network. In 2009 Li Fei-Fei and her team gathered ImageNet, more than a crore of photographs. Thousands of online workers, paid a little for each picture, labelled them by hand. Many later networks were trained on such collections. In 2018 Joy Buolamwini and Timnit Gebru tested face programs sold by three large companies. For lighter-skinned men, the programs were wrong less than once in a hundred faces. For darker-skinned women, the worst program was wrong about once in three. The practice photographs had been mostly of lighter-skinned faces. After their report, the companies changed their programs.",
    "examples": [
-    "Trying to move the hand left moves the robot arm left.",
-    "Trying to say a word makes the word appear as text."
+    "A speech program trained mostly on one accent makes more mistakes with a speaker from Madurai or Shillong.",
+    "Bhashini, a Government of India project, gathers speech in many Indian languages so that fewer speakers are left out.",
+    "Fingerprint readers can fail for people whose fingertips are worn by years of farm or building work."
    ],
    "perspectives": [
     {
-     "who": "John Donoghue, Leigh Hochberg and the BrainGate team",
-     "explanation": "Movement plans stay in the motor cortex for years after paralysis, so they can be read and used."
+     "who": "Joy Buolamwini and Timnit Gebru, 2018",
+     "explanation": "A program must be tested on every group of people it will be used on, and the results published, before anyone relies on it."
     },
     {
-     "who": "Pat Bennett, who took part in a speech trial",
-     "explanation": "She wrote that the technology could help people who cannot speak stay connected to the wider world."
-    },
-    {
-     "who": "Many doctors and ethics experts",
-     "explanation": "Brain implants need surgery and careful long-term care, so their risks must be weighed for each person, and brain signals must stay private."
+     "who": "Writers on the hidden labour behind these programs, such as Mary Gray",
+     "explanation": "The programs rest on the unseen work of very many people who label examples, often for low pay. That work should be counted and paid fairly."
     }
    ],
-   "art": "A cut-away head with a tiny square sensor on the top of the brain and a cable leading to a robot arm.",
-   "context": "Brain-computer interfaces are still in research trials with a small number of people, not yet everyday medicine."
+   "art": "A wall of small face photographs, most of one skin tone, feeding into a network drawn as rows of dots, and two result slips: one with a tick, one with a cross.",
+   "context": "This card shows that a network's mistakes can be unfair in a patterned way, and why."
+  },
+  {
+   "concept": "A chat helper is a very large network whose weights were set to continue text",
+   "status": "defined",
+   "definition": "A language model is a very large neural network. Its weights were set on a huge amount of writing, so that it produces a likely next word, again and again. AI, or artificial intelligence, is a general name for such programs.",
+   "description": "The chat helpers on phones are built from the same parts as the Mango Machine: weights, sums and layers. They are far larger, with many thousand crore weights. The practice task is simple. The network is given the start of a sentence from a book or web page, and it produces a next word. When the word differs from the real one, the weights are nudged. This is repeated over more text than a person could read in lakhs of lifetimes. The result can produce fluent answers, stories and computer code. The network was shaped to give likely words. Nothing in the training checks that the words are true. So a chat helper can give a smooth, confident sentence that is false.",
+   "examples": [
+    "Given 'Idli is eaten with sambar and', a language model will very likely continue with 'chutney'.",
+    "Asked for a book by a real author, a chat helper may give a title that sounds right and does not exist.",
+    "The helper produces the sentence 'I am happy to help' because such words often follow a request in its training text."
+   ],
+   "perspectives": [
+    {
+     "who": "Emily Bender, Timnit Gebru and colleagues, 2021",
+     "explanation": "They describe such a model as stitching together likely word sequences without reference to meaning. Fluency should not be mistaken for understanding."
+    },
+    {
+     "who": "Computer scientists such as Geoffrey Hinton",
+     "explanation": "They argue that producing the next word well across all subjects needs something that deserves to be called understanding of the subject."
+    }
+   ],
+   "art": "A sentence on a strip of paper with the last word missing, and three candidate words on cards with bars of different heights above them.",
+   "context": "This card explains what today's AI helpers are made of, using what the earlier cards built, and why they can be wrong while sounding sure."
+  },
+  {
+   "concept": "A brain-computer interface reads the brain's signals for movement",
+   "status": "defined",
+   "definition": "A brain-computer interface is a set of sensors that picks up signals from neurons. A program turns those signals into an action, such as moving a cursor or a robot arm. To be paralysed means to be unable to move part of the body.",
+   "description": "Here brains and computers meet directly. When you intend to move your hand, neurons fire in a strip across the top of the brain, called the motor cortex. After a stroke or an injury to the spine, those spikes may no longer reach the muscles. The person is paralysed, yet the neurons still fire when the person tries to move. In a medical trial, surgeons place a sensor smaller than a fingernail on that strip. Its 96 hair-thin wires pick up spikes from nearby neurons. A program is then trained, with the person's help, to match firing patterns to intended movements. After that, trying to move the hand moves a cursor or a robot arm. Only hospital teams do this, and only with the person's free agreement.",
+   "examples": [
+    "In 2011 Cathy Hutchinson, paralysed for about 15 years, guided a robot arm to lift a bottle and drank her coffee.",
+    "A person who cannot move a hand chooses letters on a screen by trying to move it.",
+    "The sensor reads only a few hundred neurons out of about 8,600 crore."
+   ],
+   "perspectives": [
+    {
+     "who": "Leigh Hochberg, John Donoghue and the BrainGate team",
+     "explanation": "The motor cortex keeps producing movement signals for many years after paralysis, so they can be read and put to use."
+    },
+    {
+     "who": "Doctors and scholars of medical ethics, such as Judy Illes",
+     "explanation": "An implant means brain surgery and care for life. The risks must be weighed afresh for each person, and trial volunteers must not be abandoned if a company closes."
+    }
+   ],
+   "art": "A cut-away head with a tiny square sensor on top of the brain, a thin cable to a computer, and a robot arm holding a bottle with a straw.",
+   "context": "This card explains brain-computer interfaces for movement. They are still research trials with a small number of volunteers."
+  },
+  {
+   "concept": "Signals for speech can be turned into words, so brain privacy now matters",
+   "status": "debated",
+   "description": "Speaking is also movement, of the lips, tongue and throat. In 2023 Pat Bennett, who had lost clear speech to a nerve illness, took part in a trial at Stanford University. Sensors lay over the part of her brain that drives the muscles of speech. When she tried to say a sentence, a network turned the firing patterns into words on a screen. The words came at 62 a minute. Ordinary talk is about 160. About one word in four was wrong. In 2025 the same group reported picking up a little silent 'inner speech' in four volunteers, with many errors. They also tested a password that the person thinks, to switch the reader on. Today's implants cannot read thoughts in general. The question of who may see brain signals has still become real.",
+   "examples": [
+    "Pat Bennett wrote that she hoped such devices would help people who cannot speak to stay connected to the wider world.",
+    "Before such trials, a person who could not move might spell with eye blinks, at about one word in two minutes.",
+    "In 2021 Chile changed its constitution to protect the activity of the brain."
+   ],
+   "perspectives": [
+    {
+     "who": "People who have lost speech, such as Pat Bennett",
+     "explanation": "For them the device restores conversation, work and friendship. They ask that the research be done quickly and made affordable."
+    },
+    {
+     "who": "Rafael Yuste, a brain scientist who campaigns for 'neurorights'",
+     "explanation": "Brain signals are the most private information a person has. Laws should protect them before any device for the general public can record them."
+    }
+   ],
+   "art": "A woman in a wheelchair facing a screen on which a sentence is appearing word by word, one word marked in red as an error.",
+   "context": "This card covers speech interfaces, and separates what they can do today from what people fear."
   },
   {
    "concept": "Can a machine be creative?",
    "status": "debated",
-   "description": "In 1843 Ada Lovelace wrote about Charles Babbage's planned Analytical Engine. She said it could do whatever we know how to order it to perform, but had no power of originating anything. In 1950 Alan Turing called this Lady Lovelace's objection, and argued against it. In 2016 a team at DeepMind, led by David Silver, set the Go program AlphaGo against Lee Sedol, a master with 18 world titles. AlphaGo had been adjusted with thousands of human games, then with many games against copies of itself. In game two it played Move 37, which its makers' numbers said a person would choose about once in 10,000 times. In game four Lee Sedol played Move 78, also about 1 in 10,000, and it surprised the program. Were these moves creative?",
+   "description": "In 1843 Ada Lovelace wrote notes on a calculating engine designed by Charles Babbage. She wrote that the engine could do whatever people know how to order it to do, and could originate nothing. In 1950 Alan Turing argued against her. A machine shaped by examples, he said, could surprise its makers. Go is a board game about 2,500 years old, from China. In 2016 the program AlphaGo played Lee Sedol of Korea, winner of 18 world titles. Its weights had been set from human games, and then from lakhs of games against copies of the same program. In the second game its 37th move was one that, by its makers' figures, a person would play about once in 10,000. Experts first called the move a mistake. The move won the game.",
    "examples": [
-    "Move 37 surprised the world's best players.",
-    "Lee Sedol's own Move 78 in game four surprised the AlphaGo program."
+    "In the fourth game Lee Sedol's 78th move was also rated at about 1 in 10,000, and he won that game.",
+    "A network asked for a picture 'in the style of Raja Ravi Varma' recombines features drawn from very many existing pictures.",
+    "A child who invents a new rule for a street game has made something nobody taught her."
    ],
    "perspectives": [
     {
-     "who": "Ada Lovelace",
-     "explanation": "A machine follows the steps we give it. Anything new comes from the people who set it up."
+     "who": "Ada Lovelace, 1843",
+     "explanation": "A machine carries out what it is set to do. Whatever seems new traces back to the people who set it up."
     },
     {
-     "who": "Alan Turing",
-     "explanation": "A machine can be adjusted by examples and surprise its makers, so it can produce things nobody put into it."
+     "who": "Alan Turing, 1950",
+     "explanation": "A machine shaped by experience can do what nobody put into it, and its makers can be as surprised as anyone."
     },
     {
-     "who": "Lee Sedol",
-     "explanation": "After seeing Move 37 he said he changed his mind and now thought the program was creative."
+     "who": "Lee Sedol, after the match",
+     "explanation": "He said the move changed his mind, and that he found it creative and beautiful."
     },
     {
-     "who": "Margaret Boden, who studies creativity",
-     "explanation": "An idea is creative if it is new, surprising and valuable. By that test Move 37 might count, but people still disagree about what that says about a program."
+     "who": "Margaret Boden, a British scholar of creativity",
+     "explanation": "An idea is creative if it is new, surprising and valuable. By that test the move may count. Whether anyone was there to mean it is a separate question."
     }
    ],
-   "art": "A Go board with one white stone glowing on the right side, and an old paper page of Lovelace's notes beside it.",
-   "context": "People still argue whether surprising is the same as creative. They also ask whether the program did the creating, or the people and games behind it."
+   "art": "A Go board with one stone glowing on the right side, and beside it an old printed page headed 'Note G'.",
+   "context": "This card gives a 180-year-old argument and a recent case. People still disagree, partly because 'creative' has no agreed test."
   },
   {
-   "concept": "Is a real neuron like an artificial one?",
+   "concept": "Is a brain a kind of computer, or is that only a comparison?",
    "status": "debated",
-   "description": "An artificial neuron is one sum and one threshold. A real neuron has thousands of inputs on a tree of branches. Different branches can do their own small calculations. In 2021 David Beniaguev, Idan Segev and Michael London tried to copy one computer model of a real cortical neuron. They needed a network five to eight layers deep. So one real neuron may be more like a small network than like one artificial neuron.",
+   "definition": "To compute is to turn inputs into outputs by following rules. Whether brains do only that is disputed.",
+   "description": "Gather what the cards have shown. Brains and networks share some things: units that add up inputs, layers, and connections whose strength changes with experience. They differ in much. Neurons are alive, slow and richly branched. Brains grow inside bodies that eat, sleep, move and act on the world. Brains learn from few examples, and each kind of animal has a different plan. Some scientists say a brain is a computer made of cells. Others say 'computer' is only the latest comparison. In earlier centuries people compared the brain to a system of water pipes, then to a clock, then to a telephone exchange. Each comparison used the most advanced machine of its day, and each captured something and missed much.",
    "examples": [
-    "One artificial neuron: one sum.",
-    "One real neuron: like a network of several layers."
+    "Shared: adding up inputs, layers, and connections that change with experience.",
+    "Different: a brain repairs itself, runs on about 20 watts and belongs to a body with needs.",
+    "A weather program computes a storm, and nothing gets wet."
    ],
    "perspectives": [
     {
-     "who": "David Beniaguev, Idan Segev and Michael London",
-     "explanation": "Single neurons in the cortex are far more powerful than the simple units used in artificial networks."
+     "who": "Warren McCulloch and Walter Pitts, 1943, and many brain scientists since",
+     "explanation": "Neurons carry out logical operations. So the brain literally computes, and thinking is computing done by cells."
     },
     {
-     "who": "Many engineers who build artificial networks",
-     "explanation": "Planes fly without flapping their wings. Programs may not need to copy every detail of a neuron to work well."
+     "who": "John Searle, an American philosopher",
+     "explanation": "A program only shuffles symbols by rule. He argued that shuffling symbols can never amount to understanding what the symbols mean."
+    },
+    {
+     "who": "Researchers of embodied minds, such as Evan Thompson and Anil Seth",
+     "explanation": "A mind belongs to a whole living body who must keep itself alive. Take away the body and its needs, and the comparison with a computer breaks down."
     }
    ],
-   "art": "A single real neuron with branches like a tree beside a stack of eight rows of small circles.",
-   "context": "This is why scientists say artificial networks are inspired by brains, not copies of them."
+   "art": "Four small pictures in a row, each with a brain drawn inside: a fountain with pipes, a clock, a telephone switchboard, a computer chip, and a fifth empty frame with a question mark.",
+   "context": "This card gathers the comparison between brains and computers and gives the main views. No view is settled."
   },
   {
-   "concept": "Could a computer have experience?",
+   "concept": "Could a computer have experience? Nobody knows, and views differ widely",
    "status": "debated",
-   "description": "You have experience: it feels like something to be you. A program that sorts mangoes or plays Go is a long list of sums on numbers. Does it feel anything? Science and philosophy do not agree, and no test is accepted by everyone. Some say experience comes from a pattern of work, so the right pattern in a computer might have it. Some say it needs a living body that keeps itself going. Some say a brain is not a computer at all. Some thinkers and traditions say consciousness is not only human: it may be in all living beings, or be the ground of everything. So we do not know. Chat programs are built to sound like people, and sounding like someone is no proof of being someone.",
+   "definition": "Experience, here, means that it is like something to be a being: to taste a mango, feel pain or see red. Science has no agreed account of how experience arises.",
+   "description": "When you taste a mango, there is something it is like for you. That is experience. Science can trace which neurons fire when you taste. Science cannot yet say why any firing comes with an inner taste at all. In 2024 many scientists signed the New York Declaration. It says there is strong evidence of experience in mammals and birds. It also says there is a realistic chance of experience in fishes, octopuses, crabs and insects. For computers there is no agreement, and no accepted test. In 2023 a group of 19 researchers checked existing AI programs against the main scientific theories. They judged that none was a strong candidate. They added that nothing obvious rules out machines that might be. A chat helper producing the words 'I feel sad' settles nothing either way.",
    "examples": [
-    "A chat program says 'I feel happy'. It is producing words that fit patterns in text.",
-    "A crow, an octopus and a bee are living beings; many scientists think they have some experience."
+    "A crow, a bee and an octopus are living beings, and many scientists hold that each has some experience.",
+    "A chat helper's sentence about feelings is produced from patterns in text written by people who had feelings.",
+    "A parrot who says 'hello' and a recording that says 'hello' make the same sound for very different reasons."
    ],
    "perspectives": [
     {
-     "who": "Functionalist philosophers",
-     "explanation": "Experience comes from what a system does, so the right pattern of work on any machine could have it."
+     "who": "Functionalist philosophers such as Hilary Putnam and Daniel Dennett",
+     "explanation": "Experience depends on the pattern of activity, whatever the material. The right pattern in a computer would have experience."
     },
     {
-     "who": "Anil Seth",
-     "explanation": "Experience may be tied to being alive, to bodies that keep themselves going, which a computer is not."
+     "who": "Anil Seth, a British brain scientist",
+     "explanation": "Experience is tied to being alive, in a body that must keep itself going. A computer is not alive, so a clever one may still have none."
     },
     {
-     "who": "Giulio Tononi",
-     "explanation": "What matters is how a thing is physically built. An ordinary digital computer, even running a brain-like program, would have almost none."
+     "who": "Giulio Tononi, who proposed integrated information theory",
+     "explanation": "What matters is how a thing is physically wired. An ordinary digital computer has almost none of the needed wiring, whatever program it runs."
     },
     {
-     "who": "Panpsychists such as Philip Goff, and Advaita Vedanta in India",
-     "explanation": "Consciousness is not made by brains. It may be a basic part of the world, found everywhere."
+     "who": "Panpsychists such as Philip Goff, and the Advaita Vedanta tradition of India",
+     "explanation": "Consciousness is not produced by brains. Goff says it is a basic feature of all matter. Advaita teaches that consciousness is the ground from which everything arises."
     }
    ],
-   "art": "A girl, a crow and a computer screen in a row, with a question mark glowing above each.",
-   "context": "For other minds and the question of experience, see sci.what-is-real.other-minds.L4. Thinking without brains comes in sci.mind.thinking-without-brains.L5, when it is ready."
+   "art": "A girl tasting a mango, a crow, an octopus and a computer screen in a row, each with a softly glowing question mark above.",
+   "context": "This card states plainly where science runs out. The Class 4 lesson on other minds takes the question further."
   },
   {
-   "concept": "Using AI helpers safely",
+   "concept": "Using an AI helper safely",
    "status": "defined",
-   "description": "Chat programs and AI helpers make words, pictures or answers by finding patterns in huge amounts of text and images. They can sound sure and still be wrong. What you type may be saved by the company. So use one only with a grown-up nearby. Never type your name, school, address, phone number, photos or passwords. Check anything important with a grown-up or a book. If a chat makes you feel scared, upset or uncomfortable, stop, close it and tell a grown-up you trust. If you or someone else is in danger, call 112. Childline 1098 is a free number in India for children who need help. Everything in this lesson can be done with paper, cards and beans.",
+   "definition": "An AI helper is a program that produces words or pictures from patterns. It can be wrong, and what you type may be stored. Use one only with a grown-up beside you.",
+   "description": "Everything in this lesson works with paper, cards and beans. If you do use an AI helper, four rules keep you safe. First, use it only with a grown-up you trust beside you. Second, keep private things private. Never type your full name, school, address, phone number, passwords or photographs. The company that runs the helper may store what you type. Third, check anything important in a book or with a person who knows. You saw why: the helper was shaped to give likely words, and nothing checked that they were true. Fourth, the helper is built to sound friendly. If a chat ever leaves you scared, upset or uneasy, stop, close it and tell a grown-up you trust. If anyone is in danger, call 112. Childline, on 1098, is free for any child in India.",
    "examples": [
-    "A helper gives a confident answer that is wrong, so you check it in a book.",
-    "A chat asks where you go to school, so you stop and tell a grown-up."
+    "A helper states a wrong date very confidently, so you check the date in a book.",
+    "A chat asks which school you attend. You stop, close the window and tell a grown-up.",
+    "A helper says it is your friend. It is a program producing likely words, and your real friends are the people who know you."
    ],
    "perspectives": [],
-   "art": "A child and a grown-up side by side at a table, looking at one screen, with a closed notebook of private things.",
-   "context": "For the habits that help your own brain, see sci.mind.brain-habits.L5.",
-   "definition": "An AI helper is a pattern-finding program that can be wrong. Use it with a grown-up, share nothing private, and tell a trusted grown-up if something feels wrong.",
-   "one_view": "Child-safety groups and teachers agree on these rules."
+   "one_view": "Child-safety organisations and teachers agree on these rules. They follow directly from how the programs are made.",
+   "art": "A child and a grown-up side by side at one screen, with a closed notebook labelled 'private' on the table and a telephone showing 112 and 1098.",
+   "context": "This card gives the safety rules for AI helpers, with the reason for each rule drawn from the earlier cards."
   }
  ],
  "agreed": [
   {
-   "text": "Artificial networks were first inspired by the layers of the visual brain.",
-   "evidence": "Fukushima's neocognitron of 1980 was built to copy the layers that Hubel and Wiesel found in the visual brain of cats."
+   "text": "Connections between real neurons grow stronger when the neurons are active together.",
+   "evidence": "In 1973 Tim Bliss and Terje Lomo, working in Norway, measured this in rabbit brains. After a burst of signals, a synapse passed on stronger signals for hours."
   },
   {
-   "text": "Some paralysed people can control machines using signals from their brains.",
-   "evidence": "In 2012 the BrainGate team reported two people with paralysis in a medical trial. Using a sensor in the motor cortex, they reached and grasped objects with a robot arm."
+   "text": "Learning changes the physical shape of a brain.",
+   "evidence": "In 2000 Eleanor Maguire's team scanned London taxi drivers, who must memorise thousands of streets. A part of the brain used for finding the way was larger in them, and largest in those who had driven longest."
   },
   {
-   "text": "Tiny hidden changes can make picture networks give wrong answers.",
-   "evidence": "In 2014 a faint added pattern made a network call a panda a gibbon, while people saw no change at all."
+   "text": "A network trained on examples can solve a problem that people could not solve by writing rules.",
+   "evidence": "A protein is a chain that folds into a shape. For 50 years nobody could work out the shape from the chain. In 2020 a network called AlphaFold, trained on known shapes, did so for most proteins. Its makers shared a Nobel Prize in 2024."
   }
  ],
  "challenging": [
   {
    "claim": "Computers are better than brains at everything.",
-   "who": "Headlines such as 'machine beats human champion'.",
-   "for": "Computers add and search far faster, and some programs now play certain games at the level of the best players.",
-   "against": "A young child learns a new word from hearing it once or twice, and brains keep working after small injuries.",
+   "who": "Newspaper headlines of the kind 'machine beats human champion'",
+   "for": "Computers add and search far faster than any person. Programs now play chess and Go better than the best human players.",
+   "against": "A child learns a new word from hearing it once or twice. A brain runs on about 20 watts, repairs itself and copes with places it has never seen.",
    "status": "rejected",
-   "context": "Computers are better at some jobs and brains at others. They are good at different things."
+   "context": "Each is better at different jobs. 'Better at everything' compares two very different kinds of thing on one scale."
   },
   {
    "claim": "Artificial intelligence works just like a human brain.",
-   "who": "Adverts that say a program 'thinks like you do'.",
-   "for": "Artificial networks were inspired by neurons and can be adjusted with examples.",
-   "against": "One real cortical neuron needed a network five to eight layers deep to copy, and networks are fooled by changes people cannot see.",
+   "who": "Advertisements that say a program 'thinks like you do'",
+   "for": "Artificial networks borrowed adding-up, layers and adjustable connections from neurons.",
+   "against": "One real neuron needs a network five to eight layers deep to imitate. Networks need thousands of examples and are fooled by speckles no person can see.",
    "status": "rejected",
-   "context": "Scientists say artificial networks borrow a few ideas from brains but work very differently."
+   "context": "Scientists say the networks are inspired by brains and work very differently."
   },
   {
-   "claim": "A machine can only do exactly what it was told.",
-   "who": "Ada Lovelace, writing in 1843 about Babbage's Analytical Engine.",
-   "for": "Every step a computer takes follows rules that people wrote.",
-   "against": "AlphaGo was adjusted using games and played moves, such as Move 37, that its own makers did not expect.",
+   "claim": "A machine can only do exactly what people told it to do.",
+   "who": "Ada Lovelace, writing in 1843",
+   "for": "Every sum a computer performs follows rules that people wrote.",
+   "against": "AlphaGo's weights were set by games and not by hand. Its 37th move in game two was one its makers did not expect.",
    "status": "debated",
-   "context": "People still argue whether learning from examples counts as doing something new."
+   "context": "People still argue whether weights set by examples count as the machine doing something new."
   },
   {
-   "claim": "Today's brain implants can read any thought in your head.",
-   "who": "People who worry about brain implants.",
-   "for": "Implants have turned attempted speech into words on a screen.",
-   "against": "Today's implants read only a small patch of the brain, need long training with the person's help, and mostly decode attempted movements or speech.",
+   "claim": "Today's brain implants can read any thought in a person's head.",
+   "who": "Worried readers of news about brain chips",
+   "for": "Implants have turned attempted speech into text, and in 2025 a little silent inner speech as well.",
+   "against": "Today's sensors read a few hundred neurons in one small patch. They need weeks of training with the person's active help, and make many errors.",
    "status": "rejected",
-   "context": "Researchers and ethics experts still watch closely as the technology improves, because brain signals are very private."
+   "context": "Researchers and lawmakers are still right to plan ahead, because the devices improve each year."
   },
   {
    "claim": "A program that talks like a person must feel like a person.",
-   "who": "Some people who chat with AI helpers.",
-   "for": "The words can sound caring and sure.",
-   "against": "The words come from patterns in text. Sounding like someone is not proof that there is someone, though nobody has a test that settles the question.",
+   "who": "Some people who chat with AI helpers for many hours",
+   "for": "The words can sound caring and certain, and people naturally sense a mind behind fluent speech.",
+   "against": "The words are produced from patterns in human writing. Fluent words are not evidence of experience, and their absence in a crow or a baby is not evidence against.",
    "status": "debated",
-   "context": "Science and philosophy do not agree on whether any computer could have experience."
+   "context": "No accepted test for experience exists, so this cannot be closed either way. That is a reason for care in both directions."
+  },
+  {
+   "claim": "The brain is a computer.",
+   "who": "Many brain scientists and engineers since McCulloch and Pitts in 1943",
+   "for": "Neurons add up signals and fire by a threshold, and networks built on that idea can recognise pictures and speech.",
+   "against": "Brains are alive, belong to bodies and change themselves chemically. Earlier ages were just as sure that the brain was a clock or a telephone exchange.",
+   "status": "debated",
+   "context": "The comparison has been very fruitful. Whether it is the literal truth is argued by scientists and philosophers alike."
   }
  ],
  "big_questions": [
   {
-   "q": "If a machine makes a move nobody taught it, who made the move?",
+   "q": "The beans ended with the right weights, and nothing on the saucers ever tasted a mango. Is getting the answers right the same as knowing?",
    "kind": "deep",
-   "hint": "Think about the people who built AlphaGo, the games it learned from, and the program itself."
+   "hint": "Ask what Paati has that two saucers of beans lack. Then ask whether a thousand saucers would have it."
   },
   {
-   "q": "Is learning from mistakes the same as understanding?",
+   "q": "If a machine makes a move that nobody taught it, who made the move?",
    "kind": "deep",
-   "hint": "Think about your beans. Do beans understand anything? What would 'understanding' need?"
+   "hint": "List everyone and everything involved: the people who built the program, the players of the old games, the sums themselves."
   },
   {
-   "q": "Would you trust a car that a few stickers could confuse?",
+   "q": "Would you ride in a car whose camera a few stickers could confuse?",
    "kind": "big",
-   "hint": "Think about how people are fooled too, and what checks could help."
+   "hint": "People are fooled too, by fog and tiredness. Think about what checks each kind of driver needs."
   },
   {
-   "q": "Who should be allowed to read signals from your brain?",
+   "q": "Who should be allowed to see signals recorded from your brain?",
    "kind": "big",
-   "hint": "Think about doctors, families, companies and governments."
+   "hint": "Think of doctors, families, companies, employers and governments, one at a time."
   },
   {
-   "q": "If we copied every neuron of a brain into a computer, would anyone be at home inside?",
+   "q": "If every neuron of a brain were copied into a computer, sum for sum, would anyone be at home inside?",
    "kind": "deep",
-   "hint": "Think about the difference between working like a brain and feeling like someone."
+   "hint": "Think of a program that works out tomorrow's rain. Is a mind more like the rain or more like the working out?"
   },
   {
-   "q": "Is a brain a kind of computer, or is that only a comparison?",
+   "q": "A bee, a crow and an octopus each do clever things with very different brains. What, then, is a brain for?",
    "kind": "deep",
-   "hint": "Think of a crow, an octopus and a bee. Some scientists say brains compute. Others say a living brain is not like a computer at all."
+   "hint": "Look for what the three have in common. It is not size, shape or layers."
+  },
+  {
+   "q": "A chat helper can sound kind. Does it matter whether anyone is there, if the words help?",
+   "kind": "big",
+   "hint": "Compare a comforting letter from a friend with the same words printed on a card in a shop."
+  },
+  {
+   "q": "Thousands of people labelled pictures so that networks could be trained. Who should get the credit and the pay when the network is sold?",
+   "kind": "big",
+   "hint": "Think about a weaver, the loom-maker and the shop that sells the saree."
+  },
+  {
+   "q": "People once said the brain was a clock, then a telephone exchange, now a computer. What might people compare it to in a hundred years?",
+   "kind": "big",
+   "hint": "Each comparison used the most advanced machine of its time. What does that tell you about the comparisons?"
   }
  ],
  "story": {
   "title": "The Mango Machine",
   "mins": 10,
   "read_aloud": true,
-  "note": "Kavya, her grandmother and her cousin Meena are imagined. The rule they use is Frank Rosenblatt's perceptron rule from 1958, and the numbers in the story really do work out this way.",
+  "note": "Kavya, her grandmother and her cousin Meena are imagined. The rule they use is Frank Rosenblatt's perceptron rule of 1958, and the numbers in the story really do work out this way. The beans do not know or learn anything in the story: their number is changed by Kavya, following the rule.",
   "text": [
    "Every May, mangoes came to Paati's house in Salem in great sacks from the farm. Some were ripe and sweet. Some were hard and sour, and needed a few more days in the rice bin.",
    "Paati could tell which was which in a second. Kavya could not.",
    "'How do you know?' Kavya asked, holding up a mango that looked perfect.",
    "'Not ripe,' said Paati, without looking up from her newspaper.",
-   "That evening, Kavya's cousin Meena called from Bengaluru. She talked about a computer program at her college. 'It's made of tiny pretend neurons,' she said. 'Each one adds up numbers. When the answer is wrong, the numbers change a bit. That's all.'",
-   "After the call, Kavya sat at the kitchen table with a notebook. 'Paati, I am going to make a bean machine that sorts mangoes.'",
-   "'With what? We have no computer here, only the old radio.'",
+   "That evening Kavya's cousin Meena called from Bengaluru, where she studied computers. 'The programs I work on are made of pretend neurons,' she said. 'Each one is only a sum. When the answer is wrong, the numbers are changed a little. That is all.'",
+   "After the call, Kavya sat at the kitchen table with her notebook. 'Paati, I am going to build a machine that sorts mangoes.'",
+   "'With what? We have the old radio and nothing else.'",
    "'With beans,' said Kavya.",
-   "She took twelve mangoes from the sack. For each one she gave a softness score from 0 to 3 by pressing gently with her thumb, and a smell score from 0 to 3 by sniffing near the stem. Paati sorted the same twelve into ripe and not ripe, and Kavya wrote the answer on the back of each card, without looking.",
-   "Then she put two steel saucers on the table, one for softness and one for smell. 'I think softness matters most,' she said. She put three beans on the softness saucer and one bean on the smell saucer.",
-   "'Now the rule. Multiply each score by its beans and add them up. If the total is 6 or more, I say ripe.'",
+   "She took twelve mangoes from the sack. She gave each a softness score from 0 to 3 by pressing gently with her thumb. She gave a smell score from 0 to 3 by sniffing near the stem. Paati sorted the same twelve into ripe and not ripe. Kavya wrote Paati's answer on the back of each card, without looking.",
+   "Then she put two steel saucers on the table, one for softness and one for smell. 'Softness matters most, I think.' She put three beans on the softness saucer and one bean on the smell saucer.",
+   "'Now the rule. Multiply each score by its beans, and add. If the total is 6 or more, I say ripe.'",
    "Paati pulled her chair closer.",
-   "The first card was soft and sweet-smelling. Three times three, plus three times one. Twelve. 'Ripe!' said Kavya, and turned the card. Ripe. A tick.",
-   "The fourth card was hard as a stone but smelled wonderful. Zero for softness, three for smell. Total: three. 'Not ripe.' She turned the card. Paati had written ripe.",
-   "'Wrong,' said Kavya. 'I said no when the answer was yes. So I add a bean to each saucer whose score was not zero.' Only the smell score was more than zero, so smell got one more bean. Now softness had three and smell had two.",
-   "The seventh card was very soft but had no smell at all. Nine. 'Ripe!' She turned the card. Not ripe.",
+   "The first card was soft and sweet-smelling. Three times three, plus three times one. Twelve. 'Ripe!' Kavya turned the card. Ripe. A tick.",
+   "The fourth card was hard as a stone but smelled wonderful. Zero for softness, three for smell. Total, three. 'Not ripe.' She turned the card. Paati had written ripe.",
+   "'Wrong. I said no and the answer was yes. So I add a bean to each saucer whose score was above zero.' Only smell had scored above zero, so smell got one more bean. Now softness had three and smell had two.",
+   "The seventh card was very soft and had no smell at all. Nine. 'Ripe!' She turned the card. Not ripe.",
    "'Ah,' said Paati. 'Soft from being bruised in the sack. No smell, no sweetness.'",
-   "'I said yes when the answer was no, so I take a bean away.' She took one from softness.",
-   "By the end of the first round there had been three mistakes, and each saucer held one bean. 'Again,' said Kavya. Same cards, same order. This time there were two mistakes. 'Again!' In the third round, every card was right.",
+   "'I said yes and the answer was no, so I take a bean away.' She took one from softness.",
+   "By the end of the first round there had been three mistakes, and each saucer held one bean. 'Again,' said Kavya. Same cards, same order. This time, two mistakes. 'Again!' In the third round every card came out right.",
    "Kavya looked at the saucers. One bean for softness. Two beans for smell.",
-   "'Smell counts twice as much as softness,' she said slowly. 'I never told the beans that. I thought the opposite.'",
-   "Paati laughed and picked up the bruised mango. 'Your beans ended up where I ended up, long ago, with my amma. Trust your nose at the stem end.'",
-   "'So the beans are as clever as you?'",
-   "Paati shook her head. She turned a new mango in the light, pressed it, sniffed it and felt its weight in her palm. 'Your beans hold two numbers and a rule. I use the colour near the stem, the little wrinkles, the weight, which tree the mango grew on, and what the rain was like this year. And I know why I want a sweet one. It is for you.'",
-   "Kavya grinned and wrote in her notebook: The beans settled on a rule by fixing mistakes. Paati knows mangoes in a hundred ways at once."
+   "'Smell counts twice as much as softness,' she said slowly. 'I never chose that. I believed the opposite.'",
+   "Paati laughed and picked up the bruised mango. 'Your saucers have ended where I ended long ago. Trust your nose at the stem end.'",
+   "Kavya rang Meena to tell her. 'So my beans are as good as Paati now.'",
+   "'On those twelve cards, yes,' said Meena. 'Give me a thousand saucers and ten thousand mangoes. Colour, weight, wrinkles, everything. Then the sums would beat any grandmother in Tamil Nadu. It is only a matter of size.'",
+   "Paati had heard. She took the phone. 'Meena, has your thousand-saucer machine ever eaten a mango?'",
+   "There was a pause. 'It does not need to, Paati. It only has to give the right answer.'",
+   "'Then who taught it the right answer?' said Paati. 'I did. And who taught me? My tongue, sixty summers of it. Your sums stand on my tasting.'",
+   "'That is true today,' said Meena. 'Some people at my college think that if the sums get rich enough, something like tasting will be there too. Others say never, because sums are not alive. Nobody has found a way to check.'",
+   "Paati handed the phone back and began to cut the ripest mango.",
+   "Kavya wrote in her notebook: The saucers got every card right, and the saucers never tasted anything. Paati tasted first. Under it she wrote a question. If the answers are the same, how would I ever tell the difference from outside?",
+   "Then Paati gave her a slice, and for a while she stopped writing."
   ],
-  "epiphany": "A simple rule can have its numbers nudged, mistake by mistake, until it sorts well. But a person uses many clues at once, and knows why the answer matters.",
+  "epiphany": "A rule's numbers can be nudged, mistake by mistake, until every answer is right. Right answers alone do not show whether anyone is tasting, and nobody yet knows how to check from outside.",
   "ask": [
-   "What rule did the beans end up with that Kavya did not expect?",
-   "Why did card seven give the wrong answer at first?",
-   "What does Paati know about mangoes that two numbers cannot hold?"
+   "What did the saucers end up showing that Kavya had not expected?",
+   "Meena said it is only a matter of size, and Paati asked who taught the machine the right answer. What is each of them pointing at?",
+   "Kavya asked how she could tell the difference from outside. Can you think of any test?"
   ],
   "art": [
-   "A grandmother reading a newspaper in a Salem kitchen while a girl holds up a mango, with a sack of mangoes on the floor.",
+   "A grandmother reading a newspaper in a Salem kitchen while a girl holds up a mango, a sack of mangoes on the floor.",
    "Two steel saucers on a table, one with three beans and one with one bean, beside a stack of hand-written cards.",
    "A girl taking one bean off a saucer while her grandmother holds up a bruised, soft mango.",
-   "A grandmother turning a mango in the light while the girl writes in her notebook, with two saucers holding one and two beans."
+   "The grandmother holding a phone to her ear with one hand and a mango in the other, the girl writing in a notebook beside two saucers holding one and two beans."
   ]
  },
  "how_we_found_out": {
-  "story": "Cathy Hutchinson had a stroke that left her unable to move her arms and legs or to speak. Her mind was clear, but the signals from her brain no longer reached her muscles. In 2005, many years later, she chose to join a research trial called BrainGate in the United States. Surgeons placed a sensor smaller than a fingernail, with 96 hair-thin electrodes, on her motor cortex. A decoder program was adjusted, session by session, to match patterns of firing with the movements she tried to make. In April 2011 the team filmed her guiding a robot arm by trying to move her own. She reached for a bottle of coffee, lifted it to her lips and drank. It was the first time in about 15 years that she had taken a drink without a helper. Leigh Hochberg, one of the scientists, said the team would never forget her smile. In 2023, Pat Bennett, who had lost clear speech to an illness called ALS, took part in a trial at Stanford. Sensors in speech areas of her brain let a program turn her attempted words into text. It ran at 62 words a minute, with about one word in four wrong. She has said she hopes it will help people who cannot speak stay connected to the wider world.",
-  "who": "Cathy Hutchinson, with John Donoghue, Leigh Hochberg and the BrainGate team, and later Pat Bennett with a team at Stanford",
-  "when": "2005 to 2012, and 2023",
-  "wrong_idea": "Once the body cannot move for many years, the brain's plans for movement fade away.",
-  "context": "BrainGate showed that the motor cortex keeps making movement plans long after paralysis, and that those plans can be read and used."
+  "story": "For most of the 1900s, doctors held that when a body has not moved for years, the brain's signals for moving fade away. It seemed sensible, because unused muscles do waste. Cathy Hutchinson of the United States had a stroke that left her unable to move her arms or legs or to speak. Her mind was clear. In 2005, many years after the stroke, she chose to join a trial called BrainGate. Surgeons placed a sensor with 96 hair-thin wires on her motor cortex. The neurons there still fired whenever she tried to move her arm. Session by session, a program was adjusted to match the firing to the movements she intended. In April 2011 she guided a robot arm to a bottle of coffee, raised it and drank through a straw. She had not served herself a drink in about 15 years. Leigh Hochberg, one of the scientists, said the team would never forget her smile.",
+  "who": "Cathy Hutchinson, with Leigh Hochberg, John Donoghue and the BrainGate team",
+  "when": "2005 to 2012",
+  "wrong_idea": "After many years without movement, the brain stops producing signals for movement. It was believable because muscles that are not used do waste away, and nobody had been able to look.",
+  "context": "The trial showed that the motor cortex keeps signalling long after paralysis. It depended on a volunteer who accepted brain surgery so that others might benefit later."
  },
  "experiments": [
   {
@@ -2060,24 +2228,28 @@
  ],
  "open_questions": [
   {
-   "q": "Exactly how does the brain learn from so few examples?",
-   "why_open": "Scientists can see synapses change, but not yet how millions of changes add up to a new idea."
+   "q": "How does a brain learn a new idea from one or two examples?",
+   "why_open": "Scientists can watch single synapses change strength. They cannot yet follow how lakhs of such changes add up to one new idea."
   },
   {
-   "q": "Can artificial networks be made that are never fooled by adversarial images?",
-   "why_open": "Each new defence has so far been followed by new ways to fool the networks."
+   "q": "Can a network be made that no adversarial image can fool?",
+   "why_open": "Each defence built so far has been followed by a new way of fooling the network. Nobody has proved that a complete defence is possible."
   },
   {
-   "q": "Will brain implants ever read inner speech safely and privately?",
-   "why_open": "In 2025 a Stanford team decoded a little silent inner speech in four people, with many mistakes. They also tested a password to keep private thoughts private. Experts are still working out the risks and rules."
+   "q": "Will implants ever read inner speech accurately, and can it be kept private?",
+   "why_open": "In 2025 a Stanford team picked up a little silent inner speech in four volunteers, with many errors, and tested a thought password. The risks and the laws are still being worked out."
   },
   {
-   "q": "Does a machine need to understand to be creative?",
-   "why_open": "There is no agreed test for understanding or for creativity."
+   "q": "Does a chat helper understand anything?",
+   "why_open": "There is no agreed test for understanding. Researchers who agree on exactly how the programs are built still disagree on this."
   },
   {
    "q": "Could any computer have experience?",
-   "why_open": "There is no test everyone accepts. Views differ, from 'only living bodies can' to 'consciousness is everywhere'."
+   "why_open": "Science has no accepted account of how experience arises, even in people. Views run from 'only living bodies' to 'the right pattern anywhere' to 'consciousness is the ground of everything'."
+  },
+  {
+   "q": "Which animals have experience, and what is it like?",
+   "why_open": "The evidence is strong for mammals and birds and growing for octopuses, fishes and insects. Experience cannot be observed from outside, so every claim rests on indirect signs."
   }
  ],
  "ask_kids": [
@@ -2343,28 +2515,28 @@
   ]
  },
  "roots": {
-  "context": "This lesson asked how machines learn, how they differ from brains, and what more there is to knowing than adding up clues.",
+  "context": "We have been learning how neurons signal, how engineers turned one idea from neurons into sums, and where brains and programs differ. Now we ask what that tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "Knowing many facts is not the same as understanding. Real wisdom joins knowledge with sense, and with care for what our actions do.",
-   "habit": "We are impressed by speed and cleverness, and forget to ask whether something truly understands what it is doing.",
-   "evidence": "The beans settled on a rule about mangoes, but a rule is not understanding. A picture network was fooled by a hidden pattern. Paati knew why she wanted a sweet mango."
+   "truth": "In the Mango Machine, two saucers of beans came to give the right answer for every card. Nobody tasted anything at the table to make that happen. Only beans were moved after mistakes. So right answers can be reached without any tasting at all. What a thing does, and whether there is experience there, are two separate questions.",
+   "habit": "We judge from outside. If a thing answers well or speaks smoothly, we assume someone is there. If a being is silent, like a bee, we assume nobody is. The label 'clever' gets confused with 'someone who experiences'.",
+   "evidence": "The bean weights settled at one for softness and two for smell after three rounds, by Rosenblatt's rule alone. A honeybee, who cannot say a word, learns 'same' and 'different'."
   },
   "three": {
-   "who_am_i": "You are a learner who can learn from one example, use a hundred clues at once, and know why something matters.",
-   "what_is_life": "Living well means joining what you know with good sense and care for others.",
-   "what_is_this_world": "The world is full of clever tools, and people must decide wisely how to use them."
+   "who_am_i": "You can do sums, and so can a calculator. You can also taste a mango, and there is something it is like for you. Science can follow your neurons firing and cannot yet say why the tasting is there. So the part of you that experiences is not explained by listing what you can do.",
+   "what_is_life": "A bee, a crow and an octopus have brains built on three different plans, and each meets the world in her own way. A brain is one of life's ways of sensing and choosing. Cells without any brain also sense and respond. So thinking is wider than any one design.",
+   "what_is_this_world": "People have made machines that give right answers by sums alone. That makes an old question sharper. Is experience something that certain patterns produce? Or is consciousness there first, as the ground from which brains and machines both arise? The world has not yet told us."
   },
-  "thread": "Kavya's beans, the fooled network and the robot arm all show the same thing. Tools can be powerful, but sense and care must guide them.",
+  "thread": "You began by asking whether beans that sort mangoes are doing what you do when you learn. The cards showed how much was borrowed from neurons, and how much was left behind. Then the comparison reached its limit. Every test in this lesson measures what a thing does. None measures whether there is experience. That gap is not a failure of the lesson. It is the place where science, at present, stops, and where you are invited to keep asking.",
   "teachings": [
    {
     "source": "Panchatantra, book 5 (Ill-Considered Action), the tale of the Lion-Makers",
-    "teaching": "Three learned men used their knowledge to bring a dead lion back to life. A fourth man, with little learning but good sense, warned them and climbed a tree. The lion woke and ate the three scholars. The tale says good sense is worth more than learning.",
-    "link": "A machine can be very skilled and still lack sense. People must decide when and how to use its skill."
+    "teaching": "Three learned men used their skill to bring a dead lion back to life. A fourth man had little learning and good sense. He warned them and climbed a tree. The lion woke and killed the three scholars.",
+    "link": "Skill at producing a result is one thing, and sense about whether to produce it is another. A powerful tool needs people who ask what it will do."
    },
    {
     "source": "Tirukkural, verse 140",
-    "teaching": "Thiruvalluvar wrote, in our own words: some people learn many things. But if they cannot live in harmony with the world, they still lack true knowledge.",
-    "link": "Paati knew mangoes and also why the sweet one mattered. Knowing facts is only part of understanding.",
+    "teaching": "Thiruvalluvar wrote, in our own words: some people learn many things and do not learn to live in harmony with the world. They are still without knowledge.",
+    "link": "A chat helper can produce a great deal of learned text. The Kural asks for something text does not supply: living well among others.",
     "verse": [
      "உலகத்தோடு ஒட்ட ஒழுகல் பலகற்றும்",
      "கல்லார் அறிவிலா தார்"
@@ -2372,49 +2544,45 @@
     "verse_lang": "Tamil"
    },
    {
-    "source": "Advaita Vedanta teaching (paraphrased, no verse cited)",
-    "teaching": "One line of Indian thought says consciousness is the ground of everything that exists, not something that only humans or brains have.",
-    "link": "This is one view on whether a computer could have experience. Other views say experience comes only from living bodies, or from certain patterns of work. Nobody has settled it."
+    "source": "Advaita Vedanta, as taught by its teachers (a paraphrase, with no verse cited)",
+    "teaching": "Consciousness is the ground of everything that exists. It is not something that brains make, and it is not the property of humans alone.",
+    "link": "This is one answer to the question the science leaves open. Other answers say experience comes only from living bodies, or from certain patterns of activity. Nobody has settled it."
    }
   ],
   "science": [
    {
-    "text": "Artificial neurons add weighted inputs and fire past a threshold.",
+    "text": "An artificial neuron's weights can be set by nudging them after mistakes.",
     "status": "settled"
    },
    {
-    "text": "Paralysed people have moved robot arms with signals read from their motor cortex.",
+    "text": "Signals read from the motor cortex can guide a robot arm.",
     "status": "settled"
    },
    {
-    "text": "Picture networks can be fooled by changes people cannot see.",
-    "status": "settled"
-   },
-   {
-    "text": "Whether a machine that surprises us is truly creative is still argued.",
+    "text": "Whether a brain is literally a computer is argued.",
     "status": "debated"
    },
    {
-    "text": "Whether a computer could ever have experience is an open question.",
-    "status": "debated"
+    "text": "Why any physical activity comes with experience is unexplained. The philosopher David Chalmers named this the hard problem in 1995.",
+    "status": "open"
    }
   ],
   "other_view": {
-   "who": "Some computer scientists and writers",
-   "view": "Some experts think machines will gain sense and understanding as they learn from more examples. Then the gap between knowing and understanding may close."
+   "who": "Daniel Dennett, an American philosopher",
+   "view": "He argued that the two questions are not separate at all. On his view, once we have explained everything a brain does, nothing is left over to explain. The sense that experience is something extra is itself one of the things brains do. If so, a machine that did all that a brain does would have all that a brain has."
   },
   "practice": {
-   "title": "A hundred clues",
+   "title": "Taste, then count",
    "mins": 3,
-   "say": "Pick up a fruit or any small object. Close your eyes. Notice its weight, its smell and its texture. Notice any memory it brings. Count how many clues you noticed at once.",
-   "kid": "Hold a fruit with eyes closed. Notice its weight, smell and feel. Count your clues."
+   "say": "Take a small piece of fruit. Before you eat, close your eyes and notice the weight in your fingers and the smell. Now eat slowly. For ten slow breaths, only taste. Do not name anything. Then open your eyes and ask yourself quietly: which part of that could be written as numbers, and which part could not? You do not need an answer.",
+   "kid": "Hold a piece of fruit. Smell it. Eat it slowly with your eyes closed. Then ask: which part of that could be written as numbers?"
   },
   "ask": [
-   "When have you known a lot about something but not understood it?",
-   "What should never be decided by a program alone?",
-   "What do you know that you could never learn from numbers alone?"
+   "How do you know that a friend tastes a mango as you do? What is your evidence?",
+   "What should never be decided by a program alone, and why?",
+   "If a silent being, such as a bee, has experience, what would that change about how you act?"
   ],
-  "art": "A grandmother and a girl in a lamp-lit kitchen, the girl holding a mango close to her nose, with two saucers of beans on the table."
+  "art": "A grandmother and a girl in a lamp-lit kitchen, the girl with her eyes closed tasting a slice of mango, two saucers of beans on the table."
  },
  "sources": {
   "founder": [
@@ -2443,7 +2611,7 @@
   ]
  },
  "playtest": {
-  "note": "Written in a Duet session, then reviewed on 11 Dec 2026. Review changes: story trimmed to about 635 words and made free of 'knows' and 'learns' for beans; the phone-app activity replaced by a paper one (Fool the Rule); game cards rewritten (no machine-versus-human framing, crow, bee and octopus cards added); quiz and worksheet answer positions mixed by hand; new cards on other brains, on whether a computer could have experience, and on using AI helpers safely; Indian examples (Bhashini, Aadhaar, ICRISAT farming pilot) and women's work (Li Fei-Fei, Buolamwini, Gebru, Hamilton, Boden) added; videos replaced with a Go tutorial and a shorter neural-network video. The Mango Machine was run by program: starting at 3 and 1 beans, the rounds give 3, 2 and 0 mistakes, ending at 1 and 2. Fact check 11 Dec 2026: 34 items checked. Fine: Hutchinson (implant Nov 2005, coffee 12 April 2011, about 15 years, 96 electrodes, Hochberg's smile line), Hochberg 2012, Willett 2023 (62 words a minute, 3.4 times the old record, 23.8 percent word errors), Kunz 2025 inner speech with password, Beniaguev 5 to 8 layers, AlphaGo 4 to 1, Moves 37 and 78 at 1 in 10,000, Lee Sedol 18 titles, Goodfellow 57.7 and 99.3 percent, Gender Shades 34.7 and 0.8 percent, ImageNet 2009 and Li Fei-Fei, Hamilton leading Apollo flight software, LeCun 1989 postal digits, Fukushima 1980 and Hubel and Wiesel, Lake 2015 one-shot, Bhashini, Aadhaar fingerprint failures, ICRISAT pilot (175 farmers, Telugu SMS), octopus 500 million neurons with two thirds in the arms, honeybee about a million neurons, bees learning same and different, New Caledonian crow hook tools and Betty. Corrected: Hutchinson's stroke year (sources differ, so no year is given); 'Pat Bennett's sensors' described as in speech areas, with the word error rate added. Softened: the Hochberg quote is kept as 'would never forget her smile'; no yield figure is given for the farming pilot. Removed: the cortical-neuron game card, the Move 37 'beats the champion' card, and the claim of a first-ever drink 'by herself'.",
+  "note": "Deep parts rewritten 12 Dec 2026 for clear reading. Foundations now come first: two new cards on what a living neuron is and how synapses add and strengthen, before any artificial neuron. The artificial neuron is taught as arithmetic, with the Mango Machine numbers (weights 3 and 1, threshold 6). New cards: bias from training examples (split from the adversarial card), what a chat helper is (a network set to continue text), speech interfaces and privacy (split from the movement card), and whether a brain is a computer. Programs are never said to know, want or feel; 'learning' for a machine is defined once as weights changed until mistakes are few. The story keeps the same bean numbers (start 3 and 1; mistakes 3, 2, 0; end 1 and 2) and has a new ending in which Meena and Paati disagree. Written on paper and not yet tried at home. All activities are on paper, cards and beans, with no app. Earlier fact checks of 11 Dec 2026 stand for the items they covered.",
   "main_investigation": "e1",
   "verify": [
    "Mango Machine: check that a child can do the sums and bean changes without help after two cards.",
@@ -2452,18 +2620,50 @@
    "Videos: a grown-up should watch the Nature Video clip, the Science Buddies neural-network clip and the Go tutorial once before use; they could not be watched here.",
    "Feldman and Ballard's 'about 100 steps' and nerve speeds up to about 120 metres a second come from standard textbooks and were not re-checked online.",
    "Jean-Dominique Bauby (1997, blinking his left eyelid) and Childline 1098 are well known but were not re-checked online.",
-   "Indian women researchers in speech and language technology (for example at IISc and the IITs) could not be confirmed here, so none are named; a person could add one after checking."
+   "Indian women researchers in speech and language technology (for example at IISc and the IITs) could not be confirmed here, so none are named; a person could add one after checking.",
+   "New in the rewrite and written from memory: Herculano-Houzel's 2009 count of about 86 billion neurons; Hebb 1949; Bliss and Lomo 1973 in rabbits; McCulloch and Pitts 1943; the Mark I Perceptron's 400 light sensors and motor-driven knobs; Minsky and Papert 1969.",
+   "Brain power of about 20 watts, and a child of four having about 16,000 waking hours.",
+   "Giurfa and others (2001, Nature): bees trained on matching colours transferred to matching smells.",
+   "Betty the crow lifted a small bucket with her bent wire (Weir and others 2002).",
+   "Stop-sign sticker study (Eykholt and others 2018): the network reported a speed-limit sign.",
+   "ImageNet: more than a crore (14 million) images labelled by online workers; Mary Gray's writing on hidden labour ('Ghost Work', 2019).",
+   "Bender, Gebru and others (2021), 'On the dangers of stochastic parrots'; Geoffrey Hinton's public statements that large language models understand.",
+   "Language models having 'many thousand crore' weights (hundreds of billions).",
+   "Chile's 2021 constitutional change on brain activity; Rafael Yuste and neurorights; Judy Illes on trial volunteers.",
+   "Eye-blink spelling at about one word in two minutes (from Bauby's account).",
+   "Ordinary speech at about 160 words a minute.",
+   "New York Declaration on Animal Consciousness (April 2024) wording; Butlin, Long and others (2023), 19 authors, on consciousness in AI.",
+   "Go as about 2,500 years old; Lee Sedol's remark that the move was creative and beautiful.",
+   "Earlier comparisons of the brain to water pipes, a clock and a telephone exchange (as recounted by John Searle and others).",
+   "Ol Chiki as a script most children will not have seen; Lake's test used the Omniglot set of 50 alphabets.",
+   "Daniel Dennett's and Hilary Putnam's positions as summarised; Alison Gopnik on children learning by acting.",
+   "Maguire and others (2000), London taxi drivers and the hippocampus; AlphaFold (2020) and the 2024 Nobel Prize in Chemistry."
   ],
   "flashcard_words": [
+   "Neuron",
+   "Spike",
+   "Synapse",
    "Artificial neuron",
+   "Input",
    "Weight",
    "Threshold",
    "Perceptron",
+   "Training",
    "Layer",
+   "Neural network",
    "Feature",
-   "Brain-computer interface",
+   "In parallel",
    "Adversarial image",
+   "Training data",
+   "Bias (in a program)",
+   "Language model",
    "AI (artificial intelligence)",
+   "Motor cortex",
+   "Paralysed",
+   "Brain-computer interface",
+   "Brain privacy",
+   "Go",
+   "Compute",
    "Experience"
   ]
  }

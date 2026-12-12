@@ -3,28 +3,30 @@
  "title": "Molecules: why they have shapes, and how they bump and react",
  "level": 5,
  "summary": {
-  "text": "Methane has four hydrogen atoms around one carbon atom, and they never lie flat like the corners of a square. In this lesson you find the rule that gives molecules their shapes, using a ball of paper and a few dots. Then you follow molecules as they fly at about 500 metres a second and bump into each other billions of times in a second. You see why most bumps do nothing and how a rare few start a reaction. You also see how a molecule's shape lets a chilli burn your tongue and mint feel cool.",
+  "text": "Methane has four hydrogen atoms around one carbon atom, and the four never lie flat like the corners of a square. In this lesson you find the one rule that gives small molecules their shapes, using a ball of paper and a few dots. Then you follow molecules as they fly at about 500 metres a second and bump into each other billions of times a second. You see why nearly all bumps do nothing, and how a rare few start a reaction. Last, you find out how the shape of one molecule makes a chilli burn and mint feel cool.",
   "art": "A paper ball with four dots spread into a pyramid, beside a chilli, a mint leaf and a drawn lock and key."
  },
  "intro": {
   "hook": "Roll a ball of paper and mark four dots on it, as far from each other as you can. Where do they go? A flat square, or something else? The answer is also the shape of the gas in a gobar-gas lamp.",
-  "text": "A molecule is a few atoms joined by bonds, and every molecule has a shape. The shape decides what the molecule can do. In this lesson you find the rule that makes shapes, using paper and beads. Then you ask how molecules meet. They fly fast, bump often and react only rarely. You see how heat, shape and helper proteins change that, and why a chilli feels hot though nothing in it is hot.",
+  "text": "A molecule is a few atoms joined by bonds, and every molecule has a shape. The shape decides what the molecule can do. First you find the rule that makes shapes, using paper, dots and string. Then you ask how molecules meet. They fly fast and bump often, and they react only rarely. You see how heat, aim and helper proteins called enzymes change that. You end at your own tongue, where a chilli feels hot though nothing in the chilli is hot.",
   "art": "A child's hands pressing four coloured dots onto a ball of paper, with a drawn pyramid beside it."
  },
  "outcomes": [
-  "You will be able to say what a molecule, a bond and a group of electrons are. You will use the rule that groups push apart to explain the shapes of methane, ammonia, water and carbon dioxide.",
-  "You will be able to say why straight carbon dioxide and bent water, which have the same kind of bond, behave so differently.",
+  "You will be able to say what a molecule, a bond and a group of electrons are.",
+  "You will be able to use the rule that groups of electrons push apart to explain the shapes of methane, ammonia, water and carbon dioxide.",
+  "You will be able to say why straight carbon dioxide is a gas and bent water is a liquid.",
+  "You will find out that a molecule's shape is an average of fast wiggles, and how scientists read shapes too small to see.",
   "You will be able to explain how fast molecules move, how often they bump, and why only a rare bump causes a reaction.",
-  "You will be able to say what an enzyme (a helper protein) does, and why the shape of a protein matters.",
-  "You will be able to explain why a chilli feels hot and mint feels cool, in terms of shape and the sensors in your mouth.",
+  "You will be able to say what an enzyme does, and why the folded shape of a protein matters.",
+  "You will be able to explain why a chilli feels hot and mint feels cool, using shape and the sensors in your mouth.",
   "You will find out two things about molecules that scientists still argue about."
  ],
  "explanations": [
   {
    "concept": "A molecule is a few atoms joined so that they act as one piece, and the join is called a bond",
    "status": "defined",
-   "definition": "A molecule is a group of atoms held together. The hold between two joined atoms is called a bond.",
-   "description": "Water is the molecule you know best. Each water molecule is one oxygen atom joined to two hydrogen atoms. The air holds oxygen molecules, each made of two oxygen atoms joined. Why do atoms join? An atom has protons in its centre and electrons around it. Protons are the small pieces with positive charge. Protons carry positive charge and electrons carry negative charge. Charge is a push or a pull between things, without touching. Different kinds pull together. So when two atoms come close, the protons of each pull on the electrons of the other. The atoms share some electrons, and the sharing holds them together. A bond is one shared pair of electrons.",
+   "definition": "A molecule is a group of atoms held together so that they move as one piece. The hold between two joined atoms is called a bond. A bond is a pair of electrons that the two atoms share.",
+   "description": "Water is the molecule you know best. One water molecule is one oxygen atom joined to two hydrogen atoms. The three move about as one piece. Why do atoms join at all? Remember what an atom is. In its centre sit protons, which carry positive charge. Around the centre move electrons, which carry negative charge. Charge is a push or pull between things that do not touch, and positive and negative pull together. So when two atoms come close, the protons of each pull on the electrons of the other. The two atoms end up sharing a pair of electrons that sits between them. Both centres pull on that pair, so the atoms hold together. One shared pair of electrons is called a bond.",
    "examples": [
     "Water is one oxygen atom and two hydrogen atoms, written H2O. The 2 says there are two hydrogens.",
     "Oxygen in the air is two oxygen atoms joined, written O2.",
@@ -34,13 +36,13 @@
    "perspectives": [],
    "one_view": "That atoms join by sharing electrons is agreed. The Class 4 lesson 'Molecules' tells how people came to know that molecules are real.",
    "art": "A water molecule drawn as one large red ball with two small white balls joined to it, beside a drop of water.",
-   "context": "This card says what a molecule and a bond are, using what the lesson on atoms said about charge."
+   "context": "This card says what a molecule and a bond are, starting from the pull between positive and negative charge."
   },
   {
-   "concept": "The outer electrons make the bonds, and round an atom they sit in groups",
+   "concept": "The outer electrons of an atom do the joining, and they sit round the atom in groups",
    "status": "defined",
-   "definition": "The outermost electrons of an atom are the ones that make bonds. Chemists call them valence electrons. Round the middle atom of a molecule they sit in groups.",
-   "description": "Think of an atom as an onion. Its electrons sit in layers, and the outer layer meets other atoms first. So the outer electrons do the joining. The word valence, from a Latin word for strength, means an atom's power to join. Valence electrons are the joining electrons. Now look at one atom in the middle of a molecule, such as the oxygen in water. Its outer electrons sit in groups. Each bond is one group. A pair of electrons that joins no other atom is also a group. It is called a lone pair. Water's oxygen has two bonds and two lone pairs, which makes four groups. A double bond, where two atoms share two pairs, still counts as one group. The next card shows what the groups do.",
+   "definition": "The outermost electrons of an atom are the ones that make bonds. Chemists call them valence electrons. Around the middle atom of a molecule they sit in groups. Each bond is a group. Each unshared pair, called a lone pair, is also a group.",
+   "description": "Not every electron in an atom takes part in joining. The electrons sit in layers around the centre, like the layers of an onion. The outer layer meets other atoms first, so the outer electrons do the joining. Chemists call them valence electrons, from a Latin word for strength. Now look at the oxygen atom in the middle of a water molecule. Its outer electrons sit in pairs, and each pair is one group. A pair shared with another atom is a bond. A pair that is not shared is called a lone pair. Water's oxygen has two bonds and two lone pairs, which makes four groups. Sometimes two atoms share two pairs at once. That is a double bond. A double bond counts as one group, because both pairs point the same way.",
    "examples": [
     "Hydrogen has one outer electron, so it makes one bond. Oxygen in water makes two bonds. Carbon in methane makes four bonds.",
     "In carbon dioxide, each oxygen shares two pairs with carbon. These double bonds are written O=C=O. Carbon has two groups."
@@ -48,17 +50,17 @@
    "perspectives": [],
    "one_view": "That outer electrons make the bonds is agreed throughout chemistry. The lesson on the periodic table says why atoms in one column have the same number of outer electrons.",
    "art": "An onion-like drawing of an atom with the outer layer of electrons marked, and two bonds drawn as joined pairs of dots.",
-   "context": "This card says which electrons make bonds, and what a group of electrons is, before the shape rule uses them."
+   "context": "This card says which electrons make bonds, and what a group of electrons is. The rule for shapes needs both."
   },
   {
-   "concept": "A small molecule gets its shape from one rule: the groups of electrons around its middle atom spread as far apart as they can",
+   "concept": "A small molecule gets its shape from one rule: the groups of electrons round the middle atom spread as far apart as they can",
    "status": "defined",
-   "definition": "Electrons round a middle atom come in groups. A group is a bond to another atom, or a lone pair. All electrons carry the same kind of charge, so the groups push each other away. They settle as far apart as they can.",
-   "description": "Two groups settle on opposite sides, in a straight line. The angle between them is 180 degrees, which is half a turn. Three groups settle into a flat triangle, 120 degrees apart. Four groups settle into the corners of a pyramid with four triangle faces, called a tetrahedron. The angle between any two is 109.5 degrees. You can find this by trial. Mark 2, 3 or 4 dots on a ball of paper so that each is as far from the others as it can be. With 4 dots, most people guess a flat square. The best spread is the pyramid. On a ball of radius 1, the square's corners are 1.41 apart, and the pyramid's are all 1.63 apart.",
+   "definition": "All electrons carry the same kind of charge, so groups of electrons push each other away. Around a middle atom, the groups settle as far apart as they can.",
+   "description": "All electrons carry negative charge, and the same kinds of charge push apart. So the groups of electrons around a middle atom push each other away. They settle as far apart as they can get. Two groups settle on opposite sides, in a straight line. Three groups settle into a flat triangle. Four groups do something most people do not expect. Try it. Mark four dots on a ball of paper, each as far from the others as possible. A flat square is a common first guess. The best spread is a pyramid with four triangle faces, called a tetrahedron. On a ball of radius 1, the corners of the square are 1.41 apart. The corners of the pyramid are 1.63 apart, so they are less crowded.",
    "examples": [
-    "Two groups: carbon dioxide, O=C=O, is a straight line.",
-    "Three groups: boron trifluoride, BF3, is a flat triangle.",
-    "Four groups: methane, CH4, is a pyramid with carbon in the middle."
+    "Two groups: carbon dioxide, written O=C=O, is a straight line. The angle between the groups is 180 degrees, which is half a turn.",
+    "Three groups: boron trifluoride, written BF3, is a flat triangle, with 120 degrees between the groups.",
+    "Four groups: methane, written CH4, is a pyramid with carbon in the middle, and 109.5 degrees between any two groups."
    ],
    "perspectives": [
     {
@@ -67,21 +69,21 @@
     },
     {
      "who": "Ronald Gillespie and Ronald Nyholm, 1957",
-     "explanation": "They turned the idea into a simple rule that anyone can use: pairs of outer electrons push each other apart. Its long name is valence shell electron pair repulsion, which only means 'outer electron pairs pushing apart'. It predicts the shape of hundreds of molecules."
+     "explanation": "They turned the idea into a simple rule that anyone can use: pairs of outer electrons push each other apart. Its long name is valence shell electron pair repulsion, which only means 'outer electron pairs pushing apart'. The rule predicts the shapes of hundreds of molecules."
     },
     {
-     "who": "Quantum chemists",
-     "explanation": "The rule is a good guide and not a law. For a few molecules, such as calcium fluoride, the rule says the molecule is straight, but it is bent. Only a full quantum sum, done by computer, gets it right."
+     "who": "Chemists who work out shapes by full sums on a computer",
+     "explanation": "The rule is a good guide and not a law. For a few molecules, such as calcium fluoride, the rule says the molecule is straight, and measurement finds it bent. Only the long sums get those right."
     }
    ],
    "art": "A paper ball with two dots at opposite poles, three dots around the middle and four dots at the corners of a pyramid, each labelled with its angle.",
-   "context": "This card gives the one rule that makes the shape of small molecules, and a test anyone can do with paper."
+   "context": "This card gives the one rule behind the shapes of small molecules. The paper-ball test checks it."
   },
   {
    "concept": "Methane is the four-way shape: four hydrogens at the corners of a pyramid around one carbon",
    "status": "defined",
    "definition": "Methane, CH4, has a carbon atom in the middle and four hydrogen atoms at the corners of a tetrahedron. The angle between any two bonds is 109.5 degrees.",
-   "description": "Methane is the gas in a gobar-gas plant. It is also the main gas in the piped gas that reaches some city homes. It is the main gas in the compressed natural gas that runs many auto-rickshaws and buses. A methane molecule has one carbon atom with four bonds. Four groups spread into a tetrahedron. Think of a camera tripod. Three legs stand on the floor and the fourth points straight up. Each C–H bond is about 0.11 nanometres long. A nanometre is a millionth of a millimetre, so that is 0.00000011 millimetre. The shape is so even that methane has no 'ends', meaning no side that is more positive or more negative. So its molecules hold each other only weakly, and methane boils at about −162 °C.",
+   "description": "Methane is the simplest molecule with four groups. It has one carbon atom in the middle and four hydrogen atoms round it, written CH4. Carbon makes four bonds here and has no lone pair. So the four bonds point to the four corners of a tetrahedron. Think of a camera tripod with a fourth leg pointing straight up. The angle between any two bonds is 109.5 degrees. Each bond is about 0.11 nanometres long, and a nanometre is one millionth of a millimetre. Methane is the gas made in a gobar-gas plant. Methane is also the main gas in the piped gas of some city kitchens, and in the gas that runs many buses and auto-rickshaws.",
    "examples": [
     "The gas in a village gobar-gas plant is about 55 to 65 percent methane, with carbon dioxide making up most of the rest.",
     "A diamond holds the same shape. Each carbon atom sits at the centre of four neighbours at the corners of a tetrahedron.",
@@ -90,13 +92,13 @@
    "perspectives": [],
    "one_view": "The angle and the bond length are measured and agreed. What a bond is, exactly, is discussed in the Class 4 lesson 'Molecules'.",
    "art": "A methane molecule drawn as a grey ball with four white balls on sticks pointing to the corners of a pyramid, beside a camera tripod.",
-   "context": "This card applies the rule of four electron groups to the gas in a gobar-gas plant."
+   "context": "This card shows the four-group shape in a real molecule that many Indian homes and vehicles burn."
   },
   {
    "concept": "A pair of electrons that joins no atom still takes room, which bends water and makes ammonia a pyramid",
    "status": "defined",
    "definition": "A lone pair is a pair of electrons on an atom that is not used in a bond. A lone pair counts as a group of its own, and it pushes harder than a bond does.",
-   "description": "Look at water. The oxygen in the middle has four groups: two bonds to hydrogen and two lone pairs. Four groups want to make a tetrahedron, with 109.5 degrees between them. But lone pairs push harder than bonds. They squeeze the two O–H bonds closer, to 104.5 degrees. That is why water is bent. Now look at ammonia. Its nitrogen has four groups too: three bonds and one lone pair. The lone pair squeezes the three N–H bonds to about 107 degrees. So ammonia is a low pyramid with nitrogen at the top. A picture shows only the atoms, and the lone pairs are not drawn. So count the groups first. Then see which are bonds and which are lone pairs.",
+   "description": "Methane has four groups, and all four are bonds. Water also has four groups around its oxygen. Two are bonds to hydrogen, and two are lone pairs. The four groups spread towards the corners of a tetrahedron, as in methane. But a drawing of a molecule shows only atoms. The lone pairs are there, and they are not drawn. So water looks bent. Lone pairs also push a little harder than bonds do. They squeeze water's two bonds together, to an angle of 104.5 degrees in place of 109.5. Ammonia, the sharp-smelling gas in some cleaning liquids, has a nitrogen atom with three bonds and one lone pair. The lone pair squeezes the three bonds to about 107 degrees. So ammonia is a low pyramid, with nitrogen at the top.",
    "examples": [
     "Methane has 4 groups and no lone pairs, and its atoms make a tetrahedron. Ammonia has 4 groups and 1 lone pair, and its atoms make a pyramid. Water has 4 groups and 2 lone pairs, and its atoms make a bent line.",
     "The sharp smell of ammonia comes from a molecule with exactly this pyramid shape.",
@@ -105,28 +107,29 @@
    "perspectives": [],
    "one_view": "The angles are measured. Quantum chemists can compute them from first principles for small molecules, and the results agree with the rule that lone pairs push harder.",
    "art": "Three drawings side by side, methane, ammonia and water, each with its lone pairs shown as faint clouds on the middle atom and its bond angle marked.",
-   "context": "This card adds lone pairs to the shape rule, and explains why water is bent."
+   "context": "This card explains why water is bent and ammonia is a pyramid: unshared pairs of electrons take up room too."
   },
   {
-   "concept": "Straight carbon dioxide and bent water have the same kind of bond and opposite results, because pulls cancel in a line and add in a bend",
+   "concept": "Carbon dioxide is straight and water is bent, so their pulls cancel in one and add in the other",
    "status": "defined",
-   "definition": "A bond between two different atoms pulls the shared electrons a little towards one atom. Such pulls act like arrows. In a straight molecule, two equal pulls cancel. In a bent molecule, they add.",
-   "description": "In a bond between two different atoms, the shared electrons stay a little closer to one atom. Oxygen pulls harder than carbon or hydrogen. Think of each pull as an arrow pointing towards oxygen. In carbon dioxide, the two arrows point opposite ways along a straight line, so they cancel. The molecule has no ends. In water, the two arrows meet at 104.5 degrees, so they add. The oxygen end is slightly negative and the hydrogen end slightly positive. Water molecules cling to each other by these ends. This clinging is called a hydrogen bond. It is why water stays a liquid at room temperature. Carbon dioxide molecules hardly cling, so it is a gas. Cooled to −78 °C, it turns straight from gas to solid, called dry ice.",
+   "definition": "In a bond between two different atoms, the shared electrons sit a little closer to one atom. Each such bond pulls like an arrow. In a straight molecule two equal pulls cancel. In a bent molecule they add, and the molecule has a slightly positive end and a slightly negative end.",
+   "description": "Shape decides how a molecule behaves. Here is the clearest case. When two different atoms share electrons, the sharing is not equal. Oxygen pulls shared electrons harder than carbon or hydrogen does. Think of each bond as an arrow pointing towards the oxygen. In carbon dioxide, the two arrows point opposite ways along a straight line, so they cancel. The molecule has no positive end and no negative end. In water, the two arrows meet at an angle, so they add. The oxygen side of water is slightly negative, and the hydrogen side is slightly positive. So water molecules cling to each other, positive side to negative side. Chemists call this clinging a hydrogen bond. That is why water is a liquid in your tumbler, while carbon dioxide is a gas.",
    "examples": [
     "Two teams pulling a rope with equal strength in opposite directions make no movement. Two teams pulling at an angle make the rope move.",
-    "The same idea explains why oil and water do not mix. Most oil molecules are long chains of carbon and hydrogen with no real ends, and water molecules have two.",
-    "Dry ice, at −78 °C, turns into gas without becoming liquid first, because its molecules hold each other so weakly."
+    "Methane is so even in shape that its four pulls cancel too. Its molecules hardly cling, and methane stays a gas until it is cooled to about −162 °C.",
+    "Oil and water do not mix for the same reason. Most oil molecules are long chains of carbon and hydrogen with no charged ends, and water molecules cling to one another instead.",
+    "Carbon dioxide cooled to −78 °C becomes a solid called dry ice. Dry ice turns straight back into gas, because its molecules hold each other so weakly."
    ],
    "perspectives": [],
    "one_view": "The shapes and the way pulls add are measured and agreed. The Class 4 lesson 'Molecules' tells how water's ends make it cling and dome.",
    "art": "Two molecules, carbon dioxide drawn straight with two equal arrows pointing opposite ways, and water drawn bent with two arrows that add into one.",
-   "context": "This card shows why the shape of a molecule decides whether it has ends, and what that does."
+   "context": "This card shows shape at work. The same kind of bond gives a gas in a straight molecule and a clinging liquid in a bent one."
   },
   {
    "concept": "Carbon can close into a cage: a football-shaped molecule with 12 pentagons and 20 hexagons",
    "status": "defined",
    "definition": "C60, called buckminsterfullerene, is a molecule of 60 carbon atoms. They join in a hollow ball made of 12 five-sided rings and 20 six-sided rings, like a football.",
-   "description": "C60 has 60 carbon atoms joined in a hollow ball, with the pattern of a football: 12 five-sided rings and 20 six-sided rings. A football has 12 black pentagons and 20 white hexagons, so you can count them. Each carbon atom has three neighbours, spread flat like the corners of a triangle. That makes a flat sheet of hexagons. A flat sheet does not curve. Each pentagon adds a little bend, and exactly 12 of them close the sheet into a ball. So an exact number like 12 comes from shape. Carbon makes other shapes too: tubes called nanotubes, and single flat sheets called graphene.",
+   "description": "The same rule builds big shapes too. In some forms of carbon, each atom joins three neighbours. Three groups spread flat, like the corners of a triangle. Many such atoms make a flat sheet of six-sided rings, like chicken wire. A flat sheet cannot curve into a ball. But put a five-sided ring among the six-sided ones, and the sheet bends a little there. Exactly 12 five-sided rings close the sheet into a ball. The best-known ball has 60 carbon atoms, with 12 five-sided rings and 20 six-sided rings. A football has the same pattern, so you can count the panels yourself. This molecule is written C60 and named buckminsterfullerene. Carbon also makes tubes, called nanotubes, and single flat sheets, called graphene.",
    "examples": [
     "A football has 32 panels, 12 pentagons and 20 hexagons. Count them.",
     "In 2010, astronomers saw C60 in the gas around a dying star, using infrared light.",
@@ -147,17 +150,32 @@
     }
    ],
    "art": "A football, with its pentagons coloured black, beside a model of a carbon ball with five-sided and six-sided rings marked in the same way.",
-   "context": "This card shows that the rule of spreading and bending can build whole cages, and that exact numbers like 12 come from shape."
+   "context": "This card shows the rule of spreading groups building a large shape: a hollow ball of 60 carbon atoms."
   },
   {
-   "concept": "A molecule's shape is a shape in motion: bonds stretch a hundred trillion times a second, and ammonia flips inside out 24 billion times a second",
+   "concept": "Some molecules come in a left-hand form and a right-hand form",
    "status": "defined",
-   "definition": "The shape in a book is an average. In real molecules, atoms are always moving, so a molecule has a shape only as the average of many wiggles.",
-   "description": "The shape in a book is an average. Real atoms are always moving. The O–H bonds in water stretch and shrink about a hundred trillion times each second. The angle between them opens and closes too. So a picture of a molecule is like a long-exposure photograph of a dancer. The moving parts blur, and the picture shows where they are on average. Ammonia does something odd. Its pyramid turns inside out, like an umbrella in the wind, about 24 billion times a second. The nitrogen does not climb over the flat triangle of hydrogens. It passes through, by a rule of the very small world called quantum tunnelling. This steady flip made ammonia the heart of the first atomic clock in 1949. It was also the heart of the first maser, built by Charles Townes and colleagues in 1954.",
+   "definition": "Two molecules can have the same atoms, the same bonds and the same angles and still differ. They differ as a left hand differs from a right hand. Each is the mirror image of the other.",
+   "description": "Hold up your two hands. They have the same parts, joined in the same order. Yet no turning will make a left hand into a right hand. Each is the mirror image of the other. Some molecules are like that. Take a carbon atom with four different things joined at its four corners. There are two ways to arrange them, and one is the mirror image of the other. Chemists call the two forms left-handed and right-handed. They have the same atoms, the same bonds and the same angles. Still, the two can behave differently when they meet another handed thing, as a right hand fits only a right glove. Louis Pasteur found this in Paris in 1848. He sorted two mirror-image kinds of crystal apart with tweezers under a lens.",
+   "examples": [
+    "A molecule called carvone comes in two mirror-image forms. One smells of spearmint, and the other smells of caraway seeds. The nose can tell left from right.",
+    "The amino acids that build the proteins of every known living being are almost all left-handed.",
+    "A left shoe and a right shoe weigh the same and have the same parts. Only a foot can tell them apart."
+   ],
+   "perspectives": [],
+   "one_view": "That molecules come in mirror-image forms is measured and agreed. Why living beings use only one hand of each is an open question, listed with the open questions.",
+   "art": "Two mirror-image molecules drawn on either side of a mirror line, each with four different coloured balls on a middle atom, beside a left hand and a right hand.",
+   "context": "This card adds a fact about shape that counting atoms cannot show: mirror-image molecules are different molecules."
+  },
+  {
+   "concept": "A molecule's shape is a shape in motion: bonds stretch a hundred trillion times a second, and ammonia flips inside out",
+   "status": "defined",
+   "definition": "The shape in a book is an average. In a real molecule the atoms never stop moving, so a molecule has a shape only as the average of many wiggles.",
+   "description": "A drawing shows a molecule standing still. No real molecule stands still. The two bonds in a water molecule stretch and shrink about a hundred trillion times each second. The angle between them opens and closes as well. So a drawing of a molecule is like a long-exposure photograph of a dancer. The moving parts blur, and the picture shows where they are on average. Ammonia moves in a stranger way. Its low pyramid turns inside out, like an umbrella in a strong wind, about 24 billion times each second. The nitrogen atom does not have enough energy to push past the three hydrogens. Yet the nitrogen reaches the other side. In the world of the very small, a particle can sometimes pass through a barrier that it cannot climb. Physicists call this tunnelling.",
    "examples": [
     "In a long-exposure photograph of a dancer, the arms blur. In a molecule's picture, the atoms blur in the same way.",
-    "Butane, a four-carbon chain, can twist about its middle bond, like a flexible straw.",
-    "A maser is like a laser, but it gives out microwaves. Ammonia's flip sets its pitch."
+    "Butane, a chain of four carbon atoms in cooking gas, can twist about its middle bond, like a bendy straw.",
+    "Ammonia's steady flip was the beat of the first atomic clock, in 1949. In 1954 Charles Townes and colleagues used the same flip to build the maser, a relative of the laser that gives out microwaves."
    ],
    "perspectives": [
     {
@@ -165,24 +183,32 @@
      "explanation": "He built the first coloured ball-and-stick models, using croquet balls and rods, to show how atoms are joined. Such models freeze the molecule in one shape, which is useful for teaching but leaves out the wiggle."
     },
     {
-     "who": "Quantum chemists",
+     "who": "Chemists who do the full sums of the very small world",
      "explanation": "A molecule's shape is a cloud of positions. The picture with sticks is the average position of the cloud. Different tests catch different averages."
     }
    ],
    "art": "A long-exposure picture of a dancing figure beside a blurred ball-and-stick drawing of water, with faint ghost positions of the atoms.",
-   "context": "This card says that the neat picture of a molecule is an average, and that real molecules never stop moving."
+   "context": "This card corrects the still picture: every shape in this lesson is an average of fast motion."
   },
   {
-   "concept": "Nobody can photograph a molecule with light, so scientists read shapes from X-ray spots, infrared fingerprints, a very sharp tip and frozen samples",
+   "concept": "No light microscope can show a molecule, so scientists read shapes from X-ray spots, infrared fingerprints, a sharp tip and frozen drops",
    "status": "defined",
-   "definition": "Light cannot show a molecule, so shapes are read from other signals. Each signal shows one side of the shape.",
-   "description": "Molecules are far smaller than the waves of light, so light cannot show them. Scientists read shapes from other signals. X-rays scattered by a crystal tell where its atoms sit. Infrared light, which we cannot see, is soaked up by a molecule at the rate of each of its wiggles. So each molecule leaves its own pattern of dark bands, like a fingerprint. In 2009, researchers at IBM in Zurich moved a very sharp tip over a single molecule of pentacene. They felt its five joined carbon rings in a row, with the bonds showing as lines. In cryo-electron microscopy, a drop of solution is frozen so fast that the molecules are caught in their shapes. Then electrons are fired through. This won the 2017 Nobel Prize in Chemistry for Jacques Dubochet, Joachim Frank and Richard Henderson.",
+   "definition": "A molecule is far smaller than a wave of light, so shapes are read from other signals. Each signal shows one side of the shape.",
+   "description": "A molecule is far smaller than a wave of light, so no ordinary microscope can show one. How, then, does anyone know these shapes? Scientists use four main ways. First, X-rays are sent through a crystal, where molecules sit in neat rows. The X-rays scatter into a pattern of spots, and sums turn the spots into the places of atoms. Second, infrared light, which eyes cannot see, is soaked up by a molecule at the exact rates of its wiggles. Each molecule leaves its own pattern, like a fingerprint. Third, a very sharp tip can be moved over one molecule to feel its outline. Fourth, a drop can be frozen so fast that its molecules are caught in their shapes. Electrons are then fired through.",
    "examples": [
-    "Cryo-electron microscopes are now used in Indian institutes, such as the National Centre for Biological Sciences in Bengaluru.",
-    "A police fingerprint and an infrared fingerprint work in the same way. Each match is a pattern that no other molecule makes.",
-    "In 2013, a team in California took pictures of a single molecule before and after a reaction, and saw that atoms had moved."
+    "In 2009 a team at IBM in Zurich moved a sharp tip over a molecule called pentacene. They felt its five joined rings in a row. The frozen-drop method is called cryo-electron microscopy. It won the 2017 Nobel Prize in Chemistry. Such microscopes now work in Bengaluru, at the National Centre for Biological Sciences.",
+    "A police fingerprint and an infrared fingerprint work in the same way. Each is a pattern that no other person, or no other molecule, makes.",
+    "In 2013 a team in California used a sharp tip to picture a single molecule before and after a reaction. The atoms had moved to new places."
    ],
    "perspectives": [
+    {
+     "who": "Kathleen Lonsdale in England, 1929",
+     "explanation": "Chemists had argued for sixty years about the shape of the benzene ring. Her X-ray pictures of a crystal showed that the ring of six carbon atoms is flat."
+    },
+    {
+     "who": "Dorothy Hodgkin in Oxford, from the 1940s",
+     "explanation": "She used X-ray spots to find the shapes of penicillin and of vitamin B12, molecules too tangled for any other method of her time. She received the Nobel Prize in Chemistry in 1964."
+    },
     {
      "who": "Crystallographers, who study molecules in crystals",
      "explanation": "The molecules are held still in a regular pile, so the X-ray picture is sharp. But the shape may differ a little from the shape in a liquid."
@@ -193,13 +219,97 @@
     }
    ],
    "art": "Four small panels, an X-ray spot pattern, an infrared strip with dark lines, a sharp tip feeling a pentacene molecule, and a frozen drop under an electron beam.",
-   "context": "This card says how we know the shapes of molecules that nobody can see."
+   "context": "This card tells how shapes too small to see are known, and credits people who read them first."
   },
   {
-   "concept": "A protein is a chain of amino acids that folds itself into one shape in a fraction of a second, and heat can undo the shape",
+   "concept": "Air molecules fly about 500 metres every second, yet each one bumps into another about 7 billion times a second",
    "status": "defined",
-   "definition": "So far our molecules had a few atoms. A protein is a giant. It is a long chain of smaller pieces called amino acids. The chain folds into one particular shape, and the shape decides what the protein does.",
-   "description": "A protein chain may hold from 50 to many thousands of amino acids. In water, the chain curls and tucks itself into one shape, usually in a fraction of a second to a few seconds. Around 1960, Christian Anfinsen unfolded a protein that works as a helper (an enzyme, which a later card explains) using chemicals. When he removed the chemicals, it folded back and worked again. So the order of the pieces holds the shape. Heat unfolds proteins too. When you cook an egg, the clear white turns solid white as its proteins unfold and stick together. Cooked egg does not fold back.",
+   "definition": "In the air of a room, a molecule of nitrogen moves at about 500 metres a second. It bumps into another molecule about 7 billion times each second.",
+   "description": "So far we have looked at one molecule at a time. Now we ask how molecules meet. In the air of a room, a nitrogen molecule moves at about 500 metres each second. That is about 1,800 kilometres an hour, twice as fast as a jet airliner. Yet the air in the room does not rush anywhere. Each molecule travels only about 70 nanometres before a bump sends it off another way. That is roughly two hundred times its own width. Divide the speed by this short distance. The answer is about 7 billion bumps every second, for each molecule. In liquid water the molecules are packed side by side. There they bump even more often, and each move between bumps is tiny.",
+   "examples": [
+    "Open a bottle of scent at one side of a still room. The smell takes minutes to cross, though each molecule moves as fast as a bullet. The bumps keep sending the molecules in new directions.",
+    "The push of air on 1 square centimetre of your skin is about 10 newtons, the weight of a 1 kilogram bag of sugar. That push is the sum of all the bumps.",
+    "The short distance a molecule travels between two bumps has a name: the mean free path."
+   ],
+   "perspectives": [],
+   "one_view": "The speeds and bump rates follow from temperature and are agreed. How they were first worked out is in the Class 4 lesson 'Molecules'.",
+   "art": "A zigzag path of a single air molecule through a crowd of other molecules, with the distance between bumps marked as 70 nanometres.",
+   "context": "This card gives the speed of molecules and how often they bump. Reactions begin with bumps."
+  },
+  {
+   "concept": "Most bumps do nothing: a reaction needs a bump hard enough to climb a hill of energy",
+   "status": "defined",
+   "definition": "To react, two molecules must come close enough to share or swap electrons. Their electron clouds push each other back, so only a hard bump gets through. The energy a bump needs is called the activation energy.",
+   "description": "Seven billion bumps a second, and yet the air in a room does not react. Why not? To react, two molecules must come close enough to share or swap electrons. But their electron clouds push each other back, since both are negative. Only a hard bump gets through. Chemists picture this as a hill. A ball rolled slowly up a hill comes back down. A fast ball goes over the top. The height of the hill is called the activation energy. For a hill of middling height, only about 2 bumps in every billion are hard enough at 27 °C. Heat makes molecules move faster. At 37 °C, about 4 bumps in a billion are hard enough. So ten degrees more has doubled the bumps that count.",
+   "examples": [
+    "Chemists measure the hill in kilojoules, a unit of energy, for a standard huge crowd of molecules called a mole. The middling hill here is 50 kilojoules.",
+    "A molecule has 7 billion bumps each second. With a 50 kilojoule hill, about 14 of them each second are hard enough.",
+    "A hill twice as high, 100 kilojoules, is not twice as slow. It is about half a billion times slower. A molecule would wait about a year for one bump hard enough.",
+    "Wood in air has a hill so high that wood does not burn at room temperature. A lit match gives the first bumps enough energy."
+   ],
+   "perspectives": [
+    {
+     "who": "Svante Arrhenius, Sweden, 1889",
+     "explanation": "He showed that reaction rates rise very fast with temperature, as if molecules had to climb an energy hill first. The idea of the hill came from earlier work by J. H. van 't Hoff."
+    },
+    {
+     "who": "Henry Eyring, Michael Polanyi and M. G. Evans, 1935",
+     "explanation": "They said that the top of the hill is a real, fleeting arrangement of atoms, called the transition state. Their idea turned the hill from a fitted curve into a picture of what atoms do."
+    }
+   ],
+   "art": "A rolling ball, drawn at three speeds, with only the fastest one getting over a hill, and a thermometer beside it showing more fast balls when it is warmer.",
+   "context": "This card explains why billions of bumps a second lead to very few reactions, and why heat speeds reactions up."
+  },
+  {
+   "concept": "Even an energetic bump does nothing unless the molecules meet the right way round",
+   "status": "defined",
+   "definition": "A reaction usually needs particular parts of two molecules to meet. A bump on the wrong side bounces off, even if it has enough energy.",
+   "description": "Energy is not enough. Think of a key and a lock. A key pushed hard at the wrong side of the lock opens nothing. Many molecules react only at one particular spot. A bump on any other spot bounces off, however hard. For small, simple molecules, a good share of bumps arrive the right way round. A big molecule may react only at one small patch. Then perhaps 1 bump in a thousand, or 1 in a million, is aimed right. This is why a reaction can be slow even when many bumps are hard enough. So shape matters twice. Shape decides which molecules can meet, and shape decides which meetings work.",
+   "examples": [
+    "A zip closes only when the teeth meet in line. A hard pull sideways does not close it.",
+    "Two people can shake hands only when each offers the right hand. Two left hands, however firmly pushed, will not do it.",
+    "A plug goes into a socket only one way round. Pushing harder the wrong way round does nothing."
+   ],
+   "perspectives": [],
+   "one_view": "The idea is agreed. For each reaction, the share of well-aimed bumps is found by experiment.",
+   "art": "Two molecules drawn with one reactive end each, bumping at three angles, with only the one where the reactive ends touch marked with a tick.",
+   "context": "This card adds the second thing a bump needs: the right parts of the two molecules must meet."
+  },
+  {
+   "concept": "Inside a bump, bonds break and form in a few hundred femtoseconds, and flashes of laser light have filmed it",
+   "status": "defined",
+   "definition": "A femtosecond is one millionth of a billionth of a second. The middle of a reaction lasts only a few hundred of them.",
+   "description": "What happens in the middle of a bump that works? Old bonds let go and new bonds form, in a few hundred femtoseconds. A femtosecond is one millionth of a billionth of a second. For a long time chemists thought this was too quick ever to be seen. In 1987 Ahmed Zewail, an Egyptian-American chemist in California, found a way. He used two very short flashes of laser light on a molecule called iodine cyanide. The first flash started the molecule breaking apart. The second flash, a tiny moment later, showed how far the pieces had moved. By changing the gap between the flashes, he built up a film of the break, frame by frame. The bond let go in roughly two hundred femtoseconds. Zewail received the Nobel Prize in Chemistry in 1999.",
+   "examples": [
+    "In one femtosecond, light travels only 0.3 micrometres, less than the width of a bacterium.",
+    "A femtosecond is to one second as one second is to about 32 million years.",
+    "In 2013, researchers at Berkeley used a sharp tip to take pictures of molecules before and after a reaction. The atoms had moved to new places."
+   ],
+   "perspectives": [],
+   "one_view": "The timing is measured. Whether the top of the energy hill is a thing, or only a point on a graph, is argued by specialists.",
+   "art": "A film strip of a molecule breaking in two, in six frames, with a laser flash above the first and second frames and the times marked in femtoseconds.",
+   "context": "This card shows the moment a bond breaks, and how it was first filmed."
+  },
+  {
+   "concept": "Bumps also make molecules wander, and wandering is slow over long distances: twice as far takes four times as long",
+   "status": "defined",
+   "definition": "A molecule bumped from every side wanders at random. To wander twice as far takes four times as long, and three times as far takes nine times as long.",
+   "description": "Bumps do one more thing. A molecule bumped from every side cannot keep a straight path, so it wanders. Scientists call this a random walk. Wandering has a strange rule. Twice the distance takes four times as long. Follow one protein inside a living cell. A micrometre is a thousandth of a millimetre, about the width of a small bacterium. The protein wanders across 1 micrometre in about 0.05 second. One millimetre is 1,000 times farther, so the time is 1,000 × 1,000 times longer, about 14 hours. One metre would take about 1,600 years. So living beings do not depend on wandering for long trips. They use pipes, such as blood vessels. Nerve cells use tracks, along which tiny motors carry loads.",
+   "examples": [
+    "A drop of ink in still water takes about a day to spread across 1 centimetre.",
+    "Cells are small partly because of this rule. A cell that was 1,000 times wider would take a million times longer to move things across.",
+    "A banyan tree sends water through long pipes, since a walk of molecules alone would take years to reach the top."
+   ],
+   "perspectives": [],
+   "one_view": "The sums follow from the work of Albert Einstein in 1905 and Jean Perrin's tests. How they showed that molecules are real is told in the Class 4 lesson 'Molecules'.",
+   "art": "A wandering path of a single protein in a cell, with a ruler showing 1 micrometre and a scale of times, 0.05 seconds for 1 micrometre, 14 hours for 1 millimetre.",
+   "context": "This card shows why bumping moves things well across a cell and badly across a body."
+  },
+  {
+   "concept": "A protein is a long chain of amino acids that folds itself into one shape, and heat can undo the shape",
+   "status": "defined",
+   "definition": "A protein is a long chain of smaller pieces called amino acids. The chain folds into one particular shape, and the shape decides what the protein does.",
+   "description": "The molecules so far had a few atoms each. A protein is a giant, built from thousands of atoms. A protein is a long chain of small pieces called amino acids, joined end to end like beads on a thread. Living cells use 20 kinds of amino acid. A chain may hold 50 of them, or many thousands. In water the chain does not stay loose. The chain curls and tucks itself into one particular shape, usually within a second. That shape decides what the protein can do. Heat can undo the shape. When an egg is cooked, the proteins in the clear part unfold and tangle together. That is why the clear part turns solid and white, and why it never turns clear again.",
    "examples": [
     "Paneer is made by adding lemon juice or vinegar to hot milk. The acid unfolds the milk's proteins, which clump together.",
     "In 1954 G. N. Ramachandran at the University of Madras, with Gopinath Kartha, proposed that collagen, the rope in skin and bone, is a twist of three chains.",
@@ -207,8 +317,8 @@
    ],
    "perspectives": [
     {
-     "who": "Christian Anfinsen, Nobel Prize in Chemistry, 1972",
-     "explanation": "The order of amino acids holds all the information needed for the shape. In a test tube, with no helpers, the chain finds its shape."
+     "who": "Christian Anfinsen in the United States, about 1960",
+     "explanation": "He unfolded a protein with chemicals, and the protein stopped working. When he took the chemicals away, the chain folded back and worked again. So the order of the amino acids holds all that is needed for the shape. He received the Nobel Prize in Chemistry in 1972."
     },
     {
      "who": "Cell biologists, from the 1980s",
@@ -216,17 +326,17 @@
     }
    ],
    "art": "A string of coloured beads curling into a compact folded shape, and a cooked egg white beside a raw one.",
-   "context": "This card moves from small molecules to giant ones, and says that the shape of a protein is made by the chain itself."
+   "context": "This card moves from small molecules to giant ones, and shows that a protein's work depends on its folded shape."
   },
   {
-   "concept": "Proteins fold in a flash, so they cannot try shapes at random: Levinthal's puzzle and the computers that now guess shapes",
+   "concept": "Proteins fold in a second, so they cannot be trying shapes at random",
    "status": "debated",
-   "definition": "A chain of pieces could bend into so many shapes that trying them one by one would take longer than the age of the universe. Cyrus Levinthal noted this in 1969. Yet real chains fold in a second or less. So folding must follow a path.",
-   "description": "Think of a chain of 100 links, and say each link can bend in just 3 ways. The chain then has 3 multiplied 100 times, which is about 5 followed by 47 zeros of different shapes. Suppose it tried ten trillion shapes every second. It would need far longer than the universe's age of about 14 billion years. Yet real proteins fold in a second or less. So they cannot try shapes blindly. The chain must roll downhill, like water, towards shapes that hold less energy. Guessing the final shape from the order of pieces was unsolved for 50 years. In 2020, a computer program called AlphaFold, made by DeepMind, predicted many shapes as well as experiments do. By 2022 it had predicted shapes for about 200 million proteins.",
+   "definition": "A chain of amino acids could bend into more shapes than could be tried in the age of the universe. Real chains fold in a second or less. So folding must follow a path. Cyrus Levinthal pointed this out in 1969.",
+   "description": "How does a chain find its one shape so fast? Count the choices. Take a chain of 100 pieces, and say each piece can bend in only 3 ways. The number of shapes is 3 multiplied by itself 100 times. That is about 5 followed by 47 zeros. Suppose the chain tried ten trillion shapes every second. It would still need far longer than the age of the universe, which is about 14 billion years. Real proteins fold in a second or less. So a chain cannot be trying shapes blindly. Each small move must take the chain towards shapes that hold less energy, as water runs downhill without a map. Working out the final shape from the order of the pieces stayed unsolved for about 50 years.",
    "examples": [
-    "3 × 3 × 3 × 3 × 3 is 243. Ten links give 59,049 shapes. A hundred links give about 5 followed by 47 zeros.",
-    "A person who cannot see the hill still reaches the valley, because every step goes down. A folding protein is like this.",
-    "Many drugs work by fitting into a protein's pocket, so a good shape guess can save years of work."
+    "3 × 3 × 3 × 3 × 3 is 243. Ten pieces give 59,049 shapes. A hundred pieces give about 5 followed by 47 zeros.",
+    "A person walking in thick fog still reaches the valley, if every step goes downhill. A folding protein is like this.",
+    "In 2020 a computer program called AlphaFold predicted many protein shapes about as well as experiments do. By 2022 the program had predicted shapes for about 20 crore proteins. Demis Hassabis and John Jumper, who led the work, shared the 2024 Nobel Prize in Chemistry."
    ],
    "perspectives": [
     {
@@ -243,81 +353,40 @@
     }
    ],
    "art": "A rugged hill drawn like a funnel, with a string of beads sliding down the funnel towards one small folded shape at the bottom.",
-   "context": "This card gives the numbers behind a puzzle in the shape of proteins, and says what computers have and have not solved."
+   "context": "This card gives a puzzle about folding and what computers have and have not solved."
   },
   {
-   "concept": "Air molecules fly about 500 metres every second, yet they bump into another molecule about 7 billion times a second",
-   "status": "defined",
-   "definition": "In the air of a room, a molecule of nitrogen moves at about 500 metres a second. It bumps into another molecule about 7 billion times each second.",
-   "description": "Now we ask how molecules meet. 500 metres a second is about 1,800 kilometres an hour, twice as fast as a jet airliner. Yet air does not rush through the room. Each molecule goes only about 70 nanometres before a bump sends it another way. A nanometre is a millionth of a millimetre, so this is a very short trip. The distance between bumps is called the mean free path. It is around 200 times the width of the molecule. So 500 metres a second divided by 70 nanometres gives about 7 billion bumps every second. In liquid water, molecules are packed side by side. They bump trillions of times a second, and each move is tiny.",
+   "concept": "An enzyme is a protein with a pocket that holds molecules the right way round, so that far more bumps work",
+   "status": "debated",
+   "definition": "An enzyme is a protein that speeds up one reaction by holding the molecules in a pocket of the right shape. How exactly the pocket fits its partner is still debated.",
+   "description": "A reaction needs a bump that is hard enough and aimed right. Living cells cannot heat themselves to 100 °C to get more hard bumps. They use enzymes. An enzyme is a protein with a pocket of a particular shape. The pocket grips the molecules that are to react, and holds them the right way round. So nearly every bump in the pocket is well aimed. The grip also lowers the hill of energy. Take the enzyme in your red blood cells that helps carbon dioxide join with water. One molecule of this enzyme handles about a million carbon dioxide molecules every second. Without the enzyme the same change takes many seconds, far too slow to clear your breath. Scientists still debate how the pocket and its partner fit.",
    "examples": [
-    "A drop of scent is opened at one side of a still room. It takes minutes to reach the other side, though each molecule moves at the speed of a bullet. Bumps send it in new directions all the time.",
-    "The push of air on 1 square centimetre of your skin is about 10 newtons, the weight of a 1 kilogram bag of sugar. It is the sum of all the bumps.",
-    "A flying molecule, bumped 7 billion times a second, travels a zigzag route that gets it nowhere fast."
-   ],
-   "perspectives": [],
-   "one_view": "The speeds and bump rates follow from temperature and are agreed. How they were first worked out is in the Class 4 lesson 'Molecules'.",
-   "art": "A zigzag path of a single air molecule through a crowd of other molecules, with the distance between bumps marked as 70 nanometres.",
-   "context": "This card gives the numbers for how fast molecules move and how often they bump."
-  },
-  {
-   "concept": "A bump is two clouds pushing, and a reaction needs a rare bump hard enough to climb a hill of energy",
-   "status": "defined",
-   "definition": "To react, two molecules must come close enough to swap or share electrons. As they come close, their electron clouds push each other back, so the bump needs enough energy to get over a hill. The height of that hill is called the activation energy.",
-   "description": "Think of a ball rolling at the top of a hill. A slow ball rolls back. A fast ball goes over. Molecules are like that. Chemists measure the hill in kilojoules, a unit of energy, for a big crowd of molecules called a mole. Take a hill of 50 kilojoules for each mole. At 27 °C, only about 2 bumps in every billion are energetic enough. At 37 °C, it is about 4 in a billion. So 10 degrees of heat doubled the bumps that count. A hill of 100 kilojoules is far harder. Only about 4 bumps in a billion billion are energetic enough. A given molecule would wait about a year.",
-   "examples": [
-    "A molecule meets 7 billion others each second. With a 50 kilojoule hill, about 14 of those bumps are energetic enough each second. With a 100 kilojoule hill, about 1 bump in a year.",
-    "A hill twice as high is not twice as slow. It is about half a billion times slower.",
-    "Wood in air has a hill so high that it does not burn by itself at room temperature. A match gives the first bumps enough energy."
+    "Saliva holds an enzyme that breaks starch into sugars. Chew a bite of plain rice or roti for a minute or two, and the taste begins to turn sweeter.",
+    "Many adults in India, as in many parts of the world, make less of the enzyme lactase, which breaks down milk sugar, than children do.",
+    "In 1965 David Phillips and his colleagues in London found the shape of an enzyme called lysozyme. It was the first enzyme whose shape was known, and it has a groove where its partner molecule lies."
    ],
    "perspectives": [
     {
-     "who": "Svante Arrhenius, Sweden, 1889",
-     "explanation": "He showed that reaction rates rise very fast with temperature, as if molecules had to climb an energy hill first. The idea of the hill came from earlier work by J. H. van 't Hoff."
+     "who": "Emil Fischer, 1894, with the picture of a lock and key",
+     "explanation": "The pocket already has the shape of its partner molecule, as a lock has a shape that suits one key."
     },
     {
-     "who": "Henry Eyring, Michael Polanyi and M. G. Evans, 1935",
-     "explanation": "They said that the top of the hill is a real, fleeting arrangement of atoms, called the transition state. Their idea turned the hill from a fitted curve into a picture of what atoms do."
+     "who": "Daniel Koshland, 1958, with the picture of a hand and glove",
+     "explanation": "The pocket changes shape as its partner enters. The fit is made by the meeting, as a glove takes shape round a hand."
+    },
+    {
+     "who": "Biochemists from about 2000, who call their view conformational selection",
+     "explanation": "The enzyme is always moving through several shapes. The partner catches the one shape that fits. Other enzyme molecules then settle into that shape too."
     }
    ],
-   "art": "A rolling ball, drawn at three speeds, with only the fastest one getting over a hill, and a thermometer beside it showing more fast balls when it is warmer.",
-   "context": "This card puts numbers on why only rare bumps cause reactions, and why heat helps."
+   "art": "Three drawings of an enzyme and a molecule, a rigid lock and key, a pocket that closes around the molecule, and a wobbling enzyme with the molecule catching one of its shapes.",
+   "context": "This card brings the two needs of a reaction together: an enzyme supplies the aim and lowers the hill."
   },
   {
-   "concept": "Even an energetic bump does nothing unless the molecules meet the right way round",
+   "concept": "One molecule in your eye changes shape when the smallest amount of light hits it, and that starts the signal for seeing",
    "status": "defined",
-   "definition": "A reaction usually needs particular parts of two molecules to meet. A bump on the wrong side bounces off, even if it has enough energy.",
-   "description": "Think of a key and a lock. A key pushed hard at the wrong end of the lock opens nothing. Take a molecule with one reactive end. A bump at the other end is wasted. In small, simple molecules, a good share of bumps may come the right way round. In big molecules, the reactive spot may be a small patch, so perhaps only 1 bump in a thousand, or in a million, is aimed right. This is why a reaction can be slow even when many bumps carry enough energy. So shape matters twice. It decides who can meet, and it decides which meetings work.",
-   "examples": [
-    "A zip closes only when the teeth meet in line. A hard pull sideways does not close it.",
-    "A helper protein called an enzyme holds two molecules in a pocket, with the right ends together, so that the bump is always aimed right. Enzymes get their own card later.",
-    "Two people can shake hands only when each offers the right hand. Two left hands, however firmly pushed, will not do it."
-   ],
-   "perspectives": [],
-   "one_view": "The idea is agreed. For each reaction, the share of well-aimed bumps is found by experiment.",
-   "art": "Two molecules drawn with one reactive end each, bumping at three angles, with only the one where the reactive ends touch marked with a tick.",
-   "context": "This card adds the second condition that a bump must meet, besides having enough energy."
-  },
-  {
-   "concept": "Inside a bump, bonds break and form in a few hundred femtoseconds, and flashes of laser light have filmed it",
-   "status": "defined",
-   "definition": "A femtosecond is one millionth of a billionth of a second. The middle of a reaction lasts only a few hundred of them.",
-   "description": "How can anyone see bonds break and form, when it takes only a few hundred femtoseconds? In 1987 Ahmed Zewail, an Egyptian-American chemist at the California Institute of Technology, watched a molecule of iodine cyanide fall apart. He used two flashes of laser light, each lasting about a hundred femtoseconds or less. A laser makes a narrow beam of one colour. The first flash started the break. The second flash, sent a tiny moment later, showed how far the pieces had moved. By changing the gap between flashes, he made a film of one break-up, frame by frame. The bond let go in around 200 femtoseconds. For this he won the 1999 Nobel Prize in Chemistry. Before this, many chemists thought a reaction was too quick ever to be seen.",
-   "examples": [
-    "In one femtosecond, light travels only 0.3 micrometres, less than the width of a bacterium.",
-    "A femtosecond is to one second as one second is to about 32 million years.",
-    "In 2013, researchers at Berkeley used a sharp tip to take pictures of molecules before and after a reaction. The atoms had moved to new places."
-   ],
-   "perspectives": [],
-   "one_view": "The timing is measured. Whether the top of the energy hill is a thing, or only a point on a graph, is argued by specialists.",
-   "art": "A film strip of a molecule breaking in two, in six frames, with a laser flash above the first and second frames and the times marked in femtoseconds.",
-   "context": "This card shows how long the middle of a reaction lasts, and how it was filmed."
-  },
-  {
-   "concept": "One molecule in your eye changes shape when a single packet of light hits it, and that starts the signal for seeing",
-   "status": "defined",
-   "definition": "Retinal is a molecule in your eye that is kinked in the dark. It straightens when it takes in one packet of light, which is the smallest amount of light there can be. That change of shape starts a message to the brain.",
-   "description": "At the back of your eye, each light-sensing cell holds millions of copies of a protein called rhodopsin. In the middle of each sits a molecule of retinal, which the body makes from vitamin A. In the dark, retinal is kinked. When one packet of light hits it, the kink straightens in around 200 femtoseconds. That is one of the fastest known reactions in nature. The straight shape no longer fits its protein pocket, so the protein changes shape too. A chain of changes follows, and it ends in a nerve signal. A rod cell can respond to a single packet of light. This is why vitamin A matters for seeing in dim light.",
+   "definition": "Retinal is a molecule in the eye that is kinked in the dark. Retinal straightens when it takes in one packet of light, which is the smallest amount of light there can be. That change of shape starts a message to the brain.",
+   "description": "Shape meeting shape is also how a body senses the world. Start with seeing. At the back of your eye, each light-sensing cell holds millions of copies of a protein called rhodopsin. In the pocket of each sits a small molecule called retinal, which the body makes from vitamin A. In the dark, retinal is kinked. Light comes in smallest amounts, called packets. When one packet of light hits retinal, the kink straightens, in roughly two hundred femtoseconds. This is one of the fastest reactions known in nature. The straight shape no longer fits the pocket, so the protein changes shape too. A chain of changes follows and ends in a nerve signal. This is why vitamin A matters for seeing in dim light.",
    "examples": [
     "The body makes vitamin A from the orange colour in papaya, mango and carrots, and in leaves such as drumstick leaves.",
     "A bee's eye uses the same kind of retinal with different proteins, so it sees ultraviolet light that human eyes cannot.",
@@ -326,54 +395,27 @@
    "perspectives": [],
    "one_view": "The first step is measured and agreed. How later nerve signals become the experience of seeing is not known. Science has no final answer to why there is any inner experience.",
    "art": "A kinked retinal molecule on the left, a packet of light arriving, and a straightened retinal on the right, inside a drawn rod cell at the back of an eye.",
-   "context": "This card shows a shape change that starts the sense of seeing, and links reactions to light."
-  },
-  {
-   "concept": "An enzyme is a protein with a pocket that holds two molecules the right way round, and models of how the pocket fits are still debated",
-   "status": "debated",
-   "definition": "An enzyme is a protein that speeds up one reaction by holding the molecules in a pocket of the right shape. How exactly the pocket fits its partner is still debated.",
-   "description": "Remember that a reaction needs a bump that is strong enough and aimed right. An enzyme helps with the aim. Take carbonic anhydrase, an enzyme in your red blood cells that helps carbon dioxide join water. One enzyme molecule can handle about a million carbon dioxide molecules every second. Without it, the same change would take tens of seconds, far too slow to clear your breath. It works by gripping the molecules in the right position, so that every bump is aimed right. Exactly how the pocket fits its partner is still debated, and the three pictures below show the main ideas.",
-   "examples": [
-    "Saliva holds an enzyme that breaks starch into sugars. Chew a bite of rice or roti for a minute, and it begins to taste sweeter.",
-    "Many adults in India, as in many parts of the world, make less of the milk-sugar enzyme lactase than children do.",
-    "In 1965, David Phillips and his colleagues in London showed the shape of lysozyme. It was the first enzyme whose shape was found, and it has a groove where the sugar chain lies."
-   ],
-   "perspectives": [
-    {
-     "who": "Emil Fischer, 1894, lock and key",
-     "explanation": "The pocket has the shape of its partner molecule already, as a lock has a shape that suits one key."
-    },
-    {
-     "who": "Daniel Koshland, 1958, induced fit",
-     "explanation": "The pocket changes as its partner enters. The fit is made by the meeting, like a hand shaping a glove."
-    },
-    {
-     "who": "Biochemists who favour conformational selection, from about 2000",
-     "explanation": "The enzyme is always moving through several shapes. The partner catches the shape that fits it, and the balance then moves towards that shape."
-    }
-   ],
-   "art": "Three drawings of an enzyme and a molecule, a rigid lock and key, a pocket that closes around the molecule, and a wobbling enzyme with the molecule catching one of its shapes.",
-   "context": "This card brings shape, bumping and speed together in the most important helper in living cells."
+   "context": "This card shows a change of shape in one molecule starting the sense of sight."
   },
   {
    "concept": "Smell begins when a smell molecule fits receptors in the nose, and the nose reads a pattern",
    "status": "defined",
    "definition": "Smell begins when a molecule fits a receptor, a protein in the nose. Many smell molecules light up several receptors at once.",
-   "description": "People have hundreds of kinds of working receptors. One smell molecule lights up several of them at once, in a pattern. The nose reads the pattern, as a keyboard reads a chord. In 1991 Linda Buck and Richard Axel found the genes that build the receptors. They won the 2004 Nobel Prize for it.",
+   "description": "Smell works by fit as well. High inside the nose sit proteins called receptors, each with a pocket. People have roughly four hundred kinds of working smell receptor. A smell molecule in the air drifts into the nose and fits some of these pockets. One kind of smell molecule does not fit just one kind of receptor. It fits several kinds, some well and some poorly. So each smell lights up its own pattern of receptors. The brain reads the pattern, as an ear reads a chord of several notes played together. In 1991 Linda Buck and Richard Axel found the genes that build the smell receptors. They received the Nobel Prize in 2004.",
    "examples": [
     "Jasmine flowers give out dozens of kinds of molecule, including linalool, benzyl acetate and indole. Indole smells of flowers when faint and of dung when strong.",
     "A cold blocks your nose and dulls smell, because the molecules cannot reach the receptors."
    ],
    "perspectives": [],
    "art": "A nose with receptors drawn as pockets of different shapes, a jasmine flower giving out several molecules, and a keyboard chord drawn beside the pattern of lit pockets.",
-   "context": "This card says how a smell begins, as a pattern of lit receptors.",
+   "context": "This card shows that smell begins with molecules fitting receptor proteins, and that a smell is a pattern.",
    "one_view": "That smell begins with a molecule fitting receptors is agreed. The next card says what scientists still argue about."
   },
   {
    "concept": "Scientists still argue about what a smell receptor reads: the shape of the molecule, its wiggle, or both",
    "status": "debated",
    "definition": "Scientists agree that smell begins with a molecule fitting a receptor. They do not agree on what exactly the receptor reads in the molecule.",
-   "description": "One idea says the receptor reads the shape. A molecule then smells as its shape allows it to fit. Another idea says the receptor also feels how the molecule wiggles. Malcolm Dyson put this in 1928, and Luca Turin revived it in 1996. Here is a test. Swap hydrogen in a molecule for a heavier kind, called deuterium. The shape stays the same and the wiggle changes. Some tests find that people and insects tell the two apart. Other tests find that they do not.",
+   "description": "What exactly does a smell receptor read in a molecule? One idea says the receptor reads shape. A molecule smells as it does because of the pockets it fits. A second idea says the receptor also senses how the molecule wiggles. Malcolm Dyson suggested this in 1928, and Luca Turin revived it in 1996. Here is a test. Swap the hydrogen atoms in a smell molecule for deuterium, a heavier kind of hydrogen. The shape stays the same, and the wiggles become slower. If the two versions smell different, wiggle must matter. Some tests find that people and insects can tell the two apart. Other tests find that they cannot. So the question is open.",
    "examples": [
     "In 2014 researchers said people can tell apart more than a trillion smells. Others later said the sums were wrong, and the true number may be far smaller."
    ],
@@ -392,13 +434,13 @@
     }
    ],
    "art": "Two smell molecules with the same shape but a different wiggle, drawn as springs, beside a nose.",
-   "context": "This card says what scientists agree on and what they argue about in smell."
+   "context": "This card gives a live disagreement among scientists about how smell works, with a test that could settle it."
   },
   {
    "concept": "A chilli burns and mint cools because their molecules fit sensors that report temperature",
    "status": "defined",
-   "definition": "Your skin and mouth have sensor proteins that open when they feel heat above about 43 °C. Capsaicin, the molecule in chillies, fits the same sensor and opens it, so the brain gets a message of 'hot'.",
-   "description": "Capsaicin is the molecule that makes chilli hot. It fits a sensor called TRPV1, which normally opens in heat above about 43 °C. So when capsaicin fits, the sensor sends the same message as a hot drink, though nothing is hot. Menthol, from mint, fits a different sensor, TRPM8, which opens in cool air. So mint feels cool though the air has not changed. David Julius and Ardem Patapoutian shared the 2021 Nobel Prize in Physiology or Medicine for finding the sensors for heat, cold and touch. Birds have a TRPV1 that capsaicin does not fit, so they eat chillies without a burn.",
+   "definition": "Your skin and mouth have sensor proteins that open when they are heated above about 43 °C. Capsaicin, the molecule in chillies, fits the same sensor and opens it, so the brain gets the message 'hot'.",
+   "description": "Your mouth and skin hold a sensor protein that opens when heated above about 43 °C. Scientists call it TRPV1. When the sensor opens, a nerve sends the brain a message: hot. Capsaicin is the molecule that gives a chilli its bite. Capsaicin fits this same sensor and opens it. So the brain gets the same message as from a scalding drink, though nothing is hot. Menthol, the molecule in mint, fits a different sensor, called TRPM8, which opens in the cold. So mint feels cool, though nothing is cold. Birds have a heat sensor of a slightly different shape, which capsaicin does not fit. A bulbul can eat a chilli and sense no burn. David Julius and Ardem Patapoutian shared a Nobel Prize in 2021 for finding these sensors.",
    "examples": [
     "Water does not wash away the burn, because capsaicin dissolves in fat and not in water. Curd, milk or ghee works better, which is why raita goes with spicy food.",
     "The same sensor warns you when a lamp is too hot to touch, so a chilli can make a mouth sweat.",
@@ -415,32 +457,17 @@
     }
    ],
    "art": "A chilli and a mint leaf, each with an arrow to a different drawn lock-shaped sensor in a skin, and labels showing that one opens to heat and one to cool air.",
-   "context": "This card shows how a shape that fits a sensor can create a feeling, using a chilli and a mint leaf."
+   "context": "This card shows that a feeling of heat or cold can come from a molecule's shape fitting a sensor."
   },
   {
-   "concept": "Wandering by bumps is slow over long distances: twice as far takes four times as long",
+   "concept": "Computers can follow molecules bump by bump, though exact sums are possible only for the smallest ones",
    "status": "defined",
-   "definition": "A molecule bumped about at random wanders. Twice the distance takes four times as long, and three times the distance takes nine times as long. Scientists say the distance grows as the square root of the time.",
-   "description": "A protein in a cell is bumped from every side, so it wanders. This is called a random walk. A typical protein crosses 1 micrometre, the width of a small bacterium, in about 0.05 second. 1 millimetre is 1,000 times farther, so it takes 1,000 × 1,000 times longer, about 14 hours. 1 metre is the length of a nerve cell running down to the foot. It would take about 1,600 years. So living beings do not rely on wandering for long distances. They use pipes, such as blood vessels. They use tracks inside nerve cells, along which small motors carry cargo. Bumping is good for short trips and terrible for long ones.",
+   "definition": "The rules of the very small world, called quantum rules, say exactly how electrons settle around atoms. The sums can be done exactly only for a few electrons. For bigger molecules, chemists use careful shortcuts.",
+   "description": "Can a computer work out all of this from the rules alone? The rules of the very small world are called quantum rules. They say exactly how electrons settle around the centres of atoms. But the sums grow huge very fast. For a hydrogen molecule, with 2 electrons, they can be done to many digits. For water, with 10 electrons, they can be done very well. For a protein with tens of thousands of atoms, exact sums are beyond the fastest computers. So chemists mix methods. They use careful quantum sums only for the small part where a reaction happens. They treat all the rest as balls joined by springs. Martin Karplus, Michael Levitt and Arieh Warshel received the 2013 Nobel Prize in Chemistry for this mix.",
    "examples": [
-    "A drop of ink in still water takes about a day to spread across 1 centimetre.",
-    "Cells are small partly because of this rule. A cell that was 1,000 times wider would take a million times longer to move things across.",
-    "A banyan tree sends water through long pipes, since a walk of molecules alone would take years to reach the top."
-   ],
-   "perspectives": [],
-   "one_view": "The sums follow from the work of Albert Einstein in 1905 and Jean Perrin's tests. How they showed that molecules are real is told in the Class 4 lesson 'Molecules'.",
-   "art": "A wandering path of a single protein in a cell, with a ruler showing 1 micrometre and a scale of times, 0.05 seconds for 1 micrometre, 14 hours for 1 millimetre.",
-   "context": "This card explains why cells are small and why living things need pipes and tracks."
-  },
-  {
-   "concept": "Computers can follow molecules bump by bump, but exact sums are possible only for the smallest ones",
-   "status": "defined",
-   "definition": "Quantum rules say exactly how electrons settle around nuclei, but solving them exactly is possible only for a few electrons. For bigger molecules, chemists use clever approximations.",
-   "description": "Quantum rules are the rules of the very small world. They say exactly how electrons settle round nuclei, but the sums can be done exactly only for a few electrons. For a hydrogen molecule, with 2 electrons, the sums can be done to many digits. For water, with 10 electrons, they can be done very well. For a protein with tens of thousands of atoms, they are impossible to do exactly, even on the world's fastest computers. So chemists mix methods. They treat the busiest part, where a reaction happens, with careful quantum sums. They treat the rest as simple balls joined by springs. In 2013 Martin Karplus, Michael Levitt and Arieh Warshel won the Nobel Prize in Chemistry for this mix. A simulation shows what its rules predict, and it must still be checked against an experiment.",
-   "examples": [
-    "India's PARAM computers are big computers of the kind used for such sums. The Centre for Development of Advanced Computing in Pune has built them since 1991 CE.",
+    "India's PARAM computers are big machines of the kind used for such sums. The Centre for Development of Advanced Computing in Pune has built them since 1991.",
     "Groups at the Indian Institute of Science in Bengaluru, such as its Molecular Biophysics Unit, study proteins with computer simulations.",
-    "A weather forecast is a simulation too. It is useful and still wrong sometimes."
+    "A weather forecast is a simulation too. It is useful, and it is still wrong sometimes. A simulation of molecules must likewise be checked against an experiment."
    ],
    "perspectives": [
     {
@@ -453,7 +480,7 @@
     }
    ],
    "art": "A protein drawn as a large grey ball of strings, with one small bright pocket inside a circle marked quantum and the rest marked balls and springs.",
-   "context": "This card says how far exact sums can go for molecules, and what a simulation is."
+   "context": "This card says what computers can and cannot work out about molecules, and why experiments still decide."
   }
  ],
  "agreed": [
@@ -464,6 +491,10 @@
   {
    "text": "Chemists have tied a single molecule into a trefoil knot in the laboratory.",
    "evidence": "In 1989 Jean-Pierre Sauvage and his colleagues in Strasbourg made a molecule in the shape of a trefoil knot, the simplest knot. They used a metal ion to guide the strands. Knots also form naturally in DNA and proteins, and the cell has enzymes that untangle them. Sauvage shared the 2016 Nobel Prize in Chemistry."
+  },
+  {
+   "text": "X-ray spots showed that DNA is a double twist, like a ladder wound round a pole.",
+   "evidence": "DNA is the long molecule that carries the instructions of living beings. In 1952 Rosalind Franklin and her student Raymond Gosling, in London, took a very sharp X-ray picture of DNA fibres. The cross of spots in the picture is the mark of a twisted shape. James Watson and Francis Crick used her measurements in their 1953 model. Franklin died in 1958, and the Nobel Prize of 1962 went to Watson, Crick and Maurice Wilkins."
   }
  ],
  "challenging": [
@@ -484,12 +515,12 @@
    "context": "Scientists agree that tunnelling happens. They do not agree on how much it speeds up life's reactions."
   },
   {
-   "claim": "A molecule has a shape in the strict sense of quantum theory.",
-   "who": "R. G. Woolley and others who studied the foundations of chemistry from the 1970s",
-   "for": "X-ray pictures, infrared and the touch of a sharp tip all show molecules with shapes, and the shapes are used to predict what happens.",
-   "against": "In the exact quantum sums, a molecule is not a fixed arrangement of atoms. The shape appears only when the nuclei are treated as fixed and the molecule is in contact with its surroundings. Why does a sugar molecule have one handedness and not a quantum mixture of both? This is called Hund's paradox, after Friedrich Hund in 1927.",
+   "claim": "A molecule always has one fixed shape of its own.",
+   "who": "Most working chemists, and every ball-and-stick model",
+   "for": "X-ray pictures, infrared fingerprints and the touch of a sharp tip all show molecules with shapes. Chemists use those shapes to predict what will happen, and the predictions work.",
+   "against": "R. G. Woolley and others, from the 1970s, pointed to the exact sums of the very small world. In those sums a molecule by itself is not a fixed arrangement of atoms. A shape appears only when the molecule is in touch with its surroundings. Friedrich Hund asked in 1927 why a handed molecule stays left-handed, and does not become a blend of left and right. That puzzle is called Hund's paradox.",
    "status": "debated",
-   "context": "This is a hard question that even specialists find difficult. It is here to show that a picture every chemist uses has open questions behind it."
+   "context": "Even specialists find this question hard. It is here to show that a picture every chemist uses has open questions behind it."
   }
  ],
  "big_questions": [
@@ -504,7 +535,7 @@
    "hint": "Think of a long-exposure photograph of a dancer, and ask what the picture shows."
   },
   {
-   "q": "Quantum theory by itself does not pick out one shape for a molecule. So where does a shape come from?",
+   "q": "The exact sums of the very small world do not pick out one shape for a molecule left all alone. So where does a shape come from?",
    "kind": "deep",
    "hint": "Think about what a molecule is touching all the time, and what that might do to it."
   },
@@ -537,6 +568,11 @@
    "q": "When two molecules bump and react, the new molecule belongs to neither. Is it made by one of them, or by the meeting?",
    "kind": "big",
    "hint": "Think of a clap, and ask which hand makes the sound."
+  },
+  {
+   "q": "Your left hand and your right hand have the same parts. What is the difference between them, and where is that difference kept?",
+   "kind": "deep",
+   "hint": "Try to describe the difference to someone on the phone, without using the words left and right."
   }
  ],
  "story": {
@@ -578,10 +614,10 @@
   ]
  },
  "how_we_found_out": {
-  "story": "In 1876 John Clough Thresh, an English pharmacist, obtained the burning molecule from chillies in almost pure form and named it capsaicin. For a century, many scientists thought it acted like any irritant, burning whatever it touched. In the 1970s and 1980s the Hungarian pharmacologist János Szolcsányi built on earlier work by Nicholas Jancsó. He argued that capsaicin acts on special sensors on some nerves and nowhere else. Few believed him. In 1997 a team led by David Julius in California tested the idea. They took thousands of genes from pain-sensing nerve cells and put them one group at a time into cells that never respond to capsaicin. They kept halving the group that worked. In the end they found a single gene. It built a sensor that opens to capsaicin and also to heat above about 43 °C. That explained why chilli feels hot. In 2021 Julius and Ardem Patapoutian shared the Nobel Prize in Physiology or Medicine for finding such sensors.",
-  "who": "John Clough Thresh, Nicholas Jancsó, János Szolcsányi, David Julius and Ardem Patapoutian",
-  "when": "1876 CE to 2021 CE",
-  "wrong_idea": "That capsaicin burns by irritating everything it touches, with no special sensor."
+  "story": "Why does a chilli burn? For about a hundred years the usual answer was wrong. In 1876 John Clough Thresh, an English pharmacist, drew the burning molecule out of chillies in almost pure form and named it capsaicin. Most scientists then thought capsaicin acted like any harsh chemical, hurting whatever it touched. It fitted what they saw: red skin, watering eyes. In Hungary, Nicholas Jancsó and later János Szolcsányi noticed something odd. Capsaicin acted only on certain nerves. Through the 1970s and 1980s Szolcsányi argued that those nerves carry a special sensor. Few believed him. In 1997 a team led by David Julius in California tested the idea. They took thousands of genes from pain-sensing nerve cells. They put the genes, a group at a time, into cells that never respond to capsaicin. They kept halving the group that worked, until one gene was left. That gene builds a sensor that opens to capsaicin, and also to heat above about 43 °C.",
+  "who": "John Clough Thresh, Nicholas Jancsó, János Szolcsányi and David Julius",
+  "when": "1876 to 1997",
+  "wrong_idea": "That capsaicin burns by harming everything it touches, with no special sensor. It was believable because chilli on skin looks and feels like a burn."
  },
  "roots": {
   "context": "You have seen that a shape comes from a balance of pushes, and that a bump needs the right shape and enough energy. Now we ask what shapes and meetings tell us about ourselves and the world.",
@@ -682,47 +718,64 @@
    "J. J. Tewksbury and G. P. Nabhan, 'Directed deterrence by capsaicin in chillies', Nature, 2001",
    "C. Bushdid and others, 'Humans can discriminate more than 1 trillion olfactory stimuli', Science, 2014",
    "R. G. Woolley, 'Must a molecule have a shape?', Journal of the American Chemical Society, 1978",
-   "J.-P. Sauvage and C. Dietrich-Buchecker, synthesis of a molecular trefoil knot, 1989"
+   "J.-P. Sauvage and C. Dietrich-Buchecker, synthesis of a molecular trefoil knot, 1989",
+   "L. Pasteur, memoir on the mirror-image crystals of tartrates, Annales de Chimie et de Physique, 1848",
+   "K. Lonsdale, 'The structure of the benzene ring in hexamethylbenzene', Proceedings of the Royal Society A, 1929",
+   "R. E. Franklin and R. G. Gosling, 'Molecular configuration in sodium thymonucleate', Nature, 1953"
   ]
  },
  "playtest": {
-  "note": "The main investigation uses a ball of crumpled paper about 8 cm across, wrapped in plain paper and taped, a felt pen, six round stickers or dots, string, a ruler, and later beads and paper straws for bead-and-straw models of methane, ammonia, water and carbon dioxide. No chemicals are used, and it works in any flat in any season. The child predicts the shape for 4 dots, then tests it. The check is simple. Hold a string between two dots and read the gap. Measured along the surface with string, the six gaps of the pyramid come out about equal, near 0.30 of a lap. In a flat square round the middle, the sides are 0.25 of a lap and the diagonals 0.5, so the gaps are unequal and the shortest is shorter. Straight-line gaps give the same story, 1.63 radii for the pyramid and 1.41 for the square. A handmade ball is not a perfect sphere, so accept results within about 10 percent. The child does not know beforehand that the best spread of four dots is a pyramid and not a square. A parent should know that the bead models do not show electrons or lone pairs unless the child adds them. Written on paper and worked out by program, not yet tried at home. Check that a hand-made paper ball gives gaps within about 10 percent, and use a tennis ball if not. Fact check 12 Dec 2026: 27 items checked: 21 fine, 3 corrected, 3 softened, 0 removed, 0 left in doubt except the lists above. Checked on web pages: capsaicin (Thresh 1876, TRPV1 in 1997, birds' sensor, Julius's 2021 Nobel Prize). Corrected: the lap-of-string numbers in this note (they are measured along the surface), the vitamin A wording (the body makes it from carotene), and the capsaicin isolation wording. Softened: soap lifting capsaicin, the claim that oil molecules have no ends, and the six packets of light. Added: an allergy and sitting-down note for the roti and potato trial, a note that a straw cube needs 10 centimetre straws for diagonals and that the straw cutting is done by a grown-up, and a note that the marble and hill test needs a higher ramp for the 6 centimetre hill. The reaction-rate sums, random walk times, game, maths and answer keys were recomputed by program. Second fact check (12 Dec 2026): 28 confirmed, 4 corrected, 2 softened, 6 left.",
+  "note": "Deep part rewritten on 12 Dec 2026: the cards now run from shapes, to how molecules meet, to proteins and enzymes, to the senses. A card on left-hand and right-hand molecules was added. The main investigation uses a ball of crumpled paper about 8 cm across, wrapped in plain paper and taped, a felt pen, six round stickers or dots, string, a ruler, and later beads and paper straws for bead-and-straw models of methane, ammonia, water and carbon dioxide. No chemicals are used, and it works in any flat in any season. The child predicts the shape for 4 dots, then tests it. The check is simple. Hold a string between two dots and read the gap. Measured along the surface with string, the six gaps of the pyramid come out about equal, near 0.30 of a lap. In a flat square round the middle, the sides are 0.25 of a lap and the diagonals 0.5, so the gaps are unequal and the shortest is shorter. Straight-line gaps give the same story, 1.63 radii for the pyramid and 1.41 for the square. A handmade ball is not a perfect sphere, so accept results within about 10 percent. The child does not know beforehand that the best spread of four dots is a pyramid and not a square. A parent should know that the bead models do not show electrons or lone pairs unless the child adds them. Written on paper and worked out by program, not yet tried at home. Check that a hand-made paper ball gives gaps within about 10 percent, and use a tennis ball if not. Fact check 12 Dec 2026: 27 items checked: 21 fine, 3 corrected, 3 softened, 0 removed, 0 left in doubt except the lists above. Checked on web pages: capsaicin (Thresh 1876, TRPV1 in 1997, birds' sensor, Julius's 2021 Nobel Prize). Corrected: the lap-of-string numbers in this note (they are measured along the surface), the vitamin A wording (the body makes it from carotene), and the capsaicin isolation wording. Softened: soap lifting capsaicin, the claim that oil molecules have no ends, and the six packets of light. Added: an allergy and sitting-down note for the roti and potato trial, a note that a straw cube needs 10 centimetre straws for diagonals and that the straw cutting is done by a grown-up, and a note that the marble and hill test needs a higher ramp for the 6 centimetre hill. The reaction-rate sums, random walk times, game, maths and answer keys were recomputed by program. Second fact check (12 Dec 2026): 28 confirmed, 4 corrected, 2 softened, 6 left.",
   "main_investigation": "Spread the Points: why methane is a pyramid",
   "verify": [
    "Not seen on a page this pass (known from standard accounts): Sauvage's 1989 work (the unit text names only the 2016 Nobel Prize), and which Indian groups use such simulations and for what (the unit now says only that PARAM machines are of the kind used and that IISc groups study proteins by simulation). Checked and kept: IBM pentacene 2009, Berkeley 2013, Zewail 1987 (now 'about a hundred femtoseconds' for the flashes; about 200 femtoseconds for the break-up), AlphaFold 2020 and about 200 million structures in 2022, Ramachandran and Kartha 1954 and the 1963 plot, lysozyme 1965, Jancso 1949 and Szolcsanyi in the 1970s, Buck and Axel 1991, Dyson 1928 and Turin 1996, Bushdid 2014 and the 2015 dispute, and the 2013 Nobel Prize.",
    "Texts: the Ayurvedic six tastes with katu, Tao Te Ching 42 and Nagarjuna's Mulamadhyamakakarika chapter 1 need a reader of the text. Udana 6.4 is confirmed (the elephant tale; parts named pot, winnowing basket or fan, plough; the unit no longer says 'rope', which is not in that text).",
-   "Home trials not yet done: the lap-of-string numbers (for a lap of 25 centimetres, a pyramid gap near 7.6 centimetres and a flat square's side 6.25), the marble and hill start heights, the coin walks (averages near 1.5 and 3.1), the rice sweetness within 2 to 3 minutes of chewing, and the straw table that must hold a thick book 20 centimetres up with joined straws. The Hill, Aim, Go dice game is a simple model, since real reactions need far rarer bumps."
+   "Home trials not yet done: the lap-of-string numbers (for a lap of 25 centimetres, a pyramid gap near 7.6 centimetres and a flat square's side 6.25), the marble and hill start heights, the coin walks (averages near 1.5 and 3.1), the rice sweetness within 2 to 3 minutes of chewing, and the straw table that must hold a thick book 20 centimetres up with joined straws. The Hill, Aim, Go dice game is a simple model, since real reactions need far rarer bumps.",
+   "Added in the rewrite and written from memory, to check: Pasteur sorting mirror-image crystals in 1848; the two forms of carvone smelling of spearmint and of caraway; Kathleen Lonsdale 1929 on the flat benzene ring; Dorothy Hodgkin's penicillin and vitamin B12 structures and her 1964 Nobel Prize; Rosalind Franklin and Raymond Gosling's 1952 X-ray picture; the 2024 Nobel Prize in Chemistry for Hassabis and Jumper; living cells using 20 kinds of amino acid; about 400 kinds of working smell receptor in people; and the enzyme pocket 'lowering the hill'."
   ],
   "flashcard_words": [
    "molecule",
    "bond",
+   "valence electron",
    "electron group",
    "lone pair",
+   "double bond",
    "tetrahedron",
    "angle",
    "degree",
    "nanometre",
-   "femtosecond",
-   "picosecond",
+   "hydrogen bond",
+   "buckminsterfullerene",
+   "mirror image",
+   "tunnelling",
+   "infrared",
+   "X-ray",
+   "crystal",
+   "cryo-electron microscopy",
    "mean free path",
    "collision",
    "activation energy",
    "kilojoule",
-   "enzyme",
+   "mole",
+   "femtosecond",
+   "picosecond",
+   "laser",
+   "random walk",
+   "micrometre",
+   "diffusion",
    "protein",
    "amino acid",
-   "receptor",
-   "sensor",
+   "enzyme",
    "retinal",
    "vitamin A",
+   "receptor",
+   "sensor",
    "capsaicin",
    "menthol",
-   "diffusion",
-   "random walk",
+   "deuterium",
+   "quantum rules",
    "simulation",
-   "infrared",
-   "cryo-electron microscopy",
-   "buckminsterfullerene"
+   "DNA"
   ]
  },
  "terms": [

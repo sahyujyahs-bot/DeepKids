@@ -4,21 +4,23 @@
  "level": 5,
  "cards_mins": 15,
  "summary": {
-  "text": "People have changed their bodies and minds with tools for a very long time, from reading glasses to machines that keep a heart beating. Some changes give back what was lost, and others add something new, and the line between them keeps moving. Sport shows the problem most sharply, because rules must decide which kinds of help are fair. Notebooks and phones may even hold part of our memory. In this lesson you test tools and memory, and weigh what different people say, including disabled and Deaf people.",
+  "text": "Glasses help eyes to focus, and binoculars let the same eyes see a bird a kilometre away. Both are lenses, so why does one feel like ordinary help and the other like something extra? People have long added tools to their bodies and minds, from walking sticks to machines that keep a heart in time. In this lesson you test when a tool really helps, and whether a notebook changes what you remember. Then you weigh real arguments about sport, brain implants and gene changes, guided by the disabled and Deaf people who know these helpers best.",
   "art": "A row of everyday helpers on a wooden table: a pair of glasses, a notebook, a walking stick, a running blade, a phone and a small pacemaker, with a girl looking along the row."
  },
  "intro": {
-  "hook": "If your glasses help you see, are you upgraded? What about a runner with a blade, or a grandmother with a machine in her chest?",
-  "text": "In the Class 4 lesson on the medicine of tomorrow, you met implants and the idea of treatment and enhancement. This lesson asks where the line between them should go, and who gets to decide. You will race peas with fingers, spoons and chopsticks to see when a tool helps. You will test whether writing a list down changes what you remember. You will judge real sports rules about blades, altitude and coffee. You will meet a man who lived 43 years with machines keeping his heart going. And you will meet disabled people, Deaf people and designers who know these helpers from the inside, such as the makers of the Jaipur Foot.",
+  "hook": "Look around the room and count the things that let a body do more than a bare body can. Chappals? A pencil? Glasses? A phone? Which of them would you call an 'upgrade', and why not the others?",
+  "text": "Every person you know uses helpers. Some helpers give back something a body has lost or never had. Others add something no body has. This lesson asks where one kind ends and the other begins, and who should decide. You will race peas with fingers, a spoon and chopsticks. You will test your own memory with and without a list. You will judge real sports rules about blades, mountains and coffee. Disabled people and Deaf people use many of these helpers every day. They are the experts on their own bodies, so their views lead this lesson.",
   "art": "A girl at a table with two bowls of dried peas, a pair of chopsticks and a spoon, and a stopwatch on a phone beside her."
  },
  "outcomes": [
-  "Place changes to the body and mind on a line from fixing to boosting, and explain why the line keeps moving.",
-  "Explain how a pacemaker takes over the timing of a heartbeat, and what Arne Larsson's 26 pacemakers showed.",
-  "Test how a tool changes a task, and explain why a tool can help one job and hurt another.",
-  "Describe the idea that a notebook or phone can be part of a mind, and test how notes change memory.",
-  "Explain why sport allows some boosts and bans others, using red blood cells, altitude tents and running blades.",
-  "Weigh different views on upgrading people, including fairness, natural gifts and the views of Deaf and disabled people. They are the experts on their own bodies."
+  "You will be able to place helpers on a line from restoring to adding, and say why that line keeps moving.",
+  "You will be able to explain how a pacemaker keeps a heart in time, and what Arne Larsson's 43 years with pacemakers showed.",
+  "You will find out why a tool can help one job and get in the way of another, by testing three tools yourself.",
+  "You will be able to explain why the people who use a helper are the experts on it, using the Jaipur Foot.",
+  "You will be able to describe the idea that a body is disabled by the world built around that body, and give an example.",
+  "You will find out what brain implants and gene changes can do today, and which questions about them are still open.",
+  "You will be able to say what the 'extended mind' idea claims about a notebook or a phone, and test how notes change memory.",
+  "You will be able to explain why sport allows some boosts and bans others, and weigh at least three views on what is fair."
  ],
  "terms": [
   {
@@ -144,416 +146,607 @@
  ],
  "explanations": [
   {
-   "concept": "Fixing and boosting sit on one line, not in two boxes",
-   "status": "idea",
-   "description": "Glasses fix eyes that cannot focus. Binoculars boost eyes that work well. Both use lenses, and they sit at two ends of one line. Many things fall in between. A bicycle carries a person about three times as fast as walking, and nobody calls a cyclist upgraded. A vaccine trains a healthy body to fight germs that the body has never met. Is that fixing or boosting? Coffee keeps tired people alert. Reading glasses at fifty fix a change that happens to nearly everyone, so is ageing a fault? The line also moves. Glasses were a wonder once and are ordinary now. Disabled people add that 'fixing' can sound as if a person is broken. Often it is the world that was built for one kind of body.",
+   "concept": "Every person uses helpers, and has done for a very long time",
+   "status": "defined",
+   "definition": "A helper, in this lesson, is anything a person adds to the body or mind that changes what that person can do.",
+   "description": "A bare human body can walk about 5 kilometres in an hour. On a bicycle the same body covers about 15. Chappals let feet cross a hot road. A walking stick gives a third point of balance. A pencil and paper let you keep a sum that is too long to hold in your head. Each of these is a helper. People have made helpers for at least tens of thousands of years, and so have some non-human animals. A crow may use a twig to pull an insect from a hole. So a person without any helper at all is very hard to find. The question in this lesson is not whether to use helpers. The question is which ones, for whom, and who decides.",
    "examples": [
-    "A hearing aid brings hearing back towards usual.",
-    "Night-vision goggles let soldiers see in the dark, which no eye can do.",
-    "A vaccine prepares a healthy body for a germ.",
-    "A bicycle takes a person about three times as fast as walking."
+    "A fisher in Rameswaram reads the sea with her eyes and repairs nets with a wooden needle.",
+    "A child counts on her fingers, then on beads, then with a pencil.",
+    "A New Caledonian crow shapes a twig into a hook to reach an insect."
+   ],
+   "perspectives": [],
+   "one_view": "That people and some other animals use tools is observed everywhere. What the tools mean for fairness is taken up in later cards.",
+   "art": "One child shown four ways: barefoot, in chappals, on a bicycle, and writing a long sum with a pencil.",
+   "context": "This card starts from what everyone already does: all of us use helpers. The rest of the lesson sorts them."
+  },
+  {
+   "concept": "Glasses: a helper so ordinary that nobody calls it an upgrade",
+   "status": "defined",
+   "definition": "Spectacles, or glasses, are lenses held before the eyes that bend light so that the eye can bring it to a sharp picture. They were first made in northern Italy near 1290 CE.",
+   "description": "Inside each eye is a clear lens that bends light to make a sharp picture at the back of the eye. In many eyes the picture forms a little too far forward or too far back, so things look blurred. A glass lens in front of the eye bends the light first, and the picture lands in the right place. About 700 years ago, craftsmen in northern Italy began to make such lenses for reading. In 1306 CE a preacher, Giordano da Pisa, said the craft was not yet twenty years old. Scribes and tailors could then keep working for many more years. Long before that, about 1,000 years ago, Ibn al-Haytham in Cairo had worked out how lenses and eyes form pictures.",
+   "examples": [
+    "A child sees the letters on the board clearly on the first day with glasses.",
+    "A tailor in Kanchipuram threads a fine needle at sixty with reading glasses on.",
+    "Without her glasses, the same tailor would have had to stop fine work years earlier."
+   ],
+   "perspectives": [],
+   "one_view": "Historians agree that reading glasses were first made in northern Italy near the end of the 1200s CE. The first maker's name is not known.",
+   "art": "A medieval scribe holding round lenses over a book, beside a modern girl in glasses reading a board.",
+   "context": "This card looks closely at one very old helper, and shows how a helper that once amazed people becomes ordinary."
+  },
+  {
+   "concept": "Two kinds of help: restoring something, and adding something new",
+   "status": "idea",
+   "definition": "Treatment (or therapy) is help that brings a working of the body back towards its usual range. Enhancement is help that takes a working beyond the usual range.",
+   "description": "Glasses bring blurred sight to the sharpness most eyes have. Binoculars take sharp sight far beyond what any eye can do. Both are lenses. Doctors and philosophers use two words for the difference. Help that restores a working of the body is called treatment. Help that adds something beyond the usual range is called enhancement, or in everyday talk an 'upgrade'. Many people say 'fixing' for the first kind. Disabled people point out a problem with that word. A thing that needs fixing is broken, and a person with a different body is not a broken person. So this lesson says restoring and adding. Even these two words assume there is one 'usual' body, and that is itself argued.",
+   "examples": [
+    "A hearing aid makes sounds louder for ears that pick up less, which is restoring.",
+    "Night-vision goggles show a dark forest that no human eye can see, which is adding.",
+    "A plaster cast holds a broken arm bone still while the bone heals, which is restoring."
    ],
    "perspectives": [
     {
      "who": "Norman Daniels, an American philosopher, 1985",
-     "explanation": "Treatment brings a person back to the normal working of the human body. That is a fair claim on doctors. Going beyond normal is a different kind of wish."
+     "explanation": "Treatment returns a person to the usual working of the human body, and everyone has a fair claim to that from doctors. Going beyond it is a different kind of wish."
+    },
+    {
+     "who": "Disability scholars such as Tom Shakespeare, a British researcher who is himself disabled",
+     "explanation": "'Usual' is decided by counting bodies, and bodies vary. Many disabled people want pain eased and doors opened, and do not want to be made 'usual'."
+    }
+   ],
+   "art": "A pair of glasses and a pair of binoculars side by side, the same eye drawn behind each, one arrow labelled 'restoring' and one labelled 'adding'.",
+   "context": "This card gives the two words the debate uses, and says why this lesson avoids the word 'fixing' for people."
+  },
+  {
+   "concept": "Restoring and adding are two ends of one slope, and the slope keeps shifting",
+   "status": "debated",
+   "description": "Try to sort a few helpers into the two kinds. A vaccine trains a healthy body to fight a germ whom the body has never met. Nothing was lost, so is that adding? Coffee keeps a tired driver alert. Reading glasses at fifty answer a change that comes to nearly every eye, so is ageing an illness? A bicycle triples walking speed, and nobody calls a cyclist upgraded. These helpers sit between the two ends. The ends are real, and the middle is a slope with no sharp step. The slope also shifts with time. Glasses were a wonder in 1300 CE and are ordinary now. So deciding where 'restoring' stops is a choice people make together. Looking harder at the helper will not settle it.",
+   "examples": [
+    "A vaccine: the body was healthy before and can now do something new.",
+    "A filter coffee before an exam: an ordinary drink that changes how alert a mind is.",
+    "Braces on teeth: partly for chewing well, partly for how a smile looks."
+   ],
+   "perspectives": [
+    {
+     "who": "Norman Daniels, 1985",
+     "explanation": "A line is still worth drawing, even if it is fuzzy. It tells a country which help every citizen can claim first."
     },
     {
      "who": "John Harris, a British philosopher, 2007",
-     "explanation": "There is no deep line. If it is good to make a sick person well, it can also be good to make a well person better."
+     "explanation": "There is no deep line at all. If it is good to make a sick person well, it can also be good to make a well person better."
+    },
+    {
+     "who": "Erik Parens, an American scholar of ethics",
+     "explanation": "People on both sides share more than they think. Both want people to flourish. They differ on whether to shape ourselves or to accept ourselves."
     }
    ],
-   "art": "A long line drawn across a page with glasses at the left end, binoculars at the right end and question marks over a vaccine and a cup of coffee in the middle.",
-   "context": "This card builds on the Class 4 idea of treatment and enhancement, and shows why the line between them is hard to draw."
+   "art": "A gentle slope across the page with glasses at the left foot, binoculars at the right top, and a vaccine, a coffee tumbler and a bicycle placed at different heights with question marks.",
+   "context": "This card shows why sorting helpers into two boxes fails, and why the sorting is a decision made by people."
   },
   {
-   "concept": "Glasses were one of the first lasting upgrades",
+   "concept": "A pacemaker keeps a heart in time from inside the body",
    "status": "defined",
-   "description": "Reading lenses became common in Italy about seven hundred years ago. On 23 February 1306, the preacher Giordano da Pisa told his listeners that eyeglasses had been invented less than twenty years earlier. He said he had spoken to the maker. Before glasses, people whose close-up sight faded with age could no longer read or sew fine work. With glasses, scribes, tailors and other close workers could keep working for many more years. Scholars far from Italy had also studied how lenses and eyes work. One was Ibn al-Haytham in Cairo, whose Book of Optics, about a thousand years old, was later translated into Latin. Today glasses are so common that few people think of them as an upgrade at all.",
+   "definition": "A pacemaker is a small machine placed inside the body that sends tiny electric pulses to the heart whenever the heart's own timing signal fails.",
+   "description": "Some helpers go inside the body. Your heart beats because a small patch of cells at its top gives a tiny electric signal about 70 to 100 times a minute. The signal spreads, and the heart muscle squeezes. In some people the signal is blocked on the way. The heart then beats too slowly, and the person may faint. A pacemaker is a sealed case about as big as a matchbox, placed under the skin near the shoulder. A thin wire runs from the case into the heart. The machine senses each beat. When a beat is late, the machine sends its own tiny pulse and the heart squeezes. If anyone faints and does not wake quickly, call 112.",
    "examples": [
-    "A grandmother threads a needle with her reading glasses on.",
-    "A child sees the board clearly after the first pair of glasses."
+    "A retired teacher in Kochi who fainted often has a pacemaker fitted and walks to the market again.",
+    "Arne Larsson of Sweden received the first fully implanted pacemaker in 1958 and lived 43 more years, with 26 pacemakers in all.",
+    "Vets have fitted pacemakers in dogs whose hearts beat too slowly."
    ],
    "perspectives": [],
-   "art": "A medieval scribe in a robe holding round glasses to his eyes over a book, beside a modern girl in pink glasses.",
-   "context": "This card shows that people have used tools to change what their bodies can do for centuries.",
-   "definition": "Spectacles are lenses held in front of the eyes to correct sight. They were first made in Italy, probably near Pisa, close to 1290 CE.",
-   "one_view": "Historians think spectacles were first made in northern Italy near the end of the 1200s. The maker is not known by name."
+   "one_view": "How a pacemaker works is agreed by heart doctors everywhere. The arguments in this lesson are about newer helpers.",
+   "art": "A heart with a small flat device under the collarbone, one thin wire running into the heart, and a steady line of beats on a screen.",
+   "context": "This card shows a machine sharing the work of a living organ for a lifetime. Hardly anyone calls this an upgrade."
   },
   {
-   "concept": "A pacemaker takes over the heart's own timing",
+   "concept": "A cochlear implant carries sound signals to the hearing nerve, and families choose differently",
+   "status": "debated",
+   "description": "Deep in each ear is a coiled tube called the cochlea. Cells there turn sound into signals for the hearing nerve. In many deaf people these cells do not send signals. A cochlear implant has a microphone worn behind the ear. A thin wire, placed in the cochlea by surgery, passes electric pulses to the nerve. What a person hears is different from usual hearing, and learning to use it takes years of practice. Some deaf children and adults choose one. Many others do not. They use a sign language, and belong to a community with its own jokes, poems and history. Such people often write Deaf with a capital D. Indian Sign Language is a full language. A government centre for teaching it opened in Delhi in 2015.",
+   "examples": [
+    "Under the government's ADIP scheme, some children in India receive an implant and therapy free at approved hospitals.",
+    "A Deaf family in Coimbatore signs at home, whether or not a child has an implant.",
+    "A child with an implant can also learn sign language, and many families choose both."
+   ],
+   "perspectives": [
+    {
+     "who": "The World Federation of the Deaf, which speaks for Deaf people's associations in many countries",
+     "explanation": "Every deaf child has a right to a sign language from birth. An implant may be offered. An implant must never replace sign language and the company of Deaf people."
+    },
+    {
+     "who": "Implant programmes such as the one at the Ali Yavar Jung National Institute in Mumbai",
+     "explanation": "Sound in the first years helps a child learn a spoken language and study with hearing classmates. So the State pays for implants and therapy for eligible children."
+    },
+    {
+     "who": "Deaf adults who grew up with implants",
+     "explanation": "Their reports differ. Some are glad of the implant, some stopped using it, and many say they needed sign language as well."
+    }
+   ],
+   "art": "Two children at a school gate: one with a small device behind her ear, both signing to each other and laughing.",
+   "context": "This card shows why a helper that looks like plain 'restoring' from outside is weighed very differently by the people concerned."
+  },
+  {
+   "concept": "The Jaipur Foot: a helper designed around how people really live",
    "status": "defined",
-   "description": "Each heartbeat starts with a tiny electric signal from a patch of starter cells in the heart. If that signal fails or is blocked, the heart beats too slowly and a person may faint. A pacemaker watches the heartbeat and sends its own tiny pulse when one is needed. The first fully implanted one went into Arne Larsson in Stockholm in 1958. It paced his heart 70 to 80 times a minute. Today doctors fit pacemakers in hospitals all over the world, and vets fit them in dogs. People with pacemakers live ordinary lives and have the device checked regularly. If anyone faints and does not wake up quickly, call 112.",
+   "definition": "The Jaipur Foot is a low-cost artificial foot of rubber and wood, first made in Jaipur in 1968. It bends at the ankle and can be worn without a shoe. An artificial body part is called a prosthesis.",
+   "description": "A helper is good only if it fits the life of the person using it. In the 1960s, artificial legs in India were copies of European ones. They had a stiff foot inside a closed shoe. People who lost a leg found they could not squat, sit cross-legged, walk barefoot in a field or enter a temple or mosque. Many left the limb at home. In 1968 in Jaipur, the craftsman Ram Chandra Sharma and the surgeon Dr P. K. Sethi made a foot of rubber and wood that bends like an ankle. They shaped it by watching and listening to the people who wore it. Since 1975 a Jaipur organisation, BMVSS, has fitted such limbs free. It reports more than seven lakh limbs.",
    "examples": [
-    "A grandfather who fainted often has a pacemaker fitted and walks to the market again.",
-    "A heart monitor shows a steady line of beats after the pacemaker starts."
+    "A farmer near Jaipur squats to plant, walks barefoot through wet fields and climbs a tree on his Jaipur Foot.",
+    "The dancer Sudha Chandran of Kerala lost a leg after a road accident in 1981, and returned to the Bharatanatyam stage on a Jaipur Foot.",
+    "The foot costs a small fraction of the price of an imported limb."
    ],
    "perspectives": [],
-   "art": "A heart with a small round device below it and two thin wires running into the heart muscle, with small sparks at their tips.",
-   "context": "This card explains how a machine can do one job of a living organ, which the story of Arne Larsson tells in full.",
-   "definition": "A pacemaker is an implanted machine that sends small electric pulses to the heart, so that it beats at a steady rate.",
-   "one_view": "Doctors agree on how pacemakers work. The debate is about newer devices, not this one."
+   "one_view": "The history and design of the Jaipur Foot are well recorded by BMVSS and by museums of science. The count of limbs is the organisation's own.",
+   "art": "A workbench in Jaipur with a rubber and wood foot, a craftsman bending its ankle, and a farmer squatting comfortably beside it.",
+   "context": "This card shows that the wearer's own life decides what a good helper is. A helper that looks advanced can still fail that test."
   },
   {
-   "concept": "A cochlear implant carries sound to the hearing nerve, and families choose differently",
-   "status": "debated",
-   "description": "A cochlear implant has a microphone and processor worn outside the ear. A thin wire, placed by surgery in the cochlea (the coiled part of the inner ear), carries electric pulses to the hearing nerve. What a person hears through it is different from hearing without help, and learning to use it takes time and therapy. Some deaf children and adults choose one. Many Deaf people use a sign language and see Deaf life as a culture, not something to repair. In India, the government's ADIP scheme pays for implants and years of therapy for some eligible children at approved hospitals. Indian Sign Language is a language of its own. The first voice in the choice is the child's and the family's, with doctors and Deaf adults to talk to.",
-   "examples": [
-    "A child may wear a hearing aid first, and be offered an implant if the aid gives little help.",
-    "A Deaf family can use sign language at home whether or not a child has an implant."
-   ],
-   "perspectives": [
-    {
-     "who": "The World Federation of the Deaf, an organisation of Deaf people's associations",
-     "explanation": "Every deaf child has a right to learn a sign language from birth. Devices such as implants may be offered, but must not replace sign language and the company of other Deaf people."
-    },
-    {
-     "who": "Cochlear implant programmes, such as the one run through the Ali Yavar Jung National Institute of Speech and Hearing Disabilities in Mumbai",
-     "explanation": "Early sound can help a child learn spoken language and join a school with hearing classmates. So the government pays for implants and therapy for eligible children."
-    }
-   ],
-   "art": "A small device behind a child's ear, and a second child signing to a friend beside her.",
-   "context": "This card shows a device that works with a sense organ, and why families and Deaf people weigh it in different ways."
-  },
-  {
-   "concept": "A device can add a sense the body never had",
-   "status": "idea",
-   "description": "Neil Harbisson was born with achromatopsia, so he sees only shades of grey. Since 2004 he has worn an antenna that curves over his head from the back of his skull. A sensor at its tip reads the colour in front of him. It turns the colour into a buzz that he hears through the bone of his skull. He says he now hears colours, and the antenna can also pick up infrared and ultraviolet light, which no human eye sees. A bioethics committee refused to approve the operation, so a doctor did it without giving a name. Harbisson has said that he had weeks of headaches and months of learning to use the antenna.",
-   "examples": [
-    "A red tomato sounds to Harbisson like one musical note, and a blue sky like another.",
-    "A thermal camera shows differences in heat that no eye can see."
-   ],
-   "perspectives": [
-    {
-     "who": "Neil Harbisson, an artist",
-     "explanation": "He has said that the antenna is not a gadget he uses. He says he is technology."
-    },
-    {
-     "who": "The bioethics committee that Harbisson asked, as he and the BBC tell it",
-     "explanation": "He says the committee refused because the antenna does not repair a sense and goes beyond the usual human range. Operations on healthy bodies carry risks."
-    }
-   ],
-   "art": "A young man with a thin antenna curving over his head, looking at a red tomato, with musical notes drifting from the antenna.",
-   "context": "This card shows a device that adds a new sense instead of fixing a lost one. That puts it at the far end of the line. It was one adult's choice about his own body, and nobody needs one."
-  },
-  {
-   "concept": "The Jaipur Foot was designed with the people who walk on it",
+   "concept": "The people who use a helper are the experts on it",
    "status": "defined",
-   "description": "In 1968 in Jaipur, a craftsman, Ram Chandra Sharma, and a surgeon, Dr Pramod Karan Sethi, worked with other doctors on an artificial foot. It was for people who had lost a leg. Imported limbs cost a great deal, and they did not suit people who squat, sit cross-legged, walk barefoot and work on rough ground. The Jaipur Foot is made of rubber and wood, so it bends, and it can be worn with or without shoes. A Jaipur organisation, BMVSS, was founded in 1975 by D. R. Mehta. It gives these limbs and other aids free of charge, and says it has given out more than seven lakh limbs.",
+   "definition": "Lived expertise is knowledge that comes from living in a particular body every day. No measurement from outside fully replaces it.",
+   "description": "Who knows best what a limb should do? Often it is a person who wears one. Van Phillips, an American, lost his left leg below the knee in 1976. He found the limbs on offer heavy and stiff, so he studied design. He made a curved, springy foot of carbon fibre, the Flex-Foot. Running blades grew from it. Hugh Herr lost both lower legs to frostbite at 17 while climbing. He built his own climbing feet and now leads a laboratory that designs limbs. Markus Rehm, a German long jumper with a blade, is also trained to make and fit limbs. Engineers bring measurements. The wearer brings years of days and nights in the body. Good design needs both, and the wearer has the last word.",
    "examples": [
-    "Van Phillips, who lost his left leg in 1976, designed the springy carbon Flex-Foot, from which running blades grew.",
-    "Hugh Herr lost both legs below the knee at 17 and now designs new limbs as a scientist.",
-    "Vets have also fitted artificial legs to dogs."
+    "A wheelchair user in Bengaluru knows which kerbs, bus steps and lifts in her area work, better than any map.",
+    "A child with glasses can say at once whether a new frame pinches or slips.",
+    "Hugh Herr made climbing feet narrow enough to stand on a rock ledge as thin as a coin's edge."
    ],
    "perspectives": [],
-   "art": "A craftsman and a surgeon beside a rubber and wooden foot on a workbench in Jaipur.",
-   "context": "This card shows disabled people and makers designing helpers around real lives. The next card asks how a tool can help one job and hurt another.",
-   "definition": "The Jaipur Foot is a low-cost artificial foot of rubber and wood, first made in Jaipur in 1968. It bends and can be worn without a shoe.",
-   "one_view": "Makers of limbs such as BMVSS design for how people really live: squatting, sitting on the floor and walking barefoot."
+   "one_view": "Makers of limbs and hearing devices now design together with the people who use them. Disabled people's movements had asked for this for many years.",
+   "art": "A designer with a blade for a lower leg at a drawing table, sketching a new foot, with three earlier models on a shelf.",
+   "context": "This card names the first experts in this whole debate: the people who live with the helpers."
   },
   {
-   "concept": "A tool helps one job and can hurt another",
-   "status": "idea",
-   "description": "Chopsticks make picking up a slippery pea slow, but they are excellent for noodles. A spoon is quick with rice but useless for a single grain. A tool is a boost only for the job it was made for. Practice changes things too. Sheetal Devi was born in Kishtwar, in Jammu and Kashmir, without arms. Coaches first tried prosthetic arms, but they did not work for her. She and her coaches found another way, learning from the American archer Matt Stutzman, who also shoots with his feet. She shoots a bow with her feet, won a bronze medal at the 2024 Paralympics and became world champion in 2025.",
-   "examples": [
-    "A calculator speeds up long division but does not help you guess a sensible answer.",
-    "Hugh Herr, who lost both lower legs to frostbite, built climbing feet that fitted tiny ledges."
-   ],
-   "perspectives": [],
-   "art": "A girl seated on a low stool, holding a bow steady with one foot and drawing the string back with her shoulder.",
-   "context": "This card prepares for the peas experiment, where you find which tool helps which task. It also shows that the person with the body and the coach, not only the machine, find the way.",
-   "one_view": "That a tool's value depends on the job and on practice is widely agreed by designers and coaches."
-  },
-  {
-   "concept": "Is your notebook part of your mind?",
-   "status": "debated",
-   "description": "In 1998 the philosophers Andy Clark and David Chalmers told a story about two people. Inga hears about a show at a museum, remembers the address and walks there. Otto has Alzheimer's disease, so he writes everything in a notebook he always carries. He reads the address in his notebook and walks there too. Clark and Chalmers argued that the notebook does the same job as Inga's memory. So, they said, it is part of Otto's mind. Many people with memory difficulties use notebooks, phones and photo albums. For them these tools are simply part of life.",
-   "examples": [
-    "You keep a list of birthdays in a phone and never learn the dates.",
-    "A tailor's measuring book holds every customer's sizes.",
-    "Ants lay scent trails outside their bodies, and other ants follow them. Some scientists compare such trails to a notebook kept outside the body."
-   ],
-   "perspectives": [
-    {
-     "who": "Andy Clark and David Chalmers, 1998",
-     "explanation": "If a tool is always there, trusted and used without fuss, it is part of the mind, even outside the skull."
-    },
-    {
-     "who": "Fred Adams and Ken Aizawa, 2001",
-     "explanation": "A notebook stores marks, but only the brain gives them meaning. Using a tool is not the same as the tool thinking."
-    }
-   ],
-   "art": "A man on a city street reading a small notebook, with a dotted line joining his head to the page, beside a woman simply walking.",
-   "context": "This card asks whether some of our oldest upgrades sit outside the body."
-  },
-  {
-   "concept": "Does leaning on a phone weaken memory?",
-   "status": "debated",
-   "description": "In 2011 Betsy Sparrow and her team reported a result. People who expected to look facts up later remembered the facts less well. They remembered instead where the facts were saved. The idea spread quickly and was called the Google effect. In 2018 a large replication project, with Colin Camerer among its leaders, repeated a different test from the same paper. That test was about computer words slowing colour naming, and it did not find the result again. So we do not yet know how much phones change memory, or whether that matters. For many people, notes and phones are also a real help, not only a risk.",
-   "examples": [
-    "A person who keeps phone numbers in a phone may stop learning them.",
-    "A student who writes notes by hand and then remembers them."
-   ],
-   "perspectives": [
-    {
-     "who": "Betsy Sparrow and colleagues, 2011",
-     "explanation": "When we expect to look something up later, we put less effort into remembering it."
-    },
-    {
-     "who": "Colin Camerer and colleagues, 2018",
-     "explanation": "A different experiment from the same paper did not repeat in a large test, so the paper's wider ideas need more testing."
-    }
-   ],
-   "art": "A girl holding a phone with a list on its screen, and a thought bubble that shows only a little box marked saved.",
-   "context": "This card leads to the notebook experiment, where you test the idea yourself."
-  },
-  {
-   "concept": "More red blood cells let muscles get more oxygen",
+   "concept": "A tool helps one job and can get in the way of another",
    "status": "defined",
-   "description": "When you run for a long time, your muscles need oxygen from the lungs. Red blood cells carry it. If the oxygen gets short, the kidneys send out a hormone called EPO. It signals the bone marrow to make more red blood cells. Living high in the mountains does this naturally. The Finnish skier Eero Mantyranta had far more red blood cells than usual; one report says about half as many again. In 1993 scientists found a change in a gene in his family that removed a natural brake on making red blood cells. Too many red blood cells can thicken the blood, which is a health risk.",
+   "definition": "Whether a tool is a help depends on the task, the body using it and how much practice that person has had.",
+   "description": "A tool has no fixed worth by itself. A spoon is quick for moving rice and useless for one mustard seed. Chopsticks are slow for a child who has never used them, and quick for a person who eats with them daily. The archer Sheetal Devi was born without arms in Kishtwar, in Jammu and Kashmir. Her coaches first tried artificial arms, and these did not work for her. Then she and her coaches built a new way. She holds the bow with her foot and draws the string with her shoulder and jaw. They learnt from Matt Stutzman, an American archer who also shoots with his feet. She won a Paralympic bronze medal in 2024 and a world title in 2025.",
    "examples": [
-    "A runner who trains for weeks in Ooty, high above the sea, can return to the plains with more red blood cells for a while.",
-    "Eero Mantyranta won three Olympic gold medals in skiing in 1964."
+    "A calculator speeds up long division, and does not tell you whether the answer makes sense.",
+    "Thick gloves protect hands from thorns and make it hard to button a shirt.",
+    "In the Pea Race you should find one tool quick for one bowl and slow for another."
    ],
    "perspectives": [],
-   "art": "A kidney sending messages to a bone, and new red blood cells flowing out towards a pair of running legs.",
-   "context": "This card explains the body's own oxygen boost before the next card asks which ways of raising it are fair.",
-   "definition": "EPO is a hormone from the kidneys that signals the bone marrow to make more red blood cells, which carry more oxygen.",
-   "one_view": "Body scientists agree on what EPO does. The question of fairness is on the next card."
+   "one_view": "Designers, coaches and therapists agree that a tool must be judged with a particular person and a particular task. The Pea Race lets you check this.",
+   "art": "A young archer seated on a stool, holding a bow steady with her foot and drawing the string with a release strapped to her shoulder.",
+   "context": "This card gives the idea behind the Pea Race: a helper is a fit between a person, a tool and a task."
   },
   {
-   "concept": "Why does sport ban some boosts and allow others?",
+   "concept": "Is the difficulty in the body, or in the world built around the body?",
    "status": "debated",
-   "description": "Injecting extra EPO is banned. Training high in the mountains is allowed. Sleeping in a tent with thin air, which raises EPO in the same way, is also allowed. The World Anti-Doping Agency does not ban such tents, though some people say they go against the spirit of sport. Caffeine was taken off the banned list in 2004. Glasses are allowed in almost every sport. Equipment has limits too: road running shoes may have soles no thicker than 40 millimetres. So the rules are not only about what the body gains.",
+   "definition": "The social model of disability says that people are disabled by barriers in the world around them. Steps, missing sign language and unfair rules are such barriers. An impairment is the difference in the body itself.",
+   "description": "A girl who uses a wheelchair reaches a school with three steps at the door. She cannot go in. Build a ramp, and she can. Her body did not change at all. In the 1970s, disabled activists in Britain drew a lesson from this. In 1983 the disabled scholar Mike Oliver gave their idea a name, the social model. A body has an impairment, such as legs that do not walk. Disability is what happens when the world is built for only one kind of body. In India, Javed Abidi, a wheelchair user, led the campaign for a stronger law. The Rights of Persons with Disabilities Act of 2016 names 21 kinds of disability and promises equal chances. A slogan of the movement says, 'Nothing about us without us.'",
    "examples": [
-    "A cyclist caught with injected EPO loses her medals.",
-    "A marathon runner trains in the hills of Kenya and nobody objects."
-   ],
-   "perspectives": [
-    {
-     "who": "World Anti-Doping Agency",
-     "explanation": "A method is banned if it boosts performance, risks health or breaks the spirit of sport. Two of the three are enough."
-    },
-    {
-     "who": "Julian Savulescu and colleagues, 2004",
-     "explanation": "Bans have not stopped cheating. Allow safe boosts and test for health, so the contest is open and fair."
-    },
-    {
-     "who": "Athletes' representatives who advise anti-doping bodies",
-     "explanation": "Clean sport protects athletes' health and gives a fair chance to those who will not take risks. A syringe takes away what the contest is meant to measure."
-    }
-   ],
-   "art": "A scale with a syringe on one side and a mountain on the other, both labelled more red blood cells, with a referee scratching their head.",
-   "context": "This card shows that rule-makers must decide what a sport is meant to test, not just what helps."
-  },
-  {
-   "concept": "Should a runner on a blade jump against everyone?",
-   "status": "debated",
-   "description": "Markus Rehm lost his right leg below the knee in a wakeboarding accident as a teenager. He is now also a prosthetist. In 2014 he won the German long jump title against non-disabled jumpers, with 8.24 metres. The German federation then did not pick him for the European Championships, saying the blade gave him an advantage. Researchers from Cologne, Colorado and Japan, who worked with Rehm, studied jumpers with a blade. In a paper of 2017 they found that these jumpers run up more slowly. But they take off in a different, more effective way. They suggested that the two groups should likely compete in separate categories.",
-   "examples": [
-    "In Paralympic class T64, runners and jumpers with one leg affected below the knee compete together.",
-    "Rehm set a world record of 8.72 metres for his class in 2023."
-   ],
-   "perspectives": [
-    {
-     "who": "The German athletics federation, 2014",
-     "explanation": "The blade helped his take-off, so the result could not be compared fairly with other jumpers."
-    },
-    {
-     "who": "Markus Rehm and his supporters",
-     "explanation": "The research shows trade-offs and not a clear overall gain, and the talk is always about the prosthesis, not about his training. Keeping him out tells disabled athletes they can never truly belong."
-    },
-    {
-     "who": "World Athletics rules, from 2015",
-     "explanation": "An athlete using a device must show that it gives no overall advantage. In 2021 the Court of Arbitration for Sport decided against Rehm's appeal."
-    }
-   ],
-   "art": "A long jumper in mid-flight above a sand pit, one leg ending in a curved blade, with a measuring tape below.",
-   "context": "This card shows how sport tries to judge a fix that might also be a boost."
-  },
-  {
-   "concept": "Is the problem in the body, or in the world built around it?",
-   "status": "debated",
-   "description": "Disabled people and scholars ask a different question. Disabled activists in Britain in the 1970s, and the disabled scholar Mike Oliver in 1983, described a 'social model'. People are disabled less by their bodies than by the world around them. Steps with no ramp, signs nobody can read, and classrooms with no sign language are examples. In India, the Rights of Persons with Disabilities Act of 2016 recognises 21 kinds of disability and says people should have equal chances. Pencils, books, Braille, sign language and screen readers are all learning aids, and the question is who gets them. A slogan of the disability rights movement says, 'Nothing about us without us.' India won 29 medals at the 2024 Paralympics, its best ever.",
-   "examples": [
-    "A ramp lets a wheelchair user, a pram and a person with a heavy trolley use the same door.",
-    "A classroom where the teacher signs, or uses large print, lets more children learn without anyone being fixed.",
-    "Mariyappan Thangavelu of Tamil Nadu won the high jump gold at the 2016 Paralympics."
+    "A ramp serves a wheelchair user, a parent with a pram and a porter with a trolley.",
+    "A teacher who signs, or prints in large type, lets more children learn, and nobody's body is changed.",
+    "Mariyappan Thangavelu of Tamil Nadu won the high jump gold at the 2016 Paralympics, and India won 29 medals in 2024."
    ],
    "perspectives": [
     {
      "who": "Mike Oliver, a disabled British scholar, 1983",
-     "explanation": "A body has an impairment. Disability is what happens when society leaves people out."
+     "explanation": "Change the steps, the buses and the rules. The barrier is in how the world was built, and the world can be rebuilt."
     },
     {
-     "who": "Occupational therapists and rehabilitation doctors",
-     "explanation": "Treatment and aids can ease pain and open doors, and many disabled people want them. Changing the body and changing the world can work together."
+     "who": "Tom Shakespeare, a disabled British scholar, 2006",
+     "explanation": "Barriers matter greatly, and so do bodies. Pain and tiredness are real, and a ramp does not remove them. Both the world and medical care need attention."
+    },
+    {
+     "who": "Doctors and therapists who work in rehabilitation",
+     "explanation": "Treatment and aids ease pain and open doors, and many disabled people ask for them. Changing the world and helping the body can go together."
     }
    ],
-   "art": "A school door with steps and a ramp side by side, and children of different heights, one in a wheelchair, going in together.",
-   "context": "This card turns the question around. The last card asks who is left out when talents and boosts are handed out."
+   "art": "A school door with steps and a ramp side by side, children of different heights going in together, one in a wheelchair, one carrying a cello case, one pushing a small cart.",
+   "context": "This card turns the main question round. Sometimes the thing to change is the building, the rule or the language, and the body can stay as it is."
   },
   {
-   "concept": "Is a gift you are born with fairer than a boost you add?",
-   "status": "debated",
-   "description": "Eero Mantyranta was born with extra red blood cells. A cyclist who injects EPO tries to get the same thing. Many people feel the first is fair and the second is cheating. The philosopher Michael Sandel says this feeling matters. He argues that accepting our talents as gifts keeps us humble and kind to those with fewer gifts. Others say that talents are spread unevenly by luck, so a safe boost for everyone could make life fairer. Cost matters too. A boost that only rich families can pay for, such as the best coaching, may widen gaps unless it is shared. And a person is not less gifted for having a different body.",
+   "concept": "A device can add a sense that human bodies do not have",
+   "status": "idea",
+   "description": "So far the helpers restored something or opened a door. A few people have gone to the far end of the slope. Neil Harbisson, an artist raised in Spain, has seen only shades of grey since birth. Since 2004 he has worn a thin antenna fixed to the bone at the back of his skull. A sensor at its tip reads the colour in front of him. The antenna turns each colour into a buzz that travels through the bone to his inner ear. He says he hears red as one note and blue as another. The sensor also picks up infrared and ultraviolet light, which human eyes cannot see. He reports weeks of headaches and months of learning.",
    "examples": [
-    "A tall girl is chosen for the basketball team because she was born tall.",
-    "A family pays for extra coaching that other children cannot get."
+    "To Harbisson a ripe tomato and a clear sky give two different notes.",
+    "A honeybee sees ultraviolet patterns on flowers with her own eyes, with no device at all.",
+    "A thermal camera shows which wall of a house is hot, and no eye can see that."
+   ],
+   "perspectives": [
+    {
+     "who": "Neil Harbisson",
+     "explanation": "He says the antenna is a part of his body and a new sense. He does not think of it as a tool that he picks up and puts down."
+    },
+    {
+     "who": "The hospital ethics committee he approached, as he has told it",
+     "explanation": "He says the committee refused the operation. It restored nothing, and every operation on a healthy body carries risk. A doctor later did it without giving a name."
+    }
+   ],
+   "art": "A man with a thin antenna curving over his head, looking at a tomato and a patch of sky, with two different musical notes above the antenna.",
+   "context": "This card shows the far end of the slope: a helper that adds something new. It was one adult's choice about his own body, and nobody needs one."
+  },
+  {
+   "concept": "Brain implants read signals from the brain so that a person can move a cursor or a robot arm",
+   "status": "debated",
+   "definition": "A brain implant, often called a brain chip, is a small set of fine wires placed on or in the brain. It picks up the tiny electric signals of brain cells and passes them to a computer.",
+   "description": "Brain cells signal to one another with tiny electric pulses. When you decide to move your hand, cells in one strip of the brain become busy. In a paralysed person those cells are still busy, but their signals no longer reach the hand. In 2004 an American team placed a chip smaller than a fingernail on that strip in Matthew Nagle, who was paralysed from the neck down. The chip carried nearly a hundred hair-thin wires. A computer learnt which patterns went with which intended movement. He moved a cursor on a screen. In 2012 a woman paralysed for nearly 15 years used such a chip to guide a robot arm. She lifted a bottle and drank her coffee. So far every such implant has been for illness or paralysis.",
+   "examples": [
+    "A person who cannot speak or move chooses letters on a screen by intending to move a hand.",
+    "A different implant sends steady pulses deep into the brain to calm the shaking of Parkinson's disease. Many hospitals fit it, including some in India.",
+    "Since 2024 several companies have been testing newer chips in paralysed volunteers."
+   ],
+   "perspectives": [
+    {
+     "who": "People with paralysis who volunteer for the trials",
+     "explanation": "They take on brain surgery and years of testing. Many say even a small new freedom, such as writing a message alone, is worth it to them."
+    },
+    {
+     "who": "Scholars of brain ethics such as Rafael Yuste and Sara Goering, 2017",
+     "explanation": "Signals from a brain are the most private data there is. They ask for rules on who may read, store or sell them before chips spread."
+    },
+    {
+     "who": "Companies and writers who hope for chips in healthy people",
+     "explanation": "They picture faster typing or new skills. Surgeons reply that the brain can bleed or be infected in surgery, and that nobody knows the effects over decades."
+    }
+   ],
+   "art": "A woman in a wheelchair watching a robot arm lift a bottle with a straw towards her, a thin cable running from a small plug on her head to a computer.",
+   "context": "This card covers brain chips: what they really do today, for whom, and what is hoped and feared."
+  },
+  {
+   "concept": "Gene changes: treating one person is different from changing children not yet born",
+   "status": "debated",
+   "definition": "Genes are the instructions inside every cell that a body is built from. Gene therapy changes genes in some cells of one person. A change in an egg, a sperm or an early embryo would pass to that person's children.",
+   "description": "Helpers so far were things added from outside. Gene changes alter the body's own instructions. In sickle cell disease, a single change in one gene makes red blood cells stiff and curved. They block small blood vessels and cause great pain. The disease is common in many Adivasi communities of central India. In 2023, Britain approved the first treatment that edits this gene in a patient's own blood-making cells. The change stays in that one person. It also costs many crores of rupees, so very few can get it. A change made in an embryo is a different matter, because every later generation would carry it. Most countries, India among them, do not allow that. The Class 4 lesson on gene editing tells that story.",
+   "examples": [
+    "Editing blood-making cells for sickle cell disease treats one person and is not passed on.",
+    "Sport banned 'gene doping', which means adding genes to boost performance, in 2003, before anyone was known to have tried it.",
+    "Indian laboratories are working on a cheaper sickle cell gene treatment."
+   ],
+   "perspectives": [
+    {
+     "who": "Doctors and families living with sickle cell disease",
+     "explanation": "A treatment that ends years of pain is plainly good. Their urgent question is cost, and whether people in villages will ever get it."
+    },
+    {
+     "who": "Disability-rights writers such as Harriet McBryde Johnson, an American lawyer who used a wheelchair",
+     "explanation": "She argued that outsiders badly misjudge how good a disabled life can be. Choosing which kinds of people get born tells living disabled people that they were mistakes."
+    },
+    {
+     "who": "Philosophers such as Julian Savulescu",
+     "explanation": "He argues that if parents can safely give a child a better chance at a good life, they have a reason to do so. Critics ask who defines 'better'."
+    }
+   ],
+   "art": "Two panels: a round red blood cell and a curved, stiff one in a narrow vessel, and a family tree where one edited person's change stays with them in the first tree and passes down every branch in the second.",
+   "context": "This card covers gene changes: treating one living person, and the far more disputed idea of changing people not yet born."
+  },
+  {
+   "concept": "Is your notebook part of your mind?",
+   "status": "debated",
+   "definition": "The extended mind idea says that a tool outside the head can count as part of a person's mind. The person must always have the tool, trust it and use it without fuss.",
+   "description": "Some of the oldest helpers are for the mind. In 1998 the philosophers Andy Clark and David Chalmers told a story about two people. Inga hears of an exhibition at a museum. She recalls the museum's address and walks there. Otto has Alzheimer's disease, which damages memory. He writes everything he needs in a notebook he carries all day. He looks up the address and walks there too. The notebook does for Otto the job that memory does for Inga. Clark and Chalmers said that makes the notebook part of Otto's mind. If that is right, minds have reached beyond skulls ever since people first made marks. Many people with memory difficulties rely on notebooks, phones and photo albums, and for them this is no puzzle.",
+   "examples": [
+    "A tailor's measurement book holds every customer's sizes, and she never tries to learn them by heart.",
+    "You keep friends' birthdays in a phone and do not know the dates without it.",
+    "A kolam drawn from a grid of dots lets the dots hold the pattern while the hand draws."
+   ],
+   "perspectives": [
+    {
+     "who": "Andy Clark and David Chalmers, 1998",
+     "explanation": "What matters is the job done. Where the job is done does not matter. A trusted, ever-present notebook plays the part of memory, so the notebook belongs to the mind."
+    },
+    {
+     "who": "Fred Adams and Ken Aizawa, 2001",
+     "explanation": "Marks on paper mean nothing until a brain reads them. Using a tool is one thing, and the tool doing the thinking is another."
+    }
+   ],
+   "art": "A man on a city street reading a small notebook, a dotted line joining his head to the page, beside a woman simply walking the same way.",
+   "context": "This card asks whether helpers for the mind are part of the mind. Science alone cannot settle this, because it turns on what we mean by 'mind'."
+  },
+  {
+   "concept": "Does leaning on a phone weaken memory? The evidence is thin",
+   "status": "debated",
+   "description": "If notes are part of the mind, do they change the part inside the head? In 2011 Betsy Sparrow and her team in the United States asked people to type facts into a computer. Half were told the computer would save the facts. Half were told the facts would be erased. Those who expected the facts to be saved remembered fewer of them later. They remembered better where the facts were stored. Newspapers named this the Google effect. Science asks that a result be found again by other teams. In 2018 a large project repeated another experiment from the same paper and did not get the same result. So nobody yet knows how much phones change memory, or whether the change does harm.",
+   "examples": [
+    "Many adults knew ten phone numbers by heart in 1995 and know two or three today.",
+    "A student who writes notes by hand may recall the lesson better than one who only photographs the board.",
+    "In the Notebook Mind test you find out what happens to your own recall."
+   ],
+   "perspectives": [
+    {
+     "who": "Betsy Sparrow, Jenny Liu and Daniel Wegner, 2011",
+     "explanation": "When people expect to find a fact later, they put less effort into keeping the fact and more into keeping its location."
+    },
+    {
+     "who": "The replication project led by Colin Camerer and others, 2018",
+     "explanation": "A different experiment from the same paper did not repeat. One strong newspaper story is not yet settled knowledge."
+    },
+    {
+     "who": "Writers on memory aids for older people",
+     "explanation": "For a person whose memory is failing, a list or a phone reminder keeps daily life possible. For that person the Google effect is no worry."
+    }
+   ],
+   "art": "A girl holding a phone with a list on the screen, and a thought bubble holding only a small box labelled 'saved in phone'.",
+   "context": "This card gives the evidence, for and against, on the question you test in the Notebook Mind experiment."
+  },
+  {
+   "concept": "More red blood cells carry more oxygen to working muscles",
+   "status": "defined",
+   "definition": "Red blood cells carry oxygen from the lungs to the body. EPO is a hormone, a chemical message, that the kidneys send to the bone marrow to ask for more red blood cells.",
+   "description": "Sport shows the question of fairness most sharply, and it starts with blood. Muscles need oxygen from the air to keep working. Red blood cells carry oxygen from the lungs to every muscle. More red blood cells means more oxygen delivered each minute, so a runner tires later. The body sets the number. When oxygen runs short, the kidneys release a chemical message called EPO. EPO travels in the blood to the bone marrow, the soft inside of bones, where red blood cells are made. The marrow makes more. Living high in the mountains does this, because the air there is thinner. Too many red blood cells is dangerous. Thick blood flows poorly and can form clots.",
+   "examples": [
+    "A runner who trains for some weeks in Ooty, about 2,200 metres up, comes down with more red blood cells for a while.",
+    "People born and raised in Ladakh have bodies well suited to thin air.",
+    "A person with too few red blood cells, which is called anaemia, tires after one flight of stairs."
+   ],
+   "perspectives": [],
+   "one_view": "How EPO and red blood cells work is agreed by body scientists. Whether raising them is fair is the question of the next two cards.",
+   "art": "A kidney sending small message arrows to a bone, new red blood cells flowing out of the bone towards a pair of running legs.",
+   "context": "This card explains the body's own way of raising oxygen delivery, which the sport cards need."
+  },
+  {
+   "concept": "Some people are born with a boost: the skier whose gene made extra red blood cells",
+   "status": "defined",
+   "definition": "A gene variant is a version of a gene that differs from the common one. Some variants change how a body works.",
+   "description": "Eero Mantyranta was a Finnish skier. He won two gold medals at the 1964 Winter Olympics in races of 15 and 30 kilometres. His blood held far more red blood cells than usual. Rivals suspected cheating. In 1993, scientists studied nearly a hundred members of his family and found the reason. Many of them carry a variant of one gene. The gene makes the 'receiver' on marrow cells that picks up the EPO message. In this variant the receiver has lost its off-switch. So the marrow keeps making red blood cells. Mantyranta took nothing and broke no rule. He was born with what another skier could only get from a syringe. That fact sits at the centre of the fairness debate.",
+   "examples": [
+    "Some swimmers are born with unusually long arms, and many basketball players are born very tall.",
+    "Some of Mantyranta's relatives carried the same variant and never raced.",
+    "Many Sherpa people of Nepal carry gene variants that help their bodies work in thin air."
+   ],
+   "perspectives": [],
+   "one_view": "The gene variant in Mantyranta's family was published in 1993 and is not disputed. What it means for fairness is disputed, as the card on gifts and boosts shows.",
+   "art": "A skier on a snowy track, and beside him a marrow cell with a small receiver catching EPO messages, its off-switch drawn as missing.",
+   "context": "This card gives the case that tests our feelings about fairness: a boost that came by birth."
+  },
+  {
+   "concept": "Sport allows some boosts and bans others, so it must say what a contest is for",
+   "status": "debated",
+   "definition": "Doping is the use of a substance or method that sport's rules ban. The World Anti-Doping Agency, WADA, keeps the list.",
+   "description": "Three athletes raise their red blood cells. One trains on a mountain. One sleeps in a tent that pumps in thin air. One injects EPO made in a factory. The first two are allowed, and the third is banned. WADA uses three tests. Does the method boost performance? Does it risk health? Does it go against the 'spirit of sport'? Any two are enough for a ban. Injected EPO boosts and endangers. The tent boosts and was judged safe enough. Caffeine came off the list in 2004. Equipment has rules too. A road running shoe may have a sole no thicker than 40 millimetres. So the rules cannot be read off the body. Each rule says what people want the contest to measure.",
+   "examples": [
+    "A cyclist found with injected EPO loses her medals and is banned for years.",
+    "A marathon runner who grew up and trains at 2,400 metres in Kenya breaks no rule.",
+    "Glasses and contact lenses are allowed in almost every sport."
+   ],
+   "perspectives": [
+    {
+     "who": "The World Anti-Doping Agency",
+     "explanation": "Bans protect athletes' health and give a fair chance to those who will not take risks. Without them, everyone is pushed to take the most dangerous dose."
+    },
+    {
+     "who": "Julian Savulescu and colleagues, 2004",
+     "explanation": "Bans have not stopped cheating, and they favour those who hide it best. Allow what is safe, test athletes' health, and the contest becomes open."
+    },
+    {
+     "who": "Thomas Murray, an American scholar of sport ethics",
+     "explanation": "A sport is a test of natural talent and of the effort that perfects it. A syringe supplies neither, so it removes what the contest exists to show."
+    }
+   ],
+   "art": "Three runners at a start line, one beside a mountain, one beside a tent, one beside a syringe, each with the same label 'more red blood cells', and a referee holding a rule book.",
+   "context": "This card shows that fairness rules come from deciding what a contest is meant to test."
+  },
+  {
+   "concept": "Should a jumper with a blade compete against everyone?",
+   "status": "debated",
+   "description": "A running blade is a curved strip of carbon fibre worn in place of a lower leg. It bends on landing and springs back, like a plastic ruler bent over a table edge. It has no ankle or foot muscles. Markus Rehm of Germany lost his right leg below the knee as a teenager. In 2014 he won the German long jump title against jumpers with two legs, with 8.24 metres. The federation then left him out of the European team and said the blade might be an advantage. Rehm himself took part in a study with scientists from Germany, the United States and Japan. In 2017 they reported that jumpers with a blade run up more slowly and take off more efficiently. The two effects pull in opposite directions.",
+   "examples": [
+    "At the Paralympics, athletes with one leg affected below the knee compete in a class called T64.",
+    "Rehm set a world record for his class of 8.72 metres in 2023.",
+    "A slower run-up shortens a jump, and a more efficient take-off lengthens it."
+   ],
+   "perspectives": [
+    {
+     "who": "The German athletics federation, 2014",
+     "explanation": "The take-off from a blade differs from a take-off from a foot. So the two jumps cannot be compared on one results list."
+    },
+    {
+     "who": "Markus Rehm",
+     "explanation": "He says the research shows a trade-off with no clear overall gain. He adds that people talk about his blade and never about his training."
+    },
+    {
+     "who": "World Athletics, in rules from 2015",
+     "explanation": "An athlete with a device must show that the device gives no overall advantage. In 2021 the Court of Arbitration for Sport ruled against Rehm's appeal."
+    }
+   ],
+   "art": "A long jumper in mid-flight over a sand pit, one lower leg a curved blade, with two small arrows: 'slower run-up' pointing back and 'better take-off' pointing up.",
+   "context": "This card shows how hard it is to judge a helper that restores a missing leg and may also add something."
+  },
+  {
+   "concept": "Is a gift you were born with fairer than a boost you add? And who can get the boost?",
+   "status": "debated",
+   "description": "Most people sense that Mantyranta's blood was fair and a syringe of EPO is cheating. The philosopher Michael Sandel says this sense holds wisdom. If we treat talents as gifts we did not earn, we stay humble. We also feel we owe something to people who received less. John Harris answers that birth hands out gifts by pure luck. A safe boost open to all could make life fairer. Both of them leave out a question that disabled people and poorer families ask first. Who can get the helper? Many people in India who need glasses still do not have a pair. A boost sold only to the rich widens gaps. A different body is not a lesser gift.",
+   "examples": [
+    "A tall girl is picked for the basketball team because she was born tall, and nobody objects.",
+    "One family pays for a private coach, and another child trains alone on the same ground.",
+    "A free eye camp in a village in Odisha gives reading glasses to weavers, who can then work again."
    ],
    "perspectives": [
     {
      "who": "Michael Sandel, an American philosopher, 2007",
-     "explanation": "Trying to master and design ourselves can crowd out gratitude and care for people who are less lucky."
+     "explanation": "The drive to design ourselves crowds out gratitude. It also weakens care for those who are less lucky."
     },
     {
-     "who": "John Harris, a British philosopher, 2007",
-     "explanation": "If an upgrade is safe and helps, it is not wrong to want it. Luck is not a good reason to refuse."
+     "who": "John Harris, 2007",
+     "explanation": "Luck is no reason to refuse a safe improvement. We already improve children with schools and vaccines."
     },
     {
-     "who": "The World Federation of the Deaf and many Deaf people",
-     "explanation": "Being deaf can be a way of life with its own language. Not everyone who is different wants to be changed."
+     "who": "The World Federation of the Deaf and many disabled people's organisations",
+     "explanation": "Many people who are different do not want to be changed. First share out the helpers that people ask for: glasses, limbs, ramps and sign language."
     }
    ],
-   "art": "Two children at a starting line, one glowing faintly from within and one holding a bottle of pills, with a question mark between them.",
-   "context": "This card brings the debate back to people, and to the question of who decides what needs fixing."
+   "art": "Two children at a starting line with a question mark between them, and behind them a long queue of people waiting at a table marked 'free glasses'.",
+   "context": "This card gathers the debate: gifts, boosts, and the question of who gets help at all. No answer is given, because people weigh these values differently."
   }
  ],
  "agreed": [
   {
-   "text": "People have used tools to change what their bodies can do for centuries.",
-   "evidence": "Spectacles were made in Italy by about 1290 CE. In a sermon of 1306, Giordano da Pisa said they were less than twenty years old."
+   "text": "A plastic lens can replace the eye's own lens when that lens has clouded over with age.",
+   "evidence": "The British eye surgeon Harold Ridley placed the first plastic lens in an eye in London in 1949. Today this is among the most common operations in the world. Aravind Eye Hospital, begun in Madurai in 1976 by Dr G. Venkataswamy, does lakhs of such operations each year, many of them free."
   },
   {
-   "text": "Machines can live inside the body and do the job of a failing part for many years.",
-   "evidence": "Arne Larsson received the first fully implanted pacemaker in 1958. He had 26 in all and lived another 43 years."
+   "text": "Signals recorded from the brain's movement strip can steer a cursor or a robot arm.",
+   "evidence": "The BrainGate trials in the United States showed this in 2004. In 2012 they reported in the journal Nature that a paralysed woman guided a robot arm to drink from a bottle."
   },
   {
-   "text": "Extra red blood cells help muscles in long races, which is why injected EPO is banned.",
-   "evidence": "Eero Mantyranta had far more red blood cells than usual, from a gene change, and won three Olympic golds in 1964."
+   "text": "Sport changes its rules when a piece of equipment starts to decide the result.",
+   "evidence": "In 2008 and 2009 swimmers in full-body suits of smooth plastic broke dozens of world records. Swimming's world body banned those suits from 1 January 2010."
+  },
+  {
+   "text": "Designing a limb with the people who wear it changes whether the limb gets used.",
+   "evidence": "The Jaipur Foot of 1968 was shaped for squatting, sitting cross-legged and walking barefoot. BMVSS reports having fitted more than seven lakh limbs since 1975."
   }
  ],
  "challenging": [
   {
    "claim": "Expecting to look facts up later makes people remember less.",
    "who": "Betsy Sparrow, Jenny Liu and Daniel Wegner, in the journal Science, 2011",
-   "for": "In their tests, people who expected the computer to keep the facts remembered fewer of them but remembered where they were saved.",
-   "against": "In 2018 a large replication project could not repeat a different test from the same paper. So the paper's wider ideas are still being tested.",
+   "for": "In their tests, people who expected the computer to keep the facts recalled fewer facts and recalled better where the facts were saved.",
+   "against": "In 2018 a large replication project could not repeat a different experiment from the same paper. The memory tests themselves still need repeating by other teams.",
    "status": "debated",
-   "context": "This is a single result that is still being tested, so treat it as an open question."
+   "context": "This is a single result that is still being tested, so the lesson treats it as an open question."
   },
   {
    "claim": "A running blade gives a long jumper an overall advantage.",
    "who": "The German athletics federation, about Markus Rehm, in 2014",
-   "for": "The 2017 study found a more effective take-off, and the German federation said the result was not fair to others.",
-   "against": "The same study found a slower run-up, and Rehm's supporters say no overall gain has been shown.",
+   "for": "The 2017 study found a more efficient take-off from the blade.",
+   "against": "The same study found a slower run-up. Rehm and his supporters say no overall gain has been shown.",
    "status": "debated",
-   "context": "Fairness in sport depends on measuring each part of a jump, and the parts pull in different directions."
+   "context": "A jump has parts, and the blade affects the parts in opposite directions. No test yet adds them up for every athlete."
   },
   {
    "claim": "A notebook a person always uses is part of that person's mind.",
    "who": "Andy Clark and David Chalmers, in the journal Analysis, 1998",
-   "for": "Otto's notebook does exactly the job that Inga's memory does, so it should count in the same way.",
-   "against": "Fred Adams and Ken Aizawa replied that marks on paper only mean something when a brain reads them.",
+   "for": "Otto's notebook does the job that Inga's memory does, so it should count in the same way.",
+   "against": "Fred Adams and Ken Aizawa replied that marks on paper mean something only when a brain reads them.",
    "status": "debated",
-   "context": "This is a question of how to define a mind, which science alone cannot settle."
+   "context": "This turns on what the word 'mind' should mean, which experiments alone cannot settle."
   },
   {
-   "claim": "Natural gifts should be accepted, but bought boosts should be refused.",
+   "claim": "Natural gifts should be accepted, and bought boosts refused.",
    "who": "Michael Sandel, in The Case Against Perfection, 2007",
-   "for": "Treating talents as gifts keeps people humble and makes them feel they owe something to those who are less lucky.",
-   "against": "John Harris and others argue that nature hands out gifts unfairly, and a safe boost is not wrong.",
+   "for": "Treating talents as gifts keeps people humble and mindful of those who received less.",
+   "against": "John Harris argues that nature hands out gifts unfairly, so a safe boost is not wrong. Others add that coaching and good food are bought boosts already.",
    "status": "debated",
-   "context": "This is a question of values, so people weigh it differently."
+   "context": "This is a question of values, and thoughtful people weigh it differently."
+  },
+  {
+   "claim": "Disability is caused only by barriers in society.",
+   "who": "The strong form of the social model, from British disabled activists of the 1970s and Mike Oliver",
+   "for": "Ramps, sign language, captions and fair rules remove a great many difficulties, and no body is changed.",
+   "against": "Tom Shakespeare and other disabled scholars reply that pain, tiredness and some limits belong to the body and remain when barriers are gone.",
+   "status": "debated",
+   "context": "Both sides are disabled people's own views. Most laws today, including India's 2016 Act, try to act on barriers and on care together."
+  },
+  {
+   "claim": "People should use technology to go far beyond today's limits of body, mind and lifespan.",
+   "who": "Writers who call themselves transhumanists, such as Nick Bostrom",
+   "for": "Vaccines, glasses and schooling already took people beyond earlier limits, and few would give them up.",
+   "against": "Critics, including many disabled writers, say this ranks bodies from worse to better. They add that the gains would go first to the rich, and that risks to healthy bodies are unknown.",
+   "status": "minority",
+   "context": "This view is held by a small group. It is given here so that you can weigh it against the others."
   }
  ],
  "big_questions": [
   {
-   "q": "If everyone in a race had the same upgrade, would the race be fairer or just faster?",
+   "q": "If every runner in a race had the same boost, would the race be fairer, or only faster?",
    "kind": "big",
-   "hint": "Think about what the race is meant to find out about the runners."
+   "hint": "Decide first what the race is meant to find out about the runners."
   },
   {
-   "q": "Is a phone in your pocket a part of you?",
+   "q": "Is the phone in a person's pocket a part of that person?",
    "kind": "deep",
-   "hint": "Compare it with your memory and with your hand. What would you lose if it were gone?"
+   "hint": "Compare it with a hand and with a memory. What would be lost with each, and what would remain?"
   },
   {
-   "q": "Who should decide whether a deaf child gets a cochlear implant?",
+   "q": "Who should decide whether a deaf child gets a cochlear implant, and when?",
    "kind": "big",
-   "hint": "Think about the child, the parents, doctors and the Deaf community, and when the child can choose."
+   "hint": "List everyone with a stake: the child, the family, Deaf adults, doctors. Then ask when the child can speak for herself."
   },
   {
-   "q": "If an upgrade were safe but cost a lot, who should get it first?",
-   "kind": "big",
-   "hint": "Think about need, fairness and what happens to people who cannot pay."
-  },
-  {
-   "q": "Would you still be you if every part of your body were replaced, one by one?",
+   "q": "The girl could not enter the school until a ramp was built. Where was her disability: in her legs, in the steps, or between the two?",
    "kind": "deep",
-   "hint": "Think about what makes you the same person from year to year."
+   "hint": "Change only one thing at a time in your mind, and see what happens to the difficulty."
   },
   {
-   "q": "Who should decide what a good artificial limb or hearing device is like, the maker or the person who uses it?",
+   "q": "If a safe gene treatment costs crores of rupees, who should get it first, and who should pay?",
    "kind": "big",
-   "hint": "Think about the Jaipur Foot, and why it was built for squatting and walking barefoot."
+   "hint": "Think of need, of luck, and of what happens to trust when only some can buy health."
+  },
+  {
+   "q": "Would you still be you if every part of your body were replaced, one part at a time?",
+   "kind": "deep",
+   "hint": "Ask what has stayed the same in you since you were three, though your whole body has changed."
+  },
+  {
+   "q": "Who should decide what a good artificial limb is like: the maker, the doctor or the wearer?",
+   "kind": "big",
+   "hint": "Remember why people left the imported limbs at home."
+  },
+  {
+   "q": "Is there such a thing as a 'usual' human body? Who gets counted when the usual is worked out?",
+   "kind": "deep",
+   "hint": "Think of height, eyesight and hearing in your own family, across ages."
+  },
+  {
+   "q": "If signals from your brain could be read by a machine, who should be allowed to see them?",
+   "kind": "big",
+   "hint": "Compare them with a diary, a letter and a medical report."
+  },
+  {
+   "q": "A crow with a twig, a bee with ultraviolet sight, a person with glasses. Is using a helper something only people do, or something life does?",
+   "kind": "deep",
+   "hint": "Ask what counts as part of a body. Is a spider's web part of the spider?"
   }
  ],
  "story": {
   "title": "Lane Four",
   "mins": 10,
   "read_aloud": true,
-  "note": "Nila, Revathi and their families are imagined. The sports rules mentioned are real, and the pacemaker facts come from the story of Arne Larsson in this lesson.",
+  "note": "Nila, Revathi, Fathima Miss and the families are imagined. The sports facts are real: Paralympic class T64, the rule that a device must give no overall advantage, and the finding that a blade slows the run-up. The pacemaker facts are real. In the story the grown-ups do not decide about Revathi without her, and that is the point.",
   "text": [
-   "Sports day at Nila's school in Madurai always began with the girls' 100 metres, and this year Nila was in lane three.",
-   "In lane four was Revathi. Two years ago she had lost her left leg below the knee in a road accident. Now she ran on a curved black blade, given by a charity in Chennai.",
-   "Revathi had trained every evening on the school ground. She was fast. Some days she was faster than Nila.",
-   "At the morning practice, a woman in a green saree walked up to the teacher's table. She was Sowmya's aunt.",
-   "'That blade is a spring,' she said loudly. 'It is not fair to the other girls. She should run in a separate race.'",
-   "Revathi looked at the ground. Nila felt her own face go hot.",
-   "Fathima Miss, the sports teacher, did not argue. She blew her whistle and called all eight runners to the shade of the neem tree.",
-   "'Let us be scientists for ten minutes,' she said. 'Everyone tell me one thing that helps you run, that another girl might not have.'",
-   "There was a silence. Then Divya put up her hand. 'My family went to Kodaikanal for the holidays. We ran up the hills every morning. My coach says the hills give you extra red blood cells.'",
-   "Sowmya looked at her own feet. 'My father bought me spikes from Bengaluru. They grip the track.'",
-   "'I drink a glass of milk and eat two bananas before a race,' said Priya.",
-   "Nila touched the bridge of her nose. 'I wear glasses,' she said. 'Without them, I cannot even see the finish line.'",
-   "Fathima Miss nodded. 'Hills, spikes, bananas and glasses. Some of you were given things by luck. Some of you were given things by money. Nobody in this race is running with nothing.'",
-   "'But a blade is a whole leg,' said Sowmya's aunt from the edge of the group.",
-   "'It is half a leg,' said Revathi quietly. Everyone turned. 'It has no ankle. It cannot push the way your foot pushes. On the bend it nearly throws me off.'",
-   "Fathima Miss nodded slowly. 'Revathi knows her own blade better than any of us here.'",
-   "Fathima Miss turned to the aunt. 'Madam, in the Paralympics they put runners like Revathi in a class called T64. In the Olympics, they ask whether a blade gives an overall advantage. Scientists still argue.'",
-   "'So what is fair?' asked Nila.",
-   "'First you decide what the race is for,' said Fathima Miss. 'Is it to find the fastest legs that were born? Or the girl who trained hardest with the body she has?'",
-   "Nobody answered at once. The aunt pressed her lips together and went back to her chair.",
-   "The race went ahead with all eight runners. Divya won. Revathi came third, half a step ahead of Nila.",
-   "That evening, Nila told the whole story to her grandmother, Paati, who was shelling peas on the verandah.",
-   "Paati laughed and tapped the left side of her chest. 'You know there is a little machine in here, kanna. Since last year it has kept my heart steady.'",
+   "Sports day at Nila's school in Madurai always began with the girls' 100 metres. This year Nila was in lane three.",
+   "In lane four was Revathi. Two years ago she had lost her left leg below the knee in a road accident. Now she ran on a curved black blade. She had trained on the school ground every evening, and some days she was faster than Nila.",
+   "At the morning practice, a woman in a green saree walked up to the teachers' table. She was the aunt of Sowmya, in lane six.",
+   "'That blade is a spring,' she said loudly. 'It is not fair to the other girls. Put her in a separate race.'",
+   "Revathi looked at the ground. Nila felt her own face go hot, though she did not know whose side the heat was on.",
+   "Fathima Miss, the sports teacher, did not argue. She called all eight runners into the shade of the neem tree.",
+   "'Ten minutes of science,' she said. 'Each of you, name one thing that helps you run that another girl here may not have.'",
+   "Nobody spoke. Then Divya put up her hand. 'We stay with my uncle in Kodaikanal every May. I run up the hill roads. He says thin air makes more red blood cells.'",
+   "Sowmya looked at her feet. 'My father bought me spikes from Bengaluru. They grip the track.'",
+   "'I get an egg and two bananas before every race,' said Priya.",
+   "Nila touched the bridge of her nose. 'I wear glasses. Without them I cannot see the finish tape.'",
+   "'Hills, spikes, eggs and glasses,' said Fathima Miss. 'Some came by luck and some by money. Nobody under this tree runs with nothing.'",
+   "'A blade is a whole leg,' said the aunt from the edge of the shade.",
+   "'It is half a leg,' said Revathi. Everyone turned. Her voice was quiet, and it did not shake. 'It has no ankle and no toes. At the start, you all push off with your feet, and I cannot. I lose two steps there every time. It gives back some bounce when I am already running. On the bend it throws me outwards. In the rain I do not run at all.'",
+   "Fathima Miss waited a moment. 'Did anyone here know that, before Revathi told us?'",
+   "Nobody had.",
+   "'Scientists have measured jumpers who use blades,' she said. 'They found the blade costs speed in one part and gives something back in another. They still argue about the total. At the Paralympics, athletes like Revathi have a class called T64. So there are two honest ways to run today. Revathi, which do you want?'",
+   "The aunt opened her mouth, and Fathima Miss held up one finger. 'It is her leg, Madam. She speaks first.'",
+   "Revathi thought. 'There is no other girl with a blade in this school,' she said. 'A separate race means I run alone, and everyone claps because they feel sorry. I want lane four.'",
+   "'Then we must agree what this race is for,' said Fathima Miss. 'Is it to find the fastest pair of legs that was born? Or the girl who has done the most with the body and the help she has?'",
+   "Nobody answered at once. Sowmya whispered something to her aunt. The aunt pressed her lips together and went back to her chair.",
+   "All eight ran. Divya won. Revathi came third, half a step ahead of Nila.",
+   "That evening Nila told the story to her grandmother, who was shelling peas on the verandah. Paati tapped the left side of her chest.",
+   "'There is a little machine in here, kanna. For a year now it has kept my heart in time.'",
    "'I forgot,' said Nila.",
-   "'Good. That means it works,' said Paati. 'When I first got it, I wondered if I was still all me.'",
+   "'Good. Then it works,' said Paati. 'In the first week I asked myself whether I was still all me.'",
    "'And are you?'",
-   "'I still shout at the vegetable man and I still burn the rice,' said Paati. 'So yes.'",
-   "Nila pushed her glasses up her nose and thought about lane four. Glasses, spikes, hills, a blade and a machine in a heart.",
-   "In her notebook she wrote: Everyone uses something. The real question is what the race is meant to test, and who can get the help."
+   "'I still argue with the vegetable seller and I still burn the rice. So yes.' She split a pod with her thumb. 'But notice who asked me whether I wanted the machine. The doctor asked me. She did not ask your uncle.'",
+   "Nila pushed her glasses up and opened her notebook. She wrote: Everyone uses something. Then, under it: Ask what the race is for. Ask who can get the help. Ask the person whose body it is."
   ],
-  "epiphany": "Almost everyone uses some help, from glasses to training. Deciding what is fair means deciding what a contest is meant to test, and who can get the help.",
+  "epiphany": "Nearly everyone uses some help, by luck, by money or by design. Judging what is fair means saying what the contest is for, and the person whose body it is must be heard first.",
   "ask": [
-   "What helped each runner in the story?",
-   "What did Revathi say that changed how people saw her blade?",
-   "What do you think the race should test?"
+   "The aunt and Revathi both spoke about the same blade. What did Revathi know that the aunt could not?",
+   "Fathima Miss gave two ideas of what a race is for. Which would you choose, and what would that mean for glasses, spikes and hill training?",
+   "Paati asked herself whether she was 'still all me' with a machine in her chest. How would you answer for yourself?"
   ],
   "art": [
    "Eight girls in lanes on a dusty school track in Madurai, one with a curved black blade below her knee.",
-   "A woman in a green saree speaking to a teacher at a table, while a girl with a blade looks at the ground.",
-   "Girls sitting in the shade of a neem tree around a teacher with a whistle.",
-   "A grandmother shelling peas on a verandah at dusk, tapping her chest, while a girl in glasses listens."
+   "Girls sitting in the shade of a neem tree round a teacher with a whistle, one girl with a blade speaking while the others listen.",
+   "A woman in a green saree at the edge of the shade, and the teacher holding up one finger.",
+   "A grandmother shelling peas on a verandah at dusk, tapping her chest, while a girl in glasses writes in a notebook."
   ]
  },
  "how_we_found_out": {
-  "story": "In 1958 Arne Larsson was 43 and very ill. An infection had scarred his heart, and its beat had become so slow that he kept losing consciousness. Doctors had to revive him again and again. His wife, Else-Marie, read in a newspaper about a pacemaker being tested on animals in Stockholm. She went to the surgeon Ake Senning and the engineer Rune Elmqvist and would not take no for an answer. The device was a disc 55 millimetres wide, sealed in plastic resin that had been shaped in a shoe polish tin. On 8 October 1958, Senning placed it in the wall of Arne's belly, with two wires into his heart. The first one stopped after a few hours. A second, fitted the next morning, worked for some weeks. Over his life, Arne Larsson had 26 pacemakers. He died at 86 in 2001, having outlived both the surgeon and the engineer.",
-  "who": "Arne Larsson and Else-Marie Larsson, with the surgeon Ake Senning and the engineer Rune Elmqvist",
+  "story": "Until the 1950s most doctors held that a machine could not stay inside a living body. The body would attack it, or its battery would fail, or germs would follow the wires in. That was believable, because early pacemakers were boxes on trolleys with wires through the skin, and infections were common. In 1958 Arne Larsson of Sweden was 43 and very ill. A virus had scarred his heart, and his heartbeat kept stopping. He was revived many times a day. His wife, Else-Marie Larsson, read that the surgeon Ake Senning and the engineer Rune Elmqvist were testing a small pacemaker in dogs. She went to them and pressed them to try it on Arne, again and again, until they agreed. Elmqvist built two devices and sealed them in resin, using a shoe polish tin as the mould. On 8 October 1958 Senning placed one in Arne's body. It failed within hours. The second worked for some weeks. Arne Larsson went on to have 26 pacemakers and died in 2001, aged 86.",
+  "who": "Else-Marie Larsson and Arne Larsson, with the surgeon Ake Senning and the engineer Rune Elmqvist",
   "when": "1958 to 2001",
-  "wrong_idea": "A machine placed inside a living body would soon fail or be harmed by the body, so a failing heart could only be helped from outside.",
-  "context": "Larsson's 43 years with pacemakers showed that a machine could live inside the body and share the work of an organ for a whole lifetime."
+  "wrong_idea": "A machine placed inside a living body would soon fail or be attacked by the body. So a failing heart could be helped only from outside. It was believable because early devices with wires through the skin did fail and did cause infections.",
+  "context": "Arne Larsson's 43 years with pacemakers showed that a machine can share an organ's work for a lifetime. Else-Marie Larsson's persistence is the reason the first one was tried."
  },
  "experiments": [
   {
@@ -2124,20 +2317,28 @@
  ],
  "open_questions": [
   {
-   "q": "How much does leaning on phones change human memory?",
-   "why_open": "Early results were not clearly repeated, and phones keep changing how people use them."
+   "q": "How much does leaning on phones change human memory, and does the change do harm?",
+   "why_open": "The best-known experiment has not yet been clearly repeated, and the way people use phones keeps changing faster than studies can follow."
   },
   {
-   "q": "How can sport fairly judge devices like running blades?",
-   "why_open": "A device can help one part of an event and hurt another, and each body is different."
+   "q": "How can sport judge a device such as a running blade fairly?",
+   "why_open": "A blade slows one part of a jump and helps another. Every athlete's body and blade differ, so no single test gives a total."
   },
   {
-   "q": "Will brain implants for healthy people ever be safe enough to allow?",
-   "why_open": "Only a few people have such implants, all for illness, and long-term effects in healthy brains are unknown."
+   "q": "Will a brain implant ever be safe enough to offer to a healthy person?",
+   "why_open": "Only a small number of people have such implants, all for illness or paralysis. Nobody has data on healthy brains over decades."
   },
   {
-   "q": "Who should decide which differences count as needing to be fixed?",
-   "why_open": "Doctors, families and disabled people often answer differently, and values change over time."
+   "q": "Who should decide which differences between bodies call for treatment?",
+   "why_open": "Doctors, families and disabled people often answer differently, and the answers have changed in every generation."
+  },
+  {
+   "q": "Can gene treatments be made cheap enough for the communities who need them most?",
+   "why_open": "The first approved treatment costs many crores of rupees for one person. Cheaper methods are being tested, and none is yet proven."
+  },
+  {
+   "q": "Where does a mind end?",
+   "why_open": "There is no agreed definition of 'mind'. Clark and Chalmers draw the edge around the tools a person trusts, and their critics draw it at the skull."
   }
  ],
  "ask_kids": [
@@ -2410,69 +2611,74 @@
   ]
  },
  "roots": {
-  "context": "This lesson asked when a helper fixes and when it boosts, and how to keep contests and lives fair when people have different gifts and help.",
+  "context": "We have been learning how helpers change what bodies and minds can do, and how people argue over which changes are fair. Now we ask what that tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "Nobody stands alone. Every body and mind is shaped by gifts, help and effort, so fairness begins by seeing what each of us was given.",
-   "habit": "We call our own help normal and notice only the help that other people get.",
-   "evidence": "Nila called her glasses ordinary but worried about Revathi's blade. Divya's hills and Sowmya's spikes were help too. Paati forgot her own pacemaker because it simply worked."
+   "truth": "In the Pea Race the same chopsticks were quick in one bowl and slow in another. A girl who uses a wheelchair could not enter a school with steps, and entered easily by a ramp. Her body was the same both times. So an ability is never found in a body alone. An ability is a fit between a body, a helper, a task and a world that people have built.",
+   "habit": "We say 'she can' or 'he cannot' as if ability were a fixed thing inside one body. The label hides the tool, the task and the building, which people chose and could choose differently.",
+   "evidence": "The Pea Race times change with the tool and the bowl while the hands stay the same. The Jaipur Foot let people squat and work when the imported limb, on the same bodies, did not."
   },
   "three": {
-   "who_am_i": "You are a person shaped by what you were given, what you were helped with and what you chose to work at.",
-   "what_is_life": "Living well means using your gifts and help with thanks, and making room for people who were given less.",
-   "what_is_this_world": "Gifts and help are spread unevenly, and people must make fair rules together."
+   "who_am_i": "Count what you used today: glasses or shoes, a pencil, a phone, words taught to you by others. Much of what you can do reaches out into these. Seeing that, you can ask where 'you' stop. Is it at the skin, at the notebook, or somewhere harder to point to?",
+   "what_is_life": "A crow shapes a twig and a spider spins a web. A person grinds a lens. Living beings have always reached past their bodies to meet the world. No two bodies are the same, and life has never had one 'usual' form to return to.",
+   "what_is_this_world": "Steps, ramps, rules and prices were all made by people. So part of the world that decides what each body can do is built by people and can be rebuilt. Each choice about a door or a rule widens or narrows what many bodies can do."
   },
-  "thread": "Revathi's blade, Arne Larsson's pacemaker, Sheetal Devi's feet and Otto's notebook all show helpers joined to people. The question is always who gets the help, and what it is for.",
+  "thread": "You began by asking why glasses feel ordinary and binoculars feel like an extra. The slope between them had no sharp step, and people have to decide where to draw lines. Then the Pea Race, the ramp and the Jaipur Foot showed something further. What a body can do depends on the helper, the task and the building around. No body stands alone with its abilities packed inside. Each one is joined to tools, to other people and to the world they have made together.",
   "teachings": [
    {
     "source": "Mahabharata, Adi Parva, the story of Ekalavya",
-    "teaching": "Ekalavya, a young Nishada prince of the forest people, was refused as a pupil by the teacher Drona. Drona feared he might outshine the royal pupils. He made a clay image of Drona and taught himself until he shot better than the prince Arjuna. Drona then asked for his right thumb as a fee. Ekalavya gave it.",
-    "link": "This old story shows a contest kept unfair by refusing a teacher to one person and then taking away a skill. Today it is often told to ask who gets the chance to learn and to compete."
+    "teaching": "Ekalavya, a young man of the Nishada forest people, was refused as a pupil by the teacher Drona. He made a clay image of Drona and taught himself archery, until he shot better than the prince Arjuna. Drona then asked for his right thumb as a teacher's fee, and Ekalavya gave it.",
+    "link": "The contest was kept unequal by refusing one person a teacher and then removing his skill. Many people today tell the story to ask who is allowed the help that others take for granted."
    },
    {
     "source": "Tirukkural, verse 619",
-    "teaching": "Thiruvalluvar wrote, in our own words: even when fate does not allow something, effort still pays a wage for the body's hard work.",
-    "link": "Sheetal Devi trained for years, and Revathi in the story trained every evening. Effort counts for everyone, and it counts most when coaches, rules and access are open to everyone too.",
+    "teaching": "Thiruvalluvar wrote, in our own words: even when fate does not grant a thing, effort still pays the wage of the body's hard work.",
+    "link": "Sheetal Devi and her coaches worked for years to find a way that fitted her body. Effort counts for everyone, and it counts fully only when coaches, rules and doors are open to everyone.",
     "verse": [
      "தெய்வத்தான் ஆகா தெனினும் முயற்சிதன்",
      "மெய்வருத்தக் கூலி தரும்"
     ],
     "verse_lang": "Tamil"
+   },
+   {
+    "source": "Mahabharata, Vana Parva, the story of Ashtavakra",
+    "teaching": "Ashtavakra's name means 'bent in eight places', after the shape of his body. As a boy he went to the court of King Janaka and won a debate against the court's most feared scholar.",
+    "link": "The story places great knowledge in a body that others judged by its shape. People who live in different bodies still say the same: ask us, and judge us by what we know."
    }
   ],
   "science": [
    {
-    "text": "Spectacles were made in Italy near the end of the 1200s CE.",
+    "text": "An implanted pacemaker can keep a heart in time for decades.",
     "status": "settled"
    },
    {
-    "text": "Implanted pacemakers can keep a heart beating steadily for decades.",
+    "text": "More red blood cells improve endurance, whether they come from mountains, genes or drugs.",
     "status": "settled"
    },
    {
-    "text": "Raising red blood cells helps endurance, whether by mountains or by drugs.",
-    "status": "settled"
-   },
-   {
-    "text": "Whether a running blade gives an overall advantage in jumping is still argued.",
+    "text": "Whether a running blade gives an overall advantage in the long jump is not settled.",
     "status": "debated"
+   },
+   {
+    "text": "Whether a notebook or phone is truly part of a mind is argued by philosophers and brain scientists.",
+    "status": "open"
    }
   ],
   "other_view": {
-   "who": "Some thinkers who call themselves transhumanists",
-   "view": "Humans should use technology to go far beyond today's limits of body, mind and lifespan. In their view, doing so is part of being human."
+   "who": "Norman Daniels and others who defend a clear idea of the 'usual' working of the human body",
+   "view": "They hold that ability really is a fact about a body, measured against how human bodies usually work. A ramp is a kindness, they say, and the impairment still belongs to the body. Without some standard of usual working, no country could decide which treatments to provide first."
   },
   "practice": {
-   "title": "Thank your helpers",
+   "title": "Find your edges",
    "mins": 3,
-   "say": "Sit quietly. Think of three things that help you every day, such as your shoes, a pencil or a tap of clean water. Picture each one. Silently say thank you to each.",
-   "kid": "Think of three helpers in your day. Say thank you to each, silently."
+   "say": "Sit comfortably. Put one hand on something you use every day, such as your glasses, a pencil or your chappals. Close your eyes and breathe slowly three times. Ask yourself quietly: is this part of me, or beside me? Do not answer. Now think of one door, step or rule that keeps someone out. Picture it changed. Breathe once more and open your eyes.",
+   "kid": "Hold something you use every day. Breathe slowly three times. Ask: is this part of me? Then picture one step or rule that keeps someone out, and picture it changed."
   },
   "ask": [
-   "What help have you been given that another child might not have?",
-   "When is it fair to ask someone to give up an advantage?",
-   "What would you never want to change about yourself?"
+   "Where do you stop: at your skin, at your glasses, at your notebook?",
+   "Think of something you 'cannot' do. Is the reason in your body, in the tool, or in how the place is built?",
+   "Whose voice should be heard first when a helper is designed or a rule is made?"
   ],
-  "art": "A grandmother on a verandah at dusk with her hand on her chest, and a girl in glasses beside her looking at a curved running blade leaning on the wall."
+  "art": "A girl in glasses with a notebook, faint lines running from her to her pencil, her chappals, a ramp at a door and a friend with a running blade."
  },
  "sources": {
   "founder": [
@@ -2506,7 +2712,7 @@
   ]
  },
  "playtest": {
-  "note": "Written in a Duet session and reviewed on 11 Dec 2026. Checked against sources: 40 claims (33 fine; 3 corrected: Mantyranta's red blood cells, Rehm's study date and findings, and which test the 2018 repeat covered; 2 softened: the second pacemaker's working life and the Harbisson committee's reasons; 2 removed: the 3 to 4 centimetre blade claim and the 2006 tent statement). Added cards on cochlear implants, the Jaipur Foot and the social model of disability. Not yet tried at home.",
+  "note": "Deep parts rewritten 12 Dec 2026 for clear reading and for the rules on writing about disability. Disability is not framed as something to fix: the cards say 'restoring' and 'adding', and explain why. Disabled and Deaf people lead as experts (Jaipur Foot wearers, Sudha Chandran, Van Phillips, Hugh Herr, Markus Rehm, Sheetal Devi, Javed Abidi, Mike Oliver, Tom Shakespeare, Harriet McBryde Johnson, the World Federation of the Deaf). New cards: everyone uses helpers, the two words, the slope, lived expertise, brain implants, gene changes, and the born-with gene variant, so that the subtopic's 'brain chips and gene changes' are now taught. The transhumanist view is given once, as a minority view with its critics. Written on paper and not yet tried at home. CORRECTION for the next helper: Eero Mantyranta won two gold medals at the 1964 Winter Olympics (three Olympic golds across his career), so any quiz or worksheet item saying 'three golds in 1964' must change. Earlier fact checks of 11 Dec 2026 stand for the items they covered.",
   "main_investigation": "e1",
   "verify": [
    "Pea Race: check that 20 peas take between 20 and 90 seconds with each tool, so the times are easy to compare.",
@@ -2517,17 +2723,59 @@
    "Kural 619 wording and Ibn al-Haytham's Book of Optics being translated into Latin: written from memory.",
    "Ants' scent trails compared to an external notebook by some scientists, and vets fitting pacemakers and artificial legs in dogs: written from memory.",
    "Caffeine off the banned list in 2004 and the 1 January 2010 swimsuit rule: not rechecked this pass.",
-   "Videos: the AFP blade-jumper film and the Mint Jaipur Foot film were not watched through; check them before use."
+   "Videos: the AFP blade-jumper film and the Mint Jaipur Foot film were not watched through; check them before use.",
+   "Mantyranta: two golds (15 km and 30 km) at Innsbruck 1964; about 200 family members studied in the 1993 paper (the paper reports 97 examined in one large family; soften if needed).",
+   "BrainGate: Matthew Nagle 2004, about 100 electrodes; Hochberg and others, Nature 2012, a woman paralysed nearly 15 years drinking coffee from a bottle with a robot arm.",
+   "Brain chips tested by several companies in paralysed volunteers since 2024; deep brain stimulation for Parkinson's fitted in Indian hospitals.",
+   "Yuste, Goering and others (2017), Nature, on rules for brain data.",
+   "First gene-editing treatment for sickle cell disease approved in Britain in November 2023; price 'many crores of rupees' (about 2.2 million US dollars in the United States); Indian laboratories working on a cheaper version; sickle cell disease common in many Adivasi communities of central India.",
+   "WADA banned gene doping in 2003.",
+   "Indian Sign Language Research and Training Centre opened in Delhi in 2015.",
+   "Sudha Chandran: accident 1981, returned to Bharatanatyam on a Jaipur Foot; born in Mumbai to a family from Kerala, so 'of Kerala' may need rewording.",
+   "Javed Abidi as leader of the campaign for the 2016 Act; Tom Shakespeare (2006) Disability Rights and Wrongs; Harriet McBryde Johnson's argument (New York Times Magazine, 2003); Erik Parens and Thomas Murray's positions; Nick Bostrom as a transhumanist writer.",
+   "Mahabharata, Vana Parva: Ashtavakra's debate at Janaka's court (the opponent is Bandin); check the telling.",
+   "Sheetal Devi's draw: shoulder release with jaw trigger, as described by World Archery.",
+   "Sherpa gene variants for thin air; New Caledonian crows shaping hooked twigs; heartbeat signal of about 70 to 100 a minute at rest for a child or adult.",
+   "That many people in India who need glasses lack them is stated without a number; add a sourced figure if one is found.",
+   "Ooty at about 2,200 metres and Kenyan training places at about 2,400 metres.",
+   "Mantyranta: two golds (15 km and 30 km) at Innsbruck 1964; 'nearly a hundred' family members is from memory of the 1993 paper (97 examined).",
+   "BrainGate: Matthew Nagle 2004, a chip of 96 electrodes; Hochberg and others, Nature 2012, a woman paralysed nearly 15 years drinking coffee from a bottle with a robot arm.",
+   "Harold Ridley's first plastic lens implant in London in 1949; Aravind Eye Hospital founded in Madurai in 1976 by Dr G. Venkataswamy, lakhs of operations a year.",
+   "Full-body polyurethane swimsuits: dozens of world records in 2008 and 2009, banned from 1 January 2010."
   ],
   "flashcard_words": [
-   "Enhancement",
+   "Helper",
+   "Lens",
+   "Spectacles",
    "Treatment",
-   "Prosthesis",
+   "Enhancement",
    "Pacemaker",
+   "Implant",
+   "Cochlea",
+   "Cochlear implant",
+   "Deaf (with a capital D)",
+   "Sign language",
+   "Prosthesis",
+   "Jaipur Foot",
+   "Lived expertise",
+   "Impairment",
+   "Social model of disability",
+   "Brain implant",
+   "Paralysed",
+   "Gene",
+   "Gene therapy",
+   "Sickle cell disease",
+   "Extended mind",
+   "Replication",
    "Red blood cell",
+   "Oxygen",
+   "Hormone",
    "EPO",
-   "Paralympic class",
-   "Extended mind"
+   "Bone marrow",
+   "Gene variant",
+   "Doping",
+   "Running blade",
+   "Paralympic class"
   ]
  }
 }

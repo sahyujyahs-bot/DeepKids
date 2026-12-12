@@ -3,129 +3,238 @@
  "title": "Stars and galaxies: how a star lives and dies, and where we sit in the Milky Way",
  "level": 5,
  "summary": {
-  "text": "Every star in the night sky is shining now, yet nobody has ever watched one star live its whole life. A star lasts millions or billions of years, and a person lives about a hundred. So how do astronomers know how stars are born, grow old and die? In this lesson you plot real stars by colour and brightness, and the plot turns out to be a life story. Then you follow stars from their birth cloud to the dust they leave behind, and see where the Sun sits in the whole Milky Way.",
+  "text": "Every star in the night sky is shining now, yet nobody has ever watched one star from its start to its end. A star lasts for crores or thousands of crores of years, and a person lives about a hundred. So how do astronomers know how stars form, shine and end? In this lesson you plot real stars by colour and brightness, and the plot turns out to be a life story. Then you follow a star from its cloud to the atoms it leaves behind, and find the Sun's place in the Milky Way.",
   "art": "A child with a graph of coloured dots, with a band of dots running from the top left to the bottom right, and a night sky of stars behind her."
  },
  "intro": {
   "hook": "Walk through a forest of banyan trees. Some are tiny seedlings, some are wide and green, and some are old and hollow. Nobody had to wait two hundred years to learn how a banyan grows. How could you read a whole life from one walk through the forest?",
-  "text": "A star is a huge ball of hot gas that makes its own light. The Sun is one. Stars are like that forest. A star's life is far too long to watch, but the sky holds young, middle-aged and old stars all at once. In this lesson you sort real stars into a picture. The picture tells you how a star is born, how long it lives and how it ends. Then you zoom out to our own galaxy, the Milky Way. A galaxy is a huge island of stars, gas and dust, held together by gravity, the pull that heavy things have on each other. Where does the Sun sit inside it, and how can we find out when we cannot step outside?",
+  "text": "Stars are like that forest. A star is a huge ball of hot gas that makes its own light, and the Sun is one. A star's story is far too long for anyone to watch. But the sky holds young, middle-aged and old stars all at once. In this lesson you sort real stars into a picture. The picture tells you how a star forms, how long it lasts and how it ends. Then you step back to see our own galaxy, the Milky Way. A galaxy is a huge gathering of stars, far bigger than any cluster. Where does the Sun sit inside it? And how can we find out, when we cannot step outside?",
   "art": "A night sky over a forest, with a band of the Milky Way overhead and a red star, a blue star and a yellow star marked."
  },
  "outcomes": [
-  "You will find out how far a light-year is, and place the Moon, the Sun and the nearest star on a ladder of light-times.",
-  "You will sort real stars by colour and brightness, and explain why the sorted picture reads like a life story.",
-  "You will explain, with numbers, why heavier stars live shorter lives.",
+  "You will be able to say what a star is, and how a star differs from a planet.",
+  "You will be able to say how far a light-year is, and why the light from a star is always old.",
+  "You will be able to sort real stars by colour and true brightness, and explain why the sorted picture reads like a life story.",
+  "You will be able to explain what fusion is, and work out with numbers why heavier stars last a shorter time.",
   "You will find out how a star like the Sun ends, how a much heavier star ends, and what each leaves behind.",
-  "You will find out where the heavy atoms in the world were made, and why that makes a cycle.",
-  "You will describe the shape and size of our galaxy, the Milky Way, and explain why we see it as a band.",
-  "You will explain how astronomers mapped a galaxy from the inside, and why dust once fooled them.",
-  "You will find out what happens when two galaxies meet, and why their stars almost never hit each other."
+  "You will find out where the heavier atoms in the world were made, and why the question of gold is still open.",
+  "You will be able to describe the shape and size of the Milky Way, and explain why we see it as a band.",
+  "You will be able to explain how astronomers mapped a galaxy from the inside, and why dust fooled them. You will find out why colliding galaxies do not smash their stars."
  ],
  "explanations": [
   {
-   "concept": "Distances in the sky are counted by how long light takes to cross them, from a light-second to a light-year",
+   "concept": "A star is a huge ball of very hot gas that makes its own light",
    "status": "defined",
-   "definition": "A light-year is the distance light travels in one year, about 9.46 trillion kilometres. A light-second, a light-minute and a light-hour are the same idea for shorter distances.",
-   "description": "Light travels about 300,000 kilometres each second. The distance it covers in one second is a light-second. The Moon is about 1.3 light-seconds away. The Sun is about 8 light-minutes away, and Neptune about 4 light-hours. A light-year is the distance light covers in a whole year, about 9.46 trillion kilometres. Walking 5 kilometres each hour without a stop, you would need about 200 million years to cover it. The nearest star after the Sun, Proxima Centauri, is 4.24 light-years away. That is about 40 trillion kilometres. The Voyager 1 spacecraft travels about 17 kilometres each second. At that speed, the trip to Proxima would take about 75,000 years. There is a second use. The light you see from a far star is old news, because it left the star long ago.",
+   "definition": "A star is a huge ball of very hot, glowing gas, held together by its own gravity, that makes its own light and heat. The Sun is the nearest star.",
+   "description": "Stand on a terrace on a clear night. Almost every point of light you see is a star. A star is a huge ball of very hot, glowing gas. It makes its own light and heat. The Sun is a star, and it is the only one close to us. It is about 109 times as wide as the Earth. Every other star is so far away that it shrinks to a point. A planet is different. A planet is a big ball that goes round a star and shines only by that star's light. The Earth, Mars and Jupiter are planets. A star is held together by gravity. Gravity is the pull that all things have on each other, and bigger things pull harder.",
    "examples": [
-    "A message to a friend on the Moon would take 1.3 seconds to arrive, so every talk would have a small pause.",
-    "The sunlight warming a window left the Sun about 8 minutes earlier.",
-    "Sirius, the brightest star in the night sky, is about 8.6 light-years away. The light you see tonight left it 8.6 years ago.",
-    "The Milky Way is about 100,000 light-years across, and the Andromeda galaxy is about 2.5 million light-years away.",
-    "Shrink every light-year to one millimetre. Proxima Centauri is then 4 millimetres from the Sun. The middle of the Milky Way is 26 metres away, and Andromeda is 2.5 kilometres away."
+    "The Sun is so wide that about 13 lakh Earths would fit inside it.",
+    "Venus often looks like the brightest star of the evening. Venus is a planet. It shines only because sunlight bounces off its clouds.",
+    "Astronomers say a star is born, lives and dies. These are borrowed words. A star is not alive. It forms, shines, runs out of fuel and changes."
    ],
    "perspectives": [],
-   "one_view": "A light-year is a measured length, so there is one honest view of the measure itself. How far away a particular star is can be less certain, and later cards say where.",
+   "one_view": "This is the agreed meaning of the word star. The gas in a star is so hot that scientists give it its own name, plasma.",
+   "art": "A terrace at night with a child looking up, and beside it the Sun drawn as a huge glowing ball with a tiny Earth for scale.",
+   "context": "This card says what a star is and how it differs from a planet, before anything else is built on it."
+  },
+  {
+   "concept": "Distances in the sky are counted by how long light takes to cross them",
+   "status": "defined",
+   "definition": "A light-year is the distance light travels in one year, about 9.46 lakh crore kilometres. A light-second and a light-minute are the same idea for shorter distances.",
+   "description": "Kilometres are too small for the sky. So astronomers use light as a ruler. Nothing travels faster than light. Light covers about 3 lakh kilometres in every second. The distance light covers in one second is called a light-second. The Moon is about 1.3 light-seconds away. The Sun is about 8 light-minutes away. Neptune, the farthest planet, is about 4 light-hours away. For the stars we need a bigger unit still. A light-year is the distance light covers in a whole year. It is about 9.46 lakh crore kilometres. Remember that a light-year measures distance. It does not measure time.",
+   "examples": [
+    "A message to a friend on the Moon would take 1.3 seconds to arrive, so every talk would have a small pause.",
+    "The sunlight on a window in Madurai left the Sun about 8 minutes earlier.",
+    "If you walked 5 kilometres every hour without a stop, one light-year would take you about 20 crore years."
+   ],
+   "perspectives": [],
+   "one_view": "A light-year is a measured length, so there is one honest view of the measure itself. How far away a particular star is can be less certain.",
    "art": "A ladder of rungs: the Moon at 1.3 light-seconds, the Sun at 8 light-minutes, Neptune at 4 light-hours, Proxima Centauri at 4.24 light-years, the Milky Way at 100,000 and Andromeda at 2.5 million.",
    "context": "This card gives the ruler used in every other card: how long light takes to cross a distance."
   },
   {
-   "concept": "Most stars are small and dim, the Sun is heavier than most, and a few stars are giants",
+   "concept": "The nearest star is more than 4 light-years away, so its light is more than 4 years old",
    "status": "defined",
-   "definition": "Stars differ hugely in mass. The lightest true stars have about one twelfth of the Sun's mass, and the heaviest have more than a hundred times the Sun's mass.",
-   "description": "About three out of every four stars in the Milky Way are red dwarfs. Mass is how much stuff something holds, and a heavier star has more mass. A red dwarf is a small, cool, red star with only a fraction of the Sun's mass. Proxima Centauri is one. Red dwarfs are so dim that not one can be seen without a telescope. So the stars you see at night are the rare, bright ones. The Sun is heavier than most stars. At the other end are giants. Betelgeuse, the red star at Orion's shoulder, is about 700 times as wide as the Sun. If it took the Sun's place, it would fill the space out beyond Mars. Mars is a planet, a big ball that goes round the Sun and shines only by the Sun's light. The path a planet follows is its orbit.",
+   "definition": "The nearest star after the Sun is Proxima Centauri, 4.24 light-years away. Light from any star shows the star as it was when the light left.",
+   "description": "After the Sun, the nearest star is Proxima Centauri. It is 4.24 light-years away. That is about 40 lakh crore kilometres. The Voyager 1 spacecraft travels about 17 kilometres each second. At that speed the trip to Proxima would take about 75,000 years. So the stars are very far apart. The ruler of light also works as a clock. Light from Proxima needs 4.24 years to reach us. So tonight we see Proxima as it was 4.24 years ago. The light from a star is always old news. The farther away the star, the older the news.",
    "examples": [
-    "Proxima Centauri has about one eighth of the Sun's mass and gives out less than one hundredth of the Sun's light.",
-    "Sirius is about twice as heavy as the Sun and shines about 25 times as bright.",
-    "The red star at Orion's shoulder is the nakshatra Ardra. A nakshatra is one of the 27 star patches of the Indian sky. Its Tamil name is Thiruvathirai and its Malayalam name is Thiruvathira.",
-    "Most of the stars in a dark village sky are bright, rare stars. The common dim ones are all there too, but too faint to see."
+    "Sirius, the brightest star in the night sky, is about 8.6 light-years away. The light you see tonight left Sirius 8.6 years ago.",
+    "The Andromeda galaxy is about 25 lakh light-years away. Its light set out long before there were any people on the Earth.",
+    "Shrink every light-year to one millimetre. Proxima Centauri is then 4 millimetres from the Sun, and Andromeda is 2.5 kilometres away."
+   ],
+   "perspectives": [],
+   "one_view": "These distances are measured, and the speed of light is known very exactly. There is no serious other view.",
+   "art": "A long dotted line from the Sun to a small red star marked 4.24 light-years, with a tiny spacecraft near the Sun and the label 75,000 years.",
+   "context": "This card shows how far apart stars are, and why starlight always shows the past."
+  },
+  {
+   "concept": "Stars differ in mass, and most stars are small, dim and red",
+   "status": "defined",
+   "definition": "Mass is the amount of matter in a thing. The lightest stars have about one twelfth of the Sun's mass, and the heaviest have more than a hundred times the Sun's mass.",
+   "description": "Stars are not all alike. The biggest difference between them is mass. Mass is the amount of matter in a thing. A cricket ball has more mass than a balloon of the same size. Astronomers compare each star's mass with the Sun's. The lightest stars have about one twelfth of the Sun's mass. The heaviest have more than a hundred times as much. The small ones are by far the most common. About three out of every four stars in our part of space are red dwarfs. A red dwarf is a small, cool, red star. Red dwarfs are so dim that not one can be seen without a telescope.",
+   "examples": [
+    "Proxima Centauri is a red dwarf. It has about one eighth of the Sun's mass and gives out less than one hundredth of the Sun's light.",
+    "Sirius is about twice as heavy as the Sun and gives out about 25 times as much light.",
+    "The Sun is heavier than most stars. The stars you can see on a dark night are the rare, bright ones."
+   ],
+   "perspectives": [],
+   "one_view": "Star counts near the Sun agree on this. Counting the dimmest stars far away is hard, so the exact share of red dwarfs is uncertain.",
+   "art": "A crowd of many small red dots, a few yellow dots and one large blue dot, with the yellow dot labelled the Sun.",
+   "context": "This card introduces mass, the one number that later decides a star's whole story."
+  },
+  {
+   "concept": "A few stars are giants, hundreds of times as wide as the Sun",
+   "status": "defined",
+   "definition": "A giant or supergiant is a star that has swelled to many times the Sun's width. Betelgeuse, at Orion's shoulder, is a red supergiant.",
+   "description": "At the other end from the red dwarfs are the giants. Find Orion, the hunter, in the evening sky of December and January. The red star at the shoulder is Betelgeuse. Betelgeuse is roughly 700 times as wide as the Sun. Put it where the Sun is, and it would fill the space out beyond the path of Mars. Its surface is cooler than the Sun's, which is why it looks red. But the surface is so large that the star gives out about 1 lakh times the Sun's light. A star swells like this when it is near the end of its fuel. A later card explains why.",
+   "examples": [
+    "In the Indian sky this star is counted among the nakshatras, under the name Ardra. A nakshatra is one of the 27 star patches that the Moon passes in a month.",
+    "The same star is Thiruvathirai in Tamil and Thiruvathira in Malayalam.",
+    "Aldebaran, the red star of the nakshatra Rohini, is a giant too, about 44 times as wide as the Sun."
    ],
    "perspectives": [
     {
      "who": "Indian sky tradition, in which the red star at Orion's shoulder is the nakshatra Ardra",
-     "explanation": "Ardra is a Sanskrit word that means moist or wet. The festival Arudra Darshan in Tamil Nadu and the festival Thiruvathira in Kerala carry the name of this star. People noticed its red colour and watched it for centuries. Most modern lists match Ardra with Betelgeuse, but some scholars read the old texts as pointing to a star in Gemini, so the match is debated."
+     "explanation": "Ardra is a Sanskrit word that means moist or wet. The festival Arudra Darshan in Tamil Nadu and the festival Thiruvathira in Kerala carry the name of this star. People noticed the red colour and watched the star for centuries. Most modern lists match Ardra with Betelgeuse. Some scholars read the old star lists as pointing to a star in Gemini, so the match is debated."
     },
     {
      "who": "Modern astronomers, who call Betelgeuse a red supergiant",
-     "explanation": "The star's surface is cooler than the Sun's, about 3,500 degrees Celsius compared with about 5,500. But it is so wide that it shines about 100,000 times as bright as the Sun, though estimates run from about 65,000 to 125,000. It has swelled because it is near the end of its life."
+     "explanation": "They measure a surface of about 3,500 degrees Celsius, compared with about 5,500 for the Sun. Their estimates of its light run from about 65,000 to 125,000 times the Sun's. The star's distance is hard to measure, so its true width is uncertain too."
     }
    ],
    "art": "A row of stars drawn to scale from a tiny red dwarf, to the Sun, to Sirius, to the huge red Betelgeuse, with a small orbit of Mars drawn inside the giant.",
-   "context": "This card shows that stars come in very different sizes, and that the bright ones we see are not the usual ones."
+   "context": "This card shows the rare, huge stars, so that the sorting in the next cards has both ends."
   },
   {
-   "concept": "Sort stars by colour and brightness, and they fall into groups",
+   "concept": "A star's colour tells how hot its surface is",
    "status": "defined",
-   "definition": "A Hertzsprung-Russell diagram is a graph of stars, with colour along the bottom, which tells the temperature, and brightness up the side.",
-   "description": "Take a star and ask two questions. What colour is it? Blue-white stars are hot and red stars are cooler, so colour tells the heat. And how bright is it, that is, how much light does it really give out? Now put a dot on a graph for each star, with colour along the bottom and brightness up the side. The dots do not scatter everywhere. Most fall along one diagonal band, called the main sequence. A few bright red stars sit high above it. These are giants. A few hot but very faint stars sit far below it. These are white dwarfs. Annie Jump Cannon at Harvard sorted hundreds of thousands of stars by the pattern of dark lines in their light. Her work made the graph possible. Ejnar Hertzsprung and Henry Norris Russell then drew it, separately, about 1910.",
+   "definition": "Hot glowing things change colour with temperature. Red stars are the coolest, yellow stars are hotter, and blue-white stars are the hottest.",
+   "description": "Stars are not all white. Look closely and some are reddish, some yellow and some blue-white. The colour is a thermometer. Think of an iron rod in a blacksmith's fire. First the rod glows dull red. As it gets hotter it glows orange, then yellow-white. Stars follow the same rule. A red star has a surface of about 3,000 degrees Celsius. The yellow Sun is at about 5,500 degrees. A blue-white star is at 10,000 degrees or more. So an astronomer can read a star's temperature from far away, just from its colour. Notice that red means cooler here, the opposite of the red and blue marks on a tap.",
+   "examples": [
+    "Rigel, the blue-white star at Orion's foot, is more than twice as hot as the Sun at its surface.",
+    "The coil of an old torch bulb glows orange on a weak cell and yellow-white on a fresh one, because the coil runs hotter.",
+    "Even a red star, the coolest kind, is hotter than any kitchen stove."
+   ],
+   "perspectives": [],
+   "one_view": "The link between colour and temperature is tested in laboratories on the Earth and holds for every glowing hot thing.",
+   "art": "An iron rod glowing dull red, then orange, then yellow-white, above three stars coloured red, yellow and blue-white with their temperatures.",
+   "context": "This card gives the first of the two measurements used to sort stars: colour, which means temperature."
+  },
+  {
+   "concept": "How bright a star looks depends on its distance, so astronomers work out its true brightness",
+   "status": "defined",
+   "definition": "A star's true brightness is the amount of light it really gives out. How bright it looks from the Earth also depends on how far away it is.",
+   "description": "A scooter headlamp at the end of your street looks brighter than a lighthouse far out on the coast. Yet the lighthouse gives out far more light. Stars are the same. Sirius looks like the brightest star at night, partly because it is close, about 8.6 light-years away. Rigel looks a little fainter. But Rigel is about 860 light-years away, and it gives out tens of thousands of times the Sun's light. So astronomers separate two things. One is how bright a star looks. The other is its true brightness, the light it really gives out. To find the true brightness they must first measure the distance.",
+   "examples": [
+    "Hold up a finger and look at it with one eye, then the other. The finger seems to jump. Near stars jump in the same way when the Earth moves to the other side of the Sun. The size of the jump gives the distance.",
+    "Friedrich Bessel in Germany first measured a star's distance in this way in 1838.",
+    "The Gaia satellite has now measured such jumps for more than a billion stars. A billion is a thousand million, or 100 crore."
+   ],
+   "perspectives": [],
+   "one_view": "The method is plain geometry and is agreed. For very far stars the jump is too small to measure well, and distances there are less sure.",
+   "art": "A near scooter headlamp and a far lighthouse seen by one child, with the near lamp drawn brighter, and below it a near star and a far star.",
+   "context": "This card gives the second measurement used to sort stars: the light a star really gives out."
+  },
+  {
+   "concept": "Plot stars by colour and true brightness, and they fall into three groups",
+   "status": "defined",
+   "definition": "A Hertzsprung-Russell diagram is a graph of stars, with colour, which means temperature, along the bottom and true brightness up the side. Most stars fall on one band, called the main sequence.",
+   "description": "Now use both measurements together. Take a sheet of graph paper. Along the bottom goes colour, with hot blue stars on the left and cool red stars on the right. Up the side goes true brightness. Put one dot for each star. You might expect the dots to scatter all over the sheet. They do not. Most dots fall along one slanting band, from hot and bright to cool and dim. Astronomers call this band the main sequence. A few bright red stars sit high above the band. These are the giants. A few hot but very faint stars sit below the band. These are called white dwarfs. Why should stars fall into three groups? The next cards answer that.",
    "examples": [
     "The Sun sits in the middle of the main sequence band.",
-    "Betelgeuse and Aldebaran, the red star of the nakshatra Rohini, lie high in the giants' corner.",
+    "Betelgeuse and Aldebaran lie high in the giants' corner.",
     "Sirius B, the faint companion of Sirius, is a white dwarf. It is hot, but so small that it shines very dimly.",
     "Proxima Centauri sits at the faint, red end of the main sequence."
    ],
    "perspectives": [
     {
-     "who": "Annie Jump Cannon, Williamina Fleming and Antonia Maury, who worked at the Harvard Observatory",
-     "explanation": "These women sorted star light into types for a huge catalogue. Maury noticed that two stars of the same colour could have narrow or wide dark lines. That clue later separated giants from smaller stars, and Hertzsprung credited her. Their work made the graph possible."
+     "who": "Annie Jump Cannon, Williamina Fleming and Antonia Maury, who worked at the Harvard Observatory from the 1880s",
+     "explanation": "These women sorted the light of hundreds of thousands of stars into types, using the dark lines in each star's light. Maury noticed that two stars of the same colour could have narrow or wide lines. That clue later separated giants from smaller stars, and Hertzsprung credited her. Without their catalogue there would have been nothing to plot."
     },
     {
-     "who": "Ejnar Hertzsprung and Henry Norris Russell",
-     "explanation": "Each plotted star colour against star brightness and saw that the stars did not fill the graph. Most lay on a narrow band. They then asked what that band meant, and the answer came in the next cards."
+     "who": "Ejnar Hertzsprung in Denmark and Henry Norris Russell in the United States, about 1910",
+     "explanation": "Each of them, working separately, plotted star colour against true brightness and saw that the stars did not fill the graph. The graph now carries their two names."
     }
    ],
    "art": "A graph with hot blue at the left and cool red at the right, bright at the top and dim at the bottom, showing a diagonal band of dots, a clump at the top right and a few dots at the bottom left.",
-   "context": "This card shows how real stars sort into groups when we plot their colour against their brightness."
+   "context": "This card shows what happens when real stars are plotted by colour against true brightness. You do this in the Star Lineup."
   },
   {
-   "concept": "A cluster of same-age stars lets us read how a star ages from a crowd",
+   "concept": "A star shines because hydrogen joins into helium deep inside it",
    "status": "defined",
-   "definition": "A star cluster is a group of stars born together from one cloud. All its stars have the same age and differ only in mass.",
-   "description": "No one can watch one star for a billion years. So how do we know that the band of dots is a life story? Maybe the dots are just different kinds of stars, like mango trees and jackfruit trees. Clusters answer this. The stars in a cluster were born together, so they are the same age. Only their masses differ. In a young cluster, the band runs all the way up to the heaviest, bluest stars. In an older cluster, the top of the band is missing, because those heavy stars have already died. The point where the band stops is the turn-off point. Where it sits tells the cluster's age.",
+   "definition": "Fusion is the joining of small atoms into bigger ones, which gives out energy. In the core of a star, hydrogen fuses into helium, and this keeps the star shining.",
+   "description": "To read the graph we must know what makes a star shine. Everything is made of atoms, which are tiny building blocks far too small to see. The smallest and most common kind of atom is hydrogen. A star is mostly hydrogen. The middle of a star is called its core. In the Sun's core the temperature is about 1.5 crore degrees Celsius, and the gas is squeezed very hard. There, hydrogen atoms are pushed together so hard that they join. Four of them make one atom of a new kind, helium. This joining is called fusion, and it gives out energy as heat and light. So hydrogen is a star's fuel. Nothing is burning as wood burns. No fire or air is needed.",
    "examples": [
-    "The Pleiades, called Krittika in the Indian sky, are about 100 million years old, and their bright blue stars are still on the band.",
-    "In the oldest clusters, about 12 billion years old, the turn-off point has dropped below the Sun's mass.",
-    "Think of a race that starts together. The fastest runners finish first, even though everyone began at the same moment."
+    "The Sun has been fusing hydrogen for about 4.6 billion years, and most of its hydrogen is still unused.",
+    "Helium was first noticed in the Sun's light during an eclipse, when the Moon covers the Sun, seen from Guntur, in Andhra Pradesh, in 1868. Its name comes from Helios, the Greek word for the Sun.",
+    "The lesson on our Sun follows fusion step by step."
    ],
-   "perspectives": [],
-   "one_view": "The method rests on a plain argument that has passed every test so far. Ages from clusters also agree with ages from other methods, such as the cooling of white dwarfs. The exact age of the oldest clusters is still argued over.",
-   "art": "Two band-shaped graphs side by side: a young cluster with the band reaching the top, and an old cluster with the band stopping halfway, with a marked turn-off point.",
-   "context": "This card shows why the sorted picture of stars can be read as stages of a life."
+   "perspectives": [
+    {
+     "who": "Hermann von Helmholtz and Lord Kelvin, in the 1800s",
+     "explanation": "They thought the Sun shines because it is slowly shrinking, and the squeeze heats it. That would keep the Sun going for only some crores of years. Rocks and fossils showed that the Earth is far older, so the idea failed."
+    },
+    {
+     "who": "Arthur Eddington in 1920, and Hans Bethe in 1939",
+     "explanation": "Eddington suggested that hydrogen joining into helium could power the Sun for billions of years. Bethe worked out the exact steps. Cecilia Payne had shown in 1925 that stars are mostly hydrogen, so the fuel was there."
+    }
+   ],
+   "art": "A cut-away star with a bright core, and a close-up of four small balls joining into one bigger ball with rays of light coming out.",
+   "context": "This card explains the fuel of a star, which every later card about a star's life depends on."
   },
   {
-   "concept": "A star's mass decides its whole story, and heavy stars live short lives",
+   "concept": "A heavier star uses its fuel much faster, so it shines brighter and lasts a shorter time",
    "status": "defined",
-   "definition": "A star's mass sets how bright it shines and how long it lives. The heavier the star, the faster its fuel is used up.",
-   "description": "Here are the sums. A star twice as heavy as the Sun has twice the fuel. But it shines about 11 times as bright, so it burns its fuel 11 times as fast. Its life is two elevenths of the Sun's, about one fifth. The Sun lives about 10 billion years, so that star lives about 2 billion. A star 10 times heavier shines thousands of times as bright and lives only about 30 million years. A red dwarf, one tenth of the Sun's mass, burns so slowly that it can last for trillions of years. The universe is only 13.8 billion years old, so no red dwarf has yet died.",
+   "definition": "A star's mass sets how bright it shines and how long it lasts. The heavier the star, the faster its hydrogen is used up.",
+   "description": "You might think a heavier star, with more hydrogen, would last longer. The opposite is true. In a heavier star, gravity squeezes the core harder. The core gets hotter, and fusion runs much faster. Here is the sum. A star twice as heavy as the Sun has twice the fuel. But it shines about 11 times as bright, so it uses fuel 11 times as fast. Two divided by eleven is about one fifth. The Sun's fuel lasts about 10 billion years, so that star lasts about 2 billion. A star ten times as heavy lasts only about 3 crore years. A red dwarf uses fuel so slowly that it can last a lakh crore years or more.",
    "examples": [
-    "The three bright stars of Orion's belt are less than about 10 million years old, and they will be gone long before the Sun is middle-aged.",
-    "The Sun has shone for 4.6 billion years and has about the same again to go as a steady star.",
-    "Look at the sky in 10 million years, and the bright blue stars of today will be gone. The faint red dwarfs will have hardly changed."
+    "Think of two lorries. One has a tank twice as big, but its engine drinks diesel eleven times as fast. It stops first.",
+    "The three bright stars of Orion's belt are less than about 1 crore years old. They will be gone long before the Sun is middle-aged.",
+    "The universe is about 13.8 billion years old. So no red dwarf has yet run out of fuel."
    ],
    "perspectives": [],
-   "one_view": "These sums are rough rules from models checked against clusters and pairs of stars. The exact numbers change with the star's mass, but that heavier stars live shorter lives is not in doubt.",
+   "one_view": "These sums are rough rules from models checked against clusters and pairs of stars. The exact numbers change with the star's mass. That heavier stars last a shorter time is not in doubt.",
    "art": "Three bars of different lengths marked red dwarf, the Sun and a blue giant, with the blue giant's bar shortest and the red dwarf's longest.",
-   "context": "This card gives the rule that explains why the picture of stars looks the way it does."
+   "context": "This card gives the rule that turns the graph of stars into a story: mass decides brightness and lifetime."
   },
   {
-   "concept": "A star is born when a squeezed clump of gas gets hot enough to fuse hydrogen",
+   "concept": "A cluster of stars that formed together shows that the graph is a life story",
    "status": "defined",
-   "definition": "A protostar is a clump of gas that glows as it is squeezed by its own gravity. It becomes a star when its core reaches about 10 million degrees Celsius and hydrogen fusion starts.",
-   "description": "A nebula is a cloud of gas and dust in space. A clump inside it shrinks under its own gravity, the pull that every part of the clump has on every other part. As the gas falls inward it is squeezed and heats up, the way a bicycle pump heats up when you push the air in. The clump glows, but it is not yet a star. Fusion is when tiny hydrogen atoms join into bigger helium atoms and give out heat and light. It starts only when the core reaches about 10 million degrees Celsius. For a star like the Sun, the whole path from clump to steady star takes tens of millions of years. Below about one twelfth of the Sun's mass, the core never gets hot enough to fuse ordinary hydrogen. Such failed stars are called brown dwarfs.",
+   "definition": "A star cluster is a group of stars that formed together from one cloud. Its stars have nearly the same age and differ mainly in mass.",
+   "description": "Nobody can watch one star for a billion years. So how do we know the three groups are stages of one life? Perhaps they are simply different kinds, like mango trees and jackfruit trees. Clusters settle it. A cluster is a group of stars that formed together, so they are the same age. Only their masses differ. In a young cluster, the band on the graph runs right up to the heaviest, bluest stars. In an old cluster, the top of the band is missing. Those heavy stars have used up their fuel and moved to the giants' corner. The place where the band now stops is called the turn-off point. It tells the cluster's age.",
    "examples": [
-    "The Orion Nebula, about 1,300 light-years away, holds hundreds of newborn stars hidden in glowing gas.",
-    "Infrared is light that our eyes cannot see, but we feel it as heat. Infrared telescopes, such as the James Webb Space Telescope, see through dust to find baby stars.",
-    "A brown dwarf has between about 13 and 80 times the mass of Jupiter. That is heavier than the biggest planets and lighter than the smallest stars."
+    "The Pleiades, called Krittika in the Indian sky, are about 10 crore years old. Their bright blue stars are still on the band.",
+    "In the oldest clusters, about 12 billion years old, the band stops below the Sun's mass.",
+    "Think of a class in which every child is nine years old. Any difference in height cannot come from age."
+   ],
+   "perspectives": [],
+   "one_view": "The argument has passed every test so far. Ages from clusters also agree with ages from other methods, such as the cooling of white dwarfs. The exact age of the oldest clusters is still argued over.",
+   "art": "Two band-shaped graphs side by side: a young cluster with the band reaching the top, and an old cluster with the band stopping halfway, with a marked turn-off point.",
+   "context": "This card gives the test that proves the sorted picture of stars shows stages, not kinds."
+  },
+  {
+   "concept": "A star forms when a clump of gas is squeezed until fusion starts",
+   "status": "defined",
+   "definition": "A nebula is a cloud of gas and dust in space. A protostar is a clump of that gas glowing from the squeeze of its own gravity. It becomes a star when fusion starts in its core.",
+   "description": "Now follow one star from the start. Between the stars float huge, cold clouds of gas and dust. Such a cloud is called a nebula. Inside it, a thicker clump pulls itself together by its own gravity. As the gas falls inward it is squeezed, and squeezed gas heats up. A bicycle pump gets hot in the same way when you pump a tyre hard. The clump begins to glow. At this stage it is called a protostar. It is not yet a star, because no fusion is happening. The squeeze goes on until the core reaches about 1 crore degrees Celsius. Then hydrogen starts to fuse, and a star has formed. For a star like the Sun this takes a few crore years.",
+   "examples": [
+    "The Orion Nebula, about 1,300 light-years away, holds hundreds of newly formed stars inside glowing gas.",
+    "Infrared is light that our eyes cannot see. Infrared telescopes, such as the James Webb Space Telescope, see through dust to find protostars.",
+    "You test the squeeze yourself in the experiment on squeezed air."
+   ],
+   "perspectives": [],
+   "one_view": "The main steps are agreed and have been photographed at every stage in different clouds. What first makes a clump begin to shrink is still studied.",
+   "art": "Four panels: a cloud, a clump, a glowing protostar with a disc, and a steady star, with the temperature at the core marked at each step.",
+   "context": "This card shows the first stage of a star's story: from a cold cloud to the start of fusion."
+  },
+  {
+   "concept": "Some clumps are too light to become stars, and they are called brown dwarfs",
+   "status": "defined",
+   "definition": "A brown dwarf is a ball of gas heavier than a planet but too light to fuse ordinary hydrogen. It has less than about one twelfth of the Sun's mass.",
+   "description": "Not every clump makes it. To start fusion, the core must reach about 1 crore degrees. A light clump does not have enough gravity to squeeze its core that hard. Below about one twelfth of the Sun's mass, ordinary hydrogen never fuses. The ball glows dull red from the heat of the squeeze, and then slowly cools. Such a ball is called a brown dwarf. A brown dwarf has between about 13 and 80 times the mass of Jupiter, the biggest planet round the Sun. So brown dwarfs sit between the biggest planets and the smallest stars. Nature does not draw a sharp line there, and astronomers do not agree on where to draw one.",
+   "examples": [
+    "The nearest known brown dwarfs are a pair about 6.5 light-years away. They were found only in 2013, because they are so dim.",
+    "Jupiter would need about 80 times its present mass to shine as a star."
    ],
    "perspectives": [
     {
@@ -137,17 +246,17 @@
      "explanation": "A body that formed in a disc round a star, as a planet does, is a planet, even if it is heavy. A body that formed by its own cloud collapse is a star or brown dwarf, even if it is light. The two ways of sorting disagree about some real objects."
     }
    ],
-   "art": "Four panels: a cloud, a clump, a glowing protostar with a disc, and a steady star, with the temperature at the core marked at each step.",
-   "context": "This card shows what has to happen for a clump of gas to become a star."
+   "art": "A row of three balls: Jupiter, a dull red-brown ball a little larger, and a small red star, with their masses marked underneath.",
+   "context": "This card shows the lower limit of what a star is, and that the line between planet and star is partly our choice."
   },
   {
-   "concept": "Most stars are born in families, so the Sun once had brothers and sisters",
+   "concept": "Most stars form in groups, and the Sun very likely did too",
    "status": "defined",
-   "definition": "A big cloud makes many stars at once, so most stars are born in groups of tens to many thousands. Over time the groups drift apart.",
-   "description": "A big cloud does not make one star. It breaks into many clumps, and each clump becomes a star. So most stars begin in a group. The Pleiades are still together after about 100 million years. Most groups scatter within a few hundred million years, pulled apart by passing clouds and by the galaxy's own pull. The Sun was probably born in such a group about 4.6 billion years ago. Meteorites hold traces of aluminium-26, a kind of atom that breaks down quickly on its own. It must have been made shortly before the Sun formed. This hints that a heavy star blew up or shed gas close by. Since then, the Sun's family has spread across the sky. Astronomers search for them, but no sibling is certain.",
+   "definition": "A big cloud makes many stars at once, so most stars form in groups of tens to many thousands. Over time the groups drift apart.",
+   "description": "A big cloud does not make one star. The cloud breaks into many clumps, and each clump becomes a star. So most stars begin in a group. The Pleiades are still together after about 10 crore years. Most groups scatter sooner. Passing clouds and the pull of the rest of the galaxy tug the stars apart. The Sun formed about 4.6 billion years ago, very likely in such a group. One clue lies in meteorites, which are stones that fall from space. They hold traces left by aluminium-26, a kind of atom that breaks down quickly. It must have been made shortly before the Sun formed, perhaps by a heavy star close by. Astronomers search for stars that formed with the Sun. None is certain yet.",
    "examples": [
-    "The Pleiades hold about a thousand stars and look like a small cluster to the naked eye.",
-    "Young groups like the one in the Orion Nebula are still wrapped in the glowing gas they were born from."
+    "The Pleiades hold about a thousand stars. To the eye they look like a small bunch of six or seven.",
+    "The young group in the Orion Nebula is still wrapped in the gas it formed from."
    ],
    "perspectives": [
     {
@@ -156,89 +265,112 @@
     },
     {
      "who": "Researchers who doubt that a heavy star blew up close to the young Sun",
-     "explanation": "They say the short-lived atoms could have come from winds of earlier stars, or from the Sun's own cloud, and no exploding star nearby is needed."
+     "explanation": "They say the short-lived atoms could have come from winds of earlier stars, or from the Sun's own cloud. No exploding star nearby is needed."
     }
    ],
    "art": "A glowing cloud with a dozen young stars inside it, and a later picture of the same stars drifting apart.",
-   "context": "This card shows that a star starts as part of a group, and why the Sun's relatives are lost."
+   "context": "This card shows that stars start in groups, and why the stars that formed with the Sun are now lost in the crowd."
   },
   {
-   "concept": "Most of a star's years are a long steady middle, and the Sun is about halfway",
+   "concept": "For most of its years a star stays steady, and the Sun is about halfway through",
    "status": "defined",
-   "definition": "A main sequence star fuses hydrogen into helium in its core and stays steady for billions of years. The Sun is about halfway through this stage.",
-   "description": "In its middle age, a star is in balance. Gravity pulls inward, and hot gas pushes outward, and neither wins. Fusion in the core keeps the gas hot, and the balance holds for billions of years. The Sun is 4.6 billion years old and has about 5 billion years of this steady life left. Over that time it slowly gets brighter, by about one percent in every hundred million years. In about a billion years it will be about 10 percent brighter. Many scientists think that will be enough to make the Earth's oceans slowly disappear, long before the Sun itself changes shape.",
+   "definition": "A main sequence star fuses hydrogen into helium in its core. It stays steady because the outward push of its hot gas balances the inward pull of gravity.",
+   "description": "Once fusion starts, a star settles down. Two things now work against each other. Gravity pulls all the gas inward. The hot gas pushes outward. Fusion keeps the gas hot, so neither side wins. While this balance holds, the star sits on the main sequence band of the graph. The Sun has been steady for 4.6 billion years. It has about 5 billion more years of this stage to go. It is not perfectly unchanging. The Sun grows brighter by about one part in a hundred every 10 crore years. In about a billion years it will be about a tenth brighter. Many scientists think that will slowly dry up the Earth's oceans.",
    "examples": [
-    "Think of the Sun's 10 billion years of steady shining as a school day of 10 hours. We are now about 4 hours and 36 minutes into it.",
-    "Astronomers call a star like the Sun a yellow dwarf. The word dwarf only means the star is on the main sequence band.",
-    "A red dwarf like Proxima Centauri stays in middle age so long that no red dwarf in the universe has yet left it."
+    "Think of the Sun's 10 billion steady years as a school day of 10 hours. We are now about 4 hours and 36 minutes into the day.",
+    "Astronomers call a star like the Sun a yellow dwarf. Here the word dwarf only means that the star is on the main sequence band.",
+    "A balloon keeps its size in the same way. The rubber squeezes inward and the air inside pushes outward."
    ],
    "perspectives": [],
-   "one_view": "These timings come from computer models of the Sun, checked against many other stars and the age of the oldest rocks in the solar system. The details shift a little with each new study.",
+   "one_view": "These timings come from computer models of the Sun. The models are checked against many other stars and against the age of the oldest rocks in the solar system. The details shift a little with each new study.",
    "art": "A timeline of the Sun from birth to a red giant, with a pointer at the middle marked now.",
-   "context": "This card puts the Sun in the middle of its steady stage, so the next cards can show how stars end."
+   "context": "This card explains the long steady stage of a star, and puts the Sun in the middle of it."
   },
   {
-   "concept": "A star like the Sun ends gently, as a red giant, a glowing shell and a white dwarf",
+   "concept": "A star like the Sun ends quietly: a red giant, a glowing shell, then a white dwarf",
    "status": "defined",
-   "definition": "When the hydrogen in its core is used up, a star like the Sun swells into a red giant. Later it sheds its outer layers, and the bare core is left as a white dwarf.",
-   "description": "When the hydrogen in the core runs short, the core shrinks and heats. The outer layers swell and cool, and the star becomes a red giant. The Sun will grow to more than a hundred times its present width. It will almost certainly swallow Mercury and Venus. Then the star puffs its outer layers away. The gas forms a glowing shell called a planetary nebula, though it has nothing to do with planets. The bare core in the middle is a white dwarf. It is about as wide as the Earth but has about the mass of the Sun. A teaspoon of it would weigh about 5 tonnes. It no longer makes new energy. It slowly cools for an enormously long time.",
+   "definition": "When the hydrogen in its core runs out, a star like the Sun swells into a red giant. Later it sheds its outer layers, and the bare core is left as a white dwarf.",
+   "description": "What happens when the hydrogen in the core runs out? Fusion in the core stops, so the push weakens there. Gravity squeezes the core, and the core heats up. Hydrogen then fuses in a layer around the core, faster than before. The extra heat puffs the outer layers outward. They swell and cool, and the star becomes a red giant. The Sun will grow to more than a hundred times its present width. Later the star blows its outer layers away as a glowing shell of gas. The bare core is left. It is called a white dwarf. A white dwarf is about as wide as the Earth but holds about half the Sun's mass or more. It makes no new energy and slowly cools.",
    "examples": [
-    "The Ring Nebula, about 2,300 light-years away, is the glowing shell of a star that has shed its layers. A small telescope shows it.",
-    "Sirius B is a white dwarf with about the mass of the Sun packed into a ball the size of the Earth.",
-    "A teaspoon of white dwarf would weigh about as much as a big elephant."
+    "The Ring Nebula, about 2,300 light-years away, is such a glowing shell. A small telescope shows it.",
+    "The glowing shell is called a planetary nebula. The name is an old mistake, and the shell has nothing to do with planets.",
+    "A teaspoon of white dwarf would weigh about 5 tonnes, about as much as a big elephant."
    ],
    "perspectives": [
     {
      "who": "Klaus-Peter Schröder and Robert Connon Smith, in a study published in 2008",
-     "explanation": "They worked out that the Earth will be pulled into the swollen Sun by tides. Tides are the stretching pull of one body on another, like the Moon's pull that raises sea tides. This holds even though the Earth's orbit widens as the Sun loses mass."
+     "explanation": "The swollen Sun will almost certainly swallow Mercury and Venus. These two astronomers worked out that the Earth will be dragged in as well, about 7.6 billion years from now. The Earth's path widens as the Sun loses mass, but the pull and drag of the Sun's swollen outer layers win."
     },
     {
      "who": "Astronomers whose models give the Earth a narrow escape",
-     "explanation": "Different models of how much mass the Sun sheds, and how its outer layers drag on a planet, can leave the Earth just outside. The fate of the Earth is still an open question."
+     "explanation": "Estimates differ on how much mass the Sun sheds and how strongly its outer gas drags on a planet. Some leave the Earth just outside. Whether the Earth is swallowed is still an open question."
     }
    ],
    "art": "Three pictures in order: a small yellow star, a huge red giant with the orbits of Mercury and Venus inside it, and a glowing ring shell with a tiny white dot in the centre.",
-   "context": "This card follows a star of the Sun's size from the end of its middle age to its quiet last stage."
+   "context": "This card follows a star of the Sun's mass from the end of its steady stage to its quiet last stage."
   },
   {
-   "concept": "A star more than about eight times the Sun's mass ends in a supernova",
+   "concept": "A star more than about eight times the Sun's mass ends in an explosion called a supernova",
    "status": "defined",
-   "definition": "A supernova is the explosion that ends the life of a very heavy star. For a few weeks, one star can shine as bright as a whole galaxy.",
-   "description": "A star much heavier than the Sun ends in a far more violent way. In a heavy star, fusion does not stop at helium. The core gets hot enough to fuse helium into carbon, then into oxygen, neon, silicon and finally iron. Each stage lasts a shorter time than the one before. The last stage, silicon, lasts about a day. Then the core is iron, and fusing iron takes in energy instead of giving it out. Nothing holds the core up. In less than a second the core collapses, and the outer layers rebound in a huge explosion. For weeks the star shines as brightly as billions of stars. The blast throws the star's atoms out into space.",
+   "definition": "A supernova is the explosion that ends the shining of a very heavy star. For a few weeks, one star can shine as bright as a whole galaxy.",
+   "description": "A much heavier star ends very differently. Its core is hot enough to go on fusing after the hydrogen is gone. Helium fuses into carbon. Carbon fuses into heavier atoms, one kind after another, up to iron. Each stage is shorter than the one before. The last one takes about a day. Iron is where it stops, because fusing iron takes energy in and gives none out. Now nothing holds the core up. In less than a second the core falls in on itself. The outer layers fall after it, bounce and are blown out into space. This explosion is a supernova. For some weeks the one star can outshine billions of stars.",
    "examples": [
-    "In 1987 a supernova exploded in the Large Magellanic Cloud. This small galaxy next to ours is about 168,000 light-years away. About two dozen neutrinos, tiny particles that pass through almost everything, from the collapsing core were caught on Earth a few hours before its light arrived.",
-    "In our galaxy, a supernova goes off about once or twice in a century, but dust hides most of them. The last one seen with the naked eye here was in 1604.",
-    "Much of the iron in your blood was made in stars and spread by explosions like this."
+    "In 1987 a supernova was seen in the Large Magellanic Cloud, a small galaxy about 1.68 lakh light-years away.",
+    "A neutrino is a tiny particle that passes through almost everything. About two dozen neutrinos from that collapsing core were caught on the Earth, a few hours before the light arrived.",
+    "In our galaxy a supernova goes off about once or twice in a century. Dust hides most of them. The last one seen by eye was in 1604."
    ],
    "perspectives": [],
-   "one_view": "The steps are agreed, from models checked against hundreds of supernovae seen in other galaxies. How the collapsing core turns into an outward explosion is still being worked out by computer models.",
+   "one_view": "The steps are agreed, from models checked against hundreds of supernovae seen in other galaxies. Exactly how the falling core turns into an outward blast is still being worked out.",
    "art": "A star drawn as an onion with layers labelled hydrogen, helium, carbon, oxygen, silicon and an iron core, and a second picture of a bright explosion.",
-   "context": "This card follows a heavy star to its end, and shows where heavy atoms like iron come from."
+   "context": "This card follows a heavy star to its end, and shows where atoms as heavy as iron are built."
   },
   {
-   "concept": "A supernova leaves a neutron star or a black hole",
+   "concept": "The core left by a supernova becomes a neutron star or a black hole",
    "status": "defined",
    "definition": "A neutron star is the collapsed core of a heavy star, about 20 kilometres wide and heavier than the Sun. A black hole is a region where gravity is so strong that nothing, not even light, can leave.",
-   "description": "If the iron core is a little heavier than the Sun, it collapses to a ball made of neutrons. Neutrons are tiny particles that sit in the middle of atoms. The ball is called a neutron star. It is about 20 kilometres wide, the size of a city. A teaspoon of it would weigh about a billion tonnes. Many neutron stars spin, and their beams sweep past us like a lighthouse. We then see a regular blink, and call the star a pulsar. Jocelyn Bell, then a student at Cambridge, found the first pulsar in 1967 as a steady beat in her radio recordings. The 1974 Nobel Prize for it went to her supervisor and another man. If the core is much heavier, nothing stops the collapse, and a black hole forms.",
+   "description": "The outer layers of the star are blown away. What about the core that fell in? Every atom has a tiny centre, and some of the particles in that centre are called neutrons. The collapse crushes the core into a ball made almost only of neutrons. This is a neutron star. It is about 20 kilometres wide, the size of a city, yet it is heavier than the Sun. A teaspoon of it would weigh more than 100 crore tonnes. If the core is heavier than about three Suns, even neutrons cannot hold it up. The core keeps collapsing and becomes a black hole. From inside a black hole nothing can get out, not even light.",
    "examples": [
-    "The Crab Pulsar spins about 30 times each second, in the middle of the Crab Nebula, the gas left by the supernova of 1054 CE.",
-    "India's Giant Metrewave Radio Telescope near Pune and the Ooty Radio Telescope in the Nilgiris both watch pulsars.",
-    "If the Sun became a black hole of the same mass, the Earth would keep going round it in the same orbit. A black hole does not pull things in from far away."
+    "If the Sun were replaced by a black hole of the same mass, the Earth would keep going round it on the same path. A black hole does not pull in things from far away.",
+    "In 2015, detectors caught ripples in space from two black holes merging. These ripples are called gravitational waves.",
+    "The lesson on black holes takes this further."
    ],
    "perspectives": [],
-   "one_view": "Neutron stars and black holes of this kind have been measured directly, including the ripples in space from two black holes merging in 2015. What matter is like deep inside a neutron star is not yet known.",
+   "one_view": "Neutron stars and black holes of this kind have been measured in several ways. What matter is like deep inside a neutron star is not yet known.",
    "art": "A city map with a neutron star drawn as a tiny ball the width of the city, with two beams of light sweeping out like a lighthouse.",
-   "context": "This card shows what is left in the middle after a heavy star explodes."
+   "context": "This card shows what remains at the centre after a heavy star explodes."
   },
   {
-   "concept": "People recorded exploding stars for a thousand years before anyone knew what they were",
+   "concept": "A spinning neutron star can blink like a lighthouse, and Jocelyn Bell found the first one",
    "status": "defined",
-   "definition": "A guest star was the old Chinese name for a star that appeared where none had been seen. Many guest stars were supernovae.",
-   "description": "In 1006 CE a star brighter than Venus appeared in the south. Astronomers in China, Egypt, Iraq and Europe wrote it down. Ali ibn Ridwan in Cairo said it gave a little more than a quarter of the light of the Moon. In 1054 CE Chinese astronomers recorded a guest star in Taurus. It was seen in daylight for 23 days. Today that star is the Crab Nebula, still growing. In 1572 Tycho Brahe, and in 1604 Johannes Kepler, saw new stars in Europe. Nobody knew these were exploding stars until astronomers saw them in other galaxies and matched the light and the leftover clouds.",
+   "definition": "A pulsar is a spinning neutron star whose beams of radio waves sweep past the Earth, so that we receive a regular blink.",
+   "description": "How do we know neutron stars are real, when they are so small? Many of them spin, and they send out narrow beams of radio waves. Radio waves are a kind of light that our eyes cannot see. As the star spins, a beam sweeps past the Earth again and again, like the lamp of a lighthouse. A radio telescope then picks up a steady blink. Such a star is called a pulsar. In 1967 Jocelyn Bell was a student at Cambridge in England. She had helped to build a radio telescope that drew about 30 metres of paper chart each day. On the chart she noticed a tiny, regular beat, once every 1.3 seconds. She had found the first pulsar.",
    "examples": [
-    "The Crab Nebula's gas is still moving away at about 1,500 kilometres each second.",
-    "Records of 1054 are firm from China and Japan. A few from Arab lands and North America are less certain, and none is certain from India or Europe.",
-    "Because the Crab Nebula is about 6,500 light-years away, the star really exploded about 6,500 years before people saw it."
+    "The Crab Pulsar spins about 30 times each second. It sits in the Crab Nebula, the gas left by a supernova seen in 1054 CE.",
+    "The Ooty Radio Telescope in the Nilgiris and the Giant Metrewave Radio Telescope near Pune both study pulsars.",
+    "The 1974 Nobel Prize for the discovery went to her supervisor, Antony Hewish, and to Martin Ryle. Jocelyn Bell was left out."
+   ],
+   "perspectives": [
+    {
+     "who": "Jocelyn Bell Burnell, looking back on the prize",
+     "explanation": "She has said that she was not upset, because at that time prizes went to the leaders of projects and not to students. In 2018 she won a large prize of her own and gave all the money to help students from groups that are few in physics."
+    },
+    {
+     "who": "Fred Hoyle and other astronomers, in 1974 and since",
+     "explanation": "They said openly that leaving her out was unjust, because she built much of the telescope, found the signal and showed that it was real."
+    }
+   ],
+   "art": "A small ball with two narrow beams sweeping round like a lighthouse, and a strip of chart paper with evenly spaced little bumps.",
+   "context": "This card shows how neutron stars were actually found, and who found them."
+  },
+  {
+   "concept": "People wrote down exploding stars for a thousand years before anyone knew what they were",
+   "status": "defined",
+   "definition": "A guest star was the old Chinese name for a star that appeared where none had been seen before. Several guest stars were supernovae.",
+   "description": "A supernova in our own galaxy can be seen without any telescope. So people saw them long before they understood them. In 1006 CE a new star appeared low in the southern sky. Astronomers in China, Egypt, Iraq and Europe wrote about it. Ali ibn Ridwan, in Cairo, wrote that it gave a little more than a quarter of the Moon's light. In 1054 CE astronomers in China recorded a guest star near the horns of Taurus, the Bull. It could be seen in daylight for 23 days. In that place today is the Crab Nebula, a cloud of gas that is still spreading. The old notes give the date. The cloud gives the proof.",
+   "examples": [
+    "The gas of the Crab Nebula is still moving outward at about 1,500 kilometres each second.",
+    "Records of 1054 CE are firm from China and Japan. A few from Arab lands and North America are less certain. None is certain from India or Europe.",
+    "The Crab Nebula is about 6,500 light-years away. So the star really exploded about 6,500 years before anyone saw it."
    ],
    "perspectives": [
     {
@@ -250,44 +382,48 @@
      "explanation": "He described the bright star of 1006 in a commentary on a Greek book, including its brightness, its position and how long it stayed. His account is among the best we have."
     },
     {
+     "who": "Tycho Brahe in 1572 and Johannes Kepler in 1604, in Europe",
+     "explanation": "Each measured a new star carefully and showed that it lay far beyond the Moon. In Europe many people then believed that the far sky never changes. These two new stars showed that it does."
+    },
+    {
      "who": "Some researchers who read rock paintings in Chaco Canyon in New Mexico, in the United States",
      "explanation": "They think a painting of a star beside a crescent Moon records the star of 1054. Others say the picture could show something else, or may come from a different time. This is still debated."
     }
    ],
    "art": "A Chinese scroll with a bright star marked in Taurus, and beside it a modern photograph of the Crab Nebula with the same position marked.",
-   "context": "This card shows that people have been watching stars die for a thousand years, and what their records give us."
+   "context": "This card shows that careful old records from many countries are still used as evidence today."
   },
   {
-   "concept": "Dying stars return their atoms to the clouds, and new stars are made from them",
+   "concept": "Stars make the heavier atoms and return them to the clouds, where new stars form",
    "status": "defined",
-   "definition": "Stars make heavier atoms from lighter ones, and return them to space when they die. New stars and planets are built from this used gas.",
-   "description": "The Big Bang, the start of the universe about 13.8 billion years ago, made almost only hydrogen and helium. Every other kind of atom, such as carbon, oxygen and iron, was made inside stars and thrown out. A paper in 1957 by Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle worked out in detail how this happens. Stars like the Sun puff out carbon and nitrogen when they shed their layers. Exploding stars scatter oxygen, silicon and iron. The scattered atoms mix into clouds, and new stars form from them. Each new generation has more heavy atoms than the one before. The first stars had only hydrogen and helium, so they could not have had rocky planets.",
+   "definition": "Stars build heavier atoms from lighter ones and return them to space when they end. New stars and planets form from this enriched gas.",
+   "description": "Where do the blown-out layers go? They mix back into the clouds between the stars. This matters because of what they carry. The universe began about 13.8 billion years ago, in the event called the Big Bang. It made almost only hydrogen and helium. Every other kind of atom was built later, inside stars. Stars like the Sun make carbon and nitrogen and puff them out in their shells. Supernovae scatter oxygen, silicon and iron. New stars then form from the enriched clouds. So each generation of stars starts with more heavy atoms than the one before. The first stars had none, so no rocky planets could form around them. The Sun is a later star. The Earth and your body are built from atoms that earlier stars made.",
    "examples": [
-    "The Sun and the Earth were made from gas that earlier stars had already used.",
-    "In the 1950s, Margaret Burbidge was first refused time on a great telescope because she was a woman. She then applied as her husband's assistant and did the observing herself.",
-    "The James Webb Space Telescope looks for the oldest galaxies, with the first stars made only of hydrogen and helium."
+    "The oxygen you breathe and the calcium in your bones were made inside stars that ended before the Sun formed.",
+    "The Class 5 lesson on where atoms come from follows each kind of atom to its source.",
+    "The James Webb Space Telescope looks for the earliest galaxies, to find stars made only of hydrogen and helium."
    ],
    "perspectives": [
     {
-     "who": "George Gamow, Ralph Alpher and Hans Bethe, in a paper of 1948",
-     "explanation": "They said all atoms were made in the first minutes of the Big Bang. This was right for hydrogen and helium. It failed for heavier atoms. No steady atom with five or eight particles in its nucleus, its tiny middle, exists to help build the next one."
+     "who": "George Gamow and Ralph Alpher, in a paper of 1948",
+     "explanation": "They proposed that all kinds of atom were made in the first minutes of the Big Bang. This was right for hydrogen and helium. It failed for heavier atoms, because the building stops at a gap just above helium."
     },
     {
-     "who": "Fred Hoyle and the Burbidges and Fowler, in 1957",
-     "explanation": "They showed that stars can bridge that gap and build the heavy atoms in steps. Their picture is now the accepted one."
+     "who": "Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle, in a paper of 1957",
+     "explanation": "They showed in detail how stars build the heavier atoms in steps. Margaret Burbidge did much of the observing. A great telescope had first refused her time because she was a woman, so she applied as her husband's assistant. Their picture is the accepted one."
     }
    ],
    "art": "A circle with four steps: a gas cloud, a star shining, an explosion or shed shell, and a new cloud with a new star and planets forming.",
-   "context": "This card shows how the dust and gas left by dying stars become the material of new ones."
+   "context": "This card closes the loop: the end of one star supplies the material for the next."
   },
   {
-   "concept": "Where did the gold come from? Colliding neutron stars are one answer, and the whole story is open",
+   "concept": "Where gold comes from is still argued, and crashing neutron stars are one answer",
    "status": "debated",
    "definition": "Atoms heavier than iron, such as gold, need a huge, brief burst of neutrons to build. Scientists still argue about which events make most of them.",
-   "description": "Atoms heavier than iron cannot be made by ordinary fusion, because fusing iron takes energy. To build gold, nuclei must catch many neutrons very fast. That needs a huge, brief burst. In August 2017, detectors on Earth caught the ripples in space from two neutron stars merging, about 130 million light-years away. Telescopes then saw the afterglow, and its light showed freshly made heavy atoms, including gold and platinum. By one estimate, this one crash made gold and platinum equal to about ten times the mass of the Earth. But do such crashes make all the gold we see? Some scientists say other events also add a share.",
+   "description": "Fusion inside stars stops at iron. Yet gold, silver and platinum exist, and they are heavier than iron. To build them, the centre of an atom must catch many neutrons very quickly. That needs a place flooded with neutrons for a moment. In August 2017, detectors caught gravitational waves from two neutron stars crashing together. The crash was about 13 crore light-years away. Telescopes then watched the glow fade over some days. The glow fitted freshly made heavy atoms of the kinds that include gold and platinum. By one estimate, this single crash made gold and platinum equal to about ten times the mass of the Earth. But do such crashes make most of the gold in the universe? On that, scientists disagree.",
    "examples": [
-    "A gold bangle in a jeweller's shop in Thrissur or Madurai holds atoms made in a star explosion or a star crash. That was long before the Sun.",
-    "Indian telescopes, including the AstroSat satellite and the Giant Metrewave Radio Telescope, took part in watching the afterglow of the 2017 crash."
+    "A gold bangle in a jeweller's shop in Thrissur or Madurai holds very old atoms. They were made in a star's explosion or a crash of stars, long before the Sun formed.",
+    "Indian instruments, including the AstroSat satellite and the Giant Metrewave Radio Telescope, took part in watching the glow of the 2017 crash."
    ],
    "perspectives": [
     {
@@ -304,32 +440,32 @@
     }
    ],
    "art": "Two neutron stars spiralling together, a burst of light and a scatter of golden dots, beside a gold bangle.",
-   "context": "This card shows an open question in the story of atoms, and how a single measured event changed it."
+   "context": "This card shows an open question in the story of atoms, and how one measured event changed the argument."
   },
   {
-   "concept": "The Milky Way is a flat disc about 100,000 light-years across, and we live inside it",
+   "concept": "The Milky Way is a flat disc of stars, and the Sun is about halfway out from its centre",
    "status": "defined",
-   "definition": "A galaxy is a huge family of stars, gas and dust held together by gravity. The Milky Way is our galaxy.",
-   "description": "So far we have looked at single stars. Now zoom out to all the stars together. The Milky Way holds somewhere between 100 billion and 400 billion stars. Most lie in a thin disc about 100,000 light-years wide and about 1,000 light-years thick. If the disc were as wide as a 100-metre pitch, it would be about a metre thick. In the middle is a bulge with a bar of stars, and around the disc is a faint halo of old stars. The Sun is about 26,000 light-years from the centre, about halfway out. It goes round the centre at about 220 kilometres each second, which is about 800,000 kilometres each hour. One lap takes about 230 million years. So the Sun has made about 20 laps since it was born.",
+   "definition": "A galaxy is a huge gathering of stars, gas and dust held together by gravity. The Milky Way is the galaxy we live in.",
+   "description": "So far we have followed single stars. Now step back. Stars are not spread evenly through space. They are gathered in huge groups called galaxies. Our galaxy is the Milky Way. It holds somewhere between 100 billion and 400 billion stars. Most of them lie in a thin disc, shaped like a dosa. The disc is about 1 lakh light-years across and only about 1,000 light-years thick. At the centre is a thick bulge with a bar of stars across it. The Sun is about 26,000 light-years from the centre, roughly halfway to the edge. It goes round the centre at about 220 kilometres each second. One lap takes about 23 crore years.",
    "examples": [
-    "In Hindi, and in many Indian languages, the Milky Way is called Akash Ganga, the river of the sky.",
+    "In many Indian languages the Milky Way is called Akash Ganga, the river of the sky.",
     "If you counted one star each second, counting 100 billion stars would take about 3,200 years.",
-    "One lap ago, about 230 million years back, the first dinosaurs were only just appearing on the Earth."
+    "The Sun has made about 20 laps since it formed. One lap ago, the first dinosaurs were only just appearing on the Earth."
    ],
    "perspectives": [],
    "one_view": "The shape is agreed. The number of stars is uncertain by a factor of about four. Dim red dwarfs and the far side of the galaxy are hard to count.",
    "art": "A face-on picture of a spiral galaxy with a bar and the Sun marked about halfway out, and a side view like a thin plate with a bulge.",
-   "context": "This card gives the shape, size and numbers of our galaxy, and shows where the Sun sits."
+   "context": "This card gives the shape, size and numbers of our galaxy, and the Sun's place in it."
   },
   {
-   "concept": "We see the Milky Way as a band because we are inside the disc",
+   "concept": "We see the Milky Way as a band because we look at the disc from inside",
    "status": "defined",
-   "definition": "Looking along the disc, our line of sight passes through huge numbers of stars. Looking out of the disc, it passes through few.",
-   "description": "Imagine standing inside a thin, flat crowd, such as people on a wide railway platform. Look along the platform, and people in every direction blur into a band. Look up, and you see almost nobody. The Milky Way works the same way. When we look along the disc, billions of faint stars blur into a pale band of light across the sky. When we look out of the disc, we see far fewer stars, and past them we can see other galaxies. The band is brightest towards the constellation Sagittarius, because that is the direction of the centre.",
+   "definition": "Looking along the disc, we look through huge numbers of stars. Looking out of the disc, we look through few.",
+   "description": "On a dark, moonless night far from city lights, a pale band of light crosses the sky. Why a band? Imagine standing in a wide, flat crowd on a railway platform. Look along the platform, and people fill your view in a strip. Look up, and you see almost nobody. We are inside the flat disc of the galaxy. When we look along the disc, the light of crores of faint, far stars blurs into a pale band. When we look out of the disc, we see far fewer stars, and beyond them other galaxies. The band is brightest towards the star pattern called Sagittarius, because the centre of the galaxy lies that way.",
    "examples": [
-    "From a dark village in Rajasthan or Ladakh, the band is easy to see on a moonless night. From a bright city, almost no one sees it.",
-    "In 1610 Galileo looked at the band through a telescope and saw that it is made of countless faint stars.",
-    "Dung beetles roll their dung balls in straight lines on moonless nights, using the Milky Way's band as a compass. Marie Dacke and her team showed this in 2013."
+    "From a dark village in Ladakh, the Thar or the Western Ghats, the band is easy to see. From a bright city almost no one sees it.",
+    "In 1610 Galileo turned a telescope on the band and saw that it is made of countless faint stars.",
+    "Dung beetles roll their dung balls in straight lines on moonless nights, and they use the band of the Milky Way as a guide. Marie Dacke and her team showed this in 2013."
    ],
    "perspectives": [
     {
@@ -345,40 +481,40 @@
    "context": "This card explains why a flat disc of stars looks like a stripe across the sky."
   },
   {
-   "concept": "We mapped the Milky Way from the inside, and dust hid the true shape for many years",
+   "concept": "Astronomers mapped the Milky Way from inside, and dust hid its true shape for many years",
    "status": "defined",
-   "definition": "Astronomers cannot step outside the galaxy. They build its map by measuring where millions of stars are, using light that dust does not block, such as radio waves and infrared.",
-   "description": "In 1785 William Herschel, helped by his sister Caroline, counted stars in many directions. He drew the Milky Way as a flat, ragged shape with the Sun near the middle. He was fooled by dust. Dust grains between the stars dim their light, so he could not see far. In 1918 Harlow Shapley found the centre another way. He measured old, tight clusters that sit above and below the disc, where there is little dust. They were centred on a point far away in Sagittarius, not on the Sun. In the 1950s radio waves, which pass through dust, mapped the gas in the arms. Infrared light showed the central bar. Since 2013 the Gaia satellite has been fixing where more than 1.8 billion stars are.",
+   "definition": "We cannot step outside the galaxy. Its map is built by measuring where stars and gas are. This is done with kinds of light that dust does not block, such as radio waves and infrared.",
+   "description": "How do you draw a map of something you can never leave? In 1785 William Herschel counted stars in hundreds of patches of sky. His sister Caroline Herschel, a discoverer of comets herself, recorded and worked through the counts. They found about the same number of stars in every direction along the band. So they drew the Sun near the middle. They were fooled by dust. Fine dust floats between the stars and dims far starlight, as smoke hides a far lamp. They could see only the near part of the disc. In 1918 Harlow Shapley measured the distances of old star clusters that lie above and below the dusty disc. The clusters gathered round a point far off in Sagittarius. That point was the real centre.",
    "examples": [
-    "Dust blocks visible light as smoke hides a far lamp, but radio waves and infrared light go through.",
-    "The Giant Metrewave Radio Telescope near Pune maps the glow of hydrogen gas in galaxies.",
-    "Gaia, launched by the European Space Agency, lets astronomers run the motions of stars backwards and forwards."
+    "Shapley's distances rested on a rule found by Henrietta Leavitt in 1912, which gives the true brightness of certain stars that brighten and fade.",
+    "Radio waves and infrared light pass through dust. In the 1950s radio telescopes traced the gas of the spiral arms, and infrared later showed the central bar.",
+    "Since 2013 the Gaia satellite has measured where more than 180 crore stars are."
    ],
    "perspectives": [
     {
      "who": "William and Caroline Herschel, in 1785",
-     "explanation": "They counted stars in many directions and found about the same number everywhere along the disc. They concluded that the Sun is near the middle."
+     "explanation": "They counted stars in many directions and found about the same number everywhere along the band. They concluded that the Sun is near the middle."
     },
     {
-     "who": "Jacobus Kapteyn, in the early 1900s",
-     "explanation": "He mapped the star counts with great care and also found the Sun near the middle of a small system, far smaller than the real galaxy. Dust dimmed what he could see."
+     "who": "Jacobus Kapteyn in the Netherlands, in the early 1900s",
+     "explanation": "He mapped the star counts with great care. He too found the Sun near the middle of a system far smaller than the real galaxy. Dust dimmed what he could see."
     },
     {
-     "who": "Harlow Shapley, in 1918, and Robert Trumpler, in 1930",
-     "explanation": "Shapley found the centre far from the Sun. Trumpler showed that dust dims starlight, which explained why the earlier maps were wrong."
+     "who": "Harlow Shapley in 1918, and Robert Trumpler in 1930",
+     "explanation": "Shapley found the centre far from the Sun. Trumpler then showed that dust between the stars dims their light, which explained why the earlier maps were wrong."
     }
    ],
    "art": "A hand-drawn sketch of Herschel's flat shape with the Sun in the middle, beside a modern map with the Sun about halfway out from a central bar.",
-   "context": "This card shows how a map of something we sit inside was drawn, and where the early maps went wrong."
+   "context": "This card shows how a map of something we sit inside was drawn, and how the early maps went wrong."
   },
   {
-   "concept": "A spiral arm is more like a traffic jam than a road, and how arms last is still argued",
+   "concept": "A spiral arm is like a traffic jam that stars pass through, and how arms last is still argued",
    "status": "debated",
-   "definition": "A spiral arm is a long curved band where stars, gas and dust are more crowded, and where many new stars are born. Whether the same stars stay in an arm is the question.",
-   "description": "From above, the Milky Way would show curved arms, like a pinwheel. You might think the arms are lanes of stars that wheel round together. But stars near the centre go round faster than stars farther out. If the arms were fixed lanes, they would wind up like a spring in a few laps and vanish. In the 1960s, C. C. Lin and Frank Shu suggested that arms are waves of crowding, like a traffic jam on a road. Cars enter and leave the jam, but the jam stays. Gas piles up inside an arm and makes new stars, which is why arms look bright and blue.",
+   "definition": "A spiral arm is a long curved band in a galaxy's disc where stars, gas and dust are more crowded and many new stars form.",
+   "description": "Seen from above, the disc of the Milky Way would show curved arms, like a pinwheel firework. You might think each arm is a fixed lane of stars turning together. That cannot be right. Stars near the centre finish a lap much sooner than stars farther out. Fixed lanes would wind up tight like a watch spring within a few laps. In the 1960s C. C. Lin and Frank Shu gave another picture. An arm is a wave of crowding, like a traffic jam. Cars enter the jam, crawl through and leave. The jam stays in place, though no car stays in it. Gas is squeezed as it passes through an arm, and new stars form there. That is why arms look bright and blue.",
    "examples": [
-    "At a busy Chennai junction, cars arrive, wait and leave. The jam sits there for hours, though no car stays.",
-    "A wave on a rope or in a stadium crowd moves along while the rope or the people stay in place.",
+    "At a busy junction in Chennai, cars arrive, wait and leave. The jam sits there for hours.",
+    "A wave made by a stadium crowd runs round the ground while every person stays at one seat.",
     "The Sun lies in a small spur between two big arms."
    ],
    "perspectives": [
@@ -401,21 +537,21 @@
   {
    "concept": "Galaxies collide and merge, yet their stars almost never hit one another",
    "status": "defined",
-   "definition": "When two galaxies meet, gravity pulls them into one new galaxy over hundreds of millions of years. The stars very rarely collide, because they are so far apart.",
-   "description": "Shrink the Sun to a one-centimetre marble in Chennai. The nearest star is then another marble about 290 kilometres away, in Bengaluru. Space between stars is mostly empty. So when two galaxies pass through each other, almost no stars hit. The gas clouds do collide, and the squeeze can set off a burst of new stars. The Milky Way has swallowed smaller galaxies before. Gaia found a stream of stars from one that merged about 8 to 10 billion years ago. The Andromeda galaxy is moving towards us at about 110 kilometres each second. Whether and when the two galaxies will merge is still being worked out.",
+   "definition": "When two galaxies meet, gravity can pull them into one galaxy over hundreds of millions of years. Their stars very rarely collide, because stars are so far apart.",
+   "description": "Galaxies are not fixed in place either. They move, and sometimes two of them meet. That sounds like a terrible crash. It is not, and a model shows why. Shrink the Sun to a marble one centimetre wide and put it in Chennai. The nearest star is then another marble about 290 kilometres away, in Bengaluru. A galaxy is almost all empty space. So two galaxies can pass through each other with hardly any star touching another. Their gas clouds do collide, and the squeeze sets off a burst of new stars. Over hundreds of millions of years, gravity can pull the two into one bigger galaxy. The Milky Way has swallowed smaller galaxies before. The Gaia satellite found the stars of one that merged 8 to 10 billion years ago.",
    "examples": [
-    "The Sagittarius dwarf galaxy is being torn apart now, and its stars are stretched in a long stream round the Milky Way.",
-    "The two Magellanic Clouds, small galaxies near ours, are being pulled out into a long stream of gas.",
-    "An old forecast of about 4 to 5 billion years has been reworked. A 2025 study using Hubble and Gaia found roughly even odds of a merger within 10 billion years."
+    "A small galaxy called the Sagittarius dwarf is being pulled apart now. Its stars are stretched in a long stream round the Milky Way.",
+    "The Andromeda galaxy is moving towards us at about 110 kilometres each second.",
+    "The two Magellanic Clouds, small galaxies near ours, trail a long stream of gas behind them."
    ],
    "perspectives": [
     {
-     "who": "Astronomers in 2012, who studied Andromeda's motion with the Hubble Space Telescope",
-     "explanation": "They found that Andromeda and the Milky Way are on course to collide in about 4 to 5 billion years."
+     "who": "Astronomers who measured Andromeda's motion with the Hubble Space Telescope, in 2012",
+     "explanation": "They found that Andromeda and the Milky Way were on course to collide in about 4 to 5 billion years."
     },
     {
-     "who": "A study published in 2025 that used new Hubble and Gaia data and included the pull of the smaller galaxies",
-     "explanation": "It found that the outcome is far less certain. There is about an even chance of a merger in the next 10 billion years."
+     "who": "A study published in 2025, which used newer Hubble and Gaia measurements and added the pull of smaller galaxies nearby",
+     "explanation": "It found the outcome far less certain. The chance of a merger within the next 10 billion years came out at about half."
     }
    ],
    "art": "Two spiral galaxies passing through each other with a few stars marked, and one star shown as a marble in a huge empty hall.",
@@ -424,8 +560,8 @@
  ],
  "agreed": [
   {
-   "text": "Heavy stars are rare. Salpeter's count found about 200 Sun-like stars for each star ten times heavier.",
-   "evidence": "In 1955 the astronomer Edwin Salpeter counted stars of different masses and found this pattern. Later counts in many clusters give a similar shape. It is why heavy stars are rare, and why the sky we see is not the usual sky."
+   "text": "Heavy stars are rare. For each star ten times heavier than the Sun, there are about 200 stars like the Sun.",
+   "evidence": "In 1955 the astronomer Edwin Salpeter counted stars of different masses and found this pattern. Later counts in many clusters give a similar shape. This is why the bright sky we see is not the usual sky."
   },
   {
    "text": "When Betelgeuse faded for months in 2019 and 2020, dust was the cause. The star was not about to explode.",
@@ -481,7 +617,7 @@
    "hint": "Think about the forest of banyan trees, and what a cluster of same-age stars lets you hold still while you compare."
   },
   {
-   "q": "The Sun is middle-aged and will end in about 5 billion years. When a star ends, is that a death, a change, or the start of something else?",
+   "q": "The Sun is about halfway through its steady stage. When a star runs out of fuel, is that an end, a change, or the start of something else?",
    "kind": "big",
    "hint": "Follow where the star's atoms go after the shell is shed, and what is made of them next."
   },
@@ -519,6 +655,11 @@
    "q": "The first stars had no heavy atoms, so there could be no rock, no water and no living beings like us near them. Were those first stars any less real because nobody could see them?",
    "kind": "deep",
    "hint": "Separate a thing existing from a thing being seen, and ask which one a star needs."
+  },
+  {
+   "q": "Astronomers say a star is born, lives and dies, though a star is not alive. What do these borrowed words help us see, and what might they make us get wrong?",
+   "kind": "deep",
+   "hint": "List what a living being does that a star does not do. Then list what the two really share."
   }
  ],
  "story": {
@@ -529,22 +670,22 @@
   "text": [
    "On a clear December night, the Javadi Hills above Kavalur were so dark that the sky looked sprinkled with salt. It was open night at the observatory. Akhila, who was nine, had walked up from the village with her class, and now she stood on a metal step beside the great telescope. Jothi akka, the night assistant, turned a wheel, and the dome above them moved with a slow, grinding hum.",
    "'Three objects,' said Jothi akka. 'Look at each one. Then tell me which is oldest.' She swung the telescope. 'First.'",
-   "Akhila put her eye to the eyepiece. A pale green cloud glowed in the blackness, with four tiny stars at its heart. 'The Orion Nebula,' said Jothi akka. 'A cloud where stars are being born right now. Those four are only a few million years old.'",
-   "The dome hummed again. Now Akhila saw a handful of blue-white sparks wrapped in a faint haze. 'The Pleiades,' said Jothi akka. 'The six sisters of Krittika. They were born together about a hundred million years ago, when dinosaurs still walked on the Earth.'",
-   "The third was one dull orange star, bright even in the eyepiece. 'Ardra,' said Jothi akka. 'Thiruvathirai, the star the festival is named for. If it sat where our Sun sits, it would swallow Mars.'",
+   "Akhila put her eye to the eyepiece. A pale green cloud glowed in the blackness, with four tiny stars at its heart. 'The Orion Nebula,' said Jothi akka. 'A cloud where stars are forming right now. Those four are only a few million years old.'",
+   "The dome hummed again. Now Akhila saw a handful of blue-white sparks wrapped in a faint haze. 'The Pleiades,' said Jothi akka. 'The six sisters of Krittika. They formed together about ten crore years ago, when dinosaurs still walked on the Earth.'",
+   "The third was one dull orange star, bright even in the eyepiece. 'Ardra,' said Jothi akka. 'Thiruvathirai, the star the festival is named for. Put that star where our Sun is, and it would reach out past Mars.'",
    "'Ardra is the oldest,' said Akhila at once. 'The cloud is a baby. Ardra is huge and red, so it must be old.'",
    "'Why?'",
    "Akhila opened her mouth and shut it again. 'Because a baby grows into the old one,' she said slowly. 'But nobody has watched that. It would take millions of years.'",
    "'Nobody has,' said Jothi akka, 'and I had your doubt at your age. Maybe baby stars and old stars are different kinds, like a mango tree and a jackfruit tree. How would you find out?'",
    "Akhila thought of her class. Forty children, all nine years old, and all different heights. 'If I wanted to know whether tall and short were different kinds,' she said, 'I would look for children who were all born together.'",
-   "Jothi akka laughed. 'That is exactly what a cluster is. The Pleiades were born together, so they are the same age. The only difference is weight. Heavy stars burn their fuel fast, and light ones burn slowly. So in a family that is much older, the heavy stars should already be gone from the top, and the lighter ones should still be here. And that is what we see. In a family ten billion years old, not one heavy blue star is left. Different kinds could not vanish in order of their weight.'",
+   "Jothi akka laughed. 'That is exactly what a cluster is. The Pleiades formed together, so they are the same age. The only difference is weight. Heavy stars burn their fuel fast, and light ones burn slowly. So in a family that is much older, the heavy stars should already be gone from the top, and the lighter ones should still be here. And that is what we see. In a family a thousand crore years old, not one heavy blue star is left. Different kinds could not vanish in order of their weight.'",
    "Akhila looked from the cloud, to the sisters, to the orange star. 'So the sky is a photograph of every age at once.'",
    "'A photograph,' said Jothi akka, 'that nobody had to wait for. A star's life is too long to watch, so we read it from the crowd.'",
    "'And Ardra?' said Akhila. 'How long till it ends?'",
    "'Perhaps tomorrow night. Perhaps in a hundred thousand years. Nobody knows. For a star, those are almost the same moment. And for as long as people have had a name for it, Ardra has looked the same. The sky only seems still because our lives are short.'",
    "At the end of the night, Jothi akka took Akhila outside. Overhead, a pale band ran from one horizon to the other. 'The Milky Way,' she said. 'The same crowd, young and old, seen edge on, because we sit inside the disc.'",
    "'And where is the Sun?' said Akhila.",
-   "'Right there, in that crowd. One star among a hundred billion, about halfway through a life of ten billion years.' Jothi akka pulled her shawl closer. 'You and I are in the photograph too. The question is what we can learn from it.'",
+   "'Right there, in that crowd. One star among more than ten thousand crore, about halfway through its steady years.' Jothi akka pulled her shawl closer. 'You and I are in the photograph too. The question is what we can learn from it.'",
    "Akhila looked at the band for a long time. She was thinking of the baby stars in their green cloud, and of the orange one that might end tomorrow or in a hundred thousand years. She was thinking, too, that every star in the band had a stage of its own, and that none of them was only what it looked like tonight."
   ],
   "epiphany": "The sky looks still only because our lives are short. It holds stars of every age at once, and we can read the life of a star from a crowd, since no one lives long enough to watch one star.",
@@ -562,24 +703,24 @@
   ]
  },
  "how_we_found_out": {
-  "story": "In 1785 William Herschel in England counted the stars in many small patches of sky. His sister Caroline wrote down the numbers. His drawing was a flat, ragged shape with the Sun near the middle. Jacobus Kapteyn drew much the same picture in the early 1900s. In 1918 Harlow Shapley used Henrietta Leavitt's way of finding a star's distance to place the old, tight clusters that lie above and below the disc. Those clusters circled a point far off in Sagittarius, and the Sun was not that point. Then in 1930 Robert Trumpler showed that dust between the stars dims their light, and the earlier maps had stopped short because dust hid the rest. After the Second World War, radio waves, which pass through dust, mapped the gas of the spiral arms. Infrared light showed the central bar. Since 2013 the Gaia satellite has measured the positions of more than 1.8 billion stars.",
-  "who": "William Herschel, Caroline Herschel, Jacobus Kapteyn, Harlow Shapley, Robert Trumpler and the Gaia team",
+  "story": "For a long time people believed the Sun sits near the middle of all the stars. There was a good reason. In 1785 William Herschel in England counted the stars in hundreds of small patches of sky. His sister Caroline Herschel recorded and worked through the numbers. The counts came out about the same in every direction along the Milky Way. So they drew the Sun near the centre. Jacobus Kapteyn drew much the same map in the early 1900s. In 1912 Henrietta Leavitt at Harvard found a rule that gives the distance of certain stars that brighten and fade. In 1918 Harlow Shapley used her rule on the old clusters that lie above and below the disc. They gathered round a point far off in Sagittarius. In 1930 Robert Trumpler showed why the old maps failed. Dust between the stars dims their light, so every count had stopped at the same short distance. Radio waves and infrared light, which pass through dust, later showed the arms and the bar.",
+  "who": "William Herschel, Caroline Herschel, Jacobus Kapteyn, Henrietta Leavitt, Harlow Shapley, Robert Trumpler and the Gaia team",
   "when": "1785 CE to 2013 CE",
   "wrong_idea": "The Sun sits near the middle of the Milky Way. It was believable because star counts looked about the same in every direction. Dust dimmed the far stars, so the counts stopped at the same distance everywhere."
  },
  "roots": {
   "context": "We have sorted stars into a picture of a life, and followed their atoms from clouds to explosions and back to clouds. Now we ask what this tells us about who we are, what life is and what this world is.",
   "deep_truth": {
-   "truth": "In the Star Lineup, sixteen real stars were plotted by colour and brightness. Most fell along one band, with a few giants above and a few white dwarfs below. Nobody watched a star from birth to death, yet the lineup read like a life story. So a star is not a fixed kind of thing. A star is a stage in a long change, and the sky shows many stages at once.",
-   "habit": "We name stars as kinds, such as the Sun, a red giant or a white dwarf, as if each were a thing with one fixed nature. That makes a stage in a life look like a different kind of thing.",
+   "truth": "In the Star Lineup, sixteen real stars were plotted by colour and brightness. Most fell along one band, with a few giants above and a few white dwarfs below. Nobody watched a star from start to end, yet the lineup read like a life story. So the names star, giant and white dwarf do not mark different kinds of thing. Each names a stage in one long change, and the sky shows many stages at once.",
+   "habit": "We name stars as kinds, such as a red giant or a white dwarf. We speak as if each were a thing with one fixed nature. That makes a stage in a life look like a different kind of thing.",
    "evidence": "In the Star Lineup, the dots fell in groups. The cluster test then showed that same-age stars differ only in mass, so the groups matched young, middle-aged and old stars. The Sun sits in the middle of the main band and will one day be in the giants' corner."
   },
   "three": {
-   "who_am_i": "You are a stage too. Many of the atoms in your body are swapped for new ones as the years pass, and you are still you. A spiral arm keeps its shape in the same way while its stars change.",
-   "what_is_life": "A living being is a pattern that stays while its parts are replaced, like a flame, a whirlpool or an arm of the galaxy. Every being has a pace of its own: a fruit fly a few weeks, a banyan centuries, a red dwarf trillions of years.",
-   "what_is_this_world": "The world is a process, not a still picture. The sky holds many ages at once, and what we call a thing is a stage that we happen to meet."
+   "who_am_i": "You are a stage too. Many of the atoms in your body are swapped for new ones as the years pass, and you are still you. A spiral arm keeps its shape in the same way while its stars change. And the atoms that you are made of were built in stars that ended before the Sun formed.",
+   "what_is_life": "A living being is a pattern that stays while its parts are replaced, as a whirlpool stays in a river. Every being has a pace of their own: a fruit fly a few weeks, a banyan some centuries. A star is not alive, yet the carbon and oxygen in every living being were made in stars.",
+   "what_is_this_world": "The world is a process, not a still picture. The sky holds many ages at once, and its light is old. What we call a thing is often a stage that we happen to meet."
   },
-  "thread": "A star is born, steadies, swells and scatters its atoms, and the atoms become new stars and planets. At every step, the same atoms take a new shape. The Sun, the Earth and your body are stages of that long change. Consciousness is the ground from which all stages arise, and each star, each planet and each person is that one ground showing as a stage. Many scientists do not accept this last step, and their view is given below.",
+  "thread": "A cloud becomes a star. The star steadies, swells and scatters its atoms, and the atoms become new stars and planets. At every step the same matter takes a new shape. The Sun, the Earth and your body are stages of that long change. Consciousness is the ground from which every stage arises. Each star, each planet and each living being is that one ground showing as a stage. Many scientists do not accept this last step, and their view is given below.",
   "teachings": [
    {
     "source": "Isha Upanishad, the opening invocation",
@@ -671,46 +812,69 @@
   ]
  },
  "playtest": {
-  "note": "Not yet tried at home. The Star Lineup, the Millimetre Galaxy walk and the Milky Way on a bedsheet use paper, a tape and a pencil. The Star Lineup rows and columns, the scale sums (4.24 mm, 26 m, 100 m, 2.5 km), the lifetime table and the shuffled control counts were computed by program: the real plot puts 9 of 16 dots within one square of the diagonal ruler line, and a shuffled sheet usually puts 3 to 6 there (9 or more about once in 70 tries). The squeezed air experiment depends on a pump and a firm tyre, and a parent should say 'usually' if the warmth is small. No step uses a flame, mains electricity or the Sun. Videos are still to be found. Fact check 11 Dec 2026: the star table was re-read (Canopus now plots in column 3 and Sirius B is 0.056 Suns), Betelgeuse's brightness now agrees at about 100,000 Suns in the table and the card, the Galaxy walk and bedsheet distances were corrected (far edge 76 m; the Sun is halfway out, not a quarter), the Ardra match was marked as debated, two true-or-false items were turned to True, and a sunset step was changed so nobody looks at the Sun. Second fact check (12 Dec 2026): 26 confirmed, 10 corrected, 3 softened, 5 left. Corrected: Star Lineup table values, the gold from the 2017 neutron star merger (about ten Earth masses, not several), and the Gaia count (more than 1.8 billion).",
+  "note": "Not yet tried at home. The Star Lineup, the Millimetre Galaxy walk and the Milky Way on a bedsheet use paper, a tape and a pencil. The Star Lineup rows and columns, the scale sums (4.24 mm, 26 m, 100 m, 2.5 km), the lifetime table and the shuffled control counts were computed by program: the real plot puts 9 of 16 dots within one square of the diagonal ruler line, and a shuffled sheet usually puts 3 to 6 there (9 or more about once in 70 tries). The squeezed air experiment depends on a pump and a firm tyre, and a parent should say 'usually' if the warmth is small. No step uses a flame, mains electricity or the Sun. Videos are still to be found. Fact check 11 Dec 2026: the star table was re-read (Canopus now plots in column 3 and Sirius B is 0.056 Suns), Betelgeuse's brightness now agrees at about 100,000 Suns in the table and the card, the Galaxy walk and bedsheet distances were corrected (far edge 76 m; the Sun is halfway out, not a quarter), the Ardra match was marked as debated, two true-or-false items were turned to True, and a sunset step was changed so nobody looks at the Sun. Second fact check (12 Dec 2026): 26 confirmed, 10 corrected, 3 softened, 5 left. Corrected: Star Lineup table values, the gold from the 2017 neutron star merger (about ten Earth masses, not several), and the Gaia count (more than 1.8 billion). Fable rewrite of the deep parts (12 Dec 2026): the cards were reordered so that what a star is, the light ruler, mass, colour, true brightness and fusion come before the graph and the life story. The 19 cards became 27 single-idea cards. The routine parts still point at the old card order and wording and must be aligned.",
   "main_investigation": "The Star Lineup: plot about 16 real stars as sticky dots on graph paper, with colour or temperature along the bottom and brightness up the side. First guess whether the dots will scatter or fall in groups. Then read the groups as stages of a life, and place the Sun, a red dwarf, a red giant and a white dwarf.",
   "verify": [
    "STILL CONTESTED: Ardra as Betelgeuse (a 2024 paper reads the old star lists as pointing to a star in Gemini). The unit says the match is debated.",
    "Isha Upanishad invocation, Thirukkural 336 and Dhammapada 277: the numbers match standard editions; the exact wording needs a reader of the text.",
    "The game's rule (brightness about mass to the power 3.5, life about 10 billion years divided by mass to the power 2.5) is a rounded rule: real exponents run from about 2.3 to 4 with mass, and the Salpeter ratio of about 200 to 1 comes from his slope of 2.35. Kept as stated rough rules.",
    "Star Lineup values were updated on 12 Dec 2026 to match reference pages (Sirius B 0.025 Suns, Vega 47, Canopus 16,600, Epsilon Eridani 0.33, Betelgeuse 3,500 degrees, Barnard's Star 3,100, Proxima 2,600). Every dot stays in the same square by hand check, so the 9 of 16 count should not change; re-run the program if possible.",
-   "Home trials still needed: a bicycle pump barrel usually warms clearly after 30 strokes into a firm tyre and less with an open outlet."
+   "Home trials still needed: a bicycle pump barrel usually warms clearly after 30 strokes into a firm tyre and less with an open outlet.",
+   "New in the rewrite, to confirm: Rigel at about 860 light-years and tens of thousands of Suns; Aldebaran about 44 Sun-widths; the nearest brown dwarf pair (Luhman 16) at about 6.5 light-years, found in 2013; Bessel's first star distance in 1838; helium first noticed in the Sun's light in the 1868 eclipse seen from Guntur.",
+   "Jocelyn Bell's chart: about 30 metres of paper a day and a pulse every 1.3 seconds; her 2018 prize money given for student scholarships; Hoyle's public objection to the 1974 prize.",
+   "Schröder and Smith 2008: the Earth engulfed about 7.6 billion years from now. The white dwarf left by the Sun holds about half the Sun's mass.",
+   "Caroline Herschel is described as recording and working through the star counts. Check the wording against a biography."
   ],
   "flashcard_words": [
-   "light-year",
+   "star",
+   "planet",
+   "gravity",
+   "plasma",
    "light-second",
+   "light-minute",
+   "light-year",
+   "billion",
+   "mass",
    "red dwarf",
    "giant",
-   "white dwarf",
+   "supergiant",
+   "nakshatra",
+   "temperature",
+   "true brightness",
    "main sequence",
+   "white dwarf",
+   "atom",
+   "hydrogen",
+   "helium",
+   "core",
+   "fusion",
    "cluster",
    "turn-off point",
+   "nebula",
    "protostar",
-   "fusion",
+   "infrared",
    "brown dwarf",
+   "meteorite",
    "red giant",
    "planetary nebula",
    "supernova",
-   "neutron star",
-   "pulsar",
-   "black hole",
-   "nebula",
-   "galaxy",
-   "spiral arm",
-   "bulge",
-   "halo",
-   "infrared",
-   "radio waves",
-   "dust",
-   "gravitational waves",
    "neutrino",
+   "neutron",
+   "neutron star",
+   "black hole",
+   "gravitational waves",
+   "radio waves",
+   "pulsar",
+   "guest star",
+   "Big Bang",
+   "galaxy",
+   "disc",
+   "bulge",
+   "dust",
+   "spiral arm",
    "magnetar",
    "blue straggler",
-   "heavy atoms"
+   "eclipse"
   ]
  },
  "terms": [
