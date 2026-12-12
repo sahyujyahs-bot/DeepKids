@@ -8,11 +8,12 @@
  },
  "intro": {
   "hook": "Take a grain of rice, a drop of water and a speck of gold. They look nothing alike. Yet at the very bottom, each one is built from the same three kinds of piece. How can only three pieces make so many different things?",
-  "text": "Every atom is built from protons, neutrons and electrons. Gold and air differ only in how many of each piece they hold, and how the pieces sit together. In this lesson you build atoms from beads, so the counting is in your own hands. You find that an atom is nearly all empty space, and that the empty space does real work. You also find that protons and neutrons are made of smaller pieces called quarks. You also meet questions that scientists have not yet answered.",
+  "text": "Every atom is built from protons, neutrons and electrons. Gold and air differ only in how many of each piece they hold, and how the pieces sit together. In this lesson you build atoms from beads, so the counting is in your own hands. You find that an atom is nearly all empty space, and that the empty space does real work. You learn what electric charge is, and why it comes in a smallest amount, so that counting charge is counting electrons. You also find that protons and neutrons are made of smaller pieces called quarks. You meet questions that scientists have not yet answered.",
   "art": "A child's hands sorting red, white and black beads into three bowls beside a sheet of paper with a small drawn circle."
  },
  "outcomes": [
   "I can name the three pieces of an atom, and say the charge and the rough weight of each.",
+  "I can say what electric charge is, and that it comes in a smallest amount, so counting charge is counting electrons.",
   "I can read a count of protons, neutrons and electrons and say which atom, which ion or which isotope it is.",
   "I can use simple sums to show how much of an atom is empty space, and why the weight is in the centre.",
   "I can say what a quark is, and how a neutron can turn into a proton.",
@@ -23,7 +24,7 @@
   {
    "concept": "Every atom is built from the same three pieces, and atoms differ only in how many of each they hold",
    "status": "defined",
-   "definition": "An atom is made of protons, neutrons and electrons. A proton carries one step of positive charge, an electron carries one step of negative charge, and a neutron carries none.",
+   "definition": "An atom is made of protons, neutrons and electrons. The protons and neutrons sit in a tiny centre called the nucleus. The electrons move around it.",
    "description": "Protons and neutrons huddle in a tiny centre called the nucleus. The electrons move around it in a cloud. Count the pieces, and you know the atom. Hydrogen has 1 proton, no neutrons and 1 electron. Carbon has 6 protons, 6 neutrons and 6 electrons. Gold has 79 protons, 118 neutrons and 79 electrons. A proton in gold is exactly like a proton in hydrogen. Nothing is added to make an atom 'gold' except more of the same pieces. The Class 4 lesson 'Inside the atom' tells how these pieces were found. Here we keep the count, because the count explains a great deal.",
    "examples": [
     "The first ten atoms, as protons, neutrons and electrons, for the commonest kind of each: hydrogen 1, 0, 1. Helium 2, 2, 2. Lithium 3, 4, 3. Beryllium 4, 5, 4. Boron 5, 6, 5. Carbon 6, 6, 6. Nitrogen 7, 7, 7. Oxygen 8, 8, 8. Fluorine 9, 10, 9. Neon 10, 10, 10.",
@@ -33,11 +34,11 @@
    "perspectives": [
     {
      "who": "The Vaisheshika school of India, whose first text is credited to Kanada and dated anywhere from about the 6th to the 2nd century BCE",
-     "explanation": "Matter is made of paramanu, eternal pieces too small to see. In the school's later writings there are different kinds of paramanu, for earth, water, fire and air, each with its own qualities. So the old teaching counted kinds of atom, and did not look for pieces inside the atom."
+     "explanation": "Thinkers of the Vaisheshika school said that everything is made of paramanu, eternal pieces too small to see. Their first text is credited to Kanada, and scholars date it anywhere from about the 6th to the 2nd century BCE. They taught that there are four kinds of paramanu: of earth, of water, of fire and of air. Each kind has its own qualities. So they counted kinds of atom, and did not look for pieces inside an atom."
     },
     {
      "who": "Jain thinkers, in the Tattvartha Sutra, chapter 5, written by Umaswati about the 2nd to the 5th century CE",
-     "explanation": "All matter is made of paramanu that have touch, taste, smell and colour. Paramanu join into larger lumps through being 'smooth' or 'rough'. Different things come from different groupings of the same kind of paramanu. This is closer to the modern count than the idea of four kinds."
+     "explanation": "Jain thinkers, in the Tattvartha Sutra, said that all paramanu are of one kind. They have touch, taste, smell and colour, and join into larger lumps by being 'smooth' or 'rough'. Different things come from different ways of joining. Modern science also finds that a few kinds of building pieces make everything."
     },
     {
      "who": "Democritus of Abdera in Greece, about 400 BCE, as Aristotle reported him",
@@ -49,40 +50,51 @@
     }
    ],
    "art": "A child's bead model of carbon beside one of oxygen, drawn with the same three colours of bead in different numbers.",
-   "context": "This card gives the three pieces of an atom and shows that every atom is just a different count of them."
+   "context": "This card gives the three pieces of an atom, and shows that every atom is just a different count of them."
   },
   {
-   "concept": "Electric charge comes in whole steps, so counting charge is counting electrons",
+   "concept": "Electric charge makes things push or pull without touching, and protons and electrons carry it",
    "status": "defined",
-   "definition": "Electric charge comes in one smallest step. Every electron carries one step of negative charge and every proton one step of positive charge. No free particle has ever been found carrying part of a step.",
-   "description": "In 1909 Robert Millikan and his student Harvey Fletcher, at the University of Chicago, floated tiny oil drops in an electric field. The charge on each drop was always 1, 2, 3 or more times one smallest step, and never anything between. That step is the charge of one electron. So an electric current is a count of pieces on the move. A small torch bulb on two cells passes about 1.5 billion billion electrons every second. A phone charger giving one ampere passes about 6 billion billion each second. Quarks, which you meet later, carry thirds of a step, but they are always found in groups whose charges add up to whole steps.",
+   "definition": "Electric charge is something some pieces of matter carry. It makes them push or pull on each other without touching. There are two kinds, called positive and negative.",
+   "description": "Rub a plastic pen on dry hair, and it picks up small bits of paper. Slide down a plastic slide and touch a metal rail, and you may feel a tiny shock. Both come from electric charge. Charge makes things push or pull without touching. There are two kinds. People chose the names positive and negative. Two things with the same kind push apart. Two things with different kinds pull together. Science does not fully know why charge exists. It knows very well how charge behaves. In an atom, a proton carries positive charge and an electron carries negative charge. A neutron carries none. When the protons and electrons match in number, their pushes and pulls cancel. We call that atom neutral.",
    "examples": [
-    "Millikan's drops carried 1 step, or 2 steps, or 7 steps of charge, and never 2 and a half.",
-    "A drop with 5 steps of extra negative charge holds exactly 5 extra electrons.",
+    "A steel comb or a plastic pen rubbed on dry hair lifts tiny bits of paper. The bits jump up to the pen without any touch.",
+    "Pull a woollen sweater over your head in dry weather. You may hear small crackles. That is charge moving.",
+    "A hydrogen atom has 1 proton and 1 electron. Their charges cancel, so the atom is neutral."
+   ],
+   "perspectives": [],
+   "one_view": "Scientists describe how charge pushes and pulls with great exactness. Why charge exists at all is still an open question.",
+   "art": "A plastic pen held above small paper bits, with a few bits lifting towards it, and a child watching.",
+   "context": "This card says what electric charge is, and gives the charge of each piece of an atom."
+  },
+  {
+   "concept": "Electric charge comes in a smallest amount, so counting charge is counting electrons",
+   "status": "defined",
+   "definition": "There is a smallest amount of electric charge. An electron carries one smallest amount of negative charge. A proton carries one smallest amount of positive charge. No particle found alone has ever had a part of it.",
+   "description": "You can have 1, 2, 3 or more of the smallest amount of charge, but never half of one. So counting charge is counting electrons. In 1909 Robert Millikan and Harvey Fletcher measured the charge on tiny oil drops. They always found whole amounts. Scientists argued about it. Felix Ehrenhaft reported drops with smaller charges, but later tests found only whole amounts. Charge on the move is an electric current. A phone charger giving one ampere moves about 6 billion billion electrons every second.",
+   "examples": [
+    "Millikan's drops carried 1, or 2, or 7 times the smallest amount of charge, and never 2 and a half.",
+    "A drop with 5 extra electrons carries 5 smallest amounts of negative charge.",
     "A phone charger that gives one ampere moves about 6 billion billion electrons each second through its wire."
    ],
    "perspectives": [
     {
      "who": "Robert Millikan, Chicago, from 1909",
-     "explanation": "Charge comes only in whole steps, and the step is the same for every drop. This was measured many times over several years."
+     "explanation": "Charge comes only in whole amounts, and the smallest amount is the same for every drop. This was measured many times."
     },
     {
      "who": "Felix Ehrenhaft of Vienna, from about 1910",
-     "explanation": "He reported drops with much smaller charges, which he called 'sub-electrons'. The two men argued for years. Later experiments with free particles found only whole steps, and Ehrenhaft's results are now put down to errors in his drops."
-    },
-    {
-     "who": "Historians of science such as Gerald Holton and Allan Franklin",
-     "explanation": "Millikan's notebooks show that he left out some drops he thought unreliable. Holton wrote about this in 1978. Franklin and others later showed that putting those drops back changes the answer only a little."
+     "explanation": "He reported drops with much smaller charges. The two men argued for years. Later tests with particles found alone gave only whole amounts."
     }
    ],
-   "art": "A tiny oil drop floating between two metal plates, with five small minus signs drawn on it and a ruler beside the plates.",
-   "context": "This card shows that charge comes in whole steps, so that counting charge is the same as counting electrons or protons."
+   "art": "A tiny oil drop floating between two metal plates, with five small minus signs drawn on it.",
+   "context": "This card shows that charge comes in a smallest amount, so counting charge is counting electrons or protons."
   },
   {
    "concept": "A whole atom has no charge because its counts match, and an atom with an electron added or removed is an ion",
    "status": "defined",
    "definition": "An atom is neutral when it holds as many electrons as protons. An atom that has gained or lost electrons carries a charge and is called an ion.",
-   "description": "Sodium has 11 protons and 11 electrons, so its charges cancel. Let one electron go, and the atom is left with 11 protons and 10 electrons. It now carries one step of positive charge. That is a sodium ion, written Na+. Chlorine has 17 protons. If it gains one electron, it has 17 protons and 18 electrons, and one step of negative charge. That is a chloride ion, written Cl−. Table salt is a crowd of these two kinds of ion, each held by the others. Only electrons come and go in this. The count of protons never changes.",
+   "description": "Sodium has 11 protons and 11 electrons, so its charges cancel. Let one electron go, and the atom is left with 11 protons and 10 electrons. It now carries one electron's worth of positive charge. That is a sodium ion, written Na+. Chlorine has 17 protons. If it gains one electron, it has 17 protons and 18 electrons, and one electron's worth of negative charge. That is a chloride ion, written Cl−. Table salt is a crowd of these two kinds of ion, each held by the others. Only electrons come and go in this. The count of protons never changes.",
    "examples": [
     "When a nerve in your finger signals, sodium and potassium ions flow in and out through tiny gates in the nerve cell's skin.",
     "A phone battery works by moving lithium ions. Each is a lithium atom with one electron removed. They move from one side of the battery to the other as the phone charges and runs.",
@@ -91,7 +103,7 @@
    "perspectives": [],
    "one_view": "Counting charges to tell atoms from ions is agreed throughout chemistry and physics. How electrons hold atoms together is told in the lessons on chemical bonds.",
    "art": "A sodium atom with eleven red beads in its centre and eleven black beads round it, beside a sodium ion with one black bead moved away.",
-   "context": "This card shows why atoms are neutral, and what an ion is, using the counts from the first two cards."
+   "context": "This card shows why atoms are neutral, and what an ion is."
   },
   {
    "concept": "Almost all the weight of an atom sits in the nucleus, because a proton is about 1,836 times heavier than an electron",
@@ -119,7 +131,7 @@
     "In a school playground 40 metres long, the same proton would be about 0.4 millimetre across, a little thinner than the point of a sharp pencil."
    ],
    "perspectives": [],
-   "one_view": "The ratio comes from measured sizes. Whether the rest of the atom should be called 'empty' is argued in the next card.",
+   "one_view": "The ratio comes from measured sizes. Whether the rest of the atom should be called 'empty' is a real question, which you meet when we ask what fills the space.",
    "art": "A long hall drawn in plan, with a faint cloud of dots filling it and a single hair-thin speck in the middle marked 'proton, 0.08 millimetre'.",
    "context": "This card gives the sizes of an atom and its nucleus, in a picture that a ruler can check."
   },
@@ -233,7 +245,7 @@
   {
    "concept": "A neutron alone falls apart in about 15 minutes, though in many nuclei it lasts for ever",
    "status": "defined",
-   "definition": "A free neutron, with no nucleus around it, turns into a proton, an electron and a neutrino. It does this after about 15 minutes on average. Inside most nuclei, the same neutron does not change.",
+   "definition": "A free neutron, with no nucleus around it, turns into a proton, an electron and a neutrino, a very light particle with no charge. It does this after about 15 minutes on average. Inside most nuclei, the same neutron does not change.",
    "description": "In 1920 Ernest Rutherford wondered whether a neutral particle might be a proton and an electron tucked tightly together. We now know there is no electron inside a neutron. The electron is made at the moment of the change. In January 1932 Irène Joliot-Curie and Frédéric Joliot in Paris saw an odd radiation knock protons out of paraffin wax. They took it for light of a very short wavelength. In February 1932 James Chadwick, in Cambridge, showed it was made of neutral particles about as heavy as protons. A free neutron lives about 880 seconds on average, which is about 15 minutes. In a stable nucleus, a neutron lasts as long as the nucleus does. Turning into a proton would cost the nucleus more energy than it gives back.",
    "examples": [
     "After about 10 minutes, half of a big crowd of free neutrons is gone. After an hour, only about 2 in 100 remain.",
@@ -251,13 +263,13 @@
     }
    ],
    "art": "A single white bead sitting alone on a table, with an arrow showing it turning into a red bead while a tiny black bead and a faint ghost-shaped neutrino fly away.",
-   "context": "This card shows that a neutron's life depends on where it is, and leads to the next card about what a neutron is made of."
+   "context": "This card shows that a neutron's life depends on where it is."
   },
   {
    "concept": "Protons and neutrons are made of quarks, and a neutron becomes a proton when one down quark turns into an up quark",
    "status": "defined",
-   "definition": "A proton is two up quarks and one down quark. A neutron is one up quark and two down quarks. An up quark carries two-thirds of a step of positive charge. A down quark carries one-third of a step of negative charge.",
-   "description": "Add the charges. A proton, up, up, down, is two-thirds plus two-thirds minus one-third. That is three-thirds, which is one whole step. A neutron, up, down, down, is two-thirds minus one-third minus one-third. That is nothing. So the fall of a neutron into a proton is one of its two down quarks changing into an up quark. The extra charge leaves as an electron, with a neutrino. The force that does this is the weak force, the same one that lets the Sun turn hydrogen into helium. The count of protons has gone up by one, so the element changes. The lesson on the particle zoo says more about quarks and why they are never found alone.",
+   "definition": "A proton is two up quarks and one down quark. A neutron is one up quark and two down quarks. An up quark carries two-thirds of one electron's worth of positive charge. A down quark carries one-third of one electron's worth of negative charge.",
+   "description": "Add the charges. A proton, up, up, down, is two-thirds plus two-thirds minus one-third. That is three-thirds, which is one whole amount. A neutron, up, down, down, is two-thirds minus one-third minus one-third. That is nothing. So the fall of a neutron into a proton is one of its two down quarks changing into an up quark. The extra charge leaves as an electron, with a neutrino. The force that does this is the weak force, the same one that lets the Sun turn hydrogen into helium. The count of protons has gone up by one, so the element changes. The lesson on the particle zoo says more about quarks and why they are never found alone.",
    "examples": [
     "A helium nucleus holds 6 up quarks and 6 down quarks. Each of its two protons has 2 ups and 1 down. Each of its two neutrons has 1 up and 2 downs.",
     "A carbon-12 nucleus holds 18 up quarks and 18 down quarks.",
@@ -266,7 +278,7 @@
    "perspectives": [
     {
      "who": "Murray Gell-Mann, who named quarks in 1964",
-     "explanation": "At first he spoke of quarks as possibly only a way of keeping count. Nobody had seen one with a third of a step of charge. Later experiments showed that they are real pieces."
+     "explanation": "At first he spoke of quarks as possibly only a way of keeping count. Nobody had seen one with a third of one electron's worth of charge. Later experiments showed that they are real pieces."
     },
     {
      "who": "George Zweig, then a young researcher at CERN, 1964",
@@ -303,7 +315,7 @@
    "concept": "A proton has no sharp edge, so its size is the number you get from a bounce test",
    "status": "defined",
    "definition": "The proton's radius is about 0.84 femtometres. A femtometre is one millionth of a billionth of a metre.",
-   "description": "A proton is not a hard ball. It is a ball of charge that is thick in the middle and thins out towards the edge, like a puff of smoke. To say how big it is, physicists fire electrons at it and count how many bounce off at each angle. That gives a charge radius of about 0.84 femtometres, or 0.00000000000000084 metres. Even this number needed a long argument, which you read in the section on how we found out. The electron is different. Tests find no size at all. If it has one, it is smaller than a thousandth of a proton's width, so we call it a point. Is that a fact about the electron, or only the limit of our tests? Nobody can say.",
+   "description": "A proton is not a hard ball. It is a ball of charge that is thick in the middle and thins out towards the edge, like a puff of smoke. To say how big it is, physicists fire electrons at it and count how many bounce off at each angle. That gives a charge radius of about 0.84 femtometres, or 0.00000000000000084 metres. Even this number needed a long argument among scientists. The electron is different. Tests find no size at all. If it has one, it is smaller than a thousandth of a proton's width, so we call it a point. Is that a fact about the electron, or only the limit of our tests? Nobody can say.",
    "examples": [
     "A femtometre is to a metre as a millimetre is to a distance of a billion kilometres, about as far as Saturn from the Sun.",
     "Think of a puff of smoke from an incense stick. It has a thick middle and no edge, and 'how wide' depends on how thin you let the smoke get.",
@@ -360,7 +372,7 @@
     "A coloured flame test works the same way. Common salt makes a flame yellow because of its sodium atoms."
    ],
    "perspectives": [],
-   "one_view": "So far every test finds the same atoms in far galaxies as here. Whether the strength of electric force could have changed over time is still tested, and is mentioned in the section on challenging ideas.",
+   "one_view": "So far every test finds the same atoms in far galaxies as here. Whether the strength of electric force could have changed over time is still tested.",
    "art": "A rainbow strip with a few dark lines, a star at one end and a hydrogen lamp at the other, with arrows joining matching lines.",
    "context": "This card shows how counted, identical pieces let people read the stars."
   }
@@ -387,7 +399,7 @@
   {
    "claim": "Quarks are only a way of keeping count and are not real pieces.",
    "who": "Murray Gell-Mann at first in 1964, and Geoffrey Chew and others who held the view called nuclear democracy",
-   "for": "Nobody had ever seen a quark alone, or a piece with a third of a step of charge. Chew argued that no particle is more basic than any other, and that all are made of one another.",
+   "for": "Nobody had ever seen a quark alone, or a piece with a third of one electron's worth of charge. Chew argued that no particle is more basic than any other, and that all are made of one another.",
    "against": "In 1968 and 1969 bounce tests at Stanford found hard points inside protons. Later, patterns in many families of particles fitted the quark picture exactly.",
    "status": "rejected",
    "context": "This is a case where a careful doubt was tested and answered. It is here to show that doubt belongs in science, even about ideas that later win."
@@ -641,7 +653,7 @@
   },
   {
    "term": "Proton",
-   "meaning": "A piece of an atom with one step of positive charge, found in the nucleus.",
+   "meaning": "A piece of an atom with one electron's worth of positive charge, found in the nucleus.",
    "example": "Hydrogen has 1 proton and gold has 79.",
    "art": "A simple labelled picture for the word 'Proton': Hydrogen has 1 proton and gold has 79."
   },
@@ -653,7 +665,7 @@
   },
   {
    "term": "Electron",
-   "meaning": "A very light piece of an atom with one step of negative charge, found outside the nucleus.",
+   "meaning": "A very light piece of an atom with one electron's worth of negative charge, found outside the nucleus.",
    "example": "A neutral carbon atom has 6 electrons, the same as its number of protons.",
    "art": "A simple labelled picture for the word 'Electron': A neutral carbon atom has 6 electrons, the same as its number of protons."
   },
@@ -665,15 +677,21 @@
   },
   {
    "term": "Electric charge",
-   "meaning": "A property of some pieces of matter that makes them push or pull each other. It comes as positive or negative.",
+   "meaning": "Something some pieces of matter carry. It makes them push or pull without touching. It is positive or negative.",
    "example": "A comb rubbed on dry hair picks up paper bits because it has gained electrons and so a charge.",
    "art": "A simple labelled picture for the word 'Electric charge': A comb rubbed on dry hair picks up paper bits because it has gained electrons and so a charge."
   },
   {
+   "term": "Smallest amount of charge",
+   "meaning": "The charge of one electron. Any charge is a whole number of these, never a part of one.",
+   "example": "A drop with 5 extra electrons carries 5 smallest amounts of negative charge.",
+   "art": "A simple labelled picture for the word 'Smallest amount of charge': A drop with 5 extra electrons carries 5 smallest amounts of negative charge."
+  },
+  {
    "term": "Ion",
    "meaning": "An atom that has gained or lost electrons, so it carries a charge.",
-   "example": "A sodium atom that lets one electron go is a sodium ion with one step of positive charge.",
-   "art": "A simple labelled picture for the word 'Ion': A sodium atom that lets one electron go is a sodium ion with one step of positive charge."
+   "example": "A sodium atom that lets one electron go is a sodium ion with one electron's worth of positive charge.",
+   "art": "A simple labelled picture for the word 'Ion': A sodium atom that lets one electron go is a sodium ion with one electron's worth of positive charge."
   },
   {
    "term": "Element",
@@ -701,13 +719,13 @@
   },
   {
    "term": "Up quark",
-   "meaning": "A quark that carries two-thirds of a step of positive charge.",
-   "example": "Two up quarks and one down quark add up to the one step of charge of a proton.",
-   "art": "A simple labelled picture for the word 'Up quark': Two up quarks and one down quark add up to the one step of charge of a proton."
+   "meaning": "A quark that carries two-thirds of one electron's worth of positive charge.",
+   "example": "Two up quarks and one down quark add up to the one electron's worth of positive charge of a proton.",
+   "art": "A simple labelled picture for the word 'Up quark': Two up quarks and one down quark add up to the one electron's worth of positive charge of a proton."
   },
   {
    "term": "Down quark",
-   "meaning": "A quark that carries one-third of a step of negative charge.",
+   "meaning": "A quark that carries one-third of one electron's worth of negative charge.",
    "example": "A neutron holds one up quark and two down quarks.",
    "art": "A simple labelled picture for the word 'Down quark': A neutron holds one up quark and two down quarks."
   },
@@ -1067,7 +1085,7 @@
       {
        "q": "What changed and what stayed the same?",
        "good": [
-        "One electron left. The protons stayed at 11, so it is still sodium, now with one step of positive charge."
+        "One electron left. The protons stayed at 11, so it is still sodium, now with one electron's worth of positive charge."
        ]
       }
      ],
@@ -1162,14 +1180,14 @@
      "id": "a1s1",
      "mins": 5,
      "do": "Take 4 small beads of one colour for up quarks and 3 of another for down quarks. Write on a paper strip: up is +2 thirds, down is −1 third. Thread two up beads and one down bead on a string. Add the thirds.",
-     "say": "An up quark carries plus 2 thirds of a step. A down quark carries minus 1 third. Add them for two ups and a down.",
+     "say": "An up quark carries plus 2 thirds of one electron's worth of charge. A down quark carries minus 1 third. Add them for two ups and a down.",
      "kid": "Thread up, up, down. Add the charges in thirds. What do you get?",
      "adult": false,
      "ask": [
       {
        "q": "What is the total charge of up, up, down?",
        "good": [
-        "Plus 2 and plus 2 and minus 1 make plus 3 thirds, which is one whole step. This is a proton."
+        "Plus 2 and plus 2 and minus 1 make plus 3 thirds, which is one whole amount. This is a proton."
        ]
       }
      ]
@@ -1193,7 +1211,7 @@
     {
      "id": "a1s3",
      "mins": 6,
-     "do": "Take the neutron string. Slide off one down bead and put your spare up bead in its place. Add the thirds. Add a black bead for the electron that leaves. Its charge is minus 1 step, which is minus 3 thirds. Add all the charges again.",
+     "do": "Take the neutron string. Slide off one down bead and put your spare up bead in its place. Add the thirds. Add a black bead for the electron that leaves. Its charge is minus 1 (one electron's worth), which is minus 3 thirds. Add all the charges again.",
      "say": "A neutron falls into a proton when one down quark turns into an up quark. The extra charge leaves as an electron and a neutrino. Check that the total stays zero.",
      "kid": "Swap one down bead for an up bead. Add a black bead for the electron. Is the total still zero?",
      "adult": false,
@@ -1210,11 +1228,11 @@
     {
      "id": "a1s4",
      "mins": 4,
-     "do": "Draw the three strings as three necklaces and write the total charge under each. Write one sentence that says why the quarks inside a proton must add up to a whole step.",
-     "say": "Draw all three necklaces, with the charges. Why do the charges of three quarks add up to whole steps, though each quark has a part of a step?",
+     "do": "Draw the three strings as three necklaces and write the total charge under each. Write one sentence that says why the quarks inside a proton must add up to a whole amount.",
+     "say": "Draw all three necklaces, with the charges. Why do the charges of three quarks add up to whole amounts, though each quark has a part of one electron's worth of charge?",
      "kid": "Draw your three necklaces. Write the total charge under each.",
      "adult": false,
-     "think": "Quarks have parts of a step of charge, yet nobody has found one alone. What does that tell you?"
+     "think": "Quarks have parts of one electron's worth of charge, yet nobody has found one alone. What does that tell you?"
     }
    ]
   },
@@ -1314,11 +1332,11 @@
   },
   {
    "id": "a3",
-   "title": "Find the smallest step of charge from oil drops",
+   "title": "Find the smallest amount of charge from oil drops",
    "mins": 15,
-   "context": "In this activity you use a table of charges on tiny oil drops, like Millikan's, to find the smallest step of electric charge by subtracting.",
+   "context": "In this activity you use a table of charges on tiny oil drops, like Millikan's, to find the smallest amount of electric charge by subtracting.",
    "days": 1,
-   "record": "Write your column of gaps, the smallest gap, and the whole-number steps for each drop.",
+   "record": "Write your column of gaps, the smallest gap, and the whole-number amounts for each drop.",
    "materials": [
     {
      "item": "paper and a pencil",
@@ -1339,7 +1357,7 @@
      "caption": "2. Subtract each charge from the next and circle the smallest gap."
     },
     {
-     "art": "A table with a charge, the number of steps, and a question mark beside the value 2.4.",
+     "art": "A table with a charge, the number of smallest amounts, and a question mark beside the value 2.4.",
      "caption": "3. Test a new drop and say what the result means."
     }
    ],
@@ -1364,7 +1382,7 @@
       {
        "q": "What do you notice about the answers after dividing?",
        "good": [
-        "They are whole numbers 2, 3, 4, 5, 6, 7 and 8. Charge comes in whole steps."
+        "They are whole numbers 2, 3, 4, 5, 6, 7 and 8. Charge comes in whole amounts."
        ]
       }
      ]
@@ -1372,15 +1390,15 @@
     {
      "id": "a3s3",
      "mins": 4,
-     "do": "A new drop has a charge of 2.4. Divide it by the step. What do you get? What would that mean for the rule that charge comes in whole steps?",
-     "say": "Now test a new drop of 2.4. Is that a whole number of steps?",
-     "kid": "Divide 2.4 by the step. Is it a whole number?",
+     "do": "A new drop has a charge of 2.4. Divide it by the smallest amount. What do you get? What would that mean for the rule that charge comes in whole amounts?",
+     "say": "Now test a new drop of 2.4. Is that a whole number of smallest amounts?",
+     "kid": "Divide 2.4 by the smallest amount. Is it a whole number?",
      "adult": false,
      "ask": [
       {
        "q": "What would a drop of 2.4 mean?",
        "good": [
-        "It is 1.5 steps. It would break the rule, so you would check the drop for a fault, or look for something new."
+        "It is 1.5 smallest amounts. It would break the rule, so you would check the drop for a fault, or look for something new."
        ]
       }
      ],
@@ -1809,7 +1827,7 @@
       {
        "q": "A card shows 17 red, 18 white and 18 black. What is it?",
        "good": [
-        "A chloride ion with one step of negative charge, mass number 35."
+        "A chloride ion with one electron's worth of negative charge, mass number 35."
        ]
       }
      ],
@@ -1850,7 +1868,7 @@
     },
     {
      "t": "fill",
-     "p": "An atom with 8 protons and 8 electrons has a charge of ____ steps.",
+     "p": "An atom with 8 protons and 8 electrons has a charge of ____, counting one electron's worth as 1.",
      "a": [
       "0"
      ],
@@ -1998,7 +2016,7 @@
      "a": [
       "3"
      ],
-     "why": "+2 + 2 − 1 = 3 thirds, which is one whole step.",
+     "why": "+2 + 2 − 1 = 3 thirds, which is one whole amount.",
      "outcome": 3
     },
     {
@@ -2084,7 +2102,7 @@
      "pairs": [
       [
        "up, up, down",
-       "+1 step"
+       "+1"
       ],
       [
        "up, down, down",
@@ -2092,11 +2110,11 @@
       ],
       [
        "down, down, down",
-       "−1 step"
+       "−1"
       ],
       [
        "up, up, up",
-       "+2 steps"
+       "+2"
       ]
      ],
      "a": "as given",
@@ -2180,9 +2198,9 @@
     },
     {
      "t": "count",
-     "p": "A magnesium ion has 12 protons and 10 electrons. What is its charge in steps? Write +2 as 2.",
+     "p": "A magnesium ion has 12 protons and 10 electrons. Count one electron's worth of charge as 1. What is its charge? Write +2 as 2.",
      "a": "2",
-     "why": "12 − 10 = 2, so the ion carries two steps of positive charge.",
+     "why": "12 − 10 = 2, so the ion carries two electrons' worth of positive charge.",
      "outcome": 1
     },
     {
@@ -2253,7 +2271,7 @@
     },
     {
      "t": "mcq",
-     "p": "Which charge could a particle found alone have, in whole steps of electron charge?",
+     "p": "Which charge could a particle found alone have, in whole amounts of electron charge?",
      "opts": [
       "one third",
       "two thirds",
@@ -2261,7 +2279,7 @@
       "1"
      ],
      "a": 3,
-     "why": "Free particles are found only with whole steps. Quarks carry thirds, but only inside groups that add up to whole steps.",
+     "why": "Free particles are found only with whole amounts. Quarks carry thirds, but only inside groups that add up to whole amounts.",
      "outcome": 0
     },
     {
@@ -2439,7 +2457,7 @@
     "A fluorine atom with one extra electron, so a negative ion"
    ],
    "a": 3,
-   "why": "Nine protons make it fluorine. Ten electrons is one more than the protons, so it carries one step of negative charge. The neutrons do not change the charge.",
+   "why": "Nine protons make it fluorine. Ten electrons is one more than the protons, so it carries one electron's worth of negative charge. The neutrons do not change the charge.",
    "outcome": 1
   },
   {
@@ -2504,7 +2522,7 @@
     "Three up"
    ],
    "a": 2,
-   "why": "One up and two down give +2 −1 −1, which is 0 thirds. Two up and one down give +3 thirds, which is a whole step. Three down give −3 thirds. Three up give +6 thirds.",
+   "why": "One up and two down give +2 −1 −1, which is 0 thirds. Two up and one down give +3 thirds, which is a whole amount. Three down give −3 thirds. Three up give +6 thirds.",
    "outcome": 3
   },
   {
@@ -2605,13 +2623,13 @@
    "why_maths": "Volume grows with length, width and height together, so a ratio of widths must be multiplied three times. This is why the nucleus fills so little room."
   },
   {
-   "problem": "A proton is up, up, down. A neutron is up, down, down. Up is +2 thirds of a step and down is −1 third. Find the charge of each in thirds. Then find the charge of a helium nucleus with 2 protons and 2 neutrons, in steps.",
-   "answer": "Proton +3 thirds, which is +1 step. Neutron 0. Helium nucleus +2 steps.",
-   "explain": "Proton: 2 + 2 − 1 = 3 thirds. Neutron: 2 − 1 − 1 = 0. Helium: 2 × 3 thirds + 2 × 0 = 6 thirds, which is 2 steps.",
+   "problem": "A proton is up, up, down. A neutron is up, down, down. Up is +2 thirds of one electron's worth of charge and down is −1 third. Find the charge of each in thirds. Then find the charge of a helium nucleus with 2 protons and 2 neutrons, in electrons' worth.",
+   "answer": "Proton +3 thirds, which is +1. Neutron 0. Helium nucleus +2.",
+   "explain": "Proton: 2 + 2 − 1 = 3 thirds. Neutron: 2 − 1 − 1 = 0. Helium: 2 × 3 thirds + 2 × 0 = 6 thirds, which is 2.",
    "math_unit": "math.fractions.fractions-of-a-whole.L5",
    "how": "a1",
    "context": "This problem uses the thirds from the quark necklaces.",
-   "why_maths": "Physicists check ideas by adding charges. If the sum does not come to a whole step, the picture of the particle is wrong."
+   "why_maths": "Physicists check ideas by adding charges. If the sum does not come to a whole amount, the picture of the particle is wrong."
   },
   {
    "problem": "In the bean project, a crowd of 100 loses half in each round. After how many rounds are fewer than 5 left? If each round is 5,730 years of carbon-14, how many years is that?",

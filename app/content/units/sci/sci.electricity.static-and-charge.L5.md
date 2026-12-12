@@ -52,7 +52,7 @@
 - **Finding**: A claim that someone saw, wrote down at the time, and that others have repeated. *e.g.* That a rubbed comb attracts tape is a finding, because anyone can repeat it today.
 - **Wireless power**: Sending energy across a gap through a field, with no wire. It works well over short gaps. *e.g.* An electric toothbrush charges on its stand with no metal touching.
 - **Molecule**: Two or more atoms joined together. *e.g.* A molecule of water has two hydrogen atoms and one oxygen atom.
-- **Quark**: A particle that is smaller than a proton. Protons are built from three quarks. *e.g.* Each quark carries a part of a step of charge, and the three in a proton add up to one whole step. Single quarks are never found alone.
+- **Quark**: A particle that is smaller than a proton. Protons are built from three quarks. *e.g.* Each quark carries a part of the smallest amount of charge, and the three in a proton add up to one whole amount. Single quarks are never found alone.
 - **Positron**: A particle with the same mass as an electron and the opposite charge. *e.g.* Carl Anderson found the first positron in 1932 in tracks made by cosmic rays.
 - **Amber**: A hard, golden resin that has dried from tree sap over millions of years. *e.g.* In ancient Greece people found that rubbed amber picked up feathers, and the Greek word for amber gave us 'electricity'.
 
@@ -80,14 +80,14 @@ Hang a top tape and bring a bottom tape near. The hanging tape swings towards th
 - e.g. Two same-sized top tapes hung 3 centimetres apart lean away from each other by equal amounts.
 - e.g. A rubbed balloon attracts a hanging tape. Hang the balloon by a thread instead, hold the tape, and the balloon swings.
 - e.g. Dry hair stands up after combing because each hair has the same kind of charge, so every hair repels its neighbours.
-### Charge comes in whole steps, and the step is the charge of one electron · *defined*
+### Charge comes in whole amounts, and the smallest amount is the charge of one electron · *defined*
 **Definition:** The charge on any object is a whole number of electron charges. Charge is measured in coulombs, and one coulomb is the charge of about 6.24 million million million electrons.
 
-You can have 5 extra electrons or 6, but never five and a half. So charge goes up in steps. The step is tiny. To make one coulomb you would need about 6,240,000,000,000,000,000 electrons. A rubbed comb carries far less than a millionth of a coulomb, and even that is many thousands of millions of electrons. How do we know about the steps? Between 1909 and 1913, in Chicago, Robert Millikan and his student Harvey Fletcher watched tiny drops of oil float between two charged metal plates. Each drop's charge was always a whole number of one small amount. Fletcher did much of the work with the drops, and he was not named as an author on the main paper.
-- e.g. A drop might carry 3 steps of charge, or 4, or 11. No drop carried 3.5 steps.
+You can have 5 extra electrons or 6, but never five and a half. So charge goes up in whole amounts. The smallest amount is tiny. To make one coulomb you would need about 6,240,000,000,000,000,000 electrons. A rubbed comb carries far less than a millionth of a coulomb, and even that is many thousands of millions of electrons. How do we know about the smallest amount? Between 1909 and 1913, in Chicago, Robert Millikan and his student Harvey Fletcher watched tiny drops of oil float between two charged metal plates. Each drop's charge was always a whole number of one small amount. Fletcher did much of the work with the drops, and he was not named as an author on the main paper.
+- e.g. A drop might carry 3 times the smallest amount of charge, or 4, or 11. No drop carried 3.5 times it.
 - e.g. About 6 million million million electrons pass through a small torch bulb every 3 seconds.
-- e.g. One electron's charge is so small that the steps cannot be noticed on a comb, just as you cannot see single grains in a beach from a hill.
-- **Particle physicists, following Murray Gell-Mann and George Zweig in 1964:** Protons are built of smaller particles called quarks, which carry one-third or two-thirds of the electron's charge. But a quark has never been found alone. Every particle that travels freely still carries a whole number of steps.
+- e.g. One electron's charge is so small that the smallest amounts cannot be noticed on a comb, just as you cannot see single grains in a beach from a hill.
+- **Particle physicists, following Murray Gell-Mann and George Zweig in 1964:** Protons are built of smaller particles called quarks, which carry one-third or two-thirds of the electron's charge. But a quark has never been found alone. Every particle that travels freely still carries a whole number of smallest amounts.
 ### Coulomb's rule: more charge gives more force, and twice the distance gives a quarter of the force · *defined*
 **Definition:** The force between two charges grows in step with the amount of each charge. It falls with the square of the distance: at 2 times the distance the force is one-quarter, and at 3 times the distance it is one-ninth.
 
@@ -200,14 +200,14 @@ In the tape test you saw the electric force only because the tapes were a little
 - e.g. Sticky tape holds to paper because molecules of the glue and molecules of the paper attract each other electrically.
 - e.g. A gecko walks up a wall because millions of tiny hairs on the gecko's toes come so close to the wall that their molecules and the wall's molecules attract.
 - e.g. Salt is hard because each positive sodium ion is surrounded by negative chloride ions that attract it.
-### Why are there two kinds of charge, in whole steps, and exactly equal? Nobody knows · *idea*
+### Why are there two kinds of charge, in whole amounts, and exactly equal? Nobody knows · *idea*
 **Definition:** Science can measure charge very exactly and predict what it does. It has no agreed explanation for why charge has the pattern it has.
 
-We use the word charge for whatever makes things attract and repel in this way. We can count it and predict its effects to many decimal places. But some plain questions have no answer yet. Why two kinds, and not one or three? Why does charge come only in whole steps? A proton is about 1,836 times as heavy as an electron and is built quite differently. Yet their charges match in size to better than one part in a million million million. If they differed by even a tiny amount, atoms would carry a leftover charge and matter would not hold together as it does. Nobody knows why they match. In 1931 the physicist Paul Dirac showed that the steps would be explained if a magnet with only one pole exists somewhere. Nobody has found one. What would you test?
+We use the word charge for whatever makes things attract and repel in this way. We can count it and predict its effects to many decimal places. But some plain questions have no answer yet. Why two kinds, and not one or three? Why does charge come only in whole amounts? A proton is about 1,836 times as heavy as an electron and is built quite differently. Yet their charges match in size to better than one part in a million million million. If they differed by even a tiny amount, atoms would carry a leftover charge and matter would not hold together as it does. Nobody knows why they match. In 1931 the physicist Paul Dirac showed that the smallest amount would be explained if a magnet with only one pole exists somewhere. Nobody has found one. What would you test?
 - e.g. Experiments with large amounts of gas check that atoms are exactly neutral. No leftover charge has ever been found.
 - e.g. A particle called the positron has the same mass as the electron and the opposite charge. Carl Anderson found the first one in 1932.
 - e.g. Whenever a new electron is made from energy, a positron is made with it, so the total charge stays the same.
-- **Paul Dirac, in 1931:** If even one single-pole magnet exists anywhere in the universe, the mathematics of quantum physics forces all charge to come in whole steps. So the steps hint at something still unfound.
+- **Paul Dirac, in 1931:** If even one single-pole magnet exists anywhere in the universe, the mathematics of quantum physics forces all charge to come in whole amounts. So the whole amounts hint at something still unfound.
 - **Physicists who work on unified theories, such as Howard Georgi and Sheldon Glashow in 1974:** The proton's and the electron's charges match because, at very high energies, the particles belong to one family. These theories predict that protons slowly fall apart, and no proton has yet been seen to do so.
 
 ## Mostly agreed
@@ -247,7 +247,7 @@ Electricity was first met as amber's odd habit, then as a jar's shock, then as l
 - **Chandogya Upanishad 6.1.4 (a paraphrase, not a quotation):** A father tells his son Shvetaketu that by knowing one lump of clay, everything made of clay is known. The pot and the plate differ in name and shape. What they truly are is clay. (In the tape test, the comb, the balloon and the ruler differ in name and shape. What made each of them push and pull was the same charge. Knowing the two tapes, you knew how every charged thing would behave.)
 - **Empedocles of Akragas, a Greek thinker of the 5th century BCE, fragment 17 in the Diels-Kranz numbering (a paraphrase, not a quotation):** Empedocles taught that two powers work on everything. One, which he called Love, draws things together. The other, which he called Strife, drives them apart. All change comes from the two taking turns. (He was not describing charge. Yet attraction and repulsion between two kinds of charge do build and break every solid, liquid and living body. His guess about two opposite powers was closer to what the tapes show than he could have tested.)
 - Science (settled): Every kind of electricity tested, from rubbing, cells, magnets, lightning and living bodies, is the same electric charge.
-- Science (open): Why charge comes in two kinds and in equal whole steps is not explained by any tested theory.
+- Science (open): Why charge comes in two kinds and in equal whole amounts is not explained by any tested theory.
 - Other view, Physicalist scientists and philosophers, who hold that only physical things and their arrangements exist: That one charge lies behind many electricities is a fact of physics and nothing more. It tells us that nature is economical. It says nothing about consciousness or about a oneness behind minds, and reading it that way adds something the evidence does not contain.
 - Practice, One thing, many names (3 min): Sit still with your child. Say: 'Rub your palms together fast for ten seconds. Now hold them a finger-width apart and close your eyes. Feel the heat and the tingle. The feeling travels to you along your nerves as moving charge. Breathe in and out three times. Each time, think of one more place where the same charge is at work: in a cloud, in a cell, in a leaf.' Then sit quietly for half a minute.
 - Ask: People once counted many electricities and later found one. What else do we count as many that might turn out to be one?
@@ -640,8 +640,8 @@ That night she made a list in her head of things she was certain about. The Eart
 3. (mcq) Which of these is a legend, by the three questions?  
    Options: A sailor's tale that nobody saw or wrote down / A recipe tried in many kitchens / A motor with a published patent  
    **Answer:** A sailor's tale that nobody saw or wrote down. *Why:* A legend has no named witness, no notes from the time and no repeat. A recipe and a patent can be checked.
-4. (fill) Charge comes in whole steps. You can have 5 or 6 extra electrons, but never ____.  
-   **Answer:** ['five and a half', '5.5', '5 and a half']. *Why:* Charge goes up in steps of one electron's charge, so half a step is never found on a thing.
+4. (fill) Charge comes in whole amounts. You can have 5 or 6 extra electrons, but never ____.  
+   **Answer:** ['five and a half', '5.5', '5 and a half']. *Why:* Charge goes up in whole amounts of one electron's charge, so half of one is never found on a thing.
 5. (sort) Sort each claim by whether it passes the tests for a finding.  
    **Answer:** A cousin saw it, nobody else did, and there is no photo → Fails; Three schools repeated it and wrote their numbers → Passes; A book printed 50 years later tells it, with no notes → Fails; A dated video with a witness, repeated by others → Passes. *Why:* A finding has a named witness, notes from the time and a repeat by others. A claim missing all three is a legend.
 6. (order) Rank these pairs by the push between them, weakest first. All sizes are in units, and distances in centimetres.  
@@ -709,8 +709,8 @@ That night she made a list in her head of things she was certain about. The Eart
    Options: Many people tell the story / Several people repeat it alone and get the same result / A famous name tells the story  
    **Answer:** Several people repeat it alone and get the same result. *Why:* A repeat by others is the strongest test. A story told often, or told by someone famous, can still be wrong.
 13. (mcq) Which question about charge has no agreed answer yet?  
-   Options: What happens when two like charges meet? / Does charge come in whole steps? / Why are the charges of a proton and an electron exactly equal in size?  
-   **Answer:** Why are the charges of a proton and an electron exactly equal in size?. *Why:* Science can say what charge does and measure it to many places. It cannot yet say why charge has two kinds, or why the steps match so exactly.
+   Options: What happens when two like charges meet? / Does charge come in whole amounts? / Why are the charges of a proton and an electron exactly equal in size?  
+   **Answer:** Why are the charges of a proton and an electron exactly equal in size?. *Why:* Science can say what charge does and measure it to many places. It cannot yet say why charge has two kinds, or why the whole amounts match so exactly.
 
 ## Applications
 - Photocopiers and laser printers use charge to hold fine black powder on a drum, in the shape of the page, before it is pressed onto paper.
@@ -730,7 +730,7 @@ That night she made a list in her head of things she was certain about. The Eart
 
 ## Open questions
 - **Why do the proton and the electron have charges of exactly the same size?** They are very different particles, and nothing in the tested laws of physics forces their charges to match. Theories that would explain the match predict that protons slowly decay, and no decay has been seen.
-- **Why does charge come only in whole steps?** Dirac showed in 1931 that a single-pole magnet would explain it. Searches in rocks, in cosmic rays and at particle colliders have found none. No other accepted explanation exists.
+- **Why does charge come only in whole amounts?** Dirac showed in 1931 that a single-pole magnet would explain it. Searches in rocks, in cosmic rays and at particle colliders have found none. No other accepted explanation exists.
 - **How exactly does a lightning flash start inside a cloud?** The fields measured in clouds seem too weak to break down the air. Scientists argue about whether ice crystals, cosmic rays or both begin the spark, and measuring inside a storm is very hard.
 - **What decides which of two materials takes electrons when they are rubbed or peeled apart?** The charge ladder is found by experiment, and it can change with dampness, roughness and even how hard the things are pressed. Scientists still argue about whether electrons, charged atoms or tiny scraps of material carry most of the charge.
 
@@ -757,7 +757,7 @@ That night she made a list in her head of things she was certain about. The Eart
 ## Connected maths
 - Two charged tapes 3 centimetres apart push each other with a force of 8 units. Find the force at 6 centimetres and at 1 centimetre. **2 units at 6 centimetres, and 72 units at 1 centimetre.**. 6 centimetres is twice as far, so the force is 8 ÷ (2 × 2) = 2. 1 centimetre is one third of the distance, so the force is 8 × (3 × 3) = 72. (queues `math.fractions.ratio-and-proportion.L4`)
 - Suppose a comb carries a charge of 0.00000001 coulomb. One coulomb is about 6.24 × 10^18 electrons. About how many extra electrons is that? **About 62 thousand million, or 6.24 × 10^10.**. 0.00000001 is 10^-8. Then 6.24 × 10^18 × 10^-8 = 6.24 × 10^10, which is 62,400,000,000. (queues `math.number-sense.place-value.L5`)
-- Suppose three oil drops have charges of 4.8, 8.0 and 11.2, all times 10^-19 coulomb. What is the biggest step that fits all three, and how many steps does each drop hold? **The step is 1.6 times 10^-19 coulomb. The drops hold 3, 5 and 7 steps.**. 4.8 ÷ 1.6 = 3, 8.0 ÷ 1.6 = 5 and 11.2 ÷ 1.6 = 7. No bigger step divides all three exactly: 1.6 is the biggest common step. (queues `math.number-sense.place-value.L5`)
+- Suppose three oil drops have charges of 4.8, 8.0 and 11.2, all times 10^-19 coulomb. What is the biggest amount that fits all three, and how many of them does each drop hold? **The smallest amount is 1.6 times 10^-19 coulomb. The drops hold 3, 5 and 7 of them.**. 4.8 ÷ 1.6 = 3, 8.0 ÷ 1.6 = 5 and 11.2 ÷ 1.6 = 7. No bigger step divides all three exactly: 1.6 is the biggest common amount. (queues `math.number-sense.place-value.L5`)
 
 ## Song
 Plus, Minus and the Push Between (sci.electricity.L5): Topic-level song

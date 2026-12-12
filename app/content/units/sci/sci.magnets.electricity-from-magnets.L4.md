@@ -232,7 +232,7 @@ Physicists can say exactly how much voltage a changing magnetic field will give.
 
 ## Challenging perspectives
 - **A magnet with only one pole, a north with no south, exists somewhere in nature.** (Paul Dirac, in 1931, and many physicists who work on theories that join the forces; *debated*)  
-  For: Dirac showed that if even one such single pole exists, it would explain why electric charge always comes in whole steps of the same size. Several theories of the early universe say single poles should have been made.  
+  For: Dirac showed that if even one such single pole exists, it would explain why electric charge always comes in whole amounts of the same size. Several theories of the early universe say single poles should have been made.  
   Against: Every magnet ever cut in two gives two smaller magnets, each with both poles. Careful searches have found no single pole. One signal recorded by Blas Cabrera in 1982 was never repeated.
 - **Direct current is the better way to send electricity over long distances.** (Thomas Edison in the 1880s, against Nikola Tesla and George Westinghouse, who backed alternating current; *debated*)  
   For: Edison's direct current was simple and fitted the motors of his day. Today engineers find that for very long lines, direct current at very high voltage wastes less energy. India has built some such lines.  
@@ -803,7 +803,7 @@ Chandana rode home alone after dropping Imran at his gate. She pedalled, and the
 - Look at a pole in your street from a safe distance. Find the grey box near the top, and notice that a few thick wires go in and many thin wires go out to houses.
 
 ## Open questions
-- **Do magnets with a single pole exist?** Theory allows them and would even welcome them, because one such pole would explain why charge comes in whole steps. Every search so far has found none.
+- **Do magnets with a single pole exist?** Theory allows them and would even welcome them, because one such pole would explain why charge comes in whole amounts. Every search so far has found none.
 - **What is a field made of, if anything?** Physicists calculate with fields to great exactness and treat them as real. No theory says what a field is beyond the numbers it gives at each point in space.
 - **Why does electric charge exist, and why does every electron carry exactly the same amount?** The amount has been measured with great care, but no accepted theory explains why it has that value or why charge exists at all.
 - **Do sharks, birds or other animals use induction to sense the Earth's magnetic field?** Sharks and rays can sense very weak voltages, so the idea is possible. Showing that an animal in the open sea really finds direction this way has proved very hard.

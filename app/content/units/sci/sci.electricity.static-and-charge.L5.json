@@ -75,23 +75,23 @@
    "art": "Two tapes on threads swinging towards each other with two arrows of equal length, one on each tape."
   },
   {
-   "concept": "Charge comes in whole steps, and the step is the charge of one electron",
+   "concept": "Charge comes in whole amounts, and the smallest amount is the charge of one electron",
    "status": "defined",
    "context": "This card shows that charge cannot be any amount at all. It is counted, like coins, and not poured, like water.",
    "definition": "The charge on any object is a whole number of electron charges. Charge is measured in coulombs, and one coulomb is the charge of about 6.24 million million million electrons.",
-   "description": "You can have 5 extra electrons or 6, but never five and a half. So charge goes up in steps. The step is tiny. To make one coulomb you would need about 6,240,000,000,000,000,000 electrons. A rubbed comb carries far less than a millionth of a coulomb, and even that is many thousands of millions of electrons. How do we know about the steps? Between 1909 and 1913, in Chicago, Robert Millikan and his student Harvey Fletcher watched tiny drops of oil float between two charged metal plates. Each drop's charge was always a whole number of one small amount. Fletcher did much of the work with the drops, and he was not named as an author on the main paper.",
+   "description": "You can have 5 extra electrons or 6, but never five and a half. So charge goes up in whole amounts. The smallest amount is tiny. To make one coulomb you would need about 6,240,000,000,000,000,000 electrons. A rubbed comb carries far less than a millionth of a coulomb, and even that is many thousands of millions of electrons. How do we know about the smallest amount? Between 1909 and 1913, in Chicago, Robert Millikan and his student Harvey Fletcher watched tiny drops of oil float between two charged metal plates. Each drop's charge was always a whole number of one small amount. Fletcher did much of the work with the drops, and he was not named as an author on the main paper.",
    "examples": [
-    "A drop might carry 3 steps of charge, or 4, or 11. No drop carried 3.5 steps.",
+    "A drop might carry 3 times the smallest amount of charge, or 4, or 11. No drop carried 3.5 times it.",
     "About 6 million million million electrons pass through a small torch bulb every 3 seconds.",
-    "One electron's charge is so small that the steps cannot be noticed on a comb, just as you cannot see single grains in a beach from a hill."
+    "One electron's charge is so small that the smallest amounts cannot be noticed on a comb, just as you cannot see single grains in a beach from a hill."
    ],
    "perspectives": [
     {
      "who": "Particle physicists, following Murray Gell-Mann and George Zweig in 1964",
-     "explanation": "Protons are built of smaller particles called quarks, which carry one-third or two-thirds of the electron's charge. But a quark has never been found alone. Every particle that travels freely still carries a whole number of steps."
+     "explanation": "Protons are built of smaller particles called quarks, which carry one-third or two-thirds of the electron's charge. But a quark has never been found alone. Every particle that travels freely still carries a whole number of smallest amounts."
     }
    ],
-   "art": "A staircase with steps marked 1, 2, 3 electrons, and a small oil drop floating between two plates beside it."
+   "art": "A row of boxes marked 1, 2, 3 electrons, and a small oil drop floating between two plates beside it."
   },
   {
    "concept": "Coulomb's rule: more charge gives more force, and twice the distance gives a quarter of the force",
@@ -360,11 +360,11 @@
    "art": "A zoom-in on a fingertip pressing a table, showing two layers of small minus signs facing each other across a tiny gap with arrows pushing apart."
   },
   {
-   "concept": "Why are there two kinds of charge, in whole steps, and exactly equal? Nobody knows",
+   "concept": "Why are there two kinds of charge, in whole amounts, and exactly equal? Nobody knows",
    "status": "idea",
    "context": "This card says where the science of charge runs out, and invites the child to wonder about it.",
    "definition": "Science can measure charge very exactly and predict what it does. It has no agreed explanation for why charge has the pattern it has.",
-   "description": "We use the word charge for whatever makes things attract and repel in this way. We can count it and predict its effects to many decimal places. But some plain questions have no answer yet. Why two kinds, and not one or three? Why does charge come only in whole steps? A proton is about 1,836 times as heavy as an electron and is built quite differently. Yet their charges match in size to better than one part in a million million million. If they differed by even a tiny amount, atoms would carry a leftover charge and matter would not hold together as it does. Nobody knows why they match. In 1931 the physicist Paul Dirac showed that the steps would be explained if a magnet with only one pole exists somewhere. Nobody has found one. What would you test?",
+   "description": "We use the word charge for whatever makes things attract and repel in this way. We can count it and predict its effects to many decimal places. But some plain questions have no answer yet. Why two kinds, and not one or three? Why does charge come only in whole amounts? A proton is about 1,836 times as heavy as an electron and is built quite differently. Yet their charges match in size to better than one part in a million million million. If they differed by even a tiny amount, atoms would carry a leftover charge and matter would not hold together as it does. Nobody knows why they match. In 1931 the physicist Paul Dirac showed that the smallest amount would be explained if a magnet with only one pole exists somewhere. Nobody has found one. What would you test?",
    "examples": [
     "Experiments with large amounts of gas check that atoms are exactly neutral. No leftover charge has ever been found.",
     "A particle called the positron has the same mass as the electron and the opposite charge. Carl Anderson found the first one in 1932.",
@@ -373,7 +373,7 @@
    "perspectives": [
     {
      "who": "Paul Dirac, in 1931",
-     "explanation": "If even one single-pole magnet exists anywhere in the universe, the mathematics of quantum physics forces all charge to come in whole steps. So the steps hint at something still unfound."
+     "explanation": "If even one single-pole magnet exists anywhere in the universe, the mathematics of quantum physics forces all charge to come in whole amounts. So the whole amounts hint at something still unfound."
     },
     {
      "who": "Physicists who work on unified theories, such as Howard Georgi and Sheldon Glashow in 1974",
@@ -556,7 +556,7 @@
     "status": "settled"
    },
    {
-    "text": "Why charge comes in two kinds and in equal whole steps is not explained by any tested theory.",
+    "text": "Why charge comes in two kinds and in equal whole amounts is not explained by any tested theory.",
     "status": "open"
    }
   ],
@@ -583,7 +583,7 @@
    "why_open": "They are very different particles, and nothing in the tested laws of physics forces their charges to match. Theories that would explain the match predict that protons slowly decay, and no decay has been seen."
   },
   {
-   "q": "Why does charge come only in whole steps?",
+   "q": "Why does charge come only in whole amounts?",
    "why_open": "Dirac showed in 1931 that a single-pole magnet would explain it. Searches in rocks, in cosmic rays and at particle colliders have found none. No other accepted explanation exists."
   },
   {
@@ -892,7 +892,7 @@
   {
    "term": "Quark",
    "meaning": "A particle that is smaller than a proton. Protons are built from three quarks.",
-   "example": "Each quark carries a part of a step of charge, and the three in a proton add up to one whole step. Single quarks are never found alone.",
+   "example": "Each quark carries a part of the smallest amount of charge, and the three in a proton add up to one whole amount. Single quarks are never found alone.",
    "art": "A circle holding three small dots."
   },
   {
@@ -2303,13 +2303,13 @@
     },
     {
      "t": "fill",
-     "p": "Charge comes in whole steps. You can have 5 or 6 extra electrons, but never ____.",
+     "p": "Charge comes in whole amounts. You can have 5 or 6 extra electrons, but never ____.",
      "a": [
       "five and a half",
       "5.5",
       "5 and a half"
      ],
-     "why": "Charge goes up in steps of one electron's charge, so half a step is never found on a thing.",
+     "why": "Charge goes up in whole amounts of one electron's charge, so half of one is never found on a thing.",
      "outcome": 6
     },
     {
@@ -2598,11 +2598,11 @@
    "p": "Which question about charge has no agreed answer yet?",
    "opts": [
     "What happens when two like charges meet?",
-    "Does charge come in whole steps?",
+    "Does charge come in whole amounts?",
     "Why are the charges of a proton and an electron exactly equal in size?"
    ],
    "a": 2,
-   "why": "Science can say what charge does and measure it to many places. It cannot yet say why charge has two kinds, or why the steps match so exactly.",
+   "why": "Science can say what charge does and measure it to many places. It cannot yet say why charge has two kinds, or why the whole amounts match so exactly.",
    "outcome": 6
   }
  ],
@@ -2703,15 +2703,15 @@
    "explain": "0.00000001 is 10^-8. Then 6.24 × 10^18 × 10^-8 = 6.24 × 10^10, which is 62,400,000,000.",
    "math_unit": "math.number-sense.place-value.L5",
    "context": "This problem turns the size of a very small charge into a count of electrons.",
-   "why_maths": "Charge comes in whole steps of one electron, so a charge can always be turned into a count. Powers of ten make such huge counts easy to handle."
+   "why_maths": "Charge comes in whole amounts of one electron, so a charge can always be turned into a count. Powers of ten make such huge counts easy to handle."
   },
   {
-   "problem": "Suppose three oil drops have charges of 4.8, 8.0 and 11.2, all times 10^-19 coulomb. What is the biggest step that fits all three, and how many steps does each drop hold?",
-   "answer": "The step is 1.6 times 10^-19 coulomb. The drops hold 3, 5 and 7 steps.",
-   "explain": "4.8 ÷ 1.6 = 3, 8.0 ÷ 1.6 = 5 and 11.2 ÷ 1.6 = 7. No bigger step divides all three exactly: 1.6 is the biggest common step.",
+   "problem": "Suppose three oil drops have charges of 4.8, 8.0 and 11.2, all times 10^-19 coulomb. What is the biggest amount that fits all three, and how many of them does each drop hold?",
+   "answer": "The smallest amount is 1.6 times 10^-19 coulomb. The drops hold 3, 5 and 7 of them.",
+   "explain": "4.8 ÷ 1.6 = 3, 8.0 ÷ 1.6 = 5 and 11.2 ÷ 1.6 = 7. No bigger step divides all three exactly: 1.6 is the biggest common amount.",
    "math_unit": "math.number-sense.place-value.L5",
-   "context": "This problem works the way Robert Millikan and Harvey Fletcher found that charge comes in whole steps.",
-   "why_maths": "Finding the biggest number that divides every measurement exactly is how a hidden step shows itself in data."
+   "context": "This problem works the way Robert Millikan and Harvey Fletcher found that charge comes in whole amounts.",
+   "why_maths": "Finding the biggest number that divides every measurement exactly is how a hidden smallest amount shows itself in data."
   }
  ],
  "song": {
@@ -2915,7 +2915,7 @@
     "A claim needs a witness, notes from the time and a repeat, not just many tellings."
    ],
    [
-    "Charge comes in whole steps of one electron's charge.",
+    "Charge comes in whole amounts of one electron's charge.",
     true,
     "Nobody finds a thing with 5.5 extra electrons."
    ],

@@ -407,7 +407,7 @@
   {
    "claim": "A magnet with only one pole, a north with no south, exists somewhere in nature.",
    "who": "Paul Dirac, in 1931, and many physicists who work on theories that join the forces",
-   "for": "Dirac showed that if even one such single pole exists, it would explain why electric charge always comes in whole steps of the same size. Several theories of the early universe say single poles should have been made.",
+   "for": "Dirac showed that if even one such single pole exists, it would explain why electric charge always comes in whole amounts of the same size. Several theories of the early universe say single poles should have been made.",
    "against": "Every magnet ever cut in two gives two smaller magnets, each with both poles. Careful searches have found no single pole. One signal recorded by Blas Cabrera in 1982 was never repeated.",
    "status": "debated",
    "context": "A single magnetic pole would be to magnetism what a single charge is to electricity. Nobody has found one, and nobody has shown that they cannot exist."
@@ -580,7 +580,7 @@
  "open_questions": [
   {
    "q": "Do magnets with a single pole exist?",
-   "why_open": "Theory allows them and would even welcome them, because one such pole would explain why charge comes in whole steps. Every search so far has found none."
+   "why_open": "Theory allows them and would even welcome them, because one such pole would explain why charge comes in whole amounts. Every search so far has found none."
   },
   {
    "q": "What is a field made of, if anything?",

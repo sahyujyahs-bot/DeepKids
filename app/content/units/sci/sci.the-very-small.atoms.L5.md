@@ -3,30 +3,32 @@
 
 **Summary.** A hydrogen atom is about 100,000 times wider than its proton, yet that tiny centre holds almost all of the atom's weight. So what is in the rest, and why can nothing else squeeze in? In this lesson you count the three pieces that build every atom, from hydrogen to gold, and you measure the empty space with simple sums. You follow a neutron as it turns into a proton and meet the quarks inside both. You also see how starlight lets us read atoms that are billions of years away. Along the way you meet arguments that are still open, such as how long a neutron really lives.
 
-**Intro.** *Take a grain of rice, a drop of water and a speck of gold. They look nothing alike. Yet at the very bottom, each one is built from the same three kinds of piece. How can only three pieces make so many different things?* Every atom is built from protons, neutrons and electrons. Gold and air differ only in how many of each piece they hold, and how the pieces sit together. In this lesson you build atoms from beads, so the counting is in your own hands. You find that an atom is nearly all empty space, and that the empty space does real work. You also find that protons and neutrons are made of smaller pieces called quarks. You also meet questions that scientists have not yet answered.
+**Intro.** *Take a grain of rice, a drop of water and a speck of gold. They look nothing alike. Yet at the very bottom, each one is built from the same three kinds of piece. How can only three pieces make so many different things?* Every atom is built from protons, neutrons and electrons. Gold and air differ only in how many of each piece they hold, and how the pieces sit together. In this lesson you build atoms from beads, so the counting is in your own hands. You find that an atom is nearly all empty space, and that the empty space does real work. You learn what electric charge is, and why it comes in a smallest amount, so that counting charge is counting electrons. You also find that protons and neutrons are made of smaller pieces called quarks. You meet questions that scientists have not yet answered.
 
 ## Learning outcomes
 0. I can name the three pieces of an atom, and say the charge and the rough weight of each.
-1. I can read a count of protons, neutrons and electrons and say which atom, which ion or which isotope it is.
-2. I can use simple sums to show how much of an atom is empty space, and why the weight is in the centre.
-3. I can say what a quark is, and how a neutron can turn into a proton.
-4. I can explain how light from a star tells us which atoms are in it.
-5. I can name two things about atoms and particles that scientists still argue about.
+1. I can say what electric charge is, and that it comes in a smallest amount, so counting charge is counting electrons.
+2. I can read a count of protons, neutrons and electrons and say which atom, which ion or which isotope it is.
+3. I can use simple sums to show how much of an atom is empty space, and why the weight is in the centre.
+4. I can say what a quark is, and how a neutron can turn into a proton.
+5. I can explain how light from a star tells us which atoms are in it.
+6. I can name two things about atoms and particles that scientists still argue about.
 
 ## Terms
 - **Atom**: A tiny piece of matter made of protons, neutrons and electrons. Every kind of atom is counted by its pieces. *e.g.* A grain of rice, a drop of water and a speck of gold are each made of atoms of a few kinds.
-- **Proton**: A piece of an atom with one step of positive charge, found in the nucleus. *e.g.* Hydrogen has 1 proton and gold has 79.
+- **Proton**: A piece of an atom with one electron's worth of positive charge, found in the nucleus. *e.g.* Hydrogen has 1 proton and gold has 79.
 - **Neutron**: A piece of an atom with no charge, found in the nucleus beside the protons. *e.g.* A carbon atom has 6 protons and usually 6 neutrons.
-- **Electron**: A very light piece of an atom with one step of negative charge, found outside the nucleus. *e.g.* A neutral carbon atom has 6 electrons, the same as its number of protons.
+- **Electron**: A very light piece of an atom with one electron's worth of negative charge, found outside the nucleus. *e.g.* A neutral carbon atom has 6 electrons, the same as its number of protons.
 - **Nucleus**: The tiny centre of an atom, where the protons and neutrons are packed together. *e.g.* In an atom stretched across an 8 metre hall, the nucleus of hydrogen is as thin as one hair.
-- **Electric charge**: A property of some pieces of matter that makes them push or pull each other. It comes as positive or negative. *e.g.* A comb rubbed on dry hair picks up paper bits because it has gained electrons and so a charge.
-- **Ion**: An atom that has gained or lost electrons, so it carries a charge. *e.g.* A sodium atom that lets one electron go is a sodium ion with one step of positive charge.
+- **Electric charge**: Something some pieces of matter carry. It makes them push or pull without touching. It is positive or negative. *e.g.* A comb rubbed on dry hair picks up paper bits because it has gained electrons and so a charge.
+- **Smallest amount of charge**: The charge of one electron. Any charge is a whole number of these, never a part of one. *e.g.* A drop with 5 extra electrons carries 5 smallest amounts of negative charge.
+- **Ion**: An atom that has gained or lost electrons, so it carries a charge. *e.g.* A sodium atom that lets one electron go is a sodium ion with one electron's worth of positive charge.
 - **Element**: A kind of atom, picked out by its number of protons. *e.g.* Every atom with 8 protons is oxygen, whatever its number of neutrons.
 - **Isotope**: One of the atoms of an element that has a different number of neutrons. *e.g.* Carbon-12 and carbon-14 are both carbon, with 6 and 8 neutrons.
 - **Deuterium**: A kind of hydrogen whose nucleus holds one neutron as well as one proton. *e.g.* Water made with deuterium is called heavy water.
 - **Quark**: A particle that is a part of a proton or a neutron. Nobody has ever found one alone. *e.g.* A proton is two up quarks and one down quark.
-- **Up quark**: A quark that carries two-thirds of a step of positive charge. *e.g.* Two up quarks and one down quark add up to the one step of charge of a proton.
-- **Down quark**: A quark that carries one-third of a step of negative charge. *e.g.* A neutron holds one up quark and two down quarks.
+- **Up quark**: A quark that carries two-thirds of one electron's worth of positive charge. *e.g.* Two up quarks and one down quark add up to the one electron's worth of positive charge of a proton.
+- **Down quark**: A quark that carries one-third of one electron's worth of negative charge. *e.g.* A neutron holds one up quark and two down quarks.
 - **Antiquark**: The partner of a quark with the opposite charge. Quark and antiquark can bind in pairs. *e.g.* A pion is made of a quark and an antiquark.
 - **Pion**: A particle made of one quark and one antiquark, found in showers when cosmic rays hit the air. *e.g.* Pions carry the pull between protons and neutrons in a nucleus.
 - **Pentaquark**: A particle that seems to be made of five quarks. Scientists argue about how the five are held. *e.g.* Detectors at CERN saw signs of pentaquarks in 2015.
@@ -64,30 +66,36 @@
 
 ## Explanations
 ### Every atom is built from the same three pieces, and atoms differ only in how many of each they hold · *defined*
-**Definition:** An atom is made of protons, neutrons and electrons. A proton carries one step of positive charge, an electron carries one step of negative charge, and a neutron carries none.
+**Definition:** An atom is made of protons, neutrons and electrons. The protons and neutrons sit in a tiny centre called the nucleus. The electrons move around it.
 
 Protons and neutrons huddle in a tiny centre called the nucleus. The electrons move around it in a cloud. Count the pieces, and you know the atom. Hydrogen has 1 proton, no neutrons and 1 electron. Carbon has 6 protons, 6 neutrons and 6 electrons. Gold has 79 protons, 118 neutrons and 79 electrons. A proton in gold is exactly like a proton in hydrogen. Nothing is added to make an atom 'gold' except more of the same pieces. The Class 4 lesson 'Inside the atom' tells how these pieces were found. Here we keep the count, because the count explains a great deal.
 - e.g. The first ten atoms, as protons, neutrons and electrons, for the commonest kind of each: hydrogen 1, 0, 1. Helium 2, 2, 2. Lithium 3, 4, 3. Beryllium 4, 5, 4. Boron 5, 6, 5. Carbon 6, 6, 6. Nitrogen 7, 7, 7. Oxygen 8, 8, 8. Fluorine 9, 10, 9. Neon 10, 10, 10.
 - e.g. A zari border of silver and gold on a Kanchipuram sari is made of the same three pieces. So are the oxygen in your breath and the iron in a nail.
 - e.g. A bowl of red beads for protons, white for neutrons and black for electrons is enough to model any atom. You only need enough beads.
-- **The Vaisheshika school of India, whose first text is credited to Kanada and dated anywhere from about the 6th to the 2nd century BCE:** Matter is made of paramanu, eternal pieces too small to see. In the school's later writings there are different kinds of paramanu, for earth, water, fire and air, each with its own qualities. So the old teaching counted kinds of atom, and did not look for pieces inside the atom.
-- **Jain thinkers, in the Tattvartha Sutra, chapter 5, written by Umaswati about the 2nd to the 5th century CE:** All matter is made of paramanu that have touch, taste, smell and colour. Paramanu join into larger lumps through being 'smooth' or 'rough'. Different things come from different groupings of the same kind of paramanu. This is closer to the modern count than the idea of four kinds.
+- **The Vaisheshika school of India, whose first text is credited to Kanada and dated anywhere from about the 6th to the 2nd century BCE:** Thinkers of the Vaisheshika school said that everything is made of paramanu, eternal pieces too small to see. Their first text is credited to Kanada, and scholars date it anywhere from about the 6th to the 2nd century BCE. They taught that there are four kinds of paramanu: of earth, of water, of fire and of air. Each kind has its own qualities. So they counted kinds of atom, and did not look for pieces inside an atom.
+- **Jain thinkers, in the Tattvartha Sutra, chapter 5, written by Umaswati about the 2nd to the 5th century CE:** Jain thinkers, in the Tattvartha Sutra, said that all paramanu are of one kind. They have touch, taste, smell and colour, and join into larger lumps by being 'smooth' or 'rough'. Different things come from different ways of joining. Modern science also finds that a few kinds of building pieces make everything.
 - **Democritus of Abdera in Greece, about 400 BCE, as Aristotle reported him:** Atoms differ in shape, order and position, and everything else is empty space between them. He guessed that differences in how atoms sit could make different materials, which is partly right.
 - **Physicists since about 1932:** The only differences between atoms are the counts of three kinds of piece, and how they sit. The pieces are identical wherever they are found.
-### Electric charge comes in whole steps, so counting charge is counting electrons · *defined*
-**Definition:** Electric charge comes in one smallest step. Every electron carries one step of negative charge and every proton one step of positive charge. No free particle has ever been found carrying part of a step.
+### Electric charge makes things push or pull without touching, and protons and electrons carry it · *defined*
+**Definition:** Electric charge is something some pieces of matter carry. It makes them push or pull on each other without touching. There are two kinds, called positive and negative.
 
-In 1909 Robert Millikan and his student Harvey Fletcher, at the University of Chicago, floated tiny oil drops in an electric field. The charge on each drop was always 1, 2, 3 or more times one smallest step, and never anything between. That step is the charge of one electron. So an electric current is a count of pieces on the move. A small torch bulb on two cells passes about 1.5 billion billion electrons every second. A phone charger giving one ampere passes about 6 billion billion each second. Quarks, which you meet later, carry thirds of a step, but they are always found in groups whose charges add up to whole steps.
-- e.g. Millikan's drops carried 1 step, or 2 steps, or 7 steps of charge, and never 2 and a half.
-- e.g. A drop with 5 steps of extra negative charge holds exactly 5 extra electrons.
+Rub a plastic pen on dry hair, and it picks up small bits of paper. Slide down a plastic slide and touch a metal rail, and you may feel a tiny shock. Both come from electric charge. Charge makes things push or pull without touching. There are two kinds. People chose the names positive and negative. Two things with the same kind push apart. Two things with different kinds pull together. Science does not fully know why charge exists. It knows very well how charge behaves. In an atom, a proton carries positive charge and an electron carries negative charge. A neutron carries none. When the protons and electrons match in number, their pushes and pulls cancel. We call that atom neutral.
+- e.g. A steel comb or a plastic pen rubbed on dry hair lifts tiny bits of paper. The bits jump up to the pen without any touch.
+- e.g. Pull a woollen sweater over your head in dry weather. You may hear small crackles. That is charge moving.
+- e.g. A hydrogen atom has 1 proton and 1 electron. Their charges cancel, so the atom is neutral.
+### Electric charge comes in a smallest amount, so counting charge is counting electrons · *defined*
+**Definition:** There is a smallest amount of electric charge. An electron carries one smallest amount of negative charge. A proton carries one smallest amount of positive charge. No particle found alone has ever had a part of it.
+
+You can have 1, 2, 3 or more of the smallest amount of charge, but never half of one. So counting charge is counting electrons. In 1909 Robert Millikan and Harvey Fletcher measured the charge on tiny oil drops. They always found whole amounts. Scientists argued about it. Felix Ehrenhaft reported drops with smaller charges, but later tests found only whole amounts. Charge on the move is an electric current. A phone charger giving one ampere moves about 6 billion billion electrons every second.
+- e.g. Millikan's drops carried 1, or 2, or 7 times the smallest amount of charge, and never 2 and a half.
+- e.g. A drop with 5 extra electrons carries 5 smallest amounts of negative charge.
 - e.g. A phone charger that gives one ampere moves about 6 billion billion electrons each second through its wire.
-- **Robert Millikan, Chicago, from 1909:** Charge comes only in whole steps, and the step is the same for every drop. This was measured many times over several years.
-- **Felix Ehrenhaft of Vienna, from about 1910:** He reported drops with much smaller charges, which he called 'sub-electrons'. The two men argued for years. Later experiments with free particles found only whole steps, and Ehrenhaft's results are now put down to errors in his drops.
-- **Historians of science such as Gerald Holton and Allan Franklin:** Millikan's notebooks show that he left out some drops he thought unreliable. Holton wrote about this in 1978. Franklin and others later showed that putting those drops back changes the answer only a little.
+- **Robert Millikan, Chicago, from 1909:** Charge comes only in whole amounts, and the smallest amount is the same for every drop. This was measured many times.
+- **Felix Ehrenhaft of Vienna, from about 1910:** He reported drops with much smaller charges. The two men argued for years. Later tests with particles found alone gave only whole amounts.
 ### A whole atom has no charge because its counts match, and an atom with an electron added or removed is an ion · *defined*
 **Definition:** An atom is neutral when it holds as many electrons as protons. An atom that has gained or lost electrons carries a charge and is called an ion.
 
-Sodium has 11 protons and 11 electrons, so its charges cancel. Let one electron go, and the atom is left with 11 protons and 10 electrons. It now carries one step of positive charge. That is a sodium ion, written Na+. Chlorine has 17 protons. If it gains one electron, it has 17 protons and 18 electrons, and one step of negative charge. That is a chloride ion, written Cl−. Table salt is a crowd of these two kinds of ion, each held by the others. Only electrons come and go in this. The count of protons never changes.
+Sodium has 11 protons and 11 electrons, so its charges cancel. Let one electron go, and the atom is left with 11 protons and 10 electrons. It now carries one electron's worth of positive charge. That is a sodium ion, written Na+. Chlorine has 17 protons. If it gains one electron, it has 17 protons and 18 electrons, and one electron's worth of negative charge. That is a chloride ion, written Cl−. Table salt is a crowd of these two kinds of ion, each held by the others. Only electrons come and go in this. The count of protons never changes.
 - e.g. When a nerve in your finger signals, sodium and potassium ions flow in and out through tiny gates in the nerve cell's skin.
 - e.g. A phone battery works by moving lithium ions. Each is a lithium atom with one electron removed. They move from one side of the battery to the other as the phone charges and runs.
 - e.g. Tender coconut water holds a lot of potassium ions, and sea water holds sodium ions in enormous numbers.
@@ -149,7 +157,7 @@ Helium has 2 protons, 2 neutrons and 2 electrons. In atomic mass units, where ca
 - **Albert Einstein, 1905:** In a short paper he asked whether the inertia of a body depends on how much energy it holds, and answered yes. A body that gives off energy gets lighter. He suggested that radium might be used to test this.
 - **Lise Meitner and her nephew Otto Frisch, in December 1938 and January 1939:** They used this same bookkeeping to explain how uranium splits. The pieces weigh less than the uranium nucleus, and the missing mass matched the huge energy that was measured. Otto Hahn alone received the Nobel Prize for the discovery in 1944, and Meitner was left out.
 ### A neutron alone falls apart in about 15 minutes, though in many nuclei it lasts for ever · *defined*
-**Definition:** A free neutron, with no nucleus around it, turns into a proton, an electron and a neutrino. It does this after about 15 minutes on average. Inside most nuclei, the same neutron does not change.
+**Definition:** A free neutron, with no nucleus around it, turns into a proton, an electron and a neutrino, a very light particle with no charge. It does this after about 15 minutes on average. Inside most nuclei, the same neutron does not change.
 
 In 1920 Ernest Rutherford wondered whether a neutral particle might be a proton and an electron tucked tightly together. We now know there is no electron inside a neutron. The electron is made at the moment of the change. In January 1932 Irène Joliot-Curie and Frédéric Joliot in Paris saw an odd radiation knock protons out of paraffin wax. They took it for light of a very short wavelength. In February 1932 James Chadwick, in Cambridge, showed it was made of neutral particles about as heavy as protons. A free neutron lives about 880 seconds on average, which is about 15 minutes. In a stable nucleus, a neutron lasts as long as the nucleus does. Turning into a proton would cost the nucleus more energy than it gives back.
 - e.g. After about 10 minutes, half of a big crowd of free neutrons is gone. After an hour, only about 2 in 100 remain.
@@ -158,13 +166,13 @@ In 1920 Ernest Rutherford wondered whether a neutral particle might be a proton 
 - **Ernest Rutherford, 1920:** A neutron might be a proton and an electron joined so closely that they act as one neutral particle. This idea was set aside once the neutron's mass and the way it decays were understood.
 - **Irène Joliot-Curie, Frédéric Joliot and James Chadwick, 1932:** The Joliot-Curies found the strange radiation and measured how it knocked protons out of wax, but they read it as light. Chadwick saw that only neutral particles of nearly the mass of a proton fit the numbers. He received the 1935 Nobel Prize in Physics. The couple received the Chemistry prize that year for another discovery.
 ### Protons and neutrons are made of quarks, and a neutron becomes a proton when one down quark turns into an up quark · *defined*
-**Definition:** A proton is two up quarks and one down quark. A neutron is one up quark and two down quarks. An up quark carries two-thirds of a step of positive charge. A down quark carries one-third of a step of negative charge.
+**Definition:** A proton is two up quarks and one down quark. A neutron is one up quark and two down quarks. An up quark carries two-thirds of one electron's worth of positive charge. A down quark carries one-third of one electron's worth of negative charge.
 
-Add the charges. A proton, up, up, down, is two-thirds plus two-thirds minus one-third. That is three-thirds, which is one whole step. A neutron, up, down, down, is two-thirds minus one-third minus one-third. That is nothing. So the fall of a neutron into a proton is one of its two down quarks changing into an up quark. The extra charge leaves as an electron, with a neutrino. The force that does this is the weak force, the same one that lets the Sun turn hydrogen into helium. The count of protons has gone up by one, so the element changes. The lesson on the particle zoo says more about quarks and why they are never found alone.
+Add the charges. A proton, up, up, down, is two-thirds plus two-thirds minus one-third. That is three-thirds, which is one whole amount. A neutron, up, down, down, is two-thirds minus one-third minus one-third. That is nothing. So the fall of a neutron into a proton is one of its two down quarks changing into an up quark. The extra charge leaves as an electron, with a neutrino. The force that does this is the weak force, the same one that lets the Sun turn hydrogen into helium. The count of protons has gone up by one, so the element changes. The lesson on the particle zoo says more about quarks and why they are never found alone.
 - e.g. A helium nucleus holds 6 up quarks and 6 down quarks. Each of its two protons has 2 ups and 1 down. Each of its two neutrons has 1 up and 2 downs.
 - e.g. A carbon-12 nucleus holds 18 up quarks and 18 down quarks.
 - e.g. In a bead model, a proton is a red bead strung from two small ups and one small down. A neutron is a white bead strung from one up and two downs.
-- **Murray Gell-Mann, who named quarks in 1964:** At first he spoke of quarks as possibly only a way of keeping count. Nobody had seen one with a third of a step of charge. Later experiments showed that they are real pieces.
+- **Murray Gell-Mann, who named quarks in 1964:** At first he spoke of quarks as possibly only a way of keeping count. Nobody had seen one with a third of one electron's worth of charge. Later experiments showed that they are real pieces.
 - **George Zweig, then a young researcher at CERN, 1964:** He proposed the same idea at the same time, and called the pieces 'aces'. His paper was circulated as a report and met with doubt. Today the idea is credited to both men.
 ### Quarks group in other ways too: pairs, and in 2015 perhaps fives · *debated*
 **Definition:** Quarks bind into particles in several patterns. Three quarks make a proton or a neutron. A quark with an antiquark makes a particle called a pion. Whether five quarks can bind into one particle is still debated in detail.
@@ -178,7 +186,7 @@ In 1935 Hideki Yukawa in Japan predicted a particle that carries the force betwe
 ### A proton has no sharp edge, so its size is the number you get from a bounce test · *defined*
 **Definition:** The proton's radius is about 0.84 femtometres. A femtometre is one millionth of a billionth of a metre.
 
-A proton is not a hard ball. It is a ball of charge that is thick in the middle and thins out towards the edge, like a puff of smoke. To say how big it is, physicists fire electrons at it and count how many bounce off at each angle. That gives a charge radius of about 0.84 femtometres, or 0.00000000000000084 metres. Even this number needed a long argument, which you read in the section on how we found out. The electron is different. Tests find no size at all. If it has one, it is smaller than a thousandth of a proton's width, so we call it a point. Is that a fact about the electron, or only the limit of our tests? Nobody can say.
+A proton is not a hard ball. It is a ball of charge that is thick in the middle and thins out towards the edge, like a puff of smoke. To say how big it is, physicists fire electrons at it and count how many bounce off at each angle. That gives a charge radius of about 0.84 femtometres, or 0.00000000000000084 metres. Even this number needed a long argument among scientists. The electron is different. Tests find no size at all. If it has one, it is smaller than a thousandth of a proton's width, so we call it a point. Is that a fact about the electron, or only the limit of our tests? Nobody can say.
 - e.g. A femtometre is to a metre as a millimetre is to a distance of a billion kilometres, about as far as Saturn from the Sun.
 - e.g. Think of a puff of smoke from an incense stick. It has a thick middle and no edge, and 'how wide' depends on how thin you let the smoke get.
 - e.g. The same bounce test, used on gold foil, gave Rutherford the size of the nucleus.
@@ -215,7 +223,7 @@ Heat hydrogen, and its electron jumps between levels. Each jump gives out one pa
   For: Bottle experiments trap very slow neutrons in a container, wait, and count the survivors. They get about 878 seconds. Beam experiments count the protons made when a beam of neutrons flies down a tube. They get about 888 seconds.  
   Against: The two numbers differ by about 10 seconds, far more than the stated errors. Either a hidden mistake lurks in one method, or something new is going on. A few physicists have suggested that neutrons sometimes turn into something unseen, but tests have not found it.
 - **Quarks are only a way of keeping count and are not real pieces.** (Murray Gell-Mann at first in 1964, and Geoffrey Chew and others who held the view called nuclear democracy; *rejected*)  
-  For: Nobody had ever seen a quark alone, or a piece with a third of a step of charge. Chew argued that no particle is more basic than any other, and that all are made of one another.  
+  For: Nobody had ever seen a quark alone, or a piece with a third of one electron's worth of charge. Chew argued that no particle is more basic than any other, and that all are made of one another.  
   Against: In 1968 and 1969 bounce tests at Stanford found hard points inside protons. Later, patterns in many families of particles fitted the quark picture exactly.
 - **The strength of the electric force has changed a little over billions of years.** (John Webb and colleagues, who studied light from distant quasars from 1999; *minority*)  
   For: Their measurements of atomic lines in quasar light suggested a change of about six parts in a million over about ten billion years.  
@@ -330,7 +338,7 @@ Nobody answered. Rukmini poured the beads back into their bowls and began counti
   *Parent does:* On your turn, take the top card of the draw pile or the top card of the discard pile. If you now hold 3 cards with the same red count, you may lay them down. Name each one: neutral atom, positive ion or negative ion, and its mass number, which is red plus white. If you hold more than 5 cards, discard one face up.  
   *Parent says:* Take a card. Do you have three of one element? Lay them down and name each one. A neutral atom has as many black beads as red. More black means a negative ion. Fewer black means a positive ion.  
   *Child mode:* Take a card. Hold three with one red count? Lay them down and name each.
-  - Ask: A card shows 17 red, 18 white and 18 black. What is it? (good: A chloride ion with one step of negative charge, mass number 35.)
+  - Ask: A card shows 17 red, 18 white and 18 black. What is it? (good: A chloride ion with one electron's worth of negative charge, mass number 35.)
   - Note: The game ends when the draw pile is empty or when each player has had 6 turns, whichever comes first. Do not reshuffle the discard pile. Score 1 point for each card named correctly. Add 1 bonus point for any set that holds an ion. If a name is wrong, the other players say the right one, and the card stays in the set with no point.
 - **g1s4 (3 min)**  
   *Parent does:* Add up the points. The player with the most points wins. If nobody laid down a set, the player with the most cards of one element wins. Ties are shared.  
@@ -374,7 +382,7 @@ Nobody answered. Rukmini poured the beads back into their bowls and began counti
   *Parent does:* Build sodium with 11 red, 12 white and 11 black. Take one black bead away and set it beside the sheet. Write the new count and work out the charge as red minus black.  
   *Parent says:* Sodium lets one electron go. Count the red and the black beads again. What is the charge now?  
   *Child mode:* Take one black bead from sodium. Count again. What is the charge?
-  - Ask: What changed and what stayed the same? (good: One electron left. The protons stayed at 11, so it is still sodium, now with one step of positive charge.)
+  - Ask: What changed and what stayed the same? (good: One electron left. The protons stayed at 11, so it is still sodium, now with one electron's worth of positive charge.)
   - Note: The sodium atom is now a sodium ion, Na+. The number of protons stayed 11, so it is still sodium.
 - **s6 (3 min)**  
   *Parent does:* Measure the length of your longest room or a corridor with a tape. Aim for about 8 metres, or use what you have. Write the length in millimetres. Divide it by 100,000 on a calculator. This is the width of a proton if the whole hydrogen atom is stretched across that length.  
@@ -400,25 +408,25 @@ Nobody answered. Rukmini poured the beads back into their bowls and began counti
 - **record:** Draw your three necklaces with the total charge under each, and write one sentence about where the charge went.
 - **a1s1 (5 min)**  
   *Parent does:* Take 4 small beads of one colour for up quarks and 3 of another for down quarks. Write on a paper strip: up is +2 thirds, down is −1 third. Thread two up beads and one down bead on a string. Add the thirds.  
-  *Parent says:* An up quark carries plus 2 thirds of a step. A down quark carries minus 1 third. Add them for two ups and a down.  
+  *Parent says:* An up quark carries plus 2 thirds of one electron's worth of charge. A down quark carries minus 1 third. Add them for two ups and a down.  
   *Child mode:* Thread up, up, down. Add the charges in thirds. What do you get?
-  - Ask: What is the total charge of up, up, down? (good: Plus 2 and plus 2 and minus 1 make plus 3 thirds, which is one whole step. This is a proton.)
+  - Ask: What is the total charge of up, up, down? (good: Plus 2 and plus 2 and minus 1 make plus 3 thirds, which is one whole amount. This is a proton.)
 - **a1s2 (5 min)**  
   *Parent does:* Thread a second string with one up bead and two down beads. Add the thirds. Write the answer next to the string and label it.  
   *Parent says:* Now thread one up and two downs. Add the thirds again. Which particle has no charge at all?  
   *Child mode:* Thread up, down, down. Add the thirds. Is the charge zero?
   - Ask: Which string is the proton and which is the neutron? (good: Up, up, down is the proton. Up, down, down is the neutron.)
 - **a1s3 (6 min)**  
-  *Parent does:* Take the neutron string. Slide off one down bead and put your spare up bead in its place. Add the thirds. Add a black bead for the electron that leaves. Its charge is minus 1 step, which is minus 3 thirds. Add all the charges again.  
+  *Parent does:* Take the neutron string. Slide off one down bead and put your spare up bead in its place. Add the thirds. Add a black bead for the electron that leaves. Its charge is minus 1 (one electron's worth), which is minus 3 thirds. Add all the charges again.  
   *Parent says:* A neutron falls into a proton when one down quark turns into an up quark. The extra charge leaves as an electron and a neutrino. Check that the total stays zero.  
   *Child mode:* Swap one down bead for an up bead. Add a black bead for the electron. Is the total still zero?
   - Ask: Was there an electron inside the neutron before the change? (good: No. The electron is made at the moment of the change.)
   - Note: The neutrino has no charge, so a grey bead would add nothing. The weak force does this change. There was no electron inside the neutron before, the electron is made as the change happens.
 - **a1s4 (4 min)**  
-  *Parent does:* Draw the three strings as three necklaces and write the total charge under each. Write one sentence that says why the quarks inside a proton must add up to a whole step.  
-  *Parent says:* Draw all three necklaces, with the charges. Why do the charges of three quarks add up to whole steps, though each quark has a part of a step?  
+  *Parent does:* Draw the three strings as three necklaces and write the total charge under each. Write one sentence that says why the quarks inside a proton must add up to a whole amount.  
+  *Parent says:* Draw all three necklaces, with the charges. Why do the charges of three quarks add up to whole amounts, though each quark has a part of one electron's worth of charge?  
   *Child mode:* Draw your three necklaces. Write the total charge under each.
-  - Think: Quarks have parts of a step of charge, yet nobody has found one alone. What does that tell you?
+  - Think: Quarks have parts of one electron's worth of charge, yet nobody has found one alone. What does that tell you?
 ### a2 · Read the starlight: which atoms are in the mystery star? (22 min)
 - **record:** Draw the mystery strip and write the names of the atoms you found, with the lines that matched.
 - **a2s1 (5 min)**  
@@ -442,8 +450,8 @@ Nobody answered. Rukmini poured the beads back into their bowls and began counti
   *Parent says:* Say which atoms the star holds and how you know. What else would you need to know about a star?  
   *Child mode:* Write which atoms are in the star. Say how you know.
   - Think: Heat also changes which lines a star shows. How could that make a star look as if it lacks an atom?
-### a3 · Find the smallest step of charge from oil drops (15 min)
-- **record:** Write your column of gaps, the smallest gap, and the whole-number steps for each drop.
+### a3 · Find the smallest amount of charge from oil drops (15 min)
+- **record:** Write your column of gaps, the smallest gap, and the whole-number amounts for each drop.
 - **a3s1 (5 min)**  
   *Parent does:* Write the charges of seven drops in a column, in small units. The charges are 4.8, 11.2, 3.2, 8.0, 12.8, 6.4 and 9.6. Sort them from the smallest to the largest.  
   *Parent says:* Tiny oil drops can carry charge. These seven drops had these charges. Put them in order, smallest first.  
@@ -453,12 +461,12 @@ Nobody answered. Rukmini poured the beads back into their bowls and began counti
   *Parent does:* Subtract each charge from the next one. Write the gaps in a second column. Look for the smallest gap. Then divide each charge by that gap and write the answer.  
   *Parent says:* Find the gaps between neighbours. Every gap should be the same size or a multiple of one size. Divide each charge by the smallest gap.  
   *Child mode:* Subtract each charge from the next. What is the smallest gap? Divide each charge by it.
-  - Ask: What do you notice about the answers after dividing? (good: They are whole numbers 2, 3, 4, 5, 6, 7 and 8. Charge comes in whole steps.)
+  - Ask: What do you notice about the answers after dividing? (good: They are whole numbers 2, 3, 4, 5, 6, 7 and 8. Charge comes in whole amounts.)
 - **a3s3 (4 min)**  
-  *Parent does:* A new drop has a charge of 2.4. Divide it by the step. What do you get? What would that mean for the rule that charge comes in whole steps?  
-  *Parent says:* Now test a new drop of 2.4. Is that a whole number of steps?  
-  *Child mode:* Divide 2.4 by the step. Is it a whole number?
-  - Ask: What would a drop of 2.4 mean? (good: It is 1.5 steps. It would break the rule, so you would check the drop for a fault, or look for something new.)
+  *Parent does:* A new drop has a charge of 2.4. Divide it by the smallest amount. What do you get? What would that mean for the rule that charge comes in whole amounts?  
+  *Parent says:* Now test a new drop of 2.4. Is that a whole number of smallest amounts?  
+  *Child mode:* Divide 2.4 by the smallest amount. Is it a whole number?
+  - Ask: What would a drop of 2.4 mean? (good: It is 1.5 smallest amounts. It would break the rule, so you would check the drop for a fault, or look for something new.)
   - Think: How many times would you need to see 2.4 before you believed the rule was wrong?
 
 ## Projects
@@ -530,7 +538,7 @@ Nobody answered. Rukmini poured the beads back into their bowls and began counti
 1. (mcq) Neon has 10 protons. A neutral neon atom with 12 neutrons has how many electrons?  
    Options: 12 / 10 / 22 / 2  
    **Answer:** 10. *Why:* A neutral atom has as many electrons as protons, so 10. The neutrons are in the nucleus and do not change the charge.
-2. (fill) An atom with 8 protons and 8 electrons has a charge of ____ steps.  
+2. (fill) An atom with 8 protons and 8 electrons has a charge of ____, counting one electron's worth as 1.  
    **Answer:** ['0']. *Why:* Each proton is +1 and each electron is −1. 8 − 8 = 0, so the atom is neutral.
 3. (truefalse) A chlorine atom that gains an electron also gains a proton.  
    **Answer:** False. *Why:* False. An ion forms when electrons come or go. The number of protons never changes in this, so the atom stays chlorine.
@@ -552,7 +560,7 @@ Nobody answered. Rukmini poured the beads back into their bowls and began counti
    Options: The neutron holds an electron / The proton holds no quarks / The neutron holds one more proton / One quark is up in one and down in the other  
    **Answer:** One quark is up in one and down in the other. *Why:* A proton is up, up, down and a neutron is up, down, down. They differ in one quark. There is no electron or extra proton inside.
 12. (fill) A proton is up, up, down. The charge in thirds is +2 +2 −1 = ____.  
-   **Answer:** ['3']. *Why:* +2 + 2 − 1 = 3 thirds, which is one whole step.
+   **Answer:** ['3']. *Why:* +2 + 2 − 1 = 3 thirds, which is one whole amount.
 13. (mcq) A flame turns yellow when common salt is put in it. What does the yellow light tell us?  
    Options: Sodium atoms are present / The flame is cold / Salt is made of hydrogen / The light came from a star  
    **Answer:** Sodium atoms are present. *Why:* Sodium atoms give out light at a yellow colour of their own. The colour is a fingerprint of the atom.
@@ -571,7 +579,7 @@ Nobody answered. Rukmini poured the beads back into their bowls and began counti
 4. (order) Put these in order of width, from the narrowest to the widest.  
    **Answer:** ['A proton', 'A hydrogen atom', 'A red blood cell', 'A human hair']. *Why:* A proton is about a femtometre across and an atom about a tenth of a nanometre. A red blood cell is a few thousandths of a millimetre, and a hair about 0.08 millimetre.
 5. (match) Match each group of quarks with its total charge.  
-   **Answer:** up, up, down → +1 step; up, down, down → 0; down, down, down → −1 step; up, up, up → +2 steps. *Why:* Add thirds: up is +2 and down is −1. So uud is +3 thirds, udd is 0, ddd is −3 thirds and uuu is +6 thirds.
+   **Answer:** up, up, down → +1; up, down, down → 0; down, down, down → −1; up, up, up → +2. *Why:* Add thirds: up is +2 and down is −1. So uud is +3 thirds, udd is 0, ddd is −3 thirds and uuu is +6 thirds.
 6. (sort) Sort each pair of atoms: same element or different elements?  
    **Answer:** 6 protons and 6 neutrons, and 6 protons and 7 neutrons → Same element; 8 protons and 8 neutrons, and 9 protons and 8 neutrons → Different elements; 1 proton and 0 neutrons, and 1 proton and 1 neutron → Same element; 11 protons and 12 neutrons, and 12 protons and 12 neutrons → Different elements. *Why:* Only the number of protons names an element. Neutron numbers can differ in the same element.
 7. (write) Gold's nucleus is 20,000 times narrower than its atom, hydrogen's 100,000. In one 8 metre hall, how many times wider is gold's?  
@@ -583,8 +591,8 @@ Nobody answered. Rukmini poured the beads back into their bowls and began counti
    **Answer:** Before: up, down, down, with +2, −1, −1 thirds, total 0. After: up, up, down, with total +1. An electron and a neutrino leave, and the electron carries −1.. *Why:* Charge stays balanced: +1 in the proton and −1 in the electron make 0, the neutron's charge.
 10. (perspective) Two teams time a free neutron and get answers about 10 seconds apart.  
    **Answer:** Answers vary. A good answer picks a test that could show a hidden fault in one method. Examples are a trap with different walls or a beam with a different counter.. *Why:* Neither team is known to be wrong. A sensible plan tests the weakest step in each method.
-11. (count) A magnesium ion has 12 protons and 10 electrons. What is its charge in steps? Write +2 as 2.  
-   **Answer:** 2. *Why:* 12 − 10 = 2, so the ion carries two steps of positive charge.
+11. (count) A magnesium ion has 12 protons and 10 electrons. Count one electron's worth of charge as 1. What is its charge? Write +2 as 2.  
+   **Answer:** 2. *Why:* 12 − 10 = 2, so the ion carries two electrons' worth of positive charge.
 12. (truefalse) A star's colour lines depend only on which atoms it holds, and not on how hot it is.  
    **Answer:** False. *Why:* False. Heat strips electrons off atoms and changes which lines show. So the lines tell both the atoms and the heat.
 13. (mcq) Hydrogen's red line is seen at a longer wavelength in a distant galaxy. What is the best reading?  
@@ -600,9 +608,9 @@ Nobody answered. Rukmini poured the beads back into their bowls and began counti
    **Answer:** 1.5 millimetres, about a pin's head. *Why:* 150 m is 150,000 mm. 150,000 ÷ 100,000 = 1.5 mm. The other answers divide by the wrong power of ten.
 2. (fill) A nucleus fills one part in 100,000 × 100,000 × 100,000 of its atom. That number has ____ zeros.  
    **Answer:** ['15']. *Why:* 100,000 has 5 zeros. Multiplying three of them gives 5 + 5 + 5 = 15 zeros.
-3. (mcq) Which charge could a particle found alone have, in whole steps of electron charge?  
+3. (mcq) Which charge could a particle found alone have, in whole amounts of electron charge?  
    Options: one third / two thirds / one half / 1  
-   **Answer:** 1. *Why:* Free particles are found only with whole steps. Quarks carry thirds, but only inside groups that add up to whole steps.
+   **Answer:** 1. *Why:* Free particles are found only with whole amounts. Quarks carry thirds, but only inside groups that add up to whole amounts.
 4. (write) Isotopes of one element have the same chemistry. Use electrons to explain why.  
    **Answer:** They have the same number of protons, so they have the same number of electrons when neutral. The electrons decide how an atom joins with others, so the chemistry is the same.. *Why:* A strong answer says that chemistry depends on electrons, which depend on protons, and not on neutrons.
 5. (order) Put these steps in order for finding which atoms are in a star.  
@@ -644,7 +652,7 @@ Nobody answered. Rukmini poured the beads back into their bowls and began counti
    **Answer:** Protons and neutrons are far heavier than electrons. *Why:* The heavy pieces, the protons and neutrons, are in the nucleus. An electron is far lighter. The cloud sets the width, and the nucleus sets the weight.
 3. (mcq) An atom has 9 protons, 10 neutrons and 10 electrons. What is it?  
    Options: A neutral fluorine atom / A neon atom / A positive ion of fluorine / A fluorine atom with one extra electron, so a negative ion  
-   **Answer:** A fluorine atom with one extra electron, so a negative ion. *Why:* Nine protons make it fluorine. Ten electrons is one more than the protons, so it carries one step of negative charge. The neutrons do not change the charge.
+   **Answer:** A fluorine atom with one extra electron, so a negative ion. *Why:* Nine protons make it fluorine. Ten electrons is one more than the protons, so it carries one electron's worth of negative charge. The neutrons do not change the charge.
 4. (mcq) Two atoms both have 6 protons. One has 6 neutrons and one has 8. Which is true?  
    Options: They are two different elements / Only the one with 6 neutrons is carbon / Both are carbon and they are isotopes of each other / They are ions of each other  
    **Answer:** Both are carbon and they are isotopes of each other. *Why:* The number of protons names the element. A different number of neutrons gives an isotope of the same element. An ion would need a different number of electrons.
@@ -659,7 +667,7 @@ Nobody answered. Rukmini poured the beads back into their bowls and began counti
    **Answer:** The electron clouds of hand and wall push apart. *Why:* Your hand never touches the wall. The electrons of each push on the electrons of the other. Nuclei are far too small and far away to be touched.
 8. (mcq) Up quarks carry +2 thirds and down quarks −1 third. Which three make a particle with no charge?  
    Options: Two up and one down / Three down / One up and two down / Three up  
-   **Answer:** One up and two down. *Why:* One up and two down give +2 −1 −1, which is 0 thirds. Two up and one down give +3 thirds, which is a whole step. Three down give −3 thirds. Three up give +6 thirds.
+   **Answer:** One up and two down. *Why:* One up and two down give +2 −1 −1, which is 0 thirds. Two up and one down give +3 thirds, which is a whole amount. Three down give −3 thirds. Three up give +6 thirds.
 9. (mcq) When a free neutron turns into a proton, what changes inside it?  
    Options: An electron that was inside it comes out / A proton is added to it / Its quarks are swapped for electrons / A down quark turns into an up quark  
    **Answer:** A down quark turns into an up quark. *Why:* One down quark becomes an up quark. The electron that leaves is made at the moment of the change, and was not there before.
@@ -720,7 +728,7 @@ Nobody answered. Rukmini poured the beads back into their bowls and began counti
 ## Connected maths
 - A proton is 100,000 times narrower than its hydrogen atom. Stretch the atom across a 6 metre room. How wide is the proton in millimetres? Is it thinner than a hair of 0.08 millimetre? **0.06 millimetre. Yes, it is thinner than a hair of 0.08 millimetre.**. 6 metres is 6,000 millimetres. 6,000 ÷ 100,000 = 0.06. 0.06 is less than 0.08, so the proton is thinner. (queues `math.fractions.fractions-of-a-whole.L5`)
 - Cut a big cube into small cubes that are 10 times narrower in every direction. How many small cubes fill the big one? Now the nucleus is 100,000 times narrower than its atom. Write the number of nuclei that would fill an atom as a power of ten, and in crore crore. **1,000 small cubes. 10 to the power 15, which is 10 crore crore.**. 10 × 10 × 10 = 1,000. For 100,000, which is 10 to the power 5, three directions give 10 to the power 15. A crore is 10 to the power 7, so a crore crore is 10 to the power 14. That makes 10 to the power 15 equal to 10 crore crore. (queues `math.number-sense.big-numbers.L5`)
-- A proton is up, up, down. A neutron is up, down, down. Up is +2 thirds of a step and down is −1 third. Find the charge of each in thirds. Then find the charge of a helium nucleus with 2 protons and 2 neutrons, in steps. **Proton +3 thirds, which is +1 step. Neutron 0. Helium nucleus +2 steps.**. Proton: 2 + 2 − 1 = 3 thirds. Neutron: 2 − 1 − 1 = 0. Helium: 2 × 3 thirds + 2 × 0 = 6 thirds, which is 2 steps. (queues `math.fractions.fractions-of-a-whole.L5`)
+- A proton is up, up, down. A neutron is up, down, down. Up is +2 thirds of one electron's worth of charge and down is −1 third. Find the charge of each in thirds. Then find the charge of a helium nucleus with 2 protons and 2 neutrons, in electrons' worth. **Proton +3 thirds, which is +1. Neutron 0. Helium nucleus +2.**. Proton: 2 + 2 − 1 = 3 thirds. Neutron: 2 − 1 − 1 = 0. Helium: 2 × 3 thirds + 2 × 0 = 6 thirds, which is 2. (queues `math.fractions.fractions-of-a-whole.L5`)
 - In the bean project, a crowd of 100 loses half in each round. After how many rounds are fewer than 5 left? If each round is 5,730 years of carbon-14, how many years is that? **5 rounds leave about 3. That is 28,650 years.**. 100, 50, 25, 12.5, 6.25 after 4 rounds, 3.1 after 5 rounds. 5 × 5,730 = 28,650. (queues `math.number-sense.big-numbers.L5`)
 
 ## Song
