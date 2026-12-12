@@ -84,7 +84,7 @@ const { chromium } = require("playwright");
   await p.waitForTimeout(500);
   check(
     "it shows the questions and answers",
-    await p.evaluate(() => document.getElementById("sheetBody").textContent.includes("Why is the sky blue?")),
+    await p.evaluate(() => document.getElementById("main").textContent.includes("Why is the sky blue?")),
     "",
   );
   await p.evaluate(() => document.querySelector('[data-act="iamclear"]').click());
@@ -103,7 +103,7 @@ const { chromium } = require("playwright");
   check(
     "then it deletes everything",
     await p.evaluate(
-      () => window.__rows.length === 0 && document.getElementById("sheetBody").textContent.includes("Nothing yet"),
+      () => window.__rows.length === 0 && document.getElementById("main").textContent.includes("Nothing yet"),
     ),
     "",
   );

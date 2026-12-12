@@ -447,6 +447,7 @@ function uwWidgets(picks, day = dayNo) {
     ...picks.map((p, i) => uwUnit(p, i)),
     uwMake(day),
     uwLens(day),
+    uwWhy(day),
     uwTrivia(day),
     now && uwMore(),
     now && uwPaper(),

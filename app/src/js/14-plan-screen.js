@@ -712,10 +712,10 @@ const expLeft = (e) => !e.closed && Math.round((parse(today) - parse(e.checks?.l
 function startedItems() {
   const now = unitsNow(),
     inNow = (x) => now.has(x.u?.k?.slice(5));
-  const out = [
-    ...lessonsGoing().filter((x) => !inNow(x)),
-    ...workItems().filter((x) => x.state === "going" && !inNow(x)),
-  ];
+  // a started unit once: its lesson row, not also a row for each part of it
+  const lessons = lessonsGoing().filter((x) => !inNow(x)),
+    inLessons = (x) => lessons.some((l) => l.u?.k === x.u?.k);
+  const out = [...lessons, ...workItems().filter((x) => x.state === "going" && !inNow(x) && !inLessons(x))];
   // streams and lens moments that were started, not done, and are not the one Today is showing
   const shown = new Set(["make:" + (uxSt().stay?.v?.make || "")]);
   strmItems()

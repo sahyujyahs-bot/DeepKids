@@ -85,10 +85,10 @@ const PIC =
   );
   check(
     "the new showcase is listed with Copy link and Stop sharing",
-    !!(await p.$('#sheetBody [data-act="showcopy"]')) && !!(await p.$('#sheetBody [data-act="showstop"]')),
+    !!(await p.$('#main [data-act="showcopy"]')) && !!(await p.$('#main [data-act="showstop"]')),
   );
   if (SHOTS) await p.screenshot({ path: SHOTS + "/showcase-made.png" });
-  await p.click('#sheetBody [data-act="showstop"]');
+  await p.click('#main [data-act="showstop"]');
   await p.waitForTimeout(300);
   check(
     "Stop sharing removes the link",

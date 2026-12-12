@@ -55,22 +55,23 @@ const { chromium } = require("playwright");
       l = await p.evaluate(() => {
         tab = "journey";
         render();
-        document.querySelector('#main [data-act="profile"]').click();
-        const rows = [...document.querySelectorAll('#sheet .menurow[data-act="profile"] b')].map((x) => x.textContent);
-        document.getElementById("sheet").close();
+        openSheet({ mode: "profile" });
+        const rows = [...document.querySelectorAll('#main .menurow[data-act="profile"] b')].map((x) => x.textContent);
         ui.sheet = null;
+        render();
         return {
           rows: rows.join(),
-          going: document.querySelectorAll("#main .intlist .intu.going .btn").length,
+          going: document.querySelectorAll("#main [data-act=startedfold] ~ .col .btn").length,
         };
       }),
       c = await see("school"),
       t = await see("time"),
       w = await see("life");
-    if (o.tabs.join() !== "Overview,Time,Skills and photos,School") bad.push(name + ": the tabs are " + o.tabs);
+    if (o.tabs.join() !== "Overview,Time,Skills and photos,School,History") bad.push(name + ": the tabs are " + o.tabs);
     if (!(t.text.includes("studied in all") && t.text.includes("History")))
       bad.push(name + ": Time should hold the hours and the history");
-    if (!w.text.includes("Add photos, videos and files")) bad.push(name + ": Skills and photos should hold photos and files");
+    if (!w.text.includes("Add photos, videos and files"))
+      bad.push(name + ": Skills and photos should hold photos and files");
     if (w.text.includes("Learning from life") === un) bad.push(name + ": Skills and life is in the wrong place");
     if (!c.text.includes("Download transcript")) bad.push(name + ": School should hold the school report");
     if (o.text.includes("Lists and settings")) bad.push(name + ": Lists and settings is still in the overview");
@@ -78,14 +79,18 @@ const { chromium } = require("playwright");
     if (o.text.includes("Beyond the syllabus") === un) bad.push(name + ": Beyond the syllabus is in the wrong place");
     if (l.rows !== "Child,Parent,Plan settings,App settings,Subscription")
       bad.push(name + ": the Profile should list its five parts, got " + l.rows);
-    if (l.going !== 1) bad.push(name + ": Progress should list the 1 started lesson with Finish, got " + l.going);
+    // Unschooling shows its started lessons on Today, so Progress lists them only on the other tracks
+    if (l.going !== (un ? 0 : 1))
+      bad.push(name + ": Progress should list " + (un ? 0 : 1) + " started lesson(s) with Finish, got " + l.going);
     if (c.text.includes("Beyond the syllabus") !== un)
       bad.push(name + ": School should hold the comparison and Beyond the syllabus for Unschooling only");
     await see("overview");
-    await p.evaluate("document.querySelector('#main .intlist .intu.going .btn').click()");
-    await p
-      .waitForSelector("#fxDlg[open], #fxDlg .fxlike", { timeout: 8000 })
-      .catch(() => bad.push(name + ": Finish did not open the unit"));
+    if (!un) {
+      await p.evaluate("document.querySelector('#main [data-act=startedfold] ~ .col .btn').click()");
+      await p
+        .waitForSelector("#fxDlg[open], #fxDlg .fxlike, #main .fxc", { timeout: 8000 })
+        .catch(() => bad.push(name + ": Finish did not open the unit"));
+    }
     await p.close();
   }
   await b.close();
