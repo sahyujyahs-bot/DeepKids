@@ -1,0 +1,43 @@
+{
+ "unit": "sci.light.light-fingerprints.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "From the 1880s, Harvard College Observatory in the United States photographed the spectra of stars, hundreds on one glass plate. The work of reading them was given to a group of women, who were paid less than the men at the observatory. Williamina Fleming, who had first worked as a maid in the director's home, built the first scheme. Antonia Maury added finer detail about the widths of the lines. Annie Jump Cannon, who was nearly deaf for most of her adult life, settled the order still used today: O, B, A, F, G, K, M. She classified close to 350,000 stars. The Sun is a G star. But the classes raised a puzzle. Some stars showed strong hydrogen lines, and others showed almost none."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.2",
+   "value": "At her fastest, Cannon could classify about three stars' spectra in a minute, looking at them through a magnifying lens."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.0",
+   "value": "Under the newer reading, the elements heavier than helium make up about 1.4 parts in every 100 of the Sun's mass. Under the older one they make up about 1.7. A study in 2022 gave about 1.65, so the question is still open."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "In 2001 a team using the Hubble Space Telescope watched the planet HD 209458 b cross its star. During the crossing, they reported, the star's sodium lines grew very slightly deeper, because sodium in the planet's air absorbed a little more. A later study with a newer instrument did not find that sodium again, so this first reading is now doubted. The method itself has held. In 2022 the James Webb Space Telescope found the clear mark of carbon dioxide in the air of the planet WASP-39 b, and many other planets' air has been read in the same way."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Track spacings of a CD (about 1.6 micrometres) and a DVD (0.74 micrometres): standard figures, not found on the Wikipedia DVD page in the second check; the line wavelengths were confirmed.",
+    "The Vaisheshika treatment of tejas (no verse number given): needs a reader of the text.",
+    "Saha's place of work in 1920 (the lesson gives none; Wikipedia gives none either).",
+    "The anecdote of Bunsen and Kirchhoff and the distant city fire (written as 'are said to have'; not found on the Wikipedia pages for caesium or rubidium).",
+    "Solar heavy-element share: about 1.4 (newer) and about 1.7 (older) are from reference knowledge (Asplund 2009; Grevesse and Sauval 1998); Wikipedia confirmed only the 2022 value of about 1.65. Oxygen lower by a quarter to a third: not re-fetched.",
+    "Resourcesat crop mapping, X-ray fluorescence in museums, Burbidge, Burbidge, Fowler and Hoyle 1957, Rubin and Ford, Milgrom 1983: well known, not re-fetched.",
+    "Expected results of the Disc Spectrum Survey on real phone screens, LED torches, tube lights and sweet wrappers (needs a home trial)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 24 confirmed, 4 corrected, 1 softened, 7 left. Corrected: the 2001 sodium reading on HD 209458 b is now doubted (a later study did not find it), Fleming worked as a maid in the director's home, Cannon's speed (about three a minute) and 'nearly deaf'."
+  }
+ ]
+}

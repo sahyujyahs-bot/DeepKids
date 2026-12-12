@@ -1,0 +1,25 @@
+{
+ "unit": "sci.light.lasers.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Typical lifetime of an excited atomic level about ten billionths of a second; ruby's metastable lifetime about 3 milliseconds; the fraction of atoms excited at room temperature ('far fewer than one in a crore crore'): textbook figures, not re-fetched.",
+    "First maser: the lesson says 1954 (the year of the paper, and the usual date); Wikipedia says it was built in 1953. Output about ten billionths of a watt: not found in the second check.",
+    "Carbon dioxide laser: the lesson says 1964 (the year of Patel's paper); Wikipedia's page on Patel says 1963. No quiz answer depends on the exact year.",
+    "Pointer under 5 milliwatts; cutting lasers 1 to more than 10 kilowatts; pointer beam about a metre wide after 1 km; the Moon beam several kilometres wide: usual figures, not re-fetched.",
+    "First retinal laser treatment in 1961 with a ruby laser in New York (Wikipedia says only 'the 1960s'); hundreds of spots per sitting and some loss of side vision in diabetic retinopathy treatment: needs a medical source.",
+    "Each excimer pulse removes about 0.25 micrometre of cornea; Surat's share of world diamond cutting; the 2018 lidar survey in Guatemala; LIGO arms 4 km and first detection 2015; metre defined in 1983; John Madey 1971; Galileo masers and the Event Horizon Telescope: well known, not re-fetched.",
+    "That the cell in Gather and Yun's 2011 experiment survived: from news reports (Harvard Gazette, IEEE Spectrum), not the paper itself.",
+    "Bhagavad Gita 6.19 and Dhammapada 1 match standard translations as paraphrases; Tao Te Ching 11 matches. A reader of the texts may still wish to check the wording.",
+    "Expected results of the Rope That Fits Test with real household ropes, including the 1, 2, 3 ratio and the rise by about half when a 3 metre rope is shortened to 2 metres at the same pull (needs a home trial)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 19 confirmed, 0 corrected, 0 softened, 9 left. Confirmed from sources: Ladenburg 1928, Fabrikant 1939, Basov and Prokhorov 1955, Gould 1957, Maiman 16 May 1960 and the journal's refusal, Javan (Tehran, 1960), Patel (Baramati), diode lasers 1962 and 1970, hydrogen maser 1960, the Vikram retroreflector (12 December 2023), ICMR-INDIAB (10.1 crore), Aravind 1976 and Dr. Natchiar as a founding member, Srinivasan (University of Madras, 1981, the turkey), Bath 1988, laser-guided bombs (first tried 1968, large use 1972), the pledge (close to 7,000 signers) and the 1987 report, Bose 1924 in Dhaka, the 2023 Psyche laser link, ISRO's printed engine (9 May 2024), 13.5 nm from tin, LIGO-India at Aundha, the unrepeated 1999 hafnium claim."
+  }
+ ]
+}
