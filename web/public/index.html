@@ -5995,6 +5995,12 @@ header.top .wrap {
 #fxlogo small {
   font-size: 0.8em;
 }
+/* a narrow phone with the Back button showing: the logo gives up its second word so the four buttons fit inside the screen */
+@media (max-width: 430px) {
+  header.top:has(#backTop:not([hidden])) #fxlogo small {
+    display: none;
+  }
+}
 #fxcrumb {
   margin: 0 0 0 var(--rail, 0); /* the same left edge and width as the page below (a wide screen's side bar takes the left) */
   padding-top: 10px;
@@ -9384,9 +9390,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   </div>
 </dialog>
 
-<script>window.DK_BUILD="124fff8e2ed7b079c9";window.DK_APPV="124fff8e2e";window.DK_DATAV="d7b02af00d";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=124fff8e2ed7b079c9"></script>
+<script>window.DK_BUILD="b432c0fbd3d7b079c9";window.DK_APPV="b432c0fbd3";window.DK_DATAV="d7b02af00d";window.DK_ITEMPARTS=4</script>
+<script src="/config.js?v=b432c0fbd3d7b079c9"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=124fff8e2ed7b079c9"></script>
+<script src="/platform.js?v=b432c0fbd3d7b079c9"></script>
 </body>
 </html>

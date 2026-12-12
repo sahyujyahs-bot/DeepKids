@@ -244,7 +244,10 @@ async function lifeRecord(m, quiet) {
   // the topics replace the form or check-in that saved it, so Back returns to where the parent was
   if (!quiet && sheet.open) {
     ui.sheet = { mode: "moment", id: m.id, busy: true };
-    renderSheet(true);
+    sheet.close(); // the moment is a page: the form's window closes under it
+    render();
+    scrollTo(0, 0);
+    updBack();
   } else if (!quiet) openSheet({ mode: "moment", id: m.id, busy: true });
   await lifeLink(m);
   if (ui.sheet?.id === m.id) ui.sheet.busy = false;

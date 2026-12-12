@@ -3378,7 +3378,7 @@ async function prepBriefHtml(u, n, tot) {
     ${line("Start by asking:", ask)}${line("Today:", today)}${line("By the end, your child can:", can)}</section>`;
 }
 function prepFillBriefs() {
-  document.querySelectorAll("#sheet .prepbrief:not([data-done])").forEach(async (el) => {
+  document.querySelectorAll(".prepbrief:not([data-done])").forEach(async (el) => {
     const u = unitBy(el.dataset.k),
       key = el.dataset.k + "|" + el.dataset.n;
     if (!u) return;
@@ -17929,7 +17929,10 @@ async function lifeRecord(m, quiet) {
   // the topics replace the form or check-in that saved it, so Back returns to where the parent was
   if (!quiet && sheet.open) {
     ui.sheet = { mode: "moment", id: m.id, busy: true };
-    renderSheet(true);
+    sheet.close(); // the moment is a page: the form's window closes under it
+    render();
+    scrollTo(0, 0);
+    updBack();
   } else if (!quiet) openSheet({ mode: "moment", id: m.id, busy: true });
   await lifeLink(m);
   if (ui.sheet?.id === m.id) ui.sheet.busy = false;
@@ -23146,7 +23149,11 @@ function openSheet(o) {
 }
 // The open sheet: keeps the reader's scroll place, then the edit layer and edit button
 function renderSheet(top) {
-  if (isPage()) return render();
+  if (isPage()) {
+    // a page is drawn in the screen, never in the window: if the window is still open it closes (render would call this again)
+    if (sheet.open) sheet.close();
+    return render();
+  }
   const body = document.getElementById("sheetBody"),
     place = top ? null : scrollSnap(body);
   renderSheetBody(top);

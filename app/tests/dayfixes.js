@@ -153,9 +153,9 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
     "adding a topic leaves the school comparison's total alone (" + oc.before + " -> " + oc.after + ")",
     oc.before && oc.before === oc.after,
   );
-  // 7. a unit's days are sessions, a chapter's are parts
-  const pwd = await p.evaluate((f) => [pw(unitBy("unit|" + f.id)), pw({ board: "ncert" })], first);
-  check("a unit's days are sessions, a chapter's are parts", pwd[0] === "Session" && pwd[1] === "Part");
+  // 7. a unit says how many of its parts are done (it runs until they are); a chapter's sessions are parts
+  const pwd = await p.evaluate((f) => [lessonPos(unitBy("unit|" + f.id), 1, 3), lessonPos({ board: "ncert" }, 1, 3)], first);
+  check("a unit shows its parts done, a chapter its parts", /\d+ of \d+ parts done/.test(pwd[0]) && pwd[1] === "Part 1 of 3");
   if (errs.length) check("no page errors " + errs.slice(0, 2).join(" | "), false);
   console.log(t.join("\n"));
   const bad = t.filter((x) => x.startsWith("FAIL")).length;

@@ -100,7 +100,9 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
   await p.evaluate(() => {
     const d = document.getElementById("sheet");
     if (d.open) d.close();
+    ui.sheet = null; // a page that was open (the moment) goes too
     ui.seg = { ...(ui.seg || {}), week: "days" };
+    ui.askOpen = false;
     tab = "week";
     render();
   });
@@ -115,7 +117,14 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
     for (const [sel, v] of Object.entries(fill)) await p.fill(sel, v);
     await p.click('[data-act="qaddq"]');
     await p.waitForTimeout(300);
-    await p.evaluate(() => document.getElementById("sheet").open && document.getElementById("sheet").close());
+    // a class or something they did opens its "What this taught" page: back to the Planner for the next one
+    await p.evaluate(() => {
+      document.getElementById("sheet").open && document.getElementById("sheet").close();
+      ui.sheet = null;
+      ui.askOpen = false;
+      tab = "week";
+      render();
+    });
   };
   await add("class", { "#qa-t": "Tabla", "#qa-s": "17:00" });
   out.classNeedsDays = await p.evaluate(() => S.events.length);

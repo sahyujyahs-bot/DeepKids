@@ -107,7 +107,8 @@ const PNG = Buffer.from(
         () => sheet.open && document.getElementById("sheetBody").innerText.slice(0, 120).replace(/\s+/g, " "),
       )),
   );
-  await p.evaluate(() => sheet.close());
+  await p.evaluate(() => goBack());
+  await p.waitForTimeout(300);
   await p.click('[data-act="mbplan"]');
   await p.waitForTimeout(300);
   out.push(

@@ -1799,7 +1799,7 @@ async function prepBriefHtml(u, n, tot) {
     ${line("Start by asking:", ask)}${line("Today:", today)}${line("By the end, your child can:", can)}</section>`;
 }
 function prepFillBriefs() {
-  document.querySelectorAll("#sheet .prepbrief:not([data-done])").forEach(async (el) => {
+  document.querySelectorAll(".prepbrief:not([data-done])").forEach(async (el) => {
     const u = unitBy(el.dataset.k),
       key = el.dataset.k + "|" + el.dataset.n;
     if (!u) return;

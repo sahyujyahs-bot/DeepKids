@@ -172,7 +172,7 @@ const { chromium } = require("playwright");
       document.getElementById("guide")?.remove();
       ui.prof = "";
       openSheet({ mode: "profile" });
-      document.querySelector("#sheet details.sgrp:last-of-type").open = true;
+      document.querySelectorAll("details.sgrp").forEach((d) => (d.open = true));
     });
     await p.waitForTimeout(300);
     const ask = await p.evaluate(() => !!document.querySelector('[data-act="delprofile"]'));

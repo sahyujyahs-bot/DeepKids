@@ -269,7 +269,11 @@ function openSheet(o) {
 }
 // The open sheet: keeps the reader's scroll place, then the edit layer and edit button
 function renderSheet(top) {
-  if (isPage()) return render();
+  if (isPage()) {
+    // a page is drawn in the screen, never in the window: if the window is still open it closes (render would call this again)
+    if (sheet.open) sheet.close();
+    return render();
+  }
   const body = document.getElementById("sheetBody"),
     place = top ? null : scrollSnap(body);
   renderSheetBody(top);

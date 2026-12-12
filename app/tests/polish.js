@@ -195,7 +195,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
     document.querySelectorAll("canvas").forEach((c) => c.remove());
     openSheet({ mode: "prep", date: today, when: "am" });
     await new Promise((r) => setTimeout(r, 2500));
-    const body = document.getElementById("sheetBody"),
+    const body = document.getElementById("main"), // the prep list is a page now
       rows = [...body.querySelectorAll(".shoprow b")].map((b) => b.textContent.trim().toLowerCase()),
       mins = +(body.textContent.match(/about (\d+) min/) || [])[1];
     return {
