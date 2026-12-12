@@ -4,7 +4,7 @@
  "level": 5,
  "cards_mins": 20,
  "summary": {
-  "text": "A lodge has a room for every counting number, and every room is taken. How does the manager still find a room for a new guest, without sending anyone away? In this lesson you learn to compare two groups by pairing them off, which works even when both groups never end. You find that the even numbers are exactly as many as all the counting numbers. The endless decimals are more, so one infinity is bigger than another. Then you see why an answer of 'infinity' in physics marks the edge of what a theory can tell us.",
+  "text": "A lodge has a room for every counting number, and every room is taken. How does the manager still find a room for a new guest, without sending anyone away? In this lesson you learn to compare two groups by pairing them off, which works even when both groups never end. You find that the even numbers are as many as all the counting numbers, and that the endless decimals are more. Then you see why an answer of 'infinity' in physics marks the edge of what a theory can tell us.",
   "art": "A tall lodge at night, its windows numbered 1, 2, 3 upwards and out of the picture. A girl with a bag stands at the door."
  },
  "intro": {
@@ -188,7 +188,7 @@
    "one_view": "This is the second part of Hilbert's 1924 story, and it follows from the rules of arithmetic alone.",
    "art": "The same lodge with long curved arrows from door 1 to 2, 2 to 4, 3 to 6, and every odd door standing open, with a queue from a bus walking towards them.",
    "context": "This card takes the lodge one step further, and prepares the surprising result about even numbers.",
-   "definition": "An endless set of rooms can take in an endless set of new guests, if each old guest moves to the room with double the number."
+   "definition": "An endless set of rooms can take in an endless set of new guests. Each old guest moves to the room with double the number."
   },
   {
    "concept": "There are exactly as many even numbers as counting numbers",
@@ -416,7 +416,7 @@
    "one_view": "This history is well recorded, and physicists agree on its lesson. Whether every infinity in physics will be removed in the same way is an open question.",
    "art": "A graph whose curve shoots straight up off the top of the page, labelled 'old theory', and a second curve that rises and falls gently, labelled 'measured'.",
    "context": "This card shows how physicists read an infinite answer, with one case that has been resolved. The next card gives one that has not.",
-   "definition": "When the equations of a theory give an infinite answer for something that can be measured, physicists take the theory to be incomplete at that point."
+   "definition": "Sometimes a theory gives an infinite answer for something that can be measured. Physicists then take the theory to be incomplete at that point."
   },
   {
    "concept": "A singularity is where our best theory of gravity stops giving answers",
@@ -562,7 +562,7 @@
    "context": "This may stay open for good, because light from beyond the visible part can never reach us."
   },
   {
-   "claim": "The singularity inside a black hole is a real place of infinite density.",
+   "claim": "The singularity inside a black hole is a real place where matter is packed infinitely tightly.",
    "who": "A literal reading of Einstein's equations",
    "for": "Penrose proved in 1965 that the equations lead there and cannot avoid it.",
    "against": "Every earlier infinity in physics went away when a better theory came. Ashtekar's theory and string theory each replace the point with something finite.",
